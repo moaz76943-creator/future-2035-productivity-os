@@ -32,7 +32,14 @@ class _CalendarSwitch extends StatelessWidget {
                 children: [
                   Icon(Icons.swap_horiz_rounded, size: 14, color: teal),
                   const SizedBox(width: Space.xxs),
-                  Text(label, style: context.text.labelMedium?.copyWith(color: teal)),
+                  Flexible(
+                    child: Text(
+                      label,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: context.text.labelMedium?.copyWith(color: teal),
+                    ),
+                  ),
                 ],
               ),
             ),
