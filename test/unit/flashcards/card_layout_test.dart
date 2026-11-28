@@ -5,7 +5,7 @@ import 'package:future_os/features/flashcards/domain/card_layout.dart';
 void main() {
   test('layout round-trips and keeps every field', () {
     const l = CardLayout(
-      order: [CardField.notes, CardField.example, CardField.explanation, CardField.pronunciation],
+      order: [CardField.notes, CardField.example, CardField.explanation],
       labels: {CardField.example: 'Sentence'},
       hidden: {CardField.notes},
       stepReveal: true,
@@ -14,7 +14,7 @@ void main() {
     expect(d.order, l.order);
     expect(d.labelOf(CardField.example), 'Sentence');
     expect(d.labelOf(CardField.notes), isNull);
-    expect(d.visible, [CardField.example, CardField.explanation, CardField.pronunciation]);
+    expect(d.visible, [CardField.example, CardField.explanation]);
     expect(d.stepReveal, isTrue);
   });
 

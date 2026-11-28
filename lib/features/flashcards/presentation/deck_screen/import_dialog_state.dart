@@ -103,7 +103,6 @@ class _ImportDialogState extends ConsumerState<_ImportDialog> {
       'tags' => l10n.cardTags,
       'example' => l10n.cardFieldExample,
       'explanation' => l10n.cardFieldExplanation,
-      'pronunciation' => l10n.cardFieldPronunciation,
       'notes' => l10n.cardFieldNotes,
       _ => l10n.importIgnoreColumn,
     };

@@ -32,7 +32,6 @@ void main() {
           order: [
             CardField.explanation,
             CardField.example,
-            CardField.pronunciation,
             CardField.notes,
           ],
           labels: {CardField.example: 'Sentence'},

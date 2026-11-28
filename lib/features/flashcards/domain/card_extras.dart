@@ -2,7 +2,7 @@ import 'dart:convert';
 
 /// Optional fields of a flashcard beyond front/back, stored as a small JSON
 /// object in `flashcards.extra` ('' when none). Only these keys are accepted.
-enum CardField { example, explanation, pronunciation, notes }
+enum CardField { example, explanation, notes }
 
 class CardExtras {
   const CardExtras([this.values = const {}]);

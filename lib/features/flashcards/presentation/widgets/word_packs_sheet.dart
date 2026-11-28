@@ -107,9 +107,8 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
         final meaning = mine.items[e.key] ?? en.items[e.key];
         if (meaning == null) continue;
         final icon = en.emoji[e.key];
-        final say = learn.pron[e.key];
         final back = icon == null ? meaning : '$icon $meaning';
-        cards.add(ImportedCard(e.value, say == null ? back : '$back\n$say'));
+        cards.add(ImportedCard(e.value, back));
       }
       final topic = key.split('.').first;
       String name(String k) => mine.names[k] ?? en.names[k] ?? k;

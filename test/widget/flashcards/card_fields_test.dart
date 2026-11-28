@@ -24,14 +24,12 @@ void main() {
     await tester.tap(find.byKey(const Key('cardMoreFieldsButton')));
     await settle(tester);
     await tester.enterText(find.byKey(const Key('cardField_example')), 'El gato duerme.');
-    await tester.enterText(find.byKey(const Key('cardField_pronunciation')), 'GAH-toh');
     await tester.ensureVisible(find.byKey(const Key('cardSaveButton')));
     await tester.tap(find.byKey(const Key('cardSaveButton')));
     await settle(tester);
     final card = (await tester.runAsync(() => env.db.select(env.db.flashcards).getSingle()))!;
     final extras = CardExtras.decode(card.extra);
     expect(extras[CardField.example], 'El gato duerme.');
-    expect(extras[CardField.pronunciation], 'GAH-toh');
     expect(extras[CardField.explanation], isNull);
 
     await pumpScreen(tester, ReviewScreen(deckId: deck), env: env);
@@ -46,7 +44,6 @@ void main() {
     await tester.pump(const Duration(seconds: 1));
     expect(find.text('El gato duerme.'), findsOneWidget);
     expect(find.text('Example'), findsOneWidget);
-    expect(find.text('GAH-toh'), findsOneWidget);
     await closeEnv(tester, env);
   });
 
