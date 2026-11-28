@@ -302,7 +302,9 @@ class FocusController extends Notifier<FocusControllerState> {
     final settings = _settings;
     final res = EndTone.byName(settings.focusEndTone).resource;
     if (!settings.focusSound || res == null || !ref.mounted) return;
-    await ref.read(audioClipPlayerProvider).playTone(res);
+    try {
+      await ref.read(audioClipPlayerProvider).playTone(res);
+    } on Object catch (_) {}
   }
 
   Future<void> onAppResumed() async {
