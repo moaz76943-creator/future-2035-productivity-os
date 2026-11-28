@@ -22,7 +22,7 @@ class _ImportDialogState extends ConsumerState<_ImportDialog> {
         setState(
           () => _error = e.error == CardFileError.ankiNewFormat
               ? l10n.importAnkiNewFormat
-              : l10n.flashcardsImportFileFailed
+              : l10n.flashcardsImportFileFailed,
         );
       }
     } catch (_) {
@@ -40,8 +40,8 @@ class _ImportDialogState extends ConsumerState<_ImportDialog> {
         l10n.importTemplateFront,
         l10n.importTemplateBack,
         l10n.importTemplateExample,
-        l10n.importTemplateTag
-      ].map(CardImportParser.csvCell).join(',')
+        l10n.importTemplateTag,
+      ].map(CardImportParser.csvCell).join(','),
     ].join('\n');
     try {
       await ref
@@ -49,7 +49,7 @@ class _ImportDialogState extends ConsumerState<_ImportDialog> {
           .save(
             'cards_template.csv',
             Uint8List.fromList([0xEF, 0xBB, 0xBF, ...utf8.encode(csv)]),
-            subject: l10n.importTemplate
+            subject: l10n.importTemplate,
           );
     } catch (_) {
       if (mounted) setState(() => _error = l10n.errorGenericMessage);
@@ -104,7 +104,7 @@ class _ImportDialogState extends ConsumerState<_ImportDialog> {
       'example' => l10n.cardFieldExample,
       'explanation' => l10n.cardFieldExplanation,
       'notes' => l10n.cardFieldNotes,
-      _ => l10n.importIgnoreColumn
+      _ => l10n.importIgnoreColumn,
     };
   }
 
@@ -123,8 +123,8 @@ class _ImportDialogState extends ConsumerState<_ImportDialog> {
                 : l10n.importNeedFrontBack,
             key: const Key('importSummary'),
             style: context.text.bodyMedium?.copyWith(
-              color: valid ? context.lux.ink2 : context.lux.danger
-            )
+              color: valid ? context.lux.ink2 : context.lux.danger,
+            ),
           ),
           const SizedBox(height: Space.sm),
           for (var i = 0; i < _columns.length; i++)
@@ -141,11 +141,11 @@ class _ImportDialogState extends ConsumerState<_ImportDialog> {
                   helperText: [for (final r in p.body.take(3)) r.elementAtOrNull(i)?.trim() ?? '']
                       .where((v) => v.isNotEmpty)
                       .join(' · '),
-                  helperMaxLines: 2
+                  helperMaxLines: 2,
                 ),
                 items: [
                   for (final f in CardImportParser.fields)
-                    DropdownMenuItem(value: f, child: Text(_fieldLabel(f)))
+                    DropdownMenuItem(value: f, child: Text(_fieldLabel(f))),
                 ],
                 onChanged: (v) => setState(() {
                   // A field can be used by one column only.
@@ -156,11 +156,11 @@ class _ImportDialogState extends ConsumerState<_ImportDialog> {
                     }
                   }
                   _columns[i] = f;
-                })
-              )
-            )
-        ]
-      )
+                }),
+              ),
+            ),
+        ],
+      ),
     );
   }
 
@@ -168,7 +168,7 @@ class _ImportDialogState extends ConsumerState<_ImportDialog> {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final p = _preview;
-    if (p != null) 
+    if (p != null) {
       final ok = _columns.contains('front') && _columns.contains('back');
       return AlertDialog(
         title: Text(l10n.importPreviewTitle),
@@ -176,16 +176,16 @@ class _ImportDialogState extends ConsumerState<_ImportDialog> {
         actions: [
           TextButton(
             onPressed: () => setState(() => _preview = null),
-            child: Text(l10n.actionBack)
+            child: Text(l10n.actionBack),
           ),
           FilledButton(
             key: const Key('importConfirmButton'),
             onPressed: ok
                 ? () => Navigator.pop(context, CardImportParser.build(p.body, _columns))
                 : null,
-            child: Text(l10n.actionImport)
-          )
-        ]
+            child: Text(l10n.actionImport),
+          ),
+        ],
       );
     }
     return AlertDialog(
@@ -208,25 +208,25 @@ class _ImportDialogState extends ConsumerState<_ImportDialog> {
                 errorText: _error,
                 errorMaxLines: 3,
                 helperMaxLines: 5,
-                alignLabelWithHint: true
-              )
+                alignLabelWithHint: true,
+              ),
             ),
             const SizedBox(height: Space.xs),
             TextButton.icon(
               key: const Key('importTemplateButton'),
               onPressed: _shareTemplate,
               icon: const Icon(Icons.table_view_rounded),
-              label: Text(l10n.importTemplate)
-            )
-          ]
-        )
+              label: Text(l10n.importTemplate),
+            ),
+          ],
+        ),
       ),
       actions: [
         TextButton.icon(
           key: const Key('importFileButton'),
           onPressed: _pickFile,
           icon: const Icon(Icons.attach_file_rounded),
-          label: Text(l10n.flashcardsImportFile)
+          label: Text(l10n.flashcardsImportFile),
         ),
         TextButton(onPressed: () => Navigator.pop(context), child: Text(l10n.actionCancel)),
         // Enabled once there is something to preview.
@@ -235,10 +235,10 @@ class _ImportDialogState extends ConsumerState<_ImportDialog> {
           builder: (_, v, _) => FilledButton(
             key: const Key('importNextButton'),
             onPressed: v.text.trim().isEmpty ? null : _next,
-            child: Text(l10n.importNext)
-          )
-        )
-      ]
+            child: Text(l10n.importNext),
+          ),
+        ),
+      ],
     );
   }
 }
