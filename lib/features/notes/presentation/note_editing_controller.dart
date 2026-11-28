@@ -80,12 +80,16 @@ class NoteEditingController extends TextEditingController {
               child: GestureDetector(
                 behavior: HitTestBehavior.opaque,
                 onTap: () => onToggleCheckbox?.call(index),
-                child: Padding(
-                  padding: const EdgeInsetsDirectional.all(8),
-                  child: Icon(
-                    checked ? Icons.check_box_rounded : Icons.check_box_outline_blank_rounded,
-                    size: (base.fontSize ?? 16) * 1.3,
-                    color: accent,
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
+                  child: Center(
+                    widthFactor: 1,
+                    heightFactor: 1,
+                    child: Icon(
+                      checked ? Icons.check_box_rounded : Icons.check_box_outline_blank_rounded,
+                      size: (base.fontSize ?? 16) * 1.3,
+                      color: accent,
+                    ),
                   ),
                 ),
               ),
