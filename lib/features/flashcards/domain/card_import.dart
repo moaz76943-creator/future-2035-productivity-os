@@ -239,5 +239,5 @@ bool looksLikeCards(String text) {
   final sep = RegExp(r'\t|;|,| - | – |=');
   final ok = lines.where(sep.hasMatch).length;
   return ok >= (lines.length * 0.6).ceil() &&
-      !text.contains(RegExp(r'\|\s*(tail|grep|head)\b|&&|\$\'));
+      !text.contains(RegExp(r'\|\s*(tail|grep|head)\b|&&|\$'));
 }

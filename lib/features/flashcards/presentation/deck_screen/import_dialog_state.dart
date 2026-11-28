@@ -168,7 +168,7 @@ class _ImportDialogState extends ConsumerState<_ImportDialog> {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final p = _preview;
-    if (p != null) {
+    if (p != null) 
       final ok = _columns.contains('front') && _columns.contains('back');
       return AlertDialog(
         title: Text(l10n.importPreviewTitle),
