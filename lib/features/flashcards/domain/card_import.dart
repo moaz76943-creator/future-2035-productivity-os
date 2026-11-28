@@ -74,8 +74,6 @@ abstract final class CardImportParser {
     'مثال': 'example',
     'explanation': 'explanation',
     'شرح': 'explanation',
-    'pronunciation': 'pronunciation',
-    'النطق': 'pronunciation',
     'notes': 'notes',
     'note': 'notes',
     'ملاحظات': 'notes',
@@ -217,7 +215,6 @@ abstract final class CardImportParser {
     'tags',
     'example',
     'explanation',
-    'pronunciation',
     'notes',
     '',
   ];

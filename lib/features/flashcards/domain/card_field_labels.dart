@@ -8,7 +8,6 @@ import 'card_extras.dart';
 String cardFieldLabel(AppLocalizations l10n, CardField f) => switch (f) {
   CardField.example => l10n.cardFieldExample,
   CardField.explanation => l10n.cardFieldExplanation,
-  CardField.pronunciation => l10n.cardFieldPronunciation,
   CardField.notes => l10n.cardFieldNotes,
 };
 

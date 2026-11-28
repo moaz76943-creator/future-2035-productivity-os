@@ -11,7 +11,6 @@ class WordPack {
     required this.names,
     required this.items,
     this.emoji = const {},
-    this.pron = const {},
   });
 
   /// 'home' and 'home.kitchen' -> title.
@@ -20,9 +19,6 @@ class WordPack {
   /// 'home.kitchen.fridge' -> word.
   final Map<String, String> items;
   final Map<String, String> emoji;
-
-  /// Pronunciation of a word (from the user's own lists), when known.
-  final Map<String, String> pron;
 
   static WordPack parse(String body) {
     final j = jsonDecode(body);
@@ -36,7 +32,6 @@ class WordPack {
             names: m(j['names']),
             items: m(j['items']),
             emoji: m(j['emoji']),
-            pron: m(j['pron']),
           )
         : const WordPack(names: {}, items: {});
   }

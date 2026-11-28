@@ -4126,10 +4126,6 @@
   "@cardFieldExplanation": {
     "description": "Optional flashcard field (card editor and review back side)"
   },
-  "cardFieldPronunciation": "Pronunciation",
-  "@cardFieldPronunciation": {
-    "description": "Optional flashcard field (card editor and review back side)"
-  },
   "cardFieldNotes": "Additional notes",
   "@cardFieldNotes": {
     "description": "Optional flashcard field (card editor and review back side)"

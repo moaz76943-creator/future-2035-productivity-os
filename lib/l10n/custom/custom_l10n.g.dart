@@ -1484,7 +1484,6 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get cardFieldExplanation => _o['cardFieldExplanation'] ?? _b.cardFieldExplanation;
   @override
-  String get cardFieldPronunciation => _o['cardFieldPronunciation'] ?? _b.cardFieldPronunciation;
   @override
   String get cardFieldNotes => _o['cardFieldNotes'] ?? _b.cardFieldNotes;
   @override
@@ -3604,7 +3603,6 @@ const customWordKeys = <String>[
   'cardMoreFields',
   'cardFieldExample',
   'cardFieldExplanation',
-  'cardFieldPronunciation',
   'cardFieldNotes',
   'projectMilestones',
   'milestoneAdd',
@@ -4822,7 +4820,6 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'cardMoreFields' => l.cardMoreFields,
   'cardFieldExample' => l.cardFieldExample,
   'cardFieldExplanation' => l.cardFieldExplanation,
-  'cardFieldPronunciation' => l.cardFieldPronunciation,
   'cardFieldNotes' => l.cardFieldNotes,
   'projectMilestones' => l.projectMilestones,
   'milestoneAdd' => l.milestoneAdd,
