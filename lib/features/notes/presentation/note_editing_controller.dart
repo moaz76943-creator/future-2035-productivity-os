@@ -74,14 +74,19 @@ class NoteEditingController extends TextEditingController {
         ..add(
           WidgetSpan(
             alignment: PlaceholderAlignment.middle,
-            child: GestureDetector(
-              onTap: () => onToggleCheckbox?.call(index),
-              child: Padding(
-                padding: const EdgeInsetsDirectional.only(end: 6),
-                child: Icon(
-                  checked ? Icons.check_box_rounded : Icons.check_box_outline_blank_rounded,
-                  size: (base.fontSize ?? 16) * 1.3,
-                  color: accent,
+            child: Semantics(
+              button: true,
+              label: checked ? 'Checkbox checked' : 'Checkbox unchecked',
+              child: GestureDetector(
+                behavior: HitTestBehavior.opaque,
+                onTap: () => onToggleCheckbox?.call(index),
+                child: Padding(
+                  padding: const EdgeInsetsDirectional.all(8),
+                  child: Icon(
+                    checked ? Icons.check_box_rounded : Icons.check_box_outline_blank_rounded,
+                    size: (base.fontSize ?? 16) * 1.3,
+                    color: accent,
+                  ),
                 ),
               ),
             ),
