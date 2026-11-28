@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="guard_service_label">Deep Focus dikkat dağıtıcı koruması</string>
-    <string name="guard_service_summary">Odaklanırken seçtiğin uygulamaları duraklatır</string>
-    <string name="guard_service_description">Deep Focus bunu yalnızca hangi uygulamanın açık olduğunu görmek için kullanır. Böylece odak süresinde veya programında seçtiğin uygulamaları duraklatabilir ve açtıysan Shorts ile Reels\'i kapatabilir. Hiçbir metni okumaz, hiçbir şey saklamaz ve hiçbir yere bir şey göndermez. İstediğin zaman buradan kapatabilirsin.</string>
-</resources>

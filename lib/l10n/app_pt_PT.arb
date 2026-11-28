@@ -238,13 +238,6 @@
   "smartReviewTimeTitle": "Costuma estudar por volta das {time}",
   "focusAdjustTitle": "A sua sessão",
   "dashOpenDecks": "Abra os seus cartões",
-  "tasksFinishAt": "A começar agora, termina tudo às {time}",
-  "guardDisclosureBody": "Para pausar os apps que escolher, o Deep Focus usa o serviço de acessibilidade do Android para saber qual app está aberto. Com \"Fechar Shorts e Reels\" ativado, também verifica se há um leitor de vídeos curtos no ecrã.\n\nNão lê texto, não guarda nada do que vê e não envia nada: tudo fica no seu telefone. Pode desativar a qualquer momento em Acessibilidade.",
-  "guardGentleHint": "Uma pausa de 5 segundos para respirar, depois escolhe",
-  "guardQuestion": "Precisa deste app agora?",
-  "faqGuardA": "Abra Foco → ajustes do temporizador → Guarda de distrações. Escolha os apps e depois Suave (5 segundos de respiração e a pergunta \"Precisa deste app agora?\") ou Rígido (ficam fechados). Funciona nas sessões de foco e, com Horário protegido, nos dias e horas que definir. \"Permitir só os apps escolhidos\" pausa todo o resto; chamadas, ajustes e teclado sempre funcionam. O Android pede uma vez para ativar em Acessibilidade. Só vê qual app está aberto e não envia nada.",
-  "guardDueNudge": "{count, plural, one{{count} cartão está a esperar por si} other{{count} cartões estão a esperar por si}}",
-  "guardEmergencyHolding": "Continue a segurar… {n}",
   "wordsSubtitle": "Use a sua própria palavra para qualquer texto",
   "wordsHint": "Toque num texto para mudá-lo. As suas palavras valem só para este idioma e ficam nos backups."
 }
