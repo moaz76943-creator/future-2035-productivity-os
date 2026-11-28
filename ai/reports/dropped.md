@@ -19,3 +19,6 @@
 - 19:26 task dropped by gates: failed: python3 tool/check_l10n.py: unused key tasksFinishAt: remove it with python3 tool/l10n_remove_keys.py tasksFinishAt
 
 1 localization error(s)
+- 20:19 improve dropped by gates: failed: python3 tool/check_l10n.py: unused key tasksFinishAt: remove it with python3 tool/l10n_remove_keys.py tasksFinishAt
+
+1 localization error(s)
