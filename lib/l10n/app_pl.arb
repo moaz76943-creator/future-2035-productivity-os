@@ -1381,8 +1381,6 @@
   "focusImmersiveBlack": "Czysta czerń (oszczędza baterię)",
   "focusFlipToFocus": "Obróć, aby się skupić",
   "focusFlipToFocusHint": "W trybie immersyjnym: ekranem w dół startuje, podniesienie wstrzymuje",
-  "faqGuardQ": "Jak zatrzymać rozpraszające aplikacje podczas skupienia?",
-  "faqGuardA": "Otwórz Skupienie → ustawienia minutnika → Ochrona przed rozpraszaczami. Wybierz aplikacje, a potem tryb Łagodny (5 sekund oddechu i pytanie „Czy potrzebujesz teraz tej aplikacji?”) lub Ścisły (zostają zamknięte). Działa podczas sesji skupienia, a ze Strażnikiem czasu w wybrane dni i godziny. „Zezwalaj tylko na wybrane aplikacje” wstrzymuje wszystko inne; połączenia, ustawienia i klawiatura działają zawsze. Android raz poprosi o włączenie ochrony w ustawieniach ułatwień dostępu. Widzi tylko, która aplikacja jest otwarta, i nic nie wysyła.",
   "notesMovedToNotebook": "Przeniesiono do: {name}",
   "notesDragHint": "Przytrzymaj notatkę i przeciągnij ją na notes",
   "wordsTitle": "Zmień nazwy słów",

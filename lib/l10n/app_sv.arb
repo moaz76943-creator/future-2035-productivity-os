@@ -1381,8 +1381,6 @@
   "focusImmersiveBlack": "Helsvart (sparar batteri)",
   "focusFlipToFocus": "Vänd för att fokusera",
   "focusFlipToFocusHint": "I uppslukande läge: skärmen nedåt startar, att lyfta telefonen pausar",
-  "faqGuardQ": "Hur stoppar jag distraherande appar när jag fokuserar?",
-  "faqGuardA": "Öppna Fokus → timerinställningarna → Distraktionsskydd. Välj apparna och sedan Mild (5 sekunders andning och frågan \"Behöver du den här appen nu?\") eller Strikt (de förblir stängda). Det fungerar under fokussessioner och, med Tidsskydd, på de dagar och tider du anger. \"Tillåt bara valda appar\" pausar allt annat; samtal, inställningar och tangentbordet fungerar alltid. Android ber dig en gång att slå på skyddet i tillgänglighetsinställningarna. Det ser bara vilken app som är öppen och skickar ingenting.",
   "notesMovedToNotebook": "Flyttad till {name}",
   "notesDragHint": "Håll i en anteckning och dra den till en anteckningsbok",
   "wordsTitle": "Byt namn på ord",

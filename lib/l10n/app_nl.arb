@@ -1381,8 +1381,6 @@
   "focusImmersiveBlack": "Puur zwart (bespaart batterij)",
   "focusFlipToFocus": "Omdraaien om te focussen",
   "focusFlipToFocusHint": "In de meeslepende modus: scherm omlaag start, oppakken pauzeert",
-  "faqGuardQ": "Hoe stop ik afleidende apps terwijl ik focus?",
-  "faqGuardA": "Open Focus → de timerinstellingen → Afleidingsbewaker. Kies de apps, en dan Mild (5 seconden ademen en de vraag \"Heb je deze app nu nodig?\") of Streng (ze blijven dicht). Het werkt tijdens focussessies en, met Tijdbewaker, op de dagen en uren die je instelt. \"Alleen gekozen apps toestaan\" pauzeert al het andere; bellen, instellingen en het toetsenbord werken altijd. Android vraagt je één keer om de bewaker aan te zetten in de toegankelijkheidsinstellingen. Hij ziet alleen welke app open is en stuurt niets door.",
   "notesMovedToNotebook": "Verplaatst naar {name}",
   "notesDragHint": "Houd een notitie vast en sleep hem naar een notitieboek",
   "wordsTitle": "Woorden hernoemen",

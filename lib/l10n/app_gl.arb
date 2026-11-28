@@ -1381,8 +1381,6 @@
   "focusImmersiveBlack": "Negro puro (aforra batería)",
   "focusFlipToFocus": "Xirar para concentrarse",
   "focusFlipToFocusHint": "No modo inmersivo: boca abaixo comeza, levantalo pon en pausa",
-  "faqGuardQ": "Como deteño as aplicacións que distraen mentres me concentro?",
-  "faqGuardA": "Abre Concentración → a configuración do temporizador → Protección contra distraccións. Escolle as aplicacións e despois Suave (unha respiración de 5 segundos e a pregunta «Necesitas esta aplicación agora?») ou Estrito (quedan pechadas). Funciona durante as sesións de concentración e, coa Protección horaria, os días e as horas que definas. «Permitir só as aplicacións escollidas» pon en pausa todo o demais; as chamadas, a configuración e o teclado sempre funcionan. Android pídeche unha vez que actives a protección na configuración de accesibilidade. Só ve que aplicación está aberta e non envía nada.",
   "notesMovedToNotebook": "Movido a {name}",
   "notesDragHint": "Mantén premida unha nota e arrástraa a un caderno",
   "wordsTitle": "Cambiar o nome das palabras",

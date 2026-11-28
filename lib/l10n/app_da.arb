@@ -1381,8 +1381,6 @@
   "focusImmersiveBlack": "Helt sort (sparer batteri)",
   "focusFlipToFocus": "Vend for at fokusere",
   "focusFlipToFocusHint": "I fordybelsestilstand: skærmen nedad starter, og når du løfter telefonen, holdes der pause",
-  "faqGuardQ": "Hvordan stopper jeg distraherende apps, mens jeg fokuserer?",
-  "faqGuardA": "Åbn Fokus → timerindstillingerne → Distraktionsværn. Vælg apps, og vælg så Mild (5 sekunders vejrtrækning og spørgsmålet \"Har du brug for denne app nu?\") eller Streng (de forbliver lukkede). Det virker under fokussessioner og, med Tidsværn, på de dage og tidspunkter, du vælger. \"Tillad kun valgte apps\" sætter alt andet på pause; opkald, indstillinger og tastaturet virker altid. Android beder dig én gang om at slå værnet til under hjælpefunktioner. Det ser kun, hvilken app der er åben, og sender intet.",
   "notesMovedToNotebook": "Flyttet til {name}",
   "notesDragHint": "Hold en note, og træk den hen på en notesbog",
   "wordsTitle": "Omdøb ord",

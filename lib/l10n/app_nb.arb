@@ -1381,8 +1381,6 @@
   "focusImmersiveBlack": "Helsvart (sparer batteri)",
   "focusFlipToFocus": "Snu for å fokusere",
   "focusFlipToFocusHint": "I fordypningsmodus: skjermen ned starter, å løfte telefonen setter på pause",
-  "faqGuardQ": "Hvordan stopper jeg distraherende apper mens jeg fokuserer?",
-  "faqGuardA": "Åpne Fokus → tidtakerinnstillingene → Distraksjonsvakt. Velg appene, og så Mild (5 sekunders pust og spørsmålet «Trenger du denne appen nå?») eller Streng (de forblir lukket). Det virker under fokusøkter og, med Tidsvakt, på dagene og tidene du angir. «Tillat bare valgte apper» setter alt annet på pause; samtaler, innstillinger og tastaturet virker alltid. Android ber deg én gang om å slå på vakten i tilgjengelighetsinnstillingene. Den ser bare hvilken app som er åpen, og sender ingenting.",
   "notesMovedToNotebook": "Flyttet til {name}",
   "notesDragHint": "Hold et notat og dra det til en notatbok",
   "wordsTitle": "Gi ord nye navn",

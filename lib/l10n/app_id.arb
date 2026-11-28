@@ -1381,8 +1381,6 @@
   "focusImmersiveBlack": "Hitam pekat (hemat baterai)",
   "focusFlipToFocus": "Balik untuk fokus",
   "focusFlipToFocusHint": "Di mode imersif: menelungkup memulai, mengangkat menjeda",
-  "faqGuardQ": "Bagaimana menghentikan aplikasi yang mengganggu saat saya fokus?",
-  "faqGuardA": "Buka Fokus → setelan timer → Penjaga gangguan. Pilih aplikasinya, lalu Lembut (napas 5 detik dan pertanyaan “Apakah Anda perlu aplikasi ini sekarang?”) atau Ketat (aplikasi tetap tertutup). Penjaga bekerja selama sesi fokus dan, dengan Penjaga Waktu, pada hari dan jam yang Anda atur. “Izinkan hanya aplikasi pilihan” menjeda semua yang lain; panggilan, setelan, dan keyboard selalu berfungsi. Android meminta Anda sekali untuk menyalakan penjaga di setelan Aksesibilitas. Penjaga hanya melihat aplikasi yang terbuka dan tidak mengirim apa pun.",
   "notesMovedToNotebook": "Dipindahkan ke {name}",
   "notesDragHint": "Tahan catatan dan seret ke buku catatan",
   "wordsTitle": "Ganti nama kata",

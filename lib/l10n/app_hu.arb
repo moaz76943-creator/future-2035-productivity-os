@@ -1381,8 +1381,6 @@
   "focusImmersiveBlack": "Tiszta fekete (kíméli az akkumulátort)",
   "focusFlipToFocus": "Fordítsd meg a fókuszhoz",
   "focusFlipToFocusHint": "Elmélyült módban: képernyővel lefelé indul, felemelve szünetel",
-  "faqGuardQ": "Hogyan állíthatom le a zavaró alkalmazásokat fókusz közben?",
-  "faqGuardA": "Nyisd meg: Fókusz → időzítő beállításai → Figyelemelterelés-védő. Válaszd ki az alkalmazásokat, majd a Kíméletes (5 másodperc légzés és a kérdés: „Most szükséged van erre az alkalmazásra?”) vagy a Szigorú módot (zárva maradnak). Fókusz-munkamenetek alatt működik, az Időőrrel pedig a megadott napokon és órákban is. A „Csak a kiválasztott alkalmazások engedélyezése” minden mást szüneteltet; a hívások, a beállítások és a billentyűzet mindig működnek. Az Android egyszer megkér, hogy kapcsold be a védőt a kisegítő lehetőségek beállításaiban. Csak azt látja, melyik alkalmazás van megnyitva, és semmit sem küld el.",
   "notesMovedToNotebook": "Áthelyezve ide: {name}",
   "notesDragHint": "Tarts lenyomva egy jegyzetet, és húzd egy jegyzetfüzetre",
   "wordsTitle": "Szavak átnevezése",

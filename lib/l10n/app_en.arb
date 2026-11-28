@@ -6645,14 +6645,6 @@
   "@focusFlipToFocusHint": {
     "description": "Flip to focus explanation"
   },
-  "faqGuardQ": "How do I stop distracting apps while I focus?",
-  "@faqGuardQ": {
-    "description": "FAQ question: distraction guard"
-  },
-  "faqGuardA": "Open Focus → the timer settings → Distraction guard. Choose the apps, then Gentle (a 5-second breath and the question \"Do you need this app now?\") or Strict (they stay closed). It works during focus sessions and, with Time Guard, on the days and hours you set. \"Allow only chosen apps\" pauses everything else; calls, settings and the keyboard always work. Android asks you once to turn the guard on in Accessibility settings. It only sees which app is open and sends nothing.",
-  "@faqGuardA": {
-    "description": "FAQ answer: distraction guard"
-  },
   "notesMovedToNotebook": "Moved to {name}",
   "@notesMovedToNotebook": {
     "description": "Snack after dragging a note onto a notebook",

@@ -1381,8 +1381,6 @@
   "focusImmersiveBlack": "Täysi musta (säästää akkua)",
   "focusFlipToFocus": "Käännä keskittyäksesi",
   "focusFlipToFocusHint": "Uppoutumistilassa: näyttö alaspäin aloittaa, puhelimen nostaminen keskeyttää",
-  "faqGuardQ": "Miten estän häiritsevät sovellukset keskittyessäni?",
-  "faqGuardA": "Avaa Keskitys → ajastimen asetukset → Häiriösuoja. Valitse sovellukset ja sitten Lempeä (5 sekunnin hengitys ja kysymys ”Tarvitsetko tätä sovellusta nyt?”) tai Tiukka (ne pysyvät suljettuina). Se toimii keskitysistuntojen aikana ja Aikasuojan kanssa asettaminasi päivinä ja tunteina. ”Salli vain valitut sovellukset” keskeyttää kaiken muun; puhelut, asetukset ja näppäimistö toimivat aina. Android pyytää kerran ottamaan suojan käyttöön saavutettavuusasetuksista. Se näkee vain, mikä sovellus on auki, eikä lähetä mitään.",
   "notesMovedToNotebook": "Siirretty: {name}",
   "notesDragHint": "Pidä muistiinpanoa painettuna ja vedä se muistikirjaan",
   "wordsTitle": "Nimeä sanoja uudelleen",

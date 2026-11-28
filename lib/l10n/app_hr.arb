@@ -1381,8 +1381,6 @@
   "focusImmersiveBlack": "Potpuno crna (štedi bateriju)",
   "focusFlipToFocus": "Okreni za fokus",
   "focusFlipToFocusHint": "U uronjenom načinu: zaslon prema dolje pokreće, podizanje pauzira",
-  "faqGuardQ": "Kako zaustaviti aplikacije koje me ometaju dok se fokusiram?",
-  "faqGuardA": "Otvori Fokus → postavke mjerača → Čuvar od ometanja. Odaberi aplikacije, zatim Blago (5 sekundi disanja i pitanje „Treba li ti ova aplikacija sada?”) ili Strogo (ostaju zatvorene). Radi tijekom sesija fokusa i, uz Vremenskog čuvara, u dane i sate koje postaviš. „Dopusti samo odabrane aplikacije” pauzira sve ostalo; pozivi, postavke i tipkovnica uvijek rade. Android te jednom zatraži da uključiš čuvara u postavkama pristupačnosti. Vidi samo koja je aplikacija otvorena i ništa ne šalje.",
   "notesMovedToNotebook": "Premješteno u {name}",
   "notesDragHint": "Drži bilješku i povuci je na bilježnicu",
   "wordsTitle": "Preimenuj riječi",
