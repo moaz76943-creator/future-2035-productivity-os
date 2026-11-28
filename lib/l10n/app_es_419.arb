@@ -61,7 +61,5 @@
   "autoBackupCheckFailed": "Revisado {date}: no se pudo abrir la última copia. Guarda una copia tú mismo desde Configuración.",
   "studySessionSettings": "Configuración de la sesión",
   "starterBrowseHint": "Agrega uno con un toque y empieza",
-  "guardAgree": "Aceptar y abrir configuración",
-  "guardAllowlistHint": "Todas las demás se pausan; llamadas, configuración y teclado siempre funcionan",
   "faqGuardA": "Abre Concentración → configuración del temporizador → Guardián de distracciones. Elige las apps y luego Suave (5 segundos de respiración y la pregunta \"¿Necesitas esta app ahora?\") o Estricto (quedan cerradas). Funciona en las sesiones y, con Horario protegido, en los días y horas que elijas. \"Permitir solo las apps elegidas\" pausa todo lo demás; llamadas, configuración y teclado siempre funcionan. Android te pide una vez activarlo en Accesibilidad. Solo ve qué app está abierta y no envía nada."
 }

@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="guard_service_label">Ochrona przed rozpraszaczami Deep Focus</string>
-    <string name="guard_service_summary">Wstrzymuje wybrane aplikacje, gdy się skupiasz</string>
-    <string name="guard_service_description">Deep Focus używa tego tylko, by sprawdzić, która aplikacja jest otwarta. Dzięki temu może wstrzymać wybrane aplikacje w czasie skupienia lub według harmonogramu oraz zamykać Shorts i Reels, jeśli to włączysz. Nie czyta żadnego tekstu, niczego nie zapisuje i niczego nie wysyła. Możesz to wyłączyć tutaj w dowolnej chwili.</string>
-</resources>

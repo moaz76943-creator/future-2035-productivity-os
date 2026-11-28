@@ -17,7 +17,6 @@ void main() {
     expect(withCustomWords(en, words).navHome, en.navHome);
     expect(withCustomWords(ar, words).navTasks, ar.navTasks);
     // Texts with placeholders keep working through the layer.
-    expect(withCustomWords(en, words).guardAppsCount(2), en.guardAppsCount(2));
   });
 
   test('every plain text can be renamed and its base value is shown', () {

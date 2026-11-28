@@ -251,10 +251,6 @@ class _FocusTimeSheetState extends ConsumerState<_FocusTimeSheet> {
                 ],
               ),
             ),
-          ListTile(
-            key: const Key('focusGuardTile'),
-            contentPadding: EdgeInsets.zero,
-            leading: const Icon(Icons.shield_moon_outlined),
             title: Text(l10n.guardTitle),
             subtitle: Text(l10n.guardSubtitle),
             trailing: const Icon(Icons.chevron_right_rounded),
