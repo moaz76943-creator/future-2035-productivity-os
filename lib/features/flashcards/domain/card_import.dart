@@ -8,7 +8,7 @@ class ImportedCard {
     this.back, {
     this.tags = '',
     this.extras = const CardExtras(),
-    this.custom = const {},
+    this.custom = const {}
   });
   final String front;
   final String back;
@@ -76,7 +76,7 @@ abstract final class CardImportParser {
     'شرح': 'explanation',
     'notes': 'notes',
     'note': 'notes',
-    'ملاحظات': 'notes',
+    'ملاحظات': 'notes'
   };
 
   static String detectDelimiter(String text) {
@@ -140,19 +140,19 @@ abstract final class CardImportParser {
     final normalized = [
       for (final r in all)
         // Pasted lists often mix separators line by line ("a<TAB>b", "c;d").
-        if (r.length == 1) _splitMixed(r, delimiter) else r,
+        if (r.length == 1) _splitMixed(r, delimiter) else r
     ];
     final width = normalized.fold<int>(0, (m, r) => r.length > m ? r.length : m);
     // Built-in names, then the column names the app writes in any language.
     final header = [
       for (final c in normalized.first)
-        _headers[c.trim().toLowerCase()] ?? cardHeaderAliases()[c.trim().toLowerCase()],
+        _headers[c.trim().toLowerCase()] ?? cardHeaderAliases()[c.trim().toLowerCase()]
     ];
     final hasHeader = header.contains('front') && header.contains('back');
     final columns = hasHeader
         ? [for (var i = 0; i < width; i++) i < header.length ? (header[i] ?? '') : '']
         : [
-            for (var i = 0; i < width; i++) i < 3 ? const ['front', 'back', 'tags'][i] : '',
+            for (var i = 0; i < width; i++) i < 3 ? const ['front', 'back', 'tags'][i] : ''
           ];
     return ImportPreview(rows: normalized, columns: columns, hasHeader: hasHeader);
   }
@@ -195,9 +195,9 @@ abstract final class CardImportParser {
           tags: cell('tags'),
           extras: CardExtras({
             for (final f in CardField.values)
-              if (cell(f.name).isNotEmpty) f: cell(f.name),
-          }),
-        ),
+              if (cell(f.name).isNotEmpty) f: cell(f.name)
+          })
+        )
       );
     }
     return ParsedImport(cards, invalid);
@@ -216,7 +216,7 @@ abstract final class CardImportParser {
     'example',
     'explanation',
     'notes',
-    '',
+    ''
   ];
 
   /// CSV cell for export. Text that a spreadsheet would run as a formula
@@ -239,5 +239,5 @@ bool looksLikeCards(String text) {
   final sep = RegExp(r'\t|;|,| - | – |=');
   final ok = lines.where(sep.hasMatch).length;
   return ok >= (lines.length * 0.6).ceil() &&
-      !text.contains(RegExp(r'\|\s*(tail|grep|head)\b|&&|\$\('));
+      !text.contains(RegExp(r'\|\s*(tail|grep|head)\b|&&|\$\'));
 }
