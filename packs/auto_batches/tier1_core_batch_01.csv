@@ -1,0 +1,41 @@
+tier,topic,lang,term,gender_article,pos,translation
+1,basics.greetings,en,Good morning,,greeting,صباح الخير
+1,basics.greetings,de,Guten Morgen,,greeting,صباح الخير
+1,basics.greetings,es,Buenos días,,greeting,صباح الخير
+1,basics.greetings,fr,Bonjour,,greeting,مرحباً / صباح الخير
+1,basics.courtesy,en,Thank you very much,,phrase,شكراً جزيلاً
+1,basics.courtesy,de,Vielen Dank,,phrase,شكراً جزيلاً
+1,basics.courtesy,es,Muchas gracias,,phrase,شكراً جزيلاً
+1,basics.courtesy,fr,Merci beaucoup,,phrase,شكراً جزيلاً
+1,basics.questions,en,Where is the station?,,question,أين المحطة؟
+1,basics.questions,de,Wo ist der Bahnhof?,der,question,أين المحطة؟
+1,basics.questions,es,¿Dónde está la estación?,,question,أين المحطة؟
+1,basics.questions,fr,Où est la gare ?,,question,أين المحطة؟
+1,basics.numbers_and_time,en,What time is it?,,question,كم الساعة؟
+1,basics.numbers_and_time,de,Wie spät ist es?,,question,كم الساعة؟
+1,basics.numbers_and_time,es,¿Qué hora es?,,question,كم الساعة؟
+1,basics.numbers_and_time,fr,Quelle heure est-il ?,,question,كم الساعة؟
+1,home.food_and_drink,en,Water,,noun,ماء
+1,home.food_and_drink,de,Wasser,das,noun,ماء
+1,home.food_and_drink,es,El agua,,noun,الماء
+1,home.food_and_drink,fr,L'eau,,noun,الماء
+1,home.food_and_drink,en,Bread,,noun,خبز
+1,home.food_and_drink,de,Brot,das,noun,خبز
+1,home.food_and_drink,es,El pan,,noun,الخبز
+1,home.food_and_drink,fr,Le pain,,noun,الخبز
+1,home.food_and_drink,en,Milk,,noun,حليب
+1,home.food_and_drink,de,Milch,die,noun,حليب
+1,home.food_and_drink,es,La leche,,noun,الحليب
+1,home.food_and_drink,fr,Le lait,,noun,الحليب
+1,home.food_and_drink,en,Coffee,,noun,قهوة
+1,home.food_and_drink,de,Kaffee,der,noun,قهوة
+1,home.food_and_drink,es,El café,,noun,القهوة
+1,home.food_and_drink,fr,Le café,,noun,القهوة
+1,health.body_and_wellbeing,en,Doctor,,noun,طبيب
+1,health.body_and_wellbeing,de,Arzt,der,noun,طبيب
+1,health.body_and_wellbeing,es,El médico,,noun,الطبيب
+1,health.body_and_wellbeing,fr,Le médecin,,noun,الطبيب
+1,health.body_and_wellbeing,en,Pharmacy,,noun,صيدلية
+1,health.body_and_wellbeing,de,Apotheke,die,noun,صيدلية
+1,health.body_and_wellbeing,es,La farmacia,,noun,الصيدلية
+1,health.body_and_wellbeing,fr,La pharmacie,,noun,الصيدلية
