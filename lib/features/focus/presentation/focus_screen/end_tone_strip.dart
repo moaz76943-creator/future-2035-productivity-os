@@ -32,7 +32,14 @@ class EndToneStrip extends ConsumerWidget {
           children: [
             Icon(Icons.notifications_active_outlined, size: 18, color: context.lux.ink2),
             const SizedBox(width: Space.xs),
-            Text(l10n.settingsEndTone, style: context.text.titleSmall),
+            Expanded(
+              child: Text(
+                l10n.settingsEndTone,
+                style: context.text.titleSmall,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+              ),
+            ),
           ],
         ),
         const SizedBox(height: Space.xs),

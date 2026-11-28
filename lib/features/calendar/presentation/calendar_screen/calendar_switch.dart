@@ -69,16 +69,22 @@ class _CalendarToolbar extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          SegmentedButton<CalendarView>(
-            showSelectedIcon: false,
-            segments: [
-              ButtonSegment(value: CalendarView.month, label: _segLabel(l10n.calendarMonth)),
-              ButtonSegment(value: CalendarView.week, label: _segLabel(l10n.calendarWeek)),
-              ButtonSegment(value: CalendarView.day, label: _segLabel(l10n.calendarDay)),
-              ButtonSegment(value: CalendarView.agenda, label: _segLabel(l10n.calendarAgenda)),
+          Wrap(
+            spacing: Space.xs,
+            runSpacing: Space.xs,
+            children: [
+              for (final (v, lbl) in [
+                (CalendarView.month, l10n.calendarMonth),
+                (CalendarView.week, l10n.calendarWeek),
+                (CalendarView.day, l10n.calendarDay),
+                (CalendarView.agenda, l10n.calendarAgenda),
+              ])
+                ChoiceChip(
+                  label: _segLabel(lbl),
+                  selected: view == v,
+                  onSelected: (_) => onView(v),
+                ),
             ],
-            selected: {view},
-            onSelectionChanged: (s) => onView(s.first),
           ),
           const SizedBox(height: Space.sm),
           Row(

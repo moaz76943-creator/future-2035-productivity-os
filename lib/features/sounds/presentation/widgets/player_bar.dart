@@ -31,8 +31,11 @@ class SoundPlayerBar extends ConsumerWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Row(
-              mainAxisSize: MainAxisSize.min,
+            Wrap(
+              alignment: WrapAlignment.center,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              spacing: Space.xxs,
+              runSpacing: Space.xxs,
               children: [
                 IconButton(
                   key: const Key('soundsMixer'),
