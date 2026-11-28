@@ -18,6 +18,7 @@ import '../../helpers.dart';
 import '../notifications/fake_notification_service.dart';
 
 void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
   late TestEnv env;
   late FakeNotificationService notifications;
 

@@ -65,7 +65,10 @@ void main() {
   testWidgets('sleep timer and stop; the mix is remembered for next time', (tester) async {
     final env = TestEnv();
     final engine = await _open(tester, env);
-    await tester.tap(find.byKey(const Key('sound_ocean')));
+    final ocean = find.byKey(const Key('sound_ocean'));
+    await tester.scrollUntilVisible(ocean, 200, scrollable: find.byType(Scrollable).first);
+    await tester.ensureVisible(ocean);
+    await tester.tap(ocean);
     await settle(tester);
     await tester.tap(find.byKey(const Key('soundsSleepMenu')));
     await settle(tester);
