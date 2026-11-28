@@ -4976,11 +4976,6 @@ class AppLocalizationsFil extends AppLocalizations {
   String get focusFlowBreakStart => 'Simulan ang pahinga';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Magsimula ngayon at matatapos mo ang lahat bago mag-$time';
-  }
-
-  @override
   String get focusCalmPacing => 'Kalmadong takbo';
 
   @override
@@ -5003,177 +4998,12 @@ class AppLocalizationsFil extends AppLocalizations {
       'Sa immersive mode: ang pagtaob ay nagsisimula, ang pagdampot ay nagpa-pause';
 
   @override
-  String get guardTitle => 'Bantay sa distraksyon';
-
-  @override
-  String get guardSubtitle => 'I-pause ang mga nakaaabalang app habang nagfo-focus';
-
-  @override
-  String get guardSwitch => 'I-pause ang mga nakaaabalang app';
-
-  @override
-  String get guardSwitchHint => 'Sa mga session ng focus at sa oras ng iyong Time Guard';
-
-  @override
-  String get guardNeedsAccess => 'Kailangan ang switch ng accessibility: i-tap para i-on';
-
-  @override
-  String get guardDisclosureTitle => 'Paano gumagana ang bantay';
-
-  @override
-  String get guardDisclosureBody =>
-      'Para i-pause ang mga app na pinili mo, ginagamit ng Deep Focus ang accessibility service ng Android para makita kung aling app ang bukas. Kapag naka-on ang \"Isara ang Shorts at Reels\", sinusuri rin nito kung may short-video player sa screen.\n\nWala itong binabasang teksto, walang iniimbak sa nakikita nito at walang ipinapadala kahit saan: nananatili ang lahat sa iyong telepono. Maaari mo itong i-off anumang oras sa mga setting ng Accessibility.';
-
-  @override
-  String get guardAgree => 'Sumang-ayon at buksan ang mga setting';
-
-  @override
-  String get guardModeGentle => 'Malumanay';
-
-  @override
-  String get guardModeStrict => 'Mahigpit';
-
-  @override
-  String get guardGentleHint => '5 segundong paghinga, saka ikaw ang pipili';
-
-  @override
-  String get guardStrictHint =>
-      'Mananatiling sarado ang mga piniling app hanggang matapos ang oras ng focus';
-
-  @override
-  String get guardApps => 'Mga app na ipa-pause';
-
-  @override
-  String get guardAppsAllowed => 'Mga pinapayagang app';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count app',
-      one: '$count app',
-      zero: 'Wala pang napili',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Payagan lang ang mga piniling app';
-
-  @override
-  String get guardAllowlistHint =>
-      'Naka-pause ang lahat ng iba pang app; laging gumagana ang tawag, mga setting at keyboard';
-
-  @override
-  String get guardShorts => 'Isara ang Shorts at Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Anumang oras na naka-on ang bantay. Sa abot ng makakaya: madalas magbago ang mga app na ito';
-
-  @override
-  String get guardSchedule => 'Time Guard';
-
-  @override
-  String get guardScheduleHint =>
-      'Magbantay rin sa mga itinakdang araw at oras, gaya ng paaralan o trabaho';
-
-  @override
-  String get guardFrom => 'Mula';
-
-  @override
-  String get guardTo => 'Hanggang';
-
-  @override
-  String get guardSearchApps => 'Maghanap ng app';
-
-  @override
-  String get guardNoApps => 'Walang nakitang app';
-
-  @override
-  String get guardPrivacy =>
-      'Sa iyong telepono lang gumagana: nakikita ng bantay kung aling app ang bukas, hindi kailanman ang laman nito, at walang ipinapadala.';
-
-  @override
-  String get guardBreathe => 'Huminga nang malalim… at ilabas';
-
-  @override
-  String get guardQuestion => 'Kailangan mo ba ang app na ito ngayon?';
-
-  @override
-  String get guardBackToFocus => 'Bumalik sa focus';
-
-  @override
-  String get guardOpenFive => 'Buksan nang 5 minuto';
-
-  @override
-  String get guardStrictBody => 'Naka-pause ang app na ito hanggang matapos ang oras ng focus mo.';
-
-  @override
-  String get guardShortsClosed => 'Sarado ang mga maikling video habang naka-on ang bantay';
-
-  @override
-  String get faqGuardQ => 'Paano ko mapipigilan ang mga nakaaabalang app habang nagfo-focus?';
-
-  @override
-  String get faqGuardA =>
-      'Buksan ang Focus → mga setting ng timer → Bantay sa distraksyon. Piliin ang mga app, saka Malumanay (5 segundong paghinga at ang tanong na \"Kailangan mo ba ang app na ito ngayon?\") o Mahigpit (mananatili silang sarado). Gumagana ito sa mga session ng focus at, gamit ang Time Guard, sa mga araw at oras na itinakda mo. Ang \"Payagan lang ang mga piniling app\" ay nagpa-pause sa lahat ng iba pa; laging gumagana ang tawag, mga setting at keyboard. Isang beses kang hihilingin ng Android na i-on ang bantay sa mga setting ng Accessibility. Nakikita lang nito kung aling app ang bukas at walang ipinapadala.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Inilipat sa $name';
   }
 
   @override
   String get notesDragHint => 'Hawakan ang isang tala at i-drag ito sa notebook';
-
-  @override
-  String get guardReviewCards => 'I-review na lang ang mga card';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count card ang naghihintay sa iyo',
-      one: '$count card ang naghihintay sa iyo',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Emergency: pindutin nang 10 segundo';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Patuloy na pindutin… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Ngayong linggo';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count pag-pause',
-      one: '$count pag-pause',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'bumalik sa focus nang $count beses',
-      one: 'bumalik sa focus nang $count beses',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Palitan ang mga salita';

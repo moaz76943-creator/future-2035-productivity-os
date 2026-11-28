@@ -4971,11 +4971,6 @@ class AppLocalizationsHy extends AppLocalizations {
   String get focusFlowBreakStart => 'Սկսել ընդմիջումը';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Սկսեք հիմա, և ամեն ինչ կավարտեք մինչև $time';
-  }
-
-  @override
   String get focusCalmPacing => 'Հանգիստ տեմպ';
 
   @override
@@ -4998,179 +4993,12 @@ class AppLocalizationsHy extends AppLocalizations {
       'Ընկղման ռեժիմում՝ էկրանով ներքև դնելը սկսում է, վերցնելը դադարեցնում';
 
   @override
-  String get guardTitle => 'Շեղումներից պաշտպանություն';
-
-  @override
-  String get guardSubtitle => 'Դադարեցնել շեղող հավելվածները կենտրոնանալիս';
-
-  @override
-  String get guardSwitch => 'Դադարեցնել շեղող հավելվածները';
-
-  @override
-  String get guardSwitchHint => 'Կենտրոնացման սեանսների և «Ժամանակի պահակ»-ի ժամերին';
-
-  @override
-  String get guardNeedsAccess => 'Անհրաժեշտ է մատչելիության անջատիչը. հպեք՝ միացնելու համար';
-
-  @override
-  String get guardDisclosureTitle => 'Ինչպես է աշխատում պաշտպանությունը';
-
-  @override
-  String get guardDisclosureBody =>
-      'Ձեր ընտրած հավելվածները դադարեցնելու համար Deep Focus-ն օգտագործում է Android-ի մատչելիության ծառայությունը՝ տեսնելու, թե որ հավելվածն է բաց։ Եթե «Փակել Shorts-ը և Reels-ը» միացված է, այն նաև ստուգում է՝ արդյոք էկրանին կա կարճ տեսանյութերի նվագարկիչ։\n\nԱյն չի կարդում տեքստ, չի պահում իր տեսածը և ոչինչ ոչ մի տեղ չի ուղարկում. ամեն ինչ մնում է ձեր հեռախոսում։ Այն կարող եք անջատել ցանկացած պահի Մատչելիության կարգավորումներում։';
-
-  @override
-  String get guardAgree => 'Համաձայնել և բացել կարգավորումները';
-
-  @override
-  String get guardModeGentle => 'Մեղմ';
-
-  @override
-  String get guardModeStrict => 'Խիստ';
-
-  @override
-  String get guardGentleHint => '5 վայրկյան շնչառական դադար, ապա դուք եք ընտրում';
-
-  @override
-  String get guardStrictHint =>
-      'Ընտրված հավելվածները փակ են մնում մինչև կենտրոնացման ժամանակի ավարտը';
-
-  @override
-  String get guardApps => 'Դադարեցվող հավելվածներ';
-
-  @override
-  String get guardAppsAllowed => 'Թույլատրված հավելվածներ';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count հավելված',
-      one: '$count հավելված',
-      zero: 'Դեռ ոչինչ ընտրված չէ',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Թույլատրել միայն ընտրված հավելվածները';
-
-  @override
-  String get guardAllowlistHint =>
-      'Մնացած բոլոր հավելվածները դադարեցվում են. զանգերը, կարգավորումներն ու ստեղնաշարը միշտ աշխատում են';
-
-  @override
-  String get guardShorts => 'Փակել Shorts-ը և Reels-ը';
-
-  @override
-  String get guardShortsHint =>
-      'Ցանկացած պահի, երբ պաշտպանությունը միացված է։ Ըստ հնարավորության՝ այս հավելվածները հաճախ են փոխվում';
-
-  @override
-  String get guardSchedule => 'Ժամանակի պահակ';
-
-  @override
-  String get guardScheduleHint =>
-      'Պաշտպանել նաև սահմանված օրերին և ժամերին, օրինակ՝ դպրոցում կամ աշխատանքում';
-
-  @override
-  String get guardFrom => 'Սկսած';
-
-  @override
-  String get guardTo => 'Մինչև';
-
-  @override
-  String get guardSearchApps => 'Որոնել հավելվածներ';
-
-  @override
-  String get guardNoApps => 'Հավելվածներ չգտնվեցին';
-
-  @override
-  String get guardPrivacy =>
-      'Աշխատում է միայն ձեր հեռախոսում. պաշտպանությունը տեսնում է, թե որ հավելվածն է բաց, երբեք՝ ինչ կա դրա մեջ, և ոչինչ չի ուղարկում։';
-
-  @override
-  String get guardBreathe => 'Ներշնչեք… և արտաշնչեք';
-
-  @override
-  String get guardQuestion => 'Այս հավելվածը հիմա պե՞տք է ձեզ';
-
-  @override
-  String get guardBackToFocus => 'Վերադառնալ կենտրոնացմանը';
-
-  @override
-  String get guardOpenFive => 'Բացել 5 րոպեով';
-
-  @override
-  String get guardStrictBody =>
-      'Այս հավելվածը դադարեցված է մինչև ձեր կենտրոնացման ժամանակի ավարտը։';
-
-  @override
-  String get guardShortsClosed =>
-      'Կարճ տեսանյութերը փակվում են, քանի դեռ պաշտպանությունը միացված է';
-
-  @override
-  String get faqGuardQ => 'Ինչպե՞ս կանգնեցնել շեղող հավելվածները կենտրոնանալիս';
-
-  @override
-  String get faqGuardA =>
-      'Բացեք Կենտրոնացում → ժամաչափի կարգավորումներ → Շեղումներից պաշտպանություն։ Ընտրեք հավելվածները, ապա «Մեղմ» (5 վայրկյան շնչառություն և «Այս հավելվածը հիմա պե՞տք է ձեզ» հարցը) կամ «Խիստ» (դրանք փակ են մնում)։ Այն աշխատում է կենտրոնացման սեանսների ընթացքում, իսկ «Ժամանակի պահակ»-ով՝ ձեր սահմանած օրերին և ժամերին։ «Թույլատրել միայն ընտրված հավելվածները» դադարեցնում է մնացած ամեն ինչ. զանգերը, կարգավորումներն ու ստեղնաշարը միշտ աշխատում են։ Android-ը մեկ անգամ կխնդրի ձեզ միացնել պաշտպանությունը Մատչելիության կարգավորումներում։ Այն միայն տեսնում է, թե որ հավելվածն է բաց, և ոչինչ չի ուղարկում։';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Տեղափոխվեց $name';
   }
 
   @override
   String get notesDragHint => 'Բռնեք նշումը և քաշեք տետրի վրա';
-
-  @override
-  String get guardReviewCards => 'Փոխարենը կրկնել քարտերը';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count քարտ սպասում է ձեզ',
-      one: '$count քարտ սպասում է ձեզ',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Արտակարգ՝ սեղմած պահեք 10 վայրկյան';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Շարունակեք սեղմած պահել… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Այս շաբաթ';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count դադար',
-      one: '$count դադար',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count անգամ վերադարձ կենտրոնացմանը',
-      one: '$count անգամ վերադարձ կենտրոնացմանը',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Վերանվանել բառերը';

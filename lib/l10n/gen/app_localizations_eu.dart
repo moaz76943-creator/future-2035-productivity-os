@@ -4990,11 +4990,6 @@ class AppLocalizationsEu extends AppLocalizations {
   String get focusFlowBreakStart => 'Hasi atsedena';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Hasi orain eta dena amaituko duzu $time baino lehen';
-  }
-
-  @override
   String get focusCalmPacing => 'Erritmo lasaia';
 
   @override
@@ -5017,180 +5012,12 @@ class AppLocalizationsEu extends AppLocalizations {
       'Murgiltze moduan: ahoz behera hasten da, altxatzean pausatzen da';
 
   @override
-  String get guardTitle => 'Distrakzioen babesa';
-
-  @override
-  String get guardSubtitle =>
-      'Pausatu distraitzen duten aplikazioak kontzentratzen zaren bitartean';
-
-  @override
-  String get guardSwitch => 'Pausatu distraitzen duten aplikazioak';
-
-  @override
-  String get guardSwitchHint => 'Kontzentrazio-saioetan eta zure Ordutegi-babesaren orduetan';
-
-  @override
-  String get guardNeedsAccess => 'Erabilerraztasun-etengailua behar da: sakatu aktibatzeko';
-
-  @override
-  String get guardDisclosureTitle => 'Nola funtzionatzen du babesak';
-
-  @override
-  String get guardDisclosureBody =>
-      'Zuk aukeratutako aplikazioak pausatzeko, Deep Focus-ek Androiden erabilerraztasun-zerbitzua erabiltzen du zein aplikazio dagoen irekita ikusteko. “Itxi Shorts eta Reels” aktibatuta badago, pantailan bideo laburren erreproduzigailu bat dagoen ere egiaztatzen du.\n\nEz du testurik irakurtzen, ez du ikusten duen ezer gordetzen eta ez du ezer inora bidaltzen: dena zure telefonoan geratzen da. Edonoiz desaktiba dezakezu erabilerraztasun-ezarpenetan.';
-
-  @override
-  String get guardAgree => 'Onartu eta ireki ezarpenak';
-
-  @override
-  String get guardModeGentle => 'Leuna';
-
-  @override
-  String get guardModeStrict => 'Zorrotza';
-
-  @override
-  String get guardGentleHint => 'Arnasa hartzeko 5 segundoko pausa, eta gero zuk erabakitzen duzu';
-
-  @override
-  String get guardStrictHint =>
-      'Aukeratutako aplikazioak itxita geratzen dira kontzentrazio-denbora amaitu arte';
-
-  @override
-  String get guardApps => 'Pausatzeko aplikazioak';
-
-  @override
-  String get guardAppsAllowed => 'Baimendutako aplikazioak';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count aplikazio',
-      one: 'Aplikazio 1',
-      zero: 'Oraindik ez da ezer aukeratu',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Baimendu aukeratutako aplikazioak soilik';
-
-  @override
-  String get guardAllowlistHint =>
-      'Beste aplikazio guztiak pausatu egiten dira; deiek, ezarpenek eta teklatuak beti funtzionatzen dute';
-
-  @override
-  String get guardShorts => 'Itxi Shorts eta Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Babesa aktibatuta dagoen bakoitzean. Ahal den neurrian: aplikazio hauek maiz aldatzen dira';
-
-  @override
-  String get guardSchedule => 'Ordutegi-babesa';
-
-  @override
-  String get guardScheduleHint =>
-      'Babestu baita ere ezarritako egun eta orduetan, eskolan edo lanean adibidez';
-
-  @override
-  String get guardFrom => 'Noiztik';
-
-  @override
-  String get guardTo => 'Noiz arte';
-
-  @override
-  String get guardSearchApps => 'Bilatu aplikazioak';
-
-  @override
-  String get guardNoApps => 'Ez da aplikaziorik aurkitu';
-
-  @override
-  String get guardPrivacy =>
-      'Zure telefonoan bakarrik funtzionatzen du: babesak ikusten du zein aplikazio dagoen irekita, inoiz ez barruan zer dagoen, eta ez du ezer bidaltzen.';
-
-  @override
-  String get guardBreathe => 'Hartu arnasa… eta bota';
-
-  @override
-  String get guardQuestion => 'Aplikazio hau behar duzu orain?';
-
-  @override
-  String get guardBackToFocus => 'Itzuli kontzentraziora';
-
-  @override
-  String get guardOpenFive => 'Ireki 5 minutuz';
-
-  @override
-  String get guardStrictBody =>
-      'Aplikazio hau pausatuta dago zure kontzentrazio-denbora amaitu arte.';
-
-  @override
-  String get guardShortsClosed =>
-      'Bideo laburrak itxi egiten dira babesa aktibatuta dagoen bitartean';
-
-  @override
-  String get faqGuardQ => 'Nola gelditu distraitzen duten aplikazioak kontzentratzen naizenean?';
-
-  @override
-  String get faqGuardA =>
-      'Ireki Kontzentrazioa → tenporizadorearen ezarpenak → Distrakzioen babesa. Aukeratu aplikazioak, eta gero Leuna (5 segundoko arnasa eta “Aplikazio hau behar duzu orain?” galdera) edo Zorrotza (itxita geratzen dira). Kontzentrazio-saioetan funtzionatzen du eta, Ordutegi-babesarekin, ezartzen dituzun egun eta orduetan. “Baimendu aukeratutako aplikazioak soilik” aukerak beste guztia pausatzen du; deiek, ezarpenek eta teklatuak beti funtzionatzen dute. Androidek behin eskatuko dizu babesa erabilerraztasun-ezarpenetan aktibatzeko. Zein aplikazio dagoen irekita bakarrik ikusten du eta ez du ezer bidaltzen.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$name koadernora eraman da';
   }
 
   @override
   String get notesDragHint => 'Eutsi ohar bati eta arrastatu koaderno batera';
-
-  @override
-  String get guardReviewCards => 'Errepasatu txartelak horren ordez';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count txartel zure zain',
-      one: 'Txartel 1 zure zain',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Larrialdia: eutsi 10 segundoz';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Jarraitu eusten… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Aste hau';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count pausa',
-      one: 'Pausa 1',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count aldiz itzuli zara kontzentraziora',
-      one: 'behin itzuli zara kontzentraziora',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Aldatu hitzen izena';

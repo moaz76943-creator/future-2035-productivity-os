@@ -5092,11 +5092,6 @@ class AppLocalizationsBe extends AppLocalizations {
   String get focusFlowBreakStart => 'Пачаць перапынак';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Пачніце зараз — і скончыце ўсё да $time';
-  }
-
-  @override
   String get focusCalmPacing => 'Спакойны тэмп';
 
   @override
@@ -5118,185 +5113,12 @@ class AppLocalizationsBe extends AppLocalizations {
   String get focusFlipToFocusHint => 'У рэжыме пагружэння: экранам уніз — старт, паднялі — паўза';
 
   @override
-  String get guardTitle => 'Абарона ад адцягненняў';
-
-  @override
-  String get guardSubtitle => 'Прыпыняйце праграмы, што адцягваюць, падчас фокусу';
-
-  @override
-  String get guardSwitch => 'Прыпыняць праграмы, што адцягваюць';
-
-  @override
-  String get guardSwitchHint => 'Падчас сеансаў фокусу і ў гадзіны Абароны па часе';
-
-  @override
-  String get guardNeedsAccess =>
-      'Патрэбен пераключальнік спецыяльных магчымасцей: націсніце, каб уключыць';
-
-  @override
-  String get guardDisclosureTitle => 'Як працуе абарона';
-
-  @override
-  String get guardDisclosureBody =>
-      'Каб прыпыняць выбраныя вамі праграмы, Deep Focus выкарыстоўвае службу спецыяльных магчымасцей Android і бачыць, якая праграма адкрыта. Калі ўключана «Закрываць Shorts і Reels», яна таксама правярае, ці ёсць на экране прайгравальнік кароткіх відэа.\n\nЯна не чытае ніякага тэксту, не захоўвае пабачанага і нічога нікуды не адпраўляе: усё застаецца на вашым тэлефоне. Выключыць яе можна ў любы час у наладах спецыяльных магчымасцей.';
-
-  @override
-  String get guardAgree => 'Пагадзіцца і адкрыць налады';
-
-  @override
-  String get guardModeGentle => 'Мяккі';
-
-  @override
-  String get guardModeStrict => 'Строгі';
-
-  @override
-  String get guardGentleHint => '5-секундная паўза для дыхання, потым вырашаеце вы';
-
-  @override
-  String get guardStrictHint => 'Выбраныя праграмы закрыты да канца часу фокусу';
-
-  @override
-  String get guardApps => 'Праграмы для прыпынення';
-
-  @override
-  String get guardAppsAllowed => 'Дазволеныя праграмы';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count праграмы',
-      many: '$count праграм',
-      few: '$count праграмы',
-      one: '$count праграма',
-      zero: 'Яшчэ нічога не выбрана',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Дазволіць толькі выбраныя праграмы';
-
-  @override
-  String get guardAllowlistHint =>
-      'Астатнія праграмы прыпыняюцца; званкі, налады і клавіятура працуюць заўсёды';
-
-  @override
-  String get guardShorts => 'Закрываць Shorts і Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Кожны раз, калі абарона ўключана. Без гарантый: гэтыя праграмы часта мяняюцца';
-
-  @override
-  String get guardSchedule => 'Абарона па часе';
-
-  @override
-  String get guardScheduleHint =>
-      'Таксама абараняць у выбраныя дні і гадзіны, напрыклад на вучобе ці працы';
-
-  @override
-  String get guardFrom => 'З';
-
-  @override
-  String get guardTo => 'Да';
-
-  @override
-  String get guardSearchApps => 'Пошук праграм';
-
-  @override
-  String get guardNoApps => 'Праграм не знойдзена';
-
-  @override
-  String get guardPrivacy =>
-      'Працуе толькі на вашым тэлефоне: абарона бачыць, якая праграма адкрыта, але ніколі — што ў ёй, і нічога не адпраўляе.';
-
-  @override
-  String get guardBreathe => 'Удых… і выдых';
-
-  @override
-  String get guardQuestion => 'Вам зараз патрэбна гэта праграма?';
-
-  @override
-  String get guardBackToFocus => 'Назад да фокусу';
-
-  @override
-  String get guardOpenFive => 'Адкрыць на 5 хвілін';
-
-  @override
-  String get guardStrictBody => 'Гэта праграма прыпынена да канца часу фокусу.';
-
-  @override
-  String get guardShortsClosed => 'Кароткія відэа закрываюцца, пакуль абарона ўключана';
-
-  @override
-  String get faqGuardQ => 'Як спыніць праграмы, што адцягваюць падчас фокусу?';
-
-  @override
-  String get faqGuardA =>
-      'Адкрыйце Фокус → налады таймера → Абарона ад адцягненняў. Выберыце праграмы, а потым «Мяккі» (5 секунд дыхання і пытанне «Вам зараз патрэбна гэта праграма?») або «Строгі» (яны застаюцца закрытымі). Яна працуе падчас сеансаў фокусу, а з Абаронай па часе — у выбраныя дні і гадзіны. «Дазволіць толькі выбраныя праграмы» прыпыняе ўсё іншае; званкі, налады і клавіятура працуюць заўсёды. Android адзін раз папросіць уключыць абарону ў наладах спецыяльных магчымасцей. Яна бачыць толькі, якая праграма адкрыта, і нічога не адпраўляе.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Перамешчана ў «$name»';
   }
 
   @override
   String get notesDragHint => 'Утрымлівайце нататку і перацягніце яе на блакнот';
-
-  @override
-  String get guardReviewCards => 'Лепш паўтарыць карткі';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Вас чакаюць $count карткі',
-      many: 'Вас чакаюць $count картак',
-      few: 'Вас чакаюць $count карткі',
-      one: 'Вас чакае $count картка',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Тэрмінова: утрымлівайце 10 секунд';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Утрымлівайце… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Гэты тыдзень';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count паўзы',
-      many: '$count паўз',
-      few: '$count паўзы',
-      one: '$count паўза',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'вяртання да фокусу: $count',
-      many: 'вяртанняў да фокусу: $count',
-      few: 'вяртанні да фокусу: $count',
-      one: 'вяртанне да фокусу: $count',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Перайменаваць словы';

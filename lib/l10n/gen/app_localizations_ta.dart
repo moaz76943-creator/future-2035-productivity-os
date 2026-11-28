@@ -4990,11 +4990,6 @@ class AppLocalizationsTa extends AppLocalizations {
   String get focusFlowBreakStart => 'இடைவேளையைத் தொடங்கு';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'இப்போது தொடங்கினால் அனைத்தையும் $time க்குள் முடிப்பீர்கள்';
-  }
-
-  @override
   String get focusCalmPacing => 'அமைதியான வேகம்';
 
   @override
@@ -5018,176 +5013,12 @@ class AppLocalizationsTa extends AppLocalizations {
       'ஆழ்நிலைப் பயன்முறையில்: கவிழ்த்தால் தொடங்கும், எடுத்தால் இடைநிறுத்தும்';
 
   @override
-  String get guardTitle => 'கவனச்சிதறல் காவல்';
-
-  @override
-  String get guardSubtitle => 'கவனம் செலுத்தும்போது கவனம் சிதறவைக்கும் ஆப்களை இடைநிறுத்து';
-
-  @override
-  String get guardSwitch => 'கவனம் சிதறவைக்கும் ஆப்களை இடைநிறுத்து';
-
-  @override
-  String get guardSwitchHint => 'கவன அமர்வுகளிலும் உங்கள் நேரக் காவல் மணிநேரங்களிலும்';
-
-  @override
-  String get guardNeedsAccess => 'அணுகல்தன்மை சுவிட்ச் தேவை: இயக்கத் தட்டவும்';
-
-  @override
-  String get guardDisclosureTitle => 'காவல் எப்படி வேலை செய்கிறது';
-
-  @override
-  String get guardDisclosureBody =>
-      'நீங்கள் தேர்ந்தெடுக்கும் ஆப்களை இடைநிறுத்த, எந்த ஆப் திறந்துள்ளது என்பதைக் காண Deep Focus ஆனது Android இன் அணுகல்தன்மைச் சேவையைப் பயன்படுத்துகிறது. \"Shorts, Reels ஐ மூடு\" இயக்கப்பட்டிருந்தால், திரையில் குறும்பட இயக்கி உள்ளதா என்பதையும் சரிபார்க்கும்.\n\nஇது எந்த உரையையும் படிக்காது, பார்ப்பதைச் சேமிக்காது, எங்கும் எதையும் அனுப்பாது: அனைத்தும் உங்கள் ஃபோனிலேயே இருக்கும். அணுகல்தன்மை அமைப்புகளில் எப்போது வேண்டுமானாலும் இதை முடக்கலாம்.';
-
-  @override
-  String get guardAgree => 'ஒப்புக்கொண்டு அமைப்புகளைத் திற';
-
-  @override
-  String get guardModeGentle => 'மென்மை';
-
-  @override
-  String get guardModeStrict => 'கண்டிப்பு';
-
-  @override
-  String get guardGentleHint => '5 வினாடி மூச்சு இடைவேளை, பிறகு நீங்களே தேர்வுசெய்யுங்கள்';
-
-  @override
-  String get guardStrictHint => 'கவன நேரம் முடியும் வரை தேர்ந்தெடுத்த ஆப்கள் மூடியே இருக்கும்';
-
-  @override
-  String get guardApps => 'இடைநிறுத்த வேண்டிய ஆப்கள்';
-
-  @override
-  String get guardAppsAllowed => 'அனுமதிக்கப்பட்ட ஆப்கள்';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count ஆப்கள்',
-      one: '1 ஆப்',
-      zero: 'இன்னும் எதுவும் தேர்ந்தெடுக்கப்படவில்லை',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'தேர்ந்தெடுத்த ஆப்களை மட்டும் அனுமதி';
-
-  @override
-  String get guardAllowlistHint =>
-      'மற்ற அனைத்து ஆப்களும் இடைநிறுத்தப்படும்; அழைப்புகள், அமைப்புகள், விசைப்பலகை எப்போதும் இயங்கும்';
-
-  @override
-  String get guardShorts => 'Shorts, Reels ஐ மூடு';
-
-  @override
-  String get guardShortsHint =>
-      'காவல் இயங்கும் எந்த நேரத்திலும். முடிந்தவரை: இந்த ஆப்கள் அடிக்கடி மாறுகின்றன';
-
-  @override
-  String get guardSchedule => 'நேரக் காவல்';
-
-  @override
-  String get guardScheduleHint =>
-      'பள்ளி அல்லது வேலை போன்ற அமைத்த நாட்களிலும் மணிநேரங்களிலும் காவல்';
-
-  @override
-  String get guardFrom => 'இதிலிருந்து';
-
-  @override
-  String get guardTo => 'இதுவரை';
-
-  @override
-  String get guardSearchApps => 'ஆப்களைத் தேடு';
-
-  @override
-  String get guardNoApps => 'ஆப்கள் எதுவும் கிடைக்கவில்லை';
-
-  @override
-  String get guardPrivacy =>
-      'உங்கள் ஃபோனில் மட்டுமே இயங்கும்: காவல் எந்த ஆப் திறந்துள்ளது என்பதைப் பார்க்கும், அதில் என்ன உள்ளது என்பதை ஒருபோதும் பார்க்காது, எதையும் அனுப்பாது.';
-
-  @override
-  String get guardBreathe => 'மூச்சை உள்ளிழுங்கள்… வெளியிடுங்கள்';
-
-  @override
-  String get guardQuestion => 'இந்த ஆப் இப்போது உங்களுக்குத் தேவையா?';
-
-  @override
-  String get guardBackToFocus => 'கவனத்துக்குத் திரும்பு';
-
-  @override
-  String get guardOpenFive => '5 நிமிடங்களுக்குத் திற';
-
-  @override
-  String get guardStrictBody => 'உங்கள் கவன நேரம் முடியும் வரை இந்த ஆப் இடைநிறுத்தப்பட்டுள்ளது.';
-
-  @override
-  String get guardShortsClosed => 'காவல் இயங்கும்போது குறும்படங்கள் மூடப்படும்';
-
-  @override
-  String get faqGuardQ => 'கவனம் செலுத்தும்போது கவனம் சிதறவைக்கும் ஆப்களை எப்படி நிறுத்துவது?';
-
-  @override
-  String get faqGuardA =>
-      'கவனம் → டைமர் அமைப்புகள் → கவனச்சிதறல் காவல் என்பதைத் திறக்கவும். ஆப்களைத் தேர்ந்தெடுத்து, பிறகு மென்மை (5 வினாடி மூச்சு மற்றும் \"இந்த ஆப் இப்போது உங்களுக்குத் தேவையா?\" என்ற கேள்வி) அல்லது கண்டிப்பு (அவை மூடியே இருக்கும்) என்பதைத் தேர்ந்தெடுக்கவும். இது கவன அமர்வுகளின்போதும், நேரக் காவலுடன் நீங்கள் அமைத்த நாட்களிலும் மணிநேரங்களிலும் இயங்கும். \"தேர்ந்தெடுத்த ஆப்களை மட்டும் அனுமதி\" மற்ற அனைத்தையும் இடைநிறுத்தும்; அழைப்புகள், அமைப்புகள், விசைப்பலகை எப்போதும் இயங்கும். அணுகல்தன்மை அமைப்புகளில் காவலை இயக்க Android ஒருமுறை கேட்கும். இது எந்த ஆப் திறந்துள்ளது என்பதை மட்டுமே பார்க்கும், எதையும் அனுப்பாது.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$name க்கு நகர்த்தப்பட்டது';
   }
 
   @override
   String get notesDragHint => 'குறிப்பைப் பிடித்து நோட்டுப் புத்தகத்தின் மீது இழுக்கவும்';
-
-  @override
-  String get guardReviewCards => 'பதிலாகக் கார்டுகளை மீள்பார்வை செய்';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count கார்டுகள் உங்களுக்காகக் காத்திருக்கின்றன',
-      one: '1 கார்டு உங்களுக்காகக் காத்திருக்கிறது',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'அவசரம்: 10 வினாடிகள் அழுத்திப் பிடி';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'தொடர்ந்து பிடியுங்கள்… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'இந்த வாரம்';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count இடைநிறுத்தங்கள்',
-      one: '1 இடைநிறுத்தம்',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count முறை கவனத்துக்குத் திரும்பினீர்கள்',
-      one: 'ஒருமுறை கவனத்துக்குத் திரும்பினீர்கள்',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'சொற்களை மறுபெயரிடு';

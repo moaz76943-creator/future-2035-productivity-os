@@ -4966,11 +4966,6 @@ class AppLocalizationsMn extends AppLocalizations {
   String get focusFlowBreakStart => 'Завсарлага эхлүүлэх';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Одоо эхэлбэл бүгдийг $time гэхэд дуусгана';
-  }
-
-  @override
   String get focusCalmPacing => 'Тайван хэмнэл';
 
   @override
@@ -4993,175 +4988,12 @@ class AppLocalizationsMn extends AppLocalizations {
       'Шумбалтын горимд: нүүрээр нь доош тавихад эхэлж, өргөхөд түр зогсоно';
 
   @override
-  String get guardTitle => 'Анхаарал сарниулахаас хамгаалах';
-
-  @override
-  String get guardSubtitle => 'Төвлөрөх үед анхаарал сарниулах аппыг түр зогсоох';
-
-  @override
-  String get guardSwitch => 'Анхаарал сарниулах аппыг түр зогсоох';
-
-  @override
-  String get guardSwitchHint => 'Төвлөрлийн сесс болон «Цагийн хамгаалалт»-ын цагуудад';
-
-  @override
-  String get guardNeedsAccess => 'Хүртээмжийн унтраалга шаардлагатай: асаахын тулд товшино уу';
-
-  @override
-  String get guardDisclosureTitle => 'Хамгаалалт хэрхэн ажилладаг вэ';
-
-  @override
-  String get guardDisclosureBody =>
-      'Таны сонгосон аппуудыг түр зогсоохын тулд Deep Focus аль апп нээлттэй байгааг харахаар Android-ийн хүртээмжийн үйлчилгээг ашигладаг. «Shorts ба Reels хаах» асаалттай бол дэлгэцэнд богино видео тоглуулагч байгаа эсэхийг мөн шалгана.\n\nЭнэ нь ямар ч текст уншихгүй, харсан зүйлээ хадгалахгүй, хаашаа ч юу ч илгээхгүй: бүх зүйл таны утсан дээр үлдэнэ. Та үүнийг хүссэн үедээ Хүртээмжийн тохиргооноос унтрааж болно.';
-
-  @override
-  String get guardAgree => 'Зөвшөөрч, тохиргоог нээх';
-
-  @override
-  String get guardModeGentle => 'Зөөлөн';
-
-  @override
-  String get guardModeStrict => 'Хатуу';
-
-  @override
-  String get guardGentleHint => '5 секундын амьсгалын завсар, дараа нь та өөрөө сонгоно';
-
-  @override
-  String get guardStrictHint => 'Сонгосон аппууд төвлөрлийн хугацаа дуустал хаалттай байна';
-
-  @override
-  String get guardApps => 'Түр зогсоох апп';
-
-  @override
-  String get guardAppsAllowed => 'Зөвшөөрсөн апп';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count апп',
-      one: '1 апп',
-      zero: 'Одоогоор юу ч сонгоогүй',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Зөвхөн сонгосон аппыг зөвшөөрөх';
-
-  @override
-  String get guardAllowlistHint =>
-      'Бусад бүх аппыг түр зогсооно; дуудлага, тохиргоо, гар үргэлж ажиллана';
-
-  @override
-  String get guardShorts => 'Shorts ба Reels хаах';
-
-  @override
-  String get guardShortsHint =>
-      'Хамгаалалт асаалттай үед хэзээ ч. Боломжийн хэрээр: эдгээр апп байнга өөрчлөгддөг';
-
-  @override
-  String get guardSchedule => 'Цагийн хамгаалалт';
-
-  @override
-  String get guardScheduleHint => 'Мөн сургууль, ажил гэх мэт тогтоосон өдөр, цагуудад хамгаална';
-
-  @override
-  String get guardFrom => 'Эхлэх';
-
-  @override
-  String get guardTo => 'Хүртэл';
-
-  @override
-  String get guardSearchApps => 'Апп хайх';
-
-  @override
-  String get guardNoApps => 'Апп олдсонгүй';
-
-  @override
-  String get guardPrivacy =>
-      'Зөвхөн таны утсан дээр ажиллана: хамгаалалт аль апп нээлттэй байгааг хардаг, дотор нь юу байгааг хэзээ ч харахгүй, юу ч илгээхгүй.';
-
-  @override
-  String get guardBreathe => 'Амьсгаа аваад… гаргаарай';
-
-  @override
-  String get guardQuestion => 'Танд энэ апп одоо хэрэгтэй юу?';
-
-  @override
-  String get guardBackToFocus => 'Төвлөрөлд буцах';
-
-  @override
-  String get guardOpenFive => '5 минутаар нээх';
-
-  @override
-  String get guardStrictBody => 'Энэ аппыг таны төвлөрлийн хугацаа дуустал түр зогсоосон.';
-
-  @override
-  String get guardShortsClosed => 'Хамгаалалт асаалттай үед богино видео хаагдана';
-
-  @override
-  String get faqGuardQ => 'Төвлөрөх үед анхаарал сарниулах аппыг хэрхэн зогсоох вэ?';
-
-  @override
-  String get faqGuardA =>
-      'Төвлөрөл → таймерын тохиргоо → Анхаарал сарниулахаас хамгаалах-ыг нээнэ үү. Аппуудаа сонгоод «Зөөлөн» (5 секундын амьсгал ба «Танд энэ апп одоо хэрэгтэй юу?» асуулт) эсвэл «Хатуу» (хаалттай хэвээр) горимыг сонгоно. Энэ нь төвлөрлийн сессийн үеэр, мөн «Цагийн хамгаалалт»-тай бол таны тогтоосон өдөр, цагуудад ажиллана. «Зөвхөн сонгосон аппыг зөвшөөрөх» бусад бүгдийг түр зогсооно; дуудлага, тохиргоо, гар үргэлж ажиллана. Android танаас хамгаалалтыг Хүртээмжийн тохиргоонд нэг удаа асаахыг хүснэ. Энэ нь зөвхөн аль апп нээлттэй байгааг харж, юу ч илгээхгүй.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$name руу зөөлөө';
   }
 
   @override
   String get notesDragHint => 'Тэмдэглэлийг бариад дэвтэр рүү чирнэ үү';
-
-  @override
-  String get guardReviewCards => 'Оронд нь карт давтах';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count карт таныг хүлээж байна',
-      one: '1 карт таныг хүлээж байна',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Яаралтай: 10 секунд дарж байна уу';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Дарсаар байна уу… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Энэ долоо хоног';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count удаа зогсоосон',
-      one: '1 удаа зогсоосон',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'төвлөрөлд $count удаа буцсан',
-      one: 'төвлөрөлд нэг удаа буцсан',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Үгийг өөрчлөх';

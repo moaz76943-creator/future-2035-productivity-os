@@ -5055,11 +5055,6 @@ class AppLocalizationsPl extends AppLocalizations {
   String get focusFlowBreakStart => 'Zacznij przerwę';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Zacznij teraz, a skończysz wszystko do $time';
-  }
-
-  @override
   String get focusCalmPacing => 'Spokojne tempo';
 
   @override
@@ -5082,183 +5077,12 @@ class AppLocalizationsPl extends AppLocalizations {
       'W trybie immersyjnym: ekranem w dół startuje, podniesienie wstrzymuje';
 
   @override
-  String get guardTitle => 'Ochrona przed rozpraszaczami';
-
-  @override
-  String get guardSubtitle => 'Wstrzymuj rozpraszające aplikacje podczas skupienia';
-
-  @override
-  String get guardSwitch => 'Wstrzymuj rozpraszające aplikacje';
-
-  @override
-  String get guardSwitchHint => 'Podczas sesji skupienia i w godzinach Strażnika czasu';
-
-  @override
-  String get guardNeedsAccess => 'Wymaga przełącznika ułatwień dostępu: dotknij, aby go włączyć';
-
-  @override
-  String get guardDisclosureTitle => 'Jak działa ochrona';
-
-  @override
-  String get guardDisclosureBody =>
-      'Aby wstrzymywać wybrane aplikacje, Deep Focus korzysta z usługi ułatwień dostępu Androida i widzi, która aplikacja jest otwarta. Przy włączonej opcji „Zamykaj Shorts i Reels” sprawdza też, czy na ekranie jest odtwarzacz krótkich filmów.\n\nNie czyta tekstu, nie zapisuje niczego, co widzi, i nic nie wysyła: wszystko zostaje na Twoim telefonie. Możesz ją wyłączyć w każdej chwili w ustawieniach ułatwień dostępu.';
-
-  @override
-  String get guardAgree => 'Zgadzam się, otwórz ustawienia';
-
-  @override
-  String get guardModeGentle => 'Łagodna';
-
-  @override
-  String get guardModeStrict => 'Ścisła';
-
-  @override
-  String get guardGentleHint => '5 sekund oddechu, potem Ty decydujesz';
-
-  @override
-  String get guardStrictHint => 'Wybrane aplikacje są zamknięte do końca skupienia';
-
-  @override
-  String get guardApps => 'Aplikacje do wstrzymania';
-
-  @override
-  String get guardAppsAllowed => 'Dozwolone aplikacje';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count aplikacji',
-      many: '$count aplikacji',
-      few: '$count aplikacje',
-      one: '1 aplikacja',
-      zero: 'Jeszcze nie wybrano',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Zezwalaj tylko na wybrane aplikacje';
-
-  @override
-  String get guardAllowlistHint =>
-      'Wszystkie inne aplikacje są wstrzymane; połączenia, ustawienia i klawiatura działają zawsze';
-
-  @override
-  String get guardShorts => 'Zamykaj Shorts i Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Zawsze, gdy ochrona jest włączona. Bez gwarancji: te aplikacje często się zmieniają';
-
-  @override
-  String get guardSchedule => 'Strażnik czasu';
-
-  @override
-  String get guardScheduleHint => 'Chroń też w wybrane dni i godziny, np. w szkole lub w pracy';
-
-  @override
-  String get guardFrom => 'Od';
-
-  @override
-  String get guardTo => 'Do';
-
-  @override
-  String get guardSearchApps => 'Szukaj aplikacji';
-
-  @override
-  String get guardNoApps => 'Nie znaleziono aplikacji';
-
-  @override
-  String get guardPrivacy =>
-      'Działa tylko na Twoim telefonie: ochrona widzi, która aplikacja jest otwarta, nigdy jej zawartości, i nic nie wysyła.';
-
-  @override
-  String get guardBreathe => 'Wdech… i wydech';
-
-  @override
-  String get guardQuestion => 'Czy potrzebujesz teraz tej aplikacji?';
-
-  @override
-  String get guardBackToFocus => 'Wróć do skupienia';
-
-  @override
-  String get guardOpenFive => 'Otwórz na 5 minut';
-
-  @override
-  String get guardStrictBody => 'Ta aplikacja jest wstrzymana do końca Twojego skupienia.';
-
-  @override
-  String get guardShortsClosed => 'Krótkie filmy są zamknięte, dopóki ochrona jest włączona';
-
-  @override
-  String get faqGuardQ => 'Jak zatrzymać rozpraszające aplikacje podczas skupienia?';
-
-  @override
-  String get faqGuardA =>
-      'Otwórz Skupienie → ustawienia minutnika → Ochrona przed rozpraszaczami. Wybierz aplikacje, a potem tryb Łagodny (5 sekund oddechu i pytanie „Czy potrzebujesz teraz tej aplikacji?”) lub Ścisły (zostają zamknięte). Działa podczas sesji skupienia, a ze Strażnikiem czasu w wybrane dni i godziny. „Zezwalaj tylko na wybrane aplikacje” wstrzymuje wszystko inne; połączenia, ustawienia i klawiatura działają zawsze. Android raz poprosi o włączenie ochrony w ustawieniach ułatwień dostępu. Widzi tylko, która aplikacja jest otwarta, i nic nie wysyła.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Przeniesiono do: $name';
   }
 
   @override
   String get notesDragHint => 'Przytrzymaj notatkę i przeciągnij ją na notes';
-
-  @override
-  String get guardReviewCards => 'Zamiast tego powtórz fiszki';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Czeka na Ciebie $count fiszki',
-      many: 'Czeka na Ciebie $count fiszek',
-      few: 'Czekają na Ciebie $count fiszki',
-      one: 'Czeka na Ciebie 1 fiszka',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Awaryjnie: przytrzymaj 10 sekund';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Trzymaj dalej… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Ten tydzień';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count pauzy',
-      many: '$count pauz',
-      few: '$count pauzy',
-      one: '1 pauza',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count powrotu do skupienia',
-      many: '$count powrotów do skupienia',
-      few: '$count powroty do skupienia',
-      one: '1 powrót do skupienia',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Zmień nazwy słów';

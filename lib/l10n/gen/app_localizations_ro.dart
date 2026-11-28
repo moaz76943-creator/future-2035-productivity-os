@@ -5042,11 +5042,6 @@ class AppLocalizationsRo extends AppLocalizations {
   String get focusFlowBreakStart => 'Începe pauza';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Dacă începi acum, termini tot până la $time';
-  }
-
-  @override
   String get focusCalmPacing => 'Ritm liniștit';
 
   @override
@@ -5069,181 +5064,12 @@ class AppLocalizationsRo extends AppLocalizations {
       'În modul imersiv: cu ecranul în jos pornește, ridicarea telefonului pune pe pauză';
 
   @override
-  String get guardTitle => 'Paznic anti-distragere';
-
-  @override
-  String get guardSubtitle => 'Pune pe pauză aplicațiile care te distrag cât te concentrezi';
-
-  @override
-  String get guardSwitch => 'Pune pe pauză aplicațiile care distrag';
-
-  @override
-  String get guardSwitchHint =>
-      'În timpul sesiunilor de concentrare și al orelor tale de Paznic orar';
-
-  @override
-  String get guardNeedsAccess => 'Necesită comutatorul de accesibilitate: atinge ca să-l activezi';
-
-  @override
-  String get guardDisclosureTitle => 'Cum funcționează paznicul';
-
-  @override
-  String get guardDisclosureBody =>
-      'Ca să pună pe pauză aplicațiile alese, Deep Focus folosește serviciul de accesibilitate Android pentru a vedea ce aplicație este deschisă. Cu „Închide Shorts și Reels” activat, verifică și dacă pe ecran este un player de videoclipuri scurte.\n\nNu citește niciun text, nu păstrează nimic din ce vede și nu trimite nimic nicăieri: totul rămâne pe telefonul tău. Îl poți opri oricând din setările de accesibilitate.';
-
-  @override
-  String get guardAgree => 'Sunt de acord și deschide setările';
-
-  @override
-  String get guardModeGentle => 'Blând';
-
-  @override
-  String get guardModeStrict => 'Strict';
-
-  @override
-  String get guardGentleHint => 'O pauză de respirație de 5 secunde, apoi alegi tu';
-
-  @override
-  String get guardStrictHint => 'Aplicațiile alese rămân închise până la finalul concentrării';
-
-  @override
-  String get guardApps => 'Aplicații de pus pe pauză';
-
-  @override
-  String get guardAppsAllowed => 'Aplicații permise';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count de aplicații',
-      few: '$count aplicații',
-      one: '1 aplicație',
-      zero: 'Încă nimic ales',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Permite doar aplicațiile alese';
-
-  @override
-  String get guardAllowlistHint =>
-      'Toate celelalte aplicații sunt puse pe pauză; apelurile, setările și tastatura funcționează mereu';
-
-  @override
-  String get guardShorts => 'Închide Shorts și Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Oricând paznicul e activ. Pe cât posibil: aceste aplicații se schimbă des';
-
-  @override
-  String get guardSchedule => 'Paznic orar';
-
-  @override
-  String get guardScheduleHint =>
-      'Păzește și în anumite zile și ore, cum ar fi la școală sau la muncă';
-
-  @override
-  String get guardFrom => 'De la';
-
-  @override
-  String get guardTo => 'Până la';
-
-  @override
-  String get guardSearchApps => 'Caută aplicații';
-
-  @override
-  String get guardNoApps => 'Nicio aplicație găsită';
-
-  @override
-  String get guardPrivacy =>
-      'Funcționează doar pe telefonul tău: paznicul vede ce aplicație e deschisă, niciodată ce conține, și nu trimite nimic.';
-
-  @override
-  String get guardBreathe => 'Inspiră… și expiră';
-
-  @override
-  String get guardQuestion => 'Ai nevoie de această aplicație acum?';
-
-  @override
-  String get guardBackToFocus => 'Înapoi la concentrare';
-
-  @override
-  String get guardOpenFive => 'Deschide pentru 5 minute';
-
-  @override
-  String get guardStrictBody => 'Această aplicație e pe pauză până la finalul concentrării.';
-
-  @override
-  String get guardShortsClosed => 'Videoclipurile scurte sunt închise cât paznicul e activ';
-
-  @override
-  String get faqGuardQ => 'Cum opresc aplicațiile care mă distrag când mă concentrez?';
-
-  @override
-  String get faqGuardA =>
-      'Deschide Concentrare → setările cronometrului → Paznic anti-distragere. Alege aplicațiile, apoi Blând (5 secunde de respirație și întrebarea „Ai nevoie de această aplicație acum?”) sau Strict (rămân închise). Funcționează în timpul sesiunilor de concentrare și, cu Paznicul orar, în zilele și orele pe care le setezi. „Permite doar aplicațiile alese” pune pe pauză tot restul; apelurile, setările și tastatura funcționează mereu. Android îți cere o singură dată să activezi paznicul din setările de accesibilitate. Vede doar ce aplicație e deschisă și nu trimite nimic.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Mutată în $name';
   }
 
   @override
   String get notesDragHint => 'Ține apăsat pe o notiță și trage-o pe un carnet';
-
-  @override
-  String get guardReviewCards => 'Recapitulează cartonașe în schimb';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count de cartonașe te așteaptă',
-      few: '$count cartonașe te așteaptă',
-      one: '1 cartonaș te așteaptă',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Urgență: ține apăsat 10 secunde';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Ține apăsat în continuare… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Săptămâna aceasta';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count de pauze',
-      few: '$count pauze',
-      one: '1 pauză',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'înapoi la concentrare de $count de ori',
-      few: 'înapoi la concentrare de $count ori',
-      one: 'înapoi la concentrare o dată',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Redenumește cuvinte';

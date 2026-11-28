@@ -4975,11 +4975,6 @@ class AppLocalizationsDe extends AppLocalizations {
   String get focusFlowBreakStart => 'Pause starten';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Fang jetzt an, dann bist du um $time mit allem fertig';
-  }
-
-  @override
   String get focusCalmPacing => 'Ruhiges Tempo';
 
   @override
@@ -5002,177 +4997,12 @@ class AppLocalizationsDe extends AppLocalizations {
       'Im immersiven Modus: Display nach unten startet, Hochnehmen pausiert';
 
   @override
-  String get guardTitle => 'Ablenkungsschutz';
-
-  @override
-  String get guardSubtitle => 'Ablenkende Apps pausieren, während du dich konzentrierst';
-
-  @override
-  String get guardSwitch => 'Ablenkende Apps pausieren';
-
-  @override
-  String get guardSwitchHint => 'Während Fokussitzungen und deiner Zeitschutz-Stunden';
-
-  @override
-  String get guardNeedsAccess =>
-      'Braucht den Bedienungshilfen-Schalter: Tippe, um ihn einzuschalten';
-
-  @override
-  String get guardDisclosureTitle => 'So funktioniert der Schutz';
-
-  @override
-  String get guardDisclosureBody =>
-      'Um die Apps zu pausieren, die du wählst, nutzt Deep Focus den Bedienungshilfendienst von Android, um zu sehen, welche App geöffnet ist. Mit „Shorts und Reels schließen“ prüft er außerdem, ob ein Kurzvideo-Player auf dem Bildschirm ist.\n\nEr liest keinen Text, speichert nichts von dem, was er sieht, und sendet nichts: Alles bleibt auf deinem Telefon. Du kannst ihn jederzeit in den Einstellungen für Bedienungshilfen ausschalten.';
-
-  @override
-  String get guardAgree => 'Zustimmen und Einstellungen öffnen';
-
-  @override
-  String get guardModeGentle => 'Sanft';
-
-  @override
-  String get guardModeStrict => 'Streng';
-
-  @override
-  String get guardGentleHint => 'Eine 5-sekündige Atempause, dann entscheidest du';
-
-  @override
-  String get guardStrictHint => 'Gewählte Apps bleiben geschlossen, bis die Fokuszeit endet';
-
-  @override
-  String get guardApps => 'Zu pausierende Apps';
-
-  @override
-  String get guardAppsAllowed => 'Erlaubte Apps';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count Apps',
-      one: '1 App',
-      zero: 'Noch keine gewählt',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Nur gewählte Apps erlauben';
-
-  @override
-  String get guardAllowlistHint =>
-      'Alle anderen Apps werden pausiert; Anrufe, Einstellungen und Tastatur funktionieren immer';
-
-  @override
-  String get guardShorts => 'Shorts und Reels schließen';
-
-  @override
-  String get guardShortsHint =>
-      'Immer, wenn der Schutz an ist. Ohne Gewähr: Diese Apps ändern sich oft';
-
-  @override
-  String get guardSchedule => 'Zeitschutz';
-
-  @override
-  String get guardScheduleHint =>
-      'Auch an festen Tagen und Stunden schützen, etwa für Schule oder Arbeit';
-
-  @override
-  String get guardFrom => 'Von';
-
-  @override
-  String get guardTo => 'Bis';
-
-  @override
-  String get guardSearchApps => 'Apps suchen';
-
-  @override
-  String get guardNoApps => 'Keine Apps gefunden';
-
-  @override
-  String get guardPrivacy =>
-      'Läuft nur auf deinem Telefon: Der Schutz sieht, welche App geöffnet ist, nie ihren Inhalt, und sendet nichts.';
-
-  @override
-  String get guardBreathe => 'Einatmen… und ausatmen';
-
-  @override
-  String get guardQuestion => 'Brauchst du diese App gerade?';
-
-  @override
-  String get guardBackToFocus => 'Zurück zum Fokus';
-
-  @override
-  String get guardOpenFive => '5 Minuten öffnen';
-
-  @override
-  String get guardStrictBody => 'Diese App ist pausiert, bis deine Fokuszeit endet.';
-
-  @override
-  String get guardShortsClosed => 'Kurzvideos sind geschlossen, solange der Schutz an ist';
-
-  @override
-  String get faqGuardQ => 'Wie stoppe ich ablenkende Apps, während ich mich konzentriere?';
-
-  @override
-  String get faqGuardA =>
-      'Öffne Fokus → die Timer-Einstellungen → Ablenkungsschutz. Wähle die Apps, dann Sanft (5 Sekunden Atmen und die Frage „Brauchst du diese App gerade?“) oder Streng (sie bleiben geschlossen). Er wirkt während Fokussitzungen und mit Zeitschutz an den Tagen und Stunden, die du festlegst. „Nur gewählte Apps erlauben“ pausiert alles andere; Anrufe, Einstellungen und Tastatur funktionieren immer. Android fragt einmal, ob du den Schutz in den Bedienungshilfen einschaltest. Er sieht nur, welche App geöffnet ist, und sendet nichts.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Verschoben nach $name';
   }
 
   @override
   String get notesDragHint => 'Halte eine Notiz gedrückt und ziehe sie auf ein Notizbuch';
-
-  @override
-  String get guardReviewCards => 'Stattdessen Karten lernen';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count Karten warten auf dich',
-      one: '1 Karte wartet auf dich',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Notfall: 10 Sekunden halten';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Weiter halten… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Diese Woche';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count Pausen',
-      one: '1 Pause',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count-mal zurück zum Fokus',
-      one: 'einmal zurück zum Fokus',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Wörter umbenennen';

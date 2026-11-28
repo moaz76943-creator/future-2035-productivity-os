@@ -4953,11 +4953,6 @@ class AppLocalizationsNe extends AppLocalizations {
   String get focusFlowBreakStart => 'विश्राम सुरु गर्नुहोस्';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'अहिले सुरु गर्नुभयो भने $time सम्म सबै सक्नुहुन्छ';
-  }
-
-  @override
   String get focusCalmPacing => 'शान्त गति';
 
   @override
@@ -4979,175 +4974,12 @@ class AppLocalizationsNe extends AppLocalizations {
   String get focusFlipToFocusHint => 'तल्लीन मोडमा: घोप्टो पार्दा सुरु हुन्छ, उठाउँदा रोकिन्छ';
 
   @override
-  String get guardTitle => 'ध्यान भङ्ग सुरक्षा';
-
-  @override
-  String get guardSubtitle => 'ध्यान दिँदा ध्यान भङ्ग गर्ने एपहरू रोक्नुहोस्';
-
-  @override
-  String get guardSwitch => 'ध्यान भङ्ग गर्ने एपहरू रोक्नुहोस्';
-
-  @override
-  String get guardSwitchHint => 'ध्यान सत्रहरू र तपाईंको समय सुरक्षाका घण्टाहरूमा';
-
-  @override
-  String get guardNeedsAccess => 'पहुँचयोग्यता स्विच चाहिन्छ: खोल्न ट्याप गर्नुहोस्';
-
-  @override
-  String get guardDisclosureTitle => 'सुरक्षाले कसरी काम गर्छ';
-
-  @override
-  String get guardDisclosureBody =>
-      'तपाईंले छानेका एपहरू रोक्न, कुन एप खुला छ हेर्न Deep Focus ले Android को पहुँचयोग्यता सेवा प्रयोग गर्छ। \"Shorts र Reels बन्द गर्नुहोस्\" खुला भएमा, स्क्रिनमा छोटो भिडियो प्लेयर छ कि छैन भनेर पनि जाँच्छ।\n\nयसले कुनै पाठ पढ्दैन, देखेको केही भण्डारण गर्दैन र कतै केही पठाउँदैन: सबै कुरा तपाईंको फोनमै रहन्छ। तपाईं पहुँचयोग्यता सेटिङमा यसलाई जुनसुकै बेला बन्द गर्न सक्नुहुन्छ।';
-
-  @override
-  String get guardAgree => 'सहमत भएर सेटिङ खोल्नुहोस्';
-
-  @override
-  String get guardModeGentle => 'कोमल';
-
-  @override
-  String get guardModeStrict => 'कडा';
-
-  @override
-  String get guardGentleHint => '5 सेकेन्डको सास फेर्ने विराम, त्यसपछि तपाईं छान्नुहोस्';
-
-  @override
-  String get guardStrictHint => 'ध्यानको समय नसकिएसम्म छानिएका एपहरू बन्द रहन्छन्';
-
-  @override
-  String get guardApps => 'रोक्ने एपहरू';
-
-  @override
-  String get guardAppsAllowed => 'अनुमति दिइएका एपहरू';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count एप',
-      one: '1 एप',
-      zero: 'अहिलेसम्म केही छानिएको छैन',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'छानिएका एपहरूलाई मात्र अनुमति दिनुहोस्';
-
-  @override
-  String get guardAllowlistHint => 'अरू हरेक एप रोकिन्छ; कल, सेटिङ र किबोर्ड सधैं चल्छन्';
-
-  @override
-  String get guardShorts => 'Shorts र Reels बन्द गर्नुहोस्';
-
-  @override
-  String get guardShortsHint =>
-      'सुरक्षा खुला भएको जुनसुकै बेला। सक्दो प्रयास: यी एपहरू बारम्बार बदलिन्छन्';
-
-  @override
-  String get guardSchedule => 'समय सुरक्षा';
-
-  @override
-  String get guardScheduleHint =>
-      'विद्यालय वा कामजस्ता तोकिएका दिन र घण्टामा पनि सुरक्षा गर्नुहोस्';
-
-  @override
-  String get guardFrom => 'देखि';
-
-  @override
-  String get guardTo => 'सम्म';
-
-  @override
-  String get guardSearchApps => 'एपहरू खोज्नुहोस्';
-
-  @override
-  String get guardNoApps => 'कुनै एप फेला परेन';
-
-  @override
-  String get guardPrivacy =>
-      'तपाईंको फोनमा मात्र काम गर्छ: सुरक्षाले कुन एप खुला छ हेर्छ, त्यसभित्र के छ कहिल्यै होइन, र केही पठाउँदैन।';
-
-  @override
-  String get guardBreathe => 'सास भित्र… र बाहिर';
-
-  @override
-  String get guardQuestion => 'के तपाईंलाई अहिले यो एप चाहिन्छ?';
-
-  @override
-  String get guardBackToFocus => 'ध्यानमा फर्कनुहोस्';
-
-  @override
-  String get guardOpenFive => '5 मिनेटका लागि खोल्नुहोस्';
-
-  @override
-  String get guardStrictBody => 'तपाईंको ध्यान समय नसकिएसम्म यो एप रोकिएको छ।';
-
-  @override
-  String get guardShortsClosed => 'सुरक्षा खुला हुँदा छोटा भिडियोहरू बन्द गरिन्छन्';
-
-  @override
-  String get faqGuardQ => 'ध्यान दिँदा ध्यान भङ्ग गर्ने एपहरू कसरी रोक्ने?';
-
-  @override
-  String get faqGuardA =>
-      'ध्यान → टाइमर सेटिङ → ध्यान भङ्ग सुरक्षा खोल्नुहोस्। एपहरू छान्नुहोस्, त्यसपछि कोमल (5 सेकेन्डको सास र \"के तपाईंलाई अहिले यो एप चाहिन्छ?\" भन्ने प्रश्न) वा कडा (तिनीहरू बन्द रहन्छन्)। यो ध्यान सत्रहरूमा र, समय सुरक्षासँग, तपाईंले सेट गरेका दिन र घण्टामा काम गर्छ। \"छानिएका एपहरूलाई मात्र अनुमति दिनुहोस्\" ले अरू सबै रोक्छ; कल, सेटिङ र किबोर्ड सधैं चल्छन्। Android ले पहुँचयोग्यता सेटिङमा सुरक्षा खोल्न तपाईंलाई एक पटक सोध्छ। यसले कुन एप खुला छ भन्ने मात्र हेर्छ र केही पठाउँदैन।';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$name मा सारियो';
   }
 
   @override
   String get notesDragHint => 'टिपोट समातेर नोटबुकमाथि तान्नुहोस्';
-
-  @override
-  String get guardReviewCards => 'बरु कार्डहरू पुनरावलोकन गर्नुहोस्';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count कार्ड तपाईंलाई पर्खिरहेका छन्',
-      one: '1 कार्ड तपाईंलाई पर्खिरहेको छ',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'आपत्कालीन: 10 सेकेन्ड थिचिराख्नुहोस्';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'थिचिराख्नुहोस्… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'यो हप्ता';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count विराम',
-      one: '1 विराम',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count पटक ध्यानमा फर्किनुभयो',
-      one: 'एक पटक ध्यानमा फर्किनुभयो',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'शब्दहरूको नाम बदल्नुहोस्';

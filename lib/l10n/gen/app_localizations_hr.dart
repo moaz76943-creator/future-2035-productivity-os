@@ -5032,11 +5032,6 @@ class AppLocalizationsHr extends AppLocalizations {
   String get focusFlowBreakStart => 'Pokreni pauzu';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Ako počneš sada, sve ćeš završiti do $time';
-  }
-
-  @override
   String get focusCalmPacing => 'Miran tempo';
 
   @override
@@ -5059,179 +5054,12 @@ class AppLocalizationsHr extends AppLocalizations {
       'U uronjenom načinu: zaslon prema dolje pokreće, podizanje pauzira';
 
   @override
-  String get guardTitle => 'Čuvar od ometanja';
-
-  @override
-  String get guardSubtitle => 'Pauziraj aplikacije koje ometaju dok se fokusiraš';
-
-  @override
-  String get guardSwitch => 'Pauziraj aplikacije koje ometaju';
-
-  @override
-  String get guardSwitchHint => 'Tijekom sesija fokusa i tvojih sati Vremenskog čuvara';
-
-  @override
-  String get guardNeedsAccess => 'Treba prekidač pristupačnosti: dodirni da ga uključiš';
-
-  @override
-  String get guardDisclosureTitle => 'Kako čuvar radi';
-
-  @override
-  String get guardDisclosureBody =>
-      'Kako bi pauzirao aplikacije koje odabereš, Deep Focus koristi Androidovu uslugu pristupačnosti da vidi koja je aplikacija otvorena. Uz uključeno „Zatvori Shorts i Reels” provjerava i je li na zaslonu reproduktor kratkih videozapisa.\n\nNe čita tekst, ne sprema ništa od onoga što vidi i ništa nikamo ne šalje: sve ostaje na tvom telefonu. Možeš ga bilo kada isključiti u postavkama pristupačnosti.';
-
-  @override
-  String get guardAgree => 'Slažem se i otvori postavke';
-
-  @override
-  String get guardModeGentle => 'Blago';
-
-  @override
-  String get guardModeStrict => 'Strogo';
-
-  @override
-  String get guardGentleHint => 'Pauza za disanje od 5 sekundi, a zatim ti biraš';
-
-  @override
-  String get guardStrictHint => 'Odabrane aplikacije ostaju zatvorene do kraja vremena fokusa';
-
-  @override
-  String get guardApps => 'Aplikacije za pauziranje';
-
-  @override
-  String get guardAppsAllowed => 'Dopuštene aplikacije';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count aplikacija',
-      few: '$count aplikacije',
-      one: '$count aplikacija',
-      zero: 'Još ništa nije odabrano',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Dopusti samo odabrane aplikacije';
-
-  @override
-  String get guardAllowlistHint =>
-      'Sve ostale aplikacije se pauziraju; pozivi, postavke i tipkovnica uvijek rade';
-
-  @override
-  String get guardShorts => 'Zatvori Shorts i Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Kad god je čuvar uključen. Koliko je moguće: ove se aplikacije često mijenjaju';
-
-  @override
-  String get guardSchedule => 'Vremenski čuvar';
-
-  @override
-  String get guardScheduleHint => 'Čuvaj i u određene dane i sate, npr. u školi ili na poslu';
-
-  @override
-  String get guardFrom => 'Od';
-
-  @override
-  String get guardTo => 'Do';
-
-  @override
-  String get guardSearchApps => 'Pretraži aplikacije';
-
-  @override
-  String get guardNoApps => 'Nije pronađena nijedna aplikacija';
-
-  @override
-  String get guardPrivacy =>
-      'Radi samo na tvom telefonu: čuvar vidi koja je aplikacija otvorena, nikad što je u njoj, i ništa ne šalje.';
-
-  @override
-  String get guardBreathe => 'Udahni… i izdahni';
-
-  @override
-  String get guardQuestion => 'Treba li ti ova aplikacija sada?';
-
-  @override
-  String get guardBackToFocus => 'Natrag na fokus';
-
-  @override
-  String get guardOpenFive => 'Otvori na 5 minuta';
-
-  @override
-  String get guardStrictBody => 'Ova je aplikacija pauzirana do kraja tvog vremena fokusa.';
-
-  @override
-  String get guardShortsClosed => 'Kratki videozapisi zatvaraju se dok je čuvar uključen';
-
-  @override
-  String get faqGuardQ => 'Kako zaustaviti aplikacije koje me ometaju dok se fokusiram?';
-
-  @override
-  String get faqGuardA =>
-      'Otvori Fokus → postavke mjerača → Čuvar od ometanja. Odaberi aplikacije, zatim Blago (5 sekundi disanja i pitanje „Treba li ti ova aplikacija sada?”) ili Strogo (ostaju zatvorene). Radi tijekom sesija fokusa i, uz Vremenskog čuvara, u dane i sate koje postaviš. „Dopusti samo odabrane aplikacije” pauzira sve ostalo; pozivi, postavke i tipkovnica uvijek rade. Android te jednom zatraži da uključiš čuvara u postavkama pristupačnosti. Vidi samo koja je aplikacija otvorena i ništa ne šalje.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Premješteno u $name';
   }
 
   @override
   String get notesDragHint => 'Drži bilješku i povuci je na bilježnicu';
-
-  @override
-  String get guardReviewCards => 'Radije ponovi kartice';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Čeka te $count kartica',
-      few: 'Čekaju te $count kartice',
-      one: 'Čeka te $count kartica',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Hitno: drži 10 sekundi';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Nastavi držati… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Ovaj tjedan';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count pauza',
-      few: '$count pauze',
-      one: '$count pauza',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count puta natrag na fokus',
-      few: '$count puta natrag na fokus',
-      one: '$count put natrag na fokus',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Preimenuj riječi';

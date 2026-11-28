@@ -4960,11 +4960,6 @@ class AppLocalizationsAz extends AppLocalizations {
   String get focusFlowBreakStart => 'Fasiləyə başla';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'İndi başlayın və hər şeyi saat $time qədər bitirəcəksiniz';
-  }
-
-  @override
   String get focusCalmPacing => 'Sakit temp';
 
   @override
@@ -4986,174 +4981,12 @@ class AppLocalizationsAz extends AppLocalizations {
   String get focusFlipToFocusHint => 'Dalma rejimində: üzü aşağı başladır, qaldırmaq dayandırır';
 
   @override
-  String get guardTitle => 'Diqqət yayındırıcılardan qoruma';
-
-  @override
-  String get guardSubtitle => 'Fokuslanarkən diqqəti yayındıran tətbiqləri dayandırın';
-
-  @override
-  String get guardSwitch => 'Diqqəti yayındıran tətbiqləri dayandır';
-
-  @override
-  String get guardSwitchHint => 'Fokus sessiyaları və Vaxt qoruması saatlarında';
-
-  @override
-  String get guardNeedsAccess => 'Əlçatanlıq açarı lazımdır: aktiv etmək üçün toxunun';
-
-  @override
-  String get guardDisclosureTitle => 'Qoruma necə işləyir';
-
-  @override
-  String get guardDisclosureBody =>
-      'Seçdiyiniz tətbiqləri dayandırmaq üçün Deep Focus hansı tətbiqin açıq olduğunu görmək məqsədilə Android-in əlçatanlıq xidmətindən istifadə edir. “Shorts və Reels-i bağla” aktiv olduqda, ekranda qısa video pleyerinin olub-olmadığını da yoxlayır.\n\nO, heç bir mətn oxumur, gördüyü heç nəyi saxlamır və heç yerə heç nə göndərmir: hər şey telefonunuzda qalır. Onu istənilən vaxt Əlçatanlıq ayarlarında deaktiv edə bilərsiniz.';
-
-  @override
-  String get guardAgree => 'Razılaş və ayarları aç';
-
-  @override
-  String get guardModeGentle => 'Yumşaq';
-
-  @override
-  String get guardModeStrict => 'Sərt';
-
-  @override
-  String get guardGentleHint => '5 saniyəlik nəfəs fasiləsi, sonra siz seçirsiniz';
-
-  @override
-  String get guardStrictHint => 'Seçilmiş tətbiqlər fokus vaxtı bitənə qədər bağlı qalır';
-
-  @override
-  String get guardApps => 'Dayandırılacaq tətbiqlər';
-
-  @override
-  String get guardAppsAllowed => 'İcazə verilən tətbiqlər';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count tətbiq',
-      one: '1 tətbiq',
-      zero: 'Hələ heç nə seçilməyib',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Yalnız seçilmiş tətbiqlərə icazə ver';
-
-  @override
-  String get guardAllowlistHint =>
-      'Bütün digər tətbiqlər dayandırılır; zənglər, ayarlar və klaviatura həmişə işləyir';
-
-  @override
-  String get guardShorts => 'Shorts və Reels-i bağla';
-
-  @override
-  String get guardShortsHint => 'Qoruma aktiv olduqca. Mümkün qədər: bu tətbiqlər tez-tez dəyişir';
-
-  @override
-  String get guardSchedule => 'Vaxt qoruması';
-
-  @override
-  String get guardScheduleHint => 'Məktəb və ya iş kimi təyin edilmiş gün və saatlarda da qoru';
-
-  @override
-  String get guardFrom => 'Başlanğıc';
-
-  @override
-  String get guardTo => 'Son';
-
-  @override
-  String get guardSearchApps => 'Tətbiq axtar';
-
-  @override
-  String get guardNoApps => 'Tətbiq tapılmadı';
-
-  @override
-  String get guardPrivacy =>
-      'Yalnız telefonunuzda işləyir: qoruma hansı tətbiqin açıq olduğunu görür, heç vaxt içində nə olduğunu yox, və heç nə göndərmir.';
-
-  @override
-  String get guardBreathe => 'Nəfəs alın… və verin';
-
-  @override
-  String get guardQuestion => 'Bu tətbiq indi sizə lazımdırmı?';
-
-  @override
-  String get guardBackToFocus => 'Fokusa qayıt';
-
-  @override
-  String get guardOpenFive => '5 dəqiqəlik aç';
-
-  @override
-  String get guardStrictBody => 'Bu tətbiq fokus vaxtınız bitənə qədər dayandırılıb.';
-
-  @override
-  String get guardShortsClosed => 'Qoruma aktiv olduqca qısa videolar bağlanır';
-
-  @override
-  String get faqGuardQ => 'Fokuslanarkən diqqəti yayındıran tətbiqləri necə dayandırım?';
-
-  @override
-  String get faqGuardA =>
-      'Fokus → taymer ayarları → Diqqət yayındırıcılardan qoruma bölməsini açın. Tətbiqləri seçin, sonra Yumşaq (5 saniyəlik nəfəs və “Bu tətbiq indi sizə lazımdırmı?” sualı) və ya Sərt (bağlı qalırlar). O, fokus sessiyalarında və Vaxt qoruması ilə təyin etdiyiniz gün və saatlarda işləyir. “Yalnız seçilmiş tətbiqlərə icazə ver” qalan hər şeyi dayandırır; zənglər, ayarlar və klaviatura həmişə işləyir. Android sizdən bir dəfə qorumanı Əlçatanlıq ayarlarında aktiv etməyi xahiş edəcək. O, yalnız hansı tətbiqin açıq olduğunu görür və heç nə göndərmir.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$name dəftərinə köçürüldü';
   }
 
   @override
   String get notesDragHint => 'Qeydi tutub dəftərin üzərinə sürüşdürün';
-
-  @override
-  String get guardReviewCards => 'Əvəzində kartları təkrarla';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count kart sizi gözləyir',
-      one: '1 kart sizi gözləyir',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Təcili: 10 saniyə tutun';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Tutmağa davam edin… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Bu həftə';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count dayandırma',
-      one: '1 dayandırma',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count dəfə fokusa qayıdış',
-      one: 'bir dəfə fokusa qayıdış',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Sözlərin adını dəyiş';

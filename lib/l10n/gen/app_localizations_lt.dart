@@ -5039,11 +5039,6 @@ class AppLocalizationsLt extends AppLocalizations {
   String get focusFlowBreakStart => 'Pradėti pertrauką';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Pradėkite dabar ir viską baigsite iki $time';
-  }
-
-  @override
   String get focusCalmPacing => 'Ramus tempas';
 
   @override
@@ -5065,181 +5060,12 @@ class AppLocalizationsLt extends AppLocalizations {
   String get focusFlipToFocusHint => 'Įsigilinimo režime: ekranu žemyn pradeda, pakėlus pristabdo';
 
   @override
-  String get guardTitle => 'Apsauga nuo blaškymosi';
-
-  @override
-  String get guardSubtitle => 'Pristabdykite blaškančias programas, kol fokusuojatės';
-
-  @override
-  String get guardSwitch => 'Pristabdyti blaškančias programas';
-
-  @override
-  String get guardSwitchHint => 'Fokuso sesijų ir Laiko apsaugos valandomis';
-
-  @override
-  String get guardNeedsAccess =>
-      'Reikia pritaikymo neįgaliesiems jungiklio: palieskite, kad įjungtumėte';
-
-  @override
-  String get guardDisclosureTitle => 'Kaip veikia apsauga';
-
-  @override
-  String get guardDisclosureBody =>
-      'Kad pristabdytų jūsų pasirinktas programas, Deep Focus naudoja Android pritaikymo neįgaliesiems paslaugą ir mato, kuri programa atidaryta. Kai įjungta „Uždaryti Shorts ir Reels“, ji taip pat tikrina, ar ekrane yra trumpų vaizdo įrašų grotuvas.\n\nJi neskaito jokio teksto, nieko neišsaugo iš to, ką mato, ir niekur nieko nesiunčia: viskas lieka jūsų telefone. Ją bet kada galite išjungti pritaikymo neįgaliesiems nustatymuose.';
-
-  @override
-  String get guardAgree => 'Sutikti ir atidaryti nustatymus';
-
-  @override
-  String get guardModeGentle => 'Švelnus';
-
-  @override
-  String get guardModeStrict => 'Griežtas';
-
-  @override
-  String get guardGentleHint => '5 sekundžių kvėpavimo pauzė, tada sprendžiate jūs';
-
-  @override
-  String get guardStrictHint => 'Pasirinktos programos lieka uždarytos, kol baigsis fokuso laikas';
-
-  @override
-  String get guardApps => 'Pristabdomos programos';
-
-  @override
-  String get guardAppsAllowed => 'Leidžiamos programos';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count programų',
-      few: '$count programos',
-      one: '$count programa',
-      zero: 'Dar nieko nepasirinkta',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Leisti tik pasirinktas programas';
-
-  @override
-  String get guardAllowlistHint =>
-      'Visos kitos programos pristabdomos; skambučiai, nustatymai ir klaviatūra veikia visada';
-
-  @override
-  String get guardShorts => 'Uždaryti Shorts ir Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Visada, kai apsauga įjungta. Be garantijų: šios programos dažnai keičiasi';
-
-  @override
-  String get guardSchedule => 'Laiko apsauga';
-
-  @override
-  String get guardScheduleHint =>
-      'Saugoti ir pasirinktomis dienomis bei valandomis, pavyzdžiui, mokykloje ar darbe';
-
-  @override
-  String get guardFrom => 'Nuo';
-
-  @override
-  String get guardTo => 'Iki';
-
-  @override
-  String get guardSearchApps => 'Ieškoti programų';
-
-  @override
-  String get guardNoApps => 'Programų nerasta';
-
-  @override
-  String get guardPrivacy =>
-      'Veikia tik jūsų telefone: apsauga mato, kuri programa atidaryta, bet niekada – kas joje, ir nieko nesiunčia.';
-
-  @override
-  String get guardBreathe => 'Įkvėpkite… ir iškvėpkite';
-
-  @override
-  String get guardQuestion => 'Ar jums dabar reikia šios programos?';
-
-  @override
-  String get guardBackToFocus => 'Grįžti prie fokuso';
-
-  @override
-  String get guardOpenFive => 'Atidaryti 5 minutėms';
-
-  @override
-  String get guardStrictBody => 'Ši programa pristabdyta, kol baigsis jūsų fokuso laikas.';
-
-  @override
-  String get guardShortsClosed => 'Kol apsauga įjungta, trumpi vaizdo įrašai uždaromi';
-
-  @override
-  String get faqGuardQ => 'Kaip sustabdyti blaškančias programas fokusuojantis?';
-
-  @override
-  String get faqGuardA =>
-      'Atidarykite Fokusas → laikmačio nustatymai → Apsauga nuo blaškymosi. Pasirinkite programas, tada Švelnus (5 sekundžių įkvėpimas ir klausimas „Ar jums dabar reikia šios programos?“) arba Griežtas (jos lieka uždarytos). Ji veikia fokuso sesijų metu, o su Laiko apsauga – jūsų nustatytomis dienomis ir valandomis. „Leisti tik pasirinktas programas“ pristabdo visa kita; skambučiai, nustatymai ir klaviatūra veikia visada. Android vieną kartą paprašys įjungti apsaugą pritaikymo neįgaliesiems nustatymuose. Ji mato tik tai, kuri programa atidaryta, ir nieko nesiunčia.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Perkelta į „$name“';
   }
 
   @override
   String get notesDragHint => 'Laikykite užrašą ir nuvilkite jį ant sąsiuvinio';
-
-  @override
-  String get guardReviewCards => 'Geriau pakartoti korteles';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Jūsų laukia $count kortelių',
-      few: 'Jūsų laukia $count kortelės',
-      one: 'Jūsų laukia $count kortelė',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Skubiai: laikykite 10 sekundžių';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Laikykite toliau… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Ši savaitė';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count pauzių',
-      few: '$count pauzės',
-      one: '$count pauzė',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'grįžta prie fokuso $count kartų',
-      few: 'grįžta prie fokuso $count kartus',
-      one: 'grįžta prie fokuso $count kartą',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Pervadinti žodžius';

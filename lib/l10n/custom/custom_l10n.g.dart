@@ -2444,8 +2444,6 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get focusFlipToFocusHint => _o['focusFlipToFocusHint'] ?? _b.focusFlipToFocusHint;
   @override
-  @override
-  @override
   String get notesDragHint => _o['notesDragHint'] ?? _b.notesDragHint;
   @override
   String get wordsTitle => _o['wordsTitle'] ?? _b.wordsTitle;

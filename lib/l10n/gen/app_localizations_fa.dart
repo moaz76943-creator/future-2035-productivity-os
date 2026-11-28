@@ -4984,11 +4984,6 @@ class AppLocalizationsFa extends AppLocalizations {
   String get focusFlowBreakStart => 'شروع استراحت';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'اگر همین حالا شروع کنید، همه‌چیز تا ساعت $time تمام می‌شود';
-  }
-
-  @override
   String get focusCalmPacing => 'آهنگ آرام';
 
   @override
@@ -5010,175 +5005,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get focusFlipToFocusHint => 'در حالت غوطه‌ور: رو به پایین شروع می‌کند، برداشتن مکث می‌کند';
 
   @override
-  String get guardTitle => 'محافظ حواس‌پرتی';
-
-  @override
-  String get guardSubtitle => 'مکث برنامه‌های حواس‌پرت‌کن هنگام تمرکز';
-
-  @override
-  String get guardSwitch => 'مکث برنامه‌های حواس‌پرت‌کن';
-
-  @override
-  String get guardSwitchHint => 'در جلسه‌های تمرکز و ساعت‌های محافظ زمانی';
-
-  @override
-  String get guardNeedsAccess => 'کلید دسترس‌پذیری لازم است: برای روشن کردن ضربه بزنید';
-
-  @override
-  String get guardDisclosureTitle => 'محافظ چطور کار می‌کند';
-
-  @override
-  String get guardDisclosureBody =>
-      'برای مکث برنامه‌هایی که انتخاب می‌کنید، Deep Focus از سرویس دسترس‌پذیری Android استفاده می‌کند تا ببیند کدام برنامه باز است. با روشن بودن «بستن Shorts و Reels» بررسی می‌کند که آیا پخش‌کننده ویدیوی کوتاه روی صفحه هست یا نه.\n\nهیچ متنی را نمی‌خواند، چیزی از آنچه می‌بیند ذخیره نمی‌کند و چیزی به جایی نمی‌فرستد: همه‌چیز روی گوشی شما می‌ماند. هر زمان می‌توانید آن را در تنظیمات دسترس‌پذیری خاموش کنید.';
-
-  @override
-  String get guardAgree => 'موافقم، تنظیمات را باز کن';
-
-  @override
-  String get guardModeGentle => 'ملایم';
-
-  @override
-  String get guardModeStrict => 'سخت‌گیر';
-
-  @override
-  String get guardGentleHint => '5 ثانیه مکث برای نفس، بعد خودتان انتخاب کنید';
-
-  @override
-  String get guardStrictHint => 'برنامه‌های انتخاب‌شده تا پایان زمان تمرکز بسته می‌مانند';
-
-  @override
-  String get guardApps => 'برنامه‌هایی که مکث می‌شوند';
-
-  @override
-  String get guardAppsAllowed => 'برنامه‌های مجاز';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count برنامه',
-      one: '$count برنامه',
-      zero: 'هنوز انتخاب نشده',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'فقط برنامه‌های انتخاب‌شده مجاز باشند';
-
-  @override
-  String get guardAllowlistHint =>
-      'همه برنامه‌های دیگر مکث می‌شوند؛ تماس‌ها، تنظیمات و صفحه‌کلید همیشه کار می‌کنند';
-
-  @override
-  String get guardShorts => 'بستن Shorts و Reels';
-
-  @override
-  String get guardShortsHint =>
-      'هر زمان محافظ روشن باشد. بدون تضمین: این برنامه‌ها زیاد تغییر می‌کنند';
-
-  @override
-  String get guardSchedule => 'محافظ زمانی';
-
-  @override
-  String get guardScheduleHint => 'در روزها و ساعت‌های مشخص هم محافظت کن، مثل مدرسه یا کار';
-
-  @override
-  String get guardFrom => 'از';
-
-  @override
-  String get guardTo => 'تا';
-
-  @override
-  String get guardSearchApps => 'جستجوی برنامه‌ها';
-
-  @override
-  String get guardNoApps => 'برنامه‌ای پیدا نشد';
-
-  @override
-  String get guardPrivacy =>
-      'فقط روی گوشی شما کار می‌کند: محافظ می‌بیند کدام برنامه باز است، هرگز محتوای آن را نمی‌بیند و چیزی نمی‌فرستد.';
-
-  @override
-  String get guardBreathe => 'نفس بکشید… و رها کنید';
-
-  @override
-  String get guardQuestion => 'همین حالا به این برنامه نیاز دارید؟';
-
-  @override
-  String get guardBackToFocus => 'بازگشت به تمرکز';
-
-  @override
-  String get guardOpenFive => 'باز کردن برای 5 دقیقه';
-
-  @override
-  String get guardStrictBody => 'این برنامه تا پایان زمان تمرکز شما مکث شده است.';
-
-  @override
-  String get guardShortsClosed => 'تا وقتی محافظ روشن است، ویدیوهای کوتاه بسته می‌شوند';
-
-  @override
-  String get faqGuardQ => 'چطور برنامه‌های حواس‌پرت‌کن را هنگام تمرکز متوقف کنم؟';
-
-  @override
-  String get faqGuardA =>
-      'تمرکز → تنظیمات تایمر → محافظ حواس‌پرتی را باز کنید. برنامه‌ها را انتخاب کنید، سپس ملایم (5 ثانیه نفس و پرسش «همین حالا به این برنامه نیاز دارید؟») یا سخت‌گیر (بسته می‌مانند) را برگزینید. در جلسه‌های تمرکز و با محافظ زمانی در روزها و ساعت‌هایی که تعیین می‌کنید کار می‌کند. «فقط برنامه‌های انتخاب‌شده مجاز باشند» بقیه را مکث می‌کند؛ تماس‌ها، تنظیمات و صفحه‌کلید همیشه کار می‌کنند. Android یک بار از شما می‌خواهد محافظ را در تنظیمات دسترس‌پذیری روشن کنید. فقط می‌بیند کدام برنامه باز است و چیزی نمی‌فرستد.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'به $name منتقل شد';
   }
 
   @override
   String get notesDragHint => 'یک یادداشت را نگه دارید و روی دفترچه بکشید';
-
-  @override
-  String get guardReviewCards => 'به‌جایش کارت مرور کنید';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count کارت منتظر شماست',
-      one: '$count کارت منتظر شماست',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'اضطراری: 10 ثانیه نگه دارید';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'همچنان نگه دارید… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'این هفته';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count مکث',
-      one: '$count مکث',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count بار بازگشت به تمرکز',
-      one: '$count بار بازگشت به تمرکز',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'تغییر نام واژه‌ها';
