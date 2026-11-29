@@ -1,7 +1,7 @@
 {
   "lang": "ha",
-  "generated_at_utc": "2026-11-29T08:25:52Z",
-  "count": 688,
+  "generated_at_utc": "2026-11-29T08:28:43Z",
+  "count": 694,
   "items": [
     {
       "id": "ha_0129",
@@ -6194,6 +6194,60 @@
       "sub": "food_and_shopping",
       "ar": "مال",
       "target": "kudi"
+    },
+    {
+      "id": "ha_1",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مكتب",
+      "target": "ofis"
+    },
+    {
+      "id": "ha_2",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مسؤولية",
+      "target": "nauyi"
+    },
+    {
+      "id": "ha_4",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "فائدة",
+      "target": "amfani"
+    },
+    {
+      "id": "ha_5",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سائح",
+      "target": "mai yawon bude ido"
+    },
+    {
+      "id": "ha_6",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خريطة",
+      "target": "taswira"
+    },
+    {
+      "id": "ha_7",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حدود",
+      "target": "iyaka"
     }
   ]
 }
