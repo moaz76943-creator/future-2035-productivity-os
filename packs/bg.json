@@ -1,7 +1,7 @@
 {
   "lang": "bg",
-  "generated_at_utc": "2026-11-29T08:32:59Z",
-  "count": 730,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 737,
   "items": [
     {
       "id": "bg_0051",
@@ -6572,6 +6572,69 @@
       "sub": "career_and_travel",
       "ar": "أمتعة",
       "target": "Багаж"
+    },
+    {
+      "id": "bg_1",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي على سوق العمل",
+      "target": "Влиянието на изкуствения интелект върху пазара на труда."
+    },
+    {
+      "id": "bg_2",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الخصوصية في العصر الرقمي هي تحدٍ خطير",
+      "target": "Поверителността в цифровата ера е сериозно предизвикателство."
+    },
+    {
+      "id": "bg_3",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "مصادر الطاقة المتجددة هي المفتاح للمستقبل",
+      "target": "Възобновяемите енергийни източници са ключът към бъдещето."
+    },
+    {
+      "id": "bg_4",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تغير وسائل التواصل الاجتماعي طريقة تواصل الشباب",
+      "target": "Социалните медии променят начина на общуване на младите."
+    },
+    {
+      "id": "bg_5",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الفجوة الرقمية تعيق الوصول إلى التعليم",
+      "target": "Дигиталното разделение пречи на достъпа до образование."
+    },
+    {
+      "id": "bg_6",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "القضايا الأخلاقية المتعلقة بالهندسة الوراثية",
+      "target": "Етичните въпроси"
+    },
+    {
+      "id": "bg_7",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "المدن الذكية تحسن البيئة الحضرية",
+      "target": "Смарт градовете оптимизират градската среда."
     }
   ]
 }
