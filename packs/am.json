@@ -1,7 +1,7 @@
 {
   "lang": "am",
-  "generated_at_utc": "2026-11-29T08:08:51Z",
-  "count": 692,
+  "generated_at_utc": "2026-11-29T08:10:23Z",
+  "count": 693,
   "items": [
     {
       "id": "am_0126",
@@ -6230,6 +6230,15 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "ኮምፓስ"
+    },
+    {
+      "id": "8",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "لحم",
+      "target": "ሥጋ"
     }
   ]
 }

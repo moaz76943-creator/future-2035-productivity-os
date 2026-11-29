@@ -1,7 +1,7 @@
 {
   "lang": "az",
-  "generated_at_utc": "2026-11-29T08:08:51Z",
-  "count": 704,
+  "generated_at_utc": "2026-11-29T08:10:23Z",
+  "count": 707,
   "items": [
     {
       "id": "az_0129",
@@ -6338,6 +6338,33 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "otaq"
+    },
+    {
+      "id": "25",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبر ماركت",
+      "target": "supermarket"
+    },
+    {
+      "id": "27",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "فكة",
+      "target": "qəpik"
+    },
+    {
+      "id": "28",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "محفظة",
+      "target": "pul qabı"
     }
   ]
 }

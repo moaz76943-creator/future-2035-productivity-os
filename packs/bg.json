@@ -1,7 +1,7 @@
 {
   "lang": "bg",
-  "generated_at_utc": "2026-11-29T08:08:51Z",
-  "count": 723,
+  "generated_at_utc": "2026-11-29T08:10:23Z",
+  "count": 725,
   "items": [
     {
       "id": "bg_0051",
@@ -6509,6 +6509,24 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "стая"
+    },
+    {
+      "id": "37",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "لحم بقر",
+      "target": "говеждо"
+    },
+    {
+      "id": "40",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "عصير",
+      "target": "сок"
     }
   ]
 }

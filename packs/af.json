@@ -1,7 +1,7 @@
 {
   "lang": "af",
-  "generated_at_utc": "2026-11-29T08:08:51Z",
-  "count": 708,
+  "generated_at_utc": "2026-11-29T08:10:23Z",
+  "count": 710,
   "items": [
     {
       "id": "af_0129",
@@ -6374,6 +6374,24 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "kamer"
+    },
+    {
+      "id": "6",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "فواكه",
+      "target": "vrugte"
+    },
+    {
+      "id": "7",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضروات",
+      "target": "groente"
     }
   ]
 }
