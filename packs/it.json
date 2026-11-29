@@ -1,7 +1,7 @@
 {
   "lang": "it",
-  "generated_at_utc": "2026-11-29T08:28:43Z",
-  "count": 814,
+  "generated_at_utc": "2026-11-29T08:31:37Z",
+  "count": 819,
   "items": [
     {
       "id": "it_0129",
@@ -7328,6 +7328,51 @@
       "sub": "food_and_shopping",
       "ar": "حلوى",
       "target": "dolce"
+    },
+    {
+      "id": "it_43",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "أعمال",
+      "target": "affari"
+    },
+    {
+      "id": "it_44",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عطلة",
+      "target": "vacanza"
+    },
+    {
+      "id": "it_47",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تدريب",
+      "target": "formazione"
+    },
+    {
+      "id": "it_48",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مسار الرحلة",
+      "target": "itinerario"
+    },
+    {
+      "id": "it_49",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "إدارة",
+      "target": "gestione"
     }
   ]
 }

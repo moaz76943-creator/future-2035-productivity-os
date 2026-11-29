@@ -1,7 +1,7 @@
 {
   "lang": "ig",
-  "generated_at_utc": "2026-11-29T08:28:43Z",
-  "count": 680,
+  "generated_at_utc": "2026-11-29T08:31:37Z",
+  "count": 683,
   "items": [
     {
       "id": "ig_0129",
@@ -6122,6 +6122,33 @@
       "sub": "food_and_shopping",
       "ar": "سوق",
       "target": "afia"
+    },
+    {
+      "id": "ig_32",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مدير",
+      "target": "onyeisi"
+    },
+    {
+      "id": "ig_34",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "نجاح",
+      "target": "ọganihu"
+    },
+    {
+      "id": "ig_35",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مركبة",
+      "target": "ụgbọ"
     }
   ]
 }

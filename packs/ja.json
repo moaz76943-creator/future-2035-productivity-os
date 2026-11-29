@@ -1,7 +1,7 @@
 {
   "lang": "ja",
-  "generated_at_utc": "2026-11-29T08:28:43Z",
-  "count": 860,
+  "generated_at_utc": "2026-11-29T08:31:37Z",
+  "count": 866,
   "items": [
     {
       "id": "ja_0046",
@@ -7742,6 +7742,60 @@
       "sub": "food_and_shopping",
       "ar": "الحساب",
       "target": "お会計"
+    },
+    {
+      "id": "ja_50",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "توظيف",
+      "target": "就職"
+    },
+    {
+      "id": "ja_51",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سياحة",
+      "target": "観光"
+    },
+    {
+      "id": "ja_52",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "راتب",
+      "target": "給料"
+    },
+    {
+      "id": "ja_53",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز",
+      "target": "予約"
+    },
+    {
+      "id": "ja_54",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "اجتماع",
+      "target": "会議"
+    },
+    {
+      "id": "ja_56",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "هدف",
+      "target": "目標"
     }
   ]
 }

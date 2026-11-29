@@ -1,7 +1,7 @@
 {
   "lang": "hu",
-  "generated_at_utc": "2026-11-29T08:28:43Z",
-  "count": 719,
+  "generated_at_utc": "2026-11-29T08:31:37Z",
+  "count": 725,
   "items": [
     {
       "id": "hu_0129",
@@ -6473,6 +6473,60 @@
       "sub": "food_and_shopping",
       "ar": "سلة",
       "target": "kosár"
+    },
+    {
+      "id": "hu_8",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مسيرة مهنية",
+      "target": "karrier"
+    },
+    {
+      "id": "hu_10",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة",
+      "target": "vízum"
+    },
+    {
+      "id": "hu_11",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "اجتماع",
+      "target": "megbeszélés"
+    },
+    {
+      "id": "hu_12",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "أمتعة",
+      "target": "poggyász"
+    },
+    {
+      "id": "hu_13",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد",
+      "target": "szerződés"
+    },
+    {
+      "id": "hu_14",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "وجهة",
+      "target": "úti cél"
     }
   ]
 }
