@@ -1,7 +1,7 @@
 {
   "lang": "af",
-  "generated_at_utc": "2026-11-29T08:21:47Z",
-  "count": 710,
+  "generated_at_utc": "2026-11-29T08:23:04Z",
+  "count": 715,
   "items": [
     {
       "id": "af_0129",
@@ -6392,6 +6392,51 @@
       "sub": "food_and_shopping",
       "ar": "خضروات",
       "target": "groente"
+    },
+    {
+      "id": "301",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة",
+      "target": "Onderhoud"
+    },
+    {
+      "id": "302",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "Promosie"
+    },
+    {
+      "id": "303",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "راتب",
+      "target": "Salaris"
+    },
+    {
+      "id": "305",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز",
+      "target": "Bespreking"
+    },
+    {
+      "id": "307",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "أمتعة",
+      "target": "Bagasie"
     }
   ]
 }

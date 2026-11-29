@@ -1,7 +1,7 @@
 {
   "lang": "as",
-  "generated_at_utc": "2026-11-29T08:21:47Z",
-  "count": 718,
+  "generated_at_utc": "2026-11-29T08:23:04Z",
+  "count": 725,
   "items": [
     {
       "id": "as_0089",
@@ -6464,6 +6464,69 @@
       "sub": "food_and_shopping",
       "ar": "حقيبة",
       "target": "মোনা"
+    },
+    {
+      "id": "315",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة",
+      "target": "সাক্ষাৎকাৰ"
+    },
+    {
+      "id": "316",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "পদোন্নতি"
+    },
+    {
+      "id": "317",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "راتب",
+      "target": "দৰমহা"
+    },
+    {
+      "id": "318",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جواز سفر",
+      "target": "পাছপৰ্ট"
+    },
+    {
+      "id": "319",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز",
+      "target": "সংৰক্ষণ"
+    },
+    {
+      "id": "320",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "وجهة",
+      "target": "গন্তব্যস্থান"
+    },
+    {
+      "id": "321",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "أمتعة",
+      "target": "মালবস্তু"
     }
   ]
 }

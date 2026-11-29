@@ -1,7 +1,7 @@
 {
   "lang": "be",
-  "generated_at_utc": "2026-11-29T08:21:47Z",
-  "count": 704,
+  "generated_at_utc": "2026-11-29T08:23:04Z",
+  "count": 710,
   "items": [
     {
       "id": "be_0129",
@@ -6338,6 +6338,60 @@
       "sub": "food_and_shopping",
       "ar": "نقد",
       "target": "гатоўка"
+    },
+    {
+      "id": "329",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة",
+      "target": "Інтэрв'ю"
+    },
+    {
+      "id": "330",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "Павышэнне"
+    },
+    {
+      "id": "331",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "راتب",
+      "target": "Зарплата"
+    },
+    {
+      "id": "333",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز",
+      "target": "Браніраванне"
+    },
+    {
+      "id": "334",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "وجهة",
+      "target": "Пункт прызначэння"
+    },
+    {
+      "id": "335",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "أمتعة",
+      "target": "Багаж"
     }
   ]
 }

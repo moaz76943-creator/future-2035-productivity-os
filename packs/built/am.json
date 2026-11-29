@@ -1,7 +1,7 @@
 {
   "lang": "am",
-  "generated_at_utc": "2026-11-29T08:21:47Z",
-  "count": 693,
+  "generated_at_utc": "2026-11-29T08:23:04Z",
+  "count": 697,
   "items": [
     {
       "id": "am_0126",
@@ -6239,6 +6239,42 @@
       "sub": "food_and_shopping",
       "ar": "لحم",
       "target": "ሥጋ"
+    },
+    {
+      "id": "308",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة",
+      "target": "ቃለ መጠይቅ"
+    },
+    {
+      "id": "309",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "እድገት"
+    },
+    {
+      "id": "310",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "راتب",
+      "target": "ደመወዝ"
+    },
+    {
+      "id": "312",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز",
+      "target": "ቦታ ማስያዝ"
     }
   ]
 }

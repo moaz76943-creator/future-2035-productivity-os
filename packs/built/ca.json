@@ -1,7 +1,7 @@
 {
   "lang": "ca",
-  "generated_at_utc": "2026-11-29T08:21:47Z",
-  "count": 701,
+  "generated_at_utc": "2026-11-29T08:23:04Z",
+  "count": 706,
   "items": [
     {
       "id": "ca_0129",
@@ -6311,6 +6311,51 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "brúixola"
+    },
+    {
+      "id": "364",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة",
+      "target": "Entrevista"
+    },
+    {
+      "id": "365",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "Ascens"
+    },
+    {
+      "id": "366",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "راتب",
+      "target": "Salari"
+    },
+    {
+      "id": "368",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز",
+      "target": "Reserva"
+    },
+    {
+      "id": "370",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "أمتعة",
+      "target": "Equipatge"
     }
   ]
 }
