@@ -1,7 +1,7 @@
 {
   "lang": "ru",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 722,
+  "generated_at_utc": "2026-11-29T08:08:51Z",
+  "count": 728,
   "items": [
     {
       "id": "ru_0051",
@@ -6500,6 +6500,60 @@
       "sub": "transport_travel",
       "ar": "يسافر",
       "target": "путешествовать"
+    },
+    {
+      "id": "ru_v_03",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "гулять"
+    },
+    {
+      "id": "ru_v_04",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "бежать"
+    },
+    {
+      "id": "ru_v_05",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "сидеть"
+    },
+    {
+      "id": "ru_v_06",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "стоять"
+    },
+    {
+      "id": "ru_v_07",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "прыгать"
+    },
+    {
+      "id": "ru_v_08",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يتوقف",
+      "target": "останавливаться"
     }
   ]
 }
