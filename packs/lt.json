@@ -1,7 +1,7 @@
 {
   "lang": "lt",
-  "generated_at_utc": "2026-11-29T08:04:28Z",
-  "count": 709,
+  "generated_at_utc": "2026-11-29T08:05:48Z",
+  "count": 714,
   "items": [
     {
       "id": "lt_0001",
@@ -6383,6 +6383,51 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "kompasas"
+    },
+    {
+      "id": "9",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "bėgti"
+    },
+    {
+      "id": "11",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "sėdėti"
+    },
+    {
+      "id": "12",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "stovėti"
+    },
+    {
+      "id": "13",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "šokti"
+    },
+    {
+      "id": "14",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يتوقف",
+      "target": "sustoti"
     }
   ]
 }

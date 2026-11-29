@@ -1,7 +1,7 @@
 {
   "lang": "my",
-  "generated_at_utc": "2026-11-29T08:04:28Z",
-  "count": 368,
+  "generated_at_utc": "2026-11-29T08:05:48Z",
+  "count": 375,
   "items": [
     {
       "id": "my_0001",
@@ -3314,6 +3314,69 @@
       "sub": "home_and_city",
       "ar": "نافذة",
       "target": "ပြတင်းပေါက်"
+    },
+    {
+      "id": "57",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "လမ်းလျှောက်သည်"
+    },
+    {
+      "id": "58",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "ပြေးသည်"
+    },
+    {
+      "id": "59",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يأتي",
+      "target": "လာသည်"
+    },
+    {
+      "id": "60",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يذهب",
+      "target": "သွားသည်"
+    },
+    {
+      "id": "61",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "ထိုင်သည်"
+    },
+    {
+      "id": "62",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "မတ်တပ်ရပ်သည်"
+    },
+    {
+      "id": "63",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "ခုန်သည်"
     }
   ]
 }

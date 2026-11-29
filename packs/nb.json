@@ -1,7 +1,7 @@
 {
   "lang": "nb",
-  "generated_at_utc": "2026-11-29T08:04:28Z",
-  "count": 712,
+  "generated_at_utc": "2026-11-29T08:05:48Z",
+  "count": 717,
   "items": [
     {
       "id": "nb_0571",
@@ -6410,6 +6410,51 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "kompass"
+    },
+    {
+      "id": "65",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "løpe"
+    },
+    {
+      "id": "67",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يغادر",
+      "target": "dra"
+    },
+    {
+      "id": "68",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "sitte"
+    },
+    {
+      "id": "69",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "stå"
+    },
+    {
+      "id": "70",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "hoppe"
     }
   ]
 }
