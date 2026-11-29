@@ -1,7 +1,7 @@
 {
   "lang": "mk",
-  "generated_at_utc": "2026-11-29T07:11:03Z",
-  "count": 709,
+  "generated_at_utc": "2026-11-29T07:26:24Z",
+  "count": 710,
   "items": [
     {
       "id": "mk_0001",
@@ -6383,6 +6383,15 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "компас"
+    },
+    {
+      "id": "30",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "Соба"
     }
   ]
 }

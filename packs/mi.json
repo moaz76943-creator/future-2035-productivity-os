@@ -1,7 +1,7 @@
 {
   "lang": "mi",
-  "generated_at_utc": "2026-11-29T07:11:03Z",
-  "count": 664,
+  "generated_at_utc": "2026-11-29T07:26:24Z",
+  "count": 666,
   "items": [
     {
       "id": "mi_0001",
@@ -5978,6 +5978,24 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "kāpehu"
+    },
+    {
+      "id": "26",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "حديقة",
+      "target": "Pāka"
+    },
+    {
+      "id": "27",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مستشفى",
+      "target": "Hohipera"
     }
   ]
 }
