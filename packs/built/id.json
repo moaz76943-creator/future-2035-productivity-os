@@ -1,0 +1,6397 @@
+{
+  "lang": "id",
+  "generated_at_utc": "2026-11-29T06:56:42Z",
+  "count": 710,
+  "items": [
+    {
+      "id": "id_0129",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ثلاجة",
+      "target": "kulkas"
+    },
+    {
+      "id": "id_0130",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن",
+      "target": "oven"
+    },
+    {
+      "id": "id_0131",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "موقد",
+      "target": "kompor"
+    },
+    {
+      "id": "id_0132",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة ملابس",
+      "target": "mesin cuci"
+    },
+    {
+      "id": "id_0133",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مروحة",
+      "target": "kipas angin"
+    },
+    {
+      "id": "id_0134",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكيف هواء",
+      "target": "AC"
+    },
+    {
+      "id": "id_0135",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكواة",
+      "target": "setrika"
+    },
+    {
+      "id": "id_0136",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غلاية كهربائية",
+      "target": "ketel"
+    },
+    {
+      "id": "id_0137",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "تلفاز",
+      "target": "televisi"
+    },
+    {
+      "id": "id_0138",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مصباح كهربائي",
+      "target": "bola lampu"
+    },
+    {
+      "id": "id_0139",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ميكروويف",
+      "target": "microwave"
+    },
+    {
+      "id": "id_0140",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "خلاط",
+      "target": "blender"
+    },
+    {
+      "id": "id_0141",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محمصة خبز",
+      "target": "pemanggang roti"
+    },
+    {
+      "id": "id_0142",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكنسة كهربائية",
+      "target": "penyedot debu"
+    },
+    {
+      "id": "id_0143",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة أطباق",
+      "target": "mesin pencuci piring"
+    },
+    {
+      "id": "id_0144",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجمد",
+      "target": "freezer"
+    },
+    {
+      "id": "id_0145",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مدفأة",
+      "target": "pemanas"
+    },
+    {
+      "id": "id_0146",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف شعر",
+      "target": "pengering rambut"
+    },
+    {
+      "id": "id_0147",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مفتاح كهرباء",
+      "target": "sakelar lampu"
+    },
+    {
+      "id": "id_0148",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مقبس كهرباء",
+      "target": "stopkontak"
+    },
+    {
+      "id": "id_0149",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "قابس كهرباء",
+      "target": "steker"
+    },
+    {
+      "id": "id_0150",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف ملابس",
+      "target": "pengering pakaian"
+    },
+    {
+      "id": "id_0151",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محضر طعام",
+      "target": "pengolah makanan"
+    },
+    {
+      "id": "id_0152",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منقي هواء",
+      "target": "penjernih udara"
+    },
+    {
+      "id": "id_0153",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مرطب هواء",
+      "target": "pelembap udara"
+    },
+    {
+      "id": "id_0154",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منظم حرارة",
+      "target": "termostat"
+    },
+    {
+      "id": "id_0058",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حمام",
+      "target": "kamar mandi"
+    },
+    {
+      "id": "id_0059",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون",
+      "target": "sabun"
+    },
+    {
+      "id": "id_0060",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "منشفة",
+      "target": "handuk"
+    },
+    {
+      "id": "id_0061",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة أسنان",
+      "target": "sikat gigi"
+    },
+    {
+      "id": "id_0062",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "معجون أسنان",
+      "target": "pasta gigi"
+    },
+    {
+      "id": "id_0063",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "شامبو",
+      "target": "sampo"
+    },
+    {
+      "id": "id_0064",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مرآة",
+      "target": "cermin"
+    },
+    {
+      "id": "id_0065",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "دش استحمام",
+      "target": "pancuran"
+    },
+    {
+      "id": "id_0066",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مشط",
+      "target": "sisir"
+    },
+    {
+      "id": "id_0067",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة شعر",
+      "target": "sikat rambut"
+    },
+    {
+      "id": "id_0068",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "إسفنجة",
+      "target": "spons"
+    },
+    {
+      "id": "id_0069",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حوض استحمام",
+      "target": "bak mandi"
+    },
+    {
+      "id": "id_0070",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مناديل ورقية",
+      "target": "tisu"
+    },
+    {
+      "id": "id_0071",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "بلسم شعر",
+      "target": "kondisioner"
+    },
+    {
+      "id": "id_0072",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رداء استحمام",
+      "target": "jubah mandi"
+    },
+    {
+      "id": "id_0073",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سجادة حمام",
+      "target": "keset"
+    },
+    {
+      "id": "id_0074",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رف مناشف",
+      "target": "rak handuk"
+    },
+    {
+      "id": "id_0075",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ستارة الدش",
+      "target": "tirai mandi"
+    },
+    {
+      "id": "id_0076",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مغسلة يدين",
+      "target": "wastafel"
+    },
+    {
+      "id": "id_0077",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "خيط أسنان",
+      "target": "benang gigi"
+    },
+    {
+      "id": "id_0078",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "غسول فم",
+      "target": "obat kumur"
+    },
+    {
+      "id": "id_0079",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مصرف ماء",
+      "target": "saluran air"
+    },
+    {
+      "id": "id_0080",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غرفة نوم",
+      "target": "kamar tidur"
+    },
+    {
+      "id": "id_0081",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير",
+      "target": "tempat tidur"
+    },
+    {
+      "id": "id_0082",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة",
+      "target": "bantal"
+    },
+    {
+      "id": "id_0083",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "بطانية",
+      "target": "selimut"
+    },
+    {
+      "id": "id_0084",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ملاءة سرير",
+      "target": "seprai"
+    },
+    {
+      "id": "id_0085",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة ملابس",
+      "target": "lemari"
+    },
+    {
+      "id": "id_0086",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "منبه",
+      "target": "jam beker"
+    },
+    {
+      "id": "id_0087",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مصباح طاولة",
+      "target": "lampu meja"
+    },
+    {
+      "id": "id_0088",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "علاقة ملابس",
+      "target": "gantungan baju"
+    },
+    {
+      "id": "id_0089",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مرتبة سرير",
+      "target": "kasur"
+    },
+    {
+      "id": "id_0090",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف",
+      "target": "bedcover"
+    },
+    {
+      "id": "id_0091",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء وسادة",
+      "target": "sarung bantal"
+    },
+    {
+      "id": "id_0092",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة جانبية",
+      "target": "meja samping"
+    },
+    {
+      "id": "id_0093",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة أدراج",
+      "target": "lemari laci"
+    },
+    {
+      "id": "id_0094",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "درج",
+      "target": "laci"
+    },
+    {
+      "id": "id_0095",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير بطابقين",
+      "target": "tempat tidur tingkat"
+    },
+    {
+      "id": "id_0096",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مهد طفل",
+      "target": "ranjang bayi"
+    },
+    {
+      "id": "id_0097",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف محشو",
+      "target": "selimut bulu"
+    },
+    {
+      "id": "id_0098",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مفرش سرير",
+      "target": "sprei"
+    },
+    {
+      "id": "id_0099",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لوح رأس السرير",
+      "target": "sandaran kepala"
+    },
+    {
+      "id": "id_0100",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة زينة",
+      "target": "meja rias"
+    },
+    {
+      "id": "id_0101",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ستائر معتمة",
+      "target": "gorden gelap"
+    },
+    {
+      "id": "id_0001",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أحمر",
+      "target": "merah"
+    },
+    {
+      "id": "id_0002",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق",
+      "target": "biru"
+    },
+    {
+      "id": "id_0003",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أخضر",
+      "target": "hijau"
+    },
+    {
+      "id": "id_0004",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أصفر",
+      "target": "kuning"
+    },
+    {
+      "id": "id_0005",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أبيض",
+      "target": "putih"
+    },
+    {
+      "id": "id_0006",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أسود",
+      "target": "hitam"
+    },
+    {
+      "id": "id_0007",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "برتقالي",
+      "target": "oranye"
+    },
+    {
+      "id": "id_0008",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "وردي",
+      "target": "merah muda"
+    },
+    {
+      "id": "id_0009",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بنفسجي",
+      "target": "ungu"
+    },
+    {
+      "id": "id_0010",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بني",
+      "target": "cokelat"
+    },
+    {
+      "id": "id_0011",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "رمادي",
+      "target": "abu-abu"
+    },
+    {
+      "id": "id_0012",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "ذهبي",
+      "target": "emas"
+    },
+    {
+      "id": "id_0013",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فضي",
+      "target": "perak"
+    },
+    {
+      "id": "id_0014",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بيج",
+      "target": "krem"
+    },
+    {
+      "id": "id_0015",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "كحلي",
+      "target": "biru dongker"
+    },
+    {
+      "id": "id_0016",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "تركوازي",
+      "target": "toska"
+    },
+    {
+      "id": "id_0017",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زيتوني",
+      "target": "zaitun"
+    },
+    {
+      "id": "id_0018",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عنابي",
+      "target": "merah marun"
+    },
+    {
+      "id": "id_0019",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "سماوي",
+      "target": "biru langit"
+    },
+    {
+      "id": "id_0020",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فاتح",
+      "target": "terang"
+    },
+    {
+      "id": "id_0021",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "داكن",
+      "target": "gelap"
+    },
+    {
+      "id": "id_0022",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "قرمزي",
+      "target": "merah tua"
+    },
+    {
+      "id": "id_0023",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زمردي",
+      "target": "zamrud"
+    },
+    {
+      "id": "id_0024",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عاجي",
+      "target": "gading"
+    },
+    {
+      "id": "id_0025",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "نيلي",
+      "target": "nila"
+    },
+    {
+      "id": "id_0155",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "حديقة",
+      "target": "taman"
+    },
+    {
+      "id": "id_0156",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مكنسة يدوية",
+      "target": "sapu"
+    },
+    {
+      "id": "id_0157",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "دلو",
+      "target": "ember"
+    },
+    {
+      "id": "id_0158",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة مهملات",
+      "target": "tempat sampah"
+    },
+    {
+      "id": "id_0159",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عشب",
+      "target": "rumput"
+    },
+    {
+      "id": "id_0160",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "زهرة",
+      "target": "bunga"
+    },
+    {
+      "id": "id_0161",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "شجرة",
+      "target": "pohon"
+    },
+    {
+      "id": "id_0162",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سياج",
+      "target": "pagar"
+    },
+    {
+      "id": "id_0163",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "بوابة",
+      "target": "gerbang"
+    },
+    {
+      "id": "id_0164",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "تربة",
+      "target": "tanah"
+    },
+    {
+      "id": "id_0165",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ممسحة أرضية",
+      "target": "pel"
+    },
+    {
+      "id": "id_0166",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرود غبار",
+      "target": "pengki"
+    },
+    {
+      "id": "id_0167",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منظف غسيل",
+      "target": "deterjen"
+    },
+    {
+      "id": "id_0168",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "خرطوم ماء",
+      "target": "selang"
+    },
+    {
+      "id": "id_0169",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مرشة ماء",
+      "target": "gembor"
+    },
+    {
+      "id": "id_0170",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "أصيص نبات",
+      "target": "pot"
+    },
+    {
+      "id": "id_0171",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرفة",
+      "target": "sekop"
+    },
+    {
+      "id": "id_0172",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقعد حديقة",
+      "target": "bangku"
+    },
+    {
+      "id": "id_0173",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منفضة غبار",
+      "target": "kemoceng"
+    },
+    {
+      "id": "id_0174",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة غسيل",
+      "target": "keranjang"
+    },
+    {
+      "id": "id_0175",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشبك غسيل",
+      "target": "jepitan"
+    },
+    {
+      "id": "id_0176",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "جزازة عشب",
+      "target": "pemotong"
+    },
+    {
+      "id": "id_0177",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشط حديقة",
+      "target": "penggaruk"
+    },
+    {
+      "id": "id_0178",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عربة يدوية",
+      "target": "gerobak"
+    },
+    {
+      "id": "id_0179",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سماد طبيعي",
+      "target": "kompos"
+    },
+    {
+      "id": "id_0180",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقص تقليم",
+      "target": "gunting"
+    },
+    {
+      "id": "id_0026",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مطبخ",
+      "target": "dapur"
+    },
+    {
+      "id": "id_0027",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "طبق",
+      "target": "piring"
+    },
+    {
+      "id": "id_0028",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كوب",
+      "target": "cangkir"
+    },
+    {
+      "id": "id_0029",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كأس زجاجي",
+      "target": "gelas"
+    },
+    {
+      "id": "id_0030",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة",
+      "target": "sendok"
+    },
+    {
+      "id": "id_0031",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوكة",
+      "target": "garpu"
+    },
+    {
+      "id": "id_0032",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سكين طعام",
+      "target": "pisau"
+    },
+    {
+      "id": "id_0033",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "وعاء عميق",
+      "target": "mangkuk"
+    },
+    {
+      "id": "id_0034",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "قدر طبخ",
+      "target": "panci"
+    },
+    {
+      "id": "id_0035",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقلاة",
+      "target": "wajan"
+    },
+    {
+      "id": "id_0036",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق شاي",
+      "target": "teko"
+    },
+    {
+      "id": "id_0037",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فنجان كبير",
+      "target": "mug"
+    },
+    {
+      "id": "id_0038",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صينية",
+      "target": "nampan"
+    },
+    {
+      "id": "id_0039",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "حوض المطبخ",
+      "target": "bak cuci piring"
+    },
+    {
+      "id": "id_0040",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صنبور",
+      "target": "keran"
+    },
+    {
+      "id": "id_0041",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "لوح تقطيع",
+      "target": "talenan"
+    },
+    {
+      "id": "id_0042",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة",
+      "target": "saringan"
+    },
+    {
+      "id": "id_0043",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مبشرة",
+      "target": "parutan"
+    },
+    {
+      "id": "id_0044",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مغرفة",
+      "target": "sendok sayur"
+    },
+    {
+      "id": "id_0045",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة تقليب",
+      "target": "sodet"
+    },
+    {
+      "id": "id_0046",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقشرة",
+      "target": "pengupas"
+    },
+    {
+      "id": "id_0047",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مئزر مطبخ",
+      "target": "celemek"
+    },
+    {
+      "id": "id_0048",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منديل طعام",
+      "target": "serbet"
+    },
+    {
+      "id": "id_0050",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "غطاء القدر",
+      "target": "tutup panci"
+    },
+    {
+      "id": "id_0051",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خزانة مطبخ",
+      "target": "lemari dapur"
+    },
+    {
+      "id": "id_0052",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خفاقة يدوية",
+      "target": "pengocok"
+    },
+    {
+      "id": "id_0053",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوبك عجين",
+      "target": "penggilas"
+    },
+    {
+      "id": "id_0054",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة معكرونة",
+      "target": "saringan mie"
+    },
+    {
+      "id": "id_0055",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملاقط طعام",
+      "target": "penjepit"
+    },
+    {
+      "id": "id_0056",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فتاحة علب",
+      "target": "pembuka kaleng"
+    },
+    {
+      "id": "id_0057",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مخزن المؤن",
+      "target": "gudang makanan"
+    },
+    {
+      "id": "id_0102",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "غرفة معيشة",
+      "target": "ruang tamu"
+    },
+    {
+      "id": "id_0103",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "أريكة",
+      "target": "sofa"
+    },
+    {
+      "id": "id_0104",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي",
+      "target": "kursi"
+    },
+    {
+      "id": "id_0105",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة",
+      "target": "meja"
+    },
+    {
+      "id": "id_0106",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "سجادة",
+      "target": "karpet"
+    },
+    {
+      "id": "id_0107",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستارة",
+      "target": "gorden"
+    },
+    {
+      "id": "id_0108",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "باب",
+      "target": "pintu"
+    },
+    {
+      "id": "id_0109",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "نافذة",
+      "target": "jendela"
+    },
+    {
+      "id": "id_0110",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "جدار",
+      "target": "dinding"
+    },
+    {
+      "id": "id_0111",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "أرضية",
+      "target": "lantai"
+    },
+    {
+      "id": "id_0112",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "سقف",
+      "target": "langit-langit"
+    },
+    {
+      "id": "id_0113",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "رف",
+      "target": "rak"
+    },
+    {
+      "id": "id_0114",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ساعة حائط",
+      "target": "jam dinding"
+    },
+    {
+      "id": "id_0115",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مفتاح",
+      "target": "kunci"
+    },
+    {
+      "id": "id_0116",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي بذراعين",
+      "target": "kursi lengan"
+    },
+    {
+      "id": "id_0117",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة قهوة",
+      "target": "meja kopi"
+    },
+    {
+      "id": "id_0118",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مكتبة كتب",
+      "target": "rak buku"
+    },
+    {
+      "id": "id_0119",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "بساط صغير",
+      "target": "permadani"
+    },
+    {
+      "id": "id_0120",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "وسادة أريكة",
+      "target": "bantal sofa"
+    },
+    {
+      "id": "id_0121",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممر",
+      "target": "lorong"
+    },
+    {
+      "id": "id_0122",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "درج المنزل",
+      "target": "tangga"
+    },
+    {
+      "id": "id_0123",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "شرفة",
+      "target": "balkon"
+    },
+    {
+      "id": "id_0124",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مقبض الباب",
+      "target": "gagang pintu"
+    },
+    {
+      "id": "id_0126",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ثريا",
+      "target": "lampu gantung"
+    },
+    {
+      "id": "id_0127",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مسند قدمين",
+      "target": "pijakan kaki"
+    },
+    {
+      "id": "id_0128",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستائر شرائح",
+      "target": "tirai"
+    },
+    {
+      "id": "id_0295",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رأس",
+      "target": "kepala"
+    },
+    {
+      "id": "id_0296",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وجه",
+      "target": "wajah"
+    },
+    {
+      "id": "id_0297",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "عين",
+      "target": "mata"
+    },
+    {
+      "id": "id_0298",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أذن",
+      "target": "telinga"
+    },
+    {
+      "id": "id_0299",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أنف",
+      "target": "hidung"
+    },
+    {
+      "id": "id_0300",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فم",
+      "target": "mulut"
+    },
+    {
+      "id": "id_0301",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سن",
+      "target": "gigi"
+    },
+    {
+      "id": "id_0302",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "شعر",
+      "target": "rambut"
+    },
+    {
+      "id": "id_0303",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يد",
+      "target": "tangan"
+    },
+    {
+      "id": "id_0304",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "إصبع",
+      "target": "jari"
+    },
+    {
+      "id": "id_0305",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ذراع",
+      "target": "lengan"
+    },
+    {
+      "id": "id_0306",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ساق",
+      "target": "kaki"
+    },
+    {
+      "id": "id_0307",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قدم",
+      "target": "telapak kaki"
+    },
+    {
+      "id": "id_0308",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قلب",
+      "target": "jantung"
+    },
+    {
+      "id": "id_0309",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صحة",
+      "target": "kesehatan"
+    },
+    {
+      "id": "id_0310",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "دواء",
+      "target": "obat"
+    },
+    {
+      "id": "id_0311",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رقبة",
+      "target": "leher"
+    },
+    {
+      "id": "id_0312",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كتف",
+      "target": "bahu"
+    },
+    {
+      "id": "id_0313",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ظهر",
+      "target": "punggung"
+    },
+    {
+      "id": "id_0314",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ركبة",
+      "target": "lutut"
+    },
+    {
+      "id": "id_0315",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معدة",
+      "target": "perut"
+    },
+    {
+      "id": "id_0316",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "لسان",
+      "target": "lidah"
+    },
+    {
+      "id": "id_0317",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "جبين",
+      "target": "dahi"
+    },
+    {
+      "id": "id_0318",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كوع",
+      "target": "siku"
+    },
+    {
+      "id": "id_0319",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معصم",
+      "target": "pergelangan tangan"
+    },
+    {
+      "id": "id_0320",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كاحل",
+      "target": "pergelangan kaki"
+    },
+    {
+      "id": "id_0321",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "حمى",
+      "target": "demam"
+    },
+    {
+      "id": "id_0322",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سعال",
+      "target": "batuk"
+    },
+    {
+      "id": "id_0323",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صداع",
+      "target": "sakit kepala"
+    },
+    {
+      "id": "id_0324",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ضمادة",
+      "target": "perban"
+    },
+    {
+      "id": "id_0325",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فيتامين",
+      "target": "vitamin"
+    },
+    {
+      "id": "id_0326",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مناعة",
+      "target": "imunitas"
+    },
+    {
+      "id": "id_0267",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قميص",
+      "target": "kemeja"
+    },
+    {
+      "id": "id_0268",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بنطال",
+      "target": "celana"
+    },
+    {
+      "id": "id_0269",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء",
+      "target": "sepatu"
+    },
+    {
+      "id": "id_0270",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جورب",
+      "target": "kaos kaki"
+    },
+    {
+      "id": "id_0271",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف",
+      "target": "mantel"
+    },
+    {
+      "id": "id_0272",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سترة",
+      "target": "jaket"
+    },
+    {
+      "id": "id_0273",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قبعة",
+      "target": "topi"
+    },
+    {
+      "id": "id_0274",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "فستان",
+      "target": "gaun"
+    },
+    {
+      "id": "id_0275",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "تنورة",
+      "target": "rok"
+    },
+    {
+      "id": "id_0276",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حزام",
+      "target": "sabuk"
+    },
+    {
+      "id": "id_0277",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حقيبة",
+      "target": "tas"
+    },
+    {
+      "id": "id_0278",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "نظارات",
+      "target": "kacamata"
+    },
+    {
+      "id": "id_0279",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كنزة صوفية",
+      "target": "sweter"
+    },
+    {
+      "id": "id_0280",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "وشاح",
+      "target": "syal"
+    },
+    {
+      "id": "id_0281",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قفازات",
+      "target": "sarung tangan"
+    },
+    {
+      "id": "id_0282",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء رياضي",
+      "target": "sepatu kets"
+    },
+    {
+      "id": "id_0283",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء طويل",
+      "target": "sepatu bot"
+    },
+    {
+      "id": "id_0284",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "صندل",
+      "target": "sandal"
+    },
+    {
+      "id": "id_0285",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "خف منزلي",
+      "target": "sandal rumah"
+    },
+    {
+      "id": "id_0286",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بدلة رسمية",
+      "target": "setelan jas"
+    },
+    {
+      "id": "id_0287",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ربطة عنق",
+      "target": "dasi"
+    },
+    {
+      "id": "id_0288",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس نوم",
+      "target": "piyama"
+    },
+    {
+      "id": "id_0289",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جيب",
+      "target": "saku"
+    },
+    {
+      "id": "id_0290",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "زر",
+      "target": "kancing"
+    },
+    {
+      "id": "id_0291",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سحاب",
+      "target": "ritsleting"
+    },
+    {
+      "id": "id_0292",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ياقة",
+      "target": "kerah"
+    },
+    {
+      "id": "id_0293",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كم القميص",
+      "target": "lengan baju"
+    },
+    {
+      "id": "id_0294",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "مظلة مطر",
+      "target": "payung"
+    },
+    {
+      "id": "id_0327",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عائلة",
+      "target": "keluarga"
+    },
+    {
+      "id": "id_0328",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أب",
+      "target": "ayah"
+    },
+    {
+      "id": "id_0329",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أم",
+      "target": "ibu"
+    },
+    {
+      "id": "id_0330",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخ",
+      "target": "saudara laki-laki"
+    },
+    {
+      "id": "id_0331",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخت",
+      "target": "saudara perempuan"
+    },
+    {
+      "id": "id_0332",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن",
+      "target": "anak laki-laki"
+    },
+    {
+      "id": "id_0333",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابنة",
+      "target": "anak perempuan"
+    },
+    {
+      "id": "id_0334",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جد",
+      "target": "kakek"
+    },
+    {
+      "id": "id_0335",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جدة",
+      "target": "nenek"
+    },
+    {
+      "id": "id_0336",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صديق",
+      "target": "teman"
+    },
+    {
+      "id": "id_0337",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "طفل",
+      "target": "anak"
+    },
+    {
+      "id": "id_0338",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "سعيد",
+      "target": "bahagia"
+    },
+    {
+      "id": "id_0339",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "لطيف",
+      "target": "baik"
+    },
+    {
+      "id": "id_0340",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "قوي",
+      "target": "kuat"
+    },
+    {
+      "id": "id_0341",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ذكي",
+      "target": "pintar"
+    },
+    {
+      "id": "id_0342",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "هادئ",
+      "target": "tenang"
+    },
+    {
+      "id": "id_0343",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عم أو خال",
+      "target": "paman"
+    },
+    {
+      "id": "id_0344",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عمة أو خالة",
+      "target": "bibi"
+    },
+    {
+      "id": "id_0345",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن العم",
+      "target": "sepupu"
+    },
+    {
+      "id": "id_0346",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جار",
+      "target": "tetangga"
+    },
+    {
+      "id": "id_0347",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صادق",
+      "target": "jujur"
+    },
+    {
+      "id": "id_0348",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "شجاع",
+      "target": "berani"
+    },
+    {
+      "id": "id_0349",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صبور",
+      "target": "sabar"
+    },
+    {
+      "id": "id_0350",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مهذب",
+      "target": "sopan"
+    },
+    {
+      "id": "id_0351",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "نشيط",
+      "target": "aktif"
+    },
+    {
+      "id": "id_0352",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متعاون",
+      "target": "suka membantu"
+    },
+    {
+      "id": "id_0353",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ممتن",
+      "target": "bersyukur"
+    },
+    {
+      "id": "id_0354",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متفائل",
+      "target": "ceria"
+    },
+    {
+      "id": "id_0355",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "كريم",
+      "target": "dermawan"
+    },
+    {
+      "id": "id_0356",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متواضع",
+      "target": "rendah hati"
+    },
+    {
+      "id": "id_0357",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "حكيم",
+      "target": "bijak"
+    },
+    {
+      "id": "id_0358",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مسؤول",
+      "target": "bertanggung jawab"
+    },
+    {
+      "id": "id_0359",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "فضولي للعلم",
+      "target": "penasaran"
+    },
+    {
+      "id": "id_0360",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مبدع",
+      "target": "kreatif"
+    },
+    {
+      "id": "id_0213",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "ماء",
+      "target": "air"
+    },
+    {
+      "id": "id_0214",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "خبز",
+      "target": "roti"
+    },
+    {
+      "id": "id_0215",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حليب",
+      "target": "susu"
+    },
+    {
+      "id": "id_0216",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "جبن",
+      "target": "keju"
+    },
+    {
+      "id": "id_0217",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بيضة",
+      "target": "telur"
+    },
+    {
+      "id": "id_0218",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبدة",
+      "target": "mentega"
+    },
+    {
+      "id": "id_0219",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عسل",
+      "target": "madu"
+    },
+    {
+      "id": "id_0220",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شاي",
+      "target": "teh"
+    },
+    {
+      "id": "id_0221",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "قهوة",
+      "target": "kopi"
+    },
+    {
+      "id": "id_0222",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عصير",
+      "target": "jus"
+    },
+    {
+      "id": "id_0223",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "دجاج",
+      "target": "ayam"
+    },
+    {
+      "id": "id_0224",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سمك",
+      "target": "ikan"
+    },
+    {
+      "id": "id_0225",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم بقر",
+      "target": "daging sapi"
+    },
+    {
+      "id": "id_0226",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء",
+      "target": "sup"
+    },
+    {
+      "id": "id_0227",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سلطة",
+      "target": "salad"
+    },
+    {
+      "id": "id_0228",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "كعكة",
+      "target": "kue"
+    },
+    {
+      "id": "id_0229",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبادي",
+      "target": "yogurt"
+    },
+    {
+      "id": "id_0230",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مربى",
+      "target": "selai"
+    },
+    {
+      "id": "id_0231",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "معكرونة",
+      "target": "pasta"
+    },
+    {
+      "id": "id_0232",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شطيرة",
+      "target": "roti lapis"
+    },
+    {
+      "id": "id_0233",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بسكويت",
+      "target": "biskuit"
+    },
+    {
+      "id": "id_0234",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مثلجات",
+      "target": "es krim"
+    },
+    {
+      "id": "id_0235",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم ضأن",
+      "target": "daging domba"
+    },
+    {
+      "id": "id_0236",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطيرة",
+      "target": "pai"
+    },
+    {
+      "id": "id_0237",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطور",
+      "target": "sarapan"
+    },
+    {
+      "id": "id_0238",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "غداء",
+      "target": "makan siang"
+    },
+    {
+      "id": "id_0239",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عشاء",
+      "target": "makan malam"
+    },
+    {
+      "id": "id_0240",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "وجبة خفيفة",
+      "target": "camilan"
+    },
+    {
+      "id": "id_0241",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء مرق",
+      "target": "kaldu"
+    },
+    {
+      "id": "id_0242",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عجينة",
+      "target": "adonan"
+    },
+    {
+      "id": "id_0181",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تفاحة",
+      "target": "apel"
+    },
+    {
+      "id": "id_0182",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "موزة",
+      "target": "pisang"
+    },
+    {
+      "id": "id_0183",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "عنب",
+      "target": "anggur"
+    },
+    {
+      "id": "id_0184",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطيخ",
+      "target": "semangka"
+    },
+    {
+      "id": "id_0185",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فراولة",
+      "target": "stroberi"
+    },
+    {
+      "id": "id_0186",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ليمون",
+      "target": "lemon"
+    },
+    {
+      "id": "id_0187",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "طماطم",
+      "target": "tomat"
+    },
+    {
+      "id": "id_0188",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطاطس",
+      "target": "kentang"
+    },
+    {
+      "id": "id_0189",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "جزر",
+      "target": "wortel"
+    },
+    {
+      "id": "id_0190",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بصل",
+      "target": "bawang"
+    },
+    {
+      "id": "id_0191",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خيار",
+      "target": "timun"
+    },
+    {
+      "id": "id_0193",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خس",
+      "target": "selada"
+    },
+    {
+      "id": "id_0194",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ذرة",
+      "target": "jagung"
+    },
+    {
+      "id": "id_0195",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كمثرى",
+      "target": "pir"
+    },
+    {
+      "id": "id_0196",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خوخ",
+      "target": "persik"
+    },
+    {
+      "id": "id_0197",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مانجو",
+      "target": "mangga"
+    },
+    {
+      "id": "id_0198",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "أناناس",
+      "target": "nanas"
+    },
+    {
+      "id": "id_0199",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرز",
+      "target": "ceri"
+    },
+    {
+      "id": "id_0200",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مشمش",
+      "target": "aprikot"
+    },
+    {
+      "id": "id_0201",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تين",
+      "target": "ara"
+    },
+    {
+      "id": "id_0202",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "رمان",
+      "target": "delima"
+    },
+    {
+      "id": "id_0203",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "يوسفي",
+      "target": "jeruk keprok"
+    },
+    {
+      "id": "id_0204",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فلفل حلو",
+      "target": "paprika"
+    },
+    {
+      "id": "id_0205",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "سبانخ",
+      "target": "bayam"
+    },
+    {
+      "id": "id_0206",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ملفوف",
+      "target": "kubis"
+    },
+    {
+      "id": "id_0207",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "باذنجان",
+      "target": "terong"
+    },
+    {
+      "id": "id_0208",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كوسا",
+      "target": "zukini"
+    },
+    {
+      "id": "id_0209",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بروكلي",
+      "target": "brokoli"
+    },
+    {
+      "id": "id_0210",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "قرنبيط",
+      "target": "kembang kol"
+    },
+    {
+      "id": "id_0211",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فجل",
+      "target": "lobak"
+    },
+    {
+      "id": "id_0212",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرفس",
+      "target": "seledri"
+    },
+    {
+      "id": "id_0243",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "أرز",
+      "target": "beras"
+    },
+    {
+      "id": "id_0244",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ملح",
+      "target": "garam"
+    },
+    {
+      "id": "id_0245",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سكر",
+      "target": "gula"
+    },
+    {
+      "id": "id_0246",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "دقيق",
+      "target": "tepung"
+    },
+    {
+      "id": "id_0247",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فلفل أسود",
+      "target": "merica"
+    },
+    {
+      "id": "id_0248",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قمح",
+      "target": "gandum"
+    },
+    {
+      "id": "id_0249",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فاصوليا",
+      "target": "kacang"
+    },
+    {
+      "id": "id_0250",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "عدس",
+      "target": "lentil"
+    },
+    {
+      "id": "id_0251",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حمص",
+      "target": "kacang arab"
+    },
+    {
+      "id": "id_0252",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شوفان",
+      "target": "oat"
+    },
+    {
+      "id": "id_0253",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شعير",
+      "target": "jelai"
+    },
+    {
+      "id": "id_0254",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرفة",
+      "target": "kayu manis"
+    },
+    {
+      "id": "id_0255",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كمون",
+      "target": "jintan"
+    },
+    {
+      "id": "id_0256",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "نعناع",
+      "target": "mint"
+    },
+    {
+      "id": "id_0257",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زعتر",
+      "target": "timi"
+    },
+    {
+      "id": "id_0258",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زنجبيل",
+      "target": "jahe"
+    },
+    {
+      "id": "id_0259",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سمسم",
+      "target": "wijen"
+    },
+    {
+      "id": "id_0260",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "لوز",
+      "target": "almond"
+    },
+    {
+      "id": "id_0261",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "جوز",
+      "target": "kenari"
+    },
+    {
+      "id": "id_0262",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كركم",
+      "target": "kunyit"
+    },
+    {
+      "id": "id_0263",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "هيل",
+      "target": "kapulaga"
+    },
+    {
+      "id": "id_0264",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرنفل",
+      "target": "cengkeh"
+    },
+    {
+      "id": "id_0265",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كزبرة",
+      "target": "ketumbar"
+    },
+    {
+      "id": "id_0266",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "بقدونس",
+      "target": "peterseli"
+    },
+    {
+      "id": "id_0451",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقرأ",
+      "target": "membaca"
+    },
+    {
+      "id": "id_0452",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتب",
+      "target": "menulis"
+    },
+    {
+      "id": "id_0453",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتعلم",
+      "target": "belajar"
+    },
+    {
+      "id": "id_0454",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يدرس",
+      "target": "mempelajari"
+    },
+    {
+      "id": "id_0455",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسمع",
+      "target": "mendengar"
+    },
+    {
+      "id": "id_0456",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتحدث",
+      "target": "berbicara"
+    },
+    {
+      "id": "id_0457",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يرى",
+      "target": "melihat"
+    },
+    {
+      "id": "id_0458",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يذهب",
+      "target": "pergi"
+    },
+    {
+      "id": "id_0459",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأتي",
+      "target": "datang"
+    },
+    {
+      "id": "id_0460",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأكل",
+      "target": "makan"
+    },
+    {
+      "id": "id_0461",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرب",
+      "target": "minum"
+    },
+    {
+      "id": "id_0462",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينام",
+      "target": "tidur"
+    },
+    {
+      "id": "id_0463",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعمل",
+      "target": "bekerja"
+    },
+    {
+      "id": "id_0464",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يلعب",
+      "target": "bermain"
+    },
+    {
+      "id": "id_0465",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يساعد",
+      "target": "membantu"
+    },
+    {
+      "id": "id_0466",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعرف",
+      "target": "mengetahui"
+    },
+    {
+      "id": "id_0467",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفكر",
+      "target": "berpikir"
+    },
+    {
+      "id": "id_0468",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفتح",
+      "target": "membuka"
+    },
+    {
+      "id": "id_0469",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يغلق",
+      "target": "menutup"
+    },
+    {
+      "id": "id_0470",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفهم",
+      "target": "memahami"
+    },
+    {
+      "id": "id_0471",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتذكر",
+      "target": "mengingat"
+    },
+    {
+      "id": "id_0472",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينسى",
+      "target": "melupakan"
+    },
+    {
+      "id": "id_0473",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرح",
+      "target": "menjelaskan"
+    },
+    {
+      "id": "id_0474",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسأل",
+      "target": "bertanya"
+    },
+    {
+      "id": "id_0475",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يجيب",
+      "target": "menjawab"
+    },
+    {
+      "id": "id_0476",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحاول",
+      "target": "mencoba"
+    },
+    {
+      "id": "id_0477",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبدأ",
+      "target": "memulai"
+    },
+    {
+      "id": "id_0478",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينهي",
+      "target": "menyelesaikan"
+    },
+    {
+      "id": "id_0479",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبني",
+      "target": "membangun"
+    },
+    {
+      "id": "id_0480",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يختار",
+      "target": "memilih"
+    },
+    {
+      "id": "id_0481",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحلل",
+      "target": "menganalisis"
+    },
+    {
+      "id": "id_0482",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقارن",
+      "target": "membandingkan"
+    },
+    {
+      "id": "id_0483",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينظم",
+      "target": "mengatur"
+    },
+    {
+      "id": "id_0484",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحسن",
+      "target": "meningkatkan"
+    },
+    {
+      "id": "id_0485",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتشف",
+      "target": "menemukan"
+    },
+    {
+      "id": "id_0486",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنا",
+      "target": "saya"
+    },
+    {
+      "id": "id_0487",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنت",
+      "target": "kamu"
+    },
+    {
+      "id": "id_0488",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "نحن",
+      "target": "kami"
+    },
+    {
+      "id": "id_0489",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هو",
+      "target": "dia"
+    },
+    {
+      "id": "id_0491",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هم",
+      "target": "mereka"
+    },
+    {
+      "id": "id_0492",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هنا",
+      "target": "sini"
+    },
+    {
+      "id": "id_0493",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هناك",
+      "target": "sana"
+    },
+    {
+      "id": "id_0494",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "الآن",
+      "target": "sekarang"
+    },
+    {
+      "id": "id_0495",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "دائماً",
+      "target": "selalu"
+    },
+    {
+      "id": "id_0496",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أبداً",
+      "target": "tidak pernah"
+    },
+    {
+      "id": "id_0497",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "معاً",
+      "target": "bersama"
+    },
+    {
+      "id": "id_0498",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "و",
+      "target": "dan"
+    },
+    {
+      "id": "id_0499",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أو",
+      "target": "atau"
+    },
+    {
+      "id": "id_0500",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لكن",
+      "target": "tetapi"
+    },
+    {
+      "id": "id_0501",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأن",
+      "target": "karena"
+    },
+    {
+      "id": "id_0502",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "في",
+      "target": "di"
+    },
+    {
+      "id": "id_0503",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "على",
+      "target": "di atas"
+    },
+    {
+      "id": "id_0504",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "تحت",
+      "target": "di bawah"
+    },
+    {
+      "id": "id_0505",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بين",
+      "target": "antara"
+    },
+    {
+      "id": "id_0506",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "قبل",
+      "target": "sebelum"
+    },
+    {
+      "id": "id_0507",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بعد",
+      "target": "sesudah"
+    },
+    {
+      "id": "id_0508",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "خلال",
+      "target": "selama"
+    },
+    {
+      "id": "id_0509",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أحياناً",
+      "target": "terkadang"
+    },
+    {
+      "id": "id_0510",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "غالباً",
+      "target": "sering"
+    },
+    {
+      "id": "id_0511",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "سريعاً",
+      "target": "cepat"
+    },
+    {
+      "id": "id_0512",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ببطء",
+      "target": "pelan"
+    },
+    {
+      "id": "id_0513",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ومع ذلك",
+      "target": "namun"
+    },
+    {
+      "id": "id_0514",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لذلك",
+      "target": "karena itu"
+    },
+    {
+      "id": "id_0515",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بينما",
+      "target": "sementara"
+    },
+    {
+      "id": "id_0421",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صفر",
+      "target": "nol"
+    },
+    {
+      "id": "id_0422",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "واحد",
+      "target": "satu"
+    },
+    {
+      "id": "id_0423",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عشرة",
+      "target": "sepuluh"
+    },
+    {
+      "id": "id_0424",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مئة",
+      "target": "seratus"
+    },
+    {
+      "id": "id_0425",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ألف",
+      "target": "seribu"
+    },
+    {
+      "id": "id_0426",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "وقت",
+      "target": "waktu"
+    },
+    {
+      "id": "id_0427",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثانية",
+      "target": "detik"
+    },
+    {
+      "id": "id_0428",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دقيقة",
+      "target": "menit"
+    },
+    {
+      "id": "id_0429",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ساعة زمنية",
+      "target": "jam"
+    },
+    {
+      "id": "id_0430",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "يوم",
+      "target": "hari"
+    },
+    {
+      "id": "id_0431",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أسبوع",
+      "target": "minggu"
+    },
+    {
+      "id": "id_0432",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "شهر",
+      "target": "bulan"
+    },
+    {
+      "id": "id_0433",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سنة",
+      "target": "tahun"
+    },
+    {
+      "id": "id_0434",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صباح",
+      "target": "pagi"
+    },
+    {
+      "id": "id_0435",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مساء",
+      "target": "sore"
+    },
+    {
+      "id": "id_0436",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ليل",
+      "target": "malam"
+    },
+    {
+      "id": "id_0437",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اليوم",
+      "target": "hari ini"
+    },
+    {
+      "id": "id_0438",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "غداً",
+      "target": "besok"
+    },
+    {
+      "id": "id_0439",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أمس",
+      "target": "kemarin"
+    },
+    {
+      "id": "id_0440",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ظهيرة",
+      "target": "siang"
+    },
+    {
+      "id": "id_0441",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "منتصف الليل",
+      "target": "tengah malam"
+    },
+    {
+      "id": "id_0442",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تقويم",
+      "target": "kalender"
+    },
+    {
+      "id": "id_0443",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "جدول مواعيد",
+      "target": "jadwal"
+    },
+    {
+      "id": "id_0444",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الربيع",
+      "target": "musim semi"
+    },
+    {
+      "id": "id_0445",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الصيف",
+      "target": "musim panas"
+    },
+    {
+      "id": "id_0446",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الخريف",
+      "target": "musim gugur"
+    },
+    {
+      "id": "id_0447",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الشتاء",
+      "target": "musim dingin"
+    },
+    {
+      "id": "id_0448",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عقد زمني",
+      "target": "dekade"
+    },
+    {
+      "id": "id_0449",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "قرن زمني",
+      "target": "abad"
+    },
+    {
+      "id": "id_0450",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "موعد نهائي",
+      "target": "tenggat"
+    },
+    {
+      "id": "id_0391",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب",
+      "target": "komputer"
+    },
+    {
+      "id": "id_0392",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "هاتف",
+      "target": "telepon"
+    },
+    {
+      "id": "id_0393",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاشة",
+      "target": "layar"
+    },
+    {
+      "id": "id_0394",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "لوحة مفاتيح",
+      "target": "papan ketik"
+    },
+    {
+      "id": "id_0395",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "فأرة حاسوب",
+      "target": "tetikus"
+    },
+    {
+      "id": "id_0396",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "إنترنت",
+      "target": "internet"
+    },
+    {
+      "id": "id_0398",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ورقة",
+      "target": "kertas"
+    },
+    {
+      "id": "id_0399",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ملف",
+      "target": "berkas"
+    },
+    {
+      "id": "id_0400",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "رسالة",
+      "target": "pesan"
+    },
+    {
+      "id": "id_0401",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بريد إلكتروني",
+      "target": "surel"
+    },
+    {
+      "id": "id_0402",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بطارية",
+      "target": "baterai"
+    },
+    {
+      "id": "id_0403",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاحن",
+      "target": "pengisi daya"
+    },
+    {
+      "id": "id_0404",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب محمول",
+      "target": "laptop"
+    },
+    {
+      "id": "id_0405",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "جهاز لوحي",
+      "target": "tablet"
+    },
+    {
+      "id": "id_0406",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "طابعة",
+      "target": "printer"
+    },
+    {
+      "id": "id_0407",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مجلد",
+      "target": "folder"
+    },
+    {
+      "id": "id_0408",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كلمة مرور",
+      "target": "kata sandi"
+    },
+    {
+      "id": "id_0409",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "موقع إلكتروني",
+      "target": "situs web"
+    },
+    {
+      "id": "id_0410",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تطبيق",
+      "target": "aplikasi"
+    },
+    {
+      "id": "id_0411",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "سماعات رأس",
+      "target": "headphone"
+    },
+    {
+      "id": "id_0412",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكبر صوت",
+      "target": "pengeras suara"
+    },
+    {
+      "id": "id_0413",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كاميرا",
+      "target": "kamera"
+    },
+    {
+      "id": "id_0414",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "دباسة",
+      "target": "stapler"
+    },
+    {
+      "id": "id_0415",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مشبك ورق",
+      "target": "klip kertas"
+    },
+    {
+      "id": "id_0416",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "برمجيات",
+      "target": "perangkat lunak"
+    },
+    {
+      "id": "id_0417",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "عتاد حاسوب",
+      "target": "perangkat keras"
+    },
+    {
+      "id": "id_0418",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "قاعدة بيانات",
+      "target": "basis data"
+    },
+    {
+      "id": "id_0419",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "نسخة احتياطية",
+      "target": "cadangan"
+    },
+    {
+      "id": "id_0420",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تحديث",
+      "target": "pembaruan"
+    },
+    {
+      "id": "id_0516",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مرحباً",
+      "target": "halo"
+    },
+    {
+      "id": "id_0517",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "صباح الخير",
+      "target": "selamat pagi"
+    },
+    {
+      "id": "id_0518",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مساء الخير",
+      "target": "selamat malam"
+    },
+    {
+      "id": "id_0519",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تصبح على خير",
+      "target": "selamat tidur"
+    },
+    {
+      "id": "id_0520",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "من فضلك",
+      "target": "tolong"
+    },
+    {
+      "id": "id_0521",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً لك",
+      "target": "terima kasih"
+    },
+    {
+      "id": "id_0522",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عفواً",
+      "target": "sama-sama"
+    },
+    {
+      "id": "id_0523",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لو سمحت",
+      "target": "permisi"
+    },
+    {
+      "id": "id_0524",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا آسف",
+      "target": "maaf"
+    },
+    {
+      "id": "id_0525",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "إلى اللقاء",
+      "target": "sampai jumpa"
+    },
+    {
+      "id": "id_0526",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "نعم",
+      "target": "ya"
+    },
+    {
+      "id": "id_0527",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا",
+      "target": "tidak"
+    },
+    {
+      "id": "id_0528",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "كيف حالك",
+      "target": "apa kabar"
+    },
+    {
+      "id": "id_0529",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا بخير",
+      "target": "saya baik"
+    },
+    {
+      "id": "id_0530",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تشرفت بلقائك",
+      "target": "senang bertemu Anda"
+    },
+    {
+      "id": "id_0531",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أراك لاحقاً",
+      "target": "sampai nanti"
+    },
+    {
+      "id": "id_0532",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "اعتن بنفسك",
+      "target": "hati-hati"
+    },
+    {
+      "id": "id_0533",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا مشكلة",
+      "target": "tidak masalah"
+    },
+    {
+      "id": "id_0534",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالتأكيد",
+      "target": "tentu saja"
+    },
+    {
+      "id": "id_0535",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عمل رائع",
+      "target": "bagus sekali"
+    },
+    {
+      "id": "id_0536",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أقدر مساعدتك",
+      "target": "saya menghargai bantuan Anda"
+    },
+    {
+      "id": "id_0537",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك المساعدة",
+      "target": "bisakah Anda membantu saya"
+    },
+    {
+      "id": "id_0538",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "يوم سعيد لك",
+      "target": "semoga hari Anda menyenangkan"
+    },
+    {
+      "id": "id_0539",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أتمنى لك التوفيق",
+      "target": "semoga sukses"
+    },
+    {
+      "id": "id_0540",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أشكرك جزيلاً",
+      "target": "terima kasih banyak"
+    },
+    {
+      "id": "id_0361",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مدرسة",
+      "target": "sekolah"
+    },
+    {
+      "id": "id_0362",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "كتاب",
+      "target": "buku"
+    },
+    {
+      "id": "id_0363",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "دفتر",
+      "target": "buku catatan"
+    },
+    {
+      "id": "id_0364",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم حبر",
+      "target": "pulpen"
+    },
+    {
+      "id": "id_0365",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم رصاص",
+      "target": "pensil"
+    },
+    {
+      "id": "id_0366",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "ممحاة",
+      "target": "penghapus"
+    },
+    {
+      "id": "id_0367",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مسطرة",
+      "target": "penggaris"
+    },
+    {
+      "id": "id_0368",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "حقيبة ظهر",
+      "target": "tas punggung"
+    },
+    {
+      "id": "id_0369",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "فصل دراسي",
+      "target": "ruang kelas"
+    },
+    {
+      "id": "id_0370",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "معلم",
+      "target": "guru"
+    },
+    {
+      "id": "id_0371",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "طالب",
+      "target": "siswa"
+    },
+    {
+      "id": "id_0372",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درس",
+      "target": "pelajaran"
+    },
+    {
+      "id": "id_0373",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "واجب منزلي",
+      "target": "pekerjaan rumah"
+    },
+    {
+      "id": "id_0374",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "امتحان",
+      "target": "ujian"
+    },
+    {
+      "id": "id_0375",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مكتبة",
+      "target": "perpustakaan"
+    },
+    {
+      "id": "id_0376",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "جامعة",
+      "target": "universitas"
+    },
+    {
+      "id": "id_0377",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "سبورة",
+      "target": "papan tulis"
+    },
+    {
+      "id": "id_0378",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مبراة",
+      "target": "serutan"
+    },
+    {
+      "id": "id_0380",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صمغ",
+      "target": "lem"
+    },
+    {
+      "id": "id_0381",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قاموس",
+      "target": "kamus"
+    },
+    {
+      "id": "id_0382",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صفحة",
+      "target": "halaman"
+    },
+    {
+      "id": "id_0383",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مادة دراسية",
+      "target": "mata pelajaran"
+    },
+    {
+      "id": "id_0384",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درجة علمية",
+      "target": "nilai"
+    },
+    {
+      "id": "id_0385",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "شهادة",
+      "target": "sertifikat"
+    },
+    {
+      "id": "id_0386",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مختبر",
+      "target": "laboratorium"
+    },
+    {
+      "id": "id_0387",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "منهج دراسي",
+      "target": "kurikulum"
+    },
+    {
+      "id": "id_0388",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "محاضرة",
+      "target": "kuliah"
+    },
+    {
+      "id": "id_0389",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "بحث علمي",
+      "target": "penelitian"
+    },
+    {
+      "id": "id_0390",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "تخرج",
+      "target": "kelulusan"
+    },
+    {
+      "id": "id_0571",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "قطة",
+      "target": "kucing"
+    },
+    {
+      "id": "id_0572",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "كلب",
+      "target": "anjing"
+    },
+    {
+      "id": "id_0573",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "طائر",
+      "target": "burung"
+    },
+    {
+      "id": "id_0574",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حصان",
+      "target": "kuda"
+    },
+    {
+      "id": "id_0575",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بقرة",
+      "target": "sapi"
+    },
+    {
+      "id": "id_0576",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "خروف",
+      "target": "domba"
+    },
+    {
+      "id": "id_0577",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جمل",
+      "target": "unta"
+    },
+    {
+      "id": "id_0578",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أسد",
+      "target": "singa"
+    },
+    {
+      "id": "id_0579",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فيل",
+      "target": "gajah"
+    },
+    {
+      "id": "id_0580",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أرنب",
+      "target": "kelinci"
+    },
+    {
+      "id": "id_0581",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطة",
+      "target": "bebek"
+    },
+    {
+      "id": "id_0582",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نحلة",
+      "target": "lebah"
+    },
+    {
+      "id": "id_0583",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فراشة",
+      "target": "kupu-kupu"
+    },
+    {
+      "id": "id_0584",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نبات",
+      "target": "tanaman"
+    },
+    {
+      "id": "id_0585",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "ورقة شجر",
+      "target": "daun"
+    },
+    {
+      "id": "id_0586",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "زرافة",
+      "target": "jerapah"
+    },
+    {
+      "id": "id_0587",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غزال",
+      "target": "rusa"
+    },
+    {
+      "id": "id_0588",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "سلحفاة",
+      "target": "penyu"
+    },
+    {
+      "id": "id_0589",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "دلفين",
+      "target": "lumba-lumba"
+    },
+    {
+      "id": "id_0590",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حوت",
+      "target": "paus"
+    },
+    {
+      "id": "id_0591",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نسر",
+      "target": "elang"
+    },
+    {
+      "id": "id_0592",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حمامة",
+      "target": "merpati"
+    },
+    {
+      "id": "id_0593",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نملة",
+      "target": "semut"
+    },
+    {
+      "id": "id_0594",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بذرة",
+      "target": "benih"
+    },
+    {
+      "id": "id_0595",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جذر",
+      "target": "akar"
+    },
+    {
+      "id": "id_0596",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غصن",
+      "target": "ranting"
+    },
+    {
+      "id": "id_0597",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطريق",
+      "target": "pinguin"
+    },
+    {
+      "id": "id_0599",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نخلة",
+      "target": "pohon palem"
+    },
+    {
+      "id": "id_0600",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "مرجان",
+      "target": "karang"
+    },
+    {
+      "id": "id_0631",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مدينة",
+      "target": "kota"
+    },
+    {
+      "id": "id_0632",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قرية",
+      "target": "desa"
+    },
+    {
+      "id": "id_0633",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شارع",
+      "target": "jalan"
+    },
+    {
+      "id": "id_0634",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "منزل",
+      "target": "rumah"
+    },
+    {
+      "id": "id_0635",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مبنى",
+      "target": "bangunan"
+    },
+    {
+      "id": "id_0636",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مستشفى",
+      "target": "rumah sakit"
+    },
+    {
+      "id": "id_0637",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "سوق",
+      "target": "pasar"
+    },
+    {
+      "id": "id_0638",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متجر",
+      "target": "toko"
+    },
+    {
+      "id": "id_0640",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جسر",
+      "target": "jembatan"
+    },
+    {
+      "id": "id_0641",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يمين",
+      "target": "kanan"
+    },
+    {
+      "id": "id_0642",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يسار",
+      "target": "kiri"
+    },
+    {
+      "id": "id_0643",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شمال",
+      "target": "utara"
+    },
+    {
+      "id": "id_0644",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جنوب",
+      "target": "selatan"
+    },
+    {
+      "id": "id_0645",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شرق",
+      "target": "timur"
+    },
+    {
+      "id": "id_0646",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "غرب",
+      "target": "barat"
+    },
+    {
+      "id": "id_0647",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "صيدلية",
+      "target": "apotek"
+    },
+    {
+      "id": "id_0648",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مخبز",
+      "target": "toko roti"
+    },
+    {
+      "id": "id_0649",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مطعم",
+      "target": "restoran"
+    },
+    {
+      "id": "id_0650",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متحف",
+      "target": "museum"
+    },
+    {
+      "id": "id_0651",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مكتب بريد",
+      "target": "kantor pos"
+    },
+    {
+      "id": "id_0652",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "رصيف مشاة",
+      "target": "trotoar"
+    },
+    {
+      "id": "id_0653",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "تقاطع طرق",
+      "target": "persimpangan"
+    },
+    {
+      "id": "id_0654",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "إشارة مرور",
+      "target": "lampu lalu lintas"
+    },
+    {
+      "id": "id_0655",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "وسط المدينة",
+      "target": "pusat kota"
+    },
+    {
+      "id": "id_0656",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ميدان عام",
+      "target": "alun-alun"
+    },
+    {
+      "id": "id_0657",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "موقف سيارات",
+      "target": "tempat parkir"
+    },
+    {
+      "id": "id_0658",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حي سكني",
+      "target": "lingkungan"
+    },
+    {
+      "id": "id_0659",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "نفق",
+      "target": "terowongan"
+    },
+    {
+      "id": "id_0660",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ممر مشاة",
+      "target": "penyeberangan"
+    },
+    {
+      "id": "id_0661",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب",
+      "target": "dokter"
+    },
+    {
+      "id": "id_0662",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس",
+      "target": "insinyur"
+    },
+    {
+      "id": "id_0663",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ممرض",
+      "target": "perawat"
+    },
+    {
+      "id": "id_0664",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مزارع",
+      "target": "petani"
+    },
+    {
+      "id": "id_0665",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طباخ",
+      "target": "koki"
+    },
+    {
+      "id": "id_0666",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طيار",
+      "target": "pilot"
+    },
+    {
+      "id": "id_0667",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "نجار",
+      "target": "tukang kayu"
+    },
+    {
+      "id": "id_0668",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "خياط",
+      "target": "penjahit"
+    },
+    {
+      "id": "id_0669",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رياضة",
+      "target": "olahraga"
+    },
+    {
+      "id": "id_0670",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة قدم",
+      "target": "sepak bola"
+    },
+    {
+      "id": "id_0671",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباحة",
+      "target": "renang"
+    },
+    {
+      "id": "id_0672",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "جري",
+      "target": "lari"
+    },
+    {
+      "id": "id_0673",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة سلة",
+      "target": "bola basket"
+    },
+    {
+      "id": "id_0674",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "فريق",
+      "target": "tim"
+    },
+    {
+      "id": "id_0675",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ملعب",
+      "target": "stadion"
+    },
+    {
+      "id": "id_0676",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مبرمج",
+      "target": "pemrogram"
+    },
+    {
+      "id": "id_0677",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "عالم",
+      "target": "ilmuwan"
+    },
+    {
+      "id": "id_0678",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "معماري",
+      "target": "arsitek"
+    },
+    {
+      "id": "id_0679",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب أسنان",
+      "target": "dokter gigi"
+    },
+    {
+      "id": "id_0680",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كهربائي",
+      "target": "teknisi listrik"
+    },
+    {
+      "id": "id_0681",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباك",
+      "target": "tukang ledeng"
+    },
+    {
+      "id": "id_0682",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مدرب رياضي",
+      "target": "pelatih"
+    },
+    {
+      "id": "id_0683",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة طائرة",
+      "target": "bola voli"
+    },
+    {
+      "id": "id_0684",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تنس",
+      "target": "tenis"
+    },
+    {
+      "id": "id_0685",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ركوب الدراجات",
+      "target": "bersepeda"
+    },
+    {
+      "id": "id_0686",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تسلق الجبال",
+      "target": "mendaki"
+    },
+    {
+      "id": "id_0687",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صيدلي",
+      "target": "apoteker"
+    },
+    {
+      "id": "id_0688",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مترجم",
+      "target": "penerjemah"
+    },
+    {
+      "id": "id_0689",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رماية بالقوس",
+      "target": "panahan"
+    },
+    {
+      "id": "id_0690",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ميدالية",
+      "target": "medali"
+    },
+    {
+      "id": "id_0691",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خشب",
+      "target": "kayu"
+    },
+    {
+      "id": "id_0692",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "معدن",
+      "target": "logam"
+    },
+    {
+      "id": "id_0693",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بلاستيك",
+      "target": "plastik"
+    },
+    {
+      "id": "id_0694",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجر",
+      "target": "batu"
+    },
+    {
+      "id": "id_0695",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قطن",
+      "target": "katun"
+    },
+    {
+      "id": "id_0696",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صوف",
+      "target": "wol"
+    },
+    {
+      "id": "id_0697",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جلد طبيعي",
+      "target": "kulit"
+    },
+    {
+      "id": "id_0698",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "سعر",
+      "target": "harga"
+    },
+    {
+      "id": "id_0699",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نقود",
+      "target": "uang"
+    },
+    {
+      "id": "id_0700",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صندوق",
+      "target": "kotak"
+    },
+    {
+      "id": "id_0701",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "وزن",
+      "target": "berat"
+    },
+    {
+      "id": "id_0702",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجم",
+      "target": "ukuran"
+    },
+    {
+      "id": "id_0703",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طول",
+      "target": "panjang"
+    },
+    {
+      "id": "id_0704",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "متر",
+      "target": "meter"
+    },
+    {
+      "id": "id_0705",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "كيلوغرام",
+      "target": "kilogram"
+    },
+    {
+      "id": "id_0706",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حرير",
+      "target": "sutra"
+    },
+    {
+      "id": "id_0707",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "مطاط",
+      "target": "karet"
+    },
+    {
+      "id": "id_0708",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فولاذ",
+      "target": "baja"
+    },
+    {
+      "id": "id_0709",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نحاس",
+      "target": "tembaga"
+    },
+    {
+      "id": "id_0710",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طين",
+      "target": "tanah liat"
+    },
+    {
+      "id": "id_0711",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رمل",
+      "target": "pasir"
+    },
+    {
+      "id": "id_0712",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "إيصال شراء",
+      "target": "kuitansi"
+    },
+    {
+      "id": "id_0713",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خصم سعر",
+      "target": "diskon"
+    },
+    {
+      "id": "id_0714",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زبون",
+      "target": "pelanggan"
+    },
+    {
+      "id": "id_0715",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بائع",
+      "target": "penjual"
+    },
+    {
+      "id": "id_0716",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جودة",
+      "target": "kualitas"
+    },
+    {
+      "id": "id_0717",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ألمنيوم",
+      "target": "aluminium"
+    },
+    {
+      "id": "id_0718",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رخام",
+      "target": "marmer"
+    },
+    {
+      "id": "id_0719",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ضمان منتج",
+      "target": "garansi"
+    },
+    {
+      "id": "id_0720",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فاتورة",
+      "target": "faktur"
+    },
+    {
+      "id": "id_0541",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شمس",
+      "target": "matahari"
+    },
+    {
+      "id": "id_0543",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نجم",
+      "target": "bintang"
+    },
+    {
+      "id": "id_0544",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سماء",
+      "target": "langit"
+    },
+    {
+      "id": "id_0545",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سحابة",
+      "target": "awan"
+    },
+    {
+      "id": "id_0546",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مطر",
+      "target": "hujan"
+    },
+    {
+      "id": "id_0547",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ثلج",
+      "target": "salju"
+    },
+    {
+      "id": "id_0548",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رياح",
+      "target": "angin"
+    },
+    {
+      "id": "id_0549",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحر",
+      "target": "laut"
+    },
+    {
+      "id": "id_0550",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نهر",
+      "target": "sungai"
+    },
+    {
+      "id": "id_0551",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جبل",
+      "target": "gunung"
+    },
+    {
+      "id": "id_0552",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "غابة",
+      "target": "hutan"
+    },
+    {
+      "id": "id_0553",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "صحراء",
+      "target": "gurun"
+    },
+    {
+      "id": "id_0554",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جزيرة",
+      "target": "pulau"
+    },
+    {
+      "id": "id_0555",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "طقس",
+      "target": "cuaca"
+    },
+    {
+      "id": "id_0556",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "محيط",
+      "target": "samudra"
+    },
+    {
+      "id": "id_0557",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحيرة",
+      "target": "danau"
+    },
+    {
+      "id": "id_0558",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "وادي",
+      "target": "lembah"
+    },
+    {
+      "id": "id_0559",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شاطئ",
+      "target": "pantai"
+    },
+    {
+      "id": "id_0560",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "عاصفة",
+      "target": "badai"
+    },
+    {
+      "id": "id_0561",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ضباب",
+      "target": "kabut"
+    },
+    {
+      "id": "id_0562",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رعد",
+      "target": "guntur"
+    },
+    {
+      "id": "id_0563",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "برق",
+      "target": "petir"
+    },
+    {
+      "id": "id_0564",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قوس قزح",
+      "target": "pelangi"
+    },
+    {
+      "id": "id_0565",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شلال",
+      "target": "air terjun"
+    },
+    {
+      "id": "id_0566",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "كوكب",
+      "target": "planet"
+    },
+    {
+      "id": "id_0567",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مناخ",
+      "target": "iklim"
+    },
+    {
+      "id": "id_0568",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رطوبة",
+      "target": "kelembapan"
+    },
+    {
+      "id": "id_0569",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "أفق",
+      "target": "cakrawala"
+    },
+    {
+      "id": "id_0570",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نسيم عليل",
+      "target": "angin sepoi"
+    },
+    {
+      "id": "id_0601",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة",
+      "target": "mobil"
+    },
+    {
+      "id": "id_0602",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حافلة",
+      "target": "bus"
+    },
+    {
+      "id": "id_0603",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار",
+      "target": "kereta"
+    },
+    {
+      "id": "id_0604",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طائرة",
+      "target": "pesawat"
+    },
+    {
+      "id": "id_0605",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "دراجة هوائية",
+      "target": "sepeda"
+    },
+    {
+      "id": "id_0606",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفينة",
+      "target": "kapal"
+    },
+    {
+      "id": "id_0607",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قارب",
+      "target": "perahu"
+    },
+    {
+      "id": "id_0608",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة أجرة",
+      "target": "taksi"
+    },
+    {
+      "id": "id_0610",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "تذكرة",
+      "target": "tiket"
+    },
+    {
+      "id": "id_0611",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حقيبة سفر",
+      "target": "koper"
+    },
+    {
+      "id": "id_0612",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفر",
+      "target": "bepergian"
+    },
+    {
+      "id": "id_0613",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مطار",
+      "target": "bandara"
+    },
+    {
+      "id": "id_0614",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة",
+      "target": "stasiun"
+    },
+    {
+      "id": "id_0615",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "خريطة",
+      "target": "peta"
+    },
+    {
+      "id": "id_0616",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "شاحنة",
+      "target": "truk"
+    },
+    {
+      "id": "id_0617",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار أنفاق",
+      "target": "kereta bawah tanah"
+    },
+    {
+      "id": "id_0618",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "جواز سفر",
+      "target": "paspor"
+    },
+    {
+      "id": "id_0619",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "فندق",
+      "target": "hotel"
+    },
+    {
+      "id": "id_0620",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "رحلة",
+      "target": "perjalanan"
+    },
+    {
+      "id": "id_0621",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سائق",
+      "target": "pengemudi"
+    },
+    {
+      "id": "id_0622",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "راكب",
+      "target": "penumpang"
+    },
+    {
+      "id": "id_0623",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "عجلة",
+      "target": "roda"
+    },
+    {
+      "id": "id_0624",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وقود",
+      "target": "bahan bakar"
+    },
+    {
+      "id": "id_0625",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حركة المرور",
+      "target": "lalu lintas"
+    },
+    {
+      "id": "id_0626",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ميناء",
+      "target": "pelabuhan"
+    },
+    {
+      "id": "id_0627",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وجهة سفر",
+      "target": "tujuan"
+    },
+    {
+      "id": "id_0628",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مغادرة",
+      "target": "keberangkatan"
+    },
+    {
+      "id": "id_0629",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وصول",
+      "target": "kedatangan"
+    },
+    {
+      "id": "id_0630",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "بوصلة",
+      "target": "kompas"
+    }
+  ]
+}

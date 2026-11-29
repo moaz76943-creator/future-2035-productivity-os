@@ -1,0 +1,6505 @@
+{
+  "lang": "pl",
+  "generated_at_utc": "2026-11-29T06:56:42Z",
+  "count": 722,
+  "items": [
+    {
+      "id": "pl_0051",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ثلاجة",
+      "target": "lodówka"
+    },
+    {
+      "id": "pl_0052",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة ملابس",
+      "target": "pralka"
+    },
+    {
+      "id": "pl_0053",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة صحون",
+      "target": "zmywarka"
+    },
+    {
+      "id": "pl_0054",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن",
+      "target": "piekarnik"
+    },
+    {
+      "id": "pl_0055",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "موقد طهي",
+      "target": "kuchenka"
+    },
+    {
+      "id": "pl_0056",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "تلفاز",
+      "target": "telewizor"
+    },
+    {
+      "id": "pl_0057",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكواة",
+      "target": "żelazko"
+    },
+    {
+      "id": "pl_0058",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكنسة كهربائية",
+      "target": "odkurzacz"
+    },
+    {
+      "id": "pl_0059",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكيف هواء",
+      "target": "klimatyzacja"
+    },
+    {
+      "id": "pl_0060",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مروحة",
+      "target": "wentylator"
+    },
+    {
+      "id": "pl_0116",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن ميكروويف",
+      "target": "kuchenka mikrofalowa"
+    },
+    {
+      "id": "pl_0117",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غلاية ماء كهربائية",
+      "target": "czajnik elektryczny"
+    },
+    {
+      "id": "pl_0118",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "خلاط كهربائي",
+      "target": "blender"
+    },
+    {
+      "id": "pl_0119",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محمصة خبز",
+      "target": "toster"
+    },
+    {
+      "id": "pl_0120",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف شعر",
+      "target": "suszarka do włosów"
+    },
+    {
+      "id": "pl_0121",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ماكينة قهوة",
+      "target": "ekspres do kawy"
+    },
+    {
+      "id": "pl_0122",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "جهاز تحكم عن بعد",
+      "target": "pilot zdalnego sterowania"
+    },
+    {
+      "id": "pl_0123",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مقبس كهرباء",
+      "target": "gniazdko elektryczne"
+    },
+    {
+      "id": "pl_0124",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مصباح كهربائي",
+      "target": "żarówka"
+    },
+    {
+      "id": "pl_0169",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "شفاط المطبخ",
+      "target": "okap kuchenny"
+    },
+    {
+      "id": "pl_0170",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف ملابس",
+      "target": "suszarka bębnowa"
+    },
+    {
+      "id": "pl_0171",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجمّد طعام",
+      "target": "zamrażarka"
+    },
+    {
+      "id": "pl_0172",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "جهاز تنقية الهواء",
+      "target": "oczyszczacz powietrza"
+    },
+    {
+      "id": "pl_0173",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "سخان ماء",
+      "target": "podgrzewacz wody"
+    },
+    {
+      "id": "pl_0174",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "سلك توصيل كهربائي",
+      "target": "przedłużacz"
+    },
+    {
+      "id": "pl_0175",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مفتاح الكهرباء",
+      "target": "włącznik światła"
+    },
+    {
+      "id": "pl_0021",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حمّام",
+      "target": "łazienka"
+    },
+    {
+      "id": "pl_0022",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون",
+      "target": "mydło"
+    },
+    {
+      "id": "pl_0023",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "منشفة",
+      "target": "ręcznik"
+    },
+    {
+      "id": "pl_0024",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة أسنان",
+      "target": "szczoteczka do zębów"
+    },
+    {
+      "id": "pl_0025",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "معجون أسنان",
+      "target": "pasta do zębów"
+    },
+    {
+      "id": "pl_0026",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "شامبو",
+      "target": "szampon"
+    },
+    {
+      "id": "pl_0027",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مرآة",
+      "target": "lustro"
+    },
+    {
+      "id": "pl_0028",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مغسلة",
+      "target": "umywalka"
+    },
+    {
+      "id": "pl_0029",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صنبور ماء",
+      "target": "kran"
+    },
+    {
+      "id": "pl_0030",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "دُش الاستحمام",
+      "target": "prysznic"
+    },
+    {
+      "id": "pl_0089",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مشط",
+      "target": "grzebień"
+    },
+    {
+      "id": "pl_0090",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "إسفنجة الاستحمام",
+      "target": "gąbka kąpielowa"
+    },
+    {
+      "id": "pl_0091",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حوض الاستحمام",
+      "target": "wanna"
+    },
+    {
+      "id": "pl_0092",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ورق المرحاض",
+      "target": "papier toaletowy"
+    },
+    {
+      "id": "pl_0093",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رداء الحمام",
+      "target": "szlafrok"
+    },
+    {
+      "id": "pl_0094",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون سائل",
+      "target": "mydło w płynie"
+    },
+    {
+      "id": "pl_0095",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سجادة الحمام",
+      "target": "dywanik łazienkowy"
+    },
+    {
+      "id": "pl_0096",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سلة الغسيل",
+      "target": "kosz na pranie"
+    },
+    {
+      "id": "pl_0097",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "كريم مرطب",
+      "target": "krem nawilżający"
+    },
+    {
+      "id": "pl_0148",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "بلسم الشعر",
+      "target": "odżywka do włosów"
+    },
+    {
+      "id": "pl_0149",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "خيط تنظيف الأسنان",
+      "target": "nić dentystyczna"
+    },
+    {
+      "id": "pl_0150",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مقص الأظافر",
+      "target": "nożyczki do paznokci"
+    },
+    {
+      "id": "pl_0151",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رف الحمام",
+      "target": "półka łazienkowa"
+    },
+    {
+      "id": "pl_0152",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مصرف المياه",
+      "target": "odpływ wody"
+    },
+    {
+      "id": "pl_0153",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حامل الصابون",
+      "target": "mydelniczka"
+    },
+    {
+      "id": "pl_0154",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "يغسل يديه",
+      "target": "myć ręce"
+    },
+    {
+      "id": "pl_0031",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غرفة النوم",
+      "target": "sypialnia"
+    },
+    {
+      "id": "pl_0032",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير",
+      "target": "łóżko"
+    },
+    {
+      "id": "pl_0033",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة",
+      "target": "poduszka"
+    },
+    {
+      "id": "pl_0034",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "بطانية",
+      "target": "koc"
+    },
+    {
+      "id": "pl_0035",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ملاءة سرير",
+      "target": "prześcieradło"
+    },
+    {
+      "id": "pl_0036",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة ملابس",
+      "target": "szafa na ubrania"
+    },
+    {
+      "id": "pl_0037",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مصباح ليلي",
+      "target": "lampka nocna"
+    },
+    {
+      "id": "pl_0038",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ساعة منبهة",
+      "target": "budzik"
+    },
+    {
+      "id": "pl_0039",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ستارة",
+      "target": "zasłona"
+    },
+    {
+      "id": "pl_0040",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "نوم",
+      "target": "sen"
+    },
+    {
+      "id": "pl_0098",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة جانب السرير",
+      "target": "szafka nocna"
+    },
+    {
+      "id": "pl_0099",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء الوسادة",
+      "target": "poszewka na poduszkę"
+    },
+    {
+      "id": "pl_0100",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مرتبة السرير",
+      "target": "materac"
+    },
+    {
+      "id": "pl_0101",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "علاقة ملابس",
+      "target": "wieszak na ubrania"
+    },
+    {
+      "id": "pl_0102",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "درج",
+      "target": "szuflada"
+    },
+    {
+      "id": "pl_0103",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء السرير",
+      "target": "narzuta na łóżko"
+    },
+    {
+      "id": "pl_0104",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة أدراج",
+      "target": "komoda"
+    },
+    {
+      "id": "pl_0105",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مهد طفل",
+      "target": "łóżeczko dziecięce"
+    },
+    {
+      "id": "pl_0106",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف",
+      "target": "kołdra"
+    },
+    {
+      "id": "pl_0155",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طقم أغطية سرير",
+      "target": "pościel"
+    },
+    {
+      "id": "pl_0156",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير بطابقين",
+      "target": "łóżko piętrowe"
+    },
+    {
+      "id": "pl_0157",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة طبية",
+      "target": "poduszka ortopedyczna"
+    },
+    {
+      "id": "pl_0158",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لوح رأس السرير",
+      "target": "zagłówek łóżka"
+    },
+    {
+      "id": "pl_0159",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "قيلولة",
+      "target": "drzemka"
+    },
+    {
+      "id": "pl_0160",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "يرتب السرير",
+      "target": "ścielić łóżko"
+    },
+    {
+      "id": "pl_0161",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "يستيقظ مبكراً",
+      "target": "budzić się wcześnie"
+    },
+    {
+      "id": "pl_0001",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أحمر",
+      "target": "czerwony"
+    },
+    {
+      "id": "pl_0002",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق",
+      "target": "niebieski"
+    },
+    {
+      "id": "pl_0003",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أخضر",
+      "target": "zielony"
+    },
+    {
+      "id": "pl_0004",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أصفر",
+      "target": "żółty"
+    },
+    {
+      "id": "pl_0005",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أبيض",
+      "target": "biały"
+    },
+    {
+      "id": "pl_0006",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أسود",
+      "target": "czarny"
+    },
+    {
+      "id": "pl_0007",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "برتقالي",
+      "target": "pomarańczowy"
+    },
+    {
+      "id": "pl_0008",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بني",
+      "target": "brązowy"
+    },
+    {
+      "id": "pl_0009",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "وردي",
+      "target": "różowy"
+    },
+    {
+      "id": "pl_0010",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "لون",
+      "target": "kolor"
+    },
+    {
+      "id": "pl_0071",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "رمادي",
+      "target": "szary"
+    },
+    {
+      "id": "pl_0072",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بنفسجي",
+      "target": "fioletowy"
+    },
+    {
+      "id": "pl_0073",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق سماوي",
+      "target": "błękitny"
+    },
+    {
+      "id": "pl_0074",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بيج",
+      "target": "beżowy"
+    },
+    {
+      "id": "pl_0075",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فيروزي",
+      "target": "turkusowy"
+    },
+    {
+      "id": "pl_0076",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "ذهبي",
+      "target": "złoty"
+    },
+    {
+      "id": "pl_0077",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فضي",
+      "target": "srebrny"
+    },
+    {
+      "id": "pl_0078",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فاتح اللون",
+      "target": "jasny"
+    },
+    {
+      "id": "pl_0079",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "داكن اللون",
+      "target": "ciemny"
+    },
+    {
+      "id": "pl_0134",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عنابي",
+      "target": "bordowy"
+    },
+    {
+      "id": "pl_0135",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زيتوني",
+      "target": "oliwkowy"
+    },
+    {
+      "id": "pl_0136",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "كحلي",
+      "target": "granatowy"
+    },
+    {
+      "id": "pl_0137",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "كريمي",
+      "target": "kremowy"
+    },
+    {
+      "id": "pl_0138",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "شفاف",
+      "target": "przezroczysty"
+    },
+    {
+      "id": "pl_0139",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زاهي الألوان",
+      "target": "jaskrawy"
+    },
+    {
+      "id": "pl_0140",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "باهت اللون",
+      "target": "blady"
+    },
+    {
+      "id": "pl_0061",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "حديقة",
+      "target": "ogród"
+    },
+    {
+      "id": "pl_0062",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مكنسة يدوية",
+      "target": "miotła"
+    },
+    {
+      "id": "pl_0063",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "دلو",
+      "target": "wiadro"
+    },
+    {
+      "id": "pl_0064",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة المهملات",
+      "target": "kosz na śmieci"
+    },
+    {
+      "id": "pl_0065",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ممسحة أرضيات",
+      "target": "mop do podłogi"
+    },
+    {
+      "id": "pl_0066",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "قطعة قماش للتنظيف",
+      "target": "ściereczka"
+    },
+    {
+      "id": "pl_0067",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مسحوق غسيل",
+      "target": "proszek do prania"
+    },
+    {
+      "id": "pl_0068",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "أصيص زهور",
+      "target": "doniczka"
+    },
+    {
+      "id": "pl_0069",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "خرطوم ماء",
+      "target": "wąż ogrodowy"
+    },
+    {
+      "id": "pl_0070",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "نظيف",
+      "target": "czysty"
+    },
+    {
+      "id": "pl_0125",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرود غبار",
+      "target": "szufelka"
+    },
+    {
+      "id": "pl_0126",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "كيس قمامة",
+      "target": "worek na śmieci"
+    },
+    {
+      "id": "pl_0127",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "إسفنجة جلي",
+      "target": "gąbka do naczyń"
+    },
+    {
+      "id": "pl_0128",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "إبريق سقي النباتات",
+      "target": "konewka"
+    },
+    {
+      "id": "pl_0129",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرفة حديقة",
+      "target": "łopata"
+    },
+    {
+      "id": "pl_0130",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشط حديقة",
+      "target": "grabie"
+    },
+    {
+      "id": "pl_0131",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عشب الحديقة",
+      "target": "trawnik"
+    },
+    {
+      "id": "pl_0132",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سياج الحديقة",
+      "target": "ogrodzenie"
+    },
+    {
+      "id": "pl_0133",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "قفازات تنظيف",
+      "target": "rękawice gumowe"
+    },
+    {
+      "id": "pl_0176",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "جزازة العشب",
+      "target": "kosiarka"
+    },
+    {
+      "id": "pl_0177",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقص تقليم الأشجار",
+      "target": "sekator"
+    },
+    {
+      "id": "pl_0178",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عربة حديقة يدوية",
+      "target": "taczka"
+    },
+    {
+      "id": "pl_0179",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سماد طبيعي",
+      "target": "nawóz naturalny"
+    },
+    {
+      "id": "pl_0180",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منظف الزجاج",
+      "target": "płyn do szyb"
+    },
+    {
+      "id": "pl_0181",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ينفض الغبار",
+      "target": "wycierać kurz"
+    },
+    {
+      "id": "pl_0182",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "يسقي الزهور",
+      "target": "podlewać kwiaty"
+    },
+    {
+      "id": "pl_0011",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مطبخ",
+      "target": "kuchnia"
+    },
+    {
+      "id": "pl_0012",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "طبق",
+      "target": "talerz"
+    },
+    {
+      "id": "pl_0013",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كوب",
+      "target": "szklanka"
+    },
+    {
+      "id": "pl_0014",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة",
+      "target": "łyżka"
+    },
+    {
+      "id": "pl_0015",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوكة",
+      "target": "widelec"
+    },
+    {
+      "id": "pl_0016",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سكين المطبخ",
+      "target": "nóż"
+    },
+    {
+      "id": "pl_0017",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "قدر",
+      "target": "garnek"
+    },
+    {
+      "id": "pl_0018",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقلاة",
+      "target": "patelnia"
+    },
+    {
+      "id": "pl_0019",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فنجان",
+      "target": "filiżanka"
+    },
+    {
+      "id": "pl_0020",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "طاولة الطعام",
+      "target": "stół jadalny"
+    },
+    {
+      "id": "pl_0080",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق شاي",
+      "target": "czajnik"
+    },
+    {
+      "id": "pl_0081",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "وعاء عميق",
+      "target": "miska"
+    },
+    {
+      "id": "pl_0082",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صينية",
+      "target": "taca"
+    },
+    {
+      "id": "pl_0083",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "لوح التقطيع",
+      "target": "deska do krojenia"
+    },
+    {
+      "id": "pl_0084",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة",
+      "target": "durszlak"
+    },
+    {
+      "id": "pl_0085",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مبشرة",
+      "target": "tarka"
+    },
+    {
+      "id": "pl_0086",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مغرفة",
+      "target": "chochla"
+    },
+    {
+      "id": "pl_0087",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منديل المائدة",
+      "target": "serwetka"
+    },
+    {
+      "id": "pl_0088",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "برطمان",
+      "target": "słoik"
+    },
+    {
+      "id": "pl_0141",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منخل",
+      "target": "sitko"
+    },
+    {
+      "id": "pl_0142",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوبك العجين",
+      "target": "wałek do ciasta"
+    },
+    {
+      "id": "pl_0143",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مريول المطبخ",
+      "target": "fartuch kuchenny"
+    },
+    {
+      "id": "pl_0144",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خزانة المطبخ",
+      "target": "szafka kuchenna"
+    },
+    {
+      "id": "pl_0145",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سطح العمل في المطبخ",
+      "target": "blat kuchenny"
+    },
+    {
+      "id": "pl_0146",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "أواني المطبخ",
+      "target": "naczynia kuchenne"
+    },
+    {
+      "id": "pl_0147",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "يطهو الطعام",
+      "target": "gotować jedzenie"
+    },
+    {
+      "id": "pl_0041",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "غرفة الجلوس",
+      "target": "salon"
+    },
+    {
+      "id": "pl_0042",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "أريكة",
+      "target": "kanapa"
+    },
+    {
+      "id": "pl_0043",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي",
+      "target": "krzesło"
+    },
+    {
+      "id": "pl_0044",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة",
+      "target": "stół"
+    },
+    {
+      "id": "pl_0045",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "سجادة",
+      "target": "dywan"
+    },
+    {
+      "id": "pl_0046",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "نافذة",
+      "target": "okno"
+    },
+    {
+      "id": "pl_0047",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "باب",
+      "target": "drzwi"
+    },
+    {
+      "id": "pl_0048",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "حائط",
+      "target": "ściana"
+    },
+    {
+      "id": "pl_0049",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مصباح",
+      "target": "lampa"
+    },
+    {
+      "id": "pl_0050",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مقعد مريح",
+      "target": "fotel"
+    },
+    {
+      "id": "pl_0107",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة القهوة",
+      "target": "stolik kawowy"
+    },
+    {
+      "id": "pl_0108",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مكتبة منزلية",
+      "target": "regał na książki"
+    },
+    {
+      "id": "pl_0109",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "رف حائط",
+      "target": "półka ścienna"
+    },
+    {
+      "id": "pl_0110",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "إطار صورة",
+      "target": "ramka na zdjęcia"
+    },
+    {
+      "id": "pl_0111",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مزهرية",
+      "target": "wazon"
+    },
+    {
+      "id": "pl_0112",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ساعة حائط",
+      "target": "zegar ścienny"
+    },
+    {
+      "id": "pl_0113",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "سقف الغرفة",
+      "target": "sufit"
+    },
+    {
+      "id": "pl_0114",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "أرضية الغرفة",
+      "target": "podłoga"
+    },
+    {
+      "id": "pl_0115",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "أثاث المنزل",
+      "target": "meble"
+    },
+    {
+      "id": "pl_0162",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ثريا السقف",
+      "target": "żyrandol"
+    },
+    {
+      "id": "pl_0163",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مدفأة حائط",
+      "target": "kominek"
+    },
+    {
+      "id": "pl_0164",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "شرفة",
+      "target": "balkon"
+    },
+    {
+      "id": "pl_0165",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممر المنزل",
+      "target": "korytarz"
+    },
+    {
+      "id": "pl_0166",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممسحة الأرجل",
+      "target": "wycieraczka"
+    },
+    {
+      "id": "pl_0167",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "عتبة النافذة",
+      "target": "parapet"
+    },
+    {
+      "id": "pl_0168",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "living",
+      "ar": "أهلاً بكم في بيتنا",
+      "target": "witamy w naszym domu"
+    },
+    {
+      "id": "pl_0227",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رأس",
+      "target": "głowa"
+    },
+    {
+      "id": "pl_0228",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "عين",
+      "target": "oko"
+    },
+    {
+      "id": "pl_0229",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أذن",
+      "target": "ucho"
+    },
+    {
+      "id": "pl_0230",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أنف",
+      "target": "nos"
+    },
+    {
+      "id": "pl_0231",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فم",
+      "target": "usta"
+    },
+    {
+      "id": "pl_0232",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يد",
+      "target": "ręka"
+    },
+    {
+      "id": "pl_0233",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قدم",
+      "target": "stopa"
+    },
+    {
+      "id": "pl_0234",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قلب",
+      "target": "serce"
+    },
+    {
+      "id": "pl_0235",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سن",
+      "target": "ząb"
+    },
+    {
+      "id": "pl_0236",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "شعر",
+      "target": "włosy"
+    },
+    {
+      "id": "pl_0237",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صحة",
+      "target": "zdrowie"
+    },
+    {
+      "id": "pl_0289",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وجه",
+      "target": "twarz"
+    },
+    {
+      "id": "pl_0290",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رقبة",
+      "target": "szyja"
+    },
+    {
+      "id": "pl_0291",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كتف",
+      "target": "ramię"
+    },
+    {
+      "id": "pl_0292",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "إصبع",
+      "target": "palec"
+    },
+    {
+      "id": "pl_0293",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ساق",
+      "target": "noga"
+    },
+    {
+      "id": "pl_0294",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ركبة",
+      "target": "kolano"
+    },
+    {
+      "id": "pl_0295",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ظهر",
+      "target": "plecy"
+    },
+    {
+      "id": "pl_0296",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معدة",
+      "target": "żołądek"
+    },
+    {
+      "id": "pl_0297",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "دواء",
+      "target": "lekarstwo"
+    },
+    {
+      "id": "pl_0298",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "طبيب",
+      "target": "lekarz"
+    },
+    {
+      "id": "pl_0345",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صداع",
+      "target": "ból głowy"
+    },
+    {
+      "id": "pl_0346",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "حمى",
+      "target": "gorączka"
+    },
+    {
+      "id": "pl_0347",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سعال",
+      "target": "kaszel"
+    },
+    {
+      "id": "pl_0348",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "زكام",
+      "target": "katar"
+    },
+    {
+      "id": "pl_0349",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مستشفى",
+      "target": "szpital"
+    },
+    {
+      "id": "pl_0350",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صيدلية",
+      "target": "apteka"
+    },
+    {
+      "id": "pl_0351",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وصفة طبية",
+      "target": "recepta lekarska"
+    },
+    {
+      "id": "pl_0352",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مرفق",
+      "target": "łokieć"
+    },
+    {
+      "id": "pl_0353",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سليم معافى",
+      "target": "zdrowy"
+    },
+    {
+      "id": "pl_0216",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قميص",
+      "target": "koszula"
+    },
+    {
+      "id": "pl_0217",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بنطال",
+      "target": "spodnie"
+    },
+    {
+      "id": "pl_0218",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء",
+      "target": "buty"
+    },
+    {
+      "id": "pl_0219",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جورب",
+      "target": "skarpetka"
+    },
+    {
+      "id": "pl_0220",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف",
+      "target": "płaszcz"
+    },
+    {
+      "id": "pl_0221",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سترة",
+      "target": "kurtka"
+    },
+    {
+      "id": "pl_0222",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قبعة",
+      "target": "czapka"
+    },
+    {
+      "id": "pl_0223",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "فستان",
+      "target": "sukienka"
+    },
+    {
+      "id": "pl_0224",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "تنورة",
+      "target": "spódnica"
+    },
+    {
+      "id": "pl_0225",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قميص قطني",
+      "target": "koszulka"
+    },
+    {
+      "id": "pl_0226",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس",
+      "target": "ubranie"
+    },
+    {
+      "id": "pl_0279",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كنزة صوفية",
+      "target": "sweter"
+    },
+    {
+      "id": "pl_0280",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "وشاح",
+      "target": "szalik"
+    },
+    {
+      "id": "pl_0281",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قفاز",
+      "target": "rękawiczka"
+    },
+    {
+      "id": "pl_0282",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حزام",
+      "target": "pasek"
+    },
+    {
+      "id": "pl_0283",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حقيبة",
+      "target": "torba"
+    },
+    {
+      "id": "pl_0284",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "نظارة",
+      "target": "okulary"
+    },
+    {
+      "id": "pl_0285",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "خف منزلي",
+      "target": "kapcie"
+    },
+    {
+      "id": "pl_0286",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء طويل",
+      "target": "kozaki"
+    },
+    {
+      "id": "pl_0287",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس نوم",
+      "target": "piżama"
+    },
+    {
+      "id": "pl_0288",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ربطة عنق",
+      "target": "krawat"
+    },
+    {
+      "id": "pl_0336",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف مطري",
+      "target": "płaszcz przeciwdeszczowy"
+    },
+    {
+      "id": "pl_0337",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بدلة رياضية",
+      "target": "dres sportowy"
+    },
+    {
+      "id": "pl_0338",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "زر قميص",
+      "target": "guzik"
+    },
+    {
+      "id": "pl_0339",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سحاب ملابس",
+      "target": "zamek błyskawiczny"
+    },
+    {
+      "id": "pl_0340",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جيب",
+      "target": "kieszeń"
+    },
+    {
+      "id": "pl_0341",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ياقة",
+      "target": "kołnierzyk"
+    },
+    {
+      "id": "pl_0342",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حجاب",
+      "target": "chusta"
+    },
+    {
+      "id": "pl_0343",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "مقاس الملابس",
+      "target": "rozmiar ubrania"
+    },
+    {
+      "id": "pl_0344",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "يرتدي الملابس",
+      "target": "ubierać się"
+    },
+    {
+      "id": "pl_0238",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عائلة",
+      "target": "rodzina"
+    },
+    {
+      "id": "pl_0239",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أم",
+      "target": "mama"
+    },
+    {
+      "id": "pl_0240",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أب",
+      "target": "tata"
+    },
+    {
+      "id": "pl_0241",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخ",
+      "target": "brat"
+    },
+    {
+      "id": "pl_0242",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخت",
+      "target": "siostra"
+    },
+    {
+      "id": "pl_0243",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن",
+      "target": "syn"
+    },
+    {
+      "id": "pl_0244",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابنة",
+      "target": "córka"
+    },
+    {
+      "id": "pl_0245",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جد",
+      "target": "dziadek"
+    },
+    {
+      "id": "pl_0246",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جدة",
+      "target": "babcia"
+    },
+    {
+      "id": "pl_0247",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "طفل",
+      "target": "dziecko"
+    },
+    {
+      "id": "pl_0248",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صديق",
+      "target": "przyjaciel"
+    },
+    {
+      "id": "pl_0299",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عم أو خال",
+      "target": "wujek"
+    },
+    {
+      "id": "pl_0300",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عمة أو خالة",
+      "target": "ciocia"
+    },
+    {
+      "id": "pl_0301",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن عم أو خال",
+      "target": "kuzyn"
+    },
+    {
+      "id": "pl_0302",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جار",
+      "target": "sąsiad"
+    },
+    {
+      "id": "pl_0303",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "سعيد",
+      "target": "szczęśliwy"
+    },
+    {
+      "id": "pl_0304",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "لطيف",
+      "target": "miły"
+    },
+    {
+      "id": "pl_0305",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ذكي",
+      "target": "mądry"
+    },
+    {
+      "id": "pl_0306",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مجتهد",
+      "target": "pracowity"
+    },
+    {
+      "id": "pl_0307",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مهذب",
+      "target": "uprzejmy"
+    },
+    {
+      "id": "pl_0308",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "حفيد",
+      "target": "wnuk"
+    },
+    {
+      "id": "pl_0354",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صادق",
+      "target": "uczciwy"
+    },
+    {
+      "id": "pl_0355",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صبور",
+      "target": "cierpliwy"
+    },
+    {
+      "id": "pl_0356",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "كريم",
+      "target": "hojny"
+    },
+    {
+      "id": "pl_0357",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متواضع",
+      "target": "skromny"
+    },
+    {
+      "id": "pl_0358",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "شجاع",
+      "target": "odważny"
+    },
+    {
+      "id": "pl_0359",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "هادئ",
+      "target": "spokojny"
+    },
+    {
+      "id": "pl_0360",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ودود",
+      "target": "przyjazny"
+    },
+    {
+      "id": "pl_0361",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مسؤول",
+      "target": "odpowiedzialny"
+    },
+    {
+      "id": "pl_0362",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متعاون",
+      "target": "pomocny"
+    },
+    {
+      "id": "pl_0194",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "ماء",
+      "target": "woda"
+    },
+    {
+      "id": "pl_0195",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "خبز",
+      "target": "chleb"
+    },
+    {
+      "id": "pl_0196",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حليب",
+      "target": "mleko"
+    },
+    {
+      "id": "pl_0197",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "جبن",
+      "target": "ser"
+    },
+    {
+      "id": "pl_0198",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بيض",
+      "target": "jajko"
+    },
+    {
+      "id": "pl_0199",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شاي",
+      "target": "herbata"
+    },
+    {
+      "id": "pl_0200",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "قهوة",
+      "target": "kawa"
+    },
+    {
+      "id": "pl_0201",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم",
+      "target": "mięso"
+    },
+    {
+      "id": "pl_0202",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "دجاج",
+      "target": "kurczak"
+    },
+    {
+      "id": "pl_0203",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سمك",
+      "target": "ryba"
+    },
+    {
+      "id": "pl_0204",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء",
+      "target": "zupa"
+    },
+    {
+      "id": "pl_0259",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبدة",
+      "target": "masło"
+    },
+    {
+      "id": "pl_0260",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لبن رائب",
+      "target": "jogurt"
+    },
+    {
+      "id": "pl_0261",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عسل",
+      "target": "miód"
+    },
+    {
+      "id": "pl_0262",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مربى",
+      "target": "dżem"
+    },
+    {
+      "id": "pl_0263",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زيتون",
+      "target": "oliwka"
+    },
+    {
+      "id": "pl_0264",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سلطة",
+      "target": "sałatka"
+    },
+    {
+      "id": "pl_0265",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "معكرونة",
+      "target": "makaron"
+    },
+    {
+      "id": "pl_0266",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عصير فواكه",
+      "target": "sok owocowy"
+    },
+    {
+      "id": "pl_0267",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطور",
+      "target": "śniadanie"
+    },
+    {
+      "id": "pl_0268",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عشاء",
+      "target": "kolacja"
+    },
+    {
+      "id": "pl_0318",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "غداء",
+      "target": "obiad"
+    },
+    {
+      "id": "pl_0319",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عصيدة",
+      "target": "owsianka"
+    },
+    {
+      "id": "pl_0320",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شطيرة",
+      "target": "kanapka"
+    },
+    {
+      "id": "pl_0321",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "كعكة",
+      "target": "ciasto"
+    },
+    {
+      "id": "pl_0322",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بسكويت",
+      "target": "ciastko"
+    },
+    {
+      "id": "pl_0323",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مثلجات",
+      "target": "lody"
+    },
+    {
+      "id": "pl_0324",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شوكولاتة",
+      "target": "czekolada"
+    },
+    {
+      "id": "pl_0325",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زيت زيتون",
+      "target": "oliwa z oliwek"
+    },
+    {
+      "id": "pl_0326",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لذيذ",
+      "target": "smaczny"
+    },
+    {
+      "id": "pl_0183",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تفاح",
+      "target": "jabłko"
+    },
+    {
+      "id": "pl_0184",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "موز",
+      "target": "banan"
+    },
+    {
+      "id": "pl_0185",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "برتقال",
+      "target": "pomarańcza"
+    },
+    {
+      "id": "pl_0186",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "عنب",
+      "target": "winogrono"
+    },
+    {
+      "id": "pl_0187",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فراولة",
+      "target": "truskawka"
+    },
+    {
+      "id": "pl_0188",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطيخ",
+      "target": "arbuz"
+    },
+    {
+      "id": "pl_0189",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "طماطم",
+      "target": "pomidor"
+    },
+    {
+      "id": "pl_0190",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خيار",
+      "target": "ogórek"
+    },
+    {
+      "id": "pl_0191",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطاطس",
+      "target": "ziemniak"
+    },
+    {
+      "id": "pl_0192",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بصل",
+      "target": "cebula"
+    },
+    {
+      "id": "pl_0193",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "جزر",
+      "target": "marchewka"
+    },
+    {
+      "id": "pl_0249",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كمثرى",
+      "target": "gruszka"
+    },
+    {
+      "id": "pl_0250",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خوخ",
+      "target": "brzoskwinia"
+    },
+    {
+      "id": "pl_0251",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرز",
+      "target": "wiśnia"
+    },
+    {
+      "id": "pl_0252",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "رمان",
+      "target": "granat"
+    },
+    {
+      "id": "pl_0253",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ليمون",
+      "target": "cytryna"
+    },
+    {
+      "id": "pl_0254",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ثوم",
+      "target": "czosnek"
+    },
+    {
+      "id": "pl_0255",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فلفل",
+      "target": "papryka"
+    },
+    {
+      "id": "pl_0256",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "باذنجان",
+      "target": "bakłażan"
+    },
+    {
+      "id": "pl_0257",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كوسا",
+      "target": "cukinia"
+    },
+    {
+      "id": "pl_0258",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خس",
+      "target": "sałata"
+    },
+    {
+      "id": "pl_0309",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تين",
+      "target": "figa"
+    },
+    {
+      "id": "pl_0310",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مشمش",
+      "target": "morela"
+    },
+    {
+      "id": "pl_0311",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "برقوق",
+      "target": "śliwka"
+    },
+    {
+      "id": "pl_0312",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "سبانخ",
+      "target": "szpinak"
+    },
+    {
+      "id": "pl_0313",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ملفوف",
+      "target": "kapusta"
+    },
+    {
+      "id": "pl_0314",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "قرنبيط",
+      "target": "kalafior"
+    },
+    {
+      "id": "pl_0315",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بروكلي",
+      "target": "brokuł"
+    },
+    {
+      "id": "pl_0316",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فجل",
+      "target": "rzodkiewka"
+    },
+    {
+      "id": "pl_0317",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بقدونس",
+      "target": "pietruszka"
+    },
+    {
+      "id": "pl_0205",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ملح",
+      "target": "sól"
+    },
+    {
+      "id": "pl_0206",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سكر",
+      "target": "cukier"
+    },
+    {
+      "id": "pl_0207",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "أرز",
+      "target": "ryż"
+    },
+    {
+      "id": "pl_0208",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "دقيق",
+      "target": "mąka"
+    },
+    {
+      "id": "pl_0209",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فلفل أسود",
+      "target": "czarny pieprz"
+    },
+    {
+      "id": "pl_0210",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "عدس",
+      "target": "soczewica"
+    },
+    {
+      "id": "pl_0211",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حمص",
+      "target": "ciecierzyca"
+    },
+    {
+      "id": "pl_0212",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فاصولياء",
+      "target": "fasola"
+    },
+    {
+      "id": "pl_0213",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قمح",
+      "target": "pszenica"
+    },
+    {
+      "id": "pl_0214",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ذرة",
+      "target": "kukurydza"
+    },
+    {
+      "id": "pl_0215",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "نعناع",
+      "target": "mięta"
+    },
+    {
+      "id": "pl_0269",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كمون",
+      "target": "kminek"
+    },
+    {
+      "id": "pl_0270",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرفة",
+      "target": "cynamon"
+    },
+    {
+      "id": "pl_0271",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زعتر",
+      "target": "tymianek"
+    },
+    {
+      "id": "pl_0272",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سمسم",
+      "target": "sezam"
+    },
+    {
+      "id": "pl_0273",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حنطة سوداء",
+      "target": "kasza gryczana"
+    },
+    {
+      "id": "pl_0274",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شوفان",
+      "target": "owies"
+    },
+    {
+      "id": "pl_0275",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زنجبيل",
+      "target": "imbir"
+    },
+    {
+      "id": "pl_0276",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كركم",
+      "target": "kurkuma"
+    },
+    {
+      "id": "pl_0277",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شبت",
+      "target": "koperek"
+    },
+    {
+      "id": "pl_0278",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "بهارات",
+      "target": "przyprawy"
+    },
+    {
+      "id": "pl_0327",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرنفل",
+      "target": "goździki"
+    },
+    {
+      "id": "pl_0328",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "هيل",
+      "target": "kardamon"
+    },
+    {
+      "id": "pl_0329",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كزبرة",
+      "target": "kolendra"
+    },
+    {
+      "id": "pl_0330",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "يانسون",
+      "target": "anyż"
+    },
+    {
+      "id": "pl_0331",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ورق الغار",
+      "target": "liść laurowy"
+    },
+    {
+      "id": "pl_0332",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شعير",
+      "target": "jęczmień"
+    },
+    {
+      "id": "pl_0333",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "بازلاء",
+      "target": "groszek"
+    },
+    {
+      "id": "pl_0334",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سميد",
+      "target": "kasza manna"
+    },
+    {
+      "id": "pl_0335",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حبوب كاملة",
+      "target": "pełne ziarno"
+    },
+    {
+      "id": "pl_0396",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يذهب",
+      "target": "iść"
+    },
+    {
+      "id": "pl_0397",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأتي",
+      "target": "przychodzić"
+    },
+    {
+      "id": "pl_0398",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأكل",
+      "target": "jeść"
+    },
+    {
+      "id": "pl_0399",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرب",
+      "target": "pić"
+    },
+    {
+      "id": "pl_0400",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقرأ",
+      "target": "czytać"
+    },
+    {
+      "id": "pl_0401",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتب",
+      "target": "pisać"
+    },
+    {
+      "id": "pl_0402",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يرى",
+      "target": "widzieć"
+    },
+    {
+      "id": "pl_0403",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسمع",
+      "target": "słyszeć"
+    },
+    {
+      "id": "pl_0404",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتحدث",
+      "target": "mówić"
+    },
+    {
+      "id": "pl_0405",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينام",
+      "target": "spać"
+    },
+    {
+      "id": "pl_0406",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفعل",
+      "target": "robić"
+    },
+    {
+      "id": "pl_0459",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفهم",
+      "target": "rozumieć"
+    },
+    {
+      "id": "pl_0460",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعرف",
+      "target": "wiedzieć"
+    },
+    {
+      "id": "pl_0461",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتعلم",
+      "target": "uczyć się"
+    },
+    {
+      "id": "pl_0462",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يدرس",
+      "target": "studiować"
+    },
+    {
+      "id": "pl_0463",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفتح",
+      "target": "otwierać"
+    },
+    {
+      "id": "pl_0464",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يغلق",
+      "target": "zamykać"
+    },
+    {
+      "id": "pl_0465",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعطي",
+      "target": "dawać"
+    },
+    {
+      "id": "pl_0466",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأخذ",
+      "target": "brać"
+    },
+    {
+      "id": "pl_0467",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يساعد",
+      "target": "pomagać"
+    },
+    {
+      "id": "pl_0468",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينتظر",
+      "target": "czekać"
+    },
+    {
+      "id": "pl_0516",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفكر",
+      "target": "myśleć"
+    },
+    {
+      "id": "pl_0517",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتذكر",
+      "target": "pamiętać"
+    },
+    {
+      "id": "pl_0518",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينسى",
+      "target": "zapominać"
+    },
+    {
+      "id": "pl_0519",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرح",
+      "target": "wyjaśniać"
+    },
+    {
+      "id": "pl_0520",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحاول",
+      "target": "próbować"
+    },
+    {
+      "id": "pl_0521",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبدأ",
+      "target": "zaczynać"
+    },
+    {
+      "id": "pl_0522",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينهي",
+      "target": "kończyć"
+    },
+    {
+      "id": "pl_0523",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يختار",
+      "target": "wybierać"
+    },
+    {
+      "id": "pl_0524",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يخطط",
+      "target": "planować"
+    },
+    {
+      "id": "pl_0407",
+      "lvl": "1",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "و",
+      "target": "i"
+    },
+    {
+      "id": "pl_0408",
+      "lvl": "1",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أو",
+      "target": "lub"
+    },
+    {
+      "id": "pl_0409",
+      "lvl": "1",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لكن",
+      "target": "ale"
+    },
+    {
+      "id": "pl_0410",
+      "lvl": "1",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأن",
+      "target": "ponieważ"
+    },
+    {
+      "id": "pl_0411",
+      "lvl": "1",
+      "pos": "pron",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هذا",
+      "target": "ten"
+    },
+    {
+      "id": "pl_0412",
+      "lvl": "1",
+      "pos": "pron",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ذلك",
+      "target": "tamten"
+    },
+    {
+      "id": "pl_0413",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هنا",
+      "target": "tutaj"
+    },
+    {
+      "id": "pl_0414",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هناك",
+      "target": "tam"
+    },
+    {
+      "id": "pl_0415",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "الآن",
+      "target": "teraz"
+    },
+    {
+      "id": "pl_0416",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "جداً",
+      "target": "bardzo"
+    },
+    {
+      "id": "pl_0417",
+      "lvl": "1",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "مع",
+      "target": "razem z"
+    },
+    {
+      "id": "pl_0469",
+      "lvl": "2",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "قبل",
+      "target": "przed"
+    },
+    {
+      "id": "pl_0470",
+      "lvl": "2",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بعد",
+      "target": "po"
+    },
+    {
+      "id": "pl_0471",
+      "lvl": "2",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأجل",
+      "target": "dla"
+    },
+    {
+      "id": "pl_0472",
+      "lvl": "2",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "مثل",
+      "target": "jak"
+    },
+    {
+      "id": "pl_0473",
+      "lvl": "2",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "إذا",
+      "target": "jeśli"
+    },
+    {
+      "id": "pl_0474",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أيضاً",
+      "target": "także"
+    },
+    {
+      "id": "pl_0475",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "فقط",
+      "target": "tylko"
+    },
+    {
+      "id": "pl_0476",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "قليلاً",
+      "target": "trochę"
+    },
+    {
+      "id": "pl_0477",
+      "lvl": "2",
+      "pos": "pron",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ماذا",
+      "target": "co"
+    },
+    {
+      "id": "pl_0478",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أين",
+      "target": "gdzie"
+    },
+    {
+      "id": "pl_0525",
+      "lvl": "3",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ومع ذلك",
+      "target": "jednak"
+    },
+    {
+      "id": "pl_0526",
+      "lvl": "3",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لذلك",
+      "target": "dlatego"
+    },
+    {
+      "id": "pl_0527",
+      "lvl": "3",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بدلاً من",
+      "target": "zamiast"
+    },
+    {
+      "id": "pl_0528",
+      "lvl": "3",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "حول",
+      "target": "około"
+    },
+    {
+      "id": "pl_0529",
+      "lvl": "3",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بدون",
+      "target": "bez"
+    },
+    {
+      "id": "pl_0530",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "على سبيل المثال",
+      "target": "na przykład"
+    },
+    {
+      "id": "pl_0531",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بالطبع",
+      "target": "oczywiście"
+    },
+    {
+      "id": "pl_0532",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ربما",
+      "target": "być może"
+    },
+    {
+      "id": "pl_0533",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "خاصة",
+      "target": "zwłaszcza"
+    },
+    {
+      "id": "pl_0385",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "واحد",
+      "target": "jeden"
+    },
+    {
+      "id": "pl_0386",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اثنان",
+      "target": "dwa"
+    },
+    {
+      "id": "pl_0387",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثلاثة",
+      "target": "trzy"
+    },
+    {
+      "id": "pl_0388",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أربعة",
+      "target": "cztery"
+    },
+    {
+      "id": "pl_0389",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "خمسة",
+      "target": "pięć"
+    },
+    {
+      "id": "pl_0390",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عشرة",
+      "target": "dziesięć"
+    },
+    {
+      "id": "pl_0391",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "يوم",
+      "target": "dzień"
+    },
+    {
+      "id": "pl_0392",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ساعة زمنية",
+      "target": "godzina"
+    },
+    {
+      "id": "pl_0393",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اليوم",
+      "target": "dzisiaj"
+    },
+    {
+      "id": "pl_0394",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "غداً",
+      "target": "jutro"
+    },
+    {
+      "id": "pl_0395",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أمس",
+      "target": "wczoraj"
+    },
+    {
+      "id": "pl_0449",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ستة",
+      "target": "sześć"
+    },
+    {
+      "id": "pl_0450",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سبعة",
+      "target": "siedem"
+    },
+    {
+      "id": "pl_0451",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثمانية",
+      "target": "osiem"
+    },
+    {
+      "id": "pl_0452",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تسعة",
+      "target": "dziewięć"
+    },
+    {
+      "id": "pl_0453",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مائة",
+      "target": "sto"
+    },
+    {
+      "id": "pl_0454",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أسبوع",
+      "target": "tydzień"
+    },
+    {
+      "id": "pl_0455",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "شهر",
+      "target": "miesiąc"
+    },
+    {
+      "id": "pl_0456",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سنة",
+      "target": "rok"
+    },
+    {
+      "id": "pl_0457",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دقيقة",
+      "target": "minuta"
+    },
+    {
+      "id": "pl_0458",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صباح",
+      "target": "ranek"
+    },
+    {
+      "id": "pl_0507",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثانية",
+      "target": "sekunda"
+    },
+    {
+      "id": "pl_0508",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مساء",
+      "target": "wieczór"
+    },
+    {
+      "id": "pl_0509",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ليل",
+      "target": "noc"
+    },
+    {
+      "id": "pl_0510",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تقويم",
+      "target": "kalendarz"
+    },
+    {
+      "id": "pl_0511",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "موعد",
+      "target": "termin"
+    },
+    {
+      "id": "pl_0512",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عطلة نهاية الأسبوع",
+      "target": "weekend"
+    },
+    {
+      "id": "pl_0513",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دائماً",
+      "target": "zawsze"
+    },
+    {
+      "id": "pl_0514",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أحياناً",
+      "target": "czasami"
+    },
+    {
+      "id": "pl_0515",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مبكراً",
+      "target": "wcześnie"
+    },
+    {
+      "id": "pl_0374",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب",
+      "target": "komputer"
+    },
+    {
+      "id": "pl_0375",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "هاتف",
+      "target": "telefon"
+    },
+    {
+      "id": "pl_0376",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاشة",
+      "target": "ekran"
+    },
+    {
+      "id": "pl_0377",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "لوحة مفاتيح",
+      "target": "klawiatura"
+    },
+    {
+      "id": "pl_0378",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "فأرة الحاسوب",
+      "target": "mysz komputerowa"
+    },
+    {
+      "id": "pl_0379",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "إنترنت",
+      "target": "internet"
+    },
+    {
+      "id": "pl_0380",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكتب عمل",
+      "target": "biuro"
+    },
+    {
+      "id": "pl_0381",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ملف رقمي",
+      "target": "plik"
+    },
+    {
+      "id": "pl_0382",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "رسالة",
+      "target": "wiadomość"
+    },
+    {
+      "id": "pl_0383",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ورقة",
+      "target": "kartka papieru"
+    },
+    {
+      "id": "pl_0384",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "طابعة",
+      "target": "drukarka"
+    },
+    {
+      "id": "pl_0439",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب محمول",
+      "target": "laptop"
+    },
+    {
+      "id": "pl_0440",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "جهاز لوحي",
+      "target": "tablet"
+    },
+    {
+      "id": "pl_0441",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاحن",
+      "target": "ładowarka"
+    },
+    {
+      "id": "pl_0442",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بطارية",
+      "target": "bateria"
+    },
+    {
+      "id": "pl_0443",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "سماعات رأس",
+      "target": "słuchawki"
+    },
+    {
+      "id": "pl_0444",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كاميرا",
+      "target": "kamera"
+    },
+    {
+      "id": "pl_0445",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كلمة المرور",
+      "target": "hasło"
+    },
+    {
+      "id": "pl_0446",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مجلد",
+      "target": "folder"
+    },
+    {
+      "id": "pl_0447",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تطبيق هاتف",
+      "target": "aplikacja"
+    },
+    {
+      "id": "pl_0448",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بريد إلكتروني",
+      "target": "poczta elektroniczna"
+    },
+    {
+      "id": "pl_0498",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مستند",
+      "target": "dokument"
+    },
+    {
+      "id": "pl_0499",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "اجتماع عمل",
+      "target": "spotkanie służbowe"
+    },
+    {
+      "id": "pl_0500",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مشروع",
+      "target": "projekt"
+    },
+    {
+      "id": "pl_0501",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تقرير",
+      "target": "raport"
+    },
+    {
+      "id": "pl_0502",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "نسخ احتياطي",
+      "target": "kopia zapasowa"
+    },
+    {
+      "id": "pl_0503",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تحديث برمجي",
+      "target": "aktualizacja"
+    },
+    {
+      "id": "pl_0504",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "قاعدة بيانات",
+      "target": "baza danych"
+    },
+    {
+      "id": "pl_0505",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "دباسة ورق",
+      "target": "zszywacz"
+    },
+    {
+      "id": "pl_0506",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ماسح ضوئي",
+      "target": "skaner"
+    },
+    {
+      "id": "pl_0418",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مرحباً",
+      "target": "cześć"
+    },
+    {
+      "id": "pl_0419",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "صباح الخير",
+      "target": "dzień dobry"
+    },
+    {
+      "id": "pl_0420",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مساء الخير",
+      "target": "dobry wieczór"
+    },
+    {
+      "id": "pl_0421",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تصبح على خير",
+      "target": "dobranoc"
+    },
+    {
+      "id": "pl_0422",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً لك",
+      "target": "dziękuję bardzo"
+    },
+    {
+      "id": "pl_0423",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عفواً",
+      "target": "proszę bardzo"
+    },
+    {
+      "id": "pl_0424",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "من فضلك",
+      "target": "proszę"
+    },
+    {
+      "id": "pl_0425",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "نعم",
+      "target": "tak"
+    },
+    {
+      "id": "pl_0426",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا",
+      "target": "nie"
+    },
+    {
+      "id": "pl_0427",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مع السلامة",
+      "target": "do widzenia"
+    },
+    {
+      "id": "pl_0428",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أهلاً وسهلاً",
+      "target": "witamy serdecznie"
+    },
+    {
+      "id": "pl_0479",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "كيف حالك",
+      "target": "jak się masz"
+    },
+    {
+      "id": "pl_0480",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا بخير شكراً",
+      "target": "wszystko dobrze dziękuję"
+    },
+    {
+      "id": "pl_0481",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "آسف",
+      "target": "przepraszam"
+    },
+    {
+      "id": "pl_0482",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لو سمحت",
+      "target": "przepraszam bardzo"
+    },
+    {
+      "id": "pl_0483",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تشرفت بمعرفتك",
+      "target": "miło mi cię poznać"
+    },
+    {
+      "id": "pl_0484",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أراك لاحقاً",
+      "target": "do zobaczenia później"
+    },
+    {
+      "id": "pl_0485",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "يوم سعيد",
+      "target": "miłego dnia"
+    },
+    {
+      "id": "pl_0486",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالعافية",
+      "target": "smacznego"
+    },
+    {
+      "id": "pl_0487",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا بأس",
+      "target": "nie ma sprawy"
+    },
+    {
+      "id": "pl_0488",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً جزيلاً",
+      "target": "serdecznie dziękuję"
+    },
+    {
+      "id": "pl_0534",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك مساعدتي",
+      "target": "czy możesz mi pomóc"
+    },
+    {
+      "id": "pl_0535",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لم أفهم جيداً",
+      "target": "nie zrozumiałem dokładnie"
+    },
+    {
+      "id": "pl_0536",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك الإعادة",
+      "target": "czy możesz powtórzyć"
+    },
+    {
+      "id": "pl_0537",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أعمل بجد اليوم",
+      "target": "dzisiaj dużo się uczę"
+    },
+    {
+      "id": "pl_0538",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالتوفيق في دراستك",
+      "target": "powodzenia w nauce"
+    },
+    {
+      "id": "pl_0539",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً على وقتك",
+      "target": "dziękuję za twój czas"
+    },
+    {
+      "id": "pl_0540",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بكل سرور",
+      "target": "z przyjemnością"
+    },
+    {
+      "id": "pl_0541",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أتمنى لك الشفاء",
+      "target": "wracaj szybko do zdrowia"
+    },
+    {
+      "id": "pl_0542",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أحسنت صنعاً",
+      "target": "świetna robota"
+    },
+    {
+      "id": "pl_0363",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مدرسة",
+      "target": "szkoła"
+    },
+    {
+      "id": "pl_0364",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "معلم",
+      "target": "nauczyciel"
+    },
+    {
+      "id": "pl_0365",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "طالب",
+      "target": "uczeń"
+    },
+    {
+      "id": "pl_0366",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "كتاب",
+      "target": "książka"
+    },
+    {
+      "id": "pl_0367",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "دفتر",
+      "target": "zeszyt"
+    },
+    {
+      "id": "pl_0368",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم",
+      "target": "długopis"
+    },
+    {
+      "id": "pl_0369",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "ممحاة",
+      "target": "gumka do mazania"
+    },
+    {
+      "id": "pl_0370",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "صف دراسي",
+      "target": "klasa"
+    },
+    {
+      "id": "pl_0371",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "درس",
+      "target": "lekcja"
+    },
+    {
+      "id": "pl_0372",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "حقيبة مدرسية",
+      "target": "plecak szkolny"
+    },
+    {
+      "id": "pl_0373",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "سبورة",
+      "target": "tablica"
+    },
+    {
+      "id": "pl_0429",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم رصاص",
+      "target": "ołówek"
+    },
+    {
+      "id": "pl_0430",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مبراة",
+      "target": "temperówka"
+    },
+    {
+      "id": "pl_0431",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مسطرة",
+      "target": "linijka"
+    },
+    {
+      "id": "pl_0432",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "واجب منزلي",
+      "target": "praca domowa"
+    },
+    {
+      "id": "pl_0433",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "امتحان",
+      "target": "egzamin"
+    },
+    {
+      "id": "pl_0434",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مكتبة عامة",
+      "target": "biblioteka"
+    },
+    {
+      "id": "pl_0435",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "قاموس",
+      "target": "słownik"
+    },
+    {
+      "id": "pl_0436",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "صفحة",
+      "target": "strona"
+    },
+    {
+      "id": "pl_0437",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "سؤال",
+      "target": "pytanie"
+    },
+    {
+      "id": "pl_0438",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "جواب",
+      "target": "odpowiedź"
+    },
+    {
+      "id": "pl_0489",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "جامعة",
+      "target": "uniwersytet"
+    },
+    {
+      "id": "pl_0490",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مختبر",
+      "target": "laboratorium"
+    },
+    {
+      "id": "pl_0491",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "جدول الحصص",
+      "target": "plan lekcji"
+    },
+    {
+      "id": "pl_0492",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "شهادة دراسية",
+      "target": "świadectwo szkolne"
+    },
+    {
+      "id": "pl_0493",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "استراحة مدرسية",
+      "target": "przerwa szkolna"
+    },
+    {
+      "id": "pl_0494",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "ملاحظة دراسية",
+      "target": "notatka"
+    },
+    {
+      "id": "pl_0495",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "بحث علمي",
+      "target": "badanie naukowe"
+    },
+    {
+      "id": "pl_0496",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مقلمة",
+      "target": "piórnik"
+    },
+    {
+      "id": "pl_0497",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "طالب جامعي",
+      "target": "student"
+    },
+    {
+      "id": "pl_0554",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "قطة",
+      "target": "kot"
+    },
+    {
+      "id": "pl_0555",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "كلب",
+      "target": "pies"
+    },
+    {
+      "id": "pl_0556",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "طائر",
+      "target": "ptak"
+    },
+    {
+      "id": "pl_0557",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حصان",
+      "target": "koń"
+    },
+    {
+      "id": "pl_0558",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بقرة",
+      "target": "krowa"
+    },
+    {
+      "id": "pl_0559",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "خروف",
+      "target": "owca"
+    },
+    {
+      "id": "pl_0560",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "شجرة",
+      "target": "drzewo"
+    },
+    {
+      "id": "pl_0561",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "زهرة",
+      "target": "kwiat"
+    },
+    {
+      "id": "pl_0562",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "وردة",
+      "target": "róża"
+    },
+    {
+      "id": "pl_0563",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "ورقة شجر",
+      "target": "liść"
+    },
+    {
+      "id": "pl_0564",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حيوان",
+      "target": "zwierzę"
+    },
+    {
+      "id": "pl_0619",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أسد",
+      "target": "lew"
+    },
+    {
+      "id": "pl_0620",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فيل",
+      "target": "słoń"
+    },
+    {
+      "id": "pl_0621",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أرنب",
+      "target": "królik"
+    },
+    {
+      "id": "pl_0622",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نحلة",
+      "target": "pszczoła"
+    },
+    {
+      "id": "pl_0623",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فراشة",
+      "target": "motyl"
+    },
+    {
+      "id": "pl_0624",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "سلحفاة",
+      "target": "żółw"
+    },
+    {
+      "id": "pl_0625",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جمل",
+      "target": "wielbłąd"
+    },
+    {
+      "id": "pl_0626",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نبات",
+      "target": "roślina"
+    },
+    {
+      "id": "pl_0627",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بذرة",
+      "target": "nasiono"
+    },
+    {
+      "id": "pl_0628",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جذر الشجرة",
+      "target": "korzeń"
+    },
+    {
+      "id": "pl_0678",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "زرافة",
+      "target": "żyrafa"
+    },
+    {
+      "id": "pl_0679",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "دلفين",
+      "target": "delfin"
+    },
+    {
+      "id": "pl_0680",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نسر",
+      "target": "orzeł"
+    },
+    {
+      "id": "pl_0681",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نملة",
+      "target": "mrówka"
+    },
+    {
+      "id": "pl_0682",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "شجرة نخيل",
+      "target": "palma"
+    },
+    {
+      "id": "pl_0683",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "شجرة صنوبر",
+      "target": "sosna"
+    },
+    {
+      "id": "pl_0684",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "صبار",
+      "target": "kaktus"
+    },
+    {
+      "id": "pl_0685",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غصن",
+      "target": "gałąź"
+    },
+    {
+      "id": "pl_0686",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "عش طائر",
+      "target": "gniazdo"
+    },
+    {
+      "id": "pl_0576",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مدينة",
+      "target": "miasto"
+    },
+    {
+      "id": "pl_0577",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شارع",
+      "target": "ulica"
+    },
+    {
+      "id": "pl_0578",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "منزل",
+      "target": "dom"
+    },
+    {
+      "id": "pl_0579",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مسجد",
+      "target": "meczet"
+    },
+    {
+      "id": "pl_0580",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حديقة عامة",
+      "target": "park"
+    },
+    {
+      "id": "pl_0581",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "سوق",
+      "target": "targ"
+    },
+    {
+      "id": "pl_0582",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يمين",
+      "target": "w prawo"
+    },
+    {
+      "id": "pl_0583",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يسار",
+      "target": "w lewo"
+    },
+    {
+      "id": "pl_0584",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مستقيماً",
+      "target": "prosto"
+    },
+    {
+      "id": "pl_0585",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قريب",
+      "target": "bliski"
+    },
+    {
+      "id": "pl_0586",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "بعيد",
+      "target": "daleki"
+    },
+    {
+      "id": "pl_0639",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حي سكني",
+      "target": "dzielnica"
+    },
+    {
+      "id": "pl_0640",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ميدان",
+      "target": "plac"
+    },
+    {
+      "id": "pl_0641",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جسر",
+      "target": "most"
+    },
+    {
+      "id": "pl_0642",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مخبز",
+      "target": "piekarnia"
+    },
+    {
+      "id": "pl_0643",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مطعم",
+      "target": "restauracja"
+    },
+    {
+      "id": "pl_0644",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مكتب بريد",
+      "target": "poczta"
+    },
+    {
+      "id": "pl_0645",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شمال",
+      "target": "północ"
+    },
+    {
+      "id": "pl_0646",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جنوب",
+      "target": "południe"
+    },
+    {
+      "id": "pl_0647",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شرق",
+      "target": "wschód"
+    },
+    {
+      "id": "pl_0648",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "غرب",
+      "target": "zachód"
+    },
+    {
+      "id": "pl_0696",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مبنى",
+      "target": "budynek"
+    },
+    {
+      "id": "pl_0697",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "تقاطع طرق",
+      "target": "skrzyżowanie"
+    },
+    {
+      "id": "pl_0698",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "رصيف المشاة",
+      "target": "chodnik"
+    },
+    {
+      "id": "pl_0699",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ممر المشاة",
+      "target": "przejście dla pieszych"
+    },
+    {
+      "id": "pl_0700",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "عنوان",
+      "target": "adres"
+    },
+    {
+      "id": "pl_0701",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مركز المدينة",
+      "target": "centrum miasta"
+    },
+    {
+      "id": "pl_0702",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قرية",
+      "target": "wieś"
+    },
+    {
+      "id": "pl_0703",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متحف",
+      "target": "muzeum"
+    },
+    {
+      "id": "pl_0704",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "اتجه نحو اليمين",
+      "target": "skręć w prawo"
+    },
+    {
+      "id": "pl_0587",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس",
+      "target": "inżynier"
+    },
+    {
+      "id": "pl_0588",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ممرضة",
+      "target": "pielęgniarka"
+    },
+    {
+      "id": "pl_0589",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طباخ",
+      "target": "kucharz"
+    },
+    {
+      "id": "pl_0590",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "نجار",
+      "target": "stolarz"
+    },
+    {
+      "id": "pl_0591",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مزارع",
+      "target": "rolnik"
+    },
+    {
+      "id": "pl_0592",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رياضة",
+      "target": "sport"
+    },
+    {
+      "id": "pl_0593",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة القدم",
+      "target": "piłka nożna"
+    },
+    {
+      "id": "pl_0594",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة السلة",
+      "target": "koszykówka"
+    },
+    {
+      "id": "pl_0595",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباحة",
+      "target": "pływanie"
+    },
+    {
+      "id": "pl_0596",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "جري",
+      "target": "bieganie"
+    },
+    {
+      "id": "pl_0597",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة",
+      "target": "piłka"
+    },
+    {
+      "id": "pl_0649",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طيار",
+      "target": "pilot samolotu"
+    },
+    {
+      "id": "pl_0650",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "خياط",
+      "target": "krawiec"
+    },
+    {
+      "id": "pl_0651",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "حلاق",
+      "target": "fryzjer"
+    },
+    {
+      "id": "pl_0652",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "بائع",
+      "target": "sprzedawca"
+    },
+    {
+      "id": "pl_0653",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مبرمج",
+      "target": "programista"
+    },
+    {
+      "id": "pl_0654",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة الطائرة",
+      "target": "siatkówka"
+    },
+    {
+      "id": "pl_0655",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تنس",
+      "target": "tenis"
+    },
+    {
+      "id": "pl_0656",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "فريق رياضي",
+      "target": "drużyna"
+    },
+    {
+      "id": "pl_0657",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مدرب",
+      "target": "trener"
+    },
+    {
+      "id": "pl_0658",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ملعب",
+      "target": "stadion"
+    },
+    {
+      "id": "pl_0705",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس معماري",
+      "target": "architekt"
+    },
+    {
+      "id": "pl_0706",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صيدلي",
+      "target": "farmaceuta"
+    },
+    {
+      "id": "pl_0707",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صحفي",
+      "target": "dziennikarz"
+    },
+    {
+      "id": "pl_0708",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مترجم",
+      "target": "tłumacz"
+    },
+    {
+      "id": "pl_0709",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كهربائي",
+      "target": "elektryk"
+    },
+    {
+      "id": "pl_0710",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مباراة",
+      "target": "mecz"
+    },
+    {
+      "id": "pl_0711",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "بطولة",
+      "target": "mistrzostwa"
+    },
+    {
+      "id": "pl_0712",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تدريب رياضي",
+      "target": "trening"
+    },
+    {
+      "id": "pl_0713",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "فائز",
+      "target": "zwycięzca"
+    },
+    {
+      "id": "pl_0598",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خشب",
+      "target": "drewno"
+    },
+    {
+      "id": "pl_0599",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زجاج",
+      "target": "szkło"
+    },
+    {
+      "id": "pl_0600",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حديد",
+      "target": "żelazo"
+    },
+    {
+      "id": "pl_0601",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بلاستيك",
+      "target": "plastik"
+    },
+    {
+      "id": "pl_0602",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قطن",
+      "target": "bawełna"
+    },
+    {
+      "id": "pl_0603",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "متجر",
+      "target": "sklep"
+    },
+    {
+      "id": "pl_0604",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "سعر",
+      "target": "cena"
+    },
+    {
+      "id": "pl_0605",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نقود",
+      "target": "pieniądze"
+    },
+    {
+      "id": "pl_0606",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رخيص",
+      "target": "tani"
+    },
+    {
+      "id": "pl_0607",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "غالي الثمن",
+      "target": "drogi"
+    },
+    {
+      "id": "pl_0608",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجر",
+      "target": "kamień"
+    },
+    {
+      "id": "pl_0659",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صوف",
+      "target": "wełna"
+    },
+    {
+      "id": "pl_0660",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حرير",
+      "target": "jedwab"
+    },
+    {
+      "id": "pl_0661",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جلد طبيعي",
+      "target": "skóra naturalna"
+    },
+    {
+      "id": "pl_0662",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نحاس",
+      "target": "miedź"
+    },
+    {
+      "id": "pl_0663",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قماش",
+      "target": "tkanina"
+    },
+    {
+      "id": "pl_0664",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فاتورة شراء",
+      "target": "faktura"
+    },
+    {
+      "id": "pl_0665",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "تخفيض",
+      "target": "zniżka"
+    },
+    {
+      "id": "pl_0666",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بقالة",
+      "target": "sklep spożywczy"
+    },
+    {
+      "id": "pl_0667",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زبون",
+      "target": "klient"
+    },
+    {
+      "id": "pl_0668",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صندوق الدفع",
+      "target": "kasa sklepowa"
+    },
+    {
+      "id": "pl_0714",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ألمنيوم",
+      "target": "aluminium"
+    },
+    {
+      "id": "pl_0715",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فولاذ",
+      "target": "stal"
+    },
+    {
+      "id": "pl_0716",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خزف",
+      "target": "ceramika"
+    },
+    {
+      "id": "pl_0717",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "مطاط",
+      "target": "guma"
+    },
+    {
+      "id": "pl_0718",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "إيصال دفع",
+      "target": "paragon"
+    },
+    {
+      "id": "pl_0719",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قائمة التسوق",
+      "target": "lista zakupów"
+    },
+    {
+      "id": "pl_0720",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "عربة التسوق",
+      "target": "wózek sklepowy"
+    },
+    {
+      "id": "pl_0721",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جودة عالية",
+      "target": "wysoka jakość"
+    },
+    {
+      "id": "pl_0722",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "يشتري",
+      "target": "kupować"
+    },
+    {
+      "id": "pl_0543",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شمس",
+      "target": "słońce"
+    },
+    {
+      "id": "pl_0544",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سماء",
+      "target": "niebo"
+    },
+    {
+      "id": "pl_0545",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سحابة",
+      "target": "chmura"
+    },
+    {
+      "id": "pl_0546",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مطر",
+      "target": "deszcz"
+    },
+    {
+      "id": "pl_0547",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ثلج",
+      "target": "śnieg"
+    },
+    {
+      "id": "pl_0548",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رياح",
+      "target": "wiatr"
+    },
+    {
+      "id": "pl_0549",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحر",
+      "target": "morze"
+    },
+    {
+      "id": "pl_0550",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جبل",
+      "target": "góra"
+    },
+    {
+      "id": "pl_0551",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نهر",
+      "target": "rzeka"
+    },
+    {
+      "id": "pl_0552",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "غابة",
+      "target": "las"
+    },
+    {
+      "id": "pl_0553",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "طقس",
+      "target": "pogoda"
+    },
+    {
+      "id": "pl_0609",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحيرة",
+      "target": "jezioro"
+    },
+    {
+      "id": "pl_0610",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جزيرة",
+      "target": "wyspa"
+    },
+    {
+      "id": "pl_0611",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "صحراء",
+      "target": "pustynia"
+    },
+    {
+      "id": "pl_0612",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شاطئ",
+      "target": "plaża"
+    },
+    {
+      "id": "pl_0613",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "عاصفة",
+      "target": "burza"
+    },
+    {
+      "id": "pl_0614",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ضباب",
+      "target": "mgła"
+    },
+    {
+      "id": "pl_0615",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قوس قزح",
+      "target": "tęcza"
+    },
+    {
+      "id": "pl_0616",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مشمس",
+      "target": "słoneczny"
+    },
+    {
+      "id": "pl_0617",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ممطر",
+      "target": "deszczowy"
+    },
+    {
+      "id": "pl_0618",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بارد",
+      "target": "zimny"
+    },
+    {
+      "id": "pl_0669",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مناخ",
+      "target": "klimat"
+    },
+    {
+      "id": "pl_0670",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "فصل الربيع",
+      "target": "wiosna"
+    },
+    {
+      "id": "pl_0671",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "فصل الخريف",
+      "target": "jesień"
+    },
+    {
+      "id": "pl_0672",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شلال",
+      "target": "wodospad"
+    },
+    {
+      "id": "pl_0673",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "وادي",
+      "target": "dolina"
+    },
+    {
+      "id": "pl_0674",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رطوبة",
+      "target": "wilgotność"
+    },
+    {
+      "id": "pl_0675",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "درجة الحرارة",
+      "target": "temperatura"
+    },
+    {
+      "id": "pl_0676",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رعد",
+      "target": "grzmot"
+    },
+    {
+      "id": "pl_0677",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "طبيعة",
+      "target": "przyroda"
+    },
+    {
+      "id": "pl_0565",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة",
+      "target": "samochód"
+    },
+    {
+      "id": "pl_0566",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حافلة",
+      "target": "autobus"
+    },
+    {
+      "id": "pl_0567",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار",
+      "target": "pociąg"
+    },
+    {
+      "id": "pl_0568",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طائرة",
+      "target": "samolot"
+    },
+    {
+      "id": "pl_0569",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفينة",
+      "target": "statek"
+    },
+    {
+      "id": "pl_0570",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "دراجة هوائية",
+      "target": "rower"
+    },
+    {
+      "id": "pl_0571",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة أجرة",
+      "target": "taksówka"
+    },
+    {
+      "id": "pl_0572",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "تذكرة",
+      "target": "bilet"
+    },
+    {
+      "id": "pl_0573",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حقيبة سفر",
+      "target": "walizka"
+    },
+    {
+      "id": "pl_0574",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مطار",
+      "target": "lotnisko"
+    },
+    {
+      "id": "pl_0575",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طريق",
+      "target": "droga"
+    },
+    {
+      "id": "pl_0629",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة قطار",
+      "target": "dworzec kolejowy"
+    },
+    {
+      "id": "pl_0630",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "موقف حافلات",
+      "target": "przystanek autobusowy"
+    },
+    {
+      "id": "pl_0631",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار الأنفاق",
+      "target": "metro"
+    },
+    {
+      "id": "pl_0632",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "فندق",
+      "target": "hotel"
+    },
+    {
+      "id": "pl_0633",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "جواز سفر",
+      "target": "paszport"
+    },
+    {
+      "id": "pl_0634",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "خريطة",
+      "target": "mapa"
+    },
+    {
+      "id": "pl_0635",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "رحلة سفر",
+      "target": "podróż"
+    },
+    {
+      "id": "pl_0636",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مسافر",
+      "target": "pasażer"
+    },
+    {
+      "id": "pl_0637",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سائق",
+      "target": "kierowca"
+    },
+    {
+      "id": "pl_0638",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ميناء",
+      "target": "port"
+    },
+    {
+      "id": "pl_0687",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حجز فندقي",
+      "target": "rezerwacja"
+    },
+    {
+      "id": "pl_0688",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "إقلاع الطائرة",
+      "target": "odlot"
+    },
+    {
+      "id": "pl_0689",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "هبوط الطائرة",
+      "target": "lądowanie"
+    },
+    {
+      "id": "pl_0690",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ازدحام مروري",
+      "target": "korek uliczny"
+    },
+    {
+      "id": "pl_0691",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "إشارة مرور",
+      "target": "sygnalizacja świetlna"
+    },
+    {
+      "id": "pl_0692",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "رخصة قيادة",
+      "target": "prawo jazdy"
+    },
+    {
+      "id": "pl_0693",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة وقود",
+      "target": "stacja paliw"
+    },
+    {
+      "id": "pl_0694",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "بطاقة صعود الطائرة",
+      "target": "karta pokładowa"
+    },
+    {
+      "id": "pl_0695",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "يسافر",
+      "target": "podróżować"
+    }
+  ]
+}

@@ -1,0 +1,7666 @@
+{
+  "lang": "ja",
+  "generated_at_utc": "2026-11-29T06:56:42Z",
+  "count": 851,
+  "items": [
+    {
+      "id": "ja_0046",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ثلاجة",
+      "target": "冷蔵庫"
+    },
+    {
+      "id": "ja_0047",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة ملابس",
+      "target": "洗濯機"
+    },
+    {
+      "id": "ja_0048",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكيف هواء",
+      "target": "エアコン"
+    },
+    {
+      "id": "ja_0049",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "تلفاز",
+      "target": "テレビ"
+    },
+    {
+      "id": "ja_0050",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مروحة كهربائية",
+      "target": "扇風機"
+    },
+    {
+      "id": "ja_0051",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ميكروويف",
+      "target": "電子レンジ"
+    },
+    {
+      "id": "ja_0052",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن",
+      "target": "オーブン"
+    },
+    {
+      "id": "ja_0053",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غلاية كهربائية",
+      "target": "電気ケトル"
+    },
+    {
+      "id": "ja_0054",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكنسة كهربائية",
+      "target": "掃除機"
+    },
+    {
+      "id": "ja_0109",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "قدر طبخ الأرز",
+      "target": "炊飯器"
+    },
+    {
+      "id": "ja_0110",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "خلاط كهربائي",
+      "target": "ミキサー"
+    },
+    {
+      "id": "ja_0111",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكواة",
+      "target": "アイロン"
+    },
+    {
+      "id": "ja_0112",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف شعر",
+      "target": "ドライヤー"
+    },
+    {
+      "id": "ja_0113",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "سخان مياه",
+      "target": "給湯器"
+    },
+    {
+      "id": "ja_0114",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة صحون",
+      "target": "食器洗い機"
+    },
+    {
+      "id": "ja_0115",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محمصة خبز",
+      "target": "トースター"
+    },
+    {
+      "id": "ja_0116",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مقبس كهربائي",
+      "target": "コンセント"
+    },
+    {
+      "id": "ja_0117",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "جهاز تحكم عن بعد",
+      "target": "リモコン"
+    },
+    {
+      "id": "ja_0167",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منقي هواء",
+      "target": "空気清浄機"
+    },
+    {
+      "id": "ja_0168",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مرطب هواء",
+      "target": "加湿器"
+    },
+    {
+      "id": "ja_0169",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف ملابس",
+      "target": "衣類乾燥機"
+    },
+    {
+      "id": "ja_0170",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "شفاط مطبخ",
+      "target": "換気扇"
+    },
+    {
+      "id": "ja_0171",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "وصلة كهرباء متعددة",
+      "target": "電源タップ"
+    },
+    {
+      "id": "ja_0172",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "يفصل القابس الكهربائي",
+      "target": "プラグを抜く"
+    },
+    {
+      "id": "ja_0173",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "اضبط المكيف على درجة مريحة",
+      "target": "エアコンを快適な温度に設定してください"
+    },
+    {
+      "id": "ja_0174",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "تأكد من إطفاء الأجهزة قبل الخروج",
+      "target": "出かける前に家電が消えているか確認してください"
+    },
+    {
+      "id": "ja_0427",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "موقد",
+      "target": "コンロ"
+    },
+    {
+      "id": "ja_0429",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مصباح كهربائي",
+      "target": "電球"
+    },
+    {
+      "id": "ja_0431",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة أطباق",
+      "target": "食洗機"
+    },
+    {
+      "id": "ja_0432",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجمد",
+      "target": "冷凍庫"
+    },
+    {
+      "id": "ja_0433",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مدفأة",
+      "target": "ヒーター"
+    },
+    {
+      "id": "ja_0434",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مفتاح كهرباء",
+      "target": "照明スイッチ"
+    },
+    {
+      "id": "ja_0436",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "قابس كهرباء",
+      "target": "プラグ"
+    },
+    {
+      "id": "ja_0437",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محضر طعام",
+      "target": "フードプロセッサー"
+    },
+    {
+      "id": "ja_0438",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منظم حرارة",
+      "target": "サーモスタット"
+    },
+    {
+      "id": "ja_0019",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حمام",
+      "target": "風呂場"
+    },
+    {
+      "id": "ja_0020",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون",
+      "target": "石鹸"
+    },
+    {
+      "id": "ja_0021",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "منشفة",
+      "target": "タオル"
+    },
+    {
+      "id": "ja_0022",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة أسنان",
+      "target": "歯ブラシ"
+    },
+    {
+      "id": "ja_0023",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "معجون أسنان",
+      "target": "歯磨き粉"
+    },
+    {
+      "id": "ja_0024",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مرآة",
+      "target": "鏡"
+    },
+    {
+      "id": "ja_0025",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "شامبو",
+      "target": "シャンプー"
+    },
+    {
+      "id": "ja_0026",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مشط",
+      "target": "櫛"
+    },
+    {
+      "id": "ja_0027",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صنبور ماء",
+      "target": "蛇口"
+    },
+    {
+      "id": "ja_0082",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حوض غسيل اليدين",
+      "target": "洗面台"
+    },
+    {
+      "id": "ja_0083",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حوض استحمام",
+      "target": "湯船"
+    },
+    {
+      "id": "ja_0084",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "دش استحمام",
+      "target": "シャワー"
+    },
+    {
+      "id": "ja_0085",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "منشفة استحمام",
+      "target": "バスタオル"
+    },
+    {
+      "id": "ja_0086",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "غسول اليدين",
+      "target": "ハンドソープ"
+    },
+    {
+      "id": "ja_0087",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ورق حمام",
+      "target": "トイレットペーパー"
+    },
+    {
+      "id": "ja_0088",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "غسول جسم",
+      "target": "ボディソープ"
+    },
+    {
+      "id": "ja_0089",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مقص أظافر",
+      "target": "爪切り"
+    },
+    {
+      "id": "ja_0090",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سلة غسيل",
+      "target": "洗濯かご"
+    },
+    {
+      "id": "ja_0143",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سجادة مانعة للانزلاق",
+      "target": "バスマット"
+    },
+    {
+      "id": "ja_0144",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حامل مناشف",
+      "target": "タオル掛け"
+    },
+    {
+      "id": "ja_0145",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "خيط أسنان",
+      "target": "デンタルフロス"
+    },
+    {
+      "id": "ja_0146",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "غسول فم",
+      "target": "マウスウォッシュ"
+    },
+    {
+      "id": "ja_0147",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "يغسل يديه",
+      "target": "手を洗う"
+    },
+    {
+      "id": "ja_0148",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ينظف أسنانه",
+      "target": "歯を磨く"
+    },
+    {
+      "id": "ja_0149",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "أغلق الصنبور جيداً بعد الاستخدام",
+      "target": "使った後は蛇口をしっかり閉めてください"
+    },
+    {
+      "id": "ja_0150",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "الأرضية مبللة فاحذر الانزلاق",
+      "target": "床が濡れているので滑らないでください"
+    },
+    {
+      "id": "ja_0396",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة شعر",
+      "target": "ヘアブラシ"
+    },
+    {
+      "id": "ja_0397",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "إسفنجة",
+      "target": "スポンジ"
+    },
+    {
+      "id": "ja_0398",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مناديل ورقية",
+      "target": "ティッシュ"
+    },
+    {
+      "id": "ja_0399",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "بلسم شعر",
+      "target": "コンディショナー"
+    },
+    {
+      "id": "ja_0400",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رداء استحمام",
+      "target": "バスローブ"
+    },
+    {
+      "id": "ja_0403",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ستارة الدش",
+      "target": "シャワーカーテン"
+    },
+    {
+      "id": "ja_0405",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مصرف ماء",
+      "target": "排水口"
+    },
+    {
+      "id": "ja_0028",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غرفة نوم",
+      "target": "寝室"
+    },
+    {
+      "id": "ja_0029",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير",
+      "target": "ベッド"
+    },
+    {
+      "id": "ja_0030",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة",
+      "target": "枕"
+    },
+    {
+      "id": "ja_0031",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف",
+      "target": "布団"
+    },
+    {
+      "id": "ja_0032",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "بطانية",
+      "target": "毛布"
+    },
+    {
+      "id": "ja_0033",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة ملابس",
+      "target": "クローゼット"
+    },
+    {
+      "id": "ja_0034",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مصباح طاولة",
+      "target": "卓上ランプ"
+    },
+    {
+      "id": "ja_0035",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "منبه",
+      "target": "目覚まし時計"
+    },
+    {
+      "id": "ja_0036",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "نافذة",
+      "target": "窓"
+    },
+    {
+      "id": "ja_0091",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مرتبة سرير",
+      "target": "マットレス"
+    },
+    {
+      "id": "ja_0092",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ملاءة سرير",
+      "target": "シーツ"
+    },
+    {
+      "id": "ja_0093",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء وسادة",
+      "target": "枕カバー"
+    },
+    {
+      "id": "ja_0094",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة بجانب السرير",
+      "target": "ナイトテーブル"
+    },
+    {
+      "id": "ja_0095",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "علاقة ملابس",
+      "target": "ハンガー"
+    },
+    {
+      "id": "ja_0096",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "درج",
+      "target": "引き出し"
+    },
+    {
+      "id": "ja_0097",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة دراسة",
+      "target": "勉強机"
+    },
+    {
+      "id": "ja_0098",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ستارة معتمة",
+      "target": "遮光カーテン"
+    },
+    {
+      "id": "ja_0099",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ناموسية",
+      "target": "蚊帳"
+    },
+    {
+      "id": "ja_0151",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة أدراج",
+      "target": "チェスト"
+    },
+    {
+      "id": "ja_0152",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء لحاف",
+      "target": "掛け布団カバー"
+    },
+    {
+      "id": "ja_0153",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "صندوق تخزين",
+      "target": "収納ボックス"
+    },
+    {
+      "id": "ja_0155",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "يرتب السرير",
+      "target": "布団を整える"
+    },
+    {
+      "id": "ja_0156",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "يفتح النافذة للتهوية",
+      "target": "窓を開けて換気する"
+    },
+    {
+      "id": "ja_0157",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "أطفئ المصباح قبل النوم",
+      "target": "寝る前にランプを消してください"
+    },
+    {
+      "id": "ja_0158",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "أحب غرفة النوم الهادئة والمرتبة",
+      "target": "静かで片付いた寝室が好きです"
+    },
+    {
+      "id": "ja_0406",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة جانبية",
+      "target": "サイドテーブル"
+    },
+    {
+      "id": "ja_0407",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير بطابقين",
+      "target": "二段ベッド"
+    },
+    {
+      "id": "ja_0408",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مهد طفل",
+      "target": "ベビーベッド"
+    },
+    {
+      "id": "ja_0409",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف محشو",
+      "target": "掛け布団"
+    },
+    {
+      "id": "ja_0410",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مفرش سرير",
+      "target": "ベッドカバー"
+    },
+    {
+      "id": "ja_0411",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لوح رأس السرير",
+      "target": "ヘッドボード"
+    },
+    {
+      "id": "ja_0412",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة زينة",
+      "target": "ドレッサー"
+    },
+    {
+      "id": "ja_0001",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أحمر",
+      "target": "赤い"
+    },
+    {
+      "id": "ja_0002",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق",
+      "target": "青い"
+    },
+    {
+      "id": "ja_0003",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أخضر",
+      "target": "緑"
+    },
+    {
+      "id": "ja_0004",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أصفر",
+      "target": "黄色"
+    },
+    {
+      "id": "ja_0005",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أبيض",
+      "target": "白い"
+    },
+    {
+      "id": "ja_0006",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أسود",
+      "target": "黒い"
+    },
+    {
+      "id": "ja_0007",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "برتقالي",
+      "target": "オレンジ"
+    },
+    {
+      "id": "ja_0008",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بنفسجي",
+      "target": "紫"
+    },
+    {
+      "id": "ja_0009",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "رمادي",
+      "target": "灰色"
+    },
+    {
+      "id": "ja_0064",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بني",
+      "target": "茶色"
+    },
+    {
+      "id": "ja_0065",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "وردي",
+      "target": "ピンク"
+    },
+    {
+      "id": "ja_0066",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "ذهبي",
+      "target": "金色"
+    },
+    {
+      "id": "ja_0067",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فضي",
+      "target": "銀色"
+    },
+    {
+      "id": "ja_0068",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بيج",
+      "target": "ベージュ"
+    },
+    {
+      "id": "ja_0069",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق سماوي",
+      "target": "水色"
+    },
+    {
+      "id": "ja_0070",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق داكن",
+      "target": "紺色"
+    },
+    {
+      "id": "ja_0071",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "لون فاتح",
+      "target": "明るい色"
+    },
+    {
+      "id": "ja_0072",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "لون داكن",
+      "target": "暗い色"
+    },
+    {
+      "id": "ja_0127",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فيروزي",
+      "target": "ターコイズ"
+    },
+    {
+      "id": "ja_0128",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زيتوني",
+      "target": "オリーブ色"
+    },
+    {
+      "id": "ja_0129",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "شفاف",
+      "target": "透明な"
+    },
+    {
+      "id": "ja_0130",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زاهي اللون",
+      "target": "鮮やかな"
+    },
+    {
+      "id": "ja_0131",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "colors",
+      "ar": "يبهت لونه",
+      "target": "色あせる"
+    },
+    {
+      "id": "ja_0132",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "colors",
+      "ar": "ألوان متناسقة",
+      "target": "調和した色合い"
+    },
+    {
+      "id": "ja_0133",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "colors",
+      "ar": "هذا اللون مريح للعين",
+      "target": "この色は目に優しいです"
+    },
+    {
+      "id": "ja_0134",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أحب الألوان الهادئة في المنزل",
+      "target": "家の落ち着いた色が好きです"
+    },
+    {
+      "id": "ja_0365",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عنابي",
+      "target": "えんじ色"
+    },
+    {
+      "id": "ja_0366",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "سماوي",
+      "target": "空色"
+    },
+    {
+      "id": "ja_0367",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فاتح",
+      "target": "明るい"
+    },
+    {
+      "id": "ja_0368",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "داكن",
+      "target": "暗い"
+    },
+    {
+      "id": "ja_0369",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "قرمزي",
+      "target": "深紅色"
+    },
+    {
+      "id": "ja_0370",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زمردي",
+      "target": "エメラルドグリーン"
+    },
+    {
+      "id": "ja_0371",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عاجي",
+      "target": "象牙色"
+    },
+    {
+      "id": "ja_0372",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "نيلي",
+      "target": "藍色"
+    },
+    {
+      "id": "ja_0055",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "حديقة",
+      "target": "庭"
+    },
+    {
+      "id": "ja_0056",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مكنسة يدوية",
+      "target": "ほうき"
+    },
+    {
+      "id": "ja_0057",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ممسحة أرضية",
+      "target": "モップ"
+    },
+    {
+      "id": "ja_0058",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "دلو",
+      "target": "バケツ"
+    },
+    {
+      "id": "ja_0059",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مسحوق غسيل",
+      "target": "洗濯洗剤"
+    },
+    {
+      "id": "ja_0061",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "أصيص نباتات",
+      "target": "植木鉢"
+    },
+    {
+      "id": "ja_0062",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "تربة",
+      "target": "土"
+    },
+    {
+      "id": "ja_0063",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سياج",
+      "target": "塀"
+    },
+    {
+      "id": "ja_0118",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرفة قمامة",
+      "target": "ちりとり"
+    },
+    {
+      "id": "ja_0119",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سائل غسيل الصحون",
+      "target": "食器用洗剤"
+    },
+    {
+      "id": "ja_0120",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سائل غسيل الملابس",
+      "target": "液体洗剤"
+    },
+    {
+      "id": "ja_0121",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منفضة غبار",
+      "target": "はたき"
+    },
+    {
+      "id": "ja_0122",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "إبريق سقي النباتات",
+      "target": "じょうろ"
+    },
+    {
+      "id": "ja_0123",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "خرطوم ماء",
+      "target": "ホース"
+    },
+    {
+      "id": "ja_0124",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقص تقليم",
+      "target": "剪定ばさみ"
+    },
+    {
+      "id": "ja_0125",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرفة حديقة",
+      "target": "シャベル"
+    },
+    {
+      "id": "ja_0126",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "كيس قمامة",
+      "target": "ゴミ袋"
+    },
+    {
+      "id": "ja_0175",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منظف الزجاج",
+      "target": "ガラスクリーナー"
+    },
+    {
+      "id": "ja_0176",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "قفازات تنظيف",
+      "target": "ゴム手袋"
+    },
+    {
+      "id": "ja_0177",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سماد عضوي",
+      "target": "有機肥料"
+    },
+    {
+      "id": "ja_0178",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "فرز النفايات",
+      "target": "ゴミの分別"
+    },
+    {
+      "id": "ja_0179",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "يكنس الأرضية",
+      "target": "掃き掃除する"
+    },
+    {
+      "id": "ja_0180",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "يمسح الأرضية",
+      "target": "拭き掃除する"
+    },
+    {
+      "id": "ja_0181",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "حان وقت سقي الزهور في الحديقة",
+      "target": "庭の花に水をやる時間です"
+    },
+    {
+      "id": "ja_0182",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "لننظف المنزل معاً في عطلة نهاية الأسبوع",
+      "target": "週末に一緒に部屋を掃除しましょう"
+    },
+    {
+      "id": "ja_0439",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة مهملات",
+      "target": "ゴミ箱"
+    },
+    {
+      "id": "ja_0440",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عشب",
+      "target": "芝生"
+    },
+    {
+      "id": "ja_0441",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "زهرة",
+      "target": "花"
+    },
+    {
+      "id": "ja_0442",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "شجرة",
+      "target": "木"
+    },
+    {
+      "id": "ja_0443",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "بوابة",
+      "target": "門"
+    },
+    {
+      "id": "ja_0445",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منظف غسيل",
+      "target": "洗剤"
+    },
+    {
+      "id": "ja_0449",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقعد حديقة",
+      "target": "ベンチ"
+    },
+    {
+      "id": "ja_0451",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشبك غسيل",
+      "target": "洗濯バサミ"
+    },
+    {
+      "id": "ja_0452",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "جزازة عشب",
+      "target": "芝刈り機"
+    },
+    {
+      "id": "ja_0453",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشط حديقة",
+      "target": "熊手"
+    },
+    {
+      "id": "ja_0454",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عربة يدوية",
+      "target": "手押し車"
+    },
+    {
+      "id": "ja_0455",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سماد طبيعي",
+      "target": "堆肥"
+    },
+    {
+      "id": "ja_0010",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مطبخ",
+      "target": "台所"
+    },
+    {
+      "id": "ja_0011",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كوب",
+      "target": "コップ"
+    },
+    {
+      "id": "ja_0012",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صحن",
+      "target": "皿"
+    },
+    {
+      "id": "ja_0013",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "وعاء",
+      "target": "椀"
+    },
+    {
+      "id": "ja_0014",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة",
+      "target": "スプーン"
+    },
+    {
+      "id": "ja_0015",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوكة",
+      "target": "フォーク"
+    },
+    {
+      "id": "ja_0016",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سكين مطبخ",
+      "target": "包丁"
+    },
+    {
+      "id": "ja_0017",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "قدر",
+      "target": "鍋"
+    },
+    {
+      "id": "ja_0018",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق شاي",
+      "target": "急須"
+    },
+    {
+      "id": "ja_0073",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "لوح تقطيع",
+      "target": "まな板"
+    },
+    {
+      "id": "ja_0074",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقلاة",
+      "target": "フライパン"
+    },
+    {
+      "id": "ja_0075",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "عيدان طعام",
+      "target": "箸"
+    },
+    {
+      "id": "ja_0076",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "حوض المطبخ",
+      "target": "流し台"
+    },
+    {
+      "id": "ja_0077",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خزانة المطبخ",
+      "target": "食器棚"
+    },
+    {
+      "id": "ja_0078",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "غطاء القدر",
+      "target": "鍋蓋"
+    },
+    {
+      "id": "ja_0079",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة طعام",
+      "target": "ざる"
+    },
+    {
+      "id": "ja_0080",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مريلة مطبخ",
+      "target": "エプロン"
+    },
+    {
+      "id": "ja_0135",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صينية تقديم",
+      "target": "お盆"
+    },
+    {
+      "id": "ja_0136",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "برطمان محكم الإغلاق",
+      "target": "保存容器"
+    },
+    {
+      "id": "ja_0137",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فوطة مطبخ",
+      "target": "ふきん"
+    },
+    {
+      "id": "ja_0138",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "غلاف حفظ الطعام",
+      "target": "ラップ"
+    },
+    {
+      "id": "ja_0139",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "يطبخ الطعام",
+      "target": "料理する"
+    },
+    {
+      "id": "ja_0140",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "يغسل الأطباق",
+      "target": "皿洗いする"
+    },
+    {
+      "id": "ja_0141",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "من فضلك ناولني الملعقة",
+      "target": "スプーンを取ってください"
+    },
+    {
+      "id": "ja_0142",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "المطبخ نظيف ومرتب اليوم",
+      "target": "今日の台所は清潔で整っています"
+    },
+    {
+      "id": "ja_0374",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كأس زجاجي",
+      "target": "グラス"
+    },
+    {
+      "id": "ja_0375",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سكين طعام",
+      "target": "テーブルナイフ"
+    },
+    {
+      "id": "ja_0376",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "وعاء عميق",
+      "target": "ボウル"
+    },
+    {
+      "id": "ja_0378",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فنجان كبير",
+      "target": "マグカップ"
+    },
+    {
+      "id": "ja_0379",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صينية",
+      "target": "トレイ"
+    },
+    {
+      "id": "ja_0381",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة",
+      "target": "こし器"
+    },
+    {
+      "id": "ja_0382",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مبشرة",
+      "target": "おろし器"
+    },
+    {
+      "id": "ja_0383",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مغرفة",
+      "target": "おたま"
+    },
+    {
+      "id": "ja_0384",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة تقليب",
+      "target": "ヘラ"
+    },
+    {
+      "id": "ja_0385",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقشرة",
+      "target": "ピーラー"
+    },
+    {
+      "id": "ja_0387",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منديل طعام",
+      "target": "ナプキン"
+    },
+    {
+      "id": "ja_0388",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق ماء",
+      "target": "水差し"
+    },
+    {
+      "id": "ja_0390",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خفاقة يدوية",
+      "target": "泡立て器"
+    },
+    {
+      "id": "ja_0391",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوبك عجين",
+      "target": "麺棒"
+    },
+    {
+      "id": "ja_0393",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملاقط طعام",
+      "target": "トング"
+    },
+    {
+      "id": "ja_0394",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فتاحة علب",
+      "target": "缶切り"
+    },
+    {
+      "id": "ja_0395",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مخزن المؤن",
+      "target": "パントリー"
+    },
+    {
+      "id": "ja_0037",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "غرفة المعيشة",
+      "target": "居間"
+    },
+    {
+      "id": "ja_0038",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "أريكة",
+      "target": "ソファ"
+    },
+    {
+      "id": "ja_0039",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة",
+      "target": "机"
+    },
+    {
+      "id": "ja_0040",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي",
+      "target": "椅子"
+    },
+    {
+      "id": "ja_0041",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "باب",
+      "target": "ドア"
+    },
+    {
+      "id": "ja_0042",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "سجادة",
+      "target": "カーペット"
+    },
+    {
+      "id": "ja_0043",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستارة",
+      "target": "カーテン"
+    },
+    {
+      "id": "ja_0044",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ساعة حائط",
+      "target": "掛け時計"
+    },
+    {
+      "id": "ja_0045",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "رف كتب",
+      "target": "本棚"
+    },
+    {
+      "id": "ja_0100",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة قهوة",
+      "target": "ローテーブル"
+    },
+    {
+      "id": "ja_0101",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "وسادة أريكة",
+      "target": "クッション"
+    },
+    {
+      "id": "ja_0102",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "جدار",
+      "target": "壁"
+    },
+    {
+      "id": "ja_0103",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "أرضية",
+      "target": "床"
+    },
+    {
+      "id": "ja_0104",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "سقف",
+      "target": "天井"
+    },
+    {
+      "id": "ja_0105",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مدخل المنزل",
+      "target": "玄関"
+    },
+    {
+      "id": "ja_0106",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "خزانة أحذية",
+      "target": "下駄箱"
+    },
+    {
+      "id": "ja_0107",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "شرفة",
+      "target": "ベランダ"
+    },
+    {
+      "id": "ja_0108",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مصباح سقف",
+      "target": "シーリングライト"
+    },
+    {
+      "id": "ja_0159",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مزهرية",
+      "target": "花瓶"
+    },
+    {
+      "id": "ja_0160",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "إطار صورة",
+      "target": "写真立て"
+    },
+    {
+      "id": "ja_0161",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مقعد صغير",
+      "target": "スツール"
+    },
+    {
+      "id": "ja_0162",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مفتاح المنزل",
+      "target": "鍵"
+    },
+    {
+      "id": "ja_0163",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مقبض الباب",
+      "target": "ドアノブ"
+    },
+    {
+      "id": "ja_0164",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "living",
+      "ar": "تفضل بالجلوس في غرفة المعيشة",
+      "target": "居間でおくつろぎください"
+    },
+    {
+      "id": "ja_0165",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "living",
+      "ar": "أشعة الشمس تملأ الصالة صباحاً",
+      "target": "朝の日差しが居間に差し込みます"
+    },
+    {
+      "id": "ja_0166",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "living",
+      "ar": "ضع المفاتيح عند المدخل",
+      "target": "鍵は玄関に置いてください"
+    },
+    {
+      "id": "ja_0414",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "غرفة معيشة",
+      "target": "リビング"
+    },
+    {
+      "id": "ja_0416",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "رف",
+      "target": "棚"
+    },
+    {
+      "id": "ja_0418",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي بذراعين",
+      "target": "アームチェア"
+    },
+    {
+      "id": "ja_0420",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "بساط صغير",
+      "target": "ラグ"
+    },
+    {
+      "id": "ja_0421",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممر",
+      "target": "廊下"
+    },
+    {
+      "id": "ja_0422",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "درج المنزل",
+      "target": "階段"
+    },
+    {
+      "id": "ja_0423",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "قفل",
+      "target": "錠"
+    },
+    {
+      "id": "ja_0424",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ثريا",
+      "target": "シャンデリア"
+    },
+    {
+      "id": "ja_0425",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مسند قدمين",
+      "target": "フットスツール"
+    },
+    {
+      "id": "ja_0426",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستائر شرائح",
+      "target": "ブラインド"
+    },
+    {
+      "id": "ja_0223",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رأس",
+      "target": "頭"
+    },
+    {
+      "id": "ja_0224",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "عين",
+      "target": "目"
+    },
+    {
+      "id": "ja_0225",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أذن",
+      "target": "耳"
+    },
+    {
+      "id": "ja_0226",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أنف",
+      "target": "鼻"
+    },
+    {
+      "id": "ja_0227",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فم",
+      "target": "口"
+    },
+    {
+      "id": "ja_0228",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يد",
+      "target": "手"
+    },
+    {
+      "id": "ja_0229",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قدم",
+      "target": "足"
+    },
+    {
+      "id": "ja_0230",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قلب",
+      "target": "心臓"
+    },
+    {
+      "id": "ja_0231",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صحة",
+      "target": "健康"
+    },
+    {
+      "id": "ja_0232",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "دواء",
+      "target": "薬"
+    },
+    {
+      "id": "ja_0283",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "شعر",
+      "target": "髪"
+    },
+    {
+      "id": "ja_0284",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أسنان",
+      "target": "歯"
+    },
+    {
+      "id": "ja_0285",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رقبة",
+      "target": "首"
+    },
+    {
+      "id": "ja_0286",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كتف",
+      "target": "肩"
+    },
+    {
+      "id": "ja_0288",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ركبة",
+      "target": "膝"
+    },
+    {
+      "id": "ja_0289",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "حمى",
+      "target": "発熱"
+    },
+    {
+      "id": "ja_0290",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "زكام",
+      "target": "風邪"
+    },
+    {
+      "id": "ja_0291",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صداع",
+      "target": "頭痛"
+    },
+    {
+      "id": "ja_0292",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مستشفى",
+      "target": "病院"
+    },
+    {
+      "id": "ja_0343",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "جهاز المناعة",
+      "target": "免疫力"
+    },
+    {
+      "id": "ja_0344",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فحص طبي",
+      "target": "健康診断"
+    },
+    {
+      "id": "ja_0345",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وصفة طبية",
+      "target": "処方箋"
+    },
+    {
+      "id": "ja_0346",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "إسعافات أولية",
+      "target": "応急処置"
+    },
+    {
+      "id": "ja_0347",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يتنفس بعمق",
+      "target": "深呼吸する"
+    },
+    {
+      "id": "ja_0348",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يمارس الرياضة",
+      "target": "運動する"
+    },
+    {
+      "id": "ja_0349",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يرتاح جيداً",
+      "target": "しっかり休む"
+    },
+    {
+      "id": "ja_0350",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يتعافى بسرعة",
+      "target": "早く回復する"
+    },
+    {
+      "id": "ja_0351",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "النوم المبكر مهم جداً لصحة الجسم",
+      "target": "早寝は体の健康にとても大切です"
+    },
+    {
+      "id": "ja_0352",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "اشرب الكثير من الماء واسترح جيداً",
+      "target": "水をたくさん飲んでしっかり休んでください"
+    },
+    {
+      "id": "ja_0514",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وجه",
+      "target": "顔"
+    },
+    {
+      "id": "ja_0516",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "إصبع",
+      "target": "指"
+    },
+    {
+      "id": "ja_0517",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ذراع",
+      "target": "腕"
+    },
+    {
+      "id": "ja_0518",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ساق",
+      "target": "脚"
+    },
+    {
+      "id": "ja_0519",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ظهر",
+      "target": "背中"
+    },
+    {
+      "id": "ja_0520",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "لسان",
+      "target": "舌"
+    },
+    {
+      "id": "ja_0521",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "جبين",
+      "target": "額"
+    },
+    {
+      "id": "ja_0522",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كوع",
+      "target": "肘"
+    },
+    {
+      "id": "ja_0523",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معصم",
+      "target": "手首"
+    },
+    {
+      "id": "ja_0524",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كاحل",
+      "target": "足首"
+    },
+    {
+      "id": "ja_0525",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سعال",
+      "target": "咳"
+    },
+    {
+      "id": "ja_0526",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ضمادة",
+      "target": "包帯"
+    },
+    {
+      "id": "ja_0527",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فيتامين",
+      "target": "ビタミン"
+    },
+    {
+      "id": "ja_0528",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مناعة",
+      "target": "免疫"
+    },
+    {
+      "id": "ja_0213",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس",
+      "target": "服"
+    },
+    {
+      "id": "ja_0214",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قميص",
+      "target": "シャツ"
+    },
+    {
+      "id": "ja_0215",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بنطال",
+      "target": "ズボン"
+    },
+    {
+      "id": "ja_0216",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف",
+      "target": "コート"
+    },
+    {
+      "id": "ja_0217",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "فستان",
+      "target": "ワンピース"
+    },
+    {
+      "id": "ja_0218",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء",
+      "target": "靴"
+    },
+    {
+      "id": "ja_0219",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جوارب",
+      "target": "靴下"
+    },
+    {
+      "id": "ja_0220",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قبعة",
+      "target": "帽子"
+    },
+    {
+      "id": "ja_0221",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "وشاح",
+      "target": "マフラー"
+    },
+    {
+      "id": "ja_0222",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "نظارة",
+      "target": "眼鏡"
+    },
+    {
+      "id": "ja_0273",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سترة صوفية",
+      "target": "セーター"
+    },
+    {
+      "id": "ja_0274",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "تيشيرت",
+      "target": "ティーシャツ"
+    },
+    {
+      "id": "ja_0275",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بنطال جينز",
+      "target": "ジーンズ"
+    },
+    {
+      "id": "ja_0276",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس رياضية",
+      "target": "ジャージ"
+    },
+    {
+      "id": "ja_0277",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء رياضي",
+      "target": "スニーカー"
+    },
+    {
+      "id": "ja_0278",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف مطر",
+      "target": "レインコート"
+    },
+    {
+      "id": "ja_0279",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قفازات شتوية",
+      "target": "手袋"
+    },
+    {
+      "id": "ja_0280",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حزام",
+      "target": "ベルト"
+    },
+    {
+      "id": "ja_0281",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جيب الملابس",
+      "target": "ポケット"
+    },
+    {
+      "id": "ja_0282",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "زر قميص",
+      "target": "ボタン"
+    },
+    {
+      "id": "ja_0333",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "مقاس الملابس",
+      "target": "サイズ"
+    },
+    {
+      "id": "ja_0334",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قماش قطني",
+      "target": "綿生地"
+    },
+    {
+      "id": "ja_0335",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سحاب الملابس",
+      "target": "ファスナー"
+    },
+    {
+      "id": "ja_0336",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف شتوي",
+      "target": "冬用コート"
+    },
+    {
+      "id": "ja_0337",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "مريح في اللبس",
+      "target": "着心地が良い"
+    },
+    {
+      "id": "ja_0338",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "دافئ",
+      "target": "暖かい"
+    },
+    {
+      "id": "ja_0339",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "يقيس الملابس",
+      "target": "試着する"
+    },
+    {
+      "id": "ja_0340",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "يطوي الملابس",
+      "target": "服をたたむ"
+    },
+    {
+      "id": "ja_0341",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "هل يوجد مقاس أكبر من هذا القميص",
+      "target": "このシャツのもう少し大きいサイズはありますか"
+    },
+    {
+      "id": "ja_0342",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ارتدِ معطفاً دافئاً لأن الجو بارد اليوم",
+      "target": "今日は寒いので暖かいコートを着てください"
+    },
+    {
+      "id": "ja_0496",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سترة",
+      "target": "ジャケット"
+    },
+    {
+      "id": "ja_0497",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "تنورة",
+      "target": "スカート"
+    },
+    {
+      "id": "ja_0498",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حقيبة",
+      "target": "鞄"
+    },
+    {
+      "id": "ja_0502",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء طويل",
+      "target": "ブーツ"
+    },
+    {
+      "id": "ja_0503",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "صندل",
+      "target": "サンダル"
+    },
+    {
+      "id": "ja_0504",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "خف منزلي",
+      "target": "スリッパ"
+    },
+    {
+      "id": "ja_0505",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بدلة رسمية",
+      "target": "スーツ"
+    },
+    {
+      "id": "ja_0506",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ربطة عنق",
+      "target": "ネクタイ"
+    },
+    {
+      "id": "ja_0507",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس نوم",
+      "target": "パジャマ"
+    },
+    {
+      "id": "ja_0511",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ياقة",
+      "target": "襟"
+    },
+    {
+      "id": "ja_0512",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كم القميص",
+      "target": "袖"
+    },
+    {
+      "id": "ja_0513",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "مظلة مطر",
+      "target": "傘"
+    },
+    {
+      "id": "ja_0233",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أب",
+      "target": "父"
+    },
+    {
+      "id": "ja_0234",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أم",
+      "target": "母"
+    },
+    {
+      "id": "ja_0235",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخ أكبر",
+      "target": "兄"
+    },
+    {
+      "id": "ja_0236",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخ أصغر",
+      "target": "弟"
+    },
+    {
+      "id": "ja_0237",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخت كبرى",
+      "target": "姉"
+    },
+    {
+      "id": "ja_0238",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخت صغرى",
+      "target": "妹"
+    },
+    {
+      "id": "ja_0239",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جد",
+      "target": "祖父"
+    },
+    {
+      "id": "ja_0240",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جدة",
+      "target": "祖母"
+    },
+    {
+      "id": "ja_0241",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عائلة",
+      "target": "家族"
+    },
+    {
+      "id": "ja_0242",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صديق",
+      "target": "友達"
+    },
+    {
+      "id": "ja_0293",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن",
+      "target": "息子"
+    },
+    {
+      "id": "ja_0294",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابنة",
+      "target": "娘"
+    },
+    {
+      "id": "ja_0295",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عم",
+      "target": "おじ"
+    },
+    {
+      "id": "ja_0296",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "خالة",
+      "target": "おば"
+    },
+    {
+      "id": "ja_0297",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جار",
+      "target": "隣人"
+    },
+    {
+      "id": "ja_0298",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "طيب القلب",
+      "target": "優しい"
+    },
+    {
+      "id": "ja_0299",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صادق",
+      "target": "誠実な"
+    },
+    {
+      "id": "ja_0300",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صبور",
+      "target": "忍耐強い"
+    },
+    {
+      "id": "ja_0301",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مجتهد",
+      "target": "勤勉な"
+    },
+    {
+      "id": "ja_0302",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مهذب",
+      "target": "礼儀正しい"
+    },
+    {
+      "id": "ja_0353",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صلة الرحم",
+      "target": "家族の絆"
+    },
+    {
+      "id": "ja_0354",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "الاحترام المتبادل",
+      "target": "相互尊重"
+    },
+    {
+      "id": "ja_0355",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "روح التعاون",
+      "target": "協調性"
+    },
+    {
+      "id": "ja_0356",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متواضع",
+      "target": "謙虚な"
+    },
+    {
+      "id": "ja_0357",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مسؤول",
+      "target": "責任感のある"
+    },
+    {
+      "id": "ja_0358",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متفائل",
+      "target": "前向きな"
+    },
+    {
+      "id": "ja_0359",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "يساعد والديه",
+      "target": "両親を手伝う"
+    },
+    {
+      "id": "ja_0360",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "يحترم الكبار",
+      "target": "年長者を敬う"
+    },
+    {
+      "id": "ja_0361",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أحب قضاء الوقت مع عائلتي",
+      "target": "家族と過ごす時間が好きです"
+    },
+    {
+      "id": "ja_0362",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "نحن نساعد بعضنا البعض في المنزل",
+      "target": "家の中で助け合っています"
+    },
+    {
+      "id": "ja_0529",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخ",
+      "target": "兄弟"
+    },
+    {
+      "id": "ja_0530",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخت",
+      "target": "姉妹"
+    },
+    {
+      "id": "ja_0531",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "طفل",
+      "target": "子供"
+    },
+    {
+      "id": "ja_0532",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "سعيد",
+      "target": "幸せ"
+    },
+    {
+      "id": "ja_0534",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "قوي",
+      "target": "強い"
+    },
+    {
+      "id": "ja_0535",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ذكي",
+      "target": "賢い"
+    },
+    {
+      "id": "ja_0536",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "هادئ",
+      "target": "穏やか"
+    },
+    {
+      "id": "ja_0537",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عم أو خال",
+      "target": "叔父"
+    },
+    {
+      "id": "ja_0538",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عمة أو خالة",
+      "target": "叔母"
+    },
+    {
+      "id": "ja_0540",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "شجاع",
+      "target": "勇敢"
+    },
+    {
+      "id": "ja_0541",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "نشيط",
+      "target": "活発"
+    },
+    {
+      "id": "ja_0542",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متعاون",
+      "target": "協力的"
+    },
+    {
+      "id": "ja_0543",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ممتن",
+      "target": "感謝"
+    },
+    {
+      "id": "ja_0544",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "كريم",
+      "target": "寛大"
+    },
+    {
+      "id": "ja_0545",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "حكيم",
+      "target": "賢明"
+    },
+    {
+      "id": "ja_0546",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "فضولي للعلم",
+      "target": "好奇心"
+    },
+    {
+      "id": "ja_0547",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مبدع",
+      "target": "創造的"
+    },
+    {
+      "id": "ja_0193",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "ماء",
+      "target": "水"
+    },
+    {
+      "id": "ja_0194",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حليب",
+      "target": "牛乳"
+    },
+    {
+      "id": "ja_0195",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شاي",
+      "target": "お茶"
+    },
+    {
+      "id": "ja_0196",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عصير",
+      "target": "ジュース"
+    },
+    {
+      "id": "ja_0197",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "خبز",
+      "target": "パン"
+    },
+    {
+      "id": "ja_0198",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "أرز مطبوخ",
+      "target": "ご飯"
+    },
+    {
+      "id": "ja_0199",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "معكرونة",
+      "target": "麺"
+    },
+    {
+      "id": "ja_0200",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بيض",
+      "target": "卵"
+    },
+    {
+      "id": "ja_0201",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم دجاج",
+      "target": "鶏肉"
+    },
+    {
+      "id": "ja_0202",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سمك",
+      "target": "魚"
+    },
+    {
+      "id": "ja_0253",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "قهوة",
+      "target": "コーヒー"
+    },
+    {
+      "id": "ja_0254",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبادي",
+      "target": "ヨーグルト"
+    },
+    {
+      "id": "ja_0255",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "جبن",
+      "target": "チーズ"
+    },
+    {
+      "id": "ja_0256",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عسل",
+      "target": "はちみつ"
+    },
+    {
+      "id": "ja_0257",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم بقر",
+      "target": "牛肉"
+    },
+    {
+      "id": "ja_0258",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم غنم",
+      "target": "羊肉"
+    },
+    {
+      "id": "ja_0259",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء",
+      "target": "スープ"
+    },
+    {
+      "id": "ja_0260",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سلطة خضار",
+      "target": "野菜サラダ"
+    },
+    {
+      "id": "ja_0261",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطور",
+      "target": "朝食"
+    },
+    {
+      "id": "ja_0262",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عشاء",
+      "target": "夕食"
+    },
+    {
+      "id": "ja_0313",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "غداء",
+      "target": "昼食"
+    },
+    {
+      "id": "ja_0314",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "وجبة خفيفة",
+      "target": "おやつ"
+    },
+    {
+      "id": "ja_0315",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "طعام حلال",
+      "target": "ハラルフード"
+    },
+    {
+      "id": "ja_0316",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "قائمة الطعام",
+      "target": "メニュー"
+    },
+    {
+      "id": "ja_0317",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لذيذ",
+      "target": "おいしい"
+    },
+    {
+      "id": "ja_0318",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "متوازن غذائياً",
+      "target": "栄養バランスの良い"
+    },
+    {
+      "id": "ja_0319",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "يشرب ماء دافئاً",
+      "target": "白湯を飲む"
+    },
+    {
+      "id": "ja_0320",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "يطلب الطعام",
+      "target": "注文する"
+    },
+    {
+      "id": "ja_0321",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "من فضلك أريد كوباً من الماء الدافئ",
+      "target": "温かい水をコップ一杯ください"
+    },
+    {
+      "id": "ja_0322",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "الفطور الصحي يمنحنا نشاطاً طوال اليوم",
+      "target": "健康的な朝食は一日中元気を与えます"
+    },
+    {
+      "id": "ja_0474",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبدة",
+      "target": "バター"
+    },
+    {
+      "id": "ja_0476",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سلطة",
+      "target": "サラダ"
+    },
+    {
+      "id": "ja_0477",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "كعكة",
+      "target": "ケーキ"
+    },
+    {
+      "id": "ja_0478",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مربى",
+      "target": "ジャム"
+    },
+    {
+      "id": "ja_0479",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شطيرة",
+      "target": "サンドイッチ"
+    },
+    {
+      "id": "ja_0480",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بسكويت",
+      "target": "ビスケット"
+    },
+    {
+      "id": "ja_0481",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مثلجات",
+      "target": "アイスクリーム"
+    },
+    {
+      "id": "ja_0482",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم ضأن",
+      "target": "ラム肉"
+    },
+    {
+      "id": "ja_0483",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطيرة",
+      "target": "パイ"
+    },
+    {
+      "id": "ja_0484",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء مرق",
+      "target": "出汁"
+    },
+    {
+      "id": "ja_0485",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عجينة",
+      "target": "生地"
+    },
+    {
+      "id": "ja_0183",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تفاح",
+      "target": "りんご"
+    },
+    {
+      "id": "ja_0184",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "موز",
+      "target": "バナナ"
+    },
+    {
+      "id": "ja_0185",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "برتقال",
+      "target": "みかん"
+    },
+    {
+      "id": "ja_0186",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "عنب",
+      "target": "ぶどう"
+    },
+    {
+      "id": "ja_0187",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطيخ",
+      "target": "すいか"
+    },
+    {
+      "id": "ja_0188",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "طماطم",
+      "target": "トマト"
+    },
+    {
+      "id": "ja_0189",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خيار",
+      "target": "きゅうり"
+    },
+    {
+      "id": "ja_0190",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطاطا",
+      "target": "じゃがいも"
+    },
+    {
+      "id": "ja_0191",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "جزر",
+      "target": "にんじん"
+    },
+    {
+      "id": "ja_0192",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بصل",
+      "target": "玉ねぎ"
+    },
+    {
+      "id": "ja_0243",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فراولة",
+      "target": "いちご"
+    },
+    {
+      "id": "ja_0244",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خوخ",
+      "target": "桃"
+    },
+    {
+      "id": "ja_0245",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كمثرى",
+      "target": "なし"
+    },
+    {
+      "id": "ja_0246",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مانجو",
+      "target": "マンゴー"
+    },
+    {
+      "id": "ja_0247",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "رمان",
+      "target": "ざくろ"
+    },
+    {
+      "id": "ja_0248",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "باذنجان",
+      "target": "なす"
+    },
+    {
+      "id": "ja_0249",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "سبانخ",
+      "target": "ほうれん草"
+    },
+    {
+      "id": "ja_0250",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ملفوف",
+      "target": "キャベツ"
+    },
+    {
+      "id": "ja_0251",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فلفل أخضر",
+      "target": "ピーマン"
+    },
+    {
+      "id": "ja_0252",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فطر",
+      "target": "きのこ"
+    },
+    {
+      "id": "ja_0303",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كيوي",
+      "target": "キウイ"
+    },
+    {
+      "id": "ja_0304",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تين",
+      "target": "いちじく"
+    },
+    {
+      "id": "ja_0305",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "قرنبيط أخضر",
+      "target": "ブロッコリー"
+    },
+    {
+      "id": "ja_0306",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "يقطين",
+      "target": "かぼちゃ"
+    },
+    {
+      "id": "ja_0307",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "produce",
+      "ar": "طازج",
+      "target": "新鮮な"
+    },
+    {
+      "id": "ja_0308",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ناضج",
+      "target": "熟した"
+    },
+    {
+      "id": "ja_0309",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "produce",
+      "ar": "يقشر الفاكهة",
+      "target": "皮をむく"
+    },
+    {
+      "id": "ja_0310",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "produce",
+      "ar": "يغسل الخضار",
+      "target": "野菜を洗う"
+    },
+    {
+      "id": "ja_0311",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "produce",
+      "ar": "هذه الفاكهة طازجة وحلوة جداً",
+      "target": "この果物はとても新鮮で甘いです"
+    },
+    {
+      "id": "ja_0312",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تناول الخضار كل يوم مفيد للجسم",
+      "target": "毎日野菜を食べると体に良いです"
+    },
+    {
+      "id": "ja_0456",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تفاحة",
+      "target": "リンゴ"
+    },
+    {
+      "id": "ja_0458",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ليمون",
+      "target": "レモン"
+    },
+    {
+      "id": "ja_0459",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطاطس",
+      "target": "ジャガイモ"
+    },
+    {
+      "id": "ja_0460",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ثوم",
+      "target": "ニンニク"
+    },
+    {
+      "id": "ja_0461",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خس",
+      "target": "レタス"
+    },
+    {
+      "id": "ja_0462",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ذرة",
+      "target": "トウモロコシ"
+    },
+    {
+      "id": "ja_0463",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "أناناس",
+      "target": "パイナップル"
+    },
+    {
+      "id": "ja_0464",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرز",
+      "target": "サクランボ"
+    },
+    {
+      "id": "ja_0465",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مشمش",
+      "target": "アンズ"
+    },
+    {
+      "id": "ja_0466",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "يوسفي",
+      "target": "ミカン"
+    },
+    {
+      "id": "ja_0468",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كوسا",
+      "target": "ズッキーニ"
+    },
+    {
+      "id": "ja_0470",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "قرنبيط",
+      "target": "カリフラワー"
+    },
+    {
+      "id": "ja_0471",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فجل",
+      "target": "ラディッシュ"
+    },
+    {
+      "id": "ja_0472",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرفس",
+      "target": "セロリ"
+    },
+    {
+      "id": "ja_0203",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ملح",
+      "target": "塩"
+    },
+    {
+      "id": "ja_0204",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سكر",
+      "target": "砂糖"
+    },
+    {
+      "id": "ja_0205",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زيت طبخ",
+      "target": "食用油"
+    },
+    {
+      "id": "ja_0206",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "خل",
+      "target": "酢"
+    },
+    {
+      "id": "ja_0207",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ثوم",
+      "target": "にんにく"
+    },
+    {
+      "id": "ja_0208",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زنجبيل",
+      "target": "しょうが"
+    },
+    {
+      "id": "ja_0209",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "أرز غير مطبوخ",
+      "target": "米"
+    },
+    {
+      "id": "ja_0210",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "دقيق قمح",
+      "target": "小麦粉"
+    },
+    {
+      "id": "ja_0211",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فول صويا",
+      "target": "大豆"
+    },
+    {
+      "id": "ja_0212",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ذرة",
+      "target": "とうもろこし"
+    },
+    {
+      "id": "ja_0263",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فلفل أسود",
+      "target": "黒胡椒"
+    },
+    {
+      "id": "ja_0264",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرفة",
+      "target": "シナモン"
+    },
+    {
+      "id": "ja_0265",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كمون",
+      "target": "クミン"
+    },
+    {
+      "id": "ja_0266",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كركم",
+      "target": "ターメリック"
+    },
+    {
+      "id": "ja_0267",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "صلصة صويا",
+      "target": "醤油"
+    },
+    {
+      "id": "ja_0268",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زيت زيتون",
+      "target": "オリーブ油"
+    },
+    {
+      "id": "ja_0269",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شوفان",
+      "target": "オーツ麦"
+    },
+    {
+      "id": "ja_0270",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "عدس",
+      "target": "レンズ豆"
+    },
+    {
+      "id": "ja_0271",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حمص",
+      "target": "ひよこ豆"
+    },
+    {
+      "id": "ja_0272",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سمسم",
+      "target": "ごま"
+    },
+    {
+      "id": "ja_0323",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "نعناع",
+      "target": "ミント"
+    },
+    {
+      "id": "ja_0324",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كزبرة",
+      "target": "コリアンダー"
+    },
+    {
+      "id": "ja_0325",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "هيل",
+      "target": "カルダモン"
+    },
+    {
+      "id": "ja_0326",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شعير",
+      "target": "大麦"
+    },
+    {
+      "id": "ja_0327",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حبوب كاملة",
+      "target": "全粒穀物"
+    },
+    {
+      "id": "ja_0328",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "عطري الرائحة",
+      "target": "香り高い"
+    },
+    {
+      "id": "ja_0329",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "يتبل الطعام",
+      "target": "味付けする"
+    },
+    {
+      "id": "ja_0330",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ينقع الحبوب في الماء",
+      "target": "穀物を水に浸す"
+    },
+    {
+      "id": "ja_0331",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "أضف قليلاً من الملح والكمون",
+      "target": "塩とクミンを少し加えてください"
+    },
+    {
+      "id": "ja_0332",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "احفظ التوابل في مكان جاف وبارد",
+      "target": "香辛料は涼しく乾いた場所に保管してください"
+    },
+    {
+      "id": "ja_0488",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قمح",
+      "target": "小麦"
+    },
+    {
+      "id": "ja_0489",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فاصوليا",
+      "target": "豆"
+    },
+    {
+      "id": "ja_0490",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زعتر",
+      "target": "タイム"
+    },
+    {
+      "id": "ja_0491",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "لوز",
+      "target": "アーモンド"
+    },
+    {
+      "id": "ja_0492",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "جوز",
+      "target": "クルミ"
+    },
+    {
+      "id": "ja_0493",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرنفل",
+      "target": "クローブ"
+    },
+    {
+      "id": "ja_0494",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "بقدونس",
+      "target": "パセリ"
+    },
+    {
+      "id": "ja_0638",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقرأ",
+      "target": "読む"
+    },
+    {
+      "id": "ja_0639",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتب",
+      "target": "書く"
+    },
+    {
+      "id": "ja_0640",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتعلم",
+      "target": "学ぶ"
+    },
+    {
+      "id": "ja_0641",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يدرس",
+      "target": "勉強する"
+    },
+    {
+      "id": "ja_0642",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسمع",
+      "target": "聞く"
+    },
+    {
+      "id": "ja_0643",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتحدث",
+      "target": "話す"
+    },
+    {
+      "id": "ja_0644",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يرى",
+      "target": "見る"
+    },
+    {
+      "id": "ja_0645",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يذهب",
+      "target": "行く"
+    },
+    {
+      "id": "ja_0646",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأتي",
+      "target": "来る"
+    },
+    {
+      "id": "ja_0647",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأكل",
+      "target": "食べる"
+    },
+    {
+      "id": "ja_0648",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرب",
+      "target": "飲む"
+    },
+    {
+      "id": "ja_0649",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينام",
+      "target": "寝る"
+    },
+    {
+      "id": "ja_0650",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعمل",
+      "target": "働く"
+    },
+    {
+      "id": "ja_0651",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يلعب",
+      "target": "遊ぶ"
+    },
+    {
+      "id": "ja_0652",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يساعد",
+      "target": "助ける"
+    },
+    {
+      "id": "ja_0653",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعرف",
+      "target": "知る"
+    },
+    {
+      "id": "ja_0654",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفكر",
+      "target": "考える"
+    },
+    {
+      "id": "ja_0655",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفتح",
+      "target": "開ける"
+    },
+    {
+      "id": "ja_0656",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يغلق",
+      "target": "閉める"
+    },
+    {
+      "id": "ja_0657",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفهم",
+      "target": "理解する"
+    },
+    {
+      "id": "ja_0658",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتذكر",
+      "target": "覚える"
+    },
+    {
+      "id": "ja_0659",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينسى",
+      "target": "忘れる"
+    },
+    {
+      "id": "ja_0660",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرح",
+      "target": "説明する"
+    },
+    {
+      "id": "ja_0662",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يجيب",
+      "target": "答える"
+    },
+    {
+      "id": "ja_0663",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحاول",
+      "target": "試す"
+    },
+    {
+      "id": "ja_0664",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبدأ",
+      "target": "始める"
+    },
+    {
+      "id": "ja_0665",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينهي",
+      "target": "終える"
+    },
+    {
+      "id": "ja_0666",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبني",
+      "target": "建てる"
+    },
+    {
+      "id": "ja_0667",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يختار",
+      "target": "選ぶ"
+    },
+    {
+      "id": "ja_0668",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحلل",
+      "target": "分析する"
+    },
+    {
+      "id": "ja_0669",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقارن",
+      "target": "比較する"
+    },
+    {
+      "id": "ja_0670",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينظم",
+      "target": "整理する"
+    },
+    {
+      "id": "ja_0671",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحسن",
+      "target": "改善する"
+    },
+    {
+      "id": "ja_0672",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتشف",
+      "target": "発見する"
+    },
+    {
+      "id": "ja_0673",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنا",
+      "target": "私"
+    },
+    {
+      "id": "ja_0675",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "نحن",
+      "target": "私たち"
+    },
+    {
+      "id": "ja_0676",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هو",
+      "target": "彼"
+    },
+    {
+      "id": "ja_0677",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هي",
+      "target": "彼女"
+    },
+    {
+      "id": "ja_0678",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هم",
+      "target": "彼ら"
+    },
+    {
+      "id": "ja_0681",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "الآن",
+      "target": "今"
+    },
+    {
+      "id": "ja_0683",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أبداً",
+      "target": "決して"
+    },
+    {
+      "id": "ja_0684",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "معاً",
+      "target": "一緒に"
+    },
+    {
+      "id": "ja_0685",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "و",
+      "target": "そして"
+    },
+    {
+      "id": "ja_0686",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أو",
+      "target": "または"
+    },
+    {
+      "id": "ja_0687",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لكن",
+      "target": "しかし"
+    },
+    {
+      "id": "ja_0688",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأن",
+      "target": "なぜなら"
+    },
+    {
+      "id": "ja_0689",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "في",
+      "target": "中に"
+    },
+    {
+      "id": "ja_0690",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "على",
+      "target": "上に"
+    },
+    {
+      "id": "ja_0691",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "تحت",
+      "target": "下に"
+    },
+    {
+      "id": "ja_0692",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بين",
+      "target": "間に"
+    },
+    {
+      "id": "ja_0693",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "قبل",
+      "target": "前に"
+    },
+    {
+      "id": "ja_0694",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بعد",
+      "target": "後に"
+    },
+    {
+      "id": "ja_0696",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أحياناً",
+      "target": "時々"
+    },
+    {
+      "id": "ja_0697",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "غالباً",
+      "target": "よく"
+    },
+    {
+      "id": "ja_0698",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "سريعاً",
+      "target": "速く"
+    },
+    {
+      "id": "ja_0699",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ببطء",
+      "target": "ゆっくり"
+    },
+    {
+      "id": "ja_0700",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ومع ذلك",
+      "target": "しかしながら"
+    },
+    {
+      "id": "ja_0701",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لذلك",
+      "target": "したがって"
+    },
+    {
+      "id": "ja_0702",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بينما",
+      "target": "その間"
+    },
+    {
+      "id": "ja_0608",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صفر",
+      "target": "ゼロ"
+    },
+    {
+      "id": "ja_0609",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "واحد",
+      "target": "一"
+    },
+    {
+      "id": "ja_0610",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عشرة",
+      "target": "十"
+    },
+    {
+      "id": "ja_0611",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مئة",
+      "target": "百"
+    },
+    {
+      "id": "ja_0612",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ألف",
+      "target": "千"
+    },
+    {
+      "id": "ja_0613",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "وقت",
+      "target": "時間"
+    },
+    {
+      "id": "ja_0614",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثانية",
+      "target": "秒"
+    },
+    {
+      "id": "ja_0615",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دقيقة",
+      "target": "分"
+    },
+    {
+      "id": "ja_0617",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "يوم",
+      "target": "日"
+    },
+    {
+      "id": "ja_0618",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أسبوع",
+      "target": "週"
+    },
+    {
+      "id": "ja_0619",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "شهر",
+      "target": "月"
+    },
+    {
+      "id": "ja_0620",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سنة",
+      "target": "年"
+    },
+    {
+      "id": "ja_0621",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صباح",
+      "target": "朝"
+    },
+    {
+      "id": "ja_0622",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مساء",
+      "target": "晩"
+    },
+    {
+      "id": "ja_0623",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ليل",
+      "target": "夜"
+    },
+    {
+      "id": "ja_0624",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اليوم",
+      "target": "今日"
+    },
+    {
+      "id": "ja_0625",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "غداً",
+      "target": "明日"
+    },
+    {
+      "id": "ja_0626",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أمس",
+      "target": "昨日"
+    },
+    {
+      "id": "ja_0627",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ظهيرة",
+      "target": "午後"
+    },
+    {
+      "id": "ja_0628",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "منتصف الليل",
+      "target": "真夜中"
+    },
+    {
+      "id": "ja_0629",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تقويم",
+      "target": "カレンダー"
+    },
+    {
+      "id": "ja_0630",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "جدول مواعيد",
+      "target": "予定表"
+    },
+    {
+      "id": "ja_0631",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الربيع",
+      "target": "春"
+    },
+    {
+      "id": "ja_0632",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الصيف",
+      "target": "夏"
+    },
+    {
+      "id": "ja_0633",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الخريف",
+      "target": "秋"
+    },
+    {
+      "id": "ja_0634",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الشتاء",
+      "target": "冬"
+    },
+    {
+      "id": "ja_0635",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عقد زمني",
+      "target": "十年"
+    },
+    {
+      "id": "ja_0636",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "قرن زمني",
+      "target": "世紀"
+    },
+    {
+      "id": "ja_0637",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "موعد نهائي",
+      "target": "締め切り"
+    },
+    {
+      "id": "ja_0578",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب",
+      "target": "コンピュータ"
+    },
+    {
+      "id": "ja_0579",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "هاتف",
+      "target": "電話"
+    },
+    {
+      "id": "ja_0580",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاشة",
+      "target": "画面"
+    },
+    {
+      "id": "ja_0581",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "لوحة مفاتيح",
+      "target": "キーボード"
+    },
+    {
+      "id": "ja_0582",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "فأرة حاسوب",
+      "target": "マウス"
+    },
+    {
+      "id": "ja_0583",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "إنترنت",
+      "target": "インターネット"
+    },
+    {
+      "id": "ja_0585",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ورقة",
+      "target": "紙"
+    },
+    {
+      "id": "ja_0586",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ملف",
+      "target": "ファイル"
+    },
+    {
+      "id": "ja_0587",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "رسالة",
+      "target": "メッセージ"
+    },
+    {
+      "id": "ja_0588",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بريد إلكتروني",
+      "target": "メール"
+    },
+    {
+      "id": "ja_0589",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بطارية",
+      "target": "電池"
+    },
+    {
+      "id": "ja_0590",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاحن",
+      "target": "充電器"
+    },
+    {
+      "id": "ja_0591",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب محمول",
+      "target": "ノートパソコン"
+    },
+    {
+      "id": "ja_0592",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "جهاز لوحي",
+      "target": "タブレット"
+    },
+    {
+      "id": "ja_0593",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "طابعة",
+      "target": "プリンター"
+    },
+    {
+      "id": "ja_0594",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مجلد",
+      "target": "フォルダー"
+    },
+    {
+      "id": "ja_0595",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كلمة مرور",
+      "target": "パスワード"
+    },
+    {
+      "id": "ja_0596",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "موقع إلكتروني",
+      "target": "ウェブサイト"
+    },
+    {
+      "id": "ja_0597",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تطبيق",
+      "target": "アプリ"
+    },
+    {
+      "id": "ja_0598",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "سماعات رأس",
+      "target": "ヘッドホン"
+    },
+    {
+      "id": "ja_0599",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكبر صوت",
+      "target": "スピーカー"
+    },
+    {
+      "id": "ja_0600",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كاميرا",
+      "target": "カメラ"
+    },
+    {
+      "id": "ja_0601",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "دباسة",
+      "target": "ホッチキス"
+    },
+    {
+      "id": "ja_0602",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مشبك ورق",
+      "target": "クリップ"
+    },
+    {
+      "id": "ja_0603",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "برمجيات",
+      "target": "ソフトウェア"
+    },
+    {
+      "id": "ja_0604",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "عتاد حاسوب",
+      "target": "ハードウェア"
+    },
+    {
+      "id": "ja_0605",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "قاعدة بيانات",
+      "target": "データベース"
+    },
+    {
+      "id": "ja_0606",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "نسخة احتياطية",
+      "target": "バックアップ"
+    },
+    {
+      "id": "ja_0607",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تحديث",
+      "target": "アップデート"
+    },
+    {
+      "id": "ja_0703",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مرحباً",
+      "target": "こんにちは"
+    },
+    {
+      "id": "ja_0704",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "صباح الخير",
+      "target": "おはよう"
+    },
+    {
+      "id": "ja_0705",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مساء الخير",
+      "target": "こんばんは"
+    },
+    {
+      "id": "ja_0706",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تصبح على خير",
+      "target": "おやすみ"
+    },
+    {
+      "id": "ja_0707",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "من فضلك",
+      "target": "お願いします"
+    },
+    {
+      "id": "ja_0708",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً لك",
+      "target": "ありがとう"
+    },
+    {
+      "id": "ja_0709",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عفواً",
+      "target": "どういたしまして"
+    },
+    {
+      "id": "ja_0710",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لو سمحت",
+      "target": "すみません"
+    },
+    {
+      "id": "ja_0711",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا آسف",
+      "target": "ごめんなさい"
+    },
+    {
+      "id": "ja_0712",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "إلى اللقاء",
+      "target": "さようなら"
+    },
+    {
+      "id": "ja_0713",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "نعم",
+      "target": "はい"
+    },
+    {
+      "id": "ja_0714",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا",
+      "target": "いいえ"
+    },
+    {
+      "id": "ja_0715",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "كيف حالك",
+      "target": "お元気ですか"
+    },
+    {
+      "id": "ja_0716",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا بخير",
+      "target": "元気です"
+    },
+    {
+      "id": "ja_0717",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تشرفت بلقائك",
+      "target": "はじめまして"
+    },
+    {
+      "id": "ja_0718",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أراك لاحقاً",
+      "target": "また後で"
+    },
+    {
+      "id": "ja_0719",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "اعتن بنفسك",
+      "target": "気をつけて"
+    },
+    {
+      "id": "ja_0720",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا مشكلة",
+      "target": "問題ない"
+    },
+    {
+      "id": "ja_0721",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالتأكيد",
+      "target": "もちろん"
+    },
+    {
+      "id": "ja_0722",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عمل رائع",
+      "target": "よくやった"
+    },
+    {
+      "id": "ja_0723",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أقدر مساعدتك",
+      "target": "助けてくれてありがとう"
+    },
+    {
+      "id": "ja_0724",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك المساعدة",
+      "target": "手伝っていただけますか"
+    },
+    {
+      "id": "ja_0725",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "يوم سعيد لك",
+      "target": "良い一日を"
+    },
+    {
+      "id": "ja_0726",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أتمنى لك التوفيق",
+      "target": "成功を祈ります"
+    },
+    {
+      "id": "ja_0727",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أشكرك جزيلاً",
+      "target": "ありがとうございます"
+    },
+    {
+      "id": "ja_0548",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مدرسة",
+      "target": "学校"
+    },
+    {
+      "id": "ja_0549",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "كتاب",
+      "target": "本"
+    },
+    {
+      "id": "ja_0550",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "دفتر",
+      "target": "ノート"
+    },
+    {
+      "id": "ja_0551",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم حبر",
+      "target": "ペン"
+    },
+    {
+      "id": "ja_0552",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم رصاص",
+      "target": "鉛筆"
+    },
+    {
+      "id": "ja_0553",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "ممحاة",
+      "target": "消しゴム"
+    },
+    {
+      "id": "ja_0554",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مسطرة",
+      "target": "定規"
+    },
+    {
+      "id": "ja_0555",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "حقيبة ظهر",
+      "target": "リュック"
+    },
+    {
+      "id": "ja_0556",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "فصل دراسي",
+      "target": "教室"
+    },
+    {
+      "id": "ja_0557",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "معلم",
+      "target": "先生"
+    },
+    {
+      "id": "ja_0558",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "طالب",
+      "target": "学生"
+    },
+    {
+      "id": "ja_0559",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درس",
+      "target": "授業"
+    },
+    {
+      "id": "ja_0560",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "واجب منزلي",
+      "target": "宿題"
+    },
+    {
+      "id": "ja_0561",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "امتحان",
+      "target": "試験"
+    },
+    {
+      "id": "ja_0562",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مكتبة",
+      "target": "図書館"
+    },
+    {
+      "id": "ja_0563",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "جامعة",
+      "target": "大学"
+    },
+    {
+      "id": "ja_0564",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "سبورة",
+      "target": "ホワイトボード"
+    },
+    {
+      "id": "ja_0565",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مبراة",
+      "target": "鉛筆削り"
+    },
+    {
+      "id": "ja_0566",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مقص ورق",
+      "target": "ハサミ"
+    },
+    {
+      "id": "ja_0567",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صمغ",
+      "target": "糊"
+    },
+    {
+      "id": "ja_0568",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قاموس",
+      "target": "辞書"
+    },
+    {
+      "id": "ja_0569",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صفحة",
+      "target": "ページ"
+    },
+    {
+      "id": "ja_0570",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مادة دراسية",
+      "target": "科目"
+    },
+    {
+      "id": "ja_0571",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درجة علمية",
+      "target": "成績"
+    },
+    {
+      "id": "ja_0572",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "شهادة",
+      "target": "証明書"
+    },
+    {
+      "id": "ja_0573",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مختبر",
+      "target": "実験室"
+    },
+    {
+      "id": "ja_0574",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "منهج دراسي",
+      "target": "カリキュラム"
+    },
+    {
+      "id": "ja_0575",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "محاضرة",
+      "target": "講義"
+    },
+    {
+      "id": "ja_0576",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "بحث علمي",
+      "target": "研究"
+    },
+    {
+      "id": "ja_0577",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "تخرج",
+      "target": "卒業"
+    },
+    {
+      "id": "ja_0758",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "قطة",
+      "target": "猫"
+    },
+    {
+      "id": "ja_0759",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "كلب",
+      "target": "犬"
+    },
+    {
+      "id": "ja_0760",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "طائر",
+      "target": "鳥"
+    },
+    {
+      "id": "ja_0761",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حصان",
+      "target": "馬"
+    },
+    {
+      "id": "ja_0762",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بقرة",
+      "target": "牛"
+    },
+    {
+      "id": "ja_0763",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "خروف",
+      "target": "羊"
+    },
+    {
+      "id": "ja_0764",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جمل",
+      "target": "ラクダ"
+    },
+    {
+      "id": "ja_0765",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أسد",
+      "target": "ライオン"
+    },
+    {
+      "id": "ja_0766",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فيل",
+      "target": "象"
+    },
+    {
+      "id": "ja_0767",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أرنب",
+      "target": "ウサギ"
+    },
+    {
+      "id": "ja_0768",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطة",
+      "target": "アヒル"
+    },
+    {
+      "id": "ja_0769",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نحلة",
+      "target": "ハチ"
+    },
+    {
+      "id": "ja_0770",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فراشة",
+      "target": "蝶"
+    },
+    {
+      "id": "ja_0771",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نبات",
+      "target": "植物"
+    },
+    {
+      "id": "ja_0772",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "ورقة شجر",
+      "target": "葉"
+    },
+    {
+      "id": "ja_0773",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "زرافة",
+      "target": "キリン"
+    },
+    {
+      "id": "ja_0774",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غزال",
+      "target": "鹿"
+    },
+    {
+      "id": "ja_0775",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "سلحفاة",
+      "target": "亀"
+    },
+    {
+      "id": "ja_0776",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "دلفين",
+      "target": "イルカ"
+    },
+    {
+      "id": "ja_0777",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حوت",
+      "target": "クジラ"
+    },
+    {
+      "id": "ja_0778",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نسر",
+      "target": "ワシ"
+    },
+    {
+      "id": "ja_0779",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حمامة",
+      "target": "鳩"
+    },
+    {
+      "id": "ja_0780",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نملة",
+      "target": "蟻"
+    },
+    {
+      "id": "ja_0781",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بذرة",
+      "target": "種"
+    },
+    {
+      "id": "ja_0782",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جذر",
+      "target": "根"
+    },
+    {
+      "id": "ja_0783",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غصن",
+      "target": "枝"
+    },
+    {
+      "id": "ja_0784",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطريق",
+      "target": "ペンギン"
+    },
+    {
+      "id": "ja_0785",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "صقر",
+      "target": "鷹"
+    },
+    {
+      "id": "ja_0786",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نخلة",
+      "target": "ヤシの木"
+    },
+    {
+      "id": "ja_0787",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "مرجان",
+      "target": "珊瑚"
+    },
+    {
+      "id": "ja_0818",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مدينة",
+      "target": "都市"
+    },
+    {
+      "id": "ja_0819",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قرية",
+      "target": "村"
+    },
+    {
+      "id": "ja_0820",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شارع",
+      "target": "通り"
+    },
+    {
+      "id": "ja_0821",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "منزل",
+      "target": "家"
+    },
+    {
+      "id": "ja_0822",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مبنى",
+      "target": "建物"
+    },
+    {
+      "id": "ja_0824",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "سوق",
+      "target": "市場"
+    },
+    {
+      "id": "ja_0825",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متجر",
+      "target": "店"
+    },
+    {
+      "id": "ja_0826",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حديقة عامة",
+      "target": "公園"
+    },
+    {
+      "id": "ja_0827",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جسر",
+      "target": "橋"
+    },
+    {
+      "id": "ja_0828",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يمين",
+      "target": "右"
+    },
+    {
+      "id": "ja_0829",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يسار",
+      "target": "左"
+    },
+    {
+      "id": "ja_0830",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شمال",
+      "target": "北"
+    },
+    {
+      "id": "ja_0831",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جنوب",
+      "target": "南"
+    },
+    {
+      "id": "ja_0832",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شرق",
+      "target": "東"
+    },
+    {
+      "id": "ja_0833",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "غرب",
+      "target": "西"
+    },
+    {
+      "id": "ja_0834",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "صيدلية",
+      "target": "薬局"
+    },
+    {
+      "id": "ja_0835",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مخبز",
+      "target": "パン屋"
+    },
+    {
+      "id": "ja_0836",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مطعم",
+      "target": "レストラン"
+    },
+    {
+      "id": "ja_0837",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متحف",
+      "target": "博物館"
+    },
+    {
+      "id": "ja_0838",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مكتب بريد",
+      "target": "郵便局"
+    },
+    {
+      "id": "ja_0839",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "رصيف مشاة",
+      "target": "歩道"
+    },
+    {
+      "id": "ja_0840",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "تقاطع طرق",
+      "target": "交差点"
+    },
+    {
+      "id": "ja_0841",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "إشارة مرور",
+      "target": "信号機"
+    },
+    {
+      "id": "ja_0842",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "وسط المدينة",
+      "target": "繁華街"
+    },
+    {
+      "id": "ja_0843",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ميدان عام",
+      "target": "広場"
+    },
+    {
+      "id": "ja_0844",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "موقف سيارات",
+      "target": "駐車場"
+    },
+    {
+      "id": "ja_0845",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حي سكني",
+      "target": "近所"
+    },
+    {
+      "id": "ja_0846",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "نفق",
+      "target": "トンネル"
+    },
+    {
+      "id": "ja_0847",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ممر مشاة",
+      "target": "横断歩道"
+    },
+    {
+      "id": "ja_0848",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب",
+      "target": "医者"
+    },
+    {
+      "id": "ja_0849",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس",
+      "target": "エンジニア"
+    },
+    {
+      "id": "ja_0850",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ممرض",
+      "target": "看護師"
+    },
+    {
+      "id": "ja_0851",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مزارع",
+      "target": "農家"
+    },
+    {
+      "id": "ja_0852",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طباخ",
+      "target": "料理人"
+    },
+    {
+      "id": "ja_0853",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طيار",
+      "target": "パイロット"
+    },
+    {
+      "id": "ja_0854",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "نجار",
+      "target": "大工"
+    },
+    {
+      "id": "ja_0855",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "خياط",
+      "target": "仕立て屋"
+    },
+    {
+      "id": "ja_0856",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رياضة",
+      "target": "スポーツ"
+    },
+    {
+      "id": "ja_0857",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة قدم",
+      "target": "サッカー"
+    },
+    {
+      "id": "ja_0858",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباحة",
+      "target": "水泳"
+    },
+    {
+      "id": "ja_0859",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "جري",
+      "target": "ランニング"
+    },
+    {
+      "id": "ja_0860",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة سلة",
+      "target": "バスケットボール"
+    },
+    {
+      "id": "ja_0861",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "فريق",
+      "target": "チーム"
+    },
+    {
+      "id": "ja_0862",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ملعب",
+      "target": "スタジアム"
+    },
+    {
+      "id": "ja_0863",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مبرمج",
+      "target": "プログラマー"
+    },
+    {
+      "id": "ja_0864",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "عالم",
+      "target": "科学者"
+    },
+    {
+      "id": "ja_0865",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "معماري",
+      "target": "建築家"
+    },
+    {
+      "id": "ja_0866",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب أسنان",
+      "target": "歯科医"
+    },
+    {
+      "id": "ja_0867",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كهربائي",
+      "target": "電気技師"
+    },
+    {
+      "id": "ja_0868",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباك",
+      "target": "配管工"
+    },
+    {
+      "id": "ja_0869",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مدرب رياضي",
+      "target": "コーチ"
+    },
+    {
+      "id": "ja_0870",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة طائرة",
+      "target": "バレーボール"
+    },
+    {
+      "id": "ja_0871",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تنس",
+      "target": "テニス"
+    },
+    {
+      "id": "ja_0872",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ركوب الدراجات",
+      "target": "サイクリング"
+    },
+    {
+      "id": "ja_0873",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تسلق الجبال",
+      "target": "ハイキング"
+    },
+    {
+      "id": "ja_0874",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صيدلي",
+      "target": "薬剤師"
+    },
+    {
+      "id": "ja_0875",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مترجم",
+      "target": "翻訳家"
+    },
+    {
+      "id": "ja_0876",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رماية بالقوس",
+      "target": "アーチェリー"
+    },
+    {
+      "id": "ja_0877",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ميدالية",
+      "target": "メダル"
+    },
+    {
+      "id": "ja_0878",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خشب",
+      "target": "木材"
+    },
+    {
+      "id": "ja_0879",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "معدن",
+      "target": "金属"
+    },
+    {
+      "id": "ja_0880",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بلاستيك",
+      "target": "プラスチック"
+    },
+    {
+      "id": "ja_0881",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجر",
+      "target": "石"
+    },
+    {
+      "id": "ja_0882",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قطن",
+      "target": "綿"
+    },
+    {
+      "id": "ja_0883",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صوف",
+      "target": "羊毛"
+    },
+    {
+      "id": "ja_0884",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جلد طبيعي",
+      "target": "本革"
+    },
+    {
+      "id": "ja_0885",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "سعر",
+      "target": "価格"
+    },
+    {
+      "id": "ja_0886",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نقود",
+      "target": "お金"
+    },
+    {
+      "id": "ja_0887",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صندوق",
+      "target": "箱"
+    },
+    {
+      "id": "ja_0888",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "وزن",
+      "target": "重量"
+    },
+    {
+      "id": "ja_0890",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طول",
+      "target": "長さ"
+    },
+    {
+      "id": "ja_0891",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "متر",
+      "target": "メートル"
+    },
+    {
+      "id": "ja_0892",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "كيلوغرام",
+      "target": "キログラム"
+    },
+    {
+      "id": "ja_0893",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حرير",
+      "target": "絹"
+    },
+    {
+      "id": "ja_0894",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "مطاط",
+      "target": "ゴム"
+    },
+    {
+      "id": "ja_0895",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فولاذ",
+      "target": "鋼鉄"
+    },
+    {
+      "id": "ja_0896",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نحاس",
+      "target": "銅"
+    },
+    {
+      "id": "ja_0897",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طين",
+      "target": "粘土"
+    },
+    {
+      "id": "ja_0898",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رمل",
+      "target": "砂"
+    },
+    {
+      "id": "ja_0899",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "إيصال شراء",
+      "target": "領収書"
+    },
+    {
+      "id": "ja_0900",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خصم سعر",
+      "target": "割引"
+    },
+    {
+      "id": "ja_0901",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زبون",
+      "target": "客"
+    },
+    {
+      "id": "ja_0902",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بائع",
+      "target": "店員"
+    },
+    {
+      "id": "ja_0903",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جودة",
+      "target": "品質"
+    },
+    {
+      "id": "ja_0904",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ألمنيوم",
+      "target": "アルミニウム"
+    },
+    {
+      "id": "ja_0905",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رخام",
+      "target": "大理石"
+    },
+    {
+      "id": "ja_0906",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ضمان منتج",
+      "target": "保証"
+    },
+    {
+      "id": "ja_0907",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فاتورة",
+      "target": "請求書"
+    },
+    {
+      "id": "ja_0728",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شمس",
+      "target": "太陽"
+    },
+    {
+      "id": "ja_0730",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نجم",
+      "target": "星"
+    },
+    {
+      "id": "ja_0731",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سماء",
+      "target": "空"
+    },
+    {
+      "id": "ja_0732",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سحابة",
+      "target": "雲"
+    },
+    {
+      "id": "ja_0733",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مطر",
+      "target": "雨"
+    },
+    {
+      "id": "ja_0734",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ثلج",
+      "target": "雪"
+    },
+    {
+      "id": "ja_0735",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رياح",
+      "target": "風"
+    },
+    {
+      "id": "ja_0736",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحر",
+      "target": "海"
+    },
+    {
+      "id": "ja_0737",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نهر",
+      "target": "川"
+    },
+    {
+      "id": "ja_0738",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جبل",
+      "target": "山"
+    },
+    {
+      "id": "ja_0739",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "غابة",
+      "target": "森"
+    },
+    {
+      "id": "ja_0740",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "صحراء",
+      "target": "砂漠"
+    },
+    {
+      "id": "ja_0741",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جزيرة",
+      "target": "島"
+    },
+    {
+      "id": "ja_0742",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "طقس",
+      "target": "天気"
+    },
+    {
+      "id": "ja_0743",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "محيط",
+      "target": "海洋"
+    },
+    {
+      "id": "ja_0744",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحيرة",
+      "target": "湖"
+    },
+    {
+      "id": "ja_0745",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "وادي",
+      "target": "谷"
+    },
+    {
+      "id": "ja_0746",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شاطئ",
+      "target": "海岸"
+    },
+    {
+      "id": "ja_0747",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "عاصفة",
+      "target": "嵐"
+    },
+    {
+      "id": "ja_0748",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ضباب",
+      "target": "霧"
+    },
+    {
+      "id": "ja_0749",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رعد",
+      "target": "雷"
+    },
+    {
+      "id": "ja_0750",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "برق",
+      "target": "稲妻"
+    },
+    {
+      "id": "ja_0751",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قوس قزح",
+      "target": "虹"
+    },
+    {
+      "id": "ja_0752",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شلال",
+      "target": "滝"
+    },
+    {
+      "id": "ja_0753",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "كوكب",
+      "target": "惑星"
+    },
+    {
+      "id": "ja_0754",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مناخ",
+      "target": "気候"
+    },
+    {
+      "id": "ja_0755",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رطوبة",
+      "target": "湿度"
+    },
+    {
+      "id": "ja_0756",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "أفق",
+      "target": "地平線"
+    },
+    {
+      "id": "ja_0757",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نسيم عليل",
+      "target": "そよ風"
+    },
+    {
+      "id": "ja_0788",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة",
+      "target": "車"
+    },
+    {
+      "id": "ja_0789",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حافلة",
+      "target": "バス"
+    },
+    {
+      "id": "ja_0790",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار",
+      "target": "電車"
+    },
+    {
+      "id": "ja_0791",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طائرة",
+      "target": "飛行機"
+    },
+    {
+      "id": "ja_0792",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "دراجة هوائية",
+      "target": "自転車"
+    },
+    {
+      "id": "ja_0793",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفينة",
+      "target": "船"
+    },
+    {
+      "id": "ja_0794",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قارب",
+      "target": "ボート"
+    },
+    {
+      "id": "ja_0795",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة أجرة",
+      "target": "タクシー"
+    },
+    {
+      "id": "ja_0796",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طريق",
+      "target": "道路"
+    },
+    {
+      "id": "ja_0797",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "تذكرة",
+      "target": "切符"
+    },
+    {
+      "id": "ja_0798",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حقيبة سفر",
+      "target": "スーツケース"
+    },
+    {
+      "id": "ja_0799",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفر",
+      "target": "旅行"
+    },
+    {
+      "id": "ja_0800",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مطار",
+      "target": "空港"
+    },
+    {
+      "id": "ja_0801",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة",
+      "target": "駅"
+    },
+    {
+      "id": "ja_0802",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "خريطة",
+      "target": "地図"
+    },
+    {
+      "id": "ja_0803",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "شاحنة",
+      "target": "トラック"
+    },
+    {
+      "id": "ja_0804",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار أنفاق",
+      "target": "地下鉄"
+    },
+    {
+      "id": "ja_0805",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "جواز سفر",
+      "target": "パスポート"
+    },
+    {
+      "id": "ja_0806",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "فندق",
+      "target": "ホテル"
+    },
+    {
+      "id": "ja_0808",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سائق",
+      "target": "運転手"
+    },
+    {
+      "id": "ja_0809",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "راكب",
+      "target": "乗客"
+    },
+    {
+      "id": "ja_0810",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "عجلة",
+      "target": "車輪"
+    },
+    {
+      "id": "ja_0811",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وقود",
+      "target": "燃料"
+    },
+    {
+      "id": "ja_0812",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حركة المرور",
+      "target": "交通"
+    },
+    {
+      "id": "ja_0813",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ميناء",
+      "target": "港"
+    },
+    {
+      "id": "ja_0814",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وجهة سفر",
+      "target": "目的地"
+    },
+    {
+      "id": "ja_0815",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مغادرة",
+      "target": "出発"
+    },
+    {
+      "id": "ja_0816",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وصول",
+      "target": "到着"
+    },
+    {
+      "id": "ja_0817",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "بوصلة",
+      "target": "コンパス"
+    }
+  ]
+}

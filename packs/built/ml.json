@@ -1,0 +1,6406 @@
+{
+  "lang": "ml",
+  "generated_at_utc": "2026-11-29T06:56:42Z",
+  "count": 711,
+  "items": [
+    {
+      "id": "ml_0001",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ثلاجة",
+      "target": "ഫ്രിഡ്ജ്"
+    },
+    {
+      "id": "ml_0002",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن",
+      "target": "അവൻ"
+    },
+    {
+      "id": "ml_0003",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "موقد",
+      "target": "അടുപ്പ്"
+    },
+    {
+      "id": "ml_0004",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة ملابس",
+      "target": "വാഷിംഗ് മെഷീൻ"
+    },
+    {
+      "id": "ml_0005",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مروحة",
+      "target": "ഫാൻ"
+    },
+    {
+      "id": "ml_0006",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكيف هواء",
+      "target": "എയർ കണ്ടീഷണർ"
+    },
+    {
+      "id": "ml_0007",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكواة",
+      "target": "അയേൺ ബോക്സ്"
+    },
+    {
+      "id": "ml_0008",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غلاية كهربائية",
+      "target": "കെറ്റിൽ"
+    },
+    {
+      "id": "ml_0009",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "تلفاز",
+      "target": "ടെലിവിഷൻ"
+    },
+    {
+      "id": "ml_0010",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مصباح كهربائي",
+      "target": "ബൾബ്"
+    },
+    {
+      "id": "ml_0011",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ميكروويف",
+      "target": "മൈക്രോവേവ്"
+    },
+    {
+      "id": "ml_0012",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "خلاط",
+      "target": "മിക്സി"
+    },
+    {
+      "id": "ml_0013",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محمصة خبز",
+      "target": "ടോസ്റ്റർ"
+    },
+    {
+      "id": "ml_0014",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكنسة كهربائية",
+      "target": "വാക്വം ക്ലീനർ"
+    },
+    {
+      "id": "ml_0015",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة أطباق",
+      "target": "ഡിഷ് വാഷർ"
+    },
+    {
+      "id": "ml_0016",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجمد",
+      "target": "ഫ്രീസർ"
+    },
+    {
+      "id": "ml_0017",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مدفأة",
+      "target": "ഹീറ്റർ"
+    },
+    {
+      "id": "ml_0018",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف شعر",
+      "target": "ഹെയർ ഡ്രയർ"
+    },
+    {
+      "id": "ml_0019",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مفتاح كهرباء",
+      "target": "സ്വിച്ച്"
+    },
+    {
+      "id": "ml_0020",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مقبس كهرباء",
+      "target": "സോക്കറ്റ്"
+    },
+    {
+      "id": "ml_0021",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "قابس كهرباء",
+      "target": "പ്ലഗ്"
+    },
+    {
+      "id": "ml_0022",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف ملابس",
+      "target": "ക്ലോത്സ് ഡ്രയർ"
+    },
+    {
+      "id": "ml_0023",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محضر طعام",
+      "target": "ഫുഡ് പ്രൊസസ്സർ"
+    },
+    {
+      "id": "ml_0024",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منقي هواء",
+      "target": "എയർ പ്യൂരിഫയർ"
+    },
+    {
+      "id": "ml_0025",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مرطب هواء",
+      "target": "ഹ്യുമിഡിഫയർ"
+    },
+    {
+      "id": "ml_0026",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منظم حرارة",
+      "target": "തെർമോസ്റ്റാറ്റ്"
+    },
+    {
+      "id": "ml_0027",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حمام",
+      "target": "കുളിമുറി"
+    },
+    {
+      "id": "ml_0028",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون",
+      "target": "സോപ്പ്"
+    },
+    {
+      "id": "ml_0029",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "منشفة",
+      "target": "ടവൽ"
+    },
+    {
+      "id": "ml_0030",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة أسنان",
+      "target": "ടൂത്ത്ബ്രഷ്"
+    },
+    {
+      "id": "ml_0031",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "معجون أسنان",
+      "target": "ടൂത്ത്പേസ്റ്റ്"
+    },
+    {
+      "id": "ml_0032",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "شامبو",
+      "target": "ഷാംപൂ"
+    },
+    {
+      "id": "ml_0033",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مرآة",
+      "target": "കണ്ണാടി"
+    },
+    {
+      "id": "ml_0034",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "دش استحمام",
+      "target": "ഷവർ"
+    },
+    {
+      "id": "ml_0035",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مشط",
+      "target": "ചീപ്പ്"
+    },
+    {
+      "id": "ml_0036",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة شعر",
+      "target": "ഹെയർ ബ്രഷ്"
+    },
+    {
+      "id": "ml_0037",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "إسفنجة",
+      "target": "സ്പോഞ്ച്"
+    },
+    {
+      "id": "ml_0038",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حوض استحمام",
+      "target": "ബാത് ടബ്"
+    },
+    {
+      "id": "ml_0039",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مناديل ورقية",
+      "target": "ടിഷ്യു"
+    },
+    {
+      "id": "ml_0040",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "بلسم شعر",
+      "target": "കണ്ടീഷണർ"
+    },
+    {
+      "id": "ml_0041",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رداء استحمام",
+      "target": "ബാത്റോബ്"
+    },
+    {
+      "id": "ml_0042",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سجادة حمام",
+      "target": "ബാത് മാറ്റ്"
+    },
+    {
+      "id": "ml_0043",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رف مناشف",
+      "target": "ടവൽ റാക്ക്"
+    },
+    {
+      "id": "ml_0044",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ستارة الدش",
+      "target": "ഷവർ കർട്ടൻ"
+    },
+    {
+      "id": "ml_0045",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مغسلة يدين",
+      "target": "വാഷ് ബേസിൻ"
+    },
+    {
+      "id": "ml_0046",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "خيط أسنان",
+      "target": "ഡെന്റൽ ഫ്ലോസ്"
+    },
+    {
+      "id": "ml_0047",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "غسول فم",
+      "target": "മൗത്ത് വാഷ്"
+    },
+    {
+      "id": "ml_0048",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مصرف ماء",
+      "target": "ഡ്രെയിൻ"
+    },
+    {
+      "id": "ml_0049",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غرفة نوم",
+      "target": "കിടപ്പുമുറി"
+    },
+    {
+      "id": "ml_0050",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير",
+      "target": "കട്ടിൽ"
+    },
+    {
+      "id": "ml_0051",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة",
+      "target": "തലയിണ"
+    },
+    {
+      "id": "ml_0052",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "بطانية",
+      "target": "പുതപ്പ്"
+    },
+    {
+      "id": "ml_0053",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ملاءة سرير",
+      "target": "വിരിപ്പ്"
+    },
+    {
+      "id": "ml_0054",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة ملابس",
+      "target": "അലമാര"
+    },
+    {
+      "id": "ml_0055",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "منبه",
+      "target": "അലാറം ഘടികാരം"
+    },
+    {
+      "id": "ml_0056",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مصباح طاولة",
+      "target": "മേശവിളക്ക്"
+    },
+    {
+      "id": "ml_0057",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "علاقة ملابس",
+      "target": "ഹാംഗർ"
+    },
+    {
+      "id": "ml_0058",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مرتبة سرير",
+      "target": "മെത്ത"
+    },
+    {
+      "id": "ml_0059",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف",
+      "target": "രക്തം"
+    },
+    {
+      "id": "ml_0060",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء وسادة",
+      "target": "തലയിണയുറ"
+    },
+    {
+      "id": "ml_0061",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة جانبية",
+      "target": "രാത്രിമേശ"
+    },
+    {
+      "id": "ml_0062",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة أدراج",
+      "target": "ഡ്രെസ്സർ"
+    },
+    {
+      "id": "ml_0063",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "درج",
+      "target": "അറ"
+    },
+    {
+      "id": "ml_0064",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير بطابقين",
+      "target": "ഇരട്ടക്കട്ടിൽ"
+    },
+    {
+      "id": "ml_0065",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مهد طفل",
+      "target": "തൊട്ടിൽ"
+    },
+    {
+      "id": "ml_0066",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف محشو",
+      "target": "ഡുവെറ്റ്"
+    },
+    {
+      "id": "ml_0067",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مفرش سرير",
+      "target": "കിടക്കവിരി"
+    },
+    {
+      "id": "ml_0068",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لوح رأس السرير",
+      "target": "തലക്കൽ പലക"
+    },
+    {
+      "id": "ml_0069",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة زينة",
+      "target": "ഡ്രസ്സിംഗ് ടേബിൾ"
+    },
+    {
+      "id": "ml_0070",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ستائر معتمة",
+      "target": "കറുത്ത കർട്ടനുകൾ"
+    },
+    {
+      "id": "ml_0071",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أحمر",
+      "target": "ചുവപ്പ്"
+    },
+    {
+      "id": "ml_0072",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق",
+      "target": "നീല"
+    },
+    {
+      "id": "ml_0073",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أخضر",
+      "target": "പച്ച"
+    },
+    {
+      "id": "ml_0074",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أصفر",
+      "target": "മഞ്ഞ"
+    },
+    {
+      "id": "ml_0075",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أبيض",
+      "target": "വെള്ള"
+    },
+    {
+      "id": "ml_0076",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أسود",
+      "target": "കറുപ്പ്"
+    },
+    {
+      "id": "ml_0077",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "برتقالي",
+      "target": "ഓറഞ്ച്"
+    },
+    {
+      "id": "ml_0078",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "وردي",
+      "target": "റോസ്"
+    },
+    {
+      "id": "ml_0079",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بنفسجي",
+      "target": "ሐምራዊ"
+    },
+    {
+      "id": "ml_0080",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بني",
+      "target": "ബ്രൗൺ"
+    },
+    {
+      "id": "ml_0081",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "رمادي",
+      "target": "ചാരനിറം"
+    },
+    {
+      "id": "ml_0082",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "ذهبي",
+      "target": "സ്വർണ്ണനിറം"
+    },
+    {
+      "id": "ml_0083",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فضي",
+      "target": "വെള്ളിനിറം"
+    },
+    {
+      "id": "ml_0084",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بيج",
+      "target": "ബീജ്"
+    },
+    {
+      "id": "ml_0085",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "كحلي",
+      "target": "നേവി ബ്ലൂ"
+    },
+    {
+      "id": "ml_0086",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "تركوازي",
+      "target": "ടർക്കോയ്സ്"
+    },
+    {
+      "id": "ml_0087",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زيتوني",
+      "target": "ഒലീവ് പച്ച"
+    },
+    {
+      "id": "ml_0088",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عنابي",
+      "target": "മെറൂൺ"
+    },
+    {
+      "id": "ml_0089",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "سماوي",
+      "target": "ആകാശ നീല"
+    },
+    {
+      "id": "ml_0090",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فاتح",
+      "target": "വെളിച്ചമുള്ള"
+    },
+    {
+      "id": "ml_0091",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "داكن",
+      "target": "ഇരുണ്ട"
+    },
+    {
+      "id": "ml_0092",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "قرمزي",
+      "target": "ക്രിംസൺ"
+    },
+    {
+      "id": "ml_0093",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زمردي",
+      "target": "മരതക പച്ച"
+    },
+    {
+      "id": "ml_0094",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عاجي",
+      "target": "ദന്തനിറം"
+    },
+    {
+      "id": "ml_0095",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "نيلي",
+      "target": "ഇൻഡിഗോ"
+    },
+    {
+      "id": "ml_0096",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "حديقة",
+      "target": "തോട്ടം"
+    },
+    {
+      "id": "ml_0097",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مكنسة يدوية",
+      "target": "ചൂൽ"
+    },
+    {
+      "id": "ml_0098",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "دلو",
+      "target": "ബക്കറ്റ്"
+    },
+    {
+      "id": "ml_0099",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة مهملات",
+      "target": "ചവറ്റുകുട്ട"
+    },
+    {
+      "id": "ml_0100",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عشب",
+      "target": "പുല്ല്"
+    },
+    {
+      "id": "ml_0101",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "زهرة",
+      "target": "പൂവ്"
+    },
+    {
+      "id": "ml_0102",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "شجرة",
+      "target": "മരം"
+    },
+    {
+      "id": "ml_0103",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سياج",
+      "target": "വേലി"
+    },
+    {
+      "id": "ml_0104",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "بوابة",
+      "target": "ഗേറ്റ്"
+    },
+    {
+      "id": "ml_0105",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "تربة",
+      "target": "മണ്ണ്"
+    },
+    {
+      "id": "ml_0106",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ممسحة أرضية",
+      "target": "മോപ്പ്"
+    },
+    {
+      "id": "ml_0107",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرود غبار",
+      "target": "ഡസ്റ്റ്പാൻ"
+    },
+    {
+      "id": "ml_0108",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منظف غسيل",
+      "target": "ഡിറ്റർജന്റ്"
+    },
+    {
+      "id": "ml_0109",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "خرطوم ماء",
+      "target": "ഹോസ്"
+    },
+    {
+      "id": "ml_0110",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مرشة ماء",
+      "target": "വാട്ടറിംഗ് കാൻ"
+    },
+    {
+      "id": "ml_0111",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "أصيص نبات",
+      "target": "ചട്ടി"
+    },
+    {
+      "id": "ml_0112",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرفة",
+      "target": "മൺവെട്ടി"
+    },
+    {
+      "id": "ml_0113",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقعد حديقة",
+      "target": "ബെഞ്ച്"
+    },
+    {
+      "id": "ml_0114",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منفضة غبار",
+      "target": "ഡസ്റ്റർ"
+    },
+    {
+      "id": "ml_0115",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة غسيل",
+      "target": "തുണി ബാസ്കറ്റ്"
+    },
+    {
+      "id": "ml_0116",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشبك غسيل",
+      "target": "ക്ലോത്സ്പിൻ"
+    },
+    {
+      "id": "ml_0117",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "جزازة عشب",
+      "target": "ലോൺമോവർ"
+    },
+    {
+      "id": "ml_0118",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشط حديقة",
+      "target": "റാക്ക്"
+    },
+    {
+      "id": "ml_0119",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عربة يدوية",
+      "target": "കൈവണ്ടി"
+    },
+    {
+      "id": "ml_0120",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سماد طبيعي",
+      "target": "വളം"
+    },
+    {
+      "id": "ml_0121",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقص تقليم",
+      "target": "കത്രിക"
+    },
+    {
+      "id": "ml_0122",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مطبخ",
+      "target": "അടുക്കള"
+    },
+    {
+      "id": "ml_0123",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "طبق",
+      "target": "പ്ലേറ്റ്"
+    },
+    {
+      "id": "ml_0124",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كوب",
+      "target": "കപ്പ്"
+    },
+    {
+      "id": "ml_0125",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كأس زجاجي",
+      "target": "ഗ്ലാസ്"
+    },
+    {
+      "id": "ml_0126",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة",
+      "target": "സ്പൂൺ"
+    },
+    {
+      "id": "ml_0127",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوكة",
+      "target": "ഫോർക്ക്"
+    },
+    {
+      "id": "ml_0128",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سكين طعام",
+      "target": "കത്തി"
+    },
+    {
+      "id": "ml_0129",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "وعاء عميق",
+      "target": "ബൗൾ"
+    },
+    {
+      "id": "ml_0130",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "قدر طبخ",
+      "target": "പാത്രം"
+    },
+    {
+      "id": "ml_0132",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق شاي",
+      "target": "ചായക്കട്ട"
+    },
+    {
+      "id": "ml_0133",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فنجان كبير",
+      "target": "മഗ്ഗ്"
+    },
+    {
+      "id": "ml_0134",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صينية",
+      "target": "ട്രേ"
+    },
+    {
+      "id": "ml_0135",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "حوض المطبخ",
+      "target": "സിങ്ക്"
+    },
+    {
+      "id": "ml_0136",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صنبور",
+      "target": "ടോപ്പ്"
+    },
+    {
+      "id": "ml_0137",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "لوح تقطيع",
+      "target": "കട്ടിംഗ് ബോർഡ്"
+    },
+    {
+      "id": "ml_0138",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة",
+      "target": "അരിപ്പ"
+    },
+    {
+      "id": "ml_0139",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مبشرة",
+      "target": "ഗ്രേറ്റർ"
+    },
+    {
+      "id": "ml_0140",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مغرفة",
+      "target": "തവി"
+    },
+    {
+      "id": "ml_0141",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة تقليب",
+      "target": "സ്പാറ്റുല"
+    },
+    {
+      "id": "ml_0142",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقشرة",
+      "target": "പീലർ"
+    },
+    {
+      "id": "ml_0143",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مئزر مطبخ",
+      "target": "ആപ്പ്രൺ"
+    },
+    {
+      "id": "ml_0144",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منديل طعام",
+      "target": "നാപ്കിൻ"
+    },
+    {
+      "id": "ml_0145",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق ماء",
+      "target": "ജഗ്ഗ്"
+    },
+    {
+      "id": "ml_0146",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "غطاء القدر",
+      "target": "മൂടി"
+    },
+    {
+      "id": "ml_0147",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خزانة مطبخ",
+      "target": "കപ്ബോർഡ്"
+    },
+    {
+      "id": "ml_0148",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خفاقة يدوية",
+      "target": "വിസ്ക്"
+    },
+    {
+      "id": "ml_0149",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوبك عجين",
+      "target": "റോളിംഗ് പിൻ"
+    },
+    {
+      "id": "ml_0150",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة معكرونة",
+      "target": "കൊളണ്ടർ"
+    },
+    {
+      "id": "ml_0151",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملاقط طعام",
+      "target": "ચીણूकੋల്"
+    },
+    {
+      "id": "ml_0152",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فتاحة علب",
+      "target": "ടിൻ ഓപ്പണർ"
+    },
+    {
+      "id": "ml_0153",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مخزن المؤن",
+      "target": "പണ്ടശാല"
+    },
+    {
+      "id": "ml_0154",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "غرفة معيشة",
+      "target": "ലിവിംഗ് റൂം"
+    },
+    {
+      "id": "ml_0155",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "أريكة",
+      "target": "സോഫ"
+    },
+    {
+      "id": "ml_0156",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي",
+      "target": "കസേര"
+    },
+    {
+      "id": "ml_0157",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة",
+      "target": "മേശ"
+    },
+    {
+      "id": "ml_0158",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "سجادة",
+      "target": "പരവതാനി"
+    },
+    {
+      "id": "ml_0159",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستارة",
+      "target": "കർട്ടൻ"
+    },
+    {
+      "id": "ml_0160",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "باب",
+      "target": "വാതിൽ"
+    },
+    {
+      "id": "ml_0161",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "نافذة",
+      "target": "ജനൽ"
+    },
+    {
+      "id": "ml_0162",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "جدار",
+      "target": "ഭിത്തി"
+    },
+    {
+      "id": "ml_0163",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "أرضية",
+      "target": "തറ"
+    },
+    {
+      "id": "ml_0164",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "سقف",
+      "target": "മേൽക്കൂര"
+    },
+    {
+      "id": "ml_0165",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "رف",
+      "target": "അലമാരത്തട്ട്"
+    },
+    {
+      "id": "ml_0166",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ساعة حائط",
+      "target": "ചുമർ ഘടികാരം"
+    },
+    {
+      "id": "ml_0167",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مفتاح",
+      "target": "താക്കോൽ"
+    },
+    {
+      "id": "ml_0168",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي بذراعين",
+      "target": "കൈപ്പിടിയുള്ള കസേര"
+    },
+    {
+      "id": "ml_0169",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة قهوة",
+      "target": "കോഫി ടേബിൾ"
+    },
+    {
+      "id": "ml_0170",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مكتبة كتب",
+      "target": "പുസ്തകപ്പുര"
+    },
+    {
+      "id": "ml_0171",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "بساط صغير",
+      "target": "ചെറിയ പരവതാനി"
+    },
+    {
+      "id": "ml_0172",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "وسادة أريكة",
+      "target": "കുഷ്യൻ"
+    },
+    {
+      "id": "ml_0173",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممر",
+      "target": "ഇടനാഴി"
+    },
+    {
+      "id": "ml_0174",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "درج المنزل",
+      "target": "പടി"
+    },
+    {
+      "id": "ml_0175",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "شرفة",
+      "target": "ബാൽക്കണി"
+    },
+    {
+      "id": "ml_0176",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مقبض الباب",
+      "target": "കതക് പിടി"
+    },
+    {
+      "id": "ml_0177",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "قفل",
+      "target": "പൂട്ട്"
+    },
+    {
+      "id": "ml_0178",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ثريا",
+      "target": "ചാൻഡിലിയർ"
+    },
+    {
+      "id": "ml_0179",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مسند قدمين",
+      "target": "കാൽവെപ്പ്"
+    },
+    {
+      "id": "ml_0180",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستائر شرائح",
+      "target": "ബ്ലൈൻഡ്സ്"
+    },
+    {
+      "id": "ml_0181",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رأس",
+      "target": "തല"
+    },
+    {
+      "id": "ml_0182",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وجه",
+      "target": "മുഖം"
+    },
+    {
+      "id": "ml_0183",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "عين",
+      "target": "കണ്ണ്"
+    },
+    {
+      "id": "ml_0184",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أذن",
+      "target": "ചെവി"
+    },
+    {
+      "id": "ml_0185",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أنف",
+      "target": "മൂക്ക്"
+    },
+    {
+      "id": "ml_0186",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فم",
+      "target": "വായി"
+    },
+    {
+      "id": "ml_0187",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سن",
+      "target": "പല്ല്"
+    },
+    {
+      "id": "ml_0188",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "شعر",
+      "target": "മുടി"
+    },
+    {
+      "id": "ml_0189",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يد",
+      "target": "കൈ"
+    },
+    {
+      "id": "ml_0190",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "إصبع",
+      "target": "വിരൽ"
+    },
+    {
+      "id": "ml_0191",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ذراع",
+      "target": "കൈത്തണ്ട"
+    },
+    {
+      "id": "ml_0192",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ساق",
+      "target": "കാൽ"
+    },
+    {
+      "id": "ml_0193",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قدم",
+      "target": "പാദം"
+    },
+    {
+      "id": "ml_0194",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قلب",
+      "target": "ഹൃദയം"
+    },
+    {
+      "id": "ml_0195",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صحة",
+      "target": "ആരോഗ്യം"
+    },
+    {
+      "id": "ml_0196",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "دواء",
+      "target": "മരുന്ന്"
+    },
+    {
+      "id": "ml_0197",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رقبة",
+      "target": "കഴുത്ത്"
+    },
+    {
+      "id": "ml_0198",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كتف",
+      "target": "തോൾ"
+    },
+    {
+      "id": "ml_0199",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ظهر",
+      "target": "മുതുക്"
+    },
+    {
+      "id": "ml_0200",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ركبة",
+      "target": "മുട്ട്"
+    },
+    {
+      "id": "ml_0201",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معدة",
+      "target": "വയറു"
+    },
+    {
+      "id": "ml_0202",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "لسان",
+      "target": "നാവ്"
+    },
+    {
+      "id": "ml_0203",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "جبين",
+      "target": "നെറ്റി"
+    },
+    {
+      "id": "ml_0204",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كوع",
+      "target": "മുട്ടുകൈ"
+    },
+    {
+      "id": "ml_0205",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معصم",
+      "target": "മണികെട്ട്"
+    },
+    {
+      "id": "ml_0206",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كاحل",
+      "target": "ഞെണുകാൽ"
+    },
+    {
+      "id": "ml_0207",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "حمى",
+      "target": "പനി"
+    },
+    {
+      "id": "ml_0208",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سعال",
+      "target": "ചുമ"
+    },
+    {
+      "id": "ml_0209",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صداع",
+      "target": "തലവേദന"
+    },
+    {
+      "id": "ml_0210",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ضمادة",
+      "target": "ബാൻഡേജ്"
+    },
+    {
+      "id": "ml_0211",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فيتامين",
+      "target": "വിറ്റാമിൻ"
+    },
+    {
+      "id": "ml_0212",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مناعة",
+      "target": "പ്രതിരോധശേഷി"
+    },
+    {
+      "id": "ml_0213",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قميص",
+      "target": "കുപ്പായം"
+    },
+    {
+      "id": "ml_0214",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بنطال",
+      "target": "പാന്റ്സ്"
+    },
+    {
+      "id": "ml_0215",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء",
+      "target": "ഷൂസ്"
+    },
+    {
+      "id": "ml_0216",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جورب",
+      "target": "സോക്സ്"
+    },
+    {
+      "id": "ml_0217",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف",
+      "target": "കോട്ട്"
+    },
+    {
+      "id": "ml_0218",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سترة",
+      "target": "ജാക്കറ്റ്"
+    },
+    {
+      "id": "ml_0219",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قبعة",
+      "target": "തൊപ്പി"
+    },
+    {
+      "id": "ml_0220",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "فستان",
+      "target": "ഉടയാട"
+    },
+    {
+      "id": "ml_0221",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "تنورة",
+      "target": "പാവാട"
+    },
+    {
+      "id": "ml_0222",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حزام",
+      "target": "അരപ്പട്ട"
+    },
+    {
+      "id": "ml_0223",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حقيبة",
+      "target": "ബാഗ്"
+    },
+    {
+      "id": "ml_0224",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "نظارات",
+      "target": "കണ്ണട"
+    },
+    {
+      "id": "ml_0225",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كنزة صوفية",
+      "target": "സ്വെറ്റർ"
+    },
+    {
+      "id": "ml_0226",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "وشاح",
+      "target": "ഷാൾ"
+    },
+    {
+      "id": "ml_0227",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قفازات",
+      "target": "കൈയുറ"
+    },
+    {
+      "id": "ml_0228",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء رياضي",
+      "target": "സ്നീക്കേഴ്സ്"
+    },
+    {
+      "id": "ml_0229",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء طويل",
+      "target": "ബൂട്ട്സ്"
+    },
+    {
+      "id": "ml_0230",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "صندل",
+      "target": "ചെരുപ്പ്"
+    },
+    {
+      "id": "ml_0231",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "خف منزلي",
+      "target": "സ്ലിപ്പർ"
+    },
+    {
+      "id": "ml_0232",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بدلة رسمية",
+      "target": "സൂട്ട്"
+    },
+    {
+      "id": "ml_0233",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ربطة عنق",
+      "target": "ടൈ"
+    },
+    {
+      "id": "ml_0234",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس نوم",
+      "target": "നൈറ്റ്‌സ്യൂട്ട്"
+    },
+    {
+      "id": "ml_0235",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جيب",
+      "target": "പാക്കറ്റ്"
+    },
+    {
+      "id": "ml_0236",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "زر",
+      "target": "ബട്ടൺ"
+    },
+    {
+      "id": "ml_0237",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سحاب",
+      "target": "സിപ്പ്"
+    },
+    {
+      "id": "ml_0238",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ياقة",
+      "target": "കോളർ"
+    },
+    {
+      "id": "ml_0239",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كم القميص",
+      "target": "കൈയ്യുറ"
+    },
+    {
+      "id": "ml_0240",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "مظلة مطر",
+      "target": "കുട"
+    },
+    {
+      "id": "ml_0241",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عائلة",
+      "target": "കുടുംബം"
+    },
+    {
+      "id": "ml_0242",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أب",
+      "target": "അച്ഛൻ"
+    },
+    {
+      "id": "ml_0243",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أم",
+      "target": "അമ്മ"
+    },
+    {
+      "id": "ml_0244",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخ",
+      "target": "സഹോദരൻ"
+    },
+    {
+      "id": "ml_0245",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخت",
+      "target": "സഹോദരി"
+    },
+    {
+      "id": "ml_0246",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن",
+      "target": "മകൻ"
+    },
+    {
+      "id": "ml_0247",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابنة",
+      "target": "മകൾ"
+    },
+    {
+      "id": "ml_0248",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جد",
+      "target": "മുത്തച്ഛൻ"
+    },
+    {
+      "id": "ml_0249",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جدة",
+      "target": "മുത്തശ്ശി"
+    },
+    {
+      "id": "ml_0250",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صديق",
+      "target": "സുഹൃത്ത്"
+    },
+    {
+      "id": "ml_0251",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "طفل",
+      "target": "കുട്ടി"
+    },
+    {
+      "id": "ml_0252",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "سعيد",
+      "target": "സന്തോഷമുള്ള"
+    },
+    {
+      "id": "ml_0253",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "لطيف",
+      "target": "ദയയുള്ള"
+    },
+    {
+      "id": "ml_0254",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "قوي",
+      "target": "ശക്തമായ"
+    },
+    {
+      "id": "ml_0255",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ذكي",
+      "target": "ബുദ്ധിയുള്ള"
+    },
+    {
+      "id": "ml_0256",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "هادئ",
+      "target": "ശാന്തമായ"
+    },
+    {
+      "id": "ml_0257",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عم أو خال",
+      "target": "അമ്മാവൻ"
+    },
+    {
+      "id": "ml_0258",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عمة أو خالة",
+      "target": "അമ്മായി"
+    },
+    {
+      "id": "ml_0259",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن العم",
+      "target": "കസിൻ"
+    },
+    {
+      "id": "ml_0260",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جار",
+      "target": "അയൽവാസി"
+    },
+    {
+      "id": "ml_0261",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صادق",
+      "target": "സത്യസന്ധമായ"
+    },
+    {
+      "id": "ml_0262",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "شجاع",
+      "target": "ധൈര്യമുള്ള"
+    },
+    {
+      "id": "ml_0263",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صبور",
+      "target": "ക്ഷമയുള്ള"
+    },
+    {
+      "id": "ml_0264",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مهذب",
+      "target": "മര്യാദയുള്ള"
+    },
+    {
+      "id": "ml_0265",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "نشيط",
+      "target": "ചുറുചുറുക്കുള്ള"
+    },
+    {
+      "id": "ml_0266",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متعاون",
+      "target": "സഹായമുള്ള"
+    },
+    {
+      "id": "ml_0267",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ممتن",
+      "target": "കൃതജ്ഞതയുള്ള"
+    },
+    {
+      "id": "ml_0268",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متفائل",
+      "target": "പ്രസന്നമായ"
+    },
+    {
+      "id": "ml_0269",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "كريم",
+      "target": "ഉദാരമായ"
+    },
+    {
+      "id": "ml_0270",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متواضع",
+      "target": "വിനീതമായ"
+    },
+    {
+      "id": "ml_0271",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "حكيم",
+      "target": "ജ്ഞാനമുള്ള"
+    },
+    {
+      "id": "ml_0272",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مسؤول",
+      "target": "ഉത്തരവാദിത്തമുള്ള"
+    },
+    {
+      "id": "ml_0273",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "فضولي للعلم",
+      "target": "ജിജ്ഞാസയുള്ള"
+    },
+    {
+      "id": "ml_0274",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مبدع",
+      "target": "സൃഷ്ടിപരമായ"
+    },
+    {
+      "id": "ml_0275",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "ماء",
+      "target": "വെള്ളം"
+    },
+    {
+      "id": "ml_0276",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "خبز",
+      "target": "അപ്പം"
+    },
+    {
+      "id": "ml_0277",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حليب",
+      "target": "പാൽ"
+    },
+    {
+      "id": "ml_0278",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "جبن",
+      "target": "പനീർ"
+    },
+    {
+      "id": "ml_0279",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بيضة",
+      "target": "മുട്ട"
+    },
+    {
+      "id": "ml_0280",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبدة",
+      "target": "വെണ്ണ"
+    },
+    {
+      "id": "ml_0281",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عسل",
+      "target": "തേൻ"
+    },
+    {
+      "id": "ml_0282",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شاي",
+      "target": "ചായ"
+    },
+    {
+      "id": "ml_0283",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "قهوة",
+      "target": "കാപ്പി"
+    },
+    {
+      "id": "ml_0284",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عصير",
+      "target": "ജൂസ്"
+    },
+    {
+      "id": "ml_0285",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "دجاج",
+      "target": "കോഴിയിറച്ചി"
+    },
+    {
+      "id": "ml_0286",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سمك",
+      "target": "മീൻ"
+    },
+    {
+      "id": "ml_0287",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم بقر",
+      "target": "ബീഫ്"
+    },
+    {
+      "id": "ml_0288",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء",
+      "target": "സൂപ്പ്"
+    },
+    {
+      "id": "ml_0289",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سلطة",
+      "target": "സലാഡ്"
+    },
+    {
+      "id": "ml_0290",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "كعكة",
+      "target": "കേക്ക്"
+    },
+    {
+      "id": "ml_0291",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبادي",
+      "target": "തൈര്"
+    },
+    {
+      "id": "ml_0292",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مربى",
+      "target": "ജാമ്"
+    },
+    {
+      "id": "ml_0293",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "معكرونة",
+      "target": "പാസ്ത"
+    },
+    {
+      "id": "ml_0294",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شطيرة",
+      "target": "സാൻഡ്‌വിച്ച്"
+    },
+    {
+      "id": "ml_0295",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بسكويت",
+      "target": "ബിസ്കറ്റ്"
+    },
+    {
+      "id": "ml_0296",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مثلجات",
+      "target": "ഐസ്ക്രീം"
+    },
+    {
+      "id": "ml_0297",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم ضأن",
+      "target": "ആട്ടിൻഇറച്ചി"
+    },
+    {
+      "id": "ml_0298",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطيرة",
+      "target": "പൈ"
+    },
+    {
+      "id": "ml_0299",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطور",
+      "target": "പ്രാതൽ"
+    },
+    {
+      "id": "ml_0300",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "غداء",
+      "target": "ഉച്ചഭക്ഷണം"
+    },
+    {
+      "id": "ml_0301",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عشاء",
+      "target": "അത്താഴം"
+    },
+    {
+      "id": "ml_0302",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "وجبة خفيفة",
+      "target": "ലഘുഭക്ഷണം"
+    },
+    {
+      "id": "ml_0304",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عجينة",
+      "target": "മാവ്"
+    },
+    {
+      "id": "ml_0305",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تفاحة",
+      "target": "ആപ്പിൾ"
+    },
+    {
+      "id": "ml_0306",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "موزة",
+      "target": "പഴം"
+    },
+    {
+      "id": "ml_0307",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "عنب",
+      "target": "മുന്തിരി"
+    },
+    {
+      "id": "ml_0308",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطيخ",
+      "target": "തണ്ണിമത്തൻ"
+    },
+    {
+      "id": "ml_0309",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فراولة",
+      "target": "സ്ട്രോബെറി"
+    },
+    {
+      "id": "ml_0310",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ليمون",
+      "target": "നാരങ്ങ"
+    },
+    {
+      "id": "ml_0311",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "طماطم",
+      "target": "തക്കാളി"
+    },
+    {
+      "id": "ml_0312",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطاطس",
+      "target": "ഉരുളക്കിഴങ്ങ്"
+    },
+    {
+      "id": "ml_0313",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "جزر",
+      "target": "ക്യാരറ്റ്"
+    },
+    {
+      "id": "ml_0314",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بصل",
+      "target": "സവാള"
+    },
+    {
+      "id": "ml_0315",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خيار",
+      "target": "വെള്ളരിക്ക"
+    },
+    {
+      "id": "ml_0316",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ثوم",
+      "target": "വെളുത്തുള്ളി"
+    },
+    {
+      "id": "ml_0317",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خس",
+      "target": "ലറ്റൂസ്"
+    },
+    {
+      "id": "ml_0318",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ذرة",
+      "target": "ചോളം"
+    },
+    {
+      "id": "ml_0319",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كمثرى",
+      "target": "പേരയ്ക്ക"
+    },
+    {
+      "id": "ml_0320",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خوخ",
+      "target": "പീച്ച്"
+    },
+    {
+      "id": "ml_0321",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مانجو",
+      "target": "മാങ്ങ"
+    },
+    {
+      "id": "ml_0322",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "أناناس",
+      "target": "കൈതച്ചമക"
+    },
+    {
+      "id": "ml_0323",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرز",
+      "target": "ചെറി"
+    },
+    {
+      "id": "ml_0324",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مشمش",
+      "target": "ആപ്രിക്കോട്ട്"
+    },
+    {
+      "id": "ml_0325",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تين",
+      "target": "അത്തിപ്പഴം"
+    },
+    {
+      "id": "ml_0326",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "رمان",
+      "target": "മാതളനാരങ്ങ"
+    },
+    {
+      "id": "ml_0328",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فلفل حلو",
+      "target": "കാപ്സിക്കം"
+    },
+    {
+      "id": "ml_0329",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "سبانخ",
+      "target": "ചീര"
+    },
+    {
+      "id": "ml_0330",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ملفوف",
+      "target": "മുട്ടക്കോസ്"
+    },
+    {
+      "id": "ml_0331",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "باذنجان",
+      "target": "വഴുതനങ്ങ"
+    },
+    {
+      "id": "ml_0332",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كوسا",
+      "target": "പാവക്ക"
+    },
+    {
+      "id": "ml_0333",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بروكلي",
+      "target": "ബ്രൊക്കോളി"
+    },
+    {
+      "id": "ml_0334",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "قرنبيط",
+      "target": "കോളിഫ്ലവർ"
+    },
+    {
+      "id": "ml_0335",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فجل",
+      "target": "മുള്ളങ്കി"
+    },
+    {
+      "id": "ml_0336",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرفس",
+      "target": "സെലറി"
+    },
+    {
+      "id": "ml_0337",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "أرز",
+      "target": "അരി"
+    },
+    {
+      "id": "ml_0338",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ملح",
+      "target": "ഉപ്പ്"
+    },
+    {
+      "id": "ml_0339",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سكر",
+      "target": "പഞ്ചസാര"
+    },
+    {
+      "id": "ml_0340",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "دقيق",
+      "target": "ഗോതമ്പുപൊടി"
+    },
+    {
+      "id": "ml_0341",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فلفل أسود",
+      "target": "കുരുമുളക്"
+    },
+    {
+      "id": "ml_0342",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قمح",
+      "target": "ഗോതമ്പ്"
+    },
+    {
+      "id": "ml_0343",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فاصوليا",
+      "target": "പയർ"
+    },
+    {
+      "id": "ml_0344",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "عدس",
+      "target": "പരിപ്പ്"
+    },
+    {
+      "id": "ml_0345",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حمص",
+      "target": "കടല"
+    },
+    {
+      "id": "ml_0346",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شوفان",
+      "target": "ഓട്സ്"
+    },
+    {
+      "id": "ml_0347",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شعير",
+      "target": "ബാർലി"
+    },
+    {
+      "id": "ml_0348",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرفة",
+      "target": "കറുപ്പുവട്ട"
+    },
+    {
+      "id": "ml_0349",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كمون",
+      "target": "ജീരകം"
+    },
+    {
+      "id": "ml_0350",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "نعناع",
+      "target": "പുതീന"
+    },
+    {
+      "id": "ml_0351",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زعتر",
+      "target": "അയമോദം"
+    },
+    {
+      "id": "ml_0352",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زنجبيل",
+      "target": "ഇഞ്ചി"
+    },
+    {
+      "id": "ml_0353",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سمسم",
+      "target": "എള്ള്"
+    },
+    {
+      "id": "ml_0354",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "لوز",
+      "target": "ബദാം"
+    },
+    {
+      "id": "ml_0355",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "جوز",
+      "target": "ചോക്ലേറ്റ് അണ്ടിപ്പരിപ്പ്"
+    },
+    {
+      "id": "ml_0356",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كركم",
+      "target": "മഞ്ഞൾ"
+    },
+    {
+      "id": "ml_0357",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "هيل",
+      "target": "ഏലം"
+    },
+    {
+      "id": "ml_0358",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرنفل",
+      "target": "ഗ്രാമ്പൂ"
+    },
+    {
+      "id": "ml_0359",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كزبرة",
+      "target": "മല്ലി"
+    },
+    {
+      "id": "ml_0360",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "بقدونس",
+      "target": "മല്ലിയില"
+    },
+    {
+      "id": "ml_0361",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقرأ",
+      "target": "വായിക്കുക"
+    },
+    {
+      "id": "ml_0362",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتب",
+      "target": "എഴുതുക"
+    },
+    {
+      "id": "ml_0363",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتعلم",
+      "target": "പഠിക്കുക"
+    },
+    {
+      "id": "ml_0365",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسمع",
+      "target": "കേൾക്കുക"
+    },
+    {
+      "id": "ml_0366",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتحدث",
+      "target": "സംസാരിക്കുക"
+    },
+    {
+      "id": "ml_0367",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يرى",
+      "target": "കാണുക"
+    },
+    {
+      "id": "ml_0368",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يذهب",
+      "target": "പോവുക"
+    },
+    {
+      "id": "ml_0369",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأتي",
+      "target": "വരുക"
+    },
+    {
+      "id": "ml_0370",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأكل",
+      "target": "കഴിക്കുക"
+    },
+    {
+      "id": "ml_0371",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرب",
+      "target": "കുടിക്കുക"
+    },
+    {
+      "id": "ml_0372",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينام",
+      "target": "ഉറങ്ങുക"
+    },
+    {
+      "id": "ml_0373",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعمل",
+      "target": "ജോലി ചെയ്യുക"
+    },
+    {
+      "id": "ml_0374",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يلعب",
+      "target": "കളിക്കുക"
+    },
+    {
+      "id": "ml_0375",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يساعد",
+      "target": "സഹായിക്കുക"
+    },
+    {
+      "id": "ml_0376",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعرف",
+      "target": "അറിയുക"
+    },
+    {
+      "id": "ml_0377",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفكر",
+      "target": "ചിന്തിക്കുക"
+    },
+    {
+      "id": "ml_0378",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفتح",
+      "target": "തുറക്കുക"
+    },
+    {
+      "id": "ml_0379",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يغلق",
+      "target": "അടയ്ക്കുക"
+    },
+    {
+      "id": "ml_0380",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفهم",
+      "target": "മനസ്സിലാക്കുക"
+    },
+    {
+      "id": "ml_0381",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتذكر",
+      "target": "ഓർക്കുക"
+    },
+    {
+      "id": "ml_0382",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينسى",
+      "target": "മറക്കുക"
+    },
+    {
+      "id": "ml_0383",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرح",
+      "target": "വിവരിക്കുക"
+    },
+    {
+      "id": "ml_0384",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسأل",
+      "target": "ചോദിക്കുക"
+    },
+    {
+      "id": "ml_0385",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يجيب",
+      "target": "ഉത്തരം നൽകുക"
+    },
+    {
+      "id": "ml_0386",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحاول",
+      "target": "ശ്രമിക്കുക"
+    },
+    {
+      "id": "ml_0387",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبدأ",
+      "target": "തുടങ്ങുക"
+    },
+    {
+      "id": "ml_0388",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينهي",
+      "target": "അവസാനിപ്പിക്കുക"
+    },
+    {
+      "id": "ml_0389",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبني",
+      "target": "പണിയുക"
+    },
+    {
+      "id": "ml_0390",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يختار",
+      "target": "തിരഞ്ഞെടുക്കുക"
+    },
+    {
+      "id": "ml_0391",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحلل",
+      "target": "വിശകലനം ചെയ്യുക"
+    },
+    {
+      "id": "ml_0392",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقارن",
+      "target": "താരതമ്യം ചെയ്യുക"
+    },
+    {
+      "id": "ml_0393",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينظم",
+      "target": "സംഘടിപ്പിക്കുക"
+    },
+    {
+      "id": "ml_0394",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحسن",
+      "target": "മെച്ചപ്പെടുത്തുക"
+    },
+    {
+      "id": "ml_0395",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتشف",
+      "target": "കണ്ടുപിടിക്കുക"
+    },
+    {
+      "id": "ml_0396",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنا",
+      "target": "ഞാൻ"
+    },
+    {
+      "id": "ml_0397",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنت",
+      "target": "നീ"
+    },
+    {
+      "id": "ml_0398",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "نحن",
+      "target": "ഞങ്ങൾ"
+    },
+    {
+      "id": "ml_0400",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هي",
+      "target": "അവൾ"
+    },
+    {
+      "id": "ml_0401",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هم",
+      "target": "അവർ"
+    },
+    {
+      "id": "ml_0402",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هنا",
+      "target": "ഇവിടെ"
+    },
+    {
+      "id": "ml_0403",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هناك",
+      "target": "അവിടെ"
+    },
+    {
+      "id": "ml_0404",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "الآن",
+      "target": "ഇപ്പോൾ"
+    },
+    {
+      "id": "ml_0405",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "دائماً",
+      "target": "എപ്പോഴും"
+    },
+    {
+      "id": "ml_0406",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أبداً",
+      "target": "ഒരിക്കലും"
+    },
+    {
+      "id": "ml_0407",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "معاً",
+      "target": "ഒരുമിച്ച്"
+    },
+    {
+      "id": "ml_0408",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "و",
+      "target": "മും"
+    },
+    {
+      "id": "ml_0409",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أو",
+      "target": "അല്ലെങ്കിൽ"
+    },
+    {
+      "id": "ml_0410",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لكن",
+      "target": "പക്ഷേ"
+    },
+    {
+      "id": "ml_0411",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأن",
+      "target": "കാരണം"
+    },
+    {
+      "id": "ml_0412",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "في",
+      "target": "ഉള്ളിൽ"
+    },
+    {
+      "id": "ml_0413",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "على",
+      "target": "മേൽ"
+    },
+    {
+      "id": "ml_0414",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "تحت",
+      "target": "കീഴിൽ"
+    },
+    {
+      "id": "ml_0415",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بين",
+      "target": "ഇടയിൽ"
+    },
+    {
+      "id": "ml_0416",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "قبل",
+      "target": "മുമ്പ്"
+    },
+    {
+      "id": "ml_0417",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بعد",
+      "target": "ശേഷം"
+    },
+    {
+      "id": "ml_0418",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "خلال",
+      "target": "സമയത്ത്"
+    },
+    {
+      "id": "ml_0419",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أحياناً",
+      "target": "അപ്പപ്പോൾ"
+    },
+    {
+      "id": "ml_0420",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "غالباً",
+      "target": "తరచుയായി"
+    },
+    {
+      "id": "ml_0421",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "سريعاً",
+      "target": "പെട്ടെന്ന്"
+    },
+    {
+      "id": "ml_0422",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ببطء",
+      "target": "മെല്ലെ"
+    },
+    {
+      "id": "ml_0423",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ومع ذلك",
+      "target": "എന്നിരുന്നാലും"
+    },
+    {
+      "id": "ml_0424",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لذلك",
+      "target": "അതിനാൽ"
+    },
+    {
+      "id": "ml_0425",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بينما",
+      "target": "അതിനിടയിൽ"
+    },
+    {
+      "id": "ml_0426",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صفر",
+      "target": "പൂജ്യം"
+    },
+    {
+      "id": "ml_0427",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "واحد",
+      "target": "ഒന്ന്"
+    },
+    {
+      "id": "ml_0428",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عشرة",
+      "target": "പത്ത്"
+    },
+    {
+      "id": "ml_0429",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مئة",
+      "target": "നൂറ്"
+    },
+    {
+      "id": "ml_0430",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ألف",
+      "target": "ആയിരം"
+    },
+    {
+      "id": "ml_0431",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "وقت",
+      "target": "സമയം"
+    },
+    {
+      "id": "ml_0432",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثانية",
+      "target": "സെക്കൻഡ്"
+    },
+    {
+      "id": "ml_0433",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دقيقة",
+      "target": "മിനിറ്റ്"
+    },
+    {
+      "id": "ml_0434",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ساعة زمنية",
+      "target": "മണിക്കൂർ"
+    },
+    {
+      "id": "ml_0435",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "يوم",
+      "target": "ദിവസം"
+    },
+    {
+      "id": "ml_0436",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أسبوع",
+      "target": "ആഴ്ച"
+    },
+    {
+      "id": "ml_0437",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "شهر",
+      "target": "മാസം"
+    },
+    {
+      "id": "ml_0438",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سنة",
+      "target": "വർഷം"
+    },
+    {
+      "id": "ml_0439",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صباح",
+      "target": "രാവിലെ"
+    },
+    {
+      "id": "ml_0440",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مساء",
+      "target": "വൈകുന്നേരം"
+    },
+    {
+      "id": "ml_0441",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ليل",
+      "target": "രാത്രി"
+    },
+    {
+      "id": "ml_0442",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اليوم",
+      "target": "ഇന്ന്"
+    },
+    {
+      "id": "ml_0443",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "غداً",
+      "target": "നാളെ"
+    },
+    {
+      "id": "ml_0444",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أمس",
+      "target": "ഇന്നലെ"
+    },
+    {
+      "id": "ml_0445",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ظهيرة",
+      "target": "ഉച്ച"
+    },
+    {
+      "id": "ml_0446",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "منتصف الليل",
+      "target": "പാതിരാത്രി"
+    },
+    {
+      "id": "ml_0447",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تقويم",
+      "target": "കലണ്ടർ"
+    },
+    {
+      "id": "ml_0448",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "جدول مواعيد",
+      "target": "ഷെഡ്യൂൾ"
+    },
+    {
+      "id": "ml_0449",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الربيع",
+      "target": "വസന്തം"
+    },
+    {
+      "id": "ml_0450",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الصيف",
+      "target": "വേനൽക്കാലം"
+    },
+    {
+      "id": "ml_0451",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الخريف",
+      "target": "ശരത്കാലം"
+    },
+    {
+      "id": "ml_0452",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الشتاء",
+      "target": "ശീതകാലം"
+    },
+    {
+      "id": "ml_0453",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عقد زمني",
+      "target": "ദശകം"
+    },
+    {
+      "id": "ml_0454",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "قرن زمني",
+      "target": "നൂറ്റാണ്ട്"
+    },
+    {
+      "id": "ml_0455",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "موعد نهائي",
+      "target": "അവസാന തീയതി"
+    },
+    {
+      "id": "ml_0456",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب",
+      "target": "കമ്പ്യൂട്ടർ"
+    },
+    {
+      "id": "ml_0457",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "هاتف",
+      "target": "ഫോൺ"
+    },
+    {
+      "id": "ml_0458",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاشة",
+      "target": "സ്ക്രീൻ"
+    },
+    {
+      "id": "ml_0459",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "لوحة مفاتيح",
+      "target": "കീബോർഡ്"
+    },
+    {
+      "id": "ml_0460",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "فأرة حاسوب",
+      "target": "മൗസ്"
+    },
+    {
+      "id": "ml_0461",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "إنترنت",
+      "target": "ഇന്റർനെറ്റ്"
+    },
+    {
+      "id": "ml_0463",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ورقة",
+      "target": "പേപ്പർ"
+    },
+    {
+      "id": "ml_0464",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ملف",
+      "target": "ഫയൽ"
+    },
+    {
+      "id": "ml_0465",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "رسالة",
+      "target": "സന്ദേശം"
+    },
+    {
+      "id": "ml_0466",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بريد إلكتروني",
+      "target": "ഇമെയിൽ"
+    },
+    {
+      "id": "ml_0467",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بطارية",
+      "target": "ബാറ്ററി"
+    },
+    {
+      "id": "ml_0468",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاحن",
+      "target": "ചാർജർ"
+    },
+    {
+      "id": "ml_0469",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب محمول",
+      "target": "ലാപ്‌ടോപ്പ്"
+    },
+    {
+      "id": "ml_0470",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "جهاز لوحي",
+      "target": "ടാബ്‌ലെറ്റ്"
+    },
+    {
+      "id": "ml_0471",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "طابعة",
+      "target": "പ്രിന്റർ"
+    },
+    {
+      "id": "ml_0472",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مجلد",
+      "target": "ഫോൾഡർ"
+    },
+    {
+      "id": "ml_0473",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كلمة مرور",
+      "target": "പാസ്‌വേഡ്"
+    },
+    {
+      "id": "ml_0474",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "موقع إلكتروني",
+      "target": "വെബ്‌സൈറ്റ്"
+    },
+    {
+      "id": "ml_0475",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تطبيق",
+      "target": "ആപ്ലിക്കേഷൻ"
+    },
+    {
+      "id": "ml_0476",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "سماعات رأس",
+      "target": "ഹെഡ്‌ഫോൺ"
+    },
+    {
+      "id": "ml_0477",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكبر صوت",
+      "target": "സ്പീക്കർ"
+    },
+    {
+      "id": "ml_0478",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كاميرا",
+      "target": "ക്യാമറ"
+    },
+    {
+      "id": "ml_0479",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "دباسة",
+      "target": "സ്റ്റേപ്ലർ"
+    },
+    {
+      "id": "ml_0480",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مشبك ورق",
+      "target": "പേപ്പർ ക്ലിപ്പ്"
+    },
+    {
+      "id": "ml_0481",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "برمجيات",
+      "target": "സോഫ്റ്റ്‌വെയർ"
+    },
+    {
+      "id": "ml_0482",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "عتاد حاسوب",
+      "target": "ഹാർഡ്‌വെയർ"
+    },
+    {
+      "id": "ml_0483",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "قاعدة بيانات",
+      "target": "ഡാറ്റാബേസ്"
+    },
+    {
+      "id": "ml_0484",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "نسخة احتياطية",
+      "target": "ബാക്ക്അപ്പ്"
+    },
+    {
+      "id": "ml_0485",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تحديث",
+      "target": "അപ്ഡേറ്റ്"
+    },
+    {
+      "id": "ml_0486",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مرحباً",
+      "target": "നമസ്കാരം"
+    },
+    {
+      "id": "ml_0487",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "صباح الخير",
+      "target": "സുപ്രഭാതം"
+    },
+    {
+      "id": "ml_0488",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مساء الخير",
+      "target": "শুভ സായാഹ്നം"
+    },
+    {
+      "id": "ml_0489",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تصبح على خير",
+      "target": "শুভ রাত্রি"
+    },
+    {
+      "id": "ml_0490",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "من فضلك",
+      "target": "ദയവായി"
+    },
+    {
+      "id": "ml_0491",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً لك",
+      "target": "നന്ദി"
+    },
+    {
+      "id": "ml_0492",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عفواً",
+      "target": "സ്വാഗതം"
+    },
+    {
+      "id": "ml_0493",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لو سمحت",
+      "target": "ക്ഷമിക്കണം"
+    },
+    {
+      "id": "ml_0494",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا آسف",
+      "target": "എനിക്ക് മാപ്പ് തരൂ"
+    },
+    {
+      "id": "ml_0495",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "إلى اللقاء",
+      "target": "യാത്ര പറയുന്നു"
+    },
+    {
+      "id": "ml_0496",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "نعم",
+      "target": "അതെ"
+    },
+    {
+      "id": "ml_0497",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا",
+      "target": "അല്ല"
+    },
+    {
+      "id": "ml_0498",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "كيف حالك",
+      "target": "സുഖമാണോ"
+    },
+    {
+      "id": "ml_0499",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا بخير",
+      "target": "എനിക്ക് സുഖമാണ്"
+    },
+    {
+      "id": "ml_0500",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تشرفت بلقائك",
+      "target": "കണ്ടുമുട്ടിയതിൽ സന്തോഷം"
+    },
+    {
+      "id": "ml_0501",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أراك لاحقاً",
+      "target": "പിന്നീട് കാണാം"
+    },
+    {
+      "id": "ml_0502",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "اعتن بنفسك",
+      "target": "ശ്രദ്ധിക്കുക"
+    },
+    {
+      "id": "ml_0503",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا مشكلة",
+      "target": "പ്രശ്നമില്ല"
+    },
+    {
+      "id": "ml_0504",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالتأكيد",
+      "target": "തീർച്ചയായും"
+    },
+    {
+      "id": "ml_0505",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عمل رائع",
+      "target": "അഭിനന്ദനങ്ങൾ"
+    },
+    {
+      "id": "ml_0506",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أقدر مساعدتك",
+      "target": "നിങ്ങളുടെ സഹായത്തിന് നന്ദി"
+    },
+    {
+      "id": "ml_0507",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك المساعدة",
+      "target": "ഒന്ന് സഹായിക്കാമോ"
+    },
+    {
+      "id": "ml_0508",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "يوم سعيد لك",
+      "target": "শুভ ദിനം"
+    },
+    {
+      "id": "ml_0509",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أتمنى لك التوفيق",
+      "target": "വിജയാശംസകൾ"
+    },
+    {
+      "id": "ml_0510",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أشكرك جزيلاً",
+      "target": "çok teşekkür ederim"
+    },
+    {
+      "id": "ml_0511",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مدرسة",
+      "target": "വിദ്യാലയം"
+    },
+    {
+      "id": "ml_0512",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "كتاب",
+      "target": "പുസ്തകം"
+    },
+    {
+      "id": "ml_0513",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "دفتر",
+      "target": "നോട്ട്ബുക്ക്"
+    },
+    {
+      "id": "ml_0514",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم حبر",
+      "target": "പേന"
+    },
+    {
+      "id": "ml_0515",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم رصاص",
+      "target": "പെൻസിൽ"
+    },
+    {
+      "id": "ml_0516",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "ممحاة",
+      "target": "പേപ്പർ മായ്"
+    },
+    {
+      "id": "ml_0517",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مسطرة",
+      "target": "സ്കെയിൽ"
+    },
+    {
+      "id": "ml_0518",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "حقيبة ظهر",
+      "target": "സ്കൂൾ ബാഗ്"
+    },
+    {
+      "id": "ml_0519",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "فصل دراسي",
+      "target": "ക്ലാസ്സ് റൂം"
+    },
+    {
+      "id": "ml_0520",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "معلم",
+      "target": "അദ്ധ്യാപകൻ"
+    },
+    {
+      "id": "ml_0521",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "طالب",
+      "target": "विद्यार्थी"
+    },
+    {
+      "id": "ml_0522",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درس",
+      "target": "പാഠം"
+    },
+    {
+      "id": "ml_0523",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "واجب منزلي",
+      "target": "ഗൃഹപാഠം"
+    },
+    {
+      "id": "ml_0524",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "امتحان",
+      "target": "പരീക്ഷ"
+    },
+    {
+      "id": "ml_0525",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مكتبة",
+      "target": "ഗ്രന്ഥശാല"
+    },
+    {
+      "id": "ml_0526",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "جامعة",
+      "target": "സർവ്വകലാശാല"
+    },
+    {
+      "id": "ml_0527",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "سبورة",
+      "target": "വെള്ള ബോർഡ്"
+    },
+    {
+      "id": "ml_0528",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مبراة",
+      "target": "ഷാർപ്പനർ"
+    },
+    {
+      "id": "ml_0530",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صمغ",
+      "target": "പശ"
+    },
+    {
+      "id": "ml_0531",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قاموس",
+      "target": "നിഘണ്ടു"
+    },
+    {
+      "id": "ml_0532",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صفحة",
+      "target": "പേജ്"
+    },
+    {
+      "id": "ml_0533",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مادة دراسية",
+      "target": "വിഷയം"
+    },
+    {
+      "id": "ml_0534",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درجة علمية",
+      "target": "ഗ്രേഡ്"
+    },
+    {
+      "id": "ml_0535",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "شهادة",
+      "target": "സർട്ടിഫിക്കറ്റ്"
+    },
+    {
+      "id": "ml_0536",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مختبر",
+      "target": "ശാസ്ത്രീയശാല"
+    },
+    {
+      "id": "ml_0537",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "منهج دراسي",
+      "target": "പാഠ്യപദ്ധതി"
+    },
+    {
+      "id": "ml_0538",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "محاضرة",
+      "target": "പ്രഭാഷണം"
+    },
+    {
+      "id": "ml_0539",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "بحث علمي",
+      "target": "ഗവേഷണം"
+    },
+    {
+      "id": "ml_0540",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "تخرج",
+      "target": "ബിരുദദാനം"
+    },
+    {
+      "id": "ml_0541",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "قطة",
+      "target": "പൂച്ച"
+    },
+    {
+      "id": "ml_0542",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "كلب",
+      "target": "നായ"
+    },
+    {
+      "id": "ml_0543",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "طائر",
+      "target": "പക്ഷി"
+    },
+    {
+      "id": "ml_0544",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حصان",
+      "target": "കുതിര"
+    },
+    {
+      "id": "ml_0545",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بقرة",
+      "target": "പശു"
+    },
+    {
+      "id": "ml_0546",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "خروف",
+      "target": "ആട്"
+    },
+    {
+      "id": "ml_0547",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جمل",
+      "target": "ഒട്ടകം"
+    },
+    {
+      "id": "ml_0548",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أسد",
+      "target": "സിംഹം"
+    },
+    {
+      "id": "ml_0549",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فيل",
+      "target": "ആന"
+    },
+    {
+      "id": "ml_0550",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أرنب",
+      "target": "മുയൽ"
+    },
+    {
+      "id": "ml_0551",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطة",
+      "target": "താറാാവ്"
+    },
+    {
+      "id": "ml_0552",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نحلة",
+      "target": "തേനീച്ച"
+    },
+    {
+      "id": "ml_0553",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فراشة",
+      "target": "ചിത്രശലഭം"
+    },
+    {
+      "id": "ml_0554",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نبات",
+      "target": "ചെടി"
+    },
+    {
+      "id": "ml_0555",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "ورقة شجر",
+      "target": "ഇല"
+    },
+    {
+      "id": "ml_0556",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "زرافة",
+      "target": "ജിറാഫ്"
+    },
+    {
+      "id": "ml_0557",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غزال",
+      "target": "മാൻ"
+    },
+    {
+      "id": "ml_0558",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "سلحفاة",
+      "target": "ആമ"
+    },
+    {
+      "id": "ml_0559",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "دلفين",
+      "target": "ഡോൾഫിൻ"
+    },
+    {
+      "id": "ml_0560",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حوت",
+      "target": "തിമിംഗലം"
+    },
+    {
+      "id": "ml_0561",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نسر",
+      "target": "കരുടൻ"
+    },
+    {
+      "id": "ml_0562",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حمامة",
+      "target": "പ്രാവ്"
+    },
+    {
+      "id": "ml_0563",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نملة",
+      "target": "ഉറുമ്പ്"
+    },
+    {
+      "id": "ml_0564",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بذرة",
+      "target": "വിത്ത്"
+    },
+    {
+      "id": "ml_0565",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جذر",
+      "target": "വേര്"
+    },
+    {
+      "id": "ml_0566",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غصن",
+      "target": "കൊമ്പ്"
+    },
+    {
+      "id": "ml_0567",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطريق",
+      "target": "പെൻഗ്വിൻ"
+    },
+    {
+      "id": "ml_0568",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "صقر",
+      "target": "പരുന്ത്"
+    },
+    {
+      "id": "ml_0569",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نخلة",
+      "target": "തെങ്ങ്"
+    },
+    {
+      "id": "ml_0570",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "مرجان",
+      "target": "പവിഴം"
+    },
+    {
+      "id": "ml_0571",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مدينة",
+      "target": "നഗരം"
+    },
+    {
+      "id": "ml_0572",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قرية",
+      "target": "ഗ്രാമം"
+    },
+    {
+      "id": "ml_0573",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شارع",
+      "target": "തെരുവ്"
+    },
+    {
+      "id": "ml_0574",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "منزل",
+      "target": "വീട്"
+    },
+    {
+      "id": "ml_0575",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مبنى",
+      "target": "കെട്ടിടം"
+    },
+    {
+      "id": "ml_0576",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مستشفى",
+      "target": "ആശുപത്രി"
+    },
+    {
+      "id": "ml_0577",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "سوق",
+      "target": "ചന്ത"
+    },
+    {
+      "id": "ml_0578",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متجر",
+      "target": "കട"
+    },
+    {
+      "id": "ml_0579",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حديقة عامة",
+      "target": "പാർക്ക്"
+    },
+    {
+      "id": "ml_0580",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جسر",
+      "target": "പാലം"
+    },
+    {
+      "id": "ml_0581",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يمين",
+      "target": "വലം"
+    },
+    {
+      "id": "ml_0582",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يسار",
+      "target": "ഇടം"
+    },
+    {
+      "id": "ml_0583",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شمال",
+      "target": "വടക്ക്"
+    },
+    {
+      "id": "ml_0584",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جنوب",
+      "target": "തെക്ക്"
+    },
+    {
+      "id": "ml_0585",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شرق",
+      "target": "കിഴക്ക്"
+    },
+    {
+      "id": "ml_0586",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "غرب",
+      "target": "പടിഞ്ഞാറ്"
+    },
+    {
+      "id": "ml_0587",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "صيدلية",
+      "target": "മരുന്ന് കട"
+    },
+    {
+      "id": "ml_0588",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مخبز",
+      "target": "ബേക്കറി"
+    },
+    {
+      "id": "ml_0589",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مطعم",
+      "target": "റെസ്റ്റോറന്റ്"
+    },
+    {
+      "id": "ml_0590",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متحف",
+      "target": "മ്യൂസിയം"
+    },
+    {
+      "id": "ml_0591",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مكتب بريد",
+      "target": "പോസ്റ്റ് ഓഫീസ്"
+    },
+    {
+      "id": "ml_0592",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "رصيف مشاة",
+      "target": "നടപ്പാത"
+    },
+    {
+      "id": "ml_0593",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "تقاطع طرق",
+      "target": "കൂട്ടിക്കവല"
+    },
+    {
+      "id": "ml_0594",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "إشارة مرور",
+      "target": "ട്രാഫിക് ലൈറ്റ്"
+    },
+    {
+      "id": "ml_0595",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "وسط المدينة",
+      "target": "നഗരമധ്യത്തിൽ"
+    },
+    {
+      "id": "ml_0596",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ميدان عام",
+      "target": "ചതുക്കം"
+    },
+    {
+      "id": "ml_0597",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "موقف سيارات",
+      "target": "പാർക്കിംഗ് സ്ഥലം"
+    },
+    {
+      "id": "ml_0598",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حي سكني",
+      "target": "വാസസ്ഥലം"
+    },
+    {
+      "id": "ml_0599",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "نفق",
+      "target": "തുូង്"
+    },
+    {
+      "id": "ml_0600",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ممر مشاة",
+      "target": "സീബ്രാ ക്രോസിംഗ്"
+    },
+    {
+      "id": "ml_0601",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب",
+      "target": "ഡോക്ടർ"
+    },
+    {
+      "id": "ml_0602",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس",
+      "target": "എൻജിനീയർ"
+    },
+    {
+      "id": "ml_0603",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ممرض",
+      "target": "നഴ്സ്"
+    },
+    {
+      "id": "ml_0604",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مزارع",
+      "target": "കർഷകൻ"
+    },
+    {
+      "id": "ml_0605",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طباخ",
+      "target": "പാചകക്കാരൻ"
+    },
+    {
+      "id": "ml_0606",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طيار",
+      "target": "പൈലറ്റ്"
+    },
+    {
+      "id": "ml_0607",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "نجار",
+      "target": "ആശാരി"
+    },
+    {
+      "id": "ml_0608",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "خياط",
+      "target": "ദർജി"
+    },
+    {
+      "id": "ml_0609",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رياضة",
+      "target": "കായികം"
+    },
+    {
+      "id": "ml_0610",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة قدم",
+      "target": "ഫുട്ബോൾ"
+    },
+    {
+      "id": "ml_0611",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباحة",
+      "target": "നീന്തൽ"
+    },
+    {
+      "id": "ml_0612",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "جري",
+      "target": "ഓട്ടം"
+    },
+    {
+      "id": "ml_0613",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة سلة",
+      "target": "ബാസ്കറ്റ്ബോൾ"
+    },
+    {
+      "id": "ml_0614",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "فريق",
+      "target": "ടീം"
+    },
+    {
+      "id": "ml_0615",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ملعب",
+      "target": "സ്റ്റേഡിയം"
+    },
+    {
+      "id": "ml_0616",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مبرمج",
+      "target": "പ്രോഗ്രാമർ"
+    },
+    {
+      "id": "ml_0617",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "عالم",
+      "target": "ശാസ്ത്രജ്ഞൻ"
+    },
+    {
+      "id": "ml_0618",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "معماري",
+      "target": "വാസ്തുശില്പി"
+    },
+    {
+      "id": "ml_0619",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب أسنان",
+      "target": "ദന്തരോഗവിദഗ്ദ്ധൻ"
+    },
+    {
+      "id": "ml_0620",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كهربائي",
+      "target": "ഇലക്ട്രീഷ്യൻ"
+    },
+    {
+      "id": "ml_0621",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباك",
+      "target": "പ്ലംബർ"
+    },
+    {
+      "id": "ml_0622",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مدرب رياضي",
+      "target": "പരിശീലകൻ"
+    },
+    {
+      "id": "ml_0623",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة طائرة",
+      "target": "വോളിബോൾ"
+    },
+    {
+      "id": "ml_0624",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تنس",
+      "target": "ടെന്നീസ്"
+    },
+    {
+      "id": "ml_0625",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ركوب الدراجات",
+      "target": "സൈക്ലിംഗ്"
+    },
+    {
+      "id": "ml_0626",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تسلق الجبال",
+      "target": "മലകയറ്റം"
+    },
+    {
+      "id": "ml_0627",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صيدلي",
+      "target": "ഫാർമസിസ്റ്റ്"
+    },
+    {
+      "id": "ml_0628",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مترجم",
+      "target": "വിവർത്തകൻ"
+    },
+    {
+      "id": "ml_0629",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رماية بالقوس",
+      "target": "അമ്പെയ്ത്ത്"
+    },
+    {
+      "id": "ml_0630",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ميدالية",
+      "target": "മെഡൽ"
+    },
+    {
+      "id": "ml_0631",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خشب",
+      "target": "തടി"
+    },
+    {
+      "id": "ml_0632",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "معدن",
+      "target": "ലോഹം"
+    },
+    {
+      "id": "ml_0633",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بلاستيك",
+      "target": "പ്ലാസ്റ്റിക്"
+    },
+    {
+      "id": "ml_0634",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجر",
+      "target": "കല്ല്"
+    },
+    {
+      "id": "ml_0635",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قطن",
+      "target": "പരുത്തി"
+    },
+    {
+      "id": "ml_0636",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صوف",
+      "target": "រោមാട"
+    },
+    {
+      "id": "ml_0637",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جلد طبيعي",
+      "target": "തുകൽ"
+    },
+    {
+      "id": "ml_0638",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "سعر",
+      "target": "വില"
+    },
+    {
+      "id": "ml_0639",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نقود",
+      "target": "പണം"
+    },
+    {
+      "id": "ml_0640",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صندوق",
+      "target": "പെട്ടി"
+    },
+    {
+      "id": "ml_0641",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "وزن",
+      "target": "ഭാരം"
+    },
+    {
+      "id": "ml_0642",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجم",
+      "target": "വലുപ്പം"
+    },
+    {
+      "id": "ml_0643",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طول",
+      "target": "നീളം"
+    },
+    {
+      "id": "ml_0644",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "متر",
+      "target": "മീറ്റർ"
+    },
+    {
+      "id": "ml_0645",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "كيلوغرام",
+      "target": "കിലോഗ്രാം"
+    },
+    {
+      "id": "ml_0646",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حرير",
+      "target": "പട്ടുനൂൽ"
+    },
+    {
+      "id": "ml_0647",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "مطاط",
+      "target": "റബ്ബർ"
+    },
+    {
+      "id": "ml_0648",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فولاذ",
+      "target": "ഉരുക്ക്"
+    },
+    {
+      "id": "ml_0649",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نحاس",
+      "target": "ചെമ്പ്"
+    },
+    {
+      "id": "ml_0650",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طين",
+      "target": "കളിമണ്ണ്"
+    },
+    {
+      "id": "ml_0651",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رمل",
+      "target": "മണൽ"
+    },
+    {
+      "id": "ml_0652",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "إيصال شراء",
+      "target": "ബില്ല്"
+    },
+    {
+      "id": "ml_0653",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خصم سعر",
+      "target": "വിലക്കിഴിവ്"
+    },
+    {
+      "id": "ml_0654",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زبون",
+      "target": "ഉപഭോക്താവ്"
+    },
+    {
+      "id": "ml_0655",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بائع",
+      "target": "വ്യാപാരി"
+    },
+    {
+      "id": "ml_0656",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جودة",
+      "target": "ഗുണനിലവാരം"
+    },
+    {
+      "id": "ml_0657",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ألمنيوم",
+      "target": "അലുമിനിയം"
+    },
+    {
+      "id": "ml_0658",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رخام",
+      "target": "മാർബിൾ"
+    },
+    {
+      "id": "ml_0659",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ضمان منتج",
+      "target": "വാറന്റി"
+    },
+    {
+      "id": "ml_0660",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فاتورة",
+      "target": "ഇൻവോイス്"
+    },
+    {
+      "id": "ml_0661",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شمس",
+      "target": "സൂര്യൻ"
+    },
+    {
+      "id": "ml_0662",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قمر",
+      "target": "ചന്ദ്രൻ"
+    },
+    {
+      "id": "ml_0663",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نجم",
+      "target": "നക്ഷത്രം"
+    },
+    {
+      "id": "ml_0664",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سماء",
+      "target": "ആകാശം"
+    },
+    {
+      "id": "ml_0665",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سحابة",
+      "target": "മേഘം"
+    },
+    {
+      "id": "ml_0666",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مطر",
+      "target": "മഴ"
+    },
+    {
+      "id": "ml_0667",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ثلج",
+      "target": "മഞ്ഞ്"
+    },
+    {
+      "id": "ml_0668",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رياح",
+      "target": "കാറ്റ്"
+    },
+    {
+      "id": "ml_0669",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحر",
+      "target": "കടൽ"
+    },
+    {
+      "id": "ml_0670",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نهر",
+      "target": "നദി"
+    },
+    {
+      "id": "ml_0671",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جبل",
+      "target": "മല"
+    },
+    {
+      "id": "ml_0672",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "غابة",
+      "target": "കാട്"
+    },
+    {
+      "id": "ml_0673",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "صحراء",
+      "target": "മരുഭൂമി"
+    },
+    {
+      "id": "ml_0674",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جزيرة",
+      "target": "ദ്വീപ്"
+    },
+    {
+      "id": "ml_0675",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "طقس",
+      "target": "കാലാവസ്ഥ"
+    },
+    {
+      "id": "ml_0676",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "محيط",
+      "target": "സമുദ്രം"
+    },
+    {
+      "id": "ml_0677",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحيرة",
+      "target": "തടാകം"
+    },
+    {
+      "id": "ml_0678",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "وادي",
+      "target": "കണിവു"
+    },
+    {
+      "id": "ml_0679",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شاطئ",
+      "target": "കടൽത്തീരം"
+    },
+    {
+      "id": "ml_0680",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "عاصفة",
+      "target": "കൊടുങ്കാറ്റ്"
+    },
+    {
+      "id": "ml_0681",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ضباب",
+      "target": "മൂടൽമഞ്ഞ്"
+    },
+    {
+      "id": "ml_0682",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رعد",
+      "target": "ഇടി"
+    },
+    {
+      "id": "ml_0683",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "برق",
+      "target": "മിന്നൽ"
+    },
+    {
+      "id": "ml_0684",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قوس قزح",
+      "target": "മഴവില്ല്"
+    },
+    {
+      "id": "ml_0685",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شلال",
+      "target": "വെള്ളച്ചാട്ടം"
+    },
+    {
+      "id": "ml_0686",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "كوكب",
+      "target": "ഗ്രഹം"
+    },
+    {
+      "id": "ml_0688",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رطوبة",
+      "target": "ഈർപ്പം"
+    },
+    {
+      "id": "ml_0689",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "أفق",
+      "target": "ചക്രവാളം"
+    },
+    {
+      "id": "ml_0690",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نسيم عليل",
+      "target": "തെന്നൽ"
+    },
+    {
+      "id": "ml_0691",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة",
+      "target": "കാർ"
+    },
+    {
+      "id": "ml_0692",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حافلة",
+      "target": "ബസ്"
+    },
+    {
+      "id": "ml_0693",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار",
+      "target": "തീവണ്ടി"
+    },
+    {
+      "id": "ml_0694",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طائرة",
+      "target": "വിമാനം"
+    },
+    {
+      "id": "ml_0695",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "دراجة هوائية",
+      "target": "സൈക്കിൾ"
+    },
+    {
+      "id": "ml_0696",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفينة",
+      "target": "കപ്പൽ"
+    },
+    {
+      "id": "ml_0697",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قارب",
+      "target": "വള്ളം"
+    },
+    {
+      "id": "ml_0698",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة أجرة",
+      "target": "ടാക്സി"
+    },
+    {
+      "id": "ml_0699",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طريق",
+      "target": "റോഡ്"
+    },
+    {
+      "id": "ml_0700",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "تذكرة",
+      "target": "ടിക്കറ്റ്"
+    },
+    {
+      "id": "ml_0701",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حقيبة سفر",
+      "target": "സ്യൂട്ട്കേസ്"
+    },
+    {
+      "id": "ml_0702",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفر",
+      "target": "യാത്ര"
+    },
+    {
+      "id": "ml_0703",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مطار",
+      "target": "വിമാനത്താവളം"
+    },
+    {
+      "id": "ml_0704",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة",
+      "target": "സ്റ്റേഷൻ"
+    },
+    {
+      "id": "ml_0705",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "خريطة",
+      "target": "ഭൂപടം"
+    },
+    {
+      "id": "ml_0706",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "شاحنة",
+      "target": "ലോറി"
+    },
+    {
+      "id": "ml_0707",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار أنفاق",
+      "target": "മെട്രോ"
+    },
+    {
+      "id": "ml_0708",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "جواز سفر",
+      "target": "പാസ്പോർട്ട്"
+    },
+    {
+      "id": "ml_0709",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "فندق",
+      "target": "ഹോട്ടൽ"
+    },
+    {
+      "id": "ml_0711",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سائق",
+      "target": "ഡ്രൈവർ"
+    },
+    {
+      "id": "ml_0712",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "راكب",
+      "target": "യാത്രക്കാരൻ"
+    },
+    {
+      "id": "ml_0713",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "عجلة",
+      "target": "ചക്രം"
+    },
+    {
+      "id": "ml_0714",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وقود",
+      "target": "ഇന്ധനം"
+    },
+    {
+      "id": "ml_0715",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حركة المرور",
+      "target": "ഗതാഗതക്കുരുക്ക്"
+    },
+    {
+      "id": "ml_0716",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ميناء",
+      "target": "തുറമുഖം"
+    },
+    {
+      "id": "ml_0717",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وجهة سفر",
+      "target": "ലക്ഷ്യസ്ഥാനം"
+    },
+    {
+      "id": "ml_0718",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مغادرة",
+      "target": "പുറപ്പെടൽ"
+    },
+    {
+      "id": "ml_0719",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وصول",
+      "target": "എത്തിച്ചേരൽ"
+    },
+    {
+      "id": "ml_0720",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "بوصلة",
+      "target": "ദിക്ക്സൂചി"
+    }
+  ]
+}

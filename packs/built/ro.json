@@ -1,0 +1,1645 @@
+{
+  "lang": "ro",
+  "generated_at_utc": "2026-11-29T06:56:42Z",
+  "count": 182,
+  "items": [
+    {
+      "id": "ro_0051",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ثلاجة",
+      "target": "frigider"
+    },
+    {
+      "id": "ro_0052",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة ملابس",
+      "target": "mașină de spălat"
+    },
+    {
+      "id": "ro_0053",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة صحون",
+      "target": "mașină de spălat vase"
+    },
+    {
+      "id": "ro_0054",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن",
+      "target": "cuptor"
+    },
+    {
+      "id": "ro_0055",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "موقد طهي",
+      "target": "aragaz"
+    },
+    {
+      "id": "ro_0056",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "تلفاز",
+      "target": "televizor"
+    },
+    {
+      "id": "ro_0057",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكواة",
+      "target": "fier de călcat"
+    },
+    {
+      "id": "ro_0058",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكنسة كهربائية",
+      "target": "aspirator"
+    },
+    {
+      "id": "ro_0059",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكيف هواء",
+      "target": "aparat de aer condiționat"
+    },
+    {
+      "id": "ro_0060",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مروحة",
+      "target": "ventilator"
+    },
+    {
+      "id": "ro_0116",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن ميكروويف",
+      "target": "cuptor cu microunde"
+    },
+    {
+      "id": "ro_0117",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غلاية ماء كهربائية",
+      "target": "fierbător electric"
+    },
+    {
+      "id": "ro_0118",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "خلاط كهربائي",
+      "target": "blender"
+    },
+    {
+      "id": "ro_0119",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محمصة خبز",
+      "target": "prăjitor de pâine"
+    },
+    {
+      "id": "ro_0120",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف شعر",
+      "target": "uscător de păr"
+    },
+    {
+      "id": "ro_0121",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ماكينة قهوة",
+      "target": "espressor de cafea"
+    },
+    {
+      "id": "ro_0122",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "جهاز تحكم عن بعد",
+      "target": "telecomandă"
+    },
+    {
+      "id": "ro_0123",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مقبس كهرباء",
+      "target": "priză"
+    },
+    {
+      "id": "ro_0124",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مصباح كهربائي",
+      "target": "bec"
+    },
+    {
+      "id": "ro_0169",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "شفاط المطبخ",
+      "target": "hotă de bucătărie"
+    },
+    {
+      "id": "ro_0170",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف ملابس",
+      "target": "uscător de rufe"
+    },
+    {
+      "id": "ro_0171",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجمّد طعام",
+      "target": "congelator"
+    },
+    {
+      "id": "ro_0172",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "جهاز تنقية الهواء",
+      "target": "purificator de aer"
+    },
+    {
+      "id": "ro_0173",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "سخان ماء",
+      "target": "boiler"
+    },
+    {
+      "id": "ro_0174",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "سلك توصيل كهربائي",
+      "target": "prelungitor"
+    },
+    {
+      "id": "ro_0175",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مفتاح الكهرباء",
+      "target": "întrerupător"
+    },
+    {
+      "id": "ro_0021",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حمّام",
+      "target": "baie"
+    },
+    {
+      "id": "ro_0022",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون",
+      "target": "săpun"
+    },
+    {
+      "id": "ro_0023",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "منشفة",
+      "target": "prosop"
+    },
+    {
+      "id": "ro_0024",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة أسنان",
+      "target": "periuță de dinți"
+    },
+    {
+      "id": "ro_0025",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "معجون أسنان",
+      "target": "pastă de dinți"
+    },
+    {
+      "id": "ro_0026",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "شامبو",
+      "target": "șampon"
+    },
+    {
+      "id": "ro_0027",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مرآة",
+      "target": "oglindă"
+    },
+    {
+      "id": "ro_0028",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مغسلة",
+      "target": "chiuvetă"
+    },
+    {
+      "id": "ro_0029",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صنبور ماء",
+      "target": "robinet"
+    },
+    {
+      "id": "ro_0030",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "دُش الاستحمام",
+      "target": "duș"
+    },
+    {
+      "id": "ro_0089",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مشط",
+      "target": "pieptene"
+    },
+    {
+      "id": "ro_0090",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "إسفنجة الاستحمام",
+      "target": "burete de baie"
+    },
+    {
+      "id": "ro_0091",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حوض الاستحمام",
+      "target": "cadă"
+    },
+    {
+      "id": "ro_0092",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ورق المرحاض",
+      "target": "hârtie igienică"
+    },
+    {
+      "id": "ro_0093",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رداء الحمام",
+      "target": "halat de baie"
+    },
+    {
+      "id": "ro_0094",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون سائل",
+      "target": "săpun lichid"
+    },
+    {
+      "id": "ro_0095",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سجادة الحمام",
+      "target": "covoraș de baie"
+    },
+    {
+      "id": "ro_0096",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سلة الغسيل",
+      "target": "coș de rufe"
+    },
+    {
+      "id": "ro_0097",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "كريم مرطب",
+      "target": "cremă hidratantă"
+    },
+    {
+      "id": "ro_0148",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "بلسم الشعر",
+      "target": "balsam de păr"
+    },
+    {
+      "id": "ro_0149",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "خيط تنظيف الأسنان",
+      "target": "ață dentară"
+    },
+    {
+      "id": "ro_0150",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مقص الأظافر",
+      "target": "unghieră"
+    },
+    {
+      "id": "ro_0151",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رف الحمام",
+      "target": "raft de baie"
+    },
+    {
+      "id": "ro_0152",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مصرف المياه",
+      "target": "scurgere"
+    },
+    {
+      "id": "ro_0153",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حامل الصابون",
+      "target": "savonieră"
+    },
+    {
+      "id": "ro_0154",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "يغسل يديه",
+      "target": "îmi spăl mâinile"
+    },
+    {
+      "id": "ro_0031",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غرفة النوم",
+      "target": "dormitor"
+    },
+    {
+      "id": "ro_0032",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير",
+      "target": "pat"
+    },
+    {
+      "id": "ro_0033",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة",
+      "target": "pernă"
+    },
+    {
+      "id": "ro_0034",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "بطانية",
+      "target": "pătură"
+    },
+    {
+      "id": "ro_0035",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ملاءة سرير",
+      "target": "cearșaf"
+    },
+    {
+      "id": "ro_0036",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة ملابس",
+      "target": "dulap de haine"
+    },
+    {
+      "id": "ro_0037",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مصباح ليلي",
+      "target": "lampă de noapte"
+    },
+    {
+      "id": "ro_0038",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ساعة منبهة",
+      "target": "ceas deșteptător"
+    },
+    {
+      "id": "ro_0039",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ستارة",
+      "target": "perdea"
+    },
+    {
+      "id": "ro_0040",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "نوم",
+      "target": "somn"
+    },
+    {
+      "id": "ro_0098",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة جانب السرير",
+      "target": "noptieră"
+    },
+    {
+      "id": "ro_0099",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء الوسادة",
+      "target": "față de pernă"
+    },
+    {
+      "id": "ro_0100",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مرتبة السرير",
+      "target": "saltea"
+    },
+    {
+      "id": "ro_0101",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "علاقة ملابس",
+      "target": "umeraș"
+    },
+    {
+      "id": "ro_0102",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "درج",
+      "target": "sertar"
+    },
+    {
+      "id": "ro_0103",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء السرير",
+      "target": "cuvertură"
+    },
+    {
+      "id": "ro_0104",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة أدراج",
+      "target": "comodă"
+    },
+    {
+      "id": "ro_0105",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مهد طفل",
+      "target": "pătuț de copil"
+    },
+    {
+      "id": "ro_0106",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف",
+      "target": "pilotă"
+    },
+    {
+      "id": "ro_0155",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طقم أغطية سرير",
+      "target": "lenjerie de pat"
+    },
+    {
+      "id": "ro_0156",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير بطابقين",
+      "target": "pat supraetajat"
+    },
+    {
+      "id": "ro_0157",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة طبية",
+      "target": "pernă ergonomică"
+    },
+    {
+      "id": "ro_0158",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لوح رأس السرير",
+      "target": "tăblie de pat"
+    },
+    {
+      "id": "ro_0159",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "قيلولة",
+      "target": "somn de prânz"
+    },
+    {
+      "id": "ro_0160",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "يرتب السرير",
+      "target": "aranjez patul"
+    },
+    {
+      "id": "ro_0161",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "يستيقظ مبكراً",
+      "target": "mă trezesc devreme"
+    },
+    {
+      "id": "ro_0001",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أحمر",
+      "target": "roșu"
+    },
+    {
+      "id": "ro_0002",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق",
+      "target": "albastru"
+    },
+    {
+      "id": "ro_0003",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أخضر",
+      "target": "verde"
+    },
+    {
+      "id": "ro_0004",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أصفر",
+      "target": "galben"
+    },
+    {
+      "id": "ro_0005",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أبيض",
+      "target": "alb"
+    },
+    {
+      "id": "ro_0006",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أسود",
+      "target": "negru"
+    },
+    {
+      "id": "ro_0007",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "برتقالي",
+      "target": "portocaliu"
+    },
+    {
+      "id": "ro_0008",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بني",
+      "target": "maro"
+    },
+    {
+      "id": "ro_0009",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "وردي",
+      "target": "roz"
+    },
+    {
+      "id": "ro_0010",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "لون",
+      "target": "culoare"
+    },
+    {
+      "id": "ro_0071",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "رمادي",
+      "target": "gri"
+    },
+    {
+      "id": "ro_0072",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بنفسجي",
+      "target": "violet"
+    },
+    {
+      "id": "ro_0073",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق سماوي",
+      "target": "bleu"
+    },
+    {
+      "id": "ro_0074",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بيج",
+      "target": "bej"
+    },
+    {
+      "id": "ro_0075",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فيروزي",
+      "target": "turcoaz"
+    },
+    {
+      "id": "ro_0076",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "ذهبي",
+      "target": "auriu"
+    },
+    {
+      "id": "ro_0077",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فضي",
+      "target": "argintiu"
+    },
+    {
+      "id": "ro_0078",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فاتح اللون",
+      "target": "deschis la culoare"
+    },
+    {
+      "id": "ro_0079",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "داكن اللون",
+      "target": "închis la culoare"
+    },
+    {
+      "id": "ro_0134",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عنابي",
+      "target": "vișiniu"
+    },
+    {
+      "id": "ro_0135",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أرجواني فاتح",
+      "target": "lila"
+    },
+    {
+      "id": "ro_0136",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زيتوني",
+      "target": "măsliniu"
+    },
+    {
+      "id": "ro_0137",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "كريمي",
+      "target": "crem"
+    },
+    {
+      "id": "ro_0138",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "شفاف",
+      "target": "transparent"
+    },
+    {
+      "id": "ro_0139",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زاهي الألوان",
+      "target": "strălucitor"
+    },
+    {
+      "id": "ro_0140",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "باهت اللون",
+      "target": "spălăcit"
+    },
+    {
+      "id": "ro_0061",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "حديقة",
+      "target": "grădină"
+    },
+    {
+      "id": "ro_0062",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مكنسة يدوية",
+      "target": "mătură"
+    },
+    {
+      "id": "ro_0063",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "دلو",
+      "target": "găleată"
+    },
+    {
+      "id": "ro_0064",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة المهملات",
+      "target": "coș de gunoi"
+    },
+    {
+      "id": "ro_0065",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ممسحة أرضيات",
+      "target": "mop"
+    },
+    {
+      "id": "ro_0066",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "قطعة قماش للتنظيف",
+      "target": "cârpă de curățat"
+    },
+    {
+      "id": "ro_0067",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مسحوق غسيل",
+      "target": "detergent de rufe"
+    },
+    {
+      "id": "ro_0068",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "أصيص زهور",
+      "target": "ghiveci"
+    },
+    {
+      "id": "ro_0069",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "خرطوم ماء",
+      "target": "furtun de apă"
+    },
+    {
+      "id": "ro_0070",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "نظيف",
+      "target": "curat"
+    },
+    {
+      "id": "ro_0125",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرود غبار",
+      "target": "făraș"
+    },
+    {
+      "id": "ro_0126",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "كيس قمامة",
+      "target": "sac de gunoi"
+    },
+    {
+      "id": "ro_0127",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "إسفنجة جلي",
+      "target": "burete de vase"
+    },
+    {
+      "id": "ro_0128",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "إبريق سقي النباتات",
+      "target": "stropitoare"
+    },
+    {
+      "id": "ro_0129",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرفة حديقة",
+      "target": "lopată"
+    },
+    {
+      "id": "ro_0130",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشط حديقة",
+      "target": "greblă"
+    },
+    {
+      "id": "ro_0131",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عشب الحديقة",
+      "target": "gazon"
+    },
+    {
+      "id": "ro_0132",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سياج الحديقة",
+      "target": "gard"
+    },
+    {
+      "id": "ro_0133",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "قفازات تنظيف",
+      "target": "mănuși de curățenie"
+    },
+    {
+      "id": "ro_0176",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "جزازة العشب",
+      "target": "mașină de tuns iarba"
+    },
+    {
+      "id": "ro_0177",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقص تقليم الأشجار",
+      "target": "foarfecă de grădină"
+    },
+    {
+      "id": "ro_0178",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عربة حديقة يدوية",
+      "target": "roabă"
+    },
+    {
+      "id": "ro_0179",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سماد طبيعي",
+      "target": "îngrășământ natural"
+    },
+    {
+      "id": "ro_0180",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منظف الزجاج",
+      "target": "soluție pentru geamuri"
+    },
+    {
+      "id": "ro_0181",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ينفض الغبار",
+      "target": "șterg praful"
+    },
+    {
+      "id": "ro_0182",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "يسقي الزهور",
+      "target": "ud florile"
+    },
+    {
+      "id": "ro_0011",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مطبخ",
+      "target": "bucătărie"
+    },
+    {
+      "id": "ro_0012",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "طبق",
+      "target": "farfurie"
+    },
+    {
+      "id": "ro_0013",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كوب",
+      "target": "pahar"
+    },
+    {
+      "id": "ro_0014",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة",
+      "target": "lingură"
+    },
+    {
+      "id": "ro_0015",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوكة",
+      "target": "furculiță"
+    },
+    {
+      "id": "ro_0016",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سكين المطبخ",
+      "target": "cuțit"
+    },
+    {
+      "id": "ro_0017",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "قدر",
+      "target": "oală"
+    },
+    {
+      "id": "ro_0018",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقلاة",
+      "target": "tigaie"
+    },
+    {
+      "id": "ro_0019",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فنجان",
+      "target": "ceașcă"
+    },
+    {
+      "id": "ro_0020",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "طاولة الطعام",
+      "target": "masă de sufragerie"
+    },
+    {
+      "id": "ro_0080",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق شاي",
+      "target": "ceainic"
+    },
+    {
+      "id": "ro_0081",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "وعاء عميق",
+      "target": "bol"
+    },
+    {
+      "id": "ro_0082",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صينية",
+      "target": "tavă"
+    },
+    {
+      "id": "ro_0083",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "لوح التقطيع",
+      "target": "tocător"
+    },
+    {
+      "id": "ro_0084",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة",
+      "target": "strecurătoare"
+    },
+    {
+      "id": "ro_0085",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مبشرة",
+      "target": "răzătoare"
+    },
+    {
+      "id": "ro_0086",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مغرفة",
+      "target": "polonic"
+    },
+    {
+      "id": "ro_0087",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منديل المائدة",
+      "target": "șervețel"
+    },
+    {
+      "id": "ro_0088",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "برطمان",
+      "target": "borcan"
+    },
+    {
+      "id": "ro_0141",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منخل",
+      "target": "sită"
+    },
+    {
+      "id": "ro_0142",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوبك العجين",
+      "target": "sucitor"
+    },
+    {
+      "id": "ro_0143",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مريول المطبخ",
+      "target": "șorț de bucătărie"
+    },
+    {
+      "id": "ro_0144",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خزانة المطبخ",
+      "target": "dulap de bucătărie"
+    },
+    {
+      "id": "ro_0145",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سطح العمل في المطبخ",
+      "target": "blat de bucătărie"
+    },
+    {
+      "id": "ro_0146",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "أواني المطبخ",
+      "target": "vase de gătit"
+    },
+    {
+      "id": "ro_0147",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "يطهو الطعام",
+      "target": "gătesc mâncare"
+    },
+    {
+      "id": "ro_0041",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "غرفة الجلوس",
+      "target": "sufragerie"
+    },
+    {
+      "id": "ro_0042",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "أريكة",
+      "target": "canapea"
+    },
+    {
+      "id": "ro_0043",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي",
+      "target": "scaun"
+    },
+    {
+      "id": "ro_0044",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة",
+      "target": "masă"
+    },
+    {
+      "id": "ro_0045",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "سجادة",
+      "target": "covor"
+    },
+    {
+      "id": "ro_0046",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "نافذة",
+      "target": "fereastră"
+    },
+    {
+      "id": "ro_0047",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "باب",
+      "target": "ușă"
+    },
+    {
+      "id": "ro_0048",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "حائط",
+      "target": "perete"
+    },
+    {
+      "id": "ro_0049",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مصباح",
+      "target": "lampă"
+    },
+    {
+      "id": "ro_0050",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مقعد مريح",
+      "target": "fotoliu"
+    },
+    {
+      "id": "ro_0107",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة القهوة",
+      "target": "măsuță de cafea"
+    },
+    {
+      "id": "ro_0108",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مكتبة منزلية",
+      "target": "bibliotecă"
+    },
+    {
+      "id": "ro_0109",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "رف حائط",
+      "target": "raft de perete"
+    },
+    {
+      "id": "ro_0110",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "إطار صورة",
+      "target": "ramă foto"
+    },
+    {
+      "id": "ro_0111",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مزهرية",
+      "target": "vază"
+    },
+    {
+      "id": "ro_0112",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ساعة حائط",
+      "target": "ceas de perete"
+    },
+    {
+      "id": "ro_0113",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "سقف الغرفة",
+      "target": "tavan"
+    },
+    {
+      "id": "ro_0114",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "أرضية الغرفة",
+      "target": "podea"
+    },
+    {
+      "id": "ro_0115",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "أثاث المنزل",
+      "target": "mobilă"
+    },
+    {
+      "id": "ro_0162",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ثريا السقف",
+      "target": "candelabru"
+    },
+    {
+      "id": "ro_0163",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مدفأة حائط",
+      "target": "șemineu"
+    },
+    {
+      "id": "ro_0164",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "شرفة",
+      "target": "balcon"
+    },
+    {
+      "id": "ro_0165",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممر المنزل",
+      "target": "hol"
+    },
+    {
+      "id": "ro_0166",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممسحة الأرجل",
+      "target": "ștergător de picioare"
+    },
+    {
+      "id": "ro_0167",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "عتبة النافذة",
+      "target": "glaf de fereastră"
+    },
+    {
+      "id": "ro_0168",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "living",
+      "ar": "أهلاً بكم في بيتنا",
+      "target": "bine ați venit acasă"
+    }
+  ]
+}

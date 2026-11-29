@@ -1,0 +1,6505 @@
+{
+  "lang": "zh-CN",
+  "generated_at_utc": "2026-11-29T06:56:42Z",
+  "count": 722,
+  "items": [
+    {
+      "id": "zh_0046",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ثلاجة",
+      "target": "冰箱"
+    },
+    {
+      "id": "zh_0047",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة ملابس",
+      "target": "洗衣机"
+    },
+    {
+      "id": "zh_0048",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكيف هواء",
+      "target": "空调"
+    },
+    {
+      "id": "zh_0049",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "تلفاز",
+      "target": "电视机"
+    },
+    {
+      "id": "zh_0050",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مروحة كهربائية",
+      "target": "电风扇"
+    },
+    {
+      "id": "zh_0051",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ميكروويف",
+      "target": "微波炉"
+    },
+    {
+      "id": "zh_0052",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن",
+      "target": "烤箱"
+    },
+    {
+      "id": "zh_0053",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غلاية كهربائية",
+      "target": "电水壶"
+    },
+    {
+      "id": "zh_0054",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكنسة كهربائية",
+      "target": "吸尘器"
+    },
+    {
+      "id": "zh_0109",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "قدر طبخ الأرز",
+      "target": "电饭煲"
+    },
+    {
+      "id": "zh_0110",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "خلاط كهربائي",
+      "target": "搅拌机"
+    },
+    {
+      "id": "zh_0111",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكواة",
+      "target": "熨斗"
+    },
+    {
+      "id": "zh_0112",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف شعر",
+      "target": "吹风机"
+    },
+    {
+      "id": "zh_0113",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "سخان مياه",
+      "target": "热水器"
+    },
+    {
+      "id": "zh_0114",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة صحون",
+      "target": "洗碗机"
+    },
+    {
+      "id": "zh_0115",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محمصة خبز",
+      "target": "烤面包机"
+    },
+    {
+      "id": "zh_0116",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مقبس كهربائي",
+      "target": "插座"
+    },
+    {
+      "id": "zh_0117",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "جهاز تحكم عن بعد",
+      "target": "遥控器"
+    },
+    {
+      "id": "zh_0167",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منقي هواء",
+      "target": "空气净化器"
+    },
+    {
+      "id": "zh_0168",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مرطب هواء",
+      "target": "加湿器"
+    },
+    {
+      "id": "zh_0169",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف ملابس",
+      "target": "烘干机"
+    },
+    {
+      "id": "zh_0170",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "شفاط مطبخ",
+      "target": "抽油烟机"
+    },
+    {
+      "id": "zh_0171",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "وصلة كهرباء متعددة",
+      "target": "插线板"
+    },
+    {
+      "id": "zh_0172",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "يفصل القابس الكهربائي",
+      "target": "拔掉插头"
+    },
+    {
+      "id": "zh_0173",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "اضبط المكيف على درجة مريحة",
+      "target": "请把空调调到舒适的温度"
+    },
+    {
+      "id": "zh_0174",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "تأكد من إطفاء الأجهزة قبل الخروج",
+      "target": "出门前请检查电器是否关闭"
+    },
+    {
+      "id": "zh_0019",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حمام",
+      "target": "浴室"
+    },
+    {
+      "id": "zh_0020",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون",
+      "target": "香皂"
+    },
+    {
+      "id": "zh_0021",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "منشفة",
+      "target": "毛巾"
+    },
+    {
+      "id": "zh_0022",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة أسنان",
+      "target": "牙刷"
+    },
+    {
+      "id": "zh_0023",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "معجون أسنان",
+      "target": "牙膏"
+    },
+    {
+      "id": "zh_0024",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مرآة",
+      "target": "镜子"
+    },
+    {
+      "id": "zh_0025",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "شامبو",
+      "target": "洗发水"
+    },
+    {
+      "id": "zh_0026",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مشط",
+      "target": "梳子"
+    },
+    {
+      "id": "zh_0027",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صنبور ماء",
+      "target": "水龙头"
+    },
+    {
+      "id": "zh_0082",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حوض غسيل اليدين",
+      "target": "洗手池"
+    },
+    {
+      "id": "zh_0083",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حوض استحمام",
+      "target": "浴缸"
+    },
+    {
+      "id": "zh_0084",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "دش استحمام",
+      "target": "淋浴喷头"
+    },
+    {
+      "id": "zh_0085",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "منشفة استحمام",
+      "target": "浴巾"
+    },
+    {
+      "id": "zh_0086",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "غسول اليدين",
+      "target": "洗手液"
+    },
+    {
+      "id": "zh_0087",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ورق حمام",
+      "target": "卫生纸"
+    },
+    {
+      "id": "zh_0088",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "غسول جسم",
+      "target": "沐浴露"
+    },
+    {
+      "id": "zh_0089",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مقص أظافر",
+      "target": "指甲剪"
+    },
+    {
+      "id": "zh_0090",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سلة غسيل",
+      "target": "脏衣篮"
+    },
+    {
+      "id": "zh_0143",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سجادة مانعة للانزلاق",
+      "target": "防滑垫"
+    },
+    {
+      "id": "zh_0144",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حامل مناشف",
+      "target": "毛巾架"
+    },
+    {
+      "id": "zh_0145",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "خيط أسنان",
+      "target": "牙线"
+    },
+    {
+      "id": "zh_0146",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "غسول فم",
+      "target": "漱口水"
+    },
+    {
+      "id": "zh_0147",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "يغسل يديه",
+      "target": "洗手"
+    },
+    {
+      "id": "zh_0148",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ينظف أسنانه",
+      "target": "刷牙"
+    },
+    {
+      "id": "zh_0149",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "أغلق الصنبور جيداً بعد الاستخدام",
+      "target": "用完水请关紧水龙头"
+    },
+    {
+      "id": "zh_0150",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "الأرضية مبللة فاحذر الانزلاق",
+      "target": "地面湿滑请注意安全"
+    },
+    {
+      "id": "zh_0028",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غرفة نوم",
+      "target": "卧室"
+    },
+    {
+      "id": "zh_0029",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير",
+      "target": "床"
+    },
+    {
+      "id": "zh_0030",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة",
+      "target": "枕头"
+    },
+    {
+      "id": "zh_0031",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف",
+      "target": "被子"
+    },
+    {
+      "id": "zh_0032",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "بطانية",
+      "target": "毯子"
+    },
+    {
+      "id": "zh_0033",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة ملابس",
+      "target": "衣柜"
+    },
+    {
+      "id": "zh_0034",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مصباح طاولة",
+      "target": "台灯"
+    },
+    {
+      "id": "zh_0035",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "منبه",
+      "target": "闹钟"
+    },
+    {
+      "id": "zh_0036",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "نافذة",
+      "target": "窗户"
+    },
+    {
+      "id": "zh_0091",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مرتبة سرير",
+      "target": "床垫"
+    },
+    {
+      "id": "zh_0092",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ملاءة سرير",
+      "target": "床单"
+    },
+    {
+      "id": "zh_0093",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء وسادة",
+      "target": "枕套"
+    },
+    {
+      "id": "zh_0094",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة بجانب السرير",
+      "target": "床头柜"
+    },
+    {
+      "id": "zh_0095",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "علاقة ملابس",
+      "target": "衣架"
+    },
+    {
+      "id": "zh_0096",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "درج",
+      "target": "抽屉"
+    },
+    {
+      "id": "zh_0097",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة دراسة",
+      "target": "书桌"
+    },
+    {
+      "id": "zh_0098",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ستارة معتمة",
+      "target": "遮光窗帘"
+    },
+    {
+      "id": "zh_0099",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ناموسية",
+      "target": "蚊帐"
+    },
+    {
+      "id": "zh_0151",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة أدراج",
+      "target": "五斗柜"
+    },
+    {
+      "id": "zh_0152",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء لحاف",
+      "target": "被套"
+    },
+    {
+      "id": "zh_0153",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "صندوق تخزين",
+      "target": "收纳箱"
+    },
+    {
+      "id": "zh_0154",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مفتاح الإضاءة",
+      "target": "开关"
+    },
+    {
+      "id": "zh_0155",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "يرتب السرير",
+      "target": "整理床铺"
+    },
+    {
+      "id": "zh_0156",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "يفتح النافذة للتهوية",
+      "target": "开窗通风"
+    },
+    {
+      "id": "zh_0157",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "أطفئ المصباح قبل النوم",
+      "target": "睡觉前请关掉台灯"
+    },
+    {
+      "id": "zh_0158",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "أحب غرفة النوم الهادئة والمرتبة",
+      "target": "我喜欢安静整洁的卧室"
+    },
+    {
+      "id": "zh_0001",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أحمر",
+      "target": "红色"
+    },
+    {
+      "id": "zh_0002",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق",
+      "target": "蓝色"
+    },
+    {
+      "id": "zh_0003",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أخضر",
+      "target": "绿色"
+    },
+    {
+      "id": "zh_0004",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أصفر",
+      "target": "黄色"
+    },
+    {
+      "id": "zh_0005",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أبيض",
+      "target": "白色"
+    },
+    {
+      "id": "zh_0006",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أسود",
+      "target": "黑色"
+    },
+    {
+      "id": "zh_0007",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "برتقالي",
+      "target": "橙色"
+    },
+    {
+      "id": "zh_0008",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بنفسجي",
+      "target": "紫色"
+    },
+    {
+      "id": "zh_0009",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "رمادي",
+      "target": "灰色"
+    },
+    {
+      "id": "zh_0064",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بني",
+      "target": "棕色"
+    },
+    {
+      "id": "zh_0065",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "وردي",
+      "target": "粉色"
+    },
+    {
+      "id": "zh_0066",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "ذهبي",
+      "target": "金色"
+    },
+    {
+      "id": "zh_0067",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فضي",
+      "target": "银色"
+    },
+    {
+      "id": "zh_0068",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بيج",
+      "target": "米色"
+    },
+    {
+      "id": "zh_0069",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق سماوي",
+      "target": "天蓝色"
+    },
+    {
+      "id": "zh_0070",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق داكن",
+      "target": "深蓝色"
+    },
+    {
+      "id": "zh_0071",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "لون فاتح",
+      "target": "浅色"
+    },
+    {
+      "id": "zh_0072",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "لون داكن",
+      "target": "深色"
+    },
+    {
+      "id": "zh_0127",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فيروزي",
+      "target": "青绿色"
+    },
+    {
+      "id": "zh_0128",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زيتوني",
+      "target": "橄榄绿"
+    },
+    {
+      "id": "zh_0129",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "شفاف",
+      "target": "透明"
+    },
+    {
+      "id": "zh_0130",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زاهي اللون",
+      "target": "鲜艳"
+    },
+    {
+      "id": "zh_0131",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "colors",
+      "ar": "يبهت لونه",
+      "target": "褪色"
+    },
+    {
+      "id": "zh_0132",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "colors",
+      "ar": "ألوان متناسقة",
+      "target": "配色协调"
+    },
+    {
+      "id": "zh_0133",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "colors",
+      "ar": "هذا اللون مريح للعين",
+      "target": "这个颜色很护眼"
+    },
+    {
+      "id": "zh_0134",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أحب الألوان الهادئة في المنزل",
+      "target": "我喜欢家里柔和的颜色"
+    },
+    {
+      "id": "zh_0055",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "حديقة",
+      "target": "花园"
+    },
+    {
+      "id": "zh_0056",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مكنسة يدوية",
+      "target": "扫帚"
+    },
+    {
+      "id": "zh_0057",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ممسحة أرضية",
+      "target": "拖把"
+    },
+    {
+      "id": "zh_0058",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "دلو",
+      "target": "水桶"
+    },
+    {
+      "id": "zh_0059",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مسحوق غسيل",
+      "target": "洗衣粉"
+    },
+    {
+      "id": "zh_0060",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "إسفنجة تنظيف",
+      "target": "海绵"
+    },
+    {
+      "id": "zh_0061",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "أصيص نباتات",
+      "target": "花盆"
+    },
+    {
+      "id": "zh_0062",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "تربة",
+      "target": "土壤"
+    },
+    {
+      "id": "zh_0063",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سياج",
+      "target": "围栏"
+    },
+    {
+      "id": "zh_0118",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرفة قمامة",
+      "target": "簸箕"
+    },
+    {
+      "id": "zh_0119",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سائل غسيل الصحون",
+      "target": "洗洁精"
+    },
+    {
+      "id": "zh_0120",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سائل غسيل الملابس",
+      "target": "洗衣液"
+    },
+    {
+      "id": "zh_0121",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منفضة غبار",
+      "target": "鸡毛掸子"
+    },
+    {
+      "id": "zh_0122",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "إبريق سقي النباتات",
+      "target": "浇水壶"
+    },
+    {
+      "id": "zh_0123",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "خرطوم ماء",
+      "target": "水管"
+    },
+    {
+      "id": "zh_0124",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقص تقليم",
+      "target": "园艺剪"
+    },
+    {
+      "id": "zh_0125",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرفة حديقة",
+      "target": "铲子"
+    },
+    {
+      "id": "zh_0126",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "كيس قمامة",
+      "target": "垃圾袋"
+    },
+    {
+      "id": "zh_0175",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منظف الزجاج",
+      "target": "玻璃清洁剂"
+    },
+    {
+      "id": "zh_0176",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "قفازات تنظيف",
+      "target": "橡胶手套"
+    },
+    {
+      "id": "zh_0177",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سماد عضوي",
+      "target": "有机肥"
+    },
+    {
+      "id": "zh_0178",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "فرز النفايات",
+      "target": "垃圾分类"
+    },
+    {
+      "id": "zh_0179",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "يكنس الأرضية",
+      "target": "扫地"
+    },
+    {
+      "id": "zh_0180",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "يمسح الأرضية",
+      "target": "拖地"
+    },
+    {
+      "id": "zh_0181",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "حان وقت سقي الزهور في الحديقة",
+      "target": "该给花园里的花浇水了"
+    },
+    {
+      "id": "zh_0182",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "لننظف المنزل معاً في عطلة نهاية الأسبوع",
+      "target": "我们周末一起打扫卫生吧"
+    },
+    {
+      "id": "zh_0010",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مطبخ",
+      "target": "厨房"
+    },
+    {
+      "id": "zh_0011",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كوب",
+      "target": "杯子"
+    },
+    {
+      "id": "zh_0012",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صحن",
+      "target": "盘子"
+    },
+    {
+      "id": "zh_0013",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "وعاء",
+      "target": "碗"
+    },
+    {
+      "id": "zh_0014",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة",
+      "target": "勺子"
+    },
+    {
+      "id": "zh_0015",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوكة",
+      "target": "叉子"
+    },
+    {
+      "id": "zh_0016",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سكين مطبخ",
+      "target": "菜刀"
+    },
+    {
+      "id": "zh_0017",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "قدر",
+      "target": "锅"
+    },
+    {
+      "id": "zh_0018",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق شاي",
+      "target": "茶壶"
+    },
+    {
+      "id": "zh_0073",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "لوح تقطيع",
+      "target": "砧板"
+    },
+    {
+      "id": "zh_0074",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقلاة",
+      "target": "平底锅"
+    },
+    {
+      "id": "zh_0075",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "عيدان طعام",
+      "target": "筷子"
+    },
+    {
+      "id": "zh_0076",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "حوض المطبخ",
+      "target": "水槽"
+    },
+    {
+      "id": "zh_0077",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خزانة المطبخ",
+      "target": "橱柜"
+    },
+    {
+      "id": "zh_0078",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "غطاء القدر",
+      "target": "锅盖"
+    },
+    {
+      "id": "zh_0079",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة طعام",
+      "target": "漏勺"
+    },
+    {
+      "id": "zh_0080",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مريلة مطبخ",
+      "target": "围裙"
+    },
+    {
+      "id": "zh_0081",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سلة مهملات",
+      "target": "垃圾桶"
+    },
+    {
+      "id": "zh_0135",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صينية تقديم",
+      "target": "托盘"
+    },
+    {
+      "id": "zh_0136",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "برطمان محكم الإغلاق",
+      "target": "密封罐"
+    },
+    {
+      "id": "zh_0137",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فوطة مطبخ",
+      "target": "抹布"
+    },
+    {
+      "id": "zh_0138",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "غلاف حفظ الطعام",
+      "target": "保鲜膜"
+    },
+    {
+      "id": "zh_0139",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "يطبخ الطعام",
+      "target": "做饭"
+    },
+    {
+      "id": "zh_0140",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "يغسل الأطباق",
+      "target": "洗碗"
+    },
+    {
+      "id": "zh_0141",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "من فضلك ناولني الملعقة",
+      "target": "请把勺子递给我"
+    },
+    {
+      "id": "zh_0142",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "المطبخ نظيف ومرتب اليوم",
+      "target": "今天厨房很干净整洁"
+    },
+    {
+      "id": "zh_0037",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "غرفة المعيشة",
+      "target": "客厅"
+    },
+    {
+      "id": "zh_0038",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "أريكة",
+      "target": "沙发"
+    },
+    {
+      "id": "zh_0039",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة",
+      "target": "桌子"
+    },
+    {
+      "id": "zh_0040",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي",
+      "target": "椅子"
+    },
+    {
+      "id": "zh_0041",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "باب",
+      "target": "门"
+    },
+    {
+      "id": "zh_0042",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "سجادة",
+      "target": "地毯"
+    },
+    {
+      "id": "zh_0043",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستارة",
+      "target": "窗帘"
+    },
+    {
+      "id": "zh_0044",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ساعة حائط",
+      "target": "挂钟"
+    },
+    {
+      "id": "zh_0045",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "رف كتب",
+      "target": "书架"
+    },
+    {
+      "id": "zh_0100",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة قهوة",
+      "target": "茶几"
+    },
+    {
+      "id": "zh_0101",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "وسادة أريكة",
+      "target": "抱枕"
+    },
+    {
+      "id": "zh_0102",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "جدار",
+      "target": "墙壁"
+    },
+    {
+      "id": "zh_0103",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "أرضية",
+      "target": "地板"
+    },
+    {
+      "id": "zh_0104",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "سقف",
+      "target": "天花板"
+    },
+    {
+      "id": "zh_0105",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مدخل المنزل",
+      "target": "玄关"
+    },
+    {
+      "id": "zh_0106",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "خزانة أحذية",
+      "target": "鞋柜"
+    },
+    {
+      "id": "zh_0107",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "شرفة",
+      "target": "阳台"
+    },
+    {
+      "id": "zh_0108",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مصباح سقف",
+      "target": "吊灯"
+    },
+    {
+      "id": "zh_0159",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مزهرية",
+      "target": "花瓶"
+    },
+    {
+      "id": "zh_0160",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "إطار صورة",
+      "target": "相框"
+    },
+    {
+      "id": "zh_0161",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مقعد صغير",
+      "target": "凳子"
+    },
+    {
+      "id": "zh_0162",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مفتاح المنزل",
+      "target": "钥匙"
+    },
+    {
+      "id": "zh_0163",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مقبض الباب",
+      "target": "门把手"
+    },
+    {
+      "id": "zh_0164",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "living",
+      "ar": "تفضل بالجلوس في غرفة المعيشة",
+      "target": "请在客厅坐一下"
+    },
+    {
+      "id": "zh_0165",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "living",
+      "ar": "أشعة الشمس تملأ الصالة صباحاً",
+      "target": "早晨阳光照进客厅"
+    },
+    {
+      "id": "zh_0166",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "living",
+      "ar": "ضع المفاتيح عند المدخل",
+      "target": "请把钥匙放在玄关"
+    },
+    {
+      "id": "zh_0223",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رأس",
+      "target": "头"
+    },
+    {
+      "id": "zh_0224",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "عين",
+      "target": "眼睛"
+    },
+    {
+      "id": "zh_0225",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أذن",
+      "target": "耳朵"
+    },
+    {
+      "id": "zh_0226",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أنف",
+      "target": "鼻子"
+    },
+    {
+      "id": "zh_0227",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فم",
+      "target": "嘴巴"
+    },
+    {
+      "id": "zh_0228",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يد",
+      "target": "手"
+    },
+    {
+      "id": "zh_0229",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قدم",
+      "target": "脚"
+    },
+    {
+      "id": "zh_0230",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قلب",
+      "target": "心脏"
+    },
+    {
+      "id": "zh_0231",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صحة",
+      "target": "健康"
+    },
+    {
+      "id": "zh_0232",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "دواء",
+      "target": "药"
+    },
+    {
+      "id": "zh_0283",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "شعر",
+      "target": "头发"
+    },
+    {
+      "id": "zh_0284",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أسنان",
+      "target": "牙齿"
+    },
+    {
+      "id": "zh_0285",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رقبة",
+      "target": "脖子"
+    },
+    {
+      "id": "zh_0286",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كتف",
+      "target": "肩膀"
+    },
+    {
+      "id": "zh_0287",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معدة",
+      "target": "胃"
+    },
+    {
+      "id": "zh_0288",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ركبة",
+      "target": "膝盖"
+    },
+    {
+      "id": "zh_0289",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "حمى",
+      "target": "发烧"
+    },
+    {
+      "id": "zh_0290",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "زكام",
+      "target": "感冒"
+    },
+    {
+      "id": "zh_0291",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صداع",
+      "target": "头痛"
+    },
+    {
+      "id": "zh_0292",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مستشفى",
+      "target": "医院"
+    },
+    {
+      "id": "zh_0343",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "جهاز المناعة",
+      "target": "免疫力"
+    },
+    {
+      "id": "zh_0344",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فحص طبي",
+      "target": "体检"
+    },
+    {
+      "id": "zh_0345",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وصفة طبية",
+      "target": "处方"
+    },
+    {
+      "id": "zh_0346",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "إسعافات أولية",
+      "target": "急救"
+    },
+    {
+      "id": "zh_0347",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يتنفس بعمق",
+      "target": "深呼吸"
+    },
+    {
+      "id": "zh_0348",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يمارس الرياضة",
+      "target": "锻炼身体"
+    },
+    {
+      "id": "zh_0349",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يرتاح جيداً",
+      "target": "好好休息"
+    },
+    {
+      "id": "zh_0350",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يتعافى بسرعة",
+      "target": "早日康复"
+    },
+    {
+      "id": "zh_0351",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "النوم المبكر مهم جداً لصحة الجسم",
+      "target": "早睡对身体健康非常重要"
+    },
+    {
+      "id": "zh_0352",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "اشرب الكثير من الماء واسترح جيداً",
+      "target": "请多喝水并好好休息"
+    },
+    {
+      "id": "zh_0213",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس",
+      "target": "衣服"
+    },
+    {
+      "id": "zh_0214",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قميص",
+      "target": "衬衫"
+    },
+    {
+      "id": "zh_0215",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بنطال",
+      "target": "裤子"
+    },
+    {
+      "id": "zh_0216",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف",
+      "target": "外套"
+    },
+    {
+      "id": "zh_0217",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "فستان",
+      "target": "连衣裙"
+    },
+    {
+      "id": "zh_0218",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء",
+      "target": "鞋子"
+    },
+    {
+      "id": "zh_0219",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جوارب",
+      "target": "袜子"
+    },
+    {
+      "id": "zh_0220",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قبعة",
+      "target": "帽子"
+    },
+    {
+      "id": "zh_0221",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "وشاح",
+      "target": "围巾"
+    },
+    {
+      "id": "zh_0222",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "نظارة",
+      "target": "眼镜"
+    },
+    {
+      "id": "zh_0273",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سترة صوفية",
+      "target": "毛衣"
+    },
+    {
+      "id": "zh_0274",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "تيشيرت",
+      "target": "短袖衫"
+    },
+    {
+      "id": "zh_0275",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بنطال جينز",
+      "target": "牛仔裤"
+    },
+    {
+      "id": "zh_0276",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس رياضية",
+      "target": "运动服"
+    },
+    {
+      "id": "zh_0277",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء رياضي",
+      "target": "运动鞋"
+    },
+    {
+      "id": "zh_0278",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف مطر",
+      "target": "雨衣"
+    },
+    {
+      "id": "zh_0279",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قفازات شتوية",
+      "target": "手套"
+    },
+    {
+      "id": "zh_0280",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حزام",
+      "target": "皮带"
+    },
+    {
+      "id": "zh_0281",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جيب الملابس",
+      "target": "口袋"
+    },
+    {
+      "id": "zh_0282",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "زر قميص",
+      "target": "纽扣"
+    },
+    {
+      "id": "zh_0333",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "مقاس الملابس",
+      "target": "尺码"
+    },
+    {
+      "id": "zh_0334",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قماش قطني",
+      "target": "纯棉面料"
+    },
+    {
+      "id": "zh_0335",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سحاب الملابس",
+      "target": "拉链"
+    },
+    {
+      "id": "zh_0336",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف شتوي",
+      "target": "冬装外套"
+    },
+    {
+      "id": "zh_0337",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "مريح في اللبس",
+      "target": "合身舒适"
+    },
+    {
+      "id": "zh_0338",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "دافئ",
+      "target": "保暖"
+    },
+    {
+      "id": "zh_0339",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "يقيس الملابس",
+      "target": "试穿"
+    },
+    {
+      "id": "zh_0340",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "يطوي الملابس",
+      "target": "叠衣服"
+    },
+    {
+      "id": "zh_0341",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "هل يوجد مقاس أكبر من هذا القميص",
+      "target": "这件衬衫有大一号的吗"
+    },
+    {
+      "id": "zh_0342",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ارتدِ معطفاً دافئاً لأن الجو بارد اليوم",
+      "target": "今天天气冷请穿上暖和的外套"
+    },
+    {
+      "id": "zh_0233",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أب",
+      "target": "爸爸"
+    },
+    {
+      "id": "zh_0234",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أم",
+      "target": "妈妈"
+    },
+    {
+      "id": "zh_0235",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخ أكبر",
+      "target": "哥哥"
+    },
+    {
+      "id": "zh_0236",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخ أصغر",
+      "target": "弟弟"
+    },
+    {
+      "id": "zh_0237",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخت كبرى",
+      "target": "姐姐"
+    },
+    {
+      "id": "zh_0238",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخت صغرى",
+      "target": "妹妹"
+    },
+    {
+      "id": "zh_0239",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جد",
+      "target": "爷爷"
+    },
+    {
+      "id": "zh_0240",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جدة",
+      "target": "奶奶"
+    },
+    {
+      "id": "zh_0241",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عائلة",
+      "target": "家庭"
+    },
+    {
+      "id": "zh_0242",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صديق",
+      "target": "朋友"
+    },
+    {
+      "id": "zh_0293",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن",
+      "target": "儿子"
+    },
+    {
+      "id": "zh_0294",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابنة",
+      "target": "女儿"
+    },
+    {
+      "id": "zh_0295",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عم",
+      "target": "叔叔"
+    },
+    {
+      "id": "zh_0296",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "خالة",
+      "target": "阿姨"
+    },
+    {
+      "id": "zh_0297",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جار",
+      "target": "邻居"
+    },
+    {
+      "id": "zh_0298",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "طيب القلب",
+      "target": "善良"
+    },
+    {
+      "id": "zh_0299",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صادق",
+      "target": "诚实"
+    },
+    {
+      "id": "zh_0300",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صبور",
+      "target": "有耐心"
+    },
+    {
+      "id": "zh_0301",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مجتهد",
+      "target": "勤奋"
+    },
+    {
+      "id": "zh_0302",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مهذب",
+      "target": "有礼貌"
+    },
+    {
+      "id": "zh_0353",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صلة الرحم",
+      "target": "亲情"
+    },
+    {
+      "id": "zh_0354",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "الاحترام المتبادل",
+      "target": "互相尊重"
+    },
+    {
+      "id": "zh_0355",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "روح التعاون",
+      "target": "合作精神"
+    },
+    {
+      "id": "zh_0356",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متواضع",
+      "target": "谦虚"
+    },
+    {
+      "id": "zh_0357",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مسؤول",
+      "target": "有责任心"
+    },
+    {
+      "id": "zh_0358",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متفائل",
+      "target": "乐观"
+    },
+    {
+      "id": "zh_0359",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "يساعد والديه",
+      "target": "帮父母做事"
+    },
+    {
+      "id": "zh_0360",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "يحترم الكبار",
+      "target": "尊敬长辈"
+    },
+    {
+      "id": "zh_0361",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أحب قضاء الوقت مع عائلتي",
+      "target": "我喜欢和家人在一起"
+    },
+    {
+      "id": "zh_0362",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "نحن نساعد بعضنا البعض في المنزل",
+      "target": "我们在家里互相帮助"
+    },
+    {
+      "id": "zh_0193",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "ماء",
+      "target": "水"
+    },
+    {
+      "id": "zh_0194",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حليب",
+      "target": "牛奶"
+    },
+    {
+      "id": "zh_0195",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شاي",
+      "target": "茶"
+    },
+    {
+      "id": "zh_0196",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عصير",
+      "target": "果汁"
+    },
+    {
+      "id": "zh_0197",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "خبز",
+      "target": "面包"
+    },
+    {
+      "id": "zh_0198",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "أرز مطبوخ",
+      "target": "米饭"
+    },
+    {
+      "id": "zh_0199",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "معكرونة",
+      "target": "面条"
+    },
+    {
+      "id": "zh_0200",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بيض",
+      "target": "鸡蛋"
+    },
+    {
+      "id": "zh_0201",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم دجاج",
+      "target": "鸡肉"
+    },
+    {
+      "id": "zh_0202",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سمك",
+      "target": "鱼肉"
+    },
+    {
+      "id": "zh_0253",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "قهوة",
+      "target": "咖啡"
+    },
+    {
+      "id": "zh_0254",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبادي",
+      "target": "酸奶"
+    },
+    {
+      "id": "zh_0255",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "جبن",
+      "target": "奶酪"
+    },
+    {
+      "id": "zh_0256",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عسل",
+      "target": "蜂蜜"
+    },
+    {
+      "id": "zh_0257",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم بقر",
+      "target": "牛肉"
+    },
+    {
+      "id": "zh_0258",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم غنم",
+      "target": "羊肉"
+    },
+    {
+      "id": "zh_0259",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء",
+      "target": "汤"
+    },
+    {
+      "id": "zh_0260",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سلطة خضار",
+      "target": "蔬菜沙拉"
+    },
+    {
+      "id": "zh_0261",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطور",
+      "target": "早餐"
+    },
+    {
+      "id": "zh_0262",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عشاء",
+      "target": "晚餐"
+    },
+    {
+      "id": "zh_0313",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "غداء",
+      "target": "午餐"
+    },
+    {
+      "id": "zh_0314",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "وجبة خفيفة",
+      "target": "点心"
+    },
+    {
+      "id": "zh_0315",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "طعام حلال",
+      "target": "清真食品"
+    },
+    {
+      "id": "zh_0316",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "قائمة الطعام",
+      "target": "菜单"
+    },
+    {
+      "id": "zh_0317",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لذيذ",
+      "target": "美味"
+    },
+    {
+      "id": "zh_0318",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "متوازن غذائياً",
+      "target": "营养均衡"
+    },
+    {
+      "id": "zh_0319",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "يشرب ماء دافئاً",
+      "target": "喝温水"
+    },
+    {
+      "id": "zh_0320",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "يطلب الطعام",
+      "target": "点菜"
+    },
+    {
+      "id": "zh_0321",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "من فضلك أريد كوباً من الماء الدافئ",
+      "target": "请给我一杯温水"
+    },
+    {
+      "id": "zh_0322",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "الفطور الصحي يمنحنا نشاطاً طوال اليوم",
+      "target": "健康的早餐让我们精力充沛"
+    },
+    {
+      "id": "zh_0183",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تفاح",
+      "target": "苹果"
+    },
+    {
+      "id": "zh_0184",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "موز",
+      "target": "香蕉"
+    },
+    {
+      "id": "zh_0185",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "برتقال",
+      "target": "橙子"
+    },
+    {
+      "id": "zh_0186",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "عنب",
+      "target": "葡萄"
+    },
+    {
+      "id": "zh_0187",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطيخ",
+      "target": "西瓜"
+    },
+    {
+      "id": "zh_0188",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "طماطم",
+      "target": "西红柿"
+    },
+    {
+      "id": "zh_0189",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خيار",
+      "target": "黄瓜"
+    },
+    {
+      "id": "zh_0190",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطاطا",
+      "target": "土豆"
+    },
+    {
+      "id": "zh_0191",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "جزر",
+      "target": "胡萝卜"
+    },
+    {
+      "id": "zh_0192",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بصل",
+      "target": "洋葱"
+    },
+    {
+      "id": "zh_0243",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فراولة",
+      "target": "草莓"
+    },
+    {
+      "id": "zh_0244",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خوخ",
+      "target": "桃子"
+    },
+    {
+      "id": "zh_0245",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كمثرى",
+      "target": "梨"
+    },
+    {
+      "id": "zh_0246",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مانجو",
+      "target": "芒果"
+    },
+    {
+      "id": "zh_0247",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "رمان",
+      "target": "石榴"
+    },
+    {
+      "id": "zh_0248",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "باذنجان",
+      "target": "茄子"
+    },
+    {
+      "id": "zh_0249",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "سبانخ",
+      "target": "菠菜"
+    },
+    {
+      "id": "zh_0250",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ملفوف",
+      "target": "卷心菜"
+    },
+    {
+      "id": "zh_0251",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فلفل أخضر",
+      "target": "青椒"
+    },
+    {
+      "id": "zh_0252",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فطر",
+      "target": "蘑菇"
+    },
+    {
+      "id": "zh_0303",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كيوي",
+      "target": "猕猴桃"
+    },
+    {
+      "id": "zh_0304",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تين",
+      "target": "无花果"
+    },
+    {
+      "id": "zh_0305",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "قرنبيط أخضر",
+      "target": "西兰花"
+    },
+    {
+      "id": "zh_0306",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "يقطين",
+      "target": "南瓜"
+    },
+    {
+      "id": "zh_0307",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "produce",
+      "ar": "طازج",
+      "target": "新鲜"
+    },
+    {
+      "id": "zh_0308",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ناضج",
+      "target": "成熟"
+    },
+    {
+      "id": "zh_0309",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "produce",
+      "ar": "يقشر الفاكهة",
+      "target": "削皮"
+    },
+    {
+      "id": "zh_0310",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "produce",
+      "ar": "يغسل الخضار",
+      "target": "洗菜"
+    },
+    {
+      "id": "zh_0311",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "produce",
+      "ar": "هذه الفاكهة طازجة وحلوة جداً",
+      "target": "这种水果很新鲜很甜"
+    },
+    {
+      "id": "zh_0312",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تناول الخضار كل يوم مفيد للجسم",
+      "target": "每天吃蔬菜对身体好"
+    },
+    {
+      "id": "zh_0203",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ملح",
+      "target": "盐"
+    },
+    {
+      "id": "zh_0204",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سكر",
+      "target": "糖"
+    },
+    {
+      "id": "zh_0205",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زيت طبخ",
+      "target": "食用油"
+    },
+    {
+      "id": "zh_0206",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "خل",
+      "target": "醋"
+    },
+    {
+      "id": "zh_0207",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ثوم",
+      "target": "大蒜"
+    },
+    {
+      "id": "zh_0208",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زنجبيل",
+      "target": "生姜"
+    },
+    {
+      "id": "zh_0209",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "أرز غير مطبوخ",
+      "target": "大米"
+    },
+    {
+      "id": "zh_0210",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "دقيق قمح",
+      "target": "面粉"
+    },
+    {
+      "id": "zh_0211",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فول صويا",
+      "target": "黄豆"
+    },
+    {
+      "id": "zh_0212",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ذرة",
+      "target": "玉米"
+    },
+    {
+      "id": "zh_0263",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فلفل أسود",
+      "target": "黑胡椒"
+    },
+    {
+      "id": "zh_0264",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرفة",
+      "target": "肉桂"
+    },
+    {
+      "id": "zh_0265",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كمون",
+      "target": "孜然"
+    },
+    {
+      "id": "zh_0266",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كركم",
+      "target": "姜黄"
+    },
+    {
+      "id": "zh_0267",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "صلصة صويا",
+      "target": "酱油"
+    },
+    {
+      "id": "zh_0268",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زيت زيتون",
+      "target": "橄榄油"
+    },
+    {
+      "id": "zh_0269",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شوفان",
+      "target": "燕麦"
+    },
+    {
+      "id": "zh_0270",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "عدس",
+      "target": "扁豆"
+    },
+    {
+      "id": "zh_0271",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حمص",
+      "target": "鹰嘴豆"
+    },
+    {
+      "id": "zh_0272",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سمسم",
+      "target": "芝麻"
+    },
+    {
+      "id": "zh_0323",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "نعناع",
+      "target": "薄荷"
+    },
+    {
+      "id": "zh_0324",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كزبرة",
+      "target": "香菜"
+    },
+    {
+      "id": "zh_0325",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "هيل",
+      "target": "豆蔻"
+    },
+    {
+      "id": "zh_0326",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شعير",
+      "target": "大麦"
+    },
+    {
+      "id": "zh_0327",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حبوب كاملة",
+      "target": "全谷物"
+    },
+    {
+      "id": "zh_0328",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "عطري الرائحة",
+      "target": "清香"
+    },
+    {
+      "id": "zh_0329",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "يتبل الطعام",
+      "target": "调味"
+    },
+    {
+      "id": "zh_0330",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ينقع الحبوب في الماء",
+      "target": "浸泡谷物"
+    },
+    {
+      "id": "zh_0331",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "أضف قليلاً من الملح والكمون",
+      "target": "加一点盐和孜然"
+    },
+    {
+      "id": "zh_0332",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "احفظ التوابل في مكان جاف وبارد",
+      "target": "请把香料放在阴凉干燥处"
+    },
+    {
+      "id": "zh_0393",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقرأ",
+      "target": "读"
+    },
+    {
+      "id": "zh_0394",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتب",
+      "target": "写"
+    },
+    {
+      "id": "zh_0395",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يستمع",
+      "target": "听"
+    },
+    {
+      "id": "zh_0396",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتحدث",
+      "target": "说"
+    },
+    {
+      "id": "zh_0397",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينظر",
+      "target": "看"
+    },
+    {
+      "id": "zh_0398",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتعلم",
+      "target": "学"
+    },
+    {
+      "id": "zh_0399",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يذهب",
+      "target": "去"
+    },
+    {
+      "id": "zh_0400",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأتي",
+      "target": "来"
+    },
+    {
+      "id": "zh_0401",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعمل",
+      "target": "做"
+    },
+    {
+      "id": "zh_0402",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفهم",
+      "target": "懂"
+    },
+    {
+      "id": "zh_0453",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يراجع",
+      "target": "复习"
+    },
+    {
+      "id": "zh_0454",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحفظ",
+      "target": "背诵"
+    },
+    {
+      "id": "zh_0455",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسأل",
+      "target": "问"
+    },
+    {
+      "id": "zh_0456",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يجيب",
+      "target": "回答"
+    },
+    {
+      "id": "zh_0457",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرح",
+      "target": "解释"
+    },
+    {
+      "id": "zh_0458",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يخطط",
+      "target": "规划"
+    },
+    {
+      "id": "zh_0459",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يركز",
+      "target": "集中注意力"
+    },
+    {
+      "id": "zh_0460",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحفظ ملفاً",
+      "target": "保存"
+    },
+    {
+      "id": "zh_0461",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبحث",
+      "target": "查找"
+    },
+    {
+      "id": "zh_0462",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يستمر",
+      "target": "继续"
+    },
+    {
+      "id": "zh_0513",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يطبق عملياً",
+      "target": "实践"
+    },
+    {
+      "id": "zh_0514",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتشف",
+      "target": "发现"
+    },
+    {
+      "id": "zh_0515",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقارن",
+      "target": "比较"
+    },
+    {
+      "id": "zh_0516",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحسن",
+      "target": "改进"
+    },
+    {
+      "id": "zh_0517",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتغلب على الصعوبات",
+      "target": "克服困难"
+    },
+    {
+      "id": "zh_0518",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحقق هدفاً",
+      "target": "实现目标"
+    },
+    {
+      "id": "zh_0519",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "واضح",
+      "target": "明确"
+    },
+    {
+      "id": "zh_0520",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "مفيد",
+      "target": "有用"
+    },
+    {
+      "id": "zh_0521",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "الفهم العميق أفضل من الحفظ السطحي",
+      "target": "深入理解比死记硬背更好"
+    },
+    {
+      "id": "zh_0522",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "الاستمرار في التدريب يبني الثقة",
+      "target": "坚持练习能建立自信"
+    },
+    {
+      "id": "zh_0403",
+      "lvl": "1",
+      "pos": "pron",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنا",
+      "target": "我"
+    },
+    {
+      "id": "zh_0404",
+      "lvl": "1",
+      "pos": "pron",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنت",
+      "target": "你"
+    },
+    {
+      "id": "zh_0405",
+      "lvl": "1",
+      "pos": "pron",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هو أو هي",
+      "target": "他"
+    },
+    {
+      "id": "zh_0406",
+      "lvl": "1",
+      "pos": "pron",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "نحن",
+      "target": "我们"
+    },
+    {
+      "id": "zh_0407",
+      "lvl": "1",
+      "pos": "pron",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هذا",
+      "target": "这"
+    },
+    {
+      "id": "zh_0408",
+      "lvl": "1",
+      "pos": "pron",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ذاك",
+      "target": "那"
+    },
+    {
+      "id": "zh_0409",
+      "lvl": "1",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "و",
+      "target": "和"
+    },
+    {
+      "id": "zh_0410",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أيضاً",
+      "target": "也"
+    },
+    {
+      "id": "zh_0411",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "جداً",
+      "target": "很"
+    },
+    {
+      "id": "zh_0412",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لا أو ليس",
+      "target": "不"
+    },
+    {
+      "id": "zh_0463",
+      "lvl": "2",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لكن",
+      "target": "但是"
+    },
+    {
+      "id": "zh_0464",
+      "lvl": "2",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأن",
+      "target": "因为"
+    },
+    {
+      "id": "zh_0465",
+      "lvl": "2",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لذلك",
+      "target": "所以"
+    },
+    {
+      "id": "zh_0466",
+      "lvl": "2",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "إذا أو لو",
+      "target": "如果"
+    },
+    {
+      "id": "zh_0467",
+      "lvl": "2",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أو",
+      "target": "或者"
+    },
+    {
+      "id": "zh_0468",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "دائماً",
+      "target": "总是"
+    },
+    {
+      "id": "zh_0469",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أحياناً",
+      "target": "有时"
+    },
+    {
+      "id": "zh_0470",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "معاً",
+      "target": "一起"
+    },
+    {
+      "id": "zh_0471",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "فقط",
+      "target": "只"
+    },
+    {
+      "id": "zh_0472",
+      "lvl": "2",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "في أو داخل",
+      "target": "在"
+    },
+    {
+      "id": "zh_0523",
+      "lvl": "3",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بالإضافة إلى ذلك",
+      "target": "此外"
+    },
+    {
+      "id": "zh_0524",
+      "lvl": "3",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "على الرغم من ذلك",
+      "target": "尽管如此"
+    },
+    {
+      "id": "zh_0525",
+      "lvl": "3",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "من جهة أخرى",
+      "target": "另一方面"
+    },
+    {
+      "id": "zh_0526",
+      "lvl": "3",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بناءً على ذلك",
+      "target": "因此"
+    },
+    {
+      "id": "zh_0527",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بشكل خاص",
+      "target": "尤其"
+    },
+    {
+      "id": "zh_0528",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بالفعل",
+      "target": "已经"
+    },
+    {
+      "id": "zh_0529",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "مؤخراً",
+      "target": "最近"
+    },
+    {
+      "id": "zh_0530",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بوضوح",
+      "target": "清楚地"
+    },
+    {
+      "id": "zh_0531",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "إذا راجعت يومياً فستتذكر بسهولة",
+      "target": "如果每天复习就会很容易记住"
+    },
+    {
+      "id": "zh_0532",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "التركيز أولاً ثم الاستراحة يجعل التعلم أمتع",
+      "target": "先专注再休息让学习更轻松"
+    },
+    {
+      "id": "zh_0383",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "واحد",
+      "target": "一"
+    },
+    {
+      "id": "zh_0384",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اثنان",
+      "target": "二"
+    },
+    {
+      "id": "zh_0385",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثلاثة",
+      "target": "三"
+    },
+    {
+      "id": "zh_0386",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أربعة",
+      "target": "四"
+    },
+    {
+      "id": "zh_0387",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "خمسة",
+      "target": "五"
+    },
+    {
+      "id": "zh_0388",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عشرة",
+      "target": "十"
+    },
+    {
+      "id": "zh_0389",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ساعة زمنية",
+      "target": "小时"
+    },
+    {
+      "id": "zh_0390",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دقيقة",
+      "target": "分钟"
+    },
+    {
+      "id": "zh_0391",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اليوم",
+      "target": "今天"
+    },
+    {
+      "id": "zh_0392",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "غداً",
+      "target": "明天"
+    },
+    {
+      "id": "zh_0443",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ستة",
+      "target": "六"
+    },
+    {
+      "id": "zh_0444",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سبعة",
+      "target": "七"
+    },
+    {
+      "id": "zh_0445",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثمانية",
+      "target": "八"
+    },
+    {
+      "id": "zh_0446",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تسعة",
+      "target": "九"
+    },
+    {
+      "id": "zh_0447",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مائة",
+      "target": "一百"
+    },
+    {
+      "id": "zh_0448",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أمس",
+      "target": "昨天"
+    },
+    {
+      "id": "zh_0449",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أسبوع",
+      "target": "星期"
+    },
+    {
+      "id": "zh_0450",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "شهر",
+      "target": "月份"
+    },
+    {
+      "id": "zh_0451",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سنة",
+      "target": "年份"
+    },
+    {
+      "id": "zh_0452",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "موعد",
+      "target": "时间"
+    },
+    {
+      "id": "zh_0503",
+      "lvl": "3",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ألف",
+      "target": "一千"
+    },
+    {
+      "id": "zh_0504",
+      "lvl": "3",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عشرة آلاف",
+      "target": "一万"
+    },
+    {
+      "id": "zh_0505",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "جدول زمني",
+      "target": "时间表"
+    },
+    {
+      "id": "zh_0506",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "إدارة الوقت",
+      "target": "时间管理"
+    },
+    {
+      "id": "zh_0507",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "في الموعد المحدد",
+      "target": "准时"
+    },
+    {
+      "id": "zh_0508",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تدريجياً",
+      "target": "逐步"
+    },
+    {
+      "id": "zh_0509",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ينظم الوقت",
+      "target": "安排时间"
+    },
+    {
+      "id": "zh_0510",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "يلتزم بالموعد",
+      "target": "按时完成"
+    },
+    {
+      "id": "zh_0511",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تخصيص وقت يومي للدراسة يحقق تقدماً ثابتاً",
+      "target": "每天安排固定时间学习能稳步进步"
+    },
+    {
+      "id": "zh_0512",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "خطوات صغيرة يومية تصنع فرقاً كبيراً",
+      "target": "每天一小步积累成大进步"
+    },
+    {
+      "id": "zh_0373",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب",
+      "target": "电脑"
+    },
+    {
+      "id": "zh_0374",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "هاتف",
+      "target": "手机"
+    },
+    {
+      "id": "zh_0375",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاشة",
+      "target": "屏幕"
+    },
+    {
+      "id": "zh_0376",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "لوحة مفاتيح",
+      "target": "键盘"
+    },
+    {
+      "id": "zh_0377",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "فأرة حاسوب",
+      "target": "鼠标"
+    },
+    {
+      "id": "zh_0378",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "طابعة",
+      "target": "打印机"
+    },
+    {
+      "id": "zh_0379",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ملف",
+      "target": "文件"
+    },
+    {
+      "id": "zh_0380",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "إنترنت",
+      "target": "网络"
+    },
+    {
+      "id": "zh_0381",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكتب",
+      "target": "办公室"
+    },
+    {
+      "id": "zh_0382",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ورقة",
+      "target": "纸"
+    },
+    {
+      "id": "zh_0433",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بريد إلكتروني",
+      "target": "电子邮件"
+    },
+    {
+      "id": "zh_0434",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كلمة مرور",
+      "target": "密码"
+    },
+    {
+      "id": "zh_0435",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تطبيق",
+      "target": "应用程序"
+    },
+    {
+      "id": "zh_0436",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مجلد",
+      "target": "文件夹"
+    },
+    {
+      "id": "zh_0437",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "اجتماع",
+      "target": "会议"
+    },
+    {
+      "id": "zh_0438",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تقرير",
+      "target": "报告"
+    },
+    {
+      "id": "zh_0439",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "خطة عمل",
+      "target": "计划"
+    },
+    {
+      "id": "zh_0440",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "نسخة احتياطية",
+      "target": "备份"
+    },
+    {
+      "id": "zh_0441",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تحديث",
+      "target": "更新"
+    },
+    {
+      "id": "zh_0442",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "اتصال لاسلكي",
+      "target": "无线网络"
+    },
+    {
+      "id": "zh_0493",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "قاعدة بيانات",
+      "target": "数据库"
+    },
+    {
+      "id": "zh_0494",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كفاءة العمل",
+      "target": "工作效率"
+    },
+    {
+      "id": "zh_0495",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "إعدادات النظام",
+      "target": "系统设置"
+    },
+    {
+      "id": "zh_0496",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "واجهة المستخدم",
+      "target": "用户界面"
+    },
+    {
+      "id": "zh_0497",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ينظم الملفات",
+      "target": "整理文件"
+    },
+    {
+      "id": "zh_0498",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "يتحقق من البيانات",
+      "target": "核对数据"
+    },
+    {
+      "id": "zh_0499",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "سريع الاستجابة",
+      "target": "响应迅速"
+    },
+    {
+      "id": "zh_0500",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "موثوق",
+      "target": "可靠"
+    },
+    {
+      "id": "zh_0501",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "احفظ نسخة احتياطية من ملفاتك بانتظام",
+      "target": "请定期备份重要文件"
+    },
+    {
+      "id": "zh_0502",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "الأدوات المنظمة ترفع كفاءة الإنجاز",
+      "target": "有序的工具能提高效率"
+    },
+    {
+      "id": "zh_0413",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مرحباً",
+      "target": "你好"
+    },
+    {
+      "id": "zh_0414",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً لك",
+      "target": "谢谢"
+    },
+    {
+      "id": "zh_0415",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عفواً أو لا شكر على واجب",
+      "target": "不客气"
+    },
+    {
+      "id": "zh_0416",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "من فضلك",
+      "target": "请"
+    },
+    {
+      "id": "zh_0417",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "آسف",
+      "target": "对不起"
+    },
+    {
+      "id": "zh_0418",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا بأس",
+      "target": "没关系"
+    },
+    {
+      "id": "zh_0419",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "إلى اللقاء",
+      "target": "再见"
+    },
+    {
+      "id": "zh_0420",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "صباح الخير",
+      "target": "早上好"
+    },
+    {
+      "id": "zh_0421",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تصبح على خير",
+      "target": "晚安"
+    },
+    {
+      "id": "zh_0422",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "حسناً",
+      "target": "好的"
+    },
+    {
+      "id": "zh_0473",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تفضل بالدخول",
+      "target": "请进"
+    },
+    {
+      "id": "zh_0474",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أهلاً بك",
+      "target": "欢迎"
+    },
+    {
+      "id": "zh_0475",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك مساعدتي",
+      "target": "请问你能帮我吗"
+    },
+    {
+      "id": "zh_0476",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تحدث ببطء من فضلك",
+      "target": "请说慢一点"
+    },
+    {
+      "id": "zh_0477",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أراك غداً",
+      "target": "明天见"
+    },
+    {
+      "id": "zh_0478",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عمل رائع",
+      "target": "做得好"
+    },
+    {
+      "id": "zh_0479",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالتوفيق",
+      "target": "祝你好运"
+    },
+    {
+      "id": "zh_0480",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عذراً على الإزعاج",
+      "target": "不好意思打扰了"
+    },
+    {
+      "id": "zh_0481",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا موافق",
+      "target": "我同意"
+    },
+    {
+      "id": "zh_0482",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً على المساعدة",
+      "target": "谢谢你的帮助"
+    },
+    {
+      "id": "zh_0533",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أشكرك جزيل الشكر على وقتك",
+      "target": "非常感谢你的时间"
+    },
+    {
+      "id": "zh_0534",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل لي بسؤال لو سمحت",
+      "target": "请问我可以问一个问题吗"
+    },
+    {
+      "id": "zh_0535",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "يسعدني جداً التعاون معك",
+      "target": "很高兴和你一起合作"
+    },
+    {
+      "id": "zh_0536",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أقدّر ملاحظاتك المفيدة",
+      "target": "感谢你宝贵的建议"
+    },
+    {
+      "id": "zh_0537",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "خذ وقتك ولا تتعجل",
+      "target": "不着急慢慢来"
+    },
+    {
+      "id": "zh_0538",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أتمنى لك يوماً مليئاً بالنجاح",
+      "target": "祝你今天顺利愉快"
+    },
+    {
+      "id": "zh_0539",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لنبدأ معاً خطوة بخطوة",
+      "target": "我们一步一步开始吧"
+    },
+    {
+      "id": "zh_0540",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شرحك واضح ومفيد للغاية",
+      "target": "你的讲解非常清楚有帮助"
+    },
+    {
+      "id": "zh_0541",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "سأكون ممتناً لو أعدت هذه النقطة",
+      "target": "如果能再讲一遍我将非常感激"
+    },
+    {
+      "id": "zh_0542",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "إلى لقاء قريب إن شاء الله",
+      "target": "期待下次再见"
+    },
+    {
+      "id": "zh_0363",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مدرسة",
+      "target": "学校"
+    },
+    {
+      "id": "zh_0364",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "صف دراسي",
+      "target": "教室"
+    },
+    {
+      "id": "zh_0365",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "معلم",
+      "target": "老师"
+    },
+    {
+      "id": "zh_0366",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "طالب",
+      "target": "学生"
+    },
+    {
+      "id": "zh_0367",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "كتاب",
+      "target": "书"
+    },
+    {
+      "id": "zh_0368",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "دفتر",
+      "target": "笔记本"
+    },
+    {
+      "id": "zh_0369",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم حبر",
+      "target": "钢笔"
+    },
+    {
+      "id": "zh_0370",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم رصاص",
+      "target": "铅笔"
+    },
+    {
+      "id": "zh_0371",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "ممحاة",
+      "target": "橡皮"
+    },
+    {
+      "id": "zh_0372",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "حقيبة مدرسية",
+      "target": "书包"
+    },
+    {
+      "id": "zh_0423",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "درس",
+      "target": "课文"
+    },
+    {
+      "id": "zh_0424",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "واجب منزلي",
+      "target": "作业"
+    },
+    {
+      "id": "zh_0425",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "امتحان",
+      "target": "考试"
+    },
+    {
+      "id": "zh_0426",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مكتبة",
+      "target": "图书馆"
+    },
+    {
+      "id": "zh_0427",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "قاموس",
+      "target": "词典"
+    },
+    {
+      "id": "zh_0428",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "سبورة",
+      "target": "黑板"
+    },
+    {
+      "id": "zh_0429",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مسطرة",
+      "target": "尺子"
+    },
+    {
+      "id": "zh_0430",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مادة دراسية",
+      "target": "科目"
+    },
+    {
+      "id": "zh_0431",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "فصل دراسي",
+      "target": "学期"
+    },
+    {
+      "id": "zh_0432",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "زميل دراسة",
+      "target": "同学"
+    },
+    {
+      "id": "zh_0483",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "منهج دراسي",
+      "target": "课程"
+    },
+    {
+      "id": "zh_0484",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مهارة التعلم",
+      "target": "学习能力"
+    },
+    {
+      "id": "zh_0485",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "ملاحظة دراسية",
+      "target": "笔记"
+    },
+    {
+      "id": "zh_0486",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "ملخص الدرس",
+      "target": "总结"
+    },
+    {
+      "id": "zh_0487",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "school",
+      "ar": "يدون الملاحظات",
+      "target": "记笔记"
+    },
+    {
+      "id": "zh_0488",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "school",
+      "ar": "يلخص المحتوى",
+      "target": "整理重点"
+    },
+    {
+      "id": "zh_0489",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "study",
+      "sub": "school",
+      "ar": "منظم",
+      "target": "有条理"
+    },
+    {
+      "id": "zh_0490",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "study",
+      "sub": "school",
+      "ar": "واضح ومفهوم",
+      "target": "清晰易懂"
+    },
+    {
+      "id": "zh_0491",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "school",
+      "ar": "المراجعة المنتظمة تقوي الذاكرة",
+      "target": "定期复习能巩固记忆"
+    },
+    {
+      "id": "zh_0492",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "school",
+      "ar": "أنهيت قراءة الفصل الدراسي اليوم",
+      "target": "我今天读完了这一章"
+    },
+    {
+      "id": "zh_0553",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "قطة",
+      "target": "猫"
+    },
+    {
+      "id": "zh_0554",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "كلب",
+      "target": "狗"
+    },
+    {
+      "id": "zh_0555",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "طائر",
+      "target": "鸟"
+    },
+    {
+      "id": "zh_0556",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حصان",
+      "target": "马"
+    },
+    {
+      "id": "zh_0557",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "خروف",
+      "target": "羊"
+    },
+    {
+      "id": "zh_0558",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بقرة",
+      "target": "牛"
+    },
+    {
+      "id": "zh_0559",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "شجرة",
+      "target": "树"
+    },
+    {
+      "id": "zh_0560",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "زهرة",
+      "target": "花"
+    },
+    {
+      "id": "zh_0561",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "عشب",
+      "target": "草"
+    },
+    {
+      "id": "zh_0562",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "ورقة شجر",
+      "target": "树叶"
+    },
+    {
+      "id": "zh_0613",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أسد",
+      "target": "狮子"
+    },
+    {
+      "id": "zh_0614",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نمر",
+      "target": "老虎"
+    },
+    {
+      "id": "zh_0615",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فيل",
+      "target": "大象"
+    },
+    {
+      "id": "zh_0616",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أرنب",
+      "target": "兔子"
+    },
+    {
+      "id": "zh_0617",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نحلة",
+      "target": "蜜蜂"
+    },
+    {
+      "id": "zh_0618",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فراشة",
+      "target": "蝴蝶"
+    },
+    {
+      "id": "zh_0619",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غصن شجرة",
+      "target": "树枝"
+    },
+    {
+      "id": "zh_0620",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جذر النبات",
+      "target": "树根"
+    },
+    {
+      "id": "zh_0621",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بذرة",
+      "target": "种子"
+    },
+    {
+      "id": "zh_0622",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نخلة",
+      "target": "棕榈树"
+    },
+    {
+      "id": "zh_0673",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غزال",
+      "target": "鹿"
+    },
+    {
+      "id": "zh_0674",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بومة",
+      "target": "猫头鹰"
+    },
+    {
+      "id": "zh_0675",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نباتات خضراء",
+      "target": "绿色植物"
+    },
+    {
+      "id": "zh_0676",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غابة مطيرة",
+      "target": "雨林"
+    },
+    {
+      "id": "zh_0677",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حياة برية",
+      "target": "野生动物"
+    },
+    {
+      "id": "zh_0678",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "يزرع الأشجار",
+      "target": "植树"
+    },
+    {
+      "id": "zh_0679",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "يرعى الحيوانات",
+      "target": "照顾动物"
+    },
+    {
+      "id": "zh_0680",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نادر",
+      "target": "珍稀"
+    },
+    {
+      "id": "zh_0681",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "الأشجار تنقي الهواء وتجمل المدينة",
+      "target": "树木能净化空气并美化城市"
+    },
+    {
+      "id": "zh_0682",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "الطيور تغرد فوق الأغصان في الصباح",
+      "target": "早晨鸟儿在树枝上歌唱"
+    },
+    {
+      "id": "zh_0573",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مدينة",
+      "target": "城市"
+    },
+    {
+      "id": "zh_0574",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "طريق",
+      "target": "路"
+    },
+    {
+      "id": "zh_0575",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شارع",
+      "target": "街道"
+    },
+    {
+      "id": "zh_0576",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جسر",
+      "target": "桥"
+    },
+    {
+      "id": "zh_0577",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حديقة عامة",
+      "target": "公园"
+    },
+    {
+      "id": "zh_0578",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يسار",
+      "target": "左边"
+    },
+    {
+      "id": "zh_0579",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يمين",
+      "target": "右边"
+    },
+    {
+      "id": "zh_0580",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "أمام",
+      "target": "前面"
+    },
+    {
+      "id": "zh_0581",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "خلف",
+      "target": "后面"
+    },
+    {
+      "id": "zh_0582",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "خريطة",
+      "target": "地图"
+    },
+    {
+      "id": "zh_0633",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شمال",
+      "target": "北方"
+    },
+    {
+      "id": "zh_0634",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جنوب",
+      "target": "南方"
+    },
+    {
+      "id": "zh_0635",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شرق",
+      "target": "东方"
+    },
+    {
+      "id": "zh_0636",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "غرب",
+      "target": "西方"
+    },
+    {
+      "id": "zh_0637",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "تقاطع طرق",
+      "target": "十字路口"
+    },
+    {
+      "id": "zh_0638",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "إشارة مرور",
+      "target": "红绿灯"
+    },
+    {
+      "id": "zh_0639",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مبنى",
+      "target": "建筑物"
+    },
+    {
+      "id": "zh_0640",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ساحة عامة",
+      "target": "广场"
+    },
+    {
+      "id": "zh_0641",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متحف",
+      "target": "博物馆"
+    },
+    {
+      "id": "zh_0642",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "عنوان",
+      "target": "地址"
+    },
+    {
+      "id": "zh_0693",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "وسط المدينة",
+      "target": "市中心"
+    },
+    {
+      "id": "zh_0694",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "رصيف المشاة",
+      "target": "人行道"
+    },
+    {
+      "id": "zh_0695",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "موقف حافلات",
+      "target": "公交车站"
+    },
+    {
+      "id": "zh_0696",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مسافة",
+      "target": "距离"
+    },
+    {
+      "id": "zh_0697",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يتجه مباشرة",
+      "target": "直走"
+    },
+    {
+      "id": "zh_0698",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ينعطف يساراً",
+      "target": "向左转"
+    },
+    {
+      "id": "zh_0699",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قريب",
+      "target": "附近"
+    },
+    {
+      "id": "zh_0700",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "بعيد",
+      "target": "遥远"
+    },
+    {
+      "id": "zh_0701",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "سر مباشرة ثم انعطف يميناً عند التقاطع",
+      "target": "一直往前走然后在路口向右转"
+    },
+    {
+      "id": "zh_0702",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "المكتبة قريبة جداً من الحديقة العامة",
+      "target": "图书馆就在公园旁边"
+    },
+    {
+      "id": "zh_0583",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب",
+      "target": "医生"
+    },
+    {
+      "id": "zh_0584",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ممرض",
+      "target": "护士"
+    },
+    {
+      "id": "zh_0585",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس",
+      "target": "工程师"
+    },
+    {
+      "id": "zh_0586",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طباخ",
+      "target": "厨师"
+    },
+    {
+      "id": "zh_0587",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سائق",
+      "target": "司机"
+    },
+    {
+      "id": "zh_0588",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة القدم",
+      "target": "足球"
+    },
+    {
+      "id": "zh_0589",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة السلة",
+      "target": "篮球"
+    },
+    {
+      "id": "zh_0590",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباحة",
+      "target": "游泳"
+    },
+    {
+      "id": "zh_0591",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "جري",
+      "target": "跑步"
+    },
+    {
+      "id": "zh_0592",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رياضة",
+      "target": "体育运动"
+    },
+    {
+      "id": "zh_0643",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مبرمج",
+      "target": "程序员"
+    },
+    {
+      "id": "zh_0644",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مترجم",
+      "target": "翻译"
+    },
+    {
+      "id": "zh_0645",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "عالم",
+      "target": "科学家"
+    },
+    {
+      "id": "zh_0646",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صحفي",
+      "target": "记者"
+    },
+    {
+      "id": "zh_0647",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مزارع",
+      "target": "农民"
+    },
+    {
+      "id": "zh_0648",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تنس الطاولة",
+      "target": "乒乓球"
+    },
+    {
+      "id": "zh_0649",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة التنس",
+      "target": "网球"
+    },
+    {
+      "id": "zh_0650",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تسلق الجبال",
+      "target": "爬山"
+    },
+    {
+      "id": "zh_0651",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مباراة",
+      "target": "比赛"
+    },
+    {
+      "id": "zh_0652",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "فريق",
+      "target": "团队"
+    },
+    {
+      "id": "zh_0703",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهنة",
+      "target": "职业"
+    },
+    {
+      "id": "zh_0704",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "خبرة عملية",
+      "target": "工作经验"
+    },
+    {
+      "id": "zh_0705",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "لياقة بدنية",
+      "target": "体能"
+    },
+    {
+      "id": "zh_0706",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "روح رياضية",
+      "target": "体育精神"
+    },
+    {
+      "id": "zh_0707",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "يتدرب بانتظام",
+      "target": "坚持训练"
+    },
+    {
+      "id": "zh_0708",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "يتعاون مع الفريق",
+      "target": "团队合作"
+    },
+    {
+      "id": "zh_0709",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "محترف",
+      "target": "专业"
+    },
+    {
+      "id": "zh_0710",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "نشيط",
+      "target": "充满活力"
+    },
+    {
+      "id": "zh_0711",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "العمل الجماعي يساعدنا على إنجاز المهام بسرعة",
+      "target": "团队合作帮助我们更快完成任务"
+    },
+    {
+      "id": "zh_0712",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "الرياضة المنتظمة تقوي الجسم والعقل",
+      "target": "规律运动能强健体魄和精神"
+    },
+    {
+      "id": "zh_0593",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "متجر",
+      "target": "商店"
+    },
+    {
+      "id": "zh_0594",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "سوق",
+      "target": "市场"
+    },
+    {
+      "id": "zh_0595",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "سعر",
+      "target": "价格"
+    },
+    {
+      "id": "zh_0596",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نقود",
+      "target": "钱"
+    },
+    {
+      "id": "zh_0597",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خشب",
+      "target": "木头"
+    },
+    {
+      "id": "zh_0598",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "معدن",
+      "target": "金属"
+    },
+    {
+      "id": "zh_0599",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زجاج",
+      "target": "玻璃"
+    },
+    {
+      "id": "zh_0600",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بلاستيك",
+      "target": "塑料"
+    },
+    {
+      "id": "zh_0601",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قطن",
+      "target": "棉花"
+    },
+    {
+      "id": "zh_0602",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجر",
+      "target": "石头"
+    },
+    {
+      "id": "zh_0653",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "سوبرماركت",
+      "target": "超市"
+    },
+    {
+      "id": "zh_0654",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صيدلية",
+      "target": "药店"
+    },
+    {
+      "id": "zh_0655",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "مخبز",
+      "target": "面包店"
+    },
+    {
+      "id": "zh_0656",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فاتورة شراء",
+      "target": "收据"
+    },
+    {
+      "id": "zh_0657",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "تخفيض",
+      "target": "折扣"
+    },
+    {
+      "id": "zh_0658",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حرير",
+      "target": "丝绸"
+    },
+    {
+      "id": "zh_0659",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صوف",
+      "target": "羊毛"
+    },
+    {
+      "id": "zh_0660",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جلد طبيعي",
+      "target": "皮革"
+    },
+    {
+      "id": "zh_0661",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خزف",
+      "target": "陶瓷"
+    },
+    {
+      "id": "zh_0662",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ورق مقوى",
+      "target": "纸板"
+    },
+    {
+      "id": "zh_0713",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جودة عالية",
+      "target": "高质量"
+    },
+    {
+      "id": "zh_0714",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "مواد صديقة للبيئة",
+      "target": "环保材料"
+    },
+    {
+      "id": "zh_0715",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زبون",
+      "target": "顾客"
+    },
+    {
+      "id": "zh_0716",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خدمة العملاء",
+      "target": "客户服务"
+    },
+    {
+      "id": "zh_0717",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "يشتري حاجياته",
+      "target": "购物"
+    },
+    {
+      "id": "zh_0718",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "يدفع الثمن",
+      "target": "付款"
+    },
+    {
+      "id": "zh_0719",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "متين",
+      "target": "结实耐用"
+    },
+    {
+      "id": "zh_0720",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "معقول السعر",
+      "target": "价格合理"
+    },
+    {
+      "id": "zh_0721",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "كم سعر هذا المنتج من فضلك",
+      "target": "请问这个商品多少钱"
+    },
+    {
+      "id": "zh_0722",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نفضل استخدام المواد القابلة لإعادة التدوير",
+      "target": "我们提倡使用可回收材料"
+    },
+    {
+      "id": "zh_0543",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شمس",
+      "target": "太阳"
+    },
+    {
+      "id": "zh_0544",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قمر",
+      "target": "月亮"
+    },
+    {
+      "id": "zh_0545",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سماء",
+      "target": "天空"
+    },
+    {
+      "id": "zh_0546",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سحابة",
+      "target": "云"
+    },
+    {
+      "id": "zh_0547",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مطر",
+      "target": "雨"
+    },
+    {
+      "id": "zh_0548",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رياح",
+      "target": "风"
+    },
+    {
+      "id": "zh_0549",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ثلج",
+      "target": "雪"
+    },
+    {
+      "id": "zh_0550",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جبل",
+      "target": "山"
+    },
+    {
+      "id": "zh_0551",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نهر",
+      "target": "河"
+    },
+    {
+      "id": "zh_0552",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحر",
+      "target": "大海"
+    },
+    {
+      "id": "zh_0603",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "طقس",
+      "target": "天气"
+    },
+    {
+      "id": "zh_0604",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "درجة الحرارة",
+      "target": "温度"
+    },
+    {
+      "id": "zh_0605",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "غابة",
+      "target": "森林"
+    },
+    {
+      "id": "zh_0606",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحيرة",
+      "target": "湖泊"
+    },
+    {
+      "id": "zh_0607",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جزيرة",
+      "target": "岛屿"
+    },
+    {
+      "id": "zh_0608",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "صحراء",
+      "target": "沙漠"
+    },
+    {
+      "id": "zh_0609",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قوس قزح",
+      "target": "彩虹"
+    },
+    {
+      "id": "zh_0610",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ضباب",
+      "target": "雾"
+    },
+    {
+      "id": "zh_0611",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مشمس",
+      "target": "晴朗"
+    },
+    {
+      "id": "zh_0612",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "غائم",
+      "target": "多云"
+    },
+    {
+      "id": "zh_0663",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مناخ",
+      "target": "气候"
+    },
+    {
+      "id": "zh_0664",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نشرة جوية",
+      "target": "天气预报"
+    },
+    {
+      "id": "zh_0665",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نسيم عليل",
+      "target": "微风"
+    },
+    {
+      "id": "zh_0666",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رطوبة الجو",
+      "target": "湿度"
+    },
+    {
+      "id": "zh_0667",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "معتدل",
+      "target": "温和"
+    },
+    {
+      "id": "zh_0668",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رطب",
+      "target": "潮湿"
+    },
+    {
+      "id": "zh_0669",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "تشرق الشمس",
+      "target": "太阳升起"
+    },
+    {
+      "id": "zh_0670",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "يهطل المطر",
+      "target": "下雨"
+    },
+    {
+      "id": "zh_0671",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "الطقس اليوم مشمس ومناسب للمشي",
+      "target": "今天天气晴朗适合散步"
+    },
+    {
+      "id": "zh_0672",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "حماية البيئة مسؤولية الجميع",
+      "target": "保护环境是每个人的责任"
+    },
+    {
+      "id": "zh_0563",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة",
+      "target": "汽车"
+    },
+    {
+      "id": "zh_0564",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حافلة",
+      "target": "公共汽车"
+    },
+    {
+      "id": "zh_0565",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار",
+      "target": "火车"
+    },
+    {
+      "id": "zh_0566",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طائرة",
+      "target": "飞机"
+    },
+    {
+      "id": "zh_0567",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "دراجة هوائية",
+      "target": "自行车"
+    },
+    {
+      "id": "zh_0568",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفينة",
+      "target": "船"
+    },
+    {
+      "id": "zh_0569",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مطار",
+      "target": "机场"
+    },
+    {
+      "id": "zh_0570",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة قطار",
+      "target": "火车站"
+    },
+    {
+      "id": "zh_0571",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "تذكرة",
+      "target": "票"
+    },
+    {
+      "id": "zh_0572",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حقيبة سفر",
+      "target": "行李箱"
+    },
+    {
+      "id": "zh_0623",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مترو الأنفاق",
+      "target": "地铁"
+    },
+    {
+      "id": "zh_0624",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة أجرة",
+      "target": "出租车"
+    },
+    {
+      "id": "zh_0625",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "جواز سفر",
+      "target": "护照"
+    },
+    {
+      "id": "zh_0626",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "نزل إقامة",
+      "target": "宾馆"
+    },
+    {
+      "id": "zh_0627",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفر",
+      "target": "旅行"
+    },
+    {
+      "id": "zh_0628",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سائح",
+      "target": "游客"
+    },
+    {
+      "id": "zh_0629",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ميناء",
+      "target": "港口"
+    },
+    {
+      "id": "zh_0630",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "رحلة جوية",
+      "target": "航班"
+    },
+    {
+      "id": "zh_0631",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ينطلق",
+      "target": "出发"
+    },
+    {
+      "id": "zh_0632",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "يصل",
+      "target": "到达"
+    },
+    {
+      "id": "zh_0683",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مواصلات عامة",
+      "target": "公共交通"
+    },
+    {
+      "id": "zh_0684",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار فائق السرعة",
+      "target": "高铁"
+    },
+    {
+      "id": "zh_0685",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حجز تذكرة",
+      "target": "预订车票"
+    },
+    {
+      "id": "zh_0686",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "بوابة الصعود",
+      "target": "登机口"
+    },
+    {
+      "id": "zh_0687",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "يبدل المواصلات",
+      "target": "换乘"
+    },
+    {
+      "id": "zh_0688",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "يستكشف مكاناً",
+      "target": "探索"
+    },
+    {
+      "id": "zh_0689",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سريع ومريح",
+      "target": "快捷舒适"
+    },
+    {
+      "id": "zh_0690",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "آمن",
+      "target": "安全"
+    },
+    {
+      "id": "zh_0691",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "من فضلك أين تقع محطة المترو القريبة",
+      "target": "请问最近的地铁站在哪里"
+    },
+    {
+      "id": "zh_0692",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "السفر يوسع الآفاق ويعلمنا ثقافات جديدة",
+      "target": "旅行能开阔眼界并了解新文化"
+    }
+  ]
+}

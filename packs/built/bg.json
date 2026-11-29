@@ -1,0 +1,6514 @@
+{
+  "lang": "bg",
+  "generated_at_utc": "2026-11-29T06:56:42Z",
+  "count": 723,
+  "items": [
+    {
+      "id": "bg_0051",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ثلاجة",
+      "target": "хладилник"
+    },
+    {
+      "id": "bg_0052",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة ملابس",
+      "target": "пералня"
+    },
+    {
+      "id": "bg_0053",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة صحون",
+      "target": "миялна машина"
+    },
+    {
+      "id": "bg_0054",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن",
+      "target": "фурна"
+    },
+    {
+      "id": "bg_0055",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "موقد طهي",
+      "target": "котлон"
+    },
+    {
+      "id": "bg_0056",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "تلفاز",
+      "target": "телевизор"
+    },
+    {
+      "id": "bg_0057",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكواة",
+      "target": "ютия"
+    },
+    {
+      "id": "bg_0058",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكنسة كهربائية",
+      "target": "прахосмукачка"
+    },
+    {
+      "id": "bg_0059",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكيف هواء",
+      "target": "климатик"
+    },
+    {
+      "id": "bg_0060",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مروحة",
+      "target": "вентилатор"
+    },
+    {
+      "id": "bg_0116",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن ميكروويف",
+      "target": "микровълнова фурна"
+    },
+    {
+      "id": "bg_0117",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غلاية ماء كهربائية",
+      "target": "електрическа кана"
+    },
+    {
+      "id": "bg_0118",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "خلاط كهربائي",
+      "target": "блендер"
+    },
+    {
+      "id": "bg_0119",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محمصة خبز",
+      "target": "тостер"
+    },
+    {
+      "id": "bg_0120",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف شعر",
+      "target": "сешоар"
+    },
+    {
+      "id": "bg_0121",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ماكينة قهوة",
+      "target": "кафемашина"
+    },
+    {
+      "id": "bg_0122",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "جهاز تحكم عن بعد",
+      "target": "дистанционно управление"
+    },
+    {
+      "id": "bg_0123",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مقبس كهرباء",
+      "target": "контакт"
+    },
+    {
+      "id": "bg_0124",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مصباح كهربائي",
+      "target": "крушка"
+    },
+    {
+      "id": "bg_0169",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "شفاط المطبخ",
+      "target": "аспиратор"
+    },
+    {
+      "id": "bg_0170",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف ملابس",
+      "target": "сушилня за дрехи"
+    },
+    {
+      "id": "bg_0171",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجمّد طعام",
+      "target": "фризер"
+    },
+    {
+      "id": "bg_0172",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "جهاز تنقية الهواء",
+      "target": "пречиствател за въздух"
+    },
+    {
+      "id": "bg_0173",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "سخان ماء",
+      "target": "бойлер"
+    },
+    {
+      "id": "bg_0174",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "سلك توصيل كهربائي",
+      "target": "разклонител"
+    },
+    {
+      "id": "bg_0175",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مفتاح الكهرباء",
+      "target": "ключ за лампа"
+    },
+    {
+      "id": "bg_0021",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حمّام",
+      "target": "баня"
+    },
+    {
+      "id": "bg_0022",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون",
+      "target": "сапун"
+    },
+    {
+      "id": "bg_0023",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "منشفة",
+      "target": "кърпа"
+    },
+    {
+      "id": "bg_0024",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة أسنان",
+      "target": "четка за зъби"
+    },
+    {
+      "id": "bg_0025",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "معجون أسنان",
+      "target": "паста за зъби"
+    },
+    {
+      "id": "bg_0026",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "شامبو",
+      "target": "шампоан"
+    },
+    {
+      "id": "bg_0027",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مرآة",
+      "target": "огледало"
+    },
+    {
+      "id": "bg_0028",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مغسلة",
+      "target": "мивка"
+    },
+    {
+      "id": "bg_0029",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صنبور ماء",
+      "target": "кран за вода"
+    },
+    {
+      "id": "bg_0030",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "دُش الاستحمام",
+      "target": "душ"
+    },
+    {
+      "id": "bg_0089",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مشط",
+      "target": "гребен"
+    },
+    {
+      "id": "bg_0090",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "إسفنجة الاستحمام",
+      "target": "гъба за баня"
+    },
+    {
+      "id": "bg_0091",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حوض الاستحمام",
+      "target": "вана"
+    },
+    {
+      "id": "bg_0092",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ورق المرحاض",
+      "target": "тоалетна хартия"
+    },
+    {
+      "id": "bg_0093",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رداء الحمام",
+      "target": "халат за баня"
+    },
+    {
+      "id": "bg_0094",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون سائل",
+      "target": "течен сапун"
+    },
+    {
+      "id": "bg_0095",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سجادة الحمام",
+      "target": "постелка за баня"
+    },
+    {
+      "id": "bg_0096",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سلة الغسيل",
+      "target": "кош за пране"
+    },
+    {
+      "id": "bg_0097",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "كريم مرطب",
+      "target": "хидратиращ крем"
+    },
+    {
+      "id": "bg_0148",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "بلسم الشعر",
+      "target": "балсам за коса"
+    },
+    {
+      "id": "bg_0149",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "خيط تنظيف الأسنان",
+      "target": "конец за зъби"
+    },
+    {
+      "id": "bg_0150",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مقص الأظافر",
+      "target": "нокторезачка"
+    },
+    {
+      "id": "bg_0151",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رف الحمام",
+      "target": "рафт за баня"
+    },
+    {
+      "id": "bg_0152",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مصرف المياه",
+      "target": "сифон"
+    },
+    {
+      "id": "bg_0153",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حامل الصابون",
+      "target": "сапунерка"
+    },
+    {
+      "id": "bg_0154",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "يغسل يديه",
+      "target": "мия си ръцете"
+    },
+    {
+      "id": "bg_0031",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غرفة النوم",
+      "target": "спалня"
+    },
+    {
+      "id": "bg_0032",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير",
+      "target": "легло"
+    },
+    {
+      "id": "bg_0033",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة",
+      "target": "възглавница"
+    },
+    {
+      "id": "bg_0034",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "بطانية",
+      "target": "одеяло"
+    },
+    {
+      "id": "bg_0035",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ملاءة سرير",
+      "target": "чаршаф"
+    },
+    {
+      "id": "bg_0036",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة ملابس",
+      "target": "гардероб"
+    },
+    {
+      "id": "bg_0037",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مصباح ليلي",
+      "target": "нощна лампа"
+    },
+    {
+      "id": "bg_0038",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ساعة منبهة",
+      "target": "будилник"
+    },
+    {
+      "id": "bg_0039",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ستارة",
+      "target": "перде"
+    },
+    {
+      "id": "bg_0040",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "نوم",
+      "target": "сън"
+    },
+    {
+      "id": "bg_0098",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة جانب السرير",
+      "target": "нощно шкафче"
+    },
+    {
+      "id": "bg_0099",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء الوسادة",
+      "target": "калъфка за възглавница"
+    },
+    {
+      "id": "bg_0100",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مرتبة السرير",
+      "target": "матрак"
+    },
+    {
+      "id": "bg_0101",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "علاقة ملابس",
+      "target": "закачалка"
+    },
+    {
+      "id": "bg_0102",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "درج",
+      "target": "чекмедже"
+    },
+    {
+      "id": "bg_0103",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء السرير",
+      "target": "кувертюра"
+    },
+    {
+      "id": "bg_0104",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة أدراج",
+      "target": "скрин"
+    },
+    {
+      "id": "bg_0105",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مهد طفل",
+      "target": "бебешко креватче"
+    },
+    {
+      "id": "bg_0106",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف",
+      "target": "юрган"
+    },
+    {
+      "id": "bg_0155",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طقم أغطية سرير",
+      "target": "спално бельо"
+    },
+    {
+      "id": "bg_0156",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير بطابقين",
+      "target": "двуетажно легло"
+    },
+    {
+      "id": "bg_0157",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة طبية",
+      "target": "ортопедична възглавница"
+    },
+    {
+      "id": "bg_0158",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لوح رأس السرير",
+      "target": "табла на легло"
+    },
+    {
+      "id": "bg_0159",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "قيلولة",
+      "target": "следобеден сън"
+    },
+    {
+      "id": "bg_0160",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "يرتب السرير",
+      "target": "оправям леглото"
+    },
+    {
+      "id": "bg_0161",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "يستيقظ مبكراً",
+      "target": "събуждам се рано"
+    },
+    {
+      "id": "bg_0001",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أحمر",
+      "target": "червен"
+    },
+    {
+      "id": "bg_0002",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق",
+      "target": "син"
+    },
+    {
+      "id": "bg_0003",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أخضر",
+      "target": "зелен"
+    },
+    {
+      "id": "bg_0004",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أصفر",
+      "target": "жълт"
+    },
+    {
+      "id": "bg_0005",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أبيض",
+      "target": "бял"
+    },
+    {
+      "id": "bg_0006",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أسود",
+      "target": "черен"
+    },
+    {
+      "id": "bg_0007",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "برتقالي",
+      "target": "оранжев"
+    },
+    {
+      "id": "bg_0008",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بني",
+      "target": "кафяв"
+    },
+    {
+      "id": "bg_0009",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "وردي",
+      "target": "розов"
+    },
+    {
+      "id": "bg_0010",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "لون",
+      "target": "цвят"
+    },
+    {
+      "id": "bg_0071",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "رمادي",
+      "target": "сив"
+    },
+    {
+      "id": "bg_0072",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بنفسجي",
+      "target": "лилав"
+    },
+    {
+      "id": "bg_0073",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق سماوي",
+      "target": "небесносин"
+    },
+    {
+      "id": "bg_0074",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بيج",
+      "target": "бежов"
+    },
+    {
+      "id": "bg_0075",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فيروزي",
+      "target": "тюркоазен"
+    },
+    {
+      "id": "bg_0076",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "ذهبي",
+      "target": "златен"
+    },
+    {
+      "id": "bg_0077",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فضي",
+      "target": "сребърен"
+    },
+    {
+      "id": "bg_0078",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فاتح اللون",
+      "target": "светъл"
+    },
+    {
+      "id": "bg_0079",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "داكن اللون",
+      "target": "тъмен"
+    },
+    {
+      "id": "bg_0134",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عنابي",
+      "target": "бордо"
+    },
+    {
+      "id": "bg_0135",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أرجواني فاتح",
+      "target": "светлолилав"
+    },
+    {
+      "id": "bg_0136",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زيتوني",
+      "target": "маслинен"
+    },
+    {
+      "id": "bg_0137",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "كريمي",
+      "target": "кремав"
+    },
+    {
+      "id": "bg_0138",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "شفاف",
+      "target": "прозрачен"
+    },
+    {
+      "id": "bg_0139",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زاهي الألوان",
+      "target": "ярък"
+    },
+    {
+      "id": "bg_0140",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "باهت اللون",
+      "target": "блед"
+    },
+    {
+      "id": "bg_0061",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "حديقة",
+      "target": "градина"
+    },
+    {
+      "id": "bg_0062",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مكنسة يدوية",
+      "target": "метла"
+    },
+    {
+      "id": "bg_0063",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "دلو",
+      "target": "кофа"
+    },
+    {
+      "id": "bg_0064",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة المهملات",
+      "target": "кошче за боклук"
+    },
+    {
+      "id": "bg_0065",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ممسحة أرضيات",
+      "target": "моп за под"
+    },
+    {
+      "id": "bg_0066",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "قطعة قماش للتنظيف",
+      "target": "кърпа за почистване"
+    },
+    {
+      "id": "bg_0067",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مسحوق غسيل",
+      "target": "прах за пране"
+    },
+    {
+      "id": "bg_0068",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "أصيص زهور",
+      "target": "саксия"
+    },
+    {
+      "id": "bg_0069",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "خرطوم ماء",
+      "target": "маркуч"
+    },
+    {
+      "id": "bg_0070",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "نظيف",
+      "target": "чист"
+    },
+    {
+      "id": "bg_0125",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرود غبار",
+      "target": "лопатка за смет"
+    },
+    {
+      "id": "bg_0126",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "كيس قمامة",
+      "target": "чувал за боклук"
+    },
+    {
+      "id": "bg_0127",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "إسفنجة جلي",
+      "target": "гъба за съдове"
+    },
+    {
+      "id": "bg_0128",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "إبريق سقي النباتات",
+      "target": "лейка"
+    },
+    {
+      "id": "bg_0129",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرفة حديقة",
+      "target": "лопата"
+    },
+    {
+      "id": "bg_0130",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشط حديقة",
+      "target": "гребло"
+    },
+    {
+      "id": "bg_0131",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عشب الحديقة",
+      "target": "морава"
+    },
+    {
+      "id": "bg_0132",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سياج الحديقة",
+      "target": "ограда"
+    },
+    {
+      "id": "bg_0133",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "قفازات تنظيف",
+      "target": "ръкавици за почистване"
+    },
+    {
+      "id": "bg_0176",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "جزازة العشب",
+      "target": "косачка за трева"
+    },
+    {
+      "id": "bg_0177",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقص تقليم الأشجار",
+      "target": "градинарска ножица"
+    },
+    {
+      "id": "bg_0178",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عربة حديقة يدوية",
+      "target": "ръчна количка"
+    },
+    {
+      "id": "bg_0179",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سماد طبيعي",
+      "target": "естествен тор"
+    },
+    {
+      "id": "bg_0180",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منظف الزجاج",
+      "target": "препарат за прозорци"
+    },
+    {
+      "id": "bg_0181",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ينفض الغبار",
+      "target": "бърша прах"
+    },
+    {
+      "id": "bg_0182",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "يسقي الزهور",
+      "target": "поливам цветята"
+    },
+    {
+      "id": "bg_0011",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مطبخ",
+      "target": "кухня"
+    },
+    {
+      "id": "bg_0012",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "طبق",
+      "target": "чиния"
+    },
+    {
+      "id": "bg_0013",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كوب",
+      "target": "чаша"
+    },
+    {
+      "id": "bg_0014",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة",
+      "target": "лъжица"
+    },
+    {
+      "id": "bg_0015",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوكة",
+      "target": "вилица"
+    },
+    {
+      "id": "bg_0016",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سكين المطبخ",
+      "target": "нож"
+    },
+    {
+      "id": "bg_0017",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "قدر",
+      "target": "тенджера"
+    },
+    {
+      "id": "bg_0018",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقلاة",
+      "target": "тиган"
+    },
+    {
+      "id": "bg_0019",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فنجان",
+      "target": "чашка"
+    },
+    {
+      "id": "bg_0020",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "طاولة الطعام",
+      "target": "маса за хранене"
+    },
+    {
+      "id": "bg_0080",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق شاي",
+      "target": "чайник"
+    },
+    {
+      "id": "bg_0081",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "وعاء عميق",
+      "target": "купа"
+    },
+    {
+      "id": "bg_0082",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صينية",
+      "target": "поднос"
+    },
+    {
+      "id": "bg_0083",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "لوح التقطيع",
+      "target": "дъска за рязане"
+    },
+    {
+      "id": "bg_0084",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة",
+      "target": "гъевгир"
+    },
+    {
+      "id": "bg_0085",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مبشرة",
+      "target": "ренде"
+    },
+    {
+      "id": "bg_0086",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مغرفة",
+      "target": "черпак"
+    },
+    {
+      "id": "bg_0087",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منديل المائدة",
+      "target": "салфетка"
+    },
+    {
+      "id": "bg_0088",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "برطمان",
+      "target": "буркан"
+    },
+    {
+      "id": "bg_0141",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منخل",
+      "target": "сито"
+    },
+    {
+      "id": "bg_0142",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوبك العجين",
+      "target": "точилка"
+    },
+    {
+      "id": "bg_0143",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مريول المطبخ",
+      "target": "престилка"
+    },
+    {
+      "id": "bg_0144",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خزانة المطبخ",
+      "target": "кухненски шкаф"
+    },
+    {
+      "id": "bg_0145",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سطح العمل في المطبخ",
+      "target": "кухненски плот"
+    },
+    {
+      "id": "bg_0146",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "أواني المطبخ",
+      "target": "кухненски съдове"
+    },
+    {
+      "id": "bg_0147",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "يطهو الطعام",
+      "target": "готвя храна"
+    },
+    {
+      "id": "bg_0041",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "غرفة الجلوس",
+      "target": "хол"
+    },
+    {
+      "id": "bg_0042",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "أريكة",
+      "target": "диван"
+    },
+    {
+      "id": "bg_0043",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي",
+      "target": "стол"
+    },
+    {
+      "id": "bg_0044",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة",
+      "target": "маса"
+    },
+    {
+      "id": "bg_0045",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "سجادة",
+      "target": "килим"
+    },
+    {
+      "id": "bg_0046",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "نافذة",
+      "target": "прозорец"
+    },
+    {
+      "id": "bg_0047",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "باب",
+      "target": "врата"
+    },
+    {
+      "id": "bg_0048",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "حائط",
+      "target": "стена"
+    },
+    {
+      "id": "bg_0049",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مصباح",
+      "target": "лампа"
+    },
+    {
+      "id": "bg_0050",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مقعد مريح",
+      "target": "фотьойл"
+    },
+    {
+      "id": "bg_0107",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة القهوة",
+      "target": "холна маса"
+    },
+    {
+      "id": "bg_0108",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مكتبة منزلية",
+      "target": "библиотека"
+    },
+    {
+      "id": "bg_0109",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "رف حائط",
+      "target": "стенен рафт"
+    },
+    {
+      "id": "bg_0110",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "إطار صورة",
+      "target": "рамка за снимка"
+    },
+    {
+      "id": "bg_0111",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مزهرية",
+      "target": "ваза"
+    },
+    {
+      "id": "bg_0112",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ساعة حائط",
+      "target": "стенен часовник"
+    },
+    {
+      "id": "bg_0113",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "سقف الغرفة",
+      "target": "таван"
+    },
+    {
+      "id": "bg_0114",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "أرضية الغرفة",
+      "target": "под"
+    },
+    {
+      "id": "bg_0115",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "أثاث المنزل",
+      "target": "мебели"
+    },
+    {
+      "id": "bg_0162",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ثريا السقف",
+      "target": "полилей"
+    },
+    {
+      "id": "bg_0163",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مدفأة حائط",
+      "target": "камина"
+    },
+    {
+      "id": "bg_0164",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "شرفة",
+      "target": "балкон"
+    },
+    {
+      "id": "bg_0165",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممر المنزل",
+      "target": "коридор"
+    },
+    {
+      "id": "bg_0166",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممسحة الأرجل",
+      "target": "изтривалка за обувки"
+    },
+    {
+      "id": "bg_0167",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "عتبة النافذة",
+      "target": "перваз на прозорец"
+    },
+    {
+      "id": "bg_0168",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "living",
+      "ar": "أهلاً بكم في بيتنا",
+      "target": "добре дошли у дома"
+    },
+    {
+      "id": "bg_0227",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رأس",
+      "target": "глава"
+    },
+    {
+      "id": "bg_0228",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "عين",
+      "target": "око"
+    },
+    {
+      "id": "bg_0229",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أذن",
+      "target": "ухо"
+    },
+    {
+      "id": "bg_0230",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أنف",
+      "target": "нос"
+    },
+    {
+      "id": "bg_0231",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فم",
+      "target": "уста"
+    },
+    {
+      "id": "bg_0232",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يد",
+      "target": "ръка"
+    },
+    {
+      "id": "bg_0233",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قدم",
+      "target": "стъпало"
+    },
+    {
+      "id": "bg_0234",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قلب",
+      "target": "сърце"
+    },
+    {
+      "id": "bg_0235",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سن",
+      "target": "зъб"
+    },
+    {
+      "id": "bg_0236",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "شعر",
+      "target": "коса"
+    },
+    {
+      "id": "bg_0237",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صحة",
+      "target": "здраве"
+    },
+    {
+      "id": "bg_0289",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وجه",
+      "target": "лице"
+    },
+    {
+      "id": "bg_0290",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رقبة",
+      "target": "врат"
+    },
+    {
+      "id": "bg_0291",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كتف",
+      "target": "рамо"
+    },
+    {
+      "id": "bg_0292",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "إصبع",
+      "target": "пръст"
+    },
+    {
+      "id": "bg_0293",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ساق",
+      "target": "крак"
+    },
+    {
+      "id": "bg_0294",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ركبة",
+      "target": "коляно"
+    },
+    {
+      "id": "bg_0295",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ظهر",
+      "target": "гръб"
+    },
+    {
+      "id": "bg_0296",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معدة",
+      "target": "стомах"
+    },
+    {
+      "id": "bg_0297",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "دواء",
+      "target": "лекарство"
+    },
+    {
+      "id": "bg_0298",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "طبيب",
+      "target": "лекар"
+    },
+    {
+      "id": "bg_0345",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صداع",
+      "target": "главоболие"
+    },
+    {
+      "id": "bg_0346",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "حمى",
+      "target": "треска"
+    },
+    {
+      "id": "bg_0347",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سعال",
+      "target": "кашлица"
+    },
+    {
+      "id": "bg_0348",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "زكام",
+      "target": "настинка"
+    },
+    {
+      "id": "bg_0349",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مستشفى",
+      "target": "болница"
+    },
+    {
+      "id": "bg_0350",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صيدلية",
+      "target": "аптека"
+    },
+    {
+      "id": "bg_0351",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وصفة طبية",
+      "target": "лекарска рецепта"
+    },
+    {
+      "id": "bg_0352",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مرفق",
+      "target": "лакът"
+    },
+    {
+      "id": "bg_0353",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سليم معافى",
+      "target": "здрав"
+    },
+    {
+      "id": "bg_0216",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قميص",
+      "target": "риза"
+    },
+    {
+      "id": "bg_0217",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بنطال",
+      "target": "панталон"
+    },
+    {
+      "id": "bg_0218",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء",
+      "target": "обувка"
+    },
+    {
+      "id": "bg_0219",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جورب",
+      "target": "чорап"
+    },
+    {
+      "id": "bg_0220",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف",
+      "target": "палто"
+    },
+    {
+      "id": "bg_0221",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سترة",
+      "target": "яке"
+    },
+    {
+      "id": "bg_0222",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قبعة",
+      "target": "шапка"
+    },
+    {
+      "id": "bg_0223",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "فستان",
+      "target": "рокля"
+    },
+    {
+      "id": "bg_0224",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "تنورة",
+      "target": "пола"
+    },
+    {
+      "id": "bg_0225",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قميص قطني",
+      "target": "тениска"
+    },
+    {
+      "id": "bg_0226",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس",
+      "target": "дрехи"
+    },
+    {
+      "id": "bg_0279",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كنزة صوفية",
+      "target": "пуловер"
+    },
+    {
+      "id": "bg_0280",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "وشاح",
+      "target": "шал"
+    },
+    {
+      "id": "bg_0281",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قفاز",
+      "target": "ръкавица"
+    },
+    {
+      "id": "bg_0282",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حزام",
+      "target": "колан"
+    },
+    {
+      "id": "bg_0283",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حقيبة",
+      "target": "чанта"
+    },
+    {
+      "id": "bg_0284",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "نظارة",
+      "target": "очила"
+    },
+    {
+      "id": "bg_0285",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "خف منزلي",
+      "target": "чехъл"
+    },
+    {
+      "id": "bg_0286",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء طويل",
+      "target": "ботуш"
+    },
+    {
+      "id": "bg_0287",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس نوم",
+      "target": "пижама"
+    },
+    {
+      "id": "bg_0288",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ربطة عنق",
+      "target": "вратовръзка"
+    },
+    {
+      "id": "bg_0336",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف مطري",
+      "target": "дъждобран"
+    },
+    {
+      "id": "bg_0337",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بدلة رياضية",
+      "target": "анцуг"
+    },
+    {
+      "id": "bg_0338",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "زر قميص",
+      "target": "копче"
+    },
+    {
+      "id": "bg_0339",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سحاب ملابس",
+      "target": "цип"
+    },
+    {
+      "id": "bg_0340",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جيب",
+      "target": "джоб"
+    },
+    {
+      "id": "bg_0341",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ياقة",
+      "target": "яка"
+    },
+    {
+      "id": "bg_0342",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حجاب",
+      "target": "забрадка"
+    },
+    {
+      "id": "bg_0343",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "مقاس الملابس",
+      "target": "размер на дреха"
+    },
+    {
+      "id": "bg_0344",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "يرتدي الملابس",
+      "target": "обличам се"
+    },
+    {
+      "id": "bg_0238",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عائلة",
+      "target": "семейство"
+    },
+    {
+      "id": "bg_0239",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أم",
+      "target": "майка"
+    },
+    {
+      "id": "bg_0240",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أب",
+      "target": "баща"
+    },
+    {
+      "id": "bg_0241",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخ",
+      "target": "брат"
+    },
+    {
+      "id": "bg_0242",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخت",
+      "target": "сестра"
+    },
+    {
+      "id": "bg_0243",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن",
+      "target": "синът"
+    },
+    {
+      "id": "bg_0244",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابنة",
+      "target": "дъщеря"
+    },
+    {
+      "id": "bg_0245",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جد",
+      "target": "дядо"
+    },
+    {
+      "id": "bg_0246",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جدة",
+      "target": "баба"
+    },
+    {
+      "id": "bg_0247",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "طفل",
+      "target": "дете"
+    },
+    {
+      "id": "bg_0248",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صديق",
+      "target": "приятел"
+    },
+    {
+      "id": "bg_0299",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عم أو خال",
+      "target": "вуйчо"
+    },
+    {
+      "id": "bg_0300",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عمة أو خالة",
+      "target": "леля"
+    },
+    {
+      "id": "bg_0301",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن عم أو خال",
+      "target": "братовчед"
+    },
+    {
+      "id": "bg_0302",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جار",
+      "target": "съсед"
+    },
+    {
+      "id": "bg_0303",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "سعيد",
+      "target": "щастлив"
+    },
+    {
+      "id": "bg_0304",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "لطيف",
+      "target": "мил"
+    },
+    {
+      "id": "bg_0305",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ذكي",
+      "target": "умен"
+    },
+    {
+      "id": "bg_0306",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مجتهد",
+      "target": "трудолюбив"
+    },
+    {
+      "id": "bg_0307",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "حفيد",
+      "target": "внук"
+    },
+    {
+      "id": "bg_0308",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "طيب القلب",
+      "target": "добросърдечен"
+    },
+    {
+      "id": "bg_0354",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صادق",
+      "target": "честен"
+    },
+    {
+      "id": "bg_0355",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صبور",
+      "target": "търпелив"
+    },
+    {
+      "id": "bg_0356",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "كريم",
+      "target": "щедър"
+    },
+    {
+      "id": "bg_0357",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متواضع",
+      "target": "скромен"
+    },
+    {
+      "id": "bg_0358",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "شجاع",
+      "target": "смел"
+    },
+    {
+      "id": "bg_0359",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "هادئ",
+      "target": "спокоен"
+    },
+    {
+      "id": "bg_0360",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ودود",
+      "target": "дружелюбен"
+    },
+    {
+      "id": "bg_0361",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مسؤول",
+      "target": "отговорен"
+    },
+    {
+      "id": "bg_0362",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متعاون",
+      "target": "отзивчив"
+    },
+    {
+      "id": "bg_0194",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "ماء",
+      "target": "вода"
+    },
+    {
+      "id": "bg_0195",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "خبز",
+      "target": "хляб"
+    },
+    {
+      "id": "bg_0196",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حليب",
+      "target": "мляко"
+    },
+    {
+      "id": "bg_0197",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "جبن",
+      "target": "сирене"
+    },
+    {
+      "id": "bg_0198",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بيض",
+      "target": "яйце"
+    },
+    {
+      "id": "bg_0199",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شاي",
+      "target": "чай"
+    },
+    {
+      "id": "bg_0200",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "قهوة",
+      "target": "кафе"
+    },
+    {
+      "id": "bg_0201",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم",
+      "target": "месо"
+    },
+    {
+      "id": "bg_0202",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "دجاج",
+      "target": "пиле"
+    },
+    {
+      "id": "bg_0203",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سمك",
+      "target": "риба"
+    },
+    {
+      "id": "bg_0204",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء",
+      "target": "супа"
+    },
+    {
+      "id": "bg_0259",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبدة",
+      "target": "масло"
+    },
+    {
+      "id": "bg_0260",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لبن رائب",
+      "target": "кисело мляко"
+    },
+    {
+      "id": "bg_0261",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عسل",
+      "target": "мед"
+    },
+    {
+      "id": "bg_0262",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مربى",
+      "target": "сладко"
+    },
+    {
+      "id": "bg_0263",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زيتون",
+      "target": "маслина"
+    },
+    {
+      "id": "bg_0264",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سلطة",
+      "target": "салата"
+    },
+    {
+      "id": "bg_0265",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "معكرونة",
+      "target": "макарони"
+    },
+    {
+      "id": "bg_0266",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عصير فواكه",
+      "target": "плодов сок"
+    },
+    {
+      "id": "bg_0267",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطور",
+      "target": "закуска"
+    },
+    {
+      "id": "bg_0268",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عشاء",
+      "target": "вечеря"
+    },
+    {
+      "id": "bg_0318",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "غداء",
+      "target": "обяд"
+    },
+    {
+      "id": "bg_0319",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عصيدة",
+      "target": "каша"
+    },
+    {
+      "id": "bg_0320",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شطيرة",
+      "target": "сандвич"
+    },
+    {
+      "id": "bg_0321",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "كعكة",
+      "target": "торта"
+    },
+    {
+      "id": "bg_0322",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بسكويت",
+      "target": "бисквита"
+    },
+    {
+      "id": "bg_0323",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مثلجات",
+      "target": "сладолед"
+    },
+    {
+      "id": "bg_0324",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شوكولاتة",
+      "target": "шоколад"
+    },
+    {
+      "id": "bg_0325",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زيت زيتون",
+      "target": "зехтин"
+    },
+    {
+      "id": "bg_0326",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لذيذ",
+      "target": "вкусен"
+    },
+    {
+      "id": "bg_0183",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تفاح",
+      "target": "ябълка"
+    },
+    {
+      "id": "bg_0184",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "موز",
+      "target": "банан"
+    },
+    {
+      "id": "bg_0185",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "برتقال",
+      "target": "портокал"
+    },
+    {
+      "id": "bg_0186",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "عنب",
+      "target": "грозде"
+    },
+    {
+      "id": "bg_0187",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فراولة",
+      "target": "ягода"
+    },
+    {
+      "id": "bg_0188",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطيخ",
+      "target": "диня"
+    },
+    {
+      "id": "bg_0189",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "طماطم",
+      "target": "домат"
+    },
+    {
+      "id": "bg_0190",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خيار",
+      "target": "краставица"
+    },
+    {
+      "id": "bg_0191",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطاطس",
+      "target": "картоф"
+    },
+    {
+      "id": "bg_0192",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بصل",
+      "target": "лук"
+    },
+    {
+      "id": "bg_0193",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "جزر",
+      "target": "морков"
+    },
+    {
+      "id": "bg_0249",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كمثرى",
+      "target": "круша"
+    },
+    {
+      "id": "bg_0250",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خوخ",
+      "target": "праскова"
+    },
+    {
+      "id": "bg_0251",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرز",
+      "target": "череша"
+    },
+    {
+      "id": "bg_0252",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "رمان",
+      "target": "нар"
+    },
+    {
+      "id": "bg_0253",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ليمون",
+      "target": "лимон"
+    },
+    {
+      "id": "bg_0254",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ثوم",
+      "target": "чесън"
+    },
+    {
+      "id": "bg_0255",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فلفل",
+      "target": "чушка"
+    },
+    {
+      "id": "bg_0256",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "باذنجان",
+      "target": "патладжан"
+    },
+    {
+      "id": "bg_0257",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كوسا",
+      "target": "тиквичка"
+    },
+    {
+      "id": "bg_0258",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خس",
+      "target": "маруля"
+    },
+    {
+      "id": "bg_0309",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تين",
+      "target": "смокиня"
+    },
+    {
+      "id": "bg_0310",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مشمش",
+      "target": "кайсия"
+    },
+    {
+      "id": "bg_0311",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "برقوق",
+      "target": "слива"
+    },
+    {
+      "id": "bg_0312",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "سبانخ",
+      "target": "спанак"
+    },
+    {
+      "id": "bg_0313",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ملفوف",
+      "target": "зеле"
+    },
+    {
+      "id": "bg_0314",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "قرنبيط",
+      "target": "карфиол"
+    },
+    {
+      "id": "bg_0315",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بروكلي",
+      "target": "броколи"
+    },
+    {
+      "id": "bg_0316",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فجل",
+      "target": "репичка"
+    },
+    {
+      "id": "bg_0317",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بقدونس",
+      "target": "магданоз"
+    },
+    {
+      "id": "bg_0205",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ملح",
+      "target": "сол"
+    },
+    {
+      "id": "bg_0206",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سكر",
+      "target": "захар"
+    },
+    {
+      "id": "bg_0207",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "أرز",
+      "target": "ориз"
+    },
+    {
+      "id": "bg_0208",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "دقيق",
+      "target": "брашно"
+    },
+    {
+      "id": "bg_0209",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فلفل أسود",
+      "target": "черен пипер"
+    },
+    {
+      "id": "bg_0210",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "عدس",
+      "target": "леща"
+    },
+    {
+      "id": "bg_0211",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حمص",
+      "target": "нахут"
+    },
+    {
+      "id": "bg_0212",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فاصولياء",
+      "target": "боб"
+    },
+    {
+      "id": "bg_0213",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قمح",
+      "target": "пшеница"
+    },
+    {
+      "id": "bg_0214",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ذرة",
+      "target": "царевица"
+    },
+    {
+      "id": "bg_0215",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "نعناع",
+      "target": "мента"
+    },
+    {
+      "id": "bg_0269",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كمون",
+      "target": "кимион"
+    },
+    {
+      "id": "bg_0270",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرفة",
+      "target": "канела"
+    },
+    {
+      "id": "bg_0271",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زعتر",
+      "target": "мащерка"
+    },
+    {
+      "id": "bg_0272",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سمسم",
+      "target": "сусам"
+    },
+    {
+      "id": "bg_0273",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "برغل",
+      "target": "булгур"
+    },
+    {
+      "id": "bg_0274",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شوفان",
+      "target": "овес"
+    },
+    {
+      "id": "bg_0275",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زنجبيل",
+      "target": "джинджифил"
+    },
+    {
+      "id": "bg_0276",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كركم",
+      "target": "куркума"
+    },
+    {
+      "id": "bg_0277",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شبت",
+      "target": "копър"
+    },
+    {
+      "id": "bg_0278",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "بهارات",
+      "target": "подправки"
+    },
+    {
+      "id": "bg_0327",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرنفل",
+      "target": "карамфил"
+    },
+    {
+      "id": "bg_0328",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "هيل",
+      "target": "кардамон"
+    },
+    {
+      "id": "bg_0329",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كزبرة",
+      "target": "кориандър"
+    },
+    {
+      "id": "bg_0330",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "يانسون",
+      "target": "анасон"
+    },
+    {
+      "id": "bg_0331",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ورق الغار",
+      "target": "дафинов лист"
+    },
+    {
+      "id": "bg_0332",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شعير",
+      "target": "ечемик"
+    },
+    {
+      "id": "bg_0333",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "بازلاء",
+      "target": "грах"
+    },
+    {
+      "id": "bg_0334",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سميد",
+      "target": "грис"
+    },
+    {
+      "id": "bg_0335",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حبوب كاملة",
+      "target": "пълнозърнесто зърно"
+    },
+    {
+      "id": "bg_0396",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يذهب",
+      "target": "отивам"
+    },
+    {
+      "id": "bg_0397",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأتي",
+      "target": "идвам"
+    },
+    {
+      "id": "bg_0398",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأكل",
+      "target": "ям"
+    },
+    {
+      "id": "bg_0399",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرب",
+      "target": "пия"
+    },
+    {
+      "id": "bg_0400",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقرأ",
+      "target": "чета"
+    },
+    {
+      "id": "bg_0401",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتب",
+      "target": "пиша"
+    },
+    {
+      "id": "bg_0402",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يرى",
+      "target": "виждам"
+    },
+    {
+      "id": "bg_0403",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسمع",
+      "target": "чувам"
+    },
+    {
+      "id": "bg_0404",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتحدث",
+      "target": "говоря"
+    },
+    {
+      "id": "bg_0405",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينام",
+      "target": "спя"
+    },
+    {
+      "id": "bg_0406",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفعل",
+      "target": "правя"
+    },
+    {
+      "id": "bg_0459",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفهم",
+      "target": "разбирам"
+    },
+    {
+      "id": "bg_0460",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعرف",
+      "target": "зная"
+    },
+    {
+      "id": "bg_0461",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتعلم",
+      "target": "уча се"
+    },
+    {
+      "id": "bg_0462",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يدرس",
+      "target": "изучавам"
+    },
+    {
+      "id": "bg_0463",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفتح",
+      "target": "отварям"
+    },
+    {
+      "id": "bg_0464",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يغلق",
+      "target": "затварям"
+    },
+    {
+      "id": "bg_0465",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعطي",
+      "target": "давам"
+    },
+    {
+      "id": "bg_0466",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأخذ",
+      "target": "вземам"
+    },
+    {
+      "id": "bg_0467",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يساعد",
+      "target": "помагам"
+    },
+    {
+      "id": "bg_0468",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينتظر",
+      "target": "чакам"
+    },
+    {
+      "id": "bg_0516",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفكر",
+      "target": "мисля"
+    },
+    {
+      "id": "bg_0517",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتذكر",
+      "target": "помня"
+    },
+    {
+      "id": "bg_0518",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينسى",
+      "target": "забравям"
+    },
+    {
+      "id": "bg_0519",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرح",
+      "target": "обяснявам"
+    },
+    {
+      "id": "bg_0520",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحاول",
+      "target": "опитвам се"
+    },
+    {
+      "id": "bg_0521",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبدأ",
+      "target": "започвам"
+    },
+    {
+      "id": "bg_0522",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينهي",
+      "target": "приключвам"
+    },
+    {
+      "id": "bg_0523",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يختار",
+      "target": "избирам"
+    },
+    {
+      "id": "bg_0524",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يخطط",
+      "target": "планирам"
+    },
+    {
+      "id": "bg_0407",
+      "lvl": "1",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "و",
+      "target": "и"
+    },
+    {
+      "id": "bg_0408",
+      "lvl": "1",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أو",
+      "target": "или"
+    },
+    {
+      "id": "bg_0409",
+      "lvl": "1",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لكن",
+      "target": "но"
+    },
+    {
+      "id": "bg_0410",
+      "lvl": "1",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأن",
+      "target": "защото"
+    },
+    {
+      "id": "bg_0411",
+      "lvl": "1",
+      "pos": "pron",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هذا",
+      "target": "този"
+    },
+    {
+      "id": "bg_0412",
+      "lvl": "1",
+      "pos": "pron",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ذلك",
+      "target": "онзи"
+    },
+    {
+      "id": "bg_0413",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هنا",
+      "target": "тук"
+    },
+    {
+      "id": "bg_0414",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هناك",
+      "target": "там"
+    },
+    {
+      "id": "bg_0415",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "الآن",
+      "target": "сега"
+    },
+    {
+      "id": "bg_0416",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "جداً",
+      "target": "много"
+    },
+    {
+      "id": "bg_0417",
+      "lvl": "1",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "مع",
+      "target": "с"
+    },
+    {
+      "id": "bg_0469",
+      "lvl": "2",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "قبل",
+      "target": "преди"
+    },
+    {
+      "id": "bg_0470",
+      "lvl": "2",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بعد",
+      "target": "след"
+    },
+    {
+      "id": "bg_0471",
+      "lvl": "2",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأجل",
+      "target": "за"
+    },
+    {
+      "id": "bg_0472",
+      "lvl": "2",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "مثل",
+      "target": "като"
+    },
+    {
+      "id": "bg_0473",
+      "lvl": "2",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "إذا",
+      "target": "ако"
+    },
+    {
+      "id": "bg_0474",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أيضاً",
+      "target": "също"
+    },
+    {
+      "id": "bg_0475",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "فقط",
+      "target": "само"
+    },
+    {
+      "id": "bg_0476",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "قليلاً",
+      "target": "малко"
+    },
+    {
+      "id": "bg_0477",
+      "lvl": "2",
+      "pos": "pron",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ماذا",
+      "target": "какво"
+    },
+    {
+      "id": "bg_0478",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أين",
+      "target": "къде"
+    },
+    {
+      "id": "bg_0525",
+      "lvl": "3",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ومع ذلك",
+      "target": "въпреки това"
+    },
+    {
+      "id": "bg_0526",
+      "lvl": "3",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لذلك",
+      "target": "затова"
+    },
+    {
+      "id": "bg_0527",
+      "lvl": "3",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بدلاً من",
+      "target": "вместо"
+    },
+    {
+      "id": "bg_0528",
+      "lvl": "3",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "حول",
+      "target": "около"
+    },
+    {
+      "id": "bg_0529",
+      "lvl": "3",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بدون",
+      "target": "без"
+    },
+    {
+      "id": "bg_0530",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "على سبيل المثال",
+      "target": "например"
+    },
+    {
+      "id": "bg_0531",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بالطبع",
+      "target": "разбира се"
+    },
+    {
+      "id": "bg_0532",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ربما",
+      "target": "може би"
+    },
+    {
+      "id": "bg_0533",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "خاصة",
+      "target": "особено"
+    },
+    {
+      "id": "bg_0385",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "واحد",
+      "target": "едно"
+    },
+    {
+      "id": "bg_0386",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اثنان",
+      "target": "две"
+    },
+    {
+      "id": "bg_0387",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثلاثة",
+      "target": "три"
+    },
+    {
+      "id": "bg_0388",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أربعة",
+      "target": "четири"
+    },
+    {
+      "id": "bg_0389",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "خمسة",
+      "target": "пет"
+    },
+    {
+      "id": "bg_0390",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عشرة",
+      "target": "десет"
+    },
+    {
+      "id": "bg_0391",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "يوم",
+      "target": "ден"
+    },
+    {
+      "id": "bg_0392",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ساعة زمنية",
+      "target": "час"
+    },
+    {
+      "id": "bg_0393",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اليوم",
+      "target": "днес"
+    },
+    {
+      "id": "bg_0394",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "غداً",
+      "target": "утре"
+    },
+    {
+      "id": "bg_0395",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أمس",
+      "target": "вчера"
+    },
+    {
+      "id": "bg_0449",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ستة",
+      "target": "шест"
+    },
+    {
+      "id": "bg_0450",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سبعة",
+      "target": "седем"
+    },
+    {
+      "id": "bg_0451",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثمانية",
+      "target": "осем"
+    },
+    {
+      "id": "bg_0452",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تسعة",
+      "target": "девет"
+    },
+    {
+      "id": "bg_0453",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مائة",
+      "target": "сто"
+    },
+    {
+      "id": "bg_0454",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أسبوع",
+      "target": "седмица"
+    },
+    {
+      "id": "bg_0455",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "شهر",
+      "target": "месец"
+    },
+    {
+      "id": "bg_0456",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سنة",
+      "target": "година"
+    },
+    {
+      "id": "bg_0457",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دقيقة",
+      "target": "минута"
+    },
+    {
+      "id": "bg_0458",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صباح",
+      "target": "сутрин"
+    },
+    {
+      "id": "bg_0507",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثانية",
+      "target": "секунда"
+    },
+    {
+      "id": "bg_0508",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مساء",
+      "target": "вечер"
+    },
+    {
+      "id": "bg_0509",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ليل",
+      "target": "нощ"
+    },
+    {
+      "id": "bg_0510",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تقويم",
+      "target": "календар"
+    },
+    {
+      "id": "bg_0511",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "موعد",
+      "target": "среща по график"
+    },
+    {
+      "id": "bg_0512",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عطلة نهاية الأسبوع",
+      "target": "уикенд"
+    },
+    {
+      "id": "bg_0513",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دائماً",
+      "target": "винаги"
+    },
+    {
+      "id": "bg_0514",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أحياناً",
+      "target": "понякога"
+    },
+    {
+      "id": "bg_0515",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مبكراً",
+      "target": "рано"
+    },
+    {
+      "id": "bg_0374",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب",
+      "target": "компютър"
+    },
+    {
+      "id": "bg_0375",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "هاتف",
+      "target": "телефон"
+    },
+    {
+      "id": "bg_0376",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاشة",
+      "target": "екран"
+    },
+    {
+      "id": "bg_0377",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "لوحة مفاتيح",
+      "target": "клавиатура"
+    },
+    {
+      "id": "bg_0378",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "فأرة الحاسوب",
+      "target": "компютърна мишка"
+    },
+    {
+      "id": "bg_0379",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "إنترنت",
+      "target": "интернет"
+    },
+    {
+      "id": "bg_0380",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكتب عمل",
+      "target": "офис"
+    },
+    {
+      "id": "bg_0381",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ملف رقمي",
+      "target": "файл"
+    },
+    {
+      "id": "bg_0382",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "رسالة",
+      "target": "съобщение"
+    },
+    {
+      "id": "bg_0383",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ورقة",
+      "target": "лист хартия"
+    },
+    {
+      "id": "bg_0384",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "طابعة",
+      "target": "принтер"
+    },
+    {
+      "id": "bg_0439",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب محمول",
+      "target": "лаптоп"
+    },
+    {
+      "id": "bg_0440",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "جهاز لوحي",
+      "target": "таблет"
+    },
+    {
+      "id": "bg_0441",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاحن",
+      "target": "зарядно устройство"
+    },
+    {
+      "id": "bg_0442",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بطارية",
+      "target": "батерия"
+    },
+    {
+      "id": "bg_0443",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "سماعات رأس",
+      "target": "слушалки"
+    },
+    {
+      "id": "bg_0444",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كاميرا",
+      "target": "камера"
+    },
+    {
+      "id": "bg_0445",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كلمة المرور",
+      "target": "парола"
+    },
+    {
+      "id": "bg_0446",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مجلد",
+      "target": "папка"
+    },
+    {
+      "id": "bg_0447",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تطبيق هاتف",
+      "target": "приложение"
+    },
+    {
+      "id": "bg_0448",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بريد إلكتروني",
+      "target": "електронна поща"
+    },
+    {
+      "id": "bg_0498",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مستند",
+      "target": "документ"
+    },
+    {
+      "id": "bg_0499",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "اجتماع عمل",
+      "target": "работна среща"
+    },
+    {
+      "id": "bg_0500",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مشروع",
+      "target": "проект"
+    },
+    {
+      "id": "bg_0501",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تقرير",
+      "target": "доклад"
+    },
+    {
+      "id": "bg_0502",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "نسخ احتياطي",
+      "target": "резервно копие"
+    },
+    {
+      "id": "bg_0503",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تحديث برمجي",
+      "target": "актуализация"
+    },
+    {
+      "id": "bg_0504",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "قاعدة بيانات",
+      "target": "база данни"
+    },
+    {
+      "id": "bg_0505",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "دباسة ورق",
+      "target": "телбод"
+    },
+    {
+      "id": "bg_0506",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ماسح ضوئي",
+      "target": "скенер"
+    },
+    {
+      "id": "bg_0418",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مرحباً",
+      "target": "здравей"
+    },
+    {
+      "id": "bg_0419",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "صباح الخير",
+      "target": "добро утро"
+    },
+    {
+      "id": "bg_0420",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مساء الخير",
+      "target": "добър вечер"
+    },
+    {
+      "id": "bg_0421",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تصبح على خير",
+      "target": "лека нощ"
+    },
+    {
+      "id": "bg_0422",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً لك",
+      "target": "благодаря ти"
+    },
+    {
+      "id": "bg_0423",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عفواً",
+      "target": "моля"
+    },
+    {
+      "id": "bg_0424",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "من فضلك",
+      "target": "моля ви"
+    },
+    {
+      "id": "bg_0425",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "نعم",
+      "target": "да"
+    },
+    {
+      "id": "bg_0426",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا",
+      "target": "не"
+    },
+    {
+      "id": "bg_0427",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مع السلامة",
+      "target": "довиждане"
+    },
+    {
+      "id": "bg_0428",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أهلاً وسهلاً",
+      "target": "добре дошли"
+    },
+    {
+      "id": "bg_0479",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "كيف حالك",
+      "target": "как си"
+    },
+    {
+      "id": "bg_0480",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا بخير شكراً",
+      "target": "добре съм благодаря"
+    },
+    {
+      "id": "bg_0481",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "آسف",
+      "target": "съжалявам"
+    },
+    {
+      "id": "bg_0482",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لو سمحت",
+      "target": "извинете"
+    },
+    {
+      "id": "bg_0483",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تشرفت بمعرفتك",
+      "target": "приятно ми е"
+    },
+    {
+      "id": "bg_0484",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أراك لاحقاً",
+      "target": "до скоро"
+    },
+    {
+      "id": "bg_0485",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "يوم سعيد",
+      "target": "приятен ден"
+    },
+    {
+      "id": "bg_0486",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالعافية",
+      "target": "добър апетит"
+    },
+    {
+      "id": "bg_0487",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا بأس",
+      "target": "няма проблем"
+    },
+    {
+      "id": "bg_0488",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً جزيلاً",
+      "target": "много благодаря"
+    },
+    {
+      "id": "bg_0534",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك مساعدتي",
+      "target": "можете ли да ми помогнете"
+    },
+    {
+      "id": "bg_0535",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لم أفهم جيداً",
+      "target": "не разбрах добре"
+    },
+    {
+      "id": "bg_0536",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك الإعادة",
+      "target": "можете ли да повторите"
+    },
+    {
+      "id": "bg_0537",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أعمل بجد اليوم",
+      "target": "днес работя усърдно"
+    },
+    {
+      "id": "bg_0538",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالتوفيق في دراستك",
+      "target": "успех в ученето"
+    },
+    {
+      "id": "bg_0539",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً على وقتك",
+      "target": "благодаря за отделеното време"
+    },
+    {
+      "id": "bg_0540",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بكل سرور",
+      "target": "с голямо удоволствие"
+    },
+    {
+      "id": "bg_0541",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أتمنى لك الشفاء",
+      "target": "бързо оздравяване"
+    },
+    {
+      "id": "bg_0542",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أحسنت صنعاً",
+      "target": "браво отлична работа"
+    },
+    {
+      "id": "bg_0363",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مدرسة",
+      "target": "училище"
+    },
+    {
+      "id": "bg_0364",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "معلم",
+      "target": "учител"
+    },
+    {
+      "id": "bg_0365",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "طالب",
+      "target": "ученик"
+    },
+    {
+      "id": "bg_0366",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "كتاب",
+      "target": "книга"
+    },
+    {
+      "id": "bg_0367",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "دفتر",
+      "target": "тетрадка"
+    },
+    {
+      "id": "bg_0368",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم",
+      "target": "химикал"
+    },
+    {
+      "id": "bg_0369",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "ممحاة",
+      "target": "гума за триене"
+    },
+    {
+      "id": "bg_0370",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "صف دراسي",
+      "target": "класна стая"
+    },
+    {
+      "id": "bg_0371",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "درس",
+      "target": "урок"
+    },
+    {
+      "id": "bg_0372",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "حقيبة مدرسية",
+      "target": "ученическа раница"
+    },
+    {
+      "id": "bg_0373",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "سبورة",
+      "target": "дъска"
+    },
+    {
+      "id": "bg_0429",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم رصاص",
+      "target": "молив"
+    },
+    {
+      "id": "bg_0430",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مبراة",
+      "target": "острилка"
+    },
+    {
+      "id": "bg_0431",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مسطرة",
+      "target": "линийка"
+    },
+    {
+      "id": "bg_0432",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "واجب منزلي",
+      "target": "домашна работа"
+    },
+    {
+      "id": "bg_0433",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "امتحان",
+      "target": "изпит"
+    },
+    {
+      "id": "bg_0434",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مكتبة عامة",
+      "target": "обществена библиотека"
+    },
+    {
+      "id": "bg_0435",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "قاموس",
+      "target": "речник"
+    },
+    {
+      "id": "bg_0436",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "صفحة",
+      "target": "страница"
+    },
+    {
+      "id": "bg_0437",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "سؤال",
+      "target": "въпрос"
+    },
+    {
+      "id": "bg_0438",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "جواب",
+      "target": "отговор"
+    },
+    {
+      "id": "bg_0489",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "جامعة",
+      "target": "университет"
+    },
+    {
+      "id": "bg_0490",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مختبر",
+      "target": "лаборатория"
+    },
+    {
+      "id": "bg_0491",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "جدول الحصص",
+      "target": "учебна програма"
+    },
+    {
+      "id": "bg_0492",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "شهادة دراسية",
+      "target": "диплома"
+    },
+    {
+      "id": "bg_0493",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "استراحة مدرسية",
+      "target": "междучасие"
+    },
+    {
+      "id": "bg_0494",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "ملاحظة دراسية",
+      "target": "бележка"
+    },
+    {
+      "id": "bg_0495",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "بحث علمي",
+      "target": "научно изследване"
+    },
+    {
+      "id": "bg_0496",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "درجة الامتحان",
+      "target": "оценка"
+    },
+    {
+      "id": "bg_0497",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مقلمة",
+      "target": "несесер"
+    },
+    {
+      "id": "bg_0554",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "قطة",
+      "target": "котка"
+    },
+    {
+      "id": "bg_0555",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "كلب",
+      "target": "куче"
+    },
+    {
+      "id": "bg_0556",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "طائر",
+      "target": "птица"
+    },
+    {
+      "id": "bg_0557",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حصان",
+      "target": "кон"
+    },
+    {
+      "id": "bg_0558",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بقرة",
+      "target": "крава"
+    },
+    {
+      "id": "bg_0559",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "خروف",
+      "target": "овца"
+    },
+    {
+      "id": "bg_0560",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "شجرة",
+      "target": "дърво"
+    },
+    {
+      "id": "bg_0561",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "زهرة",
+      "target": "цвете"
+    },
+    {
+      "id": "bg_0562",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "وردة",
+      "target": "роза"
+    },
+    {
+      "id": "bg_0563",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "ورقة شجر",
+      "target": "листо"
+    },
+    {
+      "id": "bg_0564",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حيوان",
+      "target": "животно"
+    },
+    {
+      "id": "bg_0619",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أسد",
+      "target": "лъв"
+    },
+    {
+      "id": "bg_0620",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فيل",
+      "target": "слон"
+    },
+    {
+      "id": "bg_0621",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أرنب",
+      "target": "заек"
+    },
+    {
+      "id": "bg_0622",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نحلة",
+      "target": "пчела"
+    },
+    {
+      "id": "bg_0623",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فراشة",
+      "target": "пеперуда"
+    },
+    {
+      "id": "bg_0624",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "سلحفاة",
+      "target": "костенурка"
+    },
+    {
+      "id": "bg_0625",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جمل",
+      "target": "камила"
+    },
+    {
+      "id": "bg_0626",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نبات",
+      "target": "растение"
+    },
+    {
+      "id": "bg_0627",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بذرة",
+      "target": "семе"
+    },
+    {
+      "id": "bg_0628",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جذر الشجرة",
+      "target": "корен"
+    },
+    {
+      "id": "bg_0678",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "زرافة",
+      "target": "жираф"
+    },
+    {
+      "id": "bg_0679",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "دلفين",
+      "target": "делфин"
+    },
+    {
+      "id": "bg_0680",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نسر",
+      "target": "орел"
+    },
+    {
+      "id": "bg_0681",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نملة",
+      "target": "мравка"
+    },
+    {
+      "id": "bg_0682",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "شجرة نخيل",
+      "target": "палма"
+    },
+    {
+      "id": "bg_0683",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "شجرة صنوبر",
+      "target": "бор"
+    },
+    {
+      "id": "bg_0684",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "صبار",
+      "target": "кактус"
+    },
+    {
+      "id": "bg_0685",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غصن",
+      "target": "клон"
+    },
+    {
+      "id": "bg_0686",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "عش طائر",
+      "target": "птиче гнездо"
+    },
+    {
+      "id": "bg_0576",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مدينة",
+      "target": "град"
+    },
+    {
+      "id": "bg_0577",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شارع",
+      "target": "улица"
+    },
+    {
+      "id": "bg_0578",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "منزل",
+      "target": "къща"
+    },
+    {
+      "id": "bg_0579",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مسجد",
+      "target": "джамия"
+    },
+    {
+      "id": "bg_0580",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حديقة عامة",
+      "target": "парк"
+    },
+    {
+      "id": "bg_0581",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "سوق",
+      "target": "пазар"
+    },
+    {
+      "id": "bg_0582",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يمين",
+      "target": "надясно"
+    },
+    {
+      "id": "bg_0583",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يسار",
+      "target": "наляво"
+    },
+    {
+      "id": "bg_0584",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مستقيماً",
+      "target": "направо"
+    },
+    {
+      "id": "bg_0585",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قريب",
+      "target": "близък"
+    },
+    {
+      "id": "bg_0586",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "بعيد",
+      "target": "далечен"
+    },
+    {
+      "id": "bg_0639",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حي سكني",
+      "target": "квартал"
+    },
+    {
+      "id": "bg_0640",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ميدان",
+      "target": "площад"
+    },
+    {
+      "id": "bg_0641",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جسر",
+      "target": "мост"
+    },
+    {
+      "id": "bg_0642",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مخبز",
+      "target": "пекарна"
+    },
+    {
+      "id": "bg_0643",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مطعم",
+      "target": "ресторант"
+    },
+    {
+      "id": "bg_0644",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مكتب بريد",
+      "target": "поща"
+    },
+    {
+      "id": "bg_0645",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شمال",
+      "target": "север"
+    },
+    {
+      "id": "bg_0646",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جنوب",
+      "target": "юг"
+    },
+    {
+      "id": "bg_0647",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شرق",
+      "target": "изток"
+    },
+    {
+      "id": "bg_0648",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "غرب",
+      "target": "запад"
+    },
+    {
+      "id": "bg_0696",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مبنى",
+      "target": "сграда"
+    },
+    {
+      "id": "bg_0697",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "تقاطع طرق",
+      "target": "кръстовище"
+    },
+    {
+      "id": "bg_0698",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "رصيف المشاة",
+      "target": "тротоар"
+    },
+    {
+      "id": "bg_0699",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ممر المشاة",
+      "target": "пешеходна пътека"
+    },
+    {
+      "id": "bg_0700",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "عنوان",
+      "target": "адрес"
+    },
+    {
+      "id": "bg_0701",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مركز المدينة",
+      "target": "център на града"
+    },
+    {
+      "id": "bg_0702",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قرية",
+      "target": "село"
+    },
+    {
+      "id": "bg_0703",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متحف",
+      "target": "музей"
+    },
+    {
+      "id": "bg_0704",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "اتجه نحو اليمين",
+      "target": "завийте надясно"
+    },
+    {
+      "id": "bg_0587",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس",
+      "target": "инженер"
+    },
+    {
+      "id": "bg_0588",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ممرضة",
+      "target": "медицинска сестра"
+    },
+    {
+      "id": "bg_0589",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طباخ",
+      "target": "готвач"
+    },
+    {
+      "id": "bg_0590",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "نجار",
+      "target": "дърводелец"
+    },
+    {
+      "id": "bg_0591",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مزارع",
+      "target": "земеделец"
+    },
+    {
+      "id": "bg_0592",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رياضة",
+      "target": "спорт"
+    },
+    {
+      "id": "bg_0593",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة القدم",
+      "target": "футбол"
+    },
+    {
+      "id": "bg_0594",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة السلة",
+      "target": "баскетбол"
+    },
+    {
+      "id": "bg_0595",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباحة",
+      "target": "плуване"
+    },
+    {
+      "id": "bg_0596",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "جري",
+      "target": "бягане"
+    },
+    {
+      "id": "bg_0597",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة",
+      "target": "топка"
+    },
+    {
+      "id": "bg_0649",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طيار",
+      "target": "пилот"
+    },
+    {
+      "id": "bg_0650",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "خياط",
+      "target": "шивач"
+    },
+    {
+      "id": "bg_0651",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "حلاق",
+      "target": "фризьор"
+    },
+    {
+      "id": "bg_0652",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "بائع",
+      "target": "продавач"
+    },
+    {
+      "id": "bg_0653",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مبرمج",
+      "target": "програмист"
+    },
+    {
+      "id": "bg_0654",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة الطائرة",
+      "target": "волейбол"
+    },
+    {
+      "id": "bg_0655",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تنس",
+      "target": "тенис"
+    },
+    {
+      "id": "bg_0656",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "فريق رياضي",
+      "target": "отбор"
+    },
+    {
+      "id": "bg_0657",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مدرب",
+      "target": "треньор"
+    },
+    {
+      "id": "bg_0658",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ملعب",
+      "target": "стадион"
+    },
+    {
+      "id": "bg_0705",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس معماري",
+      "target": "архитект"
+    },
+    {
+      "id": "bg_0706",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صيدلي",
+      "target": "фармацевт"
+    },
+    {
+      "id": "bg_0707",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صحفي",
+      "target": "журналист"
+    },
+    {
+      "id": "bg_0708",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مترجم",
+      "target": "преводач"
+    },
+    {
+      "id": "bg_0709",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كهربائي",
+      "target": "електротехник"
+    },
+    {
+      "id": "bg_0710",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مباراة",
+      "target": "мач"
+    },
+    {
+      "id": "bg_0711",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "بطولة",
+      "target": "шампионат"
+    },
+    {
+      "id": "bg_0712",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تدريب رياضي",
+      "target": "тренировка"
+    },
+    {
+      "id": "bg_0713",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "فائز",
+      "target": "победител"
+    },
+    {
+      "id": "bg_0598",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خشب",
+      "target": "дървесина"
+    },
+    {
+      "id": "bg_0599",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زجاج",
+      "target": "стъкло"
+    },
+    {
+      "id": "bg_0600",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حديد",
+      "target": "желязо"
+    },
+    {
+      "id": "bg_0601",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بلاستيك",
+      "target": "пластмаса"
+    },
+    {
+      "id": "bg_0602",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قطن",
+      "target": "памук"
+    },
+    {
+      "id": "bg_0603",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "متجر",
+      "target": "магазин"
+    },
+    {
+      "id": "bg_0604",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "سعر",
+      "target": "цена"
+    },
+    {
+      "id": "bg_0605",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نقود",
+      "target": "пари"
+    },
+    {
+      "id": "bg_0606",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رخيص",
+      "target": "евтин"
+    },
+    {
+      "id": "bg_0607",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "غالي الثمن",
+      "target": "скъп"
+    },
+    {
+      "id": "bg_0608",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجر",
+      "target": "камък"
+    },
+    {
+      "id": "bg_0659",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صوف",
+      "target": "вълна"
+    },
+    {
+      "id": "bg_0660",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حرير",
+      "target": "коприна"
+    },
+    {
+      "id": "bg_0661",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جلد طبيعي",
+      "target": "естествена кожа"
+    },
+    {
+      "id": "bg_0662",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نحاس",
+      "target": "бронз"
+    },
+    {
+      "id": "bg_0663",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قماش",
+      "target": "плат"
+    },
+    {
+      "id": "bg_0664",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فاتورة شراء",
+      "target": "фактура"
+    },
+    {
+      "id": "bg_0665",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "تخفيض",
+      "target": "отстъпка"
+    },
+    {
+      "id": "bg_0666",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بقالة",
+      "target": "хранителен магазин"
+    },
+    {
+      "id": "bg_0667",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زبون",
+      "target": "клиент"
+    },
+    {
+      "id": "bg_0668",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صندوق الدفع",
+      "target": "каса"
+    },
+    {
+      "id": "bg_0714",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ألمنيوم",
+      "target": "алуминий"
+    },
+    {
+      "id": "bg_0715",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فولاذ",
+      "target": "стомана"
+    },
+    {
+      "id": "bg_0716",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خزف",
+      "target": "керамика"
+    },
+    {
+      "id": "bg_0717",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "مطاط",
+      "target": "каучук"
+    },
+    {
+      "id": "bg_0718",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "إيصال دفع",
+      "target": "касова бележка"
+    },
+    {
+      "id": "bg_0719",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قائمة التسوق",
+      "target": "списък за пазаруване"
+    },
+    {
+      "id": "bg_0720",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "عربة التسوق",
+      "target": "пазарска количка"
+    },
+    {
+      "id": "bg_0721",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جودة عالية",
+      "target": "високо качество"
+    },
+    {
+      "id": "bg_0722",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "يشتري",
+      "target": "купувам"
+    },
+    {
+      "id": "bg_0543",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شمس",
+      "target": "слънце"
+    },
+    {
+      "id": "bg_0544",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سماء",
+      "target": "небе"
+    },
+    {
+      "id": "bg_0545",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سحابة",
+      "target": "облак"
+    },
+    {
+      "id": "bg_0546",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مطر",
+      "target": "дъжд"
+    },
+    {
+      "id": "bg_0547",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ثلج",
+      "target": "сняг"
+    },
+    {
+      "id": "bg_0548",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رياح",
+      "target": "вятър"
+    },
+    {
+      "id": "bg_0549",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحر",
+      "target": "море"
+    },
+    {
+      "id": "bg_0550",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جبل",
+      "target": "планина"
+    },
+    {
+      "id": "bg_0551",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نهر",
+      "target": "река"
+    },
+    {
+      "id": "bg_0552",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "غابة",
+      "target": "гора"
+    },
+    {
+      "id": "bg_0553",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "طقس",
+      "target": "време"
+    },
+    {
+      "id": "bg_0609",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحيرة",
+      "target": "езеро"
+    },
+    {
+      "id": "bg_0610",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جزيرة",
+      "target": "остров"
+    },
+    {
+      "id": "bg_0611",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "صحراء",
+      "target": "пустиня"
+    },
+    {
+      "id": "bg_0612",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شاطئ",
+      "target": "бряг"
+    },
+    {
+      "id": "bg_0613",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "عاصفة",
+      "target": "буря"
+    },
+    {
+      "id": "bg_0614",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ضباب",
+      "target": "мъгла"
+    },
+    {
+      "id": "bg_0615",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قوس قزح",
+      "target": "дъга"
+    },
+    {
+      "id": "bg_0616",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مشمس",
+      "target": "слънчев"
+    },
+    {
+      "id": "bg_0617",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ممطر",
+      "target": "дъждовен"
+    },
+    {
+      "id": "bg_0618",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بارد",
+      "target": "студен"
+    },
+    {
+      "id": "bg_0669",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مناخ",
+      "target": "климат"
+    },
+    {
+      "id": "bg_0670",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "فصل الربيع",
+      "target": "пролет"
+    },
+    {
+      "id": "bg_0671",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "فصل الخريف",
+      "target": "есен"
+    },
+    {
+      "id": "bg_0672",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شلال",
+      "target": "водопад"
+    },
+    {
+      "id": "bg_0673",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "وادي",
+      "target": "долина"
+    },
+    {
+      "id": "bg_0674",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رطوبة",
+      "target": "влажност"
+    },
+    {
+      "id": "bg_0675",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "درجة الحرارة",
+      "target": "температура"
+    },
+    {
+      "id": "bg_0676",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رعد",
+      "target": "гръм"
+    },
+    {
+      "id": "bg_0677",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "طبيعة",
+      "target": "природа"
+    },
+    {
+      "id": "bg_0565",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة",
+      "target": "кола"
+    },
+    {
+      "id": "bg_0566",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حافلة",
+      "target": "автобус"
+    },
+    {
+      "id": "bg_0567",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار",
+      "target": "влак"
+    },
+    {
+      "id": "bg_0568",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طائرة",
+      "target": "самолет"
+    },
+    {
+      "id": "bg_0569",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفينة",
+      "target": "кораб"
+    },
+    {
+      "id": "bg_0570",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "دراجة هوائية",
+      "target": "колело"
+    },
+    {
+      "id": "bg_0571",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة أجرة",
+      "target": "такси"
+    },
+    {
+      "id": "bg_0572",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "تذكرة",
+      "target": "билет"
+    },
+    {
+      "id": "bg_0573",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حقيبة سفر",
+      "target": "куфар"
+    },
+    {
+      "id": "bg_0574",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مطار",
+      "target": "летище"
+    },
+    {
+      "id": "bg_0575",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طريق",
+      "target": "път"
+    },
+    {
+      "id": "bg_0629",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة قطار",
+      "target": "гара"
+    },
+    {
+      "id": "bg_0630",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "موقف حافلات",
+      "target": "автобусна спирка"
+    },
+    {
+      "id": "bg_0631",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار الأنفاق",
+      "target": "метро"
+    },
+    {
+      "id": "bg_0632",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "فندق",
+      "target": "хотел"
+    },
+    {
+      "id": "bg_0633",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "جواز سفر",
+      "target": "паспорт"
+    },
+    {
+      "id": "bg_0634",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "خريطة",
+      "target": "карта"
+    },
+    {
+      "id": "bg_0635",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "رحلة سفر",
+      "target": "пътуване"
+    },
+    {
+      "id": "bg_0636",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مسافر",
+      "target": "пътник"
+    },
+    {
+      "id": "bg_0637",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سائق",
+      "target": "шофьор"
+    },
+    {
+      "id": "bg_0638",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ميناء",
+      "target": "пристанище"
+    },
+    {
+      "id": "bg_0687",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حجز فندقي",
+      "target": "резервация"
+    },
+    {
+      "id": "bg_0688",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "إقلاع الطائرة",
+      "target": "излитане"
+    },
+    {
+      "id": "bg_0689",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "هبوط الطائرة",
+      "target": "кацане"
+    },
+    {
+      "id": "bg_0690",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ازدحام مروري",
+      "target": "задръстване"
+    },
+    {
+      "id": "bg_0691",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "إشارة مرور",
+      "target": "светофар"
+    },
+    {
+      "id": "bg_0692",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "رخصة قيادة",
+      "target": "шофьорска книжка"
+    },
+    {
+      "id": "bg_0693",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة وقود",
+      "target": "бензиностанция"
+    },
+    {
+      "id": "bg_0694",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "بطاقة صعود الطائرة",
+      "target": "бордна карта"
+    },
+    {
+      "id": "bg_0695",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "يسافر",
+      "target": "пътувам"
+    },
+    {
+      "id": "39",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "стая"
+    }
+  ]
+}

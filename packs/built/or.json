@@ -1,0 +1,187 @@
+{
+  "lang": "or",
+  "generated_at_utc": "2026-11-29T06:56:42Z",
+  "count": 20,
+  "items": [
+    {
+      "id": "or_0001",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حقيبة سفر",
+      "target": "ସୁଟକେସ୍"
+    },
+    {
+      "id": "or_0002",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفر",
+      "target": "ଭ୍ରମଣ"
+    },
+    {
+      "id": "or_0003",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مطار",
+      "target": "ବିମାନବନ୍ଦର"
+    },
+    {
+      "id": "or_0004",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة",
+      "target": "ଷ୍ଟେସନ"
+    },
+    {
+      "id": "or_0005",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "خريطة",
+      "target": "ମାନଚିତ୍ର"
+    },
+    {
+      "id": "or_0006",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "شاحنة",
+      "target": "ଟ୍ରକ"
+    },
+    {
+      "id": "or_0007",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار أنفاق",
+      "target": "ମେଟ୍ରୋ"
+    },
+    {
+      "id": "or_0008",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "جواز سفر",
+      "target": "ପାସପୋର୍ଟ"
+    },
+    {
+      "id": "or_0009",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "فندق",
+      "target": "ହୋଟେଲ"
+    },
+    {
+      "id": "or_0010",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "رحلة",
+      "target": "ଯାତ୍ରା"
+    },
+    {
+      "id": "or_0011",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سائق",
+      "target": "ଡ୍ରାଇଭର"
+    },
+    {
+      "id": "or_0012",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "راكب",
+      "target": "ଯାତ୍ରୀ"
+    },
+    {
+      "id": "or_0013",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "عجلة",
+      "target": "ଚକ"
+    },
+    {
+      "id": "or_0014",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وقود",
+      "target": "ଇନ୍ଧନ"
+    },
+    {
+      "id": "or_0015",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حركة المرور",
+      "target": "ଟ୍ରାଫିକ"
+    },
+    {
+      "id": "or_0016",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ميناء",
+      "target": "ବନ୍ଦର"
+    },
+    {
+      "id": "or_0017",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وجهة سفر",
+      "target": "ଗନ୍ତବ୍ୟ"
+    },
+    {
+      "id": "or_0018",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مغادرة",
+      "target": "ପ୍ରସ୍ଥାନ"
+    },
+    {
+      "id": "or_0019",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وصول",
+      "target": "ଆଗମନ"
+    },
+    {
+      "id": "or_0020",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "بوصلة",
+      "target": "ଦିଗବାରେଣୀ"
+    }
+  ]
+}

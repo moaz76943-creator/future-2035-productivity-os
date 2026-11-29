@@ -1,0 +1,6379 @@
+{
+  "lang": "kn",
+  "generated_at_utc": "2026-11-29T06:56:42Z",
+  "count": 708,
+  "items": [
+    {
+      "id": "kn_0125",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ثلاجة",
+      "target": "ಶೈತ್ಯಾಗಾರ"
+    },
+    {
+      "id": "kn_0126",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن",
+      "target": "ಒವನ್"
+    },
+    {
+      "id": "kn_0127",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "موقد",
+      "target": "ಒಲೆ"
+    },
+    {
+      "id": "kn_0128",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة ملابس",
+      "target": "ಬಟ್ಟೆ ಒಗೆಯುವ ಯಂತ್ರ"
+    },
+    {
+      "id": "kn_0129",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مروحة",
+      "target": "ಫ್ಯಾನ್"
+    },
+    {
+      "id": "kn_0130",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكيف هواء",
+      "target": "ವಾತಾನಿ"
+    },
+    {
+      "id": "kn_0131",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكواة",
+      "target": "ಇಸ್ತ್ರಿ ಪೆಟ್ಟಿಗೆ"
+    },
+    {
+      "id": "kn_0132",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غلاية كهربائية",
+      "target": "ಕೇಟಲ್"
+    },
+    {
+      "id": "kn_0133",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "تلفاز",
+      "target": "ದೂರದರ್ಶನ"
+    },
+    {
+      "id": "kn_0134",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مصباح كهربائي",
+      "target": "ವಿದ್ಯುತ್ ದೀಪ"
+    },
+    {
+      "id": "kn_0135",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ميكروويف",
+      "target": "ಮೈಕ್ರೋವೇವ್"
+    },
+    {
+      "id": "kn_0136",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "خلاط",
+      "target": "ಬ್ಲೆಂಡರ್"
+    },
+    {
+      "id": "kn_0137",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محمصة خبز",
+      "target": "ಟೋಸ್ಟರ್"
+    },
+    {
+      "id": "kn_0138",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكنسة كهربائية",
+      "target": "ವ್ಯಾಕ್ಯೂಮ್ ಕ್ಲೀನರ್"
+    },
+    {
+      "id": "kn_0139",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة أطباق",
+      "target": "ಪಾತ್ರೆ ತೊಳೆಯುವ ಯಂತ್ರ"
+    },
+    {
+      "id": "kn_0140",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجمد",
+      "target": "ಫ್ರೀಜರ್"
+    },
+    {
+      "id": "kn_0141",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مدفأة",
+      "target": "ಹೀಟರ್"
+    },
+    {
+      "id": "kn_0142",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف شعر",
+      "target": "ಕೂದಲು ಒಣಗಿಸುವ ಯಂತ್ರ"
+    },
+    {
+      "id": "kn_0143",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مفتاح كهرباء",
+      "target": "ಸ್ವಿಚ್"
+    },
+    {
+      "id": "kn_0144",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مقبس كهرباء",
+      "target": "ಸಾಕೆಟ್"
+    },
+    {
+      "id": "kn_0145",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "قابس كهرباء",
+      "target": "ಪ್ಲಗ್"
+    },
+    {
+      "id": "kn_0146",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف ملابس",
+      "target": "ಬಟ್ಟೆ ಒಣಗಿಸುವ ಯಂತ್ರ"
+    },
+    {
+      "id": "kn_0147",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محضر طعام",
+      "target": "ಫುಡ್ ಪ್ರೊಸೆಸರ್"
+    },
+    {
+      "id": "kn_0148",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منقي هواء",
+      "target": "ಗಾಳಿ ಶುದ್ಧೀಕರಣ"
+    },
+    {
+      "id": "kn_0149",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مرطب هواء",
+      "target": "ಹ್ಯೂಮಿಡಿಫೈಯರ್"
+    },
+    {
+      "id": "kn_0150",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منظم حرارة",
+      "target": "ಥರ್ಮೋಸ್ಟಾಟ್"
+    },
+    {
+      "id": "kn_0056",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حمام",
+      "target": "ಸ್ನಾನಗೃಹ"
+    },
+    {
+      "id": "kn_0057",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون",
+      "target": "ಸೋಪು"
+    },
+    {
+      "id": "kn_0058",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة أسنان",
+      "target": "ಹಲ್ಲುಜ್ಜುವ ಬ್ರಷ್"
+    },
+    {
+      "id": "kn_0059",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "معجون أسنان",
+      "target": "ಟೂತ್ ಪೇಸ್ಟ್"
+    },
+    {
+      "id": "kn_0060",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "شامبو",
+      "target": "ಶಾಂಪೂ"
+    },
+    {
+      "id": "kn_0061",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مرآة",
+      "target": "ಕನ್ನಡಿ"
+    },
+    {
+      "id": "kn_0062",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "دش استحمام",
+      "target": "ಶವರ್"
+    },
+    {
+      "id": "kn_0063",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مشط",
+      "target": "ಬಾಚಣಿಗೆ"
+    },
+    {
+      "id": "kn_0064",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة شعر",
+      "target": "ಕೂದಲು ಬಾಚುವ ಬ್ರಷ್"
+    },
+    {
+      "id": "kn_0065",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "إسفنجة",
+      "target": "ಸ್ಪಂಜ್"
+    },
+    {
+      "id": "kn_0066",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حوض استحمام",
+      "target": "ಬಾತ್ ಟಬ್"
+    },
+    {
+      "id": "kn_0067",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مناديل ورقية",
+      "target": "ಟಿಶ್ಯೂ ಪೇಪರ್"
+    },
+    {
+      "id": "kn_0068",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "بلسم شعر",
+      "target": "ಕಂಡಿಷನರ್"
+    },
+    {
+      "id": "kn_0069",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رداء استحمام",
+      "target": "ಬಾತ್ ರೋಬ್"
+    },
+    {
+      "id": "kn_0070",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سجادة حمام",
+      "target": "ಬಾತ್ ಮ್ಯಾಟ್"
+    },
+    {
+      "id": "kn_0071",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رف مناشف",
+      "target": "ಟವಲ್ ಹ್ಯಾಂಗರ್"
+    },
+    {
+      "id": "kn_0072",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ستارة الدش",
+      "target": "ಶವರ್ ಕರ್ಟನ್"
+    },
+    {
+      "id": "kn_0073",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مغسلة يدين",
+      "target": "ವಾಶ್ ಬೇಸಿನ್"
+    },
+    {
+      "id": "kn_0074",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "خيط أسنان",
+      "target": "ಡೆಂಟಲ್ ಫ್ಲಾಸ್"
+    },
+    {
+      "id": "kn_0075",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "غسول فم",
+      "target": "ಮೌತ್ ವಾಶ್"
+    },
+    {
+      "id": "kn_0076",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مصرف ماء",
+      "target": "ಚರಂಡಿ"
+    },
+    {
+      "id": "kn_0720",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "منشفة",
+      "target": "ಟವೆಲ್"
+    },
+    {
+      "id": "kn_0077",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غرفة نوم",
+      "target": "ಮಲಗುವ ಕೋಣೆ"
+    },
+    {
+      "id": "kn_0078",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير",
+      "target": "ಮಂಚ"
+    },
+    {
+      "id": "kn_0079",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة",
+      "target": "ದಿಂಬು"
+    },
+    {
+      "id": "kn_0080",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "بطانية",
+      "target": "ಕಂಬಳಿ"
+    },
+    {
+      "id": "kn_0081",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ملاءة سرير",
+      "target": "ಹಾಸಿಗೆ ಹತ್ತ"
+    },
+    {
+      "id": "kn_0082",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة ملابس",
+      "target": "ಬಟ್ಟೆಯ ಅಲ್ಮಾರಿ"
+    },
+    {
+      "id": "kn_0083",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "منبه",
+      "target": "ಎಚ್ಚರಿಕೆ ಗಡಿಯಾರ"
+    },
+    {
+      "id": "kn_0084",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مصباح طاولة",
+      "target": "ಮೇಜು ದೀಪ"
+    },
+    {
+      "id": "kn_0085",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "علاقة ملابس",
+      "target": "ಹೇಂಗರ್"
+    },
+    {
+      "id": "kn_0086",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مرتبة سرير",
+      "target": "ಹಾಸಿಗೆ"
+    },
+    {
+      "id": "kn_0087",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف",
+      "target": "ಹೊದಿಕೆ"
+    },
+    {
+      "id": "kn_0088",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء وسادة",
+      "target": "ದಿಂಬಿನ ಹೋಳಿಕೆ"
+    },
+    {
+      "id": "kn_0089",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة جانبية",
+      "target": "ರಾತ್ರಿ ಮೇಜು"
+    },
+    {
+      "id": "kn_0090",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة أدراج",
+      "target": "ಡ್ರಾಯರ್ ಅಲ್ಮಾರಿ"
+    },
+    {
+      "id": "kn_0091",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "درج",
+      "target": "ಡ್ರಾಯರ್"
+    },
+    {
+      "id": "kn_0092",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير بطابقين",
+      "target": "ಬಂಕ್ ಬೆಡ್"
+    },
+    {
+      "id": "kn_0093",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مهد طفل",
+      "target": "ಮಗುವಿನ ತೊಟ್ಟಿಲು"
+    },
+    {
+      "id": "kn_0094",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف محشو",
+      "target": "ಡುವೆಟ್"
+    },
+    {
+      "id": "kn_0095",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مفرش سرير",
+      "target": "ಹಾಸಿಗೆ ಹೊದಿಕೆ"
+    },
+    {
+      "id": "kn_0096",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لوح رأس السرير",
+      "target": "ಮಂಚದ ತಲೆಭಾಗ"
+    },
+    {
+      "id": "kn_0097",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة زينة",
+      "target": "ಅಂದಗೊಳಿಸುವ ಮೇಜು"
+    },
+    {
+      "id": "kn_0098",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ستائر معتمة",
+      "target": "ಕತ್ತಲೆ ಪರದೆಗಳು"
+    },
+    {
+      "id": "kn_0001",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أحمر",
+      "target": "кепу"
+    },
+    {
+      "id": "kn_0002",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق",
+      "target": "नीли"
+    },
+    {
+      "id": "kn_0003",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أخضر",
+      "target": "Пachine"
+    },
+    {
+      "id": "kn_0004",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أبيض",
+      "target": "Были"
+    },
+    {
+      "id": "kn_0005",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "برتقالي",
+      "target": "Китары"
+    },
+    {
+      "id": "kn_0006",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "وردي",
+      "target": "гулabe"
+    },
+    {
+      "id": "kn_0007",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بنفسجي",
+      "target": "Бендалы"
+    },
+    {
+      "id": "kn_0008",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بني",
+      "target": "Дгире"
+    },
+    {
+      "id": "kn_0009",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "رمادي",
+      "target": "Буди"
+    },
+    {
+      "id": "kn_0010",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "ذهبي",
+      "target": "Бгара"
+    },
+    {
+      "id": "kn_0011",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فضي",
+      "target": "Белли"
+    },
+    {
+      "id": "kn_0012",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بيج",
+      "target": "Далде"
+    },
+    {
+      "id": "kn_0013",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "كحلي",
+      "target": "Гадгу"
+    },
+    {
+      "id": "kn_0014",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "تركوازي",
+      "target": "Туркоис"
+    },
+    {
+      "id": "kn_0015",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زيتوني",
+      "target": "Оливи"
+    },
+    {
+      "id": "kn_0016",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عنابي",
+      "target": "Гдара"
+    },
+    {
+      "id": "kn_0017",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "سماوي",
+      "target": "Акаши нили"
+    },
+    {
+      "id": "kn_0018",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فاتح",
+      "target": "Лигу"
+    },
+    {
+      "id": "kn_0019",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "داكن",
+      "target": "Гаты"
+    },
+    {
+      "id": "kn_0020",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "قرمزي",
+      "target": "Карми"
+    },
+    {
+      "id": "kn_0021",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زمردي",
+      "target": "Паче"
+    },
+    {
+      "id": "kn_0022",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عاجي",
+      "target": "Анеге"
+    },
+    {
+      "id": "kn_0023",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "نيلي",
+      "target": "Нили"
+    },
+    {
+      "id": "kn_0675",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أصفر",
+      "target": "ಹಳದಿ"
+    },
+    {
+      "id": "kn_0676",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أسود",
+      "target": "ಕಪ್ಪು"
+    },
+    {
+      "id": "kn_0151",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "حديقة",
+      "target": "ತೋಟ"
+    },
+    {
+      "id": "kn_0152",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مكنسة يدوية",
+      "target": "ಪೊರಕೆ"
+    },
+    {
+      "id": "kn_0153",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "دلو",
+      "target": "ಬಕೆಟ್"
+    },
+    {
+      "id": "kn_0154",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة مهملات",
+      "target": "ಕಸದ ಬುಟ್ಟಿ"
+    },
+    {
+      "id": "kn_0155",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عشب",
+      "target": "ಹುಲ್ಲು"
+    },
+    {
+      "id": "kn_0156",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "زهرة",
+      "target": "ಹೂವು"
+    },
+    {
+      "id": "kn_0157",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "شجرة",
+      "target": "ಮರ"
+    },
+    {
+      "id": "kn_0158",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سياج",
+      "target": "ಬೇಲಿ"
+    },
+    {
+      "id": "kn_0159",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "بوابة",
+      "target": "ಬಾಗಿಲು"
+    },
+    {
+      "id": "kn_0160",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "تربة",
+      "target": "ಮಣ್ಣು"
+    },
+    {
+      "id": "kn_0161",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ممسحة أرضية",
+      "target": "ಮೂಪ್"
+    },
+    {
+      "id": "kn_0162",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرود غبار",
+      "target": "ಸಸಾರ"
+    },
+    {
+      "id": "kn_0163",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منظف غسيل",
+      "target": "ಡಿಟರ್ಜೆಂಟ್"
+    },
+    {
+      "id": "kn_0164",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "خرطوم ماء",
+      "target": "ಹೋಸ್"
+    },
+    {
+      "id": "kn_0165",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مرشة ماء",
+      "target": "ನೀರುಹಾಕುವ ಪಾತ್ರೆ"
+    },
+    {
+      "id": "kn_0166",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "أصيص نبات",
+      "target": "ಹೂವಿನ ಕುಂಡ"
+    },
+    {
+      "id": "kn_0167",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرفة",
+      "target": "ಗುದ್ದಲಿ"
+    },
+    {
+      "id": "kn_0168",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقعد حديقة",
+      "target": "ಬೆಂಚ್"
+    },
+    {
+      "id": "kn_0169",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منفضة غبار",
+      "target": "ಧೂಳು ತೆಗೆಯುವ ಸಾಧನ"
+    },
+    {
+      "id": "kn_0170",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة غسيل",
+      "target": "ಬಟ್ಟೆ ಬುಟ್ಟಿ"
+    },
+    {
+      "id": "kn_0171",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشبك غسيل",
+      "target": "ಬಟ್ಟೆ ಕ್ಲಿಪ್"
+    },
+    {
+      "id": "kn_0172",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "جزازة عشب",
+      "target": "ಹುಲ್ಲು ಕತ್ತುವ ಯಂತ್ರ"
+    },
+    {
+      "id": "kn_0173",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشط حديقة",
+      "target": "ಹಾರೆ"
+    },
+    {
+      "id": "kn_0174",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عربة يدوية",
+      "target": "ಕೈಬಂಡಿ"
+    },
+    {
+      "id": "kn_0175",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سماد طبيعي",
+      "target": "ಕಾಂಪೋಸ್ಟ್"
+    },
+    {
+      "id": "kn_0176",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقص تقليم",
+      "target": "ಕತ್ತರಿ"
+    },
+    {
+      "id": "kn_0024",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مطبخ",
+      "target": "Адаге"
+    },
+    {
+      "id": "kn_0025",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "طبق",
+      "target": "Тарте"
+    },
+    {
+      "id": "kn_0027",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كأس زجاجي",
+      "target": "Лоти"
+    },
+    {
+      "id": "kn_0028",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة",
+      "target": "Чаме"
+    },
+    {
+      "id": "kn_0029",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوكة",
+      "target": "Мого"
+    },
+    {
+      "id": "kn_0030",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سكين طعام",
+      "target": "Чаку"
+    },
+    {
+      "id": "kn_0031",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "وعاء عميق",
+      "target": "Гинде"
+    },
+    {
+      "id": "kn_0032",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "قدر طبخ",
+      "target": "Бамбе"
+    },
+    {
+      "id": "kn_0033",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقلاة",
+      "target": "Очи"
+    },
+    {
+      "id": "kn_0034",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق شاي",
+      "target": "Чинигу"
+    },
+    {
+      "id": "kn_0035",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فنجان كبير",
+      "target": "Додда кепу"
+    },
+    {
+      "id": "kn_0036",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صينية",
+      "target": "Тале"
+    },
+    {
+      "id": "kn_0037",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "حوض المطبخ",
+      "target": "Синки"
+    },
+    {
+      "id": "kn_0038",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صنبور",
+      "target": "Наиру"
+    },
+    {
+      "id": "kn_0039",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "لوح تقطيع",
+      "target": "ಕತ್ತரிམಹಣೆ"
+    },
+    {
+      "id": "kn_0040",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة",
+      "target": "ಶೋಧಕ"
+    },
+    {
+      "id": "kn_0041",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مبشرة",
+      "target": "ತುರಿಮಣೆ"
+    },
+    {
+      "id": "kn_0042",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مغرفة",
+      "target": "ಸೌತೆ"
+    },
+    {
+      "id": "kn_0043",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة تقليب",
+      "target": "ಕವಚ"
+    },
+    {
+      "id": "kn_0044",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقشرة",
+      "target": "ಸಿಪ್ಪೆ ಸುಲಿಯುವ ಸಾಧನ"
+    },
+    {
+      "id": "kn_0045",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مئزر مطبخ",
+      "target": "ಅಡುಗೆಯಂಗಿ"
+    },
+    {
+      "id": "kn_0046",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منديل طعام",
+      "target": "ಬಟ್ಟೆ ಕರವಸ್ತ್ರ"
+    },
+    {
+      "id": "kn_0047",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق ماء",
+      "target": "ನೀರಿನ ಜಗ್"
+    },
+    {
+      "id": "kn_0048",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "غطاء القدر",
+      "target": "ಮುಚ್ಚಳ"
+    },
+    {
+      "id": "kn_0049",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خزانة مطبخ",
+      "target": "ಪಾತ್ರೆಗಳ ಬೀರು"
+    },
+    {
+      "id": "kn_0050",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خفاقة يدوية",
+      "target": "ಮನೆಗುಟ್ಟುಕ"
+    },
+    {
+      "id": "kn_0051",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوبك عجين",
+      "target": "ಲಟ್ಟಣಿಗೆ"
+    },
+    {
+      "id": "kn_0052",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة معكرونة",
+      "target": "ಪಾಸ್ತಾ ಸೋಸಿ"
+    },
+    {
+      "id": "kn_0053",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملاقط طعام",
+      "target": "ಚಿಮುಟ"
+    },
+    {
+      "id": "kn_0054",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فتاحة علب",
+      "target": "ಟಿನ್ ಓಪನರ್"
+    },
+    {
+      "id": "kn_0055",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مخزن المؤن",
+      "target": "ಉಗ್ರಾಣ"
+    },
+    {
+      "id": "kn_0099",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "غرفة معيشة",
+      "target": "ಲಿವಿಂಗ್ ರೂಮ್"
+    },
+    {
+      "id": "kn_0100",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "أريكة",
+      "target": "ಸೋಫಾ"
+    },
+    {
+      "id": "kn_0101",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي",
+      "target": "ಕುರ್ಚಿ"
+    },
+    {
+      "id": "kn_0102",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة",
+      "target": "ಮೇಜು"
+    },
+    {
+      "id": "kn_0103",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "سجادة",
+      "target": "ಕಾರ್ಪೆಟ್"
+    },
+    {
+      "id": "kn_0104",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستارة",
+      "target": "ಪರದೆ"
+    },
+    {
+      "id": "kn_0106",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "نافذة",
+      "target": "ಕಿಟಕಿ"
+    },
+    {
+      "id": "kn_0107",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "جدار",
+      "target": "ಗೋಡೆ"
+    },
+    {
+      "id": "kn_0108",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "أرضية",
+      "target": "ನೆಲ"
+    },
+    {
+      "id": "kn_0109",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "سقف",
+      "target": "ಛಾವಣಿ"
+    },
+    {
+      "id": "kn_0110",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "رف",
+      "target": "ಶೆಲ್ಫ್"
+    },
+    {
+      "id": "kn_0111",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ساعة حائط",
+      "target": "ಗೋಡೆ ಗಡಿಯಾರ"
+    },
+    {
+      "id": "kn_0112",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مفتاح",
+      "target": "ಕೀಲಿ ಕೈ"
+    },
+    {
+      "id": "kn_0113",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي بذراعين",
+      "target": "ಕೈಕುರ್ಚಿ"
+    },
+    {
+      "id": "kn_0114",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة قهوة",
+      "target": "ಕಾಫಿ ಮೇಜು"
+    },
+    {
+      "id": "kn_0115",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مكتبة كتب",
+      "target": "ಪುಸ್ತಕದ al"
+    },
+    {
+      "id": "kn_0116",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "بساط صغير",
+      "target": "ಮಕ್ಕಿ"
+    },
+    {
+      "id": "kn_0117",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "وسادة أريكة",
+      "target": "ಸೋಫಾ ದಿಂಬು"
+    },
+    {
+      "id": "kn_0118",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممر",
+      "target": "ಕಾರಿಡಾರ್"
+    },
+    {
+      "id": "kn_0119",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "درج المنزل",
+      "target": "ಮೆಟ್ಟಿಲುಗಳು"
+    },
+    {
+      "id": "kn_0120",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "شرفة",
+      "target": "ಬಾಲ್ಕನಿ"
+    },
+    {
+      "id": "kn_0121",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مقبض الباب",
+      "target": "ಬಾಗಿಳ ಹಿಡುin"
+    },
+    {
+      "id": "kn_0122",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "قفل",
+      "target": "ಬಾನ್ಯ"
+    },
+    {
+      "id": "kn_0123",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مسند قدمين",
+      "target": "ಕಾಲುಮನೆ"
+    },
+    {
+      "id": "kn_0124",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستائر شرائح",
+      "target": "ಬ್ಲೈಂಡ್ಸ್"
+    },
+    {
+      "id": "kn_0677",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ثريا",
+      "target": "ঝাড়লণ্ঠন"
+    },
+    {
+      "id": "kn_0290",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رأس",
+      "target": "ತಲೆ"
+    },
+    {
+      "id": "kn_0291",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وجه",
+      "target": "ಮುಖ"
+    },
+    {
+      "id": "kn_0292",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "عين",
+      "target": "ಕಣ್ಣು"
+    },
+    {
+      "id": "kn_0293",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أذن",
+      "target": "ಕಿವಿ"
+    },
+    {
+      "id": "kn_0294",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أنف",
+      "target": "ಮೂಗು"
+    },
+    {
+      "id": "kn_0295",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فم",
+      "target": "ಬಾಯಿ"
+    },
+    {
+      "id": "kn_0296",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سن",
+      "target": "ಹಲ್ಲು"
+    },
+    {
+      "id": "kn_0297",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "شعر",
+      "target": "ಕೂದಲು"
+    },
+    {
+      "id": "kn_0298",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يد",
+      "target": "ಕೈ"
+    },
+    {
+      "id": "kn_0299",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "إصبع",
+      "target": "ಬೆರಳು"
+    },
+    {
+      "id": "kn_0300",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ذراع",
+      "target": "ಕೈತೋಳು"
+    },
+    {
+      "id": "kn_0301",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ساق",
+      "target": "ಕಾಲು"
+    },
+    {
+      "id": "kn_0302",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قدم",
+      "target": "ಪಾದ"
+    },
+    {
+      "id": "kn_0303",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قلب",
+      "target": "ಹೃದಯ"
+    },
+    {
+      "id": "kn_0304",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صحة",
+      "target": "ಆರೋಗ್ಯ"
+    },
+    {
+      "id": "kn_0305",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "دواء",
+      "target": "ಔಷಧಿ"
+    },
+    {
+      "id": "kn_0306",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رقبة",
+      "target": "ಕುತ್ತಿಗೆ"
+    },
+    {
+      "id": "kn_0307",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كتف",
+      "target": "ಭುಜ"
+    },
+    {
+      "id": "kn_0308",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ظهر",
+      "target": "ಬೆನ್ನು"
+    },
+    {
+      "id": "kn_0309",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ركبة",
+      "target": "ಮೊಣಕಾಲು"
+    },
+    {
+      "id": "kn_0310",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معدة",
+      "target": "ಹೊಟ್ಟೆ"
+    },
+    {
+      "id": "kn_0311",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "لسان",
+      "target": "ನಾಲಿಗೆ"
+    },
+    {
+      "id": "kn_0312",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "جبين",
+      "target": "ನೆತ್ತಿ"
+    },
+    {
+      "id": "kn_0313",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كوع",
+      "target": "ಮೊಣಕೈ"
+    },
+    {
+      "id": "kn_0314",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معصم",
+      "target": "ಮಣಿಕಟ್ಟು"
+    },
+    {
+      "id": "kn_0315",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كاحل",
+      "target": "ಗಂಟಲು"
+    },
+    {
+      "id": "kn_0316",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "حمى",
+      "target": "ಜ್ವರ"
+    },
+    {
+      "id": "kn_0317",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سعال",
+      "target": "ಕೆಮ್ಮು"
+    },
+    {
+      "id": "kn_0318",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صداع",
+      "target": "ತಲೆನೋವು"
+    },
+    {
+      "id": "kn_0319",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ضمادة",
+      "target": "ಬಾಂಡೇಜ್"
+    },
+    {
+      "id": "kn_0320",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فيتامين",
+      "target": "ವಿಟಮಿನ್"
+    },
+    {
+      "id": "kn_0321",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مناعة",
+      "target": "ರೋಗನಿರೋಧಕ ಶಕ್ತಿ"
+    },
+    {
+      "id": "kn_0263",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قميص",
+      "target": "ಶರ್ಟ್"
+    },
+    {
+      "id": "kn_0264",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بنطال",
+      "target": "ಪ್ಯಾಂಟ್"
+    },
+    {
+      "id": "kn_0265",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء",
+      "target": "ಪಾದರಕ್ಷೆ"
+    },
+    {
+      "id": "kn_0266",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جورب",
+      "target": "ಕಾಲುಚೀಲ"
+    },
+    {
+      "id": "kn_0267",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف",
+      "target": "ಕೋಟ್"
+    },
+    {
+      "id": "kn_0268",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سترة",
+      "target": "ಜಾಕೆಟ್"
+    },
+    {
+      "id": "kn_0269",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قبعة",
+      "target": "ಟೋಪಿ"
+    },
+    {
+      "id": "kn_0270",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "فستان",
+      "target": "ಉಡುಪು"
+    },
+    {
+      "id": "kn_0271",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "تنورة",
+      "target": "ಸ್ಕರ್ಟ್"
+    },
+    {
+      "id": "kn_0272",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حزام",
+      "target": "ಬೆಲ್ಟ್"
+    },
+    {
+      "id": "kn_0273",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حقيبة",
+      "target": "ಚೀಲ"
+    },
+    {
+      "id": "kn_0274",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "نظارات",
+      "target": "ಕನ್ನಡಕ"
+    },
+    {
+      "id": "kn_0275",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كنزة صوفية",
+      "target": "ಸ್ವೆಟರ್"
+    },
+    {
+      "id": "kn_0276",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "وشاح",
+      "target": "ಸ್ಕಾರ್ಫ್"
+    },
+    {
+      "id": "kn_0277",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قفازات",
+      "target": "ಕೈಗವಸುಗಳು"
+    },
+    {
+      "id": "kn_0278",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء رياضي",
+      "target": "ಸ್ನೀಕರ್ಸ್"
+    },
+    {
+      "id": "kn_0279",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء طويل",
+      "target": "ಬೂಟುಗಳು"
+    },
+    {
+      "id": "kn_0280",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "صندل",
+      "target": "ಚಪ್ಪಲಿಗಳು"
+    },
+    {
+      "id": "kn_0281",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "خف منزلي",
+      "target": "ಮನೆಯ ಚಪ್ಪಲಿ"
+    },
+    {
+      "id": "kn_0282",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بدلة رسمية",
+      "target": "ಸೂಟ್"
+    },
+    {
+      "id": "kn_0283",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ربطة عنق",
+      "target": "ನೆಕ್‌ಟೈ"
+    },
+    {
+      "id": "kn_0284",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس نوم",
+      "target": "ನೈಟ್‌ವೇರ್"
+    },
+    {
+      "id": "kn_0285",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جيب",
+      "target": "ಪಾಕೆಟ್"
+    },
+    {
+      "id": "kn_0286",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "زر",
+      "target": "ಗುಂಡಿ"
+    },
+    {
+      "id": "kn_0287",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سحاب",
+      "target": "ಜಿಪ್"
+    },
+    {
+      "id": "kn_0288",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ياقة",
+      "target": "ಕಾಲರ್"
+    },
+    {
+      "id": "kn_0678",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "مظلة مطر",
+      "target": "గొడుగు"
+    },
+    {
+      "id": "kn_0322",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عائلة",
+      "target": "ಕುಟುಂಬ"
+    },
+    {
+      "id": "kn_0323",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أب",
+      "target": "ತಂದೆ"
+    },
+    {
+      "id": "kn_0324",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أم",
+      "target": "ತಾಯಿ"
+    },
+    {
+      "id": "kn_0325",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخ",
+      "target": "ಸೋದರ"
+    },
+    {
+      "id": "kn_0326",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخت",
+      "target": "ಸೋದರಿ"
+    },
+    {
+      "id": "kn_0327",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن",
+      "target": "ಮಗ"
+    },
+    {
+      "id": "kn_0328",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابنة",
+      "target": "ಮಗಳು"
+    },
+    {
+      "id": "kn_0329",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جد",
+      "target": "ಅಜ್ಜ"
+    },
+    {
+      "id": "kn_0330",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جدة",
+      "target": "ಅಜ್ಜಿ"
+    },
+    {
+      "id": "kn_0331",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صديق",
+      "target": "ಸ್ನೇಹಿತ"
+    },
+    {
+      "id": "kn_0332",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "طفل",
+      "target": "ಮಗು"
+    },
+    {
+      "id": "kn_0333",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "سعيد",
+      "target": "ಸಂತೋಷ"
+    },
+    {
+      "id": "kn_0334",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "لطيف",
+      "target": "ದಯೆ"
+    },
+    {
+      "id": "kn_0335",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "قوي",
+      "target": "ಬಲಶಾಲಿ"
+    },
+    {
+      "id": "kn_0336",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ذكي",
+      "target": "ಬುದ್ಧಿವಂತ"
+    },
+    {
+      "id": "kn_0337",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "هادئ",
+      "target": "ಶಾಂತ"
+    },
+    {
+      "id": "kn_0338",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عم أو خال",
+      "target": "ಚಿಕ್ಕಪ್ಪ"
+    },
+    {
+      "id": "kn_0339",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عمة أو خالة",
+      "target": "ಚಿಕ್ಕಮ್ಮ"
+    },
+    {
+      "id": "kn_0340",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن العم",
+      "target": "ಸೋದರ ಸಂಬಂಧಿ"
+    },
+    {
+      "id": "kn_0341",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جار",
+      "target": "ಪಕ್ಕದ ಮನೆಯವರು"
+    },
+    {
+      "id": "kn_0342",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صادق",
+      "target": "ಸತ್ಯವಂತ"
+    },
+    {
+      "id": "kn_0343",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "شجاع",
+      "target": "ಧೈರ್ಯಶಾಲಿ"
+    },
+    {
+      "id": "kn_0344",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صبور",
+      "target": "ತಾಳ್ಮೆಯ"
+    },
+    {
+      "id": "kn_0345",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مهذب",
+      "target": "ವಿನಮ್ರ"
+    },
+    {
+      "id": "kn_0346",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "نشيط",
+      "target": "ಚುರುಕು"
+    },
+    {
+      "id": "kn_0347",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متعاون",
+      "target": "ಸಹಕಾರಿ"
+    },
+    {
+      "id": "kn_0348",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ممتن",
+      "target": "ಕೃತಜ್ಞ"
+    },
+    {
+      "id": "kn_0349",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متفائل",
+      "target": "ಉಲ್ಲಾಸ"
+    },
+    {
+      "id": "kn_0350",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "كريم",
+      "target": "ಉದಾರ"
+    },
+    {
+      "id": "kn_0352",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "حكيم",
+      "target": "ಜ್ಞಾನಿ"
+    },
+    {
+      "id": "kn_0353",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مسؤول",
+      "target": "ಜವಾಬ್ದಾರಿಯುತ"
+    },
+    {
+      "id": "kn_0354",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "فضولي للعلم",
+      "target": "ಜಿಜ್ಞಾಸು"
+    },
+    {
+      "id": "kn_0355",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مبدع",
+      "target": "ಸೃಜನಶೀಲ"
+    },
+    {
+      "id": "kn_0209",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "ماء",
+      "target": "ನೀರು"
+    },
+    {
+      "id": "kn_0210",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "خبز",
+      "target": "ಬ್ರೆಡ್"
+    },
+    {
+      "id": "kn_0211",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حليب",
+      "target": "ಹಾಲು"
+    },
+    {
+      "id": "kn_0212",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "جبن",
+      "target": "ಚೀಸ್"
+    },
+    {
+      "id": "kn_0213",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بيضة",
+      "target": "ಮೊಟ್ಟೆ"
+    },
+    {
+      "id": "kn_0214",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبدة",
+      "target": "ಬೆಣ್ಣೆ"
+    },
+    {
+      "id": "kn_0215",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عسل",
+      "target": "ಜೇನುತುಪ್ಪ"
+    },
+    {
+      "id": "kn_0216",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شاي",
+      "target": "ಚಹಾ"
+    },
+    {
+      "id": "kn_0217",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "قهوة",
+      "target": "ಕಾಫಿ"
+    },
+    {
+      "id": "kn_0218",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عصير",
+      "target": "ಜ್ಯೂಸ್"
+    },
+    {
+      "id": "kn_0219",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "دجاج",
+      "target": "ಕೋಳಿ ಮಾಂಸ"
+    },
+    {
+      "id": "kn_0220",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سمك",
+      "target": "ಮೀನು"
+    },
+    {
+      "id": "kn_0221",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم بقر",
+      "target": "ಗೋಮಾಂಸ"
+    },
+    {
+      "id": "kn_0222",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء",
+      "target": "ಸೂಪ್"
+    },
+    {
+      "id": "kn_0223",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سلطة",
+      "target": "ಸಲಾಡ್"
+    },
+    {
+      "id": "kn_0224",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "كعكة",
+      "target": "ಕೇಕ್"
+    },
+    {
+      "id": "kn_0225",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبادي",
+      "target": "ಮೊಸರು"
+    },
+    {
+      "id": "kn_0226",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مربى",
+      "target": "ಜಾಮ್"
+    },
+    {
+      "id": "kn_0227",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "معكرونة",
+      "target": "ಪಾಸ್ತಾ"
+    },
+    {
+      "id": "kn_0228",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شطيرة",
+      "target": "ಸ್ಯಾಂಡ್‌ವಿಚ್"
+    },
+    {
+      "id": "kn_0229",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بسكويت",
+      "target": "ಬಿಸ್ಕತ್ತು"
+    },
+    {
+      "id": "kn_0230",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مثلجات",
+      "target": "ಐಸ್ ಕ್ರೀಮ್"
+    },
+    {
+      "id": "kn_0231",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم ضأن",
+      "target": "ಕುರಿ ಮಾಂಸ"
+    },
+    {
+      "id": "kn_0232",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطيرة",
+      "target": "ಪೈ"
+    },
+    {
+      "id": "kn_0233",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطور",
+      "target": "ಉಪಾಹಾರ"
+    },
+    {
+      "id": "kn_0234",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "غداء",
+      "target": "ಮಧ್ಯಾಹ್ನದ ಊಟ"
+    },
+    {
+      "id": "kn_0235",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عشاء",
+      "target": "ರಾತ್ರಿ ಊಟ"
+    },
+    {
+      "id": "kn_0236",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "وجبة خفيفة",
+      "target": "ತಿಂಡಿ"
+    },
+    {
+      "id": "kn_0237",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء مرق",
+      "target": "ಸಾರು"
+    },
+    {
+      "id": "kn_0238",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عجينة",
+      "target": "ಹಿಟ್ಟು"
+    },
+    {
+      "id": "kn_0177",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تفاحة",
+      "target": "ಸೇಬು"
+    },
+    {
+      "id": "kn_0178",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "موزة",
+      "target": "ಬಾಳೆಹಣ್ಣು"
+    },
+    {
+      "id": "kn_0179",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "عنب",
+      "target": "ದ್ರಾಕ್ಷಿ"
+    },
+    {
+      "id": "kn_0180",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطيخ",
+      "target": "ಕಲ್ಲಂಗಡಿ"
+    },
+    {
+      "id": "kn_0181",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فراولة",
+      "target": "ಸ್ಟ್ರಾಬೆರಿ"
+    },
+    {
+      "id": "kn_0182",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ليمون",
+      "target": "ನಿಂಬೆ ಹಣ್ಣು"
+    },
+    {
+      "id": "kn_0183",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "طماطم",
+      "target": "ಟೊಮೆಟೊ"
+    },
+    {
+      "id": "kn_0184",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطاطس",
+      "target": "ಆಲೂಗಡ್ಡೆ"
+    },
+    {
+      "id": "kn_0185",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "جزر",
+      "target": "ಕ್ಯಾರೆಟ್"
+    },
+    {
+      "id": "kn_0186",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بصل",
+      "target": "ಈರುಳ್ಳಿ"
+    },
+    {
+      "id": "kn_0187",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خيار",
+      "target": "ಸೌತೆಕಾಯಿ"
+    },
+    {
+      "id": "kn_0188",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ثوم",
+      "target": "ಬೆಳ್ಳುಳ್ಳಿ"
+    },
+    {
+      "id": "kn_0189",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خس",
+      "target": "ಸಲಾಡ್ ಸೊಪ್ಪು"
+    },
+    {
+      "id": "kn_0190",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ذرة",
+      "target": "ಮುಕ್ಕೆಜೋಳ"
+    },
+    {
+      "id": "kn_0191",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كمثرى",
+      "target": "ಪೇರಳೆ ಹಣ್ಣು"
+    },
+    {
+      "id": "kn_0192",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خوخ",
+      "target": "ಪೀಚ್ ಹಣ್ಣು"
+    },
+    {
+      "id": "kn_0193",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مانجو",
+      "target": "ಮಾವಿನ ಹಣ್ಣು"
+    },
+    {
+      "id": "kn_0194",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "أناناس",
+      "target": "ಅನಾನಸ್"
+    },
+    {
+      "id": "kn_0195",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرز",
+      "target": "ಚೆರ್ರಿ"
+    },
+    {
+      "id": "kn_0196",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مشمش",
+      "target": "ಖರ್ಬೂಜ"
+    },
+    {
+      "id": "kn_0197",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تين",
+      "target": "अंजीर"
+    },
+    {
+      "id": "kn_0198",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "رمان",
+      "target": "ದಾಳಿಂಬೆ"
+    },
+    {
+      "id": "kn_0199",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "يوسفي",
+      "target": "ಕಿತ್ತಳೆ"
+    },
+    {
+      "id": "kn_0200",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فلفل حلو",
+      "target": "ದಪ್ಪ ಮೆಣಸಿನಕಾಯಿ"
+    },
+    {
+      "id": "kn_0201",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "سبانخ",
+      "target": "ಪಾಲಕ್ ಸೊಪ್ಪು"
+    },
+    {
+      "id": "kn_0202",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ملفوف",
+      "target": "ಕೋಸುಗಡ್ಡೆ"
+    },
+    {
+      "id": "kn_0203",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "باذنجان",
+      "target": "ಬದನೆಕಾಯಿ"
+    },
+    {
+      "id": "kn_0204",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كوسا",
+      "target": "ಸೋರೆಕಾಯಿ"
+    },
+    {
+      "id": "kn_0205",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بروكلي",
+      "target": "ಬ್ರೊಕೋಲಿ"
+    },
+    {
+      "id": "kn_0206",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "قرنبيط",
+      "target": "ಹೂಕೋಸು"
+    },
+    {
+      "id": "kn_0207",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فجل",
+      "target": "ಮೂಲಂಗಿ"
+    },
+    {
+      "id": "kn_0208",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرفس",
+      "target": "ಸೆಲರಿ"
+    },
+    {
+      "id": "kn_0239",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "أرز",
+      "target": "ಅಕ್ಕಿ"
+    },
+    {
+      "id": "kn_0240",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ملح",
+      "target": "ಉಪ್ಪು"
+    },
+    {
+      "id": "kn_0241",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سكر",
+      "target": "ಸಕ್ಕರೆ"
+    },
+    {
+      "id": "kn_0243",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فلفل أسود",
+      "target": "ಕಾಳುಮೆಣಸು"
+    },
+    {
+      "id": "kn_0244",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قمح",
+      "target": "ಗೋಧಿ"
+    },
+    {
+      "id": "kn_0245",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فاصوليا",
+      "target": "ಕಾಳುಗಳು"
+    },
+    {
+      "id": "kn_0246",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "عدس",
+      "target": "ಬೇಳೆ"
+    },
+    {
+      "id": "kn_0247",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حمص",
+      "target": "ಕಡಲೆ"
+    },
+    {
+      "id": "kn_0248",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شوفان",
+      "target": "ಓಟ್ಸ್"
+    },
+    {
+      "id": "kn_0249",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شعير",
+      "target": "ಯಗೇ"
+    },
+    {
+      "id": "kn_0250",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرفة",
+      "target": "ದಲ್ಚಿನಿ"
+    },
+    {
+      "id": "kn_0251",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كمون",
+      "target": "ಜೀರಿಗೆ"
+    },
+    {
+      "id": "kn_0252",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "نعناع",
+      "target": "ಪುದೀನ"
+    },
+    {
+      "id": "kn_0253",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زعتر",
+      "target": "ಥೈಮ್"
+    },
+    {
+      "id": "kn_0254",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زنجبيل",
+      "target": "ಶುಂಠಿ"
+    },
+    {
+      "id": "kn_0255",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سمسم",
+      "target": "ಎಳ್ಳು"
+    },
+    {
+      "id": "kn_0256",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "لوز",
+      "target": "ಬಾದಾಮಿ"
+    },
+    {
+      "id": "kn_0257",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "جوز",
+      "target": "ಅಕ್ರೋಟ್"
+    },
+    {
+      "id": "kn_0258",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كركم",
+      "target": "ಅರಿಶಿನ"
+    },
+    {
+      "id": "kn_0259",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "هيل",
+      "target": "ಏಲಕ್ಕಿ"
+    },
+    {
+      "id": "kn_0260",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرنفل",
+      "target": "ಲಾವಂಗ"
+    },
+    {
+      "id": "kn_0261",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كزبرة",
+      "target": "ಕೊತ್ತಂಬರಿ"
+    },
+    {
+      "id": "kn_0262",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "بقدونس",
+      "target": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು"
+    },
+    {
+      "id": "kn_0406",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقرأ",
+      "target": "ಓದು"
+    },
+    {
+      "id": "kn_0407",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتب",
+      "target": "ಬರೆ"
+    },
+    {
+      "id": "kn_0408",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتعلم",
+      "target": "ಕಲಿ"
+    },
+    {
+      "id": "kn_0409",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يدرس",
+      "target": "ಅಭ್ಯಾಸ ಮಾಡು"
+    },
+    {
+      "id": "kn_0410",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسمع",
+      "target": "ಆಲಿಸು"
+    },
+    {
+      "id": "kn_0411",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتحدث",
+      "target": "ಮಾತನಾಡು"
+    },
+    {
+      "id": "kn_0412",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يرى",
+      "target": "ನೋಡು"
+    },
+    {
+      "id": "kn_0413",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يذهب",
+      "target": "ಹೋಗು"
+    },
+    {
+      "id": "kn_0414",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأتي",
+      "target": "ಬಾ"
+    },
+    {
+      "id": "kn_0415",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأكل",
+      "target": "ತಿನ್ನು"
+    },
+    {
+      "id": "kn_0416",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرب",
+      "target": "ಕುಡಿ"
+    },
+    {
+      "id": "kn_0417",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينام",
+      "target": "ಮಲಗು"
+    },
+    {
+      "id": "kn_0418",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعمل",
+      "target": "ಕೆಲಸ ಮಾಡು"
+    },
+    {
+      "id": "kn_0419",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يلعب",
+      "target": "ಆಡು"
+    },
+    {
+      "id": "kn_0420",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يساعد",
+      "target": "ಸಹಾಯ ಮಾಡು"
+    },
+    {
+      "id": "kn_0421",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعرف",
+      "target": "ತಿಳಿ"
+    },
+    {
+      "id": "kn_0422",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفكر",
+      "target": "ಯೋಚಿಸು"
+    },
+    {
+      "id": "kn_0423",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفتح",
+      "target": "ತೆರೆ"
+    },
+    {
+      "id": "kn_0424",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يغلق",
+      "target": "ಮುಚ್ಚು"
+    },
+    {
+      "id": "kn_0425",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفهم",
+      "target": "ಅರ್ಥ ಮಾಡಿಕೊ"
+    },
+    {
+      "id": "kn_0426",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتذكر",
+      "target": "ನೆನಪಿಸಿಕೊ"
+    },
+    {
+      "id": "kn_0427",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينسى",
+      "target": "ಮರೆತುಬಿಡು"
+    },
+    {
+      "id": "kn_0428",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرح",
+      "target": "ವಿವರಿಸು"
+    },
+    {
+      "id": "kn_0429",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسأل",
+      "target": "ಕೇಳು"
+    },
+    {
+      "id": "kn_0430",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يجيب",
+      "target": "ಉತ್ತರಿಸು"
+    },
+    {
+      "id": "kn_0431",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحاول",
+      "target": "ಪ್ರಯತ್ನಿಸು"
+    },
+    {
+      "id": "kn_0432",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبدأ",
+      "target": "ಪ್ರಾರಂಭಿಸು"
+    },
+    {
+      "id": "kn_0433",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينهي",
+      "target": "ಮುಕ್ತಾಯಗೊಳಿಸು"
+    },
+    {
+      "id": "kn_0434",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبني",
+      "target": "ನಿರ್ಮಿಸು"
+    },
+    {
+      "id": "kn_0435",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يختار",
+      "target": "ಆಯ್ಕೆ ಮಾಡು"
+    },
+    {
+      "id": "kn_0436",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحلل",
+      "target": "विश्लेषಿಸು"
+    },
+    {
+      "id": "kn_0437",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقارن",
+      "target": "ಹೋಲಿಸು"
+    },
+    {
+      "id": "kn_0438",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينظم",
+      "target": "व्यवಸ್ಥೆಗೊಳಿಸು"
+    },
+    {
+      "id": "kn_0439",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحسن",
+      "target": "सुधारಿಸు"
+    },
+    {
+      "id": "kn_0440",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتشف",
+      "target": "ಪತ್ತೆಹಚ್ಚು"
+    },
+    {
+      "id": "kn_0441",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنا",
+      "target": "நான்"
+    },
+    {
+      "id": "kn_0442",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنت",
+      "target": "ನೀನು"
+    },
+    {
+      "id": "kn_0443",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "نحن",
+      "target": "ನಾವು"
+    },
+    {
+      "id": "kn_0444",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هو",
+      "target": "ಅವನು"
+    },
+    {
+      "id": "kn_0445",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هي",
+      "target": "ಅವಳು"
+    },
+    {
+      "id": "kn_0446",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هم",
+      "target": "ಅವರು"
+    },
+    {
+      "id": "kn_0447",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هنا",
+      "target": "ಇಲ್ಲಿ"
+    },
+    {
+      "id": "kn_0448",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هناك",
+      "target": "ಅಲ್ಲಿ"
+    },
+    {
+      "id": "kn_0449",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "الآن",
+      "target": "ಈಗ"
+    },
+    {
+      "id": "kn_0450",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "دائماً",
+      "target": "ಯಾವಾಗಲೂ"
+    },
+    {
+      "id": "kn_0451",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أبداً",
+      "target": "ಯೆಂದೆಂದಿಗೂ ಇಲ್ಲ"
+    },
+    {
+      "id": "kn_0452",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "معاً",
+      "target": "ಜೊತೆಯಾಗಿ"
+    },
+    {
+      "id": "kn_0453",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "و",
+      "target": "ಮತ್ತು"
+    },
+    {
+      "id": "kn_0454",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أو",
+      "target": "ಅಥವಾ"
+    },
+    {
+      "id": "kn_0455",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لكن",
+      "target": "ಆದರೆ"
+    },
+    {
+      "id": "kn_0456",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأن",
+      "target": "ಏಕೆಂದರೆ"
+    },
+    {
+      "id": "kn_0457",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "في",
+      "target": "ಒಳಗೆ"
+    },
+    {
+      "id": "kn_0458",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "على",
+      "target": "ಮೇಲೆ"
+    },
+    {
+      "id": "kn_0459",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "تحت",
+      "target": "ಕೆಳಗೆ"
+    },
+    {
+      "id": "kn_0460",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بين",
+      "target": "ನಡುವೆ"
+    },
+    {
+      "id": "kn_0461",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "قبل",
+      "target": "ಮುಂಚೆ"
+    },
+    {
+      "id": "kn_0462",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بعد",
+      "target": "ನಂತರ"
+    },
+    {
+      "id": "kn_0463",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "خلال",
+      "target": "ಸಮಯದಲ್ಲಿ"
+    },
+    {
+      "id": "kn_0464",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أحياناً",
+      "target": "ಕೆಲವೊಮ್ಮೆ"
+    },
+    {
+      "id": "kn_0465",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "غالباً",
+      "target": "ಸಾಮಾನ್ಯವಾಗಿ"
+    },
+    {
+      "id": "kn_0466",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "سريعاً",
+      "target": "ಬೇಗ"
+    },
+    {
+      "id": "kn_0467",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ببطء",
+      "target": "ಧಾನವಾಗಿ"
+    },
+    {
+      "id": "kn_0468",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ومع ذلك",
+      "target": "ಹಾಗಿದ್ದರೂ"
+    },
+    {
+      "id": "kn_0469",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لذلك",
+      "target": "ಆದ್ದರಿಂದ"
+    },
+    {
+      "id": "kn_0470",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بينما",
+      "target": "ಅಷ್ಟರಲ್ಲಿ"
+    },
+    {
+      "id": "kn_0396",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "منتصف الليل",
+      "target": "ಮಧ್ಯರಾತ್ರಿ"
+    },
+    {
+      "id": "kn_0397",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تقويم",
+      "target": "ಕ್ಯಾಲೆಂಡರ್"
+    },
+    {
+      "id": "kn_0398",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "جدول مواعيد",
+      "target": "ವೇಳಾಪಟ್ಟಿ"
+    },
+    {
+      "id": "kn_0399",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الربيع",
+      "target": "ವಸಂತಕಾಲ"
+    },
+    {
+      "id": "kn_0400",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الصيف",
+      "target": "ಬೇಸಿಗೆಕಾಲ"
+    },
+    {
+      "id": "kn_0401",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الخريف",
+      "target": "ಶರತ್ಕಾಲ"
+    },
+    {
+      "id": "kn_0402",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الشتاء",
+      "target": "ಚಳಿಗಾಲ"
+    },
+    {
+      "id": "kn_0403",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عقد زمني",
+      "target": "ದಶಕ"
+    },
+    {
+      "id": "kn_0404",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "قرن زمني",
+      "target": "ಶತಮಾನ"
+    },
+    {
+      "id": "kn_0405",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "موعد نهائي",
+      "target": "ಗಡುವು"
+    },
+    {
+      "id": "kn_0699",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صفر",
+      "target": "ಸೊನ್ನೆ"
+    },
+    {
+      "id": "kn_0700",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "واحد",
+      "target": "ಒಂದು"
+    },
+    {
+      "id": "kn_0701",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عشرة",
+      "target": "ಹತ್ತು"
+    },
+    {
+      "id": "kn_0702",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مئة",
+      "target": "ನೂರು"
+    },
+    {
+      "id": "kn_0703",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ألف",
+      "target": "ಸಾವಿರ"
+    },
+    {
+      "id": "kn_0704",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "وقت",
+      "target": "ಸಮಯ"
+    },
+    {
+      "id": "kn_0705",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثانية",
+      "target": "ಪ್ರತಿ"
+    },
+    {
+      "id": "kn_0706",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دقيقة",
+      "target": "ನಿಮಿಷ"
+    },
+    {
+      "id": "kn_0707",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ساعة زمنية",
+      "target": "ಗಂಟೆ"
+    },
+    {
+      "id": "kn_0708",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "يوم",
+      "target": "ದಿನ"
+    },
+    {
+      "id": "kn_0709",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أسبوع",
+      "target": "ವಾರ"
+    },
+    {
+      "id": "kn_0710",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "شهر",
+      "target": "ತಿಂಗಳು"
+    },
+    {
+      "id": "kn_0711",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سنة",
+      "target": "ವರ್ಷ"
+    },
+    {
+      "id": "kn_0712",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صباح",
+      "target": "ಬೆಳಿಗ್ಗೆ"
+    },
+    {
+      "id": "kn_0713",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مساء",
+      "target": "ಸಂಜೆ"
+    },
+    {
+      "id": "kn_0714",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ليل",
+      "target": "ರಾತ್ರಿ"
+    },
+    {
+      "id": "kn_0715",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اليوم",
+      "target": "ಇಂದು"
+    },
+    {
+      "id": "kn_0716",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "غداً",
+      "target": "நாளை"
+    },
+    {
+      "id": "kn_0717",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أمس",
+      "target": "நேற்று"
+    },
+    {
+      "id": "kn_0718",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ظهيرة",
+      "target": "மதிய"
+    },
+    {
+      "id": "kn_0386",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب",
+      "target": "ಕಂಪ್ಯೂಟರ್"
+    },
+    {
+      "id": "kn_0387",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "هاتف",
+      "target": "ದೂರವಾಣಿ"
+    },
+    {
+      "id": "kn_0389",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "لوحة مفاتيح",
+      "target": "ಕೀಬೋರ್ಡ್"
+    },
+    {
+      "id": "kn_0390",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "فأرة حاسوب",
+      "target": "ಮೌಸ್"
+    },
+    {
+      "id": "kn_0391",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "إنترنت",
+      "target": "ಇಂಟರ್ನೆಟ್"
+    },
+    {
+      "id": "kn_0393",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ورقة",
+      "target": "ಕಾಗದ"
+    },
+    {
+      "id": "kn_0394",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ملف",
+      "target": "ಫೈಲ್"
+    },
+    {
+      "id": "kn_0395",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "رسالة",
+      "target": "ಸಂದೇಶ"
+    },
+    {
+      "id": "kn_0679",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بريد إلكتروني",
+      "target": "ఇమెయిల్"
+    },
+    {
+      "id": "kn_0680",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بطارية",
+      "target": "ಬ್ಯಾಟರಿ"
+    },
+    {
+      "id": "kn_0681",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاحن",
+      "target": "ಚಾರ್ಜರ್"
+    },
+    {
+      "id": "kn_0682",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب محمول",
+      "target": "ಲ್ಯಾಪ್‌ಟಾಪ್"
+    },
+    {
+      "id": "kn_0683",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "جهاز لوحي",
+      "target": "ಟ್ಯಾಬ್ಲೆಟ್"
+    },
+    {
+      "id": "kn_0684",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "طابعة",
+      "target": "ಪ್ರಿಂಟರ್"
+    },
+    {
+      "id": "kn_0685",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مجلد",
+      "target": "ಫೋಲ್ಡರ್"
+    },
+    {
+      "id": "kn_0686",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كلمة مرور",
+      "target": "ಪಾಸ್‌ವರ್ಡ್"
+    },
+    {
+      "id": "kn_0687",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "موقع إلكتروني",
+      "target": "ವೆಬ್‌ಸೈಟ್"
+    },
+    {
+      "id": "kn_0688",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تطبيق",
+      "target": "ಅಪ್ಲಿಕೇಶನ್"
+    },
+    {
+      "id": "kn_0689",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "سماعات رأس",
+      "target": "ಹೆಡ್‌ಫೋನ್‌ಗಳು"
+    },
+    {
+      "id": "kn_0690",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكبر صوت",
+      "target": "ಸ್ಪೀಕರ್"
+    },
+    {
+      "id": "kn_0691",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كاميرا",
+      "target": "ಕ್ಯಾಮರಾ"
+    },
+    {
+      "id": "kn_0692",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "دباسة",
+      "target": "ಸ್ಟೇಪ್ಲರ್"
+    },
+    {
+      "id": "kn_0693",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مشبك ورق",
+      "target": "ಪೇಪರ್‌ಕ್ಲಿಪ್"
+    },
+    {
+      "id": "kn_0694",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "برمجيات",
+      "target": "ಸಾಫ್ಟ್‌ವೇರ್"
+    },
+    {
+      "id": "kn_0695",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "عتاد حاسوب",
+      "target": "ಹಾರ್ಡ್‌ವೇರ್"
+    },
+    {
+      "id": "kn_0696",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "قاعدة بيانات",
+      "target": "ಡೇಟಾಬೇಸ್"
+    },
+    {
+      "id": "kn_0697",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "نسخة احتياطية",
+      "target": "ಬ್ಯಾಕ್‌ಅಪ್"
+    },
+    {
+      "id": "kn_0698",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تحديث",
+      "target": "ಅಪ್‌ಡೇಟ್"
+    },
+    {
+      "id": "kn_0471",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مرحباً",
+      "target": "ನಮಸ್ಕಾರ"
+    },
+    {
+      "id": "kn_0472",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "صباح الخير",
+      "target": "ಶುಭೋದಯ"
+    },
+    {
+      "id": "kn_0473",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مساء الخير",
+      "target": "ಶುಭ ಸಂಜೆ"
+    },
+    {
+      "id": "kn_0474",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تصبح على خير",
+      "target": "ಶುಭ ರಾತ್ರಿ"
+    },
+    {
+      "id": "kn_0475",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "من فضلك",
+      "target": "ದಯವಿಟ್ಟು"
+    },
+    {
+      "id": "kn_0476",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً لك",
+      "target": "ಧನ್ಯವಾದಗಳು"
+    },
+    {
+      "id": "kn_0477",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عفواً",
+      "target": "ಸ್ವಾಗತ"
+    },
+    {
+      "id": "kn_0478",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لو سمحت",
+      "target": "ಕ್ಷಮಿಸಿ"
+    },
+    {
+      "id": "kn_0479",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا آسف",
+      "target": "ನನ್ನನ್ನು ಕ್ಷಮಿಸಿ"
+    },
+    {
+      "id": "kn_0480",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "إلى اللقاء",
+      "target": "ಹೋಗಿ ಬರುತ್ತೇನೆ"
+    },
+    {
+      "id": "kn_0481",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "نعم",
+      "target": "ಹೌದು"
+    },
+    {
+      "id": "kn_0482",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا",
+      "target": "ಇಲ್ಲ"
+    },
+    {
+      "id": "kn_0483",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "كيف حالك",
+      "target": "ಹೇಗಿದ್ದೀರಿ"
+    },
+    {
+      "id": "kn_0484",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا بخير",
+      "target": "ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ"
+    },
+    {
+      "id": "kn_0485",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تشرفت بلقائك",
+      "target": "ನಿಮ್ಮನ್ನು ಭೇಟಿಯಾದದ್ದು ಸಂತೋಷ"
+    },
+    {
+      "id": "kn_0486",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أراك لاحقاً",
+      "target": "ನಂತರ ಸಿಗೋಣ"
+    },
+    {
+      "id": "kn_0487",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "اعتن بنفسك",
+      "target": "ಎಚ್ಚರಿಕೆಯಿಂದಿರಿ"
+    },
+    {
+      "id": "kn_0488",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا مشكلة",
+      "target": "ಯಾವ ತೊಂದರೆಯೂ ಇಲ್ಲ"
+    },
+    {
+      "id": "kn_0489",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالتأكيد",
+      "target": "ಖಂಡಿತ"
+    },
+    {
+      "id": "kn_0490",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عمل رائع",
+      "target": "ತುಂಬಾ ಚೆನ್ನಾಗಿ ಮಾಡಿದ್ದೀರಿ"
+    },
+    {
+      "id": "kn_0491",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أقدر مساعدتك",
+      "target": "ನಿಮ್ಮ ಸಹಾಯಕ್ಕೆ ಧನ್ಯವಾದಗಳು"
+    },
+    {
+      "id": "kn_0492",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك المساعدة",
+      "target": "ನೀವು ನನಗೆ ಸಹಾಯ ಮಾಡಬಹುದೇ"
+    },
+    {
+      "id": "kn_0493",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "يوم سعيد لك",
+      "target": "ನಿಮ್ಮ ದಿನವು ಶುಭವಾಗಿರಲಿ"
+    },
+    {
+      "id": "kn_0494",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أتمنى لك التوفيق",
+      "target": "ನಿಮಗೆ ಯಶಸ್ಸು ಸಿಗಲಿ ಎಂದು ಹಾರೈಸುತ್ತೇನೆ"
+    },
+    {
+      "id": "kn_0495",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أشكرك جزيلاً",
+      "target": "ತುಂಬಾ ಧನ್ಯವಾದಗಳು"
+    },
+    {
+      "id": "kn_0356",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مدرسة",
+      "target": "ಶಾಲೆ"
+    },
+    {
+      "id": "kn_0357",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "كتاب",
+      "target": "ಪುಸ್ತಕ"
+    },
+    {
+      "id": "kn_0358",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "دفتر",
+      "target": "ನೋಟ್‌ಬುಕ್"
+    },
+    {
+      "id": "kn_0359",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم حبر",
+      "target": "ಪೆನ್ನು"
+    },
+    {
+      "id": "kn_0360",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم رصاص",
+      "target": "ಪೆನ್ಸಿಲ್"
+    },
+    {
+      "id": "kn_0361",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "ممحاة",
+      "target": "ಅಳಿಪಿನಪಟ್ಟಿ"
+    },
+    {
+      "id": "kn_0362",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مسطرة",
+      "target": "ಫುಟ್‌ಪಾತ್"
+    },
+    {
+      "id": "kn_0363",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "حقيبة ظهر",
+      "target": "ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್"
+    },
+    {
+      "id": "kn_0364",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "فصل دراسي",
+      "target": "ತರಗತಿ"
+    },
+    {
+      "id": "kn_0365",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "معلم",
+      "target": "ಶಿಕ್ಷಕ"
+    },
+    {
+      "id": "kn_0366",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "طالب",
+      "target": "ವಿದ್ಯಾರ್ಥಿ"
+    },
+    {
+      "id": "kn_0367",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درس",
+      "target": "ಪಾಠ"
+    },
+    {
+      "id": "kn_0368",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "واجب منزلي",
+      "target": "ಮನೆಕೆಲಸ"
+    },
+    {
+      "id": "kn_0369",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "امتحان",
+      "target": "ಪರೀಕ್ಷೆ"
+    },
+    {
+      "id": "kn_0370",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مكتبة",
+      "target": "ಗ್ರಂಥಾಲಯ"
+    },
+    {
+      "id": "kn_0371",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "جامعة",
+      "target": "ವಿಶ್ವವಿದ್ಯಾಲಯ"
+    },
+    {
+      "id": "kn_0372",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "سبورة",
+      "target": "ಬಿಳಿಹಲಗೆ"
+    },
+    {
+      "id": "kn_0373",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مبراة",
+      "target": "ಪೆನ್ಸಿಲ್ ಶಾಫ್ನರ್"
+    },
+    {
+      "id": "kn_0375",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صمغ",
+      "target": "ಂಟು"
+    },
+    {
+      "id": "kn_0376",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قاموس",
+      "target": "ನಿಘಂಟು"
+    },
+    {
+      "id": "kn_0377",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صفحة",
+      "target": "ಪುಟ"
+    },
+    {
+      "id": "kn_0378",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مادة دراسية",
+      "target": "ವಿಷಯ"
+    },
+    {
+      "id": "kn_0379",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درجة علمية",
+      "target": "ಗ್ರೇಡ್"
+    },
+    {
+      "id": "kn_0380",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "شهادة",
+      "target": "ಪ್ರಮಾಣಪತ್ರ"
+    },
+    {
+      "id": "kn_0381",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مختبر",
+      "target": "ಪ್ರಯೋಗಾಲಯ"
+    },
+    {
+      "id": "kn_0382",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "منهج دراسي",
+      "target": "ಪಠ್ಯಕ್ರಮ"
+    },
+    {
+      "id": "kn_0383",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "محاضرة",
+      "target": "ಉಪನ್ಯಾಸ"
+    },
+    {
+      "id": "kn_0384",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "بحث علمي",
+      "target": "ಸಂಶೋಧನೆ"
+    },
+    {
+      "id": "kn_0385",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "تخرج",
+      "target": "ಪದವಿ"
+    },
+    {
+      "id": "kn_0525",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "قطة",
+      "target": "ಬೆಕ್ಕು"
+    },
+    {
+      "id": "kn_0526",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "كلب",
+      "target": "ನಾಯಿ"
+    },
+    {
+      "id": "kn_0527",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "طائر",
+      "target": "ಹಕ್ಕಿ"
+    },
+    {
+      "id": "kn_0528",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حصان",
+      "target": "ಕುದುರೆ"
+    },
+    {
+      "id": "kn_0529",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بقرة",
+      "target": "ಹಸು"
+    },
+    {
+      "id": "kn_0530",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "خروف",
+      "target": "ಕುರಿ"
+    },
+    {
+      "id": "kn_0531",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جمل",
+      "target": "ಒಂಟೆ"
+    },
+    {
+      "id": "kn_0532",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أسد",
+      "target": "ಸಿಂಹ"
+    },
+    {
+      "id": "kn_0533",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فيل",
+      "target": "ಆನೆ"
+    },
+    {
+      "id": "kn_0534",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أرنب",
+      "target": "ಮೊಲ"
+    },
+    {
+      "id": "kn_0535",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطة",
+      "target": "ಬಾತುಕೋಳಿ"
+    },
+    {
+      "id": "kn_0536",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نحلة",
+      "target": "ಜೇನುನೊಣ"
+    },
+    {
+      "id": "kn_0537",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فراشة",
+      "target": "ಚಿಟ್ಟೆ"
+    },
+    {
+      "id": "kn_0538",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نبات",
+      "target": "ಸಸ್ಯ"
+    },
+    {
+      "id": "kn_0539",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "ورقة شجر",
+      "target": "ಎಲೆ"
+    },
+    {
+      "id": "kn_0540",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "زرافة",
+      "target": "ಜಿರಾಫೆ"
+    },
+    {
+      "id": "kn_0541",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غزال",
+      "target": "ಜಿಂಕೆ"
+    },
+    {
+      "id": "kn_0542",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "سلحفاة",
+      "target": "ಆಮೆ"
+    },
+    {
+      "id": "kn_0543",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "دلفين",
+      "target": "ಡಾರ್ಫಿನ್"
+    },
+    {
+      "id": "kn_0544",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حوت",
+      "target": "ತಿಮಿಂಗಿಲ"
+    },
+    {
+      "id": "kn_0545",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نسر",
+      "target": "ಹದ್ದು"
+    },
+    {
+      "id": "kn_0546",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حمامة",
+      "target": "ಪಾರಿವಾಳ"
+    },
+    {
+      "id": "kn_0547",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نملة",
+      "target": "ಇರುವೆ"
+    },
+    {
+      "id": "kn_0548",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بذرة",
+      "target": "ಬೀಜ"
+    },
+    {
+      "id": "kn_0549",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جذر",
+      "target": "ಬೇರು"
+    },
+    {
+      "id": "kn_0550",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غصن",
+      "target": "ಕೊಂಬೆ"
+    },
+    {
+      "id": "kn_0551",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطريق",
+      "target": "ಪೆಂಗ್ವಿನ್"
+    },
+    {
+      "id": "kn_0552",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "صقر",
+      "target": "lGಗಿ"
+    },
+    {
+      "id": "kn_0553",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نخلة",
+      "target": "ಈಚಲುಮರ"
+    },
+    {
+      "id": "kn_0554",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "مرجان",
+      "target": "ಹವಳ"
+    },
+    {
+      "id": "kn_0585",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مدينة",
+      "target": "ನಗರ"
+    },
+    {
+      "id": "kn_0586",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قرية",
+      "target": "ಗ್ರಾಮ"
+    },
+    {
+      "id": "kn_0587",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شارع",
+      "target": "ಬೀದಿ"
+    },
+    {
+      "id": "kn_0588",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "منزل",
+      "target": "ಮನೆ"
+    },
+    {
+      "id": "kn_0589",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مبنى",
+      "target": "ಕಟ್ಟಡ"
+    },
+    {
+      "id": "kn_0590",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مستشفى",
+      "target": "ಆಸ್ಪತ್ರೆ"
+    },
+    {
+      "id": "kn_0591",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "سوق",
+      "target": "ಮಾರುಕಟ್ಟೆ"
+    },
+    {
+      "id": "kn_0592",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متجر",
+      "target": "ಅಂಗಡಿ"
+    },
+    {
+      "id": "kn_0593",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حديقة عامة",
+      "target": "ಉದ್ಯಾನವನ"
+    },
+    {
+      "id": "kn_0594",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جسر",
+      "target": "ಸೇತುವೆ"
+    },
+    {
+      "id": "kn_0595",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يمين",
+      "target": "ಬಲ"
+    },
+    {
+      "id": "kn_0596",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يسار",
+      "target": "ಎಡ"
+    },
+    {
+      "id": "kn_0597",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شمال",
+      "target": "ಉತ್ತರ"
+    },
+    {
+      "id": "kn_0598",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جنوب",
+      "target": "ದಕ್ಷಿಣ"
+    },
+    {
+      "id": "kn_0599",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شرق",
+      "target": "ಪೂರ್ವ"
+    },
+    {
+      "id": "kn_0600",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "غرب",
+      "target": "ಪಶ್ಚಿಮ"
+    },
+    {
+      "id": "kn_0601",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "صيدلية",
+      "target": "ಔಷಧ ಅಂಗಡಿ"
+    },
+    {
+      "id": "kn_0602",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مخبز",
+      "target": "ಬೇಕರಿ"
+    },
+    {
+      "id": "kn_0603",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مطعم",
+      "target": "ಉಪಾಹಾರ ಗೃಹ"
+    },
+    {
+      "id": "kn_0604",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متحف",
+      "target": "ವಸ್ತುಸಂಗ್ರಹಾಲಯ"
+    },
+    {
+      "id": "kn_0605",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مكتب بريد",
+      "target": "ಅಂಚೆ ಕಚೇರಿ"
+    },
+    {
+      "id": "kn_0607",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "تقاطع طرق",
+      "target": "ರಸ್ತೆ ಸಂಧಿ"
+    },
+    {
+      "id": "kn_0608",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "إشارة مرور",
+      "target": "ಸಂಚಾರ ದೀಪ"
+    },
+    {
+      "id": "kn_0609",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "وسط المدينة",
+      "target": "ನಗರ ಕೇಂದ್ರ"
+    },
+    {
+      "id": "kn_0610",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ميدان عام",
+      "target": "ಚೌಕ"
+    },
+    {
+      "id": "kn_0611",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "موقف سيارات",
+      "target": "ವಾಹನ ನಿಲುಗಡೆ"
+    },
+    {
+      "id": "kn_0612",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حي سكني",
+      "target": "ವಸತಿ ಪ್ರದೇಶ"
+    },
+    {
+      "id": "kn_0613",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "نفق",
+      "target": "ಸುರಂಗ"
+    },
+    {
+      "id": "kn_0614",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ممر مشاة",
+      "target": "ಕಾದಾರ ದಾರಿ"
+    },
+    {
+      "id": "kn_0615",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب",
+      "target": "ವೈದ್ಯ"
+    },
+    {
+      "id": "kn_0616",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس",
+      "target": "ಇಂಜಿನಿಯರ್"
+    },
+    {
+      "id": "kn_0617",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ممرض",
+      "target": "ನರ್ಸ್"
+    },
+    {
+      "id": "kn_0618",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مزارع",
+      "target": "ರೈತ"
+    },
+    {
+      "id": "kn_0619",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طباخ",
+      "target": "ಅಡುಗೆಯವ"
+    },
+    {
+      "id": "kn_0620",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طيار",
+      "target": "ವಿಮಾನ ಚಾಲಕ"
+    },
+    {
+      "id": "kn_0621",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "نجار",
+      "target": "ಬಡಗಿ"
+    },
+    {
+      "id": "kn_0622",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "خياط",
+      "target": "ದರ್ಜಿ"
+    },
+    {
+      "id": "kn_0623",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رياضة",
+      "target": "ಕ್ರೀಡೆ"
+    },
+    {
+      "id": "kn_0624",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة قدم",
+      "target": "ಫುಟ್‌ಬಾಲ್"
+    },
+    {
+      "id": "kn_0625",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباحة",
+      "target": "ಈಜು"
+    },
+    {
+      "id": "kn_0626",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "جري",
+      "target": "ಓಟ"
+    },
+    {
+      "id": "kn_0627",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة سلة",
+      "target": "ಬಾಸ್ಕೆಟ್‌ಬಾಲ್"
+    },
+    {
+      "id": "kn_0628",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "فريق",
+      "target": "ತಂಡ"
+    },
+    {
+      "id": "kn_0629",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ملعب",
+      "target": "ಕ್ರೀಡಾಂಗಣ"
+    },
+    {
+      "id": "kn_0630",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مبرمج",
+      "target": "ಪ್ರೋಗ್ರಾಮರ್"
+    },
+    {
+      "id": "kn_0631",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "عالم",
+      "target": "ವಿಜ್ಞಾನಿ"
+    },
+    {
+      "id": "kn_0632",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "معماري",
+      "target": "ವಾಸ್ತುಶಿಲ್ಪಿ"
+    },
+    {
+      "id": "kn_0633",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب أسنان",
+      "target": "ದಂತವೈದ್ಯ"
+    },
+    {
+      "id": "kn_0634",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كهربائي",
+      "target": "ವಿದ್ಯುತ್‌ ತಜ್ಞ"
+    },
+    {
+      "id": "kn_0635",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباك",
+      "target": "ಪ್ಲಂಬರ್"
+    },
+    {
+      "id": "kn_0636",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مدرب رياضي",
+      "target": "ಕೋಚ್"
+    },
+    {
+      "id": "kn_0637",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة طائرة",
+      "target": "ವಾಲಿಬಾಲ್"
+    },
+    {
+      "id": "kn_0638",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تنس",
+      "target": "ಟೆನ್ನಿಸ್"
+    },
+    {
+      "id": "kn_0639",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ركوب الدراجات",
+      "target": "ಸೈಕ್ಲಿಂಗ್"
+    },
+    {
+      "id": "kn_0640",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تسلق الجبال",
+      "target": "ಹೈಕಿಂಗ್"
+    },
+    {
+      "id": "kn_0641",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صيدلي",
+      "target": "ಔಷಧತಜ್ಞ"
+    },
+    {
+      "id": "kn_0642",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مترجم",
+      "target": "ಅನುವಾದಕ"
+    },
+    {
+      "id": "kn_0643",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رماية بالقوس",
+      "target": "ಬಿಲ್ಲುಗಾರಿಕೆ"
+    },
+    {
+      "id": "kn_0644",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ميدالية",
+      "target": "ಪದಕ"
+    },
+    {
+      "id": "kn_0646",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "معدن",
+      "target": "ಲೋಹ"
+    },
+    {
+      "id": "kn_0647",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بلاستيك",
+      "target": "ಪ್ಲಾಸ್ಟಿಕ್"
+    },
+    {
+      "id": "kn_0648",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجر",
+      "target": "ಕಲ್ಲು"
+    },
+    {
+      "id": "kn_0649",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قطن",
+      "target": "ಹತ್ತಿ"
+    },
+    {
+      "id": "kn_0650",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صوف",
+      "target": "ಉಣ್ಣೆ"
+    },
+    {
+      "id": "kn_0651",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جلد طبيعي",
+      "target": "ಚರ್ಮ"
+    },
+    {
+      "id": "kn_0652",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "سعر",
+      "target": "ಬೆಲೆ"
+    },
+    {
+      "id": "kn_0653",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نقود",
+      "target": "ಹಣ"
+    },
+    {
+      "id": "kn_0654",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صندوق",
+      "target": "ಪೆಟ್ಟಿಗೆ"
+    },
+    {
+      "id": "kn_0655",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "وزن",
+      "target": "ತೂಕ"
+    },
+    {
+      "id": "kn_0656",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجم",
+      "target": "ಗಾತ್ರ"
+    },
+    {
+      "id": "kn_0657",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طول",
+      "target": "ಉದ್ದ"
+    },
+    {
+      "id": "kn_0658",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "متر",
+      "target": "ಮೀಟರ್"
+    },
+    {
+      "id": "kn_0659",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "كيلوغرام",
+      "target": "ಕಿಲೋಗ್ರಾಂ"
+    },
+    {
+      "id": "kn_0660",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حرير",
+      "target": "ರೇಷ್ಮೆ"
+    },
+    {
+      "id": "kn_0661",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "مطاط",
+      "target": "ರಬ್ಬರ್"
+    },
+    {
+      "id": "kn_0662",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فولاذ",
+      "target": "ಉಕ್ಕು"
+    },
+    {
+      "id": "kn_0663",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نحاس",
+      "target": "ತಾಮ್ರ"
+    },
+    {
+      "id": "kn_0665",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رمل",
+      "target": "ಮಳು"
+    },
+    {
+      "id": "kn_0666",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "إيصال شراء",
+      "target": "ರಸೀದಿ"
+    },
+    {
+      "id": "kn_0667",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خصم سعر",
+      "target": "ರಿಯಾಯಿತಿ"
+    },
+    {
+      "id": "kn_0668",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زبون",
+      "target": "ಗ್ರಾಹಕ"
+    },
+    {
+      "id": "kn_0669",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بائع",
+      "target": "ಮಾರಾಟಗಾರ"
+    },
+    {
+      "id": "kn_0670",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جودة",
+      "target": "ಗುಣಮಟ್ಟ"
+    },
+    {
+      "id": "kn_0671",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ألمنيوم",
+      "target": "ಅಲ್ಯೂಮಿನಿಯಂ"
+    },
+    {
+      "id": "kn_0672",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رخام",
+      "target": "ಅಮೃತಶಿಲೆ"
+    },
+    {
+      "id": "kn_0673",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ضمان منتج",
+      "target": "ಖಾತರಿ"
+    },
+    {
+      "id": "kn_0674",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فاتورة",
+      "target": "ಬಿಲ್"
+    },
+    {
+      "id": "kn_0496",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شمس",
+      "target": "ಸೂರ್ಯ"
+    },
+    {
+      "id": "kn_0497",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قمر",
+      "target": "ಚಂದ್ರ"
+    },
+    {
+      "id": "kn_0498",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نجم",
+      "target": "ನಕ್ಷತ್ರ"
+    },
+    {
+      "id": "kn_0499",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سماء",
+      "target": "ಆಕಾಶ"
+    },
+    {
+      "id": "kn_0500",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سحابة",
+      "target": "ಮೋಡ"
+    },
+    {
+      "id": "kn_0501",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مطر",
+      "target": "ಮಳೆ"
+    },
+    {
+      "id": "kn_0502",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ثلج",
+      "target": "ಹಿಮ"
+    },
+    {
+      "id": "kn_0503",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رياح",
+      "target": "ಗಾಳಿ"
+    },
+    {
+      "id": "kn_0504",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحر",
+      "target": "ಸಮುದ್ರ"
+    },
+    {
+      "id": "kn_0505",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نهر",
+      "target": "ನದಿ"
+    },
+    {
+      "id": "kn_0506",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جبل",
+      "target": "ಬೆಟ್ಟ"
+    },
+    {
+      "id": "kn_0507",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "غابة",
+      "target": "ಕಾಡು"
+    },
+    {
+      "id": "kn_0508",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "صحراء",
+      "target": "ಮರುಭೂಮಿ"
+    },
+    {
+      "id": "kn_0509",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جزيرة",
+      "target": "ದ್ವೀಪ"
+    },
+    {
+      "id": "kn_0510",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "طقس",
+      "target": "ಹವಾಮಾನ"
+    },
+    {
+      "id": "kn_0511",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "محيط",
+      "target": "ಸಾಗರ"
+    },
+    {
+      "id": "kn_0512",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحيرة",
+      "target": "ಸರೋವರ"
+    },
+    {
+      "id": "kn_0513",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شاطئ",
+      "target": "ಕಡಲತೀರ"
+    },
+    {
+      "id": "kn_0514",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "عاصفة",
+      "target": "ಚಂಡಮಾರುತ"
+    },
+    {
+      "id": "kn_0515",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ضباب",
+      "target": "ಮಂಜು"
+    },
+    {
+      "id": "kn_0516",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رعد",
+      "target": "ಗುಡುಗು"
+    },
+    {
+      "id": "kn_0517",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "برق",
+      "target": "ಮಿಂಚು"
+    },
+    {
+      "id": "kn_0518",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قوس قزح",
+      "target": "ಮಳೆಬಿಲ್ಲು"
+    },
+    {
+      "id": "kn_0519",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شلال",
+      "target": "ಜಲಪಾತ"
+    },
+    {
+      "id": "kn_0520",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "كوكب",
+      "target": "ಗ್ರಹ"
+    },
+    {
+      "id": "kn_0522",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رطوبة",
+      "target": "ಆರ್ದ್ರತೆ"
+    },
+    {
+      "id": "kn_0523",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "أفق",
+      "target": "ದಿಗಂತ"
+    },
+    {
+      "id": "kn_0524",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نسيم عليل",
+      "target": "Aಳಿಗಾಳಿ"
+    },
+    {
+      "id": "kn_0719",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "وادي",
+      "target": "ಕಣಿವೆ"
+    },
+    {
+      "id": "kn_0555",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة",
+      "target": "ಕಾರು"
+    },
+    {
+      "id": "kn_0556",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حافلة",
+      "target": "ಬಸ್"
+    },
+    {
+      "id": "kn_0557",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار",
+      "target": "ರೈಲು"
+    },
+    {
+      "id": "kn_0558",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طائرة",
+      "target": "ವಿಮಾನ"
+    },
+    {
+      "id": "kn_0559",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "دراجة هوائية",
+      "target": "ಸೈಕಲ್"
+    },
+    {
+      "id": "kn_0560",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفينة",
+      "target": "ಹಡಗು"
+    },
+    {
+      "id": "kn_0561",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قارب",
+      "target": "ದೋಣಿ"
+    },
+    {
+      "id": "kn_0562",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة أجرة",
+      "target": "ಟ್ಯಾಕ್ಸಿ"
+    },
+    {
+      "id": "kn_0563",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طريق",
+      "target": "ರಸ್ತೆ"
+    },
+    {
+      "id": "kn_0564",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "تذكرة",
+      "target": "ಟಿಕೆಟ್"
+    },
+    {
+      "id": "kn_0565",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حقيبة سفر",
+      "target": "ಪ್ರಯಾಣಿಕರ ಪೆಟ್ಟಿಗೆ"
+    },
+    {
+      "id": "kn_0566",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفر",
+      "target": "ಪ್ರಯಾಣ"
+    },
+    {
+      "id": "kn_0567",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مطار",
+      "target": "ವಿಮಾನ ನಿಲ್ದಾಣ"
+    },
+    {
+      "id": "kn_0568",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة",
+      "target": "ನಿಲ್ದಾಣ"
+    },
+    {
+      "id": "kn_0569",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "خريطة",
+      "target": "ನಕ್ಷೆ"
+    },
+    {
+      "id": "kn_0570",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "شاحنة",
+      "target": "ಟ್ರಕ್"
+    },
+    {
+      "id": "kn_0571",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار أنفاق",
+      "target": "ಮೆಟ್ರೋ ರೈಲು"
+    },
+    {
+      "id": "kn_0572",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "جواز سفر",
+      "target": "ಪಾಸಪೋರ್ಟ್"
+    },
+    {
+      "id": "kn_0573",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "فندق",
+      "target": "ಹೋಟೆಲ್"
+    },
+    {
+      "id": "kn_0574",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "رحلة",
+      "target": "ಪ್ರವಾಸ"
+    },
+    {
+      "id": "kn_0575",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سائق",
+      "target": "ಚಾಲಕ"
+    },
+    {
+      "id": "kn_0576",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "راكب",
+      "target": "ಪ್ರಯಾಣಿಕ"
+    },
+    {
+      "id": "kn_0577",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "عجلة",
+      "target": "ಚಕ್ರ"
+    },
+    {
+      "id": "kn_0578",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وقود",
+      "target": "ಇಂಧನ"
+    },
+    {
+      "id": "kn_0579",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حركة المرور",
+      "target": "ವಾಹನ ದಟ್ಟಣೆ"
+    },
+    {
+      "id": "kn_0580",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ميناء",
+      "target": "ನೌಕಾಶ್ರಯ"
+    },
+    {
+      "id": "kn_0581",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وجهة سفر",
+      "target": "ಗಮ್ಯಸ್ಥಾನ"
+    },
+    {
+      "id": "kn_0582",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مغادرة",
+      "target": "ನಿರ್ಗಮನ"
+    },
+    {
+      "id": "kn_0583",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وصول",
+      "target": "আগমন"
+    },
+    {
+      "id": "kn_0584",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "بوصلة",
+      "target": "ದಿಕ್ಕುಸೂಚಿ"
+    }
+  ]
+}
