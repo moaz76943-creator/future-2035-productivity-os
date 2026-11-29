@@ -1,7 +1,7 @@
 {
   "lang": "hu",
-  "generated_at_utc": "2026-11-29T08:14:32Z",
-  "count": 716,
+  "generated_at_utc": "2026-11-29T08:15:58Z",
+  "count": 719,
   "items": [
     {
       "id": "hu_0129",
@@ -6446,6 +6446,33 @@
       "sub": "actions_and_movement",
       "ar": "قفز",
       "target": "ugrik"
+    },
+    {
+      "id": "111",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "غالٍ",
+      "target": "drága"
+    },
+    {
+      "id": "112",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "رخيص",
+      "target": "olcsó"
+    },
+    {
+      "id": "114",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سلة",
+      "target": "kosár"
     }
   ]
 }

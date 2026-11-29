@@ -1,7 +1,7 @@
 {
   "lang": "jv",
-  "generated_at_utc": "2026-11-29T08:14:32Z",
-  "count": 703,
+  "generated_at_utc": "2026-11-29T08:15:58Z",
+  "count": 708,
   "items": [
     {
       "id": "jv_0129",
@@ -6329,6 +6329,51 @@
       "sub": "actions_and_movement",
       "ar": "قفز",
       "target": "mlumpat"
+    },
+    {
+      "id": "159",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "لذيذ",
+      "target": "enak"
+    },
+    {
+      "id": "160",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "حلو",
+      "target": "legi"
+    },
+    {
+      "id": "161",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "حار",
+      "target": "pedhes"
+    },
+    {
+      "id": "162",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "مر",
+      "target": "pait"
+    },
+    {
+      "id": "163",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "حامض",
+      "target": "kecut"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "lang": "ht",
-  "generated_at_utc": "2026-11-29T08:14:32Z",
-  "count": 698,
+  "generated_at_utc": "2026-11-29T08:15:58Z",
+  "count": 702,
   "items": [
     {
       "id": "ht_0129",
@@ -6284,6 +6284,42 @@
       "sub": "actions_and_movement",
       "ar": "قفز",
       "target": "sote"
+    },
+    {
+      "id": "102",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبر ماركت",
+      "target": "sipèmache"
+    },
+    {
+      "id": "105",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "يشتري",
+      "target": "achte"
+    },
+    {
+      "id": "106",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "يدفع",
+      "target": "peye"
+    },
+    {
+      "id": "107",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "فكة",
+      "target": "monnen"
     }
   ]
 }

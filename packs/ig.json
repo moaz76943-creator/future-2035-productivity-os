@@ -1,7 +1,7 @@
 {
   "lang": "ig",
-  "generated_at_utc": "2026-11-29T08:14:32Z",
-  "count": 676,
+  "generated_at_utc": "2026-11-29T08:15:58Z",
+  "count": 680,
   "items": [
     {
       "id": "ig_0129",
@@ -6086,6 +6086,42 @@
       "sub": "actions_and_movement",
       "ar": "قفز",
       "target": "wụli elu"
+    },
+    {
+      "id": "129",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طعام",
+      "target": "nri"
+    },
+    {
+      "id": "130",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "يام",
+      "target": "ji"
+    },
+    {
+      "id": "132",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "لحم",
+      "target": "anụ"
+    },
+    {
+      "id": "134",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوق",
+      "target": "afia"
     }
   ]
 }
