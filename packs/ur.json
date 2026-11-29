@@ -1,7 +1,7 @@
 {
   "lang": "ur",
-  "generated_at_utc": "2026-11-29T08:20:26Z",
-  "count": 728,
+  "generated_at_utc": "2026-11-29T08:21:47Z",
+  "count": 731,
   "items": [
     {
       "id": "ur_0051",
@@ -6554,6 +6554,33 @@
       "sub": "actions_and_movement",
       "ar": "يتوقف",
       "target": "رکنا"
+    },
+    {
+      "id": "ur_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبر ماركت",
+      "target": "سپر مارکیٹ"
+    },
+    {
+      "id": "ur_011",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "حقيبة",
+      "target": "تھیلا"
+    },
+    {
+      "id": "ur_012",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "تازہ"
     }
   ]
 }

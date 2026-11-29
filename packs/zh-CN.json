@@ -1,7 +1,7 @@
 {
   "lang": "zh-CN",
-  "generated_at_utc": "2026-11-29T08:20:26Z",
-  "count": 722,
+  "generated_at_utc": "2026-11-29T08:21:47Z",
+  "count": 725,
   "items": [
     {
       "id": "zh_0046",
@@ -6500,6 +6500,33 @@
       "sub": "transport_travel",
       "ar": "السفر يوسع الآفاق ويعلمنا ثقافات جديدة",
       "target": "旅行能开阔眼界并了解新文化"
+    },
+    {
+      "id": "zh_011",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "حقيبة",
+      "target": "袋子"
+    },
+    {
+      "id": "zh_013",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "رخيص",
+      "target": "便宜"
+    },
+    {
+      "id": "zh_014",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "غالٍ",
+      "target": "昂贵"
     }
   ]
 }
