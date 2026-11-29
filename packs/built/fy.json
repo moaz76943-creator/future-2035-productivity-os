@@ -1,7 +1,7 @@
 {
   "lang": "fy",
-  "generated_at_utc": "2026-11-29T12:50:54Z",
-  "count": 718,
+  "generated_at_utc": "2026-11-29T12:52:45Z",
+  "count": 722,
   "items": [
     {
       "id": "fy_0129",
@@ -6464,6 +6464,42 @@
       "sub": "actions_and_movement",
       "ar": "يقفز",
       "target": "springe"
+    },
+    {
+      "id": "fy_fs_001",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبرماركت",
+      "target": "supermerk"
+    },
+    {
+      "id": "fy_fs_002",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "إيصال",
+      "target": "bon"
+    },
+    {
+      "id": "fy_fs_005",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "farsk"
+    },
+    {
+      "id": "fy_fs_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضروات",
+      "target": "grienten"
     }
   ]
 }

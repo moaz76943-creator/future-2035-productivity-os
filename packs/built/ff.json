@@ -1,7 +1,7 @@
 {
   "lang": "ff",
-  "generated_at_utc": "2026-11-29T12:50:54Z",
-  "count": 735,
+  "generated_at_utc": "2026-11-29T12:52:45Z",
+  "count": 741,
   "items": [
     {
       "id": "ff_0129",
@@ -6617,6 +6617,60 @@
       "sub": "actions_and_movement",
       "ar": "يقفز",
       "target": "diwde"
+    },
+    {
+      "id": "ff_fs_002",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "إيصال",
+      "target": "kaydi-mbeñu"
+    },
+    {
+      "id": "ff_fs_003",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سعر",
+      "target": "coggu"
+    },
+    {
+      "id": "ff_fs_004",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "مخبز",
+      "target": "saare-mburu"
+    },
+    {
+      "id": "ff_fs_005",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "kesum"
+    },
+    {
+      "id": "ff_fs_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضروات",
+      "target": "haakooji"
+    },
+    {
+      "id": "ff_fs_007",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "زبون",
+      "target": "soodowo"
     }
   ]
 }
