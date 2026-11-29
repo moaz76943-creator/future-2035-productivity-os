@@ -1,7 +1,7 @@
 {
   "lang": "ckb",
-  "generated_at_utc": "2026-11-29T12:56:32Z",
-  "count": 710,
+  "generated_at_utc": "2026-11-29T13:13:59Z",
+  "count": 717,
   "items": [
     {
       "id": "ckb_0129",
@@ -6392,6 +6392,69 @@
       "sub": "career_and_travel",
       "ar": "عطلة",
       "target": "پشوو"
+    },
+    {
+      "id": "ckb_b2_001",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية الخصوصية الرقمية",
+      "target": "پاراستنی تایبەتمەندیی دیجیتاڵی"
+    },
+    {
+      "id": "ckb_b2_002",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير وسائل التواصل الاجتماعي على المجتمع",
+      "target": "کاریگەریی تۆڕە کۆمەڵایەتییەکان لەسەر کۆمەڵگا"
+    },
+    {
+      "id": "ckb_b2_003",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الاستخدام الأخلاقي للذكاء الاصطناعي",
+      "target": "بەکارهێنانی ئەخلاقییانەی ژیریی دەستکرد"
+    },
+    {
+      "id": "ckb_b2_004",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تسريع التحول الرقمي",
+      "target": "خێراکردنی وەرچەرخانی دیجیتاڵی"
+    },
+    {
+      "id": "ckb_b2_005",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التعامل مع تهديدات الأمن السيبراني",
+      "target": "مامەڵەکردن لەگەڵ هەڕەشەکانی ئاسایشی سایبەری"
+    },
+    {
+      "id": "ckb_b2_006",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الانتقال إلى الطاقة المتجددة",
+      "target": "تێپەڕین بۆ وزەی نوێبووەوە"
+    },
+    {
+      "id": "ckb_b2_007",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الأتمتة على العمل",
+      "target": "کاریگەریی ئۆتۆماتیکیکردن لەسەر کار"
     }
   ]
 }

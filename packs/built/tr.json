@@ -1,7 +1,7 @@
 {
   "lang": "tr",
-  "generated_at_utc": "2026-11-29T12:56:32Z",
-  "count": 733,
+  "generated_at_utc": "2026-11-29T13:13:59Z",
+  "count": 759,
   "items": [
     {
       "id": "tr_0051",
@@ -6599,6 +6599,240 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "oda"
+    },
+    {
+      "id": "29",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "özgeçmiş"
+    },
+    {
+      "id": "30",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "iş görüşmesi"
+    },
+    {
+      "id": "31",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية مهنية",
+      "target": "terfi"
+    },
+    {
+      "id": "32",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة سفر",
+      "target": "vize"
+    },
+    {
+      "id": "33",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جدول الرحلة",
+      "target": "seyahat programı"
+    },
+    {
+      "id": "34",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مؤتمر",
+      "target": "konferans"
+    },
+    {
+      "id": "35",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "iş sözleşmesi"
+    },
+    {
+      "id": "36",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز فندقي",
+      "target": "otel rezervasyonu"
+    },
+    {
+      "id": "37",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تذكرة طيران",
+      "target": "uçak bileti"
+    },
+    {
+      "id": "38",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تدريب مهني",
+      "target": "mesleki eğitim"
+    },
+    {
+      "id": "40",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "iş gezisi"
+    },
+    {
+      "id": "41",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة عمل",
+      "target": "iş deneyimi"
+    },
+    {
+      "id": "tr-adv-tech-01",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية البيانات الشخصية",
+      "target": "kişisel verilerin korunması"
+    },
+    {
+      "id": "tr-adv-tech-02",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الذكاء الاصطناعي",
+      "target": "yapay zeka"
+    },
+    {
+      "id": "tr-adv-tech-03",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التغير المناخي",
+      "target": "iklim değişikliği"
+    },
+    {
+      "id": "tr-adv-tech-04",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الطاقة المتجددة",
+      "target": "yenilenebilir enerji"
+    },
+    {
+      "id": "tr-adv-tech-05",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "وسائل التواصل الاجتماعي",
+      "target": "sosyal medya"
+    },
+    {
+      "id": "tr-adv-tech-06",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الأمن السيبراني",
+      "target": "siber güvenlik"
+    },
+    {
+      "id": "tr-adv-tech-07",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التلوث البيئي",
+      "target": "çevre kirliliği"
+    },
+    {
+      "id": "tr-adv-tech-08",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "العدالة الاجتماعية",
+      "target": "sosyal adalet"
+    },
+    {
+      "id": "tr-adv-tech-09",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التطوير التكنولوجي",
+      "target": "teknolojik gelişme"
+    },
+    {
+      "id": "tr-adv-tech-10",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الفجوة الرقمية",
+      "target": "dijital uçurum"
+    },
+    {
+      "id": "tr-adv-tech-11",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "العمل عن بعد",
+      "target": "uzaktan çalışma"
+    },
+    {
+      "id": "tr-adv-tech-12",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الرأي العام",
+      "target": "kamuoyu"
+    },
+    {
+      "id": "tr-adv-tech-13",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التنمية المستدامة",
+      "target": "sürdürülebilir kalkınma"
+    },
+    {
+      "id": "tr-adv-tech-14",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التأثير الاجتماعي",
+      "target": "toplumsal etki"
     }
   ]
 }

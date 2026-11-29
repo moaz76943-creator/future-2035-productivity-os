@@ -1,7 +1,7 @@
 {
   "lang": "dv",
-  "generated_at_utc": "2026-11-29T12:56:32Z",
-  "count": 711,
+  "generated_at_utc": "2026-11-29T13:13:59Z",
+  "count": 718,
   "items": [
     {
       "id": "dv_0100",
@@ -6401,6 +6401,69 @@
       "sub": "career_and_travel",
       "ar": "إجازة",
       "target": "ސަލާމް"
+    },
+    {
+      "id": "dv_b2_001",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية الخصوصية الرقمية",
+      "target": "ޑިޖިޓަލް ޕްރައިވެސީ ރައްކާތެރިކުރުން"
+    },
+    {
+      "id": "dv_b2_002",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير وسائل التواصل الاجتماعي على المجتمع",
+      "target": "މުޖުތަމަޢަށް ސޯޝަލް މީޑިއާގެ ކުރާ އަސަރު"
+    },
+    {
+      "id": "dv_b2_003",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الاستخدام الأخلاقي للذكاء الاصطناعي",
+      "target": "އާޓިފިޝަލް އިންޓެލިޖެންސްގެ އަޚްލާޤީ ބޭނުން"
+    },
+    {
+      "id": "dv_b2_004",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تسريع التحول الرقمي",
+      "target": "ޑިޖިޓަލް ބަދަލުވުން އަވަސްކުރުން"
+    },
+    {
+      "id": "dv_b2_005",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التعامل مع تهديدات الأمن السيبراني",
+      "target": "ސައިބަރ ސެކިއުރިޓީގެ ނުރައްކާތަކަށް ޙައްލު ހޯދުން"
+    },
+    {
+      "id": "dv_b2_006",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الانتقال إلى الطاقة المتجددة",
+      "target": "އިއާދަކުރަނިވި ހަކަތައަށް ބަދަލުވުން"
+    },
+    {
+      "id": "dv_b2_007",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الأتمتة على العمل",
+      "target": "މަސައްކަތަށް އޮޓޯމޭޝަންގެ ކުރާ އަސަރު"
     }
   ]
 }

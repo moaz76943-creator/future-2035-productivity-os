@@ -1,7 +1,7 @@
 {
   "lang": "zh-CN",
-  "generated_at_utc": "2026-11-29T12:56:32Z",
-  "count": 728,
+  "generated_at_utc": "2026-11-29T13:13:59Z",
+  "count": 754,
   "items": [
     {
       "id": "zh_0046",
@@ -6554,6 +6554,240 @@
       "sub": "home_and_city",
       "ar": "مبنى",
       "target": "楼房"
+    },
+    {
+      "id": "57",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "简历"
+    },
+    {
+      "id": "58",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "求职面试"
+    },
+    {
+      "id": "59",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية مهنية",
+      "target": "职位晋升"
+    },
+    {
+      "id": "60",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة سفر",
+      "target": "签证"
+    },
+    {
+      "id": "61",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جدول الرحلة",
+      "target": "行程计划"
+    },
+    {
+      "id": "62",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مؤتمر",
+      "target": "研讨会议"
+    },
+    {
+      "id": "63",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "劳动合同"
+    },
+    {
+      "id": "64",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز فندقي",
+      "target": "酒店预订"
+    },
+    {
+      "id": "65",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تذكرة طيران",
+      "target": "机票"
+    },
+    {
+      "id": "66",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تدريب مهني",
+      "target": "职业培训"
+    },
+    {
+      "id": "67",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "بطاقة صعود",
+      "target": "登机牌"
+    },
+    {
+      "id": "68",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "商务出差"
+    },
+    {
+      "id": "zh-adv-tech-01",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية البيانات الشخصية",
+      "target": "个人数据保护"
+    },
+    {
+      "id": "zh-adv-tech-02",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الذكاء الاصطناعي",
+      "target": "人工智能"
+    },
+    {
+      "id": "zh-adv-tech-03",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التغير المناخي",
+      "target": "气候变化"
+    },
+    {
+      "id": "zh-adv-tech-04",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الطاقة المتجددة",
+      "target": "可再生能源"
+    },
+    {
+      "id": "zh-adv-tech-05",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "وسائل التواصل الاجتماعي",
+      "target": "社交媒体"
+    },
+    {
+      "id": "zh-adv-tech-06",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الأمن السيبراني",
+      "target": "网络安全"
+    },
+    {
+      "id": "zh-adv-tech-07",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التلوث البيئي",
+      "target": "环境污染"
+    },
+    {
+      "id": "zh-adv-tech-08",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "العدالة الاجتماعية",
+      "target": "社会公平"
+    },
+    {
+      "id": "zh-adv-tech-09",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التطوير التكنولوجي",
+      "target": "技术发展"
+    },
+    {
+      "id": "zh-adv-tech-10",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الفجوة الرقمية",
+      "target": "数字鸿沟"
+    },
+    {
+      "id": "zh-adv-tech-11",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "العمل عن بعد",
+      "target": "远程办公"
+    },
+    {
+      "id": "zh-adv-tech-12",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الرأي العام",
+      "target": "公众舆论"
+    },
+    {
+      "id": "zh-adv-tech-13",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التنمية المستدامة",
+      "target": "可持续发展"
+    },
+    {
+      "id": "zh-adv-tech-14",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التأثير الاجتماعي",
+      "target": "社会影响"
     }
   ]
 }

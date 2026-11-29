@@ -1,7 +1,7 @@
 {
   "lang": "ceb",
-  "generated_at_utc": "2026-11-29T12:56:32Z",
-  "count": 700,
+  "generated_at_utc": "2026-11-29T13:13:59Z",
+  "count": 707,
   "items": [
     {
       "id": "ceb_0129",
@@ -6302,6 +6302,69 @@
       "sub": "career_and_travel",
       "ar": "مهارة",
       "target": "kahanas"
+    },
+    {
+      "id": "ceb_b2_001",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية الخصوصية الرقمية",
+      "target": "pagpanalipod sa digital nga pagkapribado"
+    },
+    {
+      "id": "ceb_b2_002",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير وسائل التواصل الاجتماعي على المجتمع",
+      "target": "epekto sa social media sa katilingban"
+    },
+    {
+      "id": "ceb_b2_003",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الاستخدام الأخلاقي للذكاء الاصطناعي",
+      "target": "maayong paggamit sa artificial intelligence"
+    },
+    {
+      "id": "ceb_b2_004",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تسريع التحول الرقمي",
+      "target": "pagpadali sa digital nga pagbag-o"
+    },
+    {
+      "id": "ceb_b2_005",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التعامل مع تهديدات الأمن السيبراني",
+      "target": "pag-atubang sa mga hulga sa cyber security"
+    },
+    {
+      "id": "ceb_b2_006",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الانتقال إلى الطاقة المتجددة",
+      "target": "pagbalhin ngadto sa mabag-o nga enerhiya"
+    },
+    {
+      "id": "ceb_b2_007",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الأتمتة على العمل",
+      "target": "epekto sa awtomasyon sa trabaho"
     }
   ]
 }

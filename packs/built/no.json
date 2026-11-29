@@ -1,7 +1,7 @@
 {
   "lang": "no",
-  "generated_at_utc": "2026-11-29T12:56:32Z",
-  "count": 221,
+  "generated_at_utc": "2026-11-29T13:13:59Z",
+  "count": 228,
   "items": [
     {
       "id": "no_0001",
@@ -1991,6 +1991,69 @@
       "sub": "career_and_travel",
       "ar": "عقد عمل",
       "target": "arbeidskontrakt"
+    },
+    {
+      "id": "no_b2_st_001",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي",
+      "target": "virkningen av kunstig intelligens"
+    },
+    {
+      "id": "no_b2_st_002",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية البيانات الشخصية",
+      "target": "beskyttelse av personopplysninger"
+    },
+    {
+      "id": "no_b2_st_003",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الانتقال إلى الطاقة المتجددة",
+      "target": "overgangen til fornybar energi"
+    },
+    {
+      "id": "no_b2_st_004",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الأتمتة في مكان العمل",
+      "target": "automatisering i arbeidslivet"
+    },
+    {
+      "id": "no_b2_st_005",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير وسائل التواصل الاجتماعي",
+      "target": "påvirkningen fra sosiale medier"
+    },
+    {
+      "id": "no_b2_st_006",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تعزيز الأمن السيبراني",
+      "target": "styrking av datasikkerheten"
+    },
+    {
+      "id": "no_b2_st_007",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحديات الأخلاقية في التكنولوجيا",
+      "target": "etiske utfordringer i teknologien"
     }
   ]
 }

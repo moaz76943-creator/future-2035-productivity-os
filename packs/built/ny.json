@@ -1,7 +1,7 @@
 {
   "lang": "ny",
-  "generated_at_utc": "2026-11-29T12:56:32Z",
-  "count": 693,
+  "generated_at_utc": "2026-11-29T13:13:59Z",
+  "count": 700,
   "items": [
     {
       "id": "ny_0001",
@@ -6239,6 +6239,69 @@
       "sub": "career_and_travel",
       "ar": "عقد عمل",
       "target": "mgwirizano wa ntchito"
+    },
+    {
+      "id": "ny_b2_st_001",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي",
+      "target": "kukhudza kwa nzeru zopangapanga"
+    },
+    {
+      "id": "ny_b2_st_002",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية خصوصية البيانات",
+      "target": "kuteteza zinsinsi za deta"
+    },
+    {
+      "id": "ny_b2_st_003",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الانتقال إلى الطاقة المتجددة",
+      "target": "kusintha kupita ku mphamvu zowonjezereka"
+    },
+    {
+      "id": "ny_b2_st_004",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "استخدام الآلات في العمل",
+      "target": "kugwiritsa ntchito makina pantchito"
+    },
+    {
+      "id": "ny_b2_st_005",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير وسائل التواصل الاجتماعي",
+      "target": "chikoka cha malo chezanthanthi"
+    },
+    {
+      "id": "ny_b2_st_006",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تعزيز الأمن السيبراني",
+      "target": "kulimbitsa chitetezo cha pa intaneti"
+    },
+    {
+      "id": "ny_b2_st_007",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تحديات التكنولوجيا الحديثة",
+      "target": "zovuta za zamakono mu gulu"
     }
   ]
 }

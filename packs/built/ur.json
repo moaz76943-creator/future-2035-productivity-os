@@ -1,7 +1,7 @@
 {
   "lang": "ur",
-  "generated_at_utc": "2026-11-29T12:56:32Z",
-  "count": 732,
+  "generated_at_utc": "2026-11-29T13:13:59Z",
+  "count": 759,
   "items": [
     {
       "id": "ur_0051",
@@ -6590,6 +6590,249 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "کمرا"
+    },
+    {
+      "id": "43",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "سی وی"
+    },
+    {
+      "id": "44",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "ملازمت کا انٹرویو"
+    },
+    {
+      "id": "45",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية مهنية",
+      "target": "ترقی"
+    },
+    {
+      "id": "46",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة سفر",
+      "target": "ویزا"
+    },
+    {
+      "id": "47",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جدول الرحلة",
+      "target": "سفر کا شیڈول"
+    },
+    {
+      "id": "48",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مؤتمر",
+      "target": "کانفرنس"
+    },
+    {
+      "id": "49",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "ملازمت کا معاہدہ"
+    },
+    {
+      "id": "50",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز فندقي",
+      "target": "ہوٹل کی بکنگ"
+    },
+    {
+      "id": "51",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تذكرة طيران",
+      "target": "ہوائی جہاز کا ٹکٹ"
+    },
+    {
+      "id": "52",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تدريب مهني",
+      "target": "پیشہ ورانہ تربیت"
+    },
+    {
+      "id": "53",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "بطاقة صعود",
+      "target": "بورڈنگ پاس"
+    },
+    {
+      "id": "54",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "کاروباری سفر"
+    },
+    {
+      "id": "55",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة عمل",
+      "target": "کام کا تجربہ"
+    },
+    {
+      "id": "ur-adv-tech-01",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية البيانات الشخصية",
+      "target": "ذاتی ڈیٹا کا تحفظ"
+    },
+    {
+      "id": "ur-adv-tech-02",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الذكاء الاصطناعي",
+      "target": "مصنوعی ذہانت"
+    },
+    {
+      "id": "ur-adv-tech-03",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التغير المناخي",
+      "target": "موسیاتی تبدیلی"
+    },
+    {
+      "id": "ur-adv-tech-04",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الطاقة المتجددة",
+      "target": "قابل تجدید توانائی"
+    },
+    {
+      "id": "ur-adv-tech-05",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "وسائل التواصل الاجتماعي",
+      "target": "سوشل میڈیا"
+    },
+    {
+      "id": "ur-adv-tech-06",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الأمن السيبراني",
+      "target": "سائبر سیکیورٹی"
+    },
+    {
+      "id": "ur-adv-tech-07",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التلوث البيئي",
+      "target": "ماحولیاتی آلودگی"
+    },
+    {
+      "id": "ur-adv-tech-08",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "العدالة الاجتماعية",
+      "target": "سماجی انصاف"
+    },
+    {
+      "id": "ur-adv-tech-09",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التطوير التكنولوجي",
+      "target": "ٹیکنالوجی کی ترقی"
+    },
+    {
+      "id": "ur-adv-tech-10",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الفجوة الرقمية",
+      "target": "ڈیجیٹل تفریق"
+    },
+    {
+      "id": "ur-adv-tech-11",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "العمل عن بعد",
+      "target": "دور دراز سے کام"
+    },
+    {
+      "id": "ur-adv-tech-12",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الرأي العام",
+      "target": "عوامی رائے"
+    },
+    {
+      "id": "ur-adv-tech-13",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التنمية المستدامة",
+      "target": "پائیدار ترقی"
+    },
+    {
+      "id": "ur-adv-tech-14",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التأثير الاجتماعي",
+      "target": "سماجی اثرات"
     }
   ]
 }

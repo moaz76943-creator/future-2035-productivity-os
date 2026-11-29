@@ -1,7 +1,7 @@
 {
   "lang": "fil",
-  "generated_at_utc": "2026-11-29T12:56:32Z",
-  "count": 713,
+  "generated_at_utc": "2026-11-29T13:13:59Z",
+  "count": 720,
   "items": [
     {
       "id": "fil_0129",
@@ -6419,6 +6419,69 @@
       "sub": "food_and_shopping",
       "ar": "زبون",
       "target": "kustomer"
+    },
+    {
+      "id": "fil_b2_adv_soc_001",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي",
+      "target": "epekto ng artipisyal na katalinuhan"
+    },
+    {
+      "id": "fil_b2_adv_soc_002",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية البيانات الشخصية",
+      "target": "proteksyon ng personal na datos"
+    },
+    {
+      "id": "fil_b2_adv_soc_003",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحول الرقمي للمجتمع",
+      "target": "digital na transpormasyon ng lipunan"
+    },
+    {
+      "id": "fil_b2_adv_soc_004",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحديات الأخلاقية للتكنولوجيا",
+      "target": "mga etikal na hamon ng teknolohiya"
+    },
+    {
+      "id": "fil_b2_adv_soc_005",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "انتشار المعلومات المضللة",
+      "target": "paglaganap ng maling impormasyon"
+    },
+    {
+      "id": "fil_b2_adv_soc_006",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الوصول إلى التكنولوجيا الحديثة",
+      "target": "access sa makabagong teknolohiya"
+    },
+    {
+      "id": "fil_b2_adv_soc_007",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التنمية التكنولوجية المستدامة",
+      "target": "napapanatiling pag-unlad ng teknolohiya"
     }
   ]
 }

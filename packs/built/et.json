@@ -1,7 +1,7 @@
 {
   "lang": "et",
-  "generated_at_utc": "2026-11-29T12:56:32Z",
-  "count": 716,
+  "generated_at_utc": "2026-11-29T13:13:59Z",
+  "count": 723,
   "items": [
     {
       "id": "et_0129",
@@ -6446,6 +6446,69 @@
       "sub": "food_and_shopping",
       "ar": "خضروات",
       "target": "köögiviljad"
+    },
+    {
+      "id": "et_b2_adv_soc_001",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي",
+      "target": "tehisintellekti mõju"
+    },
+    {
+      "id": "et_b2_adv_soc_002",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية البيانات الشخصية",
+      "target": "isikuandmete kaitse"
+    },
+    {
+      "id": "et_b2_adv_soc_003",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحول الرقمي للمجتمع",
+      "target": "ühiskonna digitaalne pööre"
+    },
+    {
+      "id": "et_b2_adv_soc_004",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحديات الأخلاقية للتكنولوجيا",
+      "target": "tehnoloogia eetilised väljakutsed"
+    },
+    {
+      "id": "et_b2_adv_soc_005",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "انتشار المعلومات المضللة",
+      "target": "väärinfo levik"
+    },
+    {
+      "id": "et_b2_adv_soc_006",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الوصول إلى التكنولوجيا الحديثة",
+      "target": "juurdepääs kaasaegsele tehnoloogiale"
+    },
+    {
+      "id": "et_b2_adv_soc_007",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التنمية التكنولوجية المستدامة",
+      "target": "säästev tehnoloogiline areng"
     }
   ]
 }

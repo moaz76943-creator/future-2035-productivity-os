@@ -1,7 +1,7 @@
 {
   "lang": "nl",
-  "generated_at_utc": "2026-11-29T12:56:32Z",
-  "count": 786,
+  "generated_at_utc": "2026-11-29T13:13:59Z",
+  "count": 793,
   "items": [
     {
       "id": "nl_0001",
@@ -7076,6 +7076,69 @@
       "sub": "career_and_travel",
       "ar": "عقد عمل",
       "target": "arbeidscontract"
+    },
+    {
+      "id": "nl_b2_st_001",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي",
+      "target": "de impact van kunstmatige intelligentie"
+    },
+    {
+      "id": "nl_b2_st_002",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية البيانات الشخصية",
+      "target": "bescherming van persoonsgegevens"
+    },
+    {
+      "id": "nl_b2_st_003",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الانتقال إلى الطاقة المتجددة",
+      "target": "de overgang naar hernieuwbare energie"
+    },
+    {
+      "id": "nl_b2_st_004",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الأتمتة في مكان العمل",
+      "target": "automatisering op de werkplek"
+    },
+    {
+      "id": "nl_b2_st_005",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير وسائل التواصل الاجتماعي",
+      "target": "de invloed van sociale media"
+    },
+    {
+      "id": "nl_b2_st_006",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تعزيز الأمن السيبراني",
+      "target": "versterking van de cyberbeveiliging"
+    },
+    {
+      "id": "nl_b2_st_007",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحديات الأخلاقية في التكنولوجيا",
+      "target": "ethische kwesties in de technologie"
     }
   ]
 }
