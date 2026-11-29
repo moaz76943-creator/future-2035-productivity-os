@@ -1,7 +1,7 @@
 {
   "lang": "am",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 704,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 709,
   "items": [
     {
       "id": "am_0126",
@@ -6338,6 +6338,51 @@
       "sub": "society_and_tech",
       "ar": "أهمية المدن الذكية للتخطيط الحضري",
       "target": "ብልጥ ከተሞች ለከተማ ፕላን ያላቸው ጠቀሜታ።"
+    },
+    {
+      "id": "8",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "መራመድ"
+    },
+    {
+      "id": "9",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "መሮጥ"
+    },
+    {
+      "id": "12",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "መቀመጥ"
+    },
+    {
+      "id": "13",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "መቆም"
+    },
+    {
+      "id": "14",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "መዝለል"
     }
   ]
 }

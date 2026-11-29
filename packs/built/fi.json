@@ -1,7 +1,7 @@
 {
   "lang": "fi",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 719,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 727,
   "items": [
     {
       "id": "fi_0129",
@@ -6473,6 +6473,78 @@
       "sub": "career_and_travel",
       "ar": "رحلة جوية",
       "target": "lento"
+    },
+    {
+      "id": "cbm_act_fi_03",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "kävellä"
+    },
+    {
+      "id": "cbm_act_fi_04",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "juosta"
+    },
+    {
+      "id": "cbm_act_fi_05",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "istua"
+    },
+    {
+      "id": "cbm_act_fi_06",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "seisoa"
+    },
+    {
+      "id": "cbm_act_fi_07",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "hypätä"
+    },
+    {
+      "id": "fi_fs_001",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبرماركت",
+      "target": "supermarketti"
+    },
+    {
+      "id": "fi_fs_005",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "tuore"
+    },
+    {
+      "id": "fi_fs_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضروات",
+      "target": "vihannekset"
     }
   ]
 }

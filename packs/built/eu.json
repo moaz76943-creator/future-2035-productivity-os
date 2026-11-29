@@ -1,7 +1,7 @@
 {
   "lang": "eu",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 709,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 728,
   "items": [
     {
       "id": "eu_0129",
@@ -6383,6 +6383,177 @@
       "sub": "career_and_travel",
       "ar": "رحلة جوية",
       "target": "hegaldia"
+    },
+    {
+      "id": "eu_home_city_001",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "بيت",
+      "target": "etxea"
+    },
+    {
+      "id": "eu_home_city_002",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "شارع",
+      "target": "kalea"
+    },
+    {
+      "id": "eu_home_city_003",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مدينة",
+      "target": "hiria"
+    },
+    {
+      "id": "eu_home_city_004",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "باب",
+      "target": "atea"
+    },
+    {
+      "id": "eu_home_city_005",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "leihoa"
+    },
+    {
+      "id": "eu_home_city_006",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "منتزه",
+      "target": "parkea"
+    },
+    {
+      "id": "eu_home_city_007",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "سوق",
+      "target": "azoka"
+    },
+    {
+      "id": "cbm_act_eu_03",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "ibili"
+    },
+    {
+      "id": "cbm_act_eu_04",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "korri egin"
+    },
+    {
+      "id": "cbm_act_eu_05",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "eseri"
+    },
+    {
+      "id": "cbm_act_eu_06",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "zutitu"
+    },
+    {
+      "id": "cbm_act_eu_07",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "salto egin"
+    },
+    {
+      "id": "eu_fs_001",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبرماركت",
+      "target": "supermerkatua"
+    },
+    {
+      "id": "eu_fs_002",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "إيصال",
+      "target": "ordainagiria"
+    },
+    {
+      "id": "eu_fs_003",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سعر",
+      "target": "prezioa"
+    },
+    {
+      "id": "eu_fs_004",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "مخبز",
+      "target": "okindegia"
+    },
+    {
+      "id": "eu_fs_005",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "freskoa"
+    },
+    {
+      "id": "eu_fs_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضروات",
+      "target": "barazkiak"
+    },
+    {
+      "id": "eu_fs_007",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "زبون",
+      "target": "bezeroa"
     }
   ]
 }

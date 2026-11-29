@@ -1,7 +1,7 @@
 {
   "lang": "om",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 389,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 402,
   "items": [
     {
       "id": "om_0001",
@@ -3503,6 +3503,123 @@
       "sub": "actions_and_movement",
       "ar": "يجري",
       "target": "fiiguu"
+    },
+    {
+      "id": "om_house_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "بيت",
+      "target": "manna"
+    },
+    {
+      "id": "om_window_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "fodda"
+    },
+    {
+      "id": "om_street_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "شارع",
+      "target": "daandii"
+    },
+    {
+      "id": "om_city_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مدينة",
+      "target": "magaalaa"
+    },
+    {
+      "id": "om_park_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "حديقة",
+      "target": "paarkii"
+    },
+    {
+      "id": "om_room_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "kutaa"
+    },
+    {
+      "id": "om_interview_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "af-gaaffii hojii"
+    },
+    {
+      "id": "om_resume_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "galmee seenaa hojii"
+    },
+    {
+      "id": "om_visa_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة دخول",
+      "target": "viisaa"
+    },
+    {
+      "id": "om_passport_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جواز سفر",
+      "target": "paaspoortii"
+    },
+    {
+      "id": "om_businesstrip_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "imala hojii"
+    },
+    {
+      "id": "om_promotion_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية وظيفية",
+      "target": "guddina hojii"
+    },
+    {
+      "id": "om_contract_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "waliigaltee hojii"
     }
   ]
 }

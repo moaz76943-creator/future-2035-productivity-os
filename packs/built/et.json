@@ -1,7 +1,7 @@
 {
   "lang": "et",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 707,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 716,
   "items": [
     {
       "id": "et_0129",
@@ -6365,6 +6365,87 @@
       "sub": "career_and_travel",
       "ar": "رحلة جوية",
       "target": "lend"
+    },
+    {
+      "id": "cbm_act_et_03",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "kõndima"
+    },
+    {
+      "id": "cbm_act_et_04",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "jooksma"
+    },
+    {
+      "id": "cbm_act_et_05",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "istuma"
+    },
+    {
+      "id": "cbm_act_et_06",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "seisma"
+    },
+    {
+      "id": "cbm_act_et_07",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "hüppama"
+    },
+    {
+      "id": "et_fs_001",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبرماركت",
+      "target": "supermarket"
+    },
+    {
+      "id": "et_fs_004",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "مخبز",
+      "target": "pagaripood"
+    },
+    {
+      "id": "et_fs_005",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "värske"
+    },
+    {
+      "id": "et_fs_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضروات",
+      "target": "köögiviljad"
     }
   ]
 }

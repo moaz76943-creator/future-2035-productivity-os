@@ -1,7 +1,7 @@
 {
   "lang": "as",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 732,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 738,
   "items": [
     {
       "id": "as_0089",
@@ -6590,6 +6590,60 @@
       "sub": "society_and_tech",
       "ar": "المدن الذكية تحسن التخطيط الحضري",
       "target": "স্মাৰ্ট চিটিয়ে নগৰ পৰিকল্পনা উন্নত কৰে।"
+    },
+    {
+      "id": "15",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "খোজ কঢ়া"
+    },
+    {
+      "id": "16",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "দৌৰা"
+    },
+    {
+      "id": "17",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يأتي",
+      "target": "অহা"
+    },
+    {
+      "id": "19",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "বহা"
+    },
+    {
+      "id": "20",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "থিয় হোৱা"
+    },
+    {
+      "id": "21",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "জাঁপ মৰা"
     }
   ]
 }

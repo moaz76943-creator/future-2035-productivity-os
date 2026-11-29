@@ -1,7 +1,7 @@
 {
   "lang": "fo",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 702,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 713,
   "items": [
     {
       "id": "fo_0129",
@@ -6320,6 +6320,105 @@
       "sub": "career_and_travel",
       "ar": "رحلة جوية",
       "target": "flúgving"
+    },
+    {
+      "id": "fo_home_city_004",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "باب",
+      "target": "dyr"
+    },
+    {
+      "id": "cbm_act_fo_03",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "ganga"
+    },
+    {
+      "id": "cbm_act_fo_04",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "renna"
+    },
+    {
+      "id": "cbm_act_fo_05",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "sita"
+    },
+    {
+      "id": "cbm_act_fo_06",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "standa"
+    },
+    {
+      "id": "cbm_act_fo_07",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "hoppa"
+    },
+    {
+      "id": "fo_fs_001",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبرماركت",
+      "target": "stórhandil"
+    },
+    {
+      "id": "fo_fs_004",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "مخبز",
+      "target": "bakari"
+    },
+    {
+      "id": "fo_fs_005",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "farskur"
+    },
+    {
+      "id": "fo_fs_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضروات",
+      "target": "grønmeti"
+    },
+    {
+      "id": "fo_fs_007",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "زبون",
+      "target": "kundi"
     }
   ]
 }

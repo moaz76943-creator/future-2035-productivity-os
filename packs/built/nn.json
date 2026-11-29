@@ -1,7 +1,7 @@
 {
   "lang": "nn",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 82,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 95,
   "items": [
     {
       "id": "nn_0001",
@@ -740,6 +740,123 @@
       "sub": "food_and_shopping",
       "ar": "شاي",
       "target": "te"
+    },
+    {
+      "id": "nn_house_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "بيت",
+      "target": "hus"
+    },
+    {
+      "id": "nn_door_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "باب",
+      "target": "dør"
+    },
+    {
+      "id": "nn_window_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "vindauge"
+    },
+    {
+      "id": "nn_street_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "شارع",
+      "target": "gate"
+    },
+    {
+      "id": "nn_city_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مدينة",
+      "target": "by"
+    },
+    {
+      "id": "nn_park_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "حديقة",
+      "target": "park"
+    },
+    {
+      "id": "nn_room_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "rom"
+    },
+    {
+      "id": "nn_interview_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "jobbintervju"
+    },
+    {
+      "id": "nn_resume_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "CV"
+    },
+    {
+      "id": "nn_visa_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة دخول",
+      "target": "visum"
+    },
+    {
+      "id": "nn_businesstrip_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "yrkesreise"
+    },
+    {
+      "id": "nn_promotion_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية وظيفية",
+      "target": "opprykk"
+    },
+    {
+      "id": "nn_contract_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "arbeidskontrakt"
     }
   ]
 }

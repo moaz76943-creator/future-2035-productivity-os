@@ -1,7 +1,7 @@
 {
   "lang": "bg",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 737,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 742,
   "items": [
     {
       "id": "bg_0051",
@@ -6635,6 +6635,51 @@
       "sub": "society_and_tech",
       "ar": "المدن الذكية تحسن البيئة الحضرية",
       "target": "Смарт градовете оптимизират градската среда."
+    },
+    {
+      "id": "36",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "вървя"
+    },
+    {
+      "id": "37",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "бягам"
+    },
+    {
+      "id": "40",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "седя"
+    },
+    {
+      "id": "41",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "стоя"
+    },
+    {
+      "id": "42",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "скачам"
     }
   ]
 }

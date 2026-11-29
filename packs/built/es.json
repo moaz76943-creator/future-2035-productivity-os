@@ -1,7 +1,7 @@
 {
   "lang": "es",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 828,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 837,
   "items": [
     {
       "id": "es_0129",
@@ -7454,6 +7454,87 @@
       "sub": "career_and_travel",
       "ar": "رحلة جوية",
       "target": "vuelo"
+    },
+    {
+      "id": "es_home_city_004",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "باب",
+      "target": "puerta"
+    },
+    {
+      "id": "es_home_city_005",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "ventana"
+    },
+    {
+      "id": "cbm_act_es_03",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "caminar"
+    },
+    {
+      "id": "cbm_act_es_04",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "correr"
+    },
+    {
+      "id": "cbm_act_es_05",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "sentarse"
+    },
+    {
+      "id": "cbm_act_es_06",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "levantarse"
+    },
+    {
+      "id": "cbm_act_es_07",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "saltar"
+    },
+    {
+      "id": "es_fs_005",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "fresco"
+    },
+    {
+      "id": "es_fs_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضروات",
+      "target": "verduras"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "lang": "ca",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 713,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 718,
   "items": [
     {
       "id": "ca_0129",
@@ -6419,6 +6419,51 @@
       "sub": "society_and_tech",
       "ar": "المدن الذكية تحسن إدارة الموارد",
       "target": "Les ciutats intel·ligents milloren la gestió dels recursos."
+    },
+    {
+      "id": "64",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "caminar"
+    },
+    {
+      "id": "65",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "córrer"
+    },
+    {
+      "id": "68",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "seure"
+    },
+    {
+      "id": "69",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يتوقف",
+      "target": "aturar-se"
+    },
+    {
+      "id": "70",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "saltar"
     }
   ]
 }

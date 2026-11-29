@@ -1,7 +1,7 @@
 {
   "lang": "no",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 209,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 221,
   "items": [
     {
       "id": "no_0001",
@@ -1883,6 +1883,114 @@
       "sub": "food_and_shopping",
       "ar": "حقيبة",
       "target": "pose"
+    },
+    {
+      "id": "no_house_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "بيت",
+      "target": "hus"
+    },
+    {
+      "id": "no_street_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "شارع",
+      "target": "gate"
+    },
+    {
+      "id": "no_city_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مدينة",
+      "target": "by"
+    },
+    {
+      "id": "no_park_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "حديقة",
+      "target": "park"
+    },
+    {
+      "id": "no_room_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "rom"
+    },
+    {
+      "id": "no_interview_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "jobbintervju"
+    },
+    {
+      "id": "no_resume_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "CV"
+    },
+    {
+      "id": "no_visa_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة دخول",
+      "target": "visum"
+    },
+    {
+      "id": "no_passport_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جواز سفر",
+      "target": "pass"
+    },
+    {
+      "id": "no_businesstrip_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "forretningsreise"
+    },
+    {
+      "id": "no_promotion_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية وظيفية",
+      "target": "forfremmelse"
+    },
+    {
+      "id": "no_contract_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "arbeidskontrakt"
     }
   ]
 }

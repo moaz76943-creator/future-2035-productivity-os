@@ -1,7 +1,7 @@
 {
   "lang": "az",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 719,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 724,
   "items": [
     {
       "id": "az_0129",
@@ -6473,6 +6473,51 @@
       "sub": "society_and_tech",
       "ar": "المدن الذكية تسهل إدارة البنية التحتية",
       "target": "Ağıllı şəhərlər infrastrukturun idarə olunmasını asanlaşdırır."
+    },
+    {
+      "id": "22",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "yerimək"
+    },
+    {
+      "id": "23",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "qaçmaq"
+    },
+    {
+      "id": "26",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "oturmaq"
+    },
+    {
+      "id": "27",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "durmaq"
+    },
+    {
+      "id": "28",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "tullanmaq"
     }
   ]
 }

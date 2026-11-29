@@ -1,7 +1,7 @@
 {
   "lang": "tr",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 731,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 733,
   "items": [
     {
       "id": "tr_0051",
@@ -6581,6 +6581,24 @@
       "sub": "food_and_shopping",
       "ar": "طازج",
       "target": "taze"
+    },
+    {
+      "id": "tr_dl_hc_02",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "شارع",
+      "target": "sokak"
+    },
+    {
+      "id": "tr_dl_hc_08",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "oda"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "lang": "lt",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 715,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 721,
   "items": [
     {
       "id": "lt_0001",
@@ -6437,6 +6437,60 @@
       "sub": "food_and_shopping",
       "ar": "لحم",
       "target": "Mėsa"
+    },
+    {
+      "id": "lt_b1_001",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة سفر",
+      "target": "viza"
+    },
+    {
+      "id": "lt_b1_003",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة عمل",
+      "target": "patirtis"
+    },
+    {
+      "id": "lt_b1_004",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "pokalbis"
+    },
+    {
+      "id": "lt_b1_005",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "sutartis"
+    },
+    {
+      "id": "lt_b1_006",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "paaukštinimas"
+    },
+    {
+      "id": "lt_b1_007",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "komandiruotė"
     }
   ]
 }

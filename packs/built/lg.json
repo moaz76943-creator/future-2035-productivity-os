@@ -1,7 +1,7 @@
 {
   "lang": "lg",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 680,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 687,
   "items": [
     {
       "id": "lg_0132",
@@ -6122,6 +6122,69 @@
       "sub": "career_and_travel",
       "ar": "منصب",
       "target": "ekifo"
+    },
+    {
+      "id": "lg_home_city_001",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "منزل",
+      "target": "ennyumba"
+    },
+    {
+      "id": "lg_home_city_002",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "باب",
+      "target": "oluggi"
+    },
+    {
+      "id": "lg_home_city_003",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "eddirisa"
+    },
+    {
+      "id": "lg_home_city_004",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "طاولة",
+      "target": "emmeeza"
+    },
+    {
+      "id": "lg_home_city_005",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "كرسي",
+      "target": "entebe"
+    },
+    {
+      "id": "lg_home_city_006",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "شارع",
+      "target": "oluguudo"
+    },
+    {
+      "id": "lg_home_city_007",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مدينة",
+      "target": "ekibuga"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "lang": "fr",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 814,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 821,
   "items": [
     {
       "id": "fr_0129",
@@ -7328,6 +7328,69 @@
       "sub": "career_and_travel",
       "ar": "رحلة جوية",
       "target": "vol"
+    },
+    {
+      "id": "cbm_act_fr_03",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "marcher"
+    },
+    {
+      "id": "cbm_act_fr_04",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "courir"
+    },
+    {
+      "id": "cbm_act_fr_05",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "s'asseoir"
+    },
+    {
+      "id": "cbm_act_fr_06",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "se lever"
+    },
+    {
+      "id": "cbm_act_fr_07",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "sauter"
+    },
+    {
+      "id": "fr_fs_005",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "frais"
+    },
+    {
+      "id": "fr_fs_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضروات",
+      "target": "légumes"
     }
   ]
 }

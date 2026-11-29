@@ -1,7 +1,7 @@
 {
   "lang": "ur",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 731,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 732,
   "items": [
     {
       "id": "ur_0051",
@@ -6581,6 +6581,15 @@
       "sub": "food_and_shopping",
       "ar": "طازج",
       "target": "تازہ"
+    },
+    {
+      "id": "ur_dl_hc_08",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "کمرا"
     }
   ]
 }

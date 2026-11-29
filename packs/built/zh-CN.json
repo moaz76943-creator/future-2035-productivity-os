@@ -1,7 +1,7 @@
 {
   "lang": "zh-CN",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 725,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 728,
   "items": [
     {
       "id": "zh_0046",
@@ -6527,6 +6527,33 @@
       "sub": "food_and_shopping",
       "ar": "غالٍ",
       "target": "昂贵"
+    },
+    {
+      "id": "zh_dl_hc_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "منزل",
+      "target": "房子"
+    },
+    {
+      "id": "zh_dl_hc_08",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "房间"
+    },
+    {
+      "id": "zh_dl_hc_11",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مبنى",
+      "target": "楼房"
     }
   ]
 }

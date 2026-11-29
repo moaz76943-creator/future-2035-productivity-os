@@ -1,7 +1,7 @@
 {
   "lang": "pl",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 722,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 729,
   "items": [
     {
       "id": "pl_0051",
@@ -6500,6 +6500,69 @@
       "sub": "transport_travel",
       "ar": "يسافر",
       "target": "podróżować"
+    },
+    {
+      "id": "pl_room_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "pokój"
+    },
+    {
+      "id": "pl_interview_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "rozmowa kwalifikacyjna"
+    },
+    {
+      "id": "pl_resume_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "życiorys"
+    },
+    {
+      "id": "pl_visa_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة دخول",
+      "target": "wiza"
+    },
+    {
+      "id": "pl_businesstrip_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "podróż służbowa"
+    },
+    {
+      "id": "pl_promotion_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية وظيفية",
+      "target": "awans"
+    },
+    {
+      "id": "pl_contract_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "umowa o pracę"
     }
   ]
 }

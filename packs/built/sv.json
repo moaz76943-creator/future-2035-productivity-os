@@ -1,7 +1,7 @@
 {
   "lang": "sv",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 740,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 754,
   "items": [
     {
       "id": "sv_0051",
@@ -6662,6 +6662,132 @@
       "sub": "food_and_shopping",
       "ar": "طازج",
       "target": "färsk"
+    },
+    {
+      "id": "sv_dl_hc_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "منزل",
+      "target": "hus"
+    },
+    {
+      "id": "sv_dl_hc_02",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "شارع",
+      "target": "gata"
+    },
+    {
+      "id": "sv_dl_hc_03",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "حديقة",
+      "target": "park"
+    },
+    {
+      "id": "sv_dl_hc_04",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "باب",
+      "target": "dörr"
+    },
+    {
+      "id": "sv_dl_hc_05",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "fönster"
+    },
+    {
+      "id": "sv_dl_hc_06",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "طاولة",
+      "target": "bord"
+    },
+    {
+      "id": "sv_dl_hc_07",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "كرسي",
+      "target": "stol"
+    },
+    {
+      "id": "sv_dl_hc_08",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "rum"
+    },
+    {
+      "id": "sv_dl_hc_09",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "سرير",
+      "target": "säng"
+    },
+    {
+      "id": "sv_dl_hc_10",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مدينة",
+      "target": "stad"
+    },
+    {
+      "id": "sv_dl_hc_11",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مبنى",
+      "target": "byggnad"
+    },
+    {
+      "id": "sv_dl_hc_12",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "متجر",
+      "target": "affär"
+    },
+    {
+      "id": "sv_dl_hc_13",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مدرسة",
+      "target": "skola"
+    },
+    {
+      "id": "sv_dl_hc_14",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مستشفى",
+      "target": "sjukhus"
     }
   ]
 }

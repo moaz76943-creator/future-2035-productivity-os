@@ -1,7 +1,7 @@
 {
   "lang": "fil",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 702,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 713,
   "items": [
     {
       "id": "fil_0129",
@@ -6320,6 +6320,105 @@
       "sub": "career_and_travel",
       "ar": "رحلة جوية",
       "target": "lipad"
+    },
+    {
+      "id": "cbm_act_fil_02",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يأتي",
+      "target": "dumating"
+    },
+    {
+      "id": "cbm_act_fil_03",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "lumakad"
+    },
+    {
+      "id": "cbm_act_fil_04",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "tumakbo"
+    },
+    {
+      "id": "cbm_act_fil_05",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "umupo"
+    },
+    {
+      "id": "cbm_act_fil_06",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "tumayo"
+    },
+    {
+      "id": "cbm_act_fil_07",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "tumalon"
+    },
+    {
+      "id": "fil_fs_001",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبرماركت",
+      "target": "supermarket"
+    },
+    {
+      "id": "fil_fs_004",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "مخبز",
+      "target": "panaderia"
+    },
+    {
+      "id": "fil_fs_005",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "sariwa"
+    },
+    {
+      "id": "fil_fs_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضروات",
+      "target": "gulay"
+    },
+    {
+      "id": "fil_fs_007",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "زبون",
+      "target": "kustomer"
     }
   ]
 }

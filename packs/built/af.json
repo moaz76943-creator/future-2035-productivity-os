@@ -1,7 +1,7 @@
 {
   "lang": "af",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 722,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 726,
   "items": [
     {
       "id": "af_0129",
@@ -6500,6 +6500,42 @@
       "sub": "society_and_tech",
       "ar": "المدن الذكية تحسن التخطيط الحضري والكفاءة",
       "target": "Slim stede verbeter stedelike beplanning en doeltreffendheid."
+    },
+    {
+      "id": "1",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "loop"
+    },
+    {
+      "id": "5",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "sit"
+    },
+    {
+      "id": "6",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "staan"
+    },
+    {
+      "id": "7",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "spring"
     }
   ]
 }

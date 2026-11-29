@@ -1,7 +1,7 @@
 {
   "lang": "lv",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 647,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 654,
   "items": [
     {
       "id": "lv_0001",
@@ -5825,6 +5825,69 @@
       "sub": "food_and_shopping",
       "ar": "إيصال",
       "target": "Čeks"
+    },
+    {
+      "id": "lv_b1_001",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة سفر",
+      "target": "vīza"
+    },
+    {
+      "id": "lv_b1_002",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جواز سفر",
+      "target": "pase"
+    },
+    {
+      "id": "lv_b1_003",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة عمل",
+      "target": "pieredze"
+    },
+    {
+      "id": "lv_b1_004",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "intervija"
+    },
+    {
+      "id": "lv_b1_005",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "līgums"
+    },
+    {
+      "id": "lv_b1_006",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "paaugstinājums"
+    },
+    {
+      "id": "lv_b1_007",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "komandējums"
     }
   ]
 }

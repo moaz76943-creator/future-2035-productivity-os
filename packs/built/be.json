@@ -1,7 +1,7 @@
 {
   "lang": "be",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 717,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 722,
   "items": [
     {
       "id": "be_0129",
@@ -6455,6 +6455,51 @@
       "sub": "society_and_tech",
       "ar": "المدن الذكية تحسن جودة الحياة",
       "target": "Разумныя гарады паляпшаюць якасць жыцця."
+    },
+    {
+      "id": "29",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "хадзіць"
+    },
+    {
+      "id": "30",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "бегчы"
+    },
+    {
+      "id": "33",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "сядзець"
+    },
+    {
+      "id": "34",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "стаяць"
+    },
+    {
+      "id": "35",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "скакаць"
     }
   ]
 }
