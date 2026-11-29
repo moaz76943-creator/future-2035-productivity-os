@@ -1,5 +1,4 @@
 import 'dart:convert';
-
 import 'package:http/http.dart' as http;
 
 /// Downloadable word lists by topic, one file per language, built by the helper
@@ -22,18 +21,54 @@ class WordPack {
 
   static WordPack parse(String body) {
     final j = jsonDecode(body);
-    Map<String, String> m(Object? v) => {
-      if (v is Map)
-        for (final e in v.entries)
-          if (e.value is String && '${e.value}'.trim().isNotEmpty) '${e.key}': '${e.value}'.trim(),
-    };
-    return j is Map
-        ? WordPack(
-            names: m(j['names']),
-            items: m(j['items']),
-            emoji: m(j['emoji']),
-          )
-        : const WordPack(names: {}, items: {});
+    if (j is! Map) return const WordPack(names: {}, items: {});
+
+    Map<String, String> mapOfStrings(Object? v) => {
+          if (v is Map)
+            for (final e in v.entries)
+              if (e.value is String && '${e.value}'.trim().isNotEmpty)
+                '${e.key}': '${e.value}'.trim(),
+        };
+
+    final rawItems = j['items'];
+    if (rawItems is Map) {
+      return WordPack(
+        names: mapOfStrings(j['names']),
+        items: mapOfStrings(rawItems),
+        emoji: mapOfStrings(j['emoji']),
+      );
+    }
+
+    final parsedNames = mapOfStrings(j['names']);
+    final parsedItems = <String, String>{};
+    if (rawItems is List) {
+      for (var i = 0; i < rawItems.length; i++) {
+        final entry = rawItems[i];
+        if (entry is! Map) continue;
+        final target = '${entry['target'] ?? ''}'.trim();
+        if (target.isEmpty) continue;
+        final main = '${entry['main'] ?? 'general'}'.trim();
+        final sub = '${entry['sub'] ?? 'core'}'.trim();
+        final id = '${entry['id'] ?? 'item_$i'}'.trim();
+        final branchKey = '$main.$sub';
+        final itemKey = '$branchKey.$id';
+        parsedItems[itemKey] = target;
+
+        parsedNames.putIfAbsent(main, () => main);
+        final ar = '${entry['ar'] ?? ''}'.trim();
+        if (ar.isNotEmpty && !parsedNames.containsKey(branchKey)) {
+          parsedNames[branchKey] = '$sub · $ar';
+        } else {
+          parsedNames.putIfAbsent(branchKey, () => sub);
+        }
+      }
+    }
+
+    return WordPack(
+      names: parsedNames,
+      items: parsedItems,
+      emoji: mapOfStrings(j['emoji']),
+    );
   }
 
   /// Topic ids in file order ('home'), each with its branch ids ('home.kitchen').
@@ -47,13 +82,14 @@ class WordPack {
 
   /// Words of one branch: concept key -> word.
   Map<String, String> branch(String key) => {
-    for (final e in items.entries)
-      if (e.key.startsWith('$key.')) e.key: e.value,
-  };
+        for (final e in items.entries)
+          if (e.key.startsWith('$key.')) e.key: e.value,
+      };
 }
 
 /// Pack file code for an app language tag (pt-BR -> pt, zh-TW -> zh_Hant).
-String packCode(String tag) => tag == 'zh-TW' ? 'zh_Hant' : tag.split('-').first;
+String packCode(String tag) =>
+    tag == 'zh-TW' ? 'zh_Hant' : tag.split('-').first;
 
 abstract interface class WordPackSource {
   Future<WordPack> load(String code);
