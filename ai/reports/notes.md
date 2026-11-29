@@ -1,0 +1,1 @@
+- 11-29 08:07 task lib/features/goals/presentation/widgets/goal_editor_sheet.dart: no patch; No suitable group label exists among the AppLocalizations getters referenced in this file (all existing keys here are field-specific such as goalsDescription, g
