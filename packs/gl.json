@@ -1,7 +1,7 @@
 {
   "lang": "gl",
-  "generated_at_utc": "2026-11-29T08:11:53Z",
-  "count": 713,
+  "generated_at_utc": "2026-11-29T08:14:32Z",
+  "count": 715,
   "items": [
     {
       "id": "gl_0129",
@@ -6419,6 +6419,24 @@
       "sub": "actions_and_movement",
       "ar": "يجلس",
       "target": "sentar"
+    },
+    {
+      "id": "15",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبر ماركت",
+      "target": "supermercado"
+    },
+    {
+      "id": "21",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "فاتورة",
+      "target": "conta"
     }
   ]
 }
