@@ -1,7 +1,7 @@
 {
   "lang": "da",
-  "generated_at_utc": "2026-11-29T08:23:04Z",
-  "count": 714,
+  "generated_at_utc": "2026-11-29T08:24:23Z",
+  "count": 718,
   "items": [
     {
       "id": "da_0129",
@@ -6428,6 +6428,42 @@
       "sub": "food_and_shopping",
       "ar": "لحم",
       "target": "kød"
+    },
+    {
+      "id": "29",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مسار مهني",
+      "target": "karriere"
+    },
+    {
+      "id": "31",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "طلب توظيف",
+      "target": "ansøgning"
+    },
+    {
+      "id": "33",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة",
+      "target": "erfaring"
+    },
+    {
+      "id": "35",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "اجتماع",
+      "target": "møde"
     }
   ]
 }

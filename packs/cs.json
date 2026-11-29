@@ -1,7 +1,7 @@
 {
   "lang": "cs",
-  "generated_at_utc": "2026-11-29T08:23:04Z",
-  "count": 717,
+  "generated_at_utc": "2026-11-29T08:24:23Z",
+  "count": 724,
   "items": [
     {
       "id": "cs_0129",
@@ -6455,6 +6455,69 @@
       "sub": "food_and_shopping",
       "ar": "فاكهة",
       "target": "ovoce"
+    },
+    {
+      "id": "15",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مسار مهني",
+      "target": "kariéra"
+    },
+    {
+      "id": "16",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تذكرة طيران",
+      "target": "letenka"
+    },
+    {
+      "id": "17",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة",
+      "target": "zkušenost"
+    },
+    {
+      "id": "18",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز",
+      "target": "rezervace"
+    },
+    {
+      "id": "19",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مرشد",
+      "target": "průvodce"
+    },
+    {
+      "id": "20",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة",
+      "target": "vízum"
+    },
+    {
+      "id": "21",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مؤتمر",
+      "target": "konference"
     }
   ]
 }
