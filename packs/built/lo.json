@@ -1,0 +1,6397 @@
+{
+  "lang": "lo",
+  "generated_at_utc": "2026-11-29T06:33:20Z",
+  "count": 710,
+  "items": [
+    {
+      "id": "lo_0001",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ثلاجة",
+      "target": "ຕู้ເຢັນ"
+    },
+    {
+      "id": "lo_0002",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن",
+      "target": "ເຕົາອົບ"
+    },
+    {
+      "id": "lo_0003",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "موقد",
+      "target": "ເຕົາ"
+    },
+    {
+      "id": "lo_0004",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة ملابس",
+      "target": "ເຄື່ອງຊັກຜ້າ"
+    },
+    {
+      "id": "lo_0005",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مروحة",
+      "target": "ພັດລົມ"
+    },
+    {
+      "id": "lo_0006",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكيف هواء",
+      "target": "ແอร์"
+    },
+    {
+      "id": "lo_0007",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكواة",
+      "target": "ເຕารีด"
+    },
+    {
+      "id": "lo_0008",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غلاية كهربائية",
+      "target": "ກາຕົ้มນ້ຳ"
+    },
+    {
+      "id": "lo_0009",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "تلفاز",
+      "target": "ໂທລະພາບ"
+    },
+    {
+      "id": "lo_0010",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مصباح كهربائي",
+      "target": "ຫຼอดໄຟ"
+    },
+    {
+      "id": "lo_0011",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ميكروويف",
+      "target": "ເຕົາໄມໂครເວฟ"
+    },
+    {
+      "id": "lo_0012",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "خلاط",
+      "target": "ເຄື່ອງປັ່ນ"
+    },
+    {
+      "id": "lo_0013",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محمصة خبز",
+      "target": "ເຄື່ອງປີ້ງຂະໜົມປັງ"
+    },
+    {
+      "id": "lo_0014",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكنسة كهربائية",
+      "target": "ເຄື່ອງດູດຝຸ່ນ"
+    },
+    {
+      "id": "lo_0015",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة أطباق",
+      "target": "ເຄື່ອງລ້າງຈານ"
+    },
+    {
+      "id": "lo_0016",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجمد",
+      "target": "ຕู้ແช່ແຂ็ง"
+    },
+    {
+      "id": "lo_0017",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مدفأة",
+      "target": "ເຄື່ອງຍັງຮ້ອນ"
+    },
+    {
+      "id": "lo_0018",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف شعر",
+      "target": "ເຄື່ອງເປົ່າຜົມ"
+    },
+    {
+      "id": "lo_0019",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مفتاح كهرباء",
+      "target": "ສະວິດໄຟ"
+    },
+    {
+      "id": "lo_0020",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مقبس كهرباء",
+      "target": "ປລັກສຽບ"
+    },
+    {
+      "id": "lo_0021",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "قابس كهرباء",
+      "target": "ຫົວປລັກ"
+    },
+    {
+      "id": "lo_0022",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف ملابس",
+      "target": "ເຄື່ອງອົບຜ້າ"
+    },
+    {
+      "id": "lo_0023",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محضر طعام",
+      "target": "ເຄື່ອງກຽມອາຫານ"
+    },
+    {
+      "id": "lo_0024",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منقي هواء",
+      "target": "ເຄື່ອງຟອກອາກາດ"
+    },
+    {
+      "id": "lo_0025",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مرطب هواء",
+      "target": "ເຄື່ອງເພີ່ມຄວາມຊຸ່ມ"
+    },
+    {
+      "id": "lo_0026",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منظم حرارة",
+      "target": "ບອກອຸນຫະພູມ"
+    },
+    {
+      "id": "lo_0027",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حمام",
+      "target": "ຫ້ອງນຳ້"
+    },
+    {
+      "id": "lo_0028",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون",
+      "target": "ສະບູ່"
+    },
+    {
+      "id": "lo_0029",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "منشفة",
+      "target": "ຜ້າເຊັດຕົວ"
+    },
+    {
+      "id": "lo_0030",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة أسنان",
+      "target": "ແປງຖູແຂ້ວ"
+    },
+    {
+      "id": "lo_0031",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "معجون أسنان",
+      "target": "ຢาสີແຂ້ວ"
+    },
+    {
+      "id": "lo_0032",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "شامبو",
+      "target": "ແຊມພູ"
+    },
+    {
+      "id": "lo_0033",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مرآة",
+      "target": "ແວ່ນ"
+    },
+    {
+      "id": "lo_0034",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "دش استحمام",
+      "target": "ຝັກບົວ"
+    },
+    {
+      "id": "lo_0035",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مشط",
+      "target": "ຫວີ"
+    },
+    {
+      "id": "lo_0036",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة شعر",
+      "target": "ແປງ,ຜົມ"
+    },
+    {
+      "id": "lo_0037",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "إسفنجة",
+      "target": "ຟອງນຳ້"
+    },
+    {
+      "id": "lo_0038",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حوض استحمام",
+      "target": "ອ່າງອາບນຳ້"
+    },
+    {
+      "id": "lo_0039",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مناديل ورقية",
+      "target": "ເຈ້ຍທິຊູ"
+    },
+    {
+      "id": "lo_0040",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "بلسم شعر",
+      "target": "ນຳ້ຢາປັບຜົມນຸ່ມ"
+    },
+    {
+      "id": "lo_0041",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رداء استحمام",
+      "target": "ເສື້ອຄຸມອາບນຳ້"
+    },
+    {
+      "id": "lo_0042",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سجادة حمام",
+      "target": "ພົມເຊັດຕີນ"
+    },
+    {
+      "id": "lo_0043",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رف مناشف",
+      "target": "ລາວແຂວນຜ້າ"
+    },
+    {
+      "id": "lo_0044",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ستارة الدش",
+      "target": "ມ່ານຫ້ອງອາບນຳ້"
+    },
+    {
+      "id": "lo_0045",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مغسلة يدين",
+      "target": "ອ່າງລ້າງມື"
+    },
+    {
+      "id": "lo_0046",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "خيط أسنان",
+      "target": "ໄໝຂັດແຂ້ວ"
+    },
+    {
+      "id": "lo_0047",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "غسول فم",
+      "target": "ນຳ້ຢາບ້ວນປາກ"
+    },
+    {
+      "id": "lo_0048",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مصرف ماء",
+      "target": "ທໍ່ລະບາຍນຳ້"
+    },
+    {
+      "id": "lo_0049",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غرفة نوم",
+      "target": "ຫ້ອງນອນ"
+    },
+    {
+      "id": "lo_0050",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير",
+      "target": "ຕຽງນອນ"
+    },
+    {
+      "id": "lo_0051",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة",
+      "target": "ໝอน"
+    },
+    {
+      "id": "lo_0052",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "بطانية",
+      "target": "ຜ້າຫົ່ມ"
+    },
+    {
+      "id": "lo_0053",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ملاءة سرير",
+      "target": "ຜ້າปูທີ່ນອນ"
+    },
+    {
+      "id": "lo_0054",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة ملابس",
+      "target": "ຕູ້ເສື້ອຜ້າ"
+    },
+    {
+      "id": "lo_0055",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "منبه",
+      "target": "ໂມງปลุก"
+    },
+    {
+      "id": "lo_0056",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مصباح طاولة",
+      "target": "ໂຄມໄຟ"
+    },
+    {
+      "id": "lo_0057",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "علاقة ملابس",
+      "target": "ไม้ແຂວນເສື້ອ"
+    },
+    {
+      "id": "lo_0058",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مرتبة سرير",
+      "target": "ຟູ"
+    },
+    {
+      "id": "lo_0059",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف",
+      "target": "ຜ້າຫົ່ມໜາ"
+    },
+    {
+      "id": "lo_0060",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء وسادة",
+      "target": "ປອກໝอน"
+    },
+    {
+      "id": "lo_0061",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة جانبية",
+      "target": "โต๊ะข้างเตียง"
+    },
+    {
+      "id": "lo_0062",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة أدراج",
+      "target": "ຕູ້ลิ້ນຊັກ"
+    },
+    {
+      "id": "lo_0063",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "درج",
+      "target": "ລິ້ນຊັກ"
+    },
+    {
+      "id": "lo_0064",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير بطابقين",
+      "target": "ຕຽງສອງຊັ້ນ"
+    },
+    {
+      "id": "lo_0065",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مهد طفل",
+      "target": "เปลເດັກ"
+    },
+    {
+      "id": "lo_0066",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف محشو",
+      "target": "ຜ້າຫົ່ມຂົນ"
+    },
+    {
+      "id": "lo_0067",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مفرش سرير",
+      "target": "ຜ້າคลุมเตียง"
+    },
+    {
+      "id": "lo_0068",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لوح رأس السرير",
+      "target": "หัวเตียง"
+    },
+    {
+      "id": "lo_0069",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة زينة",
+      "target": "โต๊ะເຄື່ອງแป້ງ"
+    },
+    {
+      "id": "lo_0070",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ستائر معتمة",
+      "target": "ມ່ານກັນແສງ"
+    },
+    {
+      "id": "lo_0071",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أحمر",
+      "target": "ສີແດງ"
+    },
+    {
+      "id": "lo_0072",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق",
+      "target": "ສີຟ້າ"
+    },
+    {
+      "id": "lo_0073",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أخضر",
+      "target": "ສີเขียว"
+    },
+    {
+      "id": "lo_0074",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أصفر",
+      "target": "ສີเหลือง"
+    },
+    {
+      "id": "lo_0075",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أبيض",
+      "target": "ສີຂາວ"
+    },
+    {
+      "id": "lo_0076",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أسود",
+      "target": "ສີດຳ"
+    },
+    {
+      "id": "lo_0077",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "برتقالي",
+      "target": "ສີສົ້ມ"
+    },
+    {
+      "id": "lo_0078",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "وردي",
+      "target": "ສີชมพู"
+    },
+    {
+      "id": "lo_0079",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بنفسجي",
+      "target": "ສີມ່ວງ"
+    },
+    {
+      "id": "lo_0080",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بني",
+      "target": "ສີน้ำตาล"
+    },
+    {
+      "id": "lo_0081",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "رمادي",
+      "target": "ສີເທົາ"
+    },
+    {
+      "id": "lo_0082",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "ذهبي",
+      "target": "ສີຄຳ"
+    },
+    {
+      "id": "lo_0083",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فضي",
+      "target": "ສີເງິນ"
+    },
+    {
+      "id": "lo_0084",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بيج",
+      "target": "ສີຄຣີມ"
+    },
+    {
+      "id": "lo_0085",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "كحلي",
+      "target": "ສີກົມ"
+    },
+    {
+      "id": "lo_0086",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "تركوازي",
+      "target": "ສີຟ້າອ່ອນ"
+    },
+    {
+      "id": "lo_0087",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زيتوني",
+      "target": "ສີມະກອກ"
+    },
+    {
+      "id": "lo_0088",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عنابي",
+      "target": "ສີແດງເຂັ້ມ"
+    },
+    {
+      "id": "lo_0089",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "سماوي",
+      "target": "ສີຟ້າທ້ອງຟ້າ"
+    },
+    {
+      "id": "lo_0090",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فاتح",
+      "target": "ອ່ອນ"
+    },
+    {
+      "id": "lo_0091",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "داكن",
+      "target": "ເຂັ້ມ"
+    },
+    {
+      "id": "lo_0092",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "قرمزي",
+      "target": "ສີແดງສົດ"
+    },
+    {
+      "id": "lo_0093",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زمردي",
+      "target": "ສີเขียวມໍລະກົດ"
+    },
+    {
+      "id": "lo_0094",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عاجي",
+      "target": "ສີງາຊ້າງ"
+    },
+    {
+      "id": "lo_0095",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "نيلي",
+      "target": "ສີຄຣາມ"
+    },
+    {
+      "id": "lo_0096",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "حديقة",
+      "target": "ສວນ"
+    },
+    {
+      "id": "lo_0097",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مكنسة يدوية",
+      "target": "ໄມ້ກວາດ"
+    },
+    {
+      "id": "lo_0098",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "دلو",
+      "target": "ຖັງ"
+    },
+    {
+      "id": "lo_0099",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة مهملات",
+      "target": "ຖັງຂີ້ເຫຍື້ອ"
+    },
+    {
+      "id": "lo_0100",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عشب",
+      "target": "ຫຍ້າ"
+    },
+    {
+      "id": "lo_0101",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "زهرة",
+      "target": "ดอกไม้"
+    },
+    {
+      "id": "lo_0102",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "شجرة",
+      "target": "ຕົ້ນໄມ້"
+    },
+    {
+      "id": "lo_0103",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سياج",
+      "target": "ຮั้ว"
+    },
+    {
+      "id": "lo_0104",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "بوابة",
+      "target": "ປະຕູຮั้ว"
+    },
+    {
+      "id": "lo_0105",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "تربة",
+      "target": "ດິນ"
+    },
+    {
+      "id": "lo_0106",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ممسحة أرضية",
+      "target": "ไม้ถูพื้น"
+    },
+    {
+      "id": "lo_0107",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرود غبار",
+      "target": "ທີ່ໂກຍຂີ້ຝຸ່ນ"
+    },
+    {
+      "id": "lo_0108",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منظف غسيل",
+      "target": "ຜົງຊັກຟອກ"
+    },
+    {
+      "id": "lo_0109",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "خرطوم ماء",
+      "target": "ສາຍຢາງ"
+    },
+    {
+      "id": "lo_0110",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مرشة ماء",
+      "target": "ບัวຫົດນ້ຳ"
+    },
+    {
+      "id": "lo_0111",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "أصيص نبات",
+      "target": "ກະຖາງດອກໄມ້"
+    },
+    {
+      "id": "lo_0112",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرفة",
+      "target": "ຈົກ"
+    },
+    {
+      "id": "lo_0113",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقعد حديقة",
+      "target": "ມ້າຮ້ານ"
+    },
+    {
+      "id": "lo_0114",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منفضة غبار",
+      "target": "ໄມ້ປัดຝຸ່ນ"
+    },
+    {
+      "id": "lo_0115",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة غسيل",
+      "target": "ຕະກຣ້າຜ້າ"
+    },
+    {
+      "id": "lo_0116",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشبك غسيل",
+      "target": "ໜີບຜ້າ"
+    },
+    {
+      "id": "lo_0117",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "جزازة عشب",
+      "target": "ເຄື່ອງຕັດຫຍ້າ"
+    },
+    {
+      "id": "lo_0118",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشط حديقة",
+      "target": "ຄາດ"
+    },
+    {
+      "id": "lo_0119",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عربة يدوية",
+      "target": "ລົດເຂັນ"
+    },
+    {
+      "id": "lo_0120",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سماد طبيعي",
+      "target": "ປຸ໋ຍหมัก"
+    },
+    {
+      "id": "lo_0121",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقص تقليم",
+      "target": "ກรรໄກຕັດກິ່ງໄມ້"
+    },
+    {
+      "id": "lo_0122",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مطبخ",
+      "target": "ຫ້ອງຄົວ"
+    },
+    {
+      "id": "lo_0123",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "طبق",
+      "target": "ຈານ"
+    },
+    {
+      "id": "lo_0124",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كوب",
+      "target": "ຈອກ"
+    },
+    {
+      "id": "lo_0125",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كأس زجاجي",
+      "target": "ຈອກແກ້ວ"
+    },
+    {
+      "id": "lo_0126",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة",
+      "target": "ບ່ວງ"
+    },
+    {
+      "id": "lo_0127",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوكة",
+      "target": "ສ້ອມ"
+    },
+    {
+      "id": "lo_0128",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سكين طعام",
+      "target": "ມີດກິນເຂົ້າ"
+    },
+    {
+      "id": "lo_0129",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "وعاء عميق",
+      "target": "ຊາມ"
+    },
+    {
+      "id": "lo_0130",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "قدر طبخ",
+      "target": "ໝໍ້"
+    },
+    {
+      "id": "lo_0131",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقلاة",
+      "target": "ກະທະ"
+    },
+    {
+      "id": "lo_0132",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق شاي",
+      "target": "ກາຊາ"
+    },
+    {
+      "id": "lo_0133",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فنجان كبير",
+      "target": "ຈອກໃຫຍ່"
+    },
+    {
+      "id": "lo_0134",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صينية",
+      "target": "ຖາດ"
+    },
+    {
+      "id": "lo_0135",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "حوض المطبخ",
+      "target": "ອ່າງລ້າງຈານ"
+    },
+    {
+      "id": "lo_0136",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صنبور",
+      "target": "ກາບນ້ຳ"
+    },
+    {
+      "id": "lo_0137",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "لوح تقطيع",
+      "target": "ເຂียง"
+    },
+    {
+      "id": "lo_0138",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة",
+      "target": "ຕາໜ່າງຕອງ"
+    },
+    {
+      "id": "lo_0139",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مبشرة",
+      "target": "ທີ່ຂูด"
+    },
+    {
+      "id": "lo_0140",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مغرفة",
+      "target": "ທັບພີ"
+    },
+    {
+      "id": "lo_0141",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة تقليب",
+      "target": "ຕະຫຼິວ"
+    },
+    {
+      "id": "lo_0142",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقشرة",
+      "target": "ມີດປອກເປືອກ"
+    },
+    {
+      "id": "lo_0143",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مئزر مطبخ",
+      "target": "ຜ້າກັນເປື້ອນ"
+    },
+    {
+      "id": "lo_0144",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منديل طعام",
+      "target": "ຜ້າເຊັດປາກ"
+    },
+    {
+      "id": "lo_0145",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق ماء",
+      "target": "ເຫຍືອກນ້ຳ"
+    },
+    {
+      "id": "lo_0146",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "غطاء القدر",
+      "target": "ຝາໝໍ້"
+    },
+    {
+      "id": "lo_0147",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خزانة مطبخ",
+      "target": "ຕູ້ໃਸ່ຂອງ"
+    },
+    {
+      "id": "lo_0148",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خفاقة يدوية",
+      "target": "ເຄື່ອງຕີໄຂ່"
+    },
+    {
+      "id": "lo_0149",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوبك عجين",
+      "target": "ໄມ້ກິ້ງແປ້ງ"
+    },
+    {
+      "id": "lo_0150",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة معكرونة",
+      "target": "ກະຊອນ"
+    },
+    {
+      "id": "lo_0151",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملاقط طعام",
+      "target": "ແหนบ"
+    },
+    {
+      "id": "lo_0152",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فتاحة علب",
+      "target": "ที่เปิดกระป๋อง"
+    },
+    {
+      "id": "lo_0153",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مخزن المؤن",
+      "target": "ห้องเก็บເຄື່ອງຂອງ"
+    },
+    {
+      "id": "lo_0154",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "غرفة معيشة",
+      "target": "ຫ້ອງຮັບແຂກ"
+    },
+    {
+      "id": "lo_0155",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "أريكة",
+      "target": "ໂຊຟາ"
+    },
+    {
+      "id": "lo_0156",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي",
+      "target": "ຕັั่ง"
+    },
+    {
+      "id": "lo_0157",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة",
+      "target": "โต๊ะ"
+    },
+    {
+      "id": "lo_0158",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "سجادة",
+      "target": "ພรม"
+    },
+    {
+      "id": "lo_0159",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستارة",
+      "target": "ຜ້າມ່ານ"
+    },
+    {
+      "id": "lo_0160",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "باب",
+      "target": "ປະຕູ"
+    },
+    {
+      "id": "lo_0161",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "نافذة",
+      "target": "ປ່ອງຢ້ຽມ"
+    },
+    {
+      "id": "lo_0162",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "جدار",
+      "target": "ຝາຜະໜັງ"
+    },
+    {
+      "id": "lo_0163",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "أرضية",
+      "target": "ພື້ນເຮືອນ"
+    },
+    {
+      "id": "lo_0164",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "سقف",
+      "target": "ເພດານ"
+    },
+    {
+      "id": "lo_0165",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "رف",
+      "target": "ຊັ້ນວາງ"
+    },
+    {
+      "id": "lo_0166",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ساعة حائط",
+      "target": "ໂມງຕິດຝາ"
+    },
+    {
+      "id": "lo_0167",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مفتاح",
+      "target": "ກະແຈ"
+    },
+    {
+      "id": "lo_0168",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي بذراعين",
+      "target": "ຕັ່ງມີຕีนແຂນ"
+    },
+    {
+      "id": "lo_0169",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة قهوة",
+      "target": "ໂตกາแฟ"
+    },
+    {
+      "id": "lo_0170",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مكتبة كتب",
+      "target": "ຕູ້ປຶ້ມ"
+    },
+    {
+      "id": "lo_0172",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "وسادة أريكة",
+      "target": "ໝອນອີງ"
+    },
+    {
+      "id": "lo_0173",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممر",
+      "target": "ທາງຍ່າງ"
+    },
+    {
+      "id": "lo_0174",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "درج المنزل",
+      "target": "ຂັ້ນໄດ"
+    },
+    {
+      "id": "lo_0175",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "شرفة",
+      "target": "ລະບຽງ"
+    },
+    {
+      "id": "lo_0176",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مقبض الباب",
+      "target": "ມືຈັບປະຕູ"
+    },
+    {
+      "id": "lo_0177",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "قفل",
+      "target": "ແມ່ກຸນແຈ"
+    },
+    {
+      "id": "lo_0178",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ثريا",
+      "target": "ໂຄມໄຟລະຍ້າ"
+    },
+    {
+      "id": "lo_0179",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مسند قدمين",
+      "target": "ຕັ່ງວາງຕີນ"
+    },
+    {
+      "id": "lo_0180",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستائر شرائح",
+      "target": "ມ່ານປັບແສງ"
+    },
+    {
+      "id": "lo_0181",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رأس",
+      "target": "ຫົວ"
+    },
+    {
+      "id": "lo_0182",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وجه",
+      "target": "ໜ້າ"
+    },
+    {
+      "id": "lo_0183",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "عين",
+      "target": "ຕາ"
+    },
+    {
+      "id": "lo_0184",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أذن",
+      "target": "ຫູ"
+    },
+    {
+      "id": "lo_0185",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أنف",
+      "target": "ດັງ"
+    },
+    {
+      "id": "lo_0186",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فم",
+      "target": "ປາກ"
+    },
+    {
+      "id": "lo_0187",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سن",
+      "target": "ແຂ້ວ"
+    },
+    {
+      "id": "lo_0188",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "شعر",
+      "target": "ຜົມ"
+    },
+    {
+      "id": "lo_0189",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يد",
+      "target": "ມື"
+    },
+    {
+      "id": "lo_0190",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "إصبع",
+      "target": "ນິ້ວມື"
+    },
+    {
+      "id": "lo_0191",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ذراع",
+      "target": "ແຂນ"
+    },
+    {
+      "id": "lo_0192",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ساق",
+      "target": "ຂາ"
+    },
+    {
+      "id": "lo_0193",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قدم",
+      "target": "ຕີນ"
+    },
+    {
+      "id": "lo_0194",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قلب",
+      "target": "ຫົວໃຈ"
+    },
+    {
+      "id": "lo_0195",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صحة",
+      "target": "ສຸຂະພາບ"
+    },
+    {
+      "id": "lo_0196",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "دواء",
+      "target": "ຢາ"
+    },
+    {
+      "id": "lo_0197",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رقبة",
+      "target": "ຄໍ"
+    },
+    {
+      "id": "lo_0198",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كتف",
+      "target": "ບ່າ"
+    },
+    {
+      "id": "lo_0199",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ظهر",
+      "target": "ຫຼັງ"
+    },
+    {
+      "id": "lo_0200",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ركبة",
+      "target": "ຫົວເຂົ່າ"
+    },
+    {
+      "id": "lo_0201",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معدة",
+      "target": "ກະເພาะອາຫານ"
+    },
+    {
+      "id": "lo_0202",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "لسان",
+      "target": "ລິ້ນ"
+    },
+    {
+      "id": "lo_0203",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "جبين",
+      "target": "ຫນ້າຜາກ"
+    },
+    {
+      "id": "lo_0204",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كوع",
+      "target": "ສອກ"
+    },
+    {
+      "id": "lo_0205",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معصم",
+      "target": "ຂໍ້ມື"
+    },
+    {
+      "id": "lo_0206",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كاحل",
+      "target": "ຂໍ້ຕີນ"
+    },
+    {
+      "id": "lo_0207",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "حمى",
+      "target": "ໄຂ້"
+    },
+    {
+      "id": "lo_0208",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سعال",
+      "target": "ໄອ"
+    },
+    {
+      "id": "lo_0209",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صداع",
+      "target": "ເຈັບຫົວ"
+    },
+    {
+      "id": "lo_0210",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ضمادة",
+      "target": "ຜ້າພັນບາດ"
+    },
+    {
+      "id": "lo_0211",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فيتامين",
+      "target": "ວິດຕາມິນ"
+    },
+    {
+      "id": "lo_0212",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مناعة",
+      "target": "ພູມຄุມກັນ"
+    },
+    {
+      "id": "lo_0213",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قميص",
+      "target": "ເສື້ອເຊີດ"
+    },
+    {
+      "id": "lo_0214",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بنطال",
+      "target": "ກາງເກງ"
+    },
+    {
+      "id": "lo_0215",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء",
+      "target": "ເກີບ"
+    },
+    {
+      "id": "lo_0216",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جورب",
+      "target": "ຖุงຕີນ"
+    },
+    {
+      "id": "lo_0217",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف",
+      "target": "ເສື້ອໂຄດ"
+    },
+    {
+      "id": "lo_0218",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سترة",
+      "target": "ເສື້ອແຈັກເກັດ"
+    },
+    {
+      "id": "lo_0219",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قبعة",
+      "target": "ໝວກ"
+    },
+    {
+      "id": "lo_0220",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "فستان",
+      "target": "ຊຸດກະໂປງ"
+    },
+    {
+      "id": "lo_0221",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "تنورة",
+      "target": "ກະໂປງ"
+    },
+    {
+      "id": "lo_0222",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حزام",
+      "target": "ສາຍແອວ"
+    },
+    {
+      "id": "lo_0223",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حقيبة",
+      "target": "ກະເປົ໋າ"
+    },
+    {
+      "id": "lo_0224",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "نظارات",
+      "target": "ແວ່ນຕາ"
+    },
+    {
+      "id": "lo_0225",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كنزة صوفية",
+      "target": "ເສື້ອແຂນຍາວ"
+    },
+    {
+      "id": "lo_0226",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "وشاح",
+      "target": "ຜ້າພັນຄໍ"
+    },
+    {
+      "id": "lo_0227",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قفازات",
+      "target": "ຖุงມື"
+    },
+    {
+      "id": "lo_0228",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء رياضي",
+      "target": "ເກີບຜ້າໃບ"
+    },
+    {
+      "id": "lo_0229",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء طويل",
+      "target": "ເກີບແບ໊ດ"
+    },
+    {
+      "id": "lo_0230",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "صندل",
+      "target": "ເກີບແຕະ"
+    },
+    {
+      "id": "lo_0231",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "خف منزلي",
+      "target": "ເກີບໃਸ່ໃນເຮືອນ"
+    },
+    {
+      "id": "lo_0232",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بدلة رسمية",
+      "target": "ຊຸດສາກົນ"
+    },
+    {
+      "id": "lo_0233",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ربطة عنق",
+      "target": "ເນກタイ"
+    },
+    {
+      "id": "lo_0234",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس نوم",
+      "target": "ຊຸດນອນ"
+    },
+    {
+      "id": "lo_0235",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جيب",
+      "target": "ກະເປົ໋າເສື້ອ"
+    },
+    {
+      "id": "lo_0236",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "زر",
+      "target": "ກະດຸມ"
+    },
+    {
+      "id": "lo_0237",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سحاب",
+      "target": "ຊິບ"
+    },
+    {
+      "id": "lo_0238",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ياقة",
+      "target": "ຄໍເສື້ອ"
+    },
+    {
+      "id": "lo_0239",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كم القميص",
+      "target": "ແຂນເສື້ອ"
+    },
+    {
+      "id": "lo_0240",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "مظلة مطر",
+      "target": "ຄັນຮົ່ມ"
+    },
+    {
+      "id": "lo_0241",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عائلة",
+      "target": "ຄອບຄົວ"
+    },
+    {
+      "id": "lo_0242",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أب",
+      "target": "ພໍ່"
+    },
+    {
+      "id": "lo_0243",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أم",
+      "target": "ແມ່"
+    },
+    {
+      "id": "lo_0244",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخ",
+      "target": "ອ້າຍ"
+    },
+    {
+      "id": "lo_0245",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخت",
+      "target": "ເອື້ອຍ"
+    },
+    {
+      "id": "lo_0246",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن",
+      "target": "ລູກຊາຍ"
+    },
+    {
+      "id": "lo_0247",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابنة",
+      "target": "ລູກສາວ"
+    },
+    {
+      "id": "lo_0248",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جد",
+      "target": "ພໍ່ຕູ້"
+    },
+    {
+      "id": "lo_0249",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جدة",
+      "target": "ແມ່ຕູ້"
+    },
+    {
+      "id": "lo_0250",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صديق",
+      "target": "ໝູ່"
+    },
+    {
+      "id": "lo_0251",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "طفل",
+      "target": "ເດັກນ้อย"
+    },
+    {
+      "id": "lo_0252",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "سعيد",
+      "target": "ມີຄວາມສຸກ"
+    },
+    {
+      "id": "lo_0253",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "لطيف",
+      "target": "ໃຈດີ"
+    },
+    {
+      "id": "lo_0254",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "قوي",
+      "target": "ແຂງແຮງ"
+    },
+    {
+      "id": "lo_0255",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ذكي",
+      "target": "ສະຫຼາດ"
+    },
+    {
+      "id": "lo_0256",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "هادئ",
+      "target": "ງຽບສະຫງົບ"
+    },
+    {
+      "id": "lo_0257",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عم أو خال",
+      "target": "ລຸງ"
+    },
+    {
+      "id": "lo_0258",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عمة أو خالة",
+      "target": "ປ້າ"
+    },
+    {
+      "id": "lo_0259",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن العم",
+      "target": "ລູກພີ່ລູກນ້ອງ"
+    },
+    {
+      "id": "lo_0260",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جار",
+      "target": "ເພື່ອນບ້ານ"
+    },
+    {
+      "id": "lo_0261",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صادق",
+      "target": "ຊື່ສັດ"
+    },
+    {
+      "id": "lo_0262",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "شجاع",
+      "target": "ກ້າຫານ"
+    },
+    {
+      "id": "lo_0263",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صبور",
+      "target": "ອດທົນ"
+    },
+    {
+      "id": "lo_0264",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مهذب",
+      "target": "สุภาพ"
+    },
+    {
+      "id": "lo_0265",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "نشيط",
+      "target": "ຂະຫຍັນ"
+    },
+    {
+      "id": "lo_0266",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متعاون",
+      "target": "ມັກຊ່ວຍເຫຼືອ"
+    },
+    {
+      "id": "lo_0267",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ممتن",
+      "target": "ຮູ້ບຸນຄຸນ"
+    },
+    {
+      "id": "lo_0268",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متفائل",
+      "target": "ເບີກບານ"
+    },
+    {
+      "id": "lo_0269",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "كريم",
+      "target": "ໃຈກວ້າງ"
+    },
+    {
+      "id": "lo_0270",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متواضع",
+      "target": "ຖ່ອມຕົວ"
+    },
+    {
+      "id": "lo_0271",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "حكيم",
+      "target": "ฉลาดຫຼັກແຫຼມ"
+    },
+    {
+      "id": "lo_0272",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مسؤول",
+      "target": "ຮັບຜິດຊອບ"
+    },
+    {
+      "id": "lo_0273",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "فضولي للعلم",
+      "target": "ໃຝ່ຮູ້"
+    },
+    {
+      "id": "lo_0274",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مبدع",
+      "target": "ຄິດສ້າງສັນ"
+    },
+    {
+      "id": "lo_0275",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "ماء",
+      "target": "ນ້ຳ"
+    },
+    {
+      "id": "lo_0276",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "خبز",
+      "target": "ขนົມປັງ"
+    },
+    {
+      "id": "lo_0277",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حليب",
+      "target": "ນົມ"
+    },
+    {
+      "id": "lo_0278",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "جبن",
+      "target": "ຊີ້ນ"
+    },
+    {
+      "id": "lo_0279",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بيضة",
+      "target": "ໄຂ່"
+    },
+    {
+      "id": "lo_0280",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبدة",
+      "target": "ເນີຍ"
+    },
+    {
+      "id": "lo_0281",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عسل",
+      "target": "ນ້ຳຜຶ້ງ"
+    },
+    {
+      "id": "lo_0282",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شاي",
+      "target": "ຊາ"
+    },
+    {
+      "id": "lo_0283",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "قهوة",
+      "target": "ກາເຟ"
+    },
+    {
+      "id": "lo_0284",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عصير",
+      "target": "ນ້ຳໝາກໄມ້"
+    },
+    {
+      "id": "lo_0285",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "دجاج",
+      "target": "ໄກ່"
+    },
+    {
+      "id": "lo_0286",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سمك",
+      "target": "ປາ"
+    },
+    {
+      "id": "lo_0287",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم بقر",
+      "target": "ຊີ້ນງົວ"
+    },
+    {
+      "id": "lo_0288",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء",
+      "target": "แกงຈືດ"
+    },
+    {
+      "id": "lo_0289",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سلطة",
+      "target": "ສະຫຼັດ"
+    },
+    {
+      "id": "lo_0290",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "كعكة",
+      "target": "ເຄັກ"
+    },
+    {
+      "id": "lo_0291",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبادي",
+      "target": "ໂຍເກิร์ດ"
+    },
+    {
+      "id": "lo_0292",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مربى",
+      "target": "ແยม"
+    },
+    {
+      "id": "lo_0293",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "معكرونة",
+      "target": "ເປັດ"
+    },
+    {
+      "id": "lo_0294",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شطيرة",
+      "target": "ແຊນວິດ"
+    },
+    {
+      "id": "lo_0295",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بسكويت",
+      "target": "ບິສກິດ"
+    },
+    {
+      "id": "lo_0296",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مثلجات",
+      "target": "ไอສະກຣີມ"
+    },
+    {
+      "id": "lo_0297",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم ضأن",
+      "target": "ຊີ້ນແກະ"
+    },
+    {
+      "id": "lo_0298",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطيرة",
+      "target": "ພາຍ"
+    },
+    {
+      "id": "lo_0299",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطور",
+      "target": "ອາຫານເຊົ້າ"
+    },
+    {
+      "id": "lo_0300",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "غداء",
+      "target": "ອາຫານທ່ຽງ"
+    },
+    {
+      "id": "lo_0301",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عشاء",
+      "target": "ອາຫານແລງ"
+    },
+    {
+      "id": "lo_0302",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "وجبة خفيفة",
+      "target": "ຂອງຫວ່າງ"
+    },
+    {
+      "id": "lo_0303",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء مرق",
+      "target": "ນ້ຳຊุป"
+    },
+    {
+      "id": "lo_0304",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عجينة",
+      "target": "แป້ງນົວ"
+    },
+    {
+      "id": "lo_0305",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تفاحة",
+      "target": "ໝາກແອບເປີ້ນ"
+    },
+    {
+      "id": "lo_0306",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "موزة",
+      "target": "ໝາກກล้วຍ"
+    },
+    {
+      "id": "lo_0307",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "عنب",
+      "target": "ໝarກອງ"
+    },
+    {
+      "id": "lo_0308",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطيخ",
+      "target": "ໝາກໂມ"
+    },
+    {
+      "id": "lo_0309",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فراولة",
+      "target": "ໝາກສະຕໍເບີຣີ"
+    },
+    {
+      "id": "lo_0310",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ليمون",
+      "target": "ໝາກນາວ"
+    },
+    {
+      "id": "lo_0311",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "طماطم",
+      "target": "ໝ|akເລັ່ນ"
+    },
+    {
+      "id": "lo_0312",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطاطس",
+      "target": "ມັນຝະລັ່ງ"
+    },
+    {
+      "id": "lo_0313",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "جزر",
+      "target": "ຜັກກະລ່ໍາ"
+    },
+    {
+      "id": "lo_0314",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بصل",
+      "target": "ຫົວສຽມ"
+    },
+    {
+      "id": "lo_0315",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خيار",
+      "target": "ໝາກແตງ"
+    },
+    {
+      "id": "lo_0316",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ثوم",
+      "target": "ກະທຽມ"
+    },
+    {
+      "id": "lo_0317",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خس",
+      "target": "ຜັກສະລັດ"
+    },
+    {
+      "id": "lo_0318",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ذرة",
+      "target": "ສາລີ"
+    },
+    {
+      "id": "lo_0319",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كمثرى",
+      "target": "ໝາກສີດາ"
+    },
+    {
+      "id": "lo_0320",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خوخ",
+      "target": "ໝາກທໍ"
+    },
+    {
+      "id": "lo_0321",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مانجو",
+      "target": "ໝາກມ່ວງ"
+    },
+    {
+      "id": "lo_0322",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "أناناس",
+      "target": "ໝາກນັດ"
+    },
+    {
+      "id": "lo_0323",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرز",
+      "target": "ໝາກເຊີຣີ"
+    },
+    {
+      "id": "lo_0324",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مشمش",
+      "target": "ໝາກແອັບປຣິດ"
+    },
+    {
+      "id": "lo_0325",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تين",
+      "target": "ໝາກເດือຍ"
+    },
+    {
+      "id": "lo_0326",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "رمان",
+      "target": "ໝາກທັບ"
+    },
+    {
+      "id": "lo_0327",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "يوسفي",
+      "target": "ໝາກກ້ຽງ"
+    },
+    {
+      "id": "lo_0328",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فلفل حلو",
+      "target": "ພິກຫວาน"
+    },
+    {
+      "id": "lo_0329",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "سبانخ",
+      "target": "ຜັກຂະມ"
+    },
+    {
+      "id": "lo_0330",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ملفوف",
+      "target": "ຜັກກະລ່ໍາປລີ"
+    },
+    {
+      "id": "lo_0331",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "باذنجان",
+      "target": "ໝາກເຂือ"
+    },
+    {
+      "id": "lo_0332",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كوسا",
+      "target": "ໝາກອຶ"
+    },
+    {
+      "id": "lo_0333",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بروكلي",
+      "target": "ບຣັອກໂຄລີ"
+    },
+    {
+      "id": "lo_0334",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "قرنبيط",
+      "target": "ດອກກະຫຼ່ໍາ"
+    },
+    {
+      "id": "lo_0335",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فجل",
+      "target": "ຫົວຜັກກາດ"
+    },
+    {
+      "id": "lo_0336",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرفس",
+      "target": "ຂີງ"
+    },
+    {
+      "id": "lo_0337",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "أرز",
+      "target": "ເຂົ້າ"
+    },
+    {
+      "id": "lo_0338",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ملح",
+      "target": "เกลือ"
+    },
+    {
+      "id": "lo_0339",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سكر",
+      "target": "ນ້ຳຕານ"
+    },
+    {
+      "id": "lo_0340",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "دقيق",
+      "target": "แป้ง"
+    },
+    {
+      "id": "lo_0341",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فلفل أسود",
+      "target": "ພິກໄທ"
+    },
+    {
+      "id": "lo_0342",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قمح",
+      "target": "ເຂົ້າສາລີ"
+    },
+    {
+      "id": "lo_0343",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فاصوليا",
+      "target": "ຖົ່ວ"
+    },
+    {
+      "id": "lo_0344",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "عدس",
+      "target": "ຖົ່ວເລນທິນ"
+    },
+    {
+      "id": "lo_0345",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حمص",
+      "target": "ຖົ່ວລຽນ"
+    },
+    {
+      "id": "lo_0346",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شوفان",
+      "target": "ເຂົ້າໂອດ"
+    },
+    {
+      "id": "lo_0347",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شعير",
+      "target": "ເຂົ້າບາເລ"
+    },
+    {
+      "id": "lo_0348",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرفة",
+      "target": "ອົບເຊີຍ"
+    },
+    {
+      "id": "lo_0349",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كمون",
+      "target": "ຍີ່หร่า"
+    },
+    {
+      "id": "lo_0350",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "نعناع",
+      "target": "ໃບສາລະแหน่"
+    },
+    {
+      "id": "lo_0351",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زنجبيل",
+      "target": "ຂิง"
+    },
+    {
+      "id": "lo_0352",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سمسم",
+      "target": "ງา"
+    },
+    {
+      "id": "lo_0353",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "لوز",
+      "target": "ໝາກອໍ"
+    },
+    {
+      "id": "lo_0354",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "جوز",
+      "target": "ໝາກວໍນັດ"
+    },
+    {
+      "id": "lo_0355",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كركم",
+      "target": "ຂານ"
+    },
+    {
+      "id": "lo_0356",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرنفل",
+      "target": "ກາບ"
+    },
+    {
+      "id": "lo_0357",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كزبرة",
+      "target": "ຜັກຊີ"
+    },
+    {
+      "id": "lo_0358",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "بقدونس",
+      "target": "ຜັກຊີຝຣັ່ງ"
+    },
+    {
+      "id": "lo_0399",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زعتر",
+      "target": "ໃບທາຍ"
+    },
+    {
+      "id": "lo_0400",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "هيل",
+      "target": "ໝາກເຜັດໃຫຍ່"
+    },
+    {
+      "id": "lo_0359",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقرأ",
+      "target": "ອ່ານ"
+    },
+    {
+      "id": "lo_0360",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتب",
+      "target": "ຂຽນ"
+    },
+    {
+      "id": "lo_0361",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتعلم",
+      "target": "ຮຽນ"
+    },
+    {
+      "id": "lo_0362",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يدرس",
+      "target": "ສຶກສາ"
+    },
+    {
+      "id": "lo_0363",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسمع",
+      "target": "ຟັງ"
+    },
+    {
+      "id": "lo_0364",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتحدث",
+      "target": "ເວົ້າ"
+    },
+    {
+      "id": "lo_0365",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يرى",
+      "target": "ເຫັນ"
+    },
+    {
+      "id": "lo_0366",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يذهب",
+      "target": "ໄປ"
+    },
+    {
+      "id": "lo_0367",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأتي",
+      "target": "ມາ"
+    },
+    {
+      "id": "lo_0368",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأكل",
+      "target": "ກິນ"
+    },
+    {
+      "id": "lo_0369",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرب",
+      "target": "ດື່ມ"
+    },
+    {
+      "id": "lo_0370",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينام",
+      "target": "ນອນ"
+    },
+    {
+      "id": "lo_0371",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعمل",
+      "target": "ເຮັດວຽກ"
+    },
+    {
+      "id": "lo_0372",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يلعب",
+      "target": "ຫຼິ້ນ"
+    },
+    {
+      "id": "lo_0373",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يساعد",
+      "target": "ຊ່ວຍ"
+    },
+    {
+      "id": "lo_0374",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعرف",
+      "target": "ຮູ້"
+    },
+    {
+      "id": "lo_0375",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفكر",
+      "target": "ຄິດ"
+    },
+    {
+      "id": "lo_0376",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفتح",
+      "target": "ເປີດ"
+    },
+    {
+      "id": "lo_0377",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يغلق",
+      "target": "ປິດ"
+    },
+    {
+      "id": "lo_0378",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفهم",
+      "target": "ເຂົ້າໃຈ"
+    },
+    {
+      "id": "lo_0379",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتذكر",
+      "target": "ຈື່"
+    },
+    {
+      "id": "lo_0380",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينسى",
+      "target": "ລືມ"
+    },
+    {
+      "id": "lo_0381",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرح",
+      "target": "ອະທິບາຍ"
+    },
+    {
+      "id": "lo_0382",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسأل",
+      "target": "ຖາມ"
+    },
+    {
+      "id": "lo_0383",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يجيب",
+      "target": "ຕອບ"
+    },
+    {
+      "id": "lo_0384",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحاول",
+      "target": "ລອງ"
+    },
+    {
+      "id": "lo_0385",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبدأ",
+      "target": "ເລີ່ມ"
+    },
+    {
+      "id": "lo_0386",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينهي",
+      "target": "ສຳເລັດ"
+    },
+    {
+      "id": "lo_0387",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبني",
+      "target": "ສ້າງ"
+    },
+    {
+      "id": "lo_0388",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يختار",
+      "target": "ເລືອກ"
+    },
+    {
+      "id": "lo_0389",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحلل",
+      "target": "ວິເຄາະ"
+    },
+    {
+      "id": "lo_0390",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقارن",
+      "target": "ປຽບທຽບ"
+    },
+    {
+      "id": "lo_0391",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينظم",
+      "target": "ຈັດລະບຽບ"
+    },
+    {
+      "id": "lo_0392",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحسن",
+      "target": "ປັບປຸງ"
+    },
+    {
+      "id": "lo_0393",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتشف",
+      "target": "ຄົ້ນພົບ"
+    },
+    {
+      "id": "lo_0394",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنا",
+      "target": "ຂ້ອຍ"
+    },
+    {
+      "id": "lo_0395",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنت",
+      "target": "ເຈົ້າ"
+    },
+    {
+      "id": "lo_0396",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "نحن",
+      "target": "ພວກເຮົາ"
+    },
+    {
+      "id": "lo_0397",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هو",
+      "target": "ລາວ"
+    },
+    {
+      "id": "lo_0401",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هم",
+      "target": "ເຂົາເຈົ້າ"
+    },
+    {
+      "id": "lo_0402",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هناك",
+      "target": "ພຸ້ນ"
+    },
+    {
+      "id": "lo_0403",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "الآن",
+      "target": "ດຽວນີ້"
+    },
+    {
+      "id": "lo_0404",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "دائماً",
+      "target": "ຕະຫຼອດ"
+    },
+    {
+      "id": "lo_0405",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أبداً",
+      "target": "ບໍ່ເຄີຍ"
+    },
+    {
+      "id": "lo_0406",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "معاً",
+      "target": "ນຳກັນ"
+    },
+    {
+      "id": "lo_0407",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "و",
+      "target": "ແລະ"
+    },
+    {
+      "id": "lo_0408",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أو",
+      "target": "ຫຼື"
+    },
+    {
+      "id": "lo_0409",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لكن",
+      "target": "ແຕ່"
+    },
+    {
+      "id": "lo_0410",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأن",
+      "target": "ຍ้อนວ່າ"
+    },
+    {
+      "id": "lo_0411",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "في",
+      "target": "ໃນ"
+    },
+    {
+      "id": "lo_0412",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "على",
+      "target": "ເທິງ"
+    },
+    {
+      "id": "lo_0413",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "تحت",
+      "target": "ລຸ່ມ"
+    },
+    {
+      "id": "lo_0414",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بين",
+      "target": "ລະຫວ່າງ"
+    },
+    {
+      "id": "lo_0415",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "قبل",
+      "target": "ກ່ອນ"
+    },
+    {
+      "id": "lo_0417",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "خلال",
+      "target": "ໃນລະຫວ່າງ"
+    },
+    {
+      "id": "lo_0418",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أحياناً",
+      "target": "ບາງເທື່ອ"
+    },
+    {
+      "id": "lo_0419",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "غالباً",
+      "target": "ເລື້ອຍໆ"
+    },
+    {
+      "id": "lo_0420",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "سريعاً",
+      "target": "ໄວໆ"
+    },
+    {
+      "id": "lo_0421",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ببطء",
+      "target": "ຊ້າໆ"
+    },
+    {
+      "id": "lo_0422",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ومع ذلك",
+      "target": "ແต่อย่างไรก็ตาม"
+    },
+    {
+      "id": "lo_0423",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لذلك",
+      "target": "ດັ່ງນั้น"
+    },
+    {
+      "id": "lo_0449",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هنا",
+      "target": "ທີ່ນີ້"
+    },
+    {
+      "id": "lo_0450",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بينما",
+      "target": "ໃນຂະນະດຽວກັນ"
+    },
+    {
+      "id": "lo_0424",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صفر",
+      "target": "ສູນ"
+    },
+    {
+      "id": "lo_0425",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "واحد",
+      "target": "ໜຶ່ງ"
+    },
+    {
+      "id": "lo_0426",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عشرة",
+      "target": "ສິບ"
+    },
+    {
+      "id": "lo_0427",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مئة",
+      "target": "ຮ້ອຍ"
+    },
+    {
+      "id": "lo_0428",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ألف",
+      "target": "ພັນ"
+    },
+    {
+      "id": "lo_0429",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "وقت",
+      "target": "ເວລາ"
+    },
+    {
+      "id": "lo_0430",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثانية",
+      "target": "ວິນາທີ"
+    },
+    {
+      "id": "lo_0431",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دقيقة",
+      "target": "ນາທີ"
+    },
+    {
+      "id": "lo_0432",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ساعة زمنية",
+      "target": "ໂມງ"
+    },
+    {
+      "id": "lo_0433",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "يوم",
+      "target": "ມື້"
+    },
+    {
+      "id": "lo_0434",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أسبوع",
+      "target": "ອາທິດ"
+    },
+    {
+      "id": "lo_0435",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "شهر",
+      "target": "ເດືອນ"
+    },
+    {
+      "id": "lo_0436",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سنة",
+      "target": "ປີ"
+    },
+    {
+      "id": "lo_0437",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صباح",
+      "target": "ເຊົ້າ"
+    },
+    {
+      "id": "lo_0438",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مساء",
+      "target": "ແລງ"
+    },
+    {
+      "id": "lo_0439",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ليل",
+      "target": "ຄືນ"
+    },
+    {
+      "id": "lo_0440",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اليوم",
+      "target": "ມື້ນี้"
+    },
+    {
+      "id": "lo_0441",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "غداً",
+      "target": "ມື້ອື່ນ"
+    },
+    {
+      "id": "lo_0442",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أمس",
+      "target": "ມື້ວານนี้"
+    },
+    {
+      "id": "lo_0443",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ظهيرة",
+      "target": "ຕອນສວາຍ"
+    },
+    {
+      "id": "lo_0444",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "منتصف الليل",
+      "target": "ທ່ຽງຄືน"
+    },
+    {
+      "id": "lo_0445",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تقويم",
+      "target": "ปฏิทิน"
+    },
+    {
+      "id": "lo_0446",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "جدول مواعيد",
+      "target": "ຕາຕະລາງ"
+    },
+    {
+      "id": "lo_0447",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الربيع",
+      "target": "ລະດູໃບໄມ້ຫຼົ່ນ"
+    },
+    {
+      "id": "lo_0448",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الصيف",
+      "target": "ລະດູຮ້ອນ"
+    },
+    {
+      "id": "lo_0451",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الخريف",
+      "target": "ລະດູໃບໄມ້ຫຼົ่น"
+    },
+    {
+      "id": "lo_0452",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الشتاء",
+      "target": "ລະດູໜາວ"
+    },
+    {
+      "id": "lo_0453",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عقد زمني",
+      "target": "ທศວັດ"
+    },
+    {
+      "id": "lo_0454",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "قرن زمني",
+      "target": "ສະຕະວັດ"
+    },
+    {
+      "id": "lo_0455",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "موعد نهائي",
+      "target": "ກຳນົດເວລາ"
+    },
+    {
+      "id": "lo_0456",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب",
+      "target": "ຄອມພິວເຕີ"
+    },
+    {
+      "id": "lo_0457",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "هاتف",
+      "target": "ໂທລະສັບ"
+    },
+    {
+      "id": "lo_0458",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاشة",
+      "target": "ໜ້າຈໍ"
+    },
+    {
+      "id": "lo_0459",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "لوحة مفاتيح",
+      "target": "ແປ້ນພິມ"
+    },
+    {
+      "id": "lo_0460",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "فأرة حاسوب",
+      "target": "ເມົ້າ"
+    },
+    {
+      "id": "lo_0461",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "إنترنت",
+      "target": "ອິນເຕີເນັດ"
+    },
+    {
+      "id": "lo_0462",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكتب",
+      "target": "ໂຕະ"
+    },
+    {
+      "id": "lo_0463",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ورقة",
+      "target": "ເຈ້ຍ"
+    },
+    {
+      "id": "lo_0464",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ملف",
+      "target": "ຟາຍ"
+    },
+    {
+      "id": "lo_0465",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "رسالة",
+      "target": "ຂໍ້ຄວາມ"
+    },
+    {
+      "id": "lo_0466",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بريد إلكتروني",
+      "target": "ອີເມວ"
+    },
+    {
+      "id": "lo_0467",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بطارية",
+      "target": "ແບັດເຕີຣີ"
+    },
+    {
+      "id": "lo_0468",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاحن",
+      "target": "ເຄື່ອງສາກ"
+    },
+    {
+      "id": "lo_0469",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب محمول",
+      "target": "ຄອມພິວເຕີໂນດບຸກ"
+    },
+    {
+      "id": "lo_0470",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "جهاز لوحي",
+      "target": "ແທັບເລັດ"
+    },
+    {
+      "id": "lo_0471",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "طابعة",
+      "target": "ເຄື່ອງພິມ"
+    },
+    {
+      "id": "lo_0472",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مجلد",
+      "target": "ແฟ้ม"
+    },
+    {
+      "id": "lo_0473",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كلمة مرور",
+      "target": "ລະຫັດຜ່ານ"
+    },
+    {
+      "id": "lo_0474",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "موقع إلكتروني",
+      "target": "ເວັບໄຊທ໌"
+    },
+    {
+      "id": "lo_0475",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تطبيق",
+      "target": "ແອັບພລິເຄຊັນ"
+    },
+    {
+      "id": "lo_0476",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "سماعات رأس",
+      "target": "ຫູຟັງ"
+    },
+    {
+      "id": "lo_0477",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكبر صوت",
+      "target": "ลำโพง"
+    },
+    {
+      "id": "lo_0478",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كاميرا",
+      "target": "ກ້ອງຖ່າຍຮູບ"
+    },
+    {
+      "id": "lo_0479",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "دباسة",
+      "target": "ເຄື່ອງຫຍິບກະດາດ"
+    },
+    {
+      "id": "lo_0480",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مشبك ورق",
+      "target": "ມິບໜີບເຈ້ຍ"
+    },
+    {
+      "id": "lo_0481",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "برمجيات",
+      "target": "ຊອບແว"
+    },
+    {
+      "id": "lo_0482",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "عتاد حاسوب",
+      "target": "ຮາດແว"
+    },
+    {
+      "id": "lo_0483",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "قاعدة بيانات",
+      "target": "ຖານຂໍ້ມູນ"
+    },
+    {
+      "id": "lo_0484",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "نسخة احتياطية",
+      "target": "ການបຳຮຸງຮັກສາສຳຮອງ"
+    },
+    {
+      "id": "lo_0485",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تحديث",
+      "target": "ການອັບເດດ"
+    },
+    {
+      "id": "lo_0486",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مرحباً",
+      "target": "ສະບາຍດີ"
+    },
+    {
+      "id": "lo_0487",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "صباح الخير",
+      "target": "ສະບາຍດີຕອນເຊົ້າ"
+    },
+    {
+      "id": "lo_0488",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مساء الخير",
+      "target": "ສະບາຍດີຕອນແລງ"
+    },
+    {
+      "id": "lo_0489",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تصبح على خير",
+      "target": "ນອນຫລັບຝັນດີ"
+    },
+    {
+      "id": "lo_0490",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "من فضلك",
+      "target": "ກະລຸນາ"
+    },
+    {
+      "id": "lo_0491",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً لك",
+      "target": "ຂອບໃຈ"
+    },
+    {
+      "id": "lo_0492",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عفواً",
+      "target": "ບໍ່ເປັນຫຍັງ"
+    },
+    {
+      "id": "lo_0493",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لو سمحت",
+      "target": "ຂໍໂທດ"
+    },
+    {
+      "id": "lo_0494",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا آسف",
+      "target": "ຂ້ອຍຂໍໂທດ"
+    },
+    {
+      "id": "lo_0495",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "إلى اللقاء",
+      "target": "ລາວກ່ອນ"
+    },
+    {
+      "id": "lo_0497",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا",
+      "target": "ບໍ່"
+    },
+    {
+      "id": "lo_0498",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "كيف حالك",
+      "target": "ເຈົ້າສະບາຍດີບໍ່"
+    },
+    {
+      "id": "lo_0499",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا بخير",
+      "target": "ຂ້ອຍສະບາຍດີ"
+    },
+    {
+      "id": "lo_0500",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تشرفت بلقائك",
+      "target": "ດີໃຈທີ່ໄດ້ພົບເຈົ້າ"
+    },
+    {
+      "id": "lo_0501",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "اعتن بنفسك",
+      "target": "ຮັກສາຕົວເດີ"
+    },
+    {
+      "id": "lo_0502",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا مشكلة",
+      "target": "บ่ເປັນຫຍັງ"
+    },
+    {
+      "id": "lo_0503",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالتأكيد",
+      "target": "ແນ່ນອນ"
+    },
+    {
+      "id": "lo_0504",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عمل رائع",
+      "target": "ເກ่งຫຼາຍ"
+    },
+    {
+      "id": "lo_0505",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أقدر مساعدتك",
+      "target": "ຂอบໃຈໃນການຊ່ວຍເຫຼືອ"
+    },
+    {
+      "id": "lo_0506",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك المساعدة",
+      "target": "ຊ່ວຍຂ້ອຍແหน່"
+    },
+    {
+      "id": "lo_0507",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "يوم سعيد لك",
+      "target": "ຂໍໃຫ້ເປັນມື້ที่ดี"
+    },
+    {
+      "id": "lo_0508",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أتمنى لك التوفيق",
+      "target": "ຂໍໃຫ້ໂຊກດີ"
+    },
+    {
+      "id": "lo_0509",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أشكرك جزيلاً",
+      "target": "ຂອບໃຈຫລายໆ"
+    },
+    {
+      "id": "lo_0550",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أراك لاحقاً",
+      "target": "ພົບກັນໃຫມ່"
+    },
+    {
+      "id": "lo_0510",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مدرسة",
+      "target": "ໂຮງຮຽນ"
+    },
+    {
+      "id": "lo_0511",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "كتاب",
+      "target": "ປຶ້ມ"
+    },
+    {
+      "id": "lo_0512",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "دفتر",
+      "target": "ປຶ້ມຂຽນ"
+    },
+    {
+      "id": "lo_0513",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم حبر",
+      "target": "ບິກ"
+    },
+    {
+      "id": "lo_0514",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم رصاص",
+      "target": "ດິນສໍ"
+    },
+    {
+      "id": "lo_0515",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "ممحاة",
+      "target": "ຢາງລຶบ"
+    },
+    {
+      "id": "lo_0516",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مسطرة",
+      "target": "ໄມ້ບັນທັດ"
+    },
+    {
+      "id": "lo_0517",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "حقيبة ظهر",
+      "target": "ກະເປົ໋າເປ້"
+    },
+    {
+      "id": "lo_0518",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "فصل دراسي",
+      "target": "ຫ້ອງຮຽນ"
+    },
+    {
+      "id": "lo_0519",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "معلم",
+      "target": "ຄູສອນ"
+    },
+    {
+      "id": "lo_0520",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "طالب",
+      "target": "ນັກຮຽນ"
+    },
+    {
+      "id": "lo_0521",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درس",
+      "target": "ບົດຮຽນ"
+    },
+    {
+      "id": "lo_0522",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "واجب منزلي",
+      "target": "ວຽກບ້ານ"
+    },
+    {
+      "id": "lo_0523",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "امتحان",
+      "target": "ສອບເສັງ"
+    },
+    {
+      "id": "lo_0524",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مكتبة",
+      "target": "ຫ້ອງສະຫມຸດ"
+    },
+    {
+      "id": "lo_0525",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "جامعة",
+      "target": "ມະຫາວິທະຍາໄລ"
+    },
+    {
+      "id": "lo_0526",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "سبورة",
+      "target": "ກະດານດໍາ"
+    },
+    {
+      "id": "lo_0527",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مبراة",
+      "target": "ມີດຕັດ"
+    },
+    {
+      "id": "lo_0529",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صمغ",
+      "target": "ກາວ"
+    },
+    {
+      "id": "lo_0530",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قاموس",
+      "target": "ພົດຈານານຸກົມ"
+    },
+    {
+      "id": "lo_0532",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مادة دراسية",
+      "target": "ວິຊາ"
+    },
+    {
+      "id": "lo_0533",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درجة علمية",
+      "target": "ຄະແนน"
+    },
+    {
+      "id": "lo_0534",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "شهادة",
+      "target": "ໃບປະກາສະນີຍະບັດ"
+    },
+    {
+      "id": "lo_0535",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مختبر",
+      "target": "ຫ້ອງທົດລອງ"
+    },
+    {
+      "id": "lo_0536",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "منهج دراسي",
+      "target": "ຫຼັກສູດ"
+    },
+    {
+      "id": "lo_0537",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "محاضرة",
+      "target": "ການບັນຍາຍ"
+    },
+    {
+      "id": "lo_0538",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "بحث علمي",
+      "target": "ການຄົ້ນຄວ້າ"
+    },
+    {
+      "id": "lo_0539",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "تخرج",
+      "target": "ການຮຽນຈົບ"
+    },
+    {
+      "id": "lo_0540",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "قطة",
+      "target": "ແມວ"
+    },
+    {
+      "id": "lo_0541",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "كلب",
+      "target": "ໝາ"
+    },
+    {
+      "id": "lo_0542",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "طائر",
+      "target": "ນົກ"
+    },
+    {
+      "id": "lo_0543",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حصان",
+      "target": "ມ້າ"
+    },
+    {
+      "id": "lo_0544",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بقرة",
+      "target": "ງົວ"
+    },
+    {
+      "id": "lo_0545",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "خروف",
+      "target": "ແກະ"
+    },
+    {
+      "id": "lo_0546",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جمل",
+      "target": "ອູດ"
+    },
+    {
+      "id": "lo_0547",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أسد",
+      "target": "ສິງໂຕ"
+    },
+    {
+      "id": "lo_0548",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فيل",
+      "target": "ຊ້າງ"
+    },
+    {
+      "id": "lo_0549",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أرنب",
+      "target": "ກະຕ່າຍ"
+    },
+    {
+      "id": "lo_0552",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نحلة",
+      "target": "ຜึ້ງ"
+    },
+    {
+      "id": "lo_0553",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فراشة",
+      "target": "ຜີເສື້ອ"
+    },
+    {
+      "id": "lo_0554",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نبات",
+      "target": "ພືດ"
+    },
+    {
+      "id": "lo_0555",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "ورقة شجر",
+      "target": "ໃບໄມ້"
+    },
+    {
+      "id": "lo_0556",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "زرافة",
+      "target": "ຊີ່ຣາຟ"
+    },
+    {
+      "id": "lo_0557",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غزال",
+      "target": "ກວາງ"
+    },
+    {
+      "id": "lo_0558",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "سلحفاة",
+      "target": "ເຕົ່າ"
+    },
+    {
+      "id": "lo_0559",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حوت",
+      "target": "ປາວານ"
+    },
+    {
+      "id": "lo_0560",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حمامة",
+      "target": "ນົກพิราบ"
+    },
+    {
+      "id": "lo_0561",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نملة",
+      "target": "ມົດ"
+    },
+    {
+      "id": "lo_0562",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بذرة",
+      "target": "เมล็ดພືດ"
+    },
+    {
+      "id": "lo_0563",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جذر",
+      "target": "ຮາກ"
+    },
+    {
+      "id": "lo_0564",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غصن",
+      "target": "ງ່າໄມ້"
+    },
+    {
+      "id": "lo_0565",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطريق",
+      "target": "ນົກเพนกวิน"
+    },
+    {
+      "id": "lo_0566",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "صقر",
+      "target": "เหยี่ยว"
+    },
+    {
+      "id": "lo_0567",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نخلة",
+      "target": "ต้นตาล"
+    },
+    {
+      "id": "lo_0568",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "مرجان",
+      "target": "ปะการັງ"
+    },
+    {
+      "id": "lo_0599",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "دلفين",
+      "target": "ປາໂລມາ"
+    },
+    {
+      "id": "lo_0600",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نسر",
+      "target": "ນົກອິນຊີ"
+    },
+    {
+      "id": "lo_0569",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مدينة",
+      "target": "ເມືອງ"
+    },
+    {
+      "id": "lo_0570",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قرية",
+      "target": "ບ້ານ"
+    },
+    {
+      "id": "lo_0571",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شارع",
+      "target": "ຖະໜົນ"
+    },
+    {
+      "id": "lo_0572",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "منزل",
+      "target": "ເຮືອນ"
+    },
+    {
+      "id": "lo_0573",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مبنى",
+      "target": "ตึก"
+    },
+    {
+      "id": "lo_0574",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مستشفى",
+      "target": "ໂຮງໝໍ"
+    },
+    {
+      "id": "lo_0575",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "سوق",
+      "target": "ຕະຫຼາດ"
+    },
+    {
+      "id": "lo_0576",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متجر",
+      "target": "ຮ້ານຄ້າ"
+    },
+    {
+      "id": "lo_0577",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حديقة عامة",
+      "target": "ສວນສາທາລະນະ"
+    },
+    {
+      "id": "lo_0578",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جسر",
+      "target": "ຂົວ"
+    },
+    {
+      "id": "lo_0579",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يمين",
+      "target": "ຂວາ"
+    },
+    {
+      "id": "lo_0580",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يسار",
+      "target": "ຊ້າຍ"
+    },
+    {
+      "id": "lo_0581",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شمال",
+      "target": "ທິດเหนือ"
+    },
+    {
+      "id": "lo_0582",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جنوب",
+      "target": "ທິດໃຕ້"
+    },
+    {
+      "id": "lo_0583",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شرق",
+      "target": "ທິດຕາເວັນອອກ"
+    },
+    {
+      "id": "lo_0584",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "غرب",
+      "target": "ທິດຕາເວັນຕົກ"
+    },
+    {
+      "id": "lo_0585",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "صيدلية",
+      "target": "ຮ້ານຂາຍຢາ"
+    },
+    {
+      "id": "lo_0586",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مخبز",
+      "target": "ຮ້ານຂนมปัง"
+    },
+    {
+      "id": "lo_0587",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مطعم",
+      "target": "ຮ້ານອາຫານ"
+    },
+    {
+      "id": "lo_0588",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متحف",
+      "target": "ພິพิธภัณฑ์"
+    },
+    {
+      "id": "lo_0589",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مكتب بريد",
+      "target": "ທີ່ทำการไปรษณีย์"
+    },
+    {
+      "id": "lo_0590",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "رصيف مشاة",
+      "target": "ທາງຕີນຍ່າງ"
+    },
+    {
+      "id": "lo_0591",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "تقاطع طرق",
+      "target": "ທາງແຍກ"
+    },
+    {
+      "id": "lo_0592",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "إشارة مرور",
+      "target": "ໄຟສັນຍານຈາລະຈອນ"
+    },
+    {
+      "id": "lo_0593",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "وسط المدينة",
+      "target": "ໃຈກາງເມືອງ"
+    },
+    {
+      "id": "lo_0594",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ميدان عام",
+      "target": "lาน"
+    },
+    {
+      "id": "lo_0595",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "موقف سيارات",
+      "target": "ບ່ອນຈອດรถ"
+    },
+    {
+      "id": "lo_0596",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حي سكني",
+      "target": "เขตທີ່ຢູ່ອາໄສ"
+    },
+    {
+      "id": "lo_0597",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "نفق",
+      "target": "ອຸโมงຄ໌"
+    },
+    {
+      "id": "lo_0598",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ممر مشاة",
+      "target": "ทางม้าลาย"
+    },
+    {
+      "id": "lo_0601",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب",
+      "target": "ທ່ານຫມໍ"
+    },
+    {
+      "id": "lo_0602",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس",
+      "target": "ວິສະວະກອນ"
+    },
+    {
+      "id": "lo_0603",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ممرض",
+      "target": "ພະຍາບານ"
+    },
+    {
+      "id": "lo_0604",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مزارع",
+      "target": "ຊາວນາ"
+    },
+    {
+      "id": "lo_0605",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طباخ",
+      "target": "ພໍ່ຄົວ"
+    },
+    {
+      "id": "lo_0606",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طيار",
+      "target": "ນັກບິນ"
+    },
+    {
+      "id": "lo_0607",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "نجار",
+      "target": "ຊ່າງໄມ້"
+    },
+    {
+      "id": "lo_0608",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "خياط",
+      "target": "ຊ່າງຕັດຜົມ"
+    },
+    {
+      "id": "lo_0609",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رياضة",
+      "target": "ກິລາ"
+    },
+    {
+      "id": "lo_0610",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة قدم",
+      "target": "ເຕະບານ"
+    },
+    {
+      "id": "lo_0611",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباحة",
+      "target": "ລອຍນ້ໍາ"
+    },
+    {
+      "id": "lo_0612",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "جري",
+      "target": "ແລ່ນ"
+    },
+    {
+      "id": "lo_0613",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة سلة",
+      "target": "ບາສເກັດບອນ"
+    },
+    {
+      "id": "lo_0614",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "فريق",
+      "target": "ທີມ"
+    },
+    {
+      "id": "lo_0615",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ملعب",
+      "target": "ສະໜາມກິລາ"
+    },
+    {
+      "id": "lo_0616",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مبرمج",
+      "target": "ນັກຂຽນໂປຣແກຣມ"
+    },
+    {
+      "id": "lo_0617",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "عالم",
+      "target": "ນັກວິທະຍາສາດ"
+    },
+    {
+      "id": "lo_0618",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "معماري",
+      "target": "ສະຖາປະນິກ"
+    },
+    {
+      "id": "lo_0619",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب أسنان",
+      "target": "ທັນຕະແພດ"
+    },
+    {
+      "id": "lo_0620",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كهربائي",
+      "target": "ຊ່າງໄຟຟ້າ"
+    },
+    {
+      "id": "lo_0621",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباك",
+      "target": "ຊ່າງປະປາ"
+    },
+    {
+      "id": "lo_0622",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مدرب رياضي",
+      "target": "ຄູຝຶກ"
+    },
+    {
+      "id": "lo_0623",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة طائرة",
+      "target": "ວໍລິບອນ"
+    },
+    {
+      "id": "lo_0624",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تنس",
+      "target": "ເທັນນິດ"
+    },
+    {
+      "id": "lo_0625",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ركوب الدراجات",
+      "target": "ຂີ່ລົດຖີບ"
+    },
+    {
+      "id": "lo_0626",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تسلق الجبال",
+      "target": "ຍ່າງປ່າ"
+    },
+    {
+      "id": "lo_0627",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صيدلي",
+      "target": "ເພສັດສະກອນ"
+    },
+    {
+      "id": "lo_0628",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مترجم",
+      "target": "ລ່າວມາດຕະຖານ"
+    },
+    {
+      "id": "lo_0629",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رماية بالقوس",
+      "target": "ຍິງທະນູ"
+    },
+    {
+      "id": "lo_0630",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ميدالية",
+      "target": "ຫຼຽນລາງວັນ"
+    },
+    {
+      "id": "lo_0631",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خشب",
+      "target": "ໄມ້"
+    },
+    {
+      "id": "lo_0632",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "معدن",
+      "target": "ໂລຫະ"
+    },
+    {
+      "id": "lo_0633",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بلاستيك",
+      "target": "ພລາສຕິກ"
+    },
+    {
+      "id": "lo_0634",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجر",
+      "target": "ຫີນ"
+    },
+    {
+      "id": "lo_0635",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قطن",
+      "target": "ຝ້າຍ"
+    },
+    {
+      "id": "lo_0636",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صوف",
+      "target": "ຂົນສັດ"
+    },
+    {
+      "id": "lo_0637",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جلد طبيعي",
+      "target": "ໜັງສັດ"
+    },
+    {
+      "id": "lo_0638",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "سعر",
+      "target": "ລາຄາ"
+    },
+    {
+      "id": "lo_0639",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نقود",
+      "target": "ເງິນ"
+    },
+    {
+      "id": "lo_0640",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صندوق",
+      "target": "ກ່ອງ"
+    },
+    {
+      "id": "lo_0641",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "وزن",
+      "target": "ນ້ໍາໜັກ"
+    },
+    {
+      "id": "lo_0642",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجم",
+      "target": "ຂະໜາດ"
+    },
+    {
+      "id": "lo_0643",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طول",
+      "target": "ຄວາມຍາວ"
+    },
+    {
+      "id": "lo_0644",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "متر",
+      "target": "ແມັດ"
+    },
+    {
+      "id": "lo_0645",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "كيلوغرام",
+      "target": "ກິໂລກຣາມ"
+    },
+    {
+      "id": "lo_0646",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حرير",
+      "target": "ຜ້າໄໝ"
+    },
+    {
+      "id": "lo_0647",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "مطاط",
+      "target": "ຢາງ"
+    },
+    {
+      "id": "lo_0648",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فولاذ",
+      "target": "ເຫລັກກ້າ"
+    },
+    {
+      "id": "lo_0649",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نحاس",
+      "target": "ທອງແດງ"
+    },
+    {
+      "id": "lo_0650",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طين",
+      "target": "ດິນໜຽວ"
+    },
+    {
+      "id": "lo_0651",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رمل",
+      "target": "ຊາຍ"
+    },
+    {
+      "id": "lo_0652",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "إيصال شراء",
+      "target": "ໃບຮັບເງິນ"
+    },
+    {
+      "id": "lo_0653",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خصم سعر",
+      "target": "ສ່ວນຫຼຸດ"
+    },
+    {
+      "id": "lo_0654",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زبون",
+      "target": "ລູກຄ້າ"
+    },
+    {
+      "id": "lo_0655",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بائع",
+      "target": "ຜູ້ຂາຍ"
+    },
+    {
+      "id": "lo_0656",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جودة",
+      "target": "ຄຸນນະພາບ"
+    },
+    {
+      "id": "lo_0657",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ألمنيوم",
+      "target": "ອາລູມີນຽມ"
+    },
+    {
+      "id": "lo_0658",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رخام",
+      "target": "ຫີນອ່ອນ"
+    },
+    {
+      "id": "lo_0659",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ضمان منتج",
+      "target": "ການຮັບປະກັນ"
+    },
+    {
+      "id": "lo_0660",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فاتورة",
+      "target": "ໃບເກັບເງິນ"
+    },
+    {
+      "id": "lo_0661",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شمس",
+      "target": "ຕາເວັນ"
+    },
+    {
+      "id": "lo_0663",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نجم",
+      "target": "ດາວ"
+    },
+    {
+      "id": "lo_0664",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سماء",
+      "target": "ທ້ອງຟ້າ"
+    },
+    {
+      "id": "lo_0665",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سحابة",
+      "target": "ເມກ"
+    },
+    {
+      "id": "lo_0666",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مطر",
+      "target": "ຝົນ"
+    },
+    {
+      "id": "lo_0667",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ثلج",
+      "target": "ຫິມະ"
+    },
+    {
+      "id": "lo_0668",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رياح",
+      "target": "ລົມ"
+    },
+    {
+      "id": "lo_0669",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحر",
+      "target": "ທະເລ"
+    },
+    {
+      "id": "lo_0670",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نهر",
+      "target": "ແມ່ນ້ຳ"
+    },
+    {
+      "id": "lo_0671",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جبل",
+      "target": "ພູ"
+    },
+    {
+      "id": "lo_0672",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "غابة",
+      "target": "ປ່າໄມ້"
+    },
+    {
+      "id": "lo_0673",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "صحراء",
+      "target": "ທະເລຊາຍ"
+    },
+    {
+      "id": "lo_0674",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جزيرة",
+      "target": "ເກາະ"
+    },
+    {
+      "id": "lo_0675",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "طقس",
+      "target": "ສະພາບອາກາດ"
+    },
+    {
+      "id": "lo_0676",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "محيط",
+      "target": "ມະຫາສະໝຸດ"
+    },
+    {
+      "id": "lo_0677",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحيرة",
+      "target": "ໜອງນ້ຳ"
+    },
+    {
+      "id": "lo_0678",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "وادي",
+      "target": "ຮ່ອມພູ"
+    },
+    {
+      "id": "lo_0679",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شاطئ",
+      "target": "ຫາດຊາຍ"
+    },
+    {
+      "id": "lo_0680",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "عاصفة",
+      "target": "ພາຍຸ"
+    },
+    {
+      "id": "lo_0681",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ضباب",
+      "target": "ໝອກ"
+    },
+    {
+      "id": "lo_0682",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رعد",
+      "target": "ຟ້າຮ້ອງ"
+    },
+    {
+      "id": "lo_0683",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "برق",
+      "target": "ຟ້າເຫຼື້ອມ"
+    },
+    {
+      "id": "lo_0684",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قوس قزح",
+      "target": "ຮุ້ງ"
+    },
+    {
+      "id": "lo_0685",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شلال",
+      "target": "ນ້ຳຕົກຕາດ"
+    },
+    {
+      "id": "lo_0686",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "كوكب",
+      "target": "ດາວເຄາະ"
+    },
+    {
+      "id": "lo_0687",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مناخ",
+      "target": "ພູມອາກາດ"
+    },
+    {
+      "id": "lo_0688",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رطوبة",
+      "target": "ຄວາມຊຸ່ມຊື່ນ"
+    },
+    {
+      "id": "lo_0689",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "أفق",
+      "target": "ເສັ້ນຂອບຟ້າ"
+    },
+    {
+      "id": "lo_0690",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نسيم عليل",
+      "target": "ລົມຫົວ"
+    },
+    {
+      "id": "lo_0691",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة",
+      "target": "ລົດຍົນ"
+    },
+    {
+      "id": "lo_0692",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حافلة",
+      "target": "ລົດເມ"
+    },
+    {
+      "id": "lo_0693",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار",
+      "target": "ລົດໄຟ"
+    },
+    {
+      "id": "lo_0694",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طائرة",
+      "target": "ຍົນ"
+    },
+    {
+      "id": "lo_0695",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "دراجة هوائية",
+      "target": "ລົດຖີບ"
+    },
+    {
+      "id": "lo_0696",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفينة",
+      "target": "ເຮືອ"
+    },
+    {
+      "id": "lo_0698",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة أجرة",
+      "target": "ລົດແທັກຊີ່"
+    },
+    {
+      "id": "lo_0700",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "تذكرة",
+      "target": "ປີ້"
+    },
+    {
+      "id": "lo_0701",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حقيبة سفر",
+      "target": "ກະเป๋าเดินทาง"
+    },
+    {
+      "id": "lo_0702",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفر",
+      "target": "ການເດີນທາງ"
+    },
+    {
+      "id": "lo_0703",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مطار",
+      "target": "ສະໜາມບິນ"
+    },
+    {
+      "id": "lo_0704",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة",
+      "target": "ສະຖານີ"
+    },
+    {
+      "id": "lo_0705",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "خريطة",
+      "target": "ແຜນທີ່"
+    },
+    {
+      "id": "lo_0706",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "شاحنة",
+      "target": "ລົດບັນທຸກ"
+    },
+    {
+      "id": "lo_0707",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار أنفاق",
+      "target": "ລົດໄຟໃຕ້ดิน"
+    },
+    {
+      "id": "lo_0708",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "جواز سفر",
+      "target": "ໜັງສືຜ່ານແດນ"
+    },
+    {
+      "id": "lo_0709",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "فندق",
+      "target": "ໂຮງແຮມ"
+    },
+    {
+      "id": "lo_0710",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "رحلة",
+      "target": "ການທ່ອງທ່ຽວ"
+    },
+    {
+      "id": "lo_0711",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سائق",
+      "target": "ຄົນຂັບລົດ"
+    },
+    {
+      "id": "lo_0712",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "راكب",
+      "target": "ຜູ້ໂດຍສານ"
+    },
+    {
+      "id": "lo_0713",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "عجلة",
+      "target": "ລໍ້"
+    },
+    {
+      "id": "lo_0714",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وقود",
+      "target": "ນ້ຳມັນເຊື້ອໄຟ"
+    },
+    {
+      "id": "lo_0715",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حركة المرور",
+      "target": "ການສັນຈອນ"
+    },
+    {
+      "id": "lo_0716",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ميناء",
+      "target": "ທ່າເຮືອ"
+    },
+    {
+      "id": "lo_0717",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وجهة سفر",
+      "target": "ຈຸດໝາຍປາຍທາງ"
+    },
+    {
+      "id": "lo_0718",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مغادرة",
+      "target": "ການອອກເດີນທາງ"
+    },
+    {
+      "id": "lo_0719",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وصول",
+      "target": "ການມາຮອດ"
+    },
+    {
+      "id": "lo_0720",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "بوصلة",
+      "target": "ເຂັມທິດ"
+    }
+  ]
+}

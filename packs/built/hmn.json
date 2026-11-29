@@ -1,0 +1,6172 @@
+{
+  "lang": "hmn",
+  "generated_at_utc": "2026-11-29T06:33:20Z",
+  "count": 685,
+  "items": [
+    {
+      "id": "hmn_0129",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ثلاجة",
+      "target": "tub yees"
+    },
+    {
+      "id": "hmn_0130",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن",
+      "target": "qhov cub"
+    },
+    {
+      "id": "hmn_0132",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة ملابس",
+      "target": "tshuab ntxhua khaub ncaws"
+    },
+    {
+      "id": "hmn_0133",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مروحة",
+      "target": "tshuab cua"
+    },
+    {
+      "id": "hmn_0134",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكيف هواء",
+      "target": "tshuab txias"
+    },
+    {
+      "id": "hmn_0135",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكواة",
+      "target": "tshuab hlau"
+    },
+    {
+      "id": "hmn_0136",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غلاية كهربائية",
+      "target": "tshuab rhaub dej"
+    },
+    {
+      "id": "hmn_0137",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "تلفاز",
+      "target": "teeb duab"
+    },
+    {
+      "id": "hmn_0138",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مصباح كهربائي",
+      "target": "teeb"
+    },
+    {
+      "id": "hmn_0139",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ميكروويف",
+      "target": "tshuab cua sov"
+    },
+    {
+      "id": "hmn_0140",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "خلاط",
+      "target": "tshuab sib tov"
+    },
+    {
+      "id": "hmn_0141",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محمصة خبز",
+      "target": "tshuab ci mov"
+    },
+    {
+      "id": "hmn_0142",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكنسة كهربائية",
+      "target": "tshuab nqus plua plav"
+    },
+    {
+      "id": "hmn_0143",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة أطباق",
+      "target": "tshuab ntxhua tais diav"
+    },
+    {
+      "id": "hmn_0144",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجمد",
+      "target": "tub khov"
+    },
+    {
+      "id": "hmn_0146",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف شعر",
+      "target": "tshuab ziab plaub hau"
+    },
+    {
+      "id": "hmn_0147",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مفتاح كهرباء",
+      "target": "qhov hloov teeb"
+    },
+    {
+      "id": "hmn_0148",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مقبس كهرباء",
+      "target": "qhov hluav taws xob"
+    },
+    {
+      "id": "hmn_0149",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "قابس كهرباء",
+      "target": "hluav taws xob ntsaws"
+    },
+    {
+      "id": "hmn_0150",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف ملابس",
+      "target": "tshuab ziab khaub ncaws"
+    },
+    {
+      "id": "hmn_0151",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محضر طعام",
+      "target": "tshuab txiav zaub mov"
+    },
+    {
+      "id": "hmn_0152",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منقي هواء",
+      "target": "tshuab lim cua"
+    },
+    {
+      "id": "hmn_0153",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مرطب هواء",
+      "target": "tshuab ua cua noo"
+    },
+    {
+      "id": "hmn_0154",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منظم حرارة",
+      "target": "tshuab tswj cua sov"
+    },
+    {
+      "id": "hmn_0058",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حمام",
+      "target": "chav dej"
+    },
+    {
+      "id": "hmn_0059",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون",
+      "target": "xab npum"
+    },
+    {
+      "id": "hmn_0060",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "منشفة",
+      "target": "phuam"
+    },
+    {
+      "id": "hmn_0061",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة أسنان",
+      "target": "txhuam hniav"
+    },
+    {
+      "id": "hmn_0062",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "معجون أسنان",
+      "target": "tshuaj txhuam hniav"
+    },
+    {
+      "id": "hmn_0063",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "شامبو",
+      "target": "tshuaj ntxuav plaub hau"
+    },
+    {
+      "id": "hmn_0064",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مرآة",
+      "target": "iaw"
+    },
+    {
+      "id": "hmn_0065",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "دش استحمام",
+      "target": "chav da dej"
+    },
+    {
+      "id": "hmn_0066",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مشط",
+      "target": "sam"
+    },
+    {
+      "id": "hmn_0067",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة شعر",
+      "target": "txhuam plaub hau"
+    },
+    {
+      "id": "hmn_0069",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حوض استحمام",
+      "target": "lub dab da dej"
+    },
+    {
+      "id": "hmn_0070",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مناديل ورقية",
+      "target": "ntaub so ntswg"
+    },
+    {
+      "id": "hmn_0071",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "بلسم شعر",
+      "target": "tshuaj pleev plaub hau"
+    },
+    {
+      "id": "hmn_0072",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رداء استحمام",
+      "target": "tsho da dej"
+    },
+    {
+      "id": "hmn_0073",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سجادة حمام",
+      "target": "ntaub pua pem teb chav dej"
+    },
+    {
+      "id": "hmn_0074",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رف مناشف",
+      "target": "lub khib dai phuam"
+    },
+    {
+      "id": "hmn_0075",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ستارة الدش",
+      "target": "ntaub thaiv chav da dej"
+    },
+    {
+      "id": "hmn_0076",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مغسلة يدين",
+      "target": "lub dab ntxuav tes"
+    },
+    {
+      "id": "hmn_0077",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "خيط أسنان",
+      "target": "xov ntxuav hniav"
+    },
+    {
+      "id": "hmn_0078",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "غسول فم",
+      "target": "tshuaj yaug qhov ncauj"
+    },
+    {
+      "id": "hmn_0079",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مصرف ماء",
+      "target": "qhov dej ntws"
+    },
+    {
+      "id": "hmn_0658",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "إسفنجة",
+      "target": "daus"
+    },
+    {
+      "id": "hmn_0080",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غرفة نوم",
+      "target": "chav pw"
+    },
+    {
+      "id": "hmn_0081",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير",
+      "target": "txaj"
+    },
+    {
+      "id": "hmn_0082",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة",
+      "target": "lub hauv ncoo"
+    },
+    {
+      "id": "hmn_0083",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "بطانية",
+      "target": "daim pam"
+    },
+    {
+      "id": "hmn_0084",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ملاءة سرير",
+      "target": "daim ntaub txaj"
+    },
+    {
+      "id": "hmn_0085",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة ملابس",
+      "target": "lub txee khaub ncaws"
+    },
+    {
+      "id": "hmn_0086",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "منبه",
+      "target": "lub moos tswb"
+    },
+    {
+      "id": "hmn_0087",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مصباح طاولة",
+      "target": "lub teeb"
+    },
+    {
+      "id": "hmn_0088",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "علاقة ملابس",
+      "target": "lub khawm khaub ncaws"
+    },
+    {
+      "id": "hmn_0089",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مرتبة سرير",
+      "target": "lub txaj ncoob"
+    },
+    {
+      "id": "hmn_0090",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف",
+      "target": "daim pam tuab"
+    },
+    {
+      "id": "hmn_0091",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء وسادة",
+      "target": "lub hnab hauv ncoo"
+    },
+    {
+      "id": "hmn_0092",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة جانبية",
+      "target": "lub rooj ib sab txaj"
+    },
+    {
+      "id": "hmn_0093",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة أدراج",
+      "target": "lub txee kos"
+    },
+    {
+      "id": "hmn_0094",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "درج",
+      "target": "lub kos"
+    },
+    {
+      "id": "hmn_0095",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير بطابقين",
+      "target": "lub txaj ob npaug"
+    },
+    {
+      "id": "hmn_0096",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مهد طفل",
+      "target": "lub txaj menyuam"
+    },
+    {
+      "id": "hmn_0097",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف محشو",
+      "target": "daim pam mos"
+    },
+    {
+      "id": "hmn_0098",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مفرش سرير",
+      "target": "daim ntaub npog txaj"
+    },
+    {
+      "id": "hmn_0099",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لوح رأس السرير",
+      "target": "lub taub hau txaj"
+    },
+    {
+      "id": "hmn_0100",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة زينة",
+      "target": "lub rooj pleev xim"
+    },
+    {
+      "id": "hmn_0101",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ستائر معتمة",
+      "target": "daim ntaub thaiv qhov rais"
+    },
+    {
+      "id": "hmn_0001",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أحمر",
+      "target": "liab"
+    },
+    {
+      "id": "hmn_0002",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق",
+      "target": "xiav"
+    },
+    {
+      "id": "hmn_0003",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أخضر",
+      "target": "ntsuab"
+    },
+    {
+      "id": "hmn_0004",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أصفر",
+      "target": "daj"
+    },
+    {
+      "id": "hmn_0005",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أبيض",
+      "target": "dawb"
+    },
+    {
+      "id": "hmn_0006",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أسود",
+      "target": "dub"
+    },
+    {
+      "id": "hmn_0007",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "برتقالي",
+      "target": "txiv kab ntxwv"
+    },
+    {
+      "id": "hmn_0008",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "وردي",
+      "target": "yeeb"
+    },
+    {
+      "id": "hmn_0009",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بنفسجي",
+      "target": "liab plooj"
+    },
+    {
+      "id": "hmn_0010",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بني",
+      "target": "xim av"
+    },
+    {
+      "id": "hmn_0011",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "رمادي",
+      "target": "txho"
+    },
+    {
+      "id": "hmn_0012",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "ذهبي",
+      "target": "kub"
+    },
+    {
+      "id": "hmn_0013",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فضي",
+      "target": "nyiaj"
+    },
+    {
+      "id": "hmn_0014",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بيج",
+      "target": "xim xuab zeb"
+    },
+    {
+      "id": "hmn_0015",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "كحلي",
+      "target": "xiav tsaus"
+    },
+    {
+      "id": "hmn_0016",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "تركوازي",
+      "target": "xiav ntsuab"
+    },
+    {
+      "id": "hmn_0017",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زيتوني",
+      "target": "ntsuab tsaus"
+    },
+    {
+      "id": "hmn_0018",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عنابي",
+      "target": "liab tsaus"
+    },
+    {
+      "id": "hmn_0019",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "سماوي",
+      "target": "xiav nrig"
+    },
+    {
+      "id": "hmn_0021",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "داكن",
+      "target": "tsaus"
+    },
+    {
+      "id": "hmn_0022",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "قرمزي",
+      "target": "liab nti"
+    },
+    {
+      "id": "hmn_0023",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زمردي",
+      "target": "ntsuab nti"
+    },
+    {
+      "id": "hmn_0024",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عاجي",
+      "target": "dawb nti"
+    },
+    {
+      "id": "hmn_0025",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "نيلي",
+      "target": "xiav nti"
+    },
+    {
+      "id": "hmn_0659",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فاتح",
+      "target": "lub"
+    },
+    {
+      "id": "hmn_0155",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "حديقة",
+      "target": "vaj"
+    },
+    {
+      "id": "hmn_0156",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مكنسة يدوية",
+      "target": "txhuam"
+    },
+    {
+      "id": "hmn_0157",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "دلو",
+      "target": "thoob"
+    },
+    {
+      "id": "hmn_0158",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة مهملات",
+      "target": "thoob khib nyiab"
+    },
+    {
+      "id": "hmn_0159",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عشب",
+      "target": "nyom"
+    },
+    {
+      "id": "hmn_0160",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "زهرة",
+      "target": "paj"
+    },
+    {
+      "id": "hmn_0162",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سياج",
+      "target": "laus"
+    },
+    {
+      "id": "hmn_0166",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرود غبار",
+      "target": "phaj khib nyiab"
+    },
+    {
+      "id": "hmn_0167",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منظف غسيل",
+      "target": "tshuaj ntxuav khaub ncaws"
+    },
+    {
+      "id": "hmn_0168",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "خرطوم ماء",
+      "target": "yeeb nkab dej"
+    },
+    {
+      "id": "hmn_0169",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مرشة ماء",
+      "target": "thoob dej tsuag paj"
+    },
+    {
+      "id": "hmn_0170",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "أصيص نبات",
+      "target": "lauj kaub paj"
+    },
+    {
+      "id": "hmn_0171",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرفة",
+      "target": "rawg"
+    },
+    {
+      "id": "hmn_0172",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقعد حديقة",
+      "target": "rooj zaum"
+    },
+    {
+      "id": "hmn_0173",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منفضة غبار",
+      "target": "phuam so plua plav"
+    },
+    {
+      "id": "hmn_0174",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة غسيل",
+      "target": "thoob khaub ncaws"
+    },
+    {
+      "id": "hmn_0175",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشبك غسيل",
+      "target": "hlab khaub ncaws"
+    },
+    {
+      "id": "hmn_0176",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "جزازة عشب",
+      "target": "tshuab txiav nyom"
+    },
+    {
+      "id": "hmn_0177",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشط حديقة",
+      "target": "rawg txhuam nyom"
+    },
+    {
+      "id": "hmn_0178",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عربة يدوية",
+      "target": "lub laub"
+    },
+    {
+      "id": "hmn_0179",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سماد طبيعي",
+      "target": "chiv"
+    },
+    {
+      "id": "hmn_0180",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقص تقليم",
+      "target": "khiab txiav paj"
+    },
+    {
+      "id": "hmn_0660",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "شجرة",
+      "target": "tsob ntoo"
+    },
+    {
+      "id": "hmn_0661",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "بوابة",
+      "target": "rooj vag"
+    },
+    {
+      "id": "hmn_0662",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "تربة",
+      "target": "av"
+    },
+    {
+      "id": "hmn_0026",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مطبخ",
+      "target": "chav ua mov"
+    },
+    {
+      "id": "hmn_0027",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "طبق",
+      "target": "phaj"
+    },
+    {
+      "id": "hmn_0028",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كوب",
+      "target": "khob"
+    },
+    {
+      "id": "hmn_0029",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كأس زجاجي",
+      "target": "khob iav"
+    },
+    {
+      "id": "hmn_0030",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة",
+      "target": "diav"
+    },
+    {
+      "id": "hmn_0032",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سكين طعام",
+      "target": "riam"
+    },
+    {
+      "id": "hmn_0033",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "وعاء عميق",
+      "target": "lub tais"
+    },
+    {
+      "id": "hmn_0034",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "قدر طبخ",
+      "target": "lauj kaub"
+    },
+    {
+      "id": "hmn_0035",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقلاة",
+      "target": "lauj kaub kib"
+    },
+    {
+      "id": "hmn_0036",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق شاي",
+      "target": "tshuaj yej"
+    },
+    {
+      "id": "hmn_0037",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فنجان كبير",
+      "target": "khob loj"
+    },
+    {
+      "id": "hmn_0038",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صينية",
+      "target": "phaj loj"
+    },
+    {
+      "id": "hmn_0039",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "حوض المطبخ",
+      "target": "lub dab ntxuav tais"
+    },
+    {
+      "id": "hmn_0040",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صنبور",
+      "target": "kais dej"
+    },
+    {
+      "id": "hmn_0041",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "لوح تقطيع",
+      "target": "lub txiav nqaij"
+    },
+    {
+      "id": "hmn_0042",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة",
+      "target": "lub lim"
+    },
+    {
+      "id": "hmn_0043",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مبشرة",
+      "target": "lub tshuab txhuam"
+    },
+    {
+      "id": "hmn_0044",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مغرفة",
+      "target": "lub diav loj"
+    },
+    {
+      "id": "hmn_0045",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة تقليب",
+      "target": "lub diav npleem"
+    },
+    {
+      "id": "hmn_0046",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقشرة",
+      "target": "lub tshuab tev tawv"
+    },
+    {
+      "id": "hmn_0047",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مئزر مطبخ",
+      "target": "lub tsho ua noj"
+    },
+    {
+      "id": "hmn_0048",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منديل طعام",
+      "target": "daim ntaub so ncauj"
+    },
+    {
+      "id": "hmn_0049",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق ماء",
+      "target": "lub raj dej"
+    },
+    {
+      "id": "hmn_0050",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "غطاء القدر",
+      "target": "lub hau npog"
+    },
+    {
+      "id": "hmn_0051",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خزانة مطبخ",
+      "target": "lub txee tais diav"
+    },
+    {
+      "id": "hmn_0052",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خفاقة يدوية",
+      "target": "lub tshuab ntaus qe"
+    },
+    {
+      "id": "hmn_0053",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوبك عجين",
+      "target": "lub ntoo dov mov"
+    },
+    {
+      "id": "hmn_0054",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة معكرونة",
+      "target": "lub lim dej"
+    },
+    {
+      "id": "hmn_0055",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملاقط طعام",
+      "target": "lub txiab tuav zaub mov"
+    },
+    {
+      "id": "hmn_0056",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فتاحة علب",
+      "target": "lub tshuab qhib kaus poom"
+    },
+    {
+      "id": "hmn_0057",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مخزن المؤن",
+      "target": "lub tsev khaws zaub mov"
+    },
+    {
+      "id": "hmn_0102",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "غرفة معيشة",
+      "target": "chav tos qhua"
+    },
+    {
+      "id": "hmn_0103",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "أريكة",
+      "target": "lub rooj zaum ntev"
+    },
+    {
+      "id": "hmn_0104",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي",
+      "target": "lub rooj zaum"
+    },
+    {
+      "id": "hmn_0105",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة",
+      "target": "lub rooj"
+    },
+    {
+      "id": "hmn_0106",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "سجادة",
+      "target": "daim ntaub pua plag"
+    },
+    {
+      "id": "hmn_0107",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستارة",
+      "target": "daim ntaub thaiv"
+    },
+    {
+      "id": "hmn_0108",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "باب",
+      "target": "lub qhov rooj"
+    },
+    {
+      "id": "hmn_0109",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "نافذة",
+      "target": "lub qhov rais"
+    },
+    {
+      "id": "hmn_0110",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "جدار",
+      "target": "phab ntsa"
+    },
+    {
+      "id": "hmn_0111",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "أرضية",
+      "target": "pem teb"
+    },
+    {
+      "id": "hmn_0112",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "سقف",
+      "target": "qab nthab"
+    },
+    {
+      "id": "hmn_0113",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "رف",
+      "target": "lub txee"
+    },
+    {
+      "id": "hmn_0114",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ساعة حائط",
+      "target": "lub moos phab ntsa"
+    },
+    {
+      "id": "hmn_0115",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مفتاح",
+      "target": "tus yuam sij"
+    },
+    {
+      "id": "hmn_0116",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي بذراعين",
+      "target": "lub rooj zaum muaj npab"
+    },
+    {
+      "id": "hmn_0117",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة قهوة",
+      "target": "lub rooj kas fes"
+    },
+    {
+      "id": "hmn_0118",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مكتبة كتب",
+      "target": "lub txee ntawv"
+    },
+    {
+      "id": "hmn_0119",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "بساط صغير",
+      "target": "daim ntaub pua plag me"
+    },
+    {
+      "id": "hmn_0120",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "وسادة أريكة",
+      "target": "lub hauv ncoo zaum"
+    },
+    {
+      "id": "hmn_0121",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممر",
+      "target": "txoj kev"
+    },
+    {
+      "id": "hmn_0122",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "درج المنزل",
+      "target": "ntaiv"
+    },
+    {
+      "id": "hmn_0123",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "شرفة",
+      "target": "tsev nraub qaum"
+    },
+    {
+      "id": "hmn_0124",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مقبض الباب",
+      "target": "qhov rooj tuav"
+    },
+    {
+      "id": "hmn_0125",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "قفل",
+      "target": "xauv"
+    },
+    {
+      "id": "hmn_0126",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ثريا",
+      "target": "teeb dai"
+    },
+    {
+      "id": "hmn_0127",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مسند قدمين",
+      "target": "rooj zaum taw"
+    },
+    {
+      "id": "hmn_0128",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستائر شرائح",
+      "target": "qhov rais ntaub"
+    },
+    {
+      "id": "hmn_0295",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رأس",
+      "target": "hauv paus"
+    },
+    {
+      "id": "hmn_0296",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وجه",
+      "target": "ntsej muag"
+    },
+    {
+      "id": "hmn_0297",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "عين",
+      "target": "qhov muag"
+    },
+    {
+      "id": "hmn_0298",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أذن",
+      "target": "pob ntseg"
+    },
+    {
+      "id": "hmn_0299",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أنف",
+      "target": "qhov ntswg"
+    },
+    {
+      "id": "hmn_0300",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فم",
+      "target": "qhov ncauj"
+    },
+    {
+      "id": "hmn_0301",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سن",
+      "target": "hniav"
+    },
+    {
+      "id": "hmn_0302",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "شعر",
+      "target": "plaub hau"
+    },
+    {
+      "id": "hmn_0303",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يد",
+      "target": "tes"
+    },
+    {
+      "id": "hmn_0304",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "إصبع",
+      "target": "ntiv tes"
+    },
+    {
+      "id": "hmn_0305",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ذراع",
+      "target": "txhais npab"
+    },
+    {
+      "id": "hmn_0306",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ساق",
+      "target": "txhais ceg"
+    },
+    {
+      "id": "hmn_0307",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قدم",
+      "target": "taw"
+    },
+    {
+      "id": "hmn_0308",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قلب",
+      "target": "siab"
+    },
+    {
+      "id": "hmn_0309",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صحة",
+      "target": "kev noj qab haus huv"
+    },
+    {
+      "id": "hmn_0310",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "دواء",
+      "target": "tshuaj"
+    },
+    {
+      "id": "hmn_0311",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رقبة",
+      "target": "caj dab"
+    },
+    {
+      "id": "hmn_0312",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كتف",
+      "target": "xub pwg"
+    },
+    {
+      "id": "hmn_0313",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ظهر",
+      "target": "nraub qaum"
+    },
+    {
+      "id": "hmn_0314",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ركبة",
+      "target": "lub hauv caug"
+    },
+    {
+      "id": "hmn_0315",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معدة",
+      "target": "plab"
+    },
+    {
+      "id": "hmn_0316",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "لسان",
+      "target": "lus"
+    },
+    {
+      "id": "hmn_0317",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "جبين",
+      "target": "hauv pliaj"
+    },
+    {
+      "id": "hmn_0318",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كوع",
+      "target": "lub luj tshib"
+    },
+    {
+      "id": "hmn_0319",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معصم",
+      "target": "dab teg"
+    },
+    {
+      "id": "hmn_0320",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كاحل",
+      "target": "pob taws"
+    },
+    {
+      "id": "hmn_0322",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سعال",
+      "target": "hnoos"
+    },
+    {
+      "id": "hmn_0323",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صداع",
+      "target": "mob taub hau"
+    },
+    {
+      "id": "hmn_0324",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ضمادة",
+      "target": "daim ntaub qhwv"
+    },
+    {
+      "id": "hmn_0325",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فيتامين",
+      "target": "vitamin"
+    },
+    {
+      "id": "hmn_0326",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مناعة",
+      "target": "kev tiv thaiv"
+    },
+    {
+      "id": "hmn_0281",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قفازات",
+      "target": "hnab tes"
+    },
+    {
+      "id": "hmn_0282",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء رياضي",
+      "target": "khau taw"
+    },
+    {
+      "id": "hmn_0283",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء طويل",
+      "target": "khau lo"
+    },
+    {
+      "id": "hmn_0284",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "صندل",
+      "target": "khau nplai"
+    },
+    {
+      "id": "hmn_0285",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "خف منزلي",
+      "target": "khau tsev"
+    },
+    {
+      "id": "hmn_0286",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بدلة رسمية",
+      "target": "tsho tsho"
+    },
+    {
+      "id": "hmn_0287",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ربطة عنق",
+      "target": "hlua khi caj dab"
+    },
+    {
+      "id": "hmn_0288",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس نوم",
+      "target": "tsho pw"
+    },
+    {
+      "id": "hmn_0289",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جيب",
+      "target": "hnab tshos"
+    },
+    {
+      "id": "hmn_0290",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "زر",
+      "target": "khawm"
+    },
+    {
+      "id": "hmn_0291",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سحاب",
+      "target": "zib"
+    },
+    {
+      "id": "hmn_0292",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ياقة",
+      "target": "caj dab tsho"
+    },
+    {
+      "id": "hmn_0293",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كم القميص",
+      "target": "tes tsho"
+    },
+    {
+      "id": "hmn_0294",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "مظلة مطر",
+      "target": "kaus mom"
+    },
+    {
+      "id": "hmn_0664",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قميص",
+      "target": "tsho"
+    },
+    {
+      "id": "hmn_0665",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بنطال",
+      "target": "ris"
+    },
+    {
+      "id": "hmn_0666",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء",
+      "target": "khau"
+    },
+    {
+      "id": "hmn_0667",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جورب",
+      "target": "moos"
+    },
+    {
+      "id": "hmn_0668",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف",
+      "target": "tsho loj"
+    },
+    {
+      "id": "hmn_0669",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سترة",
+      "target": "tsho tswv"
+    },
+    {
+      "id": "hmn_0670",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قبعة",
+      "target": "mom"
+    },
+    {
+      "id": "hmn_0671",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "فستان",
+      "target": "tiab"
+    },
+    {
+      "id": "hmn_0672",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "تنورة",
+      "target": "tiab luv"
+    },
+    {
+      "id": "hmn_0673",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حزام",
+      "target": "siv"
+    },
+    {
+      "id": "hmn_0674",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حقيبة",
+      "target": "hnab"
+    },
+    {
+      "id": "hmn_0675",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "نظارات",
+      "target": "tsom iav"
+    },
+    {
+      "id": "hmn_0676",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كنزة صوفية",
+      "target": "tsho plaub"
+    },
+    {
+      "id": "hmn_0677",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "وشاح",
+      "target": "phuab"
+    },
+    {
+      "id": "hmn_0327",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عائلة",
+      "target": "tsev neeg"
+    },
+    {
+      "id": "hmn_0328",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أب",
+      "target": "txiv"
+    },
+    {
+      "id": "hmn_0329",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أم",
+      "target": "niam"
+    },
+    {
+      "id": "hmn_0330",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخ",
+      "target": "kwv tij"
+    },
+    {
+      "id": "hmn_0331",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخت",
+      "target": "muam"
+    },
+    {
+      "id": "hmn_0332",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن",
+      "target": "tub"
+    },
+    {
+      "id": "hmn_0333",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابنة",
+      "target": "ntxhais"
+    },
+    {
+      "id": "hmn_0334",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جد",
+      "target": "yawm txiv"
+    },
+    {
+      "id": "hmn_0335",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جدة",
+      "target": "niam tais"
+    },
+    {
+      "id": "hmn_0336",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صديق",
+      "target": "phooj ywg"
+    },
+    {
+      "id": "hmn_0337",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "طفل",
+      "target": "me nyuam"
+    },
+    {
+      "id": "hmn_0338",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "سعيد",
+      "target": "zoo siab"
+    },
+    {
+      "id": "hmn_0339",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "لطيف",
+      "target": "siab zoo"
+    },
+    {
+      "id": "hmn_0340",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "قوي",
+      "target": "muaj zog"
+    },
+    {
+      "id": "hmn_0341",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ذكي",
+      "target": "txawj ntse"
+    },
+    {
+      "id": "hmn_0342",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "هادئ",
+      "target": "nyob ntsiag to"
+    },
+    {
+      "id": "hmn_0343",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عم أو خال",
+      "target": "yawm yij"
+    },
+    {
+      "id": "hmn_0344",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عمة أو خالة",
+      "target": "niam ntxawm"
+    },
+    {
+      "id": "hmn_0345",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن العم",
+      "target": "kwv tij neej tsa"
+    },
+    {
+      "id": "hmn_0346",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جار",
+      "target": "neeg nyob ze"
+    },
+    {
+      "id": "hmn_0347",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صادق",
+      "target": "ncaj ncees"
+    },
+    {
+      "id": "hmn_0348",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "شجاع",
+      "target": "siab tawv"
+    },
+    {
+      "id": "hmn_0349",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صبور",
+      "target": "siab ntev"
+    },
+    {
+      "id": "hmn_0350",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مهذب",
+      "target": "paub cai"
+    },
+    {
+      "id": "hmn_0351",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "نشيط",
+      "target": "ua hauj lwm"
+    },
+    {
+      "id": "hmn_0352",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متعاون",
+      "target": "pab tau"
+    },
+    {
+      "id": "hmn_0353",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ممتن",
+      "target": "ua tsaug"
+    },
+    {
+      "id": "hmn_0355",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "كريم",
+      "target": "siab dav"
+    },
+    {
+      "id": "hmn_0356",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متواضع",
+      "target": "txo hwj chim"
+    },
+    {
+      "id": "hmn_0358",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مسؤول",
+      "target": "muaj lub luag hauj lwm"
+    },
+    {
+      "id": "hmn_0359",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "فضولي للعلم",
+      "target": "xav paub"
+    },
+    {
+      "id": "hmn_0360",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مبدع",
+      "target": "muaj tswv yim"
+    },
+    {
+      "id": "hmn_0213",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "ماء",
+      "target": "dej"
+    },
+    {
+      "id": "hmn_0214",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "خبز",
+      "target": "mov ci"
+    },
+    {
+      "id": "hmn_0215",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حليب",
+      "target": "mis"
+    },
+    {
+      "id": "hmn_0216",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "جبن",
+      "target": "cheese"
+    },
+    {
+      "id": "hmn_0218",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبدة",
+      "target": "roj"
+    },
+    {
+      "id": "hmn_0219",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عسل",
+      "target": "zib ntab"
+    },
+    {
+      "id": "hmn_0221",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "قهوة",
+      "target": "kas fes"
+    },
+    {
+      "id": "hmn_0222",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عصير",
+      "target": "kua txiv"
+    },
+    {
+      "id": "hmn_0223",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "دجاج",
+      "target": "qaib"
+    },
+    {
+      "id": "hmn_0225",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم بقر",
+      "target": "nyuj"
+    },
+    {
+      "id": "hmn_0226",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء",
+      "target": "kua zaub"
+    },
+    {
+      "id": "hmn_0227",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سلطة",
+      "target": "zaub ntsuab"
+    },
+    {
+      "id": "hmn_0228",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "كعكة",
+      "target": "khoom qab zib"
+    },
+    {
+      "id": "hmn_0229",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبادي",
+      "target": "mis qaub"
+    },
+    {
+      "id": "hmn_0230",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مربى",
+      "target": "kua txiv ntoo"
+    },
+    {
+      "id": "hmn_0231",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "معكرونة",
+      "target": "mees"
+    },
+    {
+      "id": "hmn_0232",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شطيرة",
+      "target": "mov ci nrog nqaij"
+    },
+    {
+      "id": "hmn_0233",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بسكويت",
+      "target": "biscuit"
+    },
+    {
+      "id": "hmn_0234",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مثلجات",
+      "target": "dej khov"
+    },
+    {
+      "id": "hmn_0235",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم ضأن",
+      "target": "yaj"
+    },
+    {
+      "id": "hmn_0236",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطيرة",
+      "target": "mov ci qab zib"
+    },
+    {
+      "id": "hmn_0237",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطور",
+      "target": "noj tshais"
+    },
+    {
+      "id": "hmn_0238",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "غداء",
+      "target": "noj su"
+    },
+    {
+      "id": "hmn_0239",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عشاء",
+      "target": "noj hmo"
+    },
+    {
+      "id": "hmn_0240",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "وجبة خفيفة",
+      "target": "khoom noj txom ncauj"
+    },
+    {
+      "id": "hmn_0678",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بيضة",
+      "target": "qe"
+    },
+    {
+      "id": "hmn_0679",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سمك",
+      "target": "ntses"
+    },
+    {
+      "id": "hmn_0680",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء مرق",
+      "target": "kua ntses"
+    },
+    {
+      "id": "hmn_0681",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عجينة",
+      "target": "hmoov"
+    },
+    {
+      "id": "hmn_0181",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تفاحة",
+      "target": "txiv apple"
+    },
+    {
+      "id": "hmn_0182",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "موزة",
+      "target": "txiv tsawb"
+    },
+    {
+      "id": "hmn_0183",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "عنب",
+      "target": "txiv hmab"
+    },
+    {
+      "id": "hmn_0184",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطيخ",
+      "target": "txiv moj"
+    },
+    {
+      "id": "hmn_0185",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فراولة",
+      "target": "txiv strawberry"
+    },
+    {
+      "id": "hmn_0186",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ليمون",
+      "target": "txiv qaub"
+    },
+    {
+      "id": "hmn_0187",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "طماطم",
+      "target": "txiv lws suav"
+    },
+    {
+      "id": "hmn_0188",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطاطس",
+      "target": "qos yaj ywm"
+    },
+    {
+      "id": "hmn_0189",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "جزر",
+      "target": "kaus ntxwv"
+    },
+    {
+      "id": "hmn_0190",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بصل",
+      "target": "dos"
+    },
+    {
+      "id": "hmn_0191",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خيار",
+      "target": "dib"
+    },
+    {
+      "id": "hmn_0192",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ثوم",
+      "target": "qej"
+    },
+    {
+      "id": "hmn_0193",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خس",
+      "target": "zaub xas lav"
+    },
+    {
+      "id": "hmn_0194",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ذرة",
+      "target": "kws"
+    },
+    {
+      "id": "hmn_0195",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كمثرى",
+      "target": "txiv pear"
+    },
+    {
+      "id": "hmn_0196",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خوخ",
+      "target": "txiv duaj"
+    },
+    {
+      "id": "hmn_0197",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مانجو",
+      "target": "txiv mango"
+    },
+    {
+      "id": "hmn_0198",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "أناناس",
+      "target": "txiv tsawb ntoo"
+    },
+    {
+      "id": "hmn_0199",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرز",
+      "target": "txiv cherry"
+    },
+    {
+      "id": "hmn_0200",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مشمش",
+      "target": "txiv apricot"
+    },
+    {
+      "id": "hmn_0202",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "رمان",
+      "target": "txiv ntiv"
+    },
+    {
+      "id": "hmn_0204",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فلفل حلو",
+      "target": "kua txob ntsuab"
+    },
+    {
+      "id": "hmn_0205",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "سبانخ",
+      "target": "zaub paj"
+    },
+    {
+      "id": "hmn_0206",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ملفوف",
+      "target": "zaub qhwv"
+    },
+    {
+      "id": "hmn_0208",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كوسا",
+      "target": "kua taub dag"
+    },
+    {
+      "id": "hmn_0210",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "قرنبيط",
+      "target": "zaub paj dawb"
+    },
+    {
+      "id": "hmn_0211",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فجل",
+      "target": "taub dag"
+    },
+    {
+      "id": "hmn_0212",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرفس",
+      "target": "zaub txhwb"
+    },
+    {
+      "id": "hmn_0682",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "أرز",
+      "target": "mov"
+    },
+    {
+      "id": "hmn_0683",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ملح",
+      "target": "ntsev"
+    },
+    {
+      "id": "hmn_0684",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سكر",
+      "target": "piam"
+    },
+    {
+      "id": "hmn_0685",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "دقيق",
+      "target": "hmoov nplej"
+    },
+    {
+      "id": "hmn_0686",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فلفل أسود",
+      "target": "kua txob"
+    },
+    {
+      "id": "hmn_0687",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قمح",
+      "target": "nplej"
+    },
+    {
+      "id": "hmn_0688",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فاصوليا",
+      "target": "taub"
+    },
+    {
+      "id": "hmn_0689",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "عدس",
+      "target": "taum"
+    },
+    {
+      "id": "hmn_0690",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حمص",
+      "target": "taum npleg"
+    },
+    {
+      "id": "hmn_0691",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شوفان",
+      "target": "zov"
+    },
+    {
+      "id": "hmn_0692",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شعير",
+      "target": "nplej tuam"
+    },
+    {
+      "id": "hmn_0693",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرفة",
+      "target": "ntoo tsis"
+    },
+    {
+      "id": "hmn_0694",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كمون",
+      "target": "cumin"
+    },
+    {
+      "id": "hmn_0696",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زعتر",
+      "target": "zaub"
+    },
+    {
+      "id": "hmn_0697",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زنجبيل",
+      "target": "qhiav"
+    },
+    {
+      "id": "hmn_0698",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سمسم",
+      "target": "tshaus"
+    },
+    {
+      "id": "hmn_0699",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "لوز",
+      "target": "txiv ntoo"
+    },
+    {
+      "id": "hmn_0700",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "جوز",
+      "target": "txiv ntuj"
+    },
+    {
+      "id": "hmn_0701",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كركم",
+      "target": "turmeric"
+    },
+    {
+      "id": "hmn_0702",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "هيل",
+      "target": "cardamom"
+    },
+    {
+      "id": "hmn_0703",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرنفل",
+      "target": "clove"
+    },
+    {
+      "id": "hmn_0704",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كزبرة",
+      "target": "coriander"
+    },
+    {
+      "id": "hmn_0705",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "بقدونس",
+      "target": "parsley"
+    },
+    {
+      "id": "hmn_0451",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقرأ",
+      "target": "nyeem"
+    },
+    {
+      "id": "hmn_0453",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتعلم",
+      "target": "kawm"
+    },
+    {
+      "id": "hmn_0454",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يدرس",
+      "target": "kawm ntawv"
+    },
+    {
+      "id": "hmn_0455",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسمع",
+      "target": "mloog"
+    },
+    {
+      "id": "hmn_0456",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتحدث",
+      "target": "hais lus"
+    },
+    {
+      "id": "hmn_0457",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يرى",
+      "target": "pom"
+    },
+    {
+      "id": "hmn_0458",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يذهب",
+      "target": "mus"
+    },
+    {
+      "id": "hmn_0459",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأتي",
+      "target": "los"
+    },
+    {
+      "id": "hmn_0460",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأكل",
+      "target": "noj"
+    },
+    {
+      "id": "hmn_0461",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرب",
+      "target": "haus"
+    },
+    {
+      "id": "hmn_0462",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينام",
+      "target": "pw"
+    },
+    {
+      "id": "hmn_0463",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعمل",
+      "target": "ua haujlwm"
+    },
+    {
+      "id": "hmn_0464",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يلعب",
+      "target": "ua si"
+    },
+    {
+      "id": "hmn_0465",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يساعد",
+      "target": "pab"
+    },
+    {
+      "id": "hmn_0466",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعرف",
+      "target": "paub"
+    },
+    {
+      "id": "hmn_0467",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفكر",
+      "target": "xav"
+    },
+    {
+      "id": "hmn_0468",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفتح",
+      "target": "qhib"
+    },
+    {
+      "id": "hmn_0469",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يغلق",
+      "target": "kaw"
+    },
+    {
+      "id": "hmn_0470",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفهم",
+      "target": "to taub"
+    },
+    {
+      "id": "hmn_0472",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينسى",
+      "target": "tsis nco qab"
+    },
+    {
+      "id": "hmn_0473",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرح",
+      "target": "piav"
+    },
+    {
+      "id": "hmn_0474",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسأل",
+      "target": "nug"
+    },
+    {
+      "id": "hmn_0475",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يجيب",
+      "target": "teb"
+    },
+    {
+      "id": "hmn_0476",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحاول",
+      "target": "sim"
+    },
+    {
+      "id": "hmn_0477",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبدأ",
+      "target": "pib"
+    },
+    {
+      "id": "hmn_0478",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينهي",
+      "target": "ua kom tiav"
+    },
+    {
+      "id": "hmn_0480",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يختار",
+      "target": "xaiv"
+    },
+    {
+      "id": "hmn_0481",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحلل",
+      "target": "tshawb"
+    },
+    {
+      "id": "hmn_0482",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقارن",
+      "target": "muab piv"
+    },
+    {
+      "id": "hmn_0483",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينظم",
+      "target": "teeb tsa"
+    },
+    {
+      "id": "hmn_0484",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحسن",
+      "target": "txhim kho"
+    },
+    {
+      "id": "hmn_0485",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتشف",
+      "target": "nrhiav tau"
+    },
+    {
+      "id": "hmn_0706",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتب",
+      "target": "sau"
+    },
+    {
+      "id": "hmn_0707",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتذكر",
+      "target": "nco"
+    },
+    {
+      "id": "hmn_0708",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبني",
+      "target": "tsim"
+    },
+    {
+      "id": "hmn_0486",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنا",
+      "target": "kuv"
+    },
+    {
+      "id": "hmn_0487",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنت",
+      "target": "koj"
+    },
+    {
+      "id": "hmn_0488",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "نحن",
+      "target": "peb"
+    },
+    {
+      "id": "hmn_0491",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هم",
+      "target": "lawv"
+    },
+    {
+      "id": "hmn_0492",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هنا",
+      "target": "ntawm no"
+    },
+    {
+      "id": "hmn_0493",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هناك",
+      "target": "ntawm ntawd"
+    },
+    {
+      "id": "hmn_0494",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "الآن",
+      "target": "tam sim no"
+    },
+    {
+      "id": "hmn_0495",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "دائماً",
+      "target": "ib txwm"
+    },
+    {
+      "id": "hmn_0496",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أبداً",
+      "target": "yeej tsis"
+    },
+    {
+      "id": "hmn_0498",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "و",
+      "target": "thiab"
+    },
+    {
+      "id": "hmn_0499",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أو",
+      "target": "los yog"
+    },
+    {
+      "id": "hmn_0500",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لكن",
+      "target": "tab sis"
+    },
+    {
+      "id": "hmn_0501",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأن",
+      "target": "vim"
+    },
+    {
+      "id": "hmn_0502",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "في",
+      "target": "hauv"
+    },
+    {
+      "id": "hmn_0503",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "على",
+      "target": "saum"
+    },
+    {
+      "id": "hmn_0504",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "تحت",
+      "target": "hauv qab"
+    },
+    {
+      "id": "hmn_0505",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بين",
+      "target": "nruab nrab"
+    },
+    {
+      "id": "hmn_0506",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "قبل",
+      "target": "ua ntej"
+    },
+    {
+      "id": "hmn_0507",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بعد",
+      "target": "tom qab"
+    },
+    {
+      "id": "hmn_0508",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "خلال",
+      "target": "thaum"
+    },
+    {
+      "id": "hmn_0509",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أحياناً",
+      "target": "tej zaum"
+    },
+    {
+      "id": "hmn_0510",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "غالباً",
+      "target": "feem ntau"
+    },
+    {
+      "id": "hmn_0511",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "سريعاً",
+      "target": "ceev"
+    },
+    {
+      "id": "hmn_0512",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ببطء",
+      "target": "maj mam"
+    },
+    {
+      "id": "hmn_0513",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ومع ذلك",
+      "target": "txawm li cas los"
+    },
+    {
+      "id": "hmn_0514",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لذلك",
+      "target": "yog li ntawd"
+    },
+    {
+      "id": "hmn_0515",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بينما",
+      "target": "thaum ntawd"
+    },
+    {
+      "id": "hmn_0709",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هو",
+      "target": "nws"
+    },
+    {
+      "id": "hmn_0711",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "معاً",
+      "target": "ua keeg"
+    },
+    {
+      "id": "hmn_0421",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صفر",
+      "target": "xoom"
+    },
+    {
+      "id": "hmn_0423",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عشرة",
+      "target": "kaum"
+    },
+    {
+      "id": "hmn_0425",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ألف",
+      "target": "txhiab"
+    },
+    {
+      "id": "hmn_0426",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "وقت",
+      "target": "sij hawm"
+    },
+    {
+      "id": "hmn_0427",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثانية",
+      "target": "vib nas this"
+    },
+    {
+      "id": "hmn_0428",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دقيقة",
+      "target": "feeb"
+    },
+    {
+      "id": "hmn_0429",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ساعة زمنية",
+      "target": "teev"
+    },
+    {
+      "id": "hmn_0430",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "يوم",
+      "target": "hnub"
+    },
+    {
+      "id": "hmn_0431",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أسبوع",
+      "target": "lub lim tiam"
+    },
+    {
+      "id": "hmn_0433",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سنة",
+      "target": "xyoo"
+    },
+    {
+      "id": "hmn_0434",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صباح",
+      "target": "sawv ntxov"
+    },
+    {
+      "id": "hmn_0435",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مساء",
+      "target": "tav su"
+    },
+    {
+      "id": "hmn_0436",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ليل",
+      "target": "hmo ntuj"
+    },
+    {
+      "id": "hmn_0437",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اليوم",
+      "target": "hnub no"
+    },
+    {
+      "id": "hmn_0438",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "غداً",
+      "target": "tag kis"
+    },
+    {
+      "id": "hmn_0439",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أمس",
+      "target": "nag hmo"
+    },
+    {
+      "id": "hmn_0441",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "منتصف الليل",
+      "target": "ib hmoob"
+    },
+    {
+      "id": "hmn_0442",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تقويم",
+      "target": "daim ntawv qhia hnub"
+    },
+    {
+      "id": "hmn_0443",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "جدول مواعيد",
+      "target": "lub sijhawm"
+    },
+    {
+      "id": "hmn_0444",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الربيع",
+      "target": "lub caij nplooj ntoos hlav"
+    },
+    {
+      "id": "hmn_0445",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الصيف",
+      "target": "lub caij ntuj sov"
+    },
+    {
+      "id": "hmn_0446",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الخريف",
+      "target": "lub caij nplooj zeeg"
+    },
+    {
+      "id": "hmn_0447",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الشتاء",
+      "target": "lub caij ntuj no"
+    },
+    {
+      "id": "hmn_0448",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عقد زمني",
+      "target": "kaum xyoo"
+    },
+    {
+      "id": "hmn_0449",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "قرن زمني",
+      "target": "ib puas xyoo"
+    },
+    {
+      "id": "hmn_0450",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "موعد نهائي",
+      "target": "hnub kawg"
+    },
+    {
+      "id": "hmn_0712",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "واحد",
+      "target": "ib"
+    },
+    {
+      "id": "hmn_0713",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مئة",
+      "target": "pua"
+    },
+    {
+      "id": "hmn_0714",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "شهر",
+      "target": "hli"
+    },
+    {
+      "id": "hmn_0391",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب",
+      "target": "lub computer"
+    },
+    {
+      "id": "hmn_0392",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "هاتف",
+      "target": "xov tooj"
+    },
+    {
+      "id": "hmn_0393",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاشة",
+      "target": "lub npo"
+    },
+    {
+      "id": "hmn_0394",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "لوحة مفاتيح",
+      "target": "lub keyboard"
+    },
+    {
+      "id": "hmn_0395",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "فأرة حاسوب",
+      "target": "lub nas"
+    },
+    {
+      "id": "hmn_0396",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "إنترنت",
+      "target": "internet"
+    },
+    {
+      "id": "hmn_0398",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ورقة",
+      "target": "daim ntawv"
+    },
+    {
+      "id": "hmn_0399",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ملف",
+      "target": "cov ntaub ntawv"
+    },
+    {
+      "id": "hmn_0401",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بريد إلكتروني",
+      "target": "email"
+    },
+    {
+      "id": "hmn_0403",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاحن",
+      "target": "lub tshuab them roj"
+    },
+    {
+      "id": "hmn_0404",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب محمول",
+      "target": "laptop"
+    },
+    {
+      "id": "hmn_0405",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "جهاز لوحي",
+      "target": "tablet"
+    },
+    {
+      "id": "hmn_0406",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "طابعة",
+      "target": "tshuab luam ntawv"
+    },
+    {
+      "id": "hmn_0407",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مجلد",
+      "target": "phau ntawv"
+    },
+    {
+      "id": "hmn_0408",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كلمة مرور",
+      "target": "lo lus zais"
+    },
+    {
+      "id": "hmn_0409",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "موقع إلكتروني",
+      "target": "lub vev xaib"
+    },
+    {
+      "id": "hmn_0410",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تطبيق",
+      "target": "daim ntawv thov"
+    },
+    {
+      "id": "hmn_0411",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "سماعات رأس",
+      "target": "lub mloog pob ntseg"
+    },
+    {
+      "id": "hmn_0412",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكبر صوت",
+      "target": "tus hais lus"
+    },
+    {
+      "id": "hmn_0413",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كاميرا",
+      "target": "lub koob yees duab"
+    },
+    {
+      "id": "hmn_0414",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "دباسة",
+      "target": "tshuab khi ntawv"
+    },
+    {
+      "id": "hmn_0415",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مشبك ورق",
+      "target": "hlau khi ntawv"
+    },
+    {
+      "id": "hmn_0416",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "برمجيات",
+      "target": "software"
+    },
+    {
+      "id": "hmn_0417",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "عتاد حاسوب",
+      "target": "hardware"
+    },
+    {
+      "id": "hmn_0418",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "قاعدة بيانات",
+      "target": "chaw khaws ntaub ntawv"
+    },
+    {
+      "id": "hmn_0419",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "نسخة احتياطية",
+      "target": "backup"
+    },
+    {
+      "id": "hmn_0420",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تحديث",
+      "target": "hloov tshiab"
+    },
+    {
+      "id": "hmn_0715",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بطارية",
+      "target": "roj tsab"
+    },
+    {
+      "id": "hmn_0516",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مرحباً",
+      "target": "nyob zoo"
+    },
+    {
+      "id": "hmn_0517",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "صباح الخير",
+      "target": "nyob zoo sawv ntxov"
+    },
+    {
+      "id": "hmn_0518",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مساء الخير",
+      "target": "nyob zoo tsaus ntuj"
+    },
+    {
+      "id": "hmn_0519",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تصبح على خير",
+      "target": "pw tsaug zog"
+    },
+    {
+      "id": "hmn_0520",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "من فضلك",
+      "target": "thov"
+    },
+    {
+      "id": "hmn_0522",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عفواً",
+      "target": "tsis ua li cas"
+    },
+    {
+      "id": "hmn_0523",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لو سمحت",
+      "target": "thov txim"
+    },
+    {
+      "id": "hmn_0524",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا آسف",
+      "target": "kuv thov txim"
+    },
+    {
+      "id": "hmn_0525",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "إلى اللقاء",
+      "target": "sib ntsib dua"
+    },
+    {
+      "id": "hmn_0526",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "نعم",
+      "target": "yog"
+    },
+    {
+      "id": "hmn_0527",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا",
+      "target": "tsis yog"
+    },
+    {
+      "id": "hmn_0528",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "كيف حالك",
+      "target": "koj nyob li cas"
+    },
+    {
+      "id": "hmn_0529",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا بخير",
+      "target": "kuv nyob zoo"
+    },
+    {
+      "id": "hmn_0530",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تشرفت بلقائك",
+      "target": "zoo siab tau ntsib koj"
+    },
+    {
+      "id": "hmn_0531",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أراك لاحقاً",
+      "target": "mam sib ntsib dua"
+    },
+    {
+      "id": "hmn_0532",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "اعتن بنفسك",
+      "target": "saib xyuas koj tus kheej"
+    },
+    {
+      "id": "hmn_0534",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالتأكيد",
+      "target": "yeej yog li ntawd"
+    },
+    {
+      "id": "hmn_0535",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عمل رائع",
+      "target": "ua tau zoo heev"
+    },
+    {
+      "id": "hmn_0536",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أقدر مساعدتك",
+      "target": "kuv txaus siab rau koj txoj kev pab"
+    },
+    {
+      "id": "hmn_0537",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك المساعدة",
+      "target": "koj puas pab tau kuv"
+    },
+    {
+      "id": "hmn_0538",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "يوم سعيد لك",
+      "target": "muaj ib hnub zoo"
+    },
+    {
+      "id": "hmn_0539",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أتمنى لك التوفيق",
+      "target": "thov kom koj ua tau zoo"
+    },
+    {
+      "id": "hmn_0540",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أشكرك جزيلاً",
+      "target": "ua tsaug ntau"
+    },
+    {
+      "id": "hmn_0361",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مدرسة",
+      "target": "tsev kawm ntawv"
+    },
+    {
+      "id": "hmn_0363",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "دفتر",
+      "target": "phau ntawv sau"
+    },
+    {
+      "id": "hmn_0364",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم حبر",
+      "target": "cwj mem"
+    },
+    {
+      "id": "hmn_0365",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم رصاص",
+      "target": "cwj mem xaum"
+    },
+    {
+      "id": "hmn_0366",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "ممحاة",
+      "target": "rab lwv"
+    },
+    {
+      "id": "hmn_0367",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مسطرة",
+      "target": "rab ntsuas"
+    },
+    {
+      "id": "hmn_0368",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "حقيبة ظهر",
+      "target": "hnab ev ntawv"
+    },
+    {
+      "id": "hmn_0369",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "فصل دراسي",
+      "target": "chav kawm"
+    },
+    {
+      "id": "hmn_0370",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "معلم",
+      "target": "tus xib fwb"
+    },
+    {
+      "id": "hmn_0371",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "طالب",
+      "target": "tus tub kawm"
+    },
+    {
+      "id": "hmn_0372",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درس",
+      "target": "zaj kawm"
+    },
+    {
+      "id": "hmn_0373",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "واجب منزلي",
+      "target": "hauj lwm tsev"
+    },
+    {
+      "id": "hmn_0374",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "امتحان",
+      "target": "kev xeem"
+    },
+    {
+      "id": "hmn_0375",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مكتبة",
+      "target": "tsev qiv ntawv"
+    },
+    {
+      "id": "hmn_0376",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "جامعة",
+      "target": "tsev kawm ntawv qib siab"
+    },
+    {
+      "id": "hmn_0377",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "سبورة",
+      "target": "lub rooj tsav"
+    },
+    {
+      "id": "hmn_0378",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مبراة",
+      "target": "rab tsuav cwj mem"
+    },
+    {
+      "id": "hmn_0379",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مقص ورق",
+      "target": "rab txiab"
+    },
+    {
+      "id": "hmn_0380",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صمغ",
+      "target": "kua nplaum"
+    },
+    {
+      "id": "hmn_0381",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قاموس",
+      "target": "phau ntawv txhais lus"
+    },
+    {
+      "id": "hmn_0382",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صفحة",
+      "target": "nplooj ntawv"
+    },
+    {
+      "id": "hmn_0383",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مادة دراسية",
+      "target": "yam kawm"
+    },
+    {
+      "id": "hmn_0384",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درجة علمية",
+      "target": "qib"
+    },
+    {
+      "id": "hmn_0385",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "شهادة",
+      "target": "daim ntawv pov thawj"
+    },
+    {
+      "id": "hmn_0386",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مختبر",
+      "target": "chav kuaj"
+    },
+    {
+      "id": "hmn_0387",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "منهج دراسي",
+      "target": "txheej txheem kawm"
+    },
+    {
+      "id": "hmn_0388",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "محاضرة",
+      "target": "zaj qhia"
+    },
+    {
+      "id": "hmn_0389",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "بحث علمي",
+      "target": "kev tshawb fawb"
+    },
+    {
+      "id": "hmn_0390",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "تخرج",
+      "target": "kev kawm tiav"
+    },
+    {
+      "id": "hmn_0571",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "قطة",
+      "target": "miv"
+    },
+    {
+      "id": "hmn_0572",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "كلب",
+      "target": "dev"
+    },
+    {
+      "id": "hmn_0573",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "طائر",
+      "target": "noog"
+    },
+    {
+      "id": "hmn_0574",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حصان",
+      "target": "nees"
+    },
+    {
+      "id": "hmn_0577",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جمل",
+      "target": "luav ntxhuav"
+    },
+    {
+      "id": "hmn_0578",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أسد",
+      "target": "tsov ntxhuav"
+    },
+    {
+      "id": "hmn_0579",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فيل",
+      "target": "npej"
+    },
+    {
+      "id": "hmn_0580",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أرنب",
+      "target": "luav"
+    },
+    {
+      "id": "hmn_0582",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نحلة",
+      "target": "muv"
+    },
+    {
+      "id": "hmn_0583",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فراشة",
+      "target": "npauj npaim"
+    },
+    {
+      "id": "hmn_0584",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نبات",
+      "target": "nroj tsuag"
+    },
+    {
+      "id": "hmn_0585",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "ورقة شجر",
+      "target": "nplooj"
+    },
+    {
+      "id": "hmn_0586",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "زرافة",
+      "target": "tsiaj ntev caj dab"
+    },
+    {
+      "id": "hmn_0587",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غزال",
+      "target": "mos lwj"
+    },
+    {
+      "id": "hmn_0588",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "سلحفاة",
+      "target": "vaub kib"
+    },
+    {
+      "id": "hmn_0589",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "دلفين",
+      "target": "ntses taub hau"
+    },
+    {
+      "id": "hmn_0590",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حوت",
+      "target": "ntses loj"
+    },
+    {
+      "id": "hmn_0591",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نسر",
+      "target": "dav"
+    },
+    {
+      "id": "hmn_0592",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حمامة",
+      "target": "npauj"
+    },
+    {
+      "id": "hmn_0593",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نملة",
+      "target": "ntsaum"
+    },
+    {
+      "id": "hmn_0594",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بذرة",
+      "target": "noob"
+    },
+    {
+      "id": "hmn_0596",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غصن",
+      "target": "ceg"
+    },
+    {
+      "id": "hmn_0597",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطريق",
+      "target": "noog dej"
+    },
+    {
+      "id": "hmn_0598",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "صقر",
+      "target": "dav hlau"
+    },
+    {
+      "id": "hmn_0599",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نخلة",
+      "target": "ntoo xib"
+    },
+    {
+      "id": "hmn_0600",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "مرجان",
+      "target": "pob zeb hiav txwv"
+    },
+    {
+      "id": "hmn_0716",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطة",
+      "target": "kaj"
+    },
+    {
+      "id": "hmn_0631",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مدينة",
+      "target": "lub nroog"
+    },
+    {
+      "id": "hmn_0632",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قرية",
+      "target": "zog"
+    },
+    {
+      "id": "hmn_0633",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شارع",
+      "target": "kev"
+    },
+    {
+      "id": "hmn_0634",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "منزل",
+      "target": "tsev"
+    },
+    {
+      "id": "hmn_0635",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مبنى",
+      "target": "tsev loj"
+    },
+    {
+      "id": "hmn_0636",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مستشفى",
+      "target": "tsev kho mob"
+    },
+    {
+      "id": "hmn_0638",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متجر",
+      "target": "khw muag khoom"
+    },
+    {
+      "id": "hmn_0639",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حديقة عامة",
+      "target": "chaw ua si"
+    },
+    {
+      "id": "hmn_0640",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جسر",
+      "target": "choj"
+    },
+    {
+      "id": "hmn_0641",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يمين",
+      "target": "sab"
+    },
+    {
+      "id": "hmn_0642",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يسار",
+      "target": "sab laug"
+    },
+    {
+      "id": "hmn_0643",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شمال",
+      "target": "qaum teb"
+    },
+    {
+      "id": "hmn_0644",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جنوب",
+      "target": "qab teb"
+    },
+    {
+      "id": "hmn_0645",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شرق",
+      "target": "hnub tuaj"
+    },
+    {
+      "id": "hmn_0646",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "غرب",
+      "target": "hnub poob"
+    },
+    {
+      "id": "hmn_0647",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "صيدلية",
+      "target": "khw muag tshuaj"
+    },
+    {
+      "id": "hmn_0648",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مخبز",
+      "target": "khw ci mov"
+    },
+    {
+      "id": "hmn_0649",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مطعم",
+      "target": "tsev noj mov"
+    },
+    {
+      "id": "hmn_0650",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متحف",
+      "target": "tsev khaws khoom qub"
+    },
+    {
+      "id": "hmn_0651",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مكتب بريد",
+      "target": "chaw xa ntawv"
+    },
+    {
+      "id": "hmn_0652",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "رصيف مشاة",
+      "target": "kev taug kev"
+    },
+    {
+      "id": "hmn_0653",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "تقاطع طرق",
+      "target": "kev sib tshuam"
+    },
+    {
+      "id": "hmn_0654",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "إشارة مرور",
+      "target": "teeb liab"
+    },
+    {
+      "id": "hmn_0655",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "وسط المدينة",
+      "target": "nroog nruab nrab"
+    },
+    {
+      "id": "hmn_0656",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ميدان عام",
+      "target": "chaw sib sau"
+    },
+    {
+      "id": "hmn_0657",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "موقف سيارات",
+      "target": "chaw nres tsheb"
+    },
+    {
+      "id": "hmn_0659",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "نفق",
+      "target": "qhov tsua"
+    },
+    {
+      "id": "hmn_0660",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ممر مشاة",
+      "target": "chaw hla kev"
+    },
+    {
+      "id": "hmn_0717",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "سوق",
+      "target": "khwv"
+    },
+    {
+      "id": "hmn_0661",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب",
+      "target": "kws kho mob"
+    },
+    {
+      "id": "hmn_0662",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس",
+      "target": "kws tsim qauv"
+    },
+    {
+      "id": "hmn_0663",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ممرض",
+      "target": "kws saib xyuas mob"
+    },
+    {
+      "id": "hmn_0664",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مزارع",
+      "target": "neeg ua liaj ua teb"
+    },
+    {
+      "id": "hmn_0665",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طباخ",
+      "target": "kws ua mov"
+    },
+    {
+      "id": "hmn_0666",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طيار",
+      "target": "kws tsav dav hlau"
+    },
+    {
+      "id": "hmn_0667",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "نجار",
+      "target": "kws ntoo"
+    },
+    {
+      "id": "hmn_0668",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "خياط",
+      "target": "kws xaws khaub ncaws"
+    },
+    {
+      "id": "hmn_0669",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رياضة",
+      "target": "kev ua si"
+    },
+    {
+      "id": "hmn_0670",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة قدم",
+      "target": "npas ncaws"
+    },
+    {
+      "id": "hmn_0671",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباحة",
+      "target": "kev ua luam dej"
+    },
+    {
+      "id": "hmn_0672",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "جري",
+      "target": "kev khiav"
+    },
+    {
+      "id": "hmn_0673",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة سلة",
+      "target": "npas pob tawb"
+    },
+    {
+      "id": "hmn_0676",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مبرمج",
+      "target": "kws tsim software"
+    },
+    {
+      "id": "hmn_0677",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "عالم",
+      "target": "kws tshawb fawb"
+    },
+    {
+      "id": "hmn_0678",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "معماري",
+      "target": "kws tsim tsev"
+    },
+    {
+      "id": "hmn_0679",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب أسنان",
+      "target": "kws kho hniav"
+    },
+    {
+      "id": "hmn_0680",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كهربائي",
+      "target": "kws hluav taws xob"
+    },
+    {
+      "id": "hmn_0681",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباك",
+      "target": "tus kav dej"
+    },
+    {
+      "id": "hmn_0682",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مدرب رياضي",
+      "target": "tus qhia"
+    },
+    {
+      "id": "hmn_0683",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة طائرة",
+      "target": "pob tawb"
+    },
+    {
+      "id": "hmn_0684",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تنس",
+      "target": "tenis"
+    },
+    {
+      "id": "hmn_0685",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ركوب الدراجات",
+      "target": "tsheb kauj vab"
+    },
+    {
+      "id": "hmn_0686",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تسلق الجبال",
+      "target": "taug kev"
+    },
+    {
+      "id": "hmn_0687",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صيدلي",
+      "target": "tus kws tshuaj"
+    },
+    {
+      "id": "hmn_0688",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مترجم",
+      "target": "tus txhais lus"
+    },
+    {
+      "id": "hmn_0689",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رماية بالقوس",
+      "target": "tua xub"
+    },
+    {
+      "id": "hmn_0690",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ميدالية",
+      "target": "khoom plig"
+    },
+    {
+      "id": "hmn_0691",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خشب",
+      "target": "ntoo"
+    },
+    {
+      "id": "hmn_0693",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بلاستيك",
+      "target": "yas"
+    },
+    {
+      "id": "hmn_0694",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجر",
+      "target": "pob zeb"
+    },
+    {
+      "id": "hmn_0695",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قطن",
+      "target": "ntaub paj"
+    },
+    {
+      "id": "hmn_0696",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صوف",
+      "target": "plaub yaj"
+    },
+    {
+      "id": "hmn_0697",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جلد طبيعي",
+      "target": "tawv"
+    },
+    {
+      "id": "hmn_0700",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صندوق",
+      "target": "lub thawv"
+    },
+    {
+      "id": "hmn_0701",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "وزن",
+      "target": "nyhav"
+    },
+    {
+      "id": "hmn_0702",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجم",
+      "target": "qhov loj"
+    },
+    {
+      "id": "hmn_0703",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طول",
+      "target": "ntev"
+    },
+    {
+      "id": "hmn_0704",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "متر",
+      "target": "meter"
+    },
+    {
+      "id": "hmn_0705",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "كيلوغرام",
+      "target": "kilos"
+    },
+    {
+      "id": "hmn_0706",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حرير",
+      "target": "ntaub paj ntaub"
+    },
+    {
+      "id": "hmn_0707",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "مطاط",
+      "target": "rab"
+    },
+    {
+      "id": "hmn_0708",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فولاذ",
+      "target": "hlau nplaum"
+    },
+    {
+      "id": "hmn_0709",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نحاس",
+      "target": "tooj"
+    },
+    {
+      "id": "hmn_0710",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طين",
+      "target": "av nplaum"
+    },
+    {
+      "id": "hmn_0711",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رمل",
+      "target": "xuab zeb"
+    },
+    {
+      "id": "hmn_0712",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "إيصال شراء",
+      "target": "daim ntawv them nyiaj"
+    },
+    {
+      "id": "hmn_0713",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خصم سعر",
+      "target": "luv nqi"
+    },
+    {
+      "id": "hmn_0714",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زبون",
+      "target": "tus neeg yuav khoom"
+    },
+    {
+      "id": "hmn_0715",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بائع",
+      "target": "tus muag khoom"
+    },
+    {
+      "id": "hmn_0716",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جودة",
+      "target": "zoo"
+    },
+    {
+      "id": "hmn_0717",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ألمنيوم",
+      "target": "alumin"
+    },
+    {
+      "id": "hmn_0718",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رخام",
+      "target": "pob zeb marble"
+    },
+    {
+      "id": "hmn_0718",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "معدن",
+      "target": "hlau"
+    },
+    {
+      "id": "hmn_0719",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ضمان منتج",
+      "target": "lav"
+    },
+    {
+      "id": "hmn_0719",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "سعر",
+      "target": "nqe"
+    },
+    {
+      "id": "hmn_0720",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فاتورة",
+      "target": "daim nqi"
+    },
+    {
+      "id": "hmn_0543",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نجم",
+      "target": "hnub qub"
+    },
+    {
+      "id": "hmn_0544",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سماء",
+      "target": "ntuj"
+    },
+    {
+      "id": "hmn_0545",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سحابة",
+      "target": "huab"
+    },
+    {
+      "id": "hmn_0546",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مطر",
+      "target": "los nag"
+    },
+    {
+      "id": "hmn_0549",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحر",
+      "target": "hiav txwv"
+    },
+    {
+      "id": "hmn_0550",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نهر",
+      "target": "dej ntws"
+    },
+    {
+      "id": "hmn_0551",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جبل",
+      "target": "roob"
+    },
+    {
+      "id": "hmn_0552",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "غابة",
+      "target": "hav zoov"
+    },
+    {
+      "id": "hmn_0553",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "صحراء",
+      "target": "suab puam"
+    },
+    {
+      "id": "hmn_0554",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جزيرة",
+      "target": "kob"
+    },
+    {
+      "id": "hmn_0555",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "طقس",
+      "target": "huab cua"
+    },
+    {
+      "id": "hmn_0556",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "محيط",
+      "target": "dej hiav txwv"
+    },
+    {
+      "id": "hmn_0557",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحيرة",
+      "target": "pas dej"
+    },
+    {
+      "id": "hmn_0558",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "وادي",
+      "target": "hav"
+    },
+    {
+      "id": "hmn_0559",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شاطئ",
+      "target": "ntug hiav txwv"
+    },
+    {
+      "id": "hmn_0560",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "عاصفة",
+      "target": "cua daj cua dub"
+    },
+    {
+      "id": "hmn_0562",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رعد",
+      "target": "xob"
+    },
+    {
+      "id": "hmn_0563",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "برق",
+      "target": "xob xim"
+    },
+    {
+      "id": "hmn_0564",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قوس قزح",
+      "target": "zaj sawv"
+    },
+    {
+      "id": "hmn_0565",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شلال",
+      "target": "dej poob"
+    },
+    {
+      "id": "hmn_0566",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "كوكب",
+      "target": "ntiaj teb"
+    },
+    {
+      "id": "hmn_0568",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رطوبة",
+      "target": "dej noo"
+    },
+    {
+      "id": "hmn_0569",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "أفق",
+      "target": "ntug"
+    },
+    {
+      "id": "hmn_0570",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نسيم عليل",
+      "target": "cua daj"
+    },
+    {
+      "id": "hmn_0720",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رياح",
+      "target": "cua"
+    },
+    {
+      "id": "hmn_0601",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة",
+      "target": "tsheb"
+    },
+    {
+      "id": "hmn_0602",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حافلة",
+      "target": "tsheb npav"
+    },
+    {
+      "id": "hmn_0603",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار",
+      "target": "tsheb ciav hlau"
+    },
+    {
+      "id": "hmn_0605",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "دراجة هوائية",
+      "target": "tshais"
+    },
+    {
+      "id": "hmn_0606",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفينة",
+      "target": "nkoj loj"
+    },
+    {
+      "id": "hmn_0607",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قارب",
+      "target": "nkoj"
+    },
+    {
+      "id": "hmn_0608",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة أجرة",
+      "target": "tsheb tav xij"
+    },
+    {
+      "id": "hmn_0610",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "تذكرة",
+      "target": "daim pib"
+    },
+    {
+      "id": "hmn_0611",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حقيبة سفر",
+      "target": "hnab loj"
+    },
+    {
+      "id": "hmn_0612",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفر",
+      "target": "mus ncig"
+    },
+    {
+      "id": "hmn_0613",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مطار",
+      "target": "chaw nres dav hlau"
+    },
+    {
+      "id": "hmn_0614",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة",
+      "target": "chaw nres"
+    },
+    {
+      "id": "hmn_0615",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "خريطة",
+      "target": "daim ntawv qhia kev"
+    },
+    {
+      "id": "hmn_0616",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "شاحنة",
+      "target": "tsheb loj"
+    },
+    {
+      "id": "hmn_0617",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار أنفاق",
+      "target": "tsheb ciav hlau hauv av"
+    },
+    {
+      "id": "hmn_0618",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "جواز سفر",
+      "target": "phau ntawv hla teb chaws"
+    },
+    {
+      "id": "hmn_0619",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "فندق",
+      "target": "tsev so"
+    },
+    {
+      "id": "hmn_0620",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "رحلة",
+      "target": "kev mus ncig"
+    },
+    {
+      "id": "hmn_0621",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سائق",
+      "target": "tus tsav tsheb"
+    },
+    {
+      "id": "hmn_0622",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "راكب",
+      "target": "tus neeg caij"
+    },
+    {
+      "id": "hmn_0623",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "عجلة",
+      "target": "log"
+    },
+    {
+      "id": "hmn_0625",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حركة المرور",
+      "target": "kev tsheb coob"
+    },
+    {
+      "id": "hmn_0626",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ميناء",
+      "target": "chaw nres nkoj"
+    },
+    {
+      "id": "hmn_0627",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وجهة سفر",
+      "target": "qhov chaw mus"
+    },
+    {
+      "id": "hmn_0628",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مغادرة",
+      "target": "kev tawm mus"
+    },
+    {
+      "id": "hmn_0629",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وصول",
+      "target": "kev tuaj txog"
+    },
+    {
+      "id": "hmn_0630",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "بوصلة",
+      "target": "koob qhia kev"
+    }
+  ]
+}

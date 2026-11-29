@@ -1,0 +1,6307 @@
+{
+  "lang": "dv",
+  "generated_at_utc": "2026-11-29T06:33:20Z",
+  "count": 700,
+  "items": [
+    {
+      "id": "dv_0100",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ثلاجة",
+      "target": "ރfrigerator"
+    },
+    {
+      "id": "dv_0101",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن",
+      "target": "އުނ븐"
+    },
+    {
+      "id": "dv_0103",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة ملابس",
+      "target": "ހެދުންދޮންނަ މެޝިން"
+    },
+    {
+      "id": "dv_0104",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مروحة",
+      "target": "ފަންކާ"
+    },
+    {
+      "id": "dv_0105",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكيف هواء",
+      "target": "އޭސީ"
+    },
+    {
+      "id": "dv_0106",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكواة",
+      "target": "އިސްތիրީ"
+    },
+    {
+      "id": "dv_0107",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غلاية كهربائية",
+      "target": "ކެޓަލް"
+    },
+    {
+      "id": "dv_0108",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "تلفاز",
+      "target": "ޓީވީ"
+    },
+    {
+      "id": "dv_0109",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ميكروويف",
+      "target": "މައިކްރޯވެ이브"
+    },
+    {
+      "id": "dv_0110",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "خلاط",
+      "target": "ބްލެންޑަރ"
+    },
+    {
+      "id": "dv_0111",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محمصة خبز",
+      "target": "ޓޯސްޓަރ"
+    },
+    {
+      "id": "dv_0112",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكنسة كهربائية",
+      "target": "ވެކިއުމް ކްލީނަރ"
+    },
+    {
+      "id": "dv_0113",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة أطباق",
+      "target": "އުތުރުދޮންނަ މެޝިން"
+    },
+    {
+      "id": "dv_0114",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجمد",
+      "target": "ފްރީޒަރ"
+    },
+    {
+      "id": "dv_0115",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مدفأة",
+      "target": "ހީޓަރ"
+    },
+    {
+      "id": "dv_0116",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف شعر",
+      "target": "އިސްތިރިކުރާ މެޝިން"
+    },
+    {
+      "id": "dv_0117",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مفتاح كهرباء",
+      "target": "ސްވިޗް"
+    },
+    {
+      "id": "dv_0118",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مقبس كهرباء",
+      "target": "ސޮކެޓް"
+    },
+    {
+      "id": "dv_0119",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "قابس كهرباء",
+      "target": "ޕްލަގް"
+    },
+    {
+      "id": "dv_0120",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف ملابس",
+      "target": "ހެދުން ހިއްކާ މެޝިން"
+    },
+    {
+      "id": "dv_0121",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محضر طعام",
+      "target": "ފުޑް ޕްރޮސެސަރ"
+    },
+    {
+      "id": "dv_0122",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منقي هواء",
+      "target": "ވައިސާފުކުރާ މެޝިން"
+    },
+    {
+      "id": "dv_0123",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مرطب هواء",
+      "target": "ހޫމިޑިފައިއަރ"
+    },
+    {
+      "id": "dv_0124",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منظم حرارة",
+      "target": "ތަރމޯސްޓެޓް"
+    },
+    {
+      "id": "dv_0611",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مصباح كهربائي",
+      "target": "ބިއްލೂރިބުރި"
+    },
+    {
+      "id": "dv_0034",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حمام",
+      "target": "ފާޚާނާ"
+    },
+    {
+      "id": "dv_0035",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون",
+      "target": "ސައިބޯށި"
+    },
+    {
+      "id": "dv_0036",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "منشفة",
+      "target": "ތޮށilis"
+    },
+    {
+      "id": "dv_0037",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "شامبو",
+      "target": "ޝޭމްޕޫ"
+    },
+    {
+      "id": "dv_0038",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مرآة",
+      "target": "ލޯގަނޑު"
+    },
+    {
+      "id": "dv_0039",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "دش استحمام",
+      "target": "ފެންވެރޭ ނިޒާމު"
+    },
+    {
+      "id": "dv_0040",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مشط",
+      "target": "ބުރުސް"
+    },
+    {
+      "id": "dv_0041",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة شعر",
+      "target": "އިސްތަށಿಗަނޑު ބުރުސް"
+    },
+    {
+      "id": "dv_0042",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "إسفنجة",
+      "target": "އިސްފަންޖު"
+    },
+    {
+      "id": "dv_0043",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حوض استحمام",
+      "target": "ފެންވެރޭ ތަށި"
+    },
+    {
+      "id": "dv_0044",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مناديل ورقية",
+      "target": "ޓިޝޫ"
+    },
+    {
+      "id": "dv_0045",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "بلسم شعر",
+      "target": "ކޮންޑިޝަނަރ"
+    },
+    {
+      "id": "dv_0046",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رداء استحمام",
+      "target": "ފެންވެރޭ ހެދުން"
+    },
+    {
+      "id": "dv_0047",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سجادة حمام",
+      "target": "ފާޚާނާ ދޮންތު"
+    },
+    {
+      "id": "dv_0048",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رف مناشف",
+      "target": "ތޮށilis ލޯލު"
+    },
+    {
+      "id": "dv_0049",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ستارة الدش",
+      "target": "ފެންވެރޭ ಪರދާ"
+    },
+    {
+      "id": "dv_0050",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مغسلة يدين",
+      "target": "އަތްދޮންނަ ތަށի"
+    },
+    {
+      "id": "dv_0051",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "خيط أسنان",
+      "target": "ދަތްދ අතරުގައި ހުންނަ ނަރު"
+    },
+    {
+      "id": "dv_0052",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "غسول فم",
+      "target": "މައުތުވޮޝް"
+    },
+    {
+      "id": "dv_0053",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مصرف ماء",
+      "target": "ފެންދާ ދޮރު"
+    },
+    {
+      "id": "dv_0607",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة أسنان",
+      "target": "ދަތު އުނގުޅާ ބުރުސް"
+    },
+    {
+      "id": "dv_0608",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "معجون أسنان",
+      "target": "ދަތު އުނގުޅާ ބޭސް"
+    },
+    {
+      "id": "dv_0054",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غرفة نوم",
+      "target": "ނིދާކުރާ ކޮޓަރި"
+    },
+    {
+      "id": "dv_0055",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة",
+      "target": "ބާލިޝް"
+    },
+    {
+      "id": "dv_0056",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "بطانية",
+      "target": "ފަންގި"
+    },
+    {
+      "id": "dv_0057",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ملاءة سرير",
+      "target": "އެނދުގެ ފޮތި"
+    },
+    {
+      "id": "dv_0058",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة ملابس",
+      "target": "ހެދުން އަލަމާރި"
+    },
+    {
+      "id": "dv_0059",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "منبه",
+      "target": "އަލާމާ ގަޑި"
+    },
+    {
+      "id": "dv_0060",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مصباح طاولة",
+      "target": "ބައްތި"
+    },
+    {
+      "id": "dv_0061",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "علاقة ملابس",
+      "target": "ހެދުން އަޅުވާ"
+    },
+    {
+      "id": "dv_0062",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مرتبة سرير",
+      "target": "މެޓްރެސް"
+    },
+    {
+      "id": "dv_0063",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف",
+      "target": "ފަންގިބާ"
+    },
+    {
+      "id": "dv_0064",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء وسادة",
+      "target": "ބާލިޝް އުރަ"
+    },
+    {
+      "id": "dv_0065",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة جانبية",
+      "target": "ކައިރި މޭޒު"
+    },
+    {
+      "id": "dv_0066",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير بطابقين",
+      "target": "ބަންކް އެނދު"
+    },
+    {
+      "id": "dv_0067",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مهد طفل",
+      "target": "ކުޑަކުދިންގެ އެނދު"
+    },
+    {
+      "id": "dv_0068",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف محشو",
+      "target": "ޑుވެޓް"
+    },
+    {
+      "id": "dv_0069",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مفرش سرير",
+      "target": "އެނދު ފޮތި"
+    },
+    {
+      "id": "dv_0070",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لوح رأس السرير",
+      "target": "އެނދުގެ ބޯމަތި"
+    },
+    {
+      "id": "dv_0071",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة زينة",
+      "target": "މޭޒު"
+    },
+    {
+      "id": "dv_0072",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ستائر معتمة",
+      "target": "އަނދިރި ਪਰދާ"
+    },
+    {
+      "id": "dv_0609",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير",
+      "target": "މੰਜެ"
+    },
+    {
+      "id": "dv_0610",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "درج",
+      "target": "ދަރާ"
+    },
+    {
+      "id": "dv_0710",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة أدراج",
+      "target": "އަލަމާރި"
+    },
+    {
+      "id": "dv_0001",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أحمر",
+      "target": "ރަތް"
+    },
+    {
+      "id": "dv_0002",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق",
+      "target": "ނޫ"
+    },
+    {
+      "id": "dv_0003",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أخضر",
+      "target": "ފެހި"
+    },
+    {
+      "id": "dv_0004",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أصفر",
+      "target": "ރީނދޫ"
+    },
+    {
+      "id": "dv_0005",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أبيض",
+      "target": "ހުދު"
+    },
+    {
+      "id": "dv_0006",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أسود",
+      "target": "ކަޅު"
+    },
+    {
+      "id": "dv_0007",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "برتقالي",
+      "target": "އޮރެންޖް"
+    },
+    {
+      "id": "dv_0008",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "وردي",
+      "target": "गुలాबी"
+    },
+    {
+      "id": "dv_0009",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بنفسجي",
+      "target": "ခရမ်းရောင်"
+    },
+    {
+      "id": "dv_0010",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بني",
+      "target": "ቡናማ"
+    },
+    {
+      "id": "dv_0011",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "رمادي",
+      "target": "ግራጫ"
+    },
+    {
+      "id": "dv_0012",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "ذهبي",
+      "target": "ރަން"
+    },
+    {
+      "id": "dv_0013",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فضي",
+      "target": "ငွေ"
+    },
+    {
+      "id": "dv_0014",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "تركوازي",
+      "target": "ಫಿರೋಜಾ"
+    },
+    {
+      "id": "dv_0015",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "سماوي",
+      "target": "আসমানী"
+    },
+    {
+      "id": "dv_0016",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فاتح",
+      "target": "അരിച്ച"
+    },
+    {
+      "id": "dv_0584",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بيج",
+      "target": "ބީޖ"
+    },
+    {
+      "id": "dv_0585",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "كحلي",
+      "target": "ނևީ"
+    },
+    {
+      "id": "dv_0586",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زيتوني",
+      "target": "އޮލיוވް"
+    },
+    {
+      "id": "dv_0587",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عنابي",
+      "target": "މެރޫން"
+    },
+    {
+      "id": "dv_0588",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "قرمزي",
+      "target": "ކްރިމްސަން"
+    },
+    {
+      "id": "dv_0589",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زمردي",
+      "target": "އެމެރަލ୍ޑް"
+    },
+    {
+      "id": "dv_0590",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عاجي",
+      "target": "އައިވޮރީ"
+    },
+    {
+      "id": "dv_0591",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "نيلي",
+      "target": "އިންޑިގޯ"
+    },
+    {
+      "id": "dv_0709",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "داكن",
+      "target": "ގަދަ"
+    },
+    {
+      "id": "dv_0125",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "حديقة",
+      "target": "މާގަނޑު"
+    },
+    {
+      "id": "dv_0126",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مكنسة يدوية",
+      "target": "ކުނިކަހާ ކުނާ"
+    },
+    {
+      "id": "dv_0127",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "دلو",
+      "target": "ބާލި"
+    },
+    {
+      "id": "dv_0128",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة مهملات",
+      "target": "ޑަސްބިން"
+    },
+    {
+      "id": "dv_0129",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عشب",
+      "target": "ހުއި"
+    },
+    {
+      "id": "dv_0130",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "زهرة",
+      "target": "މާ"
+    },
+    {
+      "id": "dv_0131",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "شجرة",
+      "target": "ގަސް"
+    },
+    {
+      "id": "dv_0132",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سياج",
+      "target": "ފާރު"
+    },
+    {
+      "id": "dv_0133",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "تربة",
+      "target": "ފަސް"
+    },
+    {
+      "id": "dv_0134",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ممسحة أرضية",
+      "target": "މޯޕް"
+    },
+    {
+      "id": "dv_0135",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرود غبار",
+      "target": "ކުނիկަހާފޮށި"
+    },
+    {
+      "id": "dv_0136",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منظف غسيل",
+      "target": "ދޮންނabek"
+    },
+    {
+      "id": "dv_0137",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "خرطوم ماء",
+      "target": "ހޮޅი"
+    },
+    {
+      "id": "dv_0138",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مرشة ماء",
+      "target": "ފެന്‍ފޮގު"
+    },
+    {
+      "id": "dv_0139",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "أصيص نبات",
+      "target": "މާހިފާ"
+    },
+    {
+      "id": "dv_0140",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرفة",
+      "target": "ޕީރާ"
+    },
+    {
+      "id": "dv_0141",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقعد حديقة",
+      "target": "בעንޗު"
+    },
+    {
+      "id": "dv_0142",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منفضة غبار",
+      "target": "ކުނިފޮހޭ"
+    },
+    {
+      "id": "dv_0143",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة غسيل",
+      "target": "ހެދުންލާ"
+    },
+    {
+      "id": "dv_0144",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشبك غسيل",
+      "target": "ކުނޑި"
+    },
+    {
+      "id": "dv_0145",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشط حديقة",
+      "target": "ރޭކް"
+    },
+    {
+      "id": "dv_0146",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عربة يدوية",
+      "target": "އަތްގާ"
+    },
+    {
+      "id": "dv_0147",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقص تقليم",
+      "target": "ކޮށਾਕަށި"
+    },
+    {
+      "id": "dv_0612",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "بوابة",
+      "target": "ދޮރޯށި"
+    },
+    {
+      "id": "dv_0613",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "جزازة عشب",
+      "target": "ގާސް ކޮށާ މެޝިން"
+    },
+    {
+      "id": "dv_0614",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سماد طبيعي",
+      "target": "ކާދު"
+    },
+    {
+      "id": "dv_0017",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مطبخ",
+      "target": "မီးဖိုချောင်"
+    },
+    {
+      "id": "dv_0018",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "طبق",
+      "target": "തളിക"
+    },
+    {
+      "id": "dv_0019",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كوب",
+      "target": "കപ്പ്"
+    },
+    {
+      "id": "dv_0020",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة",
+      "target": "כף"
+    },
+    {
+      "id": "dv_0021",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوكة",
+      "target": "முள்"
+    },
+    {
+      "id": "dv_0022",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة",
+      "target": "ސަންދޮށި"
+    },
+    {
+      "id": "dv_0023",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مبشرة",
+      "target": "ގާނާ"
+    },
+    {
+      "id": "dv_0024",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مغرفة",
+      "target": "ފަންތި"
+    },
+    {
+      "id": "dv_0025",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقشرة",
+      "target": "ތޮޅun huskurā"
+    },
+    {
+      "id": "dv_0026",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مئزر مطبخ",
+      "target": "އެޕްރަން"
+    },
+    {
+      "id": "dv_0027",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منديل طعام",
+      "target": "ނެޕްކިން"
+    },
+    {
+      "id": "dv_0028",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق ماء",
+      "target": "ފެންފުޅި"
+    },
+    {
+      "id": "dv_0029",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "غطاء القدر",
+      "target": "ތެލިފutup"
+    },
+    {
+      "id": "dv_0030",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوبك عجين",
+      "target": "ފުށްގަނޑު ފަތިކުރާ އެއްޗެއް"
+    },
+    {
+      "id": "dv_0031",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة معكرونة",
+      "target": "ފެންފުރާނާ"
+    },
+    {
+      "id": "dv_0032",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فتاحة علب",
+      "target": "ދަޅುಕޮޅު ހުޅުވާ"
+    },
+    {
+      "id": "dv_0033",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مخزن المؤن",
+      "target": "ކާނާ ރައްކާކުރާތަން"
+    },
+    {
+      "id": "dv_0592",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كأس زجاجي",
+      "target": "ތަށި"
+    },
+    {
+      "id": "dv_0593",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سكين طعام",
+      "target": "ކަޢުތު"
+    },
+    {
+      "id": "dv_0594",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "وعاء عميق",
+      "target": "ބޮޑު ތަށި"
+    },
+    {
+      "id": "dv_0595",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "قدر طبخ",
+      "target": "އެއްޗެއް ކައްކާ ތަށި"
+    },
+    {
+      "id": "dv_0596",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقلاة",
+      "target": "ތަވާ"
+    },
+    {
+      "id": "dv_0597",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق شاي",
+      "target": "ސައިބޯހი"
+    },
+    {
+      "id": "dv_0598",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فنجان كبير",
+      "target": "މަގު"
+    },
+    {
+      "id": "dv_0599",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صينية",
+      "target": "އުނბަށްގަނޑު"
+    },
+    {
+      "id": "dv_0600",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "حوض المطبخ",
+      "target": "ސިންކު"
+    },
+    {
+      "id": "dv_0601",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صنبور",
+      "target": "ቧޅި"
+    },
+    {
+      "id": "dv_0602",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "لوح تقطيع",
+      "target": "ކަނޑާ ބޯޑު"
+    },
+    {
+      "id": "dv_0603",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة تقليب",
+      "target": "ހަނޑޫކޮށާ ހަނާގަނޑު"
+    },
+    {
+      "id": "dv_0604",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خزانة مطبخ",
+      "target": "ކަބަޑު"
+    },
+    {
+      "id": "dv_0605",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خفاقة يدوية",
+      "target": "ގިރާ އެއްޗެއް"
+    },
+    {
+      "id": "dv_0606",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملاقط طعام",
+      "target": "ނަގާ އެއްޗެއް"
+    },
+    {
+      "id": "dv_0073",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "غرفة معيشة",
+      "target": "އުޅޭ ކޮޓަރި"
+    },
+    {
+      "id": "dv_0074",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "أريكة",
+      "target": "ސޯފާ"
+    },
+    {
+      "id": "dv_0075",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي",
+      "target": "ގޮނޑި"
+    },
+    {
+      "id": "dv_0077",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "سجادة",
+      "target": "ހާލީ"
+    },
+    {
+      "id": "dv_0078",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستارة",
+      "target": "ޕަރދާ"
+    },
+    {
+      "id": "dv_0079",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "باب",
+      "target": "ދޮރު"
+    },
+    {
+      "id": "dv_0080",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "نافذة",
+      "target": "ކުޑަދޮރު"
+    },
+    {
+      "id": "dv_0082",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "أرضية",
+      "target": "ބިން"
+    },
+    {
+      "id": "dv_0083",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "سقف",
+      "target": "ފުރާޅު"
+    },
+    {
+      "id": "dv_0084",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "رف",
+      "target": "ރެފް"
+    },
+    {
+      "id": "dv_0085",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ساعة حائط",
+      "target": "ފާރު ގަޑި"
+    },
+    {
+      "id": "dv_0086",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مفتاح",
+      "target": "ތަޅުދަނޑި"
+    },
+    {
+      "id": "dv_0087",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي بذراعين",
+      "target": "އަތްގަނޑު ގޮނޑި"
+    },
+    {
+      "id": "dv_0088",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة قهوة",
+      "target": "ކޮފީ މޭޒު"
+    },
+    {
+      "id": "dv_0089",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مكتبة كتب",
+      "target": "ފޮތު ހަރު"
+    },
+    {
+      "id": "dv_0090",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "بساط صغير",
+      "target": "ކުޑަ ހާލީ"
+    },
+    {
+      "id": "dv_0091",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "وسادة أريكة",
+      "target": "ކުޑަ ބާލިޝް"
+    },
+    {
+      "id": "dv_0092",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممر",
+      "target": "ހޯލް"
+    },
+    {
+      "id": "dv_0093",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "درج المنزل",
+      "target": "ހީނާފަތްގަނޑު"
+    },
+    {
+      "id": "dv_0094",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "شرفة",
+      "target": "ބެލްކަނީ"
+    },
+    {
+      "id": "dv_0096",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "قفل",
+      "target": "ތަޅު"
+    },
+    {
+      "id": "dv_0097",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ثريا",
+      "target": "ޗަންޑްލިއަރ"
+    },
+    {
+      "id": "dv_0098",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مسند قدمين",
+      "target": "ފައިބާ"
+    },
+    {
+      "id": "dv_0258",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رأس",
+      "target": "ಬೋ"
+    },
+    {
+      "id": "dv_0259",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وجه",
+      "target": "ಮೂತಿ"
+    },
+    {
+      "id": "dv_0260",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "عين",
+      "target": "ಲೋ"
+    },
+    {
+      "id": "dv_0261",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أذن",
+      "target": "ಫಣಿ"
+    },
+    {
+      "id": "dv_0262",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أنف",
+      "target": "ನದಿ"
+    },
+    {
+      "id": "dv_0263",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فم",
+      "target": "ಮាត់"
+    },
+    {
+      "id": "dv_0264",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سن",
+      "target": "ದাঁত"
+    },
+    {
+      "id": "dv_0265",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "شعر",
+      "target": "ಇಸ್"
+    },
+    {
+      "id": "dv_0266",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يد",
+      "target": "ಅಂಗೈ"
+    },
+    {
+      "id": "dv_0267",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "إصبع",
+      "target": "ಬೆರಳು"
+    },
+    {
+      "id": "dv_0268",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ذراع",
+      "target": "ಕೈ"
+    },
+    {
+      "id": "dv_0269",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ساق",
+      "target": "ಕಾಲು"
+    },
+    {
+      "id": "dv_0271",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قلب",
+      "target": "ಹೃದಯ"
+    },
+    {
+      "id": "dv_0272",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صحة",
+      "target": "ಆರೋಗ್ಯ"
+    },
+    {
+      "id": "dv_0273",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "دواء",
+      "target": "ಔಷಧಿ"
+    },
+    {
+      "id": "dv_0274",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رقبة",
+      "target": "ಕುತ್ತಿಗೆ"
+    },
+    {
+      "id": "dv_0275",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كتف",
+      "target": "ಭುಜ"
+    },
+    {
+      "id": "dv_0276",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ظهر",
+      "target": "ಬೆನ್ನು"
+    },
+    {
+      "id": "dv_0277",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ركبة",
+      "target": "ಮಂಡಿ"
+    },
+    {
+      "id": "dv_0278",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معدة",
+      "target": "ಹೊಟ್ಟೆ"
+    },
+    {
+      "id": "dv_0279",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "لسان",
+      "target": "நாக்கு"
+    },
+    {
+      "id": "dv_0280",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "جبين",
+      "target": "ನೆಲ"
+    },
+    {
+      "id": "dv_0281",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كوع",
+      "target": "ಮೊಣಕೈ"
+    },
+    {
+      "id": "dv_0282",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معصم",
+      "target": "மணிக்கட்டு"
+    },
+    {
+      "id": "dv_0283",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كاحل",
+      "target": "ቁርጭምጭሚት"
+    },
+    {
+      "id": "dv_0284",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "حمى",
+      "target": "ރደვა"
+    },
+    {
+      "id": "dv_0285",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سعال",
+      "target": "ކެއްސުން"
+    },
+    {
+      "id": "dv_0286",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صداع",
+      "target": "ބޯރިއްސުން"
+    },
+    {
+      "id": "dv_0287",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ضمادة",
+      "target": "ބޭސްގަނޑު"
+    },
+    {
+      "id": "dv_0288",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فيتامين",
+      "target": "ވިޓަމިން"
+    },
+    {
+      "id": "dv_0289",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مناعة",
+      "target": "ދިފާއީ ބާރު"
+    },
+    {
+      "id": "dv_0231",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قميص",
+      "target": "ގަމީސް"
+    },
+    {
+      "id": "dv_0232",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بنطال",
+      "target": "ފަޓްލޫނު"
+    },
+    {
+      "id": "dv_0233",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء",
+      "target": "ބޫޓު"
+    },
+    {
+      "id": "dv_0234",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جورب",
+      "target": "ސޯކު"
+    },
+    {
+      "id": "dv_0235",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف",
+      "target": "ކޯޓު"
+    },
+    {
+      "id": "dv_0236",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سترة",
+      "target": "ޖެކެޓު"
+    },
+    {
+      "id": "dv_0237",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قبعة",
+      "target": "ތޮފި"
+    },
+    {
+      "id": "dv_0238",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "فستان",
+      "target": "ހެދުން"
+    },
+    {
+      "id": "dv_0239",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "تنورة",
+      "target": "ފަތިހެދުން"
+    },
+    {
+      "id": "dv_0240",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حزام",
+      "target": "ބެލްޓު"
+    },
+    {
+      "id": "dv_0241",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حقيبة",
+      "target": "ދަބަސް"
+    },
+    {
+      "id": "dv_0243",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كنزة صوفية",
+      "target": "ސުވެޓަރު"
+    },
+    {
+      "id": "dv_0244",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "وشاح",
+      "target": "ބުރުގާ"
+    },
+    {
+      "id": "dv_0245",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء رياضي",
+      "target": "ಸ್ನೀಕರ್ಸ್"
+    },
+    {
+      "id": "dv_0246",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء طويل",
+      "target": "ಬೂಟು"
+    },
+    {
+      "id": "dv_0247",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "صندل",
+      "target": "ಸಂಡಲ್"
+    },
+    {
+      "id": "dv_0248",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "خف منزلي",
+      "target": "ಸ್ಲಿಪ್ಪರ್"
+    },
+    {
+      "id": "dv_0249",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بدلة رسمية",
+      "target": "ಸೂಟ್"
+    },
+    {
+      "id": "dv_0250",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ربطة عنق",
+      "target": "ಟೈ"
+    },
+    {
+      "id": "dv_0251",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس نوم",
+      "target": "ನೈಟ್ ಸೂಟ್"
+    },
+    {
+      "id": "dv_0252",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جيب",
+      "target": "ჯიბე"
+    },
+    {
+      "id": "dv_0253",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "زر",
+      "target": "ಬಟನ್"
+    },
+    {
+      "id": "dv_0254",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سحاب",
+      "target": "ಝಿಪ್"
+    },
+    {
+      "id": "dv_0255",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ياقة",
+      "target": "కాలర్"
+    },
+    {
+      "id": "dv_0257",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "مظلة مطر",
+      "target": "ಛತ್ರಿ"
+    },
+    {
+      "id": "dv_0615",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قفازات",
+      "target": "އަންގި"
+    },
+    {
+      "id": "dv_0290",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عائلة",
+      "target": "އާއިލާ"
+    },
+    {
+      "id": "dv_0291",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أم",
+      "target": "މަންމަ"
+    },
+    {
+      "id": "dv_0292",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخ",
+      "target": "ބޭބެ"
+    },
+    {
+      "id": "dv_0293",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن",
+      "target": "ދަރիފުޅު"
+    },
+    {
+      "id": "dv_0295",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جد",
+      "target": "ކާފა"
+    },
+    {
+      "id": "dv_0296",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جدة",
+      "target": "މާމާ"
+    },
+    {
+      "id": "dv_0297",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صديق",
+      "target": "ރަޙްމަތްތެރියා"
+    },
+    {
+      "id": "dv_0298",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "طفل",
+      "target": "ކުޑަކުދިން"
+    },
+    {
+      "id": "dv_0299",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "سعيد",
+      "target": "އުފાވެރි"
+    },
+    {
+      "id": "dv_0300",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "لطيف",
+      "target": "ހެޔޮ"
+    },
+    {
+      "id": "dv_0301",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ذكي",
+      "target": "ބުއްދިވެރި"
+    },
+    {
+      "id": "dv_0302",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عم أو خال",
+      "target": "ބާބާ"
+    },
+    {
+      "id": "dv_0303",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن العم",
+      "target": "ބަދަ"
+    },
+    {
+      "id": "dv_0304",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جار",
+      "target": "އަވަށްޓެރިޔާ"
+    },
+    {
+      "id": "dv_0305",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صادق",
+      "target": "ތެދުވެރಿ"
+    },
+    {
+      "id": "dv_0306",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "شجاع",
+      "target": "ކެރޭ"
+    },
+    {
+      "id": "dv_0307",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صبور",
+      "target": "ކެތްތެރಿ"
+    },
+    {
+      "id": "dv_0308",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مهذب",
+      "target": "އަޚުލާޤު ރަނގަޅު"
+    },
+    {
+      "id": "dv_0309",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "نشيط",
+      "target": "ހަރަކާތްތެރի"
+    },
+    {
+      "id": "dv_0310",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متعاون",
+      "target": "އެހީތެރި"
+    },
+    {
+      "id": "dv_0311",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ممتن",
+      "target": "ޝުކުރުވެރި"
+    },
+    {
+      "id": "dv_0312",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "كريم",
+      "target": "ދީލަތի"
+    },
+    {
+      "id": "dv_0616",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أب",
+      "target": "ބަފައިބެ"
+    },
+    {
+      "id": "dv_0617",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخت",
+      "target": "ދައްތަ"
+    },
+    {
+      "id": "dv_0619",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "هادئ",
+      "target": "މަޑުމައިތިރި"
+    },
+    {
+      "id": "dv_0620",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عمة أو خالة",
+      "target": "ބޮޑުދައިތަ"
+    },
+    {
+      "id": "dv_0621",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متفائل",
+      "target": "އުފާވެރި"
+    },
+    {
+      "id": "dv_0622",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متواضع",
+      "target": "ތަޢާޒު"
+    },
+    {
+      "id": "dv_0623",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "حكيم",
+      "target": "ޙިކްމަތްތެރި"
+    },
+    {
+      "id": "dv_0624",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مسؤول",
+      "target": "ޒިންމާދާރު"
+    },
+    {
+      "id": "dv_0625",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مبدع",
+      "target": "އުފެއްދުންތެރި"
+    },
+    {
+      "id": "dv_0714",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "فضولي للعلم",
+      "target": "އޮޅުންފިލުވަން ބޭނުންވާ"
+    },
+    {
+      "id": "dv_0178",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "ماء",
+      "target": "ފެން"
+    },
+    {
+      "id": "dv_0179",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "خبز",
+      "target": "ރޮށი"
+    },
+    {
+      "id": "dv_0180",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حليب",
+      "target": "ކިރު"
+    },
+    {
+      "id": "dv_0181",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "جبن",
+      "target": "ޗީޒް"
+    },
+    {
+      "id": "dv_0182",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بيضة",
+      "target": "ބިސް"
+    },
+    {
+      "id": "dv_0183",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبدة",
+      "target": "ބަޓަރު"
+    },
+    {
+      "id": "dv_0184",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عسل",
+      "target": "މާމުއި"
+    },
+    {
+      "id": "dv_0185",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شاي",
+      "target": "ސައި"
+    },
+    {
+      "id": "dv_0186",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "قهوة",
+      "target": "ހެދުނު ކޮފީ"
+    },
+    {
+      "id": "dv_0187",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عصير",
+      "target": "ޖޫސް"
+    },
+    {
+      "id": "dv_0188",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "دجاج",
+      "target": "ކުކުޅު"
+    },
+    {
+      "id": "dv_0189",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سمك",
+      "target": "މަސް"
+    },
+    {
+      "id": "dv_0190",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم بقر",
+      "target": "ރާރާ މަސް"
+    },
+    {
+      "id": "dv_0191",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء",
+      "target": "ސޫޕް"
+    },
+    {
+      "id": "dv_0192",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سلطة",
+      "target": "ސެލެޑް"
+    },
+    {
+      "id": "dv_0193",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "كعكة",
+      "target": "ކޭކު"
+    },
+    {
+      "id": "dv_0194",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبادي",
+      "target": "ކިރުކާނਾ"
+    },
+    {
+      "id": "dv_0195",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مربى",
+      "target": "ޖੈމް"
+    },
+    {
+      "id": "dv_0196",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "معكرونة",
+      "target": "ޕާސްތާ"
+    },
+    {
+      "id": "dv_0197",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شطيرة",
+      "target": "ސޭންޑްވިޗް"
+    },
+    {
+      "id": "dv_0198",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بسكويت",
+      "target": "ބިސްކޯދު"
+    },
+    {
+      "id": "dv_0199",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مثلجات",
+      "target": "އައިސްކްރީމް"
+    },
+    {
+      "id": "dv_0200",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم ضأن",
+      "target": "ބަކަރި މަސް"
+    },
+    {
+      "id": "dv_0201",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطيرة",
+      "target": "ޕਾਈ"
+    },
+    {
+      "id": "dv_0202",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطور",
+      "target": "ހެނދުނի ކެއުން"
+    },
+    {
+      "id": "dv_0203",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "غداء",
+      "target": "މެންދުރު ކެއުން"
+    },
+    {
+      "id": "dv_0204",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عشاء",
+      "target": "ރޭގަނޑު ކެއުން"
+    },
+    {
+      "id": "dv_0205",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "وجبة خفيفة",
+      "target": "ކުދިކާނާ"
+    },
+    {
+      "id": "dv_0206",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء مرق",
+      "target": "ރަހަ"
+    },
+    {
+      "id": "dv_0207",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عجينة",
+      "target": "ފުށްގަނޑު"
+    },
+    {
+      "id": "dv_0148",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تفاحة",
+      "target": "އާފަލު"
+    },
+    {
+      "id": "dv_0149",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "عنب",
+      "target": "ބന്തി"
+    },
+    {
+      "id": "dv_0150",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطيخ",
+      "target": "އަކިރި"
+    },
+    {
+      "id": "dv_0151",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ليمون",
+      "target": "ލުނބޯ"
+    },
+    {
+      "id": "dv_0152",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "طماطم",
+      "target": "ޓޮމާޓޯ"
+    },
+    {
+      "id": "dv_0153",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطاطس",
+      "target": "އަލުވި"
+    },
+    {
+      "id": "dv_0154",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "جزر",
+      "target": "ބީޓްރޫޓް"
+    },
+    {
+      "id": "dv_0155",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بصل",
+      "target": "ފިޔާ"
+    },
+    {
+      "id": "dv_0156",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خيار",
+      "target": "ބަނބުކެޔޮ"
+    },
+    {
+      "id": "dv_0157",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ثوم",
+      "target": "ލޮނുമިދު"
+    },
+    {
+      "id": "dv_0160",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كمثرى",
+      "target": "ފަރަން"
+    },
+    {
+      "id": "dv_0161",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خوخ",
+      "target": "ޕީޗް"
+    },
+    {
+      "id": "dv_0162",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مانجو",
+      "target": "އަންބު"
+    },
+    {
+      "id": "dv_0163",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "أناناس",
+      "target": "އަނބު"
+    },
+    {
+      "id": "dv_0164",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرز",
+      "target": "ޗެރީ"
+    },
+    {
+      "id": "dv_0166",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تين",
+      "target": "އੰਜុ"
+    },
+    {
+      "id": "dv_0167",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "رمان",
+      "target": "ބަބުކެޔޮ"
+    },
+    {
+      "id": "dv_0168",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "يوسفي",
+      "target": "ނަރަން"
+    },
+    {
+      "id": "dv_0169",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فلفل حلو",
+      "target": "ބޮޑު މިރުސް"
+    },
+    {
+      "id": "dv_0170",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "سبانخ",
+      "target": "ހުތްމުލި"
+    },
+    {
+      "id": "dv_0171",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ملفوف",
+      "target": "ކޮޕީ"
+    },
+    {
+      "id": "dv_0172",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "باذنجان",
+      "target": "ބަށި"
+    },
+    {
+      "id": "dv_0173",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كوسا",
+      "target": "ބަރަބޮ"
+    },
+    {
+      "id": "dv_0174",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بروكلي",
+      "target": "ބްރޮކްލީ"
+    },
+    {
+      "id": "dv_0175",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "قرنبيط",
+      "target": "ފޮނիկޮޕީ"
+    },
+    {
+      "id": "dv_0176",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فجل",
+      "target": "ރަތްބިލက်"
+    },
+    {
+      "id": "dv_0177",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرفس",
+      "target": "ސެލަރީ"
+    },
+    {
+      "id": "dv_0711",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "موزة",
+      "target": "ދޮންކެޔޮ"
+    },
+    {
+      "id": "dv_0712",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فراولة",
+      "target": "ސްޓްރޯބެރީ"
+    },
+    {
+      "id": "dv_0208",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "أرز",
+      "target": "ބަތް"
+    },
+    {
+      "id": "dv_0209",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ملح",
+      "target": "ލޮނު"
+    },
+    {
+      "id": "dv_0210",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سكر",
+      "target": "ހަކުރު"
+    },
+    {
+      "id": "dv_0211",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "دقيق",
+      "target": "ފުށް"
+    },
+    {
+      "id": "dv_0212",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فلفل أسود",
+      "target": "ރީނދޫ މިރުސް"
+    },
+    {
+      "id": "dv_0213",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قمح",
+      "target": "ތޮޅි"
+    },
+    {
+      "id": "dv_0214",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فاصوليا",
+      "target": "ބީންސް"
+    },
+    {
+      "id": "dv_0215",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "عدس",
+      "target": "ބޯވެލި"
+    },
+    {
+      "id": "dv_0216",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حمص",
+      "target": "ކަނޑުކެކი"
+    },
+    {
+      "id": "dv_0217",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شوفان",
+      "target": "އޯޓްސް"
+    },
+    {
+      "id": "dv_0218",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شعير",
+      "target": "ބާލީ"
+    },
+    {
+      "id": "dv_0219",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرفة",
+      "target": "ފޯއް"
+    },
+    {
+      "id": "dv_0220",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كمون",
+      "target": "ހަވާދު"
+    },
+    {
+      "id": "dv_0221",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "نعناع",
+      "target": "ފަތްކޭހި"
+    },
+    {
+      "id": "dv_0222",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زعتر",
+      "target": "ތައިމް"
+    },
+    {
+      "id": "dv_0223",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زنجبيل",
+      "target": "އިנגުރު"
+    },
+    {
+      "id": "dv_0224",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سمسم",
+      "target": "އޮޅު"
+    },
+    {
+      "id": "dv_0225",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "جوز",
+      "target": "ވޮލްނަޓް"
+    },
+    {
+      "id": "dv_0227",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "هيل",
+      "target": "ކާފޫރުތޮޅި"
+    },
+    {
+      "id": "dv_0228",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرنفل",
+      "target": "މާފޫ"
+    },
+    {
+      "id": "dv_0229",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كزبرة",
+      "target": "ދިރި"
+    },
+    {
+      "id": "dv_0230",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "بقدونس",
+      "target": "ބަގުދޫނި"
+    },
+    {
+      "id": "dv_0713",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "لوز",
+      "target": "ކަނަމަދު"
+    },
+    {
+      "id": "dv_0399",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقرأ",
+      "target": "ކިޔުން"
+    },
+    {
+      "id": "dv_0400",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتب",
+      "target": "ލިޔުން"
+    },
+    {
+      "id": "dv_0401",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتعلم",
+      "target": "ދަސްކުރުން"
+    },
+    {
+      "id": "dv_0402",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يدرس",
+      "target": "ކިޔެވުން"
+    },
+    {
+      "id": "dv_0403",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسمع",
+      "target": "އަޑުއެހުން"
+    },
+    {
+      "id": "dv_0404",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتحدث",
+      "target": "ވާހަކދެއްކުން"
+    },
+    {
+      "id": "dv_0405",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يرى",
+      "target": "ފެނުން"
+    },
+    {
+      "id": "dv_0406",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يذهب",
+      "target": "ދިއުން"
+    },
+    {
+      "id": "dv_0407",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأتي",
+      "target": "އައުން"
+    },
+    {
+      "id": "dv_0408",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأكل",
+      "target": "ކެއުން"
+    },
+    {
+      "id": "dv_0409",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرب",
+      "target": "ބުއިން"
+    },
+    {
+      "id": "dv_0410",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينام",
+      "target": "ނިދުން"
+    },
+    {
+      "id": "dv_0411",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعمل",
+      "target": "މަސައްކަތdkުރުން"
+    },
+    {
+      "id": "dv_0412",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يلعب",
+      "target": "ކުޅުން"
+    },
+    {
+      "id": "dv_0413",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يساعد",
+      "target": "އެހީވުން"
+    },
+    {
+      "id": "dv_0414",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعرف",
+      "target": "އެނގުން"
+    },
+    {
+      "id": "dv_0415",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفكر",
+      "target": "ވިސްނުން"
+    },
+    {
+      "id": "dv_0416",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفتح",
+      "target": "ހުޅުވުން"
+    },
+    {
+      "id": "dv_0417",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يغلق",
+      "target": "ބަންދުކުރުން"
+    },
+    {
+      "id": "dv_0418",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفهم",
+      "target": "އަޑުގަތުން"
+    },
+    {
+      "id": "dv_0419",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتذكر",
+      "target": "ހަނދާންކުރުން"
+    },
+    {
+      "id": "dv_0420",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينسى",
+      "target": "ހަނދާންނެތުން"
+    },
+    {
+      "id": "dv_0421",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرح",
+      "target": "ތަފްސީރުކުރުން"
+    },
+    {
+      "id": "dv_0422",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسأل",
+      "target": "ސުވާލުކުރުން"
+    },
+    {
+      "id": "dv_0423",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يجيب",
+      "target": "ޖަވާބުދިނުން"
+    },
+    {
+      "id": "dv_0424",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحاول",
+      "target": "މަސައްކަތްކުރުން"
+    },
+    {
+      "id": "dv_0425",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبدأ",
+      "target": "ފެށުން"
+    },
+    {
+      "id": "dv_0426",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينهي",
+      "target": "ނިންމުން"
+    },
+    {
+      "id": "dv_0427",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبني",
+      "target": "ޢިމާރާތްކުރުން"
+    },
+    {
+      "id": "dv_0428",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يختار",
+      "target": "ޚިޔާރުކުރުން"
+    },
+    {
+      "id": "dv_0630",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحلل",
+      "target": "ތަޙުލީލުކުރުން"
+    },
+    {
+      "id": "dv_0631",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقارن",
+      "target": "އަޅައިކިޔުން"
+    },
+    {
+      "id": "dv_0632",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينظم",
+      "target": "ތައްތީބުކުރުން"
+    },
+    {
+      "id": "dv_0633",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحسن",
+      "target": "ރަނގަޅުކުރުން"
+    },
+    {
+      "id": "dv_0634",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتشف",
+      "target": "ހޯދުން"
+    },
+    {
+      "id": "dv_0635",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنت",
+      "target": "ކަލޭ"
+    },
+    {
+      "id": "dv_0636",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "نحن",
+      "target": "އަހרެމެން"
+    },
+    {
+      "id": "dv_0637",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هو",
+      "target": "އޭނާ"
+    },
+    {
+      "id": "dv_0639",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هم",
+      "target": "އެމީހުން"
+    },
+    {
+      "id": "dv_0640",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هنا",
+      "target": "މިތާ"
+    },
+    {
+      "id": "dv_0641",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هناك",
+      "target": "އެތާ"
+    },
+    {
+      "id": "dv_0642",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "الآن",
+      "target": "މިހާރު"
+    },
+    {
+      "id": "dv_0643",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "دائماً",
+      "target": "އަބަދުވެސް"
+    },
+    {
+      "id": "dv_0644",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أبداً",
+      "target": "ހުސްހުސް"
+    },
+    {
+      "id": "dv_0645",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "معاً",
+      "target": "އެކުގައި"
+    },
+    {
+      "id": "dv_0646",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "و",
+      "target": "އަދި"
+    },
+    {
+      "id": "dv_0647",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أو",
+      "target": "ނުވަތަ"
+    },
+    {
+      "id": "dv_0648",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لكن",
+      "target": "ނަމަވެސް"
+    },
+    {
+      "id": "dv_0649",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأن",
+      "target": "ކަމުން"
+    },
+    {
+      "id": "dv_0650",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "في",
+      "target": "ގައި"
+    },
+    {
+      "id": "dv_0651",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "على",
+      "target": "މަތީގައި"
+    },
+    {
+      "id": "dv_0652",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "تحت",
+      "target": "ދަށުގައި"
+    },
+    {
+      "id": "dv_0653",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بين",
+      "target": "ދެމެދު"
+    },
+    {
+      "id": "dv_0654",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "قبل",
+      "target": "ކުރިން"
+    },
+    {
+      "id": "dv_0655",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بعد",
+      "target": "ފަހުން"
+    },
+    {
+      "id": "dv_0656",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "خلال",
+      "target": "ތެރޭގައި"
+    },
+    {
+      "id": "dv_0657",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أحياناً",
+      "target": "අයかん"
+    },
+    {
+      "id": "dv_0658",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "غالباً",
+      "target": "ގިނަފަހަރަކж"
+    },
+    {
+      "id": "dv_0659",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "سريعاً",
+      "target": "އަވަހަށް"
+    },
+    {
+      "id": "dv_0660",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ببطء",
+      "target": "މަޑުމަޑުން"
+    },
+    {
+      "id": "dv_0662",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لذلك",
+      "target": "އެހެންކަމުން"
+    },
+    {
+      "id": "dv_0663",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بينما",
+      "target": "އެވަގުތު"
+    },
+    {
+      "id": "dv_0715",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنا",
+      "target": "އަހަރެން"
+    },
+    {
+      "id": "dv_0370",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صفر",
+      "target": "ސުފުރު"
+    },
+    {
+      "id": "dv_0371",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "واحد",
+      "target": "އެކެއް"
+    },
+    {
+      "id": "dv_0372",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عشرة",
+      "target": "ދިހައެއް"
+    },
+    {
+      "id": "dv_0373",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مئة",
+      "target": "ސަތޭކަ"
+    },
+    {
+      "id": "dv_0374",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ألف",
+      "target": "ހާސް"
+    },
+    {
+      "id": "dv_0375",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "وقت",
+      "target": "ވަގުތު"
+    },
+    {
+      "id": "dv_0376",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثانية",
+      "target": "ސިކުންތު"
+    },
+    {
+      "id": "dv_0377",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دقيقة",
+      "target": "މިނެޓު"
+    },
+    {
+      "id": "dv_0378",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ساعة زمنية",
+      "target": "ގަޑިއިރު"
+    },
+    {
+      "id": "dv_0379",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "يوم",
+      "target": "ދުވަސް"
+    },
+    {
+      "id": "dv_0381",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سنة",
+      "target": "އަހަރު"
+    },
+    {
+      "id": "dv_0382",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صباح",
+      "target": "ހެނދުނު"
+    },
+    {
+      "id": "dv_0383",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مساء",
+      "target": "ހަވީރު"
+    },
+    {
+      "id": "dv_0384",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ليل",
+      "target": "ރޭގަނޑު"
+    },
+    {
+      "id": "dv_0385",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اليوم",
+      "target": "މިއަދު"
+    },
+    {
+      "id": "dv_0386",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "غداً",
+      "target": "މާދަމާ"
+    },
+    {
+      "id": "dv_0387",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أمس",
+      "target": "އިއްޔެ"
+    },
+    {
+      "id": "dv_0388",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ظهيرة",
+      "target": "މެންދުރު"
+    },
+    {
+      "id": "dv_0389",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "منتصف الليل",
+      "target": "ރավދަ"
+    },
+    {
+      "id": "dv_0390",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تقويم",
+      "target": "ކަލެންޑަރު"
+    },
+    {
+      "id": "dv_0391",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "جدول مواعيد",
+      "target": "ތާވަލު"
+    },
+    {
+      "id": "dv_0392",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الربيع",
+      "target": "އުދަރެސް"
+    },
+    {
+      "id": "dv_0393",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الصيف",
+      "target": "ހޫނު މޫސުން"
+    },
+    {
+      "id": "dv_0394",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الخريف",
+      "target": "ފިނި މޫސުން"
+    },
+    {
+      "id": "dv_0395",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الشتاء",
+      "target": "වැසි މޫސުން"
+    },
+    {
+      "id": "dv_0396",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عقد زمني",
+      "target": "ދިހައަހަރު"
+    },
+    {
+      "id": "dv_0397",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "قرن زمني",
+      "target": "ގަރުނު"
+    },
+    {
+      "id": "dv_0398",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "موعد نهائي",
+      "target": "ނިންމާ މުއްދަތު"
+    },
+    {
+      "id": "dv_0629",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أسبوع",
+      "target": "ހަފްތާ"
+    },
+    {
+      "id": "dv_0340",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب",
+      "target": "ކޮމްޕިއުޓަރު"
+    },
+    {
+      "id": "dv_0341",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "هاتف",
+      "target": "ފޯނު"
+    },
+    {
+      "id": "dv_0342",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاشة",
+      "target": "ސްކްރීන්"
+    },
+    {
+      "id": "dv_0343",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "لوحة مفاتيح",
+      "target": "ކީބޯޑު"
+    },
+    {
+      "id": "dv_0344",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "فأرة حاسوب",
+      "target": "މައުސް"
+    },
+    {
+      "id": "dv_0345",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "إنترنت",
+      "target": "އިންޓަނެޓް"
+    },
+    {
+      "id": "dv_0347",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ورقة",
+      "target": "ކަރުދާސް"
+    },
+    {
+      "id": "dv_0348",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ملف",
+      "target": "ފައިލު"
+    },
+    {
+      "id": "dv_0349",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "رسالة",
+      "target": "މެސެޖު"
+    },
+    {
+      "id": "dv_0350",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بريد إلكتروني",
+      "target": "އީމެއިލް"
+    },
+    {
+      "id": "dv_0351",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بطارية",
+      "target": "ބެޓެރީ"
+    },
+    {
+      "id": "dv_0352",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاحن",
+      "target": "ޗާޖަރު"
+    },
+    {
+      "id": "dv_0353",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب محمول",
+      "target": "ލެޕްޓޮޕް"
+    },
+    {
+      "id": "dv_0354",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "جهاز لوحي",
+      "target": "ޓެބްލެޓް"
+    },
+    {
+      "id": "dv_0355",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "طابعة",
+      "target": "ޕްރިންޓަރު"
+    },
+    {
+      "id": "dv_0356",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مجلد",
+      "target": "ފޯލްޑަރު"
+    },
+    {
+      "id": "dv_0357",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كلمة مرور",
+      "target": "ޕਾਸވޯޑް"
+    },
+    {
+      "id": "dv_0358",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "موقع إلكتروني",
+      "target": "ވެബ്‌ސައިޓް"
+    },
+    {
+      "id": "dv_0359",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تطبيق",
+      "target": "އެޕްލިކޭޝަން"
+    },
+    {
+      "id": "dv_0360",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "سماعات رأس",
+      "target": "ހެޑްފޯން"
+    },
+    {
+      "id": "dv_0361",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكبر صوت",
+      "target": "ސްޕީކަރު"
+    },
+    {
+      "id": "dv_0362",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كاميرا",
+      "target": "ކެމެރާ"
+    },
+    {
+      "id": "dv_0363",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "دباسة",
+      "target": "ސްޓޭޕްލަރު"
+    },
+    {
+      "id": "dv_0364",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مشبك ورق",
+      "target": "പേപ്പർ ക്ലിപ്പ്"
+    },
+    {
+      "id": "dv_0365",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "برمجيات",
+      "target": "ސޮފ્ટވެއާ"
+    },
+    {
+      "id": "dv_0366",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "عتاد حاسوب",
+      "target": "ހާޑްވެއาร์"
+    },
+    {
+      "id": "dv_0367",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "قاعدة بيانات",
+      "target": "ޑޭޓާބޭސް"
+    },
+    {
+      "id": "dv_0368",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "نسخة احتياطية",
+      "target": "ބެކަޕް"
+    },
+    {
+      "id": "dv_0369",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تحديث",
+      "target": "އަޕޑੇޓް"
+    },
+    {
+      "id": "dv_0664",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مرحباً",
+      "target": "ހելޯ"
+    },
+    {
+      "id": "dv_0665",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "صباح الخير",
+      "target": "ހެނދުն的"
+    },
+    {
+      "id": "dv_0666",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مساء الخير",
+      "target": "ހަވީրުގެ"
+    },
+    {
+      "id": "dv_0667",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تصبح على خير",
+      "target": "ރަނގަޅު ރެއަކަށް"
+    },
+    {
+      "id": "dv_0668",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "من فضلك",
+      "target": "ދאןކޮށް"
+    },
+    {
+      "id": "dv_0669",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً لك",
+      "target": "ޝުކުރިއްޔާ"
+    },
+    {
+      "id": "dv_0670",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عفواً",
+      "target": "މަރުޙަބާ"
+    },
+    {
+      "id": "dv_0671",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لو سمحت",
+      "target": "މާފުކުރައްވާ"
+    },
+    {
+      "id": "dv_0672",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا آسف",
+      "target": "އަޅުގަނޑަށް މާފުކުރައްވާ"
+    },
+    {
+      "id": "dv_0673",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "إلى اللقاء",
+      "target": "ދެންދემ"
+    },
+    {
+      "id": "dv_0674",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "نعم",
+      "target": "އާނ"
+    },
+    {
+      "id": "dv_0675",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا",
+      "target": "ނޫން"
+    },
+    {
+      "id": "dv_0676",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا بخير",
+      "target": "ރަނގަޅު"
+    },
+    {
+      "id": "dv_0677",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تشرفت بلقائك",
+      "target": "ބައްދަލުވުމުން އުފާކުރަމ"
+    },
+    {
+      "id": "dv_0678",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أراك لاحقاً",
+      "target": "ފަހުން ބައްދަލުވާނެ"
+    },
+    {
+      "id": "dv_0679",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "اعتن بنفسك",
+      "target": "ރައްކާތերިވޭ"
+    },
+    {
+      "id": "dv_0680",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا مشكلة",
+      "target": "މައްސަލައެއް ނެތް"
+    },
+    {
+      "id": "dv_0681",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالتأكيد",
+      "target": "ކަށަވަރުން"
+    },
+    {
+      "id": "dv_0682",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عمل رائع",
+      "target": "ވަރަށް ރަނގަޅު"
+    },
+    {
+      "id": "dv_0683",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أقدر مساعدتك",
+      "target": "އެހީތެރިކަމަށް ޝުކުރިއްޔާ"
+    },
+    {
+      "id": "dv_0684",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "يوم سعيد لك",
+      "target": "އުފާވެރި ދުވަހަކަށް"
+    },
+    {
+      "id": "dv_0685",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أتمنى لك التوفيق",
+      "target": "ކާމިޔާբަށް އެދެން"
+    },
+    {
+      "id": "dv_0686",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أشكرك جزيلاً",
+      "target": "ވަރަށް ބޮޑަށް ޝުކުރިއްޔާ"
+    },
+    {
+      "id": "dv_0719",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "كيف حالك",
+      "target": "ག་དེ་སྦེ་ཡོད།"
+    },
+    {
+      "id": "dv_0720",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك المساعدة",
+      "target": "ང་ལུ་རོགས་རམ་གནང་།"
+    },
+    {
+      "id": "dv_0313",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "كتاب",
+      "target": "ފޮތ"
+    },
+    {
+      "id": "dv_0314",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "دفتر",
+      "target": "ނޯޓުފޮތ"
+    },
+    {
+      "id": "dv_0315",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم حبر",
+      "target": "ބޯޅޮސް"
+    },
+    {
+      "id": "dv_0316",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم رصاص",
+      "target": "ޕެންސިލް"
+    },
+    {
+      "id": "dv_0317",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "ممحاة",
+      "target": "ފޮހެދެން"
+    },
+    {
+      "id": "dv_0318",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مسطرة",
+      "target": "ރޫލަރ"
+    },
+    {
+      "id": "dv_0319",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "حقيبة ظهر",
+      "target": "ބެކްޕެކް"
+    },
+    {
+      "id": "dv_0320",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "فصل دراسي",
+      "target": "ކްލާސްރޫމް"
+    },
+    {
+      "id": "dv_0321",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "معلم",
+      "target": "މުދައްރިސް"
+    },
+    {
+      "id": "dv_0322",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "طالب",
+      "target": "ދަރިވަރު"
+    },
+    {
+      "id": "dv_0323",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درس",
+      "target": "ފިލާވަޅު"
+    },
+    {
+      "id": "dv_0324",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "واجب منزلي",
+      "target": "ގޭބިސް"
+    },
+    {
+      "id": "dv_0325",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مكتبة",
+      "target": "ލައިބްރަރީ"
+    },
+    {
+      "id": "dv_0326",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "جامعة",
+      "target": "ޔުނިވަރސިޓީ"
+    },
+    {
+      "id": "dv_0327",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "سبورة",
+      "target": "ވައިޓްބޯޑު"
+    },
+    {
+      "id": "dv_0328",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مبراة",
+      "target": "ކަނޑާ"
+    },
+    {
+      "id": "dv_0329",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صمغ",
+      "target": "κόλλα"
+    },
+    {
+      "id": "dv_0330",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قاموس",
+      "target": "ލުޣަތު"
+    },
+    {
+      "id": "dv_0331",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صفحة",
+      "target": "ޞަފްޙާ"
+    },
+    {
+      "id": "dv_0332",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مادة دراسية",
+      "target": "މާއްދާ"
+    },
+    {
+      "id": "dv_0333",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درجة علمية",
+      "target": "ގްރޭޑް"
+    },
+    {
+      "id": "dv_0334",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "شهادة",
+      "target": "ސެޓްފިކެޓް"
+    },
+    {
+      "id": "dv_0335",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مختبر",
+      "target": "ލެބޯޓްރީ"
+    },
+    {
+      "id": "dv_0336",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "منهج دراسي",
+      "target": "ނިޒާމު"
+    },
+    {
+      "id": "dv_0337",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "محاضرة",
+      "target": "ލެކްޗަރ"
+    },
+    {
+      "id": "dv_0338",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "بحث علمي",
+      "target": "ދިރާސާ"
+    },
+    {
+      "id": "dv_0339",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "تخرج",
+      "target": "ދަސްވެלי"
+    },
+    {
+      "id": "dv_0626",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مدرسة",
+      "target": "މަދަރުސާ"
+    },
+    {
+      "id": "dv_0627",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "امتحان",
+      "target": "އިމްތިޙާނު"
+    },
+    {
+      "id": "dv_0628",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مقص ورق",
+      "target": "ކత్తި"
+    },
+    {
+      "id": "dv_0439",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "قطة",
+      "target": "बिसी"
+    },
+    {
+      "id": "dv_0440",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "كلب",
+      "target": "कुकुर"
+    },
+    {
+      "id": "dv_0441",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "طائر",
+      "target": "पक्षी"
+    },
+    {
+      "id": "dv_0442",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حصان",
+      "target": "घोड़ो"
+    },
+    {
+      "id": "dv_0443",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بقرة",
+      "target": "गाय"
+    },
+    {
+      "id": "dv_0444",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "خروف",
+      "target": "भेड़"
+    },
+    {
+      "id": "dv_0445",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جمل",
+      "target": "ऊँट"
+    },
+    {
+      "id": "dv_0446",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أسد",
+      "target": "सिंह"
+    },
+    {
+      "id": "dv_0447",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فيل",
+      "target": "हाथी"
+    },
+    {
+      "id": "dv_0448",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أرنب",
+      "target": "खरगोश"
+    },
+    {
+      "id": "dv_0449",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطة",
+      "target": "बत्तख"
+    },
+    {
+      "id": "dv_0450",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نحلة",
+      "target": "मधुमक्खी"
+    },
+    {
+      "id": "dv_0451",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فراشة",
+      "target": "तितली"
+    },
+    {
+      "id": "dv_0452",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نبات",
+      "target": "पौधा"
+    },
+    {
+      "id": "dv_0453",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "ورقة شجر",
+      "target": "पत्ता"
+    },
+    {
+      "id": "dv_0454",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "زرافة",
+      "target": "जिराफ"
+    },
+    {
+      "id": "dv_0455",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غزال",
+      "target": "हिरण"
+    },
+    {
+      "id": "dv_0456",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "سلحفاة",
+      "target": "कछुआ"
+    },
+    {
+      "id": "dv_0457",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "دلفين",
+      "target": "डॉल्फ़िन"
+    },
+    {
+      "id": "dv_0458",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حوت",
+      "target": "ह्वेल"
+    },
+    {
+      "id": "dv_0459",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نسر",
+      "target": "चील"
+    },
+    {
+      "id": "dv_0460",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حمامة",
+      "target": "कबूतर"
+    },
+    {
+      "id": "dv_0461",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نملة",
+      "target": "चींटी"
+    },
+    {
+      "id": "dv_0462",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بذرة",
+      "target": "बीज"
+    },
+    {
+      "id": "dv_0463",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جذر",
+      "target": "जड़"
+    },
+    {
+      "id": "dv_0464",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غصن",
+      "target": "शाखा"
+    },
+    {
+      "id": "dv_0465",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطريق",
+      "target": "पेंगुइन"
+    },
+    {
+      "id": "dv_0466",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "صقر",
+      "target": "बाज"
+    },
+    {
+      "id": "dv_0467",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نخلة",
+      "target": "खजूर"
+    },
+    {
+      "id": "dv_0468",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "مرجان",
+      "target": "मूंगा"
+    },
+    {
+      "id": "dv_0499",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مدينة",
+      "target": "నగరం"
+    },
+    {
+      "id": "dv_0500",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قرية",
+      "target": "గ్రామం"
+    },
+    {
+      "id": "dv_0501",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شارع",
+      "target": "వీధి"
+    },
+    {
+      "id": "dv_0502",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "منزل",
+      "target": "ఇల్లు"
+    },
+    {
+      "id": "dv_0503",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مبنى",
+      "target": "భవనం"
+    },
+    {
+      "id": "dv_0504",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مستشفى",
+      "target": "ఆసుపత్రి"
+    },
+    {
+      "id": "dv_0505",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "سوق",
+      "target": "మార్కెట్"
+    },
+    {
+      "id": "dv_0506",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متجر",
+      "target": "దుకాణం"
+    },
+    {
+      "id": "dv_0507",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حديقة عامة",
+      "target": "ఉద్యానవనం"
+    },
+    {
+      "id": "dv_0508",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جسر",
+      "target": "వారధి"
+    },
+    {
+      "id": "dv_0509",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يمين",
+      "target": "ކੱက်"
+    },
+    {
+      "id": "dv_0510",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يسار",
+      "target": "ވާތް"
+    },
+    {
+      "id": "dv_0511",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شمال",
+      "target": "އުތުރު"
+    },
+    {
+      "id": "dv_0512",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جنوب",
+      "target": "ދެކުނު"
+    },
+    {
+      "id": "dv_0513",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شرق",
+      "target": "ཤར་"
+    },
+    {
+      "id": "dv_0514",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "غرب",
+      "target": "ހުޅަނގު"
+    },
+    {
+      "id": "dv_0515",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "صيدلية",
+      "target": "ބޭސްފިހާރަ"
+    },
+    {
+      "id": "dv_0516",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مطعم",
+      "target": "ކާގޭ"
+    },
+    {
+      "id": "dv_0517",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متحف",
+      "target": "މިއުޒިއަމް"
+    },
+    {
+      "id": "dv_0518",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مكتب بريد",
+      "target": "ޕޯސްޓް އޮފީސް"
+    },
+    {
+      "id": "dv_0519",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "رصيف مشاة",
+      "target": "ފައި މަގު"
+    },
+    {
+      "id": "dv_0520",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "تقاطع طرق",
+      "target": "ހަންދާން"
+    },
+    {
+      "id": "dv_0522",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "وسط المدينة",
+      "target": "މާލެ"
+    },
+    {
+      "id": "dv_0523",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ميدان عام",
+      "target": "މައިދާން"
+    },
+    {
+      "id": "dv_0524",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "موقف سيارات",
+      "target": "ਕਾਰ ޕާކް"
+    },
+    {
+      "id": "dv_0525",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حي سكني",
+      "target": "އަވަށް"
+    },
+    {
+      "id": "dv_0526",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "نفق",
+      "target": "ނަރު"
+    },
+    {
+      "id": "dv_0527",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ممر مشاة",
+      "target": "ހުރަސް"
+    },
+    {
+      "id": "dv_0718",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مخبز",
+      "target": "ބޭކަރީ"
+    },
+    {
+      "id": "dv_0528",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب",
+      "target": "ޑޮކްޓަރު"
+    },
+    {
+      "id": "dv_0529",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس",
+      "target": "އިންޖިނޭރު"
+    },
+    {
+      "id": "dv_0530",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ممرض",
+      "target": "ނަރުސް"
+    },
+    {
+      "id": "dv_0531",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مزارع",
+      "target": "ދަނޑުވެރියා"
+    },
+    {
+      "id": "dv_0532",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طباخ",
+      "target": "ކައްކާ"
+    },
+    {
+      "id": "dv_0533",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طيار",
+      "target": "ޕައިލެޓް"
+    },
+    {
+      "id": "dv_0534",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "نجار",
+      "target": "ވަޑާންވެރިޔާ"
+    },
+    {
+      "id": "dv_0535",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "خياط",
+      "target": "ހެދުން కుންނާ"
+    },
+    {
+      "id": "dv_0536",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رياضة",
+      "target": "ކުޅިވަރު"
+    },
+    {
+      "id": "dv_0537",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة قدم",
+      "target": "ފުޓުބޯޅަ"
+    },
+    {
+      "id": "dv_0538",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "جري",
+      "target": "ދުވުން"
+    },
+    {
+      "id": "dv_0539",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة سلة",
+      "target": "ބާސްކެޓްބޯޅަ"
+    },
+    {
+      "id": "dv_0540",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "فريق",
+      "target": "ޓީމު"
+    },
+    {
+      "id": "dv_0541",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ملعب",
+      "target": "ސްޓޭޑިއަމް"
+    },
+    {
+      "id": "dv_0542",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مبرمج",
+      "target": "ޕްރޮގްރާމަރު"
+    },
+    {
+      "id": "dv_0543",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "عالم",
+      "target": "ސައިންސްވެރިޔާ"
+    },
+    {
+      "id": "dv_0544",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "معماري",
+      "target": "އާކިޓެקטް"
+    },
+    {
+      "id": "dv_0545",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب أسنان",
+      "target": "ދަތުގެ ޑޮކްޓަރު"
+    },
+    {
+      "id": "dv_0546",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كهربائي",
+      "target": "ކަރަންޓު މީހާ"
+    },
+    {
+      "id": "dv_0547",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباك",
+      "target": "ޕްލަމްބަރ"
+    },
+    {
+      "id": "dv_0548",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مدرب رياضي",
+      "target": "ކޯޗު"
+    },
+    {
+      "id": "dv_0549",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة طائرة",
+      "target": "ވޮލީބޯޅަ"
+    },
+    {
+      "id": "dv_0550",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تنس",
+      "target": "ޓެނިސް"
+    },
+    {
+      "id": "dv_0551",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ركوب الدراجات",
+      "target": "ބައިސްކަލް ދުއްވުން"
+    },
+    {
+      "id": "dv_0552",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تسلق الجبال",
+      "target": "ފަރުބަދައަށް އެރުން"
+    },
+    {
+      "id": "dv_0553",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صيدلي",
+      "target": "ބޭސްވެރިޔާ"
+    },
+    {
+      "id": "dv_0554",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مترجم",
+      "target": "ތަރުޖަމާނު"
+    },
+    {
+      "id": "dv_0555",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ميدالية",
+      "target": "މެޑެލި"
+    },
+    {
+      "id": "dv_0705",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباحة",
+      "target": "ފަތުން"
+    },
+    {
+      "id": "dv_0706",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رماية بالقوس",
+      "target": "ތީރުޖެހުން"
+    },
+    {
+      "id": "dv_0556",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خشب",
+      "target": "ཤིང་"
+    },
+    {
+      "id": "dv_0557",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "معدن",
+      "target": "ብረት"
+    },
+    {
+      "id": "dv_0558",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بلاستيك",
+      "target": "ޕްލާސްޓިކް"
+    },
+    {
+      "id": "dv_0559",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قطن",
+      "target": "ކަប្បასი"
+    },
+    {
+      "id": "dv_0560",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صوف",
+      "target": "သိုးမွှေး"
+    },
+    {
+      "id": "dv_0561",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جلد طبيعي",
+      "target": "ހަން"
+    },
+    {
+      "id": "dv_0562",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "سعر",
+      "target": "އަގު"
+    },
+    {
+      "id": "dv_0563",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نقود",
+      "target": "ފައިސާ"
+    },
+    {
+      "id": "dv_0564",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صندوق",
+      "target": "ފޮށި"
+    },
+    {
+      "id": "dv_0565",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "وزن",
+      "target": "ބަރުދަން"
+    },
+    {
+      "id": "dv_0566",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجم",
+      "target": "ބޮޑުމިން"
+    },
+    {
+      "id": "dv_0567",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طول",
+      "target": "ދިގުމިން"
+    },
+    {
+      "id": "dv_0568",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "متر",
+      "target": "މީޓަރު"
+    },
+    {
+      "id": "dv_0569",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حرير",
+      "target": "ފޭރާމުގެ ބާވަތެއް"
+    },
+    {
+      "id": "dv_0570",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "مطاط",
+      "target": "ރަބަރު"
+    },
+    {
+      "id": "dv_0571",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فولاذ",
+      "target": "ސްޓީލް"
+    },
+    {
+      "id": "dv_0572",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نحاس",
+      "target": "ލޯ"
+    },
+    {
+      "id": "dv_0573",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طين",
+      "target": "μαλακό"
+    },
+    {
+      "id": "dv_0574",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رمل",
+      "target": "වැලි"
+    },
+    {
+      "id": "dv_0575",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "إيصال شراء",
+      "target": "ރަސީދު"
+    },
+    {
+      "id": "dv_0576",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خصم سعر",
+      "target": "ޑިސްކައުންޓް"
+    },
+    {
+      "id": "dv_0577",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زبون",
+      "target": "ކަސްޓަމަރު"
+    },
+    {
+      "id": "dv_0578",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بائع",
+      "target": "ވިއްކާ މީހާ"
+    },
+    {
+      "id": "dv_0579",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جودة",
+      "target": "ފެންވަރު"
+    },
+    {
+      "id": "dv_0580",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ألمنيوم",
+      "target": "އެލുമީނިއަމް"
+    },
+    {
+      "id": "dv_0581",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رخام",
+      "target": "މަރްމަރު"
+    },
+    {
+      "id": "dv_0582",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ضمان منتج",
+      "target": "ވޮރެנטי"
+    },
+    {
+      "id": "dv_0583",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فاتورة",
+      "target": "ބިލު"
+    },
+    {
+      "id": "dv_0707",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجر",
+      "target": "ހިލަ"
+    },
+    {
+      "id": "dv_0708",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "كيلوغرام",
+      "target": "ކިލޯ"
+    },
+    {
+      "id": "dv_0429",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ضباب",
+      "target": "धुम्मणि"
+    },
+    {
+      "id": "dv_0430",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رعد",
+      "target": "गुंडी"
+    },
+    {
+      "id": "dv_0431",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "برق",
+      "target": "हैल्यि"
+    },
+    {
+      "id": "dv_0432",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قوس قزح",
+      "target": "उवावधि"
+    },
+    {
+      "id": "dv_0433",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شلال",
+      "target": "धुगंदू"
+    },
+    {
+      "id": "dv_0434",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "كوكب",
+      "target": "करै"
+    },
+    {
+      "id": "dv_0435",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مناخ",
+      "target": "मौसम"
+    },
+    {
+      "id": "dv_0436",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رطوبة",
+      "target": "नमी"
+    },
+    {
+      "id": "dv_0437",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "أفق",
+      "target": "क्षितिज"
+    },
+    {
+      "id": "dv_0438",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نسيم عليل",
+      "target": "हवा"
+    },
+    {
+      "id": "dv_0687",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شمس",
+      "target": "އިރު"
+    },
+    {
+      "id": "dv_0688",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قمر",
+      "target": "ހަނދު"
+    },
+    {
+      "id": "dv_0689",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نجم",
+      "target": "ތަރި"
+    },
+    {
+      "id": "dv_0690",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سحابة",
+      "target": "ވިލާ"
+    },
+    {
+      "id": "dv_0691",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مطر",
+      "target": "ވާރޭ"
+    },
+    {
+      "id": "dv_0692",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ثلج",
+      "target": "ސްނޯ"
+    },
+    {
+      "id": "dv_0693",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رياح",
+      "target": "ރޯޅި"
+    },
+    {
+      "id": "dv_0694",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحر",
+      "target": "ކަނޑු"
+    },
+    {
+      "id": "dv_0695",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نهر",
+      "target": "ކޯރު"
+    },
+    {
+      "id": "dv_0696",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جبل",
+      "target": "ފަރުބަދަ"
+    },
+    {
+      "id": "dv_0697",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "غابة",
+      "target": "ޖަންގަލި"
+    },
+    {
+      "id": "dv_0698",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "صحراء",
+      "target": "άν"
+    },
+    {
+      "id": "dv_0699",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جزيرة",
+      "target": "ރަށް"
+    },
+    {
+      "id": "dv_0700",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "طقس",
+      "target": "މޫސުން"
+    },
+    {
+      "id": "dv_0701",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "محيط",
+      "target": "ოკުޔާނު"
+    },
+    {
+      "id": "dv_0702",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحيرة",
+      "target": "ކުޅި"
+    },
+    {
+      "id": "dv_0703",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "وادي",
+      "target": "ދို"
+    },
+    {
+      "id": "dv_0716",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سماء",
+      "target": "އުޑު"
+    },
+    {
+      "id": "dv_0717",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "عاصفة",
+      "target": "ތޫފާން"
+    },
+    {
+      "id": "dv_0469",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة",
+      "target": "కారు"
+    },
+    {
+      "id": "dv_0470",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حافلة",
+      "target": "బస్సు"
+    },
+    {
+      "id": "dv_0471",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار",
+      "target": "రైలు"
+    },
+    {
+      "id": "dv_0472",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طائرة",
+      "target": "విమానం"
+    },
+    {
+      "id": "dv_0473",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "دراجة هوائية",
+      "target": "సైకిల్"
+    },
+    {
+      "id": "dv_0474",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفينة",
+      "target": "ఓడ"
+    },
+    {
+      "id": "dv_0475",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قارب",
+      "target": "పడవ"
+    },
+    {
+      "id": "dv_0476",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة أجرة",
+      "target": "టాక్సీ"
+    },
+    {
+      "id": "dv_0477",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طريق",
+      "target": "దారి"
+    },
+    {
+      "id": "dv_0478",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "تذكرة",
+      "target": "టికెట్"
+    },
+    {
+      "id": "dv_0479",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حقيبة سفر",
+      "target": "సూట్కేస్"
+    },
+    {
+      "id": "dv_0480",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفر",
+      "target": "ప్రయాణం"
+    },
+    {
+      "id": "dv_0481",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مطار",
+      "target": "విమానాశ్రయం"
+    },
+    {
+      "id": "dv_0482",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة",
+      "target": "స్టేషన్"
+    },
+    {
+      "id": "dv_0483",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "خريطة",
+      "target": "మ్యాప్"
+    },
+    {
+      "id": "dv_0484",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "شاحنة",
+      "target": "లారీ"
+    },
+    {
+      "id": "dv_0485",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار أنفاق",
+      "target": "సబ్వే"
+    },
+    {
+      "id": "dv_0486",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "جواز سفر",
+      "target": "పాస్‌పోర్ట్"
+    },
+    {
+      "id": "dv_0487",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "فندق",
+      "target": "హోటల్"
+    },
+    {
+      "id": "dv_0488",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "رحلة",
+      "target": "యాత్ర"
+    },
+    {
+      "id": "dv_0489",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سائق",
+      "target": "డ్రైవర్"
+    },
+    {
+      "id": "dv_0490",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "راكب",
+      "target": "ప్రయాణీకుడు"
+    },
+    {
+      "id": "dv_0491",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "عجلة",
+      "target": "చక్రం"
+    },
+    {
+      "id": "dv_0492",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وقود",
+      "target": "ఇంధనం"
+    },
+    {
+      "id": "dv_0493",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حركة المرور",
+      "target": "ట్రాఫిక్"
+    },
+    {
+      "id": "dv_0494",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ميناء",
+      "target": "ఓడరేవు"
+    },
+    {
+      "id": "dv_0495",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وجهة سفر",
+      "target": "గమ్యస్థానం"
+    },
+    {
+      "id": "dv_0496",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مغادرة",
+      "target": "బయలుదేరడం"
+    },
+    {
+      "id": "dv_0497",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وصول",
+      "target": "రాక"
+    },
+    {
+      "id": "dv_0498",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "بوصلة",
+      "target": "దిక్సూచి"
+    }
+  ]
+}

@@ -1,0 +1,6505 @@
+{
+  "lang": "sv",
+  "generated_at_utc": "2026-11-29T06:33:20Z",
+  "count": 722,
+  "items": [
+    {
+      "id": "sv_0051",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ثلاجة",
+      "target": "ett kylskåp"
+    },
+    {
+      "id": "sv_0052",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة ملابس",
+      "target": "en tvättmaskin"
+    },
+    {
+      "id": "sv_0053",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة صحون",
+      "target": "en diskmaskin"
+    },
+    {
+      "id": "sv_0054",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن",
+      "target": "en ugn"
+    },
+    {
+      "id": "sv_0055",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "موقد طهي",
+      "target": "en spis"
+    },
+    {
+      "id": "sv_0056",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "تلفاز",
+      "target": "en teve"
+    },
+    {
+      "id": "sv_0057",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكواة",
+      "target": "ett strykjärn"
+    },
+    {
+      "id": "sv_0058",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكنسة كهربائية",
+      "target": "en dammsugare"
+    },
+    {
+      "id": "sv_0059",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكيف هواء",
+      "target": "en luftkonditionering"
+    },
+    {
+      "id": "sv_0060",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مروحة",
+      "target": "en fläkt"
+    },
+    {
+      "id": "sv_0116",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن ميكروويف",
+      "target": "en mikrovågsugn"
+    },
+    {
+      "id": "sv_0117",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غلاية ماء كهربائية",
+      "target": "en vattenkokare"
+    },
+    {
+      "id": "sv_0118",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "خلاط كهربائي",
+      "target": "en mixer"
+    },
+    {
+      "id": "sv_0119",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محمصة خبز",
+      "target": "en brödrost"
+    },
+    {
+      "id": "sv_0120",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف شعر",
+      "target": "en hårtork"
+    },
+    {
+      "id": "sv_0121",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ماكينة قهوة",
+      "target": "en kaffebryggare"
+    },
+    {
+      "id": "sv_0122",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "جهاز تحكم عن بعد",
+      "target": "en fjärrkontroll"
+    },
+    {
+      "id": "sv_0123",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مقبس كهرباء",
+      "target": "ett vägguttag"
+    },
+    {
+      "id": "sv_0124",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مصباح كهربائي",
+      "target": "en glödlampa"
+    },
+    {
+      "id": "sv_0169",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "شفاط المطبخ",
+      "target": "en köksfläkt"
+    },
+    {
+      "id": "sv_0170",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف ملابس",
+      "target": "en torktumlare"
+    },
+    {
+      "id": "sv_0171",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجمّد طعام",
+      "target": "en frys"
+    },
+    {
+      "id": "sv_0172",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "جهاز تنقية الهواء",
+      "target": "en luftrenare"
+    },
+    {
+      "id": "sv_0173",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "سخان ماء",
+      "target": "en varmvattenberedare"
+    },
+    {
+      "id": "sv_0174",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "سلك توصيل كهربائي",
+      "target": "en förlängningssladd"
+    },
+    {
+      "id": "sv_0175",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مفتاح الكهرباء",
+      "target": "en strömbrytare"
+    },
+    {
+      "id": "sv_0021",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حمّام",
+      "target": "ett badrum"
+    },
+    {
+      "id": "sv_0022",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون",
+      "target": "en tvål"
+    },
+    {
+      "id": "sv_0023",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "منشفة",
+      "target": "en handduk"
+    },
+    {
+      "id": "sv_0024",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة أسنان",
+      "target": "en tandborste"
+    },
+    {
+      "id": "sv_0025",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "معجون أسنان",
+      "target": "en tandkräm"
+    },
+    {
+      "id": "sv_0026",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "شامبو",
+      "target": "ett schampo"
+    },
+    {
+      "id": "sv_0027",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مرآة",
+      "target": "en spegel"
+    },
+    {
+      "id": "sv_0028",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مغسلة",
+      "target": "ett handfat"
+    },
+    {
+      "id": "sv_0029",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صنبور ماء",
+      "target": "en vattenkran"
+    },
+    {
+      "id": "sv_0030",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "دُش الاستحمام",
+      "target": "en dusch"
+    },
+    {
+      "id": "sv_0089",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مشط",
+      "target": "en kam"
+    },
+    {
+      "id": "sv_0090",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "إسفنجة الاستحمام",
+      "target": "en badsvamp"
+    },
+    {
+      "id": "sv_0091",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حوض الاستحمام",
+      "target": "ett badkar"
+    },
+    {
+      "id": "sv_0092",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ورق المرحاض",
+      "target": "ett toalettpapper"
+    },
+    {
+      "id": "sv_0093",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رداء الحمام",
+      "target": "en morgonrock"
+    },
+    {
+      "id": "sv_0094",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون سائل",
+      "target": "en flytande tvål"
+    },
+    {
+      "id": "sv_0095",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سجادة الحمام",
+      "target": "en badrumsmatta"
+    },
+    {
+      "id": "sv_0096",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سلة الغسيل",
+      "target": "en tvättkorg"
+    },
+    {
+      "id": "sv_0097",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "كريم مرطب",
+      "target": "en fuktkräm"
+    },
+    {
+      "id": "sv_0148",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "بلسم الشعر",
+      "target": "ett balsam"
+    },
+    {
+      "id": "sv_0149",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "خيط تنظيف الأسنان",
+      "target": "en tandtråd"
+    },
+    {
+      "id": "sv_0150",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مقص الأظافر",
+      "target": "en nagelsax"
+    },
+    {
+      "id": "sv_0151",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رف الحمام",
+      "target": "en badrumshylla"
+    },
+    {
+      "id": "sv_0152",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مصرف المياه",
+      "target": "ett avlopp"
+    },
+    {
+      "id": "sv_0153",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حامل الصابون",
+      "target": "en tvålkopp"
+    },
+    {
+      "id": "sv_0154",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "يغسل يديه",
+      "target": "tvätta händerna"
+    },
+    {
+      "id": "sv_0031",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غرفة النوم",
+      "target": "ett sovrum"
+    },
+    {
+      "id": "sv_0032",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير",
+      "target": "en säng"
+    },
+    {
+      "id": "sv_0033",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة",
+      "target": "en kudde"
+    },
+    {
+      "id": "sv_0034",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "بطانية",
+      "target": "en filt"
+    },
+    {
+      "id": "sv_0035",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ملاءة سرير",
+      "target": "ett lakan"
+    },
+    {
+      "id": "sv_0036",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة ملابس",
+      "target": "en garderob"
+    },
+    {
+      "id": "sv_0037",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مصباح ليلي",
+      "target": "en sänglampa"
+    },
+    {
+      "id": "sv_0038",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ساعة منبهة",
+      "target": "en väckarklocka"
+    },
+    {
+      "id": "sv_0039",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ستارة",
+      "target": "en gardin"
+    },
+    {
+      "id": "sv_0040",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "نوم",
+      "target": "en sömn"
+    },
+    {
+      "id": "sv_0098",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة جانب السرير",
+      "target": "ett nattduksbord"
+    },
+    {
+      "id": "sv_0099",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء الوسادة",
+      "target": "ett örngott"
+    },
+    {
+      "id": "sv_0100",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مرتبة السرير",
+      "target": "en madrass"
+    },
+    {
+      "id": "sv_0101",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "علاقة ملابس",
+      "target": "en galge"
+    },
+    {
+      "id": "sv_0102",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "درج",
+      "target": "en byrålåda"
+    },
+    {
+      "id": "sv_0103",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء السرير",
+      "target": "ett överkast"
+    },
+    {
+      "id": "sv_0104",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة أدراج",
+      "target": "en byrå"
+    },
+    {
+      "id": "sv_0105",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مهد طفل",
+      "target": "en spjälsäng"
+    },
+    {
+      "id": "sv_0106",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء اللحاف",
+      "target": "ett påslakan"
+    },
+    {
+      "id": "sv_0155",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طقم أغطية سرير",
+      "target": "ett bäddset"
+    },
+    {
+      "id": "sv_0156",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير بطابقين",
+      "target": "en våningssäng"
+    },
+    {
+      "id": "sv_0157",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف",
+      "target": "ett täcke"
+    },
+    {
+      "id": "sv_0158",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لوح رأس السرير",
+      "target": "en sänggavel"
+    },
+    {
+      "id": "sv_0159",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "قيلولة",
+      "target": "en tupplur"
+    },
+    {
+      "id": "sv_0160",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "يرتب السرير",
+      "target": "bädda sängen"
+    },
+    {
+      "id": "sv_0161",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "يستيقظ مبكراً",
+      "target": "vakna tidigt"
+    },
+    {
+      "id": "sv_0001",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أحمر",
+      "target": "röd"
+    },
+    {
+      "id": "sv_0002",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق",
+      "target": "blå"
+    },
+    {
+      "id": "sv_0003",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أخضر",
+      "target": "grön"
+    },
+    {
+      "id": "sv_0004",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أصفر",
+      "target": "gul"
+    },
+    {
+      "id": "sv_0005",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أبيض",
+      "target": "vit"
+    },
+    {
+      "id": "sv_0006",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أسود",
+      "target": "svart"
+    },
+    {
+      "id": "sv_0007",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "برتقالي",
+      "target": "orange"
+    },
+    {
+      "id": "sv_0008",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بني",
+      "target": "brun"
+    },
+    {
+      "id": "sv_0009",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "وردي",
+      "target": "rosa"
+    },
+    {
+      "id": "sv_0010",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "colors",
+      "ar": "لون",
+      "target": "en färg"
+    },
+    {
+      "id": "sv_0071",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "رمادي",
+      "target": "grå"
+    },
+    {
+      "id": "sv_0072",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بنفسجي",
+      "target": "lila"
+    },
+    {
+      "id": "sv_0073",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق سماوي",
+      "target": "himmelsblå"
+    },
+    {
+      "id": "sv_0074",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بيج",
+      "target": "beige"
+    },
+    {
+      "id": "sv_0075",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فيروزي",
+      "target": "turkos"
+    },
+    {
+      "id": "sv_0076",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "ذهبي",
+      "target": "gyllene"
+    },
+    {
+      "id": "sv_0077",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فضي",
+      "target": "silverfärgad"
+    },
+    {
+      "id": "sv_0078",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فاتح اللون",
+      "target": "ljus"
+    },
+    {
+      "id": "sv_0079",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "داكن اللون",
+      "target": "mörk"
+    },
+    {
+      "id": "sv_0134",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عنابي",
+      "target": "vinröd"
+    },
+    {
+      "id": "sv_0135",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زيتوني",
+      "target": "olivgrön"
+    },
+    {
+      "id": "sv_0136",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "كحلي",
+      "target": "marinblå"
+    },
+    {
+      "id": "sv_0137",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "كريمي",
+      "target": "krämfärgad"
+    },
+    {
+      "id": "sv_0138",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "شفاف",
+      "target": "genomskinlig"
+    },
+    {
+      "id": "sv_0139",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زاهي الألوان",
+      "target": "färgstark"
+    },
+    {
+      "id": "sv_0140",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "باهت اللون",
+      "target": "blek"
+    },
+    {
+      "id": "sv_0061",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "حديقة",
+      "target": "en trädgård"
+    },
+    {
+      "id": "sv_0062",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مكنسة يدوية",
+      "target": "en kvast"
+    },
+    {
+      "id": "sv_0063",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "دلو",
+      "target": "en hink"
+    },
+    {
+      "id": "sv_0064",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة المهملات",
+      "target": "en papperskorg"
+    },
+    {
+      "id": "sv_0065",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ممسحة أرضيات",
+      "target": "en golvmopp"
+    },
+    {
+      "id": "sv_0066",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "قطعة قماش للتنظيف",
+      "target": "en trasa"
+    },
+    {
+      "id": "sv_0067",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مسحوق غسيل",
+      "target": "ett tvättmedel"
+    },
+    {
+      "id": "sv_0068",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "أصيص زهور",
+      "target": "en blomkruka"
+    },
+    {
+      "id": "sv_0069",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "خرطوم ماء",
+      "target": "en vattenslang"
+    },
+    {
+      "id": "sv_0070",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "نظيف",
+      "target": "ren"
+    },
+    {
+      "id": "sv_0125",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرود غبار",
+      "target": "en sopskyffel"
+    },
+    {
+      "id": "sv_0126",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "كيس قمامة",
+      "target": "en soppåse"
+    },
+    {
+      "id": "sv_0127",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "إسفنجة جلي",
+      "target": "en disksvamp"
+    },
+    {
+      "id": "sv_0128",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "إبريق سقي النباتات",
+      "target": "en vattenkanna"
+    },
+    {
+      "id": "sv_0129",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرفة حديقة",
+      "target": "en spade"
+    },
+    {
+      "id": "sv_0130",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشط حديقة",
+      "target": "en kratta"
+    },
+    {
+      "id": "sv_0131",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عشب الحديقة",
+      "target": "en gräsmatta"
+    },
+    {
+      "id": "sv_0132",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سياج الحديقة",
+      "target": "ett staket"
+    },
+    {
+      "id": "sv_0133",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "قفاز تنظيف",
+      "target": "en diskhandske"
+    },
+    {
+      "id": "sv_0176",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "جزازة العشب",
+      "target": "en gräsklippare"
+    },
+    {
+      "id": "sv_0177",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقص تقليم الأشجار",
+      "target": "en sekatör"
+    },
+    {
+      "id": "sv_0178",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عربة حديقة يدوية",
+      "target": "en skottkärra"
+    },
+    {
+      "id": "sv_0179",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سماد طبيعي",
+      "target": "ett gödsel"
+    },
+    {
+      "id": "sv_0180",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منظف الزجاج",
+      "target": "en fönsterputs"
+    },
+    {
+      "id": "sv_0181",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ينفض الغبار",
+      "target": "damma av"
+    },
+    {
+      "id": "sv_0182",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "يسقي الزهور",
+      "target": "vattna blommorna"
+    },
+    {
+      "id": "sv_0011",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مطبخ",
+      "target": "ett kök"
+    },
+    {
+      "id": "sv_0012",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "طبق",
+      "target": "en tallrik"
+    },
+    {
+      "id": "sv_0013",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كوب",
+      "target": "ett glas"
+    },
+    {
+      "id": "sv_0014",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة",
+      "target": "en sked"
+    },
+    {
+      "id": "sv_0015",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوكة",
+      "target": "en gaffel"
+    },
+    {
+      "id": "sv_0016",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سكين المطبخ",
+      "target": "en kniv"
+    },
+    {
+      "id": "sv_0017",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "قدر",
+      "target": "en kastrull"
+    },
+    {
+      "id": "sv_0018",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقلاة",
+      "target": "en stekpanna"
+    },
+    {
+      "id": "sv_0019",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فنجان",
+      "target": "en kopp"
+    },
+    {
+      "id": "sv_0020",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "طاولة الطعام",
+      "target": "ett matbord"
+    },
+    {
+      "id": "sv_0080",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق شاي",
+      "target": "en tekanna"
+    },
+    {
+      "id": "sv_0081",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "وعاء عميق",
+      "target": "en skål"
+    },
+    {
+      "id": "sv_0082",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صينية",
+      "target": "en bricka"
+    },
+    {
+      "id": "sv_0083",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "لوح التقطيع",
+      "target": "en skärbräda"
+    },
+    {
+      "id": "sv_0084",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة",
+      "target": "ett durkslag"
+    },
+    {
+      "id": "sv_0085",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مبشرة",
+      "target": "ett rivjärn"
+    },
+    {
+      "id": "sv_0086",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مغرفة",
+      "target": "en slev"
+    },
+    {
+      "id": "sv_0087",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منديل المائدة",
+      "target": "en servett"
+    },
+    {
+      "id": "sv_0088",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "برطمان",
+      "target": "en burk"
+    },
+    {
+      "id": "sv_0141",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منخل",
+      "target": "en sil"
+    },
+    {
+      "id": "sv_0142",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوبك العجين",
+      "target": "en kavel"
+    },
+    {
+      "id": "sv_0143",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مريول المطبخ",
+      "target": "ett förkläde"
+    },
+    {
+      "id": "sv_0144",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خزانة المطبخ",
+      "target": "ett köksskåp"
+    },
+    {
+      "id": "sv_0145",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سطح العمل في المطبخ",
+      "target": "en köksbänk"
+    },
+    {
+      "id": "sv_0146",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "أواني المطبخ",
+      "target": "ett husgeråd"
+    },
+    {
+      "id": "sv_0147",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "يطهو الطعام",
+      "target": "laga mat"
+    },
+    {
+      "id": "sv_0041",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "غرفة الجلوس",
+      "target": "ett vardagsrum"
+    },
+    {
+      "id": "sv_0042",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "أريكة",
+      "target": "en soffa"
+    },
+    {
+      "id": "sv_0043",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي",
+      "target": "en stol"
+    },
+    {
+      "id": "sv_0044",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة",
+      "target": "ett bord"
+    },
+    {
+      "id": "sv_0045",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "سجادة",
+      "target": "en matta"
+    },
+    {
+      "id": "sv_0046",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "نافذة",
+      "target": "ett fönster"
+    },
+    {
+      "id": "sv_0047",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "باب",
+      "target": "en dörr"
+    },
+    {
+      "id": "sv_0048",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "حائط",
+      "target": "en vägg"
+    },
+    {
+      "id": "sv_0049",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مصباح",
+      "target": "en lampa"
+    },
+    {
+      "id": "sv_0050",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مقعد مريح",
+      "target": "en fåtölj"
+    },
+    {
+      "id": "sv_0107",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة القهوة",
+      "target": "ett soffbord"
+    },
+    {
+      "id": "sv_0108",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مكتبة منزلية",
+      "target": "en bokhylla"
+    },
+    {
+      "id": "sv_0109",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "رف حائط",
+      "target": "en vägghylla"
+    },
+    {
+      "id": "sv_0110",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "إطار صورة",
+      "target": "en fotoram"
+    },
+    {
+      "id": "sv_0111",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مزهرية",
+      "target": "en vas"
+    },
+    {
+      "id": "sv_0112",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ساعة حائط",
+      "target": "en väggklocka"
+    },
+    {
+      "id": "sv_0113",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "سقف الغرفة",
+      "target": "ett innertak"
+    },
+    {
+      "id": "sv_0114",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "أرضية الغرفة",
+      "target": "ett golv"
+    },
+    {
+      "id": "sv_0115",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "أثاث المنزل",
+      "target": "en möbel"
+    },
+    {
+      "id": "sv_0162",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ثريا السقف",
+      "target": "en takkrona"
+    },
+    {
+      "id": "sv_0163",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "مدفأة حائط",
+      "target": "en öppen spis"
+    },
+    {
+      "id": "sv_0164",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "شرفة",
+      "target": "en balkong"
+    },
+    {
+      "id": "sv_0165",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممر المنزل",
+      "target": "en hall"
+    },
+    {
+      "id": "sv_0166",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممسحة الأرجل",
+      "target": "en dörrmatta"
+    },
+    {
+      "id": "sv_0167",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "home",
+      "sub": "living",
+      "ar": "عتبة النافذة",
+      "target": "en fönsterbräda"
+    },
+    {
+      "id": "sv_0168",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "home",
+      "sub": "living",
+      "ar": "أهلاً بكم في بيتنا",
+      "target": "välkommen till vårt hem"
+    },
+    {
+      "id": "sv_0227",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رأس",
+      "target": "ett huvud"
+    },
+    {
+      "id": "sv_0228",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "عين",
+      "target": "ett öga"
+    },
+    {
+      "id": "sv_0229",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أذن",
+      "target": "ett öra"
+    },
+    {
+      "id": "sv_0230",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أنف",
+      "target": "en näsa"
+    },
+    {
+      "id": "sv_0231",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فم",
+      "target": "en mun"
+    },
+    {
+      "id": "sv_0232",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يد",
+      "target": "en hand"
+    },
+    {
+      "id": "sv_0233",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قدم",
+      "target": "en fot"
+    },
+    {
+      "id": "sv_0234",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قلب",
+      "target": "ett hjärta"
+    },
+    {
+      "id": "sv_0235",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سن",
+      "target": "en tand"
+    },
+    {
+      "id": "sv_0236",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "شعر",
+      "target": "ett hår"
+    },
+    {
+      "id": "sv_0237",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صحة",
+      "target": "en hälsa"
+    },
+    {
+      "id": "sv_0289",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وجه",
+      "target": "ett ansikte"
+    },
+    {
+      "id": "sv_0290",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رقبة",
+      "target": "en hals"
+    },
+    {
+      "id": "sv_0291",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كتف",
+      "target": "en axel"
+    },
+    {
+      "id": "sv_0292",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "إصبع",
+      "target": "ett finger"
+    },
+    {
+      "id": "sv_0293",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ساق",
+      "target": "ett ben"
+    },
+    {
+      "id": "sv_0294",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ركبة",
+      "target": "ett knä"
+    },
+    {
+      "id": "sv_0295",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ظهر",
+      "target": "en rygg"
+    },
+    {
+      "id": "sv_0296",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معدة",
+      "target": "en mage"
+    },
+    {
+      "id": "sv_0297",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "دواء",
+      "target": "en medicin"
+    },
+    {
+      "id": "sv_0298",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "طبيب",
+      "target": "en läkare"
+    },
+    {
+      "id": "sv_0345",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صداع",
+      "target": "en huvudvärk"
+    },
+    {
+      "id": "sv_0346",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "حمى",
+      "target": "en feber"
+    },
+    {
+      "id": "sv_0347",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سعال",
+      "target": "en hosta"
+    },
+    {
+      "id": "sv_0348",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "زكام",
+      "target": "en förkylning"
+    },
+    {
+      "id": "sv_0349",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مستشفى",
+      "target": "ett sjukhus"
+    },
+    {
+      "id": "sv_0350",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صيدلية",
+      "target": "ett apotek"
+    },
+    {
+      "id": "sv_0351",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وصفة طبية",
+      "target": "ett recept"
+    },
+    {
+      "id": "sv_0352",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مرفق",
+      "target": "en armbåge"
+    },
+    {
+      "id": "sv_0353",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سليم معافى",
+      "target": "frisk"
+    },
+    {
+      "id": "sv_0216",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قميص",
+      "target": "en skjorta"
+    },
+    {
+      "id": "sv_0217",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بنطال",
+      "target": "en byxa"
+    },
+    {
+      "id": "sv_0218",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء",
+      "target": "en sko"
+    },
+    {
+      "id": "sv_0219",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جورب",
+      "target": "en strumpa"
+    },
+    {
+      "id": "sv_0220",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف",
+      "target": "en kappa"
+    },
+    {
+      "id": "sv_0221",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سترة",
+      "target": "en jacka"
+    },
+    {
+      "id": "sv_0222",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قبعة",
+      "target": "en mössa"
+    },
+    {
+      "id": "sv_0223",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "فستان",
+      "target": "en klänning"
+    },
+    {
+      "id": "sv_0224",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "تنورة",
+      "target": "en kjol"
+    },
+    {
+      "id": "sv_0225",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قميص قطني",
+      "target": "en tröja"
+    },
+    {
+      "id": "sv_0226",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس",
+      "target": "ett klädesplagg"
+    },
+    {
+      "id": "sv_0279",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كنزة صوفية",
+      "target": "en ylletröja"
+    },
+    {
+      "id": "sv_0280",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "وشاح",
+      "target": "en halsduk"
+    },
+    {
+      "id": "sv_0281",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قفاز",
+      "target": "en handske"
+    },
+    {
+      "id": "sv_0282",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حزام",
+      "target": "ett bälte"
+    },
+    {
+      "id": "sv_0283",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حقيبة",
+      "target": "en väska"
+    },
+    {
+      "id": "sv_0284",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "نظارة",
+      "target": "ett par glasögon"
+    },
+    {
+      "id": "sv_0285",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "خف منزلي",
+      "target": "en toffel"
+    },
+    {
+      "id": "sv_0286",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء طويل",
+      "target": "en stövel"
+    },
+    {
+      "id": "sv_0287",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس نوم",
+      "target": "en pyjamas"
+    },
+    {
+      "id": "sv_0288",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ربطة عنق",
+      "target": "en slips"
+    },
+    {
+      "id": "sv_0336",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف مطري",
+      "target": "en regnrock"
+    },
+    {
+      "id": "sv_0337",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بدلة رياضية",
+      "target": "en träningsoverall"
+    },
+    {
+      "id": "sv_0338",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "زر قميص",
+      "target": "en knapp"
+    },
+    {
+      "id": "sv_0339",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سحاب ملابس",
+      "target": "en dragkedja"
+    },
+    {
+      "id": "sv_0340",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جيب",
+      "target": "en ficka"
+    },
+    {
+      "id": "sv_0341",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ياقة",
+      "target": "en krage"
+    },
+    {
+      "id": "sv_0342",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حجاب",
+      "target": "en sjal"
+    },
+    {
+      "id": "sv_0343",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "مقاس الملابس",
+      "target": "en storlek"
+    },
+    {
+      "id": "sv_0344",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "يرتدي الملابس",
+      "target": "klä på sig"
+    },
+    {
+      "id": "sv_0238",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عائلة",
+      "target": "en familj"
+    },
+    {
+      "id": "sv_0239",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أم",
+      "target": "en mamma"
+    },
+    {
+      "id": "sv_0240",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أب",
+      "target": "en pappa"
+    },
+    {
+      "id": "sv_0241",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخ",
+      "target": "en bror"
+    },
+    {
+      "id": "sv_0242",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخت",
+      "target": "en syster"
+    },
+    {
+      "id": "sv_0243",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن",
+      "target": "en son"
+    },
+    {
+      "id": "sv_0244",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابنة",
+      "target": "en dotter"
+    },
+    {
+      "id": "sv_0245",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جد",
+      "target": "en farfar"
+    },
+    {
+      "id": "sv_0246",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جدة",
+      "target": "en farmor"
+    },
+    {
+      "id": "sv_0247",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "طفل",
+      "target": "ett barn"
+    },
+    {
+      "id": "sv_0248",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صديق",
+      "target": "en vän"
+    },
+    {
+      "id": "sv_0299",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عم",
+      "target": "en farbror"
+    },
+    {
+      "id": "sv_0300",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "خال",
+      "target": "en morbror"
+    },
+    {
+      "id": "sv_0301",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عمة",
+      "target": "en faster"
+    },
+    {
+      "id": "sv_0302",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "خالة",
+      "target": "en moster"
+    },
+    {
+      "id": "sv_0303",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن عم أو خال",
+      "target": "en kusin"
+    },
+    {
+      "id": "sv_0304",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جار",
+      "target": "en granne"
+    },
+    {
+      "id": "sv_0305",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "سعيد",
+      "target": "glad"
+    },
+    {
+      "id": "sv_0306",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "لطيف",
+      "target": "snäll"
+    },
+    {
+      "id": "sv_0307",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ذكي",
+      "target": "klok"
+    },
+    {
+      "id": "sv_0308",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مجتهد",
+      "target": "flitig"
+    },
+    {
+      "id": "sv_0354",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صادق",
+      "target": "ärlig"
+    },
+    {
+      "id": "sv_0355",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صبور",
+      "target": "tålmodig"
+    },
+    {
+      "id": "sv_0356",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "كريم",
+      "target": "generös"
+    },
+    {
+      "id": "sv_0357",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متواضع",
+      "target": "ödmjuk"
+    },
+    {
+      "id": "sv_0358",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "شجاع",
+      "target": "modig"
+    },
+    {
+      "id": "sv_0359",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "هادئ",
+      "target": "lugn"
+    },
+    {
+      "id": "sv_0360",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ودود",
+      "target": "vänlig"
+    },
+    {
+      "id": "sv_0361",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مسؤول",
+      "target": "ansvarsfull"
+    },
+    {
+      "id": "sv_0362",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متعاون",
+      "target": "hjälpsam"
+    },
+    {
+      "id": "sv_0194",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "ماء",
+      "target": "ett vatten"
+    },
+    {
+      "id": "sv_0195",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "خبز",
+      "target": "ett bröd"
+    },
+    {
+      "id": "sv_0196",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حليب",
+      "target": "en mjölk"
+    },
+    {
+      "id": "sv_0197",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "جبن",
+      "target": "en ost"
+    },
+    {
+      "id": "sv_0198",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بيض",
+      "target": "ett ägg"
+    },
+    {
+      "id": "sv_0199",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شاي",
+      "target": "ett te"
+    },
+    {
+      "id": "sv_0200",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "قهوة",
+      "target": "ett kaffe"
+    },
+    {
+      "id": "sv_0201",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم",
+      "target": "ett kött"
+    },
+    {
+      "id": "sv_0202",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "دجاج",
+      "target": "en kyckling"
+    },
+    {
+      "id": "sv_0203",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سمك",
+      "target": "en fisk"
+    },
+    {
+      "id": "sv_0204",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء",
+      "target": "en soppa"
+    },
+    {
+      "id": "sv_0259",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبدة",
+      "target": "ett smör"
+    },
+    {
+      "id": "sv_0260",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لبن رائب",
+      "target": "en yoghurt"
+    },
+    {
+      "id": "sv_0261",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عسل",
+      "target": "en honung"
+    },
+    {
+      "id": "sv_0262",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مربى",
+      "target": "en sylt"
+    },
+    {
+      "id": "sv_0263",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زيتون",
+      "target": "en oliv"
+    },
+    {
+      "id": "sv_0264",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سلطة",
+      "target": "en sallad"
+    },
+    {
+      "id": "sv_0265",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "معكرونة",
+      "target": "en pasta"
+    },
+    {
+      "id": "sv_0266",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عصير فواكه",
+      "target": "en fruktjuice"
+    },
+    {
+      "id": "sv_0267",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطور",
+      "target": "en frukost"
+    },
+    {
+      "id": "sv_0268",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عشاء",
+      "target": "en middag"
+    },
+    {
+      "id": "sv_0318",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "غداء",
+      "target": "en lunch"
+    },
+    {
+      "id": "sv_0319",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عصيدة",
+      "target": "en gröt"
+    },
+    {
+      "id": "sv_0320",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شطيرة",
+      "target": "en smörgås"
+    },
+    {
+      "id": "sv_0321",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "كعكة",
+      "target": "en kaka"
+    },
+    {
+      "id": "sv_0322",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بسكويت",
+      "target": "ett kex"
+    },
+    {
+      "id": "sv_0323",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مثلجات",
+      "target": "en glass"
+    },
+    {
+      "id": "sv_0324",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شوكولاتة",
+      "target": "en choklad"
+    },
+    {
+      "id": "sv_0325",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زيت زيتون",
+      "target": "en olivolja"
+    },
+    {
+      "id": "sv_0326",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لذيذ",
+      "target": "god"
+    },
+    {
+      "id": "sv_0183",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تفاح",
+      "target": "ett äpple"
+    },
+    {
+      "id": "sv_0184",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "موز",
+      "target": "en banan"
+    },
+    {
+      "id": "sv_0185",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "برتقال",
+      "target": "en apelsin"
+    },
+    {
+      "id": "sv_0186",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "عنب",
+      "target": "en vindruva"
+    },
+    {
+      "id": "sv_0187",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فراولة",
+      "target": "en jordgubbe"
+    },
+    {
+      "id": "sv_0188",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطيخ",
+      "target": "en vattenmelon"
+    },
+    {
+      "id": "sv_0189",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "طماطم",
+      "target": "en tomat"
+    },
+    {
+      "id": "sv_0190",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خيار",
+      "target": "en gurka"
+    },
+    {
+      "id": "sv_0191",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطاطس",
+      "target": "en potatis"
+    },
+    {
+      "id": "sv_0192",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بصل",
+      "target": "en lök"
+    },
+    {
+      "id": "sv_0193",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "جزر",
+      "target": "en morot"
+    },
+    {
+      "id": "sv_0249",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كمثرى",
+      "target": "ett päron"
+    },
+    {
+      "id": "sv_0250",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خوخ",
+      "target": "en persika"
+    },
+    {
+      "id": "sv_0251",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرز",
+      "target": "ett körsbär"
+    },
+    {
+      "id": "sv_0252",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "رمان",
+      "target": "ett granatäpple"
+    },
+    {
+      "id": "sv_0253",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ليمون",
+      "target": "en citron"
+    },
+    {
+      "id": "sv_0254",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ثوم",
+      "target": "en vitlök"
+    },
+    {
+      "id": "sv_0255",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فلفل",
+      "target": "en paprika"
+    },
+    {
+      "id": "sv_0256",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "باذنجان",
+      "target": "en aubergine"
+    },
+    {
+      "id": "sv_0257",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كوسا",
+      "target": "en zucchini"
+    },
+    {
+      "id": "sv_0258",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خس",
+      "target": "en isbergssallad"
+    },
+    {
+      "id": "sv_0309",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تين",
+      "target": "ett fikon"
+    },
+    {
+      "id": "sv_0310",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مشمش",
+      "target": "en aprikos"
+    },
+    {
+      "id": "sv_0311",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "برقوق",
+      "target": "ett plommon"
+    },
+    {
+      "id": "sv_0312",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "سبانخ",
+      "target": "en spenat"
+    },
+    {
+      "id": "sv_0313",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ملفوف",
+      "target": "en vitkål"
+    },
+    {
+      "id": "sv_0314",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "قرنبيط",
+      "target": "en blomkål"
+    },
+    {
+      "id": "sv_0315",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بروكلي",
+      "target": "en broccoli"
+    },
+    {
+      "id": "sv_0316",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فجل",
+      "target": "en rädisa"
+    },
+    {
+      "id": "sv_0317",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بقدونس",
+      "target": "en persilja"
+    },
+    {
+      "id": "sv_0205",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ملح",
+      "target": "ett salt"
+    },
+    {
+      "id": "sv_0206",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سكر",
+      "target": "ett socker"
+    },
+    {
+      "id": "sv_0207",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "أرز",
+      "target": "ett ris"
+    },
+    {
+      "id": "sv_0208",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "دقيق",
+      "target": "ett mjöl"
+    },
+    {
+      "id": "sv_0209",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فلفل أسود",
+      "target": "en svartpeppar"
+    },
+    {
+      "id": "sv_0210",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "عدس",
+      "target": "en lins"
+    },
+    {
+      "id": "sv_0211",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حمص",
+      "target": "en kikärta"
+    },
+    {
+      "id": "sv_0212",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فاصولياء",
+      "target": "en böna"
+    },
+    {
+      "id": "sv_0213",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قمح",
+      "target": "ett vete"
+    },
+    {
+      "id": "sv_0214",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ذرة",
+      "target": "en majs"
+    },
+    {
+      "id": "sv_0215",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "نعناع",
+      "target": "en mynta"
+    },
+    {
+      "id": "sv_0269",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كمون",
+      "target": "en spiskummin"
+    },
+    {
+      "id": "sv_0270",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرفة",
+      "target": "en kanel"
+    },
+    {
+      "id": "sv_0271",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زعتر",
+      "target": "en timjan"
+    },
+    {
+      "id": "sv_0272",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سمسم",
+      "target": "ett sesamfrö"
+    },
+    {
+      "id": "sv_0273",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "برغل",
+      "target": "en bulgur"
+    },
+    {
+      "id": "sv_0274",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شوفان",
+      "target": "en havre"
+    },
+    {
+      "id": "sv_0275",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زنجبيل",
+      "target": "en ingefära"
+    },
+    {
+      "id": "sv_0276",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كركم",
+      "target": "en gurkmeja"
+    },
+    {
+      "id": "sv_0277",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شبت",
+      "target": "en dill"
+    },
+    {
+      "id": "sv_0278",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "بهارات",
+      "target": "en krydda"
+    },
+    {
+      "id": "sv_0327",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرنفل",
+      "target": "en kryddnejlika"
+    },
+    {
+      "id": "sv_0328",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "هيل",
+      "target": "en kardemumma"
+    },
+    {
+      "id": "sv_0329",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كزبرة",
+      "target": "en koriander"
+    },
+    {
+      "id": "sv_0330",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "يانسون",
+      "target": "en anis"
+    },
+    {
+      "id": "sv_0331",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ورق الغار",
+      "target": "ett lagerblad"
+    },
+    {
+      "id": "sv_0332",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شعير",
+      "target": "ett korn"
+    },
+    {
+      "id": "sv_0333",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "بازلاء",
+      "target": "en ärta"
+    },
+    {
+      "id": "sv_0334",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سميد",
+      "target": "ett mannagryn"
+    },
+    {
+      "id": "sv_0335",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حبوب كاملة",
+      "target": "ett fullkorn"
+    },
+    {
+      "id": "sv_0396",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يذهب",
+      "target": "gå"
+    },
+    {
+      "id": "sv_0397",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأتي",
+      "target": "komma"
+    },
+    {
+      "id": "sv_0398",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأكل",
+      "target": "äta"
+    },
+    {
+      "id": "sv_0399",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرب",
+      "target": "dricka"
+    },
+    {
+      "id": "sv_0400",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقرأ",
+      "target": "läsa"
+    },
+    {
+      "id": "sv_0401",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتب",
+      "target": "skriva"
+    },
+    {
+      "id": "sv_0402",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يرى",
+      "target": "se"
+    },
+    {
+      "id": "sv_0403",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسمع",
+      "target": "höra"
+    },
+    {
+      "id": "sv_0404",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتحدث",
+      "target": "tala"
+    },
+    {
+      "id": "sv_0405",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينام",
+      "target": "sova"
+    },
+    {
+      "id": "sv_0406",
+      "lvl": "1",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفعل",
+      "target": "göra"
+    },
+    {
+      "id": "sv_0459",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفهم",
+      "target": "förstå"
+    },
+    {
+      "id": "sv_0460",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعرف",
+      "target": "veta"
+    },
+    {
+      "id": "sv_0461",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتعلم",
+      "target": "lära sig"
+    },
+    {
+      "id": "sv_0462",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يدرس",
+      "target": "studera"
+    },
+    {
+      "id": "sv_0463",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفتح",
+      "target": "öppna"
+    },
+    {
+      "id": "sv_0464",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يغلق",
+      "target": "stänga"
+    },
+    {
+      "id": "sv_0465",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعطي",
+      "target": "ge"
+    },
+    {
+      "id": "sv_0466",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأخذ",
+      "target": "ta"
+    },
+    {
+      "id": "sv_0467",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يساعد",
+      "target": "hjälpa"
+    },
+    {
+      "id": "sv_0468",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينتظر",
+      "target": "vänta"
+    },
+    {
+      "id": "sv_0516",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفكر",
+      "target": "tänka"
+    },
+    {
+      "id": "sv_0517",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتذكر",
+      "target": "komma ihåg"
+    },
+    {
+      "id": "sv_0518",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينسى",
+      "target": "glömma"
+    },
+    {
+      "id": "sv_0519",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرح",
+      "target": "förklara"
+    },
+    {
+      "id": "sv_0520",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحاول",
+      "target": "försöka"
+    },
+    {
+      "id": "sv_0521",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبدأ",
+      "target": "börja"
+    },
+    {
+      "id": "sv_0522",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينهي",
+      "target": "avsluta"
+    },
+    {
+      "id": "sv_0523",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يختار",
+      "target": "välja"
+    },
+    {
+      "id": "sv_0524",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يخطط",
+      "target": "planera"
+    },
+    {
+      "id": "sv_0407",
+      "lvl": "1",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "و",
+      "target": "och"
+    },
+    {
+      "id": "sv_0408",
+      "lvl": "1",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أو",
+      "target": "eller"
+    },
+    {
+      "id": "sv_0409",
+      "lvl": "1",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لكن",
+      "target": "men"
+    },
+    {
+      "id": "sv_0410",
+      "lvl": "1",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأن",
+      "target": "eftersom"
+    },
+    {
+      "id": "sv_0411",
+      "lvl": "1",
+      "pos": "pron",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هذا",
+      "target": "denna"
+    },
+    {
+      "id": "sv_0412",
+      "lvl": "1",
+      "pos": "pron",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ذلك",
+      "target": "den där"
+    },
+    {
+      "id": "sv_0413",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هنا",
+      "target": "här"
+    },
+    {
+      "id": "sv_0414",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هناك",
+      "target": "där"
+    },
+    {
+      "id": "sv_0415",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "الآن",
+      "target": "nu"
+    },
+    {
+      "id": "sv_0416",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "جداً",
+      "target": "mycket"
+    },
+    {
+      "id": "sv_0417",
+      "lvl": "1",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "مع",
+      "target": "med"
+    },
+    {
+      "id": "sv_0469",
+      "lvl": "2",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "قبل",
+      "target": "före"
+    },
+    {
+      "id": "sv_0470",
+      "lvl": "2",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بعد",
+      "target": "efter"
+    },
+    {
+      "id": "sv_0471",
+      "lvl": "2",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأجل",
+      "target": "för"
+    },
+    {
+      "id": "sv_0472",
+      "lvl": "2",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "مثل",
+      "target": "som"
+    },
+    {
+      "id": "sv_0473",
+      "lvl": "2",
+      "pos": "conj",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "إذا",
+      "target": "om"
+    },
+    {
+      "id": "sv_0474",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أيضاً",
+      "target": "också"
+    },
+    {
+      "id": "sv_0475",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "فقط",
+      "target": "bara"
+    },
+    {
+      "id": "sv_0476",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "قليلاً",
+      "target": "lite"
+    },
+    {
+      "id": "sv_0477",
+      "lvl": "2",
+      "pos": "pron",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ماذا",
+      "target": "vad"
+    },
+    {
+      "id": "sv_0478",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أين",
+      "target": "var"
+    },
+    {
+      "id": "sv_0525",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ومع ذلك",
+      "target": "dock"
+    },
+    {
+      "id": "sv_0526",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لذلك",
+      "target": "därför"
+    },
+    {
+      "id": "sv_0527",
+      "lvl": "3",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بدلاً من",
+      "target": "istället för"
+    },
+    {
+      "id": "sv_0528",
+      "lvl": "3",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "حول",
+      "target": "kring"
+    },
+    {
+      "id": "sv_0529",
+      "lvl": "3",
+      "pos": "prep",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بدون",
+      "target": "utan"
+    },
+    {
+      "id": "sv_0530",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "على سبيل المثال",
+      "target": "till exempel"
+    },
+    {
+      "id": "sv_0531",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بالطبع",
+      "target": "självklart"
+    },
+    {
+      "id": "sv_0532",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ربما",
+      "target": "kanske"
+    },
+    {
+      "id": "sv_0533",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "خاصة",
+      "target": "särskilt"
+    },
+    {
+      "id": "sv_0385",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "واحد",
+      "target": "ett"
+    },
+    {
+      "id": "sv_0386",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اثنان",
+      "target": "två"
+    },
+    {
+      "id": "sv_0387",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثلاثة",
+      "target": "tre"
+    },
+    {
+      "id": "sv_0388",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أربعة",
+      "target": "fyra"
+    },
+    {
+      "id": "sv_0389",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "خمسة",
+      "target": "fem"
+    },
+    {
+      "id": "sv_0390",
+      "lvl": "1",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عشرة",
+      "target": "tio"
+    },
+    {
+      "id": "sv_0391",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "يوم",
+      "target": "en dag"
+    },
+    {
+      "id": "sv_0392",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ساعة زمنية",
+      "target": "en timme"
+    },
+    {
+      "id": "sv_0393",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اليوم",
+      "target": "idag"
+    },
+    {
+      "id": "sv_0394",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "غداً",
+      "target": "imorgon"
+    },
+    {
+      "id": "sv_0395",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أمس",
+      "target": "igår"
+    },
+    {
+      "id": "sv_0449",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ستة",
+      "target": "sex"
+    },
+    {
+      "id": "sv_0450",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سبعة",
+      "target": "sju"
+    },
+    {
+      "id": "sv_0451",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثمانية",
+      "target": "åtta"
+    },
+    {
+      "id": "sv_0452",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تسعة",
+      "target": "nio"
+    },
+    {
+      "id": "sv_0453",
+      "lvl": "2",
+      "pos": "num",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مائة",
+      "target": "hundra"
+    },
+    {
+      "id": "sv_0454",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أسبوع",
+      "target": "en vecka"
+    },
+    {
+      "id": "sv_0455",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "شهر",
+      "target": "en månad"
+    },
+    {
+      "id": "sv_0456",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سنة",
+      "target": "ett år"
+    },
+    {
+      "id": "sv_0457",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دقيقة",
+      "target": "en minut"
+    },
+    {
+      "id": "sv_0458",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صباح",
+      "target": "en morgon"
+    },
+    {
+      "id": "sv_0507",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثانية",
+      "target": "en sekund"
+    },
+    {
+      "id": "sv_0508",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مساء",
+      "target": "en kväll"
+    },
+    {
+      "id": "sv_0509",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ليل",
+      "target": "en natt"
+    },
+    {
+      "id": "sv_0510",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تقويم",
+      "target": "en kalender"
+    },
+    {
+      "id": "sv_0511",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "موعد",
+      "target": "en tidbokning"
+    },
+    {
+      "id": "sv_0512",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عطلة نهاية الأسبوع",
+      "target": "en helg"
+    },
+    {
+      "id": "sv_0513",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دائماً",
+      "target": "alltid"
+    },
+    {
+      "id": "sv_0514",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أحياناً",
+      "target": "ibland"
+    },
+    {
+      "id": "sv_0515",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مبكراً",
+      "target": "tidigt"
+    },
+    {
+      "id": "sv_0374",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب",
+      "target": "en dator"
+    },
+    {
+      "id": "sv_0375",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "هاتف",
+      "target": "en telefon"
+    },
+    {
+      "id": "sv_0376",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاشة",
+      "target": "en skärm"
+    },
+    {
+      "id": "sv_0377",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "لوحة مفاتيح",
+      "target": "ett tangentbord"
+    },
+    {
+      "id": "sv_0378",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "فأرة الحاسوب",
+      "target": "en datormus"
+    },
+    {
+      "id": "sv_0379",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "إنترنت",
+      "target": "ett internet"
+    },
+    {
+      "id": "sv_0380",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكتب عمل",
+      "target": "ett kontor"
+    },
+    {
+      "id": "sv_0381",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ملف رقمي",
+      "target": "en fil"
+    },
+    {
+      "id": "sv_0382",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "رسالة",
+      "target": "ett meddelande"
+    },
+    {
+      "id": "sv_0383",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ورقة",
+      "target": "ett papper"
+    },
+    {
+      "id": "sv_0384",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "طابعة",
+      "target": "en skrivare"
+    },
+    {
+      "id": "sv_0439",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب محمول",
+      "target": "en bärbar dator"
+    },
+    {
+      "id": "sv_0440",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "جهاز لوحي",
+      "target": "en surfplatta"
+    },
+    {
+      "id": "sv_0441",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاحن",
+      "target": "en laddare"
+    },
+    {
+      "id": "sv_0442",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بطارية",
+      "target": "ett batteri"
+    },
+    {
+      "id": "sv_0443",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "سماعات رأس",
+      "target": "en hörlur"
+    },
+    {
+      "id": "sv_0444",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كاميرا",
+      "target": "en kamera"
+    },
+    {
+      "id": "sv_0445",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كلمة المرور",
+      "target": "ett lösenord"
+    },
+    {
+      "id": "sv_0446",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مجلد",
+      "target": "en mapp"
+    },
+    {
+      "id": "sv_0447",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تطبيق هاتف",
+      "target": "en app"
+    },
+    {
+      "id": "sv_0448",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بريد إلكتروني",
+      "target": "en epost"
+    },
+    {
+      "id": "sv_0498",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مستند",
+      "target": "ett dokument"
+    },
+    {
+      "id": "sv_0499",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "اجتماع عمل",
+      "target": "ett möte"
+    },
+    {
+      "id": "sv_0500",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مشروع",
+      "target": "ett projekt"
+    },
+    {
+      "id": "sv_0501",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تقرير",
+      "target": "en rapport"
+    },
+    {
+      "id": "sv_0502",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "نسخ احتياطي",
+      "target": "en säkerhetskopia"
+    },
+    {
+      "id": "sv_0503",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تحديث برمجي",
+      "target": "en uppdatering"
+    },
+    {
+      "id": "sv_0504",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "قاعدة بيانات",
+      "target": "en databas"
+    },
+    {
+      "id": "sv_0505",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "دباسة ورق",
+      "target": "en häftapparat"
+    },
+    {
+      "id": "sv_0506",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ماسح ضوئي",
+      "target": "en skanner"
+    },
+    {
+      "id": "sv_0418",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مرحباً",
+      "target": "hej"
+    },
+    {
+      "id": "sv_0419",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "صباح الخير",
+      "target": "god morgon"
+    },
+    {
+      "id": "sv_0420",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مساء الخير",
+      "target": "god kväll"
+    },
+    {
+      "id": "sv_0421",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تصبح على خير",
+      "target": "god natt"
+    },
+    {
+      "id": "sv_0422",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً لك",
+      "target": "tack så mycket"
+    },
+    {
+      "id": "sv_0423",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عفواً",
+      "target": "varsågod"
+    },
+    {
+      "id": "sv_0424",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "من فضلك",
+      "target": "snälla"
+    },
+    {
+      "id": "sv_0425",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "نعم",
+      "target": "ja"
+    },
+    {
+      "id": "sv_0426",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا",
+      "target": "nej"
+    },
+    {
+      "id": "sv_0427",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مع السلامة",
+      "target": "hej då"
+    },
+    {
+      "id": "sv_0428",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أهلاً وسهلاً",
+      "target": "välkommen"
+    },
+    {
+      "id": "sv_0479",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "كيف حالك",
+      "target": "hur mår du"
+    },
+    {
+      "id": "sv_0480",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا بخير شكراً",
+      "target": "jag mår bra tack"
+    },
+    {
+      "id": "sv_0481",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "آسف",
+      "target": "förlåt"
+    },
+    {
+      "id": "sv_0482",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لو سمحت",
+      "target": "ursäkta mig"
+    },
+    {
+      "id": "sv_0483",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تشرفت بمعرفتك",
+      "target": "trevligt att träffas"
+    },
+    {
+      "id": "sv_0484",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أراك لاحقاً",
+      "target": "vi ses senare"
+    },
+    {
+      "id": "sv_0485",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "يوم سعيد",
+      "target": "ha en bra dag"
+    },
+    {
+      "id": "sv_0486",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالعافية",
+      "target": "smaklig måltid"
+    },
+    {
+      "id": "sv_0487",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا بأس",
+      "target": "ingen fara"
+    },
+    {
+      "id": "sv_0488",
+      "lvl": "2",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً جزيلاً",
+      "target": "tusen tack"
+    },
+    {
+      "id": "sv_0534",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك مساعدتي",
+      "target": "kan du hjälpa mig"
+    },
+    {
+      "id": "sv_0535",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لم أفهم جيداً",
+      "target": "jag förstod inte riktigt"
+    },
+    {
+      "id": "sv_0536",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك الإعادة",
+      "target": "kan du upprepa det"
+    },
+    {
+      "id": "sv_0537",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أعمل بجد اليوم",
+      "target": "jag studerar mycket idag"
+    },
+    {
+      "id": "sv_0538",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالتوفيق في دراستك",
+      "target": "lycka till med studierna"
+    },
+    {
+      "id": "sv_0539",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً على وقتك",
+      "target": "tack för din tid"
+    },
+    {
+      "id": "sv_0540",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بكل سرور",
+      "target": "med nöje"
+    },
+    {
+      "id": "sv_0541",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أتمنى لك الشفاء",
+      "target": "krya på dig"
+    },
+    {
+      "id": "sv_0542",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أحسنت صنعاً",
+      "target": "bra jobbat"
+    },
+    {
+      "id": "sv_0363",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مدرسة",
+      "target": "en skola"
+    },
+    {
+      "id": "sv_0364",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "معلم",
+      "target": "en lärare"
+    },
+    {
+      "id": "sv_0365",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "طالب",
+      "target": "en elev"
+    },
+    {
+      "id": "sv_0366",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "كتاب",
+      "target": "en bok"
+    },
+    {
+      "id": "sv_0367",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "دفتر",
+      "target": "en skrivbok"
+    },
+    {
+      "id": "sv_0368",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم",
+      "target": "en penna"
+    },
+    {
+      "id": "sv_0369",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "ممحاة",
+      "target": "ett suddgummi"
+    },
+    {
+      "id": "sv_0370",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "صف دراسي",
+      "target": "ett klassrum"
+    },
+    {
+      "id": "sv_0371",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "درس",
+      "target": "en lektion"
+    },
+    {
+      "id": "sv_0372",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "حقيبة مدرسية",
+      "target": "en skolväska"
+    },
+    {
+      "id": "sv_0373",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "سبورة",
+      "target": "en tavla"
+    },
+    {
+      "id": "sv_0429",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم رصاص",
+      "target": "en blyertspenna"
+    },
+    {
+      "id": "sv_0430",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مبراة",
+      "target": "en pennvässare"
+    },
+    {
+      "id": "sv_0431",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مسطرة",
+      "target": "en linjal"
+    },
+    {
+      "id": "sv_0432",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "واجب منزلي",
+      "target": "en läxa"
+    },
+    {
+      "id": "sv_0433",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "امتحان",
+      "target": "ett prov"
+    },
+    {
+      "id": "sv_0434",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مكتبة عامة",
+      "target": "ett bibliotek"
+    },
+    {
+      "id": "sv_0435",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "قاموس",
+      "target": "en ordbok"
+    },
+    {
+      "id": "sv_0436",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "صفحة",
+      "target": "en sida"
+    },
+    {
+      "id": "sv_0437",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "سؤال",
+      "target": "en fråga"
+    },
+    {
+      "id": "sv_0438",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "جواب",
+      "target": "ett svar"
+    },
+    {
+      "id": "sv_0489",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "جامعة",
+      "target": "ett universitet"
+    },
+    {
+      "id": "sv_0490",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مختبر",
+      "target": "ett laboratorium"
+    },
+    {
+      "id": "sv_0491",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "جدول الحصص",
+      "target": "ett schema"
+    },
+    {
+      "id": "sv_0492",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "شهادة دراسية",
+      "target": "ett betyg"
+    },
+    {
+      "id": "sv_0493",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "استراحة مدرسية",
+      "target": "en rast"
+    },
+    {
+      "id": "sv_0494",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "ملاحظة دراسية",
+      "target": "en anteckning"
+    },
+    {
+      "id": "sv_0495",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "بحث علمي",
+      "target": "en forskning"
+    },
+    {
+      "id": "sv_0496",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "مقلمة",
+      "target": "ett pennskrin"
+    },
+    {
+      "id": "sv_0497",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "study",
+      "sub": "school",
+      "ar": "طالب جامعي",
+      "target": "en student"
+    },
+    {
+      "id": "sv_0554",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "قطة",
+      "target": "en katt"
+    },
+    {
+      "id": "sv_0555",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "كلب",
+      "target": "en hund"
+    },
+    {
+      "id": "sv_0556",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "طائر",
+      "target": "en fågel"
+    },
+    {
+      "id": "sv_0557",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حصان",
+      "target": "en häst"
+    },
+    {
+      "id": "sv_0558",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بقرة",
+      "target": "en ko"
+    },
+    {
+      "id": "sv_0559",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "خروف",
+      "target": "ett får"
+    },
+    {
+      "id": "sv_0560",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "شجرة",
+      "target": "ett träd"
+    },
+    {
+      "id": "sv_0561",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "زهرة",
+      "target": "en blomma"
+    },
+    {
+      "id": "sv_0562",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "وردة",
+      "target": "en ros"
+    },
+    {
+      "id": "sv_0563",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "ورقة شجر",
+      "target": "ett löv"
+    },
+    {
+      "id": "sv_0564",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حيوان",
+      "target": "ett djur"
+    },
+    {
+      "id": "sv_0619",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أسد",
+      "target": "ett lejon"
+    },
+    {
+      "id": "sv_0620",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فيل",
+      "target": "en elefant"
+    },
+    {
+      "id": "sv_0621",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أرنب",
+      "target": "en kanin"
+    },
+    {
+      "id": "sv_0622",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نحلة",
+      "target": "ett bi"
+    },
+    {
+      "id": "sv_0623",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فراشة",
+      "target": "en fjäril"
+    },
+    {
+      "id": "sv_0624",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "سلحفاة",
+      "target": "en sköldpadda"
+    },
+    {
+      "id": "sv_0625",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جمل",
+      "target": "en kamel"
+    },
+    {
+      "id": "sv_0626",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نبات",
+      "target": "en växt"
+    },
+    {
+      "id": "sv_0627",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بذرة",
+      "target": "ett frö"
+    },
+    {
+      "id": "sv_0628",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جذر الشجرة",
+      "target": "en rot"
+    },
+    {
+      "id": "sv_0678",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "زرافة",
+      "target": "en giraff"
+    },
+    {
+      "id": "sv_0679",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "دلفين",
+      "target": "en delfin"
+    },
+    {
+      "id": "sv_0680",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نسر",
+      "target": "en örn"
+    },
+    {
+      "id": "sv_0681",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نملة",
+      "target": "en myra"
+    },
+    {
+      "id": "sv_0682",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "شجرة نخيل",
+      "target": "en palm"
+    },
+    {
+      "id": "sv_0683",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "شجرة صنوبر",
+      "target": "en tall"
+    },
+    {
+      "id": "sv_0684",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "صبار",
+      "target": "en kaktus"
+    },
+    {
+      "id": "sv_0685",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غصن",
+      "target": "en gren"
+    },
+    {
+      "id": "sv_0686",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "عش طائر",
+      "target": "ett fågelbo"
+    },
+    {
+      "id": "sv_0576",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مدينة",
+      "target": "en stad"
+    },
+    {
+      "id": "sv_0577",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شارع",
+      "target": "en gata"
+    },
+    {
+      "id": "sv_0578",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "منزل",
+      "target": "ett hus"
+    },
+    {
+      "id": "sv_0579",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مسجد",
+      "target": "en moské"
+    },
+    {
+      "id": "sv_0580",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حديقة عامة",
+      "target": "en park"
+    },
+    {
+      "id": "sv_0581",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "سوق",
+      "target": "en marknad"
+    },
+    {
+      "id": "sv_0582",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يمين",
+      "target": "till höger"
+    },
+    {
+      "id": "sv_0583",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يسار",
+      "target": "till vänster"
+    },
+    {
+      "id": "sv_0584",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مستقيماً",
+      "target": "rakt fram"
+    },
+    {
+      "id": "sv_0585",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قريب",
+      "target": "nära"
+    },
+    {
+      "id": "sv_0586",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "بعيد",
+      "target": "avlägsen"
+    },
+    {
+      "id": "sv_0639",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حي سكني",
+      "target": "en stadsdel"
+    },
+    {
+      "id": "sv_0640",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ميدان",
+      "target": "ett torg"
+    },
+    {
+      "id": "sv_0641",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جسر",
+      "target": "en bro"
+    },
+    {
+      "id": "sv_0642",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مخبز",
+      "target": "ett bageri"
+    },
+    {
+      "id": "sv_0643",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مطعم",
+      "target": "en restaurang"
+    },
+    {
+      "id": "sv_0644",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مكتب بريد",
+      "target": "ett postkontor"
+    },
+    {
+      "id": "sv_0645",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شمال",
+      "target": "norr"
+    },
+    {
+      "id": "sv_0646",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جنوب",
+      "target": "söder"
+    },
+    {
+      "id": "sv_0647",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شرق",
+      "target": "öster"
+    },
+    {
+      "id": "sv_0648",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "غرب",
+      "target": "väster"
+    },
+    {
+      "id": "sv_0696",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مبنى",
+      "target": "en byggnad"
+    },
+    {
+      "id": "sv_0697",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "تقاطع طرق",
+      "target": "en korsning"
+    },
+    {
+      "id": "sv_0698",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "رصيف المشاة",
+      "target": "en trottoar"
+    },
+    {
+      "id": "sv_0699",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ممر المشاة",
+      "target": "ett övergångsställe"
+    },
+    {
+      "id": "sv_0700",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "عنوان",
+      "target": "en adress"
+    },
+    {
+      "id": "sv_0701",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مركز المدينة",
+      "target": "ett centrum"
+    },
+    {
+      "id": "sv_0702",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قرية",
+      "target": "en by"
+    },
+    {
+      "id": "sv_0703",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متحف",
+      "target": "ett museum"
+    },
+    {
+      "id": "sv_0704",
+      "lvl": "3",
+      "pos": "phrase",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "اتجه نحو اليمين",
+      "target": "sväng till höger"
+    },
+    {
+      "id": "sv_0587",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس",
+      "target": "en ingenjör"
+    },
+    {
+      "id": "sv_0588",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ممرض",
+      "target": "en sjuksköterska"
+    },
+    {
+      "id": "sv_0589",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طباخ",
+      "target": "en kock"
+    },
+    {
+      "id": "sv_0590",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "نجار",
+      "target": "en snickare"
+    },
+    {
+      "id": "sv_0591",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مزارع",
+      "target": "en bonde"
+    },
+    {
+      "id": "sv_0592",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رياضة",
+      "target": "en sport"
+    },
+    {
+      "id": "sv_0593",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة القدم",
+      "target": "en fotboll"
+    },
+    {
+      "id": "sv_0594",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة السلة",
+      "target": "en basketboll"
+    },
+    {
+      "id": "sv_0595",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباحة",
+      "target": "en simning"
+    },
+    {
+      "id": "sv_0596",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "جري",
+      "target": "en löpning"
+    },
+    {
+      "id": "sv_0597",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة",
+      "target": "en boll"
+    },
+    {
+      "id": "sv_0649",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طيار",
+      "target": "en pilot"
+    },
+    {
+      "id": "sv_0650",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "خياط",
+      "target": "en skräddare"
+    },
+    {
+      "id": "sv_0651",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "حلاق",
+      "target": "en frisör"
+    },
+    {
+      "id": "sv_0652",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "بائع",
+      "target": "en säljare"
+    },
+    {
+      "id": "sv_0653",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مبرمج",
+      "target": "en programmerare"
+    },
+    {
+      "id": "sv_0654",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة الطائرة",
+      "target": "en volleyboll"
+    },
+    {
+      "id": "sv_0655",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تنس",
+      "target": "en tennis"
+    },
+    {
+      "id": "sv_0656",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "فريق رياضي",
+      "target": "ett lag"
+    },
+    {
+      "id": "sv_0657",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مدرب",
+      "target": "en tränare"
+    },
+    {
+      "id": "sv_0658",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ملعب",
+      "target": "en stadion"
+    },
+    {
+      "id": "sv_0705",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس معماري",
+      "target": "en arkitekt"
+    },
+    {
+      "id": "sv_0706",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صيدلي",
+      "target": "en apotekare"
+    },
+    {
+      "id": "sv_0707",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صحفي",
+      "target": "en journalist"
+    },
+    {
+      "id": "sv_0708",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مترجم",
+      "target": "en översättare"
+    },
+    {
+      "id": "sv_0709",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كهربائي",
+      "target": "en elektriker"
+    },
+    {
+      "id": "sv_0710",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مباراة",
+      "target": "en match"
+    },
+    {
+      "id": "sv_0711",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "بطولة",
+      "target": "ett mästerskap"
+    },
+    {
+      "id": "sv_0712",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تدريب رياضي",
+      "target": "en träning"
+    },
+    {
+      "id": "sv_0713",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "فائز",
+      "target": "en vinnare"
+    },
+    {
+      "id": "sv_0598",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خشب",
+      "target": "ett trä"
+    },
+    {
+      "id": "sv_0599",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زجاج",
+      "target": "ett fönsterglas"
+    },
+    {
+      "id": "sv_0600",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حديد",
+      "target": "ett järn"
+    },
+    {
+      "id": "sv_0601",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بلاستيك",
+      "target": "en plast"
+    },
+    {
+      "id": "sv_0602",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قطن",
+      "target": "en bomull"
+    },
+    {
+      "id": "sv_0603",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "متجر",
+      "target": "en butik"
+    },
+    {
+      "id": "sv_0604",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "سعر",
+      "target": "ett pris"
+    },
+    {
+      "id": "sv_0605",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نقود",
+      "target": "en sedel"
+    },
+    {
+      "id": "sv_0606",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رخيص",
+      "target": "billig"
+    },
+    {
+      "id": "sv_0607",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "غالي الثمن",
+      "target": "dyr"
+    },
+    {
+      "id": "sv_0608",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجر",
+      "target": "en sten"
+    },
+    {
+      "id": "sv_0659",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صوف",
+      "target": "en ull"
+    },
+    {
+      "id": "sv_0660",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حرير",
+      "target": "ett siden"
+    },
+    {
+      "id": "sv_0661",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جلد طبيعي",
+      "target": "ett läder"
+    },
+    {
+      "id": "sv_0662",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نحاس",
+      "target": "en koppar"
+    },
+    {
+      "id": "sv_0663",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قماش",
+      "target": "ett tyg"
+    },
+    {
+      "id": "sv_0664",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فاتورة شراء",
+      "target": "en faktura"
+    },
+    {
+      "id": "sv_0665",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "تخفيض",
+      "target": "en rabatt"
+    },
+    {
+      "id": "sv_0666",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بقالة",
+      "target": "en mataffär"
+    },
+    {
+      "id": "sv_0667",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زبون",
+      "target": "en kund"
+    },
+    {
+      "id": "sv_0668",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صندوق الدفع",
+      "target": "en kassa"
+    },
+    {
+      "id": "sv_0714",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ألمنيوم",
+      "target": "ett aluminium"
+    },
+    {
+      "id": "sv_0715",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فولاذ",
+      "target": "ett stål"
+    },
+    {
+      "id": "sv_0716",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خزف",
+      "target": "en keramik"
+    },
+    {
+      "id": "sv_0717",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "مطاط",
+      "target": "ett gummi"
+    },
+    {
+      "id": "sv_0718",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "إيصال دفع",
+      "target": "ett kvitto"
+    },
+    {
+      "id": "sv_0719",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قائمة التسوق",
+      "target": "en inköpslista"
+    },
+    {
+      "id": "sv_0720",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "عربة التسوق",
+      "target": "en kundvagn"
+    },
+    {
+      "id": "sv_0721",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جودة عالية",
+      "target": "en hög kvalitet"
+    },
+    {
+      "id": "sv_0722",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "يشتري",
+      "target": "köpa"
+    },
+    {
+      "id": "sv_0543",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شمس",
+      "target": "en sol"
+    },
+    {
+      "id": "sv_0544",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سماء",
+      "target": "en himmel"
+    },
+    {
+      "id": "sv_0545",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سحابة",
+      "target": "ett moln"
+    },
+    {
+      "id": "sv_0546",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مطر",
+      "target": "ett regn"
+    },
+    {
+      "id": "sv_0547",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ثلج",
+      "target": "en snö"
+    },
+    {
+      "id": "sv_0548",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رياح",
+      "target": "en vind"
+    },
+    {
+      "id": "sv_0549",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحر",
+      "target": "ett hav"
+    },
+    {
+      "id": "sv_0550",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جبل",
+      "target": "ett berg"
+    },
+    {
+      "id": "sv_0551",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نهر",
+      "target": "en flod"
+    },
+    {
+      "id": "sv_0552",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "غابة",
+      "target": "en skog"
+    },
+    {
+      "id": "sv_0553",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "طقس",
+      "target": "ett väder"
+    },
+    {
+      "id": "sv_0609",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحيرة",
+      "target": "en sjö"
+    },
+    {
+      "id": "sv_0610",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جزيرة",
+      "target": "en ö"
+    },
+    {
+      "id": "sv_0611",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "صحراء",
+      "target": "en öken"
+    },
+    {
+      "id": "sv_0612",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شاطئ",
+      "target": "en strand"
+    },
+    {
+      "id": "sv_0613",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "عاصفة",
+      "target": "en storm"
+    },
+    {
+      "id": "sv_0614",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ضباب",
+      "target": "en dimma"
+    },
+    {
+      "id": "sv_0615",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قوس قزح",
+      "target": "en regnbåge"
+    },
+    {
+      "id": "sv_0616",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مشمس",
+      "target": "solig"
+    },
+    {
+      "id": "sv_0617",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ممطر",
+      "target": "regnig"
+    },
+    {
+      "id": "sv_0618",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بارد",
+      "target": "kall"
+    },
+    {
+      "id": "sv_0669",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مناخ",
+      "target": "ett klimat"
+    },
+    {
+      "id": "sv_0670",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "فصل الربيع",
+      "target": "en vår"
+    },
+    {
+      "id": "sv_0671",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "فصل الخريف",
+      "target": "en höst"
+    },
+    {
+      "id": "sv_0672",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شلال",
+      "target": "ett vattenfall"
+    },
+    {
+      "id": "sv_0673",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "وادي",
+      "target": "en dal"
+    },
+    {
+      "id": "sv_0674",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رطوبة",
+      "target": "en luftfuktighet"
+    },
+    {
+      "id": "sv_0675",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "درجة الحرارة",
+      "target": "en temperatur"
+    },
+    {
+      "id": "sv_0676",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رعد",
+      "target": "en åska"
+    },
+    {
+      "id": "sv_0677",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "طبيعة",
+      "target": "en natur"
+    },
+    {
+      "id": "sv_0565",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة",
+      "target": "en bil"
+    },
+    {
+      "id": "sv_0566",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حافلة",
+      "target": "en buss"
+    },
+    {
+      "id": "sv_0567",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار",
+      "target": "ett tåg"
+    },
+    {
+      "id": "sv_0568",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طائرة",
+      "target": "ett flygplan"
+    },
+    {
+      "id": "sv_0569",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفينة",
+      "target": "ett skepp"
+    },
+    {
+      "id": "sv_0570",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "دراجة هوائية",
+      "target": "en cykel"
+    },
+    {
+      "id": "sv_0571",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة أجرة",
+      "target": "en taxi"
+    },
+    {
+      "id": "sv_0572",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "تذكرة",
+      "target": "en biljett"
+    },
+    {
+      "id": "sv_0573",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حقيبة سفر",
+      "target": "en resväska"
+    },
+    {
+      "id": "sv_0574",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مطار",
+      "target": "en flygplats"
+    },
+    {
+      "id": "sv_0575",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طريق",
+      "target": "en väg"
+    },
+    {
+      "id": "sv_0629",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة قطار",
+      "target": "en tågstation"
+    },
+    {
+      "id": "sv_0630",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "موقف حافلات",
+      "target": "en busshållplats"
+    },
+    {
+      "id": "sv_0631",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار الأنفاق",
+      "target": "en tunnelbana"
+    },
+    {
+      "id": "sv_0632",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "فندق",
+      "target": "ett hotell"
+    },
+    {
+      "id": "sv_0633",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "جواز سفر",
+      "target": "ett pass"
+    },
+    {
+      "id": "sv_0634",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "خريطة",
+      "target": "en karta"
+    },
+    {
+      "id": "sv_0635",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "رحلة سفر",
+      "target": "en resa"
+    },
+    {
+      "id": "sv_0636",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مسافر",
+      "target": "en passagerare"
+    },
+    {
+      "id": "sv_0637",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سائق",
+      "target": "en förare"
+    },
+    {
+      "id": "sv_0638",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ميناء",
+      "target": "en hamn"
+    },
+    {
+      "id": "sv_0687",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حجز فندقي",
+      "target": "en bokning"
+    },
+    {
+      "id": "sv_0688",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "إقلاع الطائرة",
+      "target": "en avgång"
+    },
+    {
+      "id": "sv_0689",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "هبوط الطائرة",
+      "target": "en landning"
+    },
+    {
+      "id": "sv_0690",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ازدحام مروري",
+      "target": "en bilkö"
+    },
+    {
+      "id": "sv_0691",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "إشارة مرور",
+      "target": "ett trafikljus"
+    },
+    {
+      "id": "sv_0692",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "رخصة قيادة",
+      "target": "ett körkort"
+    },
+    {
+      "id": "sv_0693",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة وقود",
+      "target": "en bensinstation"
+    },
+    {
+      "id": "sv_0694",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "بطاقة صعود الطائرة",
+      "target": "ett boardingkort"
+    },
+    {
+      "id": "sv_0695",
+      "lvl": "3",
+      "pos": "verb",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "يسافر",
+      "target": "resa"
+    }
+  ]
+}

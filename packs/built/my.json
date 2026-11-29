@@ -1,0 +1,3292 @@
+{
+  "lang": "my",
+  "generated_at_utc": "2026-11-29T06:33:20Z",
+  "count": 365,
+  "items": [
+    {
+      "id": "my_0001",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زعتر",
+      "target": "သိုင်းမ်"
+    },
+    {
+      "id": "my_0002",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زنجبيل",
+      "target": "ချင်း"
+    },
+    {
+      "id": "my_0003",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سمسم",
+      "target": "နှမ်း"
+    },
+    {
+      "id": "my_0004",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "لوز",
+      "target": "ဗာဒံစေ့"
+    },
+    {
+      "id": "my_0005",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "جوز",
+      "target": "ဝေါလ်နပ်သီး"
+    },
+    {
+      "id": "my_0006",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كركم",
+      "target": "နနွင်း"
+    },
+    {
+      "id": "my_0007",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "هيل",
+      "target": "ဖာလာ"
+    },
+    {
+      "id": "my_0008",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرنفل",
+      "target": "လေးညှင်း"
+    },
+    {
+      "id": "my_0009",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كزبرة",
+      "target": "နံနံပင်"
+    },
+    {
+      "id": "my_0010",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "بقدونس",
+      "target": "ပါစလေ"
+    },
+    {
+      "id": "my_0011",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقرأ",
+      "target": "ဖတ်"
+    },
+    {
+      "id": "my_0012",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتب",
+      "target": "ရေး"
+    },
+    {
+      "id": "my_0013",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتعلم",
+      "target": "သင်ယူ"
+    },
+    {
+      "id": "my_0014",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يدرس",
+      "target": "စာကျက်"
+    },
+    {
+      "id": "my_0015",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسمع",
+      "target": "နားထောင်"
+    },
+    {
+      "id": "my_0016",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتحدث",
+      "target": "ပြော"
+    },
+    {
+      "id": "my_0017",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يرى",
+      "target": "မြင်"
+    },
+    {
+      "id": "my_0018",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يذهب",
+      "target": "သွား"
+    },
+    {
+      "id": "my_0019",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأتي",
+      "target": "လာ"
+    },
+    {
+      "id": "my_0020",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأكل",
+      "target": "စား"
+    },
+    {
+      "id": "my_0021",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرب",
+      "target": "သောက်"
+    },
+    {
+      "id": "my_0022",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينام",
+      "target": "အိပ်"
+    },
+    {
+      "id": "my_0023",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعمل",
+      "target": "အလုပ်လုပ်"
+    },
+    {
+      "id": "my_0024",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يلعب",
+      "target": "ကစား"
+    },
+    {
+      "id": "my_0025",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يساعد",
+      "target": "ကူညီ"
+    },
+    {
+      "id": "my_0026",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعرف",
+      "target": "သိ"
+    },
+    {
+      "id": "my_0027",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفكر",
+      "target": "စဉ်းစား"
+    },
+    {
+      "id": "my_0028",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفتح",
+      "target": "ဖွင့်"
+    },
+    {
+      "id": "my_0029",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يغلق",
+      "target": "ပိတ်"
+    },
+    {
+      "id": "my_0030",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفهم",
+      "target": "နားလည်"
+    },
+    {
+      "id": "my_0031",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتذكر",
+      "target": "မှတ်မိ"
+    },
+    {
+      "id": "my_0032",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينسى",
+      "target": "မေ့"
+    },
+    {
+      "id": "my_0033",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرح",
+      "target": "ရှင်းပြ"
+    },
+    {
+      "id": "my_0034",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسأل",
+      "target": "မေး"
+    },
+    {
+      "id": "my_0035",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يجيب",
+      "target": "ဖြေ"
+    },
+    {
+      "id": "my_0036",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحاول",
+      "target": "ကြိုးစား"
+    },
+    {
+      "id": "my_0037",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبدأ",
+      "target": "စ"
+    },
+    {
+      "id": "my_0038",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينهي",
+      "target": "ပြီး"
+    },
+    {
+      "id": "my_0039",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبني",
+      "target": "ဆောက်"
+    },
+    {
+      "id": "my_0040",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يختار",
+      "target": "ရွေး"
+    },
+    {
+      "id": "my_0041",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحلل",
+      "target": "ခွဲခြမ်းစိတ်ဖြာ"
+    },
+    {
+      "id": "my_0042",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقارن",
+      "target": "နှိုင်းယှဉ်"
+    },
+    {
+      "id": "my_0043",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينظم",
+      "target": "စီစဉ်"
+    },
+    {
+      "id": "my_0044",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحسن",
+      "target": "တိုးတက်"
+    },
+    {
+      "id": "my_0045",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتشف",
+      "target": "ရှာဖွေတွေ့ရှိ"
+    },
+    {
+      "id": "my_0046",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنا",
+      "target": "ကျွန်တော်"
+    },
+    {
+      "id": "my_0047",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنت",
+      "target": "မင်း"
+    },
+    {
+      "id": "my_0048",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "نحن",
+      "target": "ကျွန်တော်တို့"
+    },
+    {
+      "id": "my_0049",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هو",
+      "target": "သူ"
+    },
+    {
+      "id": "my_0050",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هي",
+      "target": "သူမ"
+    },
+    {
+      "id": "my_0051",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هم",
+      "target": "သူတို့"
+    },
+    {
+      "id": "my_0052",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هنا",
+      "target": "ဒီမှာ"
+    },
+    {
+      "id": "my_0053",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هناك",
+      "target": "ဟိုမှာ"
+    },
+    {
+      "id": "my_0054",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "الآن",
+      "target": "အခု"
+    },
+    {
+      "id": "my_0055",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "دائماً",
+      "target": "အမြဲတမ်း"
+    },
+    {
+      "id": "my_0056",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أبداً",
+      "target": "ဘယ်တော့မှ"
+    },
+    {
+      "id": "my_0057",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "معاً",
+      "target": "အတူတူ"
+    },
+    {
+      "id": "my_0058",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "و",
+      "target": "နှင့်"
+    },
+    {
+      "id": "my_0059",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أو",
+      "target": "သို့မဟုတ်"
+    },
+    {
+      "id": "my_0060",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لكن",
+      "target": "ဒါပေမဲ့"
+    },
+    {
+      "id": "my_0061",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأن",
+      "target": "ဘာလို့လဲဆိုတော့"
+    },
+    {
+      "id": "my_0062",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "في",
+      "target": "ထဲမှာ"
+    },
+    {
+      "id": "my_0063",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "على",
+      "target": "အပေါ်မှာ"
+    },
+    {
+      "id": "my_0064",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "تحت",
+      "target": "အောက်မှာ"
+    },
+    {
+      "id": "my_0065",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بين",
+      "target": "ကြားမှာ"
+    },
+    {
+      "id": "my_0066",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "قبل",
+      "target": "အရင်"
+    },
+    {
+      "id": "my_0067",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بعد",
+      "target": "နောက်"
+    },
+    {
+      "id": "my_0068",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "خلال",
+      "target": "အတွင်း"
+    },
+    {
+      "id": "my_0069",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أحياناً",
+      "target": "တစ်ခါတစ်ရံ"
+    },
+    {
+      "id": "my_0070",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "غالباً",
+      "target": "မကြာခဏ"
+    },
+    {
+      "id": "my_0071",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "سريعاً",
+      "target": "မြန်မြန်"
+    },
+    {
+      "id": "my_0072",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ببطء",
+      "target": "ဖြည်းဖြည်း"
+    },
+    {
+      "id": "my_0073",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ومع ذلك",
+      "target": "သို့သော်"
+    },
+    {
+      "id": "my_0074",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لذلك",
+      "target": "ထို့ကြောင့်"
+    },
+    {
+      "id": "my_0075",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بينما",
+      "target": "တစ်ချိန်တည်းမှာ"
+    },
+    {
+      "id": "my_0076",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صفر",
+      "target": "သုည"
+    },
+    {
+      "id": "my_0077",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "واحد",
+      "target": "တစ်"
+    },
+    {
+      "id": "my_0078",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عشرة",
+      "target": "ဆယ်"
+    },
+    {
+      "id": "my_0079",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مئة",
+      "target": "တစ်ရာ"
+    },
+    {
+      "id": "my_0080",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ألف",
+      "target": "တစ်ထောင်"
+    },
+    {
+      "id": "my_0081",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "وقت",
+      "target": "အချိန်"
+    },
+    {
+      "id": "my_0082",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثانية",
+      "target": "စက္ကန့်"
+    },
+    {
+      "id": "my_0083",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دقيقة",
+      "target": "မိနစ်"
+    },
+    {
+      "id": "my_0084",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ساعة زمنية",
+      "target": "နာရီ"
+    },
+    {
+      "id": "my_0085",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "يوم",
+      "target": "နေ့"
+    },
+    {
+      "id": "my_0086",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أسبوع",
+      "target": "အပတ်"
+    },
+    {
+      "id": "my_0087",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "شهر",
+      "target": "လ"
+    },
+    {
+      "id": "my_0088",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سنة",
+      "target": "နှစ်"
+    },
+    {
+      "id": "my_0089",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صباح",
+      "target": "မနက်"
+    },
+    {
+      "id": "my_0090",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مساء",
+      "target": "ညနေ"
+    },
+    {
+      "id": "my_0091",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ليل",
+      "target": "ည"
+    },
+    {
+      "id": "my_0092",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اليوم",
+      "target": "ဒီနေ့"
+    },
+    {
+      "id": "my_0093",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "غداً",
+      "target": "မနက်ဖြန်"
+    },
+    {
+      "id": "my_0094",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أمس",
+      "target": "မနေ့က"
+    },
+    {
+      "id": "my_0095",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ظهيرة",
+      "target": "နေ့လယ်"
+    },
+    {
+      "id": "my_0096",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "منتصف الليل",
+      "target": "သန်းခေါင်"
+    },
+    {
+      "id": "my_0097",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تقويم",
+      "target": "ပြက္ခဒိန်"
+    },
+    {
+      "id": "my_0098",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "جدول مواعيد",
+      "target": "အချိန်ဇယား"
+    },
+    {
+      "id": "my_0099",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الربيع",
+      "target": "နွေဦး"
+    },
+    {
+      "id": "my_0100",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الصيف",
+      "target": "နွေရာသီ"
+    },
+    {
+      "id": "my_0101",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الخريف",
+      "target": "ဆောင်းဦး"
+    },
+    {
+      "id": "my_0102",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الشتاء",
+      "target": "ဆောင်းရာသီ"
+    },
+    {
+      "id": "my_0103",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عقد زمني",
+      "target": "ဆယ်စုနှစ်"
+    },
+    {
+      "id": "my_0104",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "قرن زمني",
+      "target": "ရာစုနှစ်"
+    },
+    {
+      "id": "my_0105",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "موعد نهائي",
+      "target": "နောက်ဆုံးသတ်မှတ်ရက်"
+    },
+    {
+      "id": "my_0106",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب",
+      "target": "ကွန်ပျူတာ"
+    },
+    {
+      "id": "my_0107",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "هاتف",
+      "target": "ဖုန်း"
+    },
+    {
+      "id": "my_0108",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاشة",
+      "target": "မျက်နှာပြင်"
+    },
+    {
+      "id": "my_0109",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "لوحة مفاتيح",
+      "target": "ကီးဘုတ်"
+    },
+    {
+      "id": "my_0110",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "فأرة حاسوب",
+      "target": "မောက်စ်"
+    },
+    {
+      "id": "my_0111",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "إنترنت",
+      "target": "အင်တာနက်"
+    },
+    {
+      "id": "my_0112",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكتب",
+      "target": "စားပွဲ"
+    },
+    {
+      "id": "my_0113",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ورقة",
+      "target": "စာရွက်"
+    },
+    {
+      "id": "my_0114",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ملف",
+      "target": "ဖိုင်"
+    },
+    {
+      "id": "my_0115",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "رسالة",
+      "target": "သတင်းစကား"
+    },
+    {
+      "id": "my_0116",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بريد إلكتروني",
+      "target": "အီးမေးလ်"
+    },
+    {
+      "id": "my_0117",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بطارية",
+      "target": "ဘက်ထရီ"
+    },
+    {
+      "id": "my_0118",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاحن",
+      "target": "အားသွင်းကြိုး"
+    },
+    {
+      "id": "my_0119",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب محمول",
+      "target": "လက်ပ်တော့"
+    },
+    {
+      "id": "my_0120",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "جهاز لوحي",
+      "target": "တက်ဘလက်"
+    },
+    {
+      "id": "my_0121",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "طابعة",
+      "target": "ပရင်တာ"
+    },
+    {
+      "id": "my_0122",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مجلد",
+      "target": "ဖိုဒါ"
+    },
+    {
+      "id": "my_0123",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كلمة مرور",
+      "target": "စကားဝှက်"
+    },
+    {
+      "id": "my_0124",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "موقع إلكتروني",
+      "target": "ဝဘ်ဆိုက်"
+    },
+    {
+      "id": "my_0125",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تطبيق",
+      "target": "အက်ပလီကေးရှင်း"
+    },
+    {
+      "id": "my_0126",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "سماعات رأس",
+      "target": "နားကြပ်"
+    },
+    {
+      "id": "my_0127",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكبر صوت",
+      "target": "စပီကာ"
+    },
+    {
+      "id": "my_0128",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كاميرا",
+      "target": "ကင်မရာ"
+    },
+    {
+      "id": "my_0129",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "دباسة",
+      "target": "စာချုပ်ချုပ်စက်"
+    },
+    {
+      "id": "my_0130",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مشبك ورق",
+      "target": "စက္ကူညှပ်"
+    },
+    {
+      "id": "my_0131",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "برمجيات",
+      "target": "ဆော့ဖ်ဝဲ"
+    },
+    {
+      "id": "my_0132",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "عتاد حاسوب",
+      "target": "ဟာ့ဒ်ဝဲ"
+    },
+    {
+      "id": "my_0133",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "قاعدة بيانات",
+      "target": "ဒေတာဘေ့စ်"
+    },
+    {
+      "id": "my_0134",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "نسخة احتياطية",
+      "target": "အရန်သိမ်းဆည်းမှု"
+    },
+    {
+      "id": "my_0135",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تحديث",
+      "target": "အပ်ဒိတ်"
+    },
+    {
+      "id": "my_0136",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مرحباً",
+      "target": "မင်္ဂလာပါ"
+    },
+    {
+      "id": "my_0137",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "صباح الخير",
+      "target": "မင်္ဂလာနံနက်ခင်းပါ"
+    },
+    {
+      "id": "my_0138",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مساء الخير",
+      "target": "မင်္ဂလာညနေခင်းပါ"
+    },
+    {
+      "id": "my_0139",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تصبح على خير",
+      "target": "ကောင်းသောညပါ"
+    },
+    {
+      "id": "my_0140",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "من فضلك",
+      "target": "ကျေးဇူးပြု၍"
+    },
+    {
+      "id": "my_0141",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً لك",
+      "target": "ကျေးဇူးတင်ပါတယ်"
+    },
+    {
+      "id": "my_0142",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عفواً",
+      "target": "ရပါတယ်"
+    },
+    {
+      "id": "my_0143",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لو سمحت",
+      "target": "ခွင့်ပြုပါ"
+    },
+    {
+      "id": "my_0144",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا آسف",
+      "target": "တောင်းပန်ပါတယ်"
+    },
+    {
+      "id": "my_0145",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "إلى اللقاء",
+      "target": "သွားတော့မယ်"
+    },
+    {
+      "id": "my_0146",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "نعم",
+      "target": "ဟုတ်ကဲ့"
+    },
+    {
+      "id": "my_0147",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا",
+      "target": "မဟုတ်ပါ"
+    },
+    {
+      "id": "my_0148",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "كيف حالك",
+      "target": "နေကောင်းလား"
+    },
+    {
+      "id": "my_0149",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا بخير",
+      "target": "နေကောင်းပါတယ်"
+    },
+    {
+      "id": "my_0150",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تشرفت بلقائك",
+      "target": "တွေ့ရတာ ဝမ်းသာပါတယ်"
+    },
+    {
+      "id": "my_0151",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أراك لاحقاً",
+      "target": "နောက်မှတွေ့မယ်"
+    },
+    {
+      "id": "my_0152",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "اعتن بنفسك",
+      "target": "ဂရုစိုက်ပါ"
+    },
+    {
+      "id": "my_0153",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا مشكلة",
+      "target": "ကိစ္စမရှိပါဘူး"
+    },
+    {
+      "id": "my_0154",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالتأكيد",
+      "target": "ဟုတ်ကဲ့ပေါ့"
+    },
+    {
+      "id": "my_0155",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عمل رائع",
+      "target": "တော်လိုက်တာ"
+    },
+    {
+      "id": "my_0156",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أقدر مساعدتك",
+      "target": "ကူညီပေးတာကို ကျေးဇူးတင်ပါတယ်"
+    },
+    {
+      "id": "my_0157",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك المساعدة",
+      "target": "ကူညီပေးနိုင်မလား"
+    },
+    {
+      "id": "my_0158",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "يوم سعيد لك",
+      "target": "နေ့ရက်ကောင်းလေးဖြစ်ပါစေ"
+    },
+    {
+      "id": "my_0159",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أتمنى لك التوفيق",
+      "target": "အောင်မြင်ပါစေ"
+    },
+    {
+      "id": "my_0160",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أشكرك جزيلاً",
+      "target": "အများကြီးကျေးဇူးတင်ပါတယ်"
+    },
+    {
+      "id": "my_0161",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مدرسة",
+      "target": "ကျောင်း"
+    },
+    {
+      "id": "my_0162",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "كتاب",
+      "target": "စာအုပ်"
+    },
+    {
+      "id": "my_0163",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "دفتر",
+      "target": "မှတ်စုစာအုပ်"
+    },
+    {
+      "id": "my_0164",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم حبر",
+      "target": "ဘောပင်"
+    },
+    {
+      "id": "my_0165",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم رصاص",
+      "target": "ခဲတံ"
+    },
+    {
+      "id": "my_0166",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "ممحاة",
+      "target": "ခဲဖျက်"
+    },
+    {
+      "id": "my_0167",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مسطرة",
+      "target": "ပေတံ"
+    },
+    {
+      "id": "my_0168",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "حقيبة ظهر",
+      "target": "ကျောပိုးအိတ်"
+    },
+    {
+      "id": "my_0169",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "فصل دراسي",
+      "target": "စာသင်ခန်း"
+    },
+    {
+      "id": "my_0170",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "معلم",
+      "target": "ဆရာ"
+    },
+    {
+      "id": "my_0171",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "طالب",
+      "target": "ကျောင်းသား"
+    },
+    {
+      "id": "my_0172",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درس",
+      "target": "သင်ခန်းစာ"
+    },
+    {
+      "id": "my_0173",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "واجب منزلي",
+      "target": "အိမ်စာ"
+    },
+    {
+      "id": "my_0174",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "امتحان",
+      "target": "စာမေးပွဲ"
+    },
+    {
+      "id": "my_0175",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مكتبة",
+      "target": "စာကြည့်တိုက်"
+    },
+    {
+      "id": "my_0176",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "جامعة",
+      "target": "တက္ကသိုလ်"
+    },
+    {
+      "id": "my_0177",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "سبورة",
+      "target": "သင်ပုန်း"
+    },
+    {
+      "id": "my_0178",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مبراة",
+      "target": "ခဲချွန်"
+    },
+    {
+      "id": "my_0179",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مقص ورق",
+      "target": "ကတ်ကြေး"
+    },
+    {
+      "id": "my_0180",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صمغ",
+      "target": "ကော်"
+    },
+    {
+      "id": "my_0181",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قاموس",
+      "target": "အဘိဓာန်"
+    },
+    {
+      "id": "my_0182",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صفحة",
+      "target": "စာမျက်နှာ"
+    },
+    {
+      "id": "my_0183",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مادة دراسية",
+      "target": "ဘာသာရပ်"
+    },
+    {
+      "id": "my_0184",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درجة علمية",
+      "target": "အဆင့်"
+    },
+    {
+      "id": "my_0185",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "شهادة",
+      "target": "လက်မှတ်"
+    },
+    {
+      "id": "my_0186",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مختبر",
+      "target": "ဓာတ်ခွဲခန်း"
+    },
+    {
+      "id": "my_0187",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "منهج دراسي",
+      "target": "သင်ရိုးညွှန်းတမ်း"
+    },
+    {
+      "id": "my_0188",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "محاضرة",
+      "target": "ပို့ချချက်"
+    },
+    {
+      "id": "my_0189",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "بحث علمي",
+      "target": "သုတေသန"
+    },
+    {
+      "id": "my_0190",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "تخرج",
+      "target": "ဘွဲ့နှင်းသဘင်"
+    },
+    {
+      "id": "my_0191",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "قطة",
+      "target": "ကြောင်"
+    },
+    {
+      "id": "my_0192",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "كلب",
+      "target": "ခွေး"
+    },
+    {
+      "id": "my_0193",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "طائر",
+      "target": "ငှက်"
+    },
+    {
+      "id": "my_0194",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حصان",
+      "target": "မြင်း"
+    },
+    {
+      "id": "my_0195",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بقرة",
+      "target": "နွား"
+    },
+    {
+      "id": "my_0196",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "خروف",
+      "target": "သိုး"
+    },
+    {
+      "id": "my_0197",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جمل",
+      "target": "ကုလားအုတ်"
+    },
+    {
+      "id": "my_0198",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أسد",
+      "target": "ခြင်္သေ့"
+    },
+    {
+      "id": "my_0199",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فيل",
+      "target": "ဆင်"
+    },
+    {
+      "id": "my_0200",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أرنب",
+      "target": "ယုန်"
+    },
+    {
+      "id": "my_0201",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطة",
+      "target": "ဘဲ"
+    },
+    {
+      "id": "my_0202",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نحلة",
+      "target": "ပျား"
+    },
+    {
+      "id": "my_0203",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فراشة",
+      "target": "လိပ်ပြာ"
+    },
+    {
+      "id": "my_0204",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نبات",
+      "target": "အပင်"
+    },
+    {
+      "id": "my_0205",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "ورقة شجر",
+      "target": "အရွက်"
+    },
+    {
+      "id": "my_0207",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غزال",
+      "target": "သမင်"
+    },
+    {
+      "id": "my_0208",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "سلحفاة",
+      "target": "လိပ်"
+    },
+    {
+      "id": "my_0209",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "دلفين",
+      "target": "လင်းပိုင်"
+    },
+    {
+      "id": "my_0210",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حوت",
+      "target": "ဝေလငါး"
+    },
+    {
+      "id": "my_0211",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نسر",
+      "target": "လင်းယုန်"
+    },
+    {
+      "id": "my_0212",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حمامة",
+      "target": "ခို"
+    },
+    {
+      "id": "my_0213",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نملة",
+      "target": "ပုရွက်ဆိတ်"
+    },
+    {
+      "id": "my_0214",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بذرة",
+      "target": "အစေ့"
+    },
+    {
+      "id": "my_0215",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جذر",
+      "target": "အမြစ်"
+    },
+    {
+      "id": "my_0216",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غصن",
+      "target": "ကိုင်း"
+    },
+    {
+      "id": "my_0217",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطريق",
+      "target": "ပင်ဂွင်း"
+    },
+    {
+      "id": "my_0218",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "صقر",
+      "target": "စွန်"
+    },
+    {
+      "id": "my_0219",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نخلة",
+      "target": "အုန်းပင်"
+    },
+    {
+      "id": "my_0220",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "مرجان",
+      "target": "သန္တာ"
+    },
+    {
+      "id": "my_0221",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مدينة",
+      "target": "မြို့"
+    },
+    {
+      "id": "my_0222",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قرية",
+      "target": "ရွာ"
+    },
+    {
+      "id": "my_0223",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شارع",
+      "target": "လမ်း"
+    },
+    {
+      "id": "my_0224",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "منزل",
+      "target": "အိမ်"
+    },
+    {
+      "id": "my_0225",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مبنى",
+      "target": "အဆောက်အအုံ"
+    },
+    {
+      "id": "my_0226",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مستشفى",
+      "target": "ဆေးရုံ"
+    },
+    {
+      "id": "my_0227",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "سوق",
+      "target": "ဈေး"
+    },
+    {
+      "id": "my_0228",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متجر",
+      "target": "ဆိုင်"
+    },
+    {
+      "id": "my_0229",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حديقة عامة",
+      "target": "ပန်းခြံ"
+    },
+    {
+      "id": "my_0230",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جسر",
+      "target": "တံတား"
+    },
+    {
+      "id": "my_0231",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يمين",
+      "target": "ညာ"
+    },
+    {
+      "id": "my_0232",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يسار",
+      "target": "ဘယ်"
+    },
+    {
+      "id": "my_0233",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شمال",
+      "target": "မြောက်"
+    },
+    {
+      "id": "my_0234",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جنوب",
+      "target": "တောင်"
+    },
+    {
+      "id": "my_0235",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شرق",
+      "target": "အရှေ့"
+    },
+    {
+      "id": "my_0236",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "غرب",
+      "target": "အနောက်"
+    },
+    {
+      "id": "my_0237",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "صيدلية",
+      "target": "ဆေးဆိုင်"
+    },
+    {
+      "id": "my_0238",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مخبز",
+      "target": "မုန့်ဆိုင်"
+    },
+    {
+      "id": "my_0239",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مطعم",
+      "target": "စားသောက်ဆိုင်"
+    },
+    {
+      "id": "my_0240",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متحف",
+      "target": "ပြတိုက်"
+    },
+    {
+      "id": "my_0241",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مكتب بريد",
+      "target": "စာတိုက်"
+    },
+    {
+      "id": "my_0242",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "رصيف مشاة",
+      "target": "လမ်းလျှောက်လမ်း"
+    },
+    {
+      "id": "my_0243",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "تقاطع طرق",
+      "target": "လမ်းဆုံ"
+    },
+    {
+      "id": "my_0244",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "إشارة مرور",
+      "target": "မီးပွိုင့်"
+    },
+    {
+      "id": "my_0245",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "وسط المدينة",
+      "target": "မြို့လယ်"
+    },
+    {
+      "id": "my_0246",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ميدان عام",
+      "target": "ရင်ပြင်"
+    },
+    {
+      "id": "my_0247",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "موقف سيارات",
+      "target": "ကားပါကင်"
+    },
+    {
+      "id": "my_0248",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حي سكني",
+      "target": "ရပ်ကွက်"
+    },
+    {
+      "id": "my_0249",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "نفق",
+      "target": "ဥမင်"
+    },
+    {
+      "id": "my_0250",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ممر مشاة",
+      "target": "လမ်းကူး"
+    },
+    {
+      "id": "my_0251",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب",
+      "target": "ဆရာဝန်"
+    },
+    {
+      "id": "my_0252",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس",
+      "target": "အင်ဂျင်နီယာ"
+    },
+    {
+      "id": "my_0253",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ممرض",
+      "target": "သူနာပြု"
+    },
+    {
+      "id": "my_0254",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مزارع",
+      "target": "တောင်သူ"
+    },
+    {
+      "id": "my_0255",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طباخ",
+      "target": "စားဖိုမှူး"
+    },
+    {
+      "id": "my_0256",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طيار",
+      "target": "လေယာဉ်မှူး"
+    },
+    {
+      "id": "my_0257",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "نجار",
+      "target": "လက်သမား"
+    },
+    {
+      "id": "my_0258",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "خياط",
+      "target": "အဝတ်ချုပ်သမား"
+    },
+    {
+      "id": "my_0259",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رياضة",
+      "target": "အားကစား"
+    },
+    {
+      "id": "my_0260",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة قدم",
+      "target": "ဘောလုံး"
+    },
+    {
+      "id": "my_0261",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباحة",
+      "target": "ရေကူး"
+    },
+    {
+      "id": "my_0262",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "جري",
+      "target": "အပြေး"
+    },
+    {
+      "id": "my_0263",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة سلة",
+      "target": "ဘတ်စကက်ဘော"
+    },
+    {
+      "id": "my_0264",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "فريق",
+      "target": "အသင်း"
+    },
+    {
+      "id": "my_0265",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ملعب",
+      "target": "အားကစားကွင်း"
+    },
+    {
+      "id": "my_0266",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مبرمج",
+      "target": "ပရိုဂရမ်မာ"
+    },
+    {
+      "id": "my_0267",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "عالم",
+      "target": "သိပ္ပံပညာရှင်"
+    },
+    {
+      "id": "my_0268",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "معماري",
+      "target": "ဗိသုကာ"
+    },
+    {
+      "id": "my_0269",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب أسنان",
+      "target": "သွားဆရာဝန်"
+    },
+    {
+      "id": "my_0270",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كهربائي",
+      "target": "လျှပ်စစ်ပညာရှင်"
+    },
+    {
+      "id": "my_0271",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباك",
+      "target": "ပိုက်ပြင်သမား"
+    },
+    {
+      "id": "my_0272",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مدرب رياضي",
+      "target": "နည်းပြ"
+    },
+    {
+      "id": "my_0273",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة طائرة",
+      "target": "ဘော်လီဘော"
+    },
+    {
+      "id": "my_0274",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تنس",
+      "target": "တင်းနစ်"
+    },
+    {
+      "id": "my_0275",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ركوب الدراجات",
+      "target": "စက်ဘီးစီး"
+    },
+    {
+      "id": "my_0276",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تسلق الجبال",
+      "target": "တောင်တက်"
+    },
+    {
+      "id": "my_0277",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صيدلي",
+      "target": "ဆေးဝါးကျွမ်းကျင်သူ"
+    },
+    {
+      "id": "my_0278",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مترجم",
+      "target": "ဘာသာပြန်"
+    },
+    {
+      "id": "my_0279",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رماية بالقوس",
+      "target": "လေးပစ်"
+    },
+    {
+      "id": "my_0280",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ميدالية",
+      "target": "ဆုတံဆိပ်"
+    },
+    {
+      "id": "my_0281",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خشب",
+      "target": "သစ်သား"
+    },
+    {
+      "id": "my_0282",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "معدن",
+      "target": "သတ္တု"
+    },
+    {
+      "id": "my_0283",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بلاستيك",
+      "target": "ပလတ်စတစ်"
+    },
+    {
+      "id": "my_0284",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجر",
+      "target": "ကျောက်"
+    },
+    {
+      "id": "my_0285",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قطن",
+      "target": "ဝါဂွမ်း"
+    },
+    {
+      "id": "my_0286",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صوف",
+      "target": "သိုးမွေး"
+    },
+    {
+      "id": "my_0287",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جلد طبيعي",
+      "target": "သားရေ"
+    },
+    {
+      "id": "my_0288",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "سعر",
+      "target": "ဈေးနှုန်း"
+    },
+    {
+      "id": "my_0289",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نقود",
+      "target": "ငွေ"
+    },
+    {
+      "id": "my_0290",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صندوق",
+      "target": "သေတ္တာ"
+    },
+    {
+      "id": "my_0291",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "وزن",
+      "target": "အလေးချိန်"
+    },
+    {
+      "id": "my_0292",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجم",
+      "target": "အရွယ်အစား"
+    },
+    {
+      "id": "my_0293",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طول",
+      "target": "အလျား"
+    },
+    {
+      "id": "my_0294",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "متر",
+      "target": "မီတာ"
+    },
+    {
+      "id": "my_0295",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "كيلوغرام",
+      "target": "ကီလိုဂရမ်"
+    },
+    {
+      "id": "my_0296",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حرير",
+      "target": "ပိုးထည်"
+    },
+    {
+      "id": "my_0297",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "مطاط",
+      "target": "ရော်ဘာ"
+    },
+    {
+      "id": "my_0298",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فولاذ",
+      "target": "သံမဏိ"
+    },
+    {
+      "id": "my_0299",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نحاس",
+      "target": "ကြေးနီ"
+    },
+    {
+      "id": "my_0300",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طين",
+      "target": "မြေစေး"
+    },
+    {
+      "id": "my_0301",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رمل",
+      "target": "သဲ"
+    },
+    {
+      "id": "my_0302",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "إيصال شراء",
+      "target": "ငွေပေးချေမှုပြေစာ"
+    },
+    {
+      "id": "my_0303",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خصم سعر",
+      "target": "ဈေးလျှော့ခြင်း"
+    },
+    {
+      "id": "my_0304",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زبون",
+      "target": "ဝယ်သူ"
+    },
+    {
+      "id": "my_0305",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بائع",
+      "target": "ရောင်းသူ"
+    },
+    {
+      "id": "my_0306",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جودة",
+      "target": "အရည်အသွေး"
+    },
+    {
+      "id": "my_0307",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ألمنيوم",
+      "target": "အလူမီနီယမ်"
+    },
+    {
+      "id": "my_0308",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رخام",
+      "target": "စကျင်ကျောက်"
+    },
+    {
+      "id": "my_0309",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ضمان منتج",
+      "target": "အာမခံ"
+    },
+    {
+      "id": "my_0310",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فاتورة",
+      "target": "ကုန်ပစ္စည်းတောင်းခံလွှာ"
+    },
+    {
+      "id": "my_0311",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شمس",
+      "target": "နေ"
+    },
+    {
+      "id": "my_0313",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نجم",
+      "target": "ကြယ်"
+    },
+    {
+      "id": "my_0314",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سماء",
+      "target": "ကောင်းကင်"
+    },
+    {
+      "id": "my_0315",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سحابة",
+      "target": "တိမ်"
+    },
+    {
+      "id": "my_0316",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مطر",
+      "target": "မိုး"
+    },
+    {
+      "id": "my_0317",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ثلج",
+      "target": "နှင်း"
+    },
+    {
+      "id": "my_0318",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رياح",
+      "target": "လေ"
+    },
+    {
+      "id": "my_0319",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحر",
+      "target": "ပင်လယ်"
+    },
+    {
+      "id": "my_0320",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نهر",
+      "target": "မြစ်"
+    },
+    {
+      "id": "my_0322",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "غابة",
+      "target": "တော"
+    },
+    {
+      "id": "my_0323",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "صحراء",
+      "target": "သဲကန္တာရ"
+    },
+    {
+      "id": "my_0324",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جزيرة",
+      "target": "ကျွန်း"
+    },
+    {
+      "id": "my_0325",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "طقس",
+      "target": "ရာသီဥတု"
+    },
+    {
+      "id": "my_0326",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "محيط",
+      "target": "သမုဒ္ဒရာ"
+    },
+    {
+      "id": "my_0327",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحيرة",
+      "target": "အိုင်"
+    },
+    {
+      "id": "my_0328",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "وادي",
+      "target": "ချိုင့်ဝှမ်း"
+    },
+    {
+      "id": "my_0329",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شاطئ",
+      "target": "ကမ်းခြေ"
+    },
+    {
+      "id": "my_0330",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "عاصفة",
+      "target": "မုန်တိုင်း"
+    },
+    {
+      "id": "my_0331",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ضباب",
+      "target": "မြူ"
+    },
+    {
+      "id": "my_0332",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رعد",
+      "target": "မိုးချုန်း"
+    },
+    {
+      "id": "my_0333",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "برق",
+      "target": "လျှပ်စီး"
+    },
+    {
+      "id": "my_0334",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قوس قزح",
+      "target": "သက်တန့်"
+    },
+    {
+      "id": "my_0335",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شلال",
+      "target": "ရေတံခွန်"
+    },
+    {
+      "id": "my_0336",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "كوكب",
+      "target": "ဂြိုဟ်"
+    },
+    {
+      "id": "my_0337",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مناخ",
+      "target": "ရာသီဥတုအခြေအနေ"
+    },
+    {
+      "id": "my_0338",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رطوبة",
+      "target": "စိုထိုင်းဆ"
+    },
+    {
+      "id": "my_0339",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "أفق",
+      "target": "မိုးကုတ်စက်ဝိုင်း"
+    },
+    {
+      "id": "my_0340",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نسيم عليل",
+      "target": "လေပြေ"
+    },
+    {
+      "id": "my_0341",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة",
+      "target": "ကား"
+    },
+    {
+      "id": "my_0342",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حافلة",
+      "target": "ဘတ်စ်ကား"
+    },
+    {
+      "id": "my_0343",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار",
+      "target": "ရထား"
+    },
+    {
+      "id": "my_0344",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طائرة",
+      "target": "လေယာဉ်"
+    },
+    {
+      "id": "my_0345",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "دراجة هوائية",
+      "target": "စက်ဘီး"
+    },
+    {
+      "id": "my_0346",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفينة",
+      "target": "သင်္ဘော"
+    },
+    {
+      "id": "my_0347",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قارب",
+      "target": "လှေ"
+    },
+    {
+      "id": "my_0348",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة أجرة",
+      "target": "တက္ကစီ"
+    },
+    {
+      "id": "my_0351",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حقيبة سفر",
+      "target": "ခရီးဆောင်အိတ်"
+    },
+    {
+      "id": "my_0352",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفر",
+      "target": "ခရီးသွားခြင်း"
+    },
+    {
+      "id": "my_0353",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مطار",
+      "target": "လေဆိပ်"
+    },
+    {
+      "id": "my_0354",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة",
+      "target": "ဘူတာရုံ"
+    },
+    {
+      "id": "my_0355",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "خريطة",
+      "target": "မြေပုံ"
+    },
+    {
+      "id": "my_0356",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "شاحنة",
+      "target": "ကုန်တင်ကား"
+    },
+    {
+      "id": "my_0357",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار أنفاق",
+      "target": "မြေအောက်ရထား"
+    },
+    {
+      "id": "my_0358",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "جواز سفر",
+      "target": "နိုင်ငံကူးလက်မှတ်"
+    },
+    {
+      "id": "my_0359",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "فندق",
+      "target": "ဟိုတယ်"
+    },
+    {
+      "id": "my_0360",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "رحلة",
+      "target": "ခရီးစဉ်"
+    },
+    {
+      "id": "my_0361",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سائق",
+      "target": "ယာဉ်မောင်း"
+    },
+    {
+      "id": "my_0362",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "راكب",
+      "target": "ခရီးသည်"
+    },
+    {
+      "id": "my_0363",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "عجلة",
+      "target": "ဘီး"
+    },
+    {
+      "id": "my_0364",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وقود",
+      "target": "လောင်စာဆီ"
+    },
+    {
+      "id": "my_0365",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حركة المرور",
+      "target": "ယာဉ်ကြောပိတ်ဆို့မှု"
+    },
+    {
+      "id": "my_0366",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ميناء",
+      "target": "ဆိပ်ကမ်း"
+    },
+    {
+      "id": "my_0367",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وجهة سفر",
+      "target": "သွားမည့်နေရာ"
+    },
+    {
+      "id": "my_0368",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مغادرة",
+      "target": "ထွက်ခွာခြင်း"
+    },
+    {
+      "id": "my_0369",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وصول",
+      "target": "ဆိုက်ရောက်ခြင်း"
+    },
+    {
+      "id": "my_0370",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "بوصلة",
+      "target": "দিকညွှန်အိမ်မြှောင်"
+    }
+  ]
+}

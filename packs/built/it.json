@@ -1,0 +1,7243 @@
+{
+  "lang": "it",
+  "generated_at_utc": "2026-11-29T06:33:20Z",
+  "count": 804,
+  "items": [
+    {
+      "id": "it_0129",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ثلاجة",
+      "target": "frigorifero"
+    },
+    {
+      "id": "it_0130",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن",
+      "target": "forno"
+    },
+    {
+      "id": "it_0131",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "موقد",
+      "target": "fornello"
+    },
+    {
+      "id": "it_0132",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة ملابس",
+      "target": "lavatrice"
+    },
+    {
+      "id": "it_0133",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مروحة",
+      "target": "ventilatore"
+    },
+    {
+      "id": "it_0134",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكيف هواء",
+      "target": "condizionatore"
+    },
+    {
+      "id": "it_0135",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكواة",
+      "target": "ferro"
+    },
+    {
+      "id": "it_0136",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غلاية كهربائية",
+      "target": "bollitore"
+    },
+    {
+      "id": "it_0137",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "تلفاز",
+      "target": "televisore"
+    },
+    {
+      "id": "it_0138",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مصباح كهربائي",
+      "target": "lampadina"
+    },
+    {
+      "id": "it_0139",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ميكروويف",
+      "target": "microonde"
+    },
+    {
+      "id": "it_0140",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "خلاط",
+      "target": "frullatore"
+    },
+    {
+      "id": "it_0141",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محمصة خبز",
+      "target": "tostapane"
+    },
+    {
+      "id": "it_0142",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكنسة كهربائية",
+      "target": "aspirapolvere"
+    },
+    {
+      "id": "it_0143",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة أطباق",
+      "target": "lavastoviglie"
+    },
+    {
+      "id": "it_0144",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجمد",
+      "target": "congelatore"
+    },
+    {
+      "id": "it_0145",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مدفأة",
+      "target": "stufa"
+    },
+    {
+      "id": "it_0146",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف شعر",
+      "target": "asciugacapelli"
+    },
+    {
+      "id": "it_0147",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مفتاح كهرباء",
+      "target": "interruttore"
+    },
+    {
+      "id": "it_0148",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مقبس كهرباء",
+      "target": "presa"
+    },
+    {
+      "id": "it_0149",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "قابس كهرباء",
+      "target": "spina"
+    },
+    {
+      "id": "it_0150",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف ملابس",
+      "target": "asciugatrice"
+    },
+    {
+      "id": "it_0151",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محضر طعام",
+      "target": "robot"
+    },
+    {
+      "id": "it_0152",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منقي هواء",
+      "target": "purificatore"
+    },
+    {
+      "id": "it_0153",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مرطب هواء",
+      "target": "umidificatore"
+    },
+    {
+      "id": "it_0154",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منظم حرارة",
+      "target": "termostato"
+    },
+    {
+      "id": "it_0058",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حمام",
+      "target": "bagno"
+    },
+    {
+      "id": "it_0059",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون",
+      "target": "sapone"
+    },
+    {
+      "id": "it_0060",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "منشفة",
+      "target": "asciugamano"
+    },
+    {
+      "id": "it_0061",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة أسنان",
+      "target": "spazzolino"
+    },
+    {
+      "id": "it_0062",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "معجون أسنان",
+      "target": "dentifricio"
+    },
+    {
+      "id": "it_0063",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "شامبو",
+      "target": "shampoo"
+    },
+    {
+      "id": "it_0064",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مرآة",
+      "target": "specchio"
+    },
+    {
+      "id": "it_0065",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "دش استحمام",
+      "target": "doccia"
+    },
+    {
+      "id": "it_0066",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مشط",
+      "target": "pettine"
+    },
+    {
+      "id": "it_0067",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة شعر",
+      "target": "spazzola"
+    },
+    {
+      "id": "it_0068",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "إسفنجة",
+      "target": "spugna"
+    },
+    {
+      "id": "it_0069",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حوض استحمام",
+      "target": "vasca"
+    },
+    {
+      "id": "it_0070",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مناديل ورقية",
+      "target": "fazzoletto"
+    },
+    {
+      "id": "it_0071",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "بلسم شعر",
+      "target": "balsamo"
+    },
+    {
+      "id": "it_0072",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رداء استحمام",
+      "target": "accappatoio"
+    },
+    {
+      "id": "it_0073",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سجادة حمام",
+      "target": "tappetino"
+    },
+    {
+      "id": "it_0074",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رف مناشف",
+      "target": "portasciugamani"
+    },
+    {
+      "id": "it_0075",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ستارة الدش",
+      "target": "tenda"
+    },
+    {
+      "id": "it_0076",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مغسلة يدين",
+      "target": "lavandino"
+    },
+    {
+      "id": "it_0077",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "خيط أسنان",
+      "target": "filo interdentale"
+    },
+    {
+      "id": "it_0078",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "غسول فم",
+      "target": "collutorio"
+    },
+    {
+      "id": "it_0079",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مصرف ماء",
+      "target": "scarico"
+    },
+    {
+      "id": "it_0080",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غرفة نوم",
+      "target": "camera da letto"
+    },
+    {
+      "id": "it_0081",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير",
+      "target": "letto"
+    },
+    {
+      "id": "it_0082",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة",
+      "target": "cuscino"
+    },
+    {
+      "id": "it_0083",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "بطانية",
+      "target": "coperta"
+    },
+    {
+      "id": "it_0084",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ملاءة سرير",
+      "target": "lenzuolo"
+    },
+    {
+      "id": "it_0085",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة ملابس",
+      "target": "armadio"
+    },
+    {
+      "id": "it_0086",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "منبه",
+      "target": "sveglia"
+    },
+    {
+      "id": "it_0087",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مصباح طاولة",
+      "target": "lampada"
+    },
+    {
+      "id": "it_0088",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "علاقة ملابس",
+      "target": "gruccia"
+    },
+    {
+      "id": "it_0089",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مرتبة سرير",
+      "target": "materasso"
+    },
+    {
+      "id": "it_0090",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف",
+      "target": "trapunta"
+    },
+    {
+      "id": "it_0091",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء وسادة",
+      "target": "federa"
+    },
+    {
+      "id": "it_0092",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة جانبية",
+      "target": "comodino"
+    },
+    {
+      "id": "it_0093",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة أدراج",
+      "target": "cassettiera"
+    },
+    {
+      "id": "it_0094",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "درج",
+      "target": "cassetto"
+    },
+    {
+      "id": "it_0095",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير بطابقين",
+      "target": "letto a castello"
+    },
+    {
+      "id": "it_0096",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مهد طفل",
+      "target": "culla"
+    },
+    {
+      "id": "it_0097",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف محشو",
+      "target": "piumino"
+    },
+    {
+      "id": "it_0098",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مفرش سرير",
+      "target": "copriletto"
+    },
+    {
+      "id": "it_0099",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لوح رأس السرير",
+      "target": "testiera"
+    },
+    {
+      "id": "it_0100",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة زينة",
+      "target": "toeletta"
+    },
+    {
+      "id": "it_0101",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ستائر معتمة",
+      "target": "tende oscuranti"
+    },
+    {
+      "id": "it_0001",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أحمر",
+      "target": "rosso"
+    },
+    {
+      "id": "it_0002",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق",
+      "target": "blu"
+    },
+    {
+      "id": "it_0003",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أخضر",
+      "target": "verde"
+    },
+    {
+      "id": "it_0004",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أصفر",
+      "target": "giallo"
+    },
+    {
+      "id": "it_0005",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أبيض",
+      "target": "bianco"
+    },
+    {
+      "id": "it_0006",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أسود",
+      "target": "nero"
+    },
+    {
+      "id": "it_0007",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "برتقالي",
+      "target": "arancione"
+    },
+    {
+      "id": "it_0008",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "وردي",
+      "target": "rosa"
+    },
+    {
+      "id": "it_0009",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بنفسجي",
+      "target": "viola"
+    },
+    {
+      "id": "it_0010",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بني",
+      "target": "marrone"
+    },
+    {
+      "id": "it_0011",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "رمادي",
+      "target": "grigio"
+    },
+    {
+      "id": "it_0012",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "ذهبي",
+      "target": "oro"
+    },
+    {
+      "id": "it_0013",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فضي",
+      "target": "argento"
+    },
+    {
+      "id": "it_0014",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بيج",
+      "target": "beige"
+    },
+    {
+      "id": "it_0015",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "كحلي",
+      "target": "blu navy"
+    },
+    {
+      "id": "it_0016",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "تركوازي",
+      "target": "turchese"
+    },
+    {
+      "id": "it_0017",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زيتوني",
+      "target": "oliva"
+    },
+    {
+      "id": "it_0018",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عنابي",
+      "target": "bordeaux"
+    },
+    {
+      "id": "it_0019",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "سماوي",
+      "target": "celeste"
+    },
+    {
+      "id": "it_0020",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فاتح",
+      "target": "chiaro"
+    },
+    {
+      "id": "it_0021",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "داكن",
+      "target": "scuro"
+    },
+    {
+      "id": "it_0022",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "قرمزي",
+      "target": "cremisi"
+    },
+    {
+      "id": "it_0023",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زمردي",
+      "target": "smeraldo"
+    },
+    {
+      "id": "it_0024",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عاجي",
+      "target": "avorio"
+    },
+    {
+      "id": "it_0025",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "نيلي",
+      "target": "indaco"
+    },
+    {
+      "id": "it_0155",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "حديقة",
+      "target": "giardino"
+    },
+    {
+      "id": "it_0156",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مكنسة يدوية",
+      "target": "scopa"
+    },
+    {
+      "id": "it_0157",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "دلو",
+      "target": "secchio"
+    },
+    {
+      "id": "it_0158",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة مهملات",
+      "target": "cestino"
+    },
+    {
+      "id": "it_0159",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عشب",
+      "target": "erba"
+    },
+    {
+      "id": "it_0160",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "زهرة",
+      "target": "fiore"
+    },
+    {
+      "id": "it_0161",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "شجرة",
+      "target": "albero"
+    },
+    {
+      "id": "it_0162",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سياج",
+      "target": "recinto"
+    },
+    {
+      "id": "it_0163",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "بوابة",
+      "target": "cancello"
+    },
+    {
+      "id": "it_0164",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "تربة",
+      "target": "terreno"
+    },
+    {
+      "id": "it_0165",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ممسحة أرضية",
+      "target": "mocio"
+    },
+    {
+      "id": "it_0166",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرود غبار",
+      "target": "paletta"
+    },
+    {
+      "id": "it_0167",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منظف غسيل",
+      "target": "detersivo"
+    },
+    {
+      "id": "it_0168",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "خرطوم ماء",
+      "target": "tubo"
+    },
+    {
+      "id": "it_0169",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مرشة ماء",
+      "target": "innaffiatoio"
+    },
+    {
+      "id": "it_0170",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "أصيص نبات",
+      "target": "vaso"
+    },
+    {
+      "id": "it_0171",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرفة",
+      "target": "pala"
+    },
+    {
+      "id": "it_0172",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقعد حديقة",
+      "target": "panchina"
+    },
+    {
+      "id": "it_0174",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة غسيل",
+      "target": "cesto"
+    },
+    {
+      "id": "it_0175",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشبك غسيل",
+      "target": "molletta"
+    },
+    {
+      "id": "it_0176",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "جزازة عشب",
+      "target": "tosaerba"
+    },
+    {
+      "id": "it_0177",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشط حديقة",
+      "target": "rastrello"
+    },
+    {
+      "id": "it_0178",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عربة يدوية",
+      "target": "carriola"
+    },
+    {
+      "id": "it_0179",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سماد طبيعي",
+      "target": "compost"
+    },
+    {
+      "id": "it_0180",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقص تقليم",
+      "target": "cesoie"
+    },
+    {
+      "id": "it_0026",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مطبخ",
+      "target": "cucina"
+    },
+    {
+      "id": "it_0027",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "طبق",
+      "target": "piatto"
+    },
+    {
+      "id": "it_0028",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كوب",
+      "target": "tazza"
+    },
+    {
+      "id": "it_0029",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كأس زجاجي",
+      "target": "bicchiere"
+    },
+    {
+      "id": "it_0030",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة",
+      "target": "cucchiaio"
+    },
+    {
+      "id": "it_0031",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوكة",
+      "target": "forchetta"
+    },
+    {
+      "id": "it_0032",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سكين طعام",
+      "target": "coltello"
+    },
+    {
+      "id": "it_0033",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "وعاء عميق",
+      "target": "ciotola"
+    },
+    {
+      "id": "it_0034",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "قدر طبخ",
+      "target": "pentola"
+    },
+    {
+      "id": "it_0035",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقلاة",
+      "target": "padella"
+    },
+    {
+      "id": "it_0036",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق شاي",
+      "target": "teiera"
+    },
+    {
+      "id": "it_0037",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فنجان كبير",
+      "target": "tazzina"
+    },
+    {
+      "id": "it_0038",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صينية",
+      "target": "vassoio"
+    },
+    {
+      "id": "it_0039",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "حوض المطبخ",
+      "target": "lavello"
+    },
+    {
+      "id": "it_0040",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صنبور",
+      "target": "rubinetto"
+    },
+    {
+      "id": "it_0041",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "لوح تقطيع",
+      "target": "tagliere"
+    },
+    {
+      "id": "it_0042",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة",
+      "target": "colino"
+    },
+    {
+      "id": "it_0043",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مبشرة",
+      "target": "grattugia"
+    },
+    {
+      "id": "it_0044",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مغرفة",
+      "target": "mestolo"
+    },
+    {
+      "id": "it_0045",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة تقليب",
+      "target": "spatola"
+    },
+    {
+      "id": "it_0046",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقشرة",
+      "target": "pelapatate"
+    },
+    {
+      "id": "it_0047",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مئزر مطبخ",
+      "target": "grembiule"
+    },
+    {
+      "id": "it_0048",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منديل طعام",
+      "target": "tovagliolo"
+    },
+    {
+      "id": "it_0049",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق ماء",
+      "target": "brocca"
+    },
+    {
+      "id": "it_0050",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "غطاء القدر",
+      "target": "coperchio"
+    },
+    {
+      "id": "it_0051",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خزانة مطبخ",
+      "target": "credenza"
+    },
+    {
+      "id": "it_0052",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خفاقة يدوية",
+      "target": "frusta"
+    },
+    {
+      "id": "it_0053",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوبك عجين",
+      "target": "mattarello"
+    },
+    {
+      "id": "it_0054",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة معكرونة",
+      "target": "colapasta"
+    },
+    {
+      "id": "it_0055",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملاقط طعام",
+      "target": "pinze"
+    },
+    {
+      "id": "it_0056",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فتاحة علب",
+      "target": "apriscatole"
+    },
+    {
+      "id": "it_0057",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مخزن المؤن",
+      "target": "dispensa"
+    },
+    {
+      "id": "it_0102",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "غرفة معيشة",
+      "target": "soggiorno"
+    },
+    {
+      "id": "it_0103",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "أريكة",
+      "target": "divano"
+    },
+    {
+      "id": "it_0104",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي",
+      "target": "sedia"
+    },
+    {
+      "id": "it_0105",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة",
+      "target": "tavolo"
+    },
+    {
+      "id": "it_0106",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "سجادة",
+      "target": "moquette"
+    },
+    {
+      "id": "it_0108",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "باب",
+      "target": "porta"
+    },
+    {
+      "id": "it_0109",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "نافذة",
+      "target": "finestra"
+    },
+    {
+      "id": "it_0110",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "جدار",
+      "target": "parete"
+    },
+    {
+      "id": "it_0111",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "أرضية",
+      "target": "pavimento"
+    },
+    {
+      "id": "it_0112",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "سقف",
+      "target": "soffitto"
+    },
+    {
+      "id": "it_0113",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "رف",
+      "target": "mensola"
+    },
+    {
+      "id": "it_0114",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ساعة حائط",
+      "target": "orologio da parete"
+    },
+    {
+      "id": "it_0115",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مفتاح",
+      "target": "chiave"
+    },
+    {
+      "id": "it_0116",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي بذراعين",
+      "target": "poltrona"
+    },
+    {
+      "id": "it_0117",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة قهوة",
+      "target": "tavolino"
+    },
+    {
+      "id": "it_0118",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مكتبة كتب",
+      "target": "libreria"
+    },
+    {
+      "id": "it_0119",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "بساط صغير",
+      "target": "tappeto"
+    },
+    {
+      "id": "it_0121",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممر",
+      "target": "corridoio"
+    },
+    {
+      "id": "it_0122",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "درج المنزل",
+      "target": "scale"
+    },
+    {
+      "id": "it_0123",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "شرفة",
+      "target": "balcone"
+    },
+    {
+      "id": "it_0124",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مقبض الباب",
+      "target": "pomello"
+    },
+    {
+      "id": "it_0125",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "قفل",
+      "target": "serratura"
+    },
+    {
+      "id": "it_0126",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ثريا",
+      "target": "lampadario"
+    },
+    {
+      "id": "it_0127",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مسند قدمين",
+      "target": "poggiapiedi"
+    },
+    {
+      "id": "it_0128",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستائر شرائح",
+      "target": "tende"
+    },
+    {
+      "id": "it_0295",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رأس",
+      "target": "testa"
+    },
+    {
+      "id": "it_0296",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وجه",
+      "target": "faccia"
+    },
+    {
+      "id": "it_0297",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "عين",
+      "target": "occhio"
+    },
+    {
+      "id": "it_0298",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أذن",
+      "target": "orecchio"
+    },
+    {
+      "id": "it_0299",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أنف",
+      "target": "naso"
+    },
+    {
+      "id": "it_0300",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فم",
+      "target": "bocca"
+    },
+    {
+      "id": "it_0301",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سن",
+      "target": "dente"
+    },
+    {
+      "id": "it_0302",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "شعر",
+      "target": "capelli"
+    },
+    {
+      "id": "it_0303",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يد",
+      "target": "mano"
+    },
+    {
+      "id": "it_0304",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "إصبع",
+      "target": "dito"
+    },
+    {
+      "id": "it_0305",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ذراع",
+      "target": "braccio"
+    },
+    {
+      "id": "it_0306",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ساق",
+      "target": "gamba"
+    },
+    {
+      "id": "it_0307",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قدم",
+      "target": "piede"
+    },
+    {
+      "id": "it_0308",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قلب",
+      "target": "cuore"
+    },
+    {
+      "id": "it_0309",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صحة",
+      "target": "salute"
+    },
+    {
+      "id": "it_0310",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "دواء",
+      "target": "medicina"
+    },
+    {
+      "id": "it_0311",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رقبة",
+      "target": "collo"
+    },
+    {
+      "id": "it_0312",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كتف",
+      "target": "spalla"
+    },
+    {
+      "id": "it_0313",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ظهر",
+      "target": "schiena"
+    },
+    {
+      "id": "it_0314",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ركبة",
+      "target": "ginocchio"
+    },
+    {
+      "id": "it_0315",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معدة",
+      "target": "stomaco"
+    },
+    {
+      "id": "it_0316",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "لسان",
+      "target": "lingua"
+    },
+    {
+      "id": "it_0317",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "جبين",
+      "target": "fronte"
+    },
+    {
+      "id": "it_0318",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كوع",
+      "target": "gomito"
+    },
+    {
+      "id": "it_0319",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معصم",
+      "target": "polso"
+    },
+    {
+      "id": "it_0320",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كاحل",
+      "target": "caviglia"
+    },
+    {
+      "id": "it_0321",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "حمى",
+      "target": "febbre"
+    },
+    {
+      "id": "it_0322",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سعال",
+      "target": "tosse"
+    },
+    {
+      "id": "it_0323",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صداع",
+      "target": "mal di testa"
+    },
+    {
+      "id": "it_0324",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ضمادة",
+      "target": "fasciatura"
+    },
+    {
+      "id": "it_0325",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فيتامين",
+      "target": "vitamina"
+    },
+    {
+      "id": "it_0326",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مناعة",
+      "target": "immunità"
+    },
+    {
+      "id": "it_0267",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قميص",
+      "target": "camicia"
+    },
+    {
+      "id": "it_0268",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بنطال",
+      "target": "pantaloni"
+    },
+    {
+      "id": "it_0269",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء",
+      "target": "scarpe"
+    },
+    {
+      "id": "it_0270",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جورب",
+      "target": "calzino"
+    },
+    {
+      "id": "it_0271",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف",
+      "target": "cappotto"
+    },
+    {
+      "id": "it_0272",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سترة",
+      "target": "giacca"
+    },
+    {
+      "id": "it_0273",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قبعة",
+      "target": "cappello"
+    },
+    {
+      "id": "it_0274",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "فستان",
+      "target": "vestito"
+    },
+    {
+      "id": "it_0275",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "تنورة",
+      "target": "gonna"
+    },
+    {
+      "id": "it_0276",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حزام",
+      "target": "cintura"
+    },
+    {
+      "id": "it_0277",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حقيبة",
+      "target": "borsa"
+    },
+    {
+      "id": "it_0278",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "نظارات",
+      "target": "occhiali"
+    },
+    {
+      "id": "it_0279",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كنزة صوفية",
+      "target": "maglione"
+    },
+    {
+      "id": "it_0280",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "وشاح",
+      "target": "sciarpa"
+    },
+    {
+      "id": "it_0281",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قفازات",
+      "target": "guanti"
+    },
+    {
+      "id": "it_0282",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء رياضي",
+      "target": "sneakers"
+    },
+    {
+      "id": "it_0283",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء طويل",
+      "target": "stivali"
+    },
+    {
+      "id": "it_0284",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "صندل",
+      "target": "sandali"
+    },
+    {
+      "id": "it_0285",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "خف منزلي",
+      "target": "pantofole"
+    },
+    {
+      "id": "it_0286",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بدلة رسمية",
+      "target": "abito"
+    },
+    {
+      "id": "it_0287",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ربطة عنق",
+      "target": "cravatta"
+    },
+    {
+      "id": "it_0288",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس نوم",
+      "target": "pigiama"
+    },
+    {
+      "id": "it_0289",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جيب",
+      "target": "tasca"
+    },
+    {
+      "id": "it_0290",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "زر",
+      "target": "bottone"
+    },
+    {
+      "id": "it_0291",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سحاب",
+      "target": "cerniera"
+    },
+    {
+      "id": "it_0292",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ياقة",
+      "target": "colletto"
+    },
+    {
+      "id": "it_0293",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كم القميص",
+      "target": "manica"
+    },
+    {
+      "id": "it_0294",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "مظلة مطر",
+      "target": "ombrello"
+    },
+    {
+      "id": "it_0327",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عائلة",
+      "target": "famiglia"
+    },
+    {
+      "id": "it_0328",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أب",
+      "target": "padre"
+    },
+    {
+      "id": "it_0329",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أم",
+      "target": "madre"
+    },
+    {
+      "id": "it_0330",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخ",
+      "target": "fratello"
+    },
+    {
+      "id": "it_0331",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخت",
+      "target": "sorella"
+    },
+    {
+      "id": "it_0332",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن",
+      "target": "figlio"
+    },
+    {
+      "id": "it_0333",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابنة",
+      "target": "figlia"
+    },
+    {
+      "id": "it_0334",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جد",
+      "target": "nonno"
+    },
+    {
+      "id": "it_0335",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جدة",
+      "target": "nonna"
+    },
+    {
+      "id": "it_0336",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صديق",
+      "target": "amico"
+    },
+    {
+      "id": "it_0337",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "طفل",
+      "target": "bambino"
+    },
+    {
+      "id": "it_0338",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "سعيد",
+      "target": "felice"
+    },
+    {
+      "id": "it_0339",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "لطيف",
+      "target": "gentile"
+    },
+    {
+      "id": "it_0340",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "قوي",
+      "target": "forte"
+    },
+    {
+      "id": "it_0341",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ذكي",
+      "target": "intelligente"
+    },
+    {
+      "id": "it_0342",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "هادئ",
+      "target": "calmo"
+    },
+    {
+      "id": "it_0343",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عم أو خال",
+      "target": "zio"
+    },
+    {
+      "id": "it_0344",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عمة أو خالة",
+      "target": "zia"
+    },
+    {
+      "id": "it_0345",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن العم",
+      "target": "cugino"
+    },
+    {
+      "id": "it_0346",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جار",
+      "target": "vicino"
+    },
+    {
+      "id": "it_0347",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صادق",
+      "target": "onesto"
+    },
+    {
+      "id": "it_0348",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "شجاع",
+      "target": "coraggioso"
+    },
+    {
+      "id": "it_0349",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صبور",
+      "target": "paziente"
+    },
+    {
+      "id": "it_0350",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مهذب",
+      "target": "educato"
+    },
+    {
+      "id": "it_0351",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "نشيط",
+      "target": "attivo"
+    },
+    {
+      "id": "it_0352",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متعاون",
+      "target": "disponibile"
+    },
+    {
+      "id": "it_0353",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ممتن",
+      "target": "grato"
+    },
+    {
+      "id": "it_0354",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متفائل",
+      "target": "allegro"
+    },
+    {
+      "id": "it_0355",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "كريم",
+      "target": "generoso"
+    },
+    {
+      "id": "it_0356",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متواضع",
+      "target": "umile"
+    },
+    {
+      "id": "it_0357",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "حكيم",
+      "target": "saggio"
+    },
+    {
+      "id": "it_0358",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مسؤول",
+      "target": "responsabile"
+    },
+    {
+      "id": "it_0359",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "فضولي للعلم",
+      "target": "curioso"
+    },
+    {
+      "id": "it_0360",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مبدع",
+      "target": "creativo"
+    },
+    {
+      "id": "it_0213",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "ماء",
+      "target": "acqua"
+    },
+    {
+      "id": "it_0214",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "خبز",
+      "target": "pane"
+    },
+    {
+      "id": "it_0215",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حليب",
+      "target": "latte"
+    },
+    {
+      "id": "it_0216",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "جبن",
+      "target": "formaggio"
+    },
+    {
+      "id": "it_0217",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بيضة",
+      "target": "uovo"
+    },
+    {
+      "id": "it_0218",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبدة",
+      "target": "burro"
+    },
+    {
+      "id": "it_0219",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عسل",
+      "target": "miele"
+    },
+    {
+      "id": "it_0220",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شاي",
+      "target": "tè"
+    },
+    {
+      "id": "it_0221",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "قهوة",
+      "target": "caffè"
+    },
+    {
+      "id": "it_0222",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عصير",
+      "target": "succo"
+    },
+    {
+      "id": "it_0223",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "دجاج",
+      "target": "pollo"
+    },
+    {
+      "id": "it_0224",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سمك",
+      "target": "pesce"
+    },
+    {
+      "id": "it_0225",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم بقر",
+      "target": "manzo"
+    },
+    {
+      "id": "it_0226",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء",
+      "target": "zuppa"
+    },
+    {
+      "id": "it_0227",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سلطة",
+      "target": "insalata"
+    },
+    {
+      "id": "it_0228",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "كعكة",
+      "target": "torta"
+    },
+    {
+      "id": "it_0229",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبادي",
+      "target": "yogurt"
+    },
+    {
+      "id": "it_0230",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مربى",
+      "target": "marmellata"
+    },
+    {
+      "id": "it_0231",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "معكرونة",
+      "target": "pasta"
+    },
+    {
+      "id": "it_0232",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شطيرة",
+      "target": "panino"
+    },
+    {
+      "id": "it_0233",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بسكويت",
+      "target": "biscotto"
+    },
+    {
+      "id": "it_0234",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مثلجات",
+      "target": "gelato"
+    },
+    {
+      "id": "it_0235",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم ضأن",
+      "target": "agnello"
+    },
+    {
+      "id": "it_0237",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطور",
+      "target": "colazione"
+    },
+    {
+      "id": "it_0238",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "غداء",
+      "target": "pranzo"
+    },
+    {
+      "id": "it_0239",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عشاء",
+      "target": "cena"
+    },
+    {
+      "id": "it_0240",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "وجبة خفيفة",
+      "target": "spuntino"
+    },
+    {
+      "id": "it_0241",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء مرق",
+      "target": "brodo"
+    },
+    {
+      "id": "it_0242",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عجينة",
+      "target": "impasto"
+    },
+    {
+      "id": "it_0181",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تفاحة",
+      "target": "mela"
+    },
+    {
+      "id": "it_0182",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "موزة",
+      "target": "banana"
+    },
+    {
+      "id": "it_0183",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "عنب",
+      "target": "uva"
+    },
+    {
+      "id": "it_0184",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطيخ",
+      "target": "anguria"
+    },
+    {
+      "id": "it_0185",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فراولة",
+      "target": "fragola"
+    },
+    {
+      "id": "it_0186",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ليمون",
+      "target": "limone"
+    },
+    {
+      "id": "it_0187",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "طماطم",
+      "target": "pomodoro"
+    },
+    {
+      "id": "it_0188",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطاطس",
+      "target": "patata"
+    },
+    {
+      "id": "it_0189",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "جزر",
+      "target": "carota"
+    },
+    {
+      "id": "it_0190",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بصل",
+      "target": "cipolla"
+    },
+    {
+      "id": "it_0191",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خيار",
+      "target": "cetriolo"
+    },
+    {
+      "id": "it_0192",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ثوم",
+      "target": "aglio"
+    },
+    {
+      "id": "it_0193",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خس",
+      "target": "lattuga"
+    },
+    {
+      "id": "it_0194",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ذرة",
+      "target": "mais"
+    },
+    {
+      "id": "it_0195",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كمثرى",
+      "target": "pera"
+    },
+    {
+      "id": "it_0196",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خوخ",
+      "target": "pesca"
+    },
+    {
+      "id": "it_0197",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مانجو",
+      "target": "mango"
+    },
+    {
+      "id": "it_0198",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "أناناس",
+      "target": "ananas"
+    },
+    {
+      "id": "it_0199",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرز",
+      "target": "ciliegia"
+    },
+    {
+      "id": "it_0200",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مشمش",
+      "target": "albicocca"
+    },
+    {
+      "id": "it_0201",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تين",
+      "target": "fico"
+    },
+    {
+      "id": "it_0202",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "رمان",
+      "target": "melagrana"
+    },
+    {
+      "id": "it_0203",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "يوسفي",
+      "target": "mandarino"
+    },
+    {
+      "id": "it_0204",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فلفل حلو",
+      "target": "peperone"
+    },
+    {
+      "id": "it_0205",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "سبانخ",
+      "target": "spinaci"
+    },
+    {
+      "id": "it_0206",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ملفوف",
+      "target": "cavolo"
+    },
+    {
+      "id": "it_0207",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "باذنجان",
+      "target": "melanzana"
+    },
+    {
+      "id": "it_0208",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كوسا",
+      "target": "zucchina"
+    },
+    {
+      "id": "it_0209",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بروكلي",
+      "target": "broccoli"
+    },
+    {
+      "id": "it_0210",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "قرنبيط",
+      "target": "cavolfiore"
+    },
+    {
+      "id": "it_0211",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فجل",
+      "target": "ravanello"
+    },
+    {
+      "id": "it_0212",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرفس",
+      "target": "sedano"
+    },
+    {
+      "id": "it_0243",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "أرز",
+      "target": "riso"
+    },
+    {
+      "id": "it_0244",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ملح",
+      "target": "sale"
+    },
+    {
+      "id": "it_0245",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سكر",
+      "target": "zucchero"
+    },
+    {
+      "id": "it_0246",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "دقيق",
+      "target": "farina"
+    },
+    {
+      "id": "it_0247",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فلفل أسود",
+      "target": "pepe nero"
+    },
+    {
+      "id": "it_0248",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قمح",
+      "target": "grano"
+    },
+    {
+      "id": "it_0249",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فاصوليا",
+      "target": "fagioli"
+    },
+    {
+      "id": "it_0250",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "عدس",
+      "target": "lenticchie"
+    },
+    {
+      "id": "it_0251",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حمص",
+      "target": "ceci"
+    },
+    {
+      "id": "it_0252",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شوفان",
+      "target": "avena"
+    },
+    {
+      "id": "it_0253",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شعير",
+      "target": "orzo"
+    },
+    {
+      "id": "it_0254",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرفة",
+      "target": "cannella"
+    },
+    {
+      "id": "it_0255",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كمون",
+      "target": "cumino"
+    },
+    {
+      "id": "it_0256",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "نعناع",
+      "target": "menta"
+    },
+    {
+      "id": "it_0257",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زعتر",
+      "target": "timo"
+    },
+    {
+      "id": "it_0258",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زنجبيل",
+      "target": "zenzero"
+    },
+    {
+      "id": "it_0259",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سمسم",
+      "target": "sesamo"
+    },
+    {
+      "id": "it_0260",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "لوز",
+      "target": "mandorla"
+    },
+    {
+      "id": "it_0261",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "جوز",
+      "target": "noce"
+    },
+    {
+      "id": "it_0262",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كركم",
+      "target": "curcuma"
+    },
+    {
+      "id": "it_0263",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "هيل",
+      "target": "cardamomo"
+    },
+    {
+      "id": "it_0264",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرنفل",
+      "target": "chiodo di garofano"
+    },
+    {
+      "id": "it_0265",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كزبرة",
+      "target": "coriandolo"
+    },
+    {
+      "id": "it_0266",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "بقدونس",
+      "target": "prezzemolo"
+    },
+    {
+      "id": "it_0451",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقرأ",
+      "target": "leggere"
+    },
+    {
+      "id": "it_0452",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتب",
+      "target": "scrivere"
+    },
+    {
+      "id": "it_0453",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتعلم",
+      "target": "imparare"
+    },
+    {
+      "id": "it_0454",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يدرس",
+      "target": "studiare"
+    },
+    {
+      "id": "it_0455",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسمع",
+      "target": "ascoltare"
+    },
+    {
+      "id": "it_0456",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتحدث",
+      "target": "parlare"
+    },
+    {
+      "id": "it_0457",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يرى",
+      "target": "vedere"
+    },
+    {
+      "id": "it_0458",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يذهب",
+      "target": "andare"
+    },
+    {
+      "id": "it_0459",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأتي",
+      "target": "venire"
+    },
+    {
+      "id": "it_0460",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأكل",
+      "target": "mangiare"
+    },
+    {
+      "id": "it_0461",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرب",
+      "target": "bere"
+    },
+    {
+      "id": "it_0462",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينام",
+      "target": "dormire"
+    },
+    {
+      "id": "it_0463",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعمل",
+      "target": "lavorare"
+    },
+    {
+      "id": "it_0464",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يلعب",
+      "target": "giocare"
+    },
+    {
+      "id": "it_0465",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يساعد",
+      "target": "aiutare"
+    },
+    {
+      "id": "it_0466",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعرف",
+      "target": "sapere"
+    },
+    {
+      "id": "it_0467",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفكر",
+      "target": "pensare"
+    },
+    {
+      "id": "it_0468",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفتح",
+      "target": "aprire"
+    },
+    {
+      "id": "it_0469",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يغلق",
+      "target": "chiudere"
+    },
+    {
+      "id": "it_0470",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفهم",
+      "target": "capire"
+    },
+    {
+      "id": "it_0471",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتذكر",
+      "target": "ricordare"
+    },
+    {
+      "id": "it_0472",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينسى",
+      "target": "dimenticare"
+    },
+    {
+      "id": "it_0473",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرح",
+      "target": "spiegare"
+    },
+    {
+      "id": "it_0474",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسأل",
+      "target": "chiedere"
+    },
+    {
+      "id": "it_0475",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يجيب",
+      "target": "rispondere"
+    },
+    {
+      "id": "it_0476",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحاول",
+      "target": "provare"
+    },
+    {
+      "id": "it_0477",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبدأ",
+      "target": "iniziare"
+    },
+    {
+      "id": "it_0478",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينهي",
+      "target": "finire"
+    },
+    {
+      "id": "it_0479",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبني",
+      "target": "costruire"
+    },
+    {
+      "id": "it_0480",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يختار",
+      "target": "scegliere"
+    },
+    {
+      "id": "it_0481",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحلل",
+      "target": "analizzare"
+    },
+    {
+      "id": "it_0482",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقارن",
+      "target": "confrontare"
+    },
+    {
+      "id": "it_0483",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينظم",
+      "target": "organizzare"
+    },
+    {
+      "id": "it_0484",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحسن",
+      "target": "migliorare"
+    },
+    {
+      "id": "it_0485",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتشف",
+      "target": "scoprire"
+    },
+    {
+      "id": "it_0486",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنا",
+      "target": "io"
+    },
+    {
+      "id": "it_0487",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنت",
+      "target": "tu"
+    },
+    {
+      "id": "it_0488",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "نحن",
+      "target": "noi"
+    },
+    {
+      "id": "it_0489",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هو",
+      "target": "lui"
+    },
+    {
+      "id": "it_0490",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هي",
+      "target": "lei"
+    },
+    {
+      "id": "it_0491",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هم",
+      "target": "loro"
+    },
+    {
+      "id": "it_0492",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هنا",
+      "target": "qui"
+    },
+    {
+      "id": "it_0493",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هناك",
+      "target": "là"
+    },
+    {
+      "id": "it_0494",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "الآن",
+      "target": "ora"
+    },
+    {
+      "id": "it_0495",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "دائماً",
+      "target": "sempre"
+    },
+    {
+      "id": "it_0496",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أبداً",
+      "target": "mai"
+    },
+    {
+      "id": "it_0497",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "معاً",
+      "target": "insieme"
+    },
+    {
+      "id": "it_0498",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "و",
+      "target": "e"
+    },
+    {
+      "id": "it_0499",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أو",
+      "target": "o"
+    },
+    {
+      "id": "it_0500",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لكن",
+      "target": "ma"
+    },
+    {
+      "id": "it_0501",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأن",
+      "target": "perché"
+    },
+    {
+      "id": "it_0502",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "في",
+      "target": "in"
+    },
+    {
+      "id": "it_0503",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "على",
+      "target": "su"
+    },
+    {
+      "id": "it_0504",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "تحت",
+      "target": "sotto"
+    },
+    {
+      "id": "it_0505",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بين",
+      "target": "tra"
+    },
+    {
+      "id": "it_0506",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "قبل",
+      "target": "prima"
+    },
+    {
+      "id": "it_0507",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بعد",
+      "target": "dopo"
+    },
+    {
+      "id": "it_0508",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "خلال",
+      "target": "durante"
+    },
+    {
+      "id": "it_0509",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أحياناً",
+      "target": "a volte"
+    },
+    {
+      "id": "it_0510",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "غالباً",
+      "target": "spesso"
+    },
+    {
+      "id": "it_0511",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "سريعاً",
+      "target": "velocemente"
+    },
+    {
+      "id": "it_0512",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ببطء",
+      "target": "lentamente"
+    },
+    {
+      "id": "it_0513",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ومع ذلك",
+      "target": "tuttavia"
+    },
+    {
+      "id": "it_0514",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لذلك",
+      "target": "perciò"
+    },
+    {
+      "id": "it_0515",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بينما",
+      "target": "nel frattempo"
+    },
+    {
+      "id": "it_0421",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صفر",
+      "target": "zero"
+    },
+    {
+      "id": "it_0422",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "واحد",
+      "target": "uno"
+    },
+    {
+      "id": "it_0423",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عشرة",
+      "target": "dieci"
+    },
+    {
+      "id": "it_0424",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مئة",
+      "target": "cento"
+    },
+    {
+      "id": "it_0425",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ألف",
+      "target": "mille"
+    },
+    {
+      "id": "it_0426",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "وقت",
+      "target": "tempo"
+    },
+    {
+      "id": "it_0427",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثانية",
+      "target": "secondo"
+    },
+    {
+      "id": "it_0428",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دقيقة",
+      "target": "minuto"
+    },
+    {
+      "id": "it_0430",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "يوم",
+      "target": "giorno"
+    },
+    {
+      "id": "it_0431",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أسبوع",
+      "target": "settimana"
+    },
+    {
+      "id": "it_0432",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "شهر",
+      "target": "mese"
+    },
+    {
+      "id": "it_0433",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سنة",
+      "target": "anno"
+    },
+    {
+      "id": "it_0434",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صباح",
+      "target": "mattina"
+    },
+    {
+      "id": "it_0435",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مساء",
+      "target": "sera"
+    },
+    {
+      "id": "it_0436",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ليل",
+      "target": "notte"
+    },
+    {
+      "id": "it_0437",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اليوم",
+      "target": "oggi"
+    },
+    {
+      "id": "it_0438",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "غداً",
+      "target": "domani"
+    },
+    {
+      "id": "it_0439",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أمس",
+      "target": "ieri"
+    },
+    {
+      "id": "it_0440",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ظهيرة",
+      "target": "pomeriggio"
+    },
+    {
+      "id": "it_0441",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "منتصف الليل",
+      "target": "mezzanotte"
+    },
+    {
+      "id": "it_0442",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تقويم",
+      "target": "calendario"
+    },
+    {
+      "id": "it_0443",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "جدول مواعيد",
+      "target": "programma"
+    },
+    {
+      "id": "it_0444",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الربيع",
+      "target": "primavera"
+    },
+    {
+      "id": "it_0445",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الصيف",
+      "target": "estate"
+    },
+    {
+      "id": "it_0446",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الخريف",
+      "target": "autunno"
+    },
+    {
+      "id": "it_0447",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الشتاء",
+      "target": "inverno"
+    },
+    {
+      "id": "it_0448",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عقد زمني",
+      "target": "decennio"
+    },
+    {
+      "id": "it_0449",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "قرن زمني",
+      "target": "secolo"
+    },
+    {
+      "id": "it_0450",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "موعد نهائي",
+      "target": "scadenza"
+    },
+    {
+      "id": "it_0391",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب",
+      "target": "computer"
+    },
+    {
+      "id": "it_0392",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "هاتف",
+      "target": "telefono"
+    },
+    {
+      "id": "it_0393",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاشة",
+      "target": "schermo"
+    },
+    {
+      "id": "it_0394",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "لوحة مفاتيح",
+      "target": "tastiera"
+    },
+    {
+      "id": "it_0395",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "فأرة حاسوب",
+      "target": "mouse"
+    },
+    {
+      "id": "it_0396",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "إنترنت",
+      "target": "internet"
+    },
+    {
+      "id": "it_0397",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكتب",
+      "target": "scrivania"
+    },
+    {
+      "id": "it_0398",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ورقة",
+      "target": "foglio"
+    },
+    {
+      "id": "it_0399",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ملف",
+      "target": "file"
+    },
+    {
+      "id": "it_0400",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "رسالة",
+      "target": "messaggio"
+    },
+    {
+      "id": "it_0401",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بريد إلكتروني",
+      "target": "email"
+    },
+    {
+      "id": "it_0402",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بطارية",
+      "target": "batteria"
+    },
+    {
+      "id": "it_0403",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاحن",
+      "target": "caricabatterie"
+    },
+    {
+      "id": "it_0404",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب محمول",
+      "target": "portatile"
+    },
+    {
+      "id": "it_0405",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "جهاز لوحي",
+      "target": "tablet"
+    },
+    {
+      "id": "it_0406",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "طابعة",
+      "target": "stampante"
+    },
+    {
+      "id": "it_0407",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مجلد",
+      "target": "cartella"
+    },
+    {
+      "id": "it_0408",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كلمة مرور",
+      "target": "password"
+    },
+    {
+      "id": "it_0409",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "موقع إلكتروني",
+      "target": "sito web"
+    },
+    {
+      "id": "it_0410",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تطبيق",
+      "target": "applicazione"
+    },
+    {
+      "id": "it_0411",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "سماعات رأس",
+      "target": "cuffie"
+    },
+    {
+      "id": "it_0412",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكبر صوت",
+      "target": "altoparlante"
+    },
+    {
+      "id": "it_0413",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كاميرا",
+      "target": "fotocamera"
+    },
+    {
+      "id": "it_0414",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "دباسة",
+      "target": "pinzatrice"
+    },
+    {
+      "id": "it_0415",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مشبك ورق",
+      "target": "graffetta"
+    },
+    {
+      "id": "it_0416",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "برمجيات",
+      "target": "software"
+    },
+    {
+      "id": "it_0417",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "عتاد حاسوب",
+      "target": "hardware"
+    },
+    {
+      "id": "it_0418",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "قاعدة بيانات",
+      "target": "database"
+    },
+    {
+      "id": "it_0419",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "نسخة احتياطية",
+      "target": "backup"
+    },
+    {
+      "id": "it_0420",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تحديث",
+      "target": "aggiornamento"
+    },
+    {
+      "id": "it_0516",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مرحباً",
+      "target": "ciao"
+    },
+    {
+      "id": "it_0517",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "صباح الخير",
+      "target": "buongiorno"
+    },
+    {
+      "id": "it_0518",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مساء الخير",
+      "target": "buonasera"
+    },
+    {
+      "id": "it_0519",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تصبح على خير",
+      "target": "buonanotte"
+    },
+    {
+      "id": "it_0520",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "من فضلك",
+      "target": "per favore"
+    },
+    {
+      "id": "it_0521",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً لك",
+      "target": "grazie"
+    },
+    {
+      "id": "it_0522",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عفواً",
+      "target": "prego"
+    },
+    {
+      "id": "it_0523",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لو سمحت",
+      "target": "scusa"
+    },
+    {
+      "id": "it_0524",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا آسف",
+      "target": "mi dispiace"
+    },
+    {
+      "id": "it_0525",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "إلى اللقاء",
+      "target": "arrivederci"
+    },
+    {
+      "id": "it_0526",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "نعم",
+      "target": "sì"
+    },
+    {
+      "id": "it_0527",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا",
+      "target": "no"
+    },
+    {
+      "id": "it_0528",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "كيف حالك",
+      "target": "come stai"
+    },
+    {
+      "id": "it_0529",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا بخير",
+      "target": "sto bene"
+    },
+    {
+      "id": "it_0530",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تشرفت بلقائك",
+      "target": "piacere"
+    },
+    {
+      "id": "it_0531",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أراك لاحقاً",
+      "target": "a dopo"
+    },
+    {
+      "id": "it_0532",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "اعتن بنفسك",
+      "target": "abbi cura di te"
+    },
+    {
+      "id": "it_0533",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا مشكلة",
+      "target": "nessun problema"
+    },
+    {
+      "id": "it_0534",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالتأكيد",
+      "target": "certamente"
+    },
+    {
+      "id": "it_0535",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عمل رائع",
+      "target": "ben fatto"
+    },
+    {
+      "id": "it_0536",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أقدر مساعدتك",
+      "target": "apprezzo il tuo aiuto"
+    },
+    {
+      "id": "it_0537",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك المساعدة",
+      "target": "puoi aiutarmi"
+    },
+    {
+      "id": "it_0538",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "يوم سعيد لك",
+      "target": "buona giornata"
+    },
+    {
+      "id": "it_0539",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أتمنى لك التوفيق",
+      "target": "ti auguro successo"
+    },
+    {
+      "id": "it_0540",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أشكرك جزيلاً",
+      "target": "grazie mille"
+    },
+    {
+      "id": "it_0361",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مدرسة",
+      "target": "scuola"
+    },
+    {
+      "id": "it_0362",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "كتاب",
+      "target": "libro"
+    },
+    {
+      "id": "it_0363",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "دفتر",
+      "target": "quaderno"
+    },
+    {
+      "id": "it_0364",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم حبر",
+      "target": "penna"
+    },
+    {
+      "id": "it_0365",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم رصاص",
+      "target": "matita"
+    },
+    {
+      "id": "it_0366",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "ممحاة",
+      "target": "gomma"
+    },
+    {
+      "id": "it_0367",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مسطرة",
+      "target": "righello"
+    },
+    {
+      "id": "it_0368",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "حقيبة ظهر",
+      "target": "zaino"
+    },
+    {
+      "id": "it_0369",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "فصل دراسي",
+      "target": "aula"
+    },
+    {
+      "id": "it_0370",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "معلم",
+      "target": "insegnante"
+    },
+    {
+      "id": "it_0371",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "طالب",
+      "target": "studente"
+    },
+    {
+      "id": "it_0372",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درس",
+      "target": "lezione"
+    },
+    {
+      "id": "it_0373",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "واجب منزلي",
+      "target": "compiti"
+    },
+    {
+      "id": "it_0374",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "امتحان",
+      "target": "esame"
+    },
+    {
+      "id": "it_0375",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مكتبة",
+      "target": "biblioteca"
+    },
+    {
+      "id": "it_0376",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "جامعة",
+      "target": "università"
+    },
+    {
+      "id": "it_0377",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "سبورة",
+      "target": "lavagna"
+    },
+    {
+      "id": "it_0378",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مبراة",
+      "target": "temperino"
+    },
+    {
+      "id": "it_0379",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مقص ورق",
+      "target": "forbici"
+    },
+    {
+      "id": "it_0380",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صمغ",
+      "target": "colla"
+    },
+    {
+      "id": "it_0381",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قاموس",
+      "target": "dizionario"
+    },
+    {
+      "id": "it_0382",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صفحة",
+      "target": "pagina"
+    },
+    {
+      "id": "it_0383",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مادة دراسية",
+      "target": "materia"
+    },
+    {
+      "id": "it_0384",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درجة علمية",
+      "target": "voto"
+    },
+    {
+      "id": "it_0385",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "شهادة",
+      "target": "certificato"
+    },
+    {
+      "id": "it_0386",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مختبر",
+      "target": "laboratorio"
+    },
+    {
+      "id": "it_0388",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "محاضرة",
+      "target": "conferenza"
+    },
+    {
+      "id": "it_0389",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "بحث علمي",
+      "target": "ricerca"
+    },
+    {
+      "id": "it_0390",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "تخرج",
+      "target": "laurea"
+    },
+    {
+      "id": "it_0571",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "قطة",
+      "target": "gatto"
+    },
+    {
+      "id": "it_0572",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "كلب",
+      "target": "cane"
+    },
+    {
+      "id": "it_0573",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "طائر",
+      "target": "uccello"
+    },
+    {
+      "id": "it_0574",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حصان",
+      "target": "cavallo"
+    },
+    {
+      "id": "it_0575",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بقرة",
+      "target": "mucca"
+    },
+    {
+      "id": "it_0576",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "خروف",
+      "target": "pecora"
+    },
+    {
+      "id": "it_0577",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جمل",
+      "target": "cammello"
+    },
+    {
+      "id": "it_0578",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أسد",
+      "target": "leone"
+    },
+    {
+      "id": "it_0579",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فيل",
+      "target": "elefante"
+    },
+    {
+      "id": "it_0580",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أرنب",
+      "target": "coniglio"
+    },
+    {
+      "id": "it_0581",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطة",
+      "target": "anatra"
+    },
+    {
+      "id": "it_0582",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نحلة",
+      "target": "ape"
+    },
+    {
+      "id": "it_0583",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فراشة",
+      "target": "farfalla"
+    },
+    {
+      "id": "it_0584",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نبات",
+      "target": "pianta"
+    },
+    {
+      "id": "it_0585",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "ورقة شجر",
+      "target": "foglia"
+    },
+    {
+      "id": "it_0586",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "زرافة",
+      "target": "giraffa"
+    },
+    {
+      "id": "it_0587",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غزال",
+      "target": "cervo"
+    },
+    {
+      "id": "it_0588",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "سلحفاة",
+      "target": "tartaruga"
+    },
+    {
+      "id": "it_0589",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "دلفين",
+      "target": "delfino"
+    },
+    {
+      "id": "it_0590",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حوت",
+      "target": "balena"
+    },
+    {
+      "id": "it_0591",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نسر",
+      "target": "aquila"
+    },
+    {
+      "id": "it_0592",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حمامة",
+      "target": "piccione"
+    },
+    {
+      "id": "it_0593",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نملة",
+      "target": "formica"
+    },
+    {
+      "id": "it_0594",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بذرة",
+      "target": "seme"
+    },
+    {
+      "id": "it_0595",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جذر",
+      "target": "radice"
+    },
+    {
+      "id": "it_0596",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غصن",
+      "target": "ramo"
+    },
+    {
+      "id": "it_0597",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطريق",
+      "target": "pinguino"
+    },
+    {
+      "id": "it_0598",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "صقر",
+      "target": "falco"
+    },
+    {
+      "id": "it_0599",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نخلة",
+      "target": "palma"
+    },
+    {
+      "id": "it_0600",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "مرجان",
+      "target": "corallo"
+    },
+    {
+      "id": "it_0631",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مدينة",
+      "target": "città"
+    },
+    {
+      "id": "it_0632",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قرية",
+      "target": "villaggio"
+    },
+    {
+      "id": "it_0633",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شارع",
+      "target": "strada"
+    },
+    {
+      "id": "it_0634",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "منزل",
+      "target": "casa"
+    },
+    {
+      "id": "it_0635",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مبنى",
+      "target": "edificio"
+    },
+    {
+      "id": "it_0636",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مستشفى",
+      "target": "ospedale"
+    },
+    {
+      "id": "it_0637",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "سوق",
+      "target": "mercato"
+    },
+    {
+      "id": "it_0638",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متجر",
+      "target": "negozio"
+    },
+    {
+      "id": "it_0639",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حديقة عامة",
+      "target": "parco"
+    },
+    {
+      "id": "it_0640",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جسر",
+      "target": "ponte"
+    },
+    {
+      "id": "it_0641",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يمين",
+      "target": "destra"
+    },
+    {
+      "id": "it_0642",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يسار",
+      "target": "sinistra"
+    },
+    {
+      "id": "it_0643",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شمال",
+      "target": "nord"
+    },
+    {
+      "id": "it_0644",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جنوب",
+      "target": "sud"
+    },
+    {
+      "id": "it_0645",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شرق",
+      "target": "est"
+    },
+    {
+      "id": "it_0646",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "غرب",
+      "target": "ovest"
+    },
+    {
+      "id": "it_0647",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "صيدلية",
+      "target": "farmacia"
+    },
+    {
+      "id": "it_0648",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مخبز",
+      "target": "panificio"
+    },
+    {
+      "id": "it_0649",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مطعم",
+      "target": "ristorante"
+    },
+    {
+      "id": "it_0650",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متحف",
+      "target": "museo"
+    },
+    {
+      "id": "it_0651",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مكتب بريد",
+      "target": "ufficio postale"
+    },
+    {
+      "id": "it_0652",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "رصيف مشاة",
+      "target": "marciapiede"
+    },
+    {
+      "id": "it_0653",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "تقاطع طرق",
+      "target": "incrocio"
+    },
+    {
+      "id": "it_0654",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "إشارة مرور",
+      "target": "semaforo"
+    },
+    {
+      "id": "it_0655",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "وسط المدينة",
+      "target": "centro"
+    },
+    {
+      "id": "it_0656",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ميدان عام",
+      "target": "piazza"
+    },
+    {
+      "id": "it_0657",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "موقف سيارات",
+      "target": "parcheggio"
+    },
+    {
+      "id": "it_0658",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حي سكني",
+      "target": "quartiere"
+    },
+    {
+      "id": "it_0659",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "نفق",
+      "target": "tunnel"
+    },
+    {
+      "id": "it_0660",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ممر مشاة",
+      "target": "strisce pedonali"
+    },
+    {
+      "id": "it_0661",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب",
+      "target": "medico"
+    },
+    {
+      "id": "it_0662",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس",
+      "target": "ingegnere"
+    },
+    {
+      "id": "it_0663",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ممرض",
+      "target": "infermiere"
+    },
+    {
+      "id": "it_0664",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مزارع",
+      "target": "agricoltore"
+    },
+    {
+      "id": "it_0665",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طباخ",
+      "target": "chef"
+    },
+    {
+      "id": "it_0666",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طيار",
+      "target": "pilota"
+    },
+    {
+      "id": "it_0667",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "نجار",
+      "target": "falegname"
+    },
+    {
+      "id": "it_0668",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "خياط",
+      "target": "sarto"
+    },
+    {
+      "id": "it_0669",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رياضة",
+      "target": "sport"
+    },
+    {
+      "id": "it_0670",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة قدم",
+      "target": "calcio"
+    },
+    {
+      "id": "it_0671",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباحة",
+      "target": "nuoto"
+    },
+    {
+      "id": "it_0672",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "جري",
+      "target": "corsa"
+    },
+    {
+      "id": "it_0673",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة سلة",
+      "target": "pallacanestro"
+    },
+    {
+      "id": "it_0674",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "فريق",
+      "target": "squadra"
+    },
+    {
+      "id": "it_0675",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ملعب",
+      "target": "stadio"
+    },
+    {
+      "id": "it_0676",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مبرمج",
+      "target": "programmatore"
+    },
+    {
+      "id": "it_0677",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "عالم",
+      "target": "scienziato"
+    },
+    {
+      "id": "it_0678",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "معماري",
+      "target": "architetto"
+    },
+    {
+      "id": "it_0679",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب أسنان",
+      "target": "dentista"
+    },
+    {
+      "id": "it_0680",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كهربائي",
+      "target": "elettricista"
+    },
+    {
+      "id": "it_0681",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباك",
+      "target": "idraulico"
+    },
+    {
+      "id": "it_0682",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مدرب رياضي",
+      "target": "allenatore"
+    },
+    {
+      "id": "it_0683",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة طائرة",
+      "target": "pallavolo"
+    },
+    {
+      "id": "it_0684",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تنس",
+      "target": "tennis"
+    },
+    {
+      "id": "it_0685",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ركوب الدراجات",
+      "target": "ciclismo"
+    },
+    {
+      "id": "it_0686",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تسلق الجبال",
+      "target": "escursionismo"
+    },
+    {
+      "id": "it_0687",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صيدلي",
+      "target": "farmacista"
+    },
+    {
+      "id": "it_0688",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مترجم",
+      "target": "traduttore"
+    },
+    {
+      "id": "it_0689",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رماية بالقوس",
+      "target": "tiro con l'arco"
+    },
+    {
+      "id": "it_0690",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ميدالية",
+      "target": "medaglia"
+    },
+    {
+      "id": "it_0691",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خشب",
+      "target": "legno"
+    },
+    {
+      "id": "it_0692",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "معدن",
+      "target": "metallo"
+    },
+    {
+      "id": "it_0693",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بلاستيك",
+      "target": "plastica"
+    },
+    {
+      "id": "it_0694",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجر",
+      "target": "pietra"
+    },
+    {
+      "id": "it_0695",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قطن",
+      "target": "cotone"
+    },
+    {
+      "id": "it_0696",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صوف",
+      "target": "lana"
+    },
+    {
+      "id": "it_0697",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جلد طبيعي",
+      "target": "pelle"
+    },
+    {
+      "id": "it_0698",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "سعر",
+      "target": "prezzo"
+    },
+    {
+      "id": "it_0699",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نقود",
+      "target": "denaro"
+    },
+    {
+      "id": "it_0700",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صندوق",
+      "target": "scatola"
+    },
+    {
+      "id": "it_0701",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "وزن",
+      "target": "peso"
+    },
+    {
+      "id": "it_0702",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجم",
+      "target": "dimensione"
+    },
+    {
+      "id": "it_0703",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طول",
+      "target": "lunghezza"
+    },
+    {
+      "id": "it_0704",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "متر",
+      "target": "metro"
+    },
+    {
+      "id": "it_0705",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "كيلوغرام",
+      "target": "chilogrammo"
+    },
+    {
+      "id": "it_0706",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حرير",
+      "target": "seta"
+    },
+    {
+      "id": "it_0708",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فولاذ",
+      "target": "acciaio"
+    },
+    {
+      "id": "it_0709",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نحاس",
+      "target": "rame"
+    },
+    {
+      "id": "it_0710",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طين",
+      "target": "argilla"
+    },
+    {
+      "id": "it_0711",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رمل",
+      "target": "sabbia"
+    },
+    {
+      "id": "it_0712",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "إيصال شراء",
+      "target": "scontrino"
+    },
+    {
+      "id": "it_0713",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خصم سعر",
+      "target": "sconto"
+    },
+    {
+      "id": "it_0714",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زبون",
+      "target": "cliente"
+    },
+    {
+      "id": "it_0715",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بائع",
+      "target": "venditore"
+    },
+    {
+      "id": "it_0716",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جودة",
+      "target": "qualità"
+    },
+    {
+      "id": "it_0717",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ألمنيوم",
+      "target": "alluminio"
+    },
+    {
+      "id": "it_0718",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رخام",
+      "target": "marmo"
+    },
+    {
+      "id": "it_0719",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ضمان منتج",
+      "target": "garanzia"
+    },
+    {
+      "id": "it_0720",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فاتورة",
+      "target": "fattura"
+    },
+    {
+      "id": "it_0541",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شمس",
+      "target": "sole"
+    },
+    {
+      "id": "it_0542",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قمر",
+      "target": "luna"
+    },
+    {
+      "id": "it_0543",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نجم",
+      "target": "stella"
+    },
+    {
+      "id": "it_0544",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سماء",
+      "target": "cielo"
+    },
+    {
+      "id": "it_0545",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سحابة",
+      "target": "nuvola"
+    },
+    {
+      "id": "it_0546",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مطر",
+      "target": "pioggia"
+    },
+    {
+      "id": "it_0547",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ثلج",
+      "target": "neve"
+    },
+    {
+      "id": "it_0548",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رياح",
+      "target": "vento"
+    },
+    {
+      "id": "it_0549",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحر",
+      "target": "mare"
+    },
+    {
+      "id": "it_0550",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نهر",
+      "target": "fiume"
+    },
+    {
+      "id": "it_0551",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جبل",
+      "target": "montagna"
+    },
+    {
+      "id": "it_0552",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "غابة",
+      "target": "foresta"
+    },
+    {
+      "id": "it_0553",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "صحراء",
+      "target": "deserto"
+    },
+    {
+      "id": "it_0554",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جزيرة",
+      "target": "isola"
+    },
+    {
+      "id": "it_0556",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "محيط",
+      "target": "oceano"
+    },
+    {
+      "id": "it_0557",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحيرة",
+      "target": "lago"
+    },
+    {
+      "id": "it_0558",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "وادي",
+      "target": "valle"
+    },
+    {
+      "id": "it_0559",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شاطئ",
+      "target": "spiaggia"
+    },
+    {
+      "id": "it_0560",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "عاصفة",
+      "target": "tempesta"
+    },
+    {
+      "id": "it_0561",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ضباب",
+      "target": "nebbia"
+    },
+    {
+      "id": "it_0562",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رعد",
+      "target": "tuono"
+    },
+    {
+      "id": "it_0563",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "برق",
+      "target": "fulmine"
+    },
+    {
+      "id": "it_0564",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قوس قزح",
+      "target": "arcobaleno"
+    },
+    {
+      "id": "it_0565",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شلال",
+      "target": "cascata"
+    },
+    {
+      "id": "it_0566",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "كوكب",
+      "target": "pianeta"
+    },
+    {
+      "id": "it_0567",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مناخ",
+      "target": "clima"
+    },
+    {
+      "id": "it_0568",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رطوبة",
+      "target": "umidità"
+    },
+    {
+      "id": "it_0569",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "أفق",
+      "target": "orizzonte"
+    },
+    {
+      "id": "it_0570",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نسيم عليل",
+      "target": "brezza"
+    },
+    {
+      "id": "it_0601",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة",
+      "target": "auto"
+    },
+    {
+      "id": "it_0602",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حافلة",
+      "target": "autobus"
+    },
+    {
+      "id": "it_0603",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار",
+      "target": "treno"
+    },
+    {
+      "id": "it_0604",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طائرة",
+      "target": "aereo"
+    },
+    {
+      "id": "it_0605",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "دراجة هوائية",
+      "target": "bicicletta"
+    },
+    {
+      "id": "it_0606",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفينة",
+      "target": "nave"
+    },
+    {
+      "id": "it_0607",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قارب",
+      "target": "barca"
+    },
+    {
+      "id": "it_0608",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة أجرة",
+      "target": "taxi"
+    },
+    {
+      "id": "it_0610",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "تذكرة",
+      "target": "biglietto"
+    },
+    {
+      "id": "it_0611",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حقيبة سفر",
+      "target": "valigia"
+    },
+    {
+      "id": "it_0612",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفر",
+      "target": "viaggio"
+    },
+    {
+      "id": "it_0613",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مطار",
+      "target": "aeroporto"
+    },
+    {
+      "id": "it_0614",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة",
+      "target": "stazione"
+    },
+    {
+      "id": "it_0615",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "خريطة",
+      "target": "mappa"
+    },
+    {
+      "id": "it_0616",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "شاحنة",
+      "target": "camion"
+    },
+    {
+      "id": "it_0617",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار أنفاق",
+      "target": "metropolitana"
+    },
+    {
+      "id": "it_0618",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "جواز سفر",
+      "target": "passaporto"
+    },
+    {
+      "id": "it_0619",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "فندق",
+      "target": "albergo"
+    },
+    {
+      "id": "it_0621",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سائق",
+      "target": "autista"
+    },
+    {
+      "id": "it_0622",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "راكب",
+      "target": "passeggero"
+    },
+    {
+      "id": "it_0623",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "عجلة",
+      "target": "ruota"
+    },
+    {
+      "id": "it_0624",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وقود",
+      "target": "carburante"
+    },
+    {
+      "id": "it_0625",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حركة المرور",
+      "target": "traffico"
+    },
+    {
+      "id": "it_0626",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ميناء",
+      "target": "porto"
+    },
+    {
+      "id": "it_0627",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وجهة سفر",
+      "target": "destinazione"
+    },
+    {
+      "id": "it_0628",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مغادرة",
+      "target": "partenza"
+    },
+    {
+      "id": "it_0629",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وصول",
+      "target": "arrivo"
+    },
+    {
+      "id": "it_0630",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "بوصلة",
+      "target": "bussola"
+    },
+    {
+      "id": "02_t1_101",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "basics",
+      "sub": "courtesy",
+      "ar": "عذراً",
+      "target": "Mi scusi"
+    },
+    {
+      "id": "02_t1_103",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الماء",
+      "target": "L'acqua"
+    },
+    {
+      "id": "02_t1_104",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الخبز",
+      "target": "Il pane"
+    },
+    {
+      "id": "02_t1_105",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الحليب",
+      "target": "Il latte"
+    },
+    {
+      "id": "02_t1_106",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "القهوة",
+      "target": "Il caffè"
+    },
+    {
+      "id": "02_t1_107",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الشاي",
+      "target": "Il tè"
+    },
+    {
+      "id": "02_t1_108",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "التفاحة",
+      "target": "La mela"
+    },
+    {
+      "id": "02_t1_109",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "اللحم",
+      "target": "La carne"
+    },
+    {
+      "id": "02_t1_110",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الأرز",
+      "target": "Il riso"
+    },
+    {
+      "id": "02_t1_111",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الفاكهة",
+      "target": "La frutta"
+    },
+    {
+      "id": "02_t1_112",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الخضروات",
+      "target": "La verdura"
+    },
+    {
+      "id": "02_t1_113",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الفطور",
+      "target": "La colazione"
+    },
+    {
+      "id": "02_t1_114",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الغداء",
+      "target": "Il pranzo"
+    },
+    {
+      "id": "02_t1_115",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "العشاء",
+      "target": "La cena"
+    },
+    {
+      "id": "05_tier2_city_093",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "السعر",
+      "target": "il prezzo"
+    },
+    {
+      "id": "05_tier2_city_094",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "المال",
+      "target": "il denaro"
+    },
+    {
+      "id": "05_tier2_city_095",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "السوق",
+      "target": "il mercato"
+    },
+    {
+      "id": "05_tier2_city_096",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "المتجر",
+      "target": "il negozio"
+    },
+    {
+      "id": "05_tier2_city_097",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "الخصم",
+      "target": "lo sconto"
+    },
+    {
+      "id": "05_tier2_city_098",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "الإيصال",
+      "target": "la ricevuta"
+    },
+    {
+      "id": "05_tier2_city_099",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "بطاقة الائتمان",
+      "target": "la carta di credito"
+    },
+    {
+      "id": "05_tier2_city_100",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "النقد",
+      "target": "i contanti"
+    },
+    {
+      "id": "05_tier2_city_101",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "المحفظة",
+      "target": "il portafoglio"
+    },
+    {
+      "id": "05_tier2_city_102",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "رخيص",
+      "target": "economico"
+    },
+    {
+      "id": "05_tier2_city_103",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "غالٍ",
+      "target": "costoso"
+    },
+    {
+      "id": "05_tier2_city_104",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "يشتري",
+      "target": "comprare"
+    },
+    {
+      "id": "05_tier2_city_105",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "يدفع",
+      "target": "pagare"
+    },
+    {
+      "id": "05_tier2_city_106",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "السيارة",
+      "target": "l'auto"
+    },
+    {
+      "id": "05_tier2_city_107",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "الحافلة",
+      "target": "l'autobus"
+    },
+    {
+      "id": "05_tier2_city_108",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "القطار",
+      "target": "il treno"
+    },
+    {
+      "id": "05_tier2_city_109",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "المحطة",
+      "target": "la stazione"
+    },
+    {
+      "id": "05_tier2_city_110",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "المطار",
+      "target": "l'aeroporto"
+    },
+    {
+      "id": "05_tier2_city_111",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "التذكرة",
+      "target": "il biglietto"
+    },
+    {
+      "id": "05_tier2_city_112",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "الشارع",
+      "target": "la strada"
+    },
+    {
+      "id": "05_tier2_city_113",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "يساراً",
+      "target": "a sinistra"
+    },
+    {
+      "id": "05_tier2_city_114",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "يميناً",
+      "target": "a destra"
+    },
+    {
+      "id": "05_tier2_city_115",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "مباشرة",
+      "target": "dritto"
+    },
+    {
+      "id": "it.life.2.11",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_and_people",
+      "ar": "الزميل",
+      "target": "collega"
+    },
+    {
+      "id": "it.life.2.12",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "weather_and_nature",
+      "ar": "الشمس",
+      "target": "solei"
+    },
+    {
+      "id": "t3_093",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "جواز السفر",
+      "target": "il passaporto"
+    },
+    {
+      "id": "t3_094",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "الحقيبة",
+      "target": "la valigia"
+    },
+    {
+      "id": "t3_095",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "الرحلة الجوية",
+      "target": "il volo"
+    },
+    {
+      "id": "t3_096",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "الطيار",
+      "target": "il pilota"
+    },
+    {
+      "id": "t3_097",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "المفتاح",
+      "target": "la chiave"
+    },
+    {
+      "id": "t3_098",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "المصعد",
+      "target": "l'ascensore"
+    },
+    {
+      "id": "t3_099",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "الغرفة",
+      "target": "la camera"
+    },
+    {
+      "id": "t3_100",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "بوابة المغادرة",
+      "target": "il gate"
+    },
+    {
+      "id": "t3_101",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "الجمارك",
+      "target": "la dogana"
+    },
+    {
+      "id": "t3_102",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "الأمتعة",
+      "target": "i bagagli"
+    },
+    {
+      "id": "t3_103",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "الحجز",
+      "target": "la prenotazione"
+    },
+    {
+      "id": "t3_106",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "emotions_and_traits",
+      "ar": "حزين",
+      "target": "triste"
+    },
+    {
+      "id": "t3_107",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "emotions_and_traits",
+      "ar": "غاضب",
+      "target": "arrabbiato"
+    },
+    {
+      "id": "t3_108",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "emotions_and_traits",
+      "ar": "متعب",
+      "target": "stanco"
+    },
+    {
+      "id": "t3_111",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "emotions_and_traits",
+      "ar": "متوتر",
+      "target": "nervoso"
+    },
+    {
+      "id": "t3_114",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "emotions_and_traits",
+      "ar": "كسول",
+      "target": "pigro"
+    },
+    {
+      "id": "w4_081",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "اليابان",
+      "target": "Il Giappone"
+    },
+    {
+      "id": "w4_082",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "البرازيل",
+      "target": "Il Brasile"
+    },
+    {
+      "id": "w4_083",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "سويسرا",
+      "target": "La Svizzera"
+    },
+    {
+      "id": "w4_084",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "هولندا",
+      "target": "I Paesi Bassi"
+    },
+    {
+      "id": "w4_086",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "السفارة",
+      "target": "L'ambasciata"
+    },
+    {
+      "id": "w4_087",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "الحدود",
+      "target": "Il confine"
+    },
+    {
+      "id": "w4_088",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "القارة",
+      "target": "Il continente"
+    },
+    {
+      "id": "w4_089",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "الجزيرة",
+      "target": "L'isola"
+    },
+    {
+      "id": "w4_090",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "العاصمة",
+      "target": "La capitale"
+    },
+    {
+      "id": "w4_091",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "الحاسوب المحمول",
+      "target": "Il portatile"
+    },
+    {
+      "id": "w4_092",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "الهاتف الذكي",
+      "target": "Lo smartphone"
+    },
+    {
+      "id": "w4_093",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "البرمجيات",
+      "target": "Il software"
+    },
+    {
+      "id": "w4_094",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "قاعدة البيانات",
+      "target": "Il database"
+    },
+    {
+      "id": "w4_095",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "لوحة المفاتيح",
+      "target": "La tastiera"
+    },
+    {
+      "id": "w4_096",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "الطابعة",
+      "target": "La stampante"
+    },
+    {
+      "id": "w4_097",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "الموجه (راوتر)",
+      "target": "Il router"
+    },
+    {
+      "id": "w4_098",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "السحابة",
+      "target": "Il cloud"
+    },
+    {
+      "id": "w4_099",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "الخوارزمية",
+      "target": "L'algoritmo"
+    },
+    {
+      "id": "w4_100",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "الذكاء الاصطناعي",
+      "target": "L'intelligenza artificiale"
+    },
+    {
+      "id": "10_4_81",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "التصوير الفوتوغرافي",
+      "target": "la fotografia"
+    },
+    {
+      "id": "10_4_82",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "الشطرنج",
+      "target": "gli scacchi"
+    },
+    {
+      "id": "10_4_83",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "التنزه سيرًا",
+      "target": "l'escursionismo"
+    },
+    {
+      "id": "10_4_84",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "الغوص",
+      "target": "l'immersione"
+    },
+    {
+      "id": "10_4_85",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "الرماية بالسهام",
+      "target": "il tiro con l'arco"
+    },
+    {
+      "id": "10_4_86",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "اليوجا",
+      "target": "lo yoga"
+    },
+    {
+      "id": "10_4_87",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "الرسم الزيتي",
+      "target": "la pittura"
+    },
+    {
+      "id": "10_4_88",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "النحت",
+      "target": "la scultura"
+    },
+    {
+      "id": "10_4_89",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "البستنة",
+      "target": "il giardinaggio"
+    },
+    {
+      "id": "10_4_90",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "الفنون القتالية",
+      "target": "le arti marziali"
+    },
+    {
+      "id": "10_4_91",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "الفرضية",
+      "target": "l'ipotesi"
+    },
+    {
+      "id": "10_4_92",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "النظرية",
+      "target": "la teoria"
+    },
+    {
+      "id": "10_4_93",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "التحليل",
+      "target": "l'analisi"
+    },
+    {
+      "id": "10_4_94",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "التركيب",
+      "target": "la sintesi"
+    },
+    {
+      "id": "10_4_95",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "المنطق",
+      "target": "la logica"
+    },
+    {
+      "id": "10_4_96",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "الفلسفة",
+      "target": "la filosofia"
+    },
+    {
+      "id": "10_4_97",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "الأخلاقيات",
+      "target": "l'etica"
+    },
+    {
+      "id": "10_4_98",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "المنهجية",
+      "target": "la metodologia"
+    },
+    {
+      "id": "10_4_99",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "البحث العلمي",
+      "target": "la ricerca"
+    },
+    {
+      "id": "10_4_100",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "الإحصاء",
+      "target": "la statistica"
+    }
+  ]
+}

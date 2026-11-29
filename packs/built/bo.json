@@ -1,0 +1,6424 @@
+{
+  "lang": "bo",
+  "generated_at_utc": "2026-11-29T06:33:20Z",
+  "count": 713,
+  "items": [
+    {
+      "id": "bo_0127",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ثلاجة",
+      "target": "འཁྱག་སྒམ།"
+    },
+    {
+      "id": "bo_0128",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "فرن",
+      "target": "ཐབ་ཚང་།"
+    },
+    {
+      "id": "bo_0129",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "موقد",
+      "target": "ཐབ།"
+    },
+    {
+      "id": "bo_0130",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة ملابس",
+      "target": "གོས་འཁྲུད་འཕྲུལ་འཁོར།"
+    },
+    {
+      "id": "bo_0131",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مروحة",
+      "target": "རླུང་འཁོར།"
+    },
+    {
+      "id": "bo_0132",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكيف هواء",
+      "target": "རླུང་འཁོར་བསིལ་མོ།"
+    },
+    {
+      "id": "bo_0133",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكواة",
+      "target": "གོས་རྒྱག"
+    },
+    {
+      "id": "bo_0134",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غلاية كهربائية",
+      "target": "ཇ་བླུག"
+    },
+    {
+      "id": "bo_0135",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "تلفاز",
+      "target": "བརྙན་འཕྲིན།"
+    },
+    {
+      "id": "bo_0136",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مصباح كهربائي",
+      "target": "གློག་སྒྲོན།"
+    },
+    {
+      "id": "bo_0137",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "ميكروويف",
+      "target": "རླབས་ཕྲན་ཐབ།"
+    },
+    {
+      "id": "bo_0138",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "خلاط",
+      "target": "བསྲེས་འཕྲུལ།"
+    },
+    {
+      "id": "bo_0139",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محمصة خبز",
+      "target": "ཀེག་རྩམ་བསྲེགས་འཕྲུལ།"
+    },
+    {
+      "id": "bo_0140",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مكنسة كهربائية",
+      "target": "གད་ཕྱིས་འཕྲུལ་འཁོར།"
+    },
+    {
+      "id": "bo_0141",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "غسالة أطباق",
+      "target": "སྣོད་འཁྲུད་འཕྲུལ་འཁོར།"
+    },
+    {
+      "id": "bo_0142",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجمد",
+      "target": "འཁྱག་སྒམ་ཆེན་མོ།"
+    },
+    {
+      "id": "bo_0143",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مدفأة",
+      "target": "དྲོད་ཁང་།"
+    },
+    {
+      "id": "bo_0144",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف شعر",
+      "target": "སྐྲ་སྐེམ་འཕྲུལ་འཁོར།"
+    },
+    {
+      "id": "bo_0145",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مفتاح كهرباء",
+      "target": "གློག་སྒོ།"
+    },
+    {
+      "id": "bo_0146",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مقبس كهرباء",
+      "target": "གློག་ཁུང་།"
+    },
+    {
+      "id": "bo_0147",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "قابس كهرباء",
+      "target": "གློག་མཐུད།"
+    },
+    {
+      "id": "bo_0148",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مجفف ملابس",
+      "target": "གོས་སྐེམ་འཕྲུལ་འཁོར།"
+    },
+    {
+      "id": "bo_0149",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "محضر طعام",
+      "target": "ཟས་བཟོ་འཕྲུལ་འཁོར།"
+    },
+    {
+      "id": "bo_0150",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منقي هواء",
+      "target": "རླུང་དྭངས་འཕྲུལ་འཁོར།"
+    },
+    {
+      "id": "bo_0151",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "مرطب هواء",
+      "target": "རླུང་རློན་འཕྲུལ་འཁོར།"
+    },
+    {
+      "id": "bo_0152",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "appliances",
+      "ar": "منظم حرارة",
+      "target": "དྲོད་ཚད་འཛིན་ཆེན།"
+    },
+    {
+      "id": "bo_0057",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حمام",
+      "target": "ཁྲུས་ཁང་"
+    },
+    {
+      "id": "bo_0058",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "صابون",
+      "target": "ཨ་རག་"
+    },
+    {
+      "id": "bo_0059",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة أسنان",
+      "target": "སོ་ཁྲུས་"
+    },
+    {
+      "id": "bo_0060",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "معجون أسنان",
+      "target": "སོ་སྨན་"
+    },
+    {
+      "id": "bo_0061",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "شامبو",
+      "target": "སྐྲ་ཁྲུས"
+    },
+    {
+      "id": "bo_0062",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مرآة",
+      "target": "མེ་ལོང་"
+    },
+    {
+      "id": "bo_0063",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "دش استحمام",
+      "target": "ཁྲུས་"
+    },
+    {
+      "id": "bo_0064",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مشط",
+      "target": "དཔྲ"
+    },
+    {
+      "id": "bo_0065",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "فرشاة شعر",
+      "target": "སྐྲ་བྲ"
+    },
+    {
+      "id": "bo_0066",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "إسفنجة",
+      "target": "སྤུ་སྤུངས་"
+    },
+    {
+      "id": "bo_0067",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "حوض استحمام",
+      "target": "ཁྲུས་སྣོད"
+    },
+    {
+      "id": "bo_0068",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مناديل ورقية",
+      "target": "ཤོག་བུ"
+    },
+    {
+      "id": "bo_0069",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "بلسم شعر",
+      "target": "འཇམ་བྱེད་"
+    },
+    {
+      "id": "bo_0070",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رداء استحمام",
+      "target": "ཁྲུས་གོས་"
+    },
+    {
+      "id": "bo_0071",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "سجادة حمام",
+      "target": "ཁྲུས་གད"
+    },
+    {
+      "id": "bo_0072",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "رف مناشف",
+      "target": "རས་གད"
+    },
+    {
+      "id": "bo_0073",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "ستارة الدش",
+      "target": "ཁྲུས་ཡོལ"
+    },
+    {
+      "id": "bo_0074",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مغسلة يدين",
+      "target": "ལག་ཁྲུས"
+    },
+    {
+      "id": "bo_0075",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "خيط أسنان",
+      "target": "སོ་སྐུད"
+    },
+    {
+      "id": "bo_0076",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "غسول فم",
+      "target": "ཁ་ཁྲུས"
+    },
+    {
+      "id": "bo_0077",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "مصرف ماء",
+      "target": "ཆུ་འགྲོ"
+    },
+    {
+      "id": "bo_0713",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bathroom",
+      "ar": "منشفة",
+      "target": "གོས་འཁྲུད།"
+    },
+    {
+      "id": "bo_0078",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غرفة نوم",
+      "target": "ཉལ་ཁང་"
+    },
+    {
+      "id": "bo_0079",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير",
+      "target": "ཁ태"
+    },
+    {
+      "id": "bo_0080",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "وسادة",
+      "target": "ས枕"
+    },
+    {
+      "id": "bo_0081",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "بطانية",
+      "target": "གཟན"
+    },
+    {
+      "id": "bo_0082",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ملاءة سرير",
+      "target": "ཁ태གཡོག"
+    },
+    {
+      "id": "bo_0083",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة ملابس",
+      "target": "གོས་སྒམ"
+    },
+    {
+      "id": "bo_0084",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "منبه",
+      "target": "དུས་ཚོད་སྒྲོག་ཆེས"
+    },
+    {
+      "id": "bo_0085",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مصباح طاولة",
+      "target": "སྒྲོན་མེ"
+    },
+    {
+      "id": "bo_0086",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "علاقة ملابس",
+      "target": "གོས་གཟེར"
+    },
+    {
+      "id": "bo_0087",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مرتبة سرير",
+      "target": "ཁ태གདན"
+    },
+    {
+      "id": "bo_0088",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف",
+      "target": "དྲོད་གཟན"
+    },
+    {
+      "id": "bo_0089",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "غطاء وسادة",
+      "target": "ས枕གཡོག"
+    },
+    {
+      "id": "bo_0090",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة جانبية",
+      "target": "ཉལ་ཁྲིའི་ཟུར་སＴ"
+    },
+    {
+      "id": "bo_0092",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "درج",
+      "target": "སྒྲོམ"
+    },
+    {
+      "id": "bo_0093",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "سرير بطابقين",
+      "target": "ཐོག་བརྩེགས་ཁ태"
+    },
+    {
+      "id": "bo_0094",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مهد طفل",
+      "target": "བྱིས་པའི་ཁ태"
+    },
+    {
+      "id": "bo_0095",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لحاف محشو",
+      "target": "སྤུ་གཟན"
+    },
+    {
+      "id": "bo_0096",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "مفرش سرير",
+      "target": "ཁ태ཁེབས"
+    },
+    {
+      "id": "bo_0097",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "لوح رأس السرير",
+      "target": "ཁ태མགོ"
+    },
+    {
+      "id": "bo_0098",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "طاولة زينة",
+      "target": "མཛེས་བཟོའི་སＴ"
+    },
+    {
+      "id": "bo_0099",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "ستائر معتمة",
+      "target": "ནག་པོའི་ཡོལ་བ"
+    },
+    {
+      "id": "bo_0719",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "bedroom",
+      "ar": "خزانة أدراج",
+      "target": "ཅ་སྒམ"
+    },
+    {
+      "id": "bo_0001",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أحمر",
+      "target": "དམར་པོ"
+    },
+    {
+      "id": "bo_0002",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أزرق",
+      "target": "སྔོན་པོ"
+    },
+    {
+      "id": "bo_0003",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أخضر",
+      "target": "ལྗང་གུ"
+    },
+    {
+      "id": "bo_0004",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أصفر",
+      "target": "སེར་པོ"
+    },
+    {
+      "id": "bo_0005",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أبيض",
+      "target": "དཀར་པོ"
+    },
+    {
+      "id": "bo_0006",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "أسود",
+      "target": "ནག་པོ"
+    },
+    {
+      "id": "bo_0007",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "برتقالي",
+      "target": "ཀ་ཅི་ཁ"
+    },
+    {
+      "id": "bo_0008",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "وردي",
+      "target": "རྒྱ་སྨུག"
+    },
+    {
+      "id": "bo_0009",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بنفسجي",
+      "target": "མོག་མོག"
+    },
+    {
+      "id": "bo_0010",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بني",
+      "target": "སྨུག་པོ"
+    },
+    {
+      "id": "bo_0011",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "رمادي",
+      "target": "ཁྲ་བོ"
+    },
+    {
+      "id": "bo_0012",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "ذهبي",
+      "target": "གསེར་མདོག"
+    },
+    {
+      "id": "bo_0013",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فضي",
+      "target": "དངུལ་མདོག"
+    },
+    {
+      "id": "bo_0014",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "بيج",
+      "target": "སྐྱ་མདོག"
+    },
+    {
+      "id": "bo_0015",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "كحلي",
+      "target": "སྔོན་ནག"
+    },
+    {
+      "id": "bo_0016",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "تركوازي",
+      "target": "གཡུ་མདོག"
+    },
+    {
+      "id": "bo_0017",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زيتوني",
+      "target": "ཞיתམདོག"
+    },
+    {
+      "id": "bo_0018",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عنابي",
+      "target": "དמར་སྨུག"
+    },
+    {
+      "id": "bo_0019",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "سماوي",
+      "target": "ནམ་མཁའི་མདོག"
+    },
+    {
+      "id": "bo_0020",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "فاتح",
+      "target": "ཁ་དོག་དཀར་པོ"
+    },
+    {
+      "id": "bo_0021",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "داكن",
+      "target": "ཁ་དོག་ནག་པོ"
+    },
+    {
+      "id": "bo_0022",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "قرمزي",
+      "target": "དמར་པོ་ཁྲག་ཁྲག"
+    },
+    {
+      "id": "bo_0023",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "زمردي",
+      "target": "གཡུ་རྙིང"
+    },
+    {
+      "id": "bo_0024",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "عاجي",
+      "target": "སོ་མདོག"
+    },
+    {
+      "id": "bo_0025",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "home",
+      "sub": "colors",
+      "ar": "نيلي",
+      "target": "སྔོན་པོ་མཐིང་ག"
+    },
+    {
+      "id": "bo_0153",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "حديقة",
+      "target": "སྐྱེད་མོའི་ཚལ།"
+    },
+    {
+      "id": "bo_0154",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مكنسة يدوية",
+      "target": "ཕྱགས་མ།"
+    },
+    {
+      "id": "bo_0155",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "دلو",
+      "target": "དོ་ལི།"
+    },
+    {
+      "id": "bo_0156",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة مهملات",
+      "target": "ቆག་སྣོད།"
+    },
+    {
+      "id": "bo_0157",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عشب",
+      "target": "རྩྭ།"
+    },
+    {
+      "id": "bo_0158",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "زهرة",
+      "target": "མེ་ཏོག"
+    },
+    {
+      "id": "bo_0159",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "شجرة",
+      "target": "ཤིང་སྡོང་"
+    },
+    {
+      "id": "bo_0160",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سياج",
+      "target": "ར་བ"
+    },
+    {
+      "id": "bo_0161",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "بوابة",
+      "target": "སྒོ་ཆེན་"
+    },
+    {
+      "id": "bo_0162",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "تربة",
+      "target": "ས་"
+    },
+    {
+      "id": "bo_0163",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "ممسحة أرضية",
+      "target": "ཁང་ཕྱིས་"
+    },
+    {
+      "id": "bo_0164",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرود غبار",
+      "target": "ཐལ་སྣོད་"
+    },
+    {
+      "id": "bo_0165",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منظف غسيل",
+      "target": "ཁྲུས་རྫས་"
+    },
+    {
+      "id": "bo_0166",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "خرطوم ماء",
+      "target": "ཆུ་ διο"
+    },
+    {
+      "id": "bo_0167",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "أصيص نبات",
+      "target": "མེ་ཏོག་བུམ་པ་"
+    },
+    {
+      "id": "bo_0168",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مجرفة",
+      "target": "ཁག་མ"
+    },
+    {
+      "id": "bo_0169",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقعد حديقة",
+      "target": "གླིང་ཁའི་ཁྲི་"
+    },
+    {
+      "id": "bo_0170",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "منفضة غبار",
+      "target": "ཐལ་ཕྱིས་"
+    },
+    {
+      "id": "bo_0171",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سلة غسيل",
+      "target": "གོས་སྣོད་"
+    },
+    {
+      "id": "bo_0172",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشبك غسيل",
+      "target": "གོས་གཟེར་"
+    },
+    {
+      "id": "bo_0173",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "جزازة عشب",
+      "target": "རྩྭ་གཅོད་འཕྲུལ་འཁོར་"
+    },
+    {
+      "id": "bo_0174",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مشط حديقة",
+      "target": "རྩྭ་འཐུ་"
+    },
+    {
+      "id": "bo_0175",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "عربة يدوية",
+      "target": "ལག་འཁོར་"
+    },
+    {
+      "id": "bo_0176",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "سماد طبيعي",
+      "target": "ས་ལེ་འདམ་"
+    },
+    {
+      "id": "bo_0177",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مقص تقليم",
+      "target": "ལྗང་པ་གཅོད་གྲི་"
+    },
+    {
+      "id": "bo_0714",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "garden_clean",
+      "ar": "مرشة ماء",
+      "target": "ཆུ་བླུགས་བུམ།"
+    },
+    {
+      "id": "bo_0026",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مطبخ",
+      "target": "ཐབ་ཚང"
+    },
+    {
+      "id": "bo_0027",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "طبق",
+      "target": "ཁེབ"
+    },
+    {
+      "id": "bo_0028",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كوب",
+      "target": "དཀར་ཡོལ"
+    },
+    {
+      "id": "bo_0029",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "كأس زجاجي",
+      "target": "ཤེལ་དཀར"
+    },
+    {
+      "id": "bo_0030",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة",
+      "target": "ཐུར་མ"
+    },
+    {
+      "id": "bo_0031",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوكة",
+      "target": "ཁབ་རྩེ"
+    },
+    {
+      "id": "bo_0032",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "سكين طعام",
+      "target": "གྲི"
+    },
+    {
+      "id": "bo_0033",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "وعاء عميق",
+      "target": "སྣོད་ཁོག"
+    },
+    {
+      "id": "bo_0034",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "قدر طبخ",
+      "target": "ཁོག་མ"
+    },
+    {
+      "id": "bo_0035",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقلاة",
+      "target": "ཚལ་སྣོད"
+    },
+    {
+      "id": "bo_0036",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق شاي",
+      "target": "ཇ་ཇུམ"
+    },
+    {
+      "id": "bo_0037",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فنجان كبير",
+      "target": "དཀར་ཡོལ་ཆེན་པོ"
+    },
+    {
+      "id": "bo_0038",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صينية",
+      "target": "ཤིང་ཁྲི"
+    },
+    {
+      "id": "bo_0039",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "حوض المطبخ",
+      "target": "འཁྲུད་སྣོད"
+    },
+    {
+      "id": "bo_0040",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "صنبور",
+      "target": "ཆུ་འགོ"
+    },
+    {
+      "id": "bo_0041",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "لوح تقطيع",
+      "target": "བotong"
+    },
+    {
+      "id": "bo_0042",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة",
+      "target": "चा"
+    },
+    {
+      "id": "bo_0043",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مبشرة",
+      "target": "तुर"
+    },
+    {
+      "id": "bo_0044",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مغرفة",
+      "target": "ཁྱེ"
+    },
+    {
+      "id": "bo_0045",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملعقة تقليب",
+      "target": "སྤྱི"
+    },
+    {
+      "id": "bo_0046",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مقشرة",
+      "target": "ལྤགས"
+    },
+    {
+      "id": "bo_0047",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مئزر مطبخ",
+      "target": "གཡོག"
+    },
+    {
+      "id": "bo_0048",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "منديل طعام",
+      "target": "ཁ་ཕྱིིས"
+    },
+    {
+      "id": "bo_0049",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "إبريق ماء",
+      "target": "ཆུ་བུམ"
+    },
+    {
+      "id": "bo_0050",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "غطاء القدر",
+      "target": "ཁེབས"
+    },
+    {
+      "id": "bo_0051",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خزانة مطبخ",
+      "target": "སྣོད་ཁང་"
+    },
+    {
+      "id": "bo_0052",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "شوبك عجين",
+      "target": "སྒོར་རྒྱུག"
+    },
+    {
+      "id": "bo_0053",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مصفاة معكرونة",
+      "target": "རྒྱ་ཚགས་"
+    },
+    {
+      "id": "bo_0054",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "ملاقط طعام",
+      "target": "འ掴"
+    },
+    {
+      "id": "bo_0055",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "فتاحة علب",
+      "target": "སྒོ་འབྱེད་"
+    },
+    {
+      "id": "bo_0056",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "مخزن المؤن",
+      "target": "ཟས་མཛོད"
+    },
+    {
+      "id": "bo_0712",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "kitchen",
+      "ar": "خفاقة يدوية",
+      "target": "སྒྲོན་མར།"
+    },
+    {
+      "id": "bo_0100",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "غرفة معيشة",
+      "target": "མགྲོན་ཁང་"
+    },
+    {
+      "id": "bo_0101",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "أريكة",
+      "target": "འཁྲིག་ཁྲི"
+    },
+    {
+      "id": "bo_0102",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي",
+      "target": "खु"
+    },
+    {
+      "id": "bo_0103",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة",
+      "target": "སＴ"
+    },
+    {
+      "id": "bo_0104",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "سجادة",
+      "target": "ཁ་གདན"
+    },
+    {
+      "id": "bo_0105",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستارة",
+      "target": "ཡོལ་བ"
+    },
+    {
+      "id": "bo_0106",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "باب",
+      "target": "སྒོ"
+    },
+    {
+      "id": "bo_0107",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "نافذة",
+      "target": "སྒེའུ་ཁུང་"
+    },
+    {
+      "id": "bo_0108",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "جدار",
+      "target": "རྩིག་པ"
+    },
+    {
+      "id": "bo_0109",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "أرضية",
+      "target": "ས་ཁ"
+    },
+    {
+      "id": "bo_0110",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "سقف",
+      "target": "ཐོག་ཁ"
+    },
+    {
+      "id": "bo_0111",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "رف",
+      "target": "ཀྱོག་ཁྲི"
+    },
+    {
+      "id": "bo_0112",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ساعة حائط",
+      "target": "རྩིག་ཆེས"
+    },
+    {
+      "id": "bo_0113",
+      "lvl": "1",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مفتاح",
+      "target": "ལྡེ་མིག"
+    },
+    {
+      "id": "bo_0114",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "كرسي بذراعين",
+      "target": "ལག་ཁྲི"
+    },
+    {
+      "id": "bo_0115",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "طاولة قهوة",
+      "target": "ཇ་སＴ"
+    },
+    {
+      "id": "bo_0116",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مكتبة كتب",
+      "target": "དེབ་སྒམ"
+    },
+    {
+      "id": "bo_0117",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "بساط صغير",
+      "target": "ཁ་གདན་ཆུང་ངུ"
+    },
+    {
+      "id": "bo_0118",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "وسادة أريكة",
+      "target": "ས枕ཡོལ"
+    },
+    {
+      "id": "bo_0119",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ممر",
+      "target": "བར་ཁྱམས།"
+    },
+    {
+      "id": "bo_0120",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "درج المنزل",
+      "target": "ཐེམ་སྐེས།"
+    },
+    {
+      "id": "bo_0121",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "شرفة",
+      "target": "αί·ཁ།"
+    },
+    {
+      "id": "bo_0122",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مقبض الباب",
+      "target": "སྒོ་ཡོད།"
+    },
+    {
+      "id": "bo_0123",
+      "lvl": "2",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "قفل",
+      "target": "རྒྱ་སྒོ།"
+    },
+    {
+      "id": "bo_0124",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ثريا",
+      "target": "སྒྲོན་འོད།"
+    },
+    {
+      "id": "bo_0125",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "مسند قدمين",
+      "target": "རྐང་སྟེགས།"
+    },
+    {
+      "id": "bo_0126",
+      "lvl": "3",
+      "pos": "n",
+      "main": "home",
+      "sub": "living",
+      "ar": "ستائر شرائح",
+      "target": "སྒེའུ་ཡོལ་བ།"
+    },
+    {
+      "id": "bo_0290",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رأس",
+      "target": "མགོ་བོ"
+    },
+    {
+      "id": "bo_0291",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "وجه",
+      "target": "གདོང་པ"
+    },
+    {
+      "id": "bo_0292",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "عين",
+      "target": "མིག་"
+    },
+    {
+      "id": "bo_0293",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أنف",
+      "target": "སྣ་"
+    },
+    {
+      "id": "bo_0294",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فم",
+      "target": "ཁ་"
+    },
+    {
+      "id": "bo_0295",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سن",
+      "target": "སོ་"
+    },
+    {
+      "id": "bo_0296",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "شعر",
+      "target": "སྐྲ་"
+    },
+    {
+      "id": "bo_0297",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "يد",
+      "target": "ལག་པ"
+    },
+    {
+      "id": "bo_0298",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "إصبع",
+      "target": "ལག་མཛུབ"
+    },
+    {
+      "id": "bo_0299",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ذراع",
+      "target": "དཔུང་པ"
+    },
+    {
+      "id": "bo_0300",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ساق",
+      "target": "རྐང་པ"
+    },
+    {
+      "id": "bo_0301",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قدم",
+      "target": "རྐང་མཐིལ"
+    },
+    {
+      "id": "bo_0302",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "قلب",
+      "target": "སྙིང་"
+    },
+    {
+      "id": "bo_0303",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صحة",
+      "target": "འཕྲོད་བསྟེན"
+    },
+    {
+      "id": "bo_0304",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "دواء",
+      "target": "སྨན་"
+    },
+    {
+      "id": "bo_0305",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "رقبة",
+      "target": "མཇིང་པ"
+    },
+    {
+      "id": "bo_0306",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كتف",
+      "target": "ཕྲག་པ"
+    },
+    {
+      "id": "bo_0307",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ظهر",
+      "target": "རྒྱབ་"
+    },
+    {
+      "id": "bo_0308",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ركبة",
+      "target": "པུས་མོ"
+    },
+    {
+      "id": "bo_0309",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معدة",
+      "target": "ཕོ་བ"
+    },
+    {
+      "id": "bo_0310",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "لسان",
+      "target": "ལྕེ་"
+    },
+    {
+      "id": "bo_0311",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كوع",
+      "target": "གྲུ་མོ"
+    },
+    {
+      "id": "bo_0312",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "معصم",
+      "target": "ལག་ཚིགས"
+    },
+    {
+      "id": "bo_0313",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "كاحل",
+      "target": "རྐང་ཚིགས"
+    },
+    {
+      "id": "bo_0314",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "حمى",
+      "target": "ཚדება"
+    },
+    {
+      "id": "bo_0315",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "سعال",
+      "target": "མ침"
+    },
+    {
+      "id": "bo_0316",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "صداع",
+      "target": "མགོ་ན་བ"
+    },
+    {
+      "id": "bo_0317",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "ضمادة",
+      "target": "རྨ་རས"
+    },
+    {
+      "id": "bo_0318",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "فيتامين",
+      "target": "ནུས་བཅུད"
+    },
+    {
+      "id": "bo_0319",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "مناعة",
+      "target": "ནད་འགོག་ནུས"
+    },
+    {
+      "id": "bo_0717",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "أذن",
+      "target": "རྣ་བ།"
+    },
+    {
+      "id": "bo_0718",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "body_health",
+      "ar": "جبين",
+      "target": "དཔྲལ་བ།"
+    },
+    {
+      "id": "bo_0263",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قميص",
+      "target": "ཐོག་གོན"
+    },
+    {
+      "id": "bo_0264",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بنطال",
+      "target": "ខོར་ལེན"
+    },
+    {
+      "id": "bo_0265",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء",
+      "target": "ལྷམ་"
+    },
+    {
+      "id": "bo_0266",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جورب",
+      "target": "ཞྭ་མོ"
+    },
+    {
+      "id": "bo_0267",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "معطف",
+      "target": "གོན་པ"
+    },
+    {
+      "id": "bo_0268",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سترة",
+      "target": "ཐོག་གོན་ཐུང་"
+    },
+    {
+      "id": "bo_0269",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قبعة",
+      "target": "ཞྭ"
+    },
+    {
+      "id": "bo_0270",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "فستان",
+      "target": "གོས་"
+    },
+    {
+      "id": "bo_0271",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "تنورة",
+      "target": "སྨད་གོས"
+    },
+    {
+      "id": "bo_0272",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حزام",
+      "target": "སྐེད་རགས"
+    },
+    {
+      "id": "bo_0273",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حقيبة",
+      "target": "ཁព"
+    },
+    {
+      "id": "bo_0274",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "نظارات",
+      "target": "མིག་ཤེལ"
+    },
+    {
+      "id": "bo_0275",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كنزة صوفية",
+      "target": "བལ་གོན"
+    },
+    {
+      "id": "bo_0276",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "وشاح",
+      "target": "མགྲིན་དཀྲིས"
+    },
+    {
+      "id": "bo_0277",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "قفازات",
+      "target": "ལག་ཤུབས"
+    },
+    {
+      "id": "bo_0278",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء رياضي",
+      "target": "རྒྱུག་ལྷམ"
+    },
+    {
+      "id": "bo_0279",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "حذاء طويل",
+      "target": "ལྷམ་རིང"
+    },
+    {
+      "id": "bo_0280",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "صندل",
+      "target": "ལྷམ་ཁོག"
+    },
+    {
+      "id": "bo_0281",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "خف منزلي",
+      "target": "ཁང་ལྷམ"
+    },
+    {
+      "id": "bo_0282",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "بدلة رسمية",
+      "target": "གོན་ཆེན"
+    },
+    {
+      "id": "bo_0283",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ملابس نوم",
+      "target": "གཉིད་གོན"
+    },
+    {
+      "id": "bo_0284",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "جيب",
+      "target": "ཁུག་མ"
+    },
+    {
+      "id": "bo_0285",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "زر",
+      "target": "ཐེལ་ཚེས"
+    },
+    {
+      "id": "bo_0286",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "سحاب",
+      "target": "འཁྱིལ་སྒོ"
+    },
+    {
+      "id": "bo_0287",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ياقة",
+      "target": "མཇིང་ཁེབས"
+    },
+    {
+      "id": "bo_0288",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "كم القميص",
+      "target": "ལག་དպུང"
+    },
+    {
+      "id": "bo_0289",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "مظلة مطر",
+      "target": "ཉི་གདུགས"
+    },
+    {
+      "id": "bo_0716",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "clothing",
+      "ar": "ربطة عنق",
+      "target": "མགྲིན་དkར།"
+    },
+    {
+      "id": "bo_0320",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عائلة",
+      "target": "ནང་མི"
+    },
+    {
+      "id": "bo_0321",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أب",
+      "target": "ཕཔ"
+    },
+    {
+      "id": "bo_0322",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أم",
+      "target": "ཨམ"
+    },
+    {
+      "id": "bo_0323",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخ",
+      "target": "སྤུན་མི"
+    },
+    {
+      "id": "bo_0324",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "أخت",
+      "target": "སྲིང་མོ"
+    },
+    {
+      "id": "bo_0325",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن",
+      "target": "བུ"
+    },
+    {
+      "id": "bo_0326",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابنة",
+      "target": "བུ་མོ"
+    },
+    {
+      "id": "bo_0327",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جد",
+      "target": "ཞང་པོ"
+    },
+    {
+      "id": "bo_0328",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جدة",
+      "target": "ཨེ་ཕྱི"
+    },
+    {
+      "id": "bo_0329",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صديق",
+      "target": "གྲོགས་པོ"
+    },
+    {
+      "id": "bo_0330",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "طفل",
+      "target": "བྱིས་པ"
+    },
+    {
+      "id": "bo_0331",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "سعيد",
+      "target": "སྐྱིད་པོ"
+    },
+    {
+      "id": "bo_0332",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "لطيف",
+      "target": "བྱམས་པོ"
+    },
+    {
+      "id": "bo_0333",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "قوي",
+      "target": "སྟོབས་ཆེན"
+    },
+    {
+      "id": "bo_0334",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ذكي",
+      "target": "རིག་པ་རྣོ་པོ"
+    },
+    {
+      "id": "bo_0335",
+      "lvl": "1",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "هادئ",
+      "target": "ཞི་འཇམ"
+    },
+    {
+      "id": "bo_0337",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "عمة أو خالة",
+      "target": "ཨང་མི"
+    },
+    {
+      "id": "bo_0338",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ابن العم",
+      "target": "སྤུན་གཅིག"
+    },
+    {
+      "id": "bo_0339",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "جار",
+      "target": "ཁྱིམ་མཚེས"
+    },
+    {
+      "id": "bo_0340",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صادق",
+      "target": "དྲང་པོ"
+    },
+    {
+      "id": "bo_0341",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "شجاع",
+      "target": "སྙིང་སྟོབས་ཆེན"
+    },
+    {
+      "id": "bo_0342",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "صبور",
+      "target": "བཟོད་སྒོམ་ཐེག་པ"
+    },
+    {
+      "id": "bo_0343",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مهذب",
+      "target": "ཀུན་སྤྱོད་བཟང་པོ"
+    },
+    {
+      "id": "bo_0344",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "نشيط",
+      "target": "ལས་ལ་བརྩོན་པ"
+    },
+    {
+      "id": "bo_0345",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متعاون",
+      "target": "ཕན་ཚུན་རོགས་རམ"
+    },
+    {
+      "id": "bo_0346",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "ممتن",
+      "target": "དྲིན་ཚོར་བ"
+    },
+    {
+      "id": "bo_0347",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متفائل",
+      "target": "སྤྲོ་སྣང་ལྡན་པ"
+    },
+    {
+      "id": "bo_0348",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "كريم",
+      "target": "གཏོང་ཕོད་ཆེན་པོ"
+    },
+    {
+      "id": "bo_0349",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "متواضع",
+      "target": "ཁེངས་སྐྱུང"
+    },
+    {
+      "id": "bo_0350",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "حكيم",
+      "target": "མཁས་པ"
+    },
+    {
+      "id": "bo_0351",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مسؤول",
+      "target": "འགན་འཁུར་མཁན"
+    },
+    {
+      "id": "bo_0352",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "فضولي للعلم",
+      "target": "ཤེས་འདོད་ཆེ་བ"
+    },
+    {
+      "id": "bo_0353",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "family_traits",
+      "ar": "مبدع",
+      "target": "གསར་གཏོད་པ"
+    },
+    {
+      "id": "bo_0210",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "ماء",
+      "target": "ཆུ"
+    },
+    {
+      "id": "bo_0211",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "خبز",
+      "target": "པོར་པ"
+    },
+    {
+      "id": "bo_0212",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حليب",
+      "target": "འོ་མ"
+    },
+    {
+      "id": "bo_0213",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "جبن",
+      "target": "ཞོ"
+    },
+    {
+      "id": "bo_0214",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بيضة",
+      "target": "སྒོ་ང་"
+    },
+    {
+      "id": "bo_0215",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبدة",
+      "target": "མར་"
+    },
+    {
+      "id": "bo_0216",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عسل",
+      "target": "སྦྲང་རྩི"
+    },
+    {
+      "id": "bo_0217",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شاي",
+      "target": "ཇ"
+    },
+    {
+      "id": "bo_0218",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "قهوة",
+      "target": "ཇ་ནག་"
+    },
+    {
+      "id": "bo_0219",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عصير",
+      "target": "འབྲས་ཁུ"
+    },
+    {
+      "id": "bo_0220",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "دجاج",
+      "target": "བྱ་ཤ"
+    },
+    {
+      "id": "bo_0221",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سمك",
+      "target": "ཉ་ཤ"
+    },
+    {
+      "id": "bo_0222",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم بقر",
+      "target": "གླང་ཤ"
+    },
+    {
+      "id": "bo_0223",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء",
+      "target": "ཐུག་པ"
+    },
+    {
+      "id": "bo_0224",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "سلطة",
+      "target": "སེ་ལད་"
+    },
+    {
+      "id": "bo_0225",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "كعكة",
+      "target": "ཁ་ཟས་སྤྲས"
+    },
+    {
+      "id": "bo_0226",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "زبادي",
+      "target": "ཞོ་"
+    },
+    {
+      "id": "bo_0227",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مربى",
+      "target": "ཨེ་མར་"
+    },
+    {
+      "id": "bo_0229",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "شطيرة",
+      "target": "ཁྲོམ་སི"
+    },
+    {
+      "id": "bo_0230",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "بسكويت",
+      "target": "བིས་ཀིཊ"
+    },
+    {
+      "id": "bo_0231",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "مثلجات",
+      "target": "འཁྱགས་རོམ"
+    },
+    {
+      "id": "bo_0232",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "لحم ضأن",
+      "target": "ལུག་ཤ"
+    },
+    {
+      "id": "bo_0233",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطيرة",
+      "target": "པི་ཡེ"
+    },
+    {
+      "id": "bo_0234",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "فطور",
+      "target": "ཞོགས་ཇ"
+    },
+    {
+      "id": "bo_0235",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "غداء",
+      "target": "ཉིན་གུང་ལྟོ"
+    },
+    {
+      "id": "bo_0236",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عشاء",
+      "target": "དགོང་ལྟོ"
+    },
+    {
+      "id": "bo_0237",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "وجبة خفيفة",
+      "target": "བར་ཇ"
+    },
+    {
+      "id": "bo_0238",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "حساء مرق",
+      "target": "ཁויཁུ"
+    },
+    {
+      "id": "bo_0715",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "food_drink",
+      "ar": "عجينة",
+      "target": "རྩམ་པ།"
+    },
+    {
+      "id": "bo_0178",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تفاحة",
+      "target": "ལ蘋果"
+    },
+    {
+      "id": "bo_0179",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "موزة",
+      "target": "ི་ཤིང་"
+    },
+    {
+      "id": "bo_0180",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "عنب",
+      "target": "རྒུན་འབྲུམ་"
+    },
+    {
+      "id": "bo_0181",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطيخ",
+      "target": "ཨང་རིལ་"
+    },
+    {
+      "id": "bo_0182",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فراولة",
+      "target": "པུ་སི་"
+    },
+    {
+      "id": "bo_0183",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ليمون",
+      "target": "པོག་པོག་"
+    },
+    {
+      "id": "bo_0184",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "طماطم",
+      "target": "ཀོ་ཐེ་"
+    },
+    {
+      "id": "bo_0185",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بطاطس",
+      "target": "ཞོག་ཁོག་"
+    },
+    {
+      "id": "bo_0186",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "جزر",
+      "target": "ལ་ཕུག་དམར་པོ་"
+    },
+    {
+      "id": "bo_0187",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بصل",
+      "target": "ཚལ་བློན་"
+    },
+    {
+      "id": "bo_0188",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خيار",
+      "target": "ཀུ་ཤུ་"
+    },
+    {
+      "id": "bo_0189",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ثوم",
+      "target": "སྒོག་པ་"
+    },
+    {
+      "id": "bo_0190",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خس",
+      "target": "ཟི་ཁྲོམ་"
+    },
+    {
+      "id": "bo_0191",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ذرة",
+      "target": "ནས་ཆེན་"
+    },
+    {
+      "id": "bo_0192",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كمثرى",
+      "target": "ལི་"
+    },
+    {
+      "id": "bo_0193",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "خوخ",
+      "target": "ཁམ་བུ་"
+    },
+    {
+      "id": "bo_0194",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "مانجو",
+      "target": "མང་གོ་"
+    },
+    {
+      "id": "bo_0195",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "أناناس",
+      "target": "ཨན་ན་ནས་"
+    },
+    {
+      "id": "bo_0196",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرز",
+      "target": "རྒྱ་ཁམ་"
+    },
+    {
+      "id": "bo_0198",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "تين",
+      "target": "སﺑར"
+    },
+    {
+      "id": "bo_0199",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "رمان",
+      "target": "ཨམ་ྲ"
+    },
+    {
+      "id": "bo_0200",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "يوسفي",
+      "target": "ཚལ་ལü"
+    },
+    {
+      "id": "bo_0201",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فلفل حلو",
+      "target": "ཀྲེམ་བེ་སིར་མ"
+    },
+    {
+      "id": "bo_0202",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "سبانخ",
+      "target": "ཚལ་མ"
+    },
+    {
+      "id": "bo_0203",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "ملفوف",
+      "target": "པོག་ཀོཔ"
+    },
+    {
+      "id": "bo_0204",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "باذنجان",
+      "target": "སེའུ་དམར"
+    },
+    {
+      "id": "bo_0205",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كوسا",
+      "target": "ཀོ་ས"
+    },
+    {
+      "id": "bo_0206",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "بروكلي",
+      "target": "པྲོ་ཀོ་ལི"
+    },
+    {
+      "id": "bo_0207",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "قرنبيط",
+      "target": "མེ་ཏོག་སྒོག་པ"
+    },
+    {
+      "id": "bo_0208",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "فجل",
+      "target": "ལ་ཕུག"
+    },
+    {
+      "id": "bo_0209",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "produce",
+      "ar": "كرفس",
+      "target": "ཁེ་ལི་སི"
+    },
+    {
+      "id": "bo_0239",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "أرز",
+      "target": "འབྲས"
+    },
+    {
+      "id": "bo_0240",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "ملح",
+      "target": "ཚྭ"
+    },
+    {
+      "id": "bo_0241",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سكر",
+      "target": "ཀ་ར་"
+    },
+    {
+      "id": "bo_0242",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "دقيق",
+      "target": "ནาส"
+    },
+    {
+      "id": "bo_0243",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فلفل أسود",
+      "target": "པི་པི་ལིང་ནག་པོ"
+    },
+    {
+      "id": "bo_0244",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قمح",
+      "target": "གྲོ་"
+    },
+    {
+      "id": "bo_0245",
+      "lvl": "1",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "فاصوليا",
+      "target": "སྲན་མ"
+    },
+    {
+      "id": "bo_0246",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "عدس",
+      "target": "སྲན་དམར"
+    },
+    {
+      "id": "bo_0247",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "حمص",
+      "target": "སྲན་དཀར"
+    },
+    {
+      "id": "bo_0248",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شوفان",
+      "target": "ནས"
+    },
+    {
+      "id": "bo_0249",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "شعير",
+      "target": "ནས་ནག་"
+    },
+    {
+      "id": "bo_0250",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرفة",
+      "target": "ཤིང་ཚ"
+    },
+    {
+      "id": "bo_0251",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كمون",
+      "target": "ཅེ་ན"
+    },
+    {
+      "id": "bo_0252",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "نعناع",
+      "target": "རྩྭ་སྨན"
+    },
+    {
+      "id": "bo_0253",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زعتر",
+      "target": "སྤོས་དཀར"
+    },
+    {
+      "id": "bo_0254",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "زنجبيل",
+      "target": "སྤྲེ་སྨན"
+    },
+    {
+      "id": "bo_0255",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "سمسم",
+      "target": "ཏིལ་"
+    },
+    {
+      "id": "bo_0256",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "لوز",
+      "target": "ཁམ་བུའི་ནང་པ"
+    },
+    {
+      "id": "bo_0257",
+      "lvl": "2",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "جوز",
+      "target": "སྟར་ཀ"
+    },
+    {
+      "id": "bo_0258",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كركم",
+      "target": "སྒ་སེར"
+    },
+    {
+      "id": "bo_0259",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "هيل",
+      "target": "སོ་མ་རཱ་ཛ"
+    },
+    {
+      "id": "bo_0260",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "قرنفل",
+      "target": "ལི་ཤི"
+    },
+    {
+      "id": "bo_0261",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "كزبرة",
+      "target": "ཛི་ར"
+    },
+    {
+      "id": "bo_0262",
+      "lvl": "3",
+      "pos": "n",
+      "main": "life",
+      "sub": "spices_grains",
+      "ar": "بقدونس",
+      "target": "ལ་མ"
+    },
+    {
+      "id": "bo_0443",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقرأ",
+      "target": "ཀློག་པ་"
+    },
+    {
+      "id": "bo_0444",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتب",
+      "target": "འབྲི་བ་"
+    },
+    {
+      "id": "bo_0445",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتعلم",
+      "target": "སྦྱོང་བ་"
+    },
+    {
+      "id": "bo_0446",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يدرس",
+      "target": "སློབ་སྦྱོང་བྱེད་པ་"
+    },
+    {
+      "id": "bo_0447",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسمع",
+      "target": "ཉན་པ་"
+    },
+    {
+      "id": "bo_0448",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتحدث",
+      "target": "ཁ་སྨྲ་བ་"
+    },
+    {
+      "id": "bo_0449",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يرى",
+      "target": "མཐོང་བ་"
+    },
+    {
+      "id": "bo_0450",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يذهب",
+      "target": "འགྲོ་བ་"
+    },
+    {
+      "id": "bo_0451",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأتي",
+      "target": "ཡོང་བ་"
+    },
+    {
+      "id": "bo_0452",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يأكل",
+      "target": "ཟ་བ་"
+    },
+    {
+      "id": "bo_0453",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرب",
+      "target": "འཐུང་བ་"
+    },
+    {
+      "id": "bo_0454",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينام",
+      "target": "གཉིད་ཁུག་པ་"
+    },
+    {
+      "id": "bo_0455",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعمل",
+      "target": "ལས་ཀ་བྱེད་པ་"
+    },
+    {
+      "id": "bo_0456",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يلعب",
+      "target": "རྩེད་མོ་རྩེ་བ་"
+    },
+    {
+      "id": "bo_0457",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يساعد",
+      "target": "རོགས་རམ་བྱེད་པ་"
+    },
+    {
+      "id": "bo_0458",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يعرف",
+      "target": "ཤེས་པ་"
+    },
+    {
+      "id": "bo_0459",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفكر",
+      "target": "བསམ་བློ་གཏོང་བ་"
+    },
+    {
+      "id": "bo_0460",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفتح",
+      "target": "ཁ་ཕྱེ་བ་"
+    },
+    {
+      "id": "bo_0461",
+      "lvl": "1",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يغلق",
+      "target": "རྒྱག་པ་"
+    },
+    {
+      "id": "bo_0462",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يفهم",
+      "target": "གོ་བ་"
+    },
+    {
+      "id": "bo_0463",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يتذكر",
+      "target": "དྲན་པ་"
+    },
+    {
+      "id": "bo_0464",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينسى",
+      "target": "བརྗེད་པ་"
+    },
+    {
+      "id": "bo_0465",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يشرح",
+      "target": "འགྲེལ་བཤད་རྒྱག་པ་"
+    },
+    {
+      "id": "bo_0466",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يسأل",
+      "target": "དྲི་བ་འདྲི་བ་"
+    },
+    {
+      "id": "bo_0467",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يجيب",
+      "target": "ལན་འདེབས་པ་"
+    },
+    {
+      "id": "bo_0468",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحاول",
+      "target": "རྩིས་རྒྱག་པ་"
+    },
+    {
+      "id": "bo_0469",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يبدأ",
+      "target": "འགོ་ཚུགས་པ་"
+    },
+    {
+      "id": "bo_0470",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينهي",
+      "target": "མཇུག་སྒྲིལ་བ་"
+    },
+    {
+      "id": "bo_0472",
+      "lvl": "2",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يختار",
+      "target": "གདམ་ག་རྒྱག་པ་"
+    },
+    {
+      "id": "bo_0473",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحلل",
+      "target": "དབྱེ་ཞིབ་བྱེད།"
+    },
+    {
+      "id": "bo_0474",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يقارن",
+      "target": "བསྡུར་བ།"
+    },
+    {
+      "id": "bo_0475",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "ينظم",
+      "target": "སྒྲིག་འཛུགས།"
+    },
+    {
+      "id": "bo_0476",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يحسن",
+      "target": "ཡག་ཏུ་གཏོང་།"
+    },
+    {
+      "id": "bo_0477",
+      "lvl": "3",
+      "pos": "v",
+      "main": "study",
+      "sub": "core_verbs",
+      "ar": "يكتشف",
+      "target": "རྙེད་པ།"
+    },
+    {
+      "id": "bo_0478",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنا",
+      "target": "ང་།"
+    },
+    {
+      "id": "bo_0479",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أنت",
+      "target": "ཁྱོད་རང་།"
+    },
+    {
+      "id": "bo_0480",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "نحن",
+      "target": "ང་ཚོ།"
+    },
+    {
+      "id": "bo_0481",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هو",
+      "target": "ཁོང་།"
+    },
+    {
+      "id": "bo_0482",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هي",
+      "target": "མོ་རང་།"
+    },
+    {
+      "id": "bo_0483",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هم",
+      "target": "ཁོང་ཚོ།"
+    },
+    {
+      "id": "bo_0484",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هنا",
+      "target": "འདི་རུ།"
+    },
+    {
+      "id": "bo_0485",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "هناك",
+      "target": "ཕར་རུ།"
+    },
+    {
+      "id": "bo_0486",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "الآن",
+      "target": "ད་ལྟ།"
+    },
+    {
+      "id": "bo_0487",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "دائماً",
+      "target": "རྟག་པར།"
+    },
+    {
+      "id": "bo_0488",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أبداً",
+      "target": "ནམ་ཡང་མེད།"
+    },
+    {
+      "id": "bo_0489",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "معاً",
+      "target": "མཉམ་དུ།"
+    },
+    {
+      "id": "bo_0490",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "و",
+      "target": "དང་།"
+    },
+    {
+      "id": "bo_0491",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أو",
+      "target": "ཡང་ན།"
+    },
+    {
+      "id": "bo_0492",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لكن",
+      "target": "འོན་ཀྱང་།"
+    },
+    {
+      "id": "bo_0493",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لأن",
+      "target": "གང་ཡིན་ཟེར་ན།"
+    },
+    {
+      "id": "bo_0494",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "في",
+      "target": "ནང་དུ།"
+    },
+    {
+      "id": "bo_0495",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "على",
+      "target": "ཁ་སྟེང་དུ།"
+    },
+    {
+      "id": "bo_0496",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "تحت",
+      "target": "འོག་ཏུ།"
+    },
+    {
+      "id": "bo_0497",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بين",
+      "target": "བར་དུ།"
+    },
+    {
+      "id": "bo_0498",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "قبل",
+      "target": "སྔོན་ལ།"
+    },
+    {
+      "id": "bo_0499",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بعد",
+      "target": "རྗེས་ལ།"
+    },
+    {
+      "id": "bo_0500",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "خلال",
+      "target": "རིང་ལ།"
+    },
+    {
+      "id": "bo_0501",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "أحياناً",
+      "target": "ཚར་རེ་འགའ།"
+    },
+    {
+      "id": "bo_0502",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "غالباً",
+      "target": "ཁམས་མང་པོར།"
+    },
+    {
+      "id": "bo_0503",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "سريعاً",
+      "target": "མགྱོགས་པོར།"
+    },
+    {
+      "id": "bo_0504",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ببطء",
+      "target": "ལྷོད་པོར།"
+    },
+    {
+      "id": "bo_0505",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "ومع ذلك",
+      "target": "དེ་ལྟར་ཡང་།"
+    },
+    {
+      "id": "bo_0506",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "لذلك",
+      "target": "དེའི་རྐྱེན་གྱིས།"
+    },
+    {
+      "id": "bo_0507",
+      "lvl": "3",
+      "pos": "adv",
+      "main": "study",
+      "sub": "grammar_links",
+      "ar": "بينما",
+      "target": "དེའི་རིང་ལ།"
+    },
+    {
+      "id": "bo_0413",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صفر",
+      "target": "ཀླད་ཀོར"
+    },
+    {
+      "id": "bo_0414",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "واحد",
+      "target": "གཅིག"
+    },
+    {
+      "id": "bo_0415",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عشرة",
+      "target": "བཅུ"
+    },
+    {
+      "id": "bo_0416",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مئة",
+      "target": "བརྒྱ༌"
+    },
+    {
+      "id": "bo_0417",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ألف",
+      "target": "སྟོང"
+    },
+    {
+      "id": "bo_0418",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "وقت",
+      "target": "དུས་ཚོད"
+    },
+    {
+      "id": "bo_0419",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ثانية",
+      "target": "སྐར་ཆ"
+    },
+    {
+      "id": "bo_0420",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "دقيقة",
+      "target": "སྐར་མ"
+    },
+    {
+      "id": "bo_0421",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ساعة زمنية",
+      "target": "ཆུ་ཚོད"
+    },
+    {
+      "id": "bo_0422",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "يوم",
+      "target": "ཉི་མ"
+    },
+    {
+      "id": "bo_0423",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أسبوع",
+      "target": "བདུན་ཕྲག"
+    },
+    {
+      "id": "bo_0424",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "شهر",
+      "target": "ཟླ་བ"
+    },
+    {
+      "id": "bo_0425",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "سنة",
+      "target": "ལོ"
+    },
+    {
+      "id": "bo_0426",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "صباح",
+      "target": "ཞོགས་པ"
+    },
+    {
+      "id": "bo_0427",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "مساء",
+      "target": "དགོང་མ"
+    },
+    {
+      "id": "bo_0428",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ليل",
+      "target": "མཚན་མ"
+    },
+    {
+      "id": "bo_0429",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "اليوم",
+      "target": "དེང་སང"
+    },
+    {
+      "id": "bo_0430",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "غداً",
+      "target": "ཁ་སང་"
+    },
+    {
+      "id": "bo_0431",
+      "lvl": "1",
+      "pos": "adv",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "أمس",
+      "target": "ཁ་ཉིན་"
+    },
+    {
+      "id": "bo_0432",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "ظهيرة",
+      "target": "ཉིན་གུང་"
+    },
+    {
+      "id": "bo_0433",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "منتصف الليل",
+      "target": "མཚན་གུང་"
+    },
+    {
+      "id": "bo_0434",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "تقويم",
+      "target": "ལོ་ཐོ་"
+    },
+    {
+      "id": "bo_0435",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "جدول مواعيد",
+      "target": "དེབ་ཁྲ་"
+    },
+    {
+      "id": "bo_0436",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الربيع",
+      "target": "དཔྱིད་ཀ་"
+    },
+    {
+      "id": "bo_0437",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الصيف",
+      "target": "དབྱར་ཀ་"
+    },
+    {
+      "id": "bo_0438",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الخريف",
+      "target": "སྟོན་ཀ་"
+    },
+    {
+      "id": "bo_0439",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "فصل الشتاء",
+      "target": "དགུན་ཁ་"
+    },
+    {
+      "id": "bo_0440",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "عقد زمني",
+      "target": "ལོ་བཅུ་"
+    },
+    {
+      "id": "bo_0441",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "قرن زمني",
+      "target": "དུས་རབས་"
+    },
+    {
+      "id": "bo_0442",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "numbers_time",
+      "ar": "موعد نهائي",
+      "target": "དམ་ཚིག་དུས་བཅད་"
+    },
+    {
+      "id": "bo_0383",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب",
+      "target": "གློག་ཀླད།"
+    },
+    {
+      "id": "bo_0384",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "هاتف",
+      "target": "ཁ་པར།"
+    },
+    {
+      "id": "bo_0385",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاشة",
+      "target": "འཆར་ཤེལ།"
+    },
+    {
+      "id": "bo_0387",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "فأرة حاسوب",
+      "target": "ཙི་ཙི།"
+    },
+    {
+      "id": "bo_0388",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "إنترنت",
+      "target": "དྲ་རྒྱ།"
+    },
+    {
+      "id": "bo_0389",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكتب",
+      "target": "ལས་ཁྲི།"
+    },
+    {
+      "id": "bo_0390",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ورقة",
+      "target": "ཤོག་བུ།"
+    },
+    {
+      "id": "bo_0391",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "ملف",
+      "target": "ཡིག་ཁུག"
+    },
+    {
+      "id": "bo_0392",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "رسالة",
+      "target": "འཕྲིན་ཡིག"
+    },
+    {
+      "id": "bo_0393",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بريد إلكتروني",
+      "target": "གློག་འཕྲིན"
+    },
+    {
+      "id": "bo_0394",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "بطارية",
+      "target": "གློག་རྫུན"
+    },
+    {
+      "id": "bo_0395",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "شاحن",
+      "target": "གློག་གསོག་ཆས"
+    },
+    {
+      "id": "bo_0396",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "حاسوب محمول",
+      "target": "ཁུག་ཁྱེར་གློག་ཀླད"
+    },
+    {
+      "id": "bo_0397",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "جهاز لوحي",
+      "target": "ལག་འཁྱེར་གློག་ཀླད"
+    },
+    {
+      "id": "bo_0398",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "طابعة",
+      "target": "པར་འདེབས་ཆས"
+    },
+    {
+      "id": "bo_0399",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مجلد",
+      "target": "ཡིག་ཁོག"
+    },
+    {
+      "id": "bo_0400",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كلمة مرور",
+      "target": "གསང་ཚིག"
+    },
+    {
+      "id": "bo_0401",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "موقع إلكتروني",
+      "target": "དྲ་ཚིག"
+    },
+    {
+      "id": "bo_0402",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تطبيق",
+      "target": "འཇུག་ངོས"
+    },
+    {
+      "id": "bo_0403",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "سماعات رأس",
+      "target": "གསན་ཆས"
+    },
+    {
+      "id": "bo_0404",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مكبر صوت",
+      "target": "སྒྲ་སྐྱེད་ཆས"
+    },
+    {
+      "id": "bo_0405",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "كاميرا",
+      "target": "པར་ཆས"
+    },
+    {
+      "id": "bo_0406",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "دباسة",
+      "target": "ཁབ་བསྒྲེར་ཆས"
+    },
+    {
+      "id": "bo_0407",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "مشبك ورق",
+      "target": "ཤོག་འཛིན"
+    },
+    {
+      "id": "bo_0408",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "برمجيات",
+      "target": "མཉེན་ཆས"
+    },
+    {
+      "id": "bo_0409",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "عتاد حاسوب",
+      "target": "མཁྲེགས་ཆས"
+    },
+    {
+      "id": "bo_0410",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "قاعدة بيانات",
+      "target": "གཞི་གྲངས་མཛོད"
+    },
+    {
+      "id": "bo_0411",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "نسخة احتياطية",
+      "target": "ཉར་ཚགས"
+    },
+    {
+      "id": "bo_0412",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "تحديث",
+      "target": "དུས་མཐུན"
+    },
+    {
+      "id": "bo_0720",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "office_tech",
+      "ar": "لوحة مفاتيح",
+      "target": "མཐེབ་གཞོང"
+    },
+    {
+      "id": "bo_0508",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مرحباً",
+      "target": "བཀྲ་ཤིས་བདེ་ལེགས།"
+    },
+    {
+      "id": "bo_0509",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "صباح الخير",
+      "target": "སྔ་དྲོ་བདེ་ལེགས།"
+    },
+    {
+      "id": "bo_0510",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "مساء الخير",
+      "target": "དགོང་དྲོ་བདེ་ལེགས།"
+    },
+    {
+      "id": "bo_0511",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تصبح على خير",
+      "target": "གཉིད་ལམ་བཟང་པོ།"
+    },
+    {
+      "id": "bo_0512",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "من فضلك",
+      "target": "ཐུགས་རྗེ་གཟིགས།"
+    },
+    {
+      "id": "bo_0513",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "شكراً لك",
+      "target": "ཐུགས་རྗེ་ཆེ།"
+    },
+    {
+      "id": "bo_0514",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عفواً",
+      "target": "དགོངས་དག་མེད།"
+    },
+    {
+      "id": "bo_0515",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لو سمحت",
+      "target": "དགོངས་ད།"
+    },
+    {
+      "id": "bo_0516",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا آسف",
+      "target": "དགོངས་དག་ཞུ།"
+    },
+    {
+      "id": "bo_0517",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "إلى اللقاء",
+      "target": "རྗེས་མར་མཇལ།"
+    },
+    {
+      "id": "bo_0518",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "نعم",
+      "target": "ལགས།"
+    },
+    {
+      "id": "bo_0519",
+      "lvl": "1",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا",
+      "target": "མིན།"
+    },
+    {
+      "id": "bo_0520",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "كيف حالك",
+      "target": "སྐུ་ཁམས་བཟང་ངམ།"
+    },
+    {
+      "id": "bo_0521",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أنا بخير",
+      "target": "ང་སྐུ་ཁམས་བཟང་།"
+    },
+    {
+      "id": "bo_0522",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "تشرفت بلقائك",
+      "target": "ཁྱེད་རང་དང་མཇལ་བ་དགའ་པོ་བྱུང་།"
+    },
+    {
+      "id": "bo_0523",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أراك لاحقاً",
+      "target": "རྗེས་མར་འཕྲད།"
+    },
+    {
+      "id": "bo_0524",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "اعتن بنفسك",
+      "target": "རང་གཟུགས་ཟོན་བྱོས།"
+    },
+    {
+      "id": "bo_0525",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "لا مشكلة",
+      "target": "དཀའ་ངལ་མེད།"
+    },
+    {
+      "id": "bo_0526",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "بالتأكيد",
+      "target": "ངེས་པར་དུ།"
+    },
+    {
+      "id": "bo_0527",
+      "lvl": "2",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "عمل رائع",
+      "target": "ལས་ཀ་ཡག་པོ་བྱུང་།"
+    },
+    {
+      "id": "bo_0528",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أقدر مساعدتك",
+      "target": "ཁྱེད་ཀྱི་རོགས་རམ་ལ་བཀའ་དྲིན་ཆེ།"
+    },
+    {
+      "id": "bo_0529",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "هل يمكنك المساعدة",
+      "target": "ང་ལ་རོགས་རམ་གནང་རོགས།"
+    },
+    {
+      "id": "bo_0530",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "يوم سعيد لك",
+      "target": "ཉིན་མོ་བདེ་སྐྱིད་ཡོང་བར་སྨོན།"
+    },
+    {
+      "id": "bo_0531",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أتمنى لك التوفيق",
+      "target": "ཁྱེད་ལ་ཁ་ལེགས་ཡོང་བར་སྨོན།"
+    },
+    {
+      "id": "bo_0532",
+      "lvl": "3",
+      "pos": "phr",
+      "main": "study",
+      "sub": "polite_phrases",
+      "ar": "أشكرك جزيلاً",
+      "target": "ཐུགས་རྗེ་ཆེ་ཞུ།"
+    },
+    {
+      "id": "bo_0354",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مدرسة",
+      "target": "སློབ་གྲྭ།"
+    },
+    {
+      "id": "bo_0355",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "كتاب",
+      "target": "དཔེ་དེབ།"
+    },
+    {
+      "id": "bo_0356",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم حبر",
+      "target": "སྨྱུག་གུ།"
+    },
+    {
+      "id": "bo_0357",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قلم رصاص",
+      "target": "ཞ་སྨྱུག"
+    },
+    {
+      "id": "bo_0358",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "ممحاة",
+      "target": "བསུབ་གུ།"
+    },
+    {
+      "id": "bo_0359",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مسطرة",
+      "target": "ཚད་ཤིང་།"
+    },
+    {
+      "id": "bo_0360",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "حقيبة ظهر",
+      "target": "རྒྱབ་ཁུག"
+    },
+    {
+      "id": "bo_0361",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "فصل دراسي",
+      "target": "སློབ་ཁང་།"
+    },
+    {
+      "id": "bo_0362",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "معلم",
+      "target": "དགེ་རྒན།"
+    },
+    {
+      "id": "bo_0363",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "طالب",
+      "target": "སློབ་མ།"
+    },
+    {
+      "id": "bo_0364",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درس",
+      "target": "སློབ་ཚན།"
+    },
+    {
+      "id": "bo_0365",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "واجب منزلي",
+      "target": "ཁྱིམ་ལེན།"
+    },
+    {
+      "id": "bo_0366",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "امتحان",
+      "target": "རྒྱུགས་སྤྲོད།"
+    },
+    {
+      "id": "bo_0367",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مكتبة",
+      "target": "དཔེ་མཛོད་ཁང་།"
+    },
+    {
+      "id": "bo_0368",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "جامعة",
+      "target": "གཙུག་ལག་སློབ་གྲྭ་ཆེན་མོ།"
+    },
+    {
+      "id": "bo_0369",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "سبورة",
+      "target": "ནག་པོ།"
+    },
+    {
+      "id": "bo_0370",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مبراة",
+      "target": "སྨྱུག་བརྡུང་།"
+    },
+    {
+      "id": "bo_0371",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مقص ورق",
+      "target": "ཁབ་གཟེར།"
+    },
+    {
+      "id": "bo_0372",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صمغ",
+      "target": "འབྱར་རྫིས།"
+    },
+    {
+      "id": "bo_0373",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "قاموس",
+      "target": "ཚིག་མཛོད།"
+    },
+    {
+      "id": "bo_0374",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "صفحة",
+      "target": "ཤོག་ལྷེ།"
+    },
+    {
+      "id": "bo_0376",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "درجة علمية",
+      "target": "ཨང་རིམ།"
+    },
+    {
+      "id": "bo_0377",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "شهادة",
+      "target": "ལག་ཁྱེར།"
+    },
+    {
+      "id": "bo_0378",
+      "lvl": "2",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "مختبر",
+      "target": "བརྟག་དཔྱད་ཁང་།"
+    },
+    {
+      "id": "bo_0379",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "منهج دراسي",
+      "target": "སློབ་ཚན་འཆར་གཞི།"
+    },
+    {
+      "id": "bo_0380",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "محاضرة",
+      "target": "གསུང་བཤད།"
+    },
+    {
+      "id": "bo_0381",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "بحث علمي",
+      "target": "ཞིབ་འཇུག"
+    },
+    {
+      "id": "bo_0382",
+      "lvl": "3",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "تخرج",
+      "target": "སློབ་ཐོན།"
+    },
+    {
+      "id": "bo_0719",
+      "lvl": "1",
+      "pos": "n",
+      "main": "study",
+      "sub": "school",
+      "ar": "دفتر",
+      "target": "ཟིན་བྲིས།"
+    },
+    {
+      "id": "bo_0563",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "قطة",
+      "target": "ཞི་མི།"
+    },
+    {
+      "id": "bo_0564",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "كلب",
+      "target": "ཁྱི།"
+    },
+    {
+      "id": "bo_0565",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "طائر",
+      "target": "བྱེའུ།"
+    },
+    {
+      "id": "bo_0566",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حصان",
+      "target": "རྟ།"
+    },
+    {
+      "id": "bo_0567",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بقرة",
+      "target": "བ་མ。"
+    },
+    {
+      "id": "bo_0568",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "خروف",
+      "target": "ལུག"
+    },
+    {
+      "id": "bo_0569",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جمل",
+      "target": "རྔ་མོང།"
+    },
+    {
+      "id": "bo_0570",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أسد",
+      "target": "སེང་གེ།"
+    },
+    {
+      "id": "bo_0571",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فيل",
+      "target": "གླང་ཆེན།"
+    },
+    {
+      "id": "bo_0572",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "أرنب",
+      "target": "རི་བོན།"
+    },
+    {
+      "id": "bo_0573",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطة",
+      "target": "ངང་པ།"
+    },
+    {
+      "id": "bo_0574",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نحلة",
+      "target": "སྦྲང་མ།"
+    },
+    {
+      "id": "bo_0575",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "فراشة",
+      "target": "ཕྱེ་མ་ལེཔ།"
+    },
+    {
+      "id": "bo_0576",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نبات",
+      "target": "སྔོ་ཚལ།"
+    },
+    {
+      "id": "bo_0577",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "ورقة شجر",
+      "target": "ལོ་མ།"
+    },
+    {
+      "id": "bo_0578",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "زرافة",
+      "target": "མཇིང་རིང་མ།"
+    },
+    {
+      "id": "bo_0579",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غزال",
+      "target": "ཤྭ་བ།"
+    },
+    {
+      "id": "bo_0580",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "سلحفاة",
+      "target": "རུས་སྦྲུལ།"
+    },
+    {
+      "id": "bo_0581",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "دلفين",
+      "target": "ཆུ་སྲིན།"
+    },
+    {
+      "id": "bo_0582",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حوت",
+      "target": "ཉ་ཆེན།"
+    },
+    {
+      "id": "bo_0583",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نسر",
+      "target": "བྱ་རྒོད།"
+    },
+    {
+      "id": "bo_0584",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "حمامة",
+      "target": "ཕུག་རོན།"
+    },
+    {
+      "id": "bo_0585",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نملة",
+      "target": "གྲོག་མ།"
+    },
+    {
+      "id": "bo_0586",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بذرة",
+      "target": "ས་བོན།"
+    },
+    {
+      "id": "bo_0587",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "جذر",
+      "target": "རྩ་བ།"
+    },
+    {
+      "id": "bo_0588",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "غصن",
+      "target": "ཡལ་གར།"
+    },
+    {
+      "id": "bo_0589",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "بطريق",
+      "target": "བྱ་འཁྱག"
+    },
+    {
+      "id": "bo_0590",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "صقر",
+      "target": "ཁྲུང་ཁྲུང།"
+    },
+    {
+      "id": "bo_0591",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "نخلة",
+      "target": "ཤིང་ཏྲེན།"
+    },
+    {
+      "id": "bo_0592",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "animals_plants",
+      "ar": "مرجان",
+      "target": "བྱུ་རུ།"
+    },
+    {
+      "id": "bo_0623",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مدينة",
+      "target": "གྲོང་ཁྱེར།"
+    },
+    {
+      "id": "bo_0624",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "قرية",
+      "target": "གྲོང་གསེབ།"
+    },
+    {
+      "id": "bo_0625",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شارع",
+      "target": "སྲང་ལམ།"
+    },
+    {
+      "id": "bo_0626",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "منزل",
+      "target": "ཁང་པ།"
+    },
+    {
+      "id": "bo_0627",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مبنى",
+      "target": "བཟོ་སྐྲུན།"
+    },
+    {
+      "id": "bo_0628",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مستشفى",
+      "target": "སྨན་ཁང་།"
+    },
+    {
+      "id": "bo_0629",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "سوق",
+      "target": "ཁྲོམ་ར།"
+    },
+    {
+      "id": "bo_0630",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متجر",
+      "target": "ཚོང་ཁང་།"
+    },
+    {
+      "id": "bo_0631",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حديقة عامة",
+      "target": "གླིང་ག"
+    },
+    {
+      "id": "bo_0632",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جسر",
+      "target": "ཟམ་པ།"
+    },
+    {
+      "id": "bo_0633",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يسار",
+      "target": "གཡོན"
+    },
+    {
+      "id": "bo_0634",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شمال",
+      "target": "བྱང"
+    },
+    {
+      "id": "bo_0635",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "جنوب",
+      "target": "ལྷོ"
+    },
+    {
+      "id": "bo_0636",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "شرق",
+      "target": "ཤར"
+    },
+    {
+      "id": "bo_0637",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "غرب",
+      "target": "ནུབ"
+    },
+    {
+      "id": "bo_0638",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "صيدلية",
+      "target": "སྨན་ཁང་"
+    },
+    {
+      "id": "bo_0639",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مخبز",
+      "target": "ཞིབ་ཁང་"
+    },
+    {
+      "id": "bo_0640",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مطعم",
+      "target": "ཟ་ཁང་"
+    },
+    {
+      "id": "bo_0641",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "متحف",
+      "target": "འགྲེམས་སྟོན་ཁང་"
+    },
+    {
+      "id": "bo_0642",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "مكتب بريد",
+      "target": "ཡིག་ཁང་"
+    },
+    {
+      "id": "bo_0643",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "رصيف مشاة",
+      "target": "འགྲוւལ་ལམ་"
+    },
+    {
+      "id": "bo_0644",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "تقاطع طرق",
+      "target": "ལམ་ဆုံ"
+    },
+    {
+      "id": "bo_0645",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "إشارة مرور",
+      "target": "འགྲུལ་འཁོར་བརྡ་རྟགས་"
+    },
+    {
+      "id": "bo_0646",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "وسط المدينة",
+      "target": "གྲོང་ཁྱེར་དབུས་"
+    },
+    {
+      "id": "bo_0647",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ميدان عام",
+      "target": "ཐང་ཆེན་"
+    },
+    {
+      "id": "bo_0648",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "موقف سيارات",
+      "target": "འཁོར་ཡոլས་ས་ཆ་"
+    },
+    {
+      "id": "bo_0649",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "حي سكني",
+      "target": "སྡོད་ཁུལ་"
+    },
+    {
+      "id": "bo_0650",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "نفق",
+      "target": "सुरुམ་"
+    },
+    {
+      "id": "bo_0651",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "ممر مشاة",
+      "target": "རྐང་ཐང་འགྲོ་ལམ་"
+    },
+    {
+      "id": "bo_0720",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "city_directions",
+      "ar": "يمين",
+      "target": "གཡས་ཕྱོགས།"
+    },
+    {
+      "id": "bo_0652",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب",
+      "target": "སྨན་པ་"
+    },
+    {
+      "id": "bo_0653",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مهندس",
+      "target": "བཟོ་སྐྲུན་པ་"
+    },
+    {
+      "id": "bo_0654",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ممرض",
+      "target": "སྨན་ཞབས་པ་"
+    },
+    {
+      "id": "bo_0655",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مزارع",
+      "target": "ཞིང་པ་"
+    },
+    {
+      "id": "bo_0656",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طباخ",
+      "target": "स्वयंཔ"
+    },
+    {
+      "id": "bo_0657",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طيار",
+      "target": "གནམ་གྲུ་གཏོང་མཁན་"
+    },
+    {
+      "id": "bo_0658",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "نجار",
+      "target": "ཤིང་བཟོ་བ་"
+    },
+    {
+      "id": "bo_0659",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "خياط",
+      "target": "ཚ့ེམ་བཟོ་བ་"
+    },
+    {
+      "id": "bo_0660",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رياضة",
+      "target": "ལུས་རྩལ་"
+    },
+    {
+      "id": "bo_0661",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة قدم",
+      "target": "རྐང་རྩེད་སྤོ་ལོ་"
+    },
+    {
+      "id": "bo_0662",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباحة",
+      "target": "ཆུ་རදහབ་"
+    },
+    {
+      "id": "bo_0663",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "جري",
+      "target": "རྒྱུག་རྒྱུག་"
+    },
+    {
+      "id": "bo_0664",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة سلة",
+      "target": "ཁག་སྤོ་ལོ་"
+    },
+    {
+      "id": "bo_0665",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "فريق",
+      "target": "ཚོགས་པ་"
+    },
+    {
+      "id": "bo_0666",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ملعب",
+      "target": "རྩེད་ར་"
+    },
+    {
+      "id": "bo_0667",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مبرمج",
+      "target": "གློག་ཀླད་བཟོ་སྐྲུན་པ་"
+    },
+    {
+      "id": "bo_0668",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "عالم",
+      "target": "ཚན་རིག་པ་"
+    },
+    {
+      "id": "bo_0669",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "معماري",
+      "target": "ཁང་བཟོ་འཆར་འགོད་པ་"
+    },
+    {
+      "id": "bo_0670",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "طبيب أسنان",
+      "target": "སོ་སྨན་པ་"
+    },
+    {
+      "id": "bo_0671",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كهربائي",
+      "target": "གློག་རིག་པ་"
+    },
+    {
+      "id": "bo_0672",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "سباك",
+      "target": "ቧ་བཟෝཔ།"
+    },
+    {
+      "id": "bo_0673",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مدرب رياضي",
+      "target": "སྦྱོང་བརྡར་པ།"
+    },
+    {
+      "id": "bo_0674",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "كرة طائرة",
+      "target": "ལག་បាល់རྩེད་མོ།"
+    },
+    {
+      "id": "bo_0675",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تنس",
+      "target": "ཏེན་སི་རྩེད་མོ།"
+    },
+    {
+      "id": "bo_0676",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ركوب الدراجات",
+      "target": "འཁורהལ้อ་ཞོན་པ།"
+    },
+    {
+      "id": "bo_0677",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "تسلق الجبال",
+      "target": "རི་འཛེགས་པ།"
+    },
+    {
+      "id": "bo_0678",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "صيدلي",
+      "target": "སྨན་རྫོང་པ།"
+    },
+    {
+      "id": "bo_0679",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "مترجم",
+      "target": "སྐད་བསྒྱུར་པ།"
+    },
+    {
+      "id": "bo_0680",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "رماية بالقوس",
+      "target": "མདའ་རྒྱུག"
+    },
+    {
+      "id": "bo_0681",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "jobs_sports",
+      "ar": "ميدالية",
+      "target": "རྟགས་མ།"
+    },
+    {
+      "id": "bo_0682",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خشب",
+      "target": "ཤིང་ཆ"
+    },
+    {
+      "id": "bo_0683",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "معدن",
+      "target": "ལྕགས་རིགས།"
+    },
+    {
+      "id": "bo_0684",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بلاستيك",
+      "target": "གློག་འགོག"
+    },
+    {
+      "id": "bo_0685",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجر",
+      "target": "རྡོ།"
+    },
+    {
+      "id": "bo_0686",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "قطن",
+      "target": "རས་བུ།"
+    },
+    {
+      "id": "bo_0687",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صوف",
+      "target": "བལ་རིགས་"
+    },
+    {
+      "id": "bo_0688",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جلد طبيعي",
+      "target": "ཀོ་བ"
+    },
+    {
+      "id": "bo_0689",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "سعر",
+      "target": "གོང་ཚད།"
+    },
+    {
+      "id": "bo_0690",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نقود",
+      "target": "དངུལ།"
+    },
+    {
+      "id": "bo_0691",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "صندوق",
+      "target": "སྒམ།"
+    },
+    {
+      "id": "bo_0692",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "وزن",
+      "target": "ལྗིད་ཚད།"
+    },
+    {
+      "id": "bo_0693",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حجم",
+      "target": "ཆེ་ཆུང་།"
+    },
+    {
+      "id": "bo_0694",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طول",
+      "target": "རིང་ཚད།"
+    },
+    {
+      "id": "bo_0695",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "متر",
+      "target": "ཁྲོས།"
+    },
+    {
+      "id": "bo_0696",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "كيلوغرام",
+      "target": "ཀེ་ཇི།"
+    },
+    {
+      "id": "bo_0697",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "حرير",
+      "target": "དར་ཁོས།"
+    },
+    {
+      "id": "bo_0698",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "مطاط",
+      "target": "འགྱིག་རྫོས།"
+    },
+    {
+      "id": "bo_0699",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فولاذ",
+      "target": "དረག་ལྕགས།"
+    },
+    {
+      "id": "bo_0700",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "نحاس",
+      "target": "ཟངས་"
+    },
+    {
+      "id": "bo_0701",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "طين",
+      "target": "འཇག་མ།"
+    },
+    {
+      "id": "bo_0702",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رمل",
+      "target": "བྱེ་མ།"
+    },
+    {
+      "id": "bo_0703",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "إيصال شراء",
+      "target": "ཚོང་འཛིན་ཤོག་བྱང་།"
+    },
+    {
+      "id": "bo_0704",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "خصم سعر",
+      "target": "གོང་ཆག་པ།"
+    },
+    {
+      "id": "bo_0705",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "زبون",
+      "target": "ཉོ་མקན།"
+    },
+    {
+      "id": "bo_0706",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "بائع",
+      "target": "ཚོང་མקན།"
+    },
+    {
+      "id": "bo_0707",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "جودة",
+      "target": "སྤུས་ཚད།"
+    },
+    {
+      "id": "bo_0708",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ألمنيوم",
+      "target": "དཀར་ལྕགས།"
+    },
+    {
+      "id": "bo_0709",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "رخام",
+      "target": "རྡོ་རྗེ།"
+    },
+    {
+      "id": "bo_0710",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "ضمان منتج",
+      "target": "ཁག་ཐེག"
+    },
+    {
+      "id": "bo_0711",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "materials_shop",
+      "ar": "فاتورة",
+      "target": "རྩིས་ཐོ།"
+    },
+    {
+      "id": "bo_0533",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شمس",
+      "target": "ཉི་མ།"
+    },
+    {
+      "id": "bo_0534",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قمر",
+      "target": "ཟླ་བ།"
+    },
+    {
+      "id": "bo_0535",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نجم",
+      "target": "སྐར་མ།"
+    },
+    {
+      "id": "bo_0536",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سماء",
+      "target": "ནམ་མཁའ།"
+    },
+    {
+      "id": "bo_0537",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "سحابة",
+      "target": "སྤྲིན།"
+    },
+    {
+      "id": "bo_0538",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "مطر",
+      "target": "ཆར་པ།"
+    },
+    {
+      "id": "bo_0539",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ثلج",
+      "target": "ཁ་བ།"
+    },
+    {
+      "id": "bo_0540",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رياح",
+      "target": "རླུང་།"
+    },
+    {
+      "id": "bo_0541",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحر",
+      "target": "རྒྱ་མཚོ།"
+    },
+    {
+      "id": "bo_0542",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نهر",
+      "target": "ཀླུང་།"
+    },
+    {
+      "id": "bo_0543",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جبل",
+      "target": "རི་བོ།"
+    },
+    {
+      "id": "bo_0544",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "غابة",
+      "target": "ནགས་ཚིར།"
+    },
+    {
+      "id": "bo_0545",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "صحراء",
+      "target": "བྱེ་ཐང་།"
+    },
+    {
+      "id": "bo_0546",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "جزيرة",
+      "target": "གླིང་ཕྲན།"
+    },
+    {
+      "id": "bo_0547",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "طقس",
+      "target": "གནམ་གཤིས།"
+    },
+    {
+      "id": "bo_0548",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "محيط",
+      "target": "རྒྱ་མཚོ་ཆེན་པོ།"
+    },
+    {
+      "id": "bo_0549",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "بحيرة",
+      "target": "མཚེའུ།"
+    },
+    {
+      "id": "bo_0550",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "وادي",
+      "target": "ལུང་ོན།"
+    },
+    {
+      "id": "bo_0551",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شاطئ",
+      "target": "མཚེའུ་འགྲམ།"
+    },
+    {
+      "id": "bo_0552",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "عاصفة",
+      "target": "དายุ"
+    },
+    {
+      "id": "bo_0553",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "ضباب",
+      "target": "མུན་པ།"
+    },
+    {
+      "id": "bo_0554",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رعد",
+      "target": "འབрукཔ།"
+    },
+    {
+      "id": "bo_0555",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "برق",
+      "target": "གློག་དམར།"
+    },
+    {
+      "id": "bo_0556",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "قوس قزح",
+      "target": "འཇའ།"
+    },
+    {
+      "id": "bo_0557",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "شلال",
+      "target": "ཆུ་འབབ།"
+    },
+    {
+      "id": "bo_0558",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "كوكب",
+      "target": "གཟེར།"
+    },
+    {
+      "id": "bo_0560",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "رطوبة",
+      "target": "རློན།"
+    },
+    {
+      "id": "bo_0561",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "أفق",
+      "target": "ནམ་མཁའི་མཐའ།"
+    },
+    {
+      "id": "bo_0562",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "nature_weather",
+      "ar": "نسيم عليل",
+      "target": "རླུང་བུ།"
+    },
+    {
+      "id": "bo_0593",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة",
+      "target": "འཁོར་ལོ།"
+    },
+    {
+      "id": "bo_0594",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حافلة",
+      "target": "སྤྱི་སྤྱོད་འཁོར་ལོ།"
+    },
+    {
+      "id": "bo_0595",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار",
+      "target": "མ차"
+    },
+    {
+      "id": "bo_0596",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طائرة",
+      "target": "གནམ་གྲུ།"
+    },
+    {
+      "id": "bo_0597",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "دراجة هوائية",
+      "target": "རྐང་འཁོར།"
+    },
+    {
+      "id": "bo_0598",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفينة",
+      "target": "གྲུ་ཆེན།"
+    },
+    {
+      "id": "bo_0599",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قارب",
+      "target": "གྲུ།"
+    },
+    {
+      "id": "bo_0600",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سيارة أجرة",
+      "target": "གློ་བུར་འཁོར་ལོ།"
+    },
+    {
+      "id": "bo_0601",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "طريق",
+      "target": "ལམ་ཁ།"
+    },
+    {
+      "id": "bo_0602",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "تذكرة",
+      "target": "འཛིན་ཡིག"
+    },
+    {
+      "id": "bo_0603",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حقيبة سفر",
+      "target": "ལྗིད་ཁུར།"
+    },
+    {
+      "id": "bo_0604",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سفر",
+      "target": "ཕྱོགས་སྐྱོད།"
+    },
+    {
+      "id": "bo_0605",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مطار",
+      "target": "གནམ་ཐང་།"
+    },
+    {
+      "id": "bo_0606",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "محطة",
+      "target": "འབབ་ཚུགས།"
+    },
+    {
+      "id": "bo_0607",
+      "lvl": "1",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "خريطة",
+      "target": "ས་ཁྲ།"
+    },
+    {
+      "id": "bo_0608",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "شاحنة",
+      "target": "དབོར་འདྲེན་འཁོར་ལོ།"
+    },
+    {
+      "id": "bo_0609",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "قطار أنفاق",
+      "target": "ས་འོག་མེ་འཁོར།"
+    },
+    {
+      "id": "bo_0610",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "جواز سفر",
+      "target": "ལག་ཁེར།"
+    },
+    {
+      "id": "bo_0611",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "فندق",
+      "target": "མགྲོན་ཁང་།"
+    },
+    {
+      "id": "bo_0612",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "رحلة",
+      "target": "སྐོར་བྲོ།"
+    },
+    {
+      "id": "bo_0613",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "سائق",
+      "target": "ཁ་ལོ་པ།"
+    },
+    {
+      "id": "bo_0614",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "راكب",
+      "target": "བཞུགས་མཁན།"
+    },
+    {
+      "id": "bo_0616",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وقود",
+      "target": "སྣུམ་རྫོས།"
+    },
+    {
+      "id": "bo_0617",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "حركة المرور",
+      "target": "འགྲིམ་འགྲུལ།"
+    },
+    {
+      "id": "bo_0618",
+      "lvl": "2",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "ميناء",
+      "target": "གྲུ་ཁ།"
+    },
+    {
+      "id": "bo_0619",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وجهة سفر",
+      "target": "འགྲོ་ཡུལ་བ།"
+    },
+    {
+      "id": "bo_0620",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "مغادرة",
+      "target": "ཐོན་པ།"
+    },
+    {
+      "id": "bo_0621",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "وصول",
+      "target": "སླེབས་པ།"
+    },
+    {
+      "id": "bo_0622",
+      "lvl": "3",
+      "pos": "n",
+      "main": "world",
+      "sub": "transport_travel",
+      "ar": "بوصلة",
+      "target": "ཕྱོགས་སྟོན་འཁོར་ལོ།"
+    }
+  ]
+}
