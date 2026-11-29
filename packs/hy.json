@@ -1,7 +1,7 @@
 {
   "lang": "hy",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 706,
+  "generated_at_utc": "2026-11-29T07:11:03Z",
+  "count": 707,
   "items": [
     {
       "id": "hy_0129",
@@ -6356,6 +6356,15 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "կողմնացույց"
+    },
+    {
+      "id": "hy-04",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "սենյակ"
     }
   ]
 }

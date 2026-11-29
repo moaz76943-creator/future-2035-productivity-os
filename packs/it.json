@@ -1,7 +1,7 @@
 {
   "lang": "it",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 804,
+  "generated_at_utc": "2026-11-29T07:11:03Z",
+  "count": 805,
   "items": [
     {
       "id": "it_0129",
@@ -7238,6 +7238,15 @@
       "sub": "abstract_and_academic",
       "ar": "الإحصاء",
       "target": "la statistica"
+    },
+    {
+      "id": "it-04",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "stanza"
     }
   ]
 }

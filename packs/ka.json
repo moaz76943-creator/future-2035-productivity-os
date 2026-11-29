@@ -1,7 +1,7 @@
 {
   "lang": "ka",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 707,
+  "generated_at_utc": "2026-11-29T07:11:03Z",
+  "count": 708,
   "items": [
     {
       "id": "ka_0129",
@@ -6365,6 +6365,15 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "კომპასი"
+    },
+    {
+      "id": "ka-04",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "ოთახი"
     }
   ]
 }
