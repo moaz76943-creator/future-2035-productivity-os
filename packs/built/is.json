@@ -1,7 +1,7 @@
 {
   "lang": "is",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 716,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 721,
   "items": [
     {
       "id": "is_0129",
@@ -6446,6 +6446,51 @@
       "sub": "actions_and_movement",
       "ar": "قفز",
       "target": "hoppa"
+    },
+    {
+      "id": "140",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "حقيبة",
+      "target": "poki"
+    },
+    {
+      "id": "is_36",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "وظيفة",
+      "target": "starf"
+    },
+    {
+      "id": "is_38",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "طلب",
+      "target": "umsókn"
+    },
+    {
+      "id": "is_40",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة",
+      "target": "reynsla"
+    },
+    {
+      "id": "is_42",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "قسم",
+      "target": "deild"
     }
   ]
 }

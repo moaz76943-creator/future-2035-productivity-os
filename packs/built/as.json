@@ -1,7 +1,7 @@
 {
   "lang": "as",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 715,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 732,
   "items": [
     {
       "id": "as_0089",
@@ -6437,6 +6437,159 @@
       "sub": "home_and_city",
       "ar": "طاولة",
       "target": "মেজ"
+    },
+    {
+      "id": "15",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "أرز مطبوخ",
+      "target": "ভাত"
+    },
+    {
+      "id": "17",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "زيت",
+      "target": "তেল"
+    },
+    {
+      "id": "19",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "حقيبة",
+      "target": "মোনা"
+    },
+    {
+      "id": "315",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة",
+      "target": "সাক্ষাৎকাৰ"
+    },
+    {
+      "id": "316",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "পদোন্নতি"
+    },
+    {
+      "id": "317",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "راتب",
+      "target": "দৰমহা"
+    },
+    {
+      "id": "318",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جواز سفر",
+      "target": "পাছপৰ্ট"
+    },
+    {
+      "id": "319",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز",
+      "target": "সংৰক্ষণ"
+    },
+    {
+      "id": "320",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "وجهة",
+      "target": "গন্তব্যস্থান"
+    },
+    {
+      "id": "321",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "أمتعة",
+      "target": "মালবস্তু"
+    },
+    {
+      "id": "as_1",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي على سوق العمل",
+      "target": "কৰ্মসংস্থাপনৰ বজাৰত কৃত্ৰিম বুদ্ধিমত্তাৰ প্ৰভাৱ।"
+    },
+    {
+      "id": "as_2",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية الخصوصية في العصر الرقمي هي تحدٍ",
+      "target": "ডিজিটেল যুগত গোপনীয়তা ৰক্ষা কৰাটো এক প্ৰত্যাহ্বান।"
+    },
+    {
+      "id": "as_3",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الطاقة المتجددة لا غنى عنها للتنمية المستدامة",
+      "target": "বহনক্ষম উন্নয়নৰ বাবে নবীকৰণযোগ্য শক্তি অপৰিহাৰ্য।"
+    },
+    {
+      "id": "as_4",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير وسائل التواصل الاجتماعي على الشباب",
+      "target": "যুৱক-যুৱতীসকলৰ ওপৰত ছচিয়েল মিডিয়াৰ প্ৰভাৱ।"
+    },
+    {
+      "id": "as_5",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الفجوة الرقمية تعيق المساواة في التعليم",
+      "target": "ডিজিটেল বিভাজনে শিক্ষাৰ সমতাত বাধা দিয়ে।"
+    },
+    {
+      "id": "as_6",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "يجب مناقشة الآثار الأخلاقية للتكنولوجيا الحيوية",
+      "target": "জৈৱ প্ৰযুক্তিৰ নৈতিক প্ৰভাৱসমূহ আলোচনা কৰা উচিত।"
+    },
+    {
+      "id": "as_7",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "المدن الذكية تحسن التخطيط الحضري",
+      "target": "স্মাৰ্ট চিটিয়ে নগৰ পৰিকল্পনা উন্নত কৰে।"
     }
   ]
 }

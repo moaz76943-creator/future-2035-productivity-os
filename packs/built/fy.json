@@ -1,7 +1,7 @@
 {
   "lang": "fy",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 707,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 713,
   "items": [
     {
       "id": "fy_0129",
@@ -6365,6 +6365,60 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "kompas"
+    },
+    {
+      "id": "164",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة",
+      "target": "petear"
+    },
+    {
+      "id": "165",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "resume"
+    },
+    {
+      "id": "166",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "promoasje"
+    },
+    {
+      "id": "167",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "أعمال",
+      "target": "saken"
+    },
+    {
+      "id": "168",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "أمتعة",
+      "target": "bagage"
+    },
+    {
+      "id": "170",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة جوية",
+      "target": "flecht"
     }
   ]
 }

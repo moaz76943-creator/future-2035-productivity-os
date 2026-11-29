@@ -1,7 +1,7 @@
 {
   "lang": "id",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 716,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 724,
   "items": [
     {
       "id": "id_0129",
@@ -6446,6 +6446,78 @@
       "sub": "actions_and_movement",
       "ar": "قفز",
       "target": "melompat"
+    },
+    {
+      "id": "122",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "أرز",
+      "target": "nasi"
+    },
+    {
+      "id": "126",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "زيت",
+      "target": "minyak"
+    },
+    {
+      "id": "128",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "توابل",
+      "target": "bumbu"
+    },
+    {
+      "id": "id_22",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "موظف",
+      "target": "karyawan"
+    },
+    {
+      "id": "id_23",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عطلة",
+      "target": "liburan"
+    },
+    {
+      "id": "id_25",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ميزانية",
+      "target": "anggaran"
+    },
+    {
+      "id": "id_26",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سائح",
+      "target": "wisatawan"
+    },
+    {
+      "id": "id_27",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "شركة",
+      "target": "perusahaan"
     }
   ]
 }

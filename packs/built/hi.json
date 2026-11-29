@@ -1,7 +1,7 @@
 {
   "lang": "hi",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 707,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 716,
   "items": [
     {
       "id": "hi_0129",
@@ -6365,6 +6365,87 @@
       "sub": "actions_and_movement",
       "ar": "يجلس",
       "target": "बैठना"
+    },
+    {
+      "id": "50",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "فاكهة",
+      "target": "फल"
+    },
+    {
+      "id": "51",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضار",
+      "target": "सब्ज़ी"
+    },
+    {
+      "id": "56",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "رخيص",
+      "target": "सस्ता"
+    },
+    {
+      "id": "hi_1",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة",
+      "target": "साक्षात्कार"
+    },
+    {
+      "id": "hi_2",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مؤهل",
+      "target": "योग्यता"
+    },
+    {
+      "id": "hi_3",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تقاعد",
+      "target": "सेवानिवृत्ति"
+    },
+    {
+      "id": "hi_4",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ميزانية",
+      "target": "बजट"
+    },
+    {
+      "id": "hi_6",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جمارك",
+      "target": "सीमा शुल्क"
+    },
+    {
+      "id": "hi_7",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مسار الرحلة",
+      "target": "यात्रा कार्यक्रम"
     }
   ]
 }

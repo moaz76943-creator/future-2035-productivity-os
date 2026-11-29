@@ -1,7 +1,7 @@
 {
   "lang": "fa",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 722,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 727,
   "items": [
     {
       "id": "fa_0051",
@@ -6500,6 +6500,51 @@
       "sub": "transport_travel",
       "ar": "يسافر",
       "target": "مسافرت کردن"
+    },
+    {
+      "id": "122",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة",
+      "target": "مصاحبه"
+    },
+    {
+      "id": "123",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "رزومه"
+    },
+    {
+      "id": "124",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "ترفیع"
+    },
+    {
+      "id": "125",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "أعمال",
+      "target": "تجارت"
+    },
+    {
+      "id": "128",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة جوية",
+      "target": "پرواز"
     }
   ]
 }

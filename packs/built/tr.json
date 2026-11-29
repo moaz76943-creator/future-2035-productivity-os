@@ -1,7 +1,7 @@
 {
   "lang": "tr",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 722,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 731,
   "items": [
     {
       "id": "tr_0051",
@@ -6500,6 +6500,87 @@
       "sub": "transport_travel",
       "ar": "يسافر",
       "target": "seyahat etmek"
+    },
+    {
+      "id": "tr_v_03",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "yürümek"
+    },
+    {
+      "id": "tr_v_04",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "koşmak"
+    },
+    {
+      "id": "tr_v_05",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "oturmak"
+    },
+    {
+      "id": "tr_v_06",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "ayakta durmak"
+    },
+    {
+      "id": "tr_v_07",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "zıplamak"
+    },
+    {
+      "id": "tr_v_08",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يتوقف",
+      "target": "durmak"
+    },
+    {
+      "id": "tr_v_12",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يأكل",
+      "target": "yemek"
+    },
+    {
+      "id": "tr_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبر ماركت",
+      "target": "süpermarket"
+    },
+    {
+      "id": "tr_012",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "taze"
     }
   ]
 }

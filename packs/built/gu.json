@@ -1,7 +1,7 @@
 {
   "lang": "gu",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 712,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 720,
   "items": [
     {
       "id": "gu_0129",
@@ -6410,6 +6410,78 @@
       "sub": "actions_and_movement",
       "ar": "يجلس",
       "target": "બેસવું"
+    },
+    {
+      "id": "35",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضار",
+      "target": "શાકભાજી"
+    },
+    {
+      "id": "gu_1",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عمل تجاري",
+      "target": "વ્યવસાય"
+    },
+    {
+      "id": "gu_2",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "فرصة",
+      "target": "તક"
+    },
+    {
+      "id": "gu_3",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تدريب",
+      "target": "તાલીમ"
+    },
+    {
+      "id": "gu_4",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "هدف",
+      "target": "ધ્યેય"
+    },
+    {
+      "id": "gu_5",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مغامرة",
+      "target": "સાહસ"
+    },
+    {
+      "id": "gu_6",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة",
+      "target": "વિઝા"
+    },
+    {
+      "id": "gu_7",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "نقل",
+      "target": "પરિવહન"
     }
   ]
 }

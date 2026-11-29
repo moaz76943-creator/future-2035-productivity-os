@@ -1,7 +1,7 @@
 {
   "lang": "bn",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 709,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 722,
   "items": [
     {
       "id": "bn_0127",
@@ -6383,6 +6383,123 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "ঘর"
+    },
+    {
+      "id": "43",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "عدس",
+      "target": "ডাল"
+    },
+    {
+      "id": "343",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة",
+      "target": "সাক্ষাৎকার"
+    },
+    {
+      "id": "344",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "পদোন্নতি"
+    },
+    {
+      "id": "345",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "راتب",
+      "target": "বেতন"
+    },
+    {
+      "id": "347",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز",
+      "target": "সংরক্ষণ"
+    },
+    {
+      "id": "349",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "أمتعة",
+      "target": "মালপত্র"
+    },
+    {
+      "id": "bn_1",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي على سوق العمل هائل",
+      "target": "শ্রমবাজারে কৃত্রিম বুদ্ধিমত্তার প্রভাব অপরিসীম।"
+    },
+    {
+      "id": "bn_2",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية الخصوصية الشخصية في العصر الرقمي صعبة",
+      "target": "ডিজিটাল যুগে ব্যক্তিগত গোপনীয়তা রক্ষা করা কঠিন।"
+    },
+    {
+      "id": "bn_3",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الطاقة المتجددة ضرورية للتنمية المستدامة",
+      "target": "টেকসই উন্নয়নের জন্য নবায়নযোগ্য শক্তি প্রয়োজন।"
+    },
+    {
+      "id": "bn_4",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير وسائل التواصل الاجتماعي النفسي على جيل الشباب",
+      "target": "তরুণ প্রজন্মের ওপর সোশ্যাল মিডিয়ার মানসিক প্রভাব।"
+    },
+    {
+      "id": "bn_5",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الفجوة الرقمية تخلق تمييزاً في فرص التعليم",
+      "target": "ডিজিটাল বিভাজন শিক্ষার সুযোগে বৈষম্য তৈরি করে।"
+    },
+    {
+      "id": "bn_6",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "يجب مراعاة الجوانب الأخلاقية للتكنولوجيا الحيوية",
+      "target": "বায়োটেকনোলজির নৈতিক দিকগুলো বিবেচনা করা উচিত।"
+    },
+    {
+      "id": "bn_7",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "المدن الذكية تجعل التوسع الحضري أكثر كفاءة",
+      "target": "স্মার্ট সিটি নগরায়ণকে আরও দক্ষ করে তোলে।"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "lang": "ca",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 701,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 713,
   "items": [
     {
       "id": "ca_0129",
@@ -6311,6 +6311,114 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "brúixola"
+    },
+    {
+      "id": "364",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة",
+      "target": "Entrevista"
+    },
+    {
+      "id": "365",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "Ascens"
+    },
+    {
+      "id": "366",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "راتب",
+      "target": "Salari"
+    },
+    {
+      "id": "368",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز",
+      "target": "Reserva"
+    },
+    {
+      "id": "370",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "أمتعة",
+      "target": "Equipatge"
+    },
+    {
+      "id": "ca_1",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي على سوق العمل",
+      "target": "L'impact de la intel·ligència artificial en el mercat laboral."
+    },
+    {
+      "id": "ca_2",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الخصوصية في العصر الرقمي حق أساسي",
+      "target": "La privadesa en l'era digital és un dret fonamental."
+    },
+    {
+      "id": "ca_3",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الطاقة المتجددة حيوية للبيئة",
+      "target": "Les energies renovables són vitals per al medi ambient."
+    },
+    {
+      "id": "ca_4",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير شبكات التواصل الاجتماعي على سلوك الشباب",
+      "target": "L'efecte de les xarxes socials en el comportament dels joves."
+    },
+    {
+      "id": "ca_5",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الفجوة الرقمية تحد من الوصول إلى المعلومات",
+      "target": "La bretxa digital limita l'accés a la informació."
+    },
+    {
+      "id": "ca_6",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الآثار الأخلاقية للتكنولوجيا الحيوية الحديثة",
+      "target": "Implicacions ètiques de la biotecnologia moderna."
+    },
+    {
+      "id": "ca_7",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "المدن الذكية تحسن إدارة الموارد",
+      "target": "Les ciutats intel·ligents milloren la gestió dels recursos."
     }
   ]
 }

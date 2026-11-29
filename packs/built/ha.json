@@ -1,7 +1,7 @@
 {
   "lang": "ha",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 681,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 694,
   "items": [
     {
       "id": "ha_0129",
@@ -6131,6 +6131,123 @@
       "sub": "actions_and_movement",
       "ar": "يجلس",
       "target": "zauna"
+    },
+    {
+      "id": "36",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "أرز",
+      "target": "shinkafa"
+    },
+    {
+      "id": "37",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "لحم",
+      "target": "nama"
+    },
+    {
+      "id": "38",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوق",
+      "target": "kasuwa"
+    },
+    {
+      "id": "39",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "بصل",
+      "target": "albasa"
+    },
+    {
+      "id": "40",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "زيت",
+      "target": "mai"
+    },
+    {
+      "id": "41",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خبز",
+      "target": "burodi"
+    },
+    {
+      "id": "42",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "مال",
+      "target": "kudi"
+    },
+    {
+      "id": "ha_1",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مكتب",
+      "target": "ofis"
+    },
+    {
+      "id": "ha_2",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مسؤولية",
+      "target": "nauyi"
+    },
+    {
+      "id": "ha_4",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "فائدة",
+      "target": "amfani"
+    },
+    {
+      "id": "ha_5",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سائح",
+      "target": "mai yawon bude ido"
+    },
+    {
+      "id": "ha_6",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خريطة",
+      "target": "taswira"
+    },
+    {
+      "id": "ha_7",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حدود",
+      "target": "iyaka"
     }
   ]
 }

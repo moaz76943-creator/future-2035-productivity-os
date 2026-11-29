@@ -1,7 +1,7 @@
 {
   "lang": "haw",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 670,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 677,
   "items": [
     {
       "id": "haw_0129",
@@ -6032,6 +6032,69 @@
       "sub": "actions_and_movement",
       "ar": "يقف",
       "target": "kū"
+    },
+    {
+      "id": "45",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طعام",
+      "target": "meaʻai"
+    },
+    {
+      "id": "48",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "بطاطا حلوة",
+      "target": "ʻuala"
+    },
+    {
+      "id": "haw_2",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "قائد",
+      "target": "alakaʻi"
+    },
+    {
+      "id": "haw_3",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "استراتيجية",
+      "target": "papa hana"
+    },
+    {
+      "id": "haw_4",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مكافأة",
+      "target": "makana"
+    },
+    {
+      "id": "haw_5",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جزيرة",
+      "target": "mokupuni"
+    },
+    {
+      "id": "haw_7",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "وصول",
+      "target": "hōʻea ʻana"
     }
   ]
 }

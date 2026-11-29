@@ -1,7 +1,7 @@
 {
   "lang": "da",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 713,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 718,
   "items": [
     {
       "id": "da_0129",
@@ -6419,6 +6419,51 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "værelse"
+    },
+    {
+      "id": "32",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "لحم",
+      "target": "kød"
+    },
+    {
+      "id": "29",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مسار مهني",
+      "target": "karriere"
+    },
+    {
+      "id": "31",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "طلب توظيف",
+      "target": "ansøgning"
+    },
+    {
+      "id": "33",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة",
+      "target": "erfaring"
+    },
+    {
+      "id": "35",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "اجتماع",
+      "target": "møde"
     }
   ]
 }

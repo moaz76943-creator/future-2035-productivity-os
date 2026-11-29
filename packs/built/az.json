@@ -1,7 +1,7 @@
 {
   "lang": "az",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 704,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 719,
   "items": [
     {
       "id": "az_0129",
@@ -6338,6 +6338,141 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "otaq"
+    },
+    {
+      "id": "25",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبر ماركت",
+      "target": "supermarket"
+    },
+    {
+      "id": "27",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "فكة",
+      "target": "qəpik"
+    },
+    {
+      "id": "28",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "محفظة",
+      "target": "pul qabı"
+    },
+    {
+      "id": "322",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة",
+      "target": "Müsahibə"
+    },
+    {
+      "id": "323",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "Vəzifə artımı"
+    },
+    {
+      "id": "324",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "راتب",
+      "target": "Maaş"
+    },
+    {
+      "id": "326",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز",
+      "target": "Rezervasiya"
+    },
+    {
+      "id": "328",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "أمتعة",
+      "target": "Baqaj"
+    },
+    {
+      "id": "az_1",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي على سوق العمل كبير",
+      "target": "Süni intellektin əmək bazarına təsiri böyükdür."
+    },
+    {
+      "id": "az_2",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "خصوصية البيانات الشخصية في العصر الرقمي",
+      "target": "Rəqəmsal dövrdə şəxsi məlumatların məxfiliyi."
+    },
+    {
+      "id": "az_3",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "مصادر الطاقة المتجددة مهمة للبيئة",
+      "target": "Bərpa olunan enerji mənbələri ekologiya üçün vacibdir."
+    },
+    {
+      "id": "az_4",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير وسائل التواصل الاجتماعي على سلوك الشباب",
+      "target": "Sosial medianın gənclərin davranışına təsiri."
+    },
+    {
+      "id": "az_5",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الفجوة الرقمية تحد من فرص التعليم",
+      "target": "Rəqəmsal uçurum təhsil imkanlarını məhdudlaşdırır."
+    },
+    {
+      "id": "az_6",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "يجب البحث في الجوانب الأخلاقية للتكنولوجيا الحيوية",
+      "target": "Biotexnologiyanın etik aspektləri araşdırılmalıdır."
+    },
+    {
+      "id": "az_7",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "المدن الذكية تسهل إدارة البنية التحتية",
+      "target": "Ağıllı şəhərlər infrastrukturun idarə olunmasını asanlaşdırır."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "lang": "sv",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 722,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 740,
   "items": [
     {
       "id": "sv_0051",
@@ -6500,6 +6500,168 @@
       "sub": "transport_travel",
       "ar": "يسافر",
       "target": "resa"
+    },
+    {
+      "id": "sv_v_03",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "promenera"
+    },
+    {
+      "id": "sv_v_04",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "springa"
+    },
+    {
+      "id": "sv_v_05",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "sitta"
+    },
+    {
+      "id": "sv_v_06",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "stå"
+    },
+    {
+      "id": "sv_v_07",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "hoppa"
+    },
+    {
+      "id": "sv_v_08",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يتوقف",
+      "target": "stanna"
+    },
+    {
+      "id": "sv_001",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خبز",
+      "target": "bröd"
+    },
+    {
+      "id": "sv_002",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "حليب",
+      "target": "mjölk"
+    },
+    {
+      "id": "sv_003",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "جبنة",
+      "target": "ost"
+    },
+    {
+      "id": "sv_004",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "تفاحة",
+      "target": "äpple"
+    },
+    {
+      "id": "sv_005",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "ماء",
+      "target": "vatten"
+    },
+    {
+      "id": "sv_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبر ماركت",
+      "target": "stormarknad"
+    },
+    {
+      "id": "sv_007",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سعر",
+      "target": "pris"
+    },
+    {
+      "id": "sv_008",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "إيصال",
+      "target": "kvitto"
+    },
+    {
+      "id": "sv_009",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خصم",
+      "target": "rabatt"
+    },
+    {
+      "id": "sv_010",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "زبون",
+      "target": "kund"
+    },
+    {
+      "id": "sv_011",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "حقيبة",
+      "target": "väska"
+    },
+    {
+      "id": "sv_012",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "färsk"
     }
   ]
 }

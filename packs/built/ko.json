@@ -1,7 +1,7 @@
 {
   "lang": "ko",
-  "generated_at_utc": "2026-11-29T08:07:21Z",
-  "count": 715,
+  "generated_at_utc": "2026-11-29T08:58:05Z",
+  "count": 721,
   "items": [
     {
       "id": "ko_0129",
@@ -6437,6 +6437,60 @@
       "sub": "actions_and_movement",
       "ar": "يقف",
       "target": "서다"
+    },
+    {
+      "id": "22",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مسيرة مهنية",
+      "target": "경력"
+    },
+    {
+      "id": "23",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة",
+      "target": "경험"
+    },
+    {
+      "id": "24",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مؤهل",
+      "target": "자격"
+    },
+    {
+      "id": "25",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "출장"
+    },
+    {
+      "id": "27",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد",
+      "target": "계약"
+    },
+    {
+      "id": "28",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "منصب",
+      "target": "직위"
     }
   ]
 }
