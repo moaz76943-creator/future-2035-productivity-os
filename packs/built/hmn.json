@@ -1,7 +1,7 @@
 {
   "lang": "hmn",
-  "generated_at_utc": "2026-11-29T08:11:53Z",
-  "count": 689,
+  "generated_at_utc": "2026-11-29T08:14:32Z",
+  "count": 691,
   "items": [
     {
       "id": "hmn_0129",
@@ -6203,6 +6203,24 @@
       "sub": "actions_and_movement",
       "ar": "يجلس",
       "target": "zaum"
+    },
+    {
+      "id": "58",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "لحم",
+      "target": "nqaij"
+    },
+    {
+      "id": "62",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سكر",
+      "target": "piam thaj"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "lang": "hr",
-  "generated_at_utc": "2026-11-29T08:11:53Z",
-  "count": 714,
+  "generated_at_utc": "2026-11-29T08:14:32Z",
+  "count": 715,
   "items": [
     {
       "id": "hr_0129",
@@ -6428,6 +6428,15 @@
       "sub": "actions_and_movement",
       "ar": "يجلس",
       "target": "sjediti"
+    },
+    {
+      "id": "70",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "غالي",
+      "target": "skup"
     }
   ]
 }

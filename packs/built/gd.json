@@ -1,7 +1,7 @@
 {
   "lang": "gd",
-  "generated_at_utc": "2026-11-29T08:11:53Z",
-  "count": 713,
+  "generated_at_utc": "2026-11-29T08:14:32Z",
+  "count": 717,
   "items": [
     {
       "id": "gd_0129",
@@ -6419,6 +6419,42 @@
       "sub": "actions_and_movement",
       "ar": "يجلس",
       "target": "suidh"
+    },
+    {
+      "id": "10",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "زبدة",
+      "target": "im"
+    },
+    {
+      "id": "11",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "لحم",
+      "target": "feòil"
+    },
+    {
+      "id": "12",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضار",
+      "target": "glasraich"
+    },
+    {
+      "id": "14",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "إيصال",
+      "target": "cuidhteas"
     }
   ]
 }

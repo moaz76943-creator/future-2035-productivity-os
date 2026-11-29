@@ -1,7 +1,7 @@
 {
   "lang": "hi",
-  "generated_at_utc": "2026-11-29T08:11:53Z",
-  "count": 707,
+  "generated_at_utc": "2026-11-29T08:14:32Z",
+  "count": 710,
   "items": [
     {
       "id": "hi_0129",
@@ -6365,6 +6365,33 @@
       "sub": "actions_and_movement",
       "ar": "يجلس",
       "target": "बैठना"
+    },
+    {
+      "id": "50",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "فاكهة",
+      "target": "फल"
+    },
+    {
+      "id": "51",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضار",
+      "target": "सब्ज़ी"
+    },
+    {
+      "id": "56",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "رخيص",
+      "target": "सस्ता"
     }
   ]
 }
