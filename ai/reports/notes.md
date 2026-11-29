@@ -1,1 +1,2 @@
 - 11-29 08:07 task lib/features/goals/presentation/widgets/goal_editor_sheet.dart: no patch; No suitable group label exists among the AppLocalizations getters referenced in this file (all existing keys here are field-specific such as goalsDescription, g
+- 11-29 10:08 task lib/core/design_system/components/charts.dart: patch did not apply: error: patch failed: lib/core/design_sy; Grid lines use lux.hairline at full opacity (strokeWidth 1) which can feel harsh; task asks for softer grid lines.
