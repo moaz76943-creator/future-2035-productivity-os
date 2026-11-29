@@ -1,7 +1,7 @@
 {
   "lang": "it",
-  "generated_at_utc": "2026-11-29T08:14:32Z",
-  "count": 810,
+  "generated_at_utc": "2026-11-29T08:15:58Z",
+  "count": 814,
   "items": [
     {
       "id": "it_0129",
@@ -7292,6 +7292,42 @@
       "sub": "actions_and_movement",
       "ar": "قفز",
       "target": "saltare"
+    },
+    {
+      "id": "144",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "بيتزا",
+      "target": "pizza"
+    },
+    {
+      "id": "145",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "نبيذ",
+      "target": "vino"
+    },
+    {
+      "id": "146",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "بيرة",
+      "target": "birra"
+    },
+    {
+      "id": "147",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "حلوى",
+      "target": "dolce"
     }
   ]
 }

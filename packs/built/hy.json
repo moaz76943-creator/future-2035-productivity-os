@@ -1,7 +1,7 @@
 {
   "lang": "hy",
-  "generated_at_utc": "2026-11-29T08:14:32Z",
-  "count": 712,
+  "generated_at_utc": "2026-11-29T08:15:58Z",
+  "count": 715,
   "items": [
     {
       "id": "hy_0129",
@@ -6410,6 +6410,33 @@
       "sub": "actions_and_movement",
       "ar": "قفز",
       "target": "թռչել"
+    },
+    {
+      "id": "115",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "فاكهة",
+      "target": "միրգ"
+    },
+    {
+      "id": "116",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضروات",
+      "target": "բանջարեղեն"
+    },
+    {
+      "id": "117",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "لحم",
+      "target": "միս"
     }
   ]
 }
