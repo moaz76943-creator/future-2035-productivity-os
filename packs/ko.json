@@ -1,7 +1,7 @@
 {
   "lang": "ko",
-  "generated_at_utc": "2026-11-29T08:03:14Z",
-  "count": 710,
+  "generated_at_utc": "2026-11-29T08:04:28Z",
+  "count": 715,
   "items": [
     {
       "id": "ko_0129",
@@ -6392,6 +6392,51 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "나침반"
+    },
+    {
+      "id": "24",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "걷다"
+    },
+    {
+      "id": "25",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجري",
+      "target": "달리다"
+    },
+    {
+      "id": "26",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "뛰다"
+    },
+    {
+      "id": "27",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "앉다"
+    },
+    {
+      "id": "28",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "서다"
     }
   ]
 }
