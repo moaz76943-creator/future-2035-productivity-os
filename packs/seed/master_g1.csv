@@ -1,1261 +1,1696 @@
 lang,id,lvl,pos,main,sub,ar,target,pron
-en,en_0001,1,adj,home,colors,أحمر,red,ريد
-en,en_0002,1,adj,home,colors,أزرق,blue,بلو
-en,en_0003,1,adj,home,colors,أخضر,green,غرين
-en,en_0004,1,adj,home,colors,أصفر,yellow,ييلو
-en,en_0005,1,adj,home,colors,أبيض,white,وايت
-en,en_0006,1,adj,home,colors,أسود,black,بلاك
-en,en_0007,1,adj,home,colors,برتقالي,orange,أورنج
-en,en_0008,1,adj,home,colors,وردي,pink,بينك
-en,en_0009,1,adj,home,colors,بنفسجي,purple,بيربل
-en,en_0010,1,adj,home,colors,بني,brown,براون
-en,en_0011,1,adj,home,colors,رمادي,gray,غراي
-en,en_0012,1,adj,home,colors,ذهبي,gold,غولد
-en,en_0013,1,adj,home,colors,فضي,silver,سيلفر
-en,en_0014,2,adj,home,colors,بيج,beige,بيج
-en,en_0015,2,adj,home,colors,كحلي,navy,نيفي
-en,en_0016,2,adj,home,colors,تركوازي,turquoise,تيركويز
-en,en_0017,2,adj,home,colors,زيتوني,olive,أوليف
-en,en_0018,2,adj,home,colors,عنابي,maroon,مارون
-en,en_0019,2,adj,home,colors,سماوي,sky blue,سكاي بلو
-en,en_0020,2,adj,home,colors,فاتح,light,لايت
-en,en_0021,2,adj,home,colors,داكن,dark,دارك
-en,en_0022,3,adj,home,colors,قرمزي,crimson,كريمزون
-en,en_0023,3,adj,home,colors,زمردي,emerald,إيميرالد
-en,en_0024,3,adj,home,colors,عاجي,ivory,آيفوري
-en,en_0025,3,adj,home,colors,نيلي,indigo,إنديغو
-en,en_0026,1,n,home,kitchen,مطبخ,kitchen,كيتشن
-en,en_0027,1,n,home,kitchen,طبق,plate,بليت
-en,en_0028,1,n,home,kitchen,كوب,cup,كاب
-en,en_0029,1,n,home,kitchen,كأس زجاجي,glass,غلاس
-en,en_0030,1,n,home,kitchen,ملعقة,spoon,سبون
-en,en_0031,1,n,home,kitchen,شوكة,fork,فورك
-en,en_0032,1,n,home,kitchen,سكين طعام,table knife,تيبل نايف
-en,en_0033,1,n,home,kitchen,وعاء عميق,bowl,بول
-en,en_0034,1,n,home,kitchen,قدر طبخ,pot,بوت
-en,en_0035,1,n,home,kitchen,مقلاة,pan,بان
-en,en_0036,1,n,home,kitchen,إبريق شاي,teapot,تيبوت
-en,en_0037,1,n,home,kitchen,فنجان كبير,mug,ماغ
-en,en_0038,1,n,home,kitchen,صينية,tray,تراي
-en,en_0039,1,n,home,kitchen,حوض المطبخ,sink,سينك
-en,en_0040,1,n,home,kitchen,صنبور,faucet,فوسيت
-en,en_0041,2,n,home,kitchen,لوح تقطيع,cutting board,كاتينغ بورد
-en,en_0042,2,n,home,kitchen,مصفاة,strainer,سترينر
-en,en_0043,2,n,home,kitchen,مبشرة,grater,غريتر
-en,en_0044,2,n,home,kitchen,مغرفة,ladle,ليدل
-en,en_0045,2,n,home,kitchen,ملعقة تقليب,spatula,سباتشولا
-en,en_0046,2,n,home,kitchen,مقشرة,peeler,بيلر
-en,en_0047,2,n,home,kitchen,مئزر مطبخ,apron,أيبروون
-en,en_0048,2,n,home,kitchen,منديل طعام,napkin,نابكين
-en,en_0049,2,n,home,kitchen,إبريق ماء,pitcher,بيتشر
-en,en_0050,2,n,home,kitchen,غطاء القدر,lid,ليد
-en,en_0051,2,n,home,kitchen,خزانة مطبخ,cupboard,كابورد
-en,en_0052,3,n,home,kitchen,خفاقة يدوية,whisk,ويسك
-en,en_0053,3,n,home,kitchen,شوبك عجين,rolling pin,رولينغ بين
-en,en_0054,3,n,home,kitchen,مصفاة معكرونة,colander,كولاندر
-en,en_0055,3,n,home,kitchen,ملاقط طعام,tongs,تونغز
-en,en_0056,3,n,home,kitchen,فتاحة علب,can opener,كان أوبنر
-en,en_0057,3,n,home,kitchen,مخزن المؤن,pantry,بانتري
-en,en_0058,1,n,home,bathroom,حمام,bathroom,باثروم
-en,en_0059,1,n,home,bathroom,صابون,soap,سوب
-en,en_0060,1,n,home,bathroom,منشفة,towel,تاول
-en,en_0061,1,n,home,bathroom,فرشاة أسنان,toothbrush,توثبراش
-en,en_0062,1,n,home,bathroom,معجون أسنان,toothpaste,توثبيست
-en,en_0063,1,n,home,bathroom,شامبو,shampoo,شامبو
-en,en_0064,1,n,home,bathroom,مرآة,mirror,ميرور
-en,en_0065,1,n,home,bathroom,دش استحمام,shower,شاور
-en,en_0066,1,n,home,bathroom,مشط,comb,كوم
-en,en_0067,1,n,home,bathroom,فرشاة شعر,hairbrush,هيربراش
-en,en_0068,1,n,home,bathroom,إسفنجة,sponge,سبونج
-en,en_0069,2,n,home,bathroom,حوض استحمام,bathtub,باثتاب
-en,en_0070,2,n,home,bathroom,مناديل ورقية,tissue,تيشو
-en,en_0071,2,n,home,bathroom,بلسم شعر,conditioner,كونديشنر
-en,en_0072,2,n,home,bathroom,رداء استحمام,bathrobe,باثروب
-en,en_0073,2,n,home,bathroom,سجادة حمام,bath mat,باث مات
-en,en_0074,2,n,home,bathroom,رف مناشف,towel rack,تاول راك
-en,en_0075,2,n,home,bathroom,ستارة الدش,shower curtain,شاور كيرتن
-en,en_0076,3,n,home,bathroom,مغسلة يدين,washbasin,ووشبيسن
-en,en_0077,3,n,home,bathroom,خيط أسنان,dental floss,دينتال فلوس
-en,en_0078,3,n,home,bathroom,غسول فم,mouthwash,ماوثووش
-en,en_0079,3,n,home,bathroom,مصرف ماء,drain,درين
-en,en_0080,1,n,home,bedroom,غرفة نوم,bedroom,بيدروم
-en,en_0081,1,n,home,bedroom,سرير,bed,بيد
-en,en_0082,1,n,home,bedroom,وسادة,pillow,بيلو
-en,en_0083,1,n,home,bedroom,بطانية,blanket,بلانكيت
-en,en_0084,1,n,home,bedroom,ملاءة سرير,bedsheet,بيدشيت
-en,en_0085,1,n,home,bedroom,خزانة ملابس,wardrobe,ووردروب
-en,en_0086,1,n,home,bedroom,منبه,alarm clock,ألارم كلوك
-en,en_0087,1,n,home,bedroom,مصباح طاولة,lamp,لامب
-en,en_0088,1,n,home,bedroom,علاقة ملابس,hanger,هانغر
-en,en_0089,2,n,home,bedroom,مرتبة سرير,mattress,ماتريس
-en,en_0090,2,n,home,bedroom,لحاف,quilt,كويلت
-en,en_0091,2,n,home,bedroom,غطاء وسادة,pillowcase,بيلوكيس
-en,en_0092,2,n,home,bedroom,طاولة جانبية,nightstand,نايتستاند
-en,en_0093,2,n,home,bedroom,خزانة أدراج,dresser,دريسر
-en,en_0094,2,n,home,bedroom,درج,drawer,درور
-en,en_0095,2,n,home,bedroom,سرير بطابقين,bunk bed,بانك بيد
-en,en_0096,2,n,home,bedroom,مهد طفل,crib,كريب
-en,en_0097,3,n,home,bedroom,لحاف محشو,duvet,دوفيه
-en,en_0098,3,n,home,bedroom,مفرش سرير,bedspread,بيدسبريد
-en,en_0099,3,n,home,bedroom,لوح رأس السرير,headboard,هيدبورد
-en,en_0100,3,n,home,bedroom,طاولة زينة,vanity table,فانيتي تيبل
-en,en_0101,3,n,home,bedroom,ستائر معتمة,blackout curtains,بلاكآوت كيرتنز
-en,en_0102,1,n,home,living,غرفة معيشة,living room,ليفينغ روم
-en,en_0103,1,n,home,living,أريكة,sofa,سوفا
-en,en_0104,1,n,home,living,كرسي,chair,تشير
-en,en_0105,1,n,home,living,طاولة,table,تيبل
-en,en_0106,1,n,home,living,سجادة,carpet,كاربت
-en,en_0107,1,n,home,living,ستارة,curtain,كيرتن
-en,en_0108,1,n,home,living,باب,door,دور
-en,en_0109,1,n,home,living,نافذة,window,ويندو
-en,en_0110,1,n,home,living,جدار,wall,وول
-en,en_0111,1,n,home,living,أرضية,floor,فلور
-en,en_0112,1,n,home,living,سقف,ceiling,سيلينغ
-en,en_0113,1,n,home,living,رف,shelf,شيلف
-en,en_0114,1,n,home,living,ساعة حائط,wall clock,وول كلوك
-en,en_0115,1,n,home,living,مفتاح,key,كي
-en,en_0116,2,n,home,living,كرسي بذراعين,armchair,آرمتشير
-en,en_0117,2,n,home,living,طاولة قهوة,coffee table,كوفي تيبل
-en,en_0118,2,n,home,living,مكتبة كتب,bookshelf,بوكشيلف
-en,en_0119,2,n,home,living,بساط صغير,rug,راغ
-en,en_0120,2,n,home,living,وسادة أريكة,cushion,كوشن
-en,en_0121,2,n,home,living,ممر,hallway,هولواي
-en,en_0122,2,n,home,living,درج المنزل,stairs,ستيرز
-en,en_0123,2,n,home,living,شرفة,balcony,بالكوني
-en,en_0124,2,n,home,living,مقبض الباب,doorknob,دورنوب
-en,en_0125,2,n,home,living,قفل,lock,لوك
-en,en_0126,3,n,home,living,ثريا,chandelier,شانديلير
-en,en_0127,3,n,home,living,مسند قدمين,footstool,فوتستول
-en,en_0128,3,n,home,living,ستائر شرائح,blinds,بلايندز
-en,en_0129,1,n,home,appliances,ثلاجة,refrigerator,ريفريجيريتور
-en,en_0130,1,n,home,appliances,فرن,oven,أوفن
-en,en_0131,1,n,home,appliances,موقد,stove,ستوف
-en,en_0132,1,n,home,appliances,غسالة ملابس,washing machine,ووشينغ ماشين
-en,en_0133,1,n,home,appliances,مروحة,fan,فان
-en,en_0134,1,n,home,appliances,مكيف هواء,air conditioner,إير كونديشنر
-en,en_0135,1,n,home,appliances,مكواة,iron,آيرون
-en,en_0136,1,n,home,appliances,غلاية كهربائية,kettle,كيتل
-en,en_0137,1,n,home,appliances,تلفاز,television,تيليفيجن
-en,en_0138,1,n,home,appliances,مصباح كهربائي,light bulb,لايت بالب
-en,en_0139,2,n,home,appliances,ميكروويف,microwave,مايكروويف
-en,en_0140,2,n,home,appliances,خلاط,blender,بليندر
-en,en_0141,2,n,home,appliances,محمصة خبز,toaster,توستر
-en,en_0142,2,n,home,appliances,مكنسة كهربائية,vacuum cleaner,فاكيوم كلينر
-en,en_0143,2,n,home,appliances,غسالة أطباق,dishwasher,ديشووشر
-en,en_0144,2,n,home,appliances,مجمد,freezer,فريزر
-en,en_0145,2,n,home,appliances,مدفأة,heater,هيتر
-en,en_0146,2,n,home,appliances,مجفف شعر,hair dryer,هير دراير
-en,en_0147,2,n,home,appliances,مفتاح كهرباء,light switch,لايت سويتش
-en,en_0148,2,n,home,appliances,مقبس كهرباء,socket,سوكيت
-en,en_0149,2,n,home,appliances,قابس كهرباء,plug,بلاغ
-en,en_0150,3,n,home,appliances,مجفف ملابس,clothes dryer,كلوذز دراير
-en,en_0151,3,n,home,appliances,محضر طعام,food processor,فود بروسيسور
-en,en_0152,3,n,home,appliances,منقي هواء,air purifier,إير بيوريفاير
-en,en_0153,3,n,home,appliances,مرطب هواء,humidifier,هيوميديفاير
-en,en_0154,3,n,home,appliances,منظم حرارة,thermostat,ثيرموستات
-en,en_0155,1,n,home,garden_clean,حديقة,garden,غاردن
-en,en_0156,1,n,home,garden_clean,مكنسة يدوية,broom,بروم
-en,en_0157,1,n,home,garden_clean,دلو,bucket,باكيت
-en,en_0158,1,n,home,garden_clean,سلة مهملات,trash can,تراش كان
-en,en_0159,1,n,home,garden_clean,عشب,grass,غراس
-en,en_0160,1,n,home,garden_clean,زهرة,flower,فلاور
-en,en_0161,1,n,home,garden_clean,شجرة,tree,تري
-en,en_0162,1,n,home,garden_clean,سياج,fence,فينس
-en,en_0163,1,n,home,garden_clean,بوابة,gate,غيت
-en,en_0164,1,n,home,garden_clean,تربة,soil,سويل
-en,en_0165,2,n,home,garden_clean,ممسحة أرضية,mop,موب
-en,en_0166,2,n,home,garden_clean,مجرود غبار,dustpan,داستبان
-en,en_0167,2,n,home,garden_clean,منظف غسيل,detergent,ديتيرجنت
-en,en_0168,2,n,home,garden_clean,خرطوم ماء,hose,هوز
-en,en_0169,2,n,home,garden_clean,مرشة ماء,watering can,ووترينغ كان
-en,en_0170,2,n,home,garden_clean,أصيص نبات,flowerpot,فلاوربوت
-en,en_0171,2,n,home,garden_clean,مجرفة,shovel,شافل
-en,en_0172,2,n,home,garden_clean,مقعد حديقة,bench,بينتش
-en,en_0173,2,n,home,garden_clean,منفضة غبار,duster,داستر
-en,en_0174,2,n,home,garden_clean,سلة غسيل,laundry basket,لوندري باسكيت
-en,en_0175,2,n,home,garden_clean,مشبك غسيل,clothespin,كلوذزبين
-en,en_0176,3,n,home,garden_clean,جزازة عشب,lawnmower,لونمور
-en,en_0177,3,n,home,garden_clean,مشط حديقة,rake,ريك
-en,en_0178,3,n,home,garden_clean,عربة يدوية,wheelbarrow,ويلبارو
-en,en_0179,3,n,home,garden_clean,سماد طبيعي,compost,كومبوست
-en,en_0180,3,n,home,garden_clean,مقص تقليم,pruning shears,برونينغ شيرز
-en,en_0181,1,n,life,produce,تفاحة,apple,آبل
-en,en_0182,1,n,life,produce,موزة,banana,بنانا
-en,en_0183,1,n,life,produce,عنب,grapes,غريبس
-en,en_0184,1,n,life,produce,بطيخ,watermelon,ووترميلون
-en,en_0185,1,n,life,produce,فراولة,strawberry,ستروبيري
-en,en_0186,1,n,life,produce,ليمون,lemon,ليمون
-en,en_0187,1,n,life,produce,طماطم,tomato,توميتو
-en,en_0188,1,n,life,produce,بطاطس,potato,بوتيتو
-en,en_0189,1,n,life,produce,جزر,carrot,كاروت
-en,en_0190,1,n,life,produce,بصل,onion,أونيون
-en,en_0191,1,n,life,produce,خيار,cucumber,كيوكمبر
-en,en_0192,1,n,life,produce,ثوم,garlic,غارليك
-en,en_0193,1,n,life,produce,خس,lettuce,ليتوس
-en,en_0194,1,n,life,produce,ذرة,corn,كورن
-en,en_0195,1,n,life,produce,كمثرى,pear,بير
-en,en_0196,1,n,life,produce,خوخ,peach,بيتش
-en,en_0197,2,n,life,produce,مانجو,mango,مانغو
-en,en_0198,2,n,life,produce,أناناس,pineapple,باينآبل
-en,en_0199,2,n,life,produce,كرز,cherry,تشيري
-en,en_0200,2,n,life,produce,مشمش,apricot,أيبريكوت
-en,en_0201,2,n,life,produce,تين,fig,فيغ
-en,en_0202,2,n,life,produce,رمان,pomegranate,بوميغرانيت
-en,en_0203,2,n,life,produce,يوسفي,tangerine,تانجيرين
-en,en_0204,2,n,life,produce,فلفل حلو,bell pepper,بيل بيبر
-en,en_0205,2,n,life,produce,سبانخ,spinach,سبينيتش
-en,en_0206,2,n,life,produce,ملفوف,cabbage,كابيج
-en,en_0207,2,n,life,produce,باذنجان,eggplant,إيغبلانت
-en,en_0208,2,n,life,produce,كوسا,zucchini,زوكيني
-en,en_0209,3,n,life,produce,بروكلي,broccoli,بروكولي
-en,en_0210,3,n,life,produce,قرنبيط,cauliflower,كوليفلاور
-en,en_0211,3,n,life,produce,فجل,radish,راديش
-en,en_0212,3,n,life,produce,كرفس,celery,سيليري
-en,en_0213,1,n,life,food_drink,ماء,water,ووتر
-en,en_0214,1,n,life,food_drink,خبز,bread,بريد
-en,en_0215,1,n,life,food_drink,حليب,milk,ميلك
-en,en_0216,1,n,life,food_drink,جبن,cheese,تشيز
-en,en_0217,1,n,life,food_drink,بيضة,egg,إيغ
-en,en_0218,1,n,life,food_drink,زبدة,butter,باتر
-en,en_0219,1,n,life,food_drink,عسل,honey,هاني
-en,en_0220,1,n,life,food_drink,شاي,tea,تي
-en,en_0221,1,n,life,food_drink,قهوة,coffee,كوفي
-en,en_0222,1,n,life,food_drink,عصير,juice,جوس
-en,en_0223,1,n,life,food_drink,دجاج,chicken,تشيكن
-en,en_0224,1,n,life,food_drink,سمك,fish,فيش
-en,en_0225,1,n,life,food_drink,لحم بقر,beef,بيف
-en,en_0226,1,n,life,food_drink,حساء,soup,سوب
-en,en_0227,1,n,life,food_drink,سلطة,salad,سالاد
-en,en_0228,1,n,life,food_drink,كعكة,cake,كيك
-en,en_0229,2,n,life,food_drink,زبادي,yogurt,يوغرت
-en,en_0230,2,n,life,food_drink,مربى,jam,جام
-en,en_0231,2,n,life,food_drink,معكرونة,pasta,باستا
-en,en_0232,2,n,life,food_drink,شطيرة,sandwich,ساندويتش
-en,en_0233,2,n,life,food_drink,بسكويت,biscuit,بيسكيت
-en,en_0234,2,n,life,food_drink,مثلجات,ice cream,آيس كريم
-en,en_0235,2,n,life,food_drink,لحم ضأن,lamb,لام
-en,en_0236,2,n,life,food_drink,فطيرة,pie,باي
-en,en_0237,2,n,life,food_drink,فطور,breakfast,بريكفاست
-en,en_0238,2,n,life,food_drink,غداء,lunch,لانتش
-en,en_0239,2,n,life,food_drink,عشاء,dinner,دينر
-en,en_0240,3,n,life,food_drink,وجبة خفيفة,snack,سناك
-en,en_0241,3,n,life,food_drink,حساء مرق,broth,بروث
-en,en_0242,3,n,life,food_drink,عجينة,dough,دو
-en,en_0243,1,n,life,spices_grains,أرز,rice,رايس
-en,en_0244,1,n,life,spices_grains,ملح,salt,سولت
-en,en_0245,1,n,life,spices_grains,سكر,sugar,شوغر
-en,en_0246,1,n,life,spices_grains,دقيق,flour,فلاور
-en,en_0247,1,n,life,spices_grains,فلفل أسود,black pepper,بلاك بيبر
-en,en_0248,1,n,life,spices_grains,قمح,wheat,ويت
-en,en_0249,1,n,life,spices_grains,فاصوليا,beans,بينز
-en,en_0250,2,n,life,spices_grains,عدس,lentils,لينتيلز
-en,en_0251,2,n,life,spices_grains,حمص,chickpeas,تشيكبيز
-en,en_0252,2,n,life,spices_grains,شوفان,oats,أوتس
-en,en_0253,2,n,life,spices_grains,شعير,barley,بارلي
-en,en_0254,2,n,life,spices_grains,قرفة,cinnamon,سينامون
-en,en_0255,2,n,life,spices_grains,كمون,cumin,كيومين
-en,en_0256,2,n,life,spices_grains,نعناع,mint,مينت
-en,en_0257,2,n,life,spices_grains,زعتر,thyme,ثايم
-en,en_0258,2,n,life,spices_grains,زنجبيل,ginger,جينجر
-en,en_0259,2,n,life,spices_grains,سمسم,sesame,سيسامي
-en,en_0260,2,n,life,spices_grains,لوز,almond,آلموند
-en,en_0261,2,n,life,spices_grains,جوز,walnut,وولنات
-en,en_0262,3,n,life,spices_grains,كركم,turmeric,تيرميريك
-en,en_0263,3,n,life,spices_grains,هيل,cardamom,كارداموم
-en,en_0264,3,n,life,spices_grains,قرنفل,clove,كلوف
-en,en_0265,3,n,life,spices_grains,كزبرة,coriander,كورياندر
-en,en_0266,3,n,life,spices_grains,بقدونس,parsley,بارسلي
-en,en_0267,1,n,life,clothing,قميص,shirt,شيرت
-en,en_0268,1,n,life,clothing,بنطال,pants,بانتس
-en,en_0269,1,n,life,clothing,حذاء,shoes,شوز
-en,en_0270,1,n,life,clothing,جورب,sock,سوك
-en,en_0271,1,n,life,clothing,معطف,coat,كوت
-en,en_0272,1,n,life,clothing,سترة,jacket,جاكيت
-en,en_0273,1,n,life,clothing,قبعة,hat,هات
-en,en_0274,1,n,life,clothing,فستان,dress,دريس
-en,en_0275,1,n,life,clothing,تنورة,skirt,سكيرت
-en,en_0276,1,n,life,clothing,حزام,belt,بيلت
-en,en_0277,1,n,life,clothing,حقيبة,bag,باغ
-en,en_0278,1,n,life,clothing,نظارات,glasses,غلاسز
-en,en_0279,2,n,life,clothing,كنزة صوفية,sweater,سويتر
-en,en_0280,2,n,life,clothing,وشاح,scarf,سكارف
-en,en_0281,2,n,life,clothing,قفازات,gloves,غلافز
-en,en_0282,2,n,life,clothing,حذاء رياضي,sneakers,سنيكرز
-en,en_0283,2,n,life,clothing,حذاء طويل,boots,بوتس
-en,en_0284,2,n,life,clothing,صندل,sandals,ساندالز
-en,en_0285,2,n,life,clothing,خف منزلي,slippers,سليبرز
-en,en_0286,2,n,life,clothing,بدلة رسمية,suit,سوت
-en,en_0287,2,n,life,clothing,ربطة عنق,tie,تاي
-en,en_0288,2,n,life,clothing,ملابس نوم,pajamas,باجاماز
-en,en_0289,2,n,life,clothing,جيب,pocket,بوكيت
-en,en_0290,2,n,life,clothing,زر,button,باتون
-en,en_0291,3,n,life,clothing,سحاب,zipper,زيبر
-en,en_0292,3,n,life,clothing,ياقة,collar,كولار
-en,en_0293,3,n,life,clothing,كم القميص,sleeve,سليف
-en,en_0294,3,n,life,clothing,مظلة مطر,umbrella,أمبريلا
-en,en_0295,1,n,life,body_health,رأس,head,هيد
-en,en_0296,1,n,life,body_health,وجه,face,فيس
-en,en_0297,1,n,life,body_health,عين,eye,آي
-en,en_0298,1,n,life,body_health,أذن,ear,إير
-en,en_0299,1,n,life,body_health,أنف,nose,نوز
-en,en_0300,1,n,life,body_health,فم,mouth,ماوث
-en,en_0301,1,n,life,body_health,سن,tooth,توث
-en,en_0302,1,n,life,body_health,شعر,hair,هير
-en,en_0303,1,n,life,body_health,يد,hand,هاند
-en,en_0304,1,n,life,body_health,إصبع,finger,فينغر
-en,en_0305,1,n,life,body_health,ذراع,arm,آرم
-en,en_0306,1,n,life,body_health,ساق,leg,ليغ
-en,en_0307,1,n,life,body_health,قدم,foot,فوت
-en,en_0308,1,n,life,body_health,قلب,heart,هارت
-en,en_0309,1,n,life,body_health,صحة,health,هيلث
-en,en_0310,1,n,life,body_health,دواء,medicine,ميديسين
-en,en_0311,2,n,life,body_health,رقبة,neck,نيك
-en,en_0312,2,n,life,body_health,كتف,shoulder,شولدر
-en,en_0313,2,n,life,body_health,ظهر,back,باك
-en,en_0314,2,n,life,body_health,ركبة,knee,ني
-en,en_0315,2,n,life,body_health,معدة,stomach,ستوماك
-en,en_0316,2,n,life,body_health,لسان,tongue,تانغ
-en,en_0317,2,n,life,body_health,جبين,forehead,فورهيد
-en,en_0318,2,n,life,body_health,كوع,elbow,إيلبو
-en,en_0319,2,n,life,body_health,معصم,wrist,ريست
-en,en_0320,2,n,life,body_health,كاحل,ankle,آنكل
-en,en_0321,2,n,life,body_health,حمى,fever,فيفر
-en,en_0322,2,n,life,body_health,سعال,cough,كوف
-en,en_0323,2,n,life,body_health,صداع,headache,هيديك
-en,en_0324,3,n,life,body_health,ضمادة,bandage,بانديج
-en,en_0325,3,n,life,body_health,فيتامين,vitamin,فايتامين
-en,en_0326,3,n,life,body_health,مناعة,immunity,إيميونيتي
-en,en_0327,1,n,life,family_traits,عائلة,family,فاميلي
-en,en_0328,1,n,life,family_traits,أب,father,فاذر
-en,en_0329,1,n,life,family_traits,أم,mother,ماذر
-en,en_0330,1,n,life,family_traits,أخ,brother,براذر
-en,en_0331,1,n,life,family_traits,أخت,sister,سيستر
-en,en_0332,1,n,life,family_traits,ابن,son,سان
-en,en_0333,1,n,life,family_traits,ابنة,daughter,دوتر
-en,en_0334,1,n,life,family_traits,جد,grandfather,غراندفاذر
-en,en_0335,1,n,life,family_traits,جدة,grandmother,غراندماذر
-en,en_0336,1,n,life,family_traits,صديق,friend,فريند
-en,en_0337,1,n,life,family_traits,طفل,child,تشايلد
-en,en_0338,1,adj,life,family_traits,سعيد,happy,هابي
-en,en_0339,1,adj,life,family_traits,لطيف,kind,كايند
-en,en_0340,1,adj,life,family_traits,قوي,strong,سترونغ
-en,en_0341,1,adj,life,family_traits,ذكي,smart,سمارت
-en,en_0342,1,adj,life,family_traits,هادئ,calm,كام
-en,en_0343,2,n,life,family_traits,عم أو خال,uncle,آنكل
-en,en_0344,2,n,life,family_traits,عمة أو خالة,aunt,آنت
-en,en_0345,2,n,life,family_traits,ابن العم,cousin,كازن
-en,en_0346,2,n,life,family_traits,جار,neighbor,نيبر
-en,en_0347,2,adj,life,family_traits,صادق,honest,أونست
-en,en_0348,2,adj,life,family_traits,شجاع,brave,بريف
-en,en_0349,2,adj,life,family_traits,صبور,patient,بيشنت
-en,en_0350,2,adj,life,family_traits,مهذب,polite,بولايت
-en,en_0351,2,adj,life,family_traits,نشيط,active,أكتيف
-en,en_0352,2,adj,life,family_traits,متعاون,helpful,هيلبفل
-en,en_0353,2,adj,life,family_traits,ممتن,grateful,غريتفول
-en,en_0354,2,adj,life,family_traits,متفائل,cheerful,تشيرفل
-en,en_0355,3,adj,life,family_traits,كريم,generous,جينيروس
-en,en_0356,3,adj,life,family_traits,متواضع,humble,هامبل
-en,en_0357,3,adj,life,family_traits,حكيم,wise,وايز
-en,en_0358,3,adj,life,family_traits,مسؤول,responsible,ريسبونسبل
-en,en_0359,3,adj,life,family_traits,فضولي للعلم,curious,كيوريوس
-en,en_0360,3,adj,life,family_traits,مبدع,creative,كرييتيف
-en,en_0361,1,n,study,school,مدرسة,school,سكول
-en,en_0362,1,n,study,school,كتاب,book,بوك
-en,en_0363,1,n,study,school,دفتر,notebook,نوتبوك
-en,en_0364,1,n,study,school,قلم حبر,pen,بين
-en,en_0365,1,n,study,school,قلم رصاص,pencil,بينسيل
-en,en_0366,1,n,study,school,ممحاة,eraser,إيريسر
-en,en_0367,1,n,study,school,مسطرة,ruler,رولر
-en,en_0368,1,n,study,school,حقيبة ظهر,backpack,باكباك
-en,en_0369,1,n,study,school,فصل دراسي,classroom,كلاسروم
-en,en_0370,1,n,study,school,معلم,teacher,تيتشر
-en,en_0371,1,n,study,school,طالب,student,ستيودنت
-en,en_0372,1,n,study,school,درس,lesson,ليسون
-en,en_0373,1,n,study,school,واجب منزلي,homework,هوموورك
-en,en_0374,1,n,study,school,امتحان,exam,إيغزام
-en,en_0375,1,n,study,school,مكتبة,library,لايبراري
-en,en_0376,2,n,study,school,جامعة,university,يونيفيرسيتي
-en,en_0377,2,n,study,school,سبورة,whiteboard,وايتبورد
-en,en_0378,2,n,study,school,مبراة,sharpener,شاربنر
-en,en_0379,2,n,study,school,مقص ورق,scissors,سيزرز
-en,en_0380,2,n,study,school,صمغ,glue,غلو
-en,en_0381,2,n,study,school,قاموس,dictionary,ديكشنري
-en,en_0382,2,n,study,school,صفحة,page,بيج
-en,en_0383,2,n,study,school,مادة دراسية,subject,سابجيكت
-en,en_0384,2,n,study,school,درجة علمية,grade,غريد
-en,en_0385,2,n,study,school,شهادة,certificate,سيرتيفيكيت
-en,en_0386,2,n,study,school,مختبر,laboratory,لابوراتوري
-en,en_0387,3,n,study,school,منهج دراسي,curriculum,كيريكيولوم
-en,en_0388,3,n,study,school,محاضرة,lecture,ليكتشر
-en,en_0389,3,n,study,school,بحث علمي,research,ريسيرتش
-en,en_0390,3,n,study,school,تخرج,graduation,غرادجويشن
-en,en_0391,1,n,study,office_tech,حاسوب,computer,كمبيوتر
-en,en_0392,1,n,study,office_tech,هاتف,phone,فون
-en,en_0393,1,n,study,office_tech,شاشة,screen,سكرين
-en,en_0394,1,n,study,office_tech,لوحة مفاتيح,keyboard,كيبورد
-en,en_0395,1,n,study,office_tech,فأرة حاسوب,mouse,ماوس
-en,en_0396,1,n,study,office_tech,إنترنت,internet,إنترنت
-en,en_0397,1,n,study,office_tech,مكتب,desk,ديسك
-en,en_0398,1,n,study,office_tech,ورقة,paper,بيبر
-en,en_0399,1,n,study,office_tech,ملف,file,فايل
-en,en_0400,1,n,study,office_tech,رسالة,message,ميسيج
-en,en_0401,1,n,study,office_tech,بريد إلكتروني,email,إيميل
-en,en_0402,1,n,study,office_tech,بطارية,battery,باتري
-en,en_0403,1,n,study,office_tech,شاحن,charger,تشارجر
-en,en_0404,2,n,study,office_tech,حاسوب محمول,laptop,لابتوب
-en,en_0405,2,n,study,office_tech,جهاز لوحي,tablet,تابلت
-en,en_0406,2,n,study,office_tech,طابعة,printer,برينتر
-en,en_0407,2,n,study,office_tech,مجلد,folder,فولدر
-en,en_0408,2,n,study,office_tech,كلمة مرور,password,باسوورد
-en,en_0409,2,n,study,office_tech,موقع إلكتروني,website,ويبسايت
-en,en_0410,2,n,study,office_tech,تطبيق,application,أبليكيشن
-en,en_0411,2,n,study,office_tech,سماعات رأس,headphones,هيدفونز
-en,en_0412,2,n,study,office_tech,مكبر صوت,speaker,سبيكر
-en,en_0413,2,n,study,office_tech,كاميرا,camera,كاميرا
-en,en_0414,2,n,study,office_tech,دباسة,stapler,ستيبلر
-en,en_0415,2,n,study,office_tech,مشبك ورق,paperclip,بيبركليب
-en,en_0416,3,n,study,office_tech,برمجيات,software,سوفتوير
-en,en_0417,3,n,study,office_tech,عتاد حاسوب,hardware,هاردوير
-en,en_0418,3,n,study,office_tech,قاعدة بيانات,database,داتابيس
-en,en_0419,3,n,study,office_tech,نسخة احتياطية,backup,باكآب
-en,en_0420,3,n,study,office_tech,تحديث,update,أبديت
-en,en_0421,1,n,study,numbers_time,صفر,zero,زيرو
-en,en_0422,1,n,study,numbers_time,واحد,one,وان
-en,en_0423,1,n,study,numbers_time,عشرة,ten,تين
-en,en_0424,1,n,study,numbers_time,مئة,hundred,هاندريد
-en,en_0425,1,n,study,numbers_time,ألف,thousand,ثاوزند
-en,en_0426,1,n,study,numbers_time,وقت,time,تايم
-en,en_0427,1,n,study,numbers_time,ثانية,second,سيكند
-en,en_0428,1,n,study,numbers_time,دقيقة,minute,مينيت
-en,en_0429,1,n,study,numbers_time,ساعة زمنية,hour,آور
-en,en_0430,1,n,study,numbers_time,يوم,day,داي
-en,en_0431,1,n,study,numbers_time,أسبوع,week,ويك
-en,en_0432,1,n,study,numbers_time,شهر,month,مانث
-en,en_0433,1,n,study,numbers_time,سنة,year,يير
-en,en_0434,1,n,study,numbers_time,صباح,morning,مورنينغ
-en,en_0435,1,n,study,numbers_time,مساء,evening,إيفنينغ
-en,en_0436,1,n,study,numbers_time,ليل,night,نايت
-en,en_0437,1,adv,study,numbers_time,اليوم,today,توداي
-en,en_0438,1,adv,study,numbers_time,غداً,tomorrow,تومورو
-en,en_0439,1,adv,study,numbers_time,أمس,yesterday,يسترداي
-en,en_0440,2,n,study,numbers_time,ظهيرة,afternoon,آفترنون
-en,en_0441,2,n,study,numbers_time,منتصف الليل,midnight,ميدنايت
-en,en_0442,2,n,study,numbers_time,تقويم,calendar,كاليندر
-en,en_0443,2,n,study,numbers_time,جدول مواعيد,schedule,سكيدجول
-en,en_0444,2,n,study,numbers_time,فصل الربيع,spring,سبرينغ
-en,en_0445,2,n,study,numbers_time,فصل الصيف,summer,سامر
-en,en_0446,2,n,study,numbers_time,فصل الخريف,autumn,أوتوم
-en,en_0447,2,n,study,numbers_time,فصل الشتاء,winter,وينتر
-en,en_0448,3,n,study,numbers_time,عقد زمني,decade,ديكيد
-en,en_0449,3,n,study,numbers_time,قرن زمني,century,سينتشوري
-en,en_0450,3,n,study,numbers_time,موعد نهائي,deadline,ديدلاين
-en,en_0451,1,v,study,core_verbs,يقرأ,read,ريد
-en,en_0452,1,v,study,core_verbs,يكتب,write,رايت
-en,en_0453,1,v,study,core_verbs,يتعلم,learn,ليرن
-en,en_0454,1,v,study,core_verbs,يدرس,study,ستادي
-en,en_0455,1,v,study,core_verbs,يسمع,listen,ليسن
-en,en_0456,1,v,study,core_verbs,يتحدث,speak,سبيك
-en,en_0457,1,v,study,core_verbs,يرى,see,سي
-en,en_0458,1,v,study,core_verbs,يذهب,go,غو
-en,en_0459,1,v,study,core_verbs,يأتي,come,كام
-en,en_0460,1,v,study,core_verbs,يأكل,eat,إيت
-en,en_0461,1,v,study,core_verbs,يشرب,drink,درينك
-en,en_0462,1,v,study,core_verbs,ينام,sleep,سليب
-en,en_0463,1,v,study,core_verbs,يعمل,work,وورك
-en,en_0464,1,v,study,core_verbs,يلعب,play,بلاي
-en,en_0465,1,v,study,core_verbs,يساعد,help,هيلب
-en,en_0466,1,v,study,core_verbs,يعرف,know,نو
-en,en_0467,1,v,study,core_verbs,يفكر,think,ثينك
-en,en_0468,1,v,study,core_verbs,يفتح,open,أوبن
-en,en_0469,1,v,study,core_verbs,يغلق,close,كلوز
-en,en_0470,2,v,study,core_verbs,يفهم,understand,أندرستاند
-en,en_0471,2,v,study,core_verbs,يتذكر,remember,ريميمبر
-en,en_0472,2,v,study,core_verbs,ينسى,forget,فورغيت
-en,en_0473,2,v,study,core_verbs,يشرح,explain,إكسبلين
-en,en_0474,2,v,study,core_verbs,يسأل,ask,آسك
-en,en_0475,2,v,study,core_verbs,يجيب,answer,آنسر
-en,en_0476,2,v,study,core_verbs,يحاول,try,تراي
-en,en_0477,2,v,study,core_verbs,يبدأ,start,ستارت
-en,en_0478,2,v,study,core_verbs,ينهي,finish,فينيش
-en,en_0479,2,v,study,core_verbs,يبني,build,بيلد
-en,en_0480,2,v,study,core_verbs,يختار,choose,تشوز
-en,en_0481,3,v,study,core_verbs,يحلل,analyze,أنالايز
-en,en_0482,3,v,study,core_verbs,يقارن,compare,كومبير
-en,en_0483,3,v,study,core_verbs,ينظم,organize,أورغانايز
-en,en_0484,3,v,study,core_verbs,يحسن,improve,إمبروف
-en,en_0485,3,v,study,core_verbs,يكتشف,discover,ديسكفر
-en,en_0486,1,n,study,grammar_links,أنا,I,آي
-en,en_0487,1,n,study,grammar_links,أنت,you,يو
-en,en_0488,1,n,study,grammar_links,نحن,we,وي
-en,en_0489,1,n,study,grammar_links,هو,he,هي
-en,en_0490,1,n,study,grammar_links,هي,she,شي
-en,en_0491,1,n,study,grammar_links,هم,they,ذاي
-en,en_0492,1,adv,study,grammar_links,هنا,here,هير
-en,en_0493,1,adv,study,grammar_links,هناك,there,ذير
-en,en_0494,1,adv,study,grammar_links,الآن,now,ناو
-en,en_0495,1,adv,study,grammar_links,دائماً,always,أولويز
-en,en_0496,1,adv,study,grammar_links,أبداً,never,نيفر
-en,en_0497,1,adv,study,grammar_links,معاً,together,توغيذر
-en,en_0498,1,adv,study,grammar_links,و,and,آند
-en,en_0499,1,adv,study,grammar_links,أو,or,أور
-en,en_0500,1,adv,study,grammar_links,لكن,but,بات
-en,en_0501,1,adv,study,grammar_links,لأن,because,بيكوز
-en,en_0502,1,adv,study,grammar_links,في,in,إن
-en,en_0503,1,adv,study,grammar_links,على,on,أون
-en,en_0504,1,adv,study,grammar_links,تحت,under,أندر
-en,en_0505,2,adv,study,grammar_links,بين,between,بيتوين
-en,en_0506,2,adv,study,grammar_links,قبل,before,بيفور
-en,en_0507,2,adv,study,grammar_links,بعد,after,آفتر
-en,en_0508,2,adv,study,grammar_links,خلال,during,ديورينغ
-en,en_0509,2,adv,study,grammar_links,أحياناً,sometimes,سامتايمز
-en,en_0510,2,adv,study,grammar_links,غالباً,often,أوفن
-en,en_0511,2,adv,study,grammar_links,سريعاً,quickly,كويكلي
-en,en_0512,2,adv,study,grammar_links,ببطء,slowly,سلولي
-en,en_0513,3,adv,study,grammar_links,ومع ذلك,however,هاوإيفر
-en,en_0514,3,adv,study,grammar_links,لذلك,therefore,ذيرفور
-en,en_0515,3,adv,study,grammar_links,بينما,meanwhile,مينوايل
-en,en_0516,1,phr,study,polite_phrases,مرحباً,hello,هيلو
-en,en_0517,1,phr,study,polite_phrases,صباح الخير,good morning,غود مورنينغ
-en,en_0518,1,phr,study,polite_phrases,مساء الخير,good evening,غود إيفنينغ
-en,en_0519,1,phr,study,polite_phrases,تصبح على خير,good night,غود نايت
-en,en_0520,1,phr,study,polite_phrases,من فضلك,please,بليز
-en,en_0521,1,phr,study,polite_phrases,شكراً لك,thank you,ثانك يو
-en,en_0522,1,phr,study,polite_phrases,عفواً,you are welcome,يو آر ويلكم
-en,en_0523,1,phr,study,polite_phrases,لو سمحت,excuse me,إكسكيوز مي
-en,en_0524,1,phr,study,polite_phrases,أنا آسف,I am sorry,آي آم سوري
-en,en_0525,1,phr,study,polite_phrases,إلى اللقاء,goodbye,غودباي
-en,en_0526,1,phr,study,polite_phrases,نعم,yes,ييس
-en,en_0527,1,phr,study,polite_phrases,لا,no,نو
-en,en_0528,2,phr,study,polite_phrases,كيف حالك,how are you,هاو آر يو
-en,en_0529,2,phr,study,polite_phrases,أنا بخير,I am fine,آي آم فاين
-en,en_0530,2,phr,study,polite_phrases,تشرفت بلقائك,nice to meet you,نايس تو ميت يو
-en,en_0531,2,phr,study,polite_phrases,أراك لاحقاً,see you later,سي يو ليتر
-en,en_0532,2,phr,study,polite_phrases,اعتن بنفسك,take care,تيك كير
-en,en_0533,2,phr,study,polite_phrases,لا مشكلة,no problem,نو بروبلم
-en,en_0534,2,phr,study,polite_phrases,بالتأكيد,of course,أوف كورس
-en,en_0535,2,phr,study,polite_phrases,عمل رائع,well done,ويل دان
-en,en_0536,3,phr,study,polite_phrases,أقدر مساعدتك,I appreciate your help,آي أبريشييت يور هيلب
-en,en_0537,3,phr,study,polite_phrases,هل يمكنك المساعدة,could you help me,كود يو هيلب مي
-en,en_0538,3,phr,study,polite_phrases,يوم سعيد لك,have a nice day,هاف أ نايس داي
-en,en_0539,3,phr,study,polite_phrases,أتمنى لك التوفيق,I wish you success,آي ويش يو ساكسيس
-en,en_0540,3,phr,study,polite_phrases,أشكرك جزيلاً,thank you very much,ثانك يو فيري ماتش
-en,en_0541,1,n,world,nature_weather,شمس,sun,سان
-en,en_0542,1,n,world,nature_weather,قمر,moon,مون
-en,en_0543,1,n,world,nature_weather,نجم,star,ستار
-en,en_0544,1,n,world,nature_weather,سماء,sky,سكاي
-en,en_0545,1,n,world,nature_weather,سحابة,cloud,كلاود
-en,en_0546,1,n,world,nature_weather,مطر,rain,رين
-en,en_0547,1,n,world,nature_weather,ثلج,snow,سنو
-en,en_0548,1,n,world,nature_weather,رياح,wind,ويند
-en,en_0549,1,n,world,nature_weather,بحر,sea,سي
-en,en_0550,1,n,world,nature_weather,نهر,river,ريفر
-en,en_0551,1,n,world,nature_weather,جبل,mountain,ماونتن
-en,en_0552,1,n,world,nature_weather,غابة,forest,فورست
-en,en_0553,1,n,world,nature_weather,صحراء,desert,ديزرت
-en,en_0554,1,n,world,nature_weather,جزيرة,island,آيلاند
-en,en_0555,1,n,world,nature_weather,طقس,weather,ويذر
-en,en_0556,2,n,world,nature_weather,محيط,ocean,أوشن
-en,en_0557,2,n,world,nature_weather,بحيرة,lake,ليك
-en,en_0558,2,n,world,nature_weather,وادي,valley,فالي
-en,en_0559,2,n,world,nature_weather,شاطئ,beach,بيتش
-en,en_0560,2,n,world,nature_weather,عاصفة,storm,ستورم
-en,en_0561,2,n,world,nature_weather,ضباب,fog,فوغ
-en,en_0562,2,n,world,nature_weather,رعد,thunder,ثاندر
-en,en_0563,2,n,world,nature_weather,برق,lightning,لايتنينغ
-en,en_0564,2,n,world,nature_weather,قوس قزح,rainbow,رينبو
-en,en_0565,2,n,world,nature_weather,شلال,waterfall,ووترفول
-en,en_0566,2,n,world,nature_weather,كوكب,planet,بلانيت
-en,en_0567,3,n,world,nature_weather,مناخ,climate,كلايمت
-en,en_0568,3,n,world,nature_weather,رطوبة,humidity,هيوميديتي
-en,en_0569,3,n,world,nature_weather,أفق,horizon,هورايزون
-en,en_0570,3,n,world,nature_weather,نسيم عليل,breeze,بريز
-en,en_0571,1,n,world,animals_plants,قطة,cat,كات
-en,en_0572,1,n,world,animals_plants,كلب,dog,دوغ
-en,en_0573,1,n,world,animals_plants,طائر,bird,بيرد
-en,en_0574,1,n,world,animals_plants,حصان,horse,هورس
-en,en_0575,1,n,world,animals_plants,بقرة,cow,كاو
-en,en_0576,1,n,world,animals_plants,خروف,sheep,شيب
-en,en_0577,1,n,world,animals_plants,جمل,camel,كامل
-en,en_0578,1,n,world,animals_plants,أسد,lion,لايون
-en,en_0579,1,n,world,animals_plants,فيل,elephant,إيليفانت
-en,en_0580,1,n,world,animals_plants,أرنب,rabbit,رابيت
-en,en_0581,1,n,world,animals_plants,بطة,duck,داك
-en,en_0582,1,n,world,animals_plants,نحلة,bee,بي
-en,en_0583,1,n,world,animals_plants,فراشة,butterfly,باترفلاي
-en,en_0584,1,n,world,animals_plants,نبات,plant,بلانت
-en,en_0585,1,n,world,animals_plants,ورقة شجر,leaf,ليف
-en,en_0586,2,n,world,animals_plants,زرافة,giraffe,جيراف
-en,en_0587,2,n,world,animals_plants,غزال,deer,دير
-en,en_0588,2,n,world,animals_plants,سلحفاة,turtle,تيرتل
-en,en_0589,2,n,world,animals_plants,دلفين,dolphin,دولفين
-en,en_0590,2,n,world,animals_plants,حوت,whale,ويل
-en,en_0591,2,n,world,animals_plants,نسر,eagle,إيغل
-en,en_0592,2,n,world,animals_plants,حمامة,pigeon,بيجون
-en,en_0593,2,n,world,animals_plants,نملة,ant,آنت
-en,en_0594,2,n,world,animals_plants,بذرة,seed,سيد
-en,en_0595,2,n,world,animals_plants,جذر,root,روت
-en,en_0596,2,n,world,animals_plants,غصن,branch,برانتش
-en,en_0597,3,n,world,animals_plants,بطريق,penguin,بينغوين
-en,en_0598,3,n,world,animals_plants,صقر,falcon,فالكون
-en,en_0599,3,n,world,animals_plants,نخلة,palm tree,بالم تري
-en,en_0600,3,n,world,animals_plants,مرجان,coral,كورال
-en,en_0601,1,n,world,transport_travel,سيارة,car,كار
-en,en_0602,1,n,world,transport_travel,حافلة,bus,باس
-en,en_0603,1,n,world,transport_travel,قطار,train,ترين
-en,en_0604,1,n,world,transport_travel,طائرة,airplane,إيربلين
-en,en_0605,1,n,world,transport_travel,دراجة هوائية,bicycle,بايسيكل
-en,en_0606,1,n,world,transport_travel,سفينة,ship,شيب
-en,en_0607,1,n,world,transport_travel,قارب,boat,بوت
-en,en_0608,1,n,world,transport_travel,سيارة أجرة,taxi,تاكسي
-en,en_0609,1,n,world,transport_travel,طريق,road,رود
-en,en_0610,1,n,world,transport_travel,تذكرة,ticket,تيكيت
-en,en_0611,1,n,world,transport_travel,حقيبة سفر,suitcase,سوتكيس
-en,en_0612,1,n,world,transport_travel,سفر,travel,ترافل
-en,en_0613,1,n,world,transport_travel,مطار,airport,إيربورت
-en,en_0614,1,n,world,transport_travel,محطة,station,ستيشن
-en,en_0615,1,n,world,transport_travel,خريطة,map,ماب
-en,en_0616,2,n,world,transport_travel,شاحنة,truck,تراك
-en,en_0617,2,n,world,transport_travel,قطار أنفاق,subway,سابواي
-en,en_0618,2,n,world,transport_travel,جواز سفر,passport,باسبورت
-en,en_0619,2,n,world,transport_travel,فندق,hotel,هوتيل
-en,en_0620,2,n,world,transport_travel,رحلة,trip,تريب
-en,en_0621,2,n,world,transport_travel,سائق,driver,درايفر
-en,en_0622,2,n,world,transport_travel,راكب,passenger,باسنجر
-en,en_0623,2,n,world,transport_travel,عجلة,wheel,ويل
-en,en_0624,2,n,world,transport_travel,وقود,fuel,فيول
-en,en_0625,2,n,world,transport_travel,حركة المرور,traffic,ترافيك
-en,en_0626,2,n,world,transport_travel,ميناء,harbor,هاربور
-en,en_0627,3,n,world,transport_travel,وجهة سفر,destination,ديستينيشن
-en,en_0628,3,n,world,transport_travel,مغادرة,departure,ديبارتشر
-en,en_0629,3,n,world,transport_travel,وصول,arrival,أرايفال
-en,en_0630,3,n,world,transport_travel,بوصلة,compass,كومباس
-en,en_0631,1,n,world,city_directions,مدينة,city,سيتي
-en,en_0632,1,n,world,city_directions,قرية,village,فيليج
-en,en_0633,1,n,world,city_directions,شارع,street,ستريت
-en,en_0634,1,n,world,city_directions,منزل,house,هاوس
-en,en_0635,1,n,world,city_directions,مبنى,building,بيلدينغ
-en,en_0636,1,n,world,city_directions,مستشفى,hospital,هوسبيتال
-en,en_0637,1,n,world,city_directions,سوق,market,ماركت
-en,en_0638,1,n,world,city_directions,متجر,shop,شوب
-en,en_0639,1,n,world,city_directions,حديقة عامة,park,بارك
-en,en_0640,1,n,world,city_directions,جسر,bridge,بريدج
-en,en_0641,1,n,world,city_directions,يمين,right,رايت
-en,en_0642,1,n,world,city_directions,يسار,left,ليفت
-en,en_0643,1,n,world,city_directions,شمال,north,نورث
-en,en_0644,1,n,world,city_directions,جنوب,south,ساوث
-en,en_0645,1,n,world,city_directions,شرق,east,إيست
-en,en_0646,1,n,world,city_directions,غرب,west,ويست
-en,en_0647,2,n,world,city_directions,صيدلية,pharmacy,فارماسي
-en,en_0648,2,n,world,city_directions,مخبز,bakery,بيكري
-en,en_0649,2,n,world,city_directions,مطعم,restaurant,ريستورانت
-en,en_0650,2,n,world,city_directions,متحف,museum,ميوزيوم
-en,en_0651,2,n,world,city_directions,مكتب بريد,post office,بوست أوفيس
-en,en_0652,2,n,world,city_directions,رصيف مشاة,sidewalk,سايدووك
-en,en_0653,2,n,world,city_directions,تقاطع طرق,intersection,إنترسيكشن
-en,en_0654,2,n,world,city_directions,إشارة مرور,traffic light,ترافيك لايت
-en,en_0655,2,n,world,city_directions,وسط المدينة,downtown,داونتاون
-en,en_0656,2,n,world,city_directions,ميدان عام,square,سكوير
-en,en_0657,3,n,world,city_directions,موقف سيارات,parking lot,باركينغ لوت
-en,en_0658,3,n,world,city_directions,حي سكني,neighborhood,نيبرهود
-en,en_0659,3,n,world,city_directions,نفق,tunnel,تانل
-en,en_0660,3,n,world,city_directions,ممر مشاة,crosswalk,كروسووك
-en,en_0661,1,n,world,jobs_sports,طبيب,doctor,دكتور
-en,en_0662,1,n,world,jobs_sports,مهندس,engineer,إنجينير
-en,en_0663,1,n,world,jobs_sports,ممرض,nurse,نيرس
-en,en_0664,1,n,world,jobs_sports,مزارع,farmer,فارمر
-en,en_0665,1,n,world,jobs_sports,طباخ,chef,شيف
-en,en_0666,1,n,world,jobs_sports,طيار,pilot,بايلوت
-en,en_0667,1,n,world,jobs_sports,نجار,carpenter,كاربنتر
-en,en_0668,1,n,world,jobs_sports,خياط,tailor,تيلور
-en,en_0669,1,n,world,jobs_sports,رياضة,sport,سبورت
-en,en_0670,1,n,world,jobs_sports,كرة قدم,football,فوتبول
-en,en_0671,1,n,world,jobs_sports,سباحة,swimming,سويمينغ
-en,en_0672,1,n,world,jobs_sports,جري,running,رانينغ
-en,en_0673,1,n,world,jobs_sports,كرة سلة,basketball,باسكتبول
-en,en_0674,1,n,world,jobs_sports,فريق,team,تيم
-en,en_0675,1,n,world,jobs_sports,ملعب,stadium,ستيديوم
-en,en_0676,2,n,world,jobs_sports,مبرمج,programmer,بروغرامر
-en,en_0677,2,n,world,jobs_sports,عالم,scientist,ساينتست
-en,en_0678,2,n,world,jobs_sports,معماري,architect,آركيتيكت
-en,en_0679,2,n,world,jobs_sports,طبيب أسنان,dentist,دينتست
-en,en_0680,2,n,world,jobs_sports,كهربائي,electrician,إلكتريشن
-en,en_0681,2,n,world,jobs_sports,سباك,plumber,بلامر
-en,en_0682,2,n,world,jobs_sports,مدرب رياضي,coach,كوتش
-en,en_0683,2,n,world,jobs_sports,كرة طائرة,volleyball,فوليبول
-en,en_0684,2,n,world,jobs_sports,تنس,tennis,تينيس
-en,en_0685,2,n,world,jobs_sports,ركوب الدراجات,cycling,سايكلينغ
-en,en_0686,2,n,world,jobs_sports,تسلق الجبال,hiking,هايكينغ
-en,en_0687,3,n,world,jobs_sports,صيدلي,pharmacist,فارماسيست
-en,en_0688,3,n,world,jobs_sports,مترجم,translator,ترانسليتور
-en,en_0689,3,n,world,jobs_sports,رماية بالقوس,archery,آرتشري
-en,en_0690,3,n,world,jobs_sports,ميدالية,medal,ميدال
-en,en_0691,1,n,world,materials_shop,خشب,wood,وود
-en,en_0692,1,n,world,materials_shop,معدن,metal,ميتال
-en,en_0693,1,n,world,materials_shop,بلاستيك,plastic,بلاستيك
-en,en_0694,1,n,world,materials_shop,حجر,stone,ستون
-en,en_0695,1,n,world,materials_shop,قطن,cotton,كوتون
-en,en_0696,1,n,world,materials_shop,صوف,wool,وول
-en,en_0697,1,n,world,materials_shop,جلد طبيعي,leather,ليذر
-en,en_0698,1,n,world,materials_shop,سعر,price,برايس
-en,en_0699,1,n,world,materials_shop,نقود,money,ماني
-en,en_0700,1,n,world,materials_shop,صندوق,box,بوكس
-en,en_0701,1,n,world,materials_shop,وزن,weight,ويت
-en,en_0702,1,n,world,materials_shop,حجم,size,سايز
-en,en_0703,1,n,world,materials_shop,طول,length,لينغث
-en,en_0704,1,n,world,materials_shop,متر,meter,ميتر
-en,en_0705,1,n,world,materials_shop,كيلوغرام,kilogram,كيلوغرام
-en,en_0706,2,n,world,materials_shop,حرير,silk,سيلك
-en,en_0707,2,n,world,materials_shop,مطاط,rubber,رابر
-en,en_0708,2,n,world,materials_shop,فولاذ,steel,ستيل
-en,en_0709,2,n,world,materials_shop,نحاس,copper,كوبر
-en,en_0710,2,n,world,materials_shop,طين,clay,كلاي
-en,en_0711,2,n,world,materials_shop,رمل,sand,ساند
-en,en_0712,2,n,world,materials_shop,إيصال شراء,receipt,ريسيت
-en,en_0713,2,n,world,materials_shop,خصم سعر,discount,ديسكاونت
-en,en_0714,2,n,world,materials_shop,زبون,customer,كاستومر
-en,en_0715,2,n,world,materials_shop,بائع,seller,سيلر
-en,en_0716,2,n,world,materials_shop,جودة,quality,كواليتي
-en,en_0717,3,n,world,materials_shop,ألمنيوم,aluminum,ألومينوم
-en,en_0718,3,n,world,materials_shop,رخام,marble,ماربل
-en,en_0719,3,n,world,materials_shop,ضمان منتج,warranty,وارانتي
-en,en_0720,3,n,world,materials_shop,فاتورة,invoice,إنفويس
-es,es_0001,1,adj,home,colors,أحمر,rojo,روخو
-es,es_0002,1,adj,home,colors,أزرق,azul,أثول
-es,es_0003,1,adj,home,colors,أخضر,verde,بيردي
-es,es_0004,1,adj,home,colors,أصفر,amarillo,أمارييو
-es,es_0005,1,adj,home,colors,أبيض,blanco,بلانكو
-es,es_0006,1,adj,home,colors,أسود,negro,نيغرو
-es,es_0007,1,adj,home,colors,برتقالي,naranja,نارانخا
-es,es_0008,1,adj,home,colors,وردي,rosa,روسا
-es,es_0009,1,adj,home,colors,بنفسجي,morado,مورادو
-es,es_0010,1,adj,home,colors,بني,marrón,مارون
-es,es_0011,1,adj,home,colors,رمادي,gris,غريس
-es,es_0012,1,adj,home,colors,ذهبي,dorado,دورادو
-es,es_0013,1,adj,home,colors,فضي,plateado,بلاتيدو
-es,es_0014,2,adj,home,colors,بيج,beis,بيس
-es,es_0015,2,adj,home,colors,كحلي,azul marino,أثول مارينو
-es,es_0016,2,adj,home,colors,تركوازي,turquesa,توركيسا
-es,es_0017,2,adj,home,colors,زيتوني,verde oliva,بيردي أوليبا
-es,es_0018,2,adj,home,colors,عنابي,granate,غرانيتي
-es,es_0019,2,adj,home,colors,سماوي,celeste,ثيليستي
-es,es_0020,2,adj,home,colors,فاتح,claro,كلارو
-es,es_0021,2,adj,home,colors,داكن,oscuro,أوسكورو
-es,es_0022,3,adj,home,colors,قرمزي,carmesí,كارميسي
-es,es_0023,3,adj,home,colors,زمردي,esmeralda,إيسميرالدا
-es,es_0024,3,adj,home,colors,عاجي,marfil,مارفيل
-es,es_0025,3,adj,home,colors,نيلي,añil,أنييل
-es,es_0026,1,n,home,kitchen,مطبخ,la cocina,لا كوثينا
-es,es_0027,1,n,home,kitchen,طبق,el plato,إل بلاتو
-es,es_0028,1,n,home,kitchen,كوب,la taza,لا تاثا
-es,es_0029,1,n,home,kitchen,كأس زجاجي,el vaso,إل باسو
-es,es_0030,1,n,home,kitchen,ملعقة,la cuchara,لا كوتشارا
-es,es_0031,1,n,home,kitchen,شوكة,el tenedor,إل تينيدور
-es,es_0032,1,n,home,kitchen,سكين طعام,el cuchillo de mesa,إل كوتشييو دي ميسا
-es,es_0033,1,n,home,kitchen,وعاء عميق,el cuenco,إل كوينكو
-es,es_0034,1,n,home,kitchen,قدر طبخ,la olla,لا أويا
-es,es_0035,1,n,home,kitchen,مقلاة,la sartén,لا سارتين
-es,es_0036,1,n,home,kitchen,إبريق شاي,la tetera,لا تيتيرا
-es,es_0037,1,n,home,kitchen,فنجان كبير,el tazón,إل تاثون
-es,es_0038,1,n,home,kitchen,صينية,la bandeja,لا بانديخا
-es,es_0039,1,n,home,kitchen,حوض المطبخ,el fregadero,إل فريغاديرو
-es,es_0040,1,n,home,kitchen,صنبور,el grifo,إل غريفو
-es,es_0041,2,n,home,kitchen,لوح تقطيع,la tabla de cortar,لا تابلا دي كورتار
-es,es_0042,2,n,home,kitchen,مصفاة,el colador,إل كولادور
-es,es_0043,2,n,home,kitchen,مبشرة,el rallador,إل رايادور
-es,es_0044,2,n,home,kitchen,مغرفة,el cucharón,إل كوتشارون
-es,es_0045,2,n,home,kitchen,ملعقة تقليب,la espátula,لا إسباتولا
-es,es_0046,2,n,home,kitchen,مقشرة,el pelador,إل بيلادور
-es,es_0047,2,n,home,kitchen,مئزر مطبخ,el delantal,إل ديلانتال
-es,es_0048,2,n,home,kitchen,منديل طعام,la servilleta,لا سيربييتا
-es,es_0049,2,n,home,kitchen,إبريق ماء,la jarra,لا خارا
-es,es_0050,2,n,home,kitchen,غطاء القدر,la tapa,لا تابا
-es,es_0051,2,n,home,kitchen,خزانة مطبخ,la alacena,لا ألاثينا
-es,es_0052,3,n,home,kitchen,خفاقة يدوية,el batidor,إل باتيدور
-es,es_0053,3,n,home,kitchen,شوبك عجين,el rodillo,إل رودييو
-es,es_0054,3,n,home,kitchen,مصفاة معكرونة,el escurridor,إل إسكوريدور
-es,es_0055,3,n,home,kitchen,ملاقط طعام,las pinzas de cocina,لاس بينثاس دي كوثينا
-es,es_0056,3,n,home,kitchen,فتاحة علب,el abrelatas,إل أبريلاتاس
-es,es_0057,3,n,home,kitchen,مخزن المؤن,la despensa,لا ديسبينسا
-es,es_0058,1,n,home,bathroom,حمام,el baño,إل بانيو
-es,es_0059,1,n,home,bathroom,صابون,el jabón,إل خابون
-es,es_0060,1,n,home,bathroom,منشفة,la toalla,لا توايا
-es,es_0061,1,n,home,bathroom,فرشاة أسنان,el cepillo de dientes,إل ثيبييو دي ديينتيس
-es,es_0062,1,n,home,bathroom,معجون أسنان,la pasta de dientes,لا باستا دي ديينتيس
-es,es_0063,1,n,home,bathroom,شامبو,el champú,إل تشامبو
-es,es_0064,1,n,home,bathroom,مرآة,el espejo,إل إسبيخو
-es,es_0065,1,n,home,bathroom,دش استحمام,la ducha,لا دوتشا
-es,es_0066,1,n,home,bathroom,مشط,el peine,إل بيني
-es,es_0067,1,n,home,bathroom,فرشاة شعر,el cepillo de pelo,إل ثيبييو دي بيلو
-es,es_0068,1,n,home,bathroom,إسفنجة,la esponja,لا إسبونخا
-es,es_0069,2,n,home,bathroom,حوض استحمام,la bañera,لا بانييرا
-es,es_0070,2,n,home,bathroom,مناديل ورقية,el pañuelo de papel,إل بانيويلو دي بابيل
-es,es_0071,2,n,home,bathroom,بلسم شعر,el acondicionador,إل أكونديثيونادور
-es,es_0072,2,n,home,bathroom,رداء استحمام,la bata de baño,لا باتا دي بانيو
-es,es_0073,2,n,home,bathroom,سجادة حمام,la alfombrilla de baño,لا ألفومبرييا دي بانيو
-es,es_0074,2,n,home,bathroom,رف مناشف,el toallero,إل تواييرو
-es,es_0075,2,n,home,bathroom,ستارة الدش,la cortina de ducha,لا كورتينا دي دوتشا
-es,es_0076,3,n,home,bathroom,مغسلة يدين,el lavabo,إل لابابو
-es,es_0077,3,n,home,bathroom,خيط أسنان,el hilo dental,إل إيلو دينتال
-es,es_0078,3,n,home,bathroom,غسول فم,el enjuague bucal,إل إنخواغي بوكال
-es,es_0079,3,n,home,bathroom,مصرف ماء,el desagüe,إل ديساغوي
-es,es_0080,1,n,home,bedroom,غرفة نوم,el dormitorio,إل دورميتوريو
-es,es_0081,1,n,home,bedroom,سرير,la cama,لا كاما
-es,es_0082,1,n,home,bedroom,وسادة,la almohada,لا ألموادا
-es,es_0083,1,n,home,bedroom,بطانية,la manta,لا مانتا
-es,es_0084,1,n,home,bedroom,ملاءة سرير,la sábana,لا سابانا
-es,es_0085,1,n,home,bedroom,خزانة ملابس,el armario,إل أرماريو
-es,es_0086,1,n,home,bedroom,منبه,el despertador,إل ديسبيرتادور
-es,es_0087,1,n,home,bedroom,مصباح طاولة,la lámpara,لا لامبارا
-es,es_0088,1,n,home,bedroom,علاقة ملابس,la percha,لا بيرتشا
-es,es_0089,2,n,home,bedroom,مرتبة سرير,el colchón,إل كولتشون
-es,es_0090,2,n,home,bedroom,لحاف,la colcha,لا كولتشه
-es,es_0091,2,n,home,bedroom,غطاء وسادة,la funda de almohada,لا فوندا دي ألموادا
-es,es_0092,2,n,home,bedroom,طاولة جانبية,la mesita de noche,لا ميسيتا دي نوتشي
-es,es_0093,2,n,home,bedroom,خزانة أدراج,la cómoda,لا كومودا
-es,es_0094,2,n,home,bedroom,درج,el cajón,إل كاخون
-es,es_0095,2,n,home,bedroom,سرير بطابقين,la litera,لا ليتيرا
-es,es_0096,2,n,home,bedroom,مهد طفل,la cuna,لا كونا
-es,es_0097,3,n,home,bedroom,لحاف محشو,el edredón,إل إيدريدون
-es,es_0098,3,n,home,bedroom,مفرش سرير,el cubrecama,إل كوبريكاما
-es,es_0099,3,n,home,bedroom,لوح رأس السرير,el cabecero,إل كابيثيرو
-es,es_0100,3,n,home,bedroom,طاولة زينة,el tocador,إل توكادور
-es,es_0101,3,n,home,bedroom,ستائر معتمة,las cortinas opacas,لاس كورتيناس أوباكاس
-es,es_0102,1,n,home,living,غرفة معيشة,la sala de estar,لا سالا دي إستار
-es,es_0103,1,n,home,living,أريكة,el sofá,إل سوفا
-es,es_0104,1,n,home,living,كرسي,la silla,لا سييا
-es,es_0105,1,n,home,living,طاولة,la mesa,لا ميسا
-es,es_0106,1,n,home,living,سجادة,la alfombra,لا ألفومبرا
-es,es_0107,1,n,home,living,ستارة,la cortina,لا كورتينا
-es,es_0108,1,n,home,living,باب,la puerta,لا بويرتا
-es,es_0109,1,n,home,living,نافذة,la ventana,لا بينتانا
-es,es_0110,1,n,home,living,جدار,la pared,لا باريد
-es,es_0111,1,n,home,living,أرضية,el suelo,إل سويلو
-es,es_0112,1,n,home,living,سقف,el techo,إل تيتشو
-es,es_0113,1,n,home,living,رف,el estante,إل إستانتي
-es,es_0114,1,n,home,living,ساعة حائط,el reloj de pared,إل ريلوخ دي باريد
-es,es_0115,1,n,home,living,مفتاح,la llave,لا يابي
-es,es_0116,2,n,home,living,كرسي بذراعين,el sillón,إل سييون
-es,es_0117,2,n,home,living,طاولة قهوة,la mesa de centro,لا ميسا دي ثينترو
-es,es_0118,2,n,home,living,مكتبة كتب,la estantería,لا إستانتيريا
-es,es_0119,2,n,home,living,بساط صغير,el tapete,إل تابيتي
-es,es_0120,2,n,home,living,وسادة أريكة,el cojín,إل كوخين
-es,es_0121,2,n,home,living,ممر,el pasillo,إل باسييو
-es,es_0122,2,n,home,living,درج المنزل,las escaleras,لاس إسكاليراس
-es,es_0123,2,n,home,living,شرفة,el balcón,إل بالكون
-es,es_0124,2,n,home,living,مقبض الباب,el picaporte,إل بيكابورتي
-es,es_0125,2,n,home,living,قفل,la cerradura,لا ثيرادورا
-es,es_0126,3,n,home,living,ثريا,la lámpara de araña,لا لامبارا دي أرانيا
-es,es_0127,3,n,home,living,مسند قدمين,el reposapiés,إل ريبوسابييس
-es,es_0128,3,n,home,living,ستائر شرائح,las persianas,لاس بيرسياناس
-es,es_0129,1,n,home,appliances,ثلاجة,el refrigerador,إل ريفريخيرادور
-es,es_0130,1,n,home,appliances,فرن,el horno,إل أورنو
-es,es_0131,1,n,home,appliances,موقد,la estufa,لا إستوفا
-es,es_0132,1,n,home,appliances,غسالة ملابس,la lavadora,لا لابادورا
-es,es_0133,1,n,home,appliances,مروحة,el ventilador,إل بينتيلادور
-es,es_0134,1,n,home,appliances,مكيف هواء,el aire acondicionado,إل أيري أكونديثيونادو
-es,es_0135,1,n,home,appliances,مكواة,la plancha,لا بلانتشا
-es,es_0136,1,n,home,appliances,غلاية كهربائية,el hervidor eléctrico,إل إيربيدور إيليكتريكو
-es,es_0137,1,n,home,appliances,تلفاز,el televisor,إل تيليبيسور
-es,es_0138,1,n,home,appliances,مصباح كهربائي,la bombilla,لا بومبييا
-es,es_0139,2,n,home,appliances,ميكروويف,el microondas,إل ميكروونداس
-es,es_0140,2,n,home,appliances,خلاط,la licuadora,لا ليكوادورا
-es,es_0141,2,n,home,appliances,محمصة خبز,la tostadora,لا توستادورا
-es,es_0142,2,n,home,appliances,مكنسة كهربائية,la aspiradora,لا أسبيرادورا
-es,es_0143,2,n,home,appliances,غسالة أطباق,el lavavajillas,إل لاباباخيياس
-es,es_0144,2,n,home,appliances,مجمد,el congelador,إل كونخيلادور
-es,es_0145,2,n,home,appliances,مدفأة,el calefactor,إل كاليفاكتور
-es,es_0146,2,n,home,appliances,مجفف شعر,el secador de pelo,إل سيكادور دي بيلو
-es,es_0147,2,n,home,appliances,مفتاح كهرباء,el interruptor,إل إينتيروبتور
-es,es_0148,2,n,home,appliances,مقبس كهرباء,el enchufe,إل إنتشوفي
-es,es_0149,2,n,home,appliances,سلك كهرباء,el cable eléctrico,إل كابلي إيليكتريكو
-es,es_0150,3,n,home,appliances,مجفف ملابس,la secadora,لا سيكادورا
-es,es_0151,3,n,home,appliances,محضر طعام,el procesador de alimentos,إل بروثيسادور دي أليمينتوس
-es,es_0152,3,n,home,appliances,منقي هواء,el purificador de aire,إل بوريفيكادور دي أيري
-es,es_0153,3,n,home,appliances,مرطب هواء,el humidificador,إل أوميديفيكادور
-es,es_0154,3,n,home,appliances,منظم حرارة,el termostato,إل تيرموستاتو
-es,es_0155,1,n,home,garden_clean,حديقة,el jardín,إل خاردين
-es,es_0156,1,n,home,garden_clean,مكنسة يدوية,la escoba,لا إسكوبا
-es,es_0157,1,n,home,garden_clean,دلو,el cubo,إل كوبو
-es,es_0158,1,n,home,garden_clean,سلة مهملات,el cubo de basura,إل كوبو دي باسورا
-es,es_0159,1,n,home,garden_clean,عشب,el césped,إل ثيسبيد
-es,es_0160,1,n,home,garden_clean,زهرة,la flor,لا فلور
-es,es_0161,1,n,home,garden_clean,شجرة,el árbol,إل أربول
-es,es_0162,1,n,home,garden_clean,سياج,la valla,لا بايا
-es,es_0163,1,n,home,garden_clean,بوابة,el portón,إل بورتون
-es,es_0164,1,n,home,garden_clean,تربة,la tierra,لا تييرا
-es,es_0165,2,n,home,garden_clean,ممسحة أرضية,la fregona,لا فريغونا
-es,es_0166,2,n,home,garden_clean,مجرود غبار,el recogedor,إل ريكوخيدور
-es,es_0167,2,n,home,garden_clean,منظف غسيل,el detergente,إل ديتيرخينتي
-es,es_0168,2,n,home,garden_clean,خرطوم ماء,la manguera,لا مانغيرا
-es,es_0169,2,n,home,garden_clean,مرشة ماء,la regadera,لا ريغاديرا
-es,es_0170,2,n,home,garden_clean,أصيص نبات,la maceta,لا ماثيتا
-es,es_0171,2,n,home,garden_clean,مجرفة,la pala,لا بالا
-es,es_0172,2,n,home,garden_clean,مقعد حديقة,el asiento de jardín,إل أسيينتو دي خاردين
-es,es_0173,2,n,home,garden_clean,منفضة غبار,el plumero,إل بلوميرو
-es,es_0174,2,n,home,garden_clean,سلة غسيل,la cesta de ropa,لا ثيستا دي روبا
-es,es_0175,2,n,home,garden_clean,مشبك غسيل,la pinza de ropa,لا بينثا دي روبا
-es,es_0176,3,n,home,garden_clean,جزازة عشب,el cortacésped,إل كورتاثيسبيد
-es,es_0177,3,n,home,garden_clean,مشط حديقة,el rastrillo,إل راسترييو
-es,es_0178,3,n,home,garden_clean,عربة يدوية,la carretilla,لا كاريتييا
-es,es_0179,3,n,home,garden_clean,سماد طبيعي,el abono natural,إل أبونو ناتورال
-es,es_0180,3,n,home,garden_clean,مقص تقليم,las tijeras de podar,لاس تيخيراس دي بودار
-es,es_0181,1,n,life,produce,تفاحة,la manzana,لا مانثانا
-es,es_0182,1,n,life,produce,موزة,el plátano,إل بلاتانو
-es,es_0183,1,n,life,produce,عنب,las uvas,لاس أوباس
-es,es_0184,1,n,life,produce,بطيخ,la sandía,لا سانديا
-es,es_0185,1,n,life,produce,فراولة,la fresa,لا فريسا
-es,es_0186,1,n,life,produce,ليمون,el limón,إل ليمون
-es,es_0187,1,n,life,produce,طماطم,el tomate,إل توماتي
-es,es_0188,1,n,life,produce,بطاطس,la patata,لا باتاتا
-es,es_0189,1,n,life,produce,جزر,la zanahoria,لا ثاناوريا
-es,es_0190,1,n,life,produce,بصل,la cebolla,لا ثيبويا
-es,es_0191,1,n,life,produce,خيار,el pepino,إل بيبينو
-es,es_0192,1,n,life,produce,ثوم,el ajo,إل أخو
-es,es_0193,1,n,life,produce,خس,la lechuga,لا ليتشوغا
-es,es_0194,1,n,life,produce,ذرة,el maíz,إل مايث
-es,es_0195,1,n,life,produce,كمثرى,la pera,لا بيرا
-es,es_0196,1,n,life,produce,خوخ,el melocotón,إل ميلوكوتون
-es,es_0197,2,n,life,produce,مانجو,el mango,إل مانغو
-es,es_0198,2,n,life,produce,أناناس,la piña,لا بينيا
-es,es_0199,2,n,life,produce,كرز,la cereza,لا ثيريثا
-es,es_0200,2,n,life,produce,مشمش,el albaricoque,إل ألباريكوكي
-es,es_0201,2,n,life,produce,تين,el higo,إل إيغو
-es,es_0202,2,n,life,produce,رمان,la granada,لا غرانادا
-es,es_0203,2,n,life,produce,يوسفي,la mandarina,لا ماندارينا
-es,es_0204,2,n,life,produce,فلفل حلو,el pimiento,إل بيمينتو
-es,es_0205,2,n,life,produce,سبانخ,las espinacas,لاس إسبيناكاس
-es,es_0206,2,n,life,produce,ملفوف,el repollo,إل ريبويو
-es,es_0207,2,n,life,produce,باذنجان,la berenjena,لا بيرينخينا
-es,es_0208,2,n,life,produce,كوسا,el calabacín,إل كالاباثين
-es,es_0209,3,n,life,produce,بروكلي,el brócoli,إل بروكولي
-es,es_0210,3,n,life,produce,قرنبيط,la coliflor,لا كوليفلور
-es,es_0211,3,n,life,produce,فجل,el rábano,إل رابانو
-es,es_0212,3,n,life,produce,كرفس,el apio,إل أبيو
-es,es_0213,1,n,life,food_drink,ماء,el agua,إل أغوا
-es,es_0214,1,n,life,food_drink,خبز,el pan,إل بان
-es,es_0215,1,n,life,food_drink,حليب,la leche,لا ليتشي
-es,es_0216,1,n,life,food_drink,جبن,el queso,إل كيسو
-es,es_0217,1,n,life,food_drink,بيضة,el huevo,إل ويبو
-es,es_0218,1,n,life,food_drink,زبدة,la mantequilla,لا مانتيكييا
-es,es_0219,1,n,life,food_drink,عسل,la miel,لا مييل
-es,es_0220,1,n,life,food_drink,شاي,el té,إل تي
-es,es_0221,1,n,life,food_drink,قهوة,el café,إل كافي
-es,es_0222,1,n,life,food_drink,عصير,el jugo,إل خوغو
-es,es_0223,1,n,life,food_drink,دجاج,el pollo,إل بويو
-es,es_0224,1,n,life,food_drink,سمك,el pescado,إل بيسكادو
-es,es_0225,1,n,life,food_drink,لحم بقر,la carne de res,لا كارني دي ريس
-es,es_0226,1,n,life,food_drink,حساء,la sopa,لا سوبا
-es,es_0227,1,n,life,food_drink,سلطة,la ensalada,لا إنسالادا
-es,es_0228,1,n,life,food_drink,كعكة,el pastel,إل باستيل
-es,es_0229,2,n,life,food_drink,زبادي,el yogur,إل يوغور
-es,es_0230,2,n,life,food_drink,مربى,la mermelada,لا ميرميلادا
-es,es_0231,2,n,life,food_drink,معكرونة,la pasta,لا باستا
-es,es_0232,2,n,life,food_drink,شطيرة,el sándwich,إل ساندويتش
-es,es_0233,2,n,life,food_drink,بسكويت,la galleta,لا غاييتا
-es,es_0234,2,n,life,food_drink,مثلجات,el helado,إل إيلادو
-es,es_0235,2,n,life,food_drink,لحم ضأن,el cordero,إل كورديرو
-es,es_0236,2,n,life,food_drink,فطيرة,la empanada,لا إمبانادا
-es,es_0237,2,n,life,food_drink,فطور,el desayuno,إل ديسايونو
-es,es_0238,2,n,life,food_drink,غداء,el almuerzo,إل ألمويرثو
-es,es_0239,2,n,life,food_drink,عشاء,la cena,لا ثينا
-es,es_0240,3,n,life,food_drink,وجبة خفيفة,la merienda,لا ميرييندا
-es,es_0241,3,n,life,food_drink,حساء مرق,el caldo,إل كالدو
-es,es_0242,3,n,life,food_drink,عجينة,la masa,لا ماسا
-es,es_0243,1,n,life,spices_grains,أرز,el arroz,إل أروث
-es,es_0244,1,n,life,spices_grains,ملح,la sal,لا سال
-es,es_0245,1,n,life,spices_grains,سكر,el azúcar,إل أثوكار
-es,es_0246,1,n,life,spices_grains,دقيق,la harina,لا أرينا
-es,es_0247,1,n,life,spices_grains,فلفل أسود,la pimienta negra,لا بيميينتا نيغرا
-es,es_0248,1,n,life,spices_grains,قمح,el trigo,إل تريغو
-es,es_0249,1,n,life,spices_grains,فاصوليا,los frijoles,لوس فريخوليس
-es,es_0250,2,n,life,spices_grains,عدس,las lentejas,لاس لينتيخاس
-es,es_0251,2,n,life,spices_grains,حمص,los garbanzos,لوس غاربانثوس
-es,es_0252,2,n,life,spices_grains,شوفان,la avena,لا أبينا
-es,es_0253,2,n,life,spices_grains,شعير,la cebada,لا ثيبادا
-es,es_0254,2,n,life,spices_grains,قرفة,la canela,لا كانيلا
-es,es_0255,2,n,life,spices_grains,كمون,el comino,إل كومينو
-es,es_0256,2,n,life,spices_grains,نعناع,la menta,لا مينتا
-es,es_0257,2,n,life,spices_grains,زعتر,el tomillo,إل تومييو
-es,es_0258,2,n,life,spices_grains,زنجبيل,el jengibre,إل خينخيبري
-es,es_0259,2,n,life,spices_grains,سمسم,el sésamo,إل سيسامو
-es,es_0260,2,n,life,spices_grains,لوز,la almendra,لا ألميندرا
-es,es_0261,2,n,life,spices_grains,جوز,la nuez,لا نويث
-es,es_0262,3,n,life,spices_grains,كركم,la cúrcuma,لا كوركوما
-es,es_0263,3,n,life,spices_grains,هيل,el cardamomo,إل كاردامومو
-es,es_0264,3,n,life,spices_grains,قرنفل,el clavo de olor,إل كلابو دي أولور
-es,es_0265,3,n,life,spices_grains,كزبرة,el cilantro,إل ثيلانترو
-es,es_0266,3,n,life,spices_grains,بقدونس,el perejil,إل بيريخيل
-es,es_0267,1,n,life,clothing,قميص,la camisa,لا كاميسا
-es,es_0268,1,n,life,clothing,بنطال,los pantalones,لوس بانتالونيس
-es,es_0269,1,n,life,clothing,حذاء,los zapatos,لوس ثاباتوس
-es,es_0270,1,n,life,clothing,جورب,el calcetín,إل كالثيتين
-es,es_0271,1,n,life,clothing,معطف,el abrigo,إل أبريغو
-es,es_0272,1,n,life,clothing,سترة,la chaqueta,لا تشاكيتا
-es,es_0273,1,n,life,clothing,قبعة,el sombrero,إل سومبريرو
-es,es_0274,1,n,life,clothing,فستان,el vestido,إل بيستيدو
-es,es_0275,1,n,life,clothing,تنورة,la falda,لا فالدا
-es,es_0276,1,n,life,clothing,حزام,el cinturón,إل ثينتورون
-es,es_0277,1,n,life,clothing,حقيبة,el bolso,إل بولسو
-es,es_0278,1,n,life,clothing,نظارات,las gafas,لاس غافاس
-es,es_0279,2,n,life,clothing,كنزة صوفية,el suéter,إل سوئيتير
-es,es_0280,2,n,life,clothing,وشاح,la bufanda,لا بوفاندا
-es,es_0281,2,n,life,clothing,قفازات,los guantes,لوس غوانتيس
-es,es_0282,2,n,life,clothing,حذاء رياضي,las zapatillas deportivas,لاس ثاباتياس ديبورتيباس
-es,es_0283,2,n,life,clothing,حذاء طويل,las botas,لاس بوتاس
-es,es_0284,2,n,life,clothing,صندل,las sandalias,لاس ساندالياس
-es,es_0285,2,n,life,clothing,خف منزلي,las zapatillas de casa,لاس ثاباتياس دي كاسا
-es,es_0286,2,n,life,clothing,بدلة رسمية,el traje,إل تراخي
-es,es_0287,2,n,life,clothing,ربطة عنق,la corbata,لا كورباتا
-es,es_0288,2,n,life,clothing,ملابس نوم,el pijama,إل بيخاما
-es,es_0289,2,n,life,clothing,جيب,el bolsillo,إل بوسييو
-es,es_0290,2,n,life,clothing,زر,el botón,إل بوتون
-es,es_0291,3,n,life,clothing,سحاب,la cremallera,لا كريماييرا
-es,es_0292,3,n,life,clothing,ياقة,el cuello,إل كوييو
-es,es_0293,3,n,life,clothing,كم القميص,la manga,لا مانغا
-es,es_0294,3,n,life,clothing,مظلة مطر,el paraguas,إل باراغواس
-es,es_0295,1,n,life,body_health,رأس,la cabeza,لا كابيثا
-es,es_0296,1,n,life,body_health,وجه,la cara,لا كارا
-es,es_0297,1,n,life,body_health,عين,el ojo,إل أوخو
-es,es_0298,1,n,life,body_health,أذن,la oreja,لا أوريخا
-es,es_0299,1,n,life,body_health,أنف,la nariz,لا ناريث
-es,es_0300,1,n,life,body_health,فم,la boca,لا بوكا
-es,es_0301,1,n,life,body_health,سن,el diente,إل ديينتي
-es,es_0302,1,n,life,body_health,شعر,el cabello,إل كابيييو
-es,es_0303,1,n,life,body_health,يد,la mano,لا مانو
-es,es_0304,1,n,life,body_health,إصبع,el dedo,إل ديدو
-es,es_0305,1,n,life,body_health,ذراع,el brazo,إل براثو
-es,es_0306,1,n,life,body_health,ساق,la pierna,لا بييرنا
-es,es_0307,1,n,life,body_health,قدم,el pie,إل بيي
-es,es_0308,1,n,life,body_health,قلب,el corazón,إل كوراثون
-es,es_0309,1,n,life,body_health,صحة,la salud,لا سالود
-es,es_0310,1,n,life,body_health,دواء,la medicina,لا ميديثينا
-es,es_0311,2,n,life,body_health,رقبة,el cuello de cuerpo,إل كوييو
-es,es_0312,2,n,life,body_health,كتف,el hombro,إل أومبرو
-es,es_0313,2,n,life,body_health,ظهر,la espalda,لا إسبالدا
-es,es_0314,2,n,life,body_health,ركبة,la rodilla,لا رودييا
-es,es_0315,2,n,life,body_health,معدة,el estómago,إل إستوماغو
-es,es_0316,2,n,life,body_health,لسان,la lengua,لا لينغوا
-es,es_0317,2,n,life,body_health,جبين,la frente,لا فرينتي
-es,es_0318,2,n,life,body_health,كوع,el codo,إل كودو
-es,es_0319,2,n,life,body_health,معصم,la muñeca,لا مونيكا
-es,es_0320,2,n,life,body_health,كاحل,el tobillo,إل توبييو
-es,es_0321,2,n,life,body_health,حمى,la fiebre,لا فييبري
-es,es_0322,2,n,life,body_health,سعال,la tos,لا توس
-es,es_0323,2,n,life,body_health,صداع,el dolor de cabeza,إل دولور دي كابيثا
-es,es_0324,3,n,life,body_health,ضمادة,la venda,لا بيندا
-es,es_0325,3,n,life,body_health,فيتامين,la vitamina,لا بيتامينا
-es,es_0326,3,n,life,body_health,مناعة,la inmunidad,لا إينمونيداد
-es,es_0327,1,n,life,family_traits,عائلة,la familia,لا فاميليا
-es,es_0328,1,n,life,family_traits,أب,el padre,إل بادري
-es,es_0329,1,n,life,family_traits,أم,la madre,لا مادري
-es,es_0330,1,n,life,family_traits,أخ,el hermano,إل إرمانو
-es,es_0331,1,n,life,family_traits,أخت,la hermana,لا إرمانا
-es,es_0332,1,n,life,family_traits,ابن,el hijo,إل إيخو
-es,es_0333,1,n,life,family_traits,ابنة,la hija,لا إيخا
-es,es_0334,1,n,life,family_traits,جد,el abuelo,إل أبويلو
-es,es_0335,1,n,life,family_traits,جدة,la abuela,لا أبويلا
-es,es_0336,1,n,life,family_traits,صديق,el amigo,إل أميغو
-es,es_0337,1,n,life,family_traits,طفل,el niño,إل نينيو
-es,es_0338,1,adj,life,family_traits,سعيد,feliz,فيليث
-es,es_0339,1,adj,life,family_traits,لطيف,amable,أمامبلي
-es,es_0340,1,adj,life,family_traits,قوي,fuerte,فويرتي
-es,es_0341,1,adj,life,family_traits,ذكي,inteligente,إنتيليخينتي
-es,es_0342,1,adj,life,family_traits,هادئ,tranquilo,ترانكيلو
-es,es_0343,2,n,life,family_traits,عم أو خال,el tío,إل تيو
-es,es_0344,2,n,life,family_traits,عمة أو خالة,la tía,لا تيا
-es,es_0345,2,n,life,family_traits,ابن العم,el primo,إل بريمو
-es,es_0346,2,n,life,family_traits,جار,el vecino,إل بيثينو
-es,es_0347,2,adj,life,family_traits,صادق,honesto,أونيستو
-es,es_0348,2,adj,life,family_traits,شجاع,valiente,باليينتي
-es,es_0349,2,adj,life,family_traits,صبور,paciente,باثيينتي
-es,es_0350,2,adj,life,family_traits,مهذب,educado,إدوكادو
-es,es_0351,2,adj,life,family_traits,نشيط,activo,أكتيبو
-es,es_0352,2,adj,life,family_traits,متعاون,colaborador,كولابورادور
-es,es_0353,2,adj,life,family_traits,ممتن,agradecido,أغراديثيدو
-es,es_0354,2,adj,life,family_traits,متفائل,optimista,أوبتيميستا
-es,es_0355,3,adj,life,family_traits,كريم,generoso,خينيروسو
-es,es_0356,3,adj,life,family_traits,متواضع,humilde,أوميلدي
-es,es_0357,3,adj,life,family_traits,حكيم,sabio,سابيو
-es,es_0358,3,adj,life,family_traits,مسؤول,responsable,ريسبونسابلي
-es,es_0359,3,adj,life,family_traits,فضولي للعلم,curioso,كوريوسو
-es,es_0360,3,adj,life,family_traits,مبدع,creativo,كرياتيبو
-es,es_0361,1,n,study,school,مدرسة,la escuela,لا إسكويلا
-es,es_0362,1,n,study,school,كتاب,el libro,إل ليبرو
-es,es_0363,1,n,study,school,دفتر,el cuaderno,إل كواديرنو
-es,es_0364,1,n,study,school,قلم حبر,el bolígrafo,إل بوليغرافو
-es,es_0365,1,n,study,school,قلم رصاص,el lápiz,إل لابيث
-es,es_0366,1,n,study,school,ممحاة,la goma de borrar,لا غوما دي بورار
-es,es_0367,1,n,study,school,مسطرة,la regla,لا ريغلا
-es,es_0368,1,n,study,school,حقيبة ظهر,la mochila,لا موتشيلا
-es,es_0369,1,n,study,school,فصل دراسي,el aula,إل أولا
-es,es_0370,1,n,study,school,معلم,el profesor,إل بروفيسور
-es,es_0371,1,n,study,school,طالب,el estudiante,إل إستوديانثي
-es,es_0372,1,n,study,school,درس,la lección,لا ليكثيون
-es,es_0373,1,n,study,school,واجب منزلي,la tarea,لا تاريا
-es,es_0374,1,n,study,school,امتحان,el examen,إل إكسامين
-es,es_0375,1,n,study,school,مكتبة,la biblioteca,لا بيبليوتيكا
-es,es_0376,2,n,study,school,جامعة,la universidad,لا أونيبيرسيداد
-es,es_0377,2,n,study,school,سبورة,la pizarra,لا بيثارا
-es,es_0378,2,n,study,school,مبراة,el sacapuntas,إل ساكابونتاس
-es,es_0379,2,n,study,school,مقص ورق,las tijeras,لاس تيخيراس
-es,es_0380,2,n,study,school,صمغ,el pegamento,إل بيغامنتو
-es,es_0381,2,n,study,school,قاموس,el diccionario,إل ديكثيوناريو
-es,es_0382,2,n,study,school,صفحة,la página,لا باخينا
-es,es_0383,2,n,study,school,مادة دراسية,la asignatura,لا أسيغناتورا
-es,es_0384,2,n,study,school,درجة علمية,la calificación,لا كاليفيكاثيون
-es,es_0385,2,n,study,school,شهادة,el certificado,إل ثيرتيفيكادو
-es,es_0386,2,n,study,school,مختبر,el laboratorio,إل لابوراتوريو
-es,es_0387,3,n,study,school,منهج دراسي,el programa de estudios,إل بروغراما دي إستوديوس
-es,es_0388,3,n,study,school,محاضرة,la conferencia,لا كونفيرينثيا
-es,es_0389,3,n,study,school,بحث علمي,la investigación,لا إينبيستيغاثيون
-es,es_0390,3,n,study,school,تخرج,la graduación,لا غرادواثيون
-es,es_0391,1,n,study,office_tech,حاسوب,la computadora,لا كومبوتادورا
-es,es_0392,1,n,study,office_tech,هاتف,el teléfono,إل تيليفونو
-es,es_0393,1,n,study,office_tech,شاشة,la pantalla,لا بانتايا
-es,es_0394,1,n,study,office_tech,لوحة مفاتيح,el teclado,إل تيكلادو
-es,es_0395,1,n,study,office_tech,فأرة حاسوب,el ratón,إل راتُون
-es,es_0396,1,n,study,office_tech,إنترنت,el internet,إل إنترنت
-es,es_0397,1,n,study,office_tech,مكتب,el escritorio,إل إسكريتوريو
-es,es_0398,1,n,study,office_tech,ورقة,el papel,إل بابيل
-es,es_0399,1,n,study,office_tech,ملف,el archivo,إل أرتشيبو
-es,es_0400,1,n,study,office_tech,رسالة,el mensaje,إل مينساخي
-es,es_0401,1,n,study,office_tech,بريد إلكتروني,el correo electrónico,إل كوريو إيليكترونيكو
-es,es_0402,1,n,study,office_tech,بطارية,la batería,لا باتيريا
-es,es_0403,1,n,study,office_tech,شاحن,el cargador,إل كارغادور
-es,es_0404,2,n,study,office_tech,حاسوب محمول,la computadora portátil,لا كومبوتادورا بورتاتيل
-es,es_0405,2,n,study,office_tech,جهاز لوحي,la tableta,لا تابليتا
-es,es_0406,2,n,study,office_tech,طابعة,la impresora,لا إمبريسورا
-es,es_0407,2,n,study,office_tech,مجلد,la carpeta,لا كاربيتا
-es,es_0408,2,n,study,office_tech,كلمة مرور,la contraseña,لا كونتراسينا
-es,es_0409,2,n,study,office_tech,موقع إلكتروني,el sitio web,إل سيتيو ويب
-es,es_0410,2,n,study,office_tech,تطبيق,la aplicación,لا أبليكاسيون
-es,es_0411,2,n,study,office_tech,سماعات رأس,los auriculares,لوس أوريكولاريس
-es,es_0412,2,n,study,office_tech,مكبر صوت,el altavoz,إل ألتابوث
-es,es_0413,2,n,study,office_tech,كاميرا,la cámara,لا كامارا
-es,es_0414,2,n,study,office_tech,دباسة,la grapadora,لا غرابادورا
-es,es_0415,2,n,study,office_tech,مشبك ورق,el sujetapapeles,إل سوخيتابابيليس
-es,es_0416,3,n,study,office_tech,برمجيات,el software,إل سوفتوير
-es,es_0417,3,n,study,office_tech,عتاد حاسوب,el hardware,إل هاردوير
-es,es_0418,3,n,study,office_tech,قاعدة بيانات,la base de datos,لا باسي دي داتوس
-es,es_0419,3,n,study,office_tech,نسخة احتياطية,la copia de seguridad,لا كوبيا دي سيغوريداد
-es,es_0420,3,n,study,office_tech,تحديث,la actualización,لا أكتواليثاثيون
-es,es_0421,1,n,study,numbers_time,صفر,cero,ثيرو
-es,es_0422,1,n,study,numbers_time,واحد,uno,أونو
-es,es_0423,1,n,study,numbers_time,عشرة,diez,دييث
-es,es_0424,1,n,study,numbers_time,مئة,cien,ثيين
-es,es_0425,1,n,study,numbers_time,ألف,mil,ميل
-es,es_0426,1,n,study,numbers_time,وقت,el tiempo,إل تييمبو
-es,es_0427,1,n,study,numbers_time,ثانية,el segundo,إل سيغوندو
-es,es_0428,1,n,study,numbers_time,دقيقة,el minuto,إل مينوتو
-es,es_0429,1,n,study,numbers_time,ساعة زمنية,la hora,لا أورا
-es,es_0430,1,n,study,numbers_time,يوم,el día,إل ديا
-es,es_0431,1,n,study,numbers_time,أسبوع,la semana,لا سيمانا
-es,es_0432,1,n,study,numbers_time,شهر,el mes,إل ميس
-es,es_0433,1,n,study,numbers_time,سنة,el año,إل أنيو
-es,es_0434,1,n,study,numbers_time,صباح,la mañana,لا مانيانا
-es,es_0435,1,n,study,numbers_time,مساء,la tarde,لا تاردي
-es,es_0436,1,n,study,numbers_time,ليل,la noche,لا نوتشي
-es,es_0437,1,adv,study,numbers_time,اليوم,hoy,أوي
-es,es_0438,1,adv,study,numbers_time,غداً,mañana,مانيانا
-es,es_0439,1,adv,study,numbers_time,أمس,ayer,أيير
-es,es_0440,2,n,study,numbers_time,ظهيرة,el mediodía,إل ميديو ديا
-es,es_0441,2,n,study,numbers_time,منتصف الليل,la medianoche,لا ميديانوتشي
-es,es_0442,2,n,study,numbers_time,تقويم,el calendario,إل كالينداريو
-es,es_0443,2,n,study,numbers_time,جدول مواعيد,el horario,إل أوراريو
-es,es_0444,2,n,study,numbers_time,فصل الربيع,la primavera,لا بريمابيرا
-es,es_0445,2,n,study,numbers_time,فصل الصيف,el verano,إل بيرنو
-es,es_0446,2,n,study,numbers_time,فصل الخريف,el otoño,إل أوتونيو
-es,es_0447,2,n,study,numbers_time,فصل الشتاء,el invierno,إل إينبييرنو
-es,es_0448,3,n,study,numbers_time,عقد زمني,la década,لا ديكادا
-es,es_0449,3,n,study,numbers_time,قرن زمني,el siglo,إل سيغلو
-es,es_0450,3,n,study,numbers_time,موعد نهائي,la fecha límite,لا فيتشا ليميتي
-es,es_0451,1,v,study,core_verbs,يقرأ,leer,ليير
-es,es_0452,1,v,study,core_verbs,يكتب,escribir,إسكريبير
-es,es_0453,1,v,study,core_verbs,يتعلم,aprender,أبريندر
-es,es_0454,1,v,study,core_verbs,يدرس,estudiar,إستوديار
-es,es_0455,1,v,study,core_verbs,يسمع,escuchar,إسكوتشار
-es,es_0456,1,v,study,core_verbs,يتحدث,hablar,أبلار
-es,es_0457,1,v,study,core_verbs,يرى,ver,بير
-es,es_0458,1,v,study,core_verbs,يذهب,ir,إير
-es,es_0459,1,v,study,core_verbs,يأتي,venir,بينير
-es,es_0460,1,v,study,core_verbs,يأكل,comer,كومير
-es,es_0461,1,v,study,core_verbs,يشرب,beber,بيبير
-es,es_0462,1,v,study,core_verbs,ينام,dormir,دورمير
-es,es_0463,1,v,study,core_verbs,يعمل,trabajar,تراباخار
-es,es_0464,1,v,study,core_verbs,يلعب,jugar,خوغار
-es,es_0465,1,v,study,core_verbs,يساعد,ayudar,أيودار
-es,es_0466,1,v,study,core_verbs,يعرف,saber,سابير
-es,es_0467,1,v,study,core_verbs,يفكر,pensar,بينسار
-es,es_0468,1,v,study,core_verbs,يفتح,abrir,أبرير
-es,es_0469,1,v,study,core_verbs,يغلق,cerrar,ثيرار
-es,es_0470,2,v,study,core_verbs,يفهم,entender,إنتيندر
-es,es_0471,2,v,study,core_verbs,يتذكر,recordar,ريكوردار
-es,es_0472,2,v,study,core_verbs,ينسى,olvidar,أولبيدار
-es,es_0473,2,v,study,core_verbs,يشرح,explicar,إكسبليكـار
-es,es_0474,2,v,study,core_verbs,يسأل,preguntar,بريغونتار
-es,es_0475,2,v,study,core_verbs,يجيب,responder,ريسبوندر
-es,es_0476,2,v,study,core_verbs,يحاول,intentar,إينتينتار
-es,es_0477,2,v,study,core_verbs,يبدأ,empezar,إمبيثار
-es,es_0478,2,v,study,core_verbs,ينهي,terminar,تيرمينار
-es,es_0479,2,v,study,core_verbs,يبني,construir,كونستروير
-es,es_0480,2,v,study,core_verbs,يختار,elegir,إيليخير
-es,es_0481,3,v,study,core_verbs,يحلل,analizar,أناليثار
-es,es_0482,3,v,study,core_verbs,يقارن,comparar,كومبارار
-es,es_0483,3,v,study,core_verbs,ينظم,organizar,أورغانيثار
-es,es_0484,3,v,study,core_verbs,يحسن,mejorar,ميخورار
-es,es_0485,3,v,study,core_verbs,يكتشف,descubrir,ديسكوبارير
-es,es_0486,1,n,study,grammar_links,أنا,yo,يو
-es,es_0487,1,n,study,grammar_links,أنت,tú,تو
-es,es_0488,1,n,study,grammar_links,نحن,nosotros,نوسوتروس
-es,es_0489,1,n,study,grammar_links,هو,él,إل
-es,es_0490,1,n,study,grammar_links,هي,ella,إيا
-es,es_0491,1,n,study,grammar_links,هم,ellos,إيوس
-es,es_0492,1,adv,study,grammar_links,هنا,aquí,أكي
-es,es_0493,1,adv,study,grammar_links,هناك,allí,أيي
-es,es_0494,1,adv,study,grammar_links,الآن,ahora,أورا
-es,es_0495,1,adv,study,grammar_links,دائماً,siempre,سييمبري
-es,es_0496,1,adv,study,grammar_links,أبداً,nunca,نونكا
-es,es_0497,1,adv,study,grammar_links,معاً,juntos,خونتوس
-es,es_0498,1,adv,study,grammar_links,و,y,إي
-es,es_0499,1,adv,study,grammar_links,أو,o,أو
-es,es_0500,1,adv,study,grammar_links,لكن,pero,بيرو
-es,es_0501,1,adv,study,grammar_links,لأن,porque,بوركي
-es,es_0502,1,adv,study,grammar_links,في,en,إن
-es,es_0503,1,adv,study,grammar_links,على,sobre,سوبري
-es,es_0504,1,adv,study,grammar_links,تحت,debajo,ديباخو
-es,es_0505,2,adv,study,grammar_links,بين,entre,إينتري
-es,es_0506,2,adv,study,grammar_links,قبل,antes,أنتيس
-es,es_0507,2,adv,study,grammar_links,بعد,después,ديسبويس
-es,es_0508,2,adv,study,grammar_links,خلال,durante,دورانثي
-es,es_0509,2,adv,study,grammar_links,أحياناً,a veces,أ بيثيس
-es,es_0510,2,adv,study,grammar_links,غالباً,a menudo,أ مينودو
-es,es_0511,2,adv,study,grammar_links,سريعاً,rápidamente,رابيدامينتي
-es,es_0512,2,adv,study,grammar_links,ببطء,lentamente,لينتامينتي
-es,es_0513,3,adv,study,grammar_links,ومع ذلك,sin embargo,سين إمبارغو
-es,es_0514,3,adv,study,grammar_links,لذلك,por lo tanto,بور لو تانتو
-es,es_0515,3,adv,study,grammar_links,بينما,mientras,ميينتراس
-es,es_0516,1,phr,study,polite_phrases,مرحباً,hola,أولا
-es,es_0517,1,phr,study,polite_phrases,صباح الخير,buenos días,بوينوس دياس
-es,es_0518,1,phr,study,polite_phrases,مساء الخير,buenas tardes,بويناس تارديس
-es,es_0519,1,phr,study,polite_phrases,تصبح على خير,buenas noches,بويناس نوتشيس
-es,es_0520,1,phr,study,polite_phrases,من فضلك,por favor,بور فابور
-es,es_0521,1,phr,study,polite_phrases,شكراً لك,gracias,غراثياث
-es,es_0522,1,phr,study,polite_phrases,عفواً,de nada,دي نادا
-es,es_0523,1,phr,study,polite_phrases,لو سمحت,disculpe,ديسكولبي
-es,es_0524,1,phr,study,polite_phrases,أنا آسف,lo siento,لو سيينتو
-es,es_0525,1,phr,study,polite_phrases,إلى اللقاء,adiós,أديوس
-es,es_0526,1,phr,study,polite_phrases,نعم,sí,سي
-es,es_0527,1,phr,study,polite_phrases,لا,no,نو
-es,es_0528,2,phr,study,polite_phrases,كيف حالك,cómo estás,كومو إستاس
-es,es_0529,2,phr,study,polite_phrases,أنا بخير,estoy bien,إستوي بيين
-es,es_0530,2,phr,study,polite_phrases,تشرفت بلقائك,mucho gusto,موتشو غوستو
-es,es_0531,2,phr,study,polite_phrases,أراك لاحقاً,hasta luego,أستا لويغو
-es,es_0532,2,phr,study,polite_phrases,اعتن بنفسك,cuídate,كويداتي
-es,es_0533,2,phr,study,polite_phrases,لا مشكلة,no hay problema,نو آي بروبليما
-es,es_0534,2,phr,study,polite_phrases,بالتأكيد,claro que sí,كلارو كي سي
-es,es_0535,2,phr,study,polite_phrases,عمل رائع,buen trabajo,بوين تراباخو
-es,es_0536,3,phr,study,polite_phrases,أقدر مساعدتك,agradezco tu ayuda,أغراديثكو تو أيودا
-es,es_0537,3,phr,study,polite_phrases,هل يمكنك المساعدة,me puedes ayudar,مي بويذيس أيودار
-es,es_0538,3,phr,study,polite_phrases,يوم سعيد لك,que tengas un buen día,كي تينغاس أون بوين ديا
-es,es_0539,3,phr,study,polite_phrases,أتمنى لك التوفيق,te deseo éxito,تي ديسيو إيكسيتو
-es,es_0540,3,phr,study,polite_phrases,أشكرك جزيلاً,muchas gracias,موتشاس غراثياث
+en,en_0001,1,adj,home,colors,أحمر,red,
+en,en_0002,1,adj,home,colors,أزرق,blue,
+en,en_0003,1,adj,home,colors,أخضر,green,
+en,en_0004,1,adj,home,colors,أصفر,yellow,
+en,en_0005,1,adj,home,colors,أبيض,white,
+en,en_0006,1,adj,home,colors,أسود,black,
+en,en_0007,1,adj,home,colors,برتقالي,orange,
+en,en_0008,1,adj,home,colors,وردي,pink,
+en,en_0009,1,adj,home,colors,بنفسجي,purple,
+en,en_0010,1,adj,home,colors,بني,brown,
+en,en_0011,1,adj,home,colors,رمادي,gray,
+en,en_0012,1,adj,home,colors,ذهبي,gold,
+en,en_0013,1,adj,home,colors,فضي,silver,
+en,en_0014,2,adj,home,colors,بيج,beige,
+en,en_0015,2,adj,home,colors,كحلي,navy,
+en,en_0016,2,adj,home,colors,تركوازي,turquoise,
+en,en_0017,2,adj,home,colors,زيتوني,olive,
+en,en_0018,2,adj,home,colors,عنابي,maroon,
+en,en_0019,2,adj,home,colors,سماوي,sky blue,
+en,en_0020,2,adj,home,colors,فاتح,light,
+en,en_0021,2,adj,home,colors,داكن,dark,
+en,en_0022,3,adj,home,colors,قرمزي,crimson,
+en,en_0023,3,adj,home,colors,زمردي,emerald,
+en,en_0024,3,adj,home,colors,عاجي,ivory,
+en,en_0025,3,adj,home,colors,نيلي,indigo,
+en,en_0026,1,n,home,kitchen,مطبخ,kitchen,
+en,en_0027,1,n,home,kitchen,طبق,plate,
+en,en_0028,1,n,home,kitchen,كوب,cup,
+en,en_0029,1,n,home,kitchen,كأس زجاجي,glass,
+en,en_0030,1,n,home,kitchen,ملعقة,spoon,
+en,en_0031,1,n,home,kitchen,شوكة,fork,
+en,en_0032,1,n,home,kitchen,سكين طعام,table knife,
+en,en_0033,1,n,home,kitchen,وعاء عميق,bowl,
+en,en_0034,1,n,home,kitchen,قدر طبخ,pot,
+en,en_0035,1,n,home,kitchen,مقلاة,pan,
+en,en_0036,1,n,home,kitchen,إبريق شاي,teapot,
+en,en_0037,1,n,home,kitchen,فنجان كبير,mug,
+en,en_0038,1,n,home,kitchen,صينية,tray,
+en,en_0039,1,n,home,kitchen,حوض المطبخ,sink,
+en,en_0040,1,n,home,kitchen,صنبور,faucet,
+en,en_0041,2,n,home,kitchen,لوح تقطيع,cutting board,
+en,en_0042,2,n,home,kitchen,مصفاة,strainer,
+en,en_0043,2,n,home,kitchen,مبشرة,grater,
+en,en_0044,2,n,home,kitchen,مغرفة,ladle,
+en,en_0045,2,n,home,kitchen,ملعقة تقليب,spatula,
+en,en_0046,2,n,home,kitchen,مقشرة,peeler,
+en,en_0047,2,n,home,kitchen,مئزر مطبخ,apron,
+en,en_0048,2,n,home,kitchen,منديل طعام,napkin,
+en,en_0049,2,n,home,kitchen,إبريق ماء,pitcher,
+en,en_0050,2,n,home,kitchen,غطاء القدر,lid,
+en,en_0051,2,n,home,kitchen,خزانة مطبخ,cupboard,
+en,en_0052,3,n,home,kitchen,خفاقة يدوية,whisk,
+en,en_0053,3,n,home,kitchen,شوبك عجين,rolling pin,
+en,en_0054,3,n,home,kitchen,مصفاة معكرونة,colander,
+en,en_0055,3,n,home,kitchen,ملاقط طعام,tongs,
+en,en_0056,3,n,home,kitchen,فتاحة علب,can opener,
+en,en_0057,3,n,home,kitchen,مخزن المؤن,pantry,
+en,en_0058,1,n,home,bathroom,حمام,bathroom,
+en,en_0059,1,n,home,bathroom,صابون,soap,
+en,en_0060,1,n,home,bathroom,منشفة,towel,
+en,en_0061,1,n,home,bathroom,فرشاة أسنان,toothbrush,
+en,en_0062,1,n,home,bathroom,معجون أسنان,toothpaste,
+en,en_0063,1,n,home,bathroom,شامبو,shampoo,
+en,en_0064,1,n,home,bathroom,مرآة,mirror,
+en,en_0065,1,n,home,bathroom,دش استحمام,shower,
+en,en_0066,1,n,home,bathroom,مشط,comb,
+en,en_0067,1,n,home,bathroom,فرشاة شعر,hairbrush,
+en,en_0068,1,n,home,bathroom,إسفنجة,sponge,
+en,en_0069,2,n,home,bathroom,حوض استحمام,bathtub,
+en,en_0070,2,n,home,bathroom,مناديل ورقية,tissue,
+en,en_0071,2,n,home,bathroom,بلسم شعر,conditioner,
+en,en_0072,2,n,home,bathroom,رداء استحمام,bathrobe,
+en,en_0073,2,n,home,bathroom,سجادة حمام,bath mat,
+en,en_0074,2,n,home,bathroom,رف مناشف,towel rack,
+en,en_0075,2,n,home,bathroom,ستارة الدش,shower curtain,
+en,en_0076,3,n,home,bathroom,مغسلة يدين,washbasin,
+en,en_0077,3,n,home,bathroom,خيط أسنان,dental floss,
+en,en_0078,3,n,home,bathroom,غسول فم,mouthwash,
+en,en_0079,3,n,home,bathroom,مصرف ماء,drain,
+en,en_0080,1,n,home,bedroom,غرفة نوم,bedroom,
+en,en_0081,1,n,home,bedroom,سرير,bed,
+en,en_0082,1,n,home,bedroom,وسادة,pillow,
+en,en_0083,1,n,home,bedroom,بطانية,blanket,
+en,en_0084,1,n,home,bedroom,ملاءة سرير,bedsheet,
+en,en_0085,1,n,home,bedroom,خزانة ملابس,wardrobe,
+en,en_0086,1,n,home,bedroom,منبه,alarm clock,
+en,en_0087,1,n,home,bedroom,مصباح طاولة,lamp,
+en,en_0088,1,n,home,bedroom,علاقة ملابس,hanger,
+en,en_0089,2,n,home,bedroom,مرتبة سرير,mattress,
+en,en_0090,2,n,home,bedroom,لحاف,quilt,
+en,en_0091,2,n,home,bedroom,غطاء وسادة,pillowcase,
+en,en_0092,2,n,home,bedroom,طاولة جانبية,nightstand,
+en,en_0093,2,n,home,bedroom,خزانة أدراج,dresser,
+en,en_0094,2,n,home,bedroom,درج,drawer,
+en,en_0095,2,n,home,bedroom,سرير بطابقين,bunk bed,
+en,en_0096,2,n,home,bedroom,مهد طفل,crib,
+en,en_0097,3,n,home,bedroom,لحاف محشو,duvet,
+en,en_0098,3,n,home,bedroom,مفرش سرير,bedspread,
+en,en_0099,3,n,home,bedroom,لوح رأس السرير,headboard,
+en,en_0100,3,n,home,bedroom,طاولة زينة,vanity table,
+en,en_0101,3,n,home,bedroom,ستائر معتمة,blackout curtains,
+en,en_0102,1,n,home,living,غرفة معيشة,living room,
+en,en_0103,1,n,home,living,أريكة,sofa,
+en,en_0104,1,n,home,living,كرسي,chair,
+en,en_0105,1,n,home,living,طاولة,table,
+en,en_0106,1,n,home,living,سجادة,carpet,
+en,en_0107,1,n,home,living,ستارة,curtain,
+en,en_0108,1,n,home,living,باب,door,
+en,en_0109,1,n,home,living,نافذة,window,
+en,en_0110,1,n,home,living,جدار,wall,
+en,en_0111,1,n,home,living,أرضية,floor,
+en,en_0112,1,n,home,living,سقف,ceiling,
+en,en_0113,1,n,home,living,رف,shelf,
+en,en_0114,1,n,home,living,ساعة حائط,wall clock,
+en,en_0115,1,n,home,living,مفتاح,key,
+en,en_0116,2,n,home,living,كرسي بذراعين,armchair,
+en,en_0117,2,n,home,living,طاولة قهوة,coffee table,
+en,en_0118,2,n,home,living,مكتبة كتب,bookshelf,
+en,en_0119,2,n,home,living,بساط صغير,rug,
+en,en_0120,2,n,home,living,وسادة أريكة,cushion,
+en,en_0121,2,n,home,living,ممر,hallway,
+en,en_0122,2,n,home,living,درج المنزل,stairs,
+en,en_0123,2,n,home,living,شرفة,balcony,
+en,en_0124,2,n,home,living,مقبض الباب,doorknob,
+en,en_0125,2,n,home,living,قفل,lock,
+en,en_0126,3,n,home,living,ثريا,chandelier,
+en,en_0127,3,n,home,living,مسند قدمين,footstool,
+en,en_0128,3,n,home,living,ستائر شرائح,blinds,
+en,en_0129,1,n,home,appliances,ثلاجة,refrigerator,
+en,en_0130,1,n,home,appliances,فرن,oven,
+en,en_0131,1,n,home,appliances,موقد,stove,
+en,en_0132,1,n,home,appliances,غسالة ملابس,washing machine,
+en,en_0133,1,n,home,appliances,مروحة,fan,
+en,en_0134,1,n,home,appliances,مكيف هواء,air conditioner,
+en,en_0135,1,n,home,appliances,مكواة,iron,
+en,en_0136,1,n,home,appliances,غلاية كهربائية,kettle,
+en,en_0137,1,n,home,appliances,تلفاز,television,
+en,en_0138,1,n,home,appliances,مصباح كهربائي,light bulb,
+en,en_0139,2,n,home,appliances,ميكروويف,microwave,
+en,en_0140,2,n,home,appliances,خلاط,blender,
+en,en_0141,2,n,home,appliances,محمصة خبز,toaster,
+en,en_0142,2,n,home,appliances,مكنسة كهربائية,vacuum cleaner,
+en,en_0143,2,n,home,appliances,غسالة أطباق,dishwasher,
+en,en_0144,2,n,home,appliances,مجمد,freezer,
+en,en_0145,2,n,home,appliances,مدفأة,heater,
+en,en_0146,2,n,home,appliances,مجفف شعر,hair dryer,
+en,en_0147,2,n,home,appliances,مفتاح كهرباء,light switch,
+en,en_0148,2,n,home,appliances,مقبس كهرباء,socket,
+en,en_0149,2,n,home,appliances,قابس كهرباء,plug,
+en,en_0150,3,n,home,appliances,مجفف ملابس,clothes dryer,
+en,en_0151,3,n,home,appliances,محضر طعام,food processor,
+en,en_0152,3,n,home,appliances,منقي هواء,air purifier,
+en,en_0153,3,n,home,appliances,مرطب هواء,humidifier,
+en,en_0154,3,n,home,appliances,منظم حرارة,thermostat,
+en,en_0155,1,n,home,garden_clean,حديقة,garden,
+en,en_0156,1,n,home,garden_clean,مكنسة يدوية,broom,
+en,en_0157,1,n,home,garden_clean,دلو,bucket,
+en,en_0158,1,n,home,garden_clean,سلة مهملات,trash can,
+en,en_0159,1,n,home,garden_clean,عشب,grass,
+en,en_0160,1,n,home,garden_clean,زهرة,flower,
+en,en_0161,1,n,home,garden_clean,شجرة,tree,
+en,en_0162,1,n,home,garden_clean,سياج,fence,
+en,en_0163,1,n,home,garden_clean,بوابة,gate,
+en,en_0164,1,n,home,garden_clean,تربة,soil,
+en,en_0165,2,n,home,garden_clean,ممسحة أرضية,mop,
+en,en_0166,2,n,home,garden_clean,مجرود غبار,dustpan,
+en,en_0167,2,n,home,garden_clean,منظف غسيل,detergent,
+en,en_0168,2,n,home,garden_clean,خرطوم ماء,hose,
+en,en_0169,2,n,home,garden_clean,مرشة ماء,watering can,
+en,en_0170,2,n,home,garden_clean,أصيص نبات,flowerpot,
+en,en_0171,2,n,home,garden_clean,مجرفة,shovel,
+en,en_0172,2,n,home,garden_clean,مقعد حديقة,bench,
+en,en_0173,2,n,home,garden_clean,منفضة غبار,duster,
+en,en_0174,2,n,home,garden_clean,سلة غسيل,laundry basket,
+en,en_0175,2,n,home,garden_clean,مشبك غسيل,clothespin,
+en,en_0176,3,n,home,garden_clean,جزازة عشب,lawnmower,
+en,en_0177,3,n,home,garden_clean,مشط حديقة,rake,
+en,en_0178,3,n,home,garden_clean,عربة يدوية,wheelbarrow,
+en,en_0179,3,n,home,garden_clean,سماد طبيعي,compost,
+en,en_0180,3,n,home,garden_clean,مقص تقليم,pruning shears,
+en,en_0181,1,n,life,produce,تفاحة,apple,
+en,en_0182,1,n,life,produce,موزة,banana,
+en,en_0183,1,n,life,produce,عنب,grapes,
+en,en_0184,1,n,life,produce,بطيخ,watermelon,
+en,en_0185,1,n,life,produce,فراولة,strawberry,
+en,en_0186,1,n,life,produce,ليمون,lemon,
+en,en_0187,1,n,life,produce,طماطم,tomato,
+en,en_0188,1,n,life,produce,بطاطس,potato,
+en,en_0189,1,n,life,produce,جزر,carrot,
+en,en_0190,1,n,life,produce,بصل,onion,
+en,en_0191,1,n,life,produce,خيار,cucumber,
+en,en_0192,1,n,life,produce,ثوم,garlic,
+en,en_0193,1,n,life,produce,خس,lettuce,
+en,en_0194,1,n,life,produce,ذرة,corn,
+en,en_0195,1,n,life,produce,كمثرى,pear,
+en,en_0196,1,n,life,produce,خوخ,peach,
+en,en_0197,2,n,life,produce,مانجو,mango,
+en,en_0198,2,n,life,produce,أناناس,pineapple,
+en,en_0199,2,n,life,produce,كرز,cherry,
+en,en_0200,2,n,life,produce,مشمش,apricot,
+en,en_0201,2,n,life,produce,تين,fig,
+en,en_0202,2,n,life,produce,رمان,pomegranate,
+en,en_0203,2,n,life,produce,يوسفي,tangerine,
+en,en_0204,2,n,life,produce,فلفل حلو,bell pepper,
+en,en_0205,2,n,life,produce,سبانخ,spinach,
+en,en_0206,2,n,life,produce,ملفوف,cabbage,
+en,en_0207,2,n,life,produce,باذنجان,eggplant,
+en,en_0208,2,n,life,produce,كوسا,zucchini,
+en,en_0209,3,n,life,produce,بروكلي,broccoli,
+en,en_0210,3,n,life,produce,قرنبيط,cauliflower,
+en,en_0211,3,n,life,produce,فجل,radish,
+en,en_0212,3,n,life,produce,كرفس,celery,
+en,en_0213,1,n,life,food_drink,ماء,water,
+en,en_0214,1,n,life,food_drink,خبز,bread,
+en,en_0215,1,n,life,food_drink,حليب,milk,
+en,en_0216,1,n,life,food_drink,جبن,cheese,
+en,en_0217,1,n,life,food_drink,بيضة,egg,
+en,en_0218,1,n,life,food_drink,زبدة,butter,
+en,en_0219,1,n,life,food_drink,عسل,honey,
+en,en_0220,1,n,life,food_drink,شاي,tea,
+en,en_0221,1,n,life,food_drink,قهوة,coffee,
+en,en_0222,1,n,life,food_drink,عصير,juice,
+en,en_0223,1,n,life,food_drink,دجاج,chicken,
+en,en_0224,1,n,life,food_drink,سمك,fish,
+en,en_0225,1,n,life,food_drink,لحم بقر,beef,
+en,en_0226,1,n,life,food_drink,حساء,soup,
+en,en_0227,1,n,life,food_drink,سلطة,salad,
+en,en_0228,1,n,life,food_drink,كعكة,cake,
+en,en_0229,2,n,life,food_drink,زبادي,yogurt,
+en,en_0230,2,n,life,food_drink,مربى,jam,
+en,en_0231,2,n,life,food_drink,معكرونة,pasta,
+en,en_0232,2,n,life,food_drink,شطيرة,sandwich,
+en,en_0233,2,n,life,food_drink,بسكويت,biscuit,
+en,en_0234,2,n,life,food_drink,مثلجات,ice cream,
+en,en_0235,2,n,life,food_drink,لحم ضأن,lamb,
+en,en_0236,2,n,life,food_drink,فطيرة,pie,
+en,en_0237,2,n,life,food_drink,فطور,breakfast,
+en,en_0238,2,n,life,food_drink,غداء,lunch,
+en,en_0239,2,n,life,food_drink,عشاء,dinner,
+en,en_0240,3,n,life,food_drink,وجبة خفيفة,snack,
+en,en_0241,3,n,life,food_drink,حساء مرق,broth,
+en,en_0242,3,n,life,food_drink,عجينة,dough,
+en,en_0243,1,n,life,spices_grains,أرز,rice,
+en,en_0244,1,n,life,spices_grains,ملح,salt,
+en,en_0245,1,n,life,spices_grains,سكر,sugar,
+en,en_0246,1,n,life,spices_grains,دقيق,flour,
+en,en_0247,1,n,life,spices_grains,فلفل أسود,black pepper,
+en,en_0248,1,n,life,spices_grains,قمح,wheat,
+en,en_0249,1,n,life,spices_grains,فاصوليا,beans,
+en,en_0250,2,n,life,spices_grains,عدس,lentils,
+en,en_0251,2,n,life,spices_grains,حمص,chickpeas,
+en,en_0252,2,n,life,spices_grains,شوفان,oats,
+en,en_0253,2,n,life,spices_grains,شعير,barley,
+en,en_0254,2,n,life,spices_grains,قرفة,cinnamon,
+en,en_0255,2,n,life,spices_grains,كمون,cumin,
+en,en_0256,2,n,life,spices_grains,نعناع,mint,
+en,en_0257,2,n,life,spices_grains,زعتر,thyme,
+en,en_0258,2,n,life,spices_grains,زنجبيل,ginger,
+en,en_0259,2,n,life,spices_grains,سمسم,sesame,
+en,en_0260,2,n,life,spices_grains,لوز,almond,
+en,en_0261,2,n,life,spices_grains,جوز,walnut,
+en,en_0262,3,n,life,spices_grains,كركم,turmeric,
+en,en_0263,3,n,life,spices_grains,هيل,cardamom,
+en,en_0264,3,n,life,spices_grains,قرنفل,clove,
+en,en_0265,3,n,life,spices_grains,كزبرة,coriander,
+en,en_0266,3,n,life,spices_grains,بقدونس,parsley,
+en,en_0267,1,n,life,clothing,قميص,shirt,
+en,en_0268,1,n,life,clothing,بنطال,pants,
+en,en_0269,1,n,life,clothing,حذاء,shoes,
+en,en_0270,1,n,life,clothing,جورب,sock,
+en,en_0271,1,n,life,clothing,معطف,coat,
+en,en_0272,1,n,life,clothing,سترة,jacket,
+en,en_0273,1,n,life,clothing,قبعة,hat,
+en,en_0274,1,n,life,clothing,فستان,dress,
+en,en_0275,1,n,life,clothing,تنورة,skirt,
+en,en_0276,1,n,life,clothing,حزام,belt,
+en,en_0277,1,n,life,clothing,حقيبة,bag,
+en,en_0278,1,n,life,clothing,نظارات,glasses,
+en,en_0279,2,n,life,clothing,كنزة صوفية,sweater,
+en,en_0280,2,n,life,clothing,وشاح,scarf,
+en,en_0281,2,n,life,clothing,قفازات,gloves,
+en,en_0282,2,n,life,clothing,حذاء رياضي,sneakers,
+en,en_0283,2,n,life,clothing,حذاء طويل,boots,
+en,en_0284,2,n,life,clothing,صندل,sandals,
+en,en_0285,2,n,life,clothing,خف منزلي,slippers,
+en,en_0286,2,n,life,clothing,بدلة رسمية,suit,
+en,en_0287,2,n,life,clothing,ربطة عنق,tie,
+en,en_0288,2,n,life,clothing,ملابس نوم,pajamas,
+en,en_0289,2,n,life,clothing,جيب,pocket,
+en,en_0290,2,n,life,clothing,زر,button,
+en,en_0291,3,n,life,clothing,سحاب,zipper,
+en,en_0292,3,n,life,clothing,ياقة,collar,
+en,en_0293,3,n,life,clothing,كم القميص,sleeve,
+en,en_0294,3,n,life,clothing,مظلة مطر,umbrella,
+en,en_0295,1,n,life,body_health,رأس,head,
+en,en_0296,1,n,life,body_health,وجه,face,
+en,en_0297,1,n,life,body_health,عين,eye,
+en,en_0298,1,n,life,body_health,أذن,ear,
+en,en_0299,1,n,life,body_health,أنف,nose,
+en,en_0300,1,n,life,body_health,فم,mouth,
+en,en_0301,1,n,life,body_health,سن,tooth,
+en,en_0302,1,n,life,body_health,شعر,hair,
+en,en_0303,1,n,life,body_health,يد,hand,
+en,en_0304,1,n,life,body_health,إصبع,finger,
+en,en_0305,1,n,life,body_health,ذراع,arm,
+en,en_0306,1,n,life,body_health,ساق,leg,
+en,en_0307,1,n,life,body_health,قدم,foot,
+en,en_0308,1,n,life,body_health,قلب,heart,
+en,en_0309,1,n,life,body_health,صحة,health,
+en,en_0310,1,n,life,body_health,دواء,medicine,
+en,en_0311,2,n,life,body_health,رقبة,neck,
+en,en_0312,2,n,life,body_health,كتف,shoulder,
+en,en_0313,2,n,life,body_health,ظهر,back,
+en,en_0314,2,n,life,body_health,ركبة,knee,
+en,en_0315,2,n,life,body_health,معدة,stomach,
+en,en_0316,2,n,life,body_health,لسان,tongue,
+en,en_0317,2,n,life,body_health,جبين,forehead,
+en,en_0318,2,n,life,body_health,كوع,elbow,
+en,en_0319,2,n,life,body_health,معصم,wrist,
+en,en_0320,2,n,life,body_health,كاحل,ankle,
+en,en_0321,2,n,life,body_health,حمى,fever,
+en,en_0322,2,n,life,body_health,سعال,cough,
+en,en_0323,2,n,life,body_health,صداع,headache,
+en,en_0324,3,n,life,body_health,ضمادة,bandage,
+en,en_0325,3,n,life,body_health,فيتامين,vitamin,
+en,en_0326,3,n,life,body_health,مناعة,immunity,
+en,en_0327,1,n,life,family_traits,عائلة,family,
+en,en_0328,1,n,life,family_traits,أب,father,
+en,en_0329,1,n,life,family_traits,أم,mother,
+en,en_0330,1,n,life,family_traits,أخ,brother,
+en,en_0331,1,n,life,family_traits,أخت,sister,
+en,en_0332,1,n,life,family_traits,ابن,son,
+en,en_0333,1,n,life,family_traits,ابنة,daughter,
+en,en_0334,1,n,life,family_traits,جد,grandfather,
+en,en_0335,1,n,life,family_traits,جدة,grandmother,
+en,en_0336,1,n,life,family_traits,صديق,friend,
+en,en_0337,1,n,life,family_traits,طفل,child,
+en,en_0338,1,adj,life,family_traits,سعيد,happy,
+en,en_0339,1,adj,life,family_traits,لطيف,kind,
+en,en_0340,1,adj,life,family_traits,قوي,strong,
+en,en_0341,1,adj,life,family_traits,ذكي,smart,
+en,en_0342,1,adj,life,family_traits,هادئ,calm,
+en,en_0343,2,n,life,family_traits,عم أو خال,uncle,
+en,en_0344,2,n,life,family_traits,عمة أو خالة,aunt,
+en,en_0345,2,n,life,family_traits,ابن العم,cousin,
+en,en_0346,2,n,life,family_traits,جار,neighbor,
+en,en_0347,2,adj,life,family_traits,صادق,honest,
+en,en_0348,2,adj,life,family_traits,شجاع,brave,
+en,en_0349,2,adj,life,family_traits,صبور,patient,
+en,en_0350,2,adj,life,family_traits,مهذب,polite,
+en,en_0351,2,adj,life,family_traits,نشيط,active,
+en,en_0352,2,adj,life,family_traits,متعاون,helpful,
+en,en_0353,2,adj,life,family_traits,ممتن,grateful,
+en,en_0354,2,adj,life,family_traits,متفائل,cheerful,
+en,en_0355,3,adj,life,family_traits,كريم,generous,
+en,en_0356,3,adj,life,family_traits,متواضع,humble,
+en,en_0357,3,adj,life,family_traits,حكيم,wise,
+en,en_0358,3,adj,life,family_traits,مسؤول,responsible,
+en,en_0359,3,adj,life,family_traits,فضولي للعلم,curious,
+en,en_0360,3,adj,life,family_traits,مبدع,creative,
+en,en_0361,1,n,study,school,مدرسة,school,
+en,en_0362,1,n,study,school,كتاب,book,
+en,en_0363,1,n,study,school,دفتر,notebook,
+en,en_0364,1,n,study,school,قلم حبر,pen,
+en,en_0365,1,n,study,school,قلم رصاص,pencil,
+en,en_0366,1,n,study,school,ممحاة,eraser,
+en,en_0367,1,n,study,school,مسطرة,ruler,
+en,en_0368,1,n,study,school,حقيبة ظهر,backpack,
+en,en_0369,1,n,study,school,فصل دراسي,classroom,
+en,en_0370,1,n,study,school,معلم,teacher,
+en,en_0371,1,n,study,school,طالب,student,
+en,en_0372,1,n,study,school,درس,lesson,
+en,en_0373,1,n,study,school,واجب منزلي,homework,
+en,en_0374,1,n,study,school,امتحان,exam,
+en,en_0375,1,n,study,school,مكتبة,library,
+en,en_0376,2,n,study,school,جامعة,university,
+en,en_0377,2,n,study,school,سبورة,whiteboard,
+en,en_0378,2,n,study,school,مبراة,sharpener,
+en,en_0379,2,n,study,school,مقص ورق,scissors,
+en,en_0380,2,n,study,school,صمغ,glue,
+en,en_0381,2,n,study,school,قاموس,dictionary,
+en,en_0382,2,n,study,school,صفحة,page,
+en,en_0383,2,n,study,school,مادة دراسية,subject,
+en,en_0384,2,n,study,school,درجة علمية,grade,
+en,en_0385,2,n,study,school,شهادة,certificate,
+en,en_0386,2,n,study,school,مختبر,laboratory,
+en,en_0387,3,n,study,school,منهج دراسي,curriculum,
+en,en_0388,3,n,study,school,محاضرة,lecture,
+en,en_0389,3,n,study,school,بحث علمي,research,
+en,en_0390,3,n,study,school,تخرج,graduation,
+en,en_0391,1,n,study,office_tech,حاسوب,computer,
+en,en_0392,1,n,study,office_tech,هاتف,phone,
+en,en_0393,1,n,study,office_tech,شاشة,screen,
+en,en_0394,1,n,study,office_tech,لوحة مفاتيح,keyboard,
+en,en_0395,1,n,study,office_tech,فأرة حاسوب,mouse,
+en,en_0396,1,n,study,office_tech,إنترنت,internet,
+en,en_0397,1,n,study,office_tech,مكتب,desk,
+en,en_0398,1,n,study,office_tech,ورقة,paper,
+en,en_0399,1,n,study,office_tech,ملف,file,
+en,en_0400,1,n,study,office_tech,رسالة,message,
+en,en_0401,1,n,study,office_tech,بريد إلكتروني,email,
+en,en_0402,1,n,study,office_tech,بطارية,battery,
+en,en_0403,1,n,study,office_tech,شاحن,charger,
+en,en_0404,2,n,study,office_tech,حاسوب محمول,laptop,
+en,en_0405,2,n,study,office_tech,جهاز لوحي,tablet,
+en,en_0406,2,n,study,office_tech,طابعة,printer,
+en,en_0407,2,n,study,office_tech,مجلد,folder,
+en,en_0408,2,n,study,office_tech,كلمة مرور,password,
+en,en_0409,2,n,study,office_tech,موقع إلكتروني,website,
+en,en_0410,2,n,study,office_tech,تطبيق,application,
+en,en_0411,2,n,study,office_tech,سماعات رأس,headphones,
+en,en_0412,2,n,study,office_tech,مكبر صوت,speaker,
+en,en_0413,2,n,study,office_tech,كاميرا,camera,
+en,en_0414,2,n,study,office_tech,دباسة,stapler,
+en,en_0415,2,n,study,office_tech,مشبك ورق,paperclip,
+en,en_0416,3,n,study,office_tech,برمجيات,software,
+en,en_0417,3,n,study,office_tech,عتاد حاسوب,hardware,
+en,en_0418,3,n,study,office_tech,قاعدة بيانات,database,
+en,en_0419,3,n,study,office_tech,نسخة احتياطية,backup,
+en,en_0420,3,n,study,office_tech,تحديث,update,
+en,en_0421,1,n,study,numbers_time,صفر,zero,
+en,en_0422,1,n,study,numbers_time,واحد,one,
+en,en_0423,1,n,study,numbers_time,عشرة,ten,
+en,en_0424,1,n,study,numbers_time,مئة,hundred,
+en,en_0425,1,n,study,numbers_time,ألف,thousand,
+en,en_0426,1,n,study,numbers_time,وقت,time,
+en,en_0427,1,n,study,numbers_time,ثانية,second,
+en,en_0428,1,n,study,numbers_time,دقيقة,minute,
+en,en_0429,1,n,study,numbers_time,ساعة زمنية,hour,
+en,en_0430,1,n,study,numbers_time,يوم,day,
+en,en_0431,1,n,study,numbers_time,أسبوع,week,
+en,en_0432,1,n,study,numbers_time,شهر,month,
+en,en_0433,1,n,study,numbers_time,سنة,year,
+en,en_0434,1,n,study,numbers_time,صباح,morning,
+en,en_0435,1,n,study,numbers_time,مساء,evening,
+en,en_0436,1,n,study,numbers_time,ليل,night,
+en,en_0437,1,adv,study,numbers_time,اليوم,today,
+en,en_0438,1,adv,study,numbers_time,غداً,tomorrow,
+en,en_0439,1,adv,study,numbers_time,أمس,yesterday,
+en,en_0440,2,n,study,numbers_time,ظهيرة,afternoon,
+en,en_0441,2,n,study,numbers_time,منتصف الليل,midnight,
+en,en_0442,2,n,study,numbers_time,تقويم,calendar,
+en,en_0443,2,n,study,numbers_time,جدول مواعيد,schedule,
+en,en_0444,2,n,study,numbers_time,فصل الربيع,spring,
+en,en_0445,2,n,study,numbers_time,فصل الصيف,summer,
+en,en_0446,2,n,study,numbers_time,فصل الخريف,autumn,
+en,en_0447,2,n,study,numbers_time,فصل الشتاء,winter,
+en,en_0448,3,n,study,numbers_time,عقد زمني,decade,
+en,en_0449,3,n,study,numbers_time,قرن زمني,century,
+en,en_0450,3,n,study,numbers_time,موعد نهائي,deadline,
+en,en_0451,1,v,study,core_verbs,يقرأ,read,
+en,en_0452,1,v,study,core_verbs,يكتب,write,
+en,en_0453,1,v,study,core_verbs,يتعلم,learn,
+en,en_0454,1,v,study,core_verbs,يدرس,study,
+en,en_0455,1,v,study,core_verbs,يسمع,listen,
+en,en_0456,1,v,study,core_verbs,يتحدث,speak,
+en,en_0457,1,v,study,core_verbs,يرى,see,
+en,en_0458,1,v,study,core_verbs,يذهب,go,
+en,en_0459,1,v,study,core_verbs,يأتي,come,
+en,en_0460,1,v,study,core_verbs,يأكل,eat,
+en,en_0461,1,v,study,core_verbs,يشرب,drink,
+en,en_0462,1,v,study,core_verbs,ينام,sleep,
+en,en_0463,1,v,study,core_verbs,يعمل,work,
+en,en_0464,1,v,study,core_verbs,يلعب,play,
+en,en_0465,1,v,study,core_verbs,يساعد,help,
+en,en_0466,1,v,study,core_verbs,يعرف,know,
+en,en_0467,1,v,study,core_verbs,يفكر,think,
+en,en_0468,1,v,study,core_verbs,يفتح,open,
+en,en_0469,1,v,study,core_verbs,يغلق,close,
+en,en_0470,2,v,study,core_verbs,يفهم,understand,
+en,en_0471,2,v,study,core_verbs,يتذكر,remember,
+en,en_0472,2,v,study,core_verbs,ينسى,forget,
+en,en_0473,2,v,study,core_verbs,يشرح,explain,
+en,en_0474,2,v,study,core_verbs,يسأل,ask,
+en,en_0475,2,v,study,core_verbs,يجيب,answer,
+en,en_0476,2,v,study,core_verbs,يحاول,try,
+en,en_0477,2,v,study,core_verbs,يبدأ,start,
+en,en_0478,2,v,study,core_verbs,ينهي,finish,
+en,en_0479,2,v,study,core_verbs,يبني,build,
+en,en_0480,2,v,study,core_verbs,يختار,choose,
+en,en_0481,3,v,study,core_verbs,يحلل,analyze,
+en,en_0482,3,v,study,core_verbs,يقارن,compare,
+en,en_0483,3,v,study,core_verbs,ينظم,organize,
+en,en_0484,3,v,study,core_verbs,يحسن,improve,
+en,en_0485,3,v,study,core_verbs,يكتشف,discover,
+en,en_0486,1,n,study,grammar_links,أنا,I,
+en,en_0487,1,n,study,grammar_links,أنت,you,
+en,en_0488,1,n,study,grammar_links,نحن,we,
+en,en_0489,1,n,study,grammar_links,هو,he,
+en,en_0490,1,n,study,grammar_links,هي,she,
+en,en_0491,1,n,study,grammar_links,هم,they,
+en,en_0492,1,adv,study,grammar_links,هنا,here,
+en,en_0493,1,adv,study,grammar_links,هناك,there,
+en,en_0494,1,adv,study,grammar_links,الآن,now,
+en,en_0495,1,adv,study,grammar_links,دائماً,always,
+en,en_0496,1,adv,study,grammar_links,أبداً,never,
+en,en_0497,1,adv,study,grammar_links,معاً,together,
+en,en_0498,1,adv,study,grammar_links,و,and,
+en,en_0499,1,adv,study,grammar_links,أو,or,
+en,en_0500,1,adv,study,grammar_links,لكن,but,
+en,en_0501,1,adv,study,grammar_links,لأن,because,
+en,en_0502,1,adv,study,grammar_links,في,in,
+en,en_0503,1,adv,study,grammar_links,على,on,
+en,en_0504,1,adv,study,grammar_links,تحت,under,
+en,en_0505,2,adv,study,grammar_links,بين,between,
+en,en_0506,2,adv,study,grammar_links,قبل,before,
+en,en_0507,2,adv,study,grammar_links,بعد,after,
+en,en_0508,2,adv,study,grammar_links,خلال,during,
+en,en_0509,2,adv,study,grammar_links,أحياناً,sometimes,
+en,en_0510,2,adv,study,grammar_links,غالباً,often,
+en,en_0511,2,adv,study,grammar_links,سريعاً,quickly,
+en,en_0512,2,adv,study,grammar_links,ببطء,slowly,
+en,en_0513,3,adv,study,grammar_links,ومع ذلك,however,
+en,en_0514,3,adv,study,grammar_links,لذلك,therefore,
+en,en_0515,3,adv,study,grammar_links,بينما,meanwhile,
+en,en_0516,1,phr,study,polite_phrases,مرحباً,hello,
+en,en_0517,1,phr,study,polite_phrases,صباح الخير,good morning,
+en,en_0518,1,phr,study,polite_phrases,مساء الخير,good evening,
+en,en_0519,1,phr,study,polite_phrases,تصبح على خير,good night,
+en,en_0520,1,phr,study,polite_phrases,من فضلك,please,
+en,en_0521,1,phr,study,polite_phrases,شكراً لك,thank you,
+en,en_0522,1,phr,study,polite_phrases,عفواً,you are welcome,
+en,en_0523,1,phr,study,polite_phrases,لو سمحت,excuse me,
+en,en_0524,1,phr,study,polite_phrases,أنا آسف,I am sorry,
+en,en_0525,1,phr,study,polite_phrases,إلى اللقاء,goodbye,
+en,en_0526,1,phr,study,polite_phrases,نعم,yes,
+en,en_0527,1,phr,study,polite_phrases,لا,no,
+en,en_0528,2,phr,study,polite_phrases,كيف حالك,how are you,
+en,en_0529,2,phr,study,polite_phrases,أنا بخير,I am fine,
+en,en_0530,2,phr,study,polite_phrases,تشرفت بلقائك,nice to meet you,
+en,en_0531,2,phr,study,polite_phrases,أراك لاحقاً,see you later,
+en,en_0532,2,phr,study,polite_phrases,اعتن بنفسك,take care,
+en,en_0533,2,phr,study,polite_phrases,لا مشكلة,no problem,
+en,en_0534,2,phr,study,polite_phrases,بالتأكيد,of course,
+en,en_0535,2,phr,study,polite_phrases,عمل رائع,well done,
+en,en_0536,3,phr,study,polite_phrases,أقدر مساعدتك,I appreciate your help,
+en,en_0537,3,phr,study,polite_phrases,هل يمكنك المساعدة,could you help me,
+en,en_0538,3,phr,study,polite_phrases,يوم سعيد لك,have a nice day,
+en,en_0539,3,phr,study,polite_phrases,أتمنى لك التوفيق,I wish you success,
+en,en_0540,3,phr,study,polite_phrases,أشكرك جزيلاً,thank you very much,
+en,en_0541,1,n,world,nature_weather,شمس,sun,
+en,en_0542,1,n,world,nature_weather,قمر,moon,
+en,en_0543,1,n,world,nature_weather,نجم,star,
+en,en_0544,1,n,world,nature_weather,سماء,sky,
+en,en_0545,1,n,world,nature_weather,سحابة,cloud,
+en,en_0546,1,n,world,nature_weather,مطر,rain,
+en,en_0547,1,n,world,nature_weather,ثلج,snow,
+en,en_0548,1,n,world,nature_weather,رياح,wind,
+en,en_0549,1,n,world,nature_weather,بحر,sea,
+en,en_0550,1,n,world,nature_weather,نهر,river,
+en,en_0551,1,n,world,nature_weather,جبل,mountain,
+en,en_0552,1,n,world,nature_weather,غابة,forest,
+en,en_0553,1,n,world,nature_weather,صحراء,desert,
+en,en_0554,1,n,world,nature_weather,جزيرة,island,
+en,en_0555,1,n,world,nature_weather,طقس,weather,
+en,en_0556,2,n,world,nature_weather,محيط,ocean,
+en,en_0557,2,n,world,nature_weather,بحيرة,lake,
+en,en_0558,2,n,world,nature_weather,وادي,valley,
+en,en_0559,2,n,world,nature_weather,شاطئ,beach,
+en,en_0560,2,n,world,nature_weather,عاصفة,storm,
+en,en_0561,2,n,world,nature_weather,ضباب,fog,
+en,en_0562,2,n,world,nature_weather,رعد,thunder,
+en,en_0563,2,n,world,nature_weather,برق,lightning,
+en,en_0564,2,n,world,nature_weather,قوس قزح,rainbow,
+en,en_0565,2,n,world,nature_weather,شلال,waterfall,
+en,en_0566,2,n,world,nature_weather,كوكب,planet,
+en,en_0567,3,n,world,nature_weather,مناخ,climate,
+en,en_0568,3,n,world,nature_weather,رطوبة,humidity,
+en,en_0569,3,n,world,nature_weather,أفق,horizon,
+en,en_0570,3,n,world,nature_weather,نسيم عليل,breeze,
+en,en_0571,1,n,world,animals_plants,قطة,cat,
+en,en_0572,1,n,world,animals_plants,كلب,dog,
+en,en_0573,1,n,world,animals_plants,طائر,bird,
+en,en_0574,1,n,world,animals_plants,حصان,horse,
+en,en_0575,1,n,world,animals_plants,بقرة,cow,
+en,en_0576,1,n,world,animals_plants,خروف,sheep,
+en,en_0577,1,n,world,animals_plants,جمل,camel,
+en,en_0578,1,n,world,animals_plants,أسد,lion,
+en,en_0579,1,n,world,animals_plants,فيل,elephant,
+en,en_0580,1,n,world,animals_plants,أرنب,rabbit,
+en,en_0581,1,n,world,animals_plants,بطة,duck,
+en,en_0582,1,n,world,animals_plants,نحلة,bee,
+en,en_0583,1,n,world,animals_plants,فراشة,butterfly,
+en,en_0584,1,n,world,animals_plants,نبات,plant,
+en,en_0585,1,n,world,animals_plants,ورقة شجر,leaf,
+en,en_0586,2,n,world,animals_plants,زرافة,giraffe,
+en,en_0587,2,n,world,animals_plants,غزال,deer,
+en,en_0588,2,n,world,animals_plants,سلحفاة,turtle,
+en,en_0589,2,n,world,animals_plants,دلفين,dolphin,
+en,en_0590,2,n,world,animals_plants,حوت,whale,
+en,en_0591,2,n,world,animals_plants,نسر,eagle,
+en,en_0592,2,n,world,animals_plants,حمامة,pigeon,
+en,en_0593,2,n,world,animals_plants,نملة,ant,
+en,en_0594,2,n,world,animals_plants,بذرة,seed,
+en,en_0595,2,n,world,animals_plants,جذر,root,
+en,en_0596,2,n,world,animals_plants,غصن,branch,
+en,en_0597,3,n,world,animals_plants,بطريق,penguin,
+en,en_0598,3,n,world,animals_plants,صقر,falcon,
+en,en_0599,3,n,world,animals_plants,نخلة,palm tree,
+en,en_0600,3,n,world,animals_plants,مرجان,coral,
+en,en_0601,1,n,world,transport_travel,سيارة,car,
+en,en_0602,1,n,world,transport_travel,حافلة,bus,
+en,en_0603,1,n,world,transport_travel,قطار,train,
+en,en_0604,1,n,world,transport_travel,طائرة,airplane,
+en,en_0605,1,n,world,transport_travel,دراجة هوائية,bicycle,
+en,en_0606,1,n,world,transport_travel,سفينة,ship,
+en,en_0607,1,n,world,transport_travel,قارب,boat,
+en,en_0608,1,n,world,transport_travel,سيارة أجرة,taxi,
+en,en_0609,1,n,world,transport_travel,طريق,road,
+en,en_0610,1,n,world,transport_travel,تذكرة,ticket,
+en,en_0611,1,n,world,transport_travel,حقيبة سفر,suitcase,
+en,en_0612,1,n,world,transport_travel,سفر,travel,
+en,en_0613,1,n,world,transport_travel,مطار,airport,
+en,en_0614,1,n,world,transport_travel,محطة,station,
+en,en_0615,1,n,world,transport_travel,خريطة,map,
+en,en_0616,2,n,world,transport_travel,شاحنة,truck,
+en,en_0617,2,n,world,transport_travel,قطار أنفاق,subway,
+en,en_0618,2,n,world,transport_travel,جواز سفر,passport,
+en,en_0619,2,n,world,transport_travel,فندق,hotel,
+en,en_0620,2,n,world,transport_travel,رحلة,trip,
+en,en_0621,2,n,world,transport_travel,سائق,driver,
+en,en_0622,2,n,world,transport_travel,راكب,passenger,
+en,en_0623,2,n,world,transport_travel,عجلة,wheel,
+en,en_0624,2,n,world,transport_travel,وقود,fuel,
+en,en_0625,2,n,world,transport_travel,حركة المرور,traffic,
+en,en_0626,2,n,world,transport_travel,ميناء,harbor,
+en,en_0627,3,n,world,transport_travel,وجهة سفر,destination,
+en,en_0628,3,n,world,transport_travel,مغادرة,departure,
+en,en_0629,3,n,world,transport_travel,وصول,arrival,
+en,en_0630,3,n,world,transport_travel,بوصلة,compass,
+en,en_0631,1,n,world,city_directions,مدينة,city,
+en,en_0632,1,n,world,city_directions,قرية,village,
+en,en_0633,1,n,world,city_directions,شارع,street,
+en,en_0634,1,n,world,city_directions,منزل,house,
+en,en_0635,1,n,world,city_directions,مبنى,building,
+en,en_0636,1,n,world,city_directions,مستشفى,hospital,
+en,en_0637,1,n,world,city_directions,سوق,market,
+en,en_0638,1,n,world,city_directions,متجر,shop,
+en,en_0639,1,n,world,city_directions,حديقة عامة,park,
+en,en_0640,1,n,world,city_directions,جسر,bridge,
+en,en_0641,1,n,world,city_directions,يمين,right,
+en,en_0642,1,n,world,city_directions,يسار,left,
+en,en_0643,1,n,world,city_directions,شمال,north,
+en,en_0644,1,n,world,city_directions,جنوب,south,
+en,en_0645,1,n,world,city_directions,شرق,east,
+en,en_0646,1,n,world,city_directions,غرب,west,
+en,en_0647,2,n,world,city_directions,صيدلية,pharmacy,
+en,en_0648,2,n,world,city_directions,مخبز,bakery,
+en,en_0649,2,n,world,city_directions,مطعم,restaurant,
+en,en_0650,2,n,world,city_directions,متحف,museum,
+en,en_0651,2,n,world,city_directions,مكتب بريد,post office,
+en,en_0652,2,n,world,city_directions,رصيف مشاة,sidewalk,
+en,en_0653,2,n,world,city_directions,تقاطع طرق,intersection,
+en,en_0654,2,n,world,city_directions,إشارة مرور,traffic light,
+en,en_0655,2,n,world,city_directions,وسط المدينة,downtown,
+en,en_0656,2,n,world,city_directions,ميدان عام,square,
+en,en_0657,3,n,world,city_directions,موقف سيارات,parking lot,
+en,en_0658,3,n,world,city_directions,حي سكني,neighborhood,
+en,en_0659,3,n,world,city_directions,نفق,tunnel,
+en,en_0660,3,n,world,city_directions,ممر مشاة,crosswalk,
+en,en_0661,1,n,world,jobs_sports,طبيب,doctor,
+en,en_0662,1,n,world,jobs_sports,مهندس,engineer,
+en,en_0663,1,n,world,jobs_sports,ممرض,nurse,
+en,en_0664,1,n,world,jobs_sports,مزارع,farmer,
+en,en_0665,1,n,world,jobs_sports,طباخ,chef,
+en,en_0666,1,n,world,jobs_sports,طيار,pilot,
+en,en_0667,1,n,world,jobs_sports,نجار,carpenter,
+en,en_0668,1,n,world,jobs_sports,خياط,tailor,
+en,en_0669,1,n,world,jobs_sports,رياضة,sport,
+en,en_0670,1,n,world,jobs_sports,كرة قدم,football,
+en,en_0671,1,n,world,jobs_sports,سباحة,swimming,
+en,en_0672,1,n,world,jobs_sports,جري,running,
+en,en_0673,1,n,world,jobs_sports,كرة سلة,basketball,
+en,en_0674,1,n,world,jobs_sports,فريق,team,
+en,en_0675,1,n,world,jobs_sports,ملعب,stadium,
+en,en_0676,2,n,world,jobs_sports,مبرمج,programmer,
+en,en_0677,2,n,world,jobs_sports,عالم,scientist,
+en,en_0678,2,n,world,jobs_sports,معماري,architect,
+en,en_0679,2,n,world,jobs_sports,طبيب أسنان,dentist,
+en,en_0680,2,n,world,jobs_sports,كهربائي,electrician,
+en,en_0681,2,n,world,jobs_sports,سباك,plumber,
+en,en_0682,2,n,world,jobs_sports,مدرب رياضي,coach,
+en,en_0683,2,n,world,jobs_sports,كرة طائرة,volleyball,
+en,en_0684,2,n,world,jobs_sports,تنس,tennis,
+en,en_0685,2,n,world,jobs_sports,ركوب الدراجات,cycling,
+en,en_0686,2,n,world,jobs_sports,تسلق الجبال,hiking,
+en,en_0687,3,n,world,jobs_sports,صيدلي,pharmacist,
+en,en_0688,3,n,world,jobs_sports,مترجم,translator,
+en,en_0689,3,n,world,jobs_sports,رماية بالقوس,archery,
+en,en_0690,3,n,world,jobs_sports,ميدالية,medal,
+en,en_0691,1,n,world,materials_shop,خشب,wood,
+en,en_0692,1,n,world,materials_shop,معدن,metal,
+en,en_0693,1,n,world,materials_shop,بلاستيك,plastic,
+en,en_0694,1,n,world,materials_shop,حجر,stone,
+en,en_0695,1,n,world,materials_shop,قطن,cotton,
+en,en_0696,1,n,world,materials_shop,صوف,wool,
+en,en_0697,1,n,world,materials_shop,جلد طبيعي,leather,
+en,en_0698,1,n,world,materials_shop,سعر,price,
+en,en_0699,1,n,world,materials_shop,نقود,money,
+en,en_0700,1,n,world,materials_shop,صندوق,box,
+en,en_0701,1,n,world,materials_shop,وزن,weight,
+en,en_0702,1,n,world,materials_shop,حجم,size,
+en,en_0703,1,n,world,materials_shop,طول,length,
+en,en_0704,1,n,world,materials_shop,متر,meter,
+en,en_0705,1,n,world,materials_shop,كيلوغرام,kilogram,
+en,en_0706,2,n,world,materials_shop,حرير,silk,
+en,en_0707,2,n,world,materials_shop,مطاط,rubber,
+en,en_0708,2,n,world,materials_shop,فولاذ,steel,
+en,en_0709,2,n,world,materials_shop,نحاس,copper,
+en,en_0710,2,n,world,materials_shop,طين,clay,
+en,en_0711,2,n,world,materials_shop,رمل,sand,
+en,en_0712,2,n,world,materials_shop,إيصال شراء,receipt,
+en,en_0713,2,n,world,materials_shop,خصم سعر,discount,
+en,en_0714,2,n,world,materials_shop,زبون,customer,
+en,en_0715,2,n,world,materials_shop,بائع,seller,
+en,en_0716,2,n,world,materials_shop,جودة,quality,
+en,en_0717,3,n,world,materials_shop,ألمنيوم,aluminum,
+en,en_0718,3,n,world,materials_shop,رخام,marble,
+en,en_0719,3,n,world,materials_shop,ضمان منتج,warranty,
+en,en_0720,3,n,world,materials_shop,فاتورة,invoice,
+es,es_0001,1,adj,home,colors,أحمر,rojo,
+es,es_0002,1,adj,home,colors,أزرق,azul,
+es,es_0003,1,adj,home,colors,أخضر,verde,
+es,es_0004,1,adj,home,colors,أصفر,amarillo,
+es,es_0005,1,adj,home,colors,أبيض,blanco,
+es,es_0006,1,adj,home,colors,أسود,negro,
+es,es_0007,1,adj,home,colors,برتقالي,naranja,
+es,es_0008,1,adj,home,colors,وردي,rosa,
+es,es_0009,1,adj,home,colors,بنفسجي,morado,
+es,es_0010,1,adj,home,colors,بني,marrón,
+es,es_0011,1,adj,home,colors,رمادي,gris,
+es,es_0012,1,adj,home,colors,ذهبي,dorado,
+es,es_0013,1,adj,home,colors,فضي,plateado,
+es,es_0014,2,adj,home,colors,بيج,beis,
+es,es_0015,2,adj,home,colors,كحلي,azul marino,
+es,es_0016,2,adj,home,colors,تركوازي,turquesa,
+es,es_0017,2,adj,home,colors,زيتوني,verde oliva,
+es,es_0018,2,adj,home,colors,عنابي,granate,
+es,es_0019,2,adj,home,colors,سماوي,celeste,
+es,es_0020,2,adj,home,colors,فاتح,claro,
+es,es_0021,2,adj,home,colors,داكن,oscuro,
+es,es_0022,3,adj,home,colors,قرمزي,carmesí,
+es,es_0023,3,adj,home,colors,زمردي,esmeralda,
+es,es_0024,3,adj,home,colors,عاجي,marfil,
+es,es_0025,3,adj,home,colors,نيلي,añil,
+es,es_0026,1,n,home,kitchen,مطبخ,la cocina,
+es,es_0027,1,n,home,kitchen,طبق,el plato,
+es,es_0028,1,n,home,kitchen,كوب,la taza,
+es,es_0029,1,n,home,kitchen,كأس زجاجي,el vaso,
+es,es_0030,1,n,home,kitchen,ملعقة,la cuchara,
+es,es_0031,1,n,home,kitchen,شوكة,el tenedor,
+es,es_0032,1,n,home,kitchen,سكين طعام,el cuchillo de mesa,
+es,es_0033,1,n,home,kitchen,وعاء عميق,el cuenco,
+es,es_0034,1,n,home,kitchen,قدر طبخ,la olla,
+es,es_0035,1,n,home,kitchen,مقلاة,la sartén,
+es,es_0036,1,n,home,kitchen,إبريق شاي,la tetera,
+es,es_0037,1,n,home,kitchen,فنجان كبير,el tazón,
+es,es_0038,1,n,home,kitchen,صينية,la bandeja,
+es,es_0039,1,n,home,kitchen,حوض المطبخ,el fregadero,
+es,es_0040,1,n,home,kitchen,صنبور,el grifo,
+es,es_0041,2,n,home,kitchen,لوح تقطيع,la tabla de cortar,
+es,es_0042,2,n,home,kitchen,مصفاة,el colador,
+es,es_0043,2,n,home,kitchen,مبشرة,el rallador,
+es,es_0044,2,n,home,kitchen,مغرفة,el cucharón,
+es,es_0045,2,n,home,kitchen,ملعقة تقليب,la espátula,
+es,es_0046,2,n,home,kitchen,مقشرة,el pelador,
+es,es_0047,2,n,home,kitchen,مئزر مطبخ,el delantal,
+es,es_0048,2,n,home,kitchen,منديل طعام,la servilleta,
+es,es_0049,2,n,home,kitchen,إبريق ماء,la jarra,
+es,es_0050,2,n,home,kitchen,غطاء القدر,la tapa,
+es,es_0051,2,n,home,kitchen,خزانة مطبخ,la alacena,
+es,es_0052,3,n,home,kitchen,خفاقة يدوية,el batidor,
+es,es_0053,3,n,home,kitchen,شوبك عجين,el rodillo,
+es,es_0054,3,n,home,kitchen,مصفاة معكرونة,el escurridor,
+es,es_0055,3,n,home,kitchen,ملاقط طعام,las pinzas de cocina,
+es,es_0056,3,n,home,kitchen,فتاحة علب,el abrelatas,
+es,es_0057,3,n,home,kitchen,مخزن المؤن,la despensa,
+es,es_0058,1,n,home,bathroom,حمام,el baño,
+es,es_0059,1,n,home,bathroom,صابون,el jabón,
+es,es_0060,1,n,home,bathroom,منشفة,la toalla,
+es,es_0061,1,n,home,bathroom,فرشاة أسنان,el cepillo de dientes,
+es,es_0062,1,n,home,bathroom,معجون أسنان,la pasta de dientes,
+es,es_0063,1,n,home,bathroom,شامبو,el champú,
+es,es_0064,1,n,home,bathroom,مرآة,el espejo,
+es,es_0065,1,n,home,bathroom,دش استحمام,la ducha,
+es,es_0066,1,n,home,bathroom,مشط,el peine,
+es,es_0067,1,n,home,bathroom,فرشاة شعر,el cepillo de pelo,
+es,es_0068,1,n,home,bathroom,إسفنجة,la esponja,
+es,es_0069,2,n,home,bathroom,حوض استحمام,la bañera,
+es,es_0070,2,n,home,bathroom,مناديل ورقية,el pañuelo de papel,
+es,es_0071,2,n,home,bathroom,بلسم شعر,el acondicionador,
+es,es_0072,2,n,home,bathroom,رداء استحمام,la bata de baño,
+es,es_0073,2,n,home,bathroom,سجادة حمام,la alfombrilla de baño,
+es,es_0074,2,n,home,bathroom,رف مناشف,el toallero,
+es,es_0075,2,n,home,bathroom,ستارة الدش,la cortina de ducha,
+es,es_0076,3,n,home,bathroom,مغسلة يدين,el lavabo,
+es,es_0077,3,n,home,bathroom,خيط أسنان,el hilo dental,
+es,es_0078,3,n,home,bathroom,غسول فم,el enjuague bucal,
+es,es_0079,3,n,home,bathroom,مصرف ماء,el desagüe,
+es,es_0080,1,n,home,bedroom,غرفة نوم,el dormitorio,
+es,es_0081,1,n,home,bedroom,سرير,la cama,
+es,es_0082,1,n,home,bedroom,وسادة,la almohada,
+es,es_0083,1,n,home,bedroom,بطانية,la manta,
+es,es_0084,1,n,home,bedroom,ملاءة سرير,la sábana,
+es,es_0085,1,n,home,bedroom,خزانة ملابس,el armario,
+es,es_0086,1,n,home,bedroom,منبه,el despertador,
+es,es_0087,1,n,home,bedroom,مصباح طاولة,la lámpara,
+es,es_0088,1,n,home,bedroom,علاقة ملابس,la percha,
+es,es_0089,2,n,home,bedroom,مرتبة سرير,el colchón,
+es,es_0090,2,n,home,bedroom,لحاف,la colcha,
+es,es_0091,2,n,home,bedroom,غطاء وسادة,la funda de almohada,
+es,es_0092,2,n,home,bedroom,طاولة جانبية,la mesita de noche,
+es,es_0093,2,n,home,bedroom,خزانة أدراج,la cómoda,
+es,es_0094,2,n,home,bedroom,درج,el cajón,
+es,es_0095,2,n,home,bedroom,سرير بطابقين,la litera,
+es,es_0096,2,n,home,bedroom,مهد طفل,la cuna,
+es,es_0097,3,n,home,bedroom,لحاف محشو,el edredón,
+es,es_0098,3,n,home,bedroom,مفرش سرير,el cubrecama,
+es,es_0099,3,n,home,bedroom,لوح رأس السرير,el cabecero,
+es,es_0100,3,n,home,bedroom,طاولة زينة,el tocador,
+es,es_0101,3,n,home,bedroom,ستائر معتمة,las cortinas opacas,
+es,es_0102,1,n,home,living,غرفة معيشة,la sala de estar,
+es,es_0103,1,n,home,living,أريكة,el sofá,
+es,es_0104,1,n,home,living,كرسي,la silla,
+es,es_0105,1,n,home,living,طاولة,la mesa,
+es,es_0106,1,n,home,living,سجادة,la alfombra,
+es,es_0107,1,n,home,living,ستارة,la cortina,
+es,es_0108,1,n,home,living,باب,la puerta,
+es,es_0109,1,n,home,living,نافذة,la ventana,
+es,es_0110,1,n,home,living,جدار,la pared,
+es,es_0111,1,n,home,living,أرضية,el suelo,
+es,es_0112,1,n,home,living,سقف,el techo,
+es,es_0113,1,n,home,living,رف,el estante,
+es,es_0114,1,n,home,living,ساعة حائط,el reloj de pared,
+es,es_0115,1,n,home,living,مفتاح,la llave,
+es,es_0116,2,n,home,living,كرسي بذراعين,el sillón,
+es,es_0117,2,n,home,living,طاولة قهوة,la mesa de centro,
+es,es_0118,2,n,home,living,مكتبة كتب,la estantería,
+es,es_0119,2,n,home,living,بساط صغير,el tapete,
+es,es_0120,2,n,home,living,وسادة أريكة,el cojín,
+es,es_0121,2,n,home,living,ممر,el pasillo,
+es,es_0122,2,n,home,living,درج المنزل,las escaleras,
+es,es_0123,2,n,home,living,شرفة,el balcón,
+es,es_0124,2,n,home,living,مقبض الباب,el picaporte,
+es,es_0125,2,n,home,living,قفل,la cerradura,
+es,es_0126,3,n,home,living,ثريا,la lámpara de araña,
+es,es_0127,3,n,home,living,مسند قدمين,el reposapiés,
+es,es_0128,3,n,home,living,ستائر شرائح,las persianas,
+es,es_0129,1,n,home,appliances,ثلاجة,el refrigerador,
+es,es_0130,1,n,home,appliances,فرن,el horno,
+es,es_0131,1,n,home,appliances,موقد,la estufa,
+es,es_0132,1,n,home,appliances,غسالة ملابس,la lavadora,
+es,es_0133,1,n,home,appliances,مروحة,el ventilador,
+es,es_0134,1,n,home,appliances,مكيف هواء,el aire acondicionado,
+es,es_0135,1,n,home,appliances,مكواة,la plancha,
+es,es_0136,1,n,home,appliances,غلاية كهربائية,el hervidor eléctrico,
+es,es_0137,1,n,home,appliances,تلفاز,el televisor,
+es,es_0138,1,n,home,appliances,مصباح كهربائي,la bombilla,
+es,es_0139,2,n,home,appliances,ميكروويف,el microondas,
+es,es_0140,2,n,home,appliances,خلاط,la licuadora,
+es,es_0141,2,n,home,appliances,محمصة خبز,la tostadora,
+es,es_0142,2,n,home,appliances,مكنسة كهربائية,la aspiradora,
+es,es_0143,2,n,home,appliances,غسالة أطباق,el lavavajillas,
+es,es_0144,2,n,home,appliances,مجمد,el congelador,
+es,es_0145,2,n,home,appliances,مدفأة,el calefactor,
+es,es_0146,2,n,home,appliances,مجفف شعر,el secador de pelo,
+es,es_0147,2,n,home,appliances,مفتاح كهرباء,el interruptor,
+es,es_0148,2,n,home,appliances,مقبس كهرباء,el enchufe,
+es,es_0149,2,n,home,appliances,سلك كهرباء,el cable eléctrico,
+es,es_0150,3,n,home,appliances,مجفف ملابس,la secadora,
+es,es_0151,3,n,home,appliances,محضر طعام,el procesador de alimentos,
+es,es_0152,3,n,home,appliances,منقي هواء,el purificador de aire,
+es,es_0153,3,n,home,appliances,مرطب هواء,el humidificador,
+es,es_0154,3,n,home,appliances,منظم حرارة,el termostato,
+es,es_0155,1,n,home,garden_clean,حديقة,el jardín,
+es,es_0156,1,n,home,garden_clean,مكنسة يدوية,la escoba,
+es,es_0157,1,n,home,garden_clean,دلو,el cubo,
+es,es_0158,1,n,home,garden_clean,سلة مهملات,el cubo de basura,
+es,es_0159,1,n,home,garden_clean,عشب,el césped,
+es,es_0160,1,n,home,garden_clean,زهرة,la flor,
+es,es_0161,1,n,home,garden_clean,شجرة,el árbol,
+es,es_0162,1,n,home,garden_clean,سياج,la valla,
+es,es_0163,1,n,home,garden_clean,بوابة,el portón,
+es,es_0164,1,n,home,garden_clean,تربة,la tierra,
+es,es_0165,2,n,home,garden_clean,ممسحة أرضية,la fregona,
+es,es_0166,2,n,home,garden_clean,مجرود غبار,el recogedor,
+es,es_0167,2,n,home,garden_clean,منظف غسيل,el detergente,
+es,es_0168,2,n,home,garden_clean,خرطوم ماء,la manguera,
+es,es_0169,2,n,home,garden_clean,مرشة ماء,la regadera,
+es,es_0170,2,n,home,garden_clean,أصيص نبات,la maceta,
+es,es_0171,2,n,home,garden_clean,مجرفة,la pala,
+es,es_0172,2,n,home,garden_clean,مقعد حديقة,el asiento de jardín,
+es,es_0173,2,n,home,garden_clean,منفضة غبار,el plumero,
+es,es_0174,2,n,home,garden_clean,سلة غسيل,la cesta de ropa,
+es,es_0175,2,n,home,garden_clean,مشبك غسيل,la pinza de ropa,
+es,es_0176,3,n,home,garden_clean,جزازة عشب,el cortacésped,
+es,es_0177,3,n,home,garden_clean,مشط حديقة,el rastrillo,
+es,es_0178,3,n,home,garden_clean,عربة يدوية,la carretilla,
+es,es_0179,3,n,home,garden_clean,سماد طبيعي,el abono natural,
+es,es_0180,3,n,home,garden_clean,مقص تقليم,las tijeras de podar,
+es,es_0181,1,n,life,produce,تفاحة,la manzana,
+es,es_0182,1,n,life,produce,موزة,el plátano,
+es,es_0183,1,n,life,produce,عنب,las uvas,
+es,es_0184,1,n,life,produce,بطيخ,la sandía,
+es,es_0185,1,n,life,produce,فراولة,la fresa,
+es,es_0186,1,n,life,produce,ليمون,el limón,
+es,es_0187,1,n,life,produce,طماطم,el tomate,
+es,es_0188,1,n,life,produce,بطاطس,la patata,
+es,es_0189,1,n,life,produce,جزر,la zanahoria,
+es,es_0190,1,n,life,produce,بصل,la cebolla,
+es,es_0191,1,n,life,produce,خيار,el pepino,
+es,es_0192,1,n,life,produce,ثوم,el ajo,
+es,es_0193,1,n,life,produce,خس,la lechuga,
+es,es_0194,1,n,life,produce,ذرة,el maíz,
+es,es_0195,1,n,life,produce,كمثرى,la pera,
+es,es_0196,1,n,life,produce,خوخ,el melocotón,
+es,es_0197,2,n,life,produce,مانجو,el mango,
+es,es_0198,2,n,life,produce,أناناس,la piña,
+es,es_0199,2,n,life,produce,كرز,la cereza,
+es,es_0200,2,n,life,produce,مشمش,el albaricoque,
+es,es_0201,2,n,life,produce,تين,el higo,
+es,es_0202,2,n,life,produce,رمان,la granada,
+es,es_0203,2,n,life,produce,يوسفي,la mandarina,
+es,es_0204,2,n,life,produce,فلفل حلو,el pimiento,
+es,es_0205,2,n,life,produce,سبانخ,las espinacas,
+es,es_0206,2,n,life,produce,ملفوف,el repollo,
+es,es_0207,2,n,life,produce,باذنجان,la berenjena,
+es,es_0208,2,n,life,produce,كوسا,el calabacín,
+es,es_0209,3,n,life,produce,بروكلي,el brócoli,
+es,es_0210,3,n,life,produce,قرنبيط,la coliflor,
+es,es_0211,3,n,life,produce,فجل,el rábano,
+es,es_0212,3,n,life,produce,كرفس,el apio,
+es,es_0213,1,n,life,food_drink,ماء,el agua,
+es,es_0214,1,n,life,food_drink,خبز,el pan,
+es,es_0215,1,n,life,food_drink,حليب,la leche,
+es,es_0216,1,n,life,food_drink,جبن,el queso,
+es,es_0217,1,n,life,food_drink,بيضة,el huevo,
+es,es_0218,1,n,life,food_drink,زبدة,la mantequilla,
+es,es_0219,1,n,life,food_drink,عسل,la miel,
+es,es_0220,1,n,life,food_drink,شاي,el té,
+es,es_0221,1,n,life,food_drink,قهوة,el café,
+es,es_0222,1,n,life,food_drink,عصير,el jugo,
+es,es_0223,1,n,life,food_drink,دجاج,el pollo,
+es,es_0224,1,n,life,food_drink,سمك,el pescado,
+es,es_0225,1,n,life,food_drink,لحم بقر,la carne de res,
+es,es_0226,1,n,life,food_drink,حساء,la sopa,
+es,es_0227,1,n,life,food_drink,سلطة,la ensalada,
+es,es_0228,1,n,life,food_drink,كعكة,el pastel,
+es,es_0229,2,n,life,food_drink,زبادي,el yogur,
+es,es_0230,2,n,life,food_drink,مربى,la mermelada,
+es,es_0231,2,n,life,food_drink,معكرونة,la pasta,
+es,es_0232,2,n,life,food_drink,شطيرة,el sándwich,
+es,es_0233,2,n,life,food_drink,بسكويت,la galleta,
+es,es_0234,2,n,life,food_drink,مثلجات,el helado,
+es,es_0235,2,n,life,food_drink,لحم ضأن,el cordero,
+es,es_0236,2,n,life,food_drink,فطيرة,la empanada,
+es,es_0237,2,n,life,food_drink,فطور,el desayuno,
+es,es_0238,2,n,life,food_drink,غداء,el almuerzo,
+es,es_0239,2,n,life,food_drink,عشاء,la cena,
+es,es_0240,3,n,life,food_drink,وجبة خفيفة,la merienda,
+es,es_0241,3,n,life,food_drink,حساء مرق,el caldo,
+es,es_0242,3,n,life,food_drink,عجينة,la masa,
+es,es_0243,1,n,life,spices_grains,أرز,el arroz,
+es,es_0244,1,n,life,spices_grains,ملح,la sal,
+es,es_0245,1,n,life,spices_grains,سكر,el azúcar,
+es,es_0246,1,n,life,spices_grains,دقيق,la harina,
+es,es_0247,1,n,life,spices_grains,فلفل أسود,la pimienta negra,
+es,es_0248,1,n,life,spices_grains,قمح,el trigo,
+es,es_0249,1,n,life,spices_grains,فاصوليا,los frijoles,
+es,es_0250,2,n,life,spices_grains,عدس,las lentejas,
+es,es_0251,2,n,life,spices_grains,حمص,los garbanzos,
+es,es_0252,2,n,life,spices_grains,شوفان,la avena,
+es,es_0253,2,n,life,spices_grains,شعير,la cebada,
+es,es_0254,2,n,life,spices_grains,قرفة,la canela,
+es,es_0255,2,n,life,spices_grains,كمون,el comino,
+es,es_0256,2,n,life,spices_grains,نعناع,la menta,
+es,es_0257,2,n,life,spices_grains,زعتر,el tomillo,
+es,es_0258,2,n,life,spices_grains,زنجبيل,el jengibre,
+es,es_0259,2,n,life,spices_grains,سمسم,el sésamo,
+es,es_0260,2,n,life,spices_grains,لوز,la almendra,
+es,es_0261,2,n,life,spices_grains,جوز,la nuez,
+es,es_0262,3,n,life,spices_grains,كركم,la cúrcuma,
+es,es_0263,3,n,life,spices_grains,هيل,el cardamomo,
+es,es_0264,3,n,life,spices_grains,قرنفل,el clavo de olor,
+es,es_0265,3,n,life,spices_grains,كزبرة,el cilantro,
+es,es_0266,3,n,life,spices_grains,بقدونس,el perejil,
+es,es_0267,1,n,life,clothing,قميص,la camisa,
+es,es_0268,1,n,life,clothing,بنطال,los pantalones,
+es,es_0269,1,n,life,clothing,حذاء,los zapatos,
+es,es_0270,1,n,life,clothing,جورب,el calcetín,
+es,es_0271,1,n,life,clothing,معطف,el abrigo,
+es,es_0272,1,n,life,clothing,سترة,la chaqueta,
+es,es_0273,1,n,life,clothing,قبعة,el sombrero,
+es,es_0274,1,n,life,clothing,فستان,el vestido,
+es,es_0275,1,n,life,clothing,تنورة,la falda,
+es,es_0276,1,n,life,clothing,حزام,el cinturón,
+es,es_0277,1,n,life,clothing,حقيبة,el bolso,
+es,es_0278,1,n,life,clothing,نظارات,las gafas,
+es,es_0279,2,n,life,clothing,كنزة صوفية,el suéter,
+es,es_0280,2,n,life,clothing,وشاح,la bufanda,
+es,es_0281,2,n,life,clothing,قفازات,los guantes,
+es,es_0282,2,n,life,clothing,حذاء رياضي,las zapatillas deportivas,
+es,es_0283,2,n,life,clothing,حذاء طويل,las botas,
+es,es_0284,2,n,life,clothing,صندل,las sandalias,
+es,es_0285,2,n,life,clothing,خف منزلي,las zapatillas de casa,
+es,es_0286,2,n,life,clothing,بدلة رسمية,el traje,
+es,es_0287,2,n,life,clothing,ربطة عنق,la corbata,
+es,es_0288,2,n,life,clothing,ملابس نوم,el pijama,
+es,es_0289,2,n,life,clothing,جيب,el bolsillo,
+es,es_0290,2,n,life,clothing,زر,el botón,
+es,es_0291,3,n,life,clothing,سحاب,la cremallera,
+es,es_0292,3,n,life,clothing,ياقة,el cuello,
+es,es_0293,3,n,life,clothing,كم القميص,la manga,
+es,es_0294,3,n,life,clothing,مظلة مطر,el paraguas,
+es,es_0295,1,n,life,body_health,رأس,la cabeza,
+es,es_0296,1,n,life,body_health,وجه,la cara,
+es,es_0297,1,n,life,body_health,عين,el ojo,
+es,es_0298,1,n,life,body_health,أذن,la oreja,
+es,es_0299,1,n,life,body_health,أنف,la nariz,
+es,es_0300,1,n,life,body_health,فم,la boca,
+es,es_0301,1,n,life,body_health,سن,el diente,
+es,es_0302,1,n,life,body_health,شعر,el cabello,
+es,es_0303,1,n,life,body_health,يد,la mano,
+es,es_0304,1,n,life,body_health,إصبع,el dedo,
+es,es_0305,1,n,life,body_health,ذراع,el brazo,
+es,es_0306,1,n,life,body_health,ساق,la pierna,
+es,es_0307,1,n,life,body_health,قدم,el pie,
+es,es_0308,1,n,life,body_health,قلب,el corazón,
+es,es_0309,1,n,life,body_health,صحة,la salud,
+es,es_0310,1,n,life,body_health,دواء,la medicina,
+es,es_0311,2,n,life,body_health,رقبة,el cuello de cuerpo,
+es,es_0312,2,n,life,body_health,كتف,el hombro,
+es,es_0313,2,n,life,body_health,ظهر,la espalda,
+es,es_0314,2,n,life,body_health,ركبة,la rodilla,
+es,es_0315,2,n,life,body_health,معدة,el estómago,
+es,es_0316,2,n,life,body_health,لسان,la lengua,
+es,es_0317,2,n,life,body_health,جبين,la frente,
+es,es_0318,2,n,life,body_health,كوع,el codo,
+es,es_0319,2,n,life,body_health,معصم,la muñeca,
+es,es_0320,2,n,life,body_health,كاحل,el tobillo,
+es,es_0321,2,n,life,body_health,حمى,la fiebre,
+es,es_0322,2,n,life,body_health,سعال,la tos,
+es,es_0323,2,n,life,body_health,صداع,el dolor de cabeza,
+es,es_0324,3,n,life,body_health,ضمادة,la venda,
+es,es_0325,3,n,life,body_health,فيتامين,la vitamina,
+es,es_0326,3,n,life,body_health,مناعة,la inmunidad,
+es,es_0327,1,n,life,family_traits,عائلة,la familia,
+es,es_0328,1,n,life,family_traits,أب,el padre,
+es,es_0329,1,n,life,family_traits,أم,la madre,
+es,es_0330,1,n,life,family_traits,أخ,el hermano,
+es,es_0331,1,n,life,family_traits,أخت,la hermana,
+es,es_0332,1,n,life,family_traits,ابن,el hijo,
+es,es_0333,1,n,life,family_traits,ابنة,la hija,
+es,es_0334,1,n,life,family_traits,جد,el abuelo,
+es,es_0335,1,n,life,family_traits,جدة,la abuela,
+es,es_0336,1,n,life,family_traits,صديق,el amigo,
+es,es_0337,1,n,life,family_traits,طفل,el niño,
+es,es_0338,1,adj,life,family_traits,سعيد,feliz,
+es,es_0339,1,adj,life,family_traits,لطيف,amable,
+es,es_0340,1,adj,life,family_traits,قوي,fuerte,
+es,es_0341,1,adj,life,family_traits,ذكي,inteligente,
+es,es_0342,1,adj,life,family_traits,هادئ,tranquilo,
+es,es_0343,2,n,life,family_traits,عم أو خال,el tío,
+es,es_0344,2,n,life,family_traits,عمة أو خالة,la tía,
+es,es_0345,2,n,life,family_traits,ابن العم,el primo,
+es,es_0346,2,n,life,family_traits,جار,el vecino,
+es,es_0347,2,adj,life,family_traits,صادق,honesto,
+es,es_0348,2,adj,life,family_traits,شجاع,valiente,
+es,es_0349,2,adj,life,family_traits,صبور,paciente,
+es,es_0350,2,adj,life,family_traits,مهذب,educado,
+es,es_0351,2,adj,life,family_traits,نشيط,activo,
+es,es_0352,2,adj,life,family_traits,متعاون,colaborador,
+es,es_0353,2,adj,life,family_traits,ممتن,agradecido,
+es,es_0354,2,adj,life,family_traits,متفائل,optimista,
+es,es_0355,3,adj,life,family_traits,كريم,generoso,
+es,es_0356,3,adj,life,family_traits,متواضع,humilde,
+es,es_0357,3,adj,life,family_traits,حكيم,sabio,
+es,es_0358,3,adj,life,family_traits,مسؤول,responsable,
+es,es_0359,3,adj,life,family_traits,فضولي للعلم,curioso,
+es,es_0360,3,adj,life,family_traits,مبدع,creativo,
+es,es_0361,1,n,study,school,مدرسة,la escuela,
+es,es_0362,1,n,study,school,كتاب,el libro,
+es,es_0363,1,n,study,school,دفتر,el cuaderno,
+es,es_0364,1,n,study,school,قلم حبر,el bolígrafo,
+es,es_0365,1,n,study,school,قلم رصاص,el lápiz,
+es,es_0366,1,n,study,school,ممحاة,la goma de borrar,
+es,es_0367,1,n,study,school,مسطرة,la regla,
+es,es_0368,1,n,study,school,حقيبة ظهر,la mochila,
+es,es_0369,1,n,study,school,فصل دراسي,el aula,
+es,es_0370,1,n,study,school,معلم,el profesor,
+es,es_0371,1,n,study,school,طالب,el estudiante,
+es,es_0372,1,n,study,school,درس,la lección,
+es,es_0373,1,n,study,school,واجب منزلي,la tarea,
+es,es_0374,1,n,study,school,امتحان,el examen,
+es,es_0375,1,n,study,school,مكتبة,la biblioteca,
+es,es_0376,2,n,study,school,جامعة,la universidad,
+es,es_0377,2,n,study,school,سبورة,la pizarra,
+es,es_0378,2,n,study,school,مبراة,el sacapuntas,
+es,es_0379,2,n,study,school,مقص ورق,las tijeras,
+es,es_0380,2,n,study,school,صمغ,el pegamento,
+es,es_0381,2,n,study,school,قاموس,el diccionario,
+es,es_0382,2,n,study,school,صفحة,la página,
+es,es_0383,2,n,study,school,مادة دراسية,la asignatura,
+es,es_0384,2,n,study,school,درجة علمية,la calificación,
+es,es_0385,2,n,study,school,شهادة,el certificado,
+es,es_0386,2,n,study,school,مختبر,el laboratorio,
+es,es_0387,3,n,study,school,منهج دراسي,el programa de estudios,
+es,es_0388,3,n,study,school,محاضرة,la conferencia,
+es,es_0389,3,n,study,school,بحث علمي,la investigación,
+es,es_0390,3,n,study,school,تخرج,la graduación,
+es,es_0391,1,n,study,office_tech,حاسوب,la computadora,
+es,es_0392,1,n,study,office_tech,هاتف,el teléfono,
+es,es_0393,1,n,study,office_tech,شاشة,la pantalla,
+es,es_0394,1,n,study,office_tech,لوحة مفاتيح,el teclado,
+es,es_0395,1,n,study,office_tech,فأرة حاسوب,el ratón,
+es,es_0396,1,n,study,office_tech,إنترنت,el internet,
+es,es_0397,1,n,study,office_tech,مكتب,el escritorio,
+es,es_0398,1,n,study,office_tech,ورقة,el papel,
+es,es_0399,1,n,study,office_tech,ملف,el archivo,
+es,es_0400,1,n,study,office_tech,رسالة,el mensaje,
+es,es_0401,1,n,study,office_tech,بريد إلكتروني,el correo electrónico,
+es,es_0402,1,n,study,office_tech,بطارية,la batería,
+es,es_0403,1,n,study,office_tech,شاحن,el cargador,
+es,es_0404,2,n,study,office_tech,حاسوب محمول,la computadora portátil,
+es,es_0405,2,n,study,office_tech,جهاز لوحي,la tableta,
+es,es_0406,2,n,study,office_tech,طابعة,la impresora,
+es,es_0407,2,n,study,office_tech,مجلد,la carpeta,
+es,es_0408,2,n,study,office_tech,كلمة مرور,la contraseña,
+es,es_0409,2,n,study,office_tech,موقع إلكتروني,el sitio web,
+es,es_0410,2,n,study,office_tech,تطبيق,la aplicación,
+es,es_0411,2,n,study,office_tech,سماعات رأس,los auriculares,
+es,es_0412,2,n,study,office_tech,مكبر صوت,el altavoz,
+es,es_0413,2,n,study,office_tech,كاميرا,la cámara,
+es,es_0414,2,n,study,office_tech,دباسة,la grapadora,
+es,es_0415,2,n,study,office_tech,مشبك ورق,el sujetapapeles,
+es,es_0416,3,n,study,office_tech,برمجيات,el software,
+es,es_0417,3,n,study,office_tech,عتاد حاسوب,el hardware,
+es,es_0418,3,n,study,office_tech,قاعدة بيانات,la base de datos,
+es,es_0419,3,n,study,office_tech,نسخة احتياطية,la copia de seguridad,
+es,es_0420,3,n,study,office_tech,تحديث,la actualización,
+es,es_0421,1,n,study,numbers_time,صفر,cero,
+es,es_0422,1,n,study,numbers_time,واحد,uno,
+es,es_0423,1,n,study,numbers_time,عشرة,diez,
+es,es_0424,1,n,study,numbers_time,مئة,cien,
+es,es_0425,1,n,study,numbers_time,ألف,mil,
+es,es_0426,1,n,study,numbers_time,وقت,el tiempo,
+es,es_0427,1,n,study,numbers_time,ثانية,el segundo,
+es,es_0428,1,n,study,numbers_time,دقيقة,el minuto,
+es,es_0429,1,n,study,numbers_time,ساعة زمنية,la hora,
+es,es_0430,1,n,study,numbers_time,يوم,el día,
+es,es_0431,1,n,study,numbers_time,أسبوع,la semana,
+es,es_0432,1,n,study,numbers_time,شهر,el mes,
+es,es_0433,1,n,study,numbers_time,سنة,el año,
+es,es_0434,1,n,study,numbers_time,صباح,la mañana,
+es,es_0435,1,n,study,numbers_time,مساء,la tarde,
+es,es_0436,1,n,study,numbers_time,ليل,la noche,
+es,es_0437,1,adv,study,numbers_time,اليوم,hoy,
+es,es_0438,1,adv,study,numbers_time,غداً,mañana,
+es,es_0439,1,adv,study,numbers_time,أمس,ayer,
+es,es_0440,2,n,study,numbers_time,ظهيرة,el mediodía,
+es,es_0441,2,n,study,numbers_time,منتصف الليل,la medianoche,
+es,es_0442,2,n,study,numbers_time,تقويم,el calendario,
+es,es_0443,2,n,study,numbers_time,جدول مواعيد,el horario,
+es,es_0444,2,n,study,numbers_time,فصل الربيع,la primavera,
+es,es_0445,2,n,study,numbers_time,فصل الصيف,el verano,
+es,es_0446,2,n,study,numbers_time,فصل الخريف,el otoño,
+es,es_0447,2,n,study,numbers_time,فصل الشتاء,el invierno,
+es,es_0448,3,n,study,numbers_time,عقد زمني,la década,
+es,es_0449,3,n,study,numbers_time,قرن زمني,el siglo,
+es,es_0450,3,n,study,numbers_time,موعد نهائي,la fecha límite,
+es,es_0451,1,v,study,core_verbs,يقرأ,leer,
+es,es_0452,1,v,study,core_verbs,يكتب,escribir,
+es,es_0453,1,v,study,core_verbs,يتعلم,aprender,
+es,es_0454,1,v,study,core_verbs,يدرس,estudiar,
+es,es_0455,1,v,study,core_verbs,يسمع,escuchar,
+es,es_0456,1,v,study,core_verbs,يتحدث,hablar,
+es,es_0457,1,v,study,core_verbs,يرى,ver,
+es,es_0458,1,v,study,core_verbs,يذهب,ir,
+es,es_0459,1,v,study,core_verbs,يأتي,venir,
+es,es_0460,1,v,study,core_verbs,يأكل,comer,
+es,es_0461,1,v,study,core_verbs,يشرب,beber,
+es,es_0462,1,v,study,core_verbs,ينام,dormir,
+es,es_0463,1,v,study,core_verbs,يعمل,trabajar,
+es,es_0464,1,v,study,core_verbs,يلعب,jugar,
+es,es_0465,1,v,study,core_verbs,يساعد,ayudar,
+es,es_0466,1,v,study,core_verbs,يعرف,saber,
+es,es_0467,1,v,study,core_verbs,يفكر,pensar,
+es,es_0468,1,v,study,core_verbs,يفتح,abrir,
+es,es_0469,1,v,study,core_verbs,يغلق,cerrar,
+es,es_0470,2,v,study,core_verbs,يفهم,entender,
+es,es_0471,2,v,study,core_verbs,يتذكر,recordar,
+es,es_0472,2,v,study,core_verbs,ينسى,olvidar,
+es,es_0473,2,v,study,core_verbs,يشرح,explicar,
+es,es_0474,2,v,study,core_verbs,يسأل,preguntar,
+es,es_0475,2,v,study,core_verbs,يجيب,responder,
+es,es_0476,2,v,study,core_verbs,يحاول,intentar,
+es,es_0477,2,v,study,core_verbs,يبدأ,empezar,
+es,es_0478,2,v,study,core_verbs,ينهي,terminar,
+es,es_0479,2,v,study,core_verbs,يبني,construir,
+es,es_0480,2,v,study,core_verbs,يختار,elegir,
+es,es_0481,3,v,study,core_verbs,يحلل,analizar,
+es,es_0482,3,v,study,core_verbs,يقارن,comparar,
+es,es_0483,3,v,study,core_verbs,ينظم,organizar,
+es,es_0484,3,v,study,core_verbs,يحسن,mejorar,
+es,es_0485,3,v,study,core_verbs,يكتشف,descubrir,
+es,es_0486,1,n,study,grammar_links,أنا,yo,
+es,es_0487,1,n,study,grammar_links,أنت,tú,
+es,es_0488,1,n,study,grammar_links,نحن,nosotros,
+es,es_0489,1,n,study,grammar_links,هو,él,
+es,es_0490,1,n,study,grammar_links,هي,ella,
+es,es_0491,1,n,study,grammar_links,هم,ellos,
+es,es_0492,1,adv,study,grammar_links,هنا,aquí,
+es,es_0493,1,adv,study,grammar_links,هناك,allí,
+es,es_0494,1,adv,study,grammar_links,الآن,ahora,
+es,es_0495,1,adv,study,grammar_links,دائماً,siempre,
+es,es_0496,1,adv,study,grammar_links,أبداً,nunca,
+es,es_0497,1,adv,study,grammar_links,معاً,juntos,
+es,es_0498,1,adv,study,grammar_links,و,y,
+es,es_0499,1,adv,study,grammar_links,أو,o,
+es,es_0500,1,adv,study,grammar_links,لكن,pero,
+es,es_0501,1,adv,study,grammar_links,لأن,porque,
+es,es_0502,1,adv,study,grammar_links,في,en,
+es,es_0503,1,adv,study,grammar_links,على,sobre,
+es,es_0504,1,adv,study,grammar_links,تحت,debajo,
+es,es_0505,2,adv,study,grammar_links,بين,entre,
+es,es_0506,2,adv,study,grammar_links,قبل,antes,
+es,es_0507,2,adv,study,grammar_links,بعد,después,
+es,es_0508,2,adv,study,grammar_links,خلال,durante,
+es,es_0509,2,adv,study,grammar_links,أحياناً,a veces,
+es,es_0510,2,adv,study,grammar_links,غالباً,a menudo,
+es,es_0511,2,adv,study,grammar_links,سريعاً,rápidamente,
+es,es_0512,2,adv,study,grammar_links,ببطء,lentamente,
+es,es_0513,3,adv,study,grammar_links,ومع ذلك,sin embargo,
+es,es_0514,3,adv,study,grammar_links,لذلك,por lo tanto,
+es,es_0515,3,adv,study,grammar_links,بينما,mientras,
+es,es_0516,1,phr,study,polite_phrases,مرحباً,hola,
+es,es_0517,1,phr,study,polite_phrases,صباح الخير,buenos días,
+es,es_0518,1,phr,study,polite_phrases,مساء الخير,buenas tardes,
+es,es_0519,1,phr,study,polite_phrases,تصبح على خير,buenas noches,
+es,es_0520,1,phr,study,polite_phrases,من فضلك,por favor,
+es,es_0521,1,phr,study,polite_phrases,شكراً لك,gracias,
+es,es_0522,1,phr,study,polite_phrases,عفواً,de nada,
+es,es_0523,1,phr,study,polite_phrases,لو سمحت,disculpe,
+es,es_0524,1,phr,study,polite_phrases,أنا آسف,lo siento,
+es,es_0525,1,phr,study,polite_phrases,إلى اللقاء,adiós,
+es,es_0526,1,phr,study,polite_phrases,نعم,sí,
+es,es_0527,1,phr,study,polite_phrases,لا,no,
+es,es_0528,2,phr,study,polite_phrases,كيف حالك,cómo estás,
+es,es_0529,2,phr,study,polite_phrases,أنا بخير,estoy bien,
+es,es_0530,2,phr,study,polite_phrases,تشرفت بلقائك,mucho gusto,
+es,es_0531,2,phr,study,polite_phrases,أراك لاحقاً,hasta luego,
+es,es_0532,2,phr,study,polite_phrases,اعتن بنفسك,cuídate,
+es,es_0533,2,phr,study,polite_phrases,لا مشكلة,no hay problema,
+es,es_0534,2,phr,study,polite_phrases,بالتأكيد,claro que sí,
+es,es_0535,2,phr,study,polite_phrases,عمل رائع,buen trabajo,
+es,es_0536,3,phr,study,polite_phrases,أقدر مساعدتك,agradezco tu ayuda,
+es,es_0537,3,phr,study,polite_phrases,هل يمكنك المساعدة,me puedes ayudar,
+es,es_0538,3,phr,study,polite_phrases,يوم سعيد لك,que tengas un buen día,
+es,es_0539,3,phr,study,polite_phrases,أتمنى لك التوفيق,te deseo éxito,
+es,es_0540,3,phr,study,polite_phrases,أشكرك جزيلاً,muchas gracias,
+de,de_001,1,noun,home,food_and_drink,الماء,das Wasser,
+de,de_002,1,noun,home,food_and_drink,الخبز,das Brot,
+de,de_003,1,noun,home,food_and_drink,الحليب,die Milch,
+de,de_004,1,noun,home,food_and_drink,التفاحة,der Apfel,
+de,de_005,1,noun,home,food_and_drink,القهوة,der Kaffee,
+de,de_006,1,noun,home,food_and_drink,الشاي,der Tee,
+de,de_007,1,noun,home,food_and_drink,البيض,das Ei,
+de,de_008,1,noun,home,food_and_drink,الجبن,der Käse,
+de,de_009,1,noun,home,food_and_drink,اللحم,das Fleisch,
+de,de_010,1,noun,home,food_and_drink,السمك,der Fisch,
+de,de_011,1,noun,home,food_and_drink,الأرز,der Reis,
+de,de_012,1,noun,home,food_and_drink,السكر,der Zucker,
+de,de_013,1,noun,home,food_and_drink,الملح,das Salz,
+de,de_014,1,noun,home,food_and_drink,الزبدة,die Butter,
+de,de_015,1,noun,home,food_and_drink,الخضروات,das Gemüse,
+de,de_016,1,noun,home,food_and_drink,الفاكهة,das Obst,
+de,de_017,1,noun,home,food_and_drink,العصير,der Saft,
+de,de_018,1,noun,home,food_and_drink,الموزة,die Banane,
+de,de_019,1,noun,home,food_and_drink,الحساء,die Suppe,
+de,de_020,1,noun,home,food_and_drink,المعكرونة,die Nudeln,
+de,de_021,1,noun,health,body_and_wellbeing,الرأس,der Kopf,
+de,de_022,1,noun,health,body_and_wellbeing,العين,das Auge,
+de,de_023,1,noun,health,body_and_wellbeing,الأذن,das Ohr,
+de,de_024,1,noun,health,body_and_wellbeing,الأنف,die Nase,
+de,de_025,1,noun,health,body_and_wellbeing,الفم,der Mund,
+de,de_026,1,noun,health,body_and_wellbeing,اليد,die Hand,
+de,de_027,1,noun,health,body_and_wellbeing,الذراع,der Arm,
+de,de_028,1,noun,health,body_and_wellbeing,الرجل,das Bein,
+de,de_029,1,noun,health,body_and_wellbeing,القدم,der Fuß,
+de,de_030,1,noun,health,body_and_wellbeing,الأصبع,der Finger,
+de,de_031,1,noun,health,body_and_wellbeing,الظهر,der Rücken,
+de,de_032,1,noun,health,body_and_wellbeing,البطن,der Bauch,
+de,de_033,1,noun,health,body_and_wellbeing,القلب,das Herz,
+de,de_034,1,noun,health,body_and_wellbeing,الدم,das Blut,
+de,de_035,1,noun,health,body_and_wellbeing,الجلد,die Haut,
+de,de_036,1,noun,health,body_and_wellbeing,الشعر,das Haar,
+de,de_037,1,noun,health,body_and_wellbeing,السن,der Zahn,
+de,de_038,1,noun,health,body_and_wellbeing,الحلق,der Hals,
+de,de_039,1,noun,health,body_and_wellbeing,الجسم,der Körper,
+de,de_040,1,noun,health,body_and_wellbeing,الطبيب,der Arzt,
+de,de_041,2,noun,home,rooms_and_furniture,البيت,das Haus,
+de,de_042,2,noun,home,rooms_and_furniture,الشقة,die Wohnung,
+de,de_043,2,noun,home,rooms_and_furniture,الغرفة,das Zimmer,
+de,de_044,2,noun,home,rooms_and_furniture,المطبخ,die Küche,
+de,de_045,2,noun,home,rooms_and_furniture,الحمام,das Bad,
+de,de_046,2,noun,home,rooms_and_furniture,الطاولة,der Tisch,
+de,de_047,2,noun,home,rooms_and_furniture,الكرسي,der Stuhl,
+de,de_048,2,noun,home,rooms_and_furniture,السرير,das Bett,
+de,de_049,2,noun,home,rooms_and_furniture,الخزانة,der Schrank,
+de,de_050,2,noun,home,rooms_and_furniture,الباب,die Tür,
+de,de_051,2,noun,home,rooms_and_furniture,النافذة,das Fenster,
+de,de_052,2,noun,home,rooms_and_furniture,الجدار,die Wand,
+de,de_053,2,noun,home,rooms_and_furniture,الأرضية,der Boden,
+de,de_054,2,noun,home,rooms_and_furniture,المصباح,die Lampe,
+de,de_055,2,noun,home,rooms_and_furniture,المرآة,der Spiegel,
+de,de_056,2,noun,home,rooms_and_furniture,الأريكة,das Sofa,
+de,de_057,2,noun,home,rooms_and_furniture,السجادة,der Teppich,
+de,de_058,2,noun,home,rooms_and_furniture,المفتاح,der Schlüssel,
+de,de_059,2,noun,home,rooms_and_furniture,الهاتف,das Telefon,
+de,de_060,2,noun,home,rooms_and_furniture,التلفاز,der Fernseher,
+de,de_061,2,noun,home,clothing,الملابس,die Kleidung,
+de,de_062,2,noun,home,clothing,القميص,das Hemd,
+de,de_063,2,noun,home,clothing,البنطال,die Hose,
+de,de_064,2,noun,home,clothing,الفستان,das Kleid,
+de,de_065,2,noun,home,clothing,التنورة,der Rock,
+de,de_066,2,noun,home,clothing,السترة,die Jacke,
+de,de_067,2,noun,home,clothing,المعطف,der Mantel,
+de,de_068,2,noun,home,clothing,الحذاء,der Schuh,
+de,de_069,2,noun,home,clothing,الجورب,die Socke,
+de,de_070,2,noun,home,clothing,القبعة,der Hut,
+de,de_071,2,noun,home,clothing,النظارات,die Brille,
+de,de_072,2,noun,home,clothing,الحقيبة,die Tasche,
+de,de_073,2,noun,home,clothing,الحزام,der Gürtel,
+de,de_074,2,noun,home,clothing,القفاز,der Handschuh,
+de,de_075,2,noun,home,clothing,الوشاح,der Schal,
+de,de_076,2,noun,home,clothing,الكنزة,der Pullover,
+de,de_077,2,noun,home,clothing,القميص القطني,das T-Shirt,
+de,de_078,2,noun,home,clothing,البدلة,der Anzug,
+de,de_079,2,noun,home,clothing,الملابس الداخلية,die Unterwäsche,
+de,de_080,2,noun,home,clothing,الحذاء الطويل,der Stiefel,
+de,de_081,2,noun,life,transport_and_directions,السيارة,das Auto,
+de,de_082,2,noun,life,transport_and_directions,الحافلة,der Bus,
+de,de_083,2,noun,life,transport_and_directions,القطار,der Zug,
+de,de_084,2,noun,life,transport_and_directions,الدراجة,das Fahrrad,
+de,de_085,2,noun,life,transport_and_directions,الطائرة,das Flugzeug,
+de,de_086,2,noun,life,transport_and_directions,السفينة,das Schiff,
+de,de_087,2,noun,life,transport_and_directions,الشارع,die Straße,
+de,de_088,2,noun,life,transport_and_directions,المحطة,der Bahnhof,
+de,de_089,2,noun,life,transport_and_directions,المطار,der Flughafen,
+de,de_090,2,noun,life,transport_and_directions,موقف الحافلة,die Haltestelle,
+de,de_091,2,noun,life,transport_and_directions,المدينة,die Stadt,
+de,de_092,2,noun,life,transport_and_directions,القرية,das Dorf,
+de,de_093,2,noun,life,transport_and_directions,الحديقة العامة,der Park,
+de,de_094,2,noun,life,transport_and_directions,الساحة,der Platz,
+de,de_095,2,noun,life,transport_and_directions,الجسر,die Brücke,
+de,de_096,2,noun,life,transport_and_directions,الفندق,das Hotel,
+de,de_097,2,noun,life,transport_and_directions,المطعم,das Restaurant,
+de,de_098,2,noun,life,transport_and_directions,المصرف,die Bank,
+de,de_099,2,noun,life,transport_and_directions,البريد,die Post,
+de,de_100,2,noun,life,transport_and_directions,المدرسة,die Schule,
+de,de_101,2,noun,life,weather_and_nature,الشمس,die Sonne,
+de,de_102,2,noun,life,weather_and_nature,القمر,der Mond,
+de,de_103,2,noun,life,weather_and_nature,النجم,der Stern,
+de,de_104,2,noun,life,weather_and_nature,السماء,der Himmel,
+de,de_105,2,noun,life,weather_and_nature,الأرض,die Erde,
+de,de_106,2,noun,life,weather_and_nature,المطر,der Regen,
+de,de_107,2,noun,life,weather_and_nature,الثلج,der Schnee,
+de,de_108,2,noun,life,weather_and_nature,الريح,der Wind,
+de,de_109,2,noun,life,weather_and_nature,السحابة,die Wolke,
+de,de_110,2,noun,life,weather_and_nature,الشجرة,der Baum,
+de,de_111,2,noun,life,weather_and_nature,الزهرة,die Blume,
+de,de_112,2,noun,life,family_and_people,الأب,der Vater,
+de,de_113,2,noun,life,family_and_people,الأم,die Mutter,
+de,de_114,2,noun,life,family_and_people,الابن,der Sohn,
+de,de_115,2,noun,life,family_and_people,الابنة,die Tochter,
+de,de_116,2,noun,life,family_and_people,الأخ,der Bruder,
+de,de_117,2,noun,life,family_and_people,الأخت,die Schwester,
+de,de_118,2,noun,life,family_and_people,الطفل,das Kind,
+de,de_119,2,noun,life,family_and_people,الرجل,der Mann,
+de,de_120,2,noun,life,family_and_people,المرأة,die Frau,
+de,02_t1_008,1,phrase,basics,courtesy,على الرحب والسعة,Gern geschehen,
+de,02_t1_021,1,noun,home,food_and_drink,الفطور,das Frühstück,
+de,02_t1_022,1,noun,home,food_and_drink,الغداء,das Mittagessen,
+de,02_t1_023,1,noun,home,food_and_drink,العشاء,das Abendessen,
+en,02_t1_040,1,noun,home,food_and_drink,اللحم,Meat,
+en,02_t1_042,1,noun,home,food_and_drink,الفاكهة,Fruit,
+en,02_t1_043,1,noun,home,food_and_drink,الخضروات,Vegetables,
+es,02_t1_055,1,phrase,basics,courtesy,عذراً,Perdón,
+es,02_t1_057,1,noun,home,food_and_drink,الماء,Agua,
+es,02_t1_058,1,noun,home,food_and_drink,الخبز,Pan,
+es,02_t1_059,1,noun,home,food_and_drink,الحليب,Leche,
+es,02_t1_060,1,noun,home,food_and_drink,القهوة,Café,
+es,02_t1_061,1,noun,home,food_and_drink,الشاي,Té,
+es,02_t1_062,1,noun,home,food_and_drink,التفاحة,Manzana,
+es,02_t1_063,1,noun,home,food_and_drink,اللحم,Carne,
+es,02_t1_064,1,noun,home,food_and_drink,الأرز,Arroz,
+es,02_t1_065,1,noun,home,food_and_drink,الفاكهة,Fruta,
+es,02_t1_066,1,noun,home,food_and_drink,الخضروات,Verdura,
+es,02_t1_067,1,noun,home,food_and_drink,الفطور,Desayuno,
+es,02_t1_068,1,noun,home,food_and_drink,الغداء,Almuerzo,
+es,02_t1_069,1,noun,home,food_and_drink,العشاء,Cena,
+fr,02_t1_071,1,phrase,basics,greetings,صباح الخير,Bon matin,
+fr,02_t1_079,1,phrase,basics,courtesy,آسف,Désolé,
+fr,02_t1_084,1,noun,home,food_and_drink,الشاي,Le thé,
+fr,02_t1_085,1,noun,home,food_and_drink,التفاحة,La pomme,
+fr,02_t1_086,1,noun,home,food_and_drink,اللحم,La viande,
+fr,02_t1_087,1,noun,home,food_and_drink,الأرز,Le riz,
+fr,02_t1_088,1,noun,home,food_and_drink,الفاكهة,Le fruit,
+fr,02_t1_089,1,noun,home,food_and_drink,الخضروات,Le légume,
+fr,02_t1_090,1,noun,home,food_and_drink,الفطور,Le petit-déjeuner,
+fr,02_t1_091,1,noun,home,food_and_drink,الغداء,Le déjeuner,
+fr,02_t1_092,1,noun,home,food_and_drink,العشاء,Le dîner,
+it,02_t1_101,1,phrase,basics,courtesy,عذراً,Mi scusi,
+it,02_t1_103,1,noun,home,food_and_drink,الماء,L'acqua,
+it,02_t1_104,1,noun,home,food_and_drink,الخبز,Il pane,
+it,02_t1_105,1,noun,home,food_and_drink,الحليب,Il latte,
+it,02_t1_106,1,noun,home,food_and_drink,القهوة,Il caffè,
+it,02_t1_107,1,noun,home,food_and_drink,الشاي,Il tè,
+it,02_t1_108,1,noun,home,food_and_drink,التفاحة,La mela,
+it,02_t1_109,1,noun,home,food_and_drink,اللحم,La carne,
+it,02_t1_110,1,noun,home,food_and_drink,الأرز,Il riso,
+it,02_t1_111,1,noun,home,food_and_drink,الفاكهة,La frutta,
+it,02_t1_112,1,noun,home,food_and_drink,الخضروات,La verdura,
+it,02_t1_113,1,noun,home,food_and_drink,الفطور,La colazione,
+it,02_t1_114,1,noun,home,food_and_drink,الغداء,Il pranzo,
+it,02_t1_115,1,noun,home,food_and_drink,العشاء,La cena,
+pt-BR,02_t1_116,1,phrase,basics,greetings,مرحباً,Olá,
+pt-BR,02_t1_117,1,phrase,basics,greetings,صباح الخير,Bom dia,
+pt-BR,02_t1_118,1,phrase,basics,greetings,مساء الخير,Boa noite,
+pt-BR,02_t1_120,1,phrase,basics,greetings,وداعاً,Tchau,
+pt-BR,02_t1_121,1,phrase,basics,courtesy,من فضلك,Por favor,
+pt-BR,02_t1_122,1,phrase,basics,courtesy,شكراً,Obrigado,
+pt-BR,02_t1_123,1,phrase,basics,courtesy,على الرحب والسعة,De nada,
+pt-BR,02_t1_124,1,phrase,basics,courtesy,عذراً,Com licença,
+pt-BR,02_t1_125,1,phrase,basics,courtesy,آسف,Desculpe,
+pt-BR,02_t1_126,1,noun,home,food_and_drink,الماء,Água,
+pt-BR,02_t1_127,1,noun,home,food_and_drink,الخبز,Pão,
+pt-BR,02_t1_128,1,noun,home,food_and_drink,الحليب,Leite,
+pt-BR,02_t1_129,1,noun,home,food_and_drink,القهوة,Café,
+pt-BR,02_t1_130,1,noun,home,food_and_drink,الشاي,Chá,
+pt-BR,02_t1_131,1,noun,home,food_and_drink,التفاحة,Maçã,
+pt-BR,02_t1_132,1,noun,home,food_and_drink,اللحم,Carne,
+pt-BR,02_t1_133,1,noun,home,food_and_drink,الأرز,Arroz,
+pt-BR,02_t1_134,1,noun,home,food_and_drink,الفاكهة,Fruta,
+pt-BR,02_t1_135,1,noun,home,food_and_drink,الخضروات,Legume,
+pt-BR,02_t1_136,1,noun,home,food_and_drink,الفطور,Café da manhã,
+pt-BR,02_t1_137,1,noun,home,food_and_drink,الغداء,Almoço,
+pt-BR,02_t1_138,1,noun,home,food_and_drink,العشاء,Jantar,
+nl,02_t1_139,1,phrase,basics,greetings,مرحباً,Hallo,
+nl,02_t1_140,1,phrase,basics,greetings,صباح الخير,Goedemorgen,
+nl,02_t1_141,1,phrase,basics,greetings,مساء الخير,Goedenavond,
+nl,02_t1_142,1,phrase,basics,greetings,تصبح على خير,Welterusten,
+nl,02_t1_143,1,phrase,basics,greetings,وداعاً,Tot ziens,
+nl,02_t1_144,1,phrase,basics,courtesy,من فضلك,Alstublieft,
+nl,02_t1_145,1,phrase,basics,courtesy,شكراً,Dank u,
+nl,02_t1_146,1,phrase,basics,courtesy,على الرحب والسعة,Graag gedaan,
+nl,02_t1_147,1,phrase,basics,courtesy,عذراً,Excuseer,
+nl,02_t1_148,1,phrase,basics,courtesy,آسف,Het spijt me,
+nl,02_t1_149,1,noun,home,food_and_drink,الماء,Water,
+nl,02_t1_150,1,noun,home,food_and_drink,الخبز,Brood,
+nl,02_t1_151,1,noun,home,food_and_drink,الحليب,Melk,
+nl,02_t1_152,1,noun,home,food_and_drink,القهوة,Koffie,
+nl,02_t1_153,1,noun,home,food_and_drink,الشاي,Thee,
+nl,02_t1_154,1,noun,home,food_and_drink,التفاحة,Appel,
+nl,02_t1_155,1,noun,home,food_and_drink,اللحم,Vlees,
+nl,02_t1_156,1,noun,home,food_and_drink,الأرز,Rijst,
+nl,02_t1_157,1,noun,home,food_and_drink,الفاكهة,Fruit,
+nl,02_t1_158,1,noun,home,food_and_drink,الخضروات,Groente,
+nl,02_t1_159,1,noun,home,food_and_drink,الفطور,Ontbijt,
+nl,02_t1_160,1,noun,home,food_and_drink,الغداء,Lunch,
+de,de_q_1,1,pronoun,basics,questions,من,wer,
+de,de_q_2,1,pronoun,basics,questions,ماذا,was,
+de,de_q_3,1,adverb,basics,questions,أين,wo,
+de,de_q_4,1,adverb,basics,questions,متى,wann,
+de,de_q_5,1,adverb,basics,questions,لماذا,warum,
+de,de_q_6,1,adverb,basics,questions,كيف,wie,
+de,de_n_3,1,noun,basics,numbers_and_time,ساعة,die Stunde,
+de,de_n_4,1,noun,basics,numbers_and_time,يوم,der Tag,
+de,de_n_5,1,noun,basics,numbers_and_time,أسبوع,die Woche,
+de,de_n_6,1,noun,basics,numbers_and_time,شهر,der Monat,
+de,05_tier2_city_001,2,noun,life,shopping_and_money,السعر,der Preis,
+de,05_tier2_city_002,2,noun,life,shopping_and_money,المال,das Geld,
+de,05_tier2_city_003,2,noun,life,shopping_and_money,السوق,der Markt,
+de,05_tier2_city_004,2,noun,life,shopping_and_money,المتجر,das Geschäft,
+de,05_tier2_city_005,2,noun,life,shopping_and_money,الخصم,der Rabatt,
+de,05_tier2_city_006,2,noun,life,shopping_and_money,الإيصال,die Quittung,
+de,05_tier2_city_007,2,noun,life,shopping_and_money,بطاقة الائتمان,die Kreditkarte,
+de,05_tier2_city_008,2,noun,life,shopping_and_money,النقد,das Bargeld,
+de,05_tier2_city_009,2,noun,life,shopping_and_money,المحفظة,die Brieftasche,
+de,05_tier2_city_010,2,adj,life,shopping_and_money,رخيص,billig,
+de,05_tier2_city_011,2,adj,life,shopping_and_money,غالٍ,teuer,
+de,05_tier2_city_012,2,verb,life,shopping_and_money,يشتري,kaufen,
+de,05_tier2_city_013,2,verb,life,shopping_and_money,يدفع,bezahlen,
+de,05_tier2_city_019,2,noun,life,transport_and_directions,التذكرة,die Fahrkarte,
+de,05_tier2_city_023,2,adv,life,transport_and_directions,مباشرة,geradeaus,
+en,05_tier2_city_027,2,noun,life,shopping_and_money,المتجر,store,
+en,05_tier2_city_030,2,noun,life,shopping_and_money,بطاقة الائتمان,credit card,
+en,05_tier2_city_031,2,noun,life,shopping_and_money,النقد,cash,
+en,05_tier2_city_032,2,noun,life,shopping_and_money,المحفظة,wallet,
+en,05_tier2_city_033,2,adj,life,shopping_and_money,رخيص,cheap,
+en,05_tier2_city_034,2,adj,life,shopping_and_money,غالٍ,expensive,
+en,05_tier2_city_035,2,verb,life,shopping_and_money,يشتري,buy,
+en,05_tier2_city_036,2,verb,life,shopping_and_money,يدفع,pay,
+en,05_tier2_city_046,2,adv,life,transport_and_directions,مباشرة,straight,
+es,05_tier2_city_047,2,noun,life,shopping_and_money,السعر,el precio,
+es,05_tier2_city_048,2,noun,life,shopping_and_money,المال,el dinero,
+es,05_tier2_city_049,2,noun,life,shopping_and_money,السوق,el mercado,
+es,05_tier2_city_050,2,noun,life,shopping_and_money,المتجر,la tienda,
+es,05_tier2_city_051,2,noun,life,shopping_and_money,الخصم,el descuento,
+es,05_tier2_city_052,2,noun,life,shopping_and_money,الإيصال,el recibo,
+es,05_tier2_city_053,2,noun,life,shopping_and_money,بطاقة الائتمان,la tarjeta de crédito,
+es,05_tier2_city_054,2,noun,life,shopping_and_money,النقد,el efectivo,
+es,05_tier2_city_055,2,noun,life,shopping_and_money,المحفظة,la cartera,
+es,05_tier2_city_056,2,adj,life,shopping_and_money,رخيص,barato,
+es,05_tier2_city_057,2,adj,life,shopping_and_money,غالٍ,caro,
+es,05_tier2_city_058,2,verb,life,shopping_and_money,يشتري,comprar,
+es,05_tier2_city_059,2,verb,life,shopping_and_money,يدفع,pagar,
+es,05_tier2_city_060,2,noun,life,transport_and_directions,السيارة,el coche,
+es,05_tier2_city_061,2,noun,life,transport_and_directions,الحافلة,el autobús,
+es,05_tier2_city_062,2,noun,life,transport_and_directions,القطار,el tren,
+es,05_tier2_city_063,2,noun,life,transport_and_directions,المحطة,la estación,
+es,05_tier2_city_064,2,noun,life,transport_and_directions,المطار,el aeropuerto,
+es,05_tier2_city_065,2,noun,life,transport_and_directions,التذكرة,el billete,
+es,05_tier2_city_066,2,noun,life,transport_and_directions,الشارع,la calle,
+es,05_tier2_city_067,2,adv,life,transport_and_directions,يساراً,a la izquierda,
+es,05_tier2_city_068,2,adv,life,transport_and_directions,يميناً,a la derecha,
+es,05_tier2_city_069,2,adv,life,transport_and_directions,مباشرة,todo recto,
+fr,05_tier2_city_070,2,noun,life,shopping_and_money,السعر,le prix,
+fr,05_tier2_city_071,2,noun,life,shopping_and_money,المال,l'argent,
+fr,05_tier2_city_072,2,noun,life,shopping_and_money,السوق,le marché,
+fr,05_tier2_city_073,2,noun,life,shopping_and_money,المتجر,le magasin,
+fr,05_tier2_city_074,2,noun,life,shopping_and_money,الخصم,la remise,
+fr,05_tier2_city_075,2,noun,life,shopping_and_money,الإيصال,le reçu,
+fr,05_tier2_city_076,2,noun,life,shopping_and_money,بطاقة الائتمان,la carte de crédit,
+fr,05_tier2_city_077,2,noun,life,shopping_and_money,النقد,l'argent liquide,
+fr,05_tier2_city_078,2,noun,life,shopping_and_money,المحفظة,le portefeuille,
+fr,05_tier2_city_079,2,adj,life,shopping_and_money,رخيص,bon marché,
+fr,05_tier2_city_080,2,adj,life,shopping_and_money,غالٍ,cher,
+fr,05_tier2_city_081,2,verb,life,shopping_and_money,يشتري,acheter,
+fr,05_tier2_city_082,2,verb,life,shopping_and_money,يدفع,payer,
+fr,05_tier2_city_083,2,noun,life,transport_and_directions,السيارة,la voiture,
+fr,05_tier2_city_084,2,noun,life,transport_and_directions,الحافلة,le bus,
+fr,05_tier2_city_085,2,noun,life,transport_and_directions,القطار,le train,
+fr,05_tier2_city_086,2,noun,life,transport_and_directions,المحطة,la gare,
+fr,05_tier2_city_087,2,noun,life,transport_and_directions,المطار,l'aéroport,
+fr,05_tier2_city_088,2,noun,life,transport_and_directions,التذكرة,le billet,
+fr,05_tier2_city_089,2,noun,life,transport_and_directions,الشارع,la rue,
+fr,05_tier2_city_090,2,adv,life,transport_and_directions,يساراً,à gauche,
+fr,05_tier2_city_091,2,adv,life,transport_and_directions,يميناً,à droite,
+fr,05_tier2_city_092,2,adv,life,transport_and_directions,مباشرة,tout droit,
+it,05_tier2_city_093,2,noun,life,shopping_and_money,السعر,il prezzo,
+it,05_tier2_city_094,2,noun,life,shopping_and_money,المال,il denaro,
+it,05_tier2_city_095,2,noun,life,shopping_and_money,السوق,il mercato,
+it,05_tier2_city_096,2,noun,life,shopping_and_money,المتجر,il negozio,
+it,05_tier2_city_097,2,noun,life,shopping_and_money,الخصم,lo sconto,
+it,05_tier2_city_098,2,noun,life,shopping_and_money,الإيصال,la ricevuta,
+it,05_tier2_city_099,2,noun,life,shopping_and_money,بطاقة الائتمان,la carta di credito,
+it,05_tier2_city_100,2,noun,life,shopping_and_money,النقد,i contanti,
+it,05_tier2_city_101,2,noun,life,shopping_and_money,المحفظة,il portafoglio,
+it,05_tier2_city_102,2,adj,life,shopping_and_money,رخيص,economico,
+it,05_tier2_city_103,2,adj,life,shopping_and_money,غالٍ,costoso,
+it,05_tier2_city_104,2,verb,life,shopping_and_money,يشتري,comprare,
+it,05_tier2_city_105,2,verb,life,shopping_and_money,يدفع,pagare,
+it,05_tier2_city_106,2,noun,life,transport_and_directions,السيارة,l'auto,
+it,05_tier2_city_107,2,noun,life,transport_and_directions,الحافلة,l'autobus,
+it,05_tier2_city_108,2,noun,life,transport_and_directions,القطار,il treno,
+it,05_tier2_city_109,2,noun,life,transport_and_directions,المحطة,la stazione,
+it,05_tier2_city_110,2,noun,life,transport_and_directions,المطار,l'aeroporto,
+it,05_tier2_city_111,2,noun,life,transport_and_directions,التذكرة,il biglietto,
+it,05_tier2_city_112,2,noun,life,transport_and_directions,الشارع,la strada,
+it,05_tier2_city_113,2,adv,life,transport_and_directions,يساراً,a sinistra,
+it,05_tier2_city_114,2,adv,life,transport_and_directions,يميناً,a destra,
+it,05_tier2_city_115,2,adv,life,transport_and_directions,مباشرة,dritto,
+pt-BR,05_tier2_city_116,2,noun,life,shopping_and_money,السعر,o preço,
+pt-BR,05_tier2_city_117,2,noun,life,shopping_and_money,المال,o dinheiro,
+pt-BR,05_tier2_city_118,2,noun,life,shopping_and_money,السوق,o mercado,
+pt-BR,05_tier2_city_119,2,noun,life,shopping_and_money,المتجر,la loja,
+pt-BR,05_tier2_city_120,2,noun,life,shopping_and_money,الخصم,o desconto,
+pt-BR,05_tier2_city_121,2,noun,life,shopping_and_money,الإيصال,o recibo,
+pt-BR,05_tier2_city_122,2,noun,life,shopping_and_money,بطاقة الائتمان,o cartão de crédito,
+pt-BR,05_tier2_city_123,2,noun,life,shopping_and_money,النقد,o dinheiro vivo,
+pt-BR,05_tier2_city_124,2,noun,life,shopping_and_money,المحفظة,a carteira,
+pt-BR,05_tier2_city_125,2,adj,life,shopping_and_money,رخيص,barato,
+pt-BR,05_tier2_city_126,2,adj,life,shopping_and_money,غالٍ,caro,
+pt-BR,05_tier2_city_127,2,verb,life,shopping_and_money,يشتري,comprar,
+pt-BR,05_tier2_city_128,2,verb,life,shopping_and_money,يدفع,pagar,
+pt-BR,05_tier2_city_129,2,noun,life,transport_and_directions,السيارة,o carro,
+pt-BR,05_tier2_city_130,2,noun,life,transport_and_directions,الحافلة,o ônibus,
+pt-BR,05_tier2_city_131,2,noun,life,transport_and_directions,القطار,o trem,
+pt-BR,05_tier2_city_132,2,noun,life,transport_and_directions,المحطة,a estação,
+pt-BR,05_tier2_city_133,2,noun,life,transport_and_directions,المطار,o aeroporto,
+pt-BR,05_tier2_city_134,2,noun,life,transport_and_directions,التذكرة,a passagem,
+pt-BR,05_tier2_city_135,2,noun,life,transport_and_directions,الشارع,a rua,
+pt-BR,05_tier2_city_136,2,adv,life,transport_and_directions,يساراً,à esquerda,
+pt-BR,05_tier2_city_137,2,adv,life,transport_and_directions,يميناً,à direita,
+pt-BR,05_tier2_city_138,2,adv,life,transport_and_directions,مباشرة,em frente,
+nl,05_tier2_city_139,2,noun,life,shopping_and_money,السعر,de prijs,
+nl,05_tier2_city_140,2,noun,life,shopping_and_money,المال,het geld,
+nl,05_tier2_city_141,2,noun,life,shopping_and_money,السوق,de markt,
+nl,05_tier2_city_142,2,noun,life,shopping_and_money,المتجر,de winkel,
+nl,05_tier2_city_143,2,noun,life,shopping_and_money,الخصم,de korting,
+nl,05_tier2_city_144,2,noun,life,shopping_and_money,الإيصال,de kwitantie,
+nl,05_tier2_city_145,2,noun,life,shopping_and_money,بطاقة الائتمان,de creditcard,
+nl,05_tier2_city_146,2,noun,life,shopping_and_money,النقد,het contante geld,
+nl,05_tier2_city_147,2,noun,life,shopping_and_money,المحفظة,de portemonnee,
+nl,05_tier2_city_148,2,adj,life,shopping_and_money,رخيص,goedkoop,
+nl,05_tier2_city_149,2,adj,life,shopping_and_money,غالٍ,duur,
+nl,05_tier2_city_150,2,verb,life,shopping_and_money,يشتري,kopen,
+nl,05_tier2_city_151,2,verb,life,shopping_and_money,يدفع,betalen,
+nl,05_tier2_city_152,2,noun,life,transport_and_directions,السيارة,de auto,
+nl,05_tier2_city_153,2,noun,life,transport_and_directions,الحافلة,de bus,
+nl,05_tier2_city_154,2,noun,life,transport_and_directions,القطار,de trein,
+nl,05_tier2_city_155,2,noun,life,transport_and_directions,المحطة,het station,
+nl,05_tier2_city_156,2,noun,life,transport_and_directions,المطار,de luchthaven,
+nl,05_tier2_city_157,2,noun,life,transport_and_directions,التذكرة,het kaartje,
+nl,05_tier2_city_158,2,noun,life,transport_and_directions,الشارع,de straat,
+nl,05_tier2_city_159,2,adv,life,transport_and_directions,يساراً,links,
+nl,05_tier2_city_160,2,adv,life,transport_and_directions,يميناً,rechts,
+de,de.life.2.07,2,noun,life,family_and_people,الجد,der Großvater,
+de,de.life.2.08,2,noun,life,family_and_people,الجدة,die Großmutter,
+de,de.life.2.09,2,noun,life,family_and_people,الصديق,der Freund,
+de,de.life.2.10,2,noun,life,family_and_people,الجار,der Nachbar,
+de,de.life.2.11,2,noun,life,family_and_people,الزميل,der Kollege,
+de,de.life.2.21,2,noun,life,weather_and_nature,الغابة,der Wald,
+de,de.life.2.22,2,noun,life,weather_and_nature,الجبل,der Berg,
+de,de.life.2.23,2,noun,life,weather_and_nature,النهر,der Fluss,
+en,en.life.2.11,2,noun,life,family_and_people,الزميل,colleague,
+es,es.life.2.01,2,noun,life,family_and_people,الأب,padre,
+es,es.life.2.02,2,noun,life,family_and_people,الأم,madre,
+es,es.life.2.03,2,noun,life,family_and_people,الأخ,hermano,
+es,es.life.2.04,2,noun,life,family_and_people,الأخت,hermana,
+es,es.life.2.05,2,noun,life,family_and_people,الابن,hijo,
+es,es.life.2.06,2,noun,life,family_and_people,الابنة,hija,
+es,es.life.2.07,2,noun,life,family_and_people,الجد,abuelo,
+es,es.life.2.08,2,noun,life,family_and_people,الجدة,abuela,
+es,es.life.2.09,2,noun,life,family_and_people,الصديق,amigo,
+es,es.life.2.10,2,noun,life,family_and_people,الجار,vecino,
+es,es.life.2.11,2,noun,life,family_and_people,الزميل,colega,
+es,es.life.2.19,2,noun,life,weather_and_nature,الشجرة,árbol,
+es,es.life.2.20,2,noun,life,weather_and_nature,الزهرة,flor,
+fr,fr.life.2.11,2,noun,life,family_and_people,الزميل,collègue,
+it,it.life.2.11,2,noun,life,family_and_people,الزميل,collega,
+it,it.life.2.12,2,noun,life,weather_and_nature,الشمس,solei,
+pt-BR,pt-BR.life.2.01,2,noun,life,family_and_people,الأب,pai,
+pt-BR,pt-BR.life.2.02,2,noun,life,family_and_people,الأم,mãe,
+pt-BR,pt-BR.life.2.03,2,noun,life,family_and_people,الأخ,irmão,
+pt-BR,pt-BR.life.2.04,2,noun,life,family_and_people,الأخت,irmã,
+pt-BR,pt-BR.life.2.05,2,noun,life,family_and_people,الابن,filho,
+pt-BR,pt-BR.life.2.06,2,noun,life,family_and_people,الابنة,filha,
+pt-BR,pt-BR.life.2.07,2,noun,life,family_and_people,الجد,avô,
+pt-BR,pt-BR.life.2.08,2,noun,life,family_and_people,الجدة,avó,
+pt-BR,pt-BR.life.2.09,2,noun,life,family_and_people,الصديق,amigo,
+pt-BR,pt-BR.life.2.10,2,noun,life,family_and_people,الجار,vizinho,
+pt-BR,pt-BR.life.2.11,2,noun,life,family_and_people,الزميل,colega,
+pt-BR,pt-BR.life.2.12,2,noun,life,weather_and_nature,الشمس,sol,
+pt-BR,pt-BR.life.2.13,2,noun,life,weather_and_nature,القمر,lua,
+pt-BR,pt-BR.life.2.14,2,noun,life,weather_and_nature,السماء,céu,
+pt-BR,pt-BR.life.2.15,2,noun,life,weather_and_nature,السحابة,nuvem,
+pt-BR,pt-BR.life.2.16,2,noun,life,weather_and_nature,المطر,chuva,
+pt-BR,pt-BR.life.2.17,2,noun,life,weather_and_nature,الثلج,neve,
+pt-BR,pt-BR.life.2.18,2,noun,life,weather_and_nature,الرياح,vento,
+pt-BR,pt-BR.life.2.19,2,noun,life,weather_and_nature,الشجرة,árvore,
+pt-BR,pt-BR.life.2.20,2,noun,life,weather_and_nature,الزهرة,flor,
+pt-BR,pt-BR.life.2.21,2,noun,life,weather_and_nature,الغابة,floresta,
+pt-BR,pt-BR.life.2.22,2,noun,life,weather_and_nature,الجبل,montanha,
+pt-BR,pt-BR.life.2.23,2,noun,life,weather_and_nature,النهر,rio,
+nl,nl.life.2.01,2,noun,life,family_and_people,الأب,vader,
+nl,nl.life.2.02,2,noun,life,family_and_people,الأم,moeder,
+nl,nl.life.2.03,2,noun,life,family_and_people,الأخ,broer,
+nl,nl.life.2.04,2,noun,life,family_and_people,الأخت,zus,
+nl,nl.life.2.05,2,noun,life,family_and_people,الابن,zoon,
+nl,nl.life.2.06,2,noun,life,family_and_people,الابنة,dochter,
+nl,nl.life.2.07,2,noun,life,family_and_people,الجد,grootvader,
+nl,nl.life.2.08,2,noun,life,family_and_people,الجدة,grootmoeder,
+de,de_0794,A1,greeting,basics.greetings,general,صباح الخير,Guten Morgen,
+fr,fr_0796,A1,greeting,basics.greetings,general,مرحباً / صباح الخير,Bonjour,
+de,de_0798,A1,phrase,basics.courtesy,general,شكراً جزيلاً,Vielen Dank,
+fr,fr_0800,A1,phrase,basics.courtesy,general,شكراً جزيلاً,Merci beaucoup,
+en,en_0801,A1,question,basics.questions,general,أين المحطة؟,Where is the station?,
+de,de_0802,A1,question,basics.questions,general,أين المحطة؟,Wo ist der Bahnhof?,
+es,es_0803,A1,question,basics.questions,general,أين المحطة؟,¿Dónde está la estación?,
+fr,fr_0804,A1,question,basics.questions,general,أين المحطة؟,Où est la gare ?,
+en,en_0805,A1,question,basics.numbers_and_time,general,كم الساعة؟,What time is it?,
+de,de_0806,A1,question,basics.numbers_and_time,general,كم الساعة؟,Wie spät ist es?,
+es,es_0807,A1,question,basics.numbers_and_time,general,كم الساعة؟,¿Qué hora es?,
+fr,fr_0808,A1,question,basics.numbers_and_time,general,كم الساعة؟,Quelle heure est-il ?,
+fr,fr_0811,A1,noun,home.food_and_drink,general,الماء,L'eau,
+fr,fr_0814,A1,noun,home.food_and_drink,general,الخبز,Le pain,
+fr,fr_0817,A1,noun,home.food_and_drink,general,الحليب,Le lait,
+fr,fr_0820,A1,noun,home.food_and_drink,general,القهوة,Le café,
+es,es_0822,A1,noun,health.body_and_wellbeing,general,الطبيب,El médico,
+fr,fr_0823,A1,noun,health.body_and_wellbeing,general,الطبيب,Le médecin,
+de,de_0825,A1,noun,health.body_and_wellbeing,general,صيدلية,die Apotheke,
+es,es_0826,A1,noun,health.body_and_wellbeing,general,الصيدلية,La farmacia,
+fr,fr_0827,A1,noun,health.body_and_wellbeing,general,الصيدلية,La pharmacie,
