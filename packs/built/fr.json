@@ -1,7 +1,7 @@
 {
   "lang": "fr",
-  "generated_at_utc": "2026-11-29T13:01:40Z",
-  "count": 821,
+  "generated_at_utc": "2026-11-29T13:03:52Z",
+  "count": 828,
   "items": [
     {
       "id": "fr_0129",
@@ -7391,6 +7391,69 @@
       "sub": "food_and_shopping",
       "ar": "خضروات",
       "target": "légumes"
+    },
+    {
+      "id": "fr_b2_adv_soc_001",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي",
+      "target": "l'impact de l'intelligence artificielle"
+    },
+    {
+      "id": "fr_b2_adv_soc_002",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية البيانات الشخصية",
+      "target": "la protection des données personnelles"
+    },
+    {
+      "id": "fr_b2_adv_soc_003",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحول الرقمي للمجتمع",
+      "target": "la transformation numérique de la société"
+    },
+    {
+      "id": "fr_b2_adv_soc_004",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحديات الأخلاقية للتكنولوجيا",
+      "target": "les défis éthiques de la technologie"
+    },
+    {
+      "id": "fr_b2_adv_soc_005",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "انتشار المعلومات المضللة",
+      "target": "la propagation de la désinformation"
+    },
+    {
+      "id": "fr_b2_adv_soc_006",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الوصول إلى التكنولوجيا الحديثة",
+      "target": "l'accès aux technologies modernes"
+    },
+    {
+      "id": "fr_b2_adv_soc_007",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التنمية التكنولوجية المستدامة",
+      "target": "le développement technologique durable"
     }
   ]
 }

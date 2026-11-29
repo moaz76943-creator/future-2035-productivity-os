@@ -1,7 +1,7 @@
 {
   "lang": "ff",
-  "generated_at_utc": "2026-11-29T13:01:40Z",
-  "count": 741,
+  "generated_at_utc": "2026-11-29T13:03:52Z",
+  "count": 748,
   "items": [
     {
       "id": "ff_0129",
@@ -6671,6 +6671,69 @@
       "sub": "food_and_shopping",
       "ar": "زبون",
       "target": "soodowo"
+    },
+    {
+      "id": "ff_b2_adv_soc_001",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي",
+      "target": "battane faamu njiilol"
+    },
+    {
+      "id": "ff_b2_adv_soc_002",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية البيانات الشخصية",
+      "target": "reenugol keɓe neɗɗo"
+    },
+    {
+      "id": "ff_b2_adv_soc_003",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحول الرقمي للمجتمع",
+      "target": "waylo-waylo njuɓɓudi enternet yimɓe"
+    },
+    {
+      "id": "ff_b2_adv_soc_004",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحديات الأخلاقية للتكنولوجيا",
+      "target": "caɗeele jowitiiɗe e neesu karallaagal"
+    },
+    {
+      "id": "ff_b2_adv_soc_005",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "انتشار المعلومات المضللة",
+      "target": "saakagol kabaruuji fenooji"
+    },
+    {
+      "id": "ff_b2_adv_soc_006",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الوصول إلى التكنولوجيا الحديثة",
+      "target": "heɓbugol karallaagal kese"
+    },
+    {
+      "id": "ff_b2_adv_soc_007",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التنمية التكنولوجية المستدامة",
+      "target": "ɓamtaare karallaagal duumiinde"
     }
   ]
 }

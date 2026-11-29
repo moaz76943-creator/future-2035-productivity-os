@@ -1,7 +1,7 @@
 {
   "lang": "fo",
-  "generated_at_utc": "2026-11-29T13:01:40Z",
-  "count": 713,
+  "generated_at_utc": "2026-11-29T13:03:52Z",
+  "count": 720,
   "items": [
     {
       "id": "fo_0129",
@@ -6419,6 +6419,69 @@
       "sub": "food_and_shopping",
       "ar": "زبون",
       "target": "kundi"
+    },
+    {
+      "id": "fo_b2_adv_soc_001",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي",
+      "target": "ávirkanin av almennari talviti"
+    },
+    {
+      "id": "fo_b2_adv_soc_002",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية البيانات الشخصية",
+      "target": "vernd av persónligum dátu"
+    },
+    {
+      "id": "fo_b2_adv_soc_003",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحول الرقمي للمجتمع",
+      "target": "talgilda broytingin í samfelagnum"
+    },
+    {
+      "id": "fo_b2_adv_soc_004",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحديات الأخلاقية للتكنولوجيا",
+      "target": "etisku avbjóðingarnar við tøkni"
+    },
+    {
+      "id": "fo_b2_adv_soc_005",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "انتشار المعلومات المضللة",
+      "target": "spjaðing av villleiðandi kunning"
+    },
+    {
+      "id": "fo_b2_adv_soc_006",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الوصول إلى التكنولوجيا الحديثة",
+      "target": "atgangur til nýtíðar tøkni"
+    },
+    {
+      "id": "fo_b2_adv_soc_007",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التنمية التكنولوجية المستدامة",
+      "target": "varandi tøknilig menning"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "lang": "fy",
-  "generated_at_utc": "2026-11-29T13:01:40Z",
-  "count": 722,
+  "generated_at_utc": "2026-11-29T13:03:52Z",
+  "count": 729,
   "items": [
     {
       "id": "fy_0129",
@@ -6500,6 +6500,69 @@
       "sub": "food_and_shopping",
       "ar": "خضروات",
       "target": "grienten"
+    },
+    {
+      "id": "fy_b2_adv_soc_001",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي",
+      "target": "de ynfloed fan keunstmjittige yntelliginsje"
+    },
+    {
+      "id": "fy_b2_adv_soc_002",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية البيانات الشخصية",
+      "target": "de beskerming fan persoanlike gegevens"
+    },
+    {
+      "id": "fy_b2_adv_soc_003",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحول الرقمي للمجتمع",
+      "target": "de digitale transformaasje fan 'e maatskippij"
+    },
+    {
+      "id": "fy_b2_adv_soc_004",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحديات الأخلاقية للتكنولوجيا",
+      "target": "de etyske útdagings fan technology"
+    },
+    {
+      "id": "fy_b2_adv_soc_005",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "انتشار المعلومات المضللة",
+      "target": "de fersprieding fan misynformaasje"
+    },
+    {
+      "id": "fy_b2_adv_soc_006",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الوصول إلى التكنولوجيا الحديثة",
+      "target": "tagong ta moderne technology"
+    },
+    {
+      "id": "fy_b2_adv_soc_007",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التنمية التكنولوجية المستدامة",
+      "target": "duorsume technologyske ûntwikkeling"
     }
   ]
 }
