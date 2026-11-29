@@ -107,6 +107,7 @@ void main() {
       await wait(tester);
     }
     expect(find.byType(AlertDialog), findsNothing);
+    await waitFor(tester, find.byKey(const ValueKey('focus-start')), seconds: 15);
     expect(find.byKey(const ValueKey('focus-start')), findsOneWidget);
 
     // Flashcards: add a starter deck into the real (encrypted) database.

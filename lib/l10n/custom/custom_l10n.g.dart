@@ -138,16 +138,13 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get validationTooLong => _o['validationTooLong'] ?? _b.validationTooLong;
   @override
-  String get validationEndBeforeStart =>
-      _o['validationEndBeforeStart'] ?? _b.validationEndBeforeStart;
+  String get validationEndBeforeStart => _o['validationEndBeforeStart'] ?? _b.validationEndBeforeStart;
   @override
   String get validationStartAfterDue => _o['validationStartAfterDue'] ?? _b.validationStartAfterDue;
   @override
-  String get validationPositiveNumber =>
-      _o['validationPositiveNumber'] ?? _b.validationPositiveNumber;
+  String get validationPositiveNumber => _o['validationPositiveNumber'] ?? _b.validationPositiveNumber;
   @override
-  String get validationDependencyCycle =>
-      _o['validationDependencyCycle'] ?? _b.validationDependencyCycle;
+  String get validationDependencyCycle => _o['validationDependencyCycle'] ?? _b.validationDependencyCycle;
   @override
   String get validationInvalidRepeat => _o['validationInvalidRepeat'] ?? _b.validationInvalidRepeat;
   @override
@@ -797,8 +794,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get assistantExtractTasks => _o['assistantExtractTasks'] ?? _b.assistantExtractTasks;
   @override
-  String get assistantExtractTasksDesc =>
-      _o['assistantExtractTasksDesc'] ?? _b.assistantExtractTasksDesc;
+  String get assistantExtractTasksDesc => _o['assistantExtractTasksDesc'] ?? _b.assistantExtractTasksDesc;
   @override
   String get assistantMakeCards => _o['assistantMakeCards'] ?? _b.assistantMakeCards;
   @override
@@ -848,8 +844,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get assistantDisabledTitle => _o['assistantDisabledTitle'] ?? _b.assistantDisabledTitle;
   @override
-  String get assistantDisabledMessage =>
-      _o['assistantDisabledMessage'] ?? _b.assistantDisabledMessage;
+  String get assistantDisabledMessage => _o['assistantDisabledMessage'] ?? _b.assistantDisabledMessage;
   @override
   String get assistantSummaryTitle => _o['assistantSummaryTitle'] ?? _b.assistantSummaryTitle;
   @override
@@ -875,8 +870,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get settingsReduceMotion => _o['settingsReduceMotion'] ?? _b.settingsReduceMotion;
   @override
-  String get settingsReduceMotionDesc =>
-      _o['settingsReduceMotionDesc'] ?? _b.settingsReduceMotionDesc;
+  String get settingsReduceMotionDesc => _o['settingsReduceMotionDesc'] ?? _b.settingsReduceMotionDesc;
   @override
   String get settingsFocus => _o['settingsFocus'] ?? _b.settingsFocus;
   @override
@@ -892,28 +886,23 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get settingsSound => _o['settingsSound'] ?? _b.settingsSound;
   @override
-  String get settingsDailyFocusTarget =>
-      _o['settingsDailyFocusTarget'] ?? _b.settingsDailyFocusTarget;
+  String get settingsDailyFocusTarget => _o['settingsDailyFocusTarget'] ?? _b.settingsDailyFocusTarget;
   @override
-  String get settingsWeeklyFocusTarget =>
-      _o['settingsWeeklyFocusTarget'] ?? _b.settingsWeeklyFocusTarget;
+  String get settingsWeeklyFocusTarget => _o['settingsWeeklyFocusTarget'] ?? _b.settingsWeeklyFocusTarget;
   @override
   String get settingsNotifications => _o['settingsNotifications'] ?? _b.settingsNotifications;
   @override
-  String get settingsNotificationsEnable =>
-      _o['settingsNotificationsEnable'] ?? _b.settingsNotificationsEnable;
+  String get settingsNotificationsEnable => _o['settingsNotificationsEnable'] ?? _b.settingsNotificationsEnable;
   @override
   String get settingsQuietHours => _o['settingsQuietHours'] ?? _b.settingsQuietHours;
   @override
   String get settingsReviewReminder => _o['settingsReviewReminder'] ?? _b.settingsReviewReminder;
   @override
-  String get settingsPermissionDenied =>
-      _o['settingsPermissionDenied'] ?? _b.settingsPermissionDenied;
+  String get settingsPermissionDenied => _o['settingsPermissionDenied'] ?? _b.settingsPermissionDenied;
   @override
   String get settingsPrivacy => _o['settingsPrivacy'] ?? _b.settingsPrivacy;
   @override
-  String get settingsPrivacyStatement =>
-      _o['settingsPrivacyStatement'] ?? _b.settingsPrivacyStatement;
+  String get settingsPrivacyStatement => _o['settingsPrivacyStatement'] ?? _b.settingsPrivacyStatement;
   @override
   String get settingsBackup => _o['settingsBackup'] ?? _b.settingsBackup;
   @override
@@ -927,8 +916,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get settingsEraseDesc => _o['settingsEraseDesc'] ?? _b.settingsEraseDesc;
   @override
-  String get settingsEraseConfirmTitle =>
-      _o['settingsEraseConfirmTitle'] ?? _b.settingsEraseConfirmTitle;
+  String get settingsEraseConfirmTitle => _o['settingsEraseConfirmTitle'] ?? _b.settingsEraseConfirmTitle;
   @override
   String get settingsEraseWord => _o['settingsEraseWord'] ?? _b.settingsEraseWord;
   @override
@@ -956,11 +944,9 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get backupNewer => _o['backupNewer'] ?? _b.backupNewer;
   @override
-  String get backupRestoreConfirmTitle =>
-      _o['backupRestoreConfirmTitle'] ?? _b.backupRestoreConfirmTitle;
+  String get backupRestoreConfirmTitle => _o['backupRestoreConfirmTitle'] ?? _b.backupRestoreConfirmTitle;
   @override
-  String get backupRestoreConfirmBody =>
-      _o['backupRestoreConfirmBody'] ?? _b.backupRestoreConfirmBody;
+  String get backupRestoreConfirmBody => _o['backupRestoreConfirmBody'] ?? _b.backupRestoreConfirmBody;
   @override
   String get settingsAbout => _o['settingsAbout'] ?? _b.settingsAbout;
   @override
@@ -1000,8 +986,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get notifChannelReminders => _o['notifChannelReminders'] ?? _b.notifChannelReminders;
   @override
-  String get notifChannelRemindersDesc =>
-      _o['notifChannelRemindersDesc'] ?? _b.notifChannelRemindersDesc;
+  String get notifChannelRemindersDesc => _o['notifChannelRemindersDesc'] ?? _b.notifChannelRemindersDesc;
   @override
   String get notifChannelFocus => _o['notifChannelFocus'] ?? _b.notifChannelFocus;
   @override
@@ -1047,11 +1032,9 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get assistantScheduleBlocks => _o['assistantScheduleBlocks'] ?? _b.assistantScheduleBlocks;
   @override
-  String get assistantScheduleConfirmTitle =>
-      _o['assistantScheduleConfirmTitle'] ?? _b.assistantScheduleConfirmTitle;
+  String get assistantScheduleConfirmTitle => _o['assistantScheduleConfirmTitle'] ?? _b.assistantScheduleConfirmTitle;
   @override
-  String get assistantAlreadyScheduled =>
-      _o['assistantAlreadyScheduled'] ?? _b.assistantAlreadyScheduled;
+  String get assistantAlreadyScheduled => _o['assistantAlreadyScheduled'] ?? _b.assistantAlreadyScheduled;
   @override
   String get assistantPlanTimeline => _o['assistantPlanTimeline'] ?? _b.assistantPlanTimeline;
   @override
@@ -1075,11 +1058,9 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get assistantProviderSaved => _o['assistantProviderSaved'] ?? _b.assistantProviderSaved;
   @override
-  String get assistantProviderRemoved =>
-      _o['assistantProviderRemoved'] ?? _b.assistantProviderRemoved;
+  String get assistantProviderRemoved => _o['assistantProviderRemoved'] ?? _b.assistantProviderRemoved;
   @override
-  String get assistantRemoveProviderConfirm =>
-      _o['assistantRemoveProviderConfirm'] ?? _b.assistantRemoveProviderConfirm;
+  String get assistantRemoveProviderConfirm => _o['assistantRemoveProviderConfirm'] ?? _b.assistantRemoveProviderConfirm;
   @override
   String get assistantAskEveryTime => _o['assistantAskEveryTime'] ?? _b.assistantAskEveryTime;
   @override
@@ -1131,8 +1112,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get startupErrorRetry => _o['startupErrorRetry'] ?? _b.startupErrorRetry;
   @override
-  String get flashcardsValidationNonNegative =>
-      _o['flashcardsValidationNonNegative'] ?? _b.flashcardsValidationNonNegative;
+  String get flashcardsValidationNonNegative => _o['flashcardsValidationNonNegative'] ?? _b.flashcardsValidationNonNegative;
   @override
   String get flashcardsSearchCards => _o['flashcardsSearchCards'] ?? _b.flashcardsSearchCards;
   @override
@@ -1140,8 +1120,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get flashcardsCardAdded => _o['flashcardsCardAdded'] ?? _b.flashcardsCardAdded;
   @override
-  String get flashcardsCopyToClipboard =>
-      _o['flashcardsCopyToClipboard'] ?? _b.flashcardsCopyToClipboard;
+  String get flashcardsCopyToClipboard => _o['flashcardsCopyToClipboard'] ?? _b.flashcardsCopyToClipboard;
   @override
   String get flashcardsExportTitle => _o['flashcardsExportTitle'] ?? _b.flashcardsExportTitle;
   @override
@@ -1151,8 +1130,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get flashcardsImportField => _o['flashcardsImportField'] ?? _b.flashcardsImportField;
   @override
-  String get flashcardsNothingToStudy =>
-      _o['flashcardsNothingToStudy'] ?? _b.flashcardsNothingToStudy;
+  String get flashcardsNothingToStudy => _o['flashcardsNothingToStudy'] ?? _b.flashcardsNothingToStudy;
   @override
   String get flashcardsByRating => _o['flashcardsByRating'] ?? _b.flashcardsByRating;
   @override
@@ -1172,8 +1150,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get focusOpenHint => _o['focusOpenHint'] ?? _b.focusOpenHint;
   @override
-  String get focusNotificationsDisabledInApp =>
-      _o['focusNotificationsDisabledInApp'] ?? _b.focusNotificationsDisabledInApp;
+  String get focusNotificationsDisabledInApp => _o['focusNotificationsDisabledInApp'] ?? _b.focusNotificationsDisabledInApp;
   @override
   String get goalsFilterAll => _o['goalsFilterAll'] ?? _b.goalsFilterAll;
   @override
@@ -1255,8 +1232,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get habitsCalendarHint => _o['habitsCalendarHint'] ?? _b.habitsCalendarHint;
   @override
-  String get habitsHeatmapSemanticsEmpty =>
-      _o['habitsHeatmapSemanticsEmpty'] ?? _b.habitsHeatmapSemanticsEmpty;
+  String get habitsHeatmapSemanticsEmpty => _o['habitsHeatmapSemanticsEmpty'] ?? _b.habitsHeatmapSemanticsEmpty;
   @override
   String get habitsPausedNote => _o['habitsPausedNote'] ?? _b.habitsPausedNote;
   @override
@@ -1274,8 +1250,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get notesDeleteNotebook => _o['notesDeleteNotebook'] ?? _b.notesDeleteNotebook;
   @override
-  String get notesDeleteNotebookMessage =>
-      _o['notesDeleteNotebookMessage'] ?? _b.notesDeleteNotebookMessage;
+  String get notesDeleteNotebookMessage => _o['notesDeleteNotebookMessage'] ?? _b.notesDeleteNotebookMessage;
   @override
   String get notesEmptyPinned => _o['notesEmptyPinned'] ?? _b.notesEmptyPinned;
   @override
@@ -1305,14 +1280,11 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get notifTimerDoneBody => _o['notifTimerDoneBody'] ?? _b.notifTimerDoneBody;
   @override
-  String get onboardingPrivatePointDevice =>
-      _o['onboardingPrivatePointDevice'] ?? _b.onboardingPrivatePointDevice;
+  String get onboardingPrivatePointDevice => _o['onboardingPrivatePointDevice'] ?? _b.onboardingPrivatePointDevice;
   @override
-  String get onboardingPrivatePointAccount =>
-      _o['onboardingPrivatePointAccount'] ?? _b.onboardingPrivatePointAccount;
+  String get onboardingPrivatePointAccount => _o['onboardingPrivatePointAccount'] ?? _b.onboardingPrivatePointAccount;
   @override
-  String get onboardingPrivatePointTracking =>
-      _o['onboardingPrivatePointTracking'] ?? _b.onboardingPrivatePointTracking;
+  String get onboardingPrivatePointTracking => _o['onboardingPrivatePointTracking'] ?? _b.onboardingPrivatePointTracking;
   @override
   String get onboardingLanguageBody => _o['onboardingLanguageBody'] ?? _b.onboardingLanguageBody;
   @override
@@ -1354,8 +1326,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get settingsQuietEnd => _o['settingsQuietEnd'] ?? _b.settingsQuietEnd;
   @override
-  String get settingsNotificationsHint =>
-      _o['settingsNotificationsHint'] ?? _b.settingsNotificationsHint;
+  String get settingsNotificationsHint => _o['settingsNotificationsHint'] ?? _b.settingsNotificationsHint;
   @override
   String get settingsDashboardHint => _o['settingsDashboardHint'] ?? _b.settingsDashboardHint;
   @override
@@ -1413,8 +1384,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get tasksRecurringSemantics => _o['tasksRecurringSemantics'] ?? _b.tasksRecurringSemantics;
   @override
-  String get tasksFilterPriorityAtLeast =>
-      _o['tasksFilterPriorityAtLeast'] ?? _b.tasksFilterPriorityAtLeast;
+  String get tasksFilterPriorityAtLeast => _o['tasksFilterPriorityAtLeast'] ?? _b.tasksFilterPriorityAtLeast;
   @override
   String get tasksFilterCategory => _o['tasksFilterCategory'] ?? _b.tasksFilterCategory;
   @override
@@ -1470,11 +1440,9 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get flashcardsReadAloud => _o['flashcardsReadAloud'] ?? _b.flashcardsReadAloud;
   @override
-  String get flashcardsTtsUnavailable =>
-      _o['flashcardsTtsUnavailable'] ?? _b.flashcardsTtsUnavailable;
+  String get flashcardsTtsUnavailable => _o['flashcardsTtsUnavailable'] ?? _b.flashcardsTtsUnavailable;
   @override
-  String get flashcardsTtsLanguageUnavailable =>
-      _o['flashcardsTtsLanguageUnavailable'] ?? _b.flashcardsTtsLanguageUnavailable;
+  String get flashcardsTtsLanguageUnavailable => _o['flashcardsTtsLanguageUnavailable'] ?? _b.flashcardsTtsLanguageUnavailable;
   @override
   String get calendarAgenda => _o['calendarAgenda'] ?? _b.calendarAgenda;
   @override
@@ -1484,6 +1452,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get cardFieldExplanation => _o['cardFieldExplanation'] ?? _b.cardFieldExplanation;
   @override
+  String get cardFieldPronunciation => _o['cardFieldPronunciation'] ?? _b.cardFieldPronunciation;
   @override
   String get cardFieldNotes => _o['cardFieldNotes'] ?? _b.cardFieldNotes;
   @override
@@ -1549,8 +1518,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get flashcardsResumed => _o['flashcardsResumed'] ?? _b.flashcardsResumed;
   @override
-  String get flashcardsSuspendedFilter =>
-      _o['flashcardsSuspendedFilter'] ?? _b.flashcardsSuspendedFilter;
+  String get flashcardsSuspendedFilter => _o['flashcardsSuspendedFilter'] ?? _b.flashcardsSuspendedFilter;
   @override
   String get flashcardsImportFile => _o['flashcardsImportFile'] ?? _b.flashcardsImportFile;
   @override
@@ -1612,8 +1580,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get studyShowText => _o['studyShowText'] ?? _b.studyShowText;
   @override
-  String get flashcardsImportFileFailed =>
-      _o['flashcardsImportFileFailed'] ?? _b.flashcardsImportFileFailed;
+  String get flashcardsImportFileFailed => _o['flashcardsImportFileFailed'] ?? _b.flashcardsImportFileFailed;
   @override
   String get studyNoMatchingCards => _o['studyNoMatchingCards'] ?? _b.studyNoMatchingCards;
   @override
@@ -1655,8 +1622,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get flashcardsSelectAll => _o['flashcardsSelectAll'] ?? _b.flashcardsSelectAll;
   @override
-  String get flashcardsDuplicateTitle =>
-      _o['flashcardsDuplicateTitle'] ?? _b.flashcardsDuplicateTitle;
+  String get flashcardsDuplicateTitle => _o['flashcardsDuplicateTitle'] ?? _b.flashcardsDuplicateTitle;
   @override
   String get flashcardsSaveAnyway => _o['flashcardsSaveAnyway'] ?? _b.flashcardsSaveAnyway;
   @override
@@ -1666,23 +1632,19 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get flashcardsStatLearning => _o['flashcardsStatLearning'] ?? _b.flashcardsStatLearning;
   @override
-  String get flashcardsStatMatureCaption =>
-      _o['flashcardsStatMatureCaption'] ?? _b.flashcardsStatMatureCaption;
+  String get flashcardsStatMatureCaption => _o['flashcardsStatMatureCaption'] ?? _b.flashcardsStatMatureCaption;
   @override
-  String get flashcardsStatReviewsToday =>
-      _o['flashcardsStatReviewsToday'] ?? _b.flashcardsStatReviewsToday;
+  String get flashcardsStatReviewsToday => _o['flashcardsStatReviewsToday'] ?? _b.flashcardsStatReviewsToday;
   @override
   String get flashcardsStatCorrect => _o['flashcardsStatCorrect'] ?? _b.flashcardsStatCorrect;
   @override
   String get flashcardsStatForget => _o['flashcardsStatForget'] ?? _b.flashcardsStatForget;
   @override
-  String get flashcardsStatForgetCaption =>
-      _o['flashcardsStatForgetCaption'] ?? _b.flashcardsStatForgetCaption;
+  String get flashcardsStatForgetCaption => _o['flashcardsStatForgetCaption'] ?? _b.flashcardsStatForgetCaption;
   @override
   String get flashcardsStatRecall => _o['flashcardsStatRecall'] ?? _b.flashcardsStatRecall;
   @override
-  String get flashcardsStatRecallCaption =>
-      _o['flashcardsStatRecallCaption'] ?? _b.flashcardsStatRecallCaption;
+  String get flashcardsStatRecallCaption => _o['flashcardsStatRecallCaption'] ?? _b.flashcardsStatRecallCaption;
   @override
   String get flashcardsStatHistory => _o['flashcardsStatHistory'] ?? _b.flashcardsStatHistory;
   @override
@@ -1712,11 +1674,9 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get flashcardsLayoutHint => _o['flashcardsLayoutHint'] ?? _b.flashcardsLayoutHint;
   @override
-  String get flashcardsLayoutStepReveal =>
-      _o['flashcardsLayoutStepReveal'] ?? _b.flashcardsLayoutStepReveal;
+  String get flashcardsLayoutStepReveal => _o['flashcardsLayoutStepReveal'] ?? _b.flashcardsLayoutStepReveal;
   @override
-  String get flashcardsLayoutStepRevealHint =>
-      _o['flashcardsLayoutStepRevealHint'] ?? _b.flashcardsLayoutStepRevealHint;
+  String get flashcardsLayoutStepRevealHint => _o['flashcardsLayoutStepRevealHint'] ?? _b.flashcardsLayoutStepRevealHint;
   @override
   String get flashcardsImage => _o['flashcardsImage'] ?? _b.flashcardsImage;
   @override
@@ -1728,8 +1688,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get flashcardsPlayAudio => _o['flashcardsPlayAudio'] ?? _b.flashcardsPlayAudio;
   @override
-  String get flashcardsAudioUnavailable =>
-      _o['flashcardsAudioUnavailable'] ?? _b.flashcardsAudioUnavailable;
+  String get flashcardsAudioUnavailable => _o['flashcardsAudioUnavailable'] ?? _b.flashcardsAudioUnavailable;
   @override
   String get flashcardsCustomFields => _o['flashcardsCustomFields'] ?? _b.flashcardsCustomFields;
   @override
@@ -1739,11 +1698,9 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get flashcardsFieldName => _o['flashcardsFieldName'] ?? _b.flashcardsFieldName;
   @override
-  String get flashcardsFieldLangDefault =>
-      _o['flashcardsFieldLangDefault'] ?? _b.flashcardsFieldLangDefault;
+  String get flashcardsFieldLangDefault => _o['flashcardsFieldLangDefault'] ?? _b.flashcardsFieldLangDefault;
   @override
-  String get flashcardsTemplateConfirm =>
-      _o['flashcardsTemplateConfirm'] ?? _b.flashcardsTemplateConfirm;
+  String get flashcardsTemplateConfirm => _o['flashcardsTemplateConfirm'] ?? _b.flashcardsTemplateConfirm;
   @override
   String get flashcardsApplyTemplate => _o['flashcardsApplyTemplate'] ?? _b.flashcardsApplyTemplate;
   @override
@@ -1759,8 +1716,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get templateFieldPlural => _o['templateFieldPlural'] ?? _b.templateFieldPlural;
   @override
-  String get templateFieldTranslation2 =>
-      _o['templateFieldTranslation2'] ?? _b.templateFieldTranslation2;
+  String get templateFieldTranslation2 => _o['templateFieldTranslation2'] ?? _b.templateFieldTranslation2;
   @override
   String get templateFieldSynonyms => _o['templateFieldSynonyms'] ?? _b.templateFieldSynonyms;
   @override
@@ -1932,8 +1888,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get soundsMixNameHint => _o['soundsMixNameHint'] ?? _b.soundsMixNameHint;
   @override
-  String get settingsReviewReminderHint =>
-      _o['settingsReviewReminderHint'] ?? _b.settingsReviewReminderHint;
+  String get settingsReviewReminderHint => _o['settingsReviewReminderHint'] ?? _b.settingsReviewReminderHint;
   @override
   String get settingsReviewTime => _o['settingsReviewTime'] ?? _b.settingsReviewTime;
   @override
@@ -2443,9 +2398,79 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get focusFlipToFocusHint => _o['focusFlipToFocusHint'] ?? _b.focusFlipToFocusHint;
   @override
+  String get guardTitle => _o['guardTitle'] ?? _b.guardTitle;
   @override
+  String get guardSubtitle => _o['guardSubtitle'] ?? _b.guardSubtitle;
+  @override
+  String get guardSwitch => _o['guardSwitch'] ?? _b.guardSwitch;
+  @override
+  String get guardSwitchHint => _o['guardSwitchHint'] ?? _b.guardSwitchHint;
+  @override
+  String get guardNeedsAccess => _o['guardNeedsAccess'] ?? _b.guardNeedsAccess;
+  @override
+  String get guardDisclosureTitle => _o['guardDisclosureTitle'] ?? _b.guardDisclosureTitle;
+  @override
+  String get guardDisclosureBody => _o['guardDisclosureBody'] ?? _b.guardDisclosureBody;
+  @override
+  String get guardAgree => _o['guardAgree'] ?? _b.guardAgree;
+  @override
+  String get guardModeGentle => _o['guardModeGentle'] ?? _b.guardModeGentle;
+  @override
+  String get guardModeStrict => _o['guardModeStrict'] ?? _b.guardModeStrict;
+  @override
+  String get guardGentleHint => _o['guardGentleHint'] ?? _b.guardGentleHint;
+  @override
+  String get guardStrictHint => _o['guardStrictHint'] ?? _b.guardStrictHint;
+  @override
+  String get guardApps => _o['guardApps'] ?? _b.guardApps;
+  @override
+  String get guardAppsAllowed => _o['guardAppsAllowed'] ?? _b.guardAppsAllowed;
+  @override
+  String get guardAllowlist => _o['guardAllowlist'] ?? _b.guardAllowlist;
+  @override
+  String get guardAllowlistHint => _o['guardAllowlistHint'] ?? _b.guardAllowlistHint;
+  @override
+  String get guardShorts => _o['guardShorts'] ?? _b.guardShorts;
+  @override
+  String get guardShortsHint => _o['guardShortsHint'] ?? _b.guardShortsHint;
+  @override
+  String get guardSchedule => _o['guardSchedule'] ?? _b.guardSchedule;
+  @override
+  String get guardScheduleHint => _o['guardScheduleHint'] ?? _b.guardScheduleHint;
+  @override
+  String get guardFrom => _o['guardFrom'] ?? _b.guardFrom;
+  @override
+  String get guardTo => _o['guardTo'] ?? _b.guardTo;
+  @override
+  String get guardSearchApps => _o['guardSearchApps'] ?? _b.guardSearchApps;
+  @override
+  String get guardNoApps => _o['guardNoApps'] ?? _b.guardNoApps;
+  @override
+  String get guardPrivacy => _o['guardPrivacy'] ?? _b.guardPrivacy;
+  @override
+  String get guardBreathe => _o['guardBreathe'] ?? _b.guardBreathe;
+  @override
+  String get guardQuestion => _o['guardQuestion'] ?? _b.guardQuestion;
+  @override
+  String get guardBackToFocus => _o['guardBackToFocus'] ?? _b.guardBackToFocus;
+  @override
+  String get guardOpenFive => _o['guardOpenFive'] ?? _b.guardOpenFive;
+  @override
+  String get guardStrictBody => _o['guardStrictBody'] ?? _b.guardStrictBody;
+  @override
+  String get guardShortsClosed => _o['guardShortsClosed'] ?? _b.guardShortsClosed;
+  @override
+  String get faqGuardQ => _o['faqGuardQ'] ?? _b.faqGuardQ;
+  @override
+  String get faqGuardA => _o['faqGuardA'] ?? _b.faqGuardA;
   @override
   String get notesDragHint => _o['notesDragHint'] ?? _b.notesDragHint;
+  @override
+  String get guardReviewCards => _o['guardReviewCards'] ?? _b.guardReviewCards;
+  @override
+  String get guardEmergencyHold => _o['guardEmergencyHold'] ?? _b.guardEmergencyHold;
+  @override
+  String get guardWeekTitle => _o['guardWeekTitle'] ?? _b.guardWeekTitle;
   @override
   String get wordsTitle => _o['wordsTitle'] ?? _b.wordsTitle;
   @override
@@ -2503,8 +2528,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String focusTimerSemantics(String phase, String time) => _b.focusTimerSemantics(phase, time);
   @override
-  String focusTimerSemanticsElapsed(String phase, String time) =>
-      _b.focusTimerSemanticsElapsed(phase, time);
+  String focusTimerSemanticsElapsed(String phase, String time) => _b.focusTimerSemanticsElapsed(phase, time);
   @override
   String taskSubtaskProgress(int done, int total) => _b.taskSubtaskProgress(done, total);
   @override
@@ -2558,11 +2582,9 @@ class _CustomL10n extends AppLocalizations {
   @override
   String habitToggleSemantics(String name) => _b.habitToggleSemantics(name);
   @override
-  String statSessionsDetail(int completed, int interrupted) =>
-      _b.statSessionsDetail(completed, interrupted);
+  String statSessionsDetail(int completed, int interrupted) => _b.statSessionsDetail(completed, interrupted);
   @override
-  String chartSemanticsTotal(String title, String total, String best) =>
-      _b.chartSemanticsTotal(title, total, best);
+  String chartSemanticsTotal(String title, String total, String best) => _b.chartSemanticsTotal(title, total, best);
   @override
   String searchNoResults(String query) => _b.searchNoResults(query);
   @override
@@ -2572,8 +2594,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String assistantFoundCards(int count) => _b.assistantFoundCards(count);
   @override
-  String assistantWorkloadResult(String estimated, String free) =>
-      _b.assistantWorkloadResult(estimated, free);
+  String assistantWorkloadResult(String estimated, String free) => _b.assistantWorkloadResult(estimated, free);
   @override
   String assistantWorkloadUnestimated(int count) => _b.assistantWorkloadUnestimated(count);
   @override
@@ -2619,11 +2640,9 @@ class _CustomL10n extends AppLocalizations {
   @override
   String analyticsBarValue(String name, String value) => _b.analyticsBarValue(name, value);
   @override
-  String assistantWorkloadRule(String start, String end, String days) =>
-      _b.assistantWorkloadRule(start, end, days);
+  String assistantWorkloadRule(String start, String end, String days) => _b.assistantWorkloadRule(start, end, days);
   @override
-  String assistantWorkloadDay(String estimated, String free) =>
-      _b.assistantWorkloadDay(estimated, free);
+  String assistantWorkloadDay(String estimated, String free) => _b.assistantWorkloadDay(estimated, free);
   @override
   String assistantPlanRule(String end) => _b.assistantPlanRule(end);
   @override
@@ -2649,11 +2668,9 @@ class _CustomL10n extends AppLocalizations {
   @override
   String calendarTasksDueCount(int count) => _b.calendarTasksDueCount(count);
   @override
-  String calendarDaySemantics(String date, String events, String tasks) =>
-      _b.calendarDaySemantics(date, events, tasks);
+  String calendarDaySemantics(String date, String events, String tasks) => _b.calendarDaySemantics(date, events, tasks);
   @override
-  String calendarEventSemantics(String title, String time) =>
-      _b.calendarEventSemantics(title, time);
+  String calendarEventSemantics(String title, String time) => _b.calendarEventSemantics(title, time);
   @override
   String calendarTaskDueSemantics(String title) => _b.calendarTaskDueSemantics(title);
   @override
@@ -2667,8 +2684,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String flashcardsCardDueOn(String date) => _b.flashcardsCardDueOn(date);
   @override
-  String flashcardsRatingA11y(String rating, String interval) =>
-      _b.flashcardsRatingA11y(rating, interval);
+  String flashcardsRatingA11y(String rating, String interval) => _b.flashcardsRatingA11y(rating, interval);
   @override
   String flashcardsQuestionA11y(String text) => _b.flashcardsQuestionA11y(text);
   @override
@@ -2678,15 +2694,13 @@ class _CustomL10n extends AppLocalizations {
   @override
   String focusUpNext(String phase) => _b.focusUpNext(phase);
   @override
-  String focusHistoryItem(String mode, String duration, String when) =>
-      _b.focusHistoryItem(mode, duration, when);
+  String focusHistoryItem(String mode, String duration, String when) => _b.focusHistoryItem(mode, duration, when);
   @override
   String goalsDueOn(String date) => _b.goalsDueOn(date);
   @override
   String goalsAmountWithUnit(String amount, String unit) => _b.goalsAmountWithUnit(amount, unit);
   @override
-  String goalsCardSemantics(String title, String progress, String status) =>
-      _b.goalsCardSemantics(title, progress, status);
+  String goalsCardSemantics(String title, String progress, String status) => _b.goalsCardSemantics(title, progress, status);
   @override
   String goalsFromTasks(int count) => _b.goalsFromTasks(count);
   @override
@@ -2694,8 +2708,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String habitsReminderAt(String time) => _b.habitsReminderAt(time);
   @override
-  String habitsDaySemantics(String date, int count, int target) =>
-      _b.habitsDaySemantics(date, count, target);
+  String habitsDaySemantics(String date, int count, int target) => _b.habitsDaySemantics(date, count, target);
   @override
   String habitsHeatmapSemantics(String percent) => _b.habitsHeatmapSemantics(percent);
   @override
@@ -2751,8 +2764,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String focusPlanTotal(String duration) => _b.focusPlanTotal(duration);
   @override
-  String focusPlanPresetA11y(String name, int work, int rest) =>
-      _b.focusPlanPresetA11y(name, work, rest);
+  String focusPlanPresetA11y(String name, int work, int rest) => _b.focusPlanPresetA11y(name, work, rest);
   @override
   String focusPlanDecrease(String label) => _b.focusPlanDecrease(label);
   @override
@@ -2760,8 +2772,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String focusRoundOf(int current, int total) => _b.focusRoundOf(current, total);
   @override
-  String importCardsResultDetail(int added, int duplicates, int invalid) =>
-      _b.importCardsResultDetail(added, duplicates, invalid);
+  String importCardsResultDetail(int added, int duplicates, int invalid) => _b.importCardsResultDetail(added, duplicates, invalid);
   @override
   String flashcardsShownOf(int shown, int total) => _b.flashcardsShownOf(shown, total);
   @override
@@ -2777,8 +2788,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String flashcardsRecall(String value) => _b.flashcardsRecall(value);
   @override
-  String flashcardsDuplicateMessage(String front, String back) =>
-      _b.flashcardsDuplicateMessage(front, back);
+  String flashcardsDuplicateMessage(String front, String back) => _b.flashcardsDuplicateMessage(front, back);
   @override
   String flashcardsStatLastDays(int days) => _b.flashcardsStatLastDays(days);
   @override
@@ -2798,8 +2808,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String flashcardsNewFieldName(int n) => _b.flashcardsNewFieldName(n);
   @override
-  String flashcardsGroupLine(int decks, int cards, int mature, int due, String correct) =>
-      _b.flashcardsGroupLine(decks, cards, mature, due, correct);
+  String flashcardsGroupLine(int decks, int cards, int mature, int due, String correct) => _b.flashcardsGroupLine(decks, cards, mature, due, correct);
   @override
   String soundsSleepAt(String time) => _b.soundsSleepAt(time);
   @override
@@ -2875,10 +2884,21 @@ class _CustomL10n extends AppLocalizations {
   @override
   String focusFlowBreakOffer(String m) => _b.focusFlowBreakOffer(m);
   @override
+  String tasksFinishAt(String time) => _b.tasksFinishAt(time);
+  @override
+  String guardAppsCount(int count) => _b.guardAppsCount(count);
+  @override
   String notesMovedToNotebook(String name) => _b.notesMovedToNotebook(name);
   @override
+  String guardDueNudge(int count) => _b.guardDueNudge(count);
+  @override
+  String guardEmergencyHolding(Object n) => _b.guardEmergencyHolding(n);
+  @override
+  String guardWeekPaused(int count) => _b.guardWeekPaused(count);
+  @override
+  String guardWeekReturned(int count) => _b.guardWeekReturned(count);
+  @override
   String wordsOriginal(String text) => _b.wordsOriginal(text);
-}
 
 /// Every plain text the user can rename, in the order of the English file.
 const customWordKeys = <String>[
@@ -3603,6 +3623,7 @@ const customWordKeys = <String>[
   'cardMoreFields',
   'cardFieldExample',
   'cardFieldExplanation',
+  'cardFieldPronunciation',
   'cardFieldNotes',
   'projectMilestones',
   'milestoneAdd',
@@ -4075,7 +4096,43 @@ const customWordKeys = <String>[
   'focusImmersiveBlack',
   'focusFlipToFocus',
   'focusFlipToFocusHint',
+  'guardTitle',
+  'guardSubtitle',
+  'guardSwitch',
+  'guardSwitchHint',
+  'guardNeedsAccess',
+  'guardDisclosureTitle',
+  'guardDisclosureBody',
+  'guardAgree',
+  'guardModeGentle',
+  'guardModeStrict',
+  'guardGentleHint',
+  'guardStrictHint',
+  'guardApps',
+  'guardAppsAllowed',
+  'guardAllowlist',
+  'guardAllowlistHint',
+  'guardShorts',
+  'guardShortsHint',
+  'guardSchedule',
+  'guardScheduleHint',
+  'guardFrom',
+  'guardTo',
+  'guardSearchApps',
+  'guardNoApps',
+  'guardPrivacy',
+  'guardBreathe',
+  'guardQuestion',
+  'guardBackToFocus',
+  'guardOpenFive',
+  'guardStrictBody',
+  'guardShortsClosed',
+  'faqGuardQ',
+  'faqGuardA',
   'notesDragHint',
+  'guardReviewCards',
+  'guardEmergencyHold',
+  'guardWeekTitle',
   'wordsTitle',
   'wordsSubtitle',
   'wordsHint',
@@ -4820,6 +4877,7 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'cardMoreFields' => l.cardMoreFields,
   'cardFieldExample' => l.cardFieldExample,
   'cardFieldExplanation' => l.cardFieldExplanation,
+  'cardFieldPronunciation' => l.cardFieldPronunciation,
   'cardFieldNotes' => l.cardFieldNotes,
   'projectMilestones' => l.projectMilestones,
   'milestoneAdd' => l.milestoneAdd,
@@ -5292,7 +5350,43 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'focusImmersiveBlack' => l.focusImmersiveBlack,
   'focusFlipToFocus' => l.focusFlipToFocus,
   'focusFlipToFocusHint' => l.focusFlipToFocusHint,
+  'guardTitle' => l.guardTitle,
+  'guardSubtitle' => l.guardSubtitle,
+  'guardSwitch' => l.guardSwitch,
+  'guardSwitchHint' => l.guardSwitchHint,
+  'guardNeedsAccess' => l.guardNeedsAccess,
+  'guardDisclosureTitle' => l.guardDisclosureTitle,
+  'guardDisclosureBody' => l.guardDisclosureBody,
+  'guardAgree' => l.guardAgree,
+  'guardModeGentle' => l.guardModeGentle,
+  'guardModeStrict' => l.guardModeStrict,
+  'guardGentleHint' => l.guardGentleHint,
+  'guardStrictHint' => l.guardStrictHint,
+  'guardApps' => l.guardApps,
+  'guardAppsAllowed' => l.guardAppsAllowed,
+  'guardAllowlist' => l.guardAllowlist,
+  'guardAllowlistHint' => l.guardAllowlistHint,
+  'guardShorts' => l.guardShorts,
+  'guardShortsHint' => l.guardShortsHint,
+  'guardSchedule' => l.guardSchedule,
+  'guardScheduleHint' => l.guardScheduleHint,
+  'guardFrom' => l.guardFrom,
+  'guardTo' => l.guardTo,
+  'guardSearchApps' => l.guardSearchApps,
+  'guardNoApps' => l.guardNoApps,
+  'guardPrivacy' => l.guardPrivacy,
+  'guardBreathe' => l.guardBreathe,
+  'guardQuestion' => l.guardQuestion,
+  'guardBackToFocus' => l.guardBackToFocus,
+  'guardOpenFive' => l.guardOpenFive,
+  'guardStrictBody' => l.guardStrictBody,
+  'guardShortsClosed' => l.guardShortsClosed,
+  'faqGuardQ' => l.faqGuardQ,
+  'faqGuardA' => l.faqGuardA,
   'notesDragHint' => l.notesDragHint,
+  'guardReviewCards' => l.guardReviewCards,
+  'guardEmergencyHold' => l.guardEmergencyHold,
+  'guardWeekTitle' => l.guardWeekTitle,
   'wordsTitle' => l.wordsTitle,
   'wordsSubtitle' => l.wordsSubtitle,
   'wordsHint' => l.wordsHint,
