@@ -1,7 +1,7 @@
 {
   "lang": "bn",
-  "generated_at_utc": "2026-11-29T12:45:51Z",
-  "count": 722,
+  "generated_at_utc": "2026-11-29T12:47:38Z",
+  "count": 729,
   "items": [
     {
       "id": "bn_0127",
@@ -6500,6 +6500,69 @@
       "sub": "society_and_tech",
       "ar": "المدن الذكية تجعل التوسع الحضري أكثر كفاءة",
       "target": "স্মার্ট সিটি নগরায়ণকে আরও দক্ষ করে তোলে।"
+    },
+    {
+      "id": "43",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "হাঁটা"
+    },
+    {
+      "id": "44",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "দৌড়ানো"
+    },
+    {
+      "id": "45",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يأتي",
+      "target": "আসা"
+    },
+    {
+      "id": "46",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يذهب",
+      "target": "যাওয়া"
+    },
+    {
+      "id": "47",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "বসা"
+    },
+    {
+      "id": "48",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "দাঁড়ানো"
+    },
+    {
+      "id": "49",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "লাফানো"
     }
   ]
 }

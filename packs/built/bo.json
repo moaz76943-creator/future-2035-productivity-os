@@ -1,7 +1,7 @@
 {
   "lang": "bo",
-  "generated_at_utc": "2026-11-29T12:45:51Z",
-  "count": 730,
+  "generated_at_utc": "2026-11-29T12:47:38Z",
+  "count": 737,
   "items": [
     {
       "id": "bo_0127",
@@ -6572,6 +6572,69 @@
       "sub": "society_and_tech",
       "ar": "المدن الذكية تحسن التخطيط الحضري",
       "target": "རིག་ནུས་གྲོང་ཁྱེར་གྱིས་གྲོང་ཁྱེར་འཆར་འགོད་ལེགས་བཅོས་བྱེད།"
+    },
+    {
+      "id": "50",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "གོམ་པ་རྒྱག"
+    },
+    {
+      "id": "51",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "རྒྱུག"
+    },
+    {
+      "id": "52",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يأتي",
+      "target": "ཡོང"
+    },
+    {
+      "id": "53",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يذهب",
+      "target": "འགྲོ"
+    },
+    {
+      "id": "54",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "སྡོད"
+    },
+    {
+      "id": "55",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "ལང"
+    },
+    {
+      "id": "56",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "མཆོང"
     }
   ]
 }

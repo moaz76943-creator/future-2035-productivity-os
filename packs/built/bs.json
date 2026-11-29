@@ -1,7 +1,7 @@
 {
   "lang": "bs",
-  "generated_at_utc": "2026-11-29T12:45:51Z",
-  "count": 725,
+  "generated_at_utc": "2026-11-29T12:47:38Z",
+  "count": 730,
   "items": [
     {
       "id": "bs_0129",
@@ -6527,6 +6527,51 @@
       "sub": "society_and_tech",
       "ar": "تستخدم المدن الذكية التكنولوجيا لتحقيق كفاءة أفضل",
       "target": "Pametni gradovi koriste tehnologiju za bolju efikasnost."
+    },
+    {
+      "id": "57",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "hodati"
+    },
+    {
+      "id": "58",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "trčati"
+    },
+    {
+      "id": "61",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "sjediti"
+    },
+    {
+      "id": "62",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "stajati"
+    },
+    {
+      "id": "63",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "skakati"
     }
   ]
 }
