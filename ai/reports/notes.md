@@ -9,3 +9,4 @@
 - 11-29 17:49 task lib/features/dashboard/presentation/dashboard_screen/header.dart: patch did not apply: error: patch failed: lib/features/dashb; Greeting uses headlineMedium (28sp) - not big or light enough for calm premium hierarchy
 - 11-29 18:48 task lib/features/search/presentation/search_screen.dart: patch did not apply: error: patch failed: lib/features/searc; Hard-coded icon sizes: 18 (lock icon), 36 (IconOrb), 1 (divider height) — should use Space/Radii tokens.
 - 11-29 19:47 improve lib/features/focus/application/end_tone_labels.dart: no patch; no findings
+- 11-29 20:50 task lib/features/search/presentation/search_screen.dart: patch did not apply: error: patch failed: lib/features/searc; Hard-coded icon sizes: 18 (lock icon), 36 (IconOrb), 1 (divider height) — should use Space/Radii tokens per design system.
