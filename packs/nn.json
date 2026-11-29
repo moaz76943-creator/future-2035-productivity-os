@@ -1,7 +1,7 @@
 {
   "lang": "nn",
-  "generated_at_utc": "2026-11-29T12:54:34Z",
-  "count": 89,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 95,
   "items": [
     {
       "id": "nn_0001",
@@ -803,6 +803,60 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "rom"
+    },
+    {
+      "id": "nn_interview_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "jobbintervju"
+    },
+    {
+      "id": "nn_resume_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "CV"
+    },
+    {
+      "id": "nn_visa_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة دخول",
+      "target": "visum"
+    },
+    {
+      "id": "nn_businesstrip_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "yrkesreise"
+    },
+    {
+      "id": "nn_promotion_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية وظيفية",
+      "target": "opprykk"
+    },
+    {
+      "id": "nn_contract_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "arbeidskontrakt"
     }
   ]
 }
