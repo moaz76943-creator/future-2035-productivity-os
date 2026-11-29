@@ -1,7 +1,7 @@
 {
   "lang": "be",
-  "generated_at_utc": "2026-11-29T06:49:15Z",
-  "count": 702,
+  "generated_at_utc": "2026-11-29T06:53:23Z",
+  "count": 703,
   "items": [
     {
       "id": "be_0129",
@@ -6320,6 +6320,15 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "компас"
+    },
+    {
+      "id": "32",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "пакой"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "lang": "bg",
-  "generated_at_utc": "2026-11-29T06:49:15Z",
-  "count": 722,
+  "generated_at_utc": "2026-11-29T06:53:23Z",
+  "count": 723,
   "items": [
     {
       "id": "bg_0051",
@@ -6500,6 +6500,15 @@
       "sub": "transport_travel",
       "ar": "يسافر",
       "target": "пътувам"
+    },
+    {
+      "id": "39",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "стая"
     }
   ]
 }

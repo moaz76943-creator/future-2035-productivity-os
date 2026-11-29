@@ -1,7 +1,7 @@
 {
   "lang": "az",
-  "generated_at_utc": "2026-11-29T06:49:15Z",
-  "count": 703,
+  "generated_at_utc": "2026-11-29T06:53:23Z",
+  "count": 704,
   "items": [
     {
       "id": "az_0129",
@@ -6329,6 +6329,15 @@
       "sub": "transport_travel",
       "ar": "تذكرة",
       "target": "bilet"
+    },
+    {
+      "id": "25",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "otaq"
     }
   ]
 }
