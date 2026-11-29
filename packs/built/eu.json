@@ -1,7 +1,7 @@
 {
   "lang": "eu",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 709,
+  "generated_at_utc": "2026-11-29T12:40:50Z",
+  "count": 716,
   "items": [
     {
       "id": "eu_0129",
@@ -6383,6 +6383,69 @@
       "sub": "career_and_travel",
       "ar": "رحلة جوية",
       "target": "hegaldia"
+    },
+    {
+      "id": "eu_home_city_001",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "بيت",
+      "target": "etxea"
+    },
+    {
+      "id": "eu_home_city_002",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "شارع",
+      "target": "kalea"
+    },
+    {
+      "id": "eu_home_city_003",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مدينة",
+      "target": "hiria"
+    },
+    {
+      "id": "eu_home_city_004",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "باب",
+      "target": "atea"
+    },
+    {
+      "id": "eu_home_city_005",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "leihoa"
+    },
+    {
+      "id": "eu_home_city_006",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "منتزه",
+      "target": "parkea"
+    },
+    {
+      "id": "eu_home_city_007",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "سوق",
+      "target": "azoka"
     }
   ]
 }
