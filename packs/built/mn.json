@@ -1,7 +1,7 @@
 {
   "lang": "mn",
-  "generated_at_utc": "2026-11-29T07:11:03Z",
-  "count": 697,
+  "generated_at_utc": "2026-11-29T07:26:24Z",
+  "count": 698,
   "items": [
     {
       "id": "mn_0001",
@@ -6275,6 +6275,15 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "луужин"
+    },
+    {
+      "id": "44",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "Өрөө"
     }
   ]
 }

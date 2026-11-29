@@ -1,7 +1,7 @@
 {
   "lang": "mr",
-  "generated_at_utc": "2026-11-29T07:11:03Z",
-  "count": 439,
+  "generated_at_utc": "2026-11-29T07:26:24Z",
+  "count": 440,
   "items": [
     {
       "id": "mr_0001",
@@ -3953,6 +3953,15 @@
       "sub": "city_directions",
       "ar": "ممر مشاة",
       "target": "झेब्रा क्रॉसिंग"
+    },
+    {
+      "id": "50",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "سرير",
+      "target": "पलंग"
     }
   ]
 }
