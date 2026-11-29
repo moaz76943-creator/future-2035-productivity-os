@@ -1,7 +1,7 @@
 {
   "lang": "as",
-  "generated_at_utc": "2026-11-29T06:49:15Z",
-  "count": 708,
+  "generated_at_utc": "2026-11-29T06:53:23Z",
+  "count": 715,
   "items": [
     {
       "id": "as_0089",
@@ -6374,6 +6374,69 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "কম্পাস"
+    },
+    {
+      "id": "15",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "بيت",
+      "target": "ঘৰ"
+    },
+    {
+      "id": "16",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "شارع",
+      "target": "পথ"
+    },
+    {
+      "id": "17",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مدينة",
+      "target": "চহৰ"
+    },
+    {
+      "id": "18",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "কোঠা"
+    },
+    {
+      "id": "19",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "باب",
+      "target": "দুৱাৰ"
+    },
+    {
+      "id": "20",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "খিৰিকী"
+    },
+    {
+      "id": "21",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "طاولة",
+      "target": "মেজ"
     }
   ]
 }

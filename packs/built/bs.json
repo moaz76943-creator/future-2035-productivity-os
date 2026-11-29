@@ -1,7 +1,7 @@
 {
   "lang": "bs",
-  "generated_at_utc": "2026-11-29T06:49:15Z",
-  "count": 711,
+  "generated_at_utc": "2026-11-29T06:53:23Z",
+  "count": 713,
   "items": [
     {
       "id": "bs_0129",
@@ -6401,6 +6401,24 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "kompas"
+    },
+    {
+      "id": "60",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "soba"
+    },
+    {
+      "id": "63",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "طاولة",
+      "target": "stol"
     }
   ]
 }
