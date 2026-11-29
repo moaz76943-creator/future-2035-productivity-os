@@ -1,7 +1,7 @@
 {
   "lang": "es",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 828,
+  "generated_at_utc": "2026-11-29T12:40:50Z",
+  "count": 830,
   "items": [
     {
       "id": "es_0129",
@@ -7454,6 +7454,24 @@
       "sub": "career_and_travel",
       "ar": "رحلة جوية",
       "target": "vuelo"
+    },
+    {
+      "id": "es_home_city_004",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "باب",
+      "target": "puerta"
+    },
+    {
+      "id": "es_home_city_005",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "ventana"
     }
   ]
 }

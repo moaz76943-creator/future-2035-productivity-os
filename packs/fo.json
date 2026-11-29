@@ -1,7 +1,7 @@
 {
   "lang": "fo",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 702,
+  "generated_at_utc": "2026-11-29T12:40:50Z",
+  "count": 703,
   "items": [
     {
       "id": "fo_0129",
@@ -6320,6 +6320,15 @@
       "sub": "career_and_travel",
       "ar": "رحلة جوية",
       "target": "flúgving"
+    },
+    {
+      "id": "fo_home_city_004",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "باب",
+      "target": "dyr"
     }
   ]
 }

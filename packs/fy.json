@@ -1,7 +1,7 @@
 {
   "lang": "fy",
-  "generated_at_utc": "2026-11-29T09:14:14Z",
-  "count": 713,
+  "generated_at_utc": "2026-11-29T12:40:50Z",
+  "count": 714,
   "items": [
     {
       "id": "fy_0129",
@@ -6419,6 +6419,15 @@
       "sub": "career_and_travel",
       "ar": "رحلة جوية",
       "target": "flecht"
+    },
+    {
+      "id": "fy_home_city_005",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "raam"
     }
   ]
 }
