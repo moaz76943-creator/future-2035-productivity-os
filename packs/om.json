@@ -1,7 +1,7 @@
 {
   "lang": "om",
-  "generated_at_utc": "2026-11-29T08:05:48Z",
-  "count": 383,
+  "generated_at_utc": "2026-11-29T08:07:21Z",
+  "count": 389,
   "items": [
     {
       "id": "om_0001",
@@ -3449,6 +3449,60 @@
       "sub": "grammar_links",
       "ar": "هي",
       "target": "isiin"
+    },
+    {
+      "id": "36",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يذهب",
+      "target": "deemuu"
+    },
+    {
+      "id": "37",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يأتي",
+      "target": "dhufuu"
+    },
+    {
+      "id": "38",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يأكل",
+      "target": "nyaachuu"
+    },
+    {
+      "id": "39",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يشرب",
+      "target": "dhuguu"
+    },
+    {
+      "id": "41",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "taa'uu"
+    },
+    {
+      "id": "42",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجري",
+      "target": "fiiguu"
     }
   ]
 }
