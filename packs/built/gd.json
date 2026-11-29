@@ -1,7 +1,7 @@
 {
   "lang": "gd",
-  "generated_at_utc": "2026-11-29T06:53:23Z",
-  "count": 708,
+  "generated_at_utc": "2026-11-29T06:54:47Z",
+  "count": 709,
   "items": [
     {
       "id": "gd_0129",
@@ -6374,6 +6374,15 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "compas"
+    },
+    {
+      "id": "gd_11",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "باب",
+      "target": "dorus"
     }
   ]
 }
