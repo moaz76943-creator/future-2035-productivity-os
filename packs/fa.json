@@ -1,7 +1,7 @@
 {
   "lang": "fa",
-  "generated_at_utc": "2026-11-29T12:47:38Z",
-  "count": 727,
+  "generated_at_utc": "2026-11-29T12:50:54Z",
+  "count": 731,
   "items": [
     {
       "id": "fa_0051",
@@ -6545,6 +6545,42 @@
       "sub": "career_and_travel",
       "ar": "رحلة جوية",
       "target": "پرواز"
+    },
+    {
+      "id": "cbm_act_fa_03",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "راه رفتن"
+    },
+    {
+      "id": "cbm_act_fa_05",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "نشستن"
+    },
+    {
+      "id": "cbm_act_fa_06",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "ایستادن"
+    },
+    {
+      "id": "cbm_act_fa_07",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "پریدن"
     }
   ]
 }

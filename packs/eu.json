@@ -1,7 +1,7 @@
 {
   "lang": "eu",
-  "generated_at_utc": "2026-11-29T12:47:38Z",
-  "count": 716,
+  "generated_at_utc": "2026-11-29T12:50:54Z",
+  "count": 721,
   "items": [
     {
       "id": "eu_0129",
@@ -6446,6 +6446,51 @@
       "sub": "home_and_city",
       "ar": "سوق",
       "target": "azoka"
+    },
+    {
+      "id": "cbm_act_eu_03",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "ibili"
+    },
+    {
+      "id": "cbm_act_eu_04",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "korri egin"
+    },
+    {
+      "id": "cbm_act_eu_05",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "eseri"
+    },
+    {
+      "id": "cbm_act_eu_06",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "zutitu"
+    },
+    {
+      "id": "cbm_act_eu_07",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "salto egin"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "lang": "fo",
-  "generated_at_utc": "2026-11-29T12:47:38Z",
-  "count": 703,
+  "generated_at_utc": "2026-11-29T12:50:54Z",
+  "count": 708,
   "items": [
     {
       "id": "fo_0129",
@@ -6329,6 +6329,51 @@
       "sub": "home_and_city",
       "ar": "باب",
       "target": "dyr"
+    },
+    {
+      "id": "cbm_act_fo_03",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "ganga"
+    },
+    {
+      "id": "cbm_act_fo_04",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "renna"
+    },
+    {
+      "id": "cbm_act_fo_05",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "sita"
+    },
+    {
+      "id": "cbm_act_fo_06",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "standa"
+    },
+    {
+      "id": "cbm_act_fo_07",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "hoppa"
     }
   ]
 }

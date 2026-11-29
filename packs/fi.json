@@ -1,7 +1,7 @@
 {
   "lang": "fi",
-  "generated_at_utc": "2026-11-29T12:47:38Z",
-  "count": 719,
+  "generated_at_utc": "2026-11-29T12:50:54Z",
+  "count": 724,
   "items": [
     {
       "id": "fi_0129",
@@ -6473,6 +6473,51 @@
       "sub": "career_and_travel",
       "ar": "رحلة جوية",
       "target": "lento"
+    },
+    {
+      "id": "cbm_act_fi_03",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "kävellä"
+    },
+    {
+      "id": "cbm_act_fi_04",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "juosta"
+    },
+    {
+      "id": "cbm_act_fi_05",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "istua"
+    },
+    {
+      "id": "cbm_act_fi_06",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "seisoa"
+    },
+    {
+      "id": "cbm_act_fi_07",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "hypätä"
     }
   ]
 }

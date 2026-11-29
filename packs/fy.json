@@ -1,7 +1,7 @@
 {
   "lang": "fy",
-  "generated_at_utc": "2026-11-29T12:47:38Z",
-  "count": 714,
+  "generated_at_utc": "2026-11-29T12:50:54Z",
+  "count": 718,
   "items": [
     {
       "id": "fy_0129",
@@ -6428,6 +6428,42 @@
       "sub": "home_and_city",
       "ar": "نافذة",
       "target": "raam"
+    },
+    {
+      "id": "cbm_act_fy_04",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "drave"
+    },
+    {
+      "id": "cbm_act_fy_05",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "sitte"
+    },
+    {
+      "id": "cbm_act_fy_06",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "stean"
+    },
+    {
+      "id": "cbm_act_fy_07",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "springe"
     }
   ]
 }

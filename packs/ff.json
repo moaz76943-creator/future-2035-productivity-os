@@ -1,7 +1,7 @@
 {
   "lang": "ff",
-  "generated_at_utc": "2026-11-29T12:47:38Z",
-  "count": 728,
+  "generated_at_utc": "2026-11-29T12:50:54Z",
+  "count": 735,
   "items": [
     {
       "id": "ff_0129",
@@ -6554,6 +6554,69 @@
       "sub": "home_and_city",
       "ar": "سوق",
       "target": "luumo"
+    },
+    {
+      "id": "cbm_act_ff_01",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يذهب",
+      "target": "yahde"
+    },
+    {
+      "id": "cbm_act_ff_02",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يأتي",
+      "target": "arde"
+    },
+    {
+      "id": "cbm_act_ff_03",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "yaaɓaade"
+    },
+    {
+      "id": "cbm_act_ff_04",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "doggude"
+    },
+    {
+      "id": "cbm_act_ff_05",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "jooɗaade"
+    },
+    {
+      "id": "cbm_act_ff_06",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "daraade"
+    },
+    {
+      "id": "cbm_act_ff_07",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "diwde"
     }
   ]
 }
