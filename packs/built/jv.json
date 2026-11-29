@@ -1,7 +1,7 @@
 {
   "lang": "jv",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 697,
+  "generated_at_utc": "2026-11-29T07:11:03Z",
+  "count": 699,
   "items": [
     {
       "id": "jv_0129",
@@ -6275,6 +6275,24 @@
       "sub": "transport_travel",
       "ar": "شاحنة",
       "target": "truks"
+    },
+    {
+      "id": "jv-04",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "kamar"
+    },
+    {
+      "id": "jv-05",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "cendhela"
     }
   ]
 }
