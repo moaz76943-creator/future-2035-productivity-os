@@ -1,7 +1,7 @@
 {
   "lang": "fa",
-  "generated_at_utc": "2026-11-29T13:01:40Z",
-  "count": 735,
+  "generated_at_utc": "2026-11-29T13:03:52Z",
+  "count": 742,
   "items": [
     {
       "id": "fa_0051",
@@ -6617,6 +6617,69 @@
       "sub": "food_and_shopping",
       "ar": "خضروات",
       "target": "سبزیجات"
+    },
+    {
+      "id": "fa_b2_adv_soc_001",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي",
+      "target": "تأثیر هوش مصنوعی"
+    },
+    {
+      "id": "fa_b2_adv_soc_002",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية البيانات الشخصية",
+      "target": "حفاظت از داده‌های شخصی"
+    },
+    {
+      "id": "fa_b2_adv_soc_003",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحول الرقمي للمجتمع",
+      "target": "تحول دیجیتال جامعه"
+    },
+    {
+      "id": "fa_b2_adv_soc_004",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحديات الأخلاقية للتكنولوجيا",
+      "target": "چالش‌های اخلاقی فناوری"
+    },
+    {
+      "id": "fa_b2_adv_soc_005",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "انتشار المعلومات المضللة",
+      "target": "انتشار اطلاعات نادرست"
+    },
+    {
+      "id": "fa_b2_adv_soc_006",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الوصول إلى التكنولوجيا الحديثة",
+      "target": "دسترسی به فناوری جدید"
+    },
+    {
+      "id": "fa_b2_adv_soc_007",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التنمية التكنولوجية المستدامة",
+      "target": "توسعه فناوری پایدار"
     }
   ]
 }
