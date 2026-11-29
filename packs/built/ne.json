@@ -1,7 +1,7 @@
 {
   "lang": "ne",
-  "generated_at_utc": "2026-11-29T08:18:53Z",
-  "count": 719,
+  "generated_at_utc": "2026-11-29T08:20:26Z",
+  "count": 720,
   "items": [
     {
       "id": "ne_0001",
@@ -6473,6 +6473,15 @@
       "sub": "actions_and_movement",
       "ar": "يجري",
       "target": "दौडनु"
+    },
+    {
+      "id": "7",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "رخيص",
+      "target": "सस्तो"
     }
   ]
 }

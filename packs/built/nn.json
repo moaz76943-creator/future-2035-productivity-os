@@ -1,7 +1,7 @@
 {
   "lang": "nn",
-  "generated_at_utc": "2026-11-29T08:18:53Z",
-  "count": 76,
+  "generated_at_utc": "2026-11-29T08:20:26Z",
+  "count": 82,
   "items": [
     {
       "id": "nn_0001",
@@ -686,6 +686,60 @@
       "sub": "actions_and_movement",
       "ar": "يجري",
       "target": "springa"
+    },
+    {
+      "id": "15",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "جبنة",
+      "target": "ost"
+    },
+    {
+      "id": "16",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "زبدة",
+      "target": "smør"
+    },
+    {
+      "id": "17",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "ملح",
+      "target": "salt"
+    },
+    {
+      "id": "18",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سكر",
+      "target": "sukker"
+    },
+    {
+      "id": "19",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "قهوة",
+      "target": "kaffi"
+    },
+    {
+      "id": "20",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "شاي",
+      "target": "te"
     }
   ]
 }
