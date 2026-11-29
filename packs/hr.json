@@ -1,7 +1,7 @@
 {
   "lang": "hr",
-  "generated_at_utc": "2026-11-29T08:25:52Z",
-  "count": 715,
+  "generated_at_utc": "2026-11-29T08:28:43Z",
+  "count": 721,
   "items": [
     {
       "id": "hr_0129",
@@ -6437,6 +6437,60 @@
       "sub": "food_and_shopping",
       "ar": "غالي",
       "target": "skup"
+    },
+    {
+      "id": "hr_1",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مسيرة مهنية",
+      "target": "karijera"
+    },
+    {
+      "id": "hr_2",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "طلب التقديم",
+      "target": "prijava"
+    },
+    {
+      "id": "hr_3",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة",
+      "target": "iskustvo"
+    },
+    {
+      "id": "hr_4",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ربح",
+      "target": "dobit"
+    },
+    {
+      "id": "hr_6",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "وكالة",
+      "target": "agencija"
+    },
+    {
+      "id": "hr_7",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حدود",
+      "target": "granica"
     }
   ]
 }

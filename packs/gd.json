@@ -1,7 +1,7 @@
 {
   "lang": "gd",
-  "generated_at_utc": "2026-11-29T08:25:52Z",
-  "count": 717,
+  "generated_at_utc": "2026-11-29T08:28:43Z",
+  "count": 722,
   "items": [
     {
       "id": "gd_0129",
@@ -6455,6 +6455,51 @@
       "sub": "food_and_shopping",
       "ar": "إيصال",
       "target": "cuidhteas"
+    },
+    {
+      "id": "gd_1",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "وظيفة",
+      "target": "dreuchd"
+    },
+    {
+      "id": "gd_2",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "اجتماع",
+      "target": "coinneamh"
+    },
+    {
+      "id": "gd_3",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مهارة",
+      "target": "sgil"
+    },
+    {
+      "id": "gd_4",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "àrdachadh"
+    },
+    {
+      "id": "gd_6",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "أمتعة",
+      "target": "bagaichean"
     }
   ]
 }

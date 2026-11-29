@@ -1,7 +1,7 @@
 {
   "lang": "ga",
-  "generated_at_utc": "2026-11-29T08:25:52Z",
-  "count": 723,
+  "generated_at_utc": "2026-11-29T08:28:43Z",
+  "count": 728,
   "items": [
     {
       "id": "ga_0129",
@@ -6509,6 +6509,51 @@
       "sub": "food_and_shopping",
       "ar": "فاكهة",
       "target": "torthaí"
+    },
+    {
+      "id": "ga_1",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مهنة",
+      "target": "gairm"
+    },
+    {
+      "id": "ga_2",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة",
+      "target": "agallamh"
+    },
+    {
+      "id": "ga_3",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة",
+      "target": "taithí"
+    },
+    {
+      "id": "ga_4",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "راتب",
+      "target": "tuarastal"
+    },
+    {
+      "id": "ga_7",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز",
+      "target": "áirithint"
     }
   ]
 }
