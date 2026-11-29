@@ -1,7 +1,7 @@
 {
   "lang": "et",
-  "generated_at_utc": "2026-11-29T12:50:54Z",
-  "count": 712,
+  "generated_at_utc": "2026-11-29T12:52:45Z",
+  "count": 716,
   "items": [
     {
       "id": "et_0129",
@@ -6410,6 +6410,42 @@
       "sub": "actions_and_movement",
       "ar": "يقفز",
       "target": "hüppama"
+    },
+    {
+      "id": "et_fs_001",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبرماركت",
+      "target": "supermarket"
+    },
+    {
+      "id": "et_fs_004",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "مخبز",
+      "target": "pagaripood"
+    },
+    {
+      "id": "et_fs_005",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "värske"
+    },
+    {
+      "id": "et_fs_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضروات",
+      "target": "köögiviljad"
     }
   ]
 }

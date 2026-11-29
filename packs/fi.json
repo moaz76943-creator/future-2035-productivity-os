@@ -1,7 +1,7 @@
 {
   "lang": "fi",
-  "generated_at_utc": "2026-11-29T12:50:54Z",
-  "count": 724,
+  "generated_at_utc": "2026-11-29T12:52:45Z",
+  "count": 727,
   "items": [
     {
       "id": "fi_0129",
@@ -6518,6 +6518,33 @@
       "sub": "actions_and_movement",
       "ar": "يقفز",
       "target": "hypätä"
+    },
+    {
+      "id": "fi_fs_001",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبرماركت",
+      "target": "supermarketti"
+    },
+    {
+      "id": "fi_fs_005",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "tuore"
+    },
+    {
+      "id": "fi_fs_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضروات",
+      "target": "vihannekset"
     }
   ]
 }

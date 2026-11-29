@@ -1,7 +1,7 @@
 {
   "lang": "es",
-  "generated_at_utc": "2026-11-29T12:50:54Z",
-  "count": 835,
+  "generated_at_utc": "2026-11-29T12:52:45Z",
+  "count": 837,
   "items": [
     {
       "id": "es_0129",
@@ -7517,6 +7517,24 @@
       "sub": "actions_and_movement",
       "ar": "يقفز",
       "target": "saltar"
+    },
+    {
+      "id": "es_fs_005",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "fresco"
+    },
+    {
+      "id": "es_fs_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضروات",
+      "target": "verduras"
     }
   ]
 }

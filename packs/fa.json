@@ -1,7 +1,7 @@
 {
   "lang": "fa",
-  "generated_at_utc": "2026-11-29T12:50:54Z",
-  "count": 731,
+  "generated_at_utc": "2026-11-29T12:52:45Z",
+  "count": 735,
   "items": [
     {
       "id": "fa_0051",
@@ -6581,6 +6581,42 @@
       "sub": "actions_and_movement",
       "ar": "يقفز",
       "target": "پریدن"
+    },
+    {
+      "id": "fa_fs_001",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبرماركت",
+      "target": "سوپرمارکت"
+    },
+    {
+      "id": "fa_fs_002",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "إيصال",
+      "target": "رسید"
+    },
+    {
+      "id": "fa_fs_005",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "تازه"
+    },
+    {
+      "id": "fa_fs_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضروات",
+      "target": "سبزیجات"
     }
   ]
 }

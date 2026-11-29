@@ -1,7 +1,7 @@
 {
   "lang": "eu",
-  "generated_at_utc": "2026-11-29T12:50:54Z",
-  "count": 721,
+  "generated_at_utc": "2026-11-29T12:52:45Z",
+  "count": 728,
   "items": [
     {
       "id": "eu_0129",
@@ -6491,6 +6491,69 @@
       "sub": "actions_and_movement",
       "ar": "يقفز",
       "target": "salto egin"
+    },
+    {
+      "id": "eu_fs_001",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبرماركت",
+      "target": "supermerkatua"
+    },
+    {
+      "id": "eu_fs_002",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "إيصال",
+      "target": "ordainagiria"
+    },
+    {
+      "id": "eu_fs_003",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سعر",
+      "target": "prezioa"
+    },
+    {
+      "id": "eu_fs_004",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "مخبز",
+      "target": "okindegia"
+    },
+    {
+      "id": "eu_fs_005",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "طازج",
+      "target": "freskoa"
+    },
+    {
+      "id": "eu_fs_006",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "خضروات",
+      "target": "barazkiak"
+    },
+    {
+      "id": "eu_fs_007",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "زبون",
+      "target": "bezeroa"
     }
   ]
 }
