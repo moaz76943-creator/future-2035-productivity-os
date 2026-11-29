@@ -1,7 +1,7 @@
 {
   "lang": "hr",
-  "generated_at_utc": "2026-11-29T08:58:05Z",
-  "count": 721,
+  "generated_at_utc": "2026-11-29T09:14:14Z",
+  "count": 728,
   "items": [
     {
       "id": "hr_0129",
@@ -6491,6 +6491,69 @@
       "sub": "career_and_travel",
       "ar": "حدود",
       "target": "granica"
+    },
+    {
+      "id": "64",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي",
+      "target": "Utjecaj umjetne inteligencije"
+    },
+    {
+      "id": "65",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "خصوصية البيانات عبر الإنترنت",
+      "target": "Privatnost podataka na mreži"
+    },
+    {
+      "id": "66",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التنمية المستدامة في المجتمع",
+      "target": "Održivi razvoj u društvu"
+    },
+    {
+      "id": "67",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "وسائل التواصل الاجتماعي والديمقراطية",
+      "target": "Društvene mreže i demokracija"
+    },
+    {
+      "id": "68",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تغير المناخ والتكنولوجيا الخضراء",
+      "target": "Klimatske promjene i zelena tehnologija"
+    },
+    {
+      "id": "69",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الفجوة الرقمية في الوقت الحاضر",
+      "target": "Digitalni jaz u današnje vrijeme"
+    },
+    {
+      "id": "70",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الأمن السيبراني في الحياة الحديثة",
+      "target": "Kibernetička sigurnost u modernom životu"
     }
   ]
 }
