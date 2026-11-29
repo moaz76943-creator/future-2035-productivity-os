@@ -1,7 +1,7 @@
 {
   "lang": "lv",
-  "generated_at_utc": "2026-11-29T08:17:31Z",
-  "count": 645,
+  "generated_at_utc": "2026-11-29T08:18:53Z",
+  "count": 647,
   "items": [
     {
       "id": "lv_0001",
@@ -5807,6 +5807,24 @@
       "sub": "actions_and_movement",
       "ar": "يقود",
       "target": "braukt"
+    },
+    {
+      "id": "lv_04",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سوبر ماركت",
+      "target": "Lielveikals"
+    },
+    {
+      "id": "lv_06",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "إيصال",
+      "target": "Čeks"
     }
   ]
 }
