@@ -1,7 +1,7 @@
 {
   "lang": "om",
-  "generated_at_utc": "2026-11-29T13:03:52Z",
-  "count": 402,
+  "generated_at_utc": "2026-11-29T13:12:04Z",
+  "count": 409,
   "items": [
     {
       "id": "om_0001",
@@ -3620,6 +3620,69 @@
       "sub": "career_and_travel",
       "ar": "عقد عمل",
       "target": "waliigaltee hojii"
+    },
+    {
+      "id": "om_b2_st_001",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي",
+      "target": "dhiibbaa sammuu namtolchee"
+    },
+    {
+      "id": "om_b2_st_002",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية البيانات الشخصية",
+      "target": "eegumsa odeeffannoo dhuunfaa"
+    },
+    {
+      "id": "om_b2_st_003",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الانتقال إلى الطاقة المتجددة",
+      "target": "ceumsa gara anniisaa haareffamuutti"
+    },
+    {
+      "id": "om_b2_st_004",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الأتمتة في مكان العمل",
+      "target": "ofiisii keessatti of-hojjachiisuu"
+    },
+    {
+      "id": "om_b2_st_005",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير وسائل التواصل الاجتماعي",
+      "target": "dhiibbaa miidiyaa hawaasaa"
+    },
+    {
+      "id": "om_b2_st_006",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تعزيز الأمن السيبراني",
+      "target": "jabeessuu eegumsa saayibarii"
+    },
+    {
+      "id": "om_b2_st_007",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التحديات الأخلاقية للتكنولوجيا",
+      "target": "rakkoolee amala teeknoolojii"
     }
   ]
 }
