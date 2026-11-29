@@ -1,7 +1,7 @@
 {
   "lang": "km",
-  "generated_at_utc": "2026-11-29T08:31:37Z",
-  "count": 726,
+  "generated_at_utc": "2026-11-29T08:32:59Z",
+  "count": 733,
   "items": [
     {
       "id": "km_0088",
@@ -6536,6 +6536,69 @@
       "sub": "food_and_shopping",
       "ar": "محل",
       "target": "ហាង"
+    },
+    {
+      "id": "8",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مسيرة مهنية",
+      "target": "អាជីព"
+    },
+    {
+      "id": "9",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة",
+      "target": "បទពិសោធន៍"
+    },
+    {
+      "id": "10",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مؤهل",
+      "target": "គុណវុឌ្ឍិ"
+    },
+    {
+      "id": "11",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "បេសកកម្ម"
+    },
+    {
+      "id": "12",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "وجهة",
+      "target": "គោលដៅ"
+    },
+    {
+      "id": "13",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد",
+      "target": "កិច្ចសន្យា"
+    },
+    {
+      "id": "14",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "منصب",
+      "target": "តំណែង"
     }
   ]
 }
