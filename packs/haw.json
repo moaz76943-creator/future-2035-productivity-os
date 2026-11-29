@@ -1,7 +1,7 @@
 {
   "lang": "haw",
-  "generated_at_utc": "2026-11-29T08:58:05Z",
-  "count": 677,
+  "generated_at_utc": "2026-11-29T09:14:14Z",
+  "count": 684,
   "items": [
     {
       "id": "haw_0129",
@@ -6095,6 +6095,69 @@
       "sub": "career_and_travel",
       "ar": "وصول",
       "target": "hōʻea ʻana"
+    },
+    {
+      "id": "43",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الذكاء الاصطناعي",
+      "target": "Ka hopena o ka naʻauao hana"
+    },
+    {
+      "id": "44",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "خصوصية البيانات على الإنترنت",
+      "target": "Ka pilikino ʻikepili ma ka pūnaewele"
+    },
+    {
+      "id": "45",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التنمية المستدامة في المجتمع",
+      "target": "Ka hoʻomau ʻana o ke kaiāulu"
+    },
+    {
+      "id": "46",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "وسائل التواصل الاجتماعي والديمقراطية",
+      "target": "Pāpaho kaiapuni a me ke aupuni kemokalaka"
+    },
+    {
+      "id": "47",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تغير المناخ والتكنولوجيا الخضراء",
+      "target": "Ke loli aniau a me ka ʻenehana ʻōmaʻomaʻo"
+    },
+    {
+      "id": "48",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الفجوة الرقمية حالياً",
+      "target": "Ka hakahaka kikohoʻe i kēia manawa"
+    },
+    {
+      "id": "49",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الأمن السيبراني في الحياة الحديثة",
+      "target": "Ka palekana pūnaewele i ke ola hou"
     }
   ]
 }
