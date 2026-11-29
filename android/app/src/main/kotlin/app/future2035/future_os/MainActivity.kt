@@ -63,7 +63,6 @@ class MainActivity : FlutterActivity() {
         // Immersive focus: keep the screen on, face-down detection.
         focusTools?.dispose()
         focusTools = FocusTools(this, flutterEngine.dartExecutor.binaryMessenger)
-        guard?.dispose()
 
         // Home screen widget texts.
         homeWidget?.setMethodCallHandler(null)
@@ -326,8 +325,6 @@ class MainActivity : FlutterActivity() {
         speech = null
         focusTools?.dispose()
         focusTools = null
-        guard?.dispose()
-        guard = null
         super.onDestroy()
     }
 
