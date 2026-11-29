@@ -1,7 +1,7 @@
 {
   "lang": "ku",
-  "generated_at_utc": "2026-11-29T12:40:50Z",
-  "count": 718,
+  "generated_at_utc": "2026-11-29T12:42:31Z",
+  "count": 720,
   "items": [
     {
       "id": "ku_0129",
@@ -6464,6 +6464,24 @@
       "sub": "career_and_travel",
       "ar": "منصب",
       "target": "meqam"
+    },
+    {
+      "id": "ku_home_city_003",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "pencere"
+    },
+    {
+      "id": "ku_home_city_004",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "طاولة",
+      "target": "mase"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "lang": "ko",
-  "generated_at_utc": "2026-11-29T12:40:50Z",
-  "count": 721,
+  "generated_at_utc": "2026-11-29T12:42:31Z",
+  "count": 722,
   "items": [
     {
       "id": "ko_0129",
@@ -6491,6 +6491,15 @@
       "sub": "career_and_travel",
       "ar": "منصب",
       "target": "직위"
+    },
+    {
+      "id": "ko_home_city_006",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "شارع",
+      "target": "길"
     }
   ]
 }

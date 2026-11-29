@@ -1,7 +1,7 @@
 {
   "lang": "ln",
-  "generated_at_utc": "2026-11-29T12:40:50Z",
-  "count": 711,
+  "generated_at_utc": "2026-11-29T12:42:31Z",
+  "count": 715,
   "items": [
     {
       "id": "ln_0129",
@@ -6401,6 +6401,42 @@
       "sub": "career_and_travel",
       "ar": "عقد",
       "target": "boyokani"
+    },
+    {
+      "id": "ln_home_city_001",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "منزل",
+      "target": "ndako"
+    },
+    {
+      "id": "ln_home_city_002",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "باب",
+      "target": "ekuki"
+    },
+    {
+      "id": "ln_home_city_003",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "lininísa"
+    },
+    {
+      "id": "ln_home_city_006",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "شارع",
+      "target": "balabala"
     }
   ]
 }

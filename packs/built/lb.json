@@ -1,7 +1,7 @@
 {
   "lang": "lb",
-  "generated_at_utc": "2026-11-29T12:40:50Z",
-  "count": 728,
+  "generated_at_utc": "2026-11-29T12:42:31Z",
+  "count": 732,
   "items": [
     {
       "id": "lb_0447",
@@ -6554,6 +6554,42 @@
       "sub": "career_and_travel",
       "ar": "منصب",
       "target": "Positioun"
+    },
+    {
+      "id": "lb_home_city_002",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "باب",
+      "target": "Dir"
+    },
+    {
+      "id": "lb_home_city_003",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "Fenster"
+    },
+    {
+      "id": "lb_home_city_004",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "طاولة",
+      "target": "Dësch"
+    },
+    {
+      "id": "lb_home_city_005",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "كرسي",
+      "target": "Stull"
     }
   ]
 }
