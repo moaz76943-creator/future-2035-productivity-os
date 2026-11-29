@@ -1,7 +1,7 @@
 {
   "lang": "ceb",
-  "generated_at_utc": "2026-11-29T08:10:23Z",
-  "count": 694,
+  "generated_at_utc": "2026-11-29T08:11:53Z",
+  "count": 696,
   "items": [
     {
       "id": "ceb_0129",
@@ -6248,6 +6248,24 @@
       "sub": "home_and_city",
       "ar": "حديقة",
       "target": "tanaman"
+    },
+    {
+      "id": "5",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "متجر",
+      "target": "tindahan"
+    },
+    {
+      "id": "7",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "لحم",
+      "target": "karne"
     }
   ]
 }
