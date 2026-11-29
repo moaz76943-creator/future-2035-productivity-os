@@ -1,7 +1,7 @@
 {
   "lang": "cy",
-  "generated_at_utc": "2026-11-29T06:54:47Z",
-  "count": 711,
+  "generated_at_utc": "2026-11-29T06:56:42Z",
+  "count": 713,
   "items": [
     {
       "id": "cy_0129",
@@ -6401,6 +6401,24 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "cwmpas"
+    },
+    {
+      "id": "cy_home_06",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "حديقة",
+      "target": "gardd"
+    },
+    {
+      "id": "cy_home_07",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "ystafell"
     }
   ]
 }

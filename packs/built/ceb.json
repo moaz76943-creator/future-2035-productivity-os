@@ -1,7 +1,7 @@
 {
   "lang": "ceb",
-  "generated_at_utc": "2026-11-29T06:54:47Z",
-  "count": 692,
+  "generated_at_utc": "2026-11-29T06:56:42Z",
+  "count": 694,
   "items": [
     {
       "id": "ceb_0129",
@@ -6230,6 +6230,24 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "kompas"
+    },
+    {
+      "id": "ceb_home_05",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مدينة",
+      "target": "syudad"
+    },
+    {
+      "id": "ceb_home_06",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "حديقة",
+      "target": "tanaman"
     }
   ]
 }

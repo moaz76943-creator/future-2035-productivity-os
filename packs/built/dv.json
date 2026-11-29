@@ -1,7 +1,7 @@
 {
   "lang": "dv",
-  "generated_at_utc": "2026-11-29T06:54:47Z",
-  "count": 700,
+  "generated_at_utc": "2026-11-29T06:56:42Z",
+  "count": 704,
   "items": [
     {
       "id": "dv_0100",
@@ -6302,6 +6302,42 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "దిక్సూచి"
+    },
+    {
+      "id": "dv_home_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "بيت",
+      "target": "ގެ"
+    },
+    {
+      "id": "dv_home_05",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مدينة",
+      "target": "ސިޓީ"
+    },
+    {
+      "id": "dv_home_06",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "حديقة",
+      "target": "ބަގީޗާ"
+    },
+    {
+      "id": "dv_home_07",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "ކޮޓަރި"
     }
   ]
 }

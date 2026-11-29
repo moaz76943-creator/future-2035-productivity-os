@@ -1,7 +1,7 @@
 {
   "lang": "de",
-  "generated_at_utc": "2026-11-29T06:54:47Z",
-  "count": 928,
+  "generated_at_utc": "2026-11-29T06:56:42Z",
+  "count": 929,
   "items": [
     {
       "id": "de_0129",
@@ -8354,6 +8354,15 @@
       "sub": "general",
       "ar": "صيدلية",
       "target": "die Apotheke"
+    },
+    {
+      "id": "de_home_06",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "حديقة",
+      "target": "der Garten"
     }
   ]
 }
