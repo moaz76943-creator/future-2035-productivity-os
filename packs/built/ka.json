@@ -1,7 +1,7 @@
 {
   "lang": "ka",
-  "generated_at_utc": "2026-11-29T08:28:43Z",
-  "count": 714,
+  "generated_at_utc": "2026-11-29T08:31:37Z",
+  "count": 720,
   "items": [
     {
       "id": "ka_0129",
@@ -6428,6 +6428,60 @@
       "sub": "food_and_shopping",
       "ar": "نبيذ",
       "target": "ღვინო"
+    },
+    {
+      "id": "ka_64",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مهنة",
+      "target": "პროფესია"
+    },
+    {
+      "id": "ka_65",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سياحة",
+      "target": "ტურიზმი"
+    },
+    {
+      "id": "ka_66",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة",
+      "target": "ინტერვიუ"
+    },
+    {
+      "id": "ka_67",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة جوية",
+      "target": "ფრენა"
+    },
+    {
+      "id": "ka_68",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "نجاح",
+      "target": "წარმატება"
+    },
+    {
+      "id": "ka_70",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مسؤولية",
+      "target": "პასუხისმგებლობა"
     }
   ]
 }

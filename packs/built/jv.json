@@ -1,7 +1,7 @@
 {
   "lang": "jv",
-  "generated_at_utc": "2026-11-29T08:28:43Z",
-  "count": 708,
+  "generated_at_utc": "2026-11-29T08:31:37Z",
+  "count": 712,
   "items": [
     {
       "id": "jv_0129",
@@ -6374,6 +6374,42 @@
       "sub": "food_and_shopping",
       "ar": "حامض",
       "target": "kecut"
+    },
+    {
+      "id": "jv_59",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "راتب",
+      "target": "bayaran"
+    },
+    {
+      "id": "jv_60",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ضيف",
+      "target": "tamu"
+    },
+    {
+      "id": "jv_61",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مكتب",
+      "target": "kantor"
+    },
+    {
+      "id": "jv_63",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خطة",
+      "target": "rencana"
     }
   ]
 }
