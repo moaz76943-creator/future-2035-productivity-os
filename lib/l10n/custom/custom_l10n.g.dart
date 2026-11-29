@@ -1484,7 +1484,6 @@ class _CustomL10n extends AppLocalizations {
   @override
   String get cardFieldExplanation => _o['cardFieldExplanation'] ?? _b.cardFieldExplanation;
   @override
-  @override
   String get cardFieldNotes => _o['cardFieldNotes'] ?? _b.cardFieldNotes;
   @override
   String get projectMilestones => _o['projectMilestones'] ?? _b.projectMilestones;
@@ -2442,8 +2441,6 @@ class _CustomL10n extends AppLocalizations {
   String get focusFlipToFocus => _o['focusFlipToFocus'] ?? _b.focusFlipToFocus;
   @override
   String get focusFlipToFocusHint => _o['focusFlipToFocusHint'] ?? _b.focusFlipToFocusHint;
-  @override
-  @override
   @override
   String get notesDragHint => _o['notesDragHint'] ?? _b.notesDragHint;
   @override

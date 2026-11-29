@@ -3164,9 +3164,6 @@ class AppLocalizationsPa extends AppLocalizations {
   String get cardFieldExplanation => 'ਵਿਆਖਿਆ';
 
   @override
-  String get cardFieldPronunciation => 'ਉਚਾਰਨ';
-
-  @override
   String get cardFieldNotes => 'ਵਾਧੂ ਨੋਟ';
 
   @override
@@ -5006,11 +5003,6 @@ class AppLocalizationsPa extends AppLocalizations {
   String get focusFlowBreakStart => 'ਵਿਰਾਮ ਸ਼ੁਰੂ ਕਰੋ';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'ਹੁਣ ਸ਼ੁਰੂ ਕਰੋ ਤਾਂ ਸਭ ਕੁਝ $time ਤੱਕ ਪੂਰਾ ਕਰ ਲਓਗੇ';
-  }
-
-  @override
   String get focusCalmPacing => 'ਸ਼ਾਂਤ ਰਫ਼ਤਾਰ';
 
   @override
@@ -5033,178 +5025,12 @@ class AppLocalizationsPa extends AppLocalizations {
       'ਡੁੱਬਣ ਵਾਲੇ ਮੋਡ ਵਿੱਚ: ਮੂਧਾ ਰੱਖਣ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ, ਚੁੱਕਣ ਨਾਲ ਰੁਕਦਾ ਹੈ';
 
   @override
-  String get guardTitle => 'ਧਿਆਨ ਭਟਕਣ ਤੋਂ ਸੁਰੱਖਿਆ';
-
-  @override
-  String get guardSubtitle => 'ਫੋਕਸ ਦੌਰਾਨ ਧਿਆਨ ਭਟਕਾਉਣ ਵਾਲੀਆਂ ਐਪਾਂ ਰੋਕੋ';
-
-  @override
-  String get guardSwitch => 'ਧਿਆਨ ਭਟਕਾਉਣ ਵਾਲੀਆਂ ਐਪਾਂ ਰੋਕੋ';
-
-  @override
-  String get guardSwitchHint => 'ਫੋਕਸ ਸੈਸ਼ਨਾਂ ਅਤੇ ਤੁਹਾਡੇ ਟਾਈਮ ਗਾਰਡ ਘੰਟਿਆਂ ਦੌਰਾਨ';
-
-  @override
-  String get guardNeedsAccess => 'ਪਹੁੰਚਯੋਗਤਾ ਸਵਿੱਚ ਲੋੜੀਂਦਾ: ਚਾਲੂ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ';
-
-  @override
-  String get guardDisclosureTitle => 'ਸੁਰੱਖਿਆ ਕਿਵੇਂ ਕੰਮ ਕਰਦੀ ਹੈ';
-
-  @override
-  String get guardDisclosureBody =>
-      'ਤੁਹਾਡੀਆਂ ਚੁਣੀਆਂ ਐਪਾਂ ਰੋਕਣ ਲਈ, ਕਿਹੜੀ ਐਪ ਖੁੱਲ੍ਹੀ ਹੈ ਇਹ ਦੇਖਣ ਲਈ Deep Focus Android ਦੀ ਪਹੁੰਚਯੋਗਤਾ ਸੇਵਾ ਵਰਤਦਾ ਹੈ। \"Shorts ਅਤੇ Reels ਬੰਦ ਕਰੋ\" ਚਾਲੂ ਹੋਵੇ ਤਾਂ ਇਹ ਵੀ ਜਾਂਚਦਾ ਹੈ ਕਿ ਸਕ੍ਰੀਨ ’ਤੇ ਛੋਟਾ-ਵੀਡੀਓ ਪਲੇਅਰ ਹੈ ਜਾਂ ਨਹੀਂ।\n\nਇਹ ਕੋਈ ਟੈਕਸਟ ਨਹੀਂ ਪੜ੍ਹਦਾ, ਜੋ ਦੇਖਦਾ ਹੈ ਉਸਨੂੰ ਸਟੋਰ ਨਹੀਂ ਕਰਦਾ ਅਤੇ ਕਿਤੇ ਵੀ ਕੁਝ ਨਹੀਂ ਭੇਜਦਾ: ਸਭ ਕੁਝ ਤੁਹਾਡੇ ਫ਼ੋਨ ’ਤੇ ਰਹਿੰਦਾ ਹੈ। ਤੁਸੀਂ ਇਸਨੂੰ ਕਦੇ ਵੀ ਪਹੁੰਚਯੋਗਤਾ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਬੰਦ ਕਰ ਸਕਦੇ ਹੋ।';
-
-  @override
-  String get guardAgree => 'ਸਹਿਮਤ ਹੋਵੋ ਅਤੇ ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ';
-
-  @override
-  String get guardModeGentle => 'ਨਰਮ';
-
-  @override
-  String get guardModeStrict => 'ਸਖ਼ਤ';
-
-  @override
-  String get guardGentleHint => '5 ਸਕਿੰਟ ਦਾ ਸਾਹ ਵਿਰਾਮ, ਫਿਰ ਤੁਸੀਂ ਚੁਣੋ';
-
-  @override
-  String get guardStrictHint => 'ਚੁਣੀਆਂ ਐਪਾਂ ਫੋਕਸ ਸਮਾਂ ਖਤਮ ਹੋਣ ਤੱਕ ਬੰਦ ਰਹਿੰਦੀਆਂ ਹਨ';
-
-  @override
-  String get guardApps => 'ਰੋਕਣ ਵਾਲੀਆਂ ਐਪਾਂ';
-
-  @override
-  String get guardAppsAllowed => 'ਇਜਾਜ਼ਤਸ਼ੁਦਾ ਐਪਾਂ';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count ਐਪਾਂ',
-      one: '1 ਐਪ',
-      zero: 'ਅਜੇ ਕੁਝ ਨਹੀਂ ਚੁਣਿਆ',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'ਸਿਰਫ਼ ਚੁਣੀਆਂ ਐਪਾਂ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ';
-
-  @override
-  String get guardAllowlistHint =>
-      'ਬਾਕੀ ਸਾਰੀਆਂ ਐਪਾਂ ਰੋਕੀਆਂ ਜਾਂਦੀਆਂ ਹਨ; ਕਾਲਾਂ, ਸੈਟਿੰਗਾਂ ਅਤੇ ਕੀਬੋਰਡ ਹਮੇਸ਼ਾ ਕੰਮ ਕਰਦੇ ਹਨ';
-
-  @override
-  String get guardShorts => 'Shorts ਅਤੇ Reels ਬੰਦ ਕਰੋ';
-
-  @override
-  String get guardShortsHint =>
-      'ਸੁਰੱਖਿਆ ਚਾਲੂ ਹੋਣ ’ਤੇ ਕਦੇ ਵੀ। ਜਿੰਨਾ ਹੋ ਸਕੇ: ਇਹ ਐਪਾਂ ਅਕਸਰ ਬਦਲਦੀਆਂ ਹਨ';
-
-  @override
-  String get guardSchedule => 'ਟਾਈਮ ਗਾਰਡ';
-
-  @override
-  String get guardScheduleHint => 'ਸਕੂਲ ਜਾਂ ਕੰਮ ਵਰਗੇ ਨਿਰਧਾਰਤ ਦਿਨਾਂ ਅਤੇ ਘੰਟਿਆਂ ਵਿੱਚ ਵੀ ਸੁਰੱਖਿਆ ਕਰੋ';
-
-  @override
-  String get guardFrom => 'ਤੋਂ';
-
-  @override
-  String get guardTo => 'ਤੱਕ';
-
-  @override
-  String get guardSearchApps => 'ਐਪਾਂ ਖੋਜੋ';
-
-  @override
-  String get guardNoApps => 'ਕੋਈ ਐਪ ਨਹੀਂ ਮਿਲੀ';
-
-  @override
-  String get guardPrivacy =>
-      'ਸਿਰਫ਼ ਤੁਹਾਡੇ ਫ਼ੋਨ ’ਤੇ ਕੰਮ ਕਰਦਾ ਹੈ: ਸੁਰੱਖਿਆ ਦੇਖਦੀ ਹੈ ਕਿ ਕਿਹੜੀ ਐਪ ਖੁੱਲ੍ਹੀ ਹੈ, ਇਸ ਵਿੱਚ ਕੀ ਹੈ ਇਹ ਕਦੇ ਨਹੀਂ, ਅਤੇ ਕੁਝ ਨਹੀਂ ਭੇਜਦੀ।';
-
-  @override
-  String get guardBreathe => 'ਸਾਹ ਅੰਦਰ… ਅਤੇ ਬਾਹਰ';
-
-  @override
-  String get guardQuestion => 'ਕੀ ਤੁਹਾਨੂੰ ਹੁਣ ਇਸ ਐਪ ਦੀ ਲੋੜ ਹੈ?';
-
-  @override
-  String get guardBackToFocus => 'ਫੋਕਸ ’ਤੇ ਵਾਪਸ';
-
-  @override
-  String get guardOpenFive => '5 ਮਿੰਟ ਲਈ ਖੋਲ੍ਹੋ';
-
-  @override
-  String get guardStrictBody => 'ਤੁਹਾਡਾ ਫੋਕਸ ਸਮਾਂ ਖਤਮ ਹੋਣ ਤੱਕ ਇਹ ਐਪ ਰੋਕੀ ਹੋਈ ਹੈ।';
-
-  @override
-  String get guardShortsClosed => 'ਸੁਰੱਖਿਆ ਚਾਲੂ ਹੋਣ ’ਤੇ ਛੋਟੀਆਂ ਵੀਡੀਓਜ਼ ਬੰਦ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ';
-
-  @override
-  String get faqGuardQ => 'ਫੋਕਸ ਦੌਰਾਨ ਧਿਆਨ ਭਟਕਾਉਣ ਵਾਲੀਆਂ ਐਪਾਂ ਕਿਵੇਂ ਰੋਕਾਂ?';
-
-  @override
-  String get faqGuardA =>
-      'ਫੋਕਸ → ਟਾਈਮਰ ਸੈਟਿੰਗਾਂ → ਧਿਆਨ ਭਟਕਣ ਤੋਂ ਸੁਰੱਖਿਆ ਖੋਲ੍ਹੋ। ਐਪਾਂ ਚੁਣੋ, ਫਿਰ ਨਰਮ (5 ਸਕਿੰਟ ਦਾ ਸਾਹ ਅਤੇ \"ਕੀ ਤੁਹਾਨੂੰ ਹੁਣ ਇਸ ਐਪ ਦੀ ਲੋੜ ਹੈ?\" ਸਵਾਲ) ਜਾਂ ਸਖ਼ਤ (ਉਹ ਬੰਦ ਰਹਿੰਦੀਆਂ ਹਨ) ਚੁਣੋ। ਇਹ ਫੋਕਸ ਸੈਸ਼ਨਾਂ ਦੌਰਾਨ ਅਤੇ ਟਾਈਮ ਗਾਰਡ ਨਾਲ ਤੁਹਾਡੇ ਨਿਰਧਾਰਤ ਦਿਨਾਂ ਅਤੇ ਘੰਟਿਆਂ ਵਿੱਚ ਕੰਮ ਕਰਦੀ ਹੈ। \"ਸਿਰਫ਼ ਚੁਣੀਆਂ ਐਪਾਂ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ\" ਬਾਕੀ ਸਭ ਕੁਝ ਰੋਕਦਾ ਹੈ; ਕਾਲਾਂ, ਸੈਟਿੰਗਾਂ ਅਤੇ ਕੀਬੋਰਡ ਹਮੇਸ਼ਾ ਕੰਮ ਕਰਦੇ ਹਨ। Android ਤੁਹਾਨੂੰ ਇੱਕ ਵਾਰ ਪਹੁੰਚਯੋਗਤਾ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਸੁਰੱਖਿਆ ਚਾਲੂ ਕਰਨ ਲਈ ਕਹਿੰਦਾ ਹੈ। ਇਹ ਸਿਰਫ਼ ਦੇਖਦੀ ਹੈ ਕਿ ਕਿਹੜੀ ਐਪ ਖੁੱਲ੍ਹੀ ਹੈ ਅਤੇ ਕੁਝ ਨਹੀਂ ਭੇਜਦੀ।';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$name ਵਿੱਚ ਭੇਜਿਆ';
   }
 
   @override
   String get notesDragHint => 'ਨੋਟ ਫੜ ਕੇ ਨੋਟਬੁੱਕ ’ਤੇ ਘਸੀਟੋ';
-
-  @override
-  String get guardReviewCards => 'ਇਸਦੀ ਥਾਂ ਕਾਰਡ ਦੁਹਰਾਓ';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count ਕਾਰਡ ਤੁਹਾਡੀ ਉਡੀਕ ਕਰ ਰਹੇ ਹਨ',
-      one: '1 ਕਾਰਡ ਤੁਹਾਡੀ ਉਡੀਕ ਕਰ ਰਿਹਾ ਹੈ',
-      zero: '$count ਕਾਰਡ ਤੁਹਾਡੀ ਉਡੀਕ ਕਰ ਰਹੇ ਹਨ',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'ਐਮਰਜੈਂਸੀ: 10 ਸਕਿੰਟ ਦਬਾ ਕੇ ਰੱਖੋ';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'ਦਬਾ ਕੇ ਰੱਖੋ… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'ਇਹ ਹਫ਼ਤਾ';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count ਰੋਕਾਂ',
-      one: '1 ਰੋਕ',
-      zero: '$count ਰੋਕਾਂ',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count ਵਾਰ ਫੋਕਸ ’ਤੇ ਵਾਪਸ ਆਏ',
-      one: 'ਇੱਕ ਵਾਰ ਫੋਕਸ ’ਤੇ ਵਾਪਸ ਆਏ',
-      zero: '$count ਵਾਰ ਫੋਕਸ ’ਤੇ ਵਾਪਸ ਆਏ',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'ਸ਼ਬਦਾਂ ਦਾ ਨਾਮ ਬਦਲੋ';

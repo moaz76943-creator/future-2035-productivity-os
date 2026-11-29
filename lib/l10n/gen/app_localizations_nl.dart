@@ -966,8 +966,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get noteTitleHint => 'Titel';
 
   @override
-  String get noteBodyHint =>
-      'Begin met schrijven…';
+  String get noteBodyHint => 'Begin met schrijven…';
 
   @override
   String get noteFavorite => 'Favoriet';
@@ -3125,9 +3124,6 @@ class AppLocalizationsNl extends AppLocalizations {
   String get cardFieldExplanation => 'Uitleg';
 
   @override
-  String get cardFieldPronunciation => 'Uitspraak';
-
-  @override
   String get cardFieldNotes => 'Aanvullende notities';
 
   @override
@@ -4971,11 +4967,6 @@ class AppLocalizationsNl extends AppLocalizations {
   String get focusFlowBreakStart => 'Pauze starten';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Begin nu en je bent om $time met alles klaar';
-  }
-
-  @override
   String get focusCalmPacing => 'Rustig tempo';
 
   @override
@@ -4998,176 +4989,12 @@ class AppLocalizationsNl extends AppLocalizations {
       'In de meeslepende modus: scherm omlaag start, oppakken pauzeert';
 
   @override
-  String get guardTitle => 'Afleidingsbewaker';
-
-  @override
-  String get guardSubtitle => 'Pauzeer afleidende apps terwijl je focust';
-
-  @override
-  String get guardSwitch => 'Afleidende apps pauzeren';
-
-  @override
-  String get guardSwitchHint => 'Tijdens focussessies en je Tijdbewaker-uren';
-
-  @override
-  String get guardNeedsAccess =>
-      'Heeft de toegankelijkheidsschakelaar nodig: tik om hem aan te zetten';
-
-  @override
-  String get guardDisclosureTitle => 'Hoe de bewaker werkt';
-
-  @override
-  String get guardDisclosureBody =>
-      'Om de apps die je kiest te pauzeren, gebruikt Deep Focus de toegankelijkheidsservice van Android om te zien welke app open is. Met \"Shorts en Reels sluiten\" aan controleert hij ook of er een speler voor korte video\'s op het scherm staat.\n\nHij leest geen tekst, bewaart niets van wat hij ziet en stuurt niets door: alles blijft op je telefoon. Je kunt hem altijd uitzetten in de toegankelijkheidsinstellingen.';
-
-  @override
-  String get guardAgree => 'Akkoord en instellingen openen';
-
-  @override
-  String get guardModeGentle => 'Mild';
-
-  @override
-  String get guardModeStrict => 'Streng';
-
-  @override
-  String get guardGentleHint => 'Een ademhalingspauze van 5 seconden, dan kies jij';
-
-  @override
-  String get guardStrictHint => 'Gekozen apps blijven dicht tot de focustijd voorbij is';
-
-  @override
-  String get guardApps => 'Apps om te pauzeren';
-
-  @override
-  String get guardAppsAllowed => 'Toegestane apps';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count apps',
-      one: '1 app',
-      zero: 'Nog niets gekozen',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Alleen gekozen apps toestaan';
-
-  @override
-  String get guardAllowlistHint =>
-      'Alle andere apps worden gepauzeerd; bellen, instellingen en het toetsenbord werken altijd';
-
-  @override
-  String get guardShorts => 'Shorts en Reels sluiten';
-
-  @override
-  String get guardShortsHint =>
-      'Altijd als de bewaker aan staat. Zo goed mogelijk: deze apps veranderen vaak';
-
-  @override
-  String get guardSchedule => 'Tijdbewaker';
-
-  @override
-  String get guardScheduleHint => 'Bewaak ook op vaste dagen en uren, zoals school of werk';
-
-  @override
-  String get guardFrom => 'Van';
-
-  @override
-  String get guardTo => 'Tot';
-
-  @override
-  String get guardSearchApps => 'Apps zoeken';
-
-  @override
-  String get guardNoApps => 'Geen apps gevonden';
-
-  @override
-  String get guardPrivacy =>
-      'Werkt alleen op je telefoon: de bewaker ziet welke app open is, nooit wat erin staat, en stuurt niets door.';
-
-  @override
-  String get guardBreathe => 'Adem in… en uit';
-
-  @override
-  String get guardQuestion => 'Heb je deze app nu nodig?';
-
-  @override
-  String get guardBackToFocus => 'Terug naar focus';
-
-  @override
-  String get guardOpenFive => '5 minuten openen';
-
-  @override
-  String get guardStrictBody => 'Deze app is gepauzeerd tot je focustijd voorbij is.';
-
-  @override
-  String get guardShortsClosed => 'Korte video\'s worden gesloten zolang de bewaker aan staat';
-
-  @override
-  String get faqGuardQ => 'Hoe stop ik afleidende apps terwijl ik focus?';
-
-  @override
-  String get faqGuardA =>
-      'Open Focus → de timerinstellingen → Afleidingsbewaker. Kies de apps, en dan Mild (5 seconden ademen en de vraag \"Heb je deze app nu nodig?\") of Streng (ze blijven dicht). Het werkt tijdens focussessies en, met Tijdbewaker, op de dagen en uren die je instelt. \"Alleen gekozen apps toestaan\" pauzeert al het andere; bellen, instellingen en het toetsenbord werken altijd. Android vraagt je één keer om de bewaker aan te zetten in de toegankelijkheidsinstellingen. Hij ziet alleen welke app open is en stuurt niets door.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Verplaatst naar $name';
   }
 
   @override
   String get notesDragHint => 'Houd een notitie vast en sleep hem naar een notitieboek';
-
-  @override
-  String get guardReviewCards => 'Liever kaarten herhalen';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Er wachten $count kaarten op je',
-      one: 'Er wacht 1 kaart op je',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Noodgeval: 10 seconden vasthouden';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Blijf vasthouden… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Deze week';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count pauzes',
-      one: '1 pauze',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count keer terug naar focus',
-      one: 'één keer terug naar focus',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Woorden hernoemen';
