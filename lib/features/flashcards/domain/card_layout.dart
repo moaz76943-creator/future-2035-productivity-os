@@ -208,22 +208,12 @@ CardLayout templateLayout(CardTemplate t, {required String Function(String key) 
       CardTemplate.vocabulary => const CardLayout(
       ),
       CardTemplate.twoTranslations => CardLayout(
-        order: const [
-          CardField.example,
-          CardField.explanation,
-          CardField.notes,
-        ],
         customFields: [CustomField(id: 'c1', name: name('translation2'))],
       ),
       CardTemplate.questionAnswer => const CardLayout(
         stepReveal: true,
       ),
       CardTemplate.definition => CardLayout(
-        order: const [
-          CardField.example,
-          CardField.explanation,
-          CardField.notes,
-        ],
         customFields: [CustomField(id: 'c1', name: name('synonyms'))],
       ),
       CardTemplate.grammar => CardLayout(
