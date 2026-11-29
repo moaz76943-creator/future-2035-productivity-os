@@ -1,7 +1,7 @@
 {
   "lang": "sv",
-  "generated_at_utc": "2026-11-29T12:56:32Z",
-  "count": 754,
+  "generated_at_utc": "2026-11-29T12:59:23Z",
+  "count": 768,
   "items": [
     {
       "id": "sv_0051",
@@ -6788,6 +6788,132 @@
       "sub": "home_and_city",
       "ar": "مستشفى",
       "target": "sjukhus"
+    },
+    {
+      "id": "15",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "CV"
+    },
+    {
+      "id": "16",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "jobbintervju"
+    },
+    {
+      "id": "17",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية مهنية",
+      "target": "befordran"
+    },
+    {
+      "id": "18",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة سفر",
+      "target": "visum"
+    },
+    {
+      "id": "19",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جدول الرحلة",
+      "target": "resplan"
+    },
+    {
+      "id": "20",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مؤتمر",
+      "target": "konferens"
+    },
+    {
+      "id": "21",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "anställningsavtal"
+    },
+    {
+      "id": "22",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز فندقي",
+      "target": "hotellbokning"
+    },
+    {
+      "id": "23",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تذكرة طيران",
+      "target": "flygbiljett"
+    },
+    {
+      "id": "24",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تدريب مهني",
+      "target": "yrkesutbildning"
+    },
+    {
+      "id": "25",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "بطاقة صعود",
+      "target": "ombordstigningskort"
+    },
+    {
+      "id": "26",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "tjänsteresa"
+    },
+    {
+      "id": "27",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة عمل",
+      "target": "arbetslivserfarenhet"
+    },
+    {
+      "id": "28",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جواز سفر",
+      "target": "pass"
     }
   ]
 }

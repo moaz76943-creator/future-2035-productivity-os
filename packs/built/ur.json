@@ -1,7 +1,7 @@
 {
   "lang": "ur",
-  "generated_at_utc": "2026-11-29T12:56:32Z",
-  "count": 732,
+  "generated_at_utc": "2026-11-29T12:59:23Z",
+  "count": 745,
   "items": [
     {
       "id": "ur_0051",
@@ -6590,6 +6590,123 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "کمرا"
+    },
+    {
+      "id": "43",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "سی وی"
+    },
+    {
+      "id": "44",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "ملازمت کا انٹرویو"
+    },
+    {
+      "id": "45",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية مهنية",
+      "target": "ترقی"
+    },
+    {
+      "id": "46",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة سفر",
+      "target": "ویزا"
+    },
+    {
+      "id": "47",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جدول الرحلة",
+      "target": "سفر کا شیڈول"
+    },
+    {
+      "id": "48",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مؤتمر",
+      "target": "کانفرنس"
+    },
+    {
+      "id": "49",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "ملازمت کا معاہدہ"
+    },
+    {
+      "id": "50",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز فندقي",
+      "target": "ہوٹل کی بکنگ"
+    },
+    {
+      "id": "51",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تذكرة طيران",
+      "target": "ہوائی جہاز کا ٹکٹ"
+    },
+    {
+      "id": "52",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تدريب مهني",
+      "target": "پیشہ ورانہ تربیت"
+    },
+    {
+      "id": "53",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "بطاقة صعود",
+      "target": "بورڈنگ پاس"
+    },
+    {
+      "id": "54",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "کاروباری سفر"
+    },
+    {
+      "id": "55",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة عمل",
+      "target": "کام کا تجربہ"
     }
   ]
 }

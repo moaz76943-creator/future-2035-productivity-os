@@ -1,7 +1,7 @@
 {
   "lang": "ru",
-  "generated_at_utc": "2026-11-29T12:56:32Z",
-  "count": 732,
+  "generated_at_utc": "2026-11-29T12:59:23Z",
+  "count": 745,
   "items": [
     {
       "id": "ru_0051",
@@ -6590,6 +6590,123 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "комната"
+    },
+    {
+      "id": "1",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "резюме"
+    },
+    {
+      "id": "2",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "собеседование"
+    },
+    {
+      "id": "3",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية مهنية",
+      "target": "повышение"
+    },
+    {
+      "id": "4",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة سفر",
+      "target": "виза"
+    },
+    {
+      "id": "5",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جدول الرحلة",
+      "target": "маршрут поездки"
+    },
+    {
+      "id": "6",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مؤتمر",
+      "target": "конференция"
+    },
+    {
+      "id": "7",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "трудовой договор"
+    },
+    {
+      "id": "8",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز فندقي",
+      "target": "бронирование отеля"
+    },
+    {
+      "id": "9",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تذكرة طيران",
+      "target": "авиабилет"
+    },
+    {
+      "id": "10",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تدريب مهني",
+      "target": "стажировка"
+    },
+    {
+      "id": "12",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "командировка"
+    },
+    {
+      "id": "13",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة عمل",
+      "target": "опыт работы"
+    },
+    {
+      "id": "14",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جواز سفر",
+      "target": "загранпаспорт"
     }
   ]
 }
