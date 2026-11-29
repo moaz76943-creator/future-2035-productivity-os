@@ -24,3 +24,5 @@
   error • Undefined name 'l10n'. Try correcting the name to one that is defined, or defining the name • lib/features/flashcards/presentation/deck_screen/impo
 - 14:00 improve dropped by gates: failed: flutter analyze: features/flashcards/presentation/deck_screen/import_dialog_state.dart:237:55 • implicit_this_reference_in_initializer
   error • Undefined name 'l10n'. Try correcting the name to one that is defined, or defining the name • lib/features/flashcards/presentation/deck_screen/impo
+- 15:00 task dropped by gates: failed: flutter analyze: features/flashcards/presentation/deck_screen/import_dialog_state.dart:237:55 • implicit_this_reference_in_initializer
+  error • Undefined name 'l10n'. Try correcting the name to one that is defined, or defining the name • lib/features/flashcards/presentation/deck_screen/impo
