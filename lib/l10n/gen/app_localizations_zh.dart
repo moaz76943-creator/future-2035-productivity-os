@@ -2958,9 +2958,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get cardFieldExplanation => '解释';
 
   @override
-  String get cardFieldPronunciation => '发音';
-
-  @override
   String get cardFieldNotes => '补充说明';
 
   @override
@@ -4703,11 +4700,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get focusFlowBreakStart => '开始休息';
 
   @override
-  String tasksFinishAt(String time) {
-    return '现在开始，$time 前全部完成';
-  }
-
-  @override
   String get focusCalmPacing => '平静节奏';
 
   @override
@@ -4729,156 +4721,12 @@ class AppLocalizationsZh extends AppLocalizations {
   String get focusFlipToFocusHint => '沉浸模式下：屏幕朝下开始，拿起暂停';
 
   @override
-  String get guardTitle => '防分心守护';
-
-  @override
-  String get guardSubtitle => '专注时暂停分心应用';
-
-  @override
-  String get guardSwitch => '暂停分心应用';
-
-  @override
-  String get guardSwitchHint => '在专注时段和定时守护时间内';
-
-  @override
-  String get guardNeedsAccess => '需要开启无障碍权限：点按开启';
-
-  @override
-  String get guardDisclosureTitle => '守护如何工作';
-
-  @override
-  String get guardDisclosureBody =>
-      '为了暂停你选择的应用，Deep Focus 使用 Android 无障碍服务来查看当前打开的应用。开启“关闭 Shorts 和 Reels”后，还会检查屏幕上是否有短视频播放器。\n\n它不读取任何文字，不保存看到的内容，也不发送任何数据：一切都留在你的手机上。你可以随时在无障碍设置中关闭它。';
-
-  @override
-  String get guardAgree => '同意并打开设置';
-
-  @override
-  String get guardModeGentle => '温和';
-
-  @override
-  String get guardModeStrict => '严格';
-
-  @override
-  String get guardGentleHint => '先呼吸 5 秒，再由你决定';
-
-  @override
-  String get guardStrictHint => '所选应用在专注结束前保持关闭';
-
-  @override
-  String get guardApps => '要暂停的应用';
-
-  @override
-  String get guardAppsAllowed => '允许的应用';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count 个应用',
-      zero: '尚未选择',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => '仅允许所选应用';
-
-  @override
-  String get guardAllowlistHint => '其他应用都会暂停；通话、设置和键盘始终可用';
-
-  @override
-  String get guardShorts => '关闭 Shorts 和 Reels';
-
-  @override
-  String get guardShortsHint => '守护开启时随时生效。尽力而为：这些应用经常更新';
-
-  @override
-  String get guardSchedule => '定时守护';
-
-  @override
-  String get guardScheduleHint => '也在固定日期和时段守护，如上课或工作';
-
-  @override
-  String get guardFrom => '开始';
-
-  @override
-  String get guardTo => '结束';
-
-  @override
-  String get guardSearchApps => '搜索应用';
-
-  @override
-  String get guardNoApps => '未找到应用';
-
-  @override
-  String get guardPrivacy => '仅在你的手机上运行：只看当前打开的是哪个应用，从不看其中内容，也不发送任何数据。';
-
-  @override
-  String get guardBreathe => '吸气……呼气';
-
-  @override
-  String get guardQuestion => '你现在需要这个应用吗？';
-
-  @override
-  String get guardBackToFocus => '回到专注';
-
-  @override
-  String get guardOpenFive => '打开 5 分钟';
-
-  @override
-  String get guardStrictBody => '此应用在专注结束前已暂停。';
-
-  @override
-  String get guardShortsClosed => '守护开启期间短视频已关闭';
-
-  @override
-  String get faqGuardQ => '专注时如何阻止分心应用？';
-
-  @override
-  String get faqGuardA =>
-      '打开 专注 → 计时器设置 → 防分心守护。选择应用，然后选温和（呼吸 5 秒并询问“你现在需要这个应用吗？”）或严格（保持关闭）。它在专注时段生效；开启定时守护后，也会在你设定的日期和时段生效。“仅允许所选应用”会暂停其他所有应用；通话、设置和键盘始终可用。Android 会请你在无障碍设置中开启一次。它只看当前打开的是哪个应用，不发送任何数据。';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '已移至 $name';
   }
 
   @override
   String get notesDragHint => '长按笔记并拖到笔记本上';
-
-  @override
-  String get guardReviewCards => '改为复习卡片';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '有 $count 张卡片在等你');
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => '紧急：按住 10 秒';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return '继续按住… $n';
-  }
-
-  @override
-  String get guardWeekTitle => '本周';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '暂停 $count 次');
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '回到专注 $count 次');
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => '自定义用词';
@@ -7891,9 +7739,6 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get cardFieldExplanation => '解釋';
 
   @override
-  String get cardFieldPronunciation => '發音';
-
-  @override
   String get cardFieldNotes => '其他備註';
 
   @override
@@ -9655,11 +9500,6 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get focusFlowBreakStart => '開始休息';
 
   @override
-  String tasksFinishAt(String time) {
-    return '現在開始，就能在 $time 前完成所有事';
-  }
-
-  @override
   String get focusCalmPacing => '平靜節奏';
 
   @override
@@ -9681,156 +9521,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get focusFlipToFocusHint => '在沉浸模式中：螢幕朝下即開始，拿起手機即暫停';
 
   @override
-  String get guardTitle => '分心防護';
-
-  @override
-  String get guardSubtitle => '專注時暫停容易分心的應用程式';
-
-  @override
-  String get guardSwitch => '暫停容易分心的應用程式';
-
-  @override
-  String get guardSwitchHint => '在專注時段與「時間守護」時段內';
-
-  @override
-  String get guardNeedsAccess => '需要開啟無障礙開關：點一下開啟';
-
-  @override
-  String get guardDisclosureTitle => '防護如何運作';
-
-  @override
-  String get guardDisclosureBody =>
-      '為了暫停你選擇的應用程式，Deep Focus 會使用 Android 的無障礙服務來查看目前開啟的是哪個應用程式。開啟「關閉 Shorts 與 Reels」後，也會檢查畫面上是否有短影片播放器。\n\n它不會讀取任何文字、不會儲存看到的內容，也不會傳送任何資料到任何地方：一切都留在你的手機上。你可以隨時在無障礙設定中關閉它。';
-
-  @override
-  String get guardAgree => '同意並開啟設定';
-
-  @override
-  String get guardModeGentle => '溫和';
-
-  @override
-  String get guardModeStrict => '嚴格';
-
-  @override
-  String get guardGentleHint => '先暫停 5 秒深呼吸，再由你決定';
-
-  @override
-  String get guardStrictHint => '選擇的應用程式會保持關閉，直到專注時間結束';
-
-  @override
-  String get guardApps => '要暫停的應用程式';
-
-  @override
-  String get guardAppsAllowed => '允許的應用程式';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count 個應用程式',
-      zero: '尚未選擇',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => '只允許選擇的應用程式';
-
-  @override
-  String get guardAllowlistHint => '其他應用程式都會暫停；通話、設定與鍵盤始終可用';
-
-  @override
-  String get guardShorts => '關閉 Shorts 與 Reels';
-
-  @override
-  String get guardShortsHint => '只要防護開啟就生效。盡力而為：這些應用程式經常更新';
-
-  @override
-  String get guardSchedule => '時間守護';
-
-  @override
-  String get guardScheduleHint => '也在設定的日子與時段防護，例如上課或上班時間';
-
-  @override
-  String get guardFrom => '從';
-
-  @override
-  String get guardTo => '到';
-
-  @override
-  String get guardSearchApps => '搜尋應用程式';
-
-  @override
-  String get guardNoApps => '找不到應用程式';
-
-  @override
-  String get guardPrivacy => '只在你的手機上運作：防護只看得到開啟的是哪個應用程式，絕不看其中內容，也不會傳送任何資料。';
-
-  @override
-  String get guardBreathe => '吸氣……吐氣';
-
-  @override
-  String get guardQuestion => '你現在需要這個應用程式嗎？';
-
-  @override
-  String get guardBackToFocus => '回到專注';
-
-  @override
-  String get guardOpenFive => '開啟 5 分鐘';
-
-  @override
-  String get guardStrictBody => '此應用程式已暫停，直到你的專注時間結束。';
-
-  @override
-  String get guardShortsClosed => '防護開啟時，短影片會被關閉';
-
-  @override
-  String get faqGuardQ => '專注時如何阻擋容易分心的應用程式？';
-
-  @override
-  String get faqGuardA =>
-      '開啟「專注」→ 計時器設定 →「分心防護」。選擇應用程式，再選「溫和」（深呼吸 5 秒並詢問「你現在需要這個應用程式嗎？」）或「嚴格」（保持關閉）。它會在專注時段運作，搭配「時間守護」也會在你設定的日子與時段運作。「只允許選擇的應用程式」會暫停其他所有應用程式；通話、設定與鍵盤始終可用。Android 會請你在無障礙設定中開啟一次防護。它只看得到開啟的是哪個應用程式，不會傳送任何資料。';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '已移至 $name';
   }
 
   @override
   String get notesDragHint => '按住筆記並拖曳到筆記本上';
-
-  @override
-  String get guardReviewCards => '改為複習卡片';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '有 $count 張卡片在等你');
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => '緊急：按住 10 秒';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return '繼續按住… $n';
-  }
-
-  @override
-  String get guardWeekTitle => '本週';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '暫停 $count 次');
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '回到專注 $count 次');
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => '重新命名文字';

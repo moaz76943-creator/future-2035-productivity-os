@@ -972,8 +972,7 @@ class AppLocalizationsMk extends AppLocalizations {
   String get noteTitleHint => 'Наслов';
 
   @override
-  String get noteBodyHint =>
-      'Почнете да пишувате…';
+  String get noteBodyHint => 'Почнете да пишувате…';
 
   @override
   String get noteFavorite => 'Омилено';
@@ -3132,9 +3131,6 @@ class AppLocalizationsMk extends AppLocalizations {
   String get cardFieldExplanation => 'Објаснување';
 
   @override
-  String get cardFieldPronunciation => 'Изговор';
-
-  @override
   String get cardFieldNotes => 'Дополнителни белешки';
 
   @override
@@ -4977,11 +4973,6 @@ class AppLocalizationsMk extends AppLocalizations {
   String get focusFlowBreakStart => 'Почни пауза';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Почнете сега и сè ќе завршите до $time';
-  }
-
-  @override
   String get focusCalmPacing => 'Мирно темпо';
 
   @override
@@ -5004,177 +4995,12 @@ class AppLocalizationsMk extends AppLocalizations {
       'Во режим на потопување: со екранот надолу почнува, кревањето паузира';
 
   @override
-  String get guardTitle => 'Заштита од одвлекување';
-
-  @override
-  String get guardSubtitle => 'Паузирајте ги апликациите што ве одвлекуваат додека сте фокусирани';
-
-  @override
-  String get guardSwitch => 'Паузирај ги апликациите што одвлекуваат';
-
-  @override
-  String get guardSwitchHint => 'За време на сесиите за фокус и во часовите на Временската заштита';
-
-  @override
-  String get guardNeedsAccess =>
-      'Потребен е прекинувачот за пристапност: допрете за да го вклучите';
-
-  @override
-  String get guardDisclosureTitle => 'Како работи заштитата';
-
-  @override
-  String get guardDisclosureBody =>
-      'За да ги паузира апликациите што ги избирате, Deep Focus ја користи услугата за пристапност на Android за да види која апликација е отворена. Кога е вклучено „Затвори Shorts и Reels“, проверува и дали на екранот има плеер за кратки видеа.\n\nНе чита текст, не зачувува ништо од она што го гледа и ништо не праќа никаде: сè останува на вашиот телефон. Можете да ја исклучите кога сакате во поставките за пристапност.';
-
-  @override
-  String get guardAgree => 'Прифати и отвори поставки';
-
-  @override
-  String get guardModeGentle => 'Благ';
-
-  @override
-  String get guardModeStrict => 'Строг';
-
-  @override
-  String get guardGentleHint => 'Пауза од 5 секунди за дишење, потоа вие избирате';
-
-  @override
-  String get guardStrictHint => 'Избраните апликации остануваат затворени до крајот на фокусот';
-
-  @override
-  String get guardApps => 'Апликации за паузирање';
-
-  @override
-  String get guardAppsAllowed => 'Дозволени апликации';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count апликации',
-      one: '$count апликација',
-      zero: 'Сè уште ништо не е избрано',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Дозволи само избрани апликации';
-
-  @override
-  String get guardAllowlistHint =>
-      'Сите други апликации се паузираат; повиците, поставките и тастатурата секогаш работат';
-
-  @override
-  String get guardShorts => 'Затвори Shorts и Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Секогаш кога заштитата е вклучена. Без гаранција: овие апликации често се менуваат';
-
-  @override
-  String get guardSchedule => 'Временска заштита';
-
-  @override
-  String get guardScheduleHint =>
-      'Штити и во одредени денови и часови, на пр. на училиште или на работа';
-
-  @override
-  String get guardFrom => 'Од';
-
-  @override
-  String get guardTo => 'До';
-
-  @override
-  String get guardSearchApps => 'Барај апликации';
-
-  @override
-  String get guardNoApps => 'Не се пронајдени апликации';
-
-  @override
-  String get guardPrivacy =>
-      'Работи само на вашиот телефон: заштитата гледа која апликација е отворена, никогаш што има во неа, и ништо не праќа.';
-
-  @override
-  String get guardBreathe => 'Вдишете… и издишете';
-
-  @override
-  String get guardQuestion => 'Дали ви треба оваа апликација сега?';
-
-  @override
-  String get guardBackToFocus => 'Назад кон фокусот';
-
-  @override
-  String get guardOpenFive => 'Отвори за 5 минути';
-
-  @override
-  String get guardStrictBody => 'Оваа апликација е паузирана до крајот на вашето време на фокус.';
-
-  @override
-  String get guardShortsClosed => 'Кратките видеа се затвораат додека е вклучена заштитата';
-
-  @override
-  String get faqGuardQ => 'Како да ги запрам апликациите што ме одвлекуваат додека сум фокусиран?';
-
-  @override
-  String get faqGuardA =>
-      'Отворете Фокус → поставки за тајмерот → Заштита од одвлекување. Изберете апликации, потоа Благ (5 секунди дишење и прашањето „Дали ви треба оваа апликација сега?“) или Строг (остануваат затворени). Работи за време на сесиите за фокус и, со Временската заштита, во деновите и часовите што ги поставувате. „Дозволи само избрани апликации“ паузира сè друго; повиците, поставките и тастатурата секогаш работат. Android еднаш ќе ве замоли да ја вклучите заштитата во поставките за пристапност. Гледа само која апликација е отворена и ништо не праќа.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Преместено во „$name“';
   }
 
   @override
   String get notesDragHint => 'Држете белешка и повлечете ја на тетратка';
-
-  @override
-  String get guardReviewCards => 'Подобро повтори картички';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Ве чекаат $count картички',
-      one: 'Ве чека $count картичка',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Итно: држете 10 секунди';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Продолжете да држите… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Оваа недела';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count паузи',
-      one: '$count пауза',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'враќање кон фокусот $count пати',
-      one: 'враќање кон фокусот $count пат',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Преименувај зборови';

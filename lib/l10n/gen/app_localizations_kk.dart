@@ -962,8 +962,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get noteTitleHint => 'Тақырып';
 
   @override
-  String get noteBodyHint =>
-      'Жаза бастаңыз…';
+  String get noteBodyHint => 'Жаза бастаңыз…';
 
   @override
   String get noteFavorite => 'Таңдаулы';
@@ -3120,9 +3119,6 @@ class AppLocalizationsKk extends AppLocalizations {
   String get cardFieldExplanation => 'Түсіндірме';
 
   @override
-  String get cardFieldPronunciation => 'Айтылуы';
-
-  @override
   String get cardFieldNotes => 'Қосымша жазбалар';
 
   @override
@@ -4960,11 +4956,6 @@ class AppLocalizationsKk extends AppLocalizations {
   String get focusFlowBreakStart => 'Үзілісті бастау';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Қазір бастасаңыз, бәрін $time дейін аяқтайсыз';
-  }
-
-  @override
   String get focusCalmPacing => 'Тыныш қарқын';
 
   @override
@@ -4987,176 +4978,12 @@ class AppLocalizationsKk extends AppLocalizations {
       'Батыру режимінде: бетімен төмен қарату бастайды, көтеру кідіртеді';
 
   @override
-  String get guardTitle => 'Алаңдаудан қорғау';
-
-  @override
-  String get guardSubtitle => 'Фокус кезінде алаңдататын қолданбаларды кідірту';
-
-  @override
-  String get guardSwitch => 'Алаңдататын қолданбаларды кідірту';
-
-  @override
-  String get guardSwitchHint => 'Фокус сеанстары және «Уақыт күзеті» сағаттары кезінде';
-
-  @override
-  String get guardNeedsAccess => 'Арнайы мүмкіндіктер қосқышы қажет: қосу үшін түртіңіз';
-
-  @override
-  String get guardDisclosureTitle => 'Қорғау қалай жұмыс істейді';
-
-  @override
-  String get guardDisclosureBody =>
-      'Сіз таңдаған қолданбаларды кідірту үшін Deep Focus қай қолданба ашық екенін көру мақсатында Android арнайы мүмкіндіктер қызметін пайдаланады. «Shorts пен Reels жабу» қосулы болса, экранда қысқа бейне ойнатқышы бар-жоғын да тексереді.\n\nОл ешқандай мәтін оқымайды, көргенін сақтамайды және ешқайда ештеңе жібермейді: бәрі телефоныңызда қалады. Оны кез келген уақытта Арнайы мүмкіндіктер параметрлерінде өшіре аласыз.';
-
-  @override
-  String get guardAgree => 'Келісіп, параметрлерді ашу';
-
-  @override
-  String get guardModeGentle => 'Жұмсақ';
-
-  @override
-  String get guardModeStrict => 'Қатаң';
-
-  @override
-  String get guardGentleHint => '5 секундтық тыныс үзілісі, содан кейін өзіңіз таңдайсыз';
-
-  @override
-  String get guardStrictHint => 'Таңдалған қолданбалар фокус уақыты біткенше жабық қалады';
-
-  @override
-  String get guardApps => 'Кідіртілетін қолданбалар';
-
-  @override
-  String get guardAppsAllowed => 'Рұқсат етілген қолданбалар';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count қолданба',
-      one: '1 қолданба',
-      zero: 'Әзірге ештеңе таңдалмаған',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Тек таңдалған қолданбаларға рұқсат беру';
-
-  @override
-  String get guardAllowlistHint =>
-      'Қалған барлық қолданбалар кідіртіледі; қоңыраулар, параметрлер және пернетақта әрқашан жұмыс істейді';
-
-  @override
-  String get guardShorts => 'Shorts пен Reels жабу';
-
-  @override
-  String get guardShortsHint =>
-      'Қорғау қосулы кез келген уақытта. Мүмкіндігінше: бұл қолданбалар жиі өзгереді';
-
-  @override
-  String get guardSchedule => 'Уақыт күзеті';
-
-  @override
-  String get guardScheduleHint =>
-      'Сондай-ақ мектеп немесе жұмыс сияқты белгіленген күндер мен сағаттарда қорғау';
-
-  @override
-  String get guardFrom => 'Бастап';
-
-  @override
-  String get guardTo => 'Дейін';
-
-  @override
-  String get guardSearchApps => 'Қолданбаларды іздеу';
-
-  @override
-  String get guardNoApps => 'Қолданба табылмады';
-
-  @override
-  String get guardPrivacy =>
-      'Тек телефоныңызда жұмыс істейді: қорғау қай қолданба ашық екенін көреді, ішінде не барын ешқашан көрмейді және ештеңе жібермейді.';
-
-  @override
-  String get guardBreathe => 'Дем алыңыз… және шығарыңыз';
-
-  @override
-  String get guardQuestion => 'Бұл қолданба қазір сізге қажет пе?';
-
-  @override
-  String get guardBackToFocus => 'Фокусқа оралу';
-
-  @override
-  String get guardOpenFive => '5 минутқа ашу';
-
-  @override
-  String get guardStrictBody => 'Бұл қолданба фокус уақыты біткенше кідіртілген.';
-
-  @override
-  String get guardShortsClosed => 'Қорғау қосулы кезде қысқа бейнелер жабылады';
-
-  @override
-  String get faqGuardQ => 'Фокус кезінде алаңдататын қолданбаларды қалай тоқтатамын?';
-
-  @override
-  String get faqGuardA =>
-      'Фокус → таймер параметрлері → Алаңдаудан қорғау бөлімін ашыңыз. Қолданбаларды таңдап, содан кейін «Жұмсақ» (5 секундтық тыныс және «Бұл қолданба қазір сізге қажет пе?» сұрағы) немесе «Қатаң» (олар жабық қалады) режимін таңдаңыз. Ол фокус сеанстары кезінде, ал «Уақыт күзеті» арқылы сіз белгілеген күндер мен сағаттарда жұмыс істейді. «Тек таңдалған қолданбаларға рұқсат беру» қалғанының бәрін кідіртеді; қоңыраулар, параметрлер және пернетақта әрқашан жұмыс істейді. Android сізден қорғауды Арнайы мүмкіндіктер параметрлерінде бір рет қосуды сұрайды. Ол тек қай қолданба ашық екенін көреді және ештеңе жібермейді.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$name ішіне жылжытылды';
   }
 
   @override
   String get notesDragHint => 'Жазбаны ұстап, дәптерге сүйреңіз';
-
-  @override
-  String get guardReviewCards => 'Оның орнына карточкаларды қайталау';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Сізді $count карточка күтіп тұр',
-      one: 'Сізді 1 карточка күтіп тұр',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Шұғыл: 10 секунд ұстаңыз';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Ұстай беріңіз… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Осы апта';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count кідірту',
-      one: '1 кідірту',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'фокусқа $count рет оралды',
-      one: 'фокусқа бір рет оралды',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Сөздерді қайта атау';

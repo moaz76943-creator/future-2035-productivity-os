@@ -967,8 +967,7 @@ class AppLocalizationsNb extends AppLocalizations {
   String get noteTitleHint => 'Tittel';
 
   @override
-  String get noteBodyHint =>
-      'Begynn å skrive…';
+  String get noteBodyHint => 'Begynn å skrive…';
 
   @override
   String get noteFavorite => 'Favoritt';
@@ -3119,9 +3118,6 @@ class AppLocalizationsNb extends AppLocalizations {
   String get cardFieldExplanation => 'Forklaring';
 
   @override
-  String get cardFieldPronunciation => 'Uttale';
-
-  @override
   String get cardFieldNotes => 'Flere notater';
 
   @override
@@ -4958,11 +4954,6 @@ class AppLocalizationsNb extends AppLocalizations {
   String get focusFlowBreakStart => 'Start pause';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Begynner du nå, er du ferdig med alt kl. $time';
-  }
-
-  @override
   String get focusCalmPacing => 'Rolig tempo';
 
   @override
@@ -4985,175 +4976,12 @@ class AppLocalizationsNb extends AppLocalizations {
       'I fordypningsmodus: skjermen ned starter, å løfte telefonen setter på pause';
 
   @override
-  String get guardTitle => 'Distraksjonsvakt';
-
-  @override
-  String get guardSubtitle => 'Sett distraherende apper på pause mens du fokuserer';
-
-  @override
-  String get guardSwitch => 'Sett distraherende apper på pause';
-
-  @override
-  String get guardSwitchHint => 'Under fokusøkter og Tidsvakt-timene dine';
-
-  @override
-  String get guardNeedsAccess => 'Trenger tilgjengelighetsbryteren: trykk for å slå den på';
-
-  @override
-  String get guardDisclosureTitle => 'Slik virker vakten';
-
-  @override
-  String get guardDisclosureBody =>
-      'For å sette appene du velger på pause, bruker Deep Focus Androids tilgjengelighetstjeneste til å se hvilken app som er åpen. Med «Lukk Shorts og Reels» slått på sjekker den også om en avspiller for korte videoer er på skjermen.\n\nDen leser ingen tekst, lagrer ingenting av det den ser og sender ingenting noe sted: alt blir på telefonen din. Du kan slå den av når som helst i tilgjengelighetsinnstillingene.';
-
-  @override
-  String get guardAgree => 'Godta og åpne innstillinger';
-
-  @override
-  String get guardModeGentle => 'Mild';
-
-  @override
-  String get guardModeStrict => 'Streng';
-
-  @override
-  String get guardGentleHint => 'En pustepause på 5 sekunder, så velger du';
-
-  @override
-  String get guardStrictHint => 'Valgte apper forblir lukket til fokustiden er over';
-
-  @override
-  String get guardApps => 'Apper som skal settes på pause';
-
-  @override
-  String get guardAppsAllowed => 'Tillatte apper';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count apper',
-      one: '1 app',
-      zero: 'Ingen valgt ennå',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Tillat bare valgte apper';
-
-  @override
-  String get guardAllowlistHint =>
-      'Alle andre apper settes på pause; samtaler, innstillinger og tastaturet virker alltid';
-
-  @override
-  String get guardShorts => 'Lukk Shorts og Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Så lenge vakten er på. Så godt det lar seg gjøre: disse appene endres ofte';
-
-  @override
-  String get guardSchedule => 'Tidsvakt';
-
-  @override
-  String get guardScheduleHint => 'Vokt også på faste dager og tider, som skole eller jobb';
-
-  @override
-  String get guardFrom => 'Fra';
-
-  @override
-  String get guardTo => 'Til';
-
-  @override
-  String get guardSearchApps => 'Søk etter apper';
-
-  @override
-  String get guardNoApps => 'Fant ingen apper';
-
-  @override
-  String get guardPrivacy =>
-      'Virker bare på telefonen din: vakten ser hvilken app som er åpen, aldri hva som er i den, og sender ingenting.';
-
-  @override
-  String get guardBreathe => 'Pust inn … og ut';
-
-  @override
-  String get guardQuestion => 'Trenger du denne appen nå?';
-
-  @override
-  String get guardBackToFocus => 'Tilbake til fokus';
-
-  @override
-  String get guardOpenFive => 'Åpne i 5 minutter';
-
-  @override
-  String get guardStrictBody => 'Denne appen er satt på pause til fokustiden din er over.';
-
-  @override
-  String get guardShortsClosed => 'Korte videoer lukkes mens vakten er på';
-
-  @override
-  String get faqGuardQ => 'Hvordan stopper jeg distraherende apper mens jeg fokuserer?';
-
-  @override
-  String get faqGuardA =>
-      'Åpne Fokus → tidtakerinnstillingene → Distraksjonsvakt. Velg appene, og så Mild (5 sekunders pust og spørsmålet «Trenger du denne appen nå?») eller Streng (de forblir lukket). Det virker under fokusøkter og, med Tidsvakt, på dagene og tidene du angir. «Tillat bare valgte apper» setter alt annet på pause; samtaler, innstillinger og tastaturet virker alltid. Android ber deg én gang om å slå på vakten i tilgjengelighetsinnstillingene. Den ser bare hvilken app som er åpen, og sender ingenting.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Flyttet til $name';
   }
 
   @override
   String get notesDragHint => 'Hold et notat og dra det til en notatbok';
-
-  @override
-  String get guardReviewCards => 'Repeter kort i stedet';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count kort venter på deg',
-      one: '1 kort venter på deg',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Nødstilfelle: hold i 10 sekunder';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Fortsett å holde … $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Denne uken';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count pauser',
-      one: '1 pause',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'tilbake til fokus $count ganger',
-      one: 'tilbake til fokus én gang',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Gi ord nye navn';

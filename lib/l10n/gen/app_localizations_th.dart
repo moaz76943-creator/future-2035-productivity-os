@@ -3007,9 +3007,6 @@ class AppLocalizationsTh extends AppLocalizations {
   String get cardFieldExplanation => 'คำอธิบาย';
 
   @override
-  String get cardFieldPronunciation => 'การออกเสียง';
-
-  @override
   String get cardFieldNotes => 'หมายเหตุเพิ่มเติม';
 
   @override
@@ -4813,11 +4810,6 @@ class AppLocalizationsTh extends AppLocalizations {
   String get focusFlowBreakStart => 'เริ่มพัก';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'เริ่มตอนนี้แล้วคุณจะทำทุกอย่างเสร็จภายใน $time';
-  }
-
-  @override
   String get focusCalmPacing => 'จังหวะสบาย ๆ';
 
   @override
@@ -4839,166 +4831,12 @@ class AppLocalizationsTh extends AppLocalizations {
   String get focusFlipToFocusHint => 'ในโหมดดื่มด่ำ: คว่ำเพื่อเริ่ม ยกขึ้นเพื่อหยุดชั่วคราว';
 
   @override
-  String get guardTitle => 'ตัวกันสิ่งรบกวน';
-
-  @override
-  String get guardSubtitle => 'หยุดแอปที่ทำให้วอกแวกขณะคุณโฟกัส';
-
-  @override
-  String get guardSwitch => 'หยุดแอปที่ทำให้วอกแวก';
-
-  @override
-  String get guardSwitchHint => 'ระหว่างเซสชันโฟกัสและช่วงเวลาที่ตั้งไว้';
-
-  @override
-  String get guardNeedsAccess => 'ต้องเปิดสวิตช์การช่วยเหลือพิเศษ: แตะเพื่อเปิด';
-
-  @override
-  String get guardDisclosureTitle => 'ตัวกันทำงานอย่างไร';
-
-  @override
-  String get guardDisclosureBody =>
-      'เพื่อหยุดแอปที่คุณเลือก Deep Focus ใช้บริการการช่วยเหลือพิเศษของ Android เพื่อดูว่าแอปใดเปิดอยู่ เมื่อเปิด “ปิด Shorts และ Reels” จะตรวจด้วยว่ามีเครื่องเล่นวิดีโอสั้นบนหน้าจอหรือไม่\n\nไม่อ่านข้อความ ไม่บันทึกสิ่งที่เห็น และไม่ส่งข้อมูลไปที่ใด ทุกอย่างอยู่บนโทรศัพท์ของคุณ ปิดได้ทุกเมื่อในการตั้งค่าการช่วยเหลือพิเศษ';
-
-  @override
-  String get guardAgree => 'ยอมรับและเปิดการตั้งค่า';
-
-  @override
-  String get guardModeGentle => 'นุ่มนวล';
-
-  @override
-  String get guardModeStrict => 'เข้มงวด';
-
-  @override
-  String get guardGentleHint => 'หายใจ 5 วินาที แล้วคุณเลือกเอง';
-
-  @override
-  String get guardStrictHint => 'แอปที่เลือกจะปิดอยู่จนกว่าจะหมดเวลาโฟกัส';
-
-  @override
-  String get guardApps => 'แอปที่จะหยุด';
-
-  @override
-  String get guardAppsAllowed => 'แอปที่อนุญาต';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count แอป',
-      zero: 'ยังไม่ได้เลือก',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'อนุญาตเฉพาะแอปที่เลือก';
-
-  @override
-  String get guardAllowlistHint => 'แอปอื่นทั้งหมดจะหยุด การโทร การตั้งค่า และแป้นพิมพ์ใช้ได้เสมอ';
-
-  @override
-  String get guardShorts => 'ปิด Shorts และ Reels';
-
-  @override
-  String get guardShortsHint =>
-      'ทุกครั้งที่ตัวกันเปิดอยู่ ทำได้ดีที่สุดเท่าที่ทำได้ เพราะแอปเหล่านี้เปลี่ยนบ่อย';
-
-  @override
-  String get guardSchedule => 'ช่วงเวลาป้องกัน';
-
-  @override
-  String get guardScheduleHint => 'ป้องกันในวันและเวลาที่กำหนดด้วย เช่น เวลาเรียนหรือทำงาน';
-
-  @override
-  String get guardFrom => 'ตั้งแต่';
-
-  @override
-  String get guardTo => 'ถึง';
-
-  @override
-  String get guardSearchApps => 'ค้นหาแอป';
-
-  @override
-  String get guardNoApps => 'ไม่พบแอป';
-
-  @override
-  String get guardPrivacy =>
-      'ทำงานบนโทรศัพท์ของคุณเท่านั้น ตัวกันเห็นแค่ว่าแอปใดเปิดอยู่ ไม่เห็นเนื้อหาข้างใน และไม่ส่งอะไรออกไป';
-
-  @override
-  String get guardBreathe => 'หายใจเข้า… แล้วหายใจออก';
-
-  @override
-  String get guardQuestion => 'คุณต้องใช้แอปนี้ตอนนี้ไหม';
-
-  @override
-  String get guardBackToFocus => 'กลับไปโฟกัส';
-
-  @override
-  String get guardOpenFive => 'เปิด 5 นาที';
-
-  @override
-  String get guardStrictBody => 'แอปนี้ถูกหยุดจนกว่าเวลาโฟกัสของคุณจะจบ';
-
-  @override
-  String get guardShortsClosed => 'วิดีโอสั้นถูกปิดขณะที่ตัวกันเปิดอยู่';
-
-  @override
-  String get faqGuardQ => 'จะหยุดแอปที่ทำให้วอกแวกขณะโฟกัสได้อย่างไร';
-
-  @override
-  String get faqGuardA =>
-      'เปิด โฟกัส → การตั้งค่าตัวจับเวลา → ตัวกันสิ่งรบกวน เลือกแอป แล้วเลือก นุ่มนวล (หายใจ 5 วินาทีและคำถาม “คุณต้องใช้แอปนี้ตอนนี้ไหม”) หรือ เข้มงวด (แอปจะปิดอยู่) ทำงานระหว่างเซสชันโฟกัส และในวันและเวลาที่คุณตั้งไว้ใน ช่วงเวลาป้องกัน “อนุญาตเฉพาะแอปที่เลือก” จะหยุดทุกอย่างอื่น การโทร การตั้งค่า และแป้นพิมพ์ใช้ได้เสมอ Android จะขอให้คุณเปิดตัวกันในการตั้งค่าการช่วยเหลือพิเศษหนึ่งครั้ง ตัวกันเห็นแค่ว่าแอปใดเปิดอยู่และไม่ส่งอะไรออกไป';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'ย้ายไปที่ $name แล้ว';
   }
 
   @override
   String get notesDragHint => 'กดโน้ตค้างไว้แล้วลากไปวางบนสมุดโน้ต';
-
-  @override
-  String get guardReviewCards => 'ทบทวนบัตรแทน';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'มีบัตร $count ใบรอคุณอยู่',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'ฉุกเฉิน: กดค้าง 10 วินาที';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'กดค้างต่อไป… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'สัปดาห์นี้';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'หยุด $count ครั้ง');
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'กลับไปโฟกัส $count ครั้ง',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'เปลี่ยนคำ';
