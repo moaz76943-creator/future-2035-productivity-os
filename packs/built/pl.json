@@ -1,7 +1,7 @@
 {
   "lang": "pl",
-  "generated_at_utc": "2026-11-29T12:42:31Z",
-  "count": 722,
+  "generated_at_utc": "2026-11-29T12:44:13Z",
+  "count": 723,
   "items": [
     {
       "id": "pl_0051",
@@ -6500,6 +6500,15 @@
       "sub": "transport_travel",
       "ar": "يسافر",
       "target": "podróżować"
+    },
+    {
+      "id": "pl_room_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "pokój"
     }
   ]
 }
