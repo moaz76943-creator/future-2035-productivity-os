@@ -1,7 +1,7 @@
 {
   "lang": "pt-BR",
-  "generated_at_utc": "2026-11-29T12:42:31Z",
-  "count": 130,
+  "generated_at_utc": "2026-11-29T12:44:13Z",
+  "count": 137,
   "items": [
     {
       "id": "02_t1_116",
@@ -1172,6 +1172,69 @@
       "sub": "abstract_and_academic",
       "ar": "الإحصاء",
       "target": "a estatística"
+    },
+    {
+      "id": "pt_house_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "بيت",
+      "target": "casa"
+    },
+    {
+      "id": "pt_door_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "باب",
+      "target": "porta"
+    },
+    {
+      "id": "pt_window_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "janela"
+    },
+    {
+      "id": "pt_street_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "شارع",
+      "target": "rua"
+    },
+    {
+      "id": "pt_city_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مدينة",
+      "target": "cidade"
+    },
+    {
+      "id": "pt_park_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "حديقة",
+      "target": "parque"
+    },
+    {
+      "id": "pt_room_01",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "quarto"
     }
   ]
 }
