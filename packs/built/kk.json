@@ -1,7 +1,7 @@
 {
   "lang": "kk",
-  "generated_at_utc": "2026-11-29T08:15:58Z",
-  "count": 705,
+  "generated_at_utc": "2026-11-29T08:17:31Z",
+  "count": 706,
   "items": [
     {
       "id": "kk_0129",
@@ -6347,6 +6347,15 @@
       "sub": "actions_and_movement",
       "ar": "يقف",
       "target": "тұру"
+    },
+    {
+      "id": "7",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "لحم",
+      "target": "ет"
     }
   ]
 }
