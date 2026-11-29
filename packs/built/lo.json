@@ -1,7 +1,7 @@
 {
   "lang": "lo",
-  "generated_at_utc": "2026-11-29T12:52:45Z",
-  "count": 717,
+  "generated_at_utc": "2026-11-29T12:54:34Z",
+  "count": 723,
   "items": [
     {
       "id": "lo_0001",
@@ -6455,6 +6455,60 @@
       "sub": "food_and_shopping",
       "ar": "فاكهة",
       "target": "ໝາກໄມ້"
+    },
+    {
+      "id": "lo_b1_001",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة سفر",
+      "target": "ວີຊາ"
+    },
+    {
+      "id": "lo_b1_003",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة عمل",
+      "target": "ປະສົບການ"
+    },
+    {
+      "id": "lo_b1_004",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "ການສໍາພາດ"
+    },
+    {
+      "id": "lo_b1_005",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "ສັນຍາ"
+    },
+    {
+      "id": "lo_b1_006",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "ການເລື່ອນຕໍາແໜ່ງ"
+    },
+    {
+      "id": "lo_b1_007",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "ການเดินทาง"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "lang": "ml",
-  "generated_at_utc": "2026-11-29T12:52:45Z",
-  "count": 722,
+  "generated_at_utc": "2026-11-29T12:54:34Z",
+  "count": 729,
   "items": [
     {
       "id": "ml_0001",
@@ -6500,6 +6500,69 @@
       "sub": "food_and_shopping",
       "ar": "جوز الهند",
       "target": "തേങ്ങ"
+    },
+    {
+      "id": "ml_b1_001",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة سفر",
+      "target": "വിസ"
+    },
+    {
+      "id": "ml_b1_002",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جواز سفر",
+      "target": "പാസ്‌പോർട്ട്"
+    },
+    {
+      "id": "ml_b1_003",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة عمل",
+      "target": "പരിചയം"
+    },
+    {
+      "id": "ml_b1_004",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "അഭിമുഖം"
+    },
+    {
+      "id": "ml_b1_005",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "കരാർ"
+    },
+    {
+      "id": "ml_b1_006",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "സ്ഥാനക്കയറ്റം"
+    },
+    {
+      "id": "ml_b1_007",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "ഔദ്യോഗിക യാത്ര"
     }
   ]
 }
