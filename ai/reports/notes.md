@@ -6,3 +6,4 @@
 - 11-29 15:00 task lib/features/calendar/presentation/day_agenda.dart: critic rejected: Touch target (_CompactEventTile) is under 4; DayAgenda already displays events for a day but uses full LuxCard rows which are too heavy for a compact 'today's events' list under a month grid.
 - 11-29 15:58 improve lib/features/flashcards/presentation/widgets/record_sheet.dart: critic rejected: Drops `const` on EdgeInsetsDirectional.from; Hard-coded icon size (40) instead of Space tokens
 - 11-29 16:48 task lib/features/settings/presentation/settings_screen.dart: patch did not apply: error: patch failed: lib/features/setti; Hard-coded `size: 40` in IconOrb (About section) should use Space tokens
+- 11-29 17:49 task lib/features/dashboard/presentation/dashboard_screen/header.dart: patch did not apply: error: patch failed: lib/features/dashb; Greeting uses headlineMedium (28sp) - not big or light enough for calm premium hierarchy
