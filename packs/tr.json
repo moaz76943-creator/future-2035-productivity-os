@@ -1,7 +1,7 @@
 {
   "lang": "tr",
-  "generated_at_utc": "2026-11-29T12:56:32Z",
-  "count": 733,
+  "generated_at_utc": "2026-11-29T12:59:23Z",
+  "count": 745,
   "items": [
     {
       "id": "tr_0051",
@@ -6599,6 +6599,114 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "oda"
+    },
+    {
+      "id": "29",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "özgeçmiş"
+    },
+    {
+      "id": "30",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "iş görüşmesi"
+    },
+    {
+      "id": "31",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية مهنية",
+      "target": "terfi"
+    },
+    {
+      "id": "32",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة سفر",
+      "target": "vize"
+    },
+    {
+      "id": "33",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جدول الرحلة",
+      "target": "seyahat programı"
+    },
+    {
+      "id": "34",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مؤتمر",
+      "target": "konferans"
+    },
+    {
+      "id": "35",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "iş sözleşmesi"
+    },
+    {
+      "id": "36",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز فندقي",
+      "target": "otel rezervasyonu"
+    },
+    {
+      "id": "37",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تذكرة طيران",
+      "target": "uçak bileti"
+    },
+    {
+      "id": "38",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تدريب مهني",
+      "target": "mesleki eğitim"
+    },
+    {
+      "id": "40",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "iş gezisi"
+    },
+    {
+      "id": "41",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة عمل",
+      "target": "iş deneyimi"
     }
   ]
 }
