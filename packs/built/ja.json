@@ -1,7 +1,7 @@
 {
   "lang": "ja",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 851,
+  "generated_at_utc": "2026-11-29T08:07:21Z",
+  "count": 858,
   "items": [
     {
       "id": "ja_0046",
@@ -7661,6 +7661,69 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "コンパス"
+    },
+    {
+      "id": "ja-04",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "部屋"
+    },
+    {
+      "id": "ja-06",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مدينة",
+      "target": "町"
+    },
+    {
+      "id": "52",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "مشى",
+      "target": "歩く"
+    },
+    {
+      "id": "53",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "ركض",
+      "target": "走る"
+    },
+    {
+      "id": "54",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "جلس",
+      "target": "座る"
+    },
+    {
+      "id": "55",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "وقف",
+      "target": "立つ"
+    },
+    {
+      "id": "56",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "قفز",
+      "target": "跳ぶ"
     }
   ]
 }

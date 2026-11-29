@@ -1,7 +1,7 @@
 {
   "lang": "jv",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 697,
+  "generated_at_utc": "2026-11-29T08:07:21Z",
+  "count": 703,
   "items": [
     {
       "id": "jv_0129",
@@ -6275,6 +6275,60 @@
       "sub": "transport_travel",
       "ar": "شاحنة",
       "target": "truks"
+    },
+    {
+      "id": "jv-04",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "kamar"
+    },
+    {
+      "id": "jv-05",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "cendhela"
+    },
+    {
+      "id": "59",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "مشى",
+      "target": "mlaku"
+    },
+    {
+      "id": "61",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "جلس",
+      "target": "lungguh"
+    },
+    {
+      "id": "62",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "وقف",
+      "target": "ngadek"
+    },
+    {
+      "id": "63",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "قفز",
+      "target": "mlumpat"
     }
   ]
 }

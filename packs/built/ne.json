@@ -1,7 +1,7 @@
 {
   "lang": "ne",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 713,
+  "generated_at_utc": "2026-11-29T08:07:21Z",
+  "count": 719,
   "items": [
     {
       "id": "ne_0001",
@@ -6419,6 +6419,60 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "दिक्ससूचक"
+    },
+    {
+      "id": "1",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يذهب",
+      "target": "जानु"
+    },
+    {
+      "id": "2",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يأتي",
+      "target": "आउनु"
+    },
+    {
+      "id": "3",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يأكل",
+      "target": "खानु"
+    },
+    {
+      "id": "4",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يشرب",
+      "target": "पिउनु"
+    },
+    {
+      "id": "6",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "बस्नु"
+    },
+    {
+      "id": "7",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجري",
+      "target": "दौडनु"
     }
   ]
 }

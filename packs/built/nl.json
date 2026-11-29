@@ -1,7 +1,7 @@
 {
   "lang": "nl",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 776,
+  "generated_at_utc": "2026-11-29T08:07:21Z",
+  "count": 778,
   "items": [
     {
       "id": "nl_0001",
@@ -6986,6 +6986,24 @@
       "sub": "abstract_and_academic",
       "ar": "الإحصاء",
       "target": "de statistiek"
+    },
+    {
+      "id": "13",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "zitten"
+    },
+    {
+      "id": "14",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجري",
+      "target": "rennen"
     }
   ]
 }

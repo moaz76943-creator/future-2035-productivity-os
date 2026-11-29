@@ -1,7 +1,7 @@
 {
   "lang": "lv",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 639,
+  "generated_at_utc": "2026-11-29T08:07:21Z",
+  "count": 645,
   "items": [
     {
       "id": "lv_0001",
@@ -5753,6 +5753,60 @@
       "sub": "materials_shop",
       "ar": "طين",
       "target": "māls"
+    },
+    {
+      "id": "16",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "Istaba"
+    },
+    {
+      "id": "16",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "skriet"
+    },
+    {
+      "id": "18",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "sēdēt"
+    },
+    {
+      "id": "19",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "stāvēt"
+    },
+    {
+      "id": "20",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "lēkt"
+    },
+    {
+      "id": "21",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقود",
+      "target": "braukt"
     }
   ]
 }

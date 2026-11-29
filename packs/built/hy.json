@@ -1,7 +1,7 @@
 {
   "lang": "hy",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 706,
+  "generated_at_utc": "2026-11-29T08:07:21Z",
+  "count": 712,
   "items": [
     {
       "id": "hy_0129",
@@ -6356,6 +6356,60 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "կողմնացույց"
+    },
+    {
+      "id": "hy-04",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "սենյակ"
+    },
+    {
+      "id": "17",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "مشى",
+      "target": "քայլել"
+    },
+    {
+      "id": "18",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "ركض",
+      "target": "վազել"
+    },
+    {
+      "id": "19",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "جلس",
+      "target": "նստել"
+    },
+    {
+      "id": "20",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "وقف",
+      "target": "կանգնել"
+    },
+    {
+      "id": "21",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "قفز",
+      "target": "թռչել"
     }
   ]
 }

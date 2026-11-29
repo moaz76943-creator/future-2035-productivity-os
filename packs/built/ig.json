@@ -1,7 +1,7 @@
 {
   "lang": "ig",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 668,
+  "generated_at_utc": "2026-11-29T08:07:21Z",
+  "count": 676,
   "items": [
     {
       "id": "ig_0129",
@@ -6014,6 +6014,78 @@
       "sub": "transport_travel",
       "ar": "وصول",
       "target": "mbata"
+    },
+    {
+      "id": "ig-04",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "ime ụlọ"
+    },
+    {
+      "id": "ig-05",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "نافذة",
+      "target": "mpjere"
+    },
+    {
+      "id": "ig-06",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مدينة",
+      "target": "obodo"
+    },
+    {
+      "id": "31",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "مشى",
+      "target": "gaa ije"
+    },
+    {
+      "id": "32",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "ركض",
+      "target": "gbaa ọsọ"
+    },
+    {
+      "id": "33",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "جلس",
+      "target": "nọdụ ala"
+    },
+    {
+      "id": "34",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "وقف",
+      "target": "kwụrụ ọtọ"
+    },
+    {
+      "id": "35",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "قفز",
+      "target": "wụli elu"
     }
   ]
 }

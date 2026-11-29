@@ -1,7 +1,7 @@
 {
   "lang": "la",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 712,
+  "generated_at_utc": "2026-11-29T08:07:21Z",
+  "count": 717,
   "items": [
     {
       "id": "la_0129",
@@ -6410,6 +6410,51 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "pyxis nautica"
+    },
+    {
+      "id": "45",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "ambulare"
+    },
+    {
+      "id": "46",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجري",
+      "target": "currere"
+    },
+    {
+      "id": "47",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "salire"
+    },
+    {
+      "id": "48",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "sedere"
+    },
+    {
+      "id": "49",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "stare"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "lang": "ml",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 711,
+  "generated_at_utc": "2026-11-29T08:07:21Z",
+  "count": 718,
   "items": [
     {
       "id": "ml_0001",
@@ -6401,6 +6401,69 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "ദിക്ക്സൂചി"
+    },
+    {
+      "id": "36",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "നടക്കുക"
+    },
+    {
+      "id": "37",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "ഓടുക"
+    },
+    {
+      "id": "38",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يأتي",
+      "target": "വരിക"
+    },
+    {
+      "id": "39",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يذهب",
+      "target": "പോകുക"
+    },
+    {
+      "id": "40",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "ഇരിക്കുക"
+    },
+    {
+      "id": "41",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "നിൽക്കുക"
+    },
+    {
+      "id": "42",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "ചാടുക"
     }
   ]
 }

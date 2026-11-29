@@ -1,7 +1,7 @@
 {
   "lang": "mr",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 439,
+  "generated_at_utc": "2026-11-29T08:07:21Z",
+  "count": 447,
   "items": [
     {
       "id": "mr_0001",
@@ -3953,6 +3953,78 @@
       "sub": "city_directions",
       "ar": "ممر مشاة",
       "target": "झेब्रा क्रॉसिंग"
+    },
+    {
+      "id": "50",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "سرير",
+      "target": "पलंग"
+    },
+    {
+      "id": "50",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "चालणे"
+    },
+    {
+      "id": "51",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "धावणे"
+    },
+    {
+      "id": "52",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يأتي",
+      "target": "येणे"
+    },
+    {
+      "id": "53",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يذهب",
+      "target": "जाणे"
+    },
+    {
+      "id": "54",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "बसणे"
+    },
+    {
+      "id": "55",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "उभे राहणे"
+    },
+    {
+      "id": "56",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "उडी मारणे"
     }
   ]
 }

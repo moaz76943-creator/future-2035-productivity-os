@@ -1,7 +1,7 @@
 {
   "lang": "mi",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 664,
+  "generated_at_utc": "2026-11-29T08:07:21Z",
+  "count": 671,
   "items": [
     {
       "id": "mi_0001",
@@ -5978,6 +5978,69 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "kāpehu"
+    },
+    {
+      "id": "26",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "حديقة",
+      "target": "Pāka"
+    },
+    {
+      "id": "27",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "مستشفى",
+      "target": "Hohipera"
+    },
+    {
+      "id": "24",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "hīkoi"
+    },
+    {
+      "id": "25",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يركض",
+      "target": "oma"
+    },
+    {
+      "id": "26",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "noho"
+    },
+    {
+      "id": "27",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "tū"
+    },
+    {
+      "id": "28",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "peke"
     }
   ]
 }

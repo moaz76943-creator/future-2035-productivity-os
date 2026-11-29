@@ -1,7 +1,7 @@
 {
   "lang": "lb",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 714,
+  "generated_at_utc": "2026-11-29T08:07:21Z",
+  "count": 721,
   "items": [
     {
       "id": "lb_0447",
@@ -6428,6 +6428,69 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "Kompass"
+    },
+    {
+      "id": "50",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يأتي",
+      "target": "kommen"
+    },
+    {
+      "id": "51",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يذهب",
+      "target": "goen"
+    },
+    {
+      "id": "52",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "trëppelen"
+    },
+    {
+      "id": "53",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجري",
+      "target": "lafen"
+    },
+    {
+      "id": "54",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "sprangen"
+    },
+    {
+      "id": "55",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "sëtzen"
+    },
+    {
+      "id": "56",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "stoen"
     }
   ]
 }

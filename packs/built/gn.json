@@ -1,7 +1,7 @@
 {
   "lang": "gn",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 685,
+  "generated_at_utc": "2026-11-29T08:07:21Z",
+  "count": 690,
   "items": [
     {
       "id": "gn_0129",
@@ -6167,6 +6167,51 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "yvatekuaaukaha"
+    },
+    {
+      "id": "gn_2",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يشرب",
+      "target": "mboy'u"
+    },
+    {
+      "id": "gn_3",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجري",
+      "target": "ñani"
+    },
+    {
+      "id": "gn_5",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "po"
+    },
+    {
+      "id": "gn_6",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "pu'ã"
+    },
+    {
+      "id": "gn_7",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "guapy"
     }
   ]
 }

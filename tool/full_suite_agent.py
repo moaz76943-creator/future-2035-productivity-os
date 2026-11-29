@@ -94,7 +94,7 @@ def call_gemini(api_key: str, model: str, prompt: str) -> str:
             return "\n".join(p.get("text", "") for p in parts if "text" in p)
         except _ue.HTTPError as e:
             if e.code == 429 and attempt < 3:
-                wait_s = 70 + attempt * 25
+                wait_s = 95 + attempt * 35
                 log(f"⏳ حد الطلبات 429 — انتظار {wait_s} ثانية ثم إعادة المحاولة ({attempt+1}/3)")
                 time.sleep(wait_s)
                 continue
@@ -352,7 +352,7 @@ def main():
                 log(f"⚠️ لا توجد صفوف جديدة صالحة في {tid}")
         except Exception as e:
             log(f"❌ خطأ في {tid}: {e}")
-        time.sleep(35)
+        time.sleep(50)
 
     log("🏁 اكتملت جميع مهام التوسع متعددة اللغات في هذه الدورة.")
 

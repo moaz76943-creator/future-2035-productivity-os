@@ -1,7 +1,7 @@
 {
   "lang": "ln",
-  "generated_at_utc": "2026-11-29T06:56:42Z",
-  "count": 699,
+  "generated_at_utc": "2026-11-29T08:07:21Z",
+  "count": 705,
   "items": [
     {
       "id": "ln_0129",
@@ -6293,6 +6293,60 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "kompasa"
+    },
+    {
+      "id": "65",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يذهب",
+      "target": "kokende"
+    },
+    {
+      "id": "66",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يمشي",
+      "target": "kotambola"
+    },
+    {
+      "id": "67",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجري",
+      "target": "kopota mbangu"
+    },
+    {
+      "id": "68",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقفز",
+      "target": "kopumbwa"
+    },
+    {
+      "id": "69",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يجلس",
+      "target": "kofanda"
+    },
+    {
+      "id": "70",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "يقف",
+      "target": "kotelema"
     }
   ]
 }
