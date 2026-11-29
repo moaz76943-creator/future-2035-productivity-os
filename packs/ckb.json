@@ -1,7 +1,7 @@
 {
   "lang": "ckb",
-  "generated_at_utc": "2026-11-29T06:54:47Z",
-  "count": 705,
+  "generated_at_utc": "2026-11-29T06:56:42Z",
+  "count": 706,
   "items": [
     {
       "id": "ckb_0129",
@@ -6347,6 +6347,15 @@
       "sub": "transport_travel",
       "ar": "بوصلة",
       "target": "قیبلەنما"
+    },
+    {
+      "id": "ckb_home_07",
+      "lvl": "A1",
+      "pos": "noun",
+      "main": "daily_life",
+      "sub": "home_and_city",
+      "ar": "غرفة",
+      "target": "ژوور"
     }
   ]
 }
