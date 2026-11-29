@@ -1,7 +1,7 @@
 {
   "lang": "eo",
-  "generated_at_utc": "2026-11-29T12:59:23Z",
-  "count": 719,
+  "generated_at_utc": "2026-11-29T13:01:40Z",
+  "count": 726,
   "items": [
     {
       "id": "eo_0129",
@@ -6473,6 +6473,69 @@
       "sub": "career_and_travel",
       "ar": "اجتماع",
       "target": "kunsido"
+    },
+    {
+      "id": "eo_b2_001",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية الخصوصية الرقمية",
+      "target": "protekto de cifereca privateco"
+    },
+    {
+      "id": "eo_b2_002",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير وسائل التواصل الاجتماعي على المجتمع",
+      "target": "influo de sociaj retoj sur la socion"
+    },
+    {
+      "id": "eo_b2_003",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الاستخدام الأخلاقي للذكاء الاصطناعي",
+      "target": "etika uzo de artefarita inteligenteco"
+    },
+    {
+      "id": "eo_b2_004",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تسريع التحول الرقمي",
+      "target": "akcelo de cifereca transformiĝo"
+    },
+    {
+      "id": "eo_b2_005",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التعامل مع تهديدات الأمن السيبراني",
+      "target": "traktado de cibersekurecaj minacoj"
+    },
+    {
+      "id": "eo_b2_006",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الانتقال إلى الطاقة المتجددة",
+      "target": "transiro al renovigebla energio"
+    },
+    {
+      "id": "eo_b2_007",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الأتمتة على العمل",
+      "target": "efiko de aŭtomatigo sur la laboron"
     }
   ]
 }
