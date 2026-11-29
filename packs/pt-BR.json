@@ -1,0 +1,1177 @@
+{
+  "lang": "pt-BR",
+  "generated_at_utc": "2026-11-29T06:33:20Z",
+  "count": 130,
+  "items": [
+    {
+      "id": "02_t1_116",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "basics",
+      "sub": "greetings",
+      "ar": "مرحباً",
+      "target": "Olá"
+    },
+    {
+      "id": "02_t1_117",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "basics",
+      "sub": "greetings",
+      "ar": "صباح الخير",
+      "target": "Bom dia"
+    },
+    {
+      "id": "02_t1_118",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "basics",
+      "sub": "greetings",
+      "ar": "مساء الخير",
+      "target": "Boa noite"
+    },
+    {
+      "id": "02_t1_120",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "basics",
+      "sub": "greetings",
+      "ar": "وداعاً",
+      "target": "Tchau"
+    },
+    {
+      "id": "02_t1_121",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "basics",
+      "sub": "courtesy",
+      "ar": "من فضلك",
+      "target": "Por favor"
+    },
+    {
+      "id": "02_t1_122",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "basics",
+      "sub": "courtesy",
+      "ar": "شكراً",
+      "target": "Obrigado"
+    },
+    {
+      "id": "02_t1_123",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "basics",
+      "sub": "courtesy",
+      "ar": "على الرحب والسعة",
+      "target": "De nada"
+    },
+    {
+      "id": "02_t1_124",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "basics",
+      "sub": "courtesy",
+      "ar": "عذراً",
+      "target": "Com licença"
+    },
+    {
+      "id": "02_t1_125",
+      "lvl": "1",
+      "pos": "phrase",
+      "main": "basics",
+      "sub": "courtesy",
+      "ar": "آسف",
+      "target": "Desculpe"
+    },
+    {
+      "id": "02_t1_126",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الماء",
+      "target": "Água"
+    },
+    {
+      "id": "02_t1_127",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الخبز",
+      "target": "Pão"
+    },
+    {
+      "id": "02_t1_128",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الحليب",
+      "target": "Leite"
+    },
+    {
+      "id": "02_t1_129",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "القهوة",
+      "target": "Café"
+    },
+    {
+      "id": "02_t1_130",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الشاي",
+      "target": "Chá"
+    },
+    {
+      "id": "02_t1_131",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "التفاحة",
+      "target": "Maçã"
+    },
+    {
+      "id": "02_t1_132",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "اللحم",
+      "target": "Carne"
+    },
+    {
+      "id": "02_t1_133",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الأرز",
+      "target": "Arroz"
+    },
+    {
+      "id": "02_t1_134",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الفاكهة",
+      "target": "Fruta"
+    },
+    {
+      "id": "02_t1_135",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الخضروات",
+      "target": "Legume"
+    },
+    {
+      "id": "02_t1_136",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الفطور",
+      "target": "Café da manhã"
+    },
+    {
+      "id": "02_t1_137",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "الغداء",
+      "target": "Almoço"
+    },
+    {
+      "id": "02_t1_138",
+      "lvl": "1",
+      "pos": "noun",
+      "main": "home",
+      "sub": "food_and_drink",
+      "ar": "العشاء",
+      "target": "Jantar"
+    },
+    {
+      "id": "05_tier2_city_116",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "السعر",
+      "target": "o preço"
+    },
+    {
+      "id": "05_tier2_city_117",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "المال",
+      "target": "o dinheiro"
+    },
+    {
+      "id": "05_tier2_city_118",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "السوق",
+      "target": "o mercado"
+    },
+    {
+      "id": "05_tier2_city_119",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "المتجر",
+      "target": "la loja"
+    },
+    {
+      "id": "05_tier2_city_120",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "الخصم",
+      "target": "o desconto"
+    },
+    {
+      "id": "05_tier2_city_121",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "الإيصال",
+      "target": "o recibo"
+    },
+    {
+      "id": "05_tier2_city_122",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "بطاقة الائتمان",
+      "target": "o cartão de crédito"
+    },
+    {
+      "id": "05_tier2_city_123",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "النقد",
+      "target": "o dinheiro vivo"
+    },
+    {
+      "id": "05_tier2_city_124",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "المحفظة",
+      "target": "a carteira"
+    },
+    {
+      "id": "05_tier2_city_125",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "رخيص",
+      "target": "barato"
+    },
+    {
+      "id": "05_tier2_city_126",
+      "lvl": "2",
+      "pos": "adj",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "غالٍ",
+      "target": "caro"
+    },
+    {
+      "id": "05_tier2_city_127",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "يشتري",
+      "target": "comprar"
+    },
+    {
+      "id": "05_tier2_city_128",
+      "lvl": "2",
+      "pos": "verb",
+      "main": "life",
+      "sub": "shopping_and_money",
+      "ar": "يدفع",
+      "target": "pagar"
+    },
+    {
+      "id": "05_tier2_city_129",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "السيارة",
+      "target": "o carro"
+    },
+    {
+      "id": "05_tier2_city_130",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "الحافلة",
+      "target": "o ônibus"
+    },
+    {
+      "id": "05_tier2_city_131",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "القطار",
+      "target": "o trem"
+    },
+    {
+      "id": "05_tier2_city_132",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "المحطة",
+      "target": "a estação"
+    },
+    {
+      "id": "05_tier2_city_133",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "المطار",
+      "target": "o aeroporto"
+    },
+    {
+      "id": "05_tier2_city_134",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "التذكرة",
+      "target": "a passagem"
+    },
+    {
+      "id": "05_tier2_city_135",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "الشارع",
+      "target": "a rua"
+    },
+    {
+      "id": "05_tier2_city_136",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "يساراً",
+      "target": "à esquerda"
+    },
+    {
+      "id": "05_tier2_city_137",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "يميناً",
+      "target": "à direita"
+    },
+    {
+      "id": "05_tier2_city_138",
+      "lvl": "2",
+      "pos": "adv",
+      "main": "life",
+      "sub": "transport_and_directions",
+      "ar": "مباشرة",
+      "target": "em frente"
+    },
+    {
+      "id": "pt-BR.life.2.01",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_and_people",
+      "ar": "الأب",
+      "target": "pai"
+    },
+    {
+      "id": "pt-BR.life.2.02",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_and_people",
+      "ar": "الأم",
+      "target": "mãe"
+    },
+    {
+      "id": "pt-BR.life.2.03",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_and_people",
+      "ar": "الأخ",
+      "target": "irmão"
+    },
+    {
+      "id": "pt-BR.life.2.04",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_and_people",
+      "ar": "الأخت",
+      "target": "irmã"
+    },
+    {
+      "id": "pt-BR.life.2.05",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_and_people",
+      "ar": "الابن",
+      "target": "filho"
+    },
+    {
+      "id": "pt-BR.life.2.06",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_and_people",
+      "ar": "الابنة",
+      "target": "filha"
+    },
+    {
+      "id": "pt-BR.life.2.07",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_and_people",
+      "ar": "الجد",
+      "target": "avô"
+    },
+    {
+      "id": "pt-BR.life.2.08",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_and_people",
+      "ar": "الجدة",
+      "target": "avó"
+    },
+    {
+      "id": "pt-BR.life.2.09",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_and_people",
+      "ar": "الصديق",
+      "target": "amigo"
+    },
+    {
+      "id": "pt-BR.life.2.10",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_and_people",
+      "ar": "الجار",
+      "target": "vizinho"
+    },
+    {
+      "id": "pt-BR.life.2.11",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "family_and_people",
+      "ar": "الزميل",
+      "target": "colega"
+    },
+    {
+      "id": "pt-BR.life.2.12",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "weather_and_nature",
+      "ar": "الشمس",
+      "target": "sol"
+    },
+    {
+      "id": "pt-BR.life.2.13",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "weather_and_nature",
+      "ar": "القمر",
+      "target": "lua"
+    },
+    {
+      "id": "pt-BR.life.2.14",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "weather_and_nature",
+      "ar": "السماء",
+      "target": "céu"
+    },
+    {
+      "id": "pt-BR.life.2.15",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "weather_and_nature",
+      "ar": "السحابة",
+      "target": "nuvem"
+    },
+    {
+      "id": "pt-BR.life.2.16",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "weather_and_nature",
+      "ar": "المطر",
+      "target": "chuva"
+    },
+    {
+      "id": "pt-BR.life.2.17",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "weather_and_nature",
+      "ar": "الثلج",
+      "target": "neve"
+    },
+    {
+      "id": "pt-BR.life.2.18",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "weather_and_nature",
+      "ar": "الرياح",
+      "target": "vento"
+    },
+    {
+      "id": "pt-BR.life.2.19",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "weather_and_nature",
+      "ar": "الشجرة",
+      "target": "árvore"
+    },
+    {
+      "id": "pt-BR.life.2.20",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "weather_and_nature",
+      "ar": "الزهرة",
+      "target": "flor"
+    },
+    {
+      "id": "pt-BR.life.2.21",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "weather_and_nature",
+      "ar": "الغابة",
+      "target": "floresta"
+    },
+    {
+      "id": "pt-BR.life.2.22",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "weather_and_nature",
+      "ar": "الجبل",
+      "target": "montanha"
+    },
+    {
+      "id": "pt-BR.life.2.23",
+      "lvl": "2",
+      "pos": "noun",
+      "main": "life",
+      "sub": "weather_and_nature",
+      "ar": "النهر",
+      "target": "rio"
+    },
+    {
+      "id": "t3_116",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "جواز السفر",
+      "target": "o passaporte"
+    },
+    {
+      "id": "t3_117",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "الحقيبة",
+      "target": "a mala"
+    },
+    {
+      "id": "t3_118",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "الرحلة الجوية",
+      "target": "o voo"
+    },
+    {
+      "id": "t3_119",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "الطيار",
+      "target": "o piloto"
+    },
+    {
+      "id": "t3_120",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "المفتاح",
+      "target": "a chave"
+    },
+    {
+      "id": "t3_121",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "المصعد",
+      "target": "o elevador"
+    },
+    {
+      "id": "t3_122",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "الغرفة",
+      "target": "o quarto"
+    },
+    {
+      "id": "t3_123",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "بوابة المغادرة",
+      "target": "o portão"
+    },
+    {
+      "id": "t3_124",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "الجمارك",
+      "target": "a alfândega"
+    },
+    {
+      "id": "t3_125",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "الأمتعة",
+      "target": "a bagagem"
+    },
+    {
+      "id": "t3_126",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "الحجز",
+      "target": "a reserva"
+    },
+    {
+      "id": "t3_127",
+      "lvl": "3",
+      "pos": "noun",
+      "main": "travel",
+      "sub": "hotel_and_airport",
+      "ar": "التذكرة",
+      "target": "o bilhete"
+    },
+    {
+      "id": "t3_128",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "emotions_and_traits",
+      "ar": "سعيد",
+      "target": "feliz"
+    },
+    {
+      "id": "t3_129",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "emotions_and_traits",
+      "ar": "حزين",
+      "target": "triste"
+    },
+    {
+      "id": "t3_130",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "emotions_and_traits",
+      "ar": "غاضب",
+      "target": "zangado"
+    },
+    {
+      "id": "t3_131",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "emotions_and_traits",
+      "ar": "متعب",
+      "target": "cansado"
+    },
+    {
+      "id": "t3_132",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "emotions_and_traits",
+      "ar": "شجاع",
+      "target": "corajoso"
+    },
+    {
+      "id": "t3_133",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "emotions_and_traits",
+      "ar": "صادق",
+      "target": "honesto"
+    },
+    {
+      "id": "t3_134",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "emotions_and_traits",
+      "ar": "متوتر",
+      "target": "nervoso"
+    },
+    {
+      "id": "t3_135",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "emotions_and_traits",
+      "ar": "هادئ",
+      "target": "calmo"
+    },
+    {
+      "id": "t3_136",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "emotions_and_traits",
+      "ar": "كريم",
+      "target": "generoso"
+    },
+    {
+      "id": "t3_137",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "emotions_and_traits",
+      "ar": "كسول",
+      "target": "preguiçoso"
+    },
+    {
+      "id": "t3_138",
+      "lvl": "3",
+      "pos": "adj",
+      "main": "life",
+      "sub": "emotions_and_traits",
+      "ar": "ذكي",
+      "target": "inteligente"
+    },
+    {
+      "id": "w4_101",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "اليابان",
+      "target": "O Japão"
+    },
+    {
+      "id": "w4_102",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "البرازيل",
+      "target": "O Brasil"
+    },
+    {
+      "id": "w4_103",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "سويسرا",
+      "target": "A Suíça"
+    },
+    {
+      "id": "w4_104",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "هولندا",
+      "target": "Os Países Baixos"
+    },
+    {
+      "id": "w4_106",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "السفارة",
+      "target": "A embaixada"
+    },
+    {
+      "id": "w4_107",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "الحدود",
+      "target": "A fronteira"
+    },
+    {
+      "id": "w4_108",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "القارة",
+      "target": "O continente"
+    },
+    {
+      "id": "w4_109",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "الجزيرة",
+      "target": "A ilha"
+    },
+    {
+      "id": "w4_110",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "world",
+      "sub": "countries_and_places",
+      "ar": "العاصمة",
+      "target": "A capital"
+    },
+    {
+      "id": "w4_111",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "الحاسوب المحمول",
+      "target": "O notebook"
+    },
+    {
+      "id": "w4_112",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "الهاتف الذكي",
+      "target": "O smartphone"
+    },
+    {
+      "id": "w4_113",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "البرمجيات",
+      "target": "O software"
+    },
+    {
+      "id": "w4_114",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "قاعدة البيانات",
+      "target": "O banco de dados"
+    },
+    {
+      "id": "w4_115",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "لوحة المفاتيح",
+      "target": "O teclado"
+    },
+    {
+      "id": "w4_116",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "الطابعة",
+      "target": "A impressora"
+    },
+    {
+      "id": "w4_117",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "الموجه (راوتر)",
+      "target": "O roteador"
+    },
+    {
+      "id": "w4_118",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "السحابة",
+      "target": "A nuvem"
+    },
+    {
+      "id": "w4_119",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "الخوارزمية",
+      "target": "O algoritmo"
+    },
+    {
+      "id": "w4_120",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "work",
+      "sub": "technology_and_tools",
+      "ar": "الذكاء الاصطناعي",
+      "target": "A inteligência artificial"
+    },
+    {
+      "id": "10_4_101",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "التصوير الفوتوغرافي",
+      "target": "a fotografia"
+    },
+    {
+      "id": "10_4_102",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "الشطرنج",
+      "target": "o xadrez"
+    },
+    {
+      "id": "10_4_103",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "التنزه سيرًا",
+      "target": "o pedestrianismo"
+    },
+    {
+      "id": "10_4_104",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "الغوص",
+      "target": "o mergulho"
+    },
+    {
+      "id": "10_4_105",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "الرماية بالسهام",
+      "target": "o tiro com arco"
+    },
+    {
+      "id": "10_4_106",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "اليوجا",
+      "target": "a ioga"
+    },
+    {
+      "id": "10_4_107",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "الرسم الزيتي",
+      "target": "a pintura"
+    },
+    {
+      "id": "10_4_108",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "النحت",
+      "target": "a escultura"
+    },
+    {
+      "id": "10_4_109",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "البستنة",
+      "target": "a jardinagem"
+    },
+    {
+      "id": "10_4_110",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "life",
+      "sub": "hobbies_and_sports",
+      "ar": "الفنون القتالية",
+      "target": "as artes marciais"
+    },
+    {
+      "id": "10_4_111",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "الفرضية",
+      "target": "a hipótese"
+    },
+    {
+      "id": "10_4_112",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "النظرية",
+      "target": "a teoria"
+    },
+    {
+      "id": "10_4_113",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "التحليل",
+      "target": "a análise"
+    },
+    {
+      "id": "10_4_114",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "التركيب",
+      "target": "a síntese"
+    },
+    {
+      "id": "10_4_115",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "المنطق",
+      "target": "a lógica"
+    },
+    {
+      "id": "10_4_116",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "الفلسفة",
+      "target": "a filosofia"
+    },
+    {
+      "id": "10_4_117",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "الأخلاقيات",
+      "target": "a ética"
+    },
+    {
+      "id": "10_4_118",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "المنهجية",
+      "target": "a metodologia"
+    },
+    {
+      "id": "10_4_119",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "البحث العلمي",
+      "target": "a pesquisa"
+    },
+    {
+      "id": "10_4_120",
+      "lvl": "4",
+      "pos": "noun",
+      "main": "study",
+      "sub": "abstract_and_academic",
+      "ar": "الإحصاء",
+      "target": "a estatística"
+    }
+  ]
+}
