@@ -1,7 +1,7 @@
 {
   "lang": "sv",
-  "generated_at_utc": "2026-11-29T13:12:04Z",
-  "count": 768,
+  "generated_at_utc": "2026-11-29T13:13:59Z",
+  "count": 782,
   "items": [
     {
       "id": "sv_0051",
@@ -6914,6 +6914,132 @@
       "sub": "career_and_travel",
       "ar": "جواز سفر",
       "target": "pass"
+    },
+    {
+      "id": "sv-adv-tech-01",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية البيانات الشخصية",
+      "target": "skydd av personuppgifter"
+    },
+    {
+      "id": "sv-adv-tech-02",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الذكاء الاصطناعي",
+      "target": "artificiell intelligens"
+    },
+    {
+      "id": "sv-adv-tech-03",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التغير المناخي",
+      "target": "klimatförändring"
+    },
+    {
+      "id": "sv-adv-tech-04",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الطاقة المتجددة",
+      "target": "förnybar energi"
+    },
+    {
+      "id": "sv-adv-tech-05",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "وسائل التواصل الاجتماعي",
+      "target": "sociala medier"
+    },
+    {
+      "id": "sv-adv-tech-06",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الأمن السيبراني",
+      "target": "cybersäkerhet"
+    },
+    {
+      "id": "sv-adv-tech-07",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التلوث البيئي",
+      "target": "miljöförstöring"
+    },
+    {
+      "id": "sv-adv-tech-08",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "العدالة الاجتماعية",
+      "target": "social rättvisa"
+    },
+    {
+      "id": "sv-adv-tech-09",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التطوير التكنولوجي",
+      "target": "teknologisk utveckling"
+    },
+    {
+      "id": "sv-adv-tech-10",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الفجوة الرقمية",
+      "target": "digital klyfta"
+    },
+    {
+      "id": "sv-adv-tech-11",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "العمل عن بعد",
+      "target": "distansarbete"
+    },
+    {
+      "id": "sv-adv-tech-12",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الرأي العام",
+      "target": "allmän opinion"
+    },
+    {
+      "id": "sv-adv-tech-13",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التنمية المستدامة",
+      "target": "hållbar utveckling"
+    },
+    {
+      "id": "sv-adv-tech-14",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التأثير الاجتماعي",
+      "target": "social påverkan"
     }
   ]
 }
