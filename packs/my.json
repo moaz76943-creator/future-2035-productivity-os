@@ -1,7 +1,7 @@
 {
   "lang": "my",
-  "generated_at_utc": "2026-11-29T08:17:31Z",
-  "count": 375,
+  "generated_at_utc": "2026-11-29T08:18:53Z",
+  "count": 381,
   "items": [
     {
       "id": "my_0001",
@@ -3377,6 +3377,60 @@
       "sub": "actions_and_movement",
       "ar": "يقفز",
       "target": "ခုန်သည်"
+    },
+    {
+      "id": "my_01",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "أرز",
+      "target": "ဆန်"
+    },
+    {
+      "id": "my_02",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "ماء",
+      "target": "ရေ"
+    },
+    {
+      "id": "my_03",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "لحم",
+      "target": "အသား"
+    },
+    {
+      "id": "my_04",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "بيضة",
+      "target": "ကြက်ဥ"
+    },
+    {
+      "id": "my_05",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "زيت",
+      "target": "ဆီ"
+    },
+    {
+      "id": "my_06",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سمك",
+      "target": "ငါး"
     }
   ]
 }

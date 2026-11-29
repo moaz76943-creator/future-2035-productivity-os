@@ -1,7 +1,7 @@
 {
   "lang": "mn",
-  "generated_at_utc": "2026-11-29T08:17:31Z",
-  "count": 703,
+  "generated_at_utc": "2026-11-29T08:18:53Z",
+  "count": 705,
   "items": [
     {
       "id": "mn_0001",
@@ -6329,6 +6329,24 @@
       "sub": "actions_and_movement",
       "ar": "يقفز",
       "target": "үсрэх"
+    },
+    {
+      "id": "mn_01",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "لحم",
+      "target": "Мах"
+    },
+    {
+      "id": "mn_05",
+      "lvl": "A2",
+      "pos": "word",
+      "main": "daily_life",
+      "sub": "food_and_shopping",
+      "ar": "سكر",
+      "target": "Элсэн чихэр"
     }
   ]
 }
