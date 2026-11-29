@@ -1,7 +1,7 @@
 {
   "lang": "da",
-  "generated_at_utc": "2026-11-29T12:59:23Z",
-  "count": 718,
+  "generated_at_utc": "2026-11-29T13:01:40Z",
+  "count": 725,
   "items": [
     {
       "id": "da_0129",
@@ -6464,6 +6464,69 @@
       "sub": "career_and_travel",
       "ar": "اجتماع",
       "target": "møde"
+    },
+    {
+      "id": "da_b2_001",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "حماية الخصوصية الرقمية",
+      "target": "beskyttelse af det digitale privatliv"
+    },
+    {
+      "id": "da_b2_002",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير وسائل التواصل الاجتماعي على المجتمع",
+      "target": "sociale mediers indflydelse på samfundet"
+    },
+    {
+      "id": "da_b2_003",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الاستخدام الأخلاقي للذكاء الاصطناعي",
+      "target": "etisk brug af kunstig intelligens"
+    },
+    {
+      "id": "da_b2_004",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تسريع التحول الرقمي",
+      "target": "fremskyndelse af den digitale transformation"
+    },
+    {
+      "id": "da_b2_005",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "التعامل مع تهديدات الأمن السيبراني",
+      "target": "håndtering af cybersikkerhedstrusler"
+    },
+    {
+      "id": "da_b2_006",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "الانتقال إلى الطاقة المتجددة",
+      "target": "overgang til vedvarende energi"
+    },
+    {
+      "id": "da_b2_007",
+      "lvl": "B2",
+      "pos": "phrase",
+      "main": "advanced_topics",
+      "sub": "society_and_tech",
+      "ar": "تأثير الأتمتة على العمل",
+      "target": "automatiseringens indvirkning på arbejdet"
     }
   ]
 }
