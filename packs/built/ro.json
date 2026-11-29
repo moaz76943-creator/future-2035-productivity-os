@@ -1,7 +1,7 @@
 {
   "lang": "ro",
-  "generated_at_utc": "2026-11-29T12:54:34Z",
-  "count": 187,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 194,
   "items": [
     {
       "id": "ro_0051",
@@ -1685,6 +1685,69 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "cameră"
+    },
+    {
+      "id": "ro_interview_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "interviu de angajare"
+    },
+    {
+      "id": "ro_resume_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "curriculum vitae"
+    },
+    {
+      "id": "ro_visa_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة دخول",
+      "target": "viză"
+    },
+    {
+      "id": "ro_passport_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جواز سفر",
+      "target": "pașaport"
+    },
+    {
+      "id": "ro_businesstrip_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "călătorie de afaceri"
+    },
+    {
+      "id": "ro_promotion_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية وظيفية",
+      "target": "promovare"
+    },
+    {
+      "id": "ro_contract_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "contract de muncă"
     }
   ]
 }

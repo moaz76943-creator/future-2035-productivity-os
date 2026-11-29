@@ -1,7 +1,7 @@
 {
   "lang": "pt-BR",
-  "generated_at_utc": "2026-11-29T12:54:34Z",
-  "count": 137,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 144,
   "items": [
     {
       "id": "02_t1_116",
@@ -1235,6 +1235,69 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "quarto"
+    },
+    {
+      "id": "ptbr_interview_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "entrevista de emprego"
+    },
+    {
+      "id": "ptbr_resume_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "currículo"
+    },
+    {
+      "id": "ptbr_visa_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة دخول",
+      "target": "visto"
+    },
+    {
+      "id": "ptbr_passport_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جواز سفر",
+      "target": "passaporte"
+    },
+    {
+      "id": "ptbr_businesstrip_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "viagem de negócios"
+    },
+    {
+      "id": "ptbr_promotion_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية وظيفية",
+      "target": "promoção"
+    },
+    {
+      "id": "ptbr_contract_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "contrato de trabalho"
     }
   ]
 }

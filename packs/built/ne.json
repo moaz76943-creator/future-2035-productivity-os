@@ -1,7 +1,7 @@
 {
   "lang": "ne",
-  "generated_at_utc": "2026-11-29T12:54:34Z",
-  "count": 722,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 728,
   "items": [
     {
       "id": "ne_0001",
@@ -6500,6 +6500,60 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "कोठा"
+    },
+    {
+      "id": "ne_interview_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "अन्तर्वार्ता"
+    },
+    {
+      "id": "ne_resume_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "बायोडाटा"
+    },
+    {
+      "id": "ne_visa_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة دخول",
+      "target": "भिसा"
+    },
+    {
+      "id": "ne_businesstrip_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "व्यावसायिक भ्रमण"
+    },
+    {
+      "id": "ne_promotion_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية وظيفية",
+      "target": "पदोन्नति"
+    },
+    {
+      "id": "ne_contract_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "सम्झौता"
     }
   ]
 }

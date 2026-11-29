@@ -1,7 +1,7 @@
 {
   "lang": "or",
-  "generated_at_utc": "2026-11-29T12:54:34Z",
-  "count": 27,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 33,
   "items": [
     {
       "id": "or_0001",
@@ -245,6 +245,60 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "କୋଠରୀ"
+    },
+    {
+      "id": "or_interview_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "ସାକ୍ଷାତକାର"
+    },
+    {
+      "id": "or_resume_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "ସିଭି"
+    },
+    {
+      "id": "or_visa_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة دخول",
+      "target": "ଭିସା"
+    },
+    {
+      "id": "or_businesstrip_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "ବ୍ୟବସାୟିକ ଯାତ୍ରା"
+    },
+    {
+      "id": "or_promotion_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية وظيفية",
+      "target": "ପଦୋନ୍ନତି"
+    },
+    {
+      "id": "or_contract_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "ଚୁକ୍ତିପତ୍ର"
     }
   ]
 }

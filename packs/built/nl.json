@@ -1,7 +1,7 @@
 {
   "lang": "nl",
-  "generated_at_utc": "2026-11-29T12:54:34Z",
-  "count": 779,
+  "generated_at_utc": "2026-11-29T12:56:32Z",
+  "count": 786,
   "items": [
     {
       "id": "nl_0001",
@@ -7013,6 +7013,69 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "kamer"
+    },
+    {
+      "id": "nl_interview_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "sollicitatiegesprek"
+    },
+    {
+      "id": "nl_resume_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "سيرة ذاتية",
+      "target": "cv"
+    },
+    {
+      "id": "nl_visa_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة دخول",
+      "target": "visum"
+    },
+    {
+      "id": "nl_passport_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جواز سفر",
+      "target": "paspoort"
+    },
+    {
+      "id": "nl_businesstrip_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "zakenreis"
+    },
+    {
+      "id": "nl_promotion_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية وظيفية",
+      "target": "promotie"
+    },
+    {
+      "id": "nl_contract_01",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "arbeidscontract"
     }
   ]
 }
