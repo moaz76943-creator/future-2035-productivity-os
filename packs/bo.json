@@ -1,7 +1,7 @@
 {
   "lang": "bo",
-  "generated_at_utc": "2026-11-29T08:21:47Z",
-  "count": 717,
+  "generated_at_utc": "2026-11-29T08:23:04Z",
+  "count": 723,
   "items": [
     {
       "id": "bo_0127",
@@ -6455,6 +6455,60 @@
       "sub": "home_and_city",
       "ar": "طاولة",
       "target": "ཅོག་ཙེ།"
+    },
+    {
+      "id": "350",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة",
+      "target": "དྲི་ལན་འདྲི་ཞིབ།"
+    },
+    {
+      "id": "351",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "གོ་གནས་འཕར་བ།"
+    },
+    {
+      "id": "352",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "راتب",
+      "target": "ཕོགས་ཐོབ།"
+    },
+    {
+      "id": "354",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "حجز",
+      "target": "སྔོན་མངགས།"
+    },
+    {
+      "id": "355",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "وجهة",
+      "target": "འགྲོ་ཡུལ།"
+    },
+    {
+      "id": "356",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "أمتعة",
+      "target": "ཅ་ལག"
     }
   ]
 }
