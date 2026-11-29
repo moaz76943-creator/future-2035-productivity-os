@@ -1,7 +1,7 @@
 {
   "lang": "ka",
-  "generated_at_utc": "2026-11-29T08:01:52Z",
-  "count": 708,
+  "generated_at_utc": "2026-11-29T08:03:14Z",
+  "count": 713,
   "items": [
     {
       "id": "ka_0129",
@@ -6374,6 +6374,51 @@
       "sub": "home_and_city",
       "ar": "غرفة",
       "target": "ოთახი"
+    },
+    {
+      "id": "66",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "مشى",
+      "target": "სიარული"
+    },
+    {
+      "id": "67",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "ركض",
+      "target": "სირბილი"
+    },
+    {
+      "id": "68",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "جلس",
+      "target": "ჯდომა"
+    },
+    {
+      "id": "69",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "وقف",
+      "target": "დგომა"
+    },
+    {
+      "id": "70",
+      "lvl": "A1",
+      "pos": "verb",
+      "main": "core_basics",
+      "sub": "actions_and_movement",
+      "ar": "قفز",
+      "target": "ხტომა"
     }
   ]
 }
