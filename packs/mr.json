@@ -1,7 +1,7 @@
 {
   "lang": "mr",
-  "generated_at_utc": "2026-11-29T12:52:45Z",
-  "count": 448,
+  "generated_at_utc": "2026-11-29T12:54:34Z",
+  "count": 455,
   "items": [
     {
       "id": "mr_0001",
@@ -4034,6 +4034,69 @@
       "sub": "food_and_shopping",
       "ar": "خضروات",
       "target": "भाज्या"
+    },
+    {
+      "id": "mr_b1_001",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة سفر",
+      "target": "व्हिसा"
+    },
+    {
+      "id": "mr_b1_002",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "جواز سفر",
+      "target": "पारपत्र"
+    },
+    {
+      "id": "mr_b1_003",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة عمل",
+      "target": "अनुभव"
+    },
+    {
+      "id": "mr_b1_004",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "मुलाखत"
+    },
+    {
+      "id": "mr_b1_005",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "करार"
+    },
+    {
+      "id": "mr_b1_006",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "पदोन्नती"
+    },
+    {
+      "id": "mr_b1_007",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "व्यावसायिक प्रवास"
     }
   ]
 }

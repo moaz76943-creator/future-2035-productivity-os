@@ -1,7 +1,7 @@
 {
   "lang": "nb",
-  "generated_at_utc": "2026-11-29T12:52:45Z",
-  "count": 718,
+  "generated_at_utc": "2026-11-29T12:54:34Z",
+  "count": 724,
   "items": [
     {
       "id": "nb_0571",
@@ -6464,6 +6464,60 @@
       "sub": "food_and_shopping",
       "ar": "طعام",
       "target": "Mat"
+    },
+    {
+      "id": "nb_b1_001",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "تأشيرة سفر",
+      "target": "visum"
+    },
+    {
+      "id": "nb_b1_003",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "خبرة عمل",
+      "target": "erfaring"
+    },
+    {
+      "id": "nb_b1_004",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "مقابلة عمل",
+      "target": "jobbintervju"
+    },
+    {
+      "id": "nb_b1_005",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "عقد عمل",
+      "target": "kontrakt"
+    },
+    {
+      "id": "nb_b1_006",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "ترقية",
+      "target": "forfremmelse"
+    },
+    {
+      "id": "nb_b1_007",
+      "lvl": "B1",
+      "pos": "word",
+      "main": "study_and_work",
+      "sub": "career_and_travel",
+      "ar": "رحلة عمل",
+      "target": "tjenestereise"
     }
   ]
 }
