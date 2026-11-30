@@ -75,8 +75,10 @@ jobs:
           FUTURE_UPLOAD_KEY_ALIAS: ${{ secrets.FUTURE_UPLOAD_KEY_ALIAS }}
           FUTURE_UPLOAD_KEY_PASSWORD: ${{ secrets.FUTURE_UPLOAD_KEY_PASSWORD }}
         run: |
-          flutter build apk --release
-          flutter build appbundle --release
+          AUTO_BUILD=$((41402 + ${{ github.run_number }}))
+          echo "Using build-number=$AUTO_BUILD"
+          flutter build apk --release --build-number=$AUTO_BUILD
+          flutter build appbundle --release --build-number=$AUTO_BUILD
 
       - name: Verify signature, package and version
         env:
