@@ -2,8 +2,6 @@
     xmlns:tools="http://schemas.android.com/tools">
     <!-- Network is used only by the optional, user-configured HTTPS assistant.
          The app remains local-first and asks for consent before sending note text. -->
-        <uses-permission
-        tools:node="remove" />
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
@@ -33,7 +31,6 @@
          to alarm-clock and calendar apps. If exact focus alerts on Android 13+
          become a requirement, drop maxSdkVersion and let the user grant
          "Alarms & reminders" in system settings (requestExactAlarms()). -->
-    <uses-permission
         android:name="android.permission.SCHEDULE_EXACT_ALARM"
         android:maxSdkVersion="32" />
     <application

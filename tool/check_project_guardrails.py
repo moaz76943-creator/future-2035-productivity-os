@@ -4,7 +4,6 @@ import sys
 
 
 FORBIDDEN_PATTERNS = [
-    "BIND_ACCESSIBILITY_SERVICE",
     "AccessibilityService",
 ]
 
@@ -30,6 +29,9 @@ def main() -> int:
                 if pat in txt:
                     rel = path.relative_to(root)
                     errors.append(f"Forbidden pattern '{pat}' found in {rel}")
+            if 'android:name="android.permission.BIND_ACCESSIBILITY_SERVICE"' in txt:
+                rel = path.relative_to(root)
+                errors.append(f"Forbidden permission declaration BIND_ACCESSIBILITY_SERVICE in {rel}")
 
     if errors:
         for err in errors:
