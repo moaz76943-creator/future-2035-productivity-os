@@ -51,7 +51,7 @@ jobs:
       - name: Generate localizations
         run: |
           flutter gen-l10n
-          python3 tool/check_custom_l10n.py
+          python3 tool/gen_l10n_custom.py && python3 tool/check_custom_l10n.py
 
       - name: Analyze
         run: flutter analyze
@@ -116,7 +116,7 @@ jobs:
       - name: Generate localizations
         run: |
           flutter gen-l10n
-          python3 tool/check_custom_l10n.py
+          python3 tool/gen_l10n_custom.py && python3 tool/check_custom_l10n.py
 
       # One QA signing key across CI runs, so a newer QA build installs over the
       # previous one (a fresh runner key forces uninstalling and losing data).
