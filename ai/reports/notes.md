@@ -1,1 +1,2 @@
 - 11-30 02:04 task lib/core/design_system/components/states.dart: patch did not apply: error: patch failed: lib/core/design_sy; EmptyState uses hardcoded pixel sizes (72.0/112.0) instead of token-based sizing
+- 11-30 02:39 task lib/core/design_system/components/states.dart: patch did not apply: error: patch failed: lib/core/design_sy; EmptyState uses hardcoded pixel sizes (72.0/112.0) for the illustration container instead of Space tokens
