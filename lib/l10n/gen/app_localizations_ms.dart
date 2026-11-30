@@ -937,8 +937,7 @@ class AppLocalizationsMs extends AppLocalizations {
   String get noteTitleHint => 'Tajuk';
 
   @override
-  String get noteBodyHint =>
-      'Mula menulis…';
+  String get noteBodyHint => 'Mula menulis…';
 
   @override
   String get noteFavorite => 'Kegemaran';
@@ -3031,9 +3030,6 @@ class AppLocalizationsMs extends AppLocalizations {
   String get cardFieldExplanation => 'Penjelasan';
 
   @override
-  String get cardFieldPronunciation => 'Sebutan';
-
-  @override
   String get cardFieldNotes => 'Nota tambahan';
 
   @override
@@ -4863,11 +4859,6 @@ class AppLocalizationsMs extends AppLocalizations {
   String get focusFlowBreakStart => 'Mula rehat';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Mula sekarang dan anda selesaikan semuanya menjelang $time';
-  }
-
-  @override
   String get focusCalmPacing => 'Rentak tenang';
 
   @override
@@ -4890,169 +4881,12 @@ class AppLocalizationsMs extends AppLocalizations {
       'Dalam mod mengasyikkan: telangkup untuk mula, angkat untuk jeda';
 
   @override
-  String get guardTitle => 'Pengawal gangguan';
-
-  @override
-  String get guardSubtitle => 'Jeda apl yang mengganggu semasa anda fokus';
-
-  @override
-  String get guardSwitch => 'Jeda apl yang mengganggu';
-
-  @override
-  String get guardSwitchHint => 'Semasa sesi fokus dan waktu Pengawal Masa anda';
-
-  @override
-  String get guardNeedsAccess => 'Perlukan suis kebolehcapaian: ketik untuk menghidupkannya';
-
-  @override
-  String get guardDisclosureTitle => 'Cara pengawal berfungsi';
-
-  @override
-  String get guardDisclosureBody =>
-      'Untuk menjeda apl yang anda pilih, Deep Focus menggunakan perkhidmatan kebolehcapaian Android untuk melihat apl mana yang dibuka. Dengan “Tutup Shorts dan Reels” dihidupkan, ia juga menyemak sama ada pemain video pendek ada pada skrin.\n\nIa tidak membaca sebarang teks, tidak menyimpan apa-apa yang dilihatnya dan tidak menghantar apa-apa ke mana-mana: semuanya kekal pada telefon anda. Anda boleh mematikannya bila-bila masa dalam tetapan Kebolehcapaian.';
-
-  @override
-  String get guardAgree => 'Setuju dan buka tetapan';
-
-  @override
-  String get guardModeGentle => 'Lembut';
-
-  @override
-  String get guardModeStrict => 'Tegas';
-
-  @override
-  String get guardGentleHint => 'Jeda bernafas 5 saat, kemudian anda memilih';
-
-  @override
-  String get guardStrictHint => 'Apl yang dipilih kekal ditutup sehingga masa fokus tamat';
-
-  @override
-  String get guardApps => 'Apl untuk dijeda';
-
-  @override
-  String get guardAppsAllowed => 'Apl yang dibenarkan';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count apl',
-      zero: 'Belum ada yang dipilih',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Benarkan apl yang dipilih sahaja';
-
-  @override
-  String get guardAllowlistHint =>
-      'Semua apl lain dijeda; panggilan, tetapan dan papan kekunci sentiasa berfungsi';
-
-  @override
-  String get guardShorts => 'Tutup Shorts dan Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Bila-bila masa pengawal dihidupkan. Usaha terbaik: apl ini kerap berubah';
-
-  @override
-  String get guardSchedule => 'Pengawal Masa';
-
-  @override
-  String get guardScheduleHint =>
-      'Turut mengawal pada hari dan waktu yang ditetapkan, seperti sekolah atau kerja';
-
-  @override
-  String get guardFrom => 'Dari';
-
-  @override
-  String get guardTo => 'Hingga';
-
-  @override
-  String get guardSearchApps => 'Cari apl';
-
-  @override
-  String get guardNoApps => 'Tiada apl ditemui';
-
-  @override
-  String get guardPrivacy =>
-      'Berfungsi pada telefon anda sahaja: pengawal melihat apl mana yang dibuka, tidak sekali-kali kandungannya, dan tidak menghantar apa-apa.';
-
-  @override
-  String get guardBreathe => 'Tarik nafas… dan hembus';
-
-  @override
-  String get guardQuestion => 'Adakah anda perlukan apl ini sekarang?';
-
-  @override
-  String get guardBackToFocus => 'Kembali fokus';
-
-  @override
-  String get guardOpenFive => 'Buka selama 5 minit';
-
-  @override
-  String get guardStrictBody => 'Apl ini dijeda sehingga masa fokus anda tamat.';
-
-  @override
-  String get guardShortsClosed => 'Video pendek ditutup semasa pengawal dihidupkan';
-
-  @override
-  String get faqGuardQ => 'Bagaimana saya menghentikan apl yang mengganggu semasa fokus?';
-
-  @override
-  String get faqGuardA =>
-      'Buka Fokus → tetapan pemasa → Pengawal gangguan. Pilih apl, kemudian Lembut (nafas 5 saat dan soalan “Adakah anda perlukan apl ini sekarang?”) atau Tegas (ia kekal ditutup). Ia berfungsi semasa sesi fokus dan, dengan Pengawal Masa, pada hari dan waktu yang anda tetapkan. “Benarkan apl yang dipilih sahaja” menjeda semua yang lain; panggilan, tetapan dan papan kekunci sentiasa berfungsi. Android meminta anda sekali untuk menghidupkan pengawal dalam tetapan Kebolehcapaian. Ia hanya melihat apl mana yang dibuka dan tidak menghantar apa-apa.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Dialihkan ke $name';
   }
 
   @override
   String get notesDragHint => 'Tahan nota dan seret ke buku nota';
-
-  @override
-  String get guardReviewCards => 'Ulang kaji kad sebaliknya';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count kad sedang menunggu anda',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Kecemasan: tahan 10 saat';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Terus tahan… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Minggu ini';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count jeda');
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'kembali fokus $count kali',
-      one: 'kembali fokus sekali',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Namakan semula perkataan';

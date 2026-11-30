@@ -993,8 +993,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get noteTitleHint => 'Nosaukums';
 
   @override
-  String get noteBodyHint =>
-      'Sāciet rakstīt…';
+  String get noteBodyHint => 'Sāciet rakstīt…';
 
   @override
   String get noteFavorite => 'Pievienot izlasei';
@@ -3172,9 +3171,6 @@ class AppLocalizationsLv extends AppLocalizations {
   String get cardFieldExplanation => 'Skaidrojums';
 
   @override
-  String get cardFieldPronunciation => 'Izruna';
-
-  @override
   String get cardFieldNotes => 'Papildu piezīmes';
 
   @override
@@ -5019,11 +5015,6 @@ class AppLocalizationsLv extends AppLocalizations {
   String get focusFlowBreakStart => 'Sākt pauzi';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Sāciet tagad, un visu pabeigsiet līdz $time';
-  }
-
-  @override
   String get focusCalmPacing => 'Mierīgs temps';
 
   @override
@@ -5045,179 +5036,12 @@ class AppLocalizationsLv extends AppLocalizations {
   String get focusFlipToFocusHint => 'Iegremdēšanās režīmā: ar ekrānu uz leju sāk, paceļot pauzē';
 
   @override
-  String get guardTitle => 'Aizsardzība pret traucēkļiem';
-
-  @override
-  String get guardSubtitle => 'Pauzējiet traucējošas lietotnes, kamēr fokusējaties';
-
-  @override
-  String get guardSwitch => 'Pauzēt traucējošas lietotnes';
-
-  @override
-  String get guardSwitchHint => 'Fokusa sesiju un Laika aizsardzības stundu laikā';
-
-  @override
-  String get guardNeedsAccess => 'Nepieciešams pieejamības slēdzis: pieskarieties, lai to ieslēgtu';
-
-  @override
-  String get guardDisclosureTitle => 'Kā darbojas aizsardzība';
-
-  @override
-  String get guardDisclosureBody =>
-      'Lai pauzētu jūsu izvēlētās lietotnes, Deep Focus izmanto Android pieejamības pakalpojumu, lai redzētu, kura lietotne ir atvērta. Ja ir ieslēgts “Aizvērt Shorts un Reels”, tas arī pārbauda, vai ekrānā ir īso video atskaņotājs.\n\nTas nelasa nekādu tekstu, nesaglabā neko no redzētā un neko nekur nesūta: viss paliek jūsu tālrunī. Jebkurā laikā varat to izslēgt pieejamības iestatījumos.';
-
-  @override
-  String get guardAgree => 'Piekrist un atvērt iestatījumus';
-
-  @override
-  String get guardModeGentle => 'Maigs';
-
-  @override
-  String get guardModeStrict => 'Stingrs';
-
-  @override
-  String get guardGentleHint => '5 sekunžu elpošanas pauze, pēc tam izvēlaties jūs';
-
-  @override
-  String get guardStrictHint => 'Izvēlētās lietotnes paliek aizvērtas līdz fokusa laika beigām';
-
-  @override
-  String get guardApps => 'Pauzējamās lietotnes';
-
-  @override
-  String get guardAppsAllowed => 'Atļautās lietotnes';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count lietotnes',
-      one: '$count lietotne',
-      zero: 'Izvēlētas $count lietotnes',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Atļaut tikai izvēlētās lietotnes';
-
-  @override
-  String get guardAllowlistHint =>
-      'Visas pārējās lietotnes tiek pauzētas; zvani, iestatījumi un tastatūra vienmēr darbojas';
-
-  @override
-  String get guardShorts => 'Aizvērt Shorts un Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Vienmēr, kad aizsardzība ir ieslēgta. Bez garantijām: šīs lietotnes bieži mainās';
-
-  @override
-  String get guardSchedule => 'Laika aizsardzība';
-
-  @override
-  String get guardScheduleHint =>
-      'Aizsargāt arī noteiktās dienās un stundās, piemēram, skolā vai darbā';
-
-  @override
-  String get guardFrom => 'No';
-
-  @override
-  String get guardTo => 'Līdz';
-
-  @override
-  String get guardSearchApps => 'Meklēt lietotnes';
-
-  @override
-  String get guardNoApps => 'Nav atrasta neviena lietotne';
-
-  @override
-  String get guardPrivacy =>
-      'Darbojas tikai jūsu tālrunī: aizsardzība redz, kura lietotne ir atvērta, bet nekad ne to, kas tajā ir, un neko nesūta.';
-
-  @override
-  String get guardBreathe => 'Ieelpojiet… un izelpojiet';
-
-  @override
-  String get guardQuestion => 'Vai jums šī lietotne vajadzīga tagad?';
-
-  @override
-  String get guardBackToFocus => 'Atpakaļ pie fokusa';
-
-  @override
-  String get guardOpenFive => 'Atvērt uz 5 minūtēm';
-
-  @override
-  String get guardStrictBody => 'Šī lietotne ir pauzēta līdz jūsu fokusa laika beigām.';
-
-  @override
-  String get guardShortsClosed => 'Kamēr aizsardzība ir ieslēgta, īsie video tiek aizvērti';
-
-  @override
-  String get faqGuardQ => 'Kā apturēt traucējošas lietotnes fokusa laikā?';
-
-  @override
-  String get faqGuardA =>
-      'Atveriet Fokuss → taimera iestatījumi → Aizsardzība pret traucēkļiem. Izvēlieties lietotnes, tad Maigs (5 sekunžu elpa un jautājums “Vai jums šī lietotne vajadzīga tagad?”) vai Stingrs (tās paliek aizvērtas). Tā darbojas fokusa sesiju laikā un ar Laika aizsardzību jūsu iestatītajās dienās un stundās. “Atļaut tikai izvēlētās lietotnes” pauzē visu pārējo; zvani, iestatījumi un tastatūra vienmēr darbojas. Android vienreiz lūgs ieslēgt aizsardzību pieejamības iestatījumos. Tā redz tikai to, kura lietotne ir atvērta, un neko nesūta.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Pārvietots uz “$name”';
   }
 
   @override
   String get notesDragHint => 'Turiet piezīmi un velciet to uz kladi';
-
-  @override
-  String get guardReviewCards => 'Labāk atkārtot kartītes';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Jūs gaida $count kartītes',
-      one: 'Jūs gaida $count kartīte',
-      zero: 'Jūs gaida $count kartītes',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Ārkārtas gadījumā: turiet 10 sekundes';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Turpiniet turēt… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Šonedēļ';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count pauzes',
-      one: '$count pauze',
-      zero: '$count pauzes',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'atgriešanās pie fokusa $count reizes',
-      one: 'atgriešanās pie fokusa $count reizi',
-      zero: 'atgriešanās pie fokusa $count reizes',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Pārdēvēt vārdus';

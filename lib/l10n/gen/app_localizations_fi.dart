@@ -973,8 +973,7 @@ class AppLocalizationsFi extends AppLocalizations {
   String get noteTitleHint => 'Otsikko';
 
   @override
-  String get noteBodyHint =>
-      'Aloita kirjoittaminen…';
+  String get noteBodyHint => 'Aloita kirjoittaminen…';
 
   @override
   String get noteFavorite => 'Suosikki';
@@ -3133,9 +3132,6 @@ class AppLocalizationsFi extends AppLocalizations {
   String get cardFieldExplanation => 'Selitys';
 
   @override
-  String get cardFieldPronunciation => 'Ääntämys';
-
-  @override
   String get cardFieldNotes => 'Lisähuomiot';
 
   @override
@@ -4977,11 +4973,6 @@ class AppLocalizationsFi extends AppLocalizations {
   String get focusFlowBreakStart => 'Aloita tauko';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Aloita nyt, niin saat kaiken valmiiksi klo $time mennessä';
-  }
-
-  @override
   String get focusCalmPacing => 'Rauhallinen tahti';
 
   @override
@@ -5004,176 +4995,12 @@ class AppLocalizationsFi extends AppLocalizations {
       'Uppoutumistilassa: näyttö alaspäin aloittaa, puhelimen nostaminen keskeyttää';
 
   @override
-  String get guardTitle => 'Häiriösuoja';
-
-  @override
-  String get guardSubtitle => 'Keskeytä häiritsevät sovellukset, kun keskityt';
-
-  @override
-  String get guardSwitch => 'Keskeytä häiritsevät sovellukset';
-
-  @override
-  String get guardSwitchHint => 'Keskitysistuntojen ja Aikasuoja-tuntiesi aikana';
-
-  @override
-  String get guardNeedsAccess => 'Vaatii saavutettavuuskytkimen: ota se käyttöön napauttamalla';
-
-  @override
-  String get guardDisclosureTitle => 'Miten suoja toimii';
-
-  @override
-  String get guardDisclosureBody =>
-      'Keskeyttääkseen valitsemasi sovellukset Deep Focus käyttää Androidin saavutettavuuspalvelua nähdäkseen, mikä sovellus on auki. Kun ”Sulje Shorts ja Reels” on päällä, se tarkistaa myös, onko näytöllä lyhytvideoiden soitin.\n\nSe ei lue tekstiä, ei tallenna mitään näkemäänsä eikä lähetä mitään minnekään: kaikki pysyy puhelimessasi. Voit poistaa sen käytöstä milloin tahansa saavutettavuusasetuksista.';
-
-  @override
-  String get guardAgree => 'Hyväksy ja avaa asetukset';
-
-  @override
-  String get guardModeGentle => 'Lempeä';
-
-  @override
-  String get guardModeStrict => 'Tiukka';
-
-  @override
-  String get guardGentleHint => '5 sekunnin hengitystauko, sitten valitset itse';
-
-  @override
-  String get guardStrictHint => 'Valitut sovellukset pysyvät suljettuina keskitysajan loppuun';
-
-  @override
-  String get guardApps => 'Keskeytettävät sovellukset';
-
-  @override
-  String get guardAppsAllowed => 'Sallitut sovellukset';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count sovellusta',
-      one: '1 sovellus',
-      zero: 'Ei vielä valittuja',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Salli vain valitut sovellukset';
-
-  @override
-  String get guardAllowlistHint =>
-      'Kaikki muut sovellukset keskeytetään; puhelut, asetukset ja näppäimistö toimivat aina';
-
-  @override
-  String get guardShorts => 'Sulje Shorts ja Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Aina kun suoja on päällä. Parhaan mukaan: nämä sovellukset muuttuvat usein';
-
-  @override
-  String get guardSchedule => 'Aikasuoja';
-
-  @override
-  String get guardScheduleHint =>
-      'Suojaa myös valittuina päivinä ja tunteina, kuten koulussa tai töissä';
-
-  @override
-  String get guardFrom => 'Alkaen';
-
-  @override
-  String get guardTo => 'Asti';
-
-  @override
-  String get guardSearchApps => 'Hae sovelluksia';
-
-  @override
-  String get guardNoApps => 'Sovelluksia ei löytynyt';
-
-  @override
-  String get guardPrivacy =>
-      'Toimii vain puhelimessasi: suoja näkee, mikä sovellus on auki, ei koskaan sen sisältöä, eikä lähetä mitään.';
-
-  @override
-  String get guardBreathe => 'Hengitä sisään… ja ulos';
-
-  @override
-  String get guardQuestion => 'Tarvitsetko tätä sovellusta nyt?';
-
-  @override
-  String get guardBackToFocus => 'Takaisin keskittymään';
-
-  @override
-  String get guardOpenFive => 'Avaa 5 minuutiksi';
-
-  @override
-  String get guardStrictBody => 'Tämä sovellus on keskeytetty keskitysaikasi loppuun.';
-
-  @override
-  String get guardShortsClosed => 'Lyhytvideot suljetaan, kun suoja on päällä';
-
-  @override
-  String get faqGuardQ => 'Miten estän häiritsevät sovellukset keskittyessäni?';
-
-  @override
-  String get faqGuardA =>
-      'Avaa Keskitys → ajastimen asetukset → Häiriösuoja. Valitse sovellukset ja sitten Lempeä (5 sekunnin hengitys ja kysymys ”Tarvitsetko tätä sovellusta nyt?”) tai Tiukka (ne pysyvät suljettuina). Se toimii keskitysistuntojen aikana ja Aikasuojan kanssa asettaminasi päivinä ja tunteina. ”Salli vain valitut sovellukset” keskeyttää kaiken muun; puhelut, asetukset ja näppäimistö toimivat aina. Android pyytää kerran ottamaan suojan käyttöön saavutettavuusasetuksista. Se näkee vain, mikä sovellus on auki, eikä lähetä mitään.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Siirretty: $name';
   }
 
   @override
   String get notesDragHint => 'Pidä muistiinpanoa painettuna ja vedä se muistikirjaan';
-
-  @override
-  String get guardReviewCards => 'Kertaa kortteja sen sijaan';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count korttia odottaa sinua',
-      one: '1 kortti odottaa sinua',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Hätätilanne: pidä painettuna 10 sekuntia';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Pidä painettuna… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Tällä viikolla';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count keskeytystä',
-      one: '1 keskeytys',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'takaisin keskittymään $count kertaa',
-      one: 'takaisin keskittymään kerran',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Nimeä sanoja uudelleen';

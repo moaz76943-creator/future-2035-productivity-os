@@ -2947,9 +2947,6 @@ class AppLocalizationsKo extends AppLocalizations {
   String get cardFieldExplanation => '설명';
 
   @override
-  String get cardFieldPronunciation => '발음';
-
-  @override
   String get cardFieldNotes => '추가 메모';
 
   @override
@@ -4729,11 +4726,6 @@ class AppLocalizationsKo extends AppLocalizations {
   String get focusFlowBreakStart => '휴식 시작';
 
   @override
-  String tasksFinishAt(String time) {
-    return '지금 시작하면 $time에 모두 끝나요';
-  }
-
-  @override
   String get focusCalmPacing => '차분한 속도';
 
   @override
@@ -4755,156 +4747,12 @@ class AppLocalizationsKo extends AppLocalizations {
   String get focusFlipToFocusHint => '몰입 모드에서 뒤집으면 시작, 들어 올리면 일시정지';
 
   @override
-  String get guardTitle => '방해 앱 차단';
-
-  @override
-  String get guardSubtitle => '집중하는 동안 방해되는 앱 일시정지';
-
-  @override
-  String get guardSwitch => '방해되는 앱 일시정지';
-
-  @override
-  String get guardSwitchHint => '집중 세션 중과 시간 차단 시간대에';
-
-  @override
-  String get guardNeedsAccess => '접근성 스위치가 필요합니다. 탭해서 켜세요';
-
-  @override
-  String get guardDisclosureTitle => '차단 기능 작동 방식';
-
-  @override
-  String get guardDisclosureBody =>
-      '선택한 앱을 일시정지하기 위해 Deep Focus는 Android 접근성 서비스를 사용해 어떤 앱이 열려 있는지 확인합니다. ‘쇼츠와 릴스 닫기’가 켜져 있으면 화면에 짧은 동영상 플레이어가 있는지도 확인합니다.\n\n텍스트를 읽지 않고, 본 내용을 저장하지 않으며, 어디에도 보내지 않습니다. 모든 것은 휴대폰에 남습니다. 접근성 설정에서 언제든 끌 수 있어요.';
-
-  @override
-  String get guardAgree => '동의하고 설정 열기';
-
-  @override
-  String get guardModeGentle => '부드럽게';
-
-  @override
-  String get guardModeStrict => '엄격하게';
-
-  @override
-  String get guardGentleHint => '5초 동안 숨을 고른 뒤 직접 선택';
-
-  @override
-  String get guardStrictHint => '선택한 앱은 집중 시간이 끝날 때까지 닫혀 있어요';
-
-  @override
-  String get guardApps => '일시정지할 앱';
-
-  @override
-  String get guardAppsAllowed => '허용된 앱';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '앱 $count개',
-      zero: '아직 선택 안 함',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => '선택한 앱만 허용';
-
-  @override
-  String get guardAllowlistHint => '다른 모든 앱은 일시정지됩니다. 전화, 설정, 키보드는 항상 작동해요';
-
-  @override
-  String get guardShorts => '쇼츠와 릴스 닫기';
-
-  @override
-  String get guardShortsHint => '차단 기능이 켜져 있을 때 항상. 최선을 다하지만 이 앱들은 자주 바뀝니다';
-
-  @override
-  String get guardSchedule => '시간 차단';
-
-  @override
-  String get guardScheduleHint => '학교나 직장처럼 정한 요일과 시간에도 차단';
-
-  @override
-  String get guardFrom => '시작';
-
-  @override
-  String get guardTo => '종료';
-
-  @override
-  String get guardSearchApps => '앱 검색';
-
-  @override
-  String get guardNoApps => '앱을 찾을 수 없어요';
-
-  @override
-  String get guardPrivacy => '휴대폰에서만 작동합니다. 어떤 앱이 열려 있는지만 보고, 앱 내용은 절대 보지 않으며, 아무것도 보내지 않아요.';
-
-  @override
-  String get guardBreathe => '들이쉬고… 내쉬세요';
-
-  @override
-  String get guardQuestion => '지금 이 앱이 꼭 필요한가요?';
-
-  @override
-  String get guardBackToFocus => '집중으로 돌아가기';
-
-  @override
-  String get guardOpenFive => '5분 동안 열기';
-
-  @override
-  String get guardStrictBody => '집중 시간이 끝날 때까지 이 앱은 일시정지됩니다.';
-
-  @override
-  String get guardShortsClosed => '차단 기능이 켜져 있는 동안 짧은 동영상이 닫혀요';
-
-  @override
-  String get faqGuardQ => '집중할 때 방해되는 앱을 어떻게 막나요?';
-
-  @override
-  String get faqGuardA =>
-      '집중 → 타이머 설정 → 방해 앱 차단을 여세요. 앱을 고른 뒤 부드럽게(5초 호흡과 ‘지금 이 앱이 꼭 필요한가요?’라는 질문) 또는 엄격하게(계속 닫혀 있음)를 선택하세요. 집중 세션 중, 그리고 시간 차단으로 정한 요일과 시간에 작동합니다. ‘선택한 앱만 허용’은 나머지를 모두 일시정지하며, 전화, 설정, 키보드는 항상 작동합니다. Android에서 접근성 설정으로 한 번 켜 달라고 요청합니다. 어떤 앱이 열려 있는지만 보고 아무것도 보내지 않습니다.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$name(으)로 이동했어요';
   }
 
   @override
   String get notesDragHint => '노트를 길게 눌러 노트북으로 끌어 놓으세요';
-
-  @override
-  String get guardReviewCards => '대신 카드 복습하기';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '카드 $count장이 기다리고 있어요');
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => '긴급: 10초 길게 누르기';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return '계속 누르세요… $n';
-  }
-
-  @override
-  String get guardWeekTitle => '이번 주';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '일시정지 $count번');
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '집중으로 $count번 복귀');
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => '단어 바꾸기';
