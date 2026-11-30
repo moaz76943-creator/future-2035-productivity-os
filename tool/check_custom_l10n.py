@@ -1,42 +1,45 @@
 #!/usr/bin/env python3
-import pathlib
+from pathlib import Path
 import re
 import sys
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _l10n_members import APP_L10N, CUSTOM_L10N, extract_app_l10n_members
+
 
 def main() -> int:
-    root = pathlib.Path(__file__).resolve().parent.parent
-    gen_path = root / "lib/l10n/gen/app_localizations.dart"
-    custom_path = root / "lib/l10n/custom/custom_l10n.g.dart"
-
-    if not gen_path.exists():
-        print("ERROR: missing lib/l10n/gen/app_localizations.dart", file=sys.stderr)
+    if not APP_L10N.exists():
+        print(f"CUSTOM_L10N_CHECK_FAILED: missing {APP_L10N}", file=sys.stderr)
         return 1
-    if not custom_path.exists():
-        print("ERROR: missing lib/l10n/custom/custom_l10n.g.dart", file=sys.stderr)
+    if not CUSTOM_L10N.exists():
+        print(f"CUSTOM_L10N_CHECK_FAILED: missing {CUSTOM_L10N}", file=sys.stderr)
         return 1
 
-    src = gen_path.read_text(encoding="utf-8")
-    start = src.find("abstract class AppLocalizations {")
-    end = src.find("\nclass _AppLocalizationsDelegate")
-    if start == -1 or end == -1:
-        print("ERROR: unable to locate AppLocalizations class bounds", file=sys.stderr)
+    expected_getters_list, expected_methods_list = extract_app_l10n_members(
+        APP_L10N.read_text(encoding="utf-8")
+    )
+    expected_getters = set(expected_getters_list)
+    expected_methods = {name for name, _ in expected_methods_list}
+
+    custom_txt = CUSTOM_L10N.read_text(encoding="utf-8")
+    cls_start = custom_txt.find("class _CustomL10n extends AppLocalizations {")
+    keys_idx = custom_txt.find("const customWordKeys = <String>[")
+    if cls_start == -1:
+        print("CUSTOM_L10N_CHECK_FAILED: missing class _CustomL10n", file=sys.stderr)
         return 1
 
-    body = src[start:end]
-    expected_getters = set(re.findall(r"^  String get (\w+);", body, re.M))
-    expected_methods = set(re.findall(r"^  String (\w+)\(", body, re.M))
+    cls_end = keys_idx if keys_idx != -1 else len(custom_txt)
+    cls_body = custom_txt[cls_start:cls_end]
 
-    custom_txt = custom_path.read_text(encoding="utf-8")
-    actual_getters = set(re.findall(r"^  String get (\w+) =>", custom_txt, re.M))
-    actual_methods = set(re.findall(r"^  String (\w+)\(", custom_txt, re.M))
+    actual_getters = set(re.findall(r"^\s*String\s+get\s+(\w+)\s*=>", cls_body, flags=re.M))
+    actual_methods = set(re.findall(r"^\s*String\s+(\w+)\s*\(", cls_body, flags=re.M))
 
     missing_getters = sorted(expected_getters - actual_getters)
     extra_getters = sorted(actual_getters - expected_getters)
     missing_methods = sorted(expected_methods - actual_methods)
     extra_methods = sorted(actual_methods - expected_methods)
 
-    errors = []
+    errors: list[str] = []
     if missing_getters:
         errors.append(f"Missing getters ({len(missing_getters)}): {missing_getters[:10]}")
     if extra_getters:
@@ -49,13 +52,8 @@ def main() -> int:
         errors.append("Missing 'const customWordKeys = <String>['")
     if "String customWordBase(AppLocalizations l, String key) => switch (key) {" not in custom_txt:
         errors.append("Missing 'customWordBase' switch expression")
-
-    cls_idx = custom_txt.find("class _CustomL10n extends AppLocalizations {")
-    keys_idx = custom_txt.find("const customWordKeys = <String>[")
-    if cls_idx != -1 and keys_idx != -1:
-        between = custom_txt[cls_idx:keys_idx]
-        if "\n}\n" not in between:
-            errors.append("Missing closing '}' for _CustomL10n before customWordKeys")
+    if keys_idx != -1 and "\n}\n" not in custom_txt[cls_start:keys_idx]:
+        errors.append("Missing closing '}' for _CustomL10n before customWordKeys")
 
     if errors:
         for err in errors:
@@ -63,7 +61,7 @@ def main() -> int:
         return 1
 
     print(
-        f"Custom L10n sync OK: getters={len(actual_getters)}, methods={len(actual_methods)}"
+        f"Custom L10n sync OK: getters={len(expected_getters)}, methods={len(expected_methods)}"
     )
     return 0
 

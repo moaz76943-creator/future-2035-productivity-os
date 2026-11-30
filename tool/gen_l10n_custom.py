@@ -1,43 +1,42 @@
 #!/usr/bin/env python3
-import pathlib
+from pathlib import Path
 import re
 import subprocess
 import sys
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _l10n_members import APP_L10N, CUSTOM_L10N, ROOT, extract_app_l10n_members
+
+
+def _extract_args(params: str) -> list[str]:
+    cleaned = params.strip().rstrip(",").strip()
+    if not cleaned:
+        return []
+    args: list[str] = []
+    for part in cleaned.split(","):
+        toks = part.strip().split()
+        if toks:
+            arg = toks[-1]
+            # Handle named or typed tokens cleanly
+            if "=" in arg:
+                arg = arg.split("=", 1)[0].strip()
+            args.append(arg)
+    return args
+
 
 def main() -> int:
-    root = pathlib.Path(__file__).resolve().parent.parent
-    gen_path = root / "lib/l10n/gen/app_localizations.dart"
-    custom_path = root / "lib/l10n/custom/custom_l10n.g.dart"
-
-    if not gen_path.exists():
-        print("ERROR: missing lib/l10n/gen/app_localizations.dart", file=sys.stderr)
+    if not APP_L10N.exists():
+        print(f"ERROR: missing {APP_L10N}", file=sys.stderr)
         return 1
 
-    src = gen_path.read_text(encoding="utf-8")
-    start = src.find("abstract class AppLocalizations {")
-    end = src.find("\nclass _AppLocalizationsDelegate")
-    if start == -1 or end == -1:
-        print("ERROR: unable to locate AppLocalizations bounds", file=sys.stderr)
-        return 1
+    getters, raw_methods = extract_app_l10n_members(
+        APP_L10N.read_text(encoding="utf-8")
+    )
+    methods = [(name, params, _extract_args(params)) for name, params in raw_methods]
 
-    body = src[start:end]
-    getters = re.findall(r"^  String get (\w+);", body, re.M)
-    methods = []
-    for m in re.finditer(r"^  String (\w+)\(([^;]*?)\);", body, re.M | re.S):
-        name = m.group(1)
-        params = " ".join(m.group(2).split()).rstrip(",").strip()
-        args = []
-        if params:
-            for part in params.split(","):
-                toks = part.strip().split()
-                if toks:
-                    args.append(toks[-1])
-        methods.append((name, params, args))
-
-    existing_keys = []
-    if custom_path.exists():
-        ex_txt = custom_path.read_text(encoding="utf-8")
+    existing_keys: list[str] = []
+    if CUSTOM_L10N.exists():
+        ex_txt = CUSTOM_L10N.read_text(encoding="utf-8")
         if "const customWordKeys" in ex_txt:
             sec = ex_txt[ex_txt.index("const customWordKeys"):]
             existing_keys = re.findall(r"  '(\w+)',", sec)
@@ -91,10 +90,10 @@ def main() -> int:
         "",
     ]
 
-    custom_path.parent.mkdir(parents=True, exist_ok=True)
-    custom_path.write_text("\n".join(out), encoding="utf-8")
+    CUSTOM_L10N.parent.mkdir(parents=True, exist_ok=True)
+    CUSTOM_L10N.write_text("\n".join(out), encoding="utf-8")
 
-    check_script = root / "tool/check_custom_l10n.py"
+    check_script = ROOT / "tool/check_custom_l10n.py"
     if check_script.exists():
         res = subprocess.run([sys.executable, str(check_script)], check=False)
         return res.returncode
