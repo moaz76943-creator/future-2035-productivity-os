@@ -3,7 +3,6 @@
     <!-- Network is used only by the optional, user-configured HTTPS assistant.
          The app remains local-first and asks for consent before sending note text. -->
         <uses-permission
-        android:name="android.permission.BIND_ACCESSIBILITY_SERVICE"
         tools:node="remove" />
 
     <uses-permission android:name="android.permission.INTERNET" />
