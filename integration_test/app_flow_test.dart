@@ -77,7 +77,7 @@ void main() {
     await wait(tester, 2);
     expect(find.byKey(const ValueKey('focus-pause')), findsOneWidget);
     await tester.tap(find.byKey(const ValueKey('focus-pause')));
-    await wait(tester);
+      await waitFor(tester, find.byKey(const ValueKey('focus-resume')), seconds: 10);
     expect(find.byKey(const ValueKey('focus-resume')), findsOneWidget);
     await tester.tap(find.byKey(const ValueKey('focus-stop')));
     await wait(tester);
