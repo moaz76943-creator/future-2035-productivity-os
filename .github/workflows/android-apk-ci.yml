@@ -49,7 +49,8 @@ jobs:
         run: dart run build_runner build --delete-conflicting-outputs
 
       - name: Generate localizations
-        run: flutter gen-l10n
+        run: |
+          flutter gen-l10n
           python3 tool/check_custom_l10n.py
 
       - name: Analyze
@@ -113,7 +114,8 @@ jobs:
         run: dart run build_runner build --delete-conflicting-outputs
 
       - name: Generate localizations
-        run: flutter gen-l10n
+        run: |
+          flutter gen-l10n
           python3 tool/check_custom_l10n.py
 
       # One QA signing key across CI runs, so a newer QA build installs over the
