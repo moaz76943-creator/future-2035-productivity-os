@@ -2826,6 +2826,7 @@ class _CustomL10n extends AppLocalizations {
   @override
   String wordsOriginal(String text) => _b.wordsOriginal(text);
 
+}
 /// Every plain text the user can rename, in the order of the English file.
 const customWordKeys = <String>[
   'appName',
