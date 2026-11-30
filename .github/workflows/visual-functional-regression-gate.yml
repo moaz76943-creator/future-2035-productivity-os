@@ -50,6 +50,7 @@ jobs:
           flutter pub get --enforce-lockfile
           dart run build_runner build --delete-conflicting-outputs
           flutter gen-l10n
+          python3 tool/check_custom_l10n.py
           git diff --exit-code -- lib/core/database/app_database.g.dart lib/l10n/gen || { echo "Committed generated sources are stale"; exit 1; }
 
       - name: Static Analysis & Western Digit / Localization Guard

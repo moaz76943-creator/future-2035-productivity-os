@@ -23,5 +23,6 @@ else
 fi
 python3 tool/check_assets.py
 python3 tool/check_l10n.py
+python3 tool/check_custom_l10n.py
 python3 tool/third_party_licenses.py --check
 echo "All checks passed."

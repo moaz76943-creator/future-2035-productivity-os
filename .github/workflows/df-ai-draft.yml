@@ -75,7 +75,8 @@ jobs:
             python3 tool/l10n_add_keys.py "$f" || status="incomplete"
           done
           if [ "$status" = "ready" ]; then
-            flutter gen-l10n && python3 tool/gen_l10n_custom.py \
+            flutter gen-l10n
+          python3 tool/check_custom_l10n.py && python3 tool/gen_l10n_custom.py \
               && python3 tool/check_l10n.py \
               && flutter test test/unit/l10n --reporter compact || status="failed checks"
           fi
