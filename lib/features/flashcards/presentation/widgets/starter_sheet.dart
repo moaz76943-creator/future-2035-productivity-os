@@ -12,6 +12,7 @@ import '../../domain/card_import.dart';
 import '../../domain/starter_decks.dart';
 import 'word_packs_sheet.dart';
 
+import '../../../core/design_system/components/luminous_glass_card.dart';
 /// Ready-made decks to try the app with, written for it (free to use).
 Future<void> showStarterDecks(BuildContext context) => showModalBottomSheet<void>(
   useRootNavigator: true,
@@ -77,7 +78,8 @@ class _StarterSheetState extends ConsumerState<_StarterSheet> {
         const SizedBox(height: Space.md),
         Padding(
           padding: const EdgeInsets.only(bottom: Space.sm),
-          child: LuxCard(
+          child: LuminousGlassCard(
+            accentColor: ModuleHue.flashcards.a,
             key: const Key('starterWordPacks'),
             onTap: () => showWordPacks(context),
             child: Row(
@@ -93,7 +95,8 @@ class _StarterSheetState extends ConsumerState<_StarterSheet> {
         for (final d in decks)
           Padding(
             padding: const EdgeInsets.only(bottom: Space.sm),
-            child: LuxCard(
+            child: LuminousGlassCard(
+              accentColor: ModuleHue.flashcards.a,
               key: Key('starter_${d.id}'),
               child: Row(
                 children: [
