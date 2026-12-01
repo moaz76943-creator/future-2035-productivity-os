@@ -35,11 +35,12 @@ class _TabsRow extends ConsumerWidget {
           for (final t in TasksTab.values)
             Padding(
               padding: const EdgeInsetsDirectional.only(end: Space.xs),
-              child: ChoiceChip(
-                label: Text(label(t)),
-                selected: t == tab,
-                onSelected: (_) => ref.read(tasksTabProvider.notifier).set(t),
-              ),
+              child: LuminousChoiceChip(
+                  label: Text(label(t)),
+                  selected: t == tab,
+                  accentColor: ModuleHue.tasks.a,
+                  onSelected: (_) => ref.read(tasksTabProvider.notifier).set(t),
+                ),
             ),
         ],
       ),

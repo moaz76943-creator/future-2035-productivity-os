@@ -82,8 +82,9 @@ extension _DeckCards on _DeckScreenState {
                       for (final f in _CardFilter.values)
                         Padding(
                           padding: const EdgeInsetsDirectional.only(end: Space.xs),
-                          child: ChoiceChip(
-                            key: Key('cardFilter_${f.name}'),
+                          child: LuminousChoiceChip(
+                              key: Key('cardFilter_${f.name}'),
+                              accentColor: _hue.a,
                             label: Text(switch (f) {
                               _CardFilter.all => l10n.filterAll,
                               _CardFilter.newCards => l10n.deckNewCards,

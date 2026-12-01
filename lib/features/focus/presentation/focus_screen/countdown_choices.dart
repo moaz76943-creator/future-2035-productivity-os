@@ -28,12 +28,13 @@ class _CountdownChoices extends StatelessWidget {
             runSpacing: Space.xs,
             children: [
               for (final m in focusCountdownChoices)
-                ChoiceChip(
-                  label: Text(context.fmt.minutes(m)),
-                  tooltip: l10n.focusMinutesLabel(m),
-                  selected: m == value,
-                  onSelected: (_) => onChanged(m),
-                ),
+                LuminousChoiceChip(
+                    label: Text(context.fmt.minutes(m)),
+                    tooltip: l10n.focusMinutesLabel(m),
+                    selected: m == value,
+                    accentColor: ModuleHue.focus.a,
+                    onSelected: (_) => onChanged(m),
+                  ),
             ],
           ),
         ],
