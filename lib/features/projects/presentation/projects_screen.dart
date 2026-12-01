@@ -18,6 +18,7 @@ import '../application/projects_providers.dart';
 import 'project_editor_sheet.dart';
 import 'project_visuals.dart';
 
+import '../../core/design_system/components/luminous_glass_card.dart';
 class ProjectsScreen extends ConsumerStatefulWidget {
   const ProjectsScreen({super.key});
   @override
@@ -93,7 +94,8 @@ class ProjectCard extends ConsumerWidget {
     final color = Color(project.color);
     final ratio = progress?.ratio ?? 0;
     final now = ref.watch(clockProvider).now();
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.projects.a,
       accent: color,
       semanticLabel: l10n.projectSemantics(project.name, (ratio * 100).round()),
       onTap: () => context.push(Routes.project(project.id)),

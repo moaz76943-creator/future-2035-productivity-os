@@ -16,6 +16,7 @@ import '../application/search_providers.dart';
 import '../data/search_service.dart';
 import '../domain/highlight.dart';
 
+import '../../core/design_system/components/luminous_glass_card.dart';
 /// Global, on-device search across all modules.
 class SearchScreen extends ConsumerStatefulWidget {
   const SearchScreen({super.key});
@@ -177,7 +178,7 @@ class _CategoryChips extends StatelessWidget {
     final l10n = context.l10n;
     Widget chip(String label, SearchCategory? c) => Padding(
       padding: const EdgeInsetsDirectional.only(end: Space.xs),
-      child: ChoiceChip(label: Text(label), selected: value == c, onSelected: (_) => onChanged(c)),
+      child: LuminousChoiceChip(accentColor: ModuleHue.tasks.a,label: Text(label), selected: value == c, onSelected: (_) => onChanged(c)),
     );
     return Semantics(
       label: l10n.searchCategoryFilter,
@@ -295,7 +296,8 @@ class _Results extends ConsumerWidget {
           children.add(
             Padding(
               padding: const EdgeInsetsDirectional.symmetric(horizontal: Space.page),
-              child: LuxCard(
+              child: LuminousGlassCard(
+                accentColor: ModuleHue.tasks.a,
                 padding: const EdgeInsets.symmetric(vertical: Space.xxs),
                 child: Column(
                   children: [
