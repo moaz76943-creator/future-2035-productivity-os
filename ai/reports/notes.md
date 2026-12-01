@@ -2,3 +2,4 @@
 - 12-01 08:50 task lib/features/notes/presentation/note_editor_screen.dart: no patch; The supplied file contains only the screen declaration, imports, and part directives; it has no toolbar layout or interactive controls whose spacing or 48dp tar
 - 12-01 09:43 task lib/features/notes/presentation/notes_screen.dart: patch did not apply: error: patch failed: lib/features/notes; Hardcoded preview line thresholds in `_previewLines` (80, 300, 3, 5, 8) — not driven by design tokens, may not adapt to large text or compact layouts.
 - 12-01 10:40 task lib/features/notes/presentation/note_editor_screen.dart: no patch; File only contains screen declaration, imports, and part directives — no toolbar layout or interactive controls visible in this file
+- 12-01 11:40 task lib/features/habits/presentation/habits_screen.dart: patch did not apply: error: patch failed: lib/features/habit; No weekly completion visualization - users can't see habit pattern across the week
