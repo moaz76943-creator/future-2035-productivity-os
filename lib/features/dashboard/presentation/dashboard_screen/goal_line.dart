@@ -51,29 +51,15 @@ class _ReviewSection extends ConsumerWidget {
     if (due == null) return const SizedBox.shrink();
     return _Section(
       title: l10n.dashReview,
-      child: LuxCard(
-        glass: true,
-        onTap: () => context.go(Routes.flashcards),
-        child: Row(
+      child: LuminousGlassCard(accentColor: ModuleHue.flashcards.a,
+          onTap: () => context.push(Routes.flashcards),) Row(
           children: [
-            const ExcludeSemantics(
-              child: DeepFocusAssetIcon(
-                assetPath: DeepFocusAssets.spaceFlashcards,
-                size: 52,
-                fallbackIcon: Icons.style_outlined,
-              ),
-            ),
+            const IconOrb(icon: Icons.style_outlined, hue: ModuleHue.flashcards, size: 44),
             const SizedBox(width: Space.md),
-            // Never a discouraging "nothing due": invite to open the cards instead.
-            Expanded(
-              child: Text(
-                due > 0 ? l10n.dashCardsDue(due) : l10n.dashOpenDecks,
-                style: context.text.titleSmall,
-              ),
-            ),
+            Expanded(child: Text(l10n.dashCardsDue(due), style: context.text.titleSmall)),
             if (due > 0)
               FilledButton.tonal(
-                onPressed: () => context.go(Routes.flashcards),
+                onPressed: () => context.push(Routes.flashcards),
                 child: Text(l10n.dashReviewNow),
               ),
           ],
@@ -90,19 +76,22 @@ class _NotesSection extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = context.l10n;
     final notes = ref.watch(recentNotesProvider).value;
-    if (notes == null || notes.isEmpty) return const SizedBox.shrink();
     return _Section(
       title: l10n.dashRecentNotes,
       onSeeAll: () => context.push(Routes.notes),
-      child: SizedBox(
-        height: 120,
-        child: ListView.separated(
-          scrollDirection: Axis.horizontal,
-          itemCount: notes.length,
-          separatorBuilder: (_, _) => const SizedBox(width: Space.sm),
-          itemBuilder: (_, i) => _NoteChip(note: notes[i]),
-        ),
-      ),
+      child: notes == null
+          ? const SizedBox(height: 48)
+          : notes.isEmpty
+          ? _EmptyLine(l10n.dashNoNotes, Icons.sticky_note_2_outlined)
+          : SizedBox(
+              height: 120,
+              child: ListView.separated(
+                scrollDirection: Axis.horizontal,
+                itemCount: notes.length,
+                separatorBuilder: (_, _) => const SizedBox(width: Space.sm),
+                itemBuilder: (_, i) => _NoteChip(note: notes[i]),
+              ),
+            ),
     );
   }
 }
@@ -116,11 +105,9 @@ class _NoteChip extends StatelessWidget {
     final body = note.body.replaceAll(RegExp(r'[#*_>`\[\]]'), '').trim();
     return SizedBox(
       width: 200,
-      child: LuxCard(
-        glass: true,
-        accent: ModuleHue.notes.a,
-        onTap: () => context.push(Routes.note(note.id)),
-        child: Column(
+      child: LuminousGlassCard(
+        accentColor: ModuleHue.notes.a,
+        onTap: () => context.push(Routes.note(note.id)),) Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
@@ -188,12 +175,12 @@ class _InsightSection extends ConsumerWidget {
     };
     return _Section(
       title: l10n.dashInsight,
-      child: LuxCard(
-        glass: true,
-        accent: Palette.champagne,
+      child: LuminousGlassCard(
+        accentColor: Palette.champagne,
         // Shell branches are switched with go(); other screens are pushed.
-        onTap: () => openRoute(context, route),
-        child: Row(
+        onTap: () => const {Routes.tasks, Routes.focus, Routes.calendar}.contains(route)
+            ? context.go(route)
+            : context.push(route),) Row(
           children: [
             Icon(icon, color: Palette.champagne),
             const SizedBox(width: Space.md),
@@ -215,26 +202,36 @@ class _Section extends StatelessWidget {
   Widget build(BuildContext context) => Column(
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
-      // Long-press a section title to rearrange the home page by dragging.
-      GestureDetector(
-        onLongPress: () => showModalBottomSheet<void>(
-          useRootNavigator: true,
-          context: context,
-          showDragHandle: true,
-          isScrollControlled: true,
-          builder: (_) => const DashboardCustomizeSheet(),
-        ),
-        child: SectionHeader(
-          title: title,
-          action: onSeeAll == null ? null : context.l10n.dashSeeAll,
-          onAction: onSeeAll,
-        ),
+      SectionHeader(
+        title: title,
+        action: onSeeAll == null ? null : context.l10n.dashSeeAll,
+        onAction: onSeeAll,
       ),
       Padding(
         padding: const EdgeInsets.symmetric(horizontal: Space.page),
         child: child,
       ),
     ],
+  );
+}
+
+class _EmptyLine extends StatelessWidget {
+  const _EmptyLine(this.text, this.icon);
+  final String text;
+  final IconData icon;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.symmetric(vertical: Space.xs),
+    child: Row(
+      children: [
+        Icon(icon, size: 20, color: context.lux.ink3),
+        const SizedBox(width: Space.sm),
+        Expanded(
+          child: Text(text, style: context.text.bodyMedium?.copyWith(color: context.lux.ink3)),
+        ),
+      ],
+    ),
   );
 }
 
