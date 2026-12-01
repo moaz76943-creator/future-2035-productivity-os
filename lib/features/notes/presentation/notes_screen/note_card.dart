@@ -1,5 +1,7 @@
 part of '../notes_screen.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 /// A note in the masonry. Shape varies with content: title-less notes show
 /// larger text, checklists show real progress, long notes show more lines.
 class NoteCard extends ConsumerWidget {
@@ -31,7 +33,8 @@ class NoteCard extends ConsumerWidget {
         ? l10n.notesUpdatedAt(context.fmt.relativeDay(updated, now), context.fmt.time(updated))
         : context.fmt.relativeDay(updated, now);
 
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.notes.a,
       accent: accent,
       padding: const EdgeInsetsDirectional.fromSTEB(Space.md, Space.sm, Space.xxs, Space.xxs),
       semanticLabel: title ?? preview,

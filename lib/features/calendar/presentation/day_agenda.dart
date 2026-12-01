@@ -11,6 +11,7 @@ import '../../../core/design_system/tokens.dart';
 import '../data/events_repository.dart';
 import 'event_style.dart';
 
+import '../../core/design_system/components/luminous_glass_card.dart';
 /// Warning shown when a day contains overlapping timed events.
 class ConflictBanner extends StatelessWidget {
   const ConflictBanner({super.key});
@@ -20,7 +21,8 @@ class ConflictBanner extends StatelessWidget {
     final lux = context.lux;
     return Padding(
       padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.sm),
-      child: LuxCard(
+      child: LuminousGlassCard(
+        accentColor: ModuleHue.calendar.a,
         elevated: false,
         color: lux.warning.withValues(alpha: 0.08),
         padding: const EdgeInsets.symmetric(horizontal: Space.md, vertical: Space.sm),
