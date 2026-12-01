@@ -14,6 +14,7 @@ import '../../application/goals_providers.dart';
 import '../../data/goals_repository.dart';
 import 'goal_visuals.dart';
 
+import '../../../core/design_system/components/luminous_glass_card.dart';
 /// Opens the goal editor. Creates a goal when [goal] is null, otherwise
 /// edits it. Returns the goal id on save.
 Future<String?> showGoalEditor(BuildContext context, {GoalRow? goal}) =>
@@ -163,7 +164,8 @@ class _GoalEditorSheetState extends ConsumerState<GoalEditorSheet> {
                 runSpacing: Space.xs,
                 children: [
                   for (final p in GoalPeriod.values)
-                    ChoiceChip(
+                    LuminousChoiceChip(
+                      accentColor: ModuleHue.goals.a,
                       label: Text(goalPeriodLabel(context, p)),
                       selected: _period == p,
                       onSelected: (_) => setState(() => _period = p),
