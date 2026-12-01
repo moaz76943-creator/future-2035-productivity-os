@@ -14,6 +14,7 @@ import '../../../../core/time/clock.dart';
 import '../../../../shared/widgets/dialogs.dart';
 import '../../application/tasks_providers.dart';
 import '../../data/tasks_repository.dart';
+import 'task_card_surface.dart';
 import 'task_visuals.dart';
 
 /// Completes or reopens a task with feedback and undo.
@@ -118,10 +119,10 @@ class TaskTile extends ConsumerWidget {
           showUndoSnack(context, l10n.deletedItem, onUndo: () => repo.restore(task.id));
         }
       },
-      child: LuxCard(
-        padding: const EdgeInsetsDirectional.fromSTEB(Space.xs, Space.sm, Space.md, Space.sm),
-        onTap: () => context.push(Routes.task(task.id)),
-        accent: task.priority >= 3 ? pColor : null,
+      child: TaskCardSurface(
+          onTap: () => context.push(Routes.task(task.id)),
+          done: task.done,
+          accentColor: task.priority > 0 ? pColor : null,
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
