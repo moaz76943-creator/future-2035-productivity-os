@@ -966,8 +966,7 @@ class AppLocalizationsGl extends AppLocalizations {
   String get noteTitleHint => 'Título';
 
   @override
-  String get noteBodyHint =>
-      'Comeza a escribir…';
+  String get noteBodyHint => 'Comeza a escribir…';
 
   @override
   String get noteFavorite => 'Favorita';
@@ -3129,9 +3128,6 @@ class AppLocalizationsGl extends AppLocalizations {
   String get cardFieldExplanation => 'Explicación';
 
   @override
-  String get cardFieldPronunciation => 'Pronuncia';
-
-  @override
   String get cardFieldNotes => 'Notas adicionais';
 
   @override
@@ -4972,11 +4968,6 @@ class AppLocalizationsGl extends AppLocalizations {
   String get focusFlowBreakStart => 'Comezar a pausa';
 
   @override
-  String tasksFinishAt(String time) {
-    return 'Comeza agora e rematarás todo ás $time';
-  }
-
-  @override
   String get focusCalmPacing => 'Ritmo tranquilo';
 
   @override
@@ -4999,179 +4990,12 @@ class AppLocalizationsGl extends AppLocalizations {
       'No modo inmersivo: boca abaixo comeza, levantalo pon en pausa';
 
   @override
-  String get guardTitle => 'Protección contra distraccións';
-
-  @override
-  String get guardSubtitle => 'Pausa as aplicacións que distraen mentres te concentras';
-
-  @override
-  String get guardSwitch => 'Pausar as aplicacións que distraen';
-
-  @override
-  String get guardSwitchHint =>
-      'Durante as sesións de concentración e as horas da Protección horaria';
-
-  @override
-  String get guardNeedsAccess => 'Precisa o interruptor de accesibilidade: toca para activalo';
-
-  @override
-  String get guardDisclosureTitle => 'Como funciona a protección';
-
-  @override
-  String get guardDisclosureBody =>
-      'Para pausar as aplicacións que escolles, Deep Focus usa o servizo de accesibilidade de Android para ver que aplicación está aberta. Con «Pechar Shorts e Reels» activado, tamén comproba se hai un reprodutor de vídeos curtos na pantalla.\n\nNon le ningún texto, non garda nada do que ve e non envía nada a ningures: todo queda no teu teléfono. Podes desactivalo cando queiras na configuración de accesibilidade.';
-
-  @override
-  String get guardAgree => 'Aceptar e abrir a configuración';
-
-  @override
-  String get guardModeGentle => 'Suave';
-
-  @override
-  String get guardModeStrict => 'Estrito';
-
-  @override
-  String get guardGentleHint => 'Unha pausa de 5 segundos para respirar e despois decides ti';
-
-  @override
-  String get guardStrictHint =>
-      'As aplicacións escollidas quedan pechadas ata que remate o tempo de concentración';
-
-  @override
-  String get guardApps => 'Aplicacións para pausar';
-
-  @override
-  String get guardAppsAllowed => 'Aplicacións permitidas';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count aplicacións',
-      one: '1 aplicación',
-      zero: 'Aínda non escolliches ningunha',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Permitir só as aplicacións escollidas';
-
-  @override
-  String get guardAllowlistHint =>
-      'Todas as demais aplicacións pásanse a pausa; as chamadas, a configuración e o teclado sempre funcionan';
-
-  @override
-  String get guardShorts => 'Pechar Shorts e Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Sempre que a protección estea activada. Sen garantías: estas aplicacións cambian a miúdo';
-
-  @override
-  String get guardSchedule => 'Protección horaria';
-
-  @override
-  String get guardScheduleHint =>
-      'Protexer tamén os días e as horas que escollas, como na escola ou no traballo';
-
-  @override
-  String get guardFrom => 'Desde';
-
-  @override
-  String get guardTo => 'Ata';
-
-  @override
-  String get guardSearchApps => 'Buscar aplicacións';
-
-  @override
-  String get guardNoApps => 'Non se atopou ningunha aplicación';
-
-  @override
-  String get guardPrivacy =>
-      'Só funciona no teu teléfono: a protección ve que aplicación está aberta, nunca o que hai dentro, e non envía nada.';
-
-  @override
-  String get guardBreathe => 'Inspira… e expira';
-
-  @override
-  String get guardQuestion => 'Necesitas esta aplicación agora?';
-
-  @override
-  String get guardBackToFocus => 'Volver á concentración';
-
-  @override
-  String get guardOpenFive => 'Abrir durante 5 minutos';
-
-  @override
-  String get guardStrictBody =>
-      'Esta aplicación está en pausa ata que remate o tempo de concentración.';
-
-  @override
-  String get guardShortsClosed => 'Os vídeos curtos péchanse mentres a protección está activada';
-
-  @override
-  String get faqGuardQ => 'Como deteño as aplicacións que distraen mentres me concentro?';
-
-  @override
-  String get faqGuardA =>
-      'Abre Concentración → a configuración do temporizador → Protección contra distraccións. Escolle as aplicacións e despois Suave (unha respiración de 5 segundos e a pregunta «Necesitas esta aplicación agora?») ou Estrito (quedan pechadas). Funciona durante as sesións de concentración e, coa Protección horaria, os días e as horas que definas. «Permitir só as aplicacións escollidas» pon en pausa todo o demais; as chamadas, a configuración e o teclado sempre funcionan. Android pídeche unha vez que actives a protección na configuración de accesibilidade. Só ve que aplicación está aberta e non envía nada.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Movido a $name';
   }
 
   @override
   String get notesDragHint => 'Mantén premida unha nota e arrástraa a un caderno';
-
-  @override
-  String get guardReviewCards => 'Repasar tarxetas no seu lugar';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Agárdante $count tarxetas',
-      one: 'Agárdate 1 tarxeta',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Emerxencia: mantén premido 10 segundos';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Segue premendo… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Esta semana';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count pausas',
-      one: '1 pausa',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'volviches á concentración $count veces',
-      one: 'volviches á concentración unha vez',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Cambiar o nome das palabras';

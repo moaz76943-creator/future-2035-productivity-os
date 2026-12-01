@@ -2173,9 +2173,6 @@ class _CustomL10n extends AppLocalizations {
   String get cardFieldExplanation => _o['cardFieldExplanation'] ?? _b.cardFieldExplanation;
 
   @override
-  String get cardFieldPronunciation => _o['cardFieldPronunciation'] ?? _b.cardFieldPronunciation;
-
-  @override
   String get cardFieldNotes => _o['cardFieldNotes'] ?? _b.cardFieldNotes;
 
   @override
@@ -3592,115 +3589,7 @@ class _CustomL10n extends AppLocalizations {
   String get focusFlipToFocusHint => _o['focusFlipToFocusHint'] ?? _b.focusFlipToFocusHint;
 
   @override
-  String get guardTitle => _o['guardTitle'] ?? _b.guardTitle;
-
-  @override
-  String get guardSubtitle => _o['guardSubtitle'] ?? _b.guardSubtitle;
-
-  @override
-  String get guardSwitch => _o['guardSwitch'] ?? _b.guardSwitch;
-
-  @override
-  String get guardSwitchHint => _o['guardSwitchHint'] ?? _b.guardSwitchHint;
-
-  @override
-  String get guardNeedsAccess => _o['guardNeedsAccess'] ?? _b.guardNeedsAccess;
-
-  @override
-  String get guardDisclosureTitle => _o['guardDisclosureTitle'] ?? _b.guardDisclosureTitle;
-
-  @override
-  String get guardDisclosureBody => _o['guardDisclosureBody'] ?? _b.guardDisclosureBody;
-
-  @override
-  String get guardAgree => _o['guardAgree'] ?? _b.guardAgree;
-
-  @override
-  String get guardModeGentle => _o['guardModeGentle'] ?? _b.guardModeGentle;
-
-  @override
-  String get guardModeStrict => _o['guardModeStrict'] ?? _b.guardModeStrict;
-
-  @override
-  String get guardGentleHint => _o['guardGentleHint'] ?? _b.guardGentleHint;
-
-  @override
-  String get guardStrictHint => _o['guardStrictHint'] ?? _b.guardStrictHint;
-
-  @override
-  String get guardApps => _o['guardApps'] ?? _b.guardApps;
-
-  @override
-  String get guardAppsAllowed => _o['guardAppsAllowed'] ?? _b.guardAppsAllowed;
-
-  @override
-  String get guardAllowlist => _o['guardAllowlist'] ?? _b.guardAllowlist;
-
-  @override
-  String get guardAllowlistHint => _o['guardAllowlistHint'] ?? _b.guardAllowlistHint;
-
-  @override
-  String get guardShorts => _o['guardShorts'] ?? _b.guardShorts;
-
-  @override
-  String get guardShortsHint => _o['guardShortsHint'] ?? _b.guardShortsHint;
-
-  @override
-  String get guardSchedule => _o['guardSchedule'] ?? _b.guardSchedule;
-
-  @override
-  String get guardScheduleHint => _o['guardScheduleHint'] ?? _b.guardScheduleHint;
-
-  @override
-  String get guardFrom => _o['guardFrom'] ?? _b.guardFrom;
-
-  @override
-  String get guardTo => _o['guardTo'] ?? _b.guardTo;
-
-  @override
-  String get guardSearchApps => _o['guardSearchApps'] ?? _b.guardSearchApps;
-
-  @override
-  String get guardNoApps => _o['guardNoApps'] ?? _b.guardNoApps;
-
-  @override
-  String get guardPrivacy => _o['guardPrivacy'] ?? _b.guardPrivacy;
-
-  @override
-  String get guardBreathe => _o['guardBreathe'] ?? _b.guardBreathe;
-
-  @override
-  String get guardQuestion => _o['guardQuestion'] ?? _b.guardQuestion;
-
-  @override
-  String get guardBackToFocus => _o['guardBackToFocus'] ?? _b.guardBackToFocus;
-
-  @override
-  String get guardOpenFive => _o['guardOpenFive'] ?? _b.guardOpenFive;
-
-  @override
-  String get guardStrictBody => _o['guardStrictBody'] ?? _b.guardStrictBody;
-
-  @override
-  String get guardShortsClosed => _o['guardShortsClosed'] ?? _b.guardShortsClosed;
-
-  @override
-  String get faqGuardQ => _o['faqGuardQ'] ?? _b.faqGuardQ;
-
-  @override
-  String get faqGuardA => _o['faqGuardA'] ?? _b.faqGuardA;
-
-  @override
   String get notesDragHint => _o['notesDragHint'] ?? _b.notesDragHint;
-
-  @override
-  String get guardReviewCards => _o['guardReviewCards'] ?? _b.guardReviewCards;
-
-  @override
-  String get guardEmergencyHold => _o['guardEmergencyHold'] ?? _b.guardEmergencyHold;
-
-  @override
-  String get guardWeekTitle => _o['guardWeekTitle'] ?? _b.guardWeekTitle;
 
   @override
   String get wordsTitle => _o['wordsTitle'] ?? _b.wordsTitle;
@@ -4321,25 +4210,7 @@ class _CustomL10n extends AppLocalizations {
   String focusFlowBreakOffer(String m) => _b.focusFlowBreakOffer(m);
 
   @override
-  String tasksFinishAt(String time) => _b.tasksFinishAt(time);
-
-  @override
-  String guardAppsCount(int count) => _b.guardAppsCount(count);
-
-  @override
   String notesMovedToNotebook(String name) => _b.notesMovedToNotebook(name);
-
-  @override
-  String guardDueNudge(int count) => _b.guardDueNudge(count);
-
-  @override
-  String guardEmergencyHolding(Object n) => _b.guardEmergencyHolding(n);
-
-  @override
-  String guardWeekPaused(int count) => _b.guardWeekPaused(count);
-
-  @override
-  String guardWeekReturned(int count) => _b.guardWeekReturned(count);
 
   @override
   String wordsOriginal(String text) => _b.wordsOriginal(text);
@@ -5560,43 +5431,6 @@ const customWordKeys = <String>[
   'wordPacksHint',
   'wordPacksFailed',
   'wordPacksEmpty',
-  'cardFieldPronunciation',
-  'guardTitle',
-  'guardSubtitle',
-  'guardSwitch',
-  'guardSwitchHint',
-  'guardNeedsAccess',
-  'guardDisclosureTitle',
-  'guardDisclosureBody',
-  'guardAgree',
-  'guardModeGentle',
-  'guardModeStrict',
-  'guardGentleHint',
-  'guardStrictHint',
-  'guardApps',
-  'guardAppsAllowed',
-  'guardAllowlist',
-  'guardAllowlistHint',
-  'guardShorts',
-  'guardShortsHint',
-  'guardSchedule',
-  'guardScheduleHint',
-  'guardFrom',
-  'guardTo',
-  'guardSearchApps',
-  'guardNoApps',
-  'guardPrivacy',
-  'guardBreathe',
-  'guardQuestion',
-  'guardBackToFocus',
-  'guardOpenFive',
-  'guardStrictBody',
-  'guardShortsClosed',
-  'faqGuardQ',
-  'faqGuardA',
-  'guardReviewCards',
-  'guardEmergencyHold',
-  'guardWeekTitle',
 ];
 
 /// The current app-language text of [key] (one of [customWordKeys]).
@@ -6814,42 +6648,5 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'wordPacksHint' => l.wordPacksHint,
   'wordPacksFailed' => l.wordPacksFailed,
   'wordPacksEmpty' => l.wordPacksEmpty,
-  'cardFieldPronunciation' => l.cardFieldPronunciation,
-  'guardTitle' => l.guardTitle,
-  'guardSubtitle' => l.guardSubtitle,
-  'guardSwitch' => l.guardSwitch,
-  'guardSwitchHint' => l.guardSwitchHint,
-  'guardNeedsAccess' => l.guardNeedsAccess,
-  'guardDisclosureTitle' => l.guardDisclosureTitle,
-  'guardDisclosureBody' => l.guardDisclosureBody,
-  'guardAgree' => l.guardAgree,
-  'guardModeGentle' => l.guardModeGentle,
-  'guardModeStrict' => l.guardModeStrict,
-  'guardGentleHint' => l.guardGentleHint,
-  'guardStrictHint' => l.guardStrictHint,
-  'guardApps' => l.guardApps,
-  'guardAppsAllowed' => l.guardAppsAllowed,
-  'guardAllowlist' => l.guardAllowlist,
-  'guardAllowlistHint' => l.guardAllowlistHint,
-  'guardShorts' => l.guardShorts,
-  'guardShortsHint' => l.guardShortsHint,
-  'guardSchedule' => l.guardSchedule,
-  'guardScheduleHint' => l.guardScheduleHint,
-  'guardFrom' => l.guardFrom,
-  'guardTo' => l.guardTo,
-  'guardSearchApps' => l.guardSearchApps,
-  'guardNoApps' => l.guardNoApps,
-  'guardPrivacy' => l.guardPrivacy,
-  'guardBreathe' => l.guardBreathe,
-  'guardQuestion' => l.guardQuestion,
-  'guardBackToFocus' => l.guardBackToFocus,
-  'guardOpenFive' => l.guardOpenFive,
-  'guardStrictBody' => l.guardStrictBody,
-  'guardShortsClosed' => l.guardShortsClosed,
-  'faqGuardQ' => l.faqGuardQ,
-  'faqGuardA' => l.faqGuardA,
-  'guardReviewCards' => l.guardReviewCards,
-  'guardEmergencyHold' => l.guardEmergencyHold,
-  'guardWeekTitle' => l.guardWeekTitle,
   _ => '',
 };
