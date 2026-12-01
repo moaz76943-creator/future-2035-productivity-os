@@ -5,3 +5,6 @@
 - 12-01 11:40 task lib/features/habits/presentation/habits_screen.dart: patch did not apply: error: patch failed: lib/features/habit; No weekly completion visualization - users can't see habit pattern across the week
 - 12-01 12:44 task lib/features/sounds/presentation/widgets/sound_tile.dart: patch did not apply: error: patch failed: lib/features/sound; Hardcoded spacing values (6, 5) not using Space tokens; icon size 16 not tokenized; accessibility label only includes sound name, not on/off state; Semantics ex
 - 12-01 13:42 task lib/core/design_system/components/charts.dart: patch did not apply: error: patch failed: lib/core/design_sy; Hardcoded spacing and radius values (20, 8, 3, 2, 5, 24, 10, 2.5, 3.5) not using Space/Radii tokens; grid lines are solid hairline — not 'softer' as spec asks; 
+- 12-01 14:42 task lib/features/onboarding/presentation/onboarding_screen.dart: patch did not apply: unt: unexpected line: ```
+
+error: patch; Visual clutter: each page shows GlowRing+IconOrb, title, body, AND extra content simultaneously — too many competing elements
