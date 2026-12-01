@@ -11,3 +11,4 @@ error: patch; Visual clutter: each page shows GlowRing+IconOrb, title, body, AND
 - 12-01 15:42 improve lib/features/notes/application/note_text.dart: no patch; Pure logic file (only `flutter/services.dart`); no widgets, so layout, spacing, color, radius, button-size, and RTL-padding house rules do not apply — no UI ove
 - 12-01 18:37 task lib/features/habits/presentation/habit_detail_screen.dart: no patch; The habit history UI (_HabitBody and day cell widgets) is implemented in unprovided part files (habit_detail_screen/habit_body.dart and habit_detail_screen/day_
 - 12-01 19:31 improve lib/features/notes/data/notes_transfer.dart: no patch; no findings
+- 12-01 23:13 improve lib/features/notes/presentation/note_editing_controller.dart: patch did not apply: error: patch failed: lib/features/notes; Hardcoded accent color (0xFF6C4CFF) violates design system — must come from context.lux/Palette/ModuleHue
