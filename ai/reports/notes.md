@@ -1,0 +1,1 @@
+- 12-01 02:38 task lib/features/calendar/presentation/event_editor_screen.dart: critic rejected: Disables lines_longer_than_80_chars lint ru; Optional fields (recurrence, reminder, calendar, color, description, location, URL, task link) are all visible at once creating visual clutter and weak hierarch
