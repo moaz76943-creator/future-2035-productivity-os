@@ -12,3 +12,4 @@ error: patch; Visual clutter: each page shows GlowRing+IconOrb, title, body, AND
 - 12-01 18:37 task lib/features/habits/presentation/habit_detail_screen.dart: no patch; The habit history UI (_HabitBody and day cell widgets) is implemented in unprovided part files (habit_detail_screen/habit_body.dart and habit_detail_screen/day_
 - 12-01 19:31 improve lib/features/notes/data/notes_transfer.dart: no patch; no findings
 - 12-01 23:13 improve lib/features/notes/presentation/note_editing_controller.dart: patch did not apply: error: patch failed: lib/features/notes; Hardcoded accent color (0xFF6C4CFF) violates design system — must come from context.lux/Palette/ModuleHue
+- 12-01 23:23 improve lib/features/flashcards/presentation/widgets/starter_sheet.dart: critic rejected: Compilation failure: 'MaxLines' does not ex; Hardcoded icon size 44 in IconOrb — not tokenized, may not scale with large text or design system changes
