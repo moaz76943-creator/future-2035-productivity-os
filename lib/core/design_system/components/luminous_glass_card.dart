@@ -83,3 +83,48 @@ class LuminousGlassCard extends StatelessWidget {
     );
   }
 }
+
+/// Luminous glass choice chip for interactive tabs, filters, and presets.
+class LuminousChoiceChip extends StatelessWidget {
+  const LuminousChoiceChip({
+    super.key,
+    required this.label,
+    required this.selected,
+    required this.onSelected,
+    this.accentColor,
+    this.tooltip,
+  });
+
+  final Widget label;
+  final bool selected;
+  final ValueChanged<bool> onSelected;
+  final Color? accentColor;
+  final String? tooltip;
+
+  @override
+  Widget build(BuildContext context) {
+    final tint = accentColor ?? Theme.of(context).colorScheme.primary;
+    final activeBg = Color.alphaBlend(
+      tint.withValues(alpha: 0.16),
+      Colors.white.withValues(alpha: 0.88),
+    );
+    return ChoiceChip(
+      label: label,
+      tooltip: tooltip,
+      selected: selected,
+      onSelected: onSelected,
+      showCheckmark: false,
+      selectedColor: activeBg,
+      backgroundColor: Colors.white.withValues(alpha: 0.56),
+      side: BorderSide(
+        color: selected
+            ? tint.withValues(alpha: 0.72)
+            : Colors.white.withValues(alpha: 0.75),
+        width: selected ? 1.4 : 1.0,
+      ),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(Radii.pill),
+      ),
+    );
+  }
+}
