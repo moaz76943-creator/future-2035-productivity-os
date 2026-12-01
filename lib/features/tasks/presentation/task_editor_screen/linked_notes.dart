@@ -1,5 +1,7 @@
 part of '../task_editor_screen.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 class _LinkedNotes extends ConsumerWidget {
   const _LinkedNotes({required this.taskId});
   final String taskId;
@@ -13,7 +15,8 @@ class _LinkedNotes extends ConsumerWidget {
       children: [
         _SubHeader(title: context.l10n.taskLinkedNotes),
         for (final n in notes)
-          LuxCard(
+          LuminousGlassCard(
+            accentColor: ModuleHue.notes.a,
             padding: const EdgeInsets.all(Space.sm),
             onTap: () => context.push(Routes.note(n.id)),
             child: Row(

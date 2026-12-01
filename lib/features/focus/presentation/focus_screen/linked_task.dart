@@ -1,5 +1,7 @@
 part of '../focus_screen.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 class _LinkedTask extends ConsumerWidget {
   const _LinkedTask({
     required this.taskId,
@@ -18,7 +20,8 @@ class _LinkedTask extends ConsumerWidget {
     final id = taskId;
     final task = id == null ? null : ref.watch(taskByIdProvider(id)).value;
     final title = task?.title;
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.tasks.a,
       onTap: enabled ? onPick : null,
       semanticLabel: title == null ? l10n.focusLinkTask : '${l10n.focusLinkedTask}: $title',
       child: Row(

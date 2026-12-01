@@ -1,5 +1,7 @@
 part of '../focus_screen.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 class _HistorySliver extends ConsumerWidget {
   const _HistorySliver({required this.onDelete});
   final ValueChanged<FocusSessionRow> onDelete;
@@ -51,8 +53,9 @@ class _HistoryRow extends StatelessWidget {
     final duration = fmt.duration(Duration(seconds: row.activeSeconds));
     final when = fmt.dateTime(row.startedAt);
     final completed = row.outcome == SessionOutcome.completed.name;
-    return LuxCard(
-      elevated: false,
+    return LuminousGlassCard(
+      muted: true,
+      accentColor: ModuleHue.focus.a,
       padding: const EdgeInsetsDirectional.fromSTEB(Space.md, Space.sm, Space.xs, Space.sm),
       child: Row(
         children: [
