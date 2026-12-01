@@ -11,6 +11,7 @@ import '../../settings/application/settings_providers.dart';
 import '../../settings/presentation/language_chips.dart';
 import '../../settings/presentation/language_options.dart';
 
+import '../../core/design_system/components/luminous_glass_card.dart';
 /// First-run introduction: welcome, privacy, language and reminders.
 /// Finishing (or skipping) stores `onboardingDone`; the router then
 /// redirects to Home.
@@ -119,7 +120,8 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                       hue: _hues[2],
                       title: l10n.onboardLanguageTitle,
                       body: l10n.onboardingLanguageBody,
-                      extra: const LuxCard(
+                      extra: LuminousGlassCard(
+                        accentColor: ModuleHue.focus.a,
                         padding: EdgeInsets.symmetric(vertical: Space.xs),
                         child: LanguageOptionList(),
                       ),
@@ -266,7 +268,8 @@ class _PrivacyPoints extends StatelessWidget {
       (Icons.person_off_rounded, l10n.onboardingPrivatePointAccount),
       (Icons.visibility_off_rounded, l10n.onboardingPrivatePointTracking),
     ];
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.focus.a,
       child: Column(
         children: [
           for (final (icon, text) in points)
@@ -292,7 +295,8 @@ class _RemindersToggle extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final on = ref.watch(settingsProvider.select((s) => s.notificationsEnabled));
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.focus.a,
       padding: const EdgeInsets.symmetric(vertical: Space.xs),
       child: SwitchListTile(
         key: const ValueKey('onboard-reminders'),
