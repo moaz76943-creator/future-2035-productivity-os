@@ -1,5 +1,7 @@
 part of '../review_screen.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 class _FlipCard extends StatelessWidget {
   const _FlipCard({
     super.key,
@@ -160,7 +162,8 @@ class _FlipCard extends StatelessWidget {
         ),
       ],
     );
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.flashcards.a,
       key: ValueKey(showBack),
       radius: Radii.xl,
       padding: const EdgeInsets.all(Space.xl),

@@ -5180,37 +5180,9 @@
   "@flashListenEmpty": {
     "description": "Listen mode cannot start: no cards in the list"
   },
-  "flashViewTable": "Table",
-  "@flashViewTable": {
-    "description": "View option: cards as a two-column table"
-  },
-  "flashViewCards": "Cards",
-  "@flashViewCards": {
-    "description": "View option: cards as tiles"
-  },
   "flashSwapSides": "Swap columns",
   "@flashSwapSides": {
     "description": "Button: swap the two columns (which side comes first)"
-  },
-  "flashSort": "Sort",
-  "@flashSort": {
-    "description": "Menu: order of the card list"
-  },
-  "flashSortNewest": "Newest first",
-  "@flashSortNewest": {
-    "description": "Sort option"
-  },
-  "flashSortAlpha": "A to Z",
-  "@flashSortAlpha": {
-    "description": "Sort option: alphabetical"
-  },
-  "flashSortDue": "Due first",
-  "@flashSortDue": {
-    "description": "Sort option"
-  },
-  "flashSortHard": "Hardest first",
-  "@flashSortHard": {
-    "description": "Sort option"
   },
   "flashPasteCards": "Paste cards",
   "@flashPasteCards": {
@@ -5231,10 +5203,6 @@
   "flashToday": "Today",
   "@flashToday": {
     "description": "Title of today's study activity card"
-  },
-  "flashStudyNow": "Study",
-  "@flashStudyNow": {
-    "description": "Button on a deck: start studying it"
   },
   "flashTodayAnswered": "{count, plural, =0{No cards answered} =1{1 card answered} other{{count} cards answered}}",
   "@flashTodayAnswered": {
@@ -6194,17 +6162,9 @@
   "@flashShareDeck": {
     "description": "Deck menu: share the whole deck as a file a friend can import"
   },
-  "flashSortManual": "My order (drag)",
-  "@flashSortManual": {
-    "description": "Sort option: my own order (drag)"
-  },
   "flashReorderHint": "Hold the handle and drag a card to move it.",
   "@flashReorderHint": {
     "description": "Hint above the draggable card list"
-  },
-  "flashReorderNeedsAll": "Clear the search and filters to drag cards.",
-  "@flashReorderNeedsAll": {
-    "description": "Shown when my-order sort is on but a filter/search hides cards"
   },
   "flashDragHandle": "Drag to move",
   "@flashDragHandle": {
@@ -6574,22 +6534,6 @@
   "flashArrangeDecks": "Arrange decks",
   "@flashArrangeDecks": {
     "description": "Action/sheet title: drag decks into order"
-  },
-  "flashDeckActions": "Deck options",
-  "@flashDeckActions": {
-    "description": "Tooltip: actions for one deck in the list"
-  },
-  "starterBrowse": "Ready-made decks",
-  "@starterBrowse": {
-    "description": "Decks list: card inviting to add a ready-made deck"
-  },
-  "starterBrowseHint": "Add one in a tap and start learning",
-  "@starterBrowseHint": {
-    "description": "Decks list: subtitle of the ready-made decks card"
-  },
-  "dashOpenDecks": "Open your cards",
-  "@dashOpenDecks": {
-    "description": "Home review card when nothing is due: invites to open the decks"
   },
   "speechVoiceNumber": "Voice {n}",
   "@speechVoiceNumber": {

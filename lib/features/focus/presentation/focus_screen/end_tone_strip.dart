@@ -48,8 +48,9 @@ class EndToneStrip extends ConsumerWidget {
           runSpacing: Space.xs,
           children: [
             for (final t in EndTone.values)
-              ChoiceChip(
+              LuminousChoiceChip(
                 key: Key('focusTone_${t.name}'),
+                accentColor: ModuleHue.focus.a,
                 label: Text(endToneName(l10n, t)),
                 selected: t == current,
                 onSelected: (_) => pick(t),

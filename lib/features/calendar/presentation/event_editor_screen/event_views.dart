@@ -1,5 +1,7 @@
 part of '../event_editor_screen.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 extension _EventEditorViews on _EventEditorScreenState {
   Widget _label(BuildContext context, String text) => Padding(
     padding: const EdgeInsets.only(bottom: Space.xs),
@@ -10,7 +12,8 @@ extension _EventEditorViews on _EventEditorScreenState {
     final l10n = context.l10n;
     final fmt = context.fmt;
     final lux = context.lux;
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.calendar.a,
       padding: EdgeInsets.zero,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -71,7 +74,8 @@ extension _EventEditorViews on _EventEditorScreenState {
       padding: const EdgeInsets.only(bottom: Space.sm),
       child: Semantics(
         liveRegion: true,
-        child: LuxCard(
+        child: LuminousGlassCard(
+          accentColor: ModuleHue.calendar.a,
           elevated: false,
           color: lux.warning.withValues(alpha: 0.08),
           padding: const EdgeInsets.symmetric(horizontal: Space.md, vertical: Space.sm),

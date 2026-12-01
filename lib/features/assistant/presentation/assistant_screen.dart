@@ -14,6 +14,7 @@ import '../data/remote_assistant.dart';
 import 'assistant_tools.dart';
 import 'provider_settings_sheet.dart';
 
+import '../../core/design_system/components/luminous_glass_card.dart';
 /// Optional productivity assistant. Every tool in the on-device section is
 /// deterministic and local; the AI provider section only works after the
 /// user configures their own provider and confirms each request.
@@ -106,7 +107,8 @@ class AssistantScreen extends ConsumerWidget {
             ),
             Padding(
               padding: const EdgeInsetsDirectional.fromSTEB(Space.page, Space.sm, Space.page, 0),
-              child: LuxCard(
+              child: LuminousGlassCard(
+                accentColor: ModuleHue.notes.a,
                 onTap: () => showProviderSettings(context),
                 child: Row(
                   children: [
@@ -162,7 +164,8 @@ class _ToolCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsetsDirectional.fromSTEB(Space.page, 0, Space.page, Space.sm),
-      child: LuxCard(
+      child: LuminousGlassCard(
+        accentColor: ModuleHue.notes.a,
         onTap: onTap,
         semanticLabel: '$title. $description',
         child: ExcludeSemantics(

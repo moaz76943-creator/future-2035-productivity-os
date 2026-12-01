@@ -13,6 +13,7 @@ import '../application/projects_providers.dart';
 import '../data/milestones_repository.dart';
 import 'projects_screen.dart';
 
+import '../../core/design_system/components/luminous_glass_card.dart';
 /// Project milestones: dated checkpoints that also appear on the calendar and
 /// count toward project progress.
 class MilestonesSection extends ConsumerWidget {
@@ -43,7 +44,8 @@ class MilestonesSection extends ConsumerWidget {
           for (final m in items)
             Padding(
               padding: const EdgeInsets.only(bottom: Space.xs),
-              child: LuxCard(
+              child: LuminousGlassCard(
+                accentColor: ModuleHue.projects.a,
                 key: ValueKey('milestone-${m.id}'),
                 padding: const EdgeInsetsDirectional.fromSTEB(
                   Space.xxs,

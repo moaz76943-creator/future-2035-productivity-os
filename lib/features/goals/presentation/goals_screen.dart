@@ -17,6 +17,7 @@ import '../data/goals_repository.dart';
 import 'widgets/goal_editor_sheet.dart';
 import 'widgets/goal_visuals.dart';
 
+import '../../core/design_system/components/luminous_glass_card.dart';
 class GoalsScreen extends ConsumerStatefulWidget {
   const GoalsScreen({super.key});
 
@@ -119,7 +120,8 @@ class _GoalsScreenState extends ConsumerState<GoalsScreen> {
     );
   }
 
-  Widget _chip(String label, bool selected, VoidCallback onTap, {IconData? icon}) => ChoiceChip(
+  Widget _chip(String label, bool selected, VoidCallback onTap, {IconData? icon}) => LuminousChoiceChip(
+    accentColor: ModuleHue.goals.a,
     label: Text(label),
     avatar: icon == null ? null : Icon(icon, size: 16),
     selected: selected,
@@ -170,7 +172,8 @@ class GoalCard extends ConsumerWidget {
         GoalProgress(current: 0, target: goal.target);
     final progressText = goalProgressText(context, progress, goal.unit);
     final muted = status == GoalStatus.paused;
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.goals.a,
       key: ValueKey('goal-card-${goal.id}'),
       onTap: () => context.push(Routes.goal(goal.id)),
       accent: muted ? null : ModuleHue.goals.a,

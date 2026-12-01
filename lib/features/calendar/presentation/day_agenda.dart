@@ -6,10 +6,12 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/indicators.dart';
 import '../../../core/design_system/components/states.dart';
 import '../../../core/design_system/components/surfaces.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 import '../../../core/design_system/tokens.dart';
 import '../data/events_repository.dart';
 import 'event_style.dart';
 
+import '../../core/design_system/components/luminous_glass_card.dart';
 /// Warning shown when a day contains overlapping timed events.
 class ConflictBanner extends StatelessWidget {
   const ConflictBanner({super.key});
@@ -19,7 +21,8 @@ class ConflictBanner extends StatelessWidget {
     final lux = context.lux;
     return Padding(
       padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.sm),
-      child: LuxCard(
+      child: LuminousGlassCard(
+        accentColor: ModuleHue.calendar.a,
         elevated: false,
         color: lux.warning.withValues(alpha: 0.08),
         padding: const EdgeInsets.symmetric(horizontal: Space.md, vertical: Space.sm),
@@ -110,9 +113,9 @@ class DayAgenda extends StatelessWidget {
           for (final (m, p) in milestones)
             Padding(
               padding: const EdgeInsets.only(bottom: Space.sm),
-              child: LuxCard(
-                key: ValueKey('cal-milestone-${m.id}'),
-                elevated: false,
+              child: LuminousGlassCard(
+                  key: ValueKey('cal-milestone-${m.id}'),
+                  accentColor: Color(p.color),
                 onTap: onOpenProject == null ? null : () => onOpenProject!(p.id),
                 padding: const EdgeInsetsDirectional.fromSTEB(
                   Space.md,
@@ -187,8 +190,8 @@ class EventRowTile extends StatelessWidget {
     final color = EventStyle.colorOf(e);
     final time = EventStyle.timeRange(context, occurrence);
     final recurring = EventStyle.isRecurring(e);
-    return LuxCard(
-      accent: color,
+    return LuminousGlassCard(
+        accentColor: color,
       onTap: onTap,
       padding: const EdgeInsetsDirectional.fromSTEB(Space.lg, Space.sm, Space.md, Space.sm),
       semanticLabel: [
@@ -246,9 +249,9 @@ class _TaskDueTile extends StatelessWidget {
     final lux = context.lux;
     final l10n = context.l10n;
     final due = task.dueAt?.toLocal();
-    return LuxCard(
-      onTap: onTap,
-      elevated: false,
+    return LuminousGlassCard(
+        onTap: onTap,
+        accentColor: ModuleHue.tasks.a,
       padding: const EdgeInsetsDirectional.fromSTEB(Space.md, Space.xs, Space.xxs, Space.xs),
       child: Row(
         children: [

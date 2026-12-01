@@ -1,5 +1,7 @@
 part of '../tasks_screen.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 class _FilterSheet extends ConsumerWidget {
   const _FilterSheet();
 
@@ -54,7 +56,8 @@ class _FilterSheet extends ConsumerWidget {
             Text(l10n.filterTitle, style: context.text.titleLarge),
             section(l10n.actionSort, [
               for (final s in TaskSort.values)
-                ChoiceChip(
+                LuminousChoiceChip(
+                  accentColor: ModuleHue.tasks.a,
                   label: Text(sortLabel(s)),
                   selected: f.sort == s,
                   onSelected: (_) => ctrl.set(rebuild(sort: s)),
@@ -63,13 +66,15 @@ class _FilterSheet extends ConsumerWidget {
             // Only when projects exist (or one is filtered): no empty "all projects" row.
             if (projects.isNotEmpty || f.projectId != null)
               section(l10n.taskProject, [
-                ChoiceChip(
+                LuminousChoiceChip(
+                  accentColor: ModuleHue.tasks.a,
                   label: Text(l10n.filterAllProjects),
                   selected: f.projectId == null,
                   onSelected: (_) => ctrl.set(rebuild(projectId: null)),
                 ),
                 for (final p in projects)
-                  ChoiceChip(
+                  LuminousChoiceChip(
+                    accentColor: ModuleHue.tasks.a,
                     avatar: CircleAvatar(backgroundColor: Color(p.color), radius: 6),
                     label: Text(p.name),
                     selected: f.projectId == p.id,
@@ -77,13 +82,15 @@ class _FilterSheet extends ConsumerWidget {
                   ),
               ]),
             section(l10n.tasksFilterPriorityAtLeast, [
-              ChoiceChip(
+              LuminousChoiceChip(
+                accentColor: ModuleHue.tasks.a,
                 label: Text(l10n.filterAnyPriority),
                 selected: f.minPriority == null,
                 onSelected: (_) => ctrl.set(rebuild(minPriority: null)),
               ),
               for (final p in [1, 2, 3, 4])
-                ChoiceChip(
+                LuminousChoiceChip(
+                  accentColor: ModuleHue.tasks.a,
                   avatar: Icon(PriorityStyle.icon(p), size: 16, color: PriorityStyle.color(p)),
                   label: Text(PriorityStyle.label(l10n, p)),
                   selected: f.minPriority == p,
@@ -92,13 +99,15 @@ class _FilterSheet extends ConsumerWidget {
             ]),
             if (categories.isNotEmpty)
               section(l10n.tasksFilterCategory, [
-                ChoiceChip(
+                LuminousChoiceChip(
+                  accentColor: ModuleHue.tasks.a,
                   label: Text(l10n.tasksFilterAnyCategory),
                   selected: f.category == null,
                   onSelected: (_) => ctrl.set(rebuild(category: null)),
                 ),
                 for (final c in categories)
-                  ChoiceChip(
+                  LuminousChoiceChip(
+                    accentColor: ModuleHue.tasks.a,
                     label: Text(c),
                     selected: f.category == c,
                     onSelected: (_) => ctrl.set(rebuild(category: c)),
@@ -106,13 +115,15 @@ class _FilterSheet extends ConsumerWidget {
               ]),
             if (labels.isNotEmpty)
               section(l10n.tasksFilterLabel, [
-                ChoiceChip(
+                LuminousChoiceChip(
+                  accentColor: ModuleHue.tasks.a,
                   label: Text(l10n.tasksFilterAnyLabel),
                   selected: f.labelId == null,
                   onSelected: (_) => ctrl.set(rebuild(labelId: null)),
                 ),
                 for (final lb in labels)
-                  ChoiceChip(
+                  LuminousChoiceChip(
+                    accentColor: ModuleHue.tasks.a,
                     avatar: CircleAvatar(backgroundColor: Color(lb.color), radius: 6),
                     label: Text(lb.name),
                     selected: f.labelId == lb.id,

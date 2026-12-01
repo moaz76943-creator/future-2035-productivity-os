@@ -1,5 +1,7 @@
 part of '../note_editor_screen.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 /// Rebuilds [builder] with the direction of the field's first strong
 /// character, falling back to the ambient direction.
 class _DirectionalField extends StatelessWidget {
@@ -242,7 +244,8 @@ class _BacklinksSection extends ConsumerWidget {
           for (final n in links)
             Padding(
               padding: const EdgeInsets.only(bottom: Space.xs),
-              child: LuxCard(
+              child: LuminousGlassCard(
+                accentColor: ModuleHue.notes.a,
                 elevated: false,
                 accent: ModuleHue.notes.b,
                 padding: const EdgeInsetsDirectional.fromSTEB(

@@ -1,5 +1,7 @@
 part of '../dashboard_screen.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 class _Header extends ConsumerWidget {
   const _Header();
 
@@ -154,7 +156,8 @@ class _FocusSection extends ConsumerWidget {
     final fmt = context.fmt;
     return Padding(
       padding: const EdgeInsets.fromLTRB(Space.page, Space.lg, Space.page, 0),
-      child: LuxCard(
+      child: LuminousGlassCard(
+        accentColor: ModuleHue.focus.a,
         glass: true,
         radius: Radii.xl,
         onTap: () => context.go(Routes.focus),
@@ -246,7 +249,8 @@ class _AgendaSection extends ConsumerWidget {
           for (final o in items.take(4))
             Padding(
               padding: const EdgeInsets.only(bottom: Space.xs),
-              child: LuxCard(
+              child: LuminousGlassCard(
+                accentColor: ModuleHue.focus.a,
                 glass: true,
                 padding: const EdgeInsets.all(Space.sm),
                 accent: o.event.color == null ? null : Color(o.event.color!),

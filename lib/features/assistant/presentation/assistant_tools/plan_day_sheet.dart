@@ -1,5 +1,7 @@
 part of '../assistant_tools.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 // ---------------------------------------------------------------------------
 // Plan my day
 
@@ -155,7 +157,8 @@ class _Row extends StatelessWidget {
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsets.only(bottom: Space.xs),
-      child: LuxCard(
+      child: LuminousGlassCard(
+        accentColor: ModuleHue.notes.a,
         accent: accent,
         elevated: false,
         padding: const EdgeInsetsDirectional.fromSTEB(Space.md, Space.sm, Space.md, Space.sm),
@@ -319,7 +322,8 @@ class _NoteHeader extends StatelessWidget {
     final l10n = context.l10n;
     return Padding(
       padding: const EdgeInsets.only(bottom: Space.sm),
-      child: LuxCard(
+      child: LuminousGlassCard(
+        accentColor: ModuleHue.notes.a,
         elevated: false,
         padding: const EdgeInsetsDirectional.fromSTEB(Space.md, Space.xs, Space.xs, Space.xs),
         child: Row(

@@ -1,5 +1,7 @@
 part of '../focus_screen.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 class _FocusScreenState extends ConsumerState<FocusScreen> with WidgetsBindingObserver {
   Timer? _ticker;
   late final FlipToFocus _flip = FlipToFocus(ref);
@@ -335,7 +337,8 @@ class _InfoBanner extends StatelessWidget {
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsetsDirectional.only(bottom: Space.sm),
-      child: LuxCard(
+      child: LuminousGlassCard(
+        accentColor: ModuleHue.focus.a,
         elevated: false,
         accent: ModuleHue.focus.a,
         child: Column(

@@ -1,5 +1,7 @@
 part of '../analytics_screen.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 class _AnalyticsScreenState extends ConsumerState<AnalyticsScreen> {
   AnalyticsRange _range = AnalyticsRange.week;
 
@@ -209,7 +211,8 @@ class _EstimatedCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final value = context.fmt.minutes(minutes);
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.focus.a,
       accent: ModuleHue.goals.b,
       semanticLabel: '${l10n.statEstimated}: $value, ${l10n.statEstimatedNote}',
       child: ExcludeSemantics(
@@ -286,7 +289,8 @@ class _DayChartCard extends StatelessWidget {
         SectionHeader(title: title),
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: Space.page),
-          child: LuxCard(
+          child: LuminousGlassCard(
+            accentColor: ModuleHue.focus.a,
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
@@ -320,13 +324,14 @@ class _ProjectTimeCard extends StatelessWidget {
     final l10n = context.l10n;
     final fmt = context.fmt;
     if (slices.isEmpty) {
-      return LuxCard(child: Text(l10n.analyticsNoFocus, style: context.text.bodyMedium));
+      return LuminousGlassCard(accentColor: ModuleHue.focus.a,child: Text(l10n.analyticsNoFocus, style: context.text.bodyMedium));
     }
     final maxS = slices.map((s) => s.seconds).fold<int>(0, math.max);
     final total = slices.fold<int>(0, (a, s) => a + s.seconds);
     String name(ProjectSlice s) =>
         s.projectId == null || s.name.trim().isEmpty ? l10n.analyticsUnassigned : s.name;
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.focus.a,
       semanticLabel: l10n.chartSemanticsTotal(
         l10n.chartTimeByProject,
         fmt.duration(Duration(seconds: total)),
