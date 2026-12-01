@@ -9,3 +9,4 @@
 
 error: patch; Visual clutter: each page shows GlowRing+IconOrb, title, body, AND extra content simultaneously — too many competing elements
 - 12-01 15:42 improve lib/features/notes/application/note_text.dart: no patch; Pure logic file (only `flutter/services.dart`); no widgets, so layout, spacing, color, radius, button-size, and RTL-padding house rules do not apply — no UI ove
+- 12-01 18:37 task lib/features/habits/presentation/habit_detail_screen.dart: no patch; The habit history UI (_HabitBody and day cell widgets) is implemented in unprovided part files (habit_detail_screen/habit_body.dart and habit_detail_screen/day_
