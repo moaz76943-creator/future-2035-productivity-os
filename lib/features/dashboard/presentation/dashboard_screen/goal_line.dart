@@ -51,9 +51,8 @@ class _ReviewSection extends ConsumerWidget {
     if (due == null) return const SizedBox.shrink();
     return _Section(
       title: l10n.dashReview,
-      child: LuxCard(
-        onTap: () => context.push(Routes.flashcards),
-        child: Row(
+      child: LuminousGlassCard(accentColor: ModuleHue.flashcards.a,
+          onTap: () => context.push(Routes.flashcards),) Row(
           children: [
             const IconOrb(icon: Icons.style_outlined, hue: ModuleHue.flashcards, size: 44),
             const SizedBox(width: Space.md),
@@ -106,10 +105,9 @@ class _NoteChip extends StatelessWidget {
     final body = note.body.replaceAll(RegExp(r'[#*_>`\[\]]'), '').trim();
     return SizedBox(
       width: 200,
-      child: LuxCard(
-        accent: ModuleHue.notes.a,
-        onTap: () => context.push(Routes.note(note.id)),
-        child: Column(
+      child: LuminousGlassCard(
+        accentColor: ModuleHue.notes.a,
+        onTap: () => context.push(Routes.note(note.id)),) Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
@@ -177,13 +175,12 @@ class _InsightSection extends ConsumerWidget {
     };
     return _Section(
       title: l10n.dashInsight,
-      child: LuxCard(
-        accent: Palette.champagne,
+      child: LuminousGlassCard(
+        accentColor: Palette.champagne,
         // Shell branches are switched with go(); other screens are pushed.
         onTap: () => const {Routes.tasks, Routes.focus, Routes.calendar}.contains(route)
             ? context.go(route)
-            : context.push(route),
-        child: Row(
+            : context.push(route),) Row(
           children: [
             Icon(icon, color: Palette.champagne),
             const SizedBox(width: Space.md),
