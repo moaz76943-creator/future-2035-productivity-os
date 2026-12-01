@@ -13,6 +13,7 @@ import '../../settings/application/settings_providers.dart';
 import '../../settings/data/settings_repository.dart';
 import '../domain/focus_engine.dart';
 
+import '../../core/design_system/components/luminous_glass_card.dart';
 /// Inline session plan under the timer: number of focus sessions, focus and
 /// break lengths, long-break rhythm and automation, adjusted with − / +
 /// (hold to repeat). Saved plans are one tap away. Changes apply to the
@@ -38,8 +39,9 @@ class SessionPlanCard extends ConsumerWidget {
       skipLastBreak: s.skipLastBreak,
     ).seriesLength;
 
-    return LuxCard(
+    return LuminousGlassCard(
       key: const Key('sessionPlanCard'),
+      accentColor: ModuleHue.focus.a,
       padding: const EdgeInsets.fromLTRB(Space.md, Space.sm, Space.md, Space.sm),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
