@@ -1,5 +1,7 @@
 part of '../assistant_tools.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 class _SummarizeSheetState extends ConsumerState<SummarizeSheet> {
   NoteRow? _note;
   bool _busy = false;
@@ -79,7 +81,7 @@ class _SummarizeSheetState extends ConsumerState<SummarizeSheet> {
         if (_summary != null) ...[
           Text(l10n.assistantSummaryTitle, style: context.text.titleMedium),
           const SizedBox(height: Space.xs),
-          LuxCard(child: SelectableText(_summary!, style: context.text.bodyMedium)),
+          LuminousGlassCard(accentColor: ModuleHue.notes.a,child: SelectableText(_summary!, style: context.text.bodyMedium)),
           const SizedBox(height: Space.xs),
           Text(l10n.assistantSummaryNote(host), style: context.text.bodySmall),
         ],
