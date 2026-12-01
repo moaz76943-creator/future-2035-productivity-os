@@ -220,7 +220,6 @@
   "examAllLearnt": "todos aprendidos, continue a revisar",
   "backupDriveHint": "Para guardar uma cópia online, escolha o Google Drive (ou outro app de nuvem) no ecrã de guardar que abre em seguida.",
   "flashShareDeck": "Partilhar baralho com um amigo",
-  "flashSortManual": "A minha ordem (arrastar)",
   "reportEmpty": "Nada registado neste mês ainda.",
   "reportSave": "Guardar como PDF ou Word",
   "storageLow": "O seu telefone está quase cheio. Liberte espaço para que backups e lembretes continuem a funcionar.",
@@ -237,7 +236,6 @@
   "autoBackupCheckFailed": "Verificado {date}: não foi possível abrir o último backup. Guarde um ficheiro de backup nas Definições.",
   "smartReviewTimeTitle": "Costuma estudar por volta das {time}",
   "focusAdjustTitle": "A sua sessão",
-  "dashOpenDecks": "Abra os seus cartões",
   "wordsSubtitle": "Use a sua própria palavra para qualquer texto",
   "wordsHint": "Toque num texto para mudá-lo. As suas palavras valem só para este idioma e ficam nos backups."
 }
