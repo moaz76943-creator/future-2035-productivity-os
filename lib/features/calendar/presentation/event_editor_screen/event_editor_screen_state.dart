@@ -1,5 +1,7 @@
 part of '../event_editor_screen.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 class _EventEditorScreenState extends ConsumerState<EventEditorScreen> {
   /// setState for the extension parts (keeps setState protected).
   void _update(VoidCallback fn) => setState(fn);
@@ -111,7 +113,8 @@ class _EventEditorScreenState extends ConsumerState<EventEditorScreen> {
             runSpacing: Space.xs,
             children: [
               for (final k in EventKind.values)
-                ChoiceChip(
+                LuminousChoiceChip(
+                  accentColor: ModuleHue.calendar.a,
                   avatar: Icon(
                     EventStyle.kindIcon(k),
                     size: 18,
@@ -128,7 +131,8 @@ class _EventEditorScreenState extends ConsumerState<EventEditorScreen> {
           _timesCard(context),
           const SizedBox(height: Space.sm),
           _conflictWarning(context),
-          LuxCard(
+          LuminousGlassCard(
+            accentColor: ModuleHue.calendar.a,
             padding: EdgeInsets.zero,
             child: Column(
               children: [

@@ -24,6 +24,7 @@ import 'project_editor_sheet.dart';
 import 'project_visuals.dart';
 import 'projects_screen.dart';
 
+import '../../core/design_system/components/luminous_glass_card.dart';
 final _projectFocusProvider = StreamProvider.autoDispose.family<int, String>(
   (ref, id) => ref.watch(projectsRepositoryProvider).watchFocusSeconds(id),
 );
@@ -258,7 +259,8 @@ class _Detail extends ConsumerWidget {
           for (final n in notes)
             Padding(
               padding: const EdgeInsets.only(bottom: Space.xs),
-              child: LuxCard(
+              child: LuminousGlassCard(
+                accentColor: ModuleHue.projects.a,
                 padding: const EdgeInsets.all(Space.sm),
                 onTap: () => context.push(Routes.note(n.id)),
                 child: Row(
