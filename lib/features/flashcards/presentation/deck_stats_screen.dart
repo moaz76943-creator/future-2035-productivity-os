@@ -15,6 +15,7 @@ import '../../../l10n/gen/app_localizations.dart';
 import '../application/flashcards_providers.dart';
 import '../data/flashcards_repository.dart';
 
+import '../../core/design_system/components/luminous_glass_card.dart';
 const _hue = ModuleHue.flashcards;
 
 final deckInsightsProvider = FutureProvider.autoDispose.family<DeckInsights, String>((
@@ -141,7 +142,8 @@ class _Body extends StatelessWidget {
             title: l10n.flashcardsStatActivity(d.reviewsInRange),
             padding: const EdgeInsets.fromLTRB(0, Space.xl, 0, Space.sm),
           ),
-          LuxCard(
+          LuminousGlassCard(
+            accentColor: ModuleHue.flashcards.a,
             child: GlowBarChart(
               points: points,
               hue: _hue,
@@ -162,7 +164,8 @@ class _Body extends StatelessWidget {
             for (final r in d.recent)
               Padding(
                 padding: const EdgeInsets.only(bottom: Space.xs),
-                child: LuxCard(
+                child: LuminousGlassCard(
+                  accentColor: ModuleHue.flashcards.a,
                   elevated: false,
                   padding: const EdgeInsets.symmetric(horizontal: Space.md, vertical: Space.sm),
                   child: Row(

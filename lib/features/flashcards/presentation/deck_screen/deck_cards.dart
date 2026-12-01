@@ -1,5 +1,7 @@
 part of '../deck_screen.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 extension _DeckCards on _DeckScreenState {
   List<Widget> _cardSlivers(DeckRow deck) {
     final l10n = context.l10n;
@@ -114,7 +116,8 @@ extension _DeckCards on _DeckScreenState {
                 SliverToBoxAdapter(
                   child: Padding(
                     padding: const EdgeInsets.fromLTRB(Space.page, Space.sm, Space.page, 0),
-                    child: LuxCard(
+                    child: LuminousGlassCard(
+                      accentColor: ModuleHue.flashcards.a,
                       key: const Key('bulkBar'),
                       elevated: false,
                       padding: const EdgeInsets.symmetric(horizontal: Space.xs, vertical: 2),

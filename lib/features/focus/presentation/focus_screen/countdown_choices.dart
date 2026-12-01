@@ -1,5 +1,7 @@
 part of '../focus_screen.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 class _CountdownChoices extends StatelessWidget {
   const _CountdownChoices({required this.value, required this.onChanged});
   final int value;
@@ -8,7 +10,8 @@ class _CountdownChoices extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.focus.a,
       padding: const EdgeInsets.fromLTRB(Space.md, Space.xs, Space.md, Space.md),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -119,7 +122,8 @@ class _TimerHero extends ConsumerWidget {
       color: Colors.white,
       shadows: _timerTextShadow,
     );
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.focus.a,
       onTap: a == null ? onAdjust : null,
       semanticLabel: a == null && onAdjust != null ? l10n.focusTapToAdjust : null,
       color: DeepFocusVisuals.tealPrimary,

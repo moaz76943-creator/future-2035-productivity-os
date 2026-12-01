@@ -1,5 +1,7 @@
 part of '../review_screen.dart';
 
+
+import '../../../core/design_system/components/luminous_glass_card.dart';
 extension _ReviewViews on _ReviewScreenState {
   Widget _body(BuildContext context) {
     final l10n = context.l10n;
@@ -305,7 +307,8 @@ extension _ReviewViews on _ReviewScreenState {
           for (final c in mistakes)
             Padding(
               padding: const EdgeInsets.only(bottom: Space.xs),
-              child: LuxCard(
+              child: LuminousGlassCard(
+                accentColor: ModuleHue.flashcards.a,
                 elevated: false,
                 padding: const EdgeInsets.all(Space.sm),
                 child: Row(
