@@ -8,3 +8,4 @@
 - 12-01 14:42 task lib/features/onboarding/presentation/onboarding_screen.dart: patch did not apply: unt: unexpected line: ```
 
 error: patch; Visual clutter: each page shows GlowRing+IconOrb, title, body, AND extra content simultaneously — too many competing elements
+- 12-01 15:42 improve lib/features/notes/application/note_text.dart: no patch; Pure logic file (only `flutter/services.dart`); no widgets, so layout, spacing, color, radius, button-size, and RTL-padding house rules do not apply — no UI ove
