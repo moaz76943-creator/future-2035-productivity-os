@@ -8,40 +8,60 @@ class _QuickActions extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = context.l10n;
     final wide = MediaQuery.sizeOf(context).width >= 600;
-    final icon = wide ? 64.0 : 80.0;
+    final height = wide ? 190.0 : 156.0;
     Widget action(
       String key,
       IconData fallback,
       String label,
       String asset,
-      Future<void> Function() onTap, {
-      double scale = 1,
-    }) => Expanded(
+      Future<void> Function() onTap,
+    ) => Expanded(
       child: Semantics(
         button: true,
         label: label,
         excludeSemantics: true,
-        child: DeepFocusGlassCard(
+        child: Container(
           key: Key(key),
-          padding: const EdgeInsets.symmetric(vertical: Space.md, horizontal: Space.xs),
-          onTap: onTap,
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              // [scale] evens out art that fills less of its square (the note is wide and short).
-              Transform.scale(
-                scale: scale,
-                child: DeepFocusAssetIcon(assetPath: asset, size: icon, fallbackIcon: fallback),
-              ),
-              const SizedBox(height: Space.xs),
-              Text(
-                label,
-                textAlign: TextAlign.center,
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
-                style: context.text.titleSmall?.copyWith(height: 1.2),
-              ),
-            ],
+          height: height,
+          decoration: DeepFocusVisuals.glassCard(radius: 28),
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(27),
+            child: Stack(
+              fit: StackFit.expand,
+              children: [
+                // Full-bleed illustrated scene; the label sits on a soft glass strip.
+                Image.asset(
+                  asset,
+                  fit: BoxFit.cover,
+                  errorBuilder: (_, __, ___) => Icon(fallback, size: 56, color: DeepFocusVisuals.tealPrimary),
+                ),
+                Align(
+                  alignment: Alignment.bottomCenter,
+                  child: Container(
+                    width: double.infinity,
+                    padding: const EdgeInsets.symmetric(vertical: Space.xs, horizontal: Space.xs),
+                    color: Colors.white.withValues(alpha: 0.38),
+                    child: Text(
+                      label,
+                      textAlign: TextAlign.center,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: context.text.titleSmall?.copyWith(
+                        height: 1.2,
+                        fontWeight: FontWeight.w700,
+                        color: DeepFocusVisuals.textDark,
+                      ),
+                    ),
+                  ),
+                ),
+                Positioned.fill(
+                  child: Material(
+                    color: Colors.transparent,
+                    child: InkWell(onTap: onTap),
+                  ),
+                ),
+              ],
+            ),
           ),
         ),
       ),
@@ -50,11 +70,8 @@ class _QuickActions extends ConsumerWidget {
       await context.push<void>(route);
     }
 
-    Widget row(List<Widget> cards) => IntrinsicHeight(
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [cards[0], const SizedBox(width: Space.sm), cards[1]],
-      ),
+    Widget row(List<Widget> cards) => Row(
+      children: [cards[0], const SizedBox(width: Space.sm), cards[1]],
     );
     return Padding(
       padding: const EdgeInsets.fromLTRB(Space.md, Space.sm, Space.md, 0),
@@ -72,7 +89,7 @@ class _QuickActions extends ConsumerWidget {
                 () async {
               final id = await ref.read(notesRepositoryProvider).create();
               if (context.mounted) await context.push<void>(Routes.note(id));
-            }, scale: 1.25),
+            }),
           ]),
           const SizedBox(height: Space.sm),
           row([
