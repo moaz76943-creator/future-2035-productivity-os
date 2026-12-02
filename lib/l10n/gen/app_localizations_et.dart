@@ -966,8 +966,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get noteTitleHint => 'Pealkiri';
 
   @override
-  String get noteBodyHint =>
-      'Alustage kirjutamist…';
+  String get noteBodyHint => 'Alustage kirjutamist…';
 
   @override
   String get noteFavorite => 'Lemmik';
@@ -3122,9 +3121,6 @@ class AppLocalizationsEt extends AppLocalizations {
   String get cardFieldExplanation => 'Selgitus';
 
   @override
-  String get cardFieldPronunciation => 'Hääldus';
-
-  @override
   String get cardFieldNotes => 'Lisamärkused';
 
   @override
@@ -3861,28 +3857,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get flashListenEmpty => 'Kuulamiseks pole kaarte.';
 
   @override
-  String get flashViewTable => 'Tabel';
-
-  @override
-  String get flashViewCards => 'Kaardid';
-
-  @override
   String get flashSwapSides => 'Vaheta veerud';
-
-  @override
-  String get flashSort => 'Sordi';
-
-  @override
-  String get flashSortNewest => 'Uusimad ees';
-
-  @override
-  String get flashSortAlpha => 'A–Z';
-
-  @override
-  String get flashSortDue => 'Korratavad ees';
-
-  @override
-  String get flashSortHard => 'Raskeimad ees';
 
   @override
   String get flashPasteCards => 'Kleebi kaardid';
@@ -3898,9 +3873,6 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get flashToday => 'Täna';
-
-  @override
-  String get flashStudyNow => 'Õpi';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4660,13 +4632,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get flashShareDeck => 'Jaga pakki sõbraga';
 
   @override
-  String get flashSortManual => 'Minu järjestus (lohistamine)';
-
-  @override
   String get flashReorderHint => 'Hoidke pidet ja lohistage kaarti, et seda teisaldada.';
-
-  @override
-  String get flashReorderNeedsAll => 'Kaartide lohistamiseks tühjendage otsing ja filtrid.';
 
   @override
   String get flashDragHandle => 'Lohistage teisaldamiseks';
@@ -4936,18 +4902,6 @@ class AppLocalizationsEt extends AppLocalizations {
   String get flashArrangeDecks => 'Korralda pakid';
 
   @override
-  String get flashDeckActions => 'Paki valikud';
-
-  @override
-  String get starterBrowse => 'Valmis pakid';
-
-  @override
-  String get starterBrowseHint => 'Lisage ühe puudutusega ja alustage õppimist';
-
-  @override
-  String get dashOpenDecks => 'Ava oma kaardid';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'Hääl $n';
   }
@@ -4959,11 +4913,6 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Alusta pausi';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Alustage kohe ja lõpetate kõik kella $time-ks';
-  }
 
   @override
   String get focusCalmPacing => 'Rahulik tempo';
@@ -4988,175 +4937,12 @@ class AppLocalizationsEt extends AppLocalizations {
       'Süvenemisrežiimis: ekraaniga alla alustab, ülestõstmine peatab';
 
   @override
-  String get guardTitle => 'Segajate kaitse';
-
-  @override
-  String get guardSubtitle => 'Peatage segavad rakendused, kui keskendute';
-
-  @override
-  String get guardSwitch => 'Peata segavad rakendused';
-
-  @override
-  String get guardSwitchHint => 'Fookusseansside ajal ja Ajakaitse tundidel';
-
-  @override
-  String get guardNeedsAccess => 'Vajab hõlbustuslülitit: puudutage selle sisselülitamiseks';
-
-  @override
-  String get guardDisclosureTitle => 'Kuidas kaitse töötab';
-
-  @override
-  String get guardDisclosureBody =>
-      'Teie valitud rakenduste peatamiseks kasutab Deep Focus Androidi hõlbustusteenust, et näha, milline rakendus on avatud. Kui „Sulge Shorts ja Reels” on sees, kontrollib see ka, kas ekraanil on lühivideote mängija.\n\nSee ei loe ühtegi teksti, ei salvesta midagi nähtust ega saada midagi kuhugi: kõik jääb teie telefoni. Saate selle igal ajal hõlbustusseadetes välja lülitada.';
-
-  @override
-  String get guardAgree => 'Nõustu ja ava seaded';
-
-  @override
-  String get guardModeGentle => 'Leebe';
-
-  @override
-  String get guardModeStrict => 'Range';
-
-  @override
-  String get guardGentleHint => '5-sekundiline hingamispaus, siis otsustate teie';
-
-  @override
-  String get guardStrictHint => 'Valitud rakendused jäävad suletuks kuni fookusaja lõpuni';
-
-  @override
-  String get guardApps => 'Peatatavad rakendused';
-
-  @override
-  String get guardAppsAllowed => 'Lubatud rakendused';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count rakendust',
-      one: '1 rakendus',
-      zero: 'Veel pole midagi valitud',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Luba ainult valitud rakendused';
-
-  @override
-  String get guardAllowlistHint =>
-      'Kõik teised rakendused peatatakse; kõned, seaded ja klaviatuur töötavad alati';
-
-  @override
-  String get guardShorts => 'Sulge Shorts ja Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Alati, kui kaitse on sees. Garantiita: need rakendused muutuvad sageli';
-
-  @override
-  String get guardSchedule => 'Ajakaitse';
-
-  @override
-  String get guardScheduleHint => 'Kaitse ka valitud päevadel ja tundidel, näiteks koolis või tööl';
-
-  @override
-  String get guardFrom => 'Alates';
-
-  @override
-  String get guardTo => 'Kuni';
-
-  @override
-  String get guardSearchApps => 'Otsi rakendusi';
-
-  @override
-  String get guardNoApps => 'Rakendusi ei leitud';
-
-  @override
-  String get guardPrivacy =>
-      'Töötab ainult teie telefonis: kaitse näeb, milline rakendus on avatud, kuid mitte kunagi selle sisu, ega saada midagi.';
-
-  @override
-  String get guardBreathe => 'Hingake sisse… ja välja';
-
-  @override
-  String get guardQuestion => 'Kas vajate seda rakendust praegu?';
-
-  @override
-  String get guardBackToFocus => 'Tagasi fookusesse';
-
-  @override
-  String get guardOpenFive => 'Ava 5 minutiks';
-
-  @override
-  String get guardStrictBody => 'See rakendus on peatatud kuni teie fookusaja lõpuni.';
-
-  @override
-  String get guardShortsClosed => 'Lühivideod suletakse, kuni kaitse on sees';
-
-  @override
-  String get faqGuardQ => 'Kuidas peatada segavad rakendused, kui keskendun?';
-
-  @override
-  String get faqGuardA =>
-      'Avage Fookus → taimeri seaded → Segajate kaitse. Valige rakendused ja seejärel Leebe (5-sekundiline hingetõmme ja küsimus „Kas vajate seda rakendust praegu?”) või Range (need jäävad suletuks). See töötab fookusseansside ajal ja Ajakaitsega teie määratud päevadel ja tundidel. „Luba ainult valitud rakendused” peatab kõik muu; kõned, seaded ja klaviatuur töötavad alati. Android palub teil kaitse ühe korra hõlbustusseadetes sisse lülitada. See näeb ainult, milline rakendus on avatud, ega saada midagi.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Teisaldatud: $name';
   }
 
   @override
   String get notesDragHint => 'Hoidke märget ja lohistage see märkmikule';
-
-  @override
-  String get guardReviewCards => 'Korda hoopis kaarte';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Teid ootab $count kaarti',
-      one: 'Teid ootab 1 kaart',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Hädaolukord: hoidke 10 sekundit';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Hoidke edasi… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'See nädal';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count pausi',
-      one: '1 paus',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'tagasi fookusesse $count korda',
-      one: 'tagasi fookusesse 1 kord',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Nimeta sõnad ümber';
@@ -5222,4 +5008,64 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Selle keele sõnu alles valmistatakse ette.';
+
+  @override
+  String get flashViewTable => 'Tabel';
+
+  @override
+  String get flashViewCards => 'Kaardid';
+
+  @override
+  String get flashSort => 'Sordi';
+
+  @override
+  String get flashSortNewest => 'Uusimad ees';
+
+  @override
+  String get flashSortAlpha => 'A–Z';
+
+  @override
+  String get flashSortDue => 'Korratavad ees';
+
+  @override
+  String get flashSortHard => 'Raskeimad ees';
+
+  @override
+  String get flashStudyNow => 'Õpi';
+
+  @override
+  String get flashSortManual => 'Minu järjestus (lohistamine)';
+
+  @override
+  String get flashReorderNeedsAll => 'Kaartide lohistamiseks tühjendage otsing ja filtrid.';
+
+  @override
+  String get flashDeckActions => 'Paki valikud';
+
+  @override
+  String get starterBrowse => 'Valmis pakid';
+
+  @override
+  String get starterBrowseHint => 'Lisage ühe puudutusega ja alustage õppimist';
+
+  @override
+  String get dashOpenDecks => 'Ava oma kaardid';
+
+  @override
+  String get flashGamesTitle => 'Mängud';
+
+  @override
+  String get gameMatchTitle => 'Ühenda paarid';
+
+  @override
+  String get gameDrillTitle => 'Kiire harjutus';
+
+  @override
+  String get gameMatchHint => 'Puuduta sõna ja seejärel selle tähendust.';
+
+  @override
+  String get gameNeedCards => 'Selle mängu mängimiseks lisa vähemalt 4 kaarti.';
+
+  @override
+  String get gamePlayAgain => 'Mängi uuesti';
 }

@@ -962,8 +962,7 @@ class AppLocalizationsSq extends AppLocalizations {
   String get noteTitleHint => 'Titulli';
 
   @override
-  String get noteBodyHint =>
-      'Fillo të shkruash…';
+  String get noteBodyHint => 'Fillo të shkruash…';
 
   @override
   String get noteFavorite => 'E preferuar';
@@ -3124,9 +3123,6 @@ class AppLocalizationsSq extends AppLocalizations {
   String get cardFieldExplanation => 'Shpjegim';
 
   @override
-  String get cardFieldPronunciation => 'Shqiptimi';
-
-  @override
   String get cardFieldNotes => 'Shënime shtesë';
 
   @override
@@ -3863,28 +3859,7 @@ class AppLocalizationsSq extends AppLocalizations {
   String get flashListenEmpty => 'Nuk ka karta për t’u dëgjuar.';
 
   @override
-  String get flashViewTable => 'Tabelë';
-
-  @override
-  String get flashViewCards => 'Karta';
-
-  @override
   String get flashSwapSides => 'Ndërro kolonat';
-
-  @override
-  String get flashSort => 'Rendit';
-
-  @override
-  String get flashSortNewest => 'Më të rejat në fillim';
-
-  @override
-  String get flashSortAlpha => 'Nga A në Zh';
-
-  @override
-  String get flashSortDue => 'Për përsëritje në fillim';
-
-  @override
-  String get flashSortHard => 'Më të vështirat në fillim';
 
   @override
   String get flashPasteCards => 'Ngjit karta';
@@ -3900,9 +3875,6 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get flashToday => 'Sot';
-
-  @override
-  String get flashStudyNow => 'Studio';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4664,13 +4636,7 @@ class AppLocalizationsSq extends AppLocalizations {
   String get flashShareDeck => 'Ndaje paketën me një mik';
 
   @override
-  String get flashSortManual => 'Renditja ime (tërhiq)';
-
-  @override
   String get flashReorderHint => 'Mbaj dorezën dhe tërhiq një kartë për ta zhvendosur.';
-
-  @override
-  String get flashReorderNeedsAll => 'Pastro kërkimin dhe filtrat për të tërhequr kartat.';
 
   @override
   String get flashDragHandle => 'Tërhiq për ta zhvendosur';
@@ -4941,18 +4907,6 @@ class AppLocalizationsSq extends AppLocalizations {
   String get flashArrangeDecks => 'Rendit paketat';
 
   @override
-  String get flashDeckActions => 'Opsionet e paketës';
-
-  @override
-  String get starterBrowse => 'Paketa të gatshme';
-
-  @override
-  String get starterBrowseHint => 'Shto një me një prekje dhe fillo të mësosh';
-
-  @override
-  String get dashOpenDecks => 'Hap kartat e tua';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'Zëri $n';
   }
@@ -4964,11 +4918,6 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Fillo pushimin';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Fillo tani dhe do t’i mbarosh të gjitha deri në $time';
-  }
 
   @override
   String get focusCalmPacing => 'Ritëm i qetë';
@@ -4993,178 +4942,12 @@ class AppLocalizationsSq extends AppLocalizations {
       'Në modalitetin e zhytjes: me ekran poshtë fillon, ngritja ndalon';
 
   @override
-  String get guardTitle => 'Mbrojtja nga shpërqendrimi';
-
-  @override
-  String get guardSubtitle => 'Ndal aplikacionet që të shpërqendrojnë ndërsa përqendrohesh';
-
-  @override
-  String get guardSwitch => 'Ndal aplikacionet që shpërqendrojnë';
-
-  @override
-  String get guardSwitchHint => 'Gjatë seancave të përqendrimit dhe orëve të Mbrojtjes kohore';
-
-  @override
-  String get guardNeedsAccess => 'Kërkon çelësin e qasshmërisë: prek për ta aktivizuar';
-
-  @override
-  String get guardDisclosureTitle => 'Si funksionon mbrojtja';
-
-  @override
-  String get guardDisclosureBody =>
-      'Për të ndaluar aplikacionet që zgjedh, Deep Focus përdor shërbimin e qasshmërisë së Android për të parë cili aplikacion është i hapur. Me „Mbyll Shorts dhe Reels“ të aktivizuar, kontrollon gjithashtu nëse në ekran ka një luajtës videosh të shkurtra.\n\nNuk lexon asnjë tekst, nuk ruan asgjë që sheh dhe nuk dërgon asgjë askund: gjithçka mbetet në telefonin tënd. Mund ta çaktivizosh kurdo te cilësimet e qasshmërisë.';
-
-  @override
-  String get guardAgree => 'Prano dhe hap cilësimet';
-
-  @override
-  String get guardModeGentle => 'I butë';
-
-  @override
-  String get guardModeStrict => 'I rreptë';
-
-  @override
-  String get guardGentleHint => 'Një pauzë 5-sekondëshe për frymëmarrje, pastaj zgjedh ti';
-
-  @override
-  String get guardStrictHint =>
-      'Aplikacionet e zgjedhura mbeten të mbyllura deri në fund të kohës së përqendrimit';
-
-  @override
-  String get guardApps => 'Aplikacione për t’u ndaluar';
-
-  @override
-  String get guardAppsAllowed => 'Aplikacione të lejuara';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count aplikacione',
-      one: '1 aplikacion',
-      zero: 'Ende asgjë e zgjedhur',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Lejo vetëm aplikacionet e zgjedhura';
-
-  @override
-  String get guardAllowlistHint =>
-      'Çdo aplikacion tjetër ndalet; thirrjet, cilësimet dhe tastiera punojnë gjithmonë';
-
-  @override
-  String get guardShorts => 'Mbyll Shorts dhe Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Sa herë që mbrojtja është aktive. Përpjekje maksimale: këto aplikacione ndryshojnë shpesh';
-
-  @override
-  String get guardSchedule => 'Mbrojtja kohore';
-
-  @override
-  String get guardScheduleHint =>
-      'Mbro edhe në ditë dhe orë të caktuara, si në shkollë apo në punë';
-
-  @override
-  String get guardFrom => 'Nga';
-
-  @override
-  String get guardTo => 'Deri';
-
-  @override
-  String get guardSearchApps => 'Kërko aplikacione';
-
-  @override
-  String get guardNoApps => 'Nuk u gjetën aplikacione';
-
-  @override
-  String get guardPrivacy =>
-      'Punon vetëm në telefonin tënd: mbrojtja sheh cili aplikacion është i hapur, kurrë çfarë ka brenda, dhe nuk dërgon asgjë.';
-
-  @override
-  String get guardBreathe => 'Merr frymë… dhe nxirre';
-
-  @override
-  String get guardQuestion => 'A të duhet ky aplikacion tani?';
-
-  @override
-  String get guardBackToFocus => 'Kthehu te përqendrimi';
-
-  @override
-  String get guardOpenFive => 'Hape për 5 minuta';
-
-  @override
-  String get guardStrictBody =>
-      'Ky aplikacion është ndaluar deri në fund të kohës së përqendrimit.';
-
-  @override
-  String get guardShortsClosed => 'Videot e shkurtra mbyllen ndërsa mbrojtja është aktive';
-
-  @override
-  String get faqGuardQ => 'Si t’i ndaloj aplikacionet që më shpërqendrojnë ndërsa përqendrohem?';
-
-  @override
-  String get faqGuardA =>
-      'Hap Përqendrimi → cilësimet e kohëmatësit → Mbrojtja nga shpërqendrimi. Zgjidh aplikacionet, pastaj I butë (një frymëmarrje 5-sekondëshe dhe pyetja „A të duhet ky aplikacion tani?“) ose I rreptë (mbeten të mbyllura). Funksionon gjatë seancave të përqendrimit dhe, me Mbrojtjen kohore, në ditët dhe orët që cakton. „Lejo vetëm aplikacionet e zgjedhura“ ndalon gjithçka tjetër; thirrjet, cilësimet dhe tastiera punojnë gjithmonë. Android të kërkon një herë ta aktivizosh mbrojtjen te cilësimet e qasshmërisë. Sheh vetëm cili aplikacion është i hapur dhe nuk dërgon asgjë.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'U zhvendos te $name';
   }
 
   @override
   String get notesDragHint => 'Mbaj një shënim dhe tërhiqe mbi një fletore';
-
-  @override
-  String get guardReviewCards => 'Më mirë përsërit karta';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count karta të presin',
-      one: '1 kartë të pret',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Urgjencë: mbaj 10 sekonda';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Vazhdo të mbash… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Këtë javë';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count ndalesa',
-      one: '1 ndalesë',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'u ktheve te përqendrimi $count herë',
-      one: 'u ktheve te përqendrimi një herë',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Riemërto fjalët';
@@ -5230,4 +5013,64 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Fjalët për këtë gjuhë po përgatiten ende.';
+
+  @override
+  String get flashViewTable => 'Tabelë';
+
+  @override
+  String get flashViewCards => 'Karta';
+
+  @override
+  String get flashSort => 'Rendit';
+
+  @override
+  String get flashSortNewest => 'Më të rejat në fillim';
+
+  @override
+  String get flashSortAlpha => 'Nga A në Zh';
+
+  @override
+  String get flashSortDue => 'Për përsëritje në fillim';
+
+  @override
+  String get flashSortHard => 'Më të vështirat në fillim';
+
+  @override
+  String get flashStudyNow => 'Studio';
+
+  @override
+  String get flashSortManual => 'Renditja ime (tërhiq)';
+
+  @override
+  String get flashReorderNeedsAll => 'Pastro kërkimin dhe filtrat për të tërhequr kartat.';
+
+  @override
+  String get flashDeckActions => 'Opsionet e paketës';
+
+  @override
+  String get starterBrowse => 'Paketa të gatshme';
+
+  @override
+  String get starterBrowseHint => 'Shto një me një prekje dhe fillo të mësosh';
+
+  @override
+  String get dashOpenDecks => 'Hap kartat e tua';
+
+  @override
+  String get flashGamesTitle => 'Lojëra';
+
+  @override
+  String get gameMatchTitle => 'Çifto';
+
+  @override
+  String get gameDrillTitle => 'Ushtrim i shpejtë';
+
+  @override
+  String get gameMatchHint => 'Prek një fjalë, pastaj kuptimin e saj.';
+
+  @override
+  String get gameNeedCards => 'Shto të paktën 4 karta për të luajtur këtë lojë.';
+
+  @override
+  String get gamePlayAgain => 'Luaj përsëri';
 }

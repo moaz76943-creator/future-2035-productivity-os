@@ -1,0 +1,109 @@
+import 'dart:math' as math;
+
+import 'package:intl/intl.dart' show Bidi;
+
+import '../../../core/database/app_database.dart';
+import 'study.dart';
+import 'world_languages.dart';
+
+/// The training games of a deck. They only practise: no rating is stored,
+/// so they can never disturb the FSRS schedule of the normal review.
+enum GameKind { match, drill }
+
+GameKind? gameKindFromName(String? s) => GameKind.values.asNameMap()[s];
+
+/// Pure rules shared by the games (no Flutter, no database writes).
+abstract final class GameRules {
+  /// Games need this many distinct cards (four answers to choose from, or
+  /// four pairs to join).
+  static const minCards = 4;
+
+  /// Pairs shown together in one matching round.
+  static const roundSize = 5;
+
+  /// Longest meaning shown whole on a tile; longer ones show their first
+  /// meaning only, so a tile never has to be cut.
+  static const maxTileChars = 48;
+
+  /// The text of one side as a tile: the first meaning when the side lists
+  /// several and is long. Never shortened by cutting characters.
+  static String tileText(String text) {
+    final t = text.trim();
+    if (t.length <= maxTileChars) return t;
+    final alts = StudyRules.alternatives(t);
+    return alts.isEmpty ? t : alts.first;
+  }
+
+  /// Whether [text] reads right to left. Decided per text, not per app
+  /// language, so an Arabic word inside an English UI (and the reverse) is
+  /// laid out correctly.
+  static bool isRtl(String text) => Bidi.detectRtlDirectionality(text);
+
+  /// Cards that can be played: both sides filled, and the two sides differ.
+  static List<CardRow> playable(Iterable<CardRow> cards) => [
+    for (final c in cards)
+      if (StudyRules.searchKey(c.front).isNotEmpty &&
+          StudyRules.searchKey(c.back).isNotEmpty &&
+          StudyRules.searchKey(c.front) != StudyRules.searchKey(c.back))
+        c,
+  ];
+
+  /// One card per distinct front and per distinct meaning: two tiles that
+  /// look the same would make a pair ambiguous.
+  static List<CardRow> distinct(Iterable<CardRow> cards) {
+    final fronts = <String>{};
+    final backs = <String>{};
+    return [
+      for (final c in cards)
+        if (fronts.add(StudyRules.searchKey(c.front)) &&
+            backs.add(StudyRules.searchKey(tileText(c.back))))
+          c,
+    ];
+  }
+
+  /// How much a card needs practice, from its FSRS memory state: difficulty,
+  /// lapses, and being due or new. Higher = practise first.
+  static double weakness(CardRow c, DateTime nowUtc) {
+    var w = c.difficulty + c.lapses * 2.0;
+    final due = c.dueAt;
+    if (c.state != 'new' && due != null && !due.isAfter(nowUtc)) w += 3;
+    if (c.state == 'learning' || c.state == 'relearning') w += 2;
+    return w;
+  }
+
+  /// Up to [limit] cards for a session: the weakest first, with a little
+  /// randomness so the same cards do not come back in the same order.
+  static List<CardRow> pick(
+    Iterable<CardRow> cards, {
+    required int limit,
+    required DateTime nowUtc,
+    required math.Random random,
+  }) {
+    final scored = [
+      for (final c in distinct(playable(cards))) (c, weakness(c, nowUtc) + random.nextDouble() * 4),
+    ]..sort((a, b) => b.$2.compareTo(a.$2));
+    return [for (final s in scored.take(limit)) s.$1];
+  }
+
+  /// Splits [cards] into matching rounds of up to [roundSize]; a short last
+  /// round is topped up from earlier cards so it never has fewer than 3 pairs.
+  static List<List<CardRow>> rounds(List<CardRow> cards, math.Random random) {
+    final out = <List<CardRow>>[];
+    for (var i = 0; i < cards.length; i += roundSize) {
+      out.add(cards.sublist(i, math.min(i + roundSize, cards.length)));
+    }
+    if (out.length > 1 && out.last.length < 3) {
+      final last = out.removeLast();
+      final donors = out.last.toList()..shuffle(random);
+      out.add([...last, ...donors.take(3 - last.length)]);
+    }
+    return out;
+  }
+
+  /// Whether the phone can speak [tag]: its engine lists the language.
+  static bool canSpeak(String tag, Iterable<String> engineLanguages) {
+    if (tag.isEmpty) return false;
+    final code = languageCode(tag);
+    return engineLanguages.any((l) => languageCode(l) == code);
+  }
+}

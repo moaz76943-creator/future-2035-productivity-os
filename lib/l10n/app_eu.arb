@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Sortaren aukerak",
   "starterBrowse": "Aurrez prestatutako sortak",
   "starterBrowseHint": "Gehitu bat ukitu batez eta hasi ikasten",
-  "dashOpenDecks": "Ireki zure txartelak"
+  "dashOpenDecks": "Ireki zure txartelak",
+  "flashGamesTitle": "Jokoak",
+  "gameMatchTitle": "Lotu bikoteak",
+  "gameDrillTitle": "Praktika azkarra",
+  "gameMatchHint": "Ukitu hitz bat eta gero haren esanahia.",
+  "gameNeedCards": "Gehitu gutxienez 4 txartel joko hau jokatzeko.",
+  "gamePlayAgain": "Jokatu berriro"
 }

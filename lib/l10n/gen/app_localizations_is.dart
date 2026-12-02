@@ -981,8 +981,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get noteTitleHint => 'Titill';
 
   @override
-  String get noteBodyHint =>
-      'Byrjaðu að skrifa…';
+  String get noteBodyHint => 'Byrjaðu að skrifa…';
 
   @override
   String get noteFavorite => 'Eftirlæti';
@@ -3134,9 +3133,6 @@ class AppLocalizationsIs extends AppLocalizations {
   String get cardFieldExplanation => 'Skýring';
 
   @override
-  String get cardFieldPronunciation => 'Framburður';
-
-  @override
   String get cardFieldNotes => 'Viðbótarathugasemdir';
 
   @override
@@ -3872,28 +3868,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get flashListenEmpty => 'Engin spjöld til að hlusta á.';
 
   @override
-  String get flashViewTable => 'Tafla';
-
-  @override
-  String get flashViewCards => 'Spjöld';
-
-  @override
   String get flashSwapSides => 'Víxla dálkum';
-
-  @override
-  String get flashSort => 'Raða';
-
-  @override
-  String get flashSortNewest => 'Nýjast fyrst';
-
-  @override
-  String get flashSortAlpha => 'A til Ö';
-
-  @override
-  String get flashSortDue => 'Á gjalddaga fyrst';
-
-  @override
-  String get flashSortHard => 'Erfiðust fyrst';
 
   @override
   String get flashPasteCards => 'Líma spjöld';
@@ -3909,9 +3884,6 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get flashToday => 'Í dag';
-
-  @override
-  String get flashStudyNow => 'Læra';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4672,13 +4644,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get flashShareDeck => 'Deila stokki með vini';
 
   @override
-  String get flashSortManual => 'Mín röð (draga)';
-
-  @override
   String get flashReorderHint => 'Haltu í handfangið og dragðu spjald til að færa það.';
-
-  @override
-  String get flashReorderNeedsAll => 'Hreinsaðu leit og síur til að draga spjöld.';
 
   @override
   String get flashDragHandle => 'Dragðu til að færa';
@@ -4948,18 +4914,6 @@ class AppLocalizationsIs extends AppLocalizations {
   String get flashArrangeDecks => 'Raða stokkum';
 
   @override
-  String get flashDeckActions => 'Valkostir stokks';
-
-  @override
-  String get starterBrowse => 'Tilbúnir stokkar';
-
-  @override
-  String get starterBrowseHint => 'Bættu einum við með einu snerti og byrjaðu að læra';
-
-  @override
-  String get dashOpenDecks => 'Opna spjöldin þín';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'Rödd $n';
   }
@@ -4971,11 +4925,6 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Hefja hlé';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Byrjaðu núna og þú klárar allt fyrir $time';
-  }
 
   @override
   String get focusCalmPacing => 'Rólegur taktur';
@@ -5000,175 +4949,12 @@ class AppLocalizationsIs extends AppLocalizations {
       'Í niðurdýfingarham: á hvolf byrjar, að taka hann upp gerir hlé';
 
   @override
-  String get guardTitle => 'Truflanavörn';
-
-  @override
-  String get guardSubtitle => 'Gerðu hlé á truflandi forritum meðan þú einbeitir þér';
-
-  @override
-  String get guardSwitch => 'Gera hlé á truflandi forritum';
-
-  @override
-  String get guardSwitchHint => 'Í einbeitingarlotum og á tímum Tímavarnar';
-
-  @override
-  String get guardNeedsAccess => 'Þarf aðgengisrofann: ýttu til að kveikja á honum';
-
-  @override
-  String get guardDisclosureTitle => 'Hvernig vörnin virkar';
-
-  @override
-  String get guardDisclosureBody =>
-      'Til að gera hlé á forritunum sem þú velur notar Deep Focus aðgengisþjónustu Android til að sjá hvaða forrit er opið. Þegar kveikt er á „Loka Shorts og Reels“ athugar hún líka hvort spilari fyrir stutt myndskeið sé á skjánum.\n\nHún les engan texta, vistar ekkert sem hún sér og sendir ekkert neitt: allt helst í símanum þínum. Þú getur slökkt á henni hvenær sem er í aðgengisstillingum.';
-
-  @override
-  String get guardAgree => 'Samþykkja og opna stillingar';
-
-  @override
-  String get guardModeGentle => 'Mildur';
-
-  @override
-  String get guardModeStrict => 'Strangur';
-
-  @override
-  String get guardGentleHint => '5 sekúndna öndunarhlé, svo velur þú';
-
-  @override
-  String get guardStrictHint => 'Valin forrit haldast lokuð þar til einbeitingartíma lýkur';
-
-  @override
-  String get guardApps => 'Forrit til að gera hlé á';
-
-  @override
-  String get guardAppsAllowed => 'Leyfð forrit';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count forrit',
-      one: '$count forrit',
-      zero: 'Ekkert valið enn',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Leyfa aðeins valin forrit';
-
-  @override
-  String get guardAllowlistHint =>
-      'Gert er hlé á öllum öðrum forritum; símtöl, stillingar og lyklaborðið virka alltaf';
-
-  @override
-  String get guardShorts => 'Loka Shorts og Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Alltaf þegar kveikt er á vörninni. Engin trygging: þessi forrit breytast oft';
-
-  @override
-  String get guardSchedule => 'Tímavörn';
-
-  @override
-  String get guardScheduleHint => 'Verja líka á völdum dögum og tímum, eins og í skóla eða vinnu';
-
-  @override
-  String get guardFrom => 'Frá';
-
-  @override
-  String get guardTo => 'Til';
-
-  @override
-  String get guardSearchApps => 'Leita að forritum';
-
-  @override
-  String get guardNoApps => 'Engin forrit fundust';
-
-  @override
-  String get guardPrivacy =>
-      'Virkar aðeins í símanum þínum: vörnin sér hvaða forrit er opið, aldrei hvað er í því, og sendir ekkert.';
-
-  @override
-  String get guardBreathe => 'Andaðu inn… og út';
-
-  @override
-  String get guardQuestion => 'Þarftu þetta forrit núna?';
-
-  @override
-  String get guardBackToFocus => 'Aftur í einbeitingu';
-
-  @override
-  String get guardOpenFive => 'Opna í 5 mínútur';
-
-  @override
-  String get guardStrictBody => 'Gert er hlé á þessu forriti þar til einbeitingartímanum lýkur.';
-
-  @override
-  String get guardShortsClosed => 'Stuttum myndskeiðum er lokað meðan kveikt er á vörninni';
-
-  @override
-  String get faqGuardQ => 'Hvernig stöðva ég truflandi forrit meðan ég einbeiti mér?';
-
-  @override
-  String get faqGuardA =>
-      'Opnaðu Einbeiting → stillingar tímastillis → Truflanavörn. Veldu forritin og síðan Mildur (5 sekúndna andardráttur og spurningin „Þarftu þetta forrit núna?“) eða Strangur (þau haldast lokuð). Hún virkar í einbeitingarlotum og, með Tímavörn, á þeim dögum og tímum sem þú stillir. „Leyfa aðeins valin forrit“ gerir hlé á öllu öðru; símtöl, stillingar og lyklaborðið virka alltaf. Android biður þig einu sinni um að kveikja á vörninni í aðgengisstillingum. Hún sér aðeins hvaða forrit er opið og sendir ekkert.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Fært í $name';
   }
 
   @override
   String get notesDragHint => 'Haltu inni glósu og dragðu hana á glósubók';
-
-  @override
-  String get guardReviewCards => 'Rifja frekar upp spjöld';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count spjöld bíða þín',
-      one: '$count spjald bíður þín',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Neyðartilvik: haltu inni í 10 sekúndur';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Haltu áfram… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Þessi vika';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count hlé',
-      one: '$count hlé',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'aftur í einbeitingu $count sinnum',
-      one: 'aftur í einbeitingu $count sinni',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Endurnefna orð';
@@ -5234,4 +5020,64 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Orð fyrir þetta tungumál eru enn í vinnslu.';
+
+  @override
+  String get flashViewTable => 'Tafla';
+
+  @override
+  String get flashViewCards => 'Spjöld';
+
+  @override
+  String get flashSort => 'Raða';
+
+  @override
+  String get flashSortNewest => 'Nýjast fyrst';
+
+  @override
+  String get flashSortAlpha => 'A til Ö';
+
+  @override
+  String get flashSortDue => 'Á gjalddaga fyrst';
+
+  @override
+  String get flashSortHard => 'Erfiðust fyrst';
+
+  @override
+  String get flashStudyNow => 'Læra';
+
+  @override
+  String get flashSortManual => 'Mín röð (draga)';
+
+  @override
+  String get flashReorderNeedsAll => 'Hreinsaðu leit og síur til að draga spjöld.';
+
+  @override
+  String get flashDeckActions => 'Valkostir stokks';
+
+  @override
+  String get starterBrowse => 'Tilbúnir stokkar';
+
+  @override
+  String get starterBrowseHint => 'Bættu einum við með einu snerti og byrjaðu að læra';
+
+  @override
+  String get dashOpenDecks => 'Opna spjöldin þín';
+
+  @override
+  String get flashGamesTitle => 'Leikir';
+
+  @override
+  String get gameMatchTitle => 'Para saman pör';
+
+  @override
+  String get gameDrillTitle => 'Hröð æfing';
+
+  @override
+  String get gameMatchHint => 'Pikkaðu á orð og síðan merkingu þess.';
+
+  @override
+  String get gameNeedCards => 'Bættu við að minnsta kosti 4 spjöldum til að spila þennan leik.';
+
+  @override
+  String get gamePlayAgain => 'Spila aftur';
 }

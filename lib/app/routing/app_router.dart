@@ -13,6 +13,8 @@ import '../../features/flashcards/presentation/decks_screen.dart';
 import '../../features/flashcards/domain/study.dart';
 import '../../features/flashcards/presentation/card_search_screen.dart';
 import '../../features/flashcards/presentation/deck_stats_screen.dart';
+import '../../features/flashcards/domain/card_game.dart';
+import '../../features/flashcards/presentation/card_game_screen.dart';
 import '../../features/flashcards/presentation/review_screen.dart';
 import '../../features/focus/presentation/focus_screen.dart';
 import '../../features/focus/presentation/immersive_focus_screen.dart';
@@ -136,6 +138,13 @@ final routerProvider = Provider<GoRouter>((ref) {
           deckId: s.pathParameters['id']!,
           mode: studyModeFromName(s.uri.queryParameters['mode']),
           scope: studyScopeFromName(s.uri.queryParameters['scope']) ?? StudyScope.scheduled,
+        ),
+      ),
+      page(
+        '/flashcards/:id/game',
+        (s) => CardGameScreen(
+          deckId: s.pathParameters['id']!,
+          kind: gameKindFromName(s.uri.queryParameters['kind']) ?? GameKind.match,
         ),
       ),
       page(Routes.goals, (_) => const GoalsScreen()),

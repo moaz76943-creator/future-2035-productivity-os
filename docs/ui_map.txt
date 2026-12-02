@@ -318,3 +318,5 @@
      95 lib/shared/widgets/task_picker.dart
     172 lib/shared/widgets/transfer_sheet.dart
   47342 total
+
+Flashcard games: lib/features/flashcards/presentation/card_game_screen.dart (+ card_game_screen/ parts: match_board, drill_board, game_tile, game_speaker, game_summary); rules lib/features/flashcards/domain/card_game.dart; entry: deck side panel (deck_screen/deck_menu.dart); route Routes.cardGame

@@ -3649,6 +3649,24 @@ class _CustomL10n extends AppLocalizations {
   String get dashOpenDecks => _o['dashOpenDecks'] ?? _b.dashOpenDecks;
 
   @override
+  String get flashGamesTitle => _o['flashGamesTitle'] ?? _b.flashGamesTitle;
+
+  @override
+  String get gameMatchTitle => _o['gameMatchTitle'] ?? _b.gameMatchTitle;
+
+  @override
+  String get gameDrillTitle => _o['gameDrillTitle'] ?? _b.gameDrillTitle;
+
+  @override
+  String get gameMatchHint => _o['gameMatchHint'] ?? _b.gameMatchHint;
+
+  @override
+  String get gameNeedCards => _o['gameNeedCards'] ?? _b.gameNeedCards;
+
+  @override
+  String get gamePlayAgain => _o['gamePlayAgain'] ?? _b.gamePlayAgain;
+
+  @override
   String dashFocusOfTarget(String done, String target) => _b.dashFocusOfTarget(done, target);
 
   @override
@@ -5431,6 +5449,12 @@ const customWordKeys = <String>[
   'starterBrowse',
   'starterBrowseHint',
   'dashOpenDecks',
+  'flashGamesTitle',
+  'gameMatchTitle',
+  'gameDrillTitle',
+  'gameMatchHint',
+  'gameNeedCards',
+  'gamePlayAgain',
 ];
 
 /// The current app-language text of [key] (one of [customWordKeys]).
@@ -6648,5 +6672,11 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'starterBrowse' => l.starterBrowse,
   'starterBrowseHint' => l.starterBrowseHint,
   'dashOpenDecks' => l.dashOpenDecks,
+  'flashGamesTitle' => l.flashGamesTitle,
+  'gameMatchTitle' => l.gameMatchTitle,
+  'gameDrillTitle' => l.gameDrillTitle,
+  'gameMatchHint' => l.gameMatchHint,
+  'gameNeedCards' => l.gameNeedCards,
+  'gamePlayAgain' => l.gamePlayAgain,
   _ => '',
 };

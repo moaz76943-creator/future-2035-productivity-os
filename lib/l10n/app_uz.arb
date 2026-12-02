@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Toʻplam parametrlari",
   "starterBrowse": "Tayyor toʻplamlar",
   "starterBrowseHint": "Bir teginishda qoʻshing va oʻrganishni boshlang",
-  "dashOpenDecks": "Kartochkalaringizni ochish"
+  "dashOpenDecks": "Kartochkalaringizni ochish",
+  "flashGamesTitle": "O'yinlar",
+  "gameMatchTitle": "Juftliklarni moslashtiring",
+  "gameDrillTitle": "Tezkor mashq",
+  "gameMatchHint": "So'zga, so'ng uning ma'nosiga bosing.",
+  "gameNeedCards": "Bu o'yinni o'ynash uchun kamida 4 ta karta qo'shing.",
+  "gamePlayAgain": "Qayta o'ynash"
 }

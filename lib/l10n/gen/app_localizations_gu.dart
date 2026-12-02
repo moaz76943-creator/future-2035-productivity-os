@@ -991,8 +991,7 @@ class AppLocalizationsGu extends AppLocalizations {
   String get noteTitleHint => 'શીર્ષક';
 
   @override
-  String get noteBodyHint =>
-      'લખવાનું શરૂ કરો…';
+  String get noteBodyHint => 'લખવાનું શરૂ કરો…';
 
   @override
   String get noteFavorite => 'મનપસંદ';
@@ -3164,9 +3163,6 @@ class AppLocalizationsGu extends AppLocalizations {
   String get cardFieldExplanation => 'સમજૂતી';
 
   @override
-  String get cardFieldPronunciation => 'ઉચ્ચાર';
-
-  @override
   String get cardFieldNotes => 'વધારાની નોંધો';
 
   @override
@@ -3903,28 +3899,7 @@ class AppLocalizationsGu extends AppLocalizations {
   String get flashListenEmpty => 'સાંભળવા માટે કોઈ કાર્ડ નથી.';
 
   @override
-  String get flashViewTable => 'કોષ્ટક';
-
-  @override
-  String get flashViewCards => 'કાર્ડ';
-
-  @override
   String get flashSwapSides => 'કૉલમ અદલાબદલી કરો';
-
-  @override
-  String get flashSort => 'ગોઠવો';
-
-  @override
-  String get flashSortNewest => 'સૌથી નવાં પહેલાં';
-
-  @override
-  String get flashSortAlpha => 'A થી Z';
-
-  @override
-  String get flashSortDue => 'નિયત પહેલાં';
-
-  @override
-  String get flashSortHard => 'સૌથી મુશ્કેલ પહેલાં';
 
   @override
   String get flashPasteCards => 'કાર્ડ પેસ્ટ કરો';
@@ -3940,9 +3915,6 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get flashToday => 'આજે';
-
-  @override
-  String get flashStudyNow => 'અભ્યાસ કરો';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4705,13 +4677,7 @@ class AppLocalizationsGu extends AppLocalizations {
   String get flashShareDeck => 'મિત્ર સાથે ડેક શેર કરો';
 
   @override
-  String get flashSortManual => 'મારો ક્રમ (ખેંચો)';
-
-  @override
   String get flashReorderHint => 'કાર્ડ ખસેડવા હૅન્ડલ પકડીને ખેંચો.';
-
-  @override
-  String get flashReorderNeedsAll => 'કાર્ડ ખેંચવા શોધ અને ફિલ્ટર સાફ કરો.';
 
   @override
   String get flashDragHandle => 'ખસેડવા ખેંચો';
@@ -4981,18 +4947,6 @@ class AppLocalizationsGu extends AppLocalizations {
   String get flashArrangeDecks => 'ડેક ગોઠવો';
 
   @override
-  String get flashDeckActions => 'ડેક વિકલ્પો';
-
-  @override
-  String get starterBrowse => 'તૈયાર ડેક';
-
-  @override
-  String get starterBrowseHint => 'એક ટૅપમાં ઉમેરો અને શીખવાનું શરૂ કરો';
-
-  @override
-  String get dashOpenDecks => 'તમારાં કાર્ડ ખોલો';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'અવાજ $n';
   }
@@ -5004,11 +4958,6 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'વિરામ શરૂ કરો';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'હમણાં શરૂ કરો તો બધું $time સુધીમાં પૂરું કરશો';
-  }
 
   @override
   String get focusCalmPacing => 'શાંત ગતિ';
@@ -5032,178 +4981,12 @@ class AppLocalizationsGu extends AppLocalizations {
   String get focusFlipToFocusHint => 'તલ્લીન મોડમાં: ઊંધું મૂકવાથી શરૂ થાય, ઉપાડવાથી થોભે';
 
   @override
-  String get guardTitle => 'વિક્ષેપ સુરક્ષા';
-
-  @override
-  String get guardSubtitle => 'ફોકસ કરતી વખતે વિક્ષેપ કરતી ઍપ થોભાવો';
-
-  @override
-  String get guardSwitch => 'વિક્ષેપ કરતી ઍપ થોભાવો';
-
-  @override
-  String get guardSwitchHint => 'ફોકસ સત્રો અને તમારા ટાઇમ ગાર્ડના કલાકો દરમિયાન';
-
-  @override
-  String get guardNeedsAccess => 'ઍક્સેસિબિલિટી સ્વિચ જરૂરી: ચાલુ કરવા ટૅપ કરો';
-
-  @override
-  String get guardDisclosureTitle => 'સુરક્ષા કેવી રીતે કામ કરે છે';
-
-  @override
-  String get guardDisclosureBody =>
-      'તમે પસંદ કરેલી ઍપ થોભાવવા, કઈ ઍપ ખુલ્લી છે તે જોવા Deep Focus Androidની ઍક્સેસિબિલિટી સેવા વાપરે છે. \"Shorts અને Reels બંધ કરો\" ચાલુ હોય તો, સ્ક્રીન પર શૉર્ટ-વીડિયો પ્લેયર છે કે નહીં તે પણ તપાસે છે.\n\nતે કોઈ ટેક્સ્ટ વાંચતું નથી, જે જુએ છે તે સંગ્રહિત કરતું નથી અને ક્યાંય કંઈ મોકલતું નથી: બધું તમારા ફોન પર રહે છે. તમે તેને ગમે ત્યારે ઍક્સેસિબિલિટી સેટિંગમાં બંધ કરી શકો છો.';
-
-  @override
-  String get guardAgree => 'સંમત થાઓ અને સેટિંગ ખોલો';
-
-  @override
-  String get guardModeGentle => 'હળવું';
-
-  @override
-  String get guardModeStrict => 'કડક';
-
-  @override
-  String get guardGentleHint => '5 સેકન્ડનો શ્વાસ વિરામ, પછી તમે પસંદ કરો';
-
-  @override
-  String get guardStrictHint => 'પસંદ કરેલી ઍપ ફોકસ સમય પૂરો થાય ત્યાં સુધી બંધ રહે છે';
-
-  @override
-  String get guardApps => 'થોભાવવાની ઍપ';
-
-  @override
-  String get guardAppsAllowed => 'મંજૂર ઍપ';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count ઍપ',
-      one: '1 ઍપ',
-      zero: 'હજી કંઈ પસંદ નથી',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'માત્ર પસંદ કરેલી ઍપને મંજૂરી આપો';
-
-  @override
-  String get guardAllowlistHint =>
-      'બાકીની બધી ઍપ થોભાવાય છે; કૉલ, સેટિંગ અને કીબોર્ડ હંમેશાં કામ કરે છે';
-
-  @override
-  String get guardShorts => 'Shorts અને Reels બંધ કરો';
-
-  @override
-  String get guardShortsHint =>
-      'સુરક્ષા ચાલુ હોય ત્યારે ગમે ત્યારે. શક્ય તેટલું: આ ઍપ વારંવાર બદલાય છે';
-
-  @override
-  String get guardSchedule => 'ટાઇમ ગાર્ડ';
-
-  @override
-  String get guardScheduleHint => 'શાળા કે કામ જેવા નક્કી કરેલા દિવસો અને કલાકોએ પણ સુરક્ષા કરો';
-
-  @override
-  String get guardFrom => 'થી';
-
-  @override
-  String get guardTo => 'સુધી';
-
-  @override
-  String get guardSearchApps => 'ઍપ શોધો';
-
-  @override
-  String get guardNoApps => 'કોઈ ઍપ મળી નથી';
-
-  @override
-  String get guardPrivacy =>
-      'માત્ર તમારા ફોન પર કામ કરે છે: સુરક્ષા કઈ ઍપ ખુલ્લી છે તે જુએ છે, તેમાં શું છે તે ક્યારેય નહીં, અને કંઈ મોકલતી નથી.';
-
-  @override
-  String get guardBreathe => 'શ્વાસ લો… અને છોડો';
-
-  @override
-  String get guardQuestion => 'શું તમને અત્યારે આ ઍપની જરૂર છે?';
-
-  @override
-  String get guardBackToFocus => 'ફોકસ પર પાછા';
-
-  @override
-  String get guardOpenFive => '5 મિનિટ માટે ખોલો';
-
-  @override
-  String get guardStrictBody => 'તમારો ફોકસ સમય પૂરો થાય ત્યાં સુધી આ ઍપ થોભાવેલી છે.';
-
-  @override
-  String get guardShortsClosed => 'સુરક્ષા ચાલુ હોય ત્યારે શૉર્ટ વીડિયો બંધ કરાય છે';
-
-  @override
-  String get faqGuardQ => 'ફોકસ કરતી વખતે વિક્ષેપ કરતી ઍપ કેવી રીતે રોકું?';
-
-  @override
-  String get faqGuardA =>
-      'ફોકસ → ટાઇમર સેટિંગ → વિક્ષેપ સુરક્ષા ખોલો. ઍપ પસંદ કરો, પછી હળવું (5 સેકન્ડનો શ્વાસ અને \"શું તમને અત્યારે આ ઍપની જરૂર છે?\" પ્રશ્ન) અથવા કડક (તે બંધ રહે છે) પસંદ કરો. તે ફોકસ સત્રો દરમિયાન અને ટાઇમ ગાર્ડ સાથે તમે નક્કી કરેલા દિવસો અને કલાકોએ કામ કરે છે. \"માત્ર પસંદ કરેલી ઍપને મંજૂરી આપો\" બાકીનું બધું થોભાવે છે; કૉલ, સેટિંગ અને કીબોર્ડ હંમેશાં કામ કરે છે. Android તમને એક વાર ઍક્સેસિબિલિટી સેટિંગમાં સુરક્ષા ચાલુ કરવા કહે છે. તે માત્ર કઈ ઍપ ખુલ્લી છે તે જુએ છે અને કંઈ મોકલતું નથી.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$nameમાં ખસેડ્યું';
   }
 
   @override
   String get notesDragHint => 'નોંધ પકડીને નોટબુક પર ખેંચો';
-
-  @override
-  String get guardReviewCards => 'તેના બદલે કાર્ડનું પુનરાવર્તન કરો';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count કાર્ડ તમારી રાહ જુએ છે',
-      one: '1 કાર્ડ તમારી રાહ જુએ છે',
-      zero: '$count કાર્ડ તમારી રાહ જુએ છે',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'કટોકટી: 10 સેકન્ડ દબાવી રાખો';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'દબાવી રાખો… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'આ અઠવાડિયું';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count વિરામ',
-      one: '1 વિરામ',
-      zero: '$count વિરામ',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count વાર ફોકસ પર પાછા ફર્યા',
-      one: 'એક વાર ફોકસ પર પાછા ફર્યા',
-      zero: '$count વાર ફોકસ પર પાછા ફર્યા',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'શબ્દોનાં નામ બદલો';
@@ -5268,4 +5051,64 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'આ ભાષાના શબ્દો હજી તૈયાર થઈ રહ્યા છે.';
+
+  @override
+  String get flashViewTable => 'કોષ્ટક';
+
+  @override
+  String get flashViewCards => 'કાર્ડ';
+
+  @override
+  String get flashSort => 'ગોઠવો';
+
+  @override
+  String get flashSortNewest => 'સૌથી નવાં પહેલાં';
+
+  @override
+  String get flashSortAlpha => 'A થી Z';
+
+  @override
+  String get flashSortDue => 'નિયત પહેલાં';
+
+  @override
+  String get flashSortHard => 'સૌથી મુશ્કેલ પહેલાં';
+
+  @override
+  String get flashStudyNow => 'અભ્યાસ કરો';
+
+  @override
+  String get flashSortManual => 'મારો ક્રમ (ખેંચો)';
+
+  @override
+  String get flashReorderNeedsAll => 'કાર્ડ ખેંચવા શોધ અને ફિલ્ટર સાફ કરો.';
+
+  @override
+  String get flashDeckActions => 'ડેક વિકલ્પો';
+
+  @override
+  String get starterBrowse => 'તૈયાર ડેક';
+
+  @override
+  String get starterBrowseHint => 'એક ટૅપમાં ઉમેરો અને શીખવાનું શરૂ કરો';
+
+  @override
+  String get dashOpenDecks => 'તમારાં કાર્ડ ખોલો';
+
+  @override
+  String get flashGamesTitle => 'રમતો';
+
+  @override
+  String get gameMatchTitle => 'જોડીઓ મેળવો';
+
+  @override
+  String get gameDrillTitle => 'ઝડપી અભ્યાસ';
+
+  @override
+  String get gameMatchHint => 'એક શબ્દ પર ટેપ કરો, પછી તેના અર્થ પર.';
+
+  @override
+  String get gameNeedCards => 'આ રમત રમવા માટે ઓછામાં ઓછા 4 કાર્ડ ઉમેરો.';
+
+  @override
+  String get gamePlayAgain => 'ફરી રમો';
 }

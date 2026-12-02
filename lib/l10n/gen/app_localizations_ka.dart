@@ -962,8 +962,7 @@ class AppLocalizationsKa extends AppLocalizations {
   String get noteTitleHint => 'სათაური';
 
   @override
-  String get noteBodyHint =>
-      'დაიწყეთ წერა…';
+  String get noteBodyHint => 'დაიწყეთ წერა…';
 
   @override
   String get noteFavorite => 'რჩეული';
@@ -3122,9 +3121,6 @@ class AppLocalizationsKa extends AppLocalizations {
   String get cardFieldExplanation => 'განმარტება';
 
   @override
-  String get cardFieldPronunciation => 'წარმოთქმა';
-
-  @override
   String get cardFieldNotes => 'დამატებითი შენიშვნები';
 
   @override
@@ -3861,28 +3857,7 @@ class AppLocalizationsKa extends AppLocalizations {
   String get flashListenEmpty => 'მოსასმენი ბარათები არ არის.';
 
   @override
-  String get flashViewTable => 'ცხრილი';
-
-  @override
-  String get flashViewCards => 'ბარათები';
-
-  @override
   String get flashSwapSides => 'სვეტების გაცვლა';
-
-  @override
-  String get flashSort => 'დალაგება';
-
-  @override
-  String get flashSortNewest => 'ჯერ უახლესი';
-
-  @override
-  String get flashSortAlpha => 'ა-დან ჰ-მდე';
-
-  @override
-  String get flashSortDue => 'ჯერ ვადიანი';
-
-  @override
-  String get flashSortHard => 'ჯერ ყველაზე რთული';
 
   @override
   String get flashPasteCards => 'ბარათების ჩასმა';
@@ -3898,9 +3873,6 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get flashToday => 'დღეს';
-
-  @override
-  String get flashStudyNow => 'სწავლა';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4661,13 +4633,7 @@ class AppLocalizationsKa extends AppLocalizations {
   String get flashShareDeck => 'დასტის გაზიარება მეგობართან';
 
   @override
-  String get flashSortManual => 'ჩემი რიგი (გადათრევა)';
-
-  @override
   String get flashReorderHint => 'ბარათის გადასაადგილებლად დაიჭირეთ სახელური და გადაათრიეთ.';
-
-  @override
-  String get flashReorderNeedsAll => 'ბარათების გადასათრევად გაასუფთავეთ ძიება და ფილტრები.';
 
   @override
   String get flashDragHandle => 'გადაათრიეთ გადასაადგილებლად';
@@ -4938,18 +4904,6 @@ class AppLocalizationsKa extends AppLocalizations {
   String get flashArrangeDecks => 'დასტების დალაგება';
 
   @override
-  String get flashDeckActions => 'დასტის პარამეტრები';
-
-  @override
-  String get starterBrowse => 'მზა დასტები';
-
-  @override
-  String get starterBrowseHint => 'დაამატეთ ერთი შეხებით და დაიწყეთ სწავლა';
-
-  @override
-  String get dashOpenDecks => 'თქვენი ბარათების გახსნა';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'ხმა $n';
   }
@@ -4961,11 +4915,6 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'შესვენების დაწყება';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'ახლა თუ დაიწყებთ, ყველაფერს $time-მდე დაასრულებთ';
-  }
 
   @override
   String get focusCalmPacing => 'მშვიდი ტემპი';
@@ -4990,177 +4939,12 @@ class AppLocalizationsKa extends AppLocalizations {
       'ჩაძირვის რეჟიმში: ეკრანით ქვემოთ დადება იწყებს, აღება აჩერებს';
 
   @override
-  String get guardTitle => 'ყურადღების დაცვა';
-
-  @override
-  String get guardSubtitle => 'გამფანტავი აპების შეჩერება ფოკუსისას';
-
-  @override
-  String get guardSwitch => 'გამფანტავი აპების შეჩერება';
-
-  @override
-  String get guardSwitchHint => 'ფოკუსის სესიებისა და „დროის მცველის“ საათებში';
-
-  @override
-  String get guardNeedsAccess =>
-      'საჭიროა სპეციალური შესაძლებლობების გადამრთველი: შეეხეთ ჩასართავად';
-
-  @override
-  String get guardDisclosureTitle => 'როგორ მუშაობს დაცვა';
-
-  @override
-  String get guardDisclosureBody =>
-      'თქვენ მიერ არჩეული აპების შესაჩერებლად Deep Focus იყენებს Android-ის სპეციალური შესაძლებლობების სერვისს, რომ დაინახოს, რომელი აპია გახსნილი. ჩართული „Shorts-ისა და Reels-ის დახურვით“ ის ასევე ამოწმებს, არის თუ არა ეკრანზე მოკლე ვიდეოს ფლეერი.\n\nის არ კითხულობს ტექსტს, არ ინახავს იმას, რასაც ხედავს, და არსად არაფერს აგზავნის: ყველაფერი თქვენს ტელეფონზე რჩება. მისი გამორთვა ნებისმიერ დროს შეგიძლიათ სპეციალური შესაძლებლობების პარამეტრებში.';
-
-  @override
-  String get guardAgree => 'ვეთანხმები და პარამეტრების გახსნა';
-
-  @override
-  String get guardModeGentle => 'რბილი';
-
-  @override
-  String get guardModeStrict => 'მკაცრი';
-
-  @override
-  String get guardGentleHint => '5-წამიანი სუნთქვის პაუზა, შემდეგ თქვენ ირჩევთ';
-
-  @override
-  String get guardStrictHint => 'არჩეული აპები დახურული რჩება ფოკუსის დროის დასრულებამდე';
-
-  @override
-  String get guardApps => 'შესაჩერებელი აპები';
-
-  @override
-  String get guardAppsAllowed => 'დაშვებული აპები';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count აპი',
-      one: '1 აპი',
-      zero: 'ჯერ არაფერია არჩეული',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'მხოლოდ არჩეული აპების დაშვება';
-
-  @override
-  String get guardAllowlistHint =>
-      'ყველა სხვა აპი ჩერდება; ზარები, პარამეტრები და კლავიატურა ყოველთვის მუშაობს';
-
-  @override
-  String get guardShorts => 'Shorts-ისა და Reels-ის დახურვა';
-
-  @override
-  String get guardShortsHint =>
-      'ნებისმიერ დროს, როცა დაცვა ჩართულია. შეძლებისდაგვარად: ეს აპები ხშირად იცვლება';
-
-  @override
-  String get guardSchedule => 'დროის მცველი';
-
-  @override
-  String get guardScheduleHint =>
-      'დაცვა ასევე დადგენილ დღეებსა და საათებში, მაგალითად, სკოლაში ან სამსახურში';
-
-  @override
-  String get guardFrom => 'დან';
-
-  @override
-  String get guardTo => 'მდე';
-
-  @override
-  String get guardSearchApps => 'აპების ძიება';
-
-  @override
-  String get guardNoApps => 'აპები ვერ მოიძებნა';
-
-  @override
-  String get guardPrivacy =>
-      'მუშაობს მხოლოდ თქვენს ტელეფონზე: დაცვა ხედავს, რომელი აპია გახსნილი, არასოდეს — რა არის მასში, და არაფერს აგზავნის.';
-
-  @override
-  String get guardBreathe => 'ჩაისუნთქეთ… და ამოისუნთქეთ';
-
-  @override
-  String get guardQuestion => 'ახლა გჭირდებათ ეს აპი?';
-
-  @override
-  String get guardBackToFocus => 'ფოკუსზე დაბრუნება';
-
-  @override
-  String get guardOpenFive => '5 წუთით გახსნა';
-
-  @override
-  String get guardStrictBody => 'ეს აპი შეჩერებულია ფოკუსის დროის დასრულებამდე.';
-
-  @override
-  String get guardShortsClosed => 'მოკლე ვიდეოები დახურულია, სანამ დაცვა ჩართულია';
-
-  @override
-  String get faqGuardQ => 'როგორ შევაჩერო გამფანტავი აპები ფოკუსისას?';
-
-  @override
-  String get faqGuardA =>
-      'გახსენით ფოკუსი → ტაიმერის პარამეტრები → ყურადღების დაცვა. აირჩიეთ აპები, შემდეგ „რბილი“ (5-წამიანი სუნთქვა და კითხვა „ახლა გჭირდებათ ეს აპი?“) ან „მკაცრი“ (ისინი დახურული რჩება). ის მუშაობს ფოკუსის სესიებისას, ხოლო „დროის მცველით“ — თქვენ მიერ დადგენილ დღეებსა და საათებში. „მხოლოდ არჩეული აპების დაშვება“ ყველაფერ დანარჩენს აჩერებს; ზარები, პარამეტრები და კლავიატურა ყოველთვის მუშაობს. Android ერთხელ გთხოვთ დაცვის ჩართვას სპეციალური შესაძლებლობების პარამეტრებში. ის მხოლოდ ხედავს, რომელი აპია გახსნილი, და არაფერს აგზავნის.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'გადავიდა: $name';
   }
 
   @override
   String get notesDragHint => 'დაიჭირეთ ჩანაწერი და გადაათრიეთ რვეულზე';
-
-  @override
-  String get guardReviewCards => 'სანაცვლოდ ბარათების გამეორება';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count ბარათი გელოდებათ',
-      one: '1 ბარათი გელოდებათ',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'საგანგებო: დააჭირეთ 10 წამი';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'განაგრძეთ დაჭერა… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'ეს კვირა';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count შეჩერება',
-      one: '1 შეჩერება',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'ფოკუსზე დაბრუნება $count-ჯერ',
-      one: 'ფოკუსზე დაბრუნება ერთხელ',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'სიტყვების გადარქმევა';
@@ -5225,4 +5009,64 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'ამ ენის სიტყვები ჯერ კიდევ მზადდება.';
+
+  @override
+  String get flashViewTable => 'ცხრილი';
+
+  @override
+  String get flashViewCards => 'ბარათები';
+
+  @override
+  String get flashSort => 'დალაგება';
+
+  @override
+  String get flashSortNewest => 'ჯერ უახლესი';
+
+  @override
+  String get flashSortAlpha => 'ა-დან ჰ-მდე';
+
+  @override
+  String get flashSortDue => 'ჯერ ვადიანი';
+
+  @override
+  String get flashSortHard => 'ჯერ ყველაზე რთული';
+
+  @override
+  String get flashStudyNow => 'სწავლა';
+
+  @override
+  String get flashSortManual => 'ჩემი რიგი (გადათრევა)';
+
+  @override
+  String get flashReorderNeedsAll => 'ბარათების გადასათრევად გაასუფთავეთ ძიება და ფილტრები.';
+
+  @override
+  String get flashDeckActions => 'დასტის პარამეტრები';
+
+  @override
+  String get starterBrowse => 'მზა დასტები';
+
+  @override
+  String get starterBrowseHint => 'დაამატეთ ერთი შეხებით და დაიწყეთ სწავლა';
+
+  @override
+  String get dashOpenDecks => 'თქვენი ბარათების გახსნა';
+
+  @override
+  String get flashGamesTitle => 'თამაშები';
+
+  @override
+  String get gameMatchTitle => 'დააკავშირე წყვილები';
+
+  @override
+  String get gameDrillTitle => 'სწრაფი ვარჯიში';
+
+  @override
+  String get gameMatchHint => 'შეეხეთ სიტყვას, შემდეგ მის მნიშვნელობას.';
+
+  @override
+  String get gameNeedCards => 'ამ თამაშის სათამაშოდ დაამატეთ მინიმუმ 4 ბარათი.';
+
+  @override
+  String get gamePlayAgain => 'თავიდან თამაში';
 }

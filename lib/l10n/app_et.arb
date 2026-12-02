@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Paki valikud",
   "starterBrowse": "Valmis pakid",
   "starterBrowseHint": "Lisage ühe puudutusega ja alustage õppimist",
-  "dashOpenDecks": "Ava oma kaardid"
+  "dashOpenDecks": "Ava oma kaardid",
+  "flashGamesTitle": "Mängud",
+  "gameMatchTitle": "Ühenda paarid",
+  "gameDrillTitle": "Kiire harjutus",
+  "gameMatchHint": "Puuduta sõna ja seejärel selle tähendust.",
+  "gameNeedCards": "Selle mängu mängimiseks lisa vähemalt 4 kaarti.",
+  "gamePlayAgain": "Mängi uuesti"
 }

@@ -3020,9 +3020,6 @@ class AppLocalizationsVi extends AppLocalizations {
   String get cardFieldExplanation => 'Giải thích';
 
   @override
-  String get cardFieldPronunciation => 'Phát âm';
-
-  @override
   String get cardFieldNotes => 'Ghi chú thêm';
 
   @override
@@ -3747,28 +3744,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get flashListenEmpty => 'Không có thẻ nào để nghe.';
 
   @override
-  String get flashViewTable => 'Bảng';
-
-  @override
-  String get flashViewCards => 'Thẻ';
-
-  @override
   String get flashSwapSides => 'Đổi cột';
-
-  @override
-  String get flashSort => 'Sắp xếp';
-
-  @override
-  String get flashSortNewest => 'Mới nhất trước';
-
-  @override
-  String get flashSortAlpha => 'Từ A đến Z';
-
-  @override
-  String get flashSortDue => 'Đến hạn trước';
-
-  @override
-  String get flashSortHard => 'Khó nhất trước';
 
   @override
   String get flashPasteCards => 'Dán thẻ';
@@ -3784,9 +3760,6 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get flashToday => 'Hôm nay';
-
-  @override
-  String get flashStudyNow => 'Học';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4536,13 +4509,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get flashShareDeck => 'Chia sẻ bộ thẻ với bạn bè';
 
   @override
-  String get flashSortManual => 'Thứ tự của tôi (kéo)';
-
-  @override
   String get flashReorderHint => 'Giữ tay nắm và kéo thẻ để di chuyển.';
-
-  @override
-  String get flashReorderNeedsAll => 'Xóa tìm kiếm và bộ lọc để kéo thẻ.';
 
   @override
   String get flashDragHandle => 'Kéo để di chuyển';
@@ -4813,18 +4780,6 @@ class AppLocalizationsVi extends AppLocalizations {
   String get flashArrangeDecks => 'Sắp xếp bộ thẻ';
 
   @override
-  String get flashDeckActions => 'Tùy chọn bộ thẻ';
-
-  @override
-  String get starterBrowse => 'Bộ thẻ có sẵn';
-
-  @override
-  String get starterBrowseHint => 'Thêm chỉ với một chạm và bắt đầu học';
-
-  @override
-  String get dashOpenDecks => 'Mở thẻ của bạn';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'Giọng $n';
   }
@@ -4836,11 +4791,6 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Bắt đầu nghỉ';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Bắt đầu ngay thì bạn sẽ xong hết lúc $time';
-  }
 
   @override
   String get focusCalmPacing => 'Nhịp điệu nhẹ nhàng';
@@ -4865,167 +4815,12 @@ class AppLocalizationsVi extends AppLocalizations {
       'Trong chế độ đắm chìm: úp xuống để bắt đầu, nhấc lên để tạm dừng';
 
   @override
-  String get guardTitle => 'Chặn xao nhãng';
-
-  @override
-  String get guardSubtitle => 'Tạm dừng ứng dụng gây xao nhãng khi bạn tập trung';
-
-  @override
-  String get guardSwitch => 'Tạm dừng ứng dụng gây xao nhãng';
-
-  @override
-  String get guardSwitchHint => 'Trong các phiên tập trung và khung giờ Hẹn giờ chặn của bạn';
-
-  @override
-  String get guardNeedsAccess => 'Cần bật công tắc trợ năng: chạm để bật';
-
-  @override
-  String get guardDisclosureTitle => 'Cách hoạt động';
-
-  @override
-  String get guardDisclosureBody =>
-      'Để tạm dừng các ứng dụng bạn chọn, Deep Focus dùng dịch vụ trợ năng của Android để biết ứng dụng nào đang mở. Khi bật “Đóng Shorts và Reels”, nó cũng kiểm tra xem trên màn hình có trình phát video ngắn hay không.\n\nNó không đọc văn bản, không lưu bất cứ thứ gì nó thấy và không gửi đi đâu cả: mọi thứ ở lại trên điện thoại của bạn. Bạn có thể tắt bất cứ lúc nào trong cài đặt Hỗ trợ tiếp cận.';
-
-  @override
-  String get guardAgree => 'Đồng ý và mở cài đặt';
-
-  @override
-  String get guardModeGentle => 'Nhẹ nhàng';
-
-  @override
-  String get guardModeStrict => 'Nghiêm ngặt';
-
-  @override
-  String get guardGentleHint => 'Một nhịp thở 5 giây, rồi bạn tự quyết định';
-
-  @override
-  String get guardStrictHint => 'Ứng dụng đã chọn vẫn đóng cho đến khi hết giờ tập trung';
-
-  @override
-  String get guardApps => 'Ứng dụng cần tạm dừng';
-
-  @override
-  String get guardAppsAllowed => 'Ứng dụng được phép';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count ứng dụng',
-      zero: 'Chưa chọn',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Chỉ cho phép ứng dụng đã chọn';
-
-  @override
-  String get guardAllowlistHint =>
-      'Mọi ứng dụng khác đều tạm dừng; cuộc gọi, cài đặt và bàn phím luôn hoạt động';
-
-  @override
-  String get guardShorts => 'Đóng Shorts và Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Bất cứ khi nào bật chặn. Cố gắng hết mức: các ứng dụng này thay đổi thường xuyên';
-
-  @override
-  String get guardSchedule => 'Hẹn giờ chặn';
-
-  @override
-  String get guardScheduleHint => 'Chặn cả vào ngày và giờ cố định, như giờ học hoặc giờ làm';
-
-  @override
-  String get guardFrom => 'Từ';
-
-  @override
-  String get guardTo => 'Đến';
-
-  @override
-  String get guardSearchApps => 'Tìm ứng dụng';
-
-  @override
-  String get guardNoApps => 'Không tìm thấy ứng dụng';
-
-  @override
-  String get guardPrivacy =>
-      'Chỉ hoạt động trên điện thoại: tính năng chặn biết ứng dụng nào đang mở, không bao giờ xem nội dung bên trong, và không gửi gì đi.';
-
-  @override
-  String get guardBreathe => 'Hít vào… và thở ra';
-
-  @override
-  String get guardQuestion => 'Bạn có cần ứng dụng này ngay bây giờ không?';
-
-  @override
-  String get guardBackToFocus => 'Quay lại tập trung';
-
-  @override
-  String get guardOpenFive => 'Mở trong 5 phút';
-
-  @override
-  String get guardStrictBody => 'Ứng dụng này tạm dừng cho đến khi hết giờ tập trung.';
-
-  @override
-  String get guardShortsClosed => 'Video ngắn bị đóng khi bật chặn';
-
-  @override
-  String get faqGuardQ => 'Làm sao chặn ứng dụng gây xao nhãng khi tôi tập trung?';
-
-  @override
-  String get faqGuardA =>
-      'Mở Tập trung → cài đặt hẹn giờ → Chặn xao nhãng. Chọn các ứng dụng, rồi chọn Nhẹ nhàng (thở 5 giây và câu hỏi “Bạn có cần ứng dụng này ngay bây giờ không?”) hoặc Nghiêm ngặt (ứng dụng vẫn đóng). Tính năng hoạt động trong các phiên tập trung và, với Hẹn giờ chặn, vào những ngày giờ bạn đặt. “Chỉ cho phép ứng dụng đã chọn” tạm dừng mọi thứ khác; cuộc gọi, cài đặt và bàn phím luôn hoạt động. Android sẽ hỏi bạn một lần để bật tính năng trong cài đặt Hỗ trợ tiếp cận. Nó chỉ biết ứng dụng nào đang mở và không gửi gì đi.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Đã chuyển vào $name';
   }
 
   @override
   String get notesDragHint => 'Giữ một ghi chú và kéo vào sổ';
-
-  @override
-  String get guardReviewCards => 'Ôn thẻ thay vì vậy';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count thẻ đang chờ bạn',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Khẩn cấp: giữ 10 giây';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Tiếp tục giữ… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Tuần này';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count lần tạm dừng');
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'quay lại tập trung $count lần',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Đổi tên từ ngữ';
@@ -5091,4 +4886,64 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Từ vựng cho ngôn ngữ này vẫn đang được chuẩn bị.';
+
+  @override
+  String get flashViewTable => 'Bảng';
+
+  @override
+  String get flashViewCards => 'Thẻ';
+
+  @override
+  String get flashSort => 'Sắp xếp';
+
+  @override
+  String get flashSortNewest => 'Mới nhất trước';
+
+  @override
+  String get flashSortAlpha => 'Từ A đến Z';
+
+  @override
+  String get flashSortDue => 'Đến hạn trước';
+
+  @override
+  String get flashSortHard => 'Khó nhất trước';
+
+  @override
+  String get flashStudyNow => 'Học';
+
+  @override
+  String get flashSortManual => 'Thứ tự của tôi (kéo)';
+
+  @override
+  String get flashReorderNeedsAll => 'Xóa tìm kiếm và bộ lọc để kéo thẻ.';
+
+  @override
+  String get flashDeckActions => 'Tùy chọn bộ thẻ';
+
+  @override
+  String get starterBrowse => 'Bộ thẻ có sẵn';
+
+  @override
+  String get starterBrowseHint => 'Thêm chỉ với một chạm và bắt đầu học';
+
+  @override
+  String get dashOpenDecks => 'Mở thẻ của bạn';
+
+  @override
+  String get flashGamesTitle => 'Trò chơi';
+
+  @override
+  String get gameMatchTitle => 'Ghép cặp';
+
+  @override
+  String get gameDrillTitle => 'Luyện nhanh';
+
+  @override
+  String get gameMatchHint => 'Chạm vào một từ, rồi chạm vào nghĩa của nó.';
+
+  @override
+  String get gameNeedCards => 'Thêm ít nhất 4 thẻ để chơi trò này.';
+
+  @override
+  String get gamePlayAgain => 'Chơi lại';
 }

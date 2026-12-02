@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Opcje talii",
   "starterBrowse": "Gotowe talie",
   "starterBrowseHint": "Dodaj jednym dotknięciem i zacznij naukę",
-  "dashOpenDecks": "Otwórz swoje fiszki"
+  "dashOpenDecks": "Otwórz swoje fiszki",
+  "flashGamesTitle": "Gry",
+  "gameMatchTitle": "Połącz pary",
+  "gameDrillTitle": "Szybkie ćwiczenie",
+  "gameMatchHint": "Dotknij słowa, a potem jego znaczenia.",
+  "gameNeedCards": "Dodaj co najmniej 4 fiszki, aby zagrać w tę grę.",
+  "gamePlayAgain": "Zagraj ponownie"
 }

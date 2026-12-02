@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Pakli beállításai",
   "starterBrowse": "Kész paklik",
   "starterBrowseHint": "Adj hozzá egyet egy koppintással, és kezdd el a tanulást",
-  "dashOpenDecks": "Kártyák megnyitása"
+  "dashOpenDecks": "Kártyák megnyitása",
+  "flashGamesTitle": "Játékok",
+  "gameMatchTitle": "Párosítás",
+  "gameDrillTitle": "Gyors gyakorlás",
+  "gameMatchHint": "Koppints egy szóra, majd a jelentésére.",
+  "gameNeedCards": "Adj hozzá legalább 4 kártyát a játékhoz.",
+  "gamePlayAgain": "Új játék"
 }

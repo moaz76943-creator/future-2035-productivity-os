@@ -969,8 +969,7 @@ class AppLocalizationsEl extends AppLocalizations {
   String get noteTitleHint => 'Τίτλος';
 
   @override
-  String get noteBodyHint =>
-      'Αρχίστε να γράφετε…';
+  String get noteBodyHint => 'Αρχίστε να γράφετε…';
 
   @override
   String get noteFavorite => 'Αγαπημένη';
@@ -3138,9 +3137,6 @@ class AppLocalizationsEl extends AppLocalizations {
   String get cardFieldExplanation => 'Εξήγηση';
 
   @override
-  String get cardFieldPronunciation => 'Προφορά';
-
-  @override
   String get cardFieldNotes => 'Πρόσθετες σημειώσεις';
 
   @override
@@ -3879,28 +3875,7 @@ class AppLocalizationsEl extends AppLocalizations {
   String get flashListenEmpty => 'Δεν υπάρχουν κάρτες για ακρόαση.';
 
   @override
-  String get flashViewTable => 'Πίνακας';
-
-  @override
-  String get flashViewCards => 'Κάρτες';
-
-  @override
   String get flashSwapSides => 'Εναλλαγή στηλών';
-
-  @override
-  String get flashSort => 'Ταξινόμηση';
-
-  @override
-  String get flashSortNewest => 'Πρώτα οι νεότερες';
-
-  @override
-  String get flashSortAlpha => 'Α έως Ω';
-
-  @override
-  String get flashSortDue => 'Πρώτα αυτές για επανάληψη';
-
-  @override
-  String get flashSortHard => 'Πρώτα οι πιο δύσκολες';
 
   @override
   String get flashPasteCards => 'Επικόλληση καρτών';
@@ -3916,9 +3891,6 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get flashToday => 'Σήμερα';
-
-  @override
-  String get flashStudyNow => 'Μελέτη';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4686,13 +4658,7 @@ class AppLocalizationsEl extends AppLocalizations {
   String get flashShareDeck => 'Κοινοποίηση τράπουλας σε φίλο';
 
   @override
-  String get flashSortManual => 'Η σειρά μου (σύρσιμο)';
-
-  @override
   String get flashReorderHint => 'Κρατήστε τη λαβή και σύρετε μια κάρτα για να τη μετακινήσετε.';
-
-  @override
-  String get flashReorderNeedsAll => 'Καθαρίστε την αναζήτηση και τα φίλτρα για να σύρετε κάρτες.';
 
   @override
   String get flashDragHandle => 'Σύρετε για μετακίνηση';
@@ -4964,18 +4930,6 @@ class AppLocalizationsEl extends AppLocalizations {
   String get flashArrangeDecks => 'Διάταξη τραπουλών';
 
   @override
-  String get flashDeckActions => 'Επιλογές τράπουλας';
-
-  @override
-  String get starterBrowse => 'Έτοιμες τράπουλες';
-
-  @override
-  String get starterBrowseHint => 'Προσθέστε μία με ένα πάτημα και ξεκινήστε τη μάθηση';
-
-  @override
-  String get dashOpenDecks => 'Ανοίξτε τις κάρτες σας';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'Φωνή $n';
   }
@@ -4987,11 +4941,6 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Έναρξη διαλείμματος';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Ξεκινήστε τώρα και θα τελειώσετε τα πάντα έως τις $time';
-  }
 
   @override
   String get focusCalmPacing => 'Ήρεμος ρυθμός';
@@ -5016,176 +4965,12 @@ class AppLocalizationsEl extends AppLocalizations {
       'Στη λειτουργία εμβύθισης: ανάποδα ξεκινά, όταν το σηκώνετε μπαίνει σε παύση';
 
   @override
-  String get guardTitle => 'Προστασία από περισπασμούς';
-
-  @override
-  String get guardSubtitle => 'Παύση εφαρμογών που αποσπούν την προσοχή κατά την εστίαση';
-
-  @override
-  String get guardSwitch => 'Παύση εφαρμογών που αποσπούν την προσοχή';
-
-  @override
-  String get guardSwitchHint => 'Κατά τις συνεδρίες εστίασης και τις ώρες της Χρονικής προστασίας';
-
-  @override
-  String get guardNeedsAccess => 'Χρειάζεται ο διακόπτης προσβασιμότητας: πατήστε για ενεργοποίηση';
-
-  @override
-  String get guardDisclosureTitle => 'Πώς λειτουργεί η προστασία';
-
-  @override
-  String get guardDisclosureBody =>
-      'Για να κάνει παύση στις εφαρμογές που επιλέγετε, το Deep Focus χρησιμοποιεί την υπηρεσία προσβασιμότητας του Android για να βλέπει ποια εφαρμογή είναι ανοιχτή. Με το «Κλείσιμο Shorts και Reels» ενεργό, ελέγχει επίσης αν στην οθόνη υπάρχει πρόγραμμα αναπαραγωγής σύντομων βίντεο.\n\nΔεν διαβάζει κανένα κείμενο, δεν αποθηκεύει τίποτα από όσα βλέπει και δεν στέλνει τίποτα πουθενά: όλα μένουν στο τηλέφωνό σας. Μπορείτε να την απενεργοποιήσετε οποιαδήποτε στιγμή στις ρυθμίσεις Προσβασιμότητας.';
-
-  @override
-  String get guardAgree => 'Συμφωνώ, άνοιγμα ρυθμίσεων';
-
-  @override
-  String get guardModeGentle => 'Ήπια';
-
-  @override
-  String get guardModeStrict => 'Αυστηρή';
-
-  @override
-  String get guardGentleHint => 'Παύση 5 δευτερολέπτων για ανάσα και μετά αποφασίζετε εσείς';
-
-  @override
-  String get guardStrictHint => 'Οι επιλεγμένες εφαρμογές μένουν κλειστές ως το τέλος της εστίασης';
-
-  @override
-  String get guardApps => 'Εφαρμογές για παύση';
-
-  @override
-  String get guardAppsAllowed => 'Επιτρεπόμενες εφαρμογές';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count εφαρμογές',
-      one: '1 εφαρμογή',
-      zero: 'Δεν έχει επιλεγεί καμία',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Μόνο οι επιλεγμένες εφαρμογές';
-
-  @override
-  String get guardAllowlistHint =>
-      'Όλες οι άλλες εφαρμογές μπαίνουν σε παύση· οι κλήσεις, οι ρυθμίσεις και το πληκτρολόγιο λειτουργούν πάντα';
-
-  @override
-  String get guardShorts => 'Κλείσιμο Shorts και Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Όποτε είναι ενεργή η προστασία. Χωρίς εγγύηση: αυτές οι εφαρμογές αλλάζουν συχνά';
-
-  @override
-  String get guardSchedule => 'Χρονική προστασία';
-
-  @override
-  String get guardScheduleHint =>
-      'Προστασία και σε ορισμένες ημέρες και ώρες, όπως στο σχολείο ή στη δουλειά';
-
-  @override
-  String get guardFrom => 'Από';
-
-  @override
-  String get guardTo => 'Έως';
-
-  @override
-  String get guardSearchApps => 'Αναζήτηση εφαρμογών';
-
-  @override
-  String get guardNoApps => 'Δεν βρέθηκαν εφαρμογές';
-
-  @override
-  String get guardPrivacy =>
-      'Λειτουργεί μόνο στο τηλέφωνό σας: η προστασία βλέπει ποια εφαρμογή είναι ανοιχτή, ποτέ τι περιέχει, και δεν στέλνει τίποτα.';
-
-  @override
-  String get guardBreathe => 'Εισπνοή… και εκπνοή';
-
-  @override
-  String get guardQuestion => 'Χρειάζεστε αυτή την εφαρμογή τώρα;';
-
-  @override
-  String get guardBackToFocus => 'Πίσω στην εστίαση';
-
-  @override
-  String get guardOpenFive => 'Άνοιγμα για 5 λεπτά';
-
-  @override
-  String get guardStrictBody => 'Αυτή η εφαρμογή είναι σε παύση ως το τέλος του χρόνου εστίασης.';
-
-  @override
-  String get guardShortsClosed => 'Τα σύντομα βίντεο κλείνουν όσο είναι ενεργή η προστασία';
-
-  @override
-  String get faqGuardQ => 'Πώς σταματώ τις εφαρμογές που αποσπούν την προσοχή κατά την εστίαση;';
-
-  @override
-  String get faqGuardA =>
-      'Ανοίξτε Εστίαση → ρυθμίσεις χρονομέτρου → Προστασία από περισπασμούς. Επιλέξτε τις εφαρμογές και μετά Ήπια (μια ανάσα 5 δευτερολέπτων και η ερώτηση «Χρειάζεστε αυτή την εφαρμογή τώρα;») ή Αυστηρή (μένουν κλειστές). Λειτουργεί κατά τις συνεδρίες εστίασης και, με τη Χρονική προστασία, τις ημέρες και ώρες που ορίζετε. Το «Μόνο οι επιλεγμένες εφαρμογές» κάνει παύση σε όλες τις άλλες· οι κλήσεις, οι ρυθμίσεις και το πληκτρολόγιο λειτουργούν πάντα. Το Android σάς ζητά μία φορά να ενεργοποιήσετε την προστασία στις ρυθμίσεις Προσβασιμότητας. Βλέπει μόνο ποια εφαρμογή είναι ανοιχτή και δεν στέλνει τίποτα.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Μετακινήθηκε στο «$name»';
   }
 
   @override
   String get notesDragHint => 'Κρατήστε μια σημείωση και σύρετέ τη σε ένα σημειωματάριο';
-
-  @override
-  String get guardReviewCards => 'Επανάληψη καρτών αντί γι’ αυτό';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count κάρτες σας περιμένουν',
-      one: '1 κάρτα σας περιμένει',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Έκτακτη ανάγκη: κρατήστε 10 δευτερόλεπτα';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Συνεχίστε να κρατάτε… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Αυτή την εβδομάδα';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count παύσεις',
-      one: '1 παύση',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'επιστροφή στην εστίαση $count φορές',
-      one: 'επιστροφή στην εστίαση μία φορά',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Μετονομασία λέξεων';
@@ -5251,4 +5036,64 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Οι λέξεις για αυτή τη γλώσσα ετοιμάζονται ακόμη.';
+
+  @override
+  String get flashViewTable => 'Πίνακας';
+
+  @override
+  String get flashViewCards => 'Κάρτες';
+
+  @override
+  String get flashSort => 'Ταξινόμηση';
+
+  @override
+  String get flashSortNewest => 'Πρώτα οι νεότερες';
+
+  @override
+  String get flashSortAlpha => 'Α έως Ω';
+
+  @override
+  String get flashSortDue => 'Πρώτα αυτές για επανάληψη';
+
+  @override
+  String get flashSortHard => 'Πρώτα οι πιο δύσκολες';
+
+  @override
+  String get flashStudyNow => 'Μελέτη';
+
+  @override
+  String get flashSortManual => 'Η σειρά μου (σύρσιμο)';
+
+  @override
+  String get flashReorderNeedsAll => 'Καθαρίστε την αναζήτηση και τα φίλτρα για να σύρετε κάρτες.';
+
+  @override
+  String get flashDeckActions => 'Επιλογές τράπουλας';
+
+  @override
+  String get starterBrowse => 'Έτοιμες τράπουλες';
+
+  @override
+  String get starterBrowseHint => 'Προσθέστε μία με ένα πάτημα και ξεκινήστε τη μάθηση';
+
+  @override
+  String get dashOpenDecks => 'Ανοίξτε τις κάρτες σας';
+
+  @override
+  String get flashGamesTitle => 'Παιχνίδια';
+
+  @override
+  String get gameMatchTitle => 'Αντιστοίχιση ζευγών';
+
+  @override
+  String get gameDrillTitle => 'Γρήγορη εξάσκηση';
+
+  @override
+  String get gameMatchHint => 'Πατήστε μια λέξη και μετά τη σημασία της.';
+
+  @override
+  String get gameNeedCards => 'Προσθέστε τουλάχιστον 4 κάρτες για να παίξετε αυτό το παιχνίδι.';
+
+  @override
+  String get gamePlayAgain => 'Παίξτε ξανά';
 }

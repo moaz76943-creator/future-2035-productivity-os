@@ -1401,5 +1401,11 @@
   "flashDeckActions": "卡组选项",
   "starterBrowse": "现成卡组",
   "starterBrowseHint": "轻点添加，马上开始学习",
-  "dashOpenDecks": "打开你的卡片"
+  "dashOpenDecks": "打开你的卡片",
+  "flashGamesTitle": "游戏",
+  "gameMatchTitle": "配对",
+  "gameDrillTitle": "快速练习",
+  "gameMatchHint": "先点按单词，再点按它的意思。",
+  "gameNeedCards": "至少添加 4 张卡片才能玩这个游戏。",
+  "gamePlayAgain": "再玩一次"
 }

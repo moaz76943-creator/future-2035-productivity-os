@@ -1401,5 +1401,11 @@
   "flashDeckActions": "ডেকের বিকল্প",
   "starterBrowse": "তৈরি ডেক",
   "starterBrowseHint": "এক ট্যাপে যোগ করে শেখা শুরু করুন",
-  "dashOpenDecks": "আপনার কার্ড খুলুন"
+  "dashOpenDecks": "আপনার কার্ড খুলুন",
+  "flashGamesTitle": "গেম",
+  "gameMatchTitle": "জোড়া মেলাও",
+  "gameDrillTitle": "দ্রুত অনুশীলন",
+  "gameMatchHint": "একটি শব্দে ট্যাপ করুন, তারপর তার অর্থে।",
+  "gameNeedCards": "এই গেম খেলতে অন্তত 4টি কার্ড যোগ করুন।",
+  "gamePlayAgain": "আবার খেলুন"
 }

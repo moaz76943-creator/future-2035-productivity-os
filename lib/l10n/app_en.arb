@@ -6738,5 +6738,29 @@
   "dashOpenDecks": "Open your cards",
   "@dashOpenDecks": {
     "description": "Home review card when nothing is due: invites to open the decks"
+  },
+  "flashGamesTitle": "Games",
+  "@flashGamesTitle": {
+    "description": "Deck side panel section: games"
+  },
+  "gameMatchTitle": "Match pairs",
+  "@gameMatchTitle": {
+    "description": "Game name: match each word with its meaning"
+  },
+  "gameDrillTitle": "Quick drill",
+  "@gameDrillTitle": {
+    "description": "Game name: fast multiple-choice drill"
+  },
+  "gameMatchHint": "Tap a word, then its meaning.",
+  "@gameMatchHint": {
+    "description": "Match game instruction"
+  },
+  "gameNeedCards": "Add at least 4 cards to play this game.",
+  "@gameNeedCards": {
+    "description": "Game needs more cards"
+  },
+  "gamePlayAgain": "Play again",
+  "@gamePlayAgain": {
+    "description": "Game summary: play again button"
   }
 }

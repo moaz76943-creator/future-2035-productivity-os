@@ -992,8 +992,7 @@ class AppLocalizationsSi extends AppLocalizations {
   String get noteTitleHint => 'මාතෘකාව';
 
   @override
-  String get noteBodyHint =>
-      'ලිවීම අරඹන්න…';
+  String get noteBodyHint => 'ලිවීම අරඹන්න…';
 
   @override
   String get noteFavorite => 'ප්‍රියතම';
@@ -3166,9 +3165,6 @@ class AppLocalizationsSi extends AppLocalizations {
   String get cardFieldExplanation => 'පැහැදිලි කිරීම';
 
   @override
-  String get cardFieldPronunciation => 'උච්චාරණය';
-
-  @override
   String get cardFieldNotes => 'අතිරේක සටහන්';
 
   @override
@@ -3906,28 +3902,7 @@ class AppLocalizationsSi extends AppLocalizations {
   String get flashListenEmpty => 'සවන් දීමට කාඩ් නැත.';
 
   @override
-  String get flashViewTable => 'වගුව';
-
-  @override
-  String get flashViewCards => 'කාඩ්';
-
-  @override
   String get flashSwapSides => 'තීරු මාරු කරන්න';
-
-  @override
-  String get flashSort => 'පෙළගස්වන්න';
-
-  @override
-  String get flashSortNewest => 'නවතම ඒවා මුලින්';
-
-  @override
-  String get flashSortAlpha => 'A සිට Z';
-
-  @override
-  String get flashSortDue => 'නියමිත ඒවා මුලින්';
-
-  @override
-  String get flashSortHard => 'වඩාත්ම අපහසු ඒවා මුලින්';
 
   @override
   String get flashPasteCards => 'කාඩ් අලවන්න';
@@ -3943,9 +3918,6 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String get flashToday => 'අද';
-
-  @override
-  String get flashStudyNow => 'අධ්‍යයනය';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4708,13 +4680,7 @@ class AppLocalizationsSi extends AppLocalizations {
   String get flashShareDeck => 'මිතුරෙකු සමඟ කට්ටලය බෙදාගන්න';
 
   @override
-  String get flashSortManual => 'මගේ අනුපිළිවෙළ (අදින්න)';
-
-  @override
   String get flashReorderHint => 'හැඬලය අල්ලා කාඩ්පතක් ගෙන යාමට අදින්න.';
-
-  @override
-  String get flashReorderNeedsAll => 'කාඩ් ඇදීමට සෙවීම සහ පෙරහන් හිස් කරන්න.';
 
   @override
   String get flashDragHandle => 'ගෙන යාමට අදින්න';
@@ -4984,18 +4950,6 @@ class AppLocalizationsSi extends AppLocalizations {
   String get flashArrangeDecks => 'කට්ටල පෙළගස්වන්න';
 
   @override
-  String get flashDeckActions => 'කට්ටල විකල්ප';
-
-  @override
-  String get starterBrowse => 'සූදානම් කළ කට්ටල';
-
-  @override
-  String get starterBrowseHint => 'එක් තට්ටුවකින් එකක් එක් කර ඉගෙනීම අරඹන්න';
-
-  @override
-  String get dashOpenDecks => 'ඔබගේ කාඩ් විවෘත කරන්න';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'හඬ $n';
   }
@@ -5007,11 +4961,6 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'විවේකය අරඹන්න';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'දැන් ඇරඹුවොත් ඔබ $time වන විට සියල්ල නිම කරයි';
-  }
 
   @override
   String get focusCalmPacing => 'සන්සුන් වේගය';
@@ -5036,178 +4985,12 @@ class AppLocalizationsSi extends AppLocalizations {
       'ගිලී යන ප්‍රකාරයේ: මුහුණත පහළට තැබීමෙන් ඇරඹේ, ඔසවා ගැනීමෙන් විරාම වේ';
 
   @override
-  String get guardTitle => 'අවධාන වික්ෂේප ආරක්ෂකය';
-
-  @override
-  String get guardSubtitle => 'අවධානයෙන් සිටින විට අවධානය වෙනතකට යොමු කරන යෙදුම් විරාම කරන්න';
-
-  @override
-  String get guardSwitch => 'අවධානය වෙනතකට යොමු කරන යෙදුම් විරාම කරන්න';
-
-  @override
-  String get guardSwitchHint => 'අවධාන සැසිවලදී සහ ඔබගේ කාල ආරක්ෂක පැයවලදී';
-
-  @override
-  String get guardNeedsAccess => 'ප්‍රවේශ්‍යතා ස්විචය අවශ්‍යයි: සක්‍රිය කිරීමට තට්ටු කරන්න';
-
-  @override
-  String get guardDisclosureTitle => 'ආරක්ෂකය ක්‍රියා කරන ආකාරය';
-
-  @override
-  String get guardDisclosureBody =>
-      'ඔබ තෝරන යෙදුම් විරාම කිරීමට, කුමන යෙදුම විවෘතද බැලීමට Deep Focus Android හි ප්‍රවේශ්‍යතා සේවාව භාවිත කරයි. \"Shorts සහ Reels වසන්න\" සක්‍රිය නම්, තිරයේ කෙටි වීඩියෝ වාදකයක් තිබේදැයි ද පරීක්ෂා කරයි.\n\nඑය කිසිදු පෙළක් නොකියවයි, දකින කිසිවක් ගබඩා නොකරයි සහ කොහේටවත් කිසිවක් නොයවයි: සියල්ල ඔබගේ දුරකථනයේම පවතී. ඔබට එය ඕනෑම වේලාවක ප්‍රවේශ්‍යතා සැකසීම්වලින් අක්‍රිය කළ හැකිය.';
-
-  @override
-  String get guardAgree => 'එකඟ වී සැකසීම් විවෘත කරන්න';
-
-  @override
-  String get guardModeGentle => 'මෘදු';
-
-  @override
-  String get guardModeStrict => 'දැඩි';
-
-  @override
-  String get guardGentleHint => 'තත්පර 5ක හුස්ම විරාමයක්, පසුව ඔබ තෝරන්න';
-
-  @override
-  String get guardStrictHint => 'අවධාන කාලය අවසන් වන තුරු තෝරාගත් යෙදුම් වසා ඇත';
-
-  @override
-  String get guardApps => 'විරාම කළ යුතු යෙදුම්';
-
-  @override
-  String get guardAppsAllowed => 'ඉඩ දුන් යෙදුම්';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'යෙදුම් $count',
-      one: 'යෙදුම් 1',
-      zero: 'තවම කිසිවක් තෝරා නැත',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'තෝරාගත් යෙදුම්වලට පමණක් ඉඩ දෙන්න';
-
-  @override
-  String get guardAllowlistHint =>
-      'අනෙක් සෑම යෙදුමක්ම විරාම වේ; ඇමතුම්, සැකසීම් සහ යතුරු පුවරුව සැමවිටම ක්‍රියා කරයි';
-
-  @override
-  String get guardShorts => 'Shorts සහ Reels වසන්න';
-
-  @override
-  String get guardShortsHint =>
-      'ආරක්ෂකය සක්‍රිය ඕනෑම වේලාවක. හැකි උපරිමය: මෙම යෙදුම් නිතර වෙනස් වේ';
-
-  @override
-  String get guardSchedule => 'කාල ආරක්ෂකය';
-
-  @override
-  String get guardScheduleHint => 'පාසල හෝ වැඩ වැනි නියමිත දින සහ පැයවලදීද ආරක්ෂා කරන්න';
-
-  @override
-  String get guardFrom => 'සිට';
-
-  @override
-  String get guardTo => 'දක්වා';
-
-  @override
-  String get guardSearchApps => 'යෙදුම් සොයන්න';
-
-  @override
-  String get guardNoApps => 'යෙදුම් හමු නොවීය';
-
-  @override
-  String get guardPrivacy =>
-      'ඔබගේ දුරකථනයේ පමණක් ක්‍රියා කරයි: ආරක්ෂකය කුමන යෙදුම විවෘතද බලයි, එහි ඇති දේ කිසිදා නොවේ, සහ කිසිවක් නොයවයි.';
-
-  @override
-  String get guardBreathe => 'හුස්ම ගන්න… සහ පිට කරන්න';
-
-  @override
-  String get guardQuestion => 'ඔබට දැන් මෙම යෙදුම අවශ්‍යද?';
-
-  @override
-  String get guardBackToFocus => 'අවධානයට ආපසු';
-
-  @override
-  String get guardOpenFive => 'මිනිත්තු 5කට විවෘත කරන්න';
-
-  @override
-  String get guardStrictBody => 'ඔබගේ අවධාන කාලය අවසන් වන තුරු මෙම යෙදුම විරාම කර ඇත.';
-
-  @override
-  String get guardShortsClosed => 'ආරක්ෂකය සක්‍රිය විට කෙටි වීඩියෝ වසනු ලැබේ';
-
-  @override
-  String get faqGuardQ => 'අවධානයෙන් සිටින විට අවධානය වෙනතකට යොමු කරන යෙදුම් නවත්වන්නේ කෙසේද?';
-
-  @override
-  String get faqGuardA =>
-      'අවධානය → ටයිමර් සැකසීම් → අවධාන වික්ෂේප ආරක්ෂකය විවෘත කරන්න. යෙදුම් තෝරා, පසුව මෘදු (තත්පර 5ක හුස්මක් සහ \"ඔබට දැන් මෙම යෙදුම අවශ්‍යද?\" යන ප්‍රශ්නය) හෝ දැඩි (ඒවා වසා තබයි) තෝරන්න. එය අවධාන සැසිවලදී සහ, කාල ආරක්ෂකය සමඟ, ඔබ සකසන දින සහ පැයවලදී ක්‍රියා කරයි. \"තෝරාගත් යෙදුම්වලට පමණක් ඉඩ දෙන්න\" අනෙක් සියල්ල විරාම කරයි; ඇමතුම්, සැකසීම් සහ යතුරු පුවරුව සැමවිටම ක්‍රියා කරයි. ප්‍රවේශ්‍යතා සැකසීම්වලින් ආරක්ෂකය සක්‍රිය කිරීමට Android ඔබෙන් එක් වරක් අසයි. එය බලන්නේ කුමන යෙදුම විවෘතද යන්න පමණක් වන අතර කිසිවක් නොයවයි.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$name වෙත ගෙන ගියා';
   }
 
   @override
   String get notesDragHint => 'සටහනක් අල්ලා සටහන් පොතක් මතට අදින්න';
-
-  @override
-  String get guardReviewCards => 'ඒ වෙනුවට කාඩ් පුනරීක්ෂණය කරන්න';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'කාඩ් $countක් ඔබ එනතුරු බලා සිටී',
-      one: 'කාඩ් 1ක් ඔබ එනතුරු බලා සිටී',
-      zero: 'කාඩ් $countක් ඔබ එනතුරු බලා සිටී',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'හදිසි: තත්පර 10ක් අල්ලාගෙන සිටින්න';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'දිගටම අල්ලාගෙන සිටින්න… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'මෙම සතිය';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'විරාම $count',
-      one: 'විරාම 1',
-      zero: 'විරාම $count',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'වාර $countක් අවධානයට ආපසු',
-      one: 'එක් වරක් අවධානයට ආපසු',
-      zero: 'වාර $countක් අවධානයට ආපසු',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'වචන නැවත නම් කරන්න';
@@ -5273,4 +5056,64 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'මෙම භාෂාවේ වචන තවමත් සූදානම් වෙමින් පවතී.';
+
+  @override
+  String get flashViewTable => 'වගුව';
+
+  @override
+  String get flashViewCards => 'කාඩ්';
+
+  @override
+  String get flashSort => 'පෙළගස්වන්න';
+
+  @override
+  String get flashSortNewest => 'නවතම ඒවා මුලින්';
+
+  @override
+  String get flashSortAlpha => 'A සිට Z';
+
+  @override
+  String get flashSortDue => 'නියමිත ඒවා මුලින්';
+
+  @override
+  String get flashSortHard => 'වඩාත්ම අපහසු ඒවා මුලින්';
+
+  @override
+  String get flashStudyNow => 'අධ්‍යයනය';
+
+  @override
+  String get flashSortManual => 'මගේ අනුපිළිවෙළ (අදින්න)';
+
+  @override
+  String get flashReorderNeedsAll => 'කාඩ් ඇදීමට සෙවීම සහ පෙරහන් හිස් කරන්න.';
+
+  @override
+  String get flashDeckActions => 'කට්ටල විකල්ප';
+
+  @override
+  String get starterBrowse => 'සූදානම් කළ කට්ටල';
+
+  @override
+  String get starterBrowseHint => 'එක් තට්ටුවකින් එකක් එක් කර ඉගෙනීම අරඹන්න';
+
+  @override
+  String get dashOpenDecks => 'ඔබගේ කාඩ් විවෘත කරන්න';
+
+  @override
+  String get flashGamesTitle => 'ක්‍රීඩා';
+
+  @override
+  String get gameMatchTitle => 'යුගල ගළපන්න';
+
+  @override
+  String get gameDrillTitle => 'ඉක්මන් පුහුණුව';
+
+  @override
+  String get gameMatchHint => 'වචනයක් තට්ටු කර, ඉන්පසු එහි අර්ථය තට්ටු කරන්න.';
+
+  @override
+  String get gameNeedCards => 'මෙම ක්‍රීඩාව සඳහා අවම වශයෙන් කාඩ් පත් 4ක් එක් කරන්න.';
+
+  @override
+  String get gamePlayAgain => 'නැවත ක්‍රීඩා කරන්න';
 }

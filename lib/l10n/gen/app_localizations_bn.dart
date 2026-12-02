@@ -934,8 +934,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get noteTitleHint => 'শিরোনাম';
 
   @override
-  String get noteBodyHint =>
-      'লেখা শুরু করুন…';
+  String get noteBodyHint => 'লেখা শুরু করুন…';
 
   @override
   String get noteFavorite => 'প্রিয়';
@@ -3030,9 +3029,6 @@ class AppLocalizationsBn extends AppLocalizations {
   String get cardFieldExplanation => 'ব্যাখ্যা';
 
   @override
-  String get cardFieldPronunciation => 'উচ্চারণ';
-
-  @override
   String get cardFieldNotes => 'অতিরিক্ত নোট';
 
   @override
@@ -3767,28 +3763,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get flashListenEmpty => 'শোনার মতো কার্ড নেই।';
 
   @override
-  String get flashViewTable => 'টেবিল';
-
-  @override
-  String get flashViewCards => 'কার্ড';
-
-  @override
   String get flashSwapSides => 'কলাম অদলবদল';
-
-  @override
-  String get flashSort => 'সাজান';
-
-  @override
-  String get flashSortNewest => 'নতুনগুলো আগে';
-
-  @override
-  String get flashSortAlpha => 'বর্ণানুক্রমে';
-
-  @override
-  String get flashSortDue => 'বাকিগুলো আগে';
-
-  @override
-  String get flashSortHard => 'সবচেয়ে কঠিনগুলো আগে';
 
   @override
   String get flashPasteCards => 'কার্ড পেস্ট করুন';
@@ -3804,9 +3779,6 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get flashToday => 'আজ';
-
-  @override
-  String get flashStudyNow => 'পড়ুন';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4555,13 +4527,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get flashShareDeck => 'বন্ধুর সাথে ডেক শেয়ার করুন';
 
   @override
-  String get flashSortManual => 'আমার ক্রম (টানুন)';
-
-  @override
   String get flashReorderHint => 'হ্যান্ডেল ধরে কার্ড টেনে সরান।';
-
-  @override
-  String get flashReorderNeedsAll => 'কার্ড টানতে অনুসন্ধান ও ফিল্টার মুছুন।';
 
   @override
   String get flashDragHandle => 'সরাতে টানুন';
@@ -4829,18 +4795,6 @@ class AppLocalizationsBn extends AppLocalizations {
   String get flashArrangeDecks => 'ডেক সাজান';
 
   @override
-  String get flashDeckActions => 'ডেকের বিকল্প';
-
-  @override
-  String get starterBrowse => 'তৈরি ডেক';
-
-  @override
-  String get starterBrowseHint => 'এক ট্যাপে যোগ করে শেখা শুরু করুন';
-
-  @override
-  String get dashOpenDecks => 'আপনার কার্ড খুলুন';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'ভয়েস $n';
   }
@@ -4852,11 +4806,6 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'বিরতি শুরু করুন';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'এখন শুরু করলে $time-এর মধ্যে সব শেষ হবে';
-  }
 
   @override
   String get focusCalmPacing => 'শান্ত গতি';
@@ -4880,166 +4829,12 @@ class AppLocalizationsBn extends AppLocalizations {
   String get focusFlipToFocusHint => 'নিমগ্ন মোডে: উপুড় করলে শুরু, তুললে বিরতি';
 
   @override
-  String get guardTitle => 'মনোযোগ রক্ষা';
-
-  @override
-  String get guardSubtitle => 'ফোকাস করার সময় মনোযোগ ভাঙানো অ্যাপ থামান';
-
-  @override
-  String get guardSwitch => 'মনোযোগ ভাঙানো অ্যাপ থামান';
-
-  @override
-  String get guardSwitchHint => 'ফোকাস সেশনে এবং আপনার সময় রক্ষার ঘণ্টায়';
-
-  @override
-  String get guardNeedsAccess => 'অ্যাক্সেসিবিলিটি সুইচ দরকার: চালু করতে ট্যাপ করুন';
-
-  @override
-  String get guardDisclosureTitle => 'রক্ষা কীভাবে কাজ করে';
-
-  @override
-  String get guardDisclosureBody =>
-      'আপনার বেছে নেওয়া অ্যাপ থামাতে Deep Focus Android-এর অ্যাক্সেসিবিলিটি সেবা ব্যবহার করে দেখে কোন অ্যাপ খোলা আছে। “Shorts ও Reels বন্ধ করুন” চালু থাকলে এটি স্ক্রিনে ছোট ভিডিও প্লেয়ার আছে কি না তাও দেখে।\n\nএটি কোনো লেখা পড়ে না, যা দেখে তা সংরক্ষণ করে না এবং কোথাও কিছু পাঠায় না: সব আপনার ফোনেই থাকে। অ্যাক্সেসিবিলিটি সেটিংসে যেকোনো সময় বন্ধ করতে পারবেন।';
-
-  @override
-  String get guardAgree => 'সম্মত হয়ে সেটিংস খুলুন';
-
-  @override
-  String get guardModeGentle => 'কোমল';
-
-  @override
-  String get guardModeStrict => 'কঠোর';
-
-  @override
-  String get guardGentleHint => '5 সেকেন্ডের শ্বাস বিরতি, তারপর আপনি বেছে নিন';
-
-  @override
-  String get guardStrictHint => 'ফোকাসের সময় শেষ না হওয়া পর্যন্ত বাছাই করা অ্যাপ বন্ধ থাকে';
-
-  @override
-  String get guardApps => 'যে অ্যাপগুলো থামবে';
-
-  @override
-  String get guardAppsAllowed => 'অনুমোদিত অ্যাপ';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$countটি অ্যাপ',
-      zero: 'এখনও কিছু বাছাই হয়নি',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'শুধু বাছাই করা অ্যাপের অনুমতি দিন';
-
-  @override
-  String get guardAllowlistHint => 'বাকি সব অ্যাপ থামবে; কল, সেটিংস ও কিবোর্ড সবসময় কাজ করবে';
-
-  @override
-  String get guardShorts => 'Shorts ও Reels বন্ধ করুন';
-
-  @override
-  String get guardShortsHint =>
-      'রক্ষা চালু থাকলে সবসময়। যথাসাধ্য চেষ্টা: এই অ্যাপগুলো প্রায়ই বদলায়';
-
-  @override
-  String get guardSchedule => 'সময় রক্ষা';
-
-  @override
-  String get guardScheduleHint => 'স্কুল বা কাজের মতো নির্দিষ্ট দিন ও সময়েও রক্ষা করুন';
-
-  @override
-  String get guardFrom => 'থেকে';
-
-  @override
-  String get guardTo => 'পর্যন্ত';
-
-  @override
-  String get guardSearchApps => 'অ্যাপ খুঁজুন';
-
-  @override
-  String get guardNoApps => 'কোনো অ্যাপ পাওয়া যায়নি';
-
-  @override
-  String get guardPrivacy =>
-      'শুধু আপনার ফোনে চলে: রক্ষা দেখে কোন অ্যাপ খোলা, কখনো তার ভেতরে কী আছে নয়, এবং কিছুই পাঠায় না।';
-
-  @override
-  String get guardBreathe => 'শ্বাস নিন… এবং ছাড়ুন';
-
-  @override
-  String get guardQuestion => 'এই অ্যাপটি কি এখনই দরকার?';
-
-  @override
-  String get guardBackToFocus => 'ফোকাসে ফিরুন';
-
-  @override
-  String get guardOpenFive => '5 মিনিটের জন্য খুলুন';
-
-  @override
-  String get guardStrictBody => 'আপনার ফোকাসের সময় শেষ না হওয়া পর্যন্ত এই অ্যাপ থামানো আছে।';
-
-  @override
-  String get guardShortsClosed => 'রক্ষা চালু থাকলে ছোট ভিডিও বন্ধ থাকে';
-
-  @override
-  String get faqGuardQ => 'ফোকাসের সময় মনোযোগ ভাঙানো অ্যাপ কীভাবে থামাব?';
-
-  @override
-  String get faqGuardA =>
-      'ফোকাস → টাইমার সেটিংস → মনোযোগ রক্ষা খুলুন। অ্যাপগুলো বেছে নিন, তারপর কোমল (5 সেকেন্ডের শ্বাস ও প্রশ্ন “এই অ্যাপটি কি এখনই দরকার?”) বা কঠোর (বন্ধ থাকে) বেছে নিন। এটি ফোকাস সেশনে এবং সময় রক্ষা দিয়ে আপনার ঠিক করা দিন ও সময়ে কাজ করে। “শুধু বাছাই করা অ্যাপের অনুমতি দিন” বাকি সব থামায়; কল, সেটিংস ও কিবোর্ড সবসময় কাজ করে। Android একবার আপনাকে অ্যাক্সেসিবিলিটি সেটিংসে রক্ষা চালু করতে বলবে। এটি শুধু দেখে কোন অ্যাপ খোলা এবং কিছুই পাঠায় না।';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$name-এ সরানো হয়েছে';
   }
 
   @override
   String get notesDragHint => 'একটি নোট চেপে ধরে নোটবুকে টেনে আনুন';
-
-  @override
-  String get guardReviewCards => 'বদলে কার্ড রিভিউ করুন';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$countটি কার্ড আপনার অপেক্ষায়',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'জরুরি: 10 সেকেন্ড চেপে ধরুন';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'চেপে ধরে থাকুন… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'এই সপ্তাহ';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count বার থামানো');
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count বার ফোকাসে ফেরা',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'শব্দ বদলান';
@@ -5104,4 +4899,64 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'এই ভাষার শব্দ এখনও প্রস্তুত হচ্ছে।';
+
+  @override
+  String get flashViewTable => 'টেবিল';
+
+  @override
+  String get flashViewCards => 'কার্ড';
+
+  @override
+  String get flashSort => 'সাজান';
+
+  @override
+  String get flashSortNewest => 'নতুনগুলো আগে';
+
+  @override
+  String get flashSortAlpha => 'বর্ণানুক্রমে';
+
+  @override
+  String get flashSortDue => 'বাকিগুলো আগে';
+
+  @override
+  String get flashSortHard => 'সবচেয়ে কঠিনগুলো আগে';
+
+  @override
+  String get flashStudyNow => 'পড়ুন';
+
+  @override
+  String get flashSortManual => 'আমার ক্রম (টানুন)';
+
+  @override
+  String get flashReorderNeedsAll => 'কার্ড টানতে অনুসন্ধান ও ফিল্টার মুছুন।';
+
+  @override
+  String get flashDeckActions => 'ডেকের বিকল্প';
+
+  @override
+  String get starterBrowse => 'তৈরি ডেক';
+
+  @override
+  String get starterBrowseHint => 'এক ট্যাপে যোগ করে শেখা শুরু করুন';
+
+  @override
+  String get dashOpenDecks => 'আপনার কার্ড খুলুন';
+
+  @override
+  String get flashGamesTitle => 'গেম';
+
+  @override
+  String get gameMatchTitle => 'জোড়া মেলাও';
+
+  @override
+  String get gameDrillTitle => 'দ্রুত অনুশীলন';
+
+  @override
+  String get gameMatchHint => 'একটি শব্দে ট্যাপ করুন, তারপর তার অর্থে।';
+
+  @override
+  String get gameNeedCards => 'এই গেম খেলতে অন্তত 4টি কার্ড যোগ করুন।';
+
+  @override
+  String get gamePlayAgain => 'আবার খেলুন';
 }

@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Параметри колоди",
   "starterBrowse": "Готові колоди",
   "starterBrowseHint": "Додайте одним дотиком і починайте вчитися",
-  "dashOpenDecks": "Відкрити картки"
+  "dashOpenDecks": "Відкрити картки",
+  "flashGamesTitle": "Ігри",
+  "gameMatchTitle": "З'єднай пари",
+  "gameDrillTitle": "Швидке тренування",
+  "gameMatchHint": "Торкніться слова, потім його значення.",
+  "gameNeedCards": "Додайте щонайменше 4 картки, щоб зіграти в цю гру.",
+  "gamePlayAgain": "Грати знову"
 }

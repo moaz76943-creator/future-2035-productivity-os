@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Muligheder for kortsæt",
   "starterBrowse": "Færdige kortsæt",
   "starterBrowseHint": "Tilføj et med ét tryk, og begynd at lære",
-  "dashOpenDecks": "Åbn dine kort"
+  "dashOpenDecks": "Åbn dine kort",
+  "flashGamesTitle": "Spil",
+  "gameMatchTitle": "Match par",
+  "gameDrillTitle": "Hurtig træning",
+  "gameMatchHint": "Tryk på et ord og derefter på dets betydning.",
+  "gameNeedCards": "Tilføj mindst 4 kort for at spille dette spil.",
+  "gamePlayAgain": "Spil igen"
 }

@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Действия с колодой",
   "starterBrowse": "Готовые колоды",
   "starterBrowseHint": "Добавьте одним касанием и начните",
-  "dashOpenDecks": "Открыть карточки"
+  "dashOpenDecks": "Открыть карточки",
+  "flashGamesTitle": "Игры",
+  "gameMatchTitle": "Соедини пары",
+  "gameDrillTitle": "Быстрая тренировка",
+  "gameMatchHint": "Нажмите на слово, затем на его значение.",
+  "gameNeedCards": "Добавьте хотя бы 4 карточки, чтобы сыграть в эту игру.",
+  "gamePlayAgain": "Играть снова"
 }

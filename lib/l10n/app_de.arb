@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Stapeloptionen",
   "starterBrowse": "Fertige Stapel",
   "starterBrowseHint": "Mit einem Tippen hinzufügen und loslernen",
-  "dashOpenDecks": "Deine Karten öffnen"
+  "dashOpenDecks": "Deine Karten öffnen",
+  "flashGamesTitle": "Spiele",
+  "gameMatchTitle": "Paare zuordnen",
+  "gameDrillTitle": "Schnelltraining",
+  "gameMatchHint": "Tippe auf ein Wort und dann auf seine Bedeutung.",
+  "gameNeedCards": "Füge mindestens 4 Karten hinzu, um dieses Spiel zu spielen.",
+  "gamePlayAgain": "Nochmal spielen"
 }

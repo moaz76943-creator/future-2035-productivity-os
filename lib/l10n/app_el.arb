@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Επιλογές τράπουλας",
   "starterBrowse": "Έτοιμες τράπουλες",
   "starterBrowseHint": "Προσθέστε μία με ένα πάτημα και ξεκινήστε τη μάθηση",
-  "dashOpenDecks": "Ανοίξτε τις κάρτες σας"
+  "dashOpenDecks": "Ανοίξτε τις κάρτες σας",
+  "flashGamesTitle": "Παιχνίδια",
+  "gameMatchTitle": "Αντιστοίχιση ζευγών",
+  "gameDrillTitle": "Γρήγορη εξάσκηση",
+  "gameMatchHint": "Πατήστε μια λέξη και μετά τη σημασία της.",
+  "gameNeedCards": "Προσθέστε τουλάχιστον 4 κάρτες για να παίξετε αυτό το παιχνίδι.",
+  "gamePlayAgain": "Παίξτε ξανά"
 }

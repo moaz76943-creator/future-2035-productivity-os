@@ -1,0 +1,105 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:future_os/core/database/app_database.dart';
+import 'package:future_os/features/flashcards/data/flashcards_repository.dart';
+import 'package:future_os/features/flashcards/domain/card_game.dart';
+import 'package:future_os/features/flashcards/presentation/card_game_screen.dart';
+import 'package:future_os/l10n/gen/app_localizations.dart';
+import 'package:material_ui/material_ui.dart';
+
+import '../../helpers.dart';
+import '../widget_helpers.dart';
+
+const _pairs = {'hola': 'hello', 'adiós': 'bye', 'gracias': 'thanks', 'agua': 'water'};
+
+Future<String> _deck(WidgetTester tester, TestEnv env, Map<String, String> pairs) async {
+  late String deck;
+  await tester.runAsync(() async {
+    final repo = FlashcardsRepository(env.db, env.clock);
+    deck = await repo.createDeck('Words', color: 0xFF6C4CFF);
+    for (final e in pairs.entries) {
+      await repo.addCard(deck, e.key, e.value);
+    }
+  });
+  return deck;
+}
+
+void main() {
+  for (final tag in ['en', 'ar']) {
+    testWidgets('match game: join every pair, summary, no review is stored ($tag)', (tester) async {
+      final env = TestEnv();
+      final deck = await _deck(tester, env, _pairs);
+      await pumpScreen(
+        tester,
+        CardGameScreen(deckId: deck, kind: GameKind.match),
+        localeTag: tag,
+        env: env,
+      );
+      await settle(tester);
+      final l10n = AppLocalizations.of(tester.element(find.byType(CardGameScreen)));
+      expect(find.text(l10n.gameMatchHint), findsOneWidget);
+
+      // A wrong join flashes and counts as a mistake for both cards.
+      await tester.tap(find.text('hola'));
+      await tester.pump();
+      await tester.tap(find.text('bye'));
+      await tester.pump(const Duration(seconds: 1));
+
+      for (final e in _pairs.entries) {
+        await tester.tap(find.text(e.key));
+        await tester.pump();
+        await tester.tap(find.text(e.value));
+        await tester.pump(const Duration(milliseconds: 100));
+      }
+      await tester.pump(const Duration(seconds: 1));
+      await settle(tester);
+
+      expect(find.byKey(const Key('gamePlayAgain')), findsOneWidget);
+      expect(find.text(l10n.studyMistakes(2)), findsOneWidget);
+      final rows = await tester.runAsync(() => env.db.select(env.db.cardReviews).get());
+      expect(rows, isEmpty, reason: 'games never touch the FSRS schedule');
+      await closeEnv(tester, env);
+    });
+
+    testWidgets('quick drill: pick the meaning, text only without a voice ($tag)', (tester) async {
+      final env = TestEnv();
+      final deck = await _deck(tester, env, _pairs);
+      await pumpScreen(
+        tester,
+        CardGameScreen(deckId: deck, kind: GameKind.drill),
+        localeTag: tag,
+        env: env,
+      );
+      await settle(tester);
+      final l10n = AppLocalizations.of(tester.element(find.byType(CardGameScreen)));
+      // No voice on the test phone: no speaker button, one calm notice, the game still works.
+      expect(find.byKey(const Key('drillSpeak')), findsNothing);
+      expect(find.text(l10n.flashcardsTtsLanguageUnavailable), findsOneWidget);
+
+      for (var i = 0; i < _pairs.length; i++) {
+        final word = tester.widget<Text>(find.byKey(const Key('drillWord'))).data!;
+        await tester.tap(find.text(_pairs[word]!));
+        await tester.pump(const Duration(seconds: 2));
+      }
+      await settle(tester);
+      expect(find.byKey(const Key('gameRight')), findsOneWidget);
+      expect(find.byKey(const Key('gameDoneButton')), findsOneWidget);
+      final rows = await tester.runAsync(() => env.db.select(env.db.cardReviews).get());
+      expect(rows, isEmpty);
+      await closeEnv(tester, env);
+    });
+  }
+
+  testWidgets('too few cards: a clear message instead of a broken game', (tester) async {
+    final env = TestEnv();
+    final deck = await _deck(tester, env, {'hola': 'hello', 'adiós': 'bye'});
+    await pumpScreen(
+      tester,
+      CardGameScreen(deckId: deck, kind: GameKind.match),
+      env: env,
+    );
+    await settle(tester);
+    final l10n = AppLocalizations.of(tester.element(find.byType(CardGameScreen)));
+    expect(find.text(l10n.gameNeedCards), findsOneWidget);
+    await closeEnv(tester, env);
+  });
+}

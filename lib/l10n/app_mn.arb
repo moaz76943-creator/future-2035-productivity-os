@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Багцын сонголт",
   "starterBrowse": "Бэлэн багц",
   "starterBrowseHint": "Нэг товшилтоор нэмээд суралцаж эхлээрэй",
-  "dashOpenDecks": "Картаа нээх"
+  "dashOpenDecks": "Картаа нээх",
+  "flashGamesTitle": "Тоглоомууд",
+  "gameMatchTitle": "Хосуудыг тохируул",
+  "gameDrillTitle": "Хурдан дасгал",
+  "gameMatchHint": "Үг дээр, дараа нь түүний утга дээр товшино уу.",
+  "gameNeedCards": "Энэ тоглоомыг тоглохын тулд дор хаяж 4 карт нэмнэ үү.",
+  "gamePlayAgain": "Дахин тоглох"
 }

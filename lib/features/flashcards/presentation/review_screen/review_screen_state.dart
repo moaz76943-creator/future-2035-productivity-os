@@ -28,6 +28,10 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
       widget.mode ??
       studyModeFromName(ref.read(settingsProvider).flashStudyMode) ??
       StudyMode.classic;
+
+  /// Multiple choice needs at least two options; a deck too small for that
+  /// falls back to the normal flip, so a card is never a one-button quiz.
+  bool get _hasChoices => (_options?.length ?? 0) >= 2;
   bool get _practice => widget.scope != StudyScope.scheduled;
   int get _done => _practice ? _right + _mistakes.length : _counts.values.fold(0, (a, b) => a + b);
 

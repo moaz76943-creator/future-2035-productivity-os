@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Options du paquet",
   "starterBrowse": "Paquets prêts",
   "starterBrowseHint": "Ajoutez-en un d'un geste et commencez",
-  "dashOpenDecks": "Ouvrez vos cartes"
+  "dashOpenDecks": "Ouvrez vos cartes",
+  "flashGamesTitle": "Jeux",
+  "gameMatchTitle": "Associer les paires",
+  "gameDrillTitle": "Exercice rapide",
+  "gameMatchHint": "Touchez un mot, puis son sens.",
+  "gameNeedCards": "Ajoutez au moins 4 cartes pour jouer à ce jeu.",
+  "gamePlayAgain": "Rejouer"
 }

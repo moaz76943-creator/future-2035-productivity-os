@@ -962,8 +962,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get noteTitleHint => 'Judul';
 
   @override
-  String get noteBodyHint =>
-      'Mulai menulis…';
+  String get noteBodyHint => 'Mulai menulis…';
 
   @override
   String get noteFavorite => 'Favorit';
@@ -3054,9 +3053,6 @@ class AppLocalizationsId extends AppLocalizations {
   String get cardFieldExplanation => 'Penjelasan';
 
   @override
-  String get cardFieldPronunciation => 'Pelafalan';
-
-  @override
   String get cardFieldNotes => 'Catatan tambahan';
 
   @override
@@ -3786,28 +3782,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get flashListenEmpty => 'Tidak ada kartu untuk didengarkan.';
 
   @override
-  String get flashViewTable => 'Tabel';
-
-  @override
-  String get flashViewCards => 'Kartu';
-
-  @override
   String get flashSwapSides => 'Tukar kolom';
-
-  @override
-  String get flashSort => 'Urutkan';
-
-  @override
-  String get flashSortNewest => 'Terbaru dulu';
-
-  @override
-  String get flashSortAlpha => 'A sampai Z';
-
-  @override
-  String get flashSortDue => 'Jatuh tempo dulu';
-
-  @override
-  String get flashSortHard => 'Paling sulit dulu';
 
   @override
   String get flashPasteCards => 'Tempel kartu';
@@ -3823,9 +3798,6 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get flashToday => 'Hari ini';
-
-  @override
-  String get flashStudyNow => 'Belajar';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4575,13 +4547,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get flashShareDeck => 'Bagikan dek ke teman';
 
   @override
-  String get flashSortManual => 'Urutan saya (seret)';
-
-  @override
   String get flashReorderHint => 'Tahan pegangan dan seret kartu untuk memindahkannya.';
-
-  @override
-  String get flashReorderNeedsAll => 'Hapus pencarian dan filter untuk menyeret kartu.';
 
   @override
   String get flashDragHandle => 'Seret untuk memindahkan';
@@ -4853,18 +4819,6 @@ class AppLocalizationsId extends AppLocalizations {
   String get flashArrangeDecks => 'Atur urutan dek';
 
   @override
-  String get flashDeckActions => 'Opsi dek';
-
-  @override
-  String get starterBrowse => 'Dek siap pakai';
-
-  @override
-  String get starterBrowseHint => 'Tambahkan dengan sekali ketuk dan mulai belajar';
-
-  @override
-  String get dashOpenDecks => 'Buka kartu Anda';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'Suara $n';
   }
@@ -4876,11 +4830,6 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Mulai istirahat';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Mulai sekarang dan semuanya selesai pukul $time';
-  }
 
   @override
   String get focusCalmPacing => 'Ritme tenang';
@@ -4904,168 +4853,12 @@ class AppLocalizationsId extends AppLocalizations {
   String get focusFlipToFocusHint => 'Di mode imersif: menelungkup memulai, mengangkat menjeda';
 
   @override
-  String get guardTitle => 'Penjaga gangguan';
-
-  @override
-  String get guardSubtitle => 'Jeda aplikasi yang mengganggu saat Anda fokus';
-
-  @override
-  String get guardSwitch => 'Jeda aplikasi yang mengganggu';
-
-  @override
-  String get guardSwitchHint => 'Selama sesi fokus dan jam Penjaga Waktu Anda';
-
-  @override
-  String get guardNeedsAccess => 'Perlu sakelar aksesibilitas: ketuk untuk menyalakannya';
-
-  @override
-  String get guardDisclosureTitle => 'Cara kerja penjaga';
-
-  @override
-  String get guardDisclosureBody =>
-      'Untuk menjeda aplikasi yang Anda pilih, Deep Focus memakai layanan aksesibilitas Android untuk melihat aplikasi mana yang terbuka. Dengan “Tutup Shorts dan Reels” aktif, penjaga juga memeriksa apakah pemutar video pendek ada di layar.\n\nPenjaga tidak membaca teks, tidak menyimpan apa pun yang dilihatnya, dan tidak mengirim apa pun: semuanya tetap di ponsel Anda. Anda bisa mematikannya kapan saja di setelan Aksesibilitas.';
-
-  @override
-  String get guardAgree => 'Setuju dan buka setelan';
-
-  @override
-  String get guardModeGentle => 'Lembut';
-
-  @override
-  String get guardModeStrict => 'Ketat';
-
-  @override
-  String get guardGentleHint => 'Jeda napas 5 detik, lalu Anda yang memilih';
-
-  @override
-  String get guardStrictHint => 'Aplikasi pilihan tetap tertutup sampai waktu fokus berakhir';
-
-  @override
-  String get guardApps => 'Aplikasi yang dijeda';
-
-  @override
-  String get guardAppsAllowed => 'Aplikasi yang diizinkan';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count aplikasi',
-      zero: 'Belum ada yang dipilih',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Izinkan hanya aplikasi pilihan';
-
-  @override
-  String get guardAllowlistHint =>
-      'Semua aplikasi lain dijeda; panggilan, setelan, dan keyboard selalu berfungsi';
-
-  @override
-  String get guardShorts => 'Tutup Shorts dan Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Kapan pun penjaga aktif. Upaya terbaik: aplikasi ini sering berubah';
-
-  @override
-  String get guardSchedule => 'Penjaga Waktu';
-
-  @override
-  String get guardScheduleHint =>
-      'Juga jaga pada hari dan jam tertentu, seperti sekolah atau kerja';
-
-  @override
-  String get guardFrom => 'Dari';
-
-  @override
-  String get guardTo => 'Sampai';
-
-  @override
-  String get guardSearchApps => 'Cari aplikasi';
-
-  @override
-  String get guardNoApps => 'Aplikasi tidak ditemukan';
-
-  @override
-  String get guardPrivacy =>
-      'Hanya bekerja di ponsel Anda: penjaga melihat aplikasi mana yang terbuka, tidak pernah isinya, dan tidak mengirim apa pun.';
-
-  @override
-  String get guardBreathe => 'Tarik napas… lalu embuskan';
-
-  @override
-  String get guardQuestion => 'Apakah Anda perlu aplikasi ini sekarang?';
-
-  @override
-  String get guardBackToFocus => 'Kembali fokus';
-
-  @override
-  String get guardOpenFive => 'Buka selama 5 menit';
-
-  @override
-  String get guardStrictBody => 'Aplikasi ini dijeda sampai waktu fokus Anda berakhir.';
-
-  @override
-  String get guardShortsClosed => 'Video pendek ditutup selama penjaga aktif';
-
-  @override
-  String get faqGuardQ => 'Bagaimana menghentikan aplikasi yang mengganggu saat saya fokus?';
-
-  @override
-  String get faqGuardA =>
-      'Buka Fokus → setelan timer → Penjaga gangguan. Pilih aplikasinya, lalu Lembut (napas 5 detik dan pertanyaan “Apakah Anda perlu aplikasi ini sekarang?”) atau Ketat (aplikasi tetap tertutup). Penjaga bekerja selama sesi fokus dan, dengan Penjaga Waktu, pada hari dan jam yang Anda atur. “Izinkan hanya aplikasi pilihan” menjeda semua yang lain; panggilan, setelan, dan keyboard selalu berfungsi. Android meminta Anda sekali untuk menyalakan penjaga di setelan Aksesibilitas. Penjaga hanya melihat aplikasi yang terbuka dan tidak mengirim apa pun.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Dipindahkan ke $name';
   }
 
   @override
   String get notesDragHint => 'Tahan catatan dan seret ke buku catatan';
-
-  @override
-  String get guardReviewCards => 'Ulas kartu saja';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count kartu menunggu Anda',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Darurat: tahan 10 detik';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Terus tahan… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Minggu ini';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count jeda');
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'kembali fokus $count kali',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Ganti nama kata';
@@ -5131,4 +4924,64 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Kata untuk bahasa ini masih disiapkan.';
+
+  @override
+  String get flashViewTable => 'Tabel';
+
+  @override
+  String get flashViewCards => 'Kartu';
+
+  @override
+  String get flashSort => 'Urutkan';
+
+  @override
+  String get flashSortNewest => 'Terbaru dulu';
+
+  @override
+  String get flashSortAlpha => 'A sampai Z';
+
+  @override
+  String get flashSortDue => 'Jatuh tempo dulu';
+
+  @override
+  String get flashSortHard => 'Paling sulit dulu';
+
+  @override
+  String get flashStudyNow => 'Belajar';
+
+  @override
+  String get flashSortManual => 'Urutan saya (seret)';
+
+  @override
+  String get flashReorderNeedsAll => 'Hapus pencarian dan filter untuk menyeret kartu.';
+
+  @override
+  String get flashDeckActions => 'Opsi dek';
+
+  @override
+  String get starterBrowse => 'Dek siap pakai';
+
+  @override
+  String get starterBrowseHint => 'Tambahkan dengan sekali ketuk dan mulai belajar';
+
+  @override
+  String get dashOpenDecks => 'Buka kartu Anda';
+
+  @override
+  String get flashGamesTitle => 'Permainan';
+
+  @override
+  String get gameMatchTitle => 'Cocokkan pasangan';
+
+  @override
+  String get gameDrillTitle => 'Latihan cepat';
+
+  @override
+  String get gameMatchHint => 'Ketuk sebuah kata, lalu artinya.';
+
+  @override
+  String get gameNeedCards => 'Tambahkan minimal 4 kartu untuk memainkan permainan ini.';
+
+  @override
+  String get gamePlayAgain => 'Main lagi';
 }

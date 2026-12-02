@@ -1401,5 +1401,11 @@
   "flashDeckActions": "डेकका विकल्पहरू",
   "starterBrowse": "तयारी डेकहरू",
   "starterBrowseHint": "एक ट्यापमा थपेर सिक्न सुरु गर्नुहोस्",
-  "dashOpenDecks": "आफ्ना कार्डहरू खोल्नुहोस्"
+  "dashOpenDecks": "आफ्ना कार्डहरू खोल्नुहोस्",
+  "flashGamesTitle": "खेलहरू",
+  "gameMatchTitle": "जोडा मिलाउनुहोस्",
+  "gameDrillTitle": "छिटो अभ्यास",
+  "gameMatchHint": "कुनै शब्दमा ट्याप गर्नुहोस्, त्यसपछि त्यसको अर्थमा।",
+  "gameNeedCards": "यो खेल खेल्न कम्तीमा 4 कार्ड थप्नुहोस्।",
+  "gamePlayAgain": "फेरि खेल्नुहोस्"
 }

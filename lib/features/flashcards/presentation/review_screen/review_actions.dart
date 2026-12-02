@@ -184,7 +184,7 @@ extension _ReviewActions on _ReviewScreenState {
   /// Optional fields are spoken on their own: the example in the front
   /// language (it usually illustrates the word), the rest in the back language.
   Future<void> _speakField(CardField f, String text) =>
-      _say(text, _langTag(front: f == CardField.example ));
+      _say(text, _langTag(front: f == CardField.example));
 
   /// Speaks [text] in [tag] with the user's speed, repetitions and voice.
   Future<void> _say(String text, String tag, {bool awaitDone = false}) async {

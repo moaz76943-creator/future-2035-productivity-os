@@ -97,7 +97,7 @@ extension _ReviewViews on _ReviewScreenState {
                 revealed: layout.stepReveal ? _revealed : 1 << 30,
                 onRevealMore: layout.stepReveal ? () => _update(() => _revealed++) : null,
                 // Answer modes flip only by answering.
-                onFlip: _mode == StudyMode.typed || _mode == StudyMode.choice
+                onFlip: _mode == StudyMode.typed || (_mode == StudyMode.choice && _hasChoices)
                     ? null
                     : () {
                         _update(() => _flipped = !_flipped);
@@ -143,7 +143,7 @@ extension _ReviewViews on _ReviewScreenState {
             ),
           ],
         );
-      case StudyMode.choice:
+      case StudyMode.choice when _hasChoices:
         return Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -158,7 +158,14 @@ extension _ReviewViews on _ReviewScreenState {
                     alignment: AlignmentDirectional.centerStart,
                   ),
                   onPressed: () => _pick(card, o),
-                  child: Text(o, maxLines: 2, overflow: TextOverflow.ellipsis),
+                  // Never cut: long or composed text wraps, in its own direction.
+                  child: Text(
+                    o,
+                    textAlign: TextAlign.start,
+                    textDirection: Bidi.detectRtlDirectionality(o)
+                        ? TextDirection.rtl
+                        : TextDirection.ltr,
+                  ),
                 ),
               ),
           ],
@@ -200,7 +207,7 @@ extension _ReviewViews on _ReviewScreenState {
             child: FilledButton.icon(
               key: const Key('practiceRight'),
               style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(52)),
-              onPressed: knewDefault == false && _mode == StudyMode.choice
+              onPressed: knewDefault == false && _mode == StudyMode.choice && _hasChoices
                   ? null
                   : () => _practiceResult(card, true),
               icon: const Icon(Icons.check_rounded),
@@ -223,6 +230,14 @@ extension _ReviewViews on _ReviewScreenState {
       onRate: (r) => _rate(card, r),
     );
   }
+
+  /// Text aligned to the start of its own script, whatever the app direction.
+  Widget _directionalText(String text, TextStyle? style) => Text(
+    text,
+    textAlign: TextAlign.start,
+    textDirection: Bidi.detectRtlDirectionality(text) ? TextDirection.rtl : TextDirection.ltr,
+    style: style,
+  );
 
   Widget _summary(BuildContext context) {
     final l10n = context.l10n;
@@ -311,13 +326,12 @@ extension _ReviewViews on _ReviewScreenState {
                 padding: const EdgeInsets.all(Space.sm),
                 child: Row(
                   children: [
-                    Expanded(child: Text(c.front, style: context.text.titleSmall)),
+                    Expanded(child: _directionalText(c.front, context.text.titleSmall)),
                     const SizedBox(width: Space.sm),
                     Expanded(
-                      child: Text(
+                      child: _directionalText(
                         c.back,
-                        textAlign: TextAlign.end,
-                        style: context.text.bodyMedium?.copyWith(color: context.lux.ink2),
+                        context.text.bodyMedium?.copyWith(color: context.lux.ink2),
                       ),
                     ),
                   ],

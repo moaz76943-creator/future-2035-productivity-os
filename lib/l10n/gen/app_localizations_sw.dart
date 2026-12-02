@@ -3118,9 +3118,6 @@ class AppLocalizationsSw extends AppLocalizations {
   String get cardFieldExplanation => 'Maelezo';
 
   @override
-  String get cardFieldPronunciation => 'Matamshi';
-
-  @override
   String get cardFieldNotes => 'Madokezo ya ziada';
 
   @override
@@ -3856,28 +3853,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get flashListenEmpty => 'Hakuna kadi za kusikiliza.';
 
   @override
-  String get flashViewTable => 'Jedwali';
-
-  @override
-  String get flashViewCards => 'Kadi';
-
-  @override
   String get flashSwapSides => 'Badilisha safu';
-
-  @override
-  String get flashSort => 'Panga';
-
-  @override
-  String get flashSortNewest => 'Mpya zaidi kwanza';
-
-  @override
-  String get flashSortAlpha => 'A hadi Z';
-
-  @override
-  String get flashSortDue => 'Za kurudia kwanza';
-
-  @override
-  String get flashSortHard => 'Ngumu zaidi kwanza';
 
   @override
   String get flashPasteCards => 'Bandika kadi';
@@ -3893,9 +3869,6 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get flashToday => 'Leo';
-
-  @override
-  String get flashStudyNow => 'Jifunze';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4657,13 +4630,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get flashShareDeck => 'Shiriki kifurushi na rafiki';
 
   @override
-  String get flashSortManual => 'Mpangilio wangu (buruta)';
-
-  @override
   String get flashReorderHint => 'Shikilia mpini na uburute kadi ili kuihamisha.';
-
-  @override
-  String get flashReorderNeedsAll => 'Futa utafutaji na vichujio ili kuburuta kadi.';
 
   @override
   String get flashDragHandle => 'Buruta ili kuhamisha';
@@ -4934,18 +4901,6 @@ class AppLocalizationsSw extends AppLocalizations {
   String get flashArrangeDecks => 'Panga vifurushi';
 
   @override
-  String get flashDeckActions => 'Chaguo za kifurushi';
-
-  @override
-  String get starterBrowse => 'Vifurushi vilivyo tayari';
-
-  @override
-  String get starterBrowseHint => 'Ongeza kimoja kwa mguso mmoja na uanze kujifunza';
-
-  @override
-  String get dashOpenDecks => 'Fungua kadi zako';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'Sauti $n';
   }
@@ -4957,11 +4912,6 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Anza mapumziko';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Anza sasa na utamaliza kila kitu kufikia $time';
-  }
 
   @override
   String get focusCalmPacing => 'Mwendo tulivu';
@@ -4985,175 +4935,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get focusFlipToFocusHint => 'Katika hali ya kuzama: kifudifudi huanza, kuinua husitisha';
 
   @override
-  String get guardTitle => 'Kilinda dhidi ya vikengeushi';
-
-  @override
-  String get guardSubtitle => 'Sitisha programu zinazokengeusha ukiwa makini';
-
-  @override
-  String get guardSwitch => 'Sitisha programu zinazokengeusha';
-
-  @override
-  String get guardSwitchHint => 'Wakati wa vipindi vya umakini na saa zako za Kilinda Muda';
-
-  @override
-  String get guardNeedsAccess => 'Kinahitaji swichi ya ufikivu: gusa ili kuiwasha';
-
-  @override
-  String get guardDisclosureTitle => 'Jinsi kilinda kinavyofanya kazi';
-
-  @override
-  String get guardDisclosureBody =>
-      'Ili kusitisha programu unazochagua, Deep Focus hutumia huduma ya ufikivu ya Android kuona programu iliyo wazi. “Funga Shorts na Reels” ikiwashwa, pia hukagua kama kicheza video fupi kiko kwenye skrini.\n\nHakisomi maandishi yoyote, hakihifadhi chochote kinachoona na hakitumi chochote popote: kila kitu kinabaki kwenye simu yako. Unaweza kukizima wakati wowote katika mipangilio ya Ufikivu.';
-
-  @override
-  String get guardAgree => 'Kubali na ufungue mipangilio';
-
-  @override
-  String get guardModeGentle => 'Upole';
-
-  @override
-  String get guardModeStrict => 'Madhubuti';
-
-  @override
-  String get guardGentleHint => 'Pumziko la kupumua la sekunde 5, kisha wewe unachagua';
-
-  @override
-  String get guardStrictHint => 'Programu ulizochagua hubaki zimefungwa hadi muda wa umakini uishe';
-
-  @override
-  String get guardApps => 'Programu za kusitisha';
-
-  @override
-  String get guardAppsAllowed => 'Programu zinazoruhusiwa';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Programu $count',
-      one: 'Programu 1',
-      zero: 'Bado hakuna kilichochaguliwa',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Ruhusu programu zilizochaguliwa pekee';
-
-  @override
-  String get guardAllowlistHint =>
-      'Kila programu nyingine husitishwa; simu, mipangilio na kibodi hufanya kazi kila wakati';
-
-  @override
-  String get guardShorts => 'Funga Shorts na Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Wakati wowote kilinda kikiwa kimewashwa. Kwa kadiri inavyowezekana: programu hizi hubadilika mara kwa mara';
-
-  @override
-  String get guardSchedule => 'Kilinda Muda';
-
-  @override
-  String get guardScheduleHint => 'Linda pia siku na saa ulizoweka, kama shuleni au kazini';
-
-  @override
-  String get guardFrom => 'Kuanzia';
-
-  @override
-  String get guardTo => 'Hadi';
-
-  @override
-  String get guardSearchApps => 'Tafuta programu';
-
-  @override
-  String get guardNoApps => 'Hakuna programu zilizopatikana';
-
-  @override
-  String get guardPrivacy =>
-      'Hufanya kazi kwenye simu yako pekee: kilinda huona programu iliyo wazi, kamwe si kilichomo ndani, na hakitumi chochote.';
-
-  @override
-  String get guardBreathe => 'Vuta pumzi… na uitoe';
-
-  @override
-  String get guardQuestion => 'Je, unahitaji programu hii sasa?';
-
-  @override
-  String get guardBackToFocus => 'Rudi kwenye umakini';
-
-  @override
-  String get guardOpenFive => 'Fungua kwa dakika 5';
-
-  @override
-  String get guardStrictBody => 'Programu hii imesitishwa hadi muda wako wa umakini uishe.';
-
-  @override
-  String get guardShortsClosed => 'Video fupi hufungwa kilinda kikiwa kimewashwa';
-
-  @override
-  String get faqGuardQ => 'Ninazuiaje programu zinazokengeusha nikiwa makini?';
-
-  @override
-  String get faqGuardA =>
-      'Fungua Umakini → mipangilio ya kipima muda → Kilinda dhidi ya vikengeushi. Chagua programu, kisha Upole (pumzi ya sekunde 5 na swali “Je, unahitaji programu hii sasa?”) au Madhubuti (zinabaki zimefungwa). Hufanya kazi wakati wa vipindi vya umakini na, ukiwa na Kilinda Muda, siku na saa unazoweka. “Ruhusu programu zilizochaguliwa pekee” husitisha kila kitu kingine; simu, mipangilio na kibodi hufanya kazi kila wakati. Android hukuomba mara moja kuwasha kilinda katika mipangilio ya Ufikivu. Huona tu programu iliyo wazi na hakitumi chochote.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Imehamishiwa $name';
   }
 
   @override
   String get notesDragHint => 'Shikilia dokezo na uliburute kwenye daftari';
-
-  @override
-  String get guardReviewCards => 'Badala yake rudia kadi';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Kadi $count zinakusubiri',
-      one: 'Kadi 1 inakusubiri',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Dharura: shikilia sekunde 10';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Endelea kushikilia… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Wiki hii';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Usitishaji $count',
-      one: 'Usitishaji 1',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'umerudi kwenye umakini mara $count',
-      one: 'umerudi kwenye umakini mara moja',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Badilisha maneno';
@@ -5219,4 +5006,64 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Maneno ya lugha hii bado yanaandaliwa.';
+
+  @override
+  String get flashViewTable => 'Jedwali';
+
+  @override
+  String get flashViewCards => 'Kadi';
+
+  @override
+  String get flashSort => 'Panga';
+
+  @override
+  String get flashSortNewest => 'Mpya zaidi kwanza';
+
+  @override
+  String get flashSortAlpha => 'A hadi Z';
+
+  @override
+  String get flashSortDue => 'Za kurudia kwanza';
+
+  @override
+  String get flashSortHard => 'Ngumu zaidi kwanza';
+
+  @override
+  String get flashStudyNow => 'Jifunze';
+
+  @override
+  String get flashSortManual => 'Mpangilio wangu (buruta)';
+
+  @override
+  String get flashReorderNeedsAll => 'Futa utafutaji na vichujio ili kuburuta kadi.';
+
+  @override
+  String get flashDeckActions => 'Chaguo za kifurushi';
+
+  @override
+  String get starterBrowse => 'Vifurushi vilivyo tayari';
+
+  @override
+  String get starterBrowseHint => 'Ongeza kimoja kwa mguso mmoja na uanze kujifunza';
+
+  @override
+  String get dashOpenDecks => 'Fungua kadi zako';
+
+  @override
+  String get flashGamesTitle => 'Michezo';
+
+  @override
+  String get gameMatchTitle => 'Unganisha jozi';
+
+  @override
+  String get gameDrillTitle => 'Mazoezi ya haraka';
+
+  @override
+  String get gameMatchHint => 'Gusa neno, kisha maana yake.';
+
+  @override
+  String get gameNeedCards => 'Ongeza angalau kadi 4 ili kucheza mchezo huu.';
+
+  @override
+  String get gamePlayAgain => 'Cheza tena';
 }

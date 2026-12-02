@@ -1401,5 +1401,11 @@
   "flashDeckActions": "ตัวเลือกสำรับ",
   "starterBrowse": "สำรับสำเร็จรูป",
   "starterBrowseHint": "เพิ่มได้ในแตะเดียวแล้วเริ่มเรียน",
-  "dashOpenDecks": "เปิดบัตรของคุณ"
+  "dashOpenDecks": "เปิดบัตรของคุณ",
+  "flashGamesTitle": "เกม",
+  "gameMatchTitle": "จับคู่",
+  "gameDrillTitle": "ฝึกแบบเร็ว",
+  "gameMatchHint": "แตะคำ แล้วแตะความหมายของคำนั้น",
+  "gameNeedCards": "เพิ่มการ์ดอย่างน้อย 4 ใบเพื่อเล่นเกมนี้",
+  "gamePlayAgain": "เล่นอีกครั้ง"
 }

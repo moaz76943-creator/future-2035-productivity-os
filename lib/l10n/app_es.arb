@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Opciones del mazo",
   "starterBrowse": "Mazos listos",
   "starterBrowseHint": "Añade uno con un toque y empieza",
-  "dashOpenDecks": "Abre tus tarjetas"
+  "dashOpenDecks": "Abre tus tarjetas",
+  "flashGamesTitle": "Juegos",
+  "gameMatchTitle": "Une las parejas",
+  "gameDrillTitle": "Práctica rápida",
+  "gameMatchHint": "Toca una palabra y luego su significado.",
+  "gameNeedCards": "Añade al menos 4 tarjetas para jugar a este juego.",
+  "gamePlayAgain": "Jugar de nuevo"
 }

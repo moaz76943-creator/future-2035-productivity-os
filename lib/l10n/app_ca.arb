@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Opcions de la baralla",
   "starterBrowse": "Baralles predefinides",
   "starterBrowseHint": "Afegeix-ne una amb un toc i comença a aprendre",
-  "dashOpenDecks": "Obre les teves targetes"
+  "dashOpenDecks": "Obre les teves targetes",
+  "flashGamesTitle": "Jocs",
+  "gameMatchTitle": "Uneix parelles",
+  "gameDrillTitle": "Pràctica ràpida",
+  "gameMatchHint": "Toca una paraula i després el seu significat.",
+  "gameNeedCards": "Afegeix almenys 4 targetes per jugar a aquest joc.",
+  "gamePlayAgain": "Torna a jugar"
 }

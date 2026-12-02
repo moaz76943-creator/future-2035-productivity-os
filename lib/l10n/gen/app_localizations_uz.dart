@@ -961,8 +961,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get noteTitleHint => 'Sarlavha';
 
   @override
-  String get noteBodyHint =>
-      'Yozishni boshlang…';
+  String get noteBodyHint => 'Yozishni boshlang…';
 
   @override
   String get noteFavorite => 'Sevimli';
@@ -3123,9 +3122,6 @@ class AppLocalizationsUz extends AppLocalizations {
   String get cardFieldExplanation => 'Izoh';
 
   @override
-  String get cardFieldPronunciation => 'Talaffuz';
-
-  @override
   String get cardFieldNotes => 'Qoʻshimcha qaydlar';
 
   @override
@@ -3862,28 +3858,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get flashListenEmpty => 'Tinglanadigan kartochka yoʻq.';
 
   @override
-  String get flashViewTable => 'Jadval';
-
-  @override
-  String get flashViewCards => 'Kartochkalar';
-
-  @override
   String get flashSwapSides => 'Ustunlarni almashtirish';
-
-  @override
-  String get flashSort => 'Saralash';
-
-  @override
-  String get flashSortNewest => 'Avval yangilari';
-
-  @override
-  String get flashSortAlpha => 'A dan Z gacha';
-
-  @override
-  String get flashSortDue => 'Avval muddati kelganlar';
-
-  @override
-  String get flashSortHard => 'Avval eng qiyinlari';
 
   @override
   String get flashPasteCards => 'Kartochkalarni joylash';
@@ -3899,9 +3874,6 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get flashToday => 'Bugun';
-
-  @override
-  String get flashStudyNow => 'Oʻrganish';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4663,13 +4635,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get flashShareDeck => 'Toʻplamni doʻstingiz bilan ulashish';
 
   @override
-  String get flashSortManual => 'Mening tartibim (sudrash)';
-
-  @override
   String get flashReorderHint => 'Kartochkani koʻchirish uchun dastagidan ushlab sudrang.';
-
-  @override
-  String get flashReorderNeedsAll => 'Kartochkalarni sudrash uchun qidiruv va filtrlarni tozalang.';
 
   @override
   String get flashDragHandle => 'Koʻchirish uchun sudrang';
@@ -4941,18 +4907,6 @@ class AppLocalizationsUz extends AppLocalizations {
   String get flashArrangeDecks => 'Toʻplamlarni tartiblash';
 
   @override
-  String get flashDeckActions => 'Toʻplam parametrlari';
-
-  @override
-  String get starterBrowse => 'Tayyor toʻplamlar';
-
-  @override
-  String get starterBrowseHint => 'Bir teginishda qoʻshing va oʻrganishni boshlang';
-
-  @override
-  String get dashOpenDecks => 'Kartochkalaringizni ochish';
-
-  @override
   String speechVoiceNumber(String n) {
     return '$n-ovoz';
   }
@@ -4964,11 +4918,6 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Tanaffusni boshlash';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Hozir boshlasangiz, hammasini soat $time gacha tugatasiz';
-  }
 
   @override
   String get focusCalmPacing => 'Sokin surʼat';
@@ -4993,176 +4942,12 @@ class AppLocalizationsUz extends AppLocalizations {
       'Shoʻngʻish rejimida: yuzi bilan pastga qoʻyish boshlaydi, koʻtarish pauza qiladi';
 
   @override
-  String get guardTitle => 'Chalgʻishdan himoya';
-
-  @override
-  String get guardSubtitle => 'Diqqat paytida chalgʻituvchi ilovalarni pauza qilish';
-
-  @override
-  String get guardSwitch => 'Chalgʻituvchi ilovalarni pauza qilish';
-
-  @override
-  String get guardSwitchHint => 'Diqqat seanslari va «Vaqt qoʻriqchisi» soatlarida';
-
-  @override
-  String get guardNeedsAccess => 'Maxsus imkoniyatlar kaliti kerak: yoqish uchun teging';
-
-  @override
-  String get guardDisclosureTitle => 'Himoya qanday ishlaydi';
-
-  @override
-  String get guardDisclosureBody =>
-      'Siz tanlagan ilovalarni pauza qilish uchun Deep Focus qaysi ilova ochiqligini koʻrish maqsadida Android maxsus imkoniyatlar xizmatidan foydalanadi. «Shorts va Reels ni yopish» yoqilgan boʻlsa, ekranda qisqa video pleyeri bor-yoʻqligini ham tekshiradi.\n\nU hech qanday matnni oʻqimaydi, koʻrganini saqlamaydi va hech qayerga hech narsa yubormaydi: hammasi telefoningizda qoladi. Uni istalgan vaqtda Maxsus imkoniyatlar sozlamalarida oʻchirishingiz mumkin.';
-
-  @override
-  String get guardAgree => 'Rozilik berish va sozlamalarni ochish';
-
-  @override
-  String get guardModeGentle => 'Yumshoq';
-
-  @override
-  String get guardModeStrict => 'Qatʼiy';
-
-  @override
-  String get guardGentleHint => '5 soniyalik nafas pauzasi, keyin oʻzingiz tanlaysiz';
-
-  @override
-  String get guardStrictHint => 'Tanlangan ilovalar diqqat vaqti tugaguncha yopiq qoladi';
-
-  @override
-  String get guardApps => 'Pauza qilinadigan ilovalar';
-
-  @override
-  String get guardAppsAllowed => 'Ruxsat etilgan ilovalar';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count ta ilova',
-      one: '1 ta ilova',
-      zero: 'Hozircha hech narsa tanlanmagan',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Faqat tanlangan ilovalarga ruxsat berish';
-
-  @override
-  String get guardAllowlistHint =>
-      'Qolgan barcha ilovalar pauza qilinadi; qoʻngʻiroqlar, sozlamalar va klaviatura doim ishlaydi';
-
-  @override
-  String get guardShorts => 'Shorts va Reels ni yopish';
-
-  @override
-  String get guardShortsHint =>
-      'Himoya yoqilgan istalgan vaqtda. Imkon qadar: bu ilovalar tez-tez oʻzgaradi';
-
-  @override
-  String get guardSchedule => 'Vaqt qoʻriqchisi';
-
-  @override
-  String get guardScheduleHint =>
-      'Maktab yoki ish kabi belgilangan kun va soatlarda ham himoya qilish';
-
-  @override
-  String get guardFrom => 'Dan';
-
-  @override
-  String get guardTo => 'Gacha';
-
-  @override
-  String get guardSearchApps => 'Ilovalarni qidirish';
-
-  @override
-  String get guardNoApps => 'Ilova topilmadi';
-
-  @override
-  String get guardPrivacy =>
-      'Faqat telefoningizda ishlaydi: himoya qaysi ilova ochiqligini koʻradi, uning ichida nima borligini hech qachon koʻrmaydi va hech narsa yubormaydi.';
-
-  @override
-  String get guardBreathe => 'Nafas oling… va chiqaring';
-
-  @override
-  String get guardQuestion => 'Bu ilova sizga hozir kerakmi?';
-
-  @override
-  String get guardBackToFocus => 'Diqqatga qaytish';
-
-  @override
-  String get guardOpenFive => '5 daqiqaga ochish';
-
-  @override
-  String get guardStrictBody => 'Bu ilova diqqat vaqtingiz tugaguncha pauza qilingan.';
-
-  @override
-  String get guardShortsClosed => 'Himoya yoqilganda qisqa videolar yopiladi';
-
-  @override
-  String get faqGuardQ => 'Diqqat paytida chalgʻituvchi ilovalarni qanday toʻxtataman?';
-
-  @override
-  String get faqGuardA =>
-      'Diqqat → taymer sozlamalari → Chalgʻishdan himoya boʻlimini oching. Ilovalarni tanlang, soʻng «Yumshoq» (5 soniyalik nafas va «Bu ilova sizga hozir kerakmi?» savoli) yoki «Qatʼiy» (ular yopiq qoladi) ni tanlang. U diqqat seanslari paytida, «Vaqt qoʻriqchisi» bilan esa siz belgilagan kun va soatlarda ishlaydi. «Faqat tanlangan ilovalarga ruxsat berish» qolgan hammasini pauza qiladi; qoʻngʻiroqlar, sozlamalar va klaviatura doim ishlaydi. Android sizdan himoyani Maxsus imkoniyatlar sozlamalarida bir marta yoqishni soʻraydi. U faqat qaysi ilova ochiqligini koʻradi va hech narsa yubormaydi.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$name ga koʻchirildi';
   }
 
   @override
   String get notesDragHint => 'Qaydni ushlab, daftarga sudrang';
-
-  @override
-  String get guardReviewCards => 'Oʻrniga kartochkalarni takrorlash';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Sizni $count ta kartochka kutmoqda',
-      one: 'Sizni 1 ta kartochka kutmoqda',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Favqulodda: 10 soniya bosib turing';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Bosib turing… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Shu hafta';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count ta pauza',
-      one: '1 ta pauza',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'diqqatga $count marta qaytildi',
-      one: 'diqqatga bir marta qaytildi',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Soʻzlarni qayta nomlash';
@@ -5228,4 +5013,64 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Bu til so\'zlari hali tayyorlanmoqda.';
+
+  @override
+  String get flashViewTable => 'Jadval';
+
+  @override
+  String get flashViewCards => 'Kartochkalar';
+
+  @override
+  String get flashSort => 'Saralash';
+
+  @override
+  String get flashSortNewest => 'Avval yangilari';
+
+  @override
+  String get flashSortAlpha => 'A dan Z gacha';
+
+  @override
+  String get flashSortDue => 'Avval muddati kelganlar';
+
+  @override
+  String get flashSortHard => 'Avval eng qiyinlari';
+
+  @override
+  String get flashStudyNow => 'Oʻrganish';
+
+  @override
+  String get flashSortManual => 'Mening tartibim (sudrash)';
+
+  @override
+  String get flashReorderNeedsAll => 'Kartochkalarni sudrash uchun qidiruv va filtrlarni tozalang.';
+
+  @override
+  String get flashDeckActions => 'Toʻplam parametrlari';
+
+  @override
+  String get starterBrowse => 'Tayyor toʻplamlar';
+
+  @override
+  String get starterBrowseHint => 'Bir teginishda qoʻshing va oʻrganishni boshlang';
+
+  @override
+  String get dashOpenDecks => 'Kartochkalaringizni ochish';
+
+  @override
+  String get flashGamesTitle => 'O\'yinlar';
+
+  @override
+  String get gameMatchTitle => 'Juftliklarni moslashtiring';
+
+  @override
+  String get gameDrillTitle => 'Tezkor mashq';
+
+  @override
+  String get gameMatchHint => 'So\'zga, so\'ng uning ma\'nosiga bosing.';
+
+  @override
+  String get gameNeedCards => 'Bu o\'yinni o\'ynash uchun kamida 4 ta karta qo\'shing.';
+
+  @override
+  String get gamePlayAgain => 'Qayta o\'ynash';
 }

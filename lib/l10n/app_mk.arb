@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Опции за шпилот",
   "starterBrowse": "Готови шпилови",
   "starterBrowseHint": "Додајте еден со допир и почнете да учите",
-  "dashOpenDecks": "Отворете ги картичките"
+  "dashOpenDecks": "Отворете ги картичките",
+  "flashGamesTitle": "Игри",
+  "gameMatchTitle": "Спој ги паровите",
+  "gameDrillTitle": "Брза вежба",
+  "gameMatchHint": "Допрете збор, потоа неговото значење.",
+  "gameNeedCards": "Додајте најмалку 4 картички за да ја играте оваа игра.",
+  "gamePlayAgain": "Играј повторно"
 }

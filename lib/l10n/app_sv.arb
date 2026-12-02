@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Alternativ för kortlek",
   "starterBrowse": "Färdiga kortlekar",
   "starterBrowseHint": "Lägg till en med ett tryck och börja lära dig",
-  "dashOpenDecks": "Öppna dina kort"
+  "dashOpenDecks": "Öppna dina kort",
+  "flashGamesTitle": "Spel",
+  "gameMatchTitle": "Para ihop",
+  "gameDrillTitle": "Snabbträning",
+  "gameMatchHint": "Tryck på ett ord och sedan på dess betydelse.",
+  "gameNeedCards": "Lägg till minst 4 kort för att spela det här spelet.",
+  "gamePlayAgain": "Spela igen"
 }

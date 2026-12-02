@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Valg for kortstokk",
   "starterBrowse": "Ferdige kortstokker",
   "starterBrowseHint": "Legg til en med ett trykk og begynn å lære",
-  "dashOpenDecks": "Åpne kortene dine"
+  "dashOpenDecks": "Åpne kortene dine",
+  "flashGamesTitle": "Spill",
+  "gameMatchTitle": "Match par",
+  "gameDrillTitle": "Rask trening",
+  "gameMatchHint": "Trykk på et ord, og deretter på betydningen.",
+  "gameNeedCards": "Legg til minst 4 kort for å spille dette spillet.",
+  "gamePlayAgain": "Spill igjen"
 }

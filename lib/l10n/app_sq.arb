@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Opsionet e paketës",
   "starterBrowse": "Paketa të gatshme",
   "starterBrowseHint": "Shto një me një prekje dhe fillo të mësosh",
-  "dashOpenDecks": "Hap kartat e tua"
+  "dashOpenDecks": "Hap kartat e tua",
+  "flashGamesTitle": "Lojëra",
+  "gameMatchTitle": "Çifto",
+  "gameDrillTitle": "Ushtrim i shpejtë",
+  "gameMatchHint": "Prek një fjalë, pastaj kuptimin e saj.",
+  "gameNeedCards": "Shto të paktën 4 karta për të luajtur këtë lojë.",
+  "gamePlayAgain": "Luaj përsëri"
 }

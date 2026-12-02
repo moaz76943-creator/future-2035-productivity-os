@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Možnosti balíčka",
   "starterBrowse": "Pripravené balíčky",
   "starterBrowseHint": "Pridajte jeden ťuknutím a začnite sa učiť",
-  "dashOpenDecks": "Otvoriť kartičky"
+  "dashOpenDecks": "Otvoriť kartičky",
+  "flashGamesTitle": "Hry",
+  "gameMatchTitle": "Spoj dvojice",
+  "gameDrillTitle": "Rýchle cvičenie",
+  "gameMatchHint": "Klepnite na slovo a potom na jeho význam.",
+  "gameNeedCards": "Pridajte aspoň 4 karty, aby ste mohli hrať túto hru.",
+  "gamePlayAgain": "Hrať znova"
 }

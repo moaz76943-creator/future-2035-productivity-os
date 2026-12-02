@@ -1401,5 +1401,11 @@
   "flashDeckActions": "デッキのオプション",
   "starterBrowse": "すぐ使えるデッキ",
   "starterBrowseHint": "ワンタップで追加して学習を始めましょう",
-  "dashOpenDecks": "カードを開く"
+  "dashOpenDecks": "カードを開く",
+  "flashGamesTitle": "ゲーム",
+  "gameMatchTitle": "ペアをつなぐ",
+  "gameDrillTitle": "クイックドリル",
+  "gameMatchHint": "単語をタップし、次にその意味をタップします。",
+  "gameNeedCards": "このゲームを遊ぶには、カードを4枚以上追加してください。",
+  "gamePlayAgain": "もう一度遊ぶ"
 }

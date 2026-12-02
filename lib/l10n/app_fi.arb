@@ -1401,5 +1401,11 @@
   "flashDeckActions": "Pakan valinnat",
   "starterBrowse": "Valmiit pakat",
   "starterBrowseHint": "Lisää yksi napautuksella ja aloita oppiminen",
-  "dashOpenDecks": "Avaa korttisi"
+  "dashOpenDecks": "Avaa korttisi",
+  "flashGamesTitle": "Pelit",
+  "gameMatchTitle": "Yhdistä parit",
+  "gameDrillTitle": "Pikaharjoitus",
+  "gameMatchHint": "Napauta sanaa ja sitten sen merkitystä.",
+  "gameNeedCards": "Lisää vähintään 4 korttia pelataksesi tätä peliä.",
+  "gamePlayAgain": "Pelaa uudelleen"
 }
