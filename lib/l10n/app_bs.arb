@@ -1420,7 +1420,7 @@
   "gameSentenceTitle": "Dovrši rečenicu",
   "gameNeedSentences": "Dodaj najmanje 4 kartice čiji primjer sadrži riječ da bi igrao ovu igru.",
   "gameStatsTitle": "Igre",
-  "gameRoundsCount": "{count, plural, =1{1 runda} other{{count} rundi}}",
+  "gameRoundsCount": "{count, plural, one{{count} runda} few{{count} runde} other{{count} rundi}}",
   "faqGamesQ": "Šta su igre?",
   "faqGamesA": "Šest igara vježba špil bez diranja rasporeda ponavljanja. Dnevna runda miješa najteže kartice iz svih špilova. Medalje pokazuju najbolji rezultat: bronza 60%, srebro 80%, zlato 95%.",
   "inviteFriendTitle": "Pozovi prijatelja",

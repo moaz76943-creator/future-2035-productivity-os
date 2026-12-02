@@ -1420,7 +1420,7 @@
   "gameSentenceTitle": "Complète la phrase",
   "gameNeedSentences": "Ajoute au moins 4 cartes dont l'exemple contient le mot pour jouer à ce jeu.",
   "gameStatsTitle": "Jeux",
-  "gameRoundsCount": "{count, plural, =1{1 manche} other{{count} manches}}",
+  "gameRoundsCount": "{count, plural, one{{count} manche} other{{count} manches}}",
   "faqGamesQ": "Que sont les jeux ?",
   "faqGamesA": "Six jeux font travailler un paquet sans toucher à ton planning de révision. La manche du jour mélange les cartes les plus difficiles de tous les paquets. Les médailles montrent ton meilleur score : bronze 60 %, argent 80 %, or 95 %.",
   "inviteFriendTitle": "Invite un ami",

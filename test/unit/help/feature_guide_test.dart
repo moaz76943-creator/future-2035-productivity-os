@@ -27,6 +27,8 @@ const _noHelpNeeded = {
   Routes.customWords,
   Routes.eventNew,
   Routes.help,
+  // Opened from the Today card or its reminder; the games answer explains it.
+  Routes.dailyRound,
 };
 
 void main() {

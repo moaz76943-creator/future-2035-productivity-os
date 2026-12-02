@@ -1420,7 +1420,7 @@
   "gameSentenceTitle": "વાક્ય પૂર્ણ કરો",
   "gameNeedSentences": "આ રમત રમવા માટે ઓછામાં ઓછા 4 કાર્ડ ઉમેરો, જેના ઉદાહરણમાં શબ્દ હોય.",
   "gameStatsTitle": "રમતો",
-  "gameRoundsCount": "{count, plural, =1{1 રાઉન્ડ} other{{count} રાઉન્ડ}}",
+  "gameRoundsCount": "{count, plural, one{{count} રાઉન્ડ} other{{count} રાઉન્ડ}}",
   "faqGamesQ": "રમતો શું છે?",
   "faqGamesA": "છ રમતો તમારા રિવ્યુ શેડ્યૂલને અડ્યા વિના ડેકની પ્રેક્ટિસ કરાવે છે. દૈનિક રાઉન્ડ બધા ડેકના સૌથી અઘરા કાર્ડ ભેગા કરે છે. મેડલ તમારો શ્રેષ્ઠ સ્કોર દર્શાવે છે: બ્રોન્ઝ 60%, સિલ્વર 80%, ગોલ્ડ 95%.",
   "inviteFriendTitle": "મિત્રને આમંત્રણ આપો",

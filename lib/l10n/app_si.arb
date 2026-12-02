@@ -1420,7 +1420,7 @@
   "gameSentenceTitle": "වාක්‍යය සම්පූර්ණ කරන්න",
   "gameNeedSentences": "මෙම ක්‍රීඩාව සඳහා උදාහරණයේ වචනය ඇති කාඩ්පත් අවම වශයෙන් 4ක් එක් කරන්න.",
   "gameStatsTitle": "ක්‍රීඩා",
-  "gameRoundsCount": "{count, plural, =1{වටය 1} other{{count} වට}}",
+  "gameRoundsCount": "{count, plural, one{වටය {count}} other{{count} වට}}",
   "faqGamesQ": "ක්‍රීඩා මොනවාද?",
   "faqGamesA": "ක්‍රීඩා හයක් ඔබේ සමාලෝචන කාලසටහන ස්පර්ශ නොකර කාඩ්පත් කට්ටලය පුහුණු කරයි. දෛනික වටය සියලු කට්ටලවල අමාරුම කාඩ්පත් මිශ්‍ර කරයි. පදක්කම් ඔබේ හොඳම ලකුණු පෙන්වයි: ලෝකඩ 60%, රිදී 80%, රන් 95%.",
   "inviteFriendTitle": "මිතුරෙකුට ආරාධනා කරන්න",

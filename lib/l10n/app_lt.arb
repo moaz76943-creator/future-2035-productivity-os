@@ -1420,7 +1420,7 @@
   "gameSentenceTitle": "Užbaik sakinį",
   "gameNeedSentences": "Norėdamas žaisti šį žaidimą, pridėk bent 4 korteles, kurių pavyzdys turi žodį.",
   "gameStatsTitle": "Žaidimai",
-  "gameRoundsCount": "{count, plural, =1{1 raundas} other{{count} raundai}}",
+  "gameRoundsCount": "{count, plural, one{{count} raundas} few{{count} raundai} many{{count} raundo} other{{count} raundų}}",
   "faqGamesQ": "Kas yra žaidimai?",
   "faqGamesA": "Šeši žaidimai lavina kaladę neliesdami tavo kartojimo grafiko. Dienos raundas sumaišo sunkiausias visų kaladžių korteles. Medaliai rodo geriausią rezultatą: bronza 60 %, sidabras 80 %, auksas 95 %.",
   "inviteFriendTitle": "Pakviesk draugą",

@@ -1420,7 +1420,7 @@
   "gameSentenceTitle": "Доповни речення",
   "gameNeedSentences": "Щоб зіграти, додай щонайменше 4 картки, у прикладі яких є це слово.",
   "gameStatsTitle": "Ігри",
-  "gameRoundsCount": "{count, plural, =1{1 раунд} other{{count} раундів}}",
+  "gameRoundsCount": "{count, plural, one{{count} раунд} few{{count} раунди} many{{count} раундів} other{{count} раунду}}",
   "faqGamesQ": "Що таке ігри?",
   "faqGamesA": "Шість ігор тренують колоду, не торкаючись графіка повторень. Щоденний раунд змішує найскладніші картки всіх колод. Медалі показують найкращий результат: бронза 60%, срібло 80%, золото 95%.",
   "inviteFriendTitle": "Запросити друга",

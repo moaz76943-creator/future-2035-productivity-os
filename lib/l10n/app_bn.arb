@@ -1420,7 +1420,7 @@
   "gameSentenceTitle": "বাক্যটি সম্পূর্ণ করুন",
   "gameNeedSentences": "এই খেলাটি খেলতে অন্তত 4টি কার্ড যোগ করুন, যেগুলোর উদাহরণ বাক্যে শব্দটি আছে।",
   "gameStatsTitle": "গেম",
-  "gameRoundsCount": "{count, plural, =1{1 রাউন্ড} other{{count} রাউন্ড}}",
+  "gameRoundsCount": "{count, plural, one{{count} রাউন্ড} other{{count} রাউন্ড}}",
   "faqGamesQ": "গেমগুলো কী?",
   "faqGamesA": "ছয়টি গেম আপনার রিভিউ সূচিতে হাত না দিয়ে ডেক অনুশীলন করায়। দৈনিক রাউন্ডে সব ডেকের সবচেয়ে কঠিন কার্ড মিশে থাকে। পদক আপনার সেরা ফল দেখায়: ব্রোঞ্জ 60%, রুপা 80%, সোনা 95%।",
   "inviteFriendTitle": "বন্ধুকে আমন্ত্রণ জানান",

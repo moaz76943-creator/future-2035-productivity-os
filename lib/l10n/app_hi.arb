@@ -1420,7 +1420,7 @@
   "gameSentenceTitle": "वाक्य पूरा करें",
   "gameNeedSentences": "यह खेल खेलने के लिए कम से कम 4 कार्ड जोड़ें, जिनके उदाहरण में शब्द मौजूद हो।",
   "gameStatsTitle": "खेल",
-  "gameRoundsCount": "{count, plural, =1{1 राउंड} other{{count} राउंड}}",
+  "gameRoundsCount": "{count, plural, one{{count} राउंड} other{{count} राउंड}}",
   "faqGamesQ": "खेल क्या हैं?",
   "faqGamesA": "छह खेल आपकी रिवीज़न समय-सारणी को छुए बिना डेक का अभ्यास कराते हैं। दैनिक राउंड सभी डेक के सबसे कठिन कार्ड मिलाता है। पदक आपका सर्वश्रेष्ठ स्कोर दिखाते हैं: कांस्य 60%, रजत 80%, स्वर्ण 95%।",
   "inviteFriendTitle": "दोस्त को आमंत्रित करें",

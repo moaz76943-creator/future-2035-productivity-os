@@ -1420,7 +1420,7 @@
   "gameSentenceTitle": "Kláraðu setninguna",
   "gameNeedSentences": "Bættu við að minnsta kosti 4 spjöldum þar sem dæmið inniheldur orðið til að spila þennan leik.",
   "gameStatsTitle": "Leikir",
-  "gameRoundsCount": "{count, plural, =1{1 umferð} other{{count} umferðir}}",
+  "gameRoundsCount": "{count, plural, one{{count} umferð} other{{count} umferðir}}",
   "faqGamesQ": "Hvað eru leikirnir?",
   "faqGamesA": "Sex leikir æfa bunka án þess að snerta upprifjunaráætlunina þína. Dagsumferðin blandar erfiðustu spjöldum allra bunka. Verðlaunapeningar sýna besta árangurinn: brons 60%, silfur 80%, gull 95%.",
   "inviteFriendTitle": "Bjóddu vini",

@@ -1420,7 +1420,7 @@
   "gameSentenceTitle": "جمله را کامل کنید",
   "gameNeedSentences": "برای بازی کردن این بازی، دست‌کم 4 کارت اضافه کنید که جملهٔ مثالشان شامل کلمه باشد.",
   "gameStatsTitle": "بازی‌ها",
-  "gameRoundsCount": "{count, plural, =1{1 دور} other{{count} دور}}",
+  "gameRoundsCount": "{count, plural, one{{count} دور} other{{count} دور}}",
   "faqGamesQ": "بازی‌ها چیستند؟",
   "faqGamesA": "شش بازی بدون دست زدن به برنامهٔ مرورتان، یک دسته را تمرین می‌دهند. دور روزانه سخت‌ترین کارت‌های همهٔ دسته‌ها را ترکیب می‌کند. مدال‌ها بهترین نتیجه را نشان می‌دهند: برنز 60%، نقره 80%، طلا 95%.",
   "inviteFriendTitle": "دعوت از دوست",

@@ -1420,7 +1420,7 @@
   "gameSentenceTitle": "Дапоўніце сказ",
   "gameNeedSentences": "Дадайце не менш за 4 карткі, у прыкладзе якіх ёсць слова, каб гуляць у гэтую гульню.",
   "gameStatsTitle": "Гульні",
-  "gameRoundsCount": "{count, plural, =1{1 раўнд} other{{count} раўндаў}}",
+  "gameRoundsCount": "{count, plural, one{{count} раўнд} few{{count} раўнды} many{{count} раўндаў} other{{count} раўнда}}",
   "faqGamesQ": "Што за гульні?",
   "faqGamesA": "Шэсць гульняў трэніруюць калоду, не кранаючы графік паўтарэння. Штодзённы раўнд змешвае самыя цяжкія карткі ўсіх калод. Медалі паказваюць лепшы вынік: бронза 60%, срэбра 80%, золата 95%.",
   "inviteFriendTitle": "Запрасіць сябра",

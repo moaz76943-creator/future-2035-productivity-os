@@ -1420,7 +1420,7 @@
   "gameSentenceTitle": "Pabeidz teikumu",
   "gameNeedSentences": "Lai spēlētu šo spēli, pievieno vismaz 4 kartītes, kuru piemērā ir šis vārds.",
   "gameStatsTitle": "Spēles",
-  "gameRoundsCount": "{count, plural, =1{1 raunds} other{{count} raundi}}",
+  "gameRoundsCount": "{count, plural, zero{{count} raundu} one{{count} raunds} other{{count} raundi}}",
   "faqGamesQ": "Kas ir spēles?",
   "faqGamesA": "Sešas spēles trenē kāršu komplektu, neskarot tavu atkārtošanas grafiku. Dienas raunds sajauc visu komplektu grūtākās kartītes. Medaļas rāda labāko rezultātu: bronza 60%, sudrabs 80%, zelts 95%.",
   "inviteFriendTitle": "Uzaicini draugu",
