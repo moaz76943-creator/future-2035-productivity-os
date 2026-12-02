@@ -108,19 +108,41 @@ def tag_pack(pack, code, raw_lvls=None):
     return changed
 
 
-def norm_pack(pack, code):
+def concept_index(ar_items):
+    """Branch -> {Arabic meaning: concept key} from ar.json's items (concept keys)."""
+    out = {}
+    for key, meaning in (ar_items or {}).items():
+        if isinstance(meaning, str) and meaning.strip():
+            out.setdefault('.'.join(key.split('.')[:2]), {}).setdefault(meaning.strip(), key)
+    return out
+
+
+def norm_pack(pack, code, by_ar=None):
+    """Any pack -> the map format. Old list items take the concept key of ar.json when
+    their branch and Arabic meaning match (so every app language explains them); the
+    rest keep their own id. Arabic meanings stay in `ar` (the app's fallback)."""
     if not isinstance(pack, dict):
         pack = {'lang': code, 'names': {}, 'items': {}}
     raw, raw_lvls = pack.get('items'), {}
     if isinstance(raw, list):
-        items = {}
+        items, ar = {}, {}
         for i, e in enumerate(raw):
             if isinstance(e, dict) and str(e.get('target') or '').strip():
-                k = f"{str(e.get('main') or 'general').strip()}.{str(e.get('sub') or 'core').strip()}.{str(e.get('id') or f'i_{i}').strip()}"
+                branch = f"{str(e.get('main') or 'general').strip()}.{str(e.get('sub') or 'core').strip()}"
+                meaning = str(e.get('ar') or '').strip()
+                k = (by_ar or {}).get(branch, {}).get(meaning) if meaning else None
+                if not k or k in items:
+                    k = f"{branch}.{str(e.get('id') or f'i_{i}').strip()}"
+                if k in items:
+                    continue
+                if meaning:
+                    ar[k] = meaning
                 items[k] = str(e.get('target')).strip()
                 if e.get('lvl') is not None:
                     raw_lvls[k] = e.get('lvl')
         pack = {'lang': code, 'names': pack.get('names') if isinstance(pack.get('names'), dict) else {}, 'items': items}
+        if ar:
+            pack['ar'] = ar
     else:
         pack.setdefault('lang', code)
         pack['names'] = pack['names'] if isinstance(pack.get('names'), dict) else {}
