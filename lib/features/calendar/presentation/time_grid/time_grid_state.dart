@@ -179,6 +179,8 @@ class _TimeGridState extends State<TimeGrid> {
             ],
           ),
         ),
+        // Keep the last hours clear of the floating bottom navigation bar.
+        SizedBox(height: 96 + MediaQuery.paddingOf(context).bottom),
       ],
     );
   }

@@ -156,7 +156,6 @@ class _FocusSection extends ConsumerWidget {
       padding: const EdgeInsets.fromLTRB(Space.page, Space.lg, Space.page, 0),
       child: LuminousGlassCard(
         accentColor: ModuleHue.focus.a,
-        glass: true,
         radius: Radii.xl,
         onTap: () => context.go(Routes.focus),
         child: Row(
@@ -249,7 +248,6 @@ class _AgendaSection extends ConsumerWidget {
               padding: const EdgeInsets.only(bottom: Space.xs),
               child: LuminousGlassCard(
                 accentColor: ModuleHue.focus.a,
-                glass: true,
                 padding: const EdgeInsets.all(Space.sm),
                 accent: o.event.color == null ? null : Color(o.event.color!),
                 onTap: () => context.push(Routes.event(o.event.id)),

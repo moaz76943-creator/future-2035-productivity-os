@@ -39,9 +39,9 @@ class AppShell extends StatelessWidget {
               end: Alignment.bottomCenter,
               colors: [
                 DeepFocusVisuals.canvasLight.withValues(alpha: 0),
-                DeepFocusVisuals.canvasLight.withValues(alpha: 0.92),
+                DeepFocusVisuals.canvasLight.withValues(alpha: 0.96),
               ],
-              stops: const [0, 0.35],
+              stops: const [0, 0.22],
             ),
           ),
           child: SafeArea(

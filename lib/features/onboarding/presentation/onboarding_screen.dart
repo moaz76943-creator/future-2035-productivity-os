@@ -122,8 +122,8 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                       body: l10n.onboardingLanguageBody,
                       extra: LuminousGlassCard(
                         accentColor: ModuleHue.focus.a,
-                        padding: EdgeInsets.symmetric(vertical: Space.xs),
-                        child: LanguageOptionList(),
+                        padding: const EdgeInsets.symmetric(vertical: Space.xs),
+                        child: const LanguageOptionList(),
                       ),
                     ),
                     _StepPage(
