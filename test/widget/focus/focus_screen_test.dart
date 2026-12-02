@@ -134,7 +134,7 @@ void main() {
         const FocusScreen(),
         env: env,
         localeTag: tag,
-        size: const Size(412, 2400),
+        size: const Size(412, 4000),
         overrides: [notificationServiceProvider.overrideWithValue(FakeNotificationService())],
       );
       await settle(tester);

@@ -182,6 +182,9 @@ void main() {
     final (env, deck, tts) = await _open(tester);
     await tester.tap(find.byKey(const Key('deckMenu')));
     await settle(tester);
+    // The menu is long (games first): bring the item into view before tapping it.
+    await tester.ensureVisible(find.byKey(const Key('deckMenu_speech')));
+    await settle(tester);
     await tester.tap(find.byKey(const Key('deckMenu_speech')));
     await settle(tester);
     await tester.tap(find.byKey(const Key('speechFront')));
