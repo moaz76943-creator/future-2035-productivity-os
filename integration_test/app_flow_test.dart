@@ -154,6 +154,9 @@ void main() {
       await wait(tester, 1.8);
     }
     expect(find.byKey(const Key('gameDoneButton')), findsOneWidget, reason: 'the round ends');
+    // The results list can push the button below the screen edge: scroll to it.
+    await tester.ensureVisible(find.byKey(const Key('gameDoneButton')));
+    await wait(tester);
     await tester.tap(find.byKey(const Key('gameDoneButton')));
     await wait(tester);
 

@@ -4,8 +4,10 @@ extension _GameSummary on _CardGameScreenState {
   Widget _summary(BuildContext context, _GameResult result) {
     final l10n = context.l10n;
     final fmt = context.fmt;
+    // The last button stays clear of the system navigation bar.
+    final bottom = MediaQuery.viewPaddingOf(context).bottom;
     return ListView(
-      padding: const EdgeInsets.all(Space.page),
+      padding: EdgeInsets.fromLTRB(Space.page, Space.page, Space.page, Space.page + bottom),
       children: [
         AuroraCard(
           hue: _hue,
