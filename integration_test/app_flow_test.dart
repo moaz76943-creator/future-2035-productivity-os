@@ -147,15 +147,20 @@ void main() {
     router().push(Routes.dailyRound);
     await waitFor(tester, find.byKey(const Key('drillWord')), seconds: 30);
     for (var i = 0; i < 40; i++) {
-      if (find.byKey(const Key('gameDoneButton')).evaluate().isNotEmpty) break;
+      // The results list builds its last button lazily: stop on the first tile instead.
+      if (find.byKey(const Key('gameRight')).evaluate().isNotEmpty) break;
       if (find.byKey(const Key('drillOption_0')).evaluate().isNotEmpty) {
         await tester.tap(find.byKey(const Key('drillOption_0')), warnIfMissed: false);
       }
       await wait(tester, 1.8);
     }
-    expect(find.byKey(const Key('gameDoneButton')), findsOneWidget, reason: 'the round ends');
-    // The results list can push the button below the screen edge: scroll to it.
-    await tester.ensureVisible(find.byKey(const Key('gameDoneButton')));
+    expect(find.byKey(const Key('gameRight')), findsOneWidget, reason: 'the round ends');
+    // The results list builds its last button lazily: scroll until it exists.
+    await tester.scrollUntilVisible(
+      find.byKey(const Key('gameDoneButton')),
+      300,
+      scrollable: find.byType(Scrollable).first,
+    );
     await wait(tester);
     await tester.tap(find.byKey(const Key('gameDoneButton')));
     await wait(tester);
