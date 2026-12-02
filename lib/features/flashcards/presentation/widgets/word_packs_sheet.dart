@@ -12,6 +12,7 @@ import '../../data/flashcards_repository.dart';
 import '../../data/word_packs.dart';
 import '../../domain/card_import.dart';
 import '../../domain/world_languages.dart';
+import 'word_pack_level_bar.dart';
 
 final wordPackSourceProvider = Provider<WordPackSource>((_) => GithubWordPacks());
 
@@ -35,7 +36,9 @@ class WordPacksSheet extends ConsumerStatefulWidget {
 
 class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
   String? _learn;
+  String? _level;
   Future<(WordPack, WordPack, WordPack)>? _packs;
+  String _addedKey(String key, String? level) => '${level ?? 'all'}|$key';
   final _added = <String>{};
   String? _busy;
   final _search = TextEditingController();
@@ -89,6 +92,7 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
     final source = ref.read(wordPackSourceProvider);
     setState(() {
       _learn = tag;
+      _level = null;
       _packs = (
         source.load(packCode(tag)),
         source.load(packCode(context.language.tag)),
@@ -97,28 +101,30 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
     });
   }
 
-  Future<void> _add(String key, WordPack learn, WordPack mine, WordPack en) async {
+  Future<void> _add(String key, WordPack learn, WordPack mine, WordPack en, {String? level}) async {
     setState(() => _busy = key);
     final myTag = context.language.tag;
     final repo = ref.read(flashcardsRepositoryProvider);
     try {
       final cards = <ImportedCard>[];
-      for (final e in learn.branch(key).entries) {
-        final meaning = mine.items[e.key] ?? en.items[e.key];
+      for (final e in learn.branch(key, level: level).entries) {
+        final meaning = mine.items[e.key] ?? en.items[e.key] ?? learn.fallbackMeanings[e.key];
         if (meaning == null) continue;
         final icon = en.emoji[e.key];
         final back = icon == null ? meaning : '$icon $meaning';
         cards.add(ImportedCard(e.value, back));
       }
+      if (cards.isEmpty) return;
       final topic = key.split('.').first;
       String name(String k) => mine.names[k] ?? en.names[k] ?? k;
+      final title = level == null ? '${name(key)} · ${name(topic)}' : '${name(key)} · $level';
       final id = await repo.createDeck(
-        '${name(key)} · ${name(topic)}',
+        title,
         color: Palette.swatches[(key.hashCode & 0x7fffffff) % Palette.swatches.length].toARGB32(),
       );
       await repo.setDeckLanguages(id, front: _learn!, back: myTag);
       await repo.importParsed(id, cards);
-      if (mounted) setState(() => _added.add(key));
+      if (mounted) setState(() => _added.add(_addedKey(key, level)));
     } catch (_) {
       if (mounted) showMessage(context, context.l10n.errorSaveFailed);
     } finally {
@@ -164,6 +170,7 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
                       // Typing again returns to the language list.
                       if (_learn != null) {
                         _learn = null;
+                        _level = null;
                         _packs = null;
                       }
                     }),
@@ -209,6 +216,7 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
             trailing: const Icon(Icons.swap_horiz_rounded),
             onTap: () => setState(() {
               _learn = null;
+              _level = null;
               _packs = null;
             }),
           ),
@@ -228,23 +236,31 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
             final data = snap.data;
             if (data == null) return const Center(child: CircularProgressIndicator());
             final (learn, mine, en) = data;
-            final tree = en.tree();
-            final ready = {
-              for (final t in tree.entries)
-                t.key: [
-                  for (final b in t.value)
-                    if (learn.branch(b).length >= 5) b,
-                ],
+            final levelCounts = learn.levelCounts();
+            final activeLevel = _level != null && levelCounts.containsKey(_level) ? _level : null;
+            final minWords = activeLevel == null ? 5 : 1;
+            Map<String, List<String>> buildReady(Map<String, List<String>> t) => {
+              for (final e in t.entries)
+                e.key: [for (final b in e.value) if (learn.branch(b, level: activeLevel).length >= minWords) b],
             }..removeWhere((_, v) => v.isEmpty);
+            var ready = buildReady(en.tree());
+            if (ready.isEmpty) ready = buildReady(learn.tree());
             if (ready.isEmpty) return Text(l10n.wordPacksEmpty, style: muted);
             String name(String k) => mine.names[k] ?? en.names[k] ?? k;
             final branches = [for (final t in ready.values) ...t];
-            final words = branches.fold<int>(0, (n, b) => n + learn.branch(b).length);
-            final done = branches.every(_added.contains);
+            final words = branches.fold<int>(0, (n, b) => n + learn.branch(b, level: activeLevel).length);
+            final done = branches.every((b) => _added.contains(_addedKey(b, activeLevel)));
             return Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                // The whole language at once: one deck per branch, grouped by topic name.
+                WordPackLevelBar(
+                  scale: learn.scale,
+                  totalWords: learn.items.length,
+                  levelCounts: levelCounts,
+                  selected: activeLevel,
+                  onSelected: (v) => setState(() => _level = v),
+                ),
+                // The whole language (or chosen level): one deck per branch, grouped by topic.
                 for (final t in ready.entries)
                   ListTile(
                     key: Key('wordTopic_${t.key}'),
@@ -265,7 +281,7 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
                       : () async {
                           for (final b in branches) {
                             if (!mounted) return;
-                            if (!_added.contains(b)) await _add(b, learn, mine, en);
+                            if (!_added.contains(_addedKey(b, activeLevel))) await _add(b, learn, mine, en, level: activeLevel);
                           }
                         },
                   icon: Icon(done ? Icons.check_circle_rounded : Icons.download_rounded),
