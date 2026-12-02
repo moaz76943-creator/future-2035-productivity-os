@@ -47,6 +47,16 @@ def main() -> int:
             if re.search(r'"(pron|pronunciation|phonetic|ipa)"\s*:\s*"[^"]+"', raw_str, flags=re.I):
                 violations.append(f"Written pronunciation field found in {p.relative_to(ROOT)}")
 
+    # 3. German nouns must carry der/die/das (target prefix + gender_article); bare 'n' rows are refused
+    de_path = ROOT / "packs/built/de.json"
+    if de_path.exists():
+        for it in json.loads(de_path.read_text(encoding="utf-8")).get("items", []):
+            t = str(it.get("target", ""))
+            if it.get("pos") == "n" or (
+                it.get("pos") == "noun" and not re.match(r"^(der|die|das) \S", t)
+            ):
+                violations.append(f"German noun without der/die/das: {it.get('id')} {t}")
+
     if violations:
         for v in violations:
             print(f"VOCAB_RULE_FAILED: {v}", file=sys.stderr)

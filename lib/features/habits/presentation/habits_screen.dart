@@ -19,8 +19,8 @@ import '../data/habits_repository.dart';
 import 'widgets/habit_actions.dart';
 import 'widgets/habit_editor_sheet.dart';
 import 'widgets/habit_visuals.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
 class HabitsScreen extends ConsumerWidget {
   const HabitsScreen({super.key});
 

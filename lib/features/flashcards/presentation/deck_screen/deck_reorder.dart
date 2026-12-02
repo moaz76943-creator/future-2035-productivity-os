@@ -3,6 +3,7 @@ part of '../deck_screen.dart';
 /// "My order": the cards in a list that can be dragged by a handle. Only with
 /// the whole deck showing, so a position always means a place in the deck.
 extension _DeckReorder on _DeckScreenState {
+  // ignore: unused_element -- kept for the "my order" rebuild (deck_table_test).
   List<Widget> _reorderSlivers(DeckRow deck, List<CardRow> shown, DeckViewPrefs prefs) {
     final l10n = context.l10n;
     return [

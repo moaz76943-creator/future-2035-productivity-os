@@ -1,7 +1,5 @@
 part of '../settings_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 class _Section extends StatelessWidget {
   const _Section({required this.title, required this.children});
   final String title;
@@ -16,7 +14,7 @@ class _Section extends StatelessWidget {
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: Space.page),
           child: LuminousGlassCard(
-            accentColor: ModuleHue.settings.a,
+            accentColor: ModuleHue.focus.a,
             padding: const EdgeInsets.symmetric(vertical: Space.xs),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,

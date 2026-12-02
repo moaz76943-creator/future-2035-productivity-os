@@ -6,14 +6,13 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
-import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../shared/widgets/dialogs.dart';
 import '../../settings/application/settings_providers.dart';
 import '../../settings/data/settings_repository.dart';
 import '../domain/focus_engine.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
 /// Inline session plan under the timer: number of focus sessions, focus and
 /// break lengths, long-break rhythm and automation, adjusted with − / +
 /// (hold to repeat). Saved plans are one tap away. Changes apply to the

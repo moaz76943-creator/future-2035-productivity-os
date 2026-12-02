@@ -6,7 +6,6 @@ import '../../../core/database/app_database.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/indicators.dart';
 import '../../../core/design_system/components/states.dart';
-import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../shared/widgets/module_scaffold.dart';
@@ -17,8 +16,8 @@ import '../domain/card_layout.dart';
 import '../domain/study.dart';
 import '../domain/world_languages.dart';
 import 'widgets/card_form_sheet.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
 const _hue = ModuleHue.flashcards;
 
 enum _State { all, newCards, due, hard, favorites, suspended }

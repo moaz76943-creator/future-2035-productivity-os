@@ -223,6 +223,7 @@ def sync_masters_and_built() -> int:
             "sub": (r.get("sub") or "general").strip(),
             "ar": (r.get("ar") or "").strip(),
             "target": tg,
+            **({"gender_article": tg.split()[0]} if lg_low == "de" and pos == "noun" else {}),
         })
 
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")

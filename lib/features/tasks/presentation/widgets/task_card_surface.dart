@@ -1,11 +1,9 @@
-import 'package:flutter/material.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../../core/design_system/app_theme.dart';
 import '../../../../core/design_system/components/surfaces.dart';
 import '../../../../core/design_system/tokens.dart';
 
-import '../../../core/design_system/components/luminous_glass_card.dart';
 /// Soft luminous glass surface for task rows in light mode while keeping
 /// text contrast high and preserving standard glass on dark/aurora mode.
 class TaskCardSurface extends StatelessWidget {
@@ -26,8 +24,7 @@ class TaskCardSurface extends StatelessWidget {
   Widget build(BuildContext context) {
     final lux = context.lux;
     if (lux.isDark) {
-      return LuminousGlassCard(
-        accentColor: ModuleHue.tasks.a,
+      return LuxCard(
         glass: true,
         padding: const EdgeInsetsDirectional.fromSTEB(Space.xs, Space.sm, Space.md, Space.sm),
         onTap: onTap,
@@ -56,10 +53,7 @@ class TaskCardSurface extends StatelessWidget {
               tint.withValues(alpha: done ? 0.05 : 0.11),
             ],
           ),
-          border: Border.all(
-            color: Colors.white.withValues(alpha: borderAlpha),
-            width: 1.2,
-          ),
+          border: Border.all(color: Colors.white.withValues(alpha: borderAlpha), width: 1.2),
           boxShadow: [
             BoxShadow(
               color: tint.withValues(alpha: done ? 0.04 : 0.10),

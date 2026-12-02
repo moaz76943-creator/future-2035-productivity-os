@@ -36,6 +36,7 @@ import '../domain/focus_timer_state.dart';
 import 'focus_screen/end_tone_strip.dart';
 import 'focus_time_sheet.dart';
 import 'session_plan.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'focus_screen/focus_screen_state.dart';
 part 'focus_screen/countdown_choices.dart';

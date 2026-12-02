@@ -1,7 +1,5 @@
 part of '../focus_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 class _CountdownChoices extends StatelessWidget {
   const _CountdownChoices({required this.value, required this.onChanged});
   final int value;
@@ -32,12 +30,12 @@ class _CountdownChoices extends StatelessWidget {
             children: [
               for (final m in focusCountdownChoices)
                 LuminousChoiceChip(
-                    label: Text(context.fmt.minutes(m)),
-                    tooltip: l10n.focusMinutesLabel(m),
-                    selected: m == value,
-                    accentColor: ModuleHue.focus.a,
-                    onSelected: (_) => onChanged(m),
-                  ),
+                  label: Text(context.fmt.minutes(m)),
+                  tooltip: l10n.focusMinutesLabel(m),
+                  selected: m == value,
+                  accentColor: ModuleHue.focus.a,
+                  onSelected: (_) => onChanged(m),
+                ),
             ],
           ),
         ],

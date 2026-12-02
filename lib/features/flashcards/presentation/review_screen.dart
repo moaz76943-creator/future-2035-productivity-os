@@ -26,6 +26,7 @@ import '../domain/speech_language.dart';
 import '../domain/study.dart';
 import 'study_sheets.dart' show showSpeechSheet;
 import 'widgets/card_form_sheet.dart' show cardFieldLabel, showCardForm;
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'review_screen/review_screen_state.dart';
 part 'review_screen/flip_card.dart';

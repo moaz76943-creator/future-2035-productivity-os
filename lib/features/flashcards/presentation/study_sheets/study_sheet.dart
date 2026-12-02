@@ -1,7 +1,5 @@
 part of '../study_sheets.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 class _StudySheet extends ConsumerWidget {
   const _StudySheet({required this.deck});
   final DeckRow deck;

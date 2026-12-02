@@ -1,7 +1,5 @@
 part of '../task_editor_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 class _LinkedNotes extends ConsumerWidget {
   const _LinkedNotes({required this.taskId});
   final String taskId;

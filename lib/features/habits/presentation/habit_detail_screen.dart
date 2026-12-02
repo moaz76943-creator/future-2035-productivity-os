@@ -11,7 +11,6 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/charts.dart';
 import '../../../core/design_system/components/indicators.dart';
 import '../../../core/design_system/components/states.dart';
-import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../core/time/clock.dart';
@@ -23,6 +22,7 @@ import '../data/habits_repository.dart';
 import 'widgets/habit_actions.dart';
 import 'widgets/habit_editor_sheet.dart';
 import 'widgets/habit_visuals.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'habit_detail_screen/habit_body.dart';
 part 'habit_detail_screen/day_cell.dart';

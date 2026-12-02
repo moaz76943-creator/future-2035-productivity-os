@@ -9,7 +9,6 @@ import '../../../core/database/app_database.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/indicators.dart';
 import '../../../core/design_system/components/states.dart';
-import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../shared/widgets/async_value_view.dart';
@@ -20,6 +19,7 @@ import '../application/goals_providers.dart';
 import '../data/goals_repository.dart';
 import 'widgets/goal_editor_sheet.dart';
 import 'widgets/goal_visuals.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'goal_detail_screen/progress_hero.dart';
 

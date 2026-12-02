@@ -1,7 +1,5 @@
 part of '../note_editor_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 /// Rebuilds [builder] with the direction of the field's first strong
 /// character, falling back to the ambient direction.
 class _DirectionalField extends StatelessWidget {
