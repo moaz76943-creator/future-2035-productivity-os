@@ -4,6 +4,29 @@ Read this first, then `AGENTS.md` (project rules) and `docs/design-system/README
 change visuals). Do not re-read large parts of the code "to understand"; use these docs and
 `docs/REPO_MAP.md`, then open only the files a task needs.
 
+## 0. Start of every session (30 seconds, do this before anything else)
+
+1. `bash tool/dev.sh start`: syncs with `origin/claude-dev` (a stale local branch hid the games once),
+   shows the last commits, whether Flutter exists here, and the failing CI checks of the newest commit.
+2. `bash tool/dev.sh ci`: the first compile/test errors of the failing CI job, already extracted. No Flutter
+   in the session? CI is the compiler: push, run this once, fix, push. Never paste or print whole logs.
+3. Work in small batches (one feature, its tests, its texts), push each, check `dev.sh ci` once.
+
+### State at the end of the last session (2026-12-02)
+- Done and pushed: sentence game, game stats per deck (`games.rounds.*`), help entry, daily round reminder,
+  invite/challenge/deck sharing, level chips from word packs, share picture, received deck file (Android intent),
+  emulator step, four game goldens (CI regenerates them from `ai/run/goldens-update.txt`).
+- That session had NO Flutter: nothing was compiled locally. The first CI run found compile errors (fixed in
+  the next commit). Expect a few more; run `dev.sh ci` first.
+- Owner decisions still open: is `.../releases` the right link for "invite a friend"? Should decks added before
+  the level feature get levels (they have no level tags)?
+- Phone-only checks: `docs/DEVICE_CHECK.md`. Feature docs: `docs/FLASHCARDS.md`, `docs/MAINTAIN.md`.
+
+### Cheap-work rules learned
+- New text = 66 translations: reuse an existing key whenever the English can be the same; keep texts short.
+- One big message with many features inflates the context: split it, and open a new session after a feature
+  batch is pushed (this file carries the state).
+
 ## 1. The owner and how to work with him
 
 - Replies **in Arabic**, short and simple (he often says "مش فاهم" to long or technical text).

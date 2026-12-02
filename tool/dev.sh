@@ -4,8 +4,31 @@
 #   bash tool/dev.sh test <paths...>  only the given tests, compact: failures and the summary
 #   bash tool/dev.sh check            the full gate (tool/check_all.sh): last lines only
 #   bash tool/dev.sh inventory        the control crawl (about 15 min)
+#   bash tool/dev.sh start            FIRST in a new session: sync with origin/claude-dev, last commits, Flutter?, CI
+#   bash tool/dev.sh ci               only the failing CI checks of the newest commit (short)
 #   bash tool/dev.sh l10n spec.json   reuse existing translations, report what is left, add, regenerate
 cd "$(dirname "$0")/.." || exit 1
+REPO=moaz76943-creator/future-2035-productivity-os
+ci_report() {
+  sha=$(git rev-parse HEAD)
+  gh api "repos/$REPO/commits/$sha/check-runs?per_page=100" --jq '.check_runs[] | select(.conclusion!="success" and .conclusion!="skipped") | "\(.name): \(.conclusion // .status)"' 2>/dev/null | head -15
+  # The first compile/test errors of the first failing job (saves pasting logs).
+  jid=$(gh api "repos/$REPO/commits/$sha/check-runs?per_page=100" --jq '[.check_runs[] | select(.conclusion=="failure")][0].id' 2>/dev/null)
+  if [ -n "$jid" ] && [ "$jid" != "null" ]; then
+    gh api "repos/$REPO/actions/jobs/$jid/logs" 2>/dev/null | tr -d '\r' | grep -E "Error:|error •|\[E\]|Expected:|Actual:" | sed 's/^[0-9T:.Z-]* //' | cut -c1-220 | head -12
+  fi
+  echo "(CI for ${sha:0:7}: only unfinished or failing checks are listed; empty = all green or none yet)"
+}
+case "${1:-}" in
+  start)
+    git fetch -q origin claude-dev 2>&1 | tail -1
+    git checkout -q claude-dev 2>&1 | tail -1
+    git merge -q --ff-only origin/claude-dev 2>&1 | tail -1
+    git log --oneline -5; git status -sb | head -3
+    if . tool/flutter_env.sh 2>/dev/null; then echo "Flutter: ready (use dev.sh fast/test/check)"; else echo "Flutter: NOT available here. Edit carefully, let CI check; say so in the reply."; fi
+    ci_report; exit 0 ;;
+  ci) ci_report; exit 0 ;;
+esac
 . tool/flutter_env.sh || exit 1
 tail_fail() { tr '\r' '\n' | grep -E "^\s*(error|warning|info) -|Some tests failed|All tests passed|\[E\]|Expected|Actual|OK|FAILED|ALL_GUARDRAILS" | tail -${1:-25} | cut -c1-240; }
 case "${1:-}" in
