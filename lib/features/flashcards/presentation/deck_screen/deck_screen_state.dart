@@ -13,7 +13,7 @@ class _DeckScreenState extends ConsumerState<DeckScreen> {
   final Set<String> _selected = {};
 
   /// The cards as currently listed (filters, search, order), for listen mode.
-  List<CardRow> _shown = const [];
+  final List<CardRow> _shown = const [];
 
   FlashcardsRepository get _repo => ref.read(flashcardsRepositoryProvider);
 
