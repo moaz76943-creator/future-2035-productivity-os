@@ -1,1 +1,2 @@
 - 12-02 08:13 task lib/features/dashboard/presentation/dashboard_screen/stats.dart: patch did not apply: error: patch failed: lib/features/dashb; Top padding uses Space.xs which provides minimal breathing room above greeting
+- 12-02 10:02 task lib/features/habits/presentation/widgets/habit_editor_sheet.dart: patch did not apply: error: patch failed: lib/features/habit; ColorSwatchPicker likely renders a grid/wrap; task requires a single horizontally scrolling row for colour choices.
