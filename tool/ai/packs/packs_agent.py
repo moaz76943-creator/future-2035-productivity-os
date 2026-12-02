@@ -44,8 +44,11 @@ def load(path, default):
 TARGET = levels.max_per_branch()
 
 
+_BY_AR = {}
+
+
 def norm_pack(pack, code):
-    return levels.norm_pack(pack, code)
+    return levels.norm_pack(pack, code, _BY_AR)
 
 
 def save(path, data):
@@ -72,6 +75,8 @@ class Agent:
         self.catalog = {k: v for k, v in load(os.path.join(HERE, 'catalog.json'), {}).items() if k[0] != '_'}
         self.concepts_path = os.path.join(root, 'packs', 'concepts.json')
         self.concepts = load(self.concepts_path, {})
+        _BY_AR.clear()
+        _BY_AR.update(levels.concept_index(load(os.path.join(root, 'packs', 'ar.json'), {}).get('items')))
         self.router = Router(log=self.log)
         self.lines = []
         self.seeds = self.load_seeds()

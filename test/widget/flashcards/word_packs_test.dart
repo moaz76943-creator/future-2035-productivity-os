@@ -38,6 +38,17 @@ void main() {
     expect(packCode('zh-TW'), 'zh_Hant');
   });
 
+  test('converted packs: concept keys, Arabic fallback and topics without names', () {
+    final p = WordPack.parse(
+      '{"lang":"de","items":{"home.kitchen.cup":"die Tasse","home.kitchen.de_9":"der Topf"},'
+      '"ar":{"home.kitchen.cup":"كوب","home.kitchen.de_9":"قدر"}}',
+    );
+    expect(p.tree(), {
+      'home': ['home.kitchen'],
+    });
+    expect(p.fallbackMeanings['home.kitchen.de_9'], 'قدر');
+    expect(p.levels['home.kitchen.cup'], 'A1');
+  });
 
   testWidgets('choose a language, download the language as one deck', (tester) async {
     final env = TestEnv();

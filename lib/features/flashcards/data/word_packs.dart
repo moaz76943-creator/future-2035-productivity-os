@@ -111,12 +111,19 @@ class WordPack {
         counts[b] = pos + 1;
         resolvedLevels[key] = rawLevels[key] ?? labelFor(null, pos);
       }
+      // Converted list packs keep each word's Arabic meaning (the last fallback) and
+      // may have no topic names yet: their branches come from the item keys.
       return WordPack(
         names: mapOfStrings(j['names']),
         items: parsedItems,
         emoji: mapOfStrings(j['emoji']),
         scale: scale,
         levels: resolvedLevels,
+        fallbackMeanings: {
+          for (final e in mapOfStrings(j['ar']).entries)
+            if (parsedItems.containsKey(e.key)) e.key: e.value,
+        },
+        branchOrder: [...counts.keys],
       );
     }
 
