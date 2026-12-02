@@ -19,8 +19,6 @@ extension _DeckCards on _DeckScreenState {
                   compact: true,
                   title: l10n.deckCards(0),
                   message: l10n.deckEmptyCards,
-                  actionLabel: l10n.cardNew,
-                  onAction: () => showCardForm(context, deckId: deck.id),
                 ),
               ),
             );
