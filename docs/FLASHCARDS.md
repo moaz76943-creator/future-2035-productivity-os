@@ -68,6 +68,12 @@ custom fields per deck up to 12.
 - Sharing, no account or tracking, system share sheet only (`shared/share_text.dart`): Settings → About → "Invite a
   friend" (short text + releases link); game summary → Share (e.g. "I got 8 of 10 in ...; can you beat me?" + link);
   deck long-press → "Share deck with a friend" (JSON; the deck menu already had it).
-- Not built yet: share image card (medal), opening a received deck file from the system (no intent filter yet),
-  level filter (cards do not store CEFR/JLPT/HSK levels; only the pack download knows them), golden screens.
-
+- Levels: a card added from a word pack carries the pack's level (A1…C2, N5…N1, HSK1-6, TOPIK1-6) as its tag
+  (`domain/card_levels.dart`). The deck side panel shows level chips above the games only when the deck has levels;
+  the chosen level filters the cards (`CardGameScreen.level`). Decks added before this have no levels: no chips.
+- Share picture: game summary → Share sends a PNG drawn in code (`presentation/game_share_card.dart`: calm gradient,
+  medal colour, game name, score; no name, no cards) plus the challenge text; text only if the picture fails.
+- Deck as a file: "Share deck with a friend" now sends a `.json` file. A received deck file opens in the app
+  (Android `VIEW`/`SEND` filters for `application/json`, `IncomingFile.kt`, `application/incoming_deck.dart`): it is
+  imported as a new deck and opened. Only this app's deck format is accepted.
+- Not built yet: golden screens (need Flutter to generate).

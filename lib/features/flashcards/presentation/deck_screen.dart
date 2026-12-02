@@ -8,7 +8,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
-import 'package:share_plus/share_plus.dart';
+import '../../../shared/share_text.dart';
 
 import '../../../app/localization/app_format.dart';
 import '../../../app/routing/routes.dart';
@@ -33,6 +33,8 @@ import '../application/deck_view_prefs.dart';
 import '../application/flashcards_providers.dart';
 import '../application/listen_controller.dart';
 import '../domain/card_game.dart' show GameKind;
+import '../domain/card_levels.dart';
+import '../../../core/design_system/components/luminous_choice_chip.dart';
 import 'game_meta.dart';
 import '../domain/speech_language.dart';
 import '../domain/world_languages.dart';

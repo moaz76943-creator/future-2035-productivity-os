@@ -28,6 +28,7 @@ class MainActivity : FlutterActivity() {
     private var soundscape: SoundscapeChannel? = null
     private var speech: TtsBridge? = null
     private var shortcuts: ShortcutsBridge? = null
+    private var incoming: IncomingFile? = null
     private var dnd: DndBridge? = null
     private var care: PhoneCare? = null
     private var focusTools: FocusTools? = null
@@ -51,6 +52,10 @@ class MainActivity : FlutterActivity() {
         // Long-press shortcuts on the app icon.
         shortcuts?.dispose()
         shortcuts = ShortcutsBridge(this, flutterEngine.dartExecutor.binaryMessenger)
+
+        // A deck file opened with the app or sent to it.
+        incoming?.dispose()
+        incoming = IncomingFile(this, flutterEngine.dartExecutor.binaryMessenger)
 
         // Do Not Disturb during focus sessions.
         dnd?.dispose()
@@ -297,11 +302,14 @@ class MainActivity : FlutterActivity() {
     override fun onNewIntent(intent: android.content.Intent) {
         super.onNewIntent(intent)
         shortcuts?.onNewIntent(intent)
+        incoming?.onNewIntent(intent)
     }
 
     override fun cleanUpFlutterEngine(flutterEngine: FlutterEngine) {
         shortcuts?.dispose()
         shortcuts = null
+        incoming?.dispose()
+        incoming = null
         dnd?.dispose()
         dnd = null
         homeWidget?.setMethodCallHandler(null)

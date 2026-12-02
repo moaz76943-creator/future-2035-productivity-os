@@ -15,6 +15,8 @@ it finds Flutter at a fixed path (`tool/flutter_env.sh`, never downloads) and pr
 | Deck statistics: games section | `presentation/deck_games_stats.dart` (reads `gameBest` / `gameRounds`) |
 | Daily round reminder | `notifications/domain/notification_plan.dart` (plan) + `application/reminder_sync.dart` (readiness) |
 | Share texts (invite, challenge, deck) | `shared/share_text.dart` + the call sites |
+| Levels (CEFR/JLPT/HSK/TOPIK) of cards | `domain/card_levels.dart`; tag set in `widgets/word_packs_sheet.dart` |
+| Share picture / received deck file | `presentation/game_share_card.dart`; `IncomingFile.kt` + `application/incoming_deck.dart` |
 | Deck side panel entries | `presentation/deck_screen/deck_menu.dart` |
 
 ## Game variants (no new board needed)

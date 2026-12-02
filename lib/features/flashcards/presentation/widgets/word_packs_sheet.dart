@@ -112,7 +112,7 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
         if (meaning == null) continue;
         final icon = en.emoji[e.key];
         final back = icon == null ? meaning : '$icon $meaning';
-        cards.add(ImportedCard(e.value, back));
+        cards.add(ImportedCard(e.value, back, tags: learn.levels[e.key] ?? ''));
       }
       if (cards.isEmpty) return;
       final topic = key.split('.').first;

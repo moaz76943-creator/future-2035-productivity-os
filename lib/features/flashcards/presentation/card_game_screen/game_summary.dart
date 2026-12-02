@@ -112,10 +112,7 @@ extension _GameSummary on _CardGameScreenState {
         const SizedBox(height: Space.sm),
         OutlinedButton.icon(
           key: const Key('gameShare'),
-          onPressed: () => shareText(
-            context,
-            '${l10n.gameShareChallenge(result.right, result.total, widget.deckId == null ? l10n.gameDailyTitle : gameTitle(l10n, widget.kind))}\n$appDownloadLink',
-          ),
+          onPressed: () => unawaited(_shareResult(context, result)),
           icon: const Icon(Icons.share_outlined),
           label: Text(l10n.actionShare),
         ),
@@ -129,17 +126,29 @@ extension _GameSummary on _CardGameScreenState {
     );
   }
 
-  Color _levelColor(GameLevel l) => switch (l) {
-    GameLevel.bronze => const Color(0xFFB0743B),
-    GameLevel.silver => const Color(0xFF8E98A4),
-    GameLevel.gold => Palette.champagne,
-  };
+  /// Shares a picture (medal, game, score; no name, no cards) with the
+  /// challenge text and link; the text alone when no picture can be shared.
+  Future<void> _shareResult(BuildContext context, _GameResult result) async {
+    final l10n = context.l10n;
+    final game = widget.deckId == null ? l10n.gameDailyTitle : gameTitle(l10n, widget.kind);
+    final text = '${l10n.gameShareChallenge(result.right, result.total, game)}\n$appDownloadLink';
+    final percent = result.total == 0 ? 0 : (result.right * 100 / result.total).round();
+    final level = GameLevel.of(percent);
+    final ok = await GameShareCard.share(
+      text: text,
+      title: game,
+      score: '$percent%',
+      detail: '${result.right}/${result.total}',
+      accent: _hue.a,
+      medal: level == null ? null : gameLevelColor(level),
+      medalName: level == null ? null : gameLevelName(l10n, level),
+    );
+    if (!ok && context.mounted) await shareText(context, text);
+  }
 
-  String _levelName(AppLocalizations l10n, GameLevel l) => switch (l) {
-    GameLevel.bronze => l10n.gameLevelBronze,
-    GameLevel.silver => l10n.gameLevelSilver,
-    GameLevel.gold => l10n.gameLevelGold,
-  };
+  Color _levelColor(GameLevel l) => gameLevelColor(l);
+
+  String _levelName(AppLocalizations l10n, GameLevel l) => gameLevelName(l10n, l);
 
   /// Text aligned to the start of its own script, whatever the app direction.
   Widget _directional(BuildContext context, String text, TextStyle? style) {

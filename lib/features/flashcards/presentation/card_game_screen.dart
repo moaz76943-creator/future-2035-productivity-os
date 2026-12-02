@@ -20,11 +20,13 @@ import '../../settings/data/settings_repository.dart';
 import '../application/flashcards_providers.dart';
 import '../data/flashcards_repository.dart';
 import '../domain/card_game.dart';
+import '../domain/card_levels.dart';
 import '../domain/sentence_rules.dart';
 import '../domain/speech_language.dart';
 import '../domain/study.dart';
 import '../domain/world_languages.dart';
 import 'game_meta.dart';
+import 'game_share_card.dart';
 
 part 'card_game_screen/drill_board.dart';
 part 'card_game_screen/game_speaker.dart';
@@ -41,11 +43,14 @@ const _hue = ModuleHue.flashcards;
 /// schedule of the normal review is untouched; they draw on it though, by
 /// starting with the cards that are hardest or due.
 class CardGameScreen extends ConsumerStatefulWidget {
-  const CardGameScreen({super.key, this.deckId, required this.kind});
+  const CardGameScreen({super.key, this.deckId, required this.kind, this.level});
 
   /// Null: the daily round across all decks.
   final String? deckId;
   final GameKind kind;
+
+  /// Only cards of this level (CEFR/JLPT/HSK/TOPIK tag); null = every card.
+  final String? level;
 
   @override
   ConsumerState<CardGameScreen> createState() => _CardGameScreenState();
@@ -111,9 +116,16 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
 
   Future<void> _load() async {
     try {
-      final all = widget.deckId == null
+      var all = widget.deckId == null
           ? await _repo.activeCardsAllDecks()
           : await _repo.practiceCards(widget.deckId!);
+      final level = widget.level;
+      if (level != null) {
+        all = [
+          for (final c in all)
+            if (CardLevels.of(c.tags) == level) c,
+        ];
+      }
       final engine = await _tts.languages().catchError((Object _) => <String>[]);
       final decks = await _repo.watchDecks().first;
       if (!mounted) return;

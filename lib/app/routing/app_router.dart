@@ -146,6 +146,7 @@ final routerProvider = Provider<GoRouter>((ref) {
         (s) => CardGameScreen(
           deckId: s.pathParameters['id']!,
           kind: gameKindFromName(s.uri.queryParameters['kind']) ?? GameKind.match,
+          level: s.uri.queryParameters['level'],
         ),
       ),
       page(Routes.goals, (_) => const GoalsScreen()),

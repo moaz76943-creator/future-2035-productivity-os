@@ -20,4 +20,7 @@ Behaviour:
 - [ ] Deck statistics → Games: best score, medal colour and round count appear after one round.
 - [ ] Settings → Notifications → Daily round reminder on: a notification arrives 30 minutes after the review time and opens the round.
 - [ ] Settings → About → Invite a friend, game summary → Share, deck long-press → Share: the system share sheet opens with the text and link.
+- [ ] Add a word pack with levels, open the deck side panel: level chips show; a chosen level plays only its cards (4+ needed).
+- [ ] Game summary → Share: a picture (medal colour, game, score) plus text goes to another app.
+- [ ] Share a deck to another phone with the app: tapping the .json file opens the app, imports a new deck and opens it (also when the app was closed).
 
