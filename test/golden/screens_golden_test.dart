@@ -1,6 +1,7 @@
 @Tags(['golden'])
 library;
 
+import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter/services.dart';
@@ -12,6 +13,9 @@ import 'package:future_os/app/routing/routes.dart';
 import 'package:future_os/core/design_system/app_theme.dart';
 import 'package:future_os/core/providers/core_providers.dart';
 import 'package:future_os/core/security/secret_store.dart';
+import 'package:future_os/features/flashcards/data/flashcards_repository.dart';
+import 'package:future_os/features/flashcards/domain/card_extras.dart';
+import 'package:future_os/features/flashcards/domain/card_game.dart';
 import 'package:future_os/features/settings/application/settings_providers.dart';
 import 'package:future_os/features/settings/data/settings_repository.dart';
 import 'package:go_router/go_router.dart';
@@ -90,6 +94,34 @@ void main() {
         await settle(tester);
       }
       await expectLater(find.byKey(key), matchesGoldenFile('goldens/$tag/$name.png'));
+    }
+    // The games of one deck (first screen of each), with a sentence on every card.
+    late String deck;
+    await tester.runAsync(() async {
+      final repo = FlashcardsRepository(env.db, env.clock);
+      deck = await repo.createDeck('Words', color: 0xFF6C4CFF);
+      for (final (w, m, ex) in [
+        ('water', 'ماء', 'I drink water every day.'),
+        ('bread', 'خبز', 'We bake bread at home.'),
+        ('milk', 'حليب', 'She likes cold milk.'),
+        ('tea', 'شاي', 'He makes hot tea.'),
+      ]) {
+        await repo.addCard(
+          deck,
+          w,
+          m,
+          extras: const CardExtras().copyWith(CardField.example, ex),
+        );
+      }
+    });
+    for (final kind in [GameKind.match, GameKind.drill, GameKind.type, GameKind.sentence]) {
+      unawaited(router.push(Routes.cardGame(deck, kind.name)));
+      for (var i = 0; i < 3; i++) {
+        await settle(tester);
+      }
+      await expectLater(find.byKey(key), matchesGoldenFile('goldens/$tag/game_${kind.name}.png'));
+      router.pop();
+      await settle(tester);
     }
     await closeEnv(tester, env);
   });
