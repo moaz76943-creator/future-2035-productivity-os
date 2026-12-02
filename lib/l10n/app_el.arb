@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Υγεία",
   "packTopicCareerTravel": "Καριέρα και ταξίδια",
   "packTopicSocietyTech": "Κοινωνία και τεχνολογία",
-  "packTopicFoodDrink": "Φαγητό και ποτό"
+  "packTopicFoodDrink": "Φαγητό και ποτό",
+  "notifBriefTitle": "Η μέρα σας",
+  "notifBriefTasks": "Εργασίες σήμερα: {count}",
+  "notifBriefCards": "Κάρτες για επανάληψη: {count}",
+  "notifBriefPrayer": "Επόμενη προσευχή: {name} {time}",
+  "settingsMorningBrief": "Πρωινή σύνοψη",
+  "settingsMorningBriefHint": "Οι σημερινές εργασίες, οι κάρτες για επανάληψη και η επόμενη προσευχή σε μία ειδοποίηση",
+  "settingsMorningBriefTime": "Ώρα σύνοψης"
 }

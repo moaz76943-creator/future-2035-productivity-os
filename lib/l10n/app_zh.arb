@@ -1443,5 +1443,12 @@
   "packTopicHealth": "健康",
   "packTopicCareerTravel": "职业与旅行",
   "packTopicSocietyTech": "社会与科技",
-  "packTopicFoodDrink": "饮食"
+  "packTopicFoodDrink": "饮食",
+  "notifBriefTitle": "你的一天",
+  "notifBriefTasks": "今日任务：{count}",
+  "notifBriefCards": "待复习卡片：{count}",
+  "notifBriefPrayer": "下次礼拜：{name} {time}",
+  "settingsMorningBrief": "晨间摘要",
+  "settingsMorningBriefHint": "今日任务、待复习卡片和下次礼拜时间合在一条通知里",
+  "settingsMorningBriefTime": "摘要时间"
 }

@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Egészség",
   "packTopicCareerTravel": "Karrier és utazás",
   "packTopicSocietyTech": "Társadalom és technológia",
-  "packTopicFoodDrink": "Étel és ital"
+  "packTopicFoodDrink": "Étel és ital",
+  "notifBriefTitle": "A napod",
+  "notifBriefTasks": "Mai feladatok: {count}",
+  "notifBriefCards": "Ismétlendő kártyák: {count}",
+  "notifBriefPrayer": "Következő ima: {name} {time}",
+  "settingsMorningBrief": "Reggeli összefoglaló",
+  "settingsMorningBriefHint": "A mai feladatok, az ismétlendő kártyák és a következő ima egy értesítésben",
+  "settingsMorningBriefTime": "Összefoglaló ideje"
 }

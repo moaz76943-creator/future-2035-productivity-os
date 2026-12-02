@@ -1443,5 +1443,12 @@
   "packTopicHealth": "健康",
   "packTopicCareerTravel": "キャリアと旅行",
   "packTopicSocietyTech": "社会とテクノロジー",
-  "packTopicFoodDrink": "食べ物と飲み物"
+  "packTopicFoodDrink": "食べ物と飲み物",
+  "notifBriefTitle": "今日の予定",
+  "notifBriefTasks": "今日のタスク：{count}",
+  "notifBriefCards": "復習するカード：{count}",
+  "notifBriefPrayer": "次の礼拝：{name} {time}",
+  "settingsMorningBrief": "朝のまとめ",
+  "settingsMorningBriefHint": "今日のタスク、復習するカード、次の礼拝をひとつの通知で",
+  "settingsMorningBriefTime": "まとめの時刻"
 }

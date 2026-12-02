@@ -36,6 +36,8 @@ class AppSettings {
     this.reviewReminderMinute = 19 * 60,
     this.reviewReminderOn = true,
     this.dailyRoundReminderOn = false,
+    this.morningBriefOn = false,
+    this.morningBriefMinute = 7 * 60,
     this.hijri = 'auto',
     this.dailyCardGoal = 20,
     this.focusDnd = false,
@@ -114,6 +116,10 @@ class AppSettings {
   /// Daily game-round reminder (off by default; only when 4 playable cards exist).
   final bool dailyRoundReminderOn;
 
+  /// Morning summary: today's tasks, due cards and the next prayer in one note.
+  final bool morningBriefOn;
+  final int morningBriefMinute;
+
   /// Hijri dates: 'auto' (shown when the app is in Arabic), 'on' or 'off'.
   final String hijri;
 
@@ -191,6 +197,8 @@ class AppSettings {
     'reviewReminderMinute': reviewReminderMinute,
     'reviewReminderOn': reviewReminderOn,
     'dailyRoundReminderOn': dailyRoundReminderOn,
+    'morningBriefOn': morningBriefOn,
+    'morningBriefMinute': morningBriefMinute,
     'hijri': hijri,
     'dailyCardGoal': dailyCardGoal,
     'focusDnd': focusDnd,
@@ -256,6 +264,8 @@ class AppSettings {
       reviewReminderMinute: read('reviewReminderMinute', d.reviewReminderMinute),
       reviewReminderOn: read('reviewReminderOn', d.reviewReminderOn),
       dailyRoundReminderOn: read('dailyRoundReminderOn', d.dailyRoundReminderOn),
+      morningBriefOn: read('morningBriefOn', d.morningBriefOn),
+      morningBriefMinute: read('morningBriefMinute', d.morningBriefMinute).clamp(0, 24 * 60 - 1),
       hijri: read('hijri', d.hijri),
       dailyCardGoal: read('dailyCardGoal', d.dailyCardGoal).clamp(0, 1000),
       focusDnd: read('focusDnd', d.focusDnd),
@@ -308,6 +318,8 @@ class AppSettings {
     int? reviewReminderMinute,
     bool? reviewReminderOn,
     bool? dailyRoundReminderOn,
+    bool? morningBriefOn,
+    int? morningBriefMinute,
     String? hijri,
     int? dailyCardGoal,
     bool? focusDnd,
@@ -355,6 +367,8 @@ class AppSettings {
     'reviewReminderMinute': ?reviewReminderMinute,
     'reviewReminderOn': ?reviewReminderOn,
     'dailyRoundReminderOn': ?dailyRoundReminderOn,
+    'morningBriefOn': ?morningBriefOn,
+    'morningBriefMinute': ?morningBriefMinute,
     'hijri': ?hijri,
     'dailyCardGoal': ?dailyCardGoal,
     'focusDnd': ?focusDnd,

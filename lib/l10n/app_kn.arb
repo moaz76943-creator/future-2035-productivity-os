@@ -1443,5 +1443,12 @@
   "packTopicHealth": "ಆರೋಗ್ಯ",
   "packTopicCareerTravel": "ವೃತ್ತಿ ಮತ್ತು ಪ್ರಯಾಣ",
   "packTopicSocietyTech": "ಸಮಾಜ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ",
-  "packTopicFoodDrink": "ಆಹಾರ ಮತ್ತು ಪಾನೀಯ"
+  "packTopicFoodDrink": "ಆಹಾರ ಮತ್ತು ಪಾನೀಯ",
+  "notifBriefTitle": "ನಿಮ್ಮ ದಿನ",
+  "notifBriefTasks": "ಇಂದಿನ ಕಾರ್ಯಗಳು: {count}",
+  "notifBriefCards": "ಪುನರಾವರ್ತಿಸಬೇಕಾದ ಕಾರ್ಡ್‌ಗಳು: {count}",
+  "notifBriefPrayer": "ಮುಂದಿನ ನಮಾಜ್: {name} {time}",
+  "settingsMorningBrief": "ಬೆಳಗಿನ ಸಾರಾಂಶ",
+  "settingsMorningBriefHint": "ಇಂದಿನ ಕಾರ್ಯಗಳು, ಪುನರಾವರ್ತಿಸಬೇಕಾದ ಕಾರ್ಡ್‌ಗಳು ಮತ್ತು ಮುಂದಿನ ನಮಾಜ್ ಒಂದೇ ಸೂಚನೆಯಲ್ಲಿ",
+  "settingsMorningBriefTime": "ಸಾರಾಂಶದ ಸಮಯ"
 }

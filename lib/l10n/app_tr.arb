@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Sağlık",
   "packTopicCareerTravel": "Kariyer ve seyahat",
   "packTopicSocietyTech": "Toplum ve teknoloji",
-  "packTopicFoodDrink": "Yiyecek ve içecek"
+  "packTopicFoodDrink": "Yiyecek ve içecek",
+  "notifBriefTitle": "Günün",
+  "notifBriefTasks": "Bugünkü görevler: {count}",
+  "notifBriefCards": "Tekrar kartları: {count}",
+  "notifBriefPrayer": "Sonraki namaz: {name} {time}",
+  "settingsMorningBrief": "Sabah özeti",
+  "settingsMorningBriefHint": "Bugünkü görevler, tekrar kartları ve sonraki namaz tek bildirimde",
+  "settingsMorningBriefTime": "Özet saati"
 }

@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Gezondheid",
   "packTopicCareerTravel": "Carrière en reizen",
   "packTopicSocietyTech": "Samenleving en technologie",
-  "packTopicFoodDrink": "Eten en drinken"
+  "packTopicFoodDrink": "Eten en drinken",
+  "notifBriefTitle": "Je dag",
+  "notifBriefTasks": "Taken vandaag: {count}",
+  "notifBriefCards": "Kaarten om te herhalen: {count}",
+  "notifBriefPrayer": "Volgend gebed: {name} {time}",
+  "settingsMorningBrief": "Ochtendoverzicht",
+  "settingsMorningBriefHint": "De taken van vandaag, kaarten om te herhalen en het volgende gebed in één melding",
+  "settingsMorningBriefTime": "Tijd van het overzicht"
 }

@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Terveys",
   "packTopicCareerTravel": "Ura ja matkailu",
   "packTopicSocietyTech": "Yhteiskunta ja teknologia",
-  "packTopicFoodDrink": "Ruoka ja juoma"
+  "packTopicFoodDrink": "Ruoka ja juoma",
+  "notifBriefTitle": "Päiväsi",
+  "notifBriefTasks": "Tämän päivän tehtävät: {count}",
+  "notifBriefCards": "Kerrattavat kortit: {count}",
+  "notifBriefPrayer": "Seuraava rukous: {name} {time}",
+  "settingsMorningBrief": "Aamun yhteenveto",
+  "settingsMorningBriefHint": "Päivän tehtävät, kerrattavat kortit ja seuraava rukous yhdessä ilmoituksessa",
+  "settingsMorningBriefTime": "Yhteenvedon aika"
 }

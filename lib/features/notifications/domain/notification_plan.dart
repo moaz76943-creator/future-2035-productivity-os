@@ -102,6 +102,21 @@ class PrayerReminderInput {
   final DateTime at;
 }
 
+/// The morning summary's numbers and the first prayer after it ([prayerName] is
+/// already in the notification language).
+class MorningBriefInput {
+  const MorningBriefInput({
+    required this.tasks,
+    required this.cards,
+    this.prayerName,
+    this.prayerAt,
+  });
+  final int tasks;
+  final int cards;
+  final String? prayerName;
+  final DateTime? prayerAt;
+}
+
 class ReminderInputs {
   const ReminderInputs({
     this.tasks = const [],
@@ -110,7 +125,11 @@ class ReminderInputs {
     this.earliestReviewDue,
     this.prayers = const [],
     this.dailyRoundReady = false,
+    this.morningBrief,
   });
+
+  /// What the morning summary says (computed for [NotificationPlanner.morningBriefAt]).
+  final MorningBriefInput? morningBrief;
   final List<PrayerReminderInput> prayers;
 
   /// At least four playable cards exist (the daily round can be played).
@@ -254,6 +273,27 @@ abstract final class NotificationPlanner {
       }
     }
 
+    // Morning summary at the chosen minute (the user picked it, so no quiet hours).
+    final brief = inputs.morningBrief;
+    if (brief != null && settings.morningBriefOn) {
+      final prayerAt = brief.prayerAt;
+      once.add(
+        PlannedNotification(
+          id: NotificationIds.morningBrief,
+          channel: NotificationChannelKind.reminders,
+          title: l10n.notifBriefTitle,
+          body: [
+            l10n.notifBriefTasks(brief.tasks),
+            l10n.notifBriefCards(brief.cards),
+            if (brief.prayerName != null && prayerAt != null)
+              l10n.notifBriefPrayer(brief.prayerName!, formatTime(prayerAt.toLocal())),
+          ].join(' · '),
+          at: morningBriefAt(localNow, settings),
+          payload: Routes.home,
+        ),
+      );
+    }
+
     // Prayer times: exact, also inside quiet hours (Fajr usually is).
     for (final p in inputs.prayers) {
       final at = p.at.toLocal();
@@ -278,6 +318,10 @@ abstract final class NotificationPlanner {
     out.retainWhere((n) => seen.add(n.id));
     return out.length > maxScheduled ? out.sublist(0, maxScheduled) : out;
   }
+
+  /// The next morning summary moment.
+  static DateTime morningBriefAt(DateTime now, AppSettings settings) =>
+      _nextAt(now.toLocal(), settings.morningBriefMinute.clamp(0, 24 * 60 - 1));
 
   static DateTime _atMinute(DateTime day, int minute) =>
       DateTime(day.year, day.month, day.day, minute ~/ 60, minute % 60);

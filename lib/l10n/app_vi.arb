@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Sức khỏe",
   "packTopicCareerTravel": "Sự nghiệp và du lịch",
   "packTopicSocietyTech": "Xã hội và công nghệ",
-  "packTopicFoodDrink": "Đồ ăn và thức uống"
+  "packTopicFoodDrink": "Đồ ăn và thức uống",
+  "notifBriefTitle": "Ngày của bạn",
+  "notifBriefTasks": "Việc hôm nay: {count}",
+  "notifBriefCards": "Thẻ cần ôn: {count}",
+  "notifBriefPrayer": "Lần cầu nguyện tiếp theo: {name} {time}",
+  "settingsMorningBrief": "Tóm tắt buổi sáng",
+  "settingsMorningBriefHint": "Việc hôm nay, thẻ cần ôn và lần cầu nguyện tiếp theo trong một thông báo",
+  "settingsMorningBriefTime": "Giờ tóm tắt"
 }

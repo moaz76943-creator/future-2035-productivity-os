@@ -1443,5 +1443,12 @@
   "packTopicHealth": "สุขภาพ",
   "packTopicCareerTravel": "อาชีพและการเดินทาง",
   "packTopicSocietyTech": "สังคมและเทคโนโลยี",
-  "packTopicFoodDrink": "อาหารและเครื่องดื่ม"
+  "packTopicFoodDrink": "อาหารและเครื่องดื่ม",
+  "notifBriefTitle": "วันของคุณ",
+  "notifBriefTasks": "งานวันนี้: {count}",
+  "notifBriefCards": "การ์ดที่ต้องทบทวน: {count}",
+  "notifBriefPrayer": "ละหมาดถัดไป: {name} {time}",
+  "settingsMorningBrief": "สรุปยามเช้า",
+  "settingsMorningBriefHint": "งานวันนี้ การ์ดที่ต้องทบทวน และเวลาละหมาดถัดไปในการแจ้งเตือนเดียว",
+  "settingsMorningBriefTime": "เวลาสรุป"
 }

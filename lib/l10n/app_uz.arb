@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Salomatlik",
   "packTopicCareerTravel": "Karyera va sayohat",
   "packTopicSocietyTech": "Jamiyat va texnologiya",
-  "packTopicFoodDrink": "Ovqat va ichimliklar"
+  "packTopicFoodDrink": "Ovqat va ichimliklar",
+  "notifBriefTitle": "Kuningiz",
+  "notifBriefTasks": "Bugungi vazifalar: {count}",
+  "notifBriefCards": "Takrorlash kartalari: {count}",
+  "notifBriefPrayer": "Keyingi namoz: {name} {time}",
+  "settingsMorningBrief": "Ertalabki xulosa",
+  "settingsMorningBriefHint": "Bugungi vazifalar, takrorlash kartalari va keyingi namoz bitta bildirishnomada",
+  "settingsMorningBriefTime": "Xulosa vaqti"
 }

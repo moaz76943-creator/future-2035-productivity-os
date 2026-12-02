@@ -144,6 +144,16 @@ extension FlashcardsStudy on FlashcardsRepository {
     );
   }
 
+  /// Cards across all decks that will be due at [at] (new cards excluded).
+  Future<int> countDueAt(DateTime at) async {
+    final c = _db.flashcards;
+    final due = c.id.count();
+    final q = _db.selectOnly(c).join([innerJoin(_db.decks, _db.decks.id.equalsExp(c.deckId))])
+      ..addColumns([due])
+      ..where(c.deletedAt.isNull() & _db.decks.deletedAt.isNull() & _isDue(c, at.toUtc()));
+    return (await q.getSingle()).read(due) ?? 0;
+  }
+
   /// Due cards across all decks (excluding new cards).
   Stream<int> watchTotalDue() {
     final now = _clock.nowUtc();

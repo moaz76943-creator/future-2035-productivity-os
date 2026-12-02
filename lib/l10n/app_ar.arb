@@ -1443,5 +1443,12 @@
   "packTopicHealth": "الصحة",
   "packTopicCareerTravel": "المهنة والسفر",
   "packTopicSocietyTech": "المجتمع والتقنية",
-  "packTopicFoodDrink": "الطعام والشراب"
+  "packTopicFoodDrink": "الطعام والشراب",
+  "notifBriefTitle": "يومك",
+  "notifBriefTasks": "مهام اليوم: {count}",
+  "notifBriefCards": "بطاقات للمراجعة: {count}",
+  "notifBriefPrayer": "الصلاة القادمة: {name} {time}",
+  "settingsMorningBrief": "ملخص الصباح",
+  "settingsMorningBriefHint": "مهام اليوم والبطاقات المستحقة والصلاة القادمة في تنبيه واحد",
+  "settingsMorningBriefTime": "وقت الملخص"
 }

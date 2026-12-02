@@ -177,6 +177,33 @@ void main() {
     expect(n.payload, Routes.dailyRound);
   });
 
+  test('morning summary: off by default, chosen minute, tasks, cards, prayer', () {
+    PlannedNotification? brief(ReminderInputs i, {AppSettings s = const AppSettings()}) =>
+        plan(i, settings: s).where((n) => n.id == NotificationIds.morningBrief).firstOrNull;
+    final input = ReminderInputs(
+      morningBrief: MorningBriefInput(
+        tasks: 3,
+        cards: 12,
+        prayerName: 'Dhuhr',
+        prayerAt: DateTime(2026, 11, 17, 12, 5),
+      ),
+    );
+    expect(brief(input), isNull, reason: 'off by default');
+    const on = AppSettings(morningBriefOn: true);
+    final n = brief(input, s: on)!;
+    expect(n.at, DateTime(2026, 11, 17, 7));
+    expect(n.title, en.notifBriefTitle);
+    expect(n.body, 'Tasks today: 3 · Cards due: 12 · Next prayer: Dhuhr 12:05');
+    expect(n.payload, Routes.home);
+    const later = AppSettings(morningBriefOn: true, morningBriefMinute: 11 * 60);
+    expect(NotificationPlanner.morningBriefAt(now, later), DateTime(2026, 11, 16, 11));
+    final noPrayer = brief(
+      const ReminderInputs(morningBrief: MorningBriefInput(tasks: 0, cards: 0)),
+      s: on,
+    )!;
+    expect(noPrayer.body, 'Tasks today: 0 · Cards due: 0');
+  });
+
   test('review reminder fires on the first day cards are due by the reminder time', () {
     PlannedNotification? review(DateTime? due) =>
         plan(ReminderInputs(earliestReviewDue: due))

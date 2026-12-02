@@ -1443,5 +1443,12 @@
   "packTopicHealth": "건강",
   "packTopicCareerTravel": "진로와 여행",
   "packTopicSocietyTech": "사회와 기술",
-  "packTopicFoodDrink": "음식과 음료"
+  "packTopicFoodDrink": "음식과 음료",
+  "notifBriefTitle": "오늘 하루",
+  "notifBriefTasks": "오늘 할 일: {count}",
+  "notifBriefCards": "복습할 카드: {count}",
+  "notifBriefPrayer": "다음 예배: {name} {time}",
+  "settingsMorningBrief": "아침 요약",
+  "settingsMorningBriefHint": "오늘 할 일, 복습할 카드, 다음 예배 시간을 알림 하나로",
+  "settingsMorningBriefTime": "요약 시간"
 }

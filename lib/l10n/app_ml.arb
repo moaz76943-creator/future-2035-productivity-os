@@ -1443,5 +1443,12 @@
   "packTopicHealth": "ആരോഗ്യം",
   "packTopicCareerTravel": "തൊഴിലും യാത്രയും",
   "packTopicSocietyTech": "സമൂഹവും സാങ്കേതികവിദ്യയും",
-  "packTopicFoodDrink": "ഭക്ഷണവും പാനീയവും"
+  "packTopicFoodDrink": "ഭക്ഷണവും പാനീയവും",
+  "notifBriefTitle": "നിങ്ങളുടെ ദിവസം",
+  "notifBriefTasks": "ഇന്നത്തെ ജോലികൾ: {count}",
+  "notifBriefCards": "ആവർത്തിക്കേണ്ട കാർഡുകൾ: {count}",
+  "notifBriefPrayer": "അടുത്ത നമസ്കാരം: {name} {time}",
+  "settingsMorningBrief": "രാവിലത്തെ സംഗ്രഹം",
+  "settingsMorningBriefHint": "ഇന്നത്തെ ജോലികളും ആവർത്തിക്കേണ്ട കാർഡുകളും അടുത്ത നമസ്കാരവും ഒരു അറിയിപ്പിൽ",
+  "settingsMorningBriefTime": "സംഗ്രഹ സമയം"
 }

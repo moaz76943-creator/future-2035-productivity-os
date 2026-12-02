@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Эрүүл мэнд",
   "packTopicCareerTravel": "Карьер ба аялал",
   "packTopicSocietyTech": "Нийгэм ба технологи",
-  "packTopicFoodDrink": "Хоол ба ундаа"
+  "packTopicFoodDrink": "Хоол ба ундаа",
+  "notifBriefTitle": "Таны өдөр",
+  "notifBriefTasks": "Өнөөдрийн ажил: {count}",
+  "notifBriefCards": "Давтах карт: {count}",
+  "notifBriefPrayer": "Дараагийн мөргөл: {name} {time}",
+  "settingsMorningBrief": "Өглөөний тойм",
+  "settingsMorningBriefHint": "Өнөөдрийн ажил, давтах карт болон дараагийн мөргөлийг нэг мэдэгдлээр",
+  "settingsMorningBriefTime": "Тоймын цаг"
 }

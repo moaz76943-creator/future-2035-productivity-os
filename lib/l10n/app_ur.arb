@@ -1443,5 +1443,12 @@
   "packTopicHealth": "صحت",
   "packTopicCareerTravel": "کیریئر اور سفر",
   "packTopicSocietyTech": "معاشرہ اور ٹیکنالوجی",
-  "packTopicFoodDrink": "کھانا پینا"
+  "packTopicFoodDrink": "کھانا پینا",
+  "notifBriefTitle": "آپ کا دن",
+  "notifBriefTasks": "آج کے کام: {count}",
+  "notifBriefCards": "دہرانے کے کارڈ: {count}",
+  "notifBriefPrayer": "اگلی نماز: {name} {time}",
+  "settingsMorningBrief": "صبح کا خلاصہ",
+  "settingsMorningBriefHint": "آج کے کام، دہرانے کے کارڈ اور اگلی نماز ایک ہی اطلاع میں",
+  "settingsMorningBriefTime": "خلاصے کا وقت"
 }

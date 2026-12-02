@@ -1443,5 +1443,12 @@
   "packTopicHealth": "ఆరోగ్యం",
   "packTopicCareerTravel": "వృత్తి మరియు ప్రయాణం",
   "packTopicSocietyTech": "సమాజం మరియు సాంకేతికత",
-  "packTopicFoodDrink": "ఆహారం మరియు పానీయాలు"
+  "packTopicFoodDrink": "ఆహారం మరియు పానీయాలు",
+  "notifBriefTitle": "మీ రోజు",
+  "notifBriefTasks": "ఈ రోజు పనులు: {count}",
+  "notifBriefCards": "పునశ్చరణ కార్డులు: {count}",
+  "notifBriefPrayer": "తదుపరి నమాజ్: {name} {time}",
+  "settingsMorningBrief": "ఉదయపు సారాంశం",
+  "settingsMorningBriefHint": "ఈ రోజు పనులు, పునశ్చరణ కార్డులు, తదుపరి నమాజ్ ఒకే నోటిఫికేషన్‌లో",
+  "settingsMorningBriefTime": "సారాంశ సమయం"
 }

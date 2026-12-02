@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Здароўе",
   "packTopicCareerTravel": "Кар'ера і падарожжы",
   "packTopicSocietyTech": "Грамадства і тэхналогіі",
-  "packTopicFoodDrink": "Ежа і напоі"
+  "packTopicFoodDrink": "Ежа і напоі",
+  "notifBriefTitle": "Ваш дзень",
+  "notifBriefTasks": "Задачы на сёння: {count}",
+  "notifBriefCards": "Картак да паўтору: {count}",
+  "notifBriefPrayer": "Наступная малітва: {name} {time}",
+  "settingsMorningBrief": "Ранішняя зводка",
+  "settingsMorningBriefHint": "Задачы на сёння, карткі да паўтору і наступная малітва ў адным апавяшчэнні",
+  "settingsMorningBriefTime": "Час зводкі"
 }

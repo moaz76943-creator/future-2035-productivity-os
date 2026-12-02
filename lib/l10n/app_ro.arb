@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Sănătate",
   "packTopicCareerTravel": "Carieră și călătorii",
   "packTopicSocietyTech": "Societate și tehnologie",
-  "packTopicFoodDrink": "Mâncare și băutură"
+  "packTopicFoodDrink": "Mâncare și băutură",
+  "notifBriefTitle": "Ziua ta",
+  "notifBriefTasks": "Sarcini azi: {count}",
+  "notifBriefCards": "Cartonașe de repetat: {count}",
+  "notifBriefPrayer": "Următoarea rugăciune: {name} {time}",
+  "settingsMorningBrief": "Rezumatul dimineții",
+  "settingsMorningBriefHint": "Sarcinile de azi, cartonașele de repetat și următoarea rugăciune într-o singură notificare",
+  "settingsMorningBriefTime": "Ora rezumatului"
 }

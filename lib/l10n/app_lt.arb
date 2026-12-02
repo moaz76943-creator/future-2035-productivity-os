@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Sveikata",
   "packTopicCareerTravel": "Karjera ir kelionės",
   "packTopicSocietyTech": "Visuomenė ir technologijos",
-  "packTopicFoodDrink": "Maistas ir gėrimai"
+  "packTopicFoodDrink": "Maistas ir gėrimai",
+  "notifBriefTitle": "Jūsų diena",
+  "notifBriefTasks": "Šiandienos užduotys: {count}",
+  "notifBriefCards": "Kartotinos kortelės: {count}",
+  "notifBriefPrayer": "Kita malda: {name} {time}",
+  "settingsMorningBrief": "Rytinė suvestinė",
+  "settingsMorningBriefHint": "Šiandienos užduotys, kartotinos kortelės ir kita malda viename pranešime",
+  "settingsMorningBriefTime": "Suvestinės laikas"
 }

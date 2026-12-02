@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Kalusugan",
   "packTopicCareerTravel": "Karera at paglalakbay",
   "packTopicSocietyTech": "Lipunan at teknolohiya",
-  "packTopicFoodDrink": "Pagkain at inumin"
+  "packTopicFoodDrink": "Pagkain at inumin",
+  "notifBriefTitle": "Ang araw mo",
+  "notifBriefTasks": "Mga gawain ngayon: {count}",
+  "notifBriefCards": "Mga card na ire-review: {count}",
+  "notifBriefPrayer": "Susunod na dasal: {name} {time}",
+  "settingsMorningBrief": "Buod sa umaga",
+  "settingsMorningBriefHint": "Mga gawain ngayon, mga card na ire-review at ang susunod na dasal sa iisang abiso",
+  "settingsMorningBriefTime": "Oras ng buod"
 }

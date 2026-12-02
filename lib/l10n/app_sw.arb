@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Afya",
   "packTopicCareerTravel": "Kazi na safari",
   "packTopicSocietyTech": "Jamii na teknolojia",
-  "packTopicFoodDrink": "Chakula na vinywaji"
+  "packTopicFoodDrink": "Chakula na vinywaji",
+  "notifBriefTitle": "Siku yako",
+  "notifBriefTasks": "Kazi za leo: {count}",
+  "notifBriefCards": "Kadi za kurudia: {count}",
+  "notifBriefPrayer": "Swala inayofuata: {name} {time}",
+  "settingsMorningBrief": "Muhtasari wa asubuhi",
+  "settingsMorningBriefHint": "Kazi za leo, kadi za kurudia na swala inayofuata katika arifa moja",
+  "settingsMorningBriefTime": "Muda wa muhtasari"
 }

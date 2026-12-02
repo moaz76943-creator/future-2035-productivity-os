@@ -1443,5 +1443,12 @@
   "packTopicHealth": "স্বাস্থ্য",
   "packTopicCareerTravel": "পেশা ও ভ্রমণ",
   "packTopicSocietyTech": "সমাজ ও প্রযুক্তি",
-  "packTopicFoodDrink": "খাবার ও পানীয়"
+  "packTopicFoodDrink": "খাবার ও পানীয়",
+  "notifBriefTitle": "আপনার দিন",
+  "notifBriefTasks": "আজকের কাজ: {count}",
+  "notifBriefCards": "রিভিউয়ের কার্ড: {count}",
+  "notifBriefPrayer": "পরবর্তী নামাজ: {name} {time}",
+  "settingsMorningBrief": "সকালের সারসংক্ষেপ",
+  "settingsMorningBriefHint": "আজকের কাজ, রিভিউয়ের কার্ড ও পরবর্তী নামাজ একটি বিজ্ঞপ্তিতে",
+  "settingsMorningBriefTime": "সারসংক্ষেপের সময়"
 }

@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Առողջություն",
   "packTopicCareerTravel": "Կարիերա և ճանապարհորդություն",
   "packTopicSocietyTech": "Հասարակություն և տեխնոլոգիա",
-  "packTopicFoodDrink": "Սնունդ և ըմպելիքներ"
+  "packTopicFoodDrink": "Սնունդ և ըմպելիքներ",
+  "notifBriefTitle": "Ձեր օրը",
+  "notifBriefTasks": "Այսօրվա առաջադրանքներ՝ {count}",
+  "notifBriefCards": "Կրկնելու քարտեր՝ {count}",
+  "notifBriefPrayer": "Հաջորդ աղոթքը՝ {name} {time}",
+  "settingsMorningBrief": "Առավոտյան ամփոփում",
+  "settingsMorningBriefHint": "Այսօրվա առաջադրանքները, կրկնելու քարտերը և հաջորդ աղոթքը մեկ ծանուցման մեջ",
+  "settingsMorningBriefTime": "Ամփոփման ժամը"
 }
