@@ -38,6 +38,7 @@ class AppSettings {
     this.dailyRoundReminderOn = false,
     this.hijri = 'auto',
     this.dailyCardGoal = 20,
+    this.studyRestDay = true,
     this.focusDnd = false,
     this.accent = 'teal',
     this.flashTextPercent = 100,
@@ -120,6 +121,9 @@ class AppSettings {
   /// Cards to answer per day; 0 turns the goal off.
   final int dailyCardGoal;
 
+  /// Rest day: one missed day a week keeps the study streak (on by default).
+  final bool studyRestDay;
+
   /// Do Not Disturb while a focus (work) phase runs.
   final bool focusDnd;
   final PrayerSettings prayer;
@@ -193,6 +197,7 @@ class AppSettings {
     'dailyRoundReminderOn': dailyRoundReminderOn,
     'hijri': hijri,
     'dailyCardGoal': dailyCardGoal,
+    'studyRestDay': studyRestDay,
     'focusDnd': focusDnd,
     'prayer': prayer.toJson(),
     'accent': accent,
@@ -258,6 +263,7 @@ class AppSettings {
       dailyRoundReminderOn: read('dailyRoundReminderOn', d.dailyRoundReminderOn),
       hijri: read('hijri', d.hijri),
       dailyCardGoal: read('dailyCardGoal', d.dailyCardGoal).clamp(0, 1000),
+      studyRestDay: read('studyRestDay', d.studyRestDay),
       focusDnd: read('focusDnd', d.focusDnd),
       prayer: PrayerSettings.fromJson(j['prayer']),
       // Before the 2026 lagoon design the default was violet: move untouched installs over.
@@ -310,6 +316,7 @@ class AppSettings {
     bool? dailyRoundReminderOn,
     String? hijri,
     int? dailyCardGoal,
+    bool? studyRestDay,
     bool? focusDnd,
     PrayerSettings? prayer,
     String? accent,
@@ -357,6 +364,7 @@ class AppSettings {
     'dailyRoundReminderOn': ?dailyRoundReminderOn,
     'hijri': ?hijri,
     'dailyCardGoal': ?dailyCardGoal,
+    'studyRestDay': ?studyRestDay,
     'focusDnd': ?focusDnd,
     if (prayer != null) 'prayer': prayer.toJson(),
     'accent': ?accent,

@@ -39,7 +39,8 @@ extension FlashcardsActivity on FlashcardsRepository {
     await _db.writeValue(key, '${current + capped.inSeconds}');
   }
 
-  Future<TodayActivity> todayActivity() async {
+  /// [restDay]: one missed day a week keeps the streak (the user's setting).
+  Future<TodayActivity> todayActivity({bool restDay = true}) async {
     final local = _clock.now().toLocal();
     final today = StudyStreak.day(local);
     // A year back is plenty for the streak; only timestamps are read.
@@ -91,7 +92,7 @@ extension FlashcardsActivity on FlashcardsRepository {
     return TodayActivity(
       reviews: week[6],
       time: Duration(seconds: seconds),
-      streak: StudyStreak.current(days, today, shield: true),
+      streak: StudyStreak.current(days, today, shield: restDay),
       bestStreak: StudyStreak.best(days),
       week: week,
       weekFocusMinutes: focusSeconds ~/ 60,

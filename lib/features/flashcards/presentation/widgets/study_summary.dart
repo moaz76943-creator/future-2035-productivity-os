@@ -8,6 +8,7 @@ import '../../../../core/providers/core_providers.dart';
 import '../../../settings/application/settings_providers.dart';
 import '../../application/flashcards_providers.dart';
 import '../../data/flashcards_repository.dart';
+import 'daily_goal_chips.dart';
 import '../../../../core/design_system/components/luminous_glass_card.dart';
 import '../../../../core/design_system/components/app_sheet.dart';
 
@@ -115,8 +116,6 @@ Future<void> showStudyWeek(BuildContext context) => showAppSheet<void>(
 class _WeekSheet extends ConsumerWidget {
   const _WeekSheet();
 
-  static const goals = [0, 10, 20, 50, 100];
-
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = context.l10n;
@@ -124,7 +123,6 @@ class _WeekSheet extends ConsumerWidget {
     final a =
         ref.watch(todayActivityProvider).value ??
         const TodayActivity(reviews: 0, time: Duration.zero);
-    final goal = ref.watch(settingsProvider.select((s) => s.dailyCardGoal));
     final now = ref.watch(clockProvider).now().toLocal();
     final top = a.week.fold(1, (m, v) => v > m ? v : m);
     return Padding(
@@ -183,21 +181,7 @@ class _WeekSheet extends ConsumerWidget {
           const SizedBox(height: Space.md),
           Text(l10n.studyGoalTitle, style: context.text.titleSmall),
           const SizedBox(height: Space.xs),
-          Wrap(
-            spacing: Space.xs,
-            children: [
-              for (final g in goals)
-                LuminousChoiceChip(
-                  accentColor: ModuleHue.flashcards.a,
-                  key: Key('goal_$g'),
-                  label: Text(g == 0 ? l10n.studyGoalOff : '$g'),
-                  selected: goal == g,
-                  onSelected: (_) => ref
-                      .read(settingsProvider.notifier)
-                      .update((s) => s.copyWith(dailyCardGoal: g)),
-                ),
-            ],
-          ),
+          const DailyGoalChips(),
         ],
       ),
     );

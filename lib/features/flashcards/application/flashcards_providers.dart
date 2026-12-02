@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/database/app_database.dart';
 import '../../../core/providers/core_providers.dart';
+import '../../settings/application/settings_providers.dart';
 import '../data/flashcards_repository.dart';
 import '../domain/card_layout.dart';
 
@@ -48,7 +49,8 @@ final cardMediaProvider = StreamProvider.autoDispose.family<List<CardMediaRow>, 
 /// Today's study activity; refreshed whenever cards change (answers update them).
 final todayActivityProvider = FutureProvider.autoDispose<TodayActivity>((ref) async {
   await ref.watch(totalDueProvider.future);
-  return ref.read(flashcardsRepositoryProvider).todayActivity();
+  final restDay = ref.watch(settingsProvider.select((s) => s.studyRestDay));
+  return ref.read(flashcardsRepositoryProvider).todayActivity(restDay: restDay);
 });
 
 /// The deck last studied, only while it still has cards to review (else null),

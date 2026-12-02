@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/features/flashcards/domain/study_streak.dart';
 import 'package:future_os/features/habits/data/habits_repository.dart';
+import 'package:future_os/features/settings/data/settings_repository.dart';
 
 void main() {
   DateTime d(int day) => DateTime(2026, 3, day);
@@ -22,6 +23,12 @@ void main() {
       for (final i in [1, 2, 3, 6, 7]) d(i),
     };
     expect(StudyStreak.current(gap, d(7), shield: true), 2);
+  });
+
+  test('rest day setting is on by default and survives a save and load', () {
+    expect(const AppSettings().studyRestDay, isTrue);
+    final off = const AppSettings().copyWith(studyRestDay: false);
+    expect(AppSettings.fromJson(off.toJson()).studyRestDay, isFalse);
   });
 
   test('habit streak shield works the same way', () {

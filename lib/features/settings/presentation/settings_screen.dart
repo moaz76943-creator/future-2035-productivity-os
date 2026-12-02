@@ -22,6 +22,7 @@ import '../../prayer/presentation/prayer_sheet.dart';
 import '../../care/presentation/battery_sheet.dart';
 import '../../care/presentation/storage_sheet.dart';
 import '../../care/presentation/whats_new_sheet.dart';
+import '../../flashcards/presentation/widgets/daily_goal_chips.dart';
 import 'appearance_extras.dart';
 import 'dnd_tile.dart';
 import 'end_tone_sheet.dart';
@@ -34,6 +35,7 @@ import '../../../core/design_system/components/app_sheet.dart';
 part 'settings_screen/section.dart';
 part 'settings_screen/care_section.dart';
 part 'settings_screen/focus_section.dart';
+part 'settings_screen/study_section.dart';
 part 'settings_screen/data_section.dart';
 
 /// Localized label of a dashboard section id.
@@ -178,6 +180,8 @@ class SettingsScreen extends ConsumerWidget {
             ),
             // ---------------- Focus timer
             _FocusSection(settings: s, set: set),
+            // ---------------- Study goal and rest day
+            _StudySection(settings: s, set: set),
             // ---------------- Notifications
             _NotificationsSection(settings: s, set: set),
             // ---------------- Home sections
