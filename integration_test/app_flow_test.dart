@@ -94,7 +94,11 @@ void main() {
       );
       await wait(tester);
     }
-    // A saved session asks for an optional note next: skip it (its first button).
+    // A saved session asks for an optional note next (it can open a moment
+    // later on a slow emulator): skip it (its first button).
+    for (var i = 0; i < 50 && find.byType(AlertDialog).evaluate().isEmpty; i++) {
+      await tester.pump(const Duration(milliseconds: 100));
+    }
     if (find.byType(AlertDialog).evaluate().isNotEmpty) {
       await tester.tap(
         find
@@ -114,6 +118,15 @@ void main() {
     GoRouter router() => GoRouter.of(tester.element(find.byType(NavigationBar)));
     router().go(Routes.flashcards);
     await waitFor(tester, find.byKey(const Key('starterDecksEmpty')));
+    // Nothing modal may stay above the cards tab (a late dialog or sheet).
+    for (final t in [AlertDialog, BottomSheet]) {
+      if (find.byType(t).evaluate().isNotEmpty) {
+        Navigator.of(tester.element(find.byType(t).last)).pop();
+        await wait(tester);
+      }
+    }
+    await tester.ensureVisible(find.byKey(const Key('starterDecksEmpty')));
+    await wait(tester);
     await tester.tap(find.byKey(const Key('starterDecksEmpty')));
     await waitFor(tester, find.byKey(const Key('starterAdd_capitals')));
     await tester.tap(find.byKey(const Key('starterAdd_capitals')));
