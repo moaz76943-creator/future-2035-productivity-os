@@ -24,6 +24,21 @@ extension FlashcardsStudy on FlashcardsRepository {
     return row?.read(c.deckId);
   }
 
+  /// The non-deleted deck of the most recent real review, or null. Games never
+  /// write reviews, so this is where the user last studied.
+  Future<DeckRow?> lastStudiedDeck() async {
+    final r = _db.cardReviews;
+    final q = _db.select(_db.decks).join([
+      innerJoin(_db.flashcards, _db.flashcards.deckId.equalsExp(_db.decks.id)),
+      innerJoin(r, r.cardId.equalsExp(_db.flashcards.id)),
+    ])
+      ..where(_db.decks.deletedAt.isNull())
+      ..orderBy([OrderingTerm.desc(r.reviewedAt)])
+      ..limit(1);
+    final row = await q.getSingleOrNull();
+    return row?.readTable(_db.decks);
+  }
+
   Expression<bool> _isDue(Flashcards c, DateTime nowUtc) =>
       c.state.equals('new').not() &
       c.suspended.equals(false) &

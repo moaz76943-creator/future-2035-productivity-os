@@ -50,3 +50,13 @@ final todayActivityProvider = FutureProvider.autoDispose<TodayActivity>((ref) as
   await ref.watch(totalDueProvider.future);
   return ref.read(flashcardsRepositoryProvider).todayActivity();
 });
+
+/// The deck last studied, only while it still has cards to review (else null),
+/// for the one-tap "Resume" button. Refreshed whenever cards change.
+final resumeDeckProvider = FutureProvider.autoDispose<DeckRow?>((ref) async {
+  await ref.watch(totalDueProvider.future);
+  final repo = ref.read(flashcardsRepositoryProvider);
+  final deck = await repo.lastStudiedDeck();
+  if (deck == null) return null;
+  return (await repo.reviewQueue(deck.id)).isEmpty ? null : deck;
+});

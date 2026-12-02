@@ -28,6 +28,7 @@ import 'widgets/deck_form_sheet.dart';
 import '../data/flashcards_repository.dart';
 
 part 'decks_screen/deck_tiles.dart';
+part 'decks_screen/resume_button.dart';
 
 const _hue = ModuleHue.flashcards;
 
@@ -168,6 +169,7 @@ class DecksScreen extends ConsumerWidget {
             final grouped = groups.length > 1;
             return SliverMainAxisGroup(
               slivers: [
+                const SliverToBoxAdapter(child: _ResumeButton()),
                 const SliverToBoxAdapter(child: TodayStudyCard()),
                 const SliverToBoxAdapter(child: _DueBanner()),
                 const SliverToBoxAdapter(child: _DailyRoundCard()),

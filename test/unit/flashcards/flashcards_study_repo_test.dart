@@ -29,6 +29,19 @@ void main() {
     expect(await repo.reviewQueue(deck), hasLength(2));
   });
 
+  test('lastStudiedDeck is the deck of the latest real review', () async {
+    final d1 = await repo.createDeck('One', color: 1);
+    final d2 = await repo.createDeck('Two', color: 1);
+    final a = await repo.addCard(d1, 'a', '1');
+    final b = await repo.addCard(d2, 'b', '2');
+    expect(await repo.lastStudiedDeck(), isNull);
+    await repo.recordReview(a, ReviewRating.good);
+    expect((await repo.lastStudiedDeck())?.id, d1);
+    env.clock.advance(const Duration(minutes: 5));
+    await repo.recordReview(b, ReviewRating.good);
+    expect((await repo.lastStudiedDeck())?.id, d2);
+  });
+
   test('import skips duplicates (case/diacritics-insensitive) and counts invalid rows', () async {
     final deck = await repo.createDeck('D', color: 1);
     await repo.addCard(deck, 'Café', 'coffee');
