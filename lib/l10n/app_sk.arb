@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Výzva na čas",
   "gameLevelBronze": "Bronz",
   "gameLevelSilver": "Striebro",
-  "gameLevelGold": "Zlato"
+  "gameLevelGold": "Zlato",
+  "gameSentenceTitle": "Doplň vetu",
+  "gameNeedSentences": "Ak chceš hrať túto hru, pridaj aspoň 4 kartičky, ktorých príklad obsahuje dané slovo.",
+  "gameStatsTitle": "Hry",
+  "gameRoundsCount": "{count, plural, =1{1 kolo} other{{count} kôl}}",
+  "faqGamesQ": "Aké sú hry?",
+  "faqGamesA": "Šesť hier precvičuje sadu bez zásahu do plánu opakovania. Denné kolo mieša najťažšie kartičky zo všetkých sád. Medaily ukazujú najlepší výsledok: bronz 60 %, striebro 80 %, zlato 95 %."
 }

@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Zeitchallenge",
   "gameLevelBronze": "Bronzemedaille",
   "gameLevelSilver": "Silbermedaille",
-  "gameLevelGold": "Goldmedaille"
+  "gameLevelGold": "Goldmedaille",
+  "gameSentenceTitle": "Satz vervollständigen",
+  "gameNeedSentences": "Füge mindestens 4 Karten hinzu, deren Beispielsatz das Wort enthält, um dieses Spiel zu spielen.",
+  "gameStatsTitle": "Spiele",
+  "gameRoundsCount": "{count, plural, =1{1 Runde} other{{count} Runden}}",
+  "faqGamesQ": "Was sind die Spiele?",
+  "faqGamesA": "Sechs Spiele üben einen Stapel, ohne deinen Wiederholungsplan zu berühren. Die Tagesrunde mischt die schwersten Karten aller Stapel. Medaillen zeigen dein bestes Ergebnis: Bronze 60 %, Silber 80 %, Gold 95 %."
 }

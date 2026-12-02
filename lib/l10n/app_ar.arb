@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "تحدي الوقت",
   "gameLevelBronze": "برونزي",
   "gameLevelSilver": "فضي",
-  "gameLevelGold": "ذهبي"
+  "gameLevelGold": "ذهبي",
+  "gameSentenceTitle": "أكمل الجملة",
+  "gameNeedSentences": "أضف 4 بطاقات على الأقل يحتوي مثالها على الكلمة لتلعب هذه اللعبة.",
+  "gameStatsTitle": "ألعاب",
+  "gameRoundsCount": "{count, plural, =1{جولة واحدة} other{{count} جولات}}",
+  "faqGamesQ": "ما الألعاب؟",
+  "faqGamesA": "ست ألعاب تدرّبك على الرزمة دون أن تمس جدول مراجعتك. الجولة اليومية تجمع أصعب البطاقات من كل الرزم. الميداليات تعرض أفضل نتيجة: برونزية 60%، فضية 80%، ذهبية 95%."
 }

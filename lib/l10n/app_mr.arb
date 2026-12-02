@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "वेळेचे आव्हान",
   "gameLevelBronze": "कांस्य",
   "gameLevelSilver": "रौप्य",
-  "gameLevelGold": "सुवर्ण"
+  "gameLevelGold": "सुवर्ण",
+  "gameSentenceTitle": "वाक्य पूर्ण करा",
+  "gameNeedSentences": "हा खेळ खेळण्यासाठी उदाहरणात शब्द असलेली किमान 4 कार्डे जोडा.",
+  "gameStatsTitle": "खेळ",
+  "gameRoundsCount": "{count, plural, =1{1 फेरी} other{{count} फेऱ्या}}",
+  "faqGamesQ": "खेळ म्हणजे काय?",
+  "faqGamesA": "सहा खेळ तुमच्या उजळणी वेळापत्रकाला स्पर्श न करता डेकचा सराव करतात. दैनिक फेरी सर्व डेकमधील सर्वात कठीण कार्डे मिसळते. पदके तुमचा सर्वोत्तम स्कोअर दाखवतात: कांस्य 60%, रौप्य 80%, सुवर्ण 95%."
 }

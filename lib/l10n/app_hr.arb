@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Izazov na vrijeme",
   "gameLevelBronze": "Bronca",
   "gameLevelSilver": "Srebro",
-  "gameLevelGold": "Zlato"
+  "gameLevelGold": "Zlato",
+  "gameSentenceTitle": "Dovrši rečenicu",
+  "gameNeedSentences": "Dodaj barem 4 kartice čiji primjer sadrži riječ kako bi igrao ovu igru.",
+  "gameStatsTitle": "Igre",
+  "gameRoundsCount": "{count, plural, =1{1 runda} other{{count} rundi}}",
+  "faqGamesQ": "Što su igre?",
+  "faqGamesA": "Šest igara vježba špil bez diranja rasporeda ponavljanja. Dnevna runda miješa najteže kartice iz svih špilova. Medalje pokazuju najbolji rezultat: bronca 60 %, srebro 80 %, zlato 95 %."
 }

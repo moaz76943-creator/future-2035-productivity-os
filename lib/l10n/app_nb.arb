@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Tidsutfordring",
   "gameLevelBronze": "Bronse",
   "gameLevelSilver": "Sølv",
-  "gameLevelGold": "Gull"
+  "gameLevelGold": "Gull",
+  "gameSentenceTitle": "Fullfør setningen",
+  "gameNeedSentences": "Legg til minst 4 kort der eksempelet inneholder ordet for å spille dette spillet.",
+  "gameStatsTitle": "Spill",
+  "gameRoundsCount": "{count, plural, =1{1 runde} other{{count} runder}}",
+  "faqGamesQ": "Hva er spillene?",
+  "faqGamesA": "Seks spill trener en kortstokk uten å røre repetisjonsplanen din. Dagens runde blander de vanskeligste kortene fra alle stokker. Medaljer viser din beste poengsum: bronse 60 %, sølv 80 %, gull 95 %."
 }

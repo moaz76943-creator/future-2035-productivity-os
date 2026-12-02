@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "ਸਮੇਂ ਦੀ ਚੁਣੌਤੀ",
   "gameLevelBronze": "ਕਾਂਸੀ",
   "gameLevelSilver": "ਚਾਂਦੀ",
-  "gameLevelGold": "ਸੋਨਾ"
+  "gameLevelGold": "ਸੋਨਾ",
+  "gameSentenceTitle": "ਵਾਕ ਪੂਰਾ ਕਰੋ",
+  "gameNeedSentences": "ਇਹ ਖੇਡ ਖੇਡਣ ਲਈ ਘੱਟੋ-ਘੱਟ 4 ਕਾਰਡ ਜੋੜੋ, ਜਿਨ੍ਹਾਂ ਦੀ ਮਿਸਾਲ ਵਿੱਚ ਸ਼ਬਦ ਹੋਵੇ।",
+  "gameStatsTitle": "ਖੇਡਾਂ",
+  "gameRoundsCount": "{count, plural, =1{1 ਰਾਊਂਡ} other{{count} ਰਾਊਂਡ}}",
+  "faqGamesQ": "ਖੇਡਾਂ ਕੀ ਹਨ?",
+  "faqGamesA": "ਛੇ ਖੇਡਾਂ ਤੁਹਾਡੀ ਦੁਹਰਾਈ ਸਮਾਂ-ਸਾਰਣੀ ਨੂੰ ਛੂਹੇ ਬਿਨਾਂ ਡੈੱਕ ਦਾ ਅਭਿਆਸ ਕਰਾਉਂਦੀਆਂ ਹਨ। ਰੋਜ਼ਾਨਾ ਰਾਊਂਡ ਸਾਰੇ ਡੈੱਕਾਂ ਦੇ ਸਭ ਤੋਂ ਔਖੇ ਕਾਰਡ ਮਿਲਾਉਂਦਾ ਹੈ। ਮੈਡਲ ਤੁਹਾਡਾ ਸਭ ਤੋਂ ਵਧੀਆ ਸਕੋਰ ਦਿਖਾਉਂਦੇ ਹਨ: ਕਾਂਸੀ 60%, ਚਾਂਦੀ 80%, ਸੋਨਾ 95%।"
 }

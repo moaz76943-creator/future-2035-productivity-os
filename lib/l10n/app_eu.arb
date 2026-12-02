@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Denbora-erronka",
   "gameLevelBronze": "Brontzea",
   "gameLevelSilver": "Zilarra",
-  "gameLevelGold": "Urrea"
+  "gameLevelGold": "Urrea",
+  "gameSentenceTitle": "Osatu esaldia",
+  "gameNeedSentences": "Joko hau jolasteko, gehitu gutxienez 4 txartel, adibideak hitza dutenak.",
+  "gameStatsTitle": "Jokoak",
+  "gameRoundsCount": "{count, plural, =1{1 txanda} other{{count} txanda}}",
+  "faqGamesQ": "Zer dira jokoak?",
+  "faqGamesA": "Sei jokok sorta bat praktikatzen dute errepasoko egutegia ukitu gabe. Eguneko txandak sorta guztietako txartel zailenak nahasten ditu. Dominek zure punturik onena erakusten dute: brontzea 60%, zilarra 80%, urrea 95%."
 }

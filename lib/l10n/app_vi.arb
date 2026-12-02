@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Thử thách thời gian",
   "gameLevelBronze": "Đồng",
   "gameLevelSilver": "Bạc",
-  "gameLevelGold": "Vàng"
+  "gameLevelGold": "Vàng",
+  "gameSentenceTitle": "Hoàn thành câu",
+  "gameNeedSentences": "Để chơi trò này, hãy thêm ít nhất 4 thẻ có ví dụ chứa từ đó.",
+  "gameStatsTitle": "Trò chơi",
+  "gameRoundsCount": "{count, plural, =1{1 lượt} other{{count} lượt}}",
+  "faqGamesQ": "Các trò chơi là gì?",
+  "faqGamesA": "Sáu trò chơi giúp luyện một bộ thẻ mà không đụng đến lịch ôn tập của bạn. Lượt hằng ngày trộn các thẻ khó nhất từ mọi bộ. Huy chương cho thấy điểm cao nhất của bạn: đồng 60%, bạc 80%, vàng 95%."
 }

@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Desafío contra reloxo",
   "gameLevelBronze": "Bronce",
   "gameLevelSilver": "Prata",
-  "gameLevelGold": "Ouro"
+  "gameLevelGold": "Ouro",
+  "gameSentenceTitle": "Completa a frase",
+  "gameNeedSentences": "Engade polo menos 4 tarxetas cuxo exemplo conteña a palabra para xogar a este xogo.",
+  "gameStatsTitle": "Xogos",
+  "gameRoundsCount": "{count, plural, =1{1 rolda} other{{count} roldas}}",
+  "faqGamesQ": "Que son os xogos?",
+  "faqGamesA": "Seis xogos practican un mazo sen tocar o teu calendario de repaso. A rolda diaria mestura as tarxetas máis difíciles de todos os mazos. As medallas mostran a túa mellor puntuación: bronce 60 %, prata 80 %, ouro 95 %."
 }

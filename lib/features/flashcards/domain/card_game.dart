@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:intl/intl.dart' show Bidi;
 
 import '../../../core/database/app_database.dart';
+import 'sentence_rules.dart';
 import 'study.dart';
 import 'world_languages.dart';
 
@@ -11,7 +12,7 @@ import 'world_languages.dart';
 /// (the compiler lists every switch that needs it); the deck menu picks it up by itself.
 /// They only practise: no rating is stored,
 /// so they can never disturb the FSRS schedule of the normal review.
-enum GameKind { match, drill, type, listen, blitz }
+enum GameKind { match, drill, type, listen, blitz, sentence }
 
 GameKind? gameKindFromName(String? s) => GameKind.values.asNameMap()[s];
 
@@ -71,12 +72,17 @@ abstract final class GameRules {
   /// ordinary keyboard; the others take every playable card.
   static List<CardRow> forGame(GameKind kind, Iterable<CardRow> cards) {
     final ok = playable(cards);
-    return kind == GameKind.type
-        ? [
-            for (final c in ok)
-              if (typeReversed(c) != null) c,
-          ]
-        : ok;
+    return switch (kind) {
+      GameKind.type => [
+        for (final c in ok)
+          if (typeReversed(c) != null) c,
+      ],
+      GameKind.sentence => [
+        for (final c in ok)
+          if (SentenceRules.of(c) != null) c,
+      ],
+      _ => ok,
+    };
   }
 
   /// Characters that are impractical to type from a card (kanji and kana:

@@ -72,6 +72,15 @@ void main() {
     expect(tourEntries.length, 3);
   });
 
+  test('the games have their own answer, next to the flashcards one', () {
+    final ids = [for (final e in featureGuide) e.id];
+    expect(ids, contains('flashGames'));
+    final games = featureGuide.firstWhere((e) => e.id == 'flashGames');
+    expect(games.route, Routes.flashcards);
+    final l = lookupAppLocalizations(const Locale('en'));
+    expect(games.answer(l), allOf(contains('60%'), contains('80%'), contains('95%')));
+  });
+
   test('every entry is written in every language', () {
     for (final lang in AppLocales.all) {
       final l = lookupAppLocalizations(Locale(lang.locale.languageCode));

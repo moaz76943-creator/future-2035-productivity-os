@@ -13,6 +13,7 @@ import '../../../shared/widgets/module_scaffold.dart';
 import '../../../l10n/gen/app_localizations.dart';
 import '../application/flashcards_providers.dart';
 import '../data/flashcards_repository.dart';
+import 'deck_games_stats.dart';
 import '../../../core/design_system/components/luminous_glass_card.dart';
 
 const _hue = ModuleHue.flashcards;
@@ -55,6 +56,7 @@ class DeckStatsScreen extends ConsumerWidget {
             data: (d) => _Body(d: d),
           ),
         ),
+        SliverToBoxAdapter(child: DeckGamesStats(deckId: deckId)),
       ],
     );
   }

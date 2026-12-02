@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Provocare contra timp",
   "gameLevelBronze": "Bronz",
   "gameLevelSilver": "Argint",
-  "gameLevelGold": "Aur"
+  "gameLevelGold": "Aur",
+  "gameSentenceTitle": "Completează propoziția",
+  "gameNeedSentences": "Adaugă cel puțin 4 cartonașe al căror exemplu conține cuvântul pentru a juca acest joc.",
+  "gameStatsTitle": "Jocuri",
+  "gameRoundsCount": "{count, plural, =1{1 rundă} other{{count} runde}}",
+  "faqGamesQ": "Ce sunt jocurile?",
+  "faqGamesA": "Șase jocuri exersează un pachet fără să atingă programul tău de recapitulare. Runda zilnică amestecă cele mai grele cartonașe din toate pachetele. Medaliile arată cel mai bun scor: bronz 60%, argint 80%, aur 95%."
 }

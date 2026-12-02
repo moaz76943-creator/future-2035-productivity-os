@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Izziv na čas",
   "gameLevelBronze": "Bron",
   "gameLevelSilver": "Srebro",
-  "gameLevelGold": "Zlato"
+  "gameLevelGold": "Zlato",
+  "gameSentenceTitle": "Dopolni poved",
+  "gameNeedSentences": "Za igranje te igre dodaj vsaj 4 kartice, katerih primer vsebuje besedo.",
+  "gameStatsTitle": "Igre",
+  "gameRoundsCount": "{count, plural, =1{1 krog} other{{count} krogov}}",
+  "faqGamesQ": "Kaj so igre?",
+  "faqGamesA": "Šest iger vadi kupček, ne da bi se dotaknilo načrta ponavljanja. Dnevni krog meša najtežje kartice iz vseh kupčkov. Medalje kažejo najboljši rezultat: bron 60 %, srebro 80 %, zlato 95 %."
 }

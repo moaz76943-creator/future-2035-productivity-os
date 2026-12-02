@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Sfida a tempo",
   "gameLevelBronze": "Bronzo",
   "gameLevelSilver": "Argento",
-  "gameLevelGold": "Oro"
+  "gameLevelGold": "Oro",
+  "gameSentenceTitle": "Completa la frase",
+  "gameNeedSentences": "Aggiungi almeno 4 carte il cui esempio contiene la parola per giocare a questo gioco.",
+  "gameStatsTitle": "Giochi",
+  "gameRoundsCount": "{count, plural, =1{1 round} other{{count} round}}",
+  "faqGamesQ": "Cosa sono i giochi?",
+  "faqGamesA": "Sei giochi allenano un mazzo senza toccare il tuo piano di ripasso. Il round giornaliero mescola le carte più difficili di tutti i mazzi. Le medaglie mostrano il tuo punteggio migliore: bronzo 60%, argento 80%, oro 95%."
 }

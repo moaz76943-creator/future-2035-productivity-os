@@ -16,3 +16,6 @@ Behaviour:
 - [ ] Timed challenge ends at 0 and counts only answered cards; leaving the screen mid-round stops the timer and sound.
 - [ ] After a game, today's review queue and due counts are unchanged.
 - [ ] Daily round (Flashcards screen, under the due banner) draws from several decks.
+- [ ] Complete the sentence: deck whose cards have an Example containing the word; the blank (___) fills with the word after the answer and the sentence is read (voice installed) or shown as text. Arabic sentence runs right to left.
+- [ ] Deck statistics → Games: best score, medal colour and round count appear after one round.
+

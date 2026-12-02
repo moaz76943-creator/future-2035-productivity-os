@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Desafio cronometrado",
   "gameLevelBronze": "Medalha de bronze",
   "gameLevelSilver": "Medalha de prata",
-  "gameLevelGold": "Medalha de ouro"
+  "gameLevelGold": "Medalha de ouro",
+  "gameSentenceTitle": "Complete a frase",
+  "gameNeedSentences": "Adicione pelo menos 4 cartões cujo exemplo contenha a palavra para jogar este jogo.",
+  "gameStatsTitle": "Jogos",
+  "gameRoundsCount": "{count, plural, =1{1 rodada} other{{count} rodadas}}",
+  "faqGamesQ": "O que são os jogos?",
+  "faqGamesA": "Seis jogos praticam um baralho sem mexer no seu cronograma de revisão. A rodada diária mistura os cartões mais difíceis de todos os baralhos. As medalhas mostram sua melhor pontuação: bronze 60%, prata 80%, ouro 95%."
 }

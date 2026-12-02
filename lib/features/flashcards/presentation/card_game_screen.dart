@@ -19,6 +19,7 @@ import '../../settings/data/settings_repository.dart';
 import '../application/flashcards_providers.dart';
 import '../data/flashcards_repository.dart';
 import '../domain/card_game.dart';
+import '../domain/sentence_rules.dart';
 import '../domain/speech_language.dart';
 import '../domain/study.dart';
 import '../domain/world_languages.dart';
@@ -29,6 +30,7 @@ part 'card_game_screen/game_speaker.dart';
 part 'card_game_screen/game_summary.dart';
 part 'card_game_screen/game_tile.dart';
 part 'card_game_screen/match_board.dart';
+part 'card_game_screen/sentence_board.dart';
 part 'card_game_screen/type_board.dart';
 
 const _hue = ModuleHue.flashcards;
@@ -48,7 +50,7 @@ class CardGameScreen extends ConsumerStatefulWidget {
   ConsumerState<CardGameScreen> createState() => _CardGameScreenState();
 }
 
-enum _Blocked { none, needCards, notTypable, noVoice }
+enum _Blocked { none, needCards, notTypable, noVoice, needSentences }
 
 class _GameResult {
   const _GameResult(this.played, this.missed);
@@ -138,6 +140,7 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
         blocked = switch (widget.kind) {
           GameKind.type when anyPlayable => _Blocked.notTypable,
           GameKind.listen when anyPlayable => _Blocked.noVoice,
+          GameKind.sentence => _Blocked.needSentences,
           _ => _Blocked.needCards,
         };
       }
@@ -213,6 +216,7 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
           message: switch (_blocked) {
             _Blocked.notTypable => l10n.gameTypeUnsupported,
             _Blocked.noVoice => l10n.flashcardsTtsLanguageUnavailable,
+            _Blocked.needSentences => l10n.gameNeedSentences,
             _ => l10n.gameNeedCards,
           },
           actionLabel: l10n.actionBack,
@@ -260,6 +264,13 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
       onFinished: _finished,
       listenOnly: widget.kind == GameKind.listen,
       timeLimit: widget.kind == GameKind.blitz ? GameRules.blitzTime : null,
+    ),
+    GameKind.sentence => _SentenceBoard(
+      key: ValueKey('sentence-$_play'),
+      cards: cards,
+      speaker: speaker,
+      random: _random,
+      onFinished: _finished,
     ),
     GameKind.type => _TypeBoard(
       key: ValueKey('type-$_play'),

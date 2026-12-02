@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Tantangan waktu",
   "gameLevelBronze": "Perunggu",
   "gameLevelSilver": "Perak",
-  "gameLevelGold": "Emas"
+  "gameLevelGold": "Emas",
+  "gameSentenceTitle": "Lengkapi kalimat",
+  "gameNeedSentences": "Tambahkan minimal 4 kartu yang contohnya memuat kata tersebut untuk memainkan permainan ini.",
+  "gameStatsTitle": "Permainan",
+  "gameRoundsCount": "{count, plural, =1{1 babak} other{{count} babak}}",
+  "faqGamesQ": "Apa saja permainannya?",
+  "faqGamesA": "Enam permainan melatih satu dek tanpa mengubah jadwal ulasanmu. Babak harian mengacak kartu tersulit dari semua dek. Medali menunjukkan skor terbaikmu: perunggu 60%, perak 80%, emas 95%."
 }

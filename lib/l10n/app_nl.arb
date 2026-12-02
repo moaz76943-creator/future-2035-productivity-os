@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Tijdsuitdaging",
   "gameLevelBronze": "Brons",
   "gameLevelSilver": "Zilver",
-  "gameLevelGold": "Goud"
+  "gameLevelGold": "Goud",
+  "gameSentenceTitle": "Maak de zin af",
+  "gameNeedSentences": "Voeg minstens 4 kaarten toe waarvan het voorbeeld het woord bevat om dit spel te spelen.",
+  "gameStatsTitle": "Spelletjes",
+  "gameRoundsCount": "{count, plural, =1{1 ronde} other{{count} rondes}}",
+  "faqGamesQ": "Wat zijn de spellen?",
+  "faqGamesA": "Zes spellen oefenen een stapel zonder je herhaalschema aan te raken. De dagelijkse ronde mengt de moeilijkste kaarten van alle stapels. Medailles tonen je beste score: brons 60%, zilver 80%, goud 95%."
 }

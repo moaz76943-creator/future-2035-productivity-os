@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/core/speech/tts_service.dart';
 import 'package:future_os/features/flashcards/data/flashcards_repository.dart';
+import 'package:future_os/features/flashcards/domain/card_extras.dart';
 import 'package:future_os/features/flashcards/domain/card_game.dart';
 import 'package:future_os/features/flashcards/presentation/card_game_screen.dart';
 import 'package:future_os/l10n/gen/app_localizations.dart';
@@ -265,6 +266,83 @@ void gamesV2() {
       return (await repo.gameBest('daily', 'drill'), await repo.gameBest(a, 'drill'));
     });
     expect(best, (100, 0));
+    await closeEnv(tester, env);
+  });
+  for (final (tag, words) in [
+    (
+      'en',
+      {
+        'water': 'I drink water daily.',
+        'bread': 'We bake bread at home.',
+        'milk': 'She likes cold milk.',
+        'tea': 'He makes hot tea.',
+      },
+    ),
+    (
+      'ar',
+      {
+        'ماء': 'أشرب ماء كل يوم.',
+        'خبز': 'نصنع خبز في البيت.',
+        'حليب': 'هي تحب حليب بارد.',
+        'شاي': 'هو يصنع شاي ساخن.',
+      },
+    ),
+  ]) {
+    testWidgets('sentence game: complete the missing word, no review stored ($tag)', (tester) async {
+      final env = TestEnv();
+      late String deck;
+      await tester.runAsync(() async {
+        final repo = FlashcardsRepository(env.db, env.clock);
+        deck = await repo.createDeck('Sentences', color: 0xFF6C4CFF);
+        var n = 0;
+        for (final e in words.entries) {
+          await repo.addCard(
+            deck,
+            e.key,
+            'meaning${n++}',
+            extras: const CardExtras().copyWith(CardField.example, e.value),
+          );
+        }
+      });
+      await pumpScreen(
+        tester,
+        CardGameScreen(deckId: deck, kind: GameKind.sentence),
+        localeTag: tag,
+        env: env,
+      );
+      await settle(tester);
+      for (var i = 0; i < words.length; i++) {
+        final shown = tester.widget<Text>(find.byKey(const Key('sentenceText'))).data!;
+        expect(shown, contains('___'));
+        final word = words.entries.firstWhere((e) => shown == e.value.replaceFirst(e.key, '___')).key;
+        await tester.tap(find.text(word));
+        await tester.pump(const Duration(milliseconds: 100));
+        await tester.pump(const Duration(seconds: 3));
+      }
+      await settle(tester);
+      expect(find.byKey(const Key('gameRight')), findsOneWidget);
+      expect(find.byKey(const Key('gameDoneButton')), findsOneWidget);
+      final rows = await tester.runAsync(() => env.db.select(env.db.cardReviews).get());
+      expect(rows, isEmpty);
+      await closeEnv(tester, env);
+    });
+  }
+
+  testWidgets('sentence game: cards without a matching example give a clear message', (
+    tester,
+  ) async {
+    final env = TestEnv();
+    final deck = await _deck(tester, env, _pairs);
+    await pumpScreen(
+      tester,
+      CardGameScreen(deckId: deck, kind: GameKind.sentence),
+      localeTag: 'en',
+      env: env,
+    );
+    await settle(tester);
+    final l10n = AppLocalizations.of(tester.element(find.byType(CardGameScreen)));
+    expect(find.text(l10n.gameNeedSentences), findsOneWidget);
+    expect(find.byKey(const Key('sentenceText')), findsNothing);
     await closeEnv(tester, env);
   });
 }

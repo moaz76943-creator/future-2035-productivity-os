@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Changamoto ya muda",
   "gameLevelBronze": "Shaba",
   "gameLevelSilver": "Fedha",
-  "gameLevelGold": "Dhahabu"
+  "gameLevelGold": "Dhahabu",
+  "gameSentenceTitle": "Kamilisha sentensi",
+  "gameNeedSentences": "Ili kucheza mchezo huu, ongeza kadi angalau 4 ambazo mfano wake una neno.",
+  "gameStatsTitle": "Michezo",
+  "gameRoundsCount": "{count, plural, =1{raundi 1} other{raundi {count}}}",
+  "faqGamesQ": "Michezo ni nini?",
+  "faqGamesA": "Michezo sita hufanyisha mazoezi ya seti bila kugusa ratiba yako ya marudio. Raundi ya kila siku huchanganya kadi ngumu zaidi za seti zote. Medali huonyesha alama yako bora: shaba 60%, fedha 80%, dhahabu 95%."
 }

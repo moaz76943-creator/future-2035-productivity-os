@@ -9,6 +9,7 @@ extension FlashcardsGames on FlashcardsRepository {
   static const _daysKey = 'games.days';
   static const _missedKey = 'games.missed';
   static String _bestKey(String deckId, String kind) => 'games.best.$deckId.$kind';
+  static String _roundsKey(String deckId, String kind) => 'games.rounds.$deckId.$kind';
 
   static String _dayKey(DateTime local) =>
       '${local.year}-${local.month.toString().padLeft(2, '0')}-'
@@ -34,6 +35,10 @@ extension FlashcardsGames on FlashcardsRepository {
 
   Future<int> gameBest(String deckId, String kind) async =>
       int.tryParse(await _db.readValue(_bestKey(deckId, kind)) ?? '') ?? 0;
+
+  /// How many rounds of [kind] were finished in [deckId] (or 'daily').
+  Future<int> gameRounds(String deckId, String kind) async =>
+      int.tryParse(await _db.readValue(_roundsKey(deckId, kind)) ?? '') ?? 0;
 
   /// Active cards of every deck (not deleted, not suspended): the daily round's pool.
   Future<List<CardRow>> activeCardsAllDecks() async {
@@ -64,6 +69,11 @@ extension FlashcardsGames on FlashcardsRepository {
       ..removeAll(all.difference(wrong))
       ..addAll(wrong);
     await _db.writeValue(_missedKey, open.join(','));
+
+    await _db.writeValue(
+      _roundsKey(scope, kind),
+      '${await gameRounds(scope, kind) + 1}',
+    );
 
     final percent = all.isEmpty ? 0 : ((all.length - wrong.length) * 100 / all.length).round();
     final best = await gameBest(scope, kind);

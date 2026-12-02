@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Süreli meydan okuma",
   "gameLevelBronze": "Bronz",
   "gameLevelSilver": "Gümüş",
-  "gameLevelGold": "Altın"
+  "gameLevelGold": "Altın",
+  "gameSentenceTitle": "Cümleyi tamamla",
+  "gameNeedSentences": "Bu oyunu oynamak için örneğinde kelimenin geçtiği en az 4 kart ekle.",
+  "gameStatsTitle": "Oyunlar",
+  "gameRoundsCount": "{count, plural, =1{1 tur} other{{count} tur}}",
+  "faqGamesQ": "Oyunlar nedir?",
+  "faqGamesA": "Altı oyun, tekrar takvimine dokunmadan bir desteyi çalıştırır. Günlük tur tüm destelerin en zor kartlarını karıştırır. Madalyalar en iyi skorunu gösterir: bronz %60, gümüş %80, altın %95."
 }

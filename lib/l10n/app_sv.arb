@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Tidsutmaning",
   "gameLevelBronze": "Bronsmedalj",
   "gameLevelSilver": "Silvermedalj",
-  "gameLevelGold": "Guldmedalj"
+  "gameLevelGold": "Guldmedalj",
+  "gameSentenceTitle": "Fyll i meningen",
+  "gameNeedSentences": "Lägg till minst 4 kort vars exempel innehåller ordet för att spela det här spelet.",
+  "gameStatsTitle": "Spel",
+  "gameRoundsCount": "{count, plural, =1{1 runda} other{{count} rundor}}",
+  "faqGamesQ": "Vad är spelen?",
+  "faqGamesA": "Sex spel tränar en kortlek utan att röra ditt repetitionsschema. Dagens runda blandar de svåraste korten från alla kortlekar. Medaljer visar ditt bästa resultat: brons 60 %, silver 80 %, guld 95 %."
 }

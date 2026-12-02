@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Repte contrarellotge",
   "gameLevelBronze": "Medalla de bronze",
   "gameLevelSilver": "Medalla de plata",
-  "gameLevelGold": "Medalla d'or"
+  "gameLevelGold": "Medalla d'or",
+  "gameSentenceTitle": "Completa la frase",
+  "gameNeedSentences": "Afegeix almenys 4 targetes amb un exemple que contingui la paraula per jugar a aquest joc.",
+  "gameStatsTitle": "Jocs",
+  "gameRoundsCount": "{count, plural, =1{1 ronda} other{{count} rondes}}",
+  "faqGamesQ": "Què són els jocs?",
+  "faqGamesA": "Sis jocs practiquen una baralla sense tocar el teu calendari de repàs. La ronda diària barreja les targetes més difícils de totes les baralles. Les medalles mostren la teva millor puntuació: bronze 60%, plata 80%, or 95%."
 }

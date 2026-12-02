@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "ท้าทายเวลา",
   "gameLevelBronze": "ทองแดง",
   "gameLevelSilver": "เงิน",
-  "gameLevelGold": "ทอง"
+  "gameLevelGold": "ทอง",
+  "gameSentenceTitle": "เติมประโยคให้สมบูรณ์",
+  "gameNeedSentences": "หากต้องการเล่นเกมนี้ ให้เพิ่มการ์ดอย่างน้อย 4 ใบที่มีคำนี้อยู่ในประโยคตัวอย่าง",
+  "gameStatsTitle": "เกม",
+  "gameRoundsCount": "{count, plural, =1{1 รอบ} other{{count} รอบ}}",
+  "faqGamesQ": "เกมคืออะไร",
+  "faqGamesA": "เกมทั้งหกช่วยฝึกชุดการ์ดโดยไม่แตะต้องตารางทบทวนของคุณ รอบประจำวันจะรวมการ์ดที่ยากที่สุดจากทุกชุด เหรียญแสดงคะแนนที่ดีที่สุดของคุณ: ทองแดง 60% เงิน 80% ทอง 95%"
 }

@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "タイムチャレンジ",
   "gameLevelBronze": "ブロンズ",
   "gameLevelSilver": "シルバー",
-  "gameLevelGold": "ゴールド"
+  "gameLevelGold": "ゴールド",
+  "gameSentenceTitle": "文を完成させる",
+  "gameNeedSentences": "このゲームをするには、例文にその単語を含むカードを4枚以上追加してください。",
+  "gameStatsTitle": "ゲーム",
+  "gameRoundsCount": "{count, plural, =1{1ラウンド} other{{count} ラウンド}}",
+  "faqGamesQ": "ゲームとは?",
+  "faqGamesA": "6つのゲームで、復習スケジュールに影響を与えずにデッキを練習できます。毎日のラウンドは、すべてのデッキから最も難しいカードを集めます。メダルは最高スコアを示します。銅60%、銀80%、金95%。"
 }

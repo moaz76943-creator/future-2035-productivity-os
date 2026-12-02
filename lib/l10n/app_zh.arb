@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "限时挑战",
   "gameLevelBronze": "铜牌",
   "gameLevelSilver": "银牌",
-  "gameLevelGold": "金牌"
+  "gameLevelGold": "金牌",
+  "gameSentenceTitle": "补全句子",
+  "gameNeedSentences": "要玩这个游戏，请添加至少 4 张例句中包含该词的卡片。",
+  "gameStatsTitle": "游戏",
+  "gameRoundsCount": "{count, plural, =1{1 轮} other{{count} 轮}}",
+  "faqGamesQ": "游戏是什么？",
+  "faqGamesA": "六种游戏用来练习卡组，不会影响你的复习计划。每日一轮会混合所有卡组中最难的卡片。奖牌显示你的最高分：铜牌 60%，银牌 80%，金牌 95%。"
 }

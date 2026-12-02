@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Tydgebonde uitdaging",
   "gameLevelBronze": "Brons",
   "gameLevelSilver": "Silwer",
-  "gameLevelGold": "Goud"
+  "gameLevelGold": "Goud",
+  "gameSentenceTitle": "Voltooi die sin",
+  "gameNeedSentences": "Voeg minstens 4 kaartjies by waarvan die voorbeeldsin die woord bevat om hierdie speletjie te speel.",
+  "gameStatsTitle": "Speletjies",
+  "gameRoundsCount": "{count, plural, =1{1 ronde} other{{count} rondtes}}",
+  "faqGamesQ": "Wat is die speletjies?",
+  "faqGamesA": "Ses speletjies oefen 'n stel sonder om jou hersieningskedule te raak. Die Daaglikse ronde meng die moeilikste kaartjies van alle stelle. Medaljes wys jou beste telling: brons 60%, silwer 80%, goud 95%."
 }

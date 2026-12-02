@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Ajaga väljakutse",
   "gameLevelBronze": "Pronks",
   "gameLevelSilver": "Hõbe",
-  "gameLevelGold": "Kuld"
+  "gameLevelGold": "Kuld",
+  "gameSentenceTitle": "Täienda lause",
+  "gameNeedSentences": "Selle mängu mängimiseks lisa vähemalt 4 kaarti, mille näitelause sisaldab sõna.",
+  "gameStatsTitle": "Mängud",
+  "gameRoundsCount": "{count, plural, =1{1 voor} other{{count} vooru}}",
+  "faqGamesQ": "Mis mängud need on?",
+  "faqGamesA": "Kuus mängu harjutavad pakki, ilma et need puudutaksid sinu kordamisgraafikut. Päevane voor segab kõigi pakkide raskeimad kaardid. Medalid näitavad parimat tulemust: pronks 60%, hõbe 80%, kuld 95%."
 }

@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Desafío cronometrado",
   "gameLevelBronze": "Bronce",
   "gameLevelSilver": "Plata",
-  "gameLevelGold": "Oro"
+  "gameLevelGold": "Oro",
+  "gameSentenceTitle": "Completa la frase",
+  "gameNeedSentences": "Añade al menos 4 tarjetas cuyo ejemplo contenga la palabra para jugar a este juego.",
+  "gameStatsTitle": "Juegos",
+  "gameRoundsCount": "{count, plural, =1{1 ronda} other{{count} rondas}}",
+  "faqGamesQ": "¿Qué son los juegos?",
+  "faqGamesA": "Seis juegos practican un mazo sin tocar tu calendario de repaso. La ronda diaria mezcla las tarjetas más difíciles de todos los mazos. Las medallas muestran tu mejor puntuación: bronce 60 %, plata 80 %, oro 95 %."
 }

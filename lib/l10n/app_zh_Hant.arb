@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "限時挑戰",
   "gameLevelBronze": "銅牌",
   "gameLevelSilver": "銀牌",
-  "gameLevelGold": "金牌"
+  "gameLevelGold": "金牌",
+  "gameSentenceTitle": "補全句子",
+  "gameNeedSentences": "要玩這個遊戲，請新增至少 4 張例句中包含該詞的卡片。",
+  "gameStatsTitle": "遊戲",
+  "gameRoundsCount": "{count, plural, =1{1 輪} other{{count} 輪}}",
+  "faqGamesQ": "遊戲是什麼？",
+  "faqGamesA": "六種遊戲用來練習牌組，不會影響你的複習計畫。每日一輪會混合所有牌組中最難的卡片。獎牌顯示你的最高分：銅牌 60%，銀牌 80%，金牌 95%。"
 }

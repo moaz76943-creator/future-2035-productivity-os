@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Hamon na may oras",
   "gameLevelBronze": "Tanso",
   "gameLevelSilver": "Pilak",
-  "gameLevelGold": "Ginto"
+  "gameLevelGold": "Ginto",
+  "gameSentenceTitle": "Kumpletuhin ang pangungusap",
+  "gameNeedSentences": "Magdagdag ng hindi bababa sa 4 na card na may halimbawang naglalaman ng salita para makapaglaro nito.",
+  "gameStatsTitle": "Mga laro",
+  "gameRoundsCount": "{count, plural, =1{1 round} other{{count} round}}",
+  "faqGamesQ": "Ano ang mga laro?",
+  "faqGamesA": "Anim na laro ang nagsasanay ng deck nang hindi ginagalaw ang iskedyul ng pagrerepaso mo. Pinaghahalo ng Pang-araw-araw na round ang pinakamahihirap na card ng lahat ng deck. Ipinapakita ng mga medalya ang pinakamataas mong iskor: tanso 60%, pilak 80%, ginto 95%."
 }

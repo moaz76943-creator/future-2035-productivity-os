@@ -6803,5 +6803,34 @@
   "gameLevelGold": "Gold",
   "@gameLevelGold": {
     "description": "Game level name"
+  },
+  "gameSentenceTitle": "Complete the sentence",
+  "@gameSentenceTitle": {
+    "description": "Game name: complete the sentence"
+  },
+  "gameNeedSentences": "Add at least 4 cards whose example sentence contains the word to play this game.",
+  "@gameNeedSentences": {
+    "description": "Sentence game needs cards with an example containing the word"
+  },
+  "gameStatsTitle": "Games",
+  "@gameStatsTitle": {
+    "description": "Deck statistics section: games"
+  },
+  "gameRoundsCount": "{count, plural, =1{1 round} other{{count} rounds}}",
+  "@gameRoundsCount": {
+    "description": "Rounds of a game finished",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "faqGamesQ": "What are the games?",
+  "@faqGamesQ": {
+    "description": "FAQ question"
+  },
+  "faqGamesA": "Six games practise a deck without touching your review schedule. The Daily round mixes the hardest cards of all decks. Medals show your best score: bronze 60%, silver 80%, gold 95%.",
+  "@faqGamesA": {
+    "description": "FAQ answer"
   }
 }

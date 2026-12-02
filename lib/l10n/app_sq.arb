@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Sfidë me kohë",
   "gameLevelBronze": "Bronz",
   "gameLevelSilver": "Argjend",
-  "gameLevelGold": "Ar"
+  "gameLevelGold": "Ar",
+  "gameSentenceTitle": "Plotëso fjalinë",
+  "gameNeedSentences": "Për ta luajtur këtë lojë, shto të paktën 4 karta, shembulli i të cilave përmban fjalën.",
+  "gameStatsTitle": "Lojëra",
+  "gameRoundsCount": "{count, plural, =1{1 raund} other{{count} raunde}}",
+  "faqGamesQ": "Çfarë janë lojërat?",
+  "faqGamesA": "Gjashtë lojëra stërvitin një set pa prekur orarin tënd të përsëritjes. Raundi ditor përzien kartat më të vështira nga të gjitha setet. Medaljet tregojnë rezultatin tënd më të mirë: bronz 60%, argjend 80%, ar 95%."
 }

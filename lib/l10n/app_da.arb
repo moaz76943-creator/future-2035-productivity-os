@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Tidsudfordring",
   "gameLevelBronze": "Bronzemedalje",
   "gameLevelSilver": "Sølvmedalje",
-  "gameLevelGold": "Guldmedalje"
+  "gameLevelGold": "Guldmedalje",
+  "gameSentenceTitle": "Fuldfør sætningen",
+  "gameNeedSentences": "Tilføj mindst 4 kort, hvis eksempel indeholder ordet, for at spille dette spil.",
+  "gameStatsTitle": "Spil",
+  "gameRoundsCount": "{count, plural, =1{1 runde} other{{count} runder}}",
+  "faqGamesQ": "Hvad er spillene?",
+  "faqGamesA": "Seks spil træner et sæt uden at røre din genopfriskningsplan. Dagens runde blander de sværeste kort fra alle sæt. Medaljer viser din bedste score: bronze 60 %, sølv 80 %, guld 95 %."
 }

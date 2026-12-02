@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Wyzwanie na czas",
   "gameLevelBronze": "Brąz",
   "gameLevelSilver": "Srebro",
-  "gameLevelGold": "Złoto"
+  "gameLevelGold": "Złoto",
+  "gameSentenceTitle": "Uzupełnij zdanie",
+  "gameNeedSentences": "Aby zagrać w tę grę, dodaj co najmniej 4 fiszki, których przykład zawiera dane słowo.",
+  "gameStatsTitle": "Gry",
+  "gameRoundsCount": "{count, plural, =1{1 runda} other{{count} rund}}",
+  "faqGamesQ": "Czym są gry?",
+  "faqGamesA": "Sześć gier ćwiczy talię, nie ruszając harmonogramu powtórek. Runda dnia miesza najtrudniejsze fiszki ze wszystkich talii. Medale pokazują najlepszy wynik: brąz 60%, srebro 80%, złoto 95%."
 }

@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Vaxtlı çağırış",
   "gameLevelBronze": "Bürünc",
   "gameLevelSilver": "Gümüş",
-  "gameLevelGold": "Qızıl"
+  "gameLevelGold": "Qızıl",
+  "gameSentenceTitle": "Cümləni tamamla",
+  "gameNeedSentences": "Bu oyunu oynamaq üçün nümunə cümləsində sözü olan ən azı 4 kart əlavə edin.",
+  "gameStatsTitle": "Oyunlar",
+  "gameRoundsCount": "{count, plural, =1{1 raund} other{{count} raund}}",
+  "faqGamesQ": "Oyunlar nədir?",
+  "faqGamesA": "Altı oyun dəstə baxış cədvəlinizə toxunmadan məşq etdirir. Gündəlik raund bütün dəstlərin ən çətin kartlarını qarışdırır. Medallar ən yaxşı nəticəni göstərir: bürünc 60%, gümüş 80%, qızıl 95%."
 }

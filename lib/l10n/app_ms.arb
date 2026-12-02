@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Cabaran masa",
   "gameLevelBronze": "Gangsa",
   "gameLevelSilver": "Perak",
-  "gameLevelGold": "Emas"
+  "gameLevelGold": "Emas",
+  "gameSentenceTitle": "Lengkapkan ayat",
+  "gameNeedSentences": "Tambah sekurang-kurangnya 4 kad yang contohnya mengandungi perkataan itu untuk bermain permainan ini.",
+  "gameStatsTitle": "Permainan",
+  "gameRoundsCount": "{count, plural, =1{1 pusingan} other{{count} pusingan}}",
+  "faqGamesQ": "Apakah permainan itu?",
+  "faqGamesA": "Enam permainan melatih satu dek tanpa menyentuh jadual ulang kajimu. Pusingan harian mencampurkan kad paling sukar daripada semua dek. Pingat menunjukkan skor terbaikmu: gangsa 60%, perak 80%, emas 95%."
 }

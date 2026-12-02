@@ -52,3 +52,16 @@ custom fields per deck up to 12.
 - The review reminder fires once a day at the chosen time, only on days with cards due; it can be
   switched off in Settings.
 - Flashcard text size (Settings → Appearance) scales the review card only.
+
+## Games (never write FSRS or the review log)
+- Six games from the deck side panel: match pairs, quick drill, type the answer, listening, timed challenge and
+  **complete the sentence**. The daily round (Flashcards screen) mixes the hardest cards of all decks.
+- Sentence game (`domain/sentence_rules.dart`, `card_game_screen/sentence_board.dart`): takes the card's own
+  Example field and hides the front word (`___`). A card is used only when the example contains that word as a whole
+  word (case-insensitive); Chinese/Japanese/Thai accept the exact text only. Four choices: the word and three fronts of
+  other cards. Fewer than 4 such cards: a clear message. The full sentence is read after the answer when a voice exists.
+- Medals by best score: bronze 60%, silver 80%, gold 95% (colour only). Deck statistics list, per game played, the best
+  score, the medal and the number of finished rounds (`games.rounds.<deck>.<kind>` in the key-value store).
+- Help: "What are the games?" in the in-app guide.
+- Not built yet: daily-round reminder, CEFR/JLPT/HSK level filter, share cards/links for games.
+

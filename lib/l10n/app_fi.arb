@@ -1416,5 +1416,11 @@
   "gameBlitzTitle": "Aikahaaste",
   "gameLevelBronze": "Pronssi",
   "gameLevelSilver": "Hopea",
-  "gameLevelGold": "Kulta"
+  "gameLevelGold": "Kulta",
+  "gameSentenceTitle": "Täydennä lause",
+  "gameNeedSentences": "Lisää vähintään 4 korttia, joiden esimerkki sisältää sanan, jotta voit pelata tätä peliä.",
+  "gameStatsTitle": "Pelit",
+  "gameRoundsCount": "{count, plural, =1{1 kierros} other{{count} kierrosta}}",
+  "faqGamesQ": "Mitä pelit ovat?",
+  "faqGamesA": "Kuusi peliä harjoittaa pakkaa koskematta kertausaikatauluusi. Päivän kierros sekoittaa kaikkien pakkojen vaikeimmat kortit. Mitalit näyttävät parhaan tuloksesi: pronssi 60 %, hopea 80 %, kulta 95 %."
 }

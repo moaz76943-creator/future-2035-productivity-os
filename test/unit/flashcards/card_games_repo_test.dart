@@ -37,6 +37,17 @@ void main() {
     },
   );
 
+  test('rounds are counted per deck and game, without touching reviews', () async {
+    expect(await repo.gameRounds(deck, 'drill'), 0);
+    await repo.recordGame(deck, 'drill', played: ids, missed: const []);
+    await repo.recordGame(deck, 'drill', played: ids, missed: [ids[0]]);
+    await repo.recordGame(deck, 'match', played: ids, missed: const []);
+    expect(await repo.gameRounds(deck, 'drill'), 2);
+    expect(await repo.gameRounds(deck, 'match'), 1);
+    expect(await repo.gameRounds('daily', 'drill'), 0);
+    expect(await env.db.select(env.db.cardReviews).get(), isEmpty);
+  });
+
   test('missed game cards feed practice mistakes and the streak counts the game day', () async {
     await repo.recordGame(deck, 'match', played: ids, missed: [ids[3]]);
     final mistakes = await repo.practiceCards(deck, filter: PracticeFilter.mistakes);

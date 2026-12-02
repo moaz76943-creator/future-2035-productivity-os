@@ -11,6 +11,8 @@ it finds Flutter at a fixed path (`tool/flutter_env.sh`, never downloads) and pr
 | What games remember (best score, missed cards, streak day) | `data/flashcards_repository/games.dart` (key-value store, no schema change) |
 | Review (FSRS) screen | `presentation/review_screen/` (state / actions / views / flip_card) |
 | Scheduling maths | `domain/srs_scheduler.dart` |
+| Sentence game rules (hide the word, exceptions) | `flashcards/domain/sentence_rules.dart` |
+| Deck statistics: games section | `presentation/deck_games_stats.dart` (reads `gameBest` / `gameRounds`) |
 | Deck side panel entries | `presentation/deck_screen/deck_menu.dart` |
 
 ## Game variants (no new board needed)
