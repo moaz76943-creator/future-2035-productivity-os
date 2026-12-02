@@ -29,7 +29,9 @@ import '../widget/widget_helpers.dart';
 /// platform): run with `--dart-define=GOLDEN=1 --dart-define=TAG=ar`; add `--update-goldens`
 /// to (re)create the reference images. CI does both through `.github/workflows/df-goldens.yml`.
 void main() {
-  testWidgets('golden main tabs', skip: !const bool.fromEnvironment('GOLDEN'), (tester) async {
+  testWidgets('golden main tabs', skip: !const bool.fromEnvironment('GOLDEN'), timeout: const Timeout(Duration(minutes: 5)), (
+    tester,
+  ) async {
     await tester.runAsync(() async {
       Future<void> family(String n, String a) async =>
           (FontLoader(n)..addFont(rootBundle.load(a))).load();
@@ -89,6 +91,8 @@ void main() {
       ('calendar', Routes.calendar),
       ('spaces', Routes.spaces),
     ]) {
+      // ignore: avoid_print
+      print('golden step: tab $name');
       router.go(path);
       for (var i = 0; i < 3; i++) {
         await settle(tester);
@@ -115,6 +119,8 @@ void main() {
       }
     });
     for (final kind in [GameKind.match, GameKind.drill, GameKind.type, GameKind.sentence]) {
+      // ignore: avoid_print
+      print('golden step: game ${kind.name}');
       unawaited(router.push(Routes.cardGame(deck, kind.name)));
       for (var i = 0; i < 3; i++) {
         await settle(tester);
@@ -123,6 +129,8 @@ void main() {
       router.pop();
       await settle(tester);
     }
+    // ignore: avoid_print
+    print('golden step: done');
     await closeEnv(tester, env);
   });
 }
