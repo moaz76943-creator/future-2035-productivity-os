@@ -49,6 +49,26 @@ void main() {
     const tag = String.fromEnvironment('TAG', defaultValue: 'ar');
     final env = TestEnv();
     await tester.runAsync(() => env.db.writeValue('whatsNew.seen', '999'));
+    // The deck of the game screens is written BEFORE the app starts: writing while the
+    // app's live queries run under fake time could hang this test.
+    late String deck;
+    await tester.runAsync(() async {
+      final repo = FlashcardsRepository(env.db, env.clock);
+      deck = await repo.createDeck('Words', color: 0xFF6C4CFF);
+      for (final (w, m, ex) in [
+        ('water', 'ماء', 'I drink water every day.'),
+        ('bread', 'خبز', 'We bake bread at home.'),
+        ('milk', 'حليب', 'She likes cold milk.'),
+        ('tea', 'شاي', 'He makes hot tea.'),
+      ]) {
+        await repo.addCard(
+          deck,
+          w,
+          m,
+          extras: const CardExtras().copyWith(CardField.example, ex),
+        );
+      }
+    });
     tester.view.physicalSize = const Size(412, 915) * 2;
     tester.view.devicePixelRatio = 2;
     addTearDown(tester.view.reset);
@@ -98,26 +118,9 @@ void main() {
         await settle(tester);
       }
       await expectLater(find.byKey(key), matchesGoldenFile('goldens/$tag/$name.png'));
+      // ignore: avoid_print
+      print('golden step: tab $name saved');
     }
-    // The games of one deck (first screen of each), with a sentence on every card.
-    late String deck;
-    await tester.runAsync(() async {
-      final repo = FlashcardsRepository(env.db, env.clock);
-      deck = await repo.createDeck('Words', color: 0xFF6C4CFF);
-      for (final (w, m, ex) in [
-        ('water', 'ماء', 'I drink water every day.'),
-        ('bread', 'خبز', 'We bake bread at home.'),
-        ('milk', 'حليب', 'She likes cold milk.'),
-        ('tea', 'شاي', 'He makes hot tea.'),
-      ]) {
-        await repo.addCard(
-          deck,
-          w,
-          m,
-          extras: const CardExtras().copyWith(CardField.example, ex),
-        );
-      }
-    });
     for (final kind in [GameKind.match, GameKind.drill, GameKind.type, GameKind.sentence]) {
       // ignore: avoid_print
       print('golden step: game ${kind.name}');
