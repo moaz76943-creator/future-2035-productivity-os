@@ -4,6 +4,7 @@ import 'package:future_os/core/platform/incoming_file.dart';
 import 'package:future_os/core/providers/core_providers.dart';
 import 'package:future_os/features/flashcards/application/flashcards_providers.dart';
 import 'package:future_os/features/flashcards/application/incoming_deck.dart';
+import 'package:future_os/features/flashcards/data/flashcards_repository.dart';
 
 import '../../helpers.dart';
 
