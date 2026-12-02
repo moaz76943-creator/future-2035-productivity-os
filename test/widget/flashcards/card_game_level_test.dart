@@ -28,7 +28,6 @@ void main() {
     await pumpScreen(
       tester,
       CardGameScreen(deckId: deck, kind: GameKind.drill, level: 'B1'),
-      localeTag: 'en',
       env: env,
     );
     await settle(tester);
@@ -43,7 +42,6 @@ void main() {
     await pumpScreen(
       tester,
       CardGameScreen(deckId: deck, kind: GameKind.drill, level: 'A1'),
-      localeTag: 'en',
       env: env,
     );
     await settle(tester);

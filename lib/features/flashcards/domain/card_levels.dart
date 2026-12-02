@@ -22,7 +22,7 @@ abstract final class CardLevels {
   static List<String> present(Iterable<String> tagLists) {
     final found = {
       for (final t in tagLists)
-        if (of(t) case final l?) l,
+        ?of(t),
     };
     return [
       for (final l in order)

@@ -60,6 +60,6 @@ abstract final class SentenceRules {
   /// The playable sentences among [cards].
   static List<SentenceItem> items(Iterable<CardRow> cards) => [
     for (final c in cards)
-      if (of(c) case final s?) s,
+      ?of(c),
   ];
 }

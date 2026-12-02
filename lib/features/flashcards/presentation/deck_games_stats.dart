@@ -6,7 +6,6 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/luminous_glass_card.dart';
 import '../../../core/design_system/components/states.dart';
 import '../../../core/design_system/tokens.dart';
-import '../../../l10n/gen/app_localizations.dart';
 import '../application/flashcards_providers.dart';
 import '../data/flashcards_repository.dart';
 import '../domain/card_game.dart';

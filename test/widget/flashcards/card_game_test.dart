@@ -336,7 +336,6 @@ void gamesV2() {
     await pumpScreen(
       tester,
       CardGameScreen(deckId: deck, kind: GameKind.sentence),
-      localeTag: 'en',
       env: env,
     );
     await settle(tester);

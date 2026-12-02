@@ -172,7 +172,7 @@ class WordPack {
   /// so a word can be explained in the app language even when ids differ.
   Map<String, String> byArabic() => {
     for (final e in fallbackMeanings.entries)
-      if (items[e.key] case final word?) e.value: word,
+      e.value: ?items[e.key],
   };
 
   /// Available proficiency levels in canonical order with word counts.
