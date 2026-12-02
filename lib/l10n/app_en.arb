@@ -6931,5 +6931,9 @@
   "studyRestDay": "Rest day: keep my streak",
   "@studyRestDay": {
     "description": "Settings: switch, one missed study day a week keeps the streak"
+  },
+  "focusCardBreak": "Review cards after focus",
+  "@focusCardBreak": {
+    "description": "Focus screen: optional deck for a quick card review after a focus session"
   }
 }

@@ -196,6 +196,8 @@ class _FocusScreenState extends ConsumerState<FocusScreen> with WidgetsBindingOb
                 },
                 onUnlink: () => _ctrl.linkTask(null),
               ),
+              const SizedBox(height: Space.sm),
+              const _CardBreakTile(),
               const SizedBox(height: Space.md),
               // The plan sits under Start: the timer and its button stay above the fold.
               if ((fs.active?.mode ?? _mode) == FocusMode.pomodoro)
@@ -257,6 +259,7 @@ class _FocusScreenState extends ConsumerState<FocusScreen> with WidgetsBindingOb
     );
     if (note != null && note.isNotEmpty) await _ctrl.saveNote(f.id, note);
     _offerFlowBreak(f);
+    await _offerCardBreak();
   }
 
   /// Flow timer: no bell cut the session short, so the break follows the

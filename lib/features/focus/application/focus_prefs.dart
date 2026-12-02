@@ -12,6 +12,7 @@ class FocusPrefs {
     this.immersiveBlack = false,
     this.flipToFocus = false,
     this.immersiveScene = 'night',
+    this.cardDeckId = '',
   });
 
   /// Hide the ticking seconds: show whole minutes and the ring only.
@@ -26,16 +27,21 @@ class FocusPrefs {
   /// The photo behind the immersive clock (a nature sound's name).
   final String immersiveScene;
 
+  /// Deck offered for a quick card review after a focus session ('' = off).
+  final String cardDeckId;
+
   FocusPrefs copyWith({
     bool? calmPacing,
     bool? immersiveBlack,
     bool? flipToFocus,
     String? immersiveScene,
+    String? cardDeckId,
   }) => FocusPrefs(
     calmPacing: calmPacing ?? this.calmPacing,
     immersiveBlack: immersiveBlack ?? this.immersiveBlack,
     flipToFocus: flipToFocus ?? this.flipToFocus,
     immersiveScene: immersiveScene ?? this.immersiveScene,
+    cardDeckId: cardDeckId ?? this.cardDeckId,
   );
 
   Map<String, Object> toJson() => {
@@ -43,6 +49,7 @@ class FocusPrefs {
     'immersiveBlack': immersiveBlack,
     'flipToFocus': flipToFocus,
     'immersiveScene': immersiveScene,
+    'cardDeckId': cardDeckId,
   };
 
   static FocusPrefs fromJson(Map<String, Object?> j) => FocusPrefs(
@@ -50,6 +57,7 @@ class FocusPrefs {
     immersiveBlack: j['immersiveBlack'] == true,
     flipToFocus: j['flipToFocus'] == true,
     immersiveScene: j['immersiveScene'] is String ? j['immersiveScene']! as String : 'night',
+    cardDeckId: j['cardDeckId'] is String ? j['cardDeckId']! as String : '',
   );
 }
 
