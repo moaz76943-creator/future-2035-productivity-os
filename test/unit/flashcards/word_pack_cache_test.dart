@@ -1,0 +1,40 @@
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:future_os/features/flashcards/data/word_packs.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
+
+const _v1 = '{"names":{"a":"A","a.b":"B"},"items":{"a.b.x":"one"}}';
+const _v2 = '{"names":{"a":"A","a.b":"B"},"items":{"a.b.x":"two"}}';
+
+void main() {
+  late Directory dir;
+  setUp(() => dir = Directory.systemTemp.createTempSync('packs'));
+  tearDown(() => dir.deleteSync(recursive: true));
+
+  GithubWordPacks packs(http.Client c) => GithubWordPacks(client: c, storage: () async => dir);
+
+  test('the first download is saved and opens later without internet', () async {
+    final online = packs(MockClient((_) async => http.Response(_v1, 200)));
+    expect((await online.load('de')).items['a.b.x'], 'one');
+    expect(File('${dir.path}/word_packs/de.json').existsSync(), isTrue);
+
+    final offline = packs(MockClient((_) async => throw const SocketException('offline')));
+    expect((await offline.load('de')).items['a.b.x'], 'one');
+  });
+
+  test('a saved pack opens at once and is refreshed quietly', () async {
+    await packs(MockClient((_) async => http.Response(_v1, 200))).load('fr');
+    final fresh = packs(MockClient((_) async => http.Response(_v2, 200)));
+    expect((await fresh.load('fr')).items['a.b.x'], 'one');
+    await fresh.refresh('fr');
+    expect((await fresh.load('fr')).items['a.b.x'], 'two');
+    expect(File('${dir.path}/word_packs/fr.json').readAsStringSync(), _v2);
+  });
+
+  test('no saved copy and no internet still reports the error', () async {
+    final offline = packs(MockClient((_) async => http.Response('', 500)));
+    await expectLater(offline.load('es'), throwsA(isA<http.ClientException>()));
+  });
+}
