@@ -5,13 +5,23 @@ Any AI agent (any company): read `docs/AGENT_GUIDE.md` first; it makes your work
 Fast maintenance recipes: `docs/MAINTAIN.md` (use `bash tool/dev.sh`).
 Details: `docs/REPO_MAP.md` (where things are), `docs/ADR.md` (why), `docs/FLASHCARDS.md`.
 
+## Cloud session rules (permanent, never break them)
+
+1. The chat session is temporary and wiped each time. It has no Flutter or Dart: never look for,
+   download, install, build or assume them anywhere (including `/tmp`).
+2. Run no command that needs Flutter or Dart in the session, and do not list one as a verification
+   step. Run only light Python/Bash checks (`python3 tool/check_file_size.py`, `python3 tool/check_l10n.py`).
+3. Analyze, tests, `gen-l10n`, goldens and the APK build belong to GitHub Actions only
+   (`.github/workflows/`).
+4. Push ONE batch to `claude-dev`, then stop and ask the owner to confirm GitHub Actions passed before
+   starting the next batch. Never stack features or batches without a green CI.
+5. If CI fails the owner sends only the error line; fix exactly that, with no side changes.
+6. The final reply is always short: 4 lines, in Arabic.
+
 ## Before every commit
 
-```bash
-bash tool/check_all.sh          # analyze, file size, translations, licenses, tests
-```
-
-CI (`.github/workflows/`) runs the same checks plus the APK build and an emulator test.
+Light checks only (see the rules above); CI (`.github/workflows/`) runs analyze, tests, licenses,
+the APK build and an emulator test.
 Never push with a failing check. Never weaken or delete a test to make it pass: fix the code.
 
 ## Rules that the checks enforce
@@ -24,7 +34,7 @@ Never push with a failing check. Never weaken or delete a test to make it pass: 
    `lib/l10n/app_<code>.arb` each; target list `tool/data/language_order.txt`). Add texts only
    with `python3 tool/l10n_add_keys.py spec.json` (or `--pending` plus one batch through
    `python3 tool/l10n_lines.py missing` / `import-all`), then
-   `python3 tool/gen_languages.py && flutter gen-l10n && python3 tool/gen_l10n_custom.py`.
+   `python3 tool/gen_languages.py`; CI runs the Flutter generators (`gen-l10n` and the custom one).
    Never type a text directly in a widget. No Hebrew. Western digits (0-9) only.
    `tool/check_l10n.py` fails on missing, untranslated or unused texts and on a language
    missing anywhere else (plural rules, date data, fonts, Android strings). Bottom sheets use
@@ -37,8 +47,8 @@ Never push with a failing check. Never weaken or delete a test to make it pass: 
    there, never in the export or import alone. Column ids never change; labels may.
 5. **Database changes**: bump `schemaVersion` in `lib/core/database/app_database.dart`, add one
    `if (from < N)` step that only adds (never drops user data), add new tables to
-   `tablesAddedIn`, and extend `test/unit/database/migration_v2_test.dart`. Run
-   `dart run build_runner build` and commit the generated `.g.dart`.
+   `tablesAddedIn`, and extend `test/unit/database/migration_v2_test.dart`. The generated `.g.dart`
+   comes from CI's `build_runner` step, not from the session.
 6. **Every button does something** (`test/widget/inventory/`): no dead controls. At most 3-4
    main buttons per screen; the rest goes in a menu or sheet.
 7. **Licenses**: only packages and assets free for commercial use; run
@@ -79,4 +89,4 @@ Never push with a failing check. Never weaken or delete a test to make it pass: 
 
 - Work on the `claude-dev` branch (or a branch from it). The owner merges into `main`.
 - Never force-push, never rewrite history, never commit keystores, passwords or keys.
-- Format only the files you changed (`dart format <files>`), not whole folders.
+- Keep formatting to the files you changed; never reformat whole folders.
