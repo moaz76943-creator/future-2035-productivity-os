@@ -45,6 +45,13 @@ custom fields per deck up to 12.
 - Starter decks (`domain/starter_decks.dart`): everyday English words with Arabic meanings, world
   capitals and chemical elements, written for the app.
 
+### Word packs: fast open
+
+`GithubWordPacks.loadProgressive` shows the first level (A1/N5/HSK1...) as soon as the file is parsed (off the
+main thread), then swaps in the full pack; "add" stays off until the full pack is in. Each file is saved on the
+phone (`word_pack_store.dart`), reopens offline and refreshes quietly after 7 days. The file is still one
+download per language; splitting files per level on `content-packs` would make the first screen faster still.
+
 ## Daily study
 - The Today card shows time studied, cards answered against the daily goal (Off/10/20/50/100) and
   the streak: a day counts with at least one card review or one finished focus session

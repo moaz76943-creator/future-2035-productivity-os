@@ -18,6 +18,7 @@ import 'word_pack_topics.dart';
 
 part 'word_packs_sheet/packs_body.dart';
 part 'word_packs_sheet/packs_add.dart';
+part 'word_packs_sheet/packs_load.dart';
 
 final wordPackSourceProvider = Provider<WordPackSource>((_) => GithubWordPacks());
 
@@ -46,6 +47,9 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
   String? _level;
   LoadedPacks? _data;
   bool _failed = false;
+
+  /// True while only the first level is shown and the rest still loads.
+  bool _partial = false;
   int _loadId = 0;
   final _added = <String>{};
   String? _busy;
@@ -116,8 +120,13 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
       _level = null;
       _data = null;
       _failed = false;
+      _partial = false;
     });
     try {
+      if (source is ProgressiveWordPackSource) {
+        await _loadProgressive(source, tag, mineCode, id);
+        return;
+      }
       final data = await (
         source.load(packCode(tag)),
         source.load(mineCode),
@@ -125,7 +134,12 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
       ).wait;
       if (mounted && id == _loadId) setState(() => _data = data);
     } catch (_) {
-      if (mounted && id == _loadId) setState(() => _failed = true);
+      if (!mounted || id != _loadId) return;
+      // After the first level is shown a later failure keeps what is there.
+      setState(() {
+        _partial = false;
+        _failed = _data == null;
+      });
     }
   }
 
@@ -135,6 +149,7 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
     _level = null;
     _data = null;
     _failed = false;
+    _partial = false;
   });
 
   @override
@@ -184,6 +199,7 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
               ],
             ),
           ),
+          if (_partial) const LinearProgressIndicator(minHeight: 2),
           Expanded(
             child: ListView(
               padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.lg),
@@ -196,7 +212,7 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
             ),
           ),
           // The main button stays pinned under the list, always in reach.
-          if (plan != null && plan.branches.isNotEmpty) _addBar(l10n, plan),
+          if (plan != null && plan.branches.isNotEmpty && !_partial) _addBar(l10n, plan),
         ],
       ),
     );

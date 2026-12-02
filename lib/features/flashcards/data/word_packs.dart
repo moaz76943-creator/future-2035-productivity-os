@@ -1,6 +1,10 @@
+import 'dart:async';
 import 'dart:convert';
 
+import 'package:flutter/foundation.dart' show compute;
 import 'package:http/http.dart' as http;
+
+import 'word_pack_store.dart';
 
 /// Downloadable word lists by topic, one file per language, built by the helper
 /// agents on the repository's `content-packs` branch. Only the chosen language
@@ -15,7 +19,11 @@ class WordPack {
     this.levels = const {},
     this.fallbackMeanings = const {},
     this.branchOrder = const [],
+    this.isPartial = false,
   });
+
+  /// True while only the first proficiency level is loaded (the rest follows).
+  final bool isPartial;
 
   /// 'home' and 'home.kitchen' -> title.
   final Map<String, String> names;
@@ -194,6 +202,43 @@ class WordPack {
     return {for (final k in keys) k: raw[k]!};
   }
 
+  static String _branchOf(String key) {
+    final p = key.split('.');
+    return p.length >= 2 ? '${p[0]}.${p[1]}' : key;
+  }
+
+  /// Only the first level (A1 / N5 / HSK1 / ...), ready to show at once while
+  /// the rest is indexed. Returns this pack when it has a single level.
+  WordPack firstLevel() {
+    final counts = levelCounts();
+    if (counts.length < 2) return this;
+    final first = counts.keys.first;
+    final keep = {
+      for (final e in items.entries)
+        if (levels[e.key] == first) e.key: e.value,
+    };
+    final branches = {for (final k in keep.keys) _branchOf(k)};
+    return WordPack(
+      names: {
+        for (final e in names.entries)
+          if (!e.key.contains('.') || branches.contains(e.key)) e.key: e.value,
+      },
+      items: keep,
+      emoji: emoji,
+      scale: scale,
+      levels: {for (final k in keep.keys) k: first},
+      fallbackMeanings: {
+        for (final e in fallbackMeanings.entries)
+          if (keep.containsKey(e.key)) e.key: e.value,
+      },
+      branchOrder: [
+        for (final b in branchOrder)
+          if (branches.contains(b)) b,
+      ],
+      isPartial: true,
+    );
+  }
+
   /// Words of one branch: concept key -> word (optionally filtered by level).
   Map<String, String> branch(String key, {String? level}) => {
     for (final e in items.entries)
@@ -208,22 +253,94 @@ abstract interface class WordPackSource {
   Future<WordPack> load(String code);
 }
 
-class GithubWordPacks implements WordPackSource {
-  GithubWordPacks({http.Client? client}) : _client = client ?? http.Client();
+/// A source that can show the first level at once and finish the rest later.
+abstract interface class ProgressiveWordPackSource implements WordPackSource {
+  /// Emits the first-level pack (when the file has levels), then the full pack.
+  Stream<WordPack> loadProgressive(String code);
+}
+
+WordPack _parseInIsolate(({String body, String code}) a) => WordPack.parse(a.body, code: a.code);
+
+class GithubWordPacks implements ProgressiveWordPackSource {
+  GithubWordPacks({http.Client? client, WordPackStore? store})
+    : _client = client ?? http.Client(),
+      _store = store ?? FileWordPackStore();
 
   static const _base =
       'https://raw.githubusercontent.com/moaz76943-creator/future-2035-productivity-os/content-packs/packs';
+
+  /// A saved copy older than this is refreshed quietly in the background.
+  static const _stale = Duration(days: 7);
+
   final http.Client _client;
+  final WordPackStore _store;
   final _cache = <String, WordPack>{};
 
   @override
-  Future<WordPack> load(String code) async {
-    if (_cache[code] case final p?) return p;
-    final r = await _client
-        .get(Uri.parse('$_base/$code.json'))
-        .timeout(const Duration(seconds: 20));
-    if (r.statusCode == 404) return const WordPack(names: {}, items: {});
+  Future<WordPack> load(String code) => loadProgressive(code).last;
+
+  @override
+  Stream<WordPack> loadProgressive(String code) async* {
+    if (_cache[code] case final p?) {
+      yield p;
+      return;
+    }
+    final saved = await _readSaved(code);
+    if (saved != null) {
+      final full = await compute(_parseInIsolate, (body: saved.body, code: code));
+      if (full.items.isNotEmpty) {
+        _cache[code] = full;
+        if (DateTime.now().difference(saved.savedAt) > _stale) unawaited(_refresh(code));
+        yield full;
+        return;
+      }
+    }
+    final body = await _download(code);
+    if (body == null) {
+      yield const WordPack(names: {}, items: {});
+      return;
+    }
+    // Parsed off the main thread; the saved copy and the full pack are ready
+    // before the first level is handed out, so cancelling early loses nothing.
+    final full = await compute(_parseInIsolate, (body: body, code: code));
+    _cache[code] = full;
+    unawaited(_save(code, body));
+    final first = full.firstLevel();
+    if (!first.isPartial) {
+      yield full;
+      return;
+    }
+    yield first;
+    yield full;
+  }
+
+  Future<String?> _download(String code) async {
+    final r = await _client.get(Uri.parse('$_base/$code.json')).timeout(const Duration(seconds: 20));
+    if (r.statusCode == 404) return null;
     if (r.statusCode != 200) throw http.ClientException('HTTP ${r.statusCode}');
-    return _cache[code] = WordPack.parse(utf8.decode(r.bodyBytes), code: code);
+    return utf8.decode(r.bodyBytes);
+  }
+
+  Future<StoredPack?> _readSaved(String code) async {
+    try {
+      return await _store.read(code);
+    } catch (_) {
+      return null;
+    }
+  }
+
+  Future<void> _save(String code, String body) async {
+    try {
+      await _store.write(code, body);
+    } catch (_) {}
+  }
+
+  Future<void> _refresh(String code) async {
+    try {
+      final body = await _download(code);
+      if (body != null && WordPack.parse(body, code: code).items.isNotEmpty) {
+        await _save(code, body);
+      }
+    } catch (_) {}
   }
 }
