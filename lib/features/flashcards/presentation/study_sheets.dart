@@ -50,7 +50,7 @@ Future<void> showStudySheet(BuildContext context, DeckRow deck) => showAppSheet<
 );
 
 /// Speech languages of a deck plus shared speech preferences.
-Future<void> showSpeechSheet(BuildContext context, DeckRow deck) => shshowAppSheet<void>(
+Future<void> showSpeechSheet(BuildContext context, DeckRow deck) => showAppSheet<void>(
   context: context,
   isScrollControlled: true,
   showDragHandle: true,
