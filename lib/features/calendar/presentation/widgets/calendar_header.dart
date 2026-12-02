@@ -117,17 +117,26 @@ class CalendarHeader extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(width: Space.xs),
-                      FrostedPill(
-                        onTap: onToday,
-                        child: Text(
-                          l10n.calendarToday,
-                          maxLines: 1,
-                          style: context.text.labelLarge?.copyWith(
-                            color: onToday == null
-                                ? CalendarColors.ink.withValues(alpha: 0.62)
-                                : CalendarColors.ink,
-                            fontWeight: FontWeight.w700,
-                            letterSpacing: 0,
+                      // Capped width: a long "Today" translation at large text sizes
+                      // shrinks inside the pill instead of overflowing the bar.
+                      ConstrainedBox(
+                        constraints: const BoxConstraints(maxWidth: 112),
+                        child: FrostedPill(
+                          onTap: onToday,
+                          padding: const EdgeInsets.symmetric(horizontal: Space.sm),
+                          child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: Text(
+                              l10n.calendarToday,
+                              maxLines: 1,
+                              style: context.text.labelLarge?.copyWith(
+                                color: onToday == null
+                                    ? CalendarColors.ink.withValues(alpha: 0.62)
+                                    : CalendarColors.ink,
+                                fontWeight: FontWeight.w700,
+                                letterSpacing: 0,
+                              ),
+                            ),
                           ),
                         ),
                       ),
