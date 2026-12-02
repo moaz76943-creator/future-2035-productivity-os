@@ -1,7 +1,7 @@
 part of '../word_packs_sheet.dart';
 
 /// What the chosen language offers at the chosen level: topics, their branches
-/// (one deck each) and the word count.
+/// (each topic becomes a tag in the one deck) and the word count.
 class _PackPlan {
   const _PackPlan({
     required this.packs,
@@ -108,7 +108,7 @@ extension _PacksBody on _WordPacksSheetState {
         if (plan.branches.isEmpty)
           Text(l10n.wordPacksEmpty, style: muted)
         else
-          // The whole language (or chosen level): one deck per branch, grouped by topic.
+          // The whole language (or chosen level) is added as one deck; topics become tags.
           for (final t in plan.ready.entries)
             ListTile(
               key: Key('wordTopic_${t.key}'),
