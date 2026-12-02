@@ -27,7 +27,7 @@ sys.path.insert(0, os.path.dirname(HERE))
 import rules  # noqa: E402
 from router import NoModelAvailable, Router  # noqa: E402
 
-TARGET = 20  # words per branch
+FORBIDDEN = {'he', 'iw', 'syr'}
 RULES = ('Family-friendly app for children and adults that follows Islamic guidelines: no alcohol, pork, '
          'gambling, music or instruments, romance or dating, rude or vulgar words, words with a bad second '
          'meaning, violence or weapons, religious symbols of any faith, magic, horoscopes or revealing '
@@ -39,6 +39,21 @@ def load(path, default):
         return json.load(open(path, encoding='utf-8'))
     except (OSError, ValueError):
         return default
+
+TARGET = max(20, int(os.environ.get('DF_WORDS_PER_BRANCH') or load(os.path.join(HERE,'..','..','..','packs','expansion_config.json'),{}).get('target_per_branch',40)))
+
+def norm_pack(pack, code):
+    if not isinstance(pack, dict): return {'lang': code, 'names': {}, 'items': {}}
+    raw = pack.get('items')
+    if isinstance(raw, list):
+        it = {f"{str(e.get('main') or 'general').strip()}.{str(e.get('sub') or 'core').strip()}.{str(e.get('id') or f'i_{i}').strip()}": str(e.get('target') or '').strip() for i, e in enumerate(raw) if isinstance(e, dict) and str(e.get('target') or '').strip()}
+        pack = {'lang': code, 'names': pack.get('names') if isinstance(pack.get('names'), dict) else {}, 'items': it}
+    else:
+        pack.setdefault('lang', code)
+        pack['names'] = pack['names'] if isinstance(pack.get('names'), dict) else {}
+        pack['items'] = pack['items'] if isinstance(pack.get('items'), dict) else {}
+    pack.pop('pron', None)
+    return pack
 
 
 def save(path, data):
@@ -189,7 +204,7 @@ class Agent:
     # ---- 2. translations ------------------------------------------------------------
     def languages(self):
         langs = [x for x in load(os.path.join(self.src, 'lib', 'l10n', 'languages.json'), [])
-                 if not x.get('base') and x['code'] != 'en']
+                 if not x.get('base') and x['code'] != 'en' and x['code'].lower().split('-')[0] not in FORBIDDEN]
         mine = [x for i, x in enumerate(langs) if i % self.shards == self.shard]
         # Languages with the user's own lists go first (cheapest: review only).
         return sorted(mine, key=lambda x: (x['code'] not in self.seeds and x['code'] != 'ar', random.random()))
@@ -197,7 +212,7 @@ class Agent:
     def translate(self, lang, max_branches=4):
         code, name, script = lang['code'], lang['english'], lang.get('script', 'Latn')
         path = os.path.join(self.root, 'packs', f'{code}.json')
-        pack = load(path, {'lang': code, 'names': {}, 'items': {}})
+        pack = norm_pack(load(path, {'lang': code, 'names': {}, 'items': {}}), code)
         system = (f'You are a native {name} lexicographer. For each id give the word a native speaker '
                   f'naturally uses in everyday life for that English word in the sense of its note: not a '
                   f'literal or word-for-word translation, no explanation. Standard spelling in {script} '
@@ -205,9 +220,9 @@ class Agent:
                   f'(for example German der/die/das, French le/la). Verbs in dictionary form. ' + RULES +
                   ' If the usual word is rude, inappropriate or has a bad second meaning, give "". '
                   'Follow the conventions of this language (gender, articles, formality, regional '
-                  'standard) rather than English ones. For a non-Latin script also give a short '
-                  'pronunciation in Latin letters (pinyin with tones, romaji, standard romanization). '
-                  'Answer JSON {"id": {"word": "...", "pron": "..."}, ...} (pron "" for Latin scripts).')
+                  'standard) rather than English ones. Never include written pronunciation '
+                  'or romanization. '
+                  'Answer JSON {"id": {"word": "..."}, ...}.')
         review = (f'You are a native {name} reviewer. Flag ids whose {name} word is wrong, unnatural, a '
                   f'literal calque, a different sense than the note, misspelled, not in {script} script, '
                   f'or rude or inappropriate in any common meaning. {RULES}')
@@ -218,7 +233,6 @@ class Agent:
                 names[f'{cat}.{sub}'] = {'en': title, 'note': f'title of a vocabulary list under {c["en"]}'}
         jobs = [('names', {k: v for k, v in names.items() if k not in pack['names']})]
         seed = self.seeds.get(code, {})
-        pack.setdefault('pron', {})
         for key, words in self.concepts.items():
             if not self.in_tree(key):
                 continue
@@ -259,7 +273,7 @@ class Agent:
             target.update(kept)
             for k in kept:
                 if todo.get(k, {}).get('seed') and todo[k]['seed'][0] == kept[k] and todo[k]['seed'][1]:
-                    pack['pron'][k] = todo[k]['seed'][1]
+                    pass
             save(path, pack)
             self.log(f'- {code} {key}: +{len(kept)} of {len(todo)} (critic dropped {len(draft) - len(kept)})')
         self.recheck(code, review, pack, path)
@@ -298,7 +312,7 @@ class Agent:
         emoji = {f'{cat}': c.get('emoji', '') for cat, c in self.catalog.items()}
         emoji.update({f'{k}.{cid}': w['emoji'] for k, ws in self.concepts.items() for cid, w in ws.items() if w.get('emoji')})
         save(os.path.join(self.root, 'packs', 'en.json'),
-             {'lang': 'en', 'names': names, 'items': items, 'emoji': emoji, 'pron': {k: v for k, v in pron.items() if v}})
+             {'lang': 'en', 'names': names, 'items': items, 'emoji': emoji})
 
     def run(self):
         try:

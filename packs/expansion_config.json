@@ -1,0 +1,8 @@
+{
+  "target_per_branch": 40,
+  "forbidden_langs": [
+    "he",
+    "iw",
+    "syr"
+  ]
+}
