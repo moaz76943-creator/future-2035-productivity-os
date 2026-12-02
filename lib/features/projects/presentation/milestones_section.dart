@@ -5,15 +5,14 @@ import '../../../app/localization/app_format.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/states.dart';
-import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../shared/widgets/dialogs.dart';
 import '../application/projects_providers.dart';
 import '../data/milestones_repository.dart';
 import 'projects_screen.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
 /// Project milestones: dated checkpoints that also appear on the calendar and
 /// count toward project progress.
 class MilestonesSection extends ConsumerWidget {

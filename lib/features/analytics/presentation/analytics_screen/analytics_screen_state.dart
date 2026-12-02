@@ -1,7 +1,5 @@
 part of '../analytics_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 class _AnalyticsScreenState extends ConsumerState<AnalyticsScreen> {
   AnalyticsRange _range = AnalyticsRange.week;
 
@@ -324,7 +322,10 @@ class _ProjectTimeCard extends StatelessWidget {
     final l10n = context.l10n;
     final fmt = context.fmt;
     if (slices.isEmpty) {
-      return LuminousGlassCard(accentColor: ModuleHue.focus.a,child: Text(l10n.analyticsNoFocus, style: context.text.bodyMedium));
+      return LuminousGlassCard(
+        accentColor: ModuleHue.focus.a,
+        child: Text(l10n.analyticsNoFocus, style: context.text.bodyMedium),
+      );
     }
     final maxS = slices.map((s) => s.seconds).fold<int>(0, math.max);
     final total = slices.fold<int>(0, (a, s) => a + s.seconds);

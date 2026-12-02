@@ -1,7 +1,5 @@
 part of '../event_editor_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 extension _EventEditorViews on _EventEditorScreenState {
   Widget _label(BuildContext context, String text) => Padding(
     padding: const EdgeInsets.only(bottom: Space.xs),

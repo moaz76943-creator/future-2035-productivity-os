@@ -6,7 +6,6 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/charts.dart';
 import '../../../core/design_system/components/indicators.dart';
 import '../../../core/design_system/components/states.dart';
-import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/time/clock.dart';
 import '../../../shared/widgets/async_value_view.dart';
@@ -14,8 +13,8 @@ import '../../../shared/widgets/module_scaffold.dart';
 import '../../../l10n/gen/app_localizations.dart';
 import '../application/flashcards_providers.dart';
 import '../data/flashcards_repository.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
 const _hue = ModuleHue.flashcards;
 
 final deckInsightsProvider = FutureProvider.autoDispose.family<DeckInsights, String>((

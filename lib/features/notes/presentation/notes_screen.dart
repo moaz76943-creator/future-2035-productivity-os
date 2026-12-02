@@ -10,7 +10,6 @@ import '../../../core/database/app_database.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/indicators.dart';
 import '../../../core/design_system/components/states.dart';
-import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../core/time/clock.dart';
@@ -22,6 +21,7 @@ import '../application/notes_providers.dart';
 import '../data/notes_repository.dart';
 import 'note_actions.dart';
 import 'notes_transfer_sheet.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'notes_screen/notes_screen_state.dart';
 part 'notes_screen/note_card.dart';

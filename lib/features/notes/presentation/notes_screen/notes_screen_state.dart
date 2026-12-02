@@ -1,7 +1,5 @@
 part of '../notes_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 class _NotesScreenState extends ConsumerState<NotesScreen> {
   NotesView _view = NotesView.all;
   String? _notebookId;

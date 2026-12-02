@@ -1,7 +1,5 @@
 part of '../analytics_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 class _HorizontalBar extends StatelessWidget {
   const _HorizontalBar({
     required this.label,
@@ -68,7 +66,10 @@ class _ProjectProgressCard extends StatelessWidget {
     final l10n = context.l10n;
     final fmt = context.fmt;
     if (projects.isEmpty) {
-      return LuminousGlassCard(accentColor: ModuleHue.focus.a,child: Text(l10n.analyticsNoProjects, style: context.text.bodyMedium));
+      return LuminousGlassCard(
+        accentColor: ModuleHue.focus.a,
+        child: Text(l10n.analyticsNoProjects, style: context.text.bodyMedium),
+      );
     }
     final sorted = [...projects]..sort((a, b) => b.ratio.compareTo(a.ratio));
     return LuminousGlassCard(

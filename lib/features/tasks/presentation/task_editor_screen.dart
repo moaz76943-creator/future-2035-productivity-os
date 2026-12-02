@@ -8,7 +8,6 @@ import '../../../app/routing/routes.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/indicators.dart';
-import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/time/clock.dart';
 import '../../../shared/widgets/dialogs.dart';
@@ -22,6 +21,7 @@ import '../application/tasks_providers.dart';
 import '../data/tasks_repository.dart';
 import 'widgets/task_tile.dart';
 import 'widgets/task_visuals.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'task_editor_screen/task_editor_screen_state.dart';
 part 'task_editor_screen/section.dart';

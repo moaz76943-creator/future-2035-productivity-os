@@ -9,7 +9,6 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/indicators.dart';
 import '../../../core/design_system/components/states.dart';
 import '../../../core/design_system/components/surfaces.dart';
-import '../../../core/design_system/components/luminous_glass_card.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../shared/widgets/async_value_view.dart';
 import '../../../shared/widgets/dialogs.dart';
@@ -17,6 +16,7 @@ import '../../../shared/widgets/module_scaffold.dart';
 import '../application/flashcards_providers.dart';
 import 'widgets/deck_form_sheet.dart';
 import '../data/flashcards_repository.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 const _hue = ModuleHue.flashcards;
 
@@ -122,8 +122,8 @@ class _DueBanner extends ConsumerWidget {
       padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.lg),
       child: total == 0
           ? LuminousGlassCard(
-                muted: true,
-                accentColor: Palette.emerald,
+              muted: true,
+              accentColor: Palette.emerald,
               child: Row(
                 children: [
                   const Icon(Icons.check_circle_rounded, color: Palette.emerald),
@@ -171,7 +171,7 @@ class _DeckTile extends ConsumerWidget {
     final color = Color(deck.color);
     final mature = stats == null || stats.total == 0 ? 0.0 : stats.mature / stats.total;
     return LuminousGlassCard(
-        accentColor: color,
+      accentColor: color,
       onTap: () => context.push(Routes.deck(deck.id)),
       padding: const EdgeInsetsDirectional.fromSTEB(Space.lg, Space.md, Space.md, Space.md),
       child: Row(

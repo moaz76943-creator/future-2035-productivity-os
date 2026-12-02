@@ -1,7 +1,6 @@
 import 'dart:async';
 
 import 'package:collection/collection.dart';
-import 'package:drift/drift.dart' show Value;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -24,6 +23,7 @@ import '../data/tasks_repository.dart';
 import 'tasks_transfer_sheet.dart';
 import 'widgets/task_tile.dart';
 import 'widgets/task_visuals.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'tasks_screen/tab_controller.dart';
 part 'tasks_screen/filter_sheet.dart';

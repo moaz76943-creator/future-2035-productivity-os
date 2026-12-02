@@ -26,6 +26,7 @@ import '../data/remote_assistant.dart';
 import '../domain/day_planner.dart';
 import '../domain/note_extractors.dart';
 import '../domain/workload.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'assistant_tools/plan_day_sheet.dart';
 part 'assistant_tools/make_cards_sheet.dart';

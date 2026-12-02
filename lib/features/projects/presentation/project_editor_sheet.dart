@@ -10,8 +10,8 @@ import '../../../shared/widgets/pickers.dart';
 import '../application/projects_providers.dart';
 import '../data/projects_repository.dart';
 import 'project_visuals.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
 /// Create (existing == null) or edit a project. Returns the project id.
 Future<String?> showProjectEditor(BuildContext context, {ProjectRow? existing}) =>
     showModalBottomSheet<String>(

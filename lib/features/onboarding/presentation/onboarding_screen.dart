@@ -10,8 +10,8 @@ import '../../../core/design_system/tokens.dart';
 import '../../settings/application/settings_providers.dart';
 import '../../settings/presentation/language_chips.dart';
 import '../../settings/presentation/language_options.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
 /// First-run introduction: welcome, privacy, language and reminders.
 /// Finishing (or skipping) stores `onboardingDone`; the router then
 /// redirects to Home.

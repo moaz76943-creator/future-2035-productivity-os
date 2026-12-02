@@ -1,7 +1,5 @@
 part of '../deck_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 extension _DeckCards on _DeckScreenState {
   List<Widget> _cardSlivers(DeckRow deck) {
     final l10n = context.l10n;
@@ -85,8 +83,8 @@ extension _DeckCards on _DeckScreenState {
                         Padding(
                           padding: const EdgeInsetsDirectional.only(end: Space.xs),
                           child: LuminousChoiceChip(
-                              key: Key('cardFilter_${f.name}'),
-                              accentColor: _hue.a,
+                            key: Key('cardFilter_${f.name}'),
+                            accentColor: _hue.a,
                             label: Text(switch (f) {
                               _CardFilter.all => l10n.filterAll,
                               _CardFilter.newCards => l10n.deckNewCards,
@@ -215,6 +213,8 @@ extension _DeckCards on _DeckScreenState {
                             : () => showCardForm(context, deckId: deck.id, initial: c),
                         onLongPress: toggle,
                         onDelete: () => _deleteCard(c),
+                        onSpeakFront: () => _speakRow(deck, c),
+                        onSpeakBack: () => _speakRow(deck, c, back: true),
                         onAction: (a) => _cardAction(c, a),
                       );
                     },

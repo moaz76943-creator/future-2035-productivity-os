@@ -1,7 +1,5 @@
 part of '../focus_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 class _FocusScreenState extends ConsumerState<FocusScreen> with WidgetsBindingObserver {
   Timer? _ticker;
   late final FlipToFocus _flip = FlipToFocus(ref);

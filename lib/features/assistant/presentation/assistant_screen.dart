@@ -13,8 +13,8 @@ import '../application/assistant_providers.dart';
 import '../data/remote_assistant.dart';
 import 'assistant_tools.dart';
 import 'provider_settings_sheet.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
 /// Optional productivity assistant. Every tool in the on-device section is
 /// deterministic and local; the AI provider section only works after the
 /// user configures their own provider and confirms each request.
