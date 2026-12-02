@@ -1,0 +1,1 @@
+- 12-02 08:13 task lib/features/dashboard/presentation/dashboard_screen/stats.dart: patch did not apply: error: patch failed: lib/features/dashb; Top padding uses Space.xs which provides minimal breathing room above greeting
