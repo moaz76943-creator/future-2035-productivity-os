@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "O'yinlar",
   "gameRoundsCount": "{count, plural, =1{1 raund} other{{count} raund}}",
   "faqGamesQ": "O‘yinlar nima?",
-  "faqGamesA": "Oltita o‘yin takrorlash jadvalingizga tegmasdan to‘plamni mashq qildiradi. Kunlik raund barcha to‘plamlardagi eng qiyin kartalarni aralashtiradi. Medallar eng yaxshi natijani ko‘rsatadi: bronza 60%, kumush 80%, oltin 95%."
+  "faqGamesA": "Oltita o‘yin takrorlash jadvalingizga tegmasdan to‘plamni mashq qildiradi. Kunlik raund barcha to‘plamlardagi eng qiyin kartalarni aralashtiradi. Medallar eng yaxshi natijani ko‘rsatadi: bronza 60%, kumush 80%, oltin 95%.",
+  "inviteFriendTitle": "Do‘stingizni taklif qiling",
+  "inviteFriendText": "Men Deep Focus’dan foydalanaman: sokin kartalar, fokus taymeri va rejalashtirgich. Hisob shart emas, ma’lumotlar telefoningizda qoladi. Bu yerdan oling:",
+  "gameShareChallenge": "\"{game}\" o‘yinida {total} tadan {right} tasini topdim. Meni yenga olasizmi?",
+  "notifDailyRoundTitle": "Kunlik raund tayyor",
+  "notifDailyRoundBody": "Qisqa o‘yin so‘zlaringizni yangi saqlaydi.",
+  "settingsDailyRoundReminder": "Kunlik raund eslatmasi",
+  "settingsDailyRoundReminderHint": "Kuniga bir marta, faqat 4 ta karta bilan o‘ynash mumkin bo‘lganda. Odatda o‘chirilgan."
 }

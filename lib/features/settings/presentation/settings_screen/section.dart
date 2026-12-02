@@ -197,6 +197,16 @@ class _NotificationsSection extends ConsumerWidget {
             currentMinute: s.reviewReminderMinute,
             onUse: (m) => set((c) => c.copyWith(reviewReminderMinute: m)),
           ),
+        SwitchListTile(
+          key: const Key('settings-round-reminder'),
+          secondary: const Icon(Icons.extension_outlined),
+          title: Text(l10n.settingsDailyRoundReminder),
+          subtitle: Text(l10n.settingsDailyRoundReminderHint),
+          value: s.dailyRoundReminderOn,
+          onChanged: s.notificationsEnabled
+              ? (v) => set((c) => c.copyWith(dailyRoundReminderOn: v))
+              : null,
+        ),
       ],
     );
   }

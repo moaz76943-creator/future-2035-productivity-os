@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "游戏",
   "gameRoundsCount": "{count, plural, =1{1 轮} other{{count} 轮}}",
   "faqGamesQ": "游戏是什么？",
-  "faqGamesA": "六种游戏用来练习卡组，不会影响你的复习计划。每日一轮会混合所有卡组中最难的卡片。奖牌显示你的最高分：铜牌 60%，银牌 80%，金牌 95%。"
+  "faqGamesA": "六种游戏用来练习卡组，不会影响你的复习计划。每日一轮会混合所有卡组中最难的卡片。奖牌显示你的最高分：铜牌 60%，银牌 80%，金牌 95%。",
+  "inviteFriendTitle": "邀请朋友",
+  "inviteFriendText": "我在用 Deep Focus：平静的单词卡、专注计时器和计划器。无需账号，数据只保存在手机上。在这里获取：",
+  "gameShareChallenge": "我在“{game}”中答对了 {right}/{total}，你能赢我吗？",
+  "notifDailyRoundTitle": "每日一轮已就绪",
+  "notifDailyRoundBody": "一个小游戏让你的单词保持新鲜。",
+  "settingsDailyRoundReminder": "每日一轮提醒",
+  "settingsDailyRoundReminderHint": "每天一次，仅当有 4 张卡片可玩时。默认关闭。"
 }

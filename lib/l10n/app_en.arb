@@ -6832,5 +6832,44 @@
   "faqGamesA": "Six games practise a deck without touching your review schedule. The Daily round mixes the hardest cards of all decks. Medals show your best score: bronze 60%, silver 80%, gold 95%.",
   "@faqGamesA": {
     "description": "FAQ answer"
+  },
+  "inviteFriendTitle": "Invite a friend",
+  "@inviteFriendTitle": {
+    "description": "Settings About: invite a friend (share sheet)"
+  },
+  "inviteFriendText": "I use Deep Focus: calm flashcards, a focus timer and a planner. No account, and your data stays on your phone. Get it here:",
+  "@inviteFriendText": {
+    "description": "Share text inviting a friend; the download link follows"
+  },
+  "gameShareChallenge": "I got {right} of {total} in \"{game}\". Can you beat me?",
+  "@gameShareChallenge": {
+    "description": "Share text after a game: score and challenge",
+    "placeholders": {
+      "right": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "game": {
+        "type": "String"
+      }
+    }
+  },
+  "notifDailyRoundTitle": "Daily round is ready",
+  "@notifDailyRoundTitle": {
+    "description": "Notification title: daily round"
+  },
+  "notifDailyRoundBody": "A short game keeps your words fresh.",
+  "@notifDailyRoundBody": {
+    "description": "Notification body: daily round"
+  },
+  "settingsDailyRoundReminder": "Daily round reminder",
+  "@settingsDailyRoundReminder": {
+    "description": "Settings: daily round reminder switch"
+  },
+  "settingsDailyRoundReminderHint": "Once a day, only when 4 cards can be played. Off by default.",
+  "@settingsDailyRoundReminderHint": {
+    "description": "Settings: daily round reminder hint"
   }
 }

@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Oyunlar",
   "gameRoundsCount": "{count, plural, =1{1 tur} other{{count} tur}}",
   "faqGamesQ": "Oyunlar nedir?",
-  "faqGamesA": "Altı oyun, tekrar takvimine dokunmadan bir desteyi çalıştırır. Günlük tur tüm destelerin en zor kartlarını karıştırır. Madalyalar en iyi skorunu gösterir: bronz %60, gümüş %80, altın %95."
+  "faqGamesA": "Altı oyun, tekrar takvimine dokunmadan bir desteyi çalıştırır. Günlük tur tüm destelerin en zor kartlarını karıştırır. Madalyalar en iyi skorunu gösterir: bronz %60, gümüş %80, altın %95.",
+  "inviteFriendTitle": "Arkadaşını davet et",
+  "inviteFriendText": "Deep Focus kullanıyorum: sakin çalışma kartları, odak zamanlayıcısı ve planlayıcı. Hesap gerekmez, verilerin telefonunda kalır. Buradan indir:",
+  "gameShareChallenge": "\"{game}\" oyununda {total} sorudan {right} doğru yaptım. Beni geçebilir misin?",
+  "notifDailyRoundTitle": "Günlük tur hazır",
+  "notifDailyRoundBody": "Kısa bir oyun kelimelerini taze tutar.",
+  "settingsDailyRoundReminder": "Günlük tur hatırlatıcısı",
+  "settingsDailyRoundReminderHint": "Günde bir kez, yalnızca 4 kart oynanabilir olduğunda. Varsayılan olarak kapalı."
 }

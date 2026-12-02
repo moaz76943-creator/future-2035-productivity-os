@@ -13,6 +13,8 @@ it finds Flutter at a fixed path (`tool/flutter_env.sh`, never downloads) and pr
 | Scheduling maths | `domain/srs_scheduler.dart` |
 | Sentence game rules (hide the word, exceptions) | `flashcards/domain/sentence_rules.dart` |
 | Deck statistics: games section | `presentation/deck_games_stats.dart` (reads `gameBest` / `gameRounds`) |
+| Daily round reminder | `notifications/domain/notification_plan.dart` (plan) + `application/reminder_sync.dart` (readiness) |
+| Share texts (invite, challenge, deck) | `shared/share_text.dart` + the call sites |
 | Deck side panel entries | `presentation/deck_screen/deck_menu.dart` |
 
 ## Game variants (no new board needed)

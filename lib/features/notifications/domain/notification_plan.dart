@@ -109,8 +109,12 @@ class ReminderInputs {
     this.habits = const [],
     this.earliestReviewDue,
     this.prayers = const [],
+    this.dailyRoundReady = false,
   });
   final List<PrayerReminderInput> prayers;
+
+  /// At least four playable cards exist (the daily round can be played).
+  final bool dailyRoundReady;
   final List<TaskReminderInput> tasks;
   final List<EventReminderInput> events;
   final List<HabitReminderInput> habits;
@@ -226,6 +230,25 @@ abstract final class NotificationPlanner {
             body: l10n.notifReviewBody,
             at: at,
             payload: Routes.flashcards,
+          ),
+        );
+      }
+    }
+
+    // Daily game round: the next occurrence only, and only while it can be
+    // played (four playable cards). Half an hour after the review time.
+    if (inputs.dailyRoundReady && settings.dailyRoundReminderOn) {
+      final minute = (settings.reviewReminderMinute + 30) % (24 * 60);
+      final at = _nextAt(localNow, minute);
+      if (!at.isAfter(horizonEnd) && !settings.inQuietHours(at)) {
+        once.add(
+          PlannedNotification(
+            id: NotificationIds.dailyRound,
+            channel: NotificationChannelKind.reminders,
+            title: l10n.notifDailyRoundTitle,
+            body: l10n.notifDailyRoundBody,
+            at: at,
+            payload: Routes.dailyRound,
           ),
         );
       }

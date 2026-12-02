@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Spil",
   "gameRoundsCount": "{count, plural, =1{1 runde} other{{count} runder}}",
   "faqGamesQ": "Hvad er spillene?",
-  "faqGamesA": "Seks spil træner et sæt uden at røre din genopfriskningsplan. Dagens runde blander de sværeste kort fra alle sæt. Medaljer viser din bedste score: bronze 60 %, sølv 80 %, guld 95 %."
+  "faqGamesA": "Seks spil træner et sæt uden at røre din genopfriskningsplan. Dagens runde blander de sværeste kort fra alle sæt. Medaljer viser din bedste score: bronze 60 %, sølv 80 %, guld 95 %.",
+  "inviteFriendTitle": "Inviter en ven",
+  "inviteFriendText": "Jeg bruger Deep Focus: rolige kort, en fokustimer og en planlægger. Ingen konto, og dine data bliver på telefonen. Hent den her:",
+  "gameShareChallenge": "Jeg fik {right} ud af {total} i \"{game}\". Kan du slå mig?",
+  "notifDailyRoundTitle": "Dagens runde er klar",
+  "notifDailyRoundBody": "Et kort spil holder dine ord friske.",
+  "settingsDailyRoundReminder": "Påmindelse om dagens runde",
+  "settingsDailyRoundReminderHint": "Én gang om dagen, kun når 4 kort kan spilles. Slået fra som standard."
 }

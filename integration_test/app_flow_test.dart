@@ -130,6 +130,20 @@ void main() {
       reason: 'the starter deck in the deck list',
     );
 
+    // Games: play the daily round (quick drill over the starter deck) to the end.
+    router().push(Routes.dailyRound);
+    await waitFor(tester, find.byKey(const Key('drillWord')), seconds: 30);
+    for (var i = 0; i < 40; i++) {
+      if (find.byKey(const Key('gameDoneButton')).evaluate().isNotEmpty) break;
+      if (find.byKey(const Key('drillOption_0')).evaluate().isNotEmpty) {
+        await tester.tap(find.byKey(const Key('drillOption_0')), warnIfMissed: false);
+      }
+      await wait(tester, 1.8);
+    }
+    expect(find.byKey(const Key('gameDoneButton')), findsOneWidget, reason: 'the round ends');
+    await tester.tap(find.byKey(const Key('gameDoneButton')));
+    await wait(tester);
+
     // Help: every answer is reachable; open one screen from it.
     router().push(Routes.help);
     await waitFor(tester, find.byKey(const Key('faq_myDay')));

@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Spēles",
   "gameRoundsCount": "{count, plural, =1{1 raunds} other{{count} raundi}}",
   "faqGamesQ": "Kas ir spēles?",
-  "faqGamesA": "Sešas spēles trenē kāršu komplektu, neskarot tavu atkārtošanas grafiku. Dienas raunds sajauc visu komplektu grūtākās kartītes. Medaļas rāda labāko rezultātu: bronza 60%, sudrabs 80%, zelts 95%."
+  "faqGamesA": "Sešas spēles trenē kāršu komplektu, neskarot tavu atkārtošanas grafiku. Dienas raunds sajauc visu komplektu grūtākās kartītes. Medaļas rāda labāko rezultātu: bronza 60%, sudrabs 80%, zelts 95%.",
+  "inviteFriendTitle": "Uzaicini draugu",
+  "inviteFriendText": "Es izmantoju Deep Focus: mierīgas mācību kartītes, koncentrēšanās taimeri un plānotāju. Bez konta, un dati paliek tālrunī. Lejupielādē šeit:",
+  "gameShareChallenge": "Spēlē \"{game}\" ieguvu {right} no {total}. Vai vari mani pārspēt?",
+  "notifDailyRoundTitle": "Dienas raunds ir gatavs",
+  "notifDailyRoundBody": "Īsa spēle uztur tavus vārdus svaigus.",
+  "settingsDailyRoundReminder": "Dienas raunda atgādinājums",
+  "settingsDailyRoundReminderHint": "Reizi dienā, tikai tad, kad var spēlēt ar 4 kartītēm. Pēc noklusējuma izslēgts."
 }

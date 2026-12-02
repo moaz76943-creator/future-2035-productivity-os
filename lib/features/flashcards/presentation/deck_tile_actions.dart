@@ -9,6 +9,7 @@ import '../../../app/routing/routes.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
+import '../../../shared/share_text.dart';
 import '../../../shared/widgets/dialogs.dart';
 import '../application/deck_order.dart';
 import '../application/flashcards_providers.dart';
@@ -47,6 +48,7 @@ Future<void> showDeckActions(BuildContext context, WidgetRef ref, DeckRow deck) 
             item('edit', Icons.edit_outlined, l10n.deckEdit),
             item('front', Icons.translate_rounded, l10n.speechFrontLanguage),
             item('back', Icons.translate_rounded, l10n.speechBackLanguage),
+            item('share', Icons.share_outlined, l10n.flashShareDeck),
             item('arrange', Icons.swap_vert_rounded, l10n.flashArrangeDecks),
             item('delete', Icons.delete_outline_rounded, l10n.flashcardsDeleteDeck, danger: true),
           ],
@@ -86,6 +88,13 @@ Future<void> showDeckActions(BuildContext context, WidgetRef ref, DeckRow deck) 
         front: front ? picked : deck.frontLang,
         back: front ? deck.backLang : picked,
       );
+    case 'share':
+      try {
+        final json = await repo.exportDeck(deck.id);
+        if (context.mounted) await shareText(context, json);
+      } on Object {
+        if (context.mounted) showMessage(context, l10n.errorGenericMessage);
+      }
     case 'arrange':
       final decks = ref.read(decksProvider).value ?? const <DeckRow>[];
       await showArrangeDecks(context, ref, decks);

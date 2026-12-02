@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Játékok",
   "gameRoundsCount": "{count, plural, =1{1 kör} other{{count} kör}}",
   "faqGamesQ": "Mik a játékok?",
-  "faqGamesA": "Hat játék gyakorolja a paklit anélkül, hogy az ismétlési ütemtervedhez nyúlna. A napi kör az összes pakli legnehezebb kártyáit keveri. Az érmek a legjobb eredményedet mutatják: bronz 60%, ezüst 80%, arany 95%."
+  "faqGamesA": "Hat játék gyakorolja a paklit anélkül, hogy az ismétlési ütemtervedhez nyúlna. A napi kör az összes pakli legnehezebb kártyáit keveri. Az érmek a legjobb eredményedet mutatják: bronz 60%, ezüst 80%, arany 95%.",
+  "inviteFriendTitle": "Hívj meg egy barátot",
+  "inviteFriendText": "A Deep Focust használom: nyugodt tanulókártyák, fókuszidőzítő és tervező. Fiók nélkül, az adataid a telefonodon maradnak. Innen töltheted le:",
+  "gameShareChallenge": "A(z) \"{game}\" játékban {total}-ból {right} jó lett. Le tudsz győzni?",
+  "notifDailyRoundTitle": "A napi kör készen áll",
+  "notifDailyRoundBody": "Egy rövid játék frissen tartja a szavaidat.",
+  "settingsDailyRoundReminder": "Napi kör emlékeztető",
+  "settingsDailyRoundReminderHint": "Naponta egyszer, csak ha 4 kártyával lehet játszani. Alapértelmezés szerint kikapcsolva."
 }

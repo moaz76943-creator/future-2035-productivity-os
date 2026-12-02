@@ -14,6 +14,7 @@ import '../../../core/design_system/tokens.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../core/speech/tts_service.dart';
 import '../../../l10n/gen/app_localizations.dart';
+import '../../../shared/share_text.dart';
 import '../../settings/application/settings_providers.dart';
 import '../../settings/data/settings_repository.dart';
 import '../application/flashcards_providers.dart';

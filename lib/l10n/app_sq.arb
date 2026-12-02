@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Lojëra",
   "gameRoundsCount": "{count, plural, =1{1 raund} other{{count} raunde}}",
   "faqGamesQ": "Çfarë janë lojërat?",
-  "faqGamesA": "Gjashtë lojëra stërvitin një set pa prekur orarin tënd të përsëritjes. Raundi ditor përzien kartat më të vështira nga të gjitha setet. Medaljet tregojnë rezultatin tënd më të mirë: bronz 60%, argjend 80%, ar 95%."
+  "faqGamesA": "Gjashtë lojëra stërvitin një set pa prekur orarin tënd të përsëritjes. Raundi ditor përzien kartat më të vështira nga të gjitha setet. Medaljet tregojnë rezultatin tënd më të mirë: bronz 60%, argjend 80%, ar 95%.",
+  "inviteFriendTitle": "Fto një mik",
+  "inviteFriendText": "Unë përdor Deep Focus: karta studimi të qeta, kohëmatës përqendrimi dhe planifikues. Pa llogari dhe të dhënat mbeten në telefon. Shkarkoje këtu:",
+  "gameShareChallenge": "Në \"{game}\" bëra {right} nga {total}. A mund të më mundësh?",
+  "notifDailyRoundTitle": "Raundi ditor është gati",
+  "notifDailyRoundBody": "Një lojë e shkurtër i mban fjalët e tua të freskëta.",
+  "settingsDailyRoundReminder": "Kujtesë për raundin ditor",
+  "settingsDailyRoundReminderHint": "Një herë në ditë, vetëm kur ka 4 karta për t'u luajtur. E çaktivizuar si parazgjedhje."
 }

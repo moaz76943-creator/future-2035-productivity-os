@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Spel",
   "gameRoundsCount": "{count, plural, =1{1 runda} other{{count} rundor}}",
   "faqGamesQ": "Vad är spelen?",
-  "faqGamesA": "Sex spel tränar en kortlek utan att röra ditt repetitionsschema. Dagens runda blandar de svåraste korten från alla kortlekar. Medaljer visar ditt bästa resultat: brons 60 %, silver 80 %, guld 95 %."
+  "faqGamesA": "Sex spel tränar en kortlek utan att röra ditt repetitionsschema. Dagens runda blandar de svåraste korten från alla kortlekar. Medaljer visar ditt bästa resultat: brons 60 %, silver 80 %, guld 95 %.",
+  "inviteFriendTitle": "Bjud in en vän",
+  "inviteFriendText": "Jag använder Deep Focus: lugna studiekort, fokustimer och planerare. Inget konto, och din data stannar på telefonen. Hämta den här:",
+  "gameShareChallenge": "Jag fick {right} av {total} i \"{game}\". Kan du slå mig?",
+  "notifDailyRoundTitle": "Dagens runda är klar",
+  "notifDailyRoundBody": "Ett kort spel håller dina ord fräscha.",
+  "settingsDailyRoundReminder": "Påminnelse om dagens runda",
+  "settingsDailyRoundReminderHint": "En gång om dagen, bara när 4 kort går att spela. Av som standard."
 }

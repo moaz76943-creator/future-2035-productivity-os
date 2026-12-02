@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Pelit",
   "gameRoundsCount": "{count, plural, =1{1 kierros} other{{count} kierrosta}}",
   "faqGamesQ": "Mitä pelit ovat?",
-  "faqGamesA": "Kuusi peliä harjoittaa pakkaa koskematta kertausaikatauluusi. Päivän kierros sekoittaa kaikkien pakkojen vaikeimmat kortit. Mitalit näyttävät parhaan tuloksesi: pronssi 60 %, hopea 80 %, kulta 95 %."
+  "faqGamesA": "Kuusi peliä harjoittaa pakkaa koskematta kertausaikatauluusi. Päivän kierros sekoittaa kaikkien pakkojen vaikeimmat kortit. Mitalit näyttävät parhaan tuloksesi: pronssi 60 %, hopea 80 %, kulta 95 %.",
+  "inviteFriendTitle": "Kutsu ystävä",
+  "inviteFriendText": "Käytän Deep Focusta: rauhallisia opintokortteja, keskittymisajastin ja suunnittelija. Ei tiliä, ja tietosi pysyvät puhelimessa. Lataa täältä:",
+  "gameShareChallenge": "Sain pelissä \"{game}\" {right}/{total}. Voitatko minut?",
+  "notifDailyRoundTitle": "Päivän kierros on valmis",
+  "notifDailyRoundBody": "Lyhyt peli pitää sanasi tuoreina.",
+  "settingsDailyRoundReminder": "Päivän kierroksen muistutus",
+  "settingsDailyRoundReminderHint": "Kerran päivässä, vain kun 4 korttia on pelattavissa. Oletuksena pois."
 }

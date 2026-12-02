@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Gry",
   "gameRoundsCount": "{count, plural, =1{1 runda} other{{count} rund}}",
   "faqGamesQ": "Czym są gry?",
-  "faqGamesA": "Sześć gier ćwiczy talię, nie ruszając harmonogramu powtórek. Runda dnia miesza najtrudniejsze fiszki ze wszystkich talii. Medale pokazują najlepszy wynik: brąz 60%, srebro 80%, złoto 95%."
+  "faqGamesA": "Sześć gier ćwiczy talię, nie ruszając harmonogramu powtórek. Runda dnia miesza najtrudniejsze fiszki ze wszystkich talii. Medale pokazują najlepszy wynik: brąz 60%, srebro 80%, złoto 95%.",
+  "inviteFriendTitle": "Zaproś znajomego",
+  "inviteFriendText": "Używam Deep Focus: spokojnych fiszek, timera skupienia i planera. Bez konta, a dane zostają w telefonie. Pobierz tutaj:",
+  "gameShareChallenge": "W \"{game}\" mam {right} z {total}. Pokonasz mnie?",
+  "notifDailyRoundTitle": "Runda dnia jest gotowa",
+  "notifDailyRoundBody": "Krótka gra utrzymuje słówka w formie.",
+  "settingsDailyRoundReminder": "Przypomnienie o rundzie dnia",
+  "settingsDailyRoundReminderHint": "Raz dziennie, tylko gdy można zagrać 4 fiszkami. Domyślnie wyłączone."
 }

@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Spelletjes",
   "gameRoundsCount": "{count, plural, =1{1 ronde} other{{count} rondes}}",
   "faqGamesQ": "Wat zijn de spellen?",
-  "faqGamesA": "Zes spellen oefenen een stapel zonder je herhaalschema aan te raken. De dagelijkse ronde mengt de moeilijkste kaarten van alle stapels. Medailles tonen je beste score: brons 60%, zilver 80%, goud 95%."
+  "faqGamesA": "Zes spellen oefenen een stapel zonder je herhaalschema aan te raken. De dagelijkse ronde mengt de moeilijkste kaarten van alle stapels. Medailles tonen je beste score: brons 60%, zilver 80%, goud 95%.",
+  "inviteFriendTitle": "Nodig een vriend uit",
+  "inviteFriendText": "Ik gebruik Deep Focus: rustige leerkaarten, een focustimer en een planner. Geen account en je gegevens blijven op je telefoon. Download het hier:",
+  "gameShareChallenge": "Ik had {right} van de {total} bij \"{game}\". Kun jij mij verslaan?",
+  "notifDailyRoundTitle": "De dagelijkse ronde staat klaar",
+  "notifDailyRoundBody": "Een kort spel houdt je woorden fris.",
+  "settingsDailyRoundReminder": "Herinnering voor de dagelijkse ronde",
+  "settingsDailyRoundReminderHint": "Eén keer per dag, alleen als er 4 kaarten speelbaar zijn. Standaard uit."
 }

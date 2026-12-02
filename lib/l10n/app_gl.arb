@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Xogos",
   "gameRoundsCount": "{count, plural, =1{1 rolda} other{{count} roldas}}",
   "faqGamesQ": "Que son os xogos?",
-  "faqGamesA": "Seis xogos practican un mazo sen tocar o teu calendario de repaso. A rolda diaria mestura as tarxetas máis difíciles de todos os mazos. As medallas mostran a túa mellor puntuación: bronce 60 %, prata 80 %, ouro 95 %."
+  "faqGamesA": "Seis xogos practican un mazo sen tocar o teu calendario de repaso. A rolda diaria mestura as tarxetas máis difíciles de todos os mazos. As medallas mostran a túa mellor puntuación: bronce 60 %, prata 80 %, ouro 95 %.",
+  "inviteFriendTitle": "Convida un amigo",
+  "inviteFriendText": "Uso Deep Focus: tarxetas de estudo tranquilas, temporizador de concentración e planificador. Sen conta e os teus datos quedan no móbil. Descárgao aquí:",
+  "gameShareChallenge": "Acertei {right} de {total} en \"{game}\". Podes gañarme?",
+  "notifDailyRoundTitle": "A rolda diaria está lista",
+  "notifDailyRoundBody": "Un xogo curto mantén frescas as túas palabras.",
+  "settingsDailyRoundReminder": "Recordatorio da rolda diaria",
+  "settingsDailyRoundReminderHint": "Unha vez ao día, só cando hai 4 tarxetas xogables. Desactivado por defecto."
 }

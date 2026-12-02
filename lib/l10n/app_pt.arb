@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Jogos",
   "gameRoundsCount": "{count, plural, =1{1 rodada} other{{count} rodadas}}",
   "faqGamesQ": "O que são os jogos?",
-  "faqGamesA": "Seis jogos praticam um baralho sem mexer no seu cronograma de revisão. A rodada diária mistura os cartões mais difíceis de todos os baralhos. As medalhas mostram sua melhor pontuação: bronze 60%, prata 80%, ouro 95%."
+  "faqGamesA": "Seis jogos praticam um baralho sem mexer no seu cronograma de revisão. A rodada diária mistura os cartões mais difíceis de todos os baralhos. As medalhas mostram sua melhor pontuação: bronze 60%, prata 80%, ouro 95%.",
+  "inviteFriendTitle": "Convide um amigo",
+  "inviteFriendText": "Eu uso o Deep Focus: cartões de estudo tranquilos, temporizador de foco e planejador. Sem conta e seus dados ficam no celular. Baixe aqui:",
+  "gameShareChallenge": "Acertei {right} de {total} em \"{game}\". Você consegue me vencer?",
+  "notifDailyRoundTitle": "A rodada diária está pronta",
+  "notifDailyRoundBody": "Um jogo curto mantém suas palavras frescas.",
+  "settingsDailyRoundReminder": "Lembrete da rodada diária",
+  "settingsDailyRoundReminderHint": "Uma vez por dia, só quando há 4 cartões jogáveis. Desativado por padrão."
 }

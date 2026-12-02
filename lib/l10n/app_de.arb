@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Spiele",
   "gameRoundsCount": "{count, plural, =1{1 Runde} other{{count} Runden}}",
   "faqGamesQ": "Was sind die Spiele?",
-  "faqGamesA": "Sechs Spiele üben einen Stapel, ohne deinen Wiederholungsplan zu berühren. Die Tagesrunde mischt die schwersten Karten aller Stapel. Medaillen zeigen dein bestes Ergebnis: Bronze 60 %, Silber 80 %, Gold 95 %."
+  "faqGamesA": "Sechs Spiele üben einen Stapel, ohne deinen Wiederholungsplan zu berühren. Die Tagesrunde mischt die schwersten Karten aller Stapel. Medaillen zeigen dein bestes Ergebnis: Bronze 60 %, Silber 80 %, Gold 95 %.",
+  "inviteFriendTitle": "Freund einladen",
+  "inviteFriendText": "Ich nutze Deep Focus: ruhige Lernkarten, Fokus-Timer und Planer. Kein Konto nötig, deine Daten bleiben auf dem Handy. Hier herunterladen:",
+  "gameShareChallenge": "Ich habe {right} von {total} bei \"{game}\" geschafft. Kannst du mich schlagen?",
+  "notifDailyRoundTitle": "Die Tagesrunde ist bereit",
+  "notifDailyRoundBody": "Ein kurzes Spiel hält deine Wörter frisch.",
+  "settingsDailyRoundReminder": "Erinnerung an die Tagesrunde",
+  "settingsDailyRoundReminderHint": "Einmal täglich, nur wenn 4 Karten spielbar sind. Standardmäßig aus."
 }

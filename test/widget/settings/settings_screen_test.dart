@@ -37,6 +37,19 @@ void main() {
     await env.dispose();
   });
 
+  testWidgets('About has an invite-a-friend row that shares (or copies) a short text', (
+    tester,
+  ) async {
+    final env = await pumpScreen(tester, const SettingsScreen());
+    await settle(tester);
+    await scrollTo(tester, find.byKey(const ValueKey('settings-invite')));
+    expect(find.text(en.inviteFriendTitle), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('settings-invite')));
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(tester.takeException(), isNull);
+    await env.dispose();
+  });
+
   testWidgets('switching language to Arabic re-renders RTL and persists', (tester) async {
     final env = await pumpScreen(tester, const LiveLocale(child: SettingsScreen()));
     await settle(tester);

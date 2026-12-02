@@ -7,6 +7,8 @@ import '../../../app/localization/app_format.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../calendar/application/calendar_providers.dart';
 import '../../calendar/data/events_repository.dart';
+import '../../flashcards/application/flashcards_providers.dart';
+import '../../flashcards/domain/card_game.dart';
 import '../../focus/application/focus_controller.dart';
 import '../../habits/application/habits_providers.dart';
 import '../../prayer/application/prayer_providers.dart';
@@ -137,6 +139,16 @@ class ReminderSync {
     await _running;
   }
 
+  /// Whether the daily round has enough playable cards (never throws).
+  Future<bool> _dailyRoundReady() async {
+    try {
+      final cards = await _ref.read(flashcardsRepositoryProvider).activeCardsAllDecks();
+      return GameRules.distinct(GameRules.playable(cards)).length >= GameRules.minCards;
+    } on Object {
+      return false;
+    }
+  }
+
   Future<void> reconcile() async {
     if (_disposed) return;
     if (_tasks == null || _events == null || _habits == null || !_reviewLoaded) return;
@@ -151,12 +163,14 @@ class ReminderSync {
     }
     final fmt = AppFormat(language, l10n);
     final now = _ref.read(clockProvider).now();
+    final roundReady = settings.dailyRoundReminderOn && await _dailyRoundReady();
     final desired = NotificationPlanner.plan(
       inputs: ReminderInputs(
         tasks: _tasks!,
         events: _events!,
         habits: _habits!,
         earliestReviewDue: _reviewDue,
+        dailyRoundReady: roundReady,
         prayers: settings.prayer.reminders
             ? [
                 for (final (p, at) in upcomingPrayers(settings.prayer, now))

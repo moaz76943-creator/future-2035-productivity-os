@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "遊戲",
   "gameRoundsCount": "{count, plural, =1{1 輪} other{{count} 輪}}",
   "faqGamesQ": "遊戲是什麼？",
-  "faqGamesA": "六種遊戲用來練習牌組，不會影響你的複習計畫。每日一輪會混合所有牌組中最難的卡片。獎牌顯示你的最高分：銅牌 60%，銀牌 80%，金牌 95%。"
+  "faqGamesA": "六種遊戲用來練習牌組，不會影響你的複習計畫。每日一輪會混合所有牌組中最難的卡片。獎牌顯示你的最高分：銅牌 60%，銀牌 80%，金牌 95%。",
+  "inviteFriendTitle": "邀請朋友",
+  "inviteFriendText": "我在用 Deep Focus：平靜的單字卡、專注計時器和規劃器。不需帳號，資料只保存在手機上。在這裡取得：",
+  "gameShareChallenge": "我在「{game}」中答對了 {right}/{total}，你能贏我嗎？",
+  "notifDailyRoundTitle": "每日一輪已就緒",
+  "notifDailyRoundBody": "一個小遊戲讓你的單字保持新鮮。",
+  "settingsDailyRoundReminder": "每日一輪提醒",
+  "settingsDailyRoundReminderHint": "每天一次，僅當有 4 張卡片可玩時。預設關閉。"
 }

@@ -11,6 +11,7 @@ import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../l10n/gen/app_localizations.dart';
 import '../../../shared/widgets/module_scaffold.dart';
+import '../../../shared/share_text.dart';
 import '../../../shared/widgets/pickers.dart';
 import '../../backup/presentation/backup_flows.dart';
 import '../application/settings_providers.dart';

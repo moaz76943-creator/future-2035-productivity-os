@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Mängud",
   "gameRoundsCount": "{count, plural, =1{1 voor} other{{count} vooru}}",
   "faqGamesQ": "Mis mängud need on?",
-  "faqGamesA": "Kuus mängu harjutavad pakki, ilma et need puudutaksid sinu kordamisgraafikut. Päevane voor segab kõigi pakkide raskeimad kaardid. Medalid näitavad parimat tulemust: pronks 60%, hõbe 80%, kuld 95%."
+  "faqGamesA": "Kuus mängu harjutavad pakki, ilma et need puudutaksid sinu kordamisgraafikut. Päevane voor segab kõigi pakkide raskeimad kaardid. Medalid näitavad parimat tulemust: pronks 60%, hõbe 80%, kuld 95%.",
+  "inviteFriendTitle": "Kutsu sõber",
+  "inviteFriendText": "Kasutan Deep Focusi: rahulikud õppekaardid, keskendumistaimer ja planeerija. Kontot pole vaja ning andmed jäävad telefoni. Laadi alla siit:",
+  "gameShareChallenge": "Sain mängus \"{game}\" {right} {total}-st. Kas suudad mind võita?",
+  "notifDailyRoundTitle": "Päevane voor on valmis",
+  "notifDailyRoundBody": "Lühike mäng hoiab sõnad värskena.",
+  "settingsDailyRoundReminder": "Päevase vooru meeldetuletus",
+  "settingsDailyRoundReminderHint": "Kord päevas, ainult kui mängimiseks on 4 kaarti. Vaikimisi väljas."
 }

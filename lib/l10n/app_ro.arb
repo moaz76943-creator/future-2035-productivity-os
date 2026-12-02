@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Jocuri",
   "gameRoundsCount": "{count, plural, =1{1 rundă} other{{count} runde}}",
   "faqGamesQ": "Ce sunt jocurile?",
-  "faqGamesA": "Șase jocuri exersează un pachet fără să atingă programul tău de recapitulare. Runda zilnică amestecă cele mai grele cartonașe din toate pachetele. Medaliile arată cel mai bun scor: bronz 60%, argint 80%, aur 95%."
+  "faqGamesA": "Șase jocuri exersează un pachet fără să atingă programul tău de recapitulare. Runda zilnică amestecă cele mai grele cartonașe din toate pachetele. Medaliile arată cel mai bun scor: bronz 60%, argint 80%, aur 95%.",
+  "inviteFriendTitle": "Invită un prieten",
+  "inviteFriendText": "Folosesc Deep Focus: cartonașe de studiu liniștite, cronometru de concentrare și planificator. Fără cont, iar datele rămân pe telefon. Descarcă de aici:",
+  "gameShareChallenge": "Am făcut {right} din {total} la \"{game}\". Mă poți întrece?",
+  "notifDailyRoundTitle": "Runda zilnică este gata",
+  "notifDailyRoundBody": "Un joc scurt îți păstrează cuvintele proaspete.",
+  "settingsDailyRoundReminder": "Memento pentru runda zilnică",
+  "settingsDailyRoundReminderHint": "O dată pe zi, doar când sunt 4 cartonașe de jucat. Dezactivat implicit."
 }

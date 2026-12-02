@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Mga laro",
   "gameRoundsCount": "{count, plural, =1{1 round} other{{count} round}}",
   "faqGamesQ": "Ano ang mga laro?",
-  "faqGamesA": "Anim na laro ang nagsasanay ng deck nang hindi ginagalaw ang iskedyul ng pagrerepaso mo. Pinaghahalo ng Pang-araw-araw na round ang pinakamahihirap na card ng lahat ng deck. Ipinapakita ng mga medalya ang pinakamataas mong iskor: tanso 60%, pilak 80%, ginto 95%."
+  "faqGamesA": "Anim na laro ang nagsasanay ng deck nang hindi ginagalaw ang iskedyul ng pagrerepaso mo. Pinaghahalo ng Pang-araw-araw na round ang pinakamahihirap na card ng lahat ng deck. Ipinapakita ng mga medalya ang pinakamataas mong iskor: tanso 60%, pilak 80%, ginto 95%.",
+  "inviteFriendTitle": "Mag-imbita ng kaibigan",
+  "inviteFriendText": "Gumagamit ako ng Deep Focus: mga kalmadong flashcard, focus timer at planner. Walang account at nananatili ang data sa telepono mo. I-download dito:",
+  "gameShareChallenge": "Naka-{right} ako sa {total} sa \"{game}\". Kaya mo ba akong talunin?",
+  "notifDailyRoundTitle": "Handa na ang Pang-araw-araw na round",
+  "notifDailyRoundBody": "Ang maikling laro ay nagpapanatiling sariwa ng mga salita mo.",
+  "settingsDailyRoundReminder": "Paalala sa Pang-araw-araw na round",
+  "settingsDailyRoundReminderHint": "Isang beses sa isang araw, kapag may 4 na card na puwedeng laruin. Naka-off bilang default."
 }

@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Leikir",
   "gameRoundsCount": "{count, plural, =1{1 umferð} other{{count} umferðir}}",
   "faqGamesQ": "Hvað eru leikirnir?",
-  "faqGamesA": "Sex leikir æfa bunka án þess að snerta upprifjunaráætlunina þína. Dagsumferðin blandar erfiðustu spjöldum allra bunka. Verðlaunapeningar sýna besta árangurinn: brons 60%, silfur 80%, gull 95%."
+  "faqGamesA": "Sex leikir æfa bunka án þess að snerta upprifjunaráætlunina þína. Dagsumferðin blandar erfiðustu spjöldum allra bunka. Verðlaunapeningar sýna besta árangurinn: brons 60%, silfur 80%, gull 95%.",
+  "inviteFriendTitle": "Bjóddu vini",
+  "inviteFriendText": "Ég nota Deep Focus: róleg námsspjöld, einbeitingartíma og skipuleggjara. Enginn reikningur og gögnin þín haldast í símanum. Sæktu það hér:",
+  "gameShareChallenge": "Ég fékk {right} af {total} í \"{game}\". Getur þú unnið mig?",
+  "notifDailyRoundTitle": "Dagsumferðin er tilbúin",
+  "notifDailyRoundBody": "Stuttur leikur heldur orðunum þínum ferskum.",
+  "settingsDailyRoundReminder": "Áminning um dagsumferð",
+  "settingsDailyRoundReminderHint": "Einu sinni á dag, aðeins þegar hægt er að spila með 4 spjöldum. Slökkt sjálfgefið."
 }

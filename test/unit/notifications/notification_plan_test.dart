@@ -166,6 +166,17 @@ void main() {
     expect(out.where((n) => n.body == 'Paused'), isEmpty);
   });
 
+  test('daily round reminder: off by default, needs 4 playable cards, opens the round', () {
+    PlannedNotification? round(ReminderInputs i, {AppSettings s = const AppSettings()}) =>
+        plan(i, settings: s).where((n) => n.id == NotificationIds.dailyRound).firstOrNull;
+    const on = AppSettings(dailyRoundReminderOn: true);
+    expect(round(const ReminderInputs(dailyRoundReady: true)), isNull, reason: 'off by default');
+    expect(round(const ReminderInputs(), s: on), isNull, reason: 'fewer than 4 cards');
+    final n = round(const ReminderInputs(dailyRoundReady: true), s: on)!;
+    expect(n.at, DateTime(2026, 11, 16, 19, 30));
+    expect(n.payload, Routes.dailyRound);
+  });
+
   test('review reminder fires on the first day cards are due by the reminder time', () {
     PlannedNotification? review(DateTime? due) =>
         plan(ReminderInputs(earliestReviewDue: due))

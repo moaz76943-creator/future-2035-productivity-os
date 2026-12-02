@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Игре",
   "gameRoundsCount": "{count, plural, =1{1 runda} other{{count} rundi}}",
   "faqGamesQ": "Šta su igre?",
-  "faqGamesA": "Šest igara vežba špil bez diranja rasporeda ponavljanja. Dnevna runda meša najteže kartice iz svih špilova. Medalje pokazuju najbolji rezultat: bronza 60%, srebro 80%, zlato 95%."
+  "faqGamesA": "Šest igara vežba špil bez diranja rasporeda ponavljanja. Dnevna runda meša najteže kartice iz svih špilova. Medalje pokazuju najbolji rezultat: bronza 60%, srebro 80%, zlato 95%.",
+  "inviteFriendTitle": "Pozovi prijatelja",
+  "inviteFriendText": "Koristim Deep Focus: mirne kartice za učenje, tajmer fokusa i planer. Bez naloga, a podaci ostaju na telefonu. Preuzmi ovde:",
+  "gameShareChallenge": "Imam {right} od {total} u igri \"{game}\". Možeš li me pobediti?",
+  "notifDailyRoundTitle": "Dnevna runda je spremna",
+  "notifDailyRoundBody": "Kratka igra održava tvoje reči svežim.",
+  "settingsDailyRoundReminder": "Podsetnik za dnevnu rundu",
+  "settingsDailyRoundReminderHint": "Jednom dnevno, samo kad se može igrati sa 4 kartice. Podrazumevano isključeno."
 }

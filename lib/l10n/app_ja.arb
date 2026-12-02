@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "ゲーム",
   "gameRoundsCount": "{count, plural, =1{1ラウンド} other{{count} ラウンド}}",
   "faqGamesQ": "ゲームとは?",
-  "faqGamesA": "6つのゲームで、復習スケジュールに影響を与えずにデッキを練習できます。毎日のラウンドは、すべてのデッキから最も難しいカードを集めます。メダルは最高スコアを示します。銅60%、銀80%、金95%。"
+  "faqGamesA": "6つのゲームで、復習スケジュールに影響を与えずにデッキを練習できます。毎日のラウンドは、すべてのデッキから最も難しいカードを集めます。メダルは最高スコアを示します。銅60%、銀80%、金95%。",
+  "inviteFriendTitle": "友だちを招待",
+  "inviteFriendText": "Deep Focusを使っています。穏やかな単語カード、集中タイマー、プランナーが入っています。アカウント不要で、データは端末内に残ります。こちらから入手できます:",
+  "gameShareChallenge": "「{game}」で{total}問中{right}問正解しました。私に勝てますか?",
+  "notifDailyRoundTitle": "今日のラウンドの準備ができました",
+  "notifDailyRoundBody": "短いゲームで単語を新鮮に保ちましょう。",
+  "settingsDailyRoundReminder": "毎日のラウンドのリマインダー",
+  "settingsDailyRoundReminderHint": "1日1回、遊べるカードが4枚以上あるときだけ通知します。初期設定ではオフです。"
 }

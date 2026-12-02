@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Hry",
   "gameRoundsCount": "{count, plural, =1{1 kolo} other{{count} kôl}}",
   "faqGamesQ": "Aké sú hry?",
-  "faqGamesA": "Šesť hier precvičuje sadu bez zásahu do plánu opakovania. Denné kolo mieša najťažšie kartičky zo všetkých sád. Medaily ukazujú najlepší výsledok: bronz 60 %, striebro 80 %, zlato 95 %."
+  "faqGamesA": "Šesť hier precvičuje sadu bez zásahu do plánu opakovania. Denné kolo mieša najťažšie kartičky zo všetkých sád. Medaily ukazujú najlepší výsledok: bronz 60 %, striebro 80 %, zlato 95 %.",
+  "inviteFriendTitle": "Pozvi priateľa",
+  "inviteFriendText": "Používam Deep Focus: pokojné kartičky, časovač sústredenia a plánovač. Bez účtu a údaje zostávajú v telefóne. Stiahni si ho tu:",
+  "gameShareChallenge": "V \"{game}\" som mal {right} z {total}. Porazíš ma?",
+  "notifDailyRoundTitle": "Denné kolo je pripravené",
+  "notifDailyRoundBody": "Krátka hra udrží tvoje slovíčka sviežimi.",
+  "settingsDailyRoundReminder": "Pripomienka denného kola",
+  "settingsDailyRoundReminderHint": "Raz denne, len keď sa dá hrať so 4 kartičkami. Predvolene vypnuté."
 }

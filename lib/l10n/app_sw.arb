@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Michezo",
   "gameRoundsCount": "{count, plural, =1{raundi 1} other{raundi {count}}}",
   "faqGamesQ": "Michezo ni nini?",
-  "faqGamesA": "Michezo sita hufanyisha mazoezi ya seti bila kugusa ratiba yako ya marudio. Raundi ya kila siku huchanganya kadi ngumu zaidi za seti zote. Medali huonyesha alama yako bora: shaba 60%, fedha 80%, dhahabu 95%."
+  "faqGamesA": "Michezo sita hufanyisha mazoezi ya seti bila kugusa ratiba yako ya marudio. Raundi ya kila siku huchanganya kadi ngumu zaidi za seti zote. Medali huonyesha alama yako bora: shaba 60%, fedha 80%, dhahabu 95%.",
+  "inviteFriendTitle": "Mwalike rafiki",
+  "inviteFriendText": "Natumia Deep Focus: kadi tulivu za kujifunza, kipima muda cha umakini na mpangaji. Hakuna akaunti na data yako hubaki kwenye simu. Ipate hapa:",
+  "gameShareChallenge": "Nilipata {right} kati ya {total} katika \"{game}\". Unaweza kunishinda?",
+  "notifDailyRoundTitle": "Raundi ya kila siku iko tayari",
+  "notifDailyRoundBody": "Mchezo mfupi huweka maneno yako mapya.",
+  "settingsDailyRoundReminder": "Kikumbusho cha raundi ya kila siku",
+  "settingsDailyRoundReminderHint": "Mara moja kwa siku, tu wakati kadi 4 zinaweza kuchezwa. Imezimwa kwa chaguo-msingi."
 }

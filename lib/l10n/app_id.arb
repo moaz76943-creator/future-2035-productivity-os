@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Permainan",
   "gameRoundsCount": "{count, plural, =1{1 babak} other{{count} babak}}",
   "faqGamesQ": "Apa saja permainannya?",
-  "faqGamesA": "Enam permainan melatih satu dek tanpa mengubah jadwal ulasanmu. Babak harian mengacak kartu tersulit dari semua dek. Medali menunjukkan skor terbaikmu: perunggu 60%, perak 80%, emas 95%."
+  "faqGamesA": "Enam permainan melatih satu dek tanpa mengubah jadwal ulasanmu. Babak harian mengacak kartu tersulit dari semua dek. Medali menunjukkan skor terbaikmu: perunggu 60%, perak 80%, emas 95%.",
+  "inviteFriendTitle": "Undang teman",
+  "inviteFriendText": "Aku memakai Deep Focus: kartu belajar yang tenang, pengatur waktu fokus, dan perencana. Tanpa akun dan datamu tetap di ponsel. Unduh di sini:",
+  "gameShareChallenge": "Aku dapat {right} dari {total} di \"{game}\". Bisakah kamu mengalahkanku?",
+  "notifDailyRoundTitle": "Babak harian sudah siap",
+  "notifDailyRoundBody": "Permainan singkat menjaga kosakatamu tetap segar.",
+  "settingsDailyRoundReminder": "Pengingat babak harian",
+  "settingsDailyRoundReminderHint": "Sekali sehari, hanya saat ada 4 kartu yang bisa dimainkan. Mati secara default."
 }

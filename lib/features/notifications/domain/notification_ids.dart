@@ -11,6 +11,9 @@ abstract final class NotificationIds {
   /// The single flashcard review reminder.
   static const review = 2;
 
+  /// The single daily game-round reminder.
+  static const dailyRound = 3;
+
   static const _reservedBelow = 1000;
 
   static int task(String taskId) => _hash('task:$taskId');

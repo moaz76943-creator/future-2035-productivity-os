@@ -63,5 +63,11 @@ custom fields per deck up to 12.
 - Medals by best score: bronze 60%, silver 80%, gold 95% (colour only). Deck statistics list, per game played, the best
   score, the medal and the number of finished rounds (`games.rounds.<deck>.<kind>` in the key-value store).
 - Help: "What are the games?" in the in-app guide.
-- Not built yet: daily-round reminder, CEFR/JLPT/HSK level filter, share cards/links for games.
+- Daily round reminder (Settings → Notifications, off by default): one notification, 30 minutes after the review
+  time, opens the daily round; planned only while 4 playable cards exist (`NotificationIds.dailyRound`).
+- Sharing, no account or tracking, system share sheet only (`shared/share_text.dart`): Settings → About → "Invite a
+  friend" (short text + releases link); game summary → Share (e.g. "I got 8 of 10 in ...; can you beat me?" + link);
+  deck long-press → "Share deck with a friend" (JSON; the deck menu already had it).
+- Not built yet: share image card (medal), opening a received deck file from the system (no intent filter yet),
+  level filter (cards do not store CEFR/JLPT/HSK levels; only the pack download knows them), golden screens.
 

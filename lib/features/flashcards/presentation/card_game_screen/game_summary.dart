@@ -110,6 +110,16 @@ extension _GameSummary on _CardGameScreenState {
           label: Text(l10n.gamePlayAgain),
         ),
         const SizedBox(height: Space.sm),
+        OutlinedButton.icon(
+          key: const Key('gameShare'),
+          onPressed: () => shareText(
+            context,
+            '${l10n.gameShareChallenge(result.right, result.total, widget.deckId == null ? l10n.gameDailyTitle : gameTitle(l10n, widget.kind))}\n$appDownloadLink',
+          ),
+          icon: const Icon(Icons.share_outlined),
+          label: Text(l10n.actionShare),
+        ),
+        const SizedBox(height: Space.sm),
         FilledButton(
           key: const Key('gameDoneButton'),
           onPressed: () => Navigator.of(context).maybePop(),

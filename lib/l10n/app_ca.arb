@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Jocs",
   "gameRoundsCount": "{count, plural, =1{1 ronda} other{{count} rondes}}",
   "faqGamesQ": "Què són els jocs?",
-  "faqGamesA": "Sis jocs practiquen una baralla sense tocar el teu calendari de repàs. La ronda diària barreja les targetes més difícils de totes les baralles. Les medalles mostren la teva millor puntuació: bronze 60%, plata 80%, or 95%."
+  "faqGamesA": "Sis jocs practiquen una baralla sense tocar el teu calendari de repàs. La ronda diària barreja les targetes més difícils de totes les baralles. Les medalles mostren la teva millor puntuació: bronze 60%, plata 80%, or 95%.",
+  "inviteFriendTitle": "Convida un amic",
+  "inviteFriendText": "Faig servir Deep Focus: targetes d'estudi tranquil·les, temporitzador de concentració i planificador. Sense compte i les dades es queden al mòbil. Descarrega'l aquí:",
+  "gameShareChallenge": "He encertat {right} de {total} a \"{game}\". Em pots guanyar?",
+  "notifDailyRoundTitle": "La ronda diària és a punt",
+  "notifDailyRoundBody": "Un joc curt manté les teves paraules fresques.",
+  "settingsDailyRoundReminder": "Recordatori de la ronda diària",
+  "settingsDailyRoundReminderHint": "Un cop al dia, només quan hi ha 4 targetes jugables. Desactivat per defecte."
 }

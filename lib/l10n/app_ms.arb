@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Permainan",
   "gameRoundsCount": "{count, plural, =1{1 pusingan} other{{count} pusingan}}",
   "faqGamesQ": "Apakah permainan itu?",
-  "faqGamesA": "Enam permainan melatih satu dek tanpa menyentuh jadual ulang kajimu. Pusingan harian mencampurkan kad paling sukar daripada semua dek. Pingat menunjukkan skor terbaikmu: gangsa 60%, perak 80%, emas 95%."
+  "faqGamesA": "Enam permainan melatih satu dek tanpa menyentuh jadual ulang kajimu. Pusingan harian mencampurkan kad paling sukar daripada semua dek. Pingat menunjukkan skor terbaikmu: gangsa 60%, perak 80%, emas 95%.",
+  "inviteFriendTitle": "Jemput rakan",
+  "inviteFriendText": "Saya guna Deep Focus: kad belajar yang tenang, pemasa fokus dan perancang. Tanpa akaun dan data kekal dalam telefon. Muat turun di sini:",
+  "gameShareChallenge": "Saya dapat {right} daripada {total} dalam \"{game}\". Boleh kalahkan saya?",
+  "notifDailyRoundTitle": "Pusingan harian sudah sedia",
+  "notifDailyRoundBody": "Permainan ringkas memastikan perkataanmu sentiasa segar.",
+  "settingsDailyRoundReminder": "Peringatan pusingan harian",
+  "settingsDailyRoundReminderHint": "Sekali sehari, hanya apabila ada 4 kad yang boleh dimainkan. Dimatikan secara lalai."
 }

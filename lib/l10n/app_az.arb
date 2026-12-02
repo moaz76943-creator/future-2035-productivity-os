@@ -1422,5 +1422,12 @@
   "gameStatsTitle": "Oyunlar",
   "gameRoundsCount": "{count, plural, =1{1 raund} other{{count} raund}}",
   "faqGamesQ": "Oyunlar nədir?",
-  "faqGamesA": "Altı oyun dəstə baxış cədvəlinizə toxunmadan məşq etdirir. Gündəlik raund bütün dəstlərin ən çətin kartlarını qarışdırır. Medallar ən yaxşı nəticəni göstərir: bürünc 60%, gümüş 80%, qızıl 95%."
+  "faqGamesA": "Altı oyun dəstə baxış cədvəlinizə toxunmadan məşq etdirir. Gündəlik raund bütün dəstlərin ən çətin kartlarını qarışdırır. Medallar ən yaxşı nəticəni göstərir: bürünc 60%, gümüş 80%, qızıl 95%.",
+  "inviteFriendTitle": "Dostunu dəvət et",
+  "inviteFriendText": "Mən Deep Focus istifadə edirəm: sakit kartlar, fokus taymeri və planlaşdırıcı. Hesab lazım deyil, məlumatların telefonunda qalır. Buradan əldə et:",
+  "gameShareChallenge": "\"{game}\" oyununda {total} sualdan {right} düz cavab verdim. Məni keçə bilərsən?",
+  "notifDailyRoundTitle": "Gündəlik raund hazırdır",
+  "notifDailyRoundBody": "Qısa oyun sözlərinizi təzə saxlayır.",
+  "settingsDailyRoundReminder": "Gündəlik raund xatırlatması",
+  "settingsDailyRoundReminderHint": "Gündə bir dəfə, yalnız 4 kart oynanıla biləndə. Susmaya görə söndürülüb."
 }

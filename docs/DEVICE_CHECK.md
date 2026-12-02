@@ -18,4 +18,6 @@ Behaviour:
 - [ ] Daily round (Flashcards screen, under the due banner) draws from several decks.
 - [ ] Complete the sentence: deck whose cards have an Example containing the word; the blank (___) fills with the word after the answer and the sentence is read (voice installed) or shown as text. Arabic sentence runs right to left.
 - [ ] Deck statistics → Games: best score, medal colour and round count appear after one round.
+- [ ] Settings → Notifications → Daily round reminder on: a notification arrives 30 minutes after the review time and opens the round.
+- [ ] Settings → About → Invite a friend, game summary → Share, deck long-press → Share: the system share sheet opens with the text and link.
 

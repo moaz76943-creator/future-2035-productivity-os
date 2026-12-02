@@ -89,6 +89,12 @@ class _DataAboutSection extends ConsumerWidget {
               isThreeLine: true,
             ),
             _NavRow(
+              key: const ValueKey('settings-invite'),
+              icon: Icons.person_add_alt_1_outlined,
+              title: l10n.inviteFriendTitle,
+              onTap: () => shareText(context, '${l10n.inviteFriendText}\n$appDownloadLink'),
+            ),
+            _NavRow(
               key: const ValueKey('settings-error-log'),
               icon: Icons.bug_report_outlined,
               title: l10n.errorLogTitle,
