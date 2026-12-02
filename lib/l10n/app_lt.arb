@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Kalbų mokymasis",
   "wordPacksHint": "Žodžių sąrašai pagal temas. Atsisiųskite tik norimą kalbą, tada laisvai redaguokite ar trinkite korteles.",
   "wordPacksFailed": "Nepavyko atsisiųsti. Patikrinkite ryšį.",
-  "wordPacksEmpty": "Šios kalbos žodžiai dar ruošiami."
+  "wordPacksEmpty": "Šios kalbos žodžiai dar ruošiami.",
+  "flashViewTable": "Lentelė",
+  "flashViewCards": "Kortelės",
+  "flashSort": "Rikiuoti",
+  "flashSortNewest": "Pirmiausia naujausios",
+  "flashSortAlpha": "Nuo A iki Z",
+  "flashSortDue": "Pirmiausia kartotinos",
+  "flashSortHard": "Pirmiausia sunkiausios",
+  "flashStudyNow": "Mokytis",
+  "flashSortManual": "Mano tvarka (vilkimas)",
+  "flashReorderNeedsAll": "Išvalykite paiešką ir filtrus, kad galėtumėte vilkti korteles.",
+  "flashDeckActions": "Rinkinio parinktys",
+  "starterBrowse": "Paruošti rinkiniai",
+  "starterBrowseHint": "Pridėkite vienu palietimu ir pradėkite mokytis",
+  "dashOpenDecks": "Atidaryti korteles"
 }

@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Изучаване на езици",
   "wordPacksHint": "Списъци с думи по теми. Изтеглете само езика, който искате, после свободно редактирайте или изтривайте картите.",
   "wordPacksFailed": "Изтеглянето не бе успешно. Проверете връзката.",
-  "wordPacksEmpty": "Думите за този език все още се подготвят."
+  "wordPacksEmpty": "Думите за този език все още се подготвят.",
+  "flashViewTable": "Таблица",
+  "flashViewCards": "Карти",
+  "flashSort": "Сортиране",
+  "flashSortNewest": "Първо най-новите",
+  "flashSortAlpha": "От А до Я",
+  "flashSortDue": "Първо за преговор",
+  "flashSortHard": "Първо най-трудните",
+  "flashStudyNow": "Учене",
+  "flashSortManual": "Моят ред (плъзгане)",
+  "flashReorderNeedsAll": "Изчистете търсенето и филтрите, за да плъзгате карти.",
+  "flashDeckActions": "Опции за тестето",
+  "starterBrowse": "Готови тестета",
+  "starterBrowseHint": "Добавете с едно докосване и започнете да учите",
+  "dashOpenDecks": "Отворете картите си"
 }

@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Dil öyrən",
   "wordPacksHint": "Mövzulara görə söz siyahıları. Yalnız istədiyiniz dili yükləyin, sonra kartları sərbəst redaktə edin və ya silin.",
   "wordPacksFailed": "Yükləmək alınmadı. Bağlantını yoxlayın.",
-  "wordPacksEmpty": "Bu dil üçün sözlər hələ hazırlanır."
+  "wordPacksEmpty": "Bu dil üçün sözlər hələ hazırlanır.",
+  "flashViewTable": "Cədvəl",
+  "flashViewCards": "Kartlar",
+  "flashSort": "Sırala",
+  "flashSortNewest": "Ən yenilər əvvəlcə",
+  "flashSortAlpha": "A-dan Z-yə",
+  "flashSortDue": "Təkrar ediləcəklər əvvəlcə",
+  "flashSortHard": "Ən çətinlər əvvəlcə",
+  "flashStudyNow": "Öyrən",
+  "flashSortManual": "Mənim sıram (sürüşdür)",
+  "flashReorderNeedsAll": "Kartları sürüşdürmək üçün axtarışı və filtrləri təmizləyin.",
+  "flashDeckActions": "Dəstə seçimləri",
+  "starterBrowse": "Hazır dəstələr",
+  "starterBrowseHint": "Bir toxunuşla əlavə edin və öyrənməyə başlayın",
+  "dashOpenDecks": "Kartlarınızı açın"
 }

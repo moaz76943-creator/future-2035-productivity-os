@@ -25,23 +25,72 @@ class _TabsRow extends ConsumerWidget {
       TasksTab.byPriority => l10n.tasksViewByPriority,
       TasksTab.byCategory => l10n.tasksViewByCategory,
     };
+    // Four everyday views as chips; the other six live behind one "more" chip.
+    // The everyday views; inbox, upcoming and the grouped views stay one tap away under More.
+    const main = [TasksTab.today, TasksTab.overdue, TasksTab.completed, TasksTab.all];
+    final extra = [
+      for (final t in TasksTab.values)
+        if (!main.contains(t)) t,
+    ];
+    final inExtra = extra.contains(tab);
+    final primary = Theme.of(context).colorScheme.primary;
+    final ink = Theme.of(context).colorScheme.onSurface;
+    final idleBg = context.lux.surface;
+    final idleSide = BorderSide(color: ink.withValues(alpha: 0.14));
+    final chipShape = RoundedRectangleBorder(borderRadius: BorderRadius.circular(Radii.pill));
+    const chipPad = EdgeInsets.symmetric(horizontal: Space.sm, vertical: Space.xs);
     return SizedBox(
-      height: 52,
+      height: 56,
       child: ListView(
         key: const Key('tasksTabs'),
         scrollDirection: Axis.horizontal,
         padding: const EdgeInsets.symmetric(horizontal: Space.page),
         children: [
-          for (final t in TasksTab.values)
+          for (final t in main)
             Padding(
               padding: const EdgeInsetsDirectional.only(end: Space.xs),
-              child: LuminousChoiceChip(
-                  label: Text(label(t)),
-                  selected: t == tab,
-                  accentColor: ModuleHue.tasks.a,
-                  onSelected: (_) => ref.read(tasksTabProvider.notifier).set(t),
+              child: ChoiceChip(
+                // Explicit colours: dark text on a light pill when idle, white on primary
+                // when selected, so no label is ever white-on-white.
+                label: Text(label(t), maxLines: 1, softWrap: false),
+                labelStyle: context.text.labelLarge?.copyWith(
+                  color: t == tab ? Colors.white : ink,
+                  fontWeight: FontWeight.w600,
                 ),
+                backgroundColor: idleBg,
+                selectedColor: primary,
+                side: t == tab ? BorderSide(color: primary) : idleSide,
+                shape: chipShape,
+                padding: chipPad,
+                labelPadding: const EdgeInsets.symmetric(horizontal: Space.xs),
+                showCheckmark: false,
+                visualDensity: VisualDensity.standard,
+                selected: t == tab,
+                onSelected: (_) => ref.read(tasksTabProvider.notifier).set(t),
+              ),
             ),
+          PopupMenuButton<TasksTab>(
+            key: const Key('tasksMoreViews'),
+            tooltip: l10n.actionMore,
+            onSelected: (t) => ref.read(tasksTabProvider.notifier).set(t),
+            itemBuilder: (_) => [
+              for (final t in extra)
+                CheckedPopupMenuItem(value: t, checked: t == tab, child: Text(label(t))),
+            ],
+            child: Chip(
+              avatar: Icon(Icons.expand_more_rounded, size: 18, color: ink),
+              label: Text(
+                inExtra ? label(tab) : l10n.actionMore,
+                maxLines: 1,
+                softWrap: false,
+                style: context.text.labelLarge?.copyWith(color: ink, fontWeight: FontWeight.w600),
+              ),
+              backgroundColor: idleBg,
+              side: idleSide,
+              shape: chipShape,
+              padding: chipPad,
+            ),
+          ),
         ],
       ),
     );
@@ -110,13 +159,20 @@ class _QuickAddState extends ConsumerState<_QuickAdd> {
         maxLength: 500,
         buildCounter: (_, {required currentLength, required isFocused, maxLength}) => null,
         decoration: InputDecoration(
+          filled: true,
+          fillColor: Colors.white.withValues(alpha: context.lux.isDark ? 0.06 : 0.72),
           hintText: context.l10n.tasksQuickAddHint,
           prefixIcon: const Icon(Icons.add_task_rounded),
           suffixIcon: ValueListenableBuilder<TextEditingValue>(
             valueListenable: _c,
-            builder: (context, value, _) => IconButton(
+            builder: (context, value, _) => IconButton.filled(
               tooltip: context.l10n.actionAdd,
-              icon: const Icon(Icons.arrow_upward_rounded),
+              visualDensity: VisualDensity.compact,
+              style: IconButton.styleFrom(
+                backgroundColor: DeepFocusVisuals.tealPrimary,
+                foregroundColor: Colors.white,
+              ),
+              icon: const Icon(Icons.arrow_upward_rounded, size: 20),
               onPressed: value.text.trim().isEmpty || _busy ? null : _submit,
             ),
           ),
@@ -146,7 +202,8 @@ class _TaskList extends ConsumerWidget {
             _ => Icons.wb_twilight_rounded,
           },
           hue: ModuleHue.tasks,
-          title: l10n.tasksEmptyTitle,
+          assetPath: DeepFocusAssets.emptyTasks,
+          title: tab == TasksTab.completed ? l10n.tasksViewCompleted : l10n.tasksEmptyTitle,
           message: switch (tab) {
             TasksTab.completed => l10n.tasksEmptyCompleted,
             TasksTab.archived => l10n.tasksEmptyArchived,
@@ -158,6 +215,9 @@ class _TaskList extends ConsumerWidget {
     }
     final now = ref.watch(clockProvider).now();
     final groups = <(String, List<TaskRow>)>[];
+    // What dropping a task on each group changes (only in grouped views).
+    final drops = <Future<void> Function(TaskRow)?>[];
+    final repo = ref.read(tasksRepositoryProvider);
     switch (tab) {
       case TasksTab.today:
         final start = Days.startOfDay(now);
@@ -182,11 +242,15 @@ class _TaskList extends ConsumerWidget {
           );
         for (final k in keys) {
           groups.add((k == null ? l10n.noProject : projects[k]?.name ?? l10n.noProject, g[k]!));
+          drops.add((t) => repo.moveTask(t.id, projectId: Value(k)));
         }
       case TasksTab.byPriority:
         final g = groupBy(tasks, (t) => t.priority);
         for (final p in [4, 3, 2, 1, 0]) {
-          if (g[p] case final list?) groups.add((PriorityStyle.label(l10n, p), list));
+          if (g[p] case final list?) {
+            groups.add((PriorityStyle.label(l10n, p), list));
+            drops.add((t) => repo.moveTask(t.id, priority: Value(p)));
+          }
         }
       case TasksTab.byCategory:
         final g = groupBy(tasks, (t) => t.category);
@@ -194,15 +258,18 @@ class _TaskList extends ConsumerWidget {
           ..sort((a, b) => a.isEmpty ? 1 : (b.isEmpty ? -1 : a.compareTo(b)));
         for (final k in keys) {
           groups.add((k.isEmpty ? l10n.tasksGroupNoCategory : k, g[k]!));
+          drops.add((t) => repo.moveTask(t.id, category: Value(k)));
         }
       default:
         groups.add(('', tasks));
     }
 
     final children = <Widget>[];
-    for (final (title, list) in groups) {
+    for (final (gi, (title, list)) in groups.indexed) {
+      final drop = gi < drops.length ? drops[gi] : null;
+      final groupChildren = <Widget>[];
       if (title.isNotEmpty) {
-        children.add(
+        groupChildren.add(
           Padding(
             padding: const EdgeInsetsDirectional.fromSTEB(
               Space.page,
@@ -221,13 +288,52 @@ class _TaskList extends ConsumerWidget {
         );
       }
       for (final t in list) {
-        children.add(
+        final tile = TaskTile(
+          task: t,
+          project: t.projectId == null ? null : projects[t.projectId],
+          showProject: tab != TasksTab.byProject,
+        );
+        groupChildren.add(
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: Space.page, vertical: Space.xxs),
-            child: TaskTile(
-              task: t,
-              project: t.projectId == null ? null : projects[t.projectId],
-              showProject: tab != TasksTab.byProject,
+            // In grouped views a long press lifts the task; drop it on another group.
+            child: drop == null
+                ? tile
+                : LongPressDraggable<TaskRow>(
+                    data: t,
+                    feedback: Material(
+                      elevation: 8,
+                      borderRadius: BorderRadius.circular(Radii.lg),
+                      child: SizedBox(
+                        width: MediaQuery.sizeOf(context).width - 2 * Space.page,
+                        child: tile,
+                      ),
+                    ),
+                    childWhenDragging: Opacity(opacity: 0.35, child: tile),
+                    child: tile,
+                  ),
+          ),
+        );
+      }
+      if (drop == null) {
+        children.addAll(groupChildren);
+      } else {
+        children.add(
+          DragTarget<TaskRow>(
+            onWillAcceptWithDetails: (d) => !list.contains(d.data),
+            onAcceptWithDetails: (d) => unawaited(drop(d.data)),
+            builder: (context, candidates, _) => AnimatedContainer(
+              duration: const Duration(milliseconds: 150),
+              decoration: BoxDecoration(
+                color: candidates.isEmpty
+                    ? Colors.transparent
+                    : ModuleHue.tasks.a.withValues(alpha: 0.08),
+                borderRadius: BorderRadius.circular(Radii.lg),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: groupChildren,
+              ),
             ),
           ),
         );

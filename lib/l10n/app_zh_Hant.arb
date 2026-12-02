@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "學習語言",
   "wordPacksHint": "依主題分類的詞彙表。只下載你需要的語言，之後可自由編輯或刪除卡片。",
   "wordPacksFailed": "下載失敗。請檢查網路連線。",
-  "wordPacksEmpty": "該語言的詞彙仍在準備中。"
+  "wordPacksEmpty": "該語言的詞彙仍在準備中。",
+  "flashViewTable": "表格",
+  "flashViewCards": "卡片",
+  "flashSort": "排序",
+  "flashSortNewest": "最新的優先",
+  "flashSortAlpha": "A 到 Z",
+  "flashSortDue": "到期的優先",
+  "flashSortHard": "最難的優先",
+  "flashStudyNow": "學習",
+  "flashSortManual": "我的順序（拖曳）",
+  "flashReorderNeedsAll": "清除搜尋與篩選條件後才能拖曳卡片。",
+  "flashDeckActions": "卡組選項",
+  "starterBrowse": "現成卡組",
+  "starterBrowseHint": "一鍵新增，馬上開始學習",
+  "dashOpenDecks": "開啟你的卡片"
 }

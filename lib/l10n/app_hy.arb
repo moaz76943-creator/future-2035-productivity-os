@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Լեզուների ուսուցում",
   "wordPacksHint": "Բառացանկեր ըստ թեմաների։ Ներբեռնեք միայն ցանկալի լեզուն, ապա ազատ խմբագրեք կամ ջնջեք քարտերը։",
   "wordPacksFailed": "Չհաջողվեց ներբեռնել։ Ստուգեք կապը։",
-  "wordPacksEmpty": "Այս լեզվի բառերը դեռ պատրաստվում են։"
+  "wordPacksEmpty": "Այս լեզվի բառերը դեռ պատրաստվում են։",
+  "flashViewTable": "Աղյուսակ",
+  "flashViewCards": "Քարտեր",
+  "flashSort": "Դասավորել",
+  "flashSortNewest": "Նախ նորերը",
+  "flashSortAlpha": "Ա-ից Ֆ",
+  "flashSortDue": "Նախ ժամկետով",
+  "flashSortHard": "Նախ ամենադժվարները",
+  "flashStudyNow": "Սովորել",
+  "flashSortManual": "Իմ հերթականությունը (քաշել)",
+  "flashReorderNeedsAll": "Մաքրեք որոնումն ու զտիչները՝ քարտերը քաշելու համար։",
+  "flashDeckActions": "Կապուկի ընտրանքներ",
+  "starterBrowse": "Պատրաստի կապուկներ",
+  "starterBrowseHint": "Ավելացրեք մեկ հպումով և սկսեք սովորել",
+  "dashOpenDecks": "Բացել ձեր քարտերը"
 }

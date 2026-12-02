@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Impara le lingue",
   "wordPacksHint": "Elenchi di parole per argomento. Scarica solo la lingua che vuoi, poi modifica o elimina liberamente le schede.",
   "wordPacksFailed": "Download non riuscito. Controlla la connessione.",
-  "wordPacksEmpty": "Le parole per questa lingua sono ancora in preparazione."
+  "wordPacksEmpty": "Le parole per questa lingua sono ancora in preparazione.",
+  "flashViewTable": "Tabella",
+  "flashViewCards": "Carte",
+  "flashSort": "Ordina",
+  "flashSortNewest": "Prima le più recenti",
+  "flashSortAlpha": "Dalla A alla Z",
+  "flashSortDue": "Prima quelle da ripassare",
+  "flashSortHard": "Prima le più difficili",
+  "flashStudyNow": "Studia",
+  "flashSortManual": "Il mio ordine (trascina)",
+  "flashReorderNeedsAll": "Cancella ricerca e filtri per trascinare le carte.",
+  "flashDeckActions": "Opzioni del mazzo",
+  "starterBrowse": "Mazzi pronti",
+  "starterBrowseHint": "Aggiungine uno con un tocco e inizia a imparare",
+  "dashOpenDecks": "Apri le tue carte"
 }

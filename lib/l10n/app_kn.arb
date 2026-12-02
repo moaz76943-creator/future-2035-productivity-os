@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "ಭಾಷೆಗಳನ್ನು ಕಲಿಯಿರಿ",
   "wordPacksHint": "ವಿಷಯವಾರು ಪದಗಳ ಪಟ್ಟಿಗಳು. ನಿಮಗೆ ಬೇಕಾದ ಭಾಷೆಯನ್ನು ಮಾತ್ರ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ, ನಂತರ ಕಾರ್ಡ್‌ಗಳನ್ನು ಮುಕ್ತವಾಗಿ ಸಂಪಾದಿಸಿ ಅಥವಾ ಅಳಿಸಿ.",
   "wordPacksFailed": "ಡೌನ್‌ಲೋಡ್ ಆಗಲಿಲ್ಲ. ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ.",
-  "wordPacksEmpty": "ಈ ಭಾಷೆಯ ಪದಗಳು ಇನ್ನೂ ಸಿದ್ಧವಾಗುತ್ತಿವೆ."
+  "wordPacksEmpty": "ಈ ಭಾಷೆಯ ಪದಗಳು ಇನ್ನೂ ಸಿದ್ಧವಾಗುತ್ತಿವೆ.",
+  "flashViewTable": "ಕೋಷ್ಟಕ",
+  "flashViewCards": "ಕಾರ್ಡ್‌ಗಳು",
+  "flashSort": "ವಿಂಗಡಿಸಿ",
+  "flashSortNewest": "ಹೊಸವು ಮೊದಲು",
+  "flashSortAlpha": "A ಯಿಂದ Z",
+  "flashSortDue": "ಬಾಕಿ ಇರುವವು ಮೊದಲು",
+  "flashSortHard": "ಅತ್ಯಂತ ಕಷ್ಟದವು ಮೊದಲು",
+  "flashStudyNow": "ಅಧ್ಯಯನ",
+  "flashSortManual": "ನನ್ನ ಕ್ರಮ (ಎಳೆಯಿರಿ)",
+  "flashReorderNeedsAll": "ಕಾರ್ಡ್‌ಗಳನ್ನು ಎಳೆಯಲು ಹುಡುಕಾಟ ಮತ್ತು ಫಿಲ್ಟರ್‌ಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ.",
+  "flashDeckActions": "ಡೆಕ್ ಆಯ್ಕೆಗಳು",
+  "starterBrowse": "ಸಿದ್ಧ ಡೆಕ್‌ಗಳು",
+  "starterBrowseHint": "ಒಂದು ಟ್ಯಾಪ್‌ನಲ್ಲಿ ಸೇರಿಸಿ ಕಲಿಯಲು ಪ್ರಾರಂಭಿಸಿ",
+  "dashOpenDecks": "ನಿಮ್ಮ ಕಾರ್ಡ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ"
 }

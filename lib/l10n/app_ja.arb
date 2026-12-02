@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "言語を学ぶ",
   "wordPacksHint": "テーマ別の単語リストです。必要な言語だけをダウンロードし、カードは自由に編集・削除できます。",
   "wordPacksFailed": "ダウンロードできませんでした。接続を確認してください。",
-  "wordPacksEmpty": "この言語の単語はまだ準備中です。"
+  "wordPacksEmpty": "この言語の単語はまだ準備中です。",
+  "flashViewTable": "表",
+  "flashViewCards": "カード",
+  "flashSort": "並べ替え",
+  "flashSortNewest": "新しい順",
+  "flashSortAlpha": "五十音・アルファベット順",
+  "flashSortDue": "期限が近い順",
+  "flashSortHard": "難しい順",
+  "flashStudyNow": "学習",
+  "flashSortManual": "自分の順序（ドラッグ）",
+  "flashReorderNeedsAll": "カードをドラッグするには検索と絞り込みを解除してください。",
+  "flashDeckActions": "デッキのオプション",
+  "starterBrowse": "すぐ使えるデッキ",
+  "starterBrowseHint": "ワンタップで追加して学習を始めましょう",
+  "dashOpenDecks": "カードを開く"
 }

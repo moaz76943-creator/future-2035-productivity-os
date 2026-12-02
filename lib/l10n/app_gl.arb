@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Aprender idiomas",
   "wordPacksHint": "Listas de palabras por tema. Descarga só o idioma que queiras e despois edita ou elimina as tarxetas libremente.",
   "wordPacksFailed": "Non se puido descargar. Comproba a conexión.",
-  "wordPacksEmpty": "As palabras deste idioma aínda se están a preparar."
+  "wordPacksEmpty": "As palabras deste idioma aínda se están a preparar.",
+  "flashViewTable": "Táboa",
+  "flashViewCards": "Tarxetas",
+  "flashSort": "Ordenar",
+  "flashSortNewest": "Primeiro as máis novas",
+  "flashSortAlpha": "Da A á Z",
+  "flashSortDue": "Primeiro as pendentes",
+  "flashSortHard": "Primeiro as máis difíciles",
+  "flashStudyNow": "Estudar",
+  "flashSortManual": "A miña orde (arrastrar)",
+  "flashReorderNeedsAll": "Borra a busca e os filtros para arrastrar tarxetas.",
+  "flashDeckActions": "Opcións da baralla",
+  "starterBrowse": "Barallas predefinidas",
+  "starterBrowseHint": "Engade unha cun toque e comeza a aprender",
+  "dashOpenDecks": "Abrir as túas tarxetas"
 }

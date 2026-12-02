@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Mag-aral ng mga wika",
   "wordPacksHint": "Mga listahan ng salita ayon sa paksa. I-download lang ang wikang gusto mo, saka malayang i-edit o burahin ang mga card.",
   "wordPacksFailed": "Hindi ma-download. Tingnan ang koneksyon.",
-  "wordPacksEmpty": "Inihahanda pa ang mga salita para sa wikang ito."
+  "wordPacksEmpty": "Inihahanda pa ang mga salita para sa wikang ito.",
+  "flashViewTable": "Talahanayan",
+  "flashViewCards": "Mga card",
+  "flashSort": "Ayusin",
+  "flashSortNewest": "Una ang pinakabago",
+  "flashSortAlpha": "A hanggang Z",
+  "flashSortDue": "Una ang takda",
+  "flashSortHard": "Una ang pinakamahirap",
+  "flashStudyNow": "Mag-aral",
+  "flashSortManual": "Aking pagkakasunod (i-drag)",
+  "flashReorderNeedsAll": "I-clear ang paghahanap at mga filter para ma-drag ang mga card.",
+  "flashDeckActions": "Mga opsyon ng deck",
+  "starterBrowse": "Mga handang deck",
+  "starterBrowseHint": "Magdagdag sa isang tap at magsimulang matuto",
+  "dashOpenDecks": "Buksan ang iyong mga card"
 }

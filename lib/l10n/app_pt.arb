@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Aprender idiomas",
   "wordPacksHint": "Listas de palavras por tema. Baixe só o idioma que quiser e depois edite ou exclua os cartões livremente.",
   "wordPacksFailed": "Não foi possível baixar. Verifique a conexão.",
-  "wordPacksEmpty": "As palavras deste idioma ainda estão sendo preparadas."
+  "wordPacksEmpty": "As palavras deste idioma ainda estão sendo preparadas.",
+  "flashViewTable": "Tabela",
+  "flashViewCards": "Cartões",
+  "flashSort": "Ordenar",
+  "flashSortNewest": "Mais recentes primeiro",
+  "flashSortAlpha": "De A a Z",
+  "flashSortDue": "Pendentes primeiro",
+  "flashSortHard": "Mais difíceis primeiro",
+  "flashStudyNow": "Estudar",
+  "flashSortManual": "Minha ordem (arrastar)",
+  "flashReorderNeedsAll": "Limpe a busca e os filtros para arrastrar cartões.",
+  "flashDeckActions": "Opções do baralho",
+  "starterBrowse": "Baralhos prontos",
+  "starterBrowseHint": "Adicione com um toque e comece",
+  "dashOpenDecks": "Abra seus cartões"
 }

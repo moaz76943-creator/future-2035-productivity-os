@@ -2,6 +2,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../../../core/design_system/components/luminous_glass_card.dart';
+
 import '../../../app/localization/app_format.dart';
 import '../../../app/routing/routes.dart';
 import '../../../core/database/app_database.dart';
@@ -10,13 +12,20 @@ import '../../../core/design_system/components/indicators.dart';
 import '../../../core/design_system/components/states.dart';
 import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
+import '../../../core/theme/deep_focus_visuals.dart';
 import '../../../shared/widgets/async_value_view.dart';
 import '../../../shared/widgets/dialogs.dart';
 import '../../../shared/widgets/module_scaffold.dart';
+import '../application/deck_order.dart';
 import '../application/flashcards_providers.dart';
+import '../domain/world_languages.dart';
+import 'deck_tile_actions.dart';
+import 'widgets/deck_shortcut_card.dart';
+import 'widgets/starter_sheet.dart';
+import 'widgets/word_packs_sheet.dart';
+import 'widgets/study_summary.dart';
 import 'widgets/deck_form_sheet.dart';
 import '../data/flashcards_repository.dart';
-import '../../../core/design_system/components/luminous_glass_card.dart';
 
 const _hue = ModuleHue.flashcards;
 
@@ -56,9 +65,55 @@ class DecksScreen extends ConsumerWidget {
           onPressed: () => context.push(Routes.cardSearch),
           icon: const Icon(Icons.manage_search_rounded),
         ),
+        // Less frequent actions live in one menu, not as extra icons.
+        PopupMenuButton<String>(
+          key: const Key('decksMenu'),
+          tooltip: l10n.actionMore,
+          onSelected: (v) {
+            if (v == 'starter') showStarterDecks(context);
+            if (v == 'settings') context.push(Routes.settings);
+            if (v == 'arrange') {
+              showArrangeDecks(context, ref, ref.read(decksProvider).value ?? const []);
+            }
+          },
+          itemBuilder: (_) => [
+            PopupMenuItem(
+              key: const Key('starterDecksButton'),
+              value: 'starter',
+              child: Row(
+                children: [
+                  const Icon(Icons.library_add_outlined, size: 20),
+                  const SizedBox(width: Space.sm),
+                  Text(l10n.starterTitle),
+                ],
+              ),
+            ),
+            PopupMenuItem(
+              key: const Key('arrangeDecksItem'),
+              value: 'arrange',
+              child: Row(
+                children: [
+                  const Icon(Icons.swap_vert_rounded, size: 20),
+                  const SizedBox(width: Space.sm),
+                  Text(l10n.flashArrangeDecks),
+                ],
+              ),
+            ),
+            PopupMenuItem(
+              value: 'settings',
+              child: Row(
+                children: [
+                  const Icon(Icons.settings_outlined, size: 20),
+                  const SizedBox(width: Space.sm),
+                  Text(l10n.settingsTitle),
+                ],
+              ),
+            ),
+          ],
+        ),
       ],
       floatingActionButton: FloatingActionButton.extended(
-        heroTag: 'decks-fab',
+        heroTag: null,
         key: const Key('newDeckFab'),
         onPressed: () => _createDeck(context, ref),
         icon: const Icon(Icons.add_rounded),
@@ -72,26 +127,90 @@ class DecksScreen extends ConsumerWidget {
               return SliverToBoxAdapter(
                 child: Padding(
                   padding: const EdgeInsets.symmetric(horizontal: Space.page),
-                  child: EmptyState(
-                    icon: Icons.style_rounded,
-                    hue: _hue,
-                    title: l10n.flashEmptyTitle,
-                    message: l10n.flashEmptyMessage,
-                    actionLabel: l10n.deckNew,
-                    onAction: () => _createDeck(context, ref),
+                  child: Column(
+                    children: [
+                      EmptyState(
+                        icon: Icons.style_rounded,
+                        hue: _hue,
+                        assetPath: DeepFocusAssets.emptyFlashcards,
+                        title: l10n.flashEmptyTitle,
+                        message: l10n.flashEmptyMessage,
+                      ),
+                      DeckShortcutCard(
+                        key: const Key('wordPacksEmpty'),
+                        icon: Icons.translate_rounded,
+                        title: l10n.wordPacksTitle,
+                        subtitle: l10n.wordPacksHint,
+                        color: _hue.a,
+                        onTap: () => showWordPacks(context),
+                      ),
+                      const SizedBox(height: Space.sm),
+                      DeckShortcutCard(
+                        key: const Key('starterDecksEmpty'),
+                        icon: Icons.library_add_rounded,
+                        title: l10n.starterBrowse,
+                        subtitle: l10n.starterBrowseHint,
+                        color: DeepFocusVisuals.tealPrimary,
+                        onTap: () => showStarterDecks(context),
+                      ),
+                    ],
                   ),
                 ),
               );
             }
+            final groups = <String, List<DeckRow>>{};
+            final order = ref.watch(deckOrderProvider).value ?? const <String>[];
+            for (final d in orderDecks(list, order)) {
+              groups.putIfAbsent(languageCode(d.frontLang), () => []).add(d);
+            }
+            final grouped = groups.length > 1;
             return SliverMainAxisGroup(
               slivers: [
+                const SliverToBoxAdapter(child: TodayStudyCard()),
                 const SliverToBoxAdapter(child: _DueBanner()),
+                for (final e in groups.entries) ...[
+                  if (grouped)
+                    SliverToBoxAdapter(
+                      child: SectionHeader(
+                        title: e.key.isEmpty
+                            ? l10n.flashcardsLangUnset
+                            : languageDisplayName(e.key),
+                      ),
+                    ),
+                  SliverPadding(
+                    padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.sm),
+                    sliver: SliverList.separated(
+                      itemCount: e.value.length,
+                      separatorBuilder: (_, _) => const SizedBox(height: Space.sm),
+                      itemBuilder: (_, i) => _DeckTile(deck: e.value[i]),
+                    ),
+                  ),
+                ],
+                // Learning languages and ready-made decks stay in sight.
                 SliverPadding(
-                  padding: const EdgeInsets.symmetric(horizontal: Space.page),
-                  sliver: SliverList.separated(
-                    itemCount: list.length,
-                    separatorBuilder: (_, _) => const SizedBox(height: Space.sm),
-                    itemBuilder: (_, i) => _DeckTile(deck: list[i]),
+                  padding: const EdgeInsets.fromLTRB(Space.page, Space.xs, Space.page, 0),
+                  sliver: SliverToBoxAdapter(
+                    child: DeckShortcutCard(
+                      key: const Key('wordPacksCard'),
+                      icon: Icons.translate_rounded,
+                      title: l10n.wordPacksTitle,
+                      subtitle: l10n.wordPacksHint,
+                      color: _hue.a,
+                      onTap: () => showWordPacks(context),
+                    ),
+                  ),
+                ),
+                SliverPadding(
+                  padding: const EdgeInsets.fromLTRB(Space.page, Space.sm, Space.page, 96),
+                  sliver: SliverToBoxAdapter(
+                    child: DeckShortcutCard(
+                      key: const Key('starterDecksCard'),
+                      icon: Icons.library_add_rounded,
+                      title: l10n.starterBrowse,
+                      subtitle: l10n.starterBrowseHint,
+                      color: DeepFocusVisuals.tealPrimary,
+                      onTap: () => showStarterDecks(context),
+                    ),
                   ),
                 ),
               ],
@@ -117,21 +236,12 @@ class _DueBanner extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = context.l10n;
     final total = ref.watch(totalDueProvider).value;
-    if (total == null) return const SizedBox.shrink();
+    // Nothing due: no banner at all (the decks below say what there is).
+    if (total == null || total == 0) return const SizedBox.shrink();
     return Padding(
       padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.lg),
       child: total == 0
-          ? LuminousGlassCard(
-              muted: true,
-              accentColor: Palette.emerald,
-              child: Row(
-                children: [
-                  const Icon(Icons.check_circle_rounded, color: Palette.emerald),
-                  const SizedBox(width: Space.sm),
-                  Expanded(child: Text(l10n.deckNothingDue, style: context.text.bodyMedium)),
-                ],
-              ),
-            )
+          ? const SizedBox.shrink()
           : AuroraCard(
               hue: _hue,
               child: Column(
@@ -171,9 +281,10 @@ class _DeckTile extends ConsumerWidget {
     final color = Color(deck.color);
     final mature = stats == null || stats.total == 0 ? 0.0 : stats.mature / stats.total;
     return LuminousGlassCard(
-      accentColor: color,
+      accent: color,
       onTap: () => context.push(Routes.deck(deck.id)),
-      padding: const EdgeInsetsDirectional.fromSTEB(Space.lg, Space.md, Space.md, Space.md),
+      onLongPress: () => showDeckActions(context, ref, deck),
+      padding: const EdgeInsetsDirectional.fromSTEB(Space.lg, Space.md, Space.xs, Space.md),
       child: Row(
         children: [
           GlowRing(
@@ -197,6 +308,29 @@ class _DeckTile extends ConsumerWidget {
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                 ),
+                if (deck.frontLang.isNotEmpty || deck.backLang.isNotEmpty) ...[
+                  const SizedBox(height: 2),
+                  Row(
+                    key: Key('deckLangs_${deck.id}'),
+                    children: [
+                      for (final (i, tag) in [deck.frontLang, deck.backLang].indexed) ...[
+                        if (i == 1)
+                          Padding(
+                            padding: const EdgeInsets.symmetric(horizontal: Space.xxs),
+                            child: Icon(Icons.sync_alt_rounded, size: 14, color: context.lux.ink3),
+                          ),
+                        Flexible(
+                          child: Text(
+                            tag.isEmpty ? l10n.flashcardsLangUnset : languageDisplayName(tag),
+                            style: context.text.labelMedium?.copyWith(color: context.lux.ink2),
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                          ),
+                        ),
+                      ],
+                    ],
+                  ),
+                ],
                 if (deck.description.isNotEmpty) ...[
                   const SizedBox(height: 2),
                   Text(
@@ -227,7 +361,21 @@ class _DeckTile extends ConsumerWidget {
               ],
             ),
           ),
-          const Icon(Icons.chevron_right_rounded),
+          if (stats != null && stats.due + stats.newCount > 0)
+            IconButton.filledTonal(
+              key: Key('studyDeck_${deck.id}'),
+              tooltip: l10n.flashStudyNow,
+              icon: const Icon(Icons.play_arrow_rounded),
+              onPressed: () => context.push(Routes.review(deck.id)),
+            )
+          else
+            const SizedBox.shrink(),
+          IconButton(
+            key: Key('deckMore_${deck.id}'),
+            tooltip: l10n.flashDeckActions,
+            icon: const Icon(Icons.more_vert_rounded),
+            onPressed: () => showDeckActions(context, ref, deck),
+          ),
         ],
       ),
     );

@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Opi kieliä",
   "wordPacksHint": "Sanalistoja aiheittain. Lataa vain haluamasi kieli ja muokkaa tai poista kortteja vapaasti.",
   "wordPacksFailed": "Lataus epäonnistui. Tarkista yhteys.",
-  "wordPacksEmpty": "Tämän kielen sanoja valmistellaan vielä."
+  "wordPacksEmpty": "Tämän kielen sanoja valmistellaan vielä.",
+  "flashViewTable": "Taulukko",
+  "flashViewCards": "Kortit",
+  "flashSort": "Järjestä",
+  "flashSortNewest": "Uusimmat ensin",
+  "flashSortAlpha": "A–Ö",
+  "flashSortDue": "Kerrattavat ensin",
+  "flashSortHard": "Vaikeimmat ensin",
+  "flashStudyNow": "Opiskele",
+  "flashSortManual": "Oma järjestys (vedä)",
+  "flashReorderNeedsAll": "Tyhjennä haku ja suodattimet, jotta voit vetää kortteja.",
+  "flashDeckActions": "Pakan valinnat",
+  "starterBrowse": "Valmiit pakat",
+  "starterBrowseHint": "Lisää yksi napautuksella ja aloita oppiminen",
+  "dashOpenDecks": "Avaa korttisi"
 }

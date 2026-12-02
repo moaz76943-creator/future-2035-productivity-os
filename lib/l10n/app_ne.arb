@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "भाषा सिक्नुहोस्",
   "wordPacksHint": "विषयअनुसार शब्दसूचीहरू। चाहिएको भाषा मात्र डाउनलोड गर्नुहोस्, त्यसपछि कार्डहरू स्वतन्त्र रूपमा सम्पादन वा मेटाउनुहोस्।",
   "wordPacksFailed": "डाउनलोड हुन सकेन। जडान जाँच गर्नुहोस्।",
-  "wordPacksEmpty": "यो भाषाका शब्दहरू अझै तयार हुँदैछन्।"
+  "wordPacksEmpty": "यो भाषाका शब्दहरू अझै तयार हुँदैछन्।",
+  "flashViewTable": "तालिका",
+  "flashViewCards": "कार्डहरू",
+  "flashSort": "क्रमबद्ध",
+  "flashSortNewest": "नयाँ पहिले",
+  "flashSortAlpha": "A देखि Z",
+  "flashSortDue": "म्याद भएका पहिले",
+  "flashSortHard": "सबैभन्दा कठिन पहिले",
+  "flashStudyNow": "अध्ययन गर्नुहोस्",
+  "flashSortManual": "मेरो क्रम (तान्नुहोस्)",
+  "flashReorderNeedsAll": "कार्ड तान्न खोज र फिल्टरहरू खाली गर्नुहोस्।",
+  "flashDeckActions": "डेकका विकल्पहरू",
+  "starterBrowse": "तयारी डेकहरू",
+  "starterBrowseHint": "एक ट्यापमा थपेर सिक्न सुरु गर्नुहोस्",
+  "dashOpenDecks": "आफ्ना कार्डहरू खोल्नुहोस्"
 }

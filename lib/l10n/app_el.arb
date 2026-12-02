@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Μάθε γλώσσες",
   "wordPacksHint": "Λίστες λέξεων ανά θέμα. Κατεβάστε μόνο τη γλώσσα που θέλετε και μετά επεξεργαστείτε ή διαγράψτε ελεύθερα τις κάρτες.",
   "wordPacksFailed": "Η λήψη απέτυχε. Ελέγξτε τη σύνδεση.",
-  "wordPacksEmpty": "Οι λέξεις για αυτή τη γλώσσα ετοιμάζονται ακόμη."
+  "wordPacksEmpty": "Οι λέξεις για αυτή τη γλώσσα ετοιμάζονται ακόμη.",
+  "flashViewTable": "Πίνακας",
+  "flashViewCards": "Κάρτες",
+  "flashSort": "Ταξινόμηση",
+  "flashSortNewest": "Πρώτα οι νεότερες",
+  "flashSortAlpha": "Α έως Ω",
+  "flashSortDue": "Πρώτα αυτές για επανάληψη",
+  "flashSortHard": "Πρώτα οι πιο δύσκολες",
+  "flashStudyNow": "Μελέτη",
+  "flashSortManual": "Η σειρά μου (σύρσιμο)",
+  "flashReorderNeedsAll": "Καθαρίστε την αναζήτηση και τα φίλτρα για να σύρετε κάρτες.",
+  "flashDeckActions": "Επιλογές τράπουλας",
+  "starterBrowse": "Έτοιμες τράπουλες",
+  "starterBrowseHint": "Προσθέστε μία με ένα πάτημα και ξεκινήστε τη μάθηση",
+  "dashOpenDecks": "Ανοίξτε τις κάρτες σας"
 }

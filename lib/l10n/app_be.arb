@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Вывучэнне моў",
   "wordPacksHint": "Спісы слоў па тэмах. Спампуйце толькі патрэбную мову, а потым свабодна змяняйце або выдаляйце карткі.",
   "wordPacksFailed": "Не ўдалося спампаваць. Праверце злучэнне.",
-  "wordPacksEmpty": "Словы для гэтай мовы яшчэ рыхтуюцца."
+  "wordPacksEmpty": "Словы для гэтай мовы яшчэ рыхтуюцца.",
+  "flashViewTable": "Табліца",
+  "flashViewCards": "Карткі",
+  "flashSort": "Сартаваць",
+  "flashSortNewest": "Спачатку новыя",
+  "flashSortAlpha": "Ад А да Я",
+  "flashSortDue": "Спачатку да паўтарэння",
+  "flashSortHard": "Спачатку самыя цяжкія",
+  "flashStudyNow": "Вучыць",
+  "flashSortManual": "Мой парадак (перацягванне)",
+  "flashReorderNeedsAll": "Ачысціце пошук і фільтры, каб перацягваць карткі.",
+  "flashDeckActions": "Параметры калоды",
+  "starterBrowse": "Гатовыя калоды",
+  "starterBrowseHint": "Дадайце адным націскам і пачынайце вучыцца",
+  "dashOpenDecks": "Адкрыць карткі"
 }

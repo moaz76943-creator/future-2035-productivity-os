@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Tillarni o'rganish",
   "wordPacksHint": "Mavzular bo'yicha so'zlar ro'yxati. Faqat kerakli tilni yuklab oling, so'ng kartalarni bemalol tahrirlang yoki o'chiring.",
   "wordPacksFailed": "Yuklab bo'lmadi. Ulanishni tekshiring.",
-  "wordPacksEmpty": "Bu til so'zlari hali tayyorlanmoqda."
+  "wordPacksEmpty": "Bu til so'zlari hali tayyorlanmoqda.",
+  "flashViewTable": "Jadval",
+  "flashViewCards": "Kartochkalar",
+  "flashSort": "Saralash",
+  "flashSortNewest": "Avval yangilari",
+  "flashSortAlpha": "A dan Z gacha",
+  "flashSortDue": "Avval muddati kelganlar",
+  "flashSortHard": "Avval eng qiyinlari",
+  "flashStudyNow": "Oʻrganish",
+  "flashSortManual": "Mening tartibim (sudrash)",
+  "flashReorderNeedsAll": "Kartochkalarni sudrash uchun qidiruv va filtrlarni tozalang.",
+  "flashDeckActions": "Toʻplam parametrlari",
+  "starterBrowse": "Tayyor toʻplamlar",
+  "starterBrowseHint": "Bir teginishda qoʻshing va oʻrganishni boshlang",
+  "dashOpenDecks": "Kartochkalaringizni ochish"
 }

@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Učenie jazykov",
   "wordPacksHint": "Zoznamy slov podľa tém. Stiahnite iba jazyk, ktorý chcete, a kartičky potom voľne upravujte alebo mažte.",
   "wordPacksFailed": "Stiahnutie zlyhalo. Skontrolujte pripojenie.",
-  "wordPacksEmpty": "Slová pre tento jazyk sa ešte pripravujú."
+  "wordPacksEmpty": "Slová pre tento jazyk sa ešte pripravujú.",
+  "flashViewTable": "Tabuľka",
+  "flashViewCards": "Kartičky",
+  "flashSort": "Zoradiť",
+  "flashSortNewest": "Najnovšie najprv",
+  "flashSortAlpha": "A až Z",
+  "flashSortDue": "Na opakovanie najprv",
+  "flashSortHard": "Najťažšie najprv",
+  "flashStudyNow": "Učiť sa",
+  "flashSortManual": "Moje poradie (potiahnutie)",
+  "flashReorderNeedsAll": "Ak chcete presúvať kartičky, vymažte hľadanie a filtre.",
+  "flashDeckActions": "Možnosti balíčka",
+  "starterBrowse": "Pripravené balíčky",
+  "starterBrowseHint": "Pridajte jeden ťuknutím a začnite sa učiť",
+  "dashOpenDecks": "Otvoriť kartičky"
 }

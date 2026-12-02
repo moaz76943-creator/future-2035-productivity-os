@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "भाषा शिका",
   "wordPacksHint": "विषयानुसार शब्दांच्या याद्या. फक्त हवी ती भाषा डाउनलोड करा, मग कार्ड मोकळेपणाने संपादित करा किंवा हटवा.",
   "wordPacksFailed": "डाउनलोड करता आले नाही. कनेक्शन तपासा.",
-  "wordPacksEmpty": "या भाषेतील शब्द अजून तयार होत आहेत."
+  "wordPacksEmpty": "या भाषेतील शब्द अजून तयार होत आहेत.",
+  "flashViewTable": "तक्ता",
+  "flashViewCards": "कार्ड",
+  "flashSort": "क्रमवारी लावा",
+  "flashSortNewest": "नवीनतम आधी",
+  "flashSortAlpha": "A ते Z",
+  "flashSortDue": "देय आधी",
+  "flashSortHard": "सर्वात कठीण आधी",
+  "flashStudyNow": "अभ्यास करा",
+  "flashSortManual": "माझा क्रम (ओढा)",
+  "flashReorderNeedsAll": "कार्ड ओढण्यासाठी शोध आणि फिल्टर साफ करा.",
+  "flashDeckActions": "संच पर्याय",
+  "starterBrowse": "तयार संच",
+  "starterBrowseHint": "एका टॅपने जोडा आणि शिकायला सुरुवात करा",
+  "dashOpenDecks": "तुमची कार्ड उघडा"
 }

@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Nyelvtanulás",
   "wordPacksHint": "Szólisták témák szerint. Csak a kívánt nyelvet töltsd le, aztán szabadon szerkeszd vagy töröld a kártyákat.",
   "wordPacksFailed": "A letöltés nem sikerült. Ellenőrizd a kapcsolatot.",
-  "wordPacksEmpty": "A nyelv szavai még készülnek."
+  "wordPacksEmpty": "A nyelv szavai még készülnek.",
+  "flashViewTable": "Táblázat",
+  "flashViewCards": "Kártyák",
+  "flashSort": "Rendezés",
+  "flashSortNewest": "Legújabbak elöl",
+  "flashSortAlpha": "A–Z",
+  "flashSortDue": "Esedékesek elöl",
+  "flashSortHard": "Legnehezebbek elöl",
+  "flashStudyNow": "Tanulás",
+  "flashSortManual": "Saját sorrend (húzás)",
+  "flashReorderNeedsAll": "A kártyák húzásához töröld a keresést és a szűrőket.",
+  "flashDeckActions": "Pakli beállításai",
+  "starterBrowse": "Kész paklik",
+  "starterBrowseHint": "Adj hozzá egyet egy koppintással, és kezdd el a tanulást",
+  "dashOpenDecks": "Kártyák megnyitása"
 }

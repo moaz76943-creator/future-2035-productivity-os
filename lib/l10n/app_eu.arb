@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Ikasi hizkuntzak",
   "wordPacksHint": "Gaika antolatutako hitz-zerrendak. Deskargatu nahi duzun hizkuntza bakarrik, eta gero editatu edo ezabatu txartelak libreki.",
   "wordPacksFailed": "Ezin izan da deskargatu. Egiaztatu konexioa.",
-  "wordPacksEmpty": "Hizkuntza honetako hitzak prestatzen ari dira oraindik."
+  "wordPacksEmpty": "Hizkuntza honetako hitzak prestatzen ari dira oraindik.",
+  "flashViewTable": "Taula",
+  "flashViewCards": "Txartelak",
+  "flashSort": "Ordenatu",
+  "flashSortNewest": "Berrienak lehenik",
+  "flashSortAlpha": "A-tik Z-ra",
+  "flashSortDue": "Errepasatzekoak lehenik",
+  "flashSortHard": "Zailenak lehenik",
+  "flashStudyNow": "Ikasi",
+  "flashSortManual": "Nire ordena (arrastatu)",
+  "flashReorderNeedsAll": "Garbitu bilaketa eta iragazkiak txartelak arrastatzeko.",
+  "flashDeckActions": "Sortaren aukerak",
+  "starterBrowse": "Aurrez prestatutako sortak",
+  "starterBrowseHint": "Gehitu bat ukitu batez eta hasi ikasten",
+  "dashOpenDecks": "Ireki zure txartelak"
 }

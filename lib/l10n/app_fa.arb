@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "یادگیری زبان",
   "wordPacksHint": "فهرست واژه‌ها بر اساس موضوع. فقط زبانی را که می‌خواهید دانلود کنید و سپس کارت‌ها را آزادانه ویرایش یا حذف کنید.",
   "wordPacksFailed": "دانلود نشد. اتصال را بررسی کنید.",
-  "wordPacksEmpty": "واژه‌های این زبان هنوز در حال آماده‌سازی است."
+  "wordPacksEmpty": "واژه‌های این زبان هنوز در حال آماده‌سازی است.",
+  "flashViewTable": "جدول",
+  "flashViewCards": "کارت‌ها",
+  "flashSort": "مرتب‌سازی",
+  "flashSortNewest": "جدیدترین اول",
+  "flashSortAlpha": "الفبایی",
+  "flashSortDue": "سررسیدها اول",
+  "flashSortHard": "سخت‌ترین اول",
+  "flashStudyNow": "مطالعه",
+  "flashSortManual": "ترتیب من (کشیدن)",
+  "flashReorderNeedsAll": "برای کشیدن کارت‌ها، جستجو و فیلترها را پاک کنید.",
+  "flashDeckActions": "گزینه‌های دسته",
+  "starterBrowse": "دسته‌های آماده",
+  "starterBrowseHint": "با یک ضربه اضافه کنید و یادگیری را شروع کنید",
+  "dashOpenDecks": "باز کردن کارت‌ها"
 }

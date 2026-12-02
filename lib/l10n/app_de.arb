@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Sprachen lernen",
   "wordPacksHint": "Wortlisten nach Thema. Lade nur die gewünschte Sprache herunter und bearbeite oder lösche die Karten danach frei.",
   "wordPacksFailed": "Download fehlgeschlagen. Prüfe die Verbindung.",
-  "wordPacksEmpty": "Die Wörter für diese Sprache werden noch vorbereitet."
+  "wordPacksEmpty": "Die Wörter für diese Sprache werden noch vorbereitet.",
+  "flashViewTable": "Tabelle",
+  "flashViewCards": "Karten",
+  "flashSort": "Sortieren",
+  "flashSortNewest": "Neueste zuerst",
+  "flashSortAlpha": "A bis Z",
+  "flashSortDue": "Fällige zuerst",
+  "flashSortHard": "Schwerste zuerst",
+  "flashStudyNow": "Lernen",
+  "flashSortManual": "Meine Reihenfolge (ziehen)",
+  "flashReorderNeedsAll": "Lösche Suche und Filter, um Karten zu ziehen.",
+  "flashDeckActions": "Stapeloptionen",
+  "starterBrowse": "Fertige Stapel",
+  "starterBrowseHint": "Mit einem Tippen hinzufügen und loslernen",
+  "dashOpenDecks": "Deine Karten öffnen"
 }

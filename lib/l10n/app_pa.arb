@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "ਭਾਸ਼ਾਵਾਂ ਸਿੱਖੋ",
   "wordPacksHint": "ਵਿਸ਼ੇ ਅਨੁਸਾਰ ਸ਼ਬਦਾਂ ਦੀਆਂ ਸੂਚੀਆਂ। ਸਿਰਫ਼ ਲੋੜੀਂਦੀ ਭਾਸ਼ਾ ਡਾਊਨਲੋਡ ਕਰੋ, ਫਿਰ ਕਾਰਡ ਖੁੱਲ੍ਹ ਕੇ ਸੋਧੋ ਜਾਂ ਮਿਟਾਓ।",
   "wordPacksFailed": "ਡਾਊਨਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਕਨੈਕਸ਼ਨ ਜਾਂਚੋ।",
-  "wordPacksEmpty": "ਇਸ ਭਾਸ਼ਾ ਦੇ ਸ਼ਬਦ ਹਾਲੇ ਤਿਆਰ ਹੋ ਰਹੇ ਹਨ।"
+  "wordPacksEmpty": "ਇਸ ਭਾਸ਼ਾ ਦੇ ਸ਼ਬਦ ਹਾਲੇ ਤਿਆਰ ਹੋ ਰਹੇ ਹਨ।",
+  "flashViewTable": "ਸਾਰਣੀ",
+  "flashViewCards": "ਕਾਰਡ",
+  "flashSort": "ਕ੍ਰਮਬੱਧ ਕਰੋ",
+  "flashSortNewest": "ਸਭ ਤੋਂ ਨਵੇਂ ਪਹਿਲਾਂ",
+  "flashSortAlpha": "A ਤੋਂ Z",
+  "flashSortDue": "ਬਾਕੀ ਵਾਲੇ ਪਹਿਲਾਂ",
+  "flashSortHard": "ਸਭ ਤੋਂ ਔਖੇ ਪਹਿਲਾਂ",
+  "flashStudyNow": "ਪੜ੍ਹੋ",
+  "flashSortManual": "ਮੇਰਾ ਕ੍ਰਮ (ਘਸੀਟੋ)",
+  "flashReorderNeedsAll": "ਕਾਰਡ ਘਸੀਟਣ ਲਈ ਖੋਜ ਅਤੇ ਫਿਲਟਰ ਸਾਫ਼ ਕਰੋ।",
+  "flashDeckActions": "ਡੈੱਕ ਵਿਕਲਪ",
+  "starterBrowse": "ਤਿਆਰ ਡੈੱਕ",
+  "starterBrowseHint": "ਇੱਕ ਟੈਪ ਨਾਲ ਸ਼ਾਮਲ ਕਰੋ ਅਤੇ ਸਿੱਖਣਾ ਸ਼ੁਰੂ ਕਰੋ",
+  "dashOpenDecks": "ਆਪਣੇ ਕਾਰਡ ਖੋਲ੍ਹੋ"
 }

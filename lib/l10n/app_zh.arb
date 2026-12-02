@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "学习语言",
   "wordPacksHint": "按主题分类的词汇表。只下载你需要的语言，之后可自由编辑或删除卡片。",
   "wordPacksFailed": "下载失败。请检查网络连接。",
-  "wordPacksEmpty": "该语言的词汇仍在准备中。"
+  "wordPacksEmpty": "该语言的词汇仍在准备中。",
+  "flashViewTable": "表格",
+  "flashViewCards": "卡片",
+  "flashSort": "排序",
+  "flashSortNewest": "最新优先",
+  "flashSortAlpha": "按字母",
+  "flashSortDue": "到期优先",
+  "flashSortHard": "最难优先",
+  "flashStudyNow": "学习",
+  "flashSortManual": "我的顺序（拖动）",
+  "flashReorderNeedsAll": "清除搜索和筛选后才能拖动卡片。",
+  "flashDeckActions": "卡组选项",
+  "starterBrowse": "现成卡组",
+  "starterBrowseHint": "轻点添加，马上开始学习",
+  "dashOpenDecks": "打开你的卡片"
 }

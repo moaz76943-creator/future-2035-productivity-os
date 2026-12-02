@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Хэл сурах",
   "wordPacksHint": "Сэдвээр ангилсан үгийн жагсаалт. Хүссэн хэлээ л татаж аваад картуудыг чөлөөтэй засах эсвэл устгана уу.",
   "wordPacksFailed": "Татаж чадсангүй. Холболтоо шалгана уу.",
-  "wordPacksEmpty": "Энэ хэлний үгс бэлтгэгдсээр байна."
+  "wordPacksEmpty": "Энэ хэлний үгс бэлтгэгдсээр байна.",
+  "flashViewTable": "Хүснэгт",
+  "flashViewCards": "Карт",
+  "flashSort": "Эрэмбэлэх",
+  "flashSortNewest": "Шинийг эхэнд",
+  "flashSortAlpha": "А-аас Я хүртэл",
+  "flashSortDue": "Хугацаа болсныг эхэнд",
+  "flashSortHard": "Хамгийн хэцүүг эхэнд",
+  "flashStudyNow": "Судлах",
+  "flashSortManual": "Миний дараалал (чирэх)",
+  "flashReorderNeedsAll": "Картыг чирэхийн тулд хайлт, шүүлтүүрийг цэвэрлэнэ үү.",
+  "flashDeckActions": "Багцын сонголт",
+  "starterBrowse": "Бэлэн багц",
+  "starterBrowseHint": "Нэг товшилтоор нэмээд суралцаж эхлээрэй",
+  "dashOpenDecks": "Картаа нээх"
 }

@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Учење јазици",
   "wordPacksHint": "Списоци зборови по теми. Преземете го само јазикот што го сакате, а потоа слободно уредувајте или бришете картички.",
   "wordPacksFailed": "Преземањето не успеа. Проверете ја врската.",
-  "wordPacksEmpty": "Зборовите за овој јазик сè уште се подготвуваат."
+  "wordPacksEmpty": "Зборовите за овој јазик сè уште се подготвуваат.",
+  "flashViewTable": "Табела",
+  "flashViewCards": "Картички",
+  "flashSort": "Подреди",
+  "flashSortNewest": "Прво најновите",
+  "flashSortAlpha": "Од А до Ш",
+  "flashSortDue": "Прво за повторување",
+  "flashSortHard": "Прво најтешките",
+  "flashStudyNow": "Учи",
+  "flashSortManual": "Мој редослед (влечење)",
+  "flashReorderNeedsAll": "Исчистете го пребарувањето и филтрите за да влечете картички.",
+  "flashDeckActions": "Опции за шпилот",
+  "starterBrowse": "Готови шпилови",
+  "starterBrowseHint": "Додајте еден со допир и почнете да учите",
+  "dashOpenDecks": "Отворете ги картичките"
 }

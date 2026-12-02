@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Keeleõpe",
   "wordPacksHint": "Sõnaloendid teemade kaupa. Laadi alla ainult soovitud keel ning muuda või kustuta kaarte vabalt.",
   "wordPacksFailed": "Allalaadimine ebaõnnestus. Kontrolli ühendust.",
-  "wordPacksEmpty": "Selle keele sõnu alles valmistatakse ette."
+  "wordPacksEmpty": "Selle keele sõnu alles valmistatakse ette.",
+  "flashViewTable": "Tabel",
+  "flashViewCards": "Kaardid",
+  "flashSort": "Sordi",
+  "flashSortNewest": "Uusimad ees",
+  "flashSortAlpha": "A–Z",
+  "flashSortDue": "Korratavad ees",
+  "flashSortHard": "Raskeimad ees",
+  "flashStudyNow": "Õpi",
+  "flashSortManual": "Minu järjestus (lohistamine)",
+  "flashReorderNeedsAll": "Kaartide lohistamiseks tühjendage otsing ja filtrid.",
+  "flashDeckActions": "Paki valikud",
+  "starterBrowse": "Valmis pakid",
+  "starterBrowseHint": "Lisage ühe puudutusega ja alustage õppimist",
+  "dashOpenDecks": "Ava oma kaardid"
 }

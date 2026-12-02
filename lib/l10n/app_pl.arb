@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Nauka języków",
   "wordPacksHint": "Listy słów według tematów. Pobierz tylko wybrany język, a potem swobodnie edytuj lub usuwaj fiszki.",
   "wordPacksFailed": "Nie udało się pobrać. Sprawdź połączenie.",
-  "wordPacksEmpty": "Słowa dla tego języka są jeszcze przygotowywane."
+  "wordPacksEmpty": "Słowa dla tego języka są jeszcze przygotowywane.",
+  "flashViewTable": "Tabela",
+  "flashViewCards": "Fiszki",
+  "flashSort": "Sortuj",
+  "flashSortNewest": "Najnowsze najpierw",
+  "flashSortAlpha": "Od A do Z",
+  "flashSortDue": "Do powtórki najpierw",
+  "flashSortHard": "Najtrudniejsze najpierw",
+  "flashStudyNow": "Ucz się",
+  "flashSortManual": "Moja kolejność (przeciągnij)",
+  "flashReorderNeedsAll": "Wyczyść wyszukiwanie i filtry, aby przeciągać fiszki.",
+  "flashDeckActions": "Opcje talii",
+  "starterBrowse": "Gotowe talie",
+  "starterBrowseHint": "Dodaj jednym dotknięciem i zacznij naukę",
+  "dashOpenDecks": "Otwórz swoje fiszki"
 }

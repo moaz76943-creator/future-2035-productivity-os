@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "เรียนภาษา",
   "wordPacksHint": "รายการคำศัพท์ตามหัวข้อ ดาวน์โหลดเฉพาะภาษาที่ต้องการ แล้วแก้ไขหรือลบการ์ดได้ตามใจ",
   "wordPacksFailed": "ดาวน์โหลดไม่สำเร็จ ตรวจสอบการเชื่อมต่อ",
-  "wordPacksEmpty": "คำศัพท์ของภาษานี้ยังอยู่ระหว่างการเตรียม"
+  "wordPacksEmpty": "คำศัพท์ของภาษานี้ยังอยู่ระหว่างการเตรียม",
+  "flashViewTable": "ตาราง",
+  "flashViewCards": "บัตร",
+  "flashSort": "เรียงลำดับ",
+  "flashSortNewest": "ใหม่สุดก่อน",
+  "flashSortAlpha": "ก ถึง ฮ",
+  "flashSortDue": "ถึงกำหนดก่อน",
+  "flashSortHard": "ยากที่สุดก่อน",
+  "flashStudyNow": "เรียน",
+  "flashSortManual": "ลำดับของฉัน (ลาก)",
+  "flashReorderNeedsAll": "ล้างการค้นหาและตัวกรองเพื่อลากบัตร",
+  "flashDeckActions": "ตัวเลือกสำรับ",
+  "starterBrowse": "สำรับสำเร็จรูป",
+  "starterBrowseHint": "เพิ่มได้ในแตะเดียวแล้วเริ่มเรียน",
+  "dashOpenDecks": "เปิดบัตรของคุณ"
 }

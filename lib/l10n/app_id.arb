@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Belajar bahasa",
   "wordPacksHint": "Daftar kata per topik. Unduh hanya bahasa yang Anda inginkan, lalu edit atau hapus kartunya dengan bebas.",
   "wordPacksFailed": "Gagal mengunduh. Periksa koneksi.",
-  "wordPacksEmpty": "Kata untuk bahasa ini masih disiapkan."
+  "wordPacksEmpty": "Kata untuk bahasa ini masih disiapkan.",
+  "flashViewTable": "Tabel",
+  "flashViewCards": "Kartu",
+  "flashSort": "Urutkan",
+  "flashSortNewest": "Terbaru dulu",
+  "flashSortAlpha": "A sampai Z",
+  "flashSortDue": "Jatuh tempo dulu",
+  "flashSortHard": "Paling sulit dulu",
+  "flashStudyNow": "Belajar",
+  "flashSortManual": "Urutan saya (seret)",
+  "flashReorderNeedsAll": "Hapus pencarian dan filter untuk menyeret kartu.",
+  "flashDeckActions": "Opsi dek",
+  "starterBrowse": "Dek siap pakai",
+  "starterBrowseHint": "Tambahkan dengan sekali ketuk dan mulai belajar",
+  "dashOpenDecks": "Buka kartu Anda"
 }

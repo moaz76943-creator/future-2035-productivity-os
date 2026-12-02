@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "ენების სწავლა",
   "wordPacksHint": "სიტყვების სიები თემების მიხედვით. ჩამოტვირთეთ მხოლოდ სასურველი ენა და შემდეგ თავისუფლად შეცვალეთ ან წაშალეთ ბარათები.",
   "wordPacksFailed": "ჩამოტვირთვა ვერ მოხერხდა. შეამოწმეთ კავშირი.",
-  "wordPacksEmpty": "ამ ენის სიტყვები ჯერ კიდევ მზადდება."
+  "wordPacksEmpty": "ამ ენის სიტყვები ჯერ კიდევ მზადდება.",
+  "flashViewTable": "ცხრილი",
+  "flashViewCards": "ბარათები",
+  "flashSort": "დალაგება",
+  "flashSortNewest": "ჯერ უახლესი",
+  "flashSortAlpha": "ა-დან ჰ-მდე",
+  "flashSortDue": "ჯერ ვადიანი",
+  "flashSortHard": "ჯერ ყველაზე რთული",
+  "flashStudyNow": "სწავლა",
+  "flashSortManual": "ჩემი რიგი (გადათრევა)",
+  "flashReorderNeedsAll": "ბარათების გადასათრევად გაასუფთავეთ ძიება და ფილტრები.",
+  "flashDeckActions": "დასტის პარამეტრები",
+  "starterBrowse": "მზა დასტები",
+  "starterBrowseHint": "დაამატეთ ერთი შეხებით და დაიწყეთ სწავლა",
+  "dashOpenDecks": "თქვენი ბარათების გახსნა"
 }

@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Lär dig språk",
   "wordPacksHint": "Ordlistor efter ämne. Ladda bara ned språket du vill ha och redigera eller ta bort korten fritt.",
   "wordPacksFailed": "Det gick inte att ladda ned. Kontrollera anslutningen.",
-  "wordPacksEmpty": "Orden för det här språket förbereds fortfarande."
+  "wordPacksEmpty": "Orden för det här språket förbereds fortfarande.",
+  "flashViewTable": "Tabell",
+  "flashViewCards": "Kort",
+  "flashSort": "Sortera",
+  "flashSortNewest": "Nyast först",
+  "flashSortAlpha": "A till Ö",
+  "flashSortDue": "Att repetera först",
+  "flashSortHard": "Svåraste först",
+  "flashStudyNow": "Plugga",
+  "flashSortManual": "Min ordning (dra)",
+  "flashReorderNeedsAll": "Rensa sökning och filter för att kunna dra korten.",
+  "flashDeckActions": "Alternativ för kortlek",
+  "starterBrowse": "Färdiga kortlekar",
+  "starterBrowseHint": "Lägg till en med ett tryck och börja lära dig",
+  "dashOpenDecks": "Öppna dina kort"
 }

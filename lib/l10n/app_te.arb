@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "భాషలు నేర్చుకోండి",
   "wordPacksHint": "అంశాల వారీగా పదాల జాబితాలు. మీకు కావాల్సిన భాషను మాత్రమే డౌన్‌లోడ్ చేసి, తర్వాత కార్డ్‌లను స్వేచ్ఛగా సవరించండి లేదా తొలగించండి.",
   "wordPacksFailed": "డౌన్‌లోడ్ కాలేదు. కనెక్షన్‌ను తనిఖీ చేయండి.",
-  "wordPacksEmpty": "ఈ భాష పదాలు ఇంకా సిద్ధమవుతున్నాయి."
+  "wordPacksEmpty": "ఈ భాష పదాలు ఇంకా సిద్ధమవుతున్నాయి.",
+  "flashViewTable": "పట్టిక",
+  "flashViewCards": "కార్డ్‌లు",
+  "flashSort": "క్రమబద్ధీకరించు",
+  "flashSortNewest": "సరికొత్తవి ముందు",
+  "flashSortAlpha": "A నుండి Z వరకు",
+  "flashSortDue": "గడువు ఉన్నవి ముందు",
+  "flashSortHard": "అత్యంత కష్టమైనవి ముందు",
+  "flashStudyNow": "చదువు",
+  "flashSortManual": "నా క్రమం (లాగు)",
+  "flashReorderNeedsAll": "కార్డ్‌లను లాగడానికి శోధన, ఫిల్టర్‌లను క్లియర్ చేయండి.",
+  "flashDeckActions": "డెక్ ఎంపికలు",
+  "starterBrowse": "సిద్ధమైన డెక్‌లు",
+  "starterBrowseHint": "ఒక్క నొక్కుతో జోడించి నేర్చుకోవడం ప్రారంభించండి",
+  "dashOpenDecks": "మీ కార్డ్‌లను తెరువు"
 }

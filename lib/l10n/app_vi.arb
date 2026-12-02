@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Học ngôn ngữ",
   "wordPacksHint": "Danh sách từ theo chủ đề. Chỉ tải ngôn ngữ bạn muốn, rồi tùy ý sửa hoặc xóa thẻ.",
   "wordPacksFailed": "Không tải được. Hãy kiểm tra kết nối.",
-  "wordPacksEmpty": "Từ vựng cho ngôn ngữ này vẫn đang được chuẩn bị."
+  "wordPacksEmpty": "Từ vựng cho ngôn ngữ này vẫn đang được chuẩn bị.",
+  "flashViewTable": "Bảng",
+  "flashViewCards": "Thẻ",
+  "flashSort": "Sắp xếp",
+  "flashSortNewest": "Mới nhất trước",
+  "flashSortAlpha": "Từ A đến Z",
+  "flashSortDue": "Đến hạn trước",
+  "flashSortHard": "Khó nhất trước",
+  "flashStudyNow": "Học",
+  "flashSortManual": "Thứ tự của tôi (kéo)",
+  "flashReorderNeedsAll": "Xóa tìm kiếm và bộ lọc để kéo thẻ.",
+  "flashDeckActions": "Tùy chọn bộ thẻ",
+  "starterBrowse": "Bộ thẻ có sẵn",
+  "starterBrowseHint": "Thêm chỉ với một chạm và bắt đầu học",
+  "dashOpenDecks": "Mở thẻ của bạn"
 }

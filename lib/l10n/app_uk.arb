@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Вивчення мов",
   "wordPacksHint": "Списки слів за темами. Завантажте лише потрібну мову, а потім вільно змінюйте чи видаляйте картки.",
   "wordPacksFailed": "Не вдалося завантажити. Перевірте з'єднання.",
-  "wordPacksEmpty": "Слова для цієї мови ще готуються."
+  "wordPacksEmpty": "Слова для цієї мови ще готуються.",
+  "flashViewTable": "Таблиця",
+  "flashViewCards": "Картки",
+  "flashSort": "Сортувати",
+  "flashSortNewest": "Спершу нові",
+  "flashSortAlpha": "Від А до Я",
+  "flashSortDue": "Спершу до повторення",
+  "flashSortHard": "Спершу найскладніші",
+  "flashStudyNow": "Вчити",
+  "flashSortManual": "Мій порядок (перетягування)",
+  "flashReorderNeedsAll": "Очистьте пошук і фільтри, щоб перетягувати картки.",
+  "flashDeckActions": "Параметри колоди",
+  "starterBrowse": "Готові колоди",
+  "starterBrowseHint": "Додайте одним дотиком і починайте вчитися",
+  "dashOpenDecks": "Відкрити картки"
 }

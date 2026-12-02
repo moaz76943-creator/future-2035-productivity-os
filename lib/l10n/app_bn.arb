@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "ভাষা শিখুন",
   "wordPacksHint": "বিষয় অনুযায়ী শব্দের তালিকা। শুধু যে ভাষা চান সেটি ডাউনলোড করুন, তারপর কার্ডগুলো ইচ্ছেমতো সম্পাদনা বা মুছুন।",
   "wordPacksFailed": "ডাউনলোড করা যায়নি। সংযোগ পরীক্ষা করুন।",
-  "wordPacksEmpty": "এই ভাষার শব্দ এখনও প্রস্তুত হচ্ছে।"
+  "wordPacksEmpty": "এই ভাষার শব্দ এখনও প্রস্তুত হচ্ছে।",
+  "flashViewTable": "টেবিল",
+  "flashViewCards": "কার্ড",
+  "flashSort": "সাজান",
+  "flashSortNewest": "নতুনগুলো আগে",
+  "flashSortAlpha": "বর্ণানুক্রমে",
+  "flashSortDue": "বাকিগুলো আগে",
+  "flashSortHard": "সবচেয়ে কঠিনগুলো আগে",
+  "flashStudyNow": "পড়ুন",
+  "flashSortManual": "আমার ক্রম (টানুন)",
+  "flashReorderNeedsAll": "কার্ড টানতে অনুসন্ধান ও ফিল্টার মুছুন।",
+  "flashDeckActions": "ডেকের বিকল্প",
+  "starterBrowse": "তৈরি ডেক",
+  "starterBrowseHint": "এক ট্যাপে যোগ করে শেখা শুরু করুন",
+  "dashOpenDecks": "আপনার কার্ড খুলুন"
 }

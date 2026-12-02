@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Изучение языков",
   "wordPacksHint": "Списки слов по темам. Скачайте только нужный язык, а затем свободно меняйте или удаляйте карточки.",
   "wordPacksFailed": "Не удалось скачать. Проверьте подключение.",
-  "wordPacksEmpty": "Слова для этого языка ещё готовятся."
+  "wordPacksEmpty": "Слова для этого языка ещё готовятся.",
+  "flashViewTable": "Таблица",
+  "flashViewCards": "Карточки",
+  "flashSort": "Сортировка",
+  "flashSortNewest": "Сначала новые",
+  "flashSortAlpha": "По алфавиту",
+  "flashSortDue": "Сначала к повторению",
+  "flashSortHard": "Сначала сложные",
+  "flashStudyNow": "Учить",
+  "flashSortManual": "Мой порядок (перетаскивание)",
+  "flashReorderNeedsAll": "Сбросьте поиск и фильтры, чтобы перетаскивать карточки.",
+  "flashDeckActions": "Действия с колодой",
+  "starterBrowse": "Готовые колоды",
+  "starterBrowseHint": "Добавьте одним касанием и начните",
+  "dashOpenDecks": "Открыть карточки"
 }

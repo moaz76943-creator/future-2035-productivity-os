@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Учење језика",
   "wordPacksHint": "Спискови речи по темама. Преузмите само језик који желите, а затим слободно уређујте или бришите картице.",
   "wordPacksFailed": "Преузимање није успело. Проверите везу.",
-  "wordPacksEmpty": "Речи за овај језик се још припремају."
+  "wordPacksEmpty": "Речи за овај језик се још припремају.",
+  "flashViewTable": "Табела",
+  "flashViewCards": "Картице",
+  "flashSort": "Сортирај",
+  "flashSortNewest": "Прво најновије",
+  "flashSortAlpha": "Од А до Ш",
+  "flashSortDue": "Прво за понављање",
+  "flashSortHard": "Прво најтеже",
+  "flashStudyNow": "Учи",
+  "flashSortManual": "Мој редослед (превлачење)",
+  "flashReorderNeedsAll": "Обришите претрагу и филтере да бисте превлачили картице.",
+  "flashDeckActions": "Опције шпила",
+  "starterBrowse": "Готови шпилови",
+  "starterBrowseHint": "Додајте један једним додиром и почните да учите",
+  "dashOpenDecks": "Отворите своје картице"
 }

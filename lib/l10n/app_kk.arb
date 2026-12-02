@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Тілдерді үйрену",
   "wordPacksHint": "Тақырып бойынша сөздер тізімі. Тек қажет тілді жүктеп алыңыз, содан кейін карталарды еркін өзгертіңіз не жойыңыз.",
   "wordPacksFailed": "Жүктеп алу мүмкін болмады. Байланысты тексеріңіз.",
-  "wordPacksEmpty": "Бұл тілдің сөздері әлі дайындалуда."
+  "wordPacksEmpty": "Бұл тілдің сөздері әлі дайындалуда.",
+  "flashViewTable": "Кесте",
+  "flashViewCards": "Карточкалар",
+  "flashSort": "Сұрыптау",
+  "flashSortNewest": "Алдымен жаңалары",
+  "flashSortAlpha": "А-дан Я-ға дейін",
+  "flashSortDue": "Алдымен мерзімі келгендер",
+  "flashSortHard": "Алдымен ең қиындары",
+  "flashStudyNow": "Оқу",
+  "flashSortManual": "Менің ретім (сүйреу)",
+  "flashReorderNeedsAll": "Карточкаларды сүйреу үшін іздеу мен сүзгілерді тазалаңыз.",
+  "flashDeckActions": "Жинақ опциялары",
+  "starterBrowse": "Дайын жинақтар",
+  "starterBrowseHint": "Бір түртумен қосып, оқуды бастаңыз",
+  "dashOpenDecks": "Карточкаларыңызды ашу"
 }

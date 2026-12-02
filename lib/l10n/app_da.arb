@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Lær sprog",
   "wordPacksHint": "Ordlister efter emne. Hent kun det sprog, du vil have, og redigér eller slet kortene frit.",
   "wordPacksFailed": "Kunne ikke hente. Tjek forbindelsen.",
-  "wordPacksEmpty": "Ordene til dette sprog er stadig under forberedelse."
+  "wordPacksEmpty": "Ordene til dette sprog er stadig under forberedelse.",
+  "flashViewTable": "Tabel",
+  "flashViewCards": "Kort",
+  "flashSort": "Sortér",
+  "flashSortNewest": "Nyeste først",
+  "flashSortAlpha": "A til Å",
+  "flashSortDue": "Til repetition først",
+  "flashSortHard": "Sværeste først",
+  "flashStudyNow": "Studér",
+  "flashSortManual": "Min rækkefølge (træk)",
+  "flashReorderNeedsAll": "Ryd søgning og filtre for at trække i kortene.",
+  "flashDeckActions": "Muligheder for kortsæt",
+  "starterBrowse": "Færdige kortsæt",
+  "starterBrowseHint": "Tilføj et med ét tryk, og begynd at lære",
+  "dashOpenDecks": "Åbn dine kort"
 }

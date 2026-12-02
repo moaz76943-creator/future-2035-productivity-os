@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Talen leren",
   "wordPacksHint": "Woordenlijsten per onderwerp. Download alleen de taal die je wilt en bewerk of verwijder de kaarten daarna vrij.",
   "wordPacksFailed": "Downloaden mislukt. Controleer de verbinding.",
-  "wordPacksEmpty": "De woorden voor deze taal worden nog voorbereid."
+  "wordPacksEmpty": "De woorden voor deze taal worden nog voorbereid.",
+  "flashViewTable": "Tabel",
+  "flashViewCards": "Kaarten",
+  "flashSort": "Sorteren",
+  "flashSortNewest": "Nieuwste eerst",
+  "flashSortAlpha": "A tot Z",
+  "flashSortDue": "Te herhalen eerst",
+  "flashSortHard": "Moeilijkste eerst",
+  "flashStudyNow": "Leren",
+  "flashSortManual": "Mijn volgorde (slepen)",
+  "flashReorderNeedsAll": "Wis de zoekopdracht en filters om kaarten te slepen.",
+  "flashDeckActions": "Opties voor stapel",
+  "starterBrowse": "Kant-en-klare stapels",
+  "starterBrowseHint": "Voeg er met één tik een toe en begin met leren",
+  "dashOpenDecks": "Open je kaarten"
 }

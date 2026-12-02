@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Apprendre les langues",
   "wordPacksHint": "Listes de mots par thème. Téléchargez seulement la langue souhaitée, puis modifiez ou supprimez librement les cartes.",
   "wordPacksFailed": "Échec du téléchargement. Vérifiez la connexion.",
-  "wordPacksEmpty": "Les mots de cette langue sont encore en préparation."
+  "wordPacksEmpty": "Les mots de cette langue sont encore en préparation.",
+  "flashViewTable": "Tableau",
+  "flashViewCards": "Cartes",
+  "flashSort": "Trier",
+  "flashSortNewest": "Plus récentes d’abord",
+  "flashSortAlpha": "De A à Z",
+  "flashSortDue": "À réviser d’abord",
+  "flashSortHard": "Plus difficiles d’abord",
+  "flashStudyNow": "Étudier",
+  "flashSortManual": "Mon ordre (glisser)",
+  "flashReorderNeedsAll": "Effacez la recherche et les filtres pour déplacer les cartes.",
+  "flashDeckActions": "Options du paquet",
+  "starterBrowse": "Paquets prêts",
+  "starterBrowseHint": "Ajoutez-en un d'un geste et commencez",
+  "dashOpenDecks": "Ouvrez vos cartes"
 }

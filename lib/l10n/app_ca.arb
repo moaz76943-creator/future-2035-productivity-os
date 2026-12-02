@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Aprèn idiomes",
   "wordPacksHint": "Llistes de paraules per tema. Baixa només l'idioma que vulguis i després edita o suprimeix les targetes lliurement.",
   "wordPacksFailed": "No s'ha pogut baixar. Comprova la connexió.",
-  "wordPacksEmpty": "Les paraules d'aquest idioma encara s'estan preparant."
+  "wordPacksEmpty": "Les paraules d'aquest idioma encara s'estan preparant.",
+  "flashViewTable": "Taula",
+  "flashViewCards": "Targetes",
+  "flashSort": "Ordena",
+  "flashSortNewest": "Primer les més noves",
+  "flashSortAlpha": "De la A a la Z",
+  "flashSortDue": "Primer les pendents",
+  "flashSortHard": "Primer les més difícils",
+  "flashStudyNow": "Estudia",
+  "flashSortManual": "El meu ordre (arrossega)",
+  "flashReorderNeedsAll": "Esborra la cerca i els filtres per arrossegar targetes.",
+  "flashDeckActions": "Opcions de la baralla",
+  "starterBrowse": "Baralles predefinides",
+  "starterBrowseHint": "Afegeix-ne una amb un toc i comença a aprendre",
+  "dashOpenDecks": "Obre les teves targetes"
 }

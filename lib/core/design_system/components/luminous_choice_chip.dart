@@ -7,7 +7,7 @@ abstract final class ChipInk {
   static const ink = Color(0xFF142B2D);
   static const onSelected = Color(0xFFFFFFFF);
   static const selectedFrom = Color(0xFF0F766E);
-  static const selectedTo = Color(0xFF14918A);
+  static const selectedTo = Color(0xFF0F8078);
   static const unselectedSurface = Color(0xE6FFFFFF); // white @ 0.90
   static const unselectedBorder = Color(0x29134E4A); // teal-slate @ 0.16
 }

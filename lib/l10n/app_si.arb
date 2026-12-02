@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "භාෂා ඉගෙන ගන්න",
   "wordPacksHint": "මාතෘකා අනුව වචන ලැයිස්තු. ඔබට අවශ්‍ය භාෂාව පමණක් බාගත කර, පසුව කාඩ්පත් නිදහසේ සංස්කරණය කරන්න හෝ මකන්න.",
   "wordPacksFailed": "බාගත කළ නොහැකි විය. සම්බන්ධතාවය පරීක්ෂා කරන්න.",
-  "wordPacksEmpty": "මෙම භාෂාවේ වචන තවමත් සූදානම් වෙමින් පවතී."
+  "wordPacksEmpty": "මෙම භාෂාවේ වචන තවමත් සූදානම් වෙමින් පවතී.",
+  "flashViewTable": "වගුව",
+  "flashViewCards": "කාඩ්",
+  "flashSort": "පෙළගස්වන්න",
+  "flashSortNewest": "නවතම ඒවා මුලින්",
+  "flashSortAlpha": "A සිට Z",
+  "flashSortDue": "නියමිත ඒවා මුලින්",
+  "flashSortHard": "වඩාත්ම අපහසු ඒවා මුලින්",
+  "flashStudyNow": "අධ්‍යයනය",
+  "flashSortManual": "මගේ අනුපිළිවෙළ (අදින්න)",
+  "flashReorderNeedsAll": "කාඩ් ඇදීමට සෙවීම සහ පෙරහන් හිස් කරන්න.",
+  "flashDeckActions": "කට්ටල විකල්ප",
+  "starterBrowse": "සූදානම් කළ කට්ටල",
+  "starterBrowseHint": "එක් තට්ටුවකින් එකක් එක් කර ඉගෙනීම අරඹන්න",
+  "dashOpenDecks": "ඔබගේ කාඩ් විවෘත කරන්න"
 }

@@ -1387,5 +1387,19 @@
   "wordPacksTitle": "Mëso gjuhë",
   "wordPacksHint": "Lista fjalësh sipas temës. Shkarko vetëm gjuhën që do, pastaj ndrysho ose fshi kartat lirisht.",
   "wordPacksFailed": "Shkarkimi dështoi. Kontrollo lidhjen.",
-  "wordPacksEmpty": "Fjalët për këtë gjuhë po përgatiten ende."
+  "wordPacksEmpty": "Fjalët për këtë gjuhë po përgatiten ende.",
+  "flashViewTable": "Tabelë",
+  "flashViewCards": "Karta",
+  "flashSort": "Rendit",
+  "flashSortNewest": "Më të rejat në fillim",
+  "flashSortAlpha": "Nga A në Zh",
+  "flashSortDue": "Për përsëritje në fillim",
+  "flashSortHard": "Më të vështirat në fillim",
+  "flashStudyNow": "Studio",
+  "flashSortManual": "Renditja ime (tërhiq)",
+  "flashReorderNeedsAll": "Pastro kërkimin dhe filtrat për të tërhequr kartat.",
+  "flashDeckActions": "Opsionet e paketës",
+  "starterBrowse": "Paketa të gatshme",
+  "starterBrowseHint": "Shto një me një prekje dhe fillo të mësosh",
+  "dashOpenDecks": "Hap kartat e tua"
 }
