@@ -1,7 +1,7 @@
 # Maintain fast and cheap (read this instead of exploring the code)
 
-Run everything through `bash tool/dev.sh` (`fast`, `test <paths>`, `check`, `inventory`, `l10n`):
-it finds Flutter at a fixed path (`tool/flutter_env.sh`, never downloads) and prints only failures.
+The session has no Flutter or Dart (see `AGENTS.md`). Use `bash tool/dev.sh start` (sync + status) and
+`bash tool/dev.sh ci` (the failing CI lines only). Analyzer, tests and builds run on GitHub Actions.
 
 ## Where to change what (flashcards)
 | Change | Edit |
@@ -33,11 +33,11 @@ Games never write FSRS or the review log. They call `recordGame` once, when a ro
 
 ## Add texts (cheapest way)
 1. Write a spec: `{"key": {"meta": {"description": "..."}, "en": "..."}}`.
-2. `bash tool/dev.sh l10n spec.json` fills every language from identical existing texts and lists the rest.
-3. Fill only the listed languages in the spec, then `bash tool/dev.sh l10n-add spec.json`.
+2. `python3 tool/l10n_reuse.py spec.json` fills every language from identical existing texts and lists the rest.
+3. Fill only the listed languages in the spec, then `python3 tool/l10n_add_keys.py spec.json`.
 Reuse an existing key when the English is the same (`grep -n '"..."' lib/l10n/app_en.arb`).
 
 ## Habits that save tokens
 - Check `docs/ui_map.txt` and this file first; open only the files named there.
 - Never read `*.g.dart` or `lib/l10n/gen/*`. Keep files under 400 lines; split before they reach 380.
-- Run only the affected tests while working; `check` and `inventory` once before the push.
+- One batch per push; wait for the owner's green-CI confirmation before the next.
