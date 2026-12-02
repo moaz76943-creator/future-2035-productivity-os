@@ -6,8 +6,8 @@
   ],
   "tiers": {
     "1": {
-      "per_branch": 50,
-      "max_items": 1250,
+      "per_branch": 80,
+      "max_items": 2000,
       "max_level": 6,
       "langs": [
         "en",

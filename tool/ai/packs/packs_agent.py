@@ -83,7 +83,7 @@ class Agent:
         for f in sorted(glob.glob(os.path.join(self.root, 'packs', 'seed', '*.csv'))):
             with open(f, encoding='utf-8') as fh:
                 for row in csv.DictReader(fh):
-                    lang = {'zh-CN': 'zh', 'zh-TW': 'zh_Hant'}.get(row.get('lang', ''), row.get('lang', ''))
+                    lang = {'zh-CN': 'zh', 'zh-TW': 'zh_Hant', 'pt-BR': 'pt'}.get(row.get('lang', ''), row.get('lang', ''))
                     key = f"{row.get('main', '')}.{row.get('sub', '')}"
                     ar, word = (row.get('ar') or '').strip(), (row.get('target') or '').strip()
                     if lang and ar and word:
@@ -133,7 +133,7 @@ class Agent:
         return as_json(text), label
 
     # ---- 1. English concepts (shard 0) ----------------------------------------------
-    def fill_concepts(self, max_branches=3):
+    def fill_concepts(self, max_branches=15):
         done = 0
         for cat, c, sub, title, key in levels.ordered_branches(self.catalog):
             have = self.concepts.setdefault(key, {})
@@ -143,7 +143,7 @@ class Agent:
             band = levels.band_hint(len(have), TARGET)
             prompt = (f'Topic: {c["en"]} > {title} (level: {band})\nAlready listed (do not repeat): '
                       f'{", ".join(v["en"] for v in have.values()) or "none"}\n'
-                          f'Give {TARGET - len(have)} more common words for this topic.')
+                          f'Give {min(25, TARGET - len(have))} more common words for this topic.')
             system = ('You build vocabulary lists for a language-learning app. ' + RULES +
                       ' Each item: plain English word (no article), a short note that fixes the sense, '
                       'and one emoji only for objects, food, plants, weather or places ("" for anything '
@@ -197,10 +197,11 @@ class Agent:
         langs = [x for x in load(os.path.join(self.src, 'lib', 'l10n', 'languages.json'), [])
                  if not x.get('base') and x['code'] != 'en' and x['code'].lower().split('-')[0] not in FORBIDDEN]
         mine = [x for i, x in enumerate(langs) if i % self.shards == self.shard]
-        # Languages with the user's own lists go first (cheapest: review only).
-        return sorted(mine, key=lambda x: (levels.lang_tier(x['code']), x['code'] not in self.seeds and x['code'] != 'ar', random.random()))
+        t1 = [x for x in mine if levels.lang_tier(x['code']) == 1 and len(norm_pack(load(os.path.join(self.root, 'packs', f"{x['code']}.json"), {}), x['code'])['items']) < levels.lang_cap(x['code'])['max_items']]
+        pool = t1 or mine
+        return sorted(pool, key=lambda x: (levels.lang_tier(x['code']), x['code'] not in self.seeds and x['code'] != 'ar', random.random()))
 
-    def translate(self, lang, max_branches=4):
+    def translate(self, lang, max_branches=16):
         code, name, script = lang['code'], lang['english'], lang.get('script', 'Latn')
         path = os.path.join(self.root, 'packs', f'{code}.json')
         pack = norm_pack(load(path, {'lang': code, 'names': {}, 'items': {}}), code)
@@ -231,7 +232,7 @@ class Agent:
             if not self.in_tree(key) or len(pack['items']) >= cap['max_items']:
                 continue
             have_b = sum(1 for k in pack['items'] if k.startswith(f'{key}.'))
-            need = min(cap['per_branch'] - have_b, cap['max_items'] - len(pack['items']))
+            need = min(25, cap['per_branch'] - have_b, cap['max_items'] - len(pack['items']))
             if need <= 0:
                 continue
             todo = {}
@@ -276,7 +277,8 @@ class Agent:
             levels.tag_pack(pack, code)
             save(path, pack)
             self.log(f'- {code} {key}: +{len(kept)} of {len(todo)} (critic dropped {len(draft) - len(kept)})')
-        self.recheck(code, review, pack, path)
+        if len(pack['items']) >= cap['max_items']:
+            self.recheck(code, review, pack, path)
 
     def recheck(self, code, review, pack, path, sample=20):
         """Continuous improvement: two different critics must both flag a word to remove it."""
