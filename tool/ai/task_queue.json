@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "updated_at_utc": "2026-12-02T11:32:09.223331+00:00",
+  "notes": "Continuous agent queue. Uses existing tool/ai/router.py without overriding model names.",
+  "tasks": [
+    {
+      "id": "zero_gap_report",
+      "type": "zero_api",
+      "handler": "gap_report",
+      "status": "done",
+      "attempts": 1,
+      "last_run_utc": "2026-12-02T11:32:07.598809+00:00",
+      "last_result": "gap_report: langs=85, entries=58719, under_720=25, bad=0"
+    },
+    {
+      "id": "zero_forbidden_and_pron_audit",
+      "type": "zero_api",
+      "handler": "forbidden_and_pron_audit",
+      "status": "done",
+      "attempts": 1,
+      "last_run_utc": "2026-12-02T11:32:07.808691+00:00",
+      "last_result": "audit_ok"
+    },
+    {
+      "id": "zero_vocab_rules_gate",
+      "type": "zero_api",
+      "handler": "shell_gate",
+      "cmd": [
+        "python3",
+        "tool/check_vocab_rules.py"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "last_run_utc": "2026-12-02T11:32:08.126692+00:00",
+      "last_result": "Vocab and locale rules check OK"
+    },
+    {
+      "id": "zero_de_gender_check",
+      "type": "zero_api",
+      "handler": "shell_gate",
+      "cmd": [
+        "python3",
+        "tool/ai/packs/de_gender.py",
+        "--check"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "last_run_utc": "2026-12-02T11:32:08.164282+00:00",
+      "last_result": "German gender check: OK"
+    },
+    {
+      "id": "zero_l10n_check",
+      "type": "zero_api",
+      "handler": "shell_gate",
+      "cmd": [
+        "python3",
+        "tool/check_l10n.py"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "last_run_utc": "2026-12-02T11:32:09.179035+00:00",
+      "last_result": "Localization OK: 71 locales x 1388 keys"
+    },
+    {
+      "id": "zero_file_size_check",
+      "type": "zero_api",
+      "handler": "shell_gate",
+      "cmd": [
+        "python3",
+        "tool/check_file_size.py"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "last_run_utc": "2026-12-02T11:32:09.223311+00:00",
+      "last_result": "file sizes OK (limit 400 lines)"
+    },
+    {
+      "id": "api_packs_shard_0",
+      "type": "api",
+      "cmd": [
+        "python3",
+        "tool/ai/packs/packs_agent.py",
+        "--root",
+        ".",
+        "--shard",
+        "0",
+        "--shards",
+        "4"
+      ],
+      "status": "pending",
+      "one_shot": false,
+      "slice_minutes": 10,
+      "cooldown_minutes": 90,
+      "attempts": 0
+    },
+    {
+      "id": "api_packs_shard_1",
+      "type": "api",
+      "cmd": [
+        "python3",
+        "tool/ai/packs/packs_agent.py",
+        "--root",
+        ".",
+        "--shard",
+        "1",
+        "--shards",
+        "4"
+      ],
+      "status": "pending",
+      "one_shot": false,
+      "slice_minutes": 10,
+      "cooldown_minutes": 90,
+      "attempts": 0
+    },
+    {
+      "id": "api_packs_shard_2",
+      "type": "api",
+      "cmd": [
+        "python3",
+        "tool/ai/packs/packs_agent.py",
+        "--root",
+        ".",
+        "--shard",
+        "2",
+        "--shards",
+        "4"
+      ],
+      "status": "pending",
+      "one_shot": false,
+      "slice_minutes": 10,
+      "cooldown_minutes": 90,
+      "attempts": 0
+    },
+    {
+      "id": "api_packs_shard_3",
+      "type": "api",
+      "cmd": [
+        "python3",
+        "tool/ai/packs/packs_agent.py",
+        "--root",
+        ".",
+        "--shard",
+        "3",
+        "--shards",
+        "4"
+      ],
+      "status": "pending",
+      "one_shot": false,
+      "slice_minutes": 10,
+      "cooldown_minutes": 90,
+      "attempts": 0
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+name: Deep Focus Queue Watchdog
+
+on:
+  schedule:
+    - cron: '15 */4 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Queue mode (all, zero-api, api)'
+        required: false
+        default: 'all'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: df-queue-watchdog
+  cancel-in-progress: false
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout claude-dev
+        uses: actions/checkout@v4
+        with:
+          ref: claude-dev
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run continuous queue runner
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          MODE="${{ github.event.inputs.mode || 'all' }}"
+          python3 tool/ai/queue_runner.py --mode "$MODE" --max-minutes 22
+
+      - name: Push queue state & reports to isolated draft branch
+        run: |
+          git config user.name "df-queue-watchdog"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -B ai-drafts/queue-watchdog
+          git add tool/ai/task_queue.json packs/gap_report.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(agents): watchdog progress & gap report"
+            git push -f origin ai-drafts/queue-watchdog
+          else
+            echo "No queue changes to push."
+          fi

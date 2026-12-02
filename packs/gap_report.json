@@ -1,0 +1,136 @@
+{
+  "generated_at_utc": "2026-12-02T11:32:07.597544+00:00",
+  "total_built_langs": 85,
+  "total_entries": 58719,
+  "target_per_lang": 720,
+  "under_target_count": 25,
+  "under_target_priority": [
+    {
+      "lang": "or",
+      "count": 41,
+      "missing": 679
+    },
+    {
+      "lang": "nn",
+      "count": 105,
+      "missing": 615
+    },
+    {
+      "lang": "pt-BR",
+      "count": 147,
+      "missing": 573
+    },
+    {
+      "lang": "ro",
+      "count": 197,
+      "missing": 523
+    },
+    {
+      "lang": "no",
+      "count": 231,
+      "missing": 489
+    },
+    {
+      "lang": "my",
+      "count": 390,
+      "missing": 330
+    },
+    {
+      "lang": "om",
+      "count": 412,
+      "missing": 308
+    },
+    {
+      "lang": "mr",
+      "count": 458,
+      "missing": 262
+    },
+    {
+      "lang": "lv",
+      "count": 657,
+      "missing": 63
+    },
+    {
+      "lang": "mi",
+      "count": 682,
+      "missing": 38
+    },
+    {
+      "lang": "ig",
+      "count": 686,
+      "missing": 34
+    },
+    {
+      "lang": "haw",
+      "count": 687,
+      "missing": 33
+    },
+    {
+      "lang": "lg",
+      "count": 690,
+      "missing": 30
+    },
+    {
+      "lang": "ny",
+      "count": 703,
+      "missing": 17
+    },
+    {
+      "lang": "ha",
+      "count": 704,
+      "missing": 16
+    },
+    {
+      "lang": "hmn",
+      "count": 706,
+      "missing": 14
+    },
+    {
+      "lang": "ky",
+      "count": 708,
+      "missing": 12
+    },
+    {
+      "lang": "ceb",
+      "count": 710,
+      "missing": 10
+    },
+    {
+      "lang": "ht",
+      "count": 711,
+      "missing": 9
+    },
+    {
+      "lang": "am",
+      "count": 712,
+      "missing": 8
+    },
+    {
+      "lang": "gn",
+      "count": 712,
+      "missing": 8
+    },
+    {
+      "lang": "jv",
+      "count": 715,
+      "missing": 5
+    },
+    {
+      "lang": "mn",
+      "count": 715,
+      "missing": 5
+    },
+    {
+      "lang": "kk",
+      "count": 716,
+      "missing": 4
+    },
+    {
+      "lang": "ln",
+      "count": 718,
+      "missing": 2
+    }
+  ],
+  "bad_json": [],
+  "forbidden_found": []
+}
