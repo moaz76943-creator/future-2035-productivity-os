@@ -5113,6 +5113,18 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Rejouer';
+
+  @override
+  String get gameTypeTitle => 'Écrire la réponse';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Ces cartes sont difficiles à saisir (kanji ou kana). Essayez Associer les paires ou Exercice rapide.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Meilleur : $percent %';
+  }
 }
 
 /// The translations for French, as used in Canada (`fr_CA`).

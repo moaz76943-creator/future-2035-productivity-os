@@ -5073,4 +5073,16 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Új játék';
+
+  @override
+  String get gameTypeTitle => 'Válasz begépelése';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Ezeket a kártyákat nehéz begépelni (kandzsi vagy kana). Próbáld a Párosítást vagy a Gyors gyakorlást.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Legjobb: $percent%';
+  }
 }

@@ -5085,4 +5085,16 @@ class AppLocalizationsBg extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Играй отново';
+
+  @override
+  String get gameTypeTitle => 'Писане на отговора';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Тези карти са трудни за изписване (кандзи или кана). Опитайте «Свържи двойките» или «Бързо упражнение».';
+
+  @override
+  String gameBest(int percent) {
+    return 'Най-добър: $percent%';
+  }
 }

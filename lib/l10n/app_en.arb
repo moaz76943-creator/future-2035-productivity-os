@@ -6762,5 +6762,22 @@
   "gamePlayAgain": "Play again",
   "@gamePlayAgain": {
     "description": "Game summary: play again button"
+  },
+  "gameTypeTitle": "Type the answer",
+  "@gameTypeTitle": {
+    "description": "Game name: type the meaning"
+  },
+  "gameTypeUnsupported": "These cards are hard to type (kanji or kana). Try Match pairs or Quick drill.",
+  "@gameTypeUnsupported": {
+    "description": "Typing game: these cards cannot be typed on an ordinary keyboard"
+  },
+  "gameBest": "Best: {percent}%",
+  "@gameBest": {
+    "description": "Best score of a game in percent",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
   }
 }

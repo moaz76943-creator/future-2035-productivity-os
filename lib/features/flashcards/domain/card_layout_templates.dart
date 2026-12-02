@@ -6,9 +6,7 @@ enum CardTemplate { vocabulary, twoTranslations, questionAnswer, definition, gra
 
 CardLayout templateLayout(CardTemplate t, {required String Function(String key) name}) =>
     switch (t) {
-      CardTemplate.vocabulary => const CardLayout(
-        
-      ),
+      CardTemplate.vocabulary => const CardLayout(),
       CardTemplate.twoTranslations => CardLayout(
         customFields: [CustomField(id: 'c1', name: name('translation2'), isTranslation: true)],
       ),

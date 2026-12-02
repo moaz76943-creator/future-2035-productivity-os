@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Hitra vaja",
   "gameMatchHint": "Tapnite besedo, nato njen pomen.",
   "gameNeedCards": "Dodajte vsaj 4 kartice, da boste lahko igrali to igro.",
-  "gamePlayAgain": "Igraj znova"
+  "gamePlayAgain": "Igraj znova",
+  "gameTypeTitle": "Vpiši odgovor",
+  "gameTypeUnsupported": "Te kartice je težko natipkati (kandži ali kana). Poskusite Poveži pare ali Hitro vajo.",
+  "gameBest": "Najboljše: {percent}%"
 }

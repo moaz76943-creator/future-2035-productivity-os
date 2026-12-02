@@ -5241,4 +5241,16 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'العب مجددًا';
+
+  @override
+  String get gameTypeTitle => 'اكتب الجواب';
+
+  @override
+  String get gameTypeUnsupported =>
+      'يصعب كتابة هذه البطاقات (كانجي أو كانا). جرّب «وصّل الأزواج» أو «تدريب سريع».';
+
+  @override
+  String gameBest(int percent) {
+    return 'الأفضل: $percent%';
+  }
 }

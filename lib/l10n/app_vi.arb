@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Luyện nhanh",
   "gameMatchHint": "Chạm vào một từ, rồi chạm vào nghĩa của nó.",
   "gameNeedCards": "Thêm ít nhất 4 thẻ để chơi trò này.",
-  "gamePlayAgain": "Chơi lại"
+  "gamePlayAgain": "Chơi lại",
+  "gameTypeTitle": "Gõ đáp án",
+  "gameTypeUnsupported": "Khó gõ các thẻ này (kanji hoặc kana). Hãy thử Ghép cặp hoặc Luyện nhanh.",
+  "gameBest": "Tốt nhất: {percent}%"
 }

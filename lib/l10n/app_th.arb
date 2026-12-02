@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "ฝึกแบบเร็ว",
   "gameMatchHint": "แตะคำ แล้วแตะความหมายของคำนั้น",
   "gameNeedCards": "เพิ่มการ์ดอย่างน้อย 4 ใบเพื่อเล่นเกมนี้",
-  "gamePlayAgain": "เล่นอีกครั้ง"
+  "gamePlayAgain": "เล่นอีกครั้ง",
+  "gameTypeTitle": "พิมพ์คำตอบ",
+  "gameTypeUnsupported": "การ์ดเหล่านี้พิมพ์ยาก (คันจิหรือคานะ) ลองใช้ «จับคู่» หรือ «ฝึกแบบเร็ว»",
+  "gameBest": "ดีที่สุด: {percent}%"
 }

@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "দ্রুত অনুশীলন",
   "gameMatchHint": "একটি শব্দে ট্যাপ করুন, তারপর তার অর্থে।",
   "gameNeedCards": "এই গেম খেলতে অন্তত 4টি কার্ড যোগ করুন।",
-  "gamePlayAgain": "আবার খেলুন"
+  "gamePlayAgain": "আবার খেলুন",
+  "gameTypeTitle": "উত্তর টাইপ করুন",
+  "gameTypeUnsupported": "এই কার্ডগুলো টাইপ করা কঠিন (কাঞ্জি বা কানা)। «জোড়া মেলাও» বা «দ্রুত অনুশীলন» চেষ্টা করুন।",
+  "gameBest": "সেরা: {percent}%"
 }

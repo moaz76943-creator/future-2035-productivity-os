@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Pikaharjoitus",
   "gameMatchHint": "Napauta sanaa ja sitten sen merkitystä.",
   "gameNeedCards": "Lisää vähintään 4 korttia pelataksesi tätä peliä.",
-  "gamePlayAgain": "Pelaa uudelleen"
+  "gamePlayAgain": "Pelaa uudelleen",
+  "gameTypeTitle": "Kirjoita vastaus",
+  "gameTypeUnsupported": "Näitä kortteja on vaikea kirjoittaa (kanji tai kana). Kokeile Yhdistä parit tai Pikaharjoitus.",
+  "gameBest": "Paras: {percent}%"
 }

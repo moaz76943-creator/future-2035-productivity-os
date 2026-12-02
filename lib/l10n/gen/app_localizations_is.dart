@@ -5080,4 +5080,16 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Spila aftur';
+
+  @override
+  String get gameTypeTitle => 'Skrifa svarið';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Þessi spjöld eru erfið að slá inn (kanji eða kana). Prófaðu Para saman pör eða Hraða æfingu.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Besti árangur: $percent%';
+  }
 }

@@ -33,6 +33,7 @@ import '../application/deck_view_prefs.dart';
 import '../application/flashcards_providers.dart';
 import '../application/listen_controller.dart';
 import '../domain/card_game.dart' show GameKind;
+import 'game_meta.dart';
 import '../domain/speech_language.dart';
 import '../domain/world_languages.dart';
 import 'widgets/card_table.dart';
@@ -58,7 +59,7 @@ part 'deck_screen/deck_menu.dart';
 
 const _hue = ModuleHue.flashcards;
 
-enum _DeckMenu { gameMatch, gameDrill, paste, importFile, exportJson, exportCsv, edit, stats, layout, speech, delete }
+enum _DeckMenu { paste, importFile, exportJson, exportCsv, edit, stats, layout, speech, delete }
 
 /// Card list filters.
 enum _CardFilter { all, newCards, due, hard, favorites, suspended }

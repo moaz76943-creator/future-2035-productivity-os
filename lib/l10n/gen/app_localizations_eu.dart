@@ -5099,4 +5099,16 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Jokatu berriro';
+
+  @override
+  String get gameTypeTitle => 'Idatzi erantzuna';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Txartel hauek zailak dira idazteko (kanji edo kana). Saiatu Lotu bikoteak edo Praktika azkarra.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Onena: $percent%';
+  }
 }

@@ -5073,6 +5073,18 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Jugar de nuevo';
+
+  @override
+  String get gameTypeTitle => 'Escribir la respuesta';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Estas tarjetas son difíciles de escribir (kanji o kana). Prueba Une las parejas o Práctica rápida.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Mejor: $percent%';
+  }
 }
 
 /// The translations for Spanish Castilian, as used in Latin America and the Caribbean (`es_419`).

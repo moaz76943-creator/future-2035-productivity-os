@@ -1,5 +1,4 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:future_os/core/database/app_database.dart';
 import 'package:future_os/features/flashcards/data/flashcards_repository.dart';
 import 'package:future_os/features/flashcards/domain/card_game.dart';
 import 'package:future_os/features/flashcards/presentation/card_game_screen.dart';
@@ -88,6 +87,59 @@ void main() {
       await closeEnv(tester, env);
     });
   }
+
+  for (final tag in ['en', 'ar']) {
+    testWidgets('typing game: right, close and wrong answers, best score kept ($tag)', (
+      tester,
+    ) async {
+      final env = TestEnv();
+      final deck = await _deck(tester, env, _pairs);
+      await pumpScreen(
+        tester,
+        CardGameScreen(deckId: deck, kind: GameKind.type),
+        localeTag: tag,
+        env: env,
+      );
+      await settle(tester);
+      final l10n = AppLocalizations.of(tester.element(find.byType(CardGameScreen)));
+      for (var i = 0; i < _pairs.length; i++) {
+        final word = tester.widget<Text>(find.byKey(const Key('typeQuestion'))).data!;
+        // The first card is answered wrong on purpose, the rest right.
+        await tester.enterText(
+          find.byKey(const Key('typeField')),
+          i == 0 ? 'zzzzzz' : _pairs[word]!,
+        );
+        await tester.pump();
+        await tester.ensureVisible(find.byKey(const Key('typeCheck')));
+        await tester.tap(find.byKey(const Key('typeCheck')));
+        await tester.pump(const Duration(milliseconds: 100));
+        expect(find.byKey(const Key('typeNext')), findsOneWidget, reason: 'check at card $i');
+        await tester.ensureVisible(find.byKey(const Key('typeNext')));
+        await tester.tap(find.byKey(const Key('typeNext')));
+        await tester.pump();
+      }
+      await settle(tester);
+      expect(find.text(l10n.studyMistakes(1)), findsOneWidget);
+      expect(find.text(l10n.gameBest(75)), findsOneWidget);
+      final rows = await tester.runAsync(() => env.db.select(env.db.cardReviews).get());
+      expect(rows, isEmpty);
+      await closeEnv(tester, env);
+    });
+  }
+
+  testWidgets('typing game: kanji answers are not offered for typing', (tester) async {
+    final env = TestEnv();
+    final deck = await _deck(tester, env, {'水': '水道', '火': '火事', '木': '木材', '金': '金貨'});
+    await pumpScreen(
+      tester,
+      CardGameScreen(deckId: deck, kind: GameKind.type),
+      env: env,
+    );
+    await settle(tester);
+    final l10n = AppLocalizations.of(tester.element(find.byType(CardGameScreen)));
+    expect(find.text(l10n.gameTypeUnsupported), findsOneWidget);
+    await closeEnv(tester, env);
+  });
 
   testWidgets('too few cards: a clear message instead of a broken game', (tester) async {
     final env = TestEnv();

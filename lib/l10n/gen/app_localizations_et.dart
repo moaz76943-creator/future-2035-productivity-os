@@ -5068,4 +5068,16 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Mängi uuesti';
+
+  @override
+  String get gameTypeTitle => 'Kirjuta vastus';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Neid kaarte on raske trükkida (kandži või kana). Proovi Ühenda paarid või Kiire harjutus.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Parim: $percent%';
+  }
 }

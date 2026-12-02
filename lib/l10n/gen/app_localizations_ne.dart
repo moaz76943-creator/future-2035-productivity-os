@@ -5060,4 +5060,16 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'फेरि खेल्नुहोस्';
+
+  @override
+  String get gameTypeTitle => 'उत्तर टाइप गर्नुहोस्';
+
+  @override
+  String get gameTypeUnsupported =>
+      'यी कार्डहरू टाइप गर्न गाह्रो छ (कान्जी वा काना)। «जोडा मिलाउनुहोस्» वा «छिटो अभ्यास» प्रयास गर्नुहोस्।';
+
+  @override
+  String gameBest(int percent) {
+    return 'उत्कृष्ट: $percent%';
+  }
 }

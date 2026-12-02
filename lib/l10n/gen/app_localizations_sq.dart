@@ -5073,4 +5073,16 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Luaj përsëri';
+
+  @override
+  String get gameTypeTitle => 'Shkruaj përgjigjen';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Këto karta janë të vështira për t\'u shtypur (kanxhi ose kana). Provo Çifto ose Ushtrim i shpejtë.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Më e mira: $percent%';
+  }
 }

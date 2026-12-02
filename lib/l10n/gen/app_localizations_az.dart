@@ -5067,4 +5067,16 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Yenidən oyna';
+
+  @override
+  String get gameTypeTitle => 'Cavabı yaz';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Bu kartları yazmaq çətindir (kanci və ya kana). «Cütləri uyğunlaşdır» və ya «Sürətli məşq» sınayın.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Ən yaxşı: $percent%';
+  }
 }

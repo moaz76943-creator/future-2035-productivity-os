@@ -5116,4 +5116,16 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'නැවත ක්‍රීඩා කරන්න';
+
+  @override
+  String get gameTypeTitle => 'පිළිතුර ටයිප් කරන්න';
+
+  @override
+  String get gameTypeUnsupported =>
+      'මෙම කාඩ් පත් ටයිප් කිරීමට අපහසුයි (කන්ජි හෝ කානා). «යුගල ගළපන්න» හෝ «ඉක්මන් පුහුණුව» උත්සාහ කරන්න.';
+
+  @override
+  String gameBest(int percent) {
+    return 'හොඳම: $percent%';
+  }
 }

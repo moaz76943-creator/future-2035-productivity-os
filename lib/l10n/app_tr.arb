@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Hızlı alıştırma",
   "gameMatchHint": "Bir kelimeye, sonra anlamına dokunun.",
   "gameNeedCards": "Bu oyunu oynamak için en az 4 kart ekleyin.",
-  "gamePlayAgain": "Tekrar oyna"
+  "gamePlayAgain": "Tekrar oyna",
+  "gameTypeTitle": "Cevabı yaz",
+  "gameTypeUnsupported": "Bu kartları yazmak zor (kanji veya kana). Çiftleri eşleştir veya Hızlı alıştırma'yı deneyin.",
+  "gameBest": "En iyi: %{percent}"
 }

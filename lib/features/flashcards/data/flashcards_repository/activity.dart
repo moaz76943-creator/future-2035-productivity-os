@@ -76,6 +76,11 @@ extension FlashcardsActivity on FlashcardsRepository {
         if (i >= 0 && i < 7) week[i]++;
       }
     }
+    days.addAll(
+      (await gameDays()).where(
+        (d) => !d.isBefore(DateTime(today.year - 1, today.month, today.day)),
+      ),
+    );
     var focusSeconds = 0;
     for (final (end, secs) in focus) {
       final d = StudyStreak.day(end);

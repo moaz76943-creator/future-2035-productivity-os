@@ -5079,4 +5079,16 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Խաղալ նորից';
+
+  @override
+  String get gameTypeTitle => 'Մուտքագրել պատասխանը';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Այս քարտերը դժվար է մուտքագրել (կանջի կամ կանա)։ Փորձեք «Համապատասխանեցրու զույգերը» կամ «Արագ վարժանք»։';
+
+  @override
+  String gameBest(int percent) {
+    return 'Լավագույնը՝ $percent%';
+  }
 }

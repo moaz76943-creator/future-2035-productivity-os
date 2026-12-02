@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Pràctica ràpida",
   "gameMatchHint": "Toca una paraula i després el seu significat.",
   "gameNeedCards": "Afegeix almenys 4 targetes per jugar a aquest joc.",
-  "gamePlayAgain": "Torna a jugar"
+  "gamePlayAgain": "Torna a jugar",
+  "gameTypeTitle": "Escriu la resposta",
+  "gameTypeUnsupported": "Aquestes targetes són difícils d'escriure (kanji o kana). Prova Uneix parelles o Pràctica ràpida.",
+  "gameBest": "Millor: {percent}%"
 }

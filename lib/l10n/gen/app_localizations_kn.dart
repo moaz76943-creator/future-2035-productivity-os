@@ -5128,4 +5128,16 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'ಮತ್ತೆ ಆಡಿ';
+
+  @override
+  String get gameTypeTitle => 'ಉತ್ತರ ಟೈಪ್ ಮಾಡಿ';
+
+  @override
+  String get gameTypeUnsupported =>
+      'ಈ ಕಾರ್ಡ್‌ಗಳನ್ನು ಟೈಪ್ ಮಾಡುವುದು ಕಷ್ಟ (ಕಾಂಜಿ ಅಥವಾ ಕಾನಾ). «ಜೋಡಿಗಳನ್ನು ಹೊಂದಿಸಿ» ಅಥವಾ «ತ್ವರಿತ ಅಭ್ಯಾಸ» ಪ್ರಯತ್ನಿಸಿ.';
+
+  @override
+  String gameBest(int percent) {
+    return 'ಅತ್ಯುತ್ತಮ: $percent%';
+  }
 }

@@ -4834,4 +4834,15 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'もう一度遊ぶ';
+
+  @override
+  String get gameTypeTitle => '答えを入力';
+
+  @override
+  String get gameTypeUnsupported => 'このカードは入力しにくい（漢字・かな）ため、「ペアをつなぐ」か「クイックドリル」をお試しください。';
+
+  @override
+  String gameBest(int percent) {
+    return 'ベスト: $percent%';
+  }
 }

@@ -63,7 +63,7 @@ class _DrillBoardState extends State<_DrillBoard> {
   void _next() {
     if (!mounted) return;
     if (_index + 1 >= widget.cards.length) {
-      widget.onFinished(_GameResult(widget.cards.length, List.of(_missed)));
+      widget.onFinished(_GameResult(widget.cards, List.of(_missed)));
       return;
     }
     setState(() {

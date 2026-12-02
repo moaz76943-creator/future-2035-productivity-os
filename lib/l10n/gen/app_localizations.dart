@@ -8676,6 +8676,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Play again'**
   String get gamePlayAgain;
+
+  /// Game name: type the meaning
+  ///
+  /// In en, this message translates to:
+  /// **'Type the answer'**
+  String get gameTypeTitle;
+
+  /// Typing game: these cards cannot be typed on an ordinary keyboard
+  ///
+  /// In en, this message translates to:
+  /// **'These cards are hard to type (kanji or kana). Try Match pairs or Quick drill.'**
+  String get gameTypeUnsupported;
+
+  /// Best score of a game in percent
+  ///
+  /// In en, this message translates to:
+  /// **'Best: {percent}%'**
+  String gameBest(int percent);
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

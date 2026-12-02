@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Esercizio veloce",
   "gameMatchHint": "Tocca una parola, poi il suo significato.",
   "gameNeedCards": "Aggiungi almeno 4 schede per giocare.",
-  "gamePlayAgain": "Gioca ancora"
+  "gamePlayAgain": "Gioca ancora",
+  "gameTypeTitle": "Scrivi la risposta",
+  "gameTypeUnsupported": "Queste schede sono difficili da digitare (kanji o kana). Prova Abbina le coppie o Esercizio veloce.",
+  "gameBest": "Migliore: {percent}%"
 }

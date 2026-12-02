@@ -11,7 +11,9 @@ extension CardLayoutMutations on CardLayout {
   }) {
     if (customFields.length >= CardLayout.maxCustomFields || name.trim().isEmpty) return this;
     final trimmed = name.trim();
-    final capped = trimmed.length > CardLayout.maxLabel ? trimmed.substring(0, CardLayout.maxLabel) : trimmed;
+    final capped = trimmed.length > CardLayout.maxLabel
+        ? trimmed.substring(0, CardLayout.maxLabel)
+        : trimmed;
     final resolvedSide = face == 0 ? CardSide.front : side;
     return copyWith(
       customFields: [
@@ -32,7 +34,9 @@ extension CardLayoutMutations on CardLayout {
   CardLayout renameCustomField(String id, String newName) {
     final trimmed = newName.trim();
     if (trimmed.isEmpty) return this;
-    final capped = trimmed.length > CardLayout.maxLabel ? trimmed.substring(0, CardLayout.maxLabel) : trimmed;
+    final capped = trimmed.length > CardLayout.maxLabel
+        ? trimmed.substring(0, CardLayout.maxLabel)
+        : trimmed;
     return copyWith(
       customFields: [for (final f in customFields) f.id == id ? f.copyWith(name: capped) : f],
     );
@@ -56,8 +60,12 @@ extension CardLayoutMutations on CardLayout {
   }
 
   /// Removes a custom field from the layout (card JSON values remain intact).
-  CardLayout removeCustomField(String id) =>
-      copyWith(customFields: [for (final f in customFields) if (f.id != id) f]);
+  CardLayout removeCustomField(String id) => copyWith(
+    customFields: [
+      for (final f in customFields)
+        if (f.id != id) f,
+    ],
+  );
 
   /// Adds a new face (index >= 2) to support multi-sided cards.
   CardLayout addFace({String label = '', String lang = ''}) {
@@ -65,17 +73,29 @@ extension CardLayoutMutations on CardLayout {
     if (current.length >= CardLayout.maxFaces) return this;
     final nextIdx = current.length;
     return copyWith(
-      faces: [...current, CardFace(index: nextIdx, label: label.trim(), lang: lang.trim())],
+      faces: [
+        ...current,
+        CardFace(index: nextIdx, label: label.trim(), lang: lang.trim()),
+      ],
     );
   }
 
   /// Renames or sets the speech language for face [index].
-  CardLayout updateFace(int index, {String? label, String? lang, String? voice, double? rate, int? repeat}) {
+  CardLayout updateFace(
+    int index, {
+    String? label,
+    String? lang,
+    String? voice,
+    double? rate,
+    int? repeat,
+  }) {
     if (index < 0 || index >= CardLayout.maxFaces) return this;
     final current = effectiveFaces;
     final updated = [
       for (final f in current)
-        f.index == index ? f.copyWith(label: label, lang: lang, voice: voice, rate: rate, repeat: repeat) : f,
+        f.index == index
+            ? f.copyWith(label: label, lang: lang, voice: voice, rate: rate, repeat: repeat)
+            : f,
     ];
     return copyWith(
       faces: updated,

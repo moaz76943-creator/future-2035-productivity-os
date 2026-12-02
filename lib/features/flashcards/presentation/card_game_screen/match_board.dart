@@ -103,7 +103,7 @@ class _MatchBoardState extends State<_MatchBoard> {
   void _next() {
     if (!mounted) return;
     if (_round + 1 >= widget.rounds.length) {
-      widget.onFinished(_GameResult(_total, List.of(_missed)));
+      widget.onFinished(_GameResult([for (final r in widget.rounds) ...r], List.of(_missed)));
       return;
     }
     setState(() {

@@ -46,14 +46,16 @@ String chosen(List<String> keys, int n, String locale) {
   for (final k in keys) {
     slots[_slot[k] ?? k] = k; // a later branch replaces an earlier one, as in Flutter
   }
-  return Intl.pluralLogic<String>(n,
-      locale: locale,
-      zero: slots['zero'],
-      one: slots['one'],
-      two: slots['two'],
-      few: slots['few'],
-      many: slots['many'],
-      other: slots['other'] ?? 'other');
+  return Intl.pluralLogic<String>(
+    n,
+    locale: locale,
+    zero: slots['zero'],
+    one: slots['one'],
+    two: slots['two'],
+    few: slots['few'],
+    many: slots['many'],
+    other: slots['other'] ?? 'other',
+  );
 }
 
 void main() {
@@ -63,7 +65,8 @@ void main() {
     final code = row['code'] as String;
     final locale = row['intl'] as String;
     test('plural branches fit the numbers they are shown for: $code', () {
-      final arb = jsonDecode(File('lib/l10n/app_$code.arb').readAsStringSync()) as Map<String, dynamic>;
+      final arb =
+          jsonDecode(File('lib/l10n/app_$code.arb').readAsStringSync()) as Map<String, dynamic>;
       final problems = <String>[];
       arb.forEach((key, value) {
         if (key.startsWith('@') || value is! String) return;

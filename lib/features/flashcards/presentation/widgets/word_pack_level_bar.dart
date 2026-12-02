@@ -29,15 +29,33 @@ class WordPackLevelBar extends StatelessWidget {
         spacing: Space.xs,
         runSpacing: Space.xs,
         children: [
-          _pill(context, key: const Key('wordLevel_all'), label: '$scale · $totalWords', active: selected == null, onTap: () => onSelected(null)),
+          _pill(
+            context,
+            key: const Key('wordLevel_all'),
+            label: '$scale · $totalWords',
+            active: selected == null,
+            onTap: () => onSelected(null),
+          ),
           for (final e in levelCounts.entries)
-            _pill(context, key: Key('wordLevel_${e.key}'), label: '${e.key} · ${e.value}', active: selected == e.key, onTap: () => onSelected(selected == e.key ? null : e.key)),
+            _pill(
+              context,
+              key: Key('wordLevel_${e.key}'),
+              label: '${e.key} · ${e.value}',
+              active: selected == e.key,
+              onTap: () => onSelected(selected == e.key ? null : e.key),
+            ),
         ],
       ),
     );
   }
 
-  Widget _pill(BuildContext context, {required Key key, required String label, required bool active, required VoidCallback onTap}) {
+  Widget _pill(
+    BuildContext context, {
+    required Key key,
+    required String label,
+    required bool active,
+    required VoidCallback onTap,
+  }) {
     final scheme = Theme.of(context).colorScheme;
     return Material(
       key: key,
@@ -65,7 +83,11 @@ class WordPackLevelBar extends StatelessWidget {
 }
 
 /// Pinch-to-zoom preview dialog for shared concept WebP illustrations.
-Future<void> showConceptMediaPreview(BuildContext context, {required String title, required String imageUrl}) => showDialog<void>(
+Future<void> showConceptMediaPreview(
+  BuildContext context, {
+  required String title,
+  required String imageUrl,
+}) => showDialog<void>(
   context: context,
   builder: (ctx) => Dialog(
     backgroundColor: ctx.lux.surface,
@@ -77,8 +99,13 @@ Future<void> showConceptMediaPreview(BuildContext context, {required String titl
         children: [
           Row(
             children: [
-              Expanded(child: Text(title, style: ctx.text.titleLarge, overflow: TextOverflow.ellipsis)),
-              IconButton(onPressed: () => Navigator.of(ctx).pop(), icon: const Icon(Icons.close_rounded)),
+              Expanded(
+                child: Text(title, style: ctx.text.titleLarge, overflow: TextOverflow.ellipsis),
+              ),
+              IconButton(
+                onPressed: () => Navigator.of(ctx).pop(),
+                icon: const Icon(Icons.close_rounded),
+              ),
             ],
           ),
           const SizedBox(height: Space.sm),
@@ -91,7 +118,8 @@ Future<void> showConceptMediaPreview(BuildContext context, {required String titl
               child: Image.network(
                 imageUrl,
                 fit: BoxFit.contain,
-                errorBuilder: (_, _, _) => const Center(child: Icon(Icons.broken_image_outlined, size: 48)),
+                errorBuilder: (_, _, _) =>
+                    const Center(child: Icon(Icons.broken_image_outlined, size: 48)),
               ),
             ),
           ),

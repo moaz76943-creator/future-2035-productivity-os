@@ -5163,4 +5163,16 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Zagraj ponownie';
+
+  @override
+  String get gameTypeTitle => 'Wpisz odpowiedź';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Te fiszki trudno wpisać (kanji lub kana). Wypróbuj Połącz pary lub Szybkie ćwiczenie.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Najlepszy: $percent%';
+  }
 }

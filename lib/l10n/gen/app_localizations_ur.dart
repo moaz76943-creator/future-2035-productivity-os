@@ -5057,4 +5057,16 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'دوبارہ کھیلیں';
+
+  @override
+  String get gameTypeTitle => 'جواب ٹائپ کریں';
+
+  @override
+  String get gameTypeUnsupported =>
+      'ان کارڈز کو ٹائپ کرنا مشکل ہے (کانجی یا کانا)۔ «جوڑے ملائیں» یا «تیز مشق» آزمائیں۔';
+
+  @override
+  String gameBest(int percent) {
+    return 'بہترین: $percent%';
+  }
 }

@@ -5096,4 +5096,16 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Παίξτε ξανά';
+
+  @override
+  String get gameTypeTitle => 'Πληκτρολόγηση απάντησης';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Αυτές οι κάρτες είναι δύσκολο να πληκτρολογηθούν (κάντζι ή κάνα). Δοκιμάστε Αντιστοίχιση ζευγών ή Γρήγορη εξάσκηση.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Καλύτερο: $percent%';
+  }
 }

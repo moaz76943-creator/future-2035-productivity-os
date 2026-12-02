@@ -6,9 +6,12 @@ import '../../../core/database/app_database.dart';
 import 'study.dart';
 import 'world_languages.dart';
 
-/// The training games of a deck. They only practise: no rating is stored,
+/// The training games of a deck. To add one: a value here, a board in
+/// presentation/card_game_screen/, a case in `_board` and in `gameTitle`/`gameIcon`
+/// (the compiler lists every switch that needs it); the deck menu picks it up by itself.
+/// They only practise: no rating is stored,
 /// so they can never disturb the FSRS schedule of the normal review.
-enum GameKind { match, drill }
+enum GameKind { match, drill, type }
 
 GameKind? gameKindFromName(String? s) => GameKind.values.asNameMap()[s];
 
@@ -38,6 +41,31 @@ abstract final class GameRules {
   /// language, so an Arabic word inside an English UI (and the reverse) is
   /// laid out correctly.
   static bool isRtl(String text) => Bidi.detectRtlDirectionality(text);
+
+  /// Cards a game can use. Typing needs a side that can be typed on an
+  /// ordinary keyboard; the others take every playable card.
+  static List<CardRow> forGame(GameKind kind, Iterable<CardRow> cards) {
+    final ok = playable(cards);
+    return kind == GameKind.type
+        ? [
+            for (final c in ok)
+              if (typeReversed(c) != null) c,
+          ]
+        : ok;
+  }
+
+  /// Characters that are impractical to type from a card (kanji and kana:
+  /// many homophones, composing keyboards): such a side is never the answer.
+  static bool typable(String text) =>
+      !text.runes.any((r) => r >= 0x3040 && r <= 0x30FF || r >= 0x3400 && r <= 0x9FFF);
+
+  /// Which way a card is asked when typing: false = front asked, back typed;
+  /// true = back asked, front typed; null = neither side can be typed.
+  static bool? typeReversed(CardRow c) {
+    if (typable(tileText(c.back))) return false;
+    if (typable(tileText(c.front))) return true;
+    return null;
+  }
 
   /// Cards that can be played: both sides filled, and the two sides differ.
   static List<CardRow> playable(Iterable<CardRow> cards) => [

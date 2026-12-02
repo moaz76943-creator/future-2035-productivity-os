@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Hurtig træning",
   "gameMatchHint": "Tryk på et ord og derefter på dets betydning.",
   "gameNeedCards": "Tilføj mindst 4 kort for at spille dette spil.",
-  "gamePlayAgain": "Spil igen"
+  "gamePlayAgain": "Spil igen",
+  "gameTypeTitle": "Skriv svaret",
+  "gameTypeUnsupported": "Disse kort er svære at skrive (kanji eller kana). Prøv Match par eller Hurtig træning.",
+  "gameBest": "Bedste: {percent}%"
 }

@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Brza vježba",
   "gameMatchHint": "Dodirnite riječ, a zatim njezino značenje.",
   "gameNeedCards": "Dodajte barem 4 kartice za igranje ove igre.",
-  "gamePlayAgain": "Igraj ponovno"
+  "gamePlayAgain": "Igraj ponovno",
+  "gameTypeTitle": "Upiši odgovor",
+  "gameTypeUnsupported": "Ove kartice je teško tipkati (kanji ili kana). Probajte Spoji parove ili Brzu vježbu.",
+  "gameBest": "Najbolje: {percent}%"
 }

@@ -4970,4 +4970,16 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Main lagi';
+
+  @override
+  String get gameTypeTitle => 'Taip jawapan';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Kad ini sukar ditaip (kanji atau kana). Cuba Padankan pasangan atau Latihan pantas.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Terbaik: $percent%';
+  }
 }

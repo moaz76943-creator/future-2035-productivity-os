@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Snelle oefening",
   "gameMatchHint": "Tik op een woord en daarna op de betekenis.",
   "gameNeedCards": "Voeg minstens 4 kaarten toe om dit spel te spelen.",
-  "gamePlayAgain": "Opnieuw spelen"
+  "gamePlayAgain": "Opnieuw spelen",
+  "gameTypeTitle": "Het antwoord typen",
+  "gameTypeUnsupported": "Deze kaarten zijn lastig te typen (kanji of kana). Probeer Koppel de paren of Snelle oefening.",
+  "gameBest": "Beste: {percent}%"
 }

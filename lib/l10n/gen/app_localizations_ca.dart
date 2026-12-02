@@ -5084,4 +5084,16 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Torna a jugar';
+
+  @override
+  String get gameTypeTitle => 'Escriu la resposta';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Aquestes targetes són difícils d\'escriure (kanji o kana). Prova Uneix parelles o Pràctica ràpida.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Millor: $percent%';
+  }
 }

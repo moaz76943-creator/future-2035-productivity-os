@@ -5071,4 +5071,16 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'फिर से खेलें';
+
+  @override
+  String get gameTypeTitle => 'उत्तर लिखें';
+
+  @override
+  String get gameTypeUnsupported =>
+      'इन कार्ड को टाइप करना कठिन है (कांजी या काना)। «जोड़े मिलाएँ» या «तेज़ अभ्यास» आज़माएँ।';
+
+  @override
+  String gameBest(int percent) {
+    return 'सर्वश्रेष्ठ: $percent%';
+  }
 }

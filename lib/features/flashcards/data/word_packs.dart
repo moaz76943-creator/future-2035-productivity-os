@@ -1,4 +1,5 @@
 import 'dart:convert';
+
 import 'package:http/http.dart' as http;
 
 /// Downloadable word lists by topic, one file per language, built by the helper
@@ -32,10 +33,29 @@ class WordPack {
   final Map<String, String> fallbackMeanings;
 
   static const _levelOrder = [
-    'A1', 'A2', 'B1', 'B2', 'C1', 'C2',
-    'N5', 'N4', 'N3', 'N2', 'N1',
-    'HSK1', 'HSK2', 'HSK3', 'HSK4', 'HSK5', 'HSK6',
-    'TOPIK1', 'TOPIK2', 'TOPIK3', 'TOPIK4', 'TOPIK5', 'TOPIK6',
+    'A1',
+    'A2',
+    'B1',
+    'B2',
+    'C1',
+    'C2',
+    'N5',
+    'N4',
+    'N3',
+    'N2',
+    'N1',
+    'HSK1',
+    'HSK2',
+    'HSK3',
+    'HSK4',
+    'HSK5',
+    'HSK6',
+    'TOPIK1',
+    'TOPIK2',
+    'TOPIK3',
+    'TOPIK4',
+    'TOPIK5',
+    'TOPIK6',
   ];
 
   static (String, List<String>) _scaleFor(String code) {
@@ -53,11 +73,10 @@ class WordPack {
     if (j is! Map) return const WordPack(names: {}, items: {});
 
     Map<String, String> mapOfStrings(Object? v) => {
-          if (v is Map)
-            for (final e in v.entries)
-              if (e.value is String && '${e.value}'.trim().isNotEmpty)
-                '${e.key}': '${e.value}'.trim(),
-        };
+      if (v is Map)
+        for (final e in v.entries)
+          if (e.value is String && '${e.value}'.trim().isNotEmpty) '${e.key}': '${e.value}'.trim(),
+    };
 
     final langCode = '${j['lang'] ?? code ?? ''}'.trim();
     final (defaultScale, labels) = _scaleFor(langCode);
@@ -165,15 +184,13 @@ class WordPack {
 
   /// Words of one branch: concept key -> word (optionally filtered by level).
   Map<String, String> branch(String key, {String? level}) => {
-        for (final e in items.entries)
-          if (e.key.startsWith('$key.') && (level == null || levels[e.key] == level))
-            e.key: e.value,
-      };
+    for (final e in items.entries)
+      if (e.key.startsWith('$key.') && (level == null || levels[e.key] == level)) e.key: e.value,
+  };
 }
 
 /// Pack file code for an app language tag (pt-BR -> pt, zh-TW -> zh_Hant).
-String packCode(String tag) =>
-    tag == 'zh-TW' ? 'zh_Hant' : tag.split('-').first;
+String packCode(String tag) => tag == 'zh-TW' ? 'zh_Hant' : tag.split('-').first;
 
 abstract interface class WordPackSource {
   Future<WordPack> load(String code);

@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Schnelltraining",
   "gameMatchHint": "Tippe auf ein Wort und dann auf seine Bedeutung.",
   "gameNeedCards": "Füge mindestens 4 Karten hinzu, um dieses Spiel zu spielen.",
-  "gamePlayAgain": "Nochmal spielen"
+  "gamePlayAgain": "Nochmal spielen",
+  "gameTypeTitle": "Antwort eintippen",
+  "gameTypeUnsupported": "Diese Karten sind schwer zu tippen (Kanji oder Kana). Probiere Paare zuordnen oder Schnelltraining.",
+  "gameBest": "Bestwert: {percent}%"
 }

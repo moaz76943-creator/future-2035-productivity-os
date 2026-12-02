@@ -5071,4 +5071,16 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'మళ్లీ ఆడండి';
+
+  @override
+  String get gameTypeTitle => 'సమాధానాన్ని టైప్ చేయి';
+
+  @override
+  String get gameTypeUnsupported =>
+      'ఈ కార్డ్‌లను టైప్ చేయడం కష్టం (కాంజీ లేదా కానా). «జతలను కలపండి» లేదా «త్వరిత సాధన» ప్రయత్నించండి.';
+
+  @override
+  String gameBest(int percent) {
+    return 'ఉత్తమం: $percent%';
+  }
 }

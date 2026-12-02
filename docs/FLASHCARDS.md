@@ -30,7 +30,7 @@ implemented and covered by automated tests, but sound or files on a real phone s
 | Pause between repeats, read the example with the answer | Done |
 | Today's activity (study time and cards answered), language pair and quick study on each deck, decks grouped by language | Done |
 
-| Games (deck side panel → Games): Match pairs, Quick drill | Done — practice only: they never store a rating, so the FSRS schedule is untouched; they start with the hardest / due cards (`domain/card_game.dart`). Text direction is decided per tile, text is never cut, a spoken word needs an installed voice for its language (otherwise text only, one notice), fewer than 4 distinct cards shows a message |
+| Games (deck side panel → Games): Match pairs, Quick drill, Type the answer | Done — practice only: they never store a rating, so the FSRS schedule is untouched; they start with the hardest / due cards (`domain/card_game.dart`). Text direction is decided per tile, text is never cut, a spoken word needs an installed voice for its language (otherwise text only, one notice), fewer than 4 distinct cards shows a message; typing is not offered for kanji/kana answers (asked the other way round, or a message). A finished round counts as a study day for the streak, feeds "practice mistakes" with the missed cards and keeps the best score per deck and game (key-value store, no schema change) |
 | Multiple choice in a deck too small for options | Done — falls back to the normal flip |
 
 Known limits: one image and one recording per side;

@@ -5074,4 +5074,16 @@ class AppLocalizationsMn extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Дахин тоглох';
+
+  @override
+  String get gameTypeTitle => 'Хариултаа бичих';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Эдгээр картыг бичихэд хэцүү (кандзи эсвэл кана). «Хосуудыг тохируул» эсвэл «Хурдан дасгал»-ыг үзнэ үү.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Шилдэг: $percent%';
+  }
 }

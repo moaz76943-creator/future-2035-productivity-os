@@ -5065,4 +5065,16 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Spill igjen';
+
+  @override
+  String get gameTypeTitle => 'Skriv svaret';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Disse kortene er vanskelige å skrive (kanji eller kana). Prøv Match par eller Rask trening.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Beste: $percent%';
+  }
 }

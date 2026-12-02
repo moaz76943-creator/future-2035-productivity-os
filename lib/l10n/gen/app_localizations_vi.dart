@@ -4946,4 +4946,16 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Chơi lại';
+
+  @override
+  String get gameTypeTitle => 'Gõ đáp án';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Khó gõ các thẻ này (kanji hoặc kana). Hãy thử Ghép cặp hoặc Luyện nhanh.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Tốt nhất: $percent%';
+  }
 }

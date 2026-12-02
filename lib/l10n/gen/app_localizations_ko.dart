@@ -4833,4 +4833,15 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get gamePlayAgain => '다시 하기';
+
+  @override
+  String get gameTypeTitle => '답 입력';
+
+  @override
+  String get gameTypeUnsupported => '이 카드는 입력하기 어렵습니다(한자 또는 가나). 짝 맞추기나 빠른 연습을 해 보세요.';
+
+  @override
+  String gameBest(int percent) {
+    return '최고 기록: $percent%';
+  }
 }

@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Ushtrim i shpejtë",
   "gameMatchHint": "Prek një fjalë, pastaj kuptimin e saj.",
   "gameNeedCards": "Shto të paktën 4 karta për të luajtur këtë lojë.",
-  "gamePlayAgain": "Luaj përsëri"
+  "gamePlayAgain": "Luaj përsëri",
+  "gameTypeTitle": "Shkruaj përgjigjen",
+  "gameTypeUnsupported": "Këto karta janë të vështira për t'u shtypur (kanxhi ose kana). Provo Çifto ose Ushtrim i shpejtë.",
+  "gameBest": "Më e mira: {percent}%"
 }

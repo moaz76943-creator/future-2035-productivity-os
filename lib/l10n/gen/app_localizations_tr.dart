@@ -5058,4 +5058,16 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Tekrar oyna';
+
+  @override
+  String get gameTypeTitle => 'Cevabı yaz';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Bu kartları yazmak zor (kanji veya kana). Çiftleri eşleştir veya Hızlı alıştırma\'yı deneyin.';
+
+  @override
+  String gameBest(int percent) {
+    return 'En iyi: %$percent';
+  }
 }

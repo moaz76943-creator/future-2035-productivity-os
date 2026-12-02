@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Ātrā treniņš",
   "gameMatchHint": "Pieskarieties vārdam un pēc tam tā nozīmei.",
   "gameNeedCards": "Pievienojiet vismaz 4 kartītes, lai spēlētu šo spēli.",
-  "gamePlayAgain": "Spēlēt vēlreiz"
+  "gamePlayAgain": "Spēlēt vēlreiz",
+  "gameTypeTitle": "Ierakstīt atbildi",
+  "gameTypeUnsupported": "Šīs kartītes ir grūti ievadīt (kandži vai kana). Izmēģiniet Savieno pārus vai Ātro treniņu.",
+  "gameBest": "Labākais: {percent}%"
 }

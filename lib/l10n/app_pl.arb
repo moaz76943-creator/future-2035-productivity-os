@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Szybkie ćwiczenie",
   "gameMatchHint": "Dotknij słowa, a potem jego znaczenia.",
   "gameNeedCards": "Dodaj co najmniej 4 fiszki, aby zagrać w tę grę.",
-  "gamePlayAgain": "Zagraj ponownie"
+  "gamePlayAgain": "Zagraj ponownie",
+  "gameTypeTitle": "Wpisz odpowiedź",
+  "gameTypeUnsupported": "Te fiszki trudno wpisać (kanji lub kana). Wypróbuj Połącz pary lub Szybkie ćwiczenie.",
+  "gameBest": "Najlepszy: {percent}%"
 }

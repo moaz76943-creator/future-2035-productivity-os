@@ -5193,4 +5193,16 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Играть снова';
+
+  @override
+  String get gameTypeTitle => 'Ввод ответа';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Эти карточки трудно набирать (кандзи или кана). Попробуйте «Соедини пары» или «Быстрая тренировка».';
+
+  @override
+  String gameBest(int percent) {
+    return 'Лучший результат: $percent%';
+  }
 }

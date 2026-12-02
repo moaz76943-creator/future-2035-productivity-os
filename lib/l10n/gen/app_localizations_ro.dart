@@ -5150,4 +5150,16 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Joacă din nou';
+
+  @override
+  String get gameTypeTitle => 'Scrie răspunsul';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Aceste carduri sunt greu de scris (kanji sau kana). Încercați Potrivește perechile sau Exercițiu rapid.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Cel mai bun: $percent%';
+  }
 }

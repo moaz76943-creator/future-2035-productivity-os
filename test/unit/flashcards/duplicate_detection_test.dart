@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/features/flashcards/data/flashcards_repository.dart';
+
 import '../../helpers.dart';
 
 void main() {
@@ -15,7 +16,7 @@ void main() {
   test('findDuplicates finds cards with exact same front text', () async {
     final deckId = await repo.createDeck('Test Deck', color: 1);
     await repo.addCard(deckId, 'Hello', 'World');
-    
+
     final dups = await repo.findDuplicates(front: 'Hello');
     expect(dups.length, 1);
     expect(dups.first.front, 'Hello');
@@ -25,7 +26,7 @@ void main() {
     final deckId = await repo.createDeck('Arabic Deck', color: 1);
     // Card with tashkeel
     await repo.addCard(deckId, 'مَدْرَسَة', 'School');
-    
+
     // Search without tashkeel
     final dups1 = await repo.findDuplicates(front: 'مدرسة');
     expect(dups1.length, 1);
@@ -39,7 +40,7 @@ void main() {
   test('findDuplicates finds cards with case-insensitive and accent-insensitive text', () async {
     final deckId = await repo.createDeck('Langs', color: 1);
     await repo.addCard(deckId, 'Café', 'Coffee');
-    
+
     final dups1 = await repo.findDuplicates(front: 'cafe');
     expect(dups1.length, 1);
 

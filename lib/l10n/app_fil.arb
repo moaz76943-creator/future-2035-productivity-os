@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Mabilis na pagsasanay",
   "gameMatchHint": "I-tap ang salita, pagkatapos ang kahulugan nito.",
   "gameNeedCards": "Magdagdag ng kahit 4 na card para laruin ang larong ito.",
-  "gamePlayAgain": "Maglaro ulit"
+  "gamePlayAgain": "Maglaro ulit",
+  "gameTypeTitle": "I-type ang sagot",
+  "gameTypeUnsupported": "Mahirap i-type ang mga card na ito (kanji o kana). Subukan ang Pagtugmain ang pares o Mabilis na pagsasanay.",
+  "gameBest": "Pinakamahusay: {percent}%"
 }

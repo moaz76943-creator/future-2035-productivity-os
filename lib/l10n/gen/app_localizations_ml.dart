@@ -5079,4 +5079,16 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'വീണ്ടും കളിക്കുക';
+
+  @override
+  String get gameTypeTitle => 'ഉത്തരം ടൈപ്പ് ചെയ്യുക';
+
+  @override
+  String get gameTypeUnsupported =>
+      'ഈ കാർഡുകൾ ടൈപ്പ് ചെയ്യാൻ ബുദ്ധിമുട്ടാണ് (കഞ്ജി അല്ലെങ്കിൽ കാന). «ജോഡികൾ ചേർക്കുക» അല്ലെങ്കിൽ «വേഗത്തിലുള്ള പരിശീലനം» പരീക്ഷിക്കുക.';
+
+  @override
+  String gameBest(int percent) {
+    return 'മികച്ചത്: $percent%';
+  }
 }

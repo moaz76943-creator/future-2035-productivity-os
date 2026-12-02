@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Snabbträning",
   "gameMatchHint": "Tryck på ett ord och sedan på dess betydelse.",
   "gameNeedCards": "Lägg till minst 4 kort för att spela det här spelet.",
-  "gamePlayAgain": "Spela igen"
+  "gamePlayAgain": "Spela igen",
+  "gameTypeTitle": "Skriv svaret",
+  "gameTypeUnsupported": "De här korten är svåra att skriva (kanji eller kana). Prova Para ihop eller Snabbträning.",
+  "gameBest": "Bäst: {percent}%"
 }

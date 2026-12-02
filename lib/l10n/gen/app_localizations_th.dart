@@ -4918,4 +4918,16 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'เล่นอีกครั้ง';
+
+  @override
+  String get gameTypeTitle => 'พิมพ์คำตอบ';
+
+  @override
+  String get gameTypeUnsupported =>
+      'การ์ดเหล่านี้พิมพ์ยาก (คันจิหรือคานะ) ลองใช้ «จับคู่» หรือ «ฝึกแบบเร็ว»';
+
+  @override
+  String gameBest(int percent) {
+    return 'ดีที่สุด: $percent%';
+  }
 }

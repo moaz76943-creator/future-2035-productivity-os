@@ -5090,4 +5090,16 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'دوباره بازی کن';
+
+  @override
+  String get gameTypeTitle => 'تایپ پاسخ';
+
+  @override
+  String get gameTypeUnsupported =>
+      'نوشتن این کارت‌ها دشوار است (کانجی یا کانا). «جفت‌ها را وصل کن» یا «تمرین سریع» را امتحان کنید.';
+
+  @override
+  String gameBest(int percent) {
+    return 'بهترین: $percent%';
+  }
 }

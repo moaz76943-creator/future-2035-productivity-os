@@ -74,10 +74,7 @@ void main() {
       layout.effectiveLanguageForCustomField(layout.customFields[0], deckFrontLang: 'ar'),
       'fr-FR',
     );
-    expect(
-      layout.effectiveLanguageForField(CardField.example, deckBackLang: 'de-DE'),
-      'en-US',
-    );
+    expect(layout.effectiveLanguageForField(CardField.example, deckBackLang: 'de-DE'), 'en-US');
 
     // Rename, reorder, hide and remove are non-destructive to card data.
     final cardData = {'c1': 'bonjour', 'c2': 'hola'};

@@ -2,6 +2,7 @@
 
 Flutter app for Android (package `com.deepfocus.study`). Read this before changing anything.
 Any AI agent (any company): read `docs/AGENT_GUIDE.md` first; it makes your work continue ours.
+Fast maintenance recipes: `docs/MAINTAIN.md` (use `bash tool/dev.sh`).
 Details: `docs/REPO_MAP.md` (where things are), `docs/ADR.md` (why), `docs/FLASHCARDS.md`.
 
 ## Before every commit

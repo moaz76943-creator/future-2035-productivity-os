@@ -5079,4 +5079,16 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Xogar de novo';
+
+  @override
+  String get gameTypeTitle => 'Escribir a resposta';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Estas tarxetas son difíciles de escribir (kanji ou kana). Proba Une as parellas ou Práctica rápida.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Mellor: $percent%';
+  }
 }

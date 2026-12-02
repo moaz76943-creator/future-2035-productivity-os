@@ -5193,4 +5193,16 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Igraj znova';
+
+  @override
+  String get gameTypeTitle => 'Vpiši odgovor';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Te kartice je težko natipkati (kandži ali kana). Poskusite Poveži pare ali Hitro vajo.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Najboljše: $percent%';
+  }
 }

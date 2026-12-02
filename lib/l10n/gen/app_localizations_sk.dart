@@ -5143,4 +5143,16 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Hrať znova';
+
+  @override
+  String get gameTypeTitle => 'Napísať odpoveď';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Tieto karty sa ťažko píšu (kandži alebo kana). Skúste Spoj dvojice alebo Rýchle cvičenie.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Najlepšie: $percent%';
+  }
 }

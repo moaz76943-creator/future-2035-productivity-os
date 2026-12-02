@@ -3667,6 +3667,12 @@ class _CustomL10n extends AppLocalizations {
   String get gamePlayAgain => _o['gamePlayAgain'] ?? _b.gamePlayAgain;
 
   @override
+  String get gameTypeTitle => _o['gameTypeTitle'] ?? _b.gameTypeTitle;
+
+  @override
+  String get gameTypeUnsupported => _o['gameTypeUnsupported'] ?? _b.gameTypeUnsupported;
+
+  @override
   String dashFocusOfTarget(String done, String target) => _b.dashFocusOfTarget(done, target);
 
   @override
@@ -4232,6 +4238,9 @@ class _CustomL10n extends AppLocalizations {
 
   @override
   String wordsOriginal(String text) => _b.wordsOriginal(text);
+
+  @override
+  String gameBest(int percent) => _b.gameBest(percent);
 }
 
 /// Every plain text the user can rename, in the order of the English file.
@@ -5455,6 +5464,8 @@ const customWordKeys = <String>[
   'gameMatchHint',
   'gameNeedCards',
   'gamePlayAgain',
+  'gameTypeTitle',
+  'gameTypeUnsupported',
 ];
 
 /// The current app-language text of [key] (one of [customWordKeys]).
@@ -6678,5 +6689,7 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'gameMatchHint' => l.gameMatchHint,
   'gameNeedCards' => l.gameNeedCards,
   'gamePlayAgain' => l.gamePlayAgain,
+  'gameTypeTitle' => l.gameTypeTitle,
+  'gameTypeUnsupported' => l.gameTypeUnsupported,
   _ => '',
 };

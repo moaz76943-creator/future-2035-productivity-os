@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Rychlé procvičení",
   "gameMatchHint": "Klepněte na slovo a pak na jeho význam.",
   "gameNeedCards": "Přidejte alespoň 4 karty, abyste mohli hrát tuto hru.",
-  "gamePlayAgain": "Hrát znovu"
+  "gamePlayAgain": "Hrát znovu",
+  "gameTypeTitle": "Napsat odpověď",
+  "gameTypeUnsupported": "Tyto karty se špatně píšou (kandži nebo kana). Zkuste Spoj dvojice nebo Rychlé procvičení.",
+  "gameBest": "Nejlepší: {percent}%"
 }

@@ -5083,4 +5083,16 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Nochmal spielen';
+
+  @override
+  String get gameTypeTitle => 'Antwort eintippen';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Diese Karten sind schwer zu tippen (Kanji oder Kana). Probiere Paare zuordnen oder Schnelltraining.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Bestwert: $percent%';
+  }
 }

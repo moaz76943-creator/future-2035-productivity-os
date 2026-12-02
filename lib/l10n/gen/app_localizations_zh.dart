@@ -4807,6 +4807,17 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get gamePlayAgain => '再玩一次';
+
+  @override
+  String get gameTypeTitle => '输入答案';
+
+  @override
+  String get gameTypeUnsupported => '这些卡片不便输入（汉字或假名）。请试试“配对”或“快速练习”。';
+
+  @override
+  String gameBest(int percent) {
+    return '最佳：$percent%';
+  }
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -9625,4 +9636,15 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get gamePlayAgain => '再玩一次';
+
+  @override
+  String get gameTypeTitle => '輸入答案';
+
+  @override
+  String get gameTypeUnsupported => '這些卡片不便輸入（漢字或假名）。請試試「配對」或「快速練習」。';
+
+  @override
+  String gameBest(int percent) {
+    return '最佳：$percent%';
+  }
 }

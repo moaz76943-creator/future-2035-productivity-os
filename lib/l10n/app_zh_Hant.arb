@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "快速練習",
   "gameMatchHint": "先點一下單字，再點一下它的意思。",
   "gameNeedCards": "至少新增 4 張卡片才能玩這個遊戲。",
-  "gamePlayAgain": "再玩一次"
+  "gamePlayAgain": "再玩一次",
+  "gameTypeTitle": "輸入答案",
+  "gameTypeUnsupported": "這些卡片不便輸入（漢字或假名）。請試試「配對」或「快速練習」。",
+  "gameBest": "最佳：{percent}%"
 }

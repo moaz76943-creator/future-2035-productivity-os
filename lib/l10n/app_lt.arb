@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Greitas pratimas",
   "gameMatchHint": "Palieskite žodį, tada jo reikšmę.",
   "gameNeedCards": "Pridėkite bent 4 korteles, kad galėtumėte žaisti šį žaidimą.",
-  "gamePlayAgain": "Žaisti dar kartą"
+  "gamePlayAgain": "Žaisti dar kartą",
+  "gameTypeTitle": "Įrašyti atsakymą",
+  "gameTypeUnsupported": "Šias korteles sunku įvesti (kandži ar kana). Išbandykite Sujunk poras arba Greitą pratimą.",
+  "gameBest": "Geriausias: {percent}%"
 }

@@ -5113,4 +5113,16 @@ class AppLocalizationsPa extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'ਦੁਬਾਰਾ ਖੇਡੋ';
+
+  @override
+  String get gameTypeTitle => 'ਜਵਾਬ ਟਾਈਪ ਕਰੋ';
+
+  @override
+  String get gameTypeUnsupported =>
+      'ਇਹ ਕਾਰਡ ਟਾਈਪ ਕਰਨੇ ਔਖੇ ਹਨ (ਕਾਂਜੀ ਜਾਂ ਕਾਨਾ)। «ਜੋੜੇ ਮਿਲਾਓ» ਜਾਂ «ਤੇਜ਼ ਅਭਿਆਸ» ਅਜ਼ਮਾਓ।';
+
+  @override
+  String gameBest(int percent) {
+    return 'ਸਭ ਤੋਂ ਵਧੀਆ: $percent%';
+  }
 }

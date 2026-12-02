@@ -5068,4 +5068,16 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Speel weer';
+
+  @override
+  String get gameTypeTitle => 'Tik die antwoord';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Hierdie kaarte is moeilik om te tik (kanji of kana). Probeer Pas pare of Vinnige oefening.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Beste: $percent%';
+  }
 }

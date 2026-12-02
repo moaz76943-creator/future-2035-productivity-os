@@ -4959,4 +4959,16 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'আবার খেলুন';
+
+  @override
+  String get gameTypeTitle => 'উত্তর টাইপ করুন';
+
+  @override
+  String get gameTypeUnsupported =>
+      'এই কার্ডগুলো টাইপ করা কঠিন (কাঞ্জি বা কানা)। «জোড়া মেলাও» বা «দ্রুত অনুশীলন» চেষ্টা করুন।';
+
+  @override
+  String gameBest(int percent) {
+    return 'সেরা: $percent%';
+  }
 }

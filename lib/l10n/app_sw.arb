@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Mazoezi ya haraka",
   "gameMatchHint": "Gusa neno, kisha maana yake.",
   "gameNeedCards": "Ongeza angalau kadi 4 ili kucheza mchezo huu.",
-  "gamePlayAgain": "Cheza tena"
+  "gamePlayAgain": "Cheza tena",
+  "gameTypeTitle": "Andika jibu",
+  "gameTypeUnsupported": "Kadi hizi ni ngumu kuandika (kanji au kana). Jaribu Unganisha jozi au Mazoezi ya haraka.",
+  "gameBest": "Bora: {percent}%"
 }

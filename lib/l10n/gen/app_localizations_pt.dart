@@ -5100,6 +5100,18 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Jogar de novo';
+
+  @override
+  String get gameTypeTitle => 'Digitar a resposta';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Estes cartões são difíceis de digitar (kanji ou kana). Experimente Associar pares ou Treino rápido.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Melhor: $percent%';
+  }
 }
 
 /// The translations for Portuguese, as used in Portugal (`pt_PT`).

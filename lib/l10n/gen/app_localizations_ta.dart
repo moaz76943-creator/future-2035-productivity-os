@@ -5100,4 +5100,16 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'மீண்டும் விளையாடு';
+
+  @override
+  String get gameTypeTitle => 'பதிலை டைப் செய்';
+
+  @override
+  String get gameTypeUnsupported =>
+      'இந்த அட்டைகளை தட்டச்சு செய்வது கடினம் (காஞ்சி அல்லது கானா). «ஜோடிகளைப் பொருத்து» அல்லது «விரைவு பயிற்சி» முயற்சிக்கவும்.';
+
+  @override
+  String gameBest(int percent) {
+    return 'சிறந்தது: $percent%';
+  }
 }

@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Rýchle cvičenie",
   "gameMatchHint": "Klepnite na slovo a potom na jeho význam.",
   "gameNeedCards": "Pridajte aspoň 4 karty, aby ste mohli hrať túto hru.",
-  "gamePlayAgain": "Hrať znova"
+  "gamePlayAgain": "Hrať znova",
+  "gameTypeTitle": "Napísať odpoveď",
+  "gameTypeUnsupported": "Tieto karty sa ťažko píšu (kandži alebo kana). Skúste Spoj dvojice alebo Rýchle cvičenie.",
+  "gameBest": "Najlepšie: {percent}%"
 }

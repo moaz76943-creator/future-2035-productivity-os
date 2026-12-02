@@ -40,7 +40,7 @@ change visuals). Do not re-read large parts of the code "to understand"; use the
 
 ## 3. Environment (cloud container)
 
-- Flutter 3.50.1 may live in `/tmp/claude-0/sdk/flutter` (fixed path): check it first, reuse it, never re-download. Games never write FSRS reviews.
+- Flutter 3.50.1 may live in `/tmp/claude-0/sdk/flutter` (fixed path): check it first, reuse it, never re-download. Games never write FSRS reviews. Everyday commands: `bash tool/dev.sh` (see `docs/MAINTAIN.md`).
 - `export PATH=/opt/fl/flutter/bin:$PATH`. Network for pub/npm is OFF: never `pub get`; run
   `flutter test --no-pub`. `bash tool/check_all.sh` fails here only because it runs pub; run its
   parts instead: `dart analyze lib test`, `python3 tool/check_file_size.py`,

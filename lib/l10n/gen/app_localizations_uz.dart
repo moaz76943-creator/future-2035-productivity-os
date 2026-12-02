@@ -5073,4 +5073,16 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Qayta o\'ynash';
+
+  @override
+  String get gameTypeTitle => 'Javobni yozish';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Bu kartalarni yozish qiyin (kanji yoki kana). «Juftliklarni moslashtiring» yoki «Tezkor mashq»ni sinab ko\'ring.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Eng yaxshi: $percent%';
+  }
 }

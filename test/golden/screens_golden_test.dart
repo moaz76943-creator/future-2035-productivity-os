@@ -89,10 +89,7 @@ void main() {
       for (var i = 0; i < 3; i++) {
         await settle(tester);
       }
-      await expectLater(
-        find.byKey(key),
-        matchesGoldenFile('goldens/$tag/$name.png'),
-      );
+      await expectLater(find.byKey(key), matchesGoldenFile('goldens/$tag/$name.png'));
     }
     await closeEnv(tester, env);
   });

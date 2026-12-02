@@ -4984,4 +4984,16 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Main lagi';
+
+  @override
+  String get gameTypeTitle => 'Ketik jawaban';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Kartu ini sulit diketik (kanji atau kana). Coba Cocokkan pasangan atau Latihan cepat.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Terbaik: $percent%';
+  }
 }

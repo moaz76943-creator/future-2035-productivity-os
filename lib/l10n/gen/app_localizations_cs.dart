@@ -5140,4 +5140,16 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Hrát znovu';
+
+  @override
+  String get gameTypeTitle => 'Napsat odpověď';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Tyto karty se špatně píšou (kandži nebo kana). Zkuste Spoj dvojice nebo Rychlé procvičení.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Nejlepší: $percent%';
+  }
 }

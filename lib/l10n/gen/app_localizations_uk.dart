@@ -5193,4 +5193,16 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Грати знову';
+
+  @override
+  String get gameTypeTitle => 'Ввести відповідь';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Ці картки важко вводити (кандзі або кана). Спробуйте «З\'єднай пари» або «Швидке тренування».';
+
+  @override
+  String gameBest(int percent) {
+    return 'Найкращий: $percent%';
+  }
 }

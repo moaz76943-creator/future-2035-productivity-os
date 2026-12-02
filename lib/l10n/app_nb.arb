@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Rask trening",
   "gameMatchHint": "Trykk på et ord, og deretter på betydningen.",
   "gameNeedCards": "Legg til minst 4 kort for å spille dette spillet.",
-  "gamePlayAgain": "Spill igjen"
+  "gamePlayAgain": "Spill igjen",
+  "gameTypeTitle": "Skriv svaret",
+  "gameTypeUnsupported": "Disse kortene er vanskelige å skrive (kanji eller kana). Prøv Match par eller Rask trening.",
+  "gameBest": "Beste: {percent}%"
 }

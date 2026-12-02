@@ -21,12 +21,14 @@ import '../domain/card_game.dart';
 import '../domain/speech_language.dart';
 import '../domain/study.dart';
 import '../domain/world_languages.dart';
+import 'game_meta.dart';
 
 part 'card_game_screen/drill_board.dart';
 part 'card_game_screen/game_speaker.dart';
 part 'card_game_screen/game_summary.dart';
 part 'card_game_screen/game_tile.dart';
 part 'card_game_screen/match_board.dart';
+part 'card_game_screen/type_board.dart';
 
 const _hue = ModuleHue.flashcards;
 
@@ -44,9 +46,10 @@ class CardGameScreen extends ConsumerStatefulWidget {
 }
 
 class _GameResult {
-  const _GameResult(this.total, this.missed);
-  final int total;
+  const _GameResult(this.played, this.missed);
+  final List<CardRow> played;
   final List<CardRow> missed;
+  int get total => played.length;
   int get right => total - missed.length;
 }
 
@@ -57,6 +60,12 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
   bool _failed = false;
   _GameSpeaker? _speaker;
   _GameResult? _result;
+
+  /// Best score (percent) for this deck and game, once a round is over.
+  int _best = 0;
+
+  /// Enough cards for the game, but none that suit it (typing a kanji answer).
+  bool _unsuitable = false;
 
   /// Bumped to start a fresh board (play again).
   int _play = 0;
@@ -87,8 +96,9 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
       final engine = await _tts.languages().catchError((Object _) => <String>[]);
       final deck = await ref.read(deckProvider(widget.deckId).future);
       if (!mounted) return;
+      final usable = GameRules.forGame(widget.kind, all);
       final picked = GameRules.pick(
-        all,
+        usable,
         limit: widget.kind == GameKind.match ? 15 : 20,
         nowUtc: ref.read(clockProvider).nowUtc(),
         random: _random,
@@ -103,6 +113,15 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
           settings: () => ref.read(settingsProvider),
         );
         _cards = picked;
+        _unsuitable =
+            picked.length < GameRules.minCards &&
+            GameRules.pick(
+                  all,
+                  limit: 99,
+                  nowUtc: ref.read(clockProvider).nowUtc(),
+                  random: _random,
+                ).length >=
+                GameRules.minCards;
         _failed = false;
       });
     } catch (_) {
@@ -123,7 +142,7 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final deck = ref.watch(deckProvider(widget.deckId)).value;
-    final title = widget.kind == GameKind.match ? l10n.gameMatchTitle : l10n.gameDrillTitle;
+    final title = gameTitle(l10n, widget.kind);
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.transparent,
@@ -167,7 +186,7 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
           icon: Icons.extension_outlined,
           hue: _hue,
           title: l10n.flashcardsNothingToStudy,
-          message: l10n.gameNeedCards,
+          message: _unsuitable ? l10n.gameTypeUnsupported : l10n.gameNeedCards,
           actionLabel: l10n.actionBack,
           onAction: () => Navigator.of(context).maybePop(),
         ),
@@ -175,21 +194,49 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
     }
     final result = _result;
     if (result != null) return _summary(context, result);
-    void finished(_GameResult r) => _update(() => _result = r);
-    return widget.kind == GameKind.match
-        ? _MatchBoard(
-            key: ValueKey('match-$_play'),
-            rounds: GameRules.rounds(cards, _random),
-            speaker: speaker,
-            random: _random,
-            onFinished: finished,
-          )
-        : _DrillBoard(
-            key: ValueKey('drill-$_play'),
-            cards: cards,
-            speaker: speaker,
-            random: _random,
-            onFinished: finished,
-          );
+    return _board(cards, speaker);
   }
+
+  /// A finished round: remembered (streak, missed cards, best score), then shown.
+  void _finished(_GameResult r) {
+    _update(() => _result = r);
+    unawaited(
+      _repo
+          .recordGame(
+            widget.deckId,
+            widget.kind.name,
+            played: [for (final c in r.played) c.id],
+            missed: [for (final c in r.missed) c.id],
+          )
+          .then((best) {
+            if (mounted) _update(() => _best = best);
+          })
+          .catchError((Object _) {}),
+    );
+  }
+
+  /// One board per game; the switch has no default so a new game must be added.
+  Widget _board(List<CardRow> cards, _GameSpeaker speaker) => switch (widget.kind) {
+    GameKind.match => _MatchBoard(
+      key: ValueKey('match-$_play'),
+      rounds: GameRules.rounds(cards, _random),
+      speaker: speaker,
+      random: _random,
+      onFinished: _finished,
+    ),
+    GameKind.drill => _DrillBoard(
+      key: ValueKey('drill-$_play'),
+      cards: cards,
+      speaker: speaker,
+      random: _random,
+      onFinished: _finished,
+    ),
+    GameKind.type => _TypeBoard(
+      key: ValueKey('type-$_play'),
+      cards: cards,
+      speaker: speaker,
+      random: _random,
+      onFinished: _finished,
+    ),
+  };
 }

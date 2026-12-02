@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Sürətli məşq",
   "gameMatchHint": "Sözə, sonra onun mənasına toxunun.",
   "gameNeedCards": "Bu oyunu oynamaq üçün ən azı 4 kart əlavə edin.",
-  "gamePlayAgain": "Yenidən oyna"
+  "gamePlayAgain": "Yenidən oyna",
+  "gameTypeTitle": "Cavabı yaz",
+  "gameTypeUnsupported": "Bu kartları yazmaq çətindir (kanci və ya kana). «Cütləri uyğunlaşdır» və ya «Sürətli məşq» sınayın.",
+  "gameBest": "Ən yaxşı: {percent}%"
 }

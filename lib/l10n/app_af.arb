@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Vinnige oefening",
   "gameMatchHint": "Tik op 'n woord en dan op sy betekenis.",
   "gameNeedCards": "Voeg ten minste 4 kaarte by om hierdie speletjie te speel.",
-  "gamePlayAgain": "Speel weer"
+  "gamePlayAgain": "Speel weer",
+  "gameTypeTitle": "Tik die antwoord",
+  "gameTypeUnsupported": "Hierdie kaarte is moeilik om te tik (kanji of kana). Probeer Pas pare of Vinnige oefening.",
+  "gameBest": "Beste: {percent}%"
 }

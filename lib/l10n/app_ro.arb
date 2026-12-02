@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Exercițiu rapid",
   "gameMatchHint": "Atingeți un cuvânt, apoi sensul lui.",
   "gameNeedCards": "Adăugați cel puțin 4 carduri pentru a juca acest joc.",
-  "gamePlayAgain": "Joacă din nou"
+  "gamePlayAgain": "Joacă din nou",
+  "gameTypeTitle": "Scrie răspunsul",
+  "gameTypeUnsupported": "Aceste carduri sunt greu de scris (kanji sau kana). Încercați Potrivește perechile sau Exercițiu rapid.",
+  "gameBest": "Cel mai bun: {percent}%"
 }

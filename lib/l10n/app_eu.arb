@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Praktika azkarra",
   "gameMatchHint": "Ukitu hitz bat eta gero haren esanahia.",
   "gameNeedCards": "Gehitu gutxienez 4 txartel joko hau jokatzeko.",
-  "gamePlayAgain": "Jokatu berriro"
+  "gamePlayAgain": "Jokatu berriro",
+  "gameTypeTitle": "Idatzi erantzuna",
+  "gameTypeUnsupported": "Txartel hauek zailak dira idazteko (kanji edo kana). Saiatu Lotu bikoteak edo Praktika azkarra.",
+  "gameBest": "Onena: {percent}%"
 }

@@ -53,8 +53,16 @@ extension _DeckMenuSheet on _DeckScreenState {
                       ),
                     ),
                     SectionHeader(title: l10n.flashGamesTitle),
-                    item(_DeckMenu.gameMatch, Icons.compare_arrows_rounded, l10n.gameMatchTitle),
-                    item(_DeckMenu.gameDrill, Icons.bolt_rounded, l10n.gameDrillTitle),
+                    for (final k in GameKind.values)
+                      ListTile(
+                        key: Key('deckMenu_game_${k.name}'),
+                        leading: Icon(gameIcon(k)),
+                        title: Text(gameTitle(l10n, k)),
+                        onTap: () {
+                          Navigator.of(ctx).pop();
+                          unawaited(context.push(Routes.cardGame(deck.id, k.name)));
+                        },
+                      ),
                     SectionHeader(title: l10n.flashMenuAdd),
                     item(_DeckMenu.paste, Icons.content_paste_rounded, l10n.flashPasteCards),
                     item(_DeckMenu.importFile, Icons.download_rounded, l10n.actionImport),
@@ -82,10 +90,6 @@ extension _DeckMenuSheet on _DeckScreenState {
     );
     if (choice == null || !mounted) return;
     switch (choice) {
-      case _DeckMenu.gameMatch:
-        await context.push(Routes.cardGame(deck.id, GameKind.match.name));
-      case _DeckMenu.gameDrill:
-        await context.push(Routes.cardGame(deck.id, GameKind.drill.name));
       case _DeckMenu.paste:
         await _paste();
       case _DeckMenu.importFile:

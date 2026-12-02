@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Latihan pantas",
   "gameMatchHint": "Ketik satu perkataan, kemudian maknanya.",
   "gameNeedCards": "Tambah sekurang-kurangnya 4 kad untuk bermain permainan ini.",
-  "gamePlayAgain": "Main lagi"
+  "gamePlayAgain": "Main lagi",
+  "gameTypeTitle": "Taip jawapan",
+  "gameTypeUnsupported": "Kad ini sukar ditaip (kanji atau kana). Cuba Padankan pasangan atau Latihan pantas.",
+  "gameBest": "Terbaik: {percent}%"
 }

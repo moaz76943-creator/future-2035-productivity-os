@@ -5111,4 +5111,16 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'ફરી રમો';
+
+  @override
+  String get gameTypeTitle => 'જવાબ ટાઇપ કરો';
+
+  @override
+  String get gameTypeUnsupported =>
+      'આ કાર્ડ ટાઇપ કરવા મુશ્કેલ છે (કાંજી અથવા કાના). «જોડીઓ મેળવો» અથવા «ઝડપી અભ્યાસ» અજમાવો.';
+
+  @override
+  String gameBest(int percent) {
+    return 'શ્રેષ્ઠ: $percent%';
+  }
 }

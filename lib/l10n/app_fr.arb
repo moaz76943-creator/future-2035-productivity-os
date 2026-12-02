@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Exercice rapide",
   "gameMatchHint": "Touchez un mot, puis son sens.",
   "gameNeedCards": "Ajoutez au moins 4 cartes pour jouer à ce jeu.",
-  "gamePlayAgain": "Rejouer"
+  "gamePlayAgain": "Rejouer",
+  "gameTypeTitle": "Écrire la réponse",
+  "gameTypeUnsupported": "Ces cartes sont difficiles à saisir (kanji ou kana). Essayez Associer les paires ou Exercice rapide.",
+  "gameBest": "Meilleur : {percent} %"
 }

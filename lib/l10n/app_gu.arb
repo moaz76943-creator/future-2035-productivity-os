@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "ઝડપી અભ્યાસ",
   "gameMatchHint": "એક શબ્દ પર ટેપ કરો, પછી તેના અર્થ પર.",
   "gameNeedCards": "આ રમત રમવા માટે ઓછામાં ઓછા 4 કાર્ડ ઉમેરો.",
-  "gamePlayAgain": "ફરી રમો"
+  "gamePlayAgain": "ફરી રમો",
+  "gameTypeTitle": "જવાબ ટાઇપ કરો",
+  "gameTypeUnsupported": "આ કાર્ડ ટાઇપ કરવા મુશ્કેલ છે (કાંજી અથવા કાના). «જોડીઓ મેળવો» અથવા «ઝડપી અભ્યાસ» અજમાવો.",
+  "gameBest": "શ્રેષ્ઠ: {percent}%"
 }

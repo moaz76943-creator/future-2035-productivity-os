@@ -1,0 +1,33 @@
+# Maintain fast and cheap (read this instead of exploring the code)
+
+Run everything through `bash tool/dev.sh` (`fast`, `test <paths>`, `check`, `inventory`, `l10n`):
+it finds Flutter at a fixed path (`tool/flutter_env.sh`, never downloads) and prints only failures.
+
+## Where to change what (flashcards)
+| Change | Edit |
+|---|---|
+| A game's rules, which cards it takes, typing limits | `flashcards/domain/card_game.dart` (pure, unit-tested) |
+| A game's screen | `flashcards/presentation/card_game_screen/<game>_board.dart` |
+| What games remember (best score, missed cards, streak day) | `data/flashcards_repository/games.dart` (key-value store, no schema change) |
+| Review (FSRS) screen | `presentation/review_screen/` (state / actions / views / flip_card) |
+| Scheduling maths | `domain/srs_scheduler.dart` |
+| Deck side panel entries | `presentation/deck_screen/deck_menu.dart` |
+
+## Add a game (4 steps; the compiler lists the rest)
+1. Add a value to `GameKind` (`card_game.dart`).
+2. Write `card_game_screen/<name>_board.dart` (a StatefulWidget that calls `onFinished(_GameResult)`;
+   cancel Timers and stop speech in `dispose`).
+3. Add its case to `_board` (`card_game_screen.dart`), `gameTitle` and `gameIcon` (`game_meta.dart`).
+4. Add its title text (see below). The deck menu lists `GameKind.values` by itself.
+Games never write FSRS or the review log. They call `recordGame` once, when a round ends.
+
+## Add texts (cheapest way)
+1. Write a spec: `{"key": {"meta": {"description": "..."}, "en": "..."}}`.
+2. `bash tool/dev.sh l10n spec.json` fills every language from identical existing texts and lists the rest.
+3. Fill only the listed languages in the spec, then `bash tool/dev.sh l10n-add spec.json`.
+Reuse an existing key when the English is the same (`grep -n '"..."' lib/l10n/app_en.arb`).
+
+## Habits that save tokens
+- Check `docs/ui_map.txt` and this file first; open only the files named there.
+- Never read `*.g.dart` or `lib/l10n/gen/*`. Keep files under 400 lines; split before they reach 380.
+- Run only the affected tests while working; `check` and `inventory` once before the push.

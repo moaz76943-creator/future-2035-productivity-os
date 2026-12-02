@@ -5125,4 +5125,16 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Spēlēt vēlreiz';
+
+  @override
+  String get gameTypeTitle => 'Ierakstīt atbildi';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Šīs kartītes ir grūti ievadīt (kandži vai kana). Izmēģiniet Savieno pārus vai Ātro treniņu.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Labākais: $percent%';
+  }
 }

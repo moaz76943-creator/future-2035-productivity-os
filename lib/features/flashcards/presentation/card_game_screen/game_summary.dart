@@ -49,6 +49,14 @@ extension _GameSummary on _CardGameScreenState {
             ),
           ],
         ),
+        if (_best > 0) ...[
+          const SizedBox(height: Space.sm),
+          Text(
+            l10n.gameBest(_best),
+            key: const Key('gameBest'),
+            style: context.text.bodyMedium?.copyWith(color: context.lux.ink2),
+          ),
+        ],
         if (result.missed.isNotEmpty) ...[
           SectionHeader(
             title: l10n.studyMistakes(result.missed.length),

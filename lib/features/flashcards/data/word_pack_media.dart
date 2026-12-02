@@ -1,4 +1,5 @@
 import 'dart:convert';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:http/http.dart' as http;
 
@@ -26,8 +27,7 @@ class WordPackMedia {
     final map = <String, String>{
       if (raw is Map)
         for (final e in raw.entries)
-          if (e.value is String && '${e.value}'.trim().isNotEmpty)
-            '${e.key}': '${e.value}'.trim(),
+          if (e.value is String && '${e.value}'.trim().isNotEmpty) '${e.key}': '${e.value}'.trim(),
     };
     return WordPackMedia(baseUrl: base, items: map);
   }

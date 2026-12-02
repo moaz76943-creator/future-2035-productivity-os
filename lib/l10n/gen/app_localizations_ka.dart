@@ -5069,4 +5069,16 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'თავიდან თამაში';
+
+  @override
+  String get gameTypeTitle => 'პასუხის აკრეფა';
+
+  @override
+  String get gameTypeUnsupported =>
+      'ამ ბარათების აკრეფა რთულია (კანჯი ან კანა). სცადეთ «დააკავშირე წყვილები» ან «სწრაფი ვარჯიში».';
+
+  @override
+  String gameBest(int percent) {
+    return 'საუკეთესო: $percent%';
+  }
 }

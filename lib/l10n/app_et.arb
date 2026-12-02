@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Kiire harjutus",
   "gameMatchHint": "Puuduta sõna ja seejärel selle tähendust.",
   "gameNeedCards": "Selle mängu mängimiseks lisa vähemalt 4 kaarti.",
-  "gamePlayAgain": "Mängi uuesti"
+  "gamePlayAgain": "Mängi uuesti",
+  "gameTypeTitle": "Kirjuta vastus",
+  "gameTypeUnsupported": "Neid kaarte on raske trükkida (kandži või kana). Proovi Ühenda paarid või Kiire harjutus.",
+  "gameBest": "Parim: {percent}%"
 }

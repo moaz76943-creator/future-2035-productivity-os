@@ -5078,4 +5078,16 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Opnieuw spelen';
+
+  @override
+  String get gameTypeTitle => 'Het antwoord typen';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Deze kaarten zijn lastig te typen (kanji of kana). Probeer Koppel de paren of Snelle oefening.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Beste: $percent%';
+  }
 }

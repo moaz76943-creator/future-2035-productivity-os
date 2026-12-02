@@ -51,14 +51,7 @@ class CardFace {
     final voice = j['voice'] is String ? (j['voice'] as String).trim() : '';
     final rate = j['rate'] is num ? (j['rate'] as num).toDouble().clamp(0.5, 2.0) : 1.0;
     final repeat = j['repeat'] is int ? (j['repeat'] as int).clamp(1, 9) : 1;
-    return CardFace(
-      index: idx,
-      label: label,
-      lang: lang,
-      voice: voice,
-      rate: rate,
-      repeat: repeat,
-    );
+    return CardFace(index: idx, label: label, lang: lang, voice: voice, rate: rate, repeat: repeat);
   }
 
   CardFace copyWith({String? label, String? lang, String? voice, double? rate, int? repeat}) =>

@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "تدريب سريع",
   "gameMatchHint": "اضغط على كلمة ثم على معناها.",
   "gameNeedCards": "أضف 4 بطاقات على الأقل للعب هذه اللعبة.",
-  "gamePlayAgain": "العب مجددًا"
+  "gamePlayAgain": "العب مجددًا",
+  "gameTypeTitle": "اكتب الجواب",
+  "gameTypeUnsupported": "يصعب كتابة هذه البطاقات (كانجي أو كانا). جرّب «وصّل الأزواج» أو «تدريب سريع».",
+  "gameBest": "الأفضل: {percent}%"
 }

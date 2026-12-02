@@ -5067,4 +5067,16 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Қайта ойнау';
+
+  @override
+  String get gameTypeTitle => 'Жауапты теру';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Бұл карталарды теру қиын (кандзи немесе кана). «Жұптарды сәйкестендір» немесе «Жылдам жаттығу» ойынын байқаңыз.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Үздік: $percent%';
+  }
 }

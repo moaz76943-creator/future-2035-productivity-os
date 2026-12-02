@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "빠른 연습",
   "gameMatchHint": "단어를 누른 다음 그 뜻을 누르세요.",
   "gameNeedCards": "이 게임을 하려면 카드를 4장 이상 추가하세요.",
-  "gamePlayAgain": "다시 하기"
+  "gamePlayAgain": "다시 하기",
+  "gameTypeTitle": "답 입력",
+  "gameTypeUnsupported": "이 카드는 입력하기 어렵습니다(한자 또는 가나). 짝 맞추기나 빠른 연습을 해 보세요.",
+  "gameBest": "최고 기록: {percent}%"
 }

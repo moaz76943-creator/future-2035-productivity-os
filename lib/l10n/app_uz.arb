@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Tezkor mashq",
   "gameMatchHint": "So'zga, so'ng uning ma'nosiga bosing.",
   "gameNeedCards": "Bu o'yinni o'ynash uchun kamida 4 ta karta qo'shing.",
-  "gamePlayAgain": "Qayta o'ynash"
+  "gamePlayAgain": "Qayta o'ynash",
+  "gameTypeTitle": "Javobni yozish",
+  "gameTypeUnsupported": "Bu kartalarni yozish qiyin (kanji yoki kana). «Juftliklarni moslashtiring» yoki «Tezkor mashq»ni sinab ko'ring.",
+  "gameBest": "Eng yaxshi: {percent}%"
 }

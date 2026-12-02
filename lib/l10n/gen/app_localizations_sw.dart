@@ -5066,4 +5066,16 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Cheza tena';
+
+  @override
+  String get gameTypeTitle => 'Andika jibu';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Kadi hizi ni ngumu kuandika (kanji au kana). Jaribu Unganisha jozi au Mazoezi ya haraka.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Bora: $percent%';
+  }
 }

@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Práctica rápida",
   "gameMatchHint": "Toca unha palabra e despois o seu significado.",
   "gameNeedCards": "Engade polo menos 4 tarxetas para xogar a este xogo.",
-  "gamePlayAgain": "Xogar de novo"
+  "gamePlayAgain": "Xogar de novo",
+  "gameTypeTitle": "Escribir a resposta",
+  "gameTypeUnsupported": "Estas tarxetas son difíciles de escribir (kanji ou kana). Proba Une as parellas ou Práctica rápida.",
+  "gameBest": "Mellor: {percent}%"
 }

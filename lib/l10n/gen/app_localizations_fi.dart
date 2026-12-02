@@ -5084,4 +5084,16 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Pelaa uudelleen';
+
+  @override
+  String get gameTypeTitle => 'Kirjoita vastaus';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Näitä kortteja on vaikea kirjoittaa (kanji tai kana). Kokeile Yhdistä parit tai Pikaharjoitus.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Paras: $percent%';
+  }
 }

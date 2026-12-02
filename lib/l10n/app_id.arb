@@ -1407,5 +1407,8 @@
   "gameDrillTitle": "Latihan cepat",
   "gameMatchHint": "Ketuk sebuah kata, lalu artinya.",
   "gameNeedCards": "Tambahkan minimal 4 kartu untuk memainkan permainan ini.",
-  "gamePlayAgain": "Main lagi"
+  "gamePlayAgain": "Main lagi",
+  "gameTypeTitle": "Ketik jawaban",
+  "gameTypeUnsupported": "Kartu ini sulit diketik (kanji atau kana). Coba Cocokkan pasangan atau Latihan cepat.",
+  "gameBest": "Terbaik: {percent}%"
 }

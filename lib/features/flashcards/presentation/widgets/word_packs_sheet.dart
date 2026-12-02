@@ -241,14 +241,20 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
             final minWords = activeLevel == null ? 5 : 1;
             Map<String, List<String>> buildReady(Map<String, List<String>> t) => {
               for (final e in t.entries)
-                e.key: [for (final b in e.value) if (learn.branch(b, level: activeLevel).length >= minWords) b],
+                e.key: [
+                  for (final b in e.value)
+                    if (learn.branch(b, level: activeLevel).length >= minWords) b,
+                ],
             }..removeWhere((_, v) => v.isEmpty);
             var ready = buildReady(en.tree());
             if (ready.isEmpty) ready = buildReady(learn.tree());
             if (ready.isEmpty) return Text(l10n.wordPacksEmpty, style: muted);
             String name(String k) => mine.names[k] ?? en.names[k] ?? k;
             final branches = [for (final t in ready.values) ...t];
-            final words = branches.fold<int>(0, (n, b) => n + learn.branch(b, level: activeLevel).length);
+            final words = branches.fold<int>(
+              0,
+              (n, b) => n + learn.branch(b, level: activeLevel).length,
+            );
             final done = branches.every((b) => _added.contains(_addedKey(b, activeLevel)));
             return Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -281,7 +287,8 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
                       : () async {
                           for (final b in branches) {
                             if (!mounted) return;
-                            if (!_added.contains(_addedKey(b, activeLevel))) await _add(b, learn, mine, en, level: activeLevel);
+                            if (!_added.contains(_addedKey(b, activeLevel)))
+                              await _add(b, learn, mine, en, level: activeLevel);
                           }
                         },
                   icon: Icon(done ? Icons.check_circle_rounded : Icons.download_rounded),

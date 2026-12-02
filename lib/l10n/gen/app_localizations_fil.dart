@@ -5084,4 +5084,16 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get gamePlayAgain => 'Maglaro ulit';
+
+  @override
+  String get gameTypeTitle => 'I-type ang sagot';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Mahirap i-type ang mga card na ito (kanji o kana). Subukan ang Pagtugmain ang pares o Mabilis na pagsasanay.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Pinakamahusay: $percent%';
+  }
 }
