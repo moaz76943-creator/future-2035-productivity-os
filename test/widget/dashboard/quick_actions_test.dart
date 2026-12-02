@@ -72,4 +72,22 @@ void main() {
       expect(card.contains(text.topLeft) && card.contains(text.bottomRight), isTrue, reason: k);
     }
   });
+
+  // Longest translated labels (German, Finnish, Indonesian, ...) at the narrowest phone width,
+  // also with a large font: nothing may overflow and every label stays inside its card.
+  for (final locale in ['de', 'fi', 'id', 'nl', 'es', 'fr', 'hy', 'mn']) {
+    testWidgets('long labels fit at 320 px with 1.3x font ($locale)', (tester) async {
+      tester.platformDispatcher.textScaleFactorTestValue = 1.3;
+      addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+      await _open(tester, locale, const Size(320, 1800));
+      expect(tester.takeException(), isNull);
+      for (final k in _keys) {
+        final card = tester.getRect(find.byKey(Key(k)));
+        final text = tester.getRect(
+          find.descendant(of: find.byKey(Key(k)), matching: find.byType(Text)),
+        );
+        expect(card.contains(text.topLeft) && card.contains(text.bottomRight), isTrue, reason: k);
+      }
+    });
+  }
 }
