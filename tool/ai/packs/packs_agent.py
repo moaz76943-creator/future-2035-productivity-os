@@ -144,32 +144,32 @@ class Agent:
             prompt = (f'Topic: {c["en"]} > {title} (level: {band})\nAlready listed (do not repeat): '
                       f'{", ".join(v["en"] for v in have.values()) or "none"}\n'
                           f'Give {TARGET - len(have)} more common words for this topic.')
-                system = ('You build vocabulary lists for a language-learning app. ' + RULES +
-                          ' Each item: plain English word (no article), a short note that fixes the sense, '
-                          'and one emoji only for objects, food, plants, weather or places ("" for anything '
-                          'showing a person, body part or animal). Answer JSON '
-                          '{"items":[{"id":"snake_case","en":"...","note":"...","emoji":""}]}')
-                out, label = self.ask(system, prompt)
-                new = {}
-                for it in (out or {}).get('items', [])[:TARGET]:
-                    cid = str(it.get('id', '')).strip()
-                    item = {'en': str(it.get('en', '')).strip(), 'note': str(it.get('note', '')).strip()[:60],
-                            'emoji': str(it.get('emoji', '')).strip()}
-                    if cid in have or any(v['en'].lower() == item['en'].lower() for v in have.values()):
-                        continue
-                    if not rules.concept_problem(cid, item):
-                        new[cid] = item
-                bad = self.critic(f'English vocabulary for "{c["en"]} > {title}". {RULES} Flag ids that '
-                                  'break a rule, are not common words for this topic, or whose emoji does not '
-                                  'match or shows a person, body part or animal.', new, label)
-                if bad is None:
-                    self.log(f'- concepts {key}: no independent critic, kept for later')
+            system = ('You build vocabulary lists for a language-learning app. ' + RULES +
+                      ' Each item: plain English word (no article), a short note that fixes the sense, '
+                      'and one emoji only for objects, food, plants, weather or places ("" for anything '
+                      'showing a person, body part or animal). Answer JSON '
+                      '{"items":[{"id":"snake_case","en":"...","note":"...","emoji":""}]}')
+            out, label = self.ask(system, prompt)
+            new = {}
+            for it in (out or {}).get('items', [])[:TARGET]:
+                cid = str(it.get('id', '')).strip()
+                item = {'en': str(it.get('en', '')).strip(), 'note': str(it.get('note', '')).strip()[:60],
+                        'emoji': str(it.get('emoji', '')).strip()}
+                if cid in have or any(v['en'].lower() == item['en'].lower() for v in have.values()):
                     continue
-                for cid in new:
-                    if cid not in bad:
-                        have[cid] = new[cid]
-                save(self.concepts_path, self.concepts)
-                self.log(f'- concepts {key}: +{len(new) - len(bad & set(new))} (critic dropped {len(bad & set(new))})')
+                if not rules.concept_problem(cid, item):
+                    new[cid] = item
+            bad = self.critic(f'English vocabulary for "{c["en"]} > {title}". {RULES} Flag ids that '
+                              'break a rule, are not common words for this topic, or whose emoji does not '
+                              'match or shows a person, body part or animal.', new, label)
+            if bad is None:
+                self.log(f'- concepts {key}: no independent critic, kept for later')
+                continue
+            for cid in new:
+                if cid not in bad:
+                    have[cid] = new[cid]
+            save(self.concepts_path, self.concepts)
+            self.log(f'- concepts {key}: +{len(new) - len(bad & set(new))} (critic dropped {len(bad & set(new))})')
 
     def critic(self, task, items, drafted_by):
         """Returns the set of flagged ids, or None when no other provider answered."""
