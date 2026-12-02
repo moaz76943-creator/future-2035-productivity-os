@@ -31,6 +31,8 @@ import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'settings_screen/section.dart';
 part 'settings_screen/care_section.dart';
+part 'settings_screen/focus_section.dart';
+part 'settings_screen/data_section.dart';
 
 /// Localized label of a dashboard section id.
 String dashboardSectionLabel(AppLocalizations l10n, String id) => switch (id) {
@@ -63,7 +65,6 @@ class SettingsScreen extends ConsumerWidget {
     final s = ref.watch(settingsProvider);
     final ctrl = ref.read(settingsProvider.notifier);
     void set(AppSettings Function(AppSettings) f) => ctrl.update(f);
-    final fmt = context.fmt;
     final chosen = AppLocales.byTag(s.localeTag);
 
     return ModuleScaffold(
@@ -175,85 +176,7 @@ class SettingsScreen extends ConsumerWidget {
               ],
             ),
             // ---------------- Focus timer
-            _Section(
-              title: l10n.settingsFocus,
-              children: [
-                _StepperRow(
-                  label: l10n.settingsWorkLength,
-                  value: l10n.settingsMinutesValue(s.workMinutes),
-                  canDecrease: s.workMinutes > 5,
-                  canIncrease: s.workMinutes < 120,
-                  onChange: (d) =>
-                      set((c) => c.copyWith(workMinutes: (c.workMinutes + d * 5).clamp(5, 120))),
-                ),
-                _StepperRow(
-                  label: l10n.settingsShortBreak,
-                  value: l10n.settingsMinutesValue(s.shortBreakMinutes),
-                  canDecrease: s.shortBreakMinutes > 1,
-                  canIncrease: s.shortBreakMinutes < 30,
-                  onChange: (d) => set(
-                    (c) => c.copyWith(shortBreakMinutes: (c.shortBreakMinutes + d).clamp(1, 30)),
-                  ),
-                ),
-                _StepperRow(
-                  label: l10n.settingsLongBreak,
-                  value: l10n.settingsMinutesValue(s.longBreakMinutes),
-                  canDecrease: s.longBreakMinutes > 5,
-                  canIncrease: s.longBreakMinutes < 60,
-                  onChange: (d) => set(
-                    (c) => c.copyWith(longBreakMinutes: (c.longBreakMinutes + d * 5).clamp(5, 60)),
-                  ),
-                ),
-                _StepperRow(
-                  label: l10n.settingsLongBreakEvery,
-                  value: l10n.settingsCycles(s.longBreakEvery),
-                  canDecrease: s.longBreakEvery > 2,
-                  canIncrease: s.longBreakEvery < 12,
-                  onChange: (d) =>
-                      set((c) => c.copyWith(longBreakEvery: (c.longBreakEvery + d).clamp(2, 12))),
-                ),
-                SwitchListTile(
-                  title: Text(l10n.settingsAutoBreaks),
-                  value: s.autoStartBreaks,
-                  onChanged: (v) => set((c) => c.copyWith(autoStartBreaks: v)),
-                ),
-                SwitchListTile(
-                  title: Text(l10n.settingsSound),
-                  value: s.focusSound,
-                  onChanged: (v) => set((c) => c.copyWith(focusSound: v)),
-                ),
-                EndToneTile(enabled: s.focusSound),
-                const DndTile(),
-                _StepperRow(
-                  label: l10n.settingsDailyFocusTarget,
-                  value: fmt.minutes(s.dailyFocusTargetMinutes),
-                  canDecrease: s.dailyFocusTargetMinutes > 15,
-                  canIncrease: s.dailyFocusTargetMinutes < 16 * 60,
-                  onChange: (d) => set(
-                    (c) => c.copyWith(
-                      dailyFocusTargetMinutes: (c.dailyFocusTargetMinutes + d * 15).clamp(
-                        15,
-                        16 * 60,
-                      ),
-                    ),
-                  ),
-                ),
-                _StepperRow(
-                  label: l10n.settingsWeeklyFocusTarget,
-                  value: fmt.minutes(s.weeklyFocusTargetMinutes),
-                  canDecrease: s.weeklyFocusTargetMinutes > 60,
-                  canIncrease: s.weeklyFocusTargetMinutes < 80 * 60,
-                  onChange: (d) => set(
-                    (c) => c.copyWith(
-                      weeklyFocusTargetMinutes: (c.weeklyFocusTargetMinutes + d * 60).clamp(
-                        60,
-                        80 * 60,
-                      ),
-                    ),
-                  ),
-                ),
-              ],
-            ),
+            _FocusSection(settings: s, set: set),
             // ---------------- Notifications
             _NotificationsSection(settings: s, set: set),
             // ---------------- Home sections
@@ -277,106 +200,7 @@ class SettingsScreen extends ConsumerWidget {
               ],
             ),
             // ---------------- Privacy & data
-            _Section(
-              title: l10n.settingsPrivacy,
-              children: [
-                Padding(
-                  padding: const EdgeInsetsDirectional.fromSTEB(
-                    Space.md,
-                    Space.md,
-                    Space.md,
-                    Space.xs,
-                  ),
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Icon(Icons.verified_user_rounded, color: context.lux.success),
-                      const SizedBox(width: Space.sm),
-                      Expanded(
-                        child: Text(l10n.settingsPrivacyStatement, style: context.text.bodyMedium),
-                      ),
-                    ],
-                  ),
-                ),
-                _NavRow(
-                  key: const ValueKey('settings-backup'),
-                  icon: Icons.lock_rounded,
-                  title: l10n.settingsBackup,
-                  subtitle: l10n.settingsBackupDesc,
-                  onTap: () => createBackupFlow(context, ref),
-                ),
-                _NavRow(
-                  key: const ValueKey('settings-restore'),
-                  icon: Icons.settings_backup_restore_rounded,
-                  title: l10n.settingsRestore,
-                  subtitle: l10n.settingsRestoreDesc,
-                  onTap: () => restoreBackupFlow(context, ref),
-                ),
-                _NavRow(
-                  key: const ValueKey('settings-auto-backup'),
-                  icon: Icons.history_rounded,
-                  title: l10n.autoBackupTitle,
-                  subtitle: l10n.autoBackupDesc,
-                  onTap: () => showAutoBackups(context),
-                ),
-                _NavRow(
-                  key: const ValueKey('settings-erase'),
-                  icon: Icons.delete_forever_rounded,
-                  title: l10n.settingsErase,
-                  subtitle: l10n.settingsEraseDesc,
-                  danger: true,
-                  onTap: () => eraseAllDataFlow(context, ref),
-                ),
-              ],
-            ),
-            const _CareSection(),
-            // ---------------- Trash
-            _Section(
-              title: l10n.settingsTrash,
-              children: [
-                _NavRow(
-                  key: const ValueKey('settings-trash'),
-                  icon: Icons.delete_outline_rounded,
-                  title: l10n.moduleTrash,
-                  subtitle: l10n.settingsTrashDesc,
-                  onTap: () => context.push(Routes.trash),
-                ),
-              ],
-            ),
-            // ---------------- About
-            _Section(
-              title: l10n.settingsAbout,
-              children: [
-                ListTile(
-                  leading: const IconOrb(
-                    icon: Icons.blur_on_rounded,
-                    hue: ModuleHue.focus,
-                    size: 40,
-                    glow: false,
-                  ),
-                  title: Text(l10n.appName),
-                  subtitle: Text(
-                    '${l10n.settingsVersion(_displayVersion)}\n${l10n.settingsAboutTagline}',
-                  ),
-                  isThreeLine: true,
-                ),
-                _NavRow(
-                  key: const ValueKey('settings-error-log'),
-                  icon: Icons.bug_report_outlined,
-                  title: l10n.errorLogTitle,
-                  onTap: () => showErrorLog(context),
-                ),
-                _NavRow(
-                  icon: Icons.description_outlined,
-                  title: l10n.settingsLicenses,
-                  onTap: () => showLicensePage(
-                    context: context,
-                    applicationName: l10n.appName,
-                    applicationVersion: _displayVersion,
-                  ),
-                ),
-              ],
-            ),
+            const _DataAboutSection(),
           ],
         ),
       ],
