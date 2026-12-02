@@ -24,6 +24,7 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.dirname(HERE))
+import levels  # noqa: E402
 import rules  # noqa: E402
 from router import NoModelAvailable, Router  # noqa: E402
 
@@ -40,20 +41,11 @@ def load(path, default):
     except (OSError, ValueError):
         return default
 
-TARGET = max(20, int(os.environ.get('DF_WORDS_PER_BRANCH') or load(os.path.join(HERE,'..','..','..','packs','expansion_config.json'),{}).get('target_per_branch',40)))
+TARGET = levels.max_per_branch()
+
 
 def norm_pack(pack, code):
-    if not isinstance(pack, dict): return {'lang': code, 'names': {}, 'items': {}}
-    raw = pack.get('items')
-    if isinstance(raw, list):
-        it = {f"{str(e.get('main') or 'general').strip()}.{str(e.get('sub') or 'core').strip()}.{str(e.get('id') or f'i_{i}').strip()}": str(e.get('target') or '').strip() for i, e in enumerate(raw) if isinstance(e, dict) and str(e.get('target') or '').strip()}
-        pack = {'lang': code, 'names': pack.get('names') if isinstance(pack.get('names'), dict) else {}, 'items': it}
-    else:
-        pack.setdefault('lang', code)
-        pack['names'] = pack['names'] if isinstance(pack.get('names'), dict) else {}
-        pack['items'] = pack['items'] if isinstance(pack.get('items'), dict) else {}
-    pack.pop('pron', None)
-    return pack
+    return levels.norm_pack(pack, code)
 
 
 def save(path, data):
@@ -143,15 +135,14 @@ class Agent:
     # ---- 1. English concepts (shard 0) ----------------------------------------------
     def fill_concepts(self, max_branches=3):
         done = 0
-        for cat, c in self.catalog.items():
-            for sub, title in c['subs'].items():
-                key = f'{cat}.{sub}'
-                have = self.concepts.setdefault(key, {})
-                if len(have) >= TARGET or done >= max_branches or not self.time_left():
-                    continue
-                done += 1
-                prompt = (f'Topic: {c["en"]} > {title}\nAlready listed (do not repeat): '
-                          f'{", ".join(v["en"] for v in have.values()) or "none"}\n'
+        for cat, c, sub, title, key in levels.ordered_branches(self.catalog):
+            have = self.concepts.setdefault(key, {})
+            if len(have) >= TARGET or done >= max_branches or not self.time_left():
+                continue
+            done += 1
+            band = levels.band_hint(len(have), TARGET)
+            prompt = (f'Topic: {c["en"]} > {title} (level: {band})\nAlready listed (do not repeat): '
+                      f'{", ".join(v["en"] for v in have.values()) or "none"}\n'
                           f'Give {TARGET - len(have)} more common words for this topic.')
                 system = ('You build vocabulary lists for a language-learning app. ' + RULES +
                           ' Each item: plain English word (no article), a short note that fixes the sense, '
@@ -207,7 +198,7 @@ class Agent:
                  if not x.get('base') and x['code'] != 'en' and x['code'].lower().split('-')[0] not in FORBIDDEN]
         mine = [x for i, x in enumerate(langs) if i % self.shards == self.shard]
         # Languages with the user's own lists go first (cheapest: review only).
-        return sorted(mine, key=lambda x: (x['code'] not in self.seeds and x['code'] != 'ar', random.random()))
+        return sorted(mine, key=lambda x: (levels.lang_tier(x['code']), x['code'] not in self.seeds and x['code'] != 'ar', random.random()))
 
     def translate(self, lang, max_branches=4):
         code, name, script = lang['code'], lang['english'], lang.get('script', 'Latn')
@@ -233,12 +224,23 @@ class Agent:
                 names[f'{cat}.{sub}'] = {'en': title, 'note': f'title of a vocabulary list under {c["en"]}'}
         jobs = [('names', {k: v for k, v in names.items() if k not in pack['names']})]
         seed = self.seeds.get(code, {})
-        for key, words in self.concepts.items():
-            if not self.in_tree(key):
+        cap = levels.lang_cap(code)
+        if pack['items'] and levels.tag_pack(pack, code):
+            save(path, pack)
+        for key in levels.ordered_keys(self.concepts):
+            if not self.in_tree(key) or len(pack['items']) >= cap['max_items']:
                 continue
-            todo = {f'{key}.{cid}': {'en': w['en'], 'note': w.get('note') or w.get('ar', ''),
-                                     'seed': (w['ar'], '') if code == 'ar' and w.get('ar') else seed.get((key, w.get('ar')))}
-                    for cid, w in words.items() if f'{key}.{cid}' not in pack['items']}
+            have_b = sum(1 for k in pack['items'] if k.startswith(f'{key}.'))
+            need = min(cap['per_branch'] - have_b, cap['max_items'] - len(pack['items']))
+            if need <= 0:
+                continue
+            todo = {}
+            for cid, w in self.concepts[key].items():
+                if f'{key}.{cid}' not in pack['items']:
+                    todo[f'{key}.{cid}'] = {'en': w['en'], 'note': w.get('note') or w.get('ar', ''),
+                                            'seed': (w['ar'], '') if code == 'ar' and w.get('ar') else seed.get((key, w.get('ar')))}
+                    if len(todo) >= need:
+                        break
             if todo:
                 jobs.append((key, todo))
         done = 0
@@ -271,9 +273,7 @@ class Agent:
             target = pack['names'] if key == 'names' else pack['items']
             kept = {k: v for k, v in draft.items() if k not in bad}
             target.update(kept)
-            for k in kept:
-                if todo.get(k, {}).get('seed') and todo[k]['seed'][0] == kept[k] and todo[k]['seed'][1]:
-                    pass
+            levels.tag_pack(pack, code)
             save(path, pack)
             self.log(f'- {code} {key}: +{len(kept)} of {len(todo)} (critic dropped {len(draft) - len(kept)})')
         self.recheck(code, review, pack, path)
@@ -311,8 +311,9 @@ class Agent:
                 for k, ws in self.concepts.items() if self.in_tree(k) for cid, w in ws.items()}
         emoji = {f'{cat}': c.get('emoji', '') for cat, c in self.catalog.items()}
         emoji.update({f'{k}.{cid}': w['emoji'] for k, ws in self.concepts.items() for cid, w in ws.items() if w.get('emoji')})
-        save(os.path.join(self.root, 'packs', 'en.json'),
-             {'lang': 'en', 'names': names, 'items': items, 'emoji': emoji})
+        en_pack = {'lang': 'en', 'names': names, 'items': items, 'emoji': emoji}
+        levels.tag_pack(en_pack, 'en')
+        save(os.path.join(self.root, 'packs', 'en.json'), en_pack)
 
     def run(self):
         try:
