@@ -5098,4 +5098,22 @@ class AppLocalizationsIt extends AppLocalizations {
   String gameBest(int percent) {
     return 'Migliore: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Giro quotidiano';
+
+  @override
+  String get gameDailyHint => '10 delle tue schede più difficili di ogni mazzo.';
+
+  @override
+  String get gameBlitzTitle => 'Sfida a tempo';
+
+  @override
+  String get gameLevelBronze => 'Bronzo';
+
+  @override
+  String get gameLevelSilver => 'Argento';
+
+  @override
+  String get gameLevelGold => 'Oro';
 }

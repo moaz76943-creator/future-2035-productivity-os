@@ -5137,4 +5137,22 @@ class AppLocalizationsLv extends AppLocalizations {
   String gameBest(int percent) {
     return 'Labākais: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Dienas kārta';
+
+  @override
+  String get gameDailyHint => '10 jūsu grūtākās kartītes no katra komplekta.';
+
+  @override
+  String get gameBlitzTitle => 'Izaicinājums uz laiku';
+
+  @override
+  String get gameLevelBronze => 'Bronza';
+
+  @override
+  String get gameLevelSilver => 'Sudrabs';
+
+  @override
+  String get gameLevelGold => 'Zelts';
 }

@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Играй отново",
   "gameTypeTitle": "Писане на отговора",
   "gameTypeUnsupported": "Тези карти са трудни за изписване (кандзи или кана). Опитайте «Свържи двойките» или «Бързо упражнение».",
-  "gameBest": "Най-добър: {percent}%"
+  "gameBest": "Най-добър: {percent}%",
+  "gameDailyTitle": "Дневен кръг",
+  "gameDailyHint": "10 от най-трудните ви карти от всяко тесте.",
+  "gameBlitzTitle": "Предизвикателство по време",
+  "gameLevelBronze": "Бронз",
+  "gameLevelSilver": "Сребро",
+  "gameLevelGold": "Злато"
 }

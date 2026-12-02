@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Խաղալ նորից",
   "gameTypeTitle": "Մուտքագրել պատասխանը",
   "gameTypeUnsupported": "Այս քարտերը դժվար է մուտքագրել (կանջի կամ կանա)։ Փորձեք «Համապատասխանեցրու զույգերը» կամ «Արագ վարժանք»։",
-  "gameBest": "Լավագույնը՝ {percent}%"
+  "gameBest": "Լավագույնը՝ {percent}%",
+  "gameDailyTitle": "Օրվա փուլ",
+  "gameDailyHint": "Ձեր ամենադժվար 10 քարտերը յուրաքանչյուր հավաքածուից։",
+  "gameBlitzTitle": "Ժամանակային մարտահրավեր",
+  "gameLevelBronze": "Բրոնզ",
+  "gameLevelSilver": "Արծաթ",
+  "gameLevelGold": "Ոսկի"
 }

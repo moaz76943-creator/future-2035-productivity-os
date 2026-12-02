@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Spila aftur",
   "gameTypeTitle": "Skrifa svarið",
   "gameTypeUnsupported": "Þessi spjöld eru erfið að slá inn (kanji eða kana). Prófaðu Para saman pör eða Hraða æfingu.",
-  "gameBest": "Besti árangur: {percent}%"
+  "gameBest": "Besti árangur: {percent}%",
+  "gameDailyTitle": "Dagleg umferð",
+  "gameDailyHint": "10 erfiðustu spjöldin þín úr hverri stokk.",
+  "gameBlitzTitle": "Tímaáskorun",
+  "gameLevelBronze": "Brons",
+  "gameLevelSilver": "Silfur",
+  "gameLevelGold": "Gull"
 }

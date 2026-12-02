@@ -5123,4 +5123,22 @@ class AppLocalizationsGu extends AppLocalizations {
   String gameBest(int percent) {
     return 'શ્રેષ્ઠ: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'દૈનિક રાઉન્ડ';
+
+  @override
+  String get gameDailyHint => 'દરેક ડેકમાંથી તમારા સૌથી મુશ્કેલ 10 કાર્ડ.';
+
+  @override
+  String get gameBlitzTitle => 'સમયનો પડકાર';
+
+  @override
+  String get gameLevelBronze => 'કાંસ્ય';
+
+  @override
+  String get gameLevelSilver => 'ચાંદી';
+
+  @override
+  String get gameLevelGold => 'સોનું';
 }

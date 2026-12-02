@@ -5079,4 +5079,22 @@ class AppLocalizationsKk extends AppLocalizations {
   String gameBest(int percent) {
     return 'Үздік: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Күнделікті раунд';
+
+  @override
+  String get gameDailyHint => 'Әр жинақтан ең қиын 10 картаңыз.';
+
+  @override
+  String get gameBlitzTitle => 'Уақытқа сынақ';
+
+  @override
+  String get gameLevelBronze => 'Қола';
+
+  @override
+  String get gameLevelSilver => 'Күміс';
+
+  @override
+  String get gameLevelGold => 'Алтын';
 }

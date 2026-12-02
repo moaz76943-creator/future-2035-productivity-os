@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Tekrar oyna",
   "gameTypeTitle": "Cevabı yaz",
   "gameTypeUnsupported": "Bu kartları yazmak zor (kanji veya kana). Çiftleri eşleştir veya Hızlı alıştırma'yı deneyin.",
-  "gameBest": "En iyi: %{percent}"
+  "gameBest": "En iyi: %{percent}",
+  "gameDailyTitle": "Günlük tur",
+  "gameDailyHint": "Her desteden en zor 10 kartınız.",
+  "gameBlitzTitle": "Süreli meydan okuma",
+  "gameLevelBronze": "Bronz",
+  "gameLevelSilver": "Gümüş",
+  "gameLevelGold": "Altın"
 }

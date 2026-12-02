@@ -5112,4 +5112,22 @@ class AppLocalizationsTa extends AppLocalizations {
   String gameBest(int percent) {
     return 'சிறந்தது: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'தினசரி சுற்று';
+
+  @override
+  String get gameDailyHint => 'ஒவ்வொரு டெக்கிலிருந்தும் உங்கள் மிகக் கடினமான 10 அட்டைகள்.';
+
+  @override
+  String get gameBlitzTitle => 'நேர சவால்';
+
+  @override
+  String get gameLevelBronze => 'வெண்கலம்';
+
+  @override
+  String get gameLevelSilver => 'வெள்ளி';
+
+  @override
+  String get gameLevelGold => 'தங்கம்';
 }

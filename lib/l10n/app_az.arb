@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Yenidən oyna",
   "gameTypeTitle": "Cavabı yaz",
   "gameTypeUnsupported": "Bu kartları yazmaq çətindir (kanci və ya kana). «Cütləri uyğunlaşdır» və ya «Sürətli məşq» sınayın.",
-  "gameBest": "Ən yaxşı: {percent}%"
+  "gameBest": "Ən yaxşı: {percent}%",
+  "gameDailyTitle": "Gündəlik raund",
+  "gameDailyHint": "Hər dəstdən ən çətin 10 kartınız.",
+  "gameBlitzTitle": "Vaxtlı çağırış",
+  "gameLevelBronze": "Bürünc",
+  "gameLevelSilver": "Gümüş",
+  "gameLevelGold": "Qızıl"
 }

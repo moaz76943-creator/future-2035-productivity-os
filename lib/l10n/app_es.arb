@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Jugar de nuevo",
   "gameTypeTitle": "Escribir la respuesta",
   "gameTypeUnsupported": "Estas tarjetas son difíciles de escribir (kanji o kana). Prueba Une las parejas o Práctica rápida.",
-  "gameBest": "Mejor: {percent}%"
+  "gameBest": "Mejor: {percent}%",
+  "gameDailyTitle": "Ronda diaria",
+  "gameDailyHint": "10 de tus tarjetas más difíciles de cada mazo.",
+  "gameBlitzTitle": "Desafío cronometrado",
+  "gameLevelBronze": "Bronce",
+  "gameLevelSilver": "Plata",
+  "gameLevelGold": "Oro"
 }

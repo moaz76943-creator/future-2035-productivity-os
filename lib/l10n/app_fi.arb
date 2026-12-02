@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Pelaa uudelleen",
   "gameTypeTitle": "Kirjoita vastaus",
   "gameTypeUnsupported": "Näitä kortteja on vaikea kirjoittaa (kanji tai kana). Kokeile Yhdistä parit tai Pikaharjoitus.",
-  "gameBest": "Paras: {percent}%"
+  "gameBest": "Paras: {percent}%",
+  "gameDailyTitle": "Päivän kierros",
+  "gameDailyHint": "10 vaikeinta korttiasi jokaisesta pakasta.",
+  "gameBlitzTitle": "Aikahaaste",
+  "gameLevelBronze": "Pronssi",
+  "gameLevelSilver": "Hopea",
+  "gameLevelGold": "Kulta"
 }

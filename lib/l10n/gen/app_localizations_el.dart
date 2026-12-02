@@ -5108,4 +5108,22 @@ class AppLocalizationsEl extends AppLocalizations {
   String gameBest(int percent) {
     return 'Καλύτερο: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Ημερήσιος γύρος';
+
+  @override
+  String get gameDailyHint => 'Οι 10 δυσκολότερες κάρτες σας από κάθε τράπουλα.';
+
+  @override
+  String get gameBlitzTitle => 'Πρόκληση χρόνου';
+
+  @override
+  String get gameLevelBronze => 'Χάλκινο';
+
+  @override
+  String get gameLevelSilver => 'Ασημένιο';
+
+  @override
+  String get gameLevelGold => 'Χρυσό';
 }

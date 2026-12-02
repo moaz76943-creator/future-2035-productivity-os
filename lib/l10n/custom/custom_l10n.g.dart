@@ -3673,6 +3673,24 @@ class _CustomL10n extends AppLocalizations {
   String get gameTypeUnsupported => _o['gameTypeUnsupported'] ?? _b.gameTypeUnsupported;
 
   @override
+  String get gameDailyTitle => _o['gameDailyTitle'] ?? _b.gameDailyTitle;
+
+  @override
+  String get gameDailyHint => _o['gameDailyHint'] ?? _b.gameDailyHint;
+
+  @override
+  String get gameBlitzTitle => _o['gameBlitzTitle'] ?? _b.gameBlitzTitle;
+
+  @override
+  String get gameLevelBronze => _o['gameLevelBronze'] ?? _b.gameLevelBronze;
+
+  @override
+  String get gameLevelSilver => _o['gameLevelSilver'] ?? _b.gameLevelSilver;
+
+  @override
+  String get gameLevelGold => _o['gameLevelGold'] ?? _b.gameLevelGold;
+
+  @override
   String dashFocusOfTarget(String done, String target) => _b.dashFocusOfTarget(done, target);
 
   @override
@@ -5466,6 +5484,12 @@ const customWordKeys = <String>[
   'gamePlayAgain',
   'gameTypeTitle',
   'gameTypeUnsupported',
+  'gameDailyTitle',
+  'gameDailyHint',
+  'gameBlitzTitle',
+  'gameLevelBronze',
+  'gameLevelSilver',
+  'gameLevelGold',
 ];
 
 /// The current app-language text of [key] (one of [customWordKeys]).
@@ -6691,5 +6715,11 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'gamePlayAgain' => l.gamePlayAgain,
   'gameTypeTitle' => l.gameTypeTitle,
   'gameTypeUnsupported' => l.gameTypeUnsupported,
+  'gameDailyTitle' => l.gameDailyTitle,
+  'gameDailyHint' => l.gameDailyHint,
+  'gameBlitzTitle' => l.gameBlitzTitle,
+  'gameLevelBronze' => l.gameLevelBronze,
+  'gameLevelSilver' => l.gameLevelSilver,
+  'gameLevelGold' => l.gameLevelGold,
   _ => '',
 };

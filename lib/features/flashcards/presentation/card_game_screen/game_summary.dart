@@ -51,10 +51,24 @@ extension _GameSummary on _CardGameScreenState {
         ),
         if (_best > 0) ...[
           const SizedBox(height: Space.sm),
-          Text(
-            l10n.gameBest(_best),
-            key: const Key('gameBest'),
-            style: context.text.bodyMedium?.copyWith(color: context.lux.ink2),
+          Row(
+            children: [
+              if (GameLevel.of(_best) case final level?) ...[
+                Icon(Icons.military_tech_rounded, color: _levelColor(level), size: 22),
+                const SizedBox(width: Space.xxs),
+                Text(
+                  _levelName(l10n, level),
+                  key: const Key('gameLevel'),
+                  style: context.text.titleSmall,
+                ),
+                const SizedBox(width: Space.sm),
+              ],
+              Text(
+                l10n.gameBest(_best),
+                key: const Key('gameBest'),
+                style: context.text.bodyMedium?.copyWith(color: context.lux.ink2),
+              ),
+            ],
           ),
         ],
         if (result.missed.isNotEmpty) ...[
@@ -104,6 +118,18 @@ extension _GameSummary on _CardGameScreenState {
       ],
     );
   }
+
+  Color _levelColor(GameLevel l) => switch (l) {
+    GameLevel.bronze => const Color(0xFFB0743B),
+    GameLevel.silver => const Color(0xFF8E98A4),
+    GameLevel.gold => Palette.champagne,
+  };
+
+  String _levelName(AppLocalizations l10n, GameLevel l) => switch (l) {
+    GameLevel.bronze => l10n.gameLevelBronze,
+    GameLevel.silver => l10n.gameLevelSilver,
+    GameLevel.gold => l10n.gameLevelGold,
+  };
 
   /// Text aligned to the start of its own script, whatever the app direction.
   Widget _directional(BuildContext context, String text, TextStyle? style) {

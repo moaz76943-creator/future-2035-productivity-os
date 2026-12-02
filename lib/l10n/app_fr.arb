@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Rejouer",
   "gameTypeTitle": "Écrire la réponse",
   "gameTypeUnsupported": "Ces cartes sont difficiles à saisir (kanji ou kana). Essayez Associer les paires ou Exercice rapide.",
-  "gameBest": "Meilleur : {percent} %"
+  "gameBest": "Meilleur : {percent} %",
+  "gameDailyTitle": "Série du jour",
+  "gameDailyHint": "10 de vos cartes les plus difficiles de chaque paquet.",
+  "gameBlitzTitle": "Défi chronométré",
+  "gameLevelBronze": "Médaille de bronze",
+  "gameLevelSilver": "Médaille d'argent",
+  "gameLevelGold": "Médaille d'or"
 }

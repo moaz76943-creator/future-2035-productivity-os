@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Дахин тоглох",
   "gameTypeTitle": "Хариултаа бичих",
   "gameTypeUnsupported": "Эдгээр картыг бичихэд хэцүү (кандзи эсвэл кана). «Хосуудыг тохируул» эсвэл «Хурдан дасгал»-ыг үзнэ үү.",
-  "gameBest": "Шилдэг: {percent}%"
+  "gameBest": "Шилдэг: {percent}%",
+  "gameDailyTitle": "Өдрийн раунд",
+  "gameDailyHint": "Багц бүрээс таны хамгийн хэцүү 10 карт.",
+  "gameBlitzTitle": "Хугацааны сорилт",
+  "gameLevelBronze": "Хүрэл",
+  "gameLevelSilver": "Мөнгө",
+  "gameLevelGold": "Алт"
 }

@@ -7,7 +7,7 @@ part of '../flashcards_repository.dart';
 /// score per deck and game.
 extension FlashcardsGames on FlashcardsRepository {
   static const _daysKey = 'games.days';
-  static String _missedKey(String deckId) => 'games.missed.$deckId';
+  static const _missedKey = 'games.missed';
   static String _bestKey(String deckId, String kind) => 'games.best.$deckId.$kind';
 
   static String _dayKey(DateTime local) =>
@@ -23,9 +23,9 @@ extension FlashcardsGames on FlashcardsRepository {
     };
   }
 
-  /// Cards missed in games and not yet answered right since.
-  Future<Set<String>> gameMissedIds(String deckId) async {
-    final raw = await _db.readValue(_missedKey(deckId)) ?? '';
+  /// Cards (of any deck) missed in games and not yet answered right since.
+  Future<Set<String>> gameMissedIds() async {
+    final raw = await _db.readValue(_missedKey) ?? '';
     return {
       for (final s in raw.split(','))
         if (s.isNotEmpty) s,
@@ -35,10 +35,19 @@ extension FlashcardsGames on FlashcardsRepository {
   Future<int> gameBest(String deckId, String kind) async =>
       int.tryParse(await _db.readValue(_bestKey(deckId, kind)) ?? '') ?? 0;
 
+  /// Active cards of every deck (not deleted, not suspended): the daily round's pool.
+  Future<List<CardRow>> activeCardsAllDecks() async {
+    final c = _db.flashcards;
+    final q = _db.select(c).join([innerJoin(_db.decks, _db.decks.id.equalsExp(c.deckId))])
+      ..where(c.deletedAt.isNull() & c.suspended.equals(false) & _db.decks.deletedAt.isNull());
+    return (await q.get()).map((r) => r.readTable(c)).toList();
+  }
+
   /// Stores a finished round: [played] cards, of which [missed] were wrong.
-  /// Returns the best score (percent) for this deck and game after the round.
+  /// [scope] is a deck id, or 'daily' for the cross-deck round: it only scopes the
+  /// best score. Returns the best score (percent) for that scope and game.
   Future<int> recordGame(
-    String deckId,
+    String scope,
     String kind, {
     required Iterable<String> played,
     required Iterable<String> missed,
@@ -50,16 +59,16 @@ extension FlashcardsGames on FlashcardsRepository {
     final kept = {...days, today}.toList()..sort();
     await _db.writeValue(_daysKey, kept.skip(kept.length > 400 ? kept.length - 400 : 0).join(','));
 
-    final open = await gameMissedIds(deckId);
+    final open = await gameMissedIds();
     open
       ..removeAll(all.difference(wrong))
       ..addAll(wrong);
-    await _db.writeValue(_missedKey(deckId), open.join(','));
+    await _db.writeValue(_missedKey, open.join(','));
 
     final percent = all.isEmpty ? 0 : ((all.length - wrong.length) * 100 / all.length).round();
-    final best = await gameBest(deckId, kind);
+    final best = await gameBest(scope, kind);
     if (percent <= best) return best;
-    await _db.writeValue(_bestKey(deckId, kind), '$percent');
+    await _db.writeValue(_bestKey(scope, kind), '$percent');
     return percent;
   }
 }

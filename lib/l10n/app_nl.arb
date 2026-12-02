@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Opnieuw spelen",
   "gameTypeTitle": "Het antwoord typen",
   "gameTypeUnsupported": "Deze kaarten zijn lastig te typen (kanji of kana). Probeer Koppel de paren of Snelle oefening.",
-  "gameBest": "Beste: {percent}%"
+  "gameBest": "Beste: {percent}%",
+  "gameDailyTitle": "Dagronde",
+  "gameDailyHint": "10 van je moeilijkste kaarten uit elke stapel.",
+  "gameBlitzTitle": "Tijdsuitdaging",
+  "gameLevelBronze": "Brons",
+  "gameLevelSilver": "Zilver",
+  "gameLevelGold": "Goud"
 }

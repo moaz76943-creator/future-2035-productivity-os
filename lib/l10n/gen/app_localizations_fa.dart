@@ -5102,4 +5102,22 @@ class AppLocalizationsFa extends AppLocalizations {
   String gameBest(int percent) {
     return 'بهترین: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'دور روزانه';
+
+  @override
+  String get gameDailyHint => '10 کارت سخت‌تر شما از هر دسته.';
+
+  @override
+  String get gameBlitzTitle => 'چالش زمانی';
+
+  @override
+  String get gameLevelBronze => 'برنز';
+
+  @override
+  String get gameLevelSilver => 'نقره';
+
+  @override
+  String get gameLevelGold => 'طلا';
 }

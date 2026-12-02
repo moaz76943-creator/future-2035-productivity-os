@@ -4930,4 +4930,22 @@ class AppLocalizationsTh extends AppLocalizations {
   String gameBest(int percent) {
     return 'ดีที่สุด: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'รอบประจำวัน';
+
+  @override
+  String get gameDailyHint => 'การ์ดที่ยากที่สุด 10 ใบจากทุกสำรับ';
+
+  @override
+  String get gameBlitzTitle => 'ท้าทายเวลา';
+
+  @override
+  String get gameLevelBronze => 'ทองแดง';
+
+  @override
+  String get gameLevelSilver => 'เงิน';
+
+  @override
+  String get gameLevelGold => 'ทอง';
 }

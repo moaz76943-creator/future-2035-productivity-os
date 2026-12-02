@@ -5162,4 +5162,22 @@ class AppLocalizationsRo extends AppLocalizations {
   String gameBest(int percent) {
     return 'Cel mai bun: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Runda zilei';
+
+  @override
+  String get gameDailyHint => 'Cele mai grele 10 carduri ale tale din fiecare pachet.';
+
+  @override
+  String get gameBlitzTitle => 'Provocare contra timp';
+
+  @override
+  String get gameLevelBronze => 'Bronz';
+
+  @override
+  String get gameLevelSilver => 'Argint';
+
+  @override
+  String get gameLevelGold => 'Aur';
 }

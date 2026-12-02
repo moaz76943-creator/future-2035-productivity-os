@@ -5078,4 +5078,22 @@ class AppLocalizationsSw extends AppLocalizations {
   String gameBest(int percent) {
     return 'Bora: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Raundi ya kila siku';
+
+  @override
+  String get gameDailyHint => 'Kadi 10 ngumu zaidi kutoka kila seti.';
+
+  @override
+  String get gameBlitzTitle => 'Changamoto ya muda';
+
+  @override
+  String get gameLevelBronze => 'Shaba';
+
+  @override
+  String get gameLevelSilver => 'Fedha';
+
+  @override
+  String get gameLevelGold => 'Dhahabu';
 }

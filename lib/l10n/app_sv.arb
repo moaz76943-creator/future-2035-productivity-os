@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Spela igen",
   "gameTypeTitle": "Skriv svaret",
   "gameTypeUnsupported": "De här korten är svåra att skriva (kanji eller kana). Prova Para ihop eller Snabbträning.",
-  "gameBest": "Bäst: {percent}%"
+  "gameBest": "Bäst: {percent}%",
+  "gameDailyTitle": "Dagens runda",
+  "gameDailyHint": "10 av dina svåraste kort från varje lek.",
+  "gameBlitzTitle": "Tidsutmaning",
+  "gameLevelBronze": "Bronsmedalj",
+  "gameLevelSilver": "Silvermedalj",
+  "gameLevelGold": "Guldmedalj"
 }

@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Spēlēt vēlreiz",
   "gameTypeTitle": "Ierakstīt atbildi",
   "gameTypeUnsupported": "Šīs kartītes ir grūti ievadīt (kandži vai kana). Izmēģiniet Savieno pārus vai Ātro treniņu.",
-  "gameBest": "Labākais: {percent}%"
+  "gameBest": "Labākais: {percent}%",
+  "gameDailyTitle": "Dienas kārta",
+  "gameDailyHint": "10 jūsu grūtākās kartītes no katra komplekta.",
+  "gameBlitzTitle": "Izaicinājums uz laiku",
+  "gameLevelBronze": "Bronza",
+  "gameLevelSilver": "Sudrabs",
+  "gameLevelGold": "Zelts"
 }

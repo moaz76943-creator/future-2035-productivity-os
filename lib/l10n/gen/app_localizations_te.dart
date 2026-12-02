@@ -5083,4 +5083,22 @@ class AppLocalizationsTe extends AppLocalizations {
   String gameBest(int percent) {
     return 'ఉత్తమం: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'రోజువారీ రౌండ్';
+
+  @override
+  String get gameDailyHint => 'ప్రతి డెక్ నుండి మీ అత్యంత కష్టమైన 10 కార్డ్‌లు.';
+
+  @override
+  String get gameBlitzTitle => 'సమయ సవాలు';
+
+  @override
+  String get gameLevelBronze => 'కాంస్యం';
+
+  @override
+  String get gameLevelSilver => 'వెండి';
+
+  @override
+  String get gameLevelGold => 'బంగారం';
 }

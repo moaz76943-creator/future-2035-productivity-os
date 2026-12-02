@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Hrať znova",
   "gameTypeTitle": "Napísať odpoveď",
   "gameTypeUnsupported": "Tieto karty sa ťažko píšu (kandži alebo kana). Skúste Spoj dvojice alebo Rýchle cvičenie.",
-  "gameBest": "Najlepšie: {percent}%"
+  "gameBest": "Najlepšie: {percent}%",
+  "gameDailyTitle": "Denné kolo",
+  "gameDailyHint": "10 vašich najťažších kariet z každej sady.",
+  "gameBlitzTitle": "Výzva na čas",
+  "gameLevelBronze": "Bronz",
+  "gameLevelSilver": "Striebro",
+  "gameLevelGold": "Zlato"
 }

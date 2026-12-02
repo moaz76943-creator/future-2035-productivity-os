@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "আবার খেলুন",
   "gameTypeTitle": "উত্তর টাইপ করুন",
   "gameTypeUnsupported": "এই কার্ডগুলো টাইপ করা কঠিন (কাঞ্জি বা কানা)। «জোড়া মেলাও» বা «দ্রুত অনুশীলন» চেষ্টা করুন।",
-  "gameBest": "সেরা: {percent}%"
+  "gameBest": "সেরা: {percent}%",
+  "gameDailyTitle": "দৈনিক রাউন্ড",
+  "gameDailyHint": "প্রতিটি ডেক থেকে আপনার সবচেয়ে কঠিন 10টি কার্ড।",
+  "gameBlitzTitle": "সময়ের চ্যালেঞ্জ",
+  "gameLevelBronze": "ব্রোঞ্জ",
+  "gameLevelSilver": "রূপা",
+  "gameLevelGold": "সোনা"
 }

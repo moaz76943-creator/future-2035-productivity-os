@@ -186,7 +186,7 @@ extension FlashcardsStudy on FlashcardsRepository {
                 ))
               .map((r) => r.read(_db.cardReviews.cardId)!)
               .get();
-      final ids = {...missed, ...await gameMissedIds(deckId)};
+      final ids = {...missed, ...await gameMissedIds()};
       cards = active.where((c) => ids.contains(c.id) || c.lapses > 0).toList();
     }
     return cards..shuffle(random ?? math.Random());

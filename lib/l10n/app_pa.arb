@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "ਦੁਬਾਰਾ ਖੇਡੋ",
   "gameTypeTitle": "ਜਵਾਬ ਟਾਈਪ ਕਰੋ",
   "gameTypeUnsupported": "ਇਹ ਕਾਰਡ ਟਾਈਪ ਕਰਨੇ ਔਖੇ ਹਨ (ਕਾਂਜੀ ਜਾਂ ਕਾਨਾ)। «ਜੋੜੇ ਮਿਲਾਓ» ਜਾਂ «ਤੇਜ਼ ਅਭਿਆਸ» ਅਜ਼ਮਾਓ।",
-  "gameBest": "ਸਭ ਤੋਂ ਵਧੀਆ: {percent}%"
+  "gameBest": "ਸਭ ਤੋਂ ਵਧੀਆ: {percent}%",
+  "gameDailyTitle": "ਰੋਜ਼ਾਨਾ ਦੌਰ",
+  "gameDailyHint": "ਹਰ ਡੈੱਕ ਵਿੱਚੋਂ ਤੁਹਾਡੇ ਸਭ ਤੋਂ ਔਖੇ 10 ਕਾਰਡ।",
+  "gameBlitzTitle": "ਸਮੇਂ ਦੀ ਚੁਣੌਤੀ",
+  "gameLevelBronze": "ਕਾਂਸੀ",
+  "gameLevelSilver": "ਚਾਂਦੀ",
+  "gameLevelGold": "ਸੋਨਾ"
 }

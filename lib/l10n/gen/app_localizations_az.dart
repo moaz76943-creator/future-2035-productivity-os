@@ -5079,4 +5079,22 @@ class AppLocalizationsAz extends AppLocalizations {
   String gameBest(int percent) {
     return 'Ən yaxşı: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Gündəlik raund';
+
+  @override
+  String get gameDailyHint => 'Hər dəstdən ən çətin 10 kartınız.';
+
+  @override
+  String get gameBlitzTitle => 'Vaxtlı çağırış';
+
+  @override
+  String get gameLevelBronze => 'Bürünc';
+
+  @override
+  String get gameLevelSilver => 'Gümüş';
+
+  @override
+  String get gameLevelGold => 'Qızıl';
 }

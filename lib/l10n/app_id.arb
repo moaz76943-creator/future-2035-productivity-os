@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Main lagi",
   "gameTypeTitle": "Ketik jawaban",
   "gameTypeUnsupported": "Kartu ini sulit diketik (kanji atau kana). Coba Cocokkan pasangan atau Latihan cepat.",
-  "gameBest": "Terbaik: {percent}%"
+  "gameBest": "Terbaik: {percent}%",
+  "gameDailyTitle": "Ronde harian",
+  "gameDailyHint": "10 kartu tersulit Anda dari setiap dek.",
+  "gameBlitzTitle": "Tantangan waktu",
+  "gameLevelBronze": "Perunggu",
+  "gameLevelSilver": "Perak",
+  "gameLevelGold": "Emas"
 }

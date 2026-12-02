@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "เล่นอีกครั้ง",
   "gameTypeTitle": "พิมพ์คำตอบ",
   "gameTypeUnsupported": "การ์ดเหล่านี้พิมพ์ยาก (คันจิหรือคานะ) ลองใช้ «จับคู่» หรือ «ฝึกแบบเร็ว»",
-  "gameBest": "ดีที่สุด: {percent}%"
+  "gameBest": "ดีที่สุด: {percent}%",
+  "gameDailyTitle": "รอบประจำวัน",
+  "gameDailyHint": "การ์ดที่ยากที่สุด 10 ใบจากทุกสำรับ",
+  "gameBlitzTitle": "ท้าทายเวลา",
+  "gameLevelBronze": "ทองแดง",
+  "gameLevelSilver": "เงิน",
+  "gameLevelGold": "ทอง"
 }

@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "மீண்டும் விளையாடு",
   "gameTypeTitle": "பதிலை டைப் செய்",
   "gameTypeUnsupported": "இந்த அட்டைகளை தட்டச்சு செய்வது கடினம் (காஞ்சி அல்லது கானா). «ஜோடிகளைப் பொருத்து» அல்லது «விரைவு பயிற்சி» முயற்சிக்கவும்.",
-  "gameBest": "சிறந்தது: {percent}%"
+  "gameBest": "சிறந்தது: {percent}%",
+  "gameDailyTitle": "தினசரி சுற்று",
+  "gameDailyHint": "ஒவ்வொரு டெக்கிலிருந்தும் உங்கள் மிகக் கடினமான 10 அட்டைகள்.",
+  "gameBlitzTitle": "நேர சவால்",
+  "gameLevelBronze": "வெண்கலம்",
+  "gameLevelSilver": "வெள்ளி",
+  "gameLevelGold": "தங்கம்"
 }

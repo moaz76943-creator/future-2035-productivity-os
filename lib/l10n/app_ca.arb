@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Torna a jugar",
   "gameTypeTitle": "Escriu la resposta",
   "gameTypeUnsupported": "Aquestes targetes són difícils d'escriure (kanji o kana). Prova Uneix parelles o Pràctica ràpida.",
-  "gameBest": "Millor: {percent}%"
+  "gameBest": "Millor: {percent}%",
+  "gameDailyTitle": "Ronda diària",
+  "gameDailyHint": "10 de les teves targetes més difícils de cada joc.",
+  "gameBlitzTitle": "Repte contrarellotge",
+  "gameLevelBronze": "Medalla de bronze",
+  "gameLevelSilver": "Medalla de plata",
+  "gameLevelGold": "Medalla d'or"
 }

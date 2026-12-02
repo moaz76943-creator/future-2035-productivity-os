@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Igraj znova",
   "gameTypeTitle": "Vpiši odgovor",
   "gameTypeUnsupported": "Te kartice je težko natipkati (kandži ali kana). Poskusite Poveži pare ali Hitro vajo.",
-  "gameBest": "Najboljše: {percent}%"
+  "gameBest": "Najboljše: {percent}%",
+  "gameDailyTitle": "Dnevni krog",
+  "gameDailyHint": "10 vaših najtežjih kartic iz vsakega kompleta.",
+  "gameBlitzTitle": "Izziv na čas",
+  "gameLevelBronze": "Bron",
+  "gameLevelSilver": "Srebro",
+  "gameLevelGold": "Zlato"
 }

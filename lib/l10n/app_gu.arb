@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "ફરી રમો",
   "gameTypeTitle": "જવાબ ટાઇપ કરો",
   "gameTypeUnsupported": "આ કાર્ડ ટાઇપ કરવા મુશ્કેલ છે (કાંજી અથવા કાના). «જોડીઓ મેળવો» અથવા «ઝડપી અભ્યાસ» અજમાવો.",
-  "gameBest": "શ્રેષ્ઠ: {percent}%"
+  "gameBest": "શ્રેષ્ઠ: {percent}%",
+  "gameDailyTitle": "દૈનિક રાઉન્ડ",
+  "gameDailyHint": "દરેક ડેકમાંથી તમારા સૌથી મુશ્કેલ 10 કાર્ડ.",
+  "gameBlitzTitle": "સમયનો પડકાર",
+  "gameLevelBronze": "કાંસ્ય",
+  "gameLevelSilver": "ચાંદી",
+  "gameLevelGold": "સોનું"
 }

@@ -5096,4 +5096,22 @@ class AppLocalizationsCa extends AppLocalizations {
   String gameBest(int percent) {
     return 'Millor: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Ronda diària';
+
+  @override
+  String get gameDailyHint => '10 de les teves targetes més difícils de cada joc.';
+
+  @override
+  String get gameBlitzTitle => 'Repte contrarellotge';
+
+  @override
+  String get gameLevelBronze => 'Medalla de bronze';
+
+  @override
+  String get gameLevelSilver => 'Medalla de plata';
+
+  @override
+  String get gameLevelGold => 'Medalla d\'or';
 }

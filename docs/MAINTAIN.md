@@ -13,6 +13,10 @@ it finds Flutter at a fixed path (`tool/flutter_env.sh`, never downloads) and pr
 | Scheduling maths | `domain/srs_scheduler.dart` |
 | Deck side panel entries | `presentation/deck_screen/deck_menu.dart` |
 
+## Game variants (no new board needed)
+Listening and Timed challenge are the drill board with `listenOnly` / `timeLimit`; the daily round is the drill with
+`deckId: null`. Medals: `GameLevel` in `card_game.dart`. Phone-only checks: `docs/DEVICE_CHECK.md`.
+
 ## Add a game (4 steps; the compiler lists the rest)
 1. Add a value to `GameKind` (`card_game.dart`).
 2. Write `card_game_screen/<name>_board.dart` (a StatefulWidget that calls `onFinished(_GameResult)`;

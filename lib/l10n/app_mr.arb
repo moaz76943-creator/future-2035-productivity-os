@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "पुन्हा खेळा",
   "gameTypeTitle": "उत्तर टाइप करा",
   "gameTypeUnsupported": "ही कार्डे टाइप करणे कठीण आहे (कांजी किंवा काना). «जोड्या जुळवा» किंवा «जलद सराव» वापरून पहा.",
-  "gameBest": "सर्वोत्तम: {percent}%"
+  "gameBest": "सर्वोत्तम: {percent}%",
+  "gameDailyTitle": "दैनिक फेरी",
+  "gameDailyHint": "प्रत्येक डेकमधील तुमची सर्वात कठीण 10 कार्डे.",
+  "gameBlitzTitle": "वेळेचे आव्हान",
+  "gameLevelBronze": "कांस्य",
+  "gameLevelSilver": "रौप्य",
+  "gameLevelGold": "सुवर्ण"
 }

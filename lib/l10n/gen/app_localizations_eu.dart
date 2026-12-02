@@ -5111,4 +5111,22 @@ class AppLocalizationsEu extends AppLocalizations {
   String gameBest(int percent) {
     return 'Onena: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Eguneko txanda';
+
+  @override
+  String get gameDailyHint => 'Sorta bakoitzeko zure 10 txartel zailenak.';
+
+  @override
+  String get gameBlitzTitle => 'Denbora-erronka';
+
+  @override
+  String get gameLevelBronze => 'Brontzea';
+
+  @override
+  String get gameLevelSilver => 'Zilarra';
+
+  @override
+  String get gameLevelGold => 'Urrea';
 }

@@ -5112,6 +5112,24 @@ class AppLocalizationsPt extends AppLocalizations {
   String gameBest(int percent) {
     return 'Melhor: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Ronda diária';
+
+  @override
+  String get gameDailyHint => '10 dos seus cartões mais difíceis de cada baralho.';
+
+  @override
+  String get gameBlitzTitle => 'Desafio cronometrado';
+
+  @override
+  String get gameLevelBronze => 'Medalha de bronze';
+
+  @override
+  String get gameLevelSilver => 'Medalha de prata';
+
+  @override
+  String get gameLevelGold => 'Medalha de ouro';
 }
 
 /// The translations for Portuguese, as used in Portugal (`pt_PT`).

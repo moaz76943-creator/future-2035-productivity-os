@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Chơi lại",
   "gameTypeTitle": "Gõ đáp án",
   "gameTypeUnsupported": "Khó gõ các thẻ này (kanji hoặc kana). Hãy thử Ghép cặp hoặc Luyện nhanh.",
-  "gameBest": "Tốt nhất: {percent}%"
+  "gameBest": "Tốt nhất: {percent}%",
+  "gameDailyTitle": "Vòng hằng ngày",
+  "gameDailyHint": "10 thẻ khó nhất của bạn từ mỗi bộ.",
+  "gameBlitzTitle": "Thử thách thời gian",
+  "gameLevelBronze": "Đồng",
+  "gameLevelSilver": "Bạc",
+  "gameLevelGold": "Vàng"
 }

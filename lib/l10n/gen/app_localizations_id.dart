@@ -4996,4 +4996,22 @@ class AppLocalizationsId extends AppLocalizations {
   String gameBest(int percent) {
     return 'Terbaik: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Ronde harian';
+
+  @override
+  String get gameDailyHint => '10 kartu tersulit Anda dari setiap dek.';
+
+  @override
+  String get gameBlitzTitle => 'Tantangan waktu';
+
+  @override
+  String get gameLevelBronze => 'Perunggu';
+
+  @override
+  String get gameLevelSilver => 'Perak';
+
+  @override
+  String get gameLevelGold => 'Emas';
 }

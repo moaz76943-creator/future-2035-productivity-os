@@ -62,7 +62,7 @@ class _MatchBoardState extends State<_MatchBoard> {
   void _tapWord(CardRow c) {
     if (_locked) return;
     setState(() => _selWord = _selWord == c.id ? null : c.id);
-    if (_selWord != null) unawaited(widget.speaker.say(c.front, front: true));
+    if (_selWord != null) unawaited(widget.speaker.say(c.front, front: true, deck: c.deckId));
     _resolve();
   }
 

@@ -5070,4 +5070,22 @@ class AppLocalizationsTr extends AppLocalizations {
   String gameBest(int percent) {
     return 'En iyi: %$percent';
   }
+
+  @override
+  String get gameDailyTitle => 'Günlük tur';
+
+  @override
+  String get gameDailyHint => 'Her desteden en zor 10 kartınız.';
+
+  @override
+  String get gameBlitzTitle => 'Süreli meydan okuma';
+
+  @override
+  String get gameLevelBronze => 'Bronz';
+
+  @override
+  String get gameLevelSilver => 'Gümüş';
+
+  @override
+  String get gameLevelGold => 'Altın';
 }

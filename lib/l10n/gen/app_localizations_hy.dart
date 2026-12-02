@@ -5091,4 +5091,22 @@ class AppLocalizationsHy extends AppLocalizations {
   String gameBest(int percent) {
     return 'Լավագույնը՝ $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Օրվա փուլ';
+
+  @override
+  String get gameDailyHint => 'Ձեր ամենադժվար 10 քարտերը յուրաքանչյուր հավաքածուից։';
+
+  @override
+  String get gameBlitzTitle => 'Ժամանակային մարտահրավեր';
+
+  @override
+  String get gameLevelBronze => 'Բրոնզ';
+
+  @override
+  String get gameLevelSilver => 'Արծաթ';
+
+  @override
+  String get gameLevelGold => 'Ոսկի';
 }

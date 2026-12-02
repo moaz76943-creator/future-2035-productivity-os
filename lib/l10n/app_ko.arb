@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "다시 하기",
   "gameTypeTitle": "답 입력",
   "gameTypeUnsupported": "이 카드는 입력하기 어렵습니다(한자 또는 가나). 짝 맞추기나 빠른 연습을 해 보세요.",
-  "gameBest": "최고 기록: {percent}%"
+  "gameBest": "최고 기록: {percent}%",
+  "gameDailyTitle": "오늘의 라운드",
+  "gameDailyHint": "모든 덱에서 가장 어려운 카드 10장.",
+  "gameBlitzTitle": "시간 도전",
+  "gameLevelBronze": "브론즈",
+  "gameLevelSilver": "실버",
+  "gameLevelGold": "골드"
 }

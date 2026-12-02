@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "دوبارہ کھیلیں",
   "gameTypeTitle": "جواب ٹائپ کریں",
   "gameTypeUnsupported": "ان کارڈز کو ٹائپ کرنا مشکل ہے (کانجی یا کانا)۔ «جوڑے ملائیں» یا «تیز مشق» آزمائیں۔",
-  "gameBest": "بہترین: {percent}%"
+  "gameBest": "بہترین: {percent}%",
+  "gameDailyTitle": "روزانہ راؤنڈ",
+  "gameDailyHint": "ہر ڈیک سے آپ کے 10 مشکل ترین کارڈ۔",
+  "gameBlitzTitle": "وقت کا چیلنج",
+  "gameLevelBronze": "کانسی",
+  "gameLevelSilver": "چاندی",
+  "gameLevelGold": "سونا"
 }

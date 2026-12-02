@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Кайра ойноо",
   "gameTypeTitle": "Жоопту терүү",
   "gameTypeUnsupported": "Бул карталарды терүү кыйын (канджи же кана). «Жуптарды дал келтир» же «Тез көнүгүү» оюнун байкап көрүңүз.",
-  "gameBest": "Эң мыкты: {percent}%"
+  "gameBest": "Эң мыкты: {percent}%",
+  "gameDailyTitle": "Күнүмдүк раунд",
+  "gameDailyHint": "Ар бир топтомдон эң татаал 10 картаңыз.",
+  "gameBlitzTitle": "Убакытка сынак",
+  "gameLevelBronze": "Коло",
+  "gameLevelSilver": "Күмүш",
+  "gameLevelGold": "Алтын"
 }

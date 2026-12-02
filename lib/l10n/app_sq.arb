@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Luaj përsëri",
   "gameTypeTitle": "Shkruaj përgjigjen",
   "gameTypeUnsupported": "Këto karta janë të vështira për t'u shtypur (kanxhi ose kana). Provo Çifto ose Ushtrim i shpejtë.",
-  "gameBest": "Më e mira: {percent}%"
+  "gameBest": "Më e mira: {percent}%",
+  "gameDailyTitle": "Raundi ditor",
+  "gameDailyHint": "10 kartat tuaja më të vështira nga çdo set.",
+  "gameBlitzTitle": "Sfidë me kohë",
+  "gameLevelBronze": "Bronz",
+  "gameLevelSilver": "Argjend",
+  "gameLevelGold": "Ar"
 }

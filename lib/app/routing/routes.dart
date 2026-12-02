@@ -26,6 +26,7 @@ abstract final class Routes {
     queryParameters: {'mode': ?mode, 'scope': ?scope},
   ).toString().replaceFirst(RegExp(r'\?$'), '');
   static String cardGame(String deckId, String kind) => '/flashcards/$deckId/game?kind=$kind';
+  static const dailyRound = '/flashcards-daily';
   static const goals = '/goals';
   static String goal(String id) => '/goals/$id';
   static const habits = '/habits';

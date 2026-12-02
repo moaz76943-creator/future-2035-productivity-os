@@ -5080,4 +5080,22 @@ class AppLocalizationsEt extends AppLocalizations {
   String gameBest(int percent) {
     return 'Parim: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Päevane voor';
+
+  @override
+  String get gameDailyHint => '10 sinu raskeimat kaarti igast pakist.';
+
+  @override
+  String get gameBlitzTitle => 'Ajaga väljakutse';
+
+  @override
+  String get gameLevelBronze => 'Pronks';
+
+  @override
+  String get gameLevelSilver => 'Hõbe';
+
+  @override
+  String get gameLevelGold => 'Kuld';
 }

@@ -5066,6 +5066,24 @@ class AppLocalizationsEn extends AppLocalizations {
   String gameBest(int percent) {
     return 'Best: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Daily round';
+
+  @override
+  String get gameDailyHint => '10 of your hardest cards from every deck.';
+
+  @override
+  String get gameBlitzTitle => 'Timed challenge';
+
+  @override
+  String get gameLevelBronze => 'Bronze';
+
+  @override
+  String get gameLevelSilver => 'Silver';
+
+  @override
+  String get gameLevelGold => 'Gold';
 }
 
 /// The translations for English, as used in the United Kingdom (`en_GB`).

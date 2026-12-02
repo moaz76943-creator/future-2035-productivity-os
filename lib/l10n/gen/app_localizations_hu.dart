@@ -5085,4 +5085,22 @@ class AppLocalizationsHu extends AppLocalizations {
   String gameBest(int percent) {
     return 'Legjobb: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Napi kör';
+
+  @override
+  String get gameDailyHint => 'A legnehezebb 10 kártyád minden paklitól.';
+
+  @override
+  String get gameBlitzTitle => 'Időzített kihívás';
+
+  @override
+  String get gameLevelBronze => 'Bronz';
+
+  @override
+  String get gameLevelSilver => 'Ezüst';
+
+  @override
+  String get gameLevelGold => 'Arany';
 }

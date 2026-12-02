@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Играть снова",
   "gameTypeTitle": "Ввод ответа",
   "gameTypeUnsupported": "Эти карточки трудно набирать (кандзи или кана). Попробуйте «Соедини пары» или «Быстрая тренировка».",
-  "gameBest": "Лучший результат: {percent}%"
+  "gameBest": "Лучший результат: {percent}%",
+  "gameDailyTitle": "Раунд дня",
+  "gameDailyHint": "10 самых трудных ваших карточек из каждой колоды.",
+  "gameBlitzTitle": "Вызов на время",
+  "gameLevelBronze": "Бронза",
+  "gameLevelSilver": "Серебро",
+  "gameLevelGold": "Золото"
 }

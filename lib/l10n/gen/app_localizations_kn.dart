@@ -5140,4 +5140,22 @@ class AppLocalizationsKn extends AppLocalizations {
   String gameBest(int percent) {
     return 'ಅತ್ಯುತ್ತಮ: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'ದೈನಂದಿನ ಸುತ್ತು';
+
+  @override
+  String get gameDailyHint => 'ಪ್ರತಿ ಡೆಕ್‌ನಿಂದ ನಿಮ್ಮ ಅತ್ಯಂತ ಕಠಿಣ 10 ಕಾರ್ಡ್‌ಗಳು.';
+
+  @override
+  String get gameBlitzTitle => 'ಸಮಯದ ಸವಾಲು';
+
+  @override
+  String get gameLevelBronze => 'ಕಂಚು';
+
+  @override
+  String get gameLevelSilver => 'ಬೆಳ್ಳಿ';
+
+  @override
+  String get gameLevelGold => 'ಚಿನ್ನ';
 }

@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Jogar de novo",
   "gameTypeTitle": "Digitar a resposta",
   "gameTypeUnsupported": "Estes cartões são difíceis de digitar (kanji ou kana). Experimente Associar pares ou Treino rápido.",
-  "gameBest": "Melhor: {percent}%"
+  "gameBest": "Melhor: {percent}%",
+  "gameDailyTitle": "Ronda diária",
+  "gameDailyHint": "10 dos seus cartões mais difíceis de cada baralho.",
+  "gameBlitzTitle": "Desafio cronometrado",
+  "gameLevelBronze": "Medalha de bronze",
+  "gameLevelSilver": "Medalha de prata",
+  "gameLevelGold": "Medalha de ouro"
 }

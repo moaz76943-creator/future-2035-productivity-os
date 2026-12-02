@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Xogar de novo",
   "gameTypeTitle": "Escribir a resposta",
   "gameTypeUnsupported": "Estas tarxetas son difíciles de escribir (kanji ou kana). Proba Une as parellas ou Práctica rápida.",
-  "gameBest": "Mellor: {percent}%"
+  "gameBest": "Mellor: {percent}%",
+  "gameDailyTitle": "Rolda diaria",
+  "gameDailyHint": "10 das túas tarxetas máis difíciles de cada mazo.",
+  "gameBlitzTitle": "Desafío contra reloxo",
+  "gameLevelBronze": "Bronce",
+  "gameLevelSilver": "Prata",
+  "gameLevelGold": "Ouro"
 }

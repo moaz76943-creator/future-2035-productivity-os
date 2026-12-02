@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "మళ్లీ ఆడండి",
   "gameTypeTitle": "సమాధానాన్ని టైప్ చేయి",
   "gameTypeUnsupported": "ఈ కార్డ్‌లను టైప్ చేయడం కష్టం (కాంజీ లేదా కానా). «జతలను కలపండి» లేదా «త్వరిత సాధన» ప్రయత్నించండి.",
-  "gameBest": "ఉత్తమం: {percent}%"
+  "gameBest": "ఉత్తమం: {percent}%",
+  "gameDailyTitle": "రోజువారీ రౌండ్",
+  "gameDailyHint": "ప్రతి డెక్ నుండి మీ అత్యంత కష్టమైన 10 కార్డ్‌లు.",
+  "gameBlitzTitle": "సమయ సవాలు",
+  "gameLevelBronze": "కాంస్యం",
+  "gameLevelSilver": "వెండి",
+  "gameLevelGold": "బంగారం"
 }

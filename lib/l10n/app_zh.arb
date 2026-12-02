@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "再玩一次",
   "gameTypeTitle": "输入答案",
   "gameTypeUnsupported": "这些卡片不便输入（汉字或假名）。请试试“配对”或“快速练习”。",
-  "gameBest": "最佳：{percent}%"
+  "gameBest": "最佳：{percent}%",
+  "gameDailyTitle": "每日一轮",
+  "gameDailyHint": "从每个卡组中选出 10 张最难的卡片。",
+  "gameBlitzTitle": "限时挑战",
+  "gameLevelBronze": "铜牌",
+  "gameLevelSilver": "银牌",
+  "gameLevelGold": "金牌"
 }

@@ -13,6 +13,7 @@ import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../core/speech/tts_service.dart';
+import '../../../l10n/gen/app_localizations.dart';
 import '../../settings/application/settings_providers.dart';
 import '../../settings/data/settings_repository.dart';
 import '../application/flashcards_providers.dart';
@@ -32,18 +33,22 @@ part 'card_game_screen/type_board.dart';
 
 const _hue = ModuleHue.flashcards;
 
-/// A training game over one deck: matching pairs or a quick multiple-choice
-/// drill. Games only practise. They never store a rating, so the FSRS
+/// A training game over one deck, or (deckId null) the daily round over the
+/// hardest cards of every deck. Games only practise. They never store a rating, so the FSRS
 /// schedule of the normal review is untouched; they draw on it though, by
 /// starting with the cards that are hardest or due.
 class CardGameScreen extends ConsumerStatefulWidget {
-  const CardGameScreen({super.key, required this.deckId, required this.kind});
-  final String deckId;
+  const CardGameScreen({super.key, this.deckId, required this.kind});
+
+  /// Null: the daily round across all decks.
+  final String? deckId;
   final GameKind kind;
 
   @override
   ConsumerState<CardGameScreen> createState() => _CardGameScreenState();
 }
+
+enum _Blocked { none, needCards, notTypable, noVoice }
 
 class _GameResult {
   const _GameResult(this.played, this.missed);
@@ -64,8 +69,8 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
   /// Best score (percent) for this deck and game, once a round is over.
   int _best = 0;
 
-  /// Enough cards for the game, but none that suit it (typing a kanji answer).
-  bool _unsuitable = false;
+  /// Why the game cannot start (too few cards, or none that suit this game).
+  _Blocked _blocked = _Blocked.none;
 
   /// Bumped to start a fresh board (play again).
   int _play = 0;
@@ -90,38 +95,56 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
     super.dispose();
   }
 
+  /// Where best scores are kept: the deck, or 'daily'.
+  String get _scope => widget.deckId ?? 'daily';
+
+  int get _limit => widget.deckId == null
+      ? GameRules.dailySize
+      : switch (widget.kind) {
+          GameKind.match => 15,
+          GameKind.blitz => 40,
+          _ => 20,
+        };
+
   Future<void> _load() async {
     try {
-      final all = await _repo.practiceCards(widget.deckId);
+      final all = widget.deckId == null
+          ? await _repo.activeCardsAllDecks()
+          : await _repo.practiceCards(widget.deckId!);
       final engine = await _tts.languages().catchError((Object _) => <String>[]);
-      final deck = await ref.read(deckProvider(widget.deckId).future);
+      final decks = await _repo.watchDecks().first;
       if (!mounted) return;
-      final usable = GameRules.forGame(widget.kind, all);
-      final picked = GameRules.pick(
-        usable,
-        limit: widget.kind == GameKind.match ? 15 : 20,
-        nowUtc: ref.read(clockProvider).nowUtc(),
-        random: _random,
+      final speaker = _GameSpeaker(
+        tts: _tts,
+        engine: engine,
+        decks: {for (final d in decks) d.id: (front: d.frontLang, back: d.backLang)},
+        appTag: Localizations.localeOf(context).toLanguageTag(),
+        settings: () => ref.read(settingsProvider),
       );
+      final now = ref.read(clockProvider).nowUtc();
+      List<CardRow> pick(Iterable<CardRow> cards, int limit) =>
+          GameRules.pick(cards, limit: limit, nowUtc: now, random: _random);
+      var usable = GameRules.forGame(widget.kind, all);
+      if (widget.kind == GameKind.listen) {
+        usable = [
+          for (final c in usable)
+            if (speaker.canSpeak(c.front, front: true, deck: c.deckId)) c,
+        ];
+      }
+      final picked = pick(usable, _limit);
+      var blocked = _Blocked.none;
+      if (picked.length < GameRules.minCards) {
+        final anyPlayable = pick(all, 99).length >= GameRules.minCards;
+        blocked = switch (widget.kind) {
+          GameKind.type when anyPlayable => _Blocked.notTypable,
+          GameKind.listen when anyPlayable => _Blocked.noVoice,
+          _ => _Blocked.needCards,
+        };
+      }
       _update(() {
-        _speaker = _GameSpeaker(
-          tts: _tts,
-          engine: engine,
-          frontTag: deck?.frontLang ?? '',
-          backTag: deck?.backLang ?? '',
-          appTag: Localizations.localeOf(context).toLanguageTag(),
-          settings: () => ref.read(settingsProvider),
-        );
+        _speaker = speaker;
         _cards = picked;
-        _unsuitable =
-            picked.length < GameRules.minCards &&
-            GameRules.pick(
-                  all,
-                  limit: 99,
-                  nowUtc: ref.read(clockProvider).nowUtc(),
-                  random: _random,
-                ).length >=
-                GameRules.minCards;
+        _blocked = blocked;
         _failed = false;
       });
     } catch (_) {
@@ -141,8 +164,9 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    final deck = ref.watch(deckProvider(widget.deckId)).value;
-    final title = gameTitle(l10n, widget.kind);
+    final id = widget.deckId;
+    final deck = id == null ? null : ref.watch(deckProvider(id)).value;
+    final title = widget.deckId == null ? l10n.gameDailyTitle : gameTitle(l10n, widget.kind);
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.transparent,
@@ -186,7 +210,11 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
           icon: Icons.extension_outlined,
           hue: _hue,
           title: l10n.flashcardsNothingToStudy,
-          message: _unsuitable ? l10n.gameTypeUnsupported : l10n.gameNeedCards,
+          message: switch (_blocked) {
+            _Blocked.notTypable => l10n.gameTypeUnsupported,
+            _Blocked.noVoice => l10n.flashcardsTtsLanguageUnavailable,
+            _ => l10n.gameNeedCards,
+          },
           actionLabel: l10n.actionBack,
           onAction: () => Navigator.of(context).maybePop(),
         ),
@@ -203,7 +231,7 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
     unawaited(
       _repo
           .recordGame(
-            widget.deckId,
+            _scope,
             widget.kind.name,
             played: [for (final c in r.played) c.id],
             missed: [for (final c in r.missed) c.id],
@@ -224,12 +252,14 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
       random: _random,
       onFinished: _finished,
     ),
-    GameKind.drill => _DrillBoard(
+    GameKind.drill || GameKind.listen || GameKind.blitz => _DrillBoard(
       key: ValueKey('drill-$_play'),
       cards: cards,
       speaker: speaker,
       random: _random,
       onFinished: _finished,
+      listenOnly: widget.kind == GameKind.listen,
+      timeLimit: widget.kind == GameKind.blitz ? GameRules.blitzTime : null,
     ),
     GameKind.type => _TypeBoard(
       key: ValueKey('type-$_play'),

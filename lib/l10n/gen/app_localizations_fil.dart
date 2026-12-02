@@ -5096,4 +5096,22 @@ class AppLocalizationsFil extends AppLocalizations {
   String gameBest(int percent) {
     return 'Pinakamahusay: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Pang-araw-araw na round';
+
+  @override
+  String get gameDailyHint => '10 sa pinakamahihirap mong card mula sa bawat deck.';
+
+  @override
+  String get gameBlitzTitle => 'Hamon na may oras';
+
+  @override
+  String get gameLevelBronze => 'Tanso';
+
+  @override
+  String get gameLevelSilver => 'Pilak';
+
+  @override
+  String get gameLevelGold => 'Ginto';
 }

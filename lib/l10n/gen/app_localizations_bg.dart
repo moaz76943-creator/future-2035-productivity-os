@@ -5097,4 +5097,22 @@ class AppLocalizationsBg extends AppLocalizations {
   String gameBest(int percent) {
     return 'Най-добър: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Дневен кръг';
+
+  @override
+  String get gameDailyHint => '10 от най-трудните ви карти от всяко тесте.';
+
+  @override
+  String get gameBlitzTitle => 'Предизвикателство по време';
+
+  @override
+  String get gameLevelBronze => 'Бронз';
+
+  @override
+  String get gameLevelSilver => 'Сребро';
+
+  @override
+  String get gameLevelGold => 'Злато';
 }

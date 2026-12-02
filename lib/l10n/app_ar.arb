@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "العب مجددًا",
   "gameTypeTitle": "اكتب الجواب",
   "gameTypeUnsupported": "يصعب كتابة هذه البطاقات (كانجي أو كانا). جرّب «وصّل الأزواج» أو «تدريب سريع».",
-  "gameBest": "الأفضل: {percent}%"
+  "gameBest": "الأفضل: {percent}%",
+  "gameDailyTitle": "الجولة اليومية",
+  "gameDailyHint": "10 من أصعب بطاقاتك من كل رزمة.",
+  "gameBlitzTitle": "تحدي الوقت",
+  "gameLevelBronze": "برونزي",
+  "gameLevelSilver": "فضي",
+  "gameLevelGold": "ذهبي"
 }

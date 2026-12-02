@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Speel weer",
   "gameTypeTitle": "Tik die antwoord",
   "gameTypeUnsupported": "Hierdie kaarte is moeilik om te tik (kanji of kana). Probeer Pas pare of Vinnige oefening.",
-  "gameBest": "Beste: {percent}%"
+  "gameBest": "Beste: {percent}%",
+  "gameDailyTitle": "Daaglikse ronde",
+  "gameDailyHint": "10 van jou moeilikste kaarte uit elke stel.",
+  "gameBlitzTitle": "Tydgebonde uitdaging",
+  "gameLevelBronze": "Brons",
+  "gameLevelSilver": "Silwer",
+  "gameLevelGold": "Goud"
 }

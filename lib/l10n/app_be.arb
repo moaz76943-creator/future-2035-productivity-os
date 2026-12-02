@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Гуляць яшчэ раз",
   "gameTypeTitle": "Увесці адказ",
   "gameTypeUnsupported": "Гэтыя карткі цяжка набіраць (кандзі або кана). Паспрабуйце «Злучы пары» або «Хуткая практыка».",
-  "gameBest": "Лепшы вынік: {percent}%"
+  "gameBest": "Лепшы вынік: {percent}%",
+  "gameDailyTitle": "Штодзённы раунд",
+  "gameDailyHint": "10 вашых самых цяжкіх картак з кожнай калоды.",
+  "gameBlitzTitle": "Выклік на час",
+  "gameLevelBronze": "Бронза",
+  "gameLevelSilver": "Серабро",
+  "gameLevelGold": "Золата"
 }

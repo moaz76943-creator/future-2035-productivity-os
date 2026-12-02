@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Mängi uuesti",
   "gameTypeTitle": "Kirjuta vastus",
   "gameTypeUnsupported": "Neid kaarte on raske trükkida (kandži või kana). Proovi Ühenda paarid või Kiire harjutus.",
-  "gameBest": "Parim: {percent}%"
+  "gameBest": "Parim: {percent}%",
+  "gameDailyTitle": "Päevane voor",
+  "gameDailyHint": "10 sinu raskeimat kaarti igast pakist.",
+  "gameBlitzTitle": "Ajaga väljakutse",
+  "gameLevelBronze": "Pronks",
+  "gameLevelSilver": "Hõbe",
+  "gameLevelGold": "Kuld"
 }

@@ -128,6 +128,7 @@ final routerProvider = Provider<GoRouter>((ref) {
       page(Routes.focusImmersive, (_) => const ImmersiveFocusScreen()),
       page(Routes.customWords, (_) => const CustomWordsScreen()),
       page('/notes/:id', (s) => NoteEditorScreen(noteId: s.pathParameters['id']!)),
+      page(Routes.dailyRound, (_) => const CardGameScreen(kind: GameKind.drill)),
       page(Routes.cardSearch, (_) => const CardSearchScreen()),
       // Deck pages open full screen above the tabs.
       page('/flashcards/:id', (s) => DeckScreen(deckId: s.pathParameters['id']!)),

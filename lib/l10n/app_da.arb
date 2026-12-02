@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Spil igen",
   "gameTypeTitle": "Skriv svaret",
   "gameTypeUnsupported": "Disse kort er svære at skrive (kanji eller kana). Prøv Match par eller Hurtig træning.",
-  "gameBest": "Bedste: {percent}%"
+  "gameBest": "Bedste: {percent}%",
+  "gameDailyTitle": "Daglig runde",
+  "gameDailyHint": "10 af dine sværeste kort fra hvert sæt.",
+  "gameBlitzTitle": "Tidsudfordring",
+  "gameLevelBronze": "Bronzemedalje",
+  "gameLevelSilver": "Sølvmedalje",
+  "gameLevelGold": "Guldmedalje"
 }

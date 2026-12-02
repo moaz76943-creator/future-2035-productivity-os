@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "თავიდან თამაში",
   "gameTypeTitle": "პასუხის აკრეფა",
   "gameTypeUnsupported": "ამ ბარათების აკრეფა რთულია (კანჯი ან კანა). სცადეთ «დააკავშირე წყვილები» ან «სწრაფი ვარჯიში».",
-  "gameBest": "საუკეთესო: {percent}%"
+  "gameBest": "საუკეთესო: {percent}%",
+  "gameDailyTitle": "დღიური რაუნდი",
+  "gameDailyHint": "თქვენი ყველაზე რთული 10 ბარათი თითოეული დასტიდან.",
+  "gameBlitzTitle": "დროის გამოწვევა",
+  "gameLevelBronze": "ბრინჯაო",
+  "gameLevelSilver": "ვერცხლი",
+  "gameLevelGold": "ოქრო"
 }

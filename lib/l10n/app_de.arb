@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Nochmal spielen",
   "gameTypeTitle": "Antwort eintippen",
   "gameTypeUnsupported": "Diese Karten sind schwer zu tippen (Kanji oder Kana). Probiere Paare zuordnen oder Schnelltraining.",
-  "gameBest": "Bestwert: {percent}%"
+  "gameBest": "Bestwert: {percent}%",
+  "gameDailyTitle": "Tagesrunde",
+  "gameDailyHint": "10 deiner schwersten Karten aus jedem Stapel.",
+  "gameBlitzTitle": "Zeitchallenge",
+  "gameLevelBronze": "Bronzemedaille",
+  "gameLevelSilver": "Silbermedaille",
+  "gameLevelGold": "Goldmedaille"
 }

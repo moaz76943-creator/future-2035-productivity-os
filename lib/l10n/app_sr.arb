@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Играј поново",
   "gameTypeTitle": "Упиши одговор",
   "gameTypeUnsupported": "Ове картице је тешко куцати (кањи или кана). Пробајте Споји парове или Брзу вежбу.",
-  "gameBest": "Најбоље: {percent}%"
+  "gameBest": "Најбоље: {percent}%",
+  "gameDailyTitle": "Дневна рунда",
+  "gameDailyHint": "10 ваших најтежих картица из сваког шпила.",
+  "gameBlitzTitle": "Изазов на време",
+  "gameLevelBronze": "Бронза",
+  "gameLevelSilver": "Сребро",
+  "gameLevelGold": "Злато"
 }

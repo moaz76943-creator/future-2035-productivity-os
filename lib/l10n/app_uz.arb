@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Qayta o'ynash",
   "gameTypeTitle": "Javobni yozish",
   "gameTypeUnsupported": "Bu kartalarni yozish qiyin (kanji yoki kana). «Juftliklarni moslashtiring» yoki «Tezkor mashq»ni sinab ko'ring.",
-  "gameBest": "Eng yaxshi: {percent}%"
+  "gameBest": "Eng yaxshi: {percent}%",
+  "gameDailyTitle": "Kunlik raund",
+  "gameDailyHint": "Har bir to'plamdan eng qiyin 10 ta kartangiz.",
+  "gameBlitzTitle": "Vaqtli sinov",
+  "gameLevelBronze": "Bronza",
+  "gameLevelSilver": "Kumush",
+  "gameLevelGold": "Oltin"
 }

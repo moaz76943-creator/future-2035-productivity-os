@@ -5078,4 +5078,22 @@ class AppLocalizationsSv extends AppLocalizations {
   String gameBest(int percent) {
     return 'Bäst: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Dagens runda';
+
+  @override
+  String get gameDailyHint => '10 av dina svåraste kort från varje lek.';
+
+  @override
+  String get gameBlitzTitle => 'Tidsutmaning';
+
+  @override
+  String get gameLevelBronze => 'Bronsmedalj';
+
+  @override
+  String get gameLevelSilver => 'Silvermedalj';
+
+  @override
+  String get gameLevelGold => 'Guldmedalj';
 }

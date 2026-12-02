@@ -5128,4 +5128,22 @@ class AppLocalizationsSi extends AppLocalizations {
   String gameBest(int percent) {
     return 'හොඳම: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'දෛනික වටය';
+
+  @override
+  String get gameDailyHint => 'සෑම කට්ටලයකින්ම ඔබේ අසීරුම කාඩ්පත් 10.';
+
+  @override
+  String get gameBlitzTitle => 'කාල අභියෝගය';
+
+  @override
+  String get gameLevelBronze => 'ලෝකඩ';
+
+  @override
+  String get gameLevelSilver => 'රිදී';
+
+  @override
+  String get gameLevelGold => 'රන්';
 }

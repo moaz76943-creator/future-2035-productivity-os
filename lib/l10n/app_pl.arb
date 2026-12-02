@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Zagraj ponownie",
   "gameTypeTitle": "Wpisz odpowiedź",
   "gameTypeUnsupported": "Te fiszki trudno wpisać (kanji lub kana). Wypróbuj Połącz pary lub Szybkie ćwiczenie.",
-  "gameBest": "Najlepszy: {percent}%"
+  "gameBest": "Najlepszy: {percent}%",
+  "gameDailyTitle": "Runda dnia",
+  "gameDailyHint": "10 najtrudniejszych fiszek z każdej talii.",
+  "gameBlitzTitle": "Wyzwanie na czas",
+  "gameLevelBronze": "Brąz",
+  "gameLevelSilver": "Srebro",
+  "gameLevelGold": "Złoto"
 }

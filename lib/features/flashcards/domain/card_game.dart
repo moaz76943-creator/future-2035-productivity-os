@@ -11,12 +11,37 @@ import 'world_languages.dart';
 /// (the compiler lists every switch that needs it); the deck menu picks it up by itself.
 /// They only practise: no rating is stored,
 /// so they can never disturb the FSRS schedule of the normal review.
-enum GameKind { match, drill, type }
+enum GameKind { match, drill, type, listen, blitz }
 
 GameKind? gameKindFromName(String? s) => GameKind.values.asNameMap()[s];
 
 /// Pure rules shared by the games (no Flutter, no database writes).
+/// Medal for a best score (percent). Calm, colour only: no pictures.
+enum GameLevel {
+  bronze(60),
+  silver(80),
+  gold(95);
+
+  const GameLevel(this.minPercent);
+  final int minPercent;
+
+  /// The highest level reached, or null below bronze.
+  static GameLevel? of(int percent) {
+    GameLevel? best;
+    for (final l in values) {
+      if (percent >= l.minPercent) best = l;
+    }
+    return best;
+  }
+}
+
 abstract final class GameRules {
+  /// The timed challenge lasts this long.
+  static const blitzTime = Duration(seconds: 60);
+
+  /// Cards drawn for the daily round (hardest across all decks).
+  static const dailySize = 10;
+
   /// Games need this many distinct cards (four answers to choose from, or
   /// four pairs to join).
   static const minCards = 4;

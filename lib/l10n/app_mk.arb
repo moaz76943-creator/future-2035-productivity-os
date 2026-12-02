@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Играј повторно",
   "gameTypeTitle": "Внеси одговор",
   "gameTypeUnsupported": "Овие картички тешко се пишуваат (канџи или кана). Пробајте Спој ги паровите или Брза вежба.",
-  "gameBest": "Најдобро: {percent}%"
+  "gameBest": "Најдобро: {percent}%",
+  "gameDailyTitle": "Дневен круг",
+  "gameDailyHint": "10 од вашите најтешки картички од секој сет.",
+  "gameBlitzTitle": "Предизвик на време",
+  "gameLevelBronze": "Бронза",
+  "gameLevelSilver": "Сребро",
+  "gameLevelGold": "Злато"
 }

@@ -4818,6 +4818,24 @@ class AppLocalizationsZh extends AppLocalizations {
   String gameBest(int percent) {
     return '最佳：$percent%';
   }
+
+  @override
+  String get gameDailyTitle => '每日一轮';
+
+  @override
+  String get gameDailyHint => '从每个卡组中选出 10 张最难的卡片。';
+
+  @override
+  String get gameBlitzTitle => '限时挑战';
+
+  @override
+  String get gameLevelBronze => '铜牌';
+
+  @override
+  String get gameLevelSilver => '银牌';
+
+  @override
+  String get gameLevelGold => '金牌';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -9647,4 +9665,22 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String gameBest(int percent) {
     return '最佳：$percent%';
   }
+
+  @override
+  String get gameDailyTitle => '每日一輪';
+
+  @override
+  String get gameDailyHint => '從每個牌組中選出 10 張最難的卡片。';
+
+  @override
+  String get gameBlitzTitle => '限時挑戰';
+
+  @override
+  String get gameLevelBronze => '銅牌';
+
+  @override
+  String get gameLevelSilver => '銀牌';
+
+  @override
+  String get gameLevelGold => '金牌';
 }

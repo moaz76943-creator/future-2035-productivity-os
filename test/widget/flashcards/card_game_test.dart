@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:future_os/core/speech/tts_service.dart';
 import 'package:future_os/features/flashcards/data/flashcards_repository.dart';
 import 'package:future_os/features/flashcards/domain/card_game.dart';
 import 'package:future_os/features/flashcards/presentation/card_game_screen.dart';
@@ -141,6 +142,8 @@ void main() {
     await closeEnv(tester, env);
   });
 
+  gamesV2();
+
   testWidgets('too few cards: a clear message instead of a broken game', (tester) async {
     final env = TestEnv();
     final deck = await _deck(tester, env, {'hola': 'hello', 'adiós': 'bye'});
@@ -152,6 +155,116 @@ void main() {
     await settle(tester);
     final l10n = AppLocalizations.of(tester.element(find.byType(CardGameScreen)));
     expect(find.text(l10n.gameNeedCards), findsOneWidget);
+    await closeEnv(tester, env);
+  });
+}
+
+class _VoiceTts implements TtsService {
+  final spoken = <String>[];
+  @override
+  Future<TtsResult> speak(
+    String text, {
+    String? languageTag,
+    double rate = 1,
+    double pitch = 1,
+    int repeat = 1,
+    String? voice,
+    int pauseMs = 700,
+    bool awaitDone = false,
+  }) async {
+    spoken.add(text);
+    return TtsResult.ok;
+  }
+
+  @override
+  Future<List<String>> languages() async => const ['en-US'];
+  @override
+  Future<bool> openSettings() async => true;
+  @override
+  Future<void> stop() async {}
+  @override
+  Future<List<TtsVoice>> voices() async => const [];
+}
+
+void gamesV2() {
+  testWidgets('listening game: the word stays hidden until answered, spoken with a voice', (
+    tester,
+  ) async {
+    final env = TestEnv();
+    final deck = await _deck(tester, env, _pairs);
+    final tts = _VoiceTts();
+    await pumpScreen(
+      tester,
+      CardGameScreen(deckId: deck, kind: GameKind.listen),
+      env: env,
+      overrides: [ttsServiceProvider.overrideWithValue(tts)],
+    );
+    await settle(tester);
+    for (var i = 0; i < _pairs.length; i++) {
+      expect(find.byKey(const Key('drillWord')), findsNothing);
+      final word = tts.spoken.last;
+      await tester.tap(find.text(_pairs[word]!));
+      await tester.pump();
+      expect(find.byKey(const Key('drillWord')), findsOneWidget); // shown once answered
+      await tester.pump(const Duration(seconds: 2));
+    }
+    await settle(tester);
+    expect(find.byKey(const Key('gameLevel')), findsOneWidget); // 100% = gold
+    await closeEnv(tester, env);
+  });
+
+  testWidgets('listening game without a voice explains it instead of breaking', (tester) async {
+    final env = TestEnv();
+    final deck = await _deck(tester, env, _pairs);
+    await pumpScreen(
+      tester,
+      CardGameScreen(deckId: deck, kind: GameKind.listen),
+      env: env,
+    );
+    await settle(tester);
+    final l10n = AppLocalizations.of(tester.element(find.byType(CardGameScreen)));
+    expect(find.text(l10n.flashcardsTtsLanguageUnavailable), findsOneWidget);
+    await closeEnv(tester, env);
+  });
+
+  testWidgets('timed challenge ends when the time is up, counting only answered cards', (
+    tester,
+  ) async {
+    final env = TestEnv();
+    final deck = await _deck(tester, env, _pairs);
+    await pumpScreen(
+      tester,
+      CardGameScreen(deckId: deck, kind: GameKind.blitz),
+      env: env,
+    );
+    await settle(tester);
+    final word = tester.widget<Text>(find.byKey(const Key('drillWord'))).data!;
+    await tester.tap(find.text(_pairs[word]!));
+    await tester.pump(const Duration(seconds: 61));
+    await settle(tester);
+    expect(find.byKey(const Key('gameRight')), findsOneWidget);
+    expect(find.byKey(const Key('gamePlayAgain')), findsOneWidget);
+    await closeEnv(tester, env);
+  });
+
+  testWidgets('daily round mixes decks and is stored under its own best', (tester) async {
+    final env = TestEnv();
+    final a = await _deck(tester, env, {'hola': 'hello', 'adiós': 'bye'});
+    await _deck(tester, env, {'gracias': 'thanks', 'agua': 'water'});
+    await pumpScreen(tester, const CardGameScreen(kind: GameKind.drill), env: env);
+    await settle(tester);
+    for (var i = 0; i < 4; i++) {
+      final word = tester.widget<Text>(find.byKey(const Key('drillWord'))).data!;
+      await tester.tap(find.text(_pairs[word]!));
+      await tester.pump(const Duration(seconds: 2));
+    }
+    await settle(tester);
+    expect(find.byKey(const Key('gameBest')), findsOneWidget);
+    final repo = FlashcardsRepository(env.db, env.clock);
+    final best = await tester.runAsync(() async {
+      return (await repo.gameBest('daily', 'drill'), await repo.gameBest(a, 'drill'));
+    });
+    expect(best, (100, 0));
     await closeEnv(tester, env);
   });
 }

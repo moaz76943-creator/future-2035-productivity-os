@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Új játék",
   "gameTypeTitle": "Válasz begépelése",
   "gameTypeUnsupported": "Ezeket a kártyákat nehéz begépelni (kandzsi vagy kana). Próbáld a Párosítást vagy a Gyors gyakorlást.",
-  "gameBest": "Legjobb: {percent}%"
+  "gameBest": "Legjobb: {percent}%",
+  "gameDailyTitle": "Napi kör",
+  "gameDailyHint": "A legnehezebb 10 kártyád minden paklitól.",
+  "gameBlitzTitle": "Időzített kihívás",
+  "gameLevelBronze": "Bronz",
+  "gameLevelSilver": "Ezüst",
+  "gameLevelGold": "Arany"
 }

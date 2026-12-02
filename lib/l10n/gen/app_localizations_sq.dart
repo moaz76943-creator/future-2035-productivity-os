@@ -5085,4 +5085,22 @@ class AppLocalizationsSq extends AppLocalizations {
   String gameBest(int percent) {
     return 'Më e mira: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Raundi ditor';
+
+  @override
+  String get gameDailyHint => '10 kartat tuaja më të vështira nga çdo set.';
+
+  @override
+  String get gameBlitzTitle => 'Sfidë me kohë';
+
+  @override
+  String get gameLevelBronze => 'Bronz';
+
+  @override
+  String get gameLevelSilver => 'Argjend';
+
+  @override
+  String get gameLevelGold => 'Ar';
 }

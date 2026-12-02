@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "फेरि खेल्नुहोस्",
   "gameTypeTitle": "उत्तर टाइप गर्नुहोस्",
   "gameTypeUnsupported": "यी कार्डहरू टाइप गर्न गाह्रो छ (कान्जी वा काना)। «जोडा मिलाउनुहोस्» वा «छिटो अभ्यास» प्रयास गर्नुहोस्।",
-  "gameBest": "उत्कृष्ट: {percent}%"
+  "gameBest": "उत्कृष्ट: {percent}%",
+  "gameDailyTitle": "दैनिक राउन्ड",
+  "gameDailyHint": "हरेक डेकबाट तपाईंका सबैभन्दा गाह्रा 10 कार्ड।",
+  "gameBlitzTitle": "समयको चुनौती",
+  "gameLevelBronze": "कांस्य",
+  "gameLevelSilver": "रजत",
+  "gameLevelGold": "स्वर्ण"
 }

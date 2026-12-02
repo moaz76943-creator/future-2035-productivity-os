@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Žaisti dar kartą",
   "gameTypeTitle": "Įrašyti atsakymą",
   "gameTypeUnsupported": "Šias korteles sunku įvesti (kandži ar kana). Išbandykite Sujunk poras arba Greitą pratimą.",
-  "gameBest": "Geriausias: {percent}%"
+  "gameBest": "Geriausias: {percent}%",
+  "gameDailyTitle": "Dienos raundas",
+  "gameDailyHint": "10 sunkiausių jūsų kortelių iš kiekvieno rinkinio.",
+  "gameBlitzTitle": "Iššūkis laikui",
+  "gameLevelBronze": "Bronza",
+  "gameLevelSilver": "Sidabras",
+  "gameLevelGold": "Auksas"
 }

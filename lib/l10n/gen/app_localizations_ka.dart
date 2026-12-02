@@ -5081,4 +5081,22 @@ class AppLocalizationsKa extends AppLocalizations {
   String gameBest(int percent) {
     return 'საუკეთესო: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'დღიური რაუნდი';
+
+  @override
+  String get gameDailyHint => 'თქვენი ყველაზე რთული 10 ბარათი თითოეული დასტიდან.';
+
+  @override
+  String get gameBlitzTitle => 'დროის გამოწვევა';
+
+  @override
+  String get gameLevelBronze => 'ბრინჯაო';
+
+  @override
+  String get gameLevelSilver => 'ვერცხლი';
+
+  @override
+  String get gameLevelGold => 'ოქრო';
 }

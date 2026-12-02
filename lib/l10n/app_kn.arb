@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "ಮತ್ತೆ ಆಡಿ",
   "gameTypeTitle": "ಉತ್ತರ ಟೈಪ್ ಮಾಡಿ",
   "gameTypeUnsupported": "ಈ ಕಾರ್ಡ್‌ಗಳನ್ನು ಟೈಪ್ ಮಾಡುವುದು ಕಷ್ಟ (ಕಾಂಜಿ ಅಥವಾ ಕಾನಾ). «ಜೋಡಿಗಳನ್ನು ಹೊಂದಿಸಿ» ಅಥವಾ «ತ್ವರಿತ ಅಭ್ಯಾಸ» ಪ್ರಯತ್ನಿಸಿ.",
-  "gameBest": "ಅತ್ಯುತ್ತಮ: {percent}%"
+  "gameBest": "ಅತ್ಯುತ್ತಮ: {percent}%",
+  "gameDailyTitle": "ದೈನಂದಿನ ಸುತ್ತು",
+  "gameDailyHint": "ಪ್ರತಿ ಡೆಕ್‌ನಿಂದ ನಿಮ್ಮ ಅತ್ಯಂತ ಕಠಿಣ 10 ಕಾರ್ಡ್‌ಗಳು.",
+  "gameBlitzTitle": "ಸಮಯದ ಸವಾಲು",
+  "gameLevelBronze": "ಕಂಚು",
+  "gameLevelSilver": "ಬೆಳ್ಳಿ",
+  "gameLevelGold": "ಚಿನ್ನ"
 }

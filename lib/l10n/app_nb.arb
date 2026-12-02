@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Spill igjen",
   "gameTypeTitle": "Skriv svaret",
   "gameTypeUnsupported": "Disse kortene er vanskelige å skrive (kanji eller kana). Prøv Match par eller Rask trening.",
-  "gameBest": "Beste: {percent}%"
+  "gameBest": "Beste: {percent}%",
+  "gameDailyTitle": "Dagens runde",
+  "gameDailyHint": "10 av de vanskeligste kortene dine fra hver bunke.",
+  "gameBlitzTitle": "Tidsutfordring",
+  "gameLevelBronze": "Bronse",
+  "gameLevelSilver": "Sølv",
+  "gameLevelGold": "Gull"
 }

@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Maglaro ulit",
   "gameTypeTitle": "I-type ang sagot",
   "gameTypeUnsupported": "Mahirap i-type ang mga card na ito (kanji o kana). Subukan ang Pagtugmain ang pares o Mabilis na pagsasanay.",
-  "gameBest": "Pinakamahusay: {percent}%"
+  "gameBest": "Pinakamahusay: {percent}%",
+  "gameDailyTitle": "Pang-araw-araw na round",
+  "gameDailyHint": "10 sa pinakamahihirap mong card mula sa bawat deck.",
+  "gameBlitzTitle": "Hamon na may oras",
+  "gameLevelBronze": "Tanso",
+  "gameLevelSilver": "Pilak",
+  "gameLevelGold": "Ginto"
 }

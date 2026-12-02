@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Gioca ancora",
   "gameTypeTitle": "Scrivi la risposta",
   "gameTypeUnsupported": "Queste schede sono difficili da digitare (kanji o kana). Prova Abbina le coppie o Esercizio veloce.",
-  "gameBest": "Migliore: {percent}%"
+  "gameBest": "Migliore: {percent}%",
+  "gameDailyTitle": "Giro quotidiano",
+  "gameDailyHint": "10 delle tue schede più difficili di ogni mazzo.",
+  "gameBlitzTitle": "Sfida a tempo",
+  "gameLevelBronze": "Bronzo",
+  "gameLevelSilver": "Argento",
+  "gameLevelGold": "Oro"
 }

@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "फिर से खेलें",
   "gameTypeTitle": "उत्तर लिखें",
   "gameTypeUnsupported": "इन कार्ड को टाइप करना कठिन है (कांजी या काना)। «जोड़े मिलाएँ» या «तेज़ अभ्यास» आज़माएँ।",
-  "gameBest": "सर्वश्रेष्ठ: {percent}%"
+  "gameBest": "सर्वश्रेष्ठ: {percent}%",
+  "gameDailyTitle": "दैनिक राउंड",
+  "gameDailyHint": "हर डेक से आपके सबसे कठिन 10 कार्ड।",
+  "gameBlitzTitle": "समय की चुनौती",
+  "gameLevelBronze": "कांस्य",
+  "gameLevelSilver": "रजत",
+  "gameLevelGold": "स्वर्ण"
 }

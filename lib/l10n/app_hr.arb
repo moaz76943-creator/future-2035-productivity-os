@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Igraj ponovno",
   "gameTypeTitle": "Upiši odgovor",
   "gameTypeUnsupported": "Ove kartice je teško tipkati (kanji ili kana). Probajte Spoji parove ili Brzu vježbu.",
-  "gameBest": "Najbolje: {percent}%"
+  "gameBest": "Najbolje: {percent}%",
+  "gameDailyTitle": "Dnevna runda",
+  "gameDailyHint": "10 vaših najtežih kartica iz svakog špila.",
+  "gameBlitzTitle": "Izazov na vrijeme",
+  "gameLevelBronze": "Bronca",
+  "gameLevelSilver": "Srebro",
+  "gameLevelGold": "Zlato"
 }

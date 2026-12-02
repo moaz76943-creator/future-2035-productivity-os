@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Παίξτε ξανά",
   "gameTypeTitle": "Πληκτρολόγηση απάντησης",
   "gameTypeUnsupported": "Αυτές οι κάρτες είναι δύσκολο να πληκτρολογηθούν (κάντζι ή κάνα). Δοκιμάστε Αντιστοίχιση ζευγών ή Γρήγορη εξάσκηση.",
-  "gameBest": "Καλύτερο: {percent}%"
+  "gameBest": "Καλύτερο: {percent}%",
+  "gameDailyTitle": "Ημερήσιος γύρος",
+  "gameDailyHint": "Οι 10 δυσκολότερες κάρτες σας από κάθε τράπουλα.",
+  "gameBlitzTitle": "Πρόκληση χρόνου",
+  "gameLevelBronze": "Χάλκινο",
+  "gameLevelSilver": "Ασημένιο",
+  "gameLevelGold": "Χρυσό"
 }

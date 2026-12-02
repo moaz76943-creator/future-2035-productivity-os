@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Jokatu berriro",
   "gameTypeTitle": "Idatzi erantzuna",
   "gameTypeUnsupported": "Txartel hauek zailak dira idazteko (kanji edo kana). Saiatu Lotu bikoteak edo Praktika azkarra.",
-  "gameBest": "Onena: {percent}%"
+  "gameBest": "Onena: {percent}%",
+  "gameDailyTitle": "Eguneko txanda",
+  "gameDailyHint": "Sorta bakoitzeko zure 10 txartel zailenak.",
+  "gameBlitzTitle": "Denbora-erronka",
+  "gameLevelBronze": "Brontzea",
+  "gameLevelSilver": "Zilarra",
+  "gameLevelGold": "Urrea"
 }

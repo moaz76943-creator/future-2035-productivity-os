@@ -5125,6 +5125,24 @@ class AppLocalizationsFr extends AppLocalizations {
   String gameBest(int percent) {
     return 'Meilleur : $percent %';
   }
+
+  @override
+  String get gameDailyTitle => 'Série du jour';
+
+  @override
+  String get gameDailyHint => '10 de vos cartes les plus difficiles de chaque paquet.';
+
+  @override
+  String get gameBlitzTitle => 'Défi chronométré';
+
+  @override
+  String get gameLevelBronze => 'Médaille de bronze';
+
+  @override
+  String get gameLevelSilver => 'Médaille d\'argent';
+
+  @override
+  String get gameLevelGold => 'Médaille d\'or';
 }
 
 /// The translations for French, as used in Canada (`fr_CA`).

@@ -5080,4 +5080,22 @@ class AppLocalizationsAf extends AppLocalizations {
   String gameBest(int percent) {
     return 'Beste: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Daaglikse ronde';
+
+  @override
+  String get gameDailyHint => '10 van jou moeilikste kaarte uit elke stel.';
+
+  @override
+  String get gameBlitzTitle => 'Tydgebonde uitdaging';
+
+  @override
+  String get gameLevelBronze => 'Brons';
+
+  @override
+  String get gameLevelSilver => 'Silwer';
+
+  @override
+  String get gameLevelGold => 'Goud';
 }

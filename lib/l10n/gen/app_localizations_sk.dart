@@ -5155,4 +5155,22 @@ class AppLocalizationsSk extends AppLocalizations {
   String gameBest(int percent) {
     return 'Najlepšie: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Denné kolo';
+
+  @override
+  String get gameDailyHint => '10 vašich najťažších kariet z každej sady.';
+
+  @override
+  String get gameBlitzTitle => 'Výzva na čas';
+
+  @override
+  String get gameLevelBronze => 'Bronz';
+
+  @override
+  String get gameLevelSilver => 'Striebro';
+
+  @override
+  String get gameLevelGold => 'Zlato';
 }

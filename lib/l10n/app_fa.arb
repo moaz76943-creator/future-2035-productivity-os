@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "دوباره بازی کن",
   "gameTypeTitle": "تایپ پاسخ",
   "gameTypeUnsupported": "نوشتن این کارت‌ها دشوار است (کانجی یا کانا). «جفت‌ها را وصل کن» یا «تمرین سریع» را امتحان کنید.",
-  "gameBest": "بهترین: {percent}%"
+  "gameBest": "بهترین: {percent}%",
+  "gameDailyTitle": "دور روزانه",
+  "gameDailyHint": "10 کارت سخت‌تر شما از هر دسته.",
+  "gameBlitzTitle": "چالش زمانی",
+  "gameLevelBronze": "برنز",
+  "gameLevelSilver": "نقره",
+  "gameLevelGold": "طلا"
 }

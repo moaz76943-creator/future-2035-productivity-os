@@ -5083,4 +5083,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String gameBest(int percent) {
     return 'सर्वश्रेष्ठ: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'दैनिक राउंड';
+
+  @override
+  String get gameDailyHint => 'हर डेक से आपके सबसे कठिन 10 कार्ड।';
+
+  @override
+  String get gameBlitzTitle => 'समय की चुनौती';
+
+  @override
+  String get gameLevelBronze => 'कांस्य';
+
+  @override
+  String get gameLevelSilver => 'रजत';
+
+  @override
+  String get gameLevelGold => 'स्वर्ण';
 }

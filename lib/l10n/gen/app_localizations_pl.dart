@@ -5175,4 +5175,22 @@ class AppLocalizationsPl extends AppLocalizations {
   String gameBest(int percent) {
     return 'Najlepszy: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Runda dnia';
+
+  @override
+  String get gameDailyHint => '10 najtrudniejszych fiszek z każdej talii.';
+
+  @override
+  String get gameBlitzTitle => 'Wyzwanie na czas';
+
+  @override
+  String get gameLevelBronze => 'Brąz';
+
+  @override
+  String get gameLevelSilver => 'Srebro';
+
+  @override
+  String get gameLevelGold => 'Złoto';
 }

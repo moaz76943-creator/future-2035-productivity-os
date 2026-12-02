@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Cheza tena",
   "gameTypeTitle": "Andika jibu",
   "gameTypeUnsupported": "Kadi hizi ni ngumu kuandika (kanji au kana). Jaribu Unganisha jozi au Mazoezi ya haraka.",
-  "gameBest": "Bora: {percent}%"
+  "gameBest": "Bora: {percent}%",
+  "gameDailyTitle": "Raundi ya kila siku",
+  "gameDailyHint": "Kadi 10 ngumu zaidi kutoka kila seti.",
+  "gameBlitzTitle": "Changamoto ya muda",
+  "gameLevelBronze": "Shaba",
+  "gameLevelSilver": "Fedha",
+  "gameLevelGold": "Dhahabu"
 }

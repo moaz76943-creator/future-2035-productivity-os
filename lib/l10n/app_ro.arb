@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Joacă din nou",
   "gameTypeTitle": "Scrie răspunsul",
   "gameTypeUnsupported": "Aceste carduri sunt greu de scris (kanji sau kana). Încercați Potrivește perechile sau Exercițiu rapid.",
-  "gameBest": "Cel mai bun: {percent}%"
+  "gameBest": "Cel mai bun: {percent}%",
+  "gameDailyTitle": "Runda zilei",
+  "gameDailyHint": "Cele mai grele 10 carduri ale tale din fiecare pachet.",
+  "gameBlitzTitle": "Provocare contra timp",
+  "gameLevelBronze": "Bronz",
+  "gameLevelSilver": "Argint",
+  "gameLevelGold": "Aur"
 }

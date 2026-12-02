@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Қайта ойнау",
   "gameTypeTitle": "Жауапты теру",
   "gameTypeUnsupported": "Бұл карталарды теру қиын (кандзи немесе кана). «Жұптарды сәйкестендір» немесе «Жылдам жаттығу» ойынын байқаңыз.",
-  "gameBest": "Үздік: {percent}%"
+  "gameBest": "Үздік: {percent}%",
+  "gameDailyTitle": "Күнделікті раунд",
+  "gameDailyHint": "Әр жинақтан ең қиын 10 картаңыз.",
+  "gameBlitzTitle": "Уақытқа сынақ",
+  "gameLevelBronze": "Қола",
+  "gameLevelSilver": "Күміс",
+  "gameLevelGold": "Алтын"
 }

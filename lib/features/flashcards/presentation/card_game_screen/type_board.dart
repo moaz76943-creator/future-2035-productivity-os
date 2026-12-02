@@ -45,7 +45,8 @@ class _TypeBoardState extends State<_TypeBoard> {
     super.dispose();
   }
 
-  void _speakQuestion() => unawaited(widget.speaker.say(_question, front: !_reversed));
+  void _speakQuestion() =>
+      unawaited(widget.speaker.say(_question, front: !_reversed, deck: _card.deckId));
 
   void _check() {
     if (_typed.text.trim().isEmpty || _match != null) return;
@@ -72,7 +73,7 @@ class _TypeBoardState extends State<_TypeBoard> {
     final l10n = context.l10n;
     final total = widget.cards.length;
     final q = _question;
-    final canSpeak = widget.speaker.canSpeak(q, front: !_reversed);
+    final canSpeak = widget.speaker.canSpeak(q, front: !_reversed, deck: _card.deckId);
     final wrong = _match == AnswerMatch.wrong;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,

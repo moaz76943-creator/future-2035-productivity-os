@@ -8694,6 +8694,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Best: {percent}%'**
   String gameBest(int percent);
+
+  /// Daily round: hardest cards of every deck
+  ///
+  /// In en, this message translates to:
+  /// **'Daily round'**
+  String get gameDailyTitle;
+
+  /// Daily round card subtitle
+  ///
+  /// In en, this message translates to:
+  /// **'10 of your hardest cards from every deck.'**
+  String get gameDailyHint;
+
+  /// Game name: timed challenge
+  ///
+  /// In en, this message translates to:
+  /// **'Timed challenge'**
+  String get gameBlitzTitle;
+
+  /// Game level name
+  ///
+  /// In en, this message translates to:
+  /// **'Bronze'**
+  String get gameLevelBronze;
+
+  /// Game level name
+  ///
+  /// In en, this message translates to:
+  /// **'Silver'**
+  String get gameLevelSilver;
+
+  /// Game level name
+  ///
+  /// In en, this message translates to:
+  /// **'Gold'**
+  String get gameLevelGold;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

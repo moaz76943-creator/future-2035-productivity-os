@@ -5086,4 +5086,22 @@ class AppLocalizationsMn extends AppLocalizations {
   String gameBest(int percent) {
     return 'Шилдэг: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Өдрийн раунд';
+
+  @override
+  String get gameDailyHint => 'Багц бүрээс таны хамгийн хэцүү 10 карт.';
+
+  @override
+  String get gameBlitzTitle => 'Хугацааны сорилт';
+
+  @override
+  String get gameLevelBronze => 'Хүрэл';
+
+  @override
+  String get gameLevelSilver => 'Мөнгө';
+
+  @override
+  String get gameLevelGold => 'Алт';
 }

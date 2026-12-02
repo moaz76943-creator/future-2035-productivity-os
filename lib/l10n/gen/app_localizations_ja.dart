@@ -4845,4 +4845,22 @@ class AppLocalizationsJa extends AppLocalizations {
   String gameBest(int percent) {
     return 'ベスト: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'デイリーラウンド';
+
+  @override
+  String get gameDailyHint => 'すべてのデッキから、苦手なカードを10枚。';
+
+  @override
+  String get gameBlitzTitle => 'タイムチャレンジ';
+
+  @override
+  String get gameLevelBronze => 'ブロンズ';
+
+  @override
+  String get gameLevelSilver => 'シルバー';
+
+  @override
+  String get gameLevelGold => 'ゴールド';
 }

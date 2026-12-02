@@ -5096,4 +5096,22 @@ class AppLocalizationsFi extends AppLocalizations {
   String gameBest(int percent) {
     return 'Paras: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Päivän kierros';
+
+  @override
+  String get gameDailyHint => '10 vaikeinta korttiasi jokaisesta pakasta.';
+
+  @override
+  String get gameBlitzTitle => 'Aikahaaste';
+
+  @override
+  String get gameLevelBronze => 'Pronssi';
+
+  @override
+  String get gameLevelSilver => 'Hopea';
+
+  @override
+  String get gameLevelGold => 'Kulta';
 }

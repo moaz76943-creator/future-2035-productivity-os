@@ -1,8 +1,10 @@
 part of '../card_game_screen.dart';
 
-/// Quick drill: one word at a time, four meanings, instant feedback and an
-/// automatic next card. The word is read aloud when the phone has a voice
-/// for its language; otherwise the drill is text only and says so once.
+/// One word at a time, four meanings, instant feedback, automatic next card.
+/// The word is read aloud when the phone has a voice for its language, else
+/// the board is text only and says so once. Variants of the same board:
+/// [listenOnly] hides the word until it is answered (listening practice) and
+/// [timeLimit] ends the round when the time is up (timed challenge).
 class _DrillBoard extends StatefulWidget {
   const _DrillBoard({
     super.key,
@@ -10,11 +12,15 @@ class _DrillBoard extends StatefulWidget {
     required this.speaker,
     required this.random,
     required this.onFinished,
+    this.listenOnly = false,
+    this.timeLimit,
   });
   final List<CardRow> cards;
   final _GameSpeaker speaker;
   final math.Random random;
   final void Function(_GameResult) onFinished;
+  final bool listenOnly;
+  final Duration? timeLimit;
 
   @override
   State<_DrillBoard> createState() => _DrillBoardState();
@@ -22,25 +28,38 @@ class _DrillBoard extends StatefulWidget {
 
 class _DrillBoardState extends State<_DrillBoard> {
   int _index = 0;
+  int _answered = 0;
   String? _picked;
   late List<String> _options;
   final List<CardRow> _missed = [];
   Timer? _timer;
+  Timer? _clock;
+  late int _left = widget.timeLimit?.inSeconds ?? 0;
+  bool _done = false;
 
   CardRow get _card => widget.cards[_index];
   String get _correct => GameRules.tileText(_card.back);
+  bool get _timed => widget.timeLimit != null;
 
   @override
   void initState() {
     super.initState();
     _show();
+    if (_timed) _clock = Timer.periodic(const Duration(seconds: 1), (_) => _tick());
   }
 
   @override
   void dispose() {
     _timer?.cancel();
+    _clock?.cancel();
     unawaited(widget.speaker.tts.stop());
     super.dispose();
+  }
+
+  void _tick() {
+    if (!mounted || _done) return;
+    setState(() => _left--);
+    if (_left <= 0) _finish();
   }
 
   void _show() {
@@ -49,21 +68,34 @@ class _DrillBoardState extends State<_DrillBoard> {
       for (final c in widget.cards)
         if (c.id != _card.id) GameRules.tileText(c.back),
     ], widget.random);
-    unawaited(widget.speaker.say(_card.front, front: true));
+    _speak();
   }
 
+  void _speak() => unawaited(widget.speaker.say(_card.front, front: true, deck: _card.deckId));
+
   void _pick(String option) {
-    if (_picked != null) return;
+    if (_picked != null || _done) return;
     final ok = option == _correct;
     if (!ok) _missed.add(_card);
+    _answered++;
     setState(() => _picked = option);
-    _timer = Timer(Duration(milliseconds: ok ? 700 : 1500), _next);
+    final pause = _timed ? (ok ? 350 : 900) : (ok ? 700 : 1500);
+    _timer = Timer(Duration(milliseconds: pause), _next);
+  }
+
+  /// Ends the round once: with the cards answered so far (a timed round may stop early).
+  void _finish() {
+    if (_done) return;
+    _done = true;
+    _timer?.cancel();
+    _clock?.cancel();
+    widget.onFinished(_GameResult(widget.cards.take(_answered).toList(), List.of(_missed)));
   }
 
   void _next() {
-    if (!mounted) return;
+    if (!mounted || _done) return;
     if (_index + 1 >= widget.cards.length) {
-      widget.onFinished(_GameResult(widget.cards, List.of(_missed)));
+      _finish();
       return;
     }
     setState(() {
@@ -78,36 +110,40 @@ class _DrillBoardState extends State<_DrillBoard> {
     return option == _picked ? _TileState.wrong : _TileState.idle;
   }
 
+  Widget _progress(BuildContext context) {
+    final l10n = context.l10n;
+    final total = widget.cards.length;
+    final label = _timed
+        ? context.fmt.number(math.max(_left, 0))
+        : l10n.reviewProgress(_index, total);
+    final value = _timed ? _left / widget.timeLimit!.inSeconds : _index / total;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(Space.page, Space.xs, Space.page, 0),
+      child: Row(
+        children: [
+          Expanded(
+            child: GlowBar(value: value, hue: _hue, semanticsLabel: label),
+          ),
+          const SizedBox(width: Space.sm),
+          if (_timed) const Icon(Icons.timer_outlined, size: 16),
+          ExcludeSemantics(
+            child: Text(label, style: context.text.labelMedium?.copyWith(color: context.lux.ink2)),
+          ),
+        ],
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    final total = widget.cards.length;
     final word = _card.front;
-    final canSpeak = widget.speaker.canSpeak(word, front: true);
+    final canSpeak = widget.speaker.canSpeak(word, front: true, deck: _card.deckId);
+    final hidden = widget.listenOnly && _picked == null;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Padding(
-          padding: const EdgeInsets.fromLTRB(Space.page, Space.xs, Space.page, 0),
-          child: Row(
-            children: [
-              Expanded(
-                child: GlowBar(
-                  value: _index / total,
-                  hue: _hue,
-                  semanticsLabel: l10n.reviewProgress(_index, total),
-                ),
-              ),
-              const SizedBox(width: Space.sm),
-              ExcludeSemantics(
-                child: Text(
-                  l10n.reviewProgress(_index, total),
-                  style: context.text.labelMedium?.copyWith(color: context.lux.ink2),
-                ),
-              ),
-            ],
-          ),
-        ),
+        _progress(context),
         Expanded(
           child: SingleChildScrollView(
             padding: const EdgeInsets.all(Space.page),
@@ -126,22 +162,26 @@ class _DrillBoardState extends State<_DrillBoard> {
                   hue: _hue,
                   child: Column(
                     children: [
-                      Text(
-                        word,
-                        key: const Key('drillWord'),
-                        textAlign: TextAlign.center,
-                        textDirection: GameRules.isRtl(word)
-                            ? TextDirection.rtl
-                            : TextDirection.ltr,
-                        style: context.text.headlineMedium?.copyWith(color: Colors.white),
-                      ),
+                      if (hidden)
+                        const Icon(Icons.hearing_rounded, size: 40, color: Colors.white)
+                      else
+                        Text(
+                          word,
+                          key: const Key('drillWord'),
+                          textAlign: TextAlign.center,
+                          textDirection: GameRules.isRtl(word)
+                              ? TextDirection.rtl
+                              : TextDirection.ltr,
+                          style: context.text.headlineMedium?.copyWith(color: Colors.white),
+                        ),
                       if (canSpeak)
                         IconButton(
                           key: const Key('drillSpeak'),
                           tooltip: l10n.flashcardsReadAloud,
                           color: Colors.white,
+                          iconSize: hidden ? 40 : 24,
                           icon: const Icon(Icons.volume_up_rounded),
-                          onPressed: () => unawaited(widget.speaker.say(word, front: true)),
+                          onPressed: _speak,
                         ),
                     ],
                   ),

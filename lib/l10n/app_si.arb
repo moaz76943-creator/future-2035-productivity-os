@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "නැවත ක්‍රීඩා කරන්න",
   "gameTypeTitle": "පිළිතුර ටයිප් කරන්න",
   "gameTypeUnsupported": "මෙම කාඩ් පත් ටයිප් කිරීමට අපහසුයි (කන්ජි හෝ කානා). «යුගල ගළපන්න» හෝ «ඉක්මන් පුහුණුව» උත්සාහ කරන්න.",
-  "gameBest": "හොඳම: {percent}%"
+  "gameBest": "හොඳම: {percent}%",
+  "gameDailyTitle": "දෛනික වටය",
+  "gameDailyHint": "සෑම කට්ටලයකින්ම ඔබේ අසීරුම කාඩ්පත් 10.",
+  "gameBlitzTitle": "කාල අභියෝගය",
+  "gameLevelBronze": "ලෝකඩ",
+  "gameLevelSilver": "රිදී",
+  "gameLevelGold": "රන්"
 }

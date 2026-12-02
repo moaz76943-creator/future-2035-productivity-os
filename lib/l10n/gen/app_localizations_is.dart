@@ -5092,4 +5092,22 @@ class AppLocalizationsIs extends AppLocalizations {
   String gameBest(int percent) {
     return 'Besti árangur: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Dagleg umferð';
+
+  @override
+  String get gameDailyHint => '10 erfiðustu spjöldin þín úr hverri stokk.';
+
+  @override
+  String get gameBlitzTitle => 'Tímaáskorun';
+
+  @override
+  String get gameLevelBronze => 'Brons';
+
+  @override
+  String get gameLevelSilver => 'Silfur';
+
+  @override
+  String get gameLevelGold => 'Gull';
 }

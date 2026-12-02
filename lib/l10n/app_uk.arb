@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "Грати знову",
   "gameTypeTitle": "Ввести відповідь",
   "gameTypeUnsupported": "Ці картки важко вводити (кандзі або кана). Спробуйте «З'єднай пари» або «Швидке тренування».",
-  "gameBest": "Найкращий: {percent}%"
+  "gameBest": "Найкращий: {percent}%",
+  "gameDailyTitle": "Раунд дня",
+  "gameDailyHint": "10 ваших найскладніших карток із кожної колоди.",
+  "gameBlitzTitle": "Виклик на час",
+  "gameLevelBronze": "Бронза",
+  "gameLevelSilver": "Срібло",
+  "gameLevelGold": "Золото"
 }

@@ -1,0 +1,18 @@
+# Real-phone check (5 minutes; what tests cannot prove)
+
+Do it on a build from GitHub Actions (`qa-<sha>` release). Tick each line; report only what fails.
+
+Sound (needs an installed voice for the language; Settings → text-to-speech):
+- [ ] Deck with Arabic cards: Quick drill and Listening read the Arabic word clearly; no voice installed → text only plus one notice.
+- [ ] Hindi, Japanese, Korean, Chinese deck: the word is read (or the notice shows); no broken letters on tiles.
+- [ ] Match pairs: tapping a word speaks it; wrong join flashes red then clears.
+
+Layout:
+- [ ] Arabic app language: tiles, hint, summary and the typing field run right to left; an English word inside stays left to right.
+- [ ] Largest font size: long meanings wrap, nothing is cut, buttons stay reachable.
+- [ ] Typing game on a phone keyboard: the Check button stays visible above the keyboard.
+
+Behaviour:
+- [ ] Timed challenge ends at 0 and counts only answered cards; leaving the screen mid-round stops the timer and sound.
+- [ ] After a game, today's review queue and due counts are unchanged.
+- [ ] Daily round (Flashcards screen, under the due banner) draws from several decks.

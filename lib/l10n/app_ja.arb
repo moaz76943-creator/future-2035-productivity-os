@@ -1410,5 +1410,11 @@
   "gamePlayAgain": "もう一度遊ぶ",
   "gameTypeTitle": "答えを入力",
   "gameTypeUnsupported": "このカードは入力しにくい（漢字・かな）ため、「ペアをつなぐ」か「クイックドリル」をお試しください。",
-  "gameBest": "ベスト: {percent}%"
+  "gameBest": "ベスト: {percent}%",
+  "gameDailyTitle": "デイリーラウンド",
+  "gameDailyHint": "すべてのデッキから、苦手なカードを10枚。",
+  "gameBlitzTitle": "タイムチャレンジ",
+  "gameLevelBronze": "ブロンズ",
+  "gameLevelSilver": "シルバー",
+  "gameLevelGold": "ゴールド"
 }

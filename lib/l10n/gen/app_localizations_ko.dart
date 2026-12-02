@@ -4844,4 +4844,22 @@ class AppLocalizationsKo extends AppLocalizations {
   String gameBest(int percent) {
     return '최고 기록: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => '오늘의 라운드';
+
+  @override
+  String get gameDailyHint => '모든 덱에서 가장 어려운 카드 10장.';
+
+  @override
+  String get gameBlitzTitle => '시간 도전';
+
+  @override
+  String get gameLevelBronze => '브론즈';
+
+  @override
+  String get gameLevelSilver => '실버';
+
+  @override
+  String get gameLevelGold => '골드';
 }

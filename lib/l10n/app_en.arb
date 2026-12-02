@@ -6779,5 +6779,29 @@
         "type": "int"
       }
     }
+  },
+  "gameDailyTitle": "Daily round",
+  "@gameDailyTitle": {
+    "description": "Daily round: hardest cards of every deck"
+  },
+  "gameDailyHint": "10 of your hardest cards from every deck.",
+  "@gameDailyHint": {
+    "description": "Daily round card subtitle"
+  },
+  "gameBlitzTitle": "Timed challenge",
+  "@gameBlitzTitle": {
+    "description": "Game name: timed challenge"
+  },
+  "gameLevelBronze": "Bronze",
+  "@gameLevelBronze": {
+    "description": "Game level name"
+  },
+  "gameLevelSilver": "Silver",
+  "@gameLevelSilver": {
+    "description": "Game level name"
+  },
+  "gameLevelGold": "Gold",
+  "@gameLevelGold": {
+    "description": "Game level name"
   }
 }

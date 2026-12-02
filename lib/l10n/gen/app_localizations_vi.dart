@@ -4958,4 +4958,22 @@ class AppLocalizationsVi extends AppLocalizations {
   String gameBest(int percent) {
     return 'Tốt nhất: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Vòng hằng ngày';
+
+  @override
+  String get gameDailyHint => '10 thẻ khó nhất của bạn từ mỗi bộ.';
+
+  @override
+  String get gameBlitzTitle => 'Thử thách thời gian';
+
+  @override
+  String get gameLevelBronze => 'Đồng';
+
+  @override
+  String get gameLevelSilver => 'Bạc';
+
+  @override
+  String get gameLevelGold => 'Vàng';
 }

@@ -5085,6 +5085,24 @@ class AppLocalizationsEs extends AppLocalizations {
   String gameBest(int percent) {
     return 'Mejor: $percent%';
   }
+
+  @override
+  String get gameDailyTitle => 'Ronda diaria';
+
+  @override
+  String get gameDailyHint => '10 de tus tarjetas más difíciles de cada mazo.';
+
+  @override
+  String get gameBlitzTitle => 'Desafío cronometrado';
+
+  @override
+  String get gameLevelBronze => 'Bronce';
+
+  @override
+  String get gameLevelSilver => 'Plata';
+
+  @override
+  String get gameLevelGold => 'Oro';
 }
 
 /// The translations for Spanish Castilian, as used in Latin America and the Caribbean (`es_419`).
