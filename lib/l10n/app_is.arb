@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Heilsa",
   "packTopicCareerTravel": "Starfsferill og ferðalög",
   "packTopicSocietyTech": "Samfélag og tækni",
-  "packTopicFoodDrink": "Matur og drykkur"
+  "packTopicFoodDrink": "Matur og drykkur",
+  "notifBriefTitle": "Dagurinn þinn",
+  "notifBriefTasks": "Verkefni í dag: {count}",
+  "notifBriefCards": "Spjöld til upprifjunar: {count}",
+  "notifBriefPrayer": "Næsta bæn: {name} {time}",
+  "settingsMorningBrief": "Morgunyfirlit",
+  "settingsMorningBriefHint": "Verkefni dagsins, spjöld til upprifjunar og næsta bæn í einni tilkynningu",
+  "settingsMorningBriefTime": "Tími yfirlits"
 }

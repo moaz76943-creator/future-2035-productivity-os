@@ -14,6 +14,9 @@ abstract final class NotificationIds {
   /// The single daily game-round reminder.
   static const dailyRound = 3;
 
+  /// The single morning summary.
+  static const morningBrief = 4;
+
   static const _reservedBelow = 1000;
 
   static int task(String taskId) => _hash('task:$taskId');

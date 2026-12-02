@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Gesundheit",
   "packTopicCareerTravel": "Beruf und Reisen",
   "packTopicSocietyTech": "Gesellschaft und Technik",
-  "packTopicFoodDrink": "Essen und Trinken"
+  "packTopicFoodDrink": "Essen und Trinken",
+  "notifBriefTitle": "Dein Tag",
+  "notifBriefTasks": "Aufgaben heute: {count}",
+  "notifBriefCards": "Fällige Karten: {count}",
+  "notifBriefPrayer": "Nächstes Gebet: {name} {time}",
+  "settingsMorningBrief": "Morgenübersicht",
+  "settingsMorningBriefHint": "Heutige Aufgaben, fällige Karten und das nächste Gebet in einer Mitteilung",
+  "settingsMorningBriefTime": "Uhrzeit der Übersicht"
 }

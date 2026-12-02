@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Zdraví",
   "packTopicCareerTravel": "Kariéra a cestování",
   "packTopicSocietyTech": "Společnost a technologie",
-  "packTopicFoodDrink": "Jídlo a pití"
+  "packTopicFoodDrink": "Jídlo a pití",
+  "notifBriefTitle": "Váš den",
+  "notifBriefTasks": "Úkoly na dnes: {count}",
+  "notifBriefCards": "Karty k opakování: {count}",
+  "notifBriefPrayer": "Další modlitba: {name} {time}",
+  "settingsMorningBrief": "Ranní přehled",
+  "settingsMorningBriefHint": "Dnešní úkoly, karty k opakování a další modlitba v jednom oznámení",
+  "settingsMorningBriefTime": "Čas přehledu"
 }

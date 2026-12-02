@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Ден соолук",
   "packTopicCareerTravel": "Карьера жана саякат",
   "packTopicSocietyTech": "Коом жана технология",
-  "packTopicFoodDrink": "Тамак-аш жана суусундук"
+  "packTopicFoodDrink": "Тамак-аш жана суусундук",
+  "notifBriefTitle": "Сиздин күнүңүз",
+  "notifBriefTasks": "Бүгүнкү тапшырмалар: {count}",
+  "notifBriefCards": "Кайталоочу карталар: {count}",
+  "notifBriefPrayer": "Кийинки намаз: {name} {time}",
+  "settingsMorningBrief": "Эртең мененки корутунду",
+  "settingsMorningBriefHint": "Бүгүнкү тапшырмалар, кайталоочу карталар жана кийинки намаз бир билдирмеде",
+  "settingsMorningBriefTime": "Корутунду убактысы"
 }

@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Saúde",
   "packTopicCareerTravel": "Carreira e viaxes",
   "packTopicSocietyTech": "Sociedade e tecnoloxía",
-  "packTopicFoodDrink": "Comida e bebida"
+  "packTopicFoodDrink": "Comida e bebida",
+  "notifBriefTitle": "O teu día",
+  "notifBriefTasks": "Tarefas de hoxe: {count}",
+  "notifBriefCards": "Tarxetas para repasar: {count}",
+  "notifBriefPrayer": "Próxima oración: {name} {time}",
+  "settingsMorningBrief": "Resumo da mañá",
+  "settingsMorningBriefHint": "As tarefas de hoxe, as tarxetas para repasar e a próxima oración nun só aviso",
+  "settingsMorningBriefTime": "Hora do resumo"
 }

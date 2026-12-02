@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Shëndeti",
   "packTopicCareerTravel": "Karriera dhe udhëtimi",
   "packTopicSocietyTech": "Shoqëria dhe teknologjia",
-  "packTopicFoodDrink": "Ushqimi dhe pijet"
+  "packTopicFoodDrink": "Ushqimi dhe pijet",
+  "notifBriefTitle": "Dita jote",
+  "notifBriefTasks": "Detyrat e sotme: {count}",
+  "notifBriefCards": "Kartat për përsëritje: {count}",
+  "notifBriefPrayer": "Namazi i radhës: {name} {time}",
+  "settingsMorningBrief": "Përmbledhja e mëngjesit",
+  "settingsMorningBriefHint": "Detyrat e sotme, kartat për përsëritje dhe namazi i radhës në një njoftim",
+  "settingsMorningBriefTime": "Ora e përmbledhjes"
 }

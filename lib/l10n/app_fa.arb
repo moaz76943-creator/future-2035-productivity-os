@@ -1443,5 +1443,12 @@
   "packTopicHealth": "سلامت",
   "packTopicCareerTravel": "شغل و سفر",
   "packTopicSocietyTech": "جامعه و فناوری",
-  "packTopicFoodDrink": "غذا و نوشیدنی"
+  "packTopicFoodDrink": "غذا و نوشیدنی",
+  "notifBriefTitle": "روز شما",
+  "notifBriefTasks": "کارهای امروز: {count}",
+  "notifBriefCards": "کارت‌های مرور: {count}",
+  "notifBriefPrayer": "نماز بعدی: {name} {time}",
+  "settingsMorningBrief": "خلاصهٔ صبح",
+  "settingsMorningBriefHint": "کارهای امروز، کارت‌های مرور و نماز بعدی در یک اعلان",
+  "settingsMorningBriefTime": "زمان خلاصه"
 }

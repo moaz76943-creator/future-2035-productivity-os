@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Kesihatan",
   "packTopicCareerTravel": "Kerjaya dan pelancongan",
   "packTopicSocietyTech": "Masyarakat dan teknologi",
-  "packTopicFoodDrink": "Makanan dan minuman"
+  "packTopicFoodDrink": "Makanan dan minuman",
+  "notifBriefTitle": "Hari anda",
+  "notifBriefTasks": "Tugasan hari ini: {count}",
+  "notifBriefCards": "Kad untuk diulang kaji: {count}",
+  "notifBriefPrayer": "Solat seterusnya: {name} {time}",
+  "settingsMorningBrief": "Ringkasan pagi",
+  "settingsMorningBriefHint": "Tugasan hari ini, kad untuk diulang kaji dan solat seterusnya dalam satu pemberitahuan",
+  "settingsMorningBriefTime": "Masa ringkasan"
 }

@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Salute",
   "packTopicCareerTravel": "Carriera e viaggi",
   "packTopicSocietyTech": "Società e tecnologia",
-  "packTopicFoodDrink": "Cibo e bevande"
+  "packTopicFoodDrink": "Cibo e bevande",
+  "notifBriefTitle": "La tua giornata",
+  "notifBriefTasks": "Attività di oggi: {count}",
+  "notifBriefCards": "Schede da ripassare: {count}",
+  "notifBriefPrayer": "Prossima preghiera: {name} {time}",
+  "settingsMorningBrief": "Riepilogo del mattino",
+  "settingsMorningBriefHint": "Le attività di oggi, le schede da ripassare e la prossima preghiera in un'unica notifica",
+  "settingsMorningBriefTime": "Ora del riepilogo"
 }

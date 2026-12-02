@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Tervis",
   "packTopicCareerTravel": "Karjäär ja reisimine",
   "packTopicSocietyTech": "Ühiskond ja tehnoloogia",
-  "packTopicFoodDrink": "Toit ja jook"
+  "packTopicFoodDrink": "Toit ja jook",
+  "notifBriefTitle": "Sinu päev",
+  "notifBriefTasks": "Tänased ülesanded: {count}",
+  "notifBriefCards": "Kordamist ootavad kaardid: {count}",
+  "notifBriefPrayer": "Järgmine palve: {name} {time}",
+  "settingsMorningBrief": "Hommikune kokkuvõte",
+  "settingsMorningBriefHint": "Tänased ülesanded, kordamist ootavad kaardid ja järgmine palve ühes teates",
+  "settingsMorningBriefTime": "Kokkuvõtte aeg"
 }

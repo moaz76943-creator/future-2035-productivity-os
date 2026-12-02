@@ -6927,5 +6927,51 @@
   "packTopicFoodDrink": "Food and drink",
   "@packTopicFoodDrink": {
     "description": "Topic name in Learn languages (word packs)"
+  },
+  "notifBriefTitle": "Your day",
+  "@notifBriefTitle": {
+    "description": "Title of the morning summary notification"
+  },
+  "notifBriefTasks": "Tasks today: {count}",
+  "@notifBriefTasks": {
+    "description": "Morning summary: number of tasks due today",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notifBriefCards": "Cards due: {count}",
+  "@notifBriefCards": {
+    "description": "Morning summary: number of flashcards due",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notifBriefPrayer": "Next prayer: {name} {time}",
+  "@notifBriefPrayer": {
+    "description": "Morning summary: the next prayer name and its time",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsMorningBrief": "Morning summary",
+  "@settingsMorningBrief": {
+    "description": "Settings switch: one morning notification summarising the day"
+  },
+  "settingsMorningBriefHint": "Today's tasks, due cards and the next prayer in one note",
+  "@settingsMorningBriefHint": {
+    "description": "Settings hint under the morning summary switch"
+  },
+  "settingsMorningBriefTime": "Summary time",
+  "@settingsMorningBriefTime": {
+    "description": "Settings row: time of the morning summary"
   }
 }

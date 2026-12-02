@@ -1443,5 +1443,12 @@
   "packTopicHealth": "සෞඛ්‍යය",
   "packTopicCareerTravel": "වෘත්තිය සහ සංචාරය",
   "packTopicSocietyTech": "සමාජය සහ තාක්ෂණය",
-  "packTopicFoodDrink": "ආහාර සහ පාන"
+  "packTopicFoodDrink": "ආහාර සහ පාන",
+  "notifBriefTitle": "ඔබේ දවස",
+  "notifBriefTasks": "අද කාර්යයන්: {count}",
+  "notifBriefCards": "පුනරීක්ෂණ කාඩ්පත්: {count}",
+  "notifBriefPrayer": "ඊළඟ යාඥාව: {name} {time}",
+  "settingsMorningBrief": "උදෑසන සාරාංශය",
+  "settingsMorningBriefHint": "අද කාර්යයන්, පුනරීක්ෂණ කාඩ්පත් සහ ඊළඟ යාඥාව එක් දැනුම්දීමකින්",
+  "settingsMorningBriefTime": "සාරාංශ වේලාව"
 }

@@ -1443,5 +1443,12 @@
   "packTopicHealth": "આરોગ્ય",
   "packTopicCareerTravel": "કારકિર્દી અને પ્રવાસ",
   "packTopicSocietyTech": "સમાજ અને ટેકનોલોજી",
-  "packTopicFoodDrink": "ખોરાક અને પીણાં"
+  "packTopicFoodDrink": "ખોરાક અને પીણાં",
+  "notifBriefTitle": "તમારો દિવસ",
+  "notifBriefTasks": "આજનાં કાર્યો: {count}",
+  "notifBriefCards": "પુનરાવર્તન માટે કાર્ડ: {count}",
+  "notifBriefPrayer": "આગામી નમાઝ: {name} {time}",
+  "settingsMorningBrief": "સવારનો સારાંશ",
+  "settingsMorningBriefHint": "આજનાં કાર્યો, પુનરાવર્તન માટેનાં કાર્ડ અને આગામી નમાઝ એક જ સૂચનામાં",
+  "settingsMorningBriefTime": "સારાંશનો સમય"
 }

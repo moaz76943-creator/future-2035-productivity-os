@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Osasuna",
   "packTopicCareerTravel": "Karrera eta bidaiak",
   "packTopicSocietyTech": "Gizartea eta teknologia",
-  "packTopicFoodDrink": "Janaria eta edaria"
+  "packTopicFoodDrink": "Janaria eta edaria",
+  "notifBriefTitle": "Zure eguna",
+  "notifBriefTasks": "Gaurko zereginak: {count}",
+  "notifBriefCards": "Errepasatzeko txartelak: {count}",
+  "notifBriefPrayer": "Hurrengo otoitza: {name} {time}",
+  "settingsMorningBrief": "Goizeko laburpena",
+  "settingsMorningBriefHint": "Gaurko zereginak, errepasatzeko txartelak eta hurrengo otoitza jakinarazpen bakarrean",
+  "settingsMorningBriefTime": "Laburpenaren ordua"
 }

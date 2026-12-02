@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Helse",
   "packTopicCareerTravel": "Karriere og reise",
   "packTopicSocietyTech": "Samfunn og teknologi",
-  "packTopicFoodDrink": "Mat og drikke"
+  "packTopicFoodDrink": "Mat og drikke",
+  "notifBriefTitle": "Dagen din",
+  "notifBriefTasks": "Oppgaver i dag: {count}",
+  "notifBriefCards": "Kort til repetisjon: {count}",
+  "notifBriefPrayer": "Neste bønn: {name} {time}",
+  "settingsMorningBrief": "Morgenoversikt",
+  "settingsMorningBriefHint": "Dagens oppgaver, kort til repetisjon og neste bønn i ett varsel",
+  "settingsMorningBriefTime": "Tidspunkt for oversikt"
 }

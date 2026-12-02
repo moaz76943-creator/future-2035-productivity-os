@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Salut",
   "packTopicCareerTravel": "Carrera i viatges",
   "packTopicSocietyTech": "Societat i tecnologia",
-  "packTopicFoodDrink": "Menjar i beure"
+  "packTopicFoodDrink": "Menjar i beure",
+  "notifBriefTitle": "El teu dia",
+  "notifBriefTasks": "Tasques d'avui: {count}",
+  "notifBriefCards": "Targetes per repassar: {count}",
+  "notifBriefPrayer": "Propera pregària: {name} {time}",
+  "settingsMorningBrief": "Resum del matí",
+  "settingsMorningBriefHint": "Les tasques d'avui, les targetes per repassar i la propera pregària en un sol avís",
+  "settingsMorningBriefTime": "Hora del resum"
 }

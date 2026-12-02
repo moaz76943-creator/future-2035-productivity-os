@@ -1443,5 +1443,12 @@
   "packTopicHealth": "ჯანმრთელობა",
   "packTopicCareerTravel": "კარიერა და მოგზაურობა",
   "packTopicSocietyTech": "საზოგადოება და ტექნოლოგია",
-  "packTopicFoodDrink": "საკვები და სასმელი"
+  "packTopicFoodDrink": "საკვები და სასმელი",
+  "notifBriefTitle": "თქვენი დღე",
+  "notifBriefTasks": "დღევანდელი ამოცანები: {count}",
+  "notifBriefCards": "გასამეორებელი ბარათები: {count}",
+  "notifBriefPrayer": "შემდეგი ლოცვა: {name} {time}",
+  "settingsMorningBrief": "დილის შეჯამება",
+  "settingsMorningBriefHint": "დღევანდელი ამოცანები, გასამეორებელი ბარათები და შემდეგი ლოცვა ერთ შეტყობინებაში",
+  "settingsMorningBriefTime": "შეჯამების დრო"
 }

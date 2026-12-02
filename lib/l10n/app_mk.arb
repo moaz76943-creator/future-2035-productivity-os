@@ -1443,5 +1443,12 @@
   "packTopicHealth": "Здравје",
   "packTopicCareerTravel": "Кариера и патување",
   "packTopicSocietyTech": "Општество и технологија",
-  "packTopicFoodDrink": "Храна и пијалоци"
+  "packTopicFoodDrink": "Храна и пијалоци",
+  "notifBriefTitle": "Вашиот ден",
+  "notifBriefTasks": "Задачи денес: {count}",
+  "notifBriefCards": "Картички за повторување: {count}",
+  "notifBriefPrayer": "Следна молитва: {name} {time}",
+  "settingsMorningBrief": "Утрински преглед",
+  "settingsMorningBriefHint": "Денешните задачи, картичките за повторување и следната молитва во едно известување",
+  "settingsMorningBriefTime": "Време на прегледот"
 }
