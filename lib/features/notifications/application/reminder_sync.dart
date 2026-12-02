@@ -8,6 +8,7 @@ import '../../../core/providers/core_providers.dart';
 import '../../calendar/application/calendar_providers.dart';
 import '../../calendar/data/events_repository.dart';
 import '../../flashcards/application/flashcards_providers.dart';
+import '../../flashcards/data/flashcards_repository.dart';
 import '../../flashcards/domain/card_game.dart';
 import '../../focus/application/focus_controller.dart';
 import '../../habits/application/habits_providers.dart';
