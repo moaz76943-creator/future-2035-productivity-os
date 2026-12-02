@@ -18,7 +18,7 @@ import '../application/projects_providers.dart';
 import 'project_editor_sheet.dart';
 import 'project_visuals.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 class ProjectsScreen extends ConsumerStatefulWidget {
   const ProjectsScreen({super.key});
   @override

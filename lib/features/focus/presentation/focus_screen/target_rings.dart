@@ -1,7 +1,5 @@
 part of '../focus_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 class _HistorySliver extends ConsumerWidget {
   const _HistorySliver({required this.onDelete});
   final ValueChanged<FocusSessionRow> onDelete;

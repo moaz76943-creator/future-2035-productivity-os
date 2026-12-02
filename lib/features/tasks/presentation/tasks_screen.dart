@@ -24,6 +24,7 @@ import '../data/tasks_repository.dart';
 import 'tasks_transfer_sheet.dart';
 import 'widgets/task_tile.dart';
 import 'widgets/task_visuals.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'tasks_screen/tab_controller.dart';
 part 'tasks_screen/filter_sheet.dart';

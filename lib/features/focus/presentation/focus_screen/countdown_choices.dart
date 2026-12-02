@@ -1,7 +1,5 @@
 part of '../focus_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 class _CountdownChoices extends StatelessWidget {
   const _CountdownChoices({required this.value, required this.onChanged});
   final int value;

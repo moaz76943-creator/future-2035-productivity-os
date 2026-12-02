@@ -24,7 +24,7 @@ import 'project_editor_sheet.dart';
 import 'project_visuals.dart';
 import 'projects_screen.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 final _projectFocusProvider = StreamProvider.autoDispose.family<int, String>(
   (ref, id) => ref.watch(projectsRepositoryProvider).watchFocusSeconds(id),
 );

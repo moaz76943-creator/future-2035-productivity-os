@@ -25,6 +25,7 @@ import 'widgets/language_picker.dart';
 import 'review_screen.dart' show studyModeLabel;
 import 'widgets/card_form_sheet.dart' show cardFieldLabel;
 import '../data/flashcards_repository.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'study_sheets/study_sheet.dart';
 part 'study_sheets/speech_sheet.dart';

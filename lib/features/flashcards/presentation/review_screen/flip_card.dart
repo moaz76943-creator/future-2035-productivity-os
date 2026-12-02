@@ -1,7 +1,5 @@
 part of '../review_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 class _FlipCard extends StatelessWidget {
   const _FlipCard({
     super.key,

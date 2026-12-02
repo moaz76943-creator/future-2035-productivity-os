@@ -16,7 +16,7 @@ import '../application/search_providers.dart';
 import '../data/search_service.dart';
 import '../domain/highlight.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 /// Global, on-device search across all modules.
 class SearchScreen extends ConsumerStatefulWidget {
   const SearchScreen({super.key});

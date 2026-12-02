@@ -51,8 +51,10 @@ class _ReviewSection extends ConsumerWidget {
     if (due == null) return const SizedBox.shrink();
     return _Section(
       title: l10n.dashReview,
-      child: LuminousGlassCard(accentColor: ModuleHue.flashcards.a,
-          onTap: () => context.push(Routes.flashcards),) Row(
+      child: LuminousGlassCard(
+        accentColor: ModuleHue.flashcards.a,
+        onTap: () => context.push(Routes.flashcards),
+        child: Row(
           children: [
             const IconOrb(icon: Icons.style_outlined, hue: ModuleHue.flashcards, size: 44),
             const SizedBox(width: Space.md),
@@ -82,7 +84,7 @@ class _NotesSection extends ConsumerWidget {
       child: notes == null
           ? const SizedBox(height: 48)
           : notes.isEmpty
-          ? _EmptyLine(l10n.dashNoNotes, Icons.sticky_note_2_outlined)
+          ? _EmptyLine(l10n.notesEmptyMessage, Icons.sticky_note_2_outlined)
           : SizedBox(
               height: 120,
               child: ListView.separated(
@@ -107,7 +109,8 @@ class _NoteChip extends StatelessWidget {
       width: 200,
       child: LuminousGlassCard(
         accentColor: ModuleHue.notes.a,
-        onTap: () => context.push(Routes.note(note.id)),) Column(
+        onTap: () => context.push(Routes.note(note.id)),
+        child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
@@ -180,7 +183,8 @@ class _InsightSection extends ConsumerWidget {
         // Shell branches are switched with go(); other screens are pushed.
         onTap: () => const {Routes.tasks, Routes.focus, Routes.calendar}.contains(route)
             ? context.go(route)
-            : context.push(route),) Row(
+            : context.push(route),
+        child: Row(
           children: [
             Icon(icon, color: Palette.champagne),
             const SizedBox(width: Space.md),

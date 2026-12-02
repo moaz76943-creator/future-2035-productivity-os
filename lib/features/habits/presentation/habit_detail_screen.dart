@@ -23,6 +23,7 @@ import '../data/habits_repository.dart';
 import 'widgets/habit_actions.dart';
 import 'widgets/habit_editor_sheet.dart';
 import 'widgets/habit_visuals.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'habit_detail_screen/habit_body.dart';
 part 'habit_detail_screen/day_cell.dart';

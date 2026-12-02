@@ -1,7 +1,5 @@
 part of '../notes_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 /// A note in the masonry. Shape varies with content: title-less notes show
 /// larger text, checklists show real progress, long notes show more lines.
 class NoteCard extends ConsumerWidget {

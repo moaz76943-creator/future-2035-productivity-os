@@ -20,6 +20,7 @@ import '../application/calendar_layout.dart';
 import '../application/calendar_providers.dart';
 import '../data/events_repository.dart';
 import 'event_style.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'event_editor_screen/event_editor_screen_state.dart';
 part 'event_editor_screen/event_actions.dart';

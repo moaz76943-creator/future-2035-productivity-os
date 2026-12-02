@@ -1,7 +1,5 @@
 part of '../study_sheets.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 class _StudySheet extends ConsumerWidget {
   const _StudySheet({required this.deck});
   final DeckRow deck;
@@ -46,7 +44,6 @@ class _StudySheet extends ConsumerWidget {
                   key: Key('studyMode_${m.name}'),
                   avatar: Icon(studyModeIcon(m), size: 18),
                   label: Text(studyModeLabel(l10n, m)),
-                  showCheckmark: false,
                   selected: m == mode,
                   onSelected: (_) => unawaited(
                     ref
@@ -152,7 +149,6 @@ class _StudySheet extends ConsumerWidget {
                           StudyOrder.random => l10n.studyOrderRandom,
                           StudyOrder.hardest => l10n.studyOrderHardest,
                         }),
-                        showCheckmark: false,
                         selected: studyOrderFromName(settings.flashOrder) == o,
                         onSelected: (_) => unawaited(
                           ref

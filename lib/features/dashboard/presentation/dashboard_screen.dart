@@ -35,6 +35,7 @@ import '../application/dashboard_providers.dart';
 import '../../care/presentation/whats_new_sheet.dart';
 import '../../help/presentation/tour_sheet.dart';
 import 'start_my_day.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'dashboard_screen/header.dart';
 part 'dashboard_screen/goal_line.dart';

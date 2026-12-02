@@ -7,34 +7,15 @@ enum CardTemplate { vocabulary, twoTranslations, questionAnswer, definition, gra
 CardLayout templateLayout(CardTemplate t, {required String Function(String key) name}) =>
     switch (t) {
       CardTemplate.vocabulary => const CardLayout(
-        order: [
-          CardField.pronunciation,
-          CardField.example,
-          CardField.explanation,
-          CardField.notes,
-        ],
       ),
       CardTemplate.twoTranslations => CardLayout(
-        order: const [
-          CardField.example,
-          CardField.pronunciation,
-          CardField.explanation,
-          CardField.notes,
-        ],
         customFields: [CustomField(id: 'c1', name: name('translation2'), isTranslation: true)],
       ),
       CardTemplate.questionAnswer => const CardLayout(
-        order: [CardField.explanation, CardField.example, CardField.notes, CardField.pronunciation],
-        hidden: {CardField.pronunciation},
+        order: [CardField.explanation, CardField.example, CardField.notes],
         stepReveal: true,
       ),
       CardTemplate.definition => CardLayout(
-        order: const [
-          CardField.example,
-          CardField.explanation,
-          CardField.notes,
-          CardField.pronunciation,
-        ],
         customFields: [CustomField(id: 'c1', name: name('synonyms'))],
       ),
       CardTemplate.grammar => CardLayout(
@@ -42,9 +23,7 @@ CardLayout templateLayout(CardTemplate t, {required String Function(String key) 
           CardField.explanation,
           CardField.example,
           CardField.notes,
-          CardField.pronunciation,
         ],
-        hidden: const {CardField.pronunciation},
         stepReveal: true,
         customFields: [CustomField(id: 'c1', name: name('rule'), side: CardSide.front)],
       ),

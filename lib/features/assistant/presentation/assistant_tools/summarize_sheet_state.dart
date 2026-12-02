@@ -1,7 +1,5 @@
 part of '../assistant_tools.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 class _SummarizeSheetState extends ConsumerState<SummarizeSheet> {
   NoteRow? _note;
   bool _busy = false;

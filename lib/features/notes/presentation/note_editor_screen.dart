@@ -28,6 +28,7 @@ import '../application/notes_providers.dart';
 import '../data/notes_repository.dart';
 import 'markdown_preview.dart';
 import 'note_actions.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'note_editor_screen/note_editor_screen_state.dart';
 part 'note_editor_screen/directional_field.dart';

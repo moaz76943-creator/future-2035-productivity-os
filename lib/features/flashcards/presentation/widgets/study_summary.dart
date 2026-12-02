@@ -10,7 +10,7 @@ import '../../../settings/application/settings_providers.dart';
 import '../../application/flashcards_providers.dart';
 import '../../data/flashcards_repository.dart';
 
-import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../../core/design_system/components/luminous_glass_card.dart';
 const _hue = ModuleHue.flashcards;
 
 /// Today's study: time, cards answered against the daily goal, the streak.

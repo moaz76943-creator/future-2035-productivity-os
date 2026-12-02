@@ -1,7 +1,5 @@
 part of '../notes_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 class _NotesScreenState extends ConsumerState<NotesScreen> {
   NotesView _view = NotesView.all;
   String? _notebookId;
@@ -83,7 +81,6 @@ class _NotesScreenState extends ConsumerState<NotesScreen> {
                   label: Text(_viewLabel(context, v)),
                   avatar: Icon(_viewIcon(v), size: 18),
                   selected: _view == v,
-                  selectedColor: hue.a.withValues(alpha: 0.18),
                   onSelected: (_) => setState(() => _view = v),
                 ),
             ],
@@ -96,7 +93,6 @@ class _NotesScreenState extends ConsumerState<NotesScreen> {
                 accentColor: ModuleHue.notes.a,
                 label: Text(l10n.notesAllNotebooks),
                 selected: _notebookId == null,
-                selectedColor: hue.a.withValues(alpha: 0.18),
                 onSelected: (_) => setState(() => _notebookId = null),
               ),
               for (final nb in notebooks)
@@ -105,11 +101,10 @@ class _NotesScreenState extends ConsumerState<NotesScreen> {
                   child: GestureDetector(
                     onLongPress: () => _deleteNotebook(nb),
                     child: LuminousChoiceChip(
-                      accentColor: ModuleHue.notes.a,
                       avatar: GlowDot(color: Color(nb.color)),
                       label: Text(nb.name),
                       selected: _notebookId == nb.id,
-                      selectedColor: Color(nb.color).withValues(alpha: 0.18),
+                      accentColor: Color(nb.color),
                       onSelected: (s) => setState(() => _notebookId = s ? nb.id : null),
                     ),
                   ),

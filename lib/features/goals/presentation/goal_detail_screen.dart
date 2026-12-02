@@ -20,6 +20,7 @@ import '../application/goals_providers.dart';
 import '../data/goals_repository.dart';
 import 'widgets/goal_editor_sheet.dart';
 import 'widgets/goal_visuals.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'goal_detail_screen/progress_hero.dart';
 

@@ -22,6 +22,7 @@ import '../application/notes_providers.dart';
 import '../data/notes_repository.dart';
 import 'note_actions.dart';
 import 'notes_transfer_sheet.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'notes_screen/notes_screen_state.dart';
 part 'notes_screen/note_card.dart';

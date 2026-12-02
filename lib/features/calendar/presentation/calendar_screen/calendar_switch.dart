@@ -1,7 +1,5 @@
 part of '../calendar_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 /// Small pill under the month title naming the other calendar; tapping it
 /// switches between the Gregorian and the Hijri month view.
 class _CalendarSwitch extends StatelessWidget {

@@ -46,6 +46,7 @@ import '../data/cards_transfer.dart';
 import '../data/flashcards_repository.dart';
 import 'widgets/card_form_sheet.dart';
 import 'widgets/deck_form_sheet.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'deck_screen/deck_screen_state.dart';
 part 'deck_screen/deck_header.dart';

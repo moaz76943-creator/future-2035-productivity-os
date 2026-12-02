@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../app_theme.dart';
@@ -12,43 +11,67 @@ class LuminousGlassCard extends StatelessWidget {
     super.key,
     required this.child,
     this.onTap,
+    this.onLongPress,
     this.accentColor,
-    this.padding = const EdgeInsetsDirectional.all(Space.md),
+    this.accent,
+    this.padding = const EdgeInsets.all(Space.md),
+    this.radius = Radii.lg,
+    this.elevated = true,
+    this.semanticLabel,
+    this.color,
+    this.glass = true,
     this.muted = false,
     this.selected = false,
   });
 
   final Widget child;
   final VoidCallback? onTap;
+  final VoidCallback? onLongPress;
   final Color? accentColor;
+
+  /// Legacy alias of [accentColor] (LuxCard naming).
+  final Color? accent;
   final EdgeInsetsGeometry padding;
+  final double radius;
+  final bool elevated;
+  final String? semanticLabel;
+
+  /// Explicit fill; when set the plain LuxCard surface is used.
+  final Color? color;
+  final bool glass;
   final bool muted;
   final bool selected;
 
   @override
   Widget build(BuildContext context) {
     final lux = context.lux;
-    if (lux.isDark) {
+    final hue = accent ?? accentColor;
+    if (lux.isDark || color != null) {
       return LuxCard(
-        glass: true,
+        glass: glass,
         padding: padding,
         onTap: onTap,
-        accent: accentColor,
+        onLongPress: onLongPress,
+        accent: hue,
+        radius: radius,
+        elevated: elevated,
+        semanticLabel: semanticLabel,
+        color: color,
         child: child,
       );
     }
 
-    final tint = accentColor ?? ModuleHue.home.a;
-    final radius = BorderRadius.circular(Radii.lg);
+    final tint = hue ?? ModuleHue.focus.a;
+    final br = BorderRadius.circular(radius);
     final baseAlpha = muted ? 0.56 : (selected ? 0.84 : 0.74);
     final borderAlpha = selected ? 0.90 : (muted ? 0.40 : 0.68);
 
-    return Material(
+    final card = Material(
       color: Colors.transparent,
-      borderRadius: radius,
+      borderRadius: br,
       child: Ink(
         decoration: BoxDecoration(
-          borderRadius: radius,
+          borderRadius: br,
           gradient: LinearGradient(
             begin: AlignmentDirectional.topStart,
             end: AlignmentDirectional.bottomEnd,
@@ -72,14 +95,22 @@ class LuminousGlassCard extends StatelessWidget {
             ),
           ],
         ),
-        child: onTap == null
+        child: onTap == null && onLongPress == null
             ? Padding(padding: padding, child: child)
             : InkWell(
-                borderRadius: radius,
+                borderRadius: br,
                 onTap: onTap,
+                onLongPress: onLongPress,
                 child: Padding(padding: padding, child: child),
               ),
       ),
+    );
+    if (semanticLabel == null) return card;
+    return Semantics(
+      container: true,
+      button: onTap != null,
+      label: semanticLabel,
+      child: card,
     );
   }
 }
@@ -93,8 +124,10 @@ class LuminousChoiceChip extends StatelessWidget {
     required this.onSelected,
     this.accentColor,
     this.tooltip,
+    this.avatar,
   });
 
+  final Widget? avatar;
   final Widget label;
   final bool selected;
   final ValueChanged<bool> onSelected;
@@ -109,6 +142,7 @@ class LuminousChoiceChip extends StatelessWidget {
       Colors.white.withValues(alpha: 0.88),
     );
     return ChoiceChip(
+      avatar: avatar,
       label: label,
       tooltip: tooltip,
       selected: selected,

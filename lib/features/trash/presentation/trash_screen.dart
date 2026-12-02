@@ -15,7 +15,7 @@ import '../../notes/application/notes_providers.dart';
 import '../../tasks/application/tasks_providers.dart';
 import '../application/trash_providers.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 class TrashScreen extends ConsumerWidget {
   const TrashScreen({super.key});
 

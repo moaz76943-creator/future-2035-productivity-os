@@ -17,7 +17,7 @@ import '../data/goals_repository.dart';
 import 'widgets/goal_editor_sheet.dart';
 import 'widgets/goal_visuals.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 class GoalsScreen extends ConsumerStatefulWidget {
   const GoalsScreen({super.key});
 

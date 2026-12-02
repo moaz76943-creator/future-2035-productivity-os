@@ -1,7 +1,5 @@
 part of '../goal_detail_screen.dart';
 
-
-import '../../../core/design_system/components/luminous_glass_card.dart';
 class _ProgressHero extends ConsumerWidget {
   const _ProgressHero({required this.goal});
   final GoalRow goal;

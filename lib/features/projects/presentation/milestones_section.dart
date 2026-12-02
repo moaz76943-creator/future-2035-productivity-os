@@ -13,7 +13,7 @@ import '../application/projects_providers.dart';
 import '../data/milestones_repository.dart';
 import 'projects_screen.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 /// Project milestones: dated checkpoints that also appear on the calendar and
 /// count toward project progress.
 class MilestonesSection extends ConsumerWidget {
