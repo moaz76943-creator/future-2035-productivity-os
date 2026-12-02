@@ -10,6 +10,7 @@ import '../../settings/application/settings_providers.dart';
 import '../../settings/presentation/end_tone_sheet.dart';
 import '../application/focus_prefs.dart';
 import '../domain/focus_timer_state.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 /// Ready-made sessions for different kinds of work: (focus, break, rounds).
 enum FocusPreset {
@@ -42,11 +43,9 @@ Future<void> showFocusTimeSheet(
   required int countdownMinutes,
   required ValueChanged<FocusMode> onMode,
   required ValueChanged<int> onCountdown,
-}) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+}) => showAppSheet<void>(
   context: context,
   showDragHandle: true,
-  useSafeArea: true,
   isScrollControlled: true,
   builder: (_) => _FocusTimeSheet(
     mode: mode,

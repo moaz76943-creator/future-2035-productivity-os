@@ -34,7 +34,6 @@ import '../application/flashcards_providers.dart';
 import '../application/listen_controller.dart';
 import '../domain/card_game.dart' show GameKind;
 import '../domain/card_levels.dart';
-import '../../../core/design_system/components/luminous_choice_chip.dart';
 import 'game_meta.dart';
 import '../domain/speech_language.dart';
 import '../domain/world_languages.dart';
@@ -50,6 +49,7 @@ import '../data/cards_transfer.dart';
 import '../data/flashcards_repository.dart';
 import 'widgets/card_form_sheet.dart';
 import 'widgets/deck_form_sheet.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 part 'deck_screen/deck_screen_state.dart';
 part 'deck_screen/deck_header.dart';

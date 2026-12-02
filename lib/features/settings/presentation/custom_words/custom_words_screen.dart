@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../../app/localization/app_format.dart';
 import '../../../../core/design_system/app_theme.dart';
+import '../../../../core/design_system/components/luminous_choice_chip.dart';
 import '../../../../core/design_system/tokens.dart';
 import '../../../../l10n/custom/custom_words.dart';
 import '../../../../l10n/gen/app_localizations.dart';
@@ -99,7 +100,7 @@ class _CustomWordsScreenState extends ConsumerState<CustomWordsScreen> {
                   onChanged: (v) => setState(() => _q = v),
                 ),
                 const SizedBox(height: Space.xs),
-                FilterChip(
+                LuminousChoiceChip(
                   key: const Key('wordsChangedOnly'),
                   label: Text(l10n.wordsChangedOnly),
                   selected: _changedOnly,

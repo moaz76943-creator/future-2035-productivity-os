@@ -6,6 +6,7 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../l10n/gen/app_localizations.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 /// Raise by one whenever there is news worth showing again.
 const whatsNewVersion = 1;
@@ -55,11 +56,9 @@ class _WhatsNewLauncherState extends ConsumerState<WhatsNewLauncher> {
   Widget build(BuildContext context) => const SizedBox.shrink();
 }
 
-Future<void> showWhatsNew(BuildContext context) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showWhatsNew(BuildContext context) => showAppSheet<void>(
   context: context,
   showDragHandle: true,
-  useSafeArea: true,
   isScrollControlled: true,
   builder: (sheet) {
     final l10n = sheet.l10n;

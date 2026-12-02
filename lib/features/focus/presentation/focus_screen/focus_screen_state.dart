@@ -197,8 +197,6 @@ class _FocusScreenState extends ConsumerState<FocusScreen> with WidgetsBindingOb
                 onUnlink: () => _ctrl.linkTask(null),
               ),
               const SizedBox(height: Space.md),
-              const EndToneStrip(),
-              const SizedBox(height: Space.md),
               // The plan sits under Start: the timer and its button stay above the fold.
               if ((fs.active?.mode ?? _mode) == FocusMode.pomodoro)
                 Padding(
@@ -213,6 +211,9 @@ class _FocusScreenState extends ConsumerState<FocusScreen> with WidgetsBindingOb
                     onChanged: (m) => _draft.setMinutes(m),
                   ),
                 ),
+              // All sounds at the end of the page, under the plan: the timer-end
+              // sound and the nature mix (same settings as the Sounds screen).
+              const _FocusSoundsSection(),
             ],
           ),
         ),

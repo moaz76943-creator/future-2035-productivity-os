@@ -29,6 +29,7 @@ import 'error_log_sheet.dart';
 import 'language_options.dart';
 import 'smart_review_time.dart';
 import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 part 'settings_screen/section.dart';
 part 'settings_screen/care_section.dart';
@@ -49,8 +50,7 @@ String dashboardSectionLabel(AppLocalizations l10n, String id) => switch (id) {
 };
 
 /// Shows the language sheet. Returns after the selection was applied.
-Future<void> showLanguagePicker(BuildContext context) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showLanguagePicker(BuildContext context) => showAppSheet<void>(
   context: context,
   isScrollControlled: true,
   showDragHandle: true,

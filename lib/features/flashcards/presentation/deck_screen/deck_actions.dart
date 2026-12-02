@@ -98,11 +98,10 @@ extension _DeckActions on _DeckScreenState {
       return;
     }
     if (!mounted) return;
-    final action = await showModalBottomSheet<String>(
-      useRootNavigator: true,
+    final action = await showAppSheet<String>(
       context: context,
+      isScrollControlled: true,
       showDragHandle: true,
-      useSafeArea: true,
       builder: (ctx) => SafeArea(
         child: Column(
           mainAxisSize: MainAxisSize.min,
@@ -187,11 +186,10 @@ extension _DeckActions on _DeckScreenState {
       showMessage(context, l10n.flashcardsNoOtherDeck);
       return null;
     }
-    return showModalBottomSheet<String>(
-      useRootNavigator: true,
+    return showAppSheet<String>(
       context: context,
+      isScrollControlled: true,
       showDragHandle: true,
-      useSafeArea: true,
       builder: (ctx) => SafeArea(
         child: ListView(
           shrinkWrap: true,

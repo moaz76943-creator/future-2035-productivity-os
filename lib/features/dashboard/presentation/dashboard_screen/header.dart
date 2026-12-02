@@ -122,8 +122,7 @@ class _Header extends ConsumerWidget {
                     IconButton(
                       tooltip: l10n.actionCustomize,
                       icon: const Icon(Icons.tune_rounded),
-                      onPressed: () => showModalBottomSheet<void>(
-                        useRootNavigator: true,
+                      onPressed: () => showAppSheet<void>(
                         context: context,
                         showDragHandle: true,
                         isScrollControlled: true,

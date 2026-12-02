@@ -17,15 +17,15 @@ import '../data/flashcards_repository.dart';
 import 'widgets/card_form_sheet.dart';
 import 'widgets/deck_form_sheet.dart';
 import 'widgets/language_picker.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 /// Everything you can do with a deck, right from the list: no need to open it first.
 Future<void> showDeckActions(BuildContext context, WidgetRef ref, DeckRow deck) async {
   final l10n = context.l10n;
-  final choice = await showModalBottomSheet<String>(
-    useRootNavigator: true,
+  final choice = await showAppSheet<String>(
     context: context,
+    isScrollControlled: true,
     showDragHandle: true,
-    useSafeArea: true,
     builder: (ctx) {
       Widget item(String id, IconData icon, String label, {bool danger = false}) => ListTile(
         key: Key('deckAction_$id'),
@@ -128,11 +128,9 @@ Future<void> showDeckActions(BuildContext context, WidgetRef ref, DeckRow deck) 
 Future<void> showArrangeDecks(BuildContext context, WidgetRef ref, List<DeckRow> decks) {
   final order = ref.read(deckOrderProvider).value ?? const <String>[];
   final list = orderDecks(decks, order);
-  return showModalBottomSheet<void>(
-    useRootNavigator: true,
+  return showAppSheet<void>(
     context: context,
     showDragHandle: true,
-    useSafeArea: true,
     isScrollControlled: true,
     builder: (ctx) => StatefulBuilder(
       builder: (ctx, setState) => Column(

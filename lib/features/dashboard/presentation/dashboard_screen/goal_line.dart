@@ -214,8 +214,7 @@ class _Section extends StatelessWidget {
     children: [
       // Long-press a section title to rearrange the home page by dragging.
       GestureDetector(
-        onLongPress: () => showModalBottomSheet<void>(
-          useRootNavigator: true,
+        onLongPress: () => showAppSheet<void>(
           context: context,
           showDragHandle: true,
           isScrollControlled: true,

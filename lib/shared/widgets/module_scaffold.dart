@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../app/shell/app_shell.dart';
@@ -62,6 +64,9 @@ class ModuleScaffold extends StatelessWidget {
               // solid backdrop instead of showing through the transparent bar.
               SliverAppBar.medium(
                 automaticallyImplyLeading: canPop,
+                // Room for tall scripts (Arabic, Devanagari...): the big title
+                // was clipped at its top in the default 112px.
+                expandedHeight: 128,
                 backgroundColor: WidgetStateColor.resolveWith(
                   (states) => states.contains(WidgetState.scrolledUnder)
                       ? lux.background.withValues(alpha: frostedBar ? 0.94 : 0.97)
@@ -89,7 +94,9 @@ class ModuleScaffold extends StatelessWidget {
                 ),
               ...slivers,
               SliverToBoxAdapter(
-                child: SizedBox(height: 176 + MediaQuery.viewPaddingOf(context).bottom),
+                child: SizedBox(
+                  height: _endSpace(context, fab: floatingActionButton != null),
+                ),
               ),
             ],
           ),
@@ -97,6 +104,16 @@ class ModuleScaffold extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Empty space after the content, so the last row can scroll clear of the
+/// floating button, the app's bottom bar and the system bar (never under them).
+double _endSpace(BuildContext context, {required bool fab}) {
+  final system = MediaQuery.viewPaddingOf(context).bottom;
+  final shell = ShellScope.of(context) ? ShellScope.navHeight + Space.md : 0.0;
+  // Floating button (56) + Scaffold's 16px margin + a calm gap.
+  final button = fab ? 56.0 + 16 + Space.md : Space.lg;
+  return math.max(176.0, shell + button) + system;
 }
 
 /// Aurora wash, or a cover-fitted picture anchored to the top (never stretched).

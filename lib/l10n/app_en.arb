@@ -6871,5 +6871,61 @@
   "settingsDailyRoundReminderHint": "Once a day, only when 4 cards can be played. Off by default.",
   "@settingsDailyRoundReminderHint": {
     "description": "Settings: daily round reminder hint"
+  },
+  "packTopicHome": "Home",
+  "@packTopicHome": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicLife": "Life",
+  "@packTopicLife": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicStudy": "Study",
+  "@packTopicStudy": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicWorld": "World",
+  "@packTopicWorld": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicStudyWork": "Study and work",
+  "@packTopicStudyWork": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicDailyLife": "Daily life",
+  "@packTopicDailyLife": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicBasics": "Basics",
+  "@packTopicBasics": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicAdvanced": "Advanced topics",
+  "@packTopicAdvanced": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicTravel": "Travel",
+  "@packTopicTravel": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicWork": "Work",
+  "@packTopicWork": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicHealth": "Health",
+  "@packTopicHealth": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicCareerTravel": "Career and travel",
+  "@packTopicCareerTravel": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicSocietyTech": "Society and technology",
+  "@packTopicSocietyTech": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicFoodDrink": "Food and drink",
+  "@packTopicFoodDrink": {
+    "description": "Topic name in Learn languages (word packs)"
   }
 }

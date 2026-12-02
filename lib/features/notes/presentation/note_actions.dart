@@ -9,6 +9,7 @@ import '../../../shared/widgets/dialogs.dart';
 import '../../../shared/widgets/pickers.dart';
 import '../../projects/application/projects_providers.dart';
 import '../application/notes_providers.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 /// Result of a picker where "none" is a valid choice.
 class Picked<T> {
@@ -89,8 +90,7 @@ class _NewNotebookDialogState extends State<_NewNotebookDialog> {
 
 /// Lets the user choose a notebook (or none). Offers creating a new one.
 Future<Picked<String>?> pickNotebook(BuildContext context, WidgetRef ref, {String? current}) {
-  return showModalBottomSheet<Picked<String>>(
-    useRootNavigator: true,
+  return showAppSheet<Picked<String>>(
     context: context,
     showDragHandle: true,
     isScrollControlled: true,
@@ -147,8 +147,7 @@ Future<Picked<String>?> pickNotebook(BuildContext context, WidgetRef ref, {Strin
 
 /// Lets the user choose a project (or none).
 Future<Picked<String>?> pickProject(BuildContext context, {String? current}) {
-  return showModalBottomSheet<Picked<String>>(
-    useRootNavigator: true,
+  return showAppSheet<Picked<String>>(
     context: context,
     showDragHandle: true,
     isScrollControlled: true,
@@ -216,9 +215,9 @@ enum _NoteAction { pin, favorite, archive, move, delete }
 Future<void> showNoteActions(BuildContext context, WidgetRef ref, NoteRow note) async {
   final l10n = context.l10n;
   final repo = ref.read(notesRepositoryProvider);
-  final action = await showModalBottomSheet<_NoteAction>(
-    useRootNavigator: true,
+  final action = await showAppSheet<_NoteAction>(
     context: context,
+    isScrollControlled: true,
     showDragHandle: true,
     builder: (ctx) => SafeArea(
       child: Column(

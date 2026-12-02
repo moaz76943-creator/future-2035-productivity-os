@@ -1429,5 +1429,19 @@
   "notifDailyRoundTitle": "오늘의 라운드가 준비됐어요",
   "notifDailyRoundBody": "짧은 게임으로 단어를 생생하게 유지하세요.",
   "settingsDailyRoundReminder": "오늘의 라운드 알림",
-  "settingsDailyRoundReminderHint": "하루에 한 번, 플레이할 수 있는 카드가 4장 이상일 때만 알려 줍니다. 기본값은 꺼짐입니다."
+  "settingsDailyRoundReminderHint": "하루에 한 번, 플레이할 수 있는 카드가 4장 이상일 때만 알려 줍니다. 기본값은 꺼짐입니다.",
+  "packTopicHome": "집",
+  "packTopicLife": "생활",
+  "packTopicStudy": "공부",
+  "packTopicWorld": "세계",
+  "packTopicStudyWork": "공부와 일",
+  "packTopicDailyLife": "일상생활",
+  "packTopicBasics": "기초",
+  "packTopicAdvanced": "고급 주제",
+  "packTopicTravel": "여행",
+  "packTopicWork": "일",
+  "packTopicHealth": "건강",
+  "packTopicCareerTravel": "진로와 여행",
+  "packTopicSocietyTech": "사회와 기술",
+  "packTopicFoodDrink": "음식과 음료"
 }

@@ -26,6 +26,7 @@ import 'review_screen.dart' show studyModeLabel;
 import 'widgets/card_form_sheet.dart' show cardFieldLabel;
 import '../data/flashcards_repository.dart';
 import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 part 'study_sheets/study_sheet.dart';
 part 'study_sheets/speech_sheet.dart';
@@ -41,32 +42,26 @@ IconData studyModeIcon(StudyMode m) => switch (m) {
 };
 
 /// Choose how to study a deck: mode, then due review or a practice round.
-Future<void> showStudySheet(BuildContext context, DeckRow deck) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showStudySheet(BuildContext context, DeckRow deck) => showAppSheet<void>(
   context: context,
   isScrollControlled: true,
-  useSafeArea: true,
   showDragHandle: true,
   builder: (_) => _StudySheet(deck: deck),
 );
 
 /// Speech languages of a deck plus shared speech preferences.
-Future<void> showSpeechSheet(BuildContext context, DeckRow deck) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showSpeechSheet(BuildContext context, DeckRow deck) => shshowAppSheet<void>(
   context: context,
   isScrollControlled: true,
-  useSafeArea: true,
   showDragHandle: true,
   builder: (_) => _SpeechSheet(deck: deck),
 );
 
 /// Card layout for one deck: rename, hide and reorder the optional fields,
 /// and reveal them one at a time on the answer side. Content is never changed.
-Future<void> showLayoutSheet(BuildContext context, DeckRow deck) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showLayoutSheet(BuildContext context, DeckRow deck) => showAppSheet<void>(
   context: context,
   isScrollControlled: true,
-  useSafeArea: true,
   showDragHandle: true,
   builder: (_) => _LayoutSheet(deck: deck),
 );

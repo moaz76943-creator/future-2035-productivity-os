@@ -347,11 +347,9 @@ class _NoteEditorScreenState extends ConsumerState<NoteEditorScreen> with Widget
     );
   }
 
-  Future<void> _showConnections(String title) => showModalBottomSheet<void>(
-    useRootNavigator: true,
+  Future<void> _showConnections(String title) => showAppSheet<void>(
     context: context,
     showDragHandle: true,
-    useSafeArea: true,
     isScrollControlled: true,
     builder: (_) => ListView(
       shrinkWrap: true,

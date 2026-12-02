@@ -12,13 +12,12 @@ import '../../domain/card_import.dart';
 import '../../domain/starter_decks.dart';
 import 'word_packs_sheet.dart';
 import '../../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../../core/design_system/components/app_sheet.dart';
 
 /// Ready-made decks to try the app with, written for it (free to use).
-Future<void> showStarterDecks(BuildContext context) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showStarterDecks(BuildContext context) => showAppSheet<void>(
   context: context,
   showDragHandle: true,
-  useSafeArea: true,
   isScrollControlled: true,
   builder: (_) => const _StarterSheet(),
 );

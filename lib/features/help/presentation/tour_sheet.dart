@@ -8,6 +8,7 @@ import '../../../core/design_system/tokens.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../care/presentation/whats_new_sheet.dart';
 import '../domain/feature_guide.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 const _pendingKey = 'help.tourPending';
 
@@ -42,11 +43,9 @@ class _TourLauncherState extends ConsumerState<TourLauncher> {
   Widget build(BuildContext context) => const SizedBox.shrink();
 }
 
-Future<void> showTour(BuildContext context) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showTour(BuildContext context) => showAppSheet<void>(
   context: context,
   isScrollControlled: true,
-  useSafeArea: true,
   showDragHandle: true,
   builder: (_) => const _Tour(),
 );

@@ -9,6 +9,7 @@ import '../../../settings/application/settings_providers.dart';
 import '../../application/flashcards_providers.dart';
 import '../../data/flashcards_repository.dart';
 import '../../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../../core/design_system/components/app_sheet.dart';
 
 const _hue = ModuleHue.flashcards;
 
@@ -103,11 +104,9 @@ class TodayStudyCard extends ConsumerWidget {
   }
 }
 
-Future<void> showStudyWeek(BuildContext context) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showStudyWeek(BuildContext context) => showAppSheet<void>(
   context: context,
   showDragHandle: true,
-  useSafeArea: true,
   isScrollControlled: true,
   builder: (_) => const _WeekSheet(),
 );

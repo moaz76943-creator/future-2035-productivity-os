@@ -128,10 +128,9 @@ class _NotesScreenState extends ConsumerState<NotesScreen> {
             child: _ChipRow(
               children: [
                 for (final t in tags)
-                  FilterChip(
+                  LuminousChoiceChip(
                     label: Text(l10n.notesTagFilter(t)),
                     selected: _tag == t,
-                    selectedColor: Palette.emerald.withValues(alpha: 0.16),
                     onSelected: (s) => setState(() => _tag = s ? t : null),
                   ),
               ],

@@ -5,12 +5,12 @@ import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/states.dart';
 import '../../../core/design_system/tokens.dart';
-import '../../../shared/widgets/dialogs.dart';
 import '../../../shared/widgets/module_scaffold.dart';
 import '../../focus/presentation/focus_screen/end_tone_strip.dart';
 import '../application/sounds_controller.dart';
 import '../domain/nature_sound.dart';
 import 'widgets/music_card.dart';
+import 'widgets/nature_sounds_strip.dart';
 import 'widgets/player_bar.dart';
 import 'widgets/presets_row.dart';
 import 'widgets/sound_tile.dart';
@@ -24,11 +24,6 @@ class SoundsScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = context.l10n;
     final mix = ref.watch(soundsControllerProvider);
-
-    Future<void> toggle(NatureSound s) async {
-      final ok = await ref.read(soundsControllerProvider.notifier).toggle(s, soundLabels(l10n));
-      if (!ok && context.mounted) showMessage(context, l10n.soundsMixFull(maxSoundsInMix));
-    }
 
     Widget grid(SoundGroup group) => SliverPadding(
       padding: const EdgeInsets.symmetric(horizontal: Space.page),
@@ -45,7 +40,7 @@ class SoundsScreen extends ConsumerWidget {
               key: Key('sound_${s.name}'),
               sound: s,
               on: mix.contains(s),
-              onTap: () => toggle(s),
+              onTap: () => toggleNatureSound(context, ref, s),
             ),
         ]),
       ),

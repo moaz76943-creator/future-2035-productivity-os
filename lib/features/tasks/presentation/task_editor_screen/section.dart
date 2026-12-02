@@ -214,7 +214,7 @@ class _LabelsEditor extends ConsumerWidget {
             runSpacing: Space.xs,
             children: [
               for (final lb in all)
-                FilterChip(
+                LuminousChoiceChip(
                   avatar: CircleAvatar(backgroundColor: Color(lb.color), radius: 6),
                   label: Text(lb.name),
                   selected: mine.contains(lb.id),

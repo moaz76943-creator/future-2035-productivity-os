@@ -8,6 +8,7 @@ import '../../../../core/design_system/tokens.dart';
 import '../../../../core/providers/core_providers.dart';
 import '../../../../core/time/clock.dart';
 import '../../application/habits_providers.dart';
+import '../../../../core/design_system/components/app_sheet.dart';
 
 /// Tap on a check-in: adds one up to the daily target. Once the target is
 /// reached, a tap opens the adjust sheet instead of over-counting.
@@ -30,9 +31,9 @@ Future<void> showCheckInAdjustSheet(
 ) async {
   final repo = ref.read(habitsRepositoryProvider);
   final l10n = context.l10n;
-  await showModalBottomSheet<void>(
-    useRootNavigator: true,
+  await showAppSheet<void>(
     context: context,
+    isScrollControlled: true,
     showDragHandle: true,
     builder: (ctx) => SafeArea(
       child: Column(

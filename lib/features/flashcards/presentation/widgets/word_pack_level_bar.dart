@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../../../core/design_system/app_theme.dart';
+import '../../../../core/design_system/components/luminous_choice_chip.dart';
 import '../../../../core/design_system/tokens.dart';
 
 /// Clean horizontal proficiency level filter (CEFR / JLPT / HSK / TOPIK).
@@ -55,31 +56,12 @@ class WordPackLevelBar extends StatelessWidget {
     required String label,
     required bool active,
     required VoidCallback onTap,
-  }) {
-    final scheme = Theme.of(context).colorScheme;
-    return Material(
-      key: key,
-      color: active ? scheme.primary : context.lux.surface,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(Radii.md),
-        side: BorderSide(color: active ? scheme.primary : context.lux.hairline),
-      ),
-      clipBehavior: Clip.antiAlias,
-      child: InkWell(
-        onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: Space.sm, vertical: Space.xs),
-          child: Text(
-            label,
-            style: context.text.bodyMedium?.copyWith(
-              color: active ? scheme.onPrimary : context.lux.ink2,
-              fontWeight: active ? FontWeight.w600 : FontWeight.w500,
-            ),
-          ),
-        ),
-      ),
-    );
-  }
+  }) => LuminousChoiceChip(
+    key: key,
+    label: Text(label),
+    selected: active,
+    onSelected: (_) => onTap(),
+  );
 }
 
 /// Pinch-to-zoom preview dialog for shared concept WebP illustrations.

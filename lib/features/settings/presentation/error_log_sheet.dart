@@ -6,12 +6,11 @@ import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/diagnostics/error_log.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 /// Shows the local error log; the user decides whether to share it.
-Future<void> showErrorLog(BuildContext context) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showErrorLog(BuildContext context) => showAppSheet<void>(
   context: context,
-  useSafeArea: true,
   isScrollControlled: true,
   showDragHandle: true,
   builder: (_) => const _ErrorLogSheet(),

@@ -14,6 +14,7 @@ class WordPack {
     this.scale = 'CEFR',
     this.levels = const {},
     this.fallbackMeanings = const {},
+    this.branchOrder = const [],
   });
 
   /// 'home' and 'home.kitchen' -> title.
@@ -31,6 +32,10 @@ class WordPack {
 
   /// Fallback meanings embedded in legacy list packs when target/en keys differ.
   final Map<String, String> fallbackMeanings;
+
+  /// Branch ids ('home.kitchen') of list packs, in file order. List packs carry
+  /// no titles, so their branches are listed here instead of in [names].
+  final List<String> branchOrder;
 
   static const _levelOrder = [
     'A1',
@@ -113,6 +118,7 @@ class WordPack {
     }
 
     final parsedNames = mapOfStrings(j['names']);
+    final branches = <String>[];
     final parsedItems = <String, String>{};
     final resolvedLevels = <String, String>{};
     final fallbacks = <String, String>{};
@@ -129,18 +135,15 @@ class WordPack {
         final branchKey = '$main.$sub';
         final itemKey = '$branchKey.$id';
         final pos = counts[branchKey] ?? 0;
+        if (pos == 0) branches.add(branchKey);
         counts[branchKey] = pos + 1;
         parsedItems[itemKey] = target;
         final lvlInt = int.tryParse('${entry['lvl'] ?? ''}'.trim());
         resolvedLevels[itemKey] = rawLevels[itemKey] ?? labelFor(lvlInt, pos);
-        parsedNames.putIfAbsent(main, () => main);
+        // No invented titles (raw ids such as 'study_and_work'): the screen
+        // shows a translated topic name instead.
         final ar = '${entry['ar'] ?? ''}'.trim();
-        if (ar.isNotEmpty) {
-          fallbacks[itemKey] = ar;
-          if (!parsedNames.containsKey(branchKey)) parsedNames[branchKey] = '$sub · $ar';
-        } else {
-          parsedNames.putIfAbsent(branchKey, () => sub);
-        }
+        if (ar.isNotEmpty) fallbacks[itemKey] = ar;
       }
     }
 
@@ -151,17 +154,26 @@ class WordPack {
       scale: scale,
       levels: resolvedLevels,
       fallbackMeanings: fallbacks,
+      branchOrder: branches,
     );
   }
 
   /// Topic ids in file order ('home'), each with its branch ids ('home.kitchen').
   Map<String, List<String>> tree() {
     final t = <String, List<String>>{};
-    for (final k in names.keys.where((k) => k.contains('.'))) {
-      t.putIfAbsent(k.split('.').first, () => []).add(k);
+    for (final k in [...names.keys.where((k) => k.contains('.')), ...branchOrder]) {
+      final list = t.putIfAbsent(k.split('.').first, () => []);
+      if (!list.contains(k)) list.add(k);
     }
     return t;
   }
+
+  /// This pack's word for an Arabic meaning (list packs share Arabic meanings),
+  /// so a word can be explained in the app language even when ids differ.
+  Map<String, String> byArabic() => {
+    for (final e in fallbackMeanings.entries)
+      if (items[e.key] case final word?) e.value: word,
+  };
 
   /// Available proficiency levels in canonical order with word counts.
   Map<String, int> levelCounts() {

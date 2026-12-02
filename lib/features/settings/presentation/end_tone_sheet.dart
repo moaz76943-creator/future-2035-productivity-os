@@ -8,6 +8,7 @@ import '../../../core/speech/audio_service.dart';
 import '../../focus/application/end_tone_labels.dart';
 import '../../focus/domain/end_tone.dart';
 import '../application/settings_providers.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 /// Settings row for the timer-end sound; opens [_EndToneSheet].
 class EndToneTile extends ConsumerWidget {
@@ -25,10 +26,8 @@ class EndToneTile extends ConsumerWidget {
       title: Text(l10n.settingsEndTone),
       subtitle: Text(endToneName(l10n, tone)),
       trailing: const Icon(Icons.chevron_right_rounded),
-      onTap: () => showModalBottomSheet<void>(
-        useRootNavigator: true,
+      onTap: () => showAppSheet<void>(
         context: context,
-        useSafeArea: true,
         isScrollControlled: true,
         builder: (_) => const _EndToneSheet(),
       ),

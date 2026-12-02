@@ -16,6 +16,7 @@ import '../../focus/domain/focus_timer_state.dart';
 import '../../tasks/application/tasks_providers.dart';
 import '../../tasks/data/tasks_repository.dart';
 import '../application/dashboard_providers.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 /// The day the user last tapped "Start my day" (yyyy-mm-dd), so the card
 /// shows once a day.
@@ -68,12 +69,10 @@ class StartMyDayCard extends ConsumerWidget {
   }
 }
 
-Future<void> showStartMyDay(BuildContext context) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showStartMyDay(BuildContext context) => showAppSheet<void>(
   context: context,
   showDragHandle: true,
   isScrollControlled: true,
-  useSafeArea: true,
   builder: (_) => const _MyDaySheet(),
 );
 

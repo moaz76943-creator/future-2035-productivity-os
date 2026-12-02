@@ -186,6 +186,8 @@ abstract final class AppTheme {
         // when idle, a solid primary pill with white text when selected.
         backgroundColor: lux.ink.withValues(alpha: 0.06),
         selectedColor: primary,
+        surfaceTintColor: Colors.transparent,
+        checkmarkColor: Palette.white,
         side: BorderSide(color: lux.ink3.withValues(alpha: 0.55)),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(Radii.pill)),
         labelStyle: textTheme.labelMedium!.copyWith(color: lux.ink),

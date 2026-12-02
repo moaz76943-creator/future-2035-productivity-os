@@ -9,6 +9,7 @@ import '../../domain/nature_sound.dart';
 import 'sound_art.dart';
 import 'presets_row.dart';
 import 'sound_tile.dart';
+import '../../../../core/design_system/components/app_sheet.dart';
 
 /// Floating controls for the current mix: volumes, play/pause, sleep timer, stop.
 class SoundPlayerBar extends ConsumerWidget {
@@ -101,10 +102,8 @@ class SoundPlayerBar extends ConsumerWidget {
 }
 
 /// Volume of every sound in the mix, with a remove button for each.
-Future<void> showSoundMixer(BuildContext context) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showSoundMixer(BuildContext context) => showAppSheet<void>(
   context: context,
-  useSafeArea: true,
   isScrollControlled: true,
   builder: (_) => const _MixerSheet(),
 );

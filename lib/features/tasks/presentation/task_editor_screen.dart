@@ -22,6 +22,7 @@ import '../data/tasks_repository.dart';
 import 'widgets/task_tile.dart';
 import 'widgets/task_visuals.dart';
 import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 part 'task_editor_screen/task_editor_screen_state.dart';
 part 'task_editor_screen/section.dart';

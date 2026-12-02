@@ -26,6 +26,7 @@ import '../../notifications/application/notification_providers.dart';
 import '../../notifications/data/notification_service.dart';
 import '../../settings/application/settings_providers.dart';
 import '../../sounds/application/sounds_controller.dart';
+import '../../sounds/presentation/widgets/nature_sounds_strip.dart';
 import '../../tasks/application/tasks_providers.dart';
 import '../application/focus_controller.dart';
 import '../application/focus_draft.dart';
@@ -44,6 +45,7 @@ part 'focus_screen/focus_controls.dart';
 part 'focus_screen/linked_task.dart';
 part 'focus_screen/target_rings.dart';
 part 'focus_screen/timer_style.dart';
+part 'focus_screen/focus_sounds_section.dart';
 
 /// Lengths offered for the plain timer mode, in minutes.
 const focusCountdownChoices = [5, 10, 15, 25, 45, 60, 90];

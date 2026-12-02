@@ -1,11 +1,13 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/design_system/components/luminous_choice_chip.dart';
 import '../../core/design_system/components/surfaces.dart';
 
 import '../../app/localization/app_format.dart';
 import '../../core/design_system/tokens.dart';
 import '../../core/recurrence/recurrence_rule.dart';
 import '../../l10n/gen/app_localizations.dart';
+import '../../core/design_system/components/app_sheet.dart';
 
 /// Human-readable, localized summary of an RRULE string (null = never).
 String describeRecurrence(BuildContext context, String? rrule) {
@@ -48,8 +50,7 @@ List<(String, RecurrenceRule)> _presets(AppLocalizations l10n) => [
 /// - `''` for "does not repeat",
 /// - an RRULE string otherwise.
 Future<String?> pickRecurrence(BuildContext context, {String? current}) {
-  return showModalBottomSheet<String>(
-    useRootNavigator: true,
+  return showAppSheet<String>(
     context: context,
     isScrollControlled: true,
     showDragHandle: true,
@@ -183,7 +184,7 @@ class _RecurrenceSheetState extends State<_RecurrenceSheet> {
                   spacing: Space.xs,
                   children: [
                     for (var d = 1; d <= 7; d++)
-                      FilterChip(
+                      LuminousChoiceChip(
                         label: Text(initials[d - 1]),
                         selected: _days.contains(d),
                         onSelected: (on) => setState(() => on ? _days.add(d) : _days.remove(d)),
