@@ -245,7 +245,10 @@ class GithubWordPacks implements WordPackSource {
   /// Downloads [code], saves it on the phone and updates the memory copy
   /// (one download at a time per language).
   Future<WordPack> refresh(String code) =>
-      _pending[code] ??= _download(code).whenComplete(() => _pending.remove(code));
+      // A block body: returning the removed future would make it wait on itself.
+      _pending[code] ??= _download(code).whenComplete(() {
+        _pending.remove(code);
+      });
 
   Future<WordPack> _download(String code) async {
     final r = await _client
