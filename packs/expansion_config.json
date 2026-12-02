@@ -1,0 +1,199 @@
+{
+  "forbidden_langs": [
+    "he",
+    "iw",
+    "syr"
+  ],
+  "tiers": {
+    "1": {
+      "per_branch": 50,
+      "max_items": 1250,
+      "max_level": 6,
+      "langs": [
+        "en",
+        "ar",
+        "es",
+        "fr",
+        "de",
+        "pt",
+        "ru",
+        "zh",
+        "zh_Hant",
+        "ja",
+        "ko",
+        "hi",
+        "tr",
+        "it",
+        "id",
+        "ur",
+        "nl",
+        "pl",
+        "vi",
+        "th",
+        "fa",
+        "bn",
+        "uk",
+        "sv",
+        "el"
+      ]
+    },
+    "2": {
+      "per_branch": 35,
+      "max_items": 875,
+      "max_level": 4,
+      "langs": [
+        "ms",
+        "ro",
+        "cs",
+        "hu",
+        "da",
+        "fi",
+        "no",
+        "nb",
+        "sk",
+        "hr",
+        "bg",
+        "sr",
+        "ca",
+        "fil",
+        "sw",
+        "ta",
+        "te",
+        "mr",
+        "gu",
+        "kn",
+        "ml",
+        "pa",
+        "az",
+        "kk",
+        "uz",
+        "ka",
+        "hy",
+        "sq",
+        "sl",
+        "lt",
+        "lv",
+        "et",
+        "mk",
+        "bs",
+        "af",
+        "eu",
+        "gl",
+        "is",
+        "ne",
+        "si",
+        "my",
+        "km",
+        "lo",
+        "am",
+        "ha",
+        "yo",
+        "ig",
+        "zu",
+        "so",
+        "om",
+        "ckb",
+        "ku",
+        "ps",
+        "mn",
+        "be"
+      ]
+    },
+    "3": {
+      "per_branch": 25,
+      "max_items": 625,
+      "max_level": 2,
+      "langs": []
+    }
+  },
+  "scales": {
+    "ja": {
+      "name": "JLPT",
+      "labels": [
+        "N5",
+        "N4",
+        "N3",
+        "N2",
+        "N1",
+        "N1"
+      ]
+    },
+    "zh": {
+      "name": "HSK",
+      "labels": [
+        "HSK1",
+        "HSK2",
+        "HSK3",
+        "HSK4",
+        "HSK5",
+        "HSK6"
+      ]
+    },
+    "zh_Hant": {
+      "name": "HSK",
+      "labels": [
+        "HSK1",
+        "HSK2",
+        "HSK3",
+        "HSK4",
+        "HSK5",
+        "HSK6"
+      ]
+    },
+    "ko": {
+      "name": "TOPIK",
+      "labels": [
+        "TOPIK1",
+        "TOPIK2",
+        "TOPIK3",
+        "TOPIK4",
+        "TOPIK5",
+        "TOPIK6"
+      ]
+    },
+    "default": {
+      "name": "CEFR",
+      "labels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ]
+    }
+  },
+  "branch_tiers": {
+    "1": [
+      "study.polite_phrases",
+      "study.numbers_time",
+      "study.core_verbs",
+      "home.colors",
+      "life.food_drink",
+      "life.family_traits",
+      "life.body_health",
+      "study.grammar_links"
+    ],
+    "2": [
+      "life.produce",
+      "life.clothing",
+      "life.spices_grains",
+      "home.kitchen",
+      "home.living",
+      "home.bedroom",
+      "home.bathroom",
+      "home.appliances",
+      "home.garden_clean"
+    ],
+    "3": [
+      "study.school",
+      "study.office_tech",
+      "world.transport_travel",
+      "world.city_directions",
+      "world.nature_weather",
+      "world.animals_plants",
+      "world.jobs_sports",
+      "world.materials_shop"
+    ]
+  }
+}

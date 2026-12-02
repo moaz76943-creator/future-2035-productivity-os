@@ -8,7 +8,7 @@ on:
       mode:
         description: 'Queue mode (all, zero-api, api)'
         required: false
-        default: 'all'
+        default: 'zero-api'
 
 permissions:
   contents: write
@@ -35,22 +35,22 @@ jobs:
 
       - name: Run continuous queue runner
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
-          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
-          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
-          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
-          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
-          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
-          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
-          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
-          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          DF_GEMINI_KEY_1: ${{ secrets.DF_GEMINI_KEY_1 }}
+          DF_GEMINI_KEY_2: ${{ secrets.DF_GEMINI_KEY_2 }}
+          DF_GEMINI_KEY_3: ${{ secrets.DF_GEMINI_KEY_3 }}
+          DF_GEMINI_KEY_4: ${{ secrets.DF_GEMINI_KEY_4 }}
+          DF_GEMINI_KEY_5: ${{ secrets.DF_GEMINI_KEY_5 }}
+          DF_GEMINI_KEY_6: ${{ secrets.DF_GEMINI_KEY_6 }}
+          DF_GEMINI_KEY_7: ${{ secrets.DF_GEMINI_KEY_7 }}
+          DF_GEMINI_KEY_8: ${{ secrets.DF_GEMINI_KEY_8 }}
+          DF_GEMINI_KEY_9: ${{ secrets.DF_GEMINI_KEY_9 }}
+          DF_OPENROUTER_KEY: ${{ secrets.DF_OPENROUTER_KEY }}
+          DF_OPENROUTER_KEY_2: ${{ secrets.DF_OPENROUTER_KEY_2 }}
+          DF_GROQ_KEY: ${{ secrets.DF_GROQ_KEY }}
+          DF_NVIDIA_KEY: ${{ secrets.DF_NVIDIA_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          MODE="${{ github.event.inputs.mode || 'all' }}"
+          MODE="${{ github.event.inputs.mode || 'zero-api' }}"
           python3 tool/ai/queue_runner.py --mode "$MODE" --max-minutes 22
 
       - name: Push queue state & reports to isolated draft branch
