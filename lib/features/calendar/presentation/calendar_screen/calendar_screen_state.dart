@@ -1,6 +1,6 @@
 part of '../calendar_screen.dart';
 
-class _CalendarScreenState extends ConsumerState<CalendarScreen> {
+class _CalendarPageState extends ConsumerState<_CalendarPage> {
   bool get _hijri => ref.watch(settingsProvider).showHijri(context.language.tag);
 
   /// Gregorian is the default; the Hijri month grid is a separate view the
@@ -47,6 +47,9 @@ class _CalendarScreenState extends ConsumerState<CalendarScreen> {
     });
     if (v != CalendarView.month) _scheduleScroll();
   }
+
+  /// `setState` for the extension in `calendar_body.dart`.
+  void _update(VoidCallback fn) => setState(fn);
 
   void _scheduleScroll() => setState(() => _scrollRequest++);
 
@@ -145,225 +148,72 @@ class _CalendarScreenState extends ConsumerState<CalendarScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final l10n = context.l10n;
     final range = _showHijri && _view == CalendarView.month
         ? HijriMonth.range(_anchor)
         : CalendarMath.rangeFor(_view, _anchor);
     final occ = ref.watch(occurrencesProvider(range));
     final tasks = ref.watch(tasksDueProvider(range));
     final milestones = ref.watch(milestonesDueProvider(range)).value ?? const [];
+    final atToday =
+        CalendarMath.sameDay(_selected, _now) &&
+        CalendarMath.sameDay(_anchor, CalendarMath.day(_now));
 
-    return ModuleScaffold(
-      title: l10n.calendarTitle,
-      hue: ModuleHue.calendar,
-      frostedBar: true,
-      actions: [
-        // Replaces the floating +, which crowded the bottom of the screen.
-        IconButton(
-          key: const Key('calendarNewEvent'),
-          tooltip: l10n.eventNew,
-          icon: const Icon(Icons.add_rounded),
-          onPressed: () => _newEvent(_defaultStart()),
-        ),
-        TextButton(
-          // Disabled while today is already shown, so the tap is never silently ignored.
-          onPressed:
-              CalendarMath.sameDay(_selected, _now) &&
-                  CalendarMath.sameDay(_anchor, CalendarMath.day(_now))
-              ? null
-              : _today,
-          child: Text(l10n.calendarToday),
-        ),
-      ],
-      slivers: [
-        SliverToBoxAdapter(child: _toolbar(context)),
-        SliverToBoxAdapter(
-          child: AsyncValueView<List<EventOccurrence>>(
-            value: occ,
-            onRetry: () => ref.invalidate(occurrencesProvider(range)),
-            data: (events) => AsyncValueView<List<TaskRow>>(
-              value: tasks,
-              onRetry: () => ref.invalidate(tasksDueProvider(range)),
-              data: (dueTasks) => _body(context, events, dueTasks, milestones),
-            ),
+    return DeepFocusTealScope(
+      child: Scaffold(
+        backgroundColor: CalendarColors.backdropTop,
+        body: DecoratedBox(
+          decoration: const BoxDecoration(gradient: CalendarColors.backdrop),
+          // The header stays put (title, + / Today, view tabs) while the body scrolls,
+          // so the controls remain reachable after the day / week grid scrolls to now.
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              CalendarHeader(
+                title: context.l10n.calendarTitle,
+                view: _view,
+                onView: _setView,
+                onNew: () => _newEvent(_defaultStart()),
+                // Dimmed while today is already shown, so a tap is never silently ignored.
+                onToday: atToday ? null : _today,
+                onBack: Navigator.of(context).canPop() ? () => Navigator.of(context).pop() : null,
+              ),
+              Expanded(
+                child: CustomScrollView(
+                  slivers: [
+                    SliverToBoxAdapter(
+                      child: AsyncValueView<List<EventOccurrence>>(
+                        value: occ,
+                        onRetry: () => ref.invalidate(occurrencesProvider(range)),
+                        data: (events) => AsyncValueView<List<TaskRow>>(
+                          value: tasks,
+                          onRetry: () => ref.invalidate(tasksDueProvider(range)),
+                          data: (dueTasks) => _body(context, events, dueTasks, milestones),
+                        ),
+                      ),
+                    ),
+                    // Clearance for the floating navigation bar.
+                    SliverToBoxAdapter(
+                      child: SizedBox(height: 176 + MediaQuery.viewPaddingOf(context).bottom),
+                    ),
+                  ],
+                ),
+              ),
+            ],
           ),
         ),
-      ],
+      ),
     );
   }
 
-  Widget _toolbar(BuildContext context) => _CalendarToolbar(
-    view: _view,
+  /// `<` Title `>` row shared by every view; the Hijri switch applies to the month.
+  Widget _nav(BuildContext context) => CalendarNavRow(
     title: _title(context),
+    onStep: _step,
     switchLabel: _hijri && _view == CalendarView.month
         ? (_showHijri
               ? context.fmt.monthYear(_anchor)
               : HijriMonth.title(context.l10n, DateTime(_anchor.year, _anchor.month, 15)))
         : null,
-    onView: _setView,
-    onStep: _step,
     onSwitch: _toggleHijri,
   );
-
-  List<(MilestoneRow, ProjectRow)> _milestonesOn(
-    List<(MilestoneRow, ProjectRow)> all,
-    DateTime day,
-  ) => [
-    for (final e in all)
-      if (e.$1.dueAt != null && CalendarMath.sameDay(e.$1.dueAt!.toLocal(), day)) e,
-  ];
-
-  void _openProject(String id) => context.push(Routes.project(id));
-
-  Widget _body(
-    BuildContext context,
-    List<EventOccurrence> events,
-    List<TaskRow> tasks,
-    List<(MilestoneRow, ProjectRow)> milestones,
-  ) {
-    final conflicts = conflictingOccurrences(events);
-    switch (_view) {
-      case CalendarView.month:
-        final dayEvents = itemsOnDay(events, _selected, start: (o) => o.start, end: (o) => o.end);
-        final dayTasks = [
-          for (final t in tasks)
-            if (t.dueAt != null && CalendarMath.sameDay(t.dueAt!.toLocal(), _selected)) t,
-        ];
-        return Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            MonthGrid(
-              month: _anchor,
-              selected: _selected,
-              today: _now,
-              occurrences: events,
-              tasks: tasks,
-              onSelect: (d) => setState(() => _selected = d),
-              hijri: _showHijri,
-              days: _showHijri ? HijriMonth.gridDays(_anchor) : null,
-              inMonth: _showHijri ? (d) => HijriMonth.inMonth(_anchor, d) : null,
-            ),
-            SectionHeader(title: _dayTitle(_selected)),
-            DayAgenda(
-              events: dayEvents,
-              tasks: dayTasks,
-              milestones: _milestonesOn(milestones, _selected),
-              onOpenProject: _openProject,
-              conflicts: conflicts,
-              onOpenEvent: _openEvent,
-              onOpenTask: _openTask,
-              onScheduleTask: _scheduleTask,
-              onNewEvent: () => _newEvent(_defaultStart()),
-            ),
-          ],
-        );
-      case CalendarView.agenda:
-        return _agenda(context, events, tasks, conflicts, milestones);
-      case CalendarView.week:
-      case CalendarView.day:
-        final days = _view == CalendarView.week
-            ? CalendarMath.weekDays(_anchor)
-            : [CalendarMath.day(_anchor)];
-        final dayConflict =
-            _view == CalendarView.day &&
-            events.any((o) => conflicts.contains(o) && CalendarMath.sameDay(o.start, _anchor));
-        final hasRecurring = events.any((o) => EventStyle.isRecurring(o.event));
-        return Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Padding(
-              padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.sm),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    context.l10n.calendarDragHint,
-                    style: context.text.bodySmall?.copyWith(color: context.lux.ink3),
-                  ),
-                  if (hasRecurring)
-                    Text(
-                      context.l10n.calendarDragHintSeries,
-                      style: context.text.bodySmall?.copyWith(color: context.lux.ink3),
-                    ),
-                ],
-              ),
-            ),
-            if (dayConflict) const ConflictBanner(),
-            Padding(
-              padding: const EdgeInsetsDirectional.only(end: Space.xs),
-              child: TimeGrid(
-                days: days,
-                occurrences: events,
-                tasks: tasks,
-                conflicts: conflicts,
-                now: _now,
-                scrollRequest: _scrollRequest,
-                onOpenEvent: _openEvent,
-                onOpenTask: _openTask,
-                onCreateAt: _newEvent,
-                onMove: _move,
-                onDayTap: (d) {
-                  setState(() {
-                    _selected = d;
-                    _anchor = d;
-                    _view = CalendarView.day;
-                  });
-                  _scheduleScroll();
-                },
-              ),
-            ),
-          ],
-        );
-    }
-  }
-
-  /// Upcoming events and due tasks for the next [kAgendaDays] days, grouped by
-  /// day. Days with nothing scheduled are skipped.
-  Widget _agenda(
-    BuildContext context,
-    List<EventOccurrence> events,
-    List<TaskRow> tasks,
-    Set<EventOccurrence> conflicts,
-    List<(MilestoneRow, ProjectRow)> milestones,
-  ) {
-    final sections = <Widget>[];
-    for (var i = 0; i < kAgendaDays; i++) {
-      final d = CalendarMath.addDays(_anchor, i);
-      final dayEvents = itemsOnDay(events, d, start: (o) => o.start, end: (o) => o.end);
-      final dayTasks = [
-        for (final t in tasks)
-          if (t.dueAt != null && CalendarMath.sameDay(t.dueAt!.toLocal(), d)) t,
-      ];
-      final dayMilestones = _milestonesOn(milestones, d);
-      if (dayEvents.isEmpty && dayTasks.isEmpty && dayMilestones.isEmpty) continue;
-      sections
-        ..add(SectionHeader(title: _dayTitle(d)))
-        ..add(
-          DayAgenda(
-            events: dayEvents,
-            tasks: dayTasks,
-            milestones: dayMilestones,
-            onOpenProject: _openProject,
-            conflicts: conflicts,
-            onOpenEvent: _openEvent,
-            onOpenTask: _openTask,
-            onScheduleTask: _scheduleTask,
-            onNewEvent: () => _newEvent(CalendarMath.atMinute(d, 9 * 60)),
-          ),
-        );
-    }
-    if (sections.isEmpty) {
-      // Same empty state as a free day, with a create action.
-      return DayAgenda(
-        events: const [],
-        tasks: const [],
-        conflicts: conflicts,
-        onOpenEvent: _openEvent,
-        onOpenTask: _openTask,
-        onScheduleTask: _scheduleTask,
-        onNewEvent: () => _newEvent(_defaultStart()),
-      );
-    }
-    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: sections);
-  }
 }

@@ -57,6 +57,7 @@ class DayAgenda extends StatelessWidget {
     required this.onNewEvent,
     this.milestones = const [],
     this.onOpenProject,
+    this.padding = const EdgeInsets.symmetric(horizontal: Space.page),
   });
 
   final List<EventOccurrence> events;
@@ -71,12 +72,15 @@ class DayAgenda extends StatelessWidget {
   final ValueChanged<TaskRow> onScheduleTask;
   final VoidCallback onNewEvent;
 
+  /// Outer padding; zero when the agenda sits inside a card.
+  final EdgeInsetsGeometry padding;
+
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     if (events.isEmpty && tasks.isEmpty && milestones.isEmpty) {
       return Padding(
-        padding: const EdgeInsets.symmetric(horizontal: Space.page),
+        padding: padding,
         child: EmptyState(
           compact: true,
           icon: Icons.event_available_rounded,
@@ -94,7 +98,7 @@ class DayAgenda extends StatelessWidget {
         return a.start.compareTo(b.start);
       });
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: Space.page),
+      padding: padding,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
