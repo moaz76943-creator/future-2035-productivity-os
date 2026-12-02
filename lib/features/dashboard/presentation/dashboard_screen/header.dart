@@ -1,7 +1,7 @@
 part of '../dashboard_screen.dart';
 
 
-import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../../core/design_system/components/luminous_glass_card.dart';
 class _Header extends ConsumerWidget {
   const _Header();
 

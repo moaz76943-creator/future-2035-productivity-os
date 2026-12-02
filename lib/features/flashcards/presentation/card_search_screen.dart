@@ -18,7 +18,7 @@ import '../domain/study.dart';
 import '../domain/world_languages.dart';
 import 'widgets/card_form_sheet.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 const _hue = ModuleHue.flashcards;
 
 enum _State { all, newCards, due, hard, favorites, suspended }

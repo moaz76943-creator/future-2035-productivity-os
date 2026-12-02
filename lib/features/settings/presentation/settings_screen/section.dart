@@ -1,7 +1,7 @@
 part of '../settings_screen.dart';
 
 
-import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../../core/design_system/components/luminous_glass_card.dart';
 class _Section extends StatelessWidget {
   const _Section({required this.title, required this.children});
   final String title;

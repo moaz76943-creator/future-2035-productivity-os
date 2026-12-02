@@ -1,7 +1,7 @@
 part of '../focus_screen.dart';
 
 
-import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../../core/design_system/components/luminous_glass_card.dart';
 class _LinkedTask extends ConsumerWidget {
   const _LinkedTask({
     required this.taskId,

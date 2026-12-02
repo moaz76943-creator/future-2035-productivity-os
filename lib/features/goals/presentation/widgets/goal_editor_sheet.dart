@@ -14,7 +14,7 @@ import '../../application/goals_providers.dart';
 import '../../data/goals_repository.dart';
 import 'goal_visuals.dart';
 
-import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../../core/design_system/components/luminous_glass_card.dart';
 /// Opens the goal editor. Creates a goal when [goal] is null, otherwise
 /// edits it. Returns the goal id on save.
 Future<String?> showGoalEditor(BuildContext context, {GoalRow? goal}) =>

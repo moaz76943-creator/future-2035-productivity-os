@@ -6,7 +6,7 @@ import '../../../app/localization/app_locales.dart';
 import '../../../core/design_system/tokens.dart';
 import '../application/settings_providers.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 /// The most likely languages as chips, each written in its own language: the
 /// phone's languages first, then the most used ones. Used on the very first
 /// screen so nobody has to hunt; the full searchable list follows in the

@@ -1,7 +1,7 @@
 part of '../review_screen.dart';
 
 
-import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../../core/design_system/components/luminous_glass_card.dart';
 extension _ReviewViews on _ReviewScreenState {
   Widget _body(BuildContext context) {
     final l10n = context.l10n;

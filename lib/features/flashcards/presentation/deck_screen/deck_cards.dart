@@ -1,7 +1,7 @@
 part of '../deck_screen.dart';
 
 
-import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../../core/design_system/components/luminous_glass_card.dart';
 extension _DeckCards on _DeckScreenState {
   List<Widget> _cardSlivers(DeckRow deck) {
     final l10n = context.l10n;

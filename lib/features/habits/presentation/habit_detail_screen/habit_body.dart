@@ -1,7 +1,7 @@
 part of '../habit_detail_screen.dart';
 
 
-import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../../core/design_system/components/luminous_glass_card.dart';
 class _HabitBody extends ConsumerWidget {
   const _HabitBody({required this.habit, required this.counts, required this.pauses});
   final HabitRow habit;

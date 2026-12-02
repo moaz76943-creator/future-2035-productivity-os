@@ -1,7 +1,7 @@
 part of '../assistant_tools.dart';
 
 
-import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../../core/design_system/components/luminous_glass_card.dart';
 // ---------------------------------------------------------------------------
 // Plan my day
 

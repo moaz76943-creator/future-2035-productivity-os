@@ -1,7 +1,7 @@
 part of '../deck_screen.dart';
 
 
-import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../../core/design_system/components/luminous_glass_card.dart';
 class _DeckHeader extends ConsumerWidget {
   const _DeckHeader({required this.deck});
   final DeckRow deck;

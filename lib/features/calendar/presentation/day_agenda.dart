@@ -11,7 +11,7 @@ import '../../../core/design_system/tokens.dart';
 import '../data/events_repository.dart';
 import 'event_style.dart';
 
-import '../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 /// Warning shown when a day contains overlapping timed events.
 class ConflictBanner extends StatelessWidget {
   const ConflictBanner({super.key});

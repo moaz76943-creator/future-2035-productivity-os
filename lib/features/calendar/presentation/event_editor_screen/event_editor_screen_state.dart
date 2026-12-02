@@ -1,7 +1,7 @@
 part of '../event_editor_screen.dart';
 
 
-import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../../core/design_system/components/luminous_glass_card.dart';
 class _EventEditorScreenState extends ConsumerState<EventEditorScreen> {
   /// setState for the extension parts (keeps setState protected).
   void _update(VoidCallback fn) => setState(fn);
