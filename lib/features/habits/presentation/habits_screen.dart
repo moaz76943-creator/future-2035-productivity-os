@@ -67,8 +67,6 @@ class HabitsScreen extends ConsumerWidget {
                   hue: ModuleHue.habits,
                   title: l10n.habitsEmptyTitle,
                   message: l10n.habitsEmptyMessage,
-                  actionLabel: l10n.habitNew,
-                  onAction: create,
                 ),
               );
             }
