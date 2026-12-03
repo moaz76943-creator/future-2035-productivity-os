@@ -58,7 +58,8 @@ extension _ReviewActions on _ReviewScreenState {
     _options = _mode == StudyMode.choice
         ? StudyRules.choices(_answer(card), _reversed(card) ? _poolFronts : _pool, _random)
         : null;
-    final auto = _mode == StudyMode.listening || ref.read(settingsProvider).flashAutoSpeak;
+    final auto =
+        _mode == StudyMode.listening || _travel || ref.read(settingsProvider).flashAutoSpeak;
     if (auto) unawaited(_speak(card, question: true));
   }
 
@@ -90,7 +91,9 @@ extension _ReviewActions on _ReviewScreenState {
 
   /// Answer revealed: read it aloud when auto-reading is on.
   void _answerShown(CardRow card) {
-    if (ref.read(settingsProvider).flashAutoSpeak) unawaited(_speak(card, question: false));
+    if (_travel || ref.read(settingsProvider).flashAutoSpeak) {
+      unawaited(_speak(card, question: false));
+    }
   }
 
   /// Speech language of a side: the deck setting, else the app language.

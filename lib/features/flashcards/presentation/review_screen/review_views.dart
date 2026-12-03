@@ -75,7 +75,9 @@ extension _ReviewViews on _ReviewScreenState {
                       100,
                 ),
               ),
-              child: _FlipCard(
+              child: Opacity(
+                opacity: _calm ? 0.88 : 1,
+                child: _FlipCard(
                 key: ValueKey('card-$_index'),
                 front: question,
                 back: _answer(card),
@@ -105,6 +107,7 @@ extension _ReviewViews on _ReviewScreenState {
                         _update(() => _flipped = !_flipped);
                         if (_flipped) _answerShown(card);
                       },
+                ),
               ),
             ),
           ),

@@ -25,6 +25,11 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
   final List<CardRow> _mistakes = [];
   final _againScheduler = const SessionAgainScheduler();
 
+  /// Session-only comfort options from the app bar menu: softer contrast for
+  /// long sessions, and reading every card aloud while travelling.
+  bool _calm = false;
+  bool _travel = false;
+
   late final StudyMode _mode =
       widget.mode ??
       studyModeFromName(ref.read(settingsProvider).flashStudyMode) ??
@@ -107,6 +112,11 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
                   switch (v) {
                     case 'edit':
                       _edit(card);
+                    case 'calm':
+                      _update(() => _calm = !_calm);
+                    case 'travel':
+                      _update(() => _travel = !_travel);
+                      if (_travel) unawaited(_speak(card, question: !_flipped));
                     case 'speech':
                       final deck = ref.read(deckProvider(widget.deckId)).value;
                       if (deck != null) unawaited(showSpeechSheet(context, deck));
@@ -122,6 +132,19 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
                     child: Text(l10n.speechTitle),
                   ),
                   PopupMenuItem(value: 'suspend', child: Text(l10n.flashcardsSuspend)),
+                  const PopupMenuDivider(),
+                  CheckedPopupMenuItem(
+                    key: const Key('reviewCalmOption'),
+                    value: 'calm',
+                    checked: _calm,
+                    child: Text(l10n.reviewCalmVisuals),
+                  ),
+                  CheckedPopupMenuItem(
+                    key: const Key('reviewTravelOption'),
+                    value: 'travel',
+                    checked: _travel,
+                    child: Text(l10n.reviewTravelMode),
+                  ),
                 ],
               ),
             ],
@@ -129,7 +152,7 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
         ),
         body: AuroraBackground(
           hue: _hue,
-          intensity: 0.5,
+          intensity: _calm ? 0.2 : 0.5,
           child: SafeArea(child: _body(context)),
         ),
       ),
