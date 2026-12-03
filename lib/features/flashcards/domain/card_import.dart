@@ -188,16 +188,13 @@ abstract final class CardImportParser {
         continue;
       }
       if (cards.length >= maxCards) break;
+      final extrasMap = <CardField, String>{};
+      for (final f in CardField.values) {
+        final v = cell(f.name);
+        if (v.isNotEmpty) extrasMap[f] = v;
+      }
       cards.add(
-        ImportedCard(
-          front,
-          back,
-          tags: cell('tags'),
-          extras: CardExtras({
-            for (final f in CardField.values)
-              if (cell(f.name).isNotEmpty) f: cell(f.name),
-          }),
-        ),
+        ImportedCard(front, back, tags: cell('tags'), extras: CardExtras(extrasMap)),
       );
     }
     return ParsedImport(cards, invalid);
