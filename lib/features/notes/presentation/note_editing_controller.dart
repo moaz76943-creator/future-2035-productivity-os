@@ -22,10 +22,10 @@ class NoteEditingController extends TextEditingController {
   static final _bullet = RegExp(r'^(\s*)([-*+])(\s+)');
   static final _quote = RegExp(r'^(\s{0,3})(>)(\s?)');
   static final _inline = RegExp(
-    r'(\*\*)(.+?)(\*\*)'
-    r'|(__)(.+?)(__)'
+    r'(\*\*)(.*?)(\*\*)'
+    r'|(__)(.*?)(__)'
     r'|(?<![\p{L}\p{N}_*])([_*])(?![\s_*])(.+?)(?<!\s)([_*])(?![\p{L}\p{N}_*])'
-    r'|(\[\[)([^\[\]]{1,200})(\]\])'
+    r'|(\[\[)([^\[\]]{0,200})(\]\])'
     r'|(`)([^`\n]+)(`)',
     unicode: true,
   );
