@@ -2,3 +2,4 @@
 - 06:52 review dropped by gates: not allowed for agents: lib/features/sounds/presentation/widgets/player_bar.dart
 - 08:26 tests dropped by gates: not allowed for agents: lib/features/sounds/presentation/widgets/player_bar.dart
 - 09:27 tests dropped by gates: not allowed for agents: lib/features/sounds/presentation/widgets/player_bar.dart
+- 10:24 tests dropped by gates: not allowed for agents: lib/features/sounds/presentation/widgets/player_bar.dart
