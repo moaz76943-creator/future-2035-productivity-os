@@ -59,7 +59,12 @@ class _EngagementCardState extends ConsumerState<EngagementCard> {
   Future<void> _share() async {
     final minutes = widget.focusMinutes;
     if (minutes != null) {
-      await shareAchievement(context, minutes);
+      await shareWithCard(
+        context,
+        text: achievementShareText(context.l10n, minutes),
+        value: context.fmt.minutes(minutes < 1 ? 1 : minutes),
+        accent: ModuleHue.focus.a,
+      );
     } else {
       await shareApp(context);
     }

@@ -5,10 +5,11 @@ import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/luminous_glass_card.dart';
 import '../../../core/design_system/tokens.dart';
-import '../../../shared/share_text.dart';
 import '../../../l10n/gen/app_localizations.dart';
+import '../../../shared/share_text.dart';
 import '../application/engagement_providers.dart';
 import '../domain/milestones.dart';
+import 'engagement_share.dart';
 
 String milestoneTitle(AppLocalizations l10n, Milestone m) => switch (m.kind) {
   MilestoneKind.streak => l10n.engageStreakTitle(m.value),
@@ -59,7 +60,14 @@ class MilestoneCard extends ConsumerWidget {
               key: const Key('milestoneShare'),
               tooltip: l10n.actionShare,
               onPressed: () async {
-                await shareText(context, milestoneShareText(l10n, m));
+                await shareWithCard(
+                  context,
+                  text: milestoneShareText(l10n, m),
+                  value: m.kind == MilestoneKind.streak
+                      ? l10n.studyStreakDays(m.value)
+                      : milestoneTitle(l10n, m),
+                  accent: hue.a,
+                );
                 await close();
               },
               icon: const Icon(Icons.share_outlined),

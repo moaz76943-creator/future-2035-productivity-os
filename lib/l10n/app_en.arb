@@ -7057,5 +7057,14 @@
   "engageInviteStudy": "Invite a friend to study with you",
   "@engageInviteStudy": {
     "description": "Button on the statistics screen: share a study challenge invitation"
+  },
+  "engageShareWeekly": "This week I focused {time} on Deep Focus 📚✨\nBuild your focus habit free:",
+  "@engageShareWeekly": {
+    "description": "Share message for the weekly focus recap; {time} is the formatted focus time (for example 5 h 20 min); the store link follows",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
   }
 }

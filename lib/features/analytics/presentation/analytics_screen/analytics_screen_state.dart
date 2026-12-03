@@ -72,6 +72,13 @@ class _Body extends ConsumerWidget {
     final fmt = context.fmt;
     final now = ref.watch(clockProvider).now();
     final rate = s.completionRate;
+    final recap = range == AnalyticsRange.week
+        ? WeeklyRecap.from(
+            focusSeconds: s.measuredFocusSeconds,
+            dailyMinutes: s.focusByDay.map((d) => d.value),
+            projects: s.focusByProject.map((p) => (name: p.name, seconds: p.seconds)),
+          )
+        : null;
     final tiles = <Widget>[
       StatTile(
         icon: Icons.bolt_rounded,
@@ -131,6 +138,11 @@ class _Body extends ConsumerWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        if (recap != null)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.sm),
+            child: WeeklyRecapCard(recap: recap),
+          ),
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: Space.page),
           child: _TwoColumn(children: tiles),
