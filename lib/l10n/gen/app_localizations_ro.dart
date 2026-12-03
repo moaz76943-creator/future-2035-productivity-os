@@ -5303,4 +5303,13 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Ora rezumatului';
+
+  @override
+  String get reviewTrickyWord => 'Cuvânt dificil';
+
+  @override
+  String get reviewCalmVisuals => 'Confort vizual';
+
+  @override
+  String get reviewTravelMode => 'Mod călătorie';
 }

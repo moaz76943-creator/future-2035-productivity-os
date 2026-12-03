@@ -5316,4 +5316,13 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Godzina podsumowania';
+
+  @override
+  String get reviewTrickyWord => 'Trudne słowo';
+
+  @override
+  String get reviewCalmVisuals => 'Komfort dla oczu';
+
+  @override
+  String get reviewTravelMode => 'Tryb podróży';
 }

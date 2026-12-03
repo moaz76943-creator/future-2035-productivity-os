@@ -5210,4 +5210,13 @@ class AppLocalizationsMr extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'सारांशाची वेळ';
+
+  @override
+  String get reviewTrickyWord => 'कठीण शब्द';
+
+  @override
+  String get reviewCalmVisuals => 'डोळ्यांना आराम';
+
+  @override
+  String get reviewTravelMode => 'प्रवास मोड';
 }

@@ -5223,4 +5223,13 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'సారాంశ సమయం';
+
+  @override
+  String get reviewTrickyWord => 'కఠినమైన పదం';
+
+  @override
+  String get reviewCalmVisuals => 'కళ్లకు సౌకర్యం';
+
+  @override
+  String get reviewTravelMode => 'ప్రయాణ మోడ్';
 }

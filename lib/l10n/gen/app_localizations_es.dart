@@ -5226,6 +5226,15 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Hora del resumen';
+
+  @override
+  String get reviewTrickyWord => 'Palabra difícil';
+
+  @override
+  String get reviewCalmVisuals => 'Comodidad visual';
+
+  @override
+  String get reviewTravelMode => 'Modo viaje';
 }
 
 /// The translations for Spanish Castilian, as used in Latin America and the Caribbean (`es_419`).

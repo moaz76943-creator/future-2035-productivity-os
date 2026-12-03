@@ -5236,4 +5236,13 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Uhrzeit der Übersicht';
+
+  @override
+  String get reviewTrickyWord => 'Schwieriges Wort';
+
+  @override
+  String get reviewCalmVisuals => 'Augenschonung';
+
+  @override
+  String get reviewTravelMode => 'Reisemodus';
 }

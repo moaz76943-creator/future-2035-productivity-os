@@ -5209,4 +5209,13 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'خلاصے کا وقت';
+
+  @override
+  String get reviewTrickyWord => 'مشکل لفظ';
+
+  @override
+  String get reviewCalmVisuals => 'آنکھوں کا آرام';
+
+  @override
+  String get reviewTravelMode => 'سفری موڈ';
 }

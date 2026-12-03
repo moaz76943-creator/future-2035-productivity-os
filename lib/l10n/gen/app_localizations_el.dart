@@ -5249,4 +5249,13 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Ώρα σύνοψης';
+
+  @override
+  String get reviewTrickyWord => 'Δύσκολη λέξη';
+
+  @override
+  String get reviewCalmVisuals => 'Άνεση ματιών';
+
+  @override
+  String get reviewTravelMode => 'Λειτουργία ταξιδιού';
 }

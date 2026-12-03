@@ -4983,4 +4983,13 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'まとめの時刻';
+
+  @override
+  String get reviewTrickyWord => '苦手な単語';
+
+  @override
+  String get reviewCalmVisuals => '目に優しい表示';
+
+  @override
+  String get reviewTravelMode => '移動モード';
 }

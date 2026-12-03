@@ -5221,4 +5221,13 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Opsommingstyd';
+
+  @override
+  String get reviewTrickyWord => 'Moeilike woord';
+
+  @override
+  String get reviewCalmVisuals => 'Visuele gemak';
+
+  @override
+  String get reviewTravelMode => 'Reismodus';
 }

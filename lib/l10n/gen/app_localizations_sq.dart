@@ -5226,4 +5226,13 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Ora e përmbledhjes';
+
+  @override
+  String get reviewTrickyWord => 'Fjalë e vështirë';
+
+  @override
+  String get reviewCalmVisuals => 'Rehati për sytë';
+
+  @override
+  String get reviewTravelMode => 'Modaliteti udhëtim';
 }

@@ -5112,4 +5112,13 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'সারসংক্ষেপের সময়';
+
+  @override
+  String get reviewTrickyWord => 'কঠিন শব্দ';
+
+  @override
+  String get reviewCalmVisuals => 'চোখের আরাম';
+
+  @override
+  String get reviewTravelMode => 'ভ্রমণ মোড';
 }

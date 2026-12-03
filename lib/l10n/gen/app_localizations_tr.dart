@@ -5211,4 +5211,13 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Özet saati';
+
+  @override
+  String get reviewTrickyWord => 'Zor kelime';
+
+  @override
+  String get reviewCalmVisuals => 'Göz konforu';
+
+  @override
+  String get reviewTravelMode => 'Seyahat modu';
 }

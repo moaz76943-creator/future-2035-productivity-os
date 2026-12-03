@@ -5219,4 +5219,13 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Tid för sammanfattning';
+
+  @override
+  String get reviewTrickyWord => 'Svårt ord';
+
+  @override
+  String get reviewCalmVisuals => 'Ögonvila';
+
+  @override
+  String get reviewTravelMode => 'Reseläge';
 }

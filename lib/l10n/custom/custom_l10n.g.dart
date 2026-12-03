@@ -3778,6 +3778,15 @@ class _CustomL10n extends AppLocalizations {
   String get settingsMorningBriefTime => _o['settingsMorningBriefTime'] ?? _b.settingsMorningBriefTime;
 
   @override
+  String get reviewTrickyWord => _o['reviewTrickyWord'] ?? _b.reviewTrickyWord;
+
+  @override
+  String get reviewCalmVisuals => _o['reviewCalmVisuals'] ?? _b.reviewCalmVisuals;
+
+  @override
+  String get reviewTravelMode => _o['reviewTravelMode'] ?? _b.reviewTravelMode;
+
+  @override
   String dashFocusOfTarget(String done, String target) => _b.dashFocusOfTarget(done, target);
 
   @override
@@ -5621,6 +5630,9 @@ const customWordKeys = <String>[
   'settingsMorningBrief',
   'settingsMorningBriefHint',
   'settingsMorningBriefTime',
+  'reviewTrickyWord',
+  'reviewCalmVisuals',
+  'reviewTravelMode',
 ];
 
 /// The current app-language text of [key] (one of [customWordKeys]).
@@ -6881,5 +6893,8 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'settingsMorningBrief' => l.settingsMorningBrief,
   'settingsMorningBriefHint' => l.settingsMorningBriefHint,
   'settingsMorningBriefTime' => l.settingsMorningBriefTime,
+  'reviewTrickyWord' => l.reviewTrickyWord,
+  'reviewCalmVisuals' => l.reviewCalmVisuals,
+  'reviewTravelMode' => l.reviewTravelMode,
   _ => '',
 };

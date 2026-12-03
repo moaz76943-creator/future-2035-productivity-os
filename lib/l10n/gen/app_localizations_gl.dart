@@ -5232,4 +5232,13 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Hora do resumo';
+
+  @override
+  String get reviewTrickyWord => 'Palabra difícil';
+
+  @override
+  String get reviewCalmVisuals => 'Confort visual';
+
+  @override
+  String get reviewTravelMode => 'Modo viaxe';
 }

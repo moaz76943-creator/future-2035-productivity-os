@@ -5222,4 +5222,13 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'შეჯამების დრო';
+
+  @override
+  String get reviewTrickyWord => 'რთული სიტყვა';
+
+  @override
+  String get reviewCalmVisuals => 'თვალის კომფორტი';
+
+  @override
+  String get reviewTravelMode => 'მოგზაურობის რეჟიმი';
 }

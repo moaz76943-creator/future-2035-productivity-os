@@ -5293,4 +5293,13 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Čas přehledu';
+
+  @override
+  String get reviewTrickyWord => 'Obtížné slovo';
+
+  @override
+  String get reviewCalmVisuals => 'Pohodlí pro oči';
+
+  @override
+  String get reviewTravelMode => 'Cestovní režim';
 }

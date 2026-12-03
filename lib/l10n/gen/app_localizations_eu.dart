@@ -5252,4 +5252,13 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Laburpenaren ordua';
+
+  @override
+  String get reviewTrickyWord => 'Hitz zaila';
+
+  @override
+  String get reviewCalmVisuals => 'Begi-erosotasuna';
+
+  @override
+  String get reviewTravelMode => 'Bidaia modua';
 }

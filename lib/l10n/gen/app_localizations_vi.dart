@@ -5098,4 +5098,13 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Giờ tóm tắt';
+
+  @override
+  String get reviewTrickyWord => 'Từ khó';
+
+  @override
+  String get reviewCalmVisuals => 'Dễ chịu cho mắt';
+
+  @override
+  String get reviewTravelMode => 'Chế độ di chuyển';
 }

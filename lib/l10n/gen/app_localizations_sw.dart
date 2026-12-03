@@ -5219,4 +5219,13 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Muda wa muhtasari';
+
+  @override
+  String get reviewTrickyWord => 'Neno gumu';
+
+  @override
+  String get reviewCalmVisuals => 'Faraja ya macho';
+
+  @override
+  String get reviewTravelMode => 'Hali ya safari';
 }

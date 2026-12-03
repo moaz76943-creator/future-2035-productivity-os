@@ -5221,4 +5221,13 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Tidspunkt for oversigt';
+
+  @override
+  String get reviewTrickyWord => 'Svært ord';
+
+  @override
+  String get reviewCalmVisuals => 'Øjenkomfort';
+
+  @override
+  String get reviewTravelMode => 'Rejsetilstand';
 }

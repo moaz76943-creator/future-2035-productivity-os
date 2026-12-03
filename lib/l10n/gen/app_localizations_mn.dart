@@ -5227,4 +5227,13 @@ class AppLocalizationsMn extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Тоймын цаг';
+
+  @override
+  String get reviewTrickyWord => 'Хэцүү үг';
+
+  @override
+  String get reviewCalmVisuals => 'Нүдэнд тайвшрал';
+
+  @override
+  String get reviewTravelMode => 'Аяллын горим';
 }

@@ -5237,4 +5237,13 @@ class AppLocalizationsMk extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Време на прегледот';
+
+  @override
+  String get reviewTrickyWord => 'Тешок збор';
+
+  @override
+  String get reviewCalmVisuals => 'Удобност за очите';
+
+  @override
+  String get reviewTravelMode => 'Режим за патување';
 }

@@ -5348,4 +5348,13 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Час зведення';
+
+  @override
+  String get reviewTrickyWord => 'Складне слово';
+
+  @override
+  String get reviewCalmVisuals => 'Комфорт для очей';
+
+  @override
+  String get reviewTravelMode => 'Режим подорожі';
 }

@@ -5237,4 +5237,13 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Oras ng buod';
+
+  @override
+  String get reviewTrickyWord => 'Mahirap na salita';
+
+  @override
+  String get reviewCalmVisuals => 'Ginhawa sa mata';
+
+  @override
+  String get reviewTravelMode => 'Mode sa paglalakbay';
 }

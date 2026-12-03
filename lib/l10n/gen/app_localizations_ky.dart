@@ -5222,4 +5222,13 @@ class AppLocalizationsKy extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Корутунду убактысы';
+
+  @override
+  String get reviewTrickyWord => 'Кыйын сөз';
+
+  @override
+  String get reviewCalmVisuals => 'Көзгө жайлуулук';
+
+  @override
+  String get reviewTravelMode => 'Саякат режими';
 }

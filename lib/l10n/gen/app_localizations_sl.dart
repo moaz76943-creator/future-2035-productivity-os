@@ -5348,4 +5348,13 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Čas povzetka';
+
+  @override
+  String get reviewTrickyWord => 'Težka beseda';
+
+  @override
+  String get reviewCalmVisuals => 'Udobje za oči';
+
+  @override
+  String get reviewTravelMode => 'Način potovanja';
 }

@@ -5137,4 +5137,13 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Waktu ringkasan';
+
+  @override
+  String get reviewTrickyWord => 'Kata sulit';
+
+  @override
+  String get reviewCalmVisuals => 'Kenyamanan mata';
+
+  @override
+  String get reviewTravelMode => 'Mode perjalanan';
 }

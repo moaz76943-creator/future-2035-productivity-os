@@ -5266,4 +5266,13 @@ class AppLocalizationsPa extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'ਸਾਰ ਦਾ ਸਮਾਂ';
+
+  @override
+  String get reviewTrickyWord => 'ਔਖਾ ਸ਼ਬਦ';
+
+  @override
+  String get reviewCalmVisuals => 'ਅੱਖਾਂ ਲਈ ਆਰਾਮ';
+
+  @override
+  String get reviewTravelMode => 'ਸਫ਼ਰ ਮੋਡ';
 }

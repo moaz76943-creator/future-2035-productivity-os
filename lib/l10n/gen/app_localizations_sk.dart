@@ -5296,4 +5296,13 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Čas prehľadu';
+
+  @override
+  String get reviewTrickyWord => 'Ťažké slovo';
+
+  @override
+  String get reviewCalmVisuals => 'Pohodlie pre oči';
+
+  @override
+  String get reviewTravelMode => 'Cestovný režim';
 }

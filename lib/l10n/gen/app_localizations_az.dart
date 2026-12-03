@@ -5220,4 +5220,13 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Xülasə vaxtı';
+
+  @override
+  String get reviewTrickyWord => 'Çətin söz';
+
+  @override
+  String get reviewCalmVisuals => 'Vizual rahatlıq';
+
+  @override
+  String get reviewTravelMode => 'Səyahət rejimi';
 }

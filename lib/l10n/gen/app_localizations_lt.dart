@@ -5301,4 +5301,13 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Suvestinės laikas';
+
+  @override
+  String get reviewTrickyWord => 'Sunkus žodis';
+
+  @override
+  String get reviewCalmVisuals => 'Akims patogumas';
+
+  @override
+  String get reviewTravelMode => 'Kelionės režimas';
 }

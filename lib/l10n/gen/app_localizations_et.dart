@@ -5221,4 +5221,13 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Kokkuvõtte aeg';
+
+  @override
+  String get reviewTrickyWord => 'Raske sõna';
+
+  @override
+  String get reviewCalmVisuals => 'Silmade mugavus';
+
+  @override
+  String get reviewTravelMode => 'Reisirežiim';
 }

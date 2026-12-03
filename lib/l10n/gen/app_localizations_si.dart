@@ -5269,4 +5269,13 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'සාරාංශ වේලාව';
+
+  @override
+  String get reviewTrickyWord => 'අමාරු වචනය';
+
+  @override
+  String get reviewCalmVisuals => 'ඇසට සුවය';
+
+  @override
+  String get reviewTravelMode => 'ගමන් මාදිලිය';
 }

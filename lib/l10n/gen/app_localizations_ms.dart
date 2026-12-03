@@ -5123,4 +5123,13 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Masa ringkasan';
+
+  @override
+  String get reviewTrickyWord => 'Perkataan sukar';
+
+  @override
+  String get reviewCalmVisuals => 'Keselesaan mata';
+
+  @override
+  String get reviewTravelMode => 'Mod perjalanan';
 }

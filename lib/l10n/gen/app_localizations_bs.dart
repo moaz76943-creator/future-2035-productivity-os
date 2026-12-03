@@ -5301,4 +5301,13 @@ class AppLocalizationsBs extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Vrijeme pregleda';
+
+  @override
+  String get reviewTrickyWord => 'Teška riječ';
+
+  @override
+  String get reviewCalmVisuals => 'Vizuelna udobnost';
+
+  @override
+  String get reviewTravelMode => 'Način putovanja';
 }
