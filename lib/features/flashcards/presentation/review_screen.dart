@@ -32,6 +32,7 @@ import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'review_screen/review_screen_state.dart';
 part 'review_screen/flip_card.dart';
+part 'review_screen/memory_hint.dart';
 part 'review_screen/rating_button.dart';
 part 'review_screen/review_actions.dart';
 part 'review_screen/review_views.dart';

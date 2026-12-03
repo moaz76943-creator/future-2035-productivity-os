@@ -94,6 +94,8 @@ extension _ReviewViews on _ReviewScreenState {
                 answerImage: _image(media, question: false, card: card),
                 onPlayQuestionAudio: _audioOf(media, question: true, card: card),
                 onPlayAnswerAudio: _audioOf(media, question: false, card: card),
+                lapses: card.lapses,
+                stability: card.stability,
                 revealed: layout.stepReveal ? _revealed : 1 << 30,
                 onRevealMore: layout.stepReveal ? () => _update(() => _revealed++) : null,
                 // Answer modes flip only by answering.

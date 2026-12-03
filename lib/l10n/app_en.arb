@@ -6973,5 +6973,9 @@
   "settingsMorningBriefTime": "Summary time",
   "@settingsMorningBriefTime": {
     "description": "Settings row: time of the morning summary"
+  },
+  "reviewTrickyWord": "Tricky word",
+  "@reviewTrickyWord": {
+    "description": "Quiet hint on the flipped review card for a word missed 4 or more times"
   }
 }
