@@ -17,6 +17,21 @@ extension _ReviewResumeActions on _ReviewScreenState {
     return saved.resumeAt(scope: widget.scope.name, today: _today, length: queueLength);
   }
 
+  /// Switches between hearing the card first and the normal reading mode,
+  /// keeping the card, the queue and the progress as they are.
+  void _toggleListening() {
+    _update(() {
+      if (_mode == StudyMode.listening) {
+        _mode = _modeBeforeListening ?? StudyMode.classic;
+      } else {
+        _modeBeforeListening = _mode;
+        _mode = StudyMode.listening;
+      }
+      _flipped = false;
+    });
+    _onCardShown();
+  }
+
   /// Fire-and-forget write after every card and every option change.
   void _saveResume() {
     if (widget.cards != null) return;
