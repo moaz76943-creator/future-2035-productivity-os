@@ -5294,4 +5294,13 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Vrijeme pregleda';
+
+  @override
+  String get reviewTrickyWord => 'Teška riječ';
+
+  @override
+  String get reviewCalmVisuals => 'Vizualna udobnost';
+
+  @override
+  String get reviewTravelMode => 'Način putovanja';
 }

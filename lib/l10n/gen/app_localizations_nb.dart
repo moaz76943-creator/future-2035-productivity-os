@@ -5218,4 +5218,13 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Tidspunkt for oversikt';
+
+  @override
+  String get reviewTrickyWord => 'Vanskelig ord';
+
+  @override
+  String get reviewCalmVisuals => 'Øyekomfort';
+
+  @override
+  String get reviewTravelMode => 'Reisemodus';
 }

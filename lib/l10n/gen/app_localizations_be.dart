@@ -5354,4 +5354,13 @@ class AppLocalizationsBe extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Час зводкі';
+
+  @override
+  String get reviewTrickyWord => 'Складанае слова';
+
+  @override
+  String get reviewCalmVisuals => 'Камфорт для вачэй';
+
+  @override
+  String get reviewTravelMode => 'Рэжым падарожжа';
 }

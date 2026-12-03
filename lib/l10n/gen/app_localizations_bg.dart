@@ -5238,4 +5238,13 @@ class AppLocalizationsBg extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Час на обобщението';
+
+  @override
+  String get reviewTrickyWord => 'Трудна дума';
+
+  @override
+  String get reviewCalmVisuals => 'Зрителен комфорт';
+
+  @override
+  String get reviewTravelMode => 'Режим за път';
 }

@@ -4983,4 +4983,13 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => '요약 시간';
+
+  @override
+  String get reviewTrickyWord => '어려운 단어';
+
+  @override
+  String get reviewCalmVisuals => '눈 편안 모드';
+
+  @override
+  String get reviewTravelMode => '이동 모드';
 }

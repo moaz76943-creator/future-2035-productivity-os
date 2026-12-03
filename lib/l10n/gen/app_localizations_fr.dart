@@ -5266,6 +5266,15 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Heure du résumé';
+
+  @override
+  String get reviewTrickyWord => 'Mot difficile';
+
+  @override
+  String get reviewCalmVisuals => 'Confort visuel';
+
+  @override
+  String get reviewTravelMode => 'Mode voyage';
 }
 
 /// The translations for French, as used in Canada (`fr_CA`).

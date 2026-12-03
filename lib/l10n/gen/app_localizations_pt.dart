@@ -5253,6 +5253,15 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Horário do resumo';
+
+  @override
+  String get reviewTrickyWord => 'Palavra difícil';
+
+  @override
+  String get reviewCalmVisuals => 'Conforto visual';
+
+  @override
+  String get reviewTravelMode => 'Modo viagem';
 }
 
 /// The translations for Portuguese, as used in Portugal (`pt_PT`).

@@ -5232,4 +5232,13 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'സംഗ്രഹ സമയം';
+
+  @override
+  String get reviewTrickyWord => 'ബുദ്ധിമുട്ടുള്ള വാക്ക്';
+
+  @override
+  String get reviewCalmVisuals => 'കണ്ണിന് സുഖം';
+
+  @override
+  String get reviewTravelMode => 'യാത്രാ മോഡ്';
 }

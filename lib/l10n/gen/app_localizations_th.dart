@@ -5071,4 +5071,13 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'เวลาสรุป';
+
+  @override
+  String get reviewTrickyWord => 'คำที่ยาก';
+
+  @override
+  String get reviewCalmVisuals => 'ถนอมสายตา';
+
+  @override
+  String get reviewTravelMode => 'โหมดเดินทาง';
 }

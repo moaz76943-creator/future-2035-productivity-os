@@ -5264,4 +5264,13 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'સારાંશનો સમય';
+
+  @override
+  String get reviewTrickyWord => 'મુશ્કેલ શબ્દ';
+
+  @override
+  String get reviewCalmVisuals => 'આંખોને આરામ';
+
+  @override
+  String get reviewTravelMode => 'મુસાફરી મોડ';
 }

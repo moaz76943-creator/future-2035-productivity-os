@@ -5237,4 +5237,13 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Hora del resum';
+
+  @override
+  String get reviewTrickyWord => 'Paraula difícil';
+
+  @override
+  String get reviewCalmVisuals => 'Confort visual';
+
+  @override
+  String get reviewTravelMode => 'Mode viatge';
 }

@@ -4950,6 +4950,15 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => '摘要时间';
+
+  @override
+  String get reviewTrickyWord => '难记的词';
+
+  @override
+  String get reviewCalmVisuals => '护眼模式';
+
+  @override
+  String get reviewTravelMode => '出行模式';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -9911,4 +9920,13 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get settingsMorningBriefTime => '摘要時間';
+
+  @override
+  String get reviewTrickyWord => '難記的詞';
+
+  @override
+  String get reviewCalmVisuals => '護眼模式';
+
+  @override
+  String get reviewTravelMode => '出行模式';
 }

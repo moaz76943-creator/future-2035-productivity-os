@@ -5212,4 +5212,13 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'सारांशको समय';
+
+  @override
+  String get reviewTrickyWord => 'गाह्रो शब्द';
+
+  @override
+  String get reviewCalmVisuals => 'आँखालाई आराम';
+
+  @override
+  String get reviewTravelMode => 'यात्रा मोड';
 }

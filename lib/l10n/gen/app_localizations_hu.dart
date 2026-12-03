@@ -5226,4 +5226,13 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Összefoglaló ideje';
+
+  @override
+  String get reviewTrickyWord => 'Nehéz szó';
+
+  @override
+  String get reviewCalmVisuals => 'Szemkímélő mód';
+
+  @override
+  String get reviewTravelMode => 'Utazó mód';
 }

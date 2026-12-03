@@ -5394,4 +5394,13 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'وقت الملخص';
+
+  @override
+  String get reviewTrickyWord => 'كلمة متعثرة';
+
+  @override
+  String get reviewCalmVisuals => 'الراحة البصرية';
+
+  @override
+  String get reviewTravelMode => 'وضع السفر';
 }

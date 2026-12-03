@@ -5231,4 +5231,13 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Tijd van het overzicht';
+
+  @override
+  String get reviewTrickyWord => 'Lastig woord';
+
+  @override
+  String get reviewCalmVisuals => 'Oogcomfort';
+
+  @override
+  String get reviewTravelMode => 'Reismodus';
 }

@@ -5280,4 +5280,13 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'ಸಾರಾಂಶದ ಸಮಯ';
+
+  @override
+  String get reviewTrickyWord => 'ಕಠಿಣ ಪದ';
+
+  @override
+  String get reviewCalmVisuals => 'ಕಣ್ಣಿಗೆ ಆರಾಮ';
+
+  @override
+  String get reviewTravelMode => 'ಪ್ರಯಾಣ ಮೋಡ್';
 }

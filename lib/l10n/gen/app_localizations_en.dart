@@ -5207,6 +5207,15 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Summary time';
+
+  @override
+  String get reviewTrickyWord => 'Tricky word';
+
+  @override
+  String get reviewCalmVisuals => 'Visual comfort';
+
+  @override
+  String get reviewTravelMode => 'Travel mode';
 }
 
 /// The translations for English, as used in the United Kingdom (`en_GB`).

@@ -5348,4 +5348,13 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Время сводки';
+
+  @override
+  String get reviewTrickyWord => 'Трудное слово';
+
+  @override
+  String get reviewCalmVisuals => 'Комфорт для глаз';
+
+  @override
+  String get reviewTravelMode => 'Режим в дороге';
 }

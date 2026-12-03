@@ -5279,4 +5279,13 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Kopsavilkuma laiks';
+
+  @override
+  String get reviewTrickyWord => 'Grūts vārds';
+
+  @override
+  String get reviewCalmVisuals => 'Acu komforts';
+
+  @override
+  String get reviewTravelMode => 'Ceļojuma režīms';
 }

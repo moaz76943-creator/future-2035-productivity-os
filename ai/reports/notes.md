@@ -1,1 +1,2 @@
 - 12-03 02:32 task lib/features/sounds/presentation/widgets/player_bar.dart: applied (critic nvidia/moonshotai/kimi-k3.1-pro: The change ; In _MixerSheet, `if (mix.isEmpty)` shows `l10n.soundsHint` even when `mix.playing` is true (e.g., when only the user's own audio file is playing and `mix.volume
+- 12-03 08:24 task lib/features/tasks/presentation/tasks_screen.dart: patch did not apply: error: patch failed: lib/features/tasks; _QuickAdd is a simple bar; reference design asks for a rounded prominent "add task" bar at the top.

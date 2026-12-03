@@ -5253,4 +5253,13 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'சுருக்க நேரம்';
+
+  @override
+  String get reviewTrickyWord => 'கடினமான சொல்';
+
+  @override
+  String get reviewCalmVisuals => 'கண்ணுக்கு இதம்';
+
+  @override
+  String get reviewTravelMode => 'பயண முறை';
 }

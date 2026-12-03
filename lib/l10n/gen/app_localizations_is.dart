@@ -5233,4 +5233,13 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Tími yfirlits';
+
+  @override
+  String get reviewTrickyWord => 'Erfitt orð';
+
+  @override
+  String get reviewCalmVisuals => 'Sjónræn þægindi';
+
+  @override
+  String get reviewTravelMode => 'Ferðastilling';
 }

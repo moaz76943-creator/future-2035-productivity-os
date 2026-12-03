@@ -5237,4 +5237,13 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Yhteenvedon aika';
+
+  @override
+  String get reviewTrickyWord => 'Hankala sana';
+
+  @override
+  String get reviewCalmVisuals => 'Silmille mukava';
+
+  @override
+  String get reviewTravelMode => 'Matkustustila';
 }

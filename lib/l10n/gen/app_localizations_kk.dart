@@ -5220,4 +5220,13 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Қорытынды уақыты';
+
+  @override
+  String get reviewTrickyWord => 'Қиын сөз';
+
+  @override
+  String get reviewCalmVisuals => 'Көзге жайлылық';
+
+  @override
+  String get reviewTravelMode => 'Саяхат режимі';
 }

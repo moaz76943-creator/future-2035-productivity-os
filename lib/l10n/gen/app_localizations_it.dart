@@ -5239,4 +5239,13 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Ora del riepilogo';
+
+  @override
+  String get reviewTrickyWord => 'Parola difficile';
+
+  @override
+  String get reviewCalmVisuals => 'Comfort visivo';
+
+  @override
+  String get reviewTravelMode => 'Modalità viaggio';
 }

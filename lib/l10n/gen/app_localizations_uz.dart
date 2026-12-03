@@ -5226,4 +5226,13 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Xulosa vaqti';
+
+  @override
+  String get reviewTrickyWord => 'Qiyin so‘z';
+
+  @override
+  String get reviewCalmVisuals => 'Ko‘z qulayligi';
+
+  @override
+  String get reviewTravelMode => 'Sayohat rejimi';
 }

@@ -8934,6 +8934,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Summary time'**
   String get settingsMorningBriefTime;
+
+  /// Quiet hint on the flipped review card for a word missed 4 or more times
+  ///
+  /// In en, this message translates to:
+  /// **'Tricky word'**
+  String get reviewTrickyWord;
+
+  /// Review screen menu: softer contrast and colours for long sessions
+  ///
+  /// In en, this message translates to:
+  /// **'Visual comfort'**
+  String get reviewCalmVisuals;
+
+  /// Review screen menu: reads cards aloud for hands-free study while travelling
+  ///
+  /// In en, this message translates to:
+  /// **'Travel mode'**
+  String get reviewTravelMode;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

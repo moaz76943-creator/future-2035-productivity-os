@@ -5242,4 +5242,13 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'زمان خلاصه';
+
+  @override
+  String get reviewTrickyWord => 'واژهٔ دشوار';
+
+  @override
+  String get reviewCalmVisuals => 'آسایش چشم';
+
+  @override
+  String get reviewTravelMode => 'حالت سفر';
 }

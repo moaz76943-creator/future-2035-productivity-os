@@ -5232,4 +5232,13 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get settingsMorningBriefTime => 'Ամփոփման ժամը';
+
+  @override
+  String get reviewTrickyWord => 'Դժվար բառ';
+
+  @override
+  String get reviewCalmVisuals => 'Աչքի հարմարավետություն';
+
+  @override
+  String get reviewTravelMode => 'Ուղևորության ռեժիմ';
 }
