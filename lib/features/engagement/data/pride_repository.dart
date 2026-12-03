@@ -1,6 +1,6 @@
-import 'package:drift/drift.dart';
+import 'package:drift/drift.dart' hide Milestones;
 
-import '../../../core/database/app_database.dart';
+import '../../../core/database/app_database.dart' hide Milestones;
 import '../domain/milestones.dart';
 
 /// Remembers which milestones were already shown (own key; the rate/share
