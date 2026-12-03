@@ -35,8 +35,10 @@ extension _ReviewActions on _ReviewScreenState {
       }
       List<CardRow> all = const [];
       if (_mode == StudyMode.choice) all = await repo.watchCards(widget.deckId).first;
+      final start = await _restoreResume(q.length);
       if (!mounted) return;
       _update(() {
+        _index = start;
         _queue = q;
         _pool = [for (final c in all) c.back];
         _poolFronts = [for (final c in all) c.front];
@@ -58,7 +60,8 @@ extension _ReviewActions on _ReviewScreenState {
     _options = _mode == StudyMode.choice
         ? StudyRules.choices(_answer(card), _reversed(card) ? _poolFronts : _pool, _random)
         : null;
-    final auto = _mode == StudyMode.listening || ref.read(settingsProvider).flashAutoSpeak;
+    final auto =
+        _mode == StudyMode.listening || _travel || ref.read(settingsProvider).flashAutoSpeak;
     if (auto) unawaited(_speak(card, question: true));
   }
 
@@ -90,7 +93,9 @@ extension _ReviewActions on _ReviewScreenState {
 
   /// Answer revealed: read it aloud when auto-reading is on.
   void _answerShown(CardRow card) {
-    if (ref.read(settingsProvider).flashAutoSpeak) unawaited(_speak(card, question: false));
+    if (_travel || ref.read(settingsProvider).flashAutoSpeak) {
+      unawaited(_speak(card, question: false));
+    }
   }
 
   /// Speech language of a side: the deck setting, else the app language.
@@ -227,6 +232,7 @@ extension _ReviewActions on _ReviewScreenState {
       _flipped = false;
       _busy = false;
     });
+    _saveResume();
     _onCardShown();
   }
 
@@ -276,7 +282,20 @@ extension _ReviewActions on _ReviewScreenState {
       if (rating == ReviewRating.again && !_mistakes.any((c) => c.id == card.id)) {
         _mistakes.add(card);
       }
-      if (again != null) _queue!.add(again);
+      if (again != null) {
+        final q = _queue!;
+        if (rating == ReviewRating.again) {
+          // A missed card returns after a few other cards, not straight away.
+          final at = _againScheduler.nextInsertIndex(
+            currentIndex: _index,
+            remainingCount: q.length - _index - 1,
+          );
+          // Never before the next card: with nothing left it goes last.
+          q.insert(math.max(at, _index + 1), again);
+        } else {
+          q.add(again);
+        }
+      }
       _next();
     } catch (_) {
       if (!mounted) return;

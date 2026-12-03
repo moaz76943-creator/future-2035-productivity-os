@@ -1450,5 +1450,8 @@
   "notifBriefPrayer": "Prochaine prière : {name} {time}",
   "settingsMorningBrief": "Résumé du matin",
   "settingsMorningBriefHint": "Les tâches du jour, les cartes à réviser et la prochaine prière en une seule notification",
-  "settingsMorningBriefTime": "Heure du résumé"
+  "settingsMorningBriefTime": "Heure du résumé",
+  "reviewTrickyWord": "Mot difficile",
+  "reviewCalmVisuals": "Confort visuel",
+  "reviewTravelMode": "Mode voyage"
 }

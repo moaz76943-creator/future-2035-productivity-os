@@ -23,6 +23,12 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
   final Map<ReviewRating, int> _counts = {for (final r in ReviewRating.values) r: 0};
   int _right = 0;
   final List<CardRow> _mistakes = [];
+  final _againScheduler = const SessionAgainScheduler();
+
+  /// Session-only comfort options from the app bar menu: softer contrast for
+  /// long sessions, and reading every card aloud while travelling.
+  bool _calm = false;
+  bool _travel = false;
 
   late final StudyMode _mode =
       widget.mode ??
@@ -50,12 +56,14 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
   /// Time spent in this session, added to today's study time on leaving.
   final _session = Stopwatch()..start();
   late final FlashcardsRepository _repoForTime = ref.read(flashcardsRepositoryProvider);
+  late final _resumeStore = ReviewResumeStore(ref.read(databaseProvider));
 
   @override
   void initState() {
     super.initState();
     _tts;
     _repoForTime;
+    _resumeStore;
     _load();
   }
 
@@ -106,6 +114,13 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
                   switch (v) {
                     case 'edit':
                       _edit(card);
+                    case 'calm':
+                      _update(() => _calm = !_calm);
+                      _saveResume();
+                    case 'travel':
+                      _update(() => _travel = !_travel);
+                      _saveResume();
+                      if (_travel) unawaited(_speak(card, question: !_flipped));
                     case 'speech':
                       final deck = ref.read(deckProvider(widget.deckId)).value;
                       if (deck != null) unawaited(showSpeechSheet(context, deck));
@@ -121,6 +136,19 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
                     child: Text(l10n.speechTitle),
                   ),
                   PopupMenuItem(value: 'suspend', child: Text(l10n.flashcardsSuspend)),
+                  const PopupMenuDivider(),
+                  CheckedPopupMenuItem(
+                    key: const Key('reviewCalmOption'),
+                    value: 'calm',
+                    checked: _calm,
+                    child: Text(l10n.reviewCalmVisuals),
+                  ),
+                  CheckedPopupMenuItem(
+                    key: const Key('reviewTravelOption'),
+                    value: 'travel',
+                    checked: _travel,
+                    child: Text(l10n.reviewTravelMode),
+                  ),
                 ],
               ),
             ],
@@ -128,7 +156,7 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
         ),
         body: AuroraBackground(
           hue: _hue,
-          intensity: 0.5,
+          intensity: _calm ? 0.2 : 0.5,
           child: SafeArea(child: _body(context)),
         ),
       ),

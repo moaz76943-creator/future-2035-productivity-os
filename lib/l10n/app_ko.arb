@@ -1450,5 +1450,8 @@
   "notifBriefPrayer": "다음 예배: {name} {time}",
   "settingsMorningBrief": "아침 요약",
   "settingsMorningBriefHint": "오늘 할 일, 복습할 카드, 다음 예배 시간을 알림 하나로",
-  "settingsMorningBriefTime": "요약 시간"
+  "settingsMorningBriefTime": "요약 시간",
+  "reviewTrickyWord": "어려운 단어",
+  "reviewCalmVisuals": "눈 편안 모드",
+  "reviewTravelMode": "이동 모드"
 }

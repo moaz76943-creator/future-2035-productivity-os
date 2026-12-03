@@ -19,9 +19,11 @@ import '../../../core/speech/tts_service.dart';
 import '../../../l10n/gen/app_localizations.dart';
 import '../../settings/application/settings_providers.dart';
 import '../application/flashcards_providers.dart';
+import '../application/review_resume.dart';
 import '../data/flashcards_repository.dart';
 import '../domain/card_extras.dart';
 import '../domain/card_layout.dart';
+import '../domain/session_again_scheduler.dart';
 import '../domain/srs_scheduler.dart';
 import '../domain/speech_language.dart';
 import '../domain/study.dart';
@@ -31,7 +33,9 @@ import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'review_screen/review_screen_state.dart';
 part 'review_screen/flip_card.dart';
+part 'review_screen/memory_hint.dart';
 part 'review_screen/rating_button.dart';
+part 'review_screen/review_resume.dart';
 part 'review_screen/review_actions.dart';
 part 'review_screen/review_views.dart';
 
