@@ -1424,7 +1424,6 @@
   "faqGamesQ": "游戏是什么？",
   "faqGamesA": "六种游戏用来练习卡组，不会影响你的复习计划。每日一轮会混合所有卡组中最难的卡片。奖牌显示你的最高分：铜牌 60%，银牌 80%，金牌 95%。",
   "inviteFriendTitle": "邀请朋友",
-  "inviteFriendText": "我在用 Deep Focus：平静的单词卡、专注计时器和计划器。无需账号，数据只保存在手机上。在这里获取：",
   "gameShareChallenge": "我在“{game}”中答对了 {right}/{total}，你能赢我吗？",
   "notifDailyRoundTitle": "每日一轮已就绪",
   "notifDailyRoundBody": "一个小游戏让你的单词保持新鲜。",
@@ -1453,5 +1452,19 @@
   "settingsMorningBriefTime": "摘要时间",
   "reviewTrickyWord": "难记的词",
   "reviewCalmVisuals": "护眼模式",
-  "reviewTravelMode": "出行模式"
+  "reviewTravelMode": "出行模式",
+  "engagePromptTitle": "Deep Focus 对你有帮助吗？",
+  "engagePromptBody": "如果它对你的学习有帮助，快速评分或分享给朋友对我们意义重大。",
+  "engageRate": "给应用评分",
+  "engageDone": "不再询问",
+  "engageShareAchievement": "我刚在 Deep Focus 完成了一次 {minutes} 分钟的专注学习，全程无干扰 🎯\n离线学习计时器、智能记忆卡片和每日计划：",
+  "engageShareGeneral": "我用 Deep Focus 更高效地学习——离线番茄钟、智能记忆卡片和任务，尽在一个平静的应用 📚✨\n在 Google Play 免费试用：",
+  "engageShareStreak": "我在 Deep Focus 连续学习 {days} 天了 📚✨\n免费养成专注习惯：",
+  "engageShareNotes": "分享我用 Deep Focus 整理的学习笔记 📖💡\n在 Google Play 免费下载，离线也能高效学习：",
+  "engageShareChallenge": "今日学习挑战：你能完成多少分钟的专注？ ⏱️🚀\n和我一起用 Deep Focus（免费离线计时器和记忆卡片）：",
+  "engageShareBadge": "我在 Deep Focus 获得了“{badge}”徽章 🏅\n免费养成专注习惯：",
+  "engageStreakTitle": "连续学习 {days} 天！",
+  "engageBadgeFocus": "专注满 5 小时",
+  "engageBadgeCards": "复习 100 张卡片",
+  "engageInviteStudy": "邀请朋友和你一起学习"
 }

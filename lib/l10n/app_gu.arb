@@ -1424,7 +1424,6 @@
   "faqGamesQ": "રમતો શું છે?",
   "faqGamesA": "છ રમતો તમારા રિવ્યુ શેડ્યૂલને અડ્યા વિના ડેકની પ્રેક્ટિસ કરાવે છે. દૈનિક રાઉન્ડ બધા ડેકના સૌથી અઘરા કાર્ડ ભેગા કરે છે. મેડલ તમારો શ્રેષ્ઠ સ્કોર દર્શાવે છે: બ્રોન્ઝ 60%, સિલ્વર 80%, ગોલ્ડ 95%.",
   "inviteFriendTitle": "મિત્રને આમંત્રણ આપો",
-  "inviteFriendText": "હું Deep Focus વાપરું છું: શાંત ફ્લેશકાર્ડ, ફોકસ ટાઈમર અને પ્લાનર. એકાઉન્ટ વિના, અને તમારો ડેટા ફોનમાં જ રહે છે. અહીંથી મેળવો:",
   "gameShareChallenge": "\"{game}\" માં મને {total} માંથી {right} મળ્યા. શું તમે મને હરાવી શકો?",
   "notifDailyRoundTitle": "દૈનિક રાઉન્ડ તૈયાર છે",
   "notifDailyRoundBody": "એક ટૂંકી રમત તમારા શબ્દોને તાજા રાખે છે.",
@@ -1453,5 +1452,19 @@
   "settingsMorningBriefTime": "સારાંશનો સમય",
   "reviewTrickyWord": "મુશ્કેલ શબ્દ",
   "reviewCalmVisuals": "આંખોને આરામ",
-  "reviewTravelMode": "મુસાફરી મોડ"
+  "reviewTravelMode": "મુસાફરી મોડ",
+  "engagePromptTitle": "શું Deep Focus તમને મદદ કરે છે?",
+  "engagePromptBody": "જો તે તમારા અભ્યાસમાં મદદ કરે, તો ઝડપી રેટિંગ અથવા મિત્ર સાથે શેર કરવું અમારા માટે ખૂબ મહત્વનું છે.",
+  "engageRate": "એપને રેટ કરો",
+  "engageDone": "ફરી ન પૂછો",
+  "engageShareAchievement": "મેં હમણાં જ Deep Focus પર {minutes} મિનિટનું વિક્ષેપ વિનાનું ફોકસ સેશન પૂર્ણ કર્યું 🎯\nઑફલાઇન સ્ટડી ટાઈમર, સ્માર્ટ ફ્લેશકાર્ડ અને ડેઈલી પ્લાનર:",
+  "engageShareGeneral": "Deep Focus સાથે વધુ સ્માર્ટ અભ્યાસ — ઑફલાઇન પોમોડોરો ટાઈમર, સ્માર્ટ ફ્લેશકાર્ડ અને ટાસ્ક એક શાંત એપમાં 📚✨\nGoogle Play પર મફત અજમાવો:",
+  "engageShareStreak": "Deep Focus પર સતત {days} દિવસની અભ્યાસ સ્ટ્રીક પૂરી કરી 📚✨\nમફતમાં તમારી ફોકસ આદત બનાવો:",
+  "engageShareNotes": "Deep Focus થી બનાવેલા મારા સ્ટડી નોટ્સ શેર કરું છું 📖💡\nGoogle Play પરથી મફત ડાઉનલોડ કરો અને ઑફલાઇન સ્માર્ટ અભ્યાસ કરો:",
+  "engageShareChallenge": "આજનો સ્ટડી ચેલેન્જ: તમે કેટલી મિનિટ ફોકસ કરી શકો? ⏱️🚀\nDeep Focus પર મારી સાથે જોડાઓ (મફત ઑફલાઇન ટાઈમર અને ફ્લેશકાર્ડ):",
+  "engageShareBadge": "Deep Focus પર “{badge}” બેજ મળ્યો 🏅\nમફતમાં તમારી ફોકસ આદત બનાવો:",
+  "engageStreakTitle": "{days} દિવસની અભ્યાસ સ્ટ્રીક!",
+  "engageBadgeFocus": "5 કલાકનું ફોકસ",
+  "engageBadgeCards": "100 કાર્ડ રિવ્યૂ",
+  "engageInviteStudy": "મિત્રને સાથે ભણવા આમંત્રણ આપો"
 }

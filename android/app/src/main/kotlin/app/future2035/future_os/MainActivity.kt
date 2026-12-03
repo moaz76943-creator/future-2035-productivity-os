@@ -28,6 +28,7 @@ class MainActivity : FlutterActivity() {
     private var soundscape: SoundscapeChannel? = null
     private var speech: TtsBridge? = null
     private var shortcuts: ShortcutsBridge? = null
+    private var store: StoreBridge? = null
     private var incoming: IncomingFile? = null
     private var dnd: DndBridge? = null
     private var care: PhoneCare? = null
@@ -52,6 +53,10 @@ class MainActivity : FlutterActivity() {
         // Long-press shortcuts on the app icon.
         shortcuts?.dispose()
         shortcuts = ShortcutsBridge(this, flutterEngine.dartExecutor.binaryMessenger)
+
+        // Open the app's Google Play page (rating).
+        store?.dispose()
+        store = StoreBridge(this, flutterEngine.dartExecutor.binaryMessenger)
 
         // A deck file opened with the app or sent to it.
         incoming?.dispose()
@@ -307,6 +312,8 @@ class MainActivity : FlutterActivity() {
 
     override fun cleanUpFlutterEngine(flutterEngine: FlutterEngine) {
         shortcuts?.dispose()
+        store?.dispose()
+        store = null
         shortcuts = null
         incoming?.dispose()
         incoming = null

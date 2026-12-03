@@ -271,6 +271,7 @@ extension _ReviewViews on _ReviewScreenState {
             ],
           ),
         ),
+        const EngagementCard(),
         if (_practice) ...[
           const SizedBox(height: Space.lg),
           Row(
@@ -360,7 +361,14 @@ extension _ReviewViews on _ReviewScreenState {
             label: Text(l10n.studyRepeatMistakes),
           ),
         ],
-        const SizedBox(height: Space.md),
+        const SizedBox(height: Space.sm),
+        TextButton.icon(
+          key: const Key('shareSummaryButton'),
+          onPressed: () => shareNotes(context, [for (final c in mistakes) '${c.front} — ${c.back}'].join('\n')),
+          icon: const Icon(Icons.share_outlined),
+          label: Text(l10n.actionShare),
+        ),
+        const SizedBox(height: Space.xs),
         FilledButton(
           key: const Key('reviewDoneButton'),
           onPressed: () => Navigator.of(context).maybePop(),

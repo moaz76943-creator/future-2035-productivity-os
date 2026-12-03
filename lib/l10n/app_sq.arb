@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Çfarë janë lojërat?",
   "faqGamesA": "Gjashtë lojëra stërvitin një set pa prekur orarin tënd të përsëritjes. Raundi ditor përzien kartat më të vështira nga të gjitha setet. Medaljet tregojnë rezultatin tënd më të mirë: bronz 60%, argjend 80%, ar 95%.",
   "inviteFriendTitle": "Fto një mik",
-  "inviteFriendText": "Unë përdor Deep Focus: karta studimi të qeta, kohëmatës përqendrimi dhe planifikues. Pa llogari dhe të dhënat mbeten në telefon. Shkarkoje këtu:",
   "gameShareChallenge": "Në \"{game}\" bëra {right} nga {total}. A mund të më mundësh?",
   "notifDailyRoundTitle": "Raundi ditor është gati",
   "notifDailyRoundBody": "Një lojë e shkurtër i mban fjalët e tua të freskëta.",
@@ -1453,5 +1452,19 @@
   "settingsMorningBriefTime": "Ora e përmbledhjes",
   "reviewTrickyWord": "Fjalë e vështirë",
   "reviewCalmVisuals": "Rehati për sytë",
-  "reviewTravelMode": "Modaliteti udhëtim"
+  "reviewTravelMode": "Modaliteti udhëtim",
+  "engagePromptTitle": "A po të ndihmon Deep Focus?",
+  "engagePromptBody": "Nëse të ndihmon në mësime, një vlerësim i shpejtë ose ndarja me një shok do të thotë shumë.",
+  "engageRate": "Vlerëso aplikacionin",
+  "engageDone": "Mos pyet më",
+  "engageShareAchievement": "Sapo përfundova një seancë fokusi {minutes}-minutëshe pa shpërqendrime në Deep Focus 🎯\nLlogaritës kohe studimi, karta inteligjente dhe planifikues ditor edhe pa internet:",
+  "engageShareGeneral": "Mësoj më zgjuar me Deep Focus — kohëmatës Pomodoro offline, karta inteligjente dhe detyra në një aplikacion të qetë 📚✨\nProvoje falas në Google Play:",
+  "engageShareStreak": "Arrita një seri studimi {days} ditore në Deep Focus 📚✨\nNdërto falas zakonin e fokusit:",
+  "engageShareNotes": "Po ndaj shënimet e mia të studimit të bëra me Deep Focus 📖💡\nShkarkoje falas në Google Play dhe mëso më zgjuar pa internet:",
+  "engageShareChallenge": "Sfida e sotme e studimit: sa minuta fokus mund të bësh? ⏱️🚀\nBashkohu me mua në Deep Focus (kohëmatës dhe karta falas pa internet):",
+  "engageShareBadge": "Fitova distinktivin “{badge}” në Deep Focus 🏅\nNdërto falas zakonin e fokusit:",
+  "engageStreakTitle": "Seri studimi {days} ditore!",
+  "engageBadgeFocus": "5 orë fokus",
+  "engageBadgeCards": "100 karta të përsëritura",
+  "engageInviteStudy": "Fto një shok të studiojë me ty"
 }

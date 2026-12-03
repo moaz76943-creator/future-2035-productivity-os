@@ -28,6 +28,8 @@ import '../domain/session_again_scheduler.dart';
 import '../domain/srs_scheduler.dart';
 import '../domain/speech_language.dart';
 import '../domain/study.dart';
+import '../../engagement/presentation/engagement_card.dart';
+import '../../engagement/presentation/engagement_share.dart';
 import 'study_sheets.dart' show showSpeechSheet;
 import 'widgets/card_form_sheet.dart' show cardFieldLabel, showCardForm;
 import '../../../core/design_system/components/luminous_glass_card.dart';

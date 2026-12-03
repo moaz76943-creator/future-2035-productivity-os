@@ -6837,10 +6837,6 @@
   "@inviteFriendTitle": {
     "description": "Settings About: invite a friend (share sheet)"
   },
-  "inviteFriendText": "I use Deep Focus: calm flashcards, a focus timer and a planner. No account, and your data stays on your phone. Get it here:",
-  "@inviteFriendText": {
-    "description": "Share text inviting a friend; the download link follows"
-  },
   "gameShareChallenge": "I got {right} of {total} in \"{game}\". Can you beat me?",
   "@gameShareChallenge": {
     "description": "Share text after a game: score and challenge",
@@ -6985,5 +6981,81 @@
   "reviewTravelMode": "Travel mode",
   "@reviewTravelMode": {
     "description": "Review screen menu: reads cards aloud for hands-free study while travelling"
+  },
+  "engagePromptTitle": "Enjoying Deep Focus?",
+  "@engagePromptTitle": {
+    "description": "Card on the summary after a focus session or study round: asks gently for a rating or share"
+  },
+  "engagePromptBody": "If it helps your study, a quick rating or a share with a friend means a lot.",
+  "@engagePromptBody": {
+    "description": "Body of the rate/share card"
+  },
+  "engageRate": "Rate the app",
+  "@engageRate": {
+    "description": "Button: opens the app page on Google Play to rate it"
+  },
+  "engageDone": "Don't ask again",
+  "@engageDone": {
+    "description": "Button: never show the rate/share card again"
+  },
+  "engageShareAchievement": "Just completed a {minutes}-minute distraction-free focus session on Deep Focus 🎯\nOffline study timer, smart flashcards & daily planner:",
+  "@engageShareAchievement": {
+    "description": "Share message after a focus session; the store link is added after it",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "engageShareGeneral": "Studying smarter with Deep Focus — offline Pomodoro timer, smart flashcards & tasks in one calm app 📚✨\nTry it free on Google Play:",
+  "@engageShareGeneral": {
+    "description": "General share message (settings, deck share, rate/share card); the store link is added after it"
+  },
+  "engageShareStreak": "Hit a {days}-day study streak on Deep Focus 📚✨\nBuild your focus habit free:",
+  "@engageShareStreak": {
+    "description": "Share message for a study streak; the store link follows",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "engageShareNotes": "Sharing my study notes made with Deep Focus 📖💡\nDownload free on Google Play and study smarter offline:",
+  "@engageShareNotes": {
+    "description": "Share message for notes or a summary; the store link follows"
+  },
+  "engageShareChallenge": "Today's study challenge: how many focused minutes can you complete? ⏱️🚀\nJoin me on Deep Focus (free offline timer & flashcards):",
+  "@engageShareChallenge": {
+    "description": "Study challenge invitation; the store link follows"
+  },
+  "engageShareBadge": "Earned the “{badge}” badge on Deep Focus 🏅\nBuild your focus habit free:",
+  "@engageShareBadge": {
+    "description": "Share message for a badge; the store link follows",
+    "placeholders": {
+      "badge": {
+        "type": "String"
+      }
+    }
+  },
+  "engageStreakTitle": "{days}-day study streak!",
+  "@engageStreakTitle": {
+    "description": "Card title: study streak reached",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "engageBadgeFocus": "5 hours of focus",
+  "@engageBadgeFocus": {
+    "description": "Badge: 5 hours of focus"
+  },
+  "engageBadgeCards": "100 cards reviewed",
+  "@engageBadgeCards": {
+    "description": "Badge: 100 cards reviewed"
+  },
+  "engageInviteStudy": "Invite a friend to study with you",
+  "@engageInviteStudy": {
+    "description": "Button on the statistics screen: share a study challenge invitation"
   }
 }

@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Que sont les jeux ?",
   "faqGamesA": "Six jeux font travailler un paquet sans toucher à ton planning de révision. La manche du jour mélange les cartes les plus difficiles de tous les paquets. Les médailles montrent ton meilleur score : bronze 60 %, argent 80 %, or 95 %.",
   "inviteFriendTitle": "Invite un ami",
-  "inviteFriendText": "J'utilise Deep Focus : des cartes d'étude apaisantes, un minuteur de concentration et un planificateur. Sans compte, et tes données restent sur le téléphone. Télécharge-le ici :",
   "gameShareChallenge": "J’ai eu {right} sur {total} à \"{game}\". Tu peux me battre ?",
   "notifDailyRoundTitle": "La manche du jour est prête",
   "notifDailyRoundBody": "Un jeu court garde tes mots frais.",
@@ -1453,5 +1452,19 @@
   "settingsMorningBriefTime": "Heure du résumé",
   "reviewTrickyWord": "Mot difficile",
   "reviewCalmVisuals": "Confort visuel",
-  "reviewTravelMode": "Mode voyage"
+  "reviewTravelMode": "Mode voyage",
+  "engagePromptTitle": "Deep Focus vous aide ?",
+  "engagePromptBody": "Si cela vous aide à étudier, une note rapide ou un partage avec un ami compte beaucoup.",
+  "engageRate": "Noter l'application",
+  "engageDone": "Ne plus demander",
+  "engageShareAchievement": "Je viens de terminer une session de concentration de {minutes} minutes sans distraction sur Deep Focus 🎯\nMinuteur d’étude, cartes mémoire intelligentes et planificateur hors ligne :",
+  "engageShareGeneral": "J’étudie mieux avec Deep Focus : minuteur Pomodoro hors ligne, cartes intelligentes et tâches dans une seule appli apaisante 📚✨\nEssayez-la gratuitement sur Google Play :",
+  "engageShareStreak": "J’ai atteint une série d’étude de {days} jours sur Deep Focus 📚✨\nCréez gratuitement votre habitude de concentration :",
+  "engageShareNotes": "Je partage mes notes d’étude faites avec Deep Focus 📖💡\nTéléchargez gratuitement sur Google Play et étudiez mieux hors ligne :",
+  "engageShareChallenge": "Défi d’étude du jour : combien de minutes de concentration pouvez-vous accomplir ? ⏱️🚀\nRejoignez-moi sur Deep Focus (minuteur et cartes gratuits, hors ligne) :",
+  "engageShareBadge": "J’ai obtenu le badge « {badge} » sur Deep Focus 🏅\nCréez gratuitement votre habitude de concentration :",
+  "engageStreakTitle": "Série d’étude de {days} jours !",
+  "engageBadgeFocus": "5 heures de concentration",
+  "engageBadgeCards": "100 cartes révisées",
+  "engageInviteStudy": "Invitez un ami à étudier avec vous"
 }

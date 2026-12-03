@@ -1424,7 +1424,6 @@
   "faqGamesQ": "게임이 무엇인가요?",
   "faqGamesA": "여섯 가지 게임으로 복습 일정에 영향을 주지 않고 덱을 연습합니다. 오늘의 라운드는 모든 덱에서 가장 어려운 카드를 섞습니다. 메달은 최고 점수를 보여 줍니다: 동 60%, 은 80%, 금 95%.",
   "inviteFriendTitle": "친구 초대",
-  "inviteFriendText": "저는 Deep Focus를 씁니다. 차분한 단어 카드, 집중 타이머, 플래너가 있어요. 계정이 필요 없고 데이터는 휴대폰에만 남습니다. 여기서 받으세요:",
   "gameShareChallenge": "\"{game}\"에서 {total}개 중 {right}개를 맞혔어요. 저를 이길 수 있나요?",
   "notifDailyRoundTitle": "오늘의 라운드가 준비됐어요",
   "notifDailyRoundBody": "짧은 게임으로 단어를 생생하게 유지하세요.",
@@ -1453,5 +1452,19 @@
   "settingsMorningBriefTime": "요약 시간",
   "reviewTrickyWord": "어려운 단어",
   "reviewCalmVisuals": "눈 편안 모드",
-  "reviewTravelMode": "이동 모드"
+  "reviewTravelMode": "이동 모드",
+  "engagePromptTitle": "Deep Focus가 도움이 되나요?",
+  "engagePromptBody": "공부에 도움이 된다면 간단한 평가나 친구에게 공유해 주시면 큰 힘이 됩니다.",
+  "engageRate": "앱 평가하기",
+  "engageDone": "다시 묻지 않기",
+  "engageShareAchievement": "방금 Deep Focus에서 {minutes}분간 방해 없이 집중 세션을 마쳤어요 🎯\n오프라인 학습 타이머, 스마트 플래시카드, 데일리 플래너:",
+  "engageShareGeneral": "Deep Focus로 더 똑똑하게 공부해요 — 오프라인 포모도로 타이머, 스마트 플래시카드, 할 일을 하나의 차분한 앱에서 📚✨\nGoogle Play에서 무료로 사용해 보세요:",
+  "engageShareStreak": "Deep Focus에서 {days}일 연속 학습 기록을 달성했어요 📚✨\n무료로 집중 습관을 만들어 보세요:",
+  "engageShareNotes": "Deep Focus로 만든 학습 노트를 공유해요 📖💡\nGoogle Play에서 무료로 받고 오프라인에서도 똑똑하게 공부하세요:",
+  "engageShareChallenge": "오늘의 학습 챌린지: 몇 분이나 집중할 수 있나요? ⏱️🚀\nDeep Focus에서 함께해요 (무료 오프라인 타이머 & 플래시카드):",
+  "engageShareBadge": "Deep Focus에서 “{badge}” 배지를 받았어요 🏅\n무료로 집중 습관을 만들어 보세요:",
+  "engageStreakTitle": "{days}일 연속 학습!",
+  "engageBadgeFocus": "집중 5시간",
+  "engageBadgeCards": "카드 100장 복습",
+  "engageInviteStudy": "친구를 초대해 함께 공부하기"
 }

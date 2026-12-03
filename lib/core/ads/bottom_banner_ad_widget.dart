@@ -24,6 +24,8 @@ class BottomBannerAdWidget extends StatefulWidget {
 class _BottomBannerAdWidgetState extends State<BottomBannerAdWidget> {
   BannerAd? _bannerAd;
   bool _isLoaded = false;
+  int _attempts = 0;
+  Timer? _retry;
 
   // The real phone only: widget tests run on the host, where the ads plugin
   // does not exist (defaultTargetPlatform says "android" there too).
@@ -60,9 +62,16 @@ class _BottomBannerAdWidgetState extends State<BottomBannerAdWidget> {
 
   Future<void> _loadAd() async {
     try {
-      if (!await (_ready ??= _prepare())) return;
+      final ready = await (_ready ??= _prepare());
+      if (!ready) {
+        _ready = null; // Not cached: a later retry may find consent granted.
+        _scheduleRetry();
+        return;
+      }
     } on Object {
-      return; // No consent service or SDK: simply no banner.
+      _ready = null; // No consent service or SDK right now: try again later.
+      _scheduleRetry();
+      return;
     }
     if (!mounted) return;
     final ad = BannerAd(
@@ -87,6 +96,7 @@ class _BottomBannerAdWidgetState extends State<BottomBannerAdWidget> {
               _bannerAd = null;
               _isLoaded = false;
             });
+            _scheduleRetry();
           }
         },
       ),
@@ -95,8 +105,20 @@ class _BottomBannerAdWidgetState extends State<BottomBannerAdWidget> {
     unawaited(ad.load().catchError((Object _) => ad.dispose()));
   }
 
+  /// A recoverable failure (no network, no fill) must not hide the banner for
+  /// the whole session: retry up to 4 times with growing delays (30s, 60s, ...).
+  void _scheduleRetry() {
+    if (!mounted || _attempts >= 4) return;
+    _attempts++;
+    _retry?.cancel();
+    _retry = Timer(Duration(seconds: 30 * _attempts), () {
+      if (mounted) unawaited(_loadAd());
+    });
+  }
+
   @override
   void dispose() {
+    _retry?.cancel();
     _bannerAd?.dispose();
     super.dispose();
   }

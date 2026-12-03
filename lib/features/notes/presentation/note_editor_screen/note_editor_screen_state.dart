@@ -227,6 +227,8 @@ class _NoteEditorScreenState extends ConsumerState<NoteEditorScreen> with Widget
                     await _showConnections(note.title);
                   case 'move':
                     await _moveNotebook(note);
+                  case 'share':
+                    await shareNotes(context, '${_title.text}\n\n${_body.text}');
                   case 'file':
                     await _flush(); // the file holds what is on screen
                     if (context.mounted) await showNoteTransferById(context, ref, note.id);
@@ -245,6 +247,7 @@ class _NoteEditorScreenState extends ConsumerState<NoteEditorScreen> with Widget
                   child: Text(l10n.noteConnections),
                 ),
                 PopupMenuItem(value: 'move', child: Text(l10n.noteMoveTo)),
+                PopupMenuItem(value: 'share', child: Text(l10n.actionShare)),
                 PopupMenuItem(value: 'file', child: Text(l10n.transferTitle)),
                 PopupMenuItem(
                   value: 'delete',
