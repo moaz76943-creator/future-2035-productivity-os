@@ -23,6 +23,7 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
   final Map<ReviewRating, int> _counts = {for (final r in ReviewRating.values) r: 0};
   int _right = 0;
   final List<CardRow> _mistakes = [];
+  final _againScheduler = const SessionAgainScheduler();
 
   late final StudyMode _mode =
       widget.mode ??

@@ -276,7 +276,20 @@ extension _ReviewActions on _ReviewScreenState {
       if (rating == ReviewRating.again && !_mistakes.any((c) => c.id == card.id)) {
         _mistakes.add(card);
       }
-      if (again != null) _queue!.add(again);
+      if (again != null) {
+        final q = _queue!;
+        if (rating == ReviewRating.again) {
+          // A missed card returns after a few other cards, not straight away.
+          final at = _againScheduler.nextInsertIndex(
+            currentIndex: _index,
+            remainingCount: q.length - _index - 1,
+          );
+          // Never before the next card: with nothing left it goes last.
+          q.insert(math.max(at, _index + 1), again);
+        } else {
+          q.add(again);
+        }
+      }
       _next();
     } catch (_) {
       if (!mounted) return;
