@@ -1,5 +1,4 @@
 import 'dart:async';
-import 'dart:convert';
 
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -11,6 +10,7 @@ import '../../../core/platform/incoming_file.dart';
 import '../../../l10n/gen/app_localizations.dart';
 import '../../../shared/widgets/dialogs.dart';
 import '../data/flashcards_repository.dart';
+import '../domain/deck_file.dart';
 import 'flashcards_providers.dart';
 
 final incomingFilePlatformProvider = Provider<IncomingFilePlatform>(
@@ -29,16 +29,14 @@ final incomingDeckProvider = Provider<void>((ref) {
     String? deckId;
     var added = 0;
     try {
-      final j = jsonDecode(text);
-      if (j is! Map || j['format'] != 'future-os-deck' || j['cards'] is! List) {
-        throw const FormatException('not a deck');
-      }
-      final name = '${j['name'] ?? ''}'.trim();
+      final info = parseDeckFile(text);
+      if (info == null) throw const FormatException('not a deck');
       final repo = ref.read(flashcardsRepositoryProvider);
       deckId = await repo.createDeck(
-        name.isEmpty ? 'Deck' : (name.length > 80 ? name.substring(0, 80) : name),
-        description: '${j['description'] ?? ''}',
-        color: Palette.swatches[(name.hashCode & 0x7fffffff) % Palette.swatches.length].toARGB32(),
+        info.name,
+        description: info.description,
+        color: Palette.swatches[(info.name.hashCode & 0x7fffffff) % Palette.swatches.length]
+            .toARGB32(),
       );
       added = (await repo.importCards(deckId, text)).added;
     } on Object {
