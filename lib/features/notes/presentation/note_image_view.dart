@@ -1,3 +1,5 @@
+import 'dart:typed_data';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -30,10 +32,20 @@ class NoteImageView extends ConsumerWidget {
                   onTap: () => showDialog<void>(
                     context: context,
                     builder: (c) => Dialog.fullscreen(
-                      backgroundColor: Colors.black,
+                      backgroundColor: lux.surface,
                       child: Stack(
                         children: [
-                          Positioned.fill(child: InteractiveViewer(child: Image.memory(bytes))),
+                          Positioned.fill(
+                            child: InteractiveViewer(
+                              child: Center(
+                                child: Image.memory(
+                                  bytes,
+                                  fit: BoxFit.contain,
+                                  errorBuilder: (_, _, _) => _placeholder(lux),
+                                ),
+                              ),
+                            ),
+                          ),
                           PositionedDirectional(
                             top: Space.sm,
                             end: Space.sm,
@@ -47,17 +59,7 @@ class NoteImageView extends ConsumerWidget {
                       ),
                     ),
                   ),
-                  child: ConstrainedBox(
-                    constraints: BoxConstraints(maxHeight: maxHeight),
-                    child: Image.memory(
-                      bytes,
-                      fit: BoxFit.contain,
-                      semanticLabel: context.l10n.noteImage,
-                      gaplessPlayback: true,
-                      // A damaged picture shows a calm placeholder, never an error.
-                      errorBuilder: (_, _, _) => _placeholder(lux),
-                    ),
-                  ),
+                  child: _Framed(bytes: bytes, maxHeight: maxHeight, fallback: _placeholder(lux)),
                 ),
               ),
       ),
@@ -71,4 +73,35 @@ class NoteImageView extends ConsumerWidget {
     alignment: Alignment.center,
     child: Icon(Icons.image_outlined, color: lux.ink3),
   );
+}
+
+/// Draws the picture with its real proportions: as wide as the note allows,
+/// never taller than [maxHeight], never stretched or squeezed. A soft light
+/// backdrop fills any spare space.
+class _Framed extends StatelessWidget {
+  const _Framed({required this.bytes, required this.maxHeight, required this.fallback});
+  final Uint8List bytes;
+  final double maxHeight;
+  final Widget fallback;
+
+  @override
+  Widget build(BuildContext context) {
+    final lux = context.lux;
+    return Container(
+      width: double.infinity,
+      constraints: BoxConstraints(maxHeight: maxHeight),
+      color: lux.hairline.withValues(alpha: 0.35),
+      alignment: AlignmentDirectional.center,
+      child: Image.memory(
+        bytes,
+        fit: BoxFit.contain,
+        alignment: Alignment.center,
+        semanticLabel: context.l10n.noteImage,
+        gaplessPlayback: true,
+        filterQuality: FilterQuality.medium,
+        // A damaged picture shows a calm placeholder, never an error.
+        errorBuilder: (_, _, _) => fallback,
+      ),
+    );
+  }
 }
