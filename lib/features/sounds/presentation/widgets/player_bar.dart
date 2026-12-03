@@ -124,7 +124,7 @@ class _MixerSheet extends ConsumerWidget {
         children: [
           Text(l10n.soundsMixer, style: context.text.titleLarge),
           const SizedBox(height: Space.sm),
-          if (mix.isEmpty)
+          if (mix.isEmpty && !mix.playing)
             Text(
               l10n.soundsHint,
               style: context.text.bodyMedium?.copyWith(color: context.lux.ink2),
