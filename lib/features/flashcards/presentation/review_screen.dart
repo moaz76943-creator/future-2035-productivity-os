@@ -22,6 +22,7 @@ import '../application/flashcards_providers.dart';
 import '../application/review_resume.dart';
 import '../data/flashcards_repository.dart';
 import '../domain/card_extras.dart';
+import '../domain/comeback_pacing.dart';
 import '../domain/card_layout.dart';
 import '../domain/session_again_scheduler.dart';
 import '../domain/srs_scheduler.dart';

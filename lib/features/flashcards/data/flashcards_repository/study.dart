@@ -46,6 +46,23 @@ extension FlashcardsStudy on FlashcardsRepository {
     return (await q.getSingle()).read(count) ?? 0;
   }
 
+  /// Whole days since the last review in [deckId]; null when it has none.
+  Future<int?> daysSinceLastReview(String deckId) async {
+    final latest = _db.cardReviews.reviewedAt.max();
+    final q =
+        _db.selectOnly(_db.cardReviews).join([
+            innerJoin(_db.flashcards, _db.flashcards.id.equalsExp(_db.cardReviews.cardId)),
+          ])
+          ..addColumns([latest])
+          ..where(_db.flashcards.deckId.equals(deckId));
+    final last = (await q.getSingle()).read(latest)?.toLocal();
+    if (last == null) return null;
+    final now = _clock.now();
+    return DateTime.utc(now.year, now.month, now.day)
+        .difference(DateTime.utc(last.year, last.month, last.day))
+        .inDays;
+  }
+
   /// Builds today's review queue: due learning/review cards first (oldest
   /// due first), then new cards up to the deck's remaining daily limit.
   Future<List<CardRow>> reviewQueue(String deckId) async {

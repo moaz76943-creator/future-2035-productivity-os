@@ -30,7 +30,11 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
   bool _calm = false;
   bool _travel = false;
 
-  late final StudyMode _mode =
+  /// Mode to return to when listening is switched off.
+  StudyMode? _modeBeforeListening;
+
+  /// The mode the session is in; the menu can switch to listening and back.
+  late StudyMode _mode =
       widget.mode ??
       studyModeFromName(ref.read(settingsProvider).flashStudyMode) ??
       StudyMode.classic;
@@ -117,6 +121,8 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
                     case 'calm':
                       _update(() => _calm = !_calm);
                       _saveResume();
+                    case 'listen':
+                      _toggleListening();
                     case 'travel':
                       _update(() => _travel = !_travel);
                       _saveResume();
@@ -142,6 +148,12 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
                     value: 'calm',
                     checked: _calm,
                     child: Text(l10n.reviewCalmVisuals),
+                  ),
+                  CheckedPopupMenuItem(
+                    key: const Key('reviewListenOption'),
+                    value: 'listen',
+                    checked: _mode == StudyMode.listening,
+                    child: Text(l10n.studyModeListening),
                   ),
                   CheckedPopupMenuItem(
                     key: const Key('reviewTravelOption'),

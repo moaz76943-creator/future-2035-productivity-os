@@ -19,6 +19,11 @@ extension _ReviewActions on _ReviewScreenState {
           : f == null
           ? await repo.reviewQueue(widget.deckId)
           : await repo.practiceCards(widget.deckId, filter: f);
+      if (widget.cards == null && f == null) {
+        // After days away the first session is a gentle dose, not the backlog.
+        final away = await repo.daysSinceLastReview(widget.deckId);
+        if (away != null) q = ComebackPacing.dose(q, away, isNew: (c) => c.state == 'new');
+      }
       if (widget.cards == null) {
         // User-chosen order and session size (0 = everything available).
         switch (studyOrderFromName(settings.flashOrder)) {
