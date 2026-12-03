@@ -630,6 +630,16 @@
   }
  },
  "home.colors": {
+  "amber": {
+   "emoji": "",
+   "en": "amber",
+   "note": "warm orange‑brown hue"
+  },
+  "azure": {
+   "emoji": "",
+   "en": "azure",
+   "note": "bright sky blue"
+  },
   "beige": {
    "ar": "بيج",
    "emoji": "",
@@ -654,11 +664,31 @@
    "en": "brown",
    "note": ""
   },
+  "chartreuse": {
+   "emoji": "",
+   "en": "chartreuse",
+   "note": "vivid yellow‑green"
+  },
+  "coral": {
+   "emoji": "",
+   "en": "coral",
+   "note": "soft pinkish‑orange"
+  },
+  "cream": {
+   "emoji": "",
+   "en": "cream",
+   "note": "pale yellowish white"
+  },
   "crimson": {
    "ar": "قرمزي",
    "emoji": "",
    "en": "crimson",
    "note": ""
+  },
+  "cyan": {
+   "emoji": "",
+   "en": "cyan",
+   "note": "greenish‑blue"
   },
   "dark": {
    "ar": "داكن",
@@ -671,6 +701,11 @@
    "emoji": "",
    "en": "emerald",
    "note": ""
+  },
+  "fuchsia": {
+   "emoji": "",
+   "en": "fuchsia",
+   "note": "vivid purplish‑red"
   },
   "gold": {
    "ar": "ذهبي",
@@ -702,17 +737,42 @@
    "en": "ivory",
    "note": ""
   },
+  "lavender": {
+   "emoji": "",
+   "en": "lavender",
+   "note": "light purple"
+  },
   "light": {
    "ar": "فاتح",
    "emoji": "",
    "en": "light",
    "note": ""
   },
+  "lime": {
+   "emoji": "",
+   "en": "lime",
+   "note": "bright green‑yellow"
+  },
+  "magenta": {
+   "emoji": "",
+   "en": "magenta",
+   "note": "strong purplish‑red"
+  },
   "maroon": {
    "ar": "عنابي",
    "emoji": "",
    "en": "maroon",
    "note": ""
+  },
+  "mint": {
+   "emoji": "",
+   "en": "mint",
+   "note": "pale green"
+  },
+  "mustard": {
+   "emoji": "",
+   "en": "mustard",
+   "note": "dark yellow‑brown"
   },
   "navy": {
    "ar": "كحلي",
@@ -732,11 +792,26 @@
    "en": "orange",
    "note": ""
   },
+  "peach": {
+   "emoji": "",
+   "en": "peach",
+   "note": "soft orange‑pink"
+  },
+  "pearl": {
+   "emoji": "",
+   "en": "pearl",
+   "note": "off‑white with subtle sheen"
+  },
   "pink": {
    "ar": "وردي",
    "emoji": "",
    "en": "pink",
    "note": ""
+  },
+  "plum": {
+   "emoji": "",
+   "en": "plum",
+   "note": "deep purple‑red"
   },
   "purple": {
    "ar": "بنفسجي",
@@ -750,6 +825,36 @@
    "en": "red",
    "note": ""
   },
+  "rose": {
+   "emoji": "",
+   "en": "rose",
+   "note": "pale pink"
+  },
+  "ruby": {
+   "emoji": "",
+   "en": "ruby",
+   "note": "deep red"
+  },
+  "salmon": {
+   "emoji": "",
+   "en": "salmon",
+   "note": "pinkish‑orange"
+  },
+  "sand": {
+   "emoji": "",
+   "en": "sand",
+   "note": "light beige"
+  },
+  "scarlet": {
+   "emoji": "",
+   "en": "scarlet",
+   "note": "bright red with orange tint"
+  },
+  "sepia": {
+   "emoji": "",
+   "en": "sepia",
+   "note": "brownish‑gray tone"
+  },
   "silver": {
    "ar": "فضي",
    "emoji": "",
@@ -762,11 +867,31 @@
    "en": "sky blue",
    "note": ""
   },
+  "tan": {
+   "emoji": "",
+   "en": "tan",
+   "note": "light brown"
+  },
+  "teal": {
+   "emoji": "",
+   "en": "teal",
+   "note": "dark greenish‑blue"
+  },
   "turquoise": {
    "ar": "تركوازي",
    "emoji": "",
    "en": "turquoise",
    "note": ""
+  },
+  "violet": {
+   "emoji": "",
+   "en": "violet",
+   "note": "blue‑purple"
+  },
+  "wheat": {
+   "emoji": "",
+   "en": "wheat",
+   "note": "pale yellow‑brown"
   },
   "white": {
    "ar": "أبيض",
@@ -2390,6 +2515,16 @@
   }
  },
  "study.core_verbs": {
+  "adapt": {
+   "emoji": "",
+   "en": "adapt",
+   "note": "adjust to new conditions"
+  },
+  "allocate": {
+   "emoji": "",
+   "en": "allocate",
+   "note": "distribute resources"
+  },
   "analyze": {
    "ar": "يحلل",
    "emoji": "",
@@ -2407,6 +2542,16 @@
    "emoji": "",
    "en": "ask",
    "note": ""
+  },
+  "assess": {
+   "emoji": "",
+   "en": "assess",
+   "note": "estimate value"
+  },
+  "brainstorm": {
+   "emoji": "",
+   "en": "brainstorm",
+   "note": "generate ideas freely"
   },
   "build": {
    "ar": "يبني",
@@ -2426,6 +2571,11 @@
    "en": "close",
    "note": ""
   },
+  "collaborate": {
+   "emoji": "",
+   "en": "collaborate",
+   "note": "work jointly with others"
+  },
   "come": {
    "ar": "يأتي",
    "emoji": "",
@@ -2438,11 +2588,31 @@
    "en": "compare",
    "note": ""
   },
+  "compile": {
+   "emoji": "",
+   "en": "compile",
+   "note": "gather information into a collection"
+  },
+  "coordinate": {
+   "emoji": "",
+   "en": "coordinate",
+   "note": "organize different parts together"
+  },
+  "delegate": {
+   "emoji": "",
+   "en": "delegate",
+   "note": "assign tasks to others"
+  },
   "discover": {
    "ar": "يكتشف",
    "emoji": "",
    "en": "discover",
    "note": ""
+  },
+  "draft": {
+   "emoji": "",
+   "en": "draft",
+   "note": "write a preliminary version"
   },
   "drink": {
    "ar": "يشرب",
@@ -2456,11 +2626,21 @@
    "en": "eat",
    "note": ""
   },
+  "evaluate": {
+   "emoji": "",
+   "en": "evaluate",
+   "note": "assess value or quality"
+  },
   "explain": {
    "ar": "يشرح",
    "emoji": "",
    "en": "explain",
    "note": ""
+  },
+  "facilitate": {
+   "emoji": "",
+   "en": "facilitate",
+   "note": "make a process easier"
   },
   "finish": {
    "ar": "ينهي",
@@ -2474,6 +2654,11 @@
    "en": "forget",
    "note": ""
   },
+  "formulate": {
+   "emoji": "",
+   "en": "formulate",
+   "note": "develop methodically"
+  },
   "go": {
    "ar": "يذهب",
    "emoji": "",
@@ -2486,11 +2671,21 @@
    "en": "help",
    "note": ""
   },
+  "implement": {
+   "emoji": "",
+   "en": "implement",
+   "note": "put a plan into action"
+  },
   "improve": {
    "ar": "يحسن",
    "emoji": "",
    "en": "improve",
    "note": ""
+  },
+  "investigate": {
+   "emoji": "",
+   "en": "investigate",
+   "note": "examine closely"
   },
   "know": {
    "ar": "يعرف",
@@ -2510,11 +2705,26 @@
    "en": "listen",
    "note": ""
   },
+  "monitor": {
+   "emoji": "",
+   "en": "monitor",
+   "note": "observe over time"
+  },
+  "negotiate": {
+   "emoji": "",
+   "en": "negotiate",
+   "note": "discuss to reach agreement"
+  },
   "open": {
    "ar": "يفتح",
    "emoji": "",
    "en": "open",
    "note": ""
+  },
+  "optimize": {
+   "emoji": "",
+   "en": "optimize",
+   "note": "make as effective as possible"
   },
   "organize": {
    "ar": "ينظم",
@@ -2528,6 +2738,16 @@
    "en": "play",
    "note": ""
   },
+  "present": {
+   "emoji": "",
+   "en": "present",
+   "note": "show or explain formally"
+  },
+  "prioritize": {
+   "emoji": "",
+   "en": "prioritize",
+   "note": "arrange by importance"
+  },
   "read": {
    "ar": "يقرأ",
    "emoji": "",
@@ -2539,6 +2759,16 @@
    "emoji": "",
    "en": "remember",
    "note": ""
+  },
+  "research": {
+   "emoji": "",
+   "en": "research",
+   "note": "investigate systematically"
+  },
+  "resolve": {
+   "emoji": "",
+   "en": "resolve",
+   "note": "find a solution"
   },
   "see": {
    "ar": "يرى",
@@ -2564,11 +2794,21 @@
    "en": "start",
    "note": ""
   },
+  "strategize": {
+   "emoji": "",
+   "en": "strategize",
+   "note": "plan long-term"
+  },
   "study": {
    "ar": "يدرس",
    "emoji": "",
    "en": "study",
    "note": ""
+  },
+  "synthesize": {
+   "emoji": "",
+   "en": "synthesize",
+   "note": "combine elements into a whole"
   },
   "think": {
    "ar": "يفكر",
@@ -2587,6 +2827,11 @@
    "emoji": "",
    "en": "understand",
    "note": ""
+  },
+  "validate": {
+   "emoji": "",
+   "en": "validate",
+   "note": "confirm accuracy"
   },
   "work": {
    "ar": "يعمل",
@@ -2790,11 +3035,31 @@
    "en": "afternoon",
    "note": ""
   },
+  "agenda": {
+   "emoji": "",
+   "en": "agenda",
+   "note": "list of items to be discussed"
+  },
+  "annual": {
+   "emoji": "",
+   "en": "annual",
+   "note": "occurring once each year"
+  },
   "autumn": {
    "ar": "فصل الخريف",
    "emoji": "",
    "en": "autumn",
    "note": ""
+  },
+  "average": {
+   "emoji": "",
+   "en": "average",
+   "note": "arithmetic mean value"
+  },
+  "biannual": {
+   "emoji": "",
+   "en": "biannual",
+   "note": "occurring twice a year"
   },
   "calendar": {
    "ar": "تقويم",
@@ -2807,6 +3072,11 @@
    "emoji": "",
    "en": "century",
    "note": ""
+  },
+  "chronology": {
+   "emoji": "",
+   "en": "chronology",
+   "note": "study of time order"
   },
   "day": {
    "ar": "يوم",
@@ -2826,11 +3096,41 @@
    "en": "decade",
    "note": ""
   },
+  "duration": {
+   "emoji": "",
+   "en": "duration",
+   "note": "length of time something lasts"
+  },
+  "epoch": {
+   "emoji": "",
+   "en": "epoch",
+   "note": "distinct period of history"
+  },
+  "era": {
+   "emoji": "",
+   "en": "era",
+   "note": "long period marked by features"
+  },
   "evening": {
    "ar": "مساء",
    "emoji": "",
    "en": "evening",
    "note": ""
+  },
+  "fiscal": {
+   "emoji": "",
+   "en": "fiscal",
+   "note": "relating to financial year"
+  },
+  "forecast": {
+   "emoji": "",
+   "en": "forecast",
+   "note": "prediction of future values"
+  },
+  "frequency": {
+   "emoji": "",
+   "en": "frequency",
+   "note": "how often something occurs"
   },
   "hour": {
    "ar": "ساعة زمنية",
@@ -2843,6 +3143,21 @@
    "emoji": "",
    "en": "hundred",
    "note": ""
+  },
+  "interval": {
+   "emoji": "",
+   "en": "interval",
+   "note": "gap between two points in time"
+  },
+  "mean": {
+   "emoji": "",
+   "en": "mean",
+   "note": "arithmetic average"
+  },
+  "median": {
+   "emoji": "",
+   "en": "median",
+   "note": "middle value in ordered set"
   },
   "midnight": {
    "ar": "منتصف الليل",
@@ -2880,6 +3195,36 @@
    "en": "one",
    "note": ""
   },
+  "percentage": {
+   "emoji": "",
+   "en": "percentage",
+   "note": "portion per hundred"
+  },
+  "period": {
+   "emoji": "",
+   "en": "period",
+   "note": "length of time with defined start and end"
+  },
+  "projection": {
+   "emoji": "",
+   "en": "projection",
+   "note": "estimate based on current trends"
+  },
+  "quarterly": {
+   "emoji": "",
+   "en": "quarterly",
+   "note": "occurring every three months"
+  },
+  "rate": {
+   "emoji": "",
+   "en": "rate",
+   "note": "measure per unit of time"
+  },
+  "ratio": {
+   "emoji": "",
+   "en": "ratio",
+   "note": "relationship between two quantities"
+  },
   "schedule": {
    "ar": "جدول مواعيد",
    "emoji": "",
@@ -2897,6 +3242,11 @@
    "emoji": "",
    "en": "spring",
    "note": ""
+  },
+  "statistics": {
+   "emoji": "",
+   "en": "statistics",
+   "note": "collection and analysis of numerical data"
   },
   "summer": {
    "ar": "فصل الصيف",
@@ -2921,6 +3271,21 @@
    "emoji": "",
    "en": "time",
    "note": ""
+  },
+  "timeline": {
+   "emoji": "",
+   "en": "timeline",
+   "note": "ordered sequence of events"
+  },
+  "timer": {
+   "emoji": "⏲️",
+   "en": "timer",
+   "note": "device that counts down time"
+  },
+  "timetable": {
+   "emoji": "",
+   "en": "timetable",
+   "note": "schedule of times for events"
   },
   "today": {
    "ar": "اليوم",
@@ -3148,17 +3513,42 @@
   }
  },
  "study.polite_phrases": {
+  "after_you": {
+   "emoji": "",
+   "en": "after you",
+   "note": "Polite gesture letting someone go first"
+  },
+  "certainly": {
+   "emoji": "",
+   "en": "certainly",
+   "note": "Confident agreement to a request"
+  },
   "could_you_help_me": {
    "ar": "هل يمكنك المساعدة",
    "emoji": "",
    "en": "could you help me",
    "note": ""
   },
+  "could_you_please": {
+   "emoji": "",
+   "en": "could you please",
+   "note": "Soft request for someone to do something"
+  },
+  "could_you_repeat_that": {
+   "emoji": "",
+   "en": "could you repeat that",
+   "note": "Requests repetition of what was said"
+  },
   "excuse_me": {
    "ar": "لو سمحت",
    "emoji": "",
    "en": "excuse me",
    "note": ""
+  },
+  "excuse_me_for_the_interruption": {
+   "emoji": "",
+   "en": "excuse me for the interruption",
+   "note": "Apologizes for breaking into a conversation"
   },
   "good_evening": {
    "ar": "مساء الخير",
@@ -3214,17 +3604,67 @@
    "en": "I am sorry",
    "note": ""
   },
+  "i_apologize_for_the_delay": {
+   "emoji": "",
+   "en": "I apologize for the delay",
+   "note": "Formal apology for responding late"
+  },
+  "i_appreciate_it": {
+   "emoji": "",
+   "en": "I appreciate it",
+   "note": "Conveys gratitude for help or effort"
+  },
   "i_appreciate_your_help": {
    "ar": "أقدر مساعدتك",
    "emoji": "",
    "en": "I appreciate your help",
    "note": ""
   },
+  "i_look_forward_to": {
+   "emoji": "",
+   "en": "I look forward to",
+   "note": "Expresses anticipation of a future event"
+  },
+  "i_understand": {
+   "emoji": "",
+   "en": "I understand",
+   "note": "Shows comprehension and empathy"
+  },
   "i_wish_you_success": {
    "ar": "أتمنى لك التوفيق",
    "emoji": "",
    "en": "I wish you success",
    "note": ""
+  },
+  "i_would_like_to": {
+   "emoji": "",
+   "en": "I would like to",
+   "note": "Expresses a polite intention or desire"
+  },
+  "if_you_dont_mind": {
+   "emoji": "",
+   "en": "if you don't mind",
+   "note": "Checks willingness before making a request"
+  },
+  "im_grateful": {
+   "emoji": "",
+   "en": "I'm grateful",
+   "note": "Expresses deep thanks"
+  },
+  "let_me_know": {
+   "emoji": "",
+   "en": "let me know",
+   "note": "Asks someone to inform you later"
+  },
+  "may_i_ask": {
+   "emoji": "",
+   "en": "may I ask",
+   "note": "Polite way to request permission to ask a question"
+  },
+  "may_i_have_a_moment": {
+   "emoji": "",
+   "en": "may I have a moment",
+   "note": "Asks for a brief period of someone's time"
   },
   "nice_to_meet_you": {
    "ar": "تشرفت بلقائك",
@@ -3244,11 +3684,21 @@
    "en": "no problem",
    "note": ""
   },
+  "no_worries": {
+   "emoji": "",
+   "en": "no worries",
+   "note": "Casual reassurance that something is fine"
+  },
   "of_course": {
    "ar": "بالتأكيد",
    "emoji": "",
    "en": "of course",
    "note": ""
+  },
+  "pardon_me": {
+   "emoji": "",
+   "en": "pardon me",
+   "note": "Polite way to ask someone to repeat or to get attention"
   },
   "please": {
    "ar": "من فضلك",
@@ -3256,11 +3706,26 @@
    "en": "please",
    "note": ""
   },
+  "please_go_ahead": {
+   "emoji": "",
+   "en": "please go ahead",
+   "note": "Invites someone to start or continue"
+  },
+  "please_let_me_know": {
+   "emoji": "",
+   "en": "please let me know",
+   "note": "Polite version of asking for information"
+  },
   "see_you_later": {
    "ar": "أراك لاحقاً",
    "emoji": "",
    "en": "see you later",
    "note": ""
+  },
+  "sorry_for_the_inconvenience": {
+   "emoji": "",
+   "en": "sorry for the inconvenience",
+   "note": "Apologizes for causing trouble"
   },
   "take_care": {
    "ar": "اعتن بنفسك",
@@ -3274,17 +3739,42 @@
    "en": "thank you",
    "note": ""
   },
+  "thank_you_for_your_patience": {
+   "emoji": "",
+   "en": "thank you for your patience",
+   "note": "Acknowledges someone's waiting calmly"
+  },
+  "thank_you_for_your_time": {
+   "emoji": "",
+   "en": "thank you for your time",
+   "note": "Shows appreciation for someone's attention"
+  },
+  "thank_you_in_advance": {
+   "emoji": "",
+   "en": "thank you in advance",
+   "note": "Thanks someone before they act"
+  },
   "thank_you_very_much": {
    "ar": "أشكرك جزيلاً",
    "emoji": "",
    "en": "thank you very much",
    "note": ""
   },
+  "that_sounds_good": {
+   "emoji": "",
+   "en": "that sounds good",
+   "note": "Agrees positively to a suggestion"
+  },
   "well_done": {
    "ar": "عمل رائع",
    "emoji": "",
    "en": "well done",
    "note": ""
+  },
+  "would_you_mind": {
+   "emoji": "",
+   "en": "would you mind",
+   "note": "Polite request asking for a favor"
   },
   "yes": {
    "ar": "نعم",
