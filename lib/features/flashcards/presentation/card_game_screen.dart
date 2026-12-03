@@ -58,6 +58,9 @@ class CardGameScreen extends ConsumerStatefulWidget {
 
 enum _Blocked { none, needCards, notTypable, noVoice, needSentences }
 
+/// The shuffle of every game; tests override it with a seeded one (steady screenshots).
+final gameRandomProvider = Provider<math.Random>((_) => math.Random());
+
 class _GameResult {
   const _GameResult(this.played, this.missed);
   final List<CardRow> played;
@@ -82,7 +85,7 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
 
   /// Bumped to start a fresh board (play again).
   int _play = 0;
-  final _random = math.Random();
+  late final math.Random _random = ref.read(gameRandomProvider);
 
   // Read once while alive: `ref` must not be used in dispose().
   late final TtsService _tts = ref.read(ttsServiceProvider);

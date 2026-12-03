@@ -3,6 +3,7 @@ library;
 
 import 'dart:async';
 import 'dart:io';
+import 'dart:math' as math;
 
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -16,6 +17,7 @@ import 'package:future_os/core/security/secret_store.dart';
 import 'package:future_os/features/flashcards/data/flashcards_repository.dart';
 import 'package:future_os/features/flashcards/domain/card_extras.dart';
 import 'package:future_os/features/flashcards/domain/card_game.dart';
+import 'package:future_os/features/flashcards/presentation/card_game_screen.dart';
 import 'package:future_os/features/settings/application/settings_providers.dart';
 import 'package:future_os/features/settings/data/settings_repository.dart';
 import 'package:go_router/go_router.dart';
@@ -79,6 +81,8 @@ void main() {
       ProviderScope(
         overrides: [
           databaseProvider.overrideWithValue(env.db),
+          // Seeded shuffles: the game screens look the same on every run.
+          gameRandomProvider.overrideWithValue(math.Random(7)),
           clockProvider.overrideWithValue(env.clock),
           secretStoreProvider.overrideWithValue(MemorySecretStore()),
           initialSettingsProvider.overrideWithValue(
