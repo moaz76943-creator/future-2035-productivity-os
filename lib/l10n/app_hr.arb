@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Što su igre?",
   "faqGamesA": "Šest igara vježba špil bez diranja rasporeda ponavljanja. Dnevna runda miješa najteže kartice iz svih špilova. Medalje pokazuju najbolji rezultat: bronca 60 %, srebro 80 %, zlato 95 %.",
   "inviteFriendTitle": "Pozovi prijatelja",
-  "inviteFriendText": "Koristim Deep Focus: mirne kartice za učenje, mjerač fokusa i planer. Bez računa, a podaci ostaju na telefonu. Preuzmi ovdje:",
   "gameShareChallenge": "Imam {right} od {total} u igri \"{game}\". Možeš li me pobijediti?",
   "notifDailyRoundTitle": "Dnevna runda je spremna",
   "notifDailyRoundBody": "Kratka igra održava tvoje riječi svježima.",
@@ -1453,5 +1452,11 @@
   "settingsMorningBriefTime": "Vrijeme pregleda",
   "reviewTrickyWord": "Teška riječ",
   "reviewCalmVisuals": "Vizualna udobnost",
-  "reviewTravelMode": "Način putovanja"
+  "reviewTravelMode": "Način putovanja",
+  "engagePromptTitle": "Pomaže li vam Deep Focus?",
+  "engagePromptBody": "Ako vam pomaže u učenju, brza ocjena ili dijeljenje s prijateljem puno nam znači.",
+  "engageRate": "Ocijeni aplikaciju",
+  "engageDone": "Ne pitaj ponovno",
+  "engageShareAchievement": "Upravo sam završio/la fokus sesiju od {minutes} minuta bez ometanja u Deep Focusu 🎯\nTajmer za učenje, pametne kartice i planer, i bez interneta:",
+  "engageShareGeneral": "Učim pametnije uz Deep Focus — Pomodoro tajmer bez interneta, pametne kartice i zadaci u jednoj mirnoj aplikaciji 📚✨\nIsprobajte besplatno na Google Playu:"
 }

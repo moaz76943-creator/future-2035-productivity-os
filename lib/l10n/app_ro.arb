@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Ce sunt jocurile?",
   "faqGamesA": "Șase jocuri exersează un pachet fără să atingă programul tău de recapitulare. Runda zilnică amestecă cele mai grele cartonașe din toate pachetele. Medaliile arată cel mai bun scor: bronz 60%, argint 80%, aur 95%.",
   "inviteFriendTitle": "Invită un prieten",
-  "inviteFriendText": "Folosesc Deep Focus: cartonașe de studiu liniștite, cronometru de concentrare și planificator. Fără cont, iar datele rămân pe telefon. Descarcă de aici:",
   "gameShareChallenge": "Am făcut {right} din {total} la \"{game}\". Mă poți întrece?",
   "notifDailyRoundTitle": "Runda zilnică este gata",
   "notifDailyRoundBody": "Un joc scurt îți păstrează cuvintele proaspete.",
@@ -1453,5 +1452,11 @@
   "settingsMorningBriefTime": "Ora rezumatului",
   "reviewTrickyWord": "Cuvânt dificil",
   "reviewCalmVisuals": "Confort vizual",
-  "reviewTravelMode": "Mod călătorie"
+  "reviewTravelMode": "Mod călătorie",
+  "engagePromptTitle": "Te ajută Deep Focus?",
+  "engagePromptBody": "Dacă te ajută la învățat, o notă rapidă sau o recomandare unui prieten înseamnă mult.",
+  "engageRate": "Evaluează aplicația",
+  "engageDone": "Nu mai întreba",
+  "engageShareAchievement": "Tocmai am încheiat o sesiune de concentrare de {minutes} minute, fără distrageri, în Deep Focus 🎯\nTemporizator de studiu, carduri inteligente și planificator, chiar și offline:",
+  "engageShareGeneral": "Învăț mai inteligent cu Deep Focus — temporizator Pomodoro offline, carduri inteligente și sarcini într-o singură aplicație liniștită 📚✨\nÎncearc-o gratuit pe Google Play:"
 }

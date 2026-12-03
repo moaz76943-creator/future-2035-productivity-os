@@ -1424,7 +1424,6 @@
   "faqGamesQ": "ما الألعاب؟",
   "faqGamesA": "ست ألعاب تدرّبك على الرزمة دون أن تمس جدول مراجعتك. الجولة اليومية تجمع أصعب البطاقات من كل الرزم. الميداليات تعرض أفضل نتيجة: برونزية 60%، فضية 80%، ذهبية 95%.",
   "inviteFriendTitle": "ادعُ صديقاً",
-  "inviteFriendText": "أستخدم Deep Focus: بطاقات تعلّم هادئة ومؤقّت تركيز ومخطِّط. بلا حساب وبياناتك تبقى على هاتفك. حمّله من هنا:",
   "gameShareChallenge": "حصلت على {right} من {total} في \"{game}\". هل تستطيع التغلب عليّ؟",
   "notifDailyRoundTitle": "الجولة اليومية جاهزة",
   "notifDailyRoundBody": "لعبة قصيرة تُبقي كلماتك طازجة.",
@@ -1453,5 +1452,11 @@
   "settingsMorningBriefTime": "وقت الملخص",
   "reviewTrickyWord": "كلمة متعثرة",
   "reviewCalmVisuals": "الراحة البصرية",
-  "reviewTravelMode": "وضع السفر"
+  "reviewTravelMode": "وضع السفر",
+  "engagePromptTitle": "هل يفيدك Deep Focus؟",
+  "engagePromptBody": "إن كان يساعدك في دراستك، فتقييم سريع أو مشاركته مع صديق يعني لنا الكثير.",
+  "engageRate": "قيّم التطبيق",
+  "engageDone": "لا تسألني مرة أخرى",
+  "engageShareAchievement": "أنهيت للتو جلسة تركيز لمدة {minutes} دقيقة بدون تشتيت على تطبيق Deep Focus 🎯\nمؤقت دراسة وبطاقات ذكية تعمل بدون إنترنت:",
+  "engageShareGeneral": "أذاكر وأنظّم وقتي على تطبيق Deep Focus — مؤقت بومودورو، بطاقات ذكية، ومهام في مكان واحد وبدون إنترنت 📚✨\nجرّبه مجاناً من هنا:"
 }

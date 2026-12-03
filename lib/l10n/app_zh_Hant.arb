@@ -1424,7 +1424,6 @@
   "faqGamesQ": "遊戲是什麼？",
   "faqGamesA": "六種遊戲用來練習牌組，不會影響你的複習計畫。每日一輪會混合所有牌組中最難的卡片。獎牌顯示你的最高分：銅牌 60%，銀牌 80%，金牌 95%。",
   "inviteFriendTitle": "邀請朋友",
-  "inviteFriendText": "我在用 Deep Focus：平靜的單字卡、專注計時器和規劃器。不需帳號，資料只保存在手機上。在這裡取得：",
   "gameShareChallenge": "我在「{game}」中答對了 {right}/{total}，你能贏我嗎？",
   "notifDailyRoundTitle": "每日一輪已就緒",
   "notifDailyRoundBody": "一個小遊戲讓你的單字保持新鮮。",
@@ -1453,5 +1452,11 @@
   "settingsMorningBriefTime": "摘要時間",
   "reviewTrickyWord": "難記的詞",
   "reviewCalmVisuals": "護眼模式",
-  "reviewTravelMode": "出行模式"
+  "reviewTravelMode": "出行模式",
+  "engagePromptTitle": "Deep Focus 對你有幫助嗎？",
+  "engagePromptBody": "如果它對你的學習有幫助，快速評分或分享給朋友對我們意義重大。",
+  "engageRate": "為應用程式評分",
+  "engageDone": "不再詢問",
+  "engageShareAchievement": "我剛在 Deep Focus 完成了一次 {minutes} 分鐘的專注學習，全程無干擾 🎯\n離線學習計時器、智慧記憶卡片和每日計畫：",
+  "engageShareGeneral": "我用 Deep Focus 更有效率地學習——離線番茄鐘、智慧記憶卡片和任務，盡在一個寧靜的應用程式 📚✨\n在 Google Play 免費試用："
 }

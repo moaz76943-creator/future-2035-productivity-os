@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Oyunlar nedir?",
   "faqGamesA": "Altı oyun, tekrar takvimine dokunmadan bir desteyi çalıştırır. Günlük tur tüm destelerin en zor kartlarını karıştırır. Madalyalar en iyi skorunu gösterir: bronz %60, gümüş %80, altın %95.",
   "inviteFriendTitle": "Arkadaşını davet et",
-  "inviteFriendText": "Deep Focus kullanıyorum: sakin çalışma kartları, odak zamanlayıcısı ve planlayıcı. Hesap gerekmez, verilerin telefonunda kalır. Buradan indir:",
   "gameShareChallenge": "\"{game}\" oyununda {total} sorudan {right} doğru yaptım. Beni geçebilir misin?",
   "notifDailyRoundTitle": "Günlük tur hazır",
   "notifDailyRoundBody": "Kısa bir oyun kelimelerini taze tutar.",
@@ -1453,5 +1452,11 @@
   "settingsMorningBriefTime": "Özet saati",
   "reviewTrickyWord": "Zor kelime",
   "reviewCalmVisuals": "Göz konforu",
-  "reviewTravelMode": "Seyahat modu"
+  "reviewTravelMode": "Seyahat modu",
+  "engagePromptTitle": "Deep Focus işine yarıyor mu?",
+  "engagePromptBody": "Çalışmanıza yardımcı oluyorsa, kısa bir puan ya da bir arkadaşınla paylaşmak bizim için çok değerli.",
+  "engageRate": "Uygulamayı puanla",
+  "engageDone": "Bir daha sorma",
+  "engageShareAchievement": "Deep Focus’ta az önce {minutes} dakikalık dikkat dağıtmayan bir odak oturumunu tamamladım 🎯\nÇevrimdışı çalışma zamanlayıcısı, akıllı kartlar ve günlük planlayıcı:",
+  "engageShareGeneral": "Deep Focus ile daha akıllı çalışıyorum — çevrimdışı Pomodoro zamanlayıcısı, akıllı kartlar ve görevler tek sakin uygulamada 📚✨\nGoogle Play’de ücretsiz deneyin:"
 }

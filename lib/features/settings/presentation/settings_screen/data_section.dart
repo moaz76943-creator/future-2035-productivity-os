@@ -92,7 +92,7 @@ class _DataAboutSection extends ConsumerWidget {
               key: const ValueKey('settings-invite'),
               icon: Icons.person_add_alt_1_outlined,
               title: l10n.inviteFriendTitle,
-              onTap: () => shareText(context, '${l10n.inviteFriendText}\n$appDownloadLink'),
+              onTap: () => shareApp(context),
             ),
             _NavRow(
               key: const ValueKey('settings-error-log'),

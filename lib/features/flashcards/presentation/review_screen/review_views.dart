@@ -271,6 +271,7 @@ extension _ReviewViews on _ReviewScreenState {
             ],
           ),
         ),
+        const EngagementCard(),
         if (_practice) ...[
           const SizedBox(height: Space.lg),
           Row(

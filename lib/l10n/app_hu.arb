@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Mik a játékok?",
   "faqGamesA": "Hat játék gyakorolja a paklit anélkül, hogy az ismétlési ütemtervedhez nyúlna. A napi kör az összes pakli legnehezebb kártyáit keveri. Az érmek a legjobb eredményedet mutatják: bronz 60%, ezüst 80%, arany 95%.",
   "inviteFriendTitle": "Hívj meg egy barátot",
-  "inviteFriendText": "A Deep Focust használom: nyugodt tanulókártyák, fókuszidőzítő és tervező. Fiók nélkül, az adataid a telefonodon maradnak. Innen töltheted le:",
   "gameShareChallenge": "A(z) \"{game}\" játékban {total}-ból {right} jó lett. Le tudsz győzni?",
   "notifDailyRoundTitle": "A napi kör készen áll",
   "notifDailyRoundBody": "Egy rövid játék frissen tartja a szavaidat.",
@@ -1453,5 +1452,11 @@
   "settingsMorningBriefTime": "Összefoglaló ideje",
   "reviewTrickyWord": "Nehéz szó",
   "reviewCalmVisuals": "Szemkímélő mód",
-  "reviewTravelMode": "Utazó mód"
+  "reviewTravelMode": "Utazó mód",
+  "engagePromptTitle": "Segít a Deep Focus?",
+  "engagePromptBody": "Ha segít a tanulásban, egy gyors értékelés vagy a barátoddal való megosztás sokat jelent.",
+  "engageRate": "Alkalmazás értékelése",
+  "engageDone": "Ne kérdezz újra",
+  "engageShareAchievement": "Épp most fejeztem be egy {minutes} perces, zavartalan fókuszülést a Deep Focusban 🎯\nTanulási időzítő, okos kártyák és napi tervező internet nélkül is:",
+  "engageShareGeneral": "Okosabban tanulok a Deep Focusszal — offline Pomodoro időzítő, okos kártyák és feladatok egyetlen nyugodt appban 📚✨\nPróbáld ki ingyen a Google Playen:"
 }

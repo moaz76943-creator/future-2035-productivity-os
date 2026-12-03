@@ -320,3 +320,4 @@
   47342 total
 
 Flashcard games: lib/features/flashcards/presentation/card_game_screen.dart (+ card_game_screen/ parts: match_board, drill_board, game_tile, game_speaker, game_summary); rules lib/features/flashcards/domain/card_game.dart; entry: deck side panel (deck_screen/deck_menu.dart); route Routes.cardGame
+Rate/share card (after a finished focus session or study round): lib/features/engagement/ (domain/engagement_policy.dart rules, data/engagement_repository.dart, presentation/engagement_card.dart, engagement_share.dart); store bridge lib/core/platform/store_launcher.dart + StoreBridge.kt

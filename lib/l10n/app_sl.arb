@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Kaj so igre?",
   "faqGamesA": "Šest iger vadi kupček, ne da bi se dotaknilo načrta ponavljanja. Dnevni krog meša najtežje kartice iz vseh kupčkov. Medalje kažejo najboljši rezultat: bron 60 %, srebro 80 %, zlato 95 %.",
   "inviteFriendTitle": "Povabi prijatelja",
-  "inviteFriendText": "Uporabljam Deep Focus: mirne učne kartice, časovnik osredotočenosti in načrtovalnik. Brez računa, podatki ostanejo v telefonu. Prenesi ga tukaj:",
   "gameShareChallenge": "V \"{game}\" sem dosegel {right} od {total}. Me lahko premagaš?",
   "notifDailyRoundTitle": "Dnevni krog je pripravljen",
   "notifDailyRoundBody": "Kratka igra ohranja tvoje besede sveže.",
@@ -1453,5 +1452,11 @@
   "settingsMorningBriefTime": "Čas povzetka",
   "reviewTrickyWord": "Težka beseda",
   "reviewCalmVisuals": "Udobje za oči",
-  "reviewTravelMode": "Način potovanja"
+  "reviewTravelMode": "Način potovanja",
+  "engagePromptTitle": "Vam Deep Focus pomaga?",
+  "engagePromptBody": "Če vam pomaga pri učenju, hitra ocena ali deljenje s prijateljem veliko pomeni.",
+  "engageRate": "Oceni aplikacijo",
+  "engageDone": "Ne vprašaj več",
+  "engageShareAchievement": "Pravkar sem končal(a) {minutes}-minutno osredotočeno sejo brez motenj v Deep Focus 🎯\nUčni časovnik, pametne kartice in dnevni načrtovalnik tudi brez interneta:",
+  "engageShareGeneral": "Učim se pametneje z Deep Focus — Pomodoro časovnik brez interneta, pametne kartice in naloge v eni mirni aplikaciji 📚✨\nBrezplačno preizkusite v Google Play:"
 }

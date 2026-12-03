@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Hva er spillene?",
   "faqGamesA": "Seks spill trener en kortstokk uten å røre repetisjonsplanen din. Dagens runde blander de vanskeligste kortene fra alle stokker. Medaljer viser din beste poengsum: bronse 60 %, sølv 80 %, gull 95 %.",
   "inviteFriendTitle": "Inviter en venn",
-  "inviteFriendText": "Jeg bruker Deep Focus: rolige studiekort, fokustimer og planlegger. Ingen konto, og dataene dine blir på telefonen. Last ned her:",
   "gameShareChallenge": "Jeg fikk {right} av {total} i \"{game}\". Kan du slå meg?",
   "notifDailyRoundTitle": "Dagens runde er klar",
   "notifDailyRoundBody": "Et kort spill holder ordene dine ferske.",
@@ -1453,5 +1452,11 @@
   "settingsMorningBriefTime": "Tidspunkt for oversikt",
   "reviewTrickyWord": "Vanskelig ord",
   "reviewCalmVisuals": "Øyekomfort",
-  "reviewTravelMode": "Reisemodus"
+  "reviewTravelMode": "Reisemodus",
+  "engagePromptTitle": "Hjelper Deep Focus deg?",
+  "engagePromptBody": "Hvis den hjelper deg å studere, betyr en rask vurdering eller deling med en venn mye.",
+  "engageRate": "Vurder appen",
+  "engageDone": "Ikke spør igjen",
+  "engageShareAchievement": "Har nettopp fullført en fokusøkt på {minutes} minutter uten distraksjoner i Deep Focus 🎯\nStudietimer, smarte flashcards og dagsplanlegger – også offline:",
+  "engageShareGeneral": "Jeg studerer smartere med Deep Focus — offline Pomodoro-timer, smarte flashcards og oppgaver i én rolig app 📚✨\nPrøv den gratis på Google Play:"
 }

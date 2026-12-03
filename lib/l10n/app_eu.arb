@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Zer dira jokoak?",
   "faqGamesA": "Sei jokok sorta bat praktikatzen dute errepasoko egutegia ukitu gabe. Eguneko txandak sorta guztietako txartel zailenak nahasten ditu. Dominek zure punturik onena erakusten dute: brontzea 60%, zilarra 80%, urrea 95%.",
   "inviteFriendTitle": "Gonbidatu lagun bat",
-  "inviteFriendText": "Deep Focus erabiltzen dut: ikasteko txartel lasaiak, kontzentrazio-tenporizadorea eta planifikatzailea. Konturik gabe eta datuak telefonoan geratzen dira. Deskargatu hemen:",
   "gameShareChallenge": "\"{game}\" jokoan {total}tik {right} asmatu ditut. Irabaz diezadakezu?",
   "notifDailyRoundTitle": "Eguneko txanda prest dago",
   "notifDailyRoundBody": "Joko labur batek hitzak berriz mantentzen ditu.",
@@ -1453,5 +1452,11 @@
   "settingsMorningBriefTime": "Laburpenaren ordua",
   "reviewTrickyWord": "Hitz zaila",
   "reviewCalmVisuals": "Begi-erosotasuna",
-  "reviewTravelMode": "Bidaia modua"
+  "reviewTravelMode": "Bidaia modua",
+  "engagePromptTitle": "Deep Focus lagungarri zaizu?",
+  "engagePromptBody": "Ikasten laguntzen badizu, balorazio azkar batek edo lagun batekin partekatzeak asko esan nahi du.",
+  "engageRate": "Baloratu aplikazioa",
+  "engageDone": "Ez galdetu berriro",
+  "engageShareAchievement": "Deep Focus-en {minutes} minutuko fokatze saio bat amaitu berri dut distrakziorik gabe 🎯\nIkasteko tenporizadorea, txartel adimentsuak eta planifikatzailea, konexiorik gabe:",
+  "engageShareGeneral": "Hobeto ikasten Deep Focus-ekin — Pomodoro tenporizadorea konexiorik gabe, txartel adimentsuak eta zereginak aplikazio lasai batean 📚✨\nProbatu doan Google Play-n:"
 }

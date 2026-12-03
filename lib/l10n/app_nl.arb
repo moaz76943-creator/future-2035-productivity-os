@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Wat zijn de spellen?",
   "faqGamesA": "Zes spellen oefenen een stapel zonder je herhaalschema aan te raken. De dagelijkse ronde mengt de moeilijkste kaarten van alle stapels. Medailles tonen je beste score: brons 60%, zilver 80%, goud 95%.",
   "inviteFriendTitle": "Nodig een vriend uit",
-  "inviteFriendText": "Ik gebruik Deep Focus: rustige leerkaarten, een focustimer en een planner. Geen account en je gegevens blijven op je telefoon. Download het hier:",
   "gameShareChallenge": "Ik had {right} van de {total} bij \"{game}\". Kun jij mij verslaan?",
   "notifDailyRoundTitle": "De dagelijkse ronde staat klaar",
   "notifDailyRoundBody": "Een kort spel houdt je woorden fris.",
@@ -1453,5 +1452,11 @@
   "settingsMorningBriefTime": "Tijd van het overzicht",
   "reviewTrickyWord": "Lastig woord",
   "reviewCalmVisuals": "Oogcomfort",
-  "reviewTravelMode": "Reismodus"
+  "reviewTravelMode": "Reismodus",
+  "engagePromptTitle": "Helpt Deep Focus je?",
+  "engagePromptBody": "Als het je helpt met studeren, betekent een snelle beoordeling of delen met een vriend veel.",
+  "engageRate": "Beoordeel de app",
+  "engageDone": "Niet meer vragen",
+  "engageShareAchievement": "Zojuist een focussessie van {minutes} minuten zonder afleiding afgerond in Deep Focus 🎯\nStudietimer, slimme flashcards en dagplanner, ook offline:",
+  "engageShareGeneral": "Slimmer studeren met Deep Focus — offline Pomodoro-timer, slimme flashcards en taken in één rustige app 📚✨\nProbeer het gratis op Google Play:"
 }

@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Mitä pelit ovat?",
   "faqGamesA": "Kuusi peliä harjoittaa pakkaa koskematta kertausaikatauluusi. Päivän kierros sekoittaa kaikkien pakkojen vaikeimmat kortit. Mitalit näyttävät parhaan tuloksesi: pronssi 60 %, hopea 80 %, kulta 95 %.",
   "inviteFriendTitle": "Kutsu ystävä",
-  "inviteFriendText": "Käytän Deep Focusta: rauhallisia opintokortteja, keskittymisajastin ja suunnittelija. Ei tiliä, ja tietosi pysyvät puhelimessa. Lataa täältä:",
   "gameShareChallenge": "Sain pelissä \"{game}\" {right}/{total}. Voitatko minut?",
   "notifDailyRoundTitle": "Päivän kierros on valmis",
   "notifDailyRoundBody": "Lyhyt peli pitää sanasi tuoreina.",
@@ -1453,5 +1452,11 @@
   "settingsMorningBriefTime": "Yhteenvedon aika",
   "reviewTrickyWord": "Hankala sana",
   "reviewCalmVisuals": "Silmille mukava",
-  "reviewTravelMode": "Matkustustila"
+  "reviewTravelMode": "Matkustustila",
+  "engagePromptTitle": "Auttaako Deep Focus?",
+  "engagePromptBody": "Jos se auttaa opiskelussa, nopea arvostelu tai jakaminen ystävälle merkitsee paljon.",
+  "engageRate": "Arvostele sovellus",
+  "engageDone": "Älä kysy uudelleen",
+  "engageShareAchievement": "Suoritin juuri {minutes} minuutin keskittymisjakson ilman häiriöitä Deep Focusissa 🎯\nOpiskeluajastin, älykkäät kortit ja päiväsuunnittelija myös offline-tilassa:",
+  "engageShareGeneral": "Opiskelen fiksummin Deep Focusilla — offline-Pomodoro-ajastin, älykkäät kortit ja tehtävät yhdessä rauhallisessa sovelluksessa 📚✨\nKokeile ilmaiseksi Google Playssa:"
 }

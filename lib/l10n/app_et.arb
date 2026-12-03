@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Mis mängud need on?",
   "faqGamesA": "Kuus mängu harjutavad pakki, ilma et need puudutaksid sinu kordamisgraafikut. Päevane voor segab kõigi pakkide raskeimad kaardid. Medalid näitavad parimat tulemust: pronks 60%, hõbe 80%, kuld 95%.",
   "inviteFriendTitle": "Kutsu sõber",
-  "inviteFriendText": "Kasutan Deep Focusi: rahulikud õppekaardid, keskendumistaimer ja planeerija. Kontot pole vaja ning andmed jäävad telefoni. Laadi alla siit:",
   "gameShareChallenge": "Sain mängus \"{game}\" {right} {total}-st. Kas suudad mind võita?",
   "notifDailyRoundTitle": "Päevane voor on valmis",
   "notifDailyRoundBody": "Lühike mäng hoiab sõnad värskena.",
@@ -1453,5 +1452,11 @@
   "settingsMorningBriefTime": "Kokkuvõtte aeg",
   "reviewTrickyWord": "Raske sõna",
   "reviewCalmVisuals": "Silmade mugavus",
-  "reviewTravelMode": "Reisirežiim"
+  "reviewTravelMode": "Reisirežiim",
+  "engagePromptTitle": "Kas Deep Focus aitab sind?",
+  "engagePromptBody": "Kui see aitab õppida, tähendab kiire hinnang või jagamine sõbraga meile palju.",
+  "engageRate": "Hinda rakendust",
+  "engageDone": "Ära enam küsi",
+  "engageShareAchievement": "Lõpetasin just Deep Focusis {minutes}-minutilise häirimatu keskendumisseansi 🎯\nÕpitaimer, nutikad kaardid ja päevaplaneerija ka ilma internetita:",
+  "engageShareGeneral": "Õpin targemini Deep Focusiga — Pomodoro taimer ilma internetita, nutikad kaardid ja ülesanded ühes rahulikus rakenduses 📚✨\nProovi tasuta Google Plays:"
 }

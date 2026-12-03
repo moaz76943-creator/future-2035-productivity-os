@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Các trò chơi là gì?",
   "faqGamesA": "Sáu trò chơi giúp luyện một bộ thẻ mà không đụng đến lịch ôn tập của bạn. Lượt hằng ngày trộn các thẻ khó nhất từ mọi bộ. Huy chương cho thấy điểm cao nhất của bạn: đồng 60%, bạc 80%, vàng 95%.",
   "inviteFriendTitle": "Mời bạn bè",
-  "inviteFriendText": "Mình dùng Deep Focus: thẻ học nhẹ nhàng, đồng hồ tập trung và trình lập kế hoạch. Không cần tài khoản, dữ liệu ở lại trên điện thoại. Tải về tại đây:",
   "gameShareChallenge": "Mình được {right} trên {total} ở \"{game}\". Bạn có thắng được mình không?",
   "notifDailyRoundTitle": "Lượt hằng ngày đã sẵn sàng",
   "notifDailyRoundBody": "Một trò chơi ngắn giúp từ vựng của bạn luôn mới.",
@@ -1453,5 +1452,11 @@
   "settingsMorningBriefTime": "Giờ tóm tắt",
   "reviewTrickyWord": "Từ khó",
   "reviewCalmVisuals": "Dễ chịu cho mắt",
-  "reviewTravelMode": "Chế độ di chuyển"
+  "reviewTravelMode": "Chế độ di chuyển",
+  "engagePromptTitle": "Deep Focus có giúp ích cho bạn?",
+  "engagePromptBody": "Nếu ứng dụng giúp việc học của bạn, một đánh giá nhanh hoặc chia sẻ cho bạn bè có ý nghĩa rất lớn.",
+  "engageRate": "Đánh giá ứng dụng",
+  "engageDone": "Không hỏi lại",
+  "engageShareAchievement": "Vừa hoàn thành phiên tập trung {minutes} phút không xao nhãng trên Deep Focus 🎯\nĐồng hồ học, thẻ ghi nhớ thông minh và kế hoạch ngày, dùng được cả khi offline:",
+  "engageShareGeneral": "Học thông minh hơn với Deep Focus — đồng hồ Pomodoro offline, thẻ ghi nhớ thông minh và công việc trong một ứng dụng nhẹ nhàng 📚✨\nDùng thử miễn phí trên Google Play:"
 }

@@ -1424,7 +1424,6 @@
   "faqGamesQ": "¿Qué son los juegos?",
   "faqGamesA": "Seis juegos practican un mazo sin tocar tu calendario de repaso. La ronda diaria mezcla las tarjetas más difíciles de todos los mazos. Las medallas muestran tu mejor puntuación: bronce 60 %, plata 80 %, oro 95 %.",
   "inviteFriendTitle": "Invita a un amigo",
-  "inviteFriendText": "Uso Deep Focus: tarjetas de estudio tranquilas, temporizador de concentración y planificador. Sin cuenta y tus datos se quedan en el móvil. Descárgalo aquí:",
   "gameShareChallenge": "Acerté {right} de {total} en \"{game}\". ¿Puedes ganarme?",
   "notifDailyRoundTitle": "La ronda diaria está lista",
   "notifDailyRoundBody": "Un juego corto mantiene frescas tus palabras.",
@@ -1453,5 +1452,11 @@
   "settingsMorningBriefTime": "Hora del resumen",
   "reviewTrickyWord": "Palabra difícil",
   "reviewCalmVisuals": "Comodidad visual",
-  "reviewTravelMode": "Modo viaje"
+  "reviewTravelMode": "Modo viaje",
+  "engagePromptTitle": "¿Te ayuda Deep Focus?",
+  "engagePromptBody": "Si te ayuda a estudiar, una valoración rápida o compartirlo con un amigo significa mucho.",
+  "engageRate": "Valorar la app",
+  "engageDone": "No volver a preguntar",
+  "engageShareAchievement": "Acabo de completar una sesión de enfoque de {minutes} minutos sin distracciones en Deep Focus 🎯\nTemporizador de estudio, tarjetas inteligentes y planificador sin conexión:",
+  "engageShareGeneral": "Estudio mejor con Deep Focus: temporizador Pomodoro sin conexión, tarjetas inteligentes y tareas en una app tranquila 📚✨\nPruébala gratis en Google Play:"
 }

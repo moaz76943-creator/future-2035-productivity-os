@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Oyunlar nədir?",
   "faqGamesA": "Altı oyun dəstə baxış cədvəlinizə toxunmadan məşq etdirir. Gündəlik raund bütün dəstlərin ən çətin kartlarını qarışdırır. Medallar ən yaxşı nəticəni göstərir: bürünc 60%, gümüş 80%, qızıl 95%.",
   "inviteFriendTitle": "Dostunu dəvət et",
-  "inviteFriendText": "Mən Deep Focus istifadə edirəm: sakit kartlar, fokus taymeri və planlaşdırıcı. Hesab lazım deyil, məlumatların telefonunda qalır. Buradan əldə et:",
   "gameShareChallenge": "\"{game}\" oyununda {total} sualdan {right} düz cavab verdim. Məni keçə bilərsən?",
   "notifDailyRoundTitle": "Gündəlik raund hazırdır",
   "notifDailyRoundBody": "Qısa oyun sözlərinizi təzə saxlayır.",
@@ -1453,5 +1452,11 @@
   "settingsMorningBriefTime": "Xülasə vaxtı",
   "reviewTrickyWord": "Çətin söz",
   "reviewCalmVisuals": "Vizual rahatlıq",
-  "reviewTravelMode": "Səyahət rejimi"
+  "reviewTravelMode": "Səyahət rejimi",
+  "engagePromptTitle": "Deep Focus sizə kömək edir?",
+  "engagePromptBody": "Təhsilinizə kömək edirsə, sürətli qiymətləndirmə və ya dostla paylaşmaq bizim üçün çox dəyərlidir.",
+  "engageRate": "Tətbiqi qiymətləndir",
+  "engageDone": "Bir daha soruşma",
+  "engageShareAchievement": "Deep Focus-da indicə {minutes} dəqiqəlik diqqəti yayındırmayan fokus sessiyasını tamamladım 🎯\nOflayn dərs taymeri, ağıllı kartlar və gündəlik planlaşdırıcı:",
+  "engageShareGeneral": "Deep Focus ilə daha ağıllı oxuyuram — oflayn Pomodoro taymeri, ağıllı kartlar və tapşırıqlar bir sakit tətbiqdə 📚✨\nGoogle Play-də pulsuz sınayın:"
 }

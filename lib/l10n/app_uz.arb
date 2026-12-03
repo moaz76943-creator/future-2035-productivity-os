@@ -1424,7 +1424,6 @@
   "faqGamesQ": "O‘yinlar nima?",
   "faqGamesA": "Oltita o‘yin takrorlash jadvalingizga tegmasdan to‘plamni mashq qildiradi. Kunlik raund barcha to‘plamlardagi eng qiyin kartalarni aralashtiradi. Medallar eng yaxshi natijani ko‘rsatadi: bronza 60%, kumush 80%, oltin 95%.",
   "inviteFriendTitle": "Do‘stingizni taklif qiling",
-  "inviteFriendText": "Men Deep Focus’dan foydalanaman: sokin kartalar, fokus taymeri va rejalashtirgich. Hisob shart emas, ma’lumotlar telefoningizda qoladi. Bu yerdan oling:",
   "gameShareChallenge": "\"{game}\" o‘yinida {total} tadan {right} tasini topdim. Meni yenga olasizmi?",
   "notifDailyRoundTitle": "Kunlik raund tayyor",
   "notifDailyRoundBody": "Qisqa o‘yin so‘zlaringizni yangi saqlaydi.",
@@ -1453,5 +1452,11 @@
   "settingsMorningBriefTime": "Xulosa vaqti",
   "reviewTrickyWord": "Qiyin so‘z",
   "reviewCalmVisuals": "Ko‘z qulayligi",
-  "reviewTravelMode": "Sayohat rejimi"
+  "reviewTravelMode": "Sayohat rejimi",
+  "engagePromptTitle": "Deep Focus sizga yordam beryaptimi?",
+  "engagePromptBody": "Agar u o‘qishingizga yordam bersa, tezkor baho yoki do‘stga ulashish biz uchun juda muhim.",
+  "engageRate": "Ilovani baholash",
+  "engageDone": "Boshqa so‘ramaslik",
+  "engageShareAchievement": "Deep Focus’da hozirgina chalg‘imasdan {minutes} daqiqalik fokus seansini yakunladim 🎯\nOflayn o‘qish taymeri, aqlli kartochkalar va kunlik rejalashtirgich:",
+  "engageShareGeneral": "Deep Focus bilan aqlliroq o‘qiyman — oflayn Pomodoro taymeri, aqlli kartochkalar va vazifalar bitta sokin ilovada 📚✨\nGoogle Play’da bepul sinab ko‘ring:"
 }

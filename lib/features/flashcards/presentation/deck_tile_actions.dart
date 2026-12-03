@@ -10,6 +10,7 @@ import '../../../core/database/app_database.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../shared/share_text.dart';
+import '../../engagement/presentation/engagement_share.dart';
 import '../../../shared/widgets/dialogs.dart';
 import '../application/deck_order.dart';
 import '../application/flashcards_providers.dart';
@@ -91,7 +92,7 @@ Future<void> showDeckActions(BuildContext context, WidgetRef ref, DeckRow deck) 
     case 'share':
       try {
         final json = await repo.exportDeck(deck.id);
-        if (context.mounted) await shareJsonFile(context, deck.name, json);
+        if (context.mounted) await shareJsonFile(context, deck.name, json, message: generalShareText(l10n));
       } on Object {
         if (context.mounted) showMessage(context, l10n.errorGenericMessage);
       }

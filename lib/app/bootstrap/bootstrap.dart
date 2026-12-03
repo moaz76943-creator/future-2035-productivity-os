@@ -16,6 +16,8 @@ import '../../core/diagnostics/error_log.dart';
 import '../../core/providers/core_providers.dart';
 import '../../core/security/secret_store.dart';
 import '../../core/theme/deep_focus_visuals.dart';
+import '../../core/time/clock.dart';
+import '../../features/engagement/data/engagement_repository.dart';
 import '../../features/notifications/data/notification_service.dart';
 import '../../features/settings/application/settings_providers.dart';
 import '../../features/settings/data/settings_repository.dart';
@@ -57,6 +59,11 @@ Future<void> bootstrap() async {
     final key = await obtainDatabaseKey(secrets, databaseExists: await file.exists());
     db = AppDatabase(openEncryptedDatabase(file: file, hexKey: key));
     final settings = await SettingsRepository(db).load();
+    try {
+      await EngagementRepository(db).touchFirstOpen(const SystemClock().now());
+    } on Object {
+      // Only starts the wait before the optional rate/share card.
+    }
     await LocalNotificationService.shared
         .init(settings)
         .timeout(const Duration(seconds: 5), onTimeout: () {});
