@@ -4312,7 +4312,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Choose Pomodoro, a countdown or open time and press Start; breaks can follow automatically. In Settings you can pick the end sound, turn on Do Not Disturb while focusing, and play your nature sounds with each session.';
+      'Choose Pomodoro, a countdown or open time and press Start; breaks can follow automatically. On the Focus screen, below the session plan, pick the end sound and the nature sounds for each session. Turn on Do Not Disturb while focusing in Settings.';
 
   @override
   String get faqSoundsQ => 'Can I mix nature sounds?';
@@ -5084,6 +5084,129 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Gold';
+
+  @override
+  String get gameSentenceTitle => 'Complete the sentence';
+
+  @override
+  String get gameNeedSentences =>
+      'Add at least 4 cards whose example sentence contains the word to play this game.';
+
+  @override
+  String get gameStatsTitle => 'Games';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rounds',
+      one: '1 round',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'What are the games?';
+
+  @override
+  String get faqGamesA =>
+      'Six games practise a deck without touching your review schedule. The Daily round mixes the hardest cards of all decks. Medals show your best score: bronze 60%, silver 80%, gold 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Invite a friend';
+
+  @override
+  String get inviteFriendText =>
+      'I use Deep Focus: calm flashcards, a focus timer and a planner. No account, and your data stays on your phone. Get it here:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'I got $right of $total in \"$game\". Can you beat me?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Daily round is ready';
+
+  @override
+  String get notifDailyRoundBody => 'A short game keeps your words fresh.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Daily round reminder';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Once a day, only when 4 cards can be played. Off by default.';
+
+  @override
+  String get packTopicHome => 'Home';
+
+  @override
+  String get packTopicLife => 'Life';
+
+  @override
+  String get packTopicStudy => 'Study';
+
+  @override
+  String get packTopicWorld => 'World';
+
+  @override
+  String get packTopicStudyWork => 'Study and work';
+
+  @override
+  String get packTopicDailyLife => 'Daily life';
+
+  @override
+  String get packTopicBasics => 'Basics';
+
+  @override
+  String get packTopicAdvanced => 'Advanced topics';
+
+  @override
+  String get packTopicTravel => 'Travel';
+
+  @override
+  String get packTopicWork => 'Work';
+
+  @override
+  String get packTopicHealth => 'Health';
+
+  @override
+  String get packTopicCareerTravel => 'Career and travel';
+
+  @override
+  String get packTopicSocietyTech => 'Society and technology';
+
+  @override
+  String get packTopicFoodDrink => 'Food and drink';
+
+  @override
+  String get notifBriefTitle => 'Your day';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Tasks today: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Cards due: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Next prayer: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Morning summary';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Today\'s tasks, due cards and the next prayer in one note';
+
+  @override
+  String get settingsMorningBriefTime => 'Summary time';
 }
 
 /// The translations for English, as used in the United Kingdom (`en_GB`).

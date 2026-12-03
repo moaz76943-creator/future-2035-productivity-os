@@ -4401,7 +4401,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Alege Pomodoro, cronometru invers sau timp liber și apasă Pornește; pauzele pot urma automat. În Setări poți alege sunetul de final, poți activa Nu deranja în timpul concentrării și poți reda sunetele din natură la fiecare sesiune.';
+      'Alege Pomodoro, cronometru invers sau timp liber și apasă Pornește; pauzele pot urma automat. Pe ecranul de concentrare, sub planul sesiunilor, alegi sunetul de final și sunetele din natură pentru fiecare sesiune. Activezi Nu deranja în timpul concentrării din Setări.';
 
   @override
   String get faqSoundsQ => 'Pot combina sunete din natură?';
@@ -5180,4 +5180,127 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Aur';
+
+  @override
+  String get gameSentenceTitle => 'Completează propoziția';
+
+  @override
+  String get gameNeedSentences =>
+      'Adaugă cel puțin 4 cartonașe al căror exemplu conține cuvântul pentru a juca acest joc.';
+
+  @override
+  String get gameStatsTitle => 'Jocuri';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count runde',
+      one: '1 rundă',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Ce sunt jocurile?';
+
+  @override
+  String get faqGamesA =>
+      'Șase jocuri exersează un pachet fără să atingă programul tău de recapitulare. Runda zilnică amestecă cele mai grele cartonașe din toate pachetele. Medaliile arată cel mai bun scor: bronz 60%, argint 80%, aur 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Invită un prieten';
+
+  @override
+  String get inviteFriendText =>
+      'Folosesc Deep Focus: cartonașe de studiu liniștite, cronometru de concentrare și planificator. Fără cont, iar datele rămân pe telefon. Descarcă de aici:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Am făcut $right din $total la \"$game\". Mă poți întrece?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Runda zilnică este gata';
+
+  @override
+  String get notifDailyRoundBody => 'Un joc scurt îți păstrează cuvintele proaspete.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Memento pentru runda zilnică';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'O dată pe zi, doar când sunt 4 cartonașe de jucat. Dezactivat implicit.';
+
+  @override
+  String get packTopicHome => 'Casă';
+
+  @override
+  String get packTopicLife => 'Viață';
+
+  @override
+  String get packTopicStudy => 'Studiu';
+
+  @override
+  String get packTopicWorld => 'Lume';
+
+  @override
+  String get packTopicStudyWork => 'Studiu și muncă';
+
+  @override
+  String get packTopicDailyLife => 'Viața de zi cu zi';
+
+  @override
+  String get packTopicBasics => 'Noțiuni de bază';
+
+  @override
+  String get packTopicAdvanced => 'Subiecte avansate';
+
+  @override
+  String get packTopicTravel => 'Călătorii';
+
+  @override
+  String get packTopicWork => 'Muncă';
+
+  @override
+  String get packTopicHealth => 'Sănătate';
+
+  @override
+  String get packTopicCareerTravel => 'Carieră și călătorii';
+
+  @override
+  String get packTopicSocietyTech => 'Societate și tehnologie';
+
+  @override
+  String get packTopicFoodDrink => 'Mâncare și băutură';
+
+  @override
+  String get notifBriefTitle => 'Ziua ta';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Sarcini azi: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Cartonașe de repetat: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Următoarea rugăciune: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Rezumatul dimineții';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Sarcinile de azi, cartonașele de repetat și următoarea rugăciune într-o singură notificare';
+
+  @override
+  String get settingsMorningBriefTime => 'Ora rezumatului';
 }

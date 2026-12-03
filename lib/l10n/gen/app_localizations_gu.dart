@@ -4369,7 +4369,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'પોમોડોરો, કાઉન્ટડાઉન અથવા મુક્ત સમય પસંદ કરો અને શરૂ કરો દબાવો; વિરામ આપમેળે આવી શકે છે. સેટિંગમાં તમે પૂર્ણતા અવાજ પસંદ કરી શકો છો, ફોકસ કરતી વખતે ખલેલ પાડશો નહીં ચાલુ કરી શકો છો અને દરેક સત્ર સાથે પ્રકૃતિના અવાજો વગાડી શકો છો.';
+      'પોમોડોરો, કાઉન્ટડાઉન અથવા મુક્ત સમય પસંદ કરો અને શરૂ કરો દબાવો; વિરામ આપમેળે આવી શકે છે. ફોકસ સ્ક્રીન પર સત્ર યોજનાની નીચે પૂર્ણતા અવાજ અને દરેક સત્ર માટે પ્રકૃતિના અવાજો પસંદ કરો. ફોકસ કરતી વખતે ખલેલ પાડશો નહીં સેટિંગમાં ચાલુ કરો.';
 
   @override
   String get faqSoundsQ => 'શું હું પ્રકૃતિના અવાજો ભેળવી શકું?';
@@ -5141,4 +5141,127 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'સોનું';
+
+  @override
+  String get gameSentenceTitle => 'વાક્ય પૂર્ણ કરો';
+
+  @override
+  String get gameNeedSentences =>
+      'આ રમત રમવા માટે ઓછામાં ઓછા 4 કાર્ડ ઉમેરો, જેના ઉદાહરણમાં શબ્દ હોય.';
+
+  @override
+  String get gameStatsTitle => 'રમતો';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count રાઉન્ડ',
+      one: '$count રાઉન્ડ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'રમતો શું છે?';
+
+  @override
+  String get faqGamesA =>
+      'છ રમતો તમારા રિવ્યુ શેડ્યૂલને અડ્યા વિના ડેકની પ્રેક્ટિસ કરાવે છે. દૈનિક રાઉન્ડ બધા ડેકના સૌથી અઘરા કાર્ડ ભેગા કરે છે. મેડલ તમારો શ્રેષ્ઠ સ્કોર દર્શાવે છે: બ્રોન્ઝ 60%, સિલ્વર 80%, ગોલ્ડ 95%.';
+
+  @override
+  String get inviteFriendTitle => 'મિત્રને આમંત્રણ આપો';
+
+  @override
+  String get inviteFriendText =>
+      'હું Deep Focus વાપરું છું: શાંત ફ્લેશકાર્ડ, ફોકસ ટાઈમર અને પ્લાનર. એકાઉન્ટ વિના, અને તમારો ડેટા ફોનમાં જ રહે છે. અહીંથી મેળવો:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" માં મને $total માંથી $right મળ્યા. શું તમે મને હરાવી શકો?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'દૈનિક રાઉન્ડ તૈયાર છે';
+
+  @override
+  String get notifDailyRoundBody => 'એક ટૂંકી રમત તમારા શબ્દોને તાજા રાખે છે.';
+
+  @override
+  String get settingsDailyRoundReminder => 'દૈનિક રાઉન્ડ રિમાઇન્ડર';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'દિવસમાં એક વાર, ફક્ત જ્યારે 4 કાર્ડ રમી શકાય ત્યારે. ડિફોલ્ટ રૂપે બંધ.';
+
+  @override
+  String get packTopicHome => 'ઘર';
+
+  @override
+  String get packTopicLife => 'જીવન';
+
+  @override
+  String get packTopicStudy => 'અભ્યાસ';
+
+  @override
+  String get packTopicWorld => 'વિશ્વ';
+
+  @override
+  String get packTopicStudyWork => 'અભ્યાસ અને કામ';
+
+  @override
+  String get packTopicDailyLife => 'દૈનિક જીવન';
+
+  @override
+  String get packTopicBasics => 'મૂળભૂત બાબતો';
+
+  @override
+  String get packTopicAdvanced => 'અદ્યતન વિષયો';
+
+  @override
+  String get packTopicTravel => 'પ્રવાસ';
+
+  @override
+  String get packTopicWork => 'કામ';
+
+  @override
+  String get packTopicHealth => 'આરોગ્ય';
+
+  @override
+  String get packTopicCareerTravel => 'કારકિર્દી અને પ્રવાસ';
+
+  @override
+  String get packTopicSocietyTech => 'સમાજ અને ટેકનોલોજી';
+
+  @override
+  String get packTopicFoodDrink => 'ખોરાક અને પીણાં';
+
+  @override
+  String get notifBriefTitle => 'તમારો દિવસ';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'આજનાં કાર્યો: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'પુનરાવર્તન માટે કાર્ડ: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'આગામી નમાઝ: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'સવારનો સારાંશ';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'આજનાં કાર્યો, પુનરાવર્તન માટેનાં કાર્ડ અને આગામી નમાઝ એક જ સૂચનામાં';
+
+  @override
+  String get settingsMorningBriefTime => 'સારાંશનો સમય';
 }

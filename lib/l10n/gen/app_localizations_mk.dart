@@ -4338,7 +4338,7 @@ class AppLocalizationsMk extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Изберете Pomodoro, одбројување или слободно време и притиснете Почни; паузите може да следат автоматски. Во Поставки можете да го изберете звукот за крај, да вклучите Не вознемирувај при фокус и да ги пуштате звуците од природата со секоја сесија.';
+      'Изберете Pomodoro, одбројување или слободно време и притиснете Почни; паузите може да следат автоматски. На екранот за фокус под планот на сесии изберете го звукот за крај и звуците од природата за секоја сесија. Не вознемирувај при фокус вклучете го во Поставки.';
 
   @override
   String get faqSoundsQ => 'Можам ли да мешам звуци од природата?';
@@ -5114,4 +5114,127 @@ class AppLocalizationsMk extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Злато';
+
+  @override
+  String get gameSentenceTitle => 'Дополни ја реченицата';
+
+  @override
+  String get gameNeedSentences =>
+      'За да ја играш играта, додај најмалку 4 картички чиј пример го содржи зборот.';
+
+  @override
+  String get gameStatsTitle => 'Игри';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count рунди',
+      one: '$count рунда',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Што се игрите?';
+
+  @override
+  String get faqGamesA =>
+      'Шест игри го вежбаат шпилот без да го допираат распоредот за повторување. Дневната рунда ги меша најтешките картички од сите шпилови. Медалите го покажуваат најдобриот резултат: бронза 60%, сребро 80%, злато 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Покани пријател';
+
+  @override
+  String get inviteFriendText =>
+      'Користам Deep Focus: мирни картички за учење, тајмер за фокус и планер. Без профил, а податоците остануваат на телефонот. Преземи овде:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Имам $right од $total во \"$game\". Можеш ли да ме победиш?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Дневната рунда е подготвена';
+
+  @override
+  String get notifDailyRoundBody => 'Кратка игра ги одржува зборовите свежи.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Потсетник за дневна рунда';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Еднаш дневно, само кога може да се игра со 4 картички. Исклучено по подразбирање.';
+
+  @override
+  String get packTopicHome => 'Дом';
+
+  @override
+  String get packTopicLife => 'Живот';
+
+  @override
+  String get packTopicStudy => 'Учење';
+
+  @override
+  String get packTopicWorld => 'Свет';
+
+  @override
+  String get packTopicStudyWork => 'Учење и работа';
+
+  @override
+  String get packTopicDailyLife => 'Секојдневие';
+
+  @override
+  String get packTopicBasics => 'Основи';
+
+  @override
+  String get packTopicAdvanced => 'Напредни теми';
+
+  @override
+  String get packTopicTravel => 'Патување';
+
+  @override
+  String get packTopicWork => 'Работа';
+
+  @override
+  String get packTopicHealth => 'Здравје';
+
+  @override
+  String get packTopicCareerTravel => 'Кариера и патување';
+
+  @override
+  String get packTopicSocietyTech => 'Општество и технологија';
+
+  @override
+  String get packTopicFoodDrink => 'Храна и пијалоци';
+
+  @override
+  String get notifBriefTitle => 'Вашиот ден';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Задачи денес: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Картички за повторување: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Следна молитва: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Утрински преглед';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Денешните задачи, картичките за повторување и следната молитва во едно известување';
+
+  @override
+  String get settingsMorningBriefTime => 'Време на прегледот';
 }

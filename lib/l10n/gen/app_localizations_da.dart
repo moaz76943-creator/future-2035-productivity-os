@@ -4327,7 +4327,7 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Vælg Pomodoro, nedtælling eller fri tid, og tryk på Start; pauser kan følge automatisk. Under Indstillinger kan du vælge slutlyden, slå Forstyr ikke til under fokus og afspille dine naturlyde ved hver session.';
+      'Vælg Pomodoro, nedtælling eller fri tid, og tryk på Start; pauser kan følge automatisk. På fokusskærmen under sessionsplanen vælger du slutlyden og naturlydene til hver session. Slå Forstyr ikke til under fokus i Indstillinger.';
 
   @override
   String get faqSoundsQ => 'Kan jeg blande naturlyde?';
@@ -5098,4 +5098,127 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Guldmedalje';
+
+  @override
+  String get gameSentenceTitle => 'Fuldfør sætningen';
+
+  @override
+  String get gameNeedSentences =>
+      'Tilføj mindst 4 kort, hvis eksempel indeholder ordet, for at spille dette spil.';
+
+  @override
+  String get gameStatsTitle => 'Spil';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count runder',
+      one: '1 runde',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Hvad er spillene?';
+
+  @override
+  String get faqGamesA =>
+      'Seks spil træner et sæt uden at røre din genopfriskningsplan. Dagens runde blander de sværeste kort fra alle sæt. Medaljer viser din bedste score: bronze 60 %, sølv 80 %, guld 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Inviter en ven';
+
+  @override
+  String get inviteFriendText =>
+      'Jeg bruger Deep Focus: rolige kort, en fokustimer og en planlægger. Ingen konto, og dine data bliver på telefonen. Hent den her:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Jeg fik $right ud af $total i \"$game\". Kan du slå mig?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Dagens runde er klar';
+
+  @override
+  String get notifDailyRoundBody => 'Et kort spil holder dine ord friske.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Påmindelse om dagens runde';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Én gang om dagen, kun når 4 kort kan spilles. Slået fra som standard.';
+
+  @override
+  String get packTopicHome => 'Hjem';
+
+  @override
+  String get packTopicLife => 'Liv';
+
+  @override
+  String get packTopicStudy => 'Studier';
+
+  @override
+  String get packTopicWorld => 'Verden';
+
+  @override
+  String get packTopicStudyWork => 'Studier og arbejde';
+
+  @override
+  String get packTopicDailyLife => 'Hverdagsliv';
+
+  @override
+  String get packTopicBasics => 'Grundlæggende';
+
+  @override
+  String get packTopicAdvanced => 'Avancerede emner';
+
+  @override
+  String get packTopicTravel => 'Rejser';
+
+  @override
+  String get packTopicWork => 'Arbejde';
+
+  @override
+  String get packTopicHealth => 'Sundhed';
+
+  @override
+  String get packTopicCareerTravel => 'Karriere og rejser';
+
+  @override
+  String get packTopicSocietyTech => 'Samfund og teknologi';
+
+  @override
+  String get packTopicFoodDrink => 'Mad og drikke';
+
+  @override
+  String get notifBriefTitle => 'Din dag';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Opgaver i dag: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kort til repetition: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Næste bøn: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Morgenoversigt';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Dagens opgaver, kort til repetition og næste bøn i én besked';
+
+  @override
+  String get settingsMorningBriefTime => 'Tidspunkt for oversigt';
 }

@@ -7390,7 +7390,7 @@ abstract class AppLocalizations {
   /// FAQ answer
   ///
   /// In en, this message translates to:
-  /// **'Choose Pomodoro, a countdown or open time and press Start; breaks can follow automatically. In Settings you can pick the end sound, turn on Do Not Disturb while focusing, and play your nature sounds with each session.'**
+  /// **'Choose Pomodoro, a countdown or open time and press Start; breaks can follow automatically. On the Focus screen, below the session plan, pick the end sound and the nature sounds for each session. Turn on Do Not Disturb while focusing in Settings.'**
   String get faqFocusA;
 
   /// FAQ question
@@ -8730,6 +8730,210 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Gold'**
   String get gameLevelGold;
+
+  /// Game name: complete the sentence
+  ///
+  /// In en, this message translates to:
+  /// **'Complete the sentence'**
+  String get gameSentenceTitle;
+
+  /// Sentence game needs cards with an example containing the word
+  ///
+  /// In en, this message translates to:
+  /// **'Add at least 4 cards whose example sentence contains the word to play this game.'**
+  String get gameNeedSentences;
+
+  /// Deck statistics section: games
+  ///
+  /// In en, this message translates to:
+  /// **'Games'**
+  String get gameStatsTitle;
+
+  /// Rounds of a game finished
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 round} other{{count} rounds}}'**
+  String gameRoundsCount(int count);
+
+  /// FAQ question
+  ///
+  /// In en, this message translates to:
+  /// **'What are the games?'**
+  String get faqGamesQ;
+
+  /// FAQ answer
+  ///
+  /// In en, this message translates to:
+  /// **'Six games practise a deck without touching your review schedule. The Daily round mixes the hardest cards of all decks. Medals show your best score: bronze 60%, silver 80%, gold 95%.'**
+  String get faqGamesA;
+
+  /// Settings About: invite a friend (share sheet)
+  ///
+  /// In en, this message translates to:
+  /// **'Invite a friend'**
+  String get inviteFriendTitle;
+
+  /// Share text inviting a friend; the download link follows
+  ///
+  /// In en, this message translates to:
+  /// **'I use Deep Focus: calm flashcards, a focus timer and a planner. No account, and your data stays on your phone. Get it here:'**
+  String get inviteFriendText;
+
+  /// Share text after a game: score and challenge
+  ///
+  /// In en, this message translates to:
+  /// **'I got {right} of {total} in \"{game}\". Can you beat me?'**
+  String gameShareChallenge(int right, int total, String game);
+
+  /// Notification title: daily round
+  ///
+  /// In en, this message translates to:
+  /// **'Daily round is ready'**
+  String get notifDailyRoundTitle;
+
+  /// Notification body: daily round
+  ///
+  /// In en, this message translates to:
+  /// **'A short game keeps your words fresh.'**
+  String get notifDailyRoundBody;
+
+  /// Settings: daily round reminder switch
+  ///
+  /// In en, this message translates to:
+  /// **'Daily round reminder'**
+  String get settingsDailyRoundReminder;
+
+  /// Settings: daily round reminder hint
+  ///
+  /// In en, this message translates to:
+  /// **'Once a day, only when 4 cards can be played. Off by default.'**
+  String get settingsDailyRoundReminderHint;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get packTopicHome;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Life'**
+  String get packTopicLife;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Study'**
+  String get packTopicStudy;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'World'**
+  String get packTopicWorld;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Study and work'**
+  String get packTopicStudyWork;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Daily life'**
+  String get packTopicDailyLife;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Basics'**
+  String get packTopicBasics;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Advanced topics'**
+  String get packTopicAdvanced;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Travel'**
+  String get packTopicTravel;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Work'**
+  String get packTopicWork;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Health'**
+  String get packTopicHealth;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Career and travel'**
+  String get packTopicCareerTravel;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Society and technology'**
+  String get packTopicSocietyTech;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Food and drink'**
+  String get packTopicFoodDrink;
+
+  /// Title of the morning summary notification
+  ///
+  /// In en, this message translates to:
+  /// **'Your day'**
+  String get notifBriefTitle;
+
+  /// Morning summary: number of tasks due today
+  ///
+  /// In en, this message translates to:
+  /// **'Tasks today: {count}'**
+  String notifBriefTasks(int count);
+
+  /// Morning summary: number of flashcards due
+  ///
+  /// In en, this message translates to:
+  /// **'Cards due: {count}'**
+  String notifBriefCards(int count);
+
+  /// Morning summary: the next prayer name and its time
+  ///
+  /// In en, this message translates to:
+  /// **'Next prayer: {name} {time}'**
+  String notifBriefPrayer(String name, String time);
+
+  /// Settings switch: one morning notification summarising the day
+  ///
+  /// In en, this message translates to:
+  /// **'Morning summary'**
+  String get settingsMorningBrief;
+
+  /// Settings hint under the morning summary switch
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s tasks, due cards and the next prayer in one note'**
+  String get settingsMorningBriefHint;
+
+  /// Settings row: time of the morning summary
+  ///
+  /// In en, this message translates to:
+  /// **'Summary time'**
+  String get settingsMorningBriefTime;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

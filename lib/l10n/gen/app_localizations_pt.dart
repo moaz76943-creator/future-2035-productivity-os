@@ -4358,7 +4358,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Escolha Pomodoro, contagem regressiva ou tempo livre e toque em Iniciar; as pausas podem vir automaticamente. Em Configurações escolha o som final, ative Não perturbe durante o foco e toque seus sons da natureza a cada sessão.';
+      'Escolha Pomodoro, contagem regressiva ou tempo livre e toque em Iniciar; as pausas podem vir automaticamente. Na tela de foco, abaixo do plano de sessões, escolha o som final e os sons da natureza de cada sessão. Ative Não perturbe durante o foco em Configurações.';
 
   @override
   String get faqSoundsQ => 'Posso misturar sons da natureza?';
@@ -5130,6 +5130,129 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Medalha de ouro';
+
+  @override
+  String get gameSentenceTitle => 'Complete a frase';
+
+  @override
+  String get gameNeedSentences =>
+      'Adicione pelo menos 4 cartões cujo exemplo contenha a palavra para jogar este jogo.';
+
+  @override
+  String get gameStatsTitle => 'Jogos';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rodadas',
+      one: '$count rodada',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'O que são os jogos?';
+
+  @override
+  String get faqGamesA =>
+      'Seis jogos praticam um baralho sem mexer no seu cronograma de revisão. A rodada diária mistura os cartões mais difíceis de todos os baralhos. As medalhas mostram sua melhor pontuação: bronze 60%, prata 80%, ouro 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Convide um amigo';
+
+  @override
+  String get inviteFriendText =>
+      'Eu uso o Deep Focus: cartões de estudo tranquilos, temporizador de foco e planejador. Sem conta e seus dados ficam no celular. Baixe aqui:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Acertei $right de $total em \"$game\". Você consegue me vencer?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'A rodada diária está pronta';
+
+  @override
+  String get notifDailyRoundBody => 'Um jogo curto mantém suas palavras frescas.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Lembrete da rodada diária';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Uma vez por dia, só quando há 4 cartões jogáveis. Desativado por padrão.';
+
+  @override
+  String get packTopicHome => 'Casa';
+
+  @override
+  String get packTopicLife => 'Vida';
+
+  @override
+  String get packTopicStudy => 'Estudos';
+
+  @override
+  String get packTopicWorld => 'Mundo';
+
+  @override
+  String get packTopicStudyWork => 'Estudos e trabalho';
+
+  @override
+  String get packTopicDailyLife => 'Dia a dia';
+
+  @override
+  String get packTopicBasics => 'O básico';
+
+  @override
+  String get packTopicAdvanced => 'Temas avançados';
+
+  @override
+  String get packTopicTravel => 'Viagem';
+
+  @override
+  String get packTopicWork => 'Trabalho';
+
+  @override
+  String get packTopicHealth => 'Saúde';
+
+  @override
+  String get packTopicCareerTravel => 'Carreira e viagem';
+
+  @override
+  String get packTopicSocietyTech => 'Sociedade e tecnologia';
+
+  @override
+  String get packTopicFoodDrink => 'Comida e bebida';
+
+  @override
+  String get notifBriefTitle => 'Seu dia';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Tarefas de hoje: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Cartões para revisar: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Próxima oração: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Resumo da manhã';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'As tarefas de hoje, os cartões para revisar e a próxima oração em uma só notificação';
+
+  @override
+  String get settingsMorningBriefTime => 'Horário do resumo';
 }
 
 /// The translations for Portuguese, as used in Portugal (`pt_PT`).
@@ -5798,7 +5921,7 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
 
   @override
   String get faqFocusA =>
-      'Escolha Pomodoro, contagem decrescente ou tempo livre e toque em Iniciar; as pausas podem vir automaticamente. Em Definições escolha o som final, ative Não perturbe durante o foco e toque os seus sons da natureza a cada sessão.';
+      'Escolha Pomodoro, contagem decrescente ou tempo livre e toque em Iniciar; as pausas podem vir automaticamente. No ecrã de foco, abaixo do plano de sessões, escolha o som final e os sons da natureza de cada sessão. Ative Não perturbe durante o foco em Definições.';
 
   @override
   String get faqSoundsA =>

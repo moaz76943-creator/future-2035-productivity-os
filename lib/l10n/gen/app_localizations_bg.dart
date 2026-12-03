@@ -4340,7 +4340,7 @@ class AppLocalizationsBg extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Изберете Pomodoro, таймер или свободно време и натиснете „Старт“; почивките могат да следват автоматично. В Настройки можете да изберете крайния звук, да включите „Не безпокойте“ по време на фокус и да пускате звуците от природата с всяка сесия.';
+      'Изберете Pomodoro, таймер или свободно време и натиснете „Старт“; почивките могат да следват автоматично. На екрана за фокус под плана на сесиите изберете крайния звук и звуците от природата за всяка сесия. „Не безпокойте“ по време на фокус се включва от Настройки.';
 
   @override
   String get faqSoundsQ => 'Мога ли да смесвам звуци от природата?';
@@ -5115,4 +5115,127 @@ class AppLocalizationsBg extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Злато';
+
+  @override
+  String get gameSentenceTitle => 'Допълни изречението';
+
+  @override
+  String get gameNeedSentences =>
+      'Добавете поне 4 карти, чийто пример съдържа думата, за да играете тази игра.';
+
+  @override
+  String get gameStatsTitle => 'Игри';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count рунда',
+      one: '1 рунд',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Какви са игрите?';
+
+  @override
+  String get faqGamesA =>
+      'Шест игри тренират тестето, без да променят графика ви за преговор. Дневният рунд смесва най-трудните карти от всички тестета. Медалите показват най-добрия резултат: бронз 60%, сребро 80%, злато 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Покани приятел';
+
+  @override
+  String get inviteFriendText =>
+      'Използвам Deep Focus: спокойни карти за учене, таймер за фокус и планер. Без акаунт, а данните остават на телефона. Вземи го тук:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Имам $right от $total в \"$game\". Можеш ли да ме победиш?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Дневният рунд е готов';
+
+  @override
+  String get notifDailyRoundBody => 'Кратка игра поддържа думите ви свежи.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Напомняне за дневния рунд';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Веднъж дневно, само когато има 4 карти за игра. По подразбиране е изключено.';
+
+  @override
+  String get packTopicHome => 'Дом';
+
+  @override
+  String get packTopicLife => 'Живот';
+
+  @override
+  String get packTopicStudy => 'Учене';
+
+  @override
+  String get packTopicWorld => 'Свят';
+
+  @override
+  String get packTopicStudyWork => 'Учене и работа';
+
+  @override
+  String get packTopicDailyLife => 'Ежедневие';
+
+  @override
+  String get packTopicBasics => 'Основи';
+
+  @override
+  String get packTopicAdvanced => 'Напреднали теми';
+
+  @override
+  String get packTopicTravel => 'Пътуване';
+
+  @override
+  String get packTopicWork => 'Работа';
+
+  @override
+  String get packTopicHealth => 'Здраве';
+
+  @override
+  String get packTopicCareerTravel => 'Кариера и пътуване';
+
+  @override
+  String get packTopicSocietyTech => 'Общество и технологии';
+
+  @override
+  String get packTopicFoodDrink => 'Храна и напитки';
+
+  @override
+  String get notifBriefTitle => 'Вашият ден';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Задачи за днес: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Карти за преговор: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Следваща молитва: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Сутрешно обобщение';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Задачите за днес, картите за преговор и следващата молитва в едно известие';
+
+  @override
+  String get settingsMorningBriefTime => 'Час на обобщението';
 }

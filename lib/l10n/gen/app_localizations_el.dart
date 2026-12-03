@@ -4350,7 +4350,7 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Επιλέξτε Pomodoro, αντίστροφη μέτρηση ή ελεύθερο χρόνο και πατήστε «Έναρξη»· τα διαλείμματα μπορούν να ακολουθούν αυτόματα. Στις Ρυθμίσεις μπορείτε να διαλέξετε τον ήχο λήξης, να ενεργοποιήσετε το «Μην ενοχλείτε» κατά την εστίαση και να παίζουν οι ήχοι της φύσης σε κάθε συνεδρία.';
+      'Επιλέξτε Pomodoro, αντίστροφη μέτρηση ή ελεύθερο χρόνο και πατήστε «Έναρξη»· τα διαλείμματα μπορούν να ακολουθούν αυτόματα. Στην οθόνη εστίασης, κάτω από το πλάνο συνεδριών, διαλέγετε τον ήχο λήξης και τους ήχους της φύσης για κάθε συνεδρία. Το «Μην ενοχλείτε» κατά την εστίαση ενεργοποιείται στις Ρυθμίσεις.';
 
   @override
   String get faqSoundsQ => 'Μπορώ να συνδυάσω ήχους της φύσης;';
@@ -5126,4 +5126,127 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Χρυσό';
+
+  @override
+  String get gameSentenceTitle => 'Συμπλήρωσε την πρόταση';
+
+  @override
+  String get gameNeedSentences =>
+      'Πρόσθεσε τουλάχιστον 4 κάρτες με παράδειγμα που περιέχει τη λέξη για να παίξεις αυτό το παιχνίδι.';
+
+  @override
+  String get gameStatsTitle => 'Παιχνίδια';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count γύροι',
+      one: '1 γύρος',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Τι είναι τα παιχνίδια;';
+
+  @override
+  String get faqGamesA =>
+      'Έξι παιχνίδια εξασκούν μια τράπουλα χωρίς να αγγίζουν το πρόγραμμα επανάληψης. Ο ημερήσιος γύρος αναμιγνύει τις δυσκολότερες κάρτες όλων των τραπουλών. Τα μετάλλια δείχνουν το καλύτερο σκορ: χάλκινο 60%, ασημένιο 80%, χρυσό 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Πρόσκληση φίλου';
+
+  @override
+  String get inviteFriendText =>
+      'Χρησιμοποιώ το Deep Focus: ήρεμες κάρτες μελέτης, χρονόμετρο συγκέντρωσης και πλάνο. Χωρίς λογαριασμό και τα δεδομένα μένουν στο κινητό. Κατέβασέ το εδώ:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Έκανα $right στα $total στο \"$game\". Μπορείς να με νικήσεις;';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Ο ημερήσιος γύρος είναι έτοιμος';
+
+  @override
+  String get notifDailyRoundBody => 'Ένα σύντομο παιχνίδι κρατά τις λέξεις σου φρέσκες.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Υπενθύμιση ημερήσιου γύρου';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Μία φορά την ημέρα, μόνο όταν υπάρχουν 4 κάρτες για παιχνίδι. Απενεργοποιημένο από προεπιλογή.';
+
+  @override
+  String get packTopicHome => 'Σπίτι';
+
+  @override
+  String get packTopicLife => 'Ζωή';
+
+  @override
+  String get packTopicStudy => 'Σπουδές';
+
+  @override
+  String get packTopicWorld => 'Κόσμος';
+
+  @override
+  String get packTopicStudyWork => 'Σπουδές και εργασία';
+
+  @override
+  String get packTopicDailyLife => 'Καθημερινή ζωή';
+
+  @override
+  String get packTopicBasics => 'Βασικά';
+
+  @override
+  String get packTopicAdvanced => 'Προχωρημένα θέματα';
+
+  @override
+  String get packTopicTravel => 'Ταξίδια';
+
+  @override
+  String get packTopicWork => 'Εργασία';
+
+  @override
+  String get packTopicHealth => 'Υγεία';
+
+  @override
+  String get packTopicCareerTravel => 'Καριέρα και ταξίδια';
+
+  @override
+  String get packTopicSocietyTech => 'Κοινωνία και τεχνολογία';
+
+  @override
+  String get packTopicFoodDrink => 'Φαγητό και ποτό';
+
+  @override
+  String get notifBriefTitle => 'Η μέρα σας';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Εργασίες σήμερα: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Κάρτες για επανάληψη: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Επόμενη προσευχή: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Πρωινή σύνοψη';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Οι σημερινές εργασίες, οι κάρτες για επανάληψη και η επόμενη προσευχή σε μία ειδοποίηση';
+
+  @override
+  String get settingsMorningBriefTime => 'Ώρα σύνοψης';
 }

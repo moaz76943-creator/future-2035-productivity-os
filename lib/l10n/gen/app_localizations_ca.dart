@@ -4340,7 +4340,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Tria Pomodoro, un compte enrere o temps lliure i prem Inicia; les pauses poden començar automàticament. A Configuració pots triar el so final, activar No molestis mentre et concentres i reproduir els sons de la natura a cada sessió.';
+      'Tria Pomodoro, un compte enrere o temps lliure i prem Inicia; les pauses poden començar automàticament. A la pantalla d\'enfocament, sota el pla de sessions, tria el so final i els sons de la natura de cada sessió. Activa No molestis durant l\'enfocament a Configuració.';
 
   @override
   String get faqSoundsQ => 'Puc barrejar sons de la natura?';
@@ -5114,4 +5114,127 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Medalla d\'or';
+
+  @override
+  String get gameSentenceTitle => 'Completa la frase';
+
+  @override
+  String get gameNeedSentences =>
+      'Afegeix almenys 4 targetes amb un exemple que contingui la paraula per jugar a aquest joc.';
+
+  @override
+  String get gameStatsTitle => 'Jocs';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rondes',
+      one: '1 ronda',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Què són els jocs?';
+
+  @override
+  String get faqGamesA =>
+      'Sis jocs practiquen una baralla sense tocar el teu calendari de repàs. La ronda diària barreja les targetes més difícils de totes les baralles. Les medalles mostren la teva millor puntuació: bronze 60%, plata 80%, or 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Convida un amic';
+
+  @override
+  String get inviteFriendText =>
+      'Faig servir Deep Focus: targetes d\'estudi tranquil·les, temporitzador de concentració i planificador. Sense compte i les dades es queden al mòbil. Descarrega\'l aquí:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'He encertat $right de $total a \"$game\". Em pots guanyar?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'La ronda diària és a punt';
+
+  @override
+  String get notifDailyRoundBody => 'Un joc curt manté les teves paraules fresques.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Recordatori de la ronda diària';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Un cop al dia, només quan hi ha 4 targetes jugables. Desactivat per defecte.';
+
+  @override
+  String get packTopicHome => 'Casa';
+
+  @override
+  String get packTopicLife => 'Vida';
+
+  @override
+  String get packTopicStudy => 'Estudis';
+
+  @override
+  String get packTopicWorld => 'Món';
+
+  @override
+  String get packTopicStudyWork => 'Estudis i feina';
+
+  @override
+  String get packTopicDailyLife => 'Vida quotidiana';
+
+  @override
+  String get packTopicBasics => 'Bàsics';
+
+  @override
+  String get packTopicAdvanced => 'Temes avançats';
+
+  @override
+  String get packTopicTravel => 'Viatges';
+
+  @override
+  String get packTopicWork => 'Feina';
+
+  @override
+  String get packTopicHealth => 'Salut';
+
+  @override
+  String get packTopicCareerTravel => 'Carrera i viatges';
+
+  @override
+  String get packTopicSocietyTech => 'Societat i tecnologia';
+
+  @override
+  String get packTopicFoodDrink => 'Menjar i beure';
+
+  @override
+  String get notifBriefTitle => 'El teu dia';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Tasques d\'avui: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Targetes per repassar: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Propera pregària: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Resum del matí';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Les tasques d\'avui, les targetes per repassar i la propera pregària en un sol avís';
+
+  @override
+  String get settingsMorningBriefTime => 'Hora del resum';
 }

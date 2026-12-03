@@ -4332,7 +4332,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Kies Pomodoro, een aftelling of vrije tijd en tik op Starten; pauzes kunnen automatisch volgen. In Instellingen kies je het eindgeluid, zet je Niet storen aan tijdens het focussen en laat je je natuurgeluiden bij elke sessie spelen.';
+      'Kies Pomodoro, een aftelling of vrije tijd en tik op Starten; pauzes kunnen automatisch volgen. Op het focusscherm, onder het sessieplan, kies je het eindgeluid en de natuurgeluiden voor elke sessie. Niet storen tijdens het focussen zet je aan in Instellingen.';
 
   @override
   String get faqSoundsQ => 'Kan ik natuurgeluiden combineren?';
@@ -5108,4 +5108,127 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Goud';
+
+  @override
+  String get gameSentenceTitle => 'Maak de zin af';
+
+  @override
+  String get gameNeedSentences =>
+      'Voeg minstens 4 kaarten toe waarvan het voorbeeld het woord bevat om dit spel te spelen.';
+
+  @override
+  String get gameStatsTitle => 'Spelletjes';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rondes',
+      one: '1 ronde',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Wat zijn de spellen?';
+
+  @override
+  String get faqGamesA =>
+      'Zes spellen oefenen een stapel zonder je herhaalschema aan te raken. De dagelijkse ronde mengt de moeilijkste kaarten van alle stapels. Medailles tonen je beste score: brons 60%, zilver 80%, goud 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Nodig een vriend uit';
+
+  @override
+  String get inviteFriendText =>
+      'Ik gebruik Deep Focus: rustige leerkaarten, een focustimer en een planner. Geen account en je gegevens blijven op je telefoon. Download het hier:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Ik had $right van de $total bij \"$game\". Kun jij mij verslaan?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'De dagelijkse ronde staat klaar';
+
+  @override
+  String get notifDailyRoundBody => 'Een kort spel houdt je woorden fris.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Herinnering voor de dagelijkse ronde';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Eén keer per dag, alleen als er 4 kaarten speelbaar zijn. Standaard uit.';
+
+  @override
+  String get packTopicHome => 'Thuis';
+
+  @override
+  String get packTopicLife => 'Leven';
+
+  @override
+  String get packTopicStudy => 'Studie';
+
+  @override
+  String get packTopicWorld => 'Wereld';
+
+  @override
+  String get packTopicStudyWork => 'Studie en werk';
+
+  @override
+  String get packTopicDailyLife => 'Dagelijks leven';
+
+  @override
+  String get packTopicBasics => 'Basis';
+
+  @override
+  String get packTopicAdvanced => 'Gevorderde onderwerpen';
+
+  @override
+  String get packTopicTravel => 'Reizen';
+
+  @override
+  String get packTopicWork => 'Werk';
+
+  @override
+  String get packTopicHealth => 'Gezondheid';
+
+  @override
+  String get packTopicCareerTravel => 'Carrière en reizen';
+
+  @override
+  String get packTopicSocietyTech => 'Samenleving en technologie';
+
+  @override
+  String get packTopicFoodDrink => 'Eten en drinken';
+
+  @override
+  String get notifBriefTitle => 'Je dag';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Taken vandaag: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kaarten om te herhalen: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Volgend gebed: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Ochtendoverzicht';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'De taken van vandaag, kaarten om te herhalen en het volgende gebed in één melding';
+
+  @override
+  String get settingsMorningBriefTime => 'Tijd van het overzicht';
 }

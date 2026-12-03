@@ -4325,7 +4325,7 @@ class AppLocalizationsKy extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Помодоро, тескери эсеп же ачык убакытты тандап, «Баштоо» баскычын басыңыз; тыныгуулар автоматтык түрдө келиши мүмкүн. Жөндөөлөрдө аяктоо үнүн тандап, фокус учурунда «Тынчымды алба» режимин күйгүзүп, табият үндөрүн ар бир сеанс менен ойното аласыз.';
+      'Помодоро, тескери эсеп же ачык убакытты тандап, «Баштоо» баскычын басыңыз; тыныгуулар автоматтык түрдө келиши мүмкүн. Фокус экранында сеанс планынын астында аяктоо үнүн жана ар бир сеанстын табият үндөрүн тандаңыз. Фокус учурунда «Тынчымды алба» режимин Жөндөөлөрдөн күйгүзүңүз.';
 
   @override
   String get faqSoundsQ => 'Табият үндөрүн аралаштырсам болобу?';
@@ -5099,4 +5099,127 @@ class AppLocalizationsKy extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Алтын';
+
+  @override
+  String get gameSentenceTitle => 'Сүйлөмдү толуктаңыз';
+
+  @override
+  String get gameNeedSentences =>
+      'Бул оюнду ойноо үчүн мисалында сөзү бар кеминде 4 карта кошуңуз.';
+
+  @override
+  String get gameStatsTitle => 'Оюндар';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count раунд',
+      one: '1 раунд',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Оюндар деген эмне?';
+
+  @override
+  String get faqGamesA =>
+      'Алты оюн кайталоо графигине тийбей, топтомду машыктырат. Күнүмдүк раунд бардык топтомдордун эң татаал карталарын аралаштырат. Медалдар эң мыкты жыйынтыкты көрсөтөт: коло 60%, күмүш 80%, алтын 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Досуңду чакыр';
+
+  @override
+  String get inviteFriendText =>
+      'Мен Deep Focus колдонуп жатам: тынч карталар, көңүл топтоо таймери жана пландагыч. Аккаунт керек эмес, маалыматыңыз телефондо калат. Бул жерден жүктөңүз:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" оюнунда $total суроонун $right туура болду. Мени жеңе аласызбы?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Күнүмдүк раунд даяр';
+
+  @override
+  String get notifDailyRoundBody => 'Кыска оюн сөздөрүңүздү жаңы кармайт.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Күнүмдүк раунд эскертмеси';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Күнүнө бир жолу, 4 карта менен ойноого мүмкүн болгондо гана. Демейки боюнча өчүк.';
+
+  @override
+  String get packTopicHome => 'Үй';
+
+  @override
+  String get packTopicLife => 'Жашоо';
+
+  @override
+  String get packTopicStudy => 'Окуу';
+
+  @override
+  String get packTopicWorld => 'Дүйнө';
+
+  @override
+  String get packTopicStudyWork => 'Окуу жана иш';
+
+  @override
+  String get packTopicDailyLife => 'Күнүмдүк жашоо';
+
+  @override
+  String get packTopicBasics => 'Негиздер';
+
+  @override
+  String get packTopicAdvanced => 'Татаал темалар';
+
+  @override
+  String get packTopicTravel => 'Саякат';
+
+  @override
+  String get packTopicWork => 'Иш';
+
+  @override
+  String get packTopicHealth => 'Ден соолук';
+
+  @override
+  String get packTopicCareerTravel => 'Карьера жана саякат';
+
+  @override
+  String get packTopicSocietyTech => 'Коом жана технология';
+
+  @override
+  String get packTopicFoodDrink => 'Тамак-аш жана суусундук';
+
+  @override
+  String get notifBriefTitle => 'Сиздин күнүңүз';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Бүгүнкү тапшырмалар: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Кайталоочу карталар: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Кийинки намаз: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Эртең мененки корутунду';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Бүгүнкү тапшырмалар, кайталоочу карталар жана кийинки намаз бир билдирмеде';
+
+  @override
+  String get settingsMorningBriefTime => 'Корутунду убактысы';
 }

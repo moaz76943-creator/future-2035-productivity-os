@@ -4445,7 +4445,7 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Виберіть Pomodoro, таймер або вільний час і натисніть «Почати»; перерви можуть починатися автоматично. У налаштуваннях можна вибрати звук завершення, увімкнути «Не турбувати» під час фокусу й вмикати звуки природи з кожним сеансом.';
+      'Виберіть Pomodoro, таймер або вільний час і натисніть «Почати»; перерви можуть починатися автоматично. На екрані фокусу під планом сеансів виберіть звук завершення і звуки природи для кожного сеансу. «Не турбувати» під час фокусу вмикається в налаштуваннях.';
 
   @override
   String get faqSoundsQ => 'Чи можна змішувати звуки природи?';
@@ -5223,4 +5223,129 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Золото';
+
+  @override
+  String get gameSentenceTitle => 'Доповни речення';
+
+  @override
+  String get gameNeedSentences =>
+      'Щоб зіграти, додай щонайменше 4 картки, у прикладі яких є це слово.';
+
+  @override
+  String get gameStatsTitle => 'Ігри';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count раунду',
+      many: '$count раундів',
+      few: '$count раунди',
+      one: '$count раунд',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Що таке ігри?';
+
+  @override
+  String get faqGamesA =>
+      'Шість ігор тренують колоду, не торкаючись графіка повторень. Щоденний раунд змішує найскладніші картки всіх колод. Медалі показують найкращий результат: бронза 60%, срібло 80%, золото 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Запросити друга';
+
+  @override
+  String get inviteFriendText =>
+      'Я користуюся Deep Focus: спокійні картки, таймер концентрації та планувальник. Без облікового запису, дані лишаються на телефоні. Завантажте тут:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'У грі \"$game\" я набрав $right із $total. Зможеш мене обіграти?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Щоденний раунд готовий';
+
+  @override
+  String get notifDailyRoundBody => 'Коротка гра підтримує слова свіжими.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Нагадування про щоденний раунд';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Раз на день, лише коли можна зіграти 4 картками. За замовчуванням вимкнено.';
+
+  @override
+  String get packTopicHome => 'Дім';
+
+  @override
+  String get packTopicLife => 'Життя';
+
+  @override
+  String get packTopicStudy => 'Навчання';
+
+  @override
+  String get packTopicWorld => 'Світ';
+
+  @override
+  String get packTopicStudyWork => 'Навчання і робота';
+
+  @override
+  String get packTopicDailyLife => 'Повсякденне життя';
+
+  @override
+  String get packTopicBasics => 'Основи';
+
+  @override
+  String get packTopicAdvanced => 'Складні теми';
+
+  @override
+  String get packTopicTravel => 'Подорожі';
+
+  @override
+  String get packTopicWork => 'Робота';
+
+  @override
+  String get packTopicHealth => 'Здоров\'я';
+
+  @override
+  String get packTopicCareerTravel => 'Кар\'єра і подорожі';
+
+  @override
+  String get packTopicSocietyTech => 'Суспільство і технології';
+
+  @override
+  String get packTopicFoodDrink => 'Їжа та напої';
+
+  @override
+  String get notifBriefTitle => 'Ваш день';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Завдання на сьогодні: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Карток до повторення: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Наступна молитва: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Ранкове зведення';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Завдання на сьогодні, картки до повторення і наступна молитва в одному сповіщенні';
+
+  @override
+  String get settingsMorningBriefTime => 'Час зведення';
 }

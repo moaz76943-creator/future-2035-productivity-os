@@ -4335,7 +4335,7 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Escolle Pomodoro, unha conta atrás ou tempo libre e preme Iniciar; as pausas poden seguir automaticamente. En Configuración podes escoller o son final, activar Non molestar mentres te concentras e reproducir os sons da natureza en cada sesión.';
+      'Escolle Pomodoro, unha conta atrás ou tempo libre e preme Iniciar; as pausas poden seguir automaticamente. Na pantalla de concentración, baixo o plan de sesións, escolle o son final e os sons da natureza de cada sesión. Activa Non molestar mentres te concentras en Configuración.';
 
   @override
   String get faqSoundsQ => 'Podo mesturar sons da natureza?';
@@ -5109,4 +5109,127 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Ouro';
+
+  @override
+  String get gameSentenceTitle => 'Completa a frase';
+
+  @override
+  String get gameNeedSentences =>
+      'Engade polo menos 4 tarxetas cuxo exemplo conteña a palabra para xogar a este xogo.';
+
+  @override
+  String get gameStatsTitle => 'Xogos';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count roldas',
+      one: '1 rolda',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Que son os xogos?';
+
+  @override
+  String get faqGamesA =>
+      'Seis xogos practican un mazo sen tocar o teu calendario de repaso. A rolda diaria mestura as tarxetas máis difíciles de todos os mazos. As medallas mostran a túa mellor puntuación: bronce 60 %, prata 80 %, ouro 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Convida un amigo';
+
+  @override
+  String get inviteFriendText =>
+      'Uso Deep Focus: tarxetas de estudo tranquilas, temporizador de concentración e planificador. Sen conta e os teus datos quedan no móbil. Descárgao aquí:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Acertei $right de $total en \"$game\". Podes gañarme?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'A rolda diaria está lista';
+
+  @override
+  String get notifDailyRoundBody => 'Un xogo curto mantén frescas as túas palabras.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Recordatorio da rolda diaria';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Unha vez ao día, só cando hai 4 tarxetas xogables. Desactivado por defecto.';
+
+  @override
+  String get packTopicHome => 'Casa';
+
+  @override
+  String get packTopicLife => 'Vida';
+
+  @override
+  String get packTopicStudy => 'Estudos';
+
+  @override
+  String get packTopicWorld => 'Mundo';
+
+  @override
+  String get packTopicStudyWork => 'Estudos e traballo';
+
+  @override
+  String get packTopicDailyLife => 'Vida diaria';
+
+  @override
+  String get packTopicBasics => 'O básico';
+
+  @override
+  String get packTopicAdvanced => 'Temas avanzados';
+
+  @override
+  String get packTopicTravel => 'Viaxes';
+
+  @override
+  String get packTopicWork => 'Traballo';
+
+  @override
+  String get packTopicHealth => 'Saúde';
+
+  @override
+  String get packTopicCareerTravel => 'Carreira e viaxes';
+
+  @override
+  String get packTopicSocietyTech => 'Sociedade e tecnoloxía';
+
+  @override
+  String get packTopicFoodDrink => 'Comida e bebida';
+
+  @override
+  String get notifBriefTitle => 'O teu día';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Tarefas de hoxe: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Tarxetas para repasar: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Próxima oración: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Resumo da mañá';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'As tarefas de hoxe, as tarxetas para repasar e a próxima oración nun só aviso';
+
+  @override
+  String get settingsMorningBriefTime => 'Hora do resumo';
 }

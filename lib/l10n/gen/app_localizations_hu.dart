@@ -4327,7 +4327,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Válaszd a Pomodorót, a visszaszámlálót vagy a szabad időt, és nyomd meg az Indítást; a szünetek automatikusan következhetnek. A Beállításokban kiválaszthatod a záróhangot, bekapcsolhatod a Ne zavarjanak fókusz közben módot, és minden munkamenethez lejátszhatod a természeti hangokat.';
+      'Válaszd a Pomodorót, a visszaszámlálót vagy a szabad időt, és nyomd meg az Indítást; a szünetek automatikusan következhetnek. A fókusz képernyőn a munkamenet-terv alatt választhatod ki a záróhangot és az egyes munkamenetek természeti hangjait. A Ne zavarjanak módot fókusz közben a Beállításokban kapcsolhatod be.';
 
   @override
   String get faqSoundsQ => 'Keverhetek természeti hangokat?';
@@ -5103,4 +5103,127 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Arany';
+
+  @override
+  String get gameSentenceTitle => 'Egészítsd ki a mondatot';
+
+  @override
+  String get gameNeedSentences =>
+      'A játékhoz adj hozzá legalább 4 kártyát, amelynek példamondata tartalmazza a szót.';
+
+  @override
+  String get gameStatsTitle => 'Játékok';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count kör',
+      one: '1 kör',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Mik a játékok?';
+
+  @override
+  String get faqGamesA =>
+      'Hat játék gyakorolja a paklit anélkül, hogy az ismétlési ütemtervedhez nyúlna. A napi kör az összes pakli legnehezebb kártyáit keveri. Az érmek a legjobb eredményedet mutatják: bronz 60%, ezüst 80%, arany 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Hívj meg egy barátot';
+
+  @override
+  String get inviteFriendText =>
+      'A Deep Focust használom: nyugodt tanulókártyák, fókuszidőzítő és tervező. Fiók nélkül, az adataid a telefonodon maradnak. Innen töltheted le:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'A(z) \"$game\" játékban $total-ból $right jó lett. Le tudsz győzni?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'A napi kör készen áll';
+
+  @override
+  String get notifDailyRoundBody => 'Egy rövid játék frissen tartja a szavaidat.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Napi kör emlékeztető';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Naponta egyszer, csak ha 4 kártyával lehet játszani. Alapértelmezés szerint kikapcsolva.';
+
+  @override
+  String get packTopicHome => 'Otthon';
+
+  @override
+  String get packTopicLife => 'Élet';
+
+  @override
+  String get packTopicStudy => 'Tanulás';
+
+  @override
+  String get packTopicWorld => 'Világ';
+
+  @override
+  String get packTopicStudyWork => 'Tanulás és munka';
+
+  @override
+  String get packTopicDailyLife => 'Hétköznapok';
+
+  @override
+  String get packTopicBasics => 'Alapok';
+
+  @override
+  String get packTopicAdvanced => 'Haladó témák';
+
+  @override
+  String get packTopicTravel => 'Utazás';
+
+  @override
+  String get packTopicWork => 'Munka';
+
+  @override
+  String get packTopicHealth => 'Egészség';
+
+  @override
+  String get packTopicCareerTravel => 'Karrier és utazás';
+
+  @override
+  String get packTopicSocietyTech => 'Társadalom és technológia';
+
+  @override
+  String get packTopicFoodDrink => 'Étel és ital';
+
+  @override
+  String get notifBriefTitle => 'A napod';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Mai feladatok: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Ismétlendő kártyák: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Következő ima: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Reggeli összefoglaló';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'A mai feladatok, az ismétlendő kártyák és a következő ima egy értesítésben';
+
+  @override
+  String get settingsMorningBriefTime => 'Összefoglaló ideje';
 }

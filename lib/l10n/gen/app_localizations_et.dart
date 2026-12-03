@@ -4326,7 +4326,7 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Valige Pomodoro, pöördloendus või vaba aeg ja vajutage „Alusta”; pausid võivad järgneda automaatselt. Seadetes saate valida lõpuheli, lülitada fookuse ajaks sisse režiimi „Ära sega” ja mängida igas seansis loodushelisid.';
+      'Valige Pomodoro, pöördloendus või vaba aeg ja vajutage „Alusta”; pausid võivad järgneda automaatselt. Fookuse ekraanil seansiplaani all valite lõpuheli ja iga seansi loodushelid. Režiimi „Ära sega” fookuse ajaks lülitate sisse seadetes.';
 
   @override
   String get faqSoundsQ => 'Kas saan loodushelisid segada?';
@@ -5098,4 +5098,127 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Kuld';
+
+  @override
+  String get gameSentenceTitle => 'Täienda lause';
+
+  @override
+  String get gameNeedSentences =>
+      'Selle mängu mängimiseks lisa vähemalt 4 kaarti, mille näitelause sisaldab sõna.';
+
+  @override
+  String get gameStatsTitle => 'Mängud';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count vooru',
+      one: '1 voor',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Mis mängud need on?';
+
+  @override
+  String get faqGamesA =>
+      'Kuus mängu harjutavad pakki, ilma et need puudutaksid sinu kordamisgraafikut. Päevane voor segab kõigi pakkide raskeimad kaardid. Medalid näitavad parimat tulemust: pronks 60%, hõbe 80%, kuld 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Kutsu sõber';
+
+  @override
+  String get inviteFriendText =>
+      'Kasutan Deep Focusi: rahulikud õppekaardid, keskendumistaimer ja planeerija. Kontot pole vaja ning andmed jäävad telefoni. Laadi alla siit:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Sain mängus \"$game\" $right $total-st. Kas suudad mind võita?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Päevane voor on valmis';
+
+  @override
+  String get notifDailyRoundBody => 'Lühike mäng hoiab sõnad värskena.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Päevase vooru meeldetuletus';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Kord päevas, ainult kui mängimiseks on 4 kaarti. Vaikimisi väljas.';
+
+  @override
+  String get packTopicHome => 'Kodu';
+
+  @override
+  String get packTopicLife => 'Elu';
+
+  @override
+  String get packTopicStudy => 'Õppimine';
+
+  @override
+  String get packTopicWorld => 'Maailm';
+
+  @override
+  String get packTopicStudyWork => 'Õppimine ja töö';
+
+  @override
+  String get packTopicDailyLife => 'Igapäevaelu';
+
+  @override
+  String get packTopicBasics => 'Põhitõed';
+
+  @override
+  String get packTopicAdvanced => 'Edasijõudnute teemad';
+
+  @override
+  String get packTopicTravel => 'Reisimine';
+
+  @override
+  String get packTopicWork => 'Töö';
+
+  @override
+  String get packTopicHealth => 'Tervis';
+
+  @override
+  String get packTopicCareerTravel => 'Karjäär ja reisimine';
+
+  @override
+  String get packTopicSocietyTech => 'Ühiskond ja tehnoloogia';
+
+  @override
+  String get packTopicFoodDrink => 'Toit ja jook';
+
+  @override
+  String get notifBriefTitle => 'Sinu päev';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Tänased ülesanded: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kordamist ootavad kaardid: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Järgmine palve: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Hommikune kokkuvõte';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Tänased ülesanded, kordamist ootavad kaardid ja järgmine palve ühes teates';
+
+  @override
+  String get settingsMorningBriefTime => 'Kokkuvõtte aeg';
 }

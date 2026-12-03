@@ -4205,7 +4205,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Chọn Pomodoro, đếm ngược hoặc thời gian tự do rồi nhấn Bắt đầu; giờ nghỉ có thể tự đến. Trong Cài đặt bạn có thể chọn âm báo kết thúc, bật Không làm phiền khi tập trung và phát âm thanh thiên nhiên mỗi phiên.';
+      'Chọn Pomodoro, đếm ngược hoặc thời gian tự do rồi nhấn Bắt đầu; giờ nghỉ có thể tự đến. Trên màn hình Tập trung, bên dưới kế hoạch phiên, chọn âm báo kết thúc và âm thanh thiên nhiên cho mỗi phiên. Bật Không làm phiền khi tập trung trong Cài đặt.';
 
   @override
   String get faqSoundsQ => 'Tôi có thể trộn âm thanh thiên nhiên không?';
@@ -4976,4 +4976,126 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Vàng';
+
+  @override
+  String get gameSentenceTitle => 'Hoàn thành câu';
+
+  @override
+  String get gameNeedSentences => 'Để chơi trò này, hãy thêm ít nhất 4 thẻ có ví dụ chứa từ đó.';
+
+  @override
+  String get gameStatsTitle => 'Trò chơi';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count lượt',
+      one: '1 lượt',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Các trò chơi là gì?';
+
+  @override
+  String get faqGamesA =>
+      'Sáu trò chơi giúp luyện một bộ thẻ mà không đụng đến lịch ôn tập của bạn. Lượt hằng ngày trộn các thẻ khó nhất từ mọi bộ. Huy chương cho thấy điểm cao nhất của bạn: đồng 60%, bạc 80%, vàng 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Mời bạn bè';
+
+  @override
+  String get inviteFriendText =>
+      'Mình dùng Deep Focus: thẻ học nhẹ nhàng, đồng hồ tập trung và trình lập kế hoạch. Không cần tài khoản, dữ liệu ở lại trên điện thoại. Tải về tại đây:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Mình được $right trên $total ở \"$game\". Bạn có thắng được mình không?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Lượt hằng ngày đã sẵn sàng';
+
+  @override
+  String get notifDailyRoundBody => 'Một trò chơi ngắn giúp từ vựng của bạn luôn mới.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Nhắc lượt hằng ngày';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Mỗi ngày một lần, chỉ khi có 4 thẻ chơi được. Mặc định tắt.';
+
+  @override
+  String get packTopicHome => 'Nhà cửa';
+
+  @override
+  String get packTopicLife => 'Cuộc sống';
+
+  @override
+  String get packTopicStudy => 'Học tập';
+
+  @override
+  String get packTopicWorld => 'Thế giới';
+
+  @override
+  String get packTopicStudyWork => 'Học tập và công việc';
+
+  @override
+  String get packTopicDailyLife => 'Đời sống hằng ngày';
+
+  @override
+  String get packTopicBasics => 'Cơ bản';
+
+  @override
+  String get packTopicAdvanced => 'Chủ đề nâng cao';
+
+  @override
+  String get packTopicTravel => 'Du lịch';
+
+  @override
+  String get packTopicWork => 'Công việc';
+
+  @override
+  String get packTopicHealth => 'Sức khỏe';
+
+  @override
+  String get packTopicCareerTravel => 'Sự nghiệp và du lịch';
+
+  @override
+  String get packTopicSocietyTech => 'Xã hội và công nghệ';
+
+  @override
+  String get packTopicFoodDrink => 'Đồ ăn và thức uống';
+
+  @override
+  String get notifBriefTitle => 'Ngày của bạn';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Việc hôm nay: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Thẻ cần ôn: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Lần cầu nguyện tiếp theo: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Tóm tắt buổi sáng';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Việc hôm nay, thẻ cần ôn và lần cầu nguyện tiếp theo trong một thông báo';
+
+  @override
+  String get settingsMorningBriefTime => 'Giờ tóm tắt';
 }

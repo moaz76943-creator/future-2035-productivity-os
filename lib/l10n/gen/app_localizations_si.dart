@@ -4372,7 +4372,7 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'පොමොඩෝරෝ, ප්‍රතිලෝම ගණනය හෝ විවෘත කාලය තෝරා අරඹන්න ඔබන්න; විවේක ස්වයංක්‍රීයව පසුව පැමිණිය හැකිය. සැකසීම්වලින් ඔබට අවසාන ශබ්දය තෝරා, අවධානයෙන් සිටින විට බාධා නොකරන්න සක්‍රිය කර, සෑම සැසියක් සමඟම සොබාදහමේ ශබ්ද වාදනය කළ හැකිය.';
+      'පොමොඩෝරෝ, ප්‍රතිලෝම ගණනය හෝ විවෘත කාලය තෝරා අරඹන්න ඔබන්න; විවේක ස්වයංක්‍රීයව පසුව පැමිණිය හැකිය. අවධාන තිරයේ සැසි සැලැස්මට පහළින් අවසාන ශබ්දය සහ සෑම සැසියකම සොබාදහමේ ශබ්ද තෝරන්න. අවධානයෙන් සිටින විට බාධා නොකරන්න සැකසීම්වලින් සක්‍රිය කරන්න.';
 
   @override
   String get faqSoundsQ => 'මට සොබාදහමේ ශබ්ද මිශ්‍ර කළ හැකිද?';
@@ -5146,4 +5146,127 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'රන්';
+
+  @override
+  String get gameSentenceTitle => 'වාක්‍යය සම්පූර්ණ කරන්න';
+
+  @override
+  String get gameNeedSentences =>
+      'මෙම ක්‍රීඩාව සඳහා උදාහරණයේ වචනය ඇති කාඩ්පත් අවම වශයෙන් 4ක් එක් කරන්න.';
+
+  @override
+  String get gameStatsTitle => 'ක්‍රීඩා';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count වට',
+      one: 'වටය $count',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'ක්‍රීඩා මොනවාද?';
+
+  @override
+  String get faqGamesA =>
+      'ක්‍රීඩා හයක් ඔබේ සමාලෝචන කාලසටහන ස්පර්ශ නොකර කාඩ්පත් කට්ටලය පුහුණු කරයි. දෛනික වටය සියලු කට්ටලවල අමාරුම කාඩ්පත් මිශ්‍ර කරයි. පදක්කම් ඔබේ හොඳම ලකුණු පෙන්වයි: ලෝකඩ 60%, රිදී 80%, රන් 95%.';
+
+  @override
+  String get inviteFriendTitle => 'මිතුරෙකුට ආරාධනා කරන්න';
+
+  @override
+  String get inviteFriendText =>
+      'මම Deep Focus භාවිත කරමි: සන්සුන් කාඩ්පත්, අවධාන කාලමාන සහ සැලසුම්කරු. ගිණුමක් අවශ්‍ය නැත, ඔබේ දත්ත දුරකථනයේම පවතී. මෙතැනින් ලබාගන්න:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" හි මම $total න් $right ලබාගත්තෙමි. ඔබට මා පරාජය කළ හැකිද?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'දෛනික වටය සූදානම්';
+
+  @override
+  String get notifDailyRoundBody => 'කෙටි ක්‍රීඩාවක් ඔබේ වචන නැවුම්ව තබයි.';
+
+  @override
+  String get settingsDailyRoundReminder => 'දෛනික වටයේ සිහි කැඳවීම';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'දිනකට වරක්, කාඩ්පත් 4ක් ක්‍රීඩා කළ හැකි විට පමණි. පෙරනිමියෙන් අක්‍රියයි.';
+
+  @override
+  String get packTopicHome => 'නිවස';
+
+  @override
+  String get packTopicLife => 'ජීවිතය';
+
+  @override
+  String get packTopicStudy => 'අධ්‍යයනය';
+
+  @override
+  String get packTopicWorld => 'ලෝකය';
+
+  @override
+  String get packTopicStudyWork => 'අධ්‍යයනය සහ රැකියාව';
+
+  @override
+  String get packTopicDailyLife => 'එදිනෙදා ජීවිතය';
+
+  @override
+  String get packTopicBasics => 'මූලික කරුණු';
+
+  @override
+  String get packTopicAdvanced => 'උසස් මාතෘකා';
+
+  @override
+  String get packTopicTravel => 'සංචාරය';
+
+  @override
+  String get packTopicWork => 'රැකියාව';
+
+  @override
+  String get packTopicHealth => 'සෞඛ්‍යය';
+
+  @override
+  String get packTopicCareerTravel => 'වෘත්තිය සහ සංචාරය';
+
+  @override
+  String get packTopicSocietyTech => 'සමාජය සහ තාක්ෂණය';
+
+  @override
+  String get packTopicFoodDrink => 'ආහාර සහ පාන';
+
+  @override
+  String get notifBriefTitle => 'ඔබේ දවස';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'අද කාර්යයන්: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'පුනරීක්ෂණ කාඩ්පත්: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'ඊළඟ යාඥාව: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'උදෑසන සාරාංශය';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'අද කාර්යයන්, පුනරීක්ෂණ කාඩ්පත් සහ ඊළඟ යාඥාව එක් දැනුම්දීමකින්';
+
+  @override
+  String get settingsMorningBriefTime => 'සාරාංශ වේලාව';
 }

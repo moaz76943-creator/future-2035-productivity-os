@@ -4121,7 +4121,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      '뽀모도로, 카운트다운, 자유 시간 중 하나를 고르고 시작을 누르세요. 휴식은 자동으로 이어질 수 있어요. 설정에서 종료 소리를 고르고, 집중하는 동안 방해 금지를 켜고, 세션마다 자연의 소리를 재생할 수 있습니다.';
+      '뽀모도로, 카운트다운, 자유 시간 중 하나를 고르고 시작을 누르세요. 휴식은 자동으로 이어질 수 있어요. 집중 화면의 세션 계획 아래에서 종료 소리와 세션마다 재생할 자연의 소리를 고를 수 있어요. 집중하는 동안 방해 금지는 설정에서 켭니다.';
 
   @override
   String get faqSoundsQ => '자연의 소리를 섞을 수 있나요?';
@@ -4862,4 +4862,125 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get gameLevelGold => '골드';
+
+  @override
+  String get gameSentenceTitle => '문장 완성하기';
+
+  @override
+  String get gameNeedSentences => '이 게임을 하려면 예문에 해당 단어가 들어 있는 카드를 4장 이상 추가하세요.';
+
+  @override
+  String get gameStatsTitle => '게임';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 라운드',
+      one: '1라운드',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => '게임이 무엇인가요?';
+
+  @override
+  String get faqGamesA =>
+      '여섯 가지 게임으로 복습 일정에 영향을 주지 않고 덱을 연습합니다. 오늘의 라운드는 모든 덱에서 가장 어려운 카드를 섞습니다. 메달은 최고 점수를 보여 줍니다: 동 60%, 은 80%, 금 95%.';
+
+  @override
+  String get inviteFriendTitle => '친구 초대';
+
+  @override
+  String get inviteFriendText =>
+      '저는 Deep Focus를 씁니다. 차분한 단어 카드, 집중 타이머, 플래너가 있어요. 계정이 필요 없고 데이터는 휴대폰에만 남습니다. 여기서 받으세요:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\"에서 $total개 중 $right개를 맞혔어요. 저를 이길 수 있나요?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => '오늘의 라운드가 준비됐어요';
+
+  @override
+  String get notifDailyRoundBody => '짧은 게임으로 단어를 생생하게 유지하세요.';
+
+  @override
+  String get settingsDailyRoundReminder => '오늘의 라운드 알림';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      '하루에 한 번, 플레이할 수 있는 카드가 4장 이상일 때만 알려 줍니다. 기본값은 꺼짐입니다.';
+
+  @override
+  String get packTopicHome => '집';
+
+  @override
+  String get packTopicLife => '생활';
+
+  @override
+  String get packTopicStudy => '공부';
+
+  @override
+  String get packTopicWorld => '세계';
+
+  @override
+  String get packTopicStudyWork => '공부와 일';
+
+  @override
+  String get packTopicDailyLife => '일상생활';
+
+  @override
+  String get packTopicBasics => '기초';
+
+  @override
+  String get packTopicAdvanced => '고급 주제';
+
+  @override
+  String get packTopicTravel => '여행';
+
+  @override
+  String get packTopicWork => '일';
+
+  @override
+  String get packTopicHealth => '건강';
+
+  @override
+  String get packTopicCareerTravel => '진로와 여행';
+
+  @override
+  String get packTopicSocietyTech => '사회와 기술';
+
+  @override
+  String get packTopicFoodDrink => '음식과 음료';
+
+  @override
+  String get notifBriefTitle => '오늘 하루';
+
+  @override
+  String notifBriefTasks(int count) {
+    return '오늘 할 일: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return '복습할 카드: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return '다음 예배: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => '아침 요약';
+
+  @override
+  String get settingsMorningBriefHint => '오늘 할 일, 복습할 카드, 다음 예배 시간을 알림 하나로';
+
+  @override
+  String get settingsMorningBriefTime => '요약 시간';
 }

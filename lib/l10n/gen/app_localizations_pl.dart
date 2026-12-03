@@ -4418,7 +4418,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Wybierz Pomodoro, odliczanie lub czas otwarty i naciśnij Start; przerwy mogą następować automatycznie. W Ustawieniach wybierzesz dźwięk zakończenia, włączysz Nie przeszkadzać podczas skupienia i odtworzysz dźwięki natury przy każdej sesji.';
+      'Wybierz Pomodoro, odliczanie lub czas otwarty i naciśnij Start; przerwy mogą następować automatycznie. Na ekranie skupienia pod planem sesji wybierzesz dźwięk zakończenia i dźwięki natury dla każdej sesji. Nie przeszkadzać podczas skupienia włączysz w Ustawieniach.';
 
   @override
   String get faqSoundsQ => 'Czy mogę miksować dźwięki natury?';
@@ -5193,4 +5193,127 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Złoto';
+
+  @override
+  String get gameSentenceTitle => 'Uzupełnij zdanie';
+
+  @override
+  String get gameNeedSentences =>
+      'Aby zagrać w tę grę, dodaj co najmniej 4 fiszki, których przykład zawiera dane słowo.';
+
+  @override
+  String get gameStatsTitle => 'Gry';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rund',
+      one: '1 runda',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Czym są gry?';
+
+  @override
+  String get faqGamesA =>
+      'Sześć gier ćwiczy talię, nie ruszając harmonogramu powtórek. Runda dnia miesza najtrudniejsze fiszki ze wszystkich talii. Medale pokazują najlepszy wynik: brąz 60%, srebro 80%, złoto 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Zaproś znajomego';
+
+  @override
+  String get inviteFriendText =>
+      'Używam Deep Focus: spokojnych fiszek, timera skupienia i planera. Bez konta, a dane zostają w telefonie. Pobierz tutaj:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'W \"$game\" mam $right z $total. Pokonasz mnie?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Runda dnia jest gotowa';
+
+  @override
+  String get notifDailyRoundBody => 'Krótka gra utrzymuje słówka w formie.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Przypomnienie o rundzie dnia';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Raz dziennie, tylko gdy można zagrać 4 fiszkami. Domyślnie wyłączone.';
+
+  @override
+  String get packTopicHome => 'Dom';
+
+  @override
+  String get packTopicLife => 'Życie';
+
+  @override
+  String get packTopicStudy => 'Nauka';
+
+  @override
+  String get packTopicWorld => 'Świat';
+
+  @override
+  String get packTopicStudyWork => 'Nauka i praca';
+
+  @override
+  String get packTopicDailyLife => 'Życie codzienne';
+
+  @override
+  String get packTopicBasics => 'Podstawy';
+
+  @override
+  String get packTopicAdvanced => 'Tematy zaawansowane';
+
+  @override
+  String get packTopicTravel => 'Podróże';
+
+  @override
+  String get packTopicWork => 'Praca';
+
+  @override
+  String get packTopicHealth => 'Zdrowie';
+
+  @override
+  String get packTopicCareerTravel => 'Kariera i podróże';
+
+  @override
+  String get packTopicSocietyTech => 'Społeczeństwo i technologia';
+
+  @override
+  String get packTopicFoodDrink => 'Jedzenie i picie';
+
+  @override
+  String get notifBriefTitle => 'Twój dzień';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Zadania na dziś: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Fiszki do powtórki: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Następna modlitwa: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Poranne podsumowanie';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Dzisiejsze zadania, fiszki do powtórki i następna modlitwa w jednym powiadomieniu';
+
+  @override
+  String get settingsMorningBriefTime => 'Godzina podsumowania';
 }

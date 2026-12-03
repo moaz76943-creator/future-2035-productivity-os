@@ -4393,7 +4393,7 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Vyberte Pomodoro, odpočet nebo volný čas a stiskněte Spustit; přestávky mohou následovat automaticky. V Nastavení můžete zvolit zvuk na konci, zapnout Nerušit během soustředění a pouštět při každém sezení zvuky přírody.';
+      'Vyberte Pomodoro, odpočet nebo volný čas a stiskněte Spustit; přestávky mohou následovat automaticky. Na obrazovce soustředění pod plánem sezení zvolte zvuk na konci a zvuky přírody pro každé sezení. Nerušit během soustředění zapnete v Nastavení.';
 
   @override
   String get faqSoundsQ => 'Mohu míchat zvuky přírody?';
@@ -5170,4 +5170,127 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Zlato';
+
+  @override
+  String get gameSentenceTitle => 'Doplň větu';
+
+  @override
+  String get gameNeedSentences =>
+      'Chceš-li hrát tuto hru, přidej alespoň 4 kartičky, jejichž příklad obsahuje dané slovo.';
+
+  @override
+  String get gameStatsTitle => 'Hry';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count kol',
+      one: '1 kolo',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Jaké jsou hry?';
+
+  @override
+  String get faqGamesA =>
+      'Šest her procvičuje sadu, aniž by se dotklo plánu opakování. Denní kolo míchá nejtěžší kartičky ze všech sad. Medaile ukazují nejlepší výsledek: bronz 60 %, stříbro 80 %, zlato 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Pozvi kamaráda';
+
+  @override
+  String get inviteFriendText =>
+      'Používám Deep Focus: klidné kartičky, časovač soustředění a plánovač. Bez účtu a data zůstávají v telefonu. Stáhni si ho tady:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'V \"$game\" jsem měl $right z $total. Porazíš mě?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Denní kolo je připravené';
+
+  @override
+  String get notifDailyRoundBody => 'Krátká hra udrží tvoje slovíčka v kondici.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Připomenutí denního kola';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Jednou denně, jen když lze hrát se 4 kartičkami. Ve výchozím stavu vypnuto.';
+
+  @override
+  String get packTopicHome => 'Domov';
+
+  @override
+  String get packTopicLife => 'Život';
+
+  @override
+  String get packTopicStudy => 'Studium';
+
+  @override
+  String get packTopicWorld => 'Svět';
+
+  @override
+  String get packTopicStudyWork => 'Studium a práce';
+
+  @override
+  String get packTopicDailyLife => 'Každodenní život';
+
+  @override
+  String get packTopicBasics => 'Základy';
+
+  @override
+  String get packTopicAdvanced => 'Pokročilá témata';
+
+  @override
+  String get packTopicTravel => 'Cestování';
+
+  @override
+  String get packTopicWork => 'Práce';
+
+  @override
+  String get packTopicHealth => 'Zdraví';
+
+  @override
+  String get packTopicCareerTravel => 'Kariéra a cestování';
+
+  @override
+  String get packTopicSocietyTech => 'Společnost a technologie';
+
+  @override
+  String get packTopicFoodDrink => 'Jídlo a pití';
+
+  @override
+  String get notifBriefTitle => 'Váš den';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Úkoly na dnes: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Karty k opakování: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Další modlitba: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Ranní přehled';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Dnešní úkoly, karty k opakování a další modlitba v jednom oznámení';
+
+  @override
+  String get settingsMorningBriefTime => 'Čas přehledu';
 }

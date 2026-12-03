@@ -4329,7 +4329,7 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Zgjidh Pomodoro, numërim mbrapsht ose kohë të lirë dhe shtyp Fillo; pushimet mund të vijnë automatikisht. Te Cilësimet mund të zgjedhësh tingullin e përfundimit, të aktivizosh Mos shqetëso gjatë përqendrimit dhe të luash tingujt e natyrës me çdo seancë.';
+      'Zgjidh Pomodoro, numërim mbrapsht ose kohë të lirë dhe shtyp Fillo; pushimet mund të vijnë automatikisht. Në ekranin e përqendrimit, poshtë planit të seancave, zgjidh tingullin e përfundimit dhe tingujt e natyrës për çdo seancë. Mos shqetëso gjatë përqendrimit aktivizohet te Cilësimet.';
 
   @override
   String get faqSoundsQ => 'A mund të përziej tinguj natyre?';
@@ -5103,4 +5103,127 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Ar';
+
+  @override
+  String get gameSentenceTitle => 'Plotëso fjalinë';
+
+  @override
+  String get gameNeedSentences =>
+      'Për ta luajtur këtë lojë, shto të paktën 4 karta, shembulli i të cilave përmban fjalën.';
+
+  @override
+  String get gameStatsTitle => 'Lojëra';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count raunde',
+      one: '1 raund',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Çfarë janë lojërat?';
+
+  @override
+  String get faqGamesA =>
+      'Gjashtë lojëra stërvitin një set pa prekur orarin tënd të përsëritjes. Raundi ditor përzien kartat më të vështira nga të gjitha setet. Medaljet tregojnë rezultatin tënd më të mirë: bronz 60%, argjend 80%, ar 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Fto një mik';
+
+  @override
+  String get inviteFriendText =>
+      'Unë përdor Deep Focus: karta studimi të qeta, kohëmatës përqendrimi dhe planifikues. Pa llogari dhe të dhënat mbeten në telefon. Shkarkoje këtu:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Në \"$game\" bëra $right nga $total. A mund të më mundësh?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Raundi ditor është gati';
+
+  @override
+  String get notifDailyRoundBody => 'Një lojë e shkurtër i mban fjalët e tua të freskëta.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Kujtesë për raundin ditor';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Një herë në ditë, vetëm kur ka 4 karta për t\'u luajtur. E çaktivizuar si parazgjedhje.';
+
+  @override
+  String get packTopicHome => 'Shtëpia';
+
+  @override
+  String get packTopicLife => 'Jeta';
+
+  @override
+  String get packTopicStudy => 'Studimi';
+
+  @override
+  String get packTopicWorld => 'Bota';
+
+  @override
+  String get packTopicStudyWork => 'Studimi dhe puna';
+
+  @override
+  String get packTopicDailyLife => 'Jeta e përditshme';
+
+  @override
+  String get packTopicBasics => 'Bazat';
+
+  @override
+  String get packTopicAdvanced => 'Tema të avancuara';
+
+  @override
+  String get packTopicTravel => 'Udhëtimi';
+
+  @override
+  String get packTopicWork => 'Puna';
+
+  @override
+  String get packTopicHealth => 'Shëndeti';
+
+  @override
+  String get packTopicCareerTravel => 'Karriera dhe udhëtimi';
+
+  @override
+  String get packTopicSocietyTech => 'Shoqëria dhe teknologjia';
+
+  @override
+  String get packTopicFoodDrink => 'Ushqimi dhe pijet';
+
+  @override
+  String get notifBriefTitle => 'Dita jote';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Detyrat e sotme: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kartat për përsëritje: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Namazi i radhës: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Përmbledhja e mëngjesit';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Detyrat e sotme, kartat për përsëritje dhe namazi i radhës në një njoftim';
+
+  @override
+  String get settingsMorningBriefTime => 'Ora e përmbledhjes';
 }

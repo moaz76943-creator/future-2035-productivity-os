@@ -4315,7 +4315,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Pomodoro, geri sayım ya da serbest süreyi seç ve Başlat\'a bas; molalar otomatik gelebilir. Ayarlar\'da bitiş sesini seçebilir, odaklanırken Rahatsız Etmeyin\'i açabilir ve doğa seslerini her oturumla çalabilirsin.';
+      'Pomodoro, geri sayım ya da serbest süreyi seç ve Başlat\'a bas; molalar otomatik gelebilir. Odak ekranında oturum planının altında bitiş sesini ve her oturumun doğa seslerini seçebilirsin. Odaklanırken Rahatsız Etmeyin\'i Ayarlar\'dan açabilirsin.';
 
   @override
   String get faqSoundsQ => 'Doğa seslerini karıştırabilir miyim?';
@@ -5088,4 +5088,127 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Altın';
+
+  @override
+  String get gameSentenceTitle => 'Cümleyi tamamla';
+
+  @override
+  String get gameNeedSentences =>
+      'Bu oyunu oynamak için örneğinde kelimenin geçtiği en az 4 kart ekle.';
+
+  @override
+  String get gameStatsTitle => 'Oyunlar';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count tur',
+      one: '1 tur',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Oyunlar nedir?';
+
+  @override
+  String get faqGamesA =>
+      'Altı oyun, tekrar takvimine dokunmadan bir desteyi çalıştırır. Günlük tur tüm destelerin en zor kartlarını karıştırır. Madalyalar en iyi skorunu gösterir: bronz %60, gümüş %80, altın %95.';
+
+  @override
+  String get inviteFriendTitle => 'Arkadaşını davet et';
+
+  @override
+  String get inviteFriendText =>
+      'Deep Focus kullanıyorum: sakin çalışma kartları, odak zamanlayıcısı ve planlayıcı. Hesap gerekmez, verilerin telefonunda kalır. Buradan indir:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" oyununda $total sorudan $right doğru yaptım. Beni geçebilir misin?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Günlük tur hazır';
+
+  @override
+  String get notifDailyRoundBody => 'Kısa bir oyun kelimelerini taze tutar.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Günlük tur hatırlatıcısı';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Günde bir kez, yalnızca 4 kart oynanabilir olduğunda. Varsayılan olarak kapalı.';
+
+  @override
+  String get packTopicHome => 'Ev';
+
+  @override
+  String get packTopicLife => 'Yaşam';
+
+  @override
+  String get packTopicStudy => 'Eğitim';
+
+  @override
+  String get packTopicWorld => 'Dünya';
+
+  @override
+  String get packTopicStudyWork => 'Eğitim ve iş';
+
+  @override
+  String get packTopicDailyLife => 'Günlük yaşam';
+
+  @override
+  String get packTopicBasics => 'Temel bilgiler';
+
+  @override
+  String get packTopicAdvanced => 'İleri konular';
+
+  @override
+  String get packTopicTravel => 'Seyahat';
+
+  @override
+  String get packTopicWork => 'İş';
+
+  @override
+  String get packTopicHealth => 'Sağlık';
+
+  @override
+  String get packTopicCareerTravel => 'Kariyer ve seyahat';
+
+  @override
+  String get packTopicSocietyTech => 'Toplum ve teknoloji';
+
+  @override
+  String get packTopicFoodDrink => 'Yiyecek ve içecek';
+
+  @override
+  String get notifBriefTitle => 'Günün';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Bugünkü görevler: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Tekrar kartları: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Sonraki namaz: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Sabah özeti';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Bugünkü görevler, tekrar kartları ve sonraki namaz tek bildirimde';
+
+  @override
+  String get settingsMorningBriefTime => 'Özet saati';
 }

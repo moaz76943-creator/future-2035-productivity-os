@@ -4347,7 +4347,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'پومودورو، شمارش معکوس یا زمان آزاد را انتخاب کنید و شروع را بزنید؛ استراحت‌ها می‌توانند خودکار بیایند. در تنظیمات می‌توانید صدای پایان را انتخاب کنید، «مزاحم نشوید» را هنگام تمرکز روشن کنید و صداهای طبیعت را با هر جلسه پخش کنید.';
+      'پومودورو، شمارش معکوس یا زمان آزاد را انتخاب کنید و شروع را بزنید؛ استراحت‌ها می‌توانند خودکار بیایند. در صفحهٔ تمرکز، زیر برنامهٔ جلسه‌ها، صدای پایان و صداهای طبیعت هر جلسه را انتخاب کنید. «مزاحم نشوید» هنگام تمرکز را در تنظیمات روشن کنید.';
 
   @override
   String get faqSoundsQ => 'می‌توانم صداهای طبیعت را ترکیب کنم؟';
@@ -5120,4 +5120,126 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'طلا';
+
+  @override
+  String get gameSentenceTitle => 'جمله را کامل کنید';
+
+  @override
+  String get gameNeedSentences =>
+      'برای بازی کردن این بازی، دست‌کم 4 کارت اضافه کنید که جملهٔ مثالشان شامل کلمه باشد.';
+
+  @override
+  String get gameStatsTitle => 'بازی‌ها';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count دور',
+      one: '$count دور',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'بازی‌ها چیستند؟';
+
+  @override
+  String get faqGamesA =>
+      'شش بازی بدون دست زدن به برنامهٔ مرورتان، یک دسته را تمرین می‌دهند. دور روزانه سخت‌ترین کارت‌های همهٔ دسته‌ها را ترکیب می‌کند. مدال‌ها بهترین نتیجه را نشان می‌دهند: برنز 60%، نقره 80%، طلا 95%.';
+
+  @override
+  String get inviteFriendTitle => 'دعوت از دوست';
+
+  @override
+  String get inviteFriendText =>
+      'من از Deep Focus استفاده می‌کنم: فلش‌کارت‌های آرام، تایمر تمرکز و برنامه‌ریز. بدون حساب کاربری و داده‌هایتان روی گوشی می‌ماند. از اینجا بگیرید:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'در «$game» از $total تا، $right تا درست زدم. می‌توانی مرا ببری؟';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'دور روزانه آماده است';
+
+  @override
+  String get notifDailyRoundBody => 'یک بازی کوتاه کلماتتان را تازه نگه می‌دارد.';
+
+  @override
+  String get settingsDailyRoundReminder => 'یادآور دور روزانه';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'روزی یک بار، فقط وقتی 4 کارت برای بازی وجود دارد. به‌طور پیش‌فرض خاموش است.';
+
+  @override
+  String get packTopicHome => 'خانه';
+
+  @override
+  String get packTopicLife => 'زندگی';
+
+  @override
+  String get packTopicStudy => 'تحصیل';
+
+  @override
+  String get packTopicWorld => 'جهان';
+
+  @override
+  String get packTopicStudyWork => 'تحصیل و کار';
+
+  @override
+  String get packTopicDailyLife => 'زندگی روزمره';
+
+  @override
+  String get packTopicBasics => 'مبانی';
+
+  @override
+  String get packTopicAdvanced => 'موضوعات پیشرفته';
+
+  @override
+  String get packTopicTravel => 'سفر';
+
+  @override
+  String get packTopicWork => 'کار';
+
+  @override
+  String get packTopicHealth => 'سلامت';
+
+  @override
+  String get packTopicCareerTravel => 'شغل و سفر';
+
+  @override
+  String get packTopicSocietyTech => 'جامعه و فناوری';
+
+  @override
+  String get packTopicFoodDrink => 'غذا و نوشیدنی';
+
+  @override
+  String get notifBriefTitle => 'روز شما';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'کارهای امروز: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'کارت‌های مرور: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'نماز بعدی: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'خلاصهٔ صبح';
+
+  @override
+  String get settingsMorningBriefHint => 'کارهای امروز، کارت‌های مرور و نماز بعدی در یک اعلان';
+
+  @override
+  String get settingsMorningBriefTime => 'زمان خلاصه';
 }

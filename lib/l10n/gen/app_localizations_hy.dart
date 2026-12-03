@@ -4334,7 +4334,7 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Ընտրեք Պոմոդորո, հետհաշվարկ կամ ազատ ժամանակ և սեղմեք «Սկսել». ընդմիջումները կարող են հետևել ինքնաշխատ։ Կարգավորումներում կարող եք ընտրել ավարտի ձայնը, միացնել «Չանհանգստացնել» կենտրոնացման ժամանակ և նվագարկել բնության ձայները յուրաքանչյուր սեանսի հետ։';
+      'Ընտրեք Պոմոդորո, հետհաշվարկ կամ ազատ ժամանակ և սեղմեք «Սկսել». ընդմիջումները կարող են հետևել ինքնաշխատ։ Կենտրոնացման էկրանին՝ սեանսների պլանի տակ, ընտրեք ավարտի ձայնը և յուրաքանչյուր սեանսի բնության ձայները։ «Չանհանգստացնել»-ը կենտրոնացման ժամանակ միացրեք Կարգավորումներում։';
 
   @override
   String get faqSoundsQ => 'Կարո՞ղ եմ խառնել բնության ձայները';
@@ -5109,4 +5109,127 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Ոսկի';
+
+  @override
+  String get gameSentenceTitle => 'Լրացրու նախադասությունը';
+
+  @override
+  String get gameNeedSentences =>
+      'Այս խաղը խաղալու համար ավելացրու առնվազն 4 քարտ, որոնց օրինակը պարունակում է բառը։';
+
+  @override
+  String get gameStatsTitle => 'Խաղեր';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count փուլ',
+      one: '$count փուլ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Ի՞նչ են խաղերը';
+
+  @override
+  String get faqGamesA =>
+      'Վեց խաղ վարժեցնում է քարտաշարը՝ առանց դիպչելու կրկնության ժամանակացույցին։ Օրվա փուլը խառնում է բոլոր քարտաշարերի ամենադժվար քարտերը։ Մեդալները ցույց են տալիս լավագույն արդյունքդ՝ բրոնզ 60%, արծաթ 80%, ոսկի 95%։';
+
+  @override
+  String get inviteFriendTitle => 'Հրավիրիր ընկերոջդ';
+
+  @override
+  String get inviteFriendText =>
+      'Ես օգտագործում եմ Deep Focus՝ հանգիստ քարտեր, կենտրոնացման ժամանակաչափ և պլանավորիչ։ Առանց հաշվի, տվյալներդ մնում են հեռախոսիդ մեջ։ Ներբեռնիր այստեղ՝';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '«$game» խաղում ստացա $right $total-ից։ Կարո՞ղ ես հաղթել ինձ';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Օրվա փուլը պատրաստ է';
+
+  @override
+  String get notifDailyRoundBody => 'Կարճ խաղը թարմ է պահում քո բառերը։';
+
+  @override
+  String get settingsDailyRoundReminder => 'Օրվա փուլի հիշեցում';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Օրը մեկ անգամ, միայն երբ 4 քարտ կարելի է խաղալ։ Լռելյայն անջատված է։';
+
+  @override
+  String get packTopicHome => 'Տուն';
+
+  @override
+  String get packTopicLife => 'Կյանք';
+
+  @override
+  String get packTopicStudy => 'Ուսում';
+
+  @override
+  String get packTopicWorld => 'Աշխարհ';
+
+  @override
+  String get packTopicStudyWork => 'Ուսում և աշխատանք';
+
+  @override
+  String get packTopicDailyLife => 'Առօրյա կյանք';
+
+  @override
+  String get packTopicBasics => 'Հիմունքներ';
+
+  @override
+  String get packTopicAdvanced => 'Առաջադեմ թեմաներ';
+
+  @override
+  String get packTopicTravel => 'Ճանապարհորդություն';
+
+  @override
+  String get packTopicWork => 'Աշխատանք';
+
+  @override
+  String get packTopicHealth => 'Առողջություն';
+
+  @override
+  String get packTopicCareerTravel => 'Կարիերա և ճանապարհորդություն';
+
+  @override
+  String get packTopicSocietyTech => 'Հասարակություն և տեխնոլոգիա';
+
+  @override
+  String get packTopicFoodDrink => 'Սնունդ և ըմպելիքներ';
+
+  @override
+  String get notifBriefTitle => 'Ձեր օրը';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Այսօրվա առաջադրանքներ՝ $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Կրկնելու քարտեր՝ $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Հաջորդ աղոթքը՝ $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Առավոտյան ամփոփում';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Այսօրվա առաջադրանքները, կրկնելու քարտերը և հաջորդ աղոթքը մեկ ծանուցման մեջ';
+
+  @override
+  String get settingsMorningBriefTime => 'Ամփոփման ժամը';
 }

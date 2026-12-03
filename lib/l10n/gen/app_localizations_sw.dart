@@ -4323,7 +4323,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Chagua Pomodoro, kuhesabu kurudi nyuma au muda huru na ubonyeze Anza; mapumziko yanaweza kufuata kiotomatiki. Katika Mipangilio unaweza kuchagua sauti ya mwisho, kuwasha Usinisumbue wakati wa umakini, na kucheza sauti zako za asili kila kipindi.';
+      'Chagua Pomodoro, kuhesabu kurudi nyuma au muda huru na ubonyeze Anza; mapumziko yanaweza kufuata kiotomatiki. Kwenye skrini ya Umakini, chini ya mpango wa vipindi, chagua sauti ya mwisho na sauti za asili kwa kila kipindi. Washa Usinisumbue wakati wa umakini katika Mipangilio.';
 
   @override
   String get faqSoundsQ => 'Je, ninaweza kuchanganya sauti za asili?';
@@ -5096,4 +5096,127 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Dhahabu';
+
+  @override
+  String get gameSentenceTitle => 'Kamilisha sentensi';
+
+  @override
+  String get gameNeedSentences =>
+      'Ili kucheza mchezo huu, ongeza kadi angalau 4 ambazo mfano wake una neno.';
+
+  @override
+  String get gameStatsTitle => 'Michezo';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'raundi $count',
+      one: 'raundi 1',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Michezo ni nini?';
+
+  @override
+  String get faqGamesA =>
+      'Michezo sita hufanyisha mazoezi ya seti bila kugusa ratiba yako ya marudio. Raundi ya kila siku huchanganya kadi ngumu zaidi za seti zote. Medali huonyesha alama yako bora: shaba 60%, fedha 80%, dhahabu 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Mwalike rafiki';
+
+  @override
+  String get inviteFriendText =>
+      'Natumia Deep Focus: kadi tulivu za kujifunza, kipima muda cha umakini na mpangaji. Hakuna akaunti na data yako hubaki kwenye simu. Ipate hapa:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Nilipata $right kati ya $total katika \"$game\". Unaweza kunishinda?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Raundi ya kila siku iko tayari';
+
+  @override
+  String get notifDailyRoundBody => 'Mchezo mfupi huweka maneno yako mapya.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Kikumbusho cha raundi ya kila siku';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Mara moja kwa siku, tu wakati kadi 4 zinaweza kuchezwa. Imezimwa kwa chaguo-msingi.';
+
+  @override
+  String get packTopicHome => 'Nyumbani';
+
+  @override
+  String get packTopicLife => 'Maisha';
+
+  @override
+  String get packTopicStudy => 'Masomo';
+
+  @override
+  String get packTopicWorld => 'Dunia';
+
+  @override
+  String get packTopicStudyWork => 'Masomo na kazi';
+
+  @override
+  String get packTopicDailyLife => 'Maisha ya kila siku';
+
+  @override
+  String get packTopicBasics => 'Misingi';
+
+  @override
+  String get packTopicAdvanced => 'Mada za juu';
+
+  @override
+  String get packTopicTravel => 'Safari';
+
+  @override
+  String get packTopicWork => 'Kazi';
+
+  @override
+  String get packTopicHealth => 'Afya';
+
+  @override
+  String get packTopicCareerTravel => 'Kazi na safari';
+
+  @override
+  String get packTopicSocietyTech => 'Jamii na teknolojia';
+
+  @override
+  String get packTopicFoodDrink => 'Chakula na vinywaji';
+
+  @override
+  String get notifBriefTitle => 'Siku yako';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Kazi za leo: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kadi za kurudia: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Swala inayofuata: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Muhtasari wa asubuhi';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Kazi za leo, kadi za kurudia na swala inayofuata katika arifa moja';
+
+  @override
+  String get settingsMorningBriefTime => 'Muda wa muhtasari';
 }

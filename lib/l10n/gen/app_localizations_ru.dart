@@ -4445,7 +4445,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Выберите помодоро, обратный отсчёт или свободное время и нажмите «Старт»; перерывы могут начинаться сами. В настройках выберите звук окончания, включите «Не беспокоить» во время фокуса и звуки природы для каждой сессии.';
+      'Выберите помодоро, обратный отсчёт или свободное время и нажмите «Старт»; перерывы могут начинаться сами. На экране фокуса под планом сессий выберите звук окончания и звуки природы для каждой сессии. «Не беспокоить» во время фокуса включается в настройках.';
 
   @override
   String get faqSoundsQ => 'Можно ли смешивать звуки природы?';
@@ -5223,4 +5223,129 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Золото';
+
+  @override
+  String get gameSentenceTitle => 'Дополните предложение';
+
+  @override
+  String get gameNeedSentences =>
+      'Чтобы сыграть, добавьте не менее 4 карточек, в примере которых есть это слово.';
+
+  @override
+  String get gameStatsTitle => 'Игры';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count раунда',
+      many: '$count раундов',
+      few: '$count раунда',
+      one: '$count раунд',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Что за игры?';
+
+  @override
+  String get faqGamesA =>
+      'Шесть игр тренируют колоду, не затрагивая график повторений. Ежедневный раунд смешивает самые трудные карточки всех колод. Медали показывают лучший результат: бронза 60%, серебро 80%, золото 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Пригласить друга';
+
+  @override
+  String get inviteFriendText =>
+      'Я пользуюсь Deep Focus: спокойные карточки, таймер концентрации и планировщик. Без аккаунта, данные остаются на телефоне. Скачайте здесь:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'В игре \"$game\" я набрал $right из $total. Сможешь меня обыграть?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Ежедневный раунд готов';
+
+  @override
+  String get notifDailyRoundBody => 'Короткая игра сохраняет слова свежими.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Напоминание о ежедневном раунде';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Раз в день, только когда можно сыграть 4 карточками. По умолчанию выключено.';
+
+  @override
+  String get packTopicHome => 'Дом';
+
+  @override
+  String get packTopicLife => 'Жизнь';
+
+  @override
+  String get packTopicStudy => 'Учёба';
+
+  @override
+  String get packTopicWorld => 'Мир';
+
+  @override
+  String get packTopicStudyWork => 'Учёба и работа';
+
+  @override
+  String get packTopicDailyLife => 'Повседневная жизнь';
+
+  @override
+  String get packTopicBasics => 'Основы';
+
+  @override
+  String get packTopicAdvanced => 'Сложные темы';
+
+  @override
+  String get packTopicTravel => 'Путешествия';
+
+  @override
+  String get packTopicWork => 'Работа';
+
+  @override
+  String get packTopicHealth => 'Здоровье';
+
+  @override
+  String get packTopicCareerTravel => 'Карьера и путешествия';
+
+  @override
+  String get packTopicSocietyTech => 'Общество и технологии';
+
+  @override
+  String get packTopicFoodDrink => 'Еда и напитки';
+
+  @override
+  String get notifBriefTitle => 'Ваш день';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Задачи на сегодня: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Карточек к повторению: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Следующая молитва: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Утренняя сводка';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Задачи на сегодня, карточки к повторению и следующая молитва в одном уведомлении';
+
+  @override
+  String get settingsMorningBriefTime => 'Время сводки';
 }

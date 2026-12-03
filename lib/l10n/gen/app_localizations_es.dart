@@ -4331,7 +4331,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Elige Pomodoro, cuenta atrás o tiempo libre y pulsa Empezar; los descansos pueden seguir solos. En Ajustes eliges el sonido final, activas No molestar durante el enfoque y reproduces tus sonidos naturales en cada sesión.';
+      'Elige Pomodoro, cuenta atrás o tiempo libre y pulsa Empezar; los descansos pueden seguir solos. En la pantalla de enfoque, bajo el plan de sesiones, eliges el sonido final y los sonidos naturales de cada sesión. No molestar durante el enfoque se activa en Ajustes.';
 
   @override
   String get faqSoundsQ => '¿Puedo mezclar sonidos naturales?';
@@ -5103,6 +5103,129 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Oro';
+
+  @override
+  String get gameSentenceTitle => 'Completa la frase';
+
+  @override
+  String get gameNeedSentences =>
+      'Añade al menos 4 tarjetas cuyo ejemplo contenga la palabra para jugar a este juego.';
+
+  @override
+  String get gameStatsTitle => 'Juegos';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rondas',
+      one: '1 ronda',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => '¿Qué son los juegos?';
+
+  @override
+  String get faqGamesA =>
+      'Seis juegos practican un mazo sin tocar tu calendario de repaso. La ronda diaria mezcla las tarjetas más difíciles de todos los mazos. Las medallas muestran tu mejor puntuación: bronce 60 %, plata 80 %, oro 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Invita a un amigo';
+
+  @override
+  String get inviteFriendText =>
+      'Uso Deep Focus: tarjetas de estudio tranquilas, temporizador de concentración y planificador. Sin cuenta y tus datos se quedan en el móvil. Descárgalo aquí:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Acerté $right de $total en \"$game\". ¿Puedes ganarme?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'La ronda diaria está lista';
+
+  @override
+  String get notifDailyRoundBody => 'Un juego corto mantiene frescas tus palabras.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Recordatorio de la ronda diaria';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Una vez al día, solo cuando hay 4 tarjetas jugables. Desactivado por defecto.';
+
+  @override
+  String get packTopicHome => 'Hogar';
+
+  @override
+  String get packTopicLife => 'Vida';
+
+  @override
+  String get packTopicStudy => 'Estudios';
+
+  @override
+  String get packTopicWorld => 'Mundo';
+
+  @override
+  String get packTopicStudyWork => 'Estudios y trabajo';
+
+  @override
+  String get packTopicDailyLife => 'Vida diaria';
+
+  @override
+  String get packTopicBasics => 'Lo básico';
+
+  @override
+  String get packTopicAdvanced => 'Temas avanzados';
+
+  @override
+  String get packTopicTravel => 'Viajes';
+
+  @override
+  String get packTopicWork => 'Trabajo';
+
+  @override
+  String get packTopicHealth => 'Salud';
+
+  @override
+  String get packTopicCareerTravel => 'Carrera y viajes';
+
+  @override
+  String get packTopicSocietyTech => 'Sociedad y tecnología';
+
+  @override
+  String get packTopicFoodDrink => 'Comida y bebida';
+
+  @override
+  String get notifBriefTitle => 'Tu día';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Tareas de hoy: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Tarjetas para repasar: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Próxima oración: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Resumen matutino';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Las tareas de hoy, las tarjetas para repasar y la próxima oración en un solo aviso';
+
+  @override
+  String get settingsMorningBriefTime => 'Hora del resumen';
 }
 
 /// The translations for Spanish Castilian, as used in Latin America and the Caribbean (`es_419`).
@@ -5266,7 +5389,7 @@ class AppLocalizationsEs419 extends AppLocalizationsEs {
 
   @override
   String get faqFocusA =>
-      'Elige Pomodoro, cuenta regresiva o tiempo libre y toca Empezar; los descansos pueden seguir solos. En Configuración eliges el sonido final, activas No molestar durante el enfoque y reproduces tus sonidos naturales en cada sesión.';
+      'Elige Pomodoro, cuenta regresiva o tiempo libre y toca Empezar; los descansos pueden seguir solos. En la pantalla de enfoque, debajo del plan de sesiones, eliges el sonido final y los sonidos naturales de cada sesión. No molestar durante el enfoque se activa en Configuración.';
 
   @override
   String get faqCalendarA =>

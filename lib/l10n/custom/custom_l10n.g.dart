@@ -3691,6 +3691,93 @@ class _CustomL10n extends AppLocalizations {
   String get gameLevelGold => _o['gameLevelGold'] ?? _b.gameLevelGold;
 
   @override
+  String get gameSentenceTitle => _o['gameSentenceTitle'] ?? _b.gameSentenceTitle;
+
+  @override
+  String get gameNeedSentences => _o['gameNeedSentences'] ?? _b.gameNeedSentences;
+
+  @override
+  String get gameStatsTitle => _o['gameStatsTitle'] ?? _b.gameStatsTitle;
+
+  @override
+  String get faqGamesQ => _o['faqGamesQ'] ?? _b.faqGamesQ;
+
+  @override
+  String get faqGamesA => _o['faqGamesA'] ?? _b.faqGamesA;
+
+  @override
+  String get inviteFriendTitle => _o['inviteFriendTitle'] ?? _b.inviteFriendTitle;
+
+  @override
+  String get inviteFriendText => _o['inviteFriendText'] ?? _b.inviteFriendText;
+
+  @override
+  String get notifDailyRoundTitle => _o['notifDailyRoundTitle'] ?? _b.notifDailyRoundTitle;
+
+  @override
+  String get notifDailyRoundBody => _o['notifDailyRoundBody'] ?? _b.notifDailyRoundBody;
+
+  @override
+  String get settingsDailyRoundReminder => _o['settingsDailyRoundReminder'] ?? _b.settingsDailyRoundReminder;
+
+  @override
+  String get settingsDailyRoundReminderHint => _o['settingsDailyRoundReminderHint'] ?? _b.settingsDailyRoundReminderHint;
+
+  @override
+  String get packTopicHome => _o['packTopicHome'] ?? _b.packTopicHome;
+
+  @override
+  String get packTopicLife => _o['packTopicLife'] ?? _b.packTopicLife;
+
+  @override
+  String get packTopicStudy => _o['packTopicStudy'] ?? _b.packTopicStudy;
+
+  @override
+  String get packTopicWorld => _o['packTopicWorld'] ?? _b.packTopicWorld;
+
+  @override
+  String get packTopicStudyWork => _o['packTopicStudyWork'] ?? _b.packTopicStudyWork;
+
+  @override
+  String get packTopicDailyLife => _o['packTopicDailyLife'] ?? _b.packTopicDailyLife;
+
+  @override
+  String get packTopicBasics => _o['packTopicBasics'] ?? _b.packTopicBasics;
+
+  @override
+  String get packTopicAdvanced => _o['packTopicAdvanced'] ?? _b.packTopicAdvanced;
+
+  @override
+  String get packTopicTravel => _o['packTopicTravel'] ?? _b.packTopicTravel;
+
+  @override
+  String get packTopicWork => _o['packTopicWork'] ?? _b.packTopicWork;
+
+  @override
+  String get packTopicHealth => _o['packTopicHealth'] ?? _b.packTopicHealth;
+
+  @override
+  String get packTopicCareerTravel => _o['packTopicCareerTravel'] ?? _b.packTopicCareerTravel;
+
+  @override
+  String get packTopicSocietyTech => _o['packTopicSocietyTech'] ?? _b.packTopicSocietyTech;
+
+  @override
+  String get packTopicFoodDrink => _o['packTopicFoodDrink'] ?? _b.packTopicFoodDrink;
+
+  @override
+  String get notifBriefTitle => _o['notifBriefTitle'] ?? _b.notifBriefTitle;
+
+  @override
+  String get settingsMorningBrief => _o['settingsMorningBrief'] ?? _b.settingsMorningBrief;
+
+  @override
+  String get settingsMorningBriefHint => _o['settingsMorningBriefHint'] ?? _b.settingsMorningBriefHint;
+
+  @override
+  String get settingsMorningBriefTime => _o['settingsMorningBriefTime'] ?? _b.settingsMorningBriefTime;
+
+  @override
   String dashFocusOfTarget(String done, String target) => _b.dashFocusOfTarget(done, target);
 
   @override
@@ -4259,6 +4346,21 @@ class _CustomL10n extends AppLocalizations {
 
   @override
   String gameBest(int percent) => _b.gameBest(percent);
+
+  @override
+  String gameRoundsCount(int count) => _b.gameRoundsCount(count);
+
+  @override
+  String gameShareChallenge(int right, int total, String game) => _b.gameShareChallenge(right, total, game);
+
+  @override
+  String notifBriefTasks(int count) => _b.notifBriefTasks(count);
+
+  @override
+  String notifBriefCards(int count) => _b.notifBriefCards(count);
+
+  @override
+  String notifBriefPrayer(String name, String time) => _b.notifBriefPrayer(name, time);
 }
 
 /// Every plain text the user can rename, in the order of the English file.
@@ -5490,6 +5592,35 @@ const customWordKeys = <String>[
   'gameLevelBronze',
   'gameLevelSilver',
   'gameLevelGold',
+  'gameSentenceTitle',
+  'gameNeedSentences',
+  'gameStatsTitle',
+  'faqGamesQ',
+  'faqGamesA',
+  'inviteFriendTitle',
+  'inviteFriendText',
+  'notifDailyRoundTitle',
+  'notifDailyRoundBody',
+  'settingsDailyRoundReminder',
+  'settingsDailyRoundReminderHint',
+  'packTopicHome',
+  'packTopicLife',
+  'packTopicStudy',
+  'packTopicWorld',
+  'packTopicStudyWork',
+  'packTopicDailyLife',
+  'packTopicBasics',
+  'packTopicAdvanced',
+  'packTopicTravel',
+  'packTopicWork',
+  'packTopicHealth',
+  'packTopicCareerTravel',
+  'packTopicSocietyTech',
+  'packTopicFoodDrink',
+  'notifBriefTitle',
+  'settingsMorningBrief',
+  'settingsMorningBriefHint',
+  'settingsMorningBriefTime',
 ];
 
 /// The current app-language text of [key] (one of [customWordKeys]).
@@ -6721,5 +6852,34 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'gameLevelBronze' => l.gameLevelBronze,
   'gameLevelSilver' => l.gameLevelSilver,
   'gameLevelGold' => l.gameLevelGold,
+  'gameSentenceTitle' => l.gameSentenceTitle,
+  'gameNeedSentences' => l.gameNeedSentences,
+  'gameStatsTitle' => l.gameStatsTitle,
+  'faqGamesQ' => l.faqGamesQ,
+  'faqGamesA' => l.faqGamesA,
+  'inviteFriendTitle' => l.inviteFriendTitle,
+  'inviteFriendText' => l.inviteFriendText,
+  'notifDailyRoundTitle' => l.notifDailyRoundTitle,
+  'notifDailyRoundBody' => l.notifDailyRoundBody,
+  'settingsDailyRoundReminder' => l.settingsDailyRoundReminder,
+  'settingsDailyRoundReminderHint' => l.settingsDailyRoundReminderHint,
+  'packTopicHome' => l.packTopicHome,
+  'packTopicLife' => l.packTopicLife,
+  'packTopicStudy' => l.packTopicStudy,
+  'packTopicWorld' => l.packTopicWorld,
+  'packTopicStudyWork' => l.packTopicStudyWork,
+  'packTopicDailyLife' => l.packTopicDailyLife,
+  'packTopicBasics' => l.packTopicBasics,
+  'packTopicAdvanced' => l.packTopicAdvanced,
+  'packTopicTravel' => l.packTopicTravel,
+  'packTopicWork' => l.packTopicWork,
+  'packTopicHealth' => l.packTopicHealth,
+  'packTopicCareerTravel' => l.packTopicCareerTravel,
+  'packTopicSocietyTech' => l.packTopicSocietyTech,
+  'packTopicFoodDrink' => l.packTopicFoodDrink,
+  'notifBriefTitle' => l.notifBriefTitle,
+  'settingsMorningBrief' => l.settingsMorningBrief,
+  'settingsMorningBriefHint' => l.settingsMorningBriefHint,
+  'settingsMorningBriefTime' => l.settingsMorningBriefTime,
   _ => '',
 };

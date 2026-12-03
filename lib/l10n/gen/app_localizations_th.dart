@@ -4186,7 +4186,7 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'เลือกโพโมโดโร จับเวลาถอยหลัง หรือแบบอิสระ แล้วกดเริ่ม การพักตามมาได้อัตโนมัติ ในการตั้งค่าคุณเลือกเสียงเมื่อจบ เปิดห้ามรบกวนขณะโฟกัส และเล่นเสียงธรรมชาติทุกเซสชันได้';
+      'เลือกโพโมโดโร จับเวลาถอยหลัง หรือแบบอิสระ แล้วกดเริ่ม การพักตามมาได้อัตโนมัติ ในหน้าจอโฟกัส ใต้แผนเซสชัน เลือกเสียงเมื่อจบและเสียงธรรมชาติของแต่ละเซสชันได้ ส่วนห้ามรบกวนขณะโฟกัสเปิดได้ในการตั้งค่า';
 
   @override
   String get faqSoundsQ => 'ผสมเสียงธรรมชาติได้ไหม';
@@ -4948,4 +4948,127 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'ทอง';
+
+  @override
+  String get gameSentenceTitle => 'เติมประโยคให้สมบูรณ์';
+
+  @override
+  String get gameNeedSentences =>
+      'หากต้องการเล่นเกมนี้ ให้เพิ่มการ์ดอย่างน้อย 4 ใบที่มีคำนี้อยู่ในประโยคตัวอย่าง';
+
+  @override
+  String get gameStatsTitle => 'เกม';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count รอบ',
+      one: '1 รอบ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'เกมคืออะไร';
+
+  @override
+  String get faqGamesA =>
+      'เกมทั้งหกช่วยฝึกชุดการ์ดโดยไม่แตะต้องตารางทบทวนของคุณ รอบประจำวันจะรวมการ์ดที่ยากที่สุดจากทุกชุด เหรียญแสดงคะแนนที่ดีที่สุดของคุณ: ทองแดง 60% เงิน 80% ทอง 95%';
+
+  @override
+  String get inviteFriendTitle => 'ชวนเพื่อน';
+
+  @override
+  String get inviteFriendText =>
+      'ฉันใช้ Deep Focus: แฟลชการ์ดที่ใจเย็น ตัวจับเวลาโฟกัส และตัววางแผน ไม่ต้องมีบัญชี และข้อมูลอยู่ในโทรศัพท์ของคุณ ดาวน์โหลดที่นี่:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'ฉันได้ $right จาก $total ในเกม \"$game\" คุณชนะฉันได้ไหม';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'รอบประจำวันพร้อมแล้ว';
+
+  @override
+  String get notifDailyRoundBody => 'เกมสั้น ๆ ช่วยให้คำศัพท์ของคุณสดใหม่';
+
+  @override
+  String get settingsDailyRoundReminder => 'การเตือนรอบประจำวัน';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'วันละครั้ง เฉพาะเมื่อมีการ์ด 4 ใบที่เล่นได้ ปิดไว้ตามค่าเริ่มต้น';
+
+  @override
+  String get packTopicHome => 'บ้าน';
+
+  @override
+  String get packTopicLife => 'ชีวิต';
+
+  @override
+  String get packTopicStudy => 'การเรียน';
+
+  @override
+  String get packTopicWorld => 'โลก';
+
+  @override
+  String get packTopicStudyWork => 'การเรียนและการทำงาน';
+
+  @override
+  String get packTopicDailyLife => 'ชีวิตประจำวัน';
+
+  @override
+  String get packTopicBasics => 'พื้นฐาน';
+
+  @override
+  String get packTopicAdvanced => 'หัวข้อขั้นสูง';
+
+  @override
+  String get packTopicTravel => 'การเดินทาง';
+
+  @override
+  String get packTopicWork => 'งาน';
+
+  @override
+  String get packTopicHealth => 'สุขภาพ';
+
+  @override
+  String get packTopicCareerTravel => 'อาชีพและการเดินทาง';
+
+  @override
+  String get packTopicSocietyTech => 'สังคมและเทคโนโลยี';
+
+  @override
+  String get packTopicFoodDrink => 'อาหารและเครื่องดื่ม';
+
+  @override
+  String get notifBriefTitle => 'วันของคุณ';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'งานวันนี้: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'การ์ดที่ต้องทบทวน: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'ละหมาดถัดไป: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'สรุปยามเช้า';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'งานวันนี้ การ์ดที่ต้องทบทวน และเวลาละหมาดถัดไปในการแจ้งเตือนเดียว';
+
+  @override
+  String get settingsMorningBriefTime => 'เวลาสรุป';
 }

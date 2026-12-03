@@ -4227,7 +4227,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Pilih Pomodoro, kira detik atau masa bebas dan tekan Mula; rehat boleh menyusul secara automatik. Dalam Tetapan anda boleh memilih bunyi tamat, menghidupkan Jangan Ganggu semasa fokus dan memainkan bunyi alam anda bersama setiap sesi.';
+      'Pilih Pomodoro, kira detik atau masa bebas dan tekan Mula; rehat boleh menyusul secara automatik. Pada skrin Fokus, di bawah pelan sesi, pilih bunyi tamat dan bunyi alam untuk setiap sesi. Hidupkan Jangan Ganggu semasa fokus dalam Tetapan.';
 
   @override
   String get faqSoundsQ => 'Bolehkah saya mencampurkan bunyi alam?';
@@ -5000,4 +5000,127 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Emas';
+
+  @override
+  String get gameSentenceTitle => 'Lengkapkan ayat';
+
+  @override
+  String get gameNeedSentences =>
+      'Tambah sekurang-kurangnya 4 kad yang contohnya mengandungi perkataan itu untuk bermain permainan ini.';
+
+  @override
+  String get gameStatsTitle => 'Permainan';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count pusingan',
+      one: '1 pusingan',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Apakah permainan itu?';
+
+  @override
+  String get faqGamesA =>
+      'Enam permainan melatih satu dek tanpa menyentuh jadual ulang kajimu. Pusingan harian mencampurkan kad paling sukar daripada semua dek. Pingat menunjukkan skor terbaikmu: gangsa 60%, perak 80%, emas 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Jemput rakan';
+
+  @override
+  String get inviteFriendText =>
+      'Saya guna Deep Focus: kad belajar yang tenang, pemasa fokus dan perancang. Tanpa akaun dan data kekal dalam telefon. Muat turun di sini:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Saya dapat $right daripada $total dalam \"$game\". Boleh kalahkan saya?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Pusingan harian sudah sedia';
+
+  @override
+  String get notifDailyRoundBody => 'Permainan ringkas memastikan perkataanmu sentiasa segar.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Peringatan pusingan harian';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Sekali sehari, hanya apabila ada 4 kad yang boleh dimainkan. Dimatikan secara lalai.';
+
+  @override
+  String get packTopicHome => 'Rumah';
+
+  @override
+  String get packTopicLife => 'Kehidupan';
+
+  @override
+  String get packTopicStudy => 'Belajar';
+
+  @override
+  String get packTopicWorld => 'Dunia';
+
+  @override
+  String get packTopicStudyWork => 'Belajar dan kerja';
+
+  @override
+  String get packTopicDailyLife => 'Kehidupan harian';
+
+  @override
+  String get packTopicBasics => 'Asas';
+
+  @override
+  String get packTopicAdvanced => 'Topik lanjutan';
+
+  @override
+  String get packTopicTravel => 'Pelancongan';
+
+  @override
+  String get packTopicWork => 'Kerja';
+
+  @override
+  String get packTopicHealth => 'Kesihatan';
+
+  @override
+  String get packTopicCareerTravel => 'Kerjaya dan pelancongan';
+
+  @override
+  String get packTopicSocietyTech => 'Masyarakat dan teknologi';
+
+  @override
+  String get packTopicFoodDrink => 'Makanan dan minuman';
+
+  @override
+  String get notifBriefTitle => 'Hari anda';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Tugasan hari ini: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kad untuk diulang kaji: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Solat seterusnya: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Ringkasan pagi';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Tugasan hari ini, kad untuk diulang kaji dan solat seterusnya dalam satu pemberitahuan';
+
+  @override
+  String get settingsMorningBriefTime => 'Masa ringkasan';
 }

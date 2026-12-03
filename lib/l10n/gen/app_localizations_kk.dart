@@ -4324,7 +4324,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Помодоро, кері санақ немесе ашық уақытты таңдап, «Бастау» түймесін басыңыз; үзілістер автоматты түрде келуі мүмкін. Параметрлерде аяқталу дыбысын таңдап, фокус кезінде «Мазаламау» режимін қосып, табиғат дыбыстарыңызды әр сеанспен ойнатуға болады.';
+      'Помодоро, кері санақ немесе ашық уақытты таңдап, «Бастау» түймесін басыңыз; үзілістер автоматты түрде келуі мүмкін. Фокус экранында сеанс жоспарының астында аяқталу дыбысын және әр сеанстың табиғат дыбыстарын таңдаңыз. Фокус кезінде «Мазаламау» режимін Параметрлерде қосыңыз.';
 
   @override
   String get faqSoundsQ => 'Табиғат дыбыстарын араластыруға бола ма?';
@@ -5097,4 +5097,127 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Алтын';
+
+  @override
+  String get gameSentenceTitle => 'Сөйлемді толықтыр';
+
+  @override
+  String get gameNeedSentences =>
+      'Бұл ойынды ойнау үшін мысалында сөзі бар кемінде 4 карта қосыңыз.';
+
+  @override
+  String get gameStatsTitle => 'Ойындар';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count раунд',
+      one: '1 раунд',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Ойындар деген не?';
+
+  @override
+  String get faqGamesA =>
+      'Алты ойын қайталау кестесіне тимей, жинақты жаттықтырады. Күнделікті раунд барлық жинақтардағы ең қиын карталарды араластырады. Медальдар үздік нәтижені көрсетеді: қола 60%, күміс 80%, алтын 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Досты шақыр';
+
+  @override
+  String get inviteFriendText =>
+      'Мен Deep Focus қолданамын: тыныш карталар, зейін таймері және жоспарлағыш. Тіркелгі керек емес, деректер телефонда қалады. Мына жерден жүктеп ал:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" ойынында $total сұрақтың $right дұрыс болды. Мені жеңе аласың ба?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Күнделікті раунд дайын';
+
+  @override
+  String get notifDailyRoundBody => 'Қысқа ойын сөздеріңізді жаңа күйде ұстайды.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Күнделікті раунд туралы еске салғыш';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Күніне бір рет, тек 4 карта ойнауға жарамды болғанда. Әдепкіде өшірулі.';
+
+  @override
+  String get packTopicHome => 'Үй';
+
+  @override
+  String get packTopicLife => 'Өмір';
+
+  @override
+  String get packTopicStudy => 'Оқу';
+
+  @override
+  String get packTopicWorld => 'Әлем';
+
+  @override
+  String get packTopicStudyWork => 'Оқу және жұмыс';
+
+  @override
+  String get packTopicDailyLife => 'Күнделікті өмір';
+
+  @override
+  String get packTopicBasics => 'Негіздер';
+
+  @override
+  String get packTopicAdvanced => 'Күрделі тақырыптар';
+
+  @override
+  String get packTopicTravel => 'Саяхат';
+
+  @override
+  String get packTopicWork => 'Жұмыс';
+
+  @override
+  String get packTopicHealth => 'Денсаулық';
+
+  @override
+  String get packTopicCareerTravel => 'Мансап және саяхат';
+
+  @override
+  String get packTopicSocietyTech => 'Қоғам және технология';
+
+  @override
+  String get packTopicFoodDrink => 'Тамақ және сусын';
+
+  @override
+  String get notifBriefTitle => 'Сіздің күніңіз';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Бүгінгі тапсырмалар: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Қайталайтын карталар: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Келесі намаз: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Таңғы қорытынды';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Бүгінгі тапсырмалар, қайталайтын карталар және келесі намаз бір хабарландыруда';
+
+  @override
+  String get settingsMorningBriefTime => 'Қорытынды уақыты';
 }

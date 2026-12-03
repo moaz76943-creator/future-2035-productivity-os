@@ -4394,7 +4394,7 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Odaberi Pomodoro, odbrojavanje ili slobodno vrijeme i pritisni Pokreni; pauze mogu slijediti automatski. U Postavkama možeš odabrati završni zvuk, uključiti Ne ometaj tijekom fokusa i puštati zvukove prirode uz svaku sesiju.';
+      'Odaberi Pomodoro, odbrojavanje ili slobodno vrijeme i pritisni Pokreni; pauze mogu slijediti automatski. Na zaslonu fokusa ispod plana sesija odaberi završni zvuk i zvukove prirode za svaku sesiju. Ne ometaj tijekom fokusa uključuješ u Postavkama.';
 
   @override
   String get faqSoundsQ => 'Mogu li miješati zvukove prirode?';
@@ -5170,4 +5170,128 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Zlato';
+
+  @override
+  String get gameSentenceTitle => 'Dovrši rečenicu';
+
+  @override
+  String get gameNeedSentences =>
+      'Dodaj barem 4 kartice čiji primjer sadrži riječ kako bi igrao ovu igru.';
+
+  @override
+  String get gameStatsTitle => 'Igre';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rundi',
+      few: '$count runde',
+      one: '$count runda',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Što su igre?';
+
+  @override
+  String get faqGamesA =>
+      'Šest igara vježba špil bez diranja rasporeda ponavljanja. Dnevna runda miješa najteže kartice iz svih špilova. Medalje pokazuju najbolji rezultat: bronca 60 %, srebro 80 %, zlato 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Pozovi prijatelja';
+
+  @override
+  String get inviteFriendText =>
+      'Koristim Deep Focus: mirne kartice za učenje, mjerač fokusa i planer. Bez računa, a podaci ostaju na telefonu. Preuzmi ovdje:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Imam $right od $total u igri \"$game\". Možeš li me pobijediti?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Dnevna runda je spremna';
+
+  @override
+  String get notifDailyRoundBody => 'Kratka igra održava tvoje riječi svježima.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Podsjetnik za dnevnu rundu';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Jednom dnevno, samo kad se može igrati s 4 kartice. Zadano isključeno.';
+
+  @override
+  String get packTopicHome => 'Dom';
+
+  @override
+  String get packTopicLife => 'Život';
+
+  @override
+  String get packTopicStudy => 'Učenje';
+
+  @override
+  String get packTopicWorld => 'Svijet';
+
+  @override
+  String get packTopicStudyWork => 'Učenje i posao';
+
+  @override
+  String get packTopicDailyLife => 'Svakodnevni život';
+
+  @override
+  String get packTopicBasics => 'Osnove';
+
+  @override
+  String get packTopicAdvanced => 'Napredne teme';
+
+  @override
+  String get packTopicTravel => 'Putovanja';
+
+  @override
+  String get packTopicWork => 'Posao';
+
+  @override
+  String get packTopicHealth => 'Zdravlje';
+
+  @override
+  String get packTopicCareerTravel => 'Karijera i putovanja';
+
+  @override
+  String get packTopicSocietyTech => 'Društvo i tehnologija';
+
+  @override
+  String get packTopicFoodDrink => 'Hrana i piće';
+
+  @override
+  String get notifBriefTitle => 'Tvoj dan';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Zadaci danas: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kartice za ponavljanje: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Sljedeća molitva: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Jutarnji pregled';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Današnji zadaci, kartice za ponavljanje i sljedeća molitva u jednoj obavijesti';
+
+  @override
+  String get settingsMorningBriefTime => 'Vrijeme pregleda';
 }

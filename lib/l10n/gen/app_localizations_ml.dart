@@ -4333,7 +4333,7 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'പൊമോഡോറോ, കൗണ്ട്‌ഡൗൺ അല്ലെങ്കിൽ പരിധിയില്ലാത്ത സമയം തിരഞ്ഞെടുത്ത് ആരംഭിക്കുക അമർത്തുക; ഇടവേളകൾ സ്വയമേവ തുടർന്നേക്കാം. ക്രമീകരണത്തിൽ പൂർത്തീകരണ ശബ്‌ദം തിരഞ്ഞെടുക്കാനും ഫോക്കസ് ചെയ്യുമ്പോൾ ശല്യപ്പെടുത്തരുത് ഓണാക്കാനും ഓരോ സെഷനിലും പ്രകൃതി ശബ്‌ദങ്ങൾ പ്ലേ ചെയ്യാനും കഴിയും.';
+      'പൊമോഡോറോ, കൗണ്ട്‌ഡൗൺ അല്ലെങ്കിൽ പരിധിയില്ലാത്ത സമയം തിരഞ്ഞെടുത്ത് ആരംഭിക്കുക അമർത്തുക; ഇടവേളകൾ സ്വയമേവ തുടർന്നേക്കാം. ഫോക്കസ് സ്ക്രീനിൽ സെഷൻ പ്ലാനിന് താഴെ പൂർത്തീകരണ ശബ്‌ദവും ഓരോ സെഷനിലെയും പ്രകൃതി ശബ്‌ദങ്ങളും തിരഞ്ഞെടുക്കാം. ഫോക്കസ് ചെയ്യുമ്പോൾ ശല്യപ്പെടുത്തരുത് ക്രമീകരണത്തിൽ ഓണാക്കുക.';
 
   @override
   String get faqSoundsQ => 'പ്രകൃതി ശബ്‌ദങ്ങൾ കലർത്താമോ?';
@@ -5109,4 +5109,127 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'സ്വർണം';
+
+  @override
+  String get gameSentenceTitle => 'വാക്യം പൂർത്തിയാക്കുക';
+
+  @override
+  String get gameNeedSentences =>
+      'ഈ ഗെയിം കളിക്കാൻ ഉദാഹരണത്തിൽ വാക്കുള്ള കുറഞ്ഞത് 4 കാർഡുകൾ ചേർക്കുക.';
+
+  @override
+  String get gameStatsTitle => 'ഗെയിമുകൾ';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count റൗണ്ടുകൾ',
+      one: '1 റൗണ്ട്',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'ഗെയിമുകൾ എന്തൊക്കെയാണ്?';
+
+  @override
+  String get faqGamesA =>
+      'ആറ് ഗെയിമുകൾ നിങ്ങളുടെ റിവ്യൂ ഷെഡ്യൂളിൽ തൊടാതെ ഡെക്ക് പരിശീലിപ്പിക്കുന്നു. ദിവസേനയുള്ള റൗണ്ട് എല്ലാ ഡെക്കുകളിലെയും ഏറ്റവും കഠിനമായ കാർഡുകൾ കലർത്തുന്നു. മെഡലുകൾ നിങ്ങളുടെ മികച്ച സ്കോർ കാണിക്കുന്നു: വെങ്കലം 60%, വെള്ളി 80%, സ്വർണം 95%.';
+
+  @override
+  String get inviteFriendTitle => 'സുഹൃത്തിനെ ക്ഷണിക്കുക';
+
+  @override
+  String get inviteFriendText =>
+      'ഞാൻ Deep Focus ഉപയോഗിക്കുന്നു: ശാന്തമായ ഫ്ലാഷ്കാർഡുകൾ, ഫോക്കസ് ടൈമർ, പ്ലാനർ. അക്കൗണ്ട് വേണ്ട, ഡാറ്റ ഫോണിൽ തന്നെ തുടരും. ഇവിടെ നിന്ന് നേടുക:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" ൽ എനിക്ക് $total ൽ $right കിട്ടി. നിങ്ങൾക്ക് എന്നെ തോൽപ്പിക്കാമോ?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'ദിവസേനയുള്ള റൗണ്ട് തയ്യാറാണ്';
+
+  @override
+  String get notifDailyRoundBody => 'ഒരു ചെറിയ ഗെയിം നിങ്ങളുടെ വാക്കുകൾ പുതുമയോടെ നിലനിർത്തുന്നു.';
+
+  @override
+  String get settingsDailyRoundReminder => 'ദിവസേനയുള്ള റൗണ്ട് ഓർമ്മപ്പെടുത്തൽ';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'ദിവസത്തിൽ ഒരിക്കൽ, കളിക്കാൻ 4 കാർഡുകൾ ഉള്ളപ്പോൾ മാത്രം. സ്ഥിരമായി ഓഫ്.';
+
+  @override
+  String get packTopicHome => 'വീട്';
+
+  @override
+  String get packTopicLife => 'ജീവിതം';
+
+  @override
+  String get packTopicStudy => 'പഠനം';
+
+  @override
+  String get packTopicWorld => 'ലോകം';
+
+  @override
+  String get packTopicStudyWork => 'പഠനവും ജോലിയും';
+
+  @override
+  String get packTopicDailyLife => 'ദൈനംദിന ജീവിതം';
+
+  @override
+  String get packTopicBasics => 'അടിസ്ഥാനങ്ങൾ';
+
+  @override
+  String get packTopicAdvanced => 'ഉയർന്ന വിഷയങ്ങൾ';
+
+  @override
+  String get packTopicTravel => 'യാത്ര';
+
+  @override
+  String get packTopicWork => 'ജോലി';
+
+  @override
+  String get packTopicHealth => 'ആരോഗ്യം';
+
+  @override
+  String get packTopicCareerTravel => 'തൊഴിലും യാത്രയും';
+
+  @override
+  String get packTopicSocietyTech => 'സമൂഹവും സാങ്കേതികവിദ്യയും';
+
+  @override
+  String get packTopicFoodDrink => 'ഭക്ഷണവും പാനീയവും';
+
+  @override
+  String get notifBriefTitle => 'നിങ്ങളുടെ ദിവസം';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'ഇന്നത്തെ ജോലികൾ: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'ആവർത്തിക്കേണ്ട കാർഡുകൾ: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'അടുത്ത നമസ്കാരം: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'രാവിലത്തെ സംഗ്രഹം';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'ഇന്നത്തെ ജോലികളും ആവർത്തിക്കേണ്ട കാർഡുകളും അടുത്ത നമസ്കാരവും ഒരു അറിയിപ്പിൽ';
+
+  @override
+  String get settingsMorningBriefTime => 'സംഗ്രഹ സമയം';
 }

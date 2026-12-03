@@ -4343,7 +4343,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Scegli Pomodoro, un conto alla rovescia o tempo libero e premi Avvia; le pause possono seguire in automatico. Nelle Impostazioni puoi scegliere il suono di fine, attivare Non disturbare durante il focus e riprodurre i suoni della natura a ogni sessione.';
+      'Scegli Pomodoro, un conto alla rovescia o tempo libero e premi Avvia; le pause possono seguire in automatico. Nella schermata Focus, sotto il piano delle sessioni, scegli il suono di fine e i suoni della natura per ogni sessione. Attiva Non disturbare durante il focus nelle Impostazioni.';
 
   @override
   String get faqSoundsQ => 'Posso mescolare i suoni della natura?';
@@ -5116,4 +5116,127 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Oro';
+
+  @override
+  String get gameSentenceTitle => 'Completa la frase';
+
+  @override
+  String get gameNeedSentences =>
+      'Aggiungi almeno 4 carte il cui esempio contiene la parola per giocare a questo gioco.';
+
+  @override
+  String get gameStatsTitle => 'Giochi';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count round',
+      one: '1 round',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Cosa sono i giochi?';
+
+  @override
+  String get faqGamesA =>
+      'Sei giochi allenano un mazzo senza toccare il tuo piano di ripasso. Il round giornaliero mescola le carte più difficili di tutti i mazzi. Le medaglie mostrano il tuo punteggio migliore: bronzo 60%, argento 80%, oro 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Invita un amico';
+
+  @override
+  String get inviteFriendText =>
+      'Uso Deep Focus: carte di studio rilassanti, timer di concentrazione e planner. Senza account e i tuoi dati restano sul telefono. Scaricalo qui:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Ho fatto $right su $total a \"$game\". Riesci a battermi?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Il round giornaliero è pronto';
+
+  @override
+  String get notifDailyRoundBody => 'Un gioco breve mantiene fresche le tue parole.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Promemoria del round giornaliero';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Una volta al giorno, solo quando 4 carte sono giocabili. Disattivato per impostazione predefinita.';
+
+  @override
+  String get packTopicHome => 'Casa';
+
+  @override
+  String get packTopicLife => 'Vita';
+
+  @override
+  String get packTopicStudy => 'Studio';
+
+  @override
+  String get packTopicWorld => 'Mondo';
+
+  @override
+  String get packTopicStudyWork => 'Studio e lavoro';
+
+  @override
+  String get packTopicDailyLife => 'Vita quotidiana';
+
+  @override
+  String get packTopicBasics => 'Le basi';
+
+  @override
+  String get packTopicAdvanced => 'Argomenti avanzati';
+
+  @override
+  String get packTopicTravel => 'Viaggi';
+
+  @override
+  String get packTopicWork => 'Lavoro';
+
+  @override
+  String get packTopicHealth => 'Salute';
+
+  @override
+  String get packTopicCareerTravel => 'Carriera e viaggi';
+
+  @override
+  String get packTopicSocietyTech => 'Società e tecnologia';
+
+  @override
+  String get packTopicFoodDrink => 'Cibo e bevande';
+
+  @override
+  String get notifBriefTitle => 'La tua giornata';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Attività di oggi: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Schede da ripassare: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Prossima preghiera: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Riepilogo del mattino';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Le attività di oggi, le schede da ripassare e la prossima preghiera in un\'unica notifica';
+
+  @override
+  String get settingsMorningBriefTime => 'Ora del riepilogo';
 }

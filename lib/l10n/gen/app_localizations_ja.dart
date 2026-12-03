@@ -4121,7 +4121,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'ポモドーロ、カウントダウン、フリーのいずれかを選んで開始を押します。休憩は自動で続けることもできます。設定で終了音の選択、集中中のおやすみモード、各セッションでの自然の音の再生ができます。';
+      'ポモドーロ、カウントダウン、フリーのいずれかを選んで開始を押します。休憩は自動で続けることもできます。集中画面のセッションプランの下で、終了音と各セッションの自然の音を選べます。集中中のおやすみモードは設定でオンにします。';
 
   @override
   String get faqSoundsQ => '自然の音を組み合わせられますか？';
@@ -4863,4 +4863,124 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'ゴールド';
+
+  @override
+  String get gameSentenceTitle => '文を完成させる';
+
+  @override
+  String get gameNeedSentences => 'このゲームをするには、例文にその単語を含むカードを4枚以上追加してください。';
+
+  @override
+  String get gameStatsTitle => 'ゲーム';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count ラウンド',
+      one: '1ラウンド',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'ゲームとは?';
+
+  @override
+  String get faqGamesA =>
+      '6つのゲームで、復習スケジュールに影響を与えずにデッキを練習できます。毎日のラウンドは、すべてのデッキから最も難しいカードを集めます。メダルは最高スコアを示します。銅60%、銀80%、金95%。';
+
+  @override
+  String get inviteFriendTitle => '友だちを招待';
+
+  @override
+  String get inviteFriendText =>
+      'Deep Focusを使っています。穏やかな単語カード、集中タイマー、プランナーが入っています。アカウント不要で、データは端末内に残ります。こちらから入手できます:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '「$game」で$total問中$right問正解しました。私に勝てますか?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => '今日のラウンドの準備ができました';
+
+  @override
+  String get notifDailyRoundBody => '短いゲームで単語を新鮮に保ちましょう。';
+
+  @override
+  String get settingsDailyRoundReminder => '毎日のラウンドのリマインダー';
+
+  @override
+  String get settingsDailyRoundReminderHint => '1日1回、遊べるカードが4枚以上あるときだけ通知します。初期設定ではオフです。';
+
+  @override
+  String get packTopicHome => '家';
+
+  @override
+  String get packTopicLife => '生活';
+
+  @override
+  String get packTopicStudy => '勉強';
+
+  @override
+  String get packTopicWorld => '世界';
+
+  @override
+  String get packTopicStudyWork => '勉強と仕事';
+
+  @override
+  String get packTopicDailyLife => '日常生活';
+
+  @override
+  String get packTopicBasics => '基本';
+
+  @override
+  String get packTopicAdvanced => '上級トピック';
+
+  @override
+  String get packTopicTravel => '旅行';
+
+  @override
+  String get packTopicWork => '仕事';
+
+  @override
+  String get packTopicHealth => '健康';
+
+  @override
+  String get packTopicCareerTravel => 'キャリアと旅行';
+
+  @override
+  String get packTopicSocietyTech => '社会とテクノロジー';
+
+  @override
+  String get packTopicFoodDrink => '食べ物と飲み物';
+
+  @override
+  String get notifBriefTitle => '今日の予定';
+
+  @override
+  String notifBriefTasks(int count) {
+    return '今日のタスク：$count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return '復習するカード：$count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return '次の礼拝：$name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => '朝のまとめ';
+
+  @override
+  String get settingsMorningBriefHint => '今日のタスク、復習するカード、次の礼拝をひとつの通知で';
+
+  @override
+  String get settingsMorningBriefTime => 'まとめの時刻';
 }

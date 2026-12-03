@@ -4365,7 +4365,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Choisissez Pomodoro, un compte à rebours ou un temps libre et touchez Démarrer ; les pauses peuvent s’enchaîner. Dans Réglages, choisissez le son de fin, activez Ne pas déranger pendant la concentration et lancez vos sons de la nature à chaque séance.';
+      'Choisissez Pomodoro, un compte à rebours ou un temps libre et touchez Démarrer ; les pauses peuvent s’enchaîner. Sur l’écran de concentration, sous le plan des séances, choisissez le son de fin et les sons de la nature de chaque séance. Activez Ne pas déranger pendant la concentration dans Réglages.';
 
   @override
   String get faqSoundsQ => 'Puis-je mélanger des sons de la nature ?';
@@ -5143,6 +5143,129 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Médaille d\'or';
+
+  @override
+  String get gameSentenceTitle => 'Complète la phrase';
+
+  @override
+  String get gameNeedSentences =>
+      'Ajoute au moins 4 cartes dont l\'exemple contient le mot pour jouer à ce jeu.';
+
+  @override
+  String get gameStatsTitle => 'Jeux';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count manches',
+      one: '$count manche',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Que sont les jeux ?';
+
+  @override
+  String get faqGamesA =>
+      'Six jeux font travailler un paquet sans toucher à ton planning de révision. La manche du jour mélange les cartes les plus difficiles de tous les paquets. Les médailles montrent ton meilleur score : bronze 60 %, argent 80 %, or 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Invite un ami';
+
+  @override
+  String get inviteFriendText =>
+      'J\'utilise Deep Focus : des cartes d\'étude apaisantes, un minuteur de concentration et un planificateur. Sans compte, et tes données restent sur le téléphone. Télécharge-le ici :';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'J’ai eu $right sur $total à \"$game\". Tu peux me battre ?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'La manche du jour est prête';
+
+  @override
+  String get notifDailyRoundBody => 'Un jeu court garde tes mots frais.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Rappel de la manche du jour';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Une fois par jour, seulement quand 4 cartes sont jouables. Désactivé par défaut.';
+
+  @override
+  String get packTopicHome => 'Maison';
+
+  @override
+  String get packTopicLife => 'Vie';
+
+  @override
+  String get packTopicStudy => 'Études';
+
+  @override
+  String get packTopicWorld => 'Monde';
+
+  @override
+  String get packTopicStudyWork => 'Études et travail';
+
+  @override
+  String get packTopicDailyLife => 'Vie quotidienne';
+
+  @override
+  String get packTopicBasics => 'Les bases';
+
+  @override
+  String get packTopicAdvanced => 'Sujets avancés';
+
+  @override
+  String get packTopicTravel => 'Voyage';
+
+  @override
+  String get packTopicWork => 'Travail';
+
+  @override
+  String get packTopicHealth => 'Santé';
+
+  @override
+  String get packTopicCareerTravel => 'Carrière et voyage';
+
+  @override
+  String get packTopicSocietyTech => 'Société et technologie';
+
+  @override
+  String get packTopicFoodDrink => 'Nourriture et boissons';
+
+  @override
+  String get notifBriefTitle => 'Votre journée';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Tâches du jour : $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Cartes à réviser : $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Prochaine prière : $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Résumé du matin';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Les tâches du jour, les cartes à réviser et la prochaine prière en une seule notification';
+
+  @override
+  String get settingsMorningBriefTime => 'Heure du résumé';
 }
 
 /// The translations for French, as used in Canada (`fr_CA`).
@@ -5286,7 +5409,7 @@ class AppLocalizationsFrCa extends AppLocalizationsFr {
 
   @override
   String get faqFocusA =>
-      'Choisissez Pomodoro, un compte à rebours ou un temps libre et touchez Démarrer; les pauses peuvent s’enchaîner. Dans Réglages, choisissez le son de fin, activez Ne pas déranger pendant la concentration et lancez vos sons de la nature à chaque séance.';
+      'Choisissez Pomodoro, un compte à rebours ou un temps libre et touchez Démarrer; les pauses peuvent s’enchaîner. Sur l’écran de concentration, sous le plan des séances, choisissez le son de fin et les sons de la nature de chaque séance. Activez Ne pas déranger pendant la concentration dans Réglages.';
 
   @override
   String get faqSoundsQ => 'Puis-je mélanger des sons de la nature?';

@@ -4351,7 +4351,7 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'பொமோடோரோ, கவுண்ட்டவுன் அல்லது வரம்பற்ற நேரத்தைத் தேர்ந்தெடுத்து தொடங்கு என்பதை அழுத்துங்கள்; இடைவேளைகள் தானாகத் தொடரலாம். அமைப்புகளில் நிறைவு ஒலியைத் தேர்வுசெய்யலாம், கவனத்தின்போது தொந்தரவு செய்ய வேண்டாம் என்பதை இயக்கலாம், ஒவ்வொரு அமர்விலும் இயற்கை ஒலிகளை இயக்கலாம்.';
+      'பொமோடோரோ, கவுண்ட்டவுன் அல்லது வரம்பற்ற நேரத்தைத் தேர்ந்தெடுத்து தொடங்கு என்பதை அழுத்துங்கள்; இடைவேளைகள் தானாகத் தொடரலாம். கவனத் திரையில் அமர்வுத் திட்டத்தின் கீழே நிறைவு ஒலியையும் ஒவ்வொரு அமர்வின் இயற்கை ஒலிகளையும் தேர்வுசெய்யுங்கள். கவனத்தின்போது தொந்தரவு செய்ய வேண்டாம் என்பதை அமைப்புகளில் இயக்குங்கள்.';
 
   @override
   String get faqSoundsQ => 'இயற்கை ஒலிகளைக் கலக்கலாமா?';
@@ -5130,4 +5130,127 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'தங்கம்';
+
+  @override
+  String get gameSentenceTitle => 'வாக்கியத்தை முடிக்கவும்';
+
+  @override
+  String get gameNeedSentences =>
+      'இந்த விளையாட்டை விளையாட, எடுத்துக்காட்டில் சொல் உள்ள குறைந்தது 4 அட்டைகளைச் சேர்க்கவும்.';
+
+  @override
+  String get gameStatsTitle => 'விளையாட்டுகள்';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count சுற்றுகள்',
+      one: '1 சுற்று',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'விளையாட்டுகள் என்றால் என்ன?';
+
+  @override
+  String get faqGamesA =>
+      'ஆறு விளையாட்டுகள் உங்கள் மறுபார்வை அட்டவணையைத் தொடாமல் தொகுப்பைப் பயிற்சி செய்ய உதவுகின்றன. தினசரி சுற்று அனைத்து தொகுப்புகளின் கடினமான அட்டைகளைக் கலக்கிறது. பதக்கங்கள் உங்கள் சிறந்த மதிப்பெண்ணைக் காட்டுகின்றன: வெண்கலம் 60%, வெள்ளி 80%, தங்கம் 95%.';
+
+  @override
+  String get inviteFriendTitle => 'நண்பரை அழைக்கவும்';
+
+  @override
+  String get inviteFriendText =>
+      'நான் Deep Focus பயன்படுத்துகிறேன்: அமைதியான ஃபிளாஷ்கார்டுகள், கவன நேரமானி மற்றும் திட்டமிடுபவர். கணக்கு தேவையில்லை, உங்கள் தரவு தொலைபேசியிலேயே இருக்கும். இங்கே பெறுங்கள்:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" இல் எனக்கு $total இல் $right கிடைத்தது. என்னை வெல்ல முடியுமா?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'தினசரி சுற்று தயார்';
+
+  @override
+  String get notifDailyRoundBody => 'ஒரு சிறிய விளையாட்டு உங்கள் சொற்களைப் புதிதாக வைத்திருக்கும்.';
+
+  @override
+  String get settingsDailyRoundReminder => 'தினசரி சுற்று நினைவூட்டல்';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'ஒரு நாளுக்கு ஒரு முறை, 4 அட்டைகள் விளையாடக்கூடியவையாக இருக்கும்போது மட்டும். இயல்பாக அணைக்கப்பட்டுள்ளது.';
+
+  @override
+  String get packTopicHome => 'வீடு';
+
+  @override
+  String get packTopicLife => 'வாழ்க்கை';
+
+  @override
+  String get packTopicStudy => 'படிப்பு';
+
+  @override
+  String get packTopicWorld => 'உலகம்';
+
+  @override
+  String get packTopicStudyWork => 'படிப்பும் வேலையும்';
+
+  @override
+  String get packTopicDailyLife => 'அன்றாட வாழ்க்கை';
+
+  @override
+  String get packTopicBasics => 'அடிப்படைகள்';
+
+  @override
+  String get packTopicAdvanced => 'மேம்பட்ட தலைப்புகள்';
+
+  @override
+  String get packTopicTravel => 'பயணம்';
+
+  @override
+  String get packTopicWork => 'வேலை';
+
+  @override
+  String get packTopicHealth => 'உடல்நலம்';
+
+  @override
+  String get packTopicCareerTravel => 'தொழிலும் பயணமும்';
+
+  @override
+  String get packTopicSocietyTech => 'சமூகமும் தொழில்நுட்பமும்';
+
+  @override
+  String get packTopicFoodDrink => 'உணவும் பானமும்';
+
+  @override
+  String get notifBriefTitle => 'உங்கள் நாள்';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'இன்றைய பணிகள்: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'மீள்பார்வை அட்டைகள்: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'அடுத்த தொழுகை: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'காலைச் சுருக்கம்';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'இன்றைய பணிகள், மீள்பார்வை அட்டைகள், அடுத்த தொழுகை ஒரே அறிவிப்பில்';
+
+  @override
+  String get settingsMorningBriefTime => 'சுருக்க நேரம்';
 }

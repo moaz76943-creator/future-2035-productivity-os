@@ -4338,7 +4338,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Valitse Pomodoro, ajastin tai vapaa aika ja paina Aloita; tauot voivat seurata automaattisesti. Asetuksissa voit valita loppuäänen, kytkeä Älä häiritse -tilan keskittymisen ajaksi ja soittaa luonnon ääniä jokaisen istunnon aikana.';
+      'Valitse Pomodoro, ajastin tai vapaa aika ja paina Aloita; tauot voivat seurata automaattisesti. Keskittymisnäkymässä istuntosuunnitelman alla valitset loppuäänen ja kunkin istunnon luonnon äänet. Älä häiritse -tilan keskittymisen ajaksi kytket päälle asetuksissa.';
 
   @override
   String get faqSoundsQ => 'Voinko yhdistellä luonnon ääniä?';
@@ -5114,4 +5114,127 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Kulta';
+
+  @override
+  String get gameSentenceTitle => 'Täydennä lause';
+
+  @override
+  String get gameNeedSentences =>
+      'Lisää vähintään 4 korttia, joiden esimerkki sisältää sanan, jotta voit pelata tätä peliä.';
+
+  @override
+  String get gameStatsTitle => 'Pelit';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count kierrosta',
+      one: '1 kierros',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Mitä pelit ovat?';
+
+  @override
+  String get faqGamesA =>
+      'Kuusi peliä harjoittaa pakkaa koskematta kertausaikatauluusi. Päivän kierros sekoittaa kaikkien pakkojen vaikeimmat kortit. Mitalit näyttävät parhaan tuloksesi: pronssi 60 %, hopea 80 %, kulta 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Kutsu ystävä';
+
+  @override
+  String get inviteFriendText =>
+      'Käytän Deep Focusta: rauhallisia opintokortteja, keskittymisajastin ja suunnittelija. Ei tiliä, ja tietosi pysyvät puhelimessa. Lataa täältä:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Sain pelissä \"$game\" $right/$total. Voitatko minut?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Päivän kierros on valmis';
+
+  @override
+  String get notifDailyRoundBody => 'Lyhyt peli pitää sanasi tuoreina.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Päivän kierroksen muistutus';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Kerran päivässä, vain kun 4 korttia on pelattavissa. Oletuksena pois.';
+
+  @override
+  String get packTopicHome => 'Koti';
+
+  @override
+  String get packTopicLife => 'Elämä';
+
+  @override
+  String get packTopicStudy => 'Opiskelu';
+
+  @override
+  String get packTopicWorld => 'Maailma';
+
+  @override
+  String get packTopicStudyWork => 'Opiskelu ja työ';
+
+  @override
+  String get packTopicDailyLife => 'Arki';
+
+  @override
+  String get packTopicBasics => 'Perusteet';
+
+  @override
+  String get packTopicAdvanced => 'Edistyneet aiheet';
+
+  @override
+  String get packTopicTravel => 'Matkailu';
+
+  @override
+  String get packTopicWork => 'Työ';
+
+  @override
+  String get packTopicHealth => 'Terveys';
+
+  @override
+  String get packTopicCareerTravel => 'Ura ja matkailu';
+
+  @override
+  String get packTopicSocietyTech => 'Yhteiskunta ja teknologia';
+
+  @override
+  String get packTopicFoodDrink => 'Ruoka ja juoma';
+
+  @override
+  String get notifBriefTitle => 'Päiväsi';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Tämän päivän tehtävät: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kerrattavat kortit: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Seuraava rukous: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Aamun yhteenveto';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Päivän tehtävät, kerrattavat kortit ja seuraava rukous yhdessä ilmoituksessa';
+
+  @override
+  String get settingsMorningBriefTime => 'Yhteenvedon aika';
 }

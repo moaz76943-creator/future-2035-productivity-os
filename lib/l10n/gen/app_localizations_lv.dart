@@ -4379,7 +4379,7 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Izvēlieties Pomodoro, atpakaļskaitīšanu vai brīvu laiku un nospiediet “Sākt”; pauzes var sekot automātiski. Iestatījumos varat izvēlēties beigu skaņu, ieslēgt “Netraucēt” fokusa laikā un atskaņot dabas skaņas katrā sesijā.';
+      'Izvēlieties Pomodoro, atpakaļskaitīšanu vai brīvu laiku un nospiediet “Sākt”; pauzes var sekot automātiski. Fokusa ekrānā zem sesiju plāna izvēlieties beigu skaņu un katras sesijas dabas skaņas. “Netraucēt” fokusa laikā ieslēdziet Iestatījumos.';
 
   @override
   String get faqSoundsQ => 'Vai varu sajaukt dabas skaņas?';
@@ -5155,4 +5155,128 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Zelts';
+
+  @override
+  String get gameSentenceTitle => 'Pabeidz teikumu';
+
+  @override
+  String get gameNeedSentences =>
+      'Lai spēlētu šo spēli, pievieno vismaz 4 kartītes, kuru piemērā ir šis vārds.';
+
+  @override
+  String get gameStatsTitle => 'Spēles';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count raundi',
+      one: '$count raunds',
+      zero: '$count raundu',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Kas ir spēles?';
+
+  @override
+  String get faqGamesA =>
+      'Sešas spēles trenē kāršu komplektu, neskarot tavu atkārtošanas grafiku. Dienas raunds sajauc visu komplektu grūtākās kartītes. Medaļas rāda labāko rezultātu: bronza 60%, sudrabs 80%, zelts 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Uzaicini draugu';
+
+  @override
+  String get inviteFriendText =>
+      'Es izmantoju Deep Focus: mierīgas mācību kartītes, koncentrēšanās taimeri un plānotāju. Bez konta, un dati paliek tālrunī. Lejupielādē šeit:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Spēlē \"$game\" ieguvu $right no $total. Vai vari mani pārspēt?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Dienas raunds ir gatavs';
+
+  @override
+  String get notifDailyRoundBody => 'Īsa spēle uztur tavus vārdus svaigus.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Dienas raunda atgādinājums';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Reizi dienā, tikai tad, kad var spēlēt ar 4 kartītēm. Pēc noklusējuma izslēgts.';
+
+  @override
+  String get packTopicHome => 'Mājas';
+
+  @override
+  String get packTopicLife => 'Dzīve';
+
+  @override
+  String get packTopicStudy => 'Mācības';
+
+  @override
+  String get packTopicWorld => 'Pasaule';
+
+  @override
+  String get packTopicStudyWork => 'Mācības un darbs';
+
+  @override
+  String get packTopicDailyLife => 'Ikdiena';
+
+  @override
+  String get packTopicBasics => 'Pamati';
+
+  @override
+  String get packTopicAdvanced => 'Padziļinātas tēmas';
+
+  @override
+  String get packTopicTravel => 'Ceļošana';
+
+  @override
+  String get packTopicWork => 'Darbs';
+
+  @override
+  String get packTopicHealth => 'Veselība';
+
+  @override
+  String get packTopicCareerTravel => 'Karjera un ceļošana';
+
+  @override
+  String get packTopicSocietyTech => 'Sabiedrība un tehnoloģijas';
+
+  @override
+  String get packTopicFoodDrink => 'Ēdiens un dzērieni';
+
+  @override
+  String get notifBriefTitle => 'Jūsu diena';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Šodienas uzdevumi: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Atkārtojamās kārtis: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Nākamā lūgšana: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Rīta kopsavilkums';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Šodienas uzdevumi, atkārtojamās kārtis un nākamā lūgšana vienā paziņojumā';
+
+  @override
+  String get settingsMorningBriefTime => 'Kopsavilkuma laiks';
 }

@@ -4340,7 +4340,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Wähle Pomodoro, einen Countdown oder offene Zeit und drücke Starten; Pausen können automatisch folgen. In den Einstellungen wählst du den Abschlusston, schaltest „Nicht stören“ beim Fokussieren ein und spielst deine Naturklänge zu jeder Sitzung.';
+      'Wähle Pomodoro, einen Countdown oder offene Zeit und drücke Starten; Pausen können automatisch folgen. Auf dem Fokus-Bildschirm unter dem Sitzungsplan wählst du den Abschlusston und die Naturklänge für jede Sitzung. „Nicht stören“ beim Fokussieren schaltest du in den Einstellungen ein.';
 
   @override
   String get faqSoundsQ => 'Kann ich Naturklänge mischen?';
@@ -5113,4 +5113,127 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Goldmedaille';
+
+  @override
+  String get gameSentenceTitle => 'Satz vervollständigen';
+
+  @override
+  String get gameNeedSentences =>
+      'Füge mindestens 4 Karten hinzu, deren Beispielsatz das Wort enthält, um dieses Spiel zu spielen.';
+
+  @override
+  String get gameStatsTitle => 'Spiele';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Runden',
+      one: '1 Runde',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Was sind die Spiele?';
+
+  @override
+  String get faqGamesA =>
+      'Sechs Spiele üben einen Stapel, ohne deinen Wiederholungsplan zu berühren. Die Tagesrunde mischt die schwersten Karten aller Stapel. Medaillen zeigen dein bestes Ergebnis: Bronze 60 %, Silber 80 %, Gold 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Freund einladen';
+
+  @override
+  String get inviteFriendText =>
+      'Ich nutze Deep Focus: ruhige Lernkarten, Fokus-Timer und Planer. Kein Konto nötig, deine Daten bleiben auf dem Handy. Hier herunterladen:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Ich habe $right von $total bei \"$game\" geschafft. Kannst du mich schlagen?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Die Tagesrunde ist bereit';
+
+  @override
+  String get notifDailyRoundBody => 'Ein kurzes Spiel hält deine Wörter frisch.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Erinnerung an die Tagesrunde';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Einmal täglich, nur wenn 4 Karten spielbar sind. Standardmäßig aus.';
+
+  @override
+  String get packTopicHome => 'Zuhause';
+
+  @override
+  String get packTopicLife => 'Leben';
+
+  @override
+  String get packTopicStudy => 'Studium';
+
+  @override
+  String get packTopicWorld => 'Welt';
+
+  @override
+  String get packTopicStudyWork => 'Studium und Arbeit';
+
+  @override
+  String get packTopicDailyLife => 'Alltag';
+
+  @override
+  String get packTopicBasics => 'Grundlagen';
+
+  @override
+  String get packTopicAdvanced => 'Fortgeschrittene Themen';
+
+  @override
+  String get packTopicTravel => 'Reisen';
+
+  @override
+  String get packTopicWork => 'Arbeit';
+
+  @override
+  String get packTopicHealth => 'Gesundheit';
+
+  @override
+  String get packTopicCareerTravel => 'Beruf und Reisen';
+
+  @override
+  String get packTopicSocietyTech => 'Gesellschaft und Technik';
+
+  @override
+  String get packTopicFoodDrink => 'Essen und Trinken';
+
+  @override
+  String get notifBriefTitle => 'Dein Tag';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Aufgaben heute: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Fällige Karten: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Nächstes Gebet: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Morgenübersicht';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Heutige Aufgaben, fällige Karten und das nächste Gebet in einer Mitteilung';
+
+  @override
+  String get settingsMorningBriefTime => 'Uhrzeit der Übersicht';
 }

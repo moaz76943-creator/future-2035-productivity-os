@@ -4324,7 +4324,7 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Pomodoro, geri sayım və ya sərbəst vaxt seçin və Başla düyməsini basın; fasilələr avtomatik gələ bilər. Ayarlarda bitmə səsini seçə, fokus zamanı “Narahat etməyin”i aktiv edə və hər sessiyada təbiət səslərini oxuda bilərsiniz.';
+      'Pomodoro, geri sayım və ya sərbəst vaxt seçin və Başla düyməsini basın; fasilələr avtomatik gələ bilər. Fokus ekranında sessiya planının altında bitmə səsini və hər sessiya üçün təbiət səslərini seçin. Fokus zamanı “Narahat etməyin”i Ayarlarda aktiv edin.';
 
   @override
   String get faqSoundsQ => 'Təbiət səslərini qarışdıra bilərəmmi?';
@@ -5097,4 +5097,127 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Qızıl';
+
+  @override
+  String get gameSentenceTitle => 'Cümləni tamamla';
+
+  @override
+  String get gameNeedSentences =>
+      'Bu oyunu oynamaq üçün nümunə cümləsində sözü olan ən azı 4 kart əlavə edin.';
+
+  @override
+  String get gameStatsTitle => 'Oyunlar';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count raund',
+      one: '1 raund',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Oyunlar nədir?';
+
+  @override
+  String get faqGamesA =>
+      'Altı oyun dəstə baxış cədvəlinizə toxunmadan məşq etdirir. Gündəlik raund bütün dəstlərin ən çətin kartlarını qarışdırır. Medallar ən yaxşı nəticəni göstərir: bürünc 60%, gümüş 80%, qızıl 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Dostunu dəvət et';
+
+  @override
+  String get inviteFriendText =>
+      'Mən Deep Focus istifadə edirəm: sakit kartlar, fokus taymeri və planlaşdırıcı. Hesab lazım deyil, məlumatların telefonunda qalır. Buradan əldə et:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" oyununda $total sualdan $right düz cavab verdim. Məni keçə bilərsən?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Gündəlik raund hazırdır';
+
+  @override
+  String get notifDailyRoundBody => 'Qısa oyun sözlərinizi təzə saxlayır.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Gündəlik raund xatırlatması';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Gündə bir dəfə, yalnız 4 kart oynanıla biləndə. Susmaya görə söndürülüb.';
+
+  @override
+  String get packTopicHome => 'Ev';
+
+  @override
+  String get packTopicLife => 'Həyat';
+
+  @override
+  String get packTopicStudy => 'Təhsil';
+
+  @override
+  String get packTopicWorld => 'Dünya';
+
+  @override
+  String get packTopicStudyWork => 'Təhsil və iş';
+
+  @override
+  String get packTopicDailyLife => 'Gündəlik həyat';
+
+  @override
+  String get packTopicBasics => 'Əsaslar';
+
+  @override
+  String get packTopicAdvanced => 'Qabaqcıl mövzular';
+
+  @override
+  String get packTopicTravel => 'Səyahət';
+
+  @override
+  String get packTopicWork => 'İş';
+
+  @override
+  String get packTopicHealth => 'Sağlamlıq';
+
+  @override
+  String get packTopicCareerTravel => 'Karyera və səyahət';
+
+  @override
+  String get packTopicSocietyTech => 'Cəmiyyət və texnologiya';
+
+  @override
+  String get packTopicFoodDrink => 'Yemək və içki';
+
+  @override
+  String get notifBriefTitle => 'Gününüz';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Bugünkü tapşırıqlar: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Təkrar kartları: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Növbəti namaz: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Səhər xülasəsi';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Bugünkü tapşırıqlar, təkrar kartları və növbəti namaz bir bildirişdə';
+
+  @override
+  String get settingsMorningBriefTime => 'Xülasə vaxtı';
 }

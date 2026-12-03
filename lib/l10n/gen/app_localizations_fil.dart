@@ -4337,7 +4337,7 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Pumili ng Pomodoro, countdown o bukas na oras at pindutin ang Simulan; maaaring awtomatikong sumunod ang mga pahinga. Sa Mga setting, maaari mong piliin ang tunog ng pagtatapos, i-on ang Huwag Istorbohin habang nagfo-focus, at patugtugin ang mga tunog ng kalikasan sa bawat session.';
+      'Pumili ng Pomodoro, countdown o bukas na oras at pindutin ang Simulan; maaaring awtomatikong sumunod ang mga pahinga. Sa screen ng Focus, sa ilalim ng plano ng session, piliin ang tunog ng pagtatapos at ang mga tunog ng kalikasan sa bawat session. I-on ang Huwag Istorbohin habang nagfo-focus sa Mga setting.';
 
   @override
   String get faqSoundsQ => 'Puwede ko bang paghaluin ang mga tunog ng kalikasan?';
@@ -5114,4 +5114,127 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Ginto';
+
+  @override
+  String get gameSentenceTitle => 'Kumpletuhin ang pangungusap';
+
+  @override
+  String get gameNeedSentences =>
+      'Magdagdag ng hindi bababa sa 4 na card na may halimbawang naglalaman ng salita para makapaglaro nito.';
+
+  @override
+  String get gameStatsTitle => 'Mga laro';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count round',
+      one: '$count round',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Ano ang mga laro?';
+
+  @override
+  String get faqGamesA =>
+      'Anim na laro ang nagsasanay ng deck nang hindi ginagalaw ang iskedyul ng pagrerepaso mo. Pinaghahalo ng Pang-araw-araw na round ang pinakamahihirap na card ng lahat ng deck. Ipinapakita ng mga medalya ang pinakamataas mong iskor: tanso 60%, pilak 80%, ginto 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Mag-imbita ng kaibigan';
+
+  @override
+  String get inviteFriendText =>
+      'Gumagamit ako ng Deep Focus: mga kalmadong flashcard, focus timer at planner. Walang account at nananatili ang data sa telepono mo. I-download dito:';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Naka-$right ako sa $total sa \"$game\". Kaya mo ba akong talunin?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Handa na ang Pang-araw-araw na round';
+
+  @override
+  String get notifDailyRoundBody => 'Ang maikling laro ay nagpapanatiling sariwa ng mga salita mo.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Paalala sa Pang-araw-araw na round';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Isang beses sa isang araw, kapag may 4 na card na puwedeng laruin. Naka-off bilang default.';
+
+  @override
+  String get packTopicHome => 'Tahanan';
+
+  @override
+  String get packTopicLife => 'Buhay';
+
+  @override
+  String get packTopicStudy => 'Pag-aaral';
+
+  @override
+  String get packTopicWorld => 'Mundo';
+
+  @override
+  String get packTopicStudyWork => 'Pag-aaral at trabaho';
+
+  @override
+  String get packTopicDailyLife => 'Pang-araw-araw na buhay';
+
+  @override
+  String get packTopicBasics => 'Mga batayan';
+
+  @override
+  String get packTopicAdvanced => 'Mas mataas na paksa';
+
+  @override
+  String get packTopicTravel => 'Paglalakbay';
+
+  @override
+  String get packTopicWork => 'Trabaho';
+
+  @override
+  String get packTopicHealth => 'Kalusugan';
+
+  @override
+  String get packTopicCareerTravel => 'Karera at paglalakbay';
+
+  @override
+  String get packTopicSocietyTech => 'Lipunan at teknolohiya';
+
+  @override
+  String get packTopicFoodDrink => 'Pagkain at inumin';
+
+  @override
+  String get notifBriefTitle => 'Ang araw mo';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Mga gawain ngayon: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Mga card na ire-review: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Susunod na dasal: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Buod sa umaga';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Mga gawain ngayon, mga card na ire-review at ang susunod na dasal sa iisang abiso';
+
+  @override
+  String get settingsMorningBriefTime => 'Oras ng buod';
 }
