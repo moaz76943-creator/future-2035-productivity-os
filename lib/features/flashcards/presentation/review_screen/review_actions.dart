@@ -35,8 +35,10 @@ extension _ReviewActions on _ReviewScreenState {
       }
       List<CardRow> all = const [];
       if (_mode == StudyMode.choice) all = await repo.watchCards(widget.deckId).first;
+      final start = await _restoreResume(q.length);
       if (!mounted) return;
       _update(() {
+        _index = start;
         _queue = q;
         _pool = [for (final c in all) c.back];
         _poolFronts = [for (final c in all) c.front];
@@ -230,6 +232,7 @@ extension _ReviewActions on _ReviewScreenState {
       _flipped = false;
       _busy = false;
     });
+    _saveResume();
     _onCardShown();
   }
 

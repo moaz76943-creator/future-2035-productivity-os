@@ -56,12 +56,14 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
   /// Time spent in this session, added to today's study time on leaving.
   final _session = Stopwatch()..start();
   late final FlashcardsRepository _repoForTime = ref.read(flashcardsRepositoryProvider);
+  late final _resumeStore = ReviewResumeStore(ref.read(databaseProvider));
 
   @override
   void initState() {
     super.initState();
     _tts;
     _repoForTime;
+    _resumeStore;
     _load();
   }
 
@@ -114,8 +116,10 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
                       _edit(card);
                     case 'calm':
                       _update(() => _calm = !_calm);
+                      _saveResume();
                     case 'travel':
                       _update(() => _travel = !_travel);
+                      _saveResume();
                       if (_travel) unawaited(_speak(card, question: !_flipped));
                     case 'speech':
                       final deck = ref.read(deckProvider(widget.deckId)).value;
