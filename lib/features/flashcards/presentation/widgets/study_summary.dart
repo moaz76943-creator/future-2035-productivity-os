@@ -8,6 +8,7 @@ import '../../../../core/providers/core_providers.dart';
 import '../../../settings/application/settings_providers.dart';
 import '../../application/flashcards_providers.dart';
 import '../../data/flashcards_repository.dart';
+import '../../../engagement/presentation/milestone_card.dart';
 import '../../../../core/design_system/components/luminous_glass_card.dart';
 import '../../../../core/design_system/components/app_sheet.dart';
 
@@ -37,7 +38,7 @@ class TodayStudyCard extends ConsumerWidget {
         ],
       ),
     );
-    return Padding(
+    final card = Padding(
       padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.sm),
       child: LuminousGlassCard(
         key: const Key('todayStudy'),
@@ -101,6 +102,7 @@ class TodayStudyCard extends ConsumerWidget {
         ),
       ),
     );
+    return Column(mainAxisSize: MainAxisSize.min, children: [card, const MilestoneCard()]);
   }
 }
 

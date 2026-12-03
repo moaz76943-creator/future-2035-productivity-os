@@ -28,6 +28,7 @@ import '../application/notes_providers.dart';
 import '../data/notes_repository.dart';
 import 'markdown_preview.dart';
 import 'note_actions.dart';
+import '../../engagement/presentation/engagement_share.dart';
 import '../../../core/design_system/components/luminous_glass_card.dart';
 import '../../../core/design_system/components/app_sheet.dart';
 

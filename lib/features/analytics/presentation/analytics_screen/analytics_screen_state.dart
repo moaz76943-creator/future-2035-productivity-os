@@ -168,6 +168,15 @@ class _Body extends ConsumerWidget {
           padding: const EdgeInsets.symmetric(horizontal: Space.page),
           child: _ProjectProgressCard(projects: s.projects),
         ),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(Space.page, Space.md, Space.page, Space.lg),
+          child: TextButton.icon(
+            key: const Key('inviteStudyFriend'),
+            onPressed: () => shareChallenge(context),
+            icon: const Icon(Icons.group_add_outlined),
+            label: Text(l10n.engageInviteStudy),
+          ),
+        ),
       ],
     );
   }

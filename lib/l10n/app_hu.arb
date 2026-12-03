@@ -1458,5 +1458,13 @@
   "engageRate": "Alkalmazás értékelése",
   "engageDone": "Ne kérdezz újra",
   "engageShareAchievement": "Épp most fejeztem be egy {minutes} perces, zavartalan fókuszülést a Deep Focusban 🎯\nTanulási időzítő, okos kártyák és napi tervező internet nélkül is:",
-  "engageShareGeneral": "Okosabban tanulok a Deep Focusszal — offline Pomodoro időzítő, okos kártyák és feladatok egyetlen nyugodt appban 📚✨\nPróbáld ki ingyen a Google Playen:"
+  "engageShareGeneral": "Okosabban tanulok a Deep Focusszal — offline Pomodoro időzítő, okos kártyák és feladatok egyetlen nyugodt appban 📚✨\nPróbáld ki ingyen a Google Playen:",
+  "engageShareStreak": "{days} napos tanulási sorozatot értem el a Deep Focusban 📚✨\nÉpítsd ki ingyen a fókuszszokásodat:",
+  "engageShareNotes": "Megosztom a Deep Focusszal készített tanulási jegyzeteimet 📖💡\nTöltsd le ingyen a Google Playről, és tanulj okosabban offline:",
+  "engageShareChallenge": "A mai tanulási kihívás: hány perc fókuszt bírsz ki? ⏱️🚀\nCsatlakozz hozzám a Deep Focuson (ingyenes offline időzítő és kártyák):",
+  "engageShareBadge": "Megszereztem a „{badge}” jelvényt a Deep Focusban 🏅\nÉpítsd ki ingyen a fókuszszokásodat:",
+  "engageStreakTitle": "{days} napos tanulási sorozat!",
+  "engageBadgeFocus": "5 óra fókusz",
+  "engageBadgeCards": "100 kártya átismételve",
+  "engageInviteStudy": "Hívj meg egy barátot közös tanulásra"
 }

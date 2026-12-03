@@ -1458,5 +1458,13 @@
   "engageRate": "Ilovani baholash",
   "engageDone": "Boshqa so‘ramaslik",
   "engageShareAchievement": "Deep Focus’da hozirgina chalg‘imasdan {minutes} daqiqalik fokus seansini yakunladim 🎯\nOflayn o‘qish taymeri, aqlli kartochkalar va kunlik rejalashtirgich:",
-  "engageShareGeneral": "Deep Focus bilan aqlliroq o‘qiyman — oflayn Pomodoro taymeri, aqlli kartochkalar va vazifalar bitta sokin ilovada 📚✨\nGoogle Play’da bepul sinab ko‘ring:"
+  "engageShareGeneral": "Deep Focus bilan aqlliroq o‘qiyman — oflayn Pomodoro taymeri, aqlli kartochkalar va vazifalar bitta sokin ilovada 📚✨\nGoogle Play’da bepul sinab ko‘ring:",
+  "engageShareStreak": "Deep Focus’da ketma-ket {days} kunlik o‘qish seriyasiga erishdim 📚✨\nFokus odatini bepul shakllantiring:",
+  "engageShareNotes": "Deep Focus bilan tayyorlagan o‘quv yozuvlarim bilan bo‘lishaman 📖💡\nGoogle Play’dan bepul yuklab, oflayn aqlliroq o‘qing:",
+  "engageShareChallenge": "Bugungi o‘qish musobaqasi: necha daqiqa fokus qila olasiz? ⏱️🚀\nDeep Focus’da men bilan qo‘shiling (bepul oflayn taymer va kartochkalar):",
+  "engageShareBadge": "Deep Focus’da “{badge}” nishonini oldim 🏅\nFokus odatini bepul shakllantiring:",
+  "engageStreakTitle": "{days} kunlik o‘qish seriyasi!",
+  "engageBadgeFocus": "5 soat fokus",
+  "engageBadgeCards": "100 ta kartochka takrorlandi",
+  "engageInviteStudy": "Do‘stingizni birga o‘qishga taklif qiling"
 }

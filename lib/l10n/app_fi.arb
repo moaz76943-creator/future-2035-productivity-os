@@ -1458,5 +1458,13 @@
   "engageRate": "Arvostele sovellus",
   "engageDone": "Älä kysy uudelleen",
   "engageShareAchievement": "Suoritin juuri {minutes} minuutin keskittymisjakson ilman häiriöitä Deep Focusissa 🎯\nOpiskeluajastin, älykkäät kortit ja päiväsuunnittelija myös offline-tilassa:",
-  "engageShareGeneral": "Opiskelen fiksummin Deep Focusilla — offline-Pomodoro-ajastin, älykkäät kortit ja tehtävät yhdessä rauhallisessa sovelluksessa 📚✨\nKokeile ilmaiseksi Google Playssa:"
+  "engageShareGeneral": "Opiskelen fiksummin Deep Focusilla — offline-Pomodoro-ajastin, älykkäät kortit ja tehtävät yhdessä rauhallisessa sovelluksessa 📚✨\nKokeile ilmaiseksi Google Playssa:",
+  "engageShareStreak": "Saavutin {days} päivän opiskelusarjan Deep Focusissa 📚✨\nRakenna keskittymistottumuksesi ilmaiseksi:",
+  "engageShareNotes": "Jaan Deep Focusilla tehdyt opiskelumuistiinpanoni 📖💡\nLataa ilmaiseksi Google Playsta ja opiskele fiksummin offline:",
+  "engageShareChallenge": "Päivän opiskeluhaaste: kuinka monta keskittymisminuuttia jaksat? ⏱️🚀\nLiity mukaan Deep Focusiin (ilmainen offline-ajastin ja kortit):",
+  "engageShareBadge": "Ansaitsin “{badge}”-merkin Deep Focusissa 🏅\nRakenna keskittymistottumuksesi ilmaiseksi:",
+  "engageStreakTitle": "{days} päivän opiskelusarja!",
+  "engageBadgeFocus": "5 tuntia keskittymistä",
+  "engageBadgeCards": "100 korttia kerrattu",
+  "engageInviteStudy": "Kutsu ystävä opiskelemaan kanssasi"
 }

@@ -1458,5 +1458,13 @@
   "engageRate": "给应用评分",
   "engageDone": "不再询问",
   "engageShareAchievement": "我刚在 Deep Focus 完成了一次 {minutes} 分钟的专注学习，全程无干扰 🎯\n离线学习计时器、智能记忆卡片和每日计划：",
-  "engageShareGeneral": "我用 Deep Focus 更高效地学习——离线番茄钟、智能记忆卡片和任务，尽在一个平静的应用 📚✨\n在 Google Play 免费试用："
+  "engageShareGeneral": "我用 Deep Focus 更高效地学习——离线番茄钟、智能记忆卡片和任务，尽在一个平静的应用 📚✨\n在 Google Play 免费试用：",
+  "engageShareStreak": "我在 Deep Focus 连续学习 {days} 天了 📚✨\n免费养成专注习惯：",
+  "engageShareNotes": "分享我用 Deep Focus 整理的学习笔记 📖💡\n在 Google Play 免费下载，离线也能高效学习：",
+  "engageShareChallenge": "今日学习挑战：你能完成多少分钟的专注？ ⏱️🚀\n和我一起用 Deep Focus（免费离线计时器和记忆卡片）：",
+  "engageShareBadge": "我在 Deep Focus 获得了“{badge}”徽章 🏅\n免费养成专注习惯：",
+  "engageStreakTitle": "连续学习 {days} 天！",
+  "engageBadgeFocus": "专注满 5 小时",
+  "engageBadgeCards": "复习 100 张卡片",
+  "engageInviteStudy": "邀请朋友和你一起学习"
 }

@@ -1458,5 +1458,13 @@
   "engageRate": "Ohodnotiť aplikáciu",
   "engageDone": "Už sa nepýtať",
   "engageShareAchievement": "Práve som dokončil(a) {minutes}-minútovú sústredenú reláciu bez vyrušení v Deep Focus 🎯\nČasovač na učenie, inteligentné kartičky a plánovač aj offline:",
-  "engageShareGeneral": "Učím sa múdrejšie s Deep Focus — offline Pomodoro časovač, inteligentné kartičky a úlohy v jednej pokojnej aplikácii 📚✨\nVyskúšajte zadarmo v Google Play:"
+  "engageShareGeneral": "Učím sa múdrejšie s Deep Focus — offline Pomodoro časovač, inteligentné kartičky a úlohy v jednej pokojnej aplikácii 📚✨\nVyskúšajte zadarmo v Google Play:",
+  "engageShareStreak": "Dosiahol(a) som {days}-dňovú sériu učenia v Deep Focus 📚✨\nVybuduj si návyk sústredenia zadarmo:",
+  "engageShareNotes": "Zdieľam svoje študijné poznámky vytvorené v Deep Focus 📖💡\nStiahni zadarmo z Google Play a uč sa múdrejšie offline:",
+  "engageShareChallenge": "Dnešná študijná výzva: koľko minút sústredenia zvládneš? ⏱️🚀\nPridaj sa ku mne v Deep Focus (zadarmo offline časovač a kartičky):",
+  "engageShareBadge": "Získal(a) som odznak „{badge}“ v Deep Focus 🏅\nVybuduj si návyk sústredenia zadarmo:",
+  "engageStreakTitle": "{days}-dňová séria učenia!",
+  "engageBadgeFocus": "5 hodín sústredenia",
+  "engageBadgeCards": "100 zopakovaných kartičiek",
+  "engageInviteStudy": "Pozvi kamaráta, aby ste sa učili spolu"
 }

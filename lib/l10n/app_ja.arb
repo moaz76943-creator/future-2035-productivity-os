@@ -1458,5 +1458,13 @@
   "engageRate": "アプリを評価",
   "engageDone": "今後表示しない",
   "engageShareAchievement": "Deep Focus で {minutes} 分間、気を散らさず集中セッションを終えました 🎯\nオフラインで使える学習タイマー、スマート単語カード、デイリープランナー：",
-  "engageShareGeneral": "Deep Focus でもっと賢く勉強中 — オフラインのポモドーロタイマー、スマート単語カード、タスクがひとつの落ち着いたアプリに 📚✨\nGoogle Play で無料でお試しください："
+  "engageShareGeneral": "Deep Focus でもっと賢く勉強中 — オフラインのポモドーロタイマー、スマート単語カード、タスクがひとつの落ち着いたアプリに 📚✨\nGoogle Play で無料でお試しください：",
+  "engageShareStreak": "Deep Focus で {days} 日連続の学習ストリークを達成しました 📚✨\n無料で集中習慣を始めよう：",
+  "engageShareNotes": "Deep Focus で作った学習ノートを共有します 📖💡\nGoogle Play で無料ダウンロード、オフラインでもスマートに勉強：",
+  "engageShareChallenge": "今日の学習チャレンジ：何分集中できる？ ⏱️🚀\nDeep Focus で一緒に挑戦しよう（無料のオフラインタイマーと単語カード）：",
+  "engageShareBadge": "Deep Focus で「{badge}」バッジを獲得しました 🏅\n無料で集中習慣を始めよう：",
+  "engageStreakTitle": "{days} 日連続で学習！",
+  "engageBadgeFocus": "集中 5 時間",
+  "engageBadgeCards": "100 枚のカードを復習",
+  "engageInviteStudy": "友だちを誘って一緒に勉強"
 }

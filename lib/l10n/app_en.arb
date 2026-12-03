@@ -7010,5 +7010,52 @@
   "engageShareGeneral": "Studying smarter with Deep Focus — offline Pomodoro timer, smart flashcards & tasks in one calm app 📚✨\nTry it free on Google Play:",
   "@engageShareGeneral": {
     "description": "General share message (settings, deck share, rate/share card); the store link is added after it"
+  },
+  "engageShareStreak": "Hit a {days}-day study streak on Deep Focus 📚✨\nBuild your focus habit free:",
+  "@engageShareStreak": {
+    "description": "Share message for a study streak; the store link follows",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "engageShareNotes": "Sharing my study notes made with Deep Focus 📖💡\nDownload free on Google Play and study smarter offline:",
+  "@engageShareNotes": {
+    "description": "Share message for notes or a summary; the store link follows"
+  },
+  "engageShareChallenge": "Today's study challenge: how many focused minutes can you complete? ⏱️🚀\nJoin me on Deep Focus (free offline timer & flashcards):",
+  "@engageShareChallenge": {
+    "description": "Study challenge invitation; the store link follows"
+  },
+  "engageShareBadge": "Earned the “{badge}” badge on Deep Focus 🏅\nBuild your focus habit free:",
+  "@engageShareBadge": {
+    "description": "Share message for a badge; the store link follows",
+    "placeholders": {
+      "badge": {
+        "type": "String"
+      }
+    }
+  },
+  "engageStreakTitle": "{days}-day study streak!",
+  "@engageStreakTitle": {
+    "description": "Card title: study streak reached",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "engageBadgeFocus": "5 hours of focus",
+  "@engageBadgeFocus": {
+    "description": "Badge: 5 hours of focus"
+  },
+  "engageBadgeCards": "100 cards reviewed",
+  "@engageBadgeCards": {
+    "description": "Badge: 100 cards reviewed"
+  },
+  "engageInviteStudy": "Invite a friend to study with you",
+  "@engageInviteStudy": {
+    "description": "Button on the statistics screen: share a study challenge invitation"
   }
 }

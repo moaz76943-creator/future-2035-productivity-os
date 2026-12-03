@@ -1458,5 +1458,13 @@
   "engageRate": "Noter l'application",
   "engageDone": "Ne plus demander",
   "engageShareAchievement": "Je viens de terminer une session de concentration de {minutes} minutes sans distraction sur Deep Focus 🎯\nMinuteur d’étude, cartes mémoire intelligentes et planificateur hors ligne :",
-  "engageShareGeneral": "J’étudie mieux avec Deep Focus : minuteur Pomodoro hors ligne, cartes intelligentes et tâches dans une seule appli apaisante 📚✨\nEssayez-la gratuitement sur Google Play :"
+  "engageShareGeneral": "J’étudie mieux avec Deep Focus : minuteur Pomodoro hors ligne, cartes intelligentes et tâches dans une seule appli apaisante 📚✨\nEssayez-la gratuitement sur Google Play :",
+  "engageShareStreak": "J’ai atteint une série d’étude de {days} jours sur Deep Focus 📚✨\nCréez gratuitement votre habitude de concentration :",
+  "engageShareNotes": "Je partage mes notes d’étude faites avec Deep Focus 📖💡\nTéléchargez gratuitement sur Google Play et étudiez mieux hors ligne :",
+  "engageShareChallenge": "Défi d’étude du jour : combien de minutes de concentration pouvez-vous accomplir ? ⏱️🚀\nRejoignez-moi sur Deep Focus (minuteur et cartes gratuits, hors ligne) :",
+  "engageShareBadge": "J’ai obtenu le badge « {badge} » sur Deep Focus 🏅\nCréez gratuitement votre habitude de concentration :",
+  "engageStreakTitle": "Série d’étude de {days} jours !",
+  "engageBadgeFocus": "5 heures de concentration",
+  "engageBadgeCards": "100 cartes révisées",
+  "engageInviteStudy": "Invitez un ami à étudier avec vous"
 }
