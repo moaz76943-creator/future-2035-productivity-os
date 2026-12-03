@@ -137,7 +137,7 @@ extension _DeckActions on _DeckScreenState {
       if (mounted) showMessage(context, l10n.exportCopied);
     } else if (action == 'share') {
       // A file the other phone opens directly; falls back to text, then to copying.
-      await shareJsonFile(context, deck.name, json);
+      await shareJsonFile(context, deck.name, json, message: generalShareText(l10n));
     }
   }
 

@@ -17,6 +17,7 @@ import '../../../shared/widgets/module_scaffold.dart';
 import '../application/analytics_providers.dart';
 import '../../reports/presentation/monthly_report_sheet.dart';
 import '../data/analytics_service.dart';
+import '../../engagement/presentation/engagement_share.dart';
 import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'analytics_screen/analytics_screen_state.dart';

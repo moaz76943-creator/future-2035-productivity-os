@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Oyunlar nədir?",
   "faqGamesA": "Altı oyun dəstə baxış cədvəlinizə toxunmadan məşq etdirir. Gündəlik raund bütün dəstlərin ən çətin kartlarını qarışdırır. Medallar ən yaxşı nəticəni göstərir: bürünc 60%, gümüş 80%, qızıl 95%.",
   "inviteFriendTitle": "Dostunu dəvət et",
-  "inviteFriendText": "Mən Deep Focus istifadə edirəm: sakit kartlar, fokus taymeri və planlaşdırıcı. Hesab lazım deyil, məlumatların telefonunda qalır. Buradan əldə et:",
   "gameShareChallenge": "\"{game}\" oyununda {total} sualdan {right} düz cavab verdim. Məni keçə bilərsən?",
   "notifDailyRoundTitle": "Gündəlik raund hazırdır",
   "notifDailyRoundBody": "Qısa oyun sözlərinizi təzə saxlayır.",
@@ -1453,5 +1452,19 @@
   "settingsMorningBriefTime": "Xülasə vaxtı",
   "reviewTrickyWord": "Çətin söz",
   "reviewCalmVisuals": "Vizual rahatlıq",
-  "reviewTravelMode": "Səyahət rejimi"
+  "reviewTravelMode": "Səyahət rejimi",
+  "engagePromptTitle": "Deep Focus sizə kömək edir?",
+  "engagePromptBody": "Təhsilinizə kömək edirsə, sürətli qiymətləndirmə və ya dostla paylaşmaq bizim üçün çox dəyərlidir.",
+  "engageRate": "Tətbiqi qiymətləndir",
+  "engageDone": "Bir daha soruşma",
+  "engageShareAchievement": "Deep Focus-da indicə {minutes} dəqiqəlik diqqəti yayındırmayan fokus sessiyasını tamamladım 🎯\nOflayn dərs taymeri, ağıllı kartlar və gündəlik planlaşdırıcı:",
+  "engageShareGeneral": "Deep Focus ilə daha ağıllı oxuyuram — oflayn Pomodoro taymeri, ağıllı kartlar və tapşırıqlar bir sakit tətbiqdə 📚✨\nGoogle Play-də pulsuz sınayın:",
+  "engageShareStreak": "Deep Focus-da {days} günlük dərs seriyasına çatdım 📚✨\nFokus vərdişini pulsuz qur:",
+  "engageShareNotes": "Deep Focus ilə hazırladığım dərs qeydlərini paylaşıram 📖💡\nGoogle Play-dən pulsuz yüklə və oflayn ağıllı oxu:",
+  "engageShareChallenge": "Bugünkü dərs çağırışı: neçə dəqiqə fokuslana bilərsən? ⏱️🚀\nDeep Focus-da mənə qoşul (pulsuz oflayn taymer və kartlar):",
+  "engageShareBadge": "Deep Focus-da “{badge}” nişanını qazandım 🏅\nFokus vərdişini pulsuz qur:",
+  "engageStreakTitle": "{days} günlük dərs seriyası!",
+  "engageBadgeFocus": "5 saat fokus",
+  "engageBadgeCards": "100 kart təkrarlandı",
+  "engageInviteStudy": "Dostunu birgə oxumağa dəvət et"
 }

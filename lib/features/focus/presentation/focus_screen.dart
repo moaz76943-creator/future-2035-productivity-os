@@ -22,6 +22,8 @@ import '../../../shared/widgets/async_value_view.dart';
 import '../../../shared/widgets/dialogs.dart';
 import '../../../shared/widgets/module_scaffold.dart';
 import '../../../shared/widgets/task_picker.dart';
+import '../../engagement/presentation/engagement_card.dart';
+import '../../engagement/presentation/engagement_share.dart';
 import '../../notifications/application/notification_providers.dart';
 import '../../notifications/data/notification_service.dart';
 import '../../settings/application/settings_providers.dart';

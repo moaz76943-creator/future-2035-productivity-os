@@ -1424,7 +1424,6 @@
   "faqGamesQ": "O que são os jogos?",
   "faqGamesA": "Seis jogos praticam um baralho sem mexer no seu cronograma de revisão. A rodada diária mistura os cartões mais difíceis de todos os baralhos. As medalhas mostram sua melhor pontuação: bronze 60%, prata 80%, ouro 95%.",
   "inviteFriendTitle": "Convide um amigo",
-  "inviteFriendText": "Eu uso o Deep Focus: cartões de estudo tranquilos, temporizador de foco e planejador. Sem conta e seus dados ficam no celular. Baixe aqui:",
   "gameShareChallenge": "Acertei {right} de {total} em \"{game}\". Você consegue me vencer?",
   "notifDailyRoundTitle": "A rodada diária está pronta",
   "notifDailyRoundBody": "Um jogo curto mantém suas palavras frescas.",
@@ -1453,5 +1452,19 @@
   "settingsMorningBriefTime": "Horário do resumo",
   "reviewTrickyWord": "Palavra difícil",
   "reviewCalmVisuals": "Conforto visual",
-  "reviewTravelMode": "Modo viagem"
+  "reviewTravelMode": "Modo viagem",
+  "engagePromptTitle": "O Deep Focus está te ajudando?",
+  "engagePromptBody": "Se ele ajuda nos seus estudos, uma avaliação rápida ou compartilhar com um amigo significa muito.",
+  "engageRate": "Avaliar o app",
+  "engageDone": "Não perguntar de novo",
+  "engageShareAchievement": "Acabei de concluir uma sessão de foco de {minutes} minutos sem distrações no Deep Focus 🎯\nTemporizador de estudo, flashcards inteligentes e planner offline:",
+  "engageShareGeneral": "Estudo melhor com o Deep Focus: timer Pomodoro offline, flashcards inteligentes e tarefas em um app tranquilo 📚✨\nExperimente grátis no Google Play:",
+  "engageShareStreak": "Alcancei uma sequência de estudo de {days} dias no Deep Focus 📚✨\nCrie seu hábito de foco de graça:",
+  "engageShareNotes": "Compartilhando minhas anotações de estudo feitas com o Deep Focus 📖💡\nBaixe grátis no Google Play e estude melhor offline:",
+  "engageShareChallenge": "Desafio de estudo de hoje: quantos minutos de foco você consegue fazer? ⏱️🚀\nVenha comigo no Deep Focus (timer e flashcards grátis, offline):",
+  "engageShareBadge": "Ganhei o selo “{badge}” no Deep Focus 🏅\nCrie seu hábito de foco de graça:",
+  "engageStreakTitle": "Sequência de estudo de {days} dias!",
+  "engageBadgeFocus": "5 horas de foco",
+  "engageBadgeCards": "100 cartões revisados",
+  "engageInviteStudy": "Convide um amigo para estudar com você"
 }

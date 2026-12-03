@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Wat is die speletjies?",
   "faqGamesA": "Ses speletjies oefen 'n stel sonder om jou hersieningskedule te raak. Die Daaglikse ronde meng die moeilikste kaartjies van alle stelle. Medaljes wys jou beste telling: brons 60%, silwer 80%, goud 95%.",
   "inviteFriendTitle": "Nooi 'n vriend",
-  "inviteFriendText": "Ek gebruik Deep Focus: kalm kaartjies, 'n fokus-tydhouer en 'n beplanner. Geen rekening nodig nie en jou data bly op die foon. Kry dit hier:",
   "gameShareChallenge": "Ek het {right} uit {total} in \"{game}\" gekry. Kan jy my klop?",
   "notifDailyRoundTitle": "Die daaglikse ronde is gereed",
   "notifDailyRoundBody": "'n Kort speletjie hou jou woorde vars.",
@@ -1453,5 +1452,19 @@
   "settingsMorningBriefTime": "Opsommingstyd",
   "reviewTrickyWord": "Moeilike woord",
   "reviewCalmVisuals": "Visuele gemak",
-  "reviewTravelMode": "Reismodus"
+  "reviewTravelMode": "Reismodus",
+  "engagePromptTitle": "Geniet jy Deep Focus?",
+  "engagePromptBody": "As dit jou studies help, beteken ’n vinnige gradering of ’n deel met ’n vriend baie.",
+  "engageRate": "Gradeer die toep",
+  "engageDone": "Moenie weer vra nie",
+  "engageShareAchievement": "Het pas ’n fokussessie van {minutes} minute sonder afleiding op Deep Focus voltooi 🎯\nStudietimer, slim flitskaarte en dagbeplanner, ook vanlyn:",
+  "engageShareGeneral": "Studeer slimmer met Deep Focus — vanlyn Pomodoro-timer, slim flitskaarte en take in een rustige toep 📚✨\nProbeer dit gratis op Google Play:",
+  "engageShareStreak": "{days}-dae studiereeks bereik op Deep Focus 📚✨\nBou jou fokusgewoonte gratis:",
+  "engageShareNotes": "Deel my studienotas wat met Deep Focus gemaak is 📖💡\nLaai gratis af op Google Play en studeer slimmer vanlyn:",
+  "engageShareChallenge": "Vandag se studie-uitdaging: hoeveel fokusminute kan jy voltooi? ⏱️🚀\nSluit by my aan op Deep Focus (gratis vanlyn-timer en flitskaarte):",
+  "engageShareBadge": "Die “{badge}”-kentekens op Deep Focus verdien 🏅\nBou jou fokusgewoonte gratis:",
+  "engageStreakTitle": "{days}-dae studiereeks!",
+  "engageBadgeFocus": "5 uur fokus",
+  "engageBadgeCards": "100 kaarte hersien",
+  "engageInviteStudy": "Nooi ’n vriend om saam te studeer"
 }

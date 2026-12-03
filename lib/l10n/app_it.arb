@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Cosa sono i giochi?",
   "faqGamesA": "Sei giochi allenano un mazzo senza toccare il tuo piano di ripasso. Il round giornaliero mescola le carte più difficili di tutti i mazzi. Le medaglie mostrano il tuo punteggio migliore: bronzo 60%, argento 80%, oro 95%.",
   "inviteFriendTitle": "Invita un amico",
-  "inviteFriendText": "Uso Deep Focus: carte di studio rilassanti, timer di concentrazione e planner. Senza account e i tuoi dati restano sul telefono. Scaricalo qui:",
   "gameShareChallenge": "Ho fatto {right} su {total} a \"{game}\". Riesci a battermi?",
   "notifDailyRoundTitle": "Il round giornaliero è pronto",
   "notifDailyRoundBody": "Un gioco breve mantiene fresche le tue parole.",
@@ -1453,5 +1452,19 @@
   "settingsMorningBriefTime": "Ora del riepilogo",
   "reviewTrickyWord": "Parola difficile",
   "reviewCalmVisuals": "Comfort visivo",
-  "reviewTravelMode": "Modalità viaggio"
+  "reviewTravelMode": "Modalità viaggio",
+  "engagePromptTitle": "Deep Focus ti è utile?",
+  "engagePromptBody": "Se ti aiuta a studiare, una valutazione veloce o una condivisione con un amico significa molto.",
+  "engageRate": "Valuta l'app",
+  "engageDone": "Non chiedere più",
+  "engageShareAchievement": "Ho appena completato una sessione di concentrazione di {minutes} minuti senza distrazioni su Deep Focus 🎯\nTimer di studio, flashcard intelligenti e planner anche offline:",
+  "engageShareGeneral": "Studio meglio con Deep Focus: timer Pomodoro offline, flashcard intelligenti e attività in un’unica app tranquilla 📚✨\nProvala gratis su Google Play:",
+  "engageShareStreak": "Ho raggiunto una serie di studio di {days} giorni su Deep Focus 📚✨\nCrea gratis la tua abitudine alla concentrazione:",
+  "engageShareNotes": "Condivido i miei appunti di studio creati con Deep Focus 📖💡\nScarica gratis da Google Play e studia meglio anche offline:",
+  "engageShareChallenge": "Sfida di studio di oggi: quanti minuti di concentrazione riesci a fare? ⏱️🚀\nUnisciti a me su Deep Focus (timer e flashcard gratis, anche offline):",
+  "engageShareBadge": "Ho ottenuto il badge «{badge}» su Deep Focus 🏅\nCrea gratis la tua abitudine alla concentrazione:",
+  "engageStreakTitle": "Serie di studio di {days} giorni!",
+  "engageBadgeFocus": "5 ore di concentrazione",
+  "engageBadgeCards": "100 carte ripassate",
+  "engageInviteStudy": "Invita un amico a studiare con te"
 }

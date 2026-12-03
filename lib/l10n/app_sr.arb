@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Šta su igre?",
   "faqGamesA": "Šest igara vežba špil bez diranja rasporeda ponavljanja. Dnevna runda meša najteže kartice iz svih špilova. Medalje pokazuju najbolji rezultat: bronza 60%, srebro 80%, zlato 95%.",
   "inviteFriendTitle": "Pozovi prijatelja",
-  "inviteFriendText": "Koristim Deep Focus: mirne kartice za učenje, tajmer fokusa i planer. Bez naloga, a podaci ostaju na telefonu. Preuzmi ovde:",
   "gameShareChallenge": "Imam {right} od {total} u igri \"{game}\". Možeš li me pobediti?",
   "notifDailyRoundTitle": "Dnevna runda je spremna",
   "notifDailyRoundBody": "Kratka igra održava tvoje reči svežim.",
@@ -1453,5 +1452,19 @@
   "settingsMorningBriefTime": "Време прегледа",
   "reviewTrickyWord": "Тешка реч",
   "reviewCalmVisuals": "Удобност за очи",
-  "reviewTravelMode": "Режим путовања"
+  "reviewTravelMode": "Режим путовања",
+  "engagePromptTitle": "Да ли вам Deep Focus помаже?",
+  "engagePromptBody": "Ако вам помаже у учењу, брза оцена или дељење са пријатељем много значи.",
+  "engageRate": "Оцени апликацију",
+  "engageDone": "Не питај поново",
+  "engageShareAchievement": "Управо сам завршио/ла фокус сесију од {minutes} минута без ометања у Deep Focus 🎯\nТајмер за учење, паметне картице и планер, и без интернета:",
+  "engageShareGeneral": "Учим паметније уз Deep Focus — Pomodoro тајмер без интернета, паметне картице и задаци у једној мирној апликацији 📚✨\nИспробајте бесплатно на Google Play-у:",
+  "engageShareStreak": "Постигао/ла сам низ учења од {days} дана у Deep Focus-у 📚✨\nИзгради навику фокуса бесплатно:",
+  "engageShareNotes": "Делим своје белешке за учење направљене у Deep Focus-у 📖💡\nПреузми бесплатно са Google Play-а и учи паметније без интернета:",
+  "engageShareChallenge": "Данашњи изазов у учењу: колико минута фокуса можеш да оствариш? ⏱️🚀\nПридружи ми се у Deep Focus-у (бесплатан тајмер и картице без интернета):",
+  "engageShareBadge": "Освојио/ла сам значку „{badge}“ у Deep Focus-у 🏅\nИзгради навику фокуса бесплатно:",
+  "engageStreakTitle": "Низ учења од {days} дана!",
+  "engageBadgeFocus": "5 сати фокуса",
+  "engageBadgeCards": "100 прегледаних картица",
+  "engageInviteStudy": "Позови пријатеља да учите заједно"
 }

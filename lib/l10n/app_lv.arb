@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Kas ir spēles?",
   "faqGamesA": "Sešas spēles trenē kāršu komplektu, neskarot tavu atkārtošanas grafiku. Dienas raunds sajauc visu komplektu grūtākās kartītes. Medaļas rāda labāko rezultātu: bronza 60%, sudrabs 80%, zelts 95%.",
   "inviteFriendTitle": "Uzaicini draugu",
-  "inviteFriendText": "Es izmantoju Deep Focus: mierīgas mācību kartītes, koncentrēšanās taimeri un plānotāju. Bez konta, un dati paliek tālrunī. Lejupielādē šeit:",
   "gameShareChallenge": "Spēlē \"{game}\" ieguvu {right} no {total}. Vai vari mani pārspēt?",
   "notifDailyRoundTitle": "Dienas raunds ir gatavs",
   "notifDailyRoundBody": "Īsa spēle uztur tavus vārdus svaigus.",
@@ -1453,5 +1452,19 @@
   "settingsMorningBriefTime": "Kopsavilkuma laiks",
   "reviewTrickyWord": "Grūts vārds",
   "reviewCalmVisuals": "Acu komforts",
-  "reviewTravelMode": "Ceļojuma režīms"
+  "reviewTravelMode": "Ceļojuma režīms",
+  "engagePromptTitle": "Vai Deep Focus jums palīdz?",
+  "engagePromptBody": "Ja tā palīdz mācīties, ātrs vērtējums vai dalīšanās ar draugu mums ir ļoti svarīga.",
+  "engageRate": "Novērtēt lietotni",
+  "engageDone": "Vairs nejautāt",
+  "engageShareAchievement": "Tikko pabeidzu {minutes} minūšu fokusa sesiju bez traucējumiem lietotnē Deep Focus 🎯\nMācību taimeris, viedās kartītes un dienas plānotājs arī bez interneta:",
+  "engageShareGeneral": "Mācos gudrāk ar Deep Focus — Pomodoro taimeris bez interneta, viedās kartītes un uzdevumi vienā mierīgā lietotnē 📚✨\nIzmēģiniet bez maksas Google Play:",
+  "engageShareStreak": "Sasniedzu {days} dienu mācību sēriju lietotnē Deep Focus 📚✨\nVeido koncentrēšanās ieradumu bez maksas:",
+  "engageShareNotes": "Dalos ar mācību piezīmēm, kas veidotas ar Deep Focus 📖💡\nLejupielādē bez maksas Google Play un mācies gudrāk bez interneta:",
+  "engageShareChallenge": "Šodienas mācību izaicinājums: cik minūtes koncentrēšanās tu vari paveikt? ⏱️🚀\nPievienojies man Deep Focus (bezmaksas taimeris un kartītes bez interneta):",
+  "engageShareBadge": "Ieguvu „{badge}“ nozīmīti lietotnē Deep Focus 🏅\nVeido koncentrēšanās ieradumu bez maksas:",
+  "engageStreakTitle": "{days} dienu mācību sērija!",
+  "engageBadgeFocus": "5 stundas koncentrēšanās",
+  "engageBadgeCards": "100 kartīšu atkārtotas",
+  "engageInviteStudy": "Uzaicini draugu mācīties kopā"
 }

@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Kas yra žaidimai?",
   "faqGamesA": "Šeši žaidimai lavina kaladę neliesdami tavo kartojimo grafiko. Dienos raundas sumaišo sunkiausias visų kaladžių korteles. Medaliai rodo geriausią rezultatą: bronza 60 %, sidabras 80 %, auksas 95 %.",
   "inviteFriendTitle": "Pakviesk draugą",
-  "inviteFriendText": "Naudoju Deep Focus: ramias mokymosi korteles, susikaupimo laikmatį ir planuoklį. Be paskyros, o duomenys lieka telefone. Atsisiųsk čia:",
   "gameShareChallenge": "Žaidime \"{game}\" gavau {right} iš {total}. Ar gali mane įveikti?",
   "notifDailyRoundTitle": "Dienos raundas paruoštas",
   "notifDailyRoundBody": "Trumpas žaidimas išlaiko tavo žodžius šviežius.",
@@ -1453,5 +1452,19 @@
   "settingsMorningBriefTime": "Suvestinės laikas",
   "reviewTrickyWord": "Sunkus žodis",
   "reviewCalmVisuals": "Akims patogumas",
-  "reviewTravelMode": "Kelionės režimas"
+  "reviewTravelMode": "Kelionės režimas",
+  "engagePromptTitle": "Ar Deep Focus jums padeda?",
+  "engagePromptBody": "Jei padeda mokytis, greitas įvertinimas ar pasidalijimas su draugu mums labai svarbus.",
+  "engageRate": "Įvertinti programėlę",
+  "engageDone": "Daugiau neklausti",
+  "engageShareAchievement": "Ką tik baigiau {minutes} min. susikaupimo sesiją be blaškymosi programoje Deep Focus 🎯\nMokymosi laikmatis, išmaniosios kortelės ir dienos planuoklis be interneto:",
+  "engageShareGeneral": "Mokausi išmaniau su Deep Focus — Pomodoro laikmatis be interneto, išmaniosios kortelės ir užduotys vienoje ramioje programėlėje 📚✨\nIšbandykite nemokamai Google Play:",
+  "engageShareStreak": "Deep Focus pasiekiau {days} dienų mokymosi seriją 📚✨\nSukurk susikaupimo įprotį nemokamai:",
+  "engageShareNotes": "Dalinuosi mokymosi užrašais, sukurtais su Deep Focus 📖💡\nAtsisiųsk nemokamai iš Google Play ir mokykis išmaniau be interneto:",
+  "engageShareChallenge": "Šiandienos mokymosi iššūkis: kiek minučių susikaupimo gali įveikti? ⏱️🚀\nPrisijunk prie manęs Deep Focus (nemokamas laikmatis ir kortelės be interneto):",
+  "engageShareBadge": "Gavau „{badge}“ ženkliuką programoje Deep Focus 🏅\nSukurk susikaupimo įprotį nemokamai:",
+  "engageStreakTitle": "{days} dienų mokymosi serija!",
+  "engageBadgeFocus": "5 valandos susikaupimo",
+  "engageBadgeCards": "100 kortelių pakartota",
+  "engageInviteStudy": "Pakviesk draugą mokytis kartu"
 }

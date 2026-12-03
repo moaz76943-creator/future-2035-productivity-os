@@ -1424,7 +1424,6 @@
   "faqGamesQ": "เกมคืออะไร",
   "faqGamesA": "เกมทั้งหกช่วยฝึกชุดการ์ดโดยไม่แตะต้องตารางทบทวนของคุณ รอบประจำวันจะรวมการ์ดที่ยากที่สุดจากทุกชุด เหรียญแสดงคะแนนที่ดีที่สุดของคุณ: ทองแดง 60% เงิน 80% ทอง 95%",
   "inviteFriendTitle": "ชวนเพื่อน",
-  "inviteFriendText": "ฉันใช้ Deep Focus: แฟลชการ์ดที่ใจเย็น ตัวจับเวลาโฟกัส และตัววางแผน ไม่ต้องมีบัญชี และข้อมูลอยู่ในโทรศัพท์ของคุณ ดาวน์โหลดที่นี่:",
   "gameShareChallenge": "ฉันได้ {right} จาก {total} ในเกม \"{game}\" คุณชนะฉันได้ไหม",
   "notifDailyRoundTitle": "รอบประจำวันพร้อมแล้ว",
   "notifDailyRoundBody": "เกมสั้น ๆ ช่วยให้คำศัพท์ของคุณสดใหม่",
@@ -1453,5 +1452,19 @@
   "settingsMorningBriefTime": "เวลาสรุป",
   "reviewTrickyWord": "คำที่ยาก",
   "reviewCalmVisuals": "ถนอมสายตา",
-  "reviewTravelMode": "โหมดเดินทาง"
+  "reviewTravelMode": "โหมดเดินทาง",
+  "engagePromptTitle": "Deep Focus ช่วยคุณได้ไหม",
+  "engagePromptBody": "ถ้าช่วยการเรียนของคุณได้ การให้คะแนนสั้น ๆ หรือแชร์ให้เพื่อนมีความหมายกับเรามาก",
+  "engageRate": "ให้คะแนนแอป",
+  "engageDone": "ไม่ต้องถามอีก",
+  "engageShareAchievement": "เพิ่งจบเซสชันโฟกัส {minutes} นาทีแบบไม่มีสิ่งรบกวนบน Deep Focus 🎯\nตัวจับเวลาอ่านหนังสือ แฟลชการ์ดอัจฉริยะ และแพลนเนอร์รายวัน ใช้ได้แม้ไม่มีเน็ต:",
+  "engageShareGeneral": "เรียนฉลาดขึ้นกับ Deep Focus — ตัวจับเวลาโปโมโดโรออฟไลน์ แฟลชการ์ดอัจฉริยะ และงาน ในแอปสงบเดียว 📚✨\nลองฟรีบน Google Play:",
+  "engageShareStreak": "ทำสถิติเรียนต่อเนื่อง {days} วันบน Deep Focus แล้ว 📚✨\nสร้างนิสัยโฟกัสได้ฟรี:",
+  "engageShareNotes": "แชร์โน้ตเรียนที่ทำด้วย Deep Focus 📖💡\nดาวน์โหลดฟรีบน Google Play แล้วเรียนอย่างชาญฉลาดแม้ออฟไลน์:",
+  "engageShareChallenge": "ชาเลนจ์การเรียนวันนี้: คุณโฟกัสได้กี่นาที ⏱️🚀\nมาร่วมกับฉันบน Deep Focus (ตัวจับเวลาและแฟลชการ์ดออฟไลน์ฟรี):",
+  "engageShareBadge": "ได้รับเหรียญ “{badge}” บน Deep Focus 🏅\nสร้างนิสัยโฟกัสได้ฟรี:",
+  "engageStreakTitle": "สถิติเรียนต่อเนื่อง {days} วัน!",
+  "engageBadgeFocus": "โฟกัส 5 ชั่วโมง",
+  "engageBadgeCards": "ทบทวน 100 การ์ด",
+  "engageInviteStudy": "ชวนเพื่อนมาเรียนด้วยกัน"
 }

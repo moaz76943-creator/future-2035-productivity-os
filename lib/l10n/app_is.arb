@@ -1424,7 +1424,6 @@
   "faqGamesQ": "Hvað eru leikirnir?",
   "faqGamesA": "Sex leikir æfa bunka án þess að snerta upprifjunaráætlunina þína. Dagsumferðin blandar erfiðustu spjöldum allra bunka. Verðlaunapeningar sýna besta árangurinn: brons 60%, silfur 80%, gull 95%.",
   "inviteFriendTitle": "Bjóddu vini",
-  "inviteFriendText": "Ég nota Deep Focus: róleg námsspjöld, einbeitingartíma og skipuleggjara. Enginn reikningur og gögnin þín haldast í símanum. Sæktu það hér:",
   "gameShareChallenge": "Ég fékk {right} af {total} í \"{game}\". Getur þú unnið mig?",
   "notifDailyRoundTitle": "Dagsumferðin er tilbúin",
   "notifDailyRoundBody": "Stuttur leikur heldur orðunum þínum ferskum.",
@@ -1453,5 +1452,19 @@
   "settingsMorningBriefTime": "Tími yfirlits",
   "reviewTrickyWord": "Erfitt orð",
   "reviewCalmVisuals": "Sjónræn þægindi",
-  "reviewTravelMode": "Ferðastilling"
+  "reviewTravelMode": "Ferðastilling",
+  "engagePromptTitle": "Hjálpar Deep Focus þér?",
+  "engagePromptBody": "Ef það hjálpar þér að læra skiptir fljótleg einkunn eða deiling með vini miklu máli.",
+  "engageRate": "Gefa appinu einkunn",
+  "engageDone": "Ekki spyrja aftur",
+  "engageShareAchievement": "Var að ljúka {minutes} mínútna einbeitingarlotu án truflana í Deep Focus 🎯\nNámstímamælir, snjöll minniskort og dagskipuleggjari án nettengingar:",
+  "engageShareGeneral": "Ég læri snjallara með Deep Focus — Pomodoro-tímamælir án nets, snjöll minniskort og verkefni í einu rólegu appi 📚✨\nProfaðu frítt á Google Play:",
+  "engageShareStreak": "Náði {days} daga námsröð í Deep Focus 📚✨\nByggðu upp einbeitingarvenjuna ókeypis:",
+  "engageShareNotes": "Deili námsglósum sem ég gerði í Deep Focus 📖💡\nSæktu ókeypis á Google Play og lærðu snjallara án nets:",
+  "engageShareChallenge": "Námsáskorun dagsins: hversu margar mínútur nærðu að einbeita þér? ⏱️🚀\nVertu með mér í Deep Focus (ókeypis tímamælir og minniskort án nets):",
+  "engageShareBadge": "Vann „{badge}“-merkið í Deep Focus 🏅\nByggðu upp einbeitingarvenjuna ókeypis:",
+  "engageStreakTitle": "{days} daga námsröð!",
+  "engageBadgeFocus": "5 klst. einbeiting",
+  "engageBadgeCards": "100 spjöld yfirfarin",
+  "engageInviteStudy": "Bjóddu vini að læra með þér"
 }
