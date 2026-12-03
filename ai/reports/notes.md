@@ -2,3 +2,4 @@
 - 12-03 08:24 task lib/features/tasks/presentation/tasks_screen.dart: patch did not apply: error: patch failed: lib/features/tasks; _QuickAdd is a simple bar; reference design asks for a rounded prominent "add task" bar at the top.
 - 12-03 09:22 task lib/features/habits/presentation/widgets/habit_editor_sheet.dart: patch did not apply: error: patch failed: lib/features/habit; ColorSwatchPicker likely shows a grid; task requires a single horizontally scrolling row of colour choices.
 - 12-03 10:28 task lib/features/sounds/presentation/widgets/player_bar.dart: patch did not apply: error: patch failed: lib/features/sound; Player bar does not display the chosen custom audio file name when it is playing
+- 12-03 11:25 task lib/features/sounds/presentation/widgets/music_card.dart: patch did not apply: error: patch failed: lib/features/sound; No unified semantic label for the entire card - screen readers will announce elements separately
