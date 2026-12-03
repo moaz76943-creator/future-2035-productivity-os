@@ -15,3 +15,5 @@ warning • The type argument(s) of 'List' can't be inferred. Use explicit type 
 - 19:14 improve dropped by gates: failed: flutter analyze: Try using 'as prefix' for one of the import directives, or hiding the name from all but one of the imports • lib/features/engagement/data/pride_repository.dart:32:31 • ambiguous_import
 warning • The type argument(s) of 'List' can't be inferred. Use explicit type argument(s) 
 - 19:42 tests dropped by gates: not allowed for agents: lib/features/flashcards/domain/card_import.dart; not allowed for agents: lib/features/sounds/presentation/widgets/player_bar.dart
+- 20:04 improve dropped by gates: failed: flutter analyze: the argument is redundant because it matches the default value. Try removing the argument • lib/features/notes/presentation/note_image_view.dart:101:24 • avoid_redundant_argument_values
+warning • The type argument(s) of 'List' can't be inferred. Use explicit type argument(s)
