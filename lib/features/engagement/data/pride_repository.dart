@@ -1,4 +1,4 @@
-import 'package:drift/drift.dart' hide Milestones;
+import 'package:drift/drift.dart';
 
 import '../../../core/database/app_database.dart' hide Milestones;
 import '../domain/milestones.dart';
