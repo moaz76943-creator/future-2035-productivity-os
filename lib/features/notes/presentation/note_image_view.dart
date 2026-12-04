@@ -95,10 +95,8 @@ class _Framed extends StatelessWidget {
       child: Image.memory(
         bytes,
         fit: BoxFit.contain,
-        alignment: Alignment.center,
         semanticLabel: context.l10n.noteImage,
         gaplessPlayback: true,
-        filterQuality: FilterQuality.medium,
         // A damaged picture shows a calm placeholder, never an error.
         errorBuilder: (_, _, _) => fallback,
       ),

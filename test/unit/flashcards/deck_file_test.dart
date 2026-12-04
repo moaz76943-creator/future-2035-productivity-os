@@ -3,7 +3,7 @@ import 'dart:convert';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/features/flashcards/domain/deck_file.dart';
 
-String deck(Map<String, Object?> m) => jsonEncode({'format': 'future-os-deck', 'cards': [], ...m});
+String deck(Map<String, Object?> m) => jsonEncode({'format': 'future-os-deck', 'cards': <Object?>[], ...m});
 
 void main() {
   test('reads name and description of this app\'s deck file', () {
@@ -20,7 +20,7 @@ void main() {
   test('anything else is rejected', () {
     expect(parseDeckFile('not json'), isNull);
     expect(parseDeckFile('[1,2]'), isNull);
-    expect(parseDeckFile(jsonEncode({'format': 'other', 'cards': []})), isNull);
+    expect(parseDeckFile(jsonEncode({'format': 'other', 'cards': <Object?>[]})), isNull);
     expect(parseDeckFile(jsonEncode({'format': 'future-os-deck', 'cards': 'x'})), isNull);
   });
 }
