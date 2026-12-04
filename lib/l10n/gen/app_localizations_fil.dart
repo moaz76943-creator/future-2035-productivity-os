@@ -22,9 +22,6 @@ class AppLocalizationsFil extends AppLocalizations {
   String get navFocus => 'Focus';
 
   @override
-  String get navCalendar => 'Kalendaryo';
-
-  @override
   String get navSpaces => 'Mga espasyo';
 
   @override
@@ -4337,7 +4334,7 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Pumili ng Pomodoro, countdown o bukas na oras at pindutin ang Simulan; maaaring awtomatikong sumunod ang mga pahinga. Sa Mga setting, maaari mong piliin ang tunog ng pagtatapos, i-on ang Huwag Istorbohin habang nagfo-focus, at patugtugin ang mga tunog ng kalikasan sa bawat session.';
+      'Pumili ng Pomodoro, countdown o bukas na oras at pindutin ang Simulan; maaaring awtomatikong sumunod ang mga pahinga. Sa screen ng Focus, sa ilalim ng plano ng session, piliin ang tunog ng pagtatapos at ang mga tunog ng kalikasan sa bawat session. I-on ang Huwag Istorbohin habang nagfo-focus sa Mga setting.';
 
   @override
   String get faqSoundsQ => 'Puwede ko bang paghaluin ang mga tunog ng kalikasan?';
@@ -5114,4 +5111,191 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Ginto';
+
+  @override
+  String get gameSentenceTitle => 'Kumpletuhin ang pangungusap';
+
+  @override
+  String get gameNeedSentences =>
+      'Magdagdag ng hindi bababa sa 4 na card na may halimbawang naglalaman ng salita para makapaglaro nito.';
+
+  @override
+  String get gameStatsTitle => 'Mga laro';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count round',
+      one: '$count round',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Ano ang mga laro?';
+
+  @override
+  String get faqGamesA =>
+      'Anim na laro ang nagsasanay ng deck nang hindi ginagalaw ang iskedyul ng pagrerepaso mo. Pinaghahalo ng Pang-araw-araw na round ang pinakamahihirap na card ng lahat ng deck. Ipinapakita ng mga medalya ang pinakamataas mong iskor: tanso 60%, pilak 80%, ginto 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Mag-imbita ng kaibigan';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Naka-$right ako sa $total sa \"$game\". Kaya mo ba akong talunin?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Handa na ang Pang-araw-araw na round';
+
+  @override
+  String get notifDailyRoundBody => 'Ang maikling laro ay nagpapanatiling sariwa ng mga salita mo.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Paalala sa Pang-araw-araw na round';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Isang beses sa isang araw, kapag may 4 na card na puwedeng laruin. Naka-off bilang default.';
+
+  @override
+  String get packTopicHome => 'Tahanan';
+
+  @override
+  String get packTopicLife => 'Buhay';
+
+  @override
+  String get packTopicStudy => 'Pag-aaral';
+
+  @override
+  String get packTopicWorld => 'Mundo';
+
+  @override
+  String get packTopicStudyWork => 'Pag-aaral at trabaho';
+
+  @override
+  String get packTopicDailyLife => 'Pang-araw-araw na buhay';
+
+  @override
+  String get packTopicBasics => 'Mga batayan';
+
+  @override
+  String get packTopicAdvanced => 'Mas mataas na paksa';
+
+  @override
+  String get packTopicTravel => 'Paglalakbay';
+
+  @override
+  String get packTopicWork => 'Trabaho';
+
+  @override
+  String get packTopicHealth => 'Kalusugan';
+
+  @override
+  String get packTopicCareerTravel => 'Karera at paglalakbay';
+
+  @override
+  String get packTopicSocietyTech => 'Lipunan at teknolohiya';
+
+  @override
+  String get packTopicFoodDrink => 'Pagkain at inumin';
+
+  @override
+  String get notifBriefTitle => 'Ang araw mo';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Mga gawain ngayon: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Mga card na ire-review: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Susunod na dasal: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Buod sa umaga';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Mga gawain ngayon, mga card na ire-review at ang susunod na dasal sa iisang abiso';
+
+  @override
+  String get settingsMorningBriefTime => 'Oras ng buod';
+
+  @override
+  String get reviewTrickyWord => 'Mahirap na salita';
+
+  @override
+  String get reviewCalmVisuals => 'Ginhawa sa mata';
+
+  @override
+  String get reviewTravelMode => 'Mode sa paglalakbay';
+
+  @override
+  String get engagePromptTitle => 'Nakakatulong ba ang Deep Focus?';
+
+  @override
+  String get engagePromptBody =>
+      'Kung nakakatulong ito sa pag-aaral mo, malaking bagay ang mabilis na rating o pag-share sa kaibigan.';
+
+  @override
+  String get engageRate => 'I-rate ang app';
+
+  @override
+  String get engageDone => 'Huwag nang itanong';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Natapos ko lang ang $minutes minutong focus session nang walang distraksyon sa Deep Focus 🎯\nStudy timer, smart flashcards at daily planner kahit offline:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Mas matalinong pag-aaral gamit ang Deep Focus — offline Pomodoro timer, smart flashcards at mga gawain sa iisang kalmadong app 📚✨\nSubukan nang libre sa Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Naabot ko ang $days-araw na study streak sa Deep Focus 📚✨\nBuuin ang focus habit mo nang libre:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Ibinabahagi ko ang aking study notes na ginawa gamit ang Deep Focus 📖💡\nI-download nang libre sa Google Play at mag-aral nang mas matalino kahit offline:';
+
+  @override
+  String get engageShareChallenge =>
+      'Study challenge ngayon: ilang minuto ng focus ang kaya mo? ⏱️🚀\nSumama sa akin sa Deep Focus (libreng offline timer at flashcards):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Nakuha ko ang “$badge” badge sa Deep Focus 🏅\nBuuin ang focus habit mo nang libre:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days-araw na study streak!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 oras ng focus';
+
+  @override
+  String get engageBadgeCards => '100 card na-review';
+
+  @override
+  String get engageInviteStudy => 'Mag-imbita ng kaibigang mag-aral kasama mo';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Ngayong linggo, $time akong nag-focus sa Deep Focus 📚✨\nBuuin ang focus habit mo nang libre:';
+  }
 }
