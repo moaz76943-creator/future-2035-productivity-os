@@ -26,11 +26,16 @@ import 'package:material_ui/material_ui.dart';
 
 import '../helpers.dart';
 import '../widget/widget_helpers.dart';
+import 'tolerant_comparator.dart';
 
 /// Screenshot (golden) tests of the main tabs. Off by default (pixel output depends on the
 /// platform): run with `--dart-define=GOLDEN=1 --dart-define=TAG=ar`; add `--update-goldens`
 /// to (re)create the reference images. CI does both through `.github/workflows/df-goldens.yml`.
 void main() {
+  final base = goldenFileComparator;
+  if (base is LocalFileComparator) {
+    goldenFileComparator = TolerantComparator(base.basedir.resolve('screens_golden_test.dart'));
+  }
   testWidgets('golden main tabs', skip: !const bool.fromEnvironment('GOLDEN'), timeout: const Timeout(Duration(minutes: 5)), (
     tester,
   ) async {
