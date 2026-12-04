@@ -22,9 +22,6 @@ class AppLocalizationsPa extends AppLocalizations {
   String get navFocus => 'ਫੋਕਸ';
 
   @override
-  String get navCalendar => 'ਕੈਲੰਡਰ';
-
-  @override
   String get navSpaces => 'ਭਾਗ';
 
   @override
@@ -4370,7 +4367,7 @@ class AppLocalizationsPa extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'ਪੋਮੋਡੋਰੋ, ਕਾਊਂਟਡਾਊਨ ਜਾਂ ਖੁੱਲ੍ਹਾ ਸਮਾਂ ਚੁਣੋ ਅਤੇ ਸ਼ੁਰੂ ਕਰੋ ਦਬਾਓ; ਵਿਰਾਮ ਆਪਣੇ-ਆਪ ਆ ਸਕਦੇ ਹਨ। ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਤੁਸੀਂ ਪੂਰਤੀ ਧੁਨੀ ਚੁਣ ਸਕਦੇ ਹੋ, ਫੋਕਸ ਦੌਰਾਨ ਪਰੇਸ਼ਾਨ ਨਾ ਕਰੋ ਚਾਲੂ ਕਰ ਸਕਦੇ ਹੋ ਅਤੇ ਹਰ ਸੈਸ਼ਨ ਨਾਲ ਕੁਦਰਤੀ ਧੁਨੀਆਂ ਚਲਾ ਸਕਦੇ ਹੋ।';
+      'ਪੋਮੋਡੋਰੋ, ਕਾਊਂਟਡਾਊਨ ਜਾਂ ਖੁੱਲ੍ਹਾ ਸਮਾਂ ਚੁਣੋ ਅਤੇ ਸ਼ੁਰੂ ਕਰੋ ਦਬਾਓ; ਵਿਰਾਮ ਆਪਣੇ-ਆਪ ਆ ਸਕਦੇ ਹਨ। ਫੋਕਸ ਸਕ੍ਰੀਨ \'ਤੇ ਸੈਸ਼ਨ ਯੋਜਨਾ ਦੇ ਹੇਠਾਂ ਪੂਰਤੀ ਧੁਨੀ ਅਤੇ ਹਰ ਸੈਸ਼ਨ ਦੀਆਂ ਕੁਦਰਤੀ ਧੁਨੀਆਂ ਚੁਣੋ। ਫੋਕਸ ਦੌਰਾਨ ਪਰੇਸ਼ਾਨ ਨਾ ਕਰੋ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਚਾਲੂ ਕਰੋ।';
 
   @override
   String get faqSoundsQ => 'ਕੀ ਮੈਂ ਕੁਦਰਤੀ ਧੁਨੀਆਂ ਮਿਲਾ ਸਕਦਾ ਹਾਂ?';
@@ -5143,4 +5140,191 @@ class AppLocalizationsPa extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'ਸੋਨਾ';
+
+  @override
+  String get gameSentenceTitle => 'ਵਾਕ ਪੂਰਾ ਕਰੋ';
+
+  @override
+  String get gameNeedSentences =>
+      'ਇਹ ਖੇਡ ਖੇਡਣ ਲਈ ਘੱਟੋ-ਘੱਟ 4 ਕਾਰਡ ਜੋੜੋ, ਜਿਨ੍ਹਾਂ ਦੀ ਮਿਸਾਲ ਵਿੱਚ ਸ਼ਬਦ ਹੋਵੇ।';
+
+  @override
+  String get gameStatsTitle => 'ਖੇਡਾਂ';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count ਰਾਊਂਡ',
+      one: '$count ਰਾਊਂਡ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'ਖੇਡਾਂ ਕੀ ਹਨ?';
+
+  @override
+  String get faqGamesA =>
+      'ਛੇ ਖੇਡਾਂ ਤੁਹਾਡੀ ਦੁਹਰਾਈ ਸਮਾਂ-ਸਾਰਣੀ ਨੂੰ ਛੂਹੇ ਬਿਨਾਂ ਡੈੱਕ ਦਾ ਅਭਿਆਸ ਕਰਾਉਂਦੀਆਂ ਹਨ। ਰੋਜ਼ਾਨਾ ਰਾਊਂਡ ਸਾਰੇ ਡੈੱਕਾਂ ਦੇ ਸਭ ਤੋਂ ਔਖੇ ਕਾਰਡ ਮਿਲਾਉਂਦਾ ਹੈ। ਮੈਡਲ ਤੁਹਾਡਾ ਸਭ ਤੋਂ ਵਧੀਆ ਸਕੋਰ ਦਿਖਾਉਂਦੇ ਹਨ: ਕਾਂਸੀ 60%, ਚਾਂਦੀ 80%, ਸੋਨਾ 95%।';
+
+  @override
+  String get inviteFriendTitle => 'ਦੋਸਤ ਨੂੰ ਸੱਦਾ ਦਿਓ';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" ਵਿੱਚ ਮੈਨੂੰ $total ਵਿੱਚੋਂ $right ਮਿਲੇ। ਕੀ ਤੁਸੀਂ ਮੈਨੂੰ ਹਰਾ ਸਕਦੇ ਹੋ?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'ਰੋਜ਼ਾਨਾ ਰਾਊਂਡ ਤਿਆਰ ਹੈ';
+
+  @override
+  String get notifDailyRoundBody => 'ਇੱਕ ਛੋਟੀ ਖੇਡ ਤੁਹਾਡੇ ਸ਼ਬਦਾਂ ਨੂੰ ਤਾਜ਼ਾ ਰੱਖਦੀ ਹੈ।';
+
+  @override
+  String get settingsDailyRoundReminder => 'ਰੋਜ਼ਾਨਾ ਰਾਊਂਡ ਦੀ ਯਾਦ-ਦਹਾਨੀ';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'ਦਿਨ ਵਿੱਚ ਇੱਕ ਵਾਰ, ਸਿਰਫ਼ ਜਦੋਂ 4 ਕਾਰਡ ਖੇਡਣ ਯੋਗ ਹੋਣ। ਮੂਲ ਰੂਪ ਵਿੱਚ ਬੰਦ।';
+
+  @override
+  String get packTopicHome => 'ਘਰ';
+
+  @override
+  String get packTopicLife => 'ਜੀਵਨ';
+
+  @override
+  String get packTopicStudy => 'ਪੜ੍ਹਾਈ';
+
+  @override
+  String get packTopicWorld => 'ਦੁਨੀਆ';
+
+  @override
+  String get packTopicStudyWork => 'ਪੜ੍ਹਾਈ ਅਤੇ ਕੰਮ';
+
+  @override
+  String get packTopicDailyLife => 'ਰੋਜ਼ਾਨਾ ਜੀਵਨ';
+
+  @override
+  String get packTopicBasics => 'ਮੂਲ ਗੱਲਾਂ';
+
+  @override
+  String get packTopicAdvanced => 'ਉੱਨਤ ਵਿਸ਼ੇ';
+
+  @override
+  String get packTopicTravel => 'ਯਾਤਰਾ';
+
+  @override
+  String get packTopicWork => 'ਕੰਮ';
+
+  @override
+  String get packTopicHealth => 'ਸਿਹਤ';
+
+  @override
+  String get packTopicCareerTravel => 'ਕਰੀਅਰ ਅਤੇ ਯਾਤਰਾ';
+
+  @override
+  String get packTopicSocietyTech => 'ਸਮਾਜ ਅਤੇ ਤਕਨੀਕ';
+
+  @override
+  String get packTopicFoodDrink => 'ਖਾਣਾ ਅਤੇ ਪੀਣਾ';
+
+  @override
+  String get notifBriefTitle => 'ਤੁਹਾਡਾ ਦਿਨ';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'ਅੱਜ ਦੇ ਕੰਮ: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'ਦੁਹਰਾਉਣ ਵਾਲੇ ਕਾਰਡ: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'ਅਗਲੀ ਨਮਾਜ਼: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'ਸਵੇਰ ਦਾ ਸਾਰ';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'ਅੱਜ ਦੇ ਕੰਮ, ਦੁਹਰਾਉਣ ਵਾਲੇ ਕਾਰਡ ਅਤੇ ਅਗਲੀ ਨਮਾਜ਼ ਇੱਕੋ ਸੂਚਨਾ ਵਿੱਚ';
+
+  @override
+  String get settingsMorningBriefTime => 'ਸਾਰ ਦਾ ਸਮਾਂ';
+
+  @override
+  String get reviewTrickyWord => 'ਔਖਾ ਸ਼ਬਦ';
+
+  @override
+  String get reviewCalmVisuals => 'ਅੱਖਾਂ ਲਈ ਆਰਾਮ';
+
+  @override
+  String get reviewTravelMode => 'ਸਫ਼ਰ ਮੋਡ';
+
+  @override
+  String get engagePromptTitle => 'ਕੀ Deep Focus ਤੁਹਾਡੀ ਮਦਦ ਕਰ ਰਿਹਾ ਹੈ?';
+
+  @override
+  String get engagePromptBody =>
+      'ਜੇ ਇਹ ਤੁਹਾਡੀ ਪੜ੍ਹਾਈ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ, ਤਾਂ ਇੱਕ ਤੇਜ਼ ਰੇਟਿੰਗ ਜਾਂ ਦੋਸਤ ਨਾਲ ਸਾਂਝਾ ਕਰਨਾ ਸਾਡੇ ਲਈ ਬਹੁਤ ਮਾਇਨੇ ਰੱਖਦਾ ਹੈ।';
+
+  @override
+  String get engageRate => 'ਐਪ ਨੂੰ ਰੇਟ ਕਰੋ';
+
+  @override
+  String get engageDone => 'ਦੁਬਾਰਾ ਨਾ ਪੁੱਛੋ';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'ਮੈਂ ਹੁਣੇ Deep Focus ਉੱਤੇ $minutes ਮਿੰਟ ਦਾ ਬਿਨਾਂ ਧਿਆਨ ਭਟਕਾਏ ਫੋਕਸ ਸੈਸ਼ਨ ਪੂਰਾ ਕੀਤਾ 🎯\nਆਫ਼ਲਾਈਨ ਸਟੱਡੀ ਟਾਈਮਰ, ਸਮਾਰਟ ਫਲੈਸ਼ਕਾਰਡ ਅਤੇ ਡੇਲੀ ਪਲੈਨਰ:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Deep Focus ਨਾਲ ਹੋਰ ਸਮਝਦਾਰੀ ਨਾਲ ਪੜ੍ਹਾਈ — ਆਫ਼ਲਾਈਨ ਪੋਮੋਡੋਰੋ ਟਾਈਮਰ, ਸਮਾਰਟ ਫਲੈਸ਼ਕਾਰਡ ਅਤੇ ਕੰਮ ਇੱਕ ਸ਼ਾਂਤ ਐਪ ਵਿੱਚ 📚✨\nGoogle Play ਉੱਤੇ ਮੁਫ਼ਤ ਅਜ਼ਮਾਓ:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus ਉੱਤੇ ਲਗਾਤਾਰ $days ਦਿਨਾਂ ਦੀ ਪੜ੍ਹਾਈ ਸਟ੍ਰੀਕ ਪੂਰੀ ਕੀਤੀ 📚✨\nਮੁਫ਼ਤ ਆਪਣੀ ਫੋਕਸ ਆਦਤ ਬਣਾਓ:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus ਨਾਲ ਬਣਾਏ ਮੇਰੇ ਸਟੱਡੀ ਨੋਟਸ ਸਾਂਝੇ ਕਰ ਰਿਹਾ ਹਾਂ 📖💡\nGoogle Play ਤੋਂ ਮੁਫ਼ਤ ਡਾਊਨਲੋਡ ਕਰੋ ਅਤੇ ਆਫ਼ਲਾਈਨ ਸਮਝਦਾਰੀ ਨਾਲ ਪੜ੍ਹੋ:';
+
+  @override
+  String get engageShareChallenge =>
+      'ਅੱਜ ਦਾ ਸਟੱਡੀ ਚੈਲੰਜ: ਤੁਸੀਂ ਕਿੰਨੇ ਮਿੰਟ ਫੋਕਸ ਕਰ ਸਕਦੇ ਹੋ? ⏱️🚀\nDeep Focus ਉੱਤੇ ਮੇਰੇ ਨਾਲ ਜੁੜੋ (ਮੁਫ਼ਤ ਆਫ਼ਲਾਈਨ ਟਾਈਮਰ ਅਤੇ ਫਲੈਸ਼ਕਾਰਡ):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus ਉੱਤੇ “$badge” ਬੈਜ ਮਿਲਿਆ 🏅\nਮੁਫ਼ਤ ਆਪਣੀ ਫੋਕਸ ਆਦਤ ਬਣਾਓ:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days ਦਿਨਾਂ ਦੀ ਪੜ੍ਹਾਈ ਸਟ੍ਰੀਕ!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 ਘੰਟੇ ਫੋਕਸ';
+
+  @override
+  String get engageBadgeCards => '100 ਕਾਰਡ ਰਿਵਿਊ';
+
+  @override
+  String get engageInviteStudy => 'ਦੋਸਤ ਨੂੰ ਨਾਲ ਪੜ੍ਹਨ ਲਈ ਸੱਦਾ ਦਿਓ';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'ਇਸ ਹਫ਼ਤੇ ਮੈਂ Deep Focus ਨਾਲ $time ਧਿਆਨ ਲਗਾ ਕੇ ਪੜ੍ਹਾਈ ਕੀਤੀ 📚✨\nਮੁਫ਼ਤ ਵਿੱਚ ਫੋਕਸ ਦੀ ਆਦਤ ਬਣਾਓ:';
+  }
 }

@@ -22,9 +22,6 @@ class AppLocalizationsId extends AppLocalizations {
   String get navFocus => 'Fokus';
 
   @override
-  String get navCalendar => 'Kalender';
-
-  @override
   String get navSpaces => 'Ruang';
 
   @override
@@ -4243,7 +4240,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Pilih Pomodoro, hitung mundur, atau waktu bebas lalu tekan Mulai; istirahat bisa menyusul otomatis. Di Setelan Anda bisa memilih suara selesai, menyalakan Jangan Ganggu saat fokus, dan memutar suara alam di setiap sesi.';
+      'Pilih Pomodoro, hitung mundur, atau waktu bebas lalu tekan Mulai; istirahat bisa menyusul otomatis. Di layar Fokus, di bawah rencana sesi, pilih suara selesai dan suara alam untuk setiap sesi. Nyalakan Jangan Ganggu saat fokus di Setelan.';
 
   @override
   String get faqSoundsQ => 'Bisakah saya mencampur suara alam?';
@@ -5014,4 +5011,191 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Emas';
+
+  @override
+  String get gameSentenceTitle => 'Lengkapi kalimat';
+
+  @override
+  String get gameNeedSentences =>
+      'Tambahkan minimal 4 kartu yang contohnya memuat kata tersebut untuk memainkan permainan ini.';
+
+  @override
+  String get gameStatsTitle => 'Permainan';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count babak',
+      one: '1 babak',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Apa saja permainannya?';
+
+  @override
+  String get faqGamesA =>
+      'Enam permainan melatih satu dek tanpa mengubah jadwal ulasanmu. Babak harian mengacak kartu tersulit dari semua dek. Medali menunjukkan skor terbaikmu: perunggu 60%, perak 80%, emas 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Undang teman';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Aku dapat $right dari $total di \"$game\". Bisakah kamu mengalahkanku?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Babak harian sudah siap';
+
+  @override
+  String get notifDailyRoundBody => 'Permainan singkat menjaga kosakatamu tetap segar.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Pengingat babak harian';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Sekali sehari, hanya saat ada 4 kartu yang bisa dimainkan. Mati secara default.';
+
+  @override
+  String get packTopicHome => 'Rumah';
+
+  @override
+  String get packTopicLife => 'Kehidupan';
+
+  @override
+  String get packTopicStudy => 'Belajar';
+
+  @override
+  String get packTopicWorld => 'Dunia';
+
+  @override
+  String get packTopicStudyWork => 'Belajar dan bekerja';
+
+  @override
+  String get packTopicDailyLife => 'Kehidupan sehari-hari';
+
+  @override
+  String get packTopicBasics => 'Dasar-dasar';
+
+  @override
+  String get packTopicAdvanced => 'Topik lanjutan';
+
+  @override
+  String get packTopicTravel => 'Perjalanan';
+
+  @override
+  String get packTopicWork => 'Pekerjaan';
+
+  @override
+  String get packTopicHealth => 'Kesehatan';
+
+  @override
+  String get packTopicCareerTravel => 'Karier dan perjalanan';
+
+  @override
+  String get packTopicSocietyTech => 'Masyarakat dan teknologi';
+
+  @override
+  String get packTopicFoodDrink => 'Makanan dan minuman';
+
+  @override
+  String get notifBriefTitle => 'Harimu';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Tugas hari ini: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kartu untuk diulas: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Salat berikutnya: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Ringkasan pagi';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Tugas hari ini, kartu untuk diulas, dan salat berikutnya dalam satu notifikasi';
+
+  @override
+  String get settingsMorningBriefTime => 'Waktu ringkasan';
+
+  @override
+  String get reviewTrickyWord => 'Kata sulit';
+
+  @override
+  String get reviewCalmVisuals => 'Kenyamanan mata';
+
+  @override
+  String get reviewTravelMode => 'Mode perjalanan';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus membantumu?';
+
+  @override
+  String get engagePromptBody =>
+      'Jika membantu belajarmu, penilaian singkat atau berbagi dengan teman sangat berarti.';
+
+  @override
+  String get engageRate => 'Beri nilai aplikasi';
+
+  @override
+  String get engageDone => 'Jangan tanya lagi';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Baru saja menyelesaikan sesi fokus $minutes menit tanpa gangguan di Deep Focus 🎯\nTimer belajar, kartu pintar, dan perencana harian tanpa internet:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Belajar lebih cerdas dengan Deep Focus — timer Pomodoro offline, kartu pintar, dan tugas dalam satu aplikasi yang tenang 📚✨\nCoba gratis di Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Mencapai streak belajar $days hari di Deep Focus 📚✨\nBangun kebiasaan fokusmu gratis:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Membagikan catatan belajarku yang dibuat dengan Deep Focus 📖💡\nUnduh gratis di Google Play dan belajar lebih cerdas tanpa internet:';
+
+  @override
+  String get engageShareChallenge =>
+      'Tantangan belajar hari ini: berapa menit fokus yang bisa kamu selesaikan? ⏱️🚀\nGabung denganku di Deep Focus (timer & kartu pintar gratis, tanpa internet):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Meraih lencana “$badge” di Deep Focus 🏅\nBangun kebiasaan fokusmu gratis:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'Streak belajar $days hari!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 jam fokus';
+
+  @override
+  String get engageBadgeCards => '100 kartu diulas';
+
+  @override
+  String get engageInviteStudy => 'Ajak teman belajar bersamamu';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Minggu ini aku fokus belajar $time dengan Deep Focus 📚✨\nBangun kebiasaan fokusmu secara gratis:';
+  }
 }
