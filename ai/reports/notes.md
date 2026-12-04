@@ -1,0 +1,1 @@
+- 12-04 08:46 task lib/core/design_system/components/states.dart: patch did not apply: error: patch failed: lib/core/design_sy; EmptyState orbit draws two rings and two colored dots with hardcoded geometry, creating visual noise contrary to calm premium aesthetic
