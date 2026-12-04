@@ -40,7 +40,8 @@ void main() {
     // Header art, quick actions and banners sit above the focus card: scroll to it first.
     await tester.scrollUntilVisible(find.text(l10n.dashFocusToday), 300);
     expect(find.text(l10n.dashFocusToday), findsOneWidget);
-    await tester.scrollUntilVisible(find.byTooltip(l10n.actionCustomize), -300);
+    await tester.drag(find.byType(Scrollable).first, const Offset(0, 6000)); // back to the top
+    await settle(tester);
     await tester.tap(find.byTooltip(l10n.actionCustomize));
     await settle(tester);
     await tester.tap(find.widgetWithText(SwitchListTile, l10n.dashSectionFocus));

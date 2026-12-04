@@ -12,6 +12,10 @@ permissions:
   # gitleaks-action lists the PR's commits on pull_request events.
   pull-requests: read
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   regression_gate:
     runs-on: ubuntu-24.04
@@ -30,7 +34,7 @@ jobs:
           GITLEAKS_ENABLE_UPLOAD_ARTIFACT: false
 
       - name: Set up Java 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: 'temurin'
           java-version: "21"

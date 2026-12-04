@@ -35,7 +35,7 @@ jobs:
         uses: actions/checkout@v5
 
       - name: Set up Java 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: "21"
@@ -84,7 +84,9 @@ jobs:
           profile: pixel_6
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
-          # One automatic retry (emulator start-up flakes), a hard 25-minute limit per try, and on failure the device log (crash or hang
-          # reason) instead of a silent 60-minute cancel. One line: the runner
-          # executes each script line on its own.
-          script: timeout 1500 flutter test integration_test --timeout 20m -d emulator-5554 || timeout 900 flutter test integration_test --timeout 20m -d emulator-5554 || (adb logcat -d -t 2000 | grep -iE "flutter|AndroidRuntime|FATAL|future_os|deepfocus|ANR" | tail -300; exit 1)
+          # The app is uninstalled only if present (pm path). One automatic retry (emulator
+          # start-up flakes), a hard time limit per try, and on failure the device log (crash or
+          # hang reason). The runner executes each script line on its own.
+          script: |
+            adb shell pm path com.deepfocus.study > /dev/null 2>&1 && adb uninstall com.deepfocus.study || echo "app not installed: nothing to uninstall"
+            timeout 1500 flutter test integration_test --timeout 20m -d emulator-5554 || timeout 900 flutter test integration_test --timeout 20m -d emulator-5554 || (adb logcat -d -t 2000 | grep -iE "flutter|AndroidRuntime|FATAL|future_os|deepfocus|ANR" | tail -300; exit 1)

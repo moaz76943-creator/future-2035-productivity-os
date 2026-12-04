@@ -1,5 +1,4 @@
-import 'dart:typed_data';
-
+import 'package:flutter/foundation.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// Golden comparison that ignores tiny anti-aliasing noise (up to [tolerance] of the pixels,
