@@ -27,6 +27,8 @@ class _QuickFocusBanner extends StatelessWidget {
                   children: [
                     Image.asset(
                       DeepFocusAssets.quickFocusPlant,
+                      filterQuality: FilterQuality.high,
+                      isAntiAlias: true,
                       fit: BoxFit.cover,
                       excludeFromSemantics: true,
                       errorBuilder: (_, _, _) => const SizedBox.shrink(),

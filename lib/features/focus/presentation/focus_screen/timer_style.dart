@@ -27,6 +27,8 @@ class _TimerFace extends StatelessWidget {
       children: [
         Image.asset(
           DeepFocusAssets.focusFullscreenBg,
+          filterQuality: FilterQuality.high,
+          isAntiAlias: true,
           fit: BoxFit.cover,
           errorBuilder: (_, _, _) =>
               const CustomPaint(painter: LandscapePainter(mood: LandscapeMood.deep)),

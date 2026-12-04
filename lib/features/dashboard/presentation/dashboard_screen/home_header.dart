@@ -66,6 +66,8 @@ class _MountainHeader extends StatelessWidget {
                   ExcludeSemantics(
                     child: Image.asset(
                       DeepFocusAssets.homeHeaderMountains,
+                      filterQuality: FilterQuality.high,
+                      isAntiAlias: true,
                       fit: BoxFit.cover,
                       errorBuilder: (_, _, _) =>
                           CustomPaint(painter: LandscapePainter(dark: context.lux.isDark)),

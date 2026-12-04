@@ -14,6 +14,8 @@ class DeepFocusMeshScaffold extends StatelessWidget {
         color: DeepFocusVisuals.canvasLight,
         image: DecorationImage(
           image: AssetImage(DeepFocusAssets.appMeshBg),
+          filterQuality: FilterQuality.high,
+          isAntiAlias: true,
           fit: BoxFit.cover,
         ),
       ),
@@ -73,6 +75,8 @@ class DeepFocusAssetIcon extends StatelessWidget {
   Widget build(BuildContext context) {
     return Image.asset(
       assetPath,
+      filterQuality: FilterQuality.high,
+      isAntiAlias: true,
       width: size,
       height: size,
       fit: BoxFit.contain,

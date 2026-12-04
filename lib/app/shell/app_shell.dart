@@ -112,7 +112,15 @@ Widget _navIcon(NavGlyphKind kind, String? asset, {required bool selected}) {
     selected: selected,
   );
   Widget art(String a, double w, double h) => ExcludeSemantics(
-    child: Image.asset(a, width: w, height: h, fit: BoxFit.contain, errorBuilder: (_, _, _) => broken),
+    child: Image.asset(
+      a,
+      filterQuality: FilterQuality.high,
+      isAntiAlias: true,
+      width: w,
+      height: h,
+      fit: BoxFit.contain,
+      errorBuilder: (_, _, _) => broken,
+    ),
   );
   if (asset == null) return _capsule(broken, selected);
   if (kind == NavGlyphKind.home) {

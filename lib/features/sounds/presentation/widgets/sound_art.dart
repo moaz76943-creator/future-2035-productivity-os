@@ -35,12 +35,11 @@ class SoundArt extends StatelessWidget {
     );
     final asset = soundPhotoAsset(sound);
     if (asset == null) return painted;
-    // Decoded at tile size only, so the grid stays light on memory.
-    final px = (MediaQuery.devicePixelRatioOf(context) * 200).round();
     return Image.asset(
       asset,
+      filterQuality: FilterQuality.high,
+      isAntiAlias: true,
       fit: BoxFit.cover,
-      cacheWidth: px,
       gaplessPlayback: true,
       excludeFromSemantics: true,
       errorBuilder: (_, _, _) => painted,

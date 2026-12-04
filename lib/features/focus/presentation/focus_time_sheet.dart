@@ -237,8 +237,9 @@ class _FocusTimeSheetState extends ConsumerState<_FocusTimeSheet> {
                             clipBehavior: Clip.antiAlias,
                             child: Image.asset(
                               'assets/sound_art/$n.webp',
+                              filterQuality: FilterQuality.high,
+                              isAntiAlias: true,
                               fit: BoxFit.cover,
-                              cacheWidth: 160,
                               excludeFromSemantics: true,
                             ),
                           ),

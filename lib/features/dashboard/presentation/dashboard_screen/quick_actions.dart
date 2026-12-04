@@ -93,6 +93,8 @@ class _ActionArt extends StatelessWidget {
             aspectRatio: 720 / 468,
             child: Image.asset(
               asset,
+              filterQuality: FilterQuality.high,
+              isAntiAlias: true,
               fit: BoxFit.contain,
               excludeFromSemantics: true,
               errorBuilder: (_, _, _) => ColoredBox(color: lux.surface),

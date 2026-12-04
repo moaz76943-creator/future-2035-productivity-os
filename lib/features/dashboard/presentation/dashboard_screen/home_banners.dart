@@ -109,6 +109,8 @@ class _HomeBanner extends StatelessWidget {
     final ltr = Directionality.of(context) == TextDirection.ltr;
     final image = Image.asset(
       asset,
+      filterQuality: FilterQuality.high,
+      isAntiAlias: true,
       fit: BoxFit.cover,
       excludeFromSemantics: true,
       errorBuilder: (_, _, _) => ColoredBox(color: lux.surface),
