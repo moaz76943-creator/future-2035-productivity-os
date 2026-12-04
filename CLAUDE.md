@@ -23,3 +23,4 @@ Follow these mandatory rules before editing any file in this repository:
 - Work on branch `claude-dev`. Do NOT modify `release/play-store` or `android-release.yml` unless explicitly requested.
 - Always run `bash tool/fast_check.sh` before committing.
 - If a GitHub Actions run fails, inspect it with `bash tool/last_error.sh`.
+- Check `docs/ui_map.txt` first to locate existing screens and modules quickly.

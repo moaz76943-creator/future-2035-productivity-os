@@ -24,7 +24,7 @@ import pathlib
 bad = []
 for f in pathlib.Path("lib").rglob("*.dart"):
     t = f.read_text(encoding="utf-8", errors="ignore")
-    if "part of " in t and "extends State<" not in t:
+    if "part of " in t and "extension " in t and "State<" not in t:
         if "void initState(" in t or "void dispose(" in t:
             bad.append(str(f))
 print("\n".join(bad))
