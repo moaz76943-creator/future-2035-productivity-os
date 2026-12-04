@@ -16,10 +16,6 @@
   "@navFocus": {
     "description": "Bottom navigation: focus timer tab"
   },
-  "navCalendar": "Calendar",
-  "@navCalendar": {
-    "description": "Bottom navigation: calendar tab"
-  },
   "navSpaces": "Spaces",
   "@navSpaces": {
     "description": "Bottom navigation: hub with all other modules"
