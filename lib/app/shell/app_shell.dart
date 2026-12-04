@@ -19,12 +19,11 @@ class AppShell extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final destinations = [
-      (NavGlyphKind.home, l10n.navHome),
-      (NavGlyphKind.tasks, l10n.navTasks),
-      (NavGlyphKind.cards, l10n.navCards),
-      (NavGlyphKind.focus, l10n.navFocus),
-      (NavGlyphKind.calendar, l10n.navCalendar),
-      (NavGlyphKind.spaces, l10n.navSpaces),
+      (NavGlyphKind.home, l10n.navHome, DeepFocusAssets.navHomeActive),
+      (NavGlyphKind.tasks, l10n.navTasks, null),
+      (NavGlyphKind.cards, l10n.navCards, DeepFocusAssets.navFlashcards),
+      (NavGlyphKind.focus, l10n.navFocus, DeepFocusAssets.navFocus),
+      (NavGlyphKind.spaces, l10n.navSpaces, DeepFocusAssets.navSpaces),
     ];
     return DeepFocusMeshScaffold(
       child: Scaffold(
@@ -83,23 +82,8 @@ class AppShell extends StatelessWidget {
                           destinations: [
                             for (final d in destinations)
                               NavigationDestination(
-                                icon: NavGlyph(d.$1, color: DeepFocusVisuals.textMuted),
-                                selectedIcon: Container(
-                                  width: 50,
-                                  height: 30,
-                                  alignment: Alignment.center,
-                                  decoration: BoxDecoration(
-                                    borderRadius: BorderRadius.circular(
-                                      DeepFocusVisuals.pillRadius,
-                                    ),
-                                    color: DeepFocusVisuals.aquaGlow.withValues(alpha: 0.22),
-                                  ),
-                                  child: NavGlyph(
-                                    d.$1,
-                                    color: DeepFocusVisuals.tealPrimary,
-                                    selected: true,
-                                  ),
-                                ),
+                                icon: _navIcon(d.$1, d.$3, selected: false),
+                                selectedIcon: _navIcon(d.$1, d.$3, selected: true),
                                 label: d.$2,
                                 tooltip: d.$2,
                               ),
@@ -118,6 +102,38 @@ class AppShell extends StatelessWidget {
     );
   }
 }
+
+/// Frosted-glass nav art: the PNG icon when the design has one (Home's active
+/// pill, Flashcards, Focus, Spaces), the vector glyph otherwise.
+Widget _navIcon(NavGlyphKind kind, String? asset, {required bool selected}) {
+  final broken = NavGlyph(
+    kind,
+    color: selected ? DeepFocusVisuals.tealPrimary : DeepFocusVisuals.textMuted,
+    selected: selected,
+  );
+  Widget art(String a, double w, double h) => ExcludeSemantics(
+    child: Image.asset(a, width: w, height: h, fit: BoxFit.contain, errorBuilder: (_, _, _) => broken),
+  );
+  if (asset == null) return _capsule(broken, selected);
+  if (kind == NavGlyphKind.home) {
+    // The active art is the whole pill with its icon; idle Home is the glyph.
+    return selected ? art(asset, 52, 33) : _capsule(broken, false);
+  }
+  return _capsule(art(asset, 26, 26), selected);
+}
+
+Widget _capsule(Widget child, bool selected) => Container(
+  width: 50,
+  height: 30,
+  alignment: Alignment.center,
+  decoration: selected
+      ? BoxDecoration(
+          borderRadius: BorderRadius.circular(DeepFocusVisuals.pillRadius),
+          color: DeepFocusVisuals.aquaGlow.withValues(alpha: 0.22),
+        )
+      : null,
+  child: child,
+);
 
 /// Marks pages hosted inside the shell, whose body runs under the floating
 /// navigation bar. Floating buttons there must sit above the bar.

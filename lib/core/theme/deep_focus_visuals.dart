@@ -14,10 +14,20 @@ abstract final class DeepFocusAssets {
   static const String appLeafMark = 'assets/images/ui/app_logo_mark.webp';
   static const String focusFullscreenBg = 'assets/images/ui/focus_fullscreen_bg.webp';
 
-  static const String quickTask = 'assets/images/actions/action_new_task.webp';
-  static const String quickNote = 'assets/images/actions/action_new_note.webp';
-  static const String quickEvent = 'assets/images/actions/action_new_event.webp';
-  static const String quickGoal = 'assets/images/actions/action_new_goal.webp';
+  static const String quickTask = 'assets/images/home_cards/tasks.png';
+  static const String quickNote = 'assets/images/home_cards/notes.png';
+  static const String quickEvent = 'assets/images/home_cards/calendar.png';
+  static const String quickGoal = 'assets/images/home_cards/goals.png';
+  static const String homeHeaderMountains = 'assets/images/home_header/header_mountains.png';
+  static const String navHomeActive = 'assets/images/home_nav/nav_home_active.png';
+  static const String navSpaces = 'assets/images/home_nav/nav_spaces.png';
+  static const String navFocus = 'assets/images/home_nav/nav_focus.png';
+  static const String navFlashcards = 'assets/images/home_nav/nav_flashcards.png';
+  static const String bannerCalendar = 'assets/images/home_banners/calendar.png';
+  static const String bannerGoals = 'assets/images/home_banners/goals.png';
+  static const String bannerNotes = 'assets/images/home_banners/notes.png';
+  static const String bannerHabits = 'assets/images/home_banners/habits.png';
+  static const String bannerSounds = 'assets/images/home_banners/sounds.png';
   static const String quickFocus = 'assets/images/actions/action_focus.webp';
   static const String startMyDay = 'assets/images/actions/action_start_day.webp';
 

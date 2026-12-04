@@ -13,12 +13,7 @@ class _QuickActions extends ConsumerWidget {
             button: true,
             label: label,
             excludeSemantics: true,
-            child: LuminousGlassCard(
-              key: Key(key),
-              padding: EdgeInsets.zero,
-              onTap: onTap,
-              child: _ActionArt(asset: asset, label: label),
-            ),
+            child: _ActionArt(key: Key(key), asset: asset, label: label, onTap: onTap),
           ),
         );
     Future<void> go(String route) async {
@@ -72,68 +67,44 @@ class _QuickActions extends ConsumerWidget {
   }
 }
 
-/// 720x560 illustration filling the card edge to edge (nothing is cropped:
-/// the art is authored at exactly this ratio) with the label on a bright
-/// frosted strip so it stays readable over any part of the picture. Uses
-/// directional alignment only, so RTL and LTR both stay centred.
+/// 720x468 art that already carries its own frame and glow, so it is drawn
+/// without a second card border. The label sits below it, centred.
 class _ActionArt extends StatelessWidget {
-  const _ActionArt({required this.asset, required this.label});
+  const _ActionArt({super.key, required this.asset, required this.label, required this.onTap});
 
   final String asset;
   final String label;
+  final Future<void> Function() onTap;
 
   @override
   Widget build(BuildContext context) {
     final lux = context.lux;
-    return ClipRRect(
-      borderRadius: BorderRadius.circular(Radii.lg - 1),
-      child: AspectRatio(
-        aspectRatio: 720 / 560,
-        child: Stack(
-          fit: StackFit.expand,
-          children: [
-            Image.asset(
+    return InkWell(
+      borderRadius: BorderRadius.circular(Radii.lg),
+      onTap: onTap,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          AspectRatio(
+            aspectRatio: 720 / 468,
+            child: Image.asset(
               asset,
-              fit: BoxFit.cover,
+              fit: BoxFit.contain,
               excludeFromSemantics: true,
               errorBuilder: (_, _, _) => ColoredBox(color: lux.surface),
             ),
-            PositionedDirectional(
-              start: 0,
-              end: 0,
-              bottom: 0,
-              child: DecoratedBox(
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    begin: Alignment.topCenter,
-                    end: Alignment.bottomCenter,
-                    colors: [
-                      Colors.white.withValues(alpha: 0.0),
-                      Colors.white.withValues(alpha: 0.82),
-                      Colors.white.withValues(alpha: 0.92),
-                    ],
-                    stops: const [0.0, 0.35, 1.0],
-                  ),
-                ),
-                child: Padding(
-                  padding: const EdgeInsetsDirectional.fromSTEB(
-                    Space.xs,
-                    Space.sm,
-                    Space.xs,
-                    Space.xs,
-                  ),
-                  child: Text(
-                    label,
-                    textAlign: TextAlign.center,
-                    maxLines: 2,
-                    overflow: TextOverflow.ellipsis,
-                    style: context.text.titleSmall?.copyWith(height: 1.2, color: lux.ink),
-                  ),
-                ),
-              ),
+          ),
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: Space.xs),
+            child: Text(
+              label,
+              textAlign: TextAlign.center,
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+              style: context.text.titleSmall?.copyWith(height: 1.2, color: lux.ink),
             ),
-          ],
-        ),
+          ),
+        ],
       ),
     );
   }

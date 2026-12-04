@@ -116,10 +116,13 @@ class _EventEditorScreenState extends ConsumerState<EventEditorScreen> {
                   avatar: Icon(
                     EventStyle.kindIcon(k),
                     size: 18,
-                    // White on the dark selected pill, the kind colour otherwise.
-                    color: _kind == k ? Colors.white : EventStyle.kindColor(k),
+                    // White on the dark teal selected pill, the kind colour otherwise.
+                    color: _kind == k ? ChipInk.onSelected : EventStyle.kindColor(k),
                   ),
-                  label: Text(EventStyle.kindLabel(context, k)),
+                  label: Text(
+                    EventStyle.kindLabel(context, k),
+                    style: TextStyle(color: _kind == k ? ChipInk.onSelected : ChipInk.ink),
+                  ),
                   selected: _kind == k,
                   onSelected: (_) => setState(() => _kind = k),
                 ),
