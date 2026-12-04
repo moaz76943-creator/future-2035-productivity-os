@@ -49,7 +49,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get moduleAssistant => 'Көмекші';
 
   @override
-  String get moduleSettings => 'Параметрлер';
+  String get moduleSettings => 'Баптаулар';
 
   @override
   String get moduleTrash => 'Себет';
@@ -145,7 +145,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get actionComplete => 'Аяқтау';
 
   @override
-  String get actionDeleteForever => 'Біржола жою';
+  String get actionDeleteForever => 'Толығымен жою';
 
   @override
   String get actionEmptyTrash => 'Себетті босату';
@@ -175,7 +175,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get stateUnsaved => 'Сақталмаған өзгерістер';
 
   @override
-  String get errorGenericTitle => 'Бірдеңе дұрыс болмады';
+  String get errorGenericTitle => 'Бір нәрсе дұрыс болмады';
 
   @override
   String get errorGenericMessage => 'Деректеріңіз қауіпсіз. Қайталап көріңіз.';
@@ -196,7 +196,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get validationNameRequired => 'Атау енгізіңіз';
 
   @override
-  String get validationTooLong => 'Тым ұзын';
+  String get validationTooLong => 'Бұл тым ұзын';
 
   @override
   String get validationEndBeforeStart => 'Аяқталуы басталуынан кейін болуы керек';
@@ -276,7 +276,7 @@ class AppLocalizationsKk extends AppLocalizations {
       locale: localeName,
       other: 'Қайталауға $count карточка',
       one: 'Қайталауға 1 карточка',
-      zero: 'Қайталайтын карточка жоқ',
+      zero: 'Қайталауға карточка жоқ',
     );
     return '$_temp0';
   }
@@ -457,13 +457,13 @@ class AppLocalizationsKk extends AppLocalizations {
   String get focusOpenSettings => 'Параметрлерді ашу';
 
   @override
-  String get focusStopConfirmTitle => 'Бұл сеансты тоқтату керек пе?';
+  String get focusStopConfirmTitle => 'Сеансты тоқтату керек пе?';
 
   @override
   String get focusStopConfirmMessage => 'Осы уақытқа дейінгі фокус уақыты сақталады.';
 
   @override
-  String get focusDiscard => 'Қабылдамау';
+  String get focusDiscard => 'Бас тарту';
 
   @override
   String focusMinutesLabel(int minutes) {
@@ -601,7 +601,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get taskAddSubtask => 'Ішкі тапсырма қосу';
 
   @override
-  String get taskDependencies => 'Бұғаттайтын';
+  String get taskDependencies => 'Бұғаттайтын тапсырмалар';
 
   @override
   String get taskAddDependency => 'Бұғаттайтын тапсырма қосу';
@@ -861,7 +861,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get calendarNext => 'Келесі';
 
   @override
-  String get calendarNoEvents => 'Ештеңе жоспарланбаған';
+  String get calendarNoEvents => 'Жоспарланған оқиғалар жоқ';
 
   @override
   String get calendarAllDay => 'Күні бойы';
@@ -950,7 +950,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get notesNoNotebook => 'Дәптерсіз';
 
   @override
-  String get notesEmptyTitle => 'Таза парақ';
+  String get notesEmptyTitle => 'Жаза бастаңыз';
 
   @override
   String get notesEmptyMessage => 'Идеяларды, кездесу жазбаларын және білімді жазып алыңыз.';
@@ -1039,7 +1039,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get deckDescription => 'Сипаттама';
 
   @override
-  String get deckDailyNew => 'Күніне жаңа карточкалар';
+  String get deckDailyNew => 'Күнделікті жаңа карточкалар';
 
   @override
   String get deckDailyReview => 'Күнделікті қайталау нысанасы';
@@ -1069,7 +1069,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get deckStudy => 'Оқу';
 
   @override
-  String get deckNothingDue => 'Қазір қайталайтын ештеңе жоқ. Кейін қайта келіңіз.';
+  String get deckNothingDue => 'Қазір қайталау керек ештеңе жоқ. Кейін қайта келіңіз.';
 
   @override
   String get deckEmptyCards => 'Оқуды бастау үшін карточкалар қосыңыз.';
@@ -1274,7 +1274,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get habitsTitle => 'Әдеттер';
 
   @override
-  String get habitsEmptyTitle => 'Күн сайын шағын қадамдар';
+  String get habitsEmptyTitle => 'Шағын қадамдар, күн сайын';
 
   @override
   String get habitsEmptyMessage => 'Әдет жасап, орындаған кезде белгілеңіз.';
@@ -1409,7 +1409,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get chartTimeByProject => 'Жоба бойынша уақыт';
 
   @override
-  String get chartProjectProgress => 'Жобалар прогресі';
+  String get chartProjectProgress => 'Жоба прогресі';
 
   @override
   String chartSemanticsTotal(String title, String total, String best) {
@@ -1423,7 +1423,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get analyticsUnassigned => 'Тағайындалмаған';
 
   @override
-  String get searchHint => 'Барлығынан іздеу…';
+  String get searchHint => 'Барлық мазмұнды іздеу…';
 
   @override
   String get searchRecent => 'Соңғы іздеулер';
@@ -1505,7 +1505,7 @@ class AppLocalizationsKk extends AppLocalizations {
       '«термин: анықтама» және сұрақ/жауап жолдарын карточкаларға айналдырады.';
 
   @override
-  String get assistantSummarize => 'Жазбаны қорыту';
+  String get assistantSummarize => 'Жазбаны қорытындылау';
 
   @override
   String get assistantSummarizeDesc =>
