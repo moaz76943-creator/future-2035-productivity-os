@@ -17,11 +17,11 @@ gh run view "$RUN_ID" --json databaseId,workflowName,headBranch,status,conclusio
   --jq '"Run ID: \(.databaseId)\nWorkflow: \(.workflowName)\nBranch: \(.headBranch)\nStatus: \(.status)/\(.conclusion)\nURL: \(.url)"'
 echo "--- ERROR LINES ---"
 ERR=$(gh run view "$RUN_ID" --log-failed 2>/dev/null \
-  | grep -E "error •|warning •|Error:|Exception:|FAILED|exit code|AssertionError|Null check operator|The following" \
-  | head -n 30 || true)
+  | grep -E -B 1 -A 4 "error •|warning •|info •|\[E\]|Some tests failed|Error:|Exception:|FAILED|exit code|AssertionError|Null check operator" \
+  | head -n 45 || true)
 if [ -n "$ERR" ]; then
   echo "$ERR"
 else
-  gh run view "$RUN_ID" --log-failed 2>/dev/null | tail -n 30
+  gh run view "$RUN_ID" --log-failed 2>/dev/null | tail -n 35
 fi
 echo "============================================="
