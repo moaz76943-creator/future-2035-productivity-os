@@ -35,7 +35,7 @@ class WeeklyRecapCard extends StatelessWidget {
                 Text(
                   [
                     l10n.reportActiveDays(recap.activeDays),
-                    if (top != null) top,
+                    ?top,
                   ].join(' · '),
                   style: context.text.bodyMedium?.copyWith(color: context.lux.ink2),
                 ),

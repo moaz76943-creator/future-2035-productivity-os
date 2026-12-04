@@ -15,6 +15,14 @@ if [ -f "tool/check_file_size.py" ]; then
   python3 tool/check_file_size.py
 fi
 
+if [ -f "tool/gen_ui_map.py" ]; then
+  python3 tool/gen_ui_map.py  # self-updating map: never blocks
+fi
+
+if [ -f "tool/check_parts.py" ]; then
+  python3 tool/check_parts.py
+fi
+
 if command -v flutter >/dev/null 2>&1; then
   flutter gen-l10n
 fi

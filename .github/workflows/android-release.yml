@@ -7,9 +7,15 @@ name: Android release (signed APK + AAB)
 #   FUTURE_UPLOAD_CERT_SHA256    expected SHA-256 fingerprint of the upload certificate (AA:BB:...)
 on:
   workflow_dispatch:
+    inputs:
+      force_tests:
+        description: "Run analyze + tests even if Android APK CI already passed on this commit"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: android-release
@@ -20,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -30,6 +36,23 @@ jobs:
           flutter-version: '3.50.0'
           channel: stable
           cache: true
+
+      # Pub packages and Gradle (wrapper, dependencies, build cache) survive between runs.
+      # Keys follow the lockfile, so a dependency change rebuilds the cache cleanly.
+      - name: Cache Pub packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.pub-cache
+          key: pub-${{ runner.os }}-${{ hashFiles('pubspec.lock') }}
+          restore-keys: pub-${{ runner.os }}-
+      - name: Cache Gradle
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ runner.os }}-${{ hashFiles('pubspec.lock', 'tool/bootstrap_android_wrapper.sh') }}
+          restore-keys: gradle-${{ runner.os }}-
 
       - name: Check signing secrets
         env:
@@ -56,17 +79,35 @@ jobs:
 
       - name: Resolve and generate
         run: |
-          flutter pub get
+          flutter pub get --enforce-lockfile
           python3 tool/third_party_licenses.py
           dart run build_runner build --delete-conflicting-outputs
           flutter gen-l10n
           python3 tool/gen_l10n_custom.py && python3 tool/check_custom_l10n.py
-          python3 tool/gen_l10n_custom.py
           bash tool/bootstrap_android_wrapper.sh
 
-      - name: Test before release
+      # Guardrails always run (seconds). The slow analyze + test pass is skipped only when
+      # Android APK CI already finished green on this exact commit; otherwise it runs.
+      - name: Guardrails
+        run: bash tool/check_all.sh
+
+      - name: Was this commit already verified by CI?
+        id: ci
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ inputs.force_tests }}
         run: |
-          bash tool/check_all.sh
+          ok=false
+          if [ "$FORCE" != "true" ]; then
+            n=$(gh api "repos/${{ github.repository }}/actions/workflows/android-apk-ci.yml/runs?head_sha=${{ github.sha }}&status=success&per_page=1" --jq '.total_count' || echo 0)
+            [ "${n:-0}" -gt 0 ] && ok=true
+          fi
+          echo "verified=$ok" >> "$GITHUB_OUTPUT"
+          echo "Android APK CI already green on this commit: $ok"
+
+      - name: Analyze and test before release
+        if: steps.ci.outputs.verified != 'true'
+        run: |
           flutter analyze
           flutter test --timeout=25m --exclude-tags=golden --dart-define=ENABLE_ADS=false
 

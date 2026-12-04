@@ -24,6 +24,7 @@ import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'analytics_screen/analytics_screen_state.dart';
 part 'analytics_screen/horizontal_bar.dart';
+part 'analytics_screen/analytics_cards.dart';
 
 /// Insights: measured and estimated productivity numbers derived from
 /// stored data only.

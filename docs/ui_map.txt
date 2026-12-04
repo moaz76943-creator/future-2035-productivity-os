@@ -1,323 +1,390 @@
-     88 lib/app/app.dart
-     82 lib/app/bootstrap/bootstrap.dart
-     19 lib/app/bootstrap/font_licenses.dart
-     61 lib/app/bootstrap/startup_error_app.dart
-    115 lib/app/home_widget_link.dart
-     97 lib/app/localization/app_format.dart
-    123 lib/app/localization/app_locales.dart
-     58 lib/app/localization/fallback_localizations.dart
-    159 lib/app/routing/app_router.dart
-     93 lib/app/routing/deep_links.dart
-     22 lib/app/routing/navigation.dart
-     41 lib/app/routing/routes.dart
-    140 lib/app/shell/app_shell.dart
-    115 lib/core/ads/bottom_banner_ad_widget.dart
-    373 lib/core/backup/backup_service.dart
-    185 lib/core/database/app_database.dart
-     67 lib/core/database/database_connection.dart
-     19 lib/core/database/tables.dart
-     95 lib/core/database/tables/goals.dart
-    336 lib/core/database/tables/projects.dart
-    290 lib/core/design_system/app_theme.dart
-    163 lib/core/design_system/app_theme/lux_colors.dart
-    306 lib/core/design_system/components/charts.dart
-    282 lib/core/design_system/components/indicators.dart
-    129 lib/core/design_system/components/landscape.dart
-    255 lib/core/design_system/components/states.dart
-    343 lib/core/design_system/components/surfaces.dart
-    133 lib/core/design_system/tokens.dart
-     74 lib/core/diagnostics/error_log.dart
-     81 lib/core/files/zip_reader.dart
-     87 lib/core/files/zip_writer.dart
-      6 lib/core/ids.dart
-     85 lib/core/platform/app_shortcuts.dart
-    112 lib/core/platform/distraction_guard.dart
-     54 lib/core/platform/focus_tools.dart
-     34 lib/core/platform/media_picker.dart
-    100 lib/core/platform/phone_care.dart
-     64 lib/core/platform/speech_input.dart
-     12 lib/core/providers/core_providers.dart
-    224 lib/core/recurrence/recurrence_rule.dart
-     44 lib/core/security/play_integrity_service.dart
-     79 lib/core/security/secret_store.dart
-     71 lib/core/speech/audio_recorder.dart
-     62 lib/core/speech/audio_service.dart
-    150 lib/core/speech/tts_service.dart
-    139 lib/core/text/text_normalizer.dart
-     79 lib/core/theme/deep_focus_visuals.dart
-     55 lib/core/time/clock.dart
-     42 lib/core/time/hijri.dart
-    125 lib/core/transfer/markdown_doc.dart
-    271 lib/core/transfer/office_writer.dart
-     90 lib/core/transfer/transfer_model.dart
-    230 lib/core/transfer/transfer_reader.dart
-    157 lib/core/transfer/transfer_schema.dart
-    155 lib/core/transfer/transfer_service.dart
-     86 lib/core/widgets/deep_focus_glass.dart
-     15 lib/features/analytics/application/analytics_providers.dart
-    289 lib/features/analytics/data/analytics_service.dart
-     31 lib/features/analytics/presentation/analytics_screen.dart
-    356 lib/features/analytics/presentation/analytics_screen/analytics_screen_state.dart
-    111 lib/features/analytics/presentation/analytics_screen/horizontal_bar.dart
-    122 lib/features/assistant/application/assistant_providers.dart
-    178 lib/features/assistant/data/remote_assistant.dart
-    199 lib/features/assistant/domain/day_planner.dart
-    205 lib/features/assistant/domain/note_extractors.dart
-    101 lib/features/assistant/domain/workload.dart
-    190 lib/features/assistant/presentation/assistant_screen.dart
-    113 lib/features/assistant/presentation/assistant_tools.dart
-    273 lib/features/assistant/presentation/assistant_tools/make_cards_sheet.dart
-    343 lib/features/assistant/presentation/assistant_tools/plan_day_sheet.dart
-     89 lib/features/assistant/presentation/assistant_tools/summarize_sheet_state.dart
-    177 lib/features/assistant/presentation/provider_settings_sheet.dart
-     58 lib/features/backup/application/auto_backup_providers.dart
-     92 lib/features/backup/application/backup_ui.dart
-    157 lib/features/backup/data/auto_backup.dart
-    120 lib/features/backup/presentation/auto_backup_sheet.dart
-    220 lib/features/backup/presentation/backup_dialogs.dart
-    110 lib/features/backup/presentation/backup_flows.dart
-    219 lib/features/calendar/application/calendar_layout.dart
-     60 lib/features/calendar/application/calendar_providers.dart
-    172 lib/features/calendar/data/events_repository.dart
-     41 lib/features/calendar/presentation/calendar_screen.dart
-    384 lib/features/calendar/presentation/calendar_screen/calendar_screen_state.dart
-    300 lib/features/calendar/presentation/day_agenda.dart
-     52 lib/features/calendar/presentation/event_editor_screen.dart
-    221 lib/features/calendar/presentation/event_editor_screen/event_actions.dart
-    200 lib/features/calendar/presentation/event_editor_screen/event_editor_screen_state.dart
-    112 lib/features/calendar/presentation/event_editor_screen/event_views.dart
-     78 lib/features/calendar/presentation/event_style.dart
-    208 lib/features/calendar/presentation/month_view.dart
-     55 lib/features/calendar/presentation/time_grid.dart
-    269 lib/features/calendar/presentation/time_grid/day_column_state.dart
-    321 lib/features/calendar/presentation/time_grid/time_grid_state.dart
-     63 lib/features/care/data/storage_service.dart
-     13 lib/features/care/domain/battery_brand.dart
-     94 lib/features/care/presentation/battery_sheet.dart
-    135 lib/features/care/presentation/storage_sheet.dart
-     90 lib/features/care/presentation/whats_new_sheet.dart
-    116 lib/features/dashboard/application/dashboard_providers.dart
-    102 lib/features/dashboard/presentation/dashboard_screen.dart
-    306 lib/features/dashboard/presentation/dashboard_screen/goal_line.dart
-    315 lib/features/dashboard/presentation/dashboard_screen/header.dart
-     67 lib/features/dashboard/presentation/dashboard_screen/quick_actions.dart
-    120 lib/features/dashboard/presentation/dashboard_screen/stats.dart
-     69 lib/features/dashboard/presentation/quick_add_sheet.dart
-    174 lib/features/dashboard/presentation/start_my_day.dart
-     39 lib/features/flashcards/application/deck_order.dart
-    100 lib/features/flashcards/application/deck_view_prefs.dart
-     52 lib/features/flashcards/application/flashcards_providers.dart
-     14 lib/features/flashcards/application/language_names.dart
-    174 lib/features/flashcards/application/listen_controller.dart
-    120 lib/features/flashcards/data/card_file_import.dart
-     39 lib/features/flashcards/data/cards_transfer.dart
-    197 lib/features/flashcards/data/flashcards_repository.dart
-     95 lib/features/flashcards/data/flashcards_repository/activity.dart
-     94 lib/features/flashcards/data/flashcards_repository/bulk.dart
-     90 lib/features/flashcards/data/flashcards_repository/deck_stats.dart
-    120 lib/features/flashcards/data/flashcards_repository/insights.dart
-     60 lib/features/flashcards/data/flashcards_repository/media.dart
-    186 lib/features/flashcards/data/flashcards_repository/study.dart
-    148 lib/features/flashcards/data/flashcards_repository/transfer.dart
-     85 lib/features/flashcards/data/word_packs.dart
-     47 lib/features/flashcards/domain/card_extras.dart
-     30 lib/features/flashcards/domain/card_field_labels.dart
-    246 lib/features/flashcards/domain/card_import.dart
-    245 lib/features/flashcards/domain/card_layout.dart
-     35 lib/features/flashcards/domain/exam_plan.dart
-     40 lib/features/flashcards/domain/speech_language.dart
-    287 lib/features/flashcards/domain/srs_scheduler.dart
-    252 lib/features/flashcards/domain/starter_decks.dart
-    129 lib/features/flashcards/domain/study.dart
-     20 lib/features/flashcards/domain/study_habit.dart
-     51 lib/features/flashcards/domain/study_streak.dart
-    168 lib/features/flashcards/domain/world_languages.dart
-    316 lib/features/flashcards/presentation/card_search_screen.dart
-     72 lib/features/flashcards/presentation/deck_screen.dart
-    294 lib/features/flashcards/presentation/deck_screen/deck_actions.dart
-    373 lib/features/flashcards/presentation/deck_screen/deck_cards.dart
-    248 lib/features/flashcards/presentation/deck_screen/deck_header.dart
-    152 lib/features/flashcards/presentation/deck_screen/deck_menu.dart
-     68 lib/features/flashcards/presentation/deck_screen/deck_reorder.dart
-     94 lib/features/flashcards/presentation/deck_screen/deck_screen_state.dart
-    245 lib/features/flashcards/presentation/deck_screen/import_dialog_state.dart
-    200 lib/features/flashcards/presentation/deck_stats_screen.dart
-    170 lib/features/flashcards/presentation/deck_tile_actions.dart
-    397 lib/features/flashcards/presentation/decks_screen.dart
-     96 lib/features/flashcards/presentation/review_screen.dart
-    359 lib/features/flashcards/presentation/review_screen/flip_card.dart
-     67 lib/features/flashcards/presentation/review_screen/rating_button.dart
-    308 lib/features/flashcards/presentation/review_screen/review_actions.dart
-    133 lib/features/flashcards/presentation/review_screen/review_screen_state.dart
-    352 lib/features/flashcards/presentation/review_screen/review_views.dart
-     87 lib/features/flashcards/presentation/study_sheets.dart
-    276 lib/features/flashcards/presentation/study_sheets/layout_sheet_state.dart
-    291 lib/features/flashcards/presentation/study_sheets/speech_sheet.dart
-    177 lib/features/flashcards/presentation/study_sheets/study_sheet.dart
-     39 lib/features/flashcards/presentation/widgets/card_form_sheet.dart
-    297 lib/features/flashcards/presentation/widgets/card_form_sheet/card_form_sheet_state.dart
-    131 lib/features/flashcards/presentation/widgets/card_form_sheet/media.dart
-     10 lib/features/flashcards/presentation/widgets/card_form_sheet/show_card_form.dart
-    197 lib/features/flashcards/presentation/widgets/card_table.dart
-    190 lib/features/flashcards/presentation/widgets/deck_form_sheet.dart
-    104 lib/features/flashcards/presentation/widgets/exam_line.dart
-    189 lib/features/flashcards/presentation/widgets/language_picker.dart
-     92 lib/features/flashcards/presentation/widgets/listen_bar.dart
-    124 lib/features/flashcards/presentation/widgets/record_sheet.dart
-    129 lib/features/flashcards/presentation/widgets/starter_sheet.dart
-    222 lib/features/flashcards/presentation/widgets/study_summary.dart
-    182 lib/features/flashcards/presentation/widgets/word_packs_sheet.dart
-     11 lib/features/focus/application/end_tone_labels.dart
-    365 lib/features/focus/application/focus_controller.dart
-    101 lib/features/focus/application/focus_controller/chain.dart
-     47 lib/features/focus/application/focus_controller/focus_controller_state.dart
-     37 lib/features/focus/application/focus_dnd_link.dart
-     78 lib/features/focus/application/focus_draft.dart
-     79 lib/features/focus/application/focus_prefs.dart
-     18 lib/features/focus/application/focus_providers.dart
-     66 lib/features/focus/data/dnd_platform.dart
-    128 lib/features/focus/data/focus_repository.dart
-     20 lib/features/focus/domain/end_tone.dart
-    160 lib/features/focus/domain/focus_engine.dart
-    168 lib/features/focus/domain/focus_timer_state.dart
-     74 lib/features/focus/presentation/focus_screen.dart
-    384 lib/features/focus/presentation/focus_screen/countdown_choices.dart
-    387 lib/features/focus/presentation/focus_screen/focus_screen_state.dart
-    160 lib/features/focus/presentation/focus_screen/target_rings.dart
-    337 lib/features/focus/presentation/focus_time_sheet.dart
-    268 lib/features/focus/presentation/immersive_focus_screen.dart
-    357 lib/features/focus/presentation/session_plan.dart
-     62 lib/features/goals/application/goals_providers.dart
-    232 lib/features/goals/data/goals_repository.dart
-    124 lib/features/goals/presentation/goal_detail_screen.dart
-    299 lib/features/goals/presentation/goal_detail_screen/progress_hero.dart
-    239 lib/features/goals/presentation/goals_screen.dart
-    359 lib/features/goals/presentation/widgets/goal_editor_sheet.dart
-     58 lib/features/goals/presentation/widgets/goal_visuals.dart
-     89 lib/features/guard/application/guard_controller.dart
-     99 lib/features/guard/domain/guard_config.dart
-    108 lib/features/guard/presentation/guard_apps_sheet.dart
-    306 lib/features/guard/presentation/guard_screen.dart
-    169 lib/features/habits/application/habit_stats.dart
-     37 lib/features/habits/application/habits_providers.dart
-    310 lib/features/habits/data/habits_repository.dart
-    129 lib/features/habits/presentation/habit_detail_screen.dart
-     76 lib/features/habits/presentation/habit_detail_screen/day_cell.dart
-    284 lib/features/habits/presentation/habit_detail_screen/habit_body.dart
-    258 lib/features/habits/presentation/habits_screen.dart
-     94 lib/features/habits/presentation/widgets/habit_actions.dart
-    305 lib/features/habits/presentation/widgets/habit_editor_sheet.dart
-    132 lib/features/habits/presentation/widgets/habit_visuals.dart
-    203 lib/features/help/domain/feature_guide.dart
-     76 lib/features/help/presentation/help_screen.dart
-    136 lib/features/help/presentation/tour_sheet.dart
-    349 lib/features/notes/application/note_text.dart
-     42 lib/features/notes/application/notes_providers.dart
-     96 lib/features/notes/data/note_images.dart
-    218 lib/features/notes/data/notes_repository.dart
-    101 lib/features/notes/data/notes_transfer.dart
-    273 lib/features/notes/presentation/markdown_preview.dart
-     30 lib/features/notes/presentation/new_note_screen.dart
-    283 lib/features/notes/presentation/note_actions.dart
-    206 lib/features/notes/presentation/note_editing_controller.dart
-     50 lib/features/notes/presentation/note_editor_screen.dart
-    336 lib/features/notes/presentation/note_editor_screen/directional_field.dart
-    101 lib/features/notes/presentation/note_editor_screen/note_editor_actions.dart
-    367 lib/features/notes/presentation/note_editor_screen/note_editor_screen_state.dart
-     74 lib/features/notes/presentation/note_image_view.dart
-     79 lib/features/notes/presentation/note_templates.dart
-     58 lib/features/notes/presentation/notes_screen.dart
-    127 lib/features/notes/presentation/notes_screen/note_card.dart
-     78 lib/features/notes/presentation/notes_screen/note_drag.dart
-    277 lib/features/notes/presentation/notes_screen/notes_screen_state.dart
-     69 lib/features/notes/presentation/notes_transfer_sheet.dart
-     30 lib/features/notifications/application/notification_providers.dart
-    212 lib/features/notifications/application/reminder_sync.dart
-    301 lib/features/notifications/data/notification_service.dart
-     76 lib/features/notifications/data/reminder_sources.dart
-     37 lib/features/notifications/domain/notification_ids.dart
-    326 lib/features/notifications/domain/notification_plan.dart
-    307 lib/features/onboarding/presentation/onboarding_screen.dart
-     74 lib/features/prayer/application/prayer_providers.dart
-    142 lib/features/prayer/domain/prayer_calc.dart
-    168 lib/features/prayer/domain/prayer_cities.dart
-     47 lib/features/prayer/presentation/next_prayer_chip.dart
-     27 lib/features/prayer/presentation/prayer_labels.dart
-    216 lib/features/prayer/presentation/prayer_sheet.dart
-     30 lib/features/projects/application/projects_providers.dart
-     95 lib/features/projects/data/milestones_repository.dart
-    125 lib/features/projects/data/projects_repository.dart
-    230 lib/features/projects/presentation/milestones_section.dart
-    294 lib/features/projects/presentation/project_detail_screen.dart
-    167 lib/features/projects/presentation/project_editor_sheet.dart
-     19 lib/features/projects/presentation/project_visuals.dart
-    176 lib/features/projects/presentation/projects_screen.dart
-    111 lib/features/reports/data/monthly_report.dart
-    188 lib/features/reports/presentation/monthly_report_sheet.dart
-     22 lib/features/search/application/search_providers.dart
-    215 lib/features/search/data/search_service.dart
-     76 lib/features/search/domain/highlight.dart
-    393 lib/features/search/presentation/search_screen.dart
-     67 lib/features/settings/application/custom_words_provider.dart
-     38 lib/features/settings/application/settings_providers.dart
-     30 lib/features/settings/data/settings_repository.dart
-    363 lib/features/settings/data/settings_repository/app_settings.dart
-     62 lib/features/settings/data/settings_repository/focus_preset.dart
-     62 lib/features/settings/data/settings_repository/prayer_settings.dart
-     92 lib/features/settings/presentation/appearance_extras.dart
-    193 lib/features/settings/presentation/custom_words/custom_words_screen.dart
-     62 lib/features/settings/presentation/dnd_tile.dart
-     94 lib/features/settings/presentation/end_tone_sheet.dart
-     86 lib/features/settings/presentation/error_log_sheet.dart
-     66 lib/features/settings/presentation/language_chips.dart
-    128 lib/features/settings/presentation/language_options.dart
-    390 lib/features/settings/presentation/settings_screen.dart
-     38 lib/features/settings/presentation/settings_screen/care_section.dart
-    337 lib/features/settings/presentation/settings_screen/section.dart
-     46 lib/features/settings/presentation/smart_review_time.dart
-     53 lib/features/sounds/application/focus_sounds_link.dart
-     62 lib/features/sounds/application/sound_presets.dart
-    173 lib/features/sounds/application/sounds_controller.dart
-    173 lib/features/sounds/data/soundscape_platform.dart
-    124 lib/features/sounds/domain/nature_sound.dart
-     41 lib/features/sounds/domain/sound_preset.dart
-     75 lib/features/sounds/presentation/sounds_screen.dart
-     71 lib/features/sounds/presentation/widgets/music_card.dart
-    184 lib/features/sounds/presentation/widgets/player_bar.dart
-    115 lib/features/sounds/presentation/widgets/presets_row.dart
-    147 lib/features/sounds/presentation/widgets/sound_art.dart
-    312 lib/features/sounds/presentation/widgets/sound_art_scenes.dart
-    138 lib/features/sounds/presentation/widgets/sound_tile.dart
-    220 lib/features/spaces/presentation/spaces_screen.dart
-     61 lib/features/tasks/application/tasks_providers.dart
-    317 lib/features/tasks/data/tasks_repository.dart
-    137 lib/features/tasks/data/tasks_repository/relations.dart
-     96 lib/features/tasks/data/tasks_repository/task_status.dart
-    101 lib/features/tasks/data/tasks_transfer.dart
-     47 lib/features/tasks/presentation/task_editor_screen.dart
-     88 lib/features/tasks/presentation/task_editor_screen/linked_notes.dart
-    369 lib/features/tasks/presentation/task_editor_screen/section.dart
-    222 lib/features/tasks/presentation/task_editor_screen/task_editor_actions.dart
-    273 lib/features/tasks/presentation/task_editor_screen/task_editor_screen_state.dart
-    129 lib/features/tasks/presentation/tasks_screen.dart
-    132 lib/features/tasks/presentation/tasks_screen/filter_sheet.dart
-    335 lib/features/tasks/presentation/tasks_screen/tab_controller.dart
-     46 lib/features/tasks/presentation/tasks_transfer_sheet.dart
-    252 lib/features/tasks/presentation/widgets/task_tile.dart
-     31 lib/features/tasks/presentation/widgets/task_visuals.dart
-     51 lib/features/trash/application/trash_providers.dart
-    209 lib/features/trash/presentation/trash_screen.dart
-     36 lib/l10n/custom/custom_words.dart
-      3 lib/main.dart
-     63 lib/shared/widgets/async_value_view.dart
-    108 lib/shared/widgets/dialogs.dart
-     56 lib/shared/widgets/mic_button.dart
-     84 lib/shared/widgets/module_scaffold.dart
-     92 lib/shared/widgets/pickers.dart
-    242 lib/shared/widgets/recurrence_picker.dart
-     95 lib/shared/widgets/task_picker.dart
-    172 lib/shared/widgets/transfer_sheet.dart
-  47342 total
-
-Flashcard games: lib/features/flashcards/presentation/card_game_screen.dart (+ card_game_screen/ parts: match_board, drill_board, game_tile, game_speaker, game_summary); rules lib/features/flashcards/domain/card_game.dart; entry: deck side panel (deck_screen/deck_menu.dart); route Routes.cardGame
-Rate/share card (after a finished focus session or study round): lib/features/engagement/ (domain/engagement_policy.dart rules, data/engagement_repository.dart, presentation/engagement_card.dart, engagement_share.dart); store bridge lib/core/platform/store_launcher.dart + StoreBridge.kt
+    88 lib/app/app.dart  [FutureOsApp]
+    91 lib/app/bootstrap/bootstrap.dart
+    19 lib/app/bootstrap/font_licenses.dart
+    61 lib/app/bootstrap/startup_error_app.dart  [StartupFailure,StartupErrorApp]
+   115 lib/app/home_widget_link.dart  [HomeWidgetData,HomeWidgetPlatform,ChannelHomeWidget]
+    97 lib/app/localization/app_format.dart  [AppFormat,L10nX]
+   123 lib/app/localization/app_locales.dart  [SupportedLanguage,AppLocales]
+    58 lib/app/localization/fallback_localizations.dart  [FallbackLocalizationsDelegate,FallbackWidgetsLocalizationsDelegate,_RtlWidgetsLocalizations]
+   167 lib/app/routing/app_router.dart
+    92 lib/app/routing/deep_links.dart
+    22 lib/app/routing/navigation.dart
+    43 lib/app/routing/routes.dart  [Routes]
+   168 lib/app/shell/app_shell.dart  [AppShell,ShellScope,NavClearFab]
+    83 lib/app/shell/nav_icons.dart  [NavGlyphKind,NavGlyph,_NavGlyphPainter]
+   137 lib/core/ads/bottom_banner_ad_widget.dart  [BottomBannerAdWidget,_BottomBannerAdWidgetState]
+   373 lib/core/backup/backup_service.dart  [BackupService,BackupError,BackupException]
+   185 lib/core/database/app_database.dart  [AppDatabase]
+    67 lib/core/database/database_connection.dart  [CipherUnavailableException]
+    95 lib/core/database/tables/goals.dart  [Goals,GoalEntries,GoalTasks]
+   336 lib/core/database/tables/projects.dart  [Projects,Milestones,Tasks]
+    19 lib/core/database/tables.dart  [Timestamps]
+   163 lib/core/design_system/app_theme/lux_colors.dart  [LuxColors,LuxThemeX,AppFonts]
+   302 lib/core/design_system/app_theme.dart  [AppTheme]
+    82 lib/core/design_system/components/app_sheet.dart  [SheetBottomGuard]
+   306 lib/core/design_system/components/charts.dart  [ChartPoint,GlowBarChart,_BarPainter]
+   282 lib/core/design_system/components/indicators.dart  [GlowRing,_RingPainter,GlowBar]
+   129 lib/core/design_system/components/landscape.dart  [LandscapeMood,LandscapePainter]
+    79 lib/core/design_system/components/luminous_choice_chip.dart  [ChipInk,LuminousChoiceChip]
+   130 lib/core/design_system/components/luminous_glass_card.dart  [LuminousGlassCard]
+   265 lib/core/design_system/components/states.dart  [SectionHeader,EmptyState,_OrbitPainter]
+   350 lib/core/design_system/components/surfaces.dart  [MotionScope,MotionX,AuroraBackground]
+   131 lib/core/design_system/tokens.dart  [Palette,ModuleHue,Space]
+    74 lib/core/diagnostics/error_log.dart  [ErrorLog]
+    81 lib/core/files/zip_reader.dart  [ZipReader,_Entry]
+    87 lib/core/files/zip_writer.dart  [ZipWriter]
+     6 lib/core/ids.dart
+    85 lib/core/platform/app_shortcuts.dart  [AppShortcut,AppShortcutsPlatform,ChannelAppShortcuts]
+    54 lib/core/platform/focus_tools.dart  [ChannelFocusTools,MemoryFocusTools]
+    60 lib/core/platform/incoming_file.dart  [IncomingFilePlatform,ChannelIncomingFile,MemoryIncomingFile]
+    34 lib/core/platform/media_picker.dart  [PickedMedia,PlatformMediaPicker]
+   100 lib/core/platform/phone_care.dart  [PhoneInfo,PhoneCare,ChannelPhoneCare]
+    64 lib/core/platform/speech_input.dart  [SpeechResult,SpeechText,SpeechCancelled]
+    19 lib/core/platform/store_launcher.dart  [StoreLauncher]
+    12 lib/core/providers/core_providers.dart
+   224 lib/core/recurrence/recurrence_rule.dart  [Frequency,RecurrenceRule]
+    44 lib/core/security/play_integrity_service.dart  [PlayIntegrityService]
+    79 lib/core/security/secret_store.dart  [SecretStore,PlatformSecretStore,MemorySecretStore]
+    71 lib/core/speech/audio_recorder.dart  [RecordStart,PlatformAudioRecorder]
+    62 lib/core/speech/audio_service.dart  [PlatformAudioClipPlayer]
+   150 lib/core/speech/tts_service.dart  [TtsResult,TtsVoice,PlatformTtsService]
+   139 lib/core/text/text_normalizer.dart  [TextNormalizer]
+   134 lib/core/theme/deep_focus_visuals.dart  [DeepFocusAssets,DeepFocusVisuals]
+    55 lib/core/time/clock.dart  [Clock,SystemClock,FixedClock]
+    42 lib/core/time/hijri.dart  [HijriDay]
+   125 lib/core/transfer/markdown_doc.dart  [MarkdownDoc,PlainDoc]
+   271 lib/core/transfer/office_writer.dart  [OfficeWriter]
+    90 lib/core/transfer/transfer_model.dart  [TransferFormat,TransferColumn,TransferTable]
+   230 lib/core/transfer/transfer_reader.dart  [PickedKind,TransferReader]
+   157 lib/core/transfer/transfer_schema.dart  [TransferField,TransferSchema,TransferValues]
+   155 lib/core/transfer/transfer_service.dart  [PdfRenderer,ChannelPdfRenderer,MemoryPdfRenderer]
+   126 lib/core/widgets/deep_focus_glass.dart  [DeepFocusMeshScaffold,DeepFocusGlassCard,DeepFocusAssetIcon]
+    15 lib/features/analytics/application/analytics_providers.dart
+   289 lib/features/analytics/data/analytics_service.dart  [AnalyticsRange,DayValue,ProjectSlice]
+    33 lib/features/analytics/domain/weekly_recap.dart  [WeeklyRecap]
+   189 lib/features/analytics/presentation/analytics_screen/analytics_cards.dart  [_TwoColumn,_EstimatedCard,_DayChartCard]
+   195 lib/features/analytics/presentation/analytics_screen/analytics_screen_state.dart  [_AnalyticsScreenState,_Body]
+   115 lib/features/analytics/presentation/analytics_screen/horizontal_bar.dart  [_HorizontalBar,_ProjectProgressCard]
+    36 lib/features/analytics/presentation/analytics_screen.dart  [AnalyticsScreen]
+    60 lib/features/analytics/presentation/weekly_recap_card.dart  [WeeklyRecapCard]
+   122 lib/features/assistant/application/assistant_providers.dart  [TodayPlan]
+   178 lib/features/assistant/data/remote_assistant.dart  [AssistantNotConfigured,AssistantConsentDeclined,AssistantUnavailable]
+   199 lib/features/assistant/domain/day_planner.dart  [PlanTask,TimeSpan,PlannedBlock]
+   205 lib/features/assistant/domain/note_extractors.dart  [TaskExtractor,CardDraft,CardExtractor]
+   101 lib/features/assistant/domain/workload.dart  [WorkloadDay,WorkloadOverview,WorkloadCalculator]
+   193 lib/features/assistant/presentation/assistant_screen.dart  [AssistantScreen,_ToolCard]
+   273 lib/features/assistant/presentation/assistant_tools/make_cards_sheet.dart  [MakeCardsSheet,_MakeCardsSheetState,WorkloadSheet]
+   345 lib/features/assistant/presentation/assistant_tools/plan_day_sheet.dart  [PlanDaySheet,_PlanDaySheetState,_Row]
+    92 lib/features/assistant/presentation/assistant_tools/summarize_sheet_state.dart  [_SummarizeSheetState]
+   113 lib/features/assistant/presentation/assistant_tools.dart  [ToolSheetFrame]
+   177 lib/features/assistant/presentation/provider_settings_sheet.dart  [ProviderSettingsSheet,_ProviderSettingsSheetState]
+    58 lib/features/backup/application/auto_backup_providers.dart
+    92 lib/features/backup/application/backup_ui.dart  [BackupSaveResult,BackupFiles,PlatformBackupFiles]
+   157 lib/features/backup/data/auto_backup.dart  [AutoBackupFile,AutoBackup,AutoBackupCheckResult]
+   119 lib/features/backup/presentation/auto_backup_sheet.dart  [_AutoBackupSheet,_AutoBackupSheetState]
+   220 lib/features/backup/presentation/backup_dialogs.dart  [_PasswordDialog,_PasswordDialogState,_EraseDialog]
+   110 lib/features/backup/presentation/backup_flows.dart
+   219 lib/features/calendar/application/calendar_layout.dart  [CalendarView,DateRange,CalendarMath]
+    60 lib/features/calendar/application/calendar_providers.dart
+    62 lib/features/calendar/application/hijri_month.dart  [HijriMonth]
+   172 lib/features/calendar/data/events_repository.dart  [EventKind,EventDraft,EventOccurrence]
+   227 lib/features/calendar/presentation/calendar_screen/calendar_body.dart  [_CalendarBodies]
+   219 lib/features/calendar/presentation/calendar_screen/calendar_screen_state.dart  [_CalendarPageState]
+    55 lib/features/calendar/presentation/calendar_screen.dart  [CalendarScreen,_CalendarPage]
+   305 lib/features/calendar/presentation/day_agenda.dart  [ConflictBanner,DayAgenda,EventRowTile]
+   221 lib/features/calendar/presentation/event_editor_screen/event_actions.dart  [_EventEditorActions]
+   210 lib/features/calendar/presentation/event_editor_screen/event_editor_screen_state.dart  [_EventEditorScreenState]
+   114 lib/features/calendar/presentation/event_editor_screen/event_views.dart  [_EventEditorViews]
+    52 lib/features/calendar/presentation/event_editor_screen.dart  [EventEditorScreen]
+    78 lib/features/calendar/presentation/event_style.dart  [EventStyle,TimeBlockHatch]
+   225 lib/features/calendar/presentation/month_view.dart  [MonthGrid,_DayCell]
+   269 lib/features/calendar/presentation/time_grid/day_column_state.dart  [_DayColumnState,EventBlock]
+   323 lib/features/calendar/presentation/time_grid/time_grid_state.dart  [_TimeGridState,_DayHeader,_AllDayChip]
+    55 lib/features/calendar/presentation/time_grid.dart  [TimeGrid]
+   147 lib/features/calendar/presentation/widgets/calendar_glass.dart  [CalendarColors,GlossyTeal,FrostedPill]
+   172 lib/features/calendar/presentation/widgets/calendar_header.dart  [CalendarAssets,CalendarHeader,_IconBadge]
+   117 lib/features/calendar/presentation/widgets/calendar_nav_row.dart  [CalendarNavRow,_SwitchPill]
+   104 lib/features/calendar/presentation/widgets/calendar_view_switcher.dart  [CalendarViewSwitcher,_Tab]
+   209 lib/features/calendar/presentation/widgets/selected_day_card.dart  [SelectedDayCard,_DatePill,_EmptyDay]
+    63 lib/features/care/data/storage_service.dart  [StorageUsage,StorageService]
+    13 lib/features/care/domain/battery_brand.dart  [BatteryBrand]
+    93 lib/features/care/presentation/battery_sheet.dart  [_BatterySheet]
+   134 lib/features/care/presentation/storage_sheet.dart  [_StorageSheet,_StorageSheetState]
+    89 lib/features/care/presentation/whats_new_sheet.dart  [_Item,WhatsNewLauncher,_WhatsNewLauncherState]
+   116 lib/features/dashboard/application/dashboard_providers.dart  [DashboardInsight,InsightOverdue,InsightHabit]
+   311 lib/features/dashboard/presentation/dashboard_screen/goal_line.dart  [_GoalLine,_ReviewSection,_NotesSection]
+   293 lib/features/dashboard/presentation/dashboard_screen/header.dart  [_Header,_FocusSection,_TodaySection]
+   186 lib/features/dashboard/presentation/dashboard_screen/home_banners.dart  [_HomeBanners,_HomeBanner]
+   115 lib/features/dashboard/presentation/dashboard_screen/home_header.dart  [_MountainHeader]
+   111 lib/features/dashboard/presentation/dashboard_screen/quick_actions.dart  [_QuickActions,_ActionArt]
+    82 lib/features/dashboard/presentation/dashboard_screen/quick_focus_banner.dart  [_QuickFocusBanner]
+    20 lib/features/dashboard/presentation/dashboard_screen/stats.dart  [_HeroBackdrop]
+   107 lib/features/dashboard/presentation/dashboard_screen.dart  [DashboardScreen]
+    69 lib/features/dashboard/presentation/quick_add_sheet.dart  [QuickAddButton,_QuickAddSheet]
+   173 lib/features/dashboard/presentation/start_my_day.dart  [StartMyDayCard,_MyDaySheet]
+    23 lib/features/engagement/application/engagement_providers.dart
+    56 lib/features/engagement/data/engagement_repository.dart  [EngagementRepository]
+    48 lib/features/engagement/data/pride_repository.dart  [PrideRepository]
+    81 lib/features/engagement/domain/engagement_policy.dart  [EngagementState,EngagementPolicy]
+    60 lib/features/engagement/domain/milestones.dart  [MilestoneKind,Milestone,Milestones]
+   135 lib/features/engagement/presentation/engagement_card.dart  [EngagementCard,_EngagementCardState]
+    60 lib/features/engagement/presentation/engagement_share.dart
+    86 lib/features/engagement/presentation/milestone_card.dart  [MilestoneCard]
+    96 lib/features/engagement/presentation/pride_card_image.dart  [PrideCardImage]
+    39 lib/features/flashcards/application/deck_order.dart  [DeckOrderNotifier]
+   100 lib/features/flashcards/application/deck_view_prefs.dart  [DeckSort,DeckViewPrefs,DeckViewPrefsController]
+    52 lib/features/flashcards/application/flashcards_providers.dart
+    59 lib/features/flashcards/application/incoming_deck.dart
+    14 lib/features/flashcards/application/language_names.dart
+   174 lib/features/flashcards/application/listen_controller.dart  [ListenState,ListenController]
+    67 lib/features/flashcards/application/review_resume.dart  [ReviewResume,ReviewResumeStore]
+   120 lib/features/flashcards/data/card_file_import.dart  [CardFileError,CardFileException,CardFileImport]
+    39 lib/features/flashcards/data/cards_transfer.dart  [CardsTransfer]
+   100 lib/features/flashcards/data/flashcards_repository/activity.dart  [TodayActivity,FlashcardsActivity]
+    94 lib/features/flashcards/data/flashcards_repository/bulk.dart  [FlashcardsBulk]
+    90 lib/features/flashcards/data/flashcards_repository/deck_stats.dart  [DeckStats,DeckInsights,MediaTooLarge]
+    27 lib/features/flashcards/data/flashcards_repository/duplicates.dart  [FlashcardsDuplicateDetection]
+    84 lib/features/flashcards/data/flashcards_repository/games.dart  [FlashcardsGames]
+   120 lib/features/flashcards/data/flashcards_repository/insights.dart  [FlashcardsInsights]
+    96 lib/features/flashcards/data/flashcards_repository/media.dart  [FlashcardsMedia]
+   221 lib/features/flashcards/data/flashcards_repository/study.dart  [FlashcardsStudy]
+   148 lib/features/flashcards/data/flashcards_repository/transfer.dart  [FlashcardsTransfer]
+   199 lib/features/flashcards/data/flashcards_repository.dart  [FlashcardsRepository,PracticeFilter]
+    55 lib/features/flashcards/data/word_pack_media.dart  [WordPackMedia,GithubWordPackMedia]
+   295 lib/features/flashcards/data/word_packs.dart  [WordPack,GithubWordPacks]
+    47 lib/features/flashcards/domain/card_extras.dart  [CardField,CardExtras]
+    29 lib/features/flashcards/domain/card_field_labels.dart
+   168 lib/features/flashcards/domain/card_game.dart  [GameKind,GameLevel,GameRules]
+   235 lib/features/flashcards/domain/card_import.dart  [ImportedCard,ImportPreview,ParsedImport]
+   296 lib/features/flashcards/domain/card_layout.dart  [CardLayout]
+   215 lib/features/flashcards/domain/card_layout_fields.dart  [CardSide,CardFace,CustomField]
+   154 lib/features/flashcards/domain/card_layout_mutations.dart  [CardLayoutMutations]
+    81 lib/features/flashcards/domain/card_layout_templates.dart  [CardTemplate,SavedCardTemplate]
+    32 lib/features/flashcards/domain/card_levels.dart  [CardLevels]
+    41 lib/features/flashcards/domain/comeback_pacing.dart  [ComebackPacing]
+    25 lib/features/flashcards/domain/deck_file.dart  [DeckFileInfo]
+    35 lib/features/flashcards/domain/exam_plan.dart  [ExamPlan]
+    65 lib/features/flashcards/domain/sentence_rules.dart  [SentenceItem,SentenceRules]
+    17 lib/features/flashcards/domain/session_again_scheduler.dart  [SessionAgainScheduler]
+    40 lib/features/flashcards/domain/speech_language.dart
+   337 lib/features/flashcards/domain/srs_scheduler.dart  [CardState,ReviewRating,SrsCard]
+   252 lib/features/flashcards/domain/starter_decks.dart  [StarterDeck]
+   129 lib/features/flashcards/domain/study.dart  [StudyMode,StudyScope,StudyOrder]
+    20 lib/features/flashcards/domain/study_habit.dart
+    51 lib/features/flashcards/domain/study_streak.dart  [StudyStreak]
+   168 lib/features/flashcards/domain/world_languages.dart
+   207 lib/features/flashcards/presentation/card_game_screen/drill_board.dart  [_DrillBoard,_DrillBoardState]
+    42 lib/features/flashcards/presentation/card_game_screen/game_speaker.dart  [_GameSpeaker]
+   165 lib/features/flashcards/presentation/card_game_screen/game_summary.dart  [_GameSummary]
+    60 lib/features/flashcards/presentation/card_game_screen/game_tile.dart  [_TileState,_GameTile]
+   193 lib/features/flashcards/presentation/card_game_screen/match_board.dart  [_MatchBoard,_MatchBoardState]
+   145 lib/features/flashcards/presentation/card_game_screen/sentence_board.dart  [_SentenceBoard,_SentenceBoardState]
+   174 lib/features/flashcards/presentation/card_game_screen/type_board.dart  [_TypeBoard,_TypeBoardState]
+   299 lib/features/flashcards/presentation/card_game_screen.dart  [CardGameScreen,_Blocked,_GameResult]
+   319 lib/features/flashcards/presentation/card_search_screen.dart  [_State,CardSearchScreen,_CardSearchScreenState]
+    91 lib/features/flashcards/presentation/deck_games_stats.dart  [DeckGamesStats]
+   285 lib/features/flashcards/presentation/deck_screen/deck_actions.dart  [_DeckActions]
+   358 lib/features/flashcards/presentation/deck_screen/deck_cards.dart  [_DeckCards]
+   250 lib/features/flashcards/presentation/deck_screen/deck_header.dart  [_DeckHeader,_Metric,_CardTile]
+   191 lib/features/flashcards/presentation/deck_screen/deck_menu.dart  [_DeckMenuSheet]
+    68 lib/features/flashcards/presentation/deck_screen/deck_reorder.dart  [_DeckReorder]
+    94 lib/features/flashcards/presentation/deck_screen/deck_screen_state.dart  [_DeckScreenState]
+   244 lib/features/flashcards/presentation/deck_screen/import_dialog_state.dart  [_ImportDialogState]
+    78 lib/features/flashcards/presentation/deck_screen.dart  [_DeckMenu,_CardFilter,_CardAction]
+   204 lib/features/flashcards/presentation/deck_stats_screen.dart  [DeckStatsScreen,_Body]
+   178 lib/features/flashcards/presentation/deck_tile_actions.dart
+   183 lib/features/flashcards/presentation/decks_screen/deck_tiles.dart  [_DueBanner,_DeckTile,_DailyRoundCard]
+   226 lib/features/flashcards/presentation/decks_screen.dart  [DecksScreen]
+    38 lib/features/flashcards/presentation/game_meta.dart
+   110 lib/features/flashcards/presentation/game_share_card.dart  [GameShareCard]
+   367 lib/features/flashcards/presentation/review_screen/flip_card.dart  [_FlipCard,_RatingBar]
+    64 lib/features/flashcards/presentation/review_screen/memory_hint.dart  [_MemoryHint]
+    67 lib/features/flashcards/presentation/review_screen/rating_button.dart  [_RatingButton,FieldItem]
+   332 lib/features/flashcards/presentation/review_screen/review_actions.dart  [_ReviewActions]
+   192 lib/features/flashcards/presentation/review_screen/review_answer_views.dart  [_ReviewAnswerViews]
+    55 lib/features/flashcards/presentation/review_screen/review_resume.dart  [_ReviewResumeActions]
+   177 lib/features/flashcards/presentation/review_screen/review_screen_state.dart  [_ReviewScreenState]
+   193 lib/features/flashcards/presentation/review_screen/review_views.dart  [_ReviewViews]
+   106 lib/features/flashcards/presentation/review_screen.dart  [ReviewScreen]
+   276 lib/features/flashcards/presentation/study_sheets/layout_sheet_state.dart  [_LayoutSheetState]
+   291 lib/features/flashcards/presentation/study_sheets/speech_sheet.dart  [_SpeechSheet,_SpeechSheetState,_SliderRow]
+   177 lib/features/flashcards/presentation/study_sheets/study_sheet.dart  [_StudySheet,_LayoutSheet]
+    83 lib/features/flashcards/presentation/study_sheets.dart
+   297 lib/features/flashcards/presentation/widgets/card_form_sheet/card_form_sheet_state.dart  [_CardFormSheetState]
+   131 lib/features/flashcards/presentation/widgets/card_form_sheet/media.dart  [_CardFormMedia]
+    10 lib/features/flashcards/presentation/widgets/card_form_sheet/show_card_form.dart  [_CardFormSheet]
+    38 lib/features/flashcards/presentation/widgets/card_form_sheet.dart
+   197 lib/features/flashcards/presentation/widgets/card_table.dart  [CardTableHeader,CardTableRow]
+   189 lib/features/flashcards/presentation/widgets/deck_form_sheet.dart  [DeckFormResult,_DeckFormSheet,_DeckFormSheetState]
+    93 lib/features/flashcards/presentation/widgets/deck_shortcut_card.dart  [DeckShortcutCard]
+   104 lib/features/flashcards/presentation/widgets/exam_line.dart  [ExamLine]
+   195 lib/features/flashcards/presentation/widgets/language_picker.dart  [LanguageButton,_LanguageSheet,_LanguageSheetState]
+    92 lib/features/flashcards/presentation/widgets/listen_bar.dart  [ListenBar]
+   124 lib/features/flashcards/presentation/widgets/record_sheet.dart  [_RecordSheet,_RecordSheetState]
+   131 lib/features/flashcards/presentation/widgets/starter_sheet.dart  [_StarterSheet,_StarterSheetState]
+   225 lib/features/flashcards/presentation/widgets/study_summary.dart  [TodayStudyCard,_WeekSheet,_Line]
+   112 lib/features/flashcards/presentation/widgets/word_pack_level_bar.dart  [WordPackLevelBar]
+    45 lib/features/flashcards/presentation/widgets/word_pack_topics.dart
+    76 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_add.dart  [_PacksAdd]
+   173 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_body.dart  [_PackPlan,_PacksBody]
+   204 lib/features/flashcards/presentation/widgets/word_packs_sheet.dart  [WordPacksSheet,_WordPacksSheetState]
+    11 lib/features/focus/application/end_tone_labels.dart
+   101 lib/features/focus/application/focus_controller/chain.dart  [FocusChain]
+    47 lib/features/focus/application/focus_controller/focus_controller_state.dart  [FocusControllerState]
+   378 lib/features/focus/application/focus_controller.dart  [FocusNotice,FocusController]
+    37 lib/features/focus/application/focus_dnd_link.dart
+    78 lib/features/focus/application/focus_draft.dart  [FocusDraft,FocusDraftNotifier,FlipToFocus]
+    79 lib/features/focus/application/focus_prefs.dart  [FocusPrefs,FocusPrefsNotifier]
+    18 lib/features/focus/application/focus_providers.dart
+    66 lib/features/focus/data/dnd_platform.dart  [DndPlatform,ChannelDnd,MemoryDnd]
+   128 lib/features/focus/data/focus_repository.dart  [FocusRepository,PendingPhase]
+    20 lib/features/focus/domain/end_tone.dart  [EndTone]
+   160 lib/features/focus/domain/focus_engine.dart  [PomodoroConfig,SessionOutcome,FinishedSession]
+   168 lib/features/focus/domain/focus_timer_state.dart  [FocusMode,FocusPhase,FocusStatus]
+   259 lib/features/focus/presentation/focus_screen/countdown_choices.dart  [_CountdownChoices,_TimerHero,_SceneScrim]
+    64 lib/features/focus/presentation/focus_screen/end_tone_strip.dart  [EndToneStrip]
+   109 lib/features/focus/presentation/focus_screen/focus_controls.dart  [_Controls]
+   363 lib/features/focus/presentation/focus_screen/focus_screen_state.dart  [_FocusScreenState,_NoticeCard,_InfoBanner]
+    33 lib/features/focus/presentation/focus_screen/focus_sounds_section.dart  [_FocusSoundsSection]
+    61 lib/features/focus/presentation/focus_screen/linked_task.dart  [_LinkedTask]
+   176 lib/features/focus/presentation/focus_screen/target_rings.dart  [_HistorySliver,_HistoryRow,_SessionNoteDialog]
+   106 lib/features/focus/presentation/focus_screen/timer_style.dart  [_TimerFace,_ModeSelector]
+    85 lib/features/focus/presentation/focus_screen.dart  [_StopChoice,FocusScreen]
+   321 lib/features/focus/presentation/focus_time_sheet.dart  [FocusPreset,_FocusTimeSheet,_FocusTimeSheetState]
+   286 lib/features/focus/presentation/immersive_focus_screen.dart  [ImmersiveFocusScreen,_ImmersiveFocusScreenState,_Controls]
+   358 lib/features/focus/presentation/session_plan.dart  [SessionPlanCard,_PresetRow,_PlanSwitch]
+    62 lib/features/goals/application/goals_providers.dart
+   232 lib/features/goals/data/goals_repository.dart  [GoalPeriod,GoalStatus,GoalProgress]
+   302 lib/features/goals/presentation/goal_detail_screen/progress_hero.dart  [_ProgressHero,_LinkedTasksSection,_HistorySection]
+   124 lib/features/goals/presentation/goal_detail_screen.dart  [_GoalAction,GoalDetailScreen]
+   242 lib/features/goals/presentation/goals_screen.dart  [GoalsScreen,_GoalsScreenState,_FilterRow]
+   358 lib/features/goals/presentation/widgets/goal_editor_sheet.dart  [GoalEditorSheet,_GoalEditorSheetState,_LogProgressSheet]
+    58 lib/features/goals/presentation/widgets/goal_visuals.dart
+   169 lib/features/habits/application/habit_stats.dart  [HabitStats]
+    37 lib/features/habits/application/habits_providers.dart
+   310 lib/features/habits/data/habits_repository.dart  [PauseSpan,HabitMath,HabitsRepository]
+    76 lib/features/habits/presentation/habit_detail_screen/day_cell.dart  [_DayCell]
+   287 lib/features/habits/presentation/habit_detail_screen/habit_body.dart  [_HabitBody,_Heatmap,_MonthCalendar]
+   129 lib/features/habits/presentation/habit_detail_screen.dart  [_HabitAction,HabitDetailScreen]
+   258 lib/features/habits/presentation/habits_screen.dart  [HabitsScreen,_TodayHeader,_HabitRowTile]
+    95 lib/features/habits/presentation/widgets/habit_actions.dart
+   304 lib/features/habits/presentation/widgets/habit_editor_sheet.dart  [HabitEditorSheet,_HabitEditorSheetState,_DayChip]
+   132 lib/features/habits/presentation/widgets/habit_visuals.dart  [HabitCheckInButton,StreakLabel]
+   203 lib/features/help/domain/feature_guide.dart  [GuideEntry]
+    78 lib/features/help/presentation/help_screen.dart  [HelpScreen]
+   135 lib/features/help/presentation/tour_sheet.dart  [TourLauncher,_TourLauncherState,_Tour]
+   349 lib/features/notes/application/note_text.dart  [NoteLineKind,NoteText,NoteListFormatter]
+    42 lib/features/notes/application/notes_providers.dart
+    96 lib/features/notes/data/note_images.dart  [NoteImageRefs,ImageShrinker,ChannelImageShrinker]
+   218 lib/features/notes/data/notes_repository.dart  [NotesView,NotesRepository]
+   101 lib/features/notes/data/notes_transfer.dart  [NotesTransfer]
+   273 lib/features/notes/presentation/markdown_preview.dart  [MarkdownPreview,_MarkdownPreviewState]
+    30 lib/features/notes/presentation/new_note_screen.dart  [NewNoteScreen,_NewNoteScreenState]
+   282 lib/features/notes/presentation/note_actions.dart  [Picked,_NewNotebookDialog,_NewNotebookDialogState]
+   215 lib/features/notes/presentation/note_editing_controller.dart  [NoteEditingController]
+   326 lib/features/notes/presentation/note_editor_screen/directional_field.dart  [_DirectionalField,_MetaRow,_FormatToolbar]
+    95 lib/features/notes/presentation/note_editor_screen/note_editor_actions.dart  [_NoteEditorActions]
+   368 lib/features/notes/presentation/note_editor_screen/note_editor_screen_state.dart  [_NoteEditorScreenState]
+    52 lib/features/notes/presentation/note_editor_screen.dart  [NoteSaveStatus,NoteEditorScreen]
+   105 lib/features/notes/presentation/note_image_view.dart  [NoteImageView,_Framed]
+    79 lib/features/notes/presentation/note_templates.dart  [NoteTemplate,NoteTemplatesRow]
+   128 lib/features/notes/presentation/notes_screen/note_card.dart  [NoteCard]
+    78 lib/features/notes/presentation/notes_screen/note_drag.dart  [_DraggableNote,_DraggableNoteState,_NotebookDrop]
+   279 lib/features/notes/presentation/notes_screen/notes_screen_state.dart  [_NotesScreenState,_ChipRow,_NotesBody]
+    58 lib/features/notes/presentation/notes_screen.dart  [NotesScreen]
+    69 lib/features/notes/presentation/notes_transfer_sheet.dart
+    30 lib/features/notifications/application/notification_providers.dart
+   253 lib/features/notifications/application/reminder_sync.dart  [ReminderSync]
+   301 lib/features/notifications/data/notification_service.dart  [NotificationAccess,NotificationService,LocalNotificationService]
+    76 lib/features/notifications/data/reminder_sources.dart  [ReminderSources]
+    43 lib/features/notifications/domain/notification_ids.dart  [NotificationIds]
+    90 lib/features/notifications/domain/notification_plan/reminder_inputs.dart  [TaskReminderInput,EventReminderInput,HabitReminderInput]
+    54 lib/features/notifications/domain/notification_plan/scheduled_record.dart  [ScheduledRecord,NotificationDiff]
+   254 lib/features/notifications/domain/notification_plan.dart  [NotificationChannelKind,NotificationRepeat,PlannedNotification]
+   311 lib/features/onboarding/presentation/onboarding_screen.dart  [OnboardingScreen,_OnboardingScreenState,_StepDots]
+    74 lib/features/prayer/application/prayer_providers.dart
+   142 lib/features/prayer/domain/prayer_calc.dart  [Prayer,PrayerMethod,AsrSchool]
+   168 lib/features/prayer/domain/prayer_cities.dart  [PrayerCity]
+    47 lib/features/prayer/presentation/next_prayer_chip.dart  [NextPrayerChip]
+    27 lib/features/prayer/presentation/prayer_labels.dart
+   213 lib/features/prayer/presentation/prayer_sheet.dart  [_PrayerSheet,_CityPicker,_CityPickerState]
+    30 lib/features/projects/application/projects_providers.dart
+    95 lib/features/projects/data/milestones_repository.dart  [MilestonesRepository]
+   125 lib/features/projects/data/projects_repository.dart  [ProjectProgress,ProjectDraft,ProjectsRepository]
+   231 lib/features/projects/presentation/milestones_section.dart  [MilestonesSection,_MilestoneDialog,_MilestoneDialogState]
+   295 lib/features/projects/presentation/project_detail_screen.dart  [ProjectDetailScreen,_Detail]
+   169 lib/features/projects/presentation/project_editor_sheet.dart  [_ProjectEditor,_ProjectEditorState]
+    19 lib/features/projects/presentation/project_visuals.dart
+   177 lib/features/projects/presentation/projects_screen.dart  [ProjectsScreen,_ProjectsScreenState,ProjectCard]
+   111 lib/features/reports/data/monthly_report.dart  [MonthlyReport,MonthlyReportService]
+   187 lib/features/reports/presentation/monthly_report_sheet.dart  [_ReportSheet,_ReportSheetState]
+    22 lib/features/search/application/search_providers.dart
+   215 lib/features/search/data/search_service.dart  [SearchCategory,SearchResult,SearchService]
+    76 lib/features/search/domain/highlight.dart  [MatchHighlighter]
+   232 lib/features/search/presentation/search_screen/search_widgets.dart  [_CategoryChips,_IntroAndRecent,_Results]
+   171 lib/features/search/presentation/search_screen.dart  [SearchScreen,_SearchScreenState]
+    67 lib/features/settings/application/custom_words_provider.dart  [CustomWordsNotifier]
+    38 lib/features/settings/application/settings_providers.dart  [SettingsController]
+   318 lib/features/settings/data/settings_repository/app_settings.dart  [AppSettings]
+    62 lib/features/settings/data/settings_repository/focus_preset.dart  [FocusPreset]
+    62 lib/features/settings/data/settings_repository/prayer_settings.dart  [PrayerSettings]
+    71 lib/features/settings/data/settings_repository/settings_json.dart
+    31 lib/features/settings/data/settings_repository.dart  [ThemePreference,SettingsRepository]
+    92 lib/features/settings/presentation/appearance_extras.dart  [AppearanceExtras]
+   194 lib/features/settings/presentation/custom_words/custom_words_screen.dart  [CustomWordsScreen,_CustomWordsScreenState,_WordDialog]
+    62 lib/features/settings/presentation/dnd_tile.dart  [DndTile,_DndTileState]
+    93 lib/features/settings/presentation/end_tone_sheet.dart  [EndToneTile,_EndToneSheet]
+    85 lib/features/settings/presentation/error_log_sheet.dart  [_ErrorLogSheet,_ErrorLogSheetState]
+    69 lib/features/settings/presentation/language_chips.dart  [LanguageChips]
+   128 lib/features/settings/presentation/language_options.dart  [LanguageOptionList,_LanguageOptionListState]
+    38 lib/features/settings/presentation/settings_screen/care_section.dart  [_CareSection]
+   117 lib/features/settings/presentation/settings_screen/data_section.dart  [_DataAboutSection]
+    86 lib/features/settings/presentation/settings_screen/focus_section.dart  [_FocusSection]
+   366 lib/features/settings/presentation/settings_screen/section.dart  [_Section,_NavRow,_StepperRow]
+   216 lib/features/settings/presentation/settings_screen.dart  [SettingsScreen]
+    46 lib/features/settings/presentation/smart_review_time.dart  [SmartReviewTimeTile]
+    53 lib/features/sounds/application/focus_sounds_link.dart
+    62 lib/features/sounds/application/sound_presets.dart  [SoundPresetsController]
+   173 lib/features/sounds/application/sounds_controller.dart  [SoundsController]
+   173 lib/features/sounds/data/soundscape_platform.dart  [ChannelSoundscape,MemorySoundscape]
+   124 lib/features/sounds/domain/nature_sound.dart  [NatureSound,SoundGroup,MusicPick]
+    41 lib/features/sounds/domain/sound_preset.dart  [SoundPreset]
+    75 lib/features/sounds/presentation/sounds_screen.dart  [SoundsScreen]
+    71 lib/features/sounds/presentation/widgets/music_card.dart  [MusicCard]
+    85 lib/features/sounds/presentation/widgets/nature_sounds_strip.dart  [NatureSoundsRow,NatureSoundsPanel]
+   186 lib/features/sounds/presentation/widgets/player_bar.dart  [SoundPlayerBar,_MixerSheet]
+   115 lib/features/sounds/presentation/widgets/presets_row.dart  [SoundsExtras]
+   147 lib/features/sounds/presentation/widgets/sound_art.dart  [SoundArt,_ScenePainter]
+   312 lib/features/sounds/presentation/widgets/sound_art_scenes.dart
+   138 lib/features/sounds/presentation/widgets/sound_tile.dart  [SoundTile]
+   299 lib/features/spaces/presentation/spaces_screen.dart  [SpacesScreen,_Space,_Featured]
+    61 lib/features/tasks/application/tasks_providers.dart  [TaskFilterController]
+   137 lib/features/tasks/data/tasks_repository/relations.dart  [TaskRelations]
+    96 lib/features/tasks/data/tasks_repository/task_status.dart  [TaskStatus,TaskFilter,TaskDraft]
+   317 lib/features/tasks/data/tasks_repository.dart  [TaskView,TaskSort,TasksRepository]
+   101 lib/features/tasks/data/tasks_transfer.dart  [TransferImportResult,TasksTransfer]
+    89 lib/features/tasks/presentation/task_editor_screen/linked_notes.dart  [_LinkedNotes,_SubHeader,_InlineAdd]
+   369 lib/features/tasks/presentation/task_editor_screen/section.dart  [_Section,_PrioritySelector,_ProjectSelector]
+   222 lib/features/tasks/presentation/task_editor_screen/task_editor_actions.dart  [_TaskEditorActions]
+   273 lib/features/tasks/presentation/task_editor_screen/task_editor_screen_state.dart  [_TaskEditorScreenState]
+    48 lib/features/tasks/presentation/task_editor_screen.dart  [TaskEditorScreen]
+   141 lib/features/tasks/presentation/tasks_screen/filter_sheet.dart  [_FilterSheet]
+   344 lib/features/tasks/presentation/tasks_screen/tab_controller.dart  [_TabController,_TabsRow,_QuickAdd]
+   131 lib/features/tasks/presentation/tasks_screen.dart  [TasksTab,TasksScreen]
+    46 lib/features/tasks/presentation/tasks_transfer_sheet.dart
+    82 lib/features/tasks/presentation/widgets/task_card_surface.dart  [TaskCardSurface]
+   252 lib/features/tasks/presentation/widgets/task_tile.dart  [TaskTile,_Meta,CompletionOrb]
+    31 lib/features/tasks/presentation/widgets/task_visuals.dart  [PriorityStyle]
+    51 lib/features/trash/application/trash_providers.dart  [TrashActions]
+   211 lib/features/trash/presentation/trash_screen.dart  [TrashScreen,_TrashTile]
+    36 lib/l10n/custom/custom_words.dart  [CustomWordsDelegate]
+     3 lib/main.dart
+    50 lib/shared/share_text.dart
+    63 lib/shared/widgets/async_value_view.dart  [AsyncValueView,SliverAsyncValueView]
+   108 lib/shared/widgets/dialogs.dart  [_PromptDialog,_PromptDialogState]
+    56 lib/shared/widgets/mic_button.dart  [MicButton]
+   144 lib/shared/widgets/module_scaffold.dart  [ModuleScaffold,_PageBackdrop]
+   118 lib/shared/widgets/pickers.dart  [ColorSwatchPicker,_Orb]
+   243 lib/shared/widgets/recurrence_picker.dart  [_RecurrenceSheet,_RecurrenceSheetState]
+    95 lib/shared/widgets/task_picker.dart  [_TaskPickerSheet,_TaskPickerSheetState]
+   171 lib/shared/widgets/transfer_sheet.dart  [ExportGroup,_TransferSheet,_TransferSheetState]

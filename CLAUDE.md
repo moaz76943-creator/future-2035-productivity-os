@@ -1,4 +1,5 @@
 # Instructions
+Quick start for any agent: [docs/AGENT_START.md](docs/AGENT_START.md).
 
 Read and follow [AGENTS.md](AGENTS.md): rules, product constraints and architecture.
 Other AI agents: `docs/AGENT_GUIDE.md`.

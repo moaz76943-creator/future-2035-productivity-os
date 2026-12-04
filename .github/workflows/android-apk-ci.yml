@@ -33,9 +33,15 @@ jobs:
     name: Analyze and test Flutter app
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    # Widget tests (the slow part, ~17 min) are split over 4 parallel shards; shard 0 also
+    # runs the analyzer and unit tests. Every shard must pass.
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
@@ -43,6 +49,13 @@ jobs:
           flutter-version: '3.50.0'
           channel: stable
           cache: true
+
+      - name: Cache Pub packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.pub-cache
+          key: pub-${{ runner.os }}-${{ hashFiles('pubspec.lock') }}
+          restore-keys: pub-${{ runner.os }}-
 
       - name: Resolve dependencies
         run: flutter pub get --enforce-lockfile
@@ -56,19 +69,22 @@ jobs:
           python3 tool/gen_l10n_custom.py && python3 tool/check_custom_l10n.py
 
       - name: Analyze
+        if: matrix.shard == 0
         run: flutter analyze
 
       - name: Translations and licenses
+        if: matrix.shard == 0
         run: |
           python3 tool/check_l10n.py
           python3 tool/third_party_licenses.py --check
           python3 tool/check_file_size.py
 
       - name: Run unit tests
+        if: matrix.shard == 0
         run: flutter test test/unit --reporter expanded --concurrency=2 --timeout=2m
 
       - name: Run widget tests
-        run: flutter test test/widget --reporter expanded --concurrency=2 --timeout=2m
+        run: flutter test test/widget --reporter expanded --concurrency=2 --timeout=2m --total-shards=4 --shard-index=${{ matrix.shard }}
 
   build-debug-apk:
     name: Build and upload Android debug APK
@@ -79,7 +95,7 @@ jobs:
       contents: write
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Java 17
         uses: actions/setup-java@v4
@@ -108,6 +124,22 @@ jobs:
           test -x android/gradlew
           test -s android/gradle/wrapper/gradle-wrapper.jar
           grep -F 'gradle-9.5.0-all.zip' android/gradle/wrapper/gradle-wrapper.properties
+
+      - name: Cache Pub packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.pub-cache
+          key: pub-${{ runner.os }}-${{ hashFiles('pubspec.lock') }}
+          restore-keys: pub-${{ runner.os }}-
+
+      - name: Cache Gradle
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ runner.os }}-${{ hashFiles('pubspec.lock', 'tool/bootstrap_android_wrapper.sh') }}
+          restore-keys: gradle-${{ runner.os }}-
 
       - name: Resolve dependencies
         run: flutter pub get --enforce-lockfile

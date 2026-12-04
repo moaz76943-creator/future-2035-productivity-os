@@ -41,6 +41,7 @@ part 'review_screen/rating_button.dart';
 part 'review_screen/review_resume.dart';
 part 'review_screen/review_actions.dart';
 part 'review_screen/review_views.dart';
+part 'review_screen/review_answer_views.dart';
 
 const _hue = ModuleHue.flashcards;
 
