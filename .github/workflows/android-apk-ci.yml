@@ -33,6 +33,12 @@ jobs:
     name: Analyze and test Flutter app
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    # Widget tests (the slow part, ~17 min) are split over 4 parallel shards; shard 0 also
+    # runs the analyzer and unit tests. Every shard must pass.
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -63,19 +69,22 @@ jobs:
           python3 tool/gen_l10n_custom.py && python3 tool/check_custom_l10n.py
 
       - name: Analyze
+        if: matrix.shard == 0
         run: flutter analyze
 
       - name: Translations and licenses
+        if: matrix.shard == 0
         run: |
           python3 tool/check_l10n.py
           python3 tool/third_party_licenses.py --check
           python3 tool/check_file_size.py
 
       - name: Run unit tests
+        if: matrix.shard == 0
         run: flutter test test/unit --reporter expanded --concurrency=2 --timeout=2m
 
       - name: Run widget tests
-        run: flutter test test/widget --reporter expanded --concurrency=2 --timeout=2m
+        run: flutter test test/widget --reporter expanded --concurrency=2 --timeout=2m --total-shards=4 --shard-index=${{ matrix.shard }}
 
   build-debug-apk:
     name: Build and upload Android debug APK
