@@ -2,3 +2,4 @@
 - 12-04 10:44 task lib/features/habits/presentation/habit_detail_screen.dart: patch did not apply: int, int>, List<PauseSpan>);
 
 error: pa; _HabitBody placed directly in SliverList.list without surrounding padding, risking horizontal clipping at screen edges when text scales up
+- 12-04 11:44 task lib/features/goals/presentation/goal_detail_screen.dart: patch did not apply: error: patch failed: lib/features/goals; SliverList.list children (_ProgressHero, _LinkedTasksSection, _HistorySection) have no horizontal padding, risking text clipping on small screens or when text s
