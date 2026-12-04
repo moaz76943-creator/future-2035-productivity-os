@@ -2,73 +2,88 @@
 set -euo pipefail
 cd ~/projects/future-2035-productivity-os
 
+case "${1:-}" in
+  audit) bash tool/deep_audit.sh; exit 0 ;;
+  check) bash tool/fast_check.sh; exit 0 ;;
+  err) bash tool/last_error.sh "${2:-}"; exit 0 ;;
+  fix) bash tool/auto_fix.sh "${2:-}"; exit 0 ;;
+  rel) bash tool/release.sh "${2:-}"; exit 0 ;;
+  status) bash tool/agents_status.sh; exit 0 ;;
+esac
+
 while true; do
   echo ""
-  echo "=== DEEP FOCUS SUPER HUB (df) ==="
-  echo "1) تشغيل وكيل Claude"
-  echo "2) تشغيل وكيل Gemini"
-  echo "3) إضافة قاعدة موحدة لكل الوكلاء"
-  echo "4) تعديل إعدادات الفحص (config.env)"
-  echo "5) فحص سريع (fast_check)"
-  echo "6) فحص عميق 10 نقاط (deep_audit)"
-  echo "7) حالة الوكلاء محلياً وسحابياً"
-  echo "8) مراقبة حية لآخر بناء + كشف الخطأ تلقائياً"
-  echo "9) سحب آخر خطأ من السحابة (last_error)"
-  echo "10) تحميل آخر APK ناجح للهاتف (~/df_builds)"
-  echo "11) حفظ ورفع التعديلات إلى claude-dev"
-  echo "12) إطلاق نسخة المتجر (release)"
+  echo "=== DEEP FOCUS MASTER HUB (df) ==="
+  echo "1) تشغيل Claude (مع الحماية والفحص التلقائي)"
+  echo "2) تشغيل Gemini (مع الحماية والفحص التلقائي)"
+  echo "3) إصلاح آخر خطأ في GitHub تلقائياً بالوكيل (auto_fix)"
+  echo "4) إضافة قاعدة موحدة لكل الوكلاء (AGENTS/CLAUDE/GEMINI)"
+  echo "5) تعديل إعدادات الفحص (config.env)"
+  echo "6) فحص سريع (fast_check)"
+  echo "7) فحص عميق 14 نقطة (deep_audit)"
+  echo "8) حالة الوكلاء والسحابة (agents_status)"
+  echo "9) مراقبة حية لآخر بناء + سحب الخطأ إن فشل"
+  echo "10) تحميل آخر APK إلى Download في الهاتف"
+  echo "11) تراجع فوري عن آخر شغل للوكيل (undo)"
+  echo "12) حفظ ورفع التعديلات إلى claude-dev"
+  echo "13) إطلاق نسخة المتجر (release)"
+  echo "14) حالة بناء نسخة المتجر (release/play-store)"
   echo "0) خروج"
   printf "اختر رقماً: "
-  read -r choice
-  case "$choice" in
-    1) git checkout claude-dev && claude ;;
-    2) git checkout claude-dev && gemini ;;
-    3)
-      printf "اكتب القاعدة الجديدة في سطر واحد: "
-      read -r new_rule
-      if [ -n "$new_rule" ]; then
-        for doc in AGENTS.md CLAUDE.md GEMINI.md; do
-          echo "- $new_rule" >> "$doc"
-        done
-        echo "تمت الإضافة في الملفات الثلاثة."
-      fi ;;
+  read -r c
+  case "$c" in
+    1) bash tool/run_agent.sh claude ;;
+    2) bash tool/run_agent.sh gemini ;;
+    3) bash tool/auto_fix.sh ;;
     4)
-      cat tool/config.env
-      echo "a) goldens (auto/always/off) | b) dark_block (1/0) | c) ci_gate (1/0)"
-      printf "اختر حرفاً: "
-      read -r sub
-      case "$sub" in
-        a) printf "القيمة: "; read -r v; sed -i "s/^RUN_GOLDENS=.*/RUN_GOLDENS=$v/" tool/config.env ;;
-        b) printf "القيمة: "; read -r v; sed -i "s/^BLOCK_DARK_THEME=.*/BLOCK_DARK_THEME=$v/" tool/config.env ;;
-        c) printf "القيمة: "; read -r v; sed -i "s/^REQUIRE_GREEN_CI=.*/REQUIRE_GREEN_CI=$v/" tool/config.env ;;
-      esac
-      cat tool/config.env ;;
-    5) bash tool/fast_check.sh ;;
-    6) bash tool/deep_audit.sh ;;
-    7) bash tool/agents_status.sh ;;
-    8)
-      rid=$(gh run list --limit 1 --json databaseId --jq '.[0].databaseId // empty')
-      if [ -n "$rid" ]; then
-        gh run watch "$rid" || bash tool/last_error.sh "$rid"
+      printf "اكتب القاعدة الجديدة: "
+      read -r r
+      if [ -n "$r" ]; then
+        for d in AGENTS.md CLAUDE.md GEMINI.md; do echo "- $r" >> "$d"; done
+        echo "تم التحديث في الملفات الثلاثة."
       fi ;;
-    9) bash tool/last_error.sh ;;
+    5)
+      cat tool/config.env
+      echo "a) goldens | b) dark_block | c) ci_gate"
+      printf "اختر: "; read -r s
+      case "$s" in
+        a) printf "auto/always/off: "; read -r v; sed -i "s/^RUN_GOLDENS=.*/RUN_GOLDENS=$v/" tool/config.env ;;
+        b) printf "1/0: "; read -r v; sed -i "s/^BLOCK_DARK_THEME=.*/BLOCK_DARK_THEME=$v/" tool/config.env ;;
+        c) printf "1/0: "; read -r v; sed -i "s/^REQUIRE_GREEN_CI=.*/REQUIRE_GREEN_CI=$v/" tool/config.env ;;
+      esac ;;
+    6) bash tool/fast_check.sh ;;
+    7) bash tool/deep_audit.sh ;;
+    8) bash tool/agents_status.sh ;;
+    9)
+      rid=$(gh run list --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+      [ -n "$rid" ] && (gh run watch "$rid" || bash tool/last_error.sh "$rid") ;;
     10)
       mkdir -p ~/df_builds
       rm -rf ~/df_builds/latest_apk
       rid=$(gh run list --branch claude-dev --workflow "Android APK CI" --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
       if [ -n "$rid" ]; then
         gh run download "$rid" -D ~/df_builds/latest_apk
-        find ~/df_builds/latest_apk -name "*.apk"
+        apk=$(find ~/df_builds/latest_apk -name "*.apk" | head -n 1)
+        echo "APK: $apk"
+        if [ -n "$apk" ] && [ -d "/sdcard/Download" ]; then
+          cp "$apk" /sdcard/Download/DeepFocus-latest.apk
+          echo "Copied to /sdcard/Download/DeepFocus-latest.apk"
+        fi
       else
         echo "لا يوجد APK ناجح متاح حالياً."
       fi ;;
     11)
+      git stash push -u -m "undo-$(date +%H%M%S)"
+      git reset --hard df-before-agent 2>/dev/null || true
+      echo "تم التراجع بأمان." ;;
+    12)
+      bash tool/deep_audit.sh
       git add -A
-      printf "وصف التعديل: "
-      read -r msg
-      git commit -m "${msg:-chore: update project}"
+      printf "وصف التعديل: "; read -r m
+      git commit -m "${m:-chore: update project}"
       git push origin claude-dev ;;
-    12) bash tool/release.sh ;;
+    13) bash tool/release.sh ;;
+    14) gh run list --branch release/play-store --limit 3 ;;
     0) exit 0 ;;
     *) echo "خيار غير صحيح" ;;
   esac
