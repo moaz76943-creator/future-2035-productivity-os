@@ -15,7 +15,7 @@ AGENT="${AGENT:-claude}"
 if [ "$AGENT" = "gemini" ] || ! command -v claude >/dev/null 2>&1; then
   gemini -p "$RULES المهمة: $TASK"
 else
-  claude -p "$RULES المهمة: $TASK"
+  gemini -p "$RULES المهمة: $TASK"
 fi
 
 if command -v dart >/dev/null 2>&1; then
