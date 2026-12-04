@@ -14,8 +14,7 @@ if [ -n "$changed_files" ]; then
             if [ -f "$f" ]; then
               lines=$(wc -l < "$f" | tr -d " ")
               if [ "$lines" -gt 400 ]; then
-                oversized_changed="${oversized_changed}${f}:${lines}
-"
+                oversized_changed="${oversized_changed}${f}:${lines}\n"
               fi
             fi
             ;;
@@ -29,6 +28,32 @@ if [ -n "$changed_files" ]; then
     exit 1
   fi
 fi
+
+dark_hits=$(git diff -U0 HEAD -- 'lib/*.dart' ':!*.g.dart' ':!*.freezed.dart' ':!*/gen/*' 2>/dev/null \
+  | grep -E '^\+[^+]' \
+  | grep -E '(darkTheme[[:space:]]*:|ThemeMode\.dark|ThemeData\.dark[[:space:]]*\(|brightness[[:space:]]*:[[:space:]]*Brightness\.dark|Colors\.black([[:space:],;\)]|$))' || true)
+if [ -n "$dark_hits" ]; then
+  echo "DARK_THEME_FORBIDDEN (Light Futuristic UI only):"
+  echo "$dark_hits"
+  exit 1
+fi
+
+python3 - << 'JSONEOF'
+import json, pathlib, sys
+roots = [pathlib.Path("lib/l10n"), pathlib.Path("packs")]
+for root in roots:
+    if not root.exists():
+        continue
+    for jf in sorted(root.rglob("*.json")):
+        try:
+            data = json.loads(jf.read_text(encoding="utf-8"))
+            if not data:
+                print(f"EMPTY_JSON: {jf}")
+                sys.exit(1)
+        except Exception as e:
+            print(f"INVALID_JSON: {jf} -> {e}")
+            sys.exit(1)
+JSONEOF
 
 bash tool/check_all.sh >/dev/null
 python3 tool/check_parts.py >/dev/null
