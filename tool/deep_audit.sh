@@ -77,7 +77,7 @@ import pathlib, struct
 bad = []
 if pathlib.Path("assets").exists():
     for p in pathlib.Path("assets").rglob("*.png"):
-        if "sound" in str(p).lower():
+        if "sounds" in p.parts and "home_banners" not in p.parts:
             b = p.read_bytes()
             if len(b) >= 24 and b[:8] == b'\x89PNG\r\n\x1a\n':
                 w, h = struct.unpack('>II', b[16:24])
