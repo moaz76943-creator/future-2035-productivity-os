@@ -1,6 +1,7 @@
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:flutter/foundation.dart';
 
 /// Golden comparison that ignores tiny anti-aliasing noise (up to [tolerance] of the pixels,
 /// 0.0075 = 0.75%). Real layout changes differ by far more and still fail.
