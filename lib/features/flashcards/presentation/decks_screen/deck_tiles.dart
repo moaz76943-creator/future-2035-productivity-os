@@ -173,6 +173,7 @@ class _DailyRoundCard extends StatelessWidget {
       child: DeckShortcutCard(
         key: const Key('dailyRoundCard'),
         icon: Icons.bolt_rounded,
+        leading: const GlassArtImage(GlassArt.dailyLightning, height: 48),
         title: l10n.gameDailyTitle,
         subtitle: l10n.gameDailyHint,
         color: _hue.a,

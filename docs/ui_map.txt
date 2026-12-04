@@ -49,7 +49,7 @@
     62 lib/core/speech/audio_service.dart  [PlatformAudioClipPlayer]
    150 lib/core/speech/tts_service.dart  [TtsResult,TtsVoice,PlatformTtsService]
    139 lib/core/text/text_normalizer.dart  [TextNormalizer]
-   134 lib/core/theme/deep_focus_visuals.dart  [DeepFocusAssets,DeepFocusVisuals]
+   173 lib/core/theme/deep_focus_visuals.dart  [DeepFocusAssets,DeepFocusVisuals]
     55 lib/core/time/clock.dart  [Clock,SystemClock,FixedClock]
     42 lib/core/time/hijri.dart  [HijriDay]
    125 lib/core/transfer/markdown_doc.dart  [MarkdownDoc,PlainDoc]
@@ -59,6 +59,14 @@
    157 lib/core/transfer/transfer_schema.dart  [TransferField,TransferSchema,TransferValues]
    155 lib/core/transfer/transfer_service.dart  [PdfRenderer,ChannelPdfRenderer,MemoryPdfRenderer]
    130 lib/core/widgets/deep_focus_glass.dart  [DeepFocusMeshScaffold,DeepFocusGlassCard,DeepFocusAssetIcon]
+   116 lib/core/widgets/glass_kit/daily_challenge_banner.dart  [DailyChallengeBanner]
+   106 lib/core/widgets/glass_kit/deck_cover_card.dart  [DeckCoverCard]
+    83 lib/core/widgets/glass_kit/glass_art.dart  [GlassArt,GlassArtImage]
+    58 lib/core/widgets/glass_kit/glass_frame_card.dart  [GlassFrameCard]
+    12 lib/core/widgets/glass_kit/glass_kit.dart
+   102 lib/core/widgets/glass_kit/glass_pill_button.dart  [GlassPillButton,_GlassPillButtonState]
+   144 lib/core/widgets/glass_kit/glass_progress_ring.dart  [GlassTone,GlassProgressRing,_GlassRingPainter]
+   104 lib/core/widgets/glass_kit/glass_section_header.dart  [GlassSectionHeader,GlassDivider,_GoldDiamond]
     15 lib/features/analytics/application/analytics_providers.dart
    289 lib/features/analytics/data/analytics_service.dart  [AnalyticsRange,DayValue,ProjectSlice]
     33 lib/features/analytics/domain/weekly_recap.dart  [WeeklyRecap]
@@ -193,8 +201,8 @@
     78 lib/features/flashcards/presentation/deck_screen.dart  [_DeckMenu,_CardFilter,_CardAction]
    204 lib/features/flashcards/presentation/deck_stats_screen.dart  [DeckStatsScreen,_Body]
    178 lib/features/flashcards/presentation/deck_tile_actions.dart
-   183 lib/features/flashcards/presentation/decks_screen/deck_tiles.dart  [_DueBanner,_DeckTile,_DailyRoundCard]
-   226 lib/features/flashcards/presentation/decks_screen.dart  [DecksScreen]
+   184 lib/features/flashcards/presentation/decks_screen/deck_tiles.dart  [_DueBanner,_DeckTile,_DailyRoundCard]
+   227 lib/features/flashcards/presentation/decks_screen.dart  [DecksScreen]
     38 lib/features/flashcards/presentation/game_meta.dart
    110 lib/features/flashcards/presentation/game_share_card.dart  [GameShareCard]
    367 lib/features/flashcards/presentation/review_screen/flip_card.dart  [_FlipCard,_RatingBar]
@@ -215,8 +223,9 @@
     10 lib/features/flashcards/presentation/widgets/card_form_sheet/show_card_form.dart  [_CardFormSheet]
     38 lib/features/flashcards/presentation/widgets/card_form_sheet.dart
    197 lib/features/flashcards/presentation/widgets/card_table.dart  [CardTableHeader,CardTableRow]
+    23 lib/features/flashcards/presentation/widgets/deck_cover.dart  [DeckCover]
    189 lib/features/flashcards/presentation/widgets/deck_form_sheet.dart  [DeckFormResult,_DeckFormSheet,_DeckFormSheetState]
-    93 lib/features/flashcards/presentation/widgets/deck_shortcut_card.dart  [DeckShortcutCard]
+   102 lib/features/flashcards/presentation/widgets/deck_shortcut_card.dart  [DeckShortcutCard]
    104 lib/features/flashcards/presentation/widgets/exam_line.dart  [ExamLine]
    195 lib/features/flashcards/presentation/widgets/language_picker.dart  [LanguageButton,_LanguageSheet,_LanguageSheetState]
     92 lib/features/flashcards/presentation/widgets/listen_bar.dart  [ListenBar]
