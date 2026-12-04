@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
+command -v termux-wake-lock >/dev/null 2>&1 && termux-wake-lock || true
+trap 'command -v termux-wake-unlock >/dev/null 2>&1 && termux-wake-unlock || true' EXIT
 shopt -s expand_aliases
 cd ~/projects/future-2035-productivity-os
 source ~/.bashrc >/dev/null 2>&1 || true
