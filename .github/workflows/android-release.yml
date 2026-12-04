@@ -79,7 +79,7 @@ jobs:
 
       - name: Resolve and generate
         run: |
-          flutter pub get
+          flutter pub get --enforce-lockfile
           python3 tool/third_party_licenses.py
           dart run build_runner build --delete-conflicting-outputs
           flutter gen-l10n
