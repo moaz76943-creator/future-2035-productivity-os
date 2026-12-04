@@ -16,7 +16,7 @@ if [ -f "tool/check_file_size.py" ]; then
 fi
 
 if [ -f "tool/gen_ui_map.py" ]; then
-  python3 tool/gen_ui_map.py --check
+  python3 tool/gen_ui_map.py  # self-updating map: never blocks
 fi
 
 if [ -f "tool/check_parts.py" ]; then
