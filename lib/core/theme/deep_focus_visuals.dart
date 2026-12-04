@@ -18,6 +18,11 @@ abstract final class DeepFocusAssets {
   static const String quickNote = 'assets/images/home_cards/notes.png';
   static const String quickEvent = 'assets/images/home_cards/calendar.png';
   static const String quickGoal = 'assets/images/home_cards/goals.png';
+  static const String homeHeaderMountains = 'assets/images/home_header/header_mountains.png';
+  static const String navHomeActive = 'assets/images/home_nav/nav_home_active.png';
+  static const String navSpaces = 'assets/images/home_nav/nav_spaces.png';
+  static const String navFocus = 'assets/images/home_nav/nav_focus.png';
+  static const String navFlashcards = 'assets/images/home_nav/nav_flashcards.png';
   static const String bannerCalendar = 'assets/images/home_banners/calendar.png';
   static const String bannerGoals = 'assets/images/home_banners/goals.png';
   static const String bannerNotes = 'assets/images/home_banners/notes.png';

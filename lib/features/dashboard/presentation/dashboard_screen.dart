@@ -44,6 +44,7 @@ part 'dashboard_screen/stats.dart';
 part 'dashboard_screen/quick_actions.dart';
 part 'dashboard_screen/quick_focus_banner.dart';
 part 'dashboard_screen/home_banners.dart';
+part 'dashboard_screen/home_header.dart';
 
 /// Section ids persisted in settings.dashboardSections (order = display order).
 String dashSectionName(AppLocalizations l10n, String id) => switch (id) {
