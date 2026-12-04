@@ -40,20 +40,22 @@ abstract final class Palette {
   static const rose = Color(0xFFF0569B);
   static const amber = Color(0xFFF59E0B);
 
-  /// Selectable colours for projects, notebooks, decks, habits.
+  /// Selectable colours for projects, notebooks, decks, habits and events.
+  /// Every value is unique (see test/unit/swatches_unique_test.dart): two
+  /// swatches can never both look selected.
   static const swatches = <Color>[
-    violet,
+    Color(0xFF0D7A7E), // deep teal
     aurora,
     turquoise,
     emerald,
     champagne,
     coral,
     rose,
-    lavender,
-    Color(0xFF14B8A6),
-    Color(0xFF0EA5A0),
-    Color(0xFF0D7A7E),
-    Color(0xFFE76F51),
+    Color(0xFF8B5CF6), // violet
+    Color(0xFF14B8A6), // aqua
+    Color(0xFF84CC16), // lime
+    Color(0xFF4F46E5), // indigo
+    Color(0xFFE76F51), // terracotta
   ];
 }
 

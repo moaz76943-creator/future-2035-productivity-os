@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../app/localization/app_format.dart';
 import '../../core/design_system/tokens.dart';
+import 'glass_color_orb.dart';
 
 /// Date picker that respects the app locale and text direction.
 Future<DateTime?> pickDate(BuildContext context, {DateTime? initial, DateTime? first}) {
@@ -37,7 +38,7 @@ Future<DateTime?> pickDateTime(BuildContext context, {DateTime? initial}) async 
   return DateTime(d.year, d.month, d.day, t.hour, t.minute);
 }
 
-/// Row of accessible color swatches from [Palette.swatches].
+/// Row of glass colour orbs from [Palette.swatches]; exactly one is selected.
 class ColorSwatchPicker extends StatelessWidget {
   const ColorSwatchPicker({super.key, required this.value, required this.onChanged});
   final int value;
@@ -46,44 +47,23 @@ class ColorSwatchPicker extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
+    final colors = Palette.swatches;
+    // First match only, so a duplicate value could never light two orbs.
+    final selected = colors.indexWhere((c) => c.toARGB32() == value);
     return Wrap(
       spacing: Space.xs,
       runSpacing: Space.xs,
       children: [
-        for (var i = 0; i < Palette.swatches.length; i++)
+        for (var i = 0; i < colors.length; i++)
           Semantics(
             button: true,
-            selected: Palette.swatches[i].toARGB32() == value,
+            selected: i == selected,
             label: l10n.a11yColor(i + 1),
-            child: InkResponse(
-              onTap: () => onChanged(Palette.swatches[i].toARGB32()),
-              radius: 26,
-              child: AnimatedContainer(
-                duration: Motion.fast,
-                width: kMinTouchTarget,
-                height: kMinTouchTarget,
-                alignment: Alignment.center,
-                decoration: BoxDecoration(
-                  shape: BoxShape.circle,
-                  border: Border.all(
-                    color: Palette.swatches[i].toARGB32() == value
-                        ? Palette.swatches[i]
-                        : Colors.transparent,
-                    width: 2,
-                  ),
-                ),
-                child: Container(
-                  width: 30,
-                  height: 30,
-                  decoration: BoxDecoration(
-                    color: Palette.swatches[i],
-                    shape: BoxShape.circle,
-                    boxShadow: [
-                      BoxShadow(color: Palette.swatches[i].withValues(alpha: 0.35), blurRadius: 10),
-                    ],
-                  ),
-                ),
-              ),
+            excludeSemantics: true,
+            child: GlassColorOrb(
+              color: colors[i],
+              selected: i == selected,
+              onTap: () => onChanged(colors[i].toARGB32()),
             ),
           ),
       ],

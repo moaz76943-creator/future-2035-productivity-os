@@ -48,13 +48,12 @@ class LuminousChoiceChip extends StatelessWidget {
   Widget build(BuildContext context) {
     final fg = selected ? ChipInk.onSelected : ChipInk.ink;
     final fill = selected ? ChipInk.selectedFrom : ChipInk.unselectedSurface;
-    // One solid pill painted by the chip itself. The old gradient wrapper
-    // covered the whole 48dp touch area, so a teal band showed above and below
-    // a transparent chip; `color` wins over every chip theme, so no theme,
-    // tint or overlay can paint a second layer on top.
-    return ChoiceChip(
+    // Selected: the emerald gradient is painted behind a transparent chip, clipped to the
+    // pill and shrink-wrapped (no 48dp band), so no theme tint or pale layer can sit between
+    // the fill and the white text/icon. Unselected: the frosted pill painted by the chip.
+    final chip = ChoiceChip(
       label: label,
-      avatar: avatar,
+      avatar: avatar == null ? null : IconTheme(data: IconThemeData(color: fg), child: avatar!),
       tooltip: tooltip,
       selected: selected,
       onSelected: onSelected,
@@ -65,15 +64,34 @@ class LuminousChoiceChip extends StatelessWidget {
         fontWeight: selected ? FontWeight.w700 : FontWeight.w600,
       ),
       iconTheme: IconThemeData(color: fg),
-      color: WidgetStatePropertyAll(fill),
-      selectedColor: ChipInk.selectedFrom,
+      color: WidgetStatePropertyAll(selected ? Colors.transparent : ChipInk.unselectedSurface),
+      selectedColor: Colors.transparent,
       backgroundColor: ChipInk.unselectedSurface,
       surfaceTintColor: Colors.transparent,
-      elevation: selected ? 3 : 0,
+      elevation: 0,
       pressElevation: 0,
-      shadowColor: ChipInk.selectedFrom.withValues(alpha: 0.45),
+      materialTapTargetSize: selected ? MaterialTapTargetSize.shrinkWrap : null,
       side: selected ? BorderSide.none : const BorderSide(color: ChipInk.unselectedBorder),
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(Radii.pill)),
+    );
+    if (!selected) return chip;
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(Radii.pill),
+        gradient: const LinearGradient(
+          begin: Alignment.topCenter,
+          end: Alignment.bottomCenter,
+          colors: [ChipInk.selectedTo, ChipInk.selectedFrom],
+        ),
+        boxShadow: [
+          BoxShadow(
+            color: ChipInk.selectedFrom.withValues(alpha: 0.35),
+            blurRadius: 8,
+            offset: const Offset(0, 3),
+          ),
+        ],
+      ),
+      child: chip,
     );
   }
 }
