@@ -22,9 +22,6 @@ class AppLocalizationsMk extends AppLocalizations {
   String get navFocus => 'Фокус';
 
   @override
-  String get navCalendar => 'Календар';
-
-  @override
   String get navSpaces => 'Простори';
 
   @override
@@ -4338,7 +4335,7 @@ class AppLocalizationsMk extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Изберете Pomodoro, одбројување или слободно време и притиснете Почни; паузите може да следат автоматски. Во Поставки можете да го изберете звукот за крај, да вклучите Не вознемирувај при фокус и да ги пуштате звуците од природата со секоја сесија.';
+      'Изберете Pomodoro, одбројување или слободно време и притиснете Почни; паузите може да следат автоматски. На екранот за фокус под планот на сесии изберете го звукот за крај и звуците од природата за секоја сесија. Не вознемирувај при фокус вклучете го во Поставки.';
 
   @override
   String get faqSoundsQ => 'Можам ли да мешам звуци од природата?';
@@ -5114,4 +5111,191 @@ class AppLocalizationsMk extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Злато';
+
+  @override
+  String get gameSentenceTitle => 'Дополни ја реченицата';
+
+  @override
+  String get gameNeedSentences =>
+      'За да ја играш играта, додај најмалку 4 картички чиј пример го содржи зборот.';
+
+  @override
+  String get gameStatsTitle => 'Игри';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count рунди',
+      one: '$count рунда',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Што се игрите?';
+
+  @override
+  String get faqGamesA =>
+      'Шест игри го вежбаат шпилот без да го допираат распоредот за повторување. Дневната рунда ги меша најтешките картички од сите шпилови. Медалите го покажуваат најдобриот резултат: бронза 60%, сребро 80%, злато 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Покани пријател';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Имам $right од $total во \"$game\". Можеш ли да ме победиш?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Дневната рунда е подготвена';
+
+  @override
+  String get notifDailyRoundBody => 'Кратка игра ги одржува зборовите свежи.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Потсетник за дневна рунда';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Еднаш дневно, само кога може да се игра со 4 картички. Исклучено по подразбирање.';
+
+  @override
+  String get packTopicHome => 'Дом';
+
+  @override
+  String get packTopicLife => 'Живот';
+
+  @override
+  String get packTopicStudy => 'Учење';
+
+  @override
+  String get packTopicWorld => 'Свет';
+
+  @override
+  String get packTopicStudyWork => 'Учење и работа';
+
+  @override
+  String get packTopicDailyLife => 'Секојдневие';
+
+  @override
+  String get packTopicBasics => 'Основи';
+
+  @override
+  String get packTopicAdvanced => 'Напредни теми';
+
+  @override
+  String get packTopicTravel => 'Патување';
+
+  @override
+  String get packTopicWork => 'Работа';
+
+  @override
+  String get packTopicHealth => 'Здравје';
+
+  @override
+  String get packTopicCareerTravel => 'Кариера и патување';
+
+  @override
+  String get packTopicSocietyTech => 'Општество и технологија';
+
+  @override
+  String get packTopicFoodDrink => 'Храна и пијалоци';
+
+  @override
+  String get notifBriefTitle => 'Вашиот ден';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Задачи денес: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Картички за повторување: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Следна молитва: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Утрински преглед';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Денешните задачи, картичките за повторување и следната молитва во едно известување';
+
+  @override
+  String get settingsMorningBriefTime => 'Време на прегледот';
+
+  @override
+  String get reviewTrickyWord => 'Тешок збор';
+
+  @override
+  String get reviewCalmVisuals => 'Удобност за очите';
+
+  @override
+  String get reviewTravelMode => 'Режим за патување';
+
+  @override
+  String get engagePromptTitle => 'Дали Deep Focus ви помага?';
+
+  @override
+  String get engagePromptBody =>
+      'Ако ви помага во учењето, брза оцена или споделување со пријател значи многу.';
+
+  @override
+  String get engageRate => 'Оцени ја апликацијата';
+
+  @override
+  String get engageDone => 'Не прашувај повторно';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Штотуку завршив $minutes-минутна фокус сесија без одвлекување на вниманието во Deep Focus 🎯\nТајмер за учење, паметни картички и планер дури и без интернет:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Учам попаметно со Deep Focus — Pomodoro тајмер без интернет, паметни картички и задачи во една мирна апликација 📚✨\nОбидете се бесплатно на Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Постигнав серија од $days дена учење во Deep Focus 📚✨\nСоздади навика за фокус бесплатно:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Ги споделувам моите белешки за учење направени со Deep Focus 📖💡\nПреземи бесплатно од Google Play и учи попаметно без интернет:';
+
+  @override
+  String get engageShareChallenge =>
+      'Денешен предизвик за учење: колку минути фокус можеш да постигнеш? ⏱️🚀\nПридружи ми се на Deep Focus (бесплатен тајмер и картички без интернет):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Ја освоив значката „$badge“ во Deep Focus 🏅\nСоздади навика за фокус бесплатно:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'Серија од $days дена учење!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 часа фокус';
+
+  @override
+  String get engageBadgeCards => '100 прегледани картички';
+
+  @override
+  String get engageInviteStudy => 'Покани пријател да учите заедно';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Оваа недела се фокусирав $time со Deep Focus 📚✨\nИзгради навика за фокус бесплатно:';
+  }
 }

@@ -22,9 +22,6 @@ class AppLocalizationsBn extends AppLocalizations {
   String get navFocus => 'ফোকাস';
 
   @override
-  String get navCalendar => 'ক্যালেন্ডার';
-
-  @override
   String get navSpaces => 'স্পেস';
 
   @override
@@ -4222,7 +4219,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'পোমোডোরো, কাউন্টডাউন বা মুক্ত সময় বেছে নিয়ে শুরু চাপুন; বিরতি নিজে থেকে আসতে পারে। সেটিংসে শেষের শব্দ বাছাই, ফোকাসের সময় বিরক্ত করবেন না চালু করা এবং প্রতিটি সেশনে প্রকৃতির শব্দ চালানো যায়।';
+      'পোমোডোরো, কাউন্টডাউন বা মুক্ত সময় বেছে নিয়ে শুরু চাপুন; বিরতি নিজে থেকে আসতে পারে। ফোকাস স্ক্রিনে সেশন পরিকল্পনার নিচে শেষের শব্দ ও প্রতিটি সেশনের প্রকৃতির শব্দ বাছুন। ফোকাসের সময় বিরক্ত করবেন না সেটিংসে চালু করুন।';
 
   @override
   String get faqSoundsQ => 'প্রকৃতির শব্দ মেশানো যায়?';
@@ -4989,4 +4986,191 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'সোনা';
+
+  @override
+  String get gameSentenceTitle => 'বাক্যটি সম্পূর্ণ করুন';
+
+  @override
+  String get gameNeedSentences =>
+      'এই খেলাটি খেলতে অন্তত 4টি কার্ড যোগ করুন, যেগুলোর উদাহরণ বাক্যে শব্দটি আছে।';
+
+  @override
+  String get gameStatsTitle => 'গেম';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count রাউন্ড',
+      one: '$count রাউন্ড',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'গেমগুলো কী?';
+
+  @override
+  String get faqGamesA =>
+      'ছয়টি গেম আপনার রিভিউ সূচিতে হাত না দিয়ে ডেক অনুশীলন করায়। দৈনিক রাউন্ডে সব ডেকের সবচেয়ে কঠিন কার্ড মিশে থাকে। পদক আপনার সেরা ফল দেখায়: ব্রোঞ্জ 60%, রুপা 80%, সোনা 95%।';
+
+  @override
+  String get inviteFriendTitle => 'বন্ধুকে আমন্ত্রণ জানান';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" খেলায় আমি $total-এর মধ্যে $right পেয়েছি। আপনি কি আমাকে হারাতে পারবেন?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'দৈনিক রাউন্ড প্রস্তুত';
+
+  @override
+  String get notifDailyRoundBody => 'একটি ছোট খেলা আপনার শব্দগুলো তাজা রাখে।';
+
+  @override
+  String get settingsDailyRoundReminder => 'দৈনিক রাউন্ডের রিমাইন্ডার';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'দিনে একবার, শুধু যখন 4টি কার্ড খেলার মতো থাকে। ডিফল্টভাবে বন্ধ।';
+
+  @override
+  String get packTopicHome => 'বাড়ি';
+
+  @override
+  String get packTopicLife => 'জীবন';
+
+  @override
+  String get packTopicStudy => 'পড়াশোনা';
+
+  @override
+  String get packTopicWorld => 'বিশ্ব';
+
+  @override
+  String get packTopicStudyWork => 'পড়াশোনা ও কাজ';
+
+  @override
+  String get packTopicDailyLife => 'দৈনন্দিন জীবন';
+
+  @override
+  String get packTopicBasics => 'মৌলিক বিষয়';
+
+  @override
+  String get packTopicAdvanced => 'উন্নত বিষয়';
+
+  @override
+  String get packTopicTravel => 'ভ্রমণ';
+
+  @override
+  String get packTopicWork => 'কাজ';
+
+  @override
+  String get packTopicHealth => 'স্বাস্থ্য';
+
+  @override
+  String get packTopicCareerTravel => 'পেশা ও ভ্রমণ';
+
+  @override
+  String get packTopicSocietyTech => 'সমাজ ও প্রযুক্তি';
+
+  @override
+  String get packTopicFoodDrink => 'খাবার ও পানীয়';
+
+  @override
+  String get notifBriefTitle => 'আপনার দিন';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'আজকের কাজ: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'রিভিউয়ের কার্ড: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'পরবর্তী নামাজ: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'সকালের সারসংক্ষেপ';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'আজকের কাজ, রিভিউয়ের কার্ড ও পরবর্তী নামাজ একটি বিজ্ঞপ্তিতে';
+
+  @override
+  String get settingsMorningBriefTime => 'সারসংক্ষেপের সময়';
+
+  @override
+  String get reviewTrickyWord => 'কঠিন শব্দ';
+
+  @override
+  String get reviewCalmVisuals => 'চোখের আরাম';
+
+  @override
+  String get reviewTravelMode => 'ভ্রমণ মোড';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus কি আপনার কাজে লাগছে?';
+
+  @override
+  String get engagePromptBody =>
+      'এটি পড়াশোনায় সাহায্য করলে একটি দ্রুত রেটিং বা বন্ধুর সঙ্গে শেয়ার আমাদের কাছে অনেক মূল্যবান।';
+
+  @override
+  String get engageRate => 'অ্যাপটি রেট করুন';
+
+  @override
+  String get engageDone => 'আর জিজ্ঞাসা করবেন না';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Deep Focus-এ এইমাত্র $minutes মিনিটের মনোযোগ ভাঙা ছাড়া ফোকাস সেশন শেষ করলাম 🎯\nঅফলাইন স্টাডি টাইমার, স্মার্ট ফ্ল্যাশকার্ড ও ডেইলি প্ল্যানার:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Deep Focus দিয়ে আরও বুদ্ধিমানের মতো পড়ছি — অফলাইন পোমোডোরো টাইমার, স্মার্ট ফ্ল্যাশকার্ড ও টাস্ক এক শান্ত অ্যাপে 📚✨\nGoogle Play-তে বিনামূল্যে চেষ্টা করুন:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus-এ টানা $days দিনের পড়ার স্ট্রিক অর্জন করেছি 📚✨\nবিনামূল্যে ফোকাসের অভ্যাস গড়ুন:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus দিয়ে তৈরি আমার স্টাডি নোট শেয়ার করছি 📖💡\nGoogle Play থেকে বিনামূল্যে ডাউনলোড করুন, অফলাইনে স্মার্টভাবে পড়ুন:';
+
+  @override
+  String get engageShareChallenge =>
+      'আজকের স্টাডি চ্যালেঞ্জ: আপনি কত মিনিট ফোকাস করতে পারবেন? ⏱️🚀\nDeep Focus-এ আমার সঙ্গে যোগ দিন (বিনামূল্যে অফলাইন টাইমার ও ফ্ল্যাশকার্ড):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus-এ “$badge” ব্যাজ পেয়েছি 🏅\nবিনামূল্যে ফোকাসের অভ্যাস গড়ুন:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'টানা $days দিনের পড়ার স্ট্রিক!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 ঘণ্টা ফোকাস';
+
+  @override
+  String get engageBadgeCards => '100টি কার্ড রিভিউ';
+
+  @override
+  String get engageInviteStudy => 'বন্ধুকে একসঙ্গে পড়তে আমন্ত্রণ জানান';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'এই সপ্তাহে Deep Focus-এ আমি $time মনোযোগ দিয়ে পড়েছি 📚✨\nবিনামূল্যে মনোযোগের অভ্যাস গড়ে তোলো:';
+  }
 }

@@ -22,9 +22,6 @@ class AppLocalizationsUz extends AppLocalizations {
   String get navFocus => 'Diqqat';
 
   @override
-  String get navCalendar => 'Taqvim';
-
-  @override
   String get navSpaces => 'Boʻlimlar';
 
   @override
@@ -4329,7 +4326,7 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Pomodoro, teskari sanoq yoki ochiq vaqtni tanlab, «Boshlash» ni bosing; tanaffuslar avtomatik kelishi mumkin. Sozlamalarda yakunlash ovozini tanlash, diqqat paytida «Bezovta qilinmasin» ni yoqish va tabiat tovushlarini har bir seans bilan ijro etish mumkin.';
+      'Pomodoro, teskari sanoq yoki ochiq vaqtni tanlab, «Boshlash» ni bosing; tanaffuslar avtomatik kelishi mumkin. Diqqat ekranida seanslar rejasi ostida yakunlash ovozini va har bir seans uchun tabiat tovushlarini tanlang. Diqqat paytida «Bezovta qilinmasin» ni Sozlamalarda yoqing.';
 
   @override
   String get faqSoundsQ => 'Tabiat tovushlarini aralashtirsa boʻladimi?';
@@ -5103,4 +5100,191 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Oltin';
+
+  @override
+  String get gameSentenceTitle => 'Gapni to‘ldiring';
+
+  @override
+  String get gameNeedSentences =>
+      'Bu o‘yinni o‘ynash uchun misolida so‘z bor kamida 4 ta karta qo‘shing.';
+
+  @override
+  String get gameStatsTitle => 'O\'yinlar';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count raund',
+      one: '1 raund',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'O‘yinlar nima?';
+
+  @override
+  String get faqGamesA =>
+      'Oltita o‘yin takrorlash jadvalingizga tegmasdan to‘plamni mashq qildiradi. Kunlik raund barcha to‘plamlardagi eng qiyin kartalarni aralashtiradi. Medallar eng yaxshi natijani ko‘rsatadi: bronza 60%, kumush 80%, oltin 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Do‘stingizni taklif qiling';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" o‘yinida $total tadan $right tasini topdim. Meni yenga olasizmi?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Kunlik raund tayyor';
+
+  @override
+  String get notifDailyRoundBody => 'Qisqa o‘yin so‘zlaringizni yangi saqlaydi.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Kunlik raund eslatmasi';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Kuniga bir marta, faqat 4 ta karta bilan o‘ynash mumkin bo‘lganda. Odatda o‘chirilgan.';
+
+  @override
+  String get packTopicHome => 'Uy';
+
+  @override
+  String get packTopicLife => 'Hayot';
+
+  @override
+  String get packTopicStudy => 'Taʼlim';
+
+  @override
+  String get packTopicWorld => 'Dunyo';
+
+  @override
+  String get packTopicStudyWork => 'Taʼlim va ish';
+
+  @override
+  String get packTopicDailyLife => 'Kundalik hayot';
+
+  @override
+  String get packTopicBasics => 'Asoslar';
+
+  @override
+  String get packTopicAdvanced => 'Murakkab mavzular';
+
+  @override
+  String get packTopicTravel => 'Sayohat';
+
+  @override
+  String get packTopicWork => 'Ish';
+
+  @override
+  String get packTopicHealth => 'Salomatlik';
+
+  @override
+  String get packTopicCareerTravel => 'Karyera va sayohat';
+
+  @override
+  String get packTopicSocietyTech => 'Jamiyat va texnologiya';
+
+  @override
+  String get packTopicFoodDrink => 'Ovqat va ichimliklar';
+
+  @override
+  String get notifBriefTitle => 'Kuningiz';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Bugungi vazifalar: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Takrorlash kartalari: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Keyingi namoz: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Ertalabki xulosa';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Bugungi vazifalar, takrorlash kartalari va keyingi namoz bitta bildirishnomada';
+
+  @override
+  String get settingsMorningBriefTime => 'Xulosa vaqti';
+
+  @override
+  String get reviewTrickyWord => 'Qiyin so‘z';
+
+  @override
+  String get reviewCalmVisuals => 'Ko‘z qulayligi';
+
+  @override
+  String get reviewTravelMode => 'Sayohat rejimi';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus sizga yordam beryaptimi?';
+
+  @override
+  String get engagePromptBody =>
+      'Agar u o‘qishingizga yordam bersa, tezkor baho yoki do‘stga ulashish biz uchun juda muhim.';
+
+  @override
+  String get engageRate => 'Ilovani baholash';
+
+  @override
+  String get engageDone => 'Boshqa so‘ramaslik';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Deep Focus’da hozirgina chalg‘imasdan $minutes daqiqalik fokus seansini yakunladim 🎯\nOflayn o‘qish taymeri, aqlli kartochkalar va kunlik rejalashtirgich:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Deep Focus bilan aqlliroq o‘qiyman — oflayn Pomodoro taymeri, aqlli kartochkalar va vazifalar bitta sokin ilovada 📚✨\nGoogle Play’da bepul sinab ko‘ring:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus’da ketma-ket $days kunlik o‘qish seriyasiga erishdim 📚✨\nFokus odatini bepul shakllantiring:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus bilan tayyorlagan o‘quv yozuvlarim bilan bo‘lishaman 📖💡\nGoogle Play’dan bepul yuklab, oflayn aqlliroq o‘qing:';
+
+  @override
+  String get engageShareChallenge =>
+      'Bugungi o‘qish musobaqasi: necha daqiqa fokus qila olasiz? ⏱️🚀\nDeep Focus’da men bilan qo‘shiling (bepul oflayn taymer va kartochkalar):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus’da “$badge” nishonini oldim 🏅\nFokus odatini bepul shakllantiring:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days kunlik o‘qish seriyasi!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 soat fokus';
+
+  @override
+  String get engageBadgeCards => '100 ta kartochka takrorlandi';
+
+  @override
+  String get engageInviteStudy => 'Do‘stingizni birga o‘qishga taklif qiling';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Bu hafta Deep Focus bilan $time diqqat bilan o‘qidim 📚✨\nDiqqat odatini bepul shakllantiring:';
+  }
 }
