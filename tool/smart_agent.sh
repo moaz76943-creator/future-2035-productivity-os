@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd ~/projects/future-2035-productivity-os
+[ -f "$HOME/.df_secrets.env" ] && source "$HOME/.df_secrets.env"
 [ -f "tool/config.env" ] && source "tool/config.env"
 
 HEAL_ONLY=0
@@ -26,16 +27,23 @@ AGENT_CMD="${AGENT:-${DEFAULT_AGENT:-gemini}}"
 
 run_model() {
   local prompt="$1"
-  local candidates=("$AGENT_CMD" gemini opencode claude)
+  local candidates=("$AGENT_CMD" gemini api opencode claude)
   local tried=""
   for cmd in "${candidates[@]}"; do
     case " $tried " in *" $cmd "*) continue ;; esac
     tried="$tried $cmd"
-    command -v "$cmd" >/dev/null 2>&1 || continue
-    if [ "$cmd" = "opencode" ]; then
-      opencode run "$prompt" && return 0
+    if [ "$cmd" = "api" ]; then
+      python3 tool/api_runner.py "$prompt" && return 0
+    elif command -v "$cmd" >/dev/null 2>&1; then
+      if [ "$cmd" = "opencode" ]; then
+        opencode run "$prompt" && return 0
+      elif [ "$cmd" = "gemini" ] && [[ "${ACTIVE_MODEL:-}" == gemini-* ]]; then
+        gemini -m "$ACTIVE_MODEL" -p "$prompt" && return 0
+      else
+        "$cmd" -p "$prompt" && return 0
+      fi
     else
-      "$cmd" -p "$prompt" && return 0
+      continue
     fi
     echo "[!] $cmd failed or hit quota, switching to next agent..."
   done

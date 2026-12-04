@@ -1,0 +1,123 @@
+#!/usr/bin/env python3
+import json, os, pathlib, re, sys, urllib.error, urllib.request
+
+def load_env_file(path):
+    p = pathlib.Path(path).expanduser()
+    if not p.exists():
+        return
+    for line in p.read_text(encoding="utf-8", errors="ignore").splitlines():
+        s = line.strip()
+        if not s or s.startswith("#"):
+            continue
+        if s.startswith("export "):
+            s = s[7:].strip()
+        if "=" in s:
+            k, v = s.split("=", 1)
+            os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+
+load_env_file("~/.df_secrets.env")
+load_env_file("tool/config.env")
+
+prompt = " ".join(sys.argv[1:]).strip()
+if not prompt:
+    print("No prompt provided to api_runner")
+    sys.exit(1)
+
+ctx_file = pathlib.Path("tool/task_context.md")
+files_blob = []
+if ctx_file.exists():
+    for line in ctx_file.read_text(encoding="utf-8").splitlines():
+        if line.startswith("- TARGET: "):
+            fp = line.replace("- TARGET: ", "").strip()
+            p = pathlib.Path(fp)
+            if p.exists() and p.is_file():
+                content = p.read_text(encoding="utf-8", errors="ignore")[:14000]
+                files_blob.append(f"=== CURRENT FILE: {fp} ===\n{content}\n=== END FILE ===")
+
+full_prompt = (
+    prompt + "\n\n" + "\n".join(files_blob) +
+    "\n\nCRITICAL OUTPUT FORMAT: Return ONLY modified/created files using exact blocks:\n"
+    "<<<FILE: relative/path/to/file.dart>>>\n"
+    "<full updated file content>\n"
+    "<<<END>>>\n"
+)
+
+provider = os.environ.get("API_PROVIDER", "gemini").lower()
+model = os.environ.get("ACTIVE_MODEL", "gemini-2.5-flash")
+
+def call_openai_compat(url, api_key, model_name, text):
+    headers = {"Content-Type": "application/json"}
+    if api_key:
+        headers["Authorization"] = f"Bearer {api_key}"
+    payload = json.dumps({
+        "model": model_name,
+        "messages": [{"role": "user", "content": text}],
+        "temperature": 0.1,
+    }).encode("utf-8")
+    req = urllib.request.Request(url, data=payload, headers=headers, method="POST")
+    with urllib.request.urlopen(req, timeout=120) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    return data["choices"][0]["message"]["content"]
+
+def call_gemini_rest(model_name, text):
+    keys_raw = os.environ.get("GEMINI_API_KEYS") or os.environ.get("GEMINI_API_KEY", "")
+    keys = [k.strip() for k in keys_raw.split(",") if k.strip()]
+    if not keys:
+        raise RuntimeError("No GEMINI_API_KEY or GEMINI_API_KEYS configured")
+    last_err = None
+    for idx, k in enumerate(keys, 1):
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={k}"
+        payload = json.dumps({"contents": [{"parts": [{"text": text}]}]}).encode("utf-8")
+        req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
+        try:
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            return data["candidates"][0]["content"]["parts"][0]["text"]
+        except urllib.error.HTTPError as e:
+            last_err = e
+            if e.code in (403, 429) and idx < len(keys):
+                print(f"[!] Gemini key #{idx} quota hit, rotating to key #{idx+1}...")
+                continue
+            raise
+    raise last_err
+
+endpoints = {
+    "openrouter": ("https://openrouter.ai/api/v1/chat/completions", os.environ.get("OPENROUTER_API_KEY", "")),
+    "groq": ("https://api.groq.com/openai/v1/chat/completions", os.environ.get("GROQ_API_KEY", "")),
+    "deepseek": ("https://api.deepseek.com/chat/completions", os.environ.get("DEEPSEEK_API_KEY", "")),
+    "openai": ("https://api.openai.com/v1/chat/completions", os.environ.get("OPENAI_API_KEY", "")),
+    "ollama": ("http://127.0.0.1:11434/v1/chat/completions", "ollama"),
+}
+
+if provider == "gemini":
+    reply = call_gemini_rest(model, full_prompt)
+elif provider in endpoints:
+    ep_url, ep_key = endpoints[provider]
+    if not ep_key and provider != "ollama":
+        print(f"Missing API key for provider: {provider}")
+        sys.exit(1)
+    reply = call_openai_compat(ep_url, ep_key, model, full_prompt)
+else:
+    print(f"Unsupported API_PROVIDER: {provider}")
+    sys.exit(1)
+
+blocks = re.findall(r'<<<FILE:\s*([^\n>]+)>>>\n(.*?)\n<<<END>>>', reply, re.S)
+if not blocks:
+    print("API_RUNNER_WARNING: No <<<FILE:...>>> blocks returned.")
+    sys.exit(1)
+
+allowed_prefixes = ("lib/", "test/", "docs/", "tool/", "assets/")
+written = 0
+for raw_path, code in blocks:
+    rel = raw_path.strip().lstrip("./")
+    if ".." in rel or not rel.startswith(allowed_prefixes):
+        print(f"BLOCKED_UNSAFE_PATH: {rel}")
+        continue
+    out_p = pathlib.Path(rel)
+    out_p.parent.mkdir(parents=True, exist_ok=True)
+    out_p.write_text(code.rstrip() + "\n", encoding="utf-8")
+    print(f"API_WROTE: {rel}")
+    written += 1
+
+if written == 0:
+    sys.exit(1)
