@@ -42,17 +42,40 @@ abstract final class Palette {
 
   /// Selectable colours for projects, notebooks, decks, habits.
   static const swatches = <Color>[
-    violet,
-    aurora,
-    turquoise,
-    emerald,
-    champagne,
-    coral,
-    rose,
-    lavender,
-    Color(0xFF0EA5A0),
-    Color(0xFFE76F51),
+    Color(0xFFEF5350), // coral red
+    Color(0xFFFF7043), // orange
+    Color(0xFFF59E0B), // amber
+    Color(0xFF10B981), // emerald
+    Color(0xFF0D9488), // deep teal
+    Color(0xFF06B6D4), // cyan
+    Color(0xFF3B82F6), // royal blue
+    Color(0xFF6366F1), // indigo
+    Color(0xFF8B5CF6), // violet
+    Color(0xFFEC4899), // pink
+    Color(0xFFE11D48), // berry
+    Color(0xFF64748B), // slate
   ];
+
+  /// Index of the swatch matching [argb]; colours saved by older versions
+  /// (no longer in [swatches]) map to the nearest swatch so one orb is
+  /// always highlighted. The stored value itself is never rewritten.
+  static int swatchIndexFor(int argb) {
+    final exact = swatches.indexWhere((c) => c.toARGB32() == argb);
+    if (exact >= 0) return exact;
+    final c = Color(argb);
+    var best = 0;
+    var bestD = double.infinity;
+    for (var i = 0; i < swatches.length; i++) {
+      final s = swatches[i];
+      final dr = (s.r - c.r) * 0.30, dg = (s.g - c.g) * 0.59, db = (s.b - c.b) * 0.11;
+      final d = dr * dr + dg * dg + db * db;
+      if (d < bestD) {
+        bestD = d;
+        best = i;
+      }
+    }
+    return best;
+  }
 }
 
 /// The colour identity of each functional area.

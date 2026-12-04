@@ -46,8 +46,8 @@ class ColorSwatchPicker extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    // First match only, so a repeated colour can never light two orbs.
-    final selected = Palette.swatches.indexWhere((c) => c.toARGB32() == value);
+    // Exactly one orb lights up; legacy colours map to the nearest swatch.
+    final selected = Palette.swatchIndexFor(value);
     return Wrap(
       spacing: Space.xs,
       runSpacing: Space.xs,
@@ -87,7 +87,7 @@ class _Orb extends StatelessWidget {
         color: Colors.white.withValues(alpha: selected ? 0.92 : 0.7),
         border: Border.all(
           color: selected ? color : Colors.white.withValues(alpha: 0.9),
-          width: selected ? 2.2 : 1.2,
+          width: selected ? 3 : 1.2,
         ),
         boxShadow: [
           BoxShadow(
@@ -110,7 +110,12 @@ class _Orb extends StatelessWidget {
           ),
         ),
         child: selected
-            ? const Icon(Icons.check_rounded, size: 18, color: Colors.white)
+            ? const Icon(
+                Icons.check_rounded,
+                size: 20,
+                color: Colors.white,
+                shadows: [Shadow(color: Color(0x66000000), blurRadius: 3)],
+              )
             : null,
       ),
     );
