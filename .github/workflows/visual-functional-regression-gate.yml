@@ -12,6 +12,10 @@ permissions:
   # gitleaks-action lists the PR's commits on pull_request events.
   pull-requests: read
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   regression_gate:
     runs-on: ubuntu-24.04
