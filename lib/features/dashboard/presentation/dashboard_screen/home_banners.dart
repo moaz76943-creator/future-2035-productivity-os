@@ -92,24 +92,77 @@ class _HomeBanners extends ConsumerWidget {
   }
 }
 
-/// Full-resolution banner art with its exact pixel size, so the card ratio
-/// always equals the picture ratio (no stretch, no crop). [textFlex] is the
-/// share (out of 100) of the clean area next to the artwork that holds text.
+/// Full-resolution banner art with its exact pixel size (transparent rounded
+/// corners are baked in), so the card ratio always equals the picture ratio
+/// (no stretch, no crop). [textFlex] is the share (out of 100) of the clean
+/// area next to the artwork that holds text.
 enum _BannerArt {
-  calendar(DeepFocusAssets.bannerCalendar, 2078, 757, 40),
-  goals(DeepFocusAssets.bannerGoals, 2149, 732, 50),
-  notes(DeepFocusAssets.bannerNotes, 2172, 724, 36),
-  habits(DeepFocusAssets.bannerHabits, 2172, 724, 54),
-  sounds(DeepFocusAssets.bannerSounds, 2172, 724, 41);
+  calendar(DeepFocusAssets.bannerCalendar, 2222, 710, 42),
+  goals(DeepFocusAssets.bannerGoals, 2102, 672, 50),
+  notes(DeepFocusAssets.bannerNotes, 2122, 678, 35),
+  habits(DeepFocusAssets.bannerHabits, 2094, 669, 54),
+  sounds(DeepFocusAssets.bannerSounds, 2120, 677, 40);
 
   const _BannerArt(this.asset, this.width, this.height, this.textFlex);
+
+  /// Corner radius of the artwork in source pixels.
+  static const double cornerPx = 150;
 
   final String asset;
   final int width;
   final int height;
   final int textFlex;
+}
 
-  double get aspectRatio => width / height;
+/// Shared card frame for every picture banner: exact art ratio, corner radius
+/// scaled from the source pixels, a soft teal shadow and the tap ripple.
+class _BannerFrame extends StatelessWidget {
+  const _BannerFrame({
+    required this.aspectRatio,
+    required this.cornerFraction,
+    required this.onTap,
+    required this.child,
+  });
+
+  final double aspectRatio;
+
+  /// Corner radius as a fraction of the card width.
+  final double cornerFraction;
+  final VoidCallback onTap;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    return AspectRatio(
+      aspectRatio: aspectRatio,
+      child: LayoutBuilder(
+        builder: (context, box) {
+          final radius = BorderRadius.circular(box.maxWidth * cornerFraction);
+          return DecoratedBox(
+            decoration: BoxDecoration(
+              borderRadius: radius,
+              boxShadow: const [
+                BoxShadow(color: Color(0x240D7A7E), blurRadius: 16, offset: Offset(0, 6)),
+              ],
+            ),
+            child: ClipRRect(
+              borderRadius: radius,
+              child: Stack(
+                fit: StackFit.expand,
+                children: [
+                  child,
+                  Material(
+                    type: MaterialType.transparency,
+                    child: InkWell(borderRadius: radius, onTap: onTap),
+                  ),
+                ],
+              ),
+            ),
+          );
+        },
+      ),
+    );
+  }
 }
 
 /// The 3D artwork sits on the left. In RTL the text takes the clean right
@@ -131,78 +184,71 @@ class _HomeBanner extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final lux = context.lux;
     final ltr = Directionality.of(context) == TextDirection.ltr;
     final image = Image.asset(
       art.asset,
       filterQuality: FilterQuality.high,
       isAntiAlias: true,
-      fit: BoxFit.cover,
+      fit: BoxFit.fill, // the card ratio equals the art ratio: never distorts
       excludeFromSemantics: true,
-      errorBuilder: (_, _, _) => ColoredBox(color: lux.surface),
+      errorBuilder: (_, _, _) => const SizedBox.shrink(),
     );
     return Semantics(
       button: true,
       label: '$title, $subtitle',
       excludeSemantics: true,
-      child: AspectRatio(
-        aspectRatio: art.aspectRatio,
+      child: _BannerFrame(
+        aspectRatio: art.width / art.height,
+        cornerFraction: _BannerArt.cornerPx / art.width,
+        onTap: onTap,
         child: Stack(
           fit: StackFit.expand,
           children: [
-            // The art carries its own rounded frame: no extra border here.
             ltr ? Transform.flip(flipX: true, child: image) : image,
-            Positioned.fill(
-              child: Material(
-                type: MaterialType.transparency,
-                child: InkWell(
-                  borderRadius: BorderRadius.circular(Radii.lg),
-                  onTap: onTap,
-                  child: Padding(
-                    padding: const EdgeInsetsDirectional.only(start: Space.md, end: Space.sm),
-                    child: Row(
-                      children: [
-                        Expanded(
-                          flex: art.textFlex,
-                          // Shrinks (never clips) when a large font would not fit the fixed-ratio art.
-                          child: LayoutBuilder(
-                            builder: (context, box) => FittedBox(
-                              fit: BoxFit.scaleDown,
-                              alignment: AlignmentDirectional.centerStart,
-                              child: SizedBox(
-                                width: box.maxWidth,
-                                child: Column(
-                                  mainAxisAlignment: MainAxisAlignment.center,
-                                  crossAxisAlignment: CrossAxisAlignment.start,
-                                  children: [
-                                    Text(
-                                      title,
-                                      maxLines: 1,
-                                      overflow: TextOverflow.ellipsis,
-                                      style: context.text.titleMedium?.copyWith(
-                                        color: DeepFocusVisuals.textDark,
-                                        fontWeight: FontWeight.w800,
-                                      ),
-                                    ),
-                                    const SizedBox(height: 2),
-                                    Text(
-                                      subtitle,
-                                      maxLines: 2,
-                                      overflow: TextOverflow.ellipsis,
-                                      style: context.text.bodySmall?.copyWith(
-                                        color: DeepFocusVisuals.textDark.withValues(alpha: 0.82),
-                                      ),
-                                    ),
-                                  ],
+            IgnorePointer(
+              child: Padding(
+                padding: const EdgeInsetsDirectional.only(start: Space.md, end: Space.sm),
+                child: Row(
+                  children: [
+                    Expanded(
+                      flex: art.textFlex,
+                      // Shrinks (never clips) when a large font would not fit the fixed-ratio art.
+                      child: LayoutBuilder(
+                        builder: (context, box) => FittedBox(
+                          fit: BoxFit.scaleDown,
+                          alignment: AlignmentDirectional.centerStart,
+                          child: SizedBox(
+                            width: box.maxWidth,
+                            child: Column(
+                              mainAxisAlignment: MainAxisAlignment.center,
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text(
+                                  title,
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: context.text.titleMedium?.copyWith(
+                                    color: DeepFocusVisuals.textDark,
+                                    fontWeight: FontWeight.w800,
+                                  ),
                                 ),
-                              ),
+                                const SizedBox(height: 2),
+                                Text(
+                                  subtitle,
+                                  maxLines: 2,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: context.text.bodySmall?.copyWith(
+                                    color: DeepFocusVisuals.textDark.withValues(alpha: 0.82),
+                                  ),
+                                ),
+                              ],
                             ),
                           ),
                         ),
-                        Spacer(flex: 100 - art.textFlex),
-                      ],
+                      ),
                     ),
-                  ),
+                    Spacer(flex: 100 - art.textFlex),
+                  ],
                 ),
               ),
             ),
