@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd ~/projects/future-2035-productivity-os
+python3 tool/skeleton_guard.py
+python3 tool/code_xray.py
+python3 tool/contract_guard.py check

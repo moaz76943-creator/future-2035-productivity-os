@@ -58,5 +58,21 @@ else:
         if info["used_by"]:
             out.append(f"  DO NOT BREAK CALLERS ({len(info['used_by'])}): {', '.join(info['used_by'][:6])}")
 
+arb = pathlib.Path("lib/l10n/app_en.arb")
+if arb.exists() and keywords:
+    try:
+        arb_data = json.loads(arb.read_text(encoding="utf-8"))
+        matched_keys = [k for k in arb_data if not k.startswith("@") and any(kw in k.lower() for kw in keywords)]
+        if matched_keys:
+            out.append(f"\nValid AppLocalizations keys (use ONLY real keys): {', '.join(matched_keys[:20])}")
+    except Exception:
+        pass
+
+routes_f = pathlib.Path("lib/app/routing/routes.dart")
+if routes_f.exists():
+    r_syms = re.findall(r'static\s+const\s+(?:String\s+)?([a-zA-Z0-9_]+)', routes_f.read_text(encoding="utf-8", errors="ignore"))
+    if r_syms:
+        out.append(f"Valid AppRoutes constants: {', '.join(r_syms[:25])}")
+
 pathlib.Path("tool/task_context.md").write_text("\n".join(out) + "\n", encoding="utf-8")
-print(f"SLICED_CONTEXT: {len(top)} target modules selected")
+print(f"SLICED_CONTEXT: {len(top)} target modules + grounded keys")
