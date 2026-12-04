@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+echo "[Guard] Running fast_check before commit..."
+if ! bash tool/fast_check.sh; then
+  echo ""
+  echo "[BLOCKED] Commit stopped by project guardrails."
+  echo "Fix the error above (max 400 lines, part files, L10n, or goldens) then commit again."
+  exit 1
+fi

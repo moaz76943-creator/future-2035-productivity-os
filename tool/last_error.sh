@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+RUN_ID="${1:-}"
+if [ -z "$RUN_ID" ]; then
+  RUN_ID=$(gh run list --limit 15 --json databaseId,conclusion \
+    --jq '([.[] | select(.conclusion == "failure")][0].databaseId) // empty')
+fi
+
+if [ -z "$RUN_ID" ]; then
+  echo "NO_FAILED_RUNS_FOUND"
+  exit 0
+fi
+
+echo "=== FAILED RUN SUMMARY (COPY TO AI AGENT) ==="
+gh run view "$RUN_ID" --json databaseId,workflowName,headBranch,status,conclusion,url \
+  --jq '"Run ID: \(.databaseId)\nWorkflow: \(.workflowName)\nBranch: \(.headBranch)\nStatus: \(.status)/\(.conclusion)\nURL: \(.url)"'
+echo "--- ERROR LINES ---"
+ERR=$(gh run view "$RUN_ID" --log-failed 2>/dev/null \
+  | grep -E "error •|warning •|Error:|Exception:|FAILED|exit code|AssertionError|Null check operator|The following" \
+  | head -n 30 || true)
+if [ -n "$ERR" ]; then
+  echo "$ERR"
+else
+  gh run view "$RUN_ID" --log-failed 2>/dev/null | tail -n 30
+fi
+echo "============================================="
