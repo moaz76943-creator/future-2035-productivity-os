@@ -35,7 +35,7 @@ jobs:
     timeout-minutes: 45
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
@@ -43,6 +43,13 @@ jobs:
           flutter-version: '3.50.0'
           channel: stable
           cache: true
+
+      - name: Cache Pub packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.pub-cache
+          key: pub-${{ runner.os }}-${{ hashFiles('pubspec.lock') }}
+          restore-keys: pub-${{ runner.os }}-
 
       - name: Resolve dependencies
         run: flutter pub get --enforce-lockfile
@@ -79,7 +86,7 @@ jobs:
       contents: write
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Java 17
         uses: actions/setup-java@v4
@@ -108,6 +115,22 @@ jobs:
           test -x android/gradlew
           test -s android/gradle/wrapper/gradle-wrapper.jar
           grep -F 'gradle-9.5.0-all.zip' android/gradle/wrapper/gradle-wrapper.properties
+
+      - name: Cache Pub packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.pub-cache
+          key: pub-${{ runner.os }}-${{ hashFiles('pubspec.lock') }}
+          restore-keys: pub-${{ runner.os }}-
+
+      - name: Cache Gradle
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ runner.os }}-${{ hashFiles('pubspec.lock', 'tool/bootstrap_android_wrapper.sh') }}
+          restore-keys: gradle-${{ runner.os }}-
 
       - name: Resolve dependencies
         run: flutter pub get --enforce-lockfile

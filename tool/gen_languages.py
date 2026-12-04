@@ -42,6 +42,8 @@ def covered(font, text):
         if not unicodedata.category(ch)[0] in 'LM':
             continue  # punctuation, symbols and digits fall back harmlessly
         c = ord(ch)
+        if 0xFE00 <= c <= 0xFE0F:
+            continue  # variation selectors (emoji style) draw no glyph of their own
         if not any(a <= c <= b for a, b in ranges):
             missing.add(ch)
     return missing

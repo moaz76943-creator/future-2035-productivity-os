@@ -116,7 +116,7 @@ extension _ReviewViews on _ReviewScreenState {
           padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.lg),
           child: _flipped
               ? _ReviewAnswerViews(this)._afterAnswer(card)
-              : _ReviewAnswerViews(this)._beforeAnswer(card),
+              : _beforeAnswer(card),
         ),
       ],
     );
