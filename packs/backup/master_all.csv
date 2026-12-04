@@ -75298,6 +75298,7 @@ tg,tg_0117,3,n,home,garden_clean,مشط حديقة,чангол,/tʃanɡol/
 tg,tg_0118,3,n,home,garden_clean,عربة يدوية,арабаи дастии боғдорӣ,/arabai dastii boʁdori/
 tg,tg_0119,3,n,home,garden_clean,سماد طبيعي,компост,/kompost/
 tg,tg_0120,3,n,home,garden_clean,مقص تقليم,қайчи буриш,/qajtʃi buriʃ/
+tg,tg_0720,2,n,home,garden_clean,مشبك غسيل,кирбанд,/kirband/
 tg,tg_0121,1,n,home,kitchen,مطبخ,ошхона,/oʃxona/
 tg,tg_0122,1,n,home,kitchen,طبق,табақ,/tabaq/
 tg,tg_0123,1,n,home,kitchen,كوب,пиёла,/piyola/
@@ -81476,6 +81477,7 @@ ug,ug_0533,3,n,study,school,محاضرة,لۇكسىيە,/luksijæ/
 ug,ug_0534,3,n,study,school,بحث علمي,تەتقىقات,/tætʁiqɑt/
 ug,ug_0535,3,n,study,school,تخرج,پۈتتۈرۈش,/pyttyryʃ/
 ug,ug_0692,2,n,study,school,سبورة,oq تاقتا,/aq taqta/
+ug,ug_0716,1,n,study,school,امتحان,ئىمتىھان,/imtimhan/
 ug,ug_0536,1,n,world,animals_plants,قطة,مۈشۈك,/myʃyk/
 ug,ug_0537,1,n,world,animals_plants,كلب,ئىت,/it/
 ug,ug_0538,1,n,world,animals_plants,طائر,قۇش,/quʃ/
@@ -88588,6 +88590,186 @@ zu,zu_0447,2,n,study,numbers_time,تقويم,ikhalenda,/ikʰalénda/
 zu,zu_0448,2,n,study,numbers_time,جدول مواعيد,uhlelo,/uɬélo/
 zu,zu_0449,2,n,study,numbers_time,فصل الربيع,intwasahlobo,/intwasahlóbo/
 zu,zu_0450,2,n,study,numbers_time,فصل الصيف,ihlobo,/iɬóbo/
+zu,zu_0521,2,n,study,numbers_time,فصل الخريف,ukuwindla,/ukuwindla/
+zu,zu_0522,2,n,study,numbers_time,فصل الشتاء,ubusika,/ubusika/
+zu,zu_0523,3,n,study,numbers_time,عقد زمني,ishumi leminyaka,/iʃumi leminjaka/
+zu,zu_0524,3,n,study,numbers_time,قرن زمني,ikhulu leminyaka,/ikulu leminjaka/
+zu,zu_0525,3,n,study,numbers_time,موعد نهائي,umhla wokugcina,/umɬa wokugcina/
+zu,zu_0526,1,n,study,office_tech,حاسوب,ikhompyutha,/ikompuːta/
+zu,zu_0527,1,n,study,office_tech,هاتف,ucingo,/uʨingo/
+zu,zu_0528,1,n,study,office_tech,شاشة,isikrini,/isikrini/
+zu,zu_0529,1,n,study,office_tech,لوحة مفاتيح,ibhodi yokhiye,/iɓodi jokiːje/
+zu,zu_0530,1,n,study,office_tech,فأرة حاسوب,igundane,/igundane/
+zu,zu_0531,1,n,study,office_tech,إنترنت,inethiwekhi,/inetiwekhi/
+zu,zu_0532,1,n,study,office_tech,مكتب,itafula,/itafula/
+zu,zu_0533,1,n,study,office_tech,ورقة,iphepha,/ipepa/
+zu,zu_0534,1,n,study,office_tech,ملف,ifayela,/ifajela/
+zu,zu_0535,1,n,study,office_tech,رسالة,umyalezo,/umjalezo/
+zu,zu_0536,1,n,study,office_tech,بريد إلكتروني,i-imeyili,/iimejili/
+zu,zu_0537,1,n,study,office_tech,بطارية,ibhethri,/iɓetri/
+zu,zu_0538,1,n,study,office_tech,شاحن,ishaja,/iʃaja/
+zu,zu_0539,2,n,study,office_tech,حاسوب محمول,ikhompyutha ephathekayo,/ikompuːta epathekayo/
+zu,zu_0540,2,n,study,office_tech,جهاز لوحي,ithebhulethi,/itebhuleti/
+zu,zu_0541,2,n,study,office_tech,طابعة,umshini wokunyathelisa,/umʃini wokunjathelisa/
+zu,zu_0542,2,n,study,office_tech,مجلد,ifolda,/ifolda/
+zu,zu_0543,2,n,study,office_tech,كلمة مرور,iphasiwedi,/ipasiwedi/
+zu,zu_0544,2,n,study,office_tech,موقع إلكتروني,izingosi zenethiwekhi,/izingosi zenetiwekhi/
+zu,zu_0545,2,n,study,office_tech,تطبيق,uhlelo lokusebenza,/uhlelo lokusebenza/
+zu,zu_0546,2,n,study,office_tech,سماعات رأس,izindlebe,/izindleɓe/
+zu,zu_0547,2,n,study,office_tech,مكبر صوت,isipikha,/isipika/
+zu,zu_0548,2,n,study,office_tech,كاميرا,ikhamera,/ikamera/
+zu,zu_0549,2,n,study,office_tech,دباسة,umshini wokuhlanganisa,/umʃini wokuhlanganisa/
+zu,zu_0550,2,n,study,office_tech,مشبك ورق,isiphequluli sephepha,/isipequluli sepepa/
+zu,zu_0551,3,n,study,office_tech,برمجيات,isoftware,/isoftware/
+zu,zu_0552,3,n,study,office_tech,عتاد حاسوب,i-hardware,/ihaadweere/
+zu,zu_0553,3,n,study,office_tech,قاعدة بيانات,isizindalwazi,/isizindalwazi/
+zu,zu_0554,3,n,study,office_tech,نسخة احتياطية,ikhophi yasenqolobaneni,/ikopi jasenqolobaneːni/
+zu,zu_0555,3,n,study,office_tech,تحديث,ukuvuselela,/ukuvuselela/
+zu,zu_0556,1,phr,study,polite_phrases,مرحباً,sawubona,/sawubona/
+zu,zu_0557,1,phr,study,polite_phrases,صباح الخير,sawubona ekuseni,/sawubona ekuseni/
+zu,zu_0558,1,phr,study,polite_phrases,مساء الخير,lotjhani,/lotʄani/
+zu,zu_0559,1,phr,study,polite_phrases,تصبح على خير,lala kahle,/lala kaɬe/
+zu,zu_0560,1,phr,study,polite_phrases,من فضلك,ngiyacela,/ngijaʨela/
+zu,zu_0561,1,phr,study,polite_phrases,شكراً لك,ngiyabonga,/ngijaɓonga/
+zu,zu_0562,1,phr,study,polite_phrases,عفواً,wamukelekile,/wamukelekile/
+zu,zu_0563,1,phr,study,polite_phrases,لو سمحت,uxolo,/uʃolo/
+zu,zu_0564,1,phr,study,polite_phrases,أنا آسف,ngiyaxolisa,/ngijaxolisa/
+zu,zu_0565,1,phr,study,polite_phrases,إلى اللقاء,sala kahle,/sala kaɬe/
+zu,zu_0566,1,phr,study,polite_phrases,نعم,yebo,/jeɓo/
+zu,zu_0567,1,phr,study,polite_phrases,لا,cha,/tʃa/
+zu,zu_0568,2,phr,study,polite_phrases,كيف حالك,unjani,/unjani/
+zu,zu_0569,2,phr,study,polite_phrases,أنا بخير,ngikhona,/ngikona/
+zu,zu_0570,2,phr,study,polite_phrases,تشرفت بلقائك,ngijabule ukukwazi,/ngijaɓule ukukwazi/
+zu,zu_0571,2,phr,study,polite_phrases,أراك لاحقاً,ngizokubona kamuva,/ᵑɡi.zo.ku.ˈbo.na ka.ˈmu.va/
+zu,zu_0572,2,phr,study,polite_phrases,اعتن بنفسك,zinakekele,/zi.na.ke.ˈke.le/
+zu,zu_0573,2,phr,study,polite_phrases,لا مشكلة,akunankinga,/a.ku.na.ˈni.ᵑɡa/
+zu,zu_0574,2,phr,study,polite_phrases,بالتأكيد,impela,/im.ˈpe.la/
+zu,zu_0575,2,phr,study,polite_phrases,عمل رائع,usenbenzile,/u.sen.bɛn.ˈzi.le/
+zu,zu_0576,3,phr,study,polite_phrases,أقدر مساعدتك,ngiyakubonga ukusiza kwakho,/ᵑɡi.ja.ku.ˈbo.ŋɡa u.ku.ˈsi.za ˈkwa.xɔ/
+zu,zu_0577,3,phr,study,polite_phrases,هل يمكنك المساعدة,ungangisiza,/u.ŋɡa.ˈŋɡi.si.za/
+zu,zu_0578,3,phr,study,polite_phrases,يوم سعيد لك,ube nosuku oluhle,/u.ˈbe no.ˈsu.ku o.ˈɬu.ɬe/
+zu,zu_0579,3,phr,study,polite_phrases,أتمنى لك التوفيق,ngifisela impumelelo,/ᵑɡi.fi.ˈse.la im.pu.me.ˈle.lo/
+zu,zu_0580,3,phr,study,polite_phrases,أشكرك جزيلاً,ngiyabonga kakhulu,/ᵑɡi.ja.ˈbo.ŋɡa ka.ˈxu.lu/
+zu,zu_0581,1,n,study,school,مدرسة,isikole,/i.si.ˈko.le/
+zu,zu_0582,1,n,study,school,كتاب,incwadi,/in.ˈcwadi/
+zu,zu_0583,1,n,study,school,دفتر,incwadi yokubhala,/in.ˈcwadi jo.ˈbha.la/
+zu,zu_0584,1,n,study,school,قلم حبر,ipeni,/i.ˈpe.ni/
+zu,zu_0585,1,n,study,school,قلم رصاص,ucingo,/u.ˈci.ŋɡo/
+zu,zu_0586,1,n,study,school,ممحاة,iresipoti,/i.re.si.ˈpo.ti/
+zu,zu_0587,1,n,study,school,مسطرة,irula,/i.ˈru.la/
+zu,zu_0588,1,n,study,school,حقيبة ظهر,isikhwama,/i.ˈsi.xwa.ma/
+zu,zu_0589,1,n,study,school,فصل دراسي,igumbi lokufundela,/i.ˈɡu.mbi lo.ku.fun.ˈde.la/
+zu,zu_0590,1,n,study,school,معلم,uthisha,/u.ˈtʰi.ʃa/
+zu,zu_0591,1,n,study,school,طالب,umfundi,/um.ˈfu.ndi/
+zu,zu_0592,1,n,study,school,درس,isifundo,/i.si.ˈfu.ndo/
+zu,zu_0593,1,n,study,school,واجب منزلي,umsebenzi wasekhaya,/um.se.ˈbɛn.zi wa.se.ˈkʰa.ja/
+zu,zu_0594,1,n,study,school,امتحان,uhlolo,/u.ˈɬo.lo/
+zu,zu_0595,1,n,study,school,مكتبة,umtapo wolwazi,/um.ˈta.po wo.ˈlwa.zi/
+zu,zu_0596,2,n,study,school,جامعة,inyuvesi,/i.nju.ˈve.si/
+zu,zu_0597,2,n,study,school,سبورة,ibhodi elimhlophe,/i.ˈb̥o.di e.li.ˈmɬo.pʰe/
+zu,zu_0598,2,n,study,school,مبراة,uloloshi,/u.lo.ˈlo.ʃi/
+zu,zu_0599,2,n,study,school,مقص ورق,isikele,/i.ˈsi.ke.le/
+zu,zu_0600,2,n,study,school,صمغ,iglu,/i.ˈɡlu/
+zu,zu_0601,2,n,study,school,قاموس,isichazamazwi,/i.si.t͡ʃa.za.ma.ˈzwi/
+zu,zu_0602,2,n,study,school,صفحة,ikhasi,/i.ˈkʰa.si/
+zu,zu_0603,2,n,study,school,مادة دراسية,isifundo,/i.si.ˈfu.ndo/
+zu,zu_0604,2,n,study,school,درجة علمية,ibanga,/i.ˈba.ŋɡa/
+zu,zu_0605,2,n,study,school,شهادة,isitifiketi,/i.si.ti.fi.ˈke.ti/
+zu,zu_0606,2,n,study,school,مختبر,ilabhu,/i.ˈla.b̥u/
+zu,zu_0607,3,n,study,school,منهج دراسي,uhlelo lwezifundo,/u.ˈɬe.lo lwe.zi.ˈfu.ndo/
+zu,zu_0608,3,n,study,school,محاضرة,inkulumo,/i.nku.ˈlu.mo/
+zu,zu_0609,3,n,study,school,بحث علمي,ucwaningo,/u.cwa.ˈni.ŋɡo/
+zu,zu_0610,3,n,study,school,تخرج,ukuphothula iziqu,/u.ku.pʰo.ˈtʰu.la i.ˈzi.qu/
+zu,zu_0611,1,n,world,animals_plants,قطة,ikati,/i.ˈka.ti/
+zu,zu_0612,1,n,world,animals_plants,كلب,inja,/i.ˈn͡dʒa/
+zu,zu_0613,1,n,world,animals_plants,طائر,inyoni,/i.ˈɲo.ni/
+zu,zu_0614,1,n,world,animals_plants,حصان,ihhashi,/i.ˈhːa.ʃi/
+zu,zu_0615,1,n,world,animals_plants,بقرة,inkomo,/i.n.ˈko.mo/
+zu,zu_0616,1,n,world,animals_plants,خروف,imvu,/i.ˈmvu/
+zu,zu_0617,1,n,world,animals_plants,جمل,ikamela,/i.ka.ˈme.la/
+zu,zu_0618,1,n,world,animals_plants,أسد,ibhubesi,/i.b̥u.ˈbe.si/
+zu,zu_0619,1,n,world,animals_plants,فيل,indlovu,/i.n.ˈd͡ɮo.vu/
+zu,zu_0620,1,n,world,animals_plants,أرنب,unogwaja,/u.no.ˈɡwa.d͡ʒa/
+zu,zu_0621,1,n,world,animals_plants,بطة,idada,/iˈɗaːɗa/
+zu,zu_0622,1,n,world,animals_plants,نحلة,inyosi,/iˈɲoːsi/
+zu,zu_0623,1,n,world,animals_plants,فراشة,uvemvane,/uˈvɛmvaːne/
+zu,zu_0624,1,n,world,animals_plants,نبات,isitshalo,/isiˈtʃaːlo/
+zu,zu_0625,1,n,world,animals_plants,ورقة شجر,iqabunga,/iːˈɠaːbuŋga/
+zu,zu_0626,2,n,world,animals_plants,زرافة,indlulamithi,/iːndluːlaˈmiːti/
+zu,zu_0627,2,n,world,animals_plants,غزال,insephe,/iˈnseːpʰe/
+zu,zu_0628,2,n,world,animals_plants,سلحفاة,ufudu,/uˈfuːdu/
+zu,zu_0629,2,n,world,animals_plants,دلفين,undosi,/uˈn̩doːsi/
+zu,zu_0630,2,n,world,animals_plants,حوت,umkhovu,/uˈm̩kʰoːvu/
+zu,zu_0631,2,n,world,animals_plants,نسر,ukhozi,/uˈkʰoːzi/
+zu,zu_0632,2,n,world,animals_plants,حمامة,ijuba,/iˈdʒuːba/
+zu,zu_0633,2,n,world,animals_plants,نملة,intuthwane,/inˈtʰutʰwaːne/
+zu,zu_0634,2,n,world,animals_plants,بذرة,inhlamvu,/inˈɬaːmvu/
+zu,zu_0635,2,n,world,animals_plants,جذر,impande,/imˈpaːnde/
+zu,zu_0636,2,n,world,animals_plants,غصن,igatsha,/iˈɡatʃa/
+zu,zu_0637,3,n,world,animals_plants,بطريق,upengwini,/uˈpɛŋɡwini/
+zu,zu_0638,3,n,world,animals_plants,صقر,ukhozi,/uˈkʰoːzi/
+zu,zu_0639,3,n,world,animals_plants,نخلة,isundu,/iˈsuːndu/
+zu,zu_0640,3,n,world,animals_plants,مرجان,umcoral,/uˈmoːral/
+zu,zu_0641,1,n,world,city_directions,مدينة,umuzi,/uˈmuːzi/
+zu,zu_0642,1,n,world,city_directions,قرية,umzana,/uˈmzaːna/
+zu,zu_0643,1,n,world,city_directions,شارع,umgwaqo,/uˈmɡwaːqo/
+zu,zu_0644,1,n,world,city_directions,منزل,indlu,/iːndlu/
+zu,zu_0645,1,n,world,city_directions,مبنى,isakhiwo,/isaˈkʰiːwo/
+zu,zu_0646,1,n,world,city_directions,مستشفى,isibhedlela,/isibeːˈɗɛːla/
+zu,zu_0647,1,n,world,city_directions,سوق,imakethe,/iˈmaːkɛtɛ/
+zu,zu_0648,1,n,world,city_directions,متجر,isitolo,/isiˈtɔːlo/
+zu,zu_0649,1,n,world,city_directions,حديقة عامة,ipaki,/iˈpaːki/
+zu,zu_0650,1,n,world,city_directions,جسر,ibhuloho,/iːˈbʰuːloho/
+zu,zu_0651,1,n,world,city_directions,يمين,kwesokunene,/kwɛsoːkuˈneːne/
+zu,zu_0652,1,n,world,city_directions,يسار,kwesokunxele,/kwɛsoːkuˈn̩xɛːlɛ/
+zu,zu_0653,1,n,world,city_directions,شمال,enyakatho,/ɛɲaˈkaːtʰo/
+zu,zu_0654,1,n,world,city_directions,جنوب,eningizimu,/ɛniŋgiˈziːmu/
+zu,zu_0655,1,n,world,city_directions,شرق,empumalanga,/ɛmpumaˈlaːŋga/
+zu,zu_0656,1,n,world,city_directions,غرب,entshonalanga,/ɛntʃonaˈlaːŋga/
+zu,zu_0657,2,n,world,city_directions,صيدلية,ikhemisi,/iˈkʰɛːmisi/
+zu,zu_0658,2,n,world,city_directions,مخبز,ibhikawozi,/iːbʰiˈkaːwozi/
+zu,zu_0659,2,n,world,city_directions,مطعم,indawo yokudlela,/inˈdaːwo joːkuˈɗɛːla/
+zu,zu_0660,2,n,world,city_directions,متحف,imyuziyamu,/iːmjuˈziːjamu/
+zu,zu_0661,2,n,world,city_directions,مكتب بريد,iposini,/iˈpoːsini/
+zu,zu_0662,2,n,world,city_directions,رصيف مشاة,umendo,/uˈmɛːndo/
+zu,zu_0663,2,n,world,city_directions,تقاطع طرق,umhlangano,/umɬaˈŋaːno/
+zu,zu_0664,2,n,world,city_directions,إشارة مرور,irobhothi,/iˈɾoːbʰoti/
+zu,zu_0665,2,n,world,city_directions,وسط المدينة,idolobha,/iˈdoːloɓa/
+zu,zu_0666,2,n,world,city_directions,ميدان عام,isikwele,/isiˈkʷɛːlɛ/
+zu,zu_0667,3,n,world,city_directions,موقف سيارات,indawo yokupaka,/inˈdaːwo joːkuˈpaːka/
+zu,zu_0668,3,n,world,city_directions,حي سكني,ilokishi,/iˈloːkiʃi/
+zu,zu_0669,3,n,world,city_directions,نفق,umhubhe,/uˈmʱuːbʰɛ/
+zu,zu_0670,3,n,world,city_directions,ممر مشاة,owokuweqa,/oːwokuˈwɛːqa/
+zu,zu_0671,1,n,world,jobs_sports,طبيب,udokotela,/uɠoɠotela/
+zu,zu_0672,1,n,world,jobs_sports,مهندس,unjiniyela,/unjinjijela/
+zu,zu_0673,1,n,world,jobs_sports,ممرض,umahlengikazi,/umaɬeŋɠikaɠi/
+zu,zu_0674,1,n,world,jobs_sports,مزارع,umlimi,/umlimi/
+zu,zu_0675,1,n,world,jobs_sports,طباخ,umpheki,/umɸeki/
+zu,zu_0676,1,n,world,jobs_sports,طيار,umshayeli wendiza,/umʃajeli wendiɠa/
+zu,zu_0677,1,n,world,jobs_sports,نجار,umbazi,/umbaɠi/
+zu,zu_0678,1,n,world,jobs_sports,خياط,umthungi,/umtuŋgi/
+zu,zu_0679,1,n,world,jobs_sports,رياضة,ezemidlalo,/eɠemidlalo/
+zu,zu_0680,1,n,world,jobs_sports,كرة قدم,ibhola lezinyawo,/iɓola leɠinjawo/
+zu,zu_0681,1,n,world,jobs_sports,سباحة,ukubhukuda,/uɠuɓuɠuda/
+zu,zu_0682,1,n,world,jobs_sports,جري,ukugijima,/uɠugijima/
+zu,zu_0683,1,n,world,jobs_sports,كرة سلة,ibhola lombasi,/iɓola lombasi/
+zu,zu_0684,1,n,world,jobs_sports,فريق,iqembu,/iɠembu/
+zu,zu_0685,1,n,world,jobs_sports,ملعب,inkundla,/iŋkuɠla/
+zu,zu_0686,2,n,world,jobs_sports,مبرمج,unjiniyela wamakhompyutha,/unjinjijela wamaɠompjuta/
+zu,zu_0687,2,n,world,jobs_sports,عالم,ososayensi,/ososajensi/
+zu,zu_0688,2,n,world,jobs_sports,معماري,umdwebi wezakhiwo,/umdweɓi weɠaɠiwo/
+zu,zu_0689,2,n,world,jobs_sports,طبيب أسنان,udokotela wamazinyo,/uɠoɠotela wamaɠinjo/
+zu,zu_0690,2,n,world,jobs_sports,كهربائي,ukasentshini,/uɠasentʃini/
+zu,zu_0691,2,n,world,jobs_sports,سباك,umpopoma,/umpopoma/
+zu,zu_0692,2,n,world,jobs_sports,مدرب رياضي,umqeqeshi,/umɠeɠeʃi/
+zu,zu_0693,2,n,world,jobs_sports,كرة طائرة,ibhola lezandla,/iɓola leɠandla/
+zu,zu_0694,2,n,world,jobs_sports,تنس,ithenisi,/itenisi/
+zu,zu_0695,2,n,world,jobs_sports,ركوب الدراجات,ukugibela ibhayisikili,/uɠugibela iɓajisiɠili/
+zu,zu_0696,2,n,world,jobs_sports,تسلق الجبال,ukukhuphuka izintaba,/uɠuɠuɸuɠa iɠintaba/
+zu,zu_0697,3,n,world,jobs_sports,صيدلي,usosayensi wemithi,/ososajensi wemiði/
+zu,zu_0698,3,n,world,jobs_sports,مترجم,umhumushi,/umhumuʃi/
+zu,zu_0699,3,n,world,jobs_sports,رماية بالقوس,ukudubula ngumcibisholo,/uɠudubuɠa ŋumciɓiʃolo/
+zu,zu_0700,3,n,world,jobs_sports,ميدالية,indondo,/indoɠo/
 zu,zu_0451,2,n,world,materials_shop,رمل,isihlabathi,/iːsiːɬaːbaːtʰi/
 zu,zu_0452,2,n,world,materials_shop,إيصال شراء,irisidi,/iːriːsiːdi/
 zu,zu_0453,2,n,world,materials_shop,خصم سعر,isaphulelo,/iːsaːpʰuːleːlo/
@@ -88598,6 +88780,26 @@ zu,zu_0457,3,n,world,materials_shop,ألمنيوم,i-aliminiyam,/iːaːliːmiːn
 zu,zu_0458,3,n,world,materials_shop,رخام,imabula,/iːmaːbuːla/
 zu,zu_0459,3,n,world,materials_shop,ضمان منتج,iwaranti,/iːwaːraːnti/
 zu,zu_0460,3,n,world,materials_shop,فاتورة,i-invoyisi,/iːiːnvoːjiːsi/
+zu,zu_0701,1,n,world,materials_shop,خشب,isikhuni,/isiɠuni/
+zu,zu_0702,1,n,world,materials_shop,معدن,insimbi,/insimbi/
+zu,zu_0703,1,n,world,materials_shop,بلاستيك,ipulasitiki,/ipulaɠistiɠi/
+zu,zu_0704,1,n,world,materials_shop,حجر,itshe,/itʃe/
+zu,zu_0705,1,n,world,materials_shop,قطن,ukotini,/uɠotini/
+zu,zu_0706,1,n,world,materials_shop,صوف,uboya,/uɓoja/
+zu,zu_0707,1,n,world,materials_shop,جلد طبيعي,isikhumba,/isiɠuɓa/
+zu,zu_0708,1,n,world,materials_shop,سعر,intengo,/inteŋgo/
+zu,zu_0709,1,n,world,materials_shop,نقود,imali,/imali/
+zu,zu_0710,1,n,world,materials_shop,صندوق,ibhokisi,/iɓoɠisi/
+zu,zu_0711,1,n,world,materials_shop,وزن,isisindo,/isisindo/
+zu,zu_0712,1,n,world,materials_shop,حجم,usayizi,/usajiɠi/
+zu,zu_0713,1,n,world,materials_shop,طول,ubude,/uɓude/
+zu,zu_0714,1,n,world,materials_shop,متر,imitha,/imiða/
+zu,zu_0715,1,n,world,materials_shop,كيلوغرام,ikhilogramu,/iɠiloɠramu/
+zu,zu_0716,2,n,world,materials_shop,حرير,isilika,/isiliɠa/
+zu,zu_0717,2,n,world,materials_shop,مطاط,irebula,/ireɓula/
+zu,zu_0718,2,n,world,materials_shop,فولاذ,insimbi eqinile,/insimbi eɠinile/
+zu,zu_0719,2,n,world,materials_shop,نحاس,ithusi,/ituusi/
+zu,zu_0720,2,n,world,materials_shop,طين,ubumba,/uɓuɓa/
 zu,zu_0461,1,n,world,nature_weather,شمس,ilanga,/iːlaːŋga/
 zu,zu_0462,1,n,world,nature_weather,قمر,inyanga,/iːɲaːŋga/
 zu,zu_0463,1,n,world,nature_weather,نجم,inkanyezi,/iːŋkaːɲeːzi/
