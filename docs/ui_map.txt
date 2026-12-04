@@ -116,7 +116,7 @@
    293 lib/features/dashboard/presentation/dashboard_screen/header.dart  [_Header,_FocusSection,_TodaySection]
    186 lib/features/dashboard/presentation/dashboard_screen/home_banners.dart  [_HomeBanners,_HomeBanner]
    115 lib/features/dashboard/presentation/dashboard_screen/home_header.dart  [_MountainHeader]
-   111 lib/features/dashboard/presentation/dashboard_screen/quick_actions.dart  [_QuickActions,_ActionArt]
+   121 lib/features/dashboard/presentation/dashboard_screen/quick_actions.dart  [_QuickActions,_ActionArt]
     82 lib/features/dashboard/presentation/dashboard_screen/quick_focus_banner.dart  [_QuickFocusBanner]
     20 lib/features/dashboard/presentation/dashboard_screen/stats.dart  [_HeroBackdrop]
    107 lib/features/dashboard/presentation/dashboard_screen.dart  [DashboardScreen]
