@@ -23,7 +23,7 @@ void main() {
     ('ar', const Size(360, 740)),
   ]) {
     testWidgets(
-      'four luminous action cards, art 720:560, no overflow ($locale ${size.width.toInt()})',
+      'four luminous action cards, art 720:468, no overflow ($locale ${size.width.toInt()})',
       (tester) async {
         await _open(tester, locale, size);
         expect(tester.takeException(), isNull);
@@ -39,7 +39,7 @@ void main() {
           final art = tester.getSize(find.descendant(of: f, matching: find.byType(AspectRatio)));
           expect(
             art.width / art.height,
-            closeTo(720 / 560, 0.01),
+            closeTo(720 / 468, 0.01),
             reason: '$k keeps the art ratio',
           );
           rects.add(tester.getRect(f));
