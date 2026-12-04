@@ -31,7 +31,8 @@ class NoteCard extends ConsumerWidget {
         ? l10n.notesUpdatedAt(context.fmt.relativeDay(updated, now), context.fmt.time(updated))
         : context.fmt.relativeDay(updated, now);
 
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.notes.a,
       accent: accent,
       padding: const EdgeInsetsDirectional.fromSTEB(Space.md, Space.sm, Space.xxs, Space.xxs),
       semanticLabel: title ?? preview,

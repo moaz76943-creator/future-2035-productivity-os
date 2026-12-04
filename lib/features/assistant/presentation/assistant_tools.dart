@@ -26,18 +26,18 @@ import '../data/remote_assistant.dart';
 import '../domain/day_planner.dart';
 import '../domain/note_extractors.dart';
 import '../domain/workload.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 part 'assistant_tools/plan_day_sheet.dart';
 part 'assistant_tools/make_cards_sheet.dart';
 part 'assistant_tools/summarize_sheet_state.dart';
 
 /// Opens a tool in a tall bottom sheet.
-Future<void> showToolSheet(BuildContext context, Widget child) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showToolSheet(BuildContext context, Widget child) => showAppSheet<void>(
   context: context,
   isScrollControlled: true,
   showDragHandle: true,
-  useSafeArea: true,
   builder: (_) => FractionallySizedBox(heightFactor: 0.92, child: child),
 );
 

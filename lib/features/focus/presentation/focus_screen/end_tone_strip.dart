@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../../app/localization/app_format.dart';
 import '../../../../core/design_system/app_theme.dart';
+import '../../../../core/design_system/components/luminous_glass_card.dart';
 import '../../../../core/design_system/tokens.dart';
 import '../../../../core/speech/audio_service.dart';
 import '../../../settings/application/settings_providers.dart';
@@ -48,8 +49,9 @@ class EndToneStrip extends ConsumerWidget {
           runSpacing: Space.xs,
           children: [
             for (final t in EndTone.values)
-              ChoiceChip(
+              LuminousChoiceChip(
                 key: Key('focusTone_${t.name}'),
+                accentColor: ModuleHue.focus.a,
                 label: Text(endToneName(l10n, t)),
                 selected: t == current,
                 onSelected: (_) => pick(t),

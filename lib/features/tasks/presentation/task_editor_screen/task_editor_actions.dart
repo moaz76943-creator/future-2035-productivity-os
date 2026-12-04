@@ -155,9 +155,9 @@ extension _TaskEditorActions on _TaskEditorScreenState {
   Future<void> _pickReminder() async {
     final l10n = context.l10n;
     final due = _due;
-    final choice = await showModalBottomSheet<Object>(
-      useRootNavigator: true,
+    final choice = await showAppSheet<Object>(
       context: context,
+      isScrollControlled: true,
       showDragHandle: true,
       builder: (ctx) => SafeArea(
         child: SingleChildScrollView(

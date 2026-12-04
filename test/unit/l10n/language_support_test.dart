@@ -30,7 +30,14 @@ void main() {
   test('tool/data/l10n_support.json matches the framework', () {
     final material = (support['material'] as List).cast<String>().toSet();
     final cupertino = (support['cupertino'] as List).cast<String>().toSet();
-    for (final code in {...material, 'ckb', 'ha', 'yo', 'so', ...AppLocales.all.map((l) => l.tag)}) {
+    for (final code in {
+      ...material,
+      'ckb',
+      'ha',
+      'yo',
+      'so',
+      ...AppLocales.all.map((l) => l.tag),
+    }) {
       final locale = Locale(code.split('-').first);
       expect(
         GlobalMaterialLocalizations.delegate.isSupported(locale),

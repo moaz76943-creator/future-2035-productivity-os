@@ -8,6 +8,7 @@ import '../../core/design_system/app_theme.dart';
 import '../../core/design_system/tokens.dart';
 import '../../core/transfer/transfer_model.dart';
 import '../../core/transfer/transfer_service.dart';
+import '../../core/design_system/components/app_sheet.dart';
 
 /// A group of export buttons ("This note", "All notes", or one per screen).
 class ExportGroup {
@@ -45,11 +46,9 @@ Future<void> showTransferSheet(
   Future<int> Function(PickedFile file)? onImport,
 }) {
   final messenger = ScaffoldMessenger.maybeOf(context);
-  return showModalBottomSheet<void>(
-    useRootNavigator: true,
+  return showAppSheet<void>(
     context: context,
     showDragHandle: true,
-    useSafeArea: true,
     isScrollControlled: true,
     builder: (sheet) => _TransferSheet(
       exports: exports,

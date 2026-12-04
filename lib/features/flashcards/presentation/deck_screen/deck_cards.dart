@@ -19,8 +19,6 @@ extension _DeckCards on _DeckScreenState {
                   compact: true,
                   title: l10n.deckCards(0),
                   message: l10n.deckEmptyCards,
-                  actionLabel: l10n.cardNew,
-                  onAction: () => showCardForm(context, deckId: deck.id),
                 ),
               ),
             );
@@ -77,56 +75,42 @@ extension _DeckCards on _DeckScreenState {
                 ),
               ),
               SliverToBoxAdapter(child: _viewControls(prefs)),
-              // Quiet filters: small, borderless, only the chosen one is tinted.
+              // Filters: the shared pill (solid teal when chosen, white when idle).
               SliverToBoxAdapter(
                 child: SizedBox(
-                  height: 46,
-                  child: ChipTheme(
-                    data: ChipTheme.of(context).copyWith(
-                      side: BorderSide.none,
-                      backgroundColor: Colors.transparent,
-                      selectedColor: ModuleHue.flashcards.a.withValues(alpha: 0.12),
-                      showCheckmark: false,
-                      labelStyle: context.text.labelMedium?.copyWith(color: context.lux.ink2),
-                      secondaryLabelStyle: context.text.labelMedium?.copyWith(
-                        color: ModuleHue.flashcards.a,
-                        fontWeight: FontWeight.w700,
-                      ),
-                      padding: const EdgeInsets.symmetric(horizontal: Space.xxs),
-                    ),
-                    child: ListView(
-                      key: const Key('cardFilters'),
-                      scrollDirection: Axis.horizontal,
-                      padding: const EdgeInsets.fromLTRB(Space.page, Space.xs, Space.page, 0),
-                      children: [
-                        for (final f in _CardFilter.values)
-                          Padding(
-                            padding: const EdgeInsetsDirectional.only(end: Space.xs),
-                            child: ChoiceChip(
-                              key: Key('cardFilter_${f.name}'),
-                              label: Text(switch (f) {
-                                _CardFilter.all => l10n.filterAll,
-                                _CardFilter.newCards => l10n.deckNewCards,
-                                _CardFilter.due => l10n.deckDue,
-                                _CardFilter.hard => l10n.flashcardsHard,
-                                _CardFilter.favorites => l10n.flashcardsFavorites,
-                                _CardFilter.suspended => l10n.flashcardsSuspendedFilter,
-                              }),
-                              selected: _filter == f,
-                              onSelected: (_) => _update(() => _filter = f),
-                            ),
+                  height: 56,
+                  child: ListView(
+                    key: const Key('cardFilters'),
+                    scrollDirection: Axis.horizontal,
+                    padding: const EdgeInsets.fromLTRB(Space.page, Space.xxs, Space.page, 0),
+                    children: [
+                      for (final f in _CardFilter.values)
+                        Padding(
+                          padding: const EdgeInsetsDirectional.only(end: Space.xs),
+                          child: LuminousChoiceChip(
+                            key: Key('cardFilter_${f.name}'),
+                            label: Text(switch (f) {
+                              _CardFilter.all => l10n.filterAll,
+                              _CardFilter.newCards => l10n.deckNewCards,
+                              _CardFilter.due => l10n.deckDue,
+                              _CardFilter.hard => l10n.flashcardsHard,
+                              _CardFilter.favorites => l10n.flashcardsFavorites,
+                              _CardFilter.suspended => l10n.flashcardsSuspendedFilter,
+                            }),
+                            selected: _filter == f,
+                            onSelected: (_) => _update(() => _filter = f),
                           ),
-                        for (final t in tags)
-                          Padding(
-                            padding: const EdgeInsetsDirectional.only(end: Space.xs),
-                            child: FilterChip(
-                              label: Text('#$t'),
-                              selected: _tag == t,
-                              onSelected: (on) => _update(() => _tag = on ? t : null),
-                            ),
+                        ),
+                      for (final t in tags)
+                        Padding(
+                          padding: const EdgeInsetsDirectional.only(end: Space.xs),
+                          child: LuminousChoiceChip(
+                            label: Text('#$t'),
+                            selected: _tag == t,
+                            onSelected: (on) => _update(() => _tag = on ? t : null),
                           ),
-                      ],
-                    ),
+                        ),
+                    ],
                   ),
                 ),
               ),
@@ -134,7 +118,7 @@ extension _DeckCards on _DeckScreenState {
                 SliverToBoxAdapter(
                   child: Padding(
                     padding: const EdgeInsets.fromLTRB(Space.page, Space.sm, Space.page, 0),
-                    child: LuxCard(
+                    child: LuminousGlassCard(
                       key: const Key('bulkBar'),
                       elevated: false,
                       padding: const EdgeInsets.symmetric(horizontal: Space.xs, vertical: 2),

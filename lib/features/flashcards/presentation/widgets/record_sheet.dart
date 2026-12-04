@@ -7,17 +7,17 @@ import '../../../../app/localization/app_format.dart';
 import '../../../../core/design_system/app_theme.dart';
 import '../../../../core/design_system/tokens.dart';
 import '../../../../core/speech/audio_recorder.dart';
+import '../../../../core/design_system/components/app_sheet.dart';
 
 /// Shows the running recording (already started) with Stop and Cancel.
 /// Returns the recorded bytes, or null when cancelled or nothing was recorded.
 /// Stops by itself at [maxDuration], as the native recorder does.
 Future<Uint8List?> showRecordSheet(BuildContext context, AudioRecorder recorder) =>
-    showModalBottomSheet<Uint8List>(
-      useRootNavigator: true,
+    showAppSheet<Uint8List>(
       context: context,
+      isScrollControlled: true,
       isDismissible: false,
       enableDrag: false,
-      useSafeArea: true,
       builder: (_) => _RecordSheet(recorder: recorder),
     );
 

@@ -963,8 +963,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get noteTitleHint => 'Titel';
 
   @override
-  String get noteBodyHint =>
-      'Schreib los…';
+  String get noteBodyHint => 'Schreib los…';
 
   @override
   String get noteFavorite => 'Favorit';
@@ -3131,9 +3130,6 @@ class AppLocalizationsDe extends AppLocalizations {
   String get cardFieldExplanation => 'Erklärung';
 
   @override
-  String get cardFieldPronunciation => 'Aussprache';
-
-  @override
   String get cardFieldNotes => 'Zusätzliche Notizen';
 
   @override
@@ -3872,28 +3868,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get flashListenEmpty => 'Keine Karten zum Anhören.';
 
   @override
-  String get flashViewTable => 'Tabelle';
-
-  @override
-  String get flashViewCards => 'Karten';
-
-  @override
   String get flashSwapSides => 'Spalten tauschen';
-
-  @override
-  String get flashSort => 'Sortieren';
-
-  @override
-  String get flashSortNewest => 'Neueste zuerst';
-
-  @override
-  String get flashSortAlpha => 'A bis Z';
-
-  @override
-  String get flashSortDue => 'Fällige zuerst';
-
-  @override
-  String get flashSortHard => 'Schwerste zuerst';
 
   @override
   String get flashPasteCards => 'Karten einfügen';
@@ -3909,9 +3884,6 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get flashToday => 'Heute';
-
-  @override
-  String get flashStudyNow => 'Lernen';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4674,13 +4646,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get flashShareDeck => 'Stapel mit einem Freund teilen';
 
   @override
-  String get flashSortManual => 'Meine Reihenfolge (ziehen)';
-
-  @override
   String get flashReorderHint => 'Halte den Griff und ziehe eine Karte, um sie zu verschieben.';
-
-  @override
-  String get flashReorderNeedsAll => 'Lösche Suche und Filter, um Karten zu ziehen.';
 
   @override
   String get flashDragHandle => 'Zum Verschieben ziehen';
@@ -4951,18 +4917,6 @@ class AppLocalizationsDe extends AppLocalizations {
   String get flashArrangeDecks => 'Stapel ordnen';
 
   @override
-  String get flashDeckActions => 'Stapeloptionen';
-
-  @override
-  String get starterBrowse => 'Fertige Stapel';
-
-  @override
-  String get starterBrowseHint => 'Mit einem Tippen hinzufügen und loslernen';
-
-  @override
-  String get dashOpenDecks => 'Deine Karten öffnen';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'Stimme $n';
   }
@@ -4974,11 +4928,6 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Pause starten';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Fang jetzt an, dann bist du um $time mit allem fertig';
-  }
 
   @override
   String get focusCalmPacing => 'Ruhiges Tempo';
@@ -5003,177 +4952,12 @@ class AppLocalizationsDe extends AppLocalizations {
       'Im immersiven Modus: Display nach unten startet, Hochnehmen pausiert';
 
   @override
-  String get guardTitle => 'Ablenkungsschutz';
-
-  @override
-  String get guardSubtitle => 'Ablenkende Apps pausieren, während du dich konzentrierst';
-
-  @override
-  String get guardSwitch => 'Ablenkende Apps pausieren';
-
-  @override
-  String get guardSwitchHint => 'Während Fokussitzungen und deiner Zeitschutz-Stunden';
-
-  @override
-  String get guardNeedsAccess =>
-      'Braucht den Bedienungshilfen-Schalter: Tippe, um ihn einzuschalten';
-
-  @override
-  String get guardDisclosureTitle => 'So funktioniert der Schutz';
-
-  @override
-  String get guardDisclosureBody =>
-      'Um die Apps zu pausieren, die du wählst, nutzt Deep Focus den Bedienungshilfendienst von Android, um zu sehen, welche App geöffnet ist. Mit „Shorts und Reels schließen“ prüft er außerdem, ob ein Kurzvideo-Player auf dem Bildschirm ist.\n\nEr liest keinen Text, speichert nichts von dem, was er sieht, und sendet nichts: Alles bleibt auf deinem Telefon. Du kannst ihn jederzeit in den Einstellungen für Bedienungshilfen ausschalten.';
-
-  @override
-  String get guardAgree => 'Zustimmen und Einstellungen öffnen';
-
-  @override
-  String get guardModeGentle => 'Sanft';
-
-  @override
-  String get guardModeStrict => 'Streng';
-
-  @override
-  String get guardGentleHint => 'Eine 5-sekündige Atempause, dann entscheidest du';
-
-  @override
-  String get guardStrictHint => 'Gewählte Apps bleiben geschlossen, bis die Fokuszeit endet';
-
-  @override
-  String get guardApps => 'Zu pausierende Apps';
-
-  @override
-  String get guardAppsAllowed => 'Erlaubte Apps';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count Apps',
-      one: '1 App',
-      zero: 'Noch keine gewählt',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Nur gewählte Apps erlauben';
-
-  @override
-  String get guardAllowlistHint =>
-      'Alle anderen Apps werden pausiert; Anrufe, Einstellungen und Tastatur funktionieren immer';
-
-  @override
-  String get guardShorts => 'Shorts und Reels schließen';
-
-  @override
-  String get guardShortsHint =>
-      'Immer, wenn der Schutz an ist. Ohne Gewähr: Diese Apps ändern sich oft';
-
-  @override
-  String get guardSchedule => 'Zeitschutz';
-
-  @override
-  String get guardScheduleHint =>
-      'Auch an festen Tagen und Stunden schützen, etwa für Schule oder Arbeit';
-
-  @override
-  String get guardFrom => 'Von';
-
-  @override
-  String get guardTo => 'Bis';
-
-  @override
-  String get guardSearchApps => 'Apps suchen';
-
-  @override
-  String get guardNoApps => 'Keine Apps gefunden';
-
-  @override
-  String get guardPrivacy =>
-      'Läuft nur auf deinem Telefon: Der Schutz sieht, welche App geöffnet ist, nie ihren Inhalt, und sendet nichts.';
-
-  @override
-  String get guardBreathe => 'Einatmen… und ausatmen';
-
-  @override
-  String get guardQuestion => 'Brauchst du diese App gerade?';
-
-  @override
-  String get guardBackToFocus => 'Zurück zum Fokus';
-
-  @override
-  String get guardOpenFive => '5 Minuten öffnen';
-
-  @override
-  String get guardStrictBody => 'Diese App ist pausiert, bis deine Fokuszeit endet.';
-
-  @override
-  String get guardShortsClosed => 'Kurzvideos sind geschlossen, solange der Schutz an ist';
-
-  @override
-  String get faqGuardQ => 'Wie stoppe ich ablenkende Apps, während ich mich konzentriere?';
-
-  @override
-  String get faqGuardA =>
-      'Öffne Fokus → die Timer-Einstellungen → Ablenkungsschutz. Wähle die Apps, dann Sanft (5 Sekunden Atmen und die Frage „Brauchst du diese App gerade?“) oder Streng (sie bleiben geschlossen). Er wirkt während Fokussitzungen und mit Zeitschutz an den Tagen und Stunden, die du festlegst. „Nur gewählte Apps erlauben“ pausiert alles andere; Anrufe, Einstellungen und Tastatur funktionieren immer. Android fragt einmal, ob du den Schutz in den Bedienungshilfen einschaltest. Er sieht nur, welche App geöffnet ist, und sendet nichts.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Verschoben nach $name';
   }
 
   @override
   String get notesDragHint => 'Halte eine Notiz gedrückt und ziehe sie auf ein Notizbuch';
-
-  @override
-  String get guardReviewCards => 'Stattdessen Karten lernen';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count Karten warten auf dich',
-      one: '1 Karte wartet auf dich',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Notfall: 10 Sekunden halten';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Weiter halten… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Diese Woche';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count Pausen',
-      one: '1 Pause',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count-mal zurück zum Fokus',
-      one: 'einmal zurück zum Fokus',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Wörter umbenennen';
@@ -5239,4 +5023,94 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Die Wörter für diese Sprache werden noch vorbereitet.';
+
+  @override
+  String get flashViewTable => 'Tabelle';
+
+  @override
+  String get flashViewCards => 'Karten';
+
+  @override
+  String get flashSort => 'Sortieren';
+
+  @override
+  String get flashSortNewest => 'Neueste zuerst';
+
+  @override
+  String get flashSortAlpha => 'A bis Z';
+
+  @override
+  String get flashSortDue => 'Fällige zuerst';
+
+  @override
+  String get flashSortHard => 'Schwerste zuerst';
+
+  @override
+  String get flashStudyNow => 'Lernen';
+
+  @override
+  String get flashSortManual => 'Meine Reihenfolge (ziehen)';
+
+  @override
+  String get flashReorderNeedsAll => 'Lösche Suche und Filter, um Karten zu ziehen.';
+
+  @override
+  String get flashDeckActions => 'Stapeloptionen';
+
+  @override
+  String get starterBrowse => 'Fertige Stapel';
+
+  @override
+  String get starterBrowseHint => 'Mit einem Tippen hinzufügen und loslernen';
+
+  @override
+  String get dashOpenDecks => 'Deine Karten öffnen';
+
+  @override
+  String get flashGamesTitle => 'Spiele';
+
+  @override
+  String get gameMatchTitle => 'Paare zuordnen';
+
+  @override
+  String get gameDrillTitle => 'Schnelltraining';
+
+  @override
+  String get gameMatchHint => 'Tippe auf ein Wort und dann auf seine Bedeutung.';
+
+  @override
+  String get gameNeedCards => 'Füge mindestens 4 Karten hinzu, um dieses Spiel zu spielen.';
+
+  @override
+  String get gamePlayAgain => 'Nochmal spielen';
+
+  @override
+  String get gameTypeTitle => 'Antwort eintippen';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Diese Karten sind schwer zu tippen (Kanji oder Kana). Probiere Paare zuordnen oder Schnelltraining.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Bestwert: $percent%';
+  }
+
+  @override
+  String get gameDailyTitle => 'Tagesrunde';
+
+  @override
+  String get gameDailyHint => '10 deiner schwersten Karten aus jedem Stapel.';
+
+  @override
+  String get gameBlitzTitle => 'Zeitchallenge';
+
+  @override
+  String get gameLevelBronze => 'Bronzemedaille';
+
+  @override
+  String get gameLevelSilver => 'Silbermedaille';
+
+  @override
+  String get gameLevelGold => 'Goldmedaille';
 }

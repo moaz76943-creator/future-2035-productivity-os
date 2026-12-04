@@ -966,8 +966,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get noteTitleHint => 'Rubrik';
 
   @override
-  String get noteBodyHint =>
-      'Börja skriva…';
+  String get noteBodyHint => 'Börja skriva…';
 
   @override
   String get noteFavorite => 'Favorit';
@@ -3119,9 +3118,6 @@ class AppLocalizationsSv extends AppLocalizations {
   String get cardFieldExplanation => 'Förklaring';
 
   @override
-  String get cardFieldPronunciation => 'Uttal';
-
-  @override
   String get cardFieldNotes => 'Ytterligare anteckningar';
 
   @override
@@ -3857,28 +3853,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get flashListenEmpty => 'Inga kort att lyssna på.';
 
   @override
-  String get flashViewTable => 'Tabell';
-
-  @override
-  String get flashViewCards => 'Kort';
-
-  @override
   String get flashSwapSides => 'Byt plats på kolumnerna';
-
-  @override
-  String get flashSort => 'Sortera';
-
-  @override
-  String get flashSortNewest => 'Nyast först';
-
-  @override
-  String get flashSortAlpha => 'A till Ö';
-
-  @override
-  String get flashSortDue => 'Att repetera först';
-
-  @override
-  String get flashSortHard => 'Svåraste först';
 
   @override
   String get flashPasteCards => 'Klistra in kort';
@@ -3894,9 +3869,6 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get flashToday => 'I dag';
-
-  @override
-  String get flashStudyNow => 'Plugga';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4658,13 +4630,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get flashShareDeck => 'Dela kortleken med en vän';
 
   @override
-  String get flashSortManual => 'Min ordning (dra)';
-
-  @override
   String get flashReorderHint => 'Håll i handtaget och dra ett kort för att flytta det.';
-
-  @override
-  String get flashReorderNeedsAll => 'Rensa sökning och filter för att kunna dra korten.';
 
   @override
   String get flashDragHandle => 'Dra för att flytta';
@@ -4934,18 +4900,6 @@ class AppLocalizationsSv extends AppLocalizations {
   String get flashArrangeDecks => 'Ordna kortlekar';
 
   @override
-  String get flashDeckActions => 'Alternativ för kortlek';
-
-  @override
-  String get starterBrowse => 'Färdiga kortlekar';
-
-  @override
-  String get starterBrowseHint => 'Lägg till en med ett tryck och börja lära dig';
-
-  @override
-  String get dashOpenDecks => 'Öppna dina kort';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'Röst $n';
   }
@@ -4957,11 +4911,6 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Starta paus';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Börjar du nu blir du klar med allt kl. $time';
-  }
 
   @override
   String get focusCalmPacing => 'Lugnt tempo';
@@ -4986,174 +4935,12 @@ class AppLocalizationsSv extends AppLocalizations {
       'I uppslukande läge: skärmen nedåt startar, att lyfta telefonen pausar';
 
   @override
-  String get guardTitle => 'Distraktionsskydd';
-
-  @override
-  String get guardSubtitle => 'Pausa distraherande appar medan du fokuserar';
-
-  @override
-  String get guardSwitch => 'Pausa distraherande appar';
-
-  @override
-  String get guardSwitchHint => 'Under fokussessioner och dina Tidsskydd-timmar';
-
-  @override
-  String get guardNeedsAccess => 'Kräver tillgänglighetsreglaget: tryck för att slå på det';
-
-  @override
-  String get guardDisclosureTitle => 'Så fungerar skyddet';
-
-  @override
-  String get guardDisclosureBody =>
-      'För att pausa apparna du väljer använder Deep Focus Androids tillgänglighetstjänst för att se vilken app som är öppen. Med \"Stäng Shorts och Reels\" påslaget kontrollerar den också om en spelare för korta videor visas på skärmen.\n\nDen läser ingen text, sparar inget av det den ser och skickar ingenting någonstans: allt stannar på telefonen. Du kan stänga av den när som helst i tillgänglighetsinställningarna.';
-
-  @override
-  String get guardAgree => 'Godkänn och öppna inställningar';
-
-  @override
-  String get guardModeGentle => 'Mild';
-
-  @override
-  String get guardModeStrict => 'Strikt';
-
-  @override
-  String get guardGentleHint => 'En andningspaus på 5 sekunder, sedan väljer du';
-
-  @override
-  String get guardStrictHint => 'Valda appar förblir stängda tills fokustiden är slut';
-
-  @override
-  String get guardApps => 'Appar att pausa';
-
-  @override
-  String get guardAppsAllowed => 'Tillåtna appar';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count appar',
-      one: '1 app',
-      zero: 'Inga valda än',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Tillåt bara valda appar';
-
-  @override
-  String get guardAllowlistHint =>
-      'Alla andra appar pausas; samtal, inställningar och tangentbordet fungerar alltid';
-
-  @override
-  String get guardShorts => 'Stäng Shorts och Reels';
-
-  @override
-  String get guardShortsHint => 'Så länge skyddet är på. Så gott det går: apparna ändras ofta';
-
-  @override
-  String get guardSchedule => 'Tidsskydd';
-
-  @override
-  String get guardScheduleHint => 'Skydda också vissa dagar och tider, som skola eller jobb';
-
-  @override
-  String get guardFrom => 'Från';
-
-  @override
-  String get guardTo => 'Till';
-
-  @override
-  String get guardSearchApps => 'Sök appar';
-
-  @override
-  String get guardNoApps => 'Inga appar hittades';
-
-  @override
-  String get guardPrivacy =>
-      'Fungerar bara på telefonen: skyddet ser vilken app som är öppen, aldrig vad den innehåller, och skickar ingenting.';
-
-  @override
-  String get guardBreathe => 'Andas in… och ut';
-
-  @override
-  String get guardQuestion => 'Behöver du den här appen nu?';
-
-  @override
-  String get guardBackToFocus => 'Tillbaka till fokus';
-
-  @override
-  String get guardOpenFive => 'Öppna i 5 minuter';
-
-  @override
-  String get guardStrictBody => 'Appen är pausad tills din fokustid är slut.';
-
-  @override
-  String get guardShortsClosed => 'Korta videor stängs medan skyddet är på';
-
-  @override
-  String get faqGuardQ => 'Hur stoppar jag distraherande appar när jag fokuserar?';
-
-  @override
-  String get faqGuardA =>
-      'Öppna Fokus → timerinställningarna → Distraktionsskydd. Välj apparna och sedan Mild (5 sekunders andning och frågan \"Behöver du den här appen nu?\") eller Strikt (de förblir stängda). Det fungerar under fokussessioner och, med Tidsskydd, på de dagar och tider du anger. \"Tillåt bara valda appar\" pausar allt annat; samtal, inställningar och tangentbordet fungerar alltid. Android ber dig en gång att slå på skyddet i tillgänglighetsinställningarna. Det ser bara vilken app som är öppen och skickar ingenting.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Flyttad till $name';
   }
 
   @override
   String get notesDragHint => 'Håll i en anteckning och dra den till en anteckningsbok';
-
-  @override
-  String get guardReviewCards => 'Repetera kort i stället';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count kort väntar på dig',
-      one: '1 kort väntar på dig',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Nödläge: håll in i 10 sekunder';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Fortsätt hålla… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Den här veckan';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count pauser',
-      one: '1 paus',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'tillbaka till fokus $count gånger',
-      one: 'tillbaka till fokus en gång',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Byt namn på ord';
@@ -5219,4 +5006,94 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Orden för det här språket förbereds fortfarande.';
+
+  @override
+  String get flashViewTable => 'Tabell';
+
+  @override
+  String get flashViewCards => 'Kort';
+
+  @override
+  String get flashSort => 'Sortera';
+
+  @override
+  String get flashSortNewest => 'Nyast först';
+
+  @override
+  String get flashSortAlpha => 'A till Ö';
+
+  @override
+  String get flashSortDue => 'Att repetera först';
+
+  @override
+  String get flashSortHard => 'Svåraste först';
+
+  @override
+  String get flashStudyNow => 'Plugga';
+
+  @override
+  String get flashSortManual => 'Min ordning (dra)';
+
+  @override
+  String get flashReorderNeedsAll => 'Rensa sökning och filter för att kunna dra korten.';
+
+  @override
+  String get flashDeckActions => 'Alternativ för kortlek';
+
+  @override
+  String get starterBrowse => 'Färdiga kortlekar';
+
+  @override
+  String get starterBrowseHint => 'Lägg till en med ett tryck och börja lära dig';
+
+  @override
+  String get dashOpenDecks => 'Öppna dina kort';
+
+  @override
+  String get flashGamesTitle => 'Spel';
+
+  @override
+  String get gameMatchTitle => 'Para ihop';
+
+  @override
+  String get gameDrillTitle => 'Snabbträning';
+
+  @override
+  String get gameMatchHint => 'Tryck på ett ord och sedan på dess betydelse.';
+
+  @override
+  String get gameNeedCards => 'Lägg till minst 4 kort för att spela det här spelet.';
+
+  @override
+  String get gamePlayAgain => 'Spela igen';
+
+  @override
+  String get gameTypeTitle => 'Skriv svaret';
+
+  @override
+  String get gameTypeUnsupported =>
+      'De här korten är svåra att skriva (kanji eller kana). Prova Para ihop eller Snabbträning.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Bäst: $percent%';
+  }
+
+  @override
+  String get gameDailyTitle => 'Dagens runda';
+
+  @override
+  String get gameDailyHint => '10 av dina svåraste kort från varje lek.';
+
+  @override
+  String get gameBlitzTitle => 'Tidsutmaning';
+
+  @override
+  String get gameLevelBronze => 'Bronsmedalj';
+
+  @override
+  String get gameLevelSilver => 'Silvermedalj';
+
+  @override
+  String get gameLevelGold => 'Guldmedalj';
 }

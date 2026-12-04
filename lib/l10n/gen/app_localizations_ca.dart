@@ -966,8 +966,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get noteTitleHint => 'Títol';
 
   @override
-  String get noteBodyHint =>
-      'Comença a escriure…';
+  String get noteBodyHint => 'Comença a escriure…';
 
   @override
   String get noteFavorite => 'Preferida';
@@ -3132,9 +3131,6 @@ class AppLocalizationsCa extends AppLocalizations {
   String get cardFieldExplanation => 'Explicació';
 
   @override
-  String get cardFieldPronunciation => 'Pronunciació';
-
-  @override
   String get cardFieldNotes => 'Notes addicionals';
 
   @override
@@ -3872,28 +3868,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get flashListenEmpty => 'No hi ha targetes per escoltar.';
 
   @override
-  String get flashViewTable => 'Taula';
-
-  @override
-  String get flashViewCards => 'Targetes';
-
-  @override
   String get flashSwapSides => 'Intercanvia les columnes';
-
-  @override
-  String get flashSort => 'Ordena';
-
-  @override
-  String get flashSortNewest => 'Primer les més noves';
-
-  @override
-  String get flashSortAlpha => 'De la A a la Z';
-
-  @override
-  String get flashSortDue => 'Primer les pendents';
-
-  @override
-  String get flashSortHard => 'Primer les més difícils';
 
   @override
   String get flashPasteCards => 'Enganxa targetes';
@@ -3909,9 +3884,6 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get flashToday => 'Avui';
-
-  @override
-  String get flashStudyNow => 'Estudia';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4674,13 +4646,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get flashShareDeck => 'Comparteix la baralla amb un amic';
 
   @override
-  String get flashSortManual => 'El meu ordre (arrossega)';
-
-  @override
   String get flashReorderHint => 'Mantén premuda la nansa i arrossega una targeta per moure-la.';
-
-  @override
-  String get flashReorderNeedsAll => 'Esborra la cerca i els filtres per arrossegar targetes.';
 
   @override
   String get flashDragHandle => 'Arrossega per moure';
@@ -4952,18 +4918,6 @@ class AppLocalizationsCa extends AppLocalizations {
   String get flashArrangeDecks => 'Ordena les baralles';
 
   @override
-  String get flashDeckActions => 'Opcions de la baralla';
-
-  @override
-  String get starterBrowse => 'Baralles predefinides';
-
-  @override
-  String get starterBrowseHint => 'Afegeix-ne una amb un toc i comença a aprendre';
-
-  @override
-  String get dashOpenDecks => 'Obre les teves targetes';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'Veu $n';
   }
@@ -4975,11 +4929,6 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Comença la pausa';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Comença ara i ho acabaràs tot a les $time';
-  }
 
   @override
   String get focusCalmPacing => 'Ritme tranquil';
@@ -5004,179 +4953,12 @@ class AppLocalizationsCa extends AppLocalizations {
       'En mode immersiu: cap per avall comença, aixecar-lo posa en pausa';
 
   @override
-  String get guardTitle => 'Protecció contra distraccions';
-
-  @override
-  String get guardSubtitle => 'Posa en pausa les aplicacions que distreuen mentre et concentres';
-
-  @override
-  String get guardSwitch => 'Posa en pausa les aplicacions que distreuen';
-
-  @override
-  String get guardSwitchHint =>
-      'Durant les sessions de concentració i les hores de la Protecció horària';
-
-  @override
-  String get guardNeedsAccess => 'Cal l’interruptor d’accessibilitat: toca per activar-lo';
-
-  @override
-  String get guardDisclosureTitle => 'Com funciona la protecció';
-
-  @override
-  String get guardDisclosureBody =>
-      'Per posar en pausa les aplicacions que tries, Deep Focus fa servir el servei d’accessibilitat d’Android per veure quina aplicació està oberta. Amb «Tanca Shorts i Reels» activat, també comprova si hi ha un reproductor de vídeos curts a la pantalla.\n\nNo llegeix cap text, no desa res del que veu i no envia res enlloc: tot es queda al teu telèfon. El pots desactivar quan vulguis a la configuració d’accessibilitat.';
-
-  @override
-  String get guardAgree => 'Accepta i obre la configuració';
-
-  @override
-  String get guardModeGentle => 'Suau';
-
-  @override
-  String get guardModeStrict => 'Estricte';
-
-  @override
-  String get guardGentleHint => 'Una pausa de 5 segons per respirar i després decideixes tu';
-
-  @override
-  String get guardStrictHint =>
-      'Les aplicacions triades es queden tancades fins que s’acaba el temps de concentració';
-
-  @override
-  String get guardApps => 'Aplicacions per posar en pausa';
-
-  @override
-  String get guardAppsAllowed => 'Aplicacions permeses';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count aplicacions',
-      one: '1 aplicació',
-      zero: 'Encara no n’has triat cap',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Permet només les aplicacions triades';
-
-  @override
-  String get guardAllowlistHint =>
-      'Totes les altres aplicacions es posen en pausa; les trucades, la configuració i el teclat sempre funcionen';
-
-  @override
-  String get guardShorts => 'Tanca Shorts i Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Sempre que la protecció estigui activada. Sense garanties: aquestes aplicacions canvien sovint';
-
-  @override
-  String get guardSchedule => 'Protecció horària';
-
-  @override
-  String get guardScheduleHint =>
-      'Protegeix també els dies i les hores que triïs, com a l’escola o a la feina';
-
-  @override
-  String get guardFrom => 'De';
-
-  @override
-  String get guardTo => 'A';
-
-  @override
-  String get guardSearchApps => 'Cerca aplicacions';
-
-  @override
-  String get guardNoApps => 'No s’ha trobat cap aplicació';
-
-  @override
-  String get guardPrivacy =>
-      'Només funciona al teu telèfon: la protecció veu quina aplicació està oberta, mai què hi ha a dins, i no envia res.';
-
-  @override
-  String get guardBreathe => 'Inspira… i expira';
-
-  @override
-  String get guardQuestion => 'Necessites aquesta aplicació ara?';
-
-  @override
-  String get guardBackToFocus => 'Torna a la concentració';
-
-  @override
-  String get guardOpenFive => 'Obre durant 5 minuts';
-
-  @override
-  String get guardStrictBody =>
-      'Aquesta aplicació està en pausa fins que s’acabi el temps de concentració.';
-
-  @override
-  String get guardShortsClosed => 'Els vídeos curts es tanquen mentre la protecció està activada';
-
-  @override
-  String get faqGuardQ => 'Com aturo les aplicacions que distreuen mentre em concentro?';
-
-  @override
-  String get faqGuardA =>
-      'Obre Concentració → la configuració del temporitzador → Protecció contra distraccions. Tria les aplicacions i després Suau (una respiració de 5 segons i la pregunta «Necessites aquesta aplicació ara?») o Estricte (es queden tancades). Funciona durant les sessions de concentració i, amb la Protecció horària, els dies i les hores que defineixis. «Permet només les aplicacions triades» posa en pausa tota la resta; les trucades, la configuració i el teclat sempre funcionen. Android et demana una vegada que activis la protecció a la configuració d’accessibilitat. Només veu quina aplicació està oberta i no envia res.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'S’ha mogut a $name';
   }
 
   @override
   String get notesDragHint => 'Mantén premuda una nota i arrossega-la a una llibreta';
-
-  @override
-  String get guardReviewCards => 'Repassa targetes en lloc d’això';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'T’esperen $count targetes',
-      one: 'T’espera 1 targeta',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Emergència: mantén premut 10 segons';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Continua prement… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Aquesta setmana';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count pauses',
-      one: '1 pausa',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'has tornat a la concentració $count cops',
-      one: 'has tornat a la concentració un cop',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Canvia el nom de les paraules';
@@ -5242,4 +5024,94 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Les paraules d\'aquest idioma encara s\'estan preparant.';
+
+  @override
+  String get flashViewTable => 'Taula';
+
+  @override
+  String get flashViewCards => 'Targetes';
+
+  @override
+  String get flashSort => 'Ordena';
+
+  @override
+  String get flashSortNewest => 'Primer les més noves';
+
+  @override
+  String get flashSortAlpha => 'De la A a la Z';
+
+  @override
+  String get flashSortDue => 'Primer les pendents';
+
+  @override
+  String get flashSortHard => 'Primer les més difícils';
+
+  @override
+  String get flashStudyNow => 'Estudia';
+
+  @override
+  String get flashSortManual => 'El meu ordre (arrossega)';
+
+  @override
+  String get flashReorderNeedsAll => 'Esborra la cerca i els filtres per arrossegar targetes.';
+
+  @override
+  String get flashDeckActions => 'Opcions de la baralla';
+
+  @override
+  String get starterBrowse => 'Baralles predefinides';
+
+  @override
+  String get starterBrowseHint => 'Afegeix-ne una amb un toc i comença a aprendre';
+
+  @override
+  String get dashOpenDecks => 'Obre les teves targetes';
+
+  @override
+  String get flashGamesTitle => 'Jocs';
+
+  @override
+  String get gameMatchTitle => 'Uneix parelles';
+
+  @override
+  String get gameDrillTitle => 'Pràctica ràpida';
+
+  @override
+  String get gameMatchHint => 'Toca una paraula i després el seu significat.';
+
+  @override
+  String get gameNeedCards => 'Afegeix almenys 4 targetes per jugar a aquest joc.';
+
+  @override
+  String get gamePlayAgain => 'Torna a jugar';
+
+  @override
+  String get gameTypeTitle => 'Escriu la resposta';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Aquestes targetes són difícils d\'escriure (kanji o kana). Prova Uneix parelles o Pràctica ràpida.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Millor: $percent%';
+  }
+
+  @override
+  String get gameDailyTitle => 'Ronda diària';
+
+  @override
+  String get gameDailyHint => '10 de les teves targetes més difícils de cada joc.';
+
+  @override
+  String get gameBlitzTitle => 'Repte contrarellotge';
+
+  @override
+  String get gameLevelBronze => 'Medalla de bronze';
+
+  @override
+  String get gameLevelSilver => 'Medalla de plata';
+
+  @override
+  String get gameLevelGold => 'Medalla d\'or';
 }

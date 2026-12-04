@@ -29,11 +29,7 @@ void main() {
       await repo.saveLayout(
         deck,
         const CardLayout(
-          order: [
-            CardField.explanation,
-            CardField.example,
-            CardField.notes,
-          ],
+          order: [CardField.explanation, CardField.example, CardField.notes],
           labels: {CardField.example: 'Sentence'},
           hidden: {CardField.notes},
           stepReveal: true,

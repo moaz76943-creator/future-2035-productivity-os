@@ -242,7 +242,8 @@ class _BacklinksSection extends ConsumerWidget {
           for (final n in links)
             Padding(
               padding: const EdgeInsets.only(bottom: Space.xs),
-              child: LuxCard(
+              child: LuminousGlassCard(
+                accentColor: ModuleHue.notes.a,
                 elevated: false,
                 accent: ModuleHue.notes.b,
                 padding: const EdgeInsetsDirectional.fromSTEB(

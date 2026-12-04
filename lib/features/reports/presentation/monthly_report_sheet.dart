@@ -11,6 +11,7 @@ import '../../../core/transfer/transfer_service.dart';
 import '../../../l10n/gen/app_localizations.dart';
 import '../../../shared/widgets/transfer_sheet.dart';
 import '../data/monthly_report.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 final monthlyReportServiceProvider = Provider<MonthlyReportService>(
   (ref) => MonthlyReportService(ref.watch(databaseProvider)),
@@ -53,11 +54,9 @@ TransferDoc reportDocument(
 }
 
 /// One month at a glance with month arrows and a button to save it as a file.
-Future<void> showMonthlyReport(BuildContext context) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showMonthlyReport(BuildContext context) => showAppSheet<void>(
   context: context,
   showDragHandle: true,
-  useSafeArea: true,
   isScrollControlled: true,
   builder: (_) => const _ReportSheet(),
 );

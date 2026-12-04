@@ -32,7 +32,6 @@ const _tabs = {
   Routes.tasks,
   Routes.flashcards,
   Routes.focus,
-  Routes.calendar,
   Routes.spaces,
 };
 

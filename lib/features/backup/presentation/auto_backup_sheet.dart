@@ -6,12 +6,11 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../application/auto_backup_providers.dart';
 import '../data/auto_backup.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 /// The automatic backups on this phone, newest first, each restorable.
-Future<void> showAutoBackups(BuildContext context) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showAutoBackups(BuildContext context) => showAppSheet<void>(
   context: context,
-  useSafeArea: true,
   isScrollControlled: true,
   showDragHandle: true,
   builder: (_) => const _AutoBackupSheet(),

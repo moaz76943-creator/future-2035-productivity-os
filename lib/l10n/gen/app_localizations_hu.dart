@@ -963,8 +963,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get noteTitleHint => 'Cím';
 
   @override
-  String get noteBodyHint =>
-      'Kezdj el írni…';
+  String get noteBodyHint => 'Kezdj el írni…';
 
   @override
   String get noteFavorite => 'Kedvenc';
@@ -3121,9 +3120,6 @@ class AppLocalizationsHu extends AppLocalizations {
   String get cardFieldExplanation => 'Magyarázat';
 
   @override
-  String get cardFieldPronunciation => 'Kiejtés';
-
-  @override
   String get cardFieldNotes => 'További megjegyzések';
 
   @override
@@ -3860,28 +3856,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get flashListenEmpty => 'Nincs meghallgatható kártya.';
 
   @override
-  String get flashViewTable => 'Táblázat';
-
-  @override
-  String get flashViewCards => 'Kártyák';
-
-  @override
   String get flashSwapSides => 'Oszlopok felcserélése';
-
-  @override
-  String get flashSort => 'Rendezés';
-
-  @override
-  String get flashSortNewest => 'Legújabbak elöl';
-
-  @override
-  String get flashSortAlpha => 'A–Z';
-
-  @override
-  String get flashSortDue => 'Esedékesek elöl';
-
-  @override
-  String get flashSortHard => 'Legnehezebbek elöl';
 
   @override
   String get flashPasteCards => 'Kártyák beillesztése';
@@ -3897,9 +3872,6 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get flashToday => 'Ma';
-
-  @override
-  String get flashStudyNow => 'Tanulás';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4662,14 +4634,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get flashShareDeck => 'Pakli megosztása egy baráttal';
 
   @override
-  String get flashSortManual => 'Saját sorrend (húzás)';
-
-  @override
   String get flashReorderHint =>
       'Tartsd lenyomva a fogantyút, és húzd el a kártyát az áthelyezéshez.';
-
-  @override
-  String get flashReorderNeedsAll => 'A kártyák húzásához töröld a keresést és a szűrőket.';
 
   @override
   String get flashDragHandle => 'Húzd az áthelyezéshez';
@@ -4941,18 +4907,6 @@ class AppLocalizationsHu extends AppLocalizations {
   String get flashArrangeDecks => 'Paklik rendezése';
 
   @override
-  String get flashDeckActions => 'Pakli beállításai';
-
-  @override
-  String get starterBrowse => 'Kész paklik';
-
-  @override
-  String get starterBrowseHint => 'Adj hozzá egyet egy koppintással, és kezdd el a tanulást';
-
-  @override
-  String get dashOpenDecks => 'Kártyák megnyitása';
-
-  @override
   String speechVoiceNumber(String n) {
     return '$n. hang';
   }
@@ -4964,11 +4918,6 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Szünet indítása';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Ha most kezded, mindennel végzel ekkorra: $time';
-  }
 
   @override
   String get focusCalmPacing => 'Nyugodt tempó';
@@ -4993,177 +4942,12 @@ class AppLocalizationsHu extends AppLocalizations {
       'Elmélyült módban: képernyővel lefelé indul, felemelve szünetel';
 
   @override
-  String get guardTitle => 'Figyelemelterelés-védő';
-
-  @override
-  String get guardSubtitle => 'Szüneteltesd a zavaró alkalmazásokat, amíg fókuszálsz';
-
-  @override
-  String get guardSwitch => 'Zavaró alkalmazások szüneteltetése';
-
-  @override
-  String get guardSwitchHint => 'Fókusz-munkamenetek alatt és az Időőr óráidban';
-
-  @override
-  String get guardNeedsAccess =>
-      'A kisegítő lehetőségek kapcsolója kell hozzá: koppints a bekapcsoláshoz';
-
-  @override
-  String get guardDisclosureTitle => 'Hogyan működik a védő';
-
-  @override
-  String get guardDisclosureBody =>
-      'A kiválasztott alkalmazások szüneteltetéséhez a Deep Focus az Android kisegítő szolgáltatását használja, hogy lássa, melyik alkalmazás van megnyitva. Ha a „Shorts és Reels bezárása” be van kapcsolva, azt is ellenőrzi, hogy rövidvideó-lejátszó van-e a képernyőn.\n\nNem olvas szöveget, semmit nem tárol abból, amit lát, és semmit nem küld sehová: minden a telefonodon marad. Bármikor kikapcsolhatod a kisegítő lehetőségek beállításaiban.';
-
-  @override
-  String get guardAgree => 'Elfogadom, beállítások megnyitása';
-
-  @override
-  String get guardModeGentle => 'Kíméletes';
-
-  @override
-  String get guardModeStrict => 'Szigorú';
-
-  @override
-  String get guardGentleHint => '5 másodperces légzőszünet, aztán te döntesz';
-
-  @override
-  String get guardStrictHint => 'A kiválasztott alkalmazások zárva maradnak a fókuszidő végéig';
-
-  @override
-  String get guardApps => 'Szüneteltetendő alkalmazások';
-
-  @override
-  String get guardAppsAllowed => 'Engedélyezett alkalmazások';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count alkalmazás',
-      one: '1 alkalmazás',
-      zero: 'Még nincs kiválasztva',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Csak a kiválasztott alkalmazások engedélyezése';
-
-  @override
-  String get guardAllowlistHint =>
-      'Minden más alkalmazás szünetel; a hívások, a beállítások és a billentyűzet mindig működnek';
-
-  @override
-  String get guardShorts => 'Shorts és Reels bezárása';
-
-  @override
-  String get guardShortsHint =>
-      'Amíg a védő be van kapcsolva. Amennyire lehet: ezek az alkalmazások gyakran változnak';
-
-  @override
-  String get guardSchedule => 'Időőr';
-
-  @override
-  String get guardScheduleHint =>
-      'Védelem a megadott napokon és órákban is, például iskolában vagy munkában';
-
-  @override
-  String get guardFrom => 'Ettől';
-
-  @override
-  String get guardTo => 'Eddig';
-
-  @override
-  String get guardSearchApps => 'Alkalmazások keresése';
-
-  @override
-  String get guardNoApps => 'Nem található alkalmazás';
-
-  @override
-  String get guardPrivacy =>
-      'Csak a telefonodon működik: a védő látja, melyik alkalmazás van megnyitva, de a tartalmát soha, és semmit sem küld el.';
-
-  @override
-  String get guardBreathe => 'Lélegezz be… és ki';
-
-  @override
-  String get guardQuestion => 'Most szükséged van erre az alkalmazásra?';
-
-  @override
-  String get guardBackToFocus => 'Vissza a fókuszhoz';
-
-  @override
-  String get guardOpenFive => 'Megnyitás 5 percre';
-
-  @override
-  String get guardStrictBody => 'Ez az alkalmazás a fókuszidőd végéig szünetel.';
-
-  @override
-  String get guardShortsClosed => 'A rövid videók bezáródnak, amíg a védő be van kapcsolva';
-
-  @override
-  String get faqGuardQ => 'Hogyan állíthatom le a zavaró alkalmazásokat fókusz közben?';
-
-  @override
-  String get faqGuardA =>
-      'Nyisd meg: Fókusz → időzítő beállításai → Figyelemelterelés-védő. Válaszd ki az alkalmazásokat, majd a Kíméletes (5 másodperc légzés és a kérdés: „Most szükséged van erre az alkalmazásra?”) vagy a Szigorú módot (zárva maradnak). Fókusz-munkamenetek alatt működik, az Időőrrel pedig a megadott napokon és órákban is. A „Csak a kiválasztott alkalmazások engedélyezése” minden mást szüneteltet; a hívások, a beállítások és a billentyűzet mindig működnek. Az Android egyszer megkér, hogy kapcsold be a védőt a kisegítő lehetőségek beállításaiban. Csak azt látja, melyik alkalmazás van megnyitva, és semmit sem küld el.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Áthelyezve ide: $name';
   }
 
   @override
   String get notesDragHint => 'Tarts lenyomva egy jegyzetet, és húzd egy jegyzetfüzetre';
-
-  @override
-  String get guardReviewCards => 'Inkább kártyákat ismétlek';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count kártya vár rád',
-      one: '1 kártya vár rád',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Vészhelyzet: tartsd lenyomva 10 másodpercig';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Tartsd tovább… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Ezen a héten';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count szüneteltetés',
-      one: '1 szüneteltetés',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count alkalommal vissza a fókuszhoz',
-      one: 'egyszer vissza a fókuszhoz',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Szavak átnevezése';
@@ -5229,4 +5013,94 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'A nyelv szavai még készülnek.';
+
+  @override
+  String get flashViewTable => 'Táblázat';
+
+  @override
+  String get flashViewCards => 'Kártyák';
+
+  @override
+  String get flashSort => 'Rendezés';
+
+  @override
+  String get flashSortNewest => 'Legújabbak elöl';
+
+  @override
+  String get flashSortAlpha => 'A–Z';
+
+  @override
+  String get flashSortDue => 'Esedékesek elöl';
+
+  @override
+  String get flashSortHard => 'Legnehezebbek elöl';
+
+  @override
+  String get flashStudyNow => 'Tanulás';
+
+  @override
+  String get flashSortManual => 'Saját sorrend (húzás)';
+
+  @override
+  String get flashReorderNeedsAll => 'A kártyák húzásához töröld a keresést és a szűrőket.';
+
+  @override
+  String get flashDeckActions => 'Pakli beállításai';
+
+  @override
+  String get starterBrowse => 'Kész paklik';
+
+  @override
+  String get starterBrowseHint => 'Adj hozzá egyet egy koppintással, és kezdd el a tanulást';
+
+  @override
+  String get dashOpenDecks => 'Kártyák megnyitása';
+
+  @override
+  String get flashGamesTitle => 'Játékok';
+
+  @override
+  String get gameMatchTitle => 'Párosítás';
+
+  @override
+  String get gameDrillTitle => 'Gyors gyakorlás';
+
+  @override
+  String get gameMatchHint => 'Koppints egy szóra, majd a jelentésére.';
+
+  @override
+  String get gameNeedCards => 'Adj hozzá legalább 4 kártyát a játékhoz.';
+
+  @override
+  String get gamePlayAgain => 'Új játék';
+
+  @override
+  String get gameTypeTitle => 'Válasz begépelése';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Ezeket a kártyákat nehéz begépelni (kandzsi vagy kana). Próbáld a Párosítást vagy a Gyors gyakorlást.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Legjobb: $percent%';
+  }
+
+  @override
+  String get gameDailyTitle => 'Napi kör';
+
+  @override
+  String get gameDailyHint => 'A legnehezebb 10 kártyád minden paklitól.';
+
+  @override
+  String get gameBlitzTitle => 'Időzített kihívás';
+
+  @override
+  String get gameLevelBronze => 'Bronz';
+
+  @override
+  String get gameLevelSilver => 'Ezüst';
+
+  @override
+  String get gameLevelGold => 'Arany';
 }

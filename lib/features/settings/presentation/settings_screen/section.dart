@@ -13,7 +13,8 @@ class _Section extends StatelessWidget {
         SectionHeader(title: title),
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: Space.page),
-          child: LuxCard(
+          child: LuminousGlassCard(
+            accentColor: ModuleHue.focus.a,
             padding: const EdgeInsets.symmetric(vertical: Space.xs),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -195,6 +196,34 @@ class _NotificationsSection extends ConsumerWidget {
           SmartReviewTimeTile(
             currentMinute: s.reviewReminderMinute,
             onUse: (m) => set((c) => c.copyWith(reviewReminderMinute: m)),
+          ),
+        SwitchListTile(
+          key: const Key('settings-round-reminder'),
+          secondary: const Icon(Icons.extension_outlined),
+          title: Text(l10n.settingsDailyRoundReminder),
+          subtitle: Text(l10n.settingsDailyRoundReminderHint),
+          value: s.dailyRoundReminderOn,
+          onChanged: s.notificationsEnabled
+              ? (v) => set((c) => c.copyWith(dailyRoundReminderOn: v))
+              : null,
+        ),
+        SwitchListTile(
+          key: const Key('settings-morning-brief'),
+          secondary: const Icon(Icons.wb_sunny_outlined),
+          title: Text(l10n.settingsMorningBrief),
+          subtitle: Text(l10n.settingsMorningBriefHint),
+          value: s.morningBriefOn,
+          onChanged: s.notificationsEnabled
+              ? (v) => set((c) => c.copyWith(morningBriefOn: v))
+              : null,
+        ),
+        if (s.morningBriefOn)
+          ListTile(
+            key: const Key('settings-morning-brief-time'),
+            title: Text(l10n.settingsMorningBriefTime),
+            trailing: Text(at(s.morningBriefMinute), style: context.text.titleSmall),
+            enabled: s.notificationsEnabled,
+            onTap: () => pick(s.morningBriefMinute, (c, m) => c.copyWith(morningBriefMinute: m)),
           ),
       ],
     );

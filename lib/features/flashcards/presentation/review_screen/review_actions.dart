@@ -19,6 +19,11 @@ extension _ReviewActions on _ReviewScreenState {
           : f == null
           ? await repo.reviewQueue(widget.deckId)
           : await repo.practiceCards(widget.deckId, filter: f);
+      if (widget.cards == null && f == null) {
+        // After days away the first session is a gentle dose, not the backlog.
+        final away = await repo.daysSinceLastReview(widget.deckId);
+        if (away != null) q = ComebackPacing.dose(q, away, isNew: (c) => c.state == 'new');
+      }
       if (widget.cards == null) {
         // User-chosen order and session size (0 = everything available).
         switch (studyOrderFromName(settings.flashOrder)) {
@@ -35,8 +40,10 @@ extension _ReviewActions on _ReviewScreenState {
       }
       List<CardRow> all = const [];
       if (_mode == StudyMode.choice) all = await repo.watchCards(widget.deckId).first;
+      final start = await _restoreResume(q.length);
       if (!mounted) return;
       _update(() {
+        _index = start;
         _queue = q;
         _pool = [for (final c in all) c.back];
         _poolFronts = [for (final c in all) c.front];
@@ -58,7 +65,8 @@ extension _ReviewActions on _ReviewScreenState {
     _options = _mode == StudyMode.choice
         ? StudyRules.choices(_answer(card), _reversed(card) ? _poolFronts : _pool, _random)
         : null;
-    final auto = _mode == StudyMode.listening || ref.read(settingsProvider).flashAutoSpeak;
+    final auto =
+        _mode == StudyMode.listening || _travel || ref.read(settingsProvider).flashAutoSpeak;
     if (auto) unawaited(_speak(card, question: true));
   }
 
@@ -90,7 +98,9 @@ extension _ReviewActions on _ReviewScreenState {
 
   /// Answer revealed: read it aloud when auto-reading is on.
   void _answerShown(CardRow card) {
-    if (ref.read(settingsProvider).flashAutoSpeak) unawaited(_speak(card, question: false));
+    if (_travel || ref.read(settingsProvider).flashAutoSpeak) {
+      unawaited(_speak(card, question: false));
+    }
   }
 
   /// Speech language of a side: the deck setting, else the app language.
@@ -184,7 +194,7 @@ extension _ReviewActions on _ReviewScreenState {
   /// Optional fields are spoken on their own: the example in the front
   /// language (it usually illustrates the word), the rest in the back language.
   Future<void> _speakField(CardField f, String text) =>
-      _say(text, _langTag(front: f == CardField.example ));
+      _say(text, _langTag(front: f == CardField.example));
 
   /// Speaks [text] in [tag] with the user's speed, repetitions and voice.
   Future<void> _say(String text, String tag, {bool awaitDone = false}) async {
@@ -227,6 +237,7 @@ extension _ReviewActions on _ReviewScreenState {
       _flipped = false;
       _busy = false;
     });
+    _saveResume();
     _onCardShown();
   }
 
@@ -276,7 +287,20 @@ extension _ReviewActions on _ReviewScreenState {
       if (rating == ReviewRating.again && !_mistakes.any((c) => c.id == card.id)) {
         _mistakes.add(card);
       }
-      if (again != null) _queue!.add(again);
+      if (again != null) {
+        final q = _queue!;
+        if (rating == ReviewRating.again) {
+          // A missed card returns after a few other cards, not straight away.
+          final at = _againScheduler.nextInsertIndex(
+            currentIndex: _index,
+            remainingCount: q.length - _index - 1,
+          );
+          // Never before the next card: with nothing left it goes last.
+          q.insert(math.max(at, _index + 1), again);
+        } else {
+          q.add(again);
+        }
+      }
       _next();
     } catch (_) {
       if (!mounted) return;

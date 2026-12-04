@@ -9,6 +9,8 @@ import '../../../app/routing/routes.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
+import '../../../shared/share_text.dart';
+import '../../engagement/presentation/engagement_share.dart';
 import '../../../shared/widgets/dialogs.dart';
 import '../application/deck_order.dart';
 import '../application/flashcards_providers.dart';
@@ -16,15 +18,15 @@ import '../data/flashcards_repository.dart';
 import 'widgets/card_form_sheet.dart';
 import 'widgets/deck_form_sheet.dart';
 import 'widgets/language_picker.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 /// Everything you can do with a deck, right from the list: no need to open it first.
 Future<void> showDeckActions(BuildContext context, WidgetRef ref, DeckRow deck) async {
   final l10n = context.l10n;
-  final choice = await showModalBottomSheet<String>(
-    useRootNavigator: true,
+  final choice = await showAppSheet<String>(
     context: context,
+    isScrollControlled: true,
     showDragHandle: true,
-    useSafeArea: true,
     builder: (ctx) {
       Widget item(String id, IconData icon, String label, {bool danger = false}) => ListTile(
         key: Key('deckAction_$id'),
@@ -47,6 +49,7 @@ Future<void> showDeckActions(BuildContext context, WidgetRef ref, DeckRow deck) 
             item('edit', Icons.edit_outlined, l10n.deckEdit),
             item('front', Icons.translate_rounded, l10n.speechFrontLanguage),
             item('back', Icons.translate_rounded, l10n.speechBackLanguage),
+            item('share', Icons.share_outlined, l10n.flashShareDeck),
             item('arrange', Icons.swap_vert_rounded, l10n.flashArrangeDecks),
             item('delete', Icons.delete_outline_rounded, l10n.flashcardsDeleteDeck, danger: true),
           ],
@@ -86,6 +89,13 @@ Future<void> showDeckActions(BuildContext context, WidgetRef ref, DeckRow deck) 
         front: front ? picked : deck.frontLang,
         back: front ? deck.backLang : picked,
       );
+    case 'share':
+      try {
+        final json = await repo.exportDeck(deck.id);
+        if (context.mounted) await shareJsonFile(context, deck.name, json, message: generalShareText(l10n));
+      } on Object {
+        if (context.mounted) showMessage(context, l10n.errorGenericMessage);
+      }
     case 'arrange':
       final decks = ref.read(decksProvider).value ?? const <DeckRow>[];
       await showArrangeDecks(context, ref, decks);
@@ -119,11 +129,9 @@ Future<void> showDeckActions(BuildContext context, WidgetRef ref, DeckRow deck) 
 Future<void> showArrangeDecks(BuildContext context, WidgetRef ref, List<DeckRow> decks) {
   final order = ref.read(deckOrderProvider).value ?? const <String>[];
   final list = orderDecks(decks, order);
-  return showModalBottomSheet<void>(
-    useRootNavigator: true,
+  return showAppSheet<void>(
     context: context,
     showDragHandle: true,
-    useSafeArea: true,
     isScrollControlled: true,
     builder: (ctx) => StatefulBuilder(
       builder: (ctx, setState) => Column(

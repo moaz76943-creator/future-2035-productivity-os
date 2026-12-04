@@ -13,7 +13,8 @@ class _LinkedNotes extends ConsumerWidget {
       children: [
         _SubHeader(title: context.l10n.taskLinkedNotes),
         for (final n in notes)
-          LuxCard(
+          LuminousGlassCard(
+            accentColor: ModuleHue.notes.a,
             padding: const EdgeInsets.all(Space.sm),
             onTap: () => context.push(Routes.note(n.id)),
             child: Row(

@@ -30,6 +30,9 @@ implemented and covered by automated tests, but sound or files on a real phone s
 | Pause between repeats, read the example with the answer | Done |
 | Today's activity (study time and cards answered), language pair and quick study on each deck, decks grouped by language | Done |
 
+| Games (deck side panel → Games): Match pairs, Quick drill, Type the answer, Listening, Timed challenge (60 s); Daily round (Flashcards screen, 10 hardest cards of all decks); medals Bronze/Silver/Gold at 60/80/95 % | Done — practice only: they never store a rating, so the FSRS schedule is untouched; they start with the hardest / due cards (`domain/card_game.dart`). Text direction is decided per tile, text is never cut, a spoken word needs an installed voice for its language (otherwise text only, one notice), fewer than 4 distinct cards shows a message; typing is not offered for kanji/kana answers (asked the other way round, or a message). A finished round counts as a study day for the streak, feeds "practice mistakes" with the missed cards and keeps the best score per deck and game (key-value store, no schema change) |
+| Multiple choice in a deck too small for options | Done — falls back to the normal flip |
+
 Known limits: one image and one recording per side;
 custom fields per deck up to 12.
 
@@ -49,3 +52,28 @@ custom fields per deck up to 12.
 - The review reminder fires once a day at the chosen time, only on days with cards due; it can be
   switched off in Settings.
 - Flashcard text size (Settings → Appearance) scales the review card only.
+
+## Games (never write FSRS or the review log)
+- Six games from the deck side panel: match pairs, quick drill, type the answer, listening, timed challenge and
+  **complete the sentence**. The daily round (Flashcards screen) mixes the hardest cards of all decks.
+- Sentence game (`domain/sentence_rules.dart`, `card_game_screen/sentence_board.dart`): takes the card's own
+  Example field and hides the front word (`___`). A card is used only when the example contains that word as a whole
+  word (case-insensitive); Chinese/Japanese/Thai accept the exact text only. Four choices: the word and three fronts of
+  other cards. Fewer than 4 such cards: a clear message. The full sentence is read after the answer when a voice exists.
+- Medals by best score: bronze 60%, silver 80%, gold 95% (colour only). Deck statistics list, per game played, the best
+  score, the medal and the number of finished rounds (`games.rounds.<deck>.<kind>` in the key-value store).
+- Help: "What are the games?" in the in-app guide.
+- Daily round reminder (Settings → Notifications, off by default): one notification, 30 minutes after the review
+  time, opens the daily round; planned only while 4 playable cards exist (`NotificationIds.dailyRound`).
+- Sharing, no account or tracking, system share sheet only (`shared/share_text.dart`): Settings → About → "Invite a
+  friend" (short text + releases link); game summary → Share (e.g. "I got 8 of 10 in ...; can you beat me?" + link);
+  deck long-press → "Share deck with a friend" (JSON; the deck menu already had it).
+- Levels: a card added from a word pack carries the pack's level (A1…C2, N5…N1, HSK1-6, TOPIK1-6) as its tag
+  (`domain/card_levels.dart`). The deck side panel shows level chips above the games only when the deck has levels;
+  the chosen level filters the cards (`CardGameScreen.level`). Decks added before this have no levels: no chips.
+- Share picture: game summary → Share sends a PNG drawn in code (`presentation/game_share_card.dart`: calm gradient,
+  medal colour, game name, score; no name, no cards) plus the challenge text; text only if the picture fails.
+- Deck as a file: "Share deck with a friend" now sends a `.json` file. A received deck file opens in the app
+  (Android `VIEW`/`SEND` filters for `application/json`, `IncomingFile.kt`, `application/incoming_deck.dart`): it is
+  imported as a new deck and opened. Only this app's deck format is accepted.
+- Not built yet: golden screens (need Flutter to generate).

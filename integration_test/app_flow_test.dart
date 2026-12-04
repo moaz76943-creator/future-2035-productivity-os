@@ -94,7 +94,11 @@ void main() {
       );
       await wait(tester);
     }
-    // A saved session asks for an optional note next: skip it (its first button).
+    // A saved session asks for an optional note next (it can open a moment
+    // later on a slow emulator): skip it (its first button).
+    for (var i = 0; i < 50 && find.byType(AlertDialog).evaluate().isEmpty; i++) {
+      await tester.pump(const Duration(milliseconds: 100));
+    }
     if (find.byType(AlertDialog).evaluate().isNotEmpty) {
       await tester.tap(
         find
@@ -114,6 +118,15 @@ void main() {
     GoRouter router() => GoRouter.of(tester.element(find.byType(NavigationBar)));
     router().go(Routes.flashcards);
     await waitFor(tester, find.byKey(const Key('starterDecksEmpty')));
+    // Nothing modal may stay above the cards tab (a late dialog or sheet).
+    for (final t in [AlertDialog, BottomSheet]) {
+      if (find.byType(t).evaluate().isNotEmpty) {
+        Navigator.of(tester.element(find.byType(t).last)).pop();
+        await wait(tester);
+      }
+    }
+    await tester.ensureVisible(find.byKey(const Key('starterDecksEmpty')));
+    await wait(tester);
     await tester.tap(find.byKey(const Key('starterDecksEmpty')));
     await waitFor(tester, find.byKey(const Key('starterAdd_capitals')));
     await tester.tap(find.byKey(const Key('starterAdd_capitals')));
@@ -129,6 +142,28 @@ void main() {
       findsWidgets,
       reason: 'the starter deck in the deck list',
     );
+
+    // Games: play the daily round (quick drill over the starter deck) to the end.
+    router().push(Routes.dailyRound);
+    await waitFor(tester, find.byKey(const Key('drillWord')), seconds: 30);
+    for (var i = 0; i < 40; i++) {
+      // The results list builds its last button lazily: stop on the first tile instead.
+      if (find.byKey(const Key('gameRight')).evaluate().isNotEmpty) break;
+      if (find.byKey(const Key('drillOption_0')).evaluate().isNotEmpty) {
+        await tester.tap(find.byKey(const Key('drillOption_0')), warnIfMissed: false);
+      }
+      await wait(tester, 1.8);
+    }
+    expect(find.byKey(const Key('gameRight')), findsOneWidget, reason: 'the round ends');
+    // The results list builds its last button lazily: scroll until it exists.
+    await tester.scrollUntilVisible(
+      find.byKey(const Key('gameDoneButton')),
+      300,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await wait(tester);
+    await tester.tap(find.byKey(const Key('gameDoneButton')));
+    await wait(tester);
 
     // Help: every answer is reachable; open one screen from it.
     router().push(Routes.help);

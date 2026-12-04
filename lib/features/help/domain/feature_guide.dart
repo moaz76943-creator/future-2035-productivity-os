@@ -91,6 +91,14 @@ final featureGuide = <GuideEntry>[
     tourBody: (l) => l.tourLearnBody,
   ),
   GuideEntry(
+    id: 'flashGames',
+    route: Routes.flashcards,
+    icon: Icons.extension_outlined,
+    hue: ModuleHue.flashcards,
+    question: (l) => l.faqGamesQ,
+    answer: (l) => l.faqGamesA,
+  ),
+  GuideEntry(
     id: 'import',
     route: Routes.flashcards,
     icon: Icons.upload_file_rounded,

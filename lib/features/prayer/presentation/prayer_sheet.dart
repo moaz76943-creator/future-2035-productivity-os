@@ -11,13 +11,12 @@ import '../application/prayer_providers.dart';
 import '../domain/prayer_calc.dart';
 import '../domain/prayer_cities.dart';
 import 'prayer_labels.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
-Future<void> showPrayerSheet(BuildContext context) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showPrayerSheet(BuildContext context) => showAppSheet<void>(
   context: context,
   showDragHandle: true,
   isScrollControlled: true,
-  useSafeArea: true,
   builder: (_) => const _PrayerSheet(),
 );
 
@@ -156,12 +155,10 @@ class _PrayerSheet extends ConsumerWidget {
 }
 
 Future<PrayerCity?> _pickCity(BuildContext context, String lang) =>
-    showModalBottomSheet<PrayerCity>(
-      useRootNavigator: true,
+    showAppSheet<PrayerCity>(
       context: context,
       showDragHandle: true,
       isScrollControlled: true,
-      useSafeArea: true,
       builder: (_) => _CityPicker(lang: lang),
     );
 

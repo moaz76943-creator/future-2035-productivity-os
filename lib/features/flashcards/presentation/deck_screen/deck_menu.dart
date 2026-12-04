@@ -10,6 +10,15 @@ extension _DeckMenuSheet on _DeckScreenState {
       title: Text(label, style: danger ? TextStyle(color: context.lux.danger) : null),
       onTap: () => Navigator.of(context).pop(m),
     );
+    // Levels (A1, N5, HSK1 ...) exist only for cards added from a word pack.
+    var levels = const <String>[];
+    try {
+      levels = CardLevels.present([for (final c in await _repo.practiceCards(deck.id)) c.tags]);
+    } on Object {
+      levels = const [];
+    }
+    String? level;
+    if (!mounted) return;
     // A side panel slides in from the menu's edge: every extra feature in one calm list.
     final choice = await showGeneralDialog<_DeckMenu>(
       context: context,
@@ -52,6 +61,36 @@ extension _DeckMenuSheet on _DeckScreenState {
                         style: ctx.text.titleLarge?.copyWith(fontWeight: FontWeight.w700),
                       ),
                     ),
+                    SectionHeader(title: l10n.flashGamesTitle),
+                    if (levels.isNotEmpty)
+                      StatefulBuilder(
+                        builder: (_, setLevel) => Padding(
+                          padding: const EdgeInsets.symmetric(horizontal: Space.page),
+                          child: Wrap(
+                            spacing: Space.xs,
+                            runSpacing: Space.xs,
+                            children: [
+                              for (final l in [null, ...levels])
+                                LuminousChoiceChip(
+                                  key: Key('gameLevel_${l ?? 'all'}'),
+                                  label: Text(l ?? l10n.filterAll),
+                                  selected: level == l,
+                                  onSelected: (_) => setLevel(() => level = l),
+                                ),
+                            ],
+                          ),
+                        ),
+                      ),
+                    for (final k in GameKind.values)
+                      ListTile(
+                        key: Key('deckMenu_game_${k.name}'),
+                        leading: Icon(gameIcon(k)),
+                        title: Text(gameTitle(l10n, k)),
+                        onTap: () {
+                          Navigator.of(ctx).pop();
+                          unawaited(context.push(Routes.cardGame(deck.id, k.name, level: level)));
+                        },
+                      ),
                     SectionHeader(title: l10n.flashMenuAdd),
                     item(_DeckMenu.paste, Icons.content_paste_rounded, l10n.flashPasteCards),
                     item(_DeckMenu.importFile, Icons.download_rounded, l10n.actionImport),

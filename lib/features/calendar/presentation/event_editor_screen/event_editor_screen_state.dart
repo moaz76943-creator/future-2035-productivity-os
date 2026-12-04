@@ -111,14 +111,18 @@ class _EventEditorScreenState extends ConsumerState<EventEditorScreen> {
             runSpacing: Space.xs,
             children: [
               for (final k in EventKind.values)
-                ChoiceChip(
+                LuminousChoiceChip(
+                  accentColor: ModuleHue.calendar.a,
                   avatar: Icon(
                     EventStyle.kindIcon(k),
                     size: 18,
-                    // White on the dark selected pill, the kind colour otherwise.
-                    color: _kind == k ? Colors.white : EventStyle.kindColor(k),
+                    // White on the dark teal selected pill, the kind colour otherwise.
+                    color: _kind == k ? ChipInk.onSelected : EventStyle.kindColor(k),
                   ),
-                  label: Text(EventStyle.kindLabel(context, k)),
+                  label: Text(
+                    EventStyle.kindLabel(context, k),
+                    style: TextStyle(color: _kind == k ? ChipInk.onSelected : ChipInk.ink),
+                  ),
                   selected: _kind == k,
                   onSelected: (_) => setState(() => _kind = k),
                 ),
@@ -128,7 +132,8 @@ class _EventEditorScreenState extends ConsumerState<EventEditorScreen> {
           _timesCard(context),
           const SizedBox(height: Space.sm),
           _conflictWarning(context),
-          LuxCard(
+          LuminousGlassCard(
+            accentColor: ModuleHue.calendar.a,
             padding: EdgeInsets.zero,
             child: Column(
               children: [

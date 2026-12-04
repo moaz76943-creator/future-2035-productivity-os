@@ -6,7 +6,6 @@ import '../../../core/database/app_database.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/indicators.dart';
 import '../../../core/design_system/components/states.dart';
-import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../shared/widgets/module_scaffold.dart';
@@ -17,6 +16,7 @@ import '../domain/card_layout.dart';
 import '../domain/study.dart';
 import '../domain/world_languages.dart';
 import 'widgets/card_form_sheet.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 const _hue = ModuleHue.flashcards;
 
@@ -157,7 +157,8 @@ class _CardSearchScreenState extends ConsumerState<CardSearchScreen> {
                   runSpacing: Space.xs,
                   children: [
                     for (final s in _State.values)
-                      ChoiceChip(
+                      LuminousChoiceChip(
+                        accentColor: ModuleHue.flashcards.a,
                         key: Key('searchState_${s.name}'),
                         label: Text(switch (s) {
                           _State.all => l10n.filterAll,
@@ -201,8 +202,9 @@ class _CardSearchScreenState extends ConsumerState<CardSearchScreen> {
                     separatorBuilder: (_, _) => const SizedBox(height: Space.xs),
                     itemBuilder: (_, i) {
                       final (c, d) = shown[i];
-                      return LuxCard(
-                        elevated: false,
+                      return LuminousGlassCard(
+                        muted: true,
+                        accentColor: ModuleHue.flashcards.a,
                         onTap: () async {
                           await showCardForm(context, deckId: d.id, initial: c);
                           ref.invalidate(_allCardsProvider);
@@ -272,8 +274,9 @@ class _Overview extends ConsumerWidget {
                 in m.entries.toList()..sort((a, b) => b.value.cards.compareTo(a.value.cards)))
               Padding(
                 padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.xs),
-                child: LuxCard(
-                  elevated: false,
+                child: LuminousGlassCard(
+                  muted: true,
+                  accentColor: ModuleHue.flashcards.a,
                   padding: const EdgeInsets.all(Space.sm),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,

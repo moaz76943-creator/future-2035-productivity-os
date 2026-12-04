@@ -8,7 +8,6 @@ import '../../../app/routing/routes.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/states.dart';
-import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../core/recurrence/recurrence_rule.dart';
@@ -20,6 +19,8 @@ import '../application/calendar_layout.dart';
 import '../application/calendar_providers.dart';
 import '../data/events_repository.dart';
 import 'event_style.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/luminous_choice_chip.dart';
 
 part 'event_editor_screen/event_editor_screen_state.dart';
 part 'event_editor_screen/event_actions.dart';

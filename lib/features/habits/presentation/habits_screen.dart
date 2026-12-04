@@ -19,6 +19,7 @@ import '../data/habits_repository.dart';
 import 'widgets/habit_actions.dart';
 import 'widgets/habit_editor_sheet.dart';
 import 'widgets/habit_visuals.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 class HabitsScreen extends ConsumerWidget {
   const HabitsScreen({super.key});
@@ -66,8 +67,6 @@ class HabitsScreen extends ConsumerWidget {
                   hue: ModuleHue.habits,
                   title: l10n.habitsEmptyTitle,
                   message: l10n.habitsEmptyMessage,
-                  actionLabel: l10n.habitNew,
-                  onAction: create,
                 ),
               );
             }
@@ -197,7 +196,8 @@ class _HabitRowTile extends ConsumerWidget {
     final interactive = !habit.paused && stats.scheduledToday;
     return Padding(
       padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.sm),
-      child: LuxCard(
+      child: LuminousGlassCard(
+        accentColor: ModuleHue.habits.a,
         key: ValueKey('habit-${habit.id}'),
         padding: const EdgeInsetsDirectional.fromSTEB(Space.md, Space.sm, Space.sm, Space.sm),
         color: muted ? context.lux.recessed : null,

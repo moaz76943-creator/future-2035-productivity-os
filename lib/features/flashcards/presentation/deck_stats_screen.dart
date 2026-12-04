@@ -6,7 +6,6 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/charts.dart';
 import '../../../core/design_system/components/indicators.dart';
 import '../../../core/design_system/components/states.dart';
-import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/time/clock.dart';
 import '../../../shared/widgets/async_value_view.dart';
@@ -14,6 +13,8 @@ import '../../../shared/widgets/module_scaffold.dart';
 import '../../../l10n/gen/app_localizations.dart';
 import '../application/flashcards_providers.dart';
 import '../data/flashcards_repository.dart';
+import 'deck_games_stats.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 const _hue = ModuleHue.flashcards;
 
@@ -55,6 +56,7 @@ class DeckStatsScreen extends ConsumerWidget {
             data: (d) => _Body(d: d),
           ),
         ),
+        SliverToBoxAdapter(child: DeckGamesStats(deckId: deckId)),
       ],
     );
   }
@@ -141,7 +143,8 @@ class _Body extends StatelessWidget {
             title: l10n.flashcardsStatActivity(d.reviewsInRange),
             padding: const EdgeInsets.fromLTRB(0, Space.xl, 0, Space.sm),
           ),
-          LuxCard(
+          LuminousGlassCard(
+            accentColor: ModuleHue.flashcards.a,
             child: GlowBarChart(
               points: points,
               hue: _hue,
@@ -162,7 +165,8 @@ class _Body extends StatelessWidget {
             for (final r in d.recent)
               Padding(
                 padding: const EdgeInsets.only(bottom: Space.xs),
-                child: LuxCard(
+                child: LuminousGlassCard(
+                  accentColor: ModuleHue.flashcards.a,
                   elevated: false,
                   padding: const EdgeInsets.symmetric(horizontal: Space.md, vertical: Space.sm),
                   child: Row(

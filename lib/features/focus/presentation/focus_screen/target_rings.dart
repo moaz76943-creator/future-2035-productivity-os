@@ -51,8 +51,9 @@ class _HistoryRow extends StatelessWidget {
     final duration = fmt.duration(Duration(seconds: row.activeSeconds));
     final when = fmt.dateTime(row.startedAt);
     final completed = row.outcome == SessionOutcome.completed.name;
-    return LuxCard(
-      elevated: false,
+    return LuminousGlassCard(
+      muted: true,
+      accentColor: ModuleHue.focus.a,
       padding: const EdgeInsetsDirectional.fromSTEB(Space.md, Space.sm, Space.xs, Space.sm),
       child: Row(
         children: [
@@ -134,20 +135,34 @@ class _SessionNoteDialogState extends State<_SessionNoteDialog> {
     final completed = f.outcome == SessionOutcome.completed;
     return AlertDialog(
       title: Text(completed ? l10n.focusSessionComplete : l10n.focusSessionStopped),
-      content: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Text(l10n.focusSessionSummary(context.fmt.duration(Duration(seconds: f.activeSeconds)))),
-          const SizedBox(height: Space.md),
-          TextField(
-            controller: _controller,
-            maxLines: 3,
-            minLines: 1,
-            textCapitalization: TextCapitalization.sentences,
-            decoration: InputDecoration(labelText: l10n.focusAddNote, hintText: l10n.focusNoteHint),
-          ),
-        ],
+      content: SingleChildScrollView(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text(l10n.focusSessionSummary(context.fmt.duration(Duration(seconds: f.activeSeconds)))),
+            const SizedBox(height: Space.md),
+            TextField(
+              controller: _controller,
+              maxLines: 3,
+              minLines: 1,
+              textCapitalization: TextCapitalization.sentences,
+              decoration: InputDecoration(labelText: l10n.focusAddNote, hintText: l10n.focusNoteHint),
+            ),
+            if (completed) ...[
+              Align(
+                alignment: AlignmentDirectional.centerStart,
+                child: TextButton.icon(
+                  key: const Key('focusShareAchievement'),
+                  onPressed: () => shareAchievement(context, f.activeSeconds ~/ 60),
+                  icon: const Icon(Icons.share_outlined, size: 18),
+                  label: Text(l10n.actionShare),
+                ),
+              ),
+              EngagementCard(focusMinutes: f.activeSeconds ~/ 60),
+            ],
+          ],
+        ),
       ),
       actions: [
         TextButton(onPressed: () => Navigator.pop(context), child: Text(l10n.actionSkip)),

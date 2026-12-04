@@ -8,7 +8,8 @@ class _CountdownChoices extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.focus.a,
       padding: const EdgeInsets.fromLTRB(Space.md, Space.xs, Space.md, Space.md),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -28,10 +29,11 @@ class _CountdownChoices extends StatelessWidget {
             runSpacing: Space.xs,
             children: [
               for (final m in focusCountdownChoices)
-                ChoiceChip(
+                LuminousChoiceChip(
                   label: Text(context.fmt.minutes(m)),
                   tooltip: l10n.focusMinutesLabel(m),
                   selected: m == value,
+                  accentColor: ModuleHue.focus.a,
                   onSelected: (_) => onChanged(m),
                 ),
             ],
@@ -118,7 +120,8 @@ class _TimerHero extends ConsumerWidget {
       color: Colors.white,
       shadows: _timerTextShadow,
     );
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.focus.a,
       onTap: a == null ? onAdjust : null,
       semanticLabel: a == null && onAdjust != null ? l10n.focusTapToAdjust : null,
       color: DeepFocusVisuals.tealPrimary,
@@ -156,15 +159,17 @@ class _TimerHero extends ConsumerWidget {
                                 child: Column(
                                   mainAxisSize: MainAxisSize.min,
                                   children: [
-                                    Text(
-                                      phaseLabel,
-                                      style: context.text.titleLarge?.copyWith(
-                                        color: Colors.white,
-                                        shadows: _timerTextShadow,
+                                    _SceneScrim(
+                                      child: Text(
+                                        phaseLabel,
+                                        style: context.text.titleLarge?.copyWith(
+                                          color: Colors.white,
+                                          shadows: _timerTextShadow,
+                                        ),
+                                        textAlign: TextAlign.center,
+                                        maxLines: 2,
+                                        overflow: TextOverflow.ellipsis,
                                       ),
-                                      textAlign: TextAlign.center,
-                                      maxLines: 2,
-                                      overflow: TextOverflow.ellipsis,
                                     ),
                                     const SizedBox(height: Space.xxs),
                                     FittedBox(
@@ -184,12 +189,14 @@ class _TimerHero extends ConsumerWidget {
                                       ),
                                     ),
                                     const SizedBox(height: Space.xxs),
-                                    Text(
-                                      status,
-                                      style: onScene,
-                                      textAlign: TextAlign.center,
-                                      maxLines: 2,
-                                      overflow: TextOverflow.ellipsis,
+                                    _SceneScrim(
+                                      child: Text(
+                                        status,
+                                        style: onScene,
+                                        textAlign: TextAlign.center,
+                                        maxLines: 2,
+                                        overflow: TextOverflow.ellipsis,
+                                      ),
                                     ),
                                   ],
                                 ),
@@ -201,7 +208,8 @@ class _TimerHero extends ConsumerWidget {
                     ),
                     const SizedBox(height: Space.md),
                     if (mode == FocusMode.pomodoro)
-                      LuxPill(
+                      _SceneScrim(
+                        child: LuxPill(
                         key: const Key('focusCyclePill'),
                         label: config.rounds > 0
                             ? l10n.focusRoundOf(
@@ -216,7 +224,7 @@ class _TimerHero extends ConsumerWidget {
                                 config.longBreakEvery,
                               ),
                         color: Colors.white,
-                      )
+                      ))
                     else if (mode == FocusMode.countUp)
                       Text(l10n.focusStopwatchHint, style: onScene, textAlign: TextAlign.center)
                     else if (mode == FocusMode.open)
@@ -230,4 +238,22 @@ class _TimerHero extends ConsumerWidget {
       ),
     );
   }
+}
+
+/// Soft translucent teal pill behind labels drawn over the bright scene art.
+class _SceneScrim extends StatelessWidget {
+  const _SceneScrim({required this.child});
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => DecoratedBox(
+    decoration: BoxDecoration(
+      color: const Color(0xFF0B3B3F).withValues(alpha: 0.42),
+      borderRadius: BorderRadius.circular(Radii.pill),
+    ),
+    child: Padding(
+      padding: const EdgeInsets.symmetric(horizontal: Space.sm, vertical: 2),
+      child: child,
+    ),
+  );
 }

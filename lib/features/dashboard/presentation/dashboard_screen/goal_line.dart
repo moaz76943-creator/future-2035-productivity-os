@@ -51,8 +51,7 @@ class _ReviewSection extends ConsumerWidget {
     if (due == null) return const SizedBox.shrink();
     return _Section(
       title: l10n.dashReview,
-      child: LuxCard(
-        glass: true,
+      child: LuminousGlassCard(
         onTap: () => context.go(Routes.flashcards),
         child: Row(
           children: [
@@ -116,8 +115,7 @@ class _NoteChip extends StatelessWidget {
     final body = note.body.replaceAll(RegExp(r'[#*_>`\[\]]'), '').trim();
     return SizedBox(
       width: 200,
-      child: LuxCard(
-        glass: true,
+      child: LuminousGlassCard(
         accent: ModuleHue.notes.a,
         onTap: () => context.push(Routes.note(note.id)),
         child: Column(
@@ -188,8 +186,7 @@ class _InsightSection extends ConsumerWidget {
     };
     return _Section(
       title: l10n.dashInsight,
-      child: LuxCard(
-        glass: true,
+      child: LuminousGlassCard(
         accent: Palette.champagne,
         // Shell branches are switched with go(); other screens are pushed.
         onTap: () => openRoute(context, route),
@@ -217,8 +214,7 @@ class _Section extends StatelessWidget {
     children: [
       // Long-press a section title to rearrange the home page by dragging.
       GestureDetector(
-        onLongPress: () => showModalBottomSheet<void>(
-          useRootNavigator: true,
+        onLongPress: () => showAppSheet<void>(
           context: context,
           showDragHandle: true,
           isScrollControlled: true,

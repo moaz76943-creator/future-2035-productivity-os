@@ -3,12 +3,14 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../../app/localization/app_format.dart';
 import '../../../../core/design_system/app_theme.dart';
-import '../../../../core/design_system/components/surfaces.dart';
 import '../../../../core/design_system/tokens.dart';
 import '../../../../core/providers/core_providers.dart';
 import '../../../settings/application/settings_providers.dart';
 import '../../application/flashcards_providers.dart';
 import '../../data/flashcards_repository.dart';
+import '../../../engagement/presentation/milestone_card.dart';
+import '../../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../../core/design_system/components/app_sheet.dart';
 
 const _hue = ModuleHue.flashcards;
 
@@ -36,11 +38,12 @@ class TodayStudyCard extends ConsumerWidget {
         ],
       ),
     );
-    return Padding(
+    final card = Padding(
       padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.sm),
-      child: LuxCard(
+      child: LuminousGlassCard(
         key: const Key('todayStudy'),
-        elevated: false,
+        muted: true,
+        accentColor: ModuleHue.flashcards.a,
         onTap: () => showStudyWeek(context),
         padding: const EdgeInsets.symmetric(horizontal: Space.md, vertical: Space.sm),
         child: Column(
@@ -99,14 +102,13 @@ class TodayStudyCard extends ConsumerWidget {
         ),
       ),
     );
+    return Column(mainAxisSize: MainAxisSize.min, children: [card, const MilestoneCard()]);
   }
 }
 
-Future<void> showStudyWeek(BuildContext context) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showStudyWeek(BuildContext context) => showAppSheet<void>(
   context: context,
   showDragHandle: true,
-  useSafeArea: true,
   isScrollControlled: true,
   builder: (_) => const _WeekSheet(),
 );
@@ -187,7 +189,8 @@ class _WeekSheet extends ConsumerWidget {
             spacing: Space.xs,
             children: [
               for (final g in goals)
-                ChoiceChip(
+                LuminousChoiceChip(
+                  accentColor: ModuleHue.flashcards.a,
                   key: Key('goal_$g'),
                   label: Text(g == 0 ? l10n.studyGoalOff : '$g'),
                   selected: goal == g,

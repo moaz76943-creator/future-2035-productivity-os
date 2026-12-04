@@ -16,10 +16,6 @@
   "@navFocus": {
     "description": "Bottom navigation: focus timer tab"
   },
-  "navCalendar": "Calendar",
-  "@navCalendar": {
-    "description": "Bottom navigation: calendar tab"
-  },
   "navSpaces": "Spaces",
   "@navSpaces": {
     "description": "Bottom navigation: hub with all other modules"
@@ -5180,37 +5176,9 @@
   "@flashListenEmpty": {
     "description": "Listen mode cannot start: no cards in the list"
   },
-  "flashViewTable": "Table",
-  "@flashViewTable": {
-    "description": "View option: cards as a two-column table"
-  },
-  "flashViewCards": "Cards",
-  "@flashViewCards": {
-    "description": "View option: cards as tiles"
-  },
   "flashSwapSides": "Swap columns",
   "@flashSwapSides": {
     "description": "Button: swap the two columns (which side comes first)"
-  },
-  "flashSort": "Sort",
-  "@flashSort": {
-    "description": "Menu: order of the card list"
-  },
-  "flashSortNewest": "Newest first",
-  "@flashSortNewest": {
-    "description": "Sort option"
-  },
-  "flashSortAlpha": "A to Z",
-  "@flashSortAlpha": {
-    "description": "Sort option: alphabetical"
-  },
-  "flashSortDue": "Due first",
-  "@flashSortDue": {
-    "description": "Sort option"
-  },
-  "flashSortHard": "Hardest first",
-  "@flashSortHard": {
-    "description": "Sort option"
   },
   "flashPasteCards": "Paste cards",
   "@flashPasteCards": {
@@ -5231,10 +5199,6 @@
   "flashToday": "Today",
   "@flashToday": {
     "description": "Title of today's study activity card"
-  },
-  "flashStudyNow": "Study",
-  "@flashStudyNow": {
-    "description": "Button on a deck: start studying it"
   },
   "flashTodayAnswered": "{count, plural, =0{No cards answered} =1{1 card answered} other{{count} cards answered}}",
   "@flashTodayAnswered": {
@@ -5834,7 +5798,7 @@
   "@faqFocusQ": {
     "description": "FAQ question"
   },
-  "faqFocusA": "Choose Pomodoro, a countdown or open time and press Start; breaks can follow automatically. In Settings you can pick the end sound, turn on Do Not Disturb while focusing, and play your nature sounds with each session.",
+  "faqFocusA": "Choose Pomodoro, a countdown or open time and press Start; breaks can follow automatically. On the Focus screen, below the session plan, pick the end sound and the nature sounds for each session. Turn on Do Not Disturb while focusing in Settings.",
   "@faqFocusA": {
     "description": "FAQ answer"
   },
@@ -6194,17 +6158,9 @@
   "@flashShareDeck": {
     "description": "Deck menu: share the whole deck as a file a friend can import"
   },
-  "flashSortManual": "My order (drag)",
-  "@flashSortManual": {
-    "description": "Sort option: my own order (drag)"
-  },
   "flashReorderHint": "Hold the handle and drag a card to move it.",
   "@flashReorderHint": {
     "description": "Hint above the draggable card list"
-  },
-  "flashReorderNeedsAll": "Clear the search and filters to drag cards.",
-  "@flashReorderNeedsAll": {
-    "description": "Shown when my-order sort is on but a filter/search hides cards"
   },
   "flashDragHandle": "Drag to move",
   "@flashDragHandle": {
@@ -6575,22 +6531,6 @@
   "@flashArrangeDecks": {
     "description": "Action/sheet title: drag decks into order"
   },
-  "flashDeckActions": "Deck options",
-  "@flashDeckActions": {
-    "description": "Tooltip: actions for one deck in the list"
-  },
-  "starterBrowse": "Ready-made decks",
-  "@starterBrowse": {
-    "description": "Decks list: card inviting to add a ready-made deck"
-  },
-  "starterBrowseHint": "Add one in a tap and start learning",
-  "@starterBrowseHint": {
-    "description": "Decks list: subtitle of the ready-made decks card"
-  },
-  "dashOpenDecks": "Open your cards",
-  "@dashOpenDecks": {
-    "description": "Home review card when nothing is due: invites to open the decks"
-  },
   "speechVoiceNumber": "Voice {n}",
   "@speechVoiceNumber": {
     "description": "Name shown for a phone voice instead of its technical id, e.g. Voice 2",
@@ -6738,5 +6678,389 @@
   "wordPacksEmpty": "Words for this language are still being prepared.",
   "@wordPacksEmpty": {
     "description": "No words yet for this language"
+  },
+  "flashViewTable": "Table",
+  "@flashViewTable": {
+    "description": "View option: cards as a two-column table"
+  },
+  "flashViewCards": "Cards",
+  "@flashViewCards": {
+    "description": "View option: cards as tiles"
+  },
+  "flashSort": "Sort",
+  "@flashSort": {
+    "description": "Menu: order of the card list"
+  },
+  "flashSortNewest": "Newest first",
+  "@flashSortNewest": {
+    "description": "Sort option"
+  },
+  "flashSortAlpha": "A to Z",
+  "@flashSortAlpha": {
+    "description": "Sort option: alphabetical"
+  },
+  "flashSortDue": "Due first",
+  "@flashSortDue": {
+    "description": "Sort option"
+  },
+  "flashSortHard": "Hardest first",
+  "@flashSortHard": {
+    "description": "Sort option"
+  },
+  "flashStudyNow": "Study",
+  "@flashStudyNow": {
+    "description": "Button on a deck: start studying it"
+  },
+  "flashSortManual": "My order (drag)",
+  "@flashSortManual": {
+    "description": "Sort option: my own order (drag)"
+  },
+  "flashReorderNeedsAll": "Clear the search and filters to drag cards.",
+  "@flashReorderNeedsAll": {
+    "description": "Shown when my-order sort is on but a filter/search hides cards"
+  },
+  "flashDeckActions": "Deck options",
+  "@flashDeckActions": {
+    "description": "Tooltip: actions for one deck in the list"
+  },
+  "starterBrowse": "Ready-made decks",
+  "@starterBrowse": {
+    "description": "Decks list: card inviting to add a ready-made deck"
+  },
+  "starterBrowseHint": "Add one in a tap and start learning",
+  "@starterBrowseHint": {
+    "description": "Decks list: subtitle of the ready-made decks card"
+  },
+  "dashOpenDecks": "Open your cards",
+  "@dashOpenDecks": {
+    "description": "Home review card when nothing is due: invites to open the decks"
+  },
+  "flashGamesTitle": "Games",
+  "@flashGamesTitle": {
+    "description": "Deck side panel section: games"
+  },
+  "gameMatchTitle": "Match pairs",
+  "@gameMatchTitle": {
+    "description": "Game name: match each word with its meaning"
+  },
+  "gameDrillTitle": "Quick drill",
+  "@gameDrillTitle": {
+    "description": "Game name: fast multiple-choice drill"
+  },
+  "gameMatchHint": "Tap a word, then its meaning.",
+  "@gameMatchHint": {
+    "description": "Match game instruction"
+  },
+  "gameNeedCards": "Add at least 4 cards to play this game.",
+  "@gameNeedCards": {
+    "description": "Game needs more cards"
+  },
+  "gamePlayAgain": "Play again",
+  "@gamePlayAgain": {
+    "description": "Game summary: play again button"
+  },
+  "gameTypeTitle": "Type the answer",
+  "@gameTypeTitle": {
+    "description": "Game name: type the meaning"
+  },
+  "gameTypeUnsupported": "These cards are hard to type (kanji or kana). Try Match pairs or Quick drill.",
+  "@gameTypeUnsupported": {
+    "description": "Typing game: these cards cannot be typed on an ordinary keyboard"
+  },
+  "gameBest": "Best: {percent}%",
+  "@gameBest": {
+    "description": "Best score of a game in percent",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "gameDailyTitle": "Daily round",
+  "@gameDailyTitle": {
+    "description": "Daily round: hardest cards of every deck"
+  },
+  "gameDailyHint": "10 of your hardest cards from every deck.",
+  "@gameDailyHint": {
+    "description": "Daily round card subtitle"
+  },
+  "gameBlitzTitle": "Timed challenge",
+  "@gameBlitzTitle": {
+    "description": "Game name: timed challenge"
+  },
+  "gameLevelBronze": "Bronze",
+  "@gameLevelBronze": {
+    "description": "Game level name"
+  },
+  "gameLevelSilver": "Silver",
+  "@gameLevelSilver": {
+    "description": "Game level name"
+  },
+  "gameLevelGold": "Gold",
+  "@gameLevelGold": {
+    "description": "Game level name"
+  },
+  "gameSentenceTitle": "Complete the sentence",
+  "@gameSentenceTitle": {
+    "description": "Game name: complete the sentence"
+  },
+  "gameNeedSentences": "Add at least 4 cards whose example sentence contains the word to play this game.",
+  "@gameNeedSentences": {
+    "description": "Sentence game needs cards with an example containing the word"
+  },
+  "gameStatsTitle": "Games",
+  "@gameStatsTitle": {
+    "description": "Deck statistics section: games"
+  },
+  "gameRoundsCount": "{count, plural, =1{1 round} other{{count} rounds}}",
+  "@gameRoundsCount": {
+    "description": "Rounds of a game finished",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "faqGamesQ": "What are the games?",
+  "@faqGamesQ": {
+    "description": "FAQ question"
+  },
+  "faqGamesA": "Six games practise a deck without touching your review schedule. The Daily round mixes the hardest cards of all decks. Medals show your best score: bronze 60%, silver 80%, gold 95%.",
+  "@faqGamesA": {
+    "description": "FAQ answer"
+  },
+  "inviteFriendTitle": "Invite a friend",
+  "@inviteFriendTitle": {
+    "description": "Settings About: invite a friend (share sheet)"
+  },
+  "gameShareChallenge": "I got {right} of {total} in \"{game}\". Can you beat me?",
+  "@gameShareChallenge": {
+    "description": "Share text after a game: score and challenge",
+    "placeholders": {
+      "right": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "game": {
+        "type": "String"
+      }
+    }
+  },
+  "notifDailyRoundTitle": "Daily round is ready",
+  "@notifDailyRoundTitle": {
+    "description": "Notification title: daily round"
+  },
+  "notifDailyRoundBody": "A short game keeps your words fresh.",
+  "@notifDailyRoundBody": {
+    "description": "Notification body: daily round"
+  },
+  "settingsDailyRoundReminder": "Daily round reminder",
+  "@settingsDailyRoundReminder": {
+    "description": "Settings: daily round reminder switch"
+  },
+  "settingsDailyRoundReminderHint": "Once a day, only when 4 cards can be played. Off by default.",
+  "@settingsDailyRoundReminderHint": {
+    "description": "Settings: daily round reminder hint"
+  },
+  "packTopicHome": "Home",
+  "@packTopicHome": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicLife": "Life",
+  "@packTopicLife": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicStudy": "Study",
+  "@packTopicStudy": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicWorld": "World",
+  "@packTopicWorld": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicStudyWork": "Study and work",
+  "@packTopicStudyWork": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicDailyLife": "Daily life",
+  "@packTopicDailyLife": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicBasics": "Basics",
+  "@packTopicBasics": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicAdvanced": "Advanced topics",
+  "@packTopicAdvanced": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicTravel": "Travel",
+  "@packTopicTravel": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicWork": "Work",
+  "@packTopicWork": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicHealth": "Health",
+  "@packTopicHealth": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicCareerTravel": "Career and travel",
+  "@packTopicCareerTravel": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicSocietyTech": "Society and technology",
+  "@packTopicSocietyTech": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "packTopicFoodDrink": "Food and drink",
+  "@packTopicFoodDrink": {
+    "description": "Topic name in Learn languages (word packs)"
+  },
+  "notifBriefTitle": "Your day",
+  "@notifBriefTitle": {
+    "description": "Title of the morning summary notification"
+  },
+  "notifBriefTasks": "Tasks today: {count}",
+  "@notifBriefTasks": {
+    "description": "Morning summary: number of tasks due today",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notifBriefCards": "Cards due: {count}",
+  "@notifBriefCards": {
+    "description": "Morning summary: number of flashcards due",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notifBriefPrayer": "Next prayer: {name} {time}",
+  "@notifBriefPrayer": {
+    "description": "Morning summary: the next prayer name and its time",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsMorningBrief": "Morning summary",
+  "@settingsMorningBrief": {
+    "description": "Settings switch: one morning notification summarising the day"
+  },
+  "settingsMorningBriefHint": "Today's tasks, due cards and the next prayer in one note",
+  "@settingsMorningBriefHint": {
+    "description": "Settings hint under the morning summary switch"
+  },
+  "settingsMorningBriefTime": "Summary time",
+  "@settingsMorningBriefTime": {
+    "description": "Settings row: time of the morning summary"
+  },
+  "reviewTrickyWord": "Tricky word",
+  "@reviewTrickyWord": {
+    "description": "Quiet hint on the flipped review card for a word missed 4 or more times"
+  },
+  "reviewCalmVisuals": "Visual comfort",
+  "@reviewCalmVisuals": {
+    "description": "Review screen menu: softer contrast and colours for long sessions"
+  },
+  "reviewTravelMode": "Travel mode",
+  "@reviewTravelMode": {
+    "description": "Review screen menu: reads cards aloud for hands-free study while travelling"
+  },
+  "engagePromptTitle": "Enjoying Deep Focus?",
+  "@engagePromptTitle": {
+    "description": "Card on the summary after a focus session or study round: asks gently for a rating or share"
+  },
+  "engagePromptBody": "If it helps your study, a quick rating or a share with a friend means a lot.",
+  "@engagePromptBody": {
+    "description": "Body of the rate/share card"
+  },
+  "engageRate": "Rate the app",
+  "@engageRate": {
+    "description": "Button: opens the app page on Google Play to rate it"
+  },
+  "engageDone": "Don't ask again",
+  "@engageDone": {
+    "description": "Button: never show the rate/share card again"
+  },
+  "engageShareAchievement": "Just completed a {minutes}-minute distraction-free focus session on Deep Focus 🎯\nOffline study timer, smart flashcards & daily planner:",
+  "@engageShareAchievement": {
+    "description": "Share message after a focus session; the store link is added after it",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "engageShareGeneral": "Studying smarter with Deep Focus — offline Pomodoro timer, smart flashcards & tasks in one calm app 📚✨\nTry it free on Google Play:",
+  "@engageShareGeneral": {
+    "description": "General share message (settings, deck share, rate/share card); the store link is added after it"
+  },
+  "engageShareStreak": "Hit a {days}-day study streak on Deep Focus 📚✨\nBuild your focus habit free:",
+  "@engageShareStreak": {
+    "description": "Share message for a study streak; the store link follows",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "engageShareNotes": "Sharing my study notes made with Deep Focus 📖💡\nDownload free on Google Play and study smarter offline:",
+  "@engageShareNotes": {
+    "description": "Share message for notes or a summary; the store link follows"
+  },
+  "engageShareChallenge": "Today's study challenge: how many focused minutes can you complete? ⏱️🚀\nJoin me on Deep Focus (free offline timer & flashcards):",
+  "@engageShareChallenge": {
+    "description": "Study challenge invitation; the store link follows"
+  },
+  "engageShareBadge": "Earned the “{badge}” badge on Deep Focus 🏅\nBuild your focus habit free:",
+  "@engageShareBadge": {
+    "description": "Share message for a badge; the store link follows",
+    "placeholders": {
+      "badge": {
+        "type": "String"
+      }
+    }
+  },
+  "engageStreakTitle": "{days}-day study streak!",
+  "@engageStreakTitle": {
+    "description": "Card title: study streak reached",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "engageBadgeFocus": "5 hours of focus",
+  "@engageBadgeFocus": {
+    "description": "Badge: 5 hours of focus"
+  },
+  "engageBadgeCards": "100 cards reviewed",
+  "@engageBadgeCards": {
+    "description": "Badge: 100 cards reviewed"
+  },
+  "engageInviteStudy": "Invite a friend to study with you",
+  "@engageInviteStudy": {
+    "description": "Button on the statistics screen: share a study challenge invitation"
+  },
+  "engageShareWeekly": "This week I focused {time} on Deep Focus 📚✨\nBuild your focus habit free:",
+  "@engageShareWeekly": {
+    "description": "Share message for the weekly focus recap; {time} is the formatted focus time (for example 5 h 20 min); the store link follows",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
   }
 }

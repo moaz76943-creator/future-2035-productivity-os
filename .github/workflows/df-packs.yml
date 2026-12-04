@@ -7,7 +7,7 @@ name: DF word packs (hourly, 4 parallel agents)
 # critic from different providers; work is only added, saved after every branch.
 on:
   schedule:
-    - cron: '7 * * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -16,11 +16,11 @@ permissions:
 jobs:
   packs:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 28
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
     concurrency:
       group: df-packs-${{ matrix.shard }}
       cancel-in-progress: false
@@ -67,8 +67,8 @@ jobs:
       - name: Build words
         if: env.SKIP != '1'
         run: |
-          timeout 38m python3 src/tool/ai/packs/packs_agent.py --root content --src src \
-            --shard ${{ matrix.shard }} --shards 4 --minutes 32 || echo "agent stopped; saved work is kept"
+          timeout 25m python3 src/tool/ai/packs/packs_agent.py --root content --src src \
+            --shard ${{ matrix.shard }} --shards 6 --minutes 22 || echo "agent stopped; saved work is kept"
       - name: Validate and push
         if: env.SKIP != '1'
         run: |
@@ -82,8 +82,8 @@ jobs:
           git diff --cached --quiet && { echo "Nothing new."; exit 0; }
           git -c user.name=df-packs -c user.email=df-packs@users.noreply.github.com \
             commit -q -m "Word packs: shard ${{ matrix.shard }} $(date -u +%H:%M)"
-          for i in 1 2 3 4 5; do
+          for i in 1 2 3 4 5 6; do
             git push -q origin HEAD:refs/heads/content-packs && exit 0
-            sleep $((i * 7)); git pull -q --rebase origin content-packs || true
+            sleep $((i * 6)); git pull -q --rebase --autostash origin content-packs || true
           done
           echo "::warning::could not push; the next hour retries"

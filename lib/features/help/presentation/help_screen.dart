@@ -9,6 +9,7 @@ import '../../../core/design_system/tokens.dart';
 import '../../../shared/widgets/module_scaffold.dart';
 import '../domain/feature_guide.dart';
 import 'tour_sheet.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 /// Questions and answers about every feature, each with a way to the screen
 /// it is about. Built from [featureGuide].
@@ -37,7 +38,8 @@ class HelpScreen extends StatelessWidget {
             separatorBuilder: (_, _) => const SizedBox(height: Space.xs),
             itemBuilder: (_, i) {
               final e = featureGuide[i];
-              return LuxCard(
+              return LuminousGlassCard(
+                accentColor: ModuleHue.focus.a,
                 key: Key('faq_${e.id}'),
                 padding: EdgeInsets.zero,
                 child: Theme(

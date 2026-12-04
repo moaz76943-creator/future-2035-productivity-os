@@ -1,0 +1,176 @@
+part of '../dashboard_screen.dart';
+
+/// Five stacked horizontal banners under Focus: Calendar, Goals, Notes,
+/// Habits, Sounds. Each opens its screen directly.
+class _HomeBanners extends ConsumerWidget {
+  const _HomeBanners();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = context.l10n;
+    final now = ref.watch(clockProvider).now();
+    final agenda = ref.watch(todayAgendaProvider).value ?? const [];
+    final next = agenda.where((o) => o.end.isAfter(now)).firstOrNull;
+    final notes = ref.watch(recentNotesProvider).value ?? const [];
+    final habits = ref.watch(todayHabitsProvider).value ?? const [];
+    final habitsDone = habits.where((h) => h.stats.doneToday).length;
+    final noteTitle = notes.firstOrNull?.title.trim() ?? '';
+
+    final calendarSub = next == null
+        ? l10n.myDayNoEvents
+        : l10n.myDayNextEvent(next.event.title, context.fmt.time(next.start));
+    final notesSub = noteTitle.isEmpty ? l10n.noteBodyHint : noteTitle;
+    final habitsSub = habits.isEmpty
+        ? l10n.habitsNothingToday
+        : l10n.habitsTodaySummary(habitsDone, habits.length);
+
+    Widget banner(String key, String asset, String title, String subtitle, String route) =>
+        Padding(
+          padding: const EdgeInsets.only(top: Space.sm),
+          child: _HomeBanner(
+            key: Key(key),
+            asset: asset,
+            title: title,
+            subtitle: subtitle,
+            onTap: () => context.push(route),
+          ),
+        );
+
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(Space.md, 0, Space.md, 0),
+      child: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 640),
+          child: Column(
+            children: [
+              banner(
+                'homeBannerCalendar',
+                DeepFocusAssets.bannerCalendar,
+                l10n.calendarTitle,
+                calendarSub,
+                Routes.calendar,
+              ),
+              banner(
+                'homeBannerGoals',
+                DeepFocusAssets.bannerGoals,
+                l10n.goalsTitle,
+                l10n.goalTitleHint,
+                Routes.goals,
+              ),
+              banner(
+                'homeBannerNotes',
+                DeepFocusAssets.bannerNotes,
+                l10n.notesTitle,
+                notesSub,
+                Routes.notes,
+              ),
+              banner(
+                'homeBannerHabits',
+                DeepFocusAssets.bannerHabits,
+                l10n.habitsTitle,
+                habitsSub,
+                Routes.habits,
+              ),
+              banner(
+                'homeBannerSounds',
+                DeepFocusAssets.bannerSounds,
+                l10n.soundsTitle,
+                l10n.soundsHint,
+                Routes.sounds,
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// 540x146 banner art: the 3D icon sits on the left third. In RTL the text
+/// takes the clean right side as is; in LTR only the picture is mirrored so
+/// the text (at the start side) never covers the artwork.
+class _HomeBanner extends StatelessWidget {
+  const _HomeBanner({
+    super.key,
+    required this.asset,
+    required this.title,
+    required this.subtitle,
+    required this.onTap,
+  });
+
+  final String asset;
+  final String title;
+  final String subtitle;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final lux = context.lux;
+    final ltr = Directionality.of(context) == TextDirection.ltr;
+    final image = Image.asset(
+      asset,
+      fit: BoxFit.cover,
+      excludeFromSemantics: true,
+      errorBuilder: (_, _, _) => ColoredBox(color: lux.surface),
+    );
+    return Semantics(
+      button: true,
+      label: '$title, $subtitle',
+      excludeSemantics: true,
+      child: AspectRatio(
+        aspectRatio: 540 / 146,
+        child: Stack(
+          fit: StackFit.expand,
+          children: [
+            // The art carries its own rounded frame: no extra border here.
+            ltr ? Transform.flip(flipX: true, child: image) : image,
+            Positioned.fill(
+              child: Material(
+                type: MaterialType.transparency,
+                child: InkWell(
+                  borderRadius: BorderRadius.circular(Radii.lg),
+                  onTap: onTap,
+                  child: Padding(
+                    padding: const EdgeInsetsDirectional.only(start: Space.md, end: Space.sm),
+                    child: Row(
+                      children: [
+                        Expanded(
+                          flex: 62,
+                          child: Column(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                title,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: context.text.titleMedium?.copyWith(
+                                  color: DeepFocusVisuals.textDark,
+                                  fontWeight: FontWeight.w800,
+                                ),
+                              ),
+                              const SizedBox(height: 2),
+                              Text(
+                                subtitle,
+                                maxLines: 2,
+                                overflow: TextOverflow.ellipsis,
+                                style: context.text.bodySmall?.copyWith(
+                                  color: DeepFocusVisuals.textDark.withValues(alpha: 0.82),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                        const Spacer(flex: 38),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}

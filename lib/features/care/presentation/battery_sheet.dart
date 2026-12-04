@@ -7,6 +7,7 @@ import '../../../core/design_system/tokens.dart';
 import '../../../core/platform/phone_care.dart';
 import '../../../l10n/gen/app_localizations.dart';
 import '../domain/battery_brand.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 String batteryTip(AppLocalizations l10n, BatteryBrand b) => switch (b) {
   BatteryBrand.xiaomi => l10n.batteryXiaomi,
@@ -17,11 +18,9 @@ String batteryTip(AppLocalizations l10n, BatteryBrand b) => switch (b) {
   BatteryBrand.other => '',
 };
 
-Future<void> showBatteryGuide(BuildContext context) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showBatteryGuide(BuildContext context) => showAppSheet<void>(
   context: context,
   showDragHandle: true,
-  useSafeArea: true,
   isScrollControlled: true,
   builder: (_) => const _BatterySheet(),
 );

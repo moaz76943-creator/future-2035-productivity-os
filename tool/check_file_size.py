@@ -11,11 +11,13 @@ import os
 import sys
 
 LIMIT = 400
+NEAR = 380  # warning only: split such a file before adding to it
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIRS = ['lib', 'test', 'android/app/src/main/kotlin', 'android/app/src/main/java']
 SKIP = ('.g.dart', '.freezed.dart')
 
 too_long = []
+near = []
 for d in DIRS:
     for base, _, files in os.walk(os.path.join(ROOT, d)):
         if os.sep + 'gen' in base or '_preview' in base:
@@ -27,6 +29,8 @@ for d in DIRS:
             n = sum(1 for _ in open(p, encoding='utf-8'))
             if n > LIMIT:
                 too_long.append((n, os.path.relpath(p, ROOT)))
+            elif n >= NEAR:
+                near.append((n, os.path.relpath(p, ROOT)))
 
 if too_long:
     print(f'Files over {LIMIT} lines:')
@@ -34,3 +38,7 @@ if too_long:
         print(f'  {n:5d}  {p}')
     sys.exit(1)
 print(f'file sizes OK (limit {LIMIT} lines)')
+if near:
+    print(f'Near the limit (>= {NEAR}); split before editing:')
+    for n, p in sorted(near, reverse=True):
+        print(f'  {n:5d}  {p}')

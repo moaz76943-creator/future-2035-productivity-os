@@ -75,7 +75,9 @@ extension _ReviewViews on _ReviewScreenState {
                       100,
                 ),
               ),
-              child: _FlipCard(
+              child: Opacity(
+                opacity: _calm ? 0.88 : 1,
+                child: _FlipCard(
                 key: ValueKey('card-$_index'),
                 front: question,
                 back: _answer(card),
@@ -94,15 +96,18 @@ extension _ReviewViews on _ReviewScreenState {
                 answerImage: _image(media, question: false, card: card),
                 onPlayQuestionAudio: _audioOf(media, question: true, card: card),
                 onPlayAnswerAudio: _audioOf(media, question: false, card: card),
+                lapses: card.lapses,
+                stability: card.stability,
                 revealed: layout.stepReveal ? _revealed : 1 << 30,
                 onRevealMore: layout.stepReveal ? () => _update(() => _revealed++) : null,
                 // Answer modes flip only by answering.
-                onFlip: _mode == StudyMode.typed || _mode == StudyMode.choice
+                onFlip: _mode == StudyMode.typed || (_mode == StudyMode.choice && _hasChoices)
                     ? null
                     : () {
                         _update(() => _flipped = !_flipped);
                         if (_flipped) _answerShown(card);
                       },
+                ),
               ),
             ),
           ),
@@ -143,7 +148,7 @@ extension _ReviewViews on _ReviewScreenState {
             ),
           ],
         );
-      case StudyMode.choice:
+      case StudyMode.choice when _hasChoices:
         return Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -158,7 +163,14 @@ extension _ReviewViews on _ReviewScreenState {
                     alignment: AlignmentDirectional.centerStart,
                   ),
                   onPressed: () => _pick(card, o),
-                  child: Text(o, maxLines: 2, overflow: TextOverflow.ellipsis),
+                  // Never cut: long or composed text wraps, in its own direction.
+                  child: Text(
+                    o,
+                    textAlign: TextAlign.start,
+                    textDirection: Bidi.detectRtlDirectionality(o)
+                        ? TextDirection.rtl
+                        : TextDirection.ltr,
+                  ),
                 ),
               ),
           ],
@@ -200,7 +212,7 @@ extension _ReviewViews on _ReviewScreenState {
             child: FilledButton.icon(
               key: const Key('practiceRight'),
               style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(52)),
-              onPressed: knewDefault == false && _mode == StudyMode.choice
+              onPressed: knewDefault == false && _mode == StudyMode.choice && _hasChoices
                   ? null
                   : () => _practiceResult(card, true),
               icon: const Icon(Icons.check_rounded),
@@ -223,6 +235,14 @@ extension _ReviewViews on _ReviewScreenState {
       onRate: (r) => _rate(card, r),
     );
   }
+
+  /// Text aligned to the start of its own script, whatever the app direction.
+  Widget _directionalText(String text, TextStyle? style) => Text(
+    text,
+    textAlign: TextAlign.start,
+    textDirection: Bidi.detectRtlDirectionality(text) ? TextDirection.rtl : TextDirection.ltr,
+    style: style,
+  );
 
   Widget _summary(BuildContext context) {
     final l10n = context.l10n;
@@ -251,6 +271,7 @@ extension _ReviewViews on _ReviewScreenState {
             ],
           ),
         ),
+        const EngagementCard(),
         if (_practice) ...[
           const SizedBox(height: Space.lg),
           Row(
@@ -305,18 +326,18 @@ extension _ReviewViews on _ReviewScreenState {
           for (final c in mistakes)
             Padding(
               padding: const EdgeInsets.only(bottom: Space.xs),
-              child: LuxCard(
+              child: LuminousGlassCard(
+                accentColor: ModuleHue.flashcards.a,
                 elevated: false,
                 padding: const EdgeInsets.all(Space.sm),
                 child: Row(
                   children: [
-                    Expanded(child: Text(c.front, style: context.text.titleSmall)),
+                    Expanded(child: _directionalText(c.front, context.text.titleSmall)),
                     const SizedBox(width: Space.sm),
                     Expanded(
-                      child: Text(
+                      child: _directionalText(
                         c.back,
-                        textAlign: TextAlign.end,
-                        style: context.text.bodyMedium?.copyWith(color: context.lux.ink2),
+                        context.text.bodyMedium?.copyWith(color: context.lux.ink2),
                       ),
                     ),
                   ],
@@ -340,7 +361,14 @@ extension _ReviewViews on _ReviewScreenState {
             label: Text(l10n.studyRepeatMistakes),
           ),
         ],
-        const SizedBox(height: Space.md),
+        const SizedBox(height: Space.sm),
+        TextButton.icon(
+          key: const Key('shareSummaryButton'),
+          onPressed: () => shareNotes(context, [for (final c in mistakes) '${c.front} — ${c.back}'].join('\n')),
+          icon: const Icon(Icons.share_outlined),
+          label: Text(l10n.actionShare),
+        ),
+        const SizedBox(height: Space.xs),
         FilledButton(
           key: const Key('reviewDoneButton'),
           onPressed: () => Navigator.of(context).maybePop(),

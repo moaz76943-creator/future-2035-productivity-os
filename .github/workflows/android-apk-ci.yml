@@ -24,7 +24,9 @@ permissions:
 
 concurrency:
   group: android-apk-${{ github.ref }}
-  cancel-in-progress: true
+  # A running build always finishes (so a QA APK exists for it); only runs still
+  # waiting in the queue are replaced by the newest commit.
+  cancel-in-progress: false
 
 jobs:
   verify:

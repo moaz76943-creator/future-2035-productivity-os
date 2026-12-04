@@ -995,8 +995,7 @@ class AppLocalizationsSr extends AppLocalizations {
   String get noteTitleHint => 'Наслов';
 
   @override
-  String get noteBodyHint =>
-      'Почните да пишете…';
+  String get noteBodyHint => 'Почните да пишете…';
 
   @override
   String get noteFavorite => 'Омиљено';
@@ -3180,9 +3179,6 @@ class AppLocalizationsSr extends AppLocalizations {
   String get cardFieldExplanation => 'Објашњење';
 
   @override
-  String get cardFieldPronunciation => 'Изговор';
-
-  @override
   String get cardFieldNotes => 'Додатне белешке';
 
   @override
@@ -3921,28 +3917,7 @@ class AppLocalizationsSr extends AppLocalizations {
   String get flashListenEmpty => 'Нема картица за слушање.';
 
   @override
-  String get flashViewTable => 'Табела';
-
-  @override
-  String get flashViewCards => 'Картице';
-
-  @override
   String get flashSwapSides => 'Замени колоне';
-
-  @override
-  String get flashSort => 'Сортирај';
-
-  @override
-  String get flashSortNewest => 'Прво најновије';
-
-  @override
-  String get flashSortAlpha => 'Од А до Ш';
-
-  @override
-  String get flashSortDue => 'Прво за понављање';
-
-  @override
-  String get flashSortHard => 'Прво најтеже';
 
   @override
   String get flashPasteCards => 'Налепи картице';
@@ -3958,9 +3933,6 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get flashToday => 'Данас';
-
-  @override
-  String get flashStudyNow => 'Учи';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4729,13 +4701,7 @@ class AppLocalizationsSr extends AppLocalizations {
   String get flashShareDeck => 'Подели шпил са пријатељем';
 
   @override
-  String get flashSortManual => 'Мој редослед (превлачење)';
-
-  @override
   String get flashReorderHint => 'Држите ручицу и превуците картицу да бисте је померили.';
-
-  @override
-  String get flashReorderNeedsAll => 'Обришите претрагу и филтере да бисте превлачили картице.';
 
   @override
   String get flashDragHandle => 'Превуците да померите';
@@ -5005,18 +4971,6 @@ class AppLocalizationsSr extends AppLocalizations {
   String get flashArrangeDecks => 'Распореди шпилове';
 
   @override
-  String get flashDeckActions => 'Опције шпила';
-
-  @override
-  String get starterBrowse => 'Готови шпилови';
-
-  @override
-  String get starterBrowseHint => 'Додајте један једним додиром и почните да учите';
-
-  @override
-  String get dashOpenDecks => 'Отворите своје картице';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'Глас $n';
   }
@@ -5028,11 +4982,6 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Започни паузу';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Почните сада и све ћете завршити до $time';
-  }
 
   @override
   String get focusCalmPacing => 'Мирни ритам';
@@ -5056,180 +5005,12 @@ class AppLocalizationsSr extends AppLocalizations {
   String get focusFlipToFocusHint => 'У режиму уроњености: екраном надоле почиње, подизање паузира';
 
   @override
-  String get guardTitle => 'Заштита од ометања';
-
-  @override
-  String get guardSubtitle => 'Паузирајте апликације које ометају док сте фокусирани';
-
-  @override
-  String get guardSwitch => 'Паузирај апликације које ометају';
-
-  @override
-  String get guardSwitchHint => 'Током сесија фокуса и у сатима Временске заштите';
-
-  @override
-  String get guardNeedsAccess => 'Потребан је прекидач приступачности: додирните да га укључите';
-
-  @override
-  String get guardDisclosureTitle => 'Како ради заштита';
-
-  @override
-  String get guardDisclosureBody =>
-      'Да би паузирао апликације које изаберете, Deep Focus користи Android услугу приступачности да види која је апликација отворена. Када је укључено „Затвори Shorts и Reels“, проверава и да ли је на екрану плејер кратких видео снимака.\n\nНе чита никакав текст, не чува ништа што види и ништа никуда не шаље: све остаје на вашем телефону. Можете је искључити било када у подешавањима приступачности.';
-
-  @override
-  String get guardAgree => 'Прихвати и отвори подешавања';
-
-  @override
-  String get guardModeGentle => 'Благи';
-
-  @override
-  String get guardModeStrict => 'Строги';
-
-  @override
-  String get guardGentleHint => 'Пауза од 5 секунди за дисање, затим ви бирате';
-
-  @override
-  String get guardStrictHint => 'Изабране апликације остају затворене до краја фокуса';
-
-  @override
-  String get guardApps => 'Апликације за паузирање';
-
-  @override
-  String get guardAppsAllowed => 'Дозвољене апликације';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count апликација',
-      few: '$count апликације',
-      one: '$count апликација',
-      zero: 'Још ништа није изабрано',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Дозволи само изабране апликације';
-
-  @override
-  String get guardAllowlistHint =>
-      'Све остале апликације се паузирају; позиви, подешавања и тастатура увек раде';
-
-  @override
-  String get guardShorts => 'Затвори Shorts и Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Кад год је заштита укључена. Без гаранције: ове апликације се често мењају';
-
-  @override
-  String get guardSchedule => 'Временска заштита';
-
-  @override
-  String get guardScheduleHint =>
-      'Штити и одређеним данима и у одређене сате, нпр. у школи или на послу';
-
-  @override
-  String get guardFrom => 'Од';
-
-  @override
-  String get guardTo => 'До';
-
-  @override
-  String get guardSearchApps => 'Претражи апликације';
-
-  @override
-  String get guardNoApps => 'Нема пронађених апликација';
-
-  @override
-  String get guardPrivacy =>
-      'Ради само на вашем телефону: заштита види која је апликација отворена, никад шта је у њој, и ништа не шаље.';
-
-  @override
-  String get guardBreathe => 'Удахните… и издахните';
-
-  @override
-  String get guardQuestion => 'Да ли вам ова апликација треба сада?';
-
-  @override
-  String get guardBackToFocus => 'Назад на фокус';
-
-  @override
-  String get guardOpenFive => 'Отвори на 5 минута';
-
-  @override
-  String get guardStrictBody => 'Ова апликација је паузирана до краја времена фокуса.';
-
-  @override
-  String get guardShortsClosed => 'Кратки видео снимци се затварају док је заштита укључена';
-
-  @override
-  String get faqGuardQ => 'Како да зауставим апликације које ометају док сам фокусиран?';
-
-  @override
-  String get faqGuardA =>
-      'Отворите Фокус → подешавања тајмера → Заштита од ометања. Изаберите апликације, а затим Благи (5 секунди дисања и питање „Да ли вам ова апликација треба сада?“) или Строги (остају затворене). Ради током сесија фокуса и, уз Временску заштиту, данима и сатима које подесите. „Дозволи само изабране апликације“ паузира све остало; позиви, подешавања и тастатура увек раде. Android вас једном тражи да укључите заштиту у подешавањима приступачности. Види само која је апликација отворена и ништа не шаље.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Премештено у „$name“';
   }
 
   @override
   String get notesDragHint => 'Држите белешку и превуците је на свеску';
-
-  @override
-  String get guardReviewCards => 'Боље понови картице';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Чека вас $count картица',
-      few: 'Чекају вас $count картице',
-      one: 'Чека вас $count картица',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Хитно: држите 10 секунди';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Наставите да држите… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Ове недеље';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count пауза',
-      few: '$count паузе',
-      one: '$count пауза',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'повратак на фокус $count пута',
-      few: 'повратак на фокус $count пута',
-      one: 'повратак на фокус $count пут',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Преименуј речи';
@@ -5295,4 +5076,94 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Речи за овај језик се још припремају.';
+
+  @override
+  String get flashViewTable => 'Табела';
+
+  @override
+  String get flashViewCards => 'Картице';
+
+  @override
+  String get flashSort => 'Сортирај';
+
+  @override
+  String get flashSortNewest => 'Прво најновије';
+
+  @override
+  String get flashSortAlpha => 'Од А до Ш';
+
+  @override
+  String get flashSortDue => 'Прво за понављање';
+
+  @override
+  String get flashSortHard => 'Прво најтеже';
+
+  @override
+  String get flashStudyNow => 'Учи';
+
+  @override
+  String get flashSortManual => 'Мој редослед (превлачење)';
+
+  @override
+  String get flashReorderNeedsAll => 'Обришите претрагу и филтере да бисте превлачили картице.';
+
+  @override
+  String get flashDeckActions => 'Опције шпила';
+
+  @override
+  String get starterBrowse => 'Готови шпилови';
+
+  @override
+  String get starterBrowseHint => 'Додајте један једним додиром и почните да учите';
+
+  @override
+  String get dashOpenDecks => 'Отворите своје картице';
+
+  @override
+  String get flashGamesTitle => 'Игре';
+
+  @override
+  String get gameMatchTitle => 'Споји парове';
+
+  @override
+  String get gameDrillTitle => 'Брза вежба';
+
+  @override
+  String get gameMatchHint => 'Додирните реч, а затим њено значење.';
+
+  @override
+  String get gameNeedCards => 'Додајте најмање 4 картице да бисте играли ову игру.';
+
+  @override
+  String get gamePlayAgain => 'Играј поново';
+
+  @override
+  String get gameTypeTitle => 'Упиши одговор';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Ове картице је тешко куцати (кањи или кана). Пробајте Споји парове или Брзу вежбу.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Најбоље: $percent%';
+  }
+
+  @override
+  String get gameDailyTitle => 'Дневна рунда';
+
+  @override
+  String get gameDailyHint => '10 ваших најтежих картица из сваког шпила.';
+
+  @override
+  String get gameBlitzTitle => 'Изазов на време';
+
+  @override
+  String get gameLevelBronze => 'Бронза';
+
+  @override
+  String get gameLevelSilver => 'Сребро';
+
+  @override
+  String get gameLevelGold => 'Злато';
 }

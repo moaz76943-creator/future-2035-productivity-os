@@ -8,12 +8,12 @@ import '../../core/providers/core_providers.dart';
 import '../../core/text/text_normalizer.dart';
 import '../../features/tasks/application/tasks_providers.dart';
 import 'async_value_view.dart';
+import '../../core/design_system/components/app_sheet.dart';
 
 /// Bottom sheet listing open tasks with a filter field. Returns the chosen
 /// task or null. [exclude] hides tasks by id (e.g. the task itself).
 Future<TaskRow?> pickTask(BuildContext context, {Set<String> exclude = const {}}) {
-  return showModalBottomSheet<TaskRow>(
-    useRootNavigator: true,
+  return showAppSheet<TaskRow>(
     context: context,
     isScrollControlled: true,
     showDragHandle: true,

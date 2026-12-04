@@ -984,8 +984,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get noteTitleHint => 'عنوان';
 
   @override
-  String get noteBodyHint =>
-      'شروع به نوشتن کنید…';
+  String get noteBodyHint => 'شروع به نوشتن کنید…';
 
   @override
   String get noteFavorite => 'علاقه‌مندی';
@@ -3142,9 +3141,6 @@ class AppLocalizationsFa extends AppLocalizations {
   String get cardFieldExplanation => 'توضیح';
 
   @override
-  String get cardFieldPronunciation => 'تلفظ';
-
-  @override
   String get cardFieldNotes => 'یادداشت‌های اضافی';
 
   @override
@@ -3881,28 +3877,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get flashListenEmpty => 'کارتی برای گوش دادن نیست.';
 
   @override
-  String get flashViewTable => 'جدول';
-
-  @override
-  String get flashViewCards => 'کارت‌ها';
-
-  @override
   String get flashSwapSides => 'جابه‌جایی ستون‌ها';
-
-  @override
-  String get flashSort => 'مرتب‌سازی';
-
-  @override
-  String get flashSortNewest => 'جدیدترین اول';
-
-  @override
-  String get flashSortAlpha => 'الفبایی';
-
-  @override
-  String get flashSortDue => 'سررسیدها اول';
-
-  @override
-  String get flashSortHard => 'سخت‌ترین اول';
 
   @override
   String get flashPasteCards => 'چسباندن کارت‌ها';
@@ -3918,9 +3893,6 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get flashToday => 'امروز';
-
-  @override
-  String get flashStudyNow => 'مطالعه';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4682,13 +4654,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get flashShareDeck => 'اشتراک دسته با یک دوست';
 
   @override
-  String get flashSortManual => 'ترتیب من (کشیدن)';
-
-  @override
   String get flashReorderHint => 'دستگیره را نگه دارید و کارت را بکشید تا جابه‌جا شود.';
-
-  @override
-  String get flashReorderNeedsAll => 'برای کشیدن کارت‌ها، جستجو و فیلترها را پاک کنید.';
 
   @override
   String get flashDragHandle => 'برای جابه‌جایی بکشید';
@@ -4960,18 +4926,6 @@ class AppLocalizationsFa extends AppLocalizations {
   String get flashArrangeDecks => 'مرتب کردن دسته‌ها';
 
   @override
-  String get flashDeckActions => 'گزینه‌های دسته';
-
-  @override
-  String get starterBrowse => 'دسته‌های آماده';
-
-  @override
-  String get starterBrowseHint => 'با یک ضربه اضافه کنید و یادگیری را شروع کنید';
-
-  @override
-  String get dashOpenDecks => 'باز کردن کارت‌ها';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'صدای $n';
   }
@@ -4983,11 +4937,6 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'شروع استراحت';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'اگر همین حالا شروع کنید، همه‌چیز تا ساعت $time تمام می‌شود';
-  }
 
   @override
   String get focusCalmPacing => 'آهنگ آرام';
@@ -5011,175 +4960,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get focusFlipToFocusHint => 'در حالت غوطه‌ور: رو به پایین شروع می‌کند، برداشتن مکث می‌کند';
 
   @override
-  String get guardTitle => 'محافظ حواس‌پرتی';
-
-  @override
-  String get guardSubtitle => 'مکث برنامه‌های حواس‌پرت‌کن هنگام تمرکز';
-
-  @override
-  String get guardSwitch => 'مکث برنامه‌های حواس‌پرت‌کن';
-
-  @override
-  String get guardSwitchHint => 'در جلسه‌های تمرکز و ساعت‌های محافظ زمانی';
-
-  @override
-  String get guardNeedsAccess => 'کلید دسترس‌پذیری لازم است: برای روشن کردن ضربه بزنید';
-
-  @override
-  String get guardDisclosureTitle => 'محافظ چطور کار می‌کند';
-
-  @override
-  String get guardDisclosureBody =>
-      'برای مکث برنامه‌هایی که انتخاب می‌کنید، Deep Focus از سرویس دسترس‌پذیری Android استفاده می‌کند تا ببیند کدام برنامه باز است. با روشن بودن «بستن Shorts و Reels» بررسی می‌کند که آیا پخش‌کننده ویدیوی کوتاه روی صفحه هست یا نه.\n\nهیچ متنی را نمی‌خواند، چیزی از آنچه می‌بیند ذخیره نمی‌کند و چیزی به جایی نمی‌فرستد: همه‌چیز روی گوشی شما می‌ماند. هر زمان می‌توانید آن را در تنظیمات دسترس‌پذیری خاموش کنید.';
-
-  @override
-  String get guardAgree => 'موافقم، تنظیمات را باز کن';
-
-  @override
-  String get guardModeGentle => 'ملایم';
-
-  @override
-  String get guardModeStrict => 'سخت‌گیر';
-
-  @override
-  String get guardGentleHint => '5 ثانیه مکث برای نفس، بعد خودتان انتخاب کنید';
-
-  @override
-  String get guardStrictHint => 'برنامه‌های انتخاب‌شده تا پایان زمان تمرکز بسته می‌مانند';
-
-  @override
-  String get guardApps => 'برنامه‌هایی که مکث می‌شوند';
-
-  @override
-  String get guardAppsAllowed => 'برنامه‌های مجاز';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count برنامه',
-      one: '$count برنامه',
-      zero: 'هنوز انتخاب نشده',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'فقط برنامه‌های انتخاب‌شده مجاز باشند';
-
-  @override
-  String get guardAllowlistHint =>
-      'همه برنامه‌های دیگر مکث می‌شوند؛ تماس‌ها، تنظیمات و صفحه‌کلید همیشه کار می‌کنند';
-
-  @override
-  String get guardShorts => 'بستن Shorts و Reels';
-
-  @override
-  String get guardShortsHint =>
-      'هر زمان محافظ روشن باشد. بدون تضمین: این برنامه‌ها زیاد تغییر می‌کنند';
-
-  @override
-  String get guardSchedule => 'محافظ زمانی';
-
-  @override
-  String get guardScheduleHint => 'در روزها و ساعت‌های مشخص هم محافظت کن، مثل مدرسه یا کار';
-
-  @override
-  String get guardFrom => 'از';
-
-  @override
-  String get guardTo => 'تا';
-
-  @override
-  String get guardSearchApps => 'جستجوی برنامه‌ها';
-
-  @override
-  String get guardNoApps => 'برنامه‌ای پیدا نشد';
-
-  @override
-  String get guardPrivacy =>
-      'فقط روی گوشی شما کار می‌کند: محافظ می‌بیند کدام برنامه باز است، هرگز محتوای آن را نمی‌بیند و چیزی نمی‌فرستد.';
-
-  @override
-  String get guardBreathe => 'نفس بکشید… و رها کنید';
-
-  @override
-  String get guardQuestion => 'همین حالا به این برنامه نیاز دارید؟';
-
-  @override
-  String get guardBackToFocus => 'بازگشت به تمرکز';
-
-  @override
-  String get guardOpenFive => 'باز کردن برای 5 دقیقه';
-
-  @override
-  String get guardStrictBody => 'این برنامه تا پایان زمان تمرکز شما مکث شده است.';
-
-  @override
-  String get guardShortsClosed => 'تا وقتی محافظ روشن است، ویدیوهای کوتاه بسته می‌شوند';
-
-  @override
-  String get faqGuardQ => 'چطور برنامه‌های حواس‌پرت‌کن را هنگام تمرکز متوقف کنم؟';
-
-  @override
-  String get faqGuardA =>
-      'تمرکز → تنظیمات تایمر → محافظ حواس‌پرتی را باز کنید. برنامه‌ها را انتخاب کنید، سپس ملایم (5 ثانیه نفس و پرسش «همین حالا به این برنامه نیاز دارید؟») یا سخت‌گیر (بسته می‌مانند) را برگزینید. در جلسه‌های تمرکز و با محافظ زمانی در روزها و ساعت‌هایی که تعیین می‌کنید کار می‌کند. «فقط برنامه‌های انتخاب‌شده مجاز باشند» بقیه را مکث می‌کند؛ تماس‌ها، تنظیمات و صفحه‌کلید همیشه کار می‌کنند. Android یک بار از شما می‌خواهد محافظ را در تنظیمات دسترس‌پذیری روشن کنید. فقط می‌بیند کدام برنامه باز است و چیزی نمی‌فرستد.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'به $name منتقل شد';
   }
 
   @override
   String get notesDragHint => 'یک یادداشت را نگه دارید و روی دفترچه بکشید';
-
-  @override
-  String get guardReviewCards => 'به‌جایش کارت مرور کنید';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count کارت منتظر شماست',
-      one: '$count کارت منتظر شماست',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'اضطراری: 10 ثانیه نگه دارید';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'همچنان نگه دارید… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'این هفته';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count مکث',
-      one: '$count مکث',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count بار بازگشت به تمرکز',
-      one: '$count بار بازگشت به تمرکز',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'تغییر نام واژه‌ها';
@@ -5244,4 +5030,94 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'واژه‌های این زبان هنوز در حال آماده‌سازی است.';
+
+  @override
+  String get flashViewTable => 'جدول';
+
+  @override
+  String get flashViewCards => 'کارت‌ها';
+
+  @override
+  String get flashSort => 'مرتب‌سازی';
+
+  @override
+  String get flashSortNewest => 'جدیدترین اول';
+
+  @override
+  String get flashSortAlpha => 'الفبایی';
+
+  @override
+  String get flashSortDue => 'سررسیدها اول';
+
+  @override
+  String get flashSortHard => 'سخت‌ترین اول';
+
+  @override
+  String get flashStudyNow => 'مطالعه';
+
+  @override
+  String get flashSortManual => 'ترتیب من (کشیدن)';
+
+  @override
+  String get flashReorderNeedsAll => 'برای کشیدن کارت‌ها، جستجو و فیلترها را پاک کنید.';
+
+  @override
+  String get flashDeckActions => 'گزینه‌های دسته';
+
+  @override
+  String get starterBrowse => 'دسته‌های آماده';
+
+  @override
+  String get starterBrowseHint => 'با یک ضربه اضافه کنید و یادگیری را شروع کنید';
+
+  @override
+  String get dashOpenDecks => 'باز کردن کارت‌ها';
+
+  @override
+  String get flashGamesTitle => 'بازی‌ها';
+
+  @override
+  String get gameMatchTitle => 'جفت‌ها را وصل کن';
+
+  @override
+  String get gameDrillTitle => 'تمرین سریع';
+
+  @override
+  String get gameMatchHint => 'روی یک واژه و سپس روی معنی آن بزنید.';
+
+  @override
+  String get gameNeedCards => 'برای انجام این بازی دست‌کم 4 کارت اضافه کنید.';
+
+  @override
+  String get gamePlayAgain => 'دوباره بازی کن';
+
+  @override
+  String get gameTypeTitle => 'تایپ پاسخ';
+
+  @override
+  String get gameTypeUnsupported =>
+      'نوشتن این کارت‌ها دشوار است (کانجی یا کانا). «جفت‌ها را وصل کن» یا «تمرین سریع» را امتحان کنید.';
+
+  @override
+  String gameBest(int percent) {
+    return 'بهترین: $percent%';
+  }
+
+  @override
+  String get gameDailyTitle => 'دور روزانه';
+
+  @override
+  String get gameDailyHint => '10 کارت سخت‌تر شما از هر دسته.';
+
+  @override
+  String get gameBlitzTitle => 'چالش زمانی';
+
+  @override
+  String get gameLevelBronze => 'برنز';
+
+  @override
+  String get gameLevelSilver => 'نقره';
+
+  @override
+  String get gameLevelGold => 'طلا';
 }

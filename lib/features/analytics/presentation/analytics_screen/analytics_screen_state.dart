@@ -72,6 +72,13 @@ class _Body extends ConsumerWidget {
     final fmt = context.fmt;
     final now = ref.watch(clockProvider).now();
     final rate = s.completionRate;
+    final recap = range == AnalyticsRange.week
+        ? WeeklyRecap.from(
+            focusSeconds: s.measuredFocusSeconds,
+            dailyMinutes: s.focusByDay.map((d) => d.value),
+            projects: s.focusByProject.map((p) => (name: p.name, seconds: p.seconds)),
+          )
+        : null;
     final tiles = <Widget>[
       StatTile(
         icon: Icons.bolt_rounded,
@@ -131,6 +138,11 @@ class _Body extends ConsumerWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        if (recap != null)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.sm),
+            child: WeeklyRecapCard(recap: recap),
+          ),
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: Space.page),
           child: _TwoColumn(children: tiles),
@@ -167,6 +179,15 @@ class _Body extends ConsumerWidget {
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: Space.page),
           child: _ProjectProgressCard(projects: s.projects),
+        ),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(Space.page, Space.md, Space.page, Space.lg),
+          child: TextButton.icon(
+            key: const Key('inviteStudyFriend'),
+            onPressed: () => shareChallenge(context),
+            icon: const Icon(Icons.group_add_outlined),
+            label: Text(l10n.engageInviteStudy),
+          ),
         ),
       ],
     );
@@ -209,7 +230,8 @@ class _EstimatedCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final value = context.fmt.minutes(minutes);
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.focus.a,
       accent: ModuleHue.goals.b,
       semanticLabel: '${l10n.statEstimated}: $value, ${l10n.statEstimatedNote}',
       child: ExcludeSemantics(
@@ -286,7 +308,8 @@ class _DayChartCard extends StatelessWidget {
         SectionHeader(title: title),
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: Space.page),
-          child: LuxCard(
+          child: LuminousGlassCard(
+            accentColor: ModuleHue.focus.a,
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
@@ -320,13 +343,17 @@ class _ProjectTimeCard extends StatelessWidget {
     final l10n = context.l10n;
     final fmt = context.fmt;
     if (slices.isEmpty) {
-      return LuxCard(child: Text(l10n.analyticsNoFocus, style: context.text.bodyMedium));
+      return LuminousGlassCard(
+        accentColor: ModuleHue.focus.a,
+        child: Text(l10n.analyticsNoFocus, style: context.text.bodyMedium),
+      );
     }
     final maxS = slices.map((s) => s.seconds).fold<int>(0, math.max);
     final total = slices.fold<int>(0, (a, s) => a + s.seconds);
     String name(ProjectSlice s) =>
         s.projectId == null || s.name.trim().isEmpty ? l10n.analyticsUnassigned : s.name;
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.focus.a,
       semanticLabel: l10n.chartSemanticsTotal(
         l10n.chartTimeByProject,
         fmt.duration(Duration(seconds: total)),

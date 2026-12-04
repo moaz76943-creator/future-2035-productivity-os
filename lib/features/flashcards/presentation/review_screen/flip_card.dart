@@ -23,6 +23,8 @@ class _FlipCard extends StatelessWidget {
     this.answerImage,
     this.onPlayQuestionAudio,
     this.onPlayAnswerAudio,
+    this.lapses = 0,
+    this.stability = 0,
   });
 
   /// Deck layout: order, names and visibility of the optional fields.
@@ -41,6 +43,10 @@ class _FlipCard extends StatelessWidget {
   final Uint8List? answerImage;
   final VoidCallback? onPlayQuestionAudio;
   final VoidCallback? onPlayAnswerAudio;
+
+  /// Memory state of the card, shown quietly under the answer.
+  final int lapses;
+  final double stability;
 
   /// Speaks one optional field (kept for callers that speak built-in fields).
   final void Function(CardField field, String text)? onSpeakField;
@@ -160,7 +166,8 @@ class _FlipCard extends StatelessWidget {
         ),
       ],
     );
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.flashcards.a,
       key: ValueKey(showBack),
       radius: Radii.xl,
       padding: const EdgeInsets.all(Space.xl),
@@ -208,6 +215,7 @@ class _FlipCard extends StatelessWidget {
                       label: Text(l10n.flashcardsRevealNext(items[shownFields].label)),
                     ),
                   ),
+                _MemoryHint(lapses: lapses, stability: stability),
               ] else if (hideFront) ...[
                 Icon(Icons.hearing_rounded, size: 48, color: _hue.a),
                 const SizedBox(height: Space.md),

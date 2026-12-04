@@ -123,9 +123,9 @@ abstract final class NoteText {
     return null;
   }
 
-  static final _emptyPairs = RegExp(r'(\*\*|__)(\*\*|__|_)?\1');
+  static final _emptyPairs = RegExp(r'(\*\*|__)(\*\*|__|_)?\1|\[\[\s*\]\]');
 
-  /// Removes formatting pairs with nothing inside (`****`, `**__**`, `____`),
+  /// Removes formatting pairs with nothing inside (`****`, `**__**`, `____`, `[[]]`),
   /// left by pressing toolbar buttons without typing. Text is never touched.
   static String removeEmptyMarkers(String body) {
     var s = body;

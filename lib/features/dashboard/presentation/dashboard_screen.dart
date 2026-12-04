@@ -35,12 +35,16 @@ import '../application/dashboard_providers.dart';
 import '../../care/presentation/whats_new_sheet.dart';
 import '../../help/presentation/tour_sheet.dart';
 import 'start_my_day.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 part 'dashboard_screen/header.dart';
 part 'dashboard_screen/goal_line.dart';
 part 'dashboard_screen/stats.dart';
 part 'dashboard_screen/quick_actions.dart';
 part 'dashboard_screen/quick_focus_banner.dart';
+part 'dashboard_screen/home_banners.dart';
+part 'dashboard_screen/home_header.dart';
 
 /// Section ids persisted in settings.dashboardSections (order = display order).
 String dashSectionName(AppLocalizations l10n, String id) => switch (id) {
@@ -69,8 +73,9 @@ class DashboardScreen extends ConsumerWidget {
           child: CustomScrollView(
             slivers: [
               const SliverToBoxAdapter(child: _HeroBackdrop(child: _Header())),
-                            const SliverToBoxAdapter(child: _QuickActions()),
+              const SliverToBoxAdapter(child: _QuickActions()),
               const SliverToBoxAdapter(child: _QuickFocusBanner()),
+              const SliverToBoxAdapter(child: _HomeBanners()),
               // Flashcards are a pillar: always right under the quick actions.
               if (sections.contains('review')) const SliverToBoxAdapter(child: _ReviewSection()),
               const SliverToBoxAdapter(child: StartMyDayCard()),

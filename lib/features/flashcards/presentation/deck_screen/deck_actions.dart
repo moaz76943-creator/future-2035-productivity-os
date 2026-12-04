@@ -98,11 +98,10 @@ extension _DeckActions on _DeckScreenState {
       return;
     }
     if (!mounted) return;
-    final action = await showModalBottomSheet<String>(
-      useRootNavigator: true,
+    final action = await showAppSheet<String>(
       context: context,
+      isScrollControlled: true,
       showDragHandle: true,
-      useSafeArea: true,
       builder: (ctx) => SafeArea(
         child: Column(
           mainAxisSize: MainAxisSize.min,
@@ -137,15 +136,8 @@ extension _DeckActions on _DeckScreenState {
       await Clipboard.setData(ClipboardData(text: json));
       if (mounted) showMessage(context, l10n.exportCopied);
     } else if (action == 'share') {
-      try {
-        await SharePlus.instance.share(
-          ShareParams(text: json, subject: deck.name, title: deck.name),
-        );
-      } on Object {
-        // No share target / plugin failure: never lose the export. Copy it instead.
-        await Clipboard.setData(ClipboardData(text: json));
-        if (mounted) showMessage(context, l10n.exportCopied);
-      }
+      // A file the other phone opens directly; falls back to text, then to copying.
+      await shareJsonFile(context, deck.name, json, message: generalShareText(l10n));
     }
   }
 
@@ -194,11 +186,10 @@ extension _DeckActions on _DeckScreenState {
       showMessage(context, l10n.flashcardsNoOtherDeck);
       return null;
     }
-    return showModalBottomSheet<String>(
-      useRootNavigator: true,
+    return showAppSheet<String>(
       context: context,
+      isScrollControlled: true,
       showDragHandle: true,
-      useSafeArea: true,
       builder: (ctx) => SafeArea(
         child: ListView(
           shrinkWrap: true,

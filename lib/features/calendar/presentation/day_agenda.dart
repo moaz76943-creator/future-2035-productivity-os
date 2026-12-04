@@ -5,10 +5,10 @@ import '../../../core/database/app_database.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/indicators.dart';
 import '../../../core/design_system/components/states.dart';
-import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../data/events_repository.dart';
 import 'event_style.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 /// Warning shown when a day contains overlapping timed events.
 class ConflictBanner extends StatelessWidget {
@@ -19,7 +19,8 @@ class ConflictBanner extends StatelessWidget {
     final lux = context.lux;
     return Padding(
       padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.sm),
-      child: LuxCard(
+      child: LuminousGlassCard(
+        accentColor: ModuleHue.calendar.a,
         elevated: false,
         color: lux.warning.withValues(alpha: 0.08),
         padding: const EdgeInsets.symmetric(horizontal: Space.md, vertical: Space.sm),
@@ -56,6 +57,7 @@ class DayAgenda extends StatelessWidget {
     required this.onNewEvent,
     this.milestones = const [],
     this.onOpenProject,
+    this.padding = const EdgeInsets.symmetric(horizontal: Space.page),
   });
 
   final List<EventOccurrence> events;
@@ -70,12 +72,15 @@ class DayAgenda extends StatelessWidget {
   final ValueChanged<TaskRow> onScheduleTask;
   final VoidCallback onNewEvent;
 
+  /// Outer padding; zero when the agenda sits inside a card.
+  final EdgeInsetsGeometry padding;
+
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     if (events.isEmpty && tasks.isEmpty && milestones.isEmpty) {
       return Padding(
-        padding: const EdgeInsets.symmetric(horizontal: Space.page),
+        padding: padding,
         child: EmptyState(
           compact: true,
           icon: Icons.event_available_rounded,
@@ -93,7 +98,7 @@ class DayAgenda extends StatelessWidget {
         return a.start.compareTo(b.start);
       });
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: Space.page),
+      padding: padding,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -110,9 +115,9 @@ class DayAgenda extends StatelessWidget {
           for (final (m, p) in milestones)
             Padding(
               padding: const EdgeInsets.only(bottom: Space.sm),
-              child: LuxCard(
+              child: LuminousGlassCard(
                 key: ValueKey('cal-milestone-${m.id}'),
-                elevated: false,
+                accentColor: Color(p.color),
                 onTap: onOpenProject == null ? null : () => onOpenProject!(p.id),
                 padding: const EdgeInsetsDirectional.fromSTEB(
                   Space.md,
@@ -187,8 +192,8 @@ class EventRowTile extends StatelessWidget {
     final color = EventStyle.colorOf(e);
     final time = EventStyle.timeRange(context, occurrence);
     final recurring = EventStyle.isRecurring(e);
-    return LuxCard(
-      accent: color,
+    return LuminousGlassCard(
+      accentColor: color,
       onTap: onTap,
       padding: const EdgeInsetsDirectional.fromSTEB(Space.lg, Space.sm, Space.md, Space.sm),
       semanticLabel: [
@@ -246,9 +251,9 @@ class _TaskDueTile extends StatelessWidget {
     final lux = context.lux;
     final l10n = context.l10n;
     final due = task.dueAt?.toLocal();
-    return LuxCard(
+    return LuminousGlassCard(
       onTap: onTap,
-      elevated: false,
+      accentColor: ModuleHue.tasks.a,
       padding: const EdgeInsetsDirectional.fromSTEB(Space.md, Space.xs, Space.xxs, Space.xs),
       child: Row(
         children: [

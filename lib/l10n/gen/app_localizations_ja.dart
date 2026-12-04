@@ -2946,9 +2946,6 @@ class AppLocalizationsJa extends AppLocalizations {
   String get cardFieldExplanation => '解説';
 
   @override
-  String get cardFieldPronunciation => '発音';
-
-  @override
   String get cardFieldNotes => '補足メモ';
 
   @override
@@ -3667,28 +3664,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get flashListenEmpty => '聞くカードがありません。';
 
   @override
-  String get flashViewTable => '表';
-
-  @override
-  String get flashViewCards => 'カード';
-
-  @override
   String get flashSwapSides => '列を入れ替え';
-
-  @override
-  String get flashSort => '並べ替え';
-
-  @override
-  String get flashSortNewest => '新しい順';
-
-  @override
-  String get flashSortAlpha => '五十音・アルファベット順';
-
-  @override
-  String get flashSortDue => '期限が近い順';
-
-  @override
-  String get flashSortHard => '難しい順';
 
   @override
   String get flashPasteCards => 'カードを貼り付け';
@@ -3704,9 +3680,6 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get flashToday => '今日';
-
-  @override
-  String get flashStudyNow => '学習';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4438,13 +4411,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get flashShareDeck => 'デッキを友達と共有';
 
   @override
-  String get flashSortManual => '自分の順序（ドラッグ）';
-
-  @override
   String get flashReorderHint => 'ハンドルを押さえたままカードをドラッグすると移動できます。';
-
-  @override
-  String get flashReorderNeedsAll => 'カードをドラッグするには検索と絞り込みを解除してください。';
 
   @override
   String get flashDragHandle => 'ドラッグして移動';
@@ -4705,18 +4672,6 @@ class AppLocalizationsJa extends AppLocalizations {
   String get flashArrangeDecks => 'デッキを並べ替え';
 
   @override
-  String get flashDeckActions => 'デッキのオプション';
-
-  @override
-  String get starterBrowse => 'すぐ使えるデッキ';
-
-  @override
-  String get starterBrowseHint => 'ワンタップで追加して学習を始めましょう';
-
-  @override
-  String get dashOpenDecks => 'カードを開く';
-
-  @override
   String speechVoiceNumber(String n) {
     return '音声$n';
   }
@@ -4728,11 +4683,6 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => '休憩を始める';
-
-  @override
-  String tasksFinishAt(String time) {
-    return '今始めれば$timeにすべて終わります';
-  }
 
   @override
   String get focusCalmPacing => '穏やかなペース';
@@ -4756,160 +4706,12 @@ class AppLocalizationsJa extends AppLocalizations {
   String get focusFlipToFocusHint => '没入モードで、伏せると開始、持ち上げると一時停止';
 
   @override
-  String get guardTitle => 'ディストラクションガード';
-
-  @override
-  String get guardSubtitle => '集中中は気が散るアプリを一時停止';
-
-  @override
-  String get guardSwitch => '気が散るアプリを一時停止';
-
-  @override
-  String get guardSwitchHint => '集中セッション中とタイムガードの時間帯';
-
-  @override
-  String get guardNeedsAccess => 'ユーザー補助のスイッチが必要です。タップしてオンにしてください';
-
-  @override
-  String get guardDisclosureTitle => 'ガードのしくみ';
-
-  @override
-  String get guardDisclosureBody =>
-      '選んだアプリを一時停止するため、Deep FocusはAndroidのユーザー補助サービスを使って、どのアプリが開いているかを確認します。「ショートとリールを閉じる」がオンのときは、画面にショート動画のプレーヤーがあるかどうかも確認します。\n\nテキストは読み取らず、見たものは保存せず、どこにも送信しません。すべて端末内で完結します。ユーザー補助の設定からいつでもオフにできます。';
-
-  @override
-  String get guardAgree => '同意して設定を開く';
-
-  @override
-  String get guardModeGentle => 'やさしい';
-
-  @override
-  String get guardModeStrict => '厳格';
-
-  @override
-  String get guardGentleHint => '5秒間の深呼吸のあと、あなたが選びます';
-
-  @override
-  String get guardStrictHint => '選んだアプリは集中時間が終わるまで閉じたまま';
-
-  @override
-  String get guardApps => '一時停止するアプリ';
-
-  @override
-  String get guardAppsAllowed => '許可するアプリ';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count個のアプリ',
-      zero: 'まだ選んでいません',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => '選んだアプリだけ許可';
-
-  @override
-  String get guardAllowlistHint => 'ほかのアプリはすべて一時停止。通話、設定、キーボードはいつでも使えます';
-
-  @override
-  String get guardShorts => 'ショートとリールを閉じる';
-
-  @override
-  String get guardShortsHint => 'ガードがオンのときはいつでも。ベストエフォート：これらのアプリはよく変わります';
-
-  @override
-  String get guardSchedule => 'タイムガード';
-
-  @override
-  String get guardScheduleHint => '学校や仕事など、決まった曜日と時間帯もガード';
-
-  @override
-  String get guardFrom => '開始';
-
-  @override
-  String get guardTo => '終了';
-
-  @override
-  String get guardSearchApps => 'アプリを検索';
-
-  @override
-  String get guardNoApps => 'アプリが見つかりません';
-
-  @override
-  String get guardPrivacy => '端末内だけで動作：ガードが見るのは開いているアプリだけで、中身は見ず、何も送信しません。';
-
-  @override
-  String get guardBreathe => '吸って…吐いて';
-
-  @override
-  String get guardQuestion => 'このアプリは今必要ですか？';
-
-  @override
-  String get guardBackToFocus => '集中に戻る';
-
-  @override
-  String get guardOpenFive => '5分間だけ開く';
-
-  @override
-  String get guardStrictBody => '集中時間が終わるまで、このアプリは一時停止中です。';
-
-  @override
-  String get guardShortsClosed => 'ガードがオンの間、ショート動画は閉じられます';
-
-  @override
-  String get faqGuardQ => '集中中に気が散るアプリを止めるには？';
-
-  @override
-  String get faqGuardA =>
-      '集中 → タイマーの設定 → ディストラクションガード を開きます。アプリを選び、「やさしい」（5秒の深呼吸と「このアプリは今必要ですか？」という質問）か「厳格」（閉じたまま）を選びます。集中セッション中と、タイムガードで設定した曜日・時間帯に動作します。「選んだアプリだけ許可」にするとほかはすべて一時停止しますが、通話、設定、キーボードはいつでも使えます。初回はAndroidのユーザー補助設定でガードをオンにするよう求められます。見るのは開いているアプリだけで、何も送信しません。';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$nameに移動しました';
   }
 
   @override
   String get notesDragHint => 'メモを長押ししてノートにドラッグ';
-
-  @override
-  String get guardReviewCards => '代わりにカードを復習';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'カード$count枚があなたを待っています',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => '緊急時：10秒長押し';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'そのまま押し続けて… $n';
-  }
-
-  @override
-  String get guardWeekTitle => '今週';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '一時停止$count回');
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '集中に戻った回数 $count回');
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => '言葉の変更';
@@ -4972,4 +4774,93 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'この言語の単語はまだ準備中です。';
+
+  @override
+  String get flashViewTable => '表';
+
+  @override
+  String get flashViewCards => 'カード';
+
+  @override
+  String get flashSort => '並べ替え';
+
+  @override
+  String get flashSortNewest => '新しい順';
+
+  @override
+  String get flashSortAlpha => '五十音・アルファベット順';
+
+  @override
+  String get flashSortDue => '期限が近い順';
+
+  @override
+  String get flashSortHard => '難しい順';
+
+  @override
+  String get flashStudyNow => '学習';
+
+  @override
+  String get flashSortManual => '自分の順序（ドラッグ）';
+
+  @override
+  String get flashReorderNeedsAll => 'カードをドラッグするには検索と絞り込みを解除してください。';
+
+  @override
+  String get flashDeckActions => 'デッキのオプション';
+
+  @override
+  String get starterBrowse => 'すぐ使えるデッキ';
+
+  @override
+  String get starterBrowseHint => 'ワンタップで追加して学習を始めましょう';
+
+  @override
+  String get dashOpenDecks => 'カードを開く';
+
+  @override
+  String get flashGamesTitle => 'ゲーム';
+
+  @override
+  String get gameMatchTitle => 'ペアをつなぐ';
+
+  @override
+  String get gameDrillTitle => 'クイックドリル';
+
+  @override
+  String get gameMatchHint => '単語をタップし、次にその意味をタップします。';
+
+  @override
+  String get gameNeedCards => 'このゲームを遊ぶには、カードを4枚以上追加してください。';
+
+  @override
+  String get gamePlayAgain => 'もう一度遊ぶ';
+
+  @override
+  String get gameTypeTitle => '答えを入力';
+
+  @override
+  String get gameTypeUnsupported => 'このカードは入力しにくい（漢字・かな）ため、「ペアをつなぐ」か「クイックドリル」をお試しください。';
+
+  @override
+  String gameBest(int percent) {
+    return 'ベスト: $percent%';
+  }
+
+  @override
+  String get gameDailyTitle => 'デイリーラウンド';
+
+  @override
+  String get gameDailyHint => 'すべてのデッキから、苦手なカードを10枚。';
+
+  @override
+  String get gameBlitzTitle => 'タイムチャレンジ';
+
+  @override
+  String get gameLevelBronze => 'ブロンズ';
+
+  @override
+  String get gameLevelSilver => 'シルバー';
+
+  @override
+  String get gameLevelGold => 'ゴールド';
 }

@@ -18,6 +18,7 @@ import '../../domain/card_extras.dart';
 import 'record_sheet.dart';
 
 import '../../domain/card_field_labels.dart';
+import '../../../../core/design_system/components/app_sheet.dart';
 
 export '../../domain/card_field_labels.dart';
 
@@ -28,11 +29,9 @@ part 'card_form_sheet/media.dart';
 /// Bottom sheet to add cards to [deckId] or edit [initial]. Persists
 /// directly through the repository.
 Future<void> showCardForm(BuildContext context, {required String deckId, CardRow? initial}) {
-  return showModalBottomSheet<void>(
-    useRootNavigator: true,
+  return showAppSheet<void>(
     context: context,
     isScrollControlled: true,
-    useSafeArea: true,
     showDragHandle: true,
     builder: (ctx) => _CardFormSheet(deckId: deckId, initial: initial),
   );

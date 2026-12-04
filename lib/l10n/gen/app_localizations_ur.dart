@@ -961,8 +961,7 @@ class AppLocalizationsUr extends AppLocalizations {
   String get noteTitleHint => 'عنوان';
 
   @override
-  String get noteBodyHint =>
-      'لکھنا شروع کریں…';
+  String get noteBodyHint => 'لکھنا شروع کریں…';
 
   @override
   String get noteFavorite => 'پسندیدہ';
@@ -3112,9 +3111,6 @@ class AppLocalizationsUr extends AppLocalizations {
   String get cardFieldExplanation => 'وضاحت';
 
   @override
-  String get cardFieldPronunciation => 'تلفظ';
-
-  @override
   String get cardFieldNotes => 'اضافی نوٹس';
 
   @override
@@ -3851,28 +3847,7 @@ class AppLocalizationsUr extends AppLocalizations {
   String get flashListenEmpty => 'سننے کے لیے کوئی کارڈ نہیں۔';
 
   @override
-  String get flashViewTable => 'جدول';
-
-  @override
-  String get flashViewCards => 'کارڈز';
-
-  @override
   String get flashSwapSides => 'کالم بدلیں';
-
-  @override
-  String get flashSort => 'ترتیب';
-
-  @override
-  String get flashSortNewest => 'نئے پہلے';
-
-  @override
-  String get flashSortAlpha => 'حروفِ تہجی کے لحاظ سے';
-
-  @override
-  String get flashSortDue => 'واجب پہلے';
-
-  @override
-  String get flashSortHard => 'سب سے مشکل پہلے';
 
   @override
   String get flashPasteCards => 'کارڈ چسپاں کریں';
@@ -3888,9 +3863,6 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get flashToday => 'آج';
-
-  @override
-  String get flashStudyNow => 'پڑھیں';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4650,13 +4622,7 @@ class AppLocalizationsUr extends AppLocalizations {
   String get flashShareDeck => 'ڈیک کسی دوست سے شیئر کریں';
 
   @override
-  String get flashSortManual => 'میری ترتیب (گھسیٹیں)';
-
-  @override
   String get flashReorderHint => 'کارڈ منتقل کرنے کے لیے ہینڈل پکڑ کر گھسیٹیں۔';
-
-  @override
-  String get flashReorderNeedsAll => 'کارڈ گھسیٹنے کے لیے تلاش اور فلٹر صاف کریں۔';
 
   @override
   String get flashDragHandle => 'منتقل کرنے کے لیے گھسیٹیں';
@@ -4927,18 +4893,6 @@ class AppLocalizationsUr extends AppLocalizations {
   String get flashArrangeDecks => 'ڈیکس ترتیب دیں';
 
   @override
-  String get flashDeckActions => 'ڈیک کے اختیارات';
-
-  @override
-  String get starterBrowse => 'تیار ڈیکس';
-
-  @override
-  String get starterBrowseHint => 'ایک تھپتھپاہٹ میں شامل کریں اور سیکھنا شروع کریں';
-
-  @override
-  String get dashOpenDecks => 'اپنے کارڈز کھولیں';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'آواز $n';
   }
@@ -4950,11 +4904,6 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'وقفہ شروع کریں';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'ابھی شروع کریں تو سب کچھ $time تک مکمل ہو جائے گا';
-  }
 
   @override
   String get focusCalmPacing => 'پُرسکون رفتار';
@@ -4978,174 +4927,12 @@ class AppLocalizationsUr extends AppLocalizations {
   String get focusFlipToFocusHint => 'محویت موڈ میں: الٹا رکھنے سے شروع، اٹھانے سے رک جاتا ہے';
 
   @override
-  String get guardTitle => 'توجہ کا محافظ';
-
-  @override
-  String get guardSubtitle => 'فوکس کے دوران توجہ ہٹانے والی ایپس روکیں';
-
-  @override
-  String get guardSwitch => 'توجہ ہٹانے والی ایپس روکیں';
-
-  @override
-  String get guardSwitchHint => 'فوکس سیشنز اور آپ کے وقت کے محافظ کے اوقات میں';
-
-  @override
-  String get guardNeedsAccess => 'رسائی کا سوئچ درکار ہے: آن کرنے کے لیے تھپتھپائیں';
-
-  @override
-  String get guardDisclosureTitle => 'محافظ کیسے کام کرتا ہے';
-
-  @override
-  String get guardDisclosureBody =>
-      'آپ کی منتخب ایپس روکنے کے لیے Deep Focus، Android کی رسائی سروس استعمال کر کے دیکھتا ہے کہ کون سی ایپ کھلی ہے۔ “Shorts اور Reels بند کریں” آن ہو تو یہ بھی دیکھتا ہے کہ اسکرین پر مختصر ویڈیو پلیئر ہے یا نہیں۔\n\nیہ کوئی متن نہیں پڑھتا، جو دیکھتا ہے محفوظ نہیں کرتا اور کہیں کچھ نہیں بھیجتا: سب کچھ آپ کے فون پر رہتا ہے۔ آپ اسے رسائی کی ترتیبات میں کبھی بھی بند کر سکتے ہیں۔';
-
-  @override
-  String get guardAgree => 'متفق ہوں اور ترتیبات کھولیں';
-
-  @override
-  String get guardModeGentle => 'نرم';
-
-  @override
-  String get guardModeStrict => 'سخت';
-
-  @override
-  String get guardGentleHint => '5 سیکنڈ کا سانس کا وقفہ، پھر آپ فیصلہ کریں';
-
-  @override
-  String get guardStrictHint => 'منتخب ایپس فوکس کا وقت ختم ہونے تک بند رہتی ہیں';
-
-  @override
-  String get guardApps => 'روکی جانے والی ایپس';
-
-  @override
-  String get guardAppsAllowed => 'اجازت والی ایپس';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count ایپس',
-      one: '1 ایپ',
-      zero: 'ابھی کچھ منتخب نہیں',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'صرف منتخب ایپس کی اجازت دیں';
-
-  @override
-  String get guardAllowlistHint =>
-      'باقی تمام ایپس روک دی جاتی ہیں؛ کالز، ترتیبات اور کی بورڈ ہمیشہ کام کرتے ہیں';
-
-  @override
-  String get guardShorts => 'Shorts اور Reels بند کریں';
-
-  @override
-  String get guardShortsHint => 'جب بھی محافظ آن ہو۔ بہترین کوشش: یہ ایپس اکثر بدلتی ہیں';
-
-  @override
-  String get guardSchedule => 'وقت کا محافظ';
-
-  @override
-  String get guardScheduleHint => 'مقررہ دنوں اور اوقات میں بھی حفاظت کریں، جیسے اسکول یا کام';
-
-  @override
-  String get guardFrom => 'سے';
-
-  @override
-  String get guardTo => 'تک';
-
-  @override
-  String get guardSearchApps => 'ایپس تلاش کریں';
-
-  @override
-  String get guardNoApps => 'کوئی ایپ نہیں ملی';
-
-  @override
-  String get guardPrivacy =>
-      'صرف آپ کے فون پر کام کرتا ہے: محافظ دیکھتا ہے کہ کون سی ایپ کھلی ہے، اس کے اندر کیا ہے کبھی نہیں، اور کچھ نہیں بھیجتا۔';
-
-  @override
-  String get guardBreathe => 'سانس اندر… اور باہر';
-
-  @override
-  String get guardQuestion => 'کیا آپ کو ابھی یہ ایپ چاہیے؟';
-
-  @override
-  String get guardBackToFocus => 'فوکس پر واپس';
-
-  @override
-  String get guardOpenFive => '5 منٹ کے لیے کھولیں';
-
-  @override
-  String get guardStrictBody => 'آپ کا فوکس وقت ختم ہونے تک یہ ایپ رکی ہوئی ہے۔';
-
-  @override
-  String get guardShortsClosed => 'محافظ آن ہونے تک مختصر ویڈیوز بند ہیں';
-
-  @override
-  String get faqGuardQ => 'فوکس کے دوران توجہ ہٹانے والی ایپس کیسے روکوں؟';
-
-  @override
-  String get faqGuardA =>
-      'فوکس → ٹائمر کی ترتیبات → توجہ کا محافظ کھولیں۔ ایپس منتخب کریں، پھر نرم (5 سیکنڈ سانس اور سوال “کیا آپ کو ابھی یہ ایپ چاہیے؟”) یا سخت (بند رہتی ہیں) چنیں۔ یہ فوکس سیشنز میں اور وقت کے محافظ کے ذریعے آپ کے مقرر کردہ دنوں اور اوقات میں کام کرتا ہے۔ “صرف منتخب ایپس کی اجازت دیں” باقی سب روک دیتا ہے؛ کالز، ترتیبات اور کی بورڈ ہمیشہ کام کرتے ہیں۔ Android آپ سے ایک بار رسائی کی ترتیبات میں محافظ آن کرنے کو کہے گا۔ یہ صرف دیکھتا ہے کہ کون سی ایپ کھلی ہے اور کچھ نہیں بھیجتا۔';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$name میں منتقل ہو گیا';
   }
 
   @override
   String get notesDragHint => 'نوٹ کو دبائے رکھیں اور کسی نوٹ بک پر گھسیٹیں';
-
-  @override
-  String get guardReviewCards => 'اس کی جگہ کارڈ دہرائیں';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count کارڈ آپ کا انتظار کر رہے ہیں',
-      one: '1 کارڈ آپ کا انتظار کر رہا ہے',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'ہنگامی: 10 سیکنڈ دبائے رکھیں';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'دبائے رکھیں… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'یہ ہفتہ';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count وقفے',
-      one: '1 وقفہ',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count بار فوکس پر واپسی',
-      one: 'ایک بار فوکس پر واپسی',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'الفاظ کے نام بدلیں';
@@ -5210,4 +4997,94 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'اس زبان کے الفاظ ابھی تیار ہو رہے ہیں۔';
+
+  @override
+  String get flashViewTable => 'جدول';
+
+  @override
+  String get flashViewCards => 'کارڈز';
+
+  @override
+  String get flashSort => 'ترتیب';
+
+  @override
+  String get flashSortNewest => 'نئے پہلے';
+
+  @override
+  String get flashSortAlpha => 'حروفِ تہجی کے لحاظ سے';
+
+  @override
+  String get flashSortDue => 'واجب پہلے';
+
+  @override
+  String get flashSortHard => 'سب سے مشکل پہلے';
+
+  @override
+  String get flashStudyNow => 'پڑھیں';
+
+  @override
+  String get flashSortManual => 'میری ترتیب (گھسیٹیں)';
+
+  @override
+  String get flashReorderNeedsAll => 'کارڈ گھسیٹنے کے لیے تلاش اور فلٹر صاف کریں۔';
+
+  @override
+  String get flashDeckActions => 'ڈیک کے اختیارات';
+
+  @override
+  String get starterBrowse => 'تیار ڈیکس';
+
+  @override
+  String get starterBrowseHint => 'ایک تھپتھپاہٹ میں شامل کریں اور سیکھنا شروع کریں';
+
+  @override
+  String get dashOpenDecks => 'اپنے کارڈز کھولیں';
+
+  @override
+  String get flashGamesTitle => 'کھیل';
+
+  @override
+  String get gameMatchTitle => 'جوڑے ملائیں';
+
+  @override
+  String get gameDrillTitle => 'تیز مشق';
+
+  @override
+  String get gameMatchHint => 'کسی لفظ پر ٹیپ کریں، پھر اس کے معنی پر۔';
+
+  @override
+  String get gameNeedCards => 'یہ کھیل کھیلنے کے لیے کم از کم 4 کارڈ شامل کریں۔';
+
+  @override
+  String get gamePlayAgain => 'دوبارہ کھیلیں';
+
+  @override
+  String get gameTypeTitle => 'جواب ٹائپ کریں';
+
+  @override
+  String get gameTypeUnsupported =>
+      'ان کارڈز کو ٹائپ کرنا مشکل ہے (کانجی یا کانا)۔ «جوڑے ملائیں» یا «تیز مشق» آزمائیں۔';
+
+  @override
+  String gameBest(int percent) {
+    return 'بہترین: $percent%';
+  }
+
+  @override
+  String get gameDailyTitle => 'روزانہ راؤنڈ';
+
+  @override
+  String get gameDailyHint => 'ہر ڈیک سے آپ کے 10 مشکل ترین کارڈ۔';
+
+  @override
+  String get gameBlitzTitle => 'وقت کا چیلنج';
+
+  @override
+  String get gameLevelBronze => 'کانسی';
+
+  @override
+  String get gameLevelSilver => 'چاندی';
+
+  @override
+  String get gameLevelGold => 'سونا';
 }

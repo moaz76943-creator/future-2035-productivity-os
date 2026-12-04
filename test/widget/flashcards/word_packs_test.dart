@@ -38,7 +38,19 @@ void main() {
     expect(packCode('zh-TW'), 'zh_Hant');
   });
 
-  testWidgets('choose a language, download one branch as a deck', (tester) async {
+  test('converted packs: concept keys, Arabic fallback and topics without names', () {
+    final p = WordPack.parse(
+      '{"lang":"de","items":{"home.kitchen.cup":"die Tasse","home.kitchen.de_9":"der Topf"},'
+      '"ar":{"home.kitchen.cup":"كوب","home.kitchen.de_9":"قدر"}}',
+    );
+    expect(p.tree(), {
+      'home': ['home.kitchen'],
+    });
+    expect(p.fallbackMeanings['home.kitchen.de_9'], 'قدر');
+    expect(p.levels['home.kitchen.cup'], 'A1');
+  });
+
+  testWidgets('choose a language, download the language as one deck', (tester) async {
     final env = TestEnv();
     final packs = _Packs();
     await pumpScreen(
@@ -59,7 +71,13 @@ void main() {
     final decks = await tester.runAsync(
       () => FlashcardsRepository(env.db, env.clock).watchDecks().first,
     );
-    expect(decks!.single.name, 'Living room · Home');
+    // The whole language becomes one deck; each card keeps its topic as a tag.
+    expect(decks!.single.name, 'Deutsch');
+    final cards = await tester.runAsync(
+      () => FlashcardsRepository(env.db, env.clock).practiceCards(decks.single.id),
+    );
+    expect(cards!.length, 5);
+    expect(cards.every((c) => c.tags == 'Home'), isTrue);
     await closeEnv(tester, env);
   });
 }

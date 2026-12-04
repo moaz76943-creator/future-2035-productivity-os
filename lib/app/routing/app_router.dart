@@ -13,6 +13,8 @@ import '../../features/flashcards/presentation/decks_screen.dart';
 import '../../features/flashcards/domain/study.dart';
 import '../../features/flashcards/presentation/card_search_screen.dart';
 import '../../features/flashcards/presentation/deck_stats_screen.dart';
+import '../../features/flashcards/domain/card_game.dart';
+import '../../features/flashcards/presentation/card_game_screen.dart';
 import '../../features/flashcards/presentation/review_screen.dart';
 import '../../features/focus/presentation/focus_screen.dart';
 import '../../features/focus/presentation/immersive_focus_screen.dart';
@@ -98,9 +100,6 @@ final routerProvider = Provider<GoRouter>((ref) {
             ],
           ),
           StatefulShellBranch(
-            routes: [GoRoute(path: Routes.calendar, builder: (_, _) => const CalendarScreen())],
-          ),
-          StatefulShellBranch(
             routes: [GoRoute(path: Routes.spaces, builder: (_, _) => const SpacesScreen())],
           ),
         ],
@@ -119,6 +118,8 @@ final routerProvider = Provider<GoRouter>((ref) {
         (s) => EventEditorScreen(start: _parseDate(s.uri.queryParameters['start'])),
       ),
       page('/event/:id', (s) => EventEditorScreen(eventId: s.pathParameters['id'])),
+      // Calendar is opened from the Home banner, not from the bottom bar.
+      page(Routes.calendar, (_) => const CalendarScreen()),
       page(Routes.projects, (_) => const ProjectsScreen()),
       page('/projects/:id', (s) => ProjectDetailScreen(projectId: s.pathParameters['id']!)),
       page(Routes.notes, (_) => const NotesScreen()),
@@ -126,6 +127,7 @@ final routerProvider = Provider<GoRouter>((ref) {
       page(Routes.focusImmersive, (_) => const ImmersiveFocusScreen()),
       page(Routes.customWords, (_) => const CustomWordsScreen()),
       page('/notes/:id', (s) => NoteEditorScreen(noteId: s.pathParameters['id']!)),
+      page(Routes.dailyRound, (_) => const CardGameScreen(kind: GameKind.drill)),
       page(Routes.cardSearch, (_) => const CardSearchScreen()),
       // Deck pages open full screen above the tabs.
       page('/flashcards/:id', (s) => DeckScreen(deckId: s.pathParameters['id']!)),
@@ -136,6 +138,14 @@ final routerProvider = Provider<GoRouter>((ref) {
           deckId: s.pathParameters['id']!,
           mode: studyModeFromName(s.uri.queryParameters['mode']),
           scope: studyScopeFromName(s.uri.queryParameters['scope']) ?? StudyScope.scheduled,
+        ),
+      ),
+      page(
+        '/flashcards/:id/game',
+        (s) => CardGameScreen(
+          deckId: s.pathParameters['id']!,
+          kind: gameKindFromName(s.uri.queryParameters['kind']) ?? GameKind.match,
+          level: s.uri.queryParameters['level'],
         ),
       ),
       page(Routes.goals, (_) => const GoalsScreen()),

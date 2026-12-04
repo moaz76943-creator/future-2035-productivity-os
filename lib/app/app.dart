@@ -5,6 +5,7 @@ import '../core/design_system/app_theme.dart';
 import '../core/design_system/components/surfaces.dart';
 import '../core/design_system/tokens.dart';
 import '../features/backup/application/auto_backup_providers.dart';
+import '../features/flashcards/application/incoming_deck.dart';
 import '../features/flashcards/application/language_names.dart';
 import '../features/focus/application/focus_dnd_link.dart';
 import '../features/notifications/application/reminder_sync.dart';
@@ -35,6 +36,8 @@ class FutureOsApp extends ConsumerWidget {
     ref.watch(focusSoundsLinkProvider);
     // Notification taps and app icon shortcuts open their screen.
     ref.watch(deepLinksProvider);
+    // A deck file opened with or sent to the app.
+    ref.watch(incomingDeckProvider);
     // Do Not Disturb during focus, when turned on.
     ref.watch(focusDndLinkProvider);
     // Pauses focus at prayer time, when prayer times are on.

@@ -5,6 +5,7 @@ import '../../../app/localization/app_format.dart';
 import '../../../app/routing/deep_links.dart';
 import '../../../app/routing/routes.dart';
 import '../../../core/design_system/tokens.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 /// One "+" for everything: a task, a note, an event or a flashcard.
 class QuickAddButton extends StatelessWidget {
@@ -20,11 +21,10 @@ class QuickAddButton extends StatelessWidget {
   );
 }
 
-Future<void> showQuickAdd(BuildContext context) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showQuickAdd(BuildContext context) => showAppSheet<void>(
   context: context,
+  isScrollControlled: true,
   showDragHandle: true,
-  useSafeArea: true,
   builder: (_) => const _QuickAddSheet(),
 );
 

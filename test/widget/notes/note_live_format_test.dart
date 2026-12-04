@@ -66,8 +66,30 @@ void lists() {
 }
 
 void cleanup() {
+  testWidgets('empty toolbar pairs are drawn invisible, never as raw symbols', (tester) async {
+    final c = NoteEditingController(text: '****\n[[]]\n____');
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(body: TextField(controller: c, maxLines: null)),
+      ),
+    );
+    final span = c.buildTextSpan(
+      context: tester.element(find.byType(TextField)),
+      withComposing: false,
+    );
+    final visible = <String>[];
+    span.visitChildren((s) {
+      if (s is TextSpan && s.text != null && s.text != '\n' && (s.style?.fontSize ?? 1) > 1) {
+        visible.add(s.text!);
+      }
+      return true;
+    });
+    expect(visible.where((t) => t.contains('*') || t.contains('[') || t.contains('_')), isEmpty);
+  });
+
   test('empty formatting leftovers are removed, real text kept', () {
     expect(NoteText.removeEmptyMarkers('- [ ] # هلا**__**'), '- [ ] # هلا');
     expect(NoteText.removeEmptyMarkers('a****b ____ **x**'), 'ab  **x**');
+    expect(NoteText.removeEmptyMarkers('x [[]] y [[ ]]'), 'x  y ');
   });
 }

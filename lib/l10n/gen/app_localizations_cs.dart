@@ -994,8 +994,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get noteTitleHint => 'Název';
 
   @override
-  String get noteBodyHint =>
-      'Začněte psát…';
+  String get noteBodyHint => 'Začněte psát…';
 
   @override
   String get noteFavorite => 'Oblíbené';
@@ -3181,9 +3180,6 @@ class AppLocalizationsCs extends AppLocalizations {
   String get cardFieldExplanation => 'Vysvětlení';
 
   @override
-  String get cardFieldPronunciation => 'Výslovnost';
-
-  @override
   String get cardFieldNotes => 'Doplňující poznámky';
 
   @override
@@ -3922,28 +3918,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get flashListenEmpty => 'Nejsou kartičky k poslechu.';
 
   @override
-  String get flashViewTable => 'Tabulka';
-
-  @override
-  String get flashViewCards => 'Kartičky';
-
-  @override
   String get flashSwapSides => 'Prohodit sloupce';
-
-  @override
-  String get flashSort => 'Řadit';
-
-  @override
-  String get flashSortNewest => 'Nejnovější nejdřív';
-
-  @override
-  String get flashSortAlpha => 'A až Z';
-
-  @override
-  String get flashSortDue => 'K opakování nejdřív';
-
-  @override
-  String get flashSortHard => 'Nejtěžší nejdřív';
 
   @override
   String get flashPasteCards => 'Vložit kartičky';
@@ -3959,9 +3934,6 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get flashToday => 'Dnes';
-
-  @override
-  String get flashStudyNow => 'Učit se';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4731,13 +4703,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get flashShareDeck => 'Sdílet balíček s přítelem';
 
   @override
-  String get flashSortManual => 'Moje pořadí (přetažení)';
-
-  @override
   String get flashReorderHint => 'Kartičku přesunete tak, že podržíte úchyt a přetáhnete ji.';
-
-  @override
-  String get flashReorderNeedsAll => 'Chcete-li přetahovat kartičky, vymažte hledání a filtry.';
 
   @override
   String get flashDragHandle => 'Přesuňte přetažením';
@@ -5008,18 +4974,6 @@ class AppLocalizationsCs extends AppLocalizations {
   String get flashArrangeDecks => 'Uspořádat balíčky';
 
   @override
-  String get flashDeckActions => 'Možnosti balíčku';
-
-  @override
-  String get starterBrowse => 'Připravené balíčky';
-
-  @override
-  String get starterBrowseHint => 'Přidejte jeden klepnutím a začněte se učit';
-
-  @override
-  String get dashOpenDecks => 'Otevřít kartičky';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'Hlas $n';
   }
@@ -5031,11 +4985,6 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Začít přestávku';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Když začnete teď, budete se vším hotovi v $time';
-  }
 
   @override
   String get focusCalmPacing => 'Klidné tempo';
@@ -5060,180 +5009,12 @@ class AppLocalizationsCs extends AppLocalizations {
       'V pohlcujícím režimu: displej dolů spustí, zvednutí pozastaví';
 
   @override
-  String get guardTitle => 'Ochrana před rozptýlením';
-
-  @override
-  String get guardSubtitle => 'Pozastavte rušivé aplikace, když se soustředíte';
-
-  @override
-  String get guardSwitch => 'Pozastavit rušivé aplikace';
-
-  @override
-  String get guardSwitchHint => 'Během sezení soustředění a ve vašich hodinách Časové ochrany';
-
-  @override
-  String get guardNeedsAccess => 'Vyžaduje přepínač usnadnění: klepnutím ho zapněte';
-
-  @override
-  String get guardDisclosureTitle => 'Jak ochrana funguje';
-
-  @override
-  String get guardDisclosureBody =>
-      'Aby Deep Focus mohl pozastavit vybrané aplikace, používá službu usnadnění přístupu v Androidu ke zjištění, která aplikace je otevřená. Se zapnutou volbou „Zavírat Shorts a Reels“ také kontroluje, zda je na obrazovce přehrávač krátkých videí.\n\nNečte žádný text, neukládá nic z toho, co vidí, a nic nikam neodesílá: vše zůstává ve vašem telefonu. Kdykoli ji můžete vypnout v nastavení usnadnění přístupu.';
-
-  @override
-  String get guardAgree => 'Souhlasím a otevřít nastavení';
-
-  @override
-  String get guardModeGentle => 'Mírný';
-
-  @override
-  String get guardModeStrict => 'Přísný';
-
-  @override
-  String get guardGentleHint => 'Pětisekundová pauza na dech, pak se rozhodnete';
-
-  @override
-  String get guardStrictHint => 'Vybrané aplikace zůstanou zavřené až do konce soustředění';
-
-  @override
-  String get guardApps => 'Aplikace k pozastavení';
-
-  @override
-  String get guardAppsAllowed => 'Povolené aplikace';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count aplikací',
-      few: '$count aplikace',
-      one: '1 aplikace',
-      zero: 'Zatím nic nevybráno',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Povolit jen vybrané aplikace';
-
-  @override
-  String get guardAllowlistHint =>
-      'Všechny ostatní aplikace se pozastaví; hovory, nastavení a klávesnice fungují vždy';
-
-  @override
-  String get guardShorts => 'Zavírat Shorts a Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Kdykoli je ochrana zapnutá. Podle možností: tyto aplikace se často mění';
-
-  @override
-  String get guardSchedule => 'Časová ochrana';
-
-  @override
-  String get guardScheduleHint =>
-      'Chránit také ve vybrané dny a hodiny, třeba ve škole nebo v práci';
-
-  @override
-  String get guardFrom => 'Od';
-
-  @override
-  String get guardTo => 'Do';
-
-  @override
-  String get guardSearchApps => 'Hledat aplikace';
-
-  @override
-  String get guardNoApps => 'Nenalezeny žádné aplikace';
-
-  @override
-  String get guardPrivacy =>
-      'Funguje jen ve vašem telefonu: ochrana vidí, která aplikace je otevřená, nikdy ne její obsah, a nic neodesílá.';
-
-  @override
-  String get guardBreathe => 'Nádech… a výdech';
-
-  @override
-  String get guardQuestion => 'Potřebujete tuto aplikaci teď?';
-
-  @override
-  String get guardBackToFocus => 'Zpět k soustředění';
-
-  @override
-  String get guardOpenFive => 'Otevřít na 5 minut';
-
-  @override
-  String get guardStrictBody => 'Tato aplikace je pozastavená do konce vašeho soustředění.';
-
-  @override
-  String get guardShortsClosed => 'Krátká videa se zavírají, dokud je ochrana zapnutá';
-
-  @override
-  String get faqGuardQ => 'Jak zastavím rušivé aplikace, když se soustředím?';
-
-  @override
-  String get faqGuardA =>
-      'Otevřete Soustředění → nastavení časovače → Ochrana před rozptýlením. Vyberte aplikace a pak Mírný (pět sekund dechu a otázka „Potřebujete tuto aplikaci teď?“) nebo Přísný (zůstanou zavřené). Funguje během sezení soustředění a s Časovou ochranou i ve dnech a hodinách, které nastavíte. „Povolit jen vybrané aplikace“ pozastaví vše ostatní; hovory, nastavení a klávesnice fungují vždy. Android vás jednou požádá o zapnutí ochrany v nastavení usnadnění přístupu. Vidí jen, která aplikace je otevřená, a nic neodesílá.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Přesunuto do: $name';
   }
 
   @override
   String get notesDragHint => 'Podržte poznámku a přetáhněte ji na zápisník';
-
-  @override
-  String get guardReviewCards => 'Raději zopakovat kartičky';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Čeká na vás $count kartiček',
-      few: 'Čekají na vás $count kartičky',
-      one: 'Čeká na vás 1 kartička',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Nouze: podržte 10 sekund';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Držte dál… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Tento týden';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count pozastavení',
-      few: '$count pozastavení',
-      one: '1 pozastavení',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'zpět k soustředění $count×',
-      few: 'zpět k soustředění $count×',
-      one: 'zpět k soustředění jednou',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Přejmenovat slova';
@@ -5299,4 +5080,94 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Slova pro tento jazyk se ještě připravují.';
+
+  @override
+  String get flashViewTable => 'Tabulka';
+
+  @override
+  String get flashViewCards => 'Kartičky';
+
+  @override
+  String get flashSort => 'Řadit';
+
+  @override
+  String get flashSortNewest => 'Nejnovější nejdřív';
+
+  @override
+  String get flashSortAlpha => 'A až Z';
+
+  @override
+  String get flashSortDue => 'K opakování nejdřív';
+
+  @override
+  String get flashSortHard => 'Nejtěžší nejdřív';
+
+  @override
+  String get flashStudyNow => 'Učit se';
+
+  @override
+  String get flashSortManual => 'Moje pořadí (přetažení)';
+
+  @override
+  String get flashReorderNeedsAll => 'Chcete-li přetahovat kartičky, vymažte hledání a filtry.';
+
+  @override
+  String get flashDeckActions => 'Možnosti balíčku';
+
+  @override
+  String get starterBrowse => 'Připravené balíčky';
+
+  @override
+  String get starterBrowseHint => 'Přidejte jeden klepnutím a začněte se učit';
+
+  @override
+  String get dashOpenDecks => 'Otevřít kartičky';
+
+  @override
+  String get flashGamesTitle => 'Hry';
+
+  @override
+  String get gameMatchTitle => 'Spoj dvojice';
+
+  @override
+  String get gameDrillTitle => 'Rychlé procvičení';
+
+  @override
+  String get gameMatchHint => 'Klepněte na slovo a pak na jeho význam.';
+
+  @override
+  String get gameNeedCards => 'Přidejte alespoň 4 karty, abyste mohli hrát tuto hru.';
+
+  @override
+  String get gamePlayAgain => 'Hrát znovu';
+
+  @override
+  String get gameTypeTitle => 'Napsat odpověď';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Tyto karty se špatně píšou (kandži nebo kana). Zkuste Spoj dvojice nebo Rychlé procvičení.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Nejlepší: $percent%';
+  }
+
+  @override
+  String get gameDailyTitle => 'Denní kolo';
+
+  @override
+  String get gameDailyHint => '10 vašich nejtěžších karet z každé sady.';
+
+  @override
+  String get gameBlitzTitle => 'Výzva na čas';
+
+  @override
+  String get gameLevelBronze => 'Bronz';
+
+  @override
+  String get gameLevelSilver => 'Stříbro';
+
+  @override
+  String get gameLevelGold => 'Zlato';
 }

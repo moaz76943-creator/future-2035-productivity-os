@@ -21,4 +21,13 @@ void main() {
     }
     expect(missing, isEmpty, reason: 'add useRootNavigator: true');
   });
+
+  test('every bottom sheet goes through showAppSheet (clear of the system bar)', () {
+    final direct = <String>[];
+    for (final f in Directory('lib').listSync(recursive: true).whereType<File>()) {
+      if (!f.path.endsWith('.dart') || f.path.endsWith('app_sheet.dart')) continue;
+      if (f.readAsStringSync().contains('showModalBottomSheet')) direct.add(f.path);
+    }
+    expect(direct, isEmpty, reason: 'use showAppSheet from components/app_sheet.dart');
+  });
 }

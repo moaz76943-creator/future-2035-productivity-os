@@ -12,15 +12,14 @@ import '../../../../shared/widgets/pickers.dart';
 import '../../application/habit_stats.dart';
 import '../../application/habits_providers.dart';
 import 'habit_visuals.dart';
+import '../../../../core/design_system/components/app_sheet.dart';
 
 /// Opens the habit editor; creates when [habit] is null. Returns the id.
 Future<String?> showHabitEditor(BuildContext context, {HabitRow? habit}) =>
-    showModalBottomSheet<String>(
-      useRootNavigator: true,
+    showAppSheet<String>(
       context: context,
       isScrollControlled: true,
       showDragHandle: true,
-      useSafeArea: true,
       builder: (_) => HabitEditorSheet(habit: habit),
     );
 

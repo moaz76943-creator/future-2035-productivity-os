@@ -24,10 +24,11 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.dirname(HERE))
+import levels  # noqa: E402
 import rules  # noqa: E402
 from router import NoModelAvailable, Router  # noqa: E402
 
-TARGET = 20  # words per branch
+FORBIDDEN = {'he', 'iw', 'syr'}
 RULES = ('Family-friendly app for children and adults that follows Islamic guidelines: no alcohol, pork, '
          'gambling, music or instruments, romance or dating, rude or vulgar words, words with a bad second '
          'meaning, violence or weapons, religious symbols of any faith, magic, horoscopes or revealing '
@@ -39,6 +40,15 @@ def load(path, default):
         return json.load(open(path, encoding='utf-8'))
     except (OSError, ValueError):
         return default
+
+TARGET = levels.max_per_branch()
+
+
+_BY_AR = {}
+
+
+def norm_pack(pack, code):
+    return levels.norm_pack(pack, code, _BY_AR)
 
 
 def save(path, data):
@@ -65,6 +75,8 @@ class Agent:
         self.catalog = {k: v for k, v in load(os.path.join(HERE, 'catalog.json'), {}).items() if k[0] != '_'}
         self.concepts_path = os.path.join(root, 'packs', 'concepts.json')
         self.concepts = load(self.concepts_path, {})
+        _BY_AR.clear()
+        _BY_AR.update(levels.concept_index(load(os.path.join(root, 'packs', 'ar.json'), {}).get('items')))
         self.router = Router(log=self.log)
         self.lines = []
         self.seeds = self.load_seeds()
@@ -76,7 +88,7 @@ class Agent:
         for f in sorted(glob.glob(os.path.join(self.root, 'packs', 'seed', '*.csv'))):
             with open(f, encoding='utf-8') as fh:
                 for row in csv.DictReader(fh):
-                    lang = {'zh-CN': 'zh', 'zh-TW': 'zh_Hant'}.get(row.get('lang', ''), row.get('lang', ''))
+                    lang = {'zh-CN': 'zh', 'zh-TW': 'zh_Hant', 'pt-BR': 'pt'}.get(row.get('lang', ''), row.get('lang', ''))
                     key = f"{row.get('main', '')}.{row.get('sub', '')}"
                     ar, word = (row.get('ar') or '').strip(), (row.get('target') or '').strip()
                     if lang and ar and word:
@@ -126,44 +138,43 @@ class Agent:
         return as_json(text), label
 
     # ---- 1. English concepts (shard 0) ----------------------------------------------
-    def fill_concepts(self, max_branches=3):
+    def fill_concepts(self, max_branches=15):
         done = 0
-        for cat, c in self.catalog.items():
-            for sub, title in c['subs'].items():
-                key = f'{cat}.{sub}'
-                have = self.concepts.setdefault(key, {})
-                if len(have) >= TARGET or done >= max_branches or not self.time_left():
+        for cat, c, sub, title, key in levels.ordered_branches(self.catalog):
+            have = self.concepts.setdefault(key, {})
+            if len(have) >= TARGET or done >= max_branches or not self.time_left():
+                continue
+            done += 1
+            band = levels.band_hint(len(have), TARGET)
+            prompt = (f'Topic: {c["en"]} > {title} (level: {band})\nAlready listed (do not repeat): '
+                      f'{", ".join(v["en"] for v in have.values()) or "none"}\n'
+                          f'Give {min(25, TARGET - len(have))} more common words for this topic.')
+            system = ('You build vocabulary lists for a language-learning app. ' + RULES +
+                      ' Each item: plain English word (no article), a short note that fixes the sense, '
+                      'and one emoji only for objects, food, plants, weather or places ("" for anything '
+                      'showing a person, body part or animal). Answer JSON '
+                      '{"items":[{"id":"snake_case","en":"...","note":"...","emoji":""}]}')
+            out, label = self.ask(system, prompt)
+            new = {}
+            for it in (out or {}).get('items', [])[:TARGET]:
+                cid = str(it.get('id', '')).strip()
+                item = {'en': str(it.get('en', '')).strip(), 'note': str(it.get('note', '')).strip()[:60],
+                        'emoji': str(it.get('emoji', '')).strip()}
+                if cid in have or any(v['en'].lower() == item['en'].lower() for v in have.values()):
                     continue
-                done += 1
-                prompt = (f'Topic: {c["en"]} > {title}\nAlready listed (do not repeat): '
-                          f'{", ".join(v["en"] for v in have.values()) or "none"}\n'
-                          f'Give {TARGET - len(have)} more common words for this topic.')
-                system = ('You build vocabulary lists for a language-learning app. ' + RULES +
-                          ' Each item: plain English word (no article), a short note that fixes the sense, '
-                          'and one emoji only for objects, food, plants, weather or places ("" for anything '
-                          'showing a person, body part or animal). Answer JSON '
-                          '{"items":[{"id":"snake_case","en":"...","note":"...","emoji":""}]}')
-                out, label = self.ask(system, prompt)
-                new = {}
-                for it in (out or {}).get('items', [])[:TARGET]:
-                    cid = str(it.get('id', '')).strip()
-                    item = {'en': str(it.get('en', '')).strip(), 'note': str(it.get('note', '')).strip()[:60],
-                            'emoji': str(it.get('emoji', '')).strip()}
-                    if cid in have or any(v['en'].lower() == item['en'].lower() for v in have.values()):
-                        continue
-                    if not rules.concept_problem(cid, item):
-                        new[cid] = item
-                bad = self.critic(f'English vocabulary for "{c["en"]} > {title}". {RULES} Flag ids that '
-                                  'break a rule, are not common words for this topic, or whose emoji does not '
-                                  'match or shows a person, body part or animal.', new, label)
-                if bad is None:
-                    self.log(f'- concepts {key}: no independent critic, kept for later')
-                    continue
-                for cid in new:
-                    if cid not in bad:
-                        have[cid] = new[cid]
-                save(self.concepts_path, self.concepts)
-                self.log(f'- concepts {key}: +{len(new) - len(bad & set(new))} (critic dropped {len(bad & set(new))})')
+                if not rules.concept_problem(cid, item):
+                    new[cid] = item
+            bad = self.critic(f'English vocabulary for "{c["en"]} > {title}". {RULES} Flag ids that '
+                              'break a rule, are not common words for this topic, or whose emoji does not '
+                              'match or shows a person, body part or animal.', new, label)
+            if bad is None:
+                self.log(f'- concepts {key}: no independent critic, kept for later')
+                continue
+            for cid in new:
+                if cid not in bad:
+                    have[cid] = new[cid]
+            save(self.concepts_path, self.concepts)
+            self.log(f'- concepts {key}: +{len(new) - len(bad & set(new))} (critic dropped {len(bad & set(new))})')
 
     def critic(self, task, items, drafted_by):
         """Returns the set of flagged ids, or None when no other provider answered."""
@@ -189,15 +200,16 @@ class Agent:
     # ---- 2. translations ------------------------------------------------------------
     def languages(self):
         langs = [x for x in load(os.path.join(self.src, 'lib', 'l10n', 'languages.json'), [])
-                 if not x.get('base') and x['code'] != 'en']
+                 if not x.get('base') and x['code'] != 'en' and x['code'].lower().split('-')[0] not in FORBIDDEN]
         mine = [x for i, x in enumerate(langs) if i % self.shards == self.shard]
-        # Languages with the user's own lists go first (cheapest: review only).
-        return sorted(mine, key=lambda x: (x['code'] not in self.seeds and x['code'] != 'ar', random.random()))
+        t1 = [x for x in mine if levels.lang_tier(x['code']) == 1 and len(norm_pack(load(os.path.join(self.root, 'packs', f"{x['code']}.json"), {}), x['code'])['items']) < levels.lang_cap(x['code'])['max_items']]
+        pool = t1 or mine
+        return sorted(pool, key=lambda x: (levels.lang_tier(x['code']), x['code'] not in self.seeds and x['code'] != 'ar', random.random()))
 
-    def translate(self, lang, max_branches=4):
+    def translate(self, lang, max_branches=16):
         code, name, script = lang['code'], lang['english'], lang.get('script', 'Latn')
         path = os.path.join(self.root, 'packs', f'{code}.json')
-        pack = load(path, {'lang': code, 'names': {}, 'items': {}})
+        pack = norm_pack(load(path, {'lang': code, 'names': {}, 'items': {}}), code)
         system = (f'You are a native {name} lexicographer. For each id give the word a native speaker '
                   f'naturally uses in everyday life for that English word in the sense of its note: not a '
                   f'literal or word-for-word translation, no explanation. Standard spelling in {script} '
@@ -205,9 +217,9 @@ class Agent:
                   f'(for example German der/die/das, French le/la). Verbs in dictionary form. ' + RULES +
                   ' If the usual word is rude, inappropriate or has a bad second meaning, give "". '
                   'Follow the conventions of this language (gender, articles, formality, regional '
-                  'standard) rather than English ones. For a non-Latin script also give a short '
-                  'pronunciation in Latin letters (pinyin with tones, romaji, standard romanization). '
-                  'Answer JSON {"id": {"word": "...", "pron": "..."}, ...} (pron "" for Latin scripts).')
+                  'standard) rather than English ones. Never include written pronunciation '
+                  'or romanization. '
+                  'Answer JSON {"id": {"word": "..."}, ...}.')
         review = (f'You are a native {name} reviewer. Flag ids whose {name} word is wrong, unnatural, a '
                   f'literal calque, a different sense than the note, misspelled, not in {script} script, '
                   f'or rude or inappropriate in any common meaning. {RULES}')
@@ -218,13 +230,23 @@ class Agent:
                 names[f'{cat}.{sub}'] = {'en': title, 'note': f'title of a vocabulary list under {c["en"]}'}
         jobs = [('names', {k: v for k, v in names.items() if k not in pack['names']})]
         seed = self.seeds.get(code, {})
-        pack.setdefault('pron', {})
-        for key, words in self.concepts.items():
-            if not self.in_tree(key):
+        cap = levels.lang_cap(code)
+        if pack['items'] and levels.tag_pack(pack, code):
+            save(path, pack)
+        for key in levels.ordered_keys(self.concepts):
+            if not self.in_tree(key) or len(pack['items']) >= cap['max_items']:
                 continue
-            todo = {f'{key}.{cid}': {'en': w['en'], 'note': w.get('note') or w.get('ar', ''),
-                                     'seed': (w['ar'], '') if code == 'ar' and w.get('ar') else seed.get((key, w.get('ar')))}
-                    for cid, w in words.items() if f'{key}.{cid}' not in pack['items']}
+            have_b = sum(1 for k in pack['items'] if k.startswith(f'{key}.'))
+            need = min(25, cap['per_branch'] - have_b, cap['max_items'] - len(pack['items']))
+            if need <= 0:
+                continue
+            todo = {}
+            for cid, w in self.concepts[key].items():
+                if f'{key}.{cid}' not in pack['items']:
+                    todo[f'{key}.{cid}'] = {'en': w['en'], 'note': w.get('note') or w.get('ar', ''),
+                                            'seed': (w['ar'], '') if code == 'ar' and w.get('ar') else seed.get((key, w.get('ar')))}
+                    if len(todo) >= need:
+                        break
             if todo:
                 jobs.append((key, todo))
         done = 0
@@ -257,12 +279,11 @@ class Agent:
             target = pack['names'] if key == 'names' else pack['items']
             kept = {k: v for k, v in draft.items() if k not in bad}
             target.update(kept)
-            for k in kept:
-                if todo.get(k, {}).get('seed') and todo[k]['seed'][0] == kept[k] and todo[k]['seed'][1]:
-                    pack['pron'][k] = todo[k]['seed'][1]
+            levels.tag_pack(pack, code)
             save(path, pack)
             self.log(f'- {code} {key}: +{len(kept)} of {len(todo)} (critic dropped {len(draft) - len(kept)})')
-        self.recheck(code, review, pack, path)
+        if len(pack['items']) >= cap['max_items']:
+            self.recheck(code, review, pack, path)
 
     def recheck(self, code, review, pack, path, sample=20):
         """Continuous improvement: two different critics must both flag a word to remove it."""
@@ -297,8 +318,9 @@ class Agent:
                 for k, ws in self.concepts.items() if self.in_tree(k) for cid, w in ws.items()}
         emoji = {f'{cat}': c.get('emoji', '') for cat, c in self.catalog.items()}
         emoji.update({f'{k}.{cid}': w['emoji'] for k, ws in self.concepts.items() for cid, w in ws.items() if w.get('emoji')})
-        save(os.path.join(self.root, 'packs', 'en.json'),
-             {'lang': 'en', 'names': names, 'items': items, 'emoji': emoji, 'pron': {k: v for k, v in pron.items() if v}})
+        en_pack = {'lang': 'en', 'names': names, 'items': items, 'emoji': emoji}
+        levels.tag_pack(en_pack, 'en')
+        save(os.path.join(self.root, 'packs', 'en.json'), en_pack)
 
     def run(self):
         try:

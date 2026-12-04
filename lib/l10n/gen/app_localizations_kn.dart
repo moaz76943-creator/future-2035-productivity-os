@@ -994,8 +994,7 @@ class AppLocalizationsKn extends AppLocalizations {
   String get noteTitleHint => 'ಶೀರ್ಷಿಕೆ';
 
   @override
-  String get noteBodyHint =>
-      'ಬರೆಯಲು ಪ್ರಾರಂಭಿಸಿ…';
+  String get noteBodyHint => 'ಬರೆಯಲು ಪ್ರಾರಂಭಿಸಿ…';
 
   @override
   String get noteFavorite => 'ಮೆಚ್ಚಿನದು';
@@ -3172,9 +3171,6 @@ class AppLocalizationsKn extends AppLocalizations {
   String get cardFieldExplanation => 'ವಿವರಣೆ';
 
   @override
-  String get cardFieldPronunciation => 'ಉಚ್ಚಾರಣೆ';
-
-  @override
   String get cardFieldNotes => 'ಹೆಚ್ಚುವರಿ ಟಿಪ್ಪಣಿಗಳು';
 
   @override
@@ -3912,28 +3908,7 @@ class AppLocalizationsKn extends AppLocalizations {
   String get flashListenEmpty => 'ಆಲಿಸಲು ಕಾರ್ಡ್‌ಗಳಿಲ್ಲ.';
 
   @override
-  String get flashViewTable => 'ಕೋಷ್ಟಕ';
-
-  @override
-  String get flashViewCards => 'ಕಾರ್ಡ್‌ಗಳು';
-
-  @override
   String get flashSwapSides => 'ಕಾಲಮ್‌ಗಳನ್ನು ಅದಲುಬದಲು ಮಾಡಿ';
-
-  @override
-  String get flashSort => 'ವಿಂಗಡಿಸಿ';
-
-  @override
-  String get flashSortNewest => 'ಹೊಸವು ಮೊದಲು';
-
-  @override
-  String get flashSortAlpha => 'A ಯಿಂದ Z';
-
-  @override
-  String get flashSortDue => 'ಬಾಕಿ ಇರುವವು ಮೊದಲು';
-
-  @override
-  String get flashSortHard => 'ಅತ್ಯಂತ ಕಷ್ಟದವು ಮೊದಲು';
 
   @override
   String get flashPasteCards => 'ಕಾರ್ಡ್‌ಗಳನ್ನು ಅಂಟಿಸಿ';
@@ -3949,9 +3924,6 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get flashToday => 'ಇಂದು';
-
-  @override
-  String get flashStudyNow => 'ಅಧ್ಯಯನ';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4717,14 +4689,7 @@ class AppLocalizationsKn extends AppLocalizations {
   String get flashShareDeck => 'ಸ್ನೇಹಿತರೊಂದಿಗೆ ಡೆಕ್ ಹಂಚಿಕೊಳ್ಳಿ';
 
   @override
-  String get flashSortManual => 'ನನ್ನ ಕ್ರಮ (ಎಳೆಯಿರಿ)';
-
-  @override
   String get flashReorderHint => 'ಹ್ಯಾಂಡಲ್ ಹಿಡಿದು ಕಾರ್ಡ್ ಅನ್ನು ಸರಿಸಲು ಎಳೆಯಿರಿ.';
-
-  @override
-  String get flashReorderNeedsAll =>
-      'ಕಾರ್ಡ್‌ಗಳನ್ನು ಎಳೆಯಲು ಹುಡುಕಾಟ ಮತ್ತು ಫಿಲ್ಟರ್‌ಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ.';
 
   @override
   String get flashDragHandle => 'ಸರಿಸಲು ಎಳೆಯಿರಿ';
@@ -4996,18 +4961,6 @@ class AppLocalizationsKn extends AppLocalizations {
   String get flashArrangeDecks => 'ಡೆಕ್‌ಗಳನ್ನು ಜೋಡಿಸಿ';
 
   @override
-  String get flashDeckActions => 'ಡೆಕ್ ಆಯ್ಕೆಗಳು';
-
-  @override
-  String get starterBrowse => 'ಸಿದ್ಧ ಡೆಕ್‌ಗಳು';
-
-  @override
-  String get starterBrowseHint => 'ಒಂದು ಟ್ಯಾಪ್‌ನಲ್ಲಿ ಸೇರಿಸಿ ಕಲಿಯಲು ಪ್ರಾರಂಭಿಸಿ';
-
-  @override
-  String get dashOpenDecks => 'ನಿಮ್ಮ ಕಾರ್ಡ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'ಧ್ವನಿ $n';
   }
@@ -5019,11 +4972,6 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'ವಿರಾಮ ಪ್ರಾರಂಭಿಸಿ';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'ಈಗ ಪ್ರಾರಂಭಿಸಿದರೆ ನೀವು $time ಒಳಗೆ ಎಲ್ಲವನ್ನೂ ಮುಗಿಸುತ್ತೀರಿ';
-  }
 
   @override
   String get focusCalmPacing => 'ಶಾಂತ ಗತಿ';
@@ -5048,178 +4996,12 @@ class AppLocalizationsKn extends AppLocalizations {
       'ತಲ್ಲೀನ ಮೋಡ್‌ನಲ್ಲಿ: ಮುಖ ಕೆಳಗೆ ಇಟ್ಟರೆ ಪ್ರಾರಂಭ, ಎತ್ತಿಕೊಂಡರೆ ವಿರಾಮ';
 
   @override
-  String get guardTitle => 'ಗಮನಭಂಗ ರಕ್ಷಕ';
-
-  @override
-  String get guardSubtitle => 'ಫೋಕಸ್ ಮಾಡುವಾಗ ಗಮನ ಬೇರೆಡೆ ಸೆಳೆಯುವ ಆ್ಯಪ್‌ಗಳನ್ನು ವಿರಾಮಗೊಳಿಸಿ';
-
-  @override
-  String get guardSwitch => 'ಗಮನ ಸೆಳೆಯುವ ಆ್ಯಪ್‌ಗಳನ್ನು ವಿರಾಮಗೊಳಿಸಿ';
-
-  @override
-  String get guardSwitchHint => 'ಫೋಕಸ್ ಸೆಷನ್‌ಗಳಲ್ಲಿ ಮತ್ತು ನಿಮ್ಮ ಸಮಯ ರಕ್ಷಕ ಗಂಟೆಗಳಲ್ಲಿ';
-
-  @override
-  String get guardNeedsAccess => 'ಪ್ರವೇಶಿಸುವಿಕೆ ಸ್ವಿಚ್ ಅಗತ್ಯ: ಆನ್ ಮಾಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ';
-
-  @override
-  String get guardDisclosureTitle => 'ರಕ್ಷಕ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ';
-
-  @override
-  String get guardDisclosureBody =>
-      'ನೀವು ಆಯ್ಕೆಮಾಡುವ ಆ್ಯಪ್‌ಗಳನ್ನು ವಿರಾಮಗೊಳಿಸಲು, ಯಾವ ಆ್ಯಪ್ ತೆರೆದಿದೆ ಎಂದು ನೋಡಲು Deep Focus Android ನ ಪ್ರವೇಶಿಸುವಿಕೆ ಸೇವೆಯನ್ನು ಬಳಸುತ್ತದೆ. \"Shorts ಮತ್ತು Reels ಮುಚ್ಚಿ\" ಆನ್ ಆಗಿದ್ದರೆ, ಪರದೆಯ ಮೇಲೆ ಕಿರು-ವೀಡಿಯೋ ಪ್ಲೇಯರ್ ಇದೆಯೇ ಎಂದೂ ಪರಿಶೀಲಿಸುತ್ತದೆ.\n\nಇದು ಯಾವುದೇ ಪಠ್ಯವನ್ನು ಓದುವುದಿಲ್ಲ, ಕಂಡದ್ದನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ ಮತ್ತು ಎಲ್ಲಿಗೂ ಏನನ್ನೂ ಕಳುಹಿಸುವುದಿಲ್ಲ: ಎಲ್ಲವೂ ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲೇ ಉಳಿಯುತ್ತದೆ. ಪ್ರವೇಶಿಸುವಿಕೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಇದನ್ನು ಆಫ್ ಮಾಡಬಹುದು.';
-
-  @override
-  String get guardAgree => 'ಒಪ್ಪಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ';
-
-  @override
-  String get guardModeGentle => 'ಸೌಮ್ಯ';
-
-  @override
-  String get guardModeStrict => 'ಕಟ್ಟುನಿಟ್ಟಾದ';
-
-  @override
-  String get guardGentleHint => '5 ಸೆಕೆಂಡುಗಳ ಉಸಿರಾಟದ ವಿರಾಮ, ನಂತರ ನೀವು ಆಯ್ಕೆಮಾಡಿ';
-
-  @override
-  String get guardStrictHint => 'ಫೋಕಸ್ ಸಮಯ ಮುಗಿಯುವವರೆಗೆ ಆಯ್ಕೆಮಾಡಿದ ಆ್ಯಪ್‌ಗಳು ಮುಚ್ಚಿರುತ್ತವೆ';
-
-  @override
-  String get guardApps => 'ವಿರಾಮಗೊಳಿಸಬೇಕಾದ ಆ್ಯಪ್‌ಗಳು';
-
-  @override
-  String get guardAppsAllowed => 'ಅನುಮತಿಸಿದ ಆ್ಯಪ್‌ಗಳು';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count ಆ್ಯಪ್‌ಗಳು',
-      one: '1 ಆ್ಯಪ್',
-      zero: 'ಇನ್ನೂ ಏನೂ ಆಯ್ಕೆಯಾಗಿಲ್ಲ',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'ಆಯ್ಕೆಮಾಡಿದ ಆ್ಯಪ್‌ಗಳನ್ನು ಮಾತ್ರ ಅನುಮತಿಸಿ';
-
-  @override
-  String get guardAllowlistHint =>
-      'ಉಳಿದ ಪ್ರತಿ ಆ್ಯಪ್ ವಿರಾಮಗೊಳ್ಳುತ್ತದೆ; ಕರೆಗಳು, ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಕೀಬೋರ್ಡ್ ಯಾವಾಗಲೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ';
-
-  @override
-  String get guardShorts => 'Shorts ಮತ್ತು Reels ಮುಚ್ಚಿ';
-
-  @override
-  String get guardShortsHint =>
-      'ರಕ್ಷಕ ಆನ್ ಇರುವ ಯಾವುದೇ ಸಮಯದಲ್ಲಿ. ಉತ್ತಮ ಪ್ರಯತ್ನ: ಈ ಆ್ಯಪ್‌ಗಳು ಆಗಾಗ್ಗೆ ಬದಲಾಗುತ್ತವೆ';
-
-  @override
-  String get guardSchedule => 'ಸಮಯ ರಕ್ಷಕ';
-
-  @override
-  String get guardScheduleHint => 'ಶಾಲೆ ಅಥವಾ ಕೆಲಸದಂತೆ ನಿಗದಿತ ದಿನಗಳು ಮತ್ತು ಗಂಟೆಗಳಲ್ಲೂ ರಕ್ಷಿಸಿ';
-
-  @override
-  String get guardFrom => 'ಇಂದ';
-
-  @override
-  String get guardTo => 'ವರೆಗೆ';
-
-  @override
-  String get guardSearchApps => 'ಆ್ಯಪ್‌ಗಳನ್ನು ಹುಡುಕಿ';
-
-  @override
-  String get guardNoApps => 'ಯಾವುದೇ ಆ್ಯಪ್ ಸಿಗಲಿಲ್ಲ';
-
-  @override
-  String get guardPrivacy =>
-      'ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುತ್ತದೆ: ರಕ್ಷಕ ಯಾವ ಆ್ಯಪ್ ತೆರೆದಿದೆ ಎಂದು ನೋಡುತ್ತದೆ, ಅದರೊಳಗೆ ಏನಿದೆ ಎಂದು ಎಂದಿಗೂ ಅಲ್ಲ, ಮತ್ತು ಏನನ್ನೂ ಕಳುಹಿಸುವುದಿಲ್ಲ.';
-
-  @override
-  String get guardBreathe => 'ಉಸಿರು ಒಳಗೆ… ಮತ್ತು ಹೊರಗೆ';
-
-  @override
-  String get guardQuestion => 'ನಿಮಗೆ ಈಗ ಈ ಆ್ಯಪ್ ಬೇಕೇ?';
-
-  @override
-  String get guardBackToFocus => 'ಫೋಕಸ್‌ಗೆ ಹಿಂತಿರುಗಿ';
-
-  @override
-  String get guardOpenFive => '5 ನಿಮಿಷಗಳ ಕಾಲ ತೆರೆಯಿರಿ';
-
-  @override
-  String get guardStrictBody => 'ನಿಮ್ಮ ಫೋಕಸ್ ಸಮಯ ಮುಗಿಯುವವರೆಗೆ ಈ ಆ್ಯಪ್ ವಿರಾಮಗೊಂಡಿದೆ.';
-
-  @override
-  String get guardShortsClosed => 'ರಕ್ಷಕ ಆನ್ ಇರುವಾಗ ಕಿರು ವೀಡಿಯೋಗಳನ್ನು ಮುಚ್ಚಲಾಗುತ್ತದೆ';
-
-  @override
-  String get faqGuardQ => 'ಫೋಕಸ್ ಮಾಡುವಾಗ ಗಮನ ಸೆಳೆಯುವ ಆ್ಯಪ್‌ಗಳನ್ನು ಹೇಗೆ ತಡೆಯುವುದು?';
-
-  @override
-  String get faqGuardA =>
-      'ಫೋಕಸ್ → ಟೈಮರ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಗಮನಭಂಗ ರಕ್ಷಕ ತೆರೆಯಿರಿ. ಆ್ಯಪ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ, ನಂತರ ಸೌಮ್ಯ (5 ಸೆಕೆಂಡುಗಳ ಉಸಿರು ಮತ್ತು \"ನಿಮಗೆ ಈಗ ಈ ಆ್ಯಪ್ ಬೇಕೇ?\" ಎಂಬ ಪ್ರಶ್ನೆ) ಅಥವಾ ಕಟ್ಟುನಿಟ್ಟಾದ (ಅವು ಮುಚ್ಚಿರುತ್ತವೆ). ಇದು ಫೋಕಸ್ ಸೆಷನ್‌ಗಳಲ್ಲಿ ಮತ್ತು, ಸಮಯ ರಕ್ಷಕದೊಂದಿಗೆ, ನೀವು ಹೊಂದಿಸಿದ ದಿನಗಳು ಮತ್ತು ಗಂಟೆಗಳಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ. \"ಆಯ್ಕೆಮಾಡಿದ ಆ್ಯಪ್‌ಗಳನ್ನು ಮಾತ್ರ ಅನುಮತಿಸಿ\" ಉಳಿದೆಲ್ಲವನ್ನೂ ವಿರಾಮಗೊಳಿಸುತ್ತದೆ; ಕರೆಗಳು, ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಕೀಬೋರ್ಡ್ ಯಾವಾಗಲೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ. ಪ್ರವೇಶಿಸುವಿಕೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ರಕ್ಷಕವನ್ನು ಆನ್ ಮಾಡಲು Android ಒಮ್ಮೆ ಕೇಳುತ್ತದೆ. ಇದು ಯಾವ ಆ್ಯಪ್ ತೆರೆದಿದೆ ಎಂದು ಮಾತ್ರ ನೋಡುತ್ತದೆ ಮತ್ತು ಏನನ್ನೂ ಕಳುಹಿಸುವುದಿಲ್ಲ.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$name ಗೆ ಸರಿಸಲಾಗಿದೆ';
   }
 
   @override
   String get notesDragHint => 'ಟಿಪ್ಪಣಿಯನ್ನು ಹಿಡಿದು ನೋಟ್‌ಬುಕ್ ಮೇಲೆ ಎಳೆಯಿರಿ';
-
-  @override
-  String get guardReviewCards => 'ಬದಲಿಗೆ ಕಾರ್ಡ್‌ಗಳನ್ನು ಪುನರಾವಲೋಕಿಸಿ';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count ಕಾರ್ಡ್‌ಗಳು ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿವೆ',
-      one: '1 ಕಾರ್ಡ್ ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿದೆ',
-      zero: '$count ಕಾರ್ಡ್‌ಗಳು ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿವೆ',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'ತುರ್ತು: 10 ಸೆಕೆಂಡು ಹಿಡಿದಿಡಿ';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'ಹಿಡಿದಿರಿ… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'ಈ ವಾರ';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count ವಿರಾಮಗಳು',
-      one: '1 ವಿರಾಮ',
-      zero: '$count ವಿರಾಮಗಳು',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count ಬಾರಿ ಫೋಕಸ್‌ಗೆ ಹಿಂತಿರುಗಿದ್ದೀರಿ',
-      one: 'ಒಮ್ಮೆ ಫೋಕಸ್‌ಗೆ ಹಿಂತಿರುಗಿದ್ದೀರಿ',
-      zero: '$count ಬಾರಿ ಫೋಕಸ್‌ಗೆ ಹಿಂತಿರುಗಿದ್ದೀರಿ',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'ಪದಗಳನ್ನು ಮರುಹೆಸರಿಸಿ';
@@ -5285,4 +5067,95 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'ಈ ಭಾಷೆಯ ಪದಗಳು ಇನ್ನೂ ಸಿದ್ಧವಾಗುತ್ತಿವೆ.';
+
+  @override
+  String get flashViewTable => 'ಕೋಷ್ಟಕ';
+
+  @override
+  String get flashViewCards => 'ಕಾರ್ಡ್‌ಗಳು';
+
+  @override
+  String get flashSort => 'ವಿಂಗಡಿಸಿ';
+
+  @override
+  String get flashSortNewest => 'ಹೊಸವು ಮೊದಲು';
+
+  @override
+  String get flashSortAlpha => 'A ಯಿಂದ Z';
+
+  @override
+  String get flashSortDue => 'ಬಾಕಿ ಇರುವವು ಮೊದಲು';
+
+  @override
+  String get flashSortHard => 'ಅತ್ಯಂತ ಕಷ್ಟದವು ಮೊದಲು';
+
+  @override
+  String get flashStudyNow => 'ಅಧ್ಯಯನ';
+
+  @override
+  String get flashSortManual => 'ನನ್ನ ಕ್ರಮ (ಎಳೆಯಿರಿ)';
+
+  @override
+  String get flashReorderNeedsAll =>
+      'ಕಾರ್ಡ್‌ಗಳನ್ನು ಎಳೆಯಲು ಹುಡುಕಾಟ ಮತ್ತು ಫಿಲ್ಟರ್‌ಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ.';
+
+  @override
+  String get flashDeckActions => 'ಡೆಕ್ ಆಯ್ಕೆಗಳು';
+
+  @override
+  String get starterBrowse => 'ಸಿದ್ಧ ಡೆಕ್‌ಗಳು';
+
+  @override
+  String get starterBrowseHint => 'ಒಂದು ಟ್ಯಾಪ್‌ನಲ್ಲಿ ಸೇರಿಸಿ ಕಲಿಯಲು ಪ್ರಾರಂಭಿಸಿ';
+
+  @override
+  String get dashOpenDecks => 'ನಿಮ್ಮ ಕಾರ್ಡ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ';
+
+  @override
+  String get flashGamesTitle => 'ಆಟಗಳು';
+
+  @override
+  String get gameMatchTitle => 'ಜೋಡಿಗಳನ್ನು ಹೊಂದಿಸಿ';
+
+  @override
+  String get gameDrillTitle => 'ತ್ವರಿತ ಅಭ್ಯಾಸ';
+
+  @override
+  String get gameMatchHint => 'ಒಂದು ಪದವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ, ನಂತರ ಅದರ ಅರ್ಥವನ್ನು.';
+
+  @override
+  String get gameNeedCards => 'ಈ ಆಟ ಆಡಲು ಕನಿಷ್ಠ 4 ಕಾರ್ಡ್‌ಗಳನ್ನು ಸೇರಿಸಿ.';
+
+  @override
+  String get gamePlayAgain => 'ಮತ್ತೆ ಆಡಿ';
+
+  @override
+  String get gameTypeTitle => 'ಉತ್ತರ ಟೈಪ್ ಮಾಡಿ';
+
+  @override
+  String get gameTypeUnsupported =>
+      'ಈ ಕಾರ್ಡ್‌ಗಳನ್ನು ಟೈಪ್ ಮಾಡುವುದು ಕಷ್ಟ (ಕಾಂಜಿ ಅಥವಾ ಕಾನಾ). «ಜೋಡಿಗಳನ್ನು ಹೊಂದಿಸಿ» ಅಥವಾ «ತ್ವರಿತ ಅಭ್ಯಾಸ» ಪ್ರಯತ್ನಿಸಿ.';
+
+  @override
+  String gameBest(int percent) {
+    return 'ಅತ್ಯುತ್ತಮ: $percent%';
+  }
+
+  @override
+  String get gameDailyTitle => 'ದೈನಂದಿನ ಸುತ್ತು';
+
+  @override
+  String get gameDailyHint => 'ಪ್ರತಿ ಡೆಕ್‌ನಿಂದ ನಿಮ್ಮ ಅತ್ಯಂತ ಕಠಿಣ 10 ಕಾರ್ಡ್‌ಗಳು.';
+
+  @override
+  String get gameBlitzTitle => 'ಸಮಯದ ಸವಾಲು';
+
+  @override
+  String get gameLevelBronze => 'ಕಂಚು';
+
+  @override
+  String get gameLevelSilver => 'ಬೆಳ್ಳಿ';
+
+  @override
+  String get gameLevelGold => 'ಚಿನ್ನ';
 }

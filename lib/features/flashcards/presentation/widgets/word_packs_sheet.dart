@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../../../app/localization/app_format.dart';
 import '../../../../app/localization/app_locales.dart';
 import '../../../../core/design_system/app_theme.dart';
+import '../../../../core/design_system/components/app_sheet.dart';
 import '../../../../core/design_system/tokens.dart';
 import '../../../../l10n/gen/app_localizations.dart';
 import '../../../../shared/widgets/dialogs.dart';
@@ -12,19 +13,26 @@ import '../../data/flashcards_repository.dart';
 import '../../data/word_packs.dart';
 import '../../domain/card_import.dart';
 import '../../domain/world_languages.dart';
+import 'word_pack_level_bar.dart';
+import 'word_pack_topics.dart';
+
+part 'word_packs_sheet/packs_body.dart';
+part 'word_packs_sheet/packs_add.dart';
 
 final wordPackSourceProvider = Provider<WordPackSource>((_) => GithubWordPacks());
 
 /// Topic tree of downloadable words for one language to learn. Each branch becomes
 /// an ordinary deck (rename, reorder, edit or delete it like any other).
-Future<void> showWordPacks(BuildContext context) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showWordPacks(BuildContext context) => showAppSheet<void>(
   context: context,
   showDragHandle: true,
-  useSafeArea: true,
   isScrollControlled: true,
   builder: (_) => const WordPacksSheet(),
 );
+
+/// The three packs a language needs: the one to learn, the app language's
+/// (for meanings and titles) and English (fallback).
+typedef LoadedPacks = (WordPack learn, WordPack mine, WordPack en);
 
 class WordPacksSheet extends ConsumerStatefulWidget {
   const WordPacksSheet({super.key});
@@ -35,11 +43,23 @@ class WordPacksSheet extends ConsumerStatefulWidget {
 
 class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
   String? _learn;
-  Future<(WordPack, WordPack, WordPack)>? _packs;
+  String? _level;
+  LoadedPacks? _data;
+  bool _failed = false;
+  int _loadId = 0;
   final _added = <String>{};
   String? _busy;
+
+  /// Decks added so far / to add in the running "add all" (progress line).
+  int _doneCount = 0;
+  int _totalCount = 0;
   final _search = TextEditingController();
   String _query = '';
+
+  String _addedKey(String key, String? level) => '${level ?? 'all'}|$key';
+
+  /// `setState` for the extensions in the part files.
+  void _update(VoidCallback fn) => setState(fn);
 
   @override
   void dispose() {
@@ -85,196 +105,100 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
     );
   }
 
-  void _pick(String tag) {
+  /// Chooses a language and downloads its packs; a failure shows a message with
+  /// a retry button (never a silent empty screen).
+  Future<void> _pick(String tag) async {
+    final id = ++_loadId;
     final source = ref.read(wordPackSourceProvider);
+    final mineCode = packCode(context.language.tag);
     setState(() {
       _learn = tag;
-      _packs = (
+      _level = null;
+      _data = null;
+      _failed = false;
+    });
+    try {
+      final data = await (
         source.load(packCode(tag)),
-        source.load(packCode(context.language.tag)),
+        source.load(mineCode),
         source.load('en'),
       ).wait;
-    });
-  }
-
-  Future<void> _add(String key, WordPack learn, WordPack mine, WordPack en) async {
-    setState(() => _busy = key);
-    final myTag = context.language.tag;
-    final repo = ref.read(flashcardsRepositoryProvider);
-    try {
-      final cards = <ImportedCard>[];
-      for (final e in learn.branch(key).entries) {
-        final meaning = mine.items[e.key] ?? en.items[e.key];
-        if (meaning == null) continue;
-        final icon = en.emoji[e.key];
-        final back = icon == null ? meaning : '$icon $meaning';
-        cards.add(ImportedCard(e.value, back));
-      }
-      final topic = key.split('.').first;
-      String name(String k) => mine.names[k] ?? en.names[k] ?? k;
-      final id = await repo.createDeck(
-        '${name(key)} · ${name(topic)}',
-        color: Palette.swatches[(key.hashCode & 0x7fffffff) % Palette.swatches.length].toARGB32(),
-      );
-      await repo.setDeckLanguages(id, front: _learn!, back: myTag);
-      await repo.importParsed(id, cards);
-      if (mounted) setState(() => _added.add(key));
+      if (mounted && id == _loadId) setState(() => _data = data);
     } catch (_) {
-      if (mounted) showMessage(context, context.l10n.errorSaveFailed);
-    } finally {
-      if (mounted) setState(() => _busy = null);
+      if (mounted && id == _loadId) setState(() => _failed = true);
     }
   }
+
+  void _backToLanguages() => setState(() {
+    _loadId++;
+    _learn = null;
+    _level = null;
+    _data = null;
+    _failed = false;
+  });
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final muted = context.text.bodyMedium?.copyWith(color: context.lux.ink2);
-    // A tall sheet that starts at the top and rises above the keyboard.
-    final media = MediaQuery.of(context);
-    final height = (media.size.height - media.viewInsets.bottom) * 0.88;
+    // A tall sheet; the sheet itself keeps clear of the keyboard and system bar.
+    final height = MediaQuery.sizeOf(context).height * 0.85;
     final picked = _learn;
     final choices = [
       for (final l in _choices)
         if (_matches(l)) l,
     ];
-    return AnimatedPadding(
-      duration: const Duration(milliseconds: 150),
-      padding: EdgeInsets.only(bottom: media.viewInsets.bottom),
-      child: SizedBox(
-        height: height,
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Padding(
-              padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.sm),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(l10n.wordPacksTitle, style: context.text.titleLarge),
-                  const SizedBox(height: Space.xxs),
-                  Text(l10n.wordPacksHint, style: muted),
-                  const SizedBox(height: Space.sm),
-                  TextField(
-                    key: const Key('wordPacksLanguage'),
-                    controller: _search,
-                    textInputAction: TextInputAction.search,
-                    onChanged: (v) => setState(() {
-                      _query = v.trim().toLowerCase();
-                      // Typing again returns to the language list.
-                      if (_learn != null) {
-                        _learn = null;
-                        _packs = null;
-                      }
-                    }),
-                    decoration: InputDecoration(
-                      hintText: l10n.speechSearchLanguage,
-                      prefixIcon: const Icon(Icons.search_rounded),
-                    ),
-                  ),
-                ],
-              ),
-            ),
-            Expanded(
-              child: ListView(
-                padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.lg),
-                children: [
-                  if (picked == null)
-                    for (final l in choices) _languageTile(l)
-                  else
-                    ..._packsSection(l10n, muted),
-                ],
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-
-  List<Widget> _packsSection(AppLocalizations l10n, TextStyle? muted) {
-    final chosen = _choices.where((l) => l.tag == _learn).firstOrNull;
-    return [
-      if (chosen != null)
-        Padding(
-          padding: const EdgeInsets.only(bottom: Space.sm),
-          child: ListTile(
-            key: const Key('wordPacksChosen'),
-            shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(Radii.md),
-              side: BorderSide(color: context.lux.hairline),
-            ),
-            leading: const Icon(Icons.translate_rounded),
-            title: Text(chosen.nativeName),
-            trailing: const Icon(Icons.swap_horiz_rounded),
-            onTap: () => setState(() {
-              _learn = null;
-              _packs = null;
-            }),
-          ),
-        ),
-      if (_packs != null)
-        FutureBuilder(
-          future: _packs,
-          builder: (context, snap) {
-            if (snap.hasError) {
-              return Column(
-                children: [
-                  Text(l10n.wordPacksFailed, style: muted),
-                  TextButton(onPressed: () => _pick(_learn!), child: Text(l10n.actionRetry)),
-                ],
-              );
-            }
-            final data = snap.data;
-            if (data == null) return const Center(child: CircularProgressIndicator());
-            final (learn, mine, en) = data;
-            final tree = en.tree();
-            final ready = {
-              for (final t in tree.entries)
-                t.key: [
-                  for (final b in t.value)
-                    if (learn.branch(b).length >= 5) b,
-                ],
-            }..removeWhere((_, v) => v.isEmpty);
-            if (ready.isEmpty) return Text(l10n.wordPacksEmpty, style: muted);
-            String name(String k) => mine.names[k] ?? en.names[k] ?? k;
-            final branches = [for (final t in ready.values) ...t];
-            final words = branches.fold<int>(0, (n, b) => n + learn.branch(b).length);
-            final done = branches.every(_added.contains);
-            return Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
+    final plan = picked == null ? null : _plan();
+    return SizedBox(
+      height: height,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.sm),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // The whole language at once: one deck per branch, grouped by topic name.
-                for (final t in ready.entries)
-                  ListTile(
-                    key: Key('wordTopic_${t.key}'),
-                    contentPadding: EdgeInsets.zero,
-                    leading: Text(en.emoji[t.key] ?? '', style: context.text.titleLarge),
-                    title: Text(name(t.key)),
-                    subtitle: Text(
-                      t.value.map(name).join(' · '),
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                    ),
+                Text(l10n.wordPacksTitle, style: context.text.titleLarge),
+                const SizedBox(height: Space.xxs),
+                Text(l10n.wordPacksHint, style: muted),
+                const SizedBox(height: Space.sm),
+                TextField(
+                  key: const Key('wordPacksLanguage'),
+                  controller: _search,
+                  textInputAction: TextInputAction.search,
+                  onChanged: (v) {
+                    _query = v.trim().toLowerCase();
+                    // Typing again returns to the language list.
+                    if (_learn != null) {
+                      _backToLanguages();
+                    } else {
+                      setState(() {});
+                    }
+                  },
+                  decoration: InputDecoration(
+                    hintText: l10n.speechSearchLanguage,
+                    prefixIcon: const Icon(Icons.search_rounded),
                   ),
-                const SizedBox(height: Space.md),
-                FilledButton.icon(
-                  key: const Key('wordPacksAddAll'),
-                  onPressed: done || _busy != null
-                      ? null
-                      : () async {
-                          for (final b in branches) {
-                            if (!mounted) return;
-                            if (!_added.contains(b)) await _add(b, learn, mine, en);
-                          }
-                        },
-                  icon: Icon(done ? Icons.check_circle_rounded : Icons.download_rounded),
-                  label: Text('${l10n.starterAdd} · ${l10n.deckCards(words)}'),
                 ),
               ],
-            );
-          },
-        ),
-    ];
+            ),
+          ),
+          Expanded(
+            child: ListView(
+              padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.lg),
+              children: [
+                if (picked == null)
+                  for (final l in choices) _languageTile(l)
+                else
+                  ..._packsSection(l10n, muted, plan),
+              ],
+            ),
+          ),
+          // The main button stays pinned under the list, always in reach.
+          if (plan != null && plan.branches.isNotEmpty) _addBar(l10n, plan),
+        ],
+      ),
+    );
   }
 }

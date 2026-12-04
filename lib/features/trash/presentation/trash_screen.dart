@@ -14,6 +14,7 @@ import '../../../shared/widgets/module_scaffold.dart';
 import '../../notes/application/notes_providers.dart';
 import '../../tasks/application/tasks_providers.dart';
 import '../application/trash_providers.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 class TrashScreen extends ConsumerWidget {
   const TrashScreen({super.key});
@@ -167,7 +168,8 @@ class _TrashTile extends StatelessWidget {
     final l10n = context.l10n;
     return Padding(
       padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.xs),
-      child: LuxCard(
+      child: LuminousGlassCard(
+        accentColor: ModuleHue.tasks.a,
         padding: const EdgeInsetsDirectional.fromSTEB(Space.md, Space.sm, Space.xs, Space.sm),
         child: Row(
           children: [

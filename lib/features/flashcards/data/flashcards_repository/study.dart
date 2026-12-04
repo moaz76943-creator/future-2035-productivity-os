@@ -46,6 +46,23 @@ extension FlashcardsStudy on FlashcardsRepository {
     return (await q.getSingle()).read(count) ?? 0;
   }
 
+  /// Whole days since the last review in [deckId]; null when it has none.
+  Future<int?> daysSinceLastReview(String deckId) async {
+    final latest = _db.cardReviews.reviewedAt.max();
+    final q =
+        _db.selectOnly(_db.cardReviews).join([
+            innerJoin(_db.flashcards, _db.flashcards.id.equalsExp(_db.cardReviews.cardId)),
+          ])
+          ..addColumns([latest])
+          ..where(_db.flashcards.deckId.equals(deckId));
+    final last = (await q.getSingle()).read(latest)?.toLocal();
+    if (last == null) return null;
+    final now = _clock.now();
+    return DateTime.utc(now.year, now.month, now.day)
+        .difference(DateTime.utc(last.year, last.month, last.day))
+        .inDays;
+  }
+
   /// Builds today's review queue: due learning/review cards first (oldest
   /// due first), then new cards up to the deck's remaining daily limit.
   Future<List<CardRow>> reviewQueue(String deckId) async {
@@ -114,6 +131,14 @@ extension FlashcardsStudy on FlashcardsRepository {
     });
   }
 
+  /// Persistent review log for a single card, newest first.
+  Future<List<ReviewRow>> cardReviewHistory(String cardId, {int limit = 50}) =>
+      (_db.select(_db.cardReviews)
+            ..where((r) => r.cardId.equals(cardId))
+            ..orderBy([(r) => OrderingTerm.desc(r.reviewedAt)])
+            ..limit(limit))
+          .get();
+
   Stream<DeckStats> watchDeckStats(String deckId) {
     final now = _clock.nowUtc();
     final c = _db.flashcards;
@@ -134,6 +159,16 @@ extension FlashcardsStudy on FlashcardsRepository {
         mature: r.read(mature) ?? 0,
       ),
     );
+  }
+
+  /// Cards across all decks that will be due at [at] (new cards excluded).
+  Future<int> countDueAt(DateTime at) async {
+    final c = _db.flashcards;
+    final due = c.id.count();
+    final q = _db.selectOnly(c).join([innerJoin(_db.decks, _db.decks.id.equalsExp(c.deckId))])
+      ..addColumns([due])
+      ..where(c.deletedAt.isNull() & _db.decks.deletedAt.isNull() & _isDue(c, at.toUtc()));
+    return (await q.getSingle()).read(due) ?? 0;
   }
 
   /// Due cards across all decks (excluding new cards).
@@ -178,7 +213,7 @@ extension FlashcardsStudy on FlashcardsRepository {
                 ))
               .map((r) => r.read(_db.cardReviews.cardId)!)
               .get();
-      final ids = missed.toSet();
+      final ids = {...missed, ...await gameMissedIds()};
       cards = active.where((c) => ids.contains(c.id) || c.lapses > 0).toList();
     }
     return cards..shuffle(random ?? math.Random());

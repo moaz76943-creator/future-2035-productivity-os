@@ -7,6 +7,7 @@ import '../../../core/design_system/tokens.dart';
 import '../../../core/platform/phone_care.dart';
 import '../../../core/providers/core_providers.dart';
 import '../data/storage_service.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 final storageServiceProvider = Provider<StorageService>(
   (ref) => StorageService(ref.watch(databaseProvider)),
@@ -15,11 +16,9 @@ final storageServiceProvider = Provider<StorageService>(
 /// Below this much free space on the phone a warning shows.
 const lowFreeBytes = 300 * 1024 * 1024;
 
-Future<void> showStorageSheet(BuildContext context) => showModalBottomSheet<void>(
-  useRootNavigator: true,
+Future<void> showStorageSheet(BuildContext context) => showAppSheet<void>(
   context: context,
   showDragHandle: true,
-  useSafeArea: true,
   isScrollControlled: true,
   builder: (_) => const _StorageSheet(),
 );

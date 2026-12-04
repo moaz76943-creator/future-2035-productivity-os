@@ -27,6 +27,8 @@ const _noHelpNeeded = {
   Routes.customWords,
   Routes.eventNew,
   Routes.help,
+  // Opened from the Today card or its reminder; the games answer explains it.
+  Routes.dailyRound,
 };
 
 void main() {
@@ -70,6 +72,15 @@ void main() {
   test('ids are unique and the tour has three pages', () {
     expect(featureGuide.map((e) => e.id).toSet().length, featureGuide.length);
     expect(tourEntries.length, 3);
+  });
+
+  test('the games have their own answer, next to the flashcards one', () {
+    final ids = [for (final e in featureGuide) e.id];
+    expect(ids, contains('flashGames'));
+    final games = featureGuide.firstWhere((e) => e.id == 'flashGames');
+    expect(games.route, Routes.flashcards);
+    final l = lookupAppLocalizations(const Locale('en'));
+    expect(games.answer(l), allOf(contains('60%'), contains('80%'), contains('95%')));
   });
 
   test('every entry is written in every language', () {

@@ -8,6 +8,7 @@ import '../../../../core/database/app_database.dart';
 import '../../../../core/design_system/app_theme.dart';
 import '../../../../core/design_system/tokens.dart';
 import '../../../../shared/widgets/pickers.dart';
+import '../../../../core/design_system/components/app_sheet.dart';
 
 /// Values entered in [showDeckForm].
 class DeckFormResult {
@@ -31,11 +32,9 @@ class DeckFormResult {
 
 /// Bottom sheet to create or edit a deck. Returns null when cancelled.
 Future<DeckFormResult?> showDeckForm(BuildContext context, {DeckRow? initial}) {
-  return showModalBottomSheet<DeckFormResult>(
-    useRootNavigator: true,
+  return showAppSheet<DeckFormResult>(
     context: context,
     isScrollControlled: true,
-    useSafeArea: true,
     showDragHandle: true,
     builder: (ctx) => _DeckFormSheet(initial: initial),
   );

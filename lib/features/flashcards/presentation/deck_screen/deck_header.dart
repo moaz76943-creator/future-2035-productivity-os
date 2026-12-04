@@ -15,7 +15,8 @@ class _DeckHeader extends ConsumerWidget {
     final hasCards = (stats?.total ?? 0) > 0;
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: Space.page),
-      child: LuxCard(
+      child: LuminousGlassCard(
+        accentColor: ModuleHue.flashcards.a,
         accent: Color(deck.color),
         padding: const EdgeInsetsDirectional.fromSTEB(Space.lg, Space.lg, Space.lg, Space.lg),
         child: Column(
@@ -131,7 +132,8 @@ class _CardTile extends ConsumerWidget {
     final recall = FlashcardsRepository.srsOf(card).retrievability(now.toUtc());
     return GestureDetector(
       onLongPress: onLongPress,
-      child: LuxCard(
+      child: LuminousGlassCard(
+        accentColor: ModuleHue.flashcards.a,
         onTap: onTap,
         elevated: false,
         accent: selected ? _hue.a : null,

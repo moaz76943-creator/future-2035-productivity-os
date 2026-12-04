@@ -966,8 +966,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get noteTitleHint => 'Titel';
 
   @override
-  String get noteBodyHint =>
-      'Begin met schrijven…';
+  String get noteBodyHint => 'Begin met schrijven…';
 
   @override
   String get noteFavorite => 'Favoriet';
@@ -3125,9 +3124,6 @@ class AppLocalizationsNl extends AppLocalizations {
   String get cardFieldExplanation => 'Uitleg';
 
   @override
-  String get cardFieldPronunciation => 'Uitspraak';
-
-  @override
   String get cardFieldNotes => 'Aanvullende notities';
 
   @override
@@ -3865,28 +3861,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get flashListenEmpty => 'Geen kaarten om naar te luisteren.';
 
   @override
-  String get flashViewTable => 'Tabel';
-
-  @override
-  String get flashViewCards => 'Kaarten';
-
-  @override
   String get flashSwapSides => 'Kolommen omwisselen';
-
-  @override
-  String get flashSort => 'Sorteren';
-
-  @override
-  String get flashSortNewest => 'Nieuwste eerst';
-
-  @override
-  String get flashSortAlpha => 'A tot Z';
-
-  @override
-  String get flashSortDue => 'Te herhalen eerst';
-
-  @override
-  String get flashSortHard => 'Moeilijkste eerst';
 
   @override
   String get flashPasteCards => 'Kaarten plakken';
@@ -3902,9 +3877,6 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get flashToday => 'Vandaag';
-
-  @override
-  String get flashStudyNow => 'Leren';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4668,13 +4640,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get flashShareDeck => 'Stapel delen met een vriend';
 
   @override
-  String get flashSortManual => 'Mijn volgorde (slepen)';
-
-  @override
   String get flashReorderHint => 'Houd het handvat vast en sleep een kaart om hem te verplaatsen.';
-
-  @override
-  String get flashReorderNeedsAll => 'Wis de zoekopdracht en filters om kaarten te slepen.';
 
   @override
   String get flashDragHandle => 'Slepen om te verplaatsen';
@@ -4946,18 +4912,6 @@ class AppLocalizationsNl extends AppLocalizations {
   String get flashArrangeDecks => 'Stapels ordenen';
 
   @override
-  String get flashDeckActions => 'Opties voor stapel';
-
-  @override
-  String get starterBrowse => 'Kant-en-klare stapels';
-
-  @override
-  String get starterBrowseHint => 'Voeg er met één tik een toe en begin met leren';
-
-  @override
-  String get dashOpenDecks => 'Open je kaarten';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'Stem $n';
   }
@@ -4969,11 +4923,6 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Pauze starten';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Begin nu en je bent om $time met alles klaar';
-  }
 
   @override
   String get focusCalmPacing => 'Rustig tempo';
@@ -4998,176 +4947,12 @@ class AppLocalizationsNl extends AppLocalizations {
       'In de meeslepende modus: scherm omlaag start, oppakken pauzeert';
 
   @override
-  String get guardTitle => 'Afleidingsbewaker';
-
-  @override
-  String get guardSubtitle => 'Pauzeer afleidende apps terwijl je focust';
-
-  @override
-  String get guardSwitch => 'Afleidende apps pauzeren';
-
-  @override
-  String get guardSwitchHint => 'Tijdens focussessies en je Tijdbewaker-uren';
-
-  @override
-  String get guardNeedsAccess =>
-      'Heeft de toegankelijkheidsschakelaar nodig: tik om hem aan te zetten';
-
-  @override
-  String get guardDisclosureTitle => 'Hoe de bewaker werkt';
-
-  @override
-  String get guardDisclosureBody =>
-      'Om de apps die je kiest te pauzeren, gebruikt Deep Focus de toegankelijkheidsservice van Android om te zien welke app open is. Met \"Shorts en Reels sluiten\" aan controleert hij ook of er een speler voor korte video\'s op het scherm staat.\n\nHij leest geen tekst, bewaart niets van wat hij ziet en stuurt niets door: alles blijft op je telefoon. Je kunt hem altijd uitzetten in de toegankelijkheidsinstellingen.';
-
-  @override
-  String get guardAgree => 'Akkoord en instellingen openen';
-
-  @override
-  String get guardModeGentle => 'Mild';
-
-  @override
-  String get guardModeStrict => 'Streng';
-
-  @override
-  String get guardGentleHint => 'Een ademhalingspauze van 5 seconden, dan kies jij';
-
-  @override
-  String get guardStrictHint => 'Gekozen apps blijven dicht tot de focustijd voorbij is';
-
-  @override
-  String get guardApps => 'Apps om te pauzeren';
-
-  @override
-  String get guardAppsAllowed => 'Toegestane apps';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count apps',
-      one: '1 app',
-      zero: 'Nog niets gekozen',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Alleen gekozen apps toestaan';
-
-  @override
-  String get guardAllowlistHint =>
-      'Alle andere apps worden gepauzeerd; bellen, instellingen en het toetsenbord werken altijd';
-
-  @override
-  String get guardShorts => 'Shorts en Reels sluiten';
-
-  @override
-  String get guardShortsHint =>
-      'Altijd als de bewaker aan staat. Zo goed mogelijk: deze apps veranderen vaak';
-
-  @override
-  String get guardSchedule => 'Tijdbewaker';
-
-  @override
-  String get guardScheduleHint => 'Bewaak ook op vaste dagen en uren, zoals school of werk';
-
-  @override
-  String get guardFrom => 'Van';
-
-  @override
-  String get guardTo => 'Tot';
-
-  @override
-  String get guardSearchApps => 'Apps zoeken';
-
-  @override
-  String get guardNoApps => 'Geen apps gevonden';
-
-  @override
-  String get guardPrivacy =>
-      'Werkt alleen op je telefoon: de bewaker ziet welke app open is, nooit wat erin staat, en stuurt niets door.';
-
-  @override
-  String get guardBreathe => 'Adem in… en uit';
-
-  @override
-  String get guardQuestion => 'Heb je deze app nu nodig?';
-
-  @override
-  String get guardBackToFocus => 'Terug naar focus';
-
-  @override
-  String get guardOpenFive => '5 minuten openen';
-
-  @override
-  String get guardStrictBody => 'Deze app is gepauzeerd tot je focustijd voorbij is.';
-
-  @override
-  String get guardShortsClosed => 'Korte video\'s worden gesloten zolang de bewaker aan staat';
-
-  @override
-  String get faqGuardQ => 'Hoe stop ik afleidende apps terwijl ik focus?';
-
-  @override
-  String get faqGuardA =>
-      'Open Focus → de timerinstellingen → Afleidingsbewaker. Kies de apps, en dan Mild (5 seconden ademen en de vraag \"Heb je deze app nu nodig?\") of Streng (ze blijven dicht). Het werkt tijdens focussessies en, met Tijdbewaker, op de dagen en uren die je instelt. \"Alleen gekozen apps toestaan\" pauzeert al het andere; bellen, instellingen en het toetsenbord werken altijd. Android vraagt je één keer om de bewaker aan te zetten in de toegankelijkheidsinstellingen. Hij ziet alleen welke app open is en stuurt niets door.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Verplaatst naar $name';
   }
 
   @override
   String get notesDragHint => 'Houd een notitie vast en sleep hem naar een notitieboek';
-
-  @override
-  String get guardReviewCards => 'Liever kaarten herhalen';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Er wachten $count kaarten op je',
-      one: 'Er wacht 1 kaart op je',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Noodgeval: 10 seconden vasthouden';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Blijf vasthouden… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Deze week';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count pauzes',
-      one: '1 pauze',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count keer terug naar focus',
-      one: 'één keer terug naar focus',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Woorden hernoemen';
@@ -5233,4 +5018,94 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'De woorden voor deze taal worden nog voorbereid.';
+
+  @override
+  String get flashViewTable => 'Tabel';
+
+  @override
+  String get flashViewCards => 'Kaarten';
+
+  @override
+  String get flashSort => 'Sorteren';
+
+  @override
+  String get flashSortNewest => 'Nieuwste eerst';
+
+  @override
+  String get flashSortAlpha => 'A tot Z';
+
+  @override
+  String get flashSortDue => 'Te herhalen eerst';
+
+  @override
+  String get flashSortHard => 'Moeilijkste eerst';
+
+  @override
+  String get flashStudyNow => 'Leren';
+
+  @override
+  String get flashSortManual => 'Mijn volgorde (slepen)';
+
+  @override
+  String get flashReorderNeedsAll => 'Wis de zoekopdracht en filters om kaarten te slepen.';
+
+  @override
+  String get flashDeckActions => 'Opties voor stapel';
+
+  @override
+  String get starterBrowse => 'Kant-en-klare stapels';
+
+  @override
+  String get starterBrowseHint => 'Voeg er met één tik een toe en begin met leren';
+
+  @override
+  String get dashOpenDecks => 'Open je kaarten';
+
+  @override
+  String get flashGamesTitle => 'Spelletjes';
+
+  @override
+  String get gameMatchTitle => 'Koppel de paren';
+
+  @override
+  String get gameDrillTitle => 'Snelle oefening';
+
+  @override
+  String get gameMatchHint => 'Tik op een woord en daarna op de betekenis.';
+
+  @override
+  String get gameNeedCards => 'Voeg minstens 4 kaarten toe om dit spel te spelen.';
+
+  @override
+  String get gamePlayAgain => 'Opnieuw spelen';
+
+  @override
+  String get gameTypeTitle => 'Het antwoord typen';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Deze kaarten zijn lastig te typen (kanji of kana). Probeer Koppel de paren of Snelle oefening.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Beste: $percent%';
+  }
+
+  @override
+  String get gameDailyTitle => 'Dagronde';
+
+  @override
+  String get gameDailyHint => '10 van je moeilijkste kaarten uit elke stapel.';
+
+  @override
+  String get gameBlitzTitle => 'Tijdsuitdaging';
+
+  @override
+  String get gameLevelBronze => 'Brons';
+
+  @override
+  String get gameLevelSilver => 'Zilver';
+
+  @override
+  String get gameLevelGold => 'Goud';
 }

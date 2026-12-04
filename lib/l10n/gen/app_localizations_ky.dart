@@ -961,8 +961,7 @@ class AppLocalizationsKy extends AppLocalizations {
   String get noteTitleHint => 'Аталышы';
 
   @override
-  String get noteBodyHint =>
-      'Жаза баштаңыз…';
+  String get noteBodyHint => 'Жаза баштаңыз…';
 
   @override
   String get noteFavorite => 'Тандалма';
@@ -3120,9 +3119,6 @@ class AppLocalizationsKy extends AppLocalizations {
   String get cardFieldExplanation => 'Түшүндүрмө';
 
   @override
-  String get cardFieldPronunciation => 'Айтылышы';
-
-  @override
   String get cardFieldNotes => 'Кошумча жазуулар';
 
   @override
@@ -3859,28 +3855,7 @@ class AppLocalizationsKy extends AppLocalizations {
   String get flashListenEmpty => 'Уга турган карточка жок.';
 
   @override
-  String get flashViewTable => 'Таблица';
-
-  @override
-  String get flashViewCards => 'Карточкалар';
-
-  @override
   String get flashSwapSides => 'Мамычаларды алмаштыруу';
-
-  @override
-  String get flashSort => 'Иреттөө';
-
-  @override
-  String get flashSortNewest => 'Адегенде жаңылары';
-
-  @override
-  String get flashSortAlpha => 'А дан Я га чейин';
-
-  @override
-  String get flashSortDue => 'Адегенде мөөнөтү келгендер';
-
-  @override
-  String get flashSortHard => 'Адегенде эң кыйындары';
 
   @override
   String get flashPasteCards => 'Карточкаларды чаптоо';
@@ -3896,9 +3871,6 @@ class AppLocalizationsKy extends AppLocalizations {
 
   @override
   String get flashToday => 'Бүгүн';
-
-  @override
-  String get flashStudyNow => 'Окуу';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4659,13 +4631,7 @@ class AppLocalizationsKy extends AppLocalizations {
   String get flashShareDeck => 'Топтомду досуңуз менен бөлүшүү';
 
   @override
-  String get flashSortManual => 'Менин иретим (сүйрөө)';
-
-  @override
   String get flashReorderHint => 'Карточканы жылдыруу үчүн туткасын кармап сүйрөңүз.';
-
-  @override
-  String get flashReorderNeedsAll => 'Карточкаларды сүйрөө үчүн издөөнү жана чыпкаларды тазалаңыз.';
 
   @override
   String get flashDragHandle => 'Жылдыруу үчүн сүйрөңүз';
@@ -4937,18 +4903,6 @@ class AppLocalizationsKy extends AppLocalizations {
   String get flashArrangeDecks => 'Топтомдорду иреттөө';
 
   @override
-  String get flashDeckActions => 'Топтомдун параметрлери';
-
-  @override
-  String get starterBrowse => 'Даяр топтомдор';
-
-  @override
-  String get starterBrowseHint => 'Бир таптоо менен кошуп, окууну баштаңыз';
-
-  @override
-  String get dashOpenDecks => 'Карточкаларыңызды ачуу';
-
-  @override
   String speechVoiceNumber(String n) {
     return '$n-үн';
   }
@@ -4960,11 +4914,6 @@ class AppLocalizationsKy extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Тыныгууну баштоо';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Азыр баштасаңыз, баарын саат $time чейин бүтөсүз';
-  }
 
   @override
   String get focusCalmPacing => 'Тынч ыргак';
@@ -4989,176 +4938,12 @@ class AppLocalizationsKy extends AppLocalizations {
       'Чөмүлүү режиминде: бети менен ылдый каратуу баштайт, көтөрүү тындырат';
 
   @override
-  String get guardTitle => 'Алаксуудан коргоо';
-
-  @override
-  String get guardSubtitle => 'Фокус учурунда алаксыткан колдонмолорду тындыруу';
-
-  @override
-  String get guardSwitch => 'Алаксыткан колдонмолорду тындыруу';
-
-  @override
-  String get guardSwitchHint => 'Фокус сеанстарында жана «Убакыт күзөтү» сааттарында';
-
-  @override
-  String get guardNeedsAccess => 'Атайын мүмкүнчүлүктөр которгучу керек: күйгүзүү үчүн таптаңыз';
-
-  @override
-  String get guardDisclosureTitle => 'Коргоо кантип иштейт';
-
-  @override
-  String get guardDisclosureBody =>
-      'Сиз тандаган колдонмолорду тындыруу үчүн Deep Focus кайсы колдонмо ачык экенин көрүү максатында Android тутумунун атайын мүмкүнчүлүктөр кызматын колдонот. «Shorts жана Reels жабуу» күйгүзүлгөн болсо, экранда кыска видео ойноткуч бар-жогун да текшерет.\n\nАл эч кандай текст окубайт, көргөнүн сактабайт жана эч жакка эч нерсе жөнөтпөйт: баары телефонуңузда калат. Аны каалаган убакта Атайын мүмкүнчүлүктөр жөндөөлөрүнөн өчүрө аласыз.';
-
-  @override
-  String get guardAgree => 'Макул болуп, жөндөөлөрдү ачуу';
-
-  @override
-  String get guardModeGentle => 'Жумшак';
-
-  @override
-  String get guardModeStrict => 'Катуу';
-
-  @override
-  String get guardGentleHint => '5 секунддук дем алуу тыныгуусу, анан өзүңүз тандайсыз';
-
-  @override
-  String get guardStrictHint => 'Тандалган колдонмолор фокус убактысы бүткөнчө жабык калат';
-
-  @override
-  String get guardApps => 'Тындырылуучу колдонмолор';
-
-  @override
-  String get guardAppsAllowed => 'Уруксат берилген колдонмолор';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count колдонмо',
-      one: '1 колдонмо',
-      zero: 'Азырынча эч нерсе тандалган жок',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Тандалган колдонмолорго гана уруксат берүү';
-
-  @override
-  String get guardAllowlistHint =>
-      'Калган бардык колдонмолор тындырылат; чалуулар, жөндөөлөр жана баскычтоп ар дайым иштейт';
-
-  @override
-  String get guardShorts => 'Shorts жана Reels жабуу';
-
-  @override
-  String get guardShortsHint =>
-      'Коргоо күйүп турган каалаган убакта. Мүмкүн болушунча: бул колдонмолор көп өзгөрөт';
-
-  @override
-  String get guardSchedule => 'Убакыт күзөтү';
-
-  @override
-  String get guardScheduleHint =>
-      'Ошондой эле мектеп же жумуш сыяктуу белгиленген күндөрү жана сааттарда коргоо';
-
-  @override
-  String get guardFrom => 'Баштап';
-
-  @override
-  String get guardTo => 'Чейин';
-
-  @override
-  String get guardSearchApps => 'Колдонмолорду издөө';
-
-  @override
-  String get guardNoApps => 'Колдонмо табылган жок';
-
-  @override
-  String get guardPrivacy =>
-      'Телефонуңузда гана иштейт: коргоо кайсы колдонмо ачык экенин көрөт, анын ичинде эмне бар экенин эч качан көрбөйт жана эч нерсе жөнөтпөйт.';
-
-  @override
-  String get guardBreathe => 'Дем алыңыз… жана чыгарыңыз';
-
-  @override
-  String get guardQuestion => 'Бул колдонмо сизге азыр керекпи?';
-
-  @override
-  String get guardBackToFocus => 'Фокуска кайтуу';
-
-  @override
-  String get guardOpenFive => '5 мүнөткө ачуу';
-
-  @override
-  String get guardStrictBody => 'Бул колдонмо фокус убактыңыз бүткөнчө тындырылган.';
-
-  @override
-  String get guardShortsClosed => 'Коргоо күйүп турганда кыска видеолор жабылат';
-
-  @override
-  String get faqGuardQ => 'Фокус учурунда алаксыткан колдонмолорду кантип токтотом?';
-
-  @override
-  String get faqGuardA =>
-      'Фокус → таймердин жөндөөлөрү → Алаксуудан коргоо бөлүмүн ачыңыз. Колдонмолорду тандап, анан «Жумшак» (5 секунддук дем жана «Бул колдонмо сизге азыр керекпи?» суроосу) же «Катуу» (алар жабык калат) режимин тандаңыз. Ал фокус сеанстарында, ал эми «Убакыт күзөтү» менен сиз белгилеген күндөрү жана сааттарда иштейт. «Тандалган колдонмолорго гана уруксат берүү» калганынын баарын тындырат; чалуулар, жөндөөлөр жана баскычтоп ар дайым иштейт. Android сизден коргоону Атайын мүмкүнчүлүктөр жөндөөлөрүнөн бир жолу күйгүзүүнү сурайт. Ал кайсы колдонмо ачык экенин гана көрөт жана эч нерсе жөнөтпөйт.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$name ичине жылдырылды';
   }
 
   @override
   String get notesDragHint => 'Жазууну кармап, дептерге сүйрөңүз';
-
-  @override
-  String get guardReviewCards => 'Анын ордуна карточкаларды кайталоо';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Сизди $count карточка күтүп турат',
-      one: 'Сизди 1 карточка күтүп турат',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Шашылыш: 10 секунд басып туруңуз';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Басып тура бериңиз… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Ушул жума';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count тындыруу',
-      one: '1 тындыруу',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'фокуска $count жолу кайтты',
-      one: 'фокуска бир жолу кайтты',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Сөздөрдүн атын өзгөртүү';
@@ -5224,4 +5009,94 @@ class AppLocalizationsKy extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Бул тилдин сөздөрү азырынча даярдалууда.';
+
+  @override
+  String get flashViewTable => 'Таблица';
+
+  @override
+  String get flashViewCards => 'Карточкалар';
+
+  @override
+  String get flashSort => 'Иреттөө';
+
+  @override
+  String get flashSortNewest => 'Адегенде жаңылары';
+
+  @override
+  String get flashSortAlpha => 'А дан Я га чейин';
+
+  @override
+  String get flashSortDue => 'Адегенде мөөнөтү келгендер';
+
+  @override
+  String get flashSortHard => 'Адегенде эң кыйындары';
+
+  @override
+  String get flashStudyNow => 'Окуу';
+
+  @override
+  String get flashSortManual => 'Менин иретим (сүйрөө)';
+
+  @override
+  String get flashReorderNeedsAll => 'Карточкаларды сүйрөө үчүн издөөнү жана чыпкаларды тазалаңыз.';
+
+  @override
+  String get flashDeckActions => 'Топтомдун параметрлери';
+
+  @override
+  String get starterBrowse => 'Даяр топтомдор';
+
+  @override
+  String get starterBrowseHint => 'Бир таптоо менен кошуп, окууну баштаңыз';
+
+  @override
+  String get dashOpenDecks => 'Карточкаларыңызды ачуу';
+
+  @override
+  String get flashGamesTitle => 'Оюндар';
+
+  @override
+  String get gameMatchTitle => 'Жуптарды дал келтир';
+
+  @override
+  String get gameDrillTitle => 'Тез көнүгүү';
+
+  @override
+  String get gameMatchHint => 'Сөздү, андан соң анын маанисин басыңыз.';
+
+  @override
+  String get gameNeedCards => 'Бул оюнду ойноо үчүн кеминде 4 карта кошуңуз.';
+
+  @override
+  String get gamePlayAgain => 'Кайра ойноо';
+
+  @override
+  String get gameTypeTitle => 'Жоопту терүү';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Бул карталарды терүү кыйын (канджи же кана). «Жуптарды дал келтир» же «Тез көнүгүү» оюнун байкап көрүңүз.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Эң мыкты: $percent%';
+  }
+
+  @override
+  String get gameDailyTitle => 'Күнүмдүк раунд';
+
+  @override
+  String get gameDailyHint => 'Ар бир топтомдон эң татаал 10 картаңыз.';
+
+  @override
+  String get gameBlitzTitle => 'Убакытка сынак';
+
+  @override
+  String get gameLevelBronze => 'Коло';
+
+  @override
+  String get gameLevelSilver => 'Күмүш';
+
+  @override
+  String get gameLevelGold => 'Алтын';
 }

@@ -3121,9 +3121,6 @@ class AppLocalizationsDa extends AppLocalizations {
   String get cardFieldExplanation => 'Forklaring';
 
   @override
-  String get cardFieldPronunciation => 'Udtale';
-
-  @override
   String get cardFieldNotes => 'Yderligere noter';
 
   @override
@@ -3859,28 +3856,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get flashListenEmpty => 'Ingen kort at lytte til.';
 
   @override
-  String get flashViewTable => 'Tabel';
-
-  @override
-  String get flashViewCards => 'Kort';
-
-  @override
   String get flashSwapSides => 'Byt kolonner';
-
-  @override
-  String get flashSort => 'Sortér';
-
-  @override
-  String get flashSortNewest => 'Nyeste først';
-
-  @override
-  String get flashSortAlpha => 'A til Å';
-
-  @override
-  String get flashSortDue => 'Til repetition først';
-
-  @override
-  String get flashSortHard => 'Sværeste først';
 
   @override
   String get flashPasteCards => 'Indsæt kort';
@@ -3896,9 +3872,6 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get flashToday => 'I dag';
-
-  @override
-  String get flashStudyNow => 'Studér';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4660,13 +4633,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get flashShareDeck => 'Del kortsættet med en ven';
 
   @override
-  String get flashSortManual => 'Min rækkefølge (træk)';
-
-  @override
   String get flashReorderHint => 'Hold i håndtaget, og træk et kort for at flytte det.';
-
-  @override
-  String get flashReorderNeedsAll => 'Ryd søgning og filtre for at trække i kortene.';
 
   @override
   String get flashDragHandle => 'Træk for at flytte';
@@ -4936,18 +4903,6 @@ class AppLocalizationsDa extends AppLocalizations {
   String get flashArrangeDecks => 'Arrangér kortsæt';
 
   @override
-  String get flashDeckActions => 'Muligheder for kortsæt';
-
-  @override
-  String get starterBrowse => 'Færdige kortsæt';
-
-  @override
-  String get starterBrowseHint => 'Tilføj et med ét tryk, og begynd at lære';
-
-  @override
-  String get dashOpenDecks => 'Åbn dine kort';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'Stemme $n';
   }
@@ -4959,11 +4914,6 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Start pause';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Starter du nu, er du færdig med det hele kl. $time';
-  }
 
   @override
   String get focusCalmPacing => 'Roligt tempo';
@@ -4988,176 +4938,12 @@ class AppLocalizationsDa extends AppLocalizations {
       'I fordybelsestilstand: skærmen nedad starter, og når du løfter telefonen, holdes der pause';
 
   @override
-  String get guardTitle => 'Distraktionsværn';
-
-  @override
-  String get guardSubtitle => 'Sæt distraherende apps på pause, mens du fokuserer';
-
-  @override
-  String get guardSwitch => 'Sæt distraherende apps på pause';
-
-  @override
-  String get guardSwitchHint => 'Under fokussessioner og dine Tidsværn-timer';
-
-  @override
-  String get guardNeedsAccess => 'Kræver kontakten til hjælpefunktioner: tryk for at slå den til';
-
-  @override
-  String get guardDisclosureTitle => 'Sådan virker værnet';
-
-  @override
-  String get guardDisclosureBody =>
-      'For at sætte de apps, du vælger, på pause bruger Deep Focus Androids hjælpefunktionstjeneste til at se, hvilken app der er åben. Med \"Luk Shorts og Reels\" slået til tjekker den også, om en afspiller til korte videoer er på skærmen.\n\nDen læser ingen tekst, gemmer intet af det, den ser, og sender intet nogen steder hen: alt bliver på din telefon. Du kan altid slå den fra under indstillingerne for hjælpefunktioner.';
-
-  @override
-  String get guardAgree => 'Accepter og åbn indstillinger';
-
-  @override
-  String get guardModeGentle => 'Mild';
-
-  @override
-  String get guardModeStrict => 'Streng';
-
-  @override
-  String get guardGentleHint => 'En vejrtrækningspause på 5 sekunder, og så vælger du';
-
-  @override
-  String get guardStrictHint => 'De valgte apps forbliver lukkede, indtil fokustiden er slut';
-
-  @override
-  String get guardApps => 'Apps, der skal på pause';
-
-  @override
-  String get guardAppsAllowed => 'Tilladte apps';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count apps',
-      one: '1 app',
-      zero: 'Ingen valgt endnu',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Tillad kun valgte apps';
-
-  @override
-  String get guardAllowlistHint =>
-      'Alle andre apps sættes på pause; opkald, indstillinger og tastaturet virker altid';
-
-  @override
-  String get guardShorts => 'Luk Shorts og Reels';
-
-  @override
-  String get guardShortsHint =>
-      'Når værnet er slået til. Så godt det kan lade sig gøre: disse apps ændrer sig tit';
-
-  @override
-  String get guardSchedule => 'Tidsværn';
-
-  @override
-  String get guardScheduleHint =>
-      'Beskyt også på bestemte dage og tidspunkter, fx skole eller arbejde';
-
-  @override
-  String get guardFrom => 'Fra';
-
-  @override
-  String get guardTo => 'Til';
-
-  @override
-  String get guardSearchApps => 'Søg efter apps';
-
-  @override
-  String get guardNoApps => 'Ingen apps fundet';
-
-  @override
-  String get guardPrivacy =>
-      'Virker kun på din telefon: værnet ser, hvilken app der er åben, aldrig hvad der er i den, og sender intet.';
-
-  @override
-  String get guardBreathe => 'Træk vejret ind… og ud';
-
-  @override
-  String get guardQuestion => 'Har du brug for denne app nu?';
-
-  @override
-  String get guardBackToFocus => 'Tilbage til fokus';
-
-  @override
-  String get guardOpenFive => 'Åbn i 5 minutter';
-
-  @override
-  String get guardStrictBody => 'Appen er sat på pause, indtil din fokustid er slut.';
-
-  @override
-  String get guardShortsClosed => 'Korte videoer lukkes, mens værnet er slået til';
-
-  @override
-  String get faqGuardQ => 'Hvordan stopper jeg distraherende apps, mens jeg fokuserer?';
-
-  @override
-  String get faqGuardA =>
-      'Åbn Fokus → timerindstillingerne → Distraktionsværn. Vælg apps, og vælg så Mild (5 sekunders vejrtrækning og spørgsmålet \"Har du brug for denne app nu?\") eller Streng (de forbliver lukkede). Det virker under fokussessioner og, med Tidsværn, på de dage og tidspunkter, du vælger. \"Tillad kun valgte apps\" sætter alt andet på pause; opkald, indstillinger og tastaturet virker altid. Android beder dig én gang om at slå værnet til under hjælpefunktioner. Det ser kun, hvilken app der er åben, og sender intet.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Flyttet til $name';
   }
 
   @override
   String get notesDragHint => 'Hold en note, og træk den hen på en notesbog';
-
-  @override
-  String get guardReviewCards => 'Repetér kort i stedet';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count kort venter på dig',
-      one: '1 kort venter på dig',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Nødsituation: hold i 10 sekunder';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Bliv ved med at holde… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Denne uge';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count pauser',
-      one: '1 pause',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'tilbage til fokus $count gange',
-      one: 'tilbage til fokus én gang',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Omdøb ord';
@@ -5222,4 +5008,94 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Ordene til dette sprog er stadig under forberedelse.';
+
+  @override
+  String get flashViewTable => 'Tabel';
+
+  @override
+  String get flashViewCards => 'Kort';
+
+  @override
+  String get flashSort => 'Sortér';
+
+  @override
+  String get flashSortNewest => 'Nyeste først';
+
+  @override
+  String get flashSortAlpha => 'A til Å';
+
+  @override
+  String get flashSortDue => 'Til repetition først';
+
+  @override
+  String get flashSortHard => 'Sværeste først';
+
+  @override
+  String get flashStudyNow => 'Studér';
+
+  @override
+  String get flashSortManual => 'Min rækkefølge (træk)';
+
+  @override
+  String get flashReorderNeedsAll => 'Ryd søgning og filtre for at trække i kortene.';
+
+  @override
+  String get flashDeckActions => 'Muligheder for kortsæt';
+
+  @override
+  String get starterBrowse => 'Færdige kortsæt';
+
+  @override
+  String get starterBrowseHint => 'Tilføj et med ét tryk, og begynd at lære';
+
+  @override
+  String get dashOpenDecks => 'Åbn dine kort';
+
+  @override
+  String get flashGamesTitle => 'Spil';
+
+  @override
+  String get gameMatchTitle => 'Match par';
+
+  @override
+  String get gameDrillTitle => 'Hurtig træning';
+
+  @override
+  String get gameMatchHint => 'Tryk på et ord og derefter på dets betydning.';
+
+  @override
+  String get gameNeedCards => 'Tilføj mindst 4 kort for at spille dette spil.';
+
+  @override
+  String get gamePlayAgain => 'Spil igen';
+
+  @override
+  String get gameTypeTitle => 'Skriv svaret';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Disse kort er svære at skrive (kanji eller kana). Prøv Match par eller Hurtig træning.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Bedste: $percent%';
+  }
+
+  @override
+  String get gameDailyTitle => 'Daglig runde';
+
+  @override
+  String get gameDailyHint => '10 af dine sværeste kort fra hvert sæt.';
+
+  @override
+  String get gameBlitzTitle => 'Tidsudfordring';
+
+  @override
+  String get gameLevelBronze => 'Bronzemedalje';
+
+  @override
+  String get gameLevelSilver => 'Sølvmedalje';
+
+  @override
+  String get gameLevelGold => 'Guldmedalje';
 }

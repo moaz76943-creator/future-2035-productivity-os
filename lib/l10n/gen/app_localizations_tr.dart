@@ -959,8 +959,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get noteTitleHint => 'Başlık';
 
   @override
-  String get noteBodyHint =>
-      'Yazmaya başla…';
+  String get noteBodyHint => 'Yazmaya başla…';
 
   @override
   String get noteFavorite => 'Favori';
@@ -3111,9 +3110,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get cardFieldExplanation => 'Açıklama';
 
   @override
-  String get cardFieldPronunciation => 'Telaffuz';
-
-  @override
   String get cardFieldNotes => 'Ek notlar';
 
   @override
@@ -3850,28 +3846,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get flashListenEmpty => 'Dinlenecek kart yok.';
 
   @override
-  String get flashViewTable => 'Tablo';
-
-  @override
-  String get flashViewCards => 'Kartlar';
-
-  @override
   String get flashSwapSides => 'Sütunları değiştir';
-
-  @override
-  String get flashSort => 'Sırala';
-
-  @override
-  String get flashSortNewest => 'Önce en yeni';
-
-  @override
-  String get flashSortAlpha => 'A\'dan Z\'ye';
-
-  @override
-  String get flashSortDue => 'Önce bekleyenler';
-
-  @override
-  String get flashSortHard => 'Önce en zor';
 
   @override
   String get flashPasteCards => 'Kart yapıştır';
@@ -3887,9 +3862,6 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get flashToday => 'Bugün';
-
-  @override
-  String get flashStudyNow => 'Çalış';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4649,13 +4621,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get flashShareDeck => 'Desteyi bir arkadaşınla paylaş';
 
   @override
-  String get flashSortManual => 'Benim sıram (sürükle)';
-
-  @override
   String get flashReorderHint => 'Bir kartı taşımak için tutamaçtan tutup sürükle.';
-
-  @override
-  String get flashReorderNeedsAll => 'Kartları sürüklemek için aramayı ve filtreleri temizle.';
 
   @override
   String get flashDragHandle => 'Taşımak için sürükle';
@@ -4926,18 +4892,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get flashArrangeDecks => 'Desteleri düzenle';
 
   @override
-  String get flashDeckActions => 'Deste seçenekleri';
-
-  @override
-  String get starterBrowse => 'Hazır desteler';
-
-  @override
-  String get starterBrowseHint => 'Tek dokunuşla ekle ve öğrenmeye başla';
-
-  @override
-  String get dashOpenDecks => 'Kartlarını aç';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'Ses $n';
   }
@@ -4949,11 +4903,6 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Molayı başlat';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Şimdi başlarsan her şeyi saat $time itibarıyla bitirirsin';
-  }
 
   @override
   String get focusCalmPacing => 'Sakin tempo';
@@ -4978,175 +4927,12 @@ class AppLocalizationsTr extends AppLocalizations {
       'Sürükleyici modda: ters çevirmek başlatır, kaldırmak duraklatır';
 
   @override
-  String get guardTitle => 'Dikkat dağıtıcı koruması';
-
-  @override
-  String get guardSubtitle => 'Odaklanırken dikkat dağıtan uygulamaları duraklat';
-
-  @override
-  String get guardSwitch => 'Dikkat dağıtan uygulamaları duraklat';
-
-  @override
-  String get guardSwitchHint => 'Odak oturumlarında ve Zaman Koruması saatlerinde';
-
-  @override
-  String get guardNeedsAccess => 'Erişilebilirlik anahtarı gerekiyor: açmak için dokun';
-
-  @override
-  String get guardDisclosureTitle => 'Koruma nasıl çalışır';
-
-  @override
-  String get guardDisclosureBody =>
-      'Seçtiğin uygulamaları duraklatmak için Deep Focus, hangi uygulamanın açık olduğunu görmek üzere Android\'in erişilebilirlik hizmetini kullanır. “Shorts ve Reels\'i kapat” açıkken ekranda kısa video oynatıcı olup olmadığını da kontrol eder.\n\nHiçbir metni okumaz, gördüğü hiçbir şeyi saklamaz ve hiçbir yere bir şey göndermez: her şey telefonunda kalır. Erişilebilirlik ayarlarından istediğin zaman kapatabilirsin.';
-
-  @override
-  String get guardAgree => 'Kabul et ve ayarları aç';
-
-  @override
-  String get guardModeGentle => 'Nazik';
-
-  @override
-  String get guardModeStrict => 'Katı';
-
-  @override
-  String get guardGentleHint => '5 saniyelik bir nefes molası, sonra sen karar verirsin';
-
-  @override
-  String get guardStrictHint => 'Seçilen uygulamalar odak süresi bitene kadar kapalı kalır';
-
-  @override
-  String get guardApps => 'Duraklatılacak uygulamalar';
-
-  @override
-  String get guardAppsAllowed => 'İzin verilen uygulamalar';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count uygulama',
-      one: '1 uygulama',
-      zero: 'Henüz seçilmedi',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Yalnızca seçilen uygulamalara izin ver';
-
-  @override
-  String get guardAllowlistHint =>
-      'Diğer tüm uygulamalar duraklatılır; aramalar, ayarlar ve klavye her zaman çalışır';
-
-  @override
-  String get guardShorts => 'Shorts ve Reels\'i kapat';
-
-  @override
-  String get guardShortsHint =>
-      'Koruma açık olduğu her an. Garanti yok: bu uygulamalar sık değişir';
-
-  @override
-  String get guardSchedule => 'Zaman Koruması';
-
-  @override
-  String get guardScheduleHint => 'Okul veya iş gibi belirli gün ve saatlerde de koru';
-
-  @override
-  String get guardFrom => 'Başlangıç';
-
-  @override
-  String get guardTo => 'Bitiş';
-
-  @override
-  String get guardSearchApps => 'Uygulama ara';
-
-  @override
-  String get guardNoApps => 'Uygulama bulunamadı';
-
-  @override
-  String get guardPrivacy =>
-      'Yalnızca telefonunda çalışır: koruma hangi uygulamanın açık olduğunu görür, içeriğini asla görmez ve hiçbir şey göndermez.';
-
-  @override
-  String get guardBreathe => 'Nefes al… ve ver';
-
-  @override
-  String get guardQuestion => 'Bu uygulamaya şimdi ihtiyacın var mı?';
-
-  @override
-  String get guardBackToFocus => 'Odağa dön';
-
-  @override
-  String get guardOpenFive => '5 dakikalığına aç';
-
-  @override
-  String get guardStrictBody => 'Bu uygulama odak süren bitene kadar duraklatıldı.';
-
-  @override
-  String get guardShortsClosed => 'Koruma açıkken kısa videolar kapalı';
-
-  @override
-  String get faqGuardQ => 'Odaklanırken dikkat dağıtan uygulamaları nasıl durdururum?';
-
-  @override
-  String get faqGuardA =>
-      'Odak → zamanlayıcı ayarları → Dikkat dağıtıcı koruması\'nı aç. Uygulamaları seç, sonra Nazik (5 saniye nefes ve “Bu uygulamaya şimdi ihtiyacın var mı?” sorusu) ya da Katı (kapalı kalırlar) seçeneğini belirle. Odak oturumlarında ve Zaman Koruması ile belirlediğin gün ve saatlerde çalışır. “Yalnızca seçilen uygulamalara izin ver” diğer her şeyi duraklatır; aramalar, ayarlar ve klavye her zaman çalışır. Android, korumayı Erişilebilirlik ayarlarından açmanı bir kez ister. Yalnızca hangi uygulamanın açık olduğunu görür ve hiçbir şey göndermez.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return '$name defterine taşındı';
   }
 
   @override
   String get notesDragHint => 'Bir notu basılı tutup bir deftere sürükle';
-
-  @override
-  String get guardReviewCards => 'Bunun yerine kart çalış';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Seni $count kart bekliyor',
-      one: 'Seni 1 kart bekliyor',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Acil durum: 10 saniye basılı tut';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Basılı tutmaya devam et… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'Bu hafta';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count duraklama',
-      one: '1 duraklama',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count kez odağa dönüldü',
-      one: '1 kez odağa dönüldü',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Kelimeleri yeniden adlandır';
@@ -5212,4 +4998,94 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Bu dilin kelimeleri hâlâ hazırlanıyor.';
+
+  @override
+  String get flashViewTable => 'Tablo';
+
+  @override
+  String get flashViewCards => 'Kartlar';
+
+  @override
+  String get flashSort => 'Sırala';
+
+  @override
+  String get flashSortNewest => 'Önce en yeni';
+
+  @override
+  String get flashSortAlpha => 'A\'dan Z\'ye';
+
+  @override
+  String get flashSortDue => 'Önce bekleyenler';
+
+  @override
+  String get flashSortHard => 'Önce en zor';
+
+  @override
+  String get flashStudyNow => 'Çalış';
+
+  @override
+  String get flashSortManual => 'Benim sıram (sürükle)';
+
+  @override
+  String get flashReorderNeedsAll => 'Kartları sürüklemek için aramayı ve filtreleri temizle.';
+
+  @override
+  String get flashDeckActions => 'Deste seçenekleri';
+
+  @override
+  String get starterBrowse => 'Hazır desteler';
+
+  @override
+  String get starterBrowseHint => 'Tek dokunuşla ekle ve öğrenmeye başla';
+
+  @override
+  String get dashOpenDecks => 'Kartlarını aç';
+
+  @override
+  String get flashGamesTitle => 'Oyunlar';
+
+  @override
+  String get gameMatchTitle => 'Çiftleri eşleştir';
+
+  @override
+  String get gameDrillTitle => 'Hızlı alıştırma';
+
+  @override
+  String get gameMatchHint => 'Bir kelimeye, sonra anlamına dokunun.';
+
+  @override
+  String get gameNeedCards => 'Bu oyunu oynamak için en az 4 kart ekleyin.';
+
+  @override
+  String get gamePlayAgain => 'Tekrar oyna';
+
+  @override
+  String get gameTypeTitle => 'Cevabı yaz';
+
+  @override
+  String get gameTypeUnsupported =>
+      'Bu kartları yazmak zor (kanji veya kana). Çiftleri eşleştir veya Hızlı alıştırma\'yı deneyin.';
+
+  @override
+  String gameBest(int percent) {
+    return 'En iyi: %$percent';
+  }
+
+  @override
+  String get gameDailyTitle => 'Günlük tur';
+
+  @override
+  String get gameDailyHint => 'Her desteden en zor 10 kartınız.';
+
+  @override
+  String get gameBlitzTitle => 'Süreli meydan okuma';
+
+  @override
+  String get gameLevelBronze => 'Bronz';
+
+  @override
+  String get gameLevelSilver => 'Gümüş';
+
+  @override
+  String get gameLevelGold => 'Altın';
 }

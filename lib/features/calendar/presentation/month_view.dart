@@ -9,7 +9,7 @@ import '../../../core/time/hijri.dart';
 import '../application/calendar_layout.dart';
 import '../data/events_repository.dart';
 import 'event_style.dart';
-import '../../../core/theme/deep_focus_visuals.dart';
+import 'widgets/calendar_glass.dart';
 
 /// Monday-first month grid with event dots and task-due markers.
 class MonthGrid extends StatelessWidget {
@@ -53,26 +53,37 @@ class MonthGrid extends StatelessWidget {
       tasksByDay[k] = (tasksByDay[k] ?? 0) + 1;
     }
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: Space.sm),
+      padding: EdgeInsets.zero,
       child: Column(
         children: [
           ExcludeSemantics(
-            child: Row(
-              children: [
-                for (final d in days.take(7))
-                  Expanded(
-                    child: Padding(
-                      padding: const EdgeInsets.symmetric(vertical: Space.xs),
-                      child: Text(
-                        fmt.weekdayShort(d),
-                        textAlign: TextAlign.center,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: context.text.labelSmall?.copyWith(color: context.lux.ink3),
+            child: Container(
+              margin: const EdgeInsets.only(bottom: Space.xxs),
+              decoration: BoxDecoration(
+                color: CalendarColors.aquaStrip.withValues(alpha: 0.9),
+                borderRadius: BorderRadius.circular(Radii.md),
+              ),
+              child: Row(
+                children: [
+                  for (final d in days.take(7))
+                    Expanded(
+                      child: Padding(
+                        padding: const EdgeInsets.symmetric(vertical: Space.xs),
+                        child: Text(
+                          fmt.weekdayShort(d),
+                          textAlign: TextAlign.center,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: context.text.labelMedium?.copyWith(
+                            color: CalendarColors.ink,
+                            fontWeight: FontWeight.w700,
+                            letterSpacing: 0,
+                          ),
+                        ),
                       ),
                     ),
-                  ),
-              ],
+                ],
+              ),
             ),
           ),
           for (var w = 0; w < days.length ~/ 7; w++)
@@ -139,6 +150,13 @@ class _DayCell extends StatelessWidget {
         ? lux.ink
         : lux.ink3;
     final shownDots = events.take(3).toList();
+    final number = Text(
+      hijriDay != null ? '$hijriDay' : fmt.dayOfMonth(day),
+      style: context.text.bodyMedium?.copyWith(
+        color: numberColor,
+        fontWeight: today || selected ? FontWeight.w800 : FontWeight.w500,
+      ),
+    );
     return Semantics(
       button: true,
       selected: selected,
@@ -158,30 +176,20 @@ class _DayCell extends StatelessWidget {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Container(
-                    constraints: const BoxConstraints(minWidth: 32, minHeight: 32),
-                    padding: const EdgeInsets.symmetric(horizontal: 4),
-                    alignment: Alignment.center,
-                    decoration: selected
-                        ? DeepFocusVisuals.glowBorder(
-                            circle: true,
-                            fill: DeepFocusVisuals.tealPrimary,
-                            strength: 0.8,
-                          )
-                        : BoxDecoration(
+                  selected
+                      ? GlossyTeal(circle: true, width: 36, height: 36, child: number)
+                      : Container(
+                          constraints: const BoxConstraints(minWidth: 32, minHeight: 32),
+                          padding: const EdgeInsets.symmetric(horizontal: 4),
+                          alignment: Alignment.center,
+                          decoration: BoxDecoration(
                             shape: BoxShape.circle,
                             border: today
-                                ? Border.all(color: DeepFocusVisuals.tealPrimary, width: 1.5)
+                                ? Border.all(color: CalendarColors.tealDeep, width: 1.5)
                                 : null,
                           ),
-                    child: Text(
-                      hijriDay != null ? '$hijriDay' : fmt.dayOfMonth(day),
-                      style: context.text.bodyMedium?.copyWith(
-                        color: numberColor,
-                        fontWeight: today || selected ? FontWeight.w700 : FontWeight.w500,
-                      ),
-                    ),
-                  ),
+                          child: number,
+                        ),
                   const SizedBox(height: 4),
                   Wrap(
                     alignment: WrapAlignment.center,

@@ -7,6 +7,7 @@ import '../../../../core/design_system/components/states.dart';
 import '../../../../core/design_system/tokens.dart';
 import '../../../../core/speech/tts_service.dart';
 import '../../domain/world_languages.dart';
+import '../../../../core/design_system/components/app_sheet.dart';
 
 /// Language tags the phone can speak now (from the speech engine).
 final phoneLanguagesProvider = FutureProvider.autoDispose<List<String>>(
@@ -59,11 +60,9 @@ Future<String?> pickLanguage(
   BuildContext context, {
   required String current,
   required String appLanguage,
-}) => showModalBottomSheet<String>(
-  useRootNavigator: true,
+}) => showAppSheet<String>(
   context: context,
   isScrollControlled: true,
-  useSafeArea: true,
   showDragHandle: true,
   builder: (_) => _LanguageSheet(current: current, appLanguage: appLanguage),
 );

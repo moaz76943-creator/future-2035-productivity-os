@@ -25,7 +25,8 @@ class _HabitBody extends ConsumerWidget {
       children: [
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: Space.page),
-          child: LuxCard(
+          child: LuminousGlassCard(
+            accentColor: ModuleHue.habits.a,
             accent: color,
             child: Row(
               children: [
@@ -122,7 +123,8 @@ class _HabitBody extends ConsumerWidget {
         SectionHeader(title: l10n.habitLast90),
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: Space.page),
-          child: LuxCard(
+          child: LuminousGlassCard(
+            accentColor: ModuleHue.habits.a,
             child: _Heatmap(
               levels: HabitStats.heatmap(habit: habit, counts: counts, pauses: pauses, now: now),
               semanticsLabel: c90 == null
@@ -207,7 +209,8 @@ class _MonthCalendarState extends ConsumerState<_MonthCalendar> {
     final atCurrent = _month.year == widget.today.year && _month.month == widget.today.month;
     final earliest = Days.addDays(widget.today, -(habitHistoryDays - 1));
     final atEarliest = !DateTime(_month.year, _month.month).isAfter(earliest);
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.habits.a,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [

@@ -10,11 +10,12 @@ import '../../../shared/widgets/pickers.dart';
 import '../application/projects_providers.dart';
 import '../data/projects_repository.dart';
 import 'project_visuals.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 /// Create (existing == null) or edit a project. Returns the project id.
 Future<String?> showProjectEditor(BuildContext context, {ProjectRow? existing}) =>
-    showModalBottomSheet<String>(
-      useRootNavigator: true,
+    showAppSheet<String>(
       context: context,
       isScrollControlled: true,
       showDragHandle: true,
@@ -143,7 +144,8 @@ class _ProjectEditorState extends ConsumerState<_ProjectEditor> {
               runSpacing: Space.xs,
               children: [
                 for (final e in projectIcons.entries)
-                  ChoiceChip(
+                  LuminousChoiceChip(
+                    accentColor: ModuleHue.projects.a,
                     // Icon-only chips need a name for TalkBack.
                     tooltip: l10n.projectIconName(e.key),
                     label: Icon(

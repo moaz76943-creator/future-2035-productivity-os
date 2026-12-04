@@ -25,7 +25,8 @@ class _ProgressHero extends ConsumerWidget {
     final pct = (progress.ratio * 100).round();
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: Space.page),
-      child: LuxCard(
+      child: LuminousGlassCard(
+        accentColor: ModuleHue.goals.a,
         padding: const EdgeInsets.all(Space.lg),
         child: Column(
           children: [
@@ -169,7 +170,8 @@ class _LinkedTasksSection extends ConsumerWidget {
             }
             return Padding(
               padding: const EdgeInsets.symmetric(horizontal: Space.page),
-              child: LuxCard(
+              child: LuminousGlassCard(
+                accentColor: ModuleHue.goals.a,
                 padding: EdgeInsets.zero,
                 child: Column(
                   children: [
@@ -254,7 +256,8 @@ class _HistorySection extends ConsumerWidget {
             }
             return Padding(
               padding: const EdgeInsets.symmetric(horizontal: Space.page),
-              child: LuxCard(
+              child: LuminousGlassCard(
+                accentColor: ModuleHue.goals.a,
                 padding: EdgeInsets.zero,
                 child: Column(
                   children: [

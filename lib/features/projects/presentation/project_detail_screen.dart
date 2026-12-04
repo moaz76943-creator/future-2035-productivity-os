@@ -9,7 +9,6 @@ import '../../../core/database/app_database.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/indicators.dart';
 import '../../../core/design_system/components/states.dart';
-import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../shared/widgets/dialogs.dart';
@@ -23,6 +22,7 @@ import 'milestones_section.dart';
 import 'project_editor_sheet.dart';
 import 'project_visuals.dart';
 import 'projects_screen.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
 
 final _projectFocusProvider = StreamProvider.autoDispose.family<int, String>(
   (ref, id) => ref.watch(projectsRepositoryProvider).watchFocusSeconds(id),
@@ -258,7 +258,8 @@ class _Detail extends ConsumerWidget {
           for (final n in notes)
             Padding(
               padding: const EdgeInsets.only(bottom: Space.xs),
-              child: LuxCard(
+              child: LuminousGlassCard(
+                accentColor: ModuleHue.projects.a,
                 padding: const EdgeInsets.all(Space.sm),
                 onTap: () => context.push(Routes.note(n.id)),
                 child: Row(

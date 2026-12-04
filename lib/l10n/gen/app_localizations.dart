@@ -1912,7 +1912,7 @@ abstract class AppLocalizations {
   /// Field hint
   ///
   /// In en, this message translates to:
-  /// **'Start writing… Use # for tags and [[Title]] to link notes.'**
+  /// **'Start writing…'**
   String get noteBodyHint;
 
   /// Action
@@ -5302,12 +5302,6 @@ abstract class AppLocalizations {
   /// Optional flashcard field (card editor and review back side)
   ///
   /// In en, this message translates to:
-  /// **'Pronunciation'**
-  String get cardFieldPronunciation;
-
-  /// Optional flashcard field (card editor and review back side)
-  ///
-  /// In en, this message translates to:
   /// **'Additional notes'**
   String get cardFieldNotes;
 
@@ -6607,53 +6601,11 @@ abstract class AppLocalizations {
   /// **'No cards to listen to.'**
   String get flashListenEmpty;
 
-  /// View option: cards as a two-column table
-  ///
-  /// In en, this message translates to:
-  /// **'Table'**
-  String get flashViewTable;
-
-  /// View option: cards as tiles
-  ///
-  /// In en, this message translates to:
-  /// **'Cards'**
-  String get flashViewCards;
-
   /// Button: swap the two columns (which side comes first)
   ///
   /// In en, this message translates to:
   /// **'Swap columns'**
   String get flashSwapSides;
-
-  /// Menu: order of the card list
-  ///
-  /// In en, this message translates to:
-  /// **'Sort'**
-  String get flashSort;
-
-  /// Sort option
-  ///
-  /// In en, this message translates to:
-  /// **'Newest first'**
-  String get flashSortNewest;
-
-  /// Sort option: alphabetical
-  ///
-  /// In en, this message translates to:
-  /// **'A to Z'**
-  String get flashSortAlpha;
-
-  /// Sort option
-  ///
-  /// In en, this message translates to:
-  /// **'Due first'**
-  String get flashSortDue;
-
-  /// Sort option
-  ///
-  /// In en, this message translates to:
-  /// **'Hardest first'**
-  String get flashSortHard;
 
   /// Menu: create cards from text in the clipboard
   ///
@@ -6684,12 +6636,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Today'**
   String get flashToday;
-
-  /// Button on a deck: start studying it
-  ///
-  /// In en, this message translates to:
-  /// **'Study'**
-  String get flashStudyNow;
 
   /// Cards answered today
   ///
@@ -7951,23 +7897,11 @@ abstract class AppLocalizations {
   /// **'Share deck with a friend'**
   String get flashShareDeck;
 
-  /// Sort option: my own order (drag)
-  ///
-  /// In en, this message translates to:
-  /// **'My order (drag)'**
-  String get flashSortManual;
-
   /// Hint above the draggable card list
   ///
   /// In en, this message translates to:
   /// **'Hold the handle and drag a card to move it.'**
   String get flashReorderHint;
-
-  /// Shown when my-order sort is on but a filter/search hides cards
-  ///
-  /// In en, this message translates to:
-  /// **'Clear the search and filters to drag cards.'**
-  String get flashReorderNeedsAll;
 
   /// Tooltip of the drag handle
   ///
@@ -8431,30 +8365,6 @@ abstract class AppLocalizations {
   /// **'Arrange decks'**
   String get flashArrangeDecks;
 
-  /// Tooltip: actions for one deck in the list
-  ///
-  /// In en, this message translates to:
-  /// **'Deck options'**
-  String get flashDeckActions;
-
-  /// Decks list: card inviting to add a ready-made deck
-  ///
-  /// In en, this message translates to:
-  /// **'Ready-made decks'**
-  String get starterBrowse;
-
-  /// Decks list: subtitle of the ready-made decks card
-  ///
-  /// In en, this message translates to:
-  /// **'Add one in a tap and start learning'**
-  String get starterBrowseHint;
-
-  /// Home review card when nothing is due: invites to open the decks
-  ///
-  /// In en, this message translates to:
-  /// **'Open your cards'**
-  String get dashOpenDecks;
-
   /// Name shown for a phone voice instead of its technical id, e.g. Voice 2
   ///
   /// In en, this message translates to:
@@ -8472,12 +8382,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Start break'**
   String get focusFlowBreakStart;
-
-  /// Tasks today: when all of today's open tasks would be finished if started now
-  ///
-  /// In en, this message translates to:
-  /// **'Start now and you finish everything by {time}'**
-  String tasksFinishAt(String time);
 
   /// Switch: calm pacing, hide seconds
   ///
@@ -8521,210 +8425,6 @@ abstract class AppLocalizations {
   /// **'In immersive mode: face down starts, picking it up pauses'**
   String get focusFlipToFocusHint;
 
-  /// Distraction guard title
-  ///
-  /// In en, this message translates to:
-  /// **'Distraction guard'**
-  String get guardTitle;
-
-  /// Entry subtitle
-  ///
-  /// In en, this message translates to:
-  /// **'Pause distracting apps while you focus'**
-  String get guardSubtitle;
-
-  /// Main switch
-  ///
-  /// In en, this message translates to:
-  /// **'Pause distracting apps'**
-  String get guardSwitch;
-
-  /// Main switch hint
-  ///
-  /// In en, this message translates to:
-  /// **'During focus sessions and your Time Guard hours'**
-  String get guardSwitchHint;
-
-  /// Service not on yet
-  ///
-  /// In en, this message translates to:
-  /// **'Needs the accessibility switch: tap to turn it on'**
-  String get guardNeedsAccess;
-
-  /// Disclosure dialog title
-  ///
-  /// In en, this message translates to:
-  /// **'How the guard works'**
-  String get guardDisclosureTitle;
-
-  /// Prominent disclosure before opening accessibility settings
-  ///
-  /// In en, this message translates to:
-  /// **'To pause the apps you choose, Deep Focus uses Android\'s accessibility service to see which app is open. With \"Close Shorts and Reels\" on, it also checks whether a short-video player is on screen.\n\nIt reads no text, stores nothing it sees and sends nothing anywhere: everything stays on your phone. You can turn it off at any time in Accessibility settings.'**
-  String get guardDisclosureBody;
-
-  /// Disclosure accept button
-  ///
-  /// In en, this message translates to:
-  /// **'Agree and open settings'**
-  String get guardAgree;
-
-  /// Mode: gentle
-  ///
-  /// In en, this message translates to:
-  /// **'Gentle'**
-  String get guardModeGentle;
-
-  /// Mode: strict
-  ///
-  /// In en, this message translates to:
-  /// **'Strict'**
-  String get guardModeStrict;
-
-  /// Gentle mode hint
-  ///
-  /// In en, this message translates to:
-  /// **'A 5-second breathing pause, then you choose'**
-  String get guardGentleHint;
-
-  /// Strict mode hint
-  ///
-  /// In en, this message translates to:
-  /// **'Chosen apps stay closed until focus time ends'**
-  String get guardStrictHint;
-
-  /// Apps list tile
-  ///
-  /// In en, this message translates to:
-  /// **'Apps to pause'**
-  String get guardApps;
-
-  /// Apps list tile in allowlist mode
-  ///
-  /// In en, this message translates to:
-  /// **'Allowed apps'**
-  String get guardAppsAllowed;
-
-  /// Number of apps chosen
-  ///
-  /// In en, this message translates to:
-  /// **'{count, plural, =0{None chosen yet} =1{1 app} other{{count} apps}}'**
-  String guardAppsCount(int count);
-
-  /// Allowlist switch
-  ///
-  /// In en, this message translates to:
-  /// **'Allow only chosen apps'**
-  String get guardAllowlist;
-
-  /// Allowlist hint
-  ///
-  /// In en, this message translates to:
-  /// **'Every other app is paused; calls, settings and the keyboard always work'**
-  String get guardAllowlistHint;
-
-  /// Shorts switch
-  ///
-  /// In en, this message translates to:
-  /// **'Close Shorts and Reels'**
-  String get guardShorts;
-
-  /// Shorts hint
-  ///
-  /// In en, this message translates to:
-  /// **'Any time the guard is on. Best effort: these apps change often'**
-  String get guardShortsHint;
-
-  /// Time Guard switch
-  ///
-  /// In en, this message translates to:
-  /// **'Time Guard'**
-  String get guardSchedule;
-
-  /// Time Guard hint
-  ///
-  /// In en, this message translates to:
-  /// **'Also guard on set days and hours, like school or work'**
-  String get guardScheduleHint;
-
-  /// Schedule start
-  ///
-  /// In en, this message translates to:
-  /// **'From'**
-  String get guardFrom;
-
-  /// Schedule end
-  ///
-  /// In en, this message translates to:
-  /// **'To'**
-  String get guardTo;
-
-  /// Search apps field
-  ///
-  /// In en, this message translates to:
-  /// **'Search apps'**
-  String get guardSearchApps;
-
-  /// No apps found
-  ///
-  /// In en, this message translates to:
-  /// **'No apps found'**
-  String get guardNoApps;
-
-  /// Privacy footnote
-  ///
-  /// In en, this message translates to:
-  /// **'Works on your phone only: the guard sees which app is open, never what is in it, and sends nothing.'**
-  String get guardPrivacy;
-
-  /// Pause screen title
-  ///
-  /// In en, this message translates to:
-  /// **'Breathe in… and out'**
-  String get guardBreathe;
-
-  /// Pause screen question
-  ///
-  /// In en, this message translates to:
-  /// **'Do you need this app now?'**
-  String get guardQuestion;
-
-  /// Pause screen: return
-  ///
-  /// In en, this message translates to:
-  /// **'Back to focus'**
-  String get guardBackToFocus;
-
-  /// Pause screen: open anyway
-  ///
-  /// In en, this message translates to:
-  /// **'Open for 5 minutes'**
-  String get guardOpenFive;
-
-  /// Strict pause body
-  ///
-  /// In en, this message translates to:
-  /// **'This app is paused until your focus time ends.'**
-  String get guardStrictBody;
-
-  /// Toast after closing a short video
-  ///
-  /// In en, this message translates to:
-  /// **'Short videos are closed while the guard is on'**
-  String get guardShortsClosed;
-
-  /// FAQ question: distraction guard
-  ///
-  /// In en, this message translates to:
-  /// **'How do I stop distracting apps while I focus?'**
-  String get faqGuardQ;
-
-  /// FAQ answer: distraction guard
-  ///
-  /// In en, this message translates to:
-  /// **'Open Focus → the timer settings → Distraction guard. Choose the apps, then Gentle (a 5-second breath and the question \"Do you need this app now?\") or Strict (they stay closed). It works during focus sessions and, with Time Guard, on the days and hours you set. \"Allow only chosen apps\" pauses everything else; calls, settings and the keyboard always work. Android asks you once to turn the guard on in Accessibility settings. It only sees which app is open and sends nothing.'**
-  String get faqGuardA;
-
   /// Snack after dragging a note onto a notebook
   ///
   /// In en, this message translates to:
@@ -8736,48 +8436,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Hold a note and drag it onto a notebook'**
   String get notesDragHint;
-
-  /// Pause screen: review flashcards instead
-  ///
-  /// In en, this message translates to:
-  /// **'Review cards instead'**
-  String get guardReviewCards;
-
-  /// Pause screen: cards due
-  ///
-  /// In en, this message translates to:
-  /// **'{count, plural, =1{1 card is waiting for you} other{{count} cards are waiting for you}}'**
-  String guardDueNudge(int count);
-
-  /// Strict pause: emergency unlock button
-  ///
-  /// In en, this message translates to:
-  /// **'Emergency: hold 10 seconds'**
-  String get guardEmergencyHold;
-
-  /// Strict pause: countdown while holding; keep {n} literally
-  ///
-  /// In en, this message translates to:
-  /// **'Keep holding… {n}'**
-  String guardEmergencyHolding(Object n);
-
-  /// Guard stats card title
-  ///
-  /// In en, this message translates to:
-  /// **'This week'**
-  String get guardWeekTitle;
-
-  /// Stat: times the guard paused an app
-  ///
-  /// In en, this message translates to:
-  /// **'{count, plural, =1{1 pause} other{{count} pauses}}'**
-  String guardWeekPaused(int count);
-
-  /// Stat: times the user went back to focus
-  ///
-  /// In en, this message translates to:
-  /// **'{count, plural, =1{back to focus once} other{back to focus {count} times}}'**
-  String guardWeekReturned(int count);
 
   /// Screen: rename any app text
   ///
@@ -8898,6 +8556,180 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Words for this language are still being prepared.'**
   String get wordPacksEmpty;
+
+  /// View option: cards as a two-column table
+  ///
+  /// In en, this message translates to:
+  /// **'Table'**
+  String get flashViewTable;
+
+  /// View option: cards as tiles
+  ///
+  /// In en, this message translates to:
+  /// **'Cards'**
+  String get flashViewCards;
+
+  /// Menu: order of the card list
+  ///
+  /// In en, this message translates to:
+  /// **'Sort'**
+  String get flashSort;
+
+  /// Sort option
+  ///
+  /// In en, this message translates to:
+  /// **'Newest first'**
+  String get flashSortNewest;
+
+  /// Sort option: alphabetical
+  ///
+  /// In en, this message translates to:
+  /// **'A to Z'**
+  String get flashSortAlpha;
+
+  /// Sort option
+  ///
+  /// In en, this message translates to:
+  /// **'Due first'**
+  String get flashSortDue;
+
+  /// Sort option
+  ///
+  /// In en, this message translates to:
+  /// **'Hardest first'**
+  String get flashSortHard;
+
+  /// Button on a deck: start studying it
+  ///
+  /// In en, this message translates to:
+  /// **'Study'**
+  String get flashStudyNow;
+
+  /// Sort option: my own order (drag)
+  ///
+  /// In en, this message translates to:
+  /// **'My order (drag)'**
+  String get flashSortManual;
+
+  /// Shown when my-order sort is on but a filter/search hides cards
+  ///
+  /// In en, this message translates to:
+  /// **'Clear the search and filters to drag cards.'**
+  String get flashReorderNeedsAll;
+
+  /// Tooltip: actions for one deck in the list
+  ///
+  /// In en, this message translates to:
+  /// **'Deck options'**
+  String get flashDeckActions;
+
+  /// Decks list: card inviting to add a ready-made deck
+  ///
+  /// In en, this message translates to:
+  /// **'Ready-made decks'**
+  String get starterBrowse;
+
+  /// Decks list: subtitle of the ready-made decks card
+  ///
+  /// In en, this message translates to:
+  /// **'Add one in a tap and start learning'**
+  String get starterBrowseHint;
+
+  /// Home review card when nothing is due: invites to open the decks
+  ///
+  /// In en, this message translates to:
+  /// **'Open your cards'**
+  String get dashOpenDecks;
+
+  /// Deck side panel section: games
+  ///
+  /// In en, this message translates to:
+  /// **'Games'**
+  String get flashGamesTitle;
+
+  /// Game name: match each word with its meaning
+  ///
+  /// In en, this message translates to:
+  /// **'Match pairs'**
+  String get gameMatchTitle;
+
+  /// Game name: fast multiple-choice drill
+  ///
+  /// In en, this message translates to:
+  /// **'Quick drill'**
+  String get gameDrillTitle;
+
+  /// Match game instruction
+  ///
+  /// In en, this message translates to:
+  /// **'Tap a word, then its meaning.'**
+  String get gameMatchHint;
+
+  /// Game needs more cards
+  ///
+  /// In en, this message translates to:
+  /// **'Add at least 4 cards to play this game.'**
+  String get gameNeedCards;
+
+  /// Game summary: play again button
+  ///
+  /// In en, this message translates to:
+  /// **'Play again'**
+  String get gamePlayAgain;
+
+  /// Game name: type the meaning
+  ///
+  /// In en, this message translates to:
+  /// **'Type the answer'**
+  String get gameTypeTitle;
+
+  /// Typing game: these cards cannot be typed on an ordinary keyboard
+  ///
+  /// In en, this message translates to:
+  /// **'These cards are hard to type (kanji or kana). Try Match pairs or Quick drill.'**
+  String get gameTypeUnsupported;
+
+  /// Best score of a game in percent
+  ///
+  /// In en, this message translates to:
+  /// **'Best: {percent}%'**
+  String gameBest(int percent);
+
+  /// Daily round: hardest cards of every deck
+  ///
+  /// In en, this message translates to:
+  /// **'Daily round'**
+  String get gameDailyTitle;
+
+  /// Daily round card subtitle
+  ///
+  /// In en, this message translates to:
+  /// **'10 of your hardest cards from every deck.'**
+  String get gameDailyHint;
+
+  /// Game name: timed challenge
+  ///
+  /// In en, this message translates to:
+  /// **'Timed challenge'**
+  String get gameBlitzTitle;
+
+  /// Game level name
+  ///
+  /// In en, this message translates to:
+  /// **'Bronze'**
+  String get gameLevelBronze;
+
+  /// Game level name
+  ///
+  /// In en, this message translates to:
+  /// **'Silver'**
+  String get gameLevelSilver;
+
+  /// Game level name
+  ///
+  /// In en, this message translates to:
+  /// **'Gold'**
+  String get gameLevelGold;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

@@ -5,14 +5,19 @@ import 'package:material_ui/material_ui.dart' show AppLifecycleListener;
 
 import '../../../app/localization/app_format.dart';
 import '../../../core/providers/core_providers.dart';
+import '../../../l10n/gen/app_localizations.dart';
 import '../../calendar/application/calendar_providers.dart';
 import '../../calendar/data/events_repository.dart';
+import '../../flashcards/application/flashcards_providers.dart';
+import '../../flashcards/data/flashcards_repository.dart';
+import '../../flashcards/domain/card_game.dart';
 import '../../focus/application/focus_controller.dart';
 import '../../habits/application/habits_providers.dart';
 import '../../prayer/application/prayer_providers.dart';
 import '../../prayer/presentation/prayer_labels.dart';
 import '../../settings/application/settings_providers.dart';
 import '../../settings/data/settings_repository.dart';
+import '../../tasks/application/tasks_providers.dart';
 import '../data/notification_service.dart';
 import '../domain/notification_plan.dart';
 import 'notification_providers.dart';
@@ -137,6 +142,39 @@ class ReminderSync {
     await _running;
   }
 
+  /// Whether the daily round has enough playable cards (never throws).
+  Future<bool> _dailyRoundReady() async {
+    try {
+      final cards = await _ref.read(flashcardsRepositoryProvider).activeCardsAllDecks();
+      return GameRules.distinct(GameRules.playable(cards)).length >= GameRules.minCards;
+    } on Object {
+      return false;
+    }
+  }
+
+  /// Numbers for the morning summary at its next moment (never throws).
+  Future<MorningBriefInput?> _morningBrief(
+    AppSettings settings,
+    DateTime now,
+    AppLocalizations l10n,
+  ) async {
+    if (!settings.morningBriefOn) return null;
+    final at = NotificationPlanner.morningBriefAt(now, settings);
+    try {
+      final tasks = await _ref.read(tasksRepositoryProvider).watchForDay(at).first;
+      final cards = await _ref.read(flashcardsRepositoryProvider).countDueAt(at);
+      final next = upcomingPrayers(settings.prayer, at, days: 2).firstOrNull;
+      return MorningBriefInput(
+        tasks: tasks.where((t) => !t.done).length,
+        cards: cards,
+        prayerName: next == null ? null : prayerName(l10n, next.$1),
+        prayerAt: next?.$2,
+      );
+    } on Object {
+      return null;
+    }
+  }
+
   Future<void> reconcile() async {
     if (_disposed) return;
     if (_tasks == null || _events == null || _habits == null || !_reviewLoaded) return;
@@ -151,12 +189,15 @@ class ReminderSync {
     }
     final fmt = AppFormat(language, l10n);
     final now = _ref.read(clockProvider).now();
+    final roundReady = settings.dailyRoundReminderOn && await _dailyRoundReady();
     final desired = NotificationPlanner.plan(
       inputs: ReminderInputs(
         tasks: _tasks!,
         events: _events!,
         habits: _habits!,
         earliestReviewDue: _reviewDue,
+        dailyRoundReady: roundReady,
+        morningBrief: await _morningBrief(settings, now, l10n),
         prayers: settings.prayer.reminders
             ? [
                 for (final (p, at) in upcomingPrayers(settings.prayer, now))

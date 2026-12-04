@@ -76,7 +76,8 @@ class _NotesScreenState extends ConsumerState<NotesScreen> {
                 NotesView.favorites,
                 NotesView.archived,
               ])
-                ChoiceChip(
+                LuminousChoiceChip(
+                  accentColor: ModuleHue.notes.a,
                   label: Text(_viewLabel(context, v)),
                   avatar: Icon(_viewIcon(v), size: 18),
                   selected: _view == v,
@@ -89,7 +90,8 @@ class _NotesScreenState extends ConsumerState<NotesScreen> {
         SliverToBoxAdapter(
           child: _ChipRow(
             children: [
-              ChoiceChip(
+              LuminousChoiceChip(
+                accentColor: ModuleHue.notes.a,
                 label: Text(l10n.notesAllNotebooks),
                 selected: _notebookId == null,
                 selectedColor: hue.a.withValues(alpha: 0.18),
@@ -100,7 +102,8 @@ class _NotesScreenState extends ConsumerState<NotesScreen> {
                   notebook: nb,
                   child: GestureDetector(
                     onLongPress: () => _deleteNotebook(nb),
-                    child: ChoiceChip(
+                    child: LuminousChoiceChip(
+                      accentColor: ModuleHue.notes.a,
                       avatar: GlowDot(color: Color(nb.color)),
                       label: Text(nb.name),
                       selected: _notebookId == nb.id,
@@ -125,10 +128,9 @@ class _NotesScreenState extends ConsumerState<NotesScreen> {
             child: _ChipRow(
               children: [
                 for (final t in tags)
-                  FilterChip(
+                  LuminousChoiceChip(
                     label: Text(l10n.notesTagFilter(t)),
                     selected: _tag == t,
-                    selectedColor: Palette.emerald.withValues(alpha: 0.16),
                     onSelected: (s) => setState(() => _tag = s ? t : null),
                   ),
               ],

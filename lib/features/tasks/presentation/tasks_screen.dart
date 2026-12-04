@@ -1,8 +1,8 @@
 import 'dart:async';
 
 import 'package:collection/collection.dart';
-import 'package:drift/drift.dart' show Value;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:drift/drift.dart' show Value;
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -24,6 +24,8 @@ import '../data/tasks_repository.dart';
 import 'tasks_transfer_sheet.dart';
 import 'widgets/task_tile.dart';
 import 'widgets/task_visuals.dart';
+import '../../../core/design_system/components/luminous_glass_card.dart';
+import '../../../core/design_system/components/app_sheet.dart';
 
 part 'tasks_screen/tab_controller.dart';
 part 'tasks_screen/filter_sheet.dart';
@@ -89,8 +91,7 @@ class TasksScreen extends ConsumerWidget {
           isSelected: active,
           icon: const Icon(Icons.tune_rounded),
           selectedIcon: const Icon(Icons.tune_rounded),
-          onPressed: () => showModalBottomSheet<void>(
-            useRootNavigator: true,
+          onPressed: () => showAppSheet<void>(
             context: context,
             isScrollControlled: true,
             showDragHandle: true,

@@ -3111,9 +3111,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get cardFieldExplanation => 'Explanation';
 
   @override
-  String get cardFieldPronunciation => 'Pronunciation';
-
-  @override
   String get cardFieldNotes => 'Additional notes';
 
   @override
@@ -3847,28 +3844,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get flashListenEmpty => 'No cards to listen to.';
 
   @override
-  String get flashViewTable => 'Table';
-
-  @override
-  String get flashViewCards => 'Cards';
-
-  @override
   String get flashSwapSides => 'Swap columns';
-
-  @override
-  String get flashSort => 'Sort';
-
-  @override
-  String get flashSortNewest => 'Newest first';
-
-  @override
-  String get flashSortAlpha => 'A to Z';
-
-  @override
-  String get flashSortDue => 'Due first';
-
-  @override
-  String get flashSortHard => 'Hardest first';
 
   @override
   String get flashPasteCards => 'Paste cards';
@@ -3884,9 +3860,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get flashToday => 'Today';
-
-  @override
-  String get flashStudyNow => 'Study';
 
   @override
   String flashTodayAnswered(int count) {
@@ -4645,13 +4618,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get flashShareDeck => 'Share deck with a friend';
 
   @override
-  String get flashSortManual => 'My order (drag)';
-
-  @override
   String get flashReorderHint => 'Hold the handle and drag a card to move it.';
-
-  @override
-  String get flashReorderNeedsAll => 'Clear the search and filters to drag cards.';
 
   @override
   String get flashDragHandle => 'Drag to move';
@@ -4922,18 +4889,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get flashArrangeDecks => 'Arrange decks';
 
   @override
-  String get flashDeckActions => 'Deck options';
-
-  @override
-  String get starterBrowse => 'Ready-made decks';
-
-  @override
-  String get starterBrowseHint => 'Add one in a tap and start learning';
-
-  @override
-  String get dashOpenDecks => 'Open your cards';
-
-  @override
   String speechVoiceNumber(String n) {
     return 'Voice $n';
   }
@@ -4945,11 +4900,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get focusFlowBreakStart => 'Start break';
-
-  @override
-  String tasksFinishAt(String time) {
-    return 'Start now and you finish everything by $time';
-  }
 
   @override
   String get focusCalmPacing => 'Calm pacing';
@@ -4973,174 +4923,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get focusFlipToFocusHint => 'In immersive mode: face down starts, picking it up pauses';
 
   @override
-  String get guardTitle => 'Distraction guard';
-
-  @override
-  String get guardSubtitle => 'Pause distracting apps while you focus';
-
-  @override
-  String get guardSwitch => 'Pause distracting apps';
-
-  @override
-  String get guardSwitchHint => 'During focus sessions and your Time Guard hours';
-
-  @override
-  String get guardNeedsAccess => 'Needs the accessibility switch: tap to turn it on';
-
-  @override
-  String get guardDisclosureTitle => 'How the guard works';
-
-  @override
-  String get guardDisclosureBody =>
-      'To pause the apps you choose, Deep Focus uses Android\'s accessibility service to see which app is open. With \"Close Shorts and Reels\" on, it also checks whether a short-video player is on screen.\n\nIt reads no text, stores nothing it sees and sends nothing anywhere: everything stays on your phone. You can turn it off at any time in Accessibility settings.';
-
-  @override
-  String get guardAgree => 'Agree and open settings';
-
-  @override
-  String get guardModeGentle => 'Gentle';
-
-  @override
-  String get guardModeStrict => 'Strict';
-
-  @override
-  String get guardGentleHint => 'A 5-second breathing pause, then you choose';
-
-  @override
-  String get guardStrictHint => 'Chosen apps stay closed until focus time ends';
-
-  @override
-  String get guardApps => 'Apps to pause';
-
-  @override
-  String get guardAppsAllowed => 'Allowed apps';
-
-  @override
-  String guardAppsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count apps',
-      one: '1 app',
-      zero: 'None chosen yet',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardAllowlist => 'Allow only chosen apps';
-
-  @override
-  String get guardAllowlistHint =>
-      'Every other app is paused; calls, settings and the keyboard always work';
-
-  @override
-  String get guardShorts => 'Close Shorts and Reels';
-
-  @override
-  String get guardShortsHint => 'Any time the guard is on. Best effort: these apps change often';
-
-  @override
-  String get guardSchedule => 'Time Guard';
-
-  @override
-  String get guardScheduleHint => 'Also guard on set days and hours, like school or work';
-
-  @override
-  String get guardFrom => 'From';
-
-  @override
-  String get guardTo => 'To';
-
-  @override
-  String get guardSearchApps => 'Search apps';
-
-  @override
-  String get guardNoApps => 'No apps found';
-
-  @override
-  String get guardPrivacy =>
-      'Works on your phone only: the guard sees which app is open, never what is in it, and sends nothing.';
-
-  @override
-  String get guardBreathe => 'Breathe in… and out';
-
-  @override
-  String get guardQuestion => 'Do you need this app now?';
-
-  @override
-  String get guardBackToFocus => 'Back to focus';
-
-  @override
-  String get guardOpenFive => 'Open for 5 minutes';
-
-  @override
-  String get guardStrictBody => 'This app is paused until your focus time ends.';
-
-  @override
-  String get guardShortsClosed => 'Short videos are closed while the guard is on';
-
-  @override
-  String get faqGuardQ => 'How do I stop distracting apps while I focus?';
-
-  @override
-  String get faqGuardA =>
-      'Open Focus → the timer settings → Distraction guard. Choose the apps, then Gentle (a 5-second breath and the question \"Do you need this app now?\") or Strict (they stay closed). It works during focus sessions and, with Time Guard, on the days and hours you set. \"Allow only chosen apps\" pauses everything else; calls, settings and the keyboard always work. Android asks you once to turn the guard on in Accessibility settings. It only sees which app is open and sends nothing.';
-
-  @override
   String notesMovedToNotebook(String name) {
     return 'Moved to $name';
   }
 
   @override
   String get notesDragHint => 'Hold a note and drag it onto a notebook';
-
-  @override
-  String get guardReviewCards => 'Review cards instead';
-
-  @override
-  String guardDueNudge(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count cards are waiting for you',
-      one: '1 card is waiting for you',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guardEmergencyHold => 'Emergency: hold 10 seconds';
-
-  @override
-  String guardEmergencyHolding(Object n) {
-    return 'Keep holding… $n';
-  }
-
-  @override
-  String get guardWeekTitle => 'This week';
-
-  @override
-  String guardWeekPaused(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count pauses',
-      one: '1 pause',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String guardWeekReturned(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'back to focus $count times',
-      one: 'back to focus once',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get wordsTitle => 'Rename words';
@@ -5206,6 +4994,96 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get wordPacksEmpty => 'Words for this language are still being prepared.';
+
+  @override
+  String get flashViewTable => 'Table';
+
+  @override
+  String get flashViewCards => 'Cards';
+
+  @override
+  String get flashSort => 'Sort';
+
+  @override
+  String get flashSortNewest => 'Newest first';
+
+  @override
+  String get flashSortAlpha => 'A to Z';
+
+  @override
+  String get flashSortDue => 'Due first';
+
+  @override
+  String get flashSortHard => 'Hardest first';
+
+  @override
+  String get flashStudyNow => 'Study';
+
+  @override
+  String get flashSortManual => 'My order (drag)';
+
+  @override
+  String get flashReorderNeedsAll => 'Clear the search and filters to drag cards.';
+
+  @override
+  String get flashDeckActions => 'Deck options';
+
+  @override
+  String get starterBrowse => 'Ready-made decks';
+
+  @override
+  String get starterBrowseHint => 'Add one in a tap and start learning';
+
+  @override
+  String get dashOpenDecks => 'Open your cards';
+
+  @override
+  String get flashGamesTitle => 'Games';
+
+  @override
+  String get gameMatchTitle => 'Match pairs';
+
+  @override
+  String get gameDrillTitle => 'Quick drill';
+
+  @override
+  String get gameMatchHint => 'Tap a word, then its meaning.';
+
+  @override
+  String get gameNeedCards => 'Add at least 4 cards to play this game.';
+
+  @override
+  String get gamePlayAgain => 'Play again';
+
+  @override
+  String get gameTypeTitle => 'Type the answer';
+
+  @override
+  String get gameTypeUnsupported =>
+      'These cards are hard to type (kanji or kana). Try Match pairs or Quick drill.';
+
+  @override
+  String gameBest(int percent) {
+    return 'Best: $percent%';
+  }
+
+  @override
+  String get gameDailyTitle => 'Daily round';
+
+  @override
+  String get gameDailyHint => '10 of your hardest cards from every deck.';
+
+  @override
+  String get gameBlitzTitle => 'Timed challenge';
+
+  @override
+  String get gameLevelBronze => 'Bronze';
+
+  @override
+  String get gameLevelSilver => 'Silver';
+
+  @override
+  String get gameLevelGold => 'Gold';
 }
 
 /// The translations for English, as used in the United Kingdom (`en_GB`).

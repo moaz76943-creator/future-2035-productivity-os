@@ -1,15 +1,23 @@
+import 'dart:async';
 import 'dart:convert';
+import 'dart:io';
+
 import 'package:http/http.dart' as http;
+import 'package:path_provider/path_provider.dart';
 
 /// Downloadable word lists by topic, one file per language, built by the helper
 /// agents on the repository's `content-packs` branch. Only the chosen language
-/// is fetched, on request; nothing about the user is sent and nothing is stored
-/// except the cards the user adds.
+/// is fetched, on request; nothing about the user is sent. The downloaded file is
+/// kept on the phone so the list also opens offline.
 class WordPack {
   const WordPack({
     required this.names,
     required this.items,
     this.emoji = const {},
+    this.scale = 'CEFR',
+    this.levels = const {},
+    this.fallbackMeanings = const {},
+    this.branchOrder = const [],
   });
 
   /// 'home' and 'home.kitchen' -> title.
@@ -19,28 +27,112 @@ class WordPack {
   final Map<String, String> items;
   final Map<String, String> emoji;
 
-  static WordPack parse(String body) {
+  /// Proficiency scale name ('CEFR', 'JLPT', 'HSK', 'TOPIK').
+  final String scale;
+
+  /// 'home.kitchen.fridge' -> proficiency label ('A1', 'N5', 'HSK1', ...).
+  final Map<String, String> levels;
+
+  /// Fallback meanings embedded in legacy list packs when target/en keys differ.
+  final Map<String, String> fallbackMeanings;
+
+  /// Branch ids ('home.kitchen') of list packs, in file order. List packs carry
+  /// no titles, so their branches are listed here instead of in [names].
+  final List<String> branchOrder;
+
+  static const _levelOrder = [
+    'A1',
+    'A2',
+    'B1',
+    'B2',
+    'C1',
+    'C2',
+    'N5',
+    'N4',
+    'N3',
+    'N2',
+    'N1',
+    'HSK1',
+    'HSK2',
+    'HSK3',
+    'HSK4',
+    'HSK5',
+    'HSK6',
+    'TOPIK1',
+    'TOPIK2',
+    'TOPIK3',
+    'TOPIK4',
+    'TOPIK5',
+    'TOPIK6',
+  ];
+
+  static (String, List<String>) _scaleFor(String code) {
+    final base = code.split('-').first.toLowerCase();
+    return switch (base) {
+      'ja' => ('JLPT', const ['N5', 'N4', 'N3', 'N2', 'N1', 'N1']),
+      'zh' || 'zh_hant' => ('HSK', const ['HSK1', 'HSK2', 'HSK3', 'HSK4', 'HSK5', 'HSK6']),
+      'ko' => ('TOPIK', const ['TOPIK1', 'TOPIK2', 'TOPIK3', 'TOPIK4', 'TOPIK5', 'TOPIK6']),
+      _ => ('CEFR', const ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']),
+    };
+  }
+
+  static WordPack parse(String body, {String? code}) {
     final j = jsonDecode(body);
     if (j is! Map) return const WordPack(names: {}, items: {});
 
     Map<String, String> mapOfStrings(Object? v) => {
-          if (v is Map)
-            for (final e in v.entries)
-              if (e.value is String && '${e.value}'.trim().isNotEmpty)
-                '${e.key}': '${e.value}'.trim(),
-        };
+      if (v is Map)
+        for (final e in v.entries)
+          if (e.value is String && '${e.value}'.trim().isNotEmpty) '${e.key}': '${e.value}'.trim(),
+    };
+
+    final langCode = '${j['lang'] ?? code ?? ''}'.trim();
+    final (defaultScale, labels) = _scaleFor(langCode);
+    final rawScale = '${j['scale'] ?? ''}'.trim();
+    final scale = rawScale.isEmpty ? defaultScale : rawScale;
+    final rawLevels = mapOfStrings(j['levels']);
+
+    String labelFor(int? rawLvl, int pos) {
+      final slot = rawLvl != null
+          ? rawLvl - 1
+          : (pos < 12 ? 0 : (pos < 24 ? 1 : (pos < 36 ? 2 : 3)));
+      return labels[slot.clamp(0, labels.length - 1)];
+    }
 
     final rawItems = j['items'];
     if (rawItems is Map) {
+      final parsedItems = mapOfStrings(rawItems);
+      final resolvedLevels = <String, String>{};
+      final counts = <String, int>{};
+      for (final key in parsedItems.keys) {
+        final parts = key.split('.');
+        final b = parts.length >= 2 ? '${parts[0]}.${parts[1]}' : key;
+        final pos = counts[b] ?? 0;
+        counts[b] = pos + 1;
+        resolvedLevels[key] = rawLevels[key] ?? labelFor(null, pos);
+      }
+      // Converted list packs keep each word's Arabic meaning (the last fallback) and
+      // may have no topic names yet: their branches come from the item keys.
       return WordPack(
         names: mapOfStrings(j['names']),
-        items: mapOfStrings(rawItems),
+        items: parsedItems,
         emoji: mapOfStrings(j['emoji']),
+        scale: scale,
+        levels: resolvedLevels,
+        fallbackMeanings: {
+          for (final e in mapOfStrings(j['ar']).entries)
+            if (parsedItems.containsKey(e.key)) e.key: e.value,
+        },
+        branchOrder: [...counts.keys],
       );
     }
 
     final parsedNames = mapOfStrings(j['names']);
+    final branches = <String>[];
     final parsedItems = <String, String>{};
+    final resolvedLevels = <String, String>{};
+    final fallbacks = <String, String>{};
+    final counts = <String, int>{};
     if (rawItems is List) {
       for (var i = 0; i < rawItems.length; i++) {
         final entry = rawItems[i];
@@ -52,15 +144,16 @@ class WordPack {
         final id = '${entry['id'] ?? 'item_$i'}'.trim();
         final branchKey = '$main.$sub';
         final itemKey = '$branchKey.$id';
+        final pos = counts[branchKey] ?? 0;
+        if (pos == 0) branches.add(branchKey);
+        counts[branchKey] = pos + 1;
         parsedItems[itemKey] = target;
-
-        parsedNames.putIfAbsent(main, () => main);
+        final lvlInt = int.tryParse('${entry['lvl'] ?? ''}'.trim());
+        resolvedLevels[itemKey] = rawLevels[itemKey] ?? labelFor(lvlInt, pos);
+        // No invented titles (raw ids such as 'study_and_work'): the screen
+        // shows a translated topic name instead.
         final ar = '${entry['ar'] ?? ''}'.trim();
-        if (ar.isNotEmpty && !parsedNames.containsKey(branchKey)) {
-          parsedNames[branchKey] = '$sub · $ar';
-        } else {
-          parsedNames.putIfAbsent(branchKey, () => sub);
-        }
+        if (ar.isNotEmpty) fallbacks[itemKey] = ar;
       }
     }
 
@@ -68,49 +161,135 @@ class WordPack {
       names: parsedNames,
       items: parsedItems,
       emoji: mapOfStrings(j['emoji']),
+      scale: scale,
+      levels: resolvedLevels,
+      fallbackMeanings: fallbacks,
+      branchOrder: branches,
     );
   }
 
   /// Topic ids in file order ('home'), each with its branch ids ('home.kitchen').
   Map<String, List<String>> tree() {
     final t = <String, List<String>>{};
-    for (final k in names.keys.where((k) => k.contains('.'))) {
-      t.putIfAbsent(k.split('.').first, () => []).add(k);
+    for (final k in [...names.keys.where((k) => k.contains('.')), ...branchOrder]) {
+      final list = t.putIfAbsent(k.split('.').first, () => []);
+      if (!list.contains(k)) list.add(k);
     }
     return t;
   }
 
-  /// Words of one branch: concept key -> word.
-  Map<String, String> branch(String key) => {
-        for (final e in items.entries)
-          if (e.key.startsWith('$key.')) e.key: e.value,
-      };
+  /// This pack's word for an Arabic meaning (list packs share Arabic meanings),
+  /// so a word can be explained in the app language even when ids differ.
+  Map<String, String> byArabic() => {
+    for (final e in fallbackMeanings.entries)
+      e.value: ?items[e.key],
+  };
+
+  /// Available proficiency levels in canonical order with word counts.
+  Map<String, int> levelCounts() {
+    final raw = <String, int>{};
+    for (final k in items.keys) {
+      final lv = levels[k];
+      if (lv != null && lv.isNotEmpty) raw[lv] = (raw[lv] ?? 0) + 1;
+    }
+    final keys = raw.keys.toList()
+      ..sort((a, b) {
+        final ia = _levelOrder.indexOf(a);
+        final ib = _levelOrder.indexOf(b);
+        if (ia != -1 && ib != -1) return ia.compareTo(ib);
+        if (ia != -1) return -1;
+        if (ib != -1) return 1;
+        return a.compareTo(b);
+      });
+    return {for (final k in keys) k: raw[k]!};
+  }
+
+  /// Words of one branch: concept key -> word (optionally filtered by level).
+  Map<String, String> branch(String key, {String? level}) => {
+    for (final e in items.entries)
+      if (e.key.startsWith('$key.') && (level == null || levels[e.key] == level)) e.key: e.value,
+  };
 }
 
 /// Pack file code for an app language tag (pt-BR -> pt, zh-TW -> zh_Hant).
-String packCode(String tag) =>
-    tag == 'zh-TW' ? 'zh_Hant' : tag.split('-').first;
+String packCode(String tag) => tag == 'zh-TW' ? 'zh_Hant' : tag.split('-').first;
 
 abstract interface class WordPackSource {
   Future<WordPack> load(String code);
 }
 
+/// Loads packs from the content-packs branch and keeps each downloaded file on the phone,
+/// so a language opens at once (also offline); a saved copy is refreshed quietly in the
+/// background once per app run.
 class GithubWordPacks implements WordPackSource {
-  GithubWordPacks({http.Client? client}) : _client = client ?? http.Client();
+  GithubWordPacks({http.Client? client, Future<Directory> Function()? storage})
+    : _client = client ?? http.Client(),
+      _storage = storage ?? getApplicationSupportDirectory;
 
   static const _base =
       'https://raw.githubusercontent.com/moaz76943-creator/future-2035-productivity-os/content-packs/packs';
   final http.Client _client;
+  final Future<Directory> Function() _storage;
   final _cache = <String, WordPack>{};
+  final _pending = <String, Future<WordPack>>{};
 
   @override
   Future<WordPack> load(String code) async {
     if (_cache[code] case final p?) return p;
+    final saved = await _readSaved(code);
+    if (saved != null) {
+      try {
+        final pack = _cache[code] = WordPack.parse(saved, code: code);
+        unawaited(refresh(code).then((_) {}, onError: (Object _) {}));
+        return pack;
+      } on Object {
+        // A damaged saved file: fall through and download it again.
+      }
+    }
+    return refresh(code);
+  }
+
+  /// Downloads [code], saves it on the phone and updates the memory copy
+  /// (one download at a time per language).
+  Future<WordPack> refresh(String code) =>
+      // A block body: returning the removed future would make it wait on itself.
+      _pending[code] ??= _download(code).whenComplete(() {
+        _pending.remove(code);
+      });
+
+  Future<WordPack> _download(String code) async {
     final r = await _client
         .get(Uri.parse('$_base/$code.json'))
         .timeout(const Duration(seconds: 20));
     if (r.statusCode == 404) return const WordPack(names: {}, items: {});
     if (r.statusCode != 200) throw http.ClientException('HTTP ${r.statusCode}');
-    return _cache[code] = WordPack.parse(utf8.decode(r.bodyBytes));
+    final body = utf8.decode(r.bodyBytes);
+    final pack = _cache[code] = WordPack.parse(body, code: code);
+    await _save(code, body);
+    return pack;
+  }
+
+  Future<File> _file(String code) async =>
+      File('${(await _storage()).path}/word_packs/$code.json');
+
+  Future<String?> _readSaved(String code) async {
+    try {
+      final f = await _file(code);
+      return await f.exists() ? await f.readAsString() : null;
+    } on Object {
+      return null;
+    }
+  }
+
+  Future<void> _save(String code, String body) async {
+    try {
+      final f = await _file(code);
+      await f.parent.create(recursive: true);
+      final tmp = File('${f.path}.tmp');
+      await tmp.writeAsString(body, flush: true);
+      await tmp.rename(f.path);
+    } on Object {
+      // Saving is a convenience: the pack still works from memory.
+    }
   }
 }

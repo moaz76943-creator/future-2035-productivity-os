@@ -66,10 +66,14 @@ class _ProjectProgressCard extends StatelessWidget {
     final l10n = context.l10n;
     final fmt = context.fmt;
     if (projects.isEmpty) {
-      return LuxCard(child: Text(l10n.analyticsNoProjects, style: context.text.bodyMedium));
+      return LuminousGlassCard(
+        accentColor: ModuleHue.focus.a,
+        child: Text(l10n.analyticsNoProjects, style: context.text.bodyMedium),
+      );
     }
     final sorted = [...projects]..sort((a, b) => b.ratio.compareTo(a.ratio));
-    return LuxCard(
+    return LuminousGlassCard(
+      accentColor: ModuleHue.focus.a,
       child: Column(
         children: [
           for (final p in sorted)
