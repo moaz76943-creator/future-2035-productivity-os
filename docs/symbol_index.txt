@@ -1,0 +1,887 @@
+# DEEP FOCUS DEPENDENCY & SYMBOL INDEX
+
+FILE: lib/app/app.dart
+  EXPORTS: class FutureOsApp
+FILE: lib/app/bootstrap/bootstrap.dart
+  USED_BY (2): lib/app/bootstrap/startup_error_app.dart, lib/main.dart
+FILE: lib/app/bootstrap/font_licenses.dart
+  USED_BY (1): lib/app/bootstrap/bootstrap.dart
+FILE: lib/app/bootstrap/startup_error_app.dart
+  EXPORTS: class StartupErrorApp
+  USED_BY (1): lib/app/bootstrap/bootstrap.dart
+FILE: lib/app/home_widget_link.dart
+  EXPORTS: class HomeWidgetData, class HomeWidgetPlatform, class ChannelHomeWidget, class MemoryHomeWidget, provider homeWidgetPlatformProvider, provider homeWidgetLinkProvider
+  USED_BY (1): lib/app/app.dart
+FILE: lib/app/localization/app_format.dart
+  EXPORTS: class AppFormat
+  USED_BY (1): lib/app/home_widget_link.dart
+FILE: lib/app/localization/app_locales.dart
+  EXPORTS: class SupportedLanguage
+  PARTS: lib/app/localization/app_languages.g.dart
+  USED_BY (2): lib/app/app.dart, lib/app/localization/app_format.dart
+FILE: lib/app/localization/fallback_localizations.dart
+  EXPORTS: class FallbackLocalizationsDelegate, class FallbackWidgetsLocalizationsDelegate
+  USED_BY (1): lib/app/localization/app_locales.dart
+FILE: lib/app/routing/app_router.dart
+  EXPORTS: provider routerProvider
+  USED_BY (2): lib/app/app.dart, lib/app/routing/deep_links.dart
+FILE: lib/app/routing/deep_links.dart
+  EXPORTS: provider appShortcutsPlatformProvider, provider deepLinksProvider
+  USED_BY (2): lib/app/app.dart, lib/app/routing/navigation.dart
+FILE: lib/app/routing/routes.dart
+  USED_BY (3): lib/app/home_widget_link.dart, lib/app/routing/app_router.dart, lib/app/routing/deep_links.dart
+FILE: lib/app/shell/app_shell.dart
+  EXPORTS: class AppShell, class ShellScope, class NavClearFab
+FILE: lib/app/shell/nav_icons.dart
+  EXPORTS: class NavGlyph
+  USED_BY (1): lib/app/shell/app_shell.dart
+FILE: lib/core/ads/bottom_banner_ad_widget.dart
+  EXPORTS: class BottomBannerAdWidget
+FILE: lib/core/backup/backup_service.dart
+  EXPORTS: class BackupService, class BackupException
+FILE: lib/core/database/app_database.dart
+  EXPORTS: class AppDatabase
+  PARTS: lib/core/database/app_database.g.dart
+  USED_BY (1): lib/core/database/database_connection.dart
+FILE: lib/core/database/database_connection.dart
+  EXPORTS: class CipherUnavailableException
+FILE: lib/core/database/tables/goals.dart
+  EXPORTS: class Goals, class GoalEntries, class GoalTasks, class Habits, class HabitLogs, class KeyValues, class RecentSearches
+FILE: lib/core/database/tables/projects.dart
+  EXPORTS: class Projects, class Milestones, class Tasks, class ChecklistItems, class Labels, class TaskLabels, class TaskDependencies, class FocusSessions, class Events, class Notebooks
+FILE: lib/core/database/tables.dart
+  PARTS: lib/core/database/tables/projects.dart, lib/core/database/tables/goals.dart
+  USED_BY (1): lib/core/database/app_database.dart
+FILE: lib/core/design_system/app_theme/lux_colors.dart
+  EXPORTS: class LuxColors
+FILE: lib/core/design_system/components/app_sheet.dart
+  EXPORTS: class SheetBottomGuard
+FILE: lib/core/design_system/components/charts.dart
+  EXPORTS: class ChartPoint, class GlowBarChart, class GlowAreaChart, class ConsistencyHeatmap
+FILE: lib/core/design_system/components/indicators.dart
+  EXPORTS: class GlowRing, class GlowBar, class LuxPill, class GlowDot, class StatTile
+FILE: lib/core/design_system/components/landscape.dart
+  EXPORTS: class LandscapePainter
+FILE: lib/core/design_system/components/luminous_choice_chip.dart
+  EXPORTS: class LuminousChoiceChip
+FILE: lib/core/design_system/components/luminous_glass_card.dart
+  EXPORTS: class LuminousGlassCard
+FILE: lib/core/design_system/components/states.dart
+  EXPORTS: class SectionHeader, class EmptyState, class ErrorState, class LoadingState
+FILE: lib/core/design_system/components/surfaces.dart
+  EXPORTS: class MotionScope, class AuroraBackground, class GlassPanel, class LuxCard, class AuroraCard, class IconOrb
+  USED_BY (4): lib/core/design_system/components/charts.dart, lib/core/design_system/components/indicators.dart, lib/core/design_system/components/luminous_glass_card.dart, lib/core/design_system/components/states.dart
+FILE: lib/core/design_system/tokens.dart
+  USED_BY (1): lib/core/design_system/app_theme.dart
+FILE: lib/core/diagnostics/error_log.dart
+  EXPORTS: class ErrorLog, provider errorLogProvider
+FILE: lib/core/files/zip_reader.dart
+  EXPORTS: class ZipReader
+FILE: lib/core/files/zip_writer.dart
+  EXPORTS: class ZipWriter
+FILE: lib/core/platform/app_shortcuts.dart
+  EXPORTS: class AppShortcut, class AppShortcutsPlatform, class ChannelAppShortcuts, class MemoryAppShortcuts
+FILE: lib/core/platform/focus_tools.dart
+  EXPORTS: class ChannelFocusTools, class MemoryFocusTools, provider focusToolsProvider
+FILE: lib/core/platform/incoming_file.dart
+  EXPORTS: class IncomingFilePlatform, class ChannelIncomingFile, class MemoryIncomingFile
+FILE: lib/core/platform/media_picker.dart
+  EXPORTS: class PickedMedia, class PlatformMediaPicker, provider mediaPickerProvider
+FILE: lib/core/platform/phone_care.dart
+  EXPORTS: class PhoneInfo, class PhoneCare, class ChannelPhoneCare, class MemoryPhoneCare, provider phoneCareProvider
+FILE: lib/core/platform/speech_input.dart
+  EXPORTS: class SpeechText, class SpeechCancelled, class SpeechUnavailable, class SpeechInputPlatform, class ChannelSpeechInput, class MemorySpeechInput
+FILE: lib/core/providers/core_providers.dart
+  EXPORTS: provider databaseProvider, provider clockProvider
+FILE: lib/core/recurrence/recurrence_rule.dart
+  EXPORTS: class RecurrenceRule
+FILE: lib/core/security/play_integrity_service.dart
+  EXPORTS: class PlayIntegrityService, provider playIntegrityServiceProvider
+FILE: lib/core/security/secret_store.dart
+  EXPORTS: class SecretStore, class PlatformSecretStore, class MemorySecretStore, class DatabaseKeyUnavailableException, provider secretStoreProvider
+FILE: lib/core/speech/audio_recorder.dart
+  EXPORTS: class PlatformAudioRecorder, provider audioRecorderProvider
+FILE: lib/core/speech/audio_service.dart
+  EXPORTS: class PlatformAudioClipPlayer, provider audioClipPlayerProvider
+FILE: lib/core/speech/tts_service.dart
+  EXPORTS: class TtsVoice, class PlatformTtsService, provider ttsServiceProvider
+FILE: lib/core/time/clock.dart
+  EXPORTS: class Clock, class SystemClock, class FixedClock
+FILE: lib/core/time/hijri.dart
+  EXPORTS: class HijriDay
+FILE: lib/core/transfer/markdown_doc.dart
+  USED_BY (1): lib/core/transfer/transfer_service.dart
+FILE: lib/core/transfer/office_writer.dart
+  USED_BY (1): lib/core/transfer/transfer_service.dart
+FILE: lib/core/transfer/transfer_model.dart
+  EXPORTS: class TransferColumn, class TransferTable, class DocBlock, class TransferDoc
+  USED_BY (5): lib/core/transfer/markdown_doc.dart, lib/core/transfer/office_writer.dart, lib/core/transfer/transfer_reader.dart, lib/core/transfer/transfer_schema.dart, lib/core/transfer/transfer_service.dart
+FILE: lib/core/transfer/transfer_schema.dart
+  EXPORTS: class TransferField, class TransferSchema
+FILE: lib/core/transfer/transfer_service.dart
+  EXPORTS: class PdfRenderer, class ChannelPdfRenderer, class MemoryPdfRenderer, provider pdfRendererProvider, class TransferEncoder, provider transferEncoderProvider, class TransferFiles, class PlatformTransferFiles, class MemoryTransferFiles, provider transferFilesProvider
+FILE: lib/core/widgets/deep_focus_glass.dart
+  EXPORTS: class DeepFocusMeshScaffold, class DeepFocusGlassCard, class DeepFocusAssetIcon, class DeepFocusTealScope
+FILE: lib/features/analytics/application/analytics_providers.dart
+  EXPORTS: provider analyticsServiceProvider, provider analyticsSnapshotProvider
+FILE: lib/features/analytics/data/analytics_service.dart
+  EXPORTS: class DayValue, class ProjectSlice, class ProjectCompletion, class AnalyticsSnapshot, class AnalyticsService
+FILE: lib/features/analytics/domain/weekly_recap.dart
+  EXPORTS: class WeeklyRecap
+FILE: lib/features/analytics/presentation/analytics_screen.dart
+  EXPORTS: class AnalyticsScreen
+  PARTS: lib/features/analytics/presentation/analytics_screen/analytics_screen_state.dart, lib/features/analytics/presentation/analytics_screen/horizontal_bar.dart, lib/features/analytics/presentation/analytics_screen/analytics_cards.dart
+FILE: lib/features/analytics/presentation/weekly_recap_card.dart
+  EXPORTS: class WeeklyRecapCard
+  USED_BY (1): lib/features/analytics/presentation/analytics_screen.dart
+FILE: lib/features/assistant/application/assistant_providers.dart
+  EXPORTS: provider assistantHttpClientProvider, provider remoteAssistantProvider, provider assistantHasKeyProvider, provider assistantConfiguredProvider, provider _todayOccurrencesProvider, provider _weekOccurrencesProvider, class TodayPlan, provider todayPlanProvider, provider workloadProvider
+FILE: lib/features/assistant/data/remote_assistant.dart
+  EXPORTS: class AssistantNotConfigured, class AssistantConsentDeclined, class AssistantUnavailable, class RemoteAssistant
+FILE: lib/features/assistant/domain/day_planner.dart
+  EXPORTS: class PlanTask, class TimeSpan, class PlannedBlock, class DayPlan
+  USED_BY (1): lib/features/assistant/domain/workload.dart
+FILE: lib/features/assistant/domain/note_extractors.dart
+  EXPORTS: class CardDraft
+FILE: lib/features/assistant/domain/workload.dart
+  EXPORTS: class WorkloadDay, class WorkloadOverview
+FILE: lib/features/assistant/presentation/assistant_screen.dart
+  EXPORTS: class AssistantScreen
+FILE: lib/features/assistant/presentation/assistant_tools/make_cards_sheet.dart
+  EXPORTS: class MakeCardsSheet, class WorkloadSheet, class SummarizeSheet
+FILE: lib/features/assistant/presentation/assistant_tools/plan_day_sheet.dart
+  EXPORTS: class PlanDaySheet, class NoteChooser, class ExtractTasksSheet
+FILE: lib/features/assistant/presentation/assistant_tools.dart
+  EXPORTS: class ToolSheetFrame, provider _allNotesProvider
+  PARTS: lib/features/assistant/presentation/assistant_tools/plan_day_sheet.dart, lib/features/assistant/presentation/assistant_tools/make_cards_sheet.dart, lib/features/assistant/presentation/assistant_tools/summarize_sheet_state.dart
+  USED_BY (2): lib/features/assistant/presentation/assistant_screen.dart, lib/features/assistant/presentation/provider_settings_sheet.dart
+FILE: lib/features/assistant/presentation/provider_settings_sheet.dart
+  EXPORTS: class ProviderSettingsSheet, provider sameProvider, provider hasProvider
+  USED_BY (1): lib/features/assistant/presentation/assistant_screen.dart
+FILE: lib/features/backup/application/auto_backup_providers.dart
+  EXPORTS: provider autoBackupProvider, provider autoBackupListProvider, provider autoBackupCheckProvider, provider autoBackupRunnerProvider
+FILE: lib/features/backup/application/backup_ui.dart
+  EXPORTS: class BackupFiles, class PlatformBackupFiles, provider backupFilesProvider, provider backupServiceProvider
+  USED_BY (1): lib/features/backup/application/auto_backup_providers.dart
+FILE: lib/features/backup/data/auto_backup.dart
+  EXPORTS: class AutoBackupFile, class AutoBackup, class AutoBackupCheck
+FILE: lib/features/backup/presentation/backup_dialogs.dart
+  USED_BY (1): lib/features/backup/presentation/backup_flows.dart
+FILE: lib/features/calendar/application/calendar_layout.dart
+  EXPORTS: class DateRange, class GridSlot
+  USED_BY (2): lib/features/calendar/application/calendar_providers.dart, lib/features/calendar/application/hijri_month.dart
+FILE: lib/features/calendar/application/calendar_providers.dart
+  EXPORTS: provider eventsRepositoryProvider, provider occurrencesProvider, provider tasksDueProvider, provider milestonesDueProvider, provider eventByIdProvider
+FILE: lib/features/calendar/data/events_repository.dart
+  EXPORTS: class EventDraft, class EventOccurrence, class EventValidationException, class EventsRepository
+FILE: lib/features/calendar/presentation/calendar_screen.dart
+  EXPORTS: class CalendarScreen
+  PARTS: lib/features/calendar/presentation/calendar_screen/calendar_body.dart, lib/features/calendar/presentation/calendar_screen/calendar_screen_state.dart
+FILE: lib/features/calendar/presentation/day_agenda.dart
+  EXPORTS: class ConflictBanner, class DayAgenda, class EventRowTile
+  USED_BY (1): lib/features/calendar/presentation/calendar_screen.dart
+FILE: lib/features/calendar/presentation/event_editor_screen.dart
+  EXPORTS: class EventEditorScreen
+  PARTS: lib/features/calendar/presentation/event_editor_screen/event_editor_screen_state.dart, lib/features/calendar/presentation/event_editor_screen/event_actions.dart, lib/features/calendar/presentation/event_editor_screen/event_views.dart
+FILE: lib/features/calendar/presentation/event_style.dart
+  EXPORTS: class TimeBlockHatch
+  USED_BY (5): lib/features/calendar/presentation/calendar_screen.dart, lib/features/calendar/presentation/day_agenda.dart, lib/features/calendar/presentation/event_editor_screen.dart, lib/features/calendar/presentation/month_view.dart, lib/features/calendar/presentation/time_grid.dart
+FILE: lib/features/calendar/presentation/month_view.dart
+  EXPORTS: class MonthGrid
+  USED_BY (1): lib/features/calendar/presentation/calendar_screen.dart
+FILE: lib/features/calendar/presentation/time_grid/day_column_state.dart
+  EXPORTS: class EventBlock
+FILE: lib/features/calendar/presentation/time_grid/time_grid_state.dart
+  EXPORTS: class DayColumn
+FILE: lib/features/calendar/presentation/time_grid.dart
+  EXPORTS: class TimeGrid
+  PARTS: lib/features/calendar/presentation/time_grid/time_grid_state.dart, lib/features/calendar/presentation/time_grid/day_column_state.dart
+  USED_BY (1): lib/features/calendar/presentation/calendar_screen.dart
+FILE: lib/features/calendar/presentation/widgets/calendar_glass.dart
+  EXPORTS: class GlossyTeal, class FrostedPill
+  USED_BY (6): lib/features/calendar/presentation/calendar_screen.dart, lib/features/calendar/presentation/month_view.dart, lib/features/calendar/presentation/widgets/calendar_header.dart, lib/features/calendar/presentation/widgets/calendar_nav_row.dart, lib/features/calendar/presentation/widgets/calendar_view_switcher.dart, lib/features/calendar/presentation/widgets/selected_day_card.dart
+FILE: lib/features/calendar/presentation/widgets/calendar_header.dart
+  EXPORTS: class CalendarHeader
+  USED_BY (2): lib/features/calendar/presentation/calendar_screen.dart, lib/features/calendar/presentation/widgets/selected_day_card.dart
+FILE: lib/features/calendar/presentation/widgets/calendar_nav_row.dart
+  EXPORTS: class CalendarNavRow
+  USED_BY (1): lib/features/calendar/presentation/calendar_screen.dart
+FILE: lib/features/calendar/presentation/widgets/calendar_view_switcher.dart
+  EXPORTS: class CalendarViewSwitcher
+  USED_BY (1): lib/features/calendar/presentation/widgets/calendar_header.dart
+FILE: lib/features/calendar/presentation/widgets/selected_day_card.dart
+  EXPORTS: class SelectedDayCard
+  USED_BY (1): lib/features/calendar/presentation/calendar_screen.dart
+FILE: lib/features/care/data/storage_service.dart
+  EXPORTS: class StorageUsage, class StorageService
+FILE: lib/features/care/presentation/storage_sheet.dart
+  EXPORTS: provider storageServiceProvider
+FILE: lib/features/care/presentation/whats_new_sheet.dart
+  EXPORTS: class WhatsNewLauncher
+FILE: lib/features/dashboard/application/dashboard_providers.dart
+  EXPORTS: provider todayFocusSecondsProvider, provider todayAgendaProvider, provider todayHabitsProvider, provider recentNotesProvider, class InsightOverdue, class InsightHabit, class InsightCardsDue, class InsightFocusGap, class InsightAllClear
+FILE: lib/features/dashboard/presentation/dashboard_screen/goal_line.dart
+  EXPORTS: class DashboardCustomizeSheet
+FILE: lib/features/dashboard/presentation/dashboard_screen.dart
+  EXPORTS: class DashboardScreen
+  PARTS: lib/features/dashboard/presentation/dashboard_screen/header.dart, lib/features/dashboard/presentation/dashboard_screen/goal_line.dart, lib/features/dashboard/presentation/dashboard_screen/stats.dart, lib/features/dashboard/presentation/dashboard_screen/quick_actions.dart, lib/features/dashboard/presentation/dashboard_screen/quick_focus_banner.dart, lib/features/dashboard/presentation/dashboard_screen/home_banners.dart, lib/features/dashboard/presentation/dashboard_screen/home_header.dart
+FILE: lib/features/dashboard/presentation/quick_add_sheet.dart
+  EXPORTS: class QuickAddButton
+FILE: lib/features/dashboard/presentation/start_my_day.dart
+  EXPORTS: provider dayStartedProvider, class StartMyDayCard
+  USED_BY (1): lib/features/dashboard/presentation/dashboard_screen.dart
+FILE: lib/features/engagement/application/engagement_providers.dart
+  EXPORTS: provider engagementRepositoryProvider, provider prideRepositoryProvider, provider pendingMilestoneProvider
+FILE: lib/features/engagement/data/engagement_repository.dart
+  EXPORTS: class EngagementRepository
+FILE: lib/features/engagement/data/pride_repository.dart
+  EXPORTS: class PrideRepository
+FILE: lib/features/engagement/domain/engagement_policy.dart
+  EXPORTS: class EngagementState
+FILE: lib/features/engagement/domain/milestones.dart
+  EXPORTS: class Milestone
+FILE: lib/features/engagement/presentation/engagement_card.dart
+  EXPORTS: class EngagementCard
+FILE: lib/features/engagement/presentation/engagement_share.dart
+  USED_BY (2): lib/features/engagement/presentation/engagement_card.dart, lib/features/engagement/presentation/milestone_card.dart
+FILE: lib/features/engagement/presentation/milestone_card.dart
+  EXPORTS: class MilestoneCard
+FILE: lib/features/engagement/presentation/pride_card_image.dart
+  USED_BY (1): lib/features/engagement/presentation/engagement_share.dart
+FILE: lib/features/flashcards/application/deck_order.dart
+  EXPORTS: class DeckOrderNotifier, provider deckOrderProvider
+FILE: lib/features/flashcards/application/deck_view_prefs.dart
+  EXPORTS: class DeckViewPrefs, provider deckViewPrefsProvider, class DeckViewPrefsController
+FILE: lib/features/flashcards/application/flashcards_providers.dart
+  EXPORTS: provider flashcardsRepositoryProvider, provider decksProvider, provider deckProvider, provider deckStatsProvider, provider deckCardsProvider, provider totalDueProvider, provider studyQueueSizeProvider, provider cardLayoutProvider, provider cardMediaProvider, provider todayActivityProvider
+  USED_BY (1): lib/features/flashcards/application/incoming_deck.dart
+FILE: lib/features/flashcards/application/incoming_deck.dart
+  EXPORTS: provider incomingFilePlatformProvider, provider incomingDeckProvider
+FILE: lib/features/flashcards/application/language_names.dart
+  EXPORTS: provider languageNamesProvider
+FILE: lib/features/flashcards/application/listen_controller.dart
+  EXPORTS: class ListenState, provider listenControllerProvider, class ListenController
+FILE: lib/features/flashcards/application/review_resume.dart
+  EXPORTS: class ReviewResume, class ReviewResumeStore
+FILE: lib/features/flashcards/data/card_file_import.dart
+  EXPORTS: class CardFileException
+FILE: lib/features/flashcards/data/cards_transfer.dart
+  EXPORTS: class CardsTransfer
+FILE: lib/features/flashcards/data/flashcards_repository/activity.dart
+  EXPORTS: class TodayActivity
+FILE: lib/features/flashcards/data/flashcards_repository/deck_stats.dart
+  EXPORTS: class DeckStats, class DeckInsights, class MediaTooLarge, class GroupStats, class FlashOverview, class ImportResult
+FILE: lib/features/flashcards/data/flashcards_repository.dart
+  EXPORTS: class FlashcardsRepository
+  PARTS: lib/features/flashcards/data/flashcards_repository/deck_stats.dart, lib/features/flashcards/data/flashcards_repository/media.dart, lib/features/flashcards/data/flashcards_repository/activity.dart, lib/features/flashcards/data/flashcards_repository/bulk.dart, lib/features/flashcards/data/flashcards_repository/insights.dart, lib/features/flashcards/data/flashcards_repository/transfer.dart, lib/features/flashcards/data/flashcards_repository/study.dart, lib/features/flashcards/data/flashcards_repository/games.dart, lib/features/flashcards/data/flashcards_repository/duplicates.dart
+FILE: lib/features/flashcards/data/word_pack_media.dart
+  EXPORTS: class WordPackMedia, class GithubWordPackMedia, provider wordPackMediaProvider
+FILE: lib/features/flashcards/data/word_packs.dart
+  EXPORTS: class WordPack, class GithubWordPacks
+FILE: lib/features/flashcards/domain/card_extras.dart
+  EXPORTS: class CardExtras
+  USED_BY (4): lib/features/flashcards/domain/card_field_labels.dart, lib/features/flashcards/domain/card_import.dart, lib/features/flashcards/domain/card_layout.dart, lib/features/flashcards/domain/sentence_rules.dart
+FILE: lib/features/flashcards/domain/card_field_labels.dart
+  USED_BY (1): lib/features/flashcards/domain/card_import.dart
+FILE: lib/features/flashcards/domain/card_game.dart
+  USED_BY (1): lib/features/flashcards/domain/sentence_rules.dart
+FILE: lib/features/flashcards/domain/card_import.dart
+  EXPORTS: class ImportedCard, class ImportPreview, class ParsedImport
+FILE: lib/features/flashcards/domain/card_layout.dart
+  EXPORTS: class CardLayout
+  PARTS: lib/features/flashcards/domain/card_layout_fields.dart, lib/features/flashcards/domain/card_layout_templates.dart, lib/features/flashcards/domain/card_layout_mutations.dart
+FILE: lib/features/flashcards/domain/card_layout_fields.dart
+  EXPORTS: class CardFace, class CustomField
+FILE: lib/features/flashcards/domain/card_layout_templates.dart
+  EXPORTS: class SavedCardTemplate
+FILE: lib/features/flashcards/domain/deck_file.dart
+  EXPORTS: class DeckFileInfo
+FILE: lib/features/flashcards/domain/exam_plan.dart
+  EXPORTS: class ExamPlan
+FILE: lib/features/flashcards/domain/sentence_rules.dart
+  EXPORTS: class SentenceItem
+  USED_BY (1): lib/features/flashcards/domain/card_game.dart
+FILE: lib/features/flashcards/domain/session_again_scheduler.dart
+  EXPORTS: class SessionAgainScheduler
+FILE: lib/features/flashcards/domain/srs_scheduler.dart
+  EXPORTS: class SrsCard, class SrsScheduler
+FILE: lib/features/flashcards/domain/starter_decks.dart
+  EXPORTS: class StarterDeck
+FILE: lib/features/flashcards/domain/study.dart
+  USED_BY (1): lib/features/flashcards/domain/card_game.dart
+FILE: lib/features/flashcards/domain/world_languages.dart
+  USED_BY (2): lib/features/flashcards/domain/card_game.dart, lib/features/flashcards/domain/speech_language.dart
+FILE: lib/features/flashcards/presentation/card_game_screen.dart
+  EXPORTS: class CardGameScreen, provider gameRandomProvider
+  PARTS: lib/features/flashcards/presentation/card_game_screen/drill_board.dart, lib/features/flashcards/presentation/card_game_screen/game_speaker.dart, lib/features/flashcards/presentation/card_game_screen/game_summary.dart, lib/features/flashcards/presentation/card_game_screen/game_tile.dart, lib/features/flashcards/presentation/card_game_screen/match_board.dart, lib/features/flashcards/presentation/card_game_screen/sentence_board.dart, lib/features/flashcards/presentation/card_game_screen/type_board.dart
+FILE: lib/features/flashcards/presentation/card_search_screen.dart
+  EXPORTS: provider _allCardsProvider, provider _overviewProvider, class CardSearchScreen
+FILE: lib/features/flashcards/presentation/deck_games_stats.dart
+  EXPORTS: provider deckGameStatsProvider, class DeckGamesStats
+  USED_BY (1): lib/features/flashcards/presentation/deck_stats_screen.dart
+FILE: lib/features/flashcards/presentation/deck_screen.dart
+  EXPORTS: class DeckScreen
+  PARTS: lib/features/flashcards/presentation/deck_screen/deck_screen_state.dart, lib/features/flashcards/presentation/deck_screen/deck_header.dart, lib/features/flashcards/presentation/deck_screen/import_dialog_state.dart, lib/features/flashcards/presentation/deck_screen/deck_actions.dart, lib/features/flashcards/presentation/deck_screen/deck_reorder.dart, lib/features/flashcards/presentation/deck_screen/deck_cards.dart, lib/features/flashcards/presentation/deck_screen/deck_menu.dart
+FILE: lib/features/flashcards/presentation/deck_stats_screen.dart
+  EXPORTS: provider deckInsightsProvider, class DeckStatsScreen
+FILE: lib/features/flashcards/presentation/deck_tile_actions.dart
+  USED_BY (1): lib/features/flashcards/presentation/decks_screen.dart
+FILE: lib/features/flashcards/presentation/decks_screen.dart
+  EXPORTS: class DecksScreen
+  PARTS: lib/features/flashcards/presentation/decks_screen/deck_tiles.dart
+FILE: lib/features/flashcards/presentation/game_meta.dart
+  USED_BY (3): lib/features/flashcards/presentation/card_game_screen.dart, lib/features/flashcards/presentation/deck_games_stats.dart, lib/features/flashcards/presentation/deck_screen.dart
+FILE: lib/features/flashcards/presentation/game_share_card.dart
+  USED_BY (1): lib/features/flashcards/presentation/card_game_screen.dart
+FILE: lib/features/flashcards/presentation/review_screen/rating_button.dart
+  EXPORTS: class FieldItem
+FILE: lib/features/flashcards/presentation/review_screen.dart
+  EXPORTS: class ReviewScreen
+  PARTS: lib/features/flashcards/presentation/review_screen/review_screen_state.dart, lib/features/flashcards/presentation/review_screen/flip_card.dart, lib/features/flashcards/presentation/review_screen/memory_hint.dart, lib/features/flashcards/presentation/review_screen/rating_button.dart, lib/features/flashcards/presentation/review_screen/review_resume.dart, lib/features/flashcards/presentation/review_screen/review_actions.dart, lib/features/flashcards/presentation/review_screen/review_views.dart, lib/features/flashcards/presentation/review_screen/review_answer_views.dart
+  USED_BY (1): lib/features/flashcards/presentation/study_sheets.dart
+FILE: lib/features/flashcards/presentation/study_sheets.dart
+  PARTS: lib/features/flashcards/presentation/study_sheets/study_sheet.dart, lib/features/flashcards/presentation/study_sheets/speech_sheet.dart, lib/features/flashcards/presentation/study_sheets/layout_sheet_state.dart
+  USED_BY (2): lib/features/flashcards/presentation/deck_screen.dart, lib/features/flashcards/presentation/review_screen.dart
+FILE: lib/features/flashcards/presentation/widgets/card_form_sheet.dart
+  PARTS: lib/features/flashcards/presentation/widgets/card_form_sheet/show_card_form.dart, lib/features/flashcards/presentation/widgets/card_form_sheet/card_form_sheet_state.dart, lib/features/flashcards/presentation/widgets/card_form_sheet/media.dart
+  USED_BY (5): lib/features/flashcards/presentation/card_search_screen.dart, lib/features/flashcards/presentation/deck_screen.dart, lib/features/flashcards/presentation/deck_tile_actions.dart, lib/features/flashcards/presentation/review_screen.dart, lib/features/flashcards/presentation/study_sheets.dart
+FILE: lib/features/flashcards/presentation/widgets/card_table.dart
+  EXPORTS: class CardTableHeader, class CardTableRow
+  USED_BY (1): lib/features/flashcards/presentation/deck_screen.dart
+FILE: lib/features/flashcards/presentation/widgets/deck_form_sheet.dart
+  EXPORTS: class DeckFormResult
+  USED_BY (3): lib/features/flashcards/presentation/deck_screen.dart, lib/features/flashcards/presentation/deck_tile_actions.dart, lib/features/flashcards/presentation/decks_screen.dart
+FILE: lib/features/flashcards/presentation/widgets/deck_shortcut_card.dart
+  EXPORTS: class DeckShortcutCard
+  USED_BY (1): lib/features/flashcards/presentation/decks_screen.dart
+FILE: lib/features/flashcards/presentation/widgets/exam_line.dart
+  EXPORTS: provider examDateProvider, class ExamLine
+  USED_BY (1): lib/features/flashcards/presentation/deck_screen.dart
+FILE: lib/features/flashcards/presentation/widgets/language_picker.dart
+  EXPORTS: provider phoneLanguagesProvider, class LanguageButton
+  USED_BY (3): lib/features/flashcards/presentation/deck_screen.dart, lib/features/flashcards/presentation/deck_tile_actions.dart, lib/features/flashcards/presentation/study_sheets.dart
+FILE: lib/features/flashcards/presentation/widgets/listen_bar.dart
+  EXPORTS: class ListenBar
+  USED_BY (1): lib/features/flashcards/presentation/deck_screen.dart
+FILE: lib/features/flashcards/presentation/widgets/record_sheet.dart
+  USED_BY (1): lib/features/flashcards/presentation/widgets/card_form_sheet.dart
+FILE: lib/features/flashcards/presentation/widgets/starter_sheet.dart
+  USED_BY (1): lib/features/flashcards/presentation/decks_screen.dart
+FILE: lib/features/flashcards/presentation/widgets/study_summary.dart
+  EXPORTS: class TodayStudyCard
+  USED_BY (1): lib/features/flashcards/presentation/decks_screen.dart
+FILE: lib/features/flashcards/presentation/widgets/word_pack_level_bar.dart
+  EXPORTS: class WordPackLevelBar
+  USED_BY (1): lib/features/flashcards/presentation/widgets/word_packs_sheet.dart
+FILE: lib/features/flashcards/presentation/widgets/word_pack_topics.dart
+  USED_BY (1): lib/features/flashcards/presentation/widgets/word_packs_sheet.dart
+FILE: lib/features/flashcards/presentation/widgets/word_packs_sheet.dart
+  EXPORTS: provider wordPackSourceProvider, class WordPacksSheet
+  PARTS: lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_body.dart, lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_add.dart
+  USED_BY (2): lib/features/flashcards/presentation/decks_screen.dart, lib/features/flashcards/presentation/widgets/starter_sheet.dart
+FILE: lib/features/focus/application/focus_controller/focus_controller_state.dart
+  EXPORTS: class FocusControllerState
+FILE: lib/features/focus/application/focus_controller.dart
+  EXPORTS: provider focusControllerProvider, class FocusController
+  PARTS: lib/features/focus/application/focus_controller/focus_controller_state.dart, lib/features/focus/application/focus_controller/chain.dart
+  USED_BY (2): lib/features/focus/application/focus_dnd_link.dart, lib/features/focus/application/focus_draft.dart
+FILE: lib/features/focus/application/focus_dnd_link.dart
+  EXPORTS: provider dndPlatformProvider, provider focusDndLinkProvider
+FILE: lib/features/focus/application/focus_draft.dart
+  EXPORTS: class FocusDraft, class FocusDraftNotifier, provider focusDraftProvider, class FlipToFocus
+FILE: lib/features/focus/application/focus_prefs.dart
+  EXPORTS: class FocusPrefs, class FocusPrefsNotifier, provider focusPrefsProvider
+  USED_BY (1): lib/features/focus/application/focus_draft.dart
+FILE: lib/features/focus/application/focus_providers.dart
+  EXPORTS: provider focusRepositoryProvider, provider focusWorkSecondsProvider, provider focusHistoryProvider
+  USED_BY (1): lib/features/focus/application/focus_controller.dart
+FILE: lib/features/focus/data/dnd_platform.dart
+  EXPORTS: class DndPlatform, class ChannelDnd, class MemoryDnd
+FILE: lib/features/focus/data/focus_repository.dart
+  EXPORTS: class FocusRepository, class PendingPhase
+FILE: lib/features/focus/domain/focus_engine.dart
+  EXPORTS: class PomodoroConfig, class FinishedSession
+FILE: lib/features/focus/domain/focus_timer_state.dart
+  EXPORTS: class FocusTimerState
+  USED_BY (1): lib/features/focus/domain/focus_engine.dart
+FILE: lib/features/focus/presentation/focus_screen/end_tone_strip.dart
+  EXPORTS: class EndToneStrip
+  USED_BY (1): lib/features/focus/presentation/focus_screen.dart
+FILE: lib/features/focus/presentation/focus_screen.dart
+  EXPORTS: class FocusScreen
+  PARTS: lib/features/focus/presentation/focus_screen/focus_screen_state.dart, lib/features/focus/presentation/focus_screen/countdown_choices.dart, lib/features/focus/presentation/focus_screen/focus_controls.dart, lib/features/focus/presentation/focus_screen/linked_task.dart, lib/features/focus/presentation/focus_screen/target_rings.dart, lib/features/focus/presentation/focus_screen/timer_style.dart, lib/features/focus/presentation/focus_screen/focus_sounds_section.dart
+  USED_BY (1): lib/features/focus/presentation/immersive_focus_screen.dart
+FILE: lib/features/focus/presentation/focus_time_sheet.dart
+  USED_BY (1): lib/features/focus/presentation/focus_screen.dart
+FILE: lib/features/focus/presentation/immersive_focus_screen.dart
+  EXPORTS: class ImmersiveFocusScreen
+FILE: lib/features/focus/presentation/session_plan.dart
+  EXPORTS: class SessionPlanCard, class PlanStepper
+  USED_BY (1): lib/features/focus/presentation/focus_screen.dart
+FILE: lib/features/goals/application/goals_providers.dart
+  EXPORTS: provider goalsRepositoryProvider, provider goalsListProvider, provider goalByIdProvider, provider goalProgressProvider, provider goalEntriesProvider, provider goalLinkedTasksProvider
+FILE: lib/features/goals/data/goals_repository.dart
+  EXPORTS: class GoalProgress, class GoalsRepository
+FILE: lib/features/goals/presentation/goal_detail_screen.dart
+  EXPORTS: class GoalDetailScreen
+  PARTS: lib/features/goals/presentation/goal_detail_screen/progress_hero.dart
+FILE: lib/features/goals/presentation/goals_screen.dart
+  EXPORTS: class GoalsScreen, class GoalCard
+FILE: lib/features/goals/presentation/widgets/goal_editor_sheet.dart
+  EXPORTS: class GoalEditorSheet
+  USED_BY (2): lib/features/goals/presentation/goal_detail_screen.dart, lib/features/goals/presentation/goals_screen.dart
+FILE: lib/features/goals/presentation/widgets/goal_visuals.dart
+  USED_BY (3): lib/features/goals/presentation/goal_detail_screen.dart, lib/features/goals/presentation/goals_screen.dart, lib/features/goals/presentation/widgets/goal_editor_sheet.dart
+FILE: lib/features/habits/application/habit_stats.dart
+  EXPORTS: class HabitStats
+FILE: lib/features/habits/application/habits_providers.dart
+  EXPORTS: provider habitsRepositoryProvider, provider habitsListProvider, provider habitAllCountsProvider, provider habitAllPausesProvider, provider habitByIdProvider, provider habitCountsProvider, provider habitPausesProvider
+FILE: lib/features/habits/data/habits_repository.dart
+  EXPORTS: class PauseSpan, class HabitsRepository
+FILE: lib/features/habits/presentation/habit_detail_screen.dart
+  EXPORTS: class HabitDetailScreen
+  PARTS: lib/features/habits/presentation/habit_detail_screen/habit_body.dart, lib/features/habits/presentation/habit_detail_screen/day_cell.dart
+FILE: lib/features/habits/presentation/habits_screen.dart
+  EXPORTS: class HabitsScreen
+FILE: lib/features/habits/presentation/widgets/habit_actions.dart
+  USED_BY (2): lib/features/habits/presentation/habit_detail_screen.dart, lib/features/habits/presentation/habits_screen.dart
+FILE: lib/features/habits/presentation/widgets/habit_editor_sheet.dart
+  EXPORTS: class HabitEditorSheet
+  USED_BY (2): lib/features/habits/presentation/habit_detail_screen.dart, lib/features/habits/presentation/habits_screen.dart
+FILE: lib/features/habits/presentation/widgets/habit_visuals.dart
+  EXPORTS: class HabitCheckInButton, class StreakLabel
+  USED_BY (3): lib/features/habits/presentation/habit_detail_screen.dart, lib/features/habits/presentation/habits_screen.dart, lib/features/habits/presentation/widgets/habit_editor_sheet.dart
+FILE: lib/features/help/domain/feature_guide.dart
+  EXPORTS: class GuideEntry
+FILE: lib/features/help/presentation/help_screen.dart
+  EXPORTS: class HelpScreen
+FILE: lib/features/help/presentation/tour_sheet.dart
+  EXPORTS: class TourLauncher
+  USED_BY (1): lib/features/help/presentation/help_screen.dart
+FILE: lib/features/notes/application/note_text.dart
+  EXPORTS: class NoteListFormatter
+FILE: lib/features/notes/application/notes_providers.dart
+  EXPORTS: provider notesRepositoryProvider, provider notesListProvider, provider notebooksProvider, provider noteAllTagsProvider, provider noteByIdProvider, provider noteTagsProvider, provider noteBacklinksProvider, provider noteLinkedTasksProvider
+FILE: lib/features/notes/data/note_images.dart
+  EXPORTS: class ImageShrinker, class ChannelImageShrinker, class MemoryImageShrinker, provider imageShrinkerProvider, class NoteImagesRepository, provider noteImagesRepositoryProvider, provider noteImageProvider
+FILE: lib/features/notes/data/notes_repository.dart
+  EXPORTS: class NotesRepository
+  USED_BY (1): lib/features/notes/data/notes_transfer.dart
+FILE: lib/features/notes/data/notes_transfer.dart
+  EXPORTS: class NotesTransfer
+FILE: lib/features/notes/presentation/markdown_preview.dart
+  EXPORTS: class MarkdownPreview
+  USED_BY (1): lib/features/notes/presentation/note_editor_screen.dart
+FILE: lib/features/notes/presentation/new_note_screen.dart
+  EXPORTS: class NewNoteScreen
+FILE: lib/features/notes/presentation/note_actions.dart
+  EXPORTS: class Picked
+  USED_BY (2): lib/features/notes/presentation/note_editor_screen.dart, lib/features/notes/presentation/notes_screen.dart
+FILE: lib/features/notes/presentation/note_editing_controller.dart
+  EXPORTS: class NoteEditingController
+  USED_BY (1): lib/features/notes/presentation/note_editor_screen.dart
+FILE: lib/features/notes/presentation/note_editor_screen.dart
+  EXPORTS: class NoteEditorScreen
+  PARTS: lib/features/notes/presentation/note_editor_screen/note_editor_screen_state.dart, lib/features/notes/presentation/note_editor_screen/directional_field.dart, lib/features/notes/presentation/note_editor_screen/note_editor_actions.dart
+FILE: lib/features/notes/presentation/note_image_view.dart
+  EXPORTS: class NoteImageView
+  USED_BY (2): lib/features/notes/presentation/markdown_preview.dart, lib/features/notes/presentation/note_editing_controller.dart
+FILE: lib/features/notes/presentation/note_templates.dart
+  EXPORTS: class NoteTemplate, class NoteTemplatesRow
+  USED_BY (1): lib/features/notes/presentation/note_editor_screen.dart
+FILE: lib/features/notes/presentation/notes_screen/note_card.dart
+  EXPORTS: class NoteCard
+FILE: lib/features/notes/presentation/notes_screen.dart
+  EXPORTS: class NotesScreen
+  PARTS: lib/features/notes/presentation/notes_screen/notes_screen_state.dart, lib/features/notes/presentation/notes_screen/note_card.dart, lib/features/notes/presentation/notes_screen/note_drag.dart
+FILE: lib/features/notes/presentation/notes_transfer_sheet.dart
+  EXPORTS: provider notesTransferProvider
+  USED_BY (2): lib/features/notes/presentation/note_editor_screen.dart, lib/features/notes/presentation/notes_screen.dart
+FILE: lib/features/notifications/application/notification_providers.dart
+  EXPORTS: provider notificationServiceProvider, provider reminderSourcesProvider, provider notificationAccessProvider, provider notificationsDeliverableProvider
+  USED_BY (1): lib/features/notifications/application/reminder_sync.dart
+FILE: lib/features/notifications/application/reminder_sync.dart
+  EXPORTS: provider reminderSyncProvider, class ReminderSync
+FILE: lib/features/notifications/data/notification_service.dart
+  EXPORTS: class NotificationService, class LocalNotificationService
+FILE: lib/features/notifications/data/reminder_sources.dart
+  EXPORTS: class ReminderSources
+FILE: lib/features/notifications/domain/notification_ids.dart
+  USED_BY (1): lib/features/notifications/domain/notification_plan.dart
+FILE: lib/features/notifications/domain/notification_plan/reminder_inputs.dart
+  EXPORTS: class TaskReminderInput, class EventReminderInput, class HabitReminderInput, class PrayerReminderInput, class MorningBriefInput, class ReminderInputs
+FILE: lib/features/notifications/domain/notification_plan/scheduled_record.dart
+  EXPORTS: class ScheduledRecord, class NotificationDiff
+FILE: lib/features/notifications/domain/notification_plan.dart
+  EXPORTS: class PlannedNotification
+  PARTS: lib/features/notifications/domain/notification_plan/reminder_inputs.dart, lib/features/notifications/domain/notification_plan/scheduled_record.dart
+FILE: lib/features/onboarding/presentation/onboarding_screen.dart
+  EXPORTS: class OnboardingScreen
+FILE: lib/features/prayer/application/prayer_providers.dart
+  EXPORTS: provider todayPrayersProvider, provider prayerFocusLinkProvider
+FILE: lib/features/prayer/domain/prayer_calc.dart
+  USED_BY (1): lib/features/prayer/domain/prayer_cities.dart
+FILE: lib/features/prayer/domain/prayer_cities.dart
+  EXPORTS: class PrayerCity
+FILE: lib/features/prayer/presentation/next_prayer_chip.dart
+  EXPORTS: class NextPrayerChip
+FILE: lib/features/prayer/presentation/prayer_labels.dart
+  USED_BY (2): lib/features/prayer/presentation/next_prayer_chip.dart, lib/features/prayer/presentation/prayer_sheet.dart
+FILE: lib/features/prayer/presentation/prayer_sheet.dart
+  USED_BY (1): lib/features/prayer/presentation/next_prayer_chip.dart
+FILE: lib/features/projects/application/projects_providers.dart
+  EXPORTS: provider projectsRepositoryProvider, provider projectsProvider, provider projectByIdProvider, provider projectProgressProvider, provider milestonesRepositoryProvider, provider milestonesProvider
+FILE: lib/features/projects/data/milestones_repository.dart
+  EXPORTS: class MilestonesRepository
+FILE: lib/features/projects/data/projects_repository.dart
+  EXPORTS: class ProjectProgress, class ProjectDraft, class ProjectsRepository
+FILE: lib/features/projects/presentation/milestones_section.dart
+  EXPORTS: class MilestonesSection
+  USED_BY (1): lib/features/projects/presentation/project_detail_screen.dart
+FILE: lib/features/projects/presentation/project_detail_screen.dart
+  EXPORTS: provider _projectFocusProvider, provider _projectNotesProvider, class ProjectDetailScreen
+FILE: lib/features/projects/presentation/project_editor_sheet.dart
+  USED_BY (2): lib/features/projects/presentation/project_detail_screen.dart, lib/features/projects/presentation/projects_screen.dart
+FILE: lib/features/projects/presentation/project_visuals.dart
+  USED_BY (3): lib/features/projects/presentation/project_detail_screen.dart, lib/features/projects/presentation/project_editor_sheet.dart, lib/features/projects/presentation/projects_screen.dart
+FILE: lib/features/projects/presentation/projects_screen.dart
+  EXPORTS: class ProjectsScreen, class ProjectCard, class DeadlineLabel
+  USED_BY (2): lib/features/projects/presentation/milestones_section.dart, lib/features/projects/presentation/project_detail_screen.dart
+FILE: lib/features/reports/data/monthly_report.dart
+  EXPORTS: class MonthlyReport, class MonthlyReportService
+FILE: lib/features/reports/presentation/monthly_report_sheet.dart
+  EXPORTS: provider monthlyReportServiceProvider
+FILE: lib/features/search/application/search_providers.dart
+  EXPORTS: provider searchServiceProvider, provider searchResultsProvider, provider recentSearchesProvider
+FILE: lib/features/search/data/search_service.dart
+  EXPORTS: class SearchResult, class SearchService
+FILE: lib/features/search/presentation/search_screen/search_widgets.dart
+  EXPORTS: class HighlightedText
+FILE: lib/features/search/presentation/search_screen.dart
+  EXPORTS: class SearchScreen
+  PARTS: lib/features/search/presentation/search_screen/search_widgets.dart
+FILE: lib/features/settings/application/custom_words_provider.dart
+  EXPORTS: class CustomWordsNotifier, provider customWordsProvider
+FILE: lib/features/settings/application/settings_providers.dart
+  EXPORTS: provider settingsRepositoryProvider, provider initialSettingsProvider, provider settingsProvider, class SettingsController, provider notificationsBlockedProvider
+FILE: lib/features/settings/data/settings_repository/app_settings.dart
+  EXPORTS: class AppSettings
+FILE: lib/features/settings/data/settings_repository/focus_preset.dart
+  EXPORTS: class FocusPreset
+FILE: lib/features/settings/data/settings_repository/prayer_settings.dart
+  EXPORTS: class PrayerSettings
+FILE: lib/features/settings/data/settings_repository.dart
+  EXPORTS: class SettingsRepository
+  PARTS: lib/features/settings/data/settings_repository/app_settings.dart, lib/features/settings/data/settings_repository/focus_preset.dart, lib/features/settings/data/settings_repository/prayer_settings.dart, lib/features/settings/data/settings_repository/settings_json.dart
+FILE: lib/features/settings/presentation/appearance_extras.dart
+  EXPORTS: class AppearanceExtras
+  USED_BY (1): lib/features/settings/presentation/settings_screen.dart
+FILE: lib/features/settings/presentation/custom_words/custom_words_screen.dart
+  EXPORTS: class CustomWordsScreen
+FILE: lib/features/settings/presentation/dnd_tile.dart
+  EXPORTS: provider _dndAccessProvider, class DndTile
+  USED_BY (1): lib/features/settings/presentation/settings_screen.dart
+FILE: lib/features/settings/presentation/end_tone_sheet.dart
+  EXPORTS: class EndToneTile
+  USED_BY (1): lib/features/settings/presentation/settings_screen.dart
+FILE: lib/features/settings/presentation/error_log_sheet.dart
+  USED_BY (1): lib/features/settings/presentation/settings_screen.dart
+FILE: lib/features/settings/presentation/language_chips.dart
+  EXPORTS: class LanguageChips
+FILE: lib/features/settings/presentation/language_options.dart
+  EXPORTS: class LanguageOptionList
+  USED_BY (1): lib/features/settings/presentation/settings_screen.dart
+FILE: lib/features/settings/presentation/settings_screen.dart
+  EXPORTS: class SettingsScreen
+  PARTS: lib/features/settings/presentation/settings_screen/section.dart, lib/features/settings/presentation/settings_screen/care_section.dart, lib/features/settings/presentation/settings_screen/focus_section.dart, lib/features/settings/presentation/settings_screen/data_section.dart
+FILE: lib/features/settings/presentation/smart_review_time.dart
+  EXPORTS: provider usualStudyMinuteProvider, class SmartReviewTimeTile
+  USED_BY (1): lib/features/settings/presentation/settings_screen.dart
+FILE: lib/features/sounds/application/focus_sounds_link.dart
+  EXPORTS: provider focusSoundsLinkProvider
+FILE: lib/features/sounds/application/sound_presets.dart
+  EXPORTS: provider soundPresetsProvider, class SoundPresetsController
+  USED_BY (1): lib/features/sounds/application/focus_sounds_link.dart
+FILE: lib/features/sounds/application/sounds_controller.dart
+  EXPORTS: provider soundscapePlatformProvider, provider soundsControllerProvider, class SoundsController
+  USED_BY (2): lib/features/sounds/application/focus_sounds_link.dart, lib/features/sounds/application/sound_presets.dart
+FILE: lib/features/sounds/data/soundscape_platform.dart
+  EXPORTS: class ChannelSoundscape, class MemorySoundscape
+FILE: lib/features/sounds/domain/nature_sound.dart
+  EXPORTS: class MusicPick, class SoundMix
+  USED_BY (1): lib/features/sounds/domain/sound_preset.dart
+FILE: lib/features/sounds/domain/sound_preset.dart
+  EXPORTS: class SoundPreset
+FILE: lib/features/sounds/presentation/sounds_screen.dart
+  EXPORTS: class SoundsScreen
+FILE: lib/features/sounds/presentation/widgets/music_card.dart
+  EXPORTS: class MusicCard
+  USED_BY (1): lib/features/sounds/presentation/sounds_screen.dart
+FILE: lib/features/sounds/presentation/widgets/nature_sounds_strip.dart
+  EXPORTS: class NatureSoundsRow, class NatureSoundsPanel
+  USED_BY (1): lib/features/sounds/presentation/sounds_screen.dart
+FILE: lib/features/sounds/presentation/widgets/player_bar.dart
+  EXPORTS: class SoundPlayerBar
+  USED_BY (2): lib/features/sounds/presentation/sounds_screen.dart, lib/features/sounds/presentation/widgets/nature_sounds_strip.dart
+FILE: lib/features/sounds/presentation/widgets/presets_row.dart
+  EXPORTS: class SoundsExtras
+  USED_BY (2): lib/features/sounds/presentation/sounds_screen.dart, lib/features/sounds/presentation/widgets/player_bar.dart
+FILE: lib/features/sounds/presentation/widgets/sound_art.dart
+  EXPORTS: class SoundArt
+  PARTS: lib/features/sounds/presentation/widgets/sound_art_scenes.dart
+  USED_BY (2): lib/features/sounds/presentation/widgets/player_bar.dart, lib/features/sounds/presentation/widgets/sound_tile.dart
+FILE: lib/features/sounds/presentation/widgets/sound_tile.dart
+  EXPORTS: class SoundTile
+  USED_BY (5): lib/features/sounds/presentation/sounds_screen.dart, lib/features/sounds/presentation/widgets/music_card.dart, lib/features/sounds/presentation/widgets/nature_sounds_strip.dart, lib/features/sounds/presentation/widgets/player_bar.dart, lib/features/sounds/presentation/widgets/presets_row.dart
+FILE: lib/features/spaces/presentation/spaces_screen.dart
+  EXPORTS: class SpacesScreen
+FILE: lib/features/tasks/application/tasks_providers.dart
+  EXPORTS: provider tasksRepositoryProvider, provider tasksProvider, provider taskByIdProvider, provider subtasksProvider, provider checklistProvider, provider labelsProvider, provider taskLabelsProvider, provider blockersProvider, provider trackedSecondsProvider, provider categoriesProvider
+FILE: lib/features/tasks/data/tasks_repository/task_status.dart
+  EXPORTS: class TaskFilter, class TaskDraft, class TaskValidationException
+FILE: lib/features/tasks/data/tasks_repository.dart
+  EXPORTS: class TasksRepository
+  PARTS: lib/features/tasks/data/tasks_repository/task_status.dart, lib/features/tasks/data/tasks_repository/relations.dart
+  USED_BY (1): lib/features/tasks/data/tasks_transfer.dart
+FILE: lib/features/tasks/data/tasks_transfer.dart
+  EXPORTS: class TransferImportResult, class TasksTransfer
+FILE: lib/features/tasks/presentation/task_editor_screen/section.dart
+  EXPORTS: class GlowDotLite
+FILE: lib/features/tasks/presentation/task_editor_screen.dart
+  EXPORTS: provider _notesForTaskProvider, class TaskEditorScreen
+  PARTS: lib/features/tasks/presentation/task_editor_screen/task_editor_screen_state.dart, lib/features/tasks/presentation/task_editor_screen/section.dart, lib/features/tasks/presentation/task_editor_screen/linked_notes.dart, lib/features/tasks/presentation/task_editor_screen/task_editor_actions.dart
+FILE: lib/features/tasks/presentation/tasks_screen.dart
+  EXPORTS: provider tasksTabProvider, class TasksScreen
+  PARTS: lib/features/tasks/presentation/tasks_screen/tab_controller.dart, lib/features/tasks/presentation/tasks_screen/filter_sheet.dart
+FILE: lib/features/tasks/presentation/tasks_transfer_sheet.dart
+  EXPORTS: provider tasksTransferProvider
+  USED_BY (1): lib/features/tasks/presentation/tasks_screen.dart
+FILE: lib/features/tasks/presentation/widgets/task_card_surface.dart
+  EXPORTS: class TaskCardSurface
+  USED_BY (1): lib/features/tasks/presentation/widgets/task_tile.dart
+FILE: lib/features/tasks/presentation/widgets/task_tile.dart
+  EXPORTS: class TaskTile, class CompletionOrb
+  USED_BY (2): lib/features/tasks/presentation/task_editor_screen.dart, lib/features/tasks/presentation/tasks_screen.dart
+FILE: lib/features/tasks/presentation/widgets/task_visuals.dart
+  USED_BY (3): lib/features/tasks/presentation/task_editor_screen.dart, lib/features/tasks/presentation/tasks_screen.dart, lib/features/tasks/presentation/widgets/task_tile.dart
+FILE: lib/features/trash/application/trash_providers.dart
+  EXPORTS: provider trashedTasksProvider, provider trashedNotesProvider, class TrashActions, provider trashActionsProvider
+FILE: lib/features/trash/presentation/trash_screen.dart
+  EXPORTS: class TrashScreen
+FILE: lib/l10n/custom/custom_words.dart
+  EXPORTS: class CustomWordsDelegate
+  PARTS: lib/l10n/custom/custom_l10n.g.dart
+FILE: lib/l10n/gen/app_localizations.dart
+  EXPORTS: class AppLocalizations
+  USED_BY (66): lib/l10n/gen/app_localizations_af.dart, lib/l10n/gen/app_localizations_ar.dart, lib/l10n/gen/app_localizations_az.dart, lib/l10n/gen/app_localizations_be.dart, lib/l10n/gen/app_localizations_bg.dart, lib/l10n/gen/app_localizations_bn.dart, lib/l10n/gen/app_localizations_bs.dart, lib/l10n/gen/app_localizations_ca.dart
+FILE: lib/l10n/gen/app_localizations_af.dart
+  EXPORTS: class AppLocalizationsAf
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_ar.dart
+  EXPORTS: class AppLocalizationsAr
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_az.dart
+  EXPORTS: class AppLocalizationsAz
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_be.dart
+  EXPORTS: class AppLocalizationsBe
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_bg.dart
+  EXPORTS: class AppLocalizationsBg
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_bn.dart
+  EXPORTS: class AppLocalizationsBn
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_bs.dart
+  EXPORTS: class AppLocalizationsBs
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_ca.dart
+  EXPORTS: class AppLocalizationsCa
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_cs.dart
+  EXPORTS: class AppLocalizationsCs
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_da.dart
+  EXPORTS: class AppLocalizationsDa
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_de.dart
+  EXPORTS: class AppLocalizationsDe
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_el.dart
+  EXPORTS: class AppLocalizationsEl
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_en.dart
+  EXPORTS: class AppLocalizationsEn, class AppLocalizationsEnGb
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_es.dart
+  EXPORTS: class AppLocalizationsEs, class AppLocalizationsEs419
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_et.dart
+  EXPORTS: class AppLocalizationsEt
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_eu.dart
+  EXPORTS: class AppLocalizationsEu
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_fa.dart
+  EXPORTS: class AppLocalizationsFa
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_fi.dart
+  EXPORTS: class AppLocalizationsFi
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_fil.dart
+  EXPORTS: class AppLocalizationsFil
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_fr.dart
+  EXPORTS: class AppLocalizationsFr, class AppLocalizationsFrCa
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_gl.dart
+  EXPORTS: class AppLocalizationsGl
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_gu.dart
+  EXPORTS: class AppLocalizationsGu
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_hi.dart
+  EXPORTS: class AppLocalizationsHi
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_hr.dart
+  EXPORTS: class AppLocalizationsHr
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_hu.dart
+  EXPORTS: class AppLocalizationsHu
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_hy.dart
+  EXPORTS: class AppLocalizationsHy
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_id.dart
+  EXPORTS: class AppLocalizationsId
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_is.dart
+  EXPORTS: class AppLocalizationsIs
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_it.dart
+  EXPORTS: class AppLocalizationsIt
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_ja.dart
+  EXPORTS: class AppLocalizationsJa
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_ka.dart
+  EXPORTS: class AppLocalizationsKa
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_kk.dart
+  EXPORTS: class AppLocalizationsKk
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_kn.dart
+  EXPORTS: class AppLocalizationsKn
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_ko.dart
+  EXPORTS: class AppLocalizationsKo
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_ky.dart
+  EXPORTS: class AppLocalizationsKy
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_lt.dart
+  EXPORTS: class AppLocalizationsLt
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_lv.dart
+  EXPORTS: class AppLocalizationsLv
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_mk.dart
+  EXPORTS: class AppLocalizationsMk
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_ml.dart
+  EXPORTS: class AppLocalizationsMl
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_mn.dart
+  EXPORTS: class AppLocalizationsMn
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_mr.dart
+  EXPORTS: class AppLocalizationsMr
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_ms.dart
+  EXPORTS: class AppLocalizationsMs
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_nb.dart
+  EXPORTS: class AppLocalizationsNb
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_ne.dart
+  EXPORTS: class AppLocalizationsNe
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_nl.dart
+  EXPORTS: class AppLocalizationsNl
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_pa.dart
+  EXPORTS: class AppLocalizationsPa
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_pl.dart
+  EXPORTS: class AppLocalizationsPl
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_pt.dart
+  EXPORTS: class AppLocalizationsPt, class AppLocalizationsPtPt
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_ro.dart
+  EXPORTS: class AppLocalizationsRo
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_ru.dart
+  EXPORTS: class AppLocalizationsRu
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_si.dart
+  EXPORTS: class AppLocalizationsSi
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_sk.dart
+  EXPORTS: class AppLocalizationsSk
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_sl.dart
+  EXPORTS: class AppLocalizationsSl
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_sq.dart
+  EXPORTS: class AppLocalizationsSq
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_sr.dart
+  EXPORTS: class AppLocalizationsSr
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_sv.dart
+  EXPORTS: class AppLocalizationsSv
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_sw.dart
+  EXPORTS: class AppLocalizationsSw
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_ta.dart
+  EXPORTS: class AppLocalizationsTa
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_te.dart
+  EXPORTS: class AppLocalizationsTe
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_th.dart
+  EXPORTS: class AppLocalizationsTh
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_tr.dart
+  EXPORTS: class AppLocalizationsTr
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_uk.dart
+  EXPORTS: class AppLocalizationsUk
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_ur.dart
+  EXPORTS: class AppLocalizationsUr
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_uz.dart
+  EXPORTS: class AppLocalizationsUz
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_vi.dart
+  EXPORTS: class AppLocalizationsVi
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/l10n/gen/app_localizations_zh.dart
+  EXPORTS: class AppLocalizationsZh, class AppLocalizationsZhHant
+  USED_BY (1): lib/l10n/gen/app_localizations.dart
+FILE: lib/shared/widgets/async_value_view.dart
+  EXPORTS: class AsyncValueView, class SliverAsyncValueView
+  USED_BY (1): lib/shared/widgets/task_picker.dart
+FILE: lib/shared/widgets/dialogs.dart
+  USED_BY (1): lib/shared/share_text.dart
+FILE: lib/shared/widgets/mic_button.dart
+  EXPORTS: provider speechInputProvider, class MicButton
+FILE: lib/shared/widgets/module_scaffold.dart
+  EXPORTS: class ModuleScaffold
+FILE: lib/shared/widgets/pickers.dart
+  EXPORTS: class ColorSwatchPicker
+FILE: lib/shared/widgets/transfer_sheet.dart
+  EXPORTS: class ExportGroup

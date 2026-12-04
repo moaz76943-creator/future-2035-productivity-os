@@ -40,9 +40,17 @@ void main() {
     // Header art, quick actions and banners sit above the focus card: scroll to it first.
     await tester.scrollUntilVisible(find.text(l10n.dashFocusToday), 300);
     expect(find.text(l10n.dashFocusToday), findsOneWidget);
-    await tester.drag(find.byType(Scrollable).first, const Offset(0, 6000)); // back to the top
+    // Back up to the header (the customize button lives there, lazily built).
+    // The header art exposes it as a labelled button (no tooltip).
+    final customize = find.byWidgetPredicate(
+      (w) => w is Semantics && w.properties.label == l10n.actionCustomize,
+    );
+    for (var i = 0; i < 40 && customize.evaluate().isEmpty; i++) {
+      await tester.drag(find.byType(CustomScrollView), const Offset(0, 400));
+      await tester.pump();
+    }
     await settle(tester);
-    await tester.tap(find.byTooltip(l10n.actionCustomize));
+    await tester.tap(customize);
     await settle(tester);
     await tester.tap(find.widgetWithText(SwitchListTile, l10n.dashSectionFocus));
     await settle(tester);

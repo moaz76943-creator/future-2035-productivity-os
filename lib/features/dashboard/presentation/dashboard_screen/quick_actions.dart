@@ -79,6 +79,10 @@ class _ActionArt extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final lux = context.lux;
+    final style = (context.text.titleSmall ?? const TextStyle()).copyWith(
+      height: 1.2,
+      color: lux.ink,
+    );
     return InkWell(
       borderRadius: BorderRadius.circular(Radii.lg),
       onTap: onTap,
@@ -96,12 +100,18 @@ class _ActionArt extends StatelessWidget {
           ),
           Padding(
             padding: const EdgeInsets.symmetric(vertical: Space.xs),
-            child: Text(
-              label,
-              textAlign: TextAlign.center,
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
-              style: context.text.titleSmall?.copyWith(height: 1.2, color: lux.ink),
+            // Always two lines tall, so every card has the same height whatever the language.
+            child: SizedBox(
+              height: MediaQuery.textScalerOf(context).scale(style.fontSize ?? 14) * 1.2 * 2,
+              child: Center(
+                child: Text(
+                  label,
+                  textAlign: TextAlign.center,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: style,
+                ),
+              ),
             ),
           ),
         ],

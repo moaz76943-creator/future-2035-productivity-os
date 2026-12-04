@@ -4,6 +4,24 @@
 # Usage: bash tool/release.sh [--no-trigger]
 set -euo pipefail
 
+# SMART_CI_GATE
+if [ "${1:-}" != "--force" ] && command -v gh >/dev/null 2>&1; then
+  ci_info=$(gh run list --branch claude-dev --limit 10 --json databaseId,status,conclusion,workflowName \
+    --jq '([.[] | select(.workflowName == "Android APK CI")][0] // empty) | "\(.status)|\(.conclusion)|\(.databaseId)"' || true)
+  if [ -n "$ci_info" ]; then
+    ci_status=$(printf "%s" "$ci_info" | cut -d"|" -f1)
+    ci_conclusion=$(printf "%s" "$ci_info" | cut -d"|" -f2)
+    ci_id=$(printf "%s" "$ci_info" | cut -d"|" -f3)
+    if [ "$ci_status" != "completed" ] || [ "$ci_conclusion" != "success" ]; then
+      echo "[RELEASE BLOCKED] Android APK CI on claude-dev is not green yet ($ci_status/$ci_conclusion, run $ci_id)."
+      echo "Wait for it to finish, or inspect errors with: bash tool/last_error.sh $ci_id"
+      echo "To bypass intentionally, run: bash tool/release.sh --force"
+      exit 1
+    fi
+  fi
+fi
+
+
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT_DIR"
 
