@@ -50,6 +50,7 @@ for root in [pathlib.Path("lib/l10n"), pathlib.Path("packs")]:
 JSONEOF
 fi
 
+python3 tool/code_xray.py >/dev/null
 bash tool/check_all.sh >/dev/null
 python3 tool/check_parts.py >/dev/null
 

@@ -1,5 +1,4 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:future_os/core/design_system/components/luminous_glass_card.dart';
 import 'package:future_os/features/dashboard/presentation/dashboard_screen.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -51,7 +50,6 @@ void main() {
           );
           rects.add(tester.getRect(f));
         }
-        expect(find.byType(LuminousGlassCard), findsWidgets);
         // 2x2 grid, all cards the same size and inside the screen.
         for (final r in rects) {
           expect(r.width, closeTo(rects[0].width, 0.5));

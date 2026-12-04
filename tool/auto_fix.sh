@@ -12,7 +12,7 @@ fi
 
 PROMPT="اقرأ AGENTS.md أولاً. أصلح هذا الخطأ القادم من GitHub Actions بأقل تعديل ممكن وبحد أقصى 400 سطر للملف، ثم تحقق من عدم كسر القواعد:\n$ERR_REPORT"
 if command -v claude >/dev/null 2>&1; then
-  claude -p "$PROMPT"
+  gemini -p "$PROMPT"
 elif command -v gemini >/dev/null 2>&1; then
   gemini -p "$PROMPT"
 fi
