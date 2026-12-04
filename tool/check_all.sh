@@ -15,6 +15,10 @@ if [ -f "tool/check_file_size.py" ]; then
   python3 tool/check_file_size.py
 fi
 
+if [ -f "tool/gen_ui_map.py" ]; then
+  python3 tool/gen_ui_map.py --check
+fi
+
 if [ -f "tool/check_parts.py" ]; then
   python3 tool/check_parts.py
 fi
