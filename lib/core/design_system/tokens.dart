@@ -50,9 +50,7 @@ abstract final class Palette {
     coral,
     rose,
     lavender,
-    Color(0xFF14B8A6),
     Color(0xFF0EA5A0),
-    Color(0xFF0D7A7E),
     Color(0xFFE76F51),
   ];
 }
