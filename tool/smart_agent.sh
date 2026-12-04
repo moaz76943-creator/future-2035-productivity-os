@@ -26,11 +26,21 @@ AGENT_CMD="${AGENT:-${DEFAULT_AGENT:-gemini}}"
 
 run_model() {
   local prompt="$1"
-  if [ "$AGENT_CMD" = "claude" ]; then
-    claude -p "$prompt"
-  else
-    gemini -p "$prompt"
-  fi
+  local candidates=("$AGENT_CMD" gemini opencode claude)
+  local tried=""
+  for cmd in "${candidates[@]}"; do
+    case " $tried " in *" $cmd "*) continue ;; esac
+    tried="$tried $cmd"
+    command -v "$cmd" >/dev/null 2>&1 || continue
+    if [ "$cmd" = "opencode" ]; then
+      opencode run "$prompt" && return 0
+    else
+      "$cmd" -p "$prompt" && return 0
+    fi
+    echo "[!] $cmd failed or hit quota, switching to next agent..."
+  done
+  echo "[FAIL] No working AI agent succeeded."
+  return 1
 }
 
 if [ "$HEAL_ONLY" -eq 0 ]; then
