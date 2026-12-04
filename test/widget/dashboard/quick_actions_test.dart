@@ -15,6 +15,13 @@ Future<void> _open(WidgetTester tester, String locale, Size size) async {
   addTearDown(() => closeEnv(tester, env));
 }
 
+/// The label may touch the card's edge (it spans the card width): compare inclusively.
+bool _inside(Rect inner, Rect outer) =>
+    inner.left >= outer.left - 0.5 &&
+    inner.top >= outer.top - 0.5 &&
+    inner.right <= outer.right + 0.5 &&
+    inner.bottom <= outer.bottom + 0.5;
+
 void main() {
   for (final (locale, size) in [
     ('en', const Size(320, 640)),
@@ -69,7 +76,7 @@ void main() {
       final text = tester.getRect(
         find.descendant(of: find.byKey(Key(k)), matching: find.byType(Text)),
       );
-      expect(card.contains(text.topLeft) && card.contains(text.bottomRight), isTrue, reason: k);
+      expect(_inside(text, card), isTrue, reason: k);
     }
   });
 
@@ -86,7 +93,7 @@ void main() {
         final text = tester.getRect(
           find.descendant(of: find.byKey(Key(k)), matching: find.byType(Text)),
         );
-        expect(card.contains(text.topLeft) && card.contains(text.bottomRight), isTrue, reason: k);
+        expect(_inside(text, card), isTrue, reason: k);
       }
     });
   }
