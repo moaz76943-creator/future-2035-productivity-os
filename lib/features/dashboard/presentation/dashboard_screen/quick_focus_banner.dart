@@ -8,6 +8,17 @@ class _QuickFocusBanner extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final subtitle = '${l10n.focusModePomodoro} · ${l10n.focusMinutesLabel(25)}';
+    // The plant sits on the left of the art; mirror only the picture in LTR so
+    // the text (start side) always lands on the clean teal side.
+    final ltr = Directionality.of(context) == TextDirection.ltr;
+    final image = Image.asset(
+      DeepFocusAssets.quickFocusPlant,
+      filterQuality: FilterQuality.high,
+      isAntiAlias: true,
+      fit: BoxFit.cover,
+      excludeFromSemantics: true,
+      errorBuilder: (_, _, _) => const SizedBox.shrink(),
+    );
     return Padding(
       padding: const EdgeInsets.fromLTRB(Space.sm, Space.xs, Space.sm, 0),
       child: Semantics(
@@ -20,26 +31,20 @@ class _QuickFocusBanner extends StatelessWidget {
             color: DeepFocusVisuals.tealPrimary,
             child: InkWell(
               onTap: () => context.push(Routes.focus),
-              child: SizedBox(
-                height: 96,
+              child: AspectRatio(
+                aspectRatio: 2172 / 724,
                 child: Stack(
                   fit: StackFit.expand,
                   children: [
-                    Image.asset(
-                      DeepFocusAssets.quickFocusPlant,
-                      filterQuality: FilterQuality.high,
-                      isAntiAlias: true,
-                      fit: BoxFit.cover,
-                      excludeFromSemantics: true,
-                      errorBuilder: (_, _, _) => const SizedBox.shrink(),
-                    ),
-                    // Scrim: darker on the text side, fading out toward the scene.
+                    ltr ? Transform.flip(flipX: true, child: image) : image,
+                    // Soft teal scrim on the text side only, fading out before the plant.
                     const DecoratedBox(
                       decoration: BoxDecoration(
                         gradient: LinearGradient(
-                          begin: AlignmentDirectional.centerStart,
-                          end: AlignmentDirectional.centerEnd,
-                          colors: [Color(0xCC062E30), Color(0x66062E30), Color(0x00062E30)],
+                          begin: AlignmentDirectional.centerEnd,
+                          end: AlignmentDirectional.centerStart,
+                          colors: [Color(0x00062E30), Color(0x33062E30), Color(0x55062E30)],
+                          stops: [0.0, 0.5, 1.0],
                         ),
                       ),
                     ),
@@ -48,6 +53,7 @@ class _QuickFocusBanner extends StatelessWidget {
                       child: Row(
                         children: [
                           Expanded(
+                            flex: 56,
                             child: Column(
                               mainAxisAlignment: MainAxisAlignment.center,
                               crossAxisAlignment: CrossAxisAlignment.start,
@@ -69,6 +75,7 @@ class _QuickFocusBanner extends StatelessWidget {
                               ],
                             ),
                           ),
+                          const Spacer(flex: 44),
                         ],
                       ),
                     ),

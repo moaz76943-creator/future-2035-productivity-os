@@ -24,12 +24,18 @@ class _HomeBanners extends ConsumerWidget {
         ? l10n.habitsNothingToday
         : l10n.habitsTodaySummary(habitsDone, habits.length);
 
-    Widget banner(String key, String asset, String title, String subtitle, String route) =>
+    Widget banner(
+      String key,
+      _BannerArt art,
+      String title,
+      String subtitle,
+      String route,
+    ) =>
         Padding(
           padding: const EdgeInsets.only(top: Space.sm),
           child: _HomeBanner(
             key: Key(key),
-            asset: asset,
+            art: art,
             title: title,
             subtitle: subtitle,
             onTap: () => context.push(route),
@@ -45,35 +51,35 @@ class _HomeBanners extends ConsumerWidget {
             children: [
               banner(
                 'homeBannerCalendar',
-                DeepFocusAssets.bannerCalendar,
+                _BannerArt.calendar,
                 l10n.calendarTitle,
                 calendarSub,
                 Routes.calendar,
               ),
               banner(
                 'homeBannerGoals',
-                DeepFocusAssets.bannerGoals,
+                _BannerArt.goals,
                 l10n.goalsTitle,
                 l10n.goalTitleHint,
                 Routes.goals,
               ),
               banner(
                 'homeBannerNotes',
-                DeepFocusAssets.bannerNotes,
+                _BannerArt.notes,
                 l10n.notesTitle,
                 notesSub,
                 Routes.notes,
               ),
               banner(
                 'homeBannerHabits',
-                DeepFocusAssets.bannerHabits,
+                _BannerArt.habits,
                 l10n.habitsTitle,
                 habitsSub,
                 Routes.habits,
               ),
               banner(
                 'homeBannerSounds',
-                DeepFocusAssets.bannerSounds,
+                _BannerArt.sounds,
                 l10n.soundsTitle,
                 l10n.soundsHint,
                 Routes.sounds,
@@ -86,19 +92,39 @@ class _HomeBanners extends ConsumerWidget {
   }
 }
 
-/// 540x146 banner art: the 3D icon sits on the left third. In RTL the text
-/// takes the clean right side as is; in LTR only the picture is mirrored so
-/// the text (at the start side) never covers the artwork.
+/// Full-resolution banner art with its exact pixel size, so the card ratio
+/// always equals the picture ratio (no stretch, no crop). [textFlex] is the
+/// share (out of 100) of the clean area next to the artwork that holds text.
+enum _BannerArt {
+  calendar(DeepFocusAssets.bannerCalendar, 2078, 757, 40),
+  goals(DeepFocusAssets.bannerGoals, 2149, 732, 50),
+  notes(DeepFocusAssets.bannerNotes, 2172, 724, 36),
+  habits(DeepFocusAssets.bannerHabits, 2172, 724, 54),
+  sounds(DeepFocusAssets.bannerSounds, 2172, 724, 41);
+
+  const _BannerArt(this.asset, this.width, this.height, this.textFlex);
+
+  final String asset;
+  final int width;
+  final int height;
+  final int textFlex;
+
+  double get aspectRatio => width / height;
+}
+
+/// The 3D artwork sits on the left. In RTL the text takes the clean right
+/// side as is; in LTR only the picture is mirrored so the text (at the start
+/// side, from [Directionality.of]) never covers the artwork.
 class _HomeBanner extends StatelessWidget {
   const _HomeBanner({
     super.key,
-    required this.asset,
+    required this.art,
     required this.title,
     required this.subtitle,
     required this.onTap,
   });
 
-  final String asset;
+  final _BannerArt art;
   final String title;
   final String subtitle;
   final VoidCallback onTap;
@@ -108,7 +134,7 @@ class _HomeBanner extends StatelessWidget {
     final lux = context.lux;
     final ltr = Directionality.of(context) == TextDirection.ltr;
     final image = Image.asset(
-      asset,
+      art.asset,
       filterQuality: FilterQuality.high,
       isAntiAlias: true,
       fit: BoxFit.cover,
@@ -120,7 +146,7 @@ class _HomeBanner extends StatelessWidget {
       label: '$title, $subtitle',
       excludeSemantics: true,
       child: AspectRatio(
-        aspectRatio: 540 / 146,
+        aspectRatio: art.aspectRatio,
         child: Stack(
           fit: StackFit.expand,
           children: [
@@ -137,7 +163,7 @@ class _HomeBanner extends StatelessWidget {
                     child: Row(
                       children: [
                         Expanded(
-                          flex: 62,
+                          flex: art.textFlex,
                           // Shrinks (never clips) when a large font would not fit the fixed-ratio art.
                           child: LayoutBuilder(
                             builder: (context, box) => FittedBox(
@@ -173,7 +199,7 @@ class _HomeBanner extends StatelessWidget {
                             ),
                           ),
                         ),
-                        const Spacer(flex: 38),
+                        Spacer(flex: 100 - art.textFlex),
                       ],
                     ),
                   ),
