@@ -136,29 +136,39 @@ class _HomeBanner extends StatelessWidget {
                       children: [
                         Expanded(
                           flex: 62,
-                          child: Column(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Text(
-                                title,
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
-                                style: context.text.titleMedium?.copyWith(
-                                  color: DeepFocusVisuals.textDark,
-                                  fontWeight: FontWeight.w800,
+                          // Shrinks (never clips) when a large font would not fit the fixed-ratio art.
+                          child: LayoutBuilder(
+                            builder: (context, box) => FittedBox(
+                              fit: BoxFit.scaleDown,
+                              alignment: AlignmentDirectional.centerStart,
+                              child: SizedBox(
+                                width: box.maxWidth,
+                                child: Column(
+                                  mainAxisAlignment: MainAxisAlignment.center,
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      title,
+                                      maxLines: 1,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: context.text.titleMedium?.copyWith(
+                                        color: DeepFocusVisuals.textDark,
+                                        fontWeight: FontWeight.w800,
+                                      ),
+                                    ),
+                                    const SizedBox(height: 2),
+                                    Text(
+                                      subtitle,
+                                      maxLines: 2,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: context.text.bodySmall?.copyWith(
+                                        color: DeepFocusVisuals.textDark.withValues(alpha: 0.82),
+                                      ),
+                                    ),
+                                  ],
                                 ),
                               ),
-                              const SizedBox(height: 2),
-                              Text(
-                                subtitle,
-                                maxLines: 2,
-                                overflow: TextOverflow.ellipsis,
-                                style: context.text.bodySmall?.copyWith(
-                                  color: DeepFocusVisuals.textDark.withValues(alpha: 0.82),
-                                ),
-                              ),
-                            ],
+                            ),
                           ),
                         ),
                         const Spacer(flex: 38),
