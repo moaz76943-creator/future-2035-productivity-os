@@ -47,6 +47,16 @@ jobs:
           channel: stable
           cache: true
 
+      - name: Cache Pub packages and Gradle
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.pub-cache
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: emu-${{ runner.os }}-${{ hashFiles('pubspec.lock', 'tool/bootstrap_android_wrapper.sh') }}
+          restore-keys: emu-${{ runner.os }}-
+
       - name: Bootstrap missing Gradle wrapper
         run: bash tool/bootstrap_android_wrapper.sh
 
