@@ -100,9 +100,6 @@ final routerProvider = Provider<GoRouter>((ref) {
             ],
           ),
           StatefulShellBranch(
-            routes: [GoRoute(path: Routes.calendar, builder: (_, _) => const CalendarScreen())],
-          ),
-          StatefulShellBranch(
             routes: [GoRoute(path: Routes.spaces, builder: (_, _) => const SpacesScreen())],
           ),
         ],
@@ -121,6 +118,8 @@ final routerProvider = Provider<GoRouter>((ref) {
         (s) => EventEditorScreen(start: _parseDate(s.uri.queryParameters['start'])),
       ),
       page('/event/:id', (s) => EventEditorScreen(eventId: s.pathParameters['id'])),
+      // The calendar is no longer a tab: it opens full screen above the tabs.
+      page(Routes.calendar, (_) => const CalendarScreen()),
       page(Routes.projects, (_) => const ProjectsScreen()),
       page('/projects/:id', (s) => ProjectDetailScreen(projectId: s.pathParameters['id']!)),
       page(Routes.notes, (_) => const NotesScreen()),

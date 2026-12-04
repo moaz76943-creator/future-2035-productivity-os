@@ -39,6 +39,7 @@
     "dashSectionAgenda",
     "focusMinutesShort",
     "hijriDate",
+    "homeBannerNotes",
     "moduleNotes",
     "notesTitle",
     "prayerDhuhr",
@@ -202,6 +203,7 @@
   "gl": [
     "focusMinutesShort",
     "hijriDate",
+    "homeBannerNotes",
     "prayerDhuhr",
     "prayerFajr",
     "prayerIsha",
@@ -222,6 +224,7 @@
     "dashSectionAgenda",
     "focusModeCountUp",
     "focusModeCountdown",
+    "homeBannerNotes",
     "prayerMethodIsna",
     "tasksFilterLabel"
   ],
@@ -349,6 +352,8 @@
     "assistantModel",
     "calendarTitle",
     "focusMinutesShort",
+    "homeBannerGoals",
+    "homeBannerNotes",
     "navCalendar",
     "noteFormatLink",
     "prayerDhuhr",
@@ -421,5 +426,11 @@
     "prayerIsha",
     "prayerMaghrib",
     "prayerMethodSingapore"
+  ],
+  "es": [
+    "homeBannerNotes"
+  ],
+  "pt": [
+    "homeBannerNotes"
   ]
 }

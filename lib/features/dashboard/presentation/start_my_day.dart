@@ -134,7 +134,7 @@ class _MyDaySheet extends ConsumerWidget {
             next == null
                 ? l10n.myDayNoEvents
                 : l10n.myDayNextEvent(next.event.title, context.fmt.time(next.start)),
-            () => go(Routes.calendar, tab: true),
+            () => go(Routes.calendar),
           ),
           if (habits.isNotEmpty)
             row(

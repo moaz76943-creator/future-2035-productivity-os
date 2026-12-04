@@ -23,7 +23,6 @@ class AppShell extends StatelessWidget {
       (NavGlyphKind.tasks, l10n.navTasks),
       (NavGlyphKind.cards, l10n.navCards),
       (NavGlyphKind.focus, l10n.navFocus),
-      (NavGlyphKind.calendar, l10n.navCalendar),
       (NavGlyphKind.spaces, l10n.navSpaces),
     ];
     return DeepFocusMeshScaffold(

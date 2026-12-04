@@ -239,7 +239,7 @@ class _AgendaSection extends ConsumerWidget {
     if (items == null || items.isEmpty) return const SizedBox.shrink();
     return _Section(
       title: l10n.dashAgenda,
-      onSeeAll: () => context.go(Routes.calendar),
+      onSeeAll: () => context.push(Routes.calendar),
       child: Column(
         children: [
           for (final o in items.take(4))

@@ -82,7 +82,6 @@ void main() {
         Routes.tasks,
         Routes.flashcards,
         Routes.focus,
-        Routes.calendar,
         Routes.spaces,
       };
       if (tabs.contains(s.route)) {

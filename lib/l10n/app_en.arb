@@ -7066,5 +7066,27 @@
         "type": "String"
       }
     }
+  },
+  "homeBannerGoals": "Active: {count}",
+  "@homeBannerGoals": {
+    "description": "Home banner subtitle under Goals: number of active goals",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeBannerNotes": "Total: {count}",
+  "@homeBannerNotes": {
+    "description": "Home banner subtitle under Notes: total number of notes",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeBannerSounds": "Calm sounds for deep focus",
+  "@homeBannerSounds": {
+    "description": "Home banner subtitle under Sounds"
   }
 }
