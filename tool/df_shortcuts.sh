@@ -1,3 +1,7 @@
+unalias dfcheck dfdoctor dfprovider dfsave dfwatch dfundo dfgo dfgetapk dfmenu dfimg dfimgcut dfimgbg 2>/dev/null || true
+dfcheck() {
+  cd ~/projects/future-2035-productivity-os && bash tool/check_all.sh
+}
 unalias dfdoctor dfprovider dfsave dfwatch dfundo dfgo dfgetapk dfmenu dfimg dfimgcut dfimgbg 2>/dev/null || true
 # >>> DEEPFOCUS_COMFORT_SUITE >>>
 alias dfgem='python3 ~/projects/future-2035-productivity-os/tool/gemini_radar.py list'
@@ -28,15 +32,17 @@ dfprovider() {
 }
 
 dfsave() {
-  cd ~/projects/future-2035-productivity-os && dfcheck && git add -A
-  if git diff --cached | grep -Eq '(AIza[0-9A-Za-z_-]{30,}|sk-[A-Za-z0-9]{20,}|gsk_[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{20,})'; then
-    echo "BLOCKED: Secret key detected! Unstaging..."
+  cd ~/projects/future-2035-productivity-os || return 1
+  dfcheck || return 1
+  git add -A
+  if git diff --cached | grep -Eq '(AIza[0-9A-Za-z_-]{30,}|sk-[A-Za-z0-9]{20,}|gsk_[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,})'; then
+    echo "BLOCKED: Secret key detected in staged changes! Unstaging..."
     git reset HEAD >/dev/null
     return 1
   fi
-  (git diff --cached --quiet || git commit -m "${*:-chore: update}") && git pull --rebase origin claude-dev && git push origin claude-dev && echo "SAVED_AND_PUSHED_OK"
+  git diff --cached --quiet || git commit -m "${*:-chore: update}"
+  git pull --rebase --autostash origin claude-dev && git push origin claude-dev && echo "SAVED_AND_PUSHED_OK"
 }
-
 dfwatch() {
   cd ~/projects/future-2035-productivity-os
   rid=$(gh run list --branch claude-dev --limit 1 --json databaseId --jq ".[0].databaseId // empty")

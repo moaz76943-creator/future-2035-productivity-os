@@ -14,6 +14,37 @@ permissions:
   contents: write
 
 jobs:
+  vocab-media-parallel:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content-packs
+      - name: Sync Media Worker Script
+        run: git fetch origin claude-dev --depth=1 && git checkout origin/claude-dev -- tool/ai/packs/vocab_media_worker.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q pillow
+      - name: Generate Sharia-Safe Commercial Vocab Media (Parallel)
+        env:
+          GEMINI_IMAGE_KEYS: ${{ secrets.GEMINI_IMAGE_KEYS }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+        run: python3 tool/ai/packs/vocab_media_worker.py --batch 15 --workers 3
+      - name: Commit Audited Commercial Media
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add packs/media packs/media_manifest.json packs/media_policy.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(media): add audited commercial vocab assets"
+            for i in 1 2 3 4; do
+              git pull --rebase -X ours origin content-packs && git push origin content-packs && break
+              sleep $((i * 2))
+            done
+          fi
   packs:
     runs-on: ubuntu-latest
     timeout-minutes: 28

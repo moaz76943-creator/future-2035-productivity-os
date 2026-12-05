@@ -53,23 +53,39 @@ def is_concept_allowed(concept, policy):
 def collect_eligible_concepts(policy, limit):
     concepts = []
     seen = set()
+    def _try_add(raw_c):
+        c = (raw_c or "").strip().lower()
+        slug = re.sub(r"[^a-z0-9_-]+", "_", c).strip("_")
+        if not slug or slug in seen or (MEDIA_DIR / f"{slug}.webp").exists():
+            return
+        seen.add(slug)
+        if is_concept_allowed(c, policy):
+            concepts.append((slug, c))
+
     for name in ("master_g1.csv", "master_g2.csv", "master_g3.csv"):
         fp = ROOT / "packs" / name
-        if not fp.exists():
-            continue
-        with fp.open("r", encoding="utf-8", errors="ignore") as f:
-            for row in csv.DictReader(f):
-                c = (row.get("concept") or row.get("en") or "").strip().lower()
-                slug = re.sub(r"[^a-z0-9_-]+", "_", c).strip("_")
-                if not slug or slug in seen:
-                    continue
-                seen.add(slug)
-                if (MEDIA_DIR / f"{slug}.webp").exists():
-                    continue
-                if is_concept_allowed(c, policy):
-                    concepts.append((slug, c))
+        if fp.exists():
+            with fp.open("r", encoding="utf-8", errors="ignore") as f:
+                for row in csv.DictReader(f):
+                    _try_add(row.get("concept") or row.get("en"))
                     if len(concepts) >= limit:
                         return concepts
+
+    packs_dir = ROOT / "packs"
+    if packs_dir.exists():
+        for jf in sorted(packs_dir.glob("*.json")):
+            if jf.name in ("media_policy.json", "media_manifest.json"):
+                continue
+            try:
+                payload = json.loads(jf.read_text(encoding="utf-8", errors="ignore"))
+                rows = payload if isinstance(payload, list) else payload.get("items", payload.get("words", []))
+                for row in rows:
+                    if isinstance(row, dict):
+                        _try_add(row.get("concept") or row.get("en") or row.get("word"))
+                        if len(concepts) >= limit:
+                            return concepts
+            except Exception:
+                continue
     return concepts
 
 def rotate_models_then_keys(models, keys, fn):
@@ -80,7 +96,7 @@ def rotate_models_then_keys(models, keys, fn):
             try:
                 return fn(m, k), m, idx
             except urllib.error.HTTPError as e:
-                if e.code in (403, 429, 503):
+                if e.code in (400, 403, 429, 503):
                     continue
                 raise
             except Exception:
