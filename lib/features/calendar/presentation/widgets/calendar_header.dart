@@ -43,7 +43,7 @@ class CalendarHeader extends StatelessWidget {
     const bar = 56.0;
     const switcher = 60.0;
     final height = top + bar + switcher + Space.md + 22;
-    return SizedBox(
+    return Directionality(textDirection: Directionality.maybeOf(context) ?? TextDirection.ltr, child: SizedBox(
       height: height,
       child: Stack(
         fit: StackFit.expand,
@@ -167,6 +167,6 @@ class _IconBadge extends StatelessWidget {
         radius: 16,
         child: Icon(Icons.calendar_month_rounded, size: 28, color: Colors.white),
       ),
-    );
+    ));
   }
 }

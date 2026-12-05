@@ -26,7 +26,7 @@ class SelectedDayCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return LuminousGlassCard(
+    return Directionality(textDirection: Directionality.maybeOf(context) ?? TextDirection.ltr, child: LuminousGlassCard(
       key: const Key('calendarDayCard'),
       accentColor: CalendarColors.tealLight,
       padding: const EdgeInsetsDirectional.fromSTEB(Space.md, Space.md, Space.md, Space.lg),
@@ -204,6 +204,6 @@ class _NewEventButton extends StatelessWidget {
           ),
         ),
       ),
-    );
+    ));
   }
 }
