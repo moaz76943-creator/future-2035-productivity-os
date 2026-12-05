@@ -61,6 +61,8 @@ class _QuickAddState extends ConsumerState<_QuickAdd> {
       // The whole bar focuses the field: the text itself is only one line tall.
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,
+        // Pointer-only helper: the text field inside carries the semantics.
+        excludeFromSemantics: true,
         onTap: _focus.requestFocus,
         child: DecoratedBox(
           decoration: _glassDecoration(radius: 30),

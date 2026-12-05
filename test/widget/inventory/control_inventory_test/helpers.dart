@@ -136,7 +136,7 @@ String _signature(WidgetTester tester, GoRouter router) {
     final d = node.getSemanticsData();
     final f = d.flagsCollection;
     buf.write(
-      '[${d.label}/${d.value}/${f.isSelected}${f.isChecked}${f.isToggled}${f.isExpanded}'
+      '[${d.label}/${d.value}/${d.tooltip}/${f.isSelected}${f.isChecked}${f.isToggled}${f.isExpanded}'
       '${f.isFocused}${f.isEnabled}/${d.actions}]',
     );
     node.visitChildren((c) {
