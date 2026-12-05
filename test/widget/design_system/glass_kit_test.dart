@@ -101,6 +101,71 @@ void main() {
         handle.dispose();
       });
 
+      testWidgets('title bar, art divider and art badge render', (tester) async {
+        await tester.pumpWidget(
+          _host(
+            const Column(
+              children: [
+                GlassTitleBar(title: 'Languages', trailing: Text('3')),
+                GlassArtDivider(),
+                GlassArtBadge(label: '42', art: GlassArt.badgeNew),
+              ],
+            ),
+            dir,
+          ),
+        );
+        expect(find.text('Languages'), findsOneWidget);
+        expect(find.text('42'), findsOneWidget);
+        final bar = tester.widget<Image>(
+          find.descendant(of: find.byType(GlassTitleBar), matching: find.byType(Image)),
+        );
+        expect(bar.matchTextDirection, isTrue);
+        expect(tester.takeException(), isNull);
+      });
+
+      testWidgets('quick card taps and keeps the art ratio', (tester) async {
+        var taps = 0;
+        await tester.pumpWidget(
+          _host(
+            GlassQuickCard(
+              background: GlassArt.quickCardLanguages,
+              icon: GlassArt.learnLanguages,
+              title: 'Learn languages',
+              subtitle: 'Word packs',
+              onTap: () => taps++,
+            ),
+            dir,
+          ),
+        );
+        final size = tester.getSize(find.byType(GlassQuickCard));
+        expect(size.width / size.height, closeTo(GlassArt.quickCardLanguages.aspectRatio, 0.01));
+        await tester.tap(find.text('Learn languages'));
+        expect(taps, 1);
+        expect(tester.takeException(), isNull);
+      });
+
+      testWidgets('glass icon button has a 48dp target and taps', (tester) async {
+        var taps = 0;
+        await tester.pumpWidget(
+          _host(
+            Center(
+              child: GlassIconButton(
+                art: GlassArt.optionsButton,
+                size: 32,
+                semanticLabel: 'Options',
+                onPressed: () => taps++,
+              ),
+            ),
+            dir,
+          ),
+        );
+        final size = tester.getSize(find.byType(GlassIconButton));
+        expect(size.width, greaterThanOrEqualTo(48));
+        expect(size.height, greaterThanOrEqualTo(48));
+        await tester.tap(find.byType(GlassIconButton));
+        expect(taps, 1);
+      });
+
       testWidgets('section header and divider render', (tester) async {
         await tester.pumpWidget(
           _host(

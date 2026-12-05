@@ -19,10 +19,6 @@ abstract final class DeepFocusAssets {
   static const String quickEvent = 'assets/images/home_cards/calendar.png';
   static const String quickGoal = 'assets/images/home_cards/goals.png';
   static const String homeHeaderMountains = 'assets/images/home_header/header_mountains.png';
-  static const String navHomeActive = 'assets/images/home_nav/nav_home_active.png';
-  static const String navSpaces = 'assets/images/home_nav/nav_spaces.png';
-  static const String navFocus = 'assets/images/home_nav/nav_focus.png';
-  static const String navFlashcards = 'assets/images/home_nav/nav_flashcards.png';
   static const String bannerCalendar = 'assets/images/home_banners/calendar.png';
   static const String bannerGoals = 'assets/images/home_banners/goals.png';
   static const String bannerNotes = 'assets/images/home_banners/notes.png';
@@ -43,17 +39,36 @@ abstract final class DeepFocusAssets {
   static const String dailyLightning = 'assets/images/glass/daily_challenge_lightning.webp';
   static const String dailyCalendar = 'assets/images/glass/daily_calendar_icon.webp';
   static const String startNowButton = 'assets/images/glass/start_now_button.webp';
-  static const String playButtonGlass = 'assets/images/glass/play_button_glass.webp';
   static const String newGroupButton = 'assets/images/glass/new_group_button.webp';
   static const String readyDecksIcon = 'assets/images/glass/ready_decks_icon.webp';
   static const String learnLanguagesIcon = 'assets/images/glass/learn_languages_icon.webp';
   static const String glassCardFrame = 'assets/images/glass/glass_card_frame.webp';
+  static const String playButtonGlow = 'assets/images/glass/play_button_glow.webp';
+  static const String optionsButtonGlass = 'assets/images/glass/options_button_glass.webp';
 
-  // Bottom-nav glass icons (Home/Spaces/pill not received yet; AppShell still
-  // uses the `nav*` set above until the whole set can be swapped together).
+  // Language sections, quick-card backgrounds and badges (text is always code).
+  static const String languageTitleBar = 'assets/images/glass/language_title_bar.webp';
+  static const String goldDivider = 'assets/images/glass/gold_divider.webp';
+  static const String quickCardLanguagesBg = 'assets/images/glass/quick_card_languages_bg.webp';
+  static const String quickCardReadyDecksBg = 'assets/images/glass/quick_card_ready_decks_bg.webp';
+  static const String badgeCountPill = 'assets/images/glass/badge_count_pill.webp';
+  static const String badgeNewPill = 'assets/images/glass/badge_new_pill.webp';
+
+  // Static ring art (arc baked at about half): decoration only. Real progress
+  // is `GlassProgressRing`, drawn in code.
+  static const String ringArtTeal = 'assets/images/glass/ring_art_teal.webp';
+  static const String ringArtLavender = 'assets/images/glass/ring_art_lavender.webp';
+  static const String ringArtMint = 'assets/images/glass/ring_art_mint.webp';
+
+  // Bottom-nav glass set (AppShell): five icons, the active-item backdrop, and
+  // the bar pill (registered, not used: the bar itself is a code-drawn panel).
+  static const String navHomeGlass = 'assets/images/home_nav/nav_home_icon.webp';
+  static const String navSpacesGlass = 'assets/images/home_nav/nav_spaces_icon.webp';
   static const String navFocusGlass = 'assets/images/home_nav/nav_focus_icon.webp';
   static const String navFlashcardsGlass = 'assets/images/home_nav/nav_flashcards_icon.webp';
   static const String navTasksGlass = 'assets/images/home_nav/nav_tasks_icon.webp';
+  static const String navActiveItemBg = 'assets/images/home_nav/nav_active_item_bg.webp';
+  static const String navBarGlassPill = 'assets/images/home_nav/nav_bar_glass_pill.webp';
 
   // Scenery and ornaments.
   static const String sceneryLakeBanner = 'assets/images/scenery/scenery_lake_banner.webp';

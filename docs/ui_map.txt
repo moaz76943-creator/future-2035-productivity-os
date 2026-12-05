@@ -10,7 +10,7 @@
     92 lib/app/routing/deep_links.dart
     22 lib/app/routing/navigation.dart
     43 lib/app/routing/routes.dart  [Routes]
-   176 lib/app/shell/app_shell.dart  [AppShell,ShellScope,NavClearFab]
+   194 lib/app/shell/app_shell.dart  [AppShell,ShellScope,NavClearFab]
     83 lib/app/shell/nav_icons.dart  [NavGlyphKind,NavGlyph,_NavGlyphPainter]
    137 lib/core/ads/bottom_banner_ad_widget.dart  [BottomBannerAdWidget,_BottomBannerAdWidgetState]
    373 lib/core/backup/backup_service.dart  [BackupService,BackupError,BackupException]
@@ -49,7 +49,7 @@
     62 lib/core/speech/audio_service.dart  [PlatformAudioClipPlayer]
    150 lib/core/speech/tts_service.dart  [TtsResult,TtsVoice,PlatformTtsService]
    139 lib/core/text/text_normalizer.dart  [TextNormalizer]
-   173 lib/core/theme/deep_focus_visuals.dart  [DeepFocusAssets,DeepFocusVisuals]
+   188 lib/core/theme/deep_focus_visuals.dart  [DeepFocusAssets,DeepFocusVisuals]
     55 lib/core/time/clock.dart  [Clock,SystemClock,FixedClock]
     42 lib/core/time/hijri.dart  [HijriDay]
    125 lib/core/transfer/markdown_doc.dart  [MarkdownDoc,PlainDoc]
@@ -61,12 +61,14 @@
    130 lib/core/widgets/deep_focus_glass.dart  [DeepFocusMeshScaffold,DeepFocusGlassCard,DeepFocusAssetIcon]
    116 lib/core/widgets/glass_kit/daily_challenge_banner.dart  [DailyChallengeBanner]
    106 lib/core/widgets/glass_kit/deck_cover_card.dart  [DeckCoverCard]
-    83 lib/core/widgets/glass_kit/glass_art.dart  [GlassArt,GlassArtImage]
+   103 lib/core/widgets/glass_kit/glass_art.dart  [GlassArt,GlassArtImage]
     58 lib/core/widgets/glass_kit/glass_frame_card.dart  [GlassFrameCard]
-    12 lib/core/widgets/glass_kit/glass_kit.dart
+    14 lib/core/widgets/glass_kit/glass_kit.dart
    102 lib/core/widgets/glass_kit/glass_pill_button.dart  [GlassPillButton,_GlassPillButtonState]
    144 lib/core/widgets/glass_kit/glass_progress_ring.dart  [GlassTone,GlassProgressRing,_GlassRingPainter]
+   148 lib/core/widgets/glass_kit/glass_quick_card.dart  [GlassQuickCard,GlassIconButton,_GlassIconButtonState]
    104 lib/core/widgets/glass_kit/glass_section_header.dart  [GlassSectionHeader,GlassDivider,_GoldDiamond]
+   120 lib/core/widgets/glass_kit/glass_title_bar.dart  [GlassTitleBar,GlassArtDivider,GlassArtBadge]
     15 lib/features/analytics/application/analytics_providers.dart
    289 lib/features/analytics/data/analytics_service.dart  [AnalyticsRange,DayValue,ProjectSlice]
     33 lib/features/analytics/domain/weekly_recap.dart  [WeeklyRecap]

@@ -63,10 +63,14 @@ Pictures are transparent WebP without text; labels, counters, badges and rings a
 | Role | Files | Widget |
 | --- | --- | --- |
 | Deck covers | `assets/images/decks/` (English B1, daily words, chemistry, world capitals) | `DeckCoverCard` + `DeckCover` |
-| Header / daily round / controls | `assets/images/glass/` (flashcards icon, lightning, calendar, start pill, play, new-group pill, ready decks, learn languages, frame) | `DailyChallengeBanner`, `GlassPillButton`, `GlassFrameCard` |
-| Bottom-nav glass icons | `assets/images/home_nav/nav_{focus,flashcards,tasks}_icon.webp` | not wired yet: AppShell swaps all five together once Home/Spaces/pill arrive |
-| Scenery and ornaments | `assets/images/scenery/` (lake banner, vertical background, blossom corner, lotus bottom) | `GlassArtImage` |
-| Progress, counts, section titles | drawn in code | `GlassProgressRing` (`GlassTone`), `GlassCountBadge`, `GlassSectionHeader`, `GlassDivider` |
+| Header / daily round | `glass/` header_flashcards, daily_challenge_lightning, daily_calendar, start_now_button | `DailyChallengeBanner`, `GlassPillButton` |
+| Controls | `glass/` play_button_glow, options_button_glass, new_group_button | `GlassIconButton`, `GlassPillButton` |
+| Language sections | `glass/` language_title_bar (gem mirrors in RTL), gold_divider | `GlassTitleBar`, `GlassArtDivider` (code variants: `GlassSectionHeader`, `GlassDivider`) |
+| Quick cards | `glass/` quick_card_{languages,ready_decks}_bg + learn_languages_icon / ready_decks_icon | `GlassQuickCard` (wired in `DecksScreen`) |
+| Badges | `glass/` badge_count_pill, badge_new_pill | `GlassArtBadge` (code variant: `GlassCountBadge`) |
+| Progress rings | drawn in code; `ring_art_{teal,lavender,mint}` are static art (arc baked at ~50%), decoration only | `GlassProgressRing` (`GlassTone`) |
+| Bottom nav | `home_nav/` nav_{home,tasks,flashcards,focus,spaces}_icon, nav_active_item_bg (selected backdrop, cropped to a capsule); nav_bar_glass_pill registered, unused (the bar is a code `GlassPanel`) | wired in `AppShell` |
+| Scenery | `scenery/` lake banner, vertical background, blossom corner, lotus bottom | `GlassArtImage` |
 
 Palette (`DeepFocusVisuals`): pearl F4FAFF, glassBlue DFF2FE, aqua 82DCE0, emerald 087F80,
 lavender E9E3FF, mint BFEEDC, gold E9C36D, inkDeep 173A43. Light only; no dark surfaces.

@@ -10,3 +10,5 @@ export 'glass_frame_card.dart';
 export 'glass_pill_button.dart';
 export 'glass_progress_ring.dart';
 export 'glass_section_header.dart';
+export 'glass_quick_card.dart';
+export 'glass_title_bar.dart';
