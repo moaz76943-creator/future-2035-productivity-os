@@ -22,9 +22,6 @@ class AppLocalizationsHu extends AppLocalizations {
   String get navFocus => 'Fókusz';
 
   @override
-  String get navCalendar => 'Naptár';
-
-  @override
   String get navSpaces => 'Terek';
 
   @override
@@ -4327,7 +4324,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Válaszd a Pomodorót, a visszaszámlálót vagy a szabad időt, és nyomd meg az Indítást; a szünetek automatikusan következhetnek. A Beállításokban kiválaszthatod a záróhangot, bekapcsolhatod a Ne zavarjanak fókusz közben módot, és minden munkamenethez lejátszhatod a természeti hangokat.';
+      'Válaszd a Pomodorót, a visszaszámlálót vagy a szabad időt, és nyomd meg az Indítást; a szünetek automatikusan következhetnek. A fókusz képernyőn a munkamenet-terv alatt választhatod ki a záróhangot és az egyes munkamenetek természeti hangjait. A Ne zavarjanak módot fókusz közben a Beállításokban kapcsolhatod be.';
 
   @override
   String get faqSoundsQ => 'Keverhetek természeti hangokat?';
@@ -5103,4 +5100,194 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Arany';
+
+  @override
+  String get gameSentenceTitle => 'Egészítsd ki a mondatot';
+
+  @override
+  String get gameNeedSentences =>
+      'A játékhoz adj hozzá legalább 4 kártyát, amelynek példamondata tartalmazza a szót.';
+
+  @override
+  String get gameStatsTitle => 'Játékok';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count kör',
+      one: '1 kör',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Mik a játékok?';
+
+  @override
+  String get faqGamesA =>
+      'Hat játék gyakorolja a paklit anélkül, hogy az ismétlési ütemtervedhez nyúlna. A napi kör az összes pakli legnehezebb kártyáit keveri. Az érmek a legjobb eredményedet mutatják: bronz 60%, ezüst 80%, arany 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Hívj meg egy barátot';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'A(z) \"$game\" játékban $total-ból $right jó lett. Le tudsz győzni?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'A napi kör készen áll';
+
+  @override
+  String get notifDailyRoundBody => 'Egy rövid játék frissen tartja a szavaidat.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Napi kör emlékeztető';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Naponta egyszer, csak ha 4 kártyával lehet játszani. Alapértelmezés szerint kikapcsolva.';
+
+  @override
+  String get packTopicHome => 'Otthon';
+
+  @override
+  String get packTopicLife => 'Élet';
+
+  @override
+  String get packTopicStudy => 'Tanulás';
+
+  @override
+  String get packTopicWorld => 'Világ';
+
+  @override
+  String get packTopicStudyWork => 'Tanulás és munka';
+
+  @override
+  String get packTopicDailyLife => 'Hétköznapok';
+
+  @override
+  String get packTopicBasics => 'Alapok';
+
+  @override
+  String get packTopicAdvanced => 'Haladó témák';
+
+  @override
+  String get packTopicTravel => 'Utazás';
+
+  @override
+  String get packTopicWork => 'Munka';
+
+  @override
+  String get packTopicHealth => 'Egészség';
+
+  @override
+  String get packTopicCareerTravel => 'Karrier és utazás';
+
+  @override
+  String get packTopicSocietyTech => 'Társadalom és technológia';
+
+  @override
+  String get packTopicFoodDrink => 'Étel és ital';
+
+  @override
+  String get notifBriefTitle => 'A napod';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Mai feladatok: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Ismétlendő kártyák: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Következő ima: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Reggeli összefoglaló';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'A mai feladatok, az ismétlendő kártyák és a következő ima egy értesítésben';
+
+  @override
+  String get settingsMorningBriefTime => 'Összefoglaló ideje';
+
+  @override
+  String get reviewTrickyWord => 'Nehéz szó';
+
+  @override
+  String get reviewCalmVisuals => 'Szemkímélő mód';
+
+  @override
+  String get reviewTravelMode => 'Utazó mód';
+
+  @override
+  String get engagePromptTitle => 'Segít a Deep Focus?';
+
+  @override
+  String get engagePromptBody =>
+      'Ha segít a tanulásban, egy gyors értékelés vagy a barátoddal való megosztás sokat jelent.';
+
+  @override
+  String get engageRate => 'Alkalmazás értékelése';
+
+  @override
+  String get engageDone => 'Ne kérdezz újra';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Épp most fejeztem be egy $minutes perces, zavartalan fókuszülést a Deep Focusban 🎯\nTanulási időzítő, okos kártyák és napi tervező internet nélkül is:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Okosabban tanulok a Deep Focusszal — offline Pomodoro időzítő, okos kártyák és feladatok egyetlen nyugodt appban 📚✨\nPróbáld ki ingyen a Google Playen:';
+
+  @override
+  String engageShareStreak(int days) {
+    return '$days napos tanulási sorozatot értem el a Deep Focusban 📚✨\nÉpítsd ki ingyen a fókuszszokásodat:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Megosztom a Deep Focusszal készített tanulási jegyzeteimet 📖💡\nTöltsd le ingyen a Google Playről, és tanulj okosabban offline:';
+
+  @override
+  String get engageShareChallenge =>
+      'A mai tanulási kihívás: hány perc fókuszt bírsz ki? ⏱️🚀\nCsatlakozz hozzám a Deep Focuson (ingyenes offline időzítő és kártyák):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Megszereztem a „$badge” jelvényt a Deep Focusban 🏅\nÉpítsd ki ingyen a fókuszszokásodat:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days napos tanulási sorozat!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 óra fókusz';
+
+  @override
+  String get engageBadgeCards => '100 kártya átismételve';
+
+  @override
+  String get engageInviteStudy => 'Hívj meg egy barátot közös tanulásra';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Ezen a héten $time koncentráltam a Deep Focus-szal 📚✨\nAlakítsd ki az összpontosítás szokását ingyen:';
+  }
+
+  @override
+  String get flashSubtitle => 'Rendezd a kártyáidat, és tanulj okosan';
 }

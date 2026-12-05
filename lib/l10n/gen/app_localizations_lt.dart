@@ -22,9 +22,6 @@ class AppLocalizationsLt extends AppLocalizations {
   String get navFocus => 'Fokusas';
 
   @override
-  String get navCalendar => 'Kalendorius';
-
-  @override
   String get navSpaces => 'Erdvės';
 
   @override
@@ -4398,7 +4395,7 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Pasirinkite Pomodoro, atgalinį skaičiavimą ar laisvą laiką ir paspauskite „Pradėti“; pertraukos gali prasidėti automatiškai. Nustatymuose galite pasirinkti pabaigos garsą, įjungti „Netrukdyti“ fokusuojantis ir leisti gamtos garsus su kiekviena sesija.';
+      'Pasirinkite Pomodoro, atgalinį skaičiavimą ar laisvą laiką ir paspauskite „Pradėti“; pertraukos gali prasidėti automatiškai. Fokusavimo ekrane po sesijų planu pasirinkite pabaigos garsą ir kiekvienos sesijos gamtos garsus. „Netrukdyti“ fokusuojantis įjunkite Nustatymuose.';
 
   @override
   String get faqSoundsQ => 'Ar galiu maišyti gamtos garsus?';
@@ -5176,4 +5173,196 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Auksas';
+
+  @override
+  String get gameSentenceTitle => 'Užbaik sakinį';
+
+  @override
+  String get gameNeedSentences =>
+      'Norėdamas žaisti šį žaidimą, pridėk bent 4 korteles, kurių pavyzdys turi žodį.';
+
+  @override
+  String get gameStatsTitle => 'Žaidimai';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count raundų',
+      many: '$count raundo',
+      few: '$count raundai',
+      one: '$count raundas',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Kas yra žaidimai?';
+
+  @override
+  String get faqGamesA =>
+      'Šeši žaidimai lavina kaladę neliesdami tavo kartojimo grafiko. Dienos raundas sumaišo sunkiausias visų kaladžių korteles. Medaliai rodo geriausią rezultatą: bronza 60 %, sidabras 80 %, auksas 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Pakviesk draugą';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Žaidime \"$game\" gavau $right iš $total. Ar gali mane įveikti?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Dienos raundas paruoštas';
+
+  @override
+  String get notifDailyRoundBody => 'Trumpas žaidimas išlaiko tavo žodžius šviežius.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Dienos raundo priminimas';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Kartą per dieną, tik kai galima žaisti su 4 kortelėmis. Pagal numatymą išjungta.';
+
+  @override
+  String get packTopicHome => 'Namai';
+
+  @override
+  String get packTopicLife => 'Gyvenimas';
+
+  @override
+  String get packTopicStudy => 'Mokslai';
+
+  @override
+  String get packTopicWorld => 'Pasaulis';
+
+  @override
+  String get packTopicStudyWork => 'Mokslai ir darbas';
+
+  @override
+  String get packTopicDailyLife => 'Kasdienis gyvenimas';
+
+  @override
+  String get packTopicBasics => 'Pagrindai';
+
+  @override
+  String get packTopicAdvanced => 'Sudėtingesnės temos';
+
+  @override
+  String get packTopicTravel => 'Kelionės';
+
+  @override
+  String get packTopicWork => 'Darbas';
+
+  @override
+  String get packTopicHealth => 'Sveikata';
+
+  @override
+  String get packTopicCareerTravel => 'Karjera ir kelionės';
+
+  @override
+  String get packTopicSocietyTech => 'Visuomenė ir technologijos';
+
+  @override
+  String get packTopicFoodDrink => 'Maistas ir gėrimai';
+
+  @override
+  String get notifBriefTitle => 'Jūsų diena';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Šiandienos užduotys: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kartotinos kortelės: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Kita malda: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Rytinė suvestinė';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Šiandienos užduotys, kartotinos kortelės ir kita malda viename pranešime';
+
+  @override
+  String get settingsMorningBriefTime => 'Suvestinės laikas';
+
+  @override
+  String get reviewTrickyWord => 'Sunkus žodis';
+
+  @override
+  String get reviewCalmVisuals => 'Akims patogumas';
+
+  @override
+  String get reviewTravelMode => 'Kelionės režimas';
+
+  @override
+  String get engagePromptTitle => 'Ar Deep Focus jums padeda?';
+
+  @override
+  String get engagePromptBody =>
+      'Jei padeda mokytis, greitas įvertinimas ar pasidalijimas su draugu mums labai svarbus.';
+
+  @override
+  String get engageRate => 'Įvertinti programėlę';
+
+  @override
+  String get engageDone => 'Daugiau neklausti';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Ką tik baigiau $minutes min. susikaupimo sesiją be blaškymosi programoje Deep Focus 🎯\nMokymosi laikmatis, išmaniosios kortelės ir dienos planuoklis be interneto:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Mokausi išmaniau su Deep Focus — Pomodoro laikmatis be interneto, išmaniosios kortelės ir užduotys vienoje ramioje programėlėje 📚✨\nIšbandykite nemokamai Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus pasiekiau $days dienų mokymosi seriją 📚✨\nSukurk susikaupimo įprotį nemokamai:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Dalinuosi mokymosi užrašais, sukurtais su Deep Focus 📖💡\nAtsisiųsk nemokamai iš Google Play ir mokykis išmaniau be interneto:';
+
+  @override
+  String get engageShareChallenge =>
+      'Šiandienos mokymosi iššūkis: kiek minučių susikaupimo gali įveikti? ⏱️🚀\nPrisijunk prie manęs Deep Focus (nemokamas laikmatis ir kortelės be interneto):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Gavau „$badge“ ženkliuką programoje Deep Focus 🏅\nSukurk susikaupimo įprotį nemokamai:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days dienų mokymosi serija!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 valandos susikaupimo';
+
+  @override
+  String get engageBadgeCards => '100 kortelių pakartota';
+
+  @override
+  String get engageInviteStudy => 'Pakviesk draugą mokytis kartu';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Šią savaitę su Deep Focus susikaupiau $time 📚✨\nIšsiugdyk susikaupimo įprotį nemokamai:';
+  }
+
+  @override
+  String get flashSubtitle => 'Sutvarkyk savo korteles ir mokykis išmaniai';
 }

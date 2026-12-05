@@ -22,9 +22,6 @@ class AppLocalizationsAf extends AppLocalizations {
   String get navFocus => 'Fokus';
 
   @override
-  String get navCalendar => 'Kalender';
-
-  @override
   String get navSpaces => 'Ruimtes';
 
   @override
@@ -4326,7 +4323,7 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Kies Pomodoro, ’n aftelling of oop tyd en druk Begin; pouses kan outomaties volg. In Instellings kan jy die eindklank kies, Moenie steur nie tydens fokus aanskakel en jou natuurklanke met elke sessie speel.';
+      'Kies Pomodoro, ’n aftelling of oop tyd en druk Begin; pouses kan outomaties volg. Onder die sessieplan op die Fokus-skerm kies jy die eindklank en die natuurklanke vir elke sessie. Skakel Moenie steur nie tydens fokus in Instellings aan.';
 
   @override
   String get faqSoundsQ => 'Kan ek natuurklanke meng?';
@@ -5098,4 +5095,194 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Goud';
+
+  @override
+  String get gameSentenceTitle => 'Voltooi die sin';
+
+  @override
+  String get gameNeedSentences =>
+      'Voeg minstens 4 kaartjies by waarvan die voorbeeldsin die woord bevat om hierdie speletjie te speel.';
+
+  @override
+  String get gameStatsTitle => 'Speletjies';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rondtes',
+      one: '1 ronde',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Wat is die speletjies?';
+
+  @override
+  String get faqGamesA =>
+      'Ses speletjies oefen \'n stel sonder om jou hersieningskedule te raak. Die Daaglikse ronde meng die moeilikste kaartjies van alle stelle. Medaljes wys jou beste telling: brons 60%, silwer 80%, goud 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Nooi \'n vriend';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Ek het $right uit $total in \"$game\" gekry. Kan jy my klop?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Die daaglikse ronde is gereed';
+
+  @override
+  String get notifDailyRoundBody => '\'n Kort speletjie hou jou woorde vars.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Daaglikse ronde-herinnering';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Een keer per dag, net as 4 kaartjies speelbaar is. Standaard af.';
+
+  @override
+  String get packTopicHome => 'Huis';
+
+  @override
+  String get packTopicLife => 'Lewe';
+
+  @override
+  String get packTopicStudy => 'Studie';
+
+  @override
+  String get packTopicWorld => 'Wêreld';
+
+  @override
+  String get packTopicStudyWork => 'Studie en werk';
+
+  @override
+  String get packTopicDailyLife => 'Daaglikse lewe';
+
+  @override
+  String get packTopicBasics => 'Basiese woorde';
+
+  @override
+  String get packTopicAdvanced => 'Gevorderde onderwerpe';
+
+  @override
+  String get packTopicTravel => 'Reis';
+
+  @override
+  String get packTopicWork => 'Werk';
+
+  @override
+  String get packTopicHealth => 'Gesondheid';
+
+  @override
+  String get packTopicCareerTravel => 'Loopbaan en reis';
+
+  @override
+  String get packTopicSocietyTech => 'Samelewing en tegnologie';
+
+  @override
+  String get packTopicFoodDrink => 'Kos en drank';
+
+  @override
+  String get notifBriefTitle => 'Jou dag';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Take vandag: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kaarte gereed: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Volgende gebed: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Oggendopsomming';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Vandag se take, kaarte om te hersien en die volgende gebed in een kennisgewing';
+
+  @override
+  String get settingsMorningBriefTime => 'Opsommingstyd';
+
+  @override
+  String get reviewTrickyWord => 'Moeilike woord';
+
+  @override
+  String get reviewCalmVisuals => 'Visuele gemak';
+
+  @override
+  String get reviewTravelMode => 'Reismodus';
+
+  @override
+  String get engagePromptTitle => 'Geniet jy Deep Focus?';
+
+  @override
+  String get engagePromptBody =>
+      'As dit jou studies help, beteken ’n vinnige gradering of ’n deel met ’n vriend baie.';
+
+  @override
+  String get engageRate => 'Gradeer die toep';
+
+  @override
+  String get engageDone => 'Moenie weer vra nie';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Het pas ’n fokussessie van $minutes minute sonder afleiding op Deep Focus voltooi 🎯\nStudietimer, slim flitskaarte en dagbeplanner, ook vanlyn:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Studeer slimmer met Deep Focus — vanlyn Pomodoro-timer, slim flitskaarte en take in een rustige toep 📚✨\nProbeer dit gratis op Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return '$days-dae studiereeks bereik op Deep Focus 📚✨\nBou jou fokusgewoonte gratis:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deel my studienotas wat met Deep Focus gemaak is 📖💡\nLaai gratis af op Google Play en studeer slimmer vanlyn:';
+
+  @override
+  String get engageShareChallenge =>
+      'Vandag se studie-uitdaging: hoeveel fokusminute kan jy voltooi? ⏱️🚀\nSluit by my aan op Deep Focus (gratis vanlyn-timer en flitskaarte):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Die “$badge”-kentekens op Deep Focus verdien 🏅\nBou jou fokusgewoonte gratis:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days-dae studiereeks!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 uur fokus';
+
+  @override
+  String get engageBadgeCards => '100 kaarte hersien';
+
+  @override
+  String get engageInviteStudy => 'Nooi ’n vriend om saam te studeer';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Hierdie week het ek $time gefokus op Deep Focus 📚✨\nBou jou fokusgewoonte gratis:';
+  }
+
+  @override
+  String get flashSubtitle => 'Organiseer jou kaarte en leer slim';
 }
