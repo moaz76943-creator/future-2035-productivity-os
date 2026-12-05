@@ -1,0 +1,1 @@
+- 12-05 08:04 task lib/features/spaces/presentation/spaces_screen.dart: no patch; Unused ModuleHue field: `_Space.hue` is supplied for every module (`ModuleHue.projects`, `ModuleHue.flashcards`, `ModuleHue.sounds`, etc.) but never read in `_F
