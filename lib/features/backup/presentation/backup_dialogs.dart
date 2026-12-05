@@ -42,10 +42,16 @@ class _PasswordDialogState extends State<_PasswordDialog> {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    final reveal = IconButton(
-      tooltip: _obscure ? l10n.backupShowPassword : l10n.backupHidePassword,
-      icon: Icon(_obscure ? Icons.visibility_rounded : Icons.visibility_off_rounded),
-      onPressed: () => setState(() => _obscure = !_obscure),
+    final revealLabel = _obscure ? l10n.backupShowPassword : l10n.backupHidePassword;
+    final reveal = Semantics(
+      label: revealLabel,
+      button: true,
+      toggled: !_obscure,
+      child: IconButton(
+        tooltip: revealLabel,
+        icon: Icon(_obscure ? Icons.visibility_rounded : Icons.visibility_off_rounded),
+        onPressed: () => setState(() => _obscure = !_obscure),
+      ),
     );
     return AlertDialog(
       title: Text(widget.confirm ? l10n.settingsBackup : l10n.settingsRestore),

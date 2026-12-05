@@ -68,12 +68,16 @@ class TaskCardSurface extends StatelessWidget {
               ),
           ],
         ),
-        child: InkWell(
-          borderRadius: radius,
-          onTap: onTap,
-          child: Padding(
-            padding: const EdgeInsetsDirectional.fromSTEB(Space.xs, Space.sm, Space.md, Space.sm),
-            child: child,
+        child: Semantics(
+          button: true,
+          enabled: true,
+          child: InkWell(
+            borderRadius: radius,
+            onTap: onTap,
+            child: Padding(
+              padding: const EdgeInsetsDirectional.fromSTEB(Space.xs, Space.sm, Space.md, Space.sm),
+              child: child,
+            ),
           ),
         ),
       ),
