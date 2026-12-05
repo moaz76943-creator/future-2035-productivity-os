@@ -58,17 +58,21 @@ extension _GameSummary on _CardGameScreenState {
               if (GameLevel.of(_best) case final level?) ...[
                 Icon(Icons.military_tech_rounded, color: _levelColor(level), size: 22),
                 const SizedBox(width: Space.xxs),
-                Text(
-                  _levelName(l10n, level),
-                  key: const Key('gameLevel'),
-                  style: context.text.titleSmall,
+                Flexible(
+                  child: Text(
+                    _levelName(l10n, level),
+                    key: const Key('gameLevel'),
+                    style: context.text.titleSmall,
+                  ),
                 ),
                 const SizedBox(width: Space.sm),
               ],
-              Text(
-                l10n.gameBest(_best),
-                key: const Key('gameBest'),
-                style: context.text.bodyMedium?.copyWith(color: context.lux.ink2),
+              Flexible(
+                child: Text(
+                  l10n.gameBest(_best),
+                  key: const Key('gameBest'),
+                  style: context.text.bodyMedium?.copyWith(color: context.lux.ink2),
+                ),
               ),
             ],
           ),
