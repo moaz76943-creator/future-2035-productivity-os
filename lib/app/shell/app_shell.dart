@@ -5,6 +5,7 @@ import '../../core/design_system/components/surfaces.dart';
 import '../../core/design_system/tokens.dart';
 import '../../core/theme/deep_focus_visuals.dart';
 import '../../core/widgets/deep_focus_glass.dart';
+import '../../core/widgets/glass_kit/glass_art.dart';
 import '../localization/app_format.dart';
 import 'nav_icons.dart';
 import '../../core/ads/bottom_banner_ad_widget.dart';
@@ -19,11 +20,11 @@ class AppShell extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final destinations = [
-      (NavGlyphKind.home, l10n.navHome, DeepFocusAssets.navHomeActive),
-      (NavGlyphKind.tasks, l10n.navTasks, null),
-      (NavGlyphKind.cards, l10n.navCards, DeepFocusAssets.navFlashcards),
-      (NavGlyphKind.focus, l10n.navFocus, DeepFocusAssets.navFocus),
-      (NavGlyphKind.spaces, l10n.navSpaces, DeepFocusAssets.navSpaces),
+      (NavGlyphKind.home, l10n.navHome, GlassArt.navHome),
+      (NavGlyphKind.tasks, l10n.navTasks, GlassArt.navTasks),
+      (NavGlyphKind.cards, l10n.navCards, GlassArt.navFlashcards),
+      (NavGlyphKind.focus, l10n.navFocus, GlassArt.navFocus),
+      (NavGlyphKind.spaces, l10n.navSpaces, GlassArt.navSpaces),
     ];
     return DeepFocusMeshScaffold(
       child: Scaffold(
@@ -73,7 +74,7 @@ class AppShell extends StatelessWidget {
                           backgroundColor: Colors.transparent,
                           surfaceTintColor: Colors.transparent,
                           elevation: 0,
-                          // The active capsule is drawn in the icon (slimmer than the default 64px one).
+                          // The active capsule is drawn by `_capsule` (slimmer than the default).
                           indicatorColor: Colors.transparent,
                           labelBehavior: NavigationDestinationLabelBehavior.alwaysShow,
                           selectedIndex: shell.currentIndex,
@@ -103,44 +104,61 @@ class AppShell extends StatelessWidget {
   }
 }
 
-/// Frosted-glass nav art: the PNG icon when the design has one (Home's active
-/// pill, Flashcards, Focus, Spaces), the vector glyph otherwise.
-Widget _navIcon(NavGlyphKind kind, String? asset, {required bool selected}) {
-  final broken = NavGlyph(
+/// Glass nav art: one picture per destination (the vector glyph is only the
+/// fallback if a file fails to load). The icons carry no direction, so RTL/LTR
+/// only changes the order of the tabs, which `NavigationBar` handles.
+Widget _navIcon(NavGlyphKind kind, GlassArt art, {required bool selected}) {
+  final fallback = NavGlyph(
     kind,
     color: selected ? DeepFocusVisuals.tealPrimary : DeepFocusVisuals.textMuted,
     selected: selected,
   );
-  Widget art(String a, double w, double h) => ExcludeSemantics(
-    child: Image.asset(
-      a,
-      filterQuality: FilterQuality.high,
-      isAntiAlias: true,
-      width: w,
-      height: h,
-      fit: BoxFit.contain,
-      errorBuilder: (_, _, _) => broken,
+  return _capsule(
+    ExcludeSemantics(
+      child: Image.asset(
+        art.asset,
+        filterQuality: FilterQuality.high,
+        isAntiAlias: true,
+        width: 28,
+        height: 28,
+        fit: BoxFit.contain,
+        errorBuilder: (_, _, _) => fallback,
+      ),
     ),
+    selected,
   );
-  if (asset == null) return _capsule(broken, selected);
-  if (kind == NavGlyphKind.home) {
-    // The active art is the whole pill with its icon; idle Home is the glyph.
-    return selected ? art(asset, 52, 33) : _capsule(broken, false);
-  }
-  return _capsule(art(asset, 26, 26), selected);
 }
 
-Widget _capsule(Widget child, bool selected) => Container(
-  width: 50,
-  height: 30,
-  alignment: Alignment.center,
-  decoration: selected
-      ? BoxDecoration(
-          borderRadius: BorderRadius.circular(DeepFocusVisuals.pillRadius),
-          color: DeepFocusVisuals.aquaGlow.withValues(alpha: 0.22),
-        )
-      : null,
-  child: child,
+/// Icon holder; the selected one sits on the glass active-item art (cropped to
+/// a capsule, never stretched) with a thin aqua rim.
+Widget _capsule(Widget child, bool selected) => SizedBox(
+  width: 56,
+  height: 32,
+  child: Stack(
+    alignment: Alignment.center,
+    children: [
+      if (selected)
+        Positioned.fill(
+          child: DecoratedBox(
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(DeepFocusVisuals.pillRadius),
+              border: Border.all(color: DeepFocusVisuals.aqua.withValues(alpha: 0.7)),
+            ),
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(DeepFocusVisuals.pillRadius),
+              child: Image.asset(
+                GlassArt.navActiveBg.asset,
+                fit: BoxFit.cover,
+                filterQuality: FilterQuality.high,
+                isAntiAlias: true,
+                excludeFromSemantics: true,
+              ),
+            ),
+          ),
+        ),
+      child,
+    ],
+  ),
 );
 
 /// Marks pages hosted inside the shell, whose body runs under the floating

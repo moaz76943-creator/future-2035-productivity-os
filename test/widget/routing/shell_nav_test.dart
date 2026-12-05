@@ -5,6 +5,7 @@ import 'package:future_os/app/routing/app_router.dart';
 import 'package:future_os/core/design_system/app_theme.dart';
 import 'package:future_os/core/providers/core_providers.dart';
 import 'package:future_os/core/security/secret_store.dart';
+import 'package:future_os/core/widgets/glass_kit/glass_art.dart';
 import 'package:future_os/features/notifications/application/notification_providers.dart';
 import 'package:future_os/features/settings/application/settings_providers.dart';
 import 'package:future_os/features/settings/data/settings_repository.dart';
@@ -50,6 +51,23 @@ void main() {
     expect(labels, [l10n.navHome, l10n.navTasks, l10n.navCards, l10n.navFocus, l10n.navSpaces]);
     expect(labels[bar.destinations.length ~/ 2], l10n.navCards);
     expect(bar.selectedIndex, 0);
+    // Every tab wears its glass picture (the vector glyph is only a fallback).
+    for (final art in [
+      GlassArt.navHome,
+      GlassArt.navTasks,
+      GlassArt.navFlashcards,
+      GlassArt.navFocus,
+      GlassArt.navSpaces,
+    ]) {
+      expect(
+        find.byWidgetPredicate((w) {
+          final image = w is Image ? w.image : null;
+          return image is AssetImage && image.assetName == art.asset;
+        }),
+        findsWidgets,
+        reason: art.name,
+      );
+    }
     await env.dispose();
   });
 }

@@ -53,3 +53,24 @@ left/right. Long labels: `FittedBox(fit: BoxFit.scaleDown)` or ellipsis, never f
   `hi-IN`): renders the main tabs, fails on overflow, writes `build/preview_*.png`.
   CI runs the same on every push (`.github/workflows/df-screens.yml`, screenshots as artifacts).
 - `flutter test test/widget/inventory/control_inventory_test.dart`: every visible control works.
+
+## Glass kit (picture-backed widgets)
+
+Pictures are transparent WebP without text; labels, counters, badges and rings are widgets in
+`lib/core/widgets/glass_kit/` (`import 'glass_kit.dart'`). Paths: `DeepFocusAssets`; sizes:
+`GlassArt` (checked against the files by `tool/check_assets.py`).
+
+| Role | Files | Widget |
+| --- | --- | --- |
+| Deck covers | `assets/images/decks/` (English B1, daily words, chemistry, world capitals) | `DeckCoverCard` + `DeckCover` |
+| Header / daily round | `glass/` header_flashcards, daily_challenge_lightning, daily_calendar, start_now_button | `DailyChallengeBanner`, `GlassPillButton` |
+| Controls | `glass/` play_button_glow, options_button_glass, new_group_button | `GlassIconButton`, `GlassPillButton` |
+| Language sections | `glass/` language_title_bar (gem mirrors in RTL), gold_divider | `GlassTitleBar`, `GlassArtDivider` (code variants: `GlassSectionHeader`, `GlassDivider`) |
+| Quick cards | `glass/` quick_card_{languages,ready_decks}_bg + learn_languages_icon / ready_decks_icon | `GlassQuickCard` (wired in `DecksScreen`) |
+| Badges | `glass/` badge_count_pill, badge_new_pill | `GlassArtBadge` (code variant: `GlassCountBadge`) |
+| Progress rings | drawn in code; `ring_art_{teal,lavender,mint}` are static art (arc baked at ~50%), decoration only | `GlassProgressRing` (`GlassTone`) |
+| Bottom nav | `home_nav/` nav_{home,tasks,flashcards,focus,spaces}_icon, nav_active_item_bg (selected backdrop, cropped to a capsule); the bar stays a code-drawn `GlassPanel` (no stretched art) | wired in `AppShell` |
+| Scenery | `scenery/` lake banner, vertical background, blossom corner, lotus bottom | `GlassArtImage` |
+
+Palette (`DeepFocusVisuals`): pearl F4FAFF, glassBlue DFF2FE, aqua 82DCE0, emerald 087F80,
+lavender E9E3FF, mint BFEEDC, gold E9C36D, inkDeep 173A43. Light only; no dark surfaces.

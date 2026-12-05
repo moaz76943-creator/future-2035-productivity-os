@@ -14,9 +14,13 @@ class DeckShortcutCard extends StatelessWidget {
     required this.subtitle,
     required this.color,
     required this.onTap,
+    this.leading,
   });
 
   final IconData icon;
+
+  /// Optional picture (e.g. a glass-kit art) shown instead of the icon orb.
+  final Widget? leading;
   final String title;
   final String subtitle;
   final Color color;
@@ -55,16 +59,21 @@ class DeckShortcutCard extends StatelessWidget {
               padding: const EdgeInsets.all(Space.md),
               child: Row(
                 children: [
-                  Container(
-                    width: 48,
-                    height: 48,
-                    decoration: BoxDecoration(
-                      shape: BoxShape.circle,
-                      color: color,
-                      boxShadow: [BoxShadow(color: color.withValues(alpha: 0.35), blurRadius: 12)],
+                  if (leading != null)
+                    SizedBox.square(dimension: 48, child: leading)
+                  else
+                    Container(
+                      width: 48,
+                      height: 48,
+                      decoration: BoxDecoration(
+                        shape: BoxShape.circle,
+                        color: color,
+                        boxShadow: [
+                          BoxShadow(color: color.withValues(alpha: 0.35), blurRadius: 12),
+                        ],
+                      ),
+                      child: Icon(icon, color: Colors.white, size: 26),
                     ),
-                    child: Icon(icon, color: Colors.white, size: 26),
-                  ),
                   const SizedBox(width: Space.md),
                   Expanded(
                     child: Column(
