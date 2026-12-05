@@ -107,9 +107,9 @@ def generate_raw_image(concept, keys):
     pol = load_policy()
     tpl = pol.get(
         "prompt_template",
-        "Cinematic photorealistic studio macro photograph of a single inanimate object or natural scene representing '{concept}', "
-        "isolated on a pure solid white #FFFFFF background, crisp bright natural daylight, ultra-detailed real-world textures, centered 1:1 square composition. "
-        "STRICTLY FORBIDDEN: glass art, 3D illustration, cartoon, pastel background, collages, humans, faces, hands, animals, birds, fish, insects, living creatures, statues, religious symbols, dark backgrounds, text, letters, watermarks."
+        "Clean, natural, visually soothing educational flashcard illustration of a single everyday inanimate object or peaceful natural scene representing '{concept}'. "
+        "Soft matte daylight colors, gentle low-contrast shading, clear recognizable silhouette, tight centered framing filling 80% of the 1:1 square frame on a clean soft off-white #F8FAFC background. "
+        "Original royalty-free artwork. STRICTLY FORBIDDEN: humans, faces, hands, body parts, animals, birds, fish, insects, living creatures, statues, religious symbols, dark or black backgrounds, clutter, text, letters, watermarks."
     )
     prompt = tpl.replace("{concept}", concept)
     def _call(m, k):
@@ -146,10 +146,10 @@ def vision_sharia_audit(webp_bytes, concept, keys):
 
 def to_webp(raw_bytes):
     from PIL import Image
-    im = Image.open(io.BytesIO(raw_bytes)).convert("RGBA")
-    im.thumbnail((512, 512), Image.LANCZOS)
+    im = Image.open(io.BytesIO(raw_bytes)).convert("RGB")
+    im.thumbnail((320, 320), Image.LANCZOS)
     buf = io.BytesIO()
-    im.save(buf, format="WEBP", quality=85, method=6)
+    im.save(buf, format="WEBP", quality=74, method=6)
     return buf.getvalue()
 
 def process_one(slug, concept, img_keys, vis_keys):

@@ -90,6 +90,8 @@
     "magic",
     "zodiac"
   ],
-  "prompt_template": "Cinematic photorealistic studio macro photograph of a single inanimate object or natural scene representing '{concept}', isolated on a pure solid white #FFFFFF background, crisp bright natural daylight, ultra-detailed real-world textures, centered 1:1 square composition. STRICTLY FORBIDDEN: glass art, 3D illustration, cartoon, pastel background, collages, humans, faces, hands, animals, birds, fish, insects, living creatures, statues, religious symbols, dark backgrounds, text, letters, watermarks.",
-  "style": "cinematic_photorealistic_pure_white_daylight"
+  "prompt_template": "Clean, natural, visually soothing educational flashcard illustration of a single everyday inanimate object or peaceful natural scene representing '{concept}'. Soft matte daylight colors, gentle low-contrast shading, clear recognizable silhouette, tight centered framing filling 80% of the 1:1 square frame on a clean soft off-white #F8FAFC background. Original royalty-free artwork. STRICTLY FORBIDDEN: humans, faces, hands, body parts, animals, birds, fish, insects, living creatures, statues, religious symbols, dark or black backgrounds, clutter, text, letters, watermarks.",
+  "style": "clean_natural_educational_card_lite_webp",
+  "max_dimension_px": 320,
+  "webp_quality": 74
 }
