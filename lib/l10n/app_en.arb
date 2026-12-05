@@ -7057,5 +7057,9 @@
   "flashSubtitle": "Organize your cards and learn smart",
   "@flashSubtitle": {
     "description": "Short line under the Flashcards header title"
+  },
+  "tasksAddNewButton": "Add new task",
+  "@tasksAddNewButton": {
+    "description": "Tasks empty state: label of the big button that opens the new-task editor"
   }
 }

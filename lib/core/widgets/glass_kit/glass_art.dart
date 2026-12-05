@@ -28,7 +28,11 @@ enum GlassArt {
   lakeBanner(DeepFocusAssets.sceneryLakeBanner, 1600, 533),
   verticalBg(DeepFocusAssets.sceneryVerticalBg, 851, 1847),
   blossomCorner(DeepFocusAssets.decorBlossomCorner, 1100, 650),
-  lotusBottom(DeepFocusAssets.decorLotusBottom, 1400, 452);
+  lotusBottom(DeepFocusAssets.decorLotusBottom, 1400, 452),
+
+  tasksBg(DeepFocusAssets.tasksVerticalBg, 1024, 1536),
+  tasksJasmine(DeepFocusAssets.tasksJasmineBranch, 703, 292),
+  tasksDome(DeepFocusAssets.tasksDomeBook, 1100, 706);
 
   const GlassArt(this.asset, this.width, this.height);
 
