@@ -82,7 +82,9 @@ def collect_eligible_concepts(policy=None, limit=15):
                 if k in obj:
                     add(obj[k])
             for v in obj.values():
-                if isinstance(v, (list, dict)):
+                if isinstance(v, str):
+                    add(v)
+                elif isinstance(v, (list, dict)):
                     walk(v)
                     if len(concepts) >= limit:
                         return

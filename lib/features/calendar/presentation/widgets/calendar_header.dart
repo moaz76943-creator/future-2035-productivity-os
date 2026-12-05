@@ -73,7 +73,7 @@ class CalendarHeader extends StatelessWidget {
             ),
           ),
           Padding(
-            padding: EdgeInsets.only(top: top, left: Space.page, right: Space.page),
+            padding: EdgeInsetsDirectional.only(top: top, start: Space.page, end: Space.page),
             child: Column(
               children: [
                 SizedBox(

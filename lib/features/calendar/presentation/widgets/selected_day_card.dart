@@ -130,7 +130,7 @@ class _BlendedArt extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    Widget mask(Widget child, Alignment from, Alignment to) => ShaderMask(
+    Widget mask(Widget child, AlignmentGeometry from, AlignmentGeometry to) => ShaderMask(
       blendMode: BlendMode.dstIn,
       shaderCallback: (r) =>
           LinearGradient(begin: from, end: to, colors: _fade, stops: _stops).createShader(r),
@@ -151,8 +151,8 @@ class _BlendedArt extends StatelessWidget {
                 color: CalendarColors.tealLight,
               ),
             ),
-            Alignment.centerLeft,
-            Alignment.centerRight,
+            AlignmentDirectional.centerStart,
+            AlignmentDirectional.centerEnd,
           ),
           Alignment.topCenter,
           Alignment.bottomCenter,
