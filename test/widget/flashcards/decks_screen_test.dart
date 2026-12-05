@@ -1,7 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:future_os/core/widgets/glass_kit/glass_kit.dart';
 import 'package:future_os/features/flashcards/data/flashcards_repository.dart';
 import 'package:future_os/features/flashcards/domain/srs_scheduler.dart';
 import 'package:future_os/features/flashcards/presentation/decks_screen.dart';
+import 'package:future_os/features/flashcards/presentation/widgets/deck_cover.dart';
 import 'package:future_os/l10n/gen/app_localizations.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -72,6 +74,36 @@ void main() {
     expect(find.text(l10n.flashcardsNewCount(1)), findsOneWidget);
     await env.dispose();
   });
+
+  for (final tag in ['en', 'ar']) {
+    testWidgets('glass screen: header line, one cover per deck, language bar ($tag)', (
+      tester,
+    ) async {
+      final env = TestEnv();
+      final repo = FlashcardsRepository(env.db, env.clock);
+      await tester.runAsync(() async {
+        await repo.createDeck('One', color: 0xFF2EC4B6);
+        await repo.createDeck('Two', color: 0xFF6C5CE7);
+      });
+      await pumpScreen(tester, const DecksScreen(), localeTag: tag, env: env);
+      await settle(tester);
+      final l10n = _l10n(tester);
+      expect(find.text(l10n.flashTitle), findsOneWidget);
+      expect(find.text(l10n.flashSubtitle), findsOneWidget);
+      expect(find.byKey(const Key('cardSearchButton')), findsOneWidget);
+      expect(find.byKey(const Key('decksMenu')), findsOneWidget);
+      expect(find.byKey(const Key('newDeckFab')), findsOneWidget);
+      expect(find.byKey(const Key('dailyRoundCard')), findsOneWidget);
+      expect(find.byType(GlassTitleBar), findsOneWidget);
+      final covers = find.byWidgetPredicate(
+        (w) => w is GlassArtImage && DeckCover.values.any((c) => c.art == w.art),
+      );
+      expect(covers, findsNWidgets(2), reason: 'no deck is without a cover');
+      expect(find.byType(GlassProgressRing), findsNWidgets(2));
+      expect(tester.takeException(), isNull);
+      await env.dispose();
+    });
+  }
 
   testWidgets('long text and large font render without overflow', (tester) async {
     final env = TestEnv();

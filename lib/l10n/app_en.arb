@@ -7062,5 +7062,9 @@
         "type": "String"
       }
     }
+  },
+  "flashSubtitle": "Organize your cards and learn smart",
+  "@flashSubtitle": {
+    "description": "Short line under the Flashcards header title"
   }
 }
