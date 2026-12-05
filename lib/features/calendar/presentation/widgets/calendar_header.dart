@@ -37,7 +37,7 @@ class CalendarHeader extends StatelessWidget {
   final VoidCallback? onBack;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => Directionality(textDirection: Directionality.maybeOf(context) ?? TextDirection.ltr, child: Builder(builder: (context) {
     final l10n = context.l10n;
     final top = MediaQuery.paddingOf(context).top;
     const bar = 56.0;
@@ -169,4 +169,4 @@ class _IconBadge extends StatelessWidget {
       ),
     );
   }
-}
+}));}
