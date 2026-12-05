@@ -29,6 +29,7 @@ jobs:
         env:
           GEMINI_IMAGE_KEYS: ${{ secrets.GEMINI_IMAGE_KEYS }}
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          GOOGLE_KEYS_LIST: ${{ secrets.GOOGLE_KEYS_LIST }}
           DF_GEMINI_KEY_1: ${{ secrets.DF_GEMINI_KEY_1 }}
           DF_GEMINI_KEY_2: ${{ secrets.DF_GEMINI_KEY_2 }}
           DF_GEMINI_KEY_3: ${{ secrets.DF_GEMINI_KEY_3 }}
