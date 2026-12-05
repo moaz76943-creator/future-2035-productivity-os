@@ -2299,11 +2299,6 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String flashcardsNewCount(int count) {
-    return '$count új';
-  }
-
-  @override
   String flashcardsMatureRing(String percent) {
     return 'Megtanult kártyák: $percent';
   }

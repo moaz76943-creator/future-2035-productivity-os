@@ -2178,11 +2178,6 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String flashcardsNewCount(int count) {
-    return '$count 新卡';
-  }
-
-  @override
   String flashcardsMatureRing(String percent) {
     return '已掌握卡片：$percent';
   }
@@ -7183,11 +7178,6 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   @override
   String flashcardsDueCount(int count) {
     return '$count 張到期';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count 張新卡';
   }
 
   @override

@@ -2296,11 +2296,6 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String flashcardsNewCount(int count) {
-    return '$count mpya';
-  }
-
-  @override
   String flashcardsMatureRing(String percent) {
     return 'Kadi zilizoimarika: $percent';
   }

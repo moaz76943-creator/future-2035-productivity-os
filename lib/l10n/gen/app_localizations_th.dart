@@ -2218,11 +2218,6 @@ class AppLocalizationsTh extends AppLocalizations {
   }
 
   @override
-  String flashcardsNewCount(int count) {
-    return 'ใหม่ $count';
-  }
-
-  @override
   String flashcardsMatureRing(String percent) {
     return 'บัตรที่จำได้แล้ว: $percent';
   }

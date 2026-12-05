@@ -4066,9 +4066,6 @@ class _CustomL10n extends AppLocalizations {
   String flashcardsDueCount(int count) => _b.flashcardsDueCount(count);
 
   @override
-  String flashcardsNewCount(int count) => _b.flashcardsNewCount(count);
-
-  @override
   String flashcardsMatureRing(String percent) => _b.flashcardsMatureRing(percent);
 
   @override

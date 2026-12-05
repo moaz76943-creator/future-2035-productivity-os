@@ -4033,12 +4033,6 @@ abstract class AppLocalizations {
   /// **'{count} due'**
   String flashcardsDueCount(int count);
 
-  /// Compact pill on a deck: number of cards never studied
-  ///
-  /// In en, this message translates to:
-  /// **'{count} new'**
-  String flashcardsNewCount(int count);
-
   /// Screen reader label for the ring showing the share of mature cards (interval of 21 days or more). percent is a formatted percentage
   ///
   /// In en, this message translates to:

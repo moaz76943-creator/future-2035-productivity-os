@@ -2310,11 +2310,6 @@ class AppLocalizationsFi extends AppLocalizations {
   }
 
   @override
-  String flashcardsNewCount(int count) {
-    return '$count uutta';
-  }
-
-  @override
   String flashcardsMatureRing(String percent) {
     return 'Opitut kortit: $percent';
   }

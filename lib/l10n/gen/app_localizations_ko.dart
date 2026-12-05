@@ -2181,11 +2181,6 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
-  String flashcardsNewCount(int count) {
-    return '새 카드 $count';
-  }
-
-  @override
   String flashcardsMatureRing(String percent) {
     return '숙달된 카드: $percent';
   }

@@ -2348,11 +2348,6 @@ class AppLocalizationsCs extends AppLocalizations {
   }
 
   @override
-  String flashcardsNewCount(int count) {
-    return '$count nových';
-  }
-
-  @override
   String flashcardsMatureRing(String percent) {
     return 'Naučené kartičky: $percent';
   }

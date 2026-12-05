@@ -2298,11 +2298,6 @@ class AppLocalizationsAf extends AppLocalizations {
   }
 
   @override
-  String flashcardsNewCount(int count) {
-    return '$count nuut';
-  }
-
-  @override
   String flashcardsMatureRing(String percent) {
     return 'Gevestigde kaarte: $percent';
   }

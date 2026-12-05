@@ -2255,11 +2255,6 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String flashcardsNewCount(int count) {
-    return '$count baru';
-  }
-
-  @override
   String flashcardsMatureRing(String percent) {
     return 'Kartu matang: $percent';
   }

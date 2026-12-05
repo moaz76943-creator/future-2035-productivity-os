@@ -2180,11 +2180,6 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String flashcardsNewCount(int count) {
-    return '新規 $count';
-  }
-
-  @override
   String flashcardsMatureRing(String percent) {
     return '定着カード：$percent';
   }

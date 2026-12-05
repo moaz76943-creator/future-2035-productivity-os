@@ -2307,11 +2307,6 @@ class AppLocalizationsFil extends AppLocalizations {
   }
 
   @override
-  String flashcardsNewCount(int count) {
-    return '$count bago';
-  }
-
-  @override
   String flashcardsMatureRing(String percent) {
     return 'Gamay nang card: $percent';
   }

@@ -2298,11 +2298,6 @@ class AppLocalizationsKa extends AppLocalizations {
   }
 
   @override
-  String flashcardsNewCount(int count) {
-    return '$count ახალი';
-  }
-
-  @override
   String flashcardsMatureRing(String percent) {
     return 'მომწიფებული ბარათები: $percent';
   }

@@ -2230,11 +2230,6 @@ class AppLocalizationsBn extends AppLocalizations {
   }
 
   @override
-  String flashcardsNewCount(int count) {
-    return '$count নতুন';
-  }
-
-  @override
   String flashcardsMatureRing(String percent) {
     return 'আয়ত্তে থাকা কার্ড: $percent';
   }

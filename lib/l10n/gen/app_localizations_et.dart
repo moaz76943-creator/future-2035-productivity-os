@@ -2300,11 +2300,6 @@ class AppLocalizationsEt extends AppLocalizations {
   }
 
   @override
-  String flashcardsNewCount(int count) {
-    return '$count uut';
-  }
-
-  @override
   String flashcardsMatureRing(String percent) {
     return 'Omandatud kaardid: $percent';
   }
