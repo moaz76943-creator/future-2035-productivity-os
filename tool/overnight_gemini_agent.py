@@ -34,7 +34,7 @@ def pick_model():
         for m in data.get("models", [])
         if "generateContent" in m.get("supportedGenerationMethods", [])
     ]
-    for pref in ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash", "flash", "gemini"]:
+    for pref in ["gemini-4-hydrogen", "gemini-4-hydrogen", "gemini-4-hydrogen", "flash", "gemini"]:
         for m in models:
             if pref in m and not any(x in m for x in ("tts", "image", "lite", "vision")):
                 return m

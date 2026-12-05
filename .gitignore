@@ -62,3 +62,6 @@ tool/.index.json
 tool/.contracts_snap.json
 tool/task_context.md
 tool/external_prompt.md
+*.env
+!tool/config.env
+*secret*
