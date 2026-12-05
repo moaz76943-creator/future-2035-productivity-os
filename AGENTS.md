@@ -40,3 +40,4 @@ Mandatory for every agent (Claude, Gemini flash, opencode, api_runner via OpenRo
 4. **Single CI run**: trigger `Android APK CI` (`workflow_dispatch`) once, after the visual checks and
    `bash tool/check_all.sh && bash tool/fast_check.sh` pass. If it fails: `bash tool/last_error.sh`.
 5. Always run `bash tool/fast_check.sh` before committing.
+- Image generation (all agents): use `python3 tool/gen_image.py "<prompt>" --layer <bg|cutout|icon> --out <assets/images/...>` (auto-applies Light UI, family-safe filters, WebP, and alpha cutout).
