@@ -2,3 +2,4 @@
 - 12-05 11:05 task lib/features/habits/presentation/habits_screen.dart: patch did not apply: error: patch failed: lib/features/habit; No week strip visualization for habit completion history
 - 12-05 12:07 task lib/features/sounds/presentation/widgets/sound_tile.dart: patch did not apply: error: patch failed: lib/features/sound; Hard-coded color values in gradient overlays (vignette 0x26000000, glossy 0x33FFFFFF) instead of design system colors
 - 12-05 12:55 task lib/features/calendar/presentation/month_view.dart: patch did not apply: error: patch failed: lib/features/calen; Today indicator is only a thin teal border, not a filled teal circle as required for clear visual hierarchy
+- 12-05 13:56 task lib/core/design_system/components/charts.dart: patch did not apply: error: patch failed: lib/core/design_sy; GlowBarChart grid lines use hardcoded strokeWidth=1 and fixed 3 lines with lux.hairline color - not soft enough for calm aesthetic
