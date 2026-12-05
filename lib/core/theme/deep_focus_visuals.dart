@@ -60,15 +60,14 @@ abstract final class DeepFocusAssets {
   static const String ringArtLavender = 'assets/images/glass/ring_art_lavender.webp';
   static const String ringArtMint = 'assets/images/glass/ring_art_mint.webp';
 
-  // Bottom-nav glass set (AppShell): five icons, the active-item backdrop, and
-  // the bar pill (registered, not used: the bar itself is a code-drawn panel).
+  // Bottom-nav glass set (AppShell): five icons and the active-item backdrop.
+  // The bar itself is a code-drawn GlassPanel (no stretched art).
   static const String navHomeGlass = 'assets/images/home_nav/nav_home_icon.webp';
   static const String navSpacesGlass = 'assets/images/home_nav/nav_spaces_icon.webp';
   static const String navFocusGlass = 'assets/images/home_nav/nav_focus_icon.webp';
   static const String navFlashcardsGlass = 'assets/images/home_nav/nav_flashcards_icon.webp';
   static const String navTasksGlass = 'assets/images/home_nav/nav_tasks_icon.webp';
   static const String navActiveItemBg = 'assets/images/home_nav/nav_active_item_bg.webp';
-  static const String navBarGlassPill = 'assets/images/home_nav/nav_bar_glass_pill.webp';
 
   // Scenery and ornaments.
   static const String sceneryLakeBanner = 'assets/images/scenery/scenery_lake_banner.webp';

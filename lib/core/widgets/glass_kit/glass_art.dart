@@ -41,7 +41,6 @@ enum GlassArt {
   navFlashcards(DeepFocusAssets.navFlashcardsGlass, 512, 455),
   navTasks(DeepFocusAssets.navTasksGlass, 510, 512),
   navActiveBg(DeepFocusAssets.navActiveItemBg, 1000, 301),
-  navBarPill(DeepFocusAssets.navBarGlassPill, 1000, 280),
 
   lakeBanner(DeepFocusAssets.sceneryLakeBanner, 1600, 533),
   verticalBg(DeepFocusAssets.sceneryVerticalBg, 851, 1847),

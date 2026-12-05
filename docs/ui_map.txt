@@ -49,7 +49,7 @@
     62 lib/core/speech/audio_service.dart  [PlatformAudioClipPlayer]
    150 lib/core/speech/tts_service.dart  [TtsResult,TtsVoice,PlatformTtsService]
    139 lib/core/text/text_normalizer.dart  [TextNormalizer]
-   188 lib/core/theme/deep_focus_visuals.dart  [DeepFocusAssets,DeepFocusVisuals]
+   187 lib/core/theme/deep_focus_visuals.dart  [DeepFocusAssets,DeepFocusVisuals]
     55 lib/core/time/clock.dart  [Clock,SystemClock,FixedClock]
     42 lib/core/time/hijri.dart  [HijriDay]
    125 lib/core/transfer/markdown_doc.dart  [MarkdownDoc,PlainDoc]
@@ -61,7 +61,7 @@
    130 lib/core/widgets/deep_focus_glass.dart  [DeepFocusMeshScaffold,DeepFocusGlassCard,DeepFocusAssetIcon]
    116 lib/core/widgets/glass_kit/daily_challenge_banner.dart  [DailyChallengeBanner]
    106 lib/core/widgets/glass_kit/deck_cover_card.dart  [DeckCoverCard]
-   103 lib/core/widgets/glass_kit/glass_art.dart  [GlassArt,GlassArtImage]
+   102 lib/core/widgets/glass_kit/glass_art.dart  [GlassArt,GlassArtImage]
     58 lib/core/widgets/glass_kit/glass_frame_card.dart  [GlassFrameCard]
     14 lib/core/widgets/glass_kit/glass_kit.dart
    102 lib/core/widgets/glass_kit/glass_pill_button.dart  [GlassPillButton,_GlassPillButtonState]
