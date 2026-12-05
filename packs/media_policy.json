@@ -90,5 +90,6 @@
     "magic",
     "zodiac"
   ],
-  "prompt_template": "Clean minimalist flat vector illustration of {en} ({note}) on pure white background, centered, crisp edges, no text, no watermark, strictly NO humans, NO faces, NO hands, NO animals, NO living creatures, NO alcohol, NO religious symbols, family-friendly."
+  "prompt_template": "Cinematic photorealistic studio macro photograph of a single inanimate object or natural scene representing '{concept}', isolated on a pure solid white #FFFFFF background, crisp bright natural daylight, ultra-detailed real-world textures, centered 1:1 square composition. STRICTLY FORBIDDEN: glass art, 3D illustration, cartoon, pastel background, collages, humans, faces, hands, animals, birds, fish, insects, living creatures, statues, religious symbols, dark backgrounds, text, letters, watermarks.",
+  "style": "cinematic_photorealistic_pure_white_daylight"
 }

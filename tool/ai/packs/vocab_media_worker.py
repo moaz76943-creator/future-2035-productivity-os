@@ -104,11 +104,14 @@ def rotate_models_then_keys(models, keys, fn):
     raise RuntimeError("QUOTA_DEFERRED")
 
 def generate_raw_image(concept, keys):
-    prompt = (
-        f"Clean educational studio illustration of an inanimate object or natural scene representing '{concept}'. "
-        "Bright serene Light Futuristic daylight aesthetic, soft pastel glass background, centered composition, 1:1 square. "
-        "STRICTLY FORBIDDEN: any humans, faces, hands, animals, birds, fish, insects, living creatures, statues, religious symbols, text, letters, watermarks."
+    pol = load_policy()
+    tpl = pol.get(
+        "prompt_template",
+        "Cinematic photorealistic studio macro photograph of a single inanimate object or natural scene representing '{concept}', "
+        "isolated on a pure solid white #FFFFFF background, crisp bright natural daylight, ultra-detailed real-world textures, centered 1:1 square composition. "
+        "STRICTLY FORBIDDEN: glass art, 3D illustration, cartoon, pastel background, collages, humans, faces, hands, animals, birds, fish, insects, living creatures, statues, religious symbols, dark backgrounds, text, letters, watermarks."
     )
+    prompt = tpl.replace("{concept}", concept)
     def _call(m, k):
         if "imagen" in m:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:predict?key={k}"
@@ -143,10 +146,10 @@ def vision_sharia_audit(webp_bytes, concept, keys):
 
 def to_webp(raw_bytes):
     from PIL import Image
-    im = Image.open(io.BytesIO(raw_bytes)).convert("RGB")
+    im = Image.open(io.BytesIO(raw_bytes)).convert("RGBA")
     im.thumbnail((512, 512), Image.LANCZOS)
     buf = io.BytesIO()
-    im.save(buf, format="WEBP", quality=82, method=6)
+    im.save(buf, format="WEBP", quality=85, method=6)
     return buf.getvalue()
 
 def process_one(slug, concept, img_keys, vis_keys):
