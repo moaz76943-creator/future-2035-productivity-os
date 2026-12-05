@@ -1,3 +1,4 @@
+import 'package:flutter/semantics.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -55,6 +56,14 @@ void main() {
         await tester.tap(find.text('Start'));
         expect(taps, 1);
         expect(tester.takeException(), isNull);
+      });
+
+      testWidgets('pill button exposes its tap to screen readers', (tester) async {
+        final handle = tester.ensureSemantics();
+        await tester.pumpWidget(_host(GlassPillButton(label: 'Go', onPressed: () {}), dir));
+        final node = tester.getSemantics(find.bySemanticsLabel('Go'));
+        expect(node.getSemanticsData().hasAction(SemanticsAction.tap), isTrue);
+        handle.dispose();
       });
 
       testWidgets('disabled pill button ignores taps', (tester) async {

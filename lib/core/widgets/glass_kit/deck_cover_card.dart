@@ -37,6 +37,8 @@ class DeckCoverCard extends StatelessWidget {
     return Semantics(
       button: onTap != null,
       label: [title, ?subtitle, ?countLabel, ?progressLabel].join('. '),
+      onTap: onTap,
+      onLongPress: onLongPress,
       excludeSemantics: true,
       child: Material(
         color: Colors.transparent,

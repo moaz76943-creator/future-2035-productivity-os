@@ -28,6 +28,7 @@ class GlassQuickCard extends StatelessWidget {
     return Semantics(
       button: true,
       label: [title, ?subtitle].join('. '),
+      onTap: onTap,
       excludeSemantics: true,
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,
@@ -120,6 +121,7 @@ class _GlassIconButtonState extends State<GlassIconButton> {
       button: true,
       enabled: enabled,
       label: widget.semanticLabel,
+      onTap: widget.onPressed,
       excludeSemantics: true,
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,

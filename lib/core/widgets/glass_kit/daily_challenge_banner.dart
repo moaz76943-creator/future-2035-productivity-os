@@ -33,6 +33,7 @@ class DailyChallengeBanner extends StatelessWidget {
     return Semantics(
       button: true,
       label: [title, subtitle, ?progressLabel].join('. '),
+      onTap: onTap,
       excludeSemantics: true,
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,

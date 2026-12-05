@@ -47,6 +47,7 @@ class _GlassPillButtonState extends State<GlassPillButton> {
       button: true,
       enabled: enabled,
       label: widget.label,
+      onTap: widget.onPressed,
       excludeSemantics: true,
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,
