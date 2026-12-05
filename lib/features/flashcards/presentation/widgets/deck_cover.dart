@@ -1,7 +1,8 @@
 import '../../../../core/widgets/glass_kit/glass_art.dart';
 
 /// Cover pictures a deck can wear. [key] is the stable id a deck would store;
-/// nothing is guessed from a deck's name or language.
+/// nothing is guessed from a deck's name or language. A deck without a stored
+/// cover gets one of them from its id ([defaultFor]), so no tile is bare.
 enum DeckCover {
   englishB1('english_b1', GlassArt.deckEnglishB1),
   dailyWords('daily_words', GlassArt.deckDailyWords),
@@ -20,4 +21,18 @@ enum DeckCover {
     }
     return null;
   }
+
+  /// Stable pick for a deck id: the same deck always wears the same cover, and
+  /// ids spread over all covers (no name or language is looked at).
+  static DeckCover defaultFor(String deckId) => values[deckSlot(deckId) % values.length];
+}
+
+/// A small stable number made from a deck id (used to pick its cover and the
+/// colour of its progress ring, so they stay the same between runs).
+int deckSlot(String deckId) {
+  var h = 17;
+  for (final unit in deckId.codeUnits) {
+    h = (h * 31 + unit) & 0x7fffffff;
+  }
+  return h;
 }

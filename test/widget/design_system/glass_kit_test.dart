@@ -206,15 +206,133 @@ void main() {
           dir,
         ),
       );
-      return (
-        tester.getCenter(find.byType(GlassArtImage)).dx,
-        tester.getCenter(find.text('Daily')).dx,
+      final lightning = find.byWidgetPredicate(
+        (w) => w is GlassArtImage && w.art == GlassArt.dailyLightning,
       );
+      return (tester.getCenter(lightning).dx, tester.getCenter(find.text('Daily')).dx);
     }
 
     final (iconLtr, textLtr) = await positions(TextDirection.ltr);
     expect(iconLtr, lessThan(textLtr));
     final (iconRtl, textRtl) = await positions(TextDirection.rtl);
     expect(iconRtl, greaterThan(textRtl));
+  });
+  testWidgets('daily banner start button and card both open the round', (tester) async {
+    var taps = 0;
+    await tester.pumpWidget(
+      _host(
+        DailyChallengeBanner(
+          title: 'Daily',
+          subtitle: 'Ten cards',
+          actionLabel: 'Start',
+          onTap: () => taps++,
+        ),
+        TextDirection.ltr,
+      ),
+    );
+    await tester.tap(find.text('Start'));
+    await tester.tap(find.text('Daily'));
+    expect(taps, 2);
+    expect(tester.takeException(), isNull);
+  });
+
+  for (final dir in TextDirection.values) {
+    testWidgets('nine-slice fits any size and keeps its content ($dir)', (tester) async {
+      for (final size in [const Size(120, 90), const Size(320, 140), const Size(300, 400)]) {
+        await tester.pumpWidget(
+          _host(
+            Center(
+              child: SizedBox(
+                width: size.width,
+                height: size.height,
+                child: const GlassNineSlice(
+                  art: GlassArt.cardFrame,
+                  inset: EdgeInsets.all(190),
+                  scale: 5.5,
+                  child: Text('Deck'),
+                ),
+              ),
+            ),
+            dir,
+          ),
+        );
+        expect(find.text('Deck'), findsOneWidget);
+        expect(tester.getSize(find.byType(GlassNineSlice)), size);
+        expect(tester.takeException(), isNull);
+      }
+    });
+
+    testWidgets('header card, round buttons and wide frame work ($dir)', (tester) async {
+      var search = 0;
+      var tile = 0;
+      await tester.pumpWidget(
+        _host(
+          Column(
+            children: [
+              GlassHeaderCard(
+                title: 'Flashcards',
+                subtitle: 'Organize your cards',
+                actions: [
+                  GlassCircleButton(
+                    icon: const Icon(Icons.search_rounded),
+                    semanticLabel: 'Search',
+                    onPressed: () => search++,
+                  ),
+                ],
+              ),
+              GlassWideFrameCard(onTap: () => tile++, child: const Text('Words')),
+              GlassQuickTile(
+                background: GlassArt.quickCardReadyDecks,
+                icon: GlassArt.readyDecks,
+                title: 'Ready decks',
+                subtitle: 'Add a set',
+                onTap: () {},
+              ),
+            ],
+          ),
+          dir,
+        ),
+      );
+      expect(find.text('Flashcards'), findsOneWidget);
+      expect(find.text('Organize your cards'), findsOneWidget);
+      final button = tester.getSize(find.byType(GlassCircleButton));
+      expect(button.width, greaterThanOrEqualTo(48));
+      expect(button.height, greaterThanOrEqualTo(48));
+      await tester.tap(find.byType(GlassCircleButton));
+      await tester.tap(find.text('Words'));
+      expect((search, tile), (1, 1));
+      expect(tester.takeException(), isNull);
+    });
+  }
+
+  testWidgets('scene top and bottom lay out the art without touching taps', (tester) async {
+    var taps = 0;
+    await tester.pumpWidget(
+      _host(
+        Stack(
+          children: [
+            const SingleChildScrollView(child: GlassSceneTop(child: Text('Header'))),
+            Align(
+              alignment: Alignment.bottomCenter,
+              child: GlassSceneBottom(
+                child: GlassPillButton(label: 'New', onPressed: () => taps++),
+              ),
+            ),
+          ],
+        ),
+        TextDirection.rtl,
+      ),
+    );
+    expect(find.text('Header'), findsOneWidget);
+    await tester.tap(find.text('New'));
+    expect(taps, 1);
+    expect(tester.takeException(), isNull);
+  });
+
+  test('every deck id gets a stable cover and the covers are all used', () {
+    expect(DeckCover.defaultFor('abc'), DeckCover.defaultFor('abc'));
+    final used = {for (var i = 0; i < 200; i++) DeckCover.defaultFor('deck-$i')};
+    expect(used, DeckCover.values.toSet());
+    expect(deckSlot(''), isNonNegative);
   });
 }

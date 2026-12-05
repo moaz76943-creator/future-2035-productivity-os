@@ -146,12 +146,19 @@ Widget _capsule(Widget child, bool selected) => SizedBox(
             ),
             child: ClipRRect(
               borderRadius: BorderRadius.circular(DeepFocusVisuals.pillRadius),
-              child: Image.asset(
-                GlassArt.navActiveBg.asset,
-                fit: BoxFit.cover,
-                filterQuality: FilterQuality.high,
-                isAntiAlias: true,
-                excludeFromSemantics: true,
+              // A white veil softens the art so a teal icon (Flashcards) stays clear.
+              child: Stack(
+                fit: StackFit.expand,
+                children: [
+                  Image.asset(
+                    GlassArt.navActiveBg.asset,
+                    fit: BoxFit.cover,
+                    filterQuality: FilterQuality.high,
+                    isAntiAlias: true,
+                    excludeFromSemantics: true,
+                  ),
+                  const ColoredBox(color: Color(0x99FFFFFF)),
+                ],
               ),
             ),
           ),

@@ -14,10 +14,7 @@ final eventsRepositoryProvider = Provider<EventsRepository>(
 
 /// Use case for creating events — business logic lives in domain.
 final createEventUseCaseProvider = Provider<CreateEventUseCase>(
-  (ref) => CreateEventUseCase(
-    ref.watch(eventsRepositoryProvider),
-    ref.watch(clockProvider),
-  ),
+  (ref) => CreateEventUseCase(ref.watch(eventsRepositoryProvider)),
 );
 
 /// Expanded event occurrences overlapping a [DateRange] (local time).

@@ -1,5 +1,3 @@
-import '../../../core/ids.dart';
-import '../../../core/time/clock.dart';
 import '../data/events_repository.dart';
 
 /// Domain use case for creating a new calendar event.
@@ -9,10 +7,9 @@ import '../data/events_repository.dart';
 /// 
 /// Framework-agnostic: no Riverpod or Flutter imports.
 class CreateEventUseCase {
-  const CreateEventUseCase(this._repository, this._clock);
+  const CreateEventUseCase(this._repository);
 
   final EventsRepository _repository;
-  final Clock _clock;
 
   /// Creates an event after domain validation.
   /// Throws [EventValidationException] on invalid input.
