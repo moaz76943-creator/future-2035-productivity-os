@@ -22,9 +22,6 @@ class AppLocalizationsIs extends AppLocalizations {
   String get navFocus => 'Einbeiting';
 
   @override
-  String get navCalendar => 'Dagatal';
-
-  @override
   String get navSpaces => 'Svæði';
 
   @override
@@ -4337,7 +4334,7 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Veldu Pomodoro, niðurtalningu eða opinn tíma og ýttu á Byrja; hlé geta fylgt sjálfkrafa. Í Stillingum geturðu valið lokahljóð, kveikt á Ónáðið ekki meðan einbeitt er og spilað náttúruhljóðin með hverri lotu.';
+      'Veldu Pomodoro, niðurtalningu eða opinn tíma og ýttu á Byrja; hlé geta fylgt sjálfkrafa. Á fókusskjánum, undir lotuáætluninni, velurðu lokahljóðið og náttúruhljóð hverrar lotu. Kveiktu á Ónáðið ekki meðan einbeitt er í Stillingum.';
 
   @override
   String get faqSoundsQ => 'Get ég blandað náttúruhljóðum?';
@@ -5110,4 +5107,194 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Gull';
+
+  @override
+  String get gameSentenceTitle => 'Kláraðu setninguna';
+
+  @override
+  String get gameNeedSentences =>
+      'Bættu við að minnsta kosti 4 spjöldum þar sem dæmið inniheldur orðið til að spila þennan leik.';
+
+  @override
+  String get gameStatsTitle => 'Leikir';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count umferðir',
+      one: '$count umferð',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Hvað eru leikirnir?';
+
+  @override
+  String get faqGamesA =>
+      'Sex leikir æfa bunka án þess að snerta upprifjunaráætlunina þína. Dagsumferðin blandar erfiðustu spjöldum allra bunka. Verðlaunapeningar sýna besta árangurinn: brons 60%, silfur 80%, gull 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Bjóddu vini';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Ég fékk $right af $total í \"$game\". Getur þú unnið mig?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Dagsumferðin er tilbúin';
+
+  @override
+  String get notifDailyRoundBody => 'Stuttur leikur heldur orðunum þínum ferskum.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Áminning um dagsumferð';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Einu sinni á dag, aðeins þegar hægt er að spila með 4 spjöldum. Slökkt sjálfgefið.';
+
+  @override
+  String get packTopicHome => 'Heimili';
+
+  @override
+  String get packTopicLife => 'Líf';
+
+  @override
+  String get packTopicStudy => 'Nám';
+
+  @override
+  String get packTopicWorld => 'Heimurinn';
+
+  @override
+  String get packTopicStudyWork => 'Nám og vinna';
+
+  @override
+  String get packTopicDailyLife => 'Daglegt líf';
+
+  @override
+  String get packTopicBasics => 'Grunnatriði';
+
+  @override
+  String get packTopicAdvanced => 'Framhaldsefni';
+
+  @override
+  String get packTopicTravel => 'Ferðalög';
+
+  @override
+  String get packTopicWork => 'Vinna';
+
+  @override
+  String get packTopicHealth => 'Heilsa';
+
+  @override
+  String get packTopicCareerTravel => 'Starfsferill og ferðalög';
+
+  @override
+  String get packTopicSocietyTech => 'Samfélag og tækni';
+
+  @override
+  String get packTopicFoodDrink => 'Matur og drykkur';
+
+  @override
+  String get notifBriefTitle => 'Dagurinn þinn';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Verkefni í dag: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Spjöld til upprifjunar: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Næsta bæn: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Morgunyfirlit';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Verkefni dagsins, spjöld til upprifjunar og næsta bæn í einni tilkynningu';
+
+  @override
+  String get settingsMorningBriefTime => 'Tími yfirlits';
+
+  @override
+  String get reviewTrickyWord => 'Erfitt orð';
+
+  @override
+  String get reviewCalmVisuals => 'Sjónræn þægindi';
+
+  @override
+  String get reviewTravelMode => 'Ferðastilling';
+
+  @override
+  String get engagePromptTitle => 'Hjálpar Deep Focus þér?';
+
+  @override
+  String get engagePromptBody =>
+      'Ef það hjálpar þér að læra skiptir fljótleg einkunn eða deiling með vini miklu máli.';
+
+  @override
+  String get engageRate => 'Gefa appinu einkunn';
+
+  @override
+  String get engageDone => 'Ekki spyrja aftur';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Var að ljúka $minutes mínútna einbeitingarlotu án truflana í Deep Focus 🎯\nNámstímamælir, snjöll minniskort og dagskipuleggjari án nettengingar:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Ég læri snjallara með Deep Focus — Pomodoro-tímamælir án nets, snjöll minniskort og verkefni í einu rólegu appi 📚✨\nProfaðu frítt á Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Náði $days daga námsröð í Deep Focus 📚✨\nByggðu upp einbeitingarvenjuna ókeypis:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deili námsglósum sem ég gerði í Deep Focus 📖💡\nSæktu ókeypis á Google Play og lærðu snjallara án nets:';
+
+  @override
+  String get engageShareChallenge =>
+      'Námsáskorun dagsins: hversu margar mínútur nærðu að einbeita þér? ⏱️🚀\nVertu með mér í Deep Focus (ókeypis tímamælir og minniskort án nets):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Vann „$badge“-merkið í Deep Focus 🏅\nByggðu upp einbeitingarvenjuna ókeypis:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days daga námsröð!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 klst. einbeiting';
+
+  @override
+  String get engageBadgeCards => '100 spjöld yfirfarin';
+
+  @override
+  String get engageInviteStudy => 'Bjóddu vini að læra með þér';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Í þessari viku einbeitti ég mér í $time með Deep Focus 📚✨\nByggðu upp einbeitingarvenju frítt:';
+  }
+
+  @override
+  String get flashSubtitle => 'Skipuleggðu spilin þín og lærðu á snjallan hátt';
 }

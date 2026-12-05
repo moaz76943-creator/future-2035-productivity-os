@@ -22,9 +22,6 @@ class AppLocalizationsKy extends AppLocalizations {
   String get navFocus => 'Фокус';
 
   @override
-  String get navCalendar => 'Жылнаама';
-
-  @override
   String get navSpaces => 'Мейкиндиктер';
 
   @override
@@ -4325,7 +4322,7 @@ class AppLocalizationsKy extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Помодоро, тескери эсеп же ачык убакытты тандап, «Баштоо» баскычын басыңыз; тыныгуулар автоматтык түрдө келиши мүмкүн. Жөндөөлөрдө аяктоо үнүн тандап, фокус учурунда «Тынчымды алба» режимин күйгүзүп, табият үндөрүн ар бир сеанс менен ойното аласыз.';
+      'Помодоро, тескери эсеп же ачык убакытты тандап, «Баштоо» баскычын басыңыз; тыныгуулар автоматтык түрдө келиши мүмкүн. Фокус экранында сеанс планынын астында аяктоо үнүн жана ар бир сеанстын табият үндөрүн тандаңыз. Фокус учурунда «Тынчымды алба» режимин Жөндөөлөрдөн күйгүзүңүз.';
 
   @override
   String get faqSoundsQ => 'Табият үндөрүн аралаштырсам болобу?';
@@ -5099,4 +5096,194 @@ class AppLocalizationsKy extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Алтын';
+
+  @override
+  String get gameSentenceTitle => 'Сүйлөмдү толуктаңыз';
+
+  @override
+  String get gameNeedSentences =>
+      'Бул оюнду ойноо үчүн мисалында сөзү бар кеминде 4 карта кошуңуз.';
+
+  @override
+  String get gameStatsTitle => 'Оюндар';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count раунд',
+      one: '1 раунд',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Оюндар деген эмне?';
+
+  @override
+  String get faqGamesA =>
+      'Алты оюн кайталоо графигине тийбей, топтомду машыктырат. Күнүмдүк раунд бардык топтомдордун эң татаал карталарын аралаштырат. Медалдар эң мыкты жыйынтыкты көрсөтөт: коло 60%, күмүш 80%, алтын 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Досуңду чакыр';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" оюнунда $total суроонун $right туура болду. Мени жеңе аласызбы?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Күнүмдүк раунд даяр';
+
+  @override
+  String get notifDailyRoundBody => 'Кыска оюн сөздөрүңүздү жаңы кармайт.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Күнүмдүк раунд эскертмеси';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Күнүнө бир жолу, 4 карта менен ойноого мүмкүн болгондо гана. Демейки боюнча өчүк.';
+
+  @override
+  String get packTopicHome => 'Үй';
+
+  @override
+  String get packTopicLife => 'Жашоо';
+
+  @override
+  String get packTopicStudy => 'Окуу';
+
+  @override
+  String get packTopicWorld => 'Дүйнө';
+
+  @override
+  String get packTopicStudyWork => 'Окуу жана иш';
+
+  @override
+  String get packTopicDailyLife => 'Күнүмдүк жашоо';
+
+  @override
+  String get packTopicBasics => 'Негиздер';
+
+  @override
+  String get packTopicAdvanced => 'Татаал темалар';
+
+  @override
+  String get packTopicTravel => 'Саякат';
+
+  @override
+  String get packTopicWork => 'Иш';
+
+  @override
+  String get packTopicHealth => 'Ден соолук';
+
+  @override
+  String get packTopicCareerTravel => 'Карьера жана саякат';
+
+  @override
+  String get packTopicSocietyTech => 'Коом жана технология';
+
+  @override
+  String get packTopicFoodDrink => 'Тамак-аш жана суусундук';
+
+  @override
+  String get notifBriefTitle => 'Сиздин күнүңүз';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Бүгүнкү тапшырмалар: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Кайталоочу карталар: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Кийинки намаз: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Эртең мененки корутунду';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Бүгүнкү тапшырмалар, кайталоочу карталар жана кийинки намаз бир билдирмеде';
+
+  @override
+  String get settingsMorningBriefTime => 'Корутунду убактысы';
+
+  @override
+  String get reviewTrickyWord => 'Кыйын сөз';
+
+  @override
+  String get reviewCalmVisuals => 'Көзгө жайлуулук';
+
+  @override
+  String get reviewTravelMode => 'Саякат режими';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus сизге жардам берип жатабы?';
+
+  @override
+  String get engagePromptBody =>
+      'Окууга жардам берсе, тез баа берүү же досуңузга бөлүшүү биз үчүн абдан маанилүү.';
+
+  @override
+  String get engageRate => 'Колдонмону баалоо';
+
+  @override
+  String get engageDone => 'Экинчи сурабоо';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Deep Focus колдонмосунда эми гана алагды болбой $minutes мүнөттүк фокус сессиясын аягына чыгардым 🎯\nОфлайн окуу таймери, акылдуу карталар жана күндүк пландоочу:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Deep Focus менен акылдуураак окуп жатам — офлайн Pomodoro таймери, акылдуу карталар жана тапшырмалар бир тынч колдонмодо 📚✨\nGoogle Play\'де акысыз байкап көрүңүз:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus\'та $days күн катары менен окуу сериясына жеттим 📚✨\nФокус адатын акысыз түзүңүз:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus менен жасалган окуу жазууларым менен бөлүшөм 📖💡\nGoogle Play\'ден акысыз жүктөп, офлайн акылдуу окуңуз:';
+
+  @override
+  String get engageShareChallenge =>
+      'Бүгүнкү окуу челленджи: канча мүнөт фокустана аласыз? ⏱️🚀\nDeep Focus\'ка мени менен кошулуңуз (акысыз офлайн таймер жана карталар):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus\'та «$badge» белгисин алдым 🏅\nФокус адатын акысыз түзүңүз:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days күндүк окуу сериясы!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 саат фокус';
+
+  @override
+  String get engageBadgeCards => '100 карта кайталанды';
+
+  @override
+  String get engageInviteStudy => 'Досуңузду чогуу окууга чакырыңыз';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Бул аптада Deep Focus менен $time көңүл буруп окудум 📚✨\nКөңүл топтоо адатын акысыз түзүңүз:';
+  }
+
+  @override
+  String get flashSubtitle => 'Карталарыңды иретке келтирип, акылдуу үйрөн';
 }

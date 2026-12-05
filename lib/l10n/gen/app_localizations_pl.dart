@@ -22,9 +22,6 @@ class AppLocalizationsPl extends AppLocalizations {
   String get navFocus => 'Skupienie';
 
   @override
-  String get navCalendar => 'Kalendarz';
-
-  @override
   String get navSpaces => 'Przestrzenie';
 
   @override
@@ -4418,7 +4415,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Wybierz Pomodoro, odliczanie lub czas otwarty i naciśnij Start; przerwy mogą następować automatycznie. W Ustawieniach wybierzesz dźwięk zakończenia, włączysz Nie przeszkadzać podczas skupienia i odtworzysz dźwięki natury przy każdej sesji.';
+      'Wybierz Pomodoro, odliczanie lub czas otwarty i naciśnij Start; przerwy mogą następować automatycznie. Na ekranie skupienia pod planem sesji wybierzesz dźwięk zakończenia i dźwięki natury dla każdej sesji. Nie przeszkadzać podczas skupienia włączysz w Ustawieniach.';
 
   @override
   String get faqSoundsQ => 'Czy mogę miksować dźwięki natury?';
@@ -5193,4 +5190,194 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Złoto';
+
+  @override
+  String get gameSentenceTitle => 'Uzupełnij zdanie';
+
+  @override
+  String get gameNeedSentences =>
+      'Aby zagrać w tę grę, dodaj co najmniej 4 fiszki, których przykład zawiera dane słowo.';
+
+  @override
+  String get gameStatsTitle => 'Gry';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rund',
+      one: '1 runda',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Czym są gry?';
+
+  @override
+  String get faqGamesA =>
+      'Sześć gier ćwiczy talię, nie ruszając harmonogramu powtórek. Runda dnia miesza najtrudniejsze fiszki ze wszystkich talii. Medale pokazują najlepszy wynik: brąz 60%, srebro 80%, złoto 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Zaproś znajomego';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'W \"$game\" mam $right z $total. Pokonasz mnie?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Runda dnia jest gotowa';
+
+  @override
+  String get notifDailyRoundBody => 'Krótka gra utrzymuje słówka w formie.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Przypomnienie o rundzie dnia';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Raz dziennie, tylko gdy można zagrać 4 fiszkami. Domyślnie wyłączone.';
+
+  @override
+  String get packTopicHome => 'Dom';
+
+  @override
+  String get packTopicLife => 'Życie';
+
+  @override
+  String get packTopicStudy => 'Nauka';
+
+  @override
+  String get packTopicWorld => 'Świat';
+
+  @override
+  String get packTopicStudyWork => 'Nauka i praca';
+
+  @override
+  String get packTopicDailyLife => 'Życie codzienne';
+
+  @override
+  String get packTopicBasics => 'Podstawy';
+
+  @override
+  String get packTopicAdvanced => 'Tematy zaawansowane';
+
+  @override
+  String get packTopicTravel => 'Podróże';
+
+  @override
+  String get packTopicWork => 'Praca';
+
+  @override
+  String get packTopicHealth => 'Zdrowie';
+
+  @override
+  String get packTopicCareerTravel => 'Kariera i podróże';
+
+  @override
+  String get packTopicSocietyTech => 'Społeczeństwo i technologia';
+
+  @override
+  String get packTopicFoodDrink => 'Jedzenie i picie';
+
+  @override
+  String get notifBriefTitle => 'Twój dzień';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Zadania na dziś: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Fiszki do powtórki: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Następna modlitwa: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Poranne podsumowanie';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Dzisiejsze zadania, fiszki do powtórki i następna modlitwa w jednym powiadomieniu';
+
+  @override
+  String get settingsMorningBriefTime => 'Godzina podsumowania';
+
+  @override
+  String get reviewTrickyWord => 'Trudne słowo';
+
+  @override
+  String get reviewCalmVisuals => 'Komfort dla oczu';
+
+  @override
+  String get reviewTravelMode => 'Tryb podróży';
+
+  @override
+  String get engagePromptTitle => 'Czy Deep Focus ci pomaga?';
+
+  @override
+  String get engagePromptBody =>
+      'Jeśli pomaga ci w nauce, szybka ocena lub polecenie znajomemu wiele dla nas znaczy.';
+
+  @override
+  String get engageRate => 'Oceń aplikację';
+
+  @override
+  String get engageDone => 'Nie pytaj ponownie';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Właśnie ukończyłem(-am) $minutes-minutową sesję skupienia bez rozpraszaczy w Deep Focus 🎯\nTimer do nauki, inteligentne fiszki i planer dnia – także offline:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Uczę się mądrzej z Deep Focus — timer Pomodoro offline, inteligentne fiszki i zadania w jednej spokojnej aplikacji 📚✨\nWypróbuj za darmo w Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Osiągnąłem(-ęłam) serię nauki $days dni w Deep Focus 📚✨\nZbuduj nawyk skupienia za darmo:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Dzielę się notatkami do nauki stworzonymi w Deep Focus 📖💡\nPobierz za darmo z Google Play i ucz się mądrzej offline:';
+
+  @override
+  String get engageShareChallenge =>
+      'Dzisiejsze wyzwanie nauki: ile minut skupienia dasz radę zrobić? ⏱️🚀\nDołącz do mnie w Deep Focus (darmowy timer i fiszki offline):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Zdobyłem(-łam) odznakę „$badge” w Deep Focus 🏅\nZbuduj nawyk skupienia za darmo:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'Seria nauki: $days dni!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 godzin skupienia';
+
+  @override
+  String get engageBadgeCards => '100 powtórzonych kart';
+
+  @override
+  String get engageInviteStudy => 'Zaproś znajomego do wspólnej nauki';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'W tym tygodniu skupiłem się na $time z Deep Focus 📚✨\nZbuduj nawyk skupienia za darmo:';
+  }
+
+  @override
+  String get flashSubtitle => 'Uporządkuj swoje karty i ucz się mądrze';
 }

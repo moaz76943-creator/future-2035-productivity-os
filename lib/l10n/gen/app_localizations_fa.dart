@@ -22,9 +22,6 @@ class AppLocalizationsFa extends AppLocalizations {
   String get navFocus => 'تمرکز';
 
   @override
-  String get navCalendar => 'تقویم';
-
-  @override
   String get navSpaces => 'فضاها';
 
   @override
@@ -4347,7 +4344,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'پومودورو، شمارش معکوس یا زمان آزاد را انتخاب کنید و شروع را بزنید؛ استراحت‌ها می‌توانند خودکار بیایند. در تنظیمات می‌توانید صدای پایان را انتخاب کنید، «مزاحم نشوید» را هنگام تمرکز روشن کنید و صداهای طبیعت را با هر جلسه پخش کنید.';
+      'پومودورو، شمارش معکوس یا زمان آزاد را انتخاب کنید و شروع را بزنید؛ استراحت‌ها می‌توانند خودکار بیایند. در صفحهٔ تمرکز، زیر برنامهٔ جلسه‌ها، صدای پایان و صداهای طبیعت هر جلسه را انتخاب کنید. «مزاحم نشوید» هنگام تمرکز را در تنظیمات روشن کنید.';
 
   @override
   String get faqSoundsQ => 'می‌توانم صداهای طبیعت را ترکیب کنم؟';
@@ -5120,4 +5117,193 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'طلا';
+
+  @override
+  String get gameSentenceTitle => 'جمله را کامل کنید';
+
+  @override
+  String get gameNeedSentences =>
+      'برای بازی کردن این بازی، دست‌کم 4 کارت اضافه کنید که جملهٔ مثالشان شامل کلمه باشد.';
+
+  @override
+  String get gameStatsTitle => 'بازی‌ها';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count دور',
+      one: '$count دور',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'بازی‌ها چیستند؟';
+
+  @override
+  String get faqGamesA =>
+      'شش بازی بدون دست زدن به برنامهٔ مرورتان، یک دسته را تمرین می‌دهند. دور روزانه سخت‌ترین کارت‌های همهٔ دسته‌ها را ترکیب می‌کند. مدال‌ها بهترین نتیجه را نشان می‌دهند: برنز 60%، نقره 80%، طلا 95%.';
+
+  @override
+  String get inviteFriendTitle => 'دعوت از دوست';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'در «$game» از $total تا، $right تا درست زدم. می‌توانی مرا ببری؟';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'دور روزانه آماده است';
+
+  @override
+  String get notifDailyRoundBody => 'یک بازی کوتاه کلماتتان را تازه نگه می‌دارد.';
+
+  @override
+  String get settingsDailyRoundReminder => 'یادآور دور روزانه';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'روزی یک بار، فقط وقتی 4 کارت برای بازی وجود دارد. به‌طور پیش‌فرض خاموش است.';
+
+  @override
+  String get packTopicHome => 'خانه';
+
+  @override
+  String get packTopicLife => 'زندگی';
+
+  @override
+  String get packTopicStudy => 'تحصیل';
+
+  @override
+  String get packTopicWorld => 'جهان';
+
+  @override
+  String get packTopicStudyWork => 'تحصیل و کار';
+
+  @override
+  String get packTopicDailyLife => 'زندگی روزمره';
+
+  @override
+  String get packTopicBasics => 'مبانی';
+
+  @override
+  String get packTopicAdvanced => 'موضوعات پیشرفته';
+
+  @override
+  String get packTopicTravel => 'سفر';
+
+  @override
+  String get packTopicWork => 'کار';
+
+  @override
+  String get packTopicHealth => 'سلامت';
+
+  @override
+  String get packTopicCareerTravel => 'شغل و سفر';
+
+  @override
+  String get packTopicSocietyTech => 'جامعه و فناوری';
+
+  @override
+  String get packTopicFoodDrink => 'غذا و نوشیدنی';
+
+  @override
+  String get notifBriefTitle => 'روز شما';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'کارهای امروز: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'کارت‌های مرور: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'نماز بعدی: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'خلاصهٔ صبح';
+
+  @override
+  String get settingsMorningBriefHint => 'کارهای امروز، کارت‌های مرور و نماز بعدی در یک اعلان';
+
+  @override
+  String get settingsMorningBriefTime => 'زمان خلاصه';
+
+  @override
+  String get reviewTrickyWord => 'واژهٔ دشوار';
+
+  @override
+  String get reviewCalmVisuals => 'آسایش چشم';
+
+  @override
+  String get reviewTravelMode => 'حالت سفر';
+
+  @override
+  String get engagePromptTitle => 'آیا Deep Focus به شما کمک می‌کند؟';
+
+  @override
+  String get engagePromptBody =>
+      'اگر در درس خواندن به شما کمک می‌کند، یک امتیاز سریع یا اشتراک‌گذاری با دوستی برایمان ارزشمند است.';
+
+  @override
+  String get engageRate => 'امتیاز دادن به برنامه';
+
+  @override
+  String get engageDone => 'دیگر نپرس';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'همین حالا یک جلسه تمرکز $minutes دقیقه‌ای بدون حواس‌پرتی در Deep Focus تمام کردم 🎯\nتایمر مطالعه، فلش‌کارت هوشمند و برنامه‌ریز روزانه، بدون نیاز به اینترنت:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'با Deep Focus هوشمندانه‌تر درس می‌خوانم — تایمر پومودورو، فلش‌کارت هوشمند و کارها در یک برنامهٔ آرام و بدون اینترنت 📚✨\nرایگان در Google Play امتحان کنید:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'در Deep Focus به رکورد $days روز مطالعهٔ پیاپی رسیدم 📚✨\nعادت تمرکز خود را رایگان بسازید:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'یادداشت‌های مطالعه‌ام را که با Deep Focus ساخته‌ام به اشتراک می‌گذارم 📖💡\nرایگان از Google Play دانلود کنید و بدون اینترنت هوشمندانه‌تر درس بخوانید:';
+
+  @override
+  String get engageShareChallenge =>
+      'چالش مطالعهٔ امروز: چند دقیقه تمرکز می‌توانید انجام دهید؟ ⏱️🚀\nبا من در Deep Focus همراه شوید (تایمر و فلش‌کارت رایگان و آفلاین):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'نشان «$badge» را در Deep Focus گرفتم 🏅\nعادت تمرکز خود را رایگان بسازید:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days روز مطالعهٔ پیاپی!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 ساعت تمرکز';
+
+  @override
+  String get engageBadgeCards => 'مرور 100 کارت';
+
+  @override
+  String get engageInviteStudy => 'دوستی را برای مطالعهٔ همراه دعوت کنید';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'این هفته $time با Deep Focus متمرکز مطالعه کردم 📚✨\nعادت تمرکز را رایگان بساز:';
+  }
+
+  @override
+  String get flashSubtitle => 'کارت‌هایت را مرتب کن و هوشمندانه یاد بگیر';
 }
