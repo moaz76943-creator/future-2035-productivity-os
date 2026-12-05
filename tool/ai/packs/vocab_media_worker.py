@@ -33,7 +33,7 @@ COOLDOWN_KEYS = set()
 def get_keys(prefer_image=True):
     numbered = [v for k, v in sorted(os.environ.items()) if re.match(r"^(DF_)?GEMINI_(IMAGE_)?KEY_\d+$", k) and v.strip()]
     img_s = os.environ.get("GEMINI_IMAGE_KEYS", "")
-    gen_s = ",".join([os.environ.get("GEMINI_API_KEYS", ""), os.environ.get("GEMINI_API_KEY", "")] + numbered)
+    gen_s = ",".join([os.environ.get("GEMINI_API_KEYS", ""), os.environ.get("GEMINI_API_KEY", ""), os.environ.get("GOOGLE_KEYS_LIST", "")] + numbered)
     sources = [img_s, gen_s] if prefer_image else [gen_s, img_s]
     return list(dict.fromkeys(k.strip() for k in ",".join(sources).split(",") if k.strip()))
 
@@ -53,42 +53,29 @@ def is_concept_allowed(concept, policy):
             return False
     return True
 
-def collect_eligible_concepts(policy, limit):
-    concepts = []
-    seen = set()
-    def _try_add(raw_c):
-        c = (raw_c or "").strip().lower()
+def collect_eligible_concepts(policy=None, limit=15):
+    policy = policy if isinstance(policy, dict) else load_policy()
+    seen, concepts = set(), []
+    def add(v):
+        c = re.sub(r"\s+", " ", str(v or "")).strip().lower()
         slug = re.sub(r"[^a-z0-9_-]+", "_", c).strip("_")
-        if not slug or slug in seen or (MEDIA_DIR / f"{slug}.webp").exists():
-            return
-        seen.add(slug)
-        if is_concept_allowed(c, policy):
-            concepts.append((slug, c))
-
-    for name in ("master_g1.csv", "master_g2.csv", "master_g3.csv"):
-        fp = ROOT / "packs" / name
-        if fp.exists():
-            with fp.open("r", encoding="utf-8", errors="ignore") as f:
-                for row in csv.DictReader(f):
-                    _try_add(row.get("concept") or row.get("en"))
-                    if len(concepts) >= limit:
-                        return concepts
-
-    packs_dir = ROOT / "packs"
-    if packs_dir.exists():
-        for jf in sorted(packs_dir.glob("*.json")):
-            if jf.name in ("media_policy.json", "media_manifest.json"):
-                continue
-            try:
-                payload = json.loads(jf.read_text(encoding="utf-8", errors="ignore"))
-                rows = payload if isinstance(payload, list) else payload.get("items", payload.get("words", []))
-                for row in rows:
-                    if isinstance(row, dict):
-                        _try_add(row.get("concept") or row.get("en") or row.get("word"))
-                        if len(concepts) >= limit:
-                            return concepts
-            except Exception:
-                continue
+        if 2 <= len(c) <= 40 and re.match(r"^[a-z][a-z -]*$", c) and slug and slug not in seen and not (MEDIA_DIR / f"{slug}.webp").exists():
+            seen.add(slug)
+            if is_concept_allowed(c, policy): concepts.append((slug, c))
+    for fp in sorted(ROOT.rglob("*.csv")):
+        with fp.open("r", encoding="utf-8", errors="ignore") as f:
+            for r in csv.DictReader(f):
+                add(r.get("concept") or r.get("en") or r.get("english") or r.get("word") or r.get("term"))
+                if len(concepts) >= limit: return concepts
+    for jf in sorted((ROOT / "packs").glob("*.json")) if (ROOT / "packs").exists() else []:
+        if jf.name in ("media_policy.json", "media_manifest.json", "index.json", "manifest.json"): continue
+        try:
+            d = json.loads(jf.read_text(encoding="utf-8", errors="ignore"))
+            rows = d if isinstance(d, list) else next((d[k] for k in ("items","words","cards","entries","vocab","data") if isinstance(d.get(k), list)), [])
+            for r in rows:
+                add(r if isinstance(r, str) else (r.get("concept") or r.get("en") or r.get("word") or r.get("term")) if isinstance(r, dict) else "")
+                if len(concepts) >= limit: return concepts
+        except Exception: pass
     return concepts
 
 def rotate_models_then_keys(models, keys, fn):
