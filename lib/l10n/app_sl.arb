@@ -634,7 +634,6 @@
   "startupErrorRetry": "Poskusi znova",
   "flashcardsDueBanner": "{count, plural, one{{count} kartica čaka na ponavljanje} two{{count} kartici čakata na ponavljanje} few{{count} kartice čakajo na ponavljanje} other{{count} kartic čaka na ponavljanje}}",
   "flashcardsDueCount": "{count} za ponavljanje",
-  "flashcardsNewCount": "{count} novih",
   "flashcardsMatureRing": "Naučene kartice: {percent}",
   "flashcardsValidationNonNegative": "Vnesite 0 ali več",
   "flashcardsSearchCards": "Išči kartice",

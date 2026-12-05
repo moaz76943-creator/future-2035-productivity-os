@@ -39,7 +39,7 @@ class TodayStudyCard extends ConsumerWidget {
       ),
     );
     final card = Padding(
-      padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.sm),
+      padding: const EdgeInsets.only(bottom: Space.sm),
       child: LuminousGlassCard(
         key: const Key('todayStudy'),
         muted: true,

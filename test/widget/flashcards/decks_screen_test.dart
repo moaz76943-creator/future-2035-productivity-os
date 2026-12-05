@@ -3,7 +3,7 @@ import 'package:future_os/core/widgets/glass_kit/glass_kit.dart';
 import 'package:future_os/features/flashcards/data/flashcards_repository.dart';
 import 'package:future_os/features/flashcards/domain/srs_scheduler.dart';
 import 'package:future_os/features/flashcards/presentation/decks_screen.dart';
-import 'package:future_os/features/flashcards/presentation/widgets/deck_cover.dart';
+import 'package:future_os/features/flashcards/presentation/widgets/deck_level_icon.dart';
 import 'package:future_os/l10n/gen/app_localizations.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -47,7 +47,6 @@ void main() {
       expect(rows.single.dailyNewLimit, 7);
       expect(rows.single.dailyReviewTarget, 40);
       expect(find.text('Español'), findsOneWidget);
-      expect(find.text(l10n.deckCards(0)), findsOneWidget);
       expect(find.text(l10n.deckNothingDue), findsNothing, reason: 'no discouraging banner');
       expect(find.byKey(const Key('starterDecksCard')), findsOneWidget);
       await env.dispose();
@@ -69,14 +68,13 @@ void main() {
     final l10n = _l10n(tester);
     expect(find.text(l10n.flashcardsDueBanner(1)), findsOneWidget);
     expect(find.byKey(const Key('reviewNowButton')), findsOneWidget);
-    expect(find.text(l10n.deckCards(2)), findsOneWidget);
+    expect(find.text(l10n.deckCards(2)), findsNothing, reason: 'the count lives in the ring only');
     expect(find.text(l10n.flashcardsDueCount(1)), findsOneWidget);
-    expect(find.text(l10n.flashcardsNewCount(1)), findsOneWidget);
     await env.dispose();
   });
 
   for (final tag in ['en', 'ar']) {
-    testWidgets('glass screen: header line, one cover per deck, language bar ($tag)', (
+    testWidgets('glass screen: header line, one icon per deck, language bar ($tag)', (
       tester,
     ) async {
       final env = TestEnv();
@@ -95,15 +93,107 @@ void main() {
       expect(find.byKey(const Key('newDeckFab')), findsOneWidget);
       expect(find.byKey(const Key('dailyRoundCard')), findsOneWidget);
       expect(find.byType(GlassTitleBar), findsOneWidget);
-      final covers = find.byWidgetPredicate(
-        (w) => w is GlassArtImage && DeckCover.values.any((c) => c.art == w.art),
-      );
-      expect(covers, findsNWidgets(2), reason: 'no deck is without a cover');
+      expect(find.byType(DeckKindIcon), findsNWidgets(2), reason: 'no deck is without an icon');
       expect(find.byType(GlassProgressRing), findsNWidgets(2));
       expect(tester.takeException(), isNull);
       await env.dispose();
     });
   }
+
+  for (final tag in ['en', 'ar']) {
+    testWidgets('narrow phone: one row per deck, one number, 16dp gutters ($tag)', (tester) async {
+      final env = TestEnv();
+      final repo = FlashcardsRepository(env.db, env.clock);
+      final id = (await tester.runAsync(() async {
+        final deck = await repo.createDeck('One', color: 0xFF2EC4B6);
+        await repo.addCard(deck, 'a', 'b');
+        return deck;
+      }))!;
+      await pumpScreen(
+        tester,
+        const DecksScreen(),
+        localeTag: tag,
+        env: env,
+        size: const Size(360, 800),
+      );
+      await settle(tester);
+      final l10n = _l10n(tester);
+      // The count shows once (in the ring); no "N cards" / "N new" badges.
+      expect(find.text(l10n.deckCards(1)), findsNothing);
+      expect(find.byType(GlassProgressRing), findsOneWidget);
+      // Play and options sit on one row with the same size.
+      final play = tester.getRect(find.byKey(Key('studyDeck_$id')));
+      final more = tester.getRect(find.byKey(Key('deckMore_$id')));
+      expect(play.center.dy, closeTo(more.center.dy, 1));
+      expect(play.size, more.size);
+      // Ring and icon never overlap.
+      final ring = tester.getRect(find.byType(GlassProgressRing));
+      final cover = tester.getRect(find.byType(DeckKindIcon));
+      expect(ring.overlaps(cover), isFalse);
+      // Quick tiles: same height, so the whole hint shows in both.
+      expect(
+        tester.getSize(find.byKey(const Key('starterDecksCard'))).height,
+        tester.getSize(find.byKey(const Key('wordPacksCard'))).height,
+      );
+      final pill = tester.getRect(find.byType(GlassSectionHeader));
+      expect(tag == 'ar' ? pill.right : pill.left, tag == 'ar' ? 360 - 16 : 16);
+      expect(tester.takeException(), isNull);
+      await env.dispose();
+    });
+
+    testWidgets('wide screen: two columns, centred in 720dp ($tag)', (tester) async {
+      final env = TestEnv();
+      final repo = FlashcardsRepository(env.db, env.clock);
+      final ids = (await tester.runAsync(() async {
+        return [
+          for (final n in ['A', 'B', 'C']) await repo.createDeck('Deck $n', color: 0xFF2EC4B6),
+        ];
+      }))!;
+      await pumpScreen(
+        tester,
+        const DecksScreen(),
+        localeTag: tag,
+        env: env,
+        size: const Size(1000, 1600),
+      );
+      await settle(tester);
+      Rect tile(int i) => tester.getRect(find.byKey(Key('deckMore_${ids[i]}')));
+      final top = [for (var i = 0; i < 3; i++) tile(i).top];
+      final sameRow = [for (var i = 1; i < 3; i++) (top[i] - top[0]).abs() < 4];
+      expect(sameRow.where((b) => b).length, 1, reason: 'two tiles share a row, one wraps');
+      final bar = tester.getRect(find.byType(GlassTitleBar));
+      expect(bar.width, lessThanOrEqualTo(720 - 32 + 0.5));
+      expect(bar.center.dx, closeTo(500, 1), reason: 'centred');
+      expect(tester.takeException(), isNull);
+      await env.dispose();
+    });
+  }
+
+  testWidgets('each level deck wears its own level icon, others a kind icon', (tester) async {
+    final env = TestEnv();
+    final repo = FlashcardsRepository(env.db, env.clock);
+    await tester.runAsync(() async {
+      for (final name in ['English · A1', 'English · A2', 'English · B1', 'Plain']) {
+        await repo.createDeck(name, color: 0xFF2EC4B6);
+      }
+    });
+    await pumpScreen(tester, const DecksScreen(), env: env, size: const Size(411, 1400));
+    await settle(tester);
+    for (final level in ['A1', 'A2', 'B1']) {
+      expect(find.byWidgetPredicate((w) => w is DeckLevelIcon && w.level == level), findsOneWidget);
+    }
+    expect(find.byType(DeckLevelIcon), findsNWidgets(3));
+    final tones = {
+      for (final w in tester.widgetList<GlassGlyphTile>(
+        find.descendant(of: find.byType(DeckLevelIcon), matching: find.byType(GlassGlyphTile)),
+      ))
+        w.tone,
+    };
+    expect(tones, hasLength(3), reason: 'A1, A2 and B1 each have their own colour');
+    expect(find.byType(DeckKindIcon), findsOneWidget, reason: 'the deck without a level');
+    expect(tester.takeException(), isNull);
+    await env.dispose();
+  });
 
   testWidgets('long text and large font render without overflow', (tester) async {
     final env = TestEnv();

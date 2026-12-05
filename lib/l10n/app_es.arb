@@ -634,7 +634,6 @@
   "startupErrorRetry": "Reintentar",
   "flashcardsDueBanner": "{count, plural, =1{1 tarjeta pendiente de repaso} other{{count} tarjetas pendientes de repaso}}",
   "flashcardsDueCount": "{count} pendientes",
-  "flashcardsNewCount": "{count} nuevas",
   "flashcardsMatureRing": "Tarjetas maduras: {percent}",
   "flashcardsValidationNonNegative": "Introduce 0 o más",
   "flashcardsSearchCards": "Buscar tarjetas",

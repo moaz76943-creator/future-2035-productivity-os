@@ -1,14 +1,16 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/deep_focus_visuals.dart';
-import 'glass_art.dart';
+import 'glass_glyph_tile.dart';
+import 'glass_tint_card.dart';
 import 'glass_pill_button.dart';
 import 'glass_progress_ring.dart';
 
-/// Daily-challenge card: the lightning art at the reading start, the title and
-/// hint, the calendar art at the end, and the glowing start button underneath.
-/// Start/end follow the reading direction, so RTL mirrors the order by itself.
-/// The card grows with long text or a large system font.
+/// Daily-challenge card in one compact row: the glass lightning tile at the reading
+/// start, the title and hint in the middle,
+/// the glass start button at the end. Start/end follow the reading
+/// direction, so RTL mirrors the order by itself. The card grows with long
+/// text or a large system font.
 class DailyChallengeBanner extends StatelessWidget {
   const DailyChallengeBanner({
     super.key,
@@ -61,58 +63,57 @@ class DailyChallengeBanner extends StatelessWidget {
             ],
           ),
           child: Padding(
-            padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
+            padding: const EdgeInsets.fromLTRB(12, 8, 12, 8),
+            child: Row(
               children: [
-                Row(
-                  children: [
-                    const GlassArtImage(GlassArt.dailyLightning, height: 52),
-                    const SizedBox(width: 10),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            title,
-                            maxLines: 2,
-                            overflow: TextOverflow.ellipsis,
-                            style: text.titleMedium?.copyWith(
-                              color: DeepFocusVisuals.inkDeep,
-                              fontWeight: FontWeight.w800,
-                            ),
-                          ),
-                          Text(
-                            subtitle,
-                            maxLines: 3,
-                            overflow: TextOverflow.ellipsis,
-                            style: text.bodySmall?.copyWith(color: DeepFocusVisuals.textMuted),
-                          ),
-                        ],
+                const GlassGlyphTile(
+                  tone: GlassTintCard.blue,
+                  size: 48,
+                  glyph: Icon(Icons.bolt_rounded),
+                ),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        title,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: text.titleMedium?.copyWith(
+                          color: DeepFocusVisuals.inkDeep,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                      Text(
+                        subtitle,
+                        maxLines: 3,
+                        overflow: TextOverflow.ellipsis,
+                        style: text.bodySmall?.copyWith(color: DeepFocusVisuals.textMuted),
+                      ),
+                    ],
+                  ),
+                ),
+                if (ring != null) ...[
+                  const SizedBox(width: 8),
+                  GlassProgressRing(
+                    value: ring,
+                    size: 40,
+                    stroke: 5,
+                    semanticsLabel: progressLabel,
+                    child: Text(
+                      '${(ring.clamp(0.0, 1.0) * 100).round()}',
+                      style: text.labelSmall?.copyWith(
+                        color: DeepFocusVisuals.inkDeep,
+                        fontWeight: FontWeight.w700,
                       ),
                     ),
-                    const SizedBox(width: 10),
-                    if (ring != null)
-                      GlassProgressRing(
-                        value: ring,
-                        size: 44,
-                        stroke: 5,
-                        semanticsLabel: progressLabel,
-                        child: Text(
-                          '${(ring.clamp(0.0, 1.0) * 100).round()}',
-                          style: text.labelSmall?.copyWith(
-                            color: DeepFocusVisuals.inkDeep,
-                            fontWeight: FontWeight.w700,
-                          ),
-                        ),
-                      )
-                    else
-                      const GlassArtImage(GlassArt.dailyCalendar, height: 46),
-                  ],
-                ),
+                  ),
+                ],
                 if (action != null) ...[
-                  const SizedBox(height: 10),
-                  GlassPillButton(label: action, height: 48, onPressed: onTap),
+                  const SizedBox(width: 8),
+                  GlassPillButton(label: action, height: 36, onPressed: onTap),
                 ],
               ],
             ),

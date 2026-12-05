@@ -31,12 +31,17 @@ case "${1:-}" in
     M="${3:-}"
     if [ -z "$P" ]; then
       grep -E '^(DEFAULT_AGENT|API_PROVIDER|ACTIVE_MODEL)=' tool/config.env || true
-      echo "Usage: dfmodel <provider> <model>  (e.g. dfmodel groq llama-3.3-70b-versatile)"
+      echo "Usage: dfmodel <provider> <model>  (e.g. dfmodel gemini gemini-4-hydrogen)"
       exit 0
     fi
     if [ -z "$M" ]; then
       M="$P"
-    else
+    fi
+    if echo "$M" | grep -Eqi '(lite|2\.5|2\.0|1\.5|argon|exp)'; then
+      echo "BLOCKED: '$M' is a banned weak/old model (no lite, 2.5, 2.0, 1.5, argon, exp)."
+      exit 1
+    fi
+    if [ -n "${3:-}" ]; then
       sed -i "s/^API_PROVIDER=.*/API_PROVIDER=$P/" tool/config.env
     fi
     sed -i "s|^ACTIVE_MODEL=.*|ACTIVE_MODEL=$M|" tool/config.env

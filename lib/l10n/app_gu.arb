@@ -634,7 +634,6 @@
   "startupErrorRetry": "ફરી પ્રયાસ કરો",
   "flashcardsDueBanner": "{count, plural, =0{{count} કાર્ડ પુનરાવર્તન માટે નિયત} =1{1 કાર્ડ પુનરાવર્તન માટે નિયત} other{{count} કાર્ડ પુનરાવર્તન માટે નિયત}}",
   "flashcardsDueCount": "{count} નિયત",
-  "flashcardsNewCount": "{count} નવાં",
   "flashcardsMatureRing": "પરિપક્વ કાર્ડ: {percent}",
   "flashcardsValidationNonNegative": "0 અથવા વધુ દાખલ કરો",
   "flashcardsSearchCards": "કાર્ડ શોધો",

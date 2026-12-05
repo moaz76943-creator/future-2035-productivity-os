@@ -27,6 +27,7 @@ extension _PacksAdd on _WordPacksSheetState {
       if (cards.isNotEmpty) {
         final id = await repo.createDeck(
           title,
+          category: plan.level ?? '',
           color: Palette.swatches[(front.hashCode & 0x7fffffff) % Palette.swatches.length]
               .toARGB32(),
         );

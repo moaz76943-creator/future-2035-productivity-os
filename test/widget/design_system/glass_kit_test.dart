@@ -46,16 +46,19 @@ void main() {
 
   for (final dir in TextDirection.values) {
     group('render $dir', () {
-      testWidgets('pill button keeps the art ratio and taps', (tester) async {
+      testWidgets('pill button is a wide 44dp target and taps', (tester) async {
         var taps = 0;
         await tester.pumpWidget(
           _host(
-            Center(child: GlassPillButton(label: 'Start', height: 50, onPressed: () => taps++)),
+            Center(
+              child: GlassPillButton(label: 'Start', height: 50, onPressed: () => taps++),
+            ),
             dir,
           ),
         );
         final size = tester.getSize(find.byType(GlassPillButton));
-        expect(size.width / size.height, closeTo(GlassArt.startPill.aspectRatio, 0.01));
+        expect(size.height, greaterThanOrEqualTo(44), reason: 'a 44dp touch target');
+        expect(size.width, greaterThan(size.height));
         await tester.tap(find.text('Start'));
         expect(taps, 1);
         expect(tester.takeException(), isNull);
@@ -70,9 +73,7 @@ void main() {
       });
 
       testWidgets('disabled pill button ignores taps', (tester) async {
-        await tester.pumpWidget(
-          _host(const GlassPillButton(label: 'Off', onPressed: null), dir),
-        );
+        await tester.pumpWidget(_host(const GlassPillButton(label: 'Off', onPressed: null), dir));
         await tester.tap(find.text('Off'));
         expect(tester.takeException(), isNull);
       });
@@ -113,44 +114,52 @@ void main() {
         handle.dispose();
       });
 
-      testWidgets('title bar, art divider and art badge render', (tester) async {
+      testWidgets('title bar (compact pill) renders', (tester) async {
         await tester.pumpWidget(
           _host(
             const Column(
-              children: [
-                GlassTitleBar(title: 'Languages', trailing: Text('3')),
-                GlassArtDivider(),
-                GlassArtBadge(label: '42', art: GlassArt.badgeNew),
-              ],
+              children: [GlassTitleBar(title: 'Languages', trailing: Text('3'))],
             ),
             dir,
           ),
         );
         expect(find.text('Languages'), findsOneWidget);
-        expect(find.text('42'), findsOneWidget);
-        final bar = tester.widget<Image>(
-          find.descendant(of: find.byType(GlassTitleBar), matching: find.byType(Image)),
+        // A compact pill at the reading start, nothing beside it.
+        final bar = tester.getRect(find.byType(GlassTitleBar));
+        final pill = tester.getRect(find.byType(GlassSectionHeader));
+        expect(pill.width, lessThan(bar.width * 0.7));
+        expect(
+          dir == TextDirection.ltr ? pill.left : pill.right,
+          dir == TextDirection.ltr ? bar.left : bar.right,
         );
-        expect(bar.matchTextDirection, isTrue);
+        // The title starts at the reading start, the count sits at the end.
+        final title = tester.getCenter(find.text('Languages')).dx;
+        final count = tester.getCenter(find.text('3')).dx;
+        expect(title < count, dir == TextDirection.ltr);
         expect(tester.takeException(), isNull);
       });
 
-      testWidgets('quick card taps and keeps the art ratio', (tester) async {
+      testWidgets('quick card taps and shows the whole hint', (tester) async {
         var taps = 0;
+        const hint = 'Browse ready-made word packs for many languages and add one in a tap';
         await tester.pumpWidget(
           _host(
-            GlassQuickCard(
-              background: GlassArt.quickCardLanguages,
-              icon: GlassArt.learnLanguages,
-              title: 'Learn languages',
-              subtitle: 'Word packs',
-              onTap: () => taps++,
+            SizedBox(
+              width: 300,
+              child: GlassQuickCard(
+                icon: Icons.translate_rounded,
+                tone: const Color(0xFF2BB4D3),
+                title: 'Learn languages',
+                subtitle: hint,
+                onTap: () => taps++,
+              ),
             ),
             dir,
           ),
         );
-        final size = tester.getSize(find.byType(GlassQuickCard));
-        expect(size.width / size.height, closeTo(GlassArt.quickCardLanguages.aspectRatio, 0.01));
+        final hintText = tester.widget<Text>(find.text(hint));
+        expect(hintText.maxLines, isNull, reason: 'the hint wraps instead of being cut');
+        expect(hintText.overflow, isNot(TextOverflow.ellipsis));
         await tester.tap(find.text('Learn languages'));
         expect(taps, 1);
         expect(tester.takeException(), isNull);
@@ -161,8 +170,9 @@ void main() {
         await tester.pumpWidget(
           _host(
             Center(
-              child: GlassIconButton(
-                art: GlassArt.optionsButton,
+              child: GlassTileButton(
+                icon: Icons.more_horiz_rounded,
+                tone: const Color(0xFF82DCE0),
                 size: 32,
                 semanticLabel: 'Options',
                 onPressed: () => taps++,
@@ -171,10 +181,10 @@ void main() {
             dir,
           ),
         );
-        final size = tester.getSize(find.byType(GlassIconButton));
+        final size = tester.getSize(find.byType(GlassTileButton));
         expect(size.width, greaterThanOrEqualTo(48));
         expect(size.height, greaterThanOrEqualTo(48));
-        await tester.tap(find.byType(GlassIconButton));
+        await tester.tap(find.byType(GlassTileButton));
         expect(taps, 1);
       });
 
@@ -182,7 +192,10 @@ void main() {
         await tester.pumpWidget(
           _host(
             const Column(
-              children: [GlassSectionHeader(title: 'Languages'), GlassDivider()],
+              children: [
+                GlassSectionHeader(title: 'Languages'),
+                GlassDivider(),
+              ],
             ),
             dir,
           ),
@@ -197,18 +210,11 @@ void main() {
     Future<(double, double)> positions(TextDirection dir) async {
       await tester.pumpWidget(
         _host(
-          DailyChallengeBanner(
-            title: 'Daily',
-            subtitle: 'Ten cards',
-            progress: 0.3,
-            onTap: () {},
-          ),
+          DailyChallengeBanner(title: 'Daily', subtitle: 'Ten cards', progress: 0.3, onTap: () {}),
           dir,
         ),
       );
-      final lightning = find.byWidgetPredicate(
-        (w) => w is GlassArtImage && w.art == GlassArt.dailyLightning,
-      );
+      final lightning = find.byType(GlassGlyphTile);
       return (tester.getCenter(lightning).dx, tester.getCenter(find.text('Daily')).dx);
     }
 
@@ -237,31 +243,6 @@ void main() {
   });
 
   for (final dir in TextDirection.values) {
-    testWidgets('nine-slice fits any size and keeps its content ($dir)', (tester) async {
-      for (final size in [const Size(120, 90), const Size(320, 140), const Size(300, 400)]) {
-        await tester.pumpWidget(
-          _host(
-            Center(
-              child: SizedBox(
-                width: size.width,
-                height: size.height,
-                child: const GlassNineSlice(
-                  art: GlassArt.cardFrame,
-                  inset: EdgeInsets.all(190),
-                  scale: 5.5,
-                  child: Text('Deck'),
-                ),
-              ),
-            ),
-            dir,
-          ),
-        );
-        expect(find.text('Deck'), findsOneWidget);
-        expect(tester.getSize(find.byType(GlassNineSlice)), size);
-        expect(tester.takeException(), isNull);
-      }
-    });
-
     testWidgets('header card, round buttons and wide frame work ($dir)', (tester) async {
       var search = 0;
       var tile = 0;
@@ -282,8 +263,8 @@ void main() {
               ),
               GlassWideFrameCard(onTap: () => tile++, child: const Text('Words')),
               GlassQuickTile(
-                background: GlassArt.quickCardReadyDecks,
-                icon: GlassArt.readyDecks,
+                icon: Icons.auto_awesome_motion_rounded,
+                tone: const Color(0xFF8A70EE),
                 title: 'Ready decks',
                 subtitle: 'Add a set',
                 onTap: () {},
@@ -329,10 +310,14 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  test('every deck id gets a stable cover and the covers are all used', () {
+  test('every deck id gets a stable generic cover', () {
     expect(DeckCover.defaultFor('abc'), DeckCover.defaultFor('abc'));
     final used = {for (var i = 0; i < 200; i++) DeckCover.defaultFor('deck-$i')};
-    expect(used, DeckCover.values.toSet());
+    expect(
+      used,
+      DeckCover.values.toSet()..remove(DeckCover.englishB1),
+      reason: 'the B1 book has "B1" in its picture: a level, never a default',
+    );
     expect(deckSlot(''), isNonNegative);
   });
 }

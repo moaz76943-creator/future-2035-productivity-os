@@ -634,7 +634,6 @@
   "startupErrorRetry": "Saiatu berriro",
   "flashcardsDueBanner": "{count, plural, =1{Txartel 1 errepasatu behar da} other{{count} txartel errepasatu behar dira}}",
   "flashcardsDueCount": "{count} errepasatzeko",
-  "flashcardsNewCount": "{count} berri",
   "flashcardsMatureRing": "Txartel finkatuak: {percent}",
   "flashcardsValidationNonNegative": "Idatzi 0 edo gehiago",
   "flashcardsSearchCards": "Bilatu txartelak",

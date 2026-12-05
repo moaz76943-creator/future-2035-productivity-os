@@ -634,7 +634,6 @@
   "startupErrorRetry": "पुन्हा प्रयत्न करा",
   "flashcardsDueBanner": "{count, plural, =1{1 कार्ड उजळणीसाठी देय} other{{count} कार्ड उजळणीसाठी देय}}",
   "flashcardsDueCount": "{count} देय",
-  "flashcardsNewCount": "{count} नवीन",
   "flashcardsMatureRing": "परिपक्व कार्ड: {percent}",
   "flashcardsValidationNonNegative": "0 किंवा अधिक टाका",
   "flashcardsSearchCards": "कार्ड शोधा",

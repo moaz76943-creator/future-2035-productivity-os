@@ -634,7 +634,6 @@
   "startupErrorRetry": "ลองอีกครั้ง",
   "flashcardsDueBanner": "{count, plural, other{มีบัตรที่ต้องทบทวน {count} ใบ}}",
   "flashcardsDueCount": "ถึงกำหนด {count}",
-  "flashcardsNewCount": "ใหม่ {count}",
   "flashcardsMatureRing": "บัตรที่จำได้แล้ว: {percent}",
   "flashcardsValidationNonNegative": "ใส่ 0 ขึ้นไป",
   "flashcardsSearchCards": "ค้นหาบัตร",
