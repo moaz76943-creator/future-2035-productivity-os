@@ -90,5 +90,8 @@
     "magic",
     "zodiac"
   ],
-  "prompt_template": "Clean minimalist flat vector illustration of {en} ({note}) on pure white background, centered, crisp edges, no text, no watermark, strictly NO humans, NO faces, NO hands, NO animals, NO living creatures, NO alcohol, NO religious symbols, family-friendly."
+  "prompt_template": "Clean, natural, visually soothing educational flashcard illustration of a single everyday inanimate object or peaceful natural scene representing '{concept}'. Soft matte daylight colors, gentle low-contrast shading, clear recognizable silhouette, tight centered framing filling 80% of the 1:1 square frame on a clean soft off-white #F8FAFC background. Original royalty-free artwork. STRICTLY FORBIDDEN: humans, faces, hands, body parts, animals, birds, fish, insects, living creatures, statues, religious symbols, dark or black backgrounds, clutter, text, letters, watermarks.",
+  "style": "clean_natural_educational_card_lite_webp",
+  "max_dimension_px": 320,
+  "webp_quality": 74
 }

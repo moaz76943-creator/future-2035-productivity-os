@@ -1,35 +1,9 @@
 name: DF AI agents (hourly drafts, review required)
-
-# Around the clock, one small job per hour:
-#   hour % 3 == 0: two languages get a translation review (worker + critic from another provider)
-#   hour % 3 == 1: one pure-Dart file gets new unit tests (must pass twice, analyze clean)
-#   hour % 3 == 2: one app file is reviewed; at most one small fix (critic + all gates)
-# Every result must pass tool/ai/gates.py (allowed paths only, no secrets, 400-line rule,
-# analyzer, all tests). Results collect on one branch per day, ai-drafts/day-YYYYMMDD,
-# never on claude-dev, main, release/* or hermes/*. Claude reviews and merges later.
-# A failing job is dropped and logged; the next hour starts clean, so nothing gets stuck.
-# Schedules run only from the default branch: make claude-dev the default branch.
-on:
-  schedule:
-    - cron: '23 * * * *'
-  push:
-    branches:
-      - 'ai-trigger/agents'
-  workflow_dispatch:
-    inputs:
-      job:
-        description: 'review, tests, improve or task (empty = by hour)'
-        required: false
-        default: ''
-
 permissions:
   contents: write
-
 concurrency:
-  # One run per kind of job, so the rotating job and the task job work in parallel.
   group: df-ai-agents-${{ inputs.job || 'auto' }}
   cancel-in-progress: false
-
 jobs:
   agent:
     runs-on: ubuntu-latest
@@ -50,126 +24,108 @@ jobs:
       DF_NVIDIA_KEY: ${{ secrets.DF_NVIDIA_KEY }}
       AI_STATE: ${{ github.workspace }}/.ai-state/health.json
     steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: claude-dev
-          fetch-depth: 0
+    - uses: actions/checkout@v5
+      with:
+        ref: claude-dev
+        fetch-depth: 0
+    - name: Continue today's draft branch
+      run: "day=\"ai-drafts/day-$(date -u +%Y%m%d)\"\necho \"DAY=$day\" >> \"$GITHUB_ENV\"\
+        \nif git ls-remote --exit-code --heads origin \"$day\" >/dev/null; then\n\
+        \  git fetch -q origin \"$day\" && git checkout -q -B \"$day\" FETCH_HEAD\n\
+        else\n  git checkout -q -b \"$day\"\nfi\n"
+    - name: Restore model health memory
+      uses: actions/cache@v4
+      with:
+        path: .ai-state
+        key: df-ai-health-${{ github.run_id }}
+        restore-keys: df-ai-health-
+    - name: Set up Flutter
+      uses: subosito/flutter-action@v2
+      with:
+        flutter-version: 3.50.0
+        channel: stable
+        cache: true
+    - name: Prepare
+      run: 'flutter pub get --enforce-lockfile
 
-      - name: Continue today's draft branch
-        run: |
-          day="ai-drafts/day-$(date -u +%Y%m%d)"
-          echo "DAY=$day" >> "$GITHUB_ENV"
-          if git ls-remote --exit-code --heads origin "$day" >/dev/null; then
-            git fetch -q origin "$day" && git checkout -q -B "$day" FETCH_HEAD
-          else
-            git checkout -q -b "$day"
-          fi
+        dart run build_runner build --delete-conflicting-outputs
 
-      - name: Restore model health memory
-        uses: actions/cache@v4
-        with:
-          path: .ai-state
-          key: df-ai-health-${{ github.run_id }}
-          restore-keys: df-ai-health-
+        flutter gen-l10n
 
-      - name: Set up Flutter
-        uses: subosito/flutter-action@v2
-        with:
-          flutter-version: '3.50.0'
-          channel: stable
-          cache: true
+        python3 tool/gen_l10n_custom.py && python3 tool/check_custom_l10n.py
 
-      - name: Prepare
-        run: |
-          flutter pub get --enforce-lockfile
-          dart run build_runner build --delete-conflicting-outputs
-          flutter gen-l10n
-          python3 tool/gen_l10n_custom.py && python3 tool/check_custom_l10n.py
-
-      - name: Run this hour's job
-        env:
-          JOB: ${{ inputs.job }}
-        run: |
-          set -uo pipefail
-          hour=$((10#$(date -u +%H)))
-          job="${JOB:-}"
-          if [ -z "$job" ]; then
-            case $((hour % 3)) in 0) job=review;; 1) job=tests;; *) job=improve;; esac
-          fi
-          echo "JOB=$job" >> "$GITHUB_ENV"
-          if [ "$job" = review ]; then
-            DF_SLOT=$hour timeout 20m python3 tool/ai/review_draft.py --per-day 2 --max-fixes 30 || echo "review stopped"
-          elif [ "$job" = task ]; then
-            timeout 15m python3 tool/ai/improve_agent.py --task || echo "task agent stopped"
-          elif [ "$job" = improve ]; then
-            timeout 15m python3 tool/ai/improve_agent.py || echo "improve agent stopped"
-          else
-            timeout 20m python3 tool/ai/tests_agent.py || echo "tests agent stopped"
-          fi
-
-      - name: Gates (assume the draft is wrong until proven otherwise)
-        timeout-minutes: 35
-        run: |
-          echo "GATES=failed" >> "$GITHUB_ENV"   # stays failed if this step is cut short
-          set -uo pipefail
-          flag=""; case "$JOB" in improve|task) flag="--allow-code";; esac
-          if python3 tool/ai/gates.py --base origin/claude-dev --full $flag > "$RUNNER_TEMP/gates.json"; then
-            echo "GATES=passed" >> "$GITHUB_ENV"
-          else
-            echo "GATES=failed" >> "$GITHUB_ENV"
-          fi
-          cat "$RUNNER_TEMP/gates.json"
-
-      - name: Keep or drop
-        if: always()
-        run: |
-          set -euo pipefail
-          git config user.name "df-ai-agents"
-          git config user.email "df-ai-agents@users.noreply.github.com"
-          mkdir -p ai/reports
-          if [ "$GATES" != passed ]; then
-            # Drop the job's changes; keep only a short log line for review.
-            git checkout -q -- lib test 2>/dev/null || true
-            git clean -fdq -- test/ai_generated 2>/dev/null || true
-            why=$(python3 -c 'import json,os;print("; ".join(json.load(open(os.environ["RUNNER_TEMP"]+"/gates.json"))["problems"])[:300])')
-            echo "- $(date -u +%H:%M) $JOB dropped by gates: $why" >> ai/reports/dropped.md
-          fi
-          git add -A ai/reports lib/l10n
-          case "$JOB" in improve|task) git add -A lib test;; esac
-          [ -d test/ai_generated ] && git add -A test/ai_generated
-          if git diff --cached --quiet; then echo "Nothing to keep this hour."; exit 0; fi
-          git commit -q -m "AI $JOB ($GATES gates)" -m "Unreviewed helper-model draft. Do not merge without review."
-          case "$DAY" in ai-drafts/*) ;; *) echo "::error::unsafe target"; exit 1;; esac
-          # The job token may not push a branch whose workflow files differ from claude-dev,
-          # so the newest claude-dev is merged in before every push (no force push).
-          git fetch -q origin claude-dev
-          if ! git merge -q --no-edit -m "Sync with claude-dev" origin/claude-dev; then
-            git merge --abort; echo "::warning::draft conflicts with claude-dev; kept for the next hour"; exit 0
-          fi
-          # Parallel jobs share the day branch: on a race, merge the other job's push and retry.
-          for i in 1 2 3 4; do
-            git push -q origin "HEAD:refs/heads/$DAY" && break
-            sleep $((i * 5)); git fetch -q origin "$DAY" && git merge -q --no-edit FETCH_HEAD || true
-          done
-          echo "### $JOB → \`$DAY\` (gates $GATES)" >> "$GITHUB_STEP_SUMMARY"
-
-      # Translation fixes only: worker and critic came from two different providers
-      # and every gate passed, so they go straight to claude-dev. Code never does.
-      - name: Auto-merge translation fixes
-        if: env.JOB == 'review' && env.GATES == 'passed'
-        run: |
-          set -euo pipefail
-          files=$(git diff --name-only HEAD~1 HEAD -- 'lib/l10n/app_*.arb')
-          other=$(git diff --name-only HEAD~1 HEAD | grep -vE '^(lib/l10n/app_[A-Za-z_]+\.arb|ai/reports/)' || true)
-          if [ -z "$files" ] || [ -n "$other" ]; then echo "Nothing to auto-merge."; exit 0; fi
-          day_commit=$(git rev-parse HEAD)
-          git diff HEAD~1 HEAD -- $files > "$RUNNER_TEMP/l10n.patch"
-          git fetch -q origin claude-dev
-          git checkout -q -B automerge FETCH_HEAD
-          # Apply only this hour's lines (never whole files, so newer keys on claude-dev stay).
-          git apply --3way "$RUNNER_TEMP/l10n.patch" || { echo "::warning::conflict; kept on $DAY only"; exit 0; }
-          git add $files
-          python3 tool/check_l10n.py
-          git commit -q -m "AI translation fixes (auto-merged)" \
-            -m "Worker and critic from different providers; all gates passed. Source: $DAY $day_commit"
-          git push -q origin HEAD:refs/heads/claude-dev || echo "::warning::claude-dev moved; kept on $DAY only"
+        '
+    - name: Run this hour's job
+      env:
+        JOB: ${{ inputs.job }}
+      run: "set -uo pipefail\nhour=$((10#$(date -u +%H)))\njob=\"${JOB:-}\"\nif [\
+        \ -z \"$job\" ]; then\n  case $((hour % 3)) in 0) job=review;; 1) job=tests;;\
+        \ *) job=improve;; esac\nfi\necho \"JOB=$job\" >> \"$GITHUB_ENV\"\nif [ \"\
+        $job\" = review ]; then\n  DF_SLOT=$hour timeout 20m python3 tool/ai/review_draft.py\
+        \ --per-day 2 --max-fixes 30 || echo \"review stopped\"\nelif [ \"$job\" =\
+        \ task ]; then\n  timeout 15m python3 tool/ai/improve_agent.py --task || echo\
+        \ \"task agent stopped\"\nelif [ \"$job\" = improve ]; then\n  timeout 15m\
+        \ python3 tool/ai/improve_agent.py || echo \"improve agent stopped\"\nelse\n\
+        \  timeout 20m python3 tool/ai/tests_agent.py || echo \"tests agent stopped\"\
+        \nfi\n"
+    - name: Gates (assume the draft is wrong until proven otherwise)
+      timeout-minutes: 35
+      run: "echo \"GATES=failed\" >> \"$GITHUB_ENV\"   # stays failed if this step\
+        \ is cut short\nset -uo pipefail\nflag=\"\"; case \"$JOB\" in improve|task)\
+        \ flag=\"--allow-code\";; esac\nif python3 tool/ai/gates.py --base origin/claude-dev\
+        \ --full $flag > \"$RUNNER_TEMP/gates.json\"; then\n  echo \"GATES=passed\"\
+        \ >> \"$GITHUB_ENV\"\nelse\n  echo \"GATES=failed\" >> \"$GITHUB_ENV\"\nfi\n\
+        cat \"$RUNNER_TEMP/gates.json\"\n"
+    - name: Keep or drop
+      if: always()
+      run: "set -euo pipefail\ngit config user.name \"df-ai-agents\"\ngit config user.email\
+        \ \"df-ai-agents@users.noreply.github.com\"\nmkdir -p ai/reports\nif [ \"\
+        $GATES\" != passed ]; then\n  # Drop the job's changes; keep only a short\
+        \ log line for review.\n  git checkout -q -- lib test 2>/dev/null || true\n\
+        \  git clean -fdq -- test/ai_generated 2>/dev/null || true\n  why=$(python3\
+        \ -c 'import json,os;print(\"; \".join(json.load(open(os.environ[\"RUNNER_TEMP\"\
+        ]+\"/gates.json\"))[\"problems\"])[:300])')\n  echo \"- $(date -u +%H:%M)\
+        \ $JOB dropped by gates: $why\" >> ai/reports/dropped.md\nfi\ngit add -A ai/reports\
+        \ lib/l10n\ncase \"$JOB\" in improve|task) git add -A lib test;; esac\n[ -d\
+        \ test/ai_generated ] && git add -A test/ai_generated\nif git diff --cached\
+        \ --quiet; then echo \"Nothing to keep this hour.\"; exit 0; fi\ngit commit\
+        \ -q -m \"AI $JOB ($GATES gates)\" -m \"Unreviewed helper-model draft. Do\
+        \ not merge without review.\"\ncase \"$DAY\" in ai-drafts/*) ;; *) echo \"\
+        ::error::unsafe target\"; exit 1;; esac\n# The job token may not push a branch\
+        \ whose workflow files differ from claude-dev,\n# so the newest claude-dev\
+        \ is merged in before every push (no force push).\ngit fetch -q origin claude-dev\n\
+        if ! git merge -q --no-edit -m \"Sync with claude-dev\" origin/claude-dev;\
+        \ then\n  git merge --abort; echo \"::warning::draft conflicts with claude-dev;\
+        \ kept for the next hour\"; exit 0\nfi\n# Parallel jobs share the day branch:\
+        \ on a race, merge the other job's push and retry.\nfor i in 1 2 3 4; do\n\
+        \  git push -q origin \"HEAD:refs/heads/$DAY\" && break\n  sleep $((i * 5));\
+        \ git fetch -q origin \"$DAY\" && git merge -q --no-edit FETCH_HEAD || true\n\
+        done\necho \"### $JOB → \\`$DAY\\` (gates $GATES)\" >> \"$GITHUB_STEP_SUMMARY\"\
+        \n"
+    - name: Auto-merge translation fixes
+      if: env.JOB == 'review' && env.GATES == 'passed'
+      run: "set -euo pipefail\nfiles=$(git diff --name-only HEAD~1 HEAD -- 'lib/l10n/app_*.arb')\n\
+        other=$(git diff --name-only HEAD~1 HEAD | grep -vE '^(lib/l10n/app_[A-Za-z_]+\\\
+        .arb|ai/reports/)' || true)\nif [ -z \"$files\" ] || [ -n \"$other\" ]; then\
+        \ echo \"Nothing to auto-merge.\"; exit 0; fi\nday_commit=$(git rev-parse\
+        \ HEAD)\ngit diff HEAD~1 HEAD -- $files > \"$RUNNER_TEMP/l10n.patch\"\ngit\
+        \ fetch -q origin claude-dev\ngit checkout -q -B automerge FETCH_HEAD\n# Apply\
+        \ only this hour's lines (never whole files, so newer keys on claude-dev stay).\n\
+        git apply --3way \"$RUNNER_TEMP/l10n.patch\" || { echo \"::warning::conflict;\
+        \ kept on $DAY only\"; exit 0; }\ngit add $files\npython3 tool/check_l10n.py\n\
+        git commit -q -m \"AI translation fixes (auto-merged)\" \\\n  -m \"Worker\
+        \ and critic from different providers; all gates passed. Source: $DAY $day_commit\"\
+        \ngit push -q origin HEAD:refs/heads/claude-dev || echo \"::warning::claude-dev\
+        \ moved; kept on $DAY only\"\n"
+'on':
+  schedule:
+  - cron: 23 * * * *
+  push:
+    branches:
+    - ai-trigger/agents
+  workflow_dispatch:
+    inputs:
+      job:
+        description: review, tests, improve or task (empty = by hour)
+        required: false
+        default: ''

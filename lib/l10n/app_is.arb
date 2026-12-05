@@ -634,7 +634,6 @@
   "startupErrorRetry": "Reyna aftur",
   "flashcardsDueBanner": "{count, plural, one{{count} spjald bíður upprifjunar} other{{count} spjöld bíða upprifjunar}}",
   "flashcardsDueCount": "{count} á gjalddaga",
-  "flashcardsNewCount": "{count} ný",
   "flashcardsMatureRing": "Lærð spjöld: {percent}",
   "flashcardsValidationNonNegative": "Sláðu inn 0 eða meira",
   "flashcardsSearchCards": "Leita í spjöldum",

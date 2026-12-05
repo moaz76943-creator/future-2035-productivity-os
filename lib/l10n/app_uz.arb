@@ -634,7 +634,6 @@
   "startupErrorRetry": "Qayta urinish",
   "flashcardsDueBanner": "{count, plural, =1{1 ta kartochkani takrorlash vaqti keldi} other{{count} ta kartochkani takrorlash vaqti keldi}}",
   "flashcardsDueCount": "{count} ta navbatda",
-  "flashcardsNewCount": "{count} ta yangi",
   "flashcardsMatureRing": "Pishgan kartochkalar: {percent}",
   "flashcardsValidationNonNegative": "0 yoki undan koʻp kiriting",
   "flashcardsSearchCards": "Kartochkalarni qidirish",

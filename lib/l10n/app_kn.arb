@@ -634,7 +634,6 @@
   "startupErrorRetry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
   "flashcardsDueBanner": "{count, plural, =0{{count} ಕಾರ್ಡ್‌ಗಳು ಪುನರಾವಲೋಕನಕ್ಕೆ ಬಾಕಿ ಇವೆ} =1{1 ಕಾರ್ಡ್ ಪುನರಾವಲೋಕನಕ್ಕೆ ಬಾಕಿ ಇದೆ} other{{count} ಕಾರ್ಡ್‌ಗಳು ಪುನರಾವಲೋಕನಕ್ಕೆ ಬಾಕಿ ಇವೆ}}",
   "flashcardsDueCount": "{count} ಬಾಕಿ",
-  "flashcardsNewCount": "{count} ಹೊಸದು",
   "flashcardsMatureRing": "ಪಕ್ವ ಕಾರ್ಡ್‌ಗಳು: {percent}",
   "flashcardsValidationNonNegative": "0 ಅಥವಾ ಹೆಚ್ಚು ನಮೂದಿಸಿ",
   "flashcardsSearchCards": "ಕಾರ್ಡ್‌ಗಳನ್ನು ಹುಡುಕಿ",

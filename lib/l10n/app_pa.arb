@@ -634,7 +634,6 @@
   "startupErrorRetry": "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
   "flashcardsDueBanner": "{count, plural, =0{{count} ਕਾਰਡ ਦੁਹਰਾਈ ਲਈ ਬਾਕੀ} =1{1 ਕਾਰਡ ਦੁਹਰਾਈ ਲਈ ਬਾਕੀ} other{{count} ਕਾਰਡ ਦੁਹਰਾਈ ਲਈ ਬਾਕੀ}}",
   "flashcardsDueCount": "{count} ਬਾਕੀ",
-  "flashcardsNewCount": "{count} ਨਵੇਂ",
   "flashcardsMatureRing": "ਪੱਕੇ ਕਾਰਡ: {percent}",
   "flashcardsValidationNonNegative": "0 ਜਾਂ ਵੱਧ ਦਰਜ ਕਰੋ",
   "flashcardsSearchCards": "ਕਾਰਡ ਖੋਜੋ",

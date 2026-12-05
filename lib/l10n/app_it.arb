@@ -634,7 +634,6 @@
   "startupErrorRetry": "Riprova",
   "flashcardsDueBanner": "{count, plural, =1{1 carta da ripassare} other{{count} carte da ripassare}}",
   "flashcardsDueCount": "{count} da ripassare",
-  "flashcardsNewCount": "{count} nuove",
   "flashcardsMatureRing": "Carte consolidate: {percent}",
   "flashcardsValidationNonNegative": "Inserisci 0 o più",
   "flashcardsSearchCards": "Cerca carte",

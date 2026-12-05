@@ -634,7 +634,6 @@
   "startupErrorRetry": "വീണ്ടും ശ്രമിക്കുക",
   "flashcardsDueBanner": "{count, plural, =1{1 കാർഡ് അവലോകനത്തിനുണ്ട്} other{{count} കാർഡുകൾ അവലോകനത്തിനുണ്ട്}}",
   "flashcardsDueCount": "{count} സമയമായി",
-  "flashcardsNewCount": "{count} പുതിയത്",
   "flashcardsMatureRing": "പരിചിത കാർഡുകൾ: {percent}",
   "flashcardsValidationNonNegative": "0 അല്ലെങ്കിൽ അതിൽ കൂടുതൽ നൽകുക",
   "flashcardsSearchCards": "കാർഡുകൾ തിരയുക",

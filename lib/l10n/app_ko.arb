@@ -634,7 +634,6 @@
   "startupErrorRetry": "다시 시도",
   "flashcardsDueBanner": "{count, plural, other{복습할 카드가 {count}장 있어요}}",
   "flashcardsDueCount": "복습 {count}",
-  "flashcardsNewCount": "새 카드 {count}",
   "flashcardsMatureRing": "숙달된 카드: {percent}",
   "flashcardsValidationNonNegative": "0 이상을 입력하세요",
   "flashcardsSearchCards": "카드 검색",

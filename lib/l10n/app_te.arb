@@ -634,7 +634,6 @@
   "startupErrorRetry": "మళ్లీ ప్రయత్నించు",
   "flashcardsDueBanner": "{count, plural, =1{1 కార్డ్ సమీక్షకు ఉంది} other{{count} కార్డ్‌లు సమీక్షకు ఉన్నాయి}}",
   "flashcardsDueCount": "{count} గడువు",
-  "flashcardsNewCount": "{count} కొత్తవి",
   "flashcardsMatureRing": "పరిపక్వ కార్డ్‌లు: {percent}",
   "flashcardsValidationNonNegative": "0 లేదా అంతకంటే ఎక్కువ నమోదు చేయండి",
   "flashcardsSearchCards": "కార్డ్‌లను శోధించు",

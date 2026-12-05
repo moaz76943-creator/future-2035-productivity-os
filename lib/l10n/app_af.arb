@@ -634,7 +634,6 @@
   "startupErrorRetry": "Probeer weer",
   "flashcardsDueBanner": "{count, plural, =1{1 kaart moet hersien word} other{{count} kaarte moet hersien word}}",
   "flashcardsDueCount": "{count} verval",
-  "flashcardsNewCount": "{count} nuut",
   "flashcardsMatureRing": "Gevestigde kaarte: {percent}",
   "flashcardsValidationNonNegative": "Voer 0 of meer in",
   "flashcardsSearchCards": "Soek kaarte",

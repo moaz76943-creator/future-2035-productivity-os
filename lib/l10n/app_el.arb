@@ -634,7 +634,6 @@
   "startupErrorRetry": "Δοκιμάστε ξανά",
   "flashcardsDueBanner": "{count, plural, =1{1 κάρτα περιμένει επανάληψη} other{{count} κάρτες περιμένουν επανάληψη}}",
   "flashcardsDueCount": "{count} για επανάληψη",
-  "flashcardsNewCount": "{count} νέες",
   "flashcardsMatureRing": "Μαθημένες κάρτες: {percent}",
   "flashcardsValidationNonNegative": "Εισαγάγετε 0 ή περισσότερο",
   "flashcardsSearchCards": "Αναζήτηση καρτών",

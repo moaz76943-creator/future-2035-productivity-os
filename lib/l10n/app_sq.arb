@@ -634,7 +634,6 @@
   "startupErrorRetry": "Provo përsëri",
   "flashcardsDueBanner": "{count, plural, =1{1 kartë pret përsëritjen} other{{count} karta presin përsëritjen}}",
   "flashcardsDueCount": "{count} për përsëritje",
-  "flashcardsNewCount": "{count} të reja",
   "flashcardsMatureRing": "Karta të mësuara: {percent}",
   "flashcardsValidationNonNegative": "Shkruaj 0 ose më shumë",
   "flashcardsSearchCards": "Kërko karta",

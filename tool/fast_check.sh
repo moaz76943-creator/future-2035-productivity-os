@@ -50,6 +50,14 @@ for root in [pathlib.Path("lib/l10n"), pathlib.Path("packs")]:
 JSONEOF
 fi
 
+# UI lint (dark colours, left/right, bare Text in Row, size): strict on the files you changed.
+ui_changed=$(echo "$changed_files" | grep -E '\.dart$' || true)
+if [ -n "$ui_changed" ]; then
+  python3 tool/ui_xray.py --strict $ui_changed
+else
+  python3 tool/ui_xray.py | tail -n 1
+fi
+
 python3 tool/code_xray.py >/dev/null
 bash tool/check_all.sh >/dev/null
 python3 tool/check_parts.py >/dev/null

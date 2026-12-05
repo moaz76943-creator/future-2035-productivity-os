@@ -3043,15 +3043,6 @@
       }
     }
   },
-  "flashcardsNewCount": "{count} new",
-  "@flashcardsNewCount": {
-    "description": "Compact pill on a deck: number of cards never studied",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "flashcardsMatureRing": "Mature cards: {percent}",
   "@flashcardsMatureRing": {
     "description": "Screen reader label for the ring showing the share of mature cards (interval of 21 days or more). percent is a formatted percentage",

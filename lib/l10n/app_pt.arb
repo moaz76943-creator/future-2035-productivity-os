@@ -634,7 +634,6 @@
   "startupErrorRetry": "Tentar de novo",
   "flashcardsDueBanner": "{count, plural, one{{count} cartão para revisar} other{{count} cartões para revisar}}",
   "flashcardsDueCount": "{count} para revisar",
-  "flashcardsNewCount": "{count} novos",
   "flashcardsMatureRing": "Cartões maduros: {percent}",
   "flashcardsValidationNonNegative": "Digite 0 ou mais",
   "flashcardsSearchCards": "Buscar cartões",

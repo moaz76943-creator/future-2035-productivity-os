@@ -634,7 +634,6 @@
   "startupErrorRetry": "Opnieuw proberen",
   "flashcardsDueBanner": "{count, plural, =1{1 kaart staat klaar om te herhalen} other{{count} kaarten staan klaar om te herhalen}}",
   "flashcardsDueCount": "{count} te herhalen",
-  "flashcardsNewCount": "{count} nieuw",
   "flashcardsMatureRing": "Gekende kaarten: {percent}",
   "flashcardsValidationNonNegative": "Voer 0 of meer in",
   "flashcardsSearchCards": "Kaarten zoeken",

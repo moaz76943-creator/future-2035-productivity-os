@@ -634,7 +634,6 @@
   "startupErrorRetry": "फेरि प्रयास गर्नुहोस्",
   "flashcardsDueBanner": "{count, plural, =1{1 कार्ड पुनरावलोकनका लागि बाँकी छ} other{{count} कार्ड पुनरावलोकनका लागि बाँकी छन्}}",
   "flashcardsDueCount": "{count} बाँकी",
-  "flashcardsNewCount": "{count} नयाँ",
   "flashcardsMatureRing": "परिपक्व कार्डहरू: {percent}",
   "flashcardsValidationNonNegative": "0 वा बढी लेख्नुहोस्",
   "flashcardsSearchCards": "कार्डहरू खोज्नुहोस्",

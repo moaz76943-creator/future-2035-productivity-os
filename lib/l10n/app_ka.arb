@@ -634,7 +634,6 @@
   "startupErrorRetry": "ხელახლა ცდა",
   "flashcardsDueBanner": "{count, plural, =1{1 ბარათის გამეორების დროა} other{{count} ბარათის გამეორების დროა}}",
   "flashcardsDueCount": "{count} ვადიანი",
-  "flashcardsNewCount": "{count} ახალი",
   "flashcardsMatureRing": "მომწიფებული ბარათები: {percent}",
   "flashcardsValidationNonNegative": "შეიყვანეთ 0 ან მეტი",
   "flashcardsSearchCards": "ბარათების ძიება",

@@ -634,7 +634,6 @@
   "startupErrorRetry": "Нов опит",
   "flashcardsDueBanner": "{count, plural, =1{1 карта чака преговор} other{{count} карти чакат преговор}}",
   "flashcardsDueCount": "{count} за преговор",
-  "flashcardsNewCount": "{count} нови",
   "flashcardsMatureRing": "Научени карти: {percent}",
   "flashcardsValidationNonNegative": "Въведете 0 или повече",
   "flashcardsSearchCards": "Търсене на карти",

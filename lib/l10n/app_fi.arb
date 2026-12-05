@@ -634,7 +634,6 @@
   "startupErrorRetry": "Yritä uudelleen",
   "flashcardsDueBanner": "{count, plural, =1{1 kortti odottaa kertausta} other{{count} korttia odottaa kertausta}}",
   "flashcardsDueCount": "{count} kerrattavana",
-  "flashcardsNewCount": "{count} uutta",
   "flashcardsMatureRing": "Opitut kortit: {percent}",
   "flashcardsValidationNonNegative": "Anna 0 tai enemmän",
   "flashcardsSearchCards": "Hae kortteja",

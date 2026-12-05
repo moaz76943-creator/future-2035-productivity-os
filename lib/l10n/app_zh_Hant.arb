@@ -634,7 +634,6 @@
   "startupErrorRetry": "再試一次",
   "flashcardsDueBanner": "{count, plural, other{有 {count} 張卡片待複習}}",
   "flashcardsDueCount": "{count} 張到期",
-  "flashcardsNewCount": "{count} 張新卡",
   "flashcardsMatureRing": "已熟記卡片：{percent}",
   "flashcardsValidationNonNegative": "請輸入 0 或以上",
   "flashcardsSearchCards": "搜尋卡片",

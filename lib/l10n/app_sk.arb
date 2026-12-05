@@ -634,7 +634,6 @@
   "startupErrorRetry": "Skúsiť znova",
   "flashcardsDueBanner": "{count, plural, =1{1 kartička čaká na opakovanie} few{{count} kartičky čakajú na opakovanie} other{{count} kartičiek čaká na opakovanie}}",
   "flashcardsDueCount": "{count} na opakovanie",
-  "flashcardsNewCount": "{count} nových",
   "flashcardsMatureRing": "Naučené kartičky: {percent}",
   "flashcardsValidationNonNegative": "Zadajte 0 alebo viac",
   "flashcardsSearchCards": "Hľadať kartičky",

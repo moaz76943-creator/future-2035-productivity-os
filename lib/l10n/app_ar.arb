@@ -634,7 +634,6 @@
   "startupErrorRetry": "حاول مرة أخرى",
   "flashcardsDueBanner": "{count, plural, zero{{count} بطاقة مستحقة للمراجعة} one{بطاقة واحدة مستحقة للمراجعة} two{بطاقتان مستحقتان للمراجعة} few{{count} بطاقات مستحقة للمراجعة} many{{count} بطاقة مستحقة للمراجعة} other{{count} بطاقة مستحقة للمراجعة}}",
   "flashcardsDueCount": "{count} مستحقة",
-  "flashcardsNewCount": "{count} جديدة",
   "flashcardsMatureRing": "البطاقات الراسخة: {percent}",
   "flashcardsValidationNonNegative": "أدخل 0 أو أكثر",
   "flashcardsSearchCards": "البحث في البطاقات",

@@ -634,7 +634,6 @@
   "startupErrorRetry": "Mēģināt vēlreiz",
   "flashcardsDueBanner": "{count, plural, zero{Jāatkārto {count} kartītes} one{Jāatkārto {count} kartīte} other{Jāatkārto {count} kartītes}}",
   "flashcardsDueCount": "Jāatkārto: {count}",
-  "flashcardsNewCount": "Jaunas: {count}",
   "flashcardsMatureRing": "Apgūtās kartītes: {percent}",
   "flashcardsValidationNonNegative": "Ievadiet 0 vai vairāk",
   "flashcardsSearchCards": "Meklēt kartītes",
