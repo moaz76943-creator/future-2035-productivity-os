@@ -634,7 +634,6 @@
   "startupErrorRetry": "Спробувати ще раз",
   "flashcardsDueBanner": "{count, plural, one{{count} картка чекає на повторення} few{{count} картки чекають на повторення} many{{count} карток чекають на повторення} other{{count} картки чекають на повторення}}",
   "flashcardsDueCount": "{count} до повторення",
-  "flashcardsNewCount": "{count} нових",
   "flashcardsMatureRing": "Вивчені картки: {percent}",
   "flashcardsValidationNonNegative": "Введіть 0 або більше",
   "flashcardsSearchCards": "Пошук карток",

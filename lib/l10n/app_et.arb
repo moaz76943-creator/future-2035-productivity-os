@@ -634,7 +634,6 @@
   "startupErrorRetry": "Proovi uuesti",
   "flashcardsDueBanner": "{count, plural, =1{1 kaart ootab kordamist} other{{count} kaarti ootab kordamist}}",
   "flashcardsDueCount": "{count} korrata",
-  "flashcardsNewCount": "{count} uut",
   "flashcardsMatureRing": "Omandatud kaardid: {percent}",
   "flashcardsValidationNonNegative": "Sisestage 0 või rohkem",
   "flashcardsSearchCards": "Otsi kaarte",

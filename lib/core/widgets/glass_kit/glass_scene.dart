@@ -33,11 +33,23 @@ class GlassSceneBackdrop extends StatelessWidget {
 
 /// Top of a scrolling glass page: the lake banner (soft at its lower edge) and
 /// the blossom branch in the reading-start corner, with [child] (the header
-/// card) laid over them. Scrolls away with the page.
+/// card) laid over them. Scrolls away with the page. The scene fills the
+/// width; the header keeps [gutter] at its sides and is centred within
+/// [maxContentWidth] (gutters included) on wide screens.
 class GlassSceneTop extends StatelessWidget {
-  const GlassSceneTop({super.key, required this.child});
+  /// Free sky above the header card, under the status bar.
+  static const double _sky = 40;
+
+  const GlassSceneTop({
+    super.key,
+    required this.child,
+    this.gutter = 20,
+    this.maxContentWidth = double.infinity,
+  });
 
   final Widget child;
+  final double gutter;
+  final double maxContentWidth;
 
   @override
   Widget build(BuildContext context) {
@@ -45,7 +57,9 @@ class GlassSceneTop extends StatelessWidget {
     return LayoutBuilder(
       builder: (context, box) {
         final w = box.maxWidth;
-        final banner = w / GlassArt.lakeBanner.aspectRatio;
+        // The lake and mountains stay visible above the header: it starts
+        // [_sky] below the status bar instead of covering the scenery.
+        final banner = w / GlassArt.lakeBanner.aspectRatio * 0.95;
         return Stack(
           children: [
             PositionedDirectional(
@@ -65,6 +79,7 @@ class GlassSceneTop extends StatelessWidget {
                     child: GlassArtImage(
                       GlassArt.lakeBanner,
                       width: w,
+                      height: banner + top,
                       fit: BoxFit.cover,
                       mirrorInRtl: true,
                     ),
@@ -82,10 +97,16 @@ class GlassSceneTop extends StatelessWidget {
               ),
             ),
             ConstrainedBox(
-              constraints: BoxConstraints(minHeight: banner + top),
+              constraints: BoxConstraints(minHeight: banner + top + _sky / 2),
               child: Padding(
-                padding: EdgeInsets.fromLTRB(20, top + 10, 20, 8),
-                child: child,
+                padding: EdgeInsets.fromLTRB(gutter, top + _sky, gutter, 10),
+                child: Align(
+                  alignment: AlignmentDirectional.topCenter,
+                  child: ConstrainedBox(
+                    constraints: BoxConstraints(maxWidth: maxContentWidth - 2 * gutter),
+                    child: child,
+                  ),
+                ),
               ),
             ),
           ],

@@ -634,7 +634,6 @@
   "startupErrorRetry": "Spróbuj ponownie",
   "flashcardsDueBanner": "{count, plural, =1{1 fiszka czeka na powtórkę} few{{count} fiszki czekają na powtórkę} many{{count} fiszek czeka na powtórkę} other{{count} fiszki czeka na powtórkę}}",
   "flashcardsDueCount": "Do powtórki: {count}",
-  "flashcardsNewCount": "Nowe: {count}",
   "flashcardsMatureRing": "Utrwalone fiszki: {percent}",
   "flashcardsValidationNonNegative": "Wpisz 0 lub więcej",
   "flashcardsSearchCards": "Szukaj fiszek",

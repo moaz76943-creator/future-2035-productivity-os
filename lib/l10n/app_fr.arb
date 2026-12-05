@@ -634,7 +634,6 @@
   "startupErrorRetry": "Réessayer",
   "flashcardsDueBanner": "{count, plural, one{{count} fiche à réviser} other{{count} fiches à réviser}}",
   "flashcardsDueCount": "{count} à réviser",
-  "flashcardsNewCount": "{count} nouvelles",
   "flashcardsMatureRing": "Fiches maîtrisées : {percent}",
   "flashcardsValidationNonNegative": "Saisissez 0 ou plus",
   "flashcardsSearchCards": "Rechercher des fiches",

@@ -634,7 +634,6 @@
   "startupErrorRetry": "फिर से कोशिश करें",
   "flashcardsDueBanner": "{count, plural, one{{count} कार्ड की समीक्षा बाकी है} other{{count} कार्ड की समीक्षा बाकी है}}",
   "flashcardsDueCount": "{count} बाकी",
-  "flashcardsNewCount": "{count} नए",
   "flashcardsMatureRing": "परिपक्व कार्ड: {percent}",
   "flashcardsValidationNonNegative": "0 या उससे अधिक दर्ज करें",
   "flashcardsSearchCards": "कार्ड खोजें",
