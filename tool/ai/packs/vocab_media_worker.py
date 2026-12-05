@@ -53,8 +53,8 @@ def is_concept_allowed(concept, policy):
             return False
     return True
 
-def collect_eligible_concepts(limit=15):
-    policy = load_policy()
+def collect_eligible_concepts(policy=None, limit=15):
+    policy = policy if isinstance(policy, dict) else load_policy()
     seen, concepts = set(), []
     def add(v):
         c = re.sub(r"\s+", " ", str(v or "")).strip().lower()
