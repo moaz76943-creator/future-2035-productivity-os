@@ -13,6 +13,7 @@ import '../../../core/design_system/components/states.dart';
 import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/theme/deep_focus_visuals.dart';
+import '../../../core/widgets/glass_kit/glass_kit.dart';
 import '../../../shared/widgets/async_value_view.dart';
 import '../../../shared/widgets/dialogs.dart';
 import '../../../shared/widgets/module_scaffold.dart';
@@ -138,21 +139,21 @@ class DecksScreen extends ConsumerWidget {
                         title: l10n.flashEmptyTitle,
                         message: l10n.flashEmptyMessage,
                       ),
-                      DeckShortcutCard(
+                      GlassQuickCard(
                         key: const Key('wordPacksEmpty'),
-                        icon: Icons.translate_rounded,
+                        background: GlassArt.quickCardLanguages,
+                        icon: GlassArt.learnLanguages,
                         title: l10n.wordPacksTitle,
                         subtitle: l10n.wordPacksHint,
-                        color: _hue.a,
                         onTap: () => showWordPacks(context),
                       ),
                       const SizedBox(height: Space.sm),
-                      DeckShortcutCard(
+                      GlassQuickCard(
                         key: const Key('starterDecksEmpty'),
-                        icon: Icons.library_add_rounded,
+                        background: GlassArt.quickCardReadyDecks,
+                        icon: GlassArt.readyDecks,
                         title: l10n.starterBrowse,
                         subtitle: l10n.starterBrowseHint,
-                        color: DeepFocusVisuals.tealPrimary,
                         onTap: () => showStarterDecks(context),
                       ),
                     ],
@@ -193,12 +194,12 @@ class DecksScreen extends ConsumerWidget {
                 SliverPadding(
                   padding: const EdgeInsets.fromLTRB(Space.page, Space.xs, Space.page, 0),
                   sliver: SliverToBoxAdapter(
-                    child: DeckShortcutCard(
+                    child: GlassQuickCard(
                       key: const Key('wordPacksCard'),
-                      icon: Icons.translate_rounded,
+                      background: GlassArt.quickCardLanguages,
+                      icon: GlassArt.learnLanguages,
                       title: l10n.wordPacksTitle,
                       subtitle: l10n.wordPacksHint,
-                      color: _hue.a,
                       onTap: () => showWordPacks(context),
                     ),
                   ),
@@ -206,12 +207,12 @@ class DecksScreen extends ConsumerWidget {
                 SliverPadding(
                   padding: const EdgeInsets.fromLTRB(Space.page, Space.sm, Space.page, 96),
                   sliver: SliverToBoxAdapter(
-                    child: DeckShortcutCard(
+                    child: GlassQuickCard(
                       key: const Key('starterDecksCard'),
-                      icon: Icons.library_add_rounded,
+                      background: GlassArt.quickCardReadyDecks,
+                      icon: GlassArt.readyDecks,
                       title: l10n.starterBrowse,
                       subtitle: l10n.starterBrowseHint,
-                      color: DeepFocusVisuals.tealPrimary,
                       onTap: () => showStarterDecks(context),
                     ),
                   ),

@@ -39,6 +39,10 @@ if [ -f "tool/check_l10n.py" ]; then
   python3 tool/check_l10n.py
 fi
 
+if [ -f "tool/check_assets.py" ]; then
+  python3 tool/check_assets.py
+fi
+
 if [ -f "tool/check_project_guardrails.py" ]; then
   python3 tool/check_project_guardrails.py
 fi
