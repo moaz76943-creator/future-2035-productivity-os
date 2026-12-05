@@ -28,10 +28,13 @@ def load_secrets():
                 k, v = s.split("=", 1)
                 os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
 
+COOLDOWN_KEYS = set()
+
 def get_keys(prefer_image=True):
-    sources = [os.environ.get("GEMINI_IMAGE_KEYS", ""), os.environ.get("GEMINI_API_KEYS", ""), os.environ.get("GEMINI_API_KEY", "")]
-    if not prefer_image:
-        sources = [os.environ.get("GEMINI_API_KEYS", ""), os.environ.get("GEMINI_API_KEY", ""), os.environ.get("GEMINI_IMAGE_KEYS", "")]
+    numbered = [v for k, v in sorted(os.environ.items()) if re.match(r"^(DF_)?GEMINI_(IMAGE_)?KEY_\d+$", k) and v.strip()]
+    img_s = os.environ.get("GEMINI_IMAGE_KEYS", "")
+    gen_s = ",".join([os.environ.get("GEMINI_API_KEYS", ""), os.environ.get("GEMINI_API_KEY", "")] + numbered)
+    sources = [img_s, gen_s] if prefer_image else [gen_s, img_s]
     return list(dict.fromkeys(k.strip() for k in ",".join(sources).split(",") if k.strip()))
 
 def load_policy():
@@ -93,10 +96,15 @@ def rotate_models_then_keys(models, keys, fn):
         if any(b in m for b in BANNED_MODELS):
             continue
         for idx, k in enumerate(keys, 1):
+            if k in COOLDOWN_KEYS:
+                continue
             try:
                 return fn(m, k), m, idx
             except urllib.error.HTTPError as e:
-                if e.code in (400, 403, 429, 503):
+                if e.code in (400, 403, 429):
+                    COOLDOWN_KEYS.add(k)
+                    continue
+                if e.code == 503:
                     continue
                 raise
             except Exception:
