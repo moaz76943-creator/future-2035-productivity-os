@@ -192,7 +192,7 @@
    168 lib/features/flashcards/domain/world_languages.dart
    207 lib/features/flashcards/presentation/card_game_screen/drill_board.dart  [_DrillBoard,_DrillBoardState]
     42 lib/features/flashcards/presentation/card_game_screen/game_speaker.dart  [_GameSpeaker]
-   165 lib/features/flashcards/presentation/card_game_screen/game_summary.dart  [_GameSummary]
+   169 lib/features/flashcards/presentation/card_game_screen/game_summary.dart  [_GameSummary]
     60 lib/features/flashcards/presentation/card_game_screen/game_tile.dart  [_TileState,_GameTile]
    193 lib/features/flashcards/presentation/card_game_screen/match_board.dart  [_MatchBoard,_MatchBoardState]
    145 lib/features/flashcards/presentation/card_game_screen/sentence_board.dart  [_SentenceBoard,_SentenceBoardState]
