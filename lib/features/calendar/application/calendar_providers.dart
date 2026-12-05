@@ -5,10 +5,19 @@ import '../../../core/providers/core_providers.dart';
 import '../../projects/application/projects_providers.dart';
 import '../../tasks/application/tasks_providers.dart';
 import '../data/events_repository.dart';
+import '../domain/create_event_use_case.dart';
 import 'calendar_layout.dart';
 
 final eventsRepositoryProvider = Provider<EventsRepository>(
   (ref) => EventsRepository(ref.watch(databaseProvider), ref.watch(clockProvider)),
+);
+
+/// Use case for creating events — business logic lives in domain.
+final createEventUseCaseProvider = Provider<CreateEventUseCase>(
+  (ref) => CreateEventUseCase(
+    ref.watch(eventsRepositoryProvider),
+    ref.watch(clockProvider),
+  ),
 );
 
 /// Expanded event occurrences overlapping a [DateRange] (local time).
