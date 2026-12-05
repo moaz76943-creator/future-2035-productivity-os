@@ -105,3 +105,4 @@ dfimgbg() {
   cd ~/projects/future-2035-productivity-os && python3 tool/gen_image.py "$prompt" --layer bg --ratio 9:16 --out "$out"
 }
 # <<< DEEPFOCUS_IMAGE_LAYERS <<<
+alias dfmedia="python3 ~/projects/future-2035-productivity-os/tool/ai/packs/vocab_media_worker.py"
