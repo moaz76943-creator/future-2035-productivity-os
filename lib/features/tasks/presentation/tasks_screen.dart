@@ -108,7 +108,8 @@ class TasksScreen extends ConsumerWidget {
                     focusElevation: 0,
                     hoverElevation: 0,
                     highlightElevation: 0,
-                    onPressed: () => context.push(Routes.taskNew),
+                    onPressed: () =>
+                        context.push(_newTaskRoute(tab, ref.read(clockProvider).now())),
                     child: const Icon(Icons.add_rounded),
                   ),
                 ),
