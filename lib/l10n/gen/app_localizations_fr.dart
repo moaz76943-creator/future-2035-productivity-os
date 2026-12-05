@@ -5325,6 +5325,9 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Organisez vos cartes et apprenez intelligemment';
+
+  @override
+  String get tasksAddNewButton => 'Ajouter une nouvelle tâche';
 }
 
 /// The translations for French, as used in Canada (`fr_CA`).

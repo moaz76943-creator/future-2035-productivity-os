@@ -5280,4 +5280,7 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Korrasta oma kaardid ja õpi nutikalt';
+
+  @override
+  String get tasksAddNewButton => 'Lisa uus ülesanne';
 }

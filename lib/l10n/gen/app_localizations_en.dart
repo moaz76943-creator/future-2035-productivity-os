@@ -5266,6 +5266,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Organize your cards and learn smart';
+
+  @override
+  String get tasksAddNewButton => 'Add new task';
 }
 
 /// The translations for English, as used in the United Kingdom (`en_GB`).

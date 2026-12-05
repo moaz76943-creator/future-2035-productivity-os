@@ -5352,4 +5352,7 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Uspořádej si karty a uč se chytře';
+
+  @override
+  String get tasksAddNewButton => 'Přidat nový úkol';
 }

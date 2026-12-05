@@ -5130,4 +5130,7 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'จัดระเบียบการ์ดของคุณและเรียนรู้อย่างชาญฉลาด';
+
+  @override
+  String get tasksAddNewButton => 'เพิ่มงานใหม่';
 }

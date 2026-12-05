@@ -5308,4 +5308,7 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Οργάνωσε τις κάρτες σου και μάθε έξυπνα';
+
+  @override
+  String get tasksAddNewButton => 'Προσθήκη νέας εργασίας';
 }

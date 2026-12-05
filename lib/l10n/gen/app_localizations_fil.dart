@@ -5296,4 +5296,7 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Ayusin ang iyong mga card at matuto nang matalino';
+
+  @override
+  String get tasksAddNewButton => 'Magdagdag ng bagong gawain';
 }

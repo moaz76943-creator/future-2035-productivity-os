@@ -5291,4 +5291,7 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Organiza as túas tarxetas e aprende con intelixencia';
+
+  @override
+  String get tasksAddNewButton => 'Engadir nova tarefa';
 }

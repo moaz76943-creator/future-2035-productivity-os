@@ -5282,4 +5282,7 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'మీ కార్డులను క్రమబద్ధీకరించి తెలివిగా నేర్చుకోండి';
+
+  @override
+  String get tasksAddNewButton => 'కొత్త పనిని జోడించండి';
 }

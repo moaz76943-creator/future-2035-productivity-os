@@ -5277,4 +5277,7 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Organiser kortene dine og lær smart';
+
+  @override
+  String get tasksAddNewButton => 'Legg til ny oppgave';
 }

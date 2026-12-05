@@ -9030,6 +9030,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Organize your cards and learn smart'**
   String get flashSubtitle;
+
+  /// Tasks empty state: label of the big button that opens the new-task editor
+  ///
+  /// In en, this message translates to:
+  /// **'Add new task'**
+  String get tasksAddNewButton;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

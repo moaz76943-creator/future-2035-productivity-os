@@ -3814,6 +3814,9 @@ class _CustomL10n extends AppLocalizations {
   String get flashSubtitle => _o['flashSubtitle'] ?? _b.flashSubtitle;
 
   @override
+  String get tasksAddNewButton => _o['tasksAddNewButton'] ?? _b.tasksAddNewButton;
+
+  @override
   String dashFocusOfTarget(String done, String target) => _b.dashFocusOfTarget(done, target);
 
   @override
@@ -5681,6 +5684,7 @@ const customWordKeys = <String>[
   'engageBadgeCards',
   'engageInviteStudy',
   'flashSubtitle',
+  'tasksAddNewButton',
 ];
 
 /// The current app-language text of [key] (one of [customWordKeys]).
@@ -6953,5 +6957,6 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'engageBadgeCards' => l.engageBadgeCards,
   'engageInviteStudy' => l.engageInviteStudy,
   'flashSubtitle' => l.flashSubtitle,
+  'tasksAddNewButton' => l.tasksAddNewButton,
   _ => '',
 };

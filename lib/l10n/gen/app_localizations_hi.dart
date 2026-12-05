@@ -5283,4 +5283,7 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'अपने कार्ड व्यवस्थित करें और समझदारी से सीखें';
+
+  @override
+  String get tasksAddNewButton => 'नया कार्य जोड़ें';
 }

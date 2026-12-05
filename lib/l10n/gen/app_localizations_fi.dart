@@ -5296,4 +5296,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Järjestä korttisi ja opi viisaasti';
+
+  @override
+  String get tasksAddNewButton => 'Lisää uusi tehtävä';
 }

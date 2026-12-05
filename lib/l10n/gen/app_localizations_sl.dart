@@ -5407,4 +5407,7 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Uredi svoje kartice in se uči pametno';
+
+  @override
+  String get tasksAddNewButton => 'Dodaj novo opravilo';
 }

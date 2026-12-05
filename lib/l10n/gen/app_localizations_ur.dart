@@ -5268,4 +5268,7 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'اپنے کارڈز ترتیب دیں اور ذہانت سے سیکھیں';
+
+  @override
+  String get tasksAddNewButton => 'نیا کام شامل کریں';
 }

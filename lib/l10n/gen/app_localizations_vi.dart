@@ -5157,4 +5157,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Sắp xếp thẻ của bạn và học thông minh';
+
+  @override
+  String get tasksAddNewButton => 'Thêm việc mới';
 }

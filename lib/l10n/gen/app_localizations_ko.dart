@@ -5041,4 +5041,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get flashSubtitle => '카드를 정리하고 똑똑하게 배우세요';
+
+  @override
+  String get tasksAddNewButton => '새 할 일 추가';
 }

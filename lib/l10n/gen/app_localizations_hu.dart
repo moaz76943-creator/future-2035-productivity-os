@@ -5285,4 +5285,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Rendezd a kártyáidat, és tanulj okosan';
+
+  @override
+  String get tasksAddNewButton => 'Új feladat hozzáadása';
 }

@@ -5269,4 +5269,7 @@ class AppLocalizationsMr extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'तुमची कार्डे व्यवस्थित करा आणि हुशारीने शिका';
+
+  @override
+  String get tasksAddNewButton => 'नवीन कार्य जोडा';
 }

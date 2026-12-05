@@ -5041,4 +5041,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'カードを整理して、賢く学ぼう';
+
+  @override
+  String get tasksAddNewButton => '新しいタスクを追加';
 }

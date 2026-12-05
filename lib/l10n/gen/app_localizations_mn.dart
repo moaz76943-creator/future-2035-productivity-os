@@ -5286,4 +5286,7 @@ class AppLocalizationsMn extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Картуудаа цэгцэлж, ухаалгаар сур';
+
+  @override
+  String get tasksAddNewButton => 'Шинэ даалгавар нэмэх';
 }

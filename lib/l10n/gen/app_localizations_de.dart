@@ -5295,4 +5295,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Ordne deine Karten und lerne clever';
+
+  @override
+  String get tasksAddNewButton => 'Neue Aufgabe hinzufügen';
 }

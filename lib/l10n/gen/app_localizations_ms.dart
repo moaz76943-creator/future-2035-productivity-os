@@ -5182,4 +5182,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Susun kad anda dan belajar dengan bijak';
+
+  @override
+  String get tasksAddNewButton => 'Tambah tugasan baharu';
 }

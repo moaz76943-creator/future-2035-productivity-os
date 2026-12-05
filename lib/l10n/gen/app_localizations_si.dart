@@ -5328,4 +5328,7 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'ඔබේ කාඩ්පත් සංවිධානය කර දක්ෂව ඉගෙන ගන්න';
+
+  @override
+  String get tasksAddNewButton => 'නව කාර්යයක් එක් කරන්න';
 }

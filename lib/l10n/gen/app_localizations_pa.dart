@@ -5325,4 +5325,7 @@ class AppLocalizationsPa extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'ਆਪਣੇ ਕਾਰਡ ਸੰਗਠਿਤ ਕਰੋ ਅਤੇ ਸਮਝਦਾਰੀ ਨਾਲ ਸਿੱਖੋ';
+
+  @override
+  String get tasksAddNewButton => 'ਨਵਾਂ ਕੰਮ ਸ਼ਾਮਲ ਕਰੋ';
 }

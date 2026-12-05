@@ -5278,4 +5278,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Ordna dina kort och lär dig smart';
+
+  @override
+  String get tasksAddNewButton => 'Lägg till ny uppgift';
 }

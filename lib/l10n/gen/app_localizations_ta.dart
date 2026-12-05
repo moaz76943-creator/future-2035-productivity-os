@@ -5313,4 +5313,7 @@ class AppLocalizationsTa extends AppLocalizations {
   @override
   String get flashSubtitle =>
       'உங்கள் அட்டைகளை ஒழுங்குபடுத்தி புத்திசாலித்தனமாகக் கற்றுக்கொள்ளுங்கள்';
+
+  @override
+  String get tasksAddNewButton => 'புதிய பணியைச் சேர்';
 }

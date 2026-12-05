@@ -5360,4 +5360,7 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Sutvarkyk savo korteles ir mokykis išmaniai';
+
+  @override
+  String get tasksAddNewButton => 'Pridėti naują užduotį';
 }

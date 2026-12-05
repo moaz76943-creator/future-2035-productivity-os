@@ -5339,4 +5339,7 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'ನಿಮ್ಮ ಕಾರ್ಡ್‌ಗಳನ್ನು ಸಂಘಟಿಸಿ ಮತ್ತು ಜಾಣ್ಮೆಯಿಂದ ಕಲಿಯಿರಿ';
+
+  @override
+  String get tasksAddNewButton => 'ಹೊಸ ಕಾರ್ಯ ಸೇರಿಸಿ';
 }

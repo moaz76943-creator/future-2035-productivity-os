@@ -5291,4 +5291,7 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Կազմակերպիր քո քարտերը և սովորիր խելացի';
+
+  @override
+  String get tasksAddNewButton => 'Ավելացնել նոր առաջադրանք';
 }

@@ -5301,4 +5301,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'کارت‌هایت را مرتب کن و هوشمندانه یاد بگیر';
+
+  @override
+  String get tasksAddNewButton => 'افزودن کار جدید';
 }

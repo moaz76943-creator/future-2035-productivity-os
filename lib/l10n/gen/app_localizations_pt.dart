@@ -5312,6 +5312,9 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Organize seus cartões e aprenda de forma inteligente';
+
+  @override
+  String get tasksAddNewButton => 'Adicionar nova tarefa';
 }
 
 /// The translations for Portuguese, as used in Portugal (`pt_PT`).

@@ -5290,4 +5290,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Orden je kaarten en leer slim';
+
+  @override
+  String get tasksAddNewButton => 'Nieuwe taak toevoegen';
 }

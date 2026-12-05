@@ -5349,4 +5349,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Organizuj svoje kartice i uči pametno';
+
+  @override
+  String get tasksAddNewButton => 'Додај нови задатак';
 }

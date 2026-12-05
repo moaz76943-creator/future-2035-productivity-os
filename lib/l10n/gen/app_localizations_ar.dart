@@ -5453,4 +5453,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'نظّم بطاقاتك وتعلّم بذكاء';
+
+  @override
+  String get tasksAddNewButton => 'إضافة مهمة جديدة';
 }

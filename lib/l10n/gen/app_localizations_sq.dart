@@ -5285,4 +5285,7 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Organizo kartat e tua dhe mëso zgjuar';
+
+  @override
+  String get tasksAddNewButton => 'Shto detyrë të re';
 }

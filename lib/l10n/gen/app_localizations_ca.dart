@@ -5296,4 +5296,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Organitza les teves targetes i aprèn de manera intel·ligent';
+
+  @override
+  String get tasksAddNewButton => 'Afegeix una tasca nova';
 }

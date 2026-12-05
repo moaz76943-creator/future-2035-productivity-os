@@ -5279,4 +5279,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Карточкаларыңды реттеп, ақылды үйрен';
+
+  @override
+  String get tasksAddNewButton => 'Жаңа тапсырма қосу';
 }

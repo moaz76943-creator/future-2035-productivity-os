@@ -5311,4 +5311,7 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Antolatu zure txartelak eta ikasi adimentsuki';
+
+  @override
+  String get tasksAddNewButton => 'Gehitu zeregin berria';
 }

@@ -5281,4 +5281,7 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'მოაწესრიგე შენი ბარათები და ისწავლე ჭკვიანურად';
+
+  @override
+  String get tasksAddNewButton => 'ახალი ამოცანის დამატება';
 }

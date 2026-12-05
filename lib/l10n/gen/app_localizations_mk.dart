@@ -5296,4 +5296,7 @@ class AppLocalizationsMk extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Организирај ги картичките и учи паметно';
+
+  @override
+  String get tasksAddNewButton => 'Додај нова задача';
 }

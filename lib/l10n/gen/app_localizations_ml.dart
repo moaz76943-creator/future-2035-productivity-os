@@ -5291,4 +5291,7 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'നിങ്ങളുടെ കാർഡുകൾ ക്രമീകരിച്ച് സ്മാർട്ടായി പഠിക്കൂ';
+
+  @override
+  String get tasksAddNewButton => 'പുതിയ ടാസ്‌ക് ചേർക്കുക';
 }

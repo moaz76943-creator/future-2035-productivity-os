@@ -5270,4 +5270,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Kartlarını düzenle ve akıllıca öğren';
+
+  @override
+  String get tasksAddNewButton => 'Yeni görev ekle';
 }

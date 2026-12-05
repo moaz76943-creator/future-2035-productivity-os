@@ -5285,4 +5285,7 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Kartalaringizni tartibga soling va aqlli o‘rganing';
+
+  @override
+  String get tasksAddNewButton => 'Yangi vazifa qo‘shish';
 }

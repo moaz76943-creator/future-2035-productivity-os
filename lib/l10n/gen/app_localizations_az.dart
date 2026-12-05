@@ -5279,4 +5279,7 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Kartlarını təşkil et və ağıllı öyrən';
+
+  @override
+  String get tasksAddNewButton => 'Yeni tapşırıq əlavə et';
 }

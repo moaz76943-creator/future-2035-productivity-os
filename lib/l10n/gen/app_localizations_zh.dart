@@ -5007,6 +5007,9 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get flashSubtitle => '整理你的卡片，聪明地学习';
+
+  @override
+  String get tasksAddNewButton => '添加新任务';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -10025,4 +10028,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get flashSubtitle => '整理你的卡片，聰明地學習';
+
+  @override
+  String get tasksAddNewButton => '新增任務';
 }

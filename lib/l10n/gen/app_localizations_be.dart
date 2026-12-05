@@ -5413,4 +5413,7 @@ class AppLocalizationsBe extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Упарадкуй свае карткі і вучыся разумна';
+
+  @override
+  String get tasksAddNewButton => 'Дадаць новую задачу';
 }

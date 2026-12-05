@@ -5278,4 +5278,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Panga kadi zako na ujifunze kwa busara';
+
+  @override
+  String get tasksAddNewButton => 'Ongeza jukumu jipya';
 }

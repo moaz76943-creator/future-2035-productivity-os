@@ -5362,4 +5362,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Organizează-ți cardurile și învață inteligent';
+
+  @override
+  String get tasksAddNewButton => 'Adaugă o sarcină nouă';
 }

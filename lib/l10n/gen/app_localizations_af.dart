@@ -5280,4 +5280,7 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Organiseer jou kaarte en leer slim';
+
+  @override
+  String get tasksAddNewButton => 'Voeg nuwe taak by';
 }

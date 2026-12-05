@@ -5292,4 +5292,7 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Skipuleggðu spilin þín og lærðu á snjallan hátt';
+
+  @override
+  String get tasksAddNewButton => 'Bæta við nýju verkefni';
 }

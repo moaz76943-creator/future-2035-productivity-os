@@ -5323,4 +5323,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'તમારા કાર્ડ ગોઠવો અને સ્માર્ટ રીતે શીખો';
+
+  @override
+  String get tasksAddNewButton => 'નવું કાર્ય ઉમેરો';
 }

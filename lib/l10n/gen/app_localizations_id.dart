@@ -5196,4 +5196,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get flashSubtitle => 'Atur kartumu dan belajar dengan cerdas';
+
+  @override
+  String get tasksAddNewButton => 'Tambah tugas baru';
 }
