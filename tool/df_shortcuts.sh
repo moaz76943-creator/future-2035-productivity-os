@@ -28,7 +28,13 @@ dfprovider() {
 }
 
 dfsave() {
-  cd ~/projects/future-2035-productivity-os && dfcheck && git add -A && (git diff --cached --quiet || git commit -m "${*:-chore: update}") && git pull --rebase origin claude-dev && git push origin claude-dev && echo "SAVED_AND_PUSHED_OK"
+  cd ~/projects/future-2035-productivity-os && dfcheck && git add -A
+  if git diff --cached | grep -Eq '(AIza[0-9A-Za-z_-]{30,}|sk-[A-Za-z0-9]{20,}|gsk_[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{20,})'; then
+    echo "BLOCKED: Secret key detected! Unstaging..."
+    git reset HEAD >/dev/null
+    return 1
+  fi
+  (git diff --cached --quiet || git commit -m "${*:-chore: update}") && git pull --rebase origin claude-dev && git push origin claude-dev && echo "SAVED_AND_PUSHED_OK"
 }
 
 dfwatch() {
@@ -50,15 +56,24 @@ dfgo() {
 }
 
 dfgetapk() {
-  sleep 4; rm -rf ~/df_builds/* /sdcard/Download/DeepFocus*.apk
+  rm -rf ~/df_builds/* /sdcard/Download/DeepFocus*.apk
   cd ~/projects/future-2035-productivity-os
-  rid=$(gh run list --branch claude-dev --workflow "Android APK CI" --limit 1 --json databaseId --jq ".[0].databaseId // empty")
-  [ -n "$rid" ] && gh run watch "$rid"
+  for st in in_progress queued; do
+    active_rid=$(gh run list --branch claude-dev --workflow "Android APK CI" --status "$st" --limit 1 --json databaseId --jq ".[0].databaseId // empty")
+    [ -n "$active_rid" ] && gh run watch "$active_rid"
+  done
+  info=$(gh run list --branch claude-dev --workflow "Android APK CI" --status success --limit 1 --json databaseId,headSha,createdAt,displayTitle --jq '.[0] | "\(.databaseId)|\(.headSha[0:7])|\(.createdAt)|\(.displayTitle)"')
+  rid="${info%%|*}"; rest="${info#*|}"
+  sha="${rest%%|*}"; rest2="${rest#*|}"
+  cdate="${rest2%%|*}"; title="${rest2#*|}"
+  [ -z "$rid" ] && { echo "No successful APK build found"; return 1; }
+  echo "=== DOWNLOADING APK: commit=$sha | date=$cdate | $title ==="
   mkdir -p ~/df_builds/latest && gh run download "$rid" -D ~/df_builds/latest
   apk=$(find ~/df_builds/latest -name "*.apk" | head -n 1)
-  [ -n "$apk" ] && cp "$apk" /sdcard/Download/DeepFocus-latest.apk && termux-open /sdcard/Download/DeepFocus-latest.apk
+  [ -z "$apk" ] && { echo "APK file not found in artifact"; return 1; }
+  out="/sdcard/Download/DeepFocus-${sha}.apk"
+  cp "$apk" "$out" && ls -lh "$out" && termux-open "$out"
 }
-
 dfmenu() {
   echo "=== لوحة Deep Focus السريعة ==="
   echo "1) dfdoctor    - فحص صحة النظام والنماذج والمفاتيح والواجهات"
