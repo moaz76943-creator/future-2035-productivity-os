@@ -210,8 +210,8 @@
    178 lib/features/flashcards/presentation/deck_tile_actions.dart
     83 lib/features/flashcards/presentation/decks_screen/deck_header.dart  [_DecksHeader,_NewDeckButton]
    213 lib/features/flashcards/presentation/decks_screen/deck_sections.dart  [_EmptyDecks,_DueBanner,_DailyRoundCard]
-   158 lib/features/flashcards/presentation/decks_screen/deck_tiles.dart  [_DeckTile,_DeckRing,_DeckInfo]
-   103 lib/features/flashcards/presentation/decks_screen.dart  [DecksScreen]
+   180 lib/features/flashcards/presentation/decks_screen/deck_tiles.dart  [_DeckTile,_DeckPicture,_DeckRing]
+   104 lib/features/flashcards/presentation/decks_screen.dart  [DecksScreen]
     38 lib/features/flashcards/presentation/game_meta.dart
    110 lib/features/flashcards/presentation/game_share_card.dart  [GameShareCard]
    367 lib/features/flashcards/presentation/review_screen/flip_card.dart  [_FlipCard,_RatingBar]
@@ -232,8 +232,9 @@
     10 lib/features/flashcards/presentation/widgets/card_form_sheet/show_card_form.dart  [_CardFormSheet]
     38 lib/features/flashcards/presentation/widgets/card_form_sheet.dart
    197 lib/features/flashcards/presentation/widgets/card_table.dart  [CardTableHeader,CardTableRow]
-    38 lib/features/flashcards/presentation/widgets/deck_cover.dart  [DeckCover]
+    43 lib/features/flashcards/presentation/widgets/deck_cover.dart  [DeckCover]
    189 lib/features/flashcards/presentation/widgets/deck_form_sheet.dart  [DeckFormResult,_DeckFormSheet,_DeckFormSheetState]
+   123 lib/features/flashcards/presentation/widgets/deck_level_icon.dart  [DeckLevelIcon]
    102 lib/features/flashcards/presentation/widgets/deck_shortcut_card.dart  [DeckShortcutCard]
    104 lib/features/flashcards/presentation/widgets/exam_line.dart  [ExamLine]
    195 lib/features/flashcards/presentation/widgets/language_picker.dart  [LanguageButton,_LanguageSheet,_LanguageSheetState]
@@ -243,7 +244,7 @@
    225 lib/features/flashcards/presentation/widgets/study_summary.dart  [TodayStudyCard,_WeekSheet,_Line]
    112 lib/features/flashcards/presentation/widgets/word_pack_level_bar.dart  [WordPackLevelBar]
     45 lib/features/flashcards/presentation/widgets/word_pack_topics.dart
-    76 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_add.dart  [_PacksAdd]
+    77 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_add.dart  [_PacksAdd]
    173 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_body.dart  [_PackPlan,_PacksBody]
    204 lib/features/flashcards/presentation/widgets/word_packs_sheet.dart  [WordPacksSheet,_WordPacksSheetState]
     11 lib/features/focus/application/end_tone_labels.dart

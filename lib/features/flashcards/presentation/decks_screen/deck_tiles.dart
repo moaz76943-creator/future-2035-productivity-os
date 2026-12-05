@@ -24,7 +24,7 @@ class _DeckTile extends ConsumerWidget {
             child: _DeckInfo(deck: deck, stats: stats),
           ),
           const SizedBox(width: Space.xs),
-          GlassArtImage(DeckCover.defaultFor(deck.id).art, width: 54),
+          _DeckPicture(deck: deck),
           // Both buttons always exist, so an empty deck keeps the same row.
           GlassIconButton(
             key: Key('studyDeck_${deck.id}'),
@@ -41,6 +41,28 @@ class _DeckTile extends ConsumerWidget {
             onPressed: () => showDeckActions(context, ref, deck),
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// The deck's picture: a level tile (A1, B2, N4 ...) when the deck is a level
+/// of a language, so each level wears its own icon; any other deck wears a
+/// cover picked from its id.
+class _DeckPicture extends StatelessWidget {
+  const _DeckPicture({required this.deck});
+
+  final DeckRow deck;
+
+  @override
+  Widget build(BuildContext context) {
+    final level = deckLevelOf(category: deck.category, name: deck.name);
+    return SizedBox(
+      width: 54,
+      child: Center(
+        child: level == null
+            ? GlassArtImage(DeckCover.defaultFor(deck.id).art, width: 54)
+            : DeckLevelIcon(level: level),
       ),
     );
   }

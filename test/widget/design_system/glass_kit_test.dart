@@ -314,10 +314,14 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  test('every deck id gets a stable cover and the covers are all used', () {
+  test('every deck id gets a stable generic cover', () {
     expect(DeckCover.defaultFor('abc'), DeckCover.defaultFor('abc'));
     final used = {for (var i = 0; i < 200; i++) DeckCover.defaultFor('deck-$i')};
-    expect(used, DeckCover.values.toSet());
+    expect(
+      used,
+      DeckCover.values.toSet()..remove(DeckCover.englishB1),
+      reason: 'the B1 book has "B1" in its picture: a level, never a default',
+    );
     expect(deckSlot(''), isNonNegative);
   });
 }

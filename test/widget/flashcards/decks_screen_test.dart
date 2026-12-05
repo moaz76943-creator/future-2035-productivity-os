@@ -4,6 +4,7 @@ import 'package:future_os/features/flashcards/data/flashcards_repository.dart';
 import 'package:future_os/features/flashcards/domain/srs_scheduler.dart';
 import 'package:future_os/features/flashcards/presentation/decks_screen.dart';
 import 'package:future_os/features/flashcards/presentation/widgets/deck_cover.dart';
+import 'package:future_os/features/flashcards/presentation/widgets/deck_level_icon.dart';
 import 'package:future_os/l10n/gen/app_localizations.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -175,6 +176,28 @@ void main() {
       await env.dispose();
     });
   }
+
+  testWidgets('each level deck wears its own level icon, others a cover', (tester) async {
+    final env = TestEnv();
+    final repo = FlashcardsRepository(env.db, env.clock);
+    await tester.runAsync(() async {
+      for (final name in ['English · A1', 'English · A2', 'English · B1', 'Plain']) {
+        await repo.createDeck(name, color: 0xFF2EC4B6);
+      }
+    });
+    await pumpScreen(tester, const DecksScreen(), env: env, size: const Size(411, 1400));
+    await settle(tester);
+    for (final level in ['A1', 'A2', 'B1']) {
+      expect(find.byWidgetPredicate((w) => w is DeckLevelIcon && w.level == level), findsOneWidget);
+    }
+    expect(find.byType(DeckLevelIcon), findsNWidgets(3));
+    final covers = find.byWidgetPredicate(
+      (w) => w is GlassArtImage && DeckCover.values.any((c) => c.art == w.art),
+    );
+    expect(covers, findsOneWidget, reason: 'only the deck without a level wears a cover');
+    expect(tester.takeException(), isNull);
+    await env.dispose();
+  });
 
   testWidgets('long text and large font render without overflow', (tester) async {
     final env = TestEnv();
