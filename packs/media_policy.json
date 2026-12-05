@@ -1,0 +1,9 @@
+{
+  "rejected_concepts": [],
+  "deny_regex": [
+    "\\b(man|woman|boy|girl|child|baby|person|people|human|face|portrait|hand|eye|body|king|queen|soldier|doctor|teacher)\\b",
+    "\\b(animal|dog|cat|bird|fish|horse|lion|tiger|bear|wolf|fox|monkey|snake|insect|bee|butterfly|spider|whale|shark|cow|sheep|chicken)\\b",
+    "\\b(angel|devil|demon|ghost|monster|dragon|fairy|god|goddess|idol|statue|cross|church|mosque|temple|monk|priest|nun|prayer|santa|christmas|easter|halloween)\\b",
+    "\\b(wine|beer|alcohol|vodka|whiskey|bar|pub|gambling|casino|poker|dice|pig|pork|ham|bacon|cigarette|tobacco|guitar|drum|violin|music)\\b"
+  ]
+}
