@@ -34,7 +34,10 @@ void main() {
 
   testWidgets('GlassArtImage derives the missing side from the art ratio', (tester) async {
     await tester.pumpWidget(
-      _host(const GlassArtImage(GlassArt.deckChemistry, width: 140), TextDirection.ltr),
+      _host(
+        const Center(child: GlassArtImage(GlassArt.deckChemistry, width: 140)),
+        TextDirection.ltr,
+      ),
     );
     final size = tester.getSize(find.byType(GlassArtImage));
     expect(size.width, 140);
