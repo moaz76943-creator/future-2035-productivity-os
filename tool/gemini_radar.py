@@ -14,7 +14,8 @@ for p in (SEC, CFG):
                 k, v = s.split("=", 1)
                 os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
 
-keys = [k.strip() for k in (os.environ.get("GEMINI_API_KEYS") or os.environ.get("GEMINI_API_KEY", "")).split(",") if k.strip()]
+raw_keys = ",".join(filter(None, [os.environ.get("GEMINI_API_KEYS", ""), os.environ.get("GEMINI_API_KEY", "")]))
+keys = list(dict.fromkeys(k.strip() for k in raw_keys.split(",") if k.strip()))
 is_paid = lambda n: any(x in n for x in PAID_ONLY)
 
 def score(n):
@@ -37,37 +38,63 @@ def fetch():
             txt.append(n)
     return sorted(set(txt), key=score, reverse=True), sorted(set(img), key=score, reverse=True)
 
-def ping(m):
+def ping_one(m, k):
     body = json.dumps({"contents": [{"parts": [{"text": "OK"}]}]}).encode("utf-8")
+    req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={k}", data=body, headers={"Content-Type": "application/json"}, method="POST")
+    t0 = time.time()
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r: r.read()
+        return True, f"OK ({int((time.time()-t0)*1000)}ms)"
+    except urllib.error.HTTPError as e:
+        return False, f"HTTP {e.code}"
+    except Exception as ex:
+        return False, str(ex)[:40]
+
+def ping(m):
     for i, k in enumerate(keys, 1):
-        req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={k}", data=body, headers={"Content-Type": "application/json"}, method="POST")
-        t0 = time.time()
-        try:
-            with urllib.request.urlopen(req, timeout=20) as r: r.read()
-            return True, f"OK ({int((time.time()-t0)*1000)}ms, key#{i})"
-        except urllib.error.HTTPError as e:
-            if e.code in (403, 429, 503) and i < len(keys): continue
-            return False, f"HTTP {e.code}"
-        except Exception as ex:
-            return False, str(ex)
-    return False, "NO_KEYS"
+        ok, msg = ping_one(m, k)
+        if ok: return True, f"{msg}, key#{i}"
+        if "400" not in msg and "403" not in msg and "429" not in msg and "503" not in msg: return False, msg
+    return False, msg if keys else "NO_KEYS"
 
 cmd = sys.argv[1] if len(sys.argv) > 1 else "list"
 active = os.environ.get("ACTIVE_MODEL", "unset")
-txt_m, img_m = fetch()
 
+if cmd == "keys":
+    target = sys.argv[2] if len(sys.argv) > 2 else "gemini-4-hydrogen"
+    print(f"=== API KEYS HEALTH [{target}] ({len(keys)} keys) ===")
+    ready, busy = [], []
+    for i, k in enumerate(keys, 1):
+        ok, msg = ping_one(target, k)
+        mask = f"...{k[-6:]}" if len(k) > 6 else "***"
+        print(f"  Key #{i} ({mask}): {'[READY]' if ok else '[BUSY ]'} {msg}")
+        (ready if ok else busy).append(k)
+    if ready and len(keys) > 1 and SEC.exists():
+        ordered = ",".join(ready + busy)
+        lines = [l for l in SEC.read_text().splitlines() if not l.startswith("export GEMINI_API_KEYS=")]
+        SEC.write_text("\n".join(lines + [f'export GEMINI_API_KEYS="{ordered}"']) + "\n")
+        print(f"ROTATED: {len(ready)} ready key(s) moved to front.")
+    sys.exit(0)
+
+if cmd == "doctor":
+    ok, msg = ping(active)
+    banned_hit = any(b in active for b in BANNED)
+    print(f"=== DEEP FOCUS SYSTEM DOCTOR ===")
+    print(f"  Model  : {active} | {'[BANNED!]' if banned_hit else ('[READY] ' + msg if ok else '[BUSY] ' + msg)}")
+    print(f"  Keys   : {len(keys)} key(s) loaded in ~/.df_secrets.env")
+    print(f"  CLI    : gemini {subprocess.getoutput('gemini --version 2>/dev/null') or 'missing'}")
+    sys.exit(0)
+
+txt_m, img_m = fetch()
 if cmd == "list":
     print(f"=== GEMINI RADAR | CLI: {subprocess.getoutput('gemini --version 2>/dev/null')} | ACTIVE: {active} ===")
     for m in txt_m[:12]:
-        tag = "[PAID]" if is_paid(m) else "[FREE]"
-        print(f"  {tag} {m}{'  <-- [ACTIVE]' if m == active else ''}")
+        print(f"  {'[PAID]' if is_paid(m) else '[FREE]'} {m}{'  <-- [ACTIVE]' if m == active else ''}")
 elif cmd == "scan":
-    free_m = [m for m in txt_m if not is_paid(m)][:8]
     print(f"=== FREE MODELS LIVE SCAN ({len(keys)} keys) ===")
-    for m in free_m:
+    for m in [x for x in txt_m if not is_paid(x)][:8]:
         ok, msg = ping(m)
-        mark = " <-- [ACTIVE]" if m == active else ""
-        print(f"  {'[READY]' if ok else '[BUSY ]'} {m:<28} | {msg}{mark}")
+        print(f"  {'[READY]' if ok else '[BUSY ]'} {m:<28} | {msg}{' <-- [ACTIVE]' if m == active else ''}")
 elif cmd == "images":
     print("=== GEMINI IMAGE MODELS [PAID PER IMAGE] ===")
     for m in img_m: print(f"  [PAID] {m}")
