@@ -1,6 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/core/widgets/glass_kit/glass_kit.dart';
-import 'package:future_os/features/tasks/application/tasks_providers.dart';
 import 'package:future_os/features/tasks/data/tasks_repository.dart';
 import 'package:future_os/features/tasks/presentation/task_editor_screen.dart';
 import 'package:future_os/features/tasks/presentation/tasks_screen.dart';

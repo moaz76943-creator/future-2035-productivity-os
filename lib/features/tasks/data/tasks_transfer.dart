@@ -1,6 +1,7 @@
 import 'package:drift/drift.dart';
 
 import '../../../core/database/app_database.dart';
+import '../../../core/recurrence/recurrence_rule.dart';
 import '../../../core/transfer/transfer_model.dart';
 import '../../../core/transfer/transfer_schema.dart';
 import '../../../l10n/gen/app_localizations.dart';
@@ -25,6 +26,25 @@ final taskSchema = TransferSchema<TaskRecord>([
   TransferField('done', (l) => l.transferColDone, (r) => r.task.done ? '✓' : ''),
   TransferField('project', (l) => l.transferColProject, (r) => r.project),
   TransferField('category', (l) => l.transferColCategory, (r) => r.task.category),
+  // Everything else a task carries, so a file restores the task as it was.
+  TransferField('description', (l) => l.taskDescriptionLabel, (r) => r.task.description),
+  TransferField('estimate', (l) => l.taskEstimateMinutes, (r) => '${r.task.estimateMinutes ?? ''}'),
+  TransferField(
+    'reminder',
+    (l) => l.taskReminder,
+    (r) => TransferValues.formatDate(r.task.reminderAt, withTime: true),
+  ),
+  TransferField('recurrence', (l) => l.taskRepeat, (r) => r.task.recurrence ?? ''),
+  TransferField(
+    'color',
+    (l) => l.projectColor,
+    (r) => r.task.color == null ? '' : TransferValues.formatColor(r.task.color!),
+  ),
+  TransferField(
+    'inProgress',
+    (l) => l.taskStatusInProgress,
+    (r) => !r.task.done && r.task.status == TaskStatus.inProgress ? '✓' : '',
+  ),
 ]);
 
 /// Result of importing a file of tasks.
@@ -82,18 +102,32 @@ class TasksTransfer {
         0,
         3,
       );
+      final done = TransferValues.yes(r['done']);
+      final reminder = TransferValues.date(r['reminder']);
+      final rule = (r['recurrence'] ?? '').trim();
+      final estimate = int.tryParse(TransferValues.westernDigits(r['estimate'] ?? ''));
       final id = await _repo.create(
         TaskDraft(
           title: title,
           notes: r['notes'] ?? '',
+          description: r['description'] ?? '',
           dueAt: due?.$1,
           dueHasTime: due?.$2 ?? false,
           priority: priority,
           category: r['category'] ?? '',
           projectId: projects[(r['project'] ?? '').trim().toLowerCase()],
+          estimateMinutes: estimate != null && estimate > 0 ? estimate : null,
+          reminderAt: reminder?.$1,
+          // A finished task must not spawn its next occurrence on import.
+          recurrence: !done && RecurrenceRule.tryParse(rule) != null ? rule : null,
+          color: TransferValues.parseColor(r['color']),
         ),
       );
-      if (TransferValues.yes(r['done'])) await _repo.complete(id);
+      if (done) {
+        await _repo.complete(id);
+      } else if (TransferValues.yes(r['inProgress'])) {
+        await _repo.setInProgress(id, true);
+      }
       added++;
     }
     return TransferImportResult(added, skipped);

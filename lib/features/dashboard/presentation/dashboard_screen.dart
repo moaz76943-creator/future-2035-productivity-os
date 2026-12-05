@@ -32,6 +32,7 @@ import '../../tasks/application/tasks_providers.dart';
 import '../../tasks/data/tasks_repository.dart';
 import '../../tasks/presentation/widgets/task_tile.dart';
 import '../application/dashboard_providers.dart';
+import '../../backup/presentation/backup_shield.dart';
 import '../../care/presentation/whats_new_sheet.dart';
 import '../../help/presentation/tour_sheet.dart';
 import 'start_my_day.dart';
@@ -75,6 +76,7 @@ class DashboardScreen extends ConsumerWidget {
               const SliverToBoxAdapter(child: _HeroBackdrop(child: _Header())),
               const SliverToBoxAdapter(child: _QuickActions()),
               const SliverToBoxAdapter(child: _QuickFocusBanner()),
+              const SliverToBoxAdapter(child: BackupNudgeBanner()),
               const SliverToBoxAdapter(child: _HomeBanners()),
               // Flashcards are a pillar: always right under the quick actions.
               if (sections.contains('review')) const SliverToBoxAdapter(child: _ReviewSection()),

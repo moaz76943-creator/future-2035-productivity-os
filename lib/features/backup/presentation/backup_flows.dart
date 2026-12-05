@@ -9,6 +9,7 @@ import '../../../core/providers/core_providers.dart';
 import '../../../core/security/secret_store.dart';
 import '../../../shared/widgets/dialogs.dart';
 import '../../settings/application/settings_providers.dart';
+import '../application/backup_status.dart';
 import '../application/backup_ui.dart';
 import 'backup_dialogs.dart';
 
@@ -31,9 +32,11 @@ Future<void> createBackupFlow(BuildContext context, WidgetRef ref) async {
     if (!context.mounted) return;
     switch (result) {
       case BackupSaveResult.saved:
-        showMessage(context, l10n.backupSaved);
+        await markBackupDone(ref.read(databaseProvider), now);
+        if (context.mounted) showMessage(context, l10n.backupSaved);
       case BackupSaveResult.shared:
-        showMessage(context, l10n.backupCreated);
+        await markBackupDone(ref.read(databaseProvider), now);
+        if (context.mounted) showMessage(context, l10n.backupCreated);
       case BackupSaveResult.cancelled:
         break;
     }

@@ -7,6 +7,7 @@ import '../../../../app/localization/app_format.dart';
 import '../../../../core/database/app_database.dart';
 import '../../../../core/design_system/app_theme.dart';
 import '../../../../core/design_system/tokens.dart';
+import '../../../../core/widgets/glass_kit/glass_kit.dart' show GlassSheetHeader;
 import '../../../../core/speech/audio_recorder.dart';
 import '../../../../shared/widgets/dialogs.dart';
 import '../../../../shared/widgets/mic_button.dart';

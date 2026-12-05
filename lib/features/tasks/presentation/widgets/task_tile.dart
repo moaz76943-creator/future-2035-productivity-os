@@ -14,6 +14,7 @@ import '../../../../core/time/clock.dart';
 import '../../../../shared/widgets/dialogs.dart';
 import '../../application/tasks_providers.dart';
 import '../../data/tasks_repository.dart';
+import '../../../../core/widgets/glass_kit/glass_tone_surface.dart' show onToneInks;
 import 'task_card_surface.dart';
 import 'task_visuals.dart';
 
@@ -63,7 +64,7 @@ class TaskTile extends ConsumerWidget {
     final base = context.lux;
     // A coloured card carries white text; the plain card keeps the theme inks.
     final tone = task.color == null || base.isDark ? null : Color(task.color!);
-    final lux = tone == null ? base : _onTone(base);
+    final lux = tone == null ? base : onToneInks(base);
     final now = ref.watch(clockProvider).now();
     final pColor = PriorityStyle.color(task.priority);
     final due = task.dueAt?.toLocal();
@@ -197,25 +198,6 @@ class TaskTile extends ConsumerWidget {
     );
   }
 }
-
-/// The inks of a task row that sits on a colour card: white, softer for details.
-LuxColors _onTone(LuxColors base) => LuxColors(
-  background: base.background,
-  surface: base.surface,
-  surfaceRaised: base.surfaceRaised,
-  recessed: base.recessed,
-  hairline: base.hairline,
-  ink: Colors.white,
-  ink2: Colors.white.withValues(alpha: 0.92),
-  ink3: Colors.white.withValues(alpha: 0.85),
-  glass: base.glass,
-  glassBorder: base.glassBorder,
-  shadow: base.shadow,
-  success: base.success,
-  warning: base.warning,
-  danger: const Color(0xFFFFF1F1),
-  isDark: false,
-);
 
 class _Meta extends StatelessWidget {
   const _Meta({required this.icon, required this.text, this.color});

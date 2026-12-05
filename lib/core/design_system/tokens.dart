@@ -40,20 +40,21 @@ abstract final class Palette {
   static const rose = Color(0xFFF0569B);
   static const amber = Color(0xFFF59E0B);
 
-  /// Selectable colours for projects, notebooks, decks, habits.
+  /// Selectable colours for projects, notebooks, decks, habits, goals: the bright
+  /// Review-section tones, all light enough for white text on a tinted card.
   static const swatches = <Color>[
-    Color(0xFFEF5350), // coral red
-    Color(0xFFFF7043), // orange
-    Color(0xFFF59E0B), // amber
-    Color(0xFF10B981), // emerald
-    Color(0xFF0D9488), // deep teal
-    Color(0xFF06B6D4), // cyan
-    Color(0xFF3B82F6), // royal blue
-    Color(0xFF6366F1), // indigo
-    Color(0xFF8B5CF6), // violet
-    Color(0xFFEC4899), // pink
-    Color(0xFFE11D48), // berry
-    Color(0xFF64748B), // slate
+    Color(0xFFE9776A), // coral
+    Color(0xFFEE8A4B), // orange
+    Color(0xFFE8A13A), // amber
+    Color(0xFF34B88A), // green
+    Color(0xFF179C9C), // teal
+    Color(0xFF2FB4D8), // sky
+    Color(0xFF3E94D8), // blue
+    Color(0xFF6C7BE0), // indigo
+    Color(0xFF7D70E0), // violet
+    Color(0xFFD9689A), // rose
+    Color(0xFFE67FB0), // pink
+    Color(0xFF7C93A8), // slate
   ];
 
   /// Index of the swatch matching [argb]; colours saved by older versions

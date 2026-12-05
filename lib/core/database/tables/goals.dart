@@ -20,6 +20,9 @@ class Goals extends Table with Timestamps {
       text().nullable().references(Projects, #id, onDelete: KeyAction.setNull)();
   DateTimeColumn get deletedAt => dateTime().nullable()();
 
+  /// Card tone chosen for the goal (ARGB); null = the plain white card (schema v11).
+  IntColumn get color => integer().nullable()();
+
   @override
   Set<Column> get primaryKey => {id};
 }

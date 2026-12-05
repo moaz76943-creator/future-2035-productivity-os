@@ -1,4 +1,3 @@
-import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
@@ -6,6 +5,7 @@ import 'package:path/path.dart' as p;
 import 'package:sqlite3/sqlite3.dart';
 
 import '../../../core/files/zip_reader.dart';
+import '../../../core/transfer/text_file_decoder.dart';
 import '../../../core/transfer/transfer_reader.dart';
 
 /// Why a card file could not be read.
@@ -43,10 +43,7 @@ abstract final class CardFileImport {
     throw const CardFileException(CardFileError.unreadable);
   }
 
-  static String _utf8(Uint8List b) {
-    final start = b.length >= 3 && b[0] == 0xEF && b[1] == 0xBB && b[2] == 0xBF ? 3 : 0;
-    return const Utf8Decoder(allowMalformed: true).convert(b, start);
-  }
+  static String _utf8(Uint8List b) => TextFileDecoder.decode(b);
 
   // ----------------------------------------------------------------- Anki
 

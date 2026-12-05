@@ -23,6 +23,7 @@ class _DecksHeader extends StatelessWidget {
             )
           : null,
       actions: [
+        const BackupShieldButton(),
         GlassCircleButton(
           key: const Key('cardSearchButton'),
           icon: const Icon(Icons.search_rounded),

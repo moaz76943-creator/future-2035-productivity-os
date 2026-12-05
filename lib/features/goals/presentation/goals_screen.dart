@@ -9,6 +9,7 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/indicators.dart';
 import '../../../core/design_system/components/states.dart';
 import '../../../core/design_system/tokens.dart';
+import '../../../core/widgets/glass_kit/glass_tone_surface.dart';
 import '../../../shared/widgets/async_value_view.dart';
 import '../../../shared/widgets/module_scaffold.dart';
 import '../application/goals_providers.dart';
@@ -172,30 +173,50 @@ class GoalCard extends ConsumerWidget {
         GoalProgress(current: 0, target: goal.target);
     final progressText = goalProgressText(context, progress, goal.unit);
     final muted = status == GoalStatus.paused;
-    return LuminousGlassCard(
-      accentColor: ModuleHue.goals.a,
-      key: ValueKey('goal-card-${goal.id}'),
-      onTap: () => context.push(Routes.goal(goal.id)),
-      accent: muted ? null : ModuleHue.goals.a,
-      semanticLabel: l10n.goalsCardSemantics(
-        goal.title,
-        progressText,
-        goalStatusLabel(context, status),
-      ),
-      child: ExcludeSemantics(
+    final tone = goal.color == null ? null : Color(goal.color!);
+    final label = l10n.goalsCardSemantics(
+      goal.title,
+      progressText,
+      goalStatusLabel(context, status),
+    );
+    // Built below the tone surface, so texts read its (white) inks.
+    final body = Builder(
+      builder: (context) => ExcludeSemantics(
         child: Opacity(
           opacity: muted ? 0.7 : 1,
           child: Row(
             children: [
-              GlowRing(
-                value: progress.ratio,
-                hue: muted ? ModuleHue.neutral : ModuleHue.goals,
-                size: 60,
-                stroke: 6,
-                child: status == GoalStatus.achieved
-                    ? const Icon(Icons.emoji_events_rounded, color: Palette.champagne, size: 22)
-                    : Text(fmt.percent(progress.ratio), style: context.text.labelMedium),
-              ),
+              if (tone == null)
+                GlowRing(
+                  value: progress.ratio,
+                  hue: muted ? ModuleHue.neutral : ModuleHue.goals,
+                  size: 60,
+                  stroke: 6,
+                  child: status == GoalStatus.achieved
+                      ? const Icon(Icons.emoji_events_rounded, color: Palette.champagne, size: 22)
+                      : Text(fmt.percent(progress.ratio), style: context.text.labelMedium),
+                )
+              else
+                SizedBox.square(
+                  dimension: 60,
+                  child: Stack(
+                    alignment: Alignment.center,
+                    children: [
+                      SizedBox.expand(
+                        child: CircularProgressIndicator(
+                          value: progress.ratio.clamp(0.0, 1.0),
+                          strokeWidth: 6,
+                          strokeCap: StrokeCap.round,
+                          color: Colors.white,
+                          backgroundColor: Colors.white.withValues(alpha: 0.32),
+                        ),
+                      ),
+                      status == GoalStatus.achieved
+                          ? const Icon(Icons.emoji_events_rounded, color: Colors.white, size: 24)
+                          : Text(fmt.percent(progress.ratio), style: context.text.labelMedium),
+                    ],
+                  ),
+                ),
               const SizedBox(width: Space.md),
               Expanded(
                 child: Column(
@@ -220,7 +241,7 @@ class GoalCard extends ConsumerWidget {
                         LuxPill(
                           label: goalStatusLabel(context, status),
                           icon: goalStatusIcon(status),
-                          color: goalStatusColor(context, status),
+                          color: tone == null ? goalStatusColor(context, status) : Colors.white,
                         ),
                         LuxPill(label: goalPeriodLabel(context, period)),
                         if (goal.dueDate != null)
@@ -237,6 +258,33 @@ class GoalCard extends ConsumerWidget {
           ),
         ),
       ),
+    );
+    if (tone != null) {
+      return Semantics(
+        container: true,
+        button: true,
+        label: label,
+        onTap: () => context.push(Routes.goal(goal.id)),
+        excludeSemantics: true,
+        child: GlassToneSurface(
+          key: ValueKey('goal-card-${goal.id}'),
+          tone: muted ? tone.withValues(alpha: 0.6) : tone,
+          onTap: () => context.push(Routes.goal(goal.id)),
+          child: body,
+        ),
+      );
+    }
+    return LuminousGlassCard(
+      accentColor: ModuleHue.goals.a,
+      key: ValueKey('goal-card-${goal.id}'),
+      onTap: () => context.push(Routes.goal(goal.id)),
+      accent: muted ? null : ModuleHue.goals.a,
+      semanticLabel: l10n.goalsCardSemantics(
+        goal.title,
+        progressText,
+        goalStatusLabel(context, status),
+      ),
+      child: body,
     );
   }
 }

@@ -125,7 +125,9 @@ abstract final class AppTheme {
       iconTheme: IconThemeData(color: lux.ink2, size: 22),
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
-        fillColor: lux.recessed,
+        // Light: clean white fields with a soft green rim (the glass look of the
+        // Review cards); the focus ring is the brand green.
+        fillColor: lux.isDark ? lux.recessed : Palette.white,
         contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
         hintStyle: textTheme.bodyLarge!.copyWith(color: lux.ink3),
         labelStyle: textTheme.bodyMedium,
@@ -136,11 +138,14 @@ abstract final class AppTheme {
         ),
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(Radii.md),
-          borderSide: BorderSide(color: lux.hairline),
+          borderSide: BorderSide(
+            color: lux.isDark ? lux.hairline : Color.lerp(primary, Palette.white, 0.72)!,
+            width: lux.isDark ? 1 : 1.3,
+          ),
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(Radii.md),
-          borderSide: BorderSide(color: primary, width: 1.6),
+          borderSide: BorderSide(color: primary, width: 1.8),
         ),
         errorBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(Radii.md),
@@ -213,13 +218,13 @@ abstract final class AppTheme {
       ),
       snackBarTheme: SnackBarThemeData(
         behavior: SnackBarBehavior.floating,
-        backgroundColor: brightness == Brightness.dark ? Palette.moon : Palette.navy,
+        // Light mode: a bright brand-green bar with white text, never a dark one.
+        backgroundColor: brightness == Brightness.dark ? Palette.moon : const Color(0xFF22A88E),
         contentTextStyle: textTheme.bodyMedium!.copyWith(
           color: brightness == Brightness.dark ? Palette.navy : Palette.white,
+          fontWeight: FontWeight.w600,
         ),
-        actionTextColor: brightness == Brightness.dark
-            ? primary
-            : Color.lerp(primary, Palette.white, 0.45),
+        actionTextColor: brightness == Brightness.dark ? primary : Palette.white,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(Radii.md)),
       ),
       switchTheme: SwitchThemeData(
