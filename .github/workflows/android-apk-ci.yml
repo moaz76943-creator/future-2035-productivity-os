@@ -51,7 +51,7 @@ jobs:
           cache: true
 
       - name: Cache Pub packages
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.pub-cache
           key: pub-${{ runner.os }}-${{ hashFiles('pubspec.lock') }}
@@ -126,14 +126,14 @@ jobs:
           grep -F 'gradle-9.5.0-all.zip' android/gradle/wrapper/gradle-wrapper.properties
 
       - name: Cache Pub packages
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.pub-cache
           key: pub-${{ runner.os }}-${{ hashFiles('pubspec.lock') }}
           restore-keys: pub-${{ runner.os }}-
 
       - name: Cache Gradle
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             ~/.gradle/caches
@@ -156,7 +156,7 @@ jobs:
       # previous one (a fresh runner key forces uninstalling and losing data).
       # The key lives only in the Actions cache, never in the repository.
       - name: Restore QA debug keystore
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.android/debug.keystore
           key: future2035-qa-debug-keystore-v1

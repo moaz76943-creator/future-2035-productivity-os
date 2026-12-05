@@ -48,7 +48,7 @@ jobs:
         \ add -q --detach ../content\n  cd ../content && git checkout -q --orphan\
         \ content-packs && git rm -rqf . && mkdir -p packs\nelse\n  echo \"SKIP=1\"\
         \ >> \"$GITHUB_ENV\"   # shard 0 creates the branch first\nfi\n"
-    - uses: actions/cache@v4
+    - uses: actions/cache@v6
       if: env.SKIP != '1'
       with:
         path: .ai-state
