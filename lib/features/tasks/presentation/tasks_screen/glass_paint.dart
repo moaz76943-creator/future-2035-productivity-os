@@ -10,8 +10,9 @@ const _gold = Color(0xFFE9C36D);
 const _goldDeep = Color(0xFFC99A3C);
 
 const _goldGradient = LinearGradient(
-  begin: Alignment.topLeft,
-  end: Alignment.bottomRight,
+  // Painted without a text direction, and the sheen reads the same mirrored.
+  begin: Alignment(-1, -1),
+  end: Alignment(1, 1),
   colors: [_goldLight, _gold, _goldDeep, _goldLight],
   stops: [0, 0.35, 0.7, 1],
 );

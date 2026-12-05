@@ -40,11 +40,7 @@ class _QuickAddState extends ConsumerState<_QuickAdd> {
 
   Future<void> _create(String title) async {
     final now = ref.read(clockProvider).now();
-    final due = switch (widget.tab) {
-      TasksTab.today || TasksTab.overdue => Days.startOfDay(now),
-      TasksTab.upcoming => Days.addDays(Days.startOfDay(now), 1),
-      _ => null,
-    };
+    final due = _dueForTab(widget.tab, now);
     await ref
         .read(tasksRepositoryProvider)
         .create(TaskDraft(title: title, dueAt: due, projectId: widget.projectId));
@@ -62,68 +58,75 @@ class _QuickAddState extends ConsumerState<_QuickAdd> {
     final text = context.text;
     return Padding(
       padding: const EdgeInsetsDirectional.fromSTEB(Space.page, Space.xs, Space.page, Space.sm),
-      child: DecoratedBox(
-        decoration: _glassDecoration(radius: 30),
-        child: SizedBox(
-          height: 60,
-          child: Padding(
-            padding: const EdgeInsetsDirectional.fromSTEB(Space.md, 0, Space.xs, 0),
-            child: Row(
-              children: [
-                const Icon(Icons.edit_note_rounded, size: 26, color: _titleInk),
-                const SizedBox(width: Space.sm),
-                Expanded(
-                  child: TextField(
-                    controller: _c,
-                    focusNode: _focus,
-                    textInputAction: TextInputAction.done,
-                    maxLength: 500,
-                    buildCounter: (_, {required currentLength, required isFocused, maxLength}) =>
-                        null,
-                    style: text.bodyLarge?.copyWith(color: _bodyInk),
-                    cursorColor: _tealBottom,
-                    // Borderless: the glass bar is the frame (the theme's field border would show).
-                    decoration: InputDecoration(
-                      isCollapsed: true,
-                      filled: false,
-                      contentPadding: EdgeInsets.zero,
-                      border: InputBorder.none,
-                      enabledBorder: InputBorder.none,
-                      focusedBorder: InputBorder.none,
-                      hintText: l10n.tasksQuickAddHint,
-                      hintStyle: text.bodyLarge?.copyWith(color: _bodyInk.withValues(alpha: 0.55)),
+      // The whole bar focuses the field: the text itself is only one line tall.
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: _focus.requestFocus,
+        child: DecoratedBox(
+          decoration: _glassDecoration(radius: 30),
+          child: SizedBox(
+            height: 60,
+            child: Padding(
+              padding: const EdgeInsetsDirectional.fromSTEB(Space.md, 0, Space.xs, 0),
+              child: Row(
+                children: [
+                  const Icon(Icons.edit_note_rounded, size: 26, color: _titleInk),
+                  const SizedBox(width: Space.sm),
+                  Expanded(
+                    child: TextField(
+                      controller: _c,
+                      focusNode: _focus,
+                      textInputAction: TextInputAction.done,
+                      maxLength: 500,
+                      buildCounter: (_, {required currentLength, required isFocused, maxLength}) =>
+                          null,
+                      style: text.bodyLarge?.copyWith(color: _bodyInk),
+                      cursorColor: _tealBottom,
+                      // Borderless: the glass bar is the frame (the theme's field border would show).
+                      decoration: InputDecoration(
+                        isCollapsed: true,
+                        filled: false,
+                        contentPadding: EdgeInsets.zero,
+                        border: InputBorder.none,
+                        enabledBorder: InputBorder.none,
+                        focusedBorder: InputBorder.none,
+                        hintText: l10n.tasksQuickAddHint,
+                        hintStyle: text.bodyLarge?.copyWith(
+                          color: _bodyInk.withValues(alpha: 0.55),
+                        ),
+                      ),
+                      onSubmitted: (_) => _submit(),
                     ),
-                    onSubmitted: (_) => _submit(),
                   ),
-                ),
-                const SizedBox(width: Space.sm),
-                // Fine vertical rule between the field and the + button.
-                SizedBox(
-                  width: 1.2,
-                  height: 28,
-                  child: ColoredBox(color: _tealBottom.withValues(alpha: 0.3)),
-                ),
-                const SizedBox(width: Space.xs),
-                Tooltip(
-                  message: l10n.actionAdd,
-                  child: Semantics(
-                    button: true,
-                    label: l10n.actionAdd,
-                    excludeSemantics: true,
-                    onTap: _submit,
-                    child: GestureDetector(
-                      behavior: HitTestBehavior.opaque,
+                  const SizedBox(width: Space.sm),
+                  // Fine vertical rule between the field and the + button.
+                  SizedBox(
+                    width: 1.2,
+                    height: 28,
+                    child: ColoredBox(color: _tealBottom.withValues(alpha: 0.3)),
+                  ),
+                  const SizedBox(width: Space.xs),
+                  Tooltip(
+                    message: l10n.actionAdd,
+                    child: Semantics(
+                      button: true,
+                      label: l10n.actionAdd,
+                      excludeSemantics: true,
                       onTap: _submit,
-                      child: SizedBox.square(
-                        dimension: 48,
-                        child: Center(
-                          child: Opacity(
-                            opacity: _busy ? 0.6 : 1,
-                            child: DecoratedBox(
-                              decoration: _tealDecoration(radius: 16),
-                              child: const SizedBox.square(
-                                dimension: 44,
-                                child: Icon(Icons.add_rounded, size: 28, color: Colors.white),
+                      child: GestureDetector(
+                        behavior: HitTestBehavior.opaque,
+                        onTap: _submit,
+                        child: SizedBox.square(
+                          dimension: 48,
+                          child: Center(
+                            child: Opacity(
+                              opacity: _busy ? 0.6 : 1,
+                              child: DecoratedBox(
+                                decoration: _tealDecoration(radius: 16),
+                                child: const SizedBox.square(
+                                  dimension: 44,
+                                  child: Icon(Icons.add_rounded, size: 28, color: Colors.white),
+                                ),
                               ),
                             ),
                           ),
@@ -131,8 +134,8 @@ class _QuickAddState extends ConsumerState<_QuickAdd> {
                       ),
                     ),
                   ),
-                ),
-              ],
+                ],
+              ),
             ),
           ),
         ),

@@ -10,6 +10,7 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/indicators.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/time/clock.dart';
+import '../../../core/widgets/glass_kit/glass_kit.dart' show GlassTonePicker;
 import '../../../shared/widgets/dialogs.dart';
 import '../../../shared/widgets/mic_button.dart';
 import '../../../shared/widgets/pickers.dart';

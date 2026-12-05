@@ -61,4 +61,34 @@ void main() {
     expect(containerOf(tester, TasksScreen).read(taskFilterProvider).sort, TaskSort.priority);
     await env.dispose();
   });
+
+  testWidgets('the big add button opens the editor with today as due date (Today tab)', (
+    tester,
+  ) async {
+    final env = TestEnv();
+    await pumpScreen(tester, const TasksScreen(), env: env, withRouter: true);
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('tasksEmptyAdd')));
+    await settle(tester);
+    // Without a due date the new task would land in the Inbox and never show on Today.
+    expect(find.textContaining('route:/task/new?due='), findsOneWidget);
+    await env.dispose();
+  });
+
+  testWidgets('tapping the bar (not the text) and the + button adds a visible task', (
+    tester,
+  ) async {
+    final env = TestEnv();
+    await pumpScreen(tester, const TasksScreen(), env: env);
+    await settle(tester);
+    // The pencil sits outside the text field: the whole bar must still focus it.
+    await tester.tap(find.byIcon(Icons.edit_note_rounded));
+    await tester.pump();
+    expect(tester.testTextInput.isVisible, isTrue);
+    await tester.enterText(find.byType(TextField).first, 'Plan the week');
+    await tester.tap(find.byIcon(Icons.add_rounded).first);
+    await settle(tester);
+    expect(find.text('Plan the week'), findsOneWidget);
+    await env.dispose();
+  });
 }

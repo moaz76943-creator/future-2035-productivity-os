@@ -49,6 +49,7 @@ void main() {
     raw.execute('DROP INDEX IF EXISTS idx_note_images_note');
     raw.execute('DROP TABLE note_images');
     raw.execute('ALTER TABLE flashcards DROP COLUMN position');
+    raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('PRAGMA user_version = 1');
     raw.close();
 
@@ -57,7 +58,7 @@ void main() {
     final cards = await db.select(db.flashcards).get();
     expect(cards.single.front, 'hola');
     expect(cards.single.extra, '');
-    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 9);
+    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 10);
     await (db.update(db.flashcards)..where((c) => c.id.equals('c1'))).write(
       const FlashcardsCompanion(extra: Value('{"example":"¡Hola!"}')),
     );
@@ -94,6 +95,7 @@ void main() {
     raw.execute('DROP INDEX IF EXISTS idx_note_images_note');
     raw.execute('DROP TABLE note_images');
     raw.execute('ALTER TABLE flashcards DROP COLUMN position');
+    raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('PRAGMA user_version = 2');
     raw.close();
 
@@ -112,7 +114,7 @@ void main() {
           ),
         );
     expect((await db.select(db.milestones).getSingle()).title, 'Draft');
-    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 9);
+    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 10);
   });
 
   test('upgrading a v3 database adds task status and archive without touching tasks', () async {
@@ -142,6 +144,7 @@ void main() {
     raw.execute('DROP INDEX IF EXISTS idx_note_images_note');
     raw.execute('DROP TABLE note_images');
     raw.execute('ALTER TABLE flashcards DROP COLUMN position');
+    raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('PRAGMA user_version = 3');
     raw.close();
 
@@ -151,7 +154,7 @@ void main() {
     expect(t.title, 'Write intro');
     expect(t.status, 'notStarted');
     expect(t.archivedAt, isNull);
-    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 9);
+    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 10);
   });
 
   test('upgrading a v4 database adds card suspension and deck languages', () async {
@@ -183,6 +186,7 @@ void main() {
     raw.execute('DROP INDEX IF EXISTS idx_note_images_note');
     raw.execute('DROP TABLE note_images');
     raw.execute('ALTER TABLE flashcards DROP COLUMN position');
+    raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('PRAGMA user_version = 4');
     raw.close();
 
@@ -193,7 +197,7 @@ void main() {
     final deck = await db.select(db.decks).getSingle();
     expect(deck.frontLang, '');
     expect(deck.backLang, '');
-    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 9);
+    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 10);
   });
 
   test('upgrading a v5 database derives an FSRS state from SM-2 data', () async {
@@ -228,6 +232,7 @@ void main() {
     raw.execute('DROP INDEX IF EXISTS idx_note_images_note');
     raw.execute('DROP TABLE note_images');
     raw.execute('ALTER TABLE flashcards DROP COLUMN position');
+    raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('PRAGMA user_version = 5');
     raw.close();
 
@@ -240,7 +245,7 @@ void main() {
     expect(cards['c1']!.favorite, isFalse);
     expect(cards['c2']!.stability, 0);
     expect(cards['c2']!.lastReviewAt, isNull);
-    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 9);
+    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 10);
   });
 
   test('upgrading a v6 database adds custom field values and card media', () async {
@@ -265,6 +270,7 @@ void main() {
     raw.execute('DROP INDEX IF EXISTS idx_note_images_note');
     raw.execute('DROP TABLE note_images');
     raw.execute('ALTER TABLE flashcards DROP COLUMN position');
+    raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('PRAGMA user_version = 6');
     raw.close();
 
@@ -284,7 +290,7 @@ void main() {
           ),
         );
     expect((await db.select(db.cardMedia).getSingle()).bytes, [1, 2, 3]);
-    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 9);
+    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 10);
   });
 
   test('upgrading a v7 database adds note pictures and keeps notes', () async {
@@ -302,6 +308,7 @@ void main() {
     raw.execute('DROP INDEX IF EXISTS idx_note_images_note');
     raw.execute('DROP TABLE note_images');
     raw.execute('ALTER TABLE flashcards DROP COLUMN position');
+    raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('PRAGMA user_version = 7');
     raw.close();
 
@@ -319,7 +326,7 @@ void main() {
           ),
         );
     expect((await db.select(db.noteImages).getSingle()).bytes, [1, 2, 3]);
-    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 9);
+    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 10);
   });
 
   test('upgrading a v8 database adds the card order column with 0', () async {
@@ -339,12 +346,37 @@ void main() {
       "VALUES ('c1', 'd1', 'hola', 'hello', $now, $now)",
     );
     raw.execute('ALTER TABLE flashcards DROP COLUMN position');
+    raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('PRAGMA user_version = 8');
     raw.close();
 
     final db = AppDatabase(NativeDatabase(file));
     addTearDown(db.close);
     expect((await db.select(db.flashcards).getSingle()).position, 0);
-    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 9);
+    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 10);
+  });
+
+  test('upgrading a v9 database adds the task colour, empty (white card)', () async {
+    final dir = await Directory.systemTemp.createTemp('fos_mig10');
+    addTearDown(() => dir.delete(recursive: true));
+    final file = File('${dir.path}/db.sqlite');
+    final seed = AppDatabase(NativeDatabase(file));
+    await seed.customSelect('SELECT 1').get();
+    await seed.close();
+    final raw = sqlite3.open(file.path);
+    final now = "'${DateTime.utc(2026, 11).toIso8601String()}'";
+    raw.execute('ALTER TABLE tasks DROP COLUMN color');
+    raw.execute(
+      "INSERT INTO tasks (id, title, created_at, updated_at) VALUES ('t1', 'Old task', $now, $now)",
+    );
+    raw.execute('PRAGMA user_version = 9');
+    raw.close();
+
+    final db = AppDatabase(NativeDatabase(file));
+    addTearDown(db.close);
+    final task = await db.select(db.tasks).getSingle();
+    expect(task.title, 'Old task');
+    expect(task.color, isNull);
+    expect((await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'), 10);
   });
 }

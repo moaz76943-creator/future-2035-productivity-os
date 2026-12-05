@@ -16,6 +16,7 @@ extension _TaskEditorActions on _TaskEditorScreenState {
       _category.text = t.category;
       _estimate.text = t.estimateMinutes?.toString() ?? '';
       _priority = t.priority;
+      _color = t.color;
       _start = t.startAt?.toLocal();
       _due = t.dueAt?.toLocal();
       _dueHasTime = t.dueHasTime;
@@ -34,6 +35,7 @@ extension _TaskEditorActions on _TaskEditorScreenState {
     parentId: _loaded?.parentId ?? widget.parentId,
     category: _category.text,
     priority: _priority,
+    color: _color,
     startAt: _start,
     dueAt: _due,
     dueHasTime: _dueHasTime,

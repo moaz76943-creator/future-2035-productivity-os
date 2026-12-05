@@ -1,8 +1,8 @@
 part of '../dashboard_screen.dart';
 
-/// The four label bands: a family of calm greens, one slightly different
-/// each, so the grid feels alive without a rainbow.
-const _greens = [Color(0xFF2FBF8F), Color(0xFF27B39F), Color(0xFF3DB97C), Color(0xFF22A88E)];
+/// The label band of all four cards: the deeper of the two greens the grid used
+/// to mix, so the four squares read as one calm family.
+const _bandGreen = Color(0xFF22A88E);
 
 /// Four big glass cards: new task, new note, agenda (add event) and new goal.
 class _QuickActions extends ConsumerWidget {
@@ -49,14 +49,14 @@ class _QuickActions extends ConsumerWidget {
                   'dashActionTask',
                   l10n.quickAddTask,
                   DeepFocusAssets.quickTask,
-                  _greens[0],
+                  _bandGreen,
                   () => go(Routes.taskNew),
                 ),
                 action(
                   'dashActionNote',
                   l10n.quickAddNote,
                   DeepFocusAssets.quickNote,
-                  _greens[1],
+                  _bandGreen,
                   () async {
                     final id = await ref.read(notesRepositoryProvider).create();
                     if (context.mounted) await context.push<void>(Routes.note(id));
@@ -69,14 +69,14 @@ class _QuickActions extends ConsumerWidget {
                   'dashActionAgenda',
                   l10n.dashAgenda,
                   DeepFocusAssets.quickEvent,
-                  _greens[2],
+                  _bandGreen,
                   () => go(Routes.eventNew),
                 ),
                 action(
                   'dashActionGoal',
                   l10n.goalNew,
                   DeepFocusAssets.quickGoal,
-                  _greens[3],
+                  _bandGreen,
                   () async {
                     await showGoalEditor(context);
                   },
