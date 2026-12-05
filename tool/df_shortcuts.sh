@@ -146,7 +146,7 @@ dfagents() {
 
 dfrunpacks() {
   cd ~/projects/future-2035-productivity-os
-  gh workflow run df-packs.yml && gh workflow run df-vocab-media.yml && sleep 2 && dfagents
+  (gh workflow run df-packs.yml || true) && (gh workflow run df-vocab-media.yml || true) && sleep 3 && dfagents
 }
 
 dfmediastats() {
