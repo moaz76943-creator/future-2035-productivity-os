@@ -37,13 +37,13 @@ class CalendarHeader extends StatelessWidget {
   final VoidCallback? onBack;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => Directionality(textDirection: Directionality.maybeOf(context) ?? TextDirection.ltr, child: Builder(builder: (context) {
     final l10n = context.l10n;
     final top = MediaQuery.paddingOf(context).top;
     const bar = 56.0;
     const switcher = 60.0;
     final height = top + bar + switcher + Space.md + 22;
-    return Directionality(textDirection: Directionality.maybeOf(context) ?? TextDirection.ltr, child: SizedBox(
+    return SizedBox(
       height: height,
       child: Stack(
         fit: StackFit.expand,
@@ -167,6 +167,6 @@ class _IconBadge extends StatelessWidget {
         radius: 16,
         child: Icon(Icons.calendar_month_rounded, size: 28, color: Colors.white),
       ),
-    ));
+    );
   }
-}
+}));}
