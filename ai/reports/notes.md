@@ -1,2 +1,3 @@
 - 12-05 08:04 task lib/features/spaces/presentation/spaces_screen.dart: no patch; Unused ModuleHue field: `_Space.hue` is supplied for every module (`ModuleHue.projects`, `ModuleHue.flashcards`, `ModuleHue.sounds`, etc.) but never read in `_F
 - 12-05 11:05 task lib/features/habits/presentation/habits_screen.dart: patch did not apply: error: patch failed: lib/features/habit; No week strip visualization for habit completion history
+- 12-05 12:07 task lib/features/sounds/presentation/widgets/sound_tile.dart: patch did not apply: error: patch failed: lib/features/sound; Hard-coded color values in gradient overlays (vignette 0x26000000, glossy 0x33FFFFFF) instead of design system colors
