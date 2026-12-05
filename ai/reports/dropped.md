@@ -58,3 +58,5 @@ Try `flutter pub outdated` for more information.
 Analyzing future-2035-productivity-os...                        
 
 warning • Unused import: '../../../cor
+- 19:47 improve dropped by gates: failed: flutter analyze:  operator declaration. This appears to be incomplete code. Try removing it or completing it • lib/features/calendar/presentation/widgets/selected_day_card.dart:209:3 • expected_executable
+  error • Unexpected text ';'. Try removing the text • lib/features/calendar/presentati
