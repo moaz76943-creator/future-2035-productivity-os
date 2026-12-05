@@ -118,15 +118,13 @@ class _FocusSection extends ConsumerWidget {
             ],
           ),
         ),
-        trailing: running
-            ? const Icon(Icons.play_circle_fill_rounded, color: Colors.white)
-            : Text(
-                l10n.dashStartFocus,
-                style: context.text.labelLarge?.copyWith(
-                  color: Colors.white,
-                  fontWeight: FontWeight.w700,
-                ),
-              ),
+        trailing: Text(
+          running ? l10n.dashFocusRunning : l10n.dashStartFocus,
+          style: context.text.labelLarge?.copyWith(
+            color: Colors.white,
+            fontWeight: FontWeight.w700,
+          ),
+        ),
         onTap: () => context.go(Routes.focus),
       ),
     );

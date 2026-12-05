@@ -115,10 +115,13 @@ class _ActionArt extends StatelessWidget {
                       colors: [Color(0xFF3CBDB6), Color(0xFF1FA6A0)],
                     ),
                   ),
-                  child: Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: Space.sm, vertical: 9),
-                    child: SizedBox(
-                      width: double.infinity,
+                  // One fixed band height whatever the script or font, so all four
+                  // cards stay the same size.
+                  child: SizedBox(
+                    width: double.infinity,
+                    height: MediaQuery.textScalerOf(context).scale(15) * 1.4 + 18,
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: Space.sm),
                       child: FittedBox(
                         fit: BoxFit.scaleDown,
                         child: Text(
