@@ -46,9 +46,9 @@ class _DeckTile extends ConsumerWidget {
   }
 }
 
-/// The deck's picture: a level tile (A1, B2, N4 ...) when the deck is a level
-/// of a language, so each level wears its own icon; any other deck wears a
-/// cover picked from its id.
+/// The deck's picture: its level icon (A1, B2, N4 ...) when the deck is a
+/// level of a language, the language book for a language deck without a
+/// level, and a generic cover (picked from the id) for any other deck.
 class _DeckPicture extends StatelessWidget {
   const _DeckPicture({required this.deck});
 
@@ -57,12 +57,16 @@ class _DeckPicture extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final level = deckLevelOf(category: deck.category, name: deck.name);
+    final hasLanguage = deck.frontLang.isNotEmpty || deck.backLang.isNotEmpty;
     return SizedBox(
-      width: 54,
+      width: 66,
       child: Center(
-        child: level == null
-            ? GlassArtImage(DeckCover.defaultFor(deck.id).art, width: 54)
-            : DeckLevelIcon(level: level),
+        child: level != null
+            ? DeckLevelIcon(level: level, size: 60)
+            : GlassArtImage(
+                hasLanguage ? GlassArt.languagesBook : DeckCover.defaultFor(deck.id).art,
+                width: 64,
+              ),
       ),
     );
   }

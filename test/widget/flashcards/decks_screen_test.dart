@@ -191,6 +191,13 @@ void main() {
       expect(find.byWidgetPredicate((w) => w is DeckLevelIcon && w.level == level), findsOneWidget);
     }
     expect(find.byType(DeckLevelIcon), findsNWidgets(3));
+    final arts = {
+      for (final w in tester.widgetList<GlassArtImage>(
+        find.descendant(of: find.byType(DeckLevelIcon), matching: find.byType(GlassArtImage)),
+      ))
+        w.art,
+    };
+    expect(arts, hasLength(3), reason: 'A1, A2 and B1 each have their own picture');
     final covers = find.byWidgetPredicate(
       (w) => w is GlassArtImage && DeckCover.values.any((c) => c.art == w.art),
     );

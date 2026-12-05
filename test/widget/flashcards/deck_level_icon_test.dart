@@ -31,6 +31,16 @@ void main() {
     }
   });
 
+  test('A1 to C2 each have their own picture; other scales are drawn', () {
+    final arts = [
+      for (final l in ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) levelArt(l),
+    ];
+    expect(arts.contains(null), isFalse);
+    expect(arts.toSet(), hasLength(6));
+    expect(levelArt('N5'), isNull);
+    expect(levelArt('HSK2'), isNull);
+  });
+
   testWidgets('the icon shows its level and no dark colour', (tester) async {
     await tester.pumpWidget(
       const Directionality(
@@ -38,7 +48,7 @@ void main() {
         child: Center(child: DeckLevelIcon(level: 'HSK3')),
       ),
     );
-    expect(find.text('HSK3'), findsOneWidget);
+    expect(find.text('HSK3'), findsOneWidget, reason: 'non-CEFR scales are drawn with a label');
     for (final tone in DeckLevelIcon.tones) {
       expect(HSLColor.fromColor(tone).lightness, greaterThan(0.45));
     }

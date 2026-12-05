@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../../../core/widgets/glass_kit/glass_art.dart';
 import '../../domain/card_levels.dart';
 
 /// The proficiency level a deck stands for ('A1', 'N5', 'HSK2' ...), or null.
@@ -23,9 +24,21 @@ int levelStep(String level) {
   return level.startsWith('N') ? (5 - n).clamp(0, 4) : (n - 1).clamp(0, 5);
 }
 
-/// A glass tile for a level: the label in white on a soft colour that grows
-/// warmer with the step (mint, aqua, blue, lavender, rose, gold). Drawn in
-/// code, so a new language or scale needs no picture.
+/// The 3D picture of a CEFR level (A1 to C2), or null for the other scales.
+GlassArt? levelArt(String level) => switch (level) {
+  'A1' => GlassArt.levelA1,
+  'A2' => GlassArt.levelA2,
+  'B1' => GlassArt.levelB1,
+  'B2' => GlassArt.levelB2,
+  'C1' => GlassArt.levelC1,
+  'C2' => GlassArt.levelC2,
+  _ => null,
+};
+
+/// The icon of a level: its own 3D picture for A1 to C2; the other scales
+/// (JLPT, HSK, TOPIK) get a glass tile with the label in white on a soft
+/// colour that grows warmer with the step, drawn in code so they need no
+/// picture.
 class DeckLevelIcon extends StatelessWidget {
   const DeckLevelIcon({super.key, required this.level, this.size = 50});
 
@@ -46,6 +59,14 @@ class DeckLevelIcon extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final art = levelArt(level);
+    if (art != null) {
+      return Semantics(
+        label: level,
+        excludeSemantics: true,
+        child: GlassArtImage(art, width: size * 1.1, height: size),
+      );
+    }
     final tone = toneOf(level);
     final light = Color.lerp(tone, Colors.white, 0.45)!;
     return Semantics(

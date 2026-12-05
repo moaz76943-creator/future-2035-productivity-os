@@ -33,6 +33,14 @@ abstract final class DeepFocusAssets {
   static const String deckDailyWords = 'assets/images/decks/deck_daily_english_words.webp';
   static const String deckChemistry = 'assets/images/decks/deck_chemistry.webp';
   static const String deckWorldCapitals = 'assets/images/decks/deck_world_capitals.webp';
+  // A language deck without a level, then one picture per CEFR level.
+  static const String languagesBook = 'assets/images/decks/languages_book.webp';
+  static const String levelA1 = 'assets/images/decks/level_a1.webp';
+  static const String levelA2 = 'assets/images/decks/level_a2.webp';
+  static const String levelB1 = 'assets/images/decks/level_b1.webp';
+  static const String levelB2 = 'assets/images/decks/level_b2.webp';
+  static const String levelC1 = 'assets/images/decks/level_c1.webp';
+  static const String levelC2 = 'assets/images/decks/level_c2.webp';
 
   // Header icon, daily round and glass controls.
   static const String headerFlashcards = 'assets/images/glass/header_flashcards_icon.webp';

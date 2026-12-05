@@ -55,44 +55,51 @@ class _GlassPillButtonState extends State<GlassPillButton> {
         onTapUp: enabled ? (_) => _setPressed(false) : null,
         onTapCancel: enabled ? () => _setPressed(false) : null,
         onTap: widget.onPressed,
-        child: AnimatedScale(
-          scale: _pressed ? 0.96 : 1,
-          duration: const Duration(milliseconds: 120),
-          child: Opacity(
-            opacity: enabled ? 1 : 0.5,
-            child: SizedBox(
-              width: width,
-              height: widget.height,
-              child: Stack(
-                fit: StackFit.expand,
-                children: [
-                  Image.asset(
-                    widget.art.asset,
-                    fit: BoxFit.fill,
-                    filterQuality: FilterQuality.high,
-                    isAntiAlias: true,
-                    gaplessPlayback: true,
-                    excludeFromSemantics: true,
-                  ),
-                  Padding(
-                    padding: EdgeInsets.symmetric(horizontal: widget.height * 0.5),
-                    child: Center(
-                      child: FittedBox(
-                        fit: BoxFit.scaleDown,
-                        child: Row(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            if (widget.leading != null) ...[
-                              widget.leading!,
-                              const SizedBox(width: 6),
-                            ],
-                            Text(widget.label, maxLines: 1, style: style),
-                          ],
+        // A pill drawn lower than 44dp keeps a 44dp-high touch target.
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: 44),
+          child: Align(
+            widthFactor: 1,
+            child: AnimatedScale(
+              scale: _pressed ? 0.96 : 1,
+              duration: const Duration(milliseconds: 120),
+              child: Opacity(
+                opacity: enabled ? 1 : 0.5,
+                child: SizedBox(
+                  width: width,
+                  height: widget.height,
+                  child: Stack(
+                    fit: StackFit.expand,
+                    children: [
+                      Image.asset(
+                        widget.art.asset,
+                        fit: BoxFit.fill,
+                        filterQuality: FilterQuality.high,
+                        isAntiAlias: true,
+                        gaplessPlayback: true,
+                        excludeFromSemantics: true,
+                      ),
+                      Padding(
+                        padding: EdgeInsets.symmetric(horizontal: widget.height * 0.5),
+                        child: Center(
+                          child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                if (widget.leading != null) ...[
+                                  widget.leading!,
+                                  const SizedBox(width: 6),
+                                ],
+                                Text(widget.label, maxLines: 1, style: style),
+                              ],
+                            ),
+                          ),
                         ),
                       ),
-                    ),
+                    ],
                   ),
-                ],
+                ),
               ),
             ),
           ),

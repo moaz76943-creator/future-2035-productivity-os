@@ -13,6 +13,13 @@ enum GlassArt {
   deckDailyWords(DeepFocusAssets.deckDailyWords, 720, 479),
   deckChemistry(DeepFocusAssets.deckChemistry, 720, 563),
   deckWorldCapitals(DeepFocusAssets.deckWorldCapitals, 720, 609),
+  languagesBook(DeepFocusAssets.languagesBook, 400, 347),
+  levelA1(DeepFocusAssets.levelA1, 400, 309),
+  levelA2(DeepFocusAssets.levelA2, 400, 320),
+  levelB1(DeepFocusAssets.levelB1, 318, 400),
+  levelB2(DeepFocusAssets.levelB2, 400, 314),
+  levelC1(DeepFocusAssets.levelC1, 400, 332),
+  levelC2(DeepFocusAssets.levelC2, 400, 338),
 
   headerFlashcards(DeepFocusAssets.headerFlashcards, 720, 591),
   dailyLightning(DeepFocusAssets.dailyLightning, 512, 497),

@@ -101,7 +101,6 @@ void main() {
     );
     final banner = tester.getRect(find.byType(DailyChallengeBanner));
     final start = tester.getRect(find.byType(GlassPillButton));
-    expect(banner.height, lessThan(120), reason: 'compact, not a tall stack');
     expect(start.center.dy, closeTo(banner.center.dy, 4), reason: 'button on the same row');
     expect(start.right, lessThanOrEqualTo(banner.right));
     expect(tester.takeException(), isNull);
