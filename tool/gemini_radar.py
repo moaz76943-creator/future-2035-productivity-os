@@ -46,7 +46,7 @@ def ping(m):
             with urllib.request.urlopen(req, timeout=20) as r: r.read()
             return True, f"OK ({int((time.time()-t0)*1000)}ms, key#{i})"
         except urllib.error.HTTPError as e:
-            if e.code in (403, 429) and i < len(keys): continue
+            if e.code in (403, 429, 503) and i < len(keys): continue
             return False, f"HTTP {e.code}"
         except Exception as ex:
             return False, str(ex)
@@ -61,6 +61,13 @@ if cmd == "list":
     for m in txt_m[:12]:
         tag = "[PAID]" if is_paid(m) else "[FREE]"
         print(f"  {tag} {m}{'  <-- [ACTIVE]' if m == active else ''}")
+elif cmd == "scan":
+    free_m = [m for m in txt_m if not is_paid(m)][:8]
+    print(f"=== FREE MODELS LIVE SCAN ({len(keys)} keys) ===")
+    for m in free_m:
+        ok, msg = ping(m)
+        mark = " <-- [ACTIVE]" if m == active else ""
+        print(f"  {'[READY]' if ok else '[BUSY ]'} {m:<28} | {msg}{mark}")
 elif cmd == "images":
     print("=== GEMINI IMAGE MODELS [PAID PER IMAGE] ===")
     for m in img_m: print(f"  [PAID] {m}")

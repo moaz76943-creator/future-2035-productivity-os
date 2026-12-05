@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 import json, os, pathlib, re, sys, urllib.error, urllib.request
 
+BANNED_MODELS = ("lite", "2.5", "2.0", "1.5", "argon", "exp")
+FREE_FALLBACKS = ("gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash")
+
 def load_env_file(path):
     p = pathlib.Path(path).expanduser()
     if not p.exists():
@@ -42,12 +45,11 @@ full_prompt = (
     "<<<END>>>\n"
 )
 
-# The agent constitution rides along as the system prompt of every provider.
 _agents = pathlib.Path(__file__).resolve().parent.parent / "AGENTS.md"
 system_prompt = _agents.read_text(encoding="utf-8") if _agents.exists() else ""
 
 provider = os.environ.get("API_PROVIDER", "gemini").lower()
-model = os.environ.get("ACTIVE_MODEL", "gemini-2.5-flash")
+model = os.environ.get("ACTIVE_MODEL", "gemini-4-hydrogen")
 
 def call_openai_compat(url, api_key, model_name, text):
     messages = [{"role": "user", "content": text}]
@@ -66,30 +68,44 @@ def call_openai_compat(url, api_key, model_name, text):
         data = json.loads(resp.read().decode("utf-8"))
     return data["choices"][0]["message"]["content"]
 
-def call_gemini_rest(model_name, text):
+def call_gemini_rest(primary_model, text):
     keys_raw = os.environ.get("GEMINI_API_KEYS") or os.environ.get("GEMINI_API_KEY", "")
     keys = [k.strip() for k in keys_raw.split(",") if k.strip()]
     if not keys:
         raise RuntimeError("No GEMINI_API_KEY or GEMINI_API_KEYS configured")
+
+    candidates = []
+    for m in (primary_model, *FREE_FALLBACKS):
+        if m and m not in candidates and not any(b in m for b in BANNED_MODELS):
+            candidates.append(m)
+
     last_err = None
-    for idx, k in enumerate(keys, 1):
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={k}"
-        body = {"contents": [{"parts": [{"text": text}]}]}
-        if system_prompt:
-            body["systemInstruction"] = {"parts": [{"text": system_prompt}]}
-        payload = json.dumps(body).encode("utf-8")
-        req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
-        try:
-            with urllib.request.urlopen(req, timeout=120) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            return data["candidates"][0]["content"]["parts"][0]["text"]
-        except urllib.error.HTTPError as e:
-            last_err = e
-            if e.code in (403, 429) and idx < len(keys):
-                print(f"[!] Gemini key #{idx} quota hit, rotating to key #{idx+1}...")
-                continue
-            raise
-    raise last_err
+    for m in candidates:
+        for idx, k in enumerate(keys, 1):
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={k}"
+            body = {"contents": [{"parts": [{"text": text}]}]}
+            if system_prompt:
+                body["systemInstruction"] = {"parts": [{"text": system_prompt}]}
+            payload = json.dumps(body).encode("utf-8")
+            req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
+            try:
+                with urllib.request.urlopen(req, timeout=120) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                return data["candidates"][0]["content"]["parts"][0]["text"]
+            except urllib.error.HTTPError as e:
+                last_err = e
+                if e.code in (403, 429, 503):
+                    if idx < len(keys):
+                        print(f"[!] {m} key#{idx} -> HTTP {e.code}, rotating key...")
+                        continue
+                    print(f"[!] {m} unavailable (HTTP {e.code}), switching model...")
+                    break
+                raise
+            except Exception as ex:
+                last_err = ex
+                print(f"[!] {m} key#{idx} error: {ex}")
+                break
+    raise last_err or RuntimeError("All Gemini models and keys failed")
 
 endpoints = {
     "openrouter": ("https://openrouter.ai/api/v1/chat/completions", os.environ.get("OPENROUTER_API_KEY", "")),

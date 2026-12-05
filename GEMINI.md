@@ -40,3 +40,4 @@ Mandatory for every agent (Claude, Gemini flash, opencode, api_runner via OpenRo
 4. **Single CI run**: trigger `Android APK CI` (`workflow_dispatch`) once, after the visual checks and
    `bash tool/check_all.sh && bash tool/fast_check.sh` pass. If it fails: `bash tool/last_error.sh`.
 5. Always run `bash tool/fast_check.sh` before committing.
+- Models policy (strict): ONLY strong current models (gemini-4-hydrogen, gemini-4-neon, gemini-4-carbon, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash); NEVER use lite, 2.5, 2.0, 1.5, argon, or exp.
