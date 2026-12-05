@@ -57,7 +57,8 @@ void main() {
                   Expanded(
                     child: GlassQuickTile(
                       key: const Key('short'),
-                      icon: GlassArt.readyDecks,
+                      icon: Icons.auto_awesome_motion_rounded,
+                      tone: const Color(0xFF8A70EE),
                       title: 'Ready',
                       subtitle: 'Add',
                       onTap: () {},
@@ -66,7 +67,8 @@ void main() {
                   Expanded(
                     child: GlassQuickTile(
                       key: const Key('long'),
-                      icon: GlassArt.learnLanguages,
+                      icon: Icons.translate_rounded,
+                      tone: const Color(0xFF2BB4D3),
                       title: 'Learn languages',
                       subtitle: List.filled(8, 'many words').join(' '),
                       onTap: () {},
@@ -120,6 +122,23 @@ void main() {
       find.text('Educational flashcards and more'),
     );
     expect(title.size.height, lessThan(36), reason: 'one line');
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('glyph tile shows an icon or label; bright colours only', (tester) async {
+    await tester.pumpWidget(
+      _host(
+        const Row(
+          children: [
+            GlassGlyphTile(tone: Color(0xFF2BB4D3), glyph: Text('HSK2')),
+            GlassGlyphTile(tone: Color(0xFF14B8A6), soft: true, glyph: Icon(Icons.more_horiz)),
+          ],
+        ),
+        TextDirection.rtl,
+      ),
+    );
+    expect(find.text('HSK2'), findsOneWidget);
+    expect(find.byIcon(Icons.more_horiz), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 }

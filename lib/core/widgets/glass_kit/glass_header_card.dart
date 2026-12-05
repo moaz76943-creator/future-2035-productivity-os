@@ -1,9 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/deep_focus_visuals.dart';
-import 'glass_art.dart';
+import 'glass_glyph_tile.dart';
 
-/// Header of a glass page: the screen's picture at the reading start, then the
+/// Header of a glass page: the screen's glass icon tile at the reading start, then the
 /// title (always one line: it scales down to fit) with a short line under it,
 /// then round glass actions. Start/end follow the reading direction.
 class GlassHeaderCard extends StatelessWidget {
@@ -13,7 +13,8 @@ class GlassHeaderCard extends StatelessWidget {
     this.subtitle,
     this.actions = const [],
     this.leading,
-    this.art = GlassArt.headerFlashcards,
+    this.icon = Icons.style_rounded,
+    this.tone = const Color(0xFF2BB4D3),
   });
 
   final String title;
@@ -24,7 +25,10 @@ class GlassHeaderCard extends StatelessWidget {
 
   /// Optional first widget (a back button).
   final Widget? leading;
-  final GlassArt art;
+
+  /// The glass tile at the reading start.
+  final IconData icon;
+  final Color tone;
 
   @override
   Widget build(BuildContext context) {
@@ -46,11 +50,11 @@ class GlassHeaderCard extends StatelessWidget {
         ],
       ),
       child: Padding(
-        padding: const EdgeInsetsDirectional.fromSTEB(12, 6, 6, 6),
+        padding: const EdgeInsetsDirectional.fromSTEB(14, 10, 8, 10),
         child: Row(
           children: [
             ?leading,
-            GlassArtImage(art, height: 68),
+            GlassGlyphTile(tone: tone, size: 52, glyph: Icon(icon)),
             const SizedBox(width: 10),
             Expanded(
               child: Column(
@@ -67,7 +71,7 @@ class GlassHeaderCard extends StatelessWidget {
                         maxLines: 1,
                         style: text.titleLarge?.copyWith(
                           color: DeepFocusVisuals.inkDeep,
-                          fontWeight: FontWeight.w800,
+                          fontWeight: FontWeight.w700,
                         ),
                       ),
                     ),

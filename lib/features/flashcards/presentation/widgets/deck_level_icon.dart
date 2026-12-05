@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../../../core/widgets/glass_kit/glass_art.dart';
+import '../../../../core/widgets/glass_kit/glass_glyph_tile.dart';
 import '../../domain/card_levels.dart';
 
 /// The proficiency level a deck stands for ('A1', 'N5', 'HSK2' ...), or null.
@@ -24,27 +24,16 @@ int levelStep(String level) {
   return level.startsWith('N') ? (5 - n).clamp(0, 4) : (n - 1).clamp(0, 5);
 }
 
-/// The 3D picture of a CEFR level (A1 to C2), or null for the other scales.
-GlassArt? levelArt(String level) => switch (level) {
-  'A1' => GlassArt.levelA1,
-  'A2' => GlassArt.levelA2,
-  'B1' => GlassArt.levelB1,
-  'B2' => GlassArt.levelB2,
-  'C1' => GlassArt.levelC1,
-  'C2' => GlassArt.levelC2,
-  _ => null,
-};
-
-/// The icon of a level: its own 3D picture for A1 to C2; the other scales
-/// (JLPT, HSK, TOPIK) get a glass tile with the label in white on a soft
-/// colour that grows warmer with the step, drawn in code so they need no
-/// picture.
+/// The icon of a level: a glass tile with the label (A1, N5, HSK2 ...) in a
+/// soft colour that grows warmer with the step (mint, aqua, blue, lavender,
+/// rose, gold), the same for every language and scale.
 class DeckLevelIcon extends StatelessWidget {
-  const DeckLevelIcon({super.key, required this.level, this.size = 50});
+  const DeckLevelIcon({super.key, required this.level, this.size = 52});
 
   final String level;
   final double size;
 
+  /// The step colours, calm enough to sit on white glass.
   static const tones = [
     Color(0xFF34C6A0),
     Color(0xFF2BB4D3),
@@ -59,86 +48,45 @@ class DeckLevelIcon extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final art = levelArt(level);
-    if (art != null) {
-      return Semantics(
-        label: level,
-        excludeSemantics: true,
-        child: GlassArtImage(art, width: size * 1.1, height: size),
-      );
-    }
-    final tone = toneOf(level);
-    final light = Color.lerp(tone, Colors.white, 0.45)!;
     return Semantics(
       label: level,
       excludeSemantics: true,
-      child: SizedBox.square(
-        dimension: size,
-        child: DecoratedBox(
-          decoration: BoxDecoration(
-            gradient: LinearGradient(
-              begin: Alignment.topCenter,
-              end: Alignment.bottomCenter,
-              colors: [light, tone],
-            ),
-            borderRadius: BorderRadius.circular(size * 0.32),
-            border: Border.all(color: Colors.white.withValues(alpha: 0.85), width: 1.4),
-            boxShadow: [
-              BoxShadow(
-                color: tone.withValues(alpha: 0.3),
-                blurRadius: 10,
-                offset: const Offset(0, 4),
-              ),
-            ],
-          ),
-          child: Stack(
-            children: [
-              // Glass sheen over the upper half.
-              Positioned(
-                left: size * 0.1,
-                right: size * 0.1,
-                top: size * 0.06,
-                height: size * 0.36,
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    gradient: LinearGradient(
-                      begin: Alignment.topCenter,
-                      end: Alignment.bottomCenter,
-                      colors: [
-                        Colors.white.withValues(alpha: 0.55),
-                        Colors.white.withValues(alpha: 0),
-                      ],
-                    ),
-                    borderRadius: BorderRadius.circular(size * 0.24),
-                  ),
-                ),
-              ),
-              Padding(
-                padding: EdgeInsets.all(size * 0.12),
-                child: Center(
-                  child: FittedBox(
-                    child: Text(
-                      level,
-                      maxLines: 1,
-                      style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                        color: Colors.white,
-                        fontWeight: FontWeight.w900,
-                        shadows: [
-                          Shadow(
-                            color: tone.withValues(alpha: 0.7),
-                            blurRadius: 3,
-                            offset: const Offset(0, 1),
-                          ),
-                        ],
-                      ),
-                    ),
-                  ),
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
+      child: GlassGlyphTile(tone: toneOf(level), size: size, glyph: Text(level)),
+    );
+  }
+}
+
+/// The icon of a deck that is not a level: the language code (EN, FR, ZH) on a
+/// tile whose colour comes from the code, or a cards symbol when the deck has
+/// no language. Same glass tile as [DeckLevelIcon].
+class DeckKindIcon extends StatelessWidget {
+  const DeckKindIcon({super.key, required this.languageTag, this.size = 52});
+
+  /// BCP-47 tag of the deck's front language; empty for a deck without one.
+  final String languageTag;
+  final double size;
+
+  /// Upper-case primary subtag ('zh-Hans' -> 'ZH'), or '' without a language.
+  static String codeOf(String tag) {
+    final primary = tag.split(RegExp(r'[-_]')).first.trim();
+    return primary.length > 3 ? primary.substring(0, 3).toUpperCase() : primary.toUpperCase();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final code = codeOf(languageTag);
+    if (code.isEmpty) {
+      return GlassGlyphTile(
+        tone: DeckLevelIcon.tones[3],
+        size: size,
+        glyph: const Icon(Icons.style_rounded),
+      );
+    }
+    final tone = DeckLevelIcon.tones[code.codeUnits.fold<int>(0, (h, c) => h * 31 + c) % 4];
+    return Semantics(
+      label: code,
+      excludeSemantics: true,
+      child: GlassGlyphTile(tone: tone, size: size, glyph: Text(code)),
     );
   }
 }

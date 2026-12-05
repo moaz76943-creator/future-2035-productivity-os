@@ -1,13 +1,14 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/deep_focus_visuals.dart';
-import 'glass_art.dart';
+import 'glass_glyph_tile.dart';
+import 'glass_tint_card.dart';
 import 'glass_pill_button.dart';
 import 'glass_progress_ring.dart';
 
-/// Daily-challenge card in one compact row: the lightning art at the reading
-/// start, the title (with a small calendar beside it) and hint in the middle,
-/// the glowing start button at the end. Start/end follow the reading
+/// Daily-challenge card in one compact row: the glass lightning tile at the reading
+/// start, the title and hint in the middle,
+/// the glass start button at the end. Start/end follow the reading
 /// direction, so RTL mirrors the order by itself. The card grows with long
 /// text or a large system font.
 class DailyChallengeBanner extends StatelessWidget {
@@ -65,31 +66,25 @@ class DailyChallengeBanner extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(12, 8, 12, 8),
             child: Row(
               children: [
-                const GlassArtImage(GlassArt.dailyLightning, height: 48),
+                const GlassGlyphTile(
+                  tone: GlassTintCard.blue,
+                  size: 48,
+                  glyph: Icon(Icons.bolt_rounded),
+                ),
                 const SizedBox(width: 10),
                 Expanded(
                   child: Column(
                     mainAxisSize: MainAxisSize.min,
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Row(
-                        children: [
-                          Flexible(
-                            child: Text(
-                              title,
-                              maxLines: 2,
-                              overflow: TextOverflow.ellipsis,
-                              style: text.titleMedium?.copyWith(
-                                color: DeepFocusVisuals.inkDeep,
-                                fontWeight: FontWeight.w800,
-                              ),
-                            ),
-                          ),
-                          if (ring == null) ...[
-                            const SizedBox(width: 6),
-                            const GlassArtImage(GlassArt.dailyCalendar, height: 20),
-                          ],
-                        ],
+                      Text(
+                        title,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: text.titleMedium?.copyWith(
+                          color: DeepFocusVisuals.inkDeep,
+                          fontWeight: FontWeight.w700,
+                        ),
                       ),
                       Text(
                         subtitle,
@@ -118,7 +113,7 @@ class DailyChallengeBanner extends StatelessWidget {
                 ],
                 if (action != null) ...[
                   const SizedBox(width: 8),
-                  GlassPillButton(label: action, height: 38, onPressed: onTap),
+                  GlassPillButton(label: action, height: 36, onPressed: onTap),
                 ],
               ],
             ),

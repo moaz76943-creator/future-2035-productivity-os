@@ -8,6 +8,8 @@ export 'daily_challenge_banner.dart';
 export 'deck_cover_card.dart';
 export 'glass_art.dart';
 export 'glass_frame_card.dart';
+export 'glass_glyph_tile.dart';
+export 'glass_tint_card.dart';
 export 'glass_header_card.dart';
 export 'glass_pill_button.dart';
 export 'glass_progress_ring.dart';

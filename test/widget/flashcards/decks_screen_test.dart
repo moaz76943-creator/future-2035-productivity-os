@@ -3,7 +3,6 @@ import 'package:future_os/core/widgets/glass_kit/glass_kit.dart';
 import 'package:future_os/features/flashcards/data/flashcards_repository.dart';
 import 'package:future_os/features/flashcards/domain/srs_scheduler.dart';
 import 'package:future_os/features/flashcards/presentation/decks_screen.dart';
-import 'package:future_os/features/flashcards/presentation/widgets/deck_cover.dart';
 import 'package:future_os/features/flashcards/presentation/widgets/deck_level_icon.dart';
 import 'package:future_os/l10n/gen/app_localizations.dart';
 import 'package:material_ui/material_ui.dart';
@@ -75,7 +74,7 @@ void main() {
   });
 
   for (final tag in ['en', 'ar']) {
-    testWidgets('glass screen: header line, one cover per deck, language bar ($tag)', (
+    testWidgets('glass screen: header line, one icon per deck, language bar ($tag)', (
       tester,
     ) async {
       final env = TestEnv();
@@ -94,10 +93,7 @@ void main() {
       expect(find.byKey(const Key('newDeckFab')), findsOneWidget);
       expect(find.byKey(const Key('dailyRoundCard')), findsOneWidget);
       expect(find.byType(GlassTitleBar), findsOneWidget);
-      final covers = find.byWidgetPredicate(
-        (w) => w is GlassArtImage && DeckCover.values.any((c) => c.art == w.art),
-      );
-      expect(covers, findsNWidgets(2), reason: 'no deck is without a cover');
+      expect(find.byType(DeckKindIcon), findsNWidgets(2), reason: 'no deck is without an icon');
       expect(find.byType(GlassProgressRing), findsNWidgets(2));
       expect(tester.takeException(), isNull);
       await env.dispose();
@@ -130,13 +126,9 @@ void main() {
       final more = tester.getRect(find.byKey(Key('deckMore_$id')));
       expect(play.center.dy, closeTo(more.center.dy, 1));
       expect(play.size, more.size);
-      // Ring and cover never overlap.
+      // Ring and icon never overlap.
       final ring = tester.getRect(find.byType(GlassProgressRing));
-      final cover = tester.getRect(
-        find.byWidgetPredicate(
-          (w) => w is GlassArtImage && DeckCover.values.any((c) => c.art == w.art),
-        ),
-      );
+      final cover = tester.getRect(find.byType(DeckKindIcon));
       expect(ring.overlaps(cover), isFalse);
       // Quick tiles: same height, so the whole hint shows in both.
       expect(
@@ -177,7 +169,7 @@ void main() {
     });
   }
 
-  testWidgets('each level deck wears its own level icon, others a cover', (tester) async {
+  testWidgets('each level deck wears its own level icon, others a kind icon', (tester) async {
     final env = TestEnv();
     final repo = FlashcardsRepository(env.db, env.clock);
     await tester.runAsync(() async {
@@ -191,17 +183,14 @@ void main() {
       expect(find.byWidgetPredicate((w) => w is DeckLevelIcon && w.level == level), findsOneWidget);
     }
     expect(find.byType(DeckLevelIcon), findsNWidgets(3));
-    final arts = {
-      for (final w in tester.widgetList<GlassArtImage>(
-        find.descendant(of: find.byType(DeckLevelIcon), matching: find.byType(GlassArtImage)),
+    final tones = {
+      for (final w in tester.widgetList<GlassGlyphTile>(
+        find.descendant(of: find.byType(DeckLevelIcon), matching: find.byType(GlassGlyphTile)),
       ))
-        w.art,
+        w.tone,
     };
-    expect(arts, hasLength(3), reason: 'A1, A2 and B1 each have their own picture');
-    final covers = find.byWidgetPredicate(
-      (w) => w is GlassArtImage && DeckCover.values.any((c) => c.art == w.art),
-    );
-    expect(covers, findsOneWidget, reason: 'only the deck without a level wears a cover');
+    expect(tones, hasLength(3), reason: 'A1, A2 and B1 each have their own colour');
+    expect(find.byType(DeckKindIcon), findsOneWidget, reason: 'the deck without a level');
     expect(tester.takeException(), isNull);
     await env.dispose();
   });

@@ -18,7 +18,8 @@ class _EmptyDecks extends StatelessWidget {
         ),
         GlassQuickCard(
           key: const Key('wordPacksEmpty'),
-          icon: GlassArt.learnLanguages,
+          icon: Icons.translate_rounded,
+          tone: const Color(0xFF2BB4D3),
           title: l10n.wordPacksTitle,
           subtitle: l10n.wordPacksHint,
           onTap: () => showWordPacks(context),
@@ -26,7 +27,8 @@ class _EmptyDecks extends StatelessWidget {
         const SizedBox(height: Space.sm),
         GlassQuickCard(
           key: const Key('starterDecksEmpty'),
-          icon: GlassArt.readyDecks,
+          icon: Icons.auto_awesome_motion_rounded,
+          tone: const Color(0xFF8A70EE),
           title: l10n.starterBrowse,
           subtitle: l10n.starterBrowseHint,
           onTap: () => showStarterDecks(context),
@@ -102,7 +104,7 @@ class _DailyRoundCard extends StatelessWidget {
   }
 }
 
-/// One language: its compact title pill with the gold rule, then its decks
+/// One language: its compact title pill, then its decks
 /// (one column, or two side by side on wide screens).
 class _LanguageSection extends StatelessWidget {
   const _LanguageSection({required this.code, required this.decks});
@@ -127,7 +129,7 @@ class _LanguageSection extends StatelessWidget {
                 fmt.number(decks.length),
                 style: context.text.labelLarge?.copyWith(
                   color: DeepFocusVisuals.inkDeep,
-                  fontWeight: FontWeight.w800,
+                  fontWeight: FontWeight.w700,
                 ),
               ),
             ),
@@ -189,7 +191,8 @@ class _QuickTiles extends StatelessWidget {
             Expanded(
               child: GlassQuickTile(
                 key: const Key('starterDecksCard'),
-                icon: GlassArt.readyDecks,
+                icon: Icons.auto_awesome_motion_rounded,
+                tone: const Color(0xFF8A70EE),
                 title: l10n.starterBrowse,
                 subtitle: l10n.starterBrowseHint,
                 onTap: () => showStarterDecks(context),
@@ -199,7 +202,8 @@ class _QuickTiles extends StatelessWidget {
             Expanded(
               child: GlassQuickTile(
                 key: const Key('wordPacksCard'),
-                icon: GlassArt.learnLanguages,
+                icon: Icons.translate_rounded,
+                tone: const Color(0xFF2BB4D3),
                 title: l10n.wordPacksTitle,
                 subtitle: l10n.wordPacksHint,
                 onTap: () => showWordPacks(context),

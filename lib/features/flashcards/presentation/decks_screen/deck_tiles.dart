@@ -26,17 +26,20 @@ class _DeckTile extends ConsumerWidget {
           const SizedBox(width: Space.xs),
           _DeckPicture(deck: deck),
           // Both buttons always exist, so an empty deck keeps the same row.
-          GlassIconButton(
+          GlassTileButton(
             key: Key('studyDeck_${deck.id}'),
-            art: GlassArt.playGlow,
-            size: 38,
+            icon: Icons.play_arrow_rounded,
+            tone: DeepFocusVisuals.tealBright,
+            size: 40,
             semanticLabel: l10n.flashStudyNow,
             onPressed: playable ? () => context.push(Routes.review(deck.id)) : null,
           ),
-          GlassIconButton(
+          GlassTileButton(
             key: Key('deckMore_${deck.id}'),
-            art: GlassArt.optionsButton,
-            size: 34,
+            icon: Icons.more_horiz_rounded,
+            tone: DeepFocusVisuals.aqua,
+            size: 36,
+            soft: true,
             semanticLabel: l10n.flashDeckActions,
             onPressed: () => showDeckActions(context, ref, deck),
           ),
@@ -46,9 +49,9 @@ class _DeckTile extends ConsumerWidget {
   }
 }
 
-/// The deck's picture: its level icon (A1, B2, N4 ...) when the deck is a
-/// level of a language, the language book for a language deck without a
-/// level, and a generic cover (picked from the id) for any other deck.
+/// The deck's icon: its level (A1, B2, N4 ...) when the deck is a level of a
+/// language, otherwise its language code or a cards symbol. All of them are
+/// the same glass tile, so a list of decks reads calm and even.
 class _DeckPicture extends StatelessWidget {
   const _DeckPicture({required this.deck});
 
@@ -57,16 +60,12 @@ class _DeckPicture extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final level = deckLevelOf(category: deck.category, name: deck.name);
-    final hasLanguage = deck.frontLang.isNotEmpty || deck.backLang.isNotEmpty;
     return SizedBox(
-      width: 66,
+      width: 56,
       child: Center(
         child: level != null
-            ? DeckLevelIcon(level: level, size: 60)
-            : GlassArtImage(
-                hasLanguage ? GlassArt.languagesBook : DeckCover.defaultFor(deck.id).art,
-                width: 64,
-              ),
+            ? DeckLevelIcon(level: level)
+            : DeckKindIcon(languageTag: deck.frontLang),
       ),
     );
   }
@@ -99,7 +98,7 @@ class _DeckRing extends StatelessWidget {
               fmt.number(total),
               style: context.text.labelSmall?.copyWith(
                 color: DeepFocusVisuals.inkDeep,
-                fontWeight: FontWeight.w800,
+                fontWeight: FontWeight.w700,
               ),
             ),
           ),
@@ -128,7 +127,7 @@ class _DeckInfo extends StatelessWidget {
           deck.name,
           style: context.text.titleMedium?.copyWith(
             color: DeepFocusVisuals.textDark,
-            fontWeight: FontWeight.w800,
+            fontWeight: FontWeight.w700,
           ),
           maxLines: 2,
           overflow: TextOverflow.ellipsis,

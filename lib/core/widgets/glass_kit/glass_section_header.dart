@@ -5,7 +5,7 @@ import 'glass_surface.dart';
 
 /// Section title as a compact pill: snowy glass with the lightest aqua touch,
 /// only as wide as its text. [trailing] sits after the title (e.g. a count).
-/// [GlassTitleBar] adds the gold rule beside it.
+/// [GlassTitleBar] aligns it at the reading start.
 class GlassSectionHeader extends StatelessWidget {
   const GlassSectionHeader({super.key, required this.title, this.trailing});
 
@@ -29,7 +29,7 @@ class GlassSectionHeader extends StatelessWidget {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: Theme.of(context).textTheme.titleSmall
-                    ?.copyWith(color: DeepFocusVisuals.inkDeep, fontWeight: FontWeight.w800),
+                    ?.copyWith(color: DeepFocusVisuals.inkDeep, fontWeight: FontWeight.w700),
               ),
             ),
             if (trailing != null) ...[const SizedBox(width: 10), trailing!],

@@ -46,7 +46,7 @@ void main() {
 
   for (final dir in TextDirection.values) {
     group('render $dir', () {
-      testWidgets('pill button keeps the art ratio and taps', (tester) async {
+      testWidgets('pill button is a wide 44dp target and taps', (tester) async {
         var taps = 0;
         await tester.pumpWidget(
           _host(
@@ -57,7 +57,8 @@ void main() {
           ),
         );
         final size = tester.getSize(find.byType(GlassPillButton));
-        expect(size.width / size.height, closeTo(GlassArt.startPill.aspectRatio, 0.01));
+        expect(size.height, greaterThanOrEqualTo(44), reason: 'a 44dp touch target');
+        expect(size.width, greaterThan(size.height));
         await tester.tap(find.text('Start'));
         expect(taps, 1);
         expect(tester.takeException(), isNull);
@@ -113,20 +114,17 @@ void main() {
         handle.dispose();
       });
 
-      testWidgets('title bar (compact pill + gold rule) and art divider render', (tester) async {
+      testWidgets('title bar (compact pill) renders', (tester) async {
         await tester.pumpWidget(
           _host(
             const Column(
-              children: [
-                GlassTitleBar(title: 'Languages', trailing: Text('3')),
-                GlassArtDivider(),
-              ],
+              children: [GlassTitleBar(title: 'Languages', trailing: Text('3'))],
             ),
             dir,
           ),
         );
         expect(find.text('Languages'), findsOneWidget);
-        // A compact pill at the reading start; the gold rule fills the rest.
+        // A compact pill at the reading start, nothing beside it.
         final bar = tester.getRect(find.byType(GlassTitleBar));
         final pill = tester.getRect(find.byType(GlassSectionHeader));
         expect(pill.width, lessThan(bar.width * 0.7));
@@ -134,9 +132,6 @@ void main() {
           dir == TextDirection.ltr ? pill.left : pill.right,
           dir == TextDirection.ltr ? bar.left : bar.right,
         );
-        final rule = tester.getRect(find.byType(GlassArtRule));
-        expect(dir == TextDirection.ltr ? rule.left > pill.right : rule.right < pill.left, isTrue);
-        expect(rule.width, greaterThan(bar.width * 0.3));
         // The title starts at the reading start, the count sits at the end.
         final title = tester.getCenter(find.text('Languages')).dx;
         final count = tester.getCenter(find.text('3')).dx;
@@ -152,7 +147,8 @@ void main() {
             SizedBox(
               width: 300,
               child: GlassQuickCard(
-                icon: GlassArt.learnLanguages,
+                icon: Icons.translate_rounded,
+                tone: const Color(0xFF2BB4D3),
                 title: 'Learn languages',
                 subtitle: hint,
                 onTap: () => taps++,
@@ -174,8 +170,9 @@ void main() {
         await tester.pumpWidget(
           _host(
             Center(
-              child: GlassIconButton(
-                art: GlassArt.optionsButton,
+              child: GlassTileButton(
+                icon: Icons.more_horiz_rounded,
+                tone: const Color(0xFF82DCE0),
                 size: 32,
                 semanticLabel: 'Options',
                 onPressed: () => taps++,
@@ -184,10 +181,10 @@ void main() {
             dir,
           ),
         );
-        final size = tester.getSize(find.byType(GlassIconButton));
+        final size = tester.getSize(find.byType(GlassTileButton));
         expect(size.width, greaterThanOrEqualTo(48));
         expect(size.height, greaterThanOrEqualTo(48));
-        await tester.tap(find.byType(GlassIconButton));
+        await tester.tap(find.byType(GlassTileButton));
         expect(taps, 1);
       });
 
@@ -217,9 +214,7 @@ void main() {
           dir,
         ),
       );
-      final lightning = find.byWidgetPredicate(
-        (w) => w is GlassArtImage && w.art == GlassArt.dailyLightning,
-      );
+      final lightning = find.byType(GlassGlyphTile);
       return (tester.getCenter(lightning).dx, tester.getCenter(find.text('Daily')).dx);
     }
 
@@ -268,7 +263,8 @@ void main() {
               ),
               GlassWideFrameCard(onTap: () => tile++, child: const Text('Words')),
               GlassQuickTile(
-                icon: GlassArt.readyDecks,
+                icon: Icons.auto_awesome_motion_rounded,
+                tone: const Color(0xFF8A70EE),
                 title: 'Ready decks',
                 subtitle: 'Add a set',
                 onTap: () {},

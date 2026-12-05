@@ -42,16 +42,23 @@ full_prompt = (
     "<<<END>>>\n"
 )
 
+# The agent constitution rides along as the system prompt of every provider.
+_agents = pathlib.Path(__file__).resolve().parent.parent / "AGENTS.md"
+system_prompt = _agents.read_text(encoding="utf-8") if _agents.exists() else ""
+
 provider = os.environ.get("API_PROVIDER", "gemini").lower()
 model = os.environ.get("ACTIVE_MODEL", "gemini-2.5-flash")
 
 def call_openai_compat(url, api_key, model_name, text):
+    messages = [{"role": "user", "content": text}]
+    if system_prompt:
+        messages.insert(0, {"role": "system", "content": system_prompt})
     headers = {"Content-Type": "application/json"}
     if api_key:
         headers["Authorization"] = f"Bearer {api_key}"
     payload = json.dumps({
         "model": model_name,
-        "messages": [{"role": "user", "content": text}],
+        "messages": messages,
         "temperature": 0.1,
     }).encode("utf-8")
     req = urllib.request.Request(url, data=payload, headers=headers, method="POST")
@@ -67,7 +74,10 @@ def call_gemini_rest(model_name, text):
     last_err = None
     for idx, k in enumerate(keys, 1):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={k}"
-        payload = json.dumps({"contents": [{"parts": [{"text": text}]}]}).encode("utf-8")
+        body = {"contents": [{"parts": [{"text": text}]}]}
+        if system_prompt:
+            body["systemInstruction"] = {"parts": [{"text": system_prompt}]}
+        payload = json.dumps(body).encode("utf-8")
         req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
         try:
             with urllib.request.urlopen(req, timeout=120) as resp:

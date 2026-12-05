@@ -33,28 +33,8 @@ abstract final class DeepFocusAssets {
   static const String deckDailyWords = 'assets/images/decks/deck_daily_english_words.webp';
   static const String deckChemistry = 'assets/images/decks/deck_chemistry.webp';
   static const String deckWorldCapitals = 'assets/images/decks/deck_world_capitals.webp';
-  // A language deck without a level, then one picture per CEFR level.
-  static const String languagesBook = 'assets/images/decks/languages_book.webp';
-  static const String levelA1 = 'assets/images/decks/level_a1.webp';
-  static const String levelA2 = 'assets/images/decks/level_a2.webp';
-  static const String levelB1 = 'assets/images/decks/level_b1.webp';
-  static const String levelB2 = 'assets/images/decks/level_b2.webp';
-  static const String levelC1 = 'assets/images/decks/level_c1.webp';
-  static const String levelC2 = 'assets/images/decks/level_c2.webp';
 
-  // Header icon, daily round and glass controls.
-  static const String headerFlashcards = 'assets/images/glass/header_flashcards_icon.webp';
-  static const String dailyLightning = 'assets/images/glass/daily_challenge_lightning.webp';
-  static const String dailyCalendar = 'assets/images/glass/daily_calendar_icon.webp';
-  static const String startNowButton = 'assets/images/glass/start_now_button.webp';
-  static const String newGroupButton = 'assets/images/glass/new_group_button.webp';
-  static const String readyDecksIcon = 'assets/images/glass/ready_decks_icon.webp';
-  static const String learnLanguagesIcon = 'assets/images/glass/learn_languages_icon.webp';
-  static const String playButtonGlow = 'assets/images/glass/play_button_glow.webp';
-  static const String optionsButtonGlass = 'assets/images/glass/options_button_glass.webp';
-
-  // Language-section gold rule (text is always code).
-  static const String goldDivider = 'assets/images/glass/gold_divider.webp';
+  // Header icon, daily round and glass buttons.
 
   // Static ring art (arc baked at about half): decoration only. Real progress
   // is `GlassProgressRing`, drawn in code.
@@ -111,11 +91,11 @@ abstract final class DeepFocusVisuals {
   static const Color lavender = Color(0xFFE9E3FF);
   static const Color mint = Color(0xFFBFEEDC);
   static const Color gold = Color(0xFFE9C36D);
-  static const Color inkDeep = Color(0xFF173A43);
+  static const Color inkDeep = Color(0xFF1F4250);
   static const double glassFillOpacity = 0.78;
   static const double glassBorderOpacity = 0.92;
   static const double glassBorderWidth = 1.2;
-  static const Color textDark = Color(0xFF132A33);
+  static const Color textDark = Color(0xFF1E3B46);
   static const Color textMuted = Color(0xFF5A737E);
 
   static const double cardRadius = 22.0;
@@ -135,13 +115,7 @@ abstract final class DeepFocusVisuals {
         color: Colors.white.withValues(alpha: glassBorderOpacity),
         width: glassBorderWidth,
       ),
-      boxShadow: const [
-        BoxShadow(
-          color: Color(0x140D7A7E),
-          blurRadius: 18,
-          offset: Offset(0, 8),
-        ),
-      ],
+      boxShadow: const [BoxShadow(color: Color(0x140D7A7E), blurRadius: 18, offset: Offset(0, 8))],
     );
   }
 

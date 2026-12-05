@@ -37,6 +37,9 @@ class GlassSceneBackdrop extends StatelessWidget {
 /// width; the header keeps [gutter] at its sides and is centred within
 /// [maxContentWidth] (gutters included) on wide screens.
 class GlassSceneTop extends StatelessWidget {
+  /// Free sky above the header card, under the status bar.
+  static const double _sky = 40;
+
   const GlassSceneTop({
     super.key,
     required this.child,
@@ -54,8 +57,9 @@ class GlassSceneTop extends StatelessWidget {
     return LayoutBuilder(
       builder: (context, box) {
         final w = box.maxWidth;
-        // A slimmer strip of the lake than the whole picture: the header sits high.
-        final banner = w / GlassArt.lakeBanner.aspectRatio * 0.72;
+        // The lake and mountains stay visible above the header: it starts
+        // [_sky] below the status bar instead of covering the scenery.
+        final banner = w / GlassArt.lakeBanner.aspectRatio * 0.95;
         return Stack(
           children: [
             PositionedDirectional(
@@ -93,9 +97,9 @@ class GlassSceneTop extends StatelessWidget {
               ),
             ),
             ConstrainedBox(
-              constraints: BoxConstraints(minHeight: banner + top),
+              constraints: BoxConstraints(minHeight: banner + top + _sky / 2),
               child: Padding(
-                padding: EdgeInsets.fromLTRB(gutter, top + 4, gutter, 6),
+                padding: EdgeInsets.fromLTRB(gutter, top + _sky, gutter, 10),
                 child: Align(
                   alignment: AlignmentDirectional.topCenter,
                   child: ConstrainedBox(

@@ -67,8 +67,9 @@ class _QuickActions extends ConsumerWidget {
   }
 }
 
-/// 720x468 art that already carries its own frame and glow, so it is drawn
-/// without a second card border. The label sits below it, centred.
+/// 720x468 art that already carries its own frame and glow. The label sits
+/// in white on a soft teal band under the picture (never dark),
+/// one line, like the Focus card below.
 class _ActionArt extends StatelessWidget {
   const _ActionArt({super.key, required this.asset, required this.label, required this.onTap});
 
@@ -79,44 +80,72 @@ class _ActionArt extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final lux = context.lux;
-    final style = (context.text.titleSmall ?? const TextStyle()).copyWith(
-      height: 1.2,
-      color: lux.ink,
-    );
-    return InkWell(
-      borderRadius: BorderRadius.circular(Radii.lg),
-      onTap: onTap,
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          AspectRatio(
-            aspectRatio: 720 / 468,
-            child: Image.asset(
-              asset,
-              filterQuality: FilterQuality.high,
-              isAntiAlias: true,
-              fit: BoxFit.contain,
-              excludeFromSemantics: true,
-              errorBuilder: (_, _, _) => ColoredBox(color: lux.surface),
-            ),
-          ),
-          Padding(
-            padding: const EdgeInsets.symmetric(vertical: Space.xs),
-            // Always two lines tall, so every card has the same height whatever the language.
-            child: SizedBox(
-              height: MediaQuery.textScalerOf(context).scale(style.fontSize ?? 14) * 1.2 * 2,
-              child: Center(
-                child: Text(
-                  label,
-                  textAlign: TextAlign.center,
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
-                  style: style,
+    final radius = BorderRadius.circular(Radii.xl);
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        borderRadius: radius,
+        boxShadow: const [
+          BoxShadow(color: Color(0x2414B8A6), blurRadius: 16, offset: Offset(0, 6)),
+        ],
+      ),
+      child: ClipRRect(
+        borderRadius: radius,
+        child: Stack(
+          children: [
+            Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                AspectRatio(
+                  aspectRatio: 720 / 468,
+                  child: Image.asset(
+                    asset,
+                    filterQuality: FilterQuality.high,
+                    isAntiAlias: true,
+                    fit: BoxFit.cover,
+                    excludeFromSemantics: true,
+                    errorBuilder: (_, _, _) => ColoredBox(color: lux.surface),
+                  ),
                 ),
+                // The label band under the picture: soft teal glass, white text.
+                DecoratedBox(
+                  decoration: const BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      colors: [Color(0xFF3CBDB6), Color(0xFF1FA6A0)],
+                    ),
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: Space.sm, vertical: 9),
+                    child: SizedBox(
+                      width: double.infinity,
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Text(
+                          label,
+                          maxLines: 1,
+                          style: context.text.titleSmall?.copyWith(
+                            color: Colors.white,
+                            fontWeight: FontWeight.w700,
+                            shadows: const [
+                              Shadow(color: Color(0x33000000), blurRadius: 2, offset: Offset(0, 1)),
+                            ],
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ],
+            ),
+            Positioned.fill(
+              child: Material(
+                type: MaterialType.transparency,
+                child: InkWell(onTap: onTap),
               ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }

@@ -51,32 +51,18 @@ class _ReviewSection extends ConsumerWidget {
     if (due == null) return const SizedBox.shrink();
     return _Section(
       title: l10n.dashReview,
-      child: LuminousGlassCard(
-        onTap: () => context.go(Routes.flashcards),
-        child: Row(
-          children: [
-            const ExcludeSemantics(
-              child: DeepFocusAssetIcon(
-                assetPath: DeepFocusAssets.spaceFlashcards,
-                size: 52,
-                fallbackIcon: Icons.style_outlined,
-              ),
-            ),
-            const SizedBox(width: Space.md),
-            // Never a discouraging "nothing due": invite to open the cards instead.
-            Expanded(
-              child: Text(
-                due > 0 ? l10n.dashCardsDue(due) : l10n.dashOpenDecks,
-                style: context.text.titleSmall,
-              ),
-            ),
-            if (due > 0)
-              FilledButton.tonal(
+      child: GlassTintCard(
+        tone: GlassTintCard.blue,
+        icon: Icons.style_rounded,
+        // Never a discouraging "nothing due": invite to open the cards instead.
+        title: due > 0 ? l10n.dashCardsDue(due) : l10n.dashOpenDecks,
+        trailing: due > 0
+            ? FilledButton.tonal(
                 onPressed: () => context.go(Routes.flashcards),
                 child: Text(l10n.dashReviewNow),
-              ),
-          ],
-        ),
+              )
+            : null,
+        onTap: () => context.go(Routes.flashcards),
       ),
     );
   }
@@ -186,17 +172,12 @@ class _InsightSection extends ConsumerWidget {
     };
     return _Section(
       title: l10n.dashInsight,
-      child: LuminousGlassCard(
-        accent: Palette.champagne,
+      child: GlassTintCard(
+        tone: GlassTintCard.green,
+        icon: icon,
+        title: text,
         // Shell branches are switched with go(); other screens are pushed.
         onTap: () => openRoute(context, route),
-        child: Row(
-          children: [
-            Icon(icon, color: Palette.champagne),
-            const SizedBox(width: Space.md),
-            Expanded(child: Text(text, style: context.text.bodyMedium)),
-          ],
-        ),
       ),
     );
   }

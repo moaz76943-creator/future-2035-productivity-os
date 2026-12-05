@@ -229,13 +229,13 @@ class _HomeBanner extends StatelessWidget {
                                   overflow: TextOverflow.ellipsis,
                                   style: context.text.titleMedium?.copyWith(
                                     color: DeepFocusVisuals.textDark,
-                                    fontWeight: FontWeight.w800,
+                                    fontWeight: FontWeight.w700,
                                   ),
                                 ),
                                 const SizedBox(height: 2),
                                 Text(
                                   subtitle,
-                                  maxLines: 2,
+                                  maxLines: 3,
                                   overflow: TextOverflow.ellipsis,
                                   style: context.text.bodySmall?.copyWith(
                                     color: DeepFocusVisuals.textDark.withValues(alpha: 0.82),

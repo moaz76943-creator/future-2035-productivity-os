@@ -13,7 +13,7 @@ import '../../../core/design_system/components/states.dart';
 import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/theme/deep_focus_visuals.dart';
-import '../../../core/widgets/deep_focus_glass.dart';
+import '../../../core/widgets/glass_kit/glass_kit.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../core/time/clock.dart';
 import '../../../core/time/hijri.dart';

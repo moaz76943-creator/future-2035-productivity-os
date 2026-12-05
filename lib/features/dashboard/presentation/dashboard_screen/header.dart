@@ -86,51 +86,48 @@ class _FocusSection extends ConsumerWidget {
     final fmt = context.fmt;
     return Padding(
       padding: const EdgeInsets.fromLTRB(Space.page, Space.lg, Space.page, 0),
-      child: LuminousGlassCard(
-        accentColor: ModuleHue.focus.a,
-        radius: Radii.xl,
-        onTap: () => context.go(Routes.focus),
-        child: Row(
-          children: [
-            GlowRing(
-              value: ratio,
-              hue: ModuleHue.focus,
-              size: 84,
-              semanticsLabel: l10n.dashFocusToday,
-              semanticsValue: fmt.percent(ratio),
-              child: Text(fmt.percent(ratio), style: context.text.titleSmall),
-            ),
-            const SizedBox(width: Space.md),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(l10n.dashFocusToday, style: context.text.titleMedium),
-                  const SizedBox(height: Space.xxs),
-                  Text(
-                    l10n.dashFocusOfTarget(
-                      fmt.duration(Duration(seconds: seconds)),
-                      fmt.duration(Duration(minutes: target)),
-                    ),
-                    style: context.text.bodyMedium?.copyWith(color: context.lux.ink2),
-                  ),
-                  const SizedBox(height: Space.sm),
-                  if (running)
-                    LuxPill(
-                      label: l10n.dashFocusRunning,
-                      icon: Icons.play_arrow_rounded,
-                      color: ModuleHue.focus.a,
-                    )
-                  else
-                    Text(
-                      l10n.dashStartFocus,
-                      style: context.text.labelLarge?.copyWith(color: DeepFocusVisuals.tealPrimary),
-                    ),
-                ],
-              ),
-            ),
-          ],
+      child: GlassTintCard(
+        tone: GlassTintCard.teal,
+        title: l10n.dashFocusToday,
+        subtitle: l10n.dashFocusOfTarget(
+          fmt.duration(Duration(seconds: seconds)),
+          fmt.duration(Duration(minutes: target)),
         ),
+        semanticLabel: '${l10n.dashFocusToday}. ${fmt.percent(ratio)}',
+        leading: SizedBox.square(
+          dimension: 60,
+          child: Stack(
+            alignment: Alignment.center,
+            children: [
+              SizedBox.expand(
+                child: CircularProgressIndicator(
+                  value: ratio,
+                  strokeWidth: 6,
+                  strokeCap: StrokeCap.round,
+                  color: Colors.white,
+                  backgroundColor: Colors.white.withValues(alpha: 0.28),
+                ),
+              ),
+              Text(
+                fmt.percent(ratio),
+                style: context.text.labelLarge?.copyWith(
+                  color: Colors.white,
+                  fontWeight: FontWeight.w700,
+                ),
+              ),
+            ],
+          ),
+        ),
+        trailing: running
+            ? const Icon(Icons.play_circle_fill_rounded, color: Colors.white)
+            : Text(
+                l10n.dashStartFocus,
+                style: context.text.labelLarge?.copyWith(
+                  color: Colors.white,
+                  fontWeight: FontWeight.w700,
+                ),
+              ),
+        onTap: () => context.go(Routes.focus),
       ),
     );
   }
@@ -178,29 +175,12 @@ class _AgendaSection extends ConsumerWidget {
           for (final o in items.take(4))
             Padding(
               padding: const EdgeInsets.only(bottom: Space.xs),
-              child: LuminousGlassCard(
-                accentColor: ModuleHue.focus.a,
-                padding: const EdgeInsets.all(Space.sm),
-                accent: o.event.color == null ? null : Color(o.event.color!),
+              child: GlassTintCard(
+                tone: o.event.color == null ? GlassTintCard.blue : Color(o.event.color!),
+                icon: Icons.event_rounded,
+                title: o.event.title.isEmpty ? l10n.untitled : o.event.title,
+                subtitle: o.event.allDay ? l10n.calendarAllDay : context.fmt.time(o.start),
                 onTap: () => context.push(Routes.event(o.event.id)),
-                child: Row(
-                  children: [
-                    SizedBox(
-                      width: 64,
-                      child: Text(
-                        o.event.allDay ? l10n.calendarAllDay : context.fmt.time(o.start),
-                        style: context.text.labelLarge?.copyWith(color: ModuleHue.calendar.a),
-                      ),
-                    ),
-                    Expanded(
-                      child: Text(
-                        o.event.title.isEmpty ? l10n.untitled : o.event.title,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                      ),
-                    ),
-                  ],
-                ),
               ),
             ),
         ],

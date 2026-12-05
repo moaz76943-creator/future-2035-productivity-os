@@ -36,10 +36,18 @@ class _DecksHeader extends StatelessWidget {
           padding: EdgeInsets.zero,
           onSelected: onMenu,
           itemBuilder: (_) => [
-            _menuItem(const Key('starterDecksButton'), 'starter', Icons.library_add_outlined,
-                l10n.starterTitle),
-            _menuItem(const Key('arrangeDecksItem'), 'arrange', Icons.swap_vert_rounded,
-                l10n.flashArrangeDecks),
+            _menuItem(
+              const Key('starterDecksButton'),
+              'starter',
+              Icons.library_add_outlined,
+              l10n.starterTitle,
+            ),
+            _menuItem(
+              const Key('arrangeDecksItem'),
+              'arrange',
+              Icons.swap_vert_rounded,
+              l10n.flashArrangeDecks,
+            ),
             _menuItem(null, 'settings', Icons.settings_outlined, l10n.settingsTitle),
           ],
           child: const GlassCircleFace(icon: Icon(Icons.menu_rounded)),
@@ -73,8 +81,7 @@ class _NewDeckButton extends StatelessWidget {
   Widget build(BuildContext context) {
     return GlassPillButton(
       key: const Key('newDeckFab'),
-      art: GlassArt.newGroupPill,
-      height: 56,
+      height: 48,
       label: context.l10n.deckNew,
       onPressed: onPressed,
       leading: const Icon(Icons.add_rounded, color: Colors.white, size: 22),

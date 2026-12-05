@@ -63,12 +63,12 @@ Pictures are transparent WebP without text; labels, counters, badges and rings a
 | Role | Files | Widget |
 | --- | --- | --- |
 | Deck covers | `assets/images/decks/` (English B1, daily words, chemistry, world capitals) | `DeckCoverCard` + `DeckCover` |
-| Header / daily round | `glass/` header_flashcards, daily_challenge_lightning, daily_calendar, start_now_button | `GlassHeaderCard` (+ `GlassCircleButton`/`GlassCircleFace`), `DailyChallengeBanner`, `GlassPillButton` |
-| Controls | `glass/` play_button_glow, options_button_glass, new_group_button | `GlassIconButton`, `GlassPillButton` |
-| Language sections | snowy glass bar with a light aqua touch (code) + `glass/` gold_divider | `GlassTitleBar` (= `GlassSectionHeader`), `GlassArtDivider` (code variant: `GlassDivider`) |
-| Quick cards | snowy glass (code) + `glass/` learn_languages_icon / ready_decks_icon | `GlassQuickCard` (full width, empty state), `GlassQuickTile` (half width, side by side) |
+| Header / daily round | code-drawn glass tiles (`GlassGlyphTile`: soft tone, pearl rim, sheen, tinted shadow) and the glass capsule | `GlassHeaderCard` (+ `GlassCircleButton`/`GlassCircleFace`), `DailyChallengeBanner`, `GlassPillButton` |
+| Controls / icons | all icons (level, language, play, options, quick actions) are one code-drawn glass tile in a smart tone | `GlassGlyphTile`, `GlassTileButton`, `GlassPillButton` |
+| Language sections | snowy glass pill with a light aqua touch (code), no ornament beside it | `GlassTitleBar` (= `GlassSectionHeader`) |
+| Quick cards | snowy glass (code) + a glass icon tile, top-aligned so neighbours line up | `GlassQuickCard` (full width, empty state), `GlassQuickTile` (half width, side by side) |
 | Deck tiles | snowy glass (code) + a cover from `DeckCover.defaultFor(id)` and a ring tone from `deckSlot(id)`; count and new badges sit side by side | `GlassWideFrameCard` (and `GlassFrameCard`) on `GlassSurface` |
-| Badges | `glass/` badge_count_pill, badge_new_pill | `GlassArtBadge` (code variant: `GlassCountBadge`) |
+| Badges | drawn in code | `GlassCountBadge` |
 | Progress rings | drawn in code; `ring_art_{teal,lavender,mint}` are static art (arc baked at ~50%), decoration only | `GlassProgressRing` (`GlassTone`) |
 | Bottom nav | `home_nav/` nav_{home,tasks,flashcards,focus,spaces}_icon, nav_active_item_bg (selected backdrop, cropped to a capsule); the bar stays a code-drawn `GlassPanel` (no stretched art) | wired in `AppShell` |
 | Scenery | `scenery/` lake banner, vertical background, blossom corner, lotus bottom | `GlassSceneBackdrop`, `GlassSceneTop`, `GlassSceneBottom`; page frame `GlassPageScaffold` (used by `DecksScreen`) |
