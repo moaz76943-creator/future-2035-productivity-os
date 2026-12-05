@@ -88,8 +88,6 @@ class _GlassRingPainter extends CustomPainter {
       ..strokeCap = StrokeCap.round
       ..strokeWidth = stroke
       ..shader = SweepGradient(
-        startAngle: 0,
-        endAngle: math.pi * 2,
         colors: [tone.from, tone.to],
         transform: const GradientRotation(-math.pi / 2),
       ).createShader(rect);

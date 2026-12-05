@@ -65,7 +65,7 @@
     58 lib/core/widgets/glass_kit/glass_frame_card.dart  [GlassFrameCard]
     14 lib/core/widgets/glass_kit/glass_kit.dart
    103 lib/core/widgets/glass_kit/glass_pill_button.dart  [GlassPillButton,_GlassPillButtonState]
-   144 lib/core/widgets/glass_kit/glass_progress_ring.dart  [GlassTone,GlassProgressRing,_GlassRingPainter]
+   142 lib/core/widgets/glass_kit/glass_progress_ring.dart  [GlassTone,GlassProgressRing,_GlassRingPainter]
    150 lib/core/widgets/glass_kit/glass_quick_card.dart  [GlassQuickCard,GlassIconButton,_GlassIconButtonState]
    104 lib/core/widgets/glass_kit/glass_section_header.dart  [GlassSectionHeader,GlassDivider,_GoldDiamond]
    120 lib/core/widgets/glass_kit/glass_title_bar.dart  [GlassTitleBar,GlassArtDivider,GlassArtBadge]
