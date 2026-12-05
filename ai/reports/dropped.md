@@ -51,3 +51,10 @@ Try `flutter pub outdated` for more information.
 Analyzing future-2035-productivity-os...                        
 
 warning • Unused import: '../../../cor
+- 10:57 tests dropped by gates: failed: flutter analyze:   xml 7.1.0 (7.2.0 available)
+Got dependencies!
+25 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing future-2035-productivity-os...                        
+
+warning • Unused import: '../../../cor
