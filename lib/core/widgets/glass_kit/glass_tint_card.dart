@@ -138,7 +138,19 @@ class GlassTintCard extends StatelessWidget {
                               ],
                             ),
                           ),
-                          if (trailing != null) ...[const SizedBox(width: 10), trailing!],
+                          if (trailing != null) ...[
+                            const SizedBox(width: 10),
+                            // At most 40% of the card, so a long label wraps
+                            // instead of pushing the title out.
+                            LayoutBuilder(
+                              builder: (context, _) => ConstrainedBox(
+                                constraints: BoxConstraints(
+                                  maxWidth: MediaQuery.sizeOf(context).width * 0.4,
+                                ),
+                                child: trailing,
+                              ),
+                            ),
+                          ],
                         ],
                       ),
                     ),
