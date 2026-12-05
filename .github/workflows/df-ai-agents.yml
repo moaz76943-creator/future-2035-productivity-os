@@ -34,7 +34,7 @@ jobs:
         \  git fetch -q origin \"$day\" && git checkout -q -B \"$day\" FETCH_HEAD\n\
         else\n  git checkout -q -b \"$day\"\nfi\n"
     - name: Restore model health memory
-      uses: actions/cache@v4
+      uses: actions/cache@v6
       with:
         path: .ai-state
         key: df-ai-health-${{ github.run_id }}
