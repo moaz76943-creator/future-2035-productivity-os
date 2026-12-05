@@ -35,7 +35,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 80
     env:
-      GOOGLE_KEYS_LIST: ${{ secrets.GOOGLE_KEYS_LIST }}
+          GOOGLE_KEYS_LIST: ${{ secrets.GOOGLE_KEYS_LIST }}
           DF_GEMINI_KEY_1: ${{ secrets.DF_GEMINI_KEY_1 }}
       DF_GEMINI_KEY_2: ${{ secrets.DF_GEMINI_KEY_2 }}
       DF_GEMINI_KEY_3: ${{ secrets.DF_GEMINI_KEY_3 }}
