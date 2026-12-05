@@ -129,8 +129,10 @@ Widget _navIcon(NavGlyphKind kind, GlassArt art, {required bool selected}) {
   );
 }
 
-/// Icon holder; the selected one sits on the glass active-item art (cropped to
-/// a capsule, never stretched) with a thin aqua rim.
+/// Icon holder; the selected one sits on the soft glass of the active-item art
+/// with a thin aqua rim and a faint aqua glow. Only the flat inside of the art
+/// is used (its own rim and sparkles are cropped away, never stretched), so no
+/// edge of the picture shows as a hard cut.
 Widget _capsule(Widget child, bool selected) => SizedBox(
   width: 56,
   height: 32,
@@ -142,7 +144,10 @@ Widget _capsule(Widget child, bool selected) => SizedBox(
           child: DecoratedBox(
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(DeepFocusVisuals.pillRadius),
-              border: Border.all(color: DeepFocusVisuals.aqua.withValues(alpha: 0.7)),
+              border: Border.all(color: DeepFocusVisuals.aqua.withValues(alpha: 0.5)),
+              boxShadow: [
+                BoxShadow(color: DeepFocusVisuals.aqua.withValues(alpha: 0.28), blurRadius: 8),
+              ],
             ),
             child: ClipRRect(
               borderRadius: BorderRadius.circular(DeepFocusVisuals.pillRadius),
@@ -150,12 +155,20 @@ Widget _capsule(Widget child, bool selected) => SizedBox(
               child: Stack(
                 fit: StackFit.expand,
                 children: [
-                  Image.asset(
-                    GlassArt.navActiveBg.asset,
+                  FittedBox(
                     fit: BoxFit.cover,
-                    filterQuality: FilterQuality.high,
-                    isAntiAlias: true,
-                    excludeFromSemantics: true,
+                    child: ClipRect(
+                      child: Align(
+                        // The middle 32% x 60% of the picture: the calm glass.
+                        widthFactor: 0.32,
+                        heightFactor: 0.6,
+                        child: GlassArtImage(
+                          GlassArt.navActiveBg,
+                          width: GlassArt.navActiveBg.width.toDouble(),
+                          fit: BoxFit.fill,
+                        ),
+                      ),
+                    ),
                   ),
                   const ColoredBox(color: Color(0x99FFFFFF)),
                 ],

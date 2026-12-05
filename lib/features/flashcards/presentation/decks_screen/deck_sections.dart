@@ -7,36 +7,31 @@ class _EmptyDecks extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: Space.page),
-      child: Column(
-        children: [
-          EmptyState(
-            icon: Icons.style_rounded,
-            hue: _hue,
-            assetPath: DeepFocusAssets.emptyFlashcards,
-            title: l10n.flashEmptyTitle,
-            message: l10n.flashEmptyMessage,
-          ),
-          GlassQuickCard(
-            key: const Key('wordPacksEmpty'),
-            background: GlassArt.quickCardLanguages,
-            icon: GlassArt.learnLanguages,
-            title: l10n.wordPacksTitle,
-            subtitle: l10n.wordPacksHint,
-            onTap: () => showWordPacks(context),
-          ),
-          const SizedBox(height: Space.sm),
-          GlassQuickCard(
-            key: const Key('starterDecksEmpty'),
-            background: GlassArt.quickCardReadyDecks,
-            icon: GlassArt.readyDecks,
-            title: l10n.starterBrowse,
-            subtitle: l10n.starterBrowseHint,
-            onTap: () => showStarterDecks(context),
-          ),
-        ],
-      ),
+    return Column(
+      children: [
+        EmptyState(
+          icon: Icons.style_rounded,
+          hue: _hue,
+          assetPath: DeepFocusAssets.emptyFlashcards,
+          title: l10n.flashEmptyTitle,
+          message: l10n.flashEmptyMessage,
+        ),
+        GlassQuickCard(
+          key: const Key('wordPacksEmpty'),
+          icon: GlassArt.learnLanguages,
+          title: l10n.wordPacksTitle,
+          subtitle: l10n.wordPacksHint,
+          onTap: () => showWordPacks(context),
+        ),
+        const SizedBox(height: Space.sm),
+        GlassQuickCard(
+          key: const Key('starterDecksEmpty'),
+          icon: GlassArt.readyDecks,
+          title: l10n.starterBrowse,
+          subtitle: l10n.starterBrowseHint,
+          onTap: () => showStarterDecks(context),
+        ),
+      ],
     );
   }
 }
@@ -58,7 +53,7 @@ class _DueBanner extends ConsumerWidget {
     // Nothing due: no banner at all (the decks below say what there is).
     if (total == null || total == 0) return const SizedBox.shrink();
     return Padding(
-      padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.lg),
+      padding: const EdgeInsets.only(bottom: Space.lg),
       child: AuroraCard(
         hue: _hue,
         child: Column(
@@ -95,7 +90,7 @@ class _DailyRoundCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     return Padding(
-      padding: const EdgeInsets.fromLTRB(Space.page, Space.sm, Space.page, 0),
+      padding: const EdgeInsets.only(top: Space.sm),
       child: DailyChallengeBanner(
         key: const Key('dailyRoundCard'),
         title: l10n.gameDailyTitle,
@@ -107,7 +102,8 @@ class _DailyRoundCard extends StatelessWidget {
   }
 }
 
-/// One language: its glass title bar with the gold divider, then its decks.
+/// One language: its compact title pill with the gold rule, then its decks
+/// (one column, or two side by side on wide screens).
 class _LanguageSection extends StatelessWidget {
   const _LanguageSection({required this.code, required this.decks});
 
@@ -118,34 +114,32 @@ class _LanguageSection extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final fmt = context.fmt;
+    final columns = GlassPageScaffold.isWide(context) ? 2 : 1;
+    final rows = (decks.length / columns).ceil();
     return SliverMainAxisGroup(
       slivers: [
         SliverToBoxAdapter(
           child: Padding(
-            padding: const EdgeInsets.fromLTRB(Space.page, Space.md, Space.page, Space.xs),
-            child: Column(
-              children: [
-                GlassTitleBar(
-                  title: code.isEmpty ? l10n.flashcardsLangUnset : languageDisplayName(code),
-                  trailing: Text(
-                    fmt.number(decks.length),
-                    style: context.text.labelLarge?.copyWith(
-                      color: DeepFocusVisuals.inkDeep,
-                      fontWeight: FontWeight.w800,
-                    ),
-                  ),
+            padding: const EdgeInsets.only(top: Space.md, bottom: Space.sm),
+            child: GlassTitleBar(
+              title: code.isEmpty ? l10n.flashcardsLangUnset : languageDisplayName(code),
+              trailing: Text(
+                fmt.number(decks.length),
+                style: context.text.labelLarge?.copyWith(
+                  color: DeepFocusVisuals.inkDeep,
+                  fontWeight: FontWeight.w800,
                 ),
-                const FractionallySizedBox(widthFactor: 0.6, child: GlassArtDivider()),
-              ],
+              ),
             ),
           ),
         ),
         SliverPadding(
-          padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.sm),
+          padding: const EdgeInsets.only(bottom: Space.sm),
           sliver: SliverList.separated(
-            itemCount: decks.length,
+            itemCount: rows,
             separatorBuilder: (_, _) => const SizedBox(height: Space.sm),
-            itemBuilder: (_, i) => _DeckTile(deck: decks[i]),
+            itemBuilder: (_, row) =>
+                _DeckRow(decks: decks.skip(row * columns).take(columns).toList(), columns: columns),
           ),
         ),
       ],
@@ -153,7 +147,33 @@ class _LanguageSection extends StatelessWidget {
   }
 }
 
-/// "Ready-made decks" and "Learn languages" side by side, equal widths.
+/// One row of deck tiles: a single full-width tile, or [columns] tiles of equal
+/// width and equal height (an odd last row leaves its second slot empty).
+class _DeckRow extends StatelessWidget {
+  const _DeckRow({required this.decks, required this.columns});
+
+  final List<DeckRow> decks;
+  final int columns;
+
+  @override
+  Widget build(BuildContext context) {
+    if (columns == 1) return _DeckTile(deck: decks.single);
+    return IntrinsicHeight(
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          for (var i = 0; i < columns; i++) ...[
+            if (i > 0) const SizedBox(width: Space.sm),
+            Expanded(child: i < decks.length ? _DeckTile(deck: decks[i]) : const SizedBox()),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+/// "Ready-made decks" and "Learn languages" side by side: equal widths and one
+/// shared height (the taller text sets it), so the whole hint always shows.
 class _QuickTiles extends StatelessWidget {
   const _QuickTiles();
 
@@ -161,7 +181,7 @@ class _QuickTiles extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     return Padding(
-      padding: const EdgeInsets.fromLTRB(Space.page, Space.sm, Space.page, 0),
+      padding: const EdgeInsets.only(top: Space.sm),
       child: IntrinsicHeight(
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -169,7 +189,6 @@ class _QuickTiles extends StatelessWidget {
             Expanded(
               child: GlassQuickTile(
                 key: const Key('starterDecksCard'),
-                background: GlassArt.quickCardReadyDecks,
                 icon: GlassArt.readyDecks,
                 title: l10n.starterBrowse,
                 subtitle: l10n.starterBrowseHint,
@@ -180,7 +199,6 @@ class _QuickTiles extends StatelessWidget {
             Expanded(
               child: GlassQuickTile(
                 key: const Key('wordPacksCard'),
-                background: GlassArt.quickCardLanguages,
                 icon: GlassArt.learnLanguages,
                 title: l10n.wordPacksTitle,
                 subtitle: l10n.wordPacksHint,

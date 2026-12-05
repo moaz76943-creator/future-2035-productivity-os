@@ -42,17 +42,11 @@ abstract final class DeepFocusAssets {
   static const String newGroupButton = 'assets/images/glass/new_group_button.webp';
   static const String readyDecksIcon = 'assets/images/glass/ready_decks_icon.webp';
   static const String learnLanguagesIcon = 'assets/images/glass/learn_languages_icon.webp';
-  static const String glassCardFrame = 'assets/images/glass/glass_card_frame.webp';
   static const String playButtonGlow = 'assets/images/glass/play_button_glow.webp';
   static const String optionsButtonGlass = 'assets/images/glass/options_button_glass.webp';
 
-  // Language sections, quick-card backgrounds and badges (text is always code).
-  static const String languageTitleBar = 'assets/images/glass/language_title_bar.webp';
+  // Language-section gold rule (text is always code).
   static const String goldDivider = 'assets/images/glass/gold_divider.webp';
-  static const String quickCardLanguagesBg = 'assets/images/glass/quick_card_languages_bg.webp';
-  static const String quickCardReadyDecksBg = 'assets/images/glass/quick_card_ready_decks_bg.webp';
-  static const String badgeCountPill = 'assets/images/glass/badge_count_pill.webp';
-  static const String badgeNewPill = 'assets/images/glass/badge_new_pill.webp';
 
   // Static ring art (arc baked at about half): decoration only. Real progress
   // is `GlassProgressRing`, drawn in code.

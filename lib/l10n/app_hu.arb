@@ -634,7 +634,6 @@
   "startupErrorRetry": "Újra",
   "flashcardsDueBanner": "{count, plural, =1{1 kártya vár ismétlésre} other{{count} kártya vár ismétlésre}}",
   "flashcardsDueCount": "{count} esedékes",
-  "flashcardsNewCount": "{count} új",
   "flashcardsMatureRing": "Megtanult kártyák: {percent}",
   "flashcardsValidationNonNegative": "Adj meg 0-t vagy többet",
   "flashcardsSearchCards": "Kártyák keresése",

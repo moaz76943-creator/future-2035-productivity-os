@@ -50,7 +50,9 @@ void main() {
         var taps = 0;
         await tester.pumpWidget(
           _host(
-            Center(child: GlassPillButton(label: 'Start', height: 50, onPressed: () => taps++)),
+            Center(
+              child: GlassPillButton(label: 'Start', height: 50, onPressed: () => taps++),
+            ),
             dir,
           ),
         );
@@ -70,9 +72,7 @@ void main() {
       });
 
       testWidgets('disabled pill button ignores taps', (tester) async {
-        await tester.pumpWidget(
-          _host(const GlassPillButton(label: 'Off', onPressed: null), dir),
-        );
+        await tester.pumpWidget(_host(const GlassPillButton(label: 'Off', onPressed: null), dir));
         await tester.tap(find.text('Off'));
         expect(tester.takeException(), isNull);
       });
@@ -113,44 +113,57 @@ void main() {
         handle.dispose();
       });
 
-      testWidgets('title bar, art divider and art badge render', (tester) async {
+      testWidgets('title bar (compact pill + gold rule) and art divider render', (tester) async {
         await tester.pumpWidget(
           _host(
             const Column(
               children: [
                 GlassTitleBar(title: 'Languages', trailing: Text('3')),
                 GlassArtDivider(),
-                GlassArtBadge(label: '42', art: GlassArt.badgeNew),
               ],
             ),
             dir,
           ),
         );
         expect(find.text('Languages'), findsOneWidget);
-        expect(find.text('42'), findsOneWidget);
-        final bar = tester.widget<Image>(
-          find.descendant(of: find.byType(GlassTitleBar), matching: find.byType(Image)),
+        // A compact pill at the reading start; the gold rule fills the rest.
+        final bar = tester.getRect(find.byType(GlassTitleBar));
+        final pill = tester.getRect(find.byType(GlassSectionHeader));
+        expect(pill.width, lessThan(bar.width * 0.7));
+        expect(
+          dir == TextDirection.ltr ? pill.left : pill.right,
+          dir == TextDirection.ltr ? bar.left : bar.right,
         );
-        expect(bar.matchTextDirection, isTrue);
+        final rule = tester.getRect(find.byType(GlassArtRule));
+        expect(dir == TextDirection.ltr ? rule.left > pill.right : rule.right < pill.left, isTrue);
+        expect(rule.width, greaterThan(bar.width * 0.3));
+        // The title starts at the reading start, the count sits at the end.
+        final title = tester.getCenter(find.text('Languages')).dx;
+        final count = tester.getCenter(find.text('3')).dx;
+        expect(title < count, dir == TextDirection.ltr);
         expect(tester.takeException(), isNull);
       });
 
-      testWidgets('quick card taps and keeps the art ratio', (tester) async {
+      testWidgets('quick card taps and shows the whole hint', (tester) async {
         var taps = 0;
+        const hint = 'Browse ready-made word packs for many languages and add one in a tap';
         await tester.pumpWidget(
           _host(
-            GlassQuickCard(
-              background: GlassArt.quickCardLanguages,
-              icon: GlassArt.learnLanguages,
-              title: 'Learn languages',
-              subtitle: 'Word packs',
-              onTap: () => taps++,
+            SizedBox(
+              width: 300,
+              child: GlassQuickCard(
+                icon: GlassArt.learnLanguages,
+                title: 'Learn languages',
+                subtitle: hint,
+                onTap: () => taps++,
+              ),
             ),
             dir,
           ),
         );
-        final size = tester.getSize(find.byType(GlassQuickCard));
-        expect(size.width / size.height, closeTo(GlassArt.quickCardLanguages.aspectRatio, 0.01));
+        final hintText = tester.widget<Text>(find.text(hint));
+        expect(hintText.maxLines, isNull, reason: 'the hint wraps instead of being cut');
+        expect(hintText.overflow, isNot(TextOverflow.ellipsis));
         await tester.tap(find.text('Learn languages'));
         expect(taps, 1);
         expect(tester.takeException(), isNull);
@@ -182,7 +195,10 @@ void main() {
         await tester.pumpWidget(
           _host(
             const Column(
-              children: [GlassSectionHeader(title: 'Languages'), GlassDivider()],
+              children: [
+                GlassSectionHeader(title: 'Languages'),
+                GlassDivider(),
+              ],
             ),
             dir,
           ),
@@ -197,12 +213,7 @@ void main() {
     Future<(double, double)> positions(TextDirection dir) async {
       await tester.pumpWidget(
         _host(
-          DailyChallengeBanner(
-            title: 'Daily',
-            subtitle: 'Ten cards',
-            progress: 0.3,
-            onTap: () {},
-          ),
+          DailyChallengeBanner(title: 'Daily', subtitle: 'Ten cards', progress: 0.3, onTap: () {}),
           dir,
         ),
       );
@@ -237,31 +248,6 @@ void main() {
   });
 
   for (final dir in TextDirection.values) {
-    testWidgets('nine-slice fits any size and keeps its content ($dir)', (tester) async {
-      for (final size in [const Size(120, 90), const Size(320, 140), const Size(300, 400)]) {
-        await tester.pumpWidget(
-          _host(
-            Center(
-              child: SizedBox(
-                width: size.width,
-                height: size.height,
-                child: const GlassNineSlice(
-                  art: GlassArt.cardFrame,
-                  inset: EdgeInsets.all(190),
-                  scale: 5.5,
-                  child: Text('Deck'),
-                ),
-              ),
-            ),
-            dir,
-          ),
-        );
-        expect(find.text('Deck'), findsOneWidget);
-        expect(tester.getSize(find.byType(GlassNineSlice)), size);
-        expect(tester.takeException(), isNull);
-      }
-    });
-
     testWidgets('header card, round buttons and wide frame work ($dir)', (tester) async {
       var search = 0;
       var tile = 0;
@@ -282,7 +268,6 @@ void main() {
               ),
               GlassWideFrameCard(onTap: () => tile++, child: const Text('Words')),
               GlassQuickTile(
-                background: GlassArt.quickCardReadyDecks,
                 icon: GlassArt.readyDecks,
                 title: 'Ready decks',
                 subtitle: 'Add a set',

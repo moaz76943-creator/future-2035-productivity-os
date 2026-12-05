@@ -47,7 +47,6 @@ void main() {
       expect(rows.single.dailyNewLimit, 7);
       expect(rows.single.dailyReviewTarget, 40);
       expect(find.text('Español'), findsOneWidget);
-      expect(find.text(l10n.deckCards(0)), findsOneWidget);
       expect(find.text(l10n.deckNothingDue), findsNothing, reason: 'no discouraging banner');
       expect(find.byKey(const Key('starterDecksCard')), findsOneWidget);
       await env.dispose();
@@ -69,9 +68,8 @@ void main() {
     final l10n = _l10n(tester);
     expect(find.text(l10n.flashcardsDueBanner(1)), findsOneWidget);
     expect(find.byKey(const Key('reviewNowButton')), findsOneWidget);
-    expect(find.text(l10n.deckCards(2)), findsOneWidget);
+    expect(find.text(l10n.deckCards(2)), findsNothing, reason: 'the count lives in the ring only');
     expect(find.text(l10n.flashcardsDueCount(1)), findsOneWidget);
-    expect(find.text(l10n.flashcardsNewCount(1)), findsOneWidget);
     await env.dispose();
   });
 
@@ -100,6 +98,79 @@ void main() {
       );
       expect(covers, findsNWidgets(2), reason: 'no deck is without a cover');
       expect(find.byType(GlassProgressRing), findsNWidgets(2));
+      expect(tester.takeException(), isNull);
+      await env.dispose();
+    });
+  }
+
+  for (final tag in ['en', 'ar']) {
+    testWidgets('narrow phone: one row per deck, one number, 16dp gutters ($tag)', (tester) async {
+      final env = TestEnv();
+      final repo = FlashcardsRepository(env.db, env.clock);
+      final id = (await tester.runAsync(() async {
+        final deck = await repo.createDeck('One', color: 0xFF2EC4B6);
+        await repo.addCard(deck, 'a', 'b');
+        return deck;
+      }))!;
+      await pumpScreen(
+        tester,
+        const DecksScreen(),
+        localeTag: tag,
+        env: env,
+        size: const Size(360, 800),
+      );
+      await settle(tester);
+      final l10n = _l10n(tester);
+      // The count shows once (in the ring); no "N cards" / "N new" badges.
+      expect(find.text(l10n.deckCards(1)), findsNothing);
+      expect(find.byType(GlassProgressRing), findsOneWidget);
+      // Play and options sit on one row with the same size.
+      final play = tester.getRect(find.byKey(Key('studyDeck_$id')));
+      final more = tester.getRect(find.byKey(Key('deckMore_$id')));
+      expect(play.center.dy, closeTo(more.center.dy, 1));
+      expect(play.size, more.size);
+      // Ring and cover never overlap.
+      final ring = tester.getRect(find.byType(GlassProgressRing));
+      final cover = tester.getRect(
+        find.byWidgetPredicate(
+          (w) => w is GlassArtImage && DeckCover.values.any((c) => c.art == w.art),
+        ),
+      );
+      expect(ring.overlaps(cover), isFalse);
+      // Quick tiles: same height, so the whole hint shows in both.
+      expect(
+        tester.getSize(find.byKey(const Key('starterDecksCard'))).height,
+        tester.getSize(find.byKey(const Key('wordPacksCard'))).height,
+      );
+      final pill = tester.getRect(find.byType(GlassSectionHeader));
+      expect(tag == 'ar' ? pill.right : pill.left, tag == 'ar' ? 360 - 16 : 16);
+      expect(tester.takeException(), isNull);
+      await env.dispose();
+    });
+
+    testWidgets('wide screen: two columns, centred in 720dp ($tag)', (tester) async {
+      final env = TestEnv();
+      final repo = FlashcardsRepository(env.db, env.clock);
+      final ids = (await tester.runAsync(() async {
+        return [
+          for (final n in ['A', 'B', 'C']) await repo.createDeck('Deck $n', color: 0xFF2EC4B6),
+        ];
+      }))!;
+      await pumpScreen(
+        tester,
+        const DecksScreen(),
+        localeTag: tag,
+        env: env,
+        size: const Size(1000, 1600),
+      );
+      await settle(tester);
+      Rect tile(int i) => tester.getRect(find.byKey(Key('deckMore_${ids[i]}')));
+      final top = [for (var i = 0; i < 3; i++) tile(i).top];
+      final sameRow = [for (var i = 1; i < 3; i++) (top[i] - top[0]).abs() < 4];
+      expect(sameRow.where((b) => b).length, 1, reason: 'two tiles share a row, one wraps');
+      final bar = tester.getRect(find.byType(GlassTitleBar));
+      expect(bar.width, lessThanOrEqualTo(720 - 32 + 0.5));
+      expect(bar.center.dx, closeTo(500, 1), reason: 'centred');
       expect(tester.takeException(), isNull);
       await env.dispose();
     });

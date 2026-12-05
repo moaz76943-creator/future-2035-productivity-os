@@ -634,7 +634,6 @@
   "startupErrorRetry": "再試行",
   "flashcardsDueBanner": "{count, plural, other{復習期限のカードが{count}枚あります}}",
   "flashcardsDueCount": "期限 {count}",
-  "flashcardsNewCount": "新規 {count}",
   "flashcardsMatureRing": "定着カード：{percent}",
   "flashcardsValidationNonNegative": "0以上を入力してください",
   "flashcardsSearchCards": "カードを検索",

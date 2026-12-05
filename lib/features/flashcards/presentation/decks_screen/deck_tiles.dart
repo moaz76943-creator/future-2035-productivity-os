@@ -1,7 +1,8 @@
 part of '../decks_screen.dart';
 
-/// One deck on a glass frame: cover picture with a glowing progress ring,
-/// title, language pair, glass badges, and the options and play buttons.
+/// One deck on snowy glass, one row: the progress ring with the card count in
+/// it (the only place the number appears), the title with the full language
+/// pair, then the 3D cover and the play and options buttons side by side.
 class _DeckTile extends ConsumerWidget {
   const _DeckTile({required this.deck});
   final DeckRow deck;
@@ -17,28 +18,27 @@ class _DeckTile extends ConsumerWidget {
       onLongPress: () => showDeckActions(context, ref, deck),
       child: Row(
         children: [
-          _CoverWithRing(deck: deck, stats: stats),
-          const SizedBox(width: Space.md),
-          Expanded(child: _DeckInfo(deck: deck, stats: stats)),
-          Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              GlassIconButton(
-                key: Key('deckMore_${deck.id}'),
-                art: GlassArt.optionsButton,
-                size: 36,
-                semanticLabel: l10n.flashDeckActions,
-                onPressed: () => showDeckActions(context, ref, deck),
-              ),
-              if (playable)
-                GlassIconButton(
-                  key: Key('studyDeck_${deck.id}'),
-                  art: GlassArt.playGlow,
-                  size: 40,
-                  semanticLabel: l10n.flashStudyNow,
-                  onPressed: () => context.push(Routes.review(deck.id)),
-                ),
-            ],
+          _DeckRing(deck: deck, stats: stats),
+          const SizedBox(width: Space.sm),
+          Expanded(
+            child: _DeckInfo(deck: deck, stats: stats),
+          ),
+          const SizedBox(width: Space.xs),
+          GlassArtImage(DeckCover.defaultFor(deck.id).art, width: 54),
+          // Both buttons always exist, so an empty deck keeps the same row.
+          GlassIconButton(
+            key: Key('studyDeck_${deck.id}'),
+            art: GlassArt.playGlow,
+            size: 38,
+            semanticLabel: l10n.flashStudyNow,
+            onPressed: playable ? () => context.push(Routes.review(deck.id)) : null,
+          ),
+          GlassIconButton(
+            key: Key('deckMore_${deck.id}'),
+            art: GlassArt.optionsButton,
+            size: 34,
+            semanticLabel: l10n.flashDeckActions,
+            onPressed: () => showDeckActions(context, ref, deck),
           ),
         ],
       ),
@@ -46,10 +46,10 @@ class _DeckTile extends ConsumerWidget {
   }
 }
 
-/// The deck's 3D cover (every deck wears one) with the glass ring around the
-/// card counter at its corner. Ring colour and cover come from the deck id.
-class _CoverWithRing extends StatelessWidget {
-  const _CoverWithRing({required this.deck, required this.stats});
+/// The glass ring around the card count; the arc is the share of mature
+/// cards and the tone comes from the deck id.
+class _DeckRing extends StatelessWidget {
+  const _DeckRing({required this.deck, required this.stats});
 
   final DeckRow deck;
   final DeckStats? stats;
@@ -59,46 +59,25 @@ class _CoverWithRing extends StatelessWidget {
     final fmt = context.fmt;
     final total = stats?.total ?? 0;
     final mature = total == 0 ? 0.0 : (stats?.mature ?? 0) / total;
-    final slot = deckSlot(deck.id);
-    return SizedBox(
-      width: 92,
-      height: 80,
-      child: Stack(
-        clipBehavior: Clip.none,
-        children: [
-          Align(child: GlassArtImage(DeckCover.defaultFor(deck.id).art, width: 86)),
-          PositionedDirectional(
-            end: -6,
-            bottom: -8,
-            child: DecoratedBox(
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                color: Colors.white.withValues(alpha: 0.9),
-              ),
-              child: GlassProgressRing(
-                value: mature,
-                size: 42,
-                stroke: 4,
-                tone: GlassTone.values[slot % GlassTone.values.length],
-                semanticsLabel: context.l10n.flashcardsMatureRing(fmt.percent(mature)),
-                child: Padding(
-                  padding: const EdgeInsets.all(6),
-                  child: ExcludeSemantics(
-                    child: FittedBox(
-                      child: Text(
-                        fmt.number(total),
-                        style: context.text.labelSmall?.copyWith(
-                          color: DeepFocusVisuals.inkDeep,
-                          fontWeight: FontWeight.w800,
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
+    return GlassProgressRing(
+      value: mature,
+      size: 46,
+      stroke: 4,
+      tone: GlassTone.values[deckSlot(deck.id) % GlassTone.values.length],
+      semanticsLabel: context.l10n.flashcardsMatureRing(fmt.percent(mature)),
+      child: Padding(
+        padding: const EdgeInsets.all(7),
+        child: ExcludeSemantics(
+          child: FittedBox(
+            child: Text(
+              fmt.number(total),
+              style: context.text.labelSmall?.copyWith(
+                color: DeepFocusVisuals.inkDeep,
+                fontWeight: FontWeight.w800,
               ),
             ),
           ),
-        ],
+        ),
       ),
     );
   }
@@ -114,7 +93,7 @@ class _DeckInfo extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final muted = context.text.labelMedium?.copyWith(color: DeepFocusVisuals.textMuted);
-    final s = stats;
+    final due = stats?.due ?? 0;
     return Column(
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -129,10 +108,12 @@ class _DeckInfo extends StatelessWidget {
           overflow: TextOverflow.ellipsis,
         ),
         if (deck.frontLang.isNotEmpty || deck.backLang.isNotEmpty)
+          // Both languages in full: they wrap onto a second line, never "...".
           Padding(
             padding: const EdgeInsets.only(top: 2),
-            child: Row(
+            child: Wrap(
               key: Key('deckLangs_${deck.id}'),
+              crossAxisAlignment: WrapCrossAlignment.center,
               children: [
                 for (final (i, tag) in [deck.frontLang, deck.backLang].indexed) ...[
                   if (i == 1)
@@ -140,13 +121,9 @@ class _DeckInfo extends StatelessWidget {
                       padding: EdgeInsets.symmetric(horizontal: Space.xxs),
                       child: Icon(Icons.sync_alt_rounded, size: 14, color: DeepFocusVisuals.aqua),
                     ),
-                  Flexible(
-                    child: Text(
-                      tag.isEmpty ? l10n.flashcardsLangUnset : languageDisplayName(tag),
-                      style: muted,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                    ),
+                  Text(
+                    tag.isEmpty ? l10n.flashcardsLangUnset : languageDisplayName(tag),
+                    style: muted,
                   ),
                 ],
               ],
@@ -158,31 +135,21 @@ class _DeckInfo extends StatelessWidget {
             child: Text(
               deck.description,
               style: context.text.bodySmall?.copyWith(color: DeepFocusVisuals.textMuted),
-              maxLines: 1,
+              maxLines: 2,
               overflow: TextOverflow.ellipsis,
             ),
           ),
-        if (s != null)
+        // What is due is news, not a repeat of the total in the ring.
+        if (due > 0)
           Padding(
             padding: const EdgeInsets.only(top: Space.xs),
-            child: Wrap(
-              spacing: Space.xs,
-              runSpacing: Space.xxs,
-              crossAxisAlignment: WrapCrossAlignment.center,
-              children: [
-                GlassArtBadge(label: l10n.deckCards(s.total), height: 30),
-                if (s.due > 0)
-                  GlassCountBadge(
-                    label: l10n.flashcardsDueCount(s.due),
-                    color: DeepFocusVisuals.emerald,
-                  ),
-                if (s.newCount > 0)
-                  GlassArtBadge(
-                    label: l10n.flashcardsNewCount(s.newCount),
-                    art: GlassArt.badgeNew,
-                    height: 30,
-                  ),
-              ],
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              alignment: AlignmentDirectional.centerStart,
+              child: GlassCountBadge(
+                label: l10n.flashcardsDueCount(due),
+                color: DeepFocusVisuals.emerald,
+              ),
             ),
           ),
       ],

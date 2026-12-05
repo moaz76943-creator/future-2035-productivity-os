@@ -1,10 +1,11 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/deep_focus_visuals.dart';
+import 'glass_surface.dart';
 
-/// Section title bar (language sections etc.): a pearl→glass bar with a gold
-/// diamond at the reading start, drawn in code so the title can be any text
-/// and any length. [trailing] sits at the reading end (e.g. a count badge).
+/// Section title as a compact pill: snowy glass with the lightest aqua touch,
+/// only as wide as its text. [trailing] sits after the title (e.g. a count).
+/// [GlassTitleBar] adds the gold rule beside it.
 class GlassSectionHeader extends StatelessWidget {
   const GlassSectionHeader({super.key, required this.title, this.trailing});
 
@@ -15,36 +16,24 @@ class GlassSectionHeader extends StatelessWidget {
   Widget build(BuildContext context) {
     return Semantics(
       header: true,
-      child: DecoratedBox(
-        decoration: BoxDecoration(
-          gradient: const LinearGradient(
-            begin: AlignmentDirectional.centerStart,
-            end: AlignmentDirectional.centerEnd,
-            colors: [DeepFocusVisuals.pearl, DeepFocusVisuals.glassBlue],
-          ),
-          borderRadius: BorderRadius.circular(14),
-          border: Border.all(color: DeepFocusVisuals.aqua.withValues(alpha: 0.55)),
-        ),
-        child: Padding(
-          padding: const EdgeInsetsDirectional.fromSTEB(12, 8, 12, 8),
-          child: Row(
-            children: [
-              const _GoldDiamond(size: 12),
-              const SizedBox(width: 10),
-              Expanded(
-                child: Text(
-                  title,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                    color: DeepFocusVisuals.inkDeep,
-                    fontWeight: FontWeight.w800,
-                  ),
-                ),
+      child: GlassSurface(
+        radius: DeepFocusVisuals.pillRadius,
+        aquaTouch: true,
+        padding: const EdgeInsetsDirectional.fromSTEB(16, 7, 16, 7),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Flexible(
+              child: Text(
+                title,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: Theme.of(context).textTheme.titleSmall
+                    ?.copyWith(color: DeepFocusVisuals.inkDeep, fontWeight: FontWeight.w800),
               ),
-              ?trailing,
-            ],
-          ),
+            ),
+            if (trailing != null) ...[const SizedBox(width: 10), trailing!],
+          ],
         ),
       ),
     );
@@ -71,9 +60,7 @@ class GlassDivider extends StatelessWidget {
         child: const SizedBox(height: 1.5),
       ),
     );
-    return ExcludeSemantics(
-      child: Row(children: [line, const _GoldDiamond(size: 10), line]),
-    );
+    return ExcludeSemantics(child: Row(children: [line, const _GoldDiamond(size: 10), line]));
   }
 }
 

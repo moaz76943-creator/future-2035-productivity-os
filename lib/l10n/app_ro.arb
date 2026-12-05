@@ -634,7 +634,6 @@
   "startupErrorRetry": "Încearcă din nou",
   "flashcardsDueBanner": "{count, plural, =1{1 cartonaș așteaptă recapitularea} few{{count} cartonașe așteaptă recapitularea} other{{count} de cartonașe așteaptă recapitularea}}",
   "flashcardsDueCount": "{count} de recapitulat",
-  "flashcardsNewCount": "{count} noi",
   "flashcardsMatureRing": "Cartonașe învățate: {percent}",
   "flashcardsValidationNonNegative": "Introdu 0 sau mai mult",
   "flashcardsSearchCards": "Caută cartonașe",

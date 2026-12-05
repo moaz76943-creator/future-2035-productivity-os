@@ -1,11 +1,12 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../theme/deep_focus_visuals.dart';
 import 'glass_art.dart';
+import 'glass_section_header.dart';
 
-/// Language-section title bar: the glass bar art (gem at the reading start,
-/// mirrored in RTL) with the title and an optional [trailing] widget on top.
-/// [GlassSectionHeader] is the code-drawn variant for places without art.
+/// Language-section title: a compact snowy-glass pill ([GlassSectionHeader])
+/// at the reading start, then the thin gold rule running on across the rest of
+/// the width. RTL mirrors by itself (the pill at the right, the rule fading
+/// out to the left).
 class GlassTitleBar extends StatelessWidget {
   const GlassTitleBar({super.key, required this.title, this.trailing});
 
@@ -14,43 +15,14 @@ class GlassTitleBar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const art = GlassArt.languageTitleBar;
-    return Semantics(
-      header: true,
-      child: AspectRatio(
-        aspectRatio: art.aspectRatio,
-        child: LayoutBuilder(
-          builder: (context, box) {
-            final h = box.maxHeight;
-            return Stack(
-              fit: StackFit.expand,
-              children: [
-                const GlassArtImage(art, fit: BoxFit.fill, mirrorInRtl: true),
-                Padding(
-                  // Clear the gem on the start side, the arrow tip on the end.
-                  padding: EdgeInsetsDirectional.fromSTEB(h * 0.62, 0, h * 0.5, 0),
-                  child: Row(
-                    children: [
-                      Expanded(
-                        child: Text(
-                          title,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                          style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                            color: DeepFocusVisuals.inkDeep,
-                            fontWeight: FontWeight.w800,
-                          ),
-                        ),
-                      ),
-                      ?trailing,
-                    ],
-                  ),
-                ),
-              ],
-            );
-          },
+    return Row(
+      children: [
+        Flexible(
+          child: GlassSectionHeader(title: title, trailing: trailing),
         ),
-      ),
+        const SizedBox(width: 8),
+        const Expanded(child: GlassArtRule()),
+      ],
     );
   }
 }
@@ -70,50 +42,37 @@ class GlassArtDivider extends StatelessWidget {
   }
 }
 
-/// Count badge on glass art ([GlassArt.badgeCount] or [GlassArt.badgeNew]).
-/// Ratio-locked by [height]; the label (formatted by the caller) shrinks to fit.
-class GlassArtBadge extends StatelessWidget {
-  const GlassArtBadge({
-    super.key,
-    required this.label,
-    this.art = GlassArt.badgeCount,
-    this.height = 28,
-  });
+/// The gold divider's line half (the diamond left out) stretched to any
+/// width: a thin gold rule that fades out at the reading end.
+class GlassArtRule extends StatelessWidget {
+  const GlassArtRule({super.key, this.height = 12});
 
-  final String label;
-  final GlassArt art;
   final double height;
+
+  /// Share of the picture's width kept: the line beyond the diamond.
+  static const double _kept = 0.42;
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox(
-      width: height * art.aspectRatio,
-      height: height,
-      child: Stack(
-        fit: StackFit.expand,
-        children: [
-          GlassArtImage(art, fit: BoxFit.fill),
-          Padding(
-            padding: EdgeInsets.symmetric(horizontal: height * 0.55),
-            child: Center(
-              child: FittedBox(
-                fit: BoxFit.scaleDown,
-                child: AnimatedSwitcher(
-                  duration: const Duration(milliseconds: 220),
-                  child: Text(
-                    label,
-                    key: ValueKey(label),
-                    maxLines: 1,
-                    style: Theme.of(context).textTheme.labelMedium?.copyWith(
-                      color: DeepFocusVisuals.inkDeep,
-                      fontWeight: FontWeight.w800,
-                    ),
-                  ),
-                ),
+    const art = GlassArt.goldDivider;
+    return ExcludeSemantics(
+      child: SizedBox(
+        height: height,
+        child: FittedBox(
+          fit: BoxFit.fill,
+          child: ClipRect(
+            child: Align(
+              alignment: AlignmentDirectional.centerEnd,
+              widthFactor: _kept,
+              child: GlassArtImage(
+                art,
+                width: art.width.toDouble(),
+                fit: BoxFit.fill,
+                mirrorInRtl: true,
               ),
             ),
           ),
-        ],
+        ),
       ),
     );
   }

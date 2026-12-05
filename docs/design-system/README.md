@@ -65,17 +65,21 @@ Pictures are transparent WebP without text; labels, counters, badges and rings a
 | Deck covers | `assets/images/decks/` (English B1, daily words, chemistry, world capitals) | `DeckCoverCard` + `DeckCover` |
 | Header / daily round | `glass/` header_flashcards, daily_challenge_lightning, daily_calendar, start_now_button | `GlassHeaderCard` (+ `GlassCircleButton`/`GlassCircleFace`), `DailyChallengeBanner`, `GlassPillButton` |
 | Controls | `glass/` play_button_glow, options_button_glass, new_group_button | `GlassIconButton`, `GlassPillButton` |
-| Language sections | `glass/` language_title_bar (gem mirrors in RTL), gold_divider | `GlassTitleBar`, `GlassArtDivider` (code variants: `GlassSectionHeader`, `GlassDivider`) |
-| Quick cards | `glass/` quick_card_{languages,ready_decks}_bg + learn_languages_icon / ready_decks_icon | `GlassQuickCard` (full width, empty state), `GlassQuickTile` (half width, side by side) |
-| Deck tiles | `glass/` glass_card_frame (+ a cover from `DeckCover.defaultFor(id)` and a ring tone from `deckSlot(id)`) | `GlassWideFrameCard` on `GlassNineSlice` |
+| Language sections | snowy glass bar with a light aqua touch (code) + `glass/` gold_divider | `GlassTitleBar` (= `GlassSectionHeader`), `GlassArtDivider` (code variant: `GlassDivider`) |
+| Quick cards | snowy glass (code) + `glass/` learn_languages_icon / ready_decks_icon | `GlassQuickCard` (full width, empty state), `GlassQuickTile` (half width, side by side) |
+| Deck tiles | snowy glass (code) + a cover from `DeckCover.defaultFor(id)` and a ring tone from `deckSlot(id)`; count and new badges sit side by side | `GlassWideFrameCard` (and `GlassFrameCard`) on `GlassSurface` |
 | Badges | `glass/` badge_count_pill, badge_new_pill | `GlassArtBadge` (code variant: `GlassCountBadge`) |
 | Progress rings | drawn in code; `ring_art_{teal,lavender,mint}` are static art (arc baked at ~50%), decoration only | `GlassProgressRing` (`GlassTone`) |
 | Bottom nav | `home_nav/` nav_{home,tasks,flashcards,focus,spaces}_icon, nav_active_item_bg (selected backdrop, cropped to a capsule); the bar stays a code-drawn `GlassPanel` (no stretched art) | wired in `AppShell` |
 | Scenery | `scenery/` lake banner, vertical background, blossom corner, lotus bottom | `GlassSceneBackdrop`, `GlassSceneTop`, `GlassSceneBottom`; page frame `GlassPageScaffold` (used by `DecksScreen`) |
 
-`GlassNineSlice` fits a glass picture to any box without bending its rim: corners and edges keep
-their drawing (shown at `inset / scale` logical px), only the flat middle grows. Everything else is
-ratio-locked.
+Every box (deck tiles, quick cards, language bars) sits on the same snowy glass, `GlassSurface` /
+`SnowGlass`: white 86% fading to F5FBFF 74%, a 1.2dp pearl-white rim and a pale aqua-grey shadow.
+No picture is stretched behind text; colour comes only from the 3D icons, covers, rings and badges.
+
+`GlassPageScaffold` sets the page layout: 16dp gutters, and from 600dp wide the content is centred
+in at most 720dp (`GlassPageScaffold.isWide` = two columns of deck tiles). Its end space clears the
+floating button, the lotus and the bottom bar.
 
 Palette (`DeepFocusVisuals`): pearl F4FAFF, glassBlue DFF2FE, aqua 82DCE0, emerald 087F80,
 lavender E9E3FF, mint BFEEDC, gold E9C36D, inkDeep 173A43. Light only; no dark surfaces.

@@ -62,7 +62,7 @@ class DecksScreen extends ConsumerWidget {
         onSearch: () => context.push(Routes.cardSearch),
         onMenu: (v) => _onMenu(context, ref, v),
       ),
-      floatingActionButton: _NewDeckButton(onPressed: () => _createDeck(context, ref)),
+      footer: _NewDeckButton(onPressed: () => _createDeck(context, ref)),
       slivers: [
         SliverAsyncValueView<List<DeckRow>>(
           value: decks,
