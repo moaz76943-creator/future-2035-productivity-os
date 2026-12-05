@@ -41,7 +41,7 @@ class AppSettings {
     this.hijri = 'auto',
     this.dailyCardGoal = 20,
     this.focusDnd = false,
-    this.accent = 'teal',
+    this.accent = 'green',
     this.flashTextPercent = 100,
     this.prayer = const PrayerSettings(),
     this.onboardingDone = false,

@@ -61,7 +61,7 @@ class AppShell extends StatelessWidget {
                                 ? FontWeight.w700
                                 : FontWeight.w500,
                             color: states.contains(WidgetState.selected)
-                                ? DeepFocusVisuals.tealPrimary
+                                ? Palette.lagoonInk
                                 : DeepFocusVisuals.textMuted,
                             overflow: TextOverflow.ellipsis,
                           ),

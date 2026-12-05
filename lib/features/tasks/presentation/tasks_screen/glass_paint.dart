@@ -3,8 +3,8 @@ part of '../tasks_screen.dart';
 // Palette of the Tasks screen. All light: pearl glass, turquoise and gold (no black).
 const _titleInk = Color(0xFF0B5B66);
 const _bodyInk = Color(0xFF173A43);
-const _tealTop = Color(0xFF34CBC4);
-const _tealBottom = Color(0xFF0E9CA3);
+const _tealTop = Color(0xFF6FD8B3);
+const _tealBottom = Color(0xFF34B88A);
 const _goldLight = Color(0xFFFFEBB0);
 const _gold = Color(0xFFE9C36D);
 const _goldDeep = Color(0xFFC99A3C);
@@ -40,7 +40,7 @@ BoxDecoration _glassDecoration({double radius = 22}) => BoxDecoration(
 BoxDecoration _tealDecoration({double radius = 999}) => BoxDecoration(
   borderRadius: BorderRadius.circular(radius),
   gradient: _tealGradient,
-  boxShadow: const [BoxShadow(color: Color(0x6614B8A6), blurRadius: 16, offset: Offset(0, 5))],
+  boxShadow: const [BoxShadow(color: Color(0x6634B88A), blurRadius: 16, offset: Offset(0, 5))],
 );
 
 /// A thin gold ring around [child]. The ring is a gradient stroke painted over

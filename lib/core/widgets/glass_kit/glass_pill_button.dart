@@ -12,7 +12,7 @@ class GlassPillButton extends StatefulWidget {
     super.key,
     required this.label,
     required this.onPressed,
-    this.tone = DeepFocusVisuals.tealBright,
+    this.tone = DeepFocusVisuals.tealPrimary,
     this.height = 40,
     this.leading,
   });

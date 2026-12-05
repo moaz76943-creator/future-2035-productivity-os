@@ -83,17 +83,17 @@ abstract final class DeepFocusAssets {
 
 /// ثوابت الألوان والبطاقات الزجاجية (Future 2035 Organic Glass)
 abstract final class DeepFocusVisuals {
-  static const Color tealPrimary = Color(0xFF0D7A7E);
-  static const Color tealBright = Color(0xFF14B8A6);
-  static const Color aquaGlow = Color(0xFF14B8A6);
-  static const Color emeraldAccent = Color(0xFF14B8A6);
+  static const Color tealPrimary = Color(0xFF34B88A); // brand green
+  static const Color tealBright = Color(0xFF5CCFA6);
+  static const Color aquaGlow = Color(0xFF5CCFA6);
+  static const Color emeraldAccent = Color(0xFF5CCFA6);
   static const Color canvasLight = Color(0xFFF4F8FD);
   static const Color canvasSoft = Color(0xFFDFEBF8);
   // Approved palette board (pearl / glass / aqua / emerald / lavender / mint / gold / ink).
   static const Color pearl = Color(0xFFF4FAFF);
   static const Color glassBlue = Color(0xFFDFF2FE);
   static const Color aqua = Color(0xFF82DCE0);
-  static const Color emerald = Color(0xFF087F80);
+  static const Color emerald = Color(0xFF2FAE83);
   static const Color lavender = Color(0xFFE9E3FF);
   static const Color mint = Color(0xFFBFEEDC);
   static const Color gold = Color(0xFFE9C36D);
@@ -162,7 +162,7 @@ abstract final class DeepFocusVisuals {
       borderRadius: BorderRadius.circular(pillRadius),
       boxShadow: [
         ...edgeGlow(strength: 0.8),
-        const BoxShadow(color: Color(0x2E0D7A7E), blurRadius: 12, offset: Offset(0, 4)),
+        const BoxShadow(color: Color(0x2E34B88A), blurRadius: 12, offset: Offset(0, 4)),
       ],
     );
   }

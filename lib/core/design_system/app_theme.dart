@@ -10,6 +10,10 @@ part 'app_theme/lux_colors.dart';
 abstract final class AppTheme {
   static ThemeData build({required Brightness brightness, required Locale locale, Color? accent}) {
     final primary = accent ?? Palette.lagoon;
+    // Small text and thin icons in the accent need a deeper shade than the fills.
+    final primaryInk = accent == null
+        ? Palette.lagoonInk
+        : Color.lerp(primary, Palette.navy, 0.32)!;
     final dark = brightness == Brightness.dark;
     final lux = brightness == Brightness.dark ? LuxColors.dark : LuxColors.light;
     final family = AppFonts.primaryFor(locale);
@@ -51,21 +55,21 @@ abstract final class AppTheme {
       primary: primary,
       onPrimary: Palette.white,
       primaryContainer: accent == null
-          ? (dark ? const Color(0xFF123B3D) : const Color(0xFFDCEFEE))
+          ? (dark ? const Color(0xFF123B3D) : const Color(0xFFDDF3EA))
           : Color.alphaBlend(
               primary.withValues(alpha: dark ? 0.32 : 0.12),
               dark ? Palette.dusk : Palette.white,
             ),
       onPrimaryContainer: dark
           ? Palette.moon
-          : (accent == null ? const Color(0xFF0B4A4D) : Color.lerp(primary, Palette.navy, 0.5)!),
+          : (accent == null ? const Color(0xFF0F5C44) : Color.lerp(primary, Palette.navy, 0.5)!),
       secondary: Palette.seafoam,
       onSecondary: Palette.white,
       secondaryContainer: dark ? const Color(0xFF123B3D) : const Color(0xFFDCEFEE),
-      onSecondaryContainer: dark ? Palette.moon : const Color(0xFF0B4A4D),
+      onSecondaryContainer: dark ? Palette.moon : const Color(0xFF0F5C44),
       tertiary: Palette.turquoise,
       tertiaryContainer: dark ? const Color(0xFF0F3F40) : const Color(0xFFD5F3EF),
-      onTertiaryContainer: dark ? Palette.moon : const Color(0xFF0B4A4D),
+      onTertiaryContainer: dark ? Palette.moon : const Color(0xFF0F5C44),
       surfaceTint: Colors.transparent,
       inversePrimary: DeepFocusVisuals.tealBright,
       onTertiary: Palette.white,
@@ -131,7 +135,7 @@ abstract final class AppTheme {
         contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
         hintStyle: textTheme.bodyLarge!.copyWith(color: lux.ink3),
         labelStyle: textTheme.bodyMedium,
-        floatingLabelStyle: textTheme.labelMedium!.copyWith(color: primary),
+        floatingLabelStyle: textTheme.labelMedium!.copyWith(color: primaryInk),
         border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(Radii.md),
           borderSide: BorderSide.none,
@@ -176,7 +180,7 @@ abstract final class AppTheme {
         style: TextButton.styleFrom(
           minimumSize: const Size(48, kMinTouchTarget),
           shape: shape,
-          foregroundColor: primary,
+          foregroundColor: primaryInk,
           textStyle: textTheme.labelLarge,
         ),
       ),
@@ -219,7 +223,9 @@ abstract final class AppTheme {
       snackBarTheme: SnackBarThemeData(
         behavior: SnackBarBehavior.floating,
         // Light mode: a bright brand-green bar with white text, never a dark one.
-        backgroundColor: brightness == Brightness.dark ? Palette.moon : const Color(0xFF22A88E),
+        backgroundColor: brightness == Brightness.dark
+            ? Palette.moon
+            : Color.lerp(primary, Palette.navy, 0.1)!,
         contentTextStyle: textTheme.bodyMedium!.copyWith(
           color: brightness == Brightness.dark ? Palette.navy : Palette.white,
           fontWeight: FontWeight.w600,

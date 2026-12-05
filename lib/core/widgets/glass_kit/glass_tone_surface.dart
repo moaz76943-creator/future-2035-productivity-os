@@ -58,7 +58,7 @@ class GlassToneSurface extends StatelessWidget {
         ? Colors.white
         : Color.lerp(Color.lerp(t, Colors.white, 0.22), Colors.white, washed)!;
     final bottom = t == null ? const Color(0xFFF7FBFA) : Color.lerp(t, Colors.white, washed)!;
-    final shadow = t ?? const Color(0xFF1FA6A0);
+    final shadow = t ?? const Color(0xFF34B88A);
     Widget content = Padding(padding: padding, child: child);
     if (t != null) {
       final inks = onToneInks(theme.extension<LuxColors>()!);
@@ -143,7 +143,7 @@ class GlassSheetHeader extends StatelessWidget {
     required this.title,
     required this.icon,
     this.subtitle,
-    this.tone = const Color(0xFF22A88E),
+    this.tone = const Color(0xFF34B88A),
     this.trailing,
   });
 

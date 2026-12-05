@@ -1,8 +1,8 @@
 part of '../dashboard_screen.dart';
 
-/// The label band of all four cards: the deeper of the two greens the grid used
-/// to mix, so the four squares read as one calm family.
-const _bandGreen = Color(0xFF22A88E);
+/// The label band of all four cards: the app's one brand green, so the four
+/// squares read as one calm family with every other green button.
+const _bandGreen = Color(0xFF34B88A);
 
 /// Four big glass cards: new task, new note, agenda (add event) and new goal.
 class _QuickActions extends ConsumerWidget {
