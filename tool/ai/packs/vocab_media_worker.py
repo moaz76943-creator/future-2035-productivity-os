@@ -56,26 +56,55 @@ def is_concept_allowed(concept, policy):
 def collect_eligible_concepts(policy=None, limit=15):
     policy = policy if isinstance(policy, dict) else load_policy()
     seen, concepts = set(), []
+
     def add(v):
-        c = re.sub(r"\s+", " ", str(v or "")).strip().lower()
+        if not isinstance(v, str):
+            return
+        c = re.sub(r"\s+", " ", v).strip().lower()
         slug = re.sub(r"[^a-z0-9_-]+", "_", c).strip("_")
         if 2 <= len(c) <= 40 and re.match(r"^[a-z][a-z -]*$", c) and slug and slug not in seen and not (MEDIA_DIR / f"{slug}.webp").exists():
             seen.add(slug)
-            if is_concept_allowed(c, policy): concepts.append((slug, c))
+            if is_concept_allowed(c, policy):
+                concepts.append((slug, c))
+
+    def walk(obj):
+        if len(concepts) >= limit:
+            return
+        if isinstance(obj, str):
+            add(obj)
+        elif isinstance(obj, list):
+            for x in obj:
+                walk(x)
+                if len(concepts) >= limit:
+                    return
+        elif isinstance(obj, dict):
+            for k in ("concept", "en", "english", "word", "term", "front", "source", "text", "title", "lemma", "q"):
+                if k in obj:
+                    add(obj[k])
+            for v in obj.values():
+                if isinstance(v, (list, dict)):
+                    walk(v)
+                    if len(concepts) >= limit:
+                        return
+
     for fp in sorted(ROOT.rglob("*.csv")):
         with fp.open("r", encoding="utf-8", errors="ignore") as f:
             for r in csv.DictReader(f):
-                add(r.get("concept") or r.get("en") or r.get("english") or r.get("word") or r.get("term"))
-                if len(concepts) >= limit: return concepts
+                for k in ("concept", "en", "english", "word", "term", "front", "source", "text"):
+                    if r.get(k):
+                        add(r[k])
+                if len(concepts) >= limit:
+                    return concepts
+
     for jf in sorted((ROOT / "packs").glob("*.json")) if (ROOT / "packs").exists() else []:
-        if jf.name in ("media_policy.json", "media_manifest.json", "index.json", "manifest.json"): continue
+        if jf.name in ("media_policy.json", "media_manifest.json", "index.json", "manifest.json"):
+            continue
         try:
-            d = json.loads(jf.read_text(encoding="utf-8", errors="ignore"))
-            rows = d if isinstance(d, list) else next((d[k] for k in ("items","words","cards","entries","vocab","data") if isinstance(d.get(k), list)), [])
-            for r in rows:
-                add(r if isinstance(r, str) else (r.get("concept") or r.get("en") or r.get("word") or r.get("term")) if isinstance(r, dict) else "")
-                if len(concepts) >= limit: return concepts
-        except Exception: pass
+            walk(json.loads(jf.read_text(encoding="utf-8", errors="ignore")))
+            if len(concepts) >= limit:
+                return concepts
+        except Exception:
+            pass
     return concepts
 
 def rotate_models_then_keys(models, keys, fn):
