@@ -40,3 +40,7 @@ Try `flutter pub outdated` for more information.
 Analyzing future-2035-productivity-os...                        
 
 warning • Unused import: '../../../cor
+- 09:05 improve dropped by gates: failed: flutter analyze: Analyzing future-2035-productivity-os...                        
+
+warning • Unused import: '../../../core/ids.dart'. Try removing the import directive • lib/features/calendar/domain/create_event_use_case.dart:1:8 • unused_import
+warning • The value of the field '_clock' isn'
