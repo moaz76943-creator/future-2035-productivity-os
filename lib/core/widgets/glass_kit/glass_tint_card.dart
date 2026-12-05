@@ -7,7 +7,7 @@ import 'glass_glyph_tile.dart';
 /// white text, the same finish as the glass icon tiles. The icon sits in a
 /// white [GlassGlyphTile] at the reading start, [title] and [subtitle] in the
 /// middle, [trailing] at the end. The whole card is the tap target, so it
-/// stays at least 56dp high; long text wraps and the card grows.
+/// stays at least 84dp high; long text wraps and the card grows.
 class GlassTintCard extends StatelessWidget {
   const GlassTintCard({
     super.key,
@@ -42,11 +42,11 @@ class GlassTintCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final text = Theme.of(context).textTheme;
-    final radius = BorderRadius.circular(24);
+    final radius = BorderRadius.circular(26);
     const shadow = Shadow(color: Color(0x33000000), blurRadius: 2, offset: Offset(0, 1));
     final start =
         leading ??
-        (icon == null ? null : GlassGlyphTile(tone: tone, size: 46, soft: true, glyph: Icon(icon)));
+        (icon == null ? null : GlassGlyphTile(tone: tone, size: 54, soft: true, glyph: Icon(icon)));
     return Semantics(
       container: true,
       button: onTap != null,
@@ -105,12 +105,12 @@ class GlassTintCard extends StatelessWidget {
                 child: InkWell(
                   onTap: onTap,
                   child: ConstrainedBox(
-                    constraints: const BoxConstraints(minHeight: 56),
+                    constraints: const BoxConstraints(minHeight: 84),
                     child: Padding(
-                      padding: const EdgeInsetsDirectional.fromSTEB(14, 12, 14, 12),
+                      padding: const EdgeInsetsDirectional.fromSTEB(16, 14, 16, 14),
                       child: Row(
                         children: [
-                          if (start != null) ...[start, const SizedBox(width: 12)],
+                          if (start != null) ...[start, const SizedBox(width: 14)],
                           Expanded(
                             child: Column(
                               mainAxisSize: MainAxisSize.min,
@@ -118,7 +118,7 @@ class GlassTintCard extends StatelessWidget {
                               children: [
                                 Text(
                                   title,
-                                  style: text.titleMedium?.copyWith(
+                                  style: text.titleLarge?.copyWith(
                                     color: Colors.white,
                                     fontWeight: FontWeight.w700,
                                     shadows: const [shadow],
@@ -129,7 +129,7 @@ class GlassTintCard extends StatelessWidget {
                                     padding: const EdgeInsets.only(top: 2),
                                     child: Text(
                                       subtitle!,
-                                      style: text.bodySmall?.copyWith(
+                                      style: text.bodyMedium?.copyWith(
                                         color: Colors.white.withValues(alpha: 0.95),
                                         shadows: const [shadow],
                                       ),

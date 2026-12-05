@@ -24,13 +24,7 @@ class _HomeBanners extends ConsumerWidget {
         ? l10n.habitsNothingToday
         : l10n.habitsTodaySummary(habitsDone, habits.length);
 
-    Widget banner(
-      String key,
-      _BannerArt art,
-      String title,
-      String subtitle,
-      String route,
-    ) =>
+    Widget banner(String key, _BannerArt art, String title, String subtitle, String route) =>
         Padding(
           padding: const EdgeInsets.only(top: Space.sm),
           child: _HomeBanner(
@@ -63,13 +57,7 @@ class _HomeBanners extends ConsumerWidget {
                 l10n.goalTitleHint,
                 Routes.goals,
               ),
-              banner(
-                'homeBannerNotes',
-                _BannerArt.notes,
-                l10n.notesTitle,
-                notesSub,
-                Routes.notes,
-              ),
+              banner('homeBannerNotes', _BannerArt.notes, l10n.notesTitle, notesSub, Routes.notes),
               banner(
                 'homeBannerHabits',
                 _BannerArt.habits,
@@ -97,13 +85,13 @@ class _HomeBanners extends ConsumerWidget {
 /// (no stretch, no crop). [textFlex] is the share (out of 100) of the clean
 /// area next to the artwork that holds text.
 enum _BannerArt {
-  calendar(DeepFocusAssets.bannerCalendar, 2222, 710, 42),
-  goals(DeepFocusAssets.bannerGoals, 2102, 672, 50),
-  notes(DeepFocusAssets.bannerNotes, 2122, 678, 35),
-  habits(DeepFocusAssets.bannerHabits, 2094, 669, 54),
-  sounds(DeepFocusAssets.bannerSounds, 2120, 677, 40);
+  calendar(DeepFocusAssets.bannerCalendar, 2222, 710, 42, Color(0xFF2F86C8)),
+  goals(DeepFocusAssets.bannerGoals, 2102, 672, 50, Color(0xFF15958F)),
+  notes(DeepFocusAssets.bannerNotes, 2122, 678, 35, Color(0xFF6B5FD0)),
+  habits(DeepFocusAssets.bannerHabits, 2094, 669, 54, Color(0xFF2CA67E)),
+  sounds(DeepFocusAssets.bannerSounds, 2120, 677, 40, Color(0xFF1C8AB8));
 
-  const _BannerArt(this.asset, this.width, this.height, this.textFlex);
+  const _BannerArt(this.asset, this.width, this.height, this.textFlex, this.tone);
 
   /// Corner radius of the artwork in source pixels.
   static const double cornerPx = 150;
@@ -112,6 +100,9 @@ enum _BannerArt {
   final int width;
   final int height;
   final int textFlex;
+
+  /// The scrim colour behind the white text.
+  final Color tone;
 }
 
 /// Shared card frame for every picture banner: exact art ratio, corner radius
@@ -165,6 +156,8 @@ class _BannerFrame extends StatelessWidget {
   }
 }
 
+const _textShadow = [Shadow(color: Color(0x40000000), blurRadius: 3, offset: Offset(0, 1))];
+
 /// The 3D artwork sits on the left. In RTL the text takes the clean right
 /// side as is; in LTR only the picture is mirrored so the text (at the start
 /// side, from [Directionality.of]) never covers the artwork.
@@ -205,6 +198,21 @@ class _HomeBanner extends StatelessWidget {
           fit: StackFit.expand,
           children: [
             ltr ? Transform.flip(flipX: true, child: image) : image,
+            // Soft tone scrim on the text side only, fading out before the art.
+            DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: AlignmentDirectional.centerStart,
+                  end: AlignmentDirectional.centerEnd,
+                  colors: [
+                    art.tone.withValues(alpha: 0.88),
+                    art.tone.withValues(alpha: 0.6),
+                    art.tone.withValues(alpha: 0),
+                  ],
+                  stops: [0, (art.textFlex + 4) / 100, (art.textFlex + 16) / 100],
+                ),
+              ),
+            ),
             IgnorePointer(
               child: Padding(
                 padding: const EdgeInsetsDirectional.only(start: Space.md, end: Space.sm),
@@ -228,8 +236,9 @@ class _HomeBanner extends StatelessWidget {
                                   maxLines: 1,
                                   overflow: TextOverflow.ellipsis,
                                   style: context.text.titleMedium?.copyWith(
-                                    color: DeepFocusVisuals.textDark,
+                                    color: Colors.white,
                                     fontWeight: FontWeight.w700,
+                                    shadows: _textShadow,
                                   ),
                                 ),
                                 const SizedBox(height: 2),
@@ -238,7 +247,8 @@ class _HomeBanner extends StatelessWidget {
                                   maxLines: 3,
                                   overflow: TextOverflow.ellipsis,
                                   style: context.text.bodySmall?.copyWith(
-                                    color: DeepFocusVisuals.textDark.withValues(alpha: 0.82),
+                                    color: Colors.white.withValues(alpha: 0.95),
+                                    shadows: _textShadow,
                                   ),
                                 ),
                               ],

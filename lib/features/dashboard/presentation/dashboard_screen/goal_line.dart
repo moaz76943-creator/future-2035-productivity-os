@@ -208,7 +208,7 @@ class _Section extends StatelessWidget {
         ),
       ),
       Padding(
-        padding: const EdgeInsets.symmetric(horizontal: Space.page),
+        padding: const EdgeInsets.symmetric(horizontal: Space.md),
         child: child,
       ),
     ],

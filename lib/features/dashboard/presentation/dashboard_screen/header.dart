@@ -85,7 +85,7 @@ class _FocusSection extends ConsumerWidget {
     final ratio = target <= 0 ? 0.0 : (seconds / (target * 60)).clamp(0.0, 1.0);
     final fmt = context.fmt;
     return Padding(
-      padding: const EdgeInsets.fromLTRB(Space.page, Space.lg, Space.page, 0),
+      padding: const EdgeInsets.fromLTRB(Space.md, Space.lg, Space.md, 0),
       child: GlassTintCard(
         tone: GlassTintCard.teal,
         title: l10n.dashFocusToday,

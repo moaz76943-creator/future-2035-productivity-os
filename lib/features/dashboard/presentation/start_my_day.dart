@@ -36,7 +36,7 @@ class StartMyDayCard extends ConsumerWidget {
     if (ref.watch(dayStartedProvider).value ?? true) return const SizedBox.shrink();
     final l10n = context.l10n;
     return Padding(
-      padding: const EdgeInsets.fromLTRB(Space.page, Space.xs, Space.page, Space.xs),
+      padding: const EdgeInsets.fromLTRB(Space.md, Space.xs, Space.md, Space.xs),
       child: GlassTintCard(
         key: const Key('startMyDay'),
         tone: GlassTintCard.rose,

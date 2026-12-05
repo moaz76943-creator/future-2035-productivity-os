@@ -18,7 +18,7 @@ import 'preview_targets.dart';
 /// Draws the screen at 390x844, devicePixelRatio 1.0 with the real app fonts,
 /// once RTL (ar) and once LTR (en), into /tmp/preview_rtl.png and
 /// /tmp/preview_ltr.png (override the folder with PREVIEW_OUT), and prints a
-/// Geometry & Layout Audit. PREVIEW_SCROLL=<dp> scrolls the first list down
+/// Geometry & Layout Audit. `PREVIEW_SCROLL=dp` scrolls the first list down
 /// before the shot (to see the lower part of a long screen). Skipped when
 /// PREVIEW_TARGET is not set.
 void main() {

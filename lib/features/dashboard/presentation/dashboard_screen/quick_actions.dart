@@ -1,5 +1,9 @@
 part of '../dashboard_screen.dart';
 
+/// The four label bands: a family of calm greens, one slightly different
+/// each, so the grid feels alive without a rainbow.
+const _greens = [Color(0xFF2FBF8F), Color(0xFF27B39F), Color(0xFF3DB97C), Color(0xFF22A88E)];
+
 /// Four big glass cards: new task, new note, agenda (add event) and new goal.
 class _QuickActions extends ConsumerWidget {
   const _QuickActions();
@@ -7,15 +11,20 @@ class _QuickActions extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = context.l10n;
-    Widget action(String key, String label, String asset, Future<void> Function() onTap) =>
-        Expanded(
-          child: Semantics(
-            button: true,
-            label: label,
-            excludeSemantics: true,
-            child: _ActionArt(key: Key(key), asset: asset, label: label, onTap: onTap),
-          ),
-        );
+    Widget action(
+      String key,
+      String label,
+      String asset,
+      Color tone,
+      Future<void> Function() onTap,
+    ) => Expanded(
+      child: Semantics(
+        button: true,
+        label: label,
+        excludeSemantics: true,
+        child: _ActionArt(key: Key(key), asset: asset, label: label, tone: tone, onTap: onTap),
+      ),
+    );
     Future<void> go(String route) async {
       await context.push<void>(route);
     }
@@ -40,12 +49,19 @@ class _QuickActions extends ConsumerWidget {
                   'dashActionTask',
                   l10n.quickAddTask,
                   DeepFocusAssets.quickTask,
+                  _greens[0],
                   () => go(Routes.taskNew),
                 ),
-                action('dashActionNote', l10n.quickAddNote, DeepFocusAssets.quickNote, () async {
-                  final id = await ref.read(notesRepositoryProvider).create();
-                  if (context.mounted) await context.push<void>(Routes.note(id));
-                }),
+                action(
+                  'dashActionNote',
+                  l10n.quickAddNote,
+                  DeepFocusAssets.quickNote,
+                  _greens[1],
+                  () async {
+                    final id = await ref.read(notesRepositoryProvider).create();
+                    if (context.mounted) await context.push<void>(Routes.note(id));
+                  },
+                ),
               ]),
               const SizedBox(height: Space.sm),
               row([
@@ -53,11 +69,18 @@ class _QuickActions extends ConsumerWidget {
                   'dashActionAgenda',
                   l10n.dashAgenda,
                   DeepFocusAssets.quickEvent,
+                  _greens[2],
                   () => go(Routes.eventNew),
                 ),
-                action('dashActionGoal', l10n.goalNew, DeepFocusAssets.quickGoal, () async {
-                  await showGoalEditor(context);
-                }),
+                action(
+                  'dashActionGoal',
+                  l10n.goalNew,
+                  DeepFocusAssets.quickGoal,
+                  _greens[3],
+                  () async {
+                    await showGoalEditor(context);
+                  },
+                ),
               ]),
             ],
           ),
@@ -68,13 +91,20 @@ class _QuickActions extends ConsumerWidget {
 }
 
 /// 720x468 art that already carries its own frame and glow. The label sits
-/// in white on a soft teal band under the picture (never dark),
+/// in white on a soft green band under the picture (never dark),
 /// one line, like the Focus card below.
 class _ActionArt extends StatelessWidget {
-  const _ActionArt({super.key, required this.asset, required this.label, required this.onTap});
+  const _ActionArt({
+    super.key,
+    required this.asset,
+    required this.label,
+    required this.tone,
+    required this.onTap,
+  });
 
   final String asset;
   final String label;
+  final Color tone;
   final Future<void> Function() onTap;
 
   @override
@@ -108,18 +138,18 @@ class _ActionArt extends StatelessWidget {
                 ),
                 // The label band under the picture: soft teal glass, white text.
                 DecoratedBox(
-                  decoration: const BoxDecoration(
+                  decoration: BoxDecoration(
                     gradient: LinearGradient(
                       begin: Alignment.topCenter,
                       end: Alignment.bottomCenter,
-                      colors: [Color(0xFF3CBDB6), Color(0xFF1FA6A0)],
+                      colors: [Color.lerp(tone, Colors.white, 0.18)!, tone],
                     ),
                   ),
                   // One fixed band height whatever the script or font, so all four
                   // cards stay the same size.
                   child: SizedBox(
                     width: double.infinity,
-                    height: MediaQuery.textScalerOf(context).scale(15) * 1.4 + 18,
+                    height: MediaQuery.textScalerOf(context).scale(17) * 1.4 + 20,
                     child: Padding(
                       padding: const EdgeInsets.symmetric(horizontal: Space.sm),
                       child: FittedBox(
@@ -127,7 +157,7 @@ class _ActionArt extends StatelessWidget {
                         child: Text(
                           label,
                           maxLines: 1,
-                          style: context.text.titleSmall?.copyWith(
+                          style: context.text.titleMedium?.copyWith(
                             color: Colors.white,
                             fontWeight: FontWeight.w700,
                             shadows: const [
