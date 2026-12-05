@@ -634,7 +634,6 @@
   "startupErrorRetry": "மீண்டும் முயல்",
   "flashcardsDueBanner": "{count, plural, =1{1 கார்டு மீள்பார்வைக்கு உள்ளது} other{{count} கார்டுகள் மீள்பார்வைக்கு உள்ளன}}",
   "flashcardsDueCount": "{count} இறுதி",
-  "flashcardsNewCount": "{count} புதியவை",
   "flashcardsMatureRing": "பழகிய கார்டுகள்: {percent}",
   "flashcardsValidationNonNegative": "0 அல்லது அதற்கு மேல் உள்ளிடவும்",
   "flashcardsSearchCards": "கார்டுகளைத் தேடு",

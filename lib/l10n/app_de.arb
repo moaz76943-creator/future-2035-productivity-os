@@ -634,7 +634,6 @@
   "startupErrorRetry": "Erneut versuchen",
   "flashcardsDueBanner": "{count, plural, =1{1 Karte ist zur Wiederholung fällig} other{{count} Karten sind zur Wiederholung fällig}}",
   "flashcardsDueCount": "{count} fällig",
-  "flashcardsNewCount": "{count} neu",
   "flashcardsMatureRing": "Gefestigte Karten: {percent}",
   "flashcardsValidationNonNegative": "Gib 0 oder mehr ein",
   "flashcardsSearchCards": "Karten durchsuchen",

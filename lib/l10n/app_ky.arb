@@ -634,7 +634,6 @@
   "startupErrorRetry": "Кайра аракет кылуу",
   "flashcardsDueBanner": "{count, plural, =1{1 карточканы кайталоо убагы келди} other{{count} карточканы кайталоо убагы келди}}",
   "flashcardsDueCount": "{count} кезекте",
-  "flashcardsNewCount": "{count} жаңы",
   "flashcardsMatureRing": "Бышып жетилген карточкалар: {percent}",
   "flashcardsValidationNonNegative": "0 же андан көп киргизиңиз",
   "flashcardsSearchCards": "Карточкаларды издөө",

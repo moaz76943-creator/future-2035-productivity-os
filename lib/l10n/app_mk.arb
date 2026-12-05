@@ -634,7 +634,6 @@
   "startupErrorRetry": "Обиди се повторно",
   "flashcardsDueBanner": "{count, plural, one{{count} картичка чека повторување} other{{count} картички чекаат повторување}}",
   "flashcardsDueCount": "За повторување: {count}",
-  "flashcardsNewCount": "Нови: {count}",
   "flashcardsMatureRing": "Научени картички: {percent}",
   "flashcardsValidationNonNegative": "Внесете 0 или повеќе",
   "flashcardsSearchCards": "Барај картички",

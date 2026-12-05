@@ -22,9 +22,14 @@ enum DeckCover {
     return null;
   }
 
+  /// Covers for decks that are not a level: the English B1 book carries "B1"
+  /// in its picture, so it is left to an explicit choice (a level deck wears a
+  /// level icon, see `DeckLevelIcon`).
+  static const _generic = [dailyWords, chemistry, worldCapitals];
+
   /// Stable pick for a deck id: the same deck always wears the same cover, and
-  /// ids spread over all covers (no name or language is looked at).
-  static DeckCover defaultFor(String deckId) => values[deckSlot(deckId) % values.length];
+  /// ids spread over the generic covers (no name or language is looked at).
+  static DeckCover defaultFor(String deckId) => _generic[deckSlot(deckId) % _generic.length];
 }
 
 /// A small stable number made from a deck id (used to pick its cover and the

@@ -19,6 +19,7 @@ import '../application/flashcards_providers.dart';
 import '../domain/world_languages.dart';
 import 'deck_tile_actions.dart';
 import 'widgets/deck_cover.dart';
+import 'widgets/deck_level_icon.dart';
 import 'widgets/starter_sheet.dart';
 import 'widgets/word_packs_sheet.dart';
 import 'widgets/study_summary.dart';
@@ -62,7 +63,7 @@ class DecksScreen extends ConsumerWidget {
         onSearch: () => context.push(Routes.cardSearch),
         onMenu: (v) => _onMenu(context, ref, v),
       ),
-      floatingActionButton: _NewDeckButton(onPressed: () => _createDeck(context, ref)),
+      footer: _NewDeckButton(onPressed: () => _createDeck(context, ref)),
       slivers: [
         SliverAsyncValueView<List<DeckRow>>(
           value: decks,

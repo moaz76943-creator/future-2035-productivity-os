@@ -634,7 +634,6 @@
   "startupErrorRetry": "Prøv igen",
   "flashcardsDueBanner": "{count, plural, =1{1 kort venter på repetition} other{{count} kort venter på repetition}}",
   "flashcardsDueCount": "{count} til repetition",
-  "flashcardsNewCount": "{count} nye",
   "flashcardsMatureRing": "Lærte kort: {percent}",
   "flashcardsValidationNonNegative": "Skriv 0 eller mere",
   "flashcardsSearchCards": "Søg i kort",

@@ -634,7 +634,6 @@
   "startupErrorRetry": "නැවත උත්සාහ කරන්න",
   "flashcardsDueBanner": "{count, plural, =0{කාඩ් {count}ක් පුනරීක්ෂණයට නියමිතයි} =1{කාඩ් 1ක් පුනරීක්ෂණයට නියමිතයි} other{කාඩ් {count}ක් පුනරීක්ෂණයට නියමිතයි}}",
   "flashcardsDueCount": "නියමිත {count}",
-  "flashcardsNewCount": "නව {count}",
   "flashcardsMatureRing": "පරිණත කාඩ්: {percent}",
   "flashcardsValidationNonNegative": "0 හෝ වැඩි අගයක් ඇතුළත් කරන්න",
   "flashcardsSearchCards": "කාඩ් සොයන්න",

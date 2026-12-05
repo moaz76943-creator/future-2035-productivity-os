@@ -634,7 +634,6 @@
   "startupErrorRetry": "Қайталау",
   "flashcardsDueBanner": "{count, plural, =1{1 карточканы қайталау уақыты келді} other{{count} карточканы қайталау уақыты келді}}",
   "flashcardsDueCount": "{count} кезекте",
-  "flashcardsNewCount": "{count} жаңа",
   "flashcardsMatureRing": "Пісіп-жетілген карточкалар: {percent}",
   "flashcardsValidationNonNegative": "0 немесе одан көп енгізіңіз",
   "flashcardsSearchCards": "Карточкаларды іздеу",

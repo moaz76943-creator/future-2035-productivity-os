@@ -7,8 +7,7 @@ import '../../../app/routing/routes.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
-import '../../../core/theme/deep_focus_visuals.dart';
-import '../../../core/widgets/deep_focus_glass.dart';
+import '../../../core/widgets/glass_kit/glass_kit.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../flashcards/application/flashcards_providers.dart';
 import '../../focus/application/focus_controller.dart';
@@ -37,33 +36,15 @@ class StartMyDayCard extends ConsumerWidget {
     if (ref.watch(dayStartedProvider).value ?? true) return const SizedBox.shrink();
     final l10n = context.l10n;
     return Padding(
-      padding: const EdgeInsets.fromLTRB(Space.page, Space.xs, Space.page, Space.xs),
-      child: DeepFocusGlassCard(
+      padding: const EdgeInsets.fromLTRB(Space.md, Space.xs, Space.md, Space.xs),
+      child: GlassTintCard(
         key: const Key('startMyDay'),
+        tone: GlassTintCard.rose,
+        icon: Icons.wb_twilight_rounded,
+        title: l10n.myDayTitle,
+        subtitle: l10n.myDayHint,
+        trailing: const Icon(Icons.chevron_right_rounded, color: Colors.white),
         onTap: () => showStartMyDay(context),
-        child: Row(
-          children: [
-            const DeepFocusAssetIcon(
-              assetPath: DeepFocusAssets.startMyDay,
-              size: 44,
-              fallbackIcon: Icons.wb_twilight_rounded,
-            ),
-            const SizedBox(width: Space.md),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(l10n.myDayTitle, style: context.text.titleMedium),
-                  Text(
-                    l10n.myDayHint,
-                    style: context.text.bodySmall?.copyWith(color: context.lux.ink2),
-                  ),
-                ],
-              ),
-            ),
-            const Icon(Icons.chevron_right_rounded),
-          ],
-        ),
       ),
     );
   }
