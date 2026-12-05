@@ -6,6 +6,8 @@ import '../data/events_repository.dart';
 ///
 /// Encapsulates validation rules and coordinates with the repository.
 /// Keeps business logic out of the data and presentation layers.
+/// 
+/// Framework-agnostic: no Riverpod or Flutter imports.
 class CreateEventUseCase {
   const CreateEventUseCase(this._repository, this._clock);
 
@@ -22,11 +24,3 @@ class CreateEventUseCase {
     return id;
   }
 }
-
-/// Provider for the use case. Wire it in application layer providers.
-final createEventUseCaseProvider = Provider<CreateEventUseCase>((ref) {
-  return CreateEventUseCase(
-    ref.watch(eventsRepositoryProvider),
-    ref.watch(clockProvider),
-  );
-});
