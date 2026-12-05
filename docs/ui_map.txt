@@ -99,10 +99,10 @@
    220 lib/features/backup/presentation/backup_dialogs.dart  [_PasswordDialog,_PasswordDialogState,_EraseDialog]
    110 lib/features/backup/presentation/backup_flows.dart
    219 lib/features/calendar/application/calendar_layout.dart  [CalendarView,DateRange,CalendarMath]
-    69 lib/features/calendar/application/calendar_providers.dart
+    66 lib/features/calendar/application/calendar_providers.dart
     62 lib/features/calendar/application/hijri_month.dart  [HijriMonth]
    172 lib/features/calendar/data/events_repository.dart  [EventKind,EventDraft,EventOccurrence]
-    26 lib/features/calendar/domain/create_event_use_case.dart  [CreateEventUseCase]
+    23 lib/features/calendar/domain/create_event_use_case.dart  [CreateEventUseCase]
    227 lib/features/calendar/presentation/calendar_screen/calendar_body.dart  [_CalendarBodies]
    219 lib/features/calendar/presentation/calendar_screen/calendar_screen_state.dart  [_CalendarPageState]
     55 lib/features/calendar/presentation/calendar_screen.dart  [CalendarScreen,_CalendarPage]
