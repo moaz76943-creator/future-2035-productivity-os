@@ -44,3 +44,10 @@ warning • Unused import: '../../../cor
 
 warning • Unused import: '../../../core/ids.dart'. Try removing the import directive • lib/features/calendar/domain/create_event_use_case.dart:1:8 • unused_import
 warning • The value of the field '_clock' isn'
+- 10:07 tests dropped by gates: failed: flutter analyze:   xml 7.1.0 (7.2.0 available)
+Got dependencies!
+25 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing future-2035-productivity-os...                        
+
+warning • Unused import: '../../../cor
