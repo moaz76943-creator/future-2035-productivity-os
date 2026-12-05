@@ -47,7 +47,7 @@ void main() {
         var taps = 0;
         await tester.pumpWidget(
           _host(
-            GlassPillButton(label: 'Start', height: 50, onPressed: () => taps++),
+            Center(child: GlassPillButton(label: 'Start', height: 50, onPressed: () => taps++)),
             dir,
           ),
         );

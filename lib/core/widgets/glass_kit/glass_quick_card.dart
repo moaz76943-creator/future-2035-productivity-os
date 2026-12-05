@@ -49,29 +49,40 @@ class GlassQuickCard extends StatelessWidget {
                         GlassArtImage(icon, height: h * 0.56),
                         SizedBox(width: h * 0.16),
                         Expanded(
-                          child: Column(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Text(
-                                title,
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
-                                style: text.titleSmall?.copyWith(
-                                  color: DeepFocusVisuals.inkDeep,
-                                  fontWeight: FontWeight.w800,
+                          // Large system fonts scale the text block down inside the
+                          // fixed-ratio art instead of overflowing it.
+                          child: LayoutBuilder(
+                            builder: (context, textBox) => FittedBox(
+                              fit: BoxFit.scaleDown,
+                              alignment: AlignmentDirectional.centerStart,
+                              child: SizedBox(
+                                width: textBox.maxWidth,
+                                child: Column(
+                                  mainAxisSize: MainAxisSize.min,
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      title,
+                                      maxLines: 1,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: text.titleSmall?.copyWith(
+                                        color: DeepFocusVisuals.inkDeep,
+                                        fontWeight: FontWeight.w800,
+                                      ),
+                                    ),
+                                    if (subtitle != null)
+                                      Text(
+                                        subtitle!,
+                                        maxLines: 2,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: text.bodySmall?.copyWith(
+                                          color: DeepFocusVisuals.textMuted,
+                                        ),
+                                      ),
+                                  ],
                                 ),
                               ),
-                              if (subtitle != null)
-                                Text(
-                                  subtitle!,
-                                  maxLines: 2,
-                                  overflow: TextOverflow.ellipsis,
-                                  style: text.bodySmall?.copyWith(
-                                    color: DeepFocusVisuals.textMuted,
-                                  ),
-                                ),
-                            ],
+                            ),
                           ),
                         ),
                       ],
