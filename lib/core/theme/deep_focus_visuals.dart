@@ -75,6 +75,12 @@ abstract final class DeepFocusAssets {
   static const String decorBlossomCorner = 'assets/images/scenery/decor_blossom_corner.webp';
   static const String decorLotusBottom = 'assets/images/scenery/decor_lotus_bottom.webp';
 
+  // Tasks screen: tall light landscape, white jasmine branch (transparent) and the
+  // glass dome over an open book (transparent) shown when the list is empty.
+  static const String tasksVerticalBg = 'assets/images/scenery/tasks_vertical_bg.webp';
+  static const String tasksJasmineBranch = 'assets/images/scenery/tasks_jasmine_branch.webp';
+  static const String tasksDomeBook = 'assets/images/empty/tasks_dome_book.webp';
+
   static const String emptyTasks = 'assets/images/empty/empty_tasks.webp';
   static const String emptyFlashcards = 'assets/images/empty/empty_flashcards.webp';
   static const String emptyFocusHistory = 'assets/images/empty/empty_focus_history.webp';
