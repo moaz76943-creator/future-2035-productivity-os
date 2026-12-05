@@ -50,7 +50,7 @@ dfgo() {
 }
 
 dfgetapk() {
-  rm -rf ~/df_builds/* /sdcard/Download/DeepFocus*.apk
+  sleep 4; rm -rf ~/df_builds/* /sdcard/Download/DeepFocus*.apk
   cd ~/projects/future-2035-productivity-os
   rid=$(gh run list --branch claude-dev --workflow "Android APK CI" --limit 1 --json databaseId --jq ".[0].databaseId // empty")
   [ -n "$rid" ] && gh run watch "$rid"
