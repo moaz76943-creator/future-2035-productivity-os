@@ -17,7 +17,7 @@ List<PopupMenuEntry<String>> _appsMenu(AppLocalizations l10n) => [
         children: [
           Icon(icon, size: 20),
           const SizedBox(width: Space.sm),
-          Text(label),
+          Flexible(child: Text(label, overflow: TextOverflow.ellipsis)),
         ],
       ),
     ),
@@ -30,13 +30,16 @@ List<PopupMenuEntry<String>> _appsMenu(AppLocalizations l10n) => [
 class _MountainHeader extends StatelessWidget {
   const _MountainHeader();
 
-  static const _art = 150.0;
+  /// The picture is 1200x675: shown whole at the full width (nothing cut off at the
+  /// sides or the bottom), and never shorter than the status bar plus the buttons.
+  static const _ratio = 675 / 1200;
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final top = MediaQuery.paddingOf(context).top;
-    final height = top + _art;
+    final width = MediaQuery.sizeOf(context).width;
+    final height = math.max(width * _ratio, top + 150);
     return SizedBox(
       height: height,
       child: Stack(
@@ -48,15 +51,16 @@ class _MountainHeader extends StatelessWidget {
               shaderCallback: (r) => const LinearGradient(
                 begin: Alignment.topCenter,
                 end: Alignment.bottomCenter,
-                colors: [Colors.white, Colors.white, Color(0x00FFFFFF)],
-                stops: [0, 0.72, 1],
+                // Eased: the forest line stays whole, only the last fifth melts into the page.
+                colors: [Colors.white, Colors.white, Color(0x99FFFFFF), Color(0x00FFFFFF)],
+                stops: [0, 0.78, 0.92, 1],
               ).createShader(r),
               child: Image.asset(
                 DeepFocusAssets.homeHeaderBg,
                 filterQuality: FilterQuality.high,
                 isAntiAlias: true,
                 fit: BoxFit.cover,
-                alignment: const Alignment(0, 0.7),
+                alignment: Alignment.bottomCenter,
                 errorBuilder: (_, _, _) =>
                     CustomPaint(painter: LandscapePainter(dark: context.lux.isDark)),
               ),
@@ -83,6 +87,7 @@ class _MountainHeader extends StatelessWidget {
                     ),
                   ),
                   const Spacer(),
+                  const BackupShieldButton(),
                   GlassCircleButton(
                     semanticLabel: l10n.moduleSearch,
                     icon: const Icon(Icons.search_rounded),

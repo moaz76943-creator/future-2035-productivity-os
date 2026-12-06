@@ -6,6 +6,7 @@ import '../../core/design_system/tokens.dart';
 import '../../core/theme/deep_focus_visuals.dart';
 import '../../core/widgets/deep_focus_glass.dart';
 import '../localization/app_format.dart';
+import 'banner_slot.dart';
 import 'nav_icons.dart';
 import 'nav_tile.dart';
 import '../../core/ads/bottom_banner_ad_widget.dart';
@@ -94,7 +95,7 @@ class AppShell extends StatelessWidget {
                     ),
                   ),
                 ),
-                const BottomBannerAdWidget(useProductionUnit: true),
+                const BannerSlot(child: BottomBannerAdWidget(useProductionUnit: true)),
               ],
             ),
           ),
@@ -109,8 +110,10 @@ class AppShell extends StatelessWidget {
 class ShellScope extends InheritedWidget {
   const ShellScope({super.key, required super.child});
 
-  /// Height of the floating navigation bar including its outer margin.
-  static const navHeight = 68.0 + Space.sm + 50.0; // navigation + standard banner slot
+  /// Height of the floating navigation bar including its outer margin and the fixed
+  /// banner slot under it: the most space the bottom of the shell can ever take, so
+  /// pages reserve exactly this much at their end.
+  static const navHeight = 68.0 + Space.xs + Space.sm + BannerSlot.height;
 
   static bool of(BuildContext context) =>
       context.getInheritedWidgetOfExactType<ShellScope>() != null;

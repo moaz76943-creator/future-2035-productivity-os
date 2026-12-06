@@ -25,6 +25,9 @@ void main() {
       );
       expect(find.text(l10n.flashEmptyTitle), findsOneWidget);
 
+      // The button closes the scrolling page: bring it into view like a user would.
+      await tester.ensureVisible(find.byKey(const Key('newDeckFab')));
+      await settle(tester);
       await tester.tap(find.byKey(const Key('newDeckFab')));
       await settle(tester);
       // Empty name is rejected.

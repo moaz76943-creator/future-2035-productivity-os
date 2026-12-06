@@ -35,4 +35,20 @@ void main() {
     expect(find.byIcon(Icons.shield_outlined), findsOneWidget);
     await closeEnv(tester, env);
   });
+
+  testWidgets('the shield opens the backup center with every backup action in one place', (
+    tester,
+  ) async {
+    final env = TestEnv();
+    await pumpScreen(tester, const DecksScreen(), env: env);
+    await settle(tester);
+
+    await tester.tap(find.byKey(const Key('backupShield')));
+    await settle(tester);
+
+    expect(find.byKey(const Key('backupCenterNow')), findsOneWidget);
+    expect(find.byKey(const Key('backupCenterRestore')), findsOneWidget);
+    expect(find.byKey(const Key('backupCenterAuto')), findsOneWidget);
+    await closeEnv(tester, env);
+  });
 }

@@ -15,6 +15,7 @@ class GlassHeaderCard extends StatelessWidget {
     this.leading,
     this.icon = Icons.style_rounded,
     this.tone = const Color(0xFF2BB4D3),
+    this.large = false,
   });
 
   final String title;
@@ -29,6 +30,9 @@ class GlassHeaderCard extends StatelessWidget {
   /// The glass tile at the reading start.
   final IconData icon;
   final Color tone;
+
+  /// The page's main box: a bigger tile and title, with the actions on their own row.
+  final bool large;
 
   @override
   Widget build(BuildContext context) {
@@ -50,12 +54,67 @@ class GlassHeaderCard extends StatelessWidget {
         ],
       ),
       child: Padding(
-        padding: const EdgeInsetsDirectional.fromSTEB(14, 10, 8, 10),
-        child: Row(
+        padding: large
+            ? const EdgeInsetsDirectional.fromSTEB(18, 16, 14, 14)
+            : const EdgeInsetsDirectional.fromSTEB(14, 10, 8, 10),
+        child: large
+            ? _largeBody(context)
+            : Row(
+                children: [
+                  ?leading,
+                  GlassGlyphTile(tone: tone, size: 52, glyph: Icon(icon)),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Semantics(
+                          header: true,
+                          child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            alignment: AlignmentDirectional.centerStart,
+                            child: Text(
+                              title,
+                              maxLines: 1,
+                              style: text.titleLarge?.copyWith(
+                                color: DeepFocusVisuals.inkDeep,
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                          ),
+                        ),
+                        if (subtitle != null)
+                          Text(
+                            subtitle!,
+                            maxLines: 2,
+                            overflow: TextOverflow.ellipsis,
+                            style: text.bodySmall?.copyWith(color: DeepFocusVisuals.textMuted),
+                          ),
+                      ],
+                    ),
+                  ),
+                  ...actions,
+                ],
+              ),
+      ),
+    );
+  }
+}
+
+extension on GlassHeaderCard {
+  /// Big tile and title on top, the round actions in their own row below.
+  Widget _largeBody(BuildContext context) {
+    final text = Theme.of(context).textTheme;
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Row(
           children: [
             ?leading,
-            GlassGlyphTile(tone: tone, size: 52, glyph: Icon(icon)),
-            const SizedBox(width: 10),
+            GlassGlyphTile(tone: tone, size: 68, glyph: Icon(icon)),
+            const SizedBox(width: 14),
             Expanded(
               child: Column(
                 mainAxisSize: MainAxisSize.min,
@@ -69,9 +128,9 @@ class GlassHeaderCard extends StatelessWidget {
                       child: Text(
                         title,
                         maxLines: 1,
-                        style: text.titleLarge?.copyWith(
+                        style: text.headlineSmall?.copyWith(
                           color: DeepFocusVisuals.inkDeep,
-                          fontWeight: FontWeight.w700,
+                          fontWeight: FontWeight.w800,
                         ),
                       ),
                     ),
@@ -81,15 +140,19 @@ class GlassHeaderCard extends StatelessWidget {
                       subtitle!,
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,
-                      style: text.bodySmall?.copyWith(color: DeepFocusVisuals.textMuted),
+                      style: text.bodyMedium?.copyWith(color: DeepFocusVisuals.textMuted),
                     ),
                 ],
               ),
             ),
-            ...actions,
           ],
         ),
-      ),
+        if (actions.isNotEmpty)
+          Align(
+            alignment: AlignmentDirectional.centerEnd,
+            child: Row(mainAxisSize: MainAxisSize.min, children: actions),
+          ),
+      ],
     );
   }
 }
