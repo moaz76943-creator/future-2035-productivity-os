@@ -5,3 +5,4 @@
 - 12-06 11:26 improve lib/features/flashcards/data/cards_transfer.dart: patch did not apply: error: patch failed: lib/features/flash; CardExtras.decode(c.extra) is called once per CardField per card (N×M times) instead of once per card, wasting CPU on large decks.
 - 12-06 12:16 task lib/features/focus/presentation/focus_screen.dart: no patch; File uses many deep relative imports (../../../core/design_system/...) - consider barrel exports for maintainability
 - 12-06 13:17 task lib/features/spaces/presentation/spaces_screen.dart: critic rejected: Adds unused import 'dart:ui' and non-const ; Grid uses 5 columns on wide screens instead of calm 2-column layout
+- 12-06 14:17 task lib/features/calendar/presentation/month_view.dart: patch did not apply: error: patch failed: lib/features/calen; Weekday row uses a heavy aquaStrip container with bold (w700) text, creating visual weight that contradicts calm design.
