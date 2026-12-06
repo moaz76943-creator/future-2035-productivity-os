@@ -45,6 +45,7 @@ import 'session_plan.dart';
 import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'focus_screen/focus_screen_state.dart';
+part 'focus_screen/notice_cards.dart';
 part 'focus_screen/countdown_choices.dart';
 part 'focus_screen/focus_controls.dart';
 part 'focus_screen/linked_task.dart';

@@ -45,7 +45,7 @@
     19 lib/core/platform/store_launcher.dart  [StoreLauncher]
     12 lib/core/providers/core_providers.dart
    224 lib/core/recurrence/recurrence_rule.dart  [Frequency,RecurrenceRule]
-    44 lib/core/security/play_integrity_service.dart  [PlayIntegrityService]
+    88 lib/core/security/play_integrity_service.dart  [PlayIntegrityService]
     79 lib/core/security/secret_store.dart  [SecretStore,PlatformSecretStore,MemorySecretStore]
     71 lib/core/speech/audio_recorder.dart  [RecordStart,PlatformAudioRecorder]
     62 lib/core/speech/audio_service.dart  [PlatformAudioClipPlayer]
@@ -106,7 +106,7 @@
    157 lib/features/backup/data/auto_backup.dart  [AutoBackupFile,AutoBackup,AutoBackupCheckResult]
    119 lib/features/backup/presentation/auto_backup_sheet.dart  [_AutoBackupSheet,_AutoBackupSheetState]
    169 lib/features/backup/presentation/backup_center.dart  [_BackupCenterSheet,_CenterRow,BackupStatusCard]
-   220 lib/features/backup/presentation/backup_dialogs.dart  [_PasswordDialog,_PasswordDialogState,_EraseDialog]
+   226 lib/features/backup/presentation/backup_dialogs.dart  [_PasswordDialog,_PasswordDialogState,_EraseDialog]
    113 lib/features/backup/presentation/backup_flows.dart
    101 lib/features/backup/presentation/backup_shield.dart  [BackupShieldButton,BackupNudgeBanner]
    219 lib/features/calendar/application/calendar_layout.dart  [CalendarView,DateRange,CalendarMath]
@@ -261,7 +261,8 @@
     11 lib/features/focus/application/end_tone_labels.dart
    101 lib/features/focus/application/focus_controller/chain.dart  [FocusChain]
     47 lib/features/focus/application/focus_controller/focus_controller_state.dart  [FocusControllerState]
-   400 lib/features/focus/application/focus_controller.dart  [FocusNotice,FocusController]
+    92 lib/features/focus/application/focus_controller/restore_sync.dart  [FocusRestoreSync]
+   312 lib/features/focus/application/focus_controller.dart  [FocusNotice,FocusController]
     37 lib/features/focus/application/focus_dnd_link.dart
    119 lib/features/focus/application/focus_draft.dart  [FocusDraft,FocusDraftNotifier,FlipToFocus]
    129 lib/features/focus/application/focus_plans.dart  [FocusPlan,FocusPlans,FocusPlansNotifier]
@@ -275,13 +276,14 @@
    266 lib/features/focus/presentation/focus_screen/countdown_choices.dart  [_CountdownChoices,_TimerHero,_SceneScrim]
     64 lib/features/focus/presentation/focus_screen/end_tone_strip.dart  [EndToneStrip]
    162 lib/features/focus/presentation/focus_screen/focus_controls.dart  [_Controls,_SideButton]
-   383 lib/features/focus/presentation/focus_screen/focus_screen_state.dart  [_FocusScreenState,_NoticeCard,_InfoBanner]
+   316 lib/features/focus/presentation/focus_screen/focus_screen_state.dart  [_FocusScreenState]
     33 lib/features/focus/presentation/focus_screen/focus_sounds_section.dart  [_FocusSoundsSection]
    233 lib/features/focus/presentation/focus_screen/focus_tools.dart  [_FocusCorner,_FocusTools,_FocusPlansSheet]
     61 lib/features/focus/presentation/focus_screen/linked_task.dart  [_LinkedTask]
+    68 lib/features/focus/presentation/focus_screen/notice_cards.dart  [_NoticeCard,_InfoBanner]
    176 lib/features/focus/presentation/focus_screen/target_rings.dart  [_HistorySliver,_HistoryRow,_SessionNoteDialog]
    108 lib/features/focus/presentation/focus_screen/timer_style.dart  [_TimerFace,_ModeSelector]
-    89 lib/features/focus/presentation/focus_screen.dart  [_StopChoice,FocusScreen]
+    90 lib/features/focus/presentation/focus_screen.dart  [_StopChoice,FocusScreen]
    322 lib/features/focus/presentation/focus_time_sheet.dart  [FocusPreset,_FocusTimeSheet,_FocusTimeSheetState]
    288 lib/features/focus/presentation/immersive_focus_screen.dart  [ImmersiveFocusScreen,_ImmersiveFocusScreenState,_Controls]
    358 lib/features/focus/presentation/session_plan.dart  [SessionPlanCard,_PresetRow,_PlanSwitch]
@@ -290,7 +292,8 @@
    302 lib/features/goals/presentation/goal_detail_screen/progress_hero.dart  [_ProgressHero,_LinkedTasksSection,_HistorySection]
    124 lib/features/goals/presentation/goal_detail_screen.dart  [_GoalAction,GoalDetailScreen]
    290 lib/features/goals/presentation/goals_screen.dart  [GoalsScreen,_GoalsScreenState,_FilterRow]
-   373 lib/features/goals/presentation/widgets/goal_editor_sheet.dart  [GoalEditorSheet,_GoalEditorSheetState,_LogProgressSheet]
+   108 lib/features/goals/presentation/widgets/goal_editor_sheet/log_progress_sheet.dart  [_LogProgressSheet,_LogProgressSheetState]
+   268 lib/features/goals/presentation/widgets/goal_editor_sheet.dart  [GoalEditorSheet,_GoalEditorSheetState]
     58 lib/features/goals/presentation/widgets/goal_visuals.dart
    169 lib/features/habits/application/habit_stats.dart  [HabitStats]
     37 lib/features/habits/application/habits_providers.dart
@@ -411,7 +414,7 @@
    154 lib/features/tasks/presentation/tasks_screen/tasks_tabs.dart  [_TabsRow,_FilterCapsule]
    151 lib/features/tasks/presentation/tasks_screen.dart  [TasksTab,TasksScreen]
     46 lib/features/tasks/presentation/tasks_transfer_sheet.dart
-   103 lib/features/tasks/presentation/widgets/task_card_surface.dart  [TaskCardSurface]
+   107 lib/features/tasks/presentation/widgets/task_card_surface.dart  [TaskCardSurface]
    273 lib/features/tasks/presentation/widgets/task_tile.dart  [TaskTile,_Meta,CompletionOrb]
     31 lib/features/tasks/presentation/widgets/task_visuals.dart  [PriorityStyle]
     51 lib/features/trash/application/trash_providers.dart  [TrashActions]
