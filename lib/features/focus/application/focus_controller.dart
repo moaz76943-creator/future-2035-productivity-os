@@ -181,14 +181,12 @@ class FocusController extends Notifier<FocusControllerState> {
     await _afterChange();
   });
 
-  /// Lengthens or shortens the running phase by [deltaMinutes] (a timer with a
-  /// target only). It never drops below one minute past what is already done,
-  /// nor above ten hours; the end alert follows the new length.
+  /// Lengthens or shortens the running phase by [deltaMinutes] (timers with a
+  /// target only): at least a minute past what is done, at most ten hours.
   Future<void> adjustPlanned(int deltaMinutes) => _serial(() async {
     final s = state.active;
     final planned = s?.plannedSeconds;
-    if (s == null || planned == null || deltaMinutes == 0) return;
-    if (s.isRunning && s.isComplete(_nowUtc)) return;
+    if (s == null || planned == null || deltaMinutes == 0 || s.isComplete(_nowUtc)) return;
     final doneSeconds = (s.elapsed(_nowUtc).inMilliseconds / 1000).ceil();
     final next = (planned + deltaMinutes * 60).clamp(doneSeconds + 60, 600 * 60);
     if (next == planned) return;
@@ -256,8 +254,7 @@ class FocusController extends Notifier<FocusControllerState> {
     await _afterChange();
   });
 
-  /// Forgets the saved position in the pomodoro cycle (the next phase becomes a
-  /// fresh first focus). Does nothing while a session is active.
+  /// Forgets the saved cycle position (next is a fresh first focus); idle only.
   Future<void> resetCycle() => _serial(() async {
     if (state.active != null || state.pending == null) return;
     await _repo.clearPending();
