@@ -43,7 +43,7 @@ class _TasksHeader extends ConsumerWidget {
                         ),
                         SizedBox(
                           height: 14,
-                          child: CustomPaint(painter: _GoldSwooshPainter(rtl: rtl)),
+                          child: CustomPaint(painter: GoldSwooshPainter(rtl: rtl)),
                         ),
                       ],
                     ),

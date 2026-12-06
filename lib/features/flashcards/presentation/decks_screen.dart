@@ -59,6 +59,7 @@ class DecksScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final decks = ref.watch(decksProvider);
     return GlassPageScaffold(
+      silk: true,
       hue: _hue,
       header: _DecksHeader(
         onSearch: () => context.push(Routes.cardSearch),

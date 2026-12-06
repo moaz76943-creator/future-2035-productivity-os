@@ -10,7 +10,6 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/indicators.dart';
 import '../../../core/design_system/components/landscape.dart';
 import '../../../core/design_system/components/states.dart';
-import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/theme/deep_focus_visuals.dart';
 import '../../../core/widgets/glass_kit/glass_kit.dart';
@@ -68,8 +67,10 @@ class DashboardScreen extends ConsumerWidget {
     final sections = ref.watch(settingsProvider.select((s) => s.dashboardSections));
     return Scaffold(
       // No floating +: the four quick actions below the header already add everything.
-      body: AuroraBackground(
+      body: SilkBackdrop(
+        // The header picture reaches up under the status bar, so only the sides are inset here.
         child: SafeArea(
+          top: false,
           bottom: false,
           child: CustomScrollView(
             slivers: [

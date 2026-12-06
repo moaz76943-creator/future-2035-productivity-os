@@ -97,41 +97,6 @@ class _RimPainter extends CustomPainter {
   bool shouldRepaint(_RimPainter old) => old.radius != radius || old.width != width;
 }
 
-/// Golden curved line under the title: thin at both ends, fuller in the middle.
-/// The high end follows the reading start (it is mirrored in LTR).
-class _GoldSwooshPainter extends CustomPainter {
-  const _GoldSwooshPainter({required this.rtl});
-  final bool rtl;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final w = size.width;
-    final h = size.height;
-    if (!rtl) {
-      canvas.translate(w, 0);
-      canvas.scale(-1, 1);
-    }
-    const t = 3.4;
-    final path = Path()
-      ..moveTo(0, h * 0.78)
-      ..cubicTo(w * 0.28, h * 1.1, w * 0.62, h * 0.95, w, h * 0.08)
-      ..cubicTo(w * 0.64, h * 0.95 + t, w * 0.3, h * 1.1 + t, 0, h * 0.78)
-      ..close();
-    final rect = Offset.zero & size;
-    canvas.drawPath(
-      path,
-      Paint()
-        ..shader = const LinearGradient(
-          colors: [Color(0x00E9C36D), _gold, _goldDeep, _goldLight],
-          stops: [0, 0.25, 0.7, 1],
-        ).createShader(rect),
-    );
-  }
-
-  @override
-  bool shouldRepaint(_GoldSwooshPainter old) => old.rtl != rtl;
-}
-
 /// Four-pointed golden star (a slim diamond with curved sides).
 class _SparklePainter extends CustomPainter {
   const _SparklePainter();

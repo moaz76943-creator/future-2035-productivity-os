@@ -27,6 +27,7 @@ enum GlassArt {
 
   lakeBanner(DeepFocusAssets.sceneryLakeBanner, 1600, 533),
   verticalBg(DeepFocusAssets.sceneryVerticalBg, 851, 1847),
+  blueSilk(DeepFocusAssets.blueSilkBg, 851, 1848),
   blossomCorner(DeepFocusAssets.decorBlossomCorner, 1100, 650),
   lotusBottom(DeepFocusAssets.decorLotusBottom, 1400, 452),
 

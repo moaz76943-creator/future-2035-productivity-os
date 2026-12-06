@@ -181,6 +181,23 @@ class FocusController extends Notifier<FocusControllerState> {
     await _afterChange();
   });
 
+  /// Lengthens or shortens the running phase by [deltaMinutes] (a timer with a
+  /// target only). It never drops below one minute past what is already done,
+  /// nor above ten hours; the end alert follows the new length.
+  Future<void> adjustPlanned(int deltaMinutes) => _serial(() async {
+    final s = state.active;
+    final planned = s?.plannedSeconds;
+    if (s == null || planned == null || deltaMinutes == 0) return;
+    if (s.isRunning && s.isComplete(_nowUtc)) return;
+    final doneSeconds = (s.elapsed(_nowUtc).inMilliseconds / 1000).ceil();
+    final next = (planned + deltaMinutes * 60).clamp(doneSeconds + 60, 600 * 60);
+    if (next == planned) return;
+    final updated = s.copyWith(plannedSeconds: next);
+    await _repo.saveActive(updated);
+    _set(state.copyWith(active: updated));
+    await _afterChange();
+  });
+
   /// Ends the session early. With [save] the measured time is recorded
   /// (as interrupted when a target was not reached); otherwise discarded.
   Future<FinishedSession?> stop({required bool save}) => _serial(() async {

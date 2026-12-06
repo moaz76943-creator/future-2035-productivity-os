@@ -6,7 +6,7 @@ import '../../../app/routing/navigation.dart';
 import '../../../app/routing/routes.dart';
 import '../../../app/shell/app_shell.dart';
 import '../../../core/design_system/app_theme.dart';
-import '../../../core/design_system/components/surfaces.dart';
+import '../../../core/widgets/glass_kit/glass_kit.dart';
 import '../../../core/theme/deep_focus_visuals.dart';
 import '../../../core/widgets/deep_focus_glass.dart';
 import '../../../core/design_system/tokens.dart';
@@ -105,7 +105,7 @@ class SpacesScreen extends ConsumerWidget {
     ];
 
     return Scaffold(
-      body: AuroraBackground(
+      body: SilkBackdrop(
         child: SafeArea(
           bottom: false,
           child: CustomScrollView(

@@ -26,6 +26,7 @@ class GlassPageScaffold extends StatefulWidget {
     required this.hue,
     required this.slivers,
     this.footer,
+    this.silk = false,
   });
 
   static const double gutter = 16;
@@ -42,6 +43,9 @@ class GlassPageScaffold extends StatefulWidget {
   final ModuleHue hue;
   final List<Widget> slivers;
   final Widget? footer;
+
+  /// Blue silk backdrop (Cards) instead of the light landscape.
+  final bool silk;
 
   @override
   State<GlassPageScaffold> createState() => _GlassPageScaffoldState();
@@ -102,6 +106,8 @@ class _GlassPageScaffoldState extends State<GlassPageScaffold> {
         backgroundColor: Colors.transparent,
         body: lux.isDark
             ? AuroraBackground(hue: widget.hue, intensity: 0.6, child: body)
+            : widget.silk
+            ? SilkBackdrop(hue: widget.hue, child: body)
             : GlassSceneBackdrop(child: body),
       ),
     );
