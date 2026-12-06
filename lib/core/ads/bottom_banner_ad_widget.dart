@@ -107,6 +107,7 @@ class _BottomBannerAdWidgetState extends State<BottomBannerAdWidget> {
       listener: BannerAdListener(
         onAdLoaded: (ad) {
           BottomBannerAdWidget._log('loaded');
+          _attempts = 0; // A success earns the next failure a fresh set of retries.
           if (!mounted) {
             ad.dispose();
             return;
