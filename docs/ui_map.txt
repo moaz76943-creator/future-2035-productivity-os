@@ -10,7 +10,7 @@
     92 lib/app/routing/deep_links.dart
     22 lib/app/routing/navigation.dart
     43 lib/app/routing/routes.dart  [Routes]
-   163 lib/app/shell/app_shell.dart  [AppShell,_AppShellState,ShellScope]
+   164 lib/app/shell/app_shell.dart  [AppShell,_AppShellState,ShellScope]
     88 lib/app/shell/banner_slot.dart  [BannerSlot,_BannerSlotState]
     83 lib/app/shell/nav_icons.dart  [NavGlyphKind,NavGlyph,_NavGlyphPainter]
     86 lib/app/shell/nav_tile.dart  [NavTile]
