@@ -5294,4 +5294,9 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get focusReset => 'റീസെറ്റ്';
+
+  @override
+  String backupLast(String when) {
+    return 'അവസാന ബാക്കപ്പ്: $when';
+  }
 }

@@ -5363,4 +5363,9 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get focusReset => 'Atstatyti';
+
+  @override
+  String backupLast(String when) {
+    return 'Paskutinė atsarginė kopija: $when';
+  }
 }

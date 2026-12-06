@@ -5358,4 +5358,9 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get focusReset => 'Obnoviť';
+
+  @override
+  String backupLast(String when) {
+    return 'Posledná záloha: $when';
+  }
 }

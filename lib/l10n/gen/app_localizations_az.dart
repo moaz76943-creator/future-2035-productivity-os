@@ -5282,4 +5282,9 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get focusReset => 'Sıfırla';
+
+  @override
+  String backupLast(String when) {
+    return 'Son ehtiyat nüsxə: $when';
+  }
 }

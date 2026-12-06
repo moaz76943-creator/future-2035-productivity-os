@@ -5456,4 +5456,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get focusReset => 'إعادة تعيين';
+
+  @override
+  String backupLast(String when) {
+    return 'آخر نسخة احتياطية: $when';
+  }
 }

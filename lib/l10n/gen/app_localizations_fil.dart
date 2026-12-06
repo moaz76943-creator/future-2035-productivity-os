@@ -5299,4 +5299,9 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get focusReset => 'I-reset';
+
+  @override
+  String backupLast(String when) {
+    return 'Huling backup: $when';
+  }
 }

@@ -5044,4 +5044,9 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get focusReset => 'リセット';
+
+  @override
+  String backupLast(String when) {
+    return '最後のバックアップ: $when';
+  }
 }

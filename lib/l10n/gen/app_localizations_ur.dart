@@ -5271,4 +5271,9 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get focusReset => 'ری سیٹ';
+
+  @override
+  String backupLast(String when) {
+    return 'آخری بیک اپ: $when';
+  }
 }

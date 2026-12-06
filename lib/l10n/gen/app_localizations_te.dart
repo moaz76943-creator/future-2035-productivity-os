@@ -5285,4 +5285,9 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get focusReset => 'రీసెట్';
+
+  @override
+  String backupLast(String when) {
+    return 'చివరి బ్యాకప్: $when';
+  }
 }

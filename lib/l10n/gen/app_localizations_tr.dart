@@ -5273,4 +5273,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get focusReset => 'Sıfırla';
+
+  @override
+  String backupLast(String when) {
+    return 'Son yedek: $when';
+  }
 }

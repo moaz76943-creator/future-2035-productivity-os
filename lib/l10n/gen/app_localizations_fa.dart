@@ -5304,4 +5304,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get focusReset => 'بازنشانی';
+
+  @override
+  String backupLast(String when) {
+    return 'آخرین پشتیبان: $when';
+  }
 }

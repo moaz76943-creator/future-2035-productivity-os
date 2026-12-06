@@ -1,1 +1,2 @@
 - 12-06 02:35 task lib/features/flashcards/presentation/review_screen.dart: no patch; The card widget (part 'review_screen/flip_card.dart') and rating button widgets (part 'review_screen/rating_button.dart' and 'review_screen/review_views.dart') 
+- 12-06 08:26 task lib/features/dashboard/presentation/dashboard_screen/stats.dart: patch did not apply: error: patch failed: lib/features/dashb; Hero backdrop uses a static mountain image without a gentle sky gradient, making it feel heavy; insufficient vertical breathing room above the greeting text.

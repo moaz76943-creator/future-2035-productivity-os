@@ -5299,4 +5299,9 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get focusReset => 'Reinicia';
+
+  @override
+  String backupLast(String when) {
+    return 'Última còpia de seguretat: $when';
+  }
 }

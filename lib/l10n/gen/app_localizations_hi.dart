@@ -5286,4 +5286,9 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get focusReset => 'रीसेट';
+
+  @override
+  String backupLast(String when) {
+    return 'आखिरी बैकअप: $when';
+  }
 }

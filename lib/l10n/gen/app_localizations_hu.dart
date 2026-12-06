@@ -5288,4 +5288,9 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get focusReset => 'Visszaállítás';
+
+  @override
+  String backupLast(String when) {
+    return 'Utolsó mentés: $when';
+  }
 }

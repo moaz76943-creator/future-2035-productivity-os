@@ -5315,6 +5315,11 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get focusReset => 'Redefinir';
+
+  @override
+  String backupLast(String when) {
+    return 'Último backup: $when';
+  }
 }
 
 /// The translations for Portuguese, as used in Portugal (`pt_PT`).

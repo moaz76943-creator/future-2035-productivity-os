@@ -5378,4 +5378,9 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get focusReset => 'Zresetuj';
+
+  @override
+  String backupLast(String when) {
+    return 'Ostatnia kopia zapasowa: $when';
+  }
 }

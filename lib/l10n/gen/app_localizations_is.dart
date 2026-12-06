@@ -5295,4 +5295,9 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get focusReset => 'Endurstilla';
+
+  @override
+  String backupLast(String when) {
+    return 'Síðasta afritun: $when';
+  }
 }

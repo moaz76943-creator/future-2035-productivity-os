@@ -5342,4 +5342,9 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get focusReset => 'ಮರುಹೊಂದಿಸಿ';
+
+  @override
+  String backupLast(String when) {
+    return 'ಕೊನೆಯ ಬ್ಯಾಕಪ್: $when';
+  }
 }

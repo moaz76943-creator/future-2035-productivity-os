@@ -5288,4 +5288,9 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get focusReset => 'Rivendos';
+
+  @override
+  String backupLast(String when) {
+    return 'Kopja e fundit rezervë: $when';
+  }
 }

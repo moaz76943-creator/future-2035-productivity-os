@@ -5299,4 +5299,9 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get focusReset => 'Nollaa';
+
+  @override
+  String backupLast(String when) {
+    return 'Viimeisin varmuuskopio: $when';
+  }
 }

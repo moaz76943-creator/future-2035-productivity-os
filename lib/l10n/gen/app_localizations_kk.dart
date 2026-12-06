@@ -5282,4 +5282,9 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get focusReset => 'Қалпына келтіру';
+
+  @override
+  String backupLast(String when) {
+    return 'Соңғы сақтық көшірме: $when';
+  }
 }

@@ -5314,4 +5314,9 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get focusReset => 'Berrezarri';
+
+  @override
+  String backupLast(String when) {
+    return 'Azken babeskopia: $when';
+  }
 }

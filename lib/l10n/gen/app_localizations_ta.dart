@@ -5316,4 +5316,9 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get focusReset => 'மீட்டமை';
+
+  @override
+  String backupLast(String when) {
+    return 'கடைசி காப்புப்பிரதி: $when';
+  }
 }

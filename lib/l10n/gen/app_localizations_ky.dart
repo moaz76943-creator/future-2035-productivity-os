@@ -5284,4 +5284,9 @@ class AppLocalizationsKy extends AppLocalizations {
 
   @override
   String get focusReset => 'Баштапкы абалга';
+
+  @override
+  String backupLast(String when) {
+    return 'Акыркы камдык көчүрмө: $when';
+  }
 }

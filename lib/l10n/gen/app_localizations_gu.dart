@@ -5326,4 +5326,9 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get focusReset => 'રીસેટ';
+
+  @override
+  String backupLast(String when) {
+    return 'છેલ્લું બેકઅપ: $when';
+  }
 }

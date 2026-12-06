@@ -5288,4 +5288,9 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get focusReset => 'Asliga qaytarish';
+
+  @override
+  String backupLast(String when) {
+    return 'Oxirgi zaxira nusxa: $when';
+  }
 }

@@ -5293,4 +5293,9 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get focusReset => 'Resetten';
+
+  @override
+  String backupLast(String when) {
+    return 'Laatste back-up: $when';
+  }
 }

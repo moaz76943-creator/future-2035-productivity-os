@@ -5363,4 +5363,9 @@ class AppLocalizationsBs extends AppLocalizations {
 
   @override
   String get focusReset => 'Resetuj';
+
+  @override
+  String backupLast(String when) {
+    return 'Posljednja sigurnosna kopija: $when';
+  }
 }

@@ -5044,4 +5044,9 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get focusReset => '초기화';
+
+  @override
+  String backupLast(String when) {
+    return '마지막 백업: $when';
+  }
 }

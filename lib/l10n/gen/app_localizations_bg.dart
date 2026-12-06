@@ -5300,4 +5300,9 @@ class AppLocalizationsBg extends AppLocalizations {
 
   @override
   String get focusReset => 'Нулиране';
+
+  @override
+  String backupLast(String when) {
+    return 'Последно архивиране: $when';
+  }
 }
