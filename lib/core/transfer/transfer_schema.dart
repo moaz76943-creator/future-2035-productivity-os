@@ -147,6 +147,16 @@ abstract final class TransferValues {
     );
   }
 
+  /// `#RRGGBB` for an opaque ARGB value.
+  static String formatColor(int argb) =>
+      '#${(argb & 0xFFFFFF).toRadixString(16).padLeft(6, '0').toUpperCase()}';
+
+  /// `#RRGGBB` / `RRGGBB` (any case) to an opaque ARGB value; null when not a colour.
+  static int? parseColor(String? raw) {
+    final m = RegExp(r'^#?([0-9a-fA-F]{6})$').firstMatch((raw ?? '').trim());
+    return m == null ? null : 0xFF000000 | int.parse(m.group(1)!, radix: 16);
+  }
+
   static String formatDate(DateTime? t, {bool withTime = false}) {
     if (t == null) return '';
     final l = t.toLocal();

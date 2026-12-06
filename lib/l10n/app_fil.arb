@@ -123,7 +123,6 @@
   "focusLinkedTask": "Ginagawa",
   "focusNoTask": "Walang naka-link na gawain",
   "focusCycle": "Cycle {current} sa {total}",
-  "focusSkipBreak": "Laktawan ang pahinga",
   "focusStartBreak": "Simulan ang pahinga",
   "focusStartNext": "Simulan ang susunod na focus",
   "focusSessionComplete": "Tapos na ang session",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Mag-imbita ng kaibigang mag-aral kasama mo",
   "engageShareWeekly": "Ngayong linggo, {time} akong nag-focus sa Deep Focus 📚✨\nBuuin ang focus habit mo nang libre:",
   "flashSubtitle": "Ayusin ang iyong mga card at matuto nang matalino",
-  "tasksAddNewButton": "Magdagdag ng bagong gawain"
+  "tasksAddNewButton": "Magdagdag ng bagong gawain",
+  "focusReset": "I-reset"
 }

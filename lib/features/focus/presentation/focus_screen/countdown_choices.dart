@@ -51,10 +51,14 @@ class _TimerHero extends ConsumerWidget {
     required this.mode,
     required this.countdownMinutes,
     this.onAdjust,
+    this.corner,
   });
 
   /// Tapping the idle timer opens the length, kind and end-sound sheet.
   final VoidCallback? onAdjust;
+
+  /// Buttons laid in the top corner of the picture (settings, heart).
+  final Widget? corner;
   final FocusControllerState state;
   final FocusMode mode;
   final int countdownMinutes;
@@ -210,21 +214,22 @@ class _TimerHero extends ConsumerWidget {
                     if (mode == FocusMode.pomodoro)
                       _SceneScrim(
                         child: LuxPill(
-                        key: const Key('focusCyclePill'),
-                        label: config.rounds > 0
-                            ? l10n.focusRoundOf(
-                                (phase == FocusPhase.work ? cycles + 1 : cycles).clamp(
-                                  1,
+                          key: const Key('focusCyclePill'),
+                          label: config.rounds > 0
+                              ? l10n.focusRoundOf(
+                                  (phase == FocusPhase.work ? cycles + 1 : cycles).clamp(
+                                    1,
+                                    config.rounds,
+                                  ),
                                   config.rounds,
+                                )
+                              : l10n.focusCycle(
+                                  focusCyclePosition(phase, cycles, config.longBreakEvery),
+                                  config.longBreakEvery,
                                 ),
-                                config.rounds,
-                              )
-                            : l10n.focusCycle(
-                                focusCyclePosition(phase, cycles, config.longBreakEvery),
-                                config.longBreakEvery,
-                              ),
-                        color: Colors.white,
-                      ))
+                          color: Colors.white,
+                        ),
+                      )
                     else if (mode == FocusMode.countUp)
                       Text(l10n.focusStopwatchHint, style: onScene, textAlign: TextAlign.center)
                     else if (mode == FocusMode.open)
@@ -233,6 +238,8 @@ class _TimerHero extends ConsumerWidget {
                 ),
               ),
             ),
+            if (corner != null)
+              PositionedDirectional(top: Space.xs, start: Space.xs, child: corner!),
           ],
         ),
       ),

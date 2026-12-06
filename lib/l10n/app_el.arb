@@ -123,7 +123,6 @@
   "focusLinkedTask": "Δουλεύω σε",
   "focusNoTask": "Καμία συνδεδεμένη εργασία",
   "focusCycle": "Κύκλος {current} από {total}",
-  "focusSkipBreak": "Παράλειψη διαλείμματος",
   "focusStartBreak": "Έναρξη διαλείμματος",
   "focusStartNext": "Έναρξη επόμενης εστίασης",
   "focusSessionComplete": "Η συνεδρία ολοκληρώθηκε",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Κάλεσε έναν φίλο να μελετήσετε μαζί",
   "engageShareWeekly": "Αυτή την εβδομάδα συγκεντρώθηκα {time} με το Deep Focus 📚✨\nΧτίσε τη συνήθεια της συγκέντρωσης δωρεάν:",
   "flashSubtitle": "Οργάνωσε τις κάρτες σου και μάθε έξυπνα",
-  "tasksAddNewButton": "Προσθήκη νέας εργασίας"
+  "tasksAddNewButton": "Προσθήκη νέας εργασίας",
+  "focusReset": "Επαναφορά"
 }

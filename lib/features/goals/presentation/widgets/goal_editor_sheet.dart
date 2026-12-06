@@ -13,18 +13,19 @@ import '../../../../shared/widgets/pickers.dart';
 import '../../application/goals_providers.dart';
 import '../../data/goals_repository.dart';
 import 'goal_visuals.dart';
+import '../../../../core/widgets/glass_kit/glass_kit.dart'
+    show GlassSheetHeader, GlassTintCard, GlassTonePicker;
 import '../../../../core/design_system/components/luminous_glass_card.dart';
 import '../../../../core/design_system/components/app_sheet.dart';
 
 /// Opens the goal editor. Creates a goal when [goal] is null, otherwise
 /// edits it. Returns the goal id on save.
-Future<String?> showGoalEditor(BuildContext context, {GoalRow? goal}) =>
-    showAppSheet<String>(
-      context: context,
-      isScrollControlled: true,
-      showDragHandle: true,
-      builder: (_) => GoalEditorSheet(goal: goal),
-    );
+Future<String?> showGoalEditor(BuildContext context, {GoalRow? goal}) => showAppSheet<String>(
+  context: context,
+  isScrollControlled: true,
+  showDragHandle: true,
+  builder: (_) => GoalEditorSheet(goal: goal),
+);
 
 class GoalEditorSheet extends ConsumerStatefulWidget {
   const GoalEditorSheet({super.key, this.goal});
@@ -43,6 +44,7 @@ class _GoalEditorSheetState extends ConsumerState<GoalEditorSheet> {
   late final bool _advanced;
   late GoalPeriod _period;
   DateTime? _due;
+  int? _color;
   bool _saving = false;
 
   @override
@@ -55,6 +57,7 @@ class _GoalEditorSheetState extends ConsumerState<GoalEditorSheet> {
     _unit = TextEditingController(text: g?.unit ?? '');
     _period = g == null ? GoalPeriod.weekly : goalPeriodOf(g);
     _due = g?.dueDate?.toLocal();
+    _color = g?.color;
     _advanced = g != null && (g.target != 1 || g.unit.isNotEmpty || g.dueDate != null);
   }
 
@@ -88,6 +91,7 @@ class _GoalEditorSheetState extends ConsumerState<GoalEditorSheet> {
           unit: _unit.text.trim(),
           description: _description.text.trim(),
           dueDate: _due,
+          color: _color,
         );
       } else {
         id = g.id;
@@ -99,6 +103,7 @@ class _GoalEditorSheetState extends ConsumerState<GoalEditorSheet> {
           unit: _unit.text.trim(),
           description: _description.text.trim(),
           dueDate: _due,
+          color: _color,
         );
       }
       if (mounted) Navigator.pop(context, id);
@@ -127,9 +132,10 @@ class _GoalEditorSheetState extends ConsumerState<GoalEditorSheet> {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             mainAxisSize: MainAxisSize.min,
             children: [
-              Text(
-                widget.goal == null ? l10n.goalNew : l10n.goalEdit,
-                style: context.text.titleLarge,
+              GlassSheetHeader(
+                title: widget.goal == null ? l10n.goalNew : l10n.goalEdit,
+                icon: Icons.flag_rounded,
+                tone: _color == null ? GlassTintCard.green : Color(_color!),
               ),
               const SizedBox(height: Space.md),
               TextFormField(
@@ -170,6 +176,15 @@ class _GoalEditorSheetState extends ConsumerState<GoalEditorSheet> {
                       onSelected: (_) => setState(() => _period = p),
                     ),
                 ],
+              ),
+              const SizedBox(height: Space.md),
+              Text(l10n.projectColor, style: context.text.labelLarge),
+              const SizedBox(height: Space.xs),
+              GlassTonePicker(
+                key: const Key('goalTonePicker'),
+                value: _color,
+                labelOf: l10n.a11yColor,
+                onChanged: (c) => setState(() => _color = c),
               ),
               // A new goal is just a title and a period (done or not). Amount, unit and
               // deadline stay editable only on goals that already use them.

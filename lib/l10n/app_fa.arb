@@ -123,7 +123,6 @@
   "focusLinkedTask": "در حال کار روی",
   "focusNoTask": "کاری پیوند نشده",
   "focusCycle": "دور {current} از {total}",
-  "focusSkipBreak": "رد کردن استراحت",
   "focusStartBreak": "شروع استراحت",
   "focusStartNext": "شروع تمرکز بعدی",
   "focusSessionComplete": "جلسه تمام شد",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "دوستی را برای مطالعهٔ همراه دعوت کنید",
   "engageShareWeekly": "این هفته {time} با Deep Focus متمرکز مطالعه کردم 📚✨\nعادت تمرکز را رایگان بساز:",
   "flashSubtitle": "کارت‌هایت را مرتب کن و هوشمندانه یاد بگیر",
-  "tasksAddNewButton": "افزودن کار جدید"
+  "tasksAddNewButton": "افزودن کار جدید",
+  "focusReset": "بازنشانی"
 }

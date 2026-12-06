@@ -123,7 +123,6 @@
   "focusLinkedTask": "กำลังทำ",
   "focusNoTask": "ยังไม่ได้ลิงก์งาน",
   "focusCycle": "รอบที่ {current} จาก {total}",
-  "focusSkipBreak": "ข้ามการพัก",
   "focusStartBreak": "เริ่มพัก",
   "focusStartNext": "เริ่มโฟกัสรอบถัดไป",
   "focusSessionComplete": "เซสชันเสร็จสิ้น",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "ชวนเพื่อนมาเรียนด้วยกัน",
   "engageShareWeekly": "สัปดาห์นี้ฉันโฟกัสเรียน {time} กับ Deep Focus 📚✨\nสร้างนิสัยโฟกัสได้ฟรี:",
   "flashSubtitle": "จัดระเบียบการ์ดของคุณและเรียนรู้อย่างชาญฉลาด",
-  "tasksAddNewButton": "เพิ่มงานใหม่"
+  "tasksAddNewButton": "เพิ่มงานใหม่",
+  "focusReset": "รีเซ็ต"
 }

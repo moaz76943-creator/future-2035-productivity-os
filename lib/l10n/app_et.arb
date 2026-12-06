@@ -123,7 +123,6 @@
   "focusLinkedTask": "Töös",
   "focusNoTask": "Ülesannet pole seotud",
   "focusCycle": "Tsükkel {current}/{total}",
-  "focusSkipBreak": "Jäta paus vahele",
   "focusStartBreak": "Alusta pausi",
   "focusStartNext": "Alusta järgmist fookust",
   "focusSessionComplete": "Seanss on lõppenud",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Kutsu sõber koos õppima",
   "engageShareWeekly": "Sel nädalal keskendusin Deep Focusiga {time} 📚✨\nLoo keskendumisharjumus tasuta:",
   "flashSubtitle": "Korrasta oma kaardid ja õpi nutikalt",
-  "tasksAddNewButton": "Lisa uus ülesanne"
+  "tasksAddNewButton": "Lisa uus ülesanne",
+  "focusReset": "Lähtesta"
 }

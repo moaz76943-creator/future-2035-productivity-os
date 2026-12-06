@@ -961,6 +961,15 @@ class $TasksTable extends Tasks with TableInfo<$TasksTable, TaskRow> {
     type: DriftSqlType.dateTime,
     requiredDuringInsert: false,
   );
+  static const VerificationMeta _colorMeta = const VerificationMeta('color');
+  @override
+  late final GeneratedColumn<int> color = GeneratedColumn<int>(
+    'color',
+    aliasedName,
+    true,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+  );
   @override
   List<GeneratedColumn> get $columns => [
     createdAt,
@@ -985,6 +994,7 @@ class $TasksTable extends Tasks with TableInfo<$TasksTable, TaskRow> {
     estimateMinutes,
     sortOrder,
     deletedAt,
+    color,
   ];
   @override
   String get aliasedName => _alias ?? actualTableName;
@@ -1147,6 +1157,12 @@ class $TasksTable extends Tasks with TableInfo<$TasksTable, TaskRow> {
         deletedAt.isAcceptableOrUnknown(data['deleted_at']!, _deletedAtMeta),
       );
     }
+    if (data.containsKey('color')) {
+      context.handle(
+        _colorMeta,
+        color.isAcceptableOrUnknown(data['color']!, _colorMeta),
+      );
+    }
     return context;
   }
 
@@ -1244,6 +1260,10 @@ class $TasksTable extends Tasks with TableInfo<$TasksTable, TaskRow> {
         DriftSqlType.dateTime,
         data['${effectivePrefix}deleted_at'],
       ),
+      color: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}color'],
+      ),
     );
   }
 
@@ -1285,6 +1305,10 @@ class TaskRow extends DataClass implements Insertable<TaskRow> {
   final int? estimateMinutes;
   final int sortOrder;
   final DateTime? deletedAt;
+
+  /// Card tone chosen for the task (ARGB, one of the glass tones); null = the
+  /// plain white card (schema v10).
+  final int? color;
   const TaskRow({
     required this.createdAt,
     required this.updatedAt,
@@ -1308,6 +1332,7 @@ class TaskRow extends DataClass implements Insertable<TaskRow> {
     this.estimateMinutes,
     required this.sortOrder,
     this.deletedAt,
+    this.color,
   });
   @override
   Map<String, Expression> toColumns(bool nullToAbsent) {
@@ -1353,6 +1378,9 @@ class TaskRow extends DataClass implements Insertable<TaskRow> {
     map['sort_order'] = Variable<int>(sortOrder);
     if (!nullToAbsent || deletedAt != null) {
       map['deleted_at'] = Variable<DateTime>(deletedAt);
+    }
+    if (!nullToAbsent || color != null) {
+      map['color'] = Variable<int>(color);
     }
     return map;
   }
@@ -1401,6 +1429,9 @@ class TaskRow extends DataClass implements Insertable<TaskRow> {
       deletedAt: deletedAt == null && nullToAbsent
           ? const Value.absent()
           : Value(deletedAt),
+      color: color == null && nullToAbsent
+          ? const Value.absent()
+          : Value(color),
     );
   }
 
@@ -1432,6 +1463,7 @@ class TaskRow extends DataClass implements Insertable<TaskRow> {
       estimateMinutes: serializer.fromJson<int?>(json['estimateMinutes']),
       sortOrder: serializer.fromJson<int>(json['sortOrder']),
       deletedAt: serializer.fromJson<DateTime?>(json['deletedAt']),
+      color: serializer.fromJson<int?>(json['color']),
     );
   }
   @override
@@ -1460,6 +1492,7 @@ class TaskRow extends DataClass implements Insertable<TaskRow> {
       'estimateMinutes': serializer.toJson<int?>(estimateMinutes),
       'sortOrder': serializer.toJson<int>(sortOrder),
       'deletedAt': serializer.toJson<DateTime?>(deletedAt),
+      'color': serializer.toJson<int?>(color),
     };
   }
 
@@ -1486,6 +1519,7 @@ class TaskRow extends DataClass implements Insertable<TaskRow> {
     Value<int?> estimateMinutes = const Value.absent(),
     int? sortOrder,
     Value<DateTime?> deletedAt = const Value.absent(),
+    Value<int?> color = const Value.absent(),
   }) => TaskRow(
     createdAt: createdAt ?? this.createdAt,
     updatedAt: updatedAt ?? this.updatedAt,
@@ -1511,6 +1545,7 @@ class TaskRow extends DataClass implements Insertable<TaskRow> {
         : this.estimateMinutes,
     sortOrder: sortOrder ?? this.sortOrder,
     deletedAt: deletedAt.present ? deletedAt.value : this.deletedAt,
+    color: color.present ? color.value : this.color,
   );
   TaskRow copyWithCompanion(TasksCompanion data) {
     return TaskRow(
@@ -1550,6 +1585,7 @@ class TaskRow extends DataClass implements Insertable<TaskRow> {
           : this.estimateMinutes,
       sortOrder: data.sortOrder.present ? data.sortOrder.value : this.sortOrder,
       deletedAt: data.deletedAt.present ? data.deletedAt.value : this.deletedAt,
+      color: data.color.present ? data.color.value : this.color,
     );
   }
 
@@ -1577,7 +1613,8 @@ class TaskRow extends DataClass implements Insertable<TaskRow> {
           ..write('recurrence: $recurrence, ')
           ..write('estimateMinutes: $estimateMinutes, ')
           ..write('sortOrder: $sortOrder, ')
-          ..write('deletedAt: $deletedAt')
+          ..write('deletedAt: $deletedAt, ')
+          ..write('color: $color')
           ..write(')'))
         .toString();
   }
@@ -1606,6 +1643,7 @@ class TaskRow extends DataClass implements Insertable<TaskRow> {
     estimateMinutes,
     sortOrder,
     deletedAt,
+    color,
   ]);
   @override
   bool operator ==(Object other) =>
@@ -1632,7 +1670,8 @@ class TaskRow extends DataClass implements Insertable<TaskRow> {
           other.recurrence == this.recurrence &&
           other.estimateMinutes == this.estimateMinutes &&
           other.sortOrder == this.sortOrder &&
-          other.deletedAt == this.deletedAt);
+          other.deletedAt == this.deletedAt &&
+          other.color == this.color);
 }
 
 class TasksCompanion extends UpdateCompanion<TaskRow> {
@@ -1658,6 +1697,7 @@ class TasksCompanion extends UpdateCompanion<TaskRow> {
   final Value<int?> estimateMinutes;
   final Value<int> sortOrder;
   final Value<DateTime?> deletedAt;
+  final Value<int?> color;
   final Value<int> rowid;
   const TasksCompanion({
     this.createdAt = const Value.absent(),
@@ -1682,6 +1722,7 @@ class TasksCompanion extends UpdateCompanion<TaskRow> {
     this.estimateMinutes = const Value.absent(),
     this.sortOrder = const Value.absent(),
     this.deletedAt = const Value.absent(),
+    this.color = const Value.absent(),
     this.rowid = const Value.absent(),
   });
   TasksCompanion.insert({
@@ -1707,6 +1748,7 @@ class TasksCompanion extends UpdateCompanion<TaskRow> {
     this.estimateMinutes = const Value.absent(),
     this.sortOrder = const Value.absent(),
     this.deletedAt = const Value.absent(),
+    this.color = const Value.absent(),
     this.rowid = const Value.absent(),
   }) : createdAt = Value(createdAt),
        updatedAt = Value(updatedAt),
@@ -1735,6 +1777,7 @@ class TasksCompanion extends UpdateCompanion<TaskRow> {
     Expression<int>? estimateMinutes,
     Expression<int>? sortOrder,
     Expression<DateTime>? deletedAt,
+    Expression<int>? color,
     Expression<int>? rowid,
   }) {
     return RawValuesInsertable({
@@ -1760,6 +1803,7 @@ class TasksCompanion extends UpdateCompanion<TaskRow> {
       if (estimateMinutes != null) 'estimate_minutes': estimateMinutes,
       if (sortOrder != null) 'sort_order': sortOrder,
       if (deletedAt != null) 'deleted_at': deletedAt,
+      if (color != null) 'color': color,
       if (rowid != null) 'rowid': rowid,
     });
   }
@@ -1787,6 +1831,7 @@ class TasksCompanion extends UpdateCompanion<TaskRow> {
     Value<int?>? estimateMinutes,
     Value<int>? sortOrder,
     Value<DateTime?>? deletedAt,
+    Value<int?>? color,
     Value<int>? rowid,
   }) {
     return TasksCompanion(
@@ -1812,6 +1857,7 @@ class TasksCompanion extends UpdateCompanion<TaskRow> {
       estimateMinutes: estimateMinutes ?? this.estimateMinutes,
       sortOrder: sortOrder ?? this.sortOrder,
       deletedAt: deletedAt ?? this.deletedAt,
+      color: color ?? this.color,
       rowid: rowid ?? this.rowid,
     );
   }
@@ -1885,6 +1931,9 @@ class TasksCompanion extends UpdateCompanion<TaskRow> {
     if (deletedAt.present) {
       map['deleted_at'] = Variable<DateTime>(deletedAt.value);
     }
+    if (color.present) {
+      map['color'] = Variable<int>(color.value);
+    }
     if (rowid.present) {
       map['rowid'] = Variable<int>(rowid.value);
     }
@@ -1916,6 +1965,7 @@ class TasksCompanion extends UpdateCompanion<TaskRow> {
           ..write('estimateMinutes: $estimateMinutes, ')
           ..write('sortOrder: $sortOrder, ')
           ..write('deletedAt: $deletedAt, ')
+          ..write('color: $color, ')
           ..write('rowid: $rowid')
           ..write(')'))
         .toString();
@@ -8608,6 +8658,15 @@ class $GoalsTable extends Goals with TableInfo<$GoalsTable, GoalRow> {
     type: DriftSqlType.dateTime,
     requiredDuringInsert: false,
   );
+  static const VerificationMeta _colorMeta = const VerificationMeta('color');
+  @override
+  late final GeneratedColumn<int> color = GeneratedColumn<int>(
+    'color',
+    aliasedName,
+    true,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+  );
   @override
   List<GeneratedColumn> get $columns => [
     createdAt,
@@ -8622,6 +8681,7 @@ class $GoalsTable extends Goals with TableInfo<$GoalsTable, GoalRow> {
     dueDate,
     projectId,
     deletedAt,
+    color,
   ];
   @override
   String get aliasedName => _alias ?? actualTableName;
@@ -8717,6 +8777,12 @@ class $GoalsTable extends Goals with TableInfo<$GoalsTable, GoalRow> {
         deletedAt.isAcceptableOrUnknown(data['deleted_at']!, _deletedAtMeta),
       );
     }
+    if (data.containsKey('color')) {
+      context.handle(
+        _colorMeta,
+        color.isAcceptableOrUnknown(data['color']!, _colorMeta),
+      );
+    }
     return context;
   }
 
@@ -8774,6 +8840,10 @@ class $GoalsTable extends Goals with TableInfo<$GoalsTable, GoalRow> {
         DriftSqlType.dateTime,
         data['${effectivePrefix}deleted_at'],
       ),
+      color: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}color'],
+      ),
     );
   }
 
@@ -8800,6 +8870,9 @@ class GoalRow extends DataClass implements Insertable<GoalRow> {
   final DateTime? dueDate;
   final String? projectId;
   final DateTime? deletedAt;
+
+  /// Card tone chosen for the goal (ARGB); null = the plain white card (schema v11).
+  final int? color;
   const GoalRow({
     required this.createdAt,
     required this.updatedAt,
@@ -8813,6 +8886,7 @@ class GoalRow extends DataClass implements Insertable<GoalRow> {
     this.dueDate,
     this.projectId,
     this.deletedAt,
+    this.color,
   });
   @override
   Map<String, Expression> toColumns(bool nullToAbsent) {
@@ -8834,6 +8908,9 @@ class GoalRow extends DataClass implements Insertable<GoalRow> {
     }
     if (!nullToAbsent || deletedAt != null) {
       map['deleted_at'] = Variable<DateTime>(deletedAt);
+    }
+    if (!nullToAbsent || color != null) {
+      map['color'] = Variable<int>(color);
     }
     return map;
   }
@@ -8858,6 +8935,9 @@ class GoalRow extends DataClass implements Insertable<GoalRow> {
       deletedAt: deletedAt == null && nullToAbsent
           ? const Value.absent()
           : Value(deletedAt),
+      color: color == null && nullToAbsent
+          ? const Value.absent()
+          : Value(color),
     );
   }
 
@@ -8879,6 +8959,7 @@ class GoalRow extends DataClass implements Insertable<GoalRow> {
       dueDate: serializer.fromJson<DateTime?>(json['dueDate']),
       projectId: serializer.fromJson<String?>(json['projectId']),
       deletedAt: serializer.fromJson<DateTime?>(json['deletedAt']),
+      color: serializer.fromJson<int?>(json['color']),
     );
   }
   @override
@@ -8897,6 +8978,7 @@ class GoalRow extends DataClass implements Insertable<GoalRow> {
       'dueDate': serializer.toJson<DateTime?>(dueDate),
       'projectId': serializer.toJson<String?>(projectId),
       'deletedAt': serializer.toJson<DateTime?>(deletedAt),
+      'color': serializer.toJson<int?>(color),
     };
   }
 
@@ -8913,6 +8995,7 @@ class GoalRow extends DataClass implements Insertable<GoalRow> {
     Value<DateTime?> dueDate = const Value.absent(),
     Value<String?> projectId = const Value.absent(),
     Value<DateTime?> deletedAt = const Value.absent(),
+    Value<int?> color = const Value.absent(),
   }) => GoalRow(
     createdAt: createdAt ?? this.createdAt,
     updatedAt: updatedAt ?? this.updatedAt,
@@ -8926,6 +9009,7 @@ class GoalRow extends DataClass implements Insertable<GoalRow> {
     dueDate: dueDate.present ? dueDate.value : this.dueDate,
     projectId: projectId.present ? projectId.value : this.projectId,
     deletedAt: deletedAt.present ? deletedAt.value : this.deletedAt,
+    color: color.present ? color.value : this.color,
   );
   GoalRow copyWithCompanion(GoalsCompanion data) {
     return GoalRow(
@@ -8943,6 +9027,7 @@ class GoalRow extends DataClass implements Insertable<GoalRow> {
       dueDate: data.dueDate.present ? data.dueDate.value : this.dueDate,
       projectId: data.projectId.present ? data.projectId.value : this.projectId,
       deletedAt: data.deletedAt.present ? data.deletedAt.value : this.deletedAt,
+      color: data.color.present ? data.color.value : this.color,
     );
   }
 
@@ -8960,7 +9045,8 @@ class GoalRow extends DataClass implements Insertable<GoalRow> {
           ..write('status: $status, ')
           ..write('dueDate: $dueDate, ')
           ..write('projectId: $projectId, ')
-          ..write('deletedAt: $deletedAt')
+          ..write('deletedAt: $deletedAt, ')
+          ..write('color: $color')
           ..write(')'))
         .toString();
   }
@@ -8979,6 +9065,7 @@ class GoalRow extends DataClass implements Insertable<GoalRow> {
     dueDate,
     projectId,
     deletedAt,
+    color,
   );
   @override
   bool operator ==(Object other) =>
@@ -8995,7 +9082,8 @@ class GoalRow extends DataClass implements Insertable<GoalRow> {
           other.status == this.status &&
           other.dueDate == this.dueDate &&
           other.projectId == this.projectId &&
-          other.deletedAt == this.deletedAt);
+          other.deletedAt == this.deletedAt &&
+          other.color == this.color);
 }
 
 class GoalsCompanion extends UpdateCompanion<GoalRow> {
@@ -9011,6 +9099,7 @@ class GoalsCompanion extends UpdateCompanion<GoalRow> {
   final Value<DateTime?> dueDate;
   final Value<String?> projectId;
   final Value<DateTime?> deletedAt;
+  final Value<int?> color;
   final Value<int> rowid;
   const GoalsCompanion({
     this.createdAt = const Value.absent(),
@@ -9025,6 +9114,7 @@ class GoalsCompanion extends UpdateCompanion<GoalRow> {
     this.dueDate = const Value.absent(),
     this.projectId = const Value.absent(),
     this.deletedAt = const Value.absent(),
+    this.color = const Value.absent(),
     this.rowid = const Value.absent(),
   });
   GoalsCompanion.insert({
@@ -9040,6 +9130,7 @@ class GoalsCompanion extends UpdateCompanion<GoalRow> {
     this.dueDate = const Value.absent(),
     this.projectId = const Value.absent(),
     this.deletedAt = const Value.absent(),
+    this.color = const Value.absent(),
     this.rowid = const Value.absent(),
   }) : createdAt = Value(createdAt),
        updatedAt = Value(updatedAt),
@@ -9059,6 +9150,7 @@ class GoalsCompanion extends UpdateCompanion<GoalRow> {
     Expression<DateTime>? dueDate,
     Expression<String>? projectId,
     Expression<DateTime>? deletedAt,
+    Expression<int>? color,
     Expression<int>? rowid,
   }) {
     return RawValuesInsertable({
@@ -9074,6 +9166,7 @@ class GoalsCompanion extends UpdateCompanion<GoalRow> {
       if (dueDate != null) 'due_date': dueDate,
       if (projectId != null) 'project_id': projectId,
       if (deletedAt != null) 'deleted_at': deletedAt,
+      if (color != null) 'color': color,
       if (rowid != null) 'rowid': rowid,
     });
   }
@@ -9091,6 +9184,7 @@ class GoalsCompanion extends UpdateCompanion<GoalRow> {
     Value<DateTime?>? dueDate,
     Value<String?>? projectId,
     Value<DateTime?>? deletedAt,
+    Value<int?>? color,
     Value<int>? rowid,
   }) {
     return GoalsCompanion(
@@ -9106,6 +9200,7 @@ class GoalsCompanion extends UpdateCompanion<GoalRow> {
       dueDate: dueDate ?? this.dueDate,
       projectId: projectId ?? this.projectId,
       deletedAt: deletedAt ?? this.deletedAt,
+      color: color ?? this.color,
       rowid: rowid ?? this.rowid,
     );
   }
@@ -9149,6 +9244,9 @@ class GoalsCompanion extends UpdateCompanion<GoalRow> {
     if (deletedAt.present) {
       map['deleted_at'] = Variable<DateTime>(deletedAt.value);
     }
+    if (color.present) {
+      map['color'] = Variable<int>(color.value);
+    }
     if (rowid.present) {
       map['rowid'] = Variable<int>(rowid.value);
     }
@@ -9170,6 +9268,7 @@ class GoalsCompanion extends UpdateCompanion<GoalRow> {
           ..write('dueDate: $dueDate, ')
           ..write('projectId: $projectId, ')
           ..write('deletedAt: $deletedAt, ')
+          ..write('color: $color, ')
           ..write('rowid: $rowid')
           ..write(')'))
         .toString();
@@ -13577,6 +13676,7 @@ typedef $$TasksTableCreateCompanionBuilder = TasksCompanion Function({
   Value<int?> estimateMinutes,
   Value<int> sortOrder,
   Value<DateTime?> deletedAt,
+  Value<int?> color,
   Value<int> rowid,
 });
 typedef $$TasksTableUpdateCompanionBuilder = TasksCompanion Function({
@@ -13602,6 +13702,7 @@ typedef $$TasksTableUpdateCompanionBuilder = TasksCompanion Function({
   Value<int?> estimateMinutes,
   Value<int> sortOrder,
   Value<DateTime?> deletedAt,
+  Value<int?> color,
   Value<int> rowid,
 });
 
@@ -13896,6 +13997,11 @@ class $$TasksTableFilterComposer extends Composer<_$AppDatabase, $TasksTable> {
 
   ColumnFilters<DateTime> get deletedAt => $composableBuilder(
     column: $table.deletedAt,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get color => $composableBuilder(
+    column: $table.color,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -14255,6 +14361,11 @@ class $$TasksTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<int> get color => $composableBuilder(
+    column: $table.color,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   $$ProjectsTableOrderingComposer get projectId {
     final $$ProjectsTableOrderingComposer composer = $composerBuilder(
       composer: this,
@@ -14384,6 +14495,9 @@ class $$TasksTableAnnotationComposer
 
   GeneratedColumn<DateTime> get deletedAt =>
       $composableBuilder(column: $table.deletedAt, builder: (column) => column);
+
+  GeneratedColumn<int> get color =>
+      $composableBuilder(column: $table.color, builder: (column) => column);
 
   $$ProjectsTableAnnotationComposer get projectId {
     final $$ProjectsTableAnnotationComposer composer = $composerBuilder(
@@ -14693,6 +14807,7 @@ class $$TasksTableTableManager
                 Value<int?> estimateMinutes = const Value.absent(),
                 Value<int> sortOrder = const Value.absent(),
                 Value<DateTime?> deletedAt = const Value.absent(),
+                Value<int?> color = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
               }) => TasksCompanion(
                 createdAt: createdAt,
@@ -14717,6 +14832,7 @@ class $$TasksTableTableManager
                 estimateMinutes: estimateMinutes,
                 sortOrder: sortOrder,
                 deletedAt: deletedAt,
+                color: color,
                 rowid: rowid,
               ),
           createCompanionCallback:
@@ -14743,6 +14859,7 @@ class $$TasksTableTableManager
                 Value<int?> estimateMinutes = const Value.absent(),
                 Value<int> sortOrder = const Value.absent(),
                 Value<DateTime?> deletedAt = const Value.absent(),
+                Value<int?> color = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
               }) => TasksCompanion.insert(
                 createdAt: createdAt,
@@ -14767,6 +14884,7 @@ class $$TasksTableTableManager
                 estimateMinutes: estimateMinutes,
                 sortOrder: sortOrder,
                 deletedAt: deletedAt,
+                color: color,
                 rowid: rowid,
               ),
           withReferenceMapper: (p0) => p0
@@ -20729,6 +20847,7 @@ typedef $$GoalsTableCreateCompanionBuilder = GoalsCompanion Function({
   Value<DateTime?> dueDate,
   Value<String?> projectId,
   Value<DateTime?> deletedAt,
+  Value<int?> color,
   Value<int> rowid,
 });
 typedef $$GoalsTableUpdateCompanionBuilder = GoalsCompanion Function({
@@ -20744,6 +20863,7 @@ typedef $$GoalsTableUpdateCompanionBuilder = GoalsCompanion Function({
   Value<DateTime?> dueDate,
   Value<String?> projectId,
   Value<DateTime?> deletedAt,
+  Value<int?> color,
   Value<int> rowid,
 });
 
@@ -20865,6 +20985,11 @@ class $$GoalsTableFilterComposer extends Composer<_$AppDatabase, $GoalsTable> {
 
   ColumnFilters<DateTime> get deletedAt => $composableBuilder(
     column: $table.deletedAt,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get color => $composableBuilder(
+    column: $table.color,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -21006,6 +21131,11 @@ class $$GoalsTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<int> get color => $composableBuilder(
+    column: $table.color,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   $$ProjectsTableOrderingComposer get projectId {
     final $$ProjectsTableOrderingComposer composer = $composerBuilder(
       composer: this,
@@ -21073,6 +21203,9 @@ class $$GoalsTableAnnotationComposer
 
   GeneratedColumn<DateTime> get deletedAt =>
       $composableBuilder(column: $table.deletedAt, builder: (column) => column);
+
+  GeneratedColumn<int> get color =>
+      $composableBuilder(column: $table.color, builder: (column) => column);
 
   $$ProjectsTableAnnotationComposer get projectId {
     final $$ProjectsTableAnnotationComposer composer = $composerBuilder(
@@ -21192,6 +21325,7 @@ class $$GoalsTableTableManager
                 Value<DateTime?> dueDate = const Value.absent(),
                 Value<String?> projectId = const Value.absent(),
                 Value<DateTime?> deletedAt = const Value.absent(),
+                Value<int?> color = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
               }) => GoalsCompanion(
                 createdAt: createdAt,
@@ -21206,6 +21340,7 @@ class $$GoalsTableTableManager
                 dueDate: dueDate,
                 projectId: projectId,
                 deletedAt: deletedAt,
+                color: color,
                 rowid: rowid,
               ),
           createCompanionCallback:
@@ -21222,6 +21357,7 @@ class $$GoalsTableTableManager
                 Value<DateTime?> dueDate = const Value.absent(),
                 Value<String?> projectId = const Value.absent(),
                 Value<DateTime?> deletedAt = const Value.absent(),
+                Value<int?> color = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
               }) => GoalsCompanion.insert(
                 createdAt: createdAt,
@@ -21236,6 +21372,7 @@ class $$GoalsTableTableManager
                 dueDate: dueDate,
                 projectId: projectId,
                 deletedAt: deletedAt,
+                color: color,
                 rowid: rowid,
               ),
           withReferenceMapper: (p0) => p0

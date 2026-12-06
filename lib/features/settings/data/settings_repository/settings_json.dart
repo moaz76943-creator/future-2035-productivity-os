@@ -25,10 +25,7 @@ AppSettings _settingsFromJson(Map<String, Object?> j) {
         if (p is Map) ?FocusPreset.tryParse(p.cast<String, Object?>()),
     ].take(FocusPreset.maxCount).toList(),
     flashSpeechRepeat: read('flashSpeechRepeat', d.flashSpeechRepeat).clamp(1, 9),
-    flashSpeechRatePercent: read(
-      'flashSpeechRatePercent',
-      d.flashSpeechRatePercent,
-    ).clamp(50, 200),
+    flashSpeechRatePercent: read('flashSpeechRatePercent', d.flashSpeechRatePercent).clamp(50, 200),
     flashAutoSpeak: read('flashAutoSpeak', d.flashAutoSpeak),
     flashStudyMode: read('flashStudyMode', d.flashStudyMode),
     flashSessionSize: read('flashSessionSize', d.flashSessionSize).clamp(0, 500),
@@ -58,7 +55,9 @@ AppSettings _settingsFromJson(Map<String, Object?> j) {
     focusDnd: read('focusDnd', d.focusDnd),
     prayer: PrayerSettings.fromJson(j['prayer']),
     // Before the 2026 lagoon design the default was violet: move untouched installs over.
-    accent: j['design'] == null && j['accent'] == 'violet' ? d.accent : read('accent', d.accent),
+    accent: AppAccents.migrate(
+      j['design'] == null && j['accent'] == 'violet' ? d.accent : read('accent', d.accent),
+    ),
     flashTextPercent: read('flashTextPercent', d.flashTextPercent).clamp(80, 160),
     onboardingDone: read('onboardingDone', d.onboardingDone),
     assistantEnabled: read('assistantEnabled', d.assistantEnabled),

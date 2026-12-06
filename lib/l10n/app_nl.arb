@@ -123,7 +123,6 @@
   "focusLinkedTask": "Bezig met",
   "focusNoTask": "Geen taak gekoppeld",
   "focusCycle": "Ronde {current} van {total}",
-  "focusSkipBreak": "Pauze overslaan",
   "focusStartBreak": "Pauze starten",
   "focusStartNext": "Volgende focus starten",
   "focusSessionComplete": "Sessie voltooid",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Nodig een vriend uit om samen te studeren",
   "engageShareWeekly": "Deze week heb ik {time} gefocust met Deep Focus 📚✨\nBouw gratis je focusgewoonte op:",
   "flashSubtitle": "Orden je kaarten en leer slim",
-  "tasksAddNewButton": "Nieuwe taak toevoegen"
+  "tasksAddNewButton": "Nieuwe taak toevoegen",
+  "focusReset": "Resetten"
 }

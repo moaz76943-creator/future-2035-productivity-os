@@ -123,7 +123,6 @@
   "focusLinkedTask": "செய்துகொண்டிருப்பது",
   "focusNoTask": "பணி இணைக்கப்படவில்லை",
   "focusCycle": "சுழற்சி {current} / {total}",
-  "focusSkipBreak": "இடைவேளையைத் தவிர்",
   "focusStartBreak": "இடைவேளையைத் தொடங்கு",
   "focusStartNext": "அடுத்த கவனத்தைத் தொடங்கு",
   "focusSessionComplete": "அமர்வு நிறைவடைந்தது",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "நண்பரை சேர்ந்து படிக்க அழையுங்கள்",
   "engageShareWeekly": "இந்த வாரம் Deep Focus மூலம் {time} கவனத்துடன் படித்தேன் 📚✨\nஇலவசமாக கவனப் பழக்கத்தை உருவாக்குங்கள்:",
   "flashSubtitle": "உங்கள் அட்டைகளை ஒழுங்குபடுத்தி புத்திசாலித்தனமாகக் கற்றுக்கொள்ளுங்கள்",
-  "tasksAddNewButton": "புதிய பணியைச் சேர்"
+  "tasksAddNewButton": "புதிய பணியைச் சேர்",
+  "focusReset": "மீட்டமை"
 }

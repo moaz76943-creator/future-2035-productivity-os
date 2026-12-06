@@ -5,9 +5,9 @@ import '../../core/design_system/components/surfaces.dart';
 import '../../core/design_system/tokens.dart';
 import '../../core/theme/deep_focus_visuals.dart';
 import '../../core/widgets/deep_focus_glass.dart';
-import '../../core/widgets/glass_kit/glass_art.dart';
 import '../localization/app_format.dart';
 import 'nav_icons.dart';
+import 'nav_tile.dart';
 import '../../core/ads/bottom_banner_ad_widget.dart';
 
 /// Root frame with the five primary destinations. The navigation bar is the
@@ -20,11 +20,11 @@ class AppShell extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final destinations = [
-      (NavGlyphKind.home, l10n.navHome, GlassArt.navHome),
-      (NavGlyphKind.tasks, l10n.navTasks, GlassArt.navTasks),
-      (NavGlyphKind.cards, l10n.navCards, GlassArt.navFlashcards),
-      (NavGlyphKind.focus, l10n.navFocus, GlassArt.navFocus),
-      (NavGlyphKind.spaces, l10n.navSpaces, GlassArt.navSpaces),
+      (NavGlyphKind.home, l10n.navHome),
+      (NavGlyphKind.tasks, l10n.navTasks),
+      (NavGlyphKind.cards, l10n.navCards),
+      (NavGlyphKind.focus, l10n.navFocus),
+      (NavGlyphKind.spaces, l10n.navSpaces),
     ];
     return DeepFocusMeshScaffold(
       child: Scaffold(
@@ -61,7 +61,7 @@ class AppShell extends StatelessWidget {
                                 ? FontWeight.w700
                                 : FontWeight.w500,
                             color: states.contains(WidgetState.selected)
-                                ? DeepFocusVisuals.tealPrimary
+                                ? Palette.lagoonInk
                                 : DeepFocusVisuals.textMuted,
                             overflow: TextOverflow.ellipsis,
                           ),
@@ -83,8 +83,8 @@ class AppShell extends StatelessWidget {
                           destinations: [
                             for (final d in destinations)
                               NavigationDestination(
-                                icon: _navIcon(d.$1, d.$3, selected: false),
-                                selectedIcon: _navIcon(d.$1, d.$3, selected: true),
+                                icon: NavTile(kind: d.$1, selected: false),
+                                selectedIcon: NavTile(kind: d.$1, selected: true),
                                 label: d.$2,
                                 tooltip: d.$2,
                               ),
@@ -103,83 +103,6 @@ class AppShell extends StatelessWidget {
     );
   }
 }
-
-/// Glass nav art: one picture per destination (the vector glyph is only the
-/// fallback if a file fails to load). The icons carry no direction, so RTL/LTR
-/// only changes the order of the tabs, which `NavigationBar` handles.
-Widget _navIcon(NavGlyphKind kind, GlassArt art, {required bool selected}) {
-  final fallback = NavGlyph(
-    kind,
-    color: selected ? DeepFocusVisuals.tealPrimary : DeepFocusVisuals.textMuted,
-    selected: selected,
-  );
-  return _capsule(
-    ExcludeSemantics(
-      child: Image.asset(
-        art.asset,
-        filterQuality: FilterQuality.high,
-        isAntiAlias: true,
-        width: 28,
-        height: 28,
-        fit: BoxFit.contain,
-        errorBuilder: (_, _, _) => fallback,
-      ),
-    ),
-    selected,
-  );
-}
-
-/// Icon holder; the selected one sits on the soft glass of the active-item art
-/// with a thin aqua rim and a faint aqua glow. Only the flat inside of the art
-/// is used (its own rim and sparkles are cropped away, never stretched), so no
-/// edge of the picture shows as a hard cut.
-Widget _capsule(Widget child, bool selected) => SizedBox(
-  width: 56,
-  height: 32,
-  child: Stack(
-    alignment: Alignment.center,
-    children: [
-      if (selected)
-        Positioned.fill(
-          child: DecoratedBox(
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(DeepFocusVisuals.pillRadius),
-              border: Border.all(color: DeepFocusVisuals.aqua.withValues(alpha: 0.5)),
-              boxShadow: [
-                BoxShadow(color: DeepFocusVisuals.aqua.withValues(alpha: 0.28), blurRadius: 8),
-              ],
-            ),
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(DeepFocusVisuals.pillRadius),
-              // A white veil softens the art so a teal icon (Flashcards) stays clear.
-              child: Stack(
-                fit: StackFit.expand,
-                children: [
-                  FittedBox(
-                    fit: BoxFit.cover,
-                    child: ClipRect(
-                      child: Align(
-                        // The middle 32% x 60% of the picture: the calm glass.
-                        widthFactor: 0.32,
-                        heightFactor: 0.6,
-                        child: GlassArtImage(
-                          GlassArt.navActiveBg,
-                          width: GlassArt.navActiveBg.width.toDouble(),
-                          fit: BoxFit.fill,
-                        ),
-                      ),
-                    ),
-                  ),
-                  const ColoredBox(color: Color(0x99FFFFFF)),
-                ],
-              ),
-            ),
-          ),
-        ),
-      child,
-    ],
-  ),
-);
 
 /// Marks pages hosted inside the shell, whose body runs under the floating
 /// navigation bar. Floating buttons there must sit above the bar.

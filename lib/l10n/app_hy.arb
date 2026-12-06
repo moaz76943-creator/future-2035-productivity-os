@@ -123,7 +123,6 @@
   "focusLinkedTask": "Աշխատում եմ",
   "focusNoTask": "Առաջադրանք կապված չէ",
   "focusCycle": "Ցիկլ {current} / {total}",
-  "focusSkipBreak": "Բաց թողնել ընդմիջումը",
   "focusStartBreak": "Սկսել ընդմիջումը",
   "focusStartNext": "Սկսել հաջորդ կենտրոնացումը",
   "focusSessionComplete": "Սեանսն ավարտվեց",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Հրավիրեք ընկերոջը միասին սովորելու",
   "engageShareWeekly": "Այս շաբաթ ես {time} կենտրոնացած սովորեցի Deep Focus-ով 📚✨\nԱնվճար ձևավորիր կենտրոնացման սովորույթ՝",
   "flashSubtitle": "Կազմակերպիր քո քարտերը և սովորիր խելացի",
-  "tasksAddNewButton": "Ավելացնել նոր առաջադրանք"
+  "tasksAddNewButton": "Ավելացնել նոր առաջադրանք",
+  "focusReset": "Զրոյացնել"
 }

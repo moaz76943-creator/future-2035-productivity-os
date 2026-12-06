@@ -123,7 +123,6 @@
   "focusLinkedTask": "작업 중",
   "focusNoTask": "연결된 할 일 없음",
   "focusCycle": "사이클 {current}/{total}",
-  "focusSkipBreak": "휴식 건너뛰기",
   "focusStartBreak": "휴식 시작",
   "focusStartNext": "다음 집중 시작",
   "focusSessionComplete": "세션 완료",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "친구를 초대해 함께 공부하기",
   "engageShareWeekly": "이번 주에 Deep Focus로 {time} 집중해서 공부했어요 📚✨\n집중 습관을 무료로 만들어 보세요:",
   "flashSubtitle": "카드를 정리하고 똑똑하게 배우세요",
-  "tasksAddNewButton": "새 할 일 추가"
+  "tasksAddNewButton": "새 할 일 추가",
+  "focusReset": "초기화"
 }

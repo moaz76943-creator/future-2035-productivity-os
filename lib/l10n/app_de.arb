@@ -123,7 +123,6 @@
   "focusLinkedTask": "Arbeite an",
   "focusNoTask": "Keine Aufgabe verknüpft",
   "focusCycle": "Zyklus {current} von {total}",
-  "focusSkipBreak": "Pause überspringen",
   "focusStartBreak": "Pause starten",
   "focusStartNext": "Nächsten Fokus starten",
   "focusSessionComplete": "Sitzung abgeschlossen",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Lade einen Freund zum gemeinsamen Lernen ein",
   "engageShareWeekly": "Diese Woche habe ich {time} konzentriert mit Deep Focus gelernt 📚✨\nBaue dir kostenlos deine Fokus-Gewohnheit auf:",
   "flashSubtitle": "Ordne deine Karten und lerne clever",
-  "tasksAddNewButton": "Neue Aufgabe hinzufügen"
+  "tasksAddNewButton": "Neue Aufgabe hinzufügen",
+  "focusReset": "Zurücksetzen"
 }

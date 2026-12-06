@@ -123,7 +123,6 @@
   "focusLinkedTask": "Unnið að",
   "focusNoTask": "Ekkert verkefni tengt",
   "focusCycle": "Lota {current} af {total}",
-  "focusSkipBreak": "Sleppa hléi",
   "focusStartBreak": "Hefja hlé",
   "focusStartNext": "Hefja næstu einbeitingu",
   "focusSessionComplete": "Lotu lokið",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Bjóddu vini að læra með þér",
   "engageShareWeekly": "Í þessari viku einbeitti ég mér í {time} með Deep Focus 📚✨\nByggðu upp einbeitingarvenju frítt:",
   "flashSubtitle": "Skipuleggðu spilin þín og lærðu á snjallan hátt",
-  "tasksAddNewButton": "Bæta við nýju verkefni"
+  "tasksAddNewButton": "Bæta við nýju verkefni",
+  "focusReset": "Endurstilla"
 }

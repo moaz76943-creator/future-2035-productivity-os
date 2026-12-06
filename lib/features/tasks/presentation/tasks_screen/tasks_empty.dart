@@ -3,7 +3,7 @@ part of '../tasks_screen.dart';
 /// Nothing to show: the glass dome over the open book, the invitation inside a
 /// thin gold frame with a star at each end, and (where adding makes sense) the
 /// big turquoise "add new task" button.
-class _TasksEmpty extends StatelessWidget {
+class _TasksEmpty extends ConsumerWidget {
   const _TasksEmpty({required this.tab, required this.title, required this.message});
 
   final TasksTab tab;
@@ -11,7 +11,7 @@ class _TasksEmpty extends StatelessWidget {
   final String message;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final width = MediaQuery.sizeOf(context).width;
     final canAdd = tab != TasksTab.completed && tab != TasksTab.archived;
     return Padding(
@@ -32,7 +32,7 @@ class _TasksEmpty extends StatelessWidget {
             _AddTaskButton(
               key: const Key('tasksEmptyAdd'),
               label: context.l10n.tasksAddNewButton,
-              onPressed: () => context.push(Routes.taskNew),
+              onPressed: () => context.push(_newTaskRoute(tab, ref.read(clockProvider).now())),
             ),
           ],
         ],

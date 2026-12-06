@@ -181,6 +181,21 @@ class FocusController extends Notifier<FocusControllerState> {
     await _afterChange();
   });
 
+  /// Lengthens or shortens the running phase by [deltaMinutes] (timers with a
+  /// target only): at least a minute past what is done, at most ten hours.
+  Future<void> adjustPlanned(int deltaMinutes) => _serial(() async {
+    final s = state.active;
+    final planned = s?.plannedSeconds;
+    if (s == null || planned == null || deltaMinutes == 0 || s.isComplete(_nowUtc)) return;
+    final doneSeconds = (s.elapsed(_nowUtc).inMilliseconds / 1000).ceil();
+    final next = (planned + deltaMinutes * 60).clamp(doneSeconds + 60, 600 * 60);
+    if (next == planned) return;
+    final updated = s.copyWith(plannedSeconds: next);
+    await _repo.saveActive(updated);
+    _set(state.copyWith(active: updated));
+    await _afterChange();
+  });
+
   /// Ends the session early. With [save] the measured time is recorded
   /// (as interrupted when a target was not reached); otherwise discarded.
   Future<FinishedSession?> stop({required bool save}) => _serial(() async {
@@ -237,6 +252,13 @@ class FocusController extends Notifier<FocusControllerState> {
     await _repo.saveActive(s);
     _set(state.copyWith(active: s, clearPending: true, clearNotice: true, clearFinished: true));
     await _afterChange();
+  });
+
+  /// Forgets the saved cycle position (next is a fresh first focus); idle only.
+  Future<void> resetCycle() => _serial(() async {
+    if (state.active != null || state.pending == null) return;
+    await _repo.clearPending();
+    _set(FocusControllerState(ready: true, linkedTaskId: state.linkedTaskId));
   });
 
   /// Skips the current or upcoming break and starts the next focus phase.

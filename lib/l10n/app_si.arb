@@ -123,7 +123,6 @@
   "focusLinkedTask": "මේ මත වැඩ",
   "focusNoTask": "කාර්යයක් සම්බන්ධ කර නැත",
   "focusCycle": "චක්‍රය {current} / {total}",
-  "focusSkipBreak": "විවේකය මඟ හරින්න",
   "focusStartBreak": "විවේකය අරඹන්න",
   "focusStartNext": "ඊළඟ අවධානය අරඹන්න",
   "focusSessionComplete": "සැසිය නිමයි",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "මිතුරෙකුට එකට ඉගෙන ගැනීමට ආරාධනා කරන්න",
   "engageShareWeekly": "මේ සතියේ මම Deep Focus සමඟ {time} අවධානයෙන් ඉගෙන ගත්තා 📚✨\nනොමිලේ අවධානයේ පුරුද්ද ගොඩනඟන්න:",
   "flashSubtitle": "ඔබේ කාඩ්පත් සංවිධානය කර දක්ෂව ඉගෙන ගන්න",
-  "tasksAddNewButton": "නව කාර්යයක් එක් කරන්න"
+  "tasksAddNewButton": "නව කාර්යයක් එක් කරන්න",
+  "focusReset": "යළි සකසන්න"
 }

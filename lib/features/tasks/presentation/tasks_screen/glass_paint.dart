@@ -3,15 +3,16 @@ part of '../tasks_screen.dart';
 // Palette of the Tasks screen. All light: pearl glass, turquoise and gold (no black).
 const _titleInk = Color(0xFF0B5B66);
 const _bodyInk = Color(0xFF173A43);
-const _tealTop = Color(0xFF34CBC4);
-const _tealBottom = Color(0xFF0E9CA3);
+const _tealTop = Color(0xFF6FD8B3);
+const _tealBottom = Color(0xFF34B88A);
 const _goldLight = Color(0xFFFFEBB0);
 const _gold = Color(0xFFE9C36D);
 const _goldDeep = Color(0xFFC99A3C);
 
 const _goldGradient = LinearGradient(
-  begin: Alignment.topLeft,
-  end: Alignment.bottomRight,
+  // Painted without a text direction, and the sheen reads the same mirrored.
+  begin: Alignment(-1, -1),
+  end: Alignment(1, 1),
   colors: [_goldLight, _gold, _goldDeep, _goldLight],
   stops: [0, 0.35, 0.7, 1],
 );
@@ -39,7 +40,7 @@ BoxDecoration _glassDecoration({double radius = 22}) => BoxDecoration(
 BoxDecoration _tealDecoration({double radius = 999}) => BoxDecoration(
   borderRadius: BorderRadius.circular(radius),
   gradient: _tealGradient,
-  boxShadow: const [BoxShadow(color: Color(0x6614B8A6), blurRadius: 16, offset: Offset(0, 5))],
+  boxShadow: const [BoxShadow(color: Color(0x6634B88A), blurRadius: 16, offset: Offset(0, 5))],
 );
 
 /// A thin gold ring around [child]. The ring is a gradient stroke painted over
@@ -94,41 +95,6 @@ class _RimPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(_RimPainter old) => old.radius != radius || old.width != width;
-}
-
-/// Golden curved line under the title: thin at both ends, fuller in the middle.
-/// The high end follows the reading start (it is mirrored in LTR).
-class _GoldSwooshPainter extends CustomPainter {
-  const _GoldSwooshPainter({required this.rtl});
-  final bool rtl;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final w = size.width;
-    final h = size.height;
-    if (!rtl) {
-      canvas.translate(w, 0);
-      canvas.scale(-1, 1);
-    }
-    const t = 3.4;
-    final path = Path()
-      ..moveTo(0, h * 0.78)
-      ..cubicTo(w * 0.28, h * 1.1, w * 0.62, h * 0.95, w, h * 0.08)
-      ..cubicTo(w * 0.64, h * 0.95 + t, w * 0.3, h * 1.1 + t, 0, h * 0.78)
-      ..close();
-    final rect = Offset.zero & size;
-    canvas.drawPath(
-      path,
-      Paint()
-        ..shader = const LinearGradient(
-          colors: [Color(0x00E9C36D), _gold, _goldDeep, _goldLight],
-          stops: [0, 0.25, 0.7, 1],
-        ).createShader(rect),
-    );
-  }
-
-  @override
-  bool shouldRepaint(_GoldSwooshPainter old) => old.rtl != rtl;
 }
 
 /// Four-pointed golden star (a slim diamond with curved sides).

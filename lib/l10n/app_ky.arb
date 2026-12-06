@@ -123,7 +123,6 @@
   "focusLinkedTask": "Иштеп жаткан",
   "focusNoTask": "Байланышкан тапшырма жок",
   "focusCycle": "Цикл {current}/{total}",
-  "focusSkipBreak": "Тыныгууну өткөрүп жиберүү",
   "focusStartBreak": "Тыныгууну баштоо",
   "focusStartNext": "Кийинки фокусту баштоо",
   "focusSessionComplete": "Сеанс аяктады",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Досуңузду чогуу окууга чакырыңыз",
   "engageShareWeekly": "Бул аптада Deep Focus менен {time} көңүл буруп окудум 📚✨\nКөңүл топтоо адатын акысыз түзүңүз:",
   "flashSubtitle": "Карталарыңды иретке келтирип, акылдуу үйрөн",
-  "tasksAddNewButton": "Жаңы тапшырма кошуу"
+  "tasksAddNewButton": "Жаңы тапшырма кошуу",
+  "focusReset": "Баштапкы абалга"
 }

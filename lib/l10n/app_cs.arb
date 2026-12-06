@@ -123,7 +123,6 @@
   "focusLinkedTask": "Pracuji na",
   "focusNoTask": "Žádný připojený úkol",
   "focusCycle": "Kolo {current} z {total}",
-  "focusSkipBreak": "Přeskočit přestávku",
   "focusStartBreak": "Začít přestávku",
   "focusStartNext": "Začít další soustředění",
   "focusSessionComplete": "Sezení dokončeno",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Pozvi kamaráda, ať se učíte spolu",
   "engageShareWeekly": "Tento týden jsem se soustředil(a) {time} s Deep Focus 📚✨\nVybuduj si návyk soustředění zdarma:",
   "flashSubtitle": "Uspořádej si karty a uč se chytře",
-  "tasksAddNewButton": "Přidat nový úkol"
+  "tasksAddNewButton": "Přidat nový úkol",
+  "focusReset": "Obnovit"
 }

@@ -123,7 +123,6 @@
   "focusLinkedTask": "Ажиллаж буй",
   "focusNoTask": "Холбосон даалгавар алга",
   "focusCycle": "Мөчлөг {current}/{total}",
-  "focusSkipBreak": "Завсарлагыг алгасах",
   "focusStartBreak": "Завсарлага эхлүүлэх",
   "focusStartNext": "Дараагийн төвлөрлийг эхлүүлэх",
   "focusSessionComplete": "Сесс дууслаа",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Найзаа хамт суралцахыг урь",
   "engageShareWeekly": "Энэ долоо хоногт Deep Focus-аар {time} төвлөрч суралцлаа 📚✨\nТөвлөрөх зуршлаа үнэгүй бий болго:",
   "flashSubtitle": "Картуудаа цэгцэлж, ухаалгаар сур",
-  "tasksAddNewButton": "Шинэ даалгавар нэмэх"
+  "tasksAddNewButton": "Шинэ даалгавар нэмэх",
+  "focusReset": "Дахин тохируулах"
 }

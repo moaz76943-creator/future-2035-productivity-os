@@ -528,10 +528,6 @@
       }
     }
   },
-  "focusSkipBreak": "Skip break",
-  "@focusSkipBreak": {
-    "description": "Button"
-  },
   "focusStartBreak": "Start break",
   "@focusStartBreak": {
     "description": "Button"
@@ -7061,5 +7057,9 @@
   "tasksAddNewButton": "Add new task",
   "@tasksAddNewButton": {
     "description": "Tasks empty state: label of the big button that opens the new-task editor"
+  },
+  "focusReset": "Reset",
+  "@focusReset": {
+    "description": "Focus screen: button that resets the timer to its start"
   }
 }

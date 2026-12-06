@@ -45,7 +45,7 @@ class AppDatabase extends _$AppDatabase {
   /// Bump when the schema changes and add a step in [migration].
   /// Never drop user tables to resolve a migration problem.
   @override
-  int get schemaVersion => 9;
+  int get schemaVersion => 11;
 
   /// Tables introduced after schema v1, by version. Older backups lack them and
   /// restore them empty instead of being rejected.
@@ -115,6 +115,14 @@ class AppDatabase extends _$AppDatabase {
       if (from < 9) {
         // v9: hand-made card order.
         await m.addColumn(flashcards, flashcards.position);
+      }
+      if (from < 10) {
+        // v10: optional card colour per task. Existing tasks keep the white card.
+        await m.addColumn(tasks, tasks.color);
+      }
+      if (from < 11) {
+        // v11: optional card colour per goal.
+        await m.addColumn(goals, goals.color);
       }
     },
     beforeOpen: (details) async {

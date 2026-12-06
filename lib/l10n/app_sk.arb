@@ -123,7 +123,6 @@
   "focusLinkedTask": "Pracujem na",
   "focusNoTask": "Žiadna pripojená úloha",
   "focusCycle": "Kolo {current} z {total}",
-  "focusSkipBreak": "Preskočiť prestávku",
   "focusStartBreak": "Začať prestávku",
   "focusStartNext": "Začať ďalšie sústredenie",
   "focusSessionComplete": "Sedenie dokončené",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Pozvi kamaráta, aby ste sa učili spolu",
   "engageShareWeekly": "Tento týždeň som sa sústredil(a) {time} s Deep Focus 📚✨\nVybuduj si návyk sústredenia zadarmo:",
   "flashSubtitle": "Usporiadaj si karty a uč sa múdro",
-  "tasksAddNewButton": "Pridať novú úlohu"
+  "tasksAddNewButton": "Pridať novú úlohu",
+  "focusReset": "Obnoviť"
 }
