@@ -25,7 +25,14 @@ void main() {
     ]) {
       final shown = <bool>[];
       await tester.pumpWidget(
-        _host(BannerSlot(forceEnabled: true, onShownChanged: shown.add, child: ad)),
+        _host(
+          BannerSlot(
+            key: UniqueKey(), // a fresh slot per creative
+            forceEnabled: true,
+            onShownChanged: shown.add,
+            child: ad,
+          ),
+        ),
       );
       await tester.pumpAndSettle();
       expect(tester.getSize(find.byType(BannerSlot)), const Size(360, BannerSlot.height));
