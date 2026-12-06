@@ -19,65 +19,71 @@ class _QuickFocusBanner extends StatelessWidget {
       excludeFromSemantics: true,
       errorBuilder: (_, _, _) => const SizedBox.shrink(),
     );
+    // Same inset, gap and width cap as the quick-action tiles and the banners below.
     return Padding(
-      padding: const EdgeInsets.fromLTRB(Space.sm, Space.xs, Space.sm, 0),
-      child: Semantics(
-        button: true,
-        label: '${l10n.quickStartFocus}, $subtitle',
-        excludeSemantics: true,
-        child: _BannerFrame(
-          aspectRatio: 2163 / 691,
-          cornerFraction: 140 / 2163,
-          onTap: () => context.push(Routes.focus),
-          child: Stack(
-            fit: StackFit.expand,
-            children: [
-              ltr ? Transform.flip(flipX: true, child: image) : image,
-              // Soft teal scrim on the text side only, fading out before the plant.
-              const DecoratedBox(
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    begin: AlignmentDirectional.centerEnd,
-                    end: AlignmentDirectional.centerStart,
-                    colors: [Color(0x00062E30), Color(0x33062E30), Color(0x55062E30)],
-                    stops: [0.0, 0.5, 1.0],
-                  ),
-                ),
-              ),
-              IgnorePointer(
-                child: Padding(
-                  padding: const EdgeInsetsDirectional.symmetric(horizontal: Space.md),
-                  child: Row(
-                    children: [
-                      Expanded(
-                        flex: 56,
-                        child: Column(
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              l10n.quickStartFocus,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              style: context.text.titleLarge?.copyWith(color: Colors.white),
-                            ),
-                            Text(
-                              subtitle,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              style: context.text.labelLarge?.copyWith(
-                                color: Colors.white.withValues(alpha: 0.92),
-                              ),
-                            ),
-                          ],
-                        ),
+      padding: const EdgeInsets.fromLTRB(Space.md, Space.sm, Space.md, 0),
+      child: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 640),
+          child: Semantics(
+            button: true,
+            label: '${l10n.quickStartFocus}, $subtitle',
+            excludeSemantics: true,
+            child: _BannerFrame(
+              aspectRatio: 2163 / 691,
+              cornerFraction: 140 / 2163,
+              onTap: () => context.push(Routes.focus),
+              child: Stack(
+                fit: StackFit.expand,
+                children: [
+                  ltr ? Transform.flip(flipX: true, child: image) : image,
+                  // Soft teal scrim on the text side only, fading out before the plant.
+                  const DecoratedBox(
+                    decoration: BoxDecoration(
+                      gradient: LinearGradient(
+                        begin: AlignmentDirectional.centerEnd,
+                        end: AlignmentDirectional.centerStart,
+                        colors: [Color(0x00062E30), Color(0x33062E30), Color(0x55062E30)],
+                        stops: [0.0, 0.5, 1.0],
                       ),
-                      const Spacer(flex: 44),
-                    ],
+                    ),
                   ),
-                ),
+                  IgnorePointer(
+                    child: Padding(
+                      padding: const EdgeInsetsDirectional.symmetric(horizontal: Space.md),
+                      child: Row(
+                        children: [
+                          Expanded(
+                            flex: 56,
+                            child: Column(
+                              mainAxisAlignment: MainAxisAlignment.center,
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text(
+                                  l10n.quickStartFocus,
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: context.text.titleLarge?.copyWith(color: Colors.white),
+                                ),
+                                Text(
+                                  subtitle,
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: context.text.labelLarge?.copyWith(
+                                    color: Colors.white.withValues(alpha: 0.92),
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                          const Spacer(flex: 44),
+                        ],
+                      ),
+                    ),
+                  ),
+                ],
               ),
-            ],
+            ),
           ),
         ),
       ),

@@ -27,14 +27,12 @@ class PreviewTarget {
 
 final previewTargets = <String, PreviewTarget>{
   'decks_screen': PreviewTarget(() => const DecksScreen(), _seedDecks),
-  'dashboard_screen': PreviewTarget(() => const DashboardScreen()),
+  'dashboard_screen': PreviewTarget(() => const DashboardScreen(), _seedHome),
   'focus_screen': PreviewTarget(() => const FocusScreen()),
   'spaces_screen': PreviewTarget(() => const SpacesScreen()),
   'tasks_screen': PreviewTarget(() => const TasksScreen(), _seedTasks),
   'goals_screen': PreviewTarget(() => const GoalsScreen(), _seedGoals),
-  'goal_editor': PreviewTarget(
-    () => const Scaffold(body: SafeArea(child: GoalEditorSheet())),
-  ),
+  'goal_editor': PreviewTarget(() => const Scaffold(body: SafeArea(child: GoalEditorSheet()))),
   'nav_tiles': const PreviewTarget(_navTiles),
 };
 
@@ -65,6 +63,13 @@ Future<void> _seedTasks(TestEnv env) async {
       TaskDraft(title: names[i], dueAt: today, priority: i == 1 ? 2 : 0, color: tones[i]),
     );
   }
+}
+
+/// Home with today's tasks, goals and decks, so every section shows a real card.
+Future<void> _seedHome(TestEnv env) async {
+  await _seedTasks(env);
+  await _seedGoals(env);
+  await _seedDecks(env);
 }
 
 Future<void> _seedGoals(TestEnv env) async {
