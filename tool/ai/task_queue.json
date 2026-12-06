@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-02T11:32:09.223331+00:00",
+  "updated_at_utc": "2026-12-06T13:20:48.971338+00:00",
   "notes": "Continuous agent queue. Uses existing tool/ai/router.py without overriding model names.",
   "tasks": [
     {
@@ -8,18 +8,18 @@
       "type": "zero_api",
       "handler": "gap_report",
       "status": "done",
-      "attempts": 1,
-      "last_run_utc": "2026-12-02T11:32:07.598809+00:00",
+      "attempts": 2,
+      "last_run_utc": "2026-12-06T13:20:48.060375+00:00",
       "last_result": "gap_report: langs=85, entries=58719, under_720=25, bad=0"
     },
     {
       "id": "zero_forbidden_and_pron_audit",
       "type": "zero_api",
       "handler": "forbidden_and_pron_audit",
-      "status": "done",
-      "attempts": 1,
-      "last_run_utc": "2026-12-02T11:32:07.808691+00:00",
-      "last_result": "audit_ok"
+      "status": "pending",
+      "attempts": 2,
+      "last_run_utc": "2026-12-06T13:20:48.194603+00:00",
+      "last_result": "non_empty_pron_rows:88862"
     },
     {
       "id": "zero_vocab_rules_gate",
@@ -30,8 +30,8 @@
         "tool/check_vocab_rules.py"
       ],
       "status": "done",
-      "attempts": 1,
-      "last_run_utc": "2026-12-02T11:32:08.126692+00:00",
+      "attempts": 2,
+      "last_run_utc": "2026-12-06T13:20:48.370596+00:00",
       "last_result": "Vocab and locale rules check OK"
     },
     {
@@ -44,8 +44,8 @@
         "--check"
       ],
       "status": "done",
-      "attempts": 1,
-      "last_run_utc": "2026-12-02T11:32:08.164282+00:00",
+      "attempts": 2,
+      "last_run_utc": "2026-12-06T13:20:48.390704+00:00",
       "last_result": "German gender check: OK"
     },
     {
@@ -57,9 +57,9 @@
         "tool/check_l10n.py"
       ],
       "status": "done",
-      "attempts": 1,
-      "last_run_utc": "2026-12-02T11:32:09.179035+00:00",
-      "last_result": "Localization OK: 71 locales x 1388 keys"
+      "attempts": 2,
+      "last_run_utc": "2026-12-06T13:20:48.944653+00:00",
+      "last_result": "Localization OK: 71 locales x 1469 keys"
     },
     {
       "id": "zero_file_size_check",
@@ -70,9 +70,9 @@
         "tool/check_file_size.py"
       ],
       "status": "done",
-      "attempts": 1,
-      "last_run_utc": "2026-12-02T11:32:09.223311+00:00",
-      "last_result": "file sizes OK (limit 400 lines)"
+      "attempts": 2,
+      "last_run_utc": "2026-12-06T13:20:48.971320+00:00",
+      "last_result": "file sizes OK (limit 400 lines) | Near the limit (>= 380); split before editing: |     390  test/unit/database/migration_v2_test.dart"
     },
     {
       "id": "api_packs_shard_0",
