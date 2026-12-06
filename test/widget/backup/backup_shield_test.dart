@@ -92,7 +92,7 @@ void main() {
     await tester.tap(find.text('Create'));
     await pumpFrames(tester, 10);
     await tester.tap(find.byKey(const Key('backupSave')));
-    await pumpFrames(tester, 4);
+    await pumpFrames(tester);
 
     expect(files.savedName, endsWith('.$backupExtension'));
     expect(files.savedBytes!.sublist(0, 4), BackupService.magic);
@@ -147,7 +147,7 @@ void main() {
     await tester.tap(find.text('Create'));
     await pumpFrames(tester, 10);
     await tester.tap(find.byKey(const Key('backupShare')));
-    await pumpFrames(tester, 4);
+    await pumpFrames(tester);
 
     expect(files.savedName, isNull);
     expect(files.sharedName, endsWith('.$backupExtension'));

@@ -248,7 +248,7 @@ void main() {
     await pumpFrames(tester, 10);
     // The finished backup goes where the user chooses: here, onto the phone.
     await tester.tap(find.byKey(const Key('backupSave')));
-    await pumpFrames(tester, 4);
+    await pumpFrames(tester);
     expect(files.savedName, 'future-os-20261116.f35b');
     expect(files.savedBytes!.sublist(0, 4), BackupService.magic);
     expect(BackupService.needsPassword(files.savedBytes!), isTrue);
