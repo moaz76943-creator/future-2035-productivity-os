@@ -47,7 +47,7 @@ void main() {
     await tester.tap(find.byKey(const Key('endToneDone')));
     await settle(tester);
     expect((await SettingsRepository(env.db).load()).focusEndTone, 'system');
-    await env.dispose();
+    await closeEnv(tester, env);
   });
 
   test('the focus alert carries the chosen sound; unknown names fall back', () {
