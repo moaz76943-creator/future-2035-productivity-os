@@ -22,9 +22,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get navFocus => 'Concentration';
 
   @override
-  String get navCalendar => 'Calendrier';
-
-  @override
   String get navSpaces => 'Espaces';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Cycle $current sur $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Passer la pause';
 
   @override
   String get focusStartBreak => 'Commencer la pause';
@@ -2329,11 +2323,6 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count à réviser';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count nouvelles';
   }
 
   @override
@@ -4365,7 +4354,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Choisissez Pomodoro, un compte à rebours ou un temps libre et touchez Démarrer ; les pauses peuvent s’enchaîner. Dans Réglages, choisissez le son de fin, activez Ne pas déranger pendant la concentration et lancez vos sons de la nature à chaque séance.';
+      'Choisissez Pomodoro, un compte à rebours ou un temps libre et touchez Démarrer ; les pauses peuvent s’enchaîner. Sur l’écran de concentration, sous le plan des séances, choisissez le son de fin et les sons de la nature de chaque séance. Activez Ne pas déranger pendant la concentration dans Réglages.';
 
   @override
   String get faqSoundsQ => 'Puis-je mélanger des sons de la nature ?';
@@ -5143,6 +5132,202 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Médaille d\'or';
+
+  @override
+  String get gameSentenceTitle => 'Complète la phrase';
+
+  @override
+  String get gameNeedSentences =>
+      'Ajoute au moins 4 cartes dont l\'exemple contient le mot pour jouer à ce jeu.';
+
+  @override
+  String get gameStatsTitle => 'Jeux';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count manches',
+      one: '$count manche',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Que sont les jeux ?';
+
+  @override
+  String get faqGamesA =>
+      'Six jeux font travailler un paquet sans toucher à ton planning de révision. La manche du jour mélange les cartes les plus difficiles de tous les paquets. Les médailles montrent ton meilleur score : bronze 60 %, argent 80 %, or 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Invite un ami';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'J’ai eu $right sur $total à \"$game\". Tu peux me battre ?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'La manche du jour est prête';
+
+  @override
+  String get notifDailyRoundBody => 'Un jeu court garde tes mots frais.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Rappel de la manche du jour';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Une fois par jour, seulement quand 4 cartes sont jouables. Désactivé par défaut.';
+
+  @override
+  String get packTopicHome => 'Maison';
+
+  @override
+  String get packTopicLife => 'Vie';
+
+  @override
+  String get packTopicStudy => 'Études';
+
+  @override
+  String get packTopicWorld => 'Monde';
+
+  @override
+  String get packTopicStudyWork => 'Études et travail';
+
+  @override
+  String get packTopicDailyLife => 'Vie quotidienne';
+
+  @override
+  String get packTopicBasics => 'Les bases';
+
+  @override
+  String get packTopicAdvanced => 'Sujets avancés';
+
+  @override
+  String get packTopicTravel => 'Voyage';
+
+  @override
+  String get packTopicWork => 'Travail';
+
+  @override
+  String get packTopicHealth => 'Santé';
+
+  @override
+  String get packTopicCareerTravel => 'Carrière et voyage';
+
+  @override
+  String get packTopicSocietyTech => 'Société et technologie';
+
+  @override
+  String get packTopicFoodDrink => 'Nourriture et boissons';
+
+  @override
+  String get notifBriefTitle => 'Votre journée';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Tâches du jour : $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Cartes à réviser : $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Prochaine prière : $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Résumé du matin';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Les tâches du jour, les cartes à réviser et la prochaine prière en une seule notification';
+
+  @override
+  String get settingsMorningBriefTime => 'Heure du résumé';
+
+  @override
+  String get reviewTrickyWord => 'Mot difficile';
+
+  @override
+  String get reviewCalmVisuals => 'Confort visuel';
+
+  @override
+  String get reviewTravelMode => 'Mode voyage';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus vous aide ?';
+
+  @override
+  String get engagePromptBody =>
+      'Si cela vous aide à étudier, une note rapide ou un partage avec un ami compte beaucoup.';
+
+  @override
+  String get engageRate => 'Noter l\'application';
+
+  @override
+  String get engageDone => 'Ne plus demander';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Je viens de terminer une session de concentration de $minutes minutes sans distraction sur Deep Focus 🎯\nMinuteur d’étude, cartes mémoire intelligentes et planificateur hors ligne :';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'J’étudie mieux avec Deep Focus : minuteur Pomodoro hors ligne, cartes intelligentes et tâches dans une seule appli apaisante 📚✨\nEssayez-la gratuitement sur Google Play :';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'J’ai atteint une série d’étude de $days jours sur Deep Focus 📚✨\nCréez gratuitement votre habitude de concentration :';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Je partage mes notes d’étude faites avec Deep Focus 📖💡\nTéléchargez gratuitement sur Google Play et étudiez mieux hors ligne :';
+
+  @override
+  String get engageShareChallenge =>
+      'Défi d’étude du jour : combien de minutes de concentration pouvez-vous accomplir ? ⏱️🚀\nRejoignez-moi sur Deep Focus (minuteur et cartes gratuits, hors ligne) :';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'J’ai obtenu le badge « $badge » sur Deep Focus 🏅\nCréez gratuitement votre habitude de concentration :';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'Série d’étude de $days jours !';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 heures de concentration';
+
+  @override
+  String get engageBadgeCards => '100 cartes révisées';
+
+  @override
+  String get engageInviteStudy => 'Invitez un ami à étudier avec vous';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Cette semaine, je me suis concentré $time avec Deep Focus 📚✨\nCrée ton habitude de concentration gratuitement :';
+  }
+
+  @override
+  String get flashSubtitle => 'Organisez vos cartes et apprenez intelligemment';
+
+  @override
+  String get tasksAddNewButton => 'Ajouter une nouvelle tâche';
+
+  @override
+  String get focusReset => 'Réinitialiser';
 }
 
 /// The translations for French, as used in Canada (`fr_CA`).
@@ -5286,7 +5471,7 @@ class AppLocalizationsFrCa extends AppLocalizationsFr {
 
   @override
   String get faqFocusA =>
-      'Choisissez Pomodoro, un compte à rebours ou un temps libre et touchez Démarrer; les pauses peuvent s’enchaîner. Dans Réglages, choisissez le son de fin, activez Ne pas déranger pendant la concentration et lancez vos sons de la nature à chaque séance.';
+      'Choisissez Pomodoro, un compte à rebours ou un temps libre et touchez Démarrer; les pauses peuvent s’enchaîner. Sur l’écran de concentration, sous le plan des séances, choisissez le son de fin et les sons de la nature de chaque séance. Activez Ne pas déranger pendant la concentration dans Réglages.';
 
   @override
   String get faqSoundsQ => 'Puis-je mélanger des sons de la nature?';

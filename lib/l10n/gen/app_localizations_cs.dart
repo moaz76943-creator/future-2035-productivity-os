@@ -22,9 +22,6 @@ class AppLocalizationsCs extends AppLocalizations {
   String get navFocus => 'Soustředění';
 
   @override
-  String get navCalendar => 'Kalendář';
-
-  @override
   String get navSpaces => 'Prostory';
 
   @override
@@ -408,9 +405,6 @@ class AppLocalizationsCs extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Kolo $current z $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Přeskočit přestávku';
 
   @override
   String get focusStartBreak => 'Začít přestávku';
@@ -2348,11 +2342,6 @@ class AppLocalizationsCs extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count k opakování';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count nových';
   }
 
   @override
@@ -4393,7 +4382,7 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Vyberte Pomodoro, odpočet nebo volný čas a stiskněte Spustit; přestávky mohou následovat automaticky. V Nastavení můžete zvolit zvuk na konci, zapnout Nerušit během soustředění a pouštět při každém sezení zvuky přírody.';
+      'Vyberte Pomodoro, odpočet nebo volný čas a stiskněte Spustit; přestávky mohou následovat automaticky. Na obrazovce soustředění pod plánem sezení zvolte zvuk na konci a zvuky přírody pro každé sezení. Nerušit během soustředění zapnete v Nastavení.';
 
   @override
   String get faqSoundsQ => 'Mohu míchat zvuky přírody?';
@@ -5170,4 +5159,200 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Zlato';
+
+  @override
+  String get gameSentenceTitle => 'Doplň větu';
+
+  @override
+  String get gameNeedSentences =>
+      'Chceš-li hrát tuto hru, přidej alespoň 4 kartičky, jejichž příklad obsahuje dané slovo.';
+
+  @override
+  String get gameStatsTitle => 'Hry';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count kol',
+      one: '1 kolo',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Jaké jsou hry?';
+
+  @override
+  String get faqGamesA =>
+      'Šest her procvičuje sadu, aniž by se dotklo plánu opakování. Denní kolo míchá nejtěžší kartičky ze všech sad. Medaile ukazují nejlepší výsledek: bronz 60 %, stříbro 80 %, zlato 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Pozvi kamaráda';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'V \"$game\" jsem měl $right z $total. Porazíš mě?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Denní kolo je připravené';
+
+  @override
+  String get notifDailyRoundBody => 'Krátká hra udrží tvoje slovíčka v kondici.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Připomenutí denního kola';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Jednou denně, jen když lze hrát se 4 kartičkami. Ve výchozím stavu vypnuto.';
+
+  @override
+  String get packTopicHome => 'Domov';
+
+  @override
+  String get packTopicLife => 'Život';
+
+  @override
+  String get packTopicStudy => 'Studium';
+
+  @override
+  String get packTopicWorld => 'Svět';
+
+  @override
+  String get packTopicStudyWork => 'Studium a práce';
+
+  @override
+  String get packTopicDailyLife => 'Každodenní život';
+
+  @override
+  String get packTopicBasics => 'Základy';
+
+  @override
+  String get packTopicAdvanced => 'Pokročilá témata';
+
+  @override
+  String get packTopicTravel => 'Cestování';
+
+  @override
+  String get packTopicWork => 'Práce';
+
+  @override
+  String get packTopicHealth => 'Zdraví';
+
+  @override
+  String get packTopicCareerTravel => 'Kariéra a cestování';
+
+  @override
+  String get packTopicSocietyTech => 'Společnost a technologie';
+
+  @override
+  String get packTopicFoodDrink => 'Jídlo a pití';
+
+  @override
+  String get notifBriefTitle => 'Váš den';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Úkoly na dnes: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Karty k opakování: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Další modlitba: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Ranní přehled';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Dnešní úkoly, karty k opakování a další modlitba v jednom oznámení';
+
+  @override
+  String get settingsMorningBriefTime => 'Čas přehledu';
+
+  @override
+  String get reviewTrickyWord => 'Obtížné slovo';
+
+  @override
+  String get reviewCalmVisuals => 'Pohodlí pro oči';
+
+  @override
+  String get reviewTravelMode => 'Cestovní režim';
+
+  @override
+  String get engagePromptTitle => 'Pomáhá vám Deep Focus?';
+
+  @override
+  String get engagePromptBody =>
+      'Pokud vám pomáhá při učení, rychlé hodnocení nebo sdílení s přítelem pro nás hodně znamená.';
+
+  @override
+  String get engageRate => 'Ohodnotit aplikaci';
+
+  @override
+  String get engageDone => 'Už se neptat';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Právě jsem dokončil(a) ${minutes}minutovou soustředěnou relaci bez rozptýlení v Deep Focus 🎯\nČasovač na učení, chytré kartičky a plánovač i offline:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Učím se chytřeji s Deep Focus — offline Pomodoro časovač, chytré kartičky a úkoly v jedné klidné aplikaci 📚✨\nVyzkoušejte zdarma na Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Dosáhl(a) jsem ${days}denní série učení v Deep Focus 📚✨\nVybuduj si návyk soustředění zdarma:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Sdílím své studijní poznámky vytvořené v Deep Focus 📖💡\nStáhni zdarma z Google Play a uč se chytřeji offline:';
+
+  @override
+  String get engageShareChallenge =>
+      'Dnešní studijní výzva: kolik minut soustředění zvládneš? ⏱️🚀\nPřidej se ke mně v Deep Focus (zdarma offline časovač a kartičky):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Získal(a) jsem odznak „$badge“ v Deep Focus 🏅\nVybuduj si návyk soustředění zdarma:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '${days}denní série učení!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 hodin soustředění';
+
+  @override
+  String get engageBadgeCards => '100 zzopakovaných kartiček';
+
+  @override
+  String get engageInviteStudy => 'Pozvi kamaráda, ať se učíte spolu';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Tento týden jsem se soustředil(a) $time s Deep Focus 📚✨\nVybuduj si návyk soustředění zdarma:';
+  }
+
+  @override
+  String get flashSubtitle => 'Uspořádej si karty a uč se chytře';
+
+  @override
+  String get tasksAddNewButton => 'Přidat nový úkol';
+
+  @override
+  String get focusReset => 'Obnovit';
 }

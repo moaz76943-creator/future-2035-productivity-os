@@ -22,9 +22,6 @@ class AppLocalizationsEu extends AppLocalizations {
   String get navFocus => 'Kontzentrazioa';
 
   @override
-  String get navCalendar => 'Egutegia';
-
-  @override
   String get navSpaces => 'Guneak';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsEu extends AppLocalizations {
   String focusCycle(int current, int total) {
     return '$current/$total. zikloa';
   }
-
-  @override
-  String get focusSkipBreak => 'Saltatu atsedena';
 
   @override
   String get focusStartBreak => 'Hasi atsedena';
@@ -2323,11 +2317,6 @@ class AppLocalizationsEu extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count errepasatzeko';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count berri';
   }
 
   @override
@@ -4354,7 +4343,7 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Aukeratu Pomodoro, atzerako kontaketa edo denbora librea eta sakatu Hasi; atsedenak automatikoki etor daitezke. Ezarpenetan amaierako soinua aukeratu, Ez molestatu kontzentratzean aktibatu eta naturako soinuak saio bakoitzarekin erreproduzi ditzakezu.';
+      'Aukeratu Pomodoro, atzerako kontaketa edo denbora librea eta sakatu Hasi; atsedenak automatikoki etor daitezke. Kontzentrazio-pantailan, saioen planaren azpian, aukeratu amaierako soinua eta saio bakoitzeko naturako soinuak. Ez molestatu kontzentratzean Ezarpenetan aktibatzen da.';
 
   @override
   String get faqSoundsQ => 'Naturako soinuak nahas ditzaket?';
@@ -5129,4 +5118,200 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Urrea';
+
+  @override
+  String get gameSentenceTitle => 'Osatu esaldia';
+
+  @override
+  String get gameNeedSentences =>
+      'Joko hau jolasteko, gehitu gutxienez 4 txartel, adibideak hitza dutenak.';
+
+  @override
+  String get gameStatsTitle => 'Jokoak';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count txanda',
+      one: '1 txanda',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Zer dira jokoak?';
+
+  @override
+  String get faqGamesA =>
+      'Sei jokok sorta bat praktikatzen dute errepasoko egutegia ukitu gabe. Eguneko txandak sorta guztietako txartel zailenak nahasten ditu. Dominek zure punturik onena erakusten dute: brontzea 60%, zilarra 80%, urrea 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Gonbidatu lagun bat';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" jokoan ${total}tik $right asmatu ditut. Irabaz diezadakezu?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Eguneko txanda prest dago';
+
+  @override
+  String get notifDailyRoundBody => 'Joko labur batek hitzak berriz mantentzen ditu.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Eguneko txandaren gogorarazpena';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Egunean behin, jokatzeko 4 txartel daudenean soilik. Lehenespenez desaktibatuta.';
+
+  @override
+  String get packTopicHome => 'Etxea';
+
+  @override
+  String get packTopicLife => 'Bizitza';
+
+  @override
+  String get packTopicStudy => 'Ikasketak';
+
+  @override
+  String get packTopicWorld => 'Mundua';
+
+  @override
+  String get packTopicStudyWork => 'Ikasketak eta lana';
+
+  @override
+  String get packTopicDailyLife => 'Eguneroko bizitza';
+
+  @override
+  String get packTopicBasics => 'Oinarriak';
+
+  @override
+  String get packTopicAdvanced => 'Gai aurreratuak';
+
+  @override
+  String get packTopicTravel => 'Bidaiak';
+
+  @override
+  String get packTopicWork => 'Lana';
+
+  @override
+  String get packTopicHealth => 'Osasuna';
+
+  @override
+  String get packTopicCareerTravel => 'Karrera eta bidaiak';
+
+  @override
+  String get packTopicSocietyTech => 'Gizartea eta teknologia';
+
+  @override
+  String get packTopicFoodDrink => 'Janaria eta edaria';
+
+  @override
+  String get notifBriefTitle => 'Zure eguna';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Gaurko zereginak: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Errepasatzeko txartelak: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Hurrengo otoitza: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Goizeko laburpena';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Gaurko zereginak, errepasatzeko txartelak eta hurrengo otoitza jakinarazpen bakarrean';
+
+  @override
+  String get settingsMorningBriefTime => 'Laburpenaren ordua';
+
+  @override
+  String get reviewTrickyWord => 'Hitz zaila';
+
+  @override
+  String get reviewCalmVisuals => 'Begi-erosotasuna';
+
+  @override
+  String get reviewTravelMode => 'Bidaia modua';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus lagungarri zaizu?';
+
+  @override
+  String get engagePromptBody =>
+      'Ikasten laguntzen badizu, balorazio azkar batek edo lagun batekin partekatzeak asko esan nahi du.';
+
+  @override
+  String get engageRate => 'Baloratu aplikazioa';
+
+  @override
+  String get engageDone => 'Ez galdetu berriro';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Deep Focus-en $minutes minutuko fokatze saio bat amaitu berri dut distrakziorik gabe 🎯\nIkasteko tenporizadorea, txartel adimentsuak eta planifikatzailea, konexiorik gabe:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Hobeto ikasten Deep Focus-ekin — Pomodoro tenporizadorea konexiorik gabe, txartel adimentsuak eta zereginak aplikazio lasai batean 📚✨\nProbatu doan Google Play-n:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus-en $days eguneko ikasketa-segida lortu dut 📚✨\nSortu zure fokua-ohitura doan:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus-ekin egindako ikasketa-oharrak partekatzen ditut 📖💡\nJaitsi doan Google Play-n eta ikasi hobeto konexiorik gabe:';
+
+  @override
+  String get engageShareChallenge =>
+      'Gaurko ikasketa-erronka: zenbat minutuz fokatu zaitezke? ⏱️🚀\nBatu niri Deep Focus-en (tenporizadore eta txartel doakoak, konexiorik gabe):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return '“$badge” domina lortu dut Deep Focus-en 🏅\nSortu zure fokua-ohitura doan:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days eguneko ikasketa-segida!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 orduko fokua';
+
+  @override
+  String get engageBadgeCards => '100 txartel errepasatuta';
+
+  @override
+  String get engageInviteStudy => 'Gonbidatu lagun bat zurekin ikastera';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Aste honetan $time kontzentratu naiz Deep Focus-ekin 📚✨\nSortu zure kontzentrazio ohitura doan:';
+  }
+
+  @override
+  String get flashSubtitle => 'Antolatu zure txartelak eta ikasi adimentsuki';
+
+  @override
+  String get tasksAddNewButton => 'Gehitu zeregin berria';
+
+  @override
+  String get focusReset => 'Berrezarri';
 }

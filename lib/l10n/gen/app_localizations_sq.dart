@@ -22,9 +22,6 @@ class AppLocalizationsSq extends AppLocalizations {
   String get navFocus => 'Përqendrimi';
 
   @override
-  String get navCalendar => 'Kalendari';
-
-  @override
   String get navSpaces => 'Hapësirat';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsSq extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Cikli $current nga $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Kapërce pushimin';
 
   @override
   String get focusStartBreak => 'Fillo pushimin';
@@ -2300,11 +2294,6 @@ class AppLocalizationsSq extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count për përsëritje';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count të reja';
   }
 
   @override
@@ -4329,7 +4318,7 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Zgjidh Pomodoro, numërim mbrapsht ose kohë të lirë dhe shtyp Fillo; pushimet mund të vijnë automatikisht. Te Cilësimet mund të zgjedhësh tingullin e përfundimit, të aktivizosh Mos shqetëso gjatë përqendrimit dhe të luash tingujt e natyrës me çdo seancë.';
+      'Zgjidh Pomodoro, numërim mbrapsht ose kohë të lirë dhe shtyp Fillo; pushimet mund të vijnë automatikisht. Në ekranin e përqendrimit, poshtë planit të seancave, zgjidh tingullin e përfundimit dhe tingujt e natyrës për çdo seancë. Mos shqetëso gjatë përqendrimit aktivizohet te Cilësimet.';
 
   @override
   String get faqSoundsQ => 'A mund të përziej tinguj natyre?';
@@ -5103,4 +5092,200 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Ar';
+
+  @override
+  String get gameSentenceTitle => 'Plotëso fjalinë';
+
+  @override
+  String get gameNeedSentences =>
+      'Për ta luajtur këtë lojë, shto të paktën 4 karta, shembulli i të cilave përmban fjalën.';
+
+  @override
+  String get gameStatsTitle => 'Lojëra';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count raunde',
+      one: '1 raund',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Çfarë janë lojërat?';
+
+  @override
+  String get faqGamesA =>
+      'Gjashtë lojëra stërvitin një set pa prekur orarin tënd të përsëritjes. Raundi ditor përzien kartat më të vështira nga të gjitha setet. Medaljet tregojnë rezultatin tënd më të mirë: bronz 60%, argjend 80%, ar 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Fto një mik';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Në \"$game\" bëra $right nga $total. A mund të më mundësh?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Raundi ditor është gati';
+
+  @override
+  String get notifDailyRoundBody => 'Një lojë e shkurtër i mban fjalët e tua të freskëta.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Kujtesë për raundin ditor';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Një herë në ditë, vetëm kur ka 4 karta për t\'u luajtur. E çaktivizuar si parazgjedhje.';
+
+  @override
+  String get packTopicHome => 'Shtëpia';
+
+  @override
+  String get packTopicLife => 'Jeta';
+
+  @override
+  String get packTopicStudy => 'Studimi';
+
+  @override
+  String get packTopicWorld => 'Bota';
+
+  @override
+  String get packTopicStudyWork => 'Studimi dhe puna';
+
+  @override
+  String get packTopicDailyLife => 'Jeta e përditshme';
+
+  @override
+  String get packTopicBasics => 'Bazat';
+
+  @override
+  String get packTopicAdvanced => 'Tema të avancuara';
+
+  @override
+  String get packTopicTravel => 'Udhëtimi';
+
+  @override
+  String get packTopicWork => 'Puna';
+
+  @override
+  String get packTopicHealth => 'Shëndeti';
+
+  @override
+  String get packTopicCareerTravel => 'Karriera dhe udhëtimi';
+
+  @override
+  String get packTopicSocietyTech => 'Shoqëria dhe teknologjia';
+
+  @override
+  String get packTopicFoodDrink => 'Ushqimi dhe pijet';
+
+  @override
+  String get notifBriefTitle => 'Dita jote';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Detyrat e sotme: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kartat për përsëritje: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Namazi i radhës: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Përmbledhja e mëngjesit';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Detyrat e sotme, kartat për përsëritje dhe namazi i radhës në një njoftim';
+
+  @override
+  String get settingsMorningBriefTime => 'Ora e përmbledhjes';
+
+  @override
+  String get reviewTrickyWord => 'Fjalë e vështirë';
+
+  @override
+  String get reviewCalmVisuals => 'Rehati për sytë';
+
+  @override
+  String get reviewTravelMode => 'Modaliteti udhëtim';
+
+  @override
+  String get engagePromptTitle => 'A po të ndihmon Deep Focus?';
+
+  @override
+  String get engagePromptBody =>
+      'Nëse të ndihmon në mësime, një vlerësim i shpejtë ose ndarja me një shok do të thotë shumë.';
+
+  @override
+  String get engageRate => 'Vlerëso aplikacionin';
+
+  @override
+  String get engageDone => 'Mos pyet më';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Sapo përfundova një seancë fokusi $minutes-minutëshe pa shpërqendrime në Deep Focus 🎯\nLlogaritës kohe studimi, karta inteligjente dhe planifikues ditor edhe pa internet:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Mësoj më zgjuar me Deep Focus — kohëmatës Pomodoro offline, karta inteligjente dhe detyra në një aplikacion të qetë 📚✨\nProvoje falas në Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Arrita një seri studimi $days ditore në Deep Focus 📚✨\nNdërto falas zakonin e fokusit:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Po ndaj shënimet e mia të studimit të bëra me Deep Focus 📖💡\nShkarkoje falas në Google Play dhe mëso më zgjuar pa internet:';
+
+  @override
+  String get engageShareChallenge =>
+      'Sfida e sotme e studimit: sa minuta fokus mund të bësh? ⏱️🚀\nBashkohu me mua në Deep Focus (kohëmatës dhe karta falas pa internet):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Fitova distinktivin “$badge” në Deep Focus 🏅\nNdërto falas zakonin e fokusit:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'Seri studimi $days ditore!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 orë fokus';
+
+  @override
+  String get engageBadgeCards => '100 karta të përsëritura';
+
+  @override
+  String get engageInviteStudy => 'Fto një shok të studiojë me ty';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Këtë javë u përqendrova $time me Deep Focus 📚✨\nNdërto zakonin e përqendrimit falas:';
+  }
+
+  @override
+  String get flashSubtitle => 'Organizo kartat e tua dhe mëso zgjuar';
+
+  @override
+  String get tasksAddNewButton => 'Shto detyrë të re';
+
+  @override
+  String get focusReset => 'Rivendos';
 }

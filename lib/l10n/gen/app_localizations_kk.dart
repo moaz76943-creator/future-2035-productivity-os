@@ -22,9 +22,6 @@ class AppLocalizationsKk extends AppLocalizations {
   String get navFocus => 'Фокус';
 
   @override
-  String get navCalendar => 'Күнтізбе';
-
-  @override
   String get navSpaces => 'Кеңістіктер';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsKk extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Цикл $current/$total';
   }
-
-  @override
-  String get focusSkipBreak => 'Үзілісті өткізіп жіберу';
 
   @override
   String get focusStartBreak => 'Үзілісті бастау';
@@ -2299,11 +2293,6 @@ class AppLocalizationsKk extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count кезекте';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count жаңа';
   }
 
   @override
@@ -4324,7 +4313,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Помодоро, кері санақ немесе ашық уақытты таңдап, «Бастау» түймесін басыңыз; үзілістер автоматты түрде келуі мүмкін. Параметрлерде аяқталу дыбысын таңдап, фокус кезінде «Мазаламау» режимін қосып, табиғат дыбыстарыңызды әр сеанспен ойнатуға болады.';
+      'Помодоро, кері санақ немесе ашық уақытты таңдап, «Бастау» түймесін басыңыз; үзілістер автоматты түрде келуі мүмкін. Фокус экранында сеанс жоспарының астында аяқталу дыбысын және әр сеанстың табиғат дыбыстарын таңдаңыз. Фокус кезінде «Мазаламау» режимін Параметрлерде қосыңыз.';
 
   @override
   String get faqSoundsQ => 'Табиғат дыбыстарын араластыруға бола ма?';
@@ -5097,4 +5086,200 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Алтын';
+
+  @override
+  String get gameSentenceTitle => 'Сөйлемді толықтыр';
+
+  @override
+  String get gameNeedSentences =>
+      'Бұл ойынды ойнау үшін мысалында сөзі бар кемінде 4 карта қосыңыз.';
+
+  @override
+  String get gameStatsTitle => 'Ойындар';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count раунд',
+      one: '1 раунд',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Ойындар деген не?';
+
+  @override
+  String get faqGamesA =>
+      'Алты ойын қайталау кестесіне тимей, жинақты жаттықтырады. Күнделікті раунд барлық жинақтардағы ең қиын карталарды араластырады. Медальдар үздік нәтижені көрсетеді: қола 60%, күміс 80%, алтын 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Досты шақыр';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" ойынында $total сұрақтың $right дұрыс болды. Мені жеңе аласың ба?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Күнделікті раунд дайын';
+
+  @override
+  String get notifDailyRoundBody => 'Қысқа ойын сөздеріңізді жаңа күйде ұстайды.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Күнделікті раунд туралы еске салғыш';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Күніне бір рет, тек 4 карта ойнауға жарамды болғанда. Әдепкіде өшірулі.';
+
+  @override
+  String get packTopicHome => 'Үй';
+
+  @override
+  String get packTopicLife => 'Өмір';
+
+  @override
+  String get packTopicStudy => 'Оқу';
+
+  @override
+  String get packTopicWorld => 'Әлем';
+
+  @override
+  String get packTopicStudyWork => 'Оқу және жұмыс';
+
+  @override
+  String get packTopicDailyLife => 'Күнделікті өмір';
+
+  @override
+  String get packTopicBasics => 'Негіздер';
+
+  @override
+  String get packTopicAdvanced => 'Күрделі тақырыптар';
+
+  @override
+  String get packTopicTravel => 'Саяхат';
+
+  @override
+  String get packTopicWork => 'Жұмыс';
+
+  @override
+  String get packTopicHealth => 'Денсаулық';
+
+  @override
+  String get packTopicCareerTravel => 'Мансап және саяхат';
+
+  @override
+  String get packTopicSocietyTech => 'Қоғам және технология';
+
+  @override
+  String get packTopicFoodDrink => 'Тамақ және сусын';
+
+  @override
+  String get notifBriefTitle => 'Сіздің күніңіз';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Бүгінгі тапсырмалар: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Қайталайтын карталар: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Келесі намаз: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Таңғы қорытынды';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Бүгінгі тапсырмалар, қайталайтын карталар және келесі намаз бір хабарландыруда';
+
+  @override
+  String get settingsMorningBriefTime => 'Қорытынды уақыты';
+
+  @override
+  String get reviewTrickyWord => 'Қиын сөз';
+
+  @override
+  String get reviewCalmVisuals => 'Көзге жайлылық';
+
+  @override
+  String get reviewTravelMode => 'Саяхат режимі';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus сізге көмектесе ме?';
+
+  @override
+  String get engagePromptBody =>
+      'Егер оқуға көмектессе, жылдам баға беру немесе досқа бөлісу біз үшін өте маңызды.';
+
+  @override
+  String get engageRate => 'Қолданбаны бағалау';
+
+  @override
+  String get engageDone => 'Қайта сұрамау';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Deep Focus-та жаңа ғана алаңдамай $minutes минуттық фокус сессиясын аяқтадым 🎯\nОфлайн оқу таймері, ақылды карточкалар және күн жоспарлаушысы:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Deep Focus арқылы ақылдырақ оқимын — офлайн Pomodoro таймері, ақылды карточкалар және тапсырмалар бір тыныш қолданбада 📚✨\nGoogle Play-де тегін сынап көріңіз:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus-та $days күн қатарынан оқу сериясына жеттім 📚✨\nФокус әдетін тегін қалыптастырыңыз:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus-пен жасалған оқу жазбаларыммен бөлісемін 📖💡\nGoogle Play-ден тегін жүктеп, офлайн ақылды оқыңыз:';
+
+  @override
+  String get engageShareChallenge =>
+      'Бүгінгі оқу челленджі: неше минут фокустана аласыз? ⏱️🚀\nDeep Focus-қа менімен қосылыңыз (тегін офлайн таймер және карточкалар):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus-та «$badge» белгісін алдым 🏅\nФокус әдетін тегін қалыптастырыңыз:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days күндік оқу сериясы!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 сағат фокус';
+
+  @override
+  String get engageBadgeCards => '100 карточка қайталанды';
+
+  @override
+  String get engageInviteStudy => 'Досыңызды бірге оқуға шақырыңыз';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Осы аптада Deep Focus арқылы $time зейін қойып оқыдым 📚✨\nКөңіл бөлу әдетін тегін қалыптастыр:';
+  }
+
+  @override
+  String get flashSubtitle => 'Карточкаларыңды реттеп, ақылды үйрен';
+
+  @override
+  String get tasksAddNewButton => 'Жаңа тапсырма қосу';
+
+  @override
+  String get focusReset => 'Қалпына келтіру';
 }

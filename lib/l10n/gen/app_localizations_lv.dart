@@ -22,9 +22,6 @@ class AppLocalizationsLv extends AppLocalizations {
   String get navFocus => 'Fokuss';
 
   @override
-  String get navCalendar => 'Kalendārs';
-
-  @override
   String get navSpaces => 'Telpas';
 
   @override
@@ -407,9 +404,6 @@ class AppLocalizationsLv extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Cikls $current no $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Izlaist pauzi';
 
   @override
   String get focusStartBreak => 'Sākt pauzi';
@@ -2341,11 +2335,6 @@ class AppLocalizationsLv extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return 'Jāatkārto: $count';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return 'Jaunas: $count';
   }
 
   @override
@@ -4379,7 +4368,7 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Izvēlieties Pomodoro, atpakaļskaitīšanu vai brīvu laiku un nospiediet “Sākt”; pauzes var sekot automātiski. Iestatījumos varat izvēlēties beigu skaņu, ieslēgt “Netraucēt” fokusa laikā un atskaņot dabas skaņas katrā sesijā.';
+      'Izvēlieties Pomodoro, atpakaļskaitīšanu vai brīvu laiku un nospiediet “Sākt”; pauzes var sekot automātiski. Fokusa ekrānā zem sesiju plāna izvēlieties beigu skaņu un katras sesijas dabas skaņas. “Netraucēt” fokusa laikā ieslēdziet Iestatījumos.';
 
   @override
   String get faqSoundsQ => 'Vai varu sajaukt dabas skaņas?';
@@ -5155,4 +5144,201 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Zelts';
+
+  @override
+  String get gameSentenceTitle => 'Pabeidz teikumu';
+
+  @override
+  String get gameNeedSentences =>
+      'Lai spēlētu šo spēli, pievieno vismaz 4 kartītes, kuru piemērā ir šis vārds.';
+
+  @override
+  String get gameStatsTitle => 'Spēles';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count raundi',
+      one: '$count raunds',
+      zero: '$count raundu',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Kas ir spēles?';
+
+  @override
+  String get faqGamesA =>
+      'Sešas spēles trenē kāršu komplektu, neskarot tavu atkārtošanas grafiku. Dienas raunds sajauc visu komplektu grūtākās kartītes. Medaļas rāda labāko rezultātu: bronza 60%, sudrabs 80%, zelts 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Uzaicini draugu';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Spēlē \"$game\" ieguvu $right no $total. Vai vari mani pārspēt?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Dienas raunds ir gatavs';
+
+  @override
+  String get notifDailyRoundBody => 'Īsa spēle uztur tavus vārdus svaigus.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Dienas raunda atgādinājums';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Reizi dienā, tikai tad, kad var spēlēt ar 4 kartītēm. Pēc noklusējuma izslēgts.';
+
+  @override
+  String get packTopicHome => 'Mājas';
+
+  @override
+  String get packTopicLife => 'Dzīve';
+
+  @override
+  String get packTopicStudy => 'Mācības';
+
+  @override
+  String get packTopicWorld => 'Pasaule';
+
+  @override
+  String get packTopicStudyWork => 'Mācības un darbs';
+
+  @override
+  String get packTopicDailyLife => 'Ikdiena';
+
+  @override
+  String get packTopicBasics => 'Pamati';
+
+  @override
+  String get packTopicAdvanced => 'Padziļinātas tēmas';
+
+  @override
+  String get packTopicTravel => 'Ceļošana';
+
+  @override
+  String get packTopicWork => 'Darbs';
+
+  @override
+  String get packTopicHealth => 'Veselība';
+
+  @override
+  String get packTopicCareerTravel => 'Karjera un ceļošana';
+
+  @override
+  String get packTopicSocietyTech => 'Sabiedrība un tehnoloģijas';
+
+  @override
+  String get packTopicFoodDrink => 'Ēdiens un dzērieni';
+
+  @override
+  String get notifBriefTitle => 'Jūsu diena';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Šodienas uzdevumi: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Atkārtojamās kārtis: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Nākamā lūgšana: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Rīta kopsavilkums';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Šodienas uzdevumi, atkārtojamās kārtis un nākamā lūgšana vienā paziņojumā';
+
+  @override
+  String get settingsMorningBriefTime => 'Kopsavilkuma laiks';
+
+  @override
+  String get reviewTrickyWord => 'Grūts vārds';
+
+  @override
+  String get reviewCalmVisuals => 'Acu komforts';
+
+  @override
+  String get reviewTravelMode => 'Ceļojuma režīms';
+
+  @override
+  String get engagePromptTitle => 'Vai Deep Focus jums palīdz?';
+
+  @override
+  String get engagePromptBody =>
+      'Ja tā palīdz mācīties, ātrs vērtējums vai dalīšanās ar draugu mums ir ļoti svarīga.';
+
+  @override
+  String get engageRate => 'Novērtēt lietotni';
+
+  @override
+  String get engageDone => 'Vairs nejautāt';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Tikko pabeidzu $minutes minūšu fokusa sesiju bez traucējumiem lietotnē Deep Focus 🎯\nMācību taimeris, viedās kartītes un dienas plānotājs arī bez interneta:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Mācos gudrāk ar Deep Focus — Pomodoro taimeris bez interneta, viedās kartītes un uzdevumi vienā mierīgā lietotnē 📚✨\nIzmēģiniet bez maksas Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Sasniedzu $days dienu mācību sēriju lietotnē Deep Focus 📚✨\nVeido koncentrēšanās ieradumu bez maksas:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Dalos ar mācību piezīmēm, kas veidotas ar Deep Focus 📖💡\nLejupielādē bez maksas Google Play un mācies gudrāk bez interneta:';
+
+  @override
+  String get engageShareChallenge =>
+      'Šodienas mācību izaicinājums: cik minūtes koncentrēšanās tu vari paveikt? ⏱️🚀\nPievienojies man Deep Focus (bezmaksas taimeris un kartītes bez interneta):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Ieguvu „$badge“ nozīmīti lietotnē Deep Focus 🏅\nVeido koncentrēšanās ieradumu bez maksas:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days dienu mācību sērija!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 stundas koncentrēšanās';
+
+  @override
+  String get engageBadgeCards => '100 kartīšu atkārtotas';
+
+  @override
+  String get engageInviteStudy => 'Uzaicini draugu mācīties kopā';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Šonedēļ ar Deep Focus koncentrējos $time 📚✨\nVeido koncentrēšanās ieradumu bez maksas:';
+  }
+
+  @override
+  String get flashSubtitle => 'Sakārto savas kartītes un mācies gudri';
+
+  @override
+  String get tasksAddNewButton => 'Pievienot jaunu uzdevumu';
+
+  @override
+  String get focusReset => 'Atiestatīt';
 }

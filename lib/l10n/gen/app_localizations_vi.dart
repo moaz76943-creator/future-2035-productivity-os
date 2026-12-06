@@ -22,9 +22,6 @@ class AppLocalizationsVi extends AppLocalizations {
   String get navFocus => 'Tập trung';
 
   @override
-  String get navCalendar => 'Lịch';
-
-  @override
   String get navSpaces => 'Không gian';
 
   @override
@@ -404,9 +401,6 @@ class AppLocalizationsVi extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Chu kỳ $current / $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Bỏ qua giờ nghỉ';
 
   @override
   String get focusStartBreak => 'Bắt đầu nghỉ';
@@ -2225,11 +2219,6 @@ class AppLocalizationsVi extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count cần ôn';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count mới';
   }
 
   @override
@@ -4205,7 +4194,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Chọn Pomodoro, đếm ngược hoặc thời gian tự do rồi nhấn Bắt đầu; giờ nghỉ có thể tự đến. Trong Cài đặt bạn có thể chọn âm báo kết thúc, bật Không làm phiền khi tập trung và phát âm thanh thiên nhiên mỗi phiên.';
+      'Chọn Pomodoro, đếm ngược hoặc thời gian tự do rồi nhấn Bắt đầu; giờ nghỉ có thể tự đến. Trên màn hình Tập trung, bên dưới kế hoạch phiên, chọn âm báo kết thúc và âm thanh thiên nhiên cho mỗi phiên. Bật Không làm phiền khi tập trung trong Cài đặt.';
 
   @override
   String get faqSoundsQ => 'Tôi có thể trộn âm thanh thiên nhiên không?';
@@ -4976,4 +4965,199 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Vàng';
+
+  @override
+  String get gameSentenceTitle => 'Hoàn thành câu';
+
+  @override
+  String get gameNeedSentences => 'Để chơi trò này, hãy thêm ít nhất 4 thẻ có ví dụ chứa từ đó.';
+
+  @override
+  String get gameStatsTitle => 'Trò chơi';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count lượt',
+      one: '1 lượt',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Các trò chơi là gì?';
+
+  @override
+  String get faqGamesA =>
+      'Sáu trò chơi giúp luyện một bộ thẻ mà không đụng đến lịch ôn tập của bạn. Lượt hằng ngày trộn các thẻ khó nhất từ mọi bộ. Huy chương cho thấy điểm cao nhất của bạn: đồng 60%, bạc 80%, vàng 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Mời bạn bè';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Mình được $right trên $total ở \"$game\". Bạn có thắng được mình không?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Lượt hằng ngày đã sẵn sàng';
+
+  @override
+  String get notifDailyRoundBody => 'Một trò chơi ngắn giúp từ vựng của bạn luôn mới.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Nhắc lượt hằng ngày';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Mỗi ngày một lần, chỉ khi có 4 thẻ chơi được. Mặc định tắt.';
+
+  @override
+  String get packTopicHome => 'Nhà cửa';
+
+  @override
+  String get packTopicLife => 'Cuộc sống';
+
+  @override
+  String get packTopicStudy => 'Học tập';
+
+  @override
+  String get packTopicWorld => 'Thế giới';
+
+  @override
+  String get packTopicStudyWork => 'Học tập và công việc';
+
+  @override
+  String get packTopicDailyLife => 'Đời sống hằng ngày';
+
+  @override
+  String get packTopicBasics => 'Cơ bản';
+
+  @override
+  String get packTopicAdvanced => 'Chủ đề nâng cao';
+
+  @override
+  String get packTopicTravel => 'Du lịch';
+
+  @override
+  String get packTopicWork => 'Công việc';
+
+  @override
+  String get packTopicHealth => 'Sức khỏe';
+
+  @override
+  String get packTopicCareerTravel => 'Sự nghiệp và du lịch';
+
+  @override
+  String get packTopicSocietyTech => 'Xã hội và công nghệ';
+
+  @override
+  String get packTopicFoodDrink => 'Đồ ăn và thức uống';
+
+  @override
+  String get notifBriefTitle => 'Ngày của bạn';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Việc hôm nay: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Thẻ cần ôn: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Lần cầu nguyện tiếp theo: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Tóm tắt buổi sáng';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Việc hôm nay, thẻ cần ôn và lần cầu nguyện tiếp theo trong một thông báo';
+
+  @override
+  String get settingsMorningBriefTime => 'Giờ tóm tắt';
+
+  @override
+  String get reviewTrickyWord => 'Từ khó';
+
+  @override
+  String get reviewCalmVisuals => 'Dễ chịu cho mắt';
+
+  @override
+  String get reviewTravelMode => 'Chế độ di chuyển';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus có giúp ích cho bạn?';
+
+  @override
+  String get engagePromptBody =>
+      'Nếu ứng dụng giúp việc học của bạn, một đánh giá nhanh hoặc chia sẻ cho bạn bè có ý nghĩa rất lớn.';
+
+  @override
+  String get engageRate => 'Đánh giá ứng dụng';
+
+  @override
+  String get engageDone => 'Không hỏi lại';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Vừa hoàn thành phiên tập trung $minutes phút không xao nhãng trên Deep Focus 🎯\nĐồng hồ học, thẻ ghi nhớ thông minh và kế hoạch ngày, dùng được cả khi offline:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Học thông minh hơn với Deep Focus — đồng hồ Pomodoro offline, thẻ ghi nhớ thông minh và công việc trong một ứng dụng nhẹ nhàng 📚✨\nDùng thử miễn phí trên Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Đạt chuỗi học $days ngày liên tiếp trên Deep Focus 📚✨\nXây dựng thói quen tập trung miễn phí:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Chia sẻ ghi chú học tập của mình làm bằng Deep Focus 📖💡\nTải miễn phí trên Google Play và học thông minh hơn khi offline:';
+
+  @override
+  String get engageShareChallenge =>
+      'Thử thách học hôm nay: bạn tập trung được bao nhiêu phút? ⏱️🚀\nCùng mình dùng Deep Focus (đồng hồ và thẻ ghi nhớ offline miễn phí):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Nhận huy hiệu “$badge” trên Deep Focus 🏅\nXây dựng thói quen tập trung miễn phí:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'Chuỗi học $days ngày!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 giờ tập trung';
+
+  @override
+  String get engageBadgeCards => 'Ôn 100 thẻ';
+
+  @override
+  String get engageInviteStudy => 'Mời bạn bè cùng học với bạn';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Tuần này mình đã tập trung $time với Deep Focus 📚✨\nXây dựng thói quen tập trung miễn phí:';
+  }
+
+  @override
+  String get flashSubtitle => 'Sắp xếp thẻ của bạn và học thông minh';
+
+  @override
+  String get tasksAddNewButton => 'Thêm việc mới';
+
+  @override
+  String get focusReset => 'Đặt lại';
 }
