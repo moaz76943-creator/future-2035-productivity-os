@@ -123,7 +123,6 @@
   "focusLinkedTask": "Työn alla",
   "focusNoTask": "Ei linkitettyä tehtävää",
   "focusCycle": "Kierros {current}/{total}",
-  "focusSkipBreak": "Ohita tauko",
   "focusStartBreak": "Aloita tauko",
   "focusStartNext": "Aloita seuraava keskitys",
   "focusSessionComplete": "Istunto valmis",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Kutsu ystävä opiskelemaan kanssasi",
   "engageShareWeekly": "Tällä viikolla keskityin {time} Deep Focuksella 📚✨\nRakenna keskittymistottumus ilmaiseksi:",
   "flashSubtitle": "Järjestä korttisi ja opi viisaasti",
-  "tasksAddNewButton": "Lisää uusi tehtävä"
+  "tasksAddNewButton": "Lisää uusi tehtävä",
+  "focusReset": "Nollaa"
 }

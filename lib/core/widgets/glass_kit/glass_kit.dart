@@ -19,3 +19,6 @@ export 'glass_quick_tile.dart';
 export 'glass_scene.dart';
 export 'glass_surface.dart';
 export 'glass_title_bar.dart';
+export 'glass_title_header.dart';
+export 'glass_tone_picker.dart';
+export 'glass_tone_surface.dart';

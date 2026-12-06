@@ -52,6 +52,7 @@ class GoalsRepository {
     String description = '',
     DateTime? dueDate,
     String? projectId,
+    int? color,
   }) async {
     if (title.trim().isEmpty) throw ArgumentError('title');
     if (target <= 0) throw ArgumentError('target');
@@ -69,6 +70,7 @@ class GoalsRepository {
             description: Value(description),
             dueDate: Value(dueDate?.toUtc()),
             projectId: Value(projectId),
+            color: Value(color),
             createdAt: now,
             updatedAt: now,
           ),
@@ -84,6 +86,7 @@ class GoalsRepository {
     required String unit,
     required String description,
     DateTime? dueDate,
+    int? color,
   }) => (_db.update(_db.goals)..where((g) => g.id.equals(id))).write(
     GoalsCompanion(
       title: Value(title.trim()),
@@ -92,6 +95,7 @@ class GoalsRepository {
       unit: Value(unit),
       description: Value(description),
       dueDate: Value(dueDate?.toUtc()),
+      color: Value(color),
       updatedAt: Value(_clock.nowUtc()),
     ),
   );

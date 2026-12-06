@@ -14,6 +14,7 @@ import '../../../../core/time/clock.dart';
 import '../../../../shared/widgets/dialogs.dart';
 import '../../application/tasks_providers.dart';
 import '../../data/tasks_repository.dart';
+import '../../../../core/widgets/glass_kit/glass_tone_surface.dart' show onToneInks;
 import 'task_card_surface.dart';
 import 'task_visuals.dart';
 
@@ -60,7 +61,10 @@ class TaskTile extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = context.l10n;
     final fmt = context.fmt;
-    final lux = context.lux;
+    final base = context.lux;
+    // A coloured card carries white text; the plain card keeps the theme inks.
+    final tone = task.color == null || base.isDark ? null : Color(task.color!);
+    final lux = tone == null ? base : onToneInks(base);
     final now = ref.watch(clockProvider).now();
     final pColor = PriorityStyle.color(task.priority);
     final due = task.dueAt?.toLocal();
@@ -68,9 +72,12 @@ class TaskTile extends ConsumerWidget {
     final subtasks = ref.watch(subtasksProvider(task.id)).value ?? const [];
     final meta = <Widget>[
       if (task.archivedAt != null)
-        LuxPill(label: l10n.taskArchivedBadge)
+        LuxPill(label: l10n.taskArchivedBadge, color: lux.ink2)
       else if (!task.done && task.status == TaskStatus.inProgress)
-        LuxPill(label: l10n.taskStatusInProgress, color: ModuleHue.focus.a),
+        LuxPill(
+          label: l10n.taskStatusInProgress,
+          color: tone == null ? ModuleHue.focus.a : lux.ink,
+        ),
       if (due != null)
         _Meta(
           icon: Icons.event_rounded,
@@ -79,7 +86,7 @@ class TaskTile extends ConsumerWidget {
               : task.dueHasTime
               ? '${fmt.relativeDay(due, now)} · ${fmt.time(due)}'
               : fmt.relativeDay(due, now),
-          color: overdue ? lux.danger : null,
+          color: overdue ? lux.danger : lux.ink3,
         ),
       if (task.recurrence != null)
         Semantics(
@@ -92,12 +99,17 @@ class TaskTile extends ConsumerWidget {
         _Meta(
           icon: Icons.account_tree_outlined,
           text: l10n.taskSubtaskProgress(subtasks.where((s) => s.done).length, subtasks.length),
+          color: lux.ink3,
         ),
       if (task.estimateMinutes != null)
-        _Meta(icon: Icons.hourglass_empty_rounded, text: fmt.minutes(task.estimateMinutes!)),
+        _Meta(
+          icon: Icons.hourglass_empty_rounded,
+          text: fmt.minutes(task.estimateMinutes!),
+          color: lux.ink3,
+        ),
       if (showProject && project != null)
-        LuxPill(label: project!.name, color: Color(project!.color)),
-      if (task.category.isNotEmpty) LuxPill(label: task.category),
+        LuxPill(label: project!.name, color: tone == null ? Color(project!.color) : lux.ink),
+      if (task.category.isNotEmpty) LuxPill(label: task.category, color: lux.ink2),
     ];
 
     return Dismissible(
@@ -120,15 +132,20 @@ class TaskTile extends ConsumerWidget {
         }
       },
       child: TaskCardSurface(
-          onTap: () => context.push(Routes.task(task.id)),
-          done: task.done,
-          accentColor: task.priority > 0 ? pColor : null,
+        onTap: () => context.push(Routes.task(task.id)),
+        done: task.done,
+        accentColor: task.priority > 0 ? pColor : null,
+        tone: tone,
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             CompletionOrb(
               done: task.done,
-              color: task.priority > 0 ? pColor : ModuleHue.tasks.a,
+              color: tone != null
+                  ? Colors.white
+                  : task.priority > 0
+                  ? pColor
+                  : ModuleHue.tasks.a,
               semanticsLabel: task.done
                   ? l10n.taskCheckboxSemanticsDone(task.title)
                   : l10n.taskCheckboxSemantics(task.title),
@@ -168,7 +185,11 @@ class TaskTile extends ConsumerWidget {
                 padding: const EdgeInsets.only(top: Space.sm),
                 child: Semantics(
                   label: l10n.a11yPriority(PriorityStyle.label(l10n, task.priority)),
-                  child: Icon(PriorityStyle.icon(task.priority), size: 18, color: pColor),
+                  child: Icon(
+                    PriorityStyle.icon(task.priority),
+                    size: 18,
+                    color: tone == null ? pColor : Colors.white,
+                  ),
                 ),
               ),
           ],

@@ -123,7 +123,6 @@
   "focusLinkedTask": "Üzərində işlənir",
   "focusNoTask": "Əlaqəli tapşırıq yoxdur",
   "focusCycle": "Dövr {current} / {total}",
-  "focusSkipBreak": "Fasiləni ötür",
   "focusStartBreak": "Fasiləyə başla",
   "focusStartNext": "Növbəti fokusa başla",
   "focusSessionComplete": "Sessiya tamamlandı",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Dostunu birgə oxumağa dəvət et",
   "engageShareWeekly": "Bu həftə Deep Focus ilə {time} diqqətlə çalışdım 📚✨\nFokus vərdişini pulsuz qur:",
   "flashSubtitle": "Kartlarını təşkil et və ağıllı öyrən",
-  "tasksAddNewButton": "Yeni tapşırıq əlavə et"
+  "tasksAddNewButton": "Yeni tapşırıq əlavə et",
+  "focusReset": "Sıfırla"
 }

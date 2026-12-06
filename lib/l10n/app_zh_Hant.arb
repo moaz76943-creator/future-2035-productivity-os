@@ -123,7 +123,6 @@
   "focusLinkedTask": "正在進行",
   "focusNoTask": "未連結任務",
   "focusCycle": "第 {current} / {total} 輪",
-  "focusSkipBreak": "略過休息",
   "focusStartBreak": "開始休息",
   "focusStartNext": "開始下一輪專注",
   "focusSessionComplete": "專注完成",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "邀請朋友和你一起學習",
   "engageShareWeekly": "這週我用 Deep Focus 專注學習了 {time} 📚✨\n免費養成專注習慣：",
   "flashSubtitle": "整理你的卡片，聰明地學習",
-  "tasksAddNewButton": "新增任務"
+  "tasksAddNewButton": "新增任務",
+  "focusReset": "重設"
 }

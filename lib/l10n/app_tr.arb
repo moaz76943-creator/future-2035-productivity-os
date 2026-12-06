@@ -123,7 +123,6 @@
   "focusLinkedTask": "Üzerinde çalışılan",
   "focusNoTask": "Bağlı görev yok",
   "focusCycle": "Döngü {current} / {total}",
-  "focusSkipBreak": "Molayı atla",
   "focusStartBreak": "Molayı başlat",
   "focusStartNext": "Sonraki odağı başlat",
   "focusSessionComplete": "Oturum tamamlandı",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Bir arkadaşını birlikte çalışmaya davet et",
   "engageShareWeekly": "Bu hafta Deep Focus ile {time} odaklandım 📚✨\nOdak alışkanlığını ücretsiz oluştur:",
   "flashSubtitle": "Kartlarını düzenle ve akıllıca öğren",
-  "tasksAddNewButton": "Yeni görev ekle"
+  "tasksAddNewButton": "Yeni görev ekle",
+  "focusReset": "Sıfırla"
 }

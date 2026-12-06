@@ -123,7 +123,6 @@
   "focusLinkedTask": "ਇਸ ’ਤੇ ਕੰਮ ਜਾਰੀ",
   "focusNoTask": "ਕੋਈ ਕੰਮ ਲਿੰਕ ਨਹੀਂ",
   "focusCycle": "ਚੱਕਰ {current} / {total}",
-  "focusSkipBreak": "ਵਿਰਾਮ ਛੱਡੋ",
   "focusStartBreak": "ਵਿਰਾਮ ਸ਼ੁਰੂ ਕਰੋ",
   "focusStartNext": "ਅਗਲਾ ਫੋਕਸ ਸ਼ੁਰੂ ਕਰੋ",
   "focusSessionComplete": "ਸੈਸ਼ਨ ਪੂਰਾ ਹੋਇਆ",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "ਦੋਸਤ ਨੂੰ ਨਾਲ ਪੜ੍ਹਨ ਲਈ ਸੱਦਾ ਦਿਓ",
   "engageShareWeekly": "ਇਸ ਹਫ਼ਤੇ ਮੈਂ Deep Focus ਨਾਲ {time} ਧਿਆਨ ਲਗਾ ਕੇ ਪੜ੍ਹਾਈ ਕੀਤੀ 📚✨\nਮੁਫ਼ਤ ਵਿੱਚ ਫੋਕਸ ਦੀ ਆਦਤ ਬਣਾਓ:",
   "flashSubtitle": "ਆਪਣੇ ਕਾਰਡ ਸੰਗਠਿਤ ਕਰੋ ਅਤੇ ਸਮਝਦਾਰੀ ਨਾਲ ਸਿੱਖੋ",
-  "tasksAddNewButton": "ਨਵਾਂ ਕੰਮ ਸ਼ਾਮਲ ਕਰੋ"
+  "tasksAddNewButton": "ਨਵਾਂ ਕੰਮ ਸ਼ਾਮਲ ਕਰੋ",
+  "focusReset": "ਰੀਸੈੱਟ"
 }

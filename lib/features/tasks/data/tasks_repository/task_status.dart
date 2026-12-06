@@ -69,6 +69,7 @@ class TaskDraft {
     this.reminderAt,
     this.recurrence,
     this.estimateMinutes,
+    this.color,
   });
   final String title;
   final String description;
@@ -83,6 +84,9 @@ class TaskDraft {
   final DateTime? reminderAt;
   final String? recurrence;
   final int? estimateMinutes;
+
+  /// ARGB of the chosen card tone; null = plain white card.
+  final int? color;
 }
 
 class TaskValidationException implements Exception {

@@ -123,7 +123,6 @@
   "focusLinkedTask": "Sedang mengerjakan",
   "focusNoTask": "Tiada tugasan dipautkan",
   "focusCycle": "Kitaran {current} daripada {total}",
-  "focusSkipBreak": "Langkau rehat",
   "focusStartBreak": "Mula rehat",
   "focusStartNext": "Mula fokus seterusnya",
   "focusSessionComplete": "Sesi selesai",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Jemput rakan belajar bersama anda",
   "engageShareWeekly": "Minggu ini saya fokus {time} dengan Deep Focus 📚✨\nBina tabiat fokus anda secara percuma:",
   "flashSubtitle": "Susun kad anda dan belajar dengan bijak",
-  "tasksAddNewButton": "Tambah tugasan baharu"
+  "tasksAddNewButton": "Tambah tugasan baharu",
+  "focusReset": "Tetap semula"
 }

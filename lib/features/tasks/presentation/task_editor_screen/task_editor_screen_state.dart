@@ -18,6 +18,7 @@ class _TaskEditorScreenState extends ConsumerState<TaskEditorScreen> {
   String? _formError;
 
   int _priority = 0;
+  int? _color;
   DateTime? _start;
   DateTime? _due;
   bool _dueHasTime = false;
@@ -135,6 +136,16 @@ class _TaskEditorScreenState extends ConsumerState<TaskEditorScreen> {
               ),
             const SizedBox(height: Space.lg),
             _PrioritySelector(value: _priority, onChanged: (p) => setState(() => _priority = p)),
+            const SizedBox(height: Space.md),
+            Text(l10n.projectColor, style: context.text.labelLarge),
+            const SizedBox(height: Space.xs),
+            GlassTonePicker(
+              key: const Key('taskTonePicker'),
+              value: _color,
+              labelOf: l10n.a11yColor,
+              onChanged: (c) => setState(() => _color = c),
+            ),
+            const SizedBox(height: Space.sm),
             _Section(
               title: l10n.taskPlanning,
               collapsed: _isNew,

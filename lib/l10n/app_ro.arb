@@ -123,7 +123,6 @@
   "focusLinkedTask": "Lucrez la",
   "focusNoTask": "Nicio sarcină legată",
   "focusCycle": "Runda {current} din {total}",
-  "focusSkipBreak": "Omite pauza",
   "focusStartBreak": "Începe pauza",
   "focusStartNext": "Începe următoarea concentrare",
   "focusSessionComplete": "Sesiune finalizată",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Invită un prieten să înveți împreună",
   "engageShareWeekly": "Săptămâna aceasta m-am concentrat {time} cu Deep Focus 📚✨\nConstruiește-ți obiceiul de concentrare gratuit:",
   "flashSubtitle": "Organizează-ți cardurile și învață inteligent",
-  "tasksAddNewButton": "Adaugă o sarcină nouă"
+  "tasksAddNewButton": "Adaugă o sarcină nouă",
+  "focusReset": "Resetează"
 }

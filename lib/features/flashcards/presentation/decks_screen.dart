@@ -14,6 +14,7 @@ import '../../../core/widgets/glass_kit/glass_kit.dart';
 import '../../../shared/widgets/async_value_view.dart';
 import '../../../shared/widgets/dialogs.dart';
 import '../../../shared/widgets/glass_page_scaffold.dart';
+import '../../backup/presentation/backup_shield.dart';
 import '../application/deck_order.dart';
 import '../application/flashcards_providers.dart';
 import '../domain/world_languages.dart';
@@ -58,6 +59,7 @@ class DecksScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final decks = ref.watch(decksProvider);
     return GlassPageScaffold(
+      silk: true,
       hue: _hue,
       header: _DecksHeader(
         onSearch: () => context.push(Routes.cardSearch),

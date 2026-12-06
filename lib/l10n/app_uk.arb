@@ -123,7 +123,6 @@
   "focusLinkedTask": "Працюю над",
   "focusNoTask": "Завдання не прив’язано",
   "focusCycle": "Цикл {current} з {total}",
-  "focusSkipBreak": "Пропустити перерву",
   "focusStartBreak": "Почати перерву",
   "focusStartNext": "Почати наступний фокус",
   "focusSessionComplete": "Сеанс завершено",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Запросіть друга вчитися разом",
   "engageShareWeekly": "Цього тижня я зосереджено вчився {time} у Deep Focus 📚✨\nСтвори звичку до фокусу безкоштовно:",
   "flashSubtitle": "Впорядкуй свої картки та вчися розумно",
-  "tasksAddNewButton": "Додати нове завдання"
+  "tasksAddNewButton": "Додати нове завдання",
+  "focusReset": "Скинути"
 }

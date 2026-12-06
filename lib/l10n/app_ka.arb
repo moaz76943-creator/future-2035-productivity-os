@@ -123,7 +123,6 @@
   "focusLinkedTask": "მუშაობა",
   "focusNoTask": "ამოცანა არ არის მიბმული",
   "focusCycle": "ციკლი {current}/{total}",
-  "focusSkipBreak": "შესვენების გამოტოვება",
   "focusStartBreak": "შესვენების დაწყება",
   "focusStartNext": "შემდეგი ფოკუსის დაწყება",
   "focusSessionComplete": "სესია დასრულდა",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "მოიწვიეთ მეგობარი ერთად სასწავლად",
   "engageShareWeekly": "ამ კვირას Deep Focus-ით {time} კონცენტრირებულად ვისწავლე 📚✨\nშექმენი ფოკუსის ჩვევა უფასოდ:",
   "flashSubtitle": "მოაწესრიგე შენი ბარათები და ისწავლე ჭკვიანურად",
-  "tasksAddNewButton": "ახალი ამოცანის დამატება"
+  "tasksAddNewButton": "ახალი ამოცანის დამატება",
+  "focusReset": "გადატვირთვა"
 }

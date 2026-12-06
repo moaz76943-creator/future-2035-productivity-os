@@ -17,6 +17,7 @@ import '../../../core/design_system/tokens.dart';
 import '../../../core/theme/deep_focus_visuals.dart';
 import '../../../core/widgets/deep_focus_glass.dart';
 import '../../../core/widgets/glass_kit/glass_art.dart';
+import '../../../core/widgets/glass_kit/glass_title_header.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../core/time/clock.dart';
 import '../../../shared/widgets/async_value_view.dart';
@@ -108,7 +109,8 @@ class TasksScreen extends ConsumerWidget {
                     focusElevation: 0,
                     hoverElevation: 0,
                     highlightElevation: 0,
-                    onPressed: () => context.push(Routes.taskNew),
+                    onPressed: () =>
+                        context.push(_newTaskRoute(tab, ref.read(clockProvider).now())),
                     child: const Icon(Icons.add_rounded),
                   ),
                 ),

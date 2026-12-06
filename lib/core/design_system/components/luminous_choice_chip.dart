@@ -6,8 +6,8 @@ import '../tokens.dart';
 abstract final class ChipInk {
   static const ink = Color(0xFF142B2D);
   static const onSelected = Color(0xFFFFFFFF);
-  static const selectedFrom = Color(0xFF0F766E);
-  static const selectedTo = Color(0xFF0F8078);
+  static const selectedFrom = Color(0xFF34B88A);
+  static const selectedTo = Color(0xFF2FAE83);
   static const unselectedSurface = Color(0xE6FFFFFF); // white @ 0.90
   static const unselectedBorder = Color(0x29134E4A); // teal-slate @ 0.16
 }
@@ -15,7 +15,7 @@ abstract final class ChipInk {
 /// Luminous choice chip for tabs, filters and presets.
 ///
 /// Unselected: frosted white pill, crisp 1px rim, dark ink text.
-/// Selected: solid teal pill (same as the Focus mode bar and the task
+/// Selected: solid brand-green pill (same as the Focus mode bar and the task
 /// filters), white bold text and a soft shadow. Both states are >= 4.5:1.
 class LuminousChoiceChip extends StatelessWidget {
   const LuminousChoiceChip({
@@ -63,6 +63,10 @@ class LuminousChoiceChip extends StatelessWidget {
       labelStyle: TextStyle(
         color: fg,
         fontWeight: selected ? FontWeight.w700 : FontWeight.w600,
+        // Same soft text shadow as the Review cards keeps white readable on the light green.
+        shadows: selected
+            ? const [Shadow(color: Color(0x33000000), blurRadius: 2, offset: Offset(0, 1))]
+            : null,
       ),
       iconTheme: IconThemeData(color: fg),
       color: WidgetStatePropertyAll(fill),

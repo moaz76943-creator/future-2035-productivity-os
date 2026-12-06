@@ -123,7 +123,6 @@
   "focusLinkedTask": "جس پر کام ہو رہا ہے",
   "focusNoTask": "کوئی کام جڑا نہیں",
   "focusCycle": "چکر {current} از {total}",
-  "focusSkipBreak": "وقفہ چھوڑیں",
   "focusStartBreak": "وقفہ شروع کریں",
   "focusStartNext": "اگلا فوکس شروع کریں",
   "focusSessionComplete": "سیشن مکمل",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "دوست کو ساتھ پڑھنے کی دعوت دیں",
   "engageShareWeekly": "اس ہفتے میں نے Deep Focus پر {time} توجہ سے پڑھائی کی 📚✨\nمفت میں توجہ کی عادت بنائیں:",
   "flashSubtitle": "اپنے کارڈز ترتیب دیں اور ذہانت سے سیکھیں",
-  "tasksAddNewButton": "نیا کام شامل کریں"
+  "tasksAddNewButton": "نیا کام شامل کریں",
+  "focusReset": "ری سیٹ"
 }

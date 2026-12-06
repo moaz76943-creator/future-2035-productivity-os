@@ -123,7 +123,6 @@
   "focusLinkedTask": "Radim na",
   "focusNoTask": "Nema povezanog zadatka",
   "focusCycle": "Ciklus {current} od {total}",
-  "focusSkipBreak": "Preskoči pauzu",
   "focusStartBreak": "Započni pauzu",
   "focusStartNext": "Započni sljedeći fokus",
   "focusSessionComplete": "Sesija završena",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Pozovi prijatelja da učite zajedno",
   "engageShareWeekly": "Ove sedmice sam se fokusirao/la {time} uz Deep Focus 📚✨\nIzgradi naviku fokusa besplatno:",
   "flashSubtitle": "Organizuj svoje kartice i uči pametno",
-  "tasksAddNewButton": "Dodaj novi zadatak"
+  "tasksAddNewButton": "Dodaj novi zadatak",
+  "focusReset": "Resetuj"
 }

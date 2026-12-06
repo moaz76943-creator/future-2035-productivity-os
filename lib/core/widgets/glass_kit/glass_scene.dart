@@ -1,6 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/deep_focus_visuals.dart';
+import '../../design_system/components/surfaces.dart';
+import '../../design_system/app_theme.dart';
+import '../../design_system/tokens.dart';
 import 'glass_art.dart';
 
 /// Soft scenery behind a glass page: the vertical light landscape, anchored to
@@ -24,6 +27,39 @@ class GlassSceneBackdrop extends StatelessWidget {
           isAntiAlias: true,
           excludeFromSemantics: true,
           errorBuilder: (_, _, _) => const ColoredBox(color: DeepFocusVisuals.pearl),
+        ),
+        child,
+      ],
+    );
+  }
+}
+
+/// The soft blue silk backdrop of Home, Focus, Spaces and Cards: one tall
+/// picture, cover-fitted and anchored to the top (never stretched). The dark
+/// theme keeps the plain aurora wash.
+class SilkBackdrop extends StatelessWidget {
+  const SilkBackdrop({super.key, required this.child, this.hue = ModuleHue.focus});
+
+  final Widget child;
+  final ModuleHue hue;
+
+  static const _base = Color(0xFFE6F0FC);
+
+  @override
+  Widget build(BuildContext context) {
+    if (context.lux.isDark) return AuroraBackground(hue: hue, intensity: 0.6, child: child);
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        const ColoredBox(color: _base),
+        Image.asset(
+          GlassArt.blueSilk.asset,
+          fit: BoxFit.cover,
+          alignment: Alignment.topCenter,
+          filterQuality: FilterQuality.high,
+          isAntiAlias: true,
+          excludeFromSemantics: true,
+          errorBuilder: (_, _, _) => const ColoredBox(color: _base),
         ),
         child,
       ],

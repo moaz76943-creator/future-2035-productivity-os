@@ -1,6 +1,6 @@
 part of '../dashboard_screen.dart';
 
-/// Mountain-light header art (with its baked search / filter / logo icons)
+/// Full-width mountain-light header (glass buttons over the picture)
 /// above the live date, greeting and prayer chip.
 class _HeroBackdrop extends StatelessWidget {
   const _HeroBackdrop({required this.child});
@@ -11,10 +11,7 @@ class _HeroBackdrop extends StatelessWidget {
   Widget build(BuildContext context) {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        const _MountainHeader(),
-        child,
-      ],
+      children: [const _MountainHeader(), child],
     );
   }
 }

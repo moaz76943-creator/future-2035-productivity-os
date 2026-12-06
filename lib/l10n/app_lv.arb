@@ -123,7 +123,6 @@
   "focusLinkedTask": "Darbs pie",
   "focusNoTask": "Nav saistīta uzdevuma",
   "focusCycle": "Cikls {current} no {total}",
-  "focusSkipBreak": "Izlaist pauzi",
   "focusStartBreak": "Sākt pauzi",
   "focusStartNext": "Sākt nākamo fokusu",
   "focusSessionComplete": "Sesija pabeigta",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Uzaicini draugu mācīties kopā",
   "engageShareWeekly": "Šonedēļ ar Deep Focus koncentrējos {time} 📚✨\nVeido koncentrēšanās ieradumu bez maksas:",
   "flashSubtitle": "Sakārto savas kartītes un mācies gudri",
-  "tasksAddNewButton": "Pievienot jaunu uzdevumu"
+  "tasksAddNewButton": "Pievienot jaunu uzdevumu",
+  "focusReset": "Atiestatīt"
 }

@@ -28,7 +28,11 @@ abstract final class Palette {
   static const moon3 = Color(0xFF8A90B2);
 
   // Accents
-  static const lagoon = Color(0xFF0D7A7E); // Calm teal (default accent)
+  static const lagoon = Color(0xFF34B88A); // Brand green (default accent), the Review-section green
+
+  /// A deeper shade of the brand green for small text and thin icons on white
+  /// (the bright fill is too pale to read at body size).
+  static const lagoonInk = Color(0xFF1B8563);
   static const seafoam = Color(0xFF2FA4A9);
   static const violet = Color(0xFF0D7A7E); // Legacy key retained as Deep Focus teal
   static const aurora = Color(0xFF2F7BFF); // Aurora Blue
@@ -40,20 +44,21 @@ abstract final class Palette {
   static const rose = Color(0xFFF0569B);
   static const amber = Color(0xFFF59E0B);
 
-  /// Selectable colours for projects, notebooks, decks, habits.
+  /// Selectable colours for projects, notebooks, decks, habits, goals: the bright
+  /// Review-section tones, all light enough for white text on a tinted card.
   static const swatches = <Color>[
-    Color(0xFFEF5350), // coral red
-    Color(0xFFFF7043), // orange
-    Color(0xFFF59E0B), // amber
-    Color(0xFF10B981), // emerald
-    Color(0xFF0D9488), // deep teal
-    Color(0xFF06B6D4), // cyan
-    Color(0xFF3B82F6), // royal blue
-    Color(0xFF6366F1), // indigo
-    Color(0xFF8B5CF6), // violet
-    Color(0xFFEC4899), // pink
-    Color(0xFFE11D48), // berry
-    Color(0xFF64748B), // slate
+    Color(0xFFE9776A), // coral
+    Color(0xFFEE8A4B), // orange
+    Color(0xFFE8A13A), // amber
+    Color(0xFF34B88A), // green
+    Color(0xFF179C9C), // teal
+    Color(0xFF2FB4D8), // sky
+    Color(0xFF3E94D8), // blue
+    Color(0xFF6C7BE0), // indigo
+    Color(0xFF7D70E0), // violet
+    Color(0xFFD9689A), // rose
+    Color(0xFFE67FB0), // pink
+    Color(0xFF7C93A8), // slate
   ];
 
   /// Index of the swatch matching [argb]; colours saved by older versions
@@ -140,15 +145,27 @@ const double kMinTouchTarget = 48;
 /// Accent colours the user can choose (Settings → Appearance). Deep enough
 /// for white text on buttons (at least 4.5:1).
 abstract final class AppAccents {
+  /// The Review-section tones: the whole app (buttons, selected chips, the
+  /// bar) follows the one chosen here, so colour never has to be set tap by tap.
+  /// The first is the default.
   static const all = <String, Color>{
-    'teal': Palette.lagoon,
-    'violet': Palette.violet,
-    'blue': Color(0xFF2F62D6),
-    'green': Color(0xFF2E7D4F),
-    'rose': Color(0xFFC03A6E),
-    'amber': Color(0xFFA85B12),
+    'green': Palette.lagoon,
+    'blue': Color(0xFF3E94D8),
+    'aqua': Color(0xFF1FA6A0),
+    'violet': Color(0xFF7D70E0),
+    'rose': Color(0xFFD9689A),
+    'amber': Color(0xFFE8A13A),
   };
 
   /// Null for the default (keeps the original tuned containers).
-  static Color? of(String name) => name == 'teal' ? null : all[name];
+  static Color? of(String name) => name == 'green' ? null : all[name];
+
+  /// Settings saved before the bright palette: the old default teal (and the
+  /// old deep green) become the new green; other names keep their meaning
+  /// except "teal", now called "aqua".
+  static String migrate(String saved) => switch (saved) {
+    'teal' => 'green',
+    _ when all.containsKey(saved) => saved,
+    _ => 'green',
+  };
 }

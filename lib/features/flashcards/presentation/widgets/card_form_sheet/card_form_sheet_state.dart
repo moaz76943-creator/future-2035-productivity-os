@@ -184,7 +184,10 @@ class _CardFormSheetState extends ConsumerState<_CardFormSheet> {
             children: [
               Semantics(
                 header: true,
-                child: Text(editing ? l10n.cardEdit : l10n.cardNew, style: context.text.titleLarge),
+                child: GlassSheetHeader(
+                  title: editing ? l10n.cardEdit : l10n.cardNew,
+                  icon: Icons.add_card_rounded,
+                ),
               ),
               if (_added > 0)
                 Padding(

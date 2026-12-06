@@ -123,7 +123,6 @@
   "focusLinkedTask": "Arbejder på",
   "focusNoTask": "Ingen opgave tilknyttet",
   "focusCycle": "Runde {current} af {total}",
-  "focusSkipBreak": "Spring pausen over",
   "focusStartBreak": "Start pause",
   "focusStartNext": "Start næste fokus",
   "focusSessionComplete": "Session fuldført",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "Inviter en ven til at studere med dig",
   "engageShareWeekly": "Denne uge har jeg fokuseret {time} med Deep Focus 📚✨\nOpbyg din fokusvane gratis:",
   "flashSubtitle": "Organiser dine kort og lær smart",
-  "tasksAddNewButton": "Tilføj ny opgave"
+  "tasksAddNewButton": "Tilføj ny opgave",
+  "focusReset": "Nulstil"
 }

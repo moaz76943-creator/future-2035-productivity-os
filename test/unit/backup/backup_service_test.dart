@@ -229,6 +229,49 @@ void main() {
     },
   );
 
+  test('a backup from before the task and goal colours restores them as plain white', () async {
+    final env = TestEnv();
+    addTearDown(env.dispose);
+    final now = DateTime.utc(2026, 11).toIso8601String();
+    final tables = <String, Object?>{
+      for (final t in env.db.allTables) t.actualTableName: <Object?>[],
+    };
+    // Rows exactly as schema v9 wrote them: no "color" key.
+    tables['tasks'] = [
+      {'id': 't1', 'title': 'Old task', 'created_at': now, 'updated_at': now},
+    ];
+    tables['goals'] = [
+      {'id': 'g1', 'title': 'Old goal', 'period': 'weekly', 'created_at': now, 'updated_at': now},
+    ];
+    final bytes = await _backupWithPayload({
+      'app': 'future-os',
+      'schemaVersion': 9,
+      'tables': tables,
+    });
+    await BackupService(env.db, kdf: _fastKdf).restore(bytes, 'password-123');
+    expect((await env.db.select(env.db.tasks).getSingle()).color, isNull);
+    expect((await env.db.select(env.db.goals).getSingle()).color, isNull);
+  });
+
+  test('task and goal colours survive a backup and restore', () async {
+    final a = TestEnv();
+    addTearDown(a.dispose);
+    await TasksRepository(a.db, a.clock).create(const TaskDraft(title: 'Blue', color: 0xFF3E94D8));
+    await a.db.customStatement(
+      "INSERT INTO goals (id, title, period, color, created_at, updated_at) "
+      "VALUES ('g1', 'Rose', 'weekly', ${0xFFD9689A}, '2026-11-01T00:00:00.000Z', '2026-11-01T00:00:00.000Z')",
+    );
+    final bytes = await BackupService(
+      a.db,
+      kdf: _fastKdf,
+    ).export(password: 'password-123', now: a.clock.now());
+    final b = TestEnv();
+    addTearDown(b.dispose);
+    await BackupService(b.db, kdf: _fastKdf).restore(bytes, 'password-123');
+    expect((await b.db.select(b.db.tasks).getSingle()).color, 0xFF3E94D8);
+    expect((await b.db.select(b.db.goals).getSingle()).color, 0xFFD9689A);
+  });
+
   test('a backup from a newer schema is refused as newer, not as corrupted', () async {
     final env = TestEnv();
     addTearDown(env.dispose);

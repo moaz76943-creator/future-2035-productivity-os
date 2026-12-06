@@ -14,6 +14,8 @@ abstract final class OfficeWriter {
     unicode: true,
   );
 
+  static final _plainNumber = RegExp(r'^(0|-?[1-9][0-9]{0,14})$');
+
   static String esc(String s) => s
       .replaceAll(RegExp(r'[\x00-\x08\x0B\x0C\x0E-\x1F]'), '')
       .replaceAll('&', '&amp;')
@@ -52,6 +54,12 @@ abstract final class OfficeWriter {
       for (var c = 0; c < rows[r].length; c++) {
         final v = rows[r][c];
         if (v.isEmpty) continue;
+        // Whole numbers are real numbers (sortable, summable); anything that
+        // could lose a character that way (leading zero, very long) stays text.
+        if (r > 0 && _plainNumber.hasMatch(v)) {
+          sheet.write('<c r="${_col(c)}${r + 1}"><v>$v</v></c>');
+          continue;
+        }
         sheet.write(
           '<c r="${_col(c)}${r + 1}" t="inlineStr"${r == 0 ? ' s="1"' : ''}>'
           '<is><t xml:space="preserve">${esc(v)}</t></is></c>',
@@ -231,6 +239,10 @@ abstract final class OfficeWriter {
             '<w:bottom w:val="single" w:sz="4"/><w:end w:val="single" w:sz="4"/>'
             '<w:insideH w:val="single" w:sz="4"/><w:insideV w:val="single" w:sz="4"/></w:tblBorders></w:tblPr>',
           );
+          // The grid is required by the format: one column per cell of the widest row,
+          // sharing the 9638 twips between the page margins.
+          final cols = b.rows.fold<int>(1, (m, r) => r.length > m ? r.length : m);
+          body.write('<w:tblGrid>${'<w:gridCol w:w="${9638 ~/ cols}"/>' * cols}</w:tblGrid>');
           for (var r = 0; r < b.rows.length; r++) {
             body.write('<w:tr>');
             for (final cell in b.rows[r]) {

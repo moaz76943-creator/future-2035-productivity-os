@@ -107,6 +107,7 @@ class FocusTimerState {
     bool clearSegment = false,
     String? taskId,
     bool clearTask = false,
+    int? plannedSeconds,
   }) {
     return FocusTimerState(
       sessionId: sessionId,
@@ -116,7 +117,7 @@ class FocusTimerState {
       startedAtUtc: startedAtUtc,
       accumulatedMs: accumulatedMs ?? this.accumulatedMs,
       segmentStartedAtUtc: clearSegment ? null : (segmentStartedAtUtc ?? this.segmentStartedAtUtc),
-      plannedSeconds: plannedSeconds,
+      plannedSeconds: plannedSeconds ?? this.plannedSeconds,
       taskId: clearTask ? null : (taskId ?? this.taskId),
       projectId: projectId,
       completedWorkCycles: completedWorkCycles,

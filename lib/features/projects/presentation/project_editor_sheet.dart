@@ -1,4 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../../../core/widgets/glass_kit/glass_kit.dart' show GlassSheetHeader;
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../../core/design_system/components/surfaces.dart';
@@ -85,9 +88,10 @@ class _ProjectEditorState extends ConsumerState<_ProjectEditor> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Text(
-              widget.existing == null ? l10n.projectNew : l10n.projectEdit,
-              style: Theme.of(context).textTheme.titleLarge,
+            GlassSheetHeader(
+              title: widget.existing == null ? l10n.projectNew : l10n.projectEdit,
+              icon: Icons.folder_rounded,
+              tone: Color(_color),
             ),
             const SizedBox(height: Space.md),
             TextField(

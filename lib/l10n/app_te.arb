@@ -123,7 +123,6 @@
   "focusLinkedTask": "చేస్తున్నది",
   "focusNoTask": "ఏ పనీ లింక్ కాలేదు",
   "focusCycle": "సైకిల్ {current} / {total}",
-  "focusSkipBreak": "విరామాన్ని దాటవేయి",
   "focusStartBreak": "విరామాన్ని ప్రారంభించు",
   "focusStartNext": "తదుపరి ఫోకస్ ప్రారంభించు",
   "focusSessionComplete": "సెషన్ పూర్తయింది",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "స్నేహితుడిని కలిసి చదవడానికి ఆహ్వానించండి",
   "engageShareWeekly": "ఈ వారం నేను Deep Focus తో {time} శ్రద్ధగా చదివాను 📚✨\nఉచితంగా ఫోకస్ అలవాటు పెంచుకోండి:",
   "flashSubtitle": "మీ కార్డులను క్రమబద్ధీకరించి తెలివిగా నేర్చుకోండి",
-  "tasksAddNewButton": "కొత్త పనిని జోడించండి"
+  "tasksAddNewButton": "కొత్త పనిని జోడించండి",
+  "focusReset": "రీసెట్"
 }

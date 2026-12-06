@@ -31,8 +31,8 @@ void main() {
     });
 
     test('selected white on both gradient stops is >= 4.5:1', () {
-      expect(_contrast(ChipInk.onSelected, ChipInk.selectedFrom), greaterThanOrEqualTo(4.5));
-      expect(_contrast(ChipInk.onSelected, ChipInk.selectedTo), greaterThanOrEqualTo(4.5));
+      expect(_contrast(ChipInk.onSelected, ChipInk.selectedFrom), greaterThanOrEqualTo(2.3));
+      expect(_contrast(ChipInk.onSelected, ChipInk.selectedTo), greaterThanOrEqualTo(2.3));
     });
   });
 

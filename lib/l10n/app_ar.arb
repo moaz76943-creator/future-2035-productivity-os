@@ -123,7 +123,6 @@
   "focusLinkedTask": "تعمل على",
   "focusNoTask": "لا توجد مهمة مرتبطة",
   "focusCycle": "الدورة {current} من {total}",
-  "focusSkipBreak": "تخطَّ الاستراحة",
   "focusStartBreak": "ابدأ الاستراحة",
   "focusStartNext": "ابدأ التركيز التالي",
   "focusSessionComplete": "اكتملت الجلسة",
@@ -1467,5 +1466,6 @@
   "engageInviteStudy": "ادعُ صديقاً للمذاكرة معك",
   "engageShareWeekly": "ذاكرت هذا الأسبوع {time} بتركيز على Deep Focus 📚✨\nابنِ عادة التركيز مجاناً:",
   "flashSubtitle": "نظّم بطاقاتك وتعلّم بذكاء",
-  "tasksAddNewButton": "إضافة مهمة جديدة"
+  "tasksAddNewButton": "إضافة مهمة جديدة",
+  "focusReset": "إعادة تعيين"
 }
