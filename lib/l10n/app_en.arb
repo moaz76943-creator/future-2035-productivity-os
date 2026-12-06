@@ -2254,14 +2254,6 @@
   "@settingsPrivacyStatement": {
     "description": "Privacy statement"
   },
-  "settingsBackup": "Create encrypted backup",
-  "@settingsBackup": {
-    "description": "Setting"
-  },
-  "settingsBackupDesc": "Protected with a password you choose",
-  "@settingsBackupDesc": {
-    "description": "Setting description"
-  },
   "settingsRestore": "Restore from backup",
   "@settingsRestore": {
     "description": "Setting"
@@ -2306,15 +2298,6 @@
   "backupPasswordConfirm": "Confirm password",
   "@backupPasswordConfirm": {
     "description": "Field label"
-  },
-  "backupPasswordHint": "At least {count} characters. It cannot be recovered if lost.",
-  "@backupPasswordHint": {
-    "description": "Help text",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
   },
   "backupPasswordMismatch": "Passwords do not match",
   "@backupPasswordMismatch": {
@@ -7068,6 +7051,23 @@
     "placeholders": {
       "when": {
         "type": "String"
+      }
+    }
+  },
+  "backupTitle": "Back up my data",
+  "@backupTitle": {
+    "description": "Title of the backup card, sheet and dialog"
+  },
+  "backupDesc": "A copy of everything. A password is optional.",
+  "@backupDesc": {
+    "description": "Subtitle of the backup card when no backup was saved yet"
+  },
+  "backupPasswordOptionalHint": "Optional. Leave empty for no password, or use at least {count} characters. A lost password cannot be recovered.",
+  "@backupPasswordOptionalHint": {
+    "description": "Help text under the optional backup password field",
+    "placeholders": {
+      "count": {
+        "type": "int"
       }
     }
   }

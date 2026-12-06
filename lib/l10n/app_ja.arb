@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "システム設定で通知がブロックされています。",
   "settingsPrivacy": "プライバシーとデータ",
   "settingsPrivacyStatement": "データはこの端末だけに暗号化して保存されます。アカウントも分析も追跡もありません。",
-  "settingsBackup": "暗号化バックアップを作成",
-  "settingsBackupDesc": "自分で決めたパスワードで保護されます",
   "settingsRestore": "バックアップから復元",
   "settingsRestoreDesc": "この端末のすべてのデータを置き換えます",
   "settingsErase": "すべてのデータを消去",
@@ -505,7 +503,6 @@
   "settingsErased": "すべてのデータを消去しました",
   "backupPassword": "バックアップのパスワード",
   "backupPasswordConfirm": "パスワードの確認",
-  "backupPasswordHint": "{count}文字以上。忘れると復元できません。",
   "backupPasswordMismatch": "パスワードが一致しません",
   "backupPasswordShort": "パスワードが短すぎます",
   "backupCreating": "バックアップを暗号化中…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "カードを整理して、賢く学ぼう",
   "tasksAddNewButton": "新しいタスクを追加",
   "focusReset": "リセット",
-  "backupLast": "最後のバックアップ: {when}"
+  "backupLast": "最後のバックアップ: {when}",
+  "backupTitle": "データをバックアップ",
+  "backupDesc": "すべてのコピーを保存します。パスワードは任意です。",
+  "backupPasswordOptionalHint": "任意です。パスワードなしにするには空欄のままにするか、{count}文字以上で入力してください。紛失したパスワードは復元できません。"
 }

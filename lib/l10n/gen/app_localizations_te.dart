@@ -1744,10 +1744,10 @@ class AppLocalizationsTe extends AppLocalizations {
       'మీ డేటా ఈ పరికరంలో మాత్రమే నిల్వ చేయబడి ఎన్‌క్రిప్ట్ చేయబడుతుంది. ఖాతా, అనలిటిక్స్, ట్రాకింగ్ ఏవీ లేవు.';
 
   @override
-  String get settingsBackup => 'ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను సృష్టించు';
+  String get backupTitle => 'నా డేటాను బ్యాకప్ చేయండి';
 
   @override
-  String get settingsBackupDesc => 'మీరు ఎంచుకున్న పాస్‌వర్డ్‌తో రక్షించబడుతుంది';
+  String get backupDesc => 'అన్నింటి కాపీ. పాస్‌వర్డ్ ఐచ్ఛికం.';
 
   @override
   String get settingsRestore => 'బ్యాకప్ నుండి పునరుద్ధరించు';
@@ -1782,8 +1782,8 @@ class AppLocalizationsTe extends AppLocalizations {
   String get backupPasswordConfirm => 'పాస్‌వర్డ్‌ను నిర్ధారించండి';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'కనీసం $count అక్షరాలు. పోగొట్టుకుంటే తిరిగి పొందలేరు.';
+  String backupPasswordOptionalHint(int count) {
+    return 'ఐచ్ఛికం. పాస్‌వర్డ్ వద్దనుకుంటే ఖాళీగా వదలండి, లేదా కనీసం $count అక్షరాలు వాడండి. పోయిన పాస్‌వర్డ్‌ను తిరిగి పొందలేరు.';
   }
 
   @override

@@ -1745,10 +1745,10 @@ class AppLocalizationsMn extends AppLocalizations {
       'Таны өгөгдөл зөвхөн энэ төхөөрөмжид шифрлэгдэн хадгалагдана. Бүртгэл, аналитик, хяналт байхгүй.';
 
   @override
-  String get settingsBackup => 'Шифрлэсэн нөөц хуулбар үүсгэх';
+  String get backupTitle => 'Миний өгөгдлийн нөөц хуулбар үүсгэх';
 
   @override
-  String get settingsBackupDesc => 'Таны сонгосон нууц үгээр хамгаалагдсан';
+  String get backupDesc => 'Бүх зүйлийн хуулбар. Нууц үг заавал биш.';
 
   @override
   String get settingsRestore => 'Нөөц хуулбараас сэргээх';
@@ -1783,8 +1783,8 @@ class AppLocalizationsMn extends AppLocalizations {
   String get backupPasswordConfirm => 'Нууц үгээ баталгаажуулах';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Хамгийн багадаа $count тэмдэгт. Гээвэл сэргээх боломжгүй.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Заавал биш. Нууц үггүй бол хоосон орхино уу, эсвэл дор хаяж $count тэмдэгт ашиглана уу. Алдсан нууц үгийг сэргээх боломжгүй.';
   }
 
   @override

@@ -1752,10 +1752,10 @@ class AppLocalizationsIt extends AppLocalizations {
       'I tuoi dati sono salvati solo su questo dispositivo e cifrati. Nessun account, nessuna analisi, nessun tracciamento.';
 
   @override
-  String get settingsBackup => 'Crea backup cifrato';
+  String get backupTitle => 'Esegui il backup dei miei dati';
 
   @override
-  String get settingsBackupDesc => 'Protetto da una password a tua scelta';
+  String get backupDesc => 'Una copia di tutto. La password è facoltativa.';
 
   @override
   String get settingsRestore => 'Ripristina da backup';
@@ -1790,8 +1790,8 @@ class AppLocalizationsIt extends AppLocalizations {
   String get backupPasswordConfirm => 'Conferma password';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Almeno $count caratteri. Se la perdi, non può essere recuperata.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Facoltativa. Lascia vuoto per nessuna password, oppure usa almeno $count caratteri. Una password persa non si può recuperare.';
   }
 
   @override

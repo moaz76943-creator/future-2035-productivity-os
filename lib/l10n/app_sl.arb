@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Obvestila so blokirana v sistemskih nastavitvah.",
   "settingsPrivacy": "Zasebnost in podatki",
   "settingsPrivacyStatement": "Vaši podatki so shranjeni samo v tej napravi in so šifrirani. Brez računa, brez analitike in brez sledenja.",
-  "settingsBackup": "Ustvari šifrirano varnostno kopijo",
-  "settingsBackupDesc": "Zaščiteno z geslom, ki ga izberete sami",
   "settingsRestore": "Obnovi iz varnostne kopije",
   "settingsRestoreDesc": "Zamenja vse podatke v tej napravi",
   "settingsErase": "Izbriši vse podatke",
@@ -505,7 +503,6 @@
   "settingsErased": "Vsi podatki so izbrisani",
   "backupPassword": "Geslo varnostne kopije",
   "backupPasswordConfirm": "Potrdite geslo",
-  "backupPasswordHint": "Vsaj {count} znakov. Če ga izgubite, ga ni mogoče obnoviti.",
   "backupPasswordMismatch": "Gesli se ne ujemata",
   "backupPasswordShort": "Geslo je prekratko",
   "backupCreating": "Šifriranje varnostne kopije …",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Uredi svoje kartice in se uči pametno",
   "tasksAddNewButton": "Dodaj novo opravilo",
   "focusReset": "Ponastavi",
-  "backupLast": "Zadnja varnostna kopija: {when}"
+  "backupLast": "Zadnja varnostna kopija: {when}",
+  "backupTitle": "Varnostno kopiraj moje podatke",
+  "backupDesc": "Kopija vsega. Geslo ni obvezno.",
+  "backupPasswordOptionalHint": "Neobvezno. Pustite prazno za brez gesla ali uporabite vsaj {count} znakov. Izgubljenega gesla ni mogoče obnoviti."
 }

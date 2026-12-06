@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Pemberitahuan disekat dalam tetapan sistem.",
   "settingsPrivacy": "Privasi dan data",
   "settingsPrivacyStatement": "Data anda disimpan hanya pada peranti ini dan disulitkan. Tiada akaun, tiada analitik dan tiada penjejakan.",
-  "settingsBackup": "Cipta sandaran yang disulitkan",
-  "settingsBackupDesc": "Dilindungi dengan kata laluan pilihan anda",
   "settingsRestore": "Pulihkan daripada sandaran",
   "settingsRestoreDesc": "Menggantikan semua data pada peranti ini",
   "settingsErase": "Padam semua data",
@@ -505,7 +503,6 @@
   "settingsErased": "Semua data dipadam",
   "backupPassword": "Kata laluan sandaran",
   "backupPasswordConfirm": "Sahkan kata laluan",
-  "backupPasswordHint": "Sekurang-kurangnya {count} aksara. Ia tidak dapat dipulihkan jika hilang.",
   "backupPasswordMismatch": "Kata laluan tidak sepadan",
   "backupPasswordShort": "Kata laluan terlalu pendek",
   "backupCreating": "Menyulitkan sandaran…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Susun kad anda dan belajar dengan bijak",
   "tasksAddNewButton": "Tambah tugasan baharu",
   "focusReset": "Tetap semula",
-  "backupLast": "Sandaran terakhir: {when}"
+  "backupLast": "Sandaran terakhir: {when}",
+  "backupTitle": "Sandarkan data saya",
+  "backupDesc": "Salinan semuanya. Kata laluan adalah pilihan.",
+  "backupPasswordOptionalHint": "Pilihan. Biarkan kosong tanpa kata laluan, atau gunakan sekurang-kurangnya {count} aksara. Kata laluan yang hilang tidak boleh dipulihkan."
 }

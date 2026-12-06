@@ -3199,17 +3199,17 @@ abstract class AppLocalizations {
   /// **'Your data is stored only on this device and encrypted. There is no account, no analytics and no tracking.'**
   String get settingsPrivacyStatement;
 
-  /// Setting
+  /// Title of the backup card, sheet and dialog
   ///
   /// In en, this message translates to:
-  /// **'Create encrypted backup'**
-  String get settingsBackup;
+  /// **'Back up my data'**
+  String get backupTitle;
 
-  /// Setting description
+  /// Subtitle of the backup card when no backup was saved yet
   ///
   /// In en, this message translates to:
-  /// **'Protected with a password you choose'**
-  String get settingsBackupDesc;
+  /// **'A copy of everything. A password is optional.'**
+  String get backupDesc;
 
   /// Setting
   ///
@@ -3271,11 +3271,11 @@ abstract class AppLocalizations {
   /// **'Confirm password'**
   String get backupPasswordConfirm;
 
-  /// Help text
+  /// Help text under the optional backup password field
   ///
   /// In en, this message translates to:
-  /// **'At least {count} characters. It cannot be recovered if lost.'**
-  String backupPasswordHint(int count);
+  /// **'Optional. Leave empty for no password, or use at least {count} characters. A lost password cannot be recovered.'**
+  String backupPasswordOptionalHint(int count);
 
   /// Validation
   ///

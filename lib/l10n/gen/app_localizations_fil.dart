@@ -1748,10 +1748,10 @@ class AppLocalizationsFil extends AppLocalizations {
       'Sa device na ito lang nakatago ang iyong data at naka-encrypt ito. Walang account, analytics o pagsubaybay.';
 
   @override
-  String get settingsBackup => 'Gumawa ng naka-encrypt na backup';
+  String get backupTitle => 'I-back up ang aking data';
 
   @override
-  String get settingsBackupDesc => 'Protektado ng password na pinili mo';
+  String get backupDesc => 'Kopya ng lahat. Opsyonal ang password.';
 
   @override
   String get settingsRestore => 'I-restore mula sa backup';
@@ -1786,8 +1786,8 @@ class AppLocalizationsFil extends AppLocalizations {
   String get backupPasswordConfirm => 'Kumpirmahin ang password';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Hindi bababa sa $count character. Hindi ito mababawi kapag nawala.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Opsyonal. Iwanang walang laman kung walang password, o gumamit ng hindi bababa sa $count character. Hindi na mababawi ang nawalang password.';
   }
 
   @override

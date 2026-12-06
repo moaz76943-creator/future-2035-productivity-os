@@ -1782,10 +1782,10 @@ class AppLocalizationsLt extends AppLocalizations {
       'Jūsų duomenys laikomi tik šiame įrenginyje ir yra užšifruoti. Nėra paskyros, analitikos ar sekimo.';
 
   @override
-  String get settingsBackup => 'Sukurti užšifruotą atsarginę kopiją';
+  String get backupTitle => 'Sukurti mano duomenų atsarginę kopiją';
 
   @override
-  String get settingsBackupDesc => 'Apsaugota jūsų pasirinktu slaptažodžiu';
+  String get backupDesc => 'Visko kopija. Slaptažodis neprivalomas.';
 
   @override
   String get settingsRestore => 'Atkurti iš atsarginės kopijos';
@@ -1820,8 +1820,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get backupPasswordConfirm => 'Patvirtinkite slaptažodį';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Ne mažiau kaip $count simbolių. Pamiršto jo atkurti neįmanoma.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Neprivaloma. Palikite tuščią, jei slaptažodžio nereikia, arba naudokite bent $count simbolius. Pamiršto slaptažodžio atkurti neįmanoma.';
   }
 
   @override

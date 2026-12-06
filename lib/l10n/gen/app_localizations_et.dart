@@ -1742,10 +1742,10 @@ class AppLocalizationsEt extends AppLocalizations {
       'Teie andmeid hoitakse ainult selles seadmes ja need on krüpteeritud. Kontot, analüütikat ega jälgimist pole.';
 
   @override
-  String get settingsBackup => 'Loo krüpteeritud varukoopia';
+  String get backupTitle => 'Varunda minu andmed';
 
   @override
-  String get settingsBackupDesc => 'Kaitstud teie valitud parooliga';
+  String get backupDesc => 'Koopia kõigest. Parool on valikuline.';
 
   @override
   String get settingsRestore => 'Taasta varukoopiast';
@@ -1780,8 +1780,8 @@ class AppLocalizationsEt extends AppLocalizations {
   String get backupPasswordConfirm => 'Kinnitage parool';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Vähemalt $count märki. Kaotsimineku korral seda taastada ei saa.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Valikuline. Jäta tühjaks, kui parooli ei soovi, või kasuta vähemalt $count märki. Kaotatud parooli ei saa taastada.';
   }
 
   @override

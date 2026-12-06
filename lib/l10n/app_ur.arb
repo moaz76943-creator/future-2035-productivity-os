@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "سسٹم کی ترتیبات میں اطلاعات بند ہیں۔",
   "settingsPrivacy": "رازداری اور ڈیٹا",
   "settingsPrivacyStatement": "آپ کا ڈیٹا صرف اسی آلے پر انکرپٹ کر کے رکھا جاتا ہے۔ نہ اکاؤنٹ، نہ تجزیات، نہ ٹریکنگ۔",
-  "settingsBackup": "انکرپٹڈ بیک اپ بنائیں",
-  "settingsBackupDesc": "آپ کے منتخب کردہ پاس ورڈ سے محفوظ",
   "settingsRestore": "بیک اپ سے بحال کریں",
   "settingsRestoreDesc": "اس آلے کا تمام ڈیٹا بدل دیتا ہے",
   "settingsErase": "تمام ڈیٹا مٹائیں",
@@ -505,7 +503,6 @@
   "settingsErased": "تمام ڈیٹا مٹا دیا گیا",
   "backupPassword": "بیک اپ پاس ورڈ",
   "backupPasswordConfirm": "پاس ورڈ کی تصدیق",
-  "backupPasswordHint": "کم از کم {count} حروف۔ کھو جانے پر واپس نہیں مل سکتا۔",
   "backupPasswordMismatch": "پاس ورڈ ایک جیسے نہیں",
   "backupPasswordShort": "پاس ورڈ بہت چھوٹا ہے",
   "backupCreating": "بیک اپ انکرپٹ ہو رہا ہے…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "اپنے کارڈز ترتیب دیں اور ذہانت سے سیکھیں",
   "tasksAddNewButton": "نیا کام شامل کریں",
   "focusReset": "ری سیٹ",
-  "backupLast": "آخری بیک اپ: {when}"
+  "backupLast": "آخری بیک اپ: {when}",
+  "backupTitle": "میرے ڈیٹا کا بیک اپ بنائیں",
+  "backupDesc": "ہر چیز کی ایک کاپی۔ پاس ورڈ اختیاری ہے۔",
+  "backupPasswordOptionalHint": "اختیاری۔ بغیر پاس ورڈ کے لیے خالی چھوڑیں، یا کم از کم {count} حروف استعمال کریں۔ کھویا ہوا پاس ورڈ واپس نہیں مل سکتا۔"
 }

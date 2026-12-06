@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Thông báo đang bị chặn trong cài đặt hệ thống.",
   "settingsPrivacy": "Quyền riêng tư và dữ liệu",
   "settingsPrivacyStatement": "Dữ liệu của bạn chỉ được lưu trên thiết bị này và được mã hóa. Không tài khoản, không phân tích, không theo dõi.",
-  "settingsBackup": "Tạo bản sao lưu mã hóa",
-  "settingsBackupDesc": "Được bảo vệ bằng mật khẩu do bạn chọn",
   "settingsRestore": "Khôi phục từ bản sao lưu",
   "settingsRestoreDesc": "Thay thế toàn bộ dữ liệu trên thiết bị này",
   "settingsErase": "Xóa toàn bộ dữ liệu",
@@ -505,7 +503,6 @@
   "settingsErased": "Đã xóa toàn bộ dữ liệu",
   "backupPassword": "Mật khẩu sao lưu",
   "backupPasswordConfirm": "Xác nhận mật khẩu",
-  "backupPasswordHint": "Ít nhất {count} ký tự. Không thể khôi phục nếu bị mất.",
   "backupPasswordMismatch": "Mật khẩu không khớp",
   "backupPasswordShort": "Mật khẩu quá ngắn",
   "backupCreating": "Đang mã hóa bản sao lưu…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Sắp xếp thẻ của bạn và học thông minh",
   "tasksAddNewButton": "Thêm việc mới",
   "focusReset": "Đặt lại",
-  "backupLast": "Bản sao lưu gần nhất: {when}"
+  "backupLast": "Bản sao lưu gần nhất: {when}",
+  "backupTitle": "Sao lưu dữ liệu của tôi",
+  "backupDesc": "Một bản sao của mọi thứ. Mật khẩu là tùy chọn.",
+  "backupPasswordOptionalHint": "Tùy chọn. Để trống nếu không dùng mật khẩu, hoặc dùng ít nhất {count} ký tự. Mật khẩu bị mất không thể khôi phục."
 }

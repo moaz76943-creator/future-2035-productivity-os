@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "As notificações estão bloqueadas nas configurações do sistema.",
   "settingsPrivacy": "Privacidade e dados",
   "settingsPrivacyStatement": "Seus dados ficam armazenados só neste aparelho, com criptografia. Sem conta, sem análises de uso e sem rastreamento.",
-  "settingsBackup": "Criar backup criptografado",
-  "settingsBackupDesc": "Protegido por uma senha que você escolhe",
   "settingsRestore": "Restaurar backup",
   "settingsRestoreDesc": "Substitui todos os dados deste aparelho",
   "settingsErase": "Apagar todos os dados",
@@ -505,7 +503,6 @@
   "settingsErased": "Todos os dados foram apagados",
   "backupPassword": "Senha do backup",
   "backupPasswordConfirm": "Confirmar senha",
-  "backupPasswordHint": "No mínimo {count} caracteres. Não é possível recuperá-la se você esquecer.",
   "backupPasswordMismatch": "As senhas não coincidem",
   "backupPasswordShort": "A senha é muito curta",
   "backupCreating": "Criptografando backup…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Organize seus cartões e aprenda de forma inteligente",
   "tasksAddNewButton": "Adicionar nova tarefa",
   "focusReset": "Redefinir",
-  "backupLast": "Último backup: {when}"
+  "backupLast": "Último backup: {when}",
+  "backupTitle": "Fazer backup dos meus dados",
+  "backupDesc": "Uma cópia de tudo. A palavra-passe é opcional.",
+  "backupPasswordOptionalHint": "Opcional. Deixe em branco para não usar palavra-passe, ou use pelo menos {count} caracteres. Uma palavra-passe perdida não pode ser recuperada."
 }

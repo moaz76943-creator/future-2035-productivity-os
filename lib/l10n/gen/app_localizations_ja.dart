@@ -1662,10 +1662,10 @@ class AppLocalizationsJa extends AppLocalizations {
   String get settingsPrivacyStatement => 'データはこの端末だけに暗号化して保存されます。アカウントも分析も追跡もありません。';
 
   @override
-  String get settingsBackup => '暗号化バックアップを作成';
+  String get backupTitle => 'データをバックアップ';
 
   @override
-  String get settingsBackupDesc => '自分で決めたパスワードで保護されます';
+  String get backupDesc => 'すべてのコピーを保存します。パスワードは任意です。';
 
   @override
   String get settingsRestore => 'バックアップから復元';
@@ -1700,8 +1700,8 @@ class AppLocalizationsJa extends AppLocalizations {
   String get backupPasswordConfirm => 'パスワードの確認';
 
   @override
-  String backupPasswordHint(int count) {
-    return '$count文字以上。忘れると復元できません。';
+  String backupPasswordOptionalHint(int count) {
+    return '任意です。パスワードなしにするには空欄のままにするか、$count文字以上で入力してください。紛失したパスワードは復元できません。';
   }
 
   @override

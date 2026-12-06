@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Notifikasi diblokir di setelan sistem.",
   "settingsPrivacy": "Privasi dan data",
   "settingsPrivacyStatement": "Data Anda hanya disimpan di perangkat ini dan dienkripsi. Tanpa akun, tanpa analitik, tanpa pelacakan.",
-  "settingsBackup": "Buat cadangan terenkripsi",
-  "settingsBackupDesc": "Dilindungi kata sandi pilihan Anda",
   "settingsRestore": "Pulihkan dari cadangan",
   "settingsRestoreDesc": "Mengganti semua data di perangkat ini",
   "settingsErase": "Hapus semua data",
@@ -505,7 +503,6 @@
   "settingsErased": "Semua data dihapus",
   "backupPassword": "Kata sandi cadangan",
   "backupPasswordConfirm": "Konfirmasi kata sandi",
-  "backupPasswordHint": "Minimal {count} karakter. Tidak bisa dipulihkan jika hilang.",
   "backupPasswordMismatch": "Kata sandi tidak cocok",
   "backupPasswordShort": "Kata sandi terlalu pendek",
   "backupCreating": "Mengenkripsi cadangan…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Atur kartumu dan belajar dengan cerdas",
   "tasksAddNewButton": "Tambah tugas baru",
   "focusReset": "Atur ulang",
-  "backupLast": "Pencadangan terakhir: {when}"
+  "backupLast": "Pencadangan terakhir: {when}",
+  "backupTitle": "Cadangkan data saya",
+  "backupDesc": "Salinan semuanya. Kata sandi bersifat opsional.",
+  "backupPasswordOptionalHint": "Opsional. Kosongkan jika tanpa kata sandi, atau gunakan minimal {count} karakter. Kata sandi yang hilang tidak dapat dipulihkan."
 }

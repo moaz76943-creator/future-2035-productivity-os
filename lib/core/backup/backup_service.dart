@@ -5,17 +5,22 @@ import 'dart:math' show Random;
 import 'dart:typed_data';
 
 import 'package:cryptography/cryptography.dart';
-import 'package:drift/drift.dart';
 
 import '../database/app_database.dart';
+import 'backup_errors.dart';
+import 'backup_values.dart';
 
-/// Versioned, password-encrypted backup format.
+export 'backup_errors.dart' show BackupError, BackupException;
+
+/// Versioned backup format, encrypted with a password or (when the user chooses
+/// no password) a plain compressed copy with the same container.
 ///
 /// ```
 /// bytes 0..3   magic "F35B"
 /// bytes 4..7   header length N (uint32 big endian)
 /// bytes 8..8+N UTF-8 JSON header (format version, KDF + cipher params)
 /// rest         AES-256-GCM ciphertext followed by 16-byte tag
+///              (cipher "none": the gzip document itself, no password)
 /// ```
 ///
 /// The header is authenticated as associated data, so altering KDF
@@ -82,41 +87,69 @@ class BackupService {
     return {'app': 'future-os', 'schemaVersion': _db.schemaVersion, 'tables': tables};
   }
 
-  Future<Uint8List> export({required String password, DateTime? now}) async {
-    if (password.length < minPasswordLength) {
+  /// Creates a backup. A null or empty [password] makes a copy without
+  /// encryption (the user's choice: it is meant for sharing notes or moving data
+  /// to another phone); otherwise the file is encrypted with it.
+  Future<Uint8List> export({String? password, DateTime? now}) async {
+    final protect = password != null && password.isNotEmpty;
+    if (protect && password.length < minPasswordLength) {
       throw const BackupException(BackupError.weakPassword);
     }
     final plain = gzip.encode(utf8.encode(jsonEncode(await _snapshot())));
-    final rnd = Random.secure();
-    final salt = List<int>.generate(16, (_) => rnd.nextInt(256));
-    final nonce = _aes.newNonce();
-    final header = {
+    final header = <String, Object?>{
       'format': 'future-os-backup',
       'version': formatVersion,
       'createdAt': (now ?? DateTime.now()).toUtc().toIso8601String(),
       'schemaVersion': _db.schemaVersion,
-      'kdf': {
-        'alg': 'argon2id',
-        'memoryKiB': _kdf.memory,
-        'iterations': _kdf.iterations,
-        'parallelism': _kdf.parallelism,
-        'salt': base64Encode(salt),
-      },
-      'cipher': {'alg': 'aes-256-gcm', 'nonce': base64Encode(nonce)},
     };
+    if (!protect) {
+      header['cipher'] = {'alg': _noCipher};
+      return _container(utf8.encode(jsonEncode(header)), plain);
+    }
+    final rnd = Random.secure();
+    final salt = List<int>.generate(16, (_) => rnd.nextInt(256));
+    final nonce = _aes.newNonce();
+    header['kdf'] = {
+      'alg': 'argon2id',
+      'memoryKiB': _kdf.memory,
+      'iterations': _kdf.iterations,
+      'parallelism': _kdf.parallelism,
+      'salt': base64Encode(salt),
+    };
+    header['cipher'] = {'alg': 'aes-256-gcm', 'nonce': base64Encode(nonce)};
     final headerBytes = utf8.encode(jsonEncode(header));
     final key = await _derive(_kdf, password, salt);
     final box = await _aes.encrypt(plain, secretKey: key, nonce: nonce, aad: headerBytes);
+    return _container(headerBytes, box.cipherText, box.mac.bytes);
+  }
+
+  static const _noCipher = 'none';
+
+  static Uint8List _container(List<int> header, List<int> body, [List<int> tag = const []]) {
     final out = BytesBuilder(copy: false)
       ..add(magic)
-      ..add((ByteData(4)..setUint32(0, headerBytes.length)).buffer.asUint8List())
-      ..add(headerBytes)
-      ..add(box.cipherText)
-      ..add(box.mac.bytes);
+      ..add((ByteData(4)..setUint32(0, header.length)).buffer.asUint8List())
+      ..add(header)
+      ..add(body)
+      ..add(tag);
     return out.takeBytes();
   }
 
-  /// Parses and decrypts a backup without touching the database.
+  /// True when opening [bytes] needs a password. Anything that cannot be read
+  /// answers true: the restore then reports the real problem.
+  static bool needsPassword(Uint8List bytes) {
+    try {
+      if (bytes.length < 8 + 16 || !bytesEqual(bytes.sublist(0, 4), magic)) return true;
+      final hlen = ByteData.sublistView(bytes, 4, 8).getUint32(0);
+      if (hlen <= 0 || hlen > maxHeaderBytes || 8 + hlen > bytes.length) return true;
+      final header = jsonDecode(utf8.decode(bytes.sublist(8, 8 + hlen)));
+      final cipher = header is Map ? header['cipher'] : null;
+      return !(cipher is Map && cipher['alg'] == _noCipher);
+    } on Object {
+      return true;
+    }
+  }
+
   static const int maxBackupBytes = 64 * 1024 * 1024;
   static const int maxHeaderBytes = 64 * 1024;
   static const int maxRestoredBytes = 128 * 1024 * 1024;
@@ -130,7 +163,7 @@ class BackupService {
     if (bytes.length > maxBackupBytes) {
       throw const BackupException(BackupError.corrupted);
     }
-    if (bytes.length < 8 + 16 || !_bytesEqual(bytes.sublist(0, 4), magic)) {
+    if (bytes.length < 8 + 16 || !bytesEqual(bytes.sublist(0, 4), magic)) {
       throw const BackupException(BackupError.notABackup);
     }
     final hlen = ByteData.sublistView(bytes, 4, 8).getUint32(0);
@@ -159,64 +192,17 @@ class BackupService {
         throw const BackupException(BackupError.corrupted);
       }
 
-      final kdfValue = header['kdf'];
       final cipherValue = header['cipher'];
-      if (kdfValue is! Map || cipherValue is! Map) {
+      if (cipherValue is! Map) {
         throw const BackupException(BackupError.corrupted);
       }
-      final kdfJ = Map<String, Object?>.from(kdfValue);
       final cipherJ = Map<String, Object?>.from(cipherValue);
-      if (kdfJ['alg'] != 'argon2id' || cipherJ['alg'] != 'aes-256-gcm') {
-        throw const BackupException(BackupError.corrupted);
-      }
-
-      final memory = kdfJ['memoryKiB'];
-      final iterations = kdfJ['iterations'];
-      final parallelism = kdfJ['parallelism'];
-      if (memory is! int ||
-          iterations is! int ||
-          parallelism is! int ||
-          memory <= 0 ||
-          memory > 64 * 1024 ||
-          iterations < 1 ||
-          iterations > 6 ||
-          parallelism < 1 ||
-          parallelism > 4) {
-        throw const BackupException(BackupError.corrupted);
-      }
-
-      final saltValue = kdfJ['salt'];
-      final nonceValue = cipherJ['nonce'];
-      if (saltValue is! String || nonceValue is! String) {
-        throw const BackupException(BackupError.corrupted);
-      }
-      final salt = base64Decode(saltValue);
-      final nonce = base64Decode(nonceValue);
-      if (salt.length != 16 || nonce.length != _aes.nonceLength) {
-        throw const BackupException(BackupError.corrupted);
-      }
-
       final body = bytes.sublist(8 + hlen);
-      if (body.length < 16) {
-        throw const BackupException(BackupError.corrupted);
-      }
-      final kdf = Argon2id(
-        memory: memory,
-        iterations: iterations,
-        parallelism: parallelism,
-        hashLength: 32,
-      );
-      final key = await _derive(kdf, password, salt);
-      final box = SecretBox(
-        body.sublist(0, body.length - 16),
-        nonce: nonce,
-        mac: Mac(body.sublist(body.length - 16)),
-      );
       final List<int> plain;
-      try {
-        plain = await _aes.decrypt(box, secretKey: key, aad: headerBytes);
-      } on SecretBoxAuthenticationError {
-        throw const BackupException(BackupError.wrongPasswordOrTampered);
+      if (cipherJ['alg'] == _noCipher) {
+        plain = body;
+      } else {
+        plain = await _decrypt(header, cipherJ, headerBytes, body, password);
       }
 
       final expanded = await _gunzipBounded(plain);
@@ -243,6 +229,69 @@ class BackupService {
       rethrow;
     } on Object {
       throw const BackupException(BackupError.corrupted);
+    }
+  }
+
+  Future<List<int>> _decrypt(
+    Map<String, Object?> header,
+    Map<String, Object?> cipherJ,
+    List<int> headerBytes,
+    Uint8List body,
+    String password,
+  ) async {
+    final kdfValue = header['kdf'];
+    if (kdfValue is! Map) {
+      throw const BackupException(BackupError.corrupted);
+    }
+    final kdfJ = Map<String, Object?>.from(kdfValue);
+    if (kdfJ['alg'] != 'argon2id' || cipherJ['alg'] != 'aes-256-gcm') {
+      throw const BackupException(BackupError.corrupted);
+    }
+
+    final memory = kdfJ['memoryKiB'];
+    final iterations = kdfJ['iterations'];
+    final parallelism = kdfJ['parallelism'];
+    if (memory is! int ||
+        iterations is! int ||
+        parallelism is! int ||
+        memory <= 0 ||
+        memory > 64 * 1024 ||
+        iterations < 1 ||
+        iterations > 6 ||
+        parallelism < 1 ||
+        parallelism > 4) {
+      throw const BackupException(BackupError.corrupted);
+    }
+
+    final saltValue = kdfJ['salt'];
+    final nonceValue = cipherJ['nonce'];
+    if (saltValue is! String || nonceValue is! String) {
+      throw const BackupException(BackupError.corrupted);
+    }
+    final salt = base64Decode(saltValue);
+    final nonce = base64Decode(nonceValue);
+    if (salt.length != 16 || nonce.length != _aes.nonceLength) {
+      throw const BackupException(BackupError.corrupted);
+    }
+    if (body.length < 16) {
+      throw const BackupException(BackupError.corrupted);
+    }
+    final kdf = Argon2id(
+      memory: memory,
+      iterations: iterations,
+      parallelism: parallelism,
+      hashLength: 32,
+    );
+    final key = await _derive(kdf, password, salt);
+    final box = SecretBox(
+      body.sublist(0, body.length - 16),
+      nonce: nonce,
+      mac: Mac(body.sublist(body.length - 16)),
+    );
+    try {
+      return await _aes.decrypt(box, secretKey: key, aad: headerBytes);
+    } on SecretBoxAuthenticationError {
+      throw const BackupException(BackupError.wrongPasswordOrTampered);
     }
   }
 
@@ -332,7 +381,7 @@ class BackupService {
           await _db.customInsert(
             'INSERT INTO "${t.actualTableName}" '
             '(${cols.map((c) => '"$c"').join(', ')}) VALUES ($placeholders)',
-            variables: [for (final c in cols) _variable(row[c])],
+            variables: [for (final c in cols) backupVariable(row[c])],
             updates: {t},
           );
           count++;
@@ -341,33 +390,4 @@ class BackupService {
     });
     return count;
   }
-
-  static Variable<Object> _variable(Object? v) => switch (v) {
-    null => const Variable(null),
-    final int i => Variable<int>(i),
-    final double d => Variable<double>(d),
-    final bool b => Variable<int>(b ? 1 : 0),
-    final String s => Variable<String>(s),
-    final Map<String, Object?> m when m[r'$b64'] is String => Variable<Uint8List>(
-      base64Decode(m[r'$b64']! as String),
-    ),
-    _ => Variable<String>(v.toString()),
-  };
-}
-
-enum BackupError { weakPassword, notABackup, corrupted, wrongPasswordOrTampered, newerVersion }
-
-class BackupException implements Exception {
-  const BackupException(this.error);
-  final BackupError error;
-  @override
-  String toString() => 'BackupException(${error.name})';
-}
-
-bool _bytesEqual(List<int> a, List<int> b) {
-  if (a.length != b.length) return false;
-  for (var i = 0; i < a.length; i++) {
-    if (a[i] != b[i]) return false;
-  }
-  return true;
 }

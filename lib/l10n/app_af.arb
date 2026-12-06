@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Kennisgewings is in stelselinstellings geblokkeer.",
   "settingsPrivacy": "Privaatheid en data",
   "settingsPrivacyStatement": "Jou data word slegs op hierdie toestel gestoor en is geënkripteer. Daar is geen rekening, geen analise en geen dop nie.",
-  "settingsBackup": "Skep geënkripteerde rugsteun",
-  "settingsBackupDesc": "Beskerm met ’n wagwoord wat jy kies",
   "settingsRestore": "Stel terug uit rugsteun",
   "settingsRestoreDesc": "Vervang alle data op hierdie toestel",
   "settingsErase": "Vee alle data uit",
@@ -505,7 +503,6 @@
   "settingsErased": "Alle data uitgevee",
   "backupPassword": "Rugsteunwagwoord",
   "backupPasswordConfirm": "Bevestig wagwoord",
-  "backupPasswordHint": "Minstens {count} karakters. Dit kan nie herwin word as dit verlore raak nie.",
   "backupPasswordMismatch": "Wagwoorde stem nie ooreen nie",
   "backupPasswordShort": "Wagwoord is te kort",
   "backupCreating": "Enkripteer rugsteun…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Organiseer jou kaarte en leer slim",
   "tasksAddNewButton": "Voeg nuwe taak by",
   "focusReset": "Herstel",
-  "backupLast": "Laaste rugsteun: {when}"
+  "backupLast": "Laaste rugsteun: {when}",
+  "backupTitle": "Rugsteun my data",
+  "backupDesc": "’n Kopie van alles. ’n Wagwoord is opsioneel.",
+  "backupPasswordOptionalHint": "Opsioneel. Los leeg vir geen wagwoord, of gebruik minstens {count} karakters. ’n Verlore wagwoord kan nie herwin word nie."
 }

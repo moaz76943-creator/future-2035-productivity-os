@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Les notificacions estan bloquejades a la configuració del sistema.",
   "settingsPrivacy": "Privadesa i dades",
   "settingsPrivacyStatement": "Les teves dades només es desen en aquest dispositiu i estan xifrades. No hi ha compte, ni analítiques ni seguiment.",
-  "settingsBackup": "Crea una còpia de seguretat xifrada",
-  "settingsBackupDesc": "Protegida amb una contrasenya que tries tu",
   "settingsRestore": "Restaura des d’una còpia de seguretat",
   "settingsRestoreDesc": "Substitueix totes les dades d’aquest dispositiu",
   "settingsErase": "Esborra totes les dades",
@@ -505,7 +503,6 @@
   "settingsErased": "S’han esborrat totes les dades",
   "backupPassword": "Contrasenya de la còpia",
   "backupPasswordConfirm": "Confirma la contrasenya",
-  "backupPasswordHint": "Com a mínim {count} caràcters. No es pot recuperar si la perds.",
   "backupPasswordMismatch": "Les contrasenyes no coincideixen",
   "backupPasswordShort": "La contrasenya és massa curta",
   "backupCreating": "S’està xifrant la còpia…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Organitza les teves targetes i aprèn de manera intel·ligent",
   "tasksAddNewButton": "Afegeix una tasca nova",
   "focusReset": "Reinicia",
-  "backupLast": "Última còpia de seguretat: {when}"
+  "backupLast": "Última còpia de seguretat: {when}",
+  "backupTitle": "Fes una còpia de seguretat de les meves dades",
+  "backupDesc": "Una còpia de tot. La contrasenya és opcional.",
+  "backupPasswordOptionalHint": "Opcional. Deixa-ho buit per no tenir contrasenya, o fes servir almenys {count} caràcters. Una contrasenya perduda no es pot recuperar."
 }

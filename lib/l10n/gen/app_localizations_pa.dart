@@ -1775,10 +1775,10 @@ class AppLocalizationsPa extends AppLocalizations {
       'ਤੁਹਾਡਾ ਡਾਟਾ ਸਿਰਫ਼ ਇਸ ਡਿਵਾਈਸ ’ਤੇ ਸਟੋਰ ਹੁੰਦਾ ਹੈ ਅਤੇ ਇਨਕ੍ਰਿਪਟ ਕੀਤਾ ਹੁੰਦਾ ਹੈ। ਕੋਈ ਖਾਤਾ, ਵਿਸ਼ਲੇਸ਼ਣ ਜਾਂ ਟਰੈਕਿੰਗ ਨਹੀਂ।';
 
   @override
-  String get settingsBackup => 'ਇਨਕ੍ਰਿਪਟ ਕੀਤਾ ਬੈਕਅੱਪ ਬਣਾਓ';
+  String get backupTitle => 'ਮੇਰੇ ਡਾਟੇ ਦਾ ਬੈਕਅੱਪ ਲਓ';
 
   @override
-  String get settingsBackupDesc => 'ਤੁਹਾਡੇ ਚੁਣੇ ਪਾਸਵਰਡ ਨਾਲ ਸੁਰੱਖਿਅਤ';
+  String get backupDesc => 'ਹਰ ਚੀਜ਼ ਦੀ ਇੱਕ ਕਾਪੀ। ਪਾਸਵਰਡ ਵਿਕਲਪਿਕ ਹੈ।';
 
   @override
   String get settingsRestore => 'ਬੈਕਅੱਪ ਤੋਂ ਮੁੜ-ਬਹਾਲ ਕਰੋ';
@@ -1813,8 +1813,8 @@ class AppLocalizationsPa extends AppLocalizations {
   String get backupPasswordConfirm => 'ਪਾਸਵਰਡ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'ਘੱਟੋ-ਘੱਟ $count ਅੱਖਰ। ਗੁੰਮ ਹੋਣ ’ਤੇ ਮੁੜ ਪ੍ਰਾਪਤ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।';
+  String backupPasswordOptionalHint(int count) {
+    return 'ਵਿਕਲਪਿਕ। ਪਾਸਵਰਡ ਤੋਂ ਬਿਨਾਂ ਲਈ ਖਾਲੀ ਛੱਡੋ, ਜਾਂ ਘੱਟੋ-ਘੱਟ $count ਅੱਖਰ ਵਰਤੋ। ਗੁਆਚਿਆ ਪਾਸਵਰਡ ਵਾਪਸ ਨਹੀਂ ਮਿਲ ਸਕਦਾ।';
   }
 
   @override

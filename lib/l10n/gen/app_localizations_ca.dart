@@ -1747,10 +1747,10 @@ class AppLocalizationsCa extends AppLocalizations {
       'Les teves dades només es desen en aquest dispositiu i estan xifrades. No hi ha compte, ni analítiques ni seguiment.';
 
   @override
-  String get settingsBackup => 'Crea una còpia de seguretat xifrada';
+  String get backupTitle => 'Fes una còpia de seguretat de les meves dades';
 
   @override
-  String get settingsBackupDesc => 'Protegida amb una contrasenya que tries tu';
+  String get backupDesc => 'Una còpia de tot. La contrasenya és opcional.';
 
   @override
   String get settingsRestore => 'Restaura des d’una còpia de seguretat';
@@ -1785,8 +1785,8 @@ class AppLocalizationsCa extends AppLocalizations {
   String get backupPasswordConfirm => 'Confirma la contrasenya';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Com a mínim $count caràcters. No es pot recuperar si la perds.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Opcional. Deixa-ho buit per no tenir contrasenya, o fes servir almenys $count caràcters. Una contrasenya perduda no es pot recuperar.';
   }
 
   @override

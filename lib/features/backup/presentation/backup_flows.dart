@@ -13,7 +13,7 @@ import '../application/backup_status.dart';
 import '../application/backup_ui.dart';
 import 'backup_dialogs.dart';
 
-/// Password → encrypt → save (or share) an encrypted backup.
+/// Optional password → backup → save on the phone or share to any app.
 Future<void> createBackupFlow(BuildContext context, WidgetRef ref) async {
   final l10n = context.l10n;
   final password = await askBackupPassword(context, confirm: true);
@@ -24,11 +24,16 @@ Future<void> createBackupFlow(BuildContext context, WidgetRef ref) async {
   try {
     final bytes = await runWithProgress(
       context,
-      l10n.backupCreating,
+      password.isEmpty ? l10n.stateLoading : l10n.backupCreating,
       () => service.export(password: password, now: now),
     );
     if (!context.mounted) return;
-    final result = await files.save(backupFileName(now), bytes, subject: l10n.backupShareSubject);
+    final destination = await askBackupDestination(context);
+    if (destination == null || !context.mounted) return;
+    final name = backupFileName(now);
+    final result = destination == BackupDestination.share
+        ? await files.share(name, bytes, subject: l10n.backupShareSubject)
+        : await files.save(name, bytes, subject: l10n.backupShareSubject);
     if (!context.mounted) return;
     switch (result) {
       case BackupSaveResult.saved:
@@ -68,7 +73,10 @@ Future<void> restoreBackupFlow(BuildContext context, WidgetRef ref) async {
     destructive: true,
   );
   if (!confirmed || !context.mounted) return;
-  final password = await askBackupPassword(context, confirm: false);
+  // A backup made without a password opens straight away.
+  final password = BackupService.needsPassword(data)
+      ? await askBackupPassword(context, confirm: false)
+      : '';
   if (password == null || !context.mounted) return;
   final service = ref.read(backupServiceProvider);
   try {

@@ -1779,10 +1779,10 @@ class AppLocalizationsKn extends AppLocalizations {
       'ನಿಮ್ಮ ಡೇಟಾ ಈ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿ ಸಂಗ್ರಹವಾಗಿದೆ. ಯಾವುದೇ ಖಾತೆ, ವಿಶ್ಲೇಷಣೆ ಅಥವಾ ಟ್ರ್ಯಾಕಿಂಗ್ ಇಲ್ಲ.';
 
   @override
-  String get settingsBackup => 'ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ಬ್ಯಾಕಪ್ ರಚಿಸಿ';
+  String get backupTitle => 'ನನ್ನ ಡೇಟಾ ಬ್ಯಾಕಪ್ ಮಾಡಿ';
 
   @override
-  String get settingsBackupDesc => 'ನೀವು ಆಯ್ಕೆಮಾಡುವ ಪಾಸ್‌ವರ್ಡ್‌ನಿಂದ ರಕ್ಷಿತ';
+  String get backupDesc => 'ಎಲ್ಲದರ ಒಂದು ಪ್ರತಿ. ಪಾಸ್‌ವರ್ಡ್ ಐಚ್ಛಿಕ.';
 
   @override
   String get settingsRestore => 'ಬ್ಯಾಕಪ್‌ನಿಂದ ಮರುಸ್ಥಾಪಿಸಿ';
@@ -1817,8 +1817,8 @@ class AppLocalizationsKn extends AppLocalizations {
   String get backupPasswordConfirm => 'ಪಾಸ್‌ವರ್ಡ್ ದೃಢೀಕರಿಸಿ';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'ಕನಿಷ್ಠ $count ಅಕ್ಷರಗಳು. ಕಳೆದುಹೋದರೆ ಮರುಪಡೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ.';
+  String backupPasswordOptionalHint(int count) {
+    return 'ಐಚ್ಛಿಕ. ಪಾಸ್‌ವರ್ಡ್ ಬೇಡವಾದರೆ ಖಾಲಿ ಬಿಡಿ, ಅಥವಾ ಕನಿಷ್ಠ $count ಅಕ್ಷರಗಳನ್ನು ಬಳಸಿ. ಕಳೆದುಹೋದ ಪಾಸ್‌ವರ್ಡ್ ಮರುಪಡೆಯಲಾಗುವುದಿಲ್ಲ.';
   }
 
   @override

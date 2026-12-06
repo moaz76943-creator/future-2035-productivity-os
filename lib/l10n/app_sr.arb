@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Обавештења су блокирана у подешавањима система.",
   "settingsPrivacy": "Приватност и подаци",
   "settingsPrivacyStatement": "Ваши подаци се чувају само на овом уређају и шифровани су. Нема налога, аналитике ни праћења.",
-  "settingsBackup": "Направи шифровану резервну копију",
-  "settingsBackupDesc": "Заштићено лозинком коју сами изаберете",
   "settingsRestore": "Врати из резервне копије",
   "settingsRestoreDesc": "Замењује све податке на овом уређају",
   "settingsErase": "Избриши све податке",
@@ -505,7 +503,6 @@
   "settingsErased": "Сви подаци су избрисани",
   "backupPassword": "Лозинка резервне копије",
   "backupPasswordConfirm": "Потврдите лозинку",
-  "backupPasswordHint": "Најмање {count} знакова. Ако је изгубите, не може се вратити.",
   "backupPasswordMismatch": "Лозинке се не подударају",
   "backupPasswordShort": "Лозинка је прекратка",
   "backupCreating": "Шифровање резервне копије…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Organizuj svoje kartice i uči pametno",
   "tasksAddNewButton": "Додај нови задатак",
   "focusReset": "Ресетуј",
-  "backupLast": "Последња резервна копија: {when}"
+  "backupLast": "Последња резервна копија: {when}",
+  "backupTitle": "Направи резервну копију мојих података",
+  "backupDesc": "Копија свега. Лозинка није обавезна.",
+  "backupPasswordOptionalHint": "Није обавезно. Оставите празно за без лозинке или унесите најмање {count} знакова. Изгубљена лозинка се не може повратити."
 }

@@ -1761,10 +1761,10 @@ class AppLocalizationsFa extends AppLocalizations {
       'داده‌های شما فقط روی همین دستگاه و به‌صورت رمزگذاری‌شده ذخیره می‌شود. بدون حساب، بدون تحلیل، بدون ردیابی.';
 
   @override
-  String get settingsBackup => 'ساخت پشتیبان رمزگذاری‌شده';
+  String get backupTitle => 'پشتیبان‌گیری از اطلاعات من';
 
   @override
-  String get settingsBackupDesc => 'محافظت‌شده با رمزی که خودتان انتخاب می‌کنید';
+  String get backupDesc => 'یک نسخه از همه‌چیز. رمز عبور اختیاری است.';
 
   @override
   String get settingsRestore => 'بازیابی از پشتیبان';
@@ -1799,8 +1799,8 @@ class AppLocalizationsFa extends AppLocalizations {
   String get backupPasswordConfirm => 'تکرار رمز';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'دست‌کم $count نویسه. اگر فراموش شود، قابل بازیابی نیست.';
+  String backupPasswordOptionalHint(int count) {
+    return 'اختیاری. برای بدون رمز خالی بگذارید، یا دست‌کم $count نویسه وارد کنید. رمز گم‌شده قابل بازیابی نیست.';
   }
 
   @override

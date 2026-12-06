@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Lokað er fyrir tilkynningar í kerfisstillingum.",
   "settingsPrivacy": "Persónuvernd og gögn",
   "settingsPrivacyStatement": "Gögnin þín eru aðeins geymd á þessu tæki og eru dulkóðuð. Enginn reikningur, engin greining og engin rakning.",
-  "settingsBackup": "Búa til dulkóðað afrit",
-  "settingsBackupDesc": "Varið með lykilorði sem þú velur",
   "settingsRestore": "Endurheimta úr afriti",
   "settingsRestoreDesc": "Kemur í stað allra gagna á þessu tæki",
   "settingsErase": "Eyða öllum gögnum",
@@ -505,7 +503,6 @@
   "settingsErased": "Öllum gögnum eytt",
   "backupPassword": "Lykilorð afrits",
   "backupPasswordConfirm": "Staðfesta lykilorð",
-  "backupPasswordHint": "Minnst {count} stafir. Það er ekki hægt að endurheimta ef það glatast.",
   "backupPasswordMismatch": "Lykilorðin passa ekki saman",
   "backupPasswordShort": "Lykilorðið er of stutt",
   "backupCreating": "Dulkóðar afrit…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Skipuleggðu spilin þín og lærðu á snjallan hátt",
   "tasksAddNewButton": "Bæta við nýju verkefni",
   "focusReset": "Endurstilla",
-  "backupLast": "Síðasta afritun: {when}"
+  "backupLast": "Síðasta afritun: {when}",
+  "backupTitle": "Taka öryggisafrit af gögnunum mínum",
+  "backupDesc": "Afrit af öllu. Lykilorð er valfrjálst.",
+  "backupPasswordOptionalHint": "Valfrjálst. Skildu eftir autt fyrir ekkert lykilorð eða notaðu að minnsta kosti {count} stafi. Týnt lykilorð er ekki hægt að endurheimta."
 }

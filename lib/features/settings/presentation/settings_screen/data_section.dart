@@ -28,9 +28,9 @@ class _DataAboutSection extends ConsumerWidget {
             ),
             _NavRow(
               key: const ValueKey('settings-backup'),
-              icon: Icons.lock_rounded,
-              title: l10n.settingsBackup,
-              subtitle: l10n.settingsBackupDesc,
+              icon: Icons.backup_rounded,
+              title: l10n.backupTitle,
+              subtitle: l10n.backupDesc,
               onTap: () => createBackupFlow(context, ref),
             ),
             _NavRow(

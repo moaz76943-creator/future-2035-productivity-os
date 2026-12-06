@@ -1777,10 +1777,10 @@ class AppLocalizationsLv extends AppLocalizations {
       'Jūsu dati tiek glabāti tikai šajā ierīcē un ir šifrēti. Nav konta, analītikas un izsekošanas.';
 
   @override
-  String get settingsBackup => 'Izveidot šifrētu dublējumu';
+  String get backupTitle => 'Dublēt manus datus';
 
   @override
-  String get settingsBackupDesc => 'Aizsargāts ar jūsu izvēlētu paroli';
+  String get backupDesc => 'Visa kopija. Parole nav obligāta.';
 
   @override
   String get settingsRestore => 'Atjaunot no dublējuma';
@@ -1815,8 +1815,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get backupPasswordConfirm => 'Apstipriniet paroli';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Vismaz $count rakstzīmes. Ja to aizmirsīsiet, to nevarēs atjaunot.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Nav obligāti. Atstājiet tukšu, ja paroles nav, vai izmantojiet vismaz $count rakstzīmes. Pazaudētu paroli atjaunot nevar.';
   }
 
   @override

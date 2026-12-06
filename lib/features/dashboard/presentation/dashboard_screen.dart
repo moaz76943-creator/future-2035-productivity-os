@@ -32,7 +32,10 @@ import '../../tasks/application/tasks_providers.dart';
 import '../../tasks/data/tasks_repository.dart';
 import '../../tasks/presentation/widgets/task_tile.dart';
 import '../application/dashboard_providers.dart';
+import '../../backup/application/backup_status.dart';
+import '../../backup/presentation/backup_center.dart';
 import '../../backup/presentation/backup_shield.dart';
+import '../../engagement/presentation/engagement_share.dart';
 import '../../care/presentation/whats_new_sheet.dart';
 import '../../help/presentation/tour_sheet.dart';
 import 'start_my_day.dart';
@@ -46,6 +49,7 @@ part 'dashboard_screen/quick_actions.dart';
 part 'dashboard_screen/quick_focus_banner.dart';
 part 'dashboard_screen/home_banners.dart';
 part 'dashboard_screen/home_header.dart';
+part 'dashboard_screen/home_suggestions.dart';
 
 /// Section ids persisted in settings.dashboardSections (order = display order).
 String dashSectionName(AppLocalizations l10n, String id) => switch (id) {
@@ -78,7 +82,6 @@ class DashboardScreen extends ConsumerWidget {
               const SliverToBoxAdapter(child: _HeroBackdrop(child: _Header())),
               const SliverToBoxAdapter(child: _QuickActions()),
               const SliverToBoxAdapter(child: _QuickFocusBanner()),
-              const SliverToBoxAdapter(child: BackupNudgeBanner()),
               const SliverToBoxAdapter(child: _HomeBanners()),
               // Flashcards are a pillar: always right under the quick actions.
               if (sections.contains('review')) const SliverToBoxAdapter(child: _ReviewSection()),
@@ -99,6 +102,7 @@ class DashboardScreen extends ConsumerWidget {
                     _ => const SizedBox.shrink(),
                   },
                 ),
+              const SliverToBoxAdapter(child: _HomeSuggestions()),
               SliverToBoxAdapter(
                 child: SizedBox(height: 176 + MediaQuery.viewPaddingOf(context).bottom),
               ),

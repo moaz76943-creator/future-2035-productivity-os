@@ -13,6 +13,8 @@ import '../../../core/design_system/tokens.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../shared/widgets/async_value_view.dart';
 import '../../../shared/widgets/module_scaffold.dart';
+import '../../engagement/presentation/engagement_share.dart';
+import '../../engagement/presentation/share_action.dart';
 import '../application/habit_stats.dart';
 import '../application/habits_providers.dart';
 import '../data/habits_repository.dart';
@@ -46,9 +48,28 @@ class HabitsScreen extends ConsumerWidget {
       _ => const AsyncLoading<_Data>(),
     };
 
+    // Pride message for the best running streak; the plain invitation before that.
+    var bestStreak = 0;
+    if (combined case AsyncData(value: (final list, final allCounts, final allPauses))) {
+      for (final h in list) {
+        final streak = HabitStats.compute(
+          habit: h,
+          counts: allCounts[h.id] ?? const {},
+          pauses: allPauses[h.id] ?? const [],
+          now: now,
+        ).currentStreak;
+        if (streak > bestStreak) bestStreak = streak;
+      }
+    }
+
     return ModuleScaffold(
       title: l10n.habitsTitle,
       hue: ModuleHue.habits,
+      actions: [
+        ShareAction(
+          message: bestStreak >= 3 ? (l) => streakShareText(l, bestStreak) : null,
+        ),
+      ],
       floatingActionButton: FloatingActionButton.extended(
         heroTag: 'habits-fab',
         onPressed: create,

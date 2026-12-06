@@ -1741,10 +1741,10 @@ class AppLocalizationsKa extends AppLocalizations {
       'თქვენი მონაცემები მხოლოდ ამ მოწყობილობაზე ინახება და დაშიფრულია. არ არის ანგარიში, ანალიტიკა ან თვალთვალი.';
 
   @override
-  String get settingsBackup => 'დაშიფრული სარეზერვო ასლის შექმნა';
+  String get backupTitle => 'მონაცემების სარეზერვო ასლის შექმნა';
 
   @override
-  String get settingsBackupDesc => 'დაცულია თქვენ მიერ არჩეული პაროლით';
+  String get backupDesc => 'ყველაფრის ასლი. პაროლი არჩევითია.';
 
   @override
   String get settingsRestore => 'სარეზერვო ასლიდან აღდგენა';
@@ -1779,8 +1779,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get backupPasswordConfirm => 'დაადასტურეთ პაროლი';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'მინიმუმ $count სიმბოლო. დაკარგვის შემთხვევაში აღდგენა შეუძლებელია.';
+  String backupPasswordOptionalHint(int count) {
+    return 'არჩევითია. დატოვეთ ცარიელი პაროლის გარეშე ან გამოიყენეთ მინიმუმ $count სიმბოლო. დაკარგული პაროლის აღდგენა შეუძლებელია.';
   }
 
   @override

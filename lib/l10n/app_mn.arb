@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Мэдэгдлийг системийн тохиргоонд хориглосон байна.",
   "settingsPrivacy": "Нууцлал ба өгөгдөл",
   "settingsPrivacyStatement": "Таны өгөгдөл зөвхөн энэ төхөөрөмжид шифрлэгдэн хадгалагдана. Бүртгэл, аналитик, хяналт байхгүй.",
-  "settingsBackup": "Шифрлэсэн нөөц хуулбар үүсгэх",
-  "settingsBackupDesc": "Таны сонгосон нууц үгээр хамгаалагдсан",
   "settingsRestore": "Нөөц хуулбараас сэргээх",
   "settingsRestoreDesc": "Энэ төхөөрөмжийн бүх өгөгдлийг солино",
   "settingsErase": "Бүх өгөгдлийг арилгах",
@@ -505,7 +503,6 @@
   "settingsErased": "Бүх өгөгдлийг арилгалаа",
   "backupPassword": "Нөөц хуулбарын нууц үг",
   "backupPasswordConfirm": "Нууц үгээ баталгаажуулах",
-  "backupPasswordHint": "Хамгийн багадаа {count} тэмдэгт. Гээвэл сэргээх боломжгүй.",
   "backupPasswordMismatch": "Нууц үг таарахгүй байна",
   "backupPasswordShort": "Нууц үг хэт богино",
   "backupCreating": "Нөөц хуулбарыг шифрлэж байна…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Картуудаа цэгцэлж, ухаалгаар сур",
   "tasksAddNewButton": "Шинэ даалгавар нэмэх",
   "focusReset": "Дахин тохируулах",
-  "backupLast": "Сүүлийн нөөц: {when}"
+  "backupLast": "Сүүлийн нөөц: {when}",
+  "backupTitle": "Миний өгөгдлийн нөөц хуулбар үүсгэх",
+  "backupDesc": "Бүх зүйлийн хуулбар. Нууц үг заавал биш.",
+  "backupPasswordOptionalHint": "Заавал биш. Нууц үггүй бол хоосон орхино уу, эсвэл дор хаяж {count} тэмдэгт ашиглана уу. Алдсан нууц үгийг сэргээх боломжгүй."
 }

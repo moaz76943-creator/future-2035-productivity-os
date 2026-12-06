@@ -1827,10 +1827,10 @@ class AppLocalizationsAr extends AppLocalizations {
       'تُخزَّن بياناتك على هذا الجهاز فقط وهي مشفّرة. لا حساب، ولا تحليلات، ولا تتبّع.';
 
   @override
-  String get settingsBackup => 'إنشاء نسخة احتياطية مشفّرة';
+  String get backupTitle => 'احفظ نسخة من بياناتي';
 
   @override
-  String get settingsBackupDesc => 'محمية بكلمة مرور تختارها';
+  String get backupDesc => 'نسخة من كل شيء. كلمة المرور اختيارية.';
 
   @override
   String get settingsRestore => 'الاستعادة من نسخة احتياطية';
@@ -1865,8 +1865,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get backupPasswordConfirm => 'تأكيد كلمة المرور';
 
   @override
-  String backupPasswordHint(int count) {
-    return '$count أحرف على الأقل. لا يمكن استرجاعها إذا فُقدت.';
+  String backupPasswordOptionalHint(int count) {
+    return 'اختياري. اتركها فارغة بدون كلمة مرور، أو استخدم $count أحرف على الأقل. لا يمكن استرجاع كلمة مرور مفقودة.';
   }
 
   @override

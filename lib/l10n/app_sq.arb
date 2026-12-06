@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Njoftimet janë bllokuar në cilësimet e sistemit.",
   "settingsPrivacy": "Privatësia dhe të dhënat",
   "settingsPrivacyStatement": "Të dhënat e tua ruhen vetëm në këtë pajisje dhe janë të enkriptuara. Nuk ka llogari, analitikë apo gjurmim.",
-  "settingsBackup": "Krijo kopje rezervë të enkriptuar",
-  "settingsBackupDesc": "E mbrojtur me fjalëkalim që zgjedh ti",
   "settingsRestore": "Rikthe nga kopja rezervë",
   "settingsRestoreDesc": "Zëvendëson të gjitha të dhënat në këtë pajisje",
   "settingsErase": "Fshi të gjitha të dhënat",
@@ -505,7 +503,6 @@
   "settingsErased": "Të gjitha të dhënat u fshinë",
   "backupPassword": "Fjalëkalimi i kopjes rezervë",
   "backupPasswordConfirm": "Konfirmo fjalëkalimin",
-  "backupPasswordHint": "Të paktën {count} karaktere. Nuk mund të rikthehet nëse humbet.",
   "backupPasswordMismatch": "Fjalëkalimet nuk përputhen",
   "backupPasswordShort": "Fjalëkalimi është shumë i shkurtër",
   "backupCreating": "Po enkriptohet kopja rezervë…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Organizo kartat e tua dhe mëso zgjuar",
   "tasksAddNewButton": "Shto detyrë të re",
   "focusReset": "Rivendos",
-  "backupLast": "Kopja e fundit rezervë: {when}"
+  "backupLast": "Kopja e fundit rezervë: {when}",
+  "backupTitle": "Bëj kopje rezervë të të dhënave të mia",
+  "backupDesc": "Një kopje e gjithçkaje. Fjalëkalimi është opsional.",
+  "backupPasswordOptionalHint": "Opsionale. Lëreni bosh për pa fjalëkalim ose përdorni të paktën {count} karaktere. Fjalëkalimi i humbur nuk mund të rikthehet."
 }

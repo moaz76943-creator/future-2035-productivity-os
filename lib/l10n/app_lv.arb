@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Paziņojumi ir bloķēti sistēmas iestatījumos.",
   "settingsPrivacy": "Privātums un dati",
   "settingsPrivacyStatement": "Jūsu dati tiek glabāti tikai šajā ierīcē un ir šifrēti. Nav konta, analītikas un izsekošanas.",
-  "settingsBackup": "Izveidot šifrētu dublējumu",
-  "settingsBackupDesc": "Aizsargāts ar jūsu izvēlētu paroli",
   "settingsRestore": "Atjaunot no dublējuma",
   "settingsRestoreDesc": "Aizstāj visus datus šajā ierīcē",
   "settingsErase": "Dzēst visus datus",
@@ -505,7 +503,6 @@
   "settingsErased": "Visi dati dzēsti",
   "backupPassword": "Dublējuma parole",
   "backupPasswordConfirm": "Apstipriniet paroli",
-  "backupPasswordHint": "Vismaz {count} rakstzīmes. Ja to aizmirsīsiet, to nevarēs atjaunot.",
   "backupPasswordMismatch": "Paroles nesakrīt",
   "backupPasswordShort": "Parole ir pārāk īsa",
   "backupCreating": "Šifrē dublējumu…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Sakārto savas kartītes un mācies gudri",
   "tasksAddNewButton": "Pievienot jaunu uzdevumu",
   "focusReset": "Atiestatīt",
-  "backupLast": "Pēdējā rezerves kopija: {when}"
+  "backupLast": "Pēdējā rezerves kopija: {when}",
+  "backupTitle": "Dublēt manus datus",
+  "backupDesc": "Visa kopija. Parole nav obligāta.",
+  "backupPasswordOptionalHint": "Nav obligāti. Atstājiet tukšu, ja paroles nav, vai izmantojiet vismaz {count} rakstzīmes. Pazaudētu paroli atjaunot nevar."
 }

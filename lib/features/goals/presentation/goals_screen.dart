@@ -12,6 +12,7 @@ import '../../../core/design_system/tokens.dart';
 import '../../../core/widgets/glass_kit/glass_tone_surface.dart';
 import '../../../shared/widgets/async_value_view.dart';
 import '../../../shared/widgets/module_scaffold.dart';
+import '../../engagement/presentation/share_action.dart';
 import '../application/goals_providers.dart';
 import '../data/goals_repository.dart';
 import 'widgets/goal_editor_sheet.dart';
@@ -41,6 +42,7 @@ class _GoalsScreenState extends ConsumerState<GoalsScreen> {
     return ModuleScaffold(
       title: l10n.goalsTitle,
       hue: ModuleHue.goals,
+      actions: const [ShareAction()],
       floatingActionButton: FloatingActionButton.extended(
         heroTag: 'goals-fab',
         onPressed: _create,

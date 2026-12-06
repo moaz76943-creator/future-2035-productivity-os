@@ -1742,10 +1742,10 @@ class AppLocalizationsHu extends AppLocalizations {
       'Az adataid csak ezen az eszközön tárolódnak, titkosítva. Nincs fiók, nincs elemzés és nincs követés.';
 
   @override
-  String get settingsBackup => 'Titkosított biztonsági mentés készítése';
+  String get backupTitle => 'Adataim mentése';
 
   @override
-  String get settingsBackupDesc => 'Az általad választott jelszóval védve';
+  String get backupDesc => 'Másolat mindenről. A jelszó nem kötelező.';
 
   @override
   String get settingsRestore => 'Visszaállítás biztonsági mentésből';
@@ -1780,8 +1780,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get backupPasswordConfirm => 'Jelszó megerősítése';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Legalább $count karakter. Ha elfelejted, nem állítható vissza.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Nem kötelező. Hagyja üresen jelszó nélkül, vagy adjon meg legalább $count karaktert. Az elveszett jelszó nem állítható vissza.';
   }
 
   @override
