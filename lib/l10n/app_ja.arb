@@ -1468,5 +1468,8 @@
   "backupLast": "最後のバックアップ: {when}",
   "backupTitle": "データをバックアップ",
   "backupDesc": "すべてのコピーを保存します。パスワードは任意です。",
-  "backupPasswordOptionalHint": "任意です。パスワードなしにするには空欄のままにするか、{count}文字以上で入力してください。紛失したパスワードは復元できません。"
+  "backupPasswordOptionalHint": "任意です。パスワードなしにするには空欄のままにするか、{count}文字以上で入力してください。紛失したパスワードは復元できません。",
+  "engageShareTasks": "Deep Focus で一日を計画中 — タスクと穏やかな集中タイマーがひとつのシンプルなアプリに ✅\nGoogle Play で無料でお試しください：",
+  "engageShareGoals": "Deep Focus で目標に向かって前進中 — 小さな一歩を穏やかに記録 🎯\nGoogle Play で無料でお試しください：",
+  "engageShareSounds": "Deep Focus で穏やかな自然の音に集中中 — 雨、波、森の鳥たち 🌿\nGoogle Play で無料でお試しください："
 }

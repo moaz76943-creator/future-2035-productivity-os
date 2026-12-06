@@ -1468,5 +1468,8 @@
   "backupLast": "上次備份：{when}",
   "backupTitle": "備份我的資料",
   "backupDesc": "儲存所有內容的副本，密碼為選填。",
-  "backupPasswordOptionalHint": "選填。留空則不設密碼，或至少輸入 {count} 個字元。密碼遺失後無法找回。"
+  "backupPasswordOptionalHint": "選填。留空則不設密碼，或至少輸入 {count} 個字元。密碼遺失後無法找回。",
+  "engageShareTasks": "我用 Deep Focus 規劃一天——任務和平靜的專注計時器，盡在一個簡潔的應用程式 ✅\n在 Google Play 免費試用：",
+  "engageShareGoals": "我用 Deep Focus 朝目標前進——小步前行，平靜記錄 🎯\n在 Google Play 免費試用：",
+  "engageShareSounds": "我在 Deep Focus 中伴著寧靜的自然之聲專注——雨聲、海浪和林間鳥鳴 🌿\n在 Google Play 免費試用："
 }

@@ -1468,5 +1468,8 @@
   "backupLast": "Zadnja varnostna kopija: {when}",
   "backupTitle": "Varnostno kopiraj moje podatke",
   "backupDesc": "Kopija vsega. Geslo ni obvezno.",
-  "backupPasswordOptionalHint": "Neobvezno. Pustite prazno za brez gesla ali uporabite vsaj {count} znakov. Izgubljenega gesla ni mogoče obnoviti."
+  "backupPasswordOptionalHint": "Neobvezno. Pustite prazno za brez gesla ali uporabite vsaj {count} znakov. Izgubljenega gesla ni mogoče obnoviti.",
+  "engageShareTasks": "Dan načrtujem z Deep Focus — naloge in miren časovnik za osredotočenost v eni preprosti aplikaciji ✅\nBrezplačno preizkusite v Google Play:",
+  "engageShareGoals": "S Deep Focus se približujem svojim ciljem — majhni koraki, mirno spremljani 🎯\nBrezplačno preizkusite v Google Play:",
+  "engageShareSounds": "Z Deep Focus se osredotočam ob pomirjujočih zvokih narave — dež, morski valovi in gozdne ptice 🌿\nBrezplačno preizkusite v Google Play:"
 }

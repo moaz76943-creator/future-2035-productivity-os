@@ -7070,5 +7070,17 @@
         "type": "int"
       }
     }
+  },
+  "engageShareTasks": "Planning my day with Deep Focus — tasks and a calm focus timer in one simple app ✅\nTry it free on Google Play:",
+  "@engageShareTasks": {
+    "description": "Share text from the Tasks screen (no task content is ever included); the store link follows on a new line"
+  },
+  "engageShareGoals": "Working toward my goals with Deep Focus — small steps, tracked calmly 🎯\nTry it free on Google Play:",
+  "@engageShareGoals": {
+    "description": "Share text from the Goals screen (no goal content is ever included); the store link follows on a new line"
+  },
+  "engageShareSounds": "Focusing with calm nature sounds on Deep Focus — rain, ocean waves and forest birds 🌿\nTry it free on Google Play:",
+  "@engageShareSounds": {
+    "description": "Share text from the Sounds screen; the store link follows on a new line"
   }
 }

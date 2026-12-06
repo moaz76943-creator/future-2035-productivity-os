@@ -1468,5 +1468,8 @@
   "backupLast": "Letzte Sicherung: {when}",
   "backupTitle": "Meine Daten sichern",
   "backupDesc": "Eine Kopie von allem. Ein Passwort ist optional.",
-  "backupPasswordOptionalHint": "Optional. Leer lassen für kein Passwort oder mindestens {count} Zeichen verwenden. Ein verlorenes Passwort kann nicht wiederhergestellt werden."
+  "backupPasswordOptionalHint": "Optional. Leer lassen für kein Passwort oder mindestens {count} Zeichen verwenden. Ein verlorenes Passwort kann nicht wiederhergestellt werden.",
+  "engageShareTasks": "Mit Deep Focus plane ich meinen Tag – Aufgaben und ein ruhiger Fokus-Timer in einer einfachen App ✅\nKostenlos bei Google Play:",
+  "engageShareGoals": "Mit Deep Focus arbeite ich auf meine Ziele hin – kleine Schritte, in Ruhe verfolgt 🎯\nKostenlos bei Google Play:",
+  "engageShareSounds": "Mit Deep Focus konzentriere ich mich bei ruhigen Naturklängen – Regen, Meeresrauschen und Waldvögel 🌿\nKostenlos bei Google Play:"
 }

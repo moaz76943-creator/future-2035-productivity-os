@@ -1468,5 +1468,8 @@
   "backupLast": "Pencadangan terakhir: {when}",
   "backupTitle": "Cadangkan data saya",
   "backupDesc": "Salinan semuanya. Kata sandi bersifat opsional.",
-  "backupPasswordOptionalHint": "Opsional. Kosongkan jika tanpa kata sandi, atau gunakan minimal {count} karakter. Kata sandi yang hilang tidak dapat dipulihkan."
+  "backupPasswordOptionalHint": "Opsional. Kosongkan jika tanpa kata sandi, atau gunakan minimal {count} karakter. Kata sandi yang hilang tidak dapat dipulihkan.",
+  "engageShareTasks": "Merencanakan hari dengan Deep Focus — tugas dan timer fokus yang tenang dalam satu aplikasi sederhana ✅\nCoba gratis di Google Play:",
+  "engageShareGoals": "Menuju tujuan dengan Deep Focus — langkah kecil, dipantau dengan tenang 🎯\nCoba gratis di Google Play:",
+  "engageShareSounds": "Fokus dengan suara alam yang menenangkan di Deep Focus — hujan, ombak laut, dan burung hutan 🌿\nCoba gratis di Google Play:"
 }

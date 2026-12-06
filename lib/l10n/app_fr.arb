@@ -1468,5 +1468,8 @@
   "backupLast": "Dernière sauvegarde : {when}",
   "backupTitle": "Sauvegarder mes données",
   "backupDesc": "Une copie de tout. Le mot de passe est facultatif.",
-  "backupPasswordOptionalHint": "Facultatif. Laissez vide pour aucun mot de passe, ou utilisez au moins {count} caractères. Un mot de passe perdu est irrécupérable."
+  "backupPasswordOptionalHint": "Facultatif. Laissez vide pour aucun mot de passe, ou utilisez au moins {count} caractères. Un mot de passe perdu est irrécupérable.",
+  "engageShareTasks": "J’organise ma journée avec Deep Focus : tâches et minuteur de concentration apaisant dans une seule appli simple ✅\nEssayez-la gratuitement sur Google Play :",
+  "engageShareGoals": "J’avance vers mes objectifs avec Deep Focus : de petits pas, suivis sereinement 🎯\nEssayez-la gratuitement sur Google Play :",
+  "engageShareSounds": "Je me concentre avec des sons de la nature apaisants sur Deep Focus : pluie, vagues de l’océan et oiseaux de la forêt 🌿\nEssayez-la gratuitement sur Google Play :"
 }
