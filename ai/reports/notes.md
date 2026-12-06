@@ -6,3 +6,4 @@
 - 12-06 12:16 task lib/features/focus/presentation/focus_screen.dart: no patch; File uses many deep relative imports (../../../core/design_system/...) - consider barrel exports for maintainability
 - 12-06 13:17 task lib/features/spaces/presentation/spaces_screen.dart: critic rejected: Adds unused import 'dart:ui' and non-const ; Grid uses 5 columns on wide screens instead of calm 2-column layout
 - 12-06 14:17 task lib/features/calendar/presentation/month_view.dart: patch did not apply: error: patch failed: lib/features/calen; Weekday row uses a heavy aquaStrip container with bold (w700) text, creating visual weight that contradicts calm design.
+- 12-06 15:16 improve lib/features/flashcards/data/flashcards_repository/deck_stats.dart: no patch; Inconsistent field naming between DeckStats (newCount, due) and DeckInsights (newCards, dueNow) for semantically identical concepts
