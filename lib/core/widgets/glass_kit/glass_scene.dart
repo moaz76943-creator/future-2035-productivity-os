@@ -73,15 +73,25 @@ class SilkBackdrop extends StatelessWidget {
 /// width; the header keeps [gutter] at its sides and is centred within
 /// [maxContentWidth] (gutters included) on wide screens.
 class GlassSceneTop extends StatelessWidget {
-  /// Free sky above the header card, under the status bar.
-  static const double _sky = 40;
-
   const GlassSceneTop({
     super.key,
     required this.child,
     this.gutter = 20,
     this.maxContentWidth = double.infinity,
+    this.sky = 40,
+    this.bannerScale = 0.95,
+    this.blossom = true,
   });
+
+  /// Free sky above the header card, under the status bar.
+  final double sky;
+
+  /// Height of the lake picture as a share of its own ratio at full width (a taller
+  /// value shows more of the scene).
+  final double bannerScale;
+
+  /// The blossom branch over the reading-start corner.
+  final bool blossom;
 
   final Widget child;
   final double gutter;
@@ -94,8 +104,8 @@ class GlassSceneTop extends StatelessWidget {
       builder: (context, box) {
         final w = box.maxWidth;
         // The lake and mountains stay visible above the header: it starts
-        // [_sky] below the status bar instead of covering the scenery.
-        final banner = w / GlassArt.lakeBanner.aspectRatio * 0.95;
+        // [sky] below the status bar instead of covering the scenery.
+        final banner = w / GlassArt.lakeBanner.aspectRatio * bannerScale;
         return Stack(
           children: [
             PositionedDirectional(
@@ -112,30 +122,37 @@ class GlassSceneTop extends StatelessWidget {
                       colors: [Colors.white, Colors.white, Color(0x00FFFFFF)],
                       stops: [0, 0.72, 1],
                     ).createShader(rect),
+                    child: blossom
+                        ? GlassArtImage(
+                            GlassArt.lakeBanner,
+                            width: w,
+                            height: banner + top,
+                            fit: BoxFit.cover,
+                            mirrorInRtl: true,
+                          )
+                        : _bareLake(w, banner + top),
+                  ),
+                ),
+              ),
+            ),
+            if (blossom)
+              PositionedDirectional(
+                top: 0,
+                start: 0,
+                child: IgnorePointer(
+                  child: ExcludeSemantics(
                     child: GlassArtImage(
-                      GlassArt.lakeBanner,
-                      width: w,
-                      height: banner + top,
-                      fit: BoxFit.cover,
+                      GlassArt.blossomCorner,
+                      width: w * 0.36,
                       mirrorInRtl: true,
                     ),
                   ),
                 ),
               ),
-            ),
-            PositionedDirectional(
-              top: 0,
-              start: 0,
-              child: IgnorePointer(
-                child: ExcludeSemantics(
-                  child: GlassArtImage(GlassArt.blossomCorner, width: w * 0.36, mirrorInRtl: true),
-                ),
-              ),
-            ),
             ConstrainedBox(
-              constraints: BoxConstraints(minHeight: banner + top + _sky / 2),
+              constraints: BoxConstraints(minHeight: banner + top + sky.clamp(0, 40) / 2),
               child: Padding(
-                padding: EdgeInsets.fromLTRB(gutter, top + _sky, gutter, 10),
+                padding: EdgeInsets.fromLTRB(gutter, top + sky, gutter, 10),
                 child: Align(
                   alignment: AlignmentDirectional.topCenter,
                   child: ConstrainedBox(
@@ -150,6 +167,33 @@ class GlassSceneTop extends StatelessWidget {
       },
     );
   }
+}
+
+/// The lake picture without its blossom branch: the picture is shown larger and its
+/// branch side (the reading start) falls outside the clip, so only lake, mountains
+/// and sun remain.
+Widget _bareLake(double w, double h) {
+  const visible = 0.6;
+  return ClipRect(
+    child: SizedBox(
+      width: w,
+      height: h,
+      child: OverflowBox(
+        alignment: AlignmentDirectional.centerEnd,
+        minWidth: w / visible,
+        maxWidth: w / visible,
+        minHeight: h,
+        maxHeight: h,
+        child: GlassArtImage(
+          GlassArt.lakeBanner,
+          width: w / visible,
+          height: h,
+          fit: BoxFit.cover,
+          mirrorInRtl: true,
+        ),
+      ),
+    ),
+  );
 }
 
 /// Bottom decoration for a floating action button: the lotus and stones sit

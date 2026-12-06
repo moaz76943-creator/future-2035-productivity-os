@@ -27,6 +27,7 @@ class GlassPageScaffold extends StatefulWidget {
     required this.slivers,
     this.footer,
     this.silk = false,
+    this.showcase = false,
   });
 
   static const double gutter = 16;
@@ -46,6 +47,10 @@ class GlassPageScaffold extends StatefulWidget {
 
   /// Blue silk backdrop (Cards) instead of the light landscape.
   final bool silk;
+
+  /// A taller lake picture without the blossom corner, and the header card set lower
+  /// (the Cards screen): the header is the page's main box.
+  final bool showcase;
 
   @override
   State<GlassPageScaffold> createState() => _GlassPageScaffoldState();
@@ -70,6 +75,9 @@ class _GlassPageScaffoldState extends State<GlassPageScaffold> {
           child: GlassSceneTop(
             gutter: GlassPageScaffold.gutter,
             maxContentWidth: GlassPageScaffold.maxContentWidth,
+            sky: widget.showcase ? 140 : 40,
+            bannerScale: widget.showcase ? 1.7 : 0.95,
+            blossom: !widget.showcase,
             child: widget.header,
           ),
         ),

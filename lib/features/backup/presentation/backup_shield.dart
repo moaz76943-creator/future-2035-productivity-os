@@ -7,13 +7,14 @@ import '../../../core/design_system/tokens.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../core/widgets/glass_kit/glass_kit.dart';
 import '../application/backup_status.dart';
+import 'backup_center.dart';
 import 'backup_flows.dart';
 
 const _amber = Color(0xFFE8A13A);
 
 /// A round glass shield for the corner of a screen: green with a check while a
 /// recent backup file exists, amber with a dot when none was saved lately. One
-/// tap starts the encrypted backup (password, then the save screen).
+/// tap opens the backup center (status, back up now, restore, automatic copies).
 class BackupShieldButton extends ConsumerWidget {
   const BackupShieldButton({super.key});
 
@@ -25,7 +26,7 @@ class BackupShieldButton extends ConsumerWidget {
     return GlassCircleButton(
       key: const Key('backupShield'),
       semanticLabel: l10n.settingsBackup,
-      onPressed: () => createBackupFlow(context, ref),
+      onPressed: () => showBackupCenter(context),
       icon: Stack(
         clipBehavior: Clip.none,
         alignment: Alignment.center,
