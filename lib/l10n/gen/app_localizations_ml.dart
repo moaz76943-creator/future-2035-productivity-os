@@ -1744,10 +1744,10 @@ class AppLocalizationsMl extends AppLocalizations {
       'നിങ്ങളുടെ ഡാറ്റ ഈ ഉപകരണത്തിൽ മാത്രം സംഭരിച്ച് എൻക്രിപ്റ്റ് ചെയ്തിരിക്കുന്നു. അക്കൗണ്ടോ അനലിറ്റിക്‌സോ ട്രാക്കിംഗോ ഇല്ല.';
 
   @override
-  String get settingsBackup => 'എൻക്രിപ്റ്റ് ചെയ്ത ബാക്കപ്പ് സൃഷ്‌ടിക്കുക';
+  String get backupTitle => 'എന്റെ ഡാറ്റ ബാക്കപ്പ് ചെയ്യുക';
 
   @override
-  String get settingsBackupDesc => 'നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന പാസ്‌വേഡ് കൊണ്ട് സംരക്ഷിച്ചിരിക്കുന്നു';
+  String get backupDesc => 'എല്ലാത്തിന്റെയും ഒരു പകർപ്പ്. പാസ്‌വേഡ് ഓപ്ഷണലാണ്.';
 
   @override
   String get settingsRestore => 'ബാക്കപ്പിൽ നിന്ന് പുനഃസ്ഥാപിക്കുക';
@@ -1782,8 +1782,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get backupPasswordConfirm => 'പാസ്‌വേഡ് സ്ഥിരീകരിക്കുക';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'കുറഞ്ഞത് $count പ്രതീകങ്ങൾ. നഷ്‌ടപ്പെട്ടാൽ വീണ്ടെടുക്കാനാവില്ല.';
+  String backupPasswordOptionalHint(int count) {
+    return 'ഓപ്ഷണൽ. പാസ്‌വേഡ് വേണ്ടെങ്കിൽ ശൂന്യമായി വിടുക, അല്ലെങ്കിൽ കുറഞ്ഞത് $count അക്ഷരങ്ങൾ ഉപയോഗിക്കുക. നഷ്ടപ്പെട്ട പാസ്‌വേഡ് വീണ്ടെടുക്കാനാവില്ല.';
   }
 
   @override

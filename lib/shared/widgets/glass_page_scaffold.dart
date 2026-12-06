@@ -124,7 +124,7 @@ class _GlassPageScaffoldState extends State<GlassPageScaffold> {
 
 /// Space under the last element: the bottom bar and the system bar.
 double _endSpace(BuildContext context) {
-  final shell = ShellScope.of(context) ? ShellScope.navHeight : 0.0;
+  final shell = ShellScope.navHeightOf(context);
   return MediaQuery.viewPaddingOf(context).bottom + shell + Space.md;
 }
 

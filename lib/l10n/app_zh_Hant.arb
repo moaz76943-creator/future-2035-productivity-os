@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "通知已在系統設定中封鎖。",
   "settingsPrivacy": "隱私與資料",
   "settingsPrivacyStatement": "你的資料只存在這台裝置上，並已加密。沒有帳號、沒有分析、沒有追蹤。",
-  "settingsBackup": "建立加密備份",
-  "settingsBackupDesc": "以你選擇的密碼保護",
   "settingsRestore": "從備份還原",
   "settingsRestoreDesc": "取代這台裝置上的所有資料",
   "settingsErase": "清除所有資料",
@@ -505,7 +503,6 @@
   "settingsErased": "已清除所有資料",
   "backupPassword": "備份密碼",
   "backupPasswordConfirm": "確認密碼",
-  "backupPasswordHint": "至少 {count} 個字元。遺失後無法復原。",
   "backupPasswordMismatch": "密碼不一致",
   "backupPasswordShort": "密碼太短",
   "backupCreating": "正在加密備份…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "整理你的卡片，聰明地學習",
   "tasksAddNewButton": "新增任務",
   "focusReset": "重設",
-  "backupLast": "上次備份：{when}"
+  "backupLast": "上次備份：{when}",
+  "backupTitle": "備份我的資料",
+  "backupDesc": "儲存所有內容的副本，密碼為選填。",
+  "backupPasswordOptionalHint": "選填。留空則不設密碼，或至少輸入 {count} 個字元。密碼遺失後無法找回。",
+  "engageShareTasks": "我用 Deep Focus 規劃一天——任務和平靜的專注計時器，盡在一個簡潔的應用程式 ✅\n在 Google Play 免費試用：",
+  "engageShareGoals": "我用 Deep Focus 朝目標前進——小步前行，平靜記錄 🎯\n在 Google Play 免費試用：",
+  "engageShareSounds": "我在 Deep Focus 中伴著寧靜的自然之聲專注——雨聲、海浪和林間鳥鳴 🌿\n在 Google Play 免費試用："
 }

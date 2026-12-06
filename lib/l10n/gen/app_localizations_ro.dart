@@ -1785,10 +1785,10 @@ class AppLocalizationsRo extends AppLocalizations {
       'Datele tale sunt stocate doar pe acest dispozitiv și sunt criptate. Fără cont, fără statistici de utilizare și fără urmărire.';
 
   @override
-  String get settingsBackup => 'Creează o copie de rezervă criptată';
+  String get backupTitle => 'Fă o copie de rezervă a datelor mele';
 
   @override
-  String get settingsBackupDesc => 'Protejată cu o parolă aleasă de tine';
+  String get backupDesc => 'O copie a tuturor datelor. Parola este opțională.';
 
   @override
   String get settingsRestore => 'Restabilește din copia de rezervă';
@@ -1823,8 +1823,8 @@ class AppLocalizationsRo extends AppLocalizations {
   String get backupPasswordConfirm => 'Confirmă parola';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Cel puțin $count caractere. Nu poate fi recuperată dacă o pierzi.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Opțional. Lasă gol pentru fără parolă sau folosește cel puțin $count caractere. O parolă pierdută nu poate fi recuperată.';
   }
 
   @override

@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Le notifiche sono bloccate nelle impostazioni di sistema.",
   "settingsPrivacy": "Privacy e dati",
   "settingsPrivacyStatement": "I tuoi dati sono salvati solo su questo dispositivo e cifrati. Nessun account, nessuna analisi, nessun tracciamento.",
-  "settingsBackup": "Crea backup cifrato",
-  "settingsBackupDesc": "Protetto da una password a tua scelta",
   "settingsRestore": "Ripristina da backup",
   "settingsRestoreDesc": "Sostituisce tutti i dati su questo dispositivo",
   "settingsErase": "Cancella tutti i dati",
@@ -505,7 +503,6 @@
   "settingsErased": "Tutti i dati cancellati",
   "backupPassword": "Password del backup",
   "backupPasswordConfirm": "Conferma password",
-  "backupPasswordHint": "Almeno {count} caratteri. Se la perdi, non può essere recuperata.",
   "backupPasswordMismatch": "Le password non coincidono",
   "backupPasswordShort": "La password è troppo corta",
   "backupCreating": "Cifratura del backup…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "Organizza le tue carte e impara in modo intelligente",
   "tasksAddNewButton": "Aggiungi nuova attività",
   "focusReset": "Reimposta",
-  "backupLast": "Ultimo backup: {when}"
+  "backupLast": "Ultimo backup: {when}",
+  "backupTitle": "Esegui il backup dei miei dati",
+  "backupDesc": "Una copia di tutto. La password è facoltativa.",
+  "backupPasswordOptionalHint": "Facoltativa. Lascia vuoto per nessuna password, oppure usa almeno {count} caratteri. Una password persa non si può recuperare.",
+  "engageShareTasks": "Organizzo la giornata con Deep Focus: attività e un timer di concentrazione rilassante in un’unica app semplice ✅\nProvala gratis su Google Play:",
+  "engageShareGoals": "Mi avvicino ai miei obiettivi con Deep Focus: piccoli passi, seguiti con calma 🎯\nProvala gratis su Google Play:",
+  "engageShareSounds": "Mi concentro con suoni rilassanti della natura su Deep Focus: pioggia, onde del mare e uccelli del bosco 🌿\nProvala gratis su Google Play:"
 }

@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "সিস্টেম সেটিংসে নোটিফিকেশন বন্ধ করা আছে।",
   "settingsPrivacy": "গোপনীয়তা ও ডেটা",
   "settingsPrivacyStatement": "আপনার ডেটা শুধু এই ডিভাইসে এনক্রিপ্ট করে রাখা হয়। কোনো অ্যাকাউন্ট, বিশ্লেষণ বা ট্র্যাকিং নেই।",
-  "settingsBackup": "এনক্রিপ্টেড ব্যাকআপ তৈরি করুন",
-  "settingsBackupDesc": "আপনার বেছে নেওয়া পাসওয়ার্ডে সুরক্ষিত",
   "settingsRestore": "ব্যাকআপ থেকে ফিরিয়ে আনুন",
   "settingsRestoreDesc": "এই ডিভাইসের সব ডেটা প্রতিস্থাপন করে",
   "settingsErase": "সব ডেটা মুছুন",
@@ -505,7 +503,6 @@
   "settingsErased": "সব ডেটা মোছা হয়েছে",
   "backupPassword": "ব্যাকআপ পাসওয়ার্ড",
   "backupPasswordConfirm": "পাসওয়ার্ড নিশ্চিত করুন",
-  "backupPasswordHint": "অন্তত {count}টি অক্ষর। হারালে আর ফেরত পাওয়া যাবে না।",
   "backupPasswordMismatch": "পাসওয়ার্ড মিলছে না",
   "backupPasswordShort": "পাসওয়ার্ড খুব ছোট",
   "backupCreating": "ব্যাকআপ এনক্রিপ্ট হচ্ছে…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "আপনার কার্ড গুছিয়ে নিন এবং স্মার্টভাবে শিখুন",
   "tasksAddNewButton": "নতুন কাজ যোগ করুন",
   "focusReset": "রিসেট",
-  "backupLast": "সর্বশেষ ব্যাকআপ: {when}"
+  "backupLast": "সর্বশেষ ব্যাকআপ: {when}",
+  "backupTitle": "আমার ডেটার ব্যাকআপ নিন",
+  "backupDesc": "সবকিছুর একটি কপি। পাসওয়ার্ড ঐচ্ছিক।",
+  "backupPasswordOptionalHint": "ঐচ্ছিক। পাসওয়ার্ড ছাড়া রাখতে ফাঁকা রাখুন, অথবা কমপক্ষে {count}টি অক্ষর দিন। হারানো পাসওয়ার্ড ফেরত পাওয়া যায় না।",
+  "engageShareTasks": "Deep Focus দিয়ে আমার দিন সাজাচ্ছি — টাস্ক ও শান্ত ফোকাস টাইমার একটি সহজ অ্যাপে ✅\nGoogle Play-তে বিনামূল্যে চেষ্টা করুন:",
+  "engageShareGoals": "Deep Focus দিয়ে লক্ষ্যের দিকে এগোচ্ছি — ছোট ছোট ধাপ, শান্তভাবে ট্র্যাক করা 🎯\nGoogle Play-তে বিনামূল্যে চেষ্টা করুন:",
+  "engageShareSounds": "Deep Focus-এ প্রকৃতির শান্ত শব্দে মনোযোগ দিচ্ছি — বৃষ্টি, সমুদ্রের ঢেউ ও বনের পাখি 🌿\nGoogle Play-তে বিনামূল্যে চেষ্টা করুন:"
 }

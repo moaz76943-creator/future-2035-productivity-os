@@ -21,7 +21,9 @@ import '../../../core/widgets/glass_kit/glass_title_header.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../core/time/clock.dart';
 import '../../../shared/widgets/async_value_view.dart';
+import '../../../shared/share_text.dart';
 import '../../../shared/widgets/dialogs.dart';
+import '../../engagement/presentation/engagement_share.dart';
 import '../../projects/application/projects_providers.dart';
 import '../application/tasks_providers.dart';
 import '../data/tasks_repository.dart';
@@ -143,7 +145,7 @@ class TasksScreen extends ConsumerWidget {
 /// the app's bottom bar and the system bar.
 double _endSpace(BuildContext context, {required bool fab}) {
   final system = MediaQuery.viewPaddingOf(context).bottom;
-  final shell = ShellScope.of(context) ? ShellScope.navHeight + Space.md : 0.0;
+  final shell = ShellScope.of(context) ? ShellScope.navHeightOf(context) + Space.md : 0.0;
   final button = fab ? 56.0 + 16 + Space.md : Space.lg;
   return math.max(120.0, shell + button) + system;
 }

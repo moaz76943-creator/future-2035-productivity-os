@@ -1773,10 +1773,10 @@ class AppLocalizationsGu extends AppLocalizations {
       'તમારો ડેટા માત્ર આ ઉપકરણ પર સંગ્રહિત થાય છે અને એન્ક્રિપ્ટેડ છે. કોઈ એકાઉન્ટ, એનાલિટિક્સ કે ટ્રૅકિંગ નથી.';
 
   @override
-  String get settingsBackup => 'એન્ક્રિપ્ટેડ બૅકઅપ બનાવો';
+  String get backupTitle => 'મારા ડેટાનો બેકઅપ લો';
 
   @override
-  String get settingsBackupDesc => 'તમે પસંદ કરેલા પાસવર્ડથી સુરક્ષિત';
+  String get backupDesc => 'બધાની એક નકલ. પાસવર્ડ વૈકલ્પિક છે.';
 
   @override
   String get settingsRestore => 'બૅકઅપમાંથી પુનઃસ્થાપિત કરો';
@@ -1811,8 +1811,8 @@ class AppLocalizationsGu extends AppLocalizations {
   String get backupPasswordConfirm => 'પાસવર્ડની પુષ્ટિ કરો';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'ઓછામાં ઓછા $count અક્ષરો. ખોવાઈ જાય તો પાછો મેળવી શકાતો નથી.';
+  String backupPasswordOptionalHint(int count) {
+    return 'વૈકલ્પિક. પાસવર્ડ વિના રાખવા ખાલી છોડો, અથવા ઓછામાં ઓછા $count અક્ષરો વાપરો. ગુમ થયેલો પાસવર્ડ પાછો મેળવી શકાતો નથી.';
   }
 
   @override

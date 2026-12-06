@@ -85,7 +85,7 @@ class _FocusSection extends ConsumerWidget {
     final ratio = target <= 0 ? 0.0 : (seconds / (target * 60)).clamp(0.0, 1.0);
     final fmt = context.fmt;
     return Padding(
-      padding: const EdgeInsets.fromLTRB(Space.md, Space.lg, Space.md, 0),
+      padding: const EdgeInsets.fromLTRB(Space.md, Space.sm, Space.md, 0),
       child: GlassTintCard(
         tone: GlassTintCard.teal,
         title: l10n.dashFocusToday,
@@ -148,7 +148,7 @@ class _TodaySection extends ConsumerWidget {
         children: [
           for (final t in tasks.take(5))
             Padding(
-              padding: const EdgeInsets.only(bottom: Space.xxs),
+              padding: const EdgeInsets.only(bottom: Space.xs),
               child: TaskTile(task: t),
             ),
         ],

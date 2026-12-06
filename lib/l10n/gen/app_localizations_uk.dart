@@ -1807,10 +1807,10 @@ class AppLocalizationsUk extends AppLocalizations {
       'Ваші дані зберігаються лише на цьому пристрої і зашифровані. Без облікового запису, аналітики й відстеження.';
 
   @override
-  String get settingsBackup => 'Створити зашифровану резервну копію';
+  String get backupTitle => 'Створити резервну копію даних';
 
   @override
-  String get settingsBackupDesc => 'Захищена паролем, який ви оберете';
+  String get backupDesc => 'Копія всіх даних. Пароль необов’язковий.';
 
   @override
   String get settingsRestore => 'Відновити з резервної копії';
@@ -1845,8 +1845,8 @@ class AppLocalizationsUk extends AppLocalizations {
   String get backupPasswordConfirm => 'Підтвердьте пароль';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Щонайменше $count символів. Якщо ви його втратите, відновити не вдасться.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Необов’язково. Залиште порожнім, щоб не використовувати пароль, або введіть щонайменше $count символів. Втрачений пароль відновити неможливо.';
   }
 
   @override

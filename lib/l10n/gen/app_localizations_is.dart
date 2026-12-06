@@ -1757,10 +1757,10 @@ class AppLocalizationsIs extends AppLocalizations {
       'Gögnin þín eru aðeins geymd á þessu tæki og eru dulkóðuð. Enginn reikningur, engin greining og engin rakning.';
 
   @override
-  String get settingsBackup => 'Búa til dulkóðað afrit';
+  String get backupTitle => 'Taka öryggisafrit af gögnunum mínum';
 
   @override
-  String get settingsBackupDesc => 'Varið með lykilorði sem þú velur';
+  String get backupDesc => 'Afrit af öllu. Lykilorð er valfrjálst.';
 
   @override
   String get settingsRestore => 'Endurheimta úr afriti';
@@ -1795,8 +1795,8 @@ class AppLocalizationsIs extends AppLocalizations {
   String get backupPasswordConfirm => 'Staðfesta lykilorð';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Minnst $count stafir. Það er ekki hægt að endurheimta ef það glatast.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Valfrjálst. Skildu eftir autt fyrir ekkert lykilorð eða notaðu að minnsta kosti $count stafi. Týnt lykilorð er ekki hægt að endurheimta.';
   }
 
   @override

@@ -1715,10 +1715,10 @@ class AppLocalizationsId extends AppLocalizations {
       'Data Anda hanya disimpan di perangkat ini dan dienkripsi. Tanpa akun, tanpa analitik, tanpa pelacakan.';
 
   @override
-  String get settingsBackup => 'Buat cadangan terenkripsi';
+  String get backupTitle => 'Cadangkan data saya';
 
   @override
-  String get settingsBackupDesc => 'Dilindungi kata sandi pilihan Anda';
+  String get backupDesc => 'Salinan semuanya. Kata sandi bersifat opsional.';
 
   @override
   String get settingsRestore => 'Pulihkan dari cadangan';
@@ -1753,8 +1753,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get backupPasswordConfirm => 'Konfirmasi kata sandi';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Minimal $count karakter. Tidak bisa dipulihkan jika hilang.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Opsional. Kosongkan jika tanpa kata sandi, atau gunakan minimal $count karakter. Kata sandi yang hilang tidak dapat dipulihkan.';
   }
 
   @override

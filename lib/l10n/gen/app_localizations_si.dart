@@ -1773,10 +1773,10 @@ class AppLocalizationsSi extends AppLocalizations {
       'ඔබගේ දත්ත මෙම උපාංගයේ පමණක් සංකේතනය කර ගබඩා වේ. ගිණුමක්, විශ්ලේෂණ හෝ ලුහුබැඳීම් නැත.';
 
   @override
-  String get settingsBackup => 'සංකේතිත උපස්ථයක් සාදන්න';
+  String get backupTitle => 'මගේ දත්ත උපස්ථ කරන්න';
 
   @override
-  String get settingsBackupDesc => 'ඔබ තෝරන මුරපදයකින් ආරක්ෂිතයි';
+  String get backupDesc => 'සියල්ලේ පිටපතක්. මුරපදය අත්‍යවශ්‍ය නොවේ.';
 
   @override
   String get settingsRestore => 'උපස්ථයෙන් ප්‍රතිසාධනය කරන්න';
@@ -1811,8 +1811,8 @@ class AppLocalizationsSi extends AppLocalizations {
   String get backupPasswordConfirm => 'මුරපදය තහවුරු කරන්න';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'අවම වශයෙන් අක්ෂර $countක්. නැති වුවහොත් නැවත ලබා ගත නොහැක.';
+  String backupPasswordOptionalHint(int count) {
+    return 'අත්‍යවශ්‍ය නොවේ. මුරපදයක් නොවේ නම් හිස්ව තබන්න, නැතහොත් අවම වශයෙන් අක්ෂර $countක් භාවිතා කරන්න. නැතිවූ මුරපදයක් ප්‍රතිසාධනය කළ නොහැක.';
   }
 
   @override

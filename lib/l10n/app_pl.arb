@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Powiadomienia są zablokowane w ustawieniach systemu.",
   "settingsPrivacy": "Prywatność i dane",
   "settingsPrivacyStatement": "Twoje dane są przechowywane tylko na tym urządzeniu i szyfrowane. Bez konta, bez analityki, bez śledzenia.",
-  "settingsBackup": "Utwórz zaszyfrowaną kopię",
-  "settingsBackupDesc": "Chroniona hasłem, które wybierzesz",
   "settingsRestore": "Przywróć z kopii",
   "settingsRestoreDesc": "Zastępuje wszystkie dane na tym urządzeniu",
   "settingsErase": "Usuń wszystkie dane",
@@ -505,7 +503,6 @@
   "settingsErased": "Wszystkie dane usunięte",
   "backupPassword": "Hasło kopii",
   "backupPasswordConfirm": "Potwierdź hasło",
-  "backupPasswordHint": "Co najmniej {count} znaków. Po utracie nie da się go odzyskać.",
   "backupPasswordMismatch": "Hasła nie są zgodne",
   "backupPasswordShort": "Hasło jest za krótkie",
   "backupCreating": "Szyfrowanie kopii…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "Uporządkuj swoje karty i ucz się mądrze",
   "tasksAddNewButton": "Dodaj nowe zadanie",
   "focusReset": "Zresetuj",
-  "backupLast": "Ostatnia kopia zapasowa: {when}"
+  "backupLast": "Ostatnia kopia zapasowa: {when}",
+  "backupTitle": "Utwórz kopię zapasową moich danych",
+  "backupDesc": "Kopia wszystkiego. Hasło jest opcjonalne.",
+  "backupPasswordOptionalHint": "Opcjonalne. Zostaw puste, by nie używać hasła, albo wpisz co najmniej {count} znaków. Utraconego hasła nie można odzyskać.",
+  "engageShareTasks": "Planuję dzień z Deep Focus — zadania i spokojny timer skupienia w jednej prostej aplikacji ✅\nWypróbuj za darmo w Google Play:",
+  "engageShareGoals": "Zmierzam do swoich celów z Deep Focus — małe kroki, spokojnie śledzone 🎯\nWypróbuj za darmo w Google Play:",
+  "engageShareSounds": "Skupiam się przy spokojnych dźwiękach natury w Deep Focus — deszcz, fale morskie i leśne ptaki 🌿\nWypróbuj za darmo w Google Play:"
 }

@@ -176,6 +176,8 @@ class _SortMenu extends ConsumerWidget {
         if (v is TaskSort) {
           final ctrl = ref.read(taskFilterProvider.notifier);
           ctrl.set(ref.read(taskFilterProvider).copyWith(sort: v));
+        } else if (v == 'share') {
+          unawaited(shareText(context, tasksShareText(l10n)));
         } else {
           onTransfer();
         }
@@ -184,6 +186,17 @@ class _SortMenu extends ConsumerWidget {
         for (final s in TaskSort.values)
           CheckedPopupMenuItem<Object>(value: s, checked: s == current, child: Text(label(s))),
         const PopupMenuDivider(),
+        PopupMenuItem<Object>(
+          key: const Key('tasksShare'),
+          value: 'share',
+          child: Row(
+            children: [
+              const Icon(Icons.ios_share_rounded, size: 20),
+              const SizedBox(width: Space.sm),
+              Flexible(child: Text(l10n.actionShare)),
+            ],
+          ),
+        ),
         PopupMenuItem<Object>(
           key: const Key('tasksTransfer'),
           value: 'transfer',

@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show ValueListenable;
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -13,9 +14,25 @@ import '../../core/ads/bottom_banner_ad_widget.dart';
 
 /// Root frame with the five primary destinations. The navigation bar is the
 /// one persistent glass surface in the app.
-class AppShell extends StatelessWidget {
+class AppShell extends StatefulWidget {
   const AppShell({super.key, required this.shell});
   final StatefulNavigationShell shell;
+
+  @override
+  State<AppShell> createState() => _AppShellState();
+}
+
+class _AppShellState extends State<AppShell> {
+  /// True while an ad is on screen under the bar; pages size their bottom space by it.
+  final _adShown = ValueNotifier<bool>(false);
+
+  StatefulNavigationShell get shell => widget.shell;
+
+  @override
+  void dispose() {
+    _adShown.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -31,7 +48,7 @@ class AppShell extends StatelessWidget {
       child: Scaffold(
         backgroundColor: Colors.transparent,
         extendBody: true,
-        body: ShellScope(child: shell),
+        body: ShellScope(notifier: _adShown, child: shell),
         bottomNavigationBar: DecoratedBox(
           // Fade the content out behind the floating bar so it never shows through.
           decoration: BoxDecoration(
@@ -95,7 +112,10 @@ class AppShell extends StatelessWidget {
                     ),
                   ),
                 ),
-                const BannerSlot(child: BottomBannerAdWidget(useProductionUnit: true)),
+                BannerSlot(
+                  onShownChanged: (shown) => _adShown.value = shown,
+                  child: const BottomBannerAdWidget(useProductionUnit: true),
+                ),
               ],
             ),
           ),
@@ -106,20 +126,24 @@ class AppShell extends StatelessWidget {
 }
 
 /// Marks pages hosted inside the shell, whose body runs under the floating
-/// navigation bar. Floating buttons there must sit above the bar.
-class ShellScope extends InheritedWidget {
-  const ShellScope({super.key, required super.child});
+/// navigation bar. Floating buttons there must sit above the bar. Pages that
+/// read [navHeightOf] rebuild when an ad appears or goes away.
+class ShellScope extends InheritedNotifier<ValueListenable<bool>> {
+  const ShellScope({super.key, super.notifier, required super.child});
 
-  /// Height of the floating navigation bar including its outer margin and the fixed
-  /// banner slot under it: the most space the bottom of the shell can ever take, so
-  /// pages reserve exactly this much at their end.
-  static const navHeight = 68.0 + Space.xs + Space.sm + BannerSlot.height;
+  /// The floating bar with its outer margin, without any banner.
+  static const barHeight = 68.0 + Space.xs + Space.sm;
 
   static bool of(BuildContext context) =>
       context.getInheritedWidgetOfExactType<ShellScope>() != null;
 
-  @override
-  bool updateShouldNotify(ShellScope oldWidget) => false;
+  /// What the bottom of the shell takes right now: the bar, plus the banner slot only
+  /// while an ad is shown. Zero outside the shell, so pages reserve exactly this much.
+  static double navHeightOf(BuildContext context) {
+    final scope = context.dependOnInheritedWidgetOfExactType<ShellScope>();
+    if (scope == null) return 0;
+    return barHeight + ((scope.notifier?.value ?? false) ? BannerSlot.height : 0);
+  }
 }
 
 /// Wraps a floating action button so it never hides behind the shell's
@@ -131,7 +155,7 @@ class NavClearFab extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     if (!ShellScope.of(context)) return child;
-    final bottom = ShellScope.navHeight + MediaQuery.viewPaddingOf(context).bottom;
+    final bottom = ShellScope.navHeightOf(context) + MediaQuery.viewPaddingOf(context).bottom;
     return Padding(
       padding: EdgeInsets.only(bottom: bottom + Space.md),
       child: child,

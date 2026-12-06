@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Oznámení jsou zablokovaná v nastavení systému.",
   "settingsPrivacy": "Soukromí a data",
   "settingsPrivacyStatement": "Vaše data jsou uložena jen v tomto zařízení a jsou šifrovaná. Žádný účet, žádná analytika ani sledování.",
-  "settingsBackup": "Vytvořit šifrovanou zálohu",
-  "settingsBackupDesc": "Chráněno heslem, které si zvolíte",
   "settingsRestore": "Obnovit ze zálohy",
   "settingsRestoreDesc": "Nahradí všechna data v tomto zařízení",
   "settingsErase": "Smazat všechna data",
@@ -505,7 +503,6 @@
   "settingsErased": "Všechna data smazána",
   "backupPassword": "Heslo zálohy",
   "backupPasswordConfirm": "Potvrďte heslo",
-  "backupPasswordHint": "Alespoň {count} znaků. Pokud ho ztratíte, nelze ho obnovit.",
   "backupPasswordMismatch": "Hesla se neshodují",
   "backupPasswordShort": "Heslo je příliš krátké",
   "backupCreating": "Šifrování zálohy…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "Uspořádej si karty a uč se chytře",
   "tasksAddNewButton": "Přidat nový úkol",
   "focusReset": "Obnovit",
-  "backupLast": "Poslední záloha: {when}"
+  "backupLast": "Poslední záloha: {when}",
+  "backupTitle": "Zálohovat moje data",
+  "backupDesc": "Kopie všeho. Heslo je volitelné.",
+  "backupPasswordOptionalHint": "Volitelné. Nechte prázdné pro zálohu bez hesla, nebo zadejte alespoň {count} znaků. Ztracené heslo nelze obnovit.",
+  "engageShareTasks": "Plánuji si den s Deep Focus — úkoly a klidný časovač soustředění v jedné jednoduché aplikaci ✅\nVyzkoušejte zdarma na Google Play:",
+  "engageShareGoals": "Směřuji ke svým cílům s Deep Focus — malé kroky, klidně sledované 🎯\nVyzkoušejte zdarma na Google Play:",
+  "engageShareSounds": "Soustředím se na klidné zvuky přírody v Deep Focus — déšť, mořské vlny a lesní ptáci 🌿\nVyzkoušejte zdarma na Google Play:"
 }

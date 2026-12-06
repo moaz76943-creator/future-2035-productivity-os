@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Meldingen zijn geblokkeerd in de systeeminstellingen.",
   "settingsPrivacy": "Privacy en gegevens",
   "settingsPrivacyStatement": "Je gegevens staan alleen op dit toestel en zijn versleuteld. Er is geen account, geen analyse en geen tracking.",
-  "settingsBackup": "Versleutelde back-up maken",
-  "settingsBackupDesc": "Beveiligd met een wachtwoord dat je zelf kiest",
   "settingsRestore": "Herstellen uit back-up",
   "settingsRestoreDesc": "Vervangt alle gegevens op dit toestel",
   "settingsErase": "Alle gegevens wissen",
@@ -505,7 +503,6 @@
   "settingsErased": "Alle gegevens gewist",
   "backupPassword": "Wachtwoord van de back-up",
   "backupPasswordConfirm": "Wachtwoord bevestigen",
-  "backupPasswordHint": "Minstens {count} tekens. Het kan niet worden hersteld als je het kwijtraakt.",
   "backupPasswordMismatch": "De wachtwoorden komen niet overeen",
   "backupPasswordShort": "Het wachtwoord is te kort",
   "backupCreating": "Back-up versleutelen…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "Orden je kaarten en leer slim",
   "tasksAddNewButton": "Nieuwe taak toevoegen",
   "focusReset": "Resetten",
-  "backupLast": "Laatste back-up: {when}"
+  "backupLast": "Laatste back-up: {when}",
+  "backupTitle": "Mijn gegevens back-uppen",
+  "backupDesc": "Een kopie van alles. Een wachtwoord is optioneel.",
+  "backupPasswordOptionalHint": "Optioneel. Laat leeg voor geen wachtwoord, of gebruik minstens {count} tekens. Een kwijtgeraakt wachtwoord is niet te herstellen.",
+  "engageShareTasks": "Mijn dag plannen met Deep Focus — taken en een rustige focustimer in één eenvoudige app ✅\nProbeer het gratis op Google Play:",
+  "engageShareGoals": "Met Deep Focus werk ik aan mijn doelen — kleine stappen, rustig bijgehouden 🎯\nProbeer het gratis op Google Play:",
+  "engageShareSounds": "Focussen met rustige natuurgeluiden in Deep Focus — regen, zeegolven en bosvogels 🌿\nProbeer het gratis op Google Play:"
 }

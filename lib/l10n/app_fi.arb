@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Ilmoitukset on estetty järjestelmän asetuksissa.",
   "settingsPrivacy": "Yksityisyys ja tiedot",
   "settingsPrivacyStatement": "Tietosi tallennetaan vain tälle laitteelle salattuina. Ei tiliä, ei analytiikkaa eikä seurantaa.",
-  "settingsBackup": "Luo salattu varmuuskopio",
-  "settingsBackupDesc": "Suojattu itse valitsemallasi salasanalla",
   "settingsRestore": "Palauta varmuuskopiosta",
   "settingsRestoreDesc": "Korvaa kaikki tämän laitteen tiedot",
   "settingsErase": "Poista kaikki tiedot",
@@ -505,7 +503,6 @@
   "settingsErased": "Kaikki tiedot poistettu",
   "backupPassword": "Varmuuskopion salasana",
   "backupPasswordConfirm": "Vahvista salasana",
-  "backupPasswordHint": "Vähintään {count} merkkiä. Sitä ei voi palauttaa, jos se unohtuu.",
   "backupPasswordMismatch": "Salasanat eivät täsmää",
   "backupPasswordShort": "Salasana on liian lyhyt",
   "backupCreating": "Salataan varmuuskopiota…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "Järjestä korttisi ja opi viisaasti",
   "tasksAddNewButton": "Lisää uusi tehtävä",
   "focusReset": "Nollaa",
-  "backupLast": "Viimeisin varmuuskopio: {when}"
+  "backupLast": "Viimeisin varmuuskopio: {when}",
+  "backupTitle": "Varmuuskopioi tietoni",
+  "backupDesc": "Kopio kaikesta. Salasana on valinnainen.",
+  "backupPasswordOptionalHint": "Valinnainen. Jätä tyhjäksi, jos et halua salasanaa, tai käytä vähintään {count} merkkiä. Kadonnutta salasanaa ei voi palauttaa.",
+  "engageShareTasks": "Suunnittelen päiväni Deep Focusilla — tehtävät ja rauhallinen keskittymisajastin yhdessä yksinkertaisessa sovelluksessa ✅\nKokeile ilmaiseksi Google Playssa:",
+  "engageShareGoals": "Etenen kohti tavoitteitani Deep Focusilla — pieniä askelia, rauhassa seurattuna 🎯\nKokeile ilmaiseksi Google Playssa:",
+  "engageShareSounds": "Keskityn Deep Focusissa rauhallisten luonnonäänten kanssa — sade, meren aallot ja metsän linnut 🌿\nKokeile ilmaiseksi Google Playssa:"
 }

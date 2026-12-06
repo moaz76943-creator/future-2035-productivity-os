@@ -1688,10 +1688,10 @@ class AppLocalizationsVi extends AppLocalizations {
       'Dữ liệu của bạn chỉ được lưu trên thiết bị này và được mã hóa. Không tài khoản, không phân tích, không theo dõi.';
 
   @override
-  String get settingsBackup => 'Tạo bản sao lưu mã hóa';
+  String get backupTitle => 'Sao lưu dữ liệu của tôi';
 
   @override
-  String get settingsBackupDesc => 'Được bảo vệ bằng mật khẩu do bạn chọn';
+  String get backupDesc => 'Một bản sao của mọi thứ. Mật khẩu là tùy chọn.';
 
   @override
   String get settingsRestore => 'Khôi phục từ bản sao lưu';
@@ -1726,8 +1726,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get backupPasswordConfirm => 'Xác nhận mật khẩu';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Ít nhất $count ký tự. Không thể khôi phục nếu bị mất.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Tùy chọn. Để trống nếu không dùng mật khẩu, hoặc dùng ít nhất $count ký tự. Mật khẩu bị mất không thể khôi phục.';
   }
 
   @override

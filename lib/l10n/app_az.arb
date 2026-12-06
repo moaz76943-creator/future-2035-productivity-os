@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Bildirişlər sistem ayarlarında bloklanıb.",
   "settingsPrivacy": "Məxfilik və məlumatlar",
   "settingsPrivacyStatement": "Məlumatlarınız yalnız bu cihazda saxlanılır və şifrələnir. Hesab, analitika və izləmə yoxdur.",
-  "settingsBackup": "Şifrələnmiş ehtiyat nüsxə yarat",
-  "settingsBackupDesc": "Seçdiyiniz parolla qorunur",
   "settingsRestore": "Ehtiyat nüsxədən bərpa et",
   "settingsRestoreDesc": "Bu cihazdakı bütün məlumatları əvəz edir",
   "settingsErase": "Bütün məlumatları sil",
@@ -505,7 +503,6 @@
   "settingsErased": "Bütün məlumatlar silindi",
   "backupPassword": "Ehtiyat nüsxə parolu",
   "backupPasswordConfirm": "Parolu təsdiqləyin",
-  "backupPasswordHint": "Ən azı {count} simvol. İtirilsə, bərpa etmək mümkün deyil.",
   "backupPasswordMismatch": "Parollar uyğun gəlmir",
   "backupPasswordShort": "Parol çox qısadır",
   "backupCreating": "Ehtiyat nüsxə şifrələnir…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "Kartlarını təşkil et və ağıllı öyrən",
   "tasksAddNewButton": "Yeni tapşırıq əlavə et",
   "focusReset": "Sıfırla",
-  "backupLast": "Son ehtiyat nüsxə: {when}"
+  "backupLast": "Son ehtiyat nüsxə: {when}",
+  "backupTitle": "Məlumatlarımı ehtiyat nüsxələ",
+  "backupDesc": "Hər şeyin nüsxəsi. Parol məcburi deyil.",
+  "backupPasswordOptionalHint": "İstəyə bağlı. Parolsuz üçün boş buraxın və ya ən azı {count} simvol istifadə edin. İtirilmiş parol bərpa olunmur.",
+  "engageShareTasks": "Günümü Deep Focus ilə planlaşdırıram — tapşırıqlar və sakit fokus taymeri bir sadə tətbiqdə ✅\nGoogle Play-də pulsuz sınayın:",
+  "engageShareGoals": "Deep Focus ilə məqsədlərimə doğru irəliləyirəm — kiçik addımlar, sakit izləmə 🎯\nGoogle Play-də pulsuz sınayın:",
+  "engageShareSounds": "Deep Focus-da sakit təbiət səsləri ilə fokuslanıram — yağış, okean dalğaları və meşə quşları 🌿\nGoogle Play-də pulsuz sınayın:"
 }

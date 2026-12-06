@@ -228,6 +228,6 @@ extension _FocusScreenActions on _FocusScreenState {
 
 /// Empty space after the last row, so it scrolls clear of the bottom bar.
 double _focusEndSpace(BuildContext context) {
-  final shell = ShellScope.of(context) ? ShellScope.navHeight + Space.md : 0.0;
+  final shell = ShellScope.of(context) ? ShellScope.navHeightOf(context) + Space.md : 0.0;
   return math.max(120.0, shell + Space.lg) + MediaQuery.viewPaddingOf(context).bottom;
 }

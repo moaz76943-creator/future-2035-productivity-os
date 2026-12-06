@@ -1746,10 +1746,10 @@ class AppLocalizationsGl extends AppLocalizations {
       'Os teus datos só se gardan neste dispositivo e están cifrados. Non hai conta, nin analíticas nin seguimento.';
 
   @override
-  String get settingsBackup => 'Crear unha copia de seguranza cifrada';
+  String get backupTitle => 'Facer copia de seguranza dos meus datos';
 
   @override
-  String get settingsBackupDesc => 'Protexida cun contrasinal que escolles ti';
+  String get backupDesc => 'Unha copia de todo. O contrasinal é opcional.';
 
   @override
   String get settingsRestore => 'Restaurar desde unha copia de seguranza';
@@ -1784,8 +1784,8 @@ class AppLocalizationsGl extends AppLocalizations {
   String get backupPasswordConfirm => 'Confirmar o contrasinal';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Polo menos $count caracteres. Non se pode recuperar se o perdes.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Opcional. Déixao baleiro para non usar contrasinal, ou usa polo menos $count caracteres. Un contrasinal perdido non se pode recuperar.';
   }
 
   @override

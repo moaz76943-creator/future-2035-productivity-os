@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "सिस्टम सेटिंग्जमध्ये सूचना अवरोधित आहेत.",
   "settingsPrivacy": "गोपनीयता आणि डेटा",
   "settingsPrivacyStatement": "तुमचा डेटा फक्त या डिव्हाइसवर साठवला जातो आणि कूटबद्ध असतो. खाते, विश्लेषण किंवा ट्रॅकिंग नाही.",
-  "settingsBackup": "कूटबद्ध बॅकअप तयार करा",
-  "settingsBackupDesc": "तुम्ही निवडलेल्या पासवर्डने संरक्षित",
   "settingsRestore": "बॅकअपमधून पुनर्संचयित करा",
   "settingsRestoreDesc": "या डिव्हाइसवरील सर्व डेटा बदलतो",
   "settingsErase": "सर्व डेटा मिटवा",
@@ -505,7 +503,6 @@
   "settingsErased": "सर्व डेटा मिटवला",
   "backupPassword": "बॅकअप पासवर्ड",
   "backupPasswordConfirm": "पासवर्डची पुष्टी करा",
-  "backupPasswordHint": "किमान {count} वर्ण. हरवल्यास परत मिळवता येत नाही.",
   "backupPasswordMismatch": "पासवर्ड जुळत नाहीत",
   "backupPasswordShort": "पासवर्ड खूप लहान आहे",
   "backupCreating": "बॅकअप कूटबद्ध होत आहे…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "तुमची कार्डे व्यवस्थित करा आणि हुशारीने शिका",
   "tasksAddNewButton": "नवीन कार्य जोडा",
   "focusReset": "रीसेट",
-  "backupLast": "शेवटचा बॅकअप: {when}"
+  "backupLast": "शेवटचा बॅकअप: {when}",
+  "backupTitle": "माझ्या डेटाचा बॅकअप घ्या",
+  "backupDesc": "सर्व काही याची एक प्रत. पासवर्ड ऐच्छिक आहे.",
+  "backupPasswordOptionalHint": "ऐच्छिक. पासवर्ड नको असल्यास रिकामे ठेवा, किंवा किमान {count} अक्षरे वापरा. हरवलेला पासवर्ड परत मिळवता येत नाही.",
+  "engageShareTasks": "Deep Focus सोबत दिवसाचे नियोजन — कामे आणि शांत फोकस टायमर एकाच सोप्या ॲपमध्ये ✅\nGoogle Play वर मोफत वापरून पहा:",
+  "engageShareGoals": "Deep Focus सोबत ध्येयांकडे वाटचाल — लहान पावले, शांतपणे ट्रॅक 🎯\nGoogle Play वर मोफत वापरून पहा:",
+  "engageShareSounds": "Deep Focus वर निसर्गाच्या शांत आवाजांसह एकाग्रता — पाऊस, समुद्राच्या लाटा आणि जंगलातले पक्षी 🌿\nGoogle Play वर मोफत वापरून पहा:"
 }

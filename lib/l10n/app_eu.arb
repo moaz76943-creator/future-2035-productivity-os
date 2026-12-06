@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Jakinarazpenak blokeatuta daude sistemaren ezarpenetan.",
   "settingsPrivacy": "Pribatutasuna eta datuak",
   "settingsPrivacyStatement": "Zure datuak gailu honetan bakarrik gordetzen dira eta zifratuta daude. Ez dago konturik, analitikarik ez jarraipenik.",
-  "settingsBackup": "Sortu babeskopia zifratua",
-  "settingsBackupDesc": "Zuk aukeratutako pasahitz batez babestua",
   "settingsRestore": "Leheneratu babeskopiatik",
   "settingsRestoreDesc": "Gailu honetako datu guztiak ordezten ditu",
   "settingsErase": "Ezabatu datu guztiak",
@@ -505,7 +503,6 @@
   "settingsErased": "Datu guztiak ezabatu dira",
   "backupPassword": "Babeskopiaren pasahitza",
   "backupPasswordConfirm": "Berretsi pasahitza",
-  "backupPasswordHint": "Gutxienez {count} karaktere. Galtzen baduzu, ezin da berreskuratu.",
   "backupPasswordMismatch": "Pasahitzak ez datoz bat",
   "backupPasswordShort": "Pasahitza laburregia da",
   "backupCreating": "Babeskopia zifratzen…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "Antolatu zure txartelak eta ikasi adimentsuki",
   "tasksAddNewButton": "Gehitu zeregin berria",
   "focusReset": "Berrezarri",
-  "backupLast": "Azken babeskopia: {when}"
+  "backupLast": "Azken babeskopia: {when}",
+  "backupTitle": "Egin nire datuen babeskopia",
+  "backupDesc": "Dena kopiatzen da. Pasahitza aukerakoa da.",
+  "backupPasswordOptionalHint": "Aukerakoa. Utzi hutsik pasahitzik ez nahi baduzu, edo erabili gutxienez {count} karaktere. Galdutako pasahitza ezin da berreskuratu.",
+  "engageShareTasks": "Nire eguna antolatzen dut Deep Focus-ekin — zereginak eta kontzentrazio-tenporizadore lasaia aplikazio sinple batean ✅\nProbatu doan Google Play-n:",
+  "engageShareGoals": "Nire helburuetara hurbiltzen naiz Deep Focus-ekin — urrats txikiak, lasai jarraituak 🎯\nProbatu doan Google Play-n:",
+  "engageShareSounds": "Natura-soinu lasaiekin kontzentratzen naiz Deep Focus-en — euria, itsas olatuak eta baso-txoriak 🌿\nProbatu doan Google Play-n:"
 }

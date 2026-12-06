@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Notificările sunt blocate în setările sistemului.",
   "settingsPrivacy": "Confidențialitate și date",
   "settingsPrivacyStatement": "Datele tale sunt stocate doar pe acest dispozitiv și sunt criptate. Fără cont, fără statistici de utilizare și fără urmărire.",
-  "settingsBackup": "Creează o copie de rezervă criptată",
-  "settingsBackupDesc": "Protejată cu o parolă aleasă de tine",
   "settingsRestore": "Restabilește din copia de rezervă",
   "settingsRestoreDesc": "Înlocuiește toate datele de pe acest dispozitiv",
   "settingsErase": "Șterge toate datele",
@@ -505,7 +503,6 @@
   "settingsErased": "Toate datele au fost șterse",
   "backupPassword": "Parola copiei de rezervă",
   "backupPasswordConfirm": "Confirmă parola",
-  "backupPasswordHint": "Cel puțin {count} caractere. Nu poate fi recuperată dacă o pierzi.",
   "backupPasswordMismatch": "Parolele nu se potrivesc",
   "backupPasswordShort": "Parola este prea scurtă",
   "backupCreating": "Se criptează copia de rezervă…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "Organizează-ți cardurile și învață inteligent",
   "tasksAddNewButton": "Adaugă o sarcină nouă",
   "focusReset": "Resetează",
-  "backupLast": "Ultima copie de rezervă: {when}"
+  "backupLast": "Ultima copie de rezervă: {when}",
+  "backupTitle": "Fă o copie de rezervă a datelor mele",
+  "backupDesc": "O copie a tuturor datelor. Parola este opțională.",
+  "backupPasswordOptionalHint": "Opțional. Lasă gol pentru fără parolă sau folosește cel puțin {count} caractere. O parolă pierdută nu poate fi recuperată.",
+  "engageShareTasks": "Îmi planific ziua cu Deep Focus — sarcini și un temporizator de concentrare liniștit într-o singură aplicație simplă ✅\nÎncearc-o gratuit pe Google Play:",
+  "engageShareGoals": "Mă apropii de obiectivele mele cu Deep Focus — pași mici, urmăriți cu calm 🎯\nÎncearc-o gratuit pe Google Play:",
+  "engageShareSounds": "Mă concentrez cu sunete liniștitoare ale naturii în Deep Focus — ploaie, valuri de mare și păsări din pădure 🌿\nÎncearc-o gratuit pe Google Play:"
 }

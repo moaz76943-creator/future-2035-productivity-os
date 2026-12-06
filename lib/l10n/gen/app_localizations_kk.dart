@@ -1742,10 +1742,10 @@ class AppLocalizationsKk extends AppLocalizations {
       'Деректеріңіз тек осы құрылғыда сақталады және шифрланған. Тіркелгі, аналитика және бақылау жоқ.';
 
   @override
-  String get settingsBackup => 'Шифрланған сақтық көшірме жасау';
+  String get backupTitle => 'Деректерімнің сақтық көшірмесін жасау';
 
   @override
-  String get settingsBackupDesc => 'Өзіңіз таңдаған құпиясөзбен қорғалған';
+  String get backupDesc => 'Барлығының көшірмесі. Құпиясөз міндетті емес.';
 
   @override
   String get settingsRestore => 'Сақтық көшірмеден қалпына келтіру';
@@ -1780,8 +1780,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get backupPasswordConfirm => 'Құпиясөзді растаңыз';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Кемінде $count таңба. Жоғалса, қалпына келтіру мүмкін емес.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Міндетті емес. Құпиясөзсіз болу үшін бос қалдырыңыз немесе кемінде $count таңба енгізіңіз. Жоғалған құпиясөзді қалпына келтіру мүмкін емес.';
   }
 
   @override

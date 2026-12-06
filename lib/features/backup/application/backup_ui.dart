@@ -1,7 +1,9 @@
+import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../../../core/backup/backup_service.dart';
@@ -51,6 +53,9 @@ abstract class BackupFiles {
   /// sheet when saving is not available.
   Future<BackupSaveResult> save(String fileName, Uint8List bytes, {required String subject});
 
+  /// Sends [bytes] as a file to any app (Drive, WhatsApp, e-mail, Files...).
+  Future<BackupSaveResult> share(String fileName, Uint8List bytes, {required String subject});
+
   /// Lets the user pick a backup file. Returns null when cancelled.
   Future<Uint8List?> pick();
 }
@@ -64,17 +69,26 @@ class PlatformBackupFiles implements BackupFiles {
       final uri = await FilePicker.saveFile(fileName: fileName, bytes: bytes);
       return uri == null ? BackupSaveResult.cancelled : BackupSaveResult.saved;
     } on Object {
-      final result = await SharePlus.instance.share(
-        ShareParams(
-          subject: subject,
-          files: [XFile.fromData(bytes, name: fileName, mimeType: 'application/octet-stream')],
-          fileNameOverrides: [fileName],
-        ),
-      );
-      return result.status == ShareResultStatus.dismissed
-          ? BackupSaveResult.cancelled
-          : BackupSaveResult.shared;
+      return share(fileName, bytes, subject: subject);
     }
+  }
+
+  @override
+  Future<BackupSaveResult> share(String fileName, Uint8List bytes, {required String subject}) async {
+    // A real file in the cache folder is what every share target understands.
+    final dir = await getTemporaryDirectory();
+    final file = File('${dir.path}/$fileName');
+    await file.writeAsBytes(bytes, flush: true);
+    final result = await SharePlus.instance.share(
+      ShareParams(
+        subject: subject,
+        files: [XFile(file.path, name: fileName, mimeType: 'application/octet-stream')],
+        fileNameOverrides: [fileName],
+      ),
+    );
+    return result.status == ShareResultStatus.dismissed
+        ? BackupSaveResult.cancelled
+        : BackupSaveResult.shared;
   }
 
   @override

@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Arifa zimezuiwa katika mipangilio ya mfumo.",
   "settingsPrivacy": "Faragha na data",
   "settingsPrivacyStatement": "Data yako huhifadhiwa kwenye kifaa hiki pekee na imesimbwa. Hakuna akaunti, hakuna takwimu na hakuna ufuatiliaji.",
-  "settingsBackup": "Unda nakala rudufu iliyosimbwa",
-  "settingsBackupDesc": "Imelindwa kwa nenosiri unalochagua",
   "settingsRestore": "Rejesha kutoka nakala rudufu",
   "settingsRestoreDesc": "Hubadilisha data yote kwenye kifaa hiki",
   "settingsErase": "Futa data yote",
@@ -505,7 +503,6 @@
   "settingsErased": "Data yote imefutwa",
   "backupPassword": "Nenosiri la nakala rudufu",
   "backupPasswordConfirm": "Thibitisha nenosiri",
-  "backupPasswordHint": "Angalau herufi {count}. Haliwezi kurejeshwa likipotea.",
   "backupPasswordMismatch": "Manenosiri hayalingani",
   "backupPasswordShort": "Nenosiri ni fupi mno",
   "backupCreating": "Inasimba nakala rudufu…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "Panga kadi zako na ujifunze kwa busara",
   "tasksAddNewButton": "Ongeza jukumu jipya",
   "focusReset": "Weka upya",
-  "backupLast": "Nakala rudufu ya mwisho: {when}"
+  "backupLast": "Nakala rudufu ya mwisho: {when}",
+  "backupTitle": "Hifadhi nakala ya data yangu",
+  "backupDesc": "Nakala ya kila kitu. Nenosiri si lazima.",
+  "backupPasswordOptionalHint": "Hiari. Acha wazi kama hutaki nenosiri, au tumia angalau herufi {count}. Nenosiri lililopotea haliwezi kurejeshwa.",
+  "engageShareTasks": "Napanga siku yangu na Deep Focus — kazi na kipima muda tulivu cha umakini katika programu moja rahisi ✅\nIjaribu bila malipo kwenye Google Play:",
+  "engageShareGoals": "Nafuatilia malengo yangu na Deep Focus — hatua ndogo, kwa utulivu 🎯\nIjaribu bila malipo kwenye Google Play:",
+  "engageShareSounds": "Nakazia fikira kwa sauti tulivu za asili katika Deep Focus — mvua, mawimbi ya bahari na ndege wa msituni 🌿\nIjaribu bila malipo kwenye Google Play:"
 }

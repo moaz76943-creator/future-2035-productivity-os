@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Az értesítések le vannak tiltva a rendszerbeállításokban.",
   "settingsPrivacy": "Adatvédelem és adatok",
   "settingsPrivacyStatement": "Az adataid csak ezen az eszközön tárolódnak, titkosítva. Nincs fiók, nincs elemzés és nincs követés.",
-  "settingsBackup": "Titkosított biztonsági mentés készítése",
-  "settingsBackupDesc": "Az általad választott jelszóval védve",
   "settingsRestore": "Visszaállítás biztonsági mentésből",
   "settingsRestoreDesc": "Lecseréli az eszközön lévő összes adatot",
   "settingsErase": "Minden adat törlése",
@@ -505,7 +503,6 @@
   "settingsErased": "Minden adat törölve",
   "backupPassword": "A biztonsági mentés jelszava",
   "backupPasswordConfirm": "Jelszó megerősítése",
-  "backupPasswordHint": "Legalább {count} karakter. Ha elfelejted, nem állítható vissza.",
   "backupPasswordMismatch": "A jelszavak nem egyeznek",
   "backupPasswordShort": "A jelszó túl rövid",
   "backupCreating": "Biztonsági mentés titkosítása…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "Rendezd a kártyáidat, és tanulj okosan",
   "tasksAddNewButton": "Új feladat hozzáadása",
   "focusReset": "Visszaállítás",
-  "backupLast": "Utolsó mentés: {when}"
+  "backupLast": "Utolsó mentés: {when}",
+  "backupTitle": "Adataim mentése",
+  "backupDesc": "Másolat mindenről. A jelszó nem kötelező.",
+  "backupPasswordOptionalHint": "Nem kötelező. Hagyja üresen jelszó nélkül, vagy adjon meg legalább {count} karaktert. Az elveszett jelszó nem állítható vissza.",
+  "engageShareTasks": "A napomat a Deep Focusszal tervezem — feladatok és nyugodt fókuszidőzítő egyetlen egyszerű appban ✅\nPróbáld ki ingyen a Google Playen:",
+  "engageShareGoals": "A céljaim felé haladok a Deep Focusszal — apró lépések, nyugodtan követve 🎯\nPróbáld ki ingyen a Google Playen:",
+  "engageShareSounds": "Nyugtató természeti hangokra fókuszálok a Deep Focusban — eső, tengerhullámok és erdei madarak 🌿\nPróbáld ki ingyen a Google Playen:"
 }

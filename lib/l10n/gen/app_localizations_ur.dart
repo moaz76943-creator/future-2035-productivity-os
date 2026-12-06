@@ -1738,10 +1738,10 @@ class AppLocalizationsUr extends AppLocalizations {
       'آپ کا ڈیٹا صرف اسی آلے پر انکرپٹ کر کے رکھا جاتا ہے۔ نہ اکاؤنٹ، نہ تجزیات، نہ ٹریکنگ۔';
 
   @override
-  String get settingsBackup => 'انکرپٹڈ بیک اپ بنائیں';
+  String get backupTitle => 'میرے ڈیٹا کا بیک اپ بنائیں';
 
   @override
-  String get settingsBackupDesc => 'آپ کے منتخب کردہ پاس ورڈ سے محفوظ';
+  String get backupDesc => 'ہر چیز کی ایک کاپی۔ پاس ورڈ اختیاری ہے۔';
 
   @override
   String get settingsRestore => 'بیک اپ سے بحال کریں';
@@ -1776,8 +1776,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get backupPasswordConfirm => 'پاس ورڈ کی تصدیق';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'کم از کم $count حروف۔ کھو جانے پر واپس نہیں مل سکتا۔';
+  String backupPasswordOptionalHint(int count) {
+    return 'اختیاری۔ بغیر پاس ورڈ کے لیے خالی چھوڑیں، یا کم از کم $count حروف استعمال کریں۔ کھویا ہوا پاس ورڈ واپس نہیں مل سکتا۔';
   }
 
   @override

@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "اعلان‌ها در تنظیمات سیستم مسدود شده‌اند.",
   "settingsPrivacy": "حریم خصوصی و داده‌ها",
   "settingsPrivacyStatement": "داده‌های شما فقط روی همین دستگاه و به‌صورت رمزگذاری‌شده ذخیره می‌شود. بدون حساب، بدون تحلیل، بدون ردیابی.",
-  "settingsBackup": "ساخت پشتیبان رمزگذاری‌شده",
-  "settingsBackupDesc": "محافظت‌شده با رمزی که خودتان انتخاب می‌کنید",
   "settingsRestore": "بازیابی از پشتیبان",
   "settingsRestoreDesc": "همه داده‌های این دستگاه را جایگزین می‌کند",
   "settingsErase": "پاک کردن همه داده‌ها",
@@ -505,7 +503,6 @@
   "settingsErased": "همه داده‌ها پاک شد",
   "backupPassword": "رمز پشتیبان",
   "backupPasswordConfirm": "تکرار رمز",
-  "backupPasswordHint": "دست‌کم {count} نویسه. اگر فراموش شود، قابل بازیابی نیست.",
   "backupPasswordMismatch": "رمزها یکسان نیستند",
   "backupPasswordShort": "رمز خیلی کوتاه است",
   "backupCreating": "در حال رمزگذاری پشتیبان…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "کارت‌هایت را مرتب کن و هوشمندانه یاد بگیر",
   "tasksAddNewButton": "افزودن کار جدید",
   "focusReset": "بازنشانی",
-  "backupLast": "آخرین پشتیبان: {when}"
+  "backupLast": "آخرین پشتیبان: {when}",
+  "backupTitle": "پشتیبان‌گیری از اطلاعات من",
+  "backupDesc": "یک نسخه از همه‌چیز. رمز عبور اختیاری است.",
+  "backupPasswordOptionalHint": "اختیاری. برای بدون رمز خالی بگذارید، یا دست‌کم {count} نویسه وارد کنید. رمز گم‌شده قابل بازیابی نیست.",
+  "engageShareTasks": "با Deep Focus روزم را برنامه‌ریزی می‌کنم — کارها و تایمر آرام تمرکز در یک برنامهٔ ساده ✅\nرایگان در Google Play امتحان کنید:",
+  "engageShareGoals": "با Deep Focus به هدف‌هایم نزدیک می‌شوم — گام‌های کوچک که آرام پیگیری می‌شوند 🎯\nرایگان در Google Play امتحان کنید:",
+  "engageShareSounds": "در Deep Focus با صداهای آرام طبیعت تمرکز می‌کنم — باران، موج دریا و پرندگان جنگل 🌿\nرایگان در Google Play امتحان کنید:"
 }

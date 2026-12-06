@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "การแจ้งเตือนถูกบล็อกในการตั้งค่าระบบ",
   "settingsPrivacy": "ความเป็นส่วนตัวและข้อมูล",
   "settingsPrivacyStatement": "ข้อมูลของคุณเก็บไว้บนอุปกรณ์นี้เท่านั้นและเข้ารหัสไว้ ไม่มีบัญชี ไม่มีการวิเคราะห์ ไม่มีการติดตาม",
-  "settingsBackup": "สร้างข้อมูลสำรองที่เข้ารหัส",
-  "settingsBackupDesc": "ป้องกันด้วยรหัสผ่านที่คุณเลือก",
   "settingsRestore": "กู้คืนจากข้อมูลสำรอง",
   "settingsRestoreDesc": "แทนที่ข้อมูลทั้งหมดบนอุปกรณ์นี้",
   "settingsErase": "ลบข้อมูลทั้งหมด",
@@ -505,7 +503,6 @@
   "settingsErased": "ลบข้อมูลทั้งหมดแล้ว",
   "backupPassword": "รหัสผ่านข้อมูลสำรอง",
   "backupPasswordConfirm": "ยืนยันรหัสผ่าน",
-  "backupPasswordHint": "อย่างน้อย {count} ตัวอักษร หากลืมจะกู้คืนไม่ได้",
   "backupPasswordMismatch": "รหัสผ่านไม่ตรงกัน",
   "backupPasswordShort": "รหัสผ่านสั้นเกินไป",
   "backupCreating": "กำลังเข้ารหัสข้อมูลสำรอง…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "จัดระเบียบการ์ดของคุณและเรียนรู้อย่างชาญฉลาด",
   "tasksAddNewButton": "เพิ่มงานใหม่",
   "focusReset": "รีเซ็ต",
-  "backupLast": "สำรองข้อมูลล่าสุด: {when}"
+  "backupLast": "สำรองข้อมูลล่าสุด: {when}",
+  "backupTitle": "สำรองข้อมูลของฉัน",
+  "backupDesc": "สำเนาของทุกอย่าง รหัสผ่านเป็นตัวเลือก",
+  "backupPasswordOptionalHint": "ไม่บังคับ เว้นว่างไว้หากไม่ต้องการรหัสผ่าน หรือใช้อย่างน้อย {count} ตัวอักษร รหัสผ่านที่ลืมไม่สามารถกู้คืนได้",
+  "engageShareTasks": "วางแผนวันกับ Deep Focus — งานและตัวจับเวลาโฟกัสแสนสงบในแอปเดียวที่เรียบง่าย ✅\nลองฟรีบน Google Play:",
+  "engageShareGoals": "มุ่งสู่เป้าหมายกับ Deep Focus — ก้าวเล็ก ๆ ที่ติดตามอย่างสงบ 🎯\nลองฟรีบน Google Play:",
+  "engageShareSounds": "จดจ่อกับเสียงธรรมชาติอันสงบใน Deep Focus — ฝน คลื่นทะเล และนกในป่า 🌿\nลองฟรีบน Google Play:"
 }

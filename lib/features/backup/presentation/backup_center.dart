@@ -14,33 +14,39 @@ import 'backup_flows.dart';
 const _green = Color(0xFF34B88A);
 const _amber = Color(0xFFE8A13A);
 
+enum _BackupAction { create, restore, auto }
+
 /// The one place for everything about backups: when the last file was saved,
 /// save a new one, restore, and the automatic copies on the phone.
-Future<void> showBackupCenter(BuildContext context) => showAppSheet<void>(
-  context: context,
-  isScrollControlled: true,
-  showDragHandle: true,
-  builder: (_) => const _BackupCenterSheet(),
-);
+///
+/// The sheet only reports which action was chosen; the flow then runs with the
+/// caller's [context]/[ref], which outlive the sheet (a closed sheet's own
+/// context and ref are dead and made every button silently do nothing).
+Future<void> showBackupCenter(BuildContext context, WidgetRef ref) async {
+  final action = await showAppSheet<_BackupAction>(
+    context: context,
+    isScrollControlled: true,
+    showDragHandle: true,
+    builder: (_) => const _BackupCenterSheet(),
+  );
+  if (action == null || !context.mounted) return;
+  switch (action) {
+    case _BackupAction.create:
+      await createBackupFlow(context, ref);
+    case _BackupAction.restore:
+      await restoreBackupFlow(context, ref);
+    case _BackupAction.auto:
+      await showAutoBackups(context);
+  }
+}
 
 /// "Last backup: …" for a saved file, or the plain promise when there is none.
 String backupStatusLine(BuildContext context, DateTime? last) => last == null
-    ? context.l10n.settingsBackupDesc
+    ? context.l10n.backupDesc
     : context.l10n.backupLast(context.fmt.dateTime(last));
 
 class _BackupCenterSheet extends ConsumerWidget {
   const _BackupCenterSheet();
-
-  /// Closes the sheet, then runs [action] on the page underneath.
-  void _run(BuildContext context, WidgetRef ref, Future<void> Function() action) {
-    final nav = Navigator.of(context);
-    final host = nav.context;
-    nav.pop();
-    // The flows open their own dialogs: wait for the sheet to leave first.
-    Future<void>.delayed(const Duration(milliseconds: 250), () {
-      if (host.mounted) action();
-    });
-  }
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -55,7 +61,7 @@ class _BackupCenterSheet extends ConsumerWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             GlassSheetHeader(
-              title: l10n.settingsBackup,
+              title: l10n.backupTitle,
               subtitle: backupStatusLine(context, last),
               icon: stale ? Icons.shield_outlined : Icons.verified_user_rounded,
               tone: stale ? _amber : _green,
@@ -64,9 +70,9 @@ class _BackupCenterSheet extends ConsumerWidget {
             FilledButton.icon(
               key: const Key('backupCenterNow'),
               style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(52)),
-              icon: const Icon(Icons.lock_rounded),
-              label: Text(l10n.settingsBackup),
-              onPressed: () => _run(context, ref, () => createBackupFlow(context, ref)),
+              icon: const Icon(Icons.backup_rounded),
+              label: Text(l10n.backupTitle),
+              onPressed: () => Navigator.pop(context, _BackupAction.create),
             ),
             const SizedBox(height: Space.sm),
             _CenterRow(
@@ -74,7 +80,7 @@ class _BackupCenterSheet extends ConsumerWidget {
               icon: Icons.settings_backup_restore_rounded,
               title: l10n.settingsRestore,
               subtitle: l10n.settingsRestoreDesc,
-              onTap: () => _run(context, ref, () => restoreBackupFlow(context, ref)),
+              onTap: () => Navigator.pop(context, _BackupAction.restore),
             ),
             const SizedBox(height: Space.sm),
             _CenterRow(
@@ -82,7 +88,7 @@ class _BackupCenterSheet extends ConsumerWidget {
               icon: Icons.history_rounded,
               title: l10n.autoBackupTitle,
               subtitle: l10n.autoBackupDesc,
-              onTap: () => _run(context, ref, () => showAutoBackups(context)),
+              onTap: () => Navigator.pop(context, _BackupAction.auto),
             ),
           ],
         ),
@@ -143,7 +149,7 @@ class BackupStatusCard extends ConsumerWidget {
     return GlassToneSurface(
       key: const Key('backupStatusCard'),
       tone: stale ? _amber : _green,
-      onTap: () => showBackupCenter(context),
+      onTap: () => showBackupCenter(context, ref),
       child: Row(
         children: [
           Icon(stale ? Icons.shield_outlined : Icons.verified_user_rounded, size: 34),
@@ -154,7 +160,7 @@ class BackupStatusCard extends ConsumerWidget {
               mainAxisSize: MainAxisSize.min,
               children: [
                 Text(
-                  l10n.settingsBackup,
+                  l10n.backupTitle,
                   style: context.text.titleMedium?.copyWith(fontWeight: FontWeight.w800),
                 ),
                 Text(backupStatusLine(context, last), style: context.text.bodySmall),

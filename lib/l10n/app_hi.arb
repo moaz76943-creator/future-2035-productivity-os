@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "सिस्टम सेटिंग्स में नोटिफ़िकेशन ब्लॉक हैं।",
   "settingsPrivacy": "गोपनीयता और डेटा",
   "settingsPrivacyStatement": "आपका डेटा केवल इसी डिवाइस पर एन्क्रिप्ट करके संग्रहीत है। कोई खाता नहीं, कोई एनालिटिक्स नहीं और कोई ट्रैकिंग नहीं।",
-  "settingsBackup": "एन्क्रिप्टेड बैकअप बनाएँ",
-  "settingsBackupDesc": "आपके चुने पासवर्ड से सुरक्षित",
   "settingsRestore": "बैकअप से पुनर्स्थापित करें",
   "settingsRestoreDesc": "इस डिवाइस का सारा डेटा बदल देता है",
   "settingsErase": "सारा डेटा मिटाएँ",
@@ -505,7 +503,6 @@
   "settingsErased": "सारा डेटा मिटा दिया गया",
   "backupPassword": "बैकअप पासवर्ड",
   "backupPasswordConfirm": "पासवर्ड की पुष्टि करें",
-  "backupPasswordHint": "कम से कम {count} अक्षर। खो जाने पर इसे वापस नहीं पाया जा सकता।",
   "backupPasswordMismatch": "पासवर्ड मेल नहीं खाते",
   "backupPasswordShort": "पासवर्ड बहुत छोटा है",
   "backupCreating": "बैकअप एन्क्रिप्ट हो रहा है…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "अपने कार्ड व्यवस्थित करें और समझदारी से सीखें",
   "tasksAddNewButton": "नया कार्य जोड़ें",
   "focusReset": "रीसेट",
-  "backupLast": "आखिरी बैकअप: {when}"
+  "backupLast": "आखिरी बैकअप: {when}",
+  "backupTitle": "मेरे डेटा का बैकअप लें",
+  "backupDesc": "सब कुछ की एक कॉपी। पासवर्ड वैकल्पिक है।",
+  "backupPasswordOptionalHint": "वैकल्पिक। बिना पासवर्ड के लिए खाली छोड़ें, या कम से कम {count} अक्षर रखें। खोया हुआ पासवर्ड वापस नहीं पाया जा सकता।",
+  "engageShareTasks": "Deep Focus के साथ अपना दिन प्लान करें — टास्क और शांत फ़ोकस टाइमर एक ही सरल ऐप में ✅\nमुफ़्त डाउनलोड करें:",
+  "engageShareGoals": "Deep Focus के साथ अपने लक्ष्यों की ओर बढ़ें — छोटे कदम, शांति से ट्रैक करें 🎯\nमुफ़्त डाउनलोड करें:",
+  "engageShareSounds": "Deep Focus पर प्रकृति की शांत आवाज़ों के साथ ध्यान लगाएँ — बारिश, समुद्र की लहरें और जंगल के पक्षी 🌿\nमुफ़्त डाउनलोड करें:"
 }

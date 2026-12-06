@@ -1351,10 +1351,10 @@ class _CustomL10n extends AppLocalizations {
   String get settingsPrivacyStatement => _o['settingsPrivacyStatement'] ?? _b.settingsPrivacyStatement;
 
   @override
-  String get settingsBackup => _o['settingsBackup'] ?? _b.settingsBackup;
+  String get backupTitle => _o['backupTitle'] ?? _b.backupTitle;
 
   @override
-  String get settingsBackupDesc => _o['settingsBackupDesc'] ?? _b.settingsBackupDesc;
+  String get backupDesc => _o['backupDesc'] ?? _b.backupDesc;
 
   @override
   String get settingsRestore => _o['settingsRestore'] ?? _b.settingsRestore;
@@ -3838,7 +3838,7 @@ class _CustomL10n extends AppLocalizations {
   String settingsEraseConfirmBody(String word) => _b.settingsEraseConfirmBody(word);
 
   @override
-  String backupPasswordHint(int count) => _b.backupPasswordHint(count);
+  String backupPasswordOptionalHint(int count) => _b.backupPasswordOptionalHint(count);
 
   @override
   String backupRestored(int count) => _b.backupRestored(count);
@@ -4710,8 +4710,6 @@ const customWordKeys = <String>[
   'settingsPermissionDenied',
   'settingsPrivacy',
   'settingsPrivacyStatement',
-  'settingsBackup',
-  'settingsBackupDesc',
   'settingsRestore',
   'settingsRestoreDesc',
   'settingsErase',
@@ -5490,6 +5488,8 @@ const customWordKeys = <String>[
   'gameLevelBronze',
   'gameLevelSilver',
   'gameLevelGold',
+  'backupTitle',
+  'backupDesc',
 ];
 
 /// The current app-language text of [key] (one of [customWordKeys]).
@@ -5941,8 +5941,6 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'settingsPermissionDenied' => l.settingsPermissionDenied,
   'settingsPrivacy' => l.settingsPrivacy,
   'settingsPrivacyStatement' => l.settingsPrivacyStatement,
-  'settingsBackup' => l.settingsBackup,
-  'settingsBackupDesc' => l.settingsBackupDesc,
   'settingsRestore' => l.settingsRestore,
   'settingsRestoreDesc' => l.settingsRestoreDesc,
   'settingsErase' => l.settingsErase,
@@ -6721,5 +6719,7 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'gameLevelBronze' => l.gameLevelBronze,
   'gameLevelSilver' => l.gameLevelSilver,
   'gameLevelGold' => l.gameLevelGold,
+  'backupTitle' => l.backupTitle,
+  'backupDesc' => l.backupDesc,
   _ => '',
 };

@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Bildirishnomalar tizim sozlamalarida bloklangan.",
   "settingsPrivacy": "Maxfiylik va maʼlumotlar",
   "settingsPrivacyStatement": "Maʼlumotlaringiz faqat shu qurilmada saqlanadi va shifrlangan. Hisob, tahlil va kuzatuv yoʻq.",
-  "settingsBackup": "Shifrlangan zaxira nusxa yaratish",
-  "settingsBackupDesc": "Oʻzingiz tanlagan parol bilan himoyalangan",
   "settingsRestore": "Zaxira nusxadan tiklash",
   "settingsRestoreDesc": "Bu qurilmadagi barcha maʼlumotlarni almashtiradi",
   "settingsErase": "Barcha maʼlumotlarni oʻchirish",
@@ -505,7 +503,6 @@
   "settingsErased": "Barcha maʼlumotlar oʻchirildi",
   "backupPassword": "Zaxira nusxa paroli",
   "backupPasswordConfirm": "Parolni tasdiqlang",
-  "backupPasswordHint": "Kamida {count} ta belgi. Yoʻqolsa, tiklab boʻlmaydi.",
   "backupPasswordMismatch": "Parollar mos emas",
   "backupPasswordShort": "Parol juda qisqa",
   "backupCreating": "Zaxira nusxa shifrlanmoqda…",
@@ -1468,5 +1465,11 @@
   "flashSubtitle": "Kartalaringizni tartibga soling va aqlli o‘rganing",
   "tasksAddNewButton": "Yangi vazifa qo‘shish",
   "focusReset": "Asliga qaytarish",
-  "backupLast": "Oxirgi zaxira nusxa: {when}"
+  "backupLast": "Oxirgi zaxira nusxa: {when}",
+  "backupTitle": "Ma’lumotlarimni zaxiralash",
+  "backupDesc": "Hamma narsaning nusxasi. Parol majburiy emas.",
+  "backupPasswordOptionalHint": "Majburiy emas. Parolsiz uchun bo‘sh qoldiring yoki kamida {count} ta belgi kiriting. Yo‘qolgan parolni tiklab bo‘lmaydi.",
+  "engageShareTasks": "Kunimni Deep Focus bilan rejalashtiraman — vazifalar va sokin diqqat taymeri bitta oddiy ilovada ✅\nGoogle Play’da bepul sinab ko‘ring:",
+  "engageShareGoals": "Maqsadlarim sari Deep Focus bilan intilaman — kichik qadamlar, xotirjam kuzatiladi 🎯\nGoogle Play’da bepul sinab ko‘ring:",
+  "engageShareSounds": "Deep Focus’da tabiatning sokin tovushlari bilan diqqatni jamlayman — yomg‘ir, okean to‘lqinlari va o‘rmon qushlari 🌿\nGoogle Play’da bepul sinab ko‘ring:"
 }
