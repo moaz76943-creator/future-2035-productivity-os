@@ -256,6 +256,14 @@ class FocusController extends Notifier<FocusControllerState> {
     await _afterChange();
   });
 
+  /// Forgets the saved position in the pomodoro cycle (the next phase becomes a
+  /// fresh first focus). Does nothing while a session is active.
+  Future<void> resetCycle() => _serial(() async {
+    if (state.active != null || state.pending == null) return;
+    await _repo.clearPending();
+    _set(FocusControllerState(ready: true, linkedTaskId: state.linkedTaskId));
+  });
+
   /// Skips the current or upcoming break and starts the next focus phase.
   Future<void> skipBreak() => _serial(() async {
     final s = state.active;

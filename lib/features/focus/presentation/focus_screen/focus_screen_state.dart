@@ -156,15 +156,13 @@ class _FocusScreenState extends ConsumerState<FocusScreen> with WidgetsBindingOb
               state: fs,
               mode: fs.active?.mode ?? _mode,
               countdownMinutes: _countdownMinutes,
-              onAdjust: fs.ready && fs.active == null
-                  ? () => showFocusTimeSheet(
-                      context,
-                      mode: _mode,
-                      countdownMinutes: _countdownMinutes,
-                      onMode: (m) => _draft.setMode(m),
-                      onCountdown: (m) => _draft.setMinutes(m),
-                    )
-                  : null,
+              onAdjust: fs.ready && fs.active == null ? _openTimeSheet : null,
+              corner: _FocusCorner(
+                state: fs,
+                mode: fs.active?.mode ?? _mode,
+                countdownMinutes: _countdownMinutes,
+                onSettings: _openTimeSheet,
+              ),
             ),
             const SizedBox(height: Space.md),
             _Controls(
@@ -174,6 +172,7 @@ class _FocusScreenState extends ConsumerState<FocusScreen> with WidgetsBindingOb
               onResume: _ctrl.resume,
               onStop: _confirmStop,
               onSkipBreak: _ctrl.skipBreak,
+              onReset: _reset,
               mode: _mode,
             ),
             const SizedBox(height: Space.sm),
@@ -381,10 +380,4 @@ class _InfoBanner extends StatelessWidget {
       ),
     );
   }
-}
-
-/// Empty space after the last row, so it scrolls clear of the bottom bar.
-double _focusEndSpace(BuildContext context) {
-  final shell = ShellScope.of(context) ? ShellScope.navHeight + Space.md : 0.0;
-  return math.max(120.0, shell + Space.lg) + MediaQuery.viewPaddingOf(context).bottom;
 }

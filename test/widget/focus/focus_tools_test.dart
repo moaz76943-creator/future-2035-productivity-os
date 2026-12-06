@@ -86,4 +86,57 @@ void main() {
     expect(_clock(tester), '20:00');
     await closeEnv(tester, env);
   });
+
+  testWidgets('settings opens the time sheet, reset and skip sit beside Start', (tester) async {
+    tester.view.physicalSize = const Size(412, 2400);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final env = TestEnv();
+    await pumpScreen(
+      tester,
+      const FocusScreen(),
+      env: env,
+      overrides: [notificationServiceProvider.overrideWithValue(FakeNotificationService())],
+    );
+    await settle(tester);
+
+    // Nothing to skip or reset before the first start.
+    expect(
+      tester
+          .widget<OutlinedButton>(
+            find.descendant(
+              of: find.byKey(const ValueKey('focus-skip')),
+              matching: find.byType(OutlinedButton),
+            ),
+          )
+          .onPressed,
+      isNull,
+    );
+    expect(
+      tester
+          .widget<OutlinedButton>(
+            find.descendant(
+              of: find.byKey(const ValueKey('focus-reset')),
+              matching: find.byType(OutlinedButton),
+            ),
+          )
+          .onPressed,
+      isNull,
+    );
+
+    await _tap(tester, 'focusSettings');
+    expect(find.byKey(const Key('focusMinutesSlider')), findsOneWidget);
+    await tester.tapAt(const Offset(200, 20)); // the scrim closes the sheet
+    await settle(tester);
+
+    // Running: Pause and Stop. Paused: Skip, Resume and Reset beside each other.
+    await tester.tap(find.byKey(const ValueKey('focus-start')));
+    await settle(tester);
+    await tester.tap(find.byKey(const ValueKey('focus-pause')));
+    await settle(tester);
+    expect(find.byKey(const ValueKey('focus-resume')), findsOneWidget);
+    expect(find.byKey(const ValueKey('focus-skip')), findsOneWidget);
+    expect(find.byKey(const ValueKey('focus-stop')), findsOneWidget); // the Reset button
+    await closeEnv(tester, env);
+  });
 }
