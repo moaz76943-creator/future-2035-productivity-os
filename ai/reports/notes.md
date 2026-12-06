@@ -3,3 +3,4 @@
 - 12-06 09:34 task lib/features/dashboard/presentation/dashboard_screen/header.dart: critic rejected: Clutters the header with a duplicate focus ; Greeting uses headlineMedium weight (semibold) instead of larger, lighter weight for calm hierarchy
 - 12-06 10:27 task lib/features/notes/presentation/notes_screen.dart: no patch; The note card UI is implemented in the part file 'notes_screen/note_card.dart' which was not provided, so I cannot review the actual card layout, typography, or
 - 12-06 11:26 improve lib/features/flashcards/data/cards_transfer.dart: patch did not apply: error: patch failed: lib/features/flash; CardExtras.decode(c.extra) is called once per CardField per card (N×M times) instead of once per card, wasting CPU on large decks.
+- 12-06 12:16 task lib/features/focus/presentation/focus_screen.dart: no patch; File uses many deep relative imports (../../../core/design_system/...) - consider barrel exports for maintainability
