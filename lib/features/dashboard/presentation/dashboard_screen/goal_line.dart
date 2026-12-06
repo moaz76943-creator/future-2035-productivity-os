@@ -8,34 +8,39 @@ class _GoalLine extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final p = ref.watch(goalProgressProvider(goal)).value;
     final ratio = p?.ratio ?? 0;
-    return InkWell(
-      onTap: () => context.push(Routes.goal(goal.id)),
-      borderRadius: BorderRadius.circular(Radii.md),
-      child: Padding(
-        padding: const EdgeInsets.symmetric(vertical: Space.xs),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
-              children: [
-                Expanded(
-                  child: Text(
-                    goal.title,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: context.text.titleSmall,
-                  ),
+    // A card like every other block on Home: same width, corner, height and gap as the
+    // "focus today" card, with the progress as a ring.
+    return Padding(
+      padding: const EdgeInsets.only(bottom: Space.xs),
+      child: GlassTintCard(
+        tone: goal.color == null ? GlassTintCard.teal : Color(goal.color!),
+        title: goal.title,
+        semanticLabel: '${goal.title}. ${context.fmt.percent(ratio)}',
+        leading: SizedBox.square(
+          dimension: 54,
+          child: Stack(
+            alignment: Alignment.center,
+            children: [
+              SizedBox.expand(
+                child: CircularProgressIndicator(
+                  value: ratio,
+                  strokeWidth: 5,
+                  strokeCap: StrokeCap.round,
+                  color: Colors.white,
+                  backgroundColor: Colors.white.withValues(alpha: 0.28),
                 ),
-                Text(
-                  context.fmt.percent(ratio),
-                  style: context.text.labelMedium?.copyWith(color: context.lux.ink2),
+              ),
+              Text(
+                context.fmt.percent(ratio),
+                style: context.text.labelMedium?.copyWith(
+                  color: Colors.white,
+                  fontWeight: FontWeight.w700,
                 ),
-              ],
-            ),
-            const SizedBox(height: Space.xxs),
-            GlowBar(value: ratio, hue: ModuleHue.goals, semanticsLabel: goal.title),
-          ],
+              ),
+            ],
+          ),
         ),
+        onTap: () => context.push(Routes.goal(goal.id)),
       ),
     );
   }
@@ -202,6 +207,8 @@ class _Section extends StatelessWidget {
           builder: (_) => const DashboardCustomizeSheet(),
         ),
         child: SectionHeader(
+          // Title edge flush with the cards below; one rhythm for every section.
+          padding: const EdgeInsets.fromLTRB(Space.md, Space.lg, Space.md, Space.sm),
           title: title,
           action: onSeeAll == null ? null : context.l10n.dashSeeAll,
           onAction: onSeeAll,
