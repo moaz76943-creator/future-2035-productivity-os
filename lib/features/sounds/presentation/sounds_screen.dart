@@ -6,6 +6,7 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/states.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../shared/widgets/module_scaffold.dart';
+import '../../engagement/presentation/share_action.dart';
 import '../../focus/presentation/focus_screen/end_tone_strip.dart';
 import '../application/sounds_controller.dart';
 import '../domain/nature_sound.dart';
@@ -49,6 +50,7 @@ class SoundsScreen extends ConsumerWidget {
     return ModuleScaffold(
       title: l10n.soundsTitle,
       hue: ModuleHue.sounds,
+      actions: const [ShareAction()],
       floatingActionButtonLocation: FloatingActionButtonLocation.centerFloat,
       floatingActionButton: mix.isSilent ? null : const SoundPlayerBar(),
       slivers: [
