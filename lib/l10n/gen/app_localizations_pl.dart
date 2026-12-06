@@ -1797,10 +1797,10 @@ class AppLocalizationsPl extends AppLocalizations {
       'Twoje dane są przechowywane tylko na tym urządzeniu i szyfrowane. Bez konta, bez analityki, bez śledzenia.';
 
   @override
-  String get settingsBackup => 'Utwórz zaszyfrowaną kopię';
+  String get backupTitle => 'Utwórz kopię zapasową moich danych';
 
   @override
-  String get settingsBackupDesc => 'Chroniona hasłem, które wybierzesz';
+  String get backupDesc => 'Kopia wszystkiego. Hasło jest opcjonalne.';
 
   @override
   String get settingsRestore => 'Przywróć z kopii';
@@ -1835,8 +1835,8 @@ class AppLocalizationsPl extends AppLocalizations {
   String get backupPasswordConfirm => 'Potwierdź hasło';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Co najmniej $count znaków. Po utracie nie da się go odzyskać.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Opcjonalne. Zostaw puste, by nie używać hasła, albo wpisz co najmniej $count znaków. Utraconego hasła nie można odzyskać.';
   }
 
   @override

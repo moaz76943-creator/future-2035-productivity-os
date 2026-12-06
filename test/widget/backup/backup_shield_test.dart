@@ -91,6 +91,8 @@ void main() {
     await tester.enterText(find.byKey(const ValueKey('backup-password-confirm')), 'long enough pw');
     await tester.tap(find.text('Create'));
     await pumpFrames(tester, 10);
+    await tester.tap(find.byKey(const Key('backupSave')));
+    await pumpFrames(tester, 4);
 
     expect(files.savedName, endsWith('.$backupExtension'));
     expect(files.savedBytes!.sublist(0, 4), BackupService.magic);
@@ -115,6 +117,42 @@ void main() {
     await pumpFrames(tester);
 
     expect(find.text('Continue'), findsOneWidget);
+    await closeEnv(tester, env);
+  });
+
+  testWidgets('a backup needs no password and can be shared to any app', (tester) async {
+    final files = FakeBackupFiles();
+    final env = TestEnv();
+    await pumpScreen(
+      tester,
+      const DecksScreen(),
+      env: env,
+      overrides: [
+        backupFilesProvider.overrideWithValue(files),
+        backupServiceProvider.overrideWithValue(
+          BackupService(
+            env.db,
+            kdf: Argon2id(memory: 256, iterations: 1, parallelism: 1, hashLength: 32),
+          ),
+        ),
+      ],
+    );
+    await settle(tester);
+
+    await tester.tap(find.byKey(const Key('backupShield')));
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('backupCenterNow')));
+    await pumpFrames(tester);
+    // Both password fields stay empty: no password.
+    await tester.tap(find.text('Create'));
+    await pumpFrames(tester, 10);
+    await tester.tap(find.byKey(const Key('backupShare')));
+    await pumpFrames(tester, 4);
+
+    expect(files.savedName, isNull);
+    expect(files.sharedName, endsWith('.$backupExtension'));
+    expect(BackupService.needsPassword(files.sharedBytes!), isFalse);
+    expect(find.byIcon(Icons.verified_user_rounded), findsOneWidget);
     await closeEnv(tester, env);
   });
 }

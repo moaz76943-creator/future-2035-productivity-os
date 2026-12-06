@@ -1758,10 +1758,10 @@ class AppLocalizationsTa extends AppLocalizations {
       'உங்கள் தரவு இந்தச் சாதனத்தில் மட்டுமே சேமிக்கப்பட்டு மறையாக்கம் செய்யப்படுகிறது. கணக்கு, பகுப்பாய்வு, கண்காணிப்பு எதுவும் இல்லை.';
 
   @override
-  String get settingsBackup => 'மறையாக்கப்பட்ட காப்புப்பிரதியை உருவாக்கு';
+  String get backupTitle => 'என் தரவை காப்புப்பிரதி எடுக்கவும்';
 
   @override
-  String get settingsBackupDesc => 'நீங்கள் தேர்ந்தெடுக்கும் கடவுச்சொல்லால் பாதுகாக்கப்படும்';
+  String get backupDesc => 'எல்லாவற்றின் ஒரு நகல். கடவுச்சொல் விருப்பமானது.';
 
   @override
   String get settingsRestore => 'காப்புப்பிரதியிலிருந்து மீட்டெடு';
@@ -1796,8 +1796,8 @@ class AppLocalizationsTa extends AppLocalizations {
   String get backupPasswordConfirm => 'கடவுச்சொல்லை உறுதிப்படுத்து';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'குறைந்தது $count எழுத்துகள். தொலைந்தால் மீட்க முடியாது.';
+  String backupPasswordOptionalHint(int count) {
+    return 'விருப்பமானது. கடவுச்சொல் வேண்டாமெனில் காலியாக விடவும், அல்லது குறைந்தது $count எழுத்துகளைப் பயன்படுத்தவும். தொலைந்த கடவுச்சொல்லை மீட்க முடியாது.';
   }
 
   @override

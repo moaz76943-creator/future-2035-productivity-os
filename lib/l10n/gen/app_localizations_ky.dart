@@ -1741,10 +1741,10 @@ class AppLocalizationsKy extends AppLocalizations {
       'Маалыматыңыз ушул түзмөктө гана сакталат жана шифрленген. Аккаунт, аналитика жана көз салуу жок.';
 
   @override
-  String get settingsBackup => 'Шифрленген камдык көчүрмө түзүү';
+  String get backupTitle => 'Маалыматтарымдын камдык көчүрмөсүн түзүү';
 
   @override
-  String get settingsBackupDesc => 'Өзүңүз тандаган сырсөз менен корголгон';
+  String get backupDesc => 'Баарынын көчүрмөсү. Сырсөз милдеттүү эмес.';
 
   @override
   String get settingsRestore => 'Камдык көчүрмөдөн калыбына келтирүү';
@@ -1779,8 +1779,8 @@ class AppLocalizationsKy extends AppLocalizations {
   String get backupPasswordConfirm => 'Сырсөздү ырастаңыз';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Кеминде $count белги. Жоголсо, калыбына келтирүүгө болбойт.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Милдеттүү эмес. Сырсөзсүз болсун десеңиз бош калтырыңыз же кеминде $count белги колдонуңуз. Жоголгон сырсөздү калыбына келтирүү мүмкүн эмес.';
   }
 
   @override

@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "સિસ્ટમ સેટિંગમાં સૂચનાઓ અવરોધિત છે.",
   "settingsPrivacy": "ગોપનીયતા અને ડેટા",
   "settingsPrivacyStatement": "તમારો ડેટા માત્ર આ ઉપકરણ પર સંગ્રહિત થાય છે અને એન્ક્રિપ્ટેડ છે. કોઈ એકાઉન્ટ, એનાલિટિક્સ કે ટ્રૅકિંગ નથી.",
-  "settingsBackup": "એન્ક્રિપ્ટેડ બૅકઅપ બનાવો",
-  "settingsBackupDesc": "તમે પસંદ કરેલા પાસવર્ડથી સુરક્ષિત",
   "settingsRestore": "બૅકઅપમાંથી પુનઃસ્થાપિત કરો",
   "settingsRestoreDesc": "આ ઉપકરણ પરનો બધો ડેટા બદલે છે",
   "settingsErase": "બધો ડેટા ભૂંસી નાખો",
@@ -505,7 +503,6 @@
   "settingsErased": "બધો ડેટા ભૂંસી નાખ્યો",
   "backupPassword": "બૅકઅપ પાસવર્ડ",
   "backupPasswordConfirm": "પાસવર્ડની પુષ્ટિ કરો",
-  "backupPasswordHint": "ઓછામાં ઓછા {count} અક્ષરો. ખોવાઈ જાય તો પાછો મેળવી શકાતો નથી.",
   "backupPasswordMismatch": "પાસવર્ડ મેળ ખાતા નથી",
   "backupPasswordShort": "પાસવર્ડ ખૂબ ટૂંકો છે",
   "backupCreating": "બૅકઅપ એન્ક્રિપ્ટ થઈ રહ્યો છે…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "તમારા કાર્ડ ગોઠવો અને સ્માર્ટ રીતે શીખો",
   "tasksAddNewButton": "નવું કાર્ય ઉમેરો",
   "focusReset": "રીસેટ",
-  "backupLast": "છેલ્લું બેકઅપ: {when}"
+  "backupLast": "છેલ્લું બેકઅપ: {when}",
+  "backupTitle": "મારા ડેટાનો બેકઅપ લો",
+  "backupDesc": "બધાની એક નકલ. પાસવર્ડ વૈકલ્પિક છે.",
+  "backupPasswordOptionalHint": "વૈકલ્પિક. પાસવર્ડ વિના રાખવા ખાલી છોડો, અથવા ઓછામાં ઓછા {count} અક્ષરો વાપરો. ગુમ થયેલો પાસવર્ડ પાછો મેળવી શકાતો નથી."
 }

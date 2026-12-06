@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "प्रणाली सेटिङमा सूचनाहरू रोकिएका छन्।",
   "settingsPrivacy": "गोपनीयता र डेटा",
   "settingsPrivacyStatement": "तपाईंको डेटा यही उपकरणमा मात्र इन्क्रिप्ट गरी भण्डारण हुन्छ। कुनै खाता, विश्लेषण वा ट्र्याकिङ छैन।",
-  "settingsBackup": "इन्क्रिप्टेड ब्याकअप बनाउनुहोस्",
-  "settingsBackupDesc": "तपाईंले छानेको पासवर्डद्वारा सुरक्षित",
   "settingsRestore": "ब्याकअपबाट पुनर्स्थापना गर्नुहोस्",
   "settingsRestoreDesc": "यस उपकरणको सबै डेटा प्रतिस्थापन गर्छ",
   "settingsErase": "सबै डेटा मेटाउनुहोस्",
@@ -505,7 +503,6 @@
   "settingsErased": "सबै डेटा मेटियो",
   "backupPassword": "ब्याकअप पासवर्ड",
   "backupPasswordConfirm": "पासवर्ड पुष्टि गर्नुहोस्",
-  "backupPasswordHint": "कम्तीमा {count} अक्षर। हराएमा पुनः प्राप्त गर्न सकिँदैन।",
   "backupPasswordMismatch": "पासवर्डहरू मिलेनन्",
   "backupPasswordShort": "पासवर्ड धेरै छोटो छ",
   "backupCreating": "ब्याकअप इन्क्रिप्ट हुँदैछ…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "आफ्ना कार्डहरू मिलाउनुहोस् र चलाखीपूर्वक सिक्नुहोस्",
   "tasksAddNewButton": "नयाँ कार्य थप्नुहोस्",
   "focusReset": "रिसेट",
-  "backupLast": "पछिल्लो ब्याकअप: {when}"
+  "backupLast": "पछिल्लो ब्याकअप: {when}",
+  "backupTitle": "मेरो डेटाको ब्याकअप लिनुहोस्",
+  "backupDesc": "सबै कुराको एउटा प्रतिलिपि। पासवर्ड ऐच्छिक छ।",
+  "backupPasswordOptionalHint": "ऐच्छिक। पासवर्ड नचाहिए भने खाली छोड्नुहोस्, वा कम्तीमा {count} अक्षर प्रयोग गर्नुहोस्। हराएको पासवर्ड फिर्ता पाउन सकिँदैन।"
 }

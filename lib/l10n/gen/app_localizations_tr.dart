@@ -1734,10 +1734,10 @@ class AppLocalizationsTr extends AppLocalizations {
       'Verilerin yalnızca bu cihazda, şifreli olarak saklanır. Hesap yok, analiz yok, takip yok.';
 
   @override
-  String get settingsBackup => 'Şifreli yedek oluştur';
+  String get backupTitle => 'Verilerimi yedekle';
 
   @override
-  String get settingsBackupDesc => 'Seçtiğin bir parolayla korunur';
+  String get backupDesc => 'Her şeyin bir kopyası. Parola isteğe bağlıdır.';
 
   @override
   String get settingsRestore => 'Yedekten geri yükle';
@@ -1772,8 +1772,8 @@ class AppLocalizationsTr extends AppLocalizations {
   String get backupPasswordConfirm => 'Parolayı onayla';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'En az $count karakter. Kaybedilirse kurtarılamaz.';
+  String backupPasswordOptionalHint(int count) {
+    return 'İsteğe bağlı. Parolasız için boş bırakın veya en az $count karakter kullanın. Kaybolan parola geri alınamaz.';
   }
 
   @override

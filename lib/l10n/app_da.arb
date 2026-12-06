@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Notifikationer er blokeret i systemindstillingerne.",
   "settingsPrivacy": "Privatliv og data",
   "settingsPrivacyStatement": "Dine data gemmes kun på denne enhed og er krypterede. Ingen konto, ingen analyse og ingen sporing.",
-  "settingsBackup": "Lav krypteret backup",
-  "settingsBackupDesc": "Beskyttet med en adgangskode, du selv vælger",
   "settingsRestore": "Gendan fra backup",
   "settingsRestoreDesc": "Erstatter alle data på enheden",
   "settingsErase": "Slet alle data",
@@ -505,7 +503,6 @@
   "settingsErased": "Alle data er slettet",
   "backupPassword": "Adgangskode til backup",
   "backupPasswordConfirm": "Bekræft adgangskoden",
-  "backupPasswordHint": "Mindst {count} tegn. Den kan ikke gendannes, hvis du mister den.",
   "backupPasswordMismatch": "Adgangskoderne er ikke ens",
   "backupPasswordShort": "Adgangskoden er for kort",
   "backupCreating": "Krypterer backup…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Organiser dine kort og lær smart",
   "tasksAddNewButton": "Tilføj ny opgave",
   "focusReset": "Nulstil",
-  "backupLast": "Seneste sikkerhedskopi: {when}"
+  "backupLast": "Seneste sikkerhedskopi: {when}",
+  "backupTitle": "Sikkerhedskopiér mine data",
+  "backupDesc": "En kopi af alt. Adgangskode er valgfri.",
+  "backupPasswordOptionalHint": "Valgfrit. Lad feltet stå tomt for ingen adgangskode, eller brug mindst {count} tegn. En mistet adgangskode kan ikke gendannes."
 }

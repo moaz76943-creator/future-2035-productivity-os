@@ -1750,10 +1750,10 @@ class AppLocalizationsBg extends AppLocalizations {
       'Данните ви се съхраняват само на това устройство и са шифровани. Без акаунт, без анализи и без проследяване.';
 
   @override
-  String get settingsBackup => 'Създаване на шифровано резервно копие';
+  String get backupTitle => 'Архивирай данните ми';
 
   @override
-  String get settingsBackupDesc => 'Защитено с парола по ваш избор';
+  String get backupDesc => 'Копие на всичко. Паролата не е задължителна.';
 
   @override
   String get settingsRestore => 'Възстановяване от резервно копие';
@@ -1788,8 +1788,8 @@ class AppLocalizationsBg extends AppLocalizations {
   String get backupPasswordConfirm => 'Потвърдете паролата';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Поне $count знака. Ако я загубите, не може да бъде възстановена.';
+  String backupPasswordOptionalHint(int count) {
+    return 'По избор. Оставете празно за без парола или използвайте поне $count символа. Изгубена парола не може да се възстанови.';
   }
 
   @override

@@ -29,7 +29,7 @@ class _BackupSuggestion extends ConsumerWidget {
       key: const Key('homeBackup'),
       tone: stale ? GlassTintCard.amber : GlassTintCard.green,
       icon: stale ? Icons.shield_outlined : Icons.verified_user_rounded,
-      title: l10n.settingsBackup,
+      title: l10n.backupTitle,
       subtitle: backupStatusLine(context, last),
       trailing: const Icon(Icons.chevron_right_rounded, color: Colors.white),
       onTap: () => showBackupCenter(context, ref),

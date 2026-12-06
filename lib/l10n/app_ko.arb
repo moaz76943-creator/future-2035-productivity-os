@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "시스템 설정에서 알림이 차단되어 있습니다.",
   "settingsPrivacy": "개인정보 및 데이터",
   "settingsPrivacyStatement": "데이터는 이 기기에만 암호화되어 저장됩니다. 계정도, 분석도, 추적도 없습니다.",
-  "settingsBackup": "암호화된 백업 만들기",
-  "settingsBackupDesc": "직접 정한 비밀번호로 보호됩니다",
   "settingsRestore": "백업에서 복원",
   "settingsRestoreDesc": "이 기기의 모든 데이터를 대체합니다",
   "settingsErase": "모든 데이터 지우기",
@@ -505,7 +503,6 @@
   "settingsErased": "모든 데이터를 지웠습니다",
   "backupPassword": "백업 비밀번호",
   "backupPasswordConfirm": "비밀번호 확인",
-  "backupPasswordHint": "최소 {count}자. 잊어버리면 복구할 수 없습니다.",
   "backupPasswordMismatch": "비밀번호가 일치하지 않습니다",
   "backupPasswordShort": "비밀번호가 너무 짧습니다",
   "backupCreating": "백업 암호화 중…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "카드를 정리하고 똑똑하게 배우세요",
   "tasksAddNewButton": "새 할 일 추가",
   "focusReset": "초기화",
-  "backupLast": "마지막 백업: {when}"
+  "backupLast": "마지막 백업: {when}",
+  "backupTitle": "내 데이터 백업",
+  "backupDesc": "모든 내용의 사본입니다. 비밀번호는 선택 사항입니다.",
+  "backupPasswordOptionalHint": "선택 사항입니다. 비밀번호 없이 만들려면 비워 두거나 {count}자 이상 입력하세요. 잃어버린 비밀번호는 복구할 수 없습니다."
 }

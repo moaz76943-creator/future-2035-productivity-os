@@ -15,7 +15,9 @@
     83 lib/app/shell/nav_icons.dart  [NavGlyphKind,NavGlyph,_NavGlyphPainter]
     86 lib/app/shell/nav_tile.dart  [NavTile]
    137 lib/core/ads/bottom_banner_ad_widget.dart  [BottomBannerAdWidget,_BottomBannerAdWidgetState]
-   373 lib/core/backup/backup_service.dart  [BackupService,BackupError,BackupException]
+    16 lib/core/backup/backup_errors.dart  [BackupError,BackupException]
+   393 lib/core/backup/backup_service.dart  [BackupService]
+    17 lib/core/backup/backup_values.dart
    193 lib/core/database/app_database.dart  [AppDatabase]
     67 lib/core/database/database_connection.dart  [CipherUnavailableException]
     98 lib/core/database/tables/goals.dart  [Goals,GoalEntries,GoalTasks]
@@ -102,12 +104,12 @@
    177 lib/features/assistant/presentation/provider_settings_sheet.dart  [ProviderSettingsSheet,_ProviderSettingsSheetState]
     58 lib/features/backup/application/auto_backup_providers.dart
     57 lib/features/backup/application/backup_status.dart
-    92 lib/features/backup/application/backup_ui.dart  [BackupSaveResult,BackupFiles,PlatformBackupFiles]
+   106 lib/features/backup/application/backup_ui.dart  [BackupSaveResult,BackupFiles,PlatformBackupFiles]
    157 lib/features/backup/data/auto_backup.dart  [AutoBackupFile,AutoBackup,AutoBackupCheckResult]
    119 lib/features/backup/presentation/auto_backup_sheet.dart  [_AutoBackupSheet,_AutoBackupSheetState]
    175 lib/features/backup/presentation/backup_center.dart  [_BackupAction,_BackupCenterSheet,_CenterRow]
-   226 lib/features/backup/presentation/backup_dialogs.dart  [_PasswordDialog,_PasswordDialogState,_EraseDialog]
-   113 lib/features/backup/presentation/backup_flows.dart
+   250 lib/features/backup/presentation/backup_dialogs.dart  [_PasswordDialog,_PasswordDialogState,BackupDestination]
+   121 lib/features/backup/presentation/backup_flows.dart
    101 lib/features/backup/presentation/backup_shield.dart  [BackupShieldButton,BackupNudgeBanner]
    219 lib/features/calendar/application/calendar_layout.dart  [CalendarView,DateRange,CalendarMath]
     66 lib/features/calendar/application/calendar_providers.dart

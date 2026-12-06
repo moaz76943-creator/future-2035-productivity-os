@@ -1781,10 +1781,10 @@ class AppLocalizationsHr extends AppLocalizations {
       'Tvoji podaci spremaju se samo na ovom uređaju i šifrirani su. Nema računa, analitike ni praćenja.';
 
   @override
-  String get settingsBackup => 'Izradi šifriranu sigurnosnu kopiju';
+  String get backupTitle => 'Napravi sigurnosnu kopiju mojih podataka';
 
   @override
-  String get settingsBackupDesc => 'Zaštićena lozinkom koju sam odabereš';
+  String get backupDesc => 'Kopija svega. Lozinka nije obavezna.';
 
   @override
   String get settingsRestore => 'Vrati iz sigurnosne kopije';
@@ -1819,8 +1819,8 @@ class AppLocalizationsHr extends AppLocalizations {
   String get backupPasswordConfirm => 'Potvrdi lozinku';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Najmanje $count znakova. Ako je izgubiš, ne može se vratiti.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Nije obavezno. Ostavite prazno za bez lozinke ili unesite najmanje $count znakova. Izgubljena lozinka ne može se povratiti.';
   }
 
   @override

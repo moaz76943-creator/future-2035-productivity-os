@@ -1765,10 +1765,10 @@ class AppLocalizationsPt extends AppLocalizations {
       'Seus dados ficam armazenados só neste aparelho, com criptografia. Sem conta, sem análises de uso e sem rastreamento.';
 
   @override
-  String get settingsBackup => 'Criar backup criptografado';
+  String get backupTitle => 'Fazer backup dos meus dados';
 
   @override
-  String get settingsBackupDesc => 'Protegido por uma senha que você escolhe';
+  String get backupDesc => 'Uma cópia de tudo. A palavra-passe é opcional.';
 
   @override
   String get settingsRestore => 'Restaurar backup';
@@ -1803,8 +1803,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get backupPasswordConfirm => 'Confirmar senha';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'No mínimo $count caracteres. Não é possível recuperá-la se você esquecer.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Opcional. Deixe em branco para não usar palavra-passe, ou use pelo menos $count caracteres. Uma palavra-passe perdida não pode ser recuperada.';
   }
 
   @override
@@ -5380,12 +5380,6 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
       'Os seus dados ficam armazenados só neste aparelho, com encriptação. Sem conta, sem análises de uso e sem monitorização.';
 
   @override
-  String get settingsBackup => 'Criar backup encriptado';
-
-  @override
-  String get settingsBackupDesc => 'Protegido por uma palavra-passe que escolhe';
-
-  @override
   String settingsEraseConfirmBody(String word) {
     return 'Todas as tarefas, notas, cartões, metas, hábitos, eventos e sessões serão eliminados permanentemente. Escreva $word para confirmar.';
   }
@@ -5395,11 +5389,6 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
 
   @override
   String get backupPasswordConfirm => 'Confirmar palavra-passe';
-
-  @override
-  String backupPasswordHint(int count) {
-    return 'No mínimo $count caracteres. Não é possível recuperá-la se esquecer.';
-  }
 
   @override
   String get backupPasswordMismatch => 'As palavras-passe não coincidem';

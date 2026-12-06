@@ -209,7 +209,7 @@ void main() {
     });
   }
 
-  testWidgets('create backup validates password then saves an encrypted file', (tester) async {
+  testWidgets('create backup validates an optional password then saves the file', (tester) async {
     final files = FakeBackupFiles();
     final env2 = TestEnv();
     await pumpScreen(
@@ -246,8 +246,12 @@ void main() {
     await tester.enterText(find.byKey(const ValueKey('backup-password-confirm')), 'long enough pw');
     await tester.tap(find.text(en.actionCreate));
     await pumpFrames(tester, 10);
+    // The finished backup goes where the user chooses: here, onto the phone.
+    await tester.tap(find.byKey(const Key('backupSave')));
+    await pumpFrames(tester, 4);
     expect(files.savedName, 'future-os-20261116.f35b');
     expect(files.savedBytes!.sublist(0, 4), BackupService.magic);
+    expect(BackupService.needsPassword(files.savedBytes!), isTrue);
     expect(find.text(en.backupSaved), findsOneWidget);
     await closeEnv(tester, env2);
   });

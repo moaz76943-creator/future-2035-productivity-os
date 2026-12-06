@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Upozornenia sú zablokované v nastaveniach systému.",
   "settingsPrivacy": "Súkromie a údaje",
   "settingsPrivacyStatement": "Vaše údaje sú uložené len v tomto zariadení a sú šifrované. Žiadny účet, žiadna analytika ani sledovanie.",
-  "settingsBackup": "Vytvoriť šifrovanú zálohu",
-  "settingsBackupDesc": "Chránené heslom, ktoré si zvolíte",
   "settingsRestore": "Obnoviť zo zálohy",
   "settingsRestoreDesc": "Nahradí všetky údaje v tomto zariadení",
   "settingsErase": "Vymazať všetky údaje",
@@ -505,7 +503,6 @@
   "settingsErased": "Všetky údaje vymazané",
   "backupPassword": "Heslo zálohy",
   "backupPasswordConfirm": "Potvrďte heslo",
-  "backupPasswordHint": "Aspoň {count} znakov. Ak ho stratíte, nedá sa obnoviť.",
   "backupPasswordMismatch": "Heslá sa nezhodujú",
   "backupPasswordShort": "Heslo je príliš krátke",
   "backupCreating": "Šifruje sa záloha…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Usporiadaj si karty a uč sa múdro",
   "tasksAddNewButton": "Pridať novú úlohu",
   "focusReset": "Obnoviť",
-  "backupLast": "Posledná záloha: {when}"
+  "backupLast": "Posledná záloha: {when}",
+  "backupTitle": "Zálohovať moje údaje",
+  "backupDesc": "Kópia všetkého. Heslo je voliteľné.",
+  "backupPasswordOptionalHint": "Voliteľné. Nechajte prázdne pre zálohu bez hesla alebo zadajte aspoň {count} znakov. Stratené heslo sa nedá obnoviť."
 }

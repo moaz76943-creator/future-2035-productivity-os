@@ -1683,10 +1683,10 @@ class AppLocalizationsBn extends AppLocalizations {
       'আপনার ডেটা শুধু এই ডিভাইসে এনক্রিপ্ট করে রাখা হয়। কোনো অ্যাকাউন্ট, বিশ্লেষণ বা ট্র্যাকিং নেই।';
 
   @override
-  String get settingsBackup => 'এনক্রিপ্টেড ব্যাকআপ তৈরি করুন';
+  String get backupTitle => 'আমার ডেটার ব্যাকআপ নিন';
 
   @override
-  String get settingsBackupDesc => 'আপনার বেছে নেওয়া পাসওয়ার্ডে সুরক্ষিত';
+  String get backupDesc => 'সবকিছুর একটি কপি। পাসওয়ার্ড ঐচ্ছিক।';
 
   @override
   String get settingsRestore => 'ব্যাকআপ থেকে ফিরিয়ে আনুন';
@@ -1721,8 +1721,8 @@ class AppLocalizationsBn extends AppLocalizations {
   String get backupPasswordConfirm => 'পাসওয়ার্ড নিশ্চিত করুন';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'অন্তত $countটি অক্ষর। হারালে আর ফেরত পাওয়া যাবে না।';
+  String backupPasswordOptionalHint(int count) {
+    return 'ঐচ্ছিক। পাসওয়ার্ড ছাড়া রাখতে ফাঁকা রাখুন, অথবা কমপক্ষে $countটি অক্ষর দিন। হারানো পাসওয়ার্ড ফেরত পাওয়া যায় না।';
   }
 
   @override

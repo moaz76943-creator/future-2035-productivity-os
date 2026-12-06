@@ -1744,10 +1744,10 @@ class AppLocalizationsDa extends AppLocalizations {
       'Dine data gemmes kun på denne enhed og er krypterede. Ingen konto, ingen analyse og ingen sporing.';
 
   @override
-  String get settingsBackup => 'Lav krypteret backup';
+  String get backupTitle => 'Sikkerhedskopiér mine data';
 
   @override
-  String get settingsBackupDesc => 'Beskyttet med en adgangskode, du selv vælger';
+  String get backupDesc => 'En kopi af alt. Adgangskode er valgfri.';
 
   @override
   String get settingsRestore => 'Gendan fra backup';
@@ -1782,8 +1782,8 @@ class AppLocalizationsDa extends AppLocalizations {
   String get backupPasswordConfirm => 'Bekræft adgangskoden';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Mindst $count tegn. Den kan ikke gendannes, hvis du mister den.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Valgfrit. Lad feltet stå tomt for ingen adgangskode, eller brug mindst $count tegn. En mistet adgangskode kan ikke gendannes.';
   }
 
   @override

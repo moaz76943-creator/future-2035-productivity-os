@@ -1742,10 +1742,10 @@ class AppLocalizationsUz extends AppLocalizations {
       'Maʼlumotlaringiz faqat shu qurilmada saqlanadi va shifrlangan. Hisob, tahlil va kuzatuv yoʻq.';
 
   @override
-  String get settingsBackup => 'Shifrlangan zaxira nusxa yaratish';
+  String get backupTitle => 'Ma’lumotlarimni zaxiralash';
 
   @override
-  String get settingsBackupDesc => 'Oʻzingiz tanlagan parol bilan himoyalangan';
+  String get backupDesc => 'Hamma narsaning nusxasi. Parol majburiy emas.';
 
   @override
   String get settingsRestore => 'Zaxira nusxadan tiklash';
@@ -1780,8 +1780,8 @@ class AppLocalizationsUz extends AppLocalizations {
   String get backupPasswordConfirm => 'Parolni tasdiqlang';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Kamida $count ta belgi. Yoʻqolsa, tiklab boʻlmaydi.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Majburiy emas. Parolsiz uchun bo‘sh qoldiring yoki kamida $count ta belgi kiriting. Yo‘qolgan parolni tiklab bo‘lmaydi.';
   }
 
   @override

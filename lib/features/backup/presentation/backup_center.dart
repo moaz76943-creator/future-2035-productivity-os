@@ -42,7 +42,7 @@ Future<void> showBackupCenter(BuildContext context, WidgetRef ref) async {
 
 /// "Last backup: …" for a saved file, or the plain promise when there is none.
 String backupStatusLine(BuildContext context, DateTime? last) => last == null
-    ? context.l10n.settingsBackupDesc
+    ? context.l10n.backupDesc
     : context.l10n.backupLast(context.fmt.dateTime(last));
 
 class _BackupCenterSheet extends ConsumerWidget {
@@ -61,7 +61,7 @@ class _BackupCenterSheet extends ConsumerWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             GlassSheetHeader(
-              title: l10n.settingsBackup,
+              title: l10n.backupTitle,
               subtitle: backupStatusLine(context, last),
               icon: stale ? Icons.shield_outlined : Icons.verified_user_rounded,
               tone: stale ? _amber : _green,
@@ -70,8 +70,8 @@ class _BackupCenterSheet extends ConsumerWidget {
             FilledButton.icon(
               key: const Key('backupCenterNow'),
               style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(52)),
-              icon: const Icon(Icons.lock_rounded),
-              label: Text(l10n.settingsBackup),
+              icon: const Icon(Icons.backup_rounded),
+              label: Text(l10n.backupTitle),
               onPressed: () => Navigator.pop(context, _BackupAction.create),
             ),
             const SizedBox(height: Space.sm),
@@ -160,7 +160,7 @@ class BackupStatusCard extends ConsumerWidget {
               mainAxisSize: MainAxisSize.min,
               children: [
                 Text(
-                  l10n.settingsBackup,
+                  l10n.backupTitle,
                   style: context.text.titleMedium?.copyWith(fontWeight: FontWeight.w800),
                 ),
                 Text(backupStatusLine(context, last), style: context.text.bodySmall),

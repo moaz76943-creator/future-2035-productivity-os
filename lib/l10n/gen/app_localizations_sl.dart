@@ -1804,10 +1804,10 @@ class AppLocalizationsSl extends AppLocalizations {
       'Vaši podatki so shranjeni samo v tej napravi in so šifrirani. Brez računa, brez analitike in brez sledenja.';
 
   @override
-  String get settingsBackup => 'Ustvari šifrirano varnostno kopijo';
+  String get backupTitle => 'Varnostno kopiraj moje podatke';
 
   @override
-  String get settingsBackupDesc => 'Zaščiteno z geslom, ki ga izberete sami';
+  String get backupDesc => 'Kopija vsega. Geslo ni obvezno.';
 
   @override
   String get settingsRestore => 'Obnovi iz varnostne kopije';
@@ -1842,8 +1842,8 @@ class AppLocalizationsSl extends AppLocalizations {
   String get backupPasswordConfirm => 'Potrdite geslo';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Vsaj $count znakov. Če ga izgubite, ga ni mogoče obnoviti.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Neobvezno. Pustite prazno za brez gesla ali uporabite vsaj $count znakov. Izgubljenega gesla ni mogoče obnoviti.';
   }
 
   @override

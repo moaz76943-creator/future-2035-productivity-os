@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "الإشعارات محظورة في إعدادات النظام.",
   "settingsPrivacy": "الخصوصية والبيانات",
   "settingsPrivacyStatement": "تُخزَّن بياناتك على هذا الجهاز فقط وهي مشفّرة. لا حساب، ولا تحليلات، ولا تتبّع.",
-  "settingsBackup": "إنشاء نسخة احتياطية مشفّرة",
-  "settingsBackupDesc": "محمية بكلمة مرور تختارها",
   "settingsRestore": "الاستعادة من نسخة احتياطية",
   "settingsRestoreDesc": "تستبدل كل البيانات على هذا الجهاز",
   "settingsErase": "مسح كل البيانات",
@@ -505,7 +503,6 @@
   "settingsErased": "مُسحت كل البيانات",
   "backupPassword": "كلمة مرور النسخة الاحتياطية",
   "backupPasswordConfirm": "تأكيد كلمة المرور",
-  "backupPasswordHint": "{count} أحرف على الأقل. لا يمكن استرجاعها إذا فُقدت.",
   "backupPasswordMismatch": "كلمتا المرور غير متطابقتين",
   "backupPasswordShort": "كلمة المرور قصيرة جدًا",
   "backupCreating": "جارٍ تشفير النسخة الاحتياطية…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "نظّم بطاقاتك وتعلّم بذكاء",
   "tasksAddNewButton": "إضافة مهمة جديدة",
   "focusReset": "إعادة تعيين",
-  "backupLast": "آخر نسخة احتياطية: {when}"
+  "backupLast": "آخر نسخة احتياطية: {when}",
+  "backupTitle": "احفظ نسخة من بياناتي",
+  "backupDesc": "نسخة من كل شيء. كلمة المرور اختيارية.",
+  "backupPasswordOptionalHint": "اختياري. اتركها فارغة بدون كلمة مرور، أو استخدم {count} أحرف على الأقل. لا يمكن استرجاع كلمة مرور مفقودة."
 }

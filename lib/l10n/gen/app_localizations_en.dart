@@ -1737,10 +1737,10 @@ class AppLocalizationsEn extends AppLocalizations {
       'Your data is stored only on this device and encrypted. There is no account, no analytics and no tracking.';
 
   @override
-  String get settingsBackup => 'Create encrypted backup';
+  String get backupTitle => 'Back up my data';
 
   @override
-  String get settingsBackupDesc => 'Protected with a password you choose';
+  String get backupDesc => 'A copy of everything. A password is optional.';
 
   @override
   String get settingsRestore => 'Restore from backup';
@@ -1775,8 +1775,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get backupPasswordConfirm => 'Confirm password';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'At least $count characters. It cannot be recovered if lost.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Optional. Leave empty for no password, or use at least $count characters. A lost password cannot be recovered.';
   }
 
   @override

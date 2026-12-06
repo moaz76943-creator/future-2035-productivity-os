@@ -1783,10 +1783,10 @@ class AppLocalizationsCs extends AppLocalizations {
       'Vaše data jsou uložena jen v tomto zařízení a jsou šifrovaná. Žádný účet, žádná analytika ani sledování.';
 
   @override
-  String get settingsBackup => 'Vytvořit šifrovanou zálohu';
+  String get backupTitle => 'Zálohovat moje data';
 
   @override
-  String get settingsBackupDesc => 'Chráněno heslem, které si zvolíte';
+  String get backupDesc => 'Kopie všeho. Heslo je volitelné.';
 
   @override
   String get settingsRestore => 'Obnovit ze zálohy';
@@ -1821,8 +1821,8 @@ class AppLocalizationsCs extends AppLocalizations {
   String get backupPasswordConfirm => 'Potvrďte heslo';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Alespoň $count znaků. Pokud ho ztratíte, nelze ho obnovit.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Volitelné. Nechte prázdné pro zálohu bez hesla, nebo zadejte alespoň $count znaků. Ztracené heslo nelze obnovit.';
   }
 
   @override

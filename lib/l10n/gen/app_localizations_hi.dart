@@ -1744,10 +1744,10 @@ class AppLocalizationsHi extends AppLocalizations {
       'आपका डेटा केवल इसी डिवाइस पर एन्क्रिप्ट करके संग्रहीत है। कोई खाता नहीं, कोई एनालिटिक्स नहीं और कोई ट्रैकिंग नहीं।';
 
   @override
-  String get settingsBackup => 'एन्क्रिप्टेड बैकअप बनाएँ';
+  String get backupTitle => 'मेरे डेटा का बैकअप लें';
 
   @override
-  String get settingsBackupDesc => 'आपके चुने पासवर्ड से सुरक्षित';
+  String get backupDesc => 'सब कुछ की एक कॉपी। पासवर्ड वैकल्पिक है।';
 
   @override
   String get settingsRestore => 'बैकअप से पुनर्स्थापित करें';
@@ -1782,8 +1782,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get backupPasswordConfirm => 'पासवर्ड की पुष्टि करें';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'कम से कम $count अक्षर। खो जाने पर इसे वापस नहीं पाया जा सकता।';
+  String backupPasswordOptionalHint(int count) {
+    return 'वैकल्पिक। बिना पासवर्ड के लिए खाली छोड़ें, या कम से कम $count अक्षर रखें। खोया हुआ पासवर्ड वापस नहीं पाया जा सकता।';
   }
 
   @override

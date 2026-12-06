@@ -1744,10 +1744,10 @@ class AppLocalizationsNb extends AppLocalizations {
       'Dataene dine lagres bare på denne enheten og er kryptert. Ingen konto, ingen analyse og ingen sporing.';
 
   @override
-  String get settingsBackup => 'Lag kryptert sikkerhetskopi';
+  String get backupTitle => 'Sikkerhetskopier dataene mine';
 
   @override
-  String get settingsBackupDesc => 'Beskyttet med et passord du velger selv';
+  String get backupDesc => 'En kopi av alt. Passord er valgfritt.';
 
   @override
   String get settingsRestore => 'Gjenopprett fra sikkerhetskopi';
@@ -1782,8 +1782,8 @@ class AppLocalizationsNb extends AppLocalizations {
   String get backupPasswordConfirm => 'Bekreft passordet';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Minst $count tegn. Det kan ikke gjenopprettes hvis du mister det.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Valgfritt. La stå tomt for ikke å bruke passord, eller bruk minst $count tegn. Et mistet passord kan ikke gjenopprettes.';
   }
 
   @override

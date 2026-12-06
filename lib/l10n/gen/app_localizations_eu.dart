@@ -1763,10 +1763,10 @@ class AppLocalizationsEu extends AppLocalizations {
       'Zure datuak gailu honetan bakarrik gordetzen dira eta zifratuta daude. Ez dago konturik, analitikarik ez jarraipenik.';
 
   @override
-  String get settingsBackup => 'Sortu babeskopia zifratua';
+  String get backupTitle => 'Egin nire datuen babeskopia';
 
   @override
-  String get settingsBackupDesc => 'Zuk aukeratutako pasahitz batez babestua';
+  String get backupDesc => 'Dena kopiatzen da. Pasahitza aukerakoa da.';
 
   @override
   String get settingsRestore => 'Leheneratu babeskopiatik';
@@ -1801,8 +1801,8 @@ class AppLocalizationsEu extends AppLocalizations {
   String get backupPasswordConfirm => 'Berretsi pasahitza';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Gutxienez $count karaktere. Galtzen baduzu, ezin da berreskuratu.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Aukerakoa. Utzi hutsik pasahitzik ez nahi baduzu, edo erabili gutxienez $count karaktere. Galdutako pasahitza ezin da berreskuratu.';
   }
 
   @override
