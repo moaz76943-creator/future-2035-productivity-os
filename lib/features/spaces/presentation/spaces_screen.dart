@@ -167,7 +167,7 @@ class SpacesScreen extends ConsumerWidget {
                   Space.page,
                   Space.xl,
                   Space.page,
-                  ShellScope.navHeight + MediaQuery.viewPaddingOf(context).bottom + Space.lg,
+                  ShellScope.navHeightOf(context) + MediaQuery.viewPaddingOf(context).bottom + Space.lg,
                 ),
                 sliver: Builder(
                   builder: (context) {

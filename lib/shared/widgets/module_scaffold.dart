@@ -110,7 +110,7 @@ class ModuleScaffold extends StatelessWidget {
 /// floating button, the app's bottom bar and the system bar (never under them).
 double _endSpace(BuildContext context, {required bool fab}) {
   final system = MediaQuery.viewPaddingOf(context).bottom;
-  final shell = ShellScope.of(context) ? ShellScope.navHeight + Space.md : 0.0;
+  final shell = ShellScope.of(context) ? ShellScope.navHeightOf(context) + Space.md : 0.0;
   // Floating button (56) + Scaffold's 16px margin + a calm gap.
   final button = fab ? 56.0 + 16 + Space.md : Space.lg;
   return math.max(176.0, shell + button) + system;
