@@ -26,7 +26,7 @@ class BackupShieldButton extends ConsumerWidget {
     return GlassCircleButton(
       key: const Key('backupShield'),
       semanticLabel: l10n.settingsBackup,
-      onPressed: () => showBackupCenter(context),
+      onPressed: () => showBackupCenter(context, ref),
       icon: Stack(
         clipBehavior: Clip.none,
         alignment: Alignment.center,
