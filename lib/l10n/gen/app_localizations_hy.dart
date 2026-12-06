@@ -1741,10 +1741,10 @@ class AppLocalizationsHy extends AppLocalizations {
       'Ձեր տվյալները պահվում են միայն այս սարքում և գաղտնագրված են։ Հաշիվ, վերլուծություն կամ հետևում չկա։';
 
   @override
-  String get settingsBackup => 'Ստեղծել գաղտնագրված պահուստային պատճեն';
+  String get backupTitle => 'Պահուստավորել իմ տվյալները';
 
   @override
-  String get settingsBackupDesc => 'Պաշտպանված է ձեր ընտրած գաղտնաբառով';
+  String get backupDesc => 'Ամեն ինչի պատճենը։ Գաղտնաբառը պարտադիր չէ։';
 
   @override
   String get settingsRestore => 'Վերականգնել պահուստային պատճենից';
@@ -1779,8 +1779,8 @@ class AppLocalizationsHy extends AppLocalizations {
   String get backupPasswordConfirm => 'Հաստատեք գաղտնաբառը';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Առնվազն $count նիշ։ Կորցնելու դեպքում հնարավոր չէ վերականգնել։';
+  String backupPasswordOptionalHint(int count) {
+    return 'Ըստ ցանկության։ Թողեք դատարկ՝ առանց գաղտնաբառի, կամ օգտագործեք առնվազն $count նիշ։ Կորած գաղտնաբառը հնարավոր չէ վերականգնել։';
   }
 
   @override

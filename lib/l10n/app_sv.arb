@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Aviseringar är blockerade i systeminställningarna.",
   "settingsPrivacy": "Integritet och data",
   "settingsPrivacyStatement": "Dina data lagras bara på den här enheten och är krypterade. Inget konto, ingen analys och ingen spårning.",
-  "settingsBackup": "Skapa krypterad säkerhetskopia",
-  "settingsBackupDesc": "Skyddad med ett lösenord du själv väljer",
   "settingsRestore": "Återställ från säkerhetskopia",
   "settingsRestoreDesc": "Ersätter all data på enheten",
   "settingsErase": "Radera all data",
@@ -505,7 +503,6 @@
   "settingsErased": "All data raderad",
   "backupPassword": "Lösenord för säkerhetskopian",
   "backupPasswordConfirm": "Bekräfta lösenordet",
-  "backupPasswordHint": "Minst {count} tecken. Det går inte att återfå om du glömmer det.",
   "backupPasswordMismatch": "Lösenorden matchar inte",
   "backupPasswordShort": "Lösenordet är för kort",
   "backupCreating": "Krypterar säkerhetskopian…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Ordna dina kort och lär dig smart",
   "tasksAddNewButton": "Lägg till ny uppgift",
   "focusReset": "Återställ",
-  "backupLast": "Senaste säkerhetskopia: {when}"
+  "backupLast": "Senaste säkerhetskopia: {when}",
+  "backupTitle": "Säkerhetskopiera mina data",
+  "backupDesc": "En kopia av allt. Lösenord är valfritt.",
+  "backupPasswordOptionalHint": "Valfritt. Lämna tomt för inget lösenord, eller använd minst {count} tecken. Ett förlorat lösenord kan inte återställas."
 }

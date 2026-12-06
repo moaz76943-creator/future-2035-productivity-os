@@ -1767,10 +1767,10 @@ class AppLocalizationsFr extends AppLocalizations {
       'Vos données sont stockées uniquement sur cet appareil, et chiffrées. Pas de compte, pas d’analyse d’usage, pas de suivi.';
 
   @override
-  String get settingsBackup => 'Créer une sauvegarde chiffrée';
+  String get backupTitle => 'Sauvegarder mes données';
 
   @override
-  String get settingsBackupDesc => 'Protégée par un mot de passe de votre choix';
+  String get backupDesc => 'Une copie de tout. Le mot de passe est facultatif.';
 
   @override
   String get settingsRestore => 'Restaurer une sauvegarde';
@@ -1805,8 +1805,8 @@ class AppLocalizationsFr extends AppLocalizations {
   String get backupPasswordConfirm => 'Confirmer le mot de passe';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Au moins $count caractères. Il ne pourra pas être récupéré en cas de perte.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Facultatif. Laissez vide pour aucun mot de passe, ou utilisez au moins $count caractères. Un mot de passe perdu est irrécupérable.';
   }
 
   @override

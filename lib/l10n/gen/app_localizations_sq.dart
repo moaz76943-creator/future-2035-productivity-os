@@ -1741,10 +1741,10 @@ class AppLocalizationsSq extends AppLocalizations {
       'Të dhënat e tua ruhen vetëm në këtë pajisje dhe janë të enkriptuara. Nuk ka llogari, analitikë apo gjurmim.';
 
   @override
-  String get settingsBackup => 'Krijo kopje rezervë të enkriptuar';
+  String get backupTitle => 'Bëj kopje rezervë të të dhënave të mia';
 
   @override
-  String get settingsBackupDesc => 'E mbrojtur me fjalëkalim që zgjedh ti';
+  String get backupDesc => 'Një kopje e gjithçkaje. Fjalëkalimi është opsional.';
 
   @override
   String get settingsRestore => 'Rikthe nga kopja rezervë';
@@ -1779,8 +1779,8 @@ class AppLocalizationsSq extends AppLocalizations {
   String get backupPasswordConfirm => 'Konfirmo fjalëkalimin';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Të paktën $count karaktere. Nuk mund të rikthehet nëse humbet.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Opsionale. Lëreni bosh për pa fjalëkalim ose përdorni të paktën $count karaktere. Fjalëkalimi i humbur nuk mund të rikthehet.';
   }
 
   @override

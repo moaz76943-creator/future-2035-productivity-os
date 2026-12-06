@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Las notificaciones están bloqueadas en los ajustes del sistema.",
   "settingsPrivacy": "Privacidad y datos",
   "settingsPrivacyStatement": "Tus datos se guardan solo en este dispositivo y están cifrados. Sin cuenta, sin analíticas y sin rastreo.",
-  "settingsBackup": "Crear copia de seguridad cifrada",
-  "settingsBackupDesc": "Protegida con una contraseña que tú eliges",
   "settingsRestore": "Restaurar desde copia de seguridad",
   "settingsRestoreDesc": "Reemplaza todos los datos de este dispositivo",
   "settingsErase": "Borrar todos los datos",
@@ -505,7 +503,6 @@
   "settingsErased": "Se borraron todos los datos",
   "backupPassword": "Contraseña de la copia",
   "backupPasswordConfirm": "Confirmar contraseña",
-  "backupPasswordHint": "Al menos {count} caracteres. Si la pierdes, no se puede recuperar.",
   "backupPasswordMismatch": "Las contraseñas no coinciden",
   "backupPasswordShort": "La contraseña es demasiado corta",
   "backupCreating": "Cifrando copia de seguridad…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Organiza tus tarjetas y aprende de forma inteligente",
   "tasksAddNewButton": "Añadir nueva tarea",
   "focusReset": "Reiniciar",
-  "backupLast": "Última copia de seguridad: {when}"
+  "backupLast": "Última copia de seguridad: {when}",
+  "backupTitle": "Hacer copia de seguridad de mis datos",
+  "backupDesc": "Una copia de todo. La contraseña es opcional.",
+  "backupPasswordOptionalHint": "Opcional. Déjalo vacío para no usar contraseña, o usa al menos {count} caracteres. Una contraseña perdida no se puede recuperar."
 }

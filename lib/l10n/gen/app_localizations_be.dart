@@ -1809,10 +1809,10 @@ class AppLocalizationsBe extends AppLocalizations {
       'Вашы даныя захоўваюцца толькі на гэтай прыладзе і зашыфраваны. Няма ўліковага запісу, аналітыкі і адсочвання.';
 
   @override
-  String get settingsBackup => 'Стварыць зашыфраваную рэзервовую копію';
+  String get backupTitle => 'Зрабіць рэзервовую копію даных';
 
   @override
-  String get settingsBackupDesc => 'Абаронена паролем, які вы выбіраеце';
+  String get backupDesc => 'Копія ўсяго. Пароль неабавязковы.';
 
   @override
   String get settingsRestore => 'Аднавіць з рэзервовай копіі';
@@ -1847,8 +1847,8 @@ class AppLocalizationsBe extends AppLocalizations {
   String get backupPasswordConfirm => 'Пацвердзіце пароль';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Не менш за $count сімвалаў. Калі страціце, аднавіць яго немагчыма.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Неабавязкова. Пакіньце пустым — без пароля, або ўвядзіце мінімум $count сімвалаў. Згублены пароль аднавіць нельга.';
   }
 
   @override

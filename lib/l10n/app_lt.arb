@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Pranešimai užblokuoti sistemos nustatymuose.",
   "settingsPrivacy": "Privatumas ir duomenys",
   "settingsPrivacyStatement": "Jūsų duomenys laikomi tik šiame įrenginyje ir yra užšifruoti. Nėra paskyros, analitikos ar sekimo.",
-  "settingsBackup": "Sukurti užšifruotą atsarginę kopiją",
-  "settingsBackupDesc": "Apsaugota jūsų pasirinktu slaptažodžiu",
   "settingsRestore": "Atkurti iš atsarginės kopijos",
   "settingsRestoreDesc": "Pakeičia visus šio įrenginio duomenis",
   "settingsErase": "Ištrinti visus duomenis",
@@ -505,7 +503,6 @@
   "settingsErased": "Visi duomenys ištrinti",
   "backupPassword": "Atsarginės kopijos slaptažodis",
   "backupPasswordConfirm": "Patvirtinkite slaptažodį",
-  "backupPasswordHint": "Ne mažiau kaip {count} simbolių. Pamiršto jo atkurti neįmanoma.",
   "backupPasswordMismatch": "Slaptažodžiai nesutampa",
   "backupPasswordShort": "Slaptažodis per trumpas",
   "backupCreating": "Šifruojama atsarginė kopija…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Sutvarkyk savo korteles ir mokykis išmaniai",
   "tasksAddNewButton": "Pridėti naują užduotį",
   "focusReset": "Atstatyti",
-  "backupLast": "Paskutinė atsarginė kopija: {when}"
+  "backupLast": "Paskutinė atsarginė kopija: {when}",
+  "backupTitle": "Sukurti mano duomenų atsarginę kopiją",
+  "backupDesc": "Visko kopija. Slaptažodis neprivalomas.",
+  "backupPasswordOptionalHint": "Neprivaloma. Palikite tuščią, jei slaptažodžio nereikia, arba naudokite bent {count} simbolius. Pamiršto slaptažodžio atkurti neįmanoma."
 }

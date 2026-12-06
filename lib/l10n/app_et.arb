@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Märguanded on süsteemiseadetes blokeeritud.",
   "settingsPrivacy": "Privaatsus ja andmed",
   "settingsPrivacyStatement": "Teie andmeid hoitakse ainult selles seadmes ja need on krüpteeritud. Kontot, analüütikat ega jälgimist pole.",
-  "settingsBackup": "Loo krüpteeritud varukoopia",
-  "settingsBackupDesc": "Kaitstud teie valitud parooliga",
   "settingsRestore": "Taasta varukoopiast",
   "settingsRestoreDesc": "Asendab kõik selle seadme andmed",
   "settingsErase": "Kustuta kõik andmed",
@@ -505,7 +503,6 @@
   "settingsErased": "Kõik andmed on kustutatud",
   "backupPassword": "Varukoopia parool",
   "backupPasswordConfirm": "Kinnitage parool",
-  "backupPasswordHint": "Vähemalt {count} märki. Kaotsimineku korral seda taastada ei saa.",
   "backupPasswordMismatch": "Paroolid ei kattu",
   "backupPasswordShort": "Parool on liiga lühike",
   "backupCreating": "Varukoopia krüpteerimine…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Korrasta oma kaardid ja õpi nutikalt",
   "tasksAddNewButton": "Lisa uus ülesanne",
   "focusReset": "Lähtesta",
-  "backupLast": "Viimane varukoopia: {when}"
+  "backupLast": "Viimane varukoopia: {when}",
+  "backupTitle": "Varunda minu andmed",
+  "backupDesc": "Koopia kõigest. Parool on valikuline.",
+  "backupPasswordOptionalHint": "Valikuline. Jäta tühjaks, kui parooli ei soovi, või kasuta vähemalt {count} märki. Kaotatud parooli ei saa taastada."
 }

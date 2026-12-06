@@ -1742,10 +1742,10 @@ class AppLocalizationsSv extends AppLocalizations {
       'Dina data lagras bara på den här enheten och är krypterade. Inget konto, ingen analys och ingen spårning.';
 
   @override
-  String get settingsBackup => 'Skapa krypterad säkerhetskopia';
+  String get backupTitle => 'Säkerhetskopiera mina data';
 
   @override
-  String get settingsBackupDesc => 'Skyddad med ett lösenord du själv väljer';
+  String get backupDesc => 'En kopia av allt. Lösenord är valfritt.';
 
   @override
   String get settingsRestore => 'Återställ från säkerhetskopia';
@@ -1780,8 +1780,8 @@ class AppLocalizationsSv extends AppLocalizations {
   String get backupPasswordConfirm => 'Bekräfta lösenordet';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Minst $count tecken. Det går inte att återfå om du glömmer det.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Valfritt. Lämna tomt för inget lösenord, eller använd minst $count tecken. Ett förlorat lösenord kan inte återställas.';
   }
 
   @override

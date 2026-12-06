@@ -1689,10 +1689,10 @@ class AppLocalizationsMs extends AppLocalizations {
       'Data anda disimpan hanya pada peranti ini dan disulitkan. Tiada akaun, tiada analitik dan tiada penjejakan.';
 
   @override
-  String get settingsBackup => 'Cipta sandaran yang disulitkan';
+  String get backupTitle => 'Sandarkan data saya';
 
   @override
-  String get settingsBackupDesc => 'Dilindungi dengan kata laluan pilihan anda';
+  String get backupDesc => 'Salinan semuanya. Kata laluan adalah pilihan.';
 
   @override
   String get settingsRestore => 'Pulihkan daripada sandaran';
@@ -1727,8 +1727,8 @@ class AppLocalizationsMs extends AppLocalizations {
   String get backupPasswordConfirm => 'Sahkan kata laluan';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Sekurang-kurangnya $count aksara. Ia tidak dapat dipulihkan jika hilang.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Pilihan. Biarkan kosong tanpa kata laluan, atau gunakan sekurang-kurangnya $count aksara. Kata laluan yang hilang tidak boleh dipulihkan.';
   }
 
   @override

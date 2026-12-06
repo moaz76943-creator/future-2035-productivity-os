@@ -38,6 +38,7 @@ class GlassTintCard extends StatelessWidget {
   static const Color violet = Color(0xFF7D70E0);
   static const Color rose = Color(0xFFD9689A);
   static const Color green = Color(0xFF34B88A);
+  static const Color amber = Color(0xFFDD8A2B);
 
   @override
   Widget build(BuildContext context) {

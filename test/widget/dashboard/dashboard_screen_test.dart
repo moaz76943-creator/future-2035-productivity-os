@@ -32,6 +32,22 @@ void main() {
     });
   }
 
+  testWidgets('home shows the backup and invite cards under the suggestion', (tester) async {
+    final env = TestEnv();
+    await pumpScreen(tester, const DashboardScreen(), env: env);
+    await settle(tester);
+    await tester.scrollUntilVisible(find.byKey(const Key('homeInvite')), 300);
+    expect(find.byKey(const Key('homeInvite')), findsOneWidget);
+    await tester.scrollUntilVisible(find.byKey(const Key('homeBackup')), -300);
+    // Amber (no backup file yet) until one is saved.
+    expect(find.byIcon(Icons.shield_outlined), findsWidgets);
+    await tester.tap(find.byKey(const Key('homeBackup')));
+    await settle(tester);
+    expect(find.byKey(const Key('backupCenterNow')), findsOneWidget);
+    expect(tester.takeException(), isNull);
+    await env.dispose();
+  });
+
   testWidgets('customize sheet hides a section and persists it', (tester) async {
     final env = TestEnv();
     await pumpScreen(tester, const DashboardScreen(), env: env);

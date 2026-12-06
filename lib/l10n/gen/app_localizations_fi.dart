@@ -1752,10 +1752,10 @@ class AppLocalizationsFi extends AppLocalizations {
       'Tietosi tallennetaan vain tälle laitteelle salattuina. Ei tiliä, ei analytiikkaa eikä seurantaa.';
 
   @override
-  String get settingsBackup => 'Luo salattu varmuuskopio';
+  String get backupTitle => 'Varmuuskopioi tietoni';
 
   @override
-  String get settingsBackupDesc => 'Suojattu itse valitsemallasi salasanalla';
+  String get backupDesc => 'Kopio kaikesta. Salasana on valinnainen.';
 
   @override
   String get settingsRestore => 'Palauta varmuuskopiosta';
@@ -1790,8 +1790,8 @@ class AppLocalizationsFi extends AppLocalizations {
   String get backupPasswordConfirm => 'Vahvista salasana';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Vähintään $count merkkiä. Sitä ei voi palauttaa, jos se unohtuu.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Valinnainen. Jätä tyhjäksi, jos et halua salasanaa, tai käytä vähintään $count merkkiä. Kadonnutta salasanaa ei voi palauttaa.';
   }
 
   @override

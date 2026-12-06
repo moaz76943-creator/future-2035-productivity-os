@@ -1675,10 +1675,10 @@ class AppLocalizationsTh extends AppLocalizations {
       'ข้อมูลของคุณเก็บไว้บนอุปกรณ์นี้เท่านั้นและเข้ารหัสไว้ ไม่มีบัญชี ไม่มีการวิเคราะห์ ไม่มีการติดตาม';
 
   @override
-  String get settingsBackup => 'สร้างข้อมูลสำรองที่เข้ารหัส';
+  String get backupTitle => 'สำรองข้อมูลของฉัน';
 
   @override
-  String get settingsBackupDesc => 'ป้องกันด้วยรหัสผ่านที่คุณเลือก';
+  String get backupDesc => 'สำเนาของทุกอย่าง รหัสผ่านเป็นตัวเลือก';
 
   @override
   String get settingsRestore => 'กู้คืนจากข้อมูลสำรอง';
@@ -1713,8 +1713,8 @@ class AppLocalizationsTh extends AppLocalizations {
   String get backupPasswordConfirm => 'ยืนยันรหัสผ่าน';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'อย่างน้อย $count ตัวอักษร หากลืมจะกู้คืนไม่ได้';
+  String backupPasswordOptionalHint(int count) {
+    return 'ไม่บังคับ เว้นว่างไว้หากไม่ต้องการรหัสผ่าน หรือใช้อย่างน้อย $count ตัวอักษร รหัสผ่านที่ลืมไม่สามารถกู้คืนได้';
   }
 
   @override

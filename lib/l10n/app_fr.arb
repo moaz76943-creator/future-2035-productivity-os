@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Les notifications sont bloquées dans les réglages du système.",
   "settingsPrivacy": "Confidentialité et données",
   "settingsPrivacyStatement": "Vos données sont stockées uniquement sur cet appareil, et chiffrées. Pas de compte, pas d’analyse d’usage, pas de suivi.",
-  "settingsBackup": "Créer une sauvegarde chiffrée",
-  "settingsBackupDesc": "Protégée par un mot de passe de votre choix",
   "settingsRestore": "Restaurer une sauvegarde",
   "settingsRestoreDesc": "Remplace toutes les données de cet appareil",
   "settingsErase": "Effacer toutes les données",
@@ -505,7 +503,6 @@
   "settingsErased": "Toutes les données ont été effacées",
   "backupPassword": "Mot de passe de la sauvegarde",
   "backupPasswordConfirm": "Confirmer le mot de passe",
-  "backupPasswordHint": "Au moins {count} caractères. Il ne pourra pas être récupéré en cas de perte.",
   "backupPasswordMismatch": "Les mots de passe ne correspondent pas",
   "backupPasswordShort": "Mot de passe trop court",
   "backupCreating": "Chiffrement de la sauvegarde…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Organisez vos cartes et apprenez intelligemment",
   "tasksAddNewButton": "Ajouter une nouvelle tâche",
   "focusReset": "Réinitialiser",
-  "backupLast": "Dernière sauvegarde : {when}"
+  "backupLast": "Dernière sauvegarde : {when}",
+  "backupTitle": "Sauvegarder mes données",
+  "backupDesc": "Une copie de tout. Le mot de passe est facultatif.",
+  "backupPasswordOptionalHint": "Facultatif. Laissez vide pour aucun mot de passe, ou utilisez au moins {count} caractères. Un mot de passe perdu est irrécupérable."
 }

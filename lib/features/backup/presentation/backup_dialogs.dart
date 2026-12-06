@@ -6,8 +6,9 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../application/backup_ui.dart';
 
-/// Asks for a backup password. With [confirm] (creating a backup) a second
-/// field must match and the minimum length is enforced.
+/// Asks for a backup password. With [confirm] (creating a backup) the password
+/// is optional: empty means a backup without one; otherwise a second field must
+/// match and the minimum length is enforced. Returns null when cancelled.
 Future<String?> askBackupPassword(BuildContext context, {required bool confirm}) =>
     showDialog<String>(
       context: context,
@@ -54,7 +55,7 @@ class _PasswordDialogState extends State<_PasswordDialog> {
       ),
     );
     return AlertDialog(
-      title: Text(widget.confirm ? l10n.settingsBackup : l10n.settingsRestore),
+      title: Text(widget.confirm ? l10n.backupTitle : l10n.settingsRestore),
       content: Form(
         key: _form,
         child: SingleChildScrollView(
@@ -74,14 +75,14 @@ class _PasswordDialogState extends State<_PasswordDialog> {
                 decoration: InputDecoration(
                   labelText: l10n.backupPassword,
                   helperText: widget.confirm
-                      ? l10n.backupPasswordHint(BackupService.minPasswordLength)
+                      ? l10n.backupPasswordOptionalHint(BackupService.minPasswordLength)
                       : null,
                   helperMaxLines: 3,
                   suffixIcon: reveal,
                 ),
                 validator: (v) {
                   final s = v ?? '';
-                  if (s.isEmpty) return l10n.validationRequired;
+                  if (s.isEmpty) return widget.confirm ? null : l10n.validationRequired;
                   if (widget.confirm && s.length < BackupService.minPasswordLength) {
                     return l10n.backupPasswordShort;
                   }
@@ -100,21 +101,6 @@ class _PasswordDialogState extends State<_PasswordDialog> {
                   decoration: InputDecoration(labelText: l10n.backupPasswordConfirm),
                   validator: (v) => v != _pw.text ? l10n.backupPasswordMismatch : null,
                 ),
-                const SizedBox(height: Space.sm),
-                // Keeping a copy online needs no account in the app.
-                Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Icon(Icons.cloud_upload_outlined, size: 18, color: context.lux.ink2),
-                    const SizedBox(width: Space.xs),
-                    Expanded(
-                      child: Text(
-                        l10n.backupDriveHint,
-                        style: context.text.bodySmall?.copyWith(color: context.lux.ink2),
-                      ),
-                    ),
-                  ],
-                ),
               ],
             ],
           ),
@@ -129,6 +115,44 @@ class _PasswordDialogState extends State<_PasswordDialog> {
       ],
     );
   }
+}
+
+enum BackupDestination { save, share }
+
+/// Where the finished backup goes: saved on the phone, or sent to any app
+/// (Drive, WhatsApp, e-mail...). Returns null when cancelled.
+Future<BackupDestination?> askBackupDestination(BuildContext context) {
+  final l10n = context.l10n;
+  return showDialog<BackupDestination>(
+    context: context,
+    builder: (ctx) => AlertDialog(
+      title: Text(l10n.backupCreated),
+      content: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Icon(Icons.cloud_upload_outlined, size: 20, color: ctx.lux.ink2),
+          const SizedBox(width: Space.xs),
+          Expanded(child: Text(l10n.backupDriveHint, style: ctx.text.bodyMedium)),
+        ],
+      ),
+      actionsOverflowButtonSpacing: Space.xs,
+      actions: [
+        TextButton(onPressed: () => Navigator.pop(ctx), child: Text(l10n.actionCancel)),
+        OutlinedButton.icon(
+          key: const Key('backupShare'),
+          icon: const Icon(Icons.ios_share_rounded),
+          label: Text(l10n.actionShare),
+          onPressed: () => Navigator.pop(ctx, BackupDestination.share),
+        ),
+        FilledButton.icon(
+          key: const Key('backupSave'),
+          icon: const Icon(Icons.download_rounded),
+          label: Text(l10n.actionSave),
+          onPressed: () => Navigator.pop(ctx, BackupDestination.save),
+        ),
+      ],
+    ),
+  );
 }
 
 /// Second, typed confirmation for erasing all data. Returns true only when

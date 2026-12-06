@@ -1739,10 +1739,10 @@ class AppLocalizationsAf extends AppLocalizations {
       'Jou data word slegs op hierdie toestel gestoor en is geënkripteer. Daar is geen rekening, geen analise en geen dop nie.';
 
   @override
-  String get settingsBackup => 'Skep geënkripteerde rugsteun';
+  String get backupTitle => 'Rugsteun my data';
 
   @override
-  String get settingsBackupDesc => 'Beskerm met ’n wagwoord wat jy kies';
+  String get backupDesc => '’n Kopie van alles. ’n Wagwoord is opsioneel.';
 
   @override
   String get settingsRestore => 'Stel terug uit rugsteun';
@@ -1777,8 +1777,8 @@ class AppLocalizationsAf extends AppLocalizations {
   String get backupPasswordConfirm => 'Bevestig wagwoord';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Minstens $count karakters. Dit kan nie herwin word as dit verlore raak nie.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Opsioneel. Los leeg vir geen wagwoord, of gebruik minstens $count karakters. ’n Verlore wagwoord kan nie herwin word nie.';
   }
 
   @override

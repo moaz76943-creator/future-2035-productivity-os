@@ -1660,10 +1660,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settingsPrivacyStatement => '你的数据仅加密存储在本设备上。无需账号，没有统计分析，也没有追踪。';
 
   @override
-  String get settingsBackup => '创建加密备份';
+  String get backupTitle => '备份我的数据';
 
   @override
-  String get settingsBackupDesc => '使用你设定的密码保护';
+  String get backupDesc => '保存所有内容的副本，密码可选。';
 
   @override
   String get settingsRestore => '从备份恢复';
@@ -1698,8 +1698,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get backupPasswordConfirm => '确认密码';
 
   @override
-  String backupPasswordHint(int count) {
-    return '至少 $count 个字符。密码一旦丢失将无法找回。';
+  String backupPasswordOptionalHint(int count) {
+    return '可选。留空则不设密码，或至少输入 $count 个字符。密码丢失后无法找回。';
   }
 
   @override
@@ -6492,10 +6492,10 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get settingsPrivacyStatement => '你的資料只存在這台裝置上，並已加密。沒有帳號、沒有分析、沒有追蹤。';
 
   @override
-  String get settingsBackup => '建立加密備份';
+  String get backupTitle => '備份我的資料';
 
   @override
-  String get settingsBackupDesc => '以你選擇的密碼保護';
+  String get backupDesc => '儲存所有內容的副本，密碼為選填。';
 
   @override
   String get settingsRestore => '從備份還原';
@@ -6530,8 +6530,8 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get backupPasswordConfirm => '確認密碼';
 
   @override
-  String backupPasswordHint(int count) {
-    return '至少 $count 個字元。遺失後無法復原。';
+  String backupPasswordOptionalHint(int count) {
+    return '選填。留空則不設密碼，或至少輸入 $count 個字元。密碼遺失後無法找回。';
   }
 
   @override

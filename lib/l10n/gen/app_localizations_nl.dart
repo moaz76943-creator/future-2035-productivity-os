@@ -1743,10 +1743,10 @@ class AppLocalizationsNl extends AppLocalizations {
       'Je gegevens staan alleen op dit toestel en zijn versleuteld. Er is geen account, geen analyse en geen tracking.';
 
   @override
-  String get settingsBackup => 'Versleutelde back-up maken';
+  String get backupTitle => 'Mijn gegevens back-uppen';
 
   @override
-  String get settingsBackupDesc => 'Beveiligd met een wachtwoord dat je zelf kiest';
+  String get backupDesc => 'Een kopie van alles. Een wachtwoord is optioneel.';
 
   @override
   String get settingsRestore => 'Herstellen uit back-up';
@@ -1781,8 +1781,8 @@ class AppLocalizationsNl extends AppLocalizations {
   String get backupPasswordConfirm => 'Wachtwoord bevestigen';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Minstens $count tekens. Het kan niet worden hersteld als je het kwijtraakt.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Optioneel. Laat leeg voor geen wachtwoord, of gebruik minstens $count tekens. Een kwijtgeraakt wachtwoord is niet te herstellen.';
   }
 
   @override

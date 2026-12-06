@@ -1662,10 +1662,10 @@ class AppLocalizationsKo extends AppLocalizations {
   String get settingsPrivacyStatement => '데이터는 이 기기에만 암호화되어 저장됩니다. 계정도, 분석도, 추적도 없습니다.';
 
   @override
-  String get settingsBackup => '암호화된 백업 만들기';
+  String get backupTitle => '내 데이터 백업';
 
   @override
-  String get settingsBackupDesc => '직접 정한 비밀번호로 보호됩니다';
+  String get backupDesc => '모든 내용의 사본입니다. 비밀번호는 선택 사항입니다.';
 
   @override
   String get settingsRestore => '백업에서 복원';
@@ -1700,8 +1700,8 @@ class AppLocalizationsKo extends AppLocalizations {
   String get backupPasswordConfirm => '비밀번호 확인';
 
   @override
-  String backupPasswordHint(int count) {
-    return '최소 $count자. 잊어버리면 복구할 수 없습니다.';
+  String backupPasswordOptionalHint(int count) {
+    return '선택 사항입니다. 비밀번호 없이 만들려면 비워 두거나 $count자 이상 입력하세요. 잃어버린 비밀번호는 복구할 수 없습니다.';
   }
 
   @override

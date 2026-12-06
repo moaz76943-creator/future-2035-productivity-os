@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "ਸਿਸਟਮ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਸੂਚਨਾਵਾਂ ਬਲੌਕ ਹਨ।",
   "settingsPrivacy": "ਪਰਦੇਦਾਰੀ ਅਤੇ ਡਾਟਾ",
   "settingsPrivacyStatement": "ਤੁਹਾਡਾ ਡਾਟਾ ਸਿਰਫ਼ ਇਸ ਡਿਵਾਈਸ ’ਤੇ ਸਟੋਰ ਹੁੰਦਾ ਹੈ ਅਤੇ ਇਨਕ੍ਰਿਪਟ ਕੀਤਾ ਹੁੰਦਾ ਹੈ। ਕੋਈ ਖਾਤਾ, ਵਿਸ਼ਲੇਸ਼ਣ ਜਾਂ ਟਰੈਕਿੰਗ ਨਹੀਂ।",
-  "settingsBackup": "ਇਨਕ੍ਰਿਪਟ ਕੀਤਾ ਬੈਕਅੱਪ ਬਣਾਓ",
-  "settingsBackupDesc": "ਤੁਹਾਡੇ ਚੁਣੇ ਪਾਸਵਰਡ ਨਾਲ ਸੁਰੱਖਿਅਤ",
   "settingsRestore": "ਬੈਕਅੱਪ ਤੋਂ ਮੁੜ-ਬਹਾਲ ਕਰੋ",
   "settingsRestoreDesc": "ਇਸ ਡਿਵਾਈਸ ਦਾ ਸਾਰਾ ਡਾਟਾ ਬਦਲਦਾ ਹੈ",
   "settingsErase": "ਸਾਰਾ ਡਾਟਾ ਮਿਟਾਓ",
@@ -505,7 +503,6 @@
   "settingsErased": "ਸਾਰਾ ਡਾਟਾ ਮਿਟਾਇਆ",
   "backupPassword": "ਬੈਕਅੱਪ ਪਾਸਵਰਡ",
   "backupPasswordConfirm": "ਪਾਸਵਰਡ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ",
-  "backupPasswordHint": "ਘੱਟੋ-ਘੱਟ {count} ਅੱਖਰ। ਗੁੰਮ ਹੋਣ ’ਤੇ ਮੁੜ ਪ੍ਰਾਪਤ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।",
   "backupPasswordMismatch": "ਪਾਸਵਰਡ ਮੇਲ ਨਹੀਂ ਖਾਂਦੇ",
   "backupPasswordShort": "ਪਾਸਵਰਡ ਬਹੁਤ ਛੋਟਾ ਹੈ",
   "backupCreating": "ਬੈਕਅੱਪ ਇਨਕ੍ਰਿਪਟ ਹੋ ਰਿਹਾ ਹੈ…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "ਆਪਣੇ ਕਾਰਡ ਸੰਗਠਿਤ ਕਰੋ ਅਤੇ ਸਮਝਦਾਰੀ ਨਾਲ ਸਿੱਖੋ",
   "tasksAddNewButton": "ਨਵਾਂ ਕੰਮ ਸ਼ਾਮਲ ਕਰੋ",
   "focusReset": "ਰੀਸੈੱਟ",
-  "backupLast": "ਆਖਰੀ ਬੈਕਅੱਪ: {when}"
+  "backupLast": "ਆਖਰੀ ਬੈਕਅੱਪ: {when}",
+  "backupTitle": "ਮੇਰੇ ਡਾਟੇ ਦਾ ਬੈਕਅੱਪ ਲਓ",
+  "backupDesc": "ਹਰ ਚੀਜ਼ ਦੀ ਇੱਕ ਕਾਪੀ। ਪਾਸਵਰਡ ਵਿਕਲਪਿਕ ਹੈ।",
+  "backupPasswordOptionalHint": "ਵਿਕਲਪਿਕ। ਪਾਸਵਰਡ ਤੋਂ ਬਿਨਾਂ ਲਈ ਖਾਲੀ ਛੱਡੋ, ਜਾਂ ਘੱਟੋ-ਘੱਟ {count} ਅੱਖਰ ਵਰਤੋ। ਗੁਆਚਿਆ ਪਾਸਵਰਡ ਵਾਪਸ ਨਹੀਂ ਮਿਲ ਸਕਦਾ।"
 }

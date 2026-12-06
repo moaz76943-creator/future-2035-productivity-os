@@ -1744,10 +1744,10 @@ class AppLocalizationsDe extends AppLocalizations {
       'Deine Daten werden nur auf diesem Gerät gespeichert und verschlüsselt. Kein Konto, keine Analyse, kein Tracking.';
 
   @override
-  String get settingsBackup => 'Verschlüsselte Sicherung erstellen';
+  String get backupTitle => 'Meine Daten sichern';
 
   @override
-  String get settingsBackupDesc => 'Geschützt mit einem Passwort deiner Wahl';
+  String get backupDesc => 'Eine Kopie von allem. Ein Passwort ist optional.';
 
   @override
   String get settingsRestore => 'Aus Sicherung wiederherstellen';
@@ -1782,8 +1782,8 @@ class AppLocalizationsDe extends AppLocalizations {
   String get backupPasswordConfirm => 'Passwort bestätigen';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Mindestens $count Zeichen. Bei Verlust nicht wiederherstellbar.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Optional. Leer lassen für kein Passwort oder mindestens $count Zeichen verwenden. Ein verlorenes Passwort kann nicht wiederhergestellt werden.';
   }
 
   @override

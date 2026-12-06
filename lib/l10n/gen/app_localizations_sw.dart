@@ -1739,10 +1739,10 @@ class AppLocalizationsSw extends AppLocalizations {
       'Data yako huhifadhiwa kwenye kifaa hiki pekee na imesimbwa. Hakuna akaunti, hakuna takwimu na hakuna ufuatiliaji.';
 
   @override
-  String get settingsBackup => 'Unda nakala rudufu iliyosimbwa';
+  String get backupTitle => 'Hifadhi nakala ya data yangu';
 
   @override
-  String get settingsBackupDesc => 'Imelindwa kwa nenosiri unalochagua';
+  String get backupDesc => 'Nakala ya kila kitu. Nenosiri si lazima.';
 
   @override
   String get settingsRestore => 'Rejesha kutoka nakala rudufu';
@@ -1777,8 +1777,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get backupPasswordConfirm => 'Thibitisha nenosiri';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Angalau herufi $count. Haliwezi kurejeshwa likipotea.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Hiari. Acha wazi kama hutaki nenosiri, au tumia angalau herufi $count. Nenosiri lililopotea haliwezi kurejeshwa.';
   }
 
   @override

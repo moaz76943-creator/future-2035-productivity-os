@@ -25,8 +25,8 @@ class BackupShieldButton extends ConsumerWidget {
     final stale = backupIsStale(last, ref.watch(clockProvider).now());
     return GlassCircleButton(
       key: const Key('backupShield'),
-      semanticLabel: l10n.settingsBackup,
-      onPressed: () => showBackupCenter(context),
+      semanticLabel: l10n.backupTitle,
+      onPressed: () => showBackupCenter(context, ref),
       icon: Stack(
         clipBehavior: Clip.none,
         alignment: Alignment.center,
@@ -77,10 +77,10 @@ class BackupNudgeBanner extends ConsumerWidget {
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   Text(
-                    l10n.settingsBackup,
+                    l10n.backupTitle,
                     style: context.text.titleMedium?.copyWith(fontWeight: FontWeight.w800),
                   ),
-                  Text(l10n.settingsBackupDesc, style: context.text.bodySmall),
+                  Text(l10n.backupDesc, style: context.text.bodySmall),
                 ],
               ),
             ),

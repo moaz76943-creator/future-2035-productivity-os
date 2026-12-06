@@ -493,8 +493,6 @@
   "settingsPermissionDenied": "Bildirimler sistem ayarlarında engellenmiş.",
   "settingsPrivacy": "Gizlilik ve veriler",
   "settingsPrivacyStatement": "Verilerin yalnızca bu cihazda, şifreli olarak saklanır. Hesap yok, analiz yok, takip yok.",
-  "settingsBackup": "Şifreli yedek oluştur",
-  "settingsBackupDesc": "Seçtiğin bir parolayla korunur",
   "settingsRestore": "Yedekten geri yükle",
   "settingsRestoreDesc": "Bu cihazdaki tüm verilerin yerini alır",
   "settingsErase": "Tüm verileri sil",
@@ -505,7 +503,6 @@
   "settingsErased": "Tüm veriler silindi",
   "backupPassword": "Yedek parolası",
   "backupPasswordConfirm": "Parolayı onayla",
-  "backupPasswordHint": "En az {count} karakter. Kaybedilirse kurtarılamaz.",
   "backupPasswordMismatch": "Parolalar eşleşmiyor",
   "backupPasswordShort": "Parola çok kısa",
   "backupCreating": "Yedek şifreleniyor…",
@@ -1468,5 +1465,8 @@
   "flashSubtitle": "Kartlarını düzenle ve akıllıca öğren",
   "tasksAddNewButton": "Yeni görev ekle",
   "focusReset": "Sıfırla",
-  "backupLast": "Son yedek: {when}"
+  "backupLast": "Son yedek: {when}",
+  "backupTitle": "Verilerimi yedekle",
+  "backupDesc": "Her şeyin bir kopyası. Parola isteğe bağlıdır.",
+  "backupPasswordOptionalHint": "İsteğe bağlı. Parolasız için boş bırakın veya en az {count} karakter kullanın. Kaybolan parola geri alınamaz."
 }

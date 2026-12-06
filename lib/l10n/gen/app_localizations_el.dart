@@ -1751,10 +1751,10 @@ class AppLocalizationsEl extends AppLocalizations {
       'Τα δεδομένα σας αποθηκεύονται μόνο σε αυτή τη συσκευή και είναι κρυπτογραφημένα. Χωρίς λογαριασμό, χωρίς αναλύσεις και χωρίς παρακολούθηση.';
 
   @override
-  String get settingsBackup => 'Δημιουργία κρυπτογραφημένου αντιγράφου ασφαλείας';
+  String get backupTitle => 'Δημιουργία αντιγράφου ασφαλείας';
 
   @override
-  String get settingsBackupDesc => 'Προστατεύεται με κωδικό της επιλογής σας';
+  String get backupDesc => 'Αντίγραφο όλων. Ο κωδικός είναι προαιρετικός.';
 
   @override
   String get settingsRestore => 'Επαναφορά από αντίγραφο ασφαλείας';
@@ -1789,8 +1789,8 @@ class AppLocalizationsEl extends AppLocalizations {
   String get backupPasswordConfirm => 'Επιβεβαίωση κωδικού';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Τουλάχιστον $count χαρακτήρες. Δεν μπορεί να ανακτηθεί αν τον χάσετε.';
+  String backupPasswordOptionalHint(int count) {
+    return 'Προαιρετικό. Αφήστε κενό για χωρίς κωδικό ή χρησιμοποιήστε τουλάχιστον $count χαρακτήρες. Ένας χαμένος κωδικός δεν ανακτάται.';
   }
 
   @override

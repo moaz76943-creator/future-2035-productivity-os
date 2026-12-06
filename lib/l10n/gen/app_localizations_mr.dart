@@ -1741,10 +1741,10 @@ class AppLocalizationsMr extends AppLocalizations {
       'तुमचा डेटा फक्त या डिव्हाइसवर साठवला जातो आणि कूटबद्ध असतो. खाते, विश्लेषण किंवा ट्रॅकिंग नाही.';
 
   @override
-  String get settingsBackup => 'कूटबद्ध बॅकअप तयार करा';
+  String get backupTitle => 'माझ्या डेटाचा बॅकअप घ्या';
 
   @override
-  String get settingsBackupDesc => 'तुम्ही निवडलेल्या पासवर्डने संरक्षित';
+  String get backupDesc => 'सर्व काही याची एक प्रत. पासवर्ड ऐच्छिक आहे.';
 
   @override
   String get settingsRestore => 'बॅकअपमधून पुनर्संचयित करा';
@@ -1779,8 +1779,8 @@ class AppLocalizationsMr extends AppLocalizations {
   String get backupPasswordConfirm => 'पासवर्डची पुष्टी करा';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'किमान $count वर्ण. हरवल्यास परत मिळवता येत नाही.';
+  String backupPasswordOptionalHint(int count) {
+    return 'ऐच्छिक. पासवर्ड नको असल्यास रिकामे ठेवा, किंवा किमान $count अक्षरे वापरा. हरवलेला पासवर्ड परत मिळवता येत नाही.';
   }
 
   @override

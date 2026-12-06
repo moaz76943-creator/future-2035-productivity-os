@@ -1740,10 +1740,10 @@ class AppLocalizationsAz extends AppLocalizations {
       'Məlumatlarınız yalnız bu cihazda saxlanılır və şifrələnir. Hesab, analitika və izləmə yoxdur.';
 
   @override
-  String get settingsBackup => 'Şifrələnmiş ehtiyat nüsxə yarat';
+  String get backupTitle => 'Məlumatlarımı ehtiyat nüsxələ';
 
   @override
-  String get settingsBackupDesc => 'Seçdiyiniz parolla qorunur';
+  String get backupDesc => 'Hər şeyin nüsxəsi. Parol məcburi deyil.';
 
   @override
   String get settingsRestore => 'Ehtiyat nüsxədən bərpa et';
@@ -1778,8 +1778,8 @@ class AppLocalizationsAz extends AppLocalizations {
   String get backupPasswordConfirm => 'Parolu təsdiqləyin';
 
   @override
-  String backupPasswordHint(int count) {
-    return 'Ən azı $count simvol. İtirilsə, bərpa etmək mümkün deyil.';
+  String backupPasswordOptionalHint(int count) {
+    return 'İstəyə bağlı. Parolsuz üçün boş buraxın və ya ən azı $count simvol istifadə edin. İtirilmiş parol bərpa olunmur.';
   }
 
   @override

@@ -31,9 +31,18 @@ class FakeBackupFiles implements BackupFiles {
   Uint8List? picked;
   String? savedName;
   Uint8List? savedBytes;
+  String? sharedName;
+  Uint8List? sharedBytes;
 
   @override
   Future<Uint8List?> pick() async => picked;
+
+  @override
+  Future<BackupSaveResult> share(String fileName, Uint8List bytes, {required String subject}) async {
+    sharedName = fileName;
+    sharedBytes = bytes;
+    return BackupSaveResult.shared;
+  }
 
   @override
   Future<BackupSaveResult> save(String fileName, Uint8List bytes, {required String subject}) async {
