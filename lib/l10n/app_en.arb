@@ -7061,5 +7061,14 @@
   "focusReset": "Reset",
   "@focusReset": {
     "description": "Focus screen: button that resets the timer to its start"
+  },
+  "backupLast": "Last backup: {when}",
+  "@backupLast": {
+    "description": "Backup card: when the last backup file was saved",
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
   }
 }
