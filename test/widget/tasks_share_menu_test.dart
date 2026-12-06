@@ -13,5 +13,6 @@ void main() {
     await tester.pumpAndSettle(); // the menu's open animation
     expect(find.byKey(const Key('tasksShare')), findsOneWidget);
     expect(find.byKey(const Key('tasksTransfer')), findsOneWidget);
+    await closeEnv(tester, env);
   });
 }
