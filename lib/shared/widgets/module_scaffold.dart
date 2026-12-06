@@ -132,6 +132,8 @@ class _PageBackdrop extends StatelessWidget {
       children: [
         Image.asset(
           path,
+          filterQuality: FilterQuality.high,
+          isAntiAlias: true,
           fit: BoxFit.cover,
           alignment: Alignment.topCenter,
           excludeFromSemantics: true,

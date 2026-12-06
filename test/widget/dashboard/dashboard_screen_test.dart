@@ -45,7 +45,8 @@ void main() {
     final customize = find.byWidgetPredicate(
       (w) => w is Semantics && w.properties.label == l10n.actionCustomize,
     );
-    for (var i = 0; i < 40 && customize.evaluate().isEmpty; i++) {
+    bool offScreen() => customize.evaluate().isEmpty || tester.getCenter(customize).dy < 24;
+    for (var i = 0; i < 40 && offScreen(); i++) {
       await tester.drag(find.byType(CustomScrollView), const Offset(0, 400));
       await tester.pump();
     }

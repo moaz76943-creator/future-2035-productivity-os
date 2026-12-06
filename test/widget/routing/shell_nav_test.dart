@@ -5,6 +5,8 @@ import 'package:future_os/app/routing/app_router.dart';
 import 'package:future_os/core/design_system/app_theme.dart';
 import 'package:future_os/core/providers/core_providers.dart';
 import 'package:future_os/core/security/secret_store.dart';
+import 'package:future_os/app/shell/nav_icons.dart';
+import 'package:future_os/app/shell/nav_tile.dart';
 import 'package:future_os/features/notifications/application/notification_providers.dart';
 import 'package:future_os/features/settings/application/settings_providers.dart';
 import 'package:future_os/features/settings/data/settings_repository.dart';
@@ -50,6 +52,13 @@ void main() {
     expect(labels, [l10n.navHome, l10n.navTasks, l10n.navCards, l10n.navFocus, l10n.navSpaces]);
     expect(labels[bar.destinations.length ~/ 2], l10n.navCards);
     expect(bar.selectedIndex, 0);
+    // Every tab wears its own colour tile (drawn in code), the home one selected.
+    final tiles = tester.widgetList<NavTile>(find.byType(NavTile)).toList();
+    expect(
+      tiles.map((t) => t.kind).toSet(),
+      NavGlyphKind.values.toSet()..remove(NavGlyphKind.calendar),
+    );
+    expect(tiles.where((t) => t.selected).single.kind, NavGlyphKind.home);
     await env.dispose();
   });
 }

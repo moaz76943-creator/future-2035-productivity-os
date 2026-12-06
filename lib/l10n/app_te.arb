@@ -123,7 +123,6 @@
   "focusLinkedTask": "చేస్తున్నది",
   "focusNoTask": "ఏ పనీ లింక్ కాలేదు",
   "focusCycle": "సైకిల్ {current} / {total}",
-  "focusSkipBreak": "విరామాన్ని దాటవేయి",
   "focusStartBreak": "విరామాన్ని ప్రారంభించు",
   "focusStartNext": "తదుపరి ఫోకస్ ప్రారంభించు",
   "focusSessionComplete": "సెషన్ పూర్తయింది",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "మళ్లీ ప్రయత్నించు",
   "flashcardsDueBanner": "{count, plural, =1{1 కార్డ్ సమీక్షకు ఉంది} other{{count} కార్డ్‌లు సమీక్షకు ఉన్నాయి}}",
   "flashcardsDueCount": "{count} గడువు",
-  "flashcardsNewCount": "{count} కొత్తవి",
   "flashcardsMatureRing": "పరిపక్వ కార్డ్‌లు: {percent}",
   "flashcardsValidationNonNegative": "0 లేదా అంతకంటే ఎక్కువ నమోదు చేయండి",
   "flashcardsSearchCards": "కార్డ్‌లను శోధించు",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 గంటల ఫోకస్",
   "engageBadgeCards": "100 కార్డ్‌లు రివ్యూ",
   "engageInviteStudy": "స్నేహితుడిని కలిసి చదవడానికి ఆహ్వానించండి",
-  "engageShareWeekly": "ఈ వారం నేను Deep Focus తో {time} శ్రద్ధగా చదివాను 📚✨\nఉచితంగా ఫోకస్ అలవాటు పెంచుకోండి:"
+  "engageShareWeekly": "ఈ వారం నేను Deep Focus తో {time} శ్రద్ధగా చదివాను 📚✨\nఉచితంగా ఫోకస్ అలవాటు పెంచుకోండి:",
+  "flashSubtitle": "మీ కార్డులను క్రమబద్ధీకరించి తెలివిగా నేర్చుకోండి",
+  "tasksAddNewButton": "కొత్త పనిని జోడించండి",
+  "focusReset": "రీసెట్",
+  "backupLast": "చివరి బ్యాకప్: {when}"
 }

@@ -123,7 +123,6 @@
   "focusLinkedTask": "Trabajando en",
   "focusNoTask": "Sin tarea vinculada",
   "focusCycle": "Ciclo {current} de {total}",
-  "focusSkipBreak": "Omitir descanso",
   "focusStartBreak": "Iniciar descanso",
   "focusStartNext": "Siguiente sesión",
   "focusSessionComplete": "Sesión completada",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Reintentar",
   "flashcardsDueBanner": "{count, plural, =1{1 tarjeta pendiente de repaso} other{{count} tarjetas pendientes de repaso}}",
   "flashcardsDueCount": "{count} pendientes",
-  "flashcardsNewCount": "{count} nuevas",
   "flashcardsMatureRing": "Tarjetas maduras: {percent}",
   "flashcardsValidationNonNegative": "Introduce 0 o más",
   "flashcardsSearchCards": "Buscar tarjetas",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 horas de enfoque",
   "engageBadgeCards": "100 tarjetas repasadas",
   "engageInviteStudy": "Invita a un amigo a estudiar contigo",
-  "engageShareWeekly": "Esta semana me concentré {time} con Deep Focus 📚✨\nCrea tu hábito de concentración gratis:"
+  "engageShareWeekly": "Esta semana me concentré {time} con Deep Focus 📚✨\nCrea tu hábito de concentración gratis:",
+  "flashSubtitle": "Organiza tus tarjetas y aprende de forma inteligente",
+  "tasksAddNewButton": "Añadir nueva tarea",
+  "focusReset": "Reiniciar",
+  "backupLast": "Última copia de seguridad: {when}"
 }

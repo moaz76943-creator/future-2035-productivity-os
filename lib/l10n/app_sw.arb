@@ -123,7 +123,6 @@
   "focusLinkedTask": "Unashughulikia",
   "focusNoTask": "Hakuna jukumu lililounganishwa",
   "focusCycle": "Mzunguko {current} kati ya {total}",
-  "focusSkipBreak": "Ruka mapumziko",
   "focusStartBreak": "Anza mapumziko",
   "focusStartNext": "Anza umakini unaofuata",
   "focusSessionComplete": "Kipindi kimekamilika",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Jaribu tena",
   "flashcardsDueBanner": "{count, plural, =1{Kadi 1 inahitaji kurudiwa} other{Kadi {count} zinahitaji kurudiwa}}",
   "flashcardsDueCount": "{count} za kurudia",
-  "flashcardsNewCount": "{count} mpya",
   "flashcardsMatureRing": "Kadi zilizoimarika: {percent}",
   "flashcardsValidationNonNegative": "Weka 0 au zaidi",
   "flashcardsSearchCards": "Tafuta kadi",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "Saa 5 za kuzingatia",
   "engageBadgeCards": "Kadi 100 zimerudiwa",
   "engageInviteStudy": "Mwalike rafiki asome nawe",
-  "engageShareWeekly": "Wiki hii nimejikita {time} na Deep Focus 📚✨\nJenga tabia ya umakini bila malipo:"
+  "engageShareWeekly": "Wiki hii nimejikita {time} na Deep Focus 📚✨\nJenga tabia ya umakini bila malipo:",
+  "flashSubtitle": "Panga kadi zako na ujifunze kwa busara",
+  "tasksAddNewButton": "Ongeza jukumu jipya",
+  "focusReset": "Weka upya",
+  "backupLast": "Nakala rudufu ya mwisho: {when}"
 }

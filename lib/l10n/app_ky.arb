@@ -123,7 +123,6 @@
   "focusLinkedTask": "Иштеп жаткан",
   "focusNoTask": "Байланышкан тапшырма жок",
   "focusCycle": "Цикл {current}/{total}",
-  "focusSkipBreak": "Тыныгууну өткөрүп жиберүү",
   "focusStartBreak": "Тыныгууну баштоо",
   "focusStartNext": "Кийинки фокусту баштоо",
   "focusSessionComplete": "Сеанс аяктады",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Кайра аракет кылуу",
   "flashcardsDueBanner": "{count, plural, =1{1 карточканы кайталоо убагы келди} other{{count} карточканы кайталоо убагы келди}}",
   "flashcardsDueCount": "{count} кезекте",
-  "flashcardsNewCount": "{count} жаңы",
   "flashcardsMatureRing": "Бышып жетилген карточкалар: {percent}",
   "flashcardsValidationNonNegative": "0 же андан көп киргизиңиз",
   "flashcardsSearchCards": "Карточкаларды издөө",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 саат фокус",
   "engageBadgeCards": "100 карта кайталанды",
   "engageInviteStudy": "Досуңузду чогуу окууга чакырыңыз",
-  "engageShareWeekly": "Бул аптада Deep Focus менен {time} көңүл буруп окудум 📚✨\nКөңүл топтоо адатын акысыз түзүңүз:"
+  "engageShareWeekly": "Бул аптада Deep Focus менен {time} көңүл буруп окудум 📚✨\nКөңүл топтоо адатын акысыз түзүңүз:",
+  "flashSubtitle": "Карталарыңды иретке келтирип, акылдуу үйрөн",
+  "tasksAddNewButton": "Жаңы тапшырма кошуу",
+  "focusReset": "Баштапкы абалга",
+  "backupLast": "Акыркы камдык көчүрмө: {when}"
 }

@@ -102,125 +102,145 @@ class _FocusScreenState extends ConsumerState<FocusScreen> with WidgetsBindingOb
     final enabled = ref.watch(settingsProvider.select((s) => s.notificationsEnabled));
     if (enabled && access == NotificationAccess.granted) unawaited(_checkBatteryHint());
 
+    return DeepFocusTealScope(
+      child: Scaffold(
+        backgroundColor: Colors.transparent,
+        body: SilkBackdrop(
+          child: CustomScrollView(slivers: _slivers(context, l10n, fs, enabled, access)),
+        ),
+      ),
+    );
+  }
+
+  List<Widget> _slivers(
+    BuildContext context,
+    AppLocalizations l10n,
+    FocusControllerState fs,
+    bool enabled,
+    NotificationAccess? access,
+  ) {
     final soundsOn = ref.watch(soundsControllerProvider.select((m) => m.playing));
-    return ModuleScaffold(
-      title: l10n.focusTitle,
-      hue: ModuleHue.focus,
-      actions: [
-        IconButton(
-          key: const Key('focusImmersiveButton'),
-          tooltip: l10n.focusImmersive,
-          icon: const Icon(Icons.fullscreen_rounded),
-          onPressed: () => context.push(Routes.focusImmersive),
+    return [
+      SliverToBoxAdapter(
+        child: GlassTitleHeader(
+          title: l10n.focusTitle,
+          actions: [
+            GlassCircleButton(
+              key: const Key('focusImmersiveButton'),
+              semanticLabel: l10n.focusImmersive,
+              icon: const Icon(Icons.fullscreen_rounded),
+              onPressed: () => context.push(Routes.focusImmersive),
+            ),
+            GlassCircleButton(
+              key: const Key('focusSounds'),
+              semanticLabel: l10n.soundsTitle,
+              icon: Icon(soundsOn ? Icons.graphic_eq_rounded : Icons.water_drop_outlined),
+              onPressed: () => context.push(Routes.sounds),
+            ),
+          ],
         ),
-        // A word instead of a bare icon: the label is the app's own translation of "Sounds".
-        Padding(
-          padding: const EdgeInsetsDirectional.only(end: Space.sm),
-          child: TextButton.icon(
-            key: const Key('focusSounds'),
-            icon: Icon(soundsOn ? Icons.graphic_eq_rounded : Icons.water_drop_outlined, size: 20),
-            label: Text(l10n.soundsTitle),
-            onPressed: () => context.push(Routes.sounds),
-          ),
-        ),
-      ],
-      slivers: [
-        SliverPadding(
-          padding: const EdgeInsetsDirectional.symmetric(horizontal: Space.page),
-          sliver: SliverList.list(
-            children: [
-              if (fs.notice case final n?) _NoticeCard(notice: n, onClose: _ctrl.clearNotice),
-              _ModeSelector(
-                value: fs.active?.mode ?? _mode,
-                enabled: fs.ready && fs.active == null,
-                onChanged: (m) => _draft.setMode(m),
-              ),
-              const SizedBox(height: Space.md),
-              _TimerHero(
-                key: const Key('focusTimerHero'),
+      ),
+      SliverPadding(
+        padding: const EdgeInsetsDirectional.symmetric(horizontal: Space.page),
+        sliver: SliverList.list(
+          children: [
+            if (fs.notice case final n?) _NoticeCard(notice: n, onClose: _ctrl.clearNotice),
+            _ModeSelector(
+              value: fs.active?.mode ?? _mode,
+              enabled: fs.ready && fs.active == null,
+              onChanged: (m) => _draft.setMode(m),
+            ),
+            const SizedBox(height: Space.md),
+            _TimerHero(
+              key: const Key('focusTimerHero'),
+              state: fs,
+              mode: fs.active?.mode ?? _mode,
+              countdownMinutes: _countdownMinutes,
+              onAdjust: fs.ready && fs.active == null ? _openTimeSheet : null,
+              corner: _FocusCorner(
                 state: fs,
                 mode: fs.active?.mode ?? _mode,
                 countdownMinutes: _countdownMinutes,
-                onAdjust: fs.ready && fs.active == null
-                    ? () => showFocusTimeSheet(
-                        context,
-                        mode: _mode,
-                        countdownMinutes: _countdownMinutes,
-                        onMode: (m) => _draft.setMode(m),
-                        onCountdown: (m) => _draft.setMinutes(m),
-                      )
-                    : null,
+                onSettings: _openTimeSheet,
               ),
-              const SizedBox(height: Space.md),
-              _Controls(
-                state: fs,
-                onStart: () => startFocusFromDraft(ref),
-                onPause: _ctrl.pause,
-                onResume: _ctrl.resume,
-                onStop: _confirmStop,
-                onSkipBreak: _ctrl.skipBreak,
-                mode: _mode,
+            ),
+            const SizedBox(height: Space.md),
+            _Controls(
+              state: fs,
+              onStart: () => startFocusFromDraft(ref),
+              onPause: _ctrl.pause,
+              onResume: _ctrl.resume,
+              onStop: _confirmStop,
+              onSkipBreak: _ctrl.skipBreak,
+              onReset: _reset,
+              mode: _mode,
+            ),
+            const SizedBox(height: Space.sm),
+            _FocusTools(
+              state: fs,
+              mode: fs.active?.mode ?? _mode,
+              countdownMinutes: _countdownMinutes,
+            ),
+            const SizedBox(height: Space.md),
+            // Permission and battery hints sit below the controls: placed above the timer they pushed
+            // Start below the fold on a 412x915 phone.
+            if (!enabled)
+              _InfoBanner(
+                icon: Icons.notifications_off_rounded,
+                message: l10n.focusNotificationsDisabledInApp,
+                actionLabel: l10n.focusOpenSettings,
+                onAction: () => context.push(Routes.settings),
+              )
+            else if (access == NotificationAccess.denied)
+              _InfoBanner(
+                icon: Icons.notifications_off_rounded,
+                message: l10n.focusNotificationsOff,
+                actionLabel: l10n.focusOpenSettings,
+                onAction: () => ref.read(notificationServiceProvider).openSystemSettings(),
+              )
+            else if (_showBatteryHint)
+              _InfoBanner(
+                icon: Icons.battery_saver_rounded,
+                message: l10n.focusBatteryHint,
+                actionLabel: l10n.actionClose,
+                onAction: () => setState(() => _showBatteryHint = false),
               ),
-              const SizedBox(height: Space.md),
-              // Permission and battery hints sit below the controls: placed above the timer they pushed
-              // Start below the fold on a 412x915 phone.
-              if (!enabled)
-                _InfoBanner(
-                  icon: Icons.notifications_off_rounded,
-                  message: l10n.focusNotificationsDisabledInApp,
-                  actionLabel: l10n.focusOpenSettings,
-                  onAction: () => context.push(Routes.settings),
-                )
-              else if (access == NotificationAccess.denied)
-                _InfoBanner(
-                  icon: Icons.notifications_off_rounded,
-                  message: l10n.focusNotificationsOff,
-                  actionLabel: l10n.focusOpenSettings,
-                  onAction: () => ref.read(notificationServiceProvider).openSystemSettings(),
-                )
-              else if (_showBatteryHint)
-                _InfoBanner(
-                  icon: Icons.battery_saver_rounded,
-                  message: l10n.focusBatteryHint,
-                  actionLabel: l10n.actionClose,
-                  onAction: () => setState(() => _showBatteryHint = false),
+            _LinkedTask(
+              taskId: fs.active != null && fs.active!.phase != FocusPhase.work
+                  ? null
+                  : (fs.active?.taskId ?? fs.linkedTaskId),
+              enabled: fs.ready && (fs.active == null || fs.active!.phase == FocusPhase.work),
+              onPick: () async {
+                final t = await pickTask(context);
+                if (t != null) await _ctrl.linkTask(t.id);
+              },
+              onUnlink: () => _ctrl.linkTask(null),
+            ),
+            const SizedBox(height: Space.md),
+            // The plan sits under Start: the timer and its button stay above the fold.
+            if ((fs.active?.mode ?? _mode) == FocusMode.pomodoro)
+              Padding(
+                padding: const EdgeInsets.only(bottom: Space.md),
+                child: SessionPlanCard(locked: !fs.ready),
+              )
+            else if (fs.active == null && _mode == FocusMode.countdown)
+              Padding(
+                padding: const EdgeInsets.only(bottom: Space.md),
+                child: _CountdownChoices(
+                  value: _countdownMinutes,
+                  onChanged: (m) => _draft.setMinutes(m),
                 ),
-              _LinkedTask(
-                taskId: fs.active != null && fs.active!.phase != FocusPhase.work
-                    ? null
-                    : (fs.active?.taskId ?? fs.linkedTaskId),
-                enabled: fs.ready && (fs.active == null || fs.active!.phase == FocusPhase.work),
-                onPick: () async {
-                  final t = await pickTask(context);
-                  if (t != null) await _ctrl.linkTask(t.id);
-                },
-                onUnlink: () => _ctrl.linkTask(null),
               ),
-              const SizedBox(height: Space.md),
-              // The plan sits under Start: the timer and its button stay above the fold.
-              if ((fs.active?.mode ?? _mode) == FocusMode.pomodoro)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: Space.md),
-                  child: SessionPlanCard(locked: !fs.ready),
-                )
-              else if (fs.active == null && _mode == FocusMode.countdown)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: Space.md),
-                  child: _CountdownChoices(
-                    value: _countdownMinutes,
-                    onChanged: (m) => _draft.setMinutes(m),
-                  ),
-                ),
-              // All sounds at the end of the page, under the plan: the timer-end
-              // sound and the nature mix (same settings as the Sounds screen).
-              const _FocusSoundsSection(),
-            ],
-          ),
+            // All sounds at the end of the page, under the plan: the timer-end
+            // sound and the nature mix (same settings as the Sounds screen).
+            const _FocusSoundsSection(),
+          ],
         ),
-        SliverToBoxAdapter(child: SectionHeader(title: l10n.focusHistory)),
-        _HistorySliver(onDelete: _deleteSession),
-      ],
-    );
+      ),
+      SliverToBoxAdapter(child: SectionHeader(title: l10n.focusHistory)),
+      _HistorySliver(onDelete: _deleteSession),
+      SliverToBoxAdapter(child: SizedBox(height: _focusEndSpace(context))),
+    ];
   }
 
   Future<void> _confirmStop() async {
@@ -292,72 +312,5 @@ class _FocusScreenState extends ConsumerState<FocusScreen> with WidgetsBindingOb
     if (!ok) return;
     await _ctrl.deleteSession(row.id);
     if (mounted) showMessage(context, l10n.focusSessionDeleted);
-  }
-}
-
-class _NoticeCard extends StatelessWidget {
-  const _NoticeCard({required this.notice, required this.onClose});
-  final FocusNotice notice;
-  final VoidCallback onClose;
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = context.l10n;
-    return _InfoBanner(
-      icon: switch (notice) {
-        FocusNotice.recovered => Icons.history_rounded,
-        FocusNotice.completedWhileAway => Icons.check_circle_rounded,
-        FocusNotice.seriesComplete => Icons.emoji_events_rounded,
-      },
-      message: switch (notice) {
-        FocusNotice.recovered => l10n.focusRecovered,
-        FocusNotice.completedWhileAway => l10n.focusCompletedWhileAway,
-        FocusNotice.seriesComplete => l10n.focusSeriesComplete,
-      },
-      actionLabel: l10n.actionClose,
-      onAction: onClose,
-    );
-  }
-}
-
-class _InfoBanner extends StatelessWidget {
-  const _InfoBanner({
-    required this.icon,
-    required this.message,
-    required this.actionLabel,
-    required this.onAction,
-  });
-  final IconData icon;
-  final String message;
-  final String actionLabel;
-  final VoidCallback onAction;
-
-  @override
-  Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsetsDirectional.only(bottom: Space.sm),
-      child: LuminousGlassCard(
-        accentColor: ModuleHue.focus.a,
-        elevated: false,
-        accent: ModuleHue.focus.a,
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Icon(icon, color: ModuleHue.focus.a, size: 22),
-                const SizedBox(width: Space.sm),
-                Expanded(child: Text(message, style: context.text.bodyMedium)),
-              ],
-            ),
-            Align(
-              alignment: AlignmentDirectional.centerEnd,
-              child: TextButton(onPressed: onAction, child: Text(actionLabel)),
-            ),
-          ],
-        ),
-      ),
-    );
   }
 }

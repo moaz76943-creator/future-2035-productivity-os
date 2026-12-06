@@ -6,7 +6,8 @@ import '../../../app/routing/navigation.dart';
 import '../../../app/routing/routes.dart';
 import '../../../app/shell/app_shell.dart';
 import '../../../core/design_system/app_theme.dart';
-import '../../../core/design_system/components/surfaces.dart';
+import '../../../core/widgets/glass_kit/glass_kit.dart';
+import '../../backup/presentation/backup_center.dart';
 import '../../../core/theme/deep_focus_visuals.dart';
 import '../../../core/widgets/deep_focus_glass.dart';
 import '../../../core/design_system/tokens.dart';
@@ -105,7 +106,7 @@ class SpacesScreen extends ConsumerWidget {
     ];
 
     return Scaffold(
-      body: AuroraBackground(
+      body: SilkBackdrop(
         child: SafeArea(
           bottom: false,
           child: CustomScrollView(
@@ -160,6 +161,10 @@ class SpacesScreen extends ConsumerWidget {
                     ),
                   ),
                 ),
+              ),
+              const SliverPadding(
+                padding: EdgeInsets.fromLTRB(Space.page, Space.md, Space.page, 0),
+                sliver: SliverToBoxAdapter(child: BackupStatusCard()),
               ),
               SliverPadding(
                 // Clears the floating navigation bar and banner slot.

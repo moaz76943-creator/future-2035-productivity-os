@@ -123,7 +123,6 @@
   "focusLinkedTask": "Pracujesz nad",
   "focusNoTask": "Brak połączonego zadania",
   "focusCycle": "Cykl {current} z {total}",
-  "focusSkipBreak": "Pomiń przerwę",
   "focusStartBreak": "Zacznij przerwę",
   "focusStartNext": "Zacznij kolejne skupienie",
   "focusSessionComplete": "Sesja ukończona",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Spróbuj ponownie",
   "flashcardsDueBanner": "{count, plural, =1{1 fiszka czeka na powtórkę} few{{count} fiszki czekają na powtórkę} many{{count} fiszek czeka na powtórkę} other{{count} fiszki czeka na powtórkę}}",
   "flashcardsDueCount": "Do powtórki: {count}",
-  "flashcardsNewCount": "Nowe: {count}",
   "flashcardsMatureRing": "Utrwalone fiszki: {percent}",
   "flashcardsValidationNonNegative": "Wpisz 0 lub więcej",
   "flashcardsSearchCards": "Szukaj fiszek",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 godzin skupienia",
   "engageBadgeCards": "100 powtórzonych kart",
   "engageInviteStudy": "Zaproś znajomego do wspólnej nauki",
-  "engageShareWeekly": "W tym tygodniu skupiłem się na {time} z Deep Focus 📚✨\nZbuduj nawyk skupienia za darmo:"
+  "engageShareWeekly": "W tym tygodniu skupiłem się na {time} z Deep Focus 📚✨\nZbuduj nawyk skupienia za darmo:",
+  "flashSubtitle": "Uporządkuj swoje karty i ucz się mądrze",
+  "tasksAddNewButton": "Dodaj nowe zadanie",
+  "focusReset": "Zresetuj",
+  "backupLast": "Ostatnia kopia zapasowa: {when}"
 }

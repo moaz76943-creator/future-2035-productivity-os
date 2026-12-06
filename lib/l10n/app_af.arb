@@ -123,7 +123,6 @@
   "focusLinkedTask": "Werk aan",
   "focusNoTask": "Geen taak gekoppel nie",
   "focusCycle": "Siklus {current} van {total}",
-  "focusSkipBreak": "Slaan pouse oor",
   "focusStartBreak": "Begin pouse",
   "focusStartNext": "Begin volgende fokus",
   "focusSessionComplete": "Sessie voltooi",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Probeer weer",
   "flashcardsDueBanner": "{count, plural, =1{1 kaart moet hersien word} other{{count} kaarte moet hersien word}}",
   "flashcardsDueCount": "{count} verval",
-  "flashcardsNewCount": "{count} nuut",
   "flashcardsMatureRing": "Gevestigde kaarte: {percent}",
   "flashcardsValidationNonNegative": "Voer 0 of meer in",
   "flashcardsSearchCards": "Soek kaarte",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 uur fokus",
   "engageBadgeCards": "100 kaarte hersien",
   "engageInviteStudy": "Nooi ’n vriend om saam te studeer",
-  "engageShareWeekly": "Hierdie week het ek {time} gefokus op Deep Focus 📚✨\nBou jou fokusgewoonte gratis:"
+  "engageShareWeekly": "Hierdie week het ek {time} gefokus op Deep Focus 📚✨\nBou jou fokusgewoonte gratis:",
+  "flashSubtitle": "Organiseer jou kaarte en leer slim",
+  "tasksAddNewButton": "Voeg nuwe taak by",
+  "focusReset": "Herstel",
+  "backupLast": "Laaste rugsteun: {when}"
 }

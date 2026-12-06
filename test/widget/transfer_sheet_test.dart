@@ -18,6 +18,14 @@ Future<void> wait(WidgetTester tester) async {
   }
 }
 
+/// Import and export live at the end of the sort menu on the Tasks screen.
+Future<void> _openTasksTransfer(WidgetTester tester) async {
+  await tester.tap(find.byKey(const Key('tasksSortMenu')));
+  await tester.pumpAndSettle(); // the menu's open animation
+  await tester.tap(find.byKey(const Key('tasksTransfer')));
+  await settle(tester);
+}
+
 void main() {
   testWidgets('tasks: import a CSV, then save as Excel (ar)', (tester) async {
     final env = TestEnv();
@@ -33,8 +41,7 @@ void main() {
       env: env,
       overrides: [transferFilesProvider.overrideWithValue(files)],
     );
-    await tester.tap(find.byKey(const Key('tasksTransfer')));
-    await settle(tester);
+    await _openTasksTransfer(tester);
     await tester.tap(find.byKey(const Key('transferImport')));
     await wait(tester);
     expect(
@@ -42,8 +49,7 @@ void main() {
       'مراجعة',
     );
 
-    await tester.tap(find.byKey(const Key('tasksTransfer')));
-    await settle(tester);
+    await _openTasksTransfer(tester);
     await tester.tap(find.byKey(const Key('export__xlsx')));
     await wait(tester);
     final saved = files.saved.entries.single;

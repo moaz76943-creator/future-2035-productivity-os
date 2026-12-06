@@ -123,7 +123,6 @@
   "focusLinkedTask": "Treballant en",
   "focusNoTask": "Cap tasca vinculada",
   "focusCycle": "Cicle {current} de {total}",
-  "focusSkipBreak": "Omet la pausa",
   "focusStartBreak": "Comença la pausa",
   "focusStartNext": "Comença la concentració següent",
   "focusSessionComplete": "Sessió completada",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Torna-ho a provar",
   "flashcardsDueBanner": "{count, plural, =1{1 targeta pendent de repàs} other{{count} targetes pendents de repàs}}",
   "flashcardsDueCount": "{count} pendents",
-  "flashcardsNewCount": "{count} noves",
   "flashcardsMatureRing": "Targetes consolidades: {percent}",
   "flashcardsValidationNonNegative": "Introdueix 0 o més",
   "flashcardsSearchCards": "Cerca targetes",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 hores de concentració",
   "engageBadgeCards": "100 targetes repassades",
   "engageInviteStudy": "Convida un amic a estudiar amb tu",
-  "engageShareWeekly": "Aquesta setmana m'he concentrat {time} amb Deep Focus 📚✨\nCrea l'hàbit de concentració gratis:"
+  "engageShareWeekly": "Aquesta setmana m'he concentrat {time} amb Deep Focus 📚✨\nCrea l'hàbit de concentració gratis:",
+  "flashSubtitle": "Organitza les teves targetes i aprèn de manera intel·ligent",
+  "tasksAddNewButton": "Afegeix una tasca nova",
+  "focusReset": "Reinicia",
+  "backupLast": "Última còpia de seguretat: {when}"
 }

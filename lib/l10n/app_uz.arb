@@ -123,7 +123,6 @@
   "focusLinkedTask": "Ustida ishlanmoqda",
   "focusNoTask": "Bogʻlangan vazifa yoʻq",
   "focusCycle": "{current}/{total}-sikl",
-  "focusSkipBreak": "Tanaffusni oʻtkazib yuborish",
   "focusStartBreak": "Tanaffusni boshlash",
   "focusStartNext": "Keyingi diqqatni boshlash",
   "focusSessionComplete": "Seans yakunlandi",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Qayta urinish",
   "flashcardsDueBanner": "{count, plural, =1{1 ta kartochkani takrorlash vaqti keldi} other{{count} ta kartochkani takrorlash vaqti keldi}}",
   "flashcardsDueCount": "{count} ta navbatda",
-  "flashcardsNewCount": "{count} ta yangi",
   "flashcardsMatureRing": "Pishgan kartochkalar: {percent}",
   "flashcardsValidationNonNegative": "0 yoki undan koʻp kiriting",
   "flashcardsSearchCards": "Kartochkalarni qidirish",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 soat fokus",
   "engageBadgeCards": "100 ta kartochka takrorlandi",
   "engageInviteStudy": "Do‘stingizni birga o‘qishga taklif qiling",
-  "engageShareWeekly": "Bu hafta Deep Focus bilan {time} diqqat bilan o‘qidim 📚✨\nDiqqat odatini bepul shakllantiring:"
+  "engageShareWeekly": "Bu hafta Deep Focus bilan {time} diqqat bilan o‘qidim 📚✨\nDiqqat odatini bepul shakllantiring:",
+  "flashSubtitle": "Kartalaringizni tartibga soling va aqlli o‘rganing",
+  "tasksAddNewButton": "Yangi vazifa qo‘shish",
+  "focusReset": "Asliga qaytarish",
+  "backupLast": "Oxirgi zaxira nusxa: {when}"
 }

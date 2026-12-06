@@ -123,7 +123,6 @@
   "focusLinkedTask": "මේ මත වැඩ",
   "focusNoTask": "කාර්යයක් සම්බන්ධ කර නැත",
   "focusCycle": "චක්‍රය {current} / {total}",
-  "focusSkipBreak": "විවේකය මඟ හරින්න",
   "focusStartBreak": "විවේකය අරඹන්න",
   "focusStartNext": "ඊළඟ අවධානය අරඹන්න",
   "focusSessionComplete": "සැසිය නිමයි",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "නැවත උත්සාහ කරන්න",
   "flashcardsDueBanner": "{count, plural, =0{කාඩ් {count}ක් පුනරීක්ෂණයට නියමිතයි} =1{කාඩ් 1ක් පුනරීක්ෂණයට නියමිතයි} other{කාඩ් {count}ක් පුනරීක්ෂණයට නියමිතයි}}",
   "flashcardsDueCount": "නියමිත {count}",
-  "flashcardsNewCount": "නව {count}",
   "flashcardsMatureRing": "පරිණත කාඩ්: {percent}",
   "flashcardsValidationNonNegative": "0 හෝ වැඩි අගයක් ඇතුළත් කරන්න",
   "flashcardsSearchCards": "කාඩ් සොයන්න",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "පැය 5 ක අවධානය",
   "engageBadgeCards": "කාඩ් 100 ක් සමාලෝචනය",
   "engageInviteStudy": "මිතුරෙකුට එකට ඉගෙන ගැනීමට ආරාධනා කරන්න",
-  "engageShareWeekly": "මේ සතියේ මම Deep Focus සමඟ {time} අවධානයෙන් ඉගෙන ගත්තා 📚✨\nනොමිලේ අවධානයේ පුරුද්ද ගොඩනඟන්න:"
+  "engageShareWeekly": "මේ සතියේ මම Deep Focus සමඟ {time} අවධානයෙන් ඉගෙන ගත්තා 📚✨\nනොමිලේ අවධානයේ පුරුද්ද ගොඩනඟන්න:",
+  "flashSubtitle": "ඔබේ කාඩ්පත් සංවිධානය කර දක්ෂව ඉගෙන ගන්න",
+  "tasksAddNewButton": "නව කාර්යයක් එක් කරන්න",
+  "focusReset": "යළි සකසන්න",
+  "backupLast": "අවසන් උපස්ථය: {when}"
 }

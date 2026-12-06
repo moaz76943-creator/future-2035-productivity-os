@@ -34,7 +34,7 @@ void main() {
     }
     expect(find.text(en.settingsVersion('1.0.0 (1)')), findsNothing); // part of a 2-line subtitle
     expect(find.textContaining(en.settingsVersion('1.0.0 (1)')), findsOneWidget);
-    await env.dispose();
+    await closeEnv(tester, env);
   });
 
   testWidgets('About has an invite-a-friend row that shares (or copies) a short text', (
@@ -47,7 +47,7 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('settings-invite')));
     await tester.pump(const Duration(milliseconds: 300));
     expect(tester.takeException(), isNull);
-    await env.dispose();
+    await closeEnv(tester, env);
   });
 
   testWidgets('switching language to Arabic re-renders RTL and persists', (tester) async {
@@ -78,13 +78,14 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('lang-system')));
     await settle(tester);
     expect(c.read(settingsProvider).localeTag, isNull);
-    await env.dispose();
+    await closeEnv(tester, env);
   });
 
   testWidgets('steppers and toggles update settings', (tester) async {
     final env = await pumpScreen(tester, const SettingsScreen());
     await settle(tester);
     final c = containerOf(tester, SettingsScreen);
+    await scrollTo(tester, find.text(en.themeDark)); // the backup card now opens the page
     await tester.tap(find.text(en.themeDark));
     await tester.pump();
     expect(c.read(settingsProvider).theme, ThemePreference.dark);
@@ -102,7 +103,7 @@ void main() {
     await tester.pump();
     expect(c.read(settingsProvider).quietHoursEnabled, isTrue);
     expect(find.text(en.settingsQuietStart), findsOneWidget);
-    await env.dispose();
+    await closeEnv(tester, env);
   });
 
   testWidgets('home sections can be toggled', (tester) async {
@@ -119,7 +120,7 @@ void main() {
     );
     await tester.pump();
     expect(c.read(settingsProvider).dashboardSections.last, 'notes');
-    await env.dispose();
+    await closeEnv(tester, env);
   });
 
   for (final tag in ['en', 'ar']) {
@@ -160,7 +161,7 @@ void main() {
       final c = containerOf(tester, SettingsScreen);
       expect(c.read(settingsProvider).onboardingDone, isFalse);
       expect(find.text(l10n.settingsErased), findsOneWidget);
-      await env.dispose();
+      await closeEnv(tester, env);
     });
 
     testWidgets('cancelling erase keeps data ($tag)', (tester) async {
@@ -177,7 +178,7 @@ void main() {
       await tester.tap(find.text(l10n.actionCancel));
       await settle(tester);
       expect(await env.db.select(env.db.tasks).get(), hasLength(1));
-      await env.dispose();
+      await closeEnv(tester, env);
     });
 
     testWidgets('restoring a non-backup file shows a mapped error ($tag)', (tester) async {
@@ -204,7 +205,7 @@ void main() {
       expect(find.text(l10n.backupNotABackup), findsOneWidget);
       expect(find.text(l10n.backupRestoring), findsNothing);
       expect(await env.db.select(env.db.tasks).get(), hasLength(1));
-      await env.dispose();
+      await closeEnv(tester, env);
     });
   }
 
@@ -248,7 +249,7 @@ void main() {
     expect(files.savedName, 'future-os-20261116.f35b');
     expect(files.savedBytes!.sublist(0, 4), BackupService.magic);
     expect(find.text(en.backupSaved), findsOneWidget);
-    await env2.dispose();
+    await closeEnv(tester, env2);
   });
 
   testWidgets('large text in Russian lays out without overflow', (tester) async {
@@ -258,6 +259,6 @@ void main() {
     await settle(tester);
     await scrollTo(tester, find.byKey(const ValueKey('settings-erase')));
     expect(tester.takeException(), isNull);
-    await env.dispose();
+    await closeEnv(tester, env);
   });
 }

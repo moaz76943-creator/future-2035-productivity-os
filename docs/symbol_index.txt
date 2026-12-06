@@ -122,6 +122,43 @@ FILE: lib/core/transfer/transfer_service.dart
   EXPORTS: class PdfRenderer, class ChannelPdfRenderer, class MemoryPdfRenderer, provider pdfRendererProvider, class TransferEncoder, provider transferEncoderProvider, class TransferFiles, class PlatformTransferFiles, class MemoryTransferFiles, provider transferFilesProvider
 FILE: lib/core/widgets/deep_focus_glass.dart
   EXPORTS: class DeepFocusMeshScaffold, class DeepFocusGlassCard, class DeepFocusAssetIcon, class DeepFocusTealScope
+FILE: lib/core/widgets/glass_kit/daily_challenge_banner.dart
+  EXPORTS: class DailyChallengeBanner
+FILE: lib/core/widgets/glass_kit/deck_cover_card.dart
+  EXPORTS: class DeckCoverCard
+FILE: lib/core/widgets/glass_kit/glass_art.dart
+  EXPORTS: class GlassArtImage
+  USED_BY (2): lib/core/widgets/glass_kit/deck_cover_card.dart, lib/core/widgets/glass_kit/glass_scene.dart
+FILE: lib/core/widgets/glass_kit/glass_frame_card.dart
+  EXPORTS: class GlassFrameCard, class GlassWideFrameCard
+FILE: lib/core/widgets/glass_kit/glass_glyph_tile.dart
+  EXPORTS: class GlassGlyphTile, class GlassTileButton
+  USED_BY (5): lib/core/widgets/glass_kit/daily_challenge_banner.dart, lib/core/widgets/glass_kit/glass_header_card.dart, lib/core/widgets/glass_kit/glass_quick_card.dart, lib/core/widgets/glass_kit/glass_quick_tile.dart, lib/core/widgets/glass_kit/glass_tint_card.dart
+FILE: lib/core/widgets/glass_kit/glass_header_card.dart
+  EXPORTS: class GlassHeaderCard, class GlassCircleFace, class GlassCircleButton
+FILE: lib/core/widgets/glass_kit/glass_pill_button.dart
+  EXPORTS: class GlassPillButton
+  USED_BY (1): lib/core/widgets/glass_kit/daily_challenge_banner.dart
+FILE: lib/core/widgets/glass_kit/glass_progress_ring.dart
+  EXPORTS: class GlassProgressRing, class GlassCountBadge
+  USED_BY (2): lib/core/widgets/glass_kit/daily_challenge_banner.dart, lib/core/widgets/glass_kit/deck_cover_card.dart
+FILE: lib/core/widgets/glass_kit/glass_quick_card.dart
+  EXPORTS: class GlassQuickCard
+FILE: lib/core/widgets/glass_kit/glass_quick_tile.dart
+  EXPORTS: class GlassQuickTile
+FILE: lib/core/widgets/glass_kit/glass_scene.dart
+  EXPORTS: class GlassSceneBackdrop, class GlassSceneTop, class GlassSceneBottom
+FILE: lib/core/widgets/glass_kit/glass_section_header.dart
+  EXPORTS: class GlassSectionHeader, class GlassDivider
+  USED_BY (1): lib/core/widgets/glass_kit/glass_title_bar.dart
+FILE: lib/core/widgets/glass_kit/glass_surface.dart
+  EXPORTS: class GlassSurface
+  USED_BY (4): lib/core/widgets/glass_kit/glass_frame_card.dart, lib/core/widgets/glass_kit/glass_quick_card.dart, lib/core/widgets/glass_kit/glass_quick_tile.dart, lib/core/widgets/glass_kit/glass_section_header.dart
+FILE: lib/core/widgets/glass_kit/glass_tint_card.dart
+  EXPORTS: class GlassTintCard
+  USED_BY (1): lib/core/widgets/glass_kit/daily_challenge_banner.dart
+FILE: lib/core/widgets/glass_kit/glass_title_bar.dart
+  EXPORTS: class GlassTitleBar
 FILE: lib/features/analytics/application/analytics_providers.dart
   EXPORTS: provider analyticsServiceProvider, provider analyticsSnapshotProvider
 FILE: lib/features/analytics/data/analytics_service.dart
@@ -171,9 +208,11 @@ FILE: lib/features/calendar/application/calendar_layout.dart
   EXPORTS: class DateRange, class GridSlot
   USED_BY (2): lib/features/calendar/application/calendar_providers.dart, lib/features/calendar/application/hijri_month.dart
 FILE: lib/features/calendar/application/calendar_providers.dart
-  EXPORTS: provider eventsRepositoryProvider, provider occurrencesProvider, provider tasksDueProvider, provider milestonesDueProvider, provider eventByIdProvider
+  EXPORTS: provider eventsRepositoryProvider, provider createEventUseCaseProvider, provider occurrencesProvider, provider tasksDueProvider, provider milestonesDueProvider, provider eventByIdProvider
 FILE: lib/features/calendar/data/events_repository.dart
   EXPORTS: class EventDraft, class EventOccurrence, class EventValidationException, class EventsRepository
+FILE: lib/features/calendar/domain/create_event_use_case.dart
+  EXPORTS: class CreateEventUseCase
 FILE: lib/features/calendar/presentation/calendar_screen.dart
   EXPORTS: class CalendarScreen
   PARTS: lib/features/calendar/presentation/calendar_screen/calendar_body.dart, lib/features/calendar/presentation/calendar_screen/calendar_screen_state.dart
@@ -328,7 +367,7 @@ FILE: lib/features/flashcards/presentation/deck_tile_actions.dart
   USED_BY (1): lib/features/flashcards/presentation/decks_screen.dart
 FILE: lib/features/flashcards/presentation/decks_screen.dart
   EXPORTS: class DecksScreen
-  PARTS: lib/features/flashcards/presentation/decks_screen/deck_tiles.dart
+  PARTS: lib/features/flashcards/presentation/decks_screen/deck_header.dart, lib/features/flashcards/presentation/decks_screen/deck_sections.dart, lib/features/flashcards/presentation/decks_screen/deck_tiles.dart
 FILE: lib/features/flashcards/presentation/game_meta.dart
   USED_BY (3): lib/features/flashcards/presentation/card_game_screen.dart, lib/features/flashcards/presentation/deck_games_stats.dart, lib/features/flashcards/presentation/deck_screen.dart
 FILE: lib/features/flashcards/presentation/game_share_card.dart
@@ -348,12 +387,16 @@ FILE: lib/features/flashcards/presentation/widgets/card_form_sheet.dart
 FILE: lib/features/flashcards/presentation/widgets/card_table.dart
   EXPORTS: class CardTableHeader, class CardTableRow
   USED_BY (1): lib/features/flashcards/presentation/deck_screen.dart
+FILE: lib/features/flashcards/presentation/widgets/deck_cover.dart
+  USED_BY (1): lib/features/flashcards/presentation/decks_screen.dart
 FILE: lib/features/flashcards/presentation/widgets/deck_form_sheet.dart
   EXPORTS: class DeckFormResult
   USED_BY (3): lib/features/flashcards/presentation/deck_screen.dart, lib/features/flashcards/presentation/deck_tile_actions.dart, lib/features/flashcards/presentation/decks_screen.dart
+FILE: lib/features/flashcards/presentation/widgets/deck_level_icon.dart
+  EXPORTS: class DeckLevelIcon, class DeckKindIcon
+  USED_BY (1): lib/features/flashcards/presentation/decks_screen.dart
 FILE: lib/features/flashcards/presentation/widgets/deck_shortcut_card.dart
   EXPORTS: class DeckShortcutCard
-  USED_BY (1): lib/features/flashcards/presentation/decks_screen.dart
 FILE: lib/features/flashcards/presentation/widgets/exam_line.dart
   EXPORTS: provider examDateProvider, class ExamLine
   USED_BY (1): lib/features/flashcards/presentation/deck_screen.dart
@@ -877,6 +920,8 @@ FILE: lib/shared/widgets/async_value_view.dart
   USED_BY (1): lib/shared/widgets/task_picker.dart
 FILE: lib/shared/widgets/dialogs.dart
   USED_BY (1): lib/shared/share_text.dart
+FILE: lib/shared/widgets/glass_page_scaffold.dart
+  EXPORTS: class GlassPageScaffold
 FILE: lib/shared/widgets/mic_button.dart
   EXPORTS: provider speechInputProvider, class MicButton
 FILE: lib/shared/widgets/module_scaffold.dart

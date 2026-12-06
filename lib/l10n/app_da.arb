@@ -123,7 +123,6 @@
   "focusLinkedTask": "Arbejder på",
   "focusNoTask": "Ingen opgave tilknyttet",
   "focusCycle": "Runde {current} af {total}",
-  "focusSkipBreak": "Spring pausen over",
   "focusStartBreak": "Start pause",
   "focusStartNext": "Start næste fokus",
   "focusSessionComplete": "Session fuldført",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Prøv igen",
   "flashcardsDueBanner": "{count, plural, =1{1 kort venter på repetition} other{{count} kort venter på repetition}}",
   "flashcardsDueCount": "{count} til repetition",
-  "flashcardsNewCount": "{count} nye",
   "flashcardsMatureRing": "Lærte kort: {percent}",
   "flashcardsValidationNonNegative": "Skriv 0 eller mere",
   "flashcardsSearchCards": "Søg i kort",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 timers fokus",
   "engageBadgeCards": "100 kort gennemgået",
   "engageInviteStudy": "Inviter en ven til at studere med dig",
-  "engageShareWeekly": "Denne uge har jeg fokuseret {time} med Deep Focus 📚✨\nOpbyg din fokusvane gratis:"
+  "engageShareWeekly": "Denne uge har jeg fokuseret {time} med Deep Focus 📚✨\nOpbyg din fokusvane gratis:",
+  "flashSubtitle": "Organiser dine kort og lær smart",
+  "tasksAddNewButton": "Tilføj ny opgave",
+  "focusReset": "Nulstil",
+  "backupLast": "Seneste sikkerhedskopi: {when}"
 }

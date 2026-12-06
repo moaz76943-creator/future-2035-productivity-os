@@ -119,6 +119,8 @@ class _ImmersiveFocusScreenState extends ConsumerState<ImmersiveFocusScreen> {
               if (scene == NatureSound.night)
                 Image.asset(
                   DeepFocusAssets.focusFullscreenBg,
+                  filterQuality: FilterQuality.high,
+                  isAntiAlias: true,
                   fit: BoxFit.cover,
                   excludeFromSemantics: true,
                   errorBuilder: (_, _, _) => SoundArt(sound: scene),

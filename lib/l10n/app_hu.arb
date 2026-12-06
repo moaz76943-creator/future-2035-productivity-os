@@ -123,7 +123,6 @@
   "focusLinkedTask": "Ezen dolgozom",
   "focusNoTask": "Nincs csatolt feladat",
   "focusCycle": "{current}. kör / {total}",
-  "focusSkipBreak": "Szünet kihagyása",
   "focusStartBreak": "Szünet indítása",
   "focusStartNext": "Következő fókusz indítása",
   "focusSessionComplete": "Munkamenet kész",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Újra",
   "flashcardsDueBanner": "{count, plural, =1{1 kártya vár ismétlésre} other{{count} kártya vár ismétlésre}}",
   "flashcardsDueCount": "{count} esedékes",
-  "flashcardsNewCount": "{count} új",
   "flashcardsMatureRing": "Megtanult kártyák: {percent}",
   "flashcardsValidationNonNegative": "Adj meg 0-t vagy többet",
   "flashcardsSearchCards": "Kártyák keresése",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 óra fókusz",
   "engageBadgeCards": "100 kártya átismételve",
   "engageInviteStudy": "Hívj meg egy barátot közös tanulásra",
-  "engageShareWeekly": "Ezen a héten {time} koncentráltam a Deep Focus-szal 📚✨\nAlakítsd ki az összpontosítás szokását ingyen:"
+  "engageShareWeekly": "Ezen a héten {time} koncentráltam a Deep Focus-szal 📚✨\nAlakítsd ki az összpontosítás szokását ingyen:",
+  "flashSubtitle": "Rendezd a kártyáidat, és tanulj okosan",
+  "tasksAddNewButton": "Új feladat hozzáadása",
+  "focusReset": "Visszaállítás",
+  "backupLast": "Utolsó mentés: {when}"
 }

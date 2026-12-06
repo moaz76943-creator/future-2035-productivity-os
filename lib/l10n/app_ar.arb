@@ -123,7 +123,6 @@
   "focusLinkedTask": "تعمل على",
   "focusNoTask": "لا توجد مهمة مرتبطة",
   "focusCycle": "الدورة {current} من {total}",
-  "focusSkipBreak": "تخطَّ الاستراحة",
   "focusStartBreak": "ابدأ الاستراحة",
   "focusStartNext": "ابدأ التركيز التالي",
   "focusSessionComplete": "اكتملت الجلسة",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "حاول مرة أخرى",
   "flashcardsDueBanner": "{count, plural, zero{{count} بطاقة مستحقة للمراجعة} one{بطاقة واحدة مستحقة للمراجعة} two{بطاقتان مستحقتان للمراجعة} few{{count} بطاقات مستحقة للمراجعة} many{{count} بطاقة مستحقة للمراجعة} other{{count} بطاقة مستحقة للمراجعة}}",
   "flashcardsDueCount": "{count} مستحقة",
-  "flashcardsNewCount": "{count} جديدة",
   "flashcardsMatureRing": "البطاقات الراسخة: {percent}",
   "flashcardsValidationNonNegative": "أدخل 0 أو أكثر",
   "flashcardsSearchCards": "البحث في البطاقات",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 ساعات تركيز",
   "engageBadgeCards": "مراجعة 100 بطاقة",
   "engageInviteStudy": "ادعُ صديقاً للمذاكرة معك",
-  "engageShareWeekly": "ذاكرت هذا الأسبوع {time} بتركيز على Deep Focus 📚✨\nابنِ عادة التركيز مجاناً:"
+  "engageShareWeekly": "ذاكرت هذا الأسبوع {time} بتركيز على Deep Focus 📚✨\nابنِ عادة التركيز مجاناً:",
+  "flashSubtitle": "نظّم بطاقاتك وتعلّم بذكاء",
+  "tasksAddNewButton": "إضافة مهمة جديدة",
+  "focusReset": "إعادة تعيين",
+  "backupLast": "آخر نسخة احتياطية: {when}"
 }

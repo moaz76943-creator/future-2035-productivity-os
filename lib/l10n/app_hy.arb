@@ -123,7 +123,6 @@
   "focusLinkedTask": "Աշխատում եմ",
   "focusNoTask": "Առաջադրանք կապված չէ",
   "focusCycle": "Ցիկլ {current} / {total}",
-  "focusSkipBreak": "Բաց թողնել ընդմիջումը",
   "focusStartBreak": "Սկսել ընդմիջումը",
   "focusStartNext": "Սկսել հաջորդ կենտրոնացումը",
   "focusSessionComplete": "Սեանսն ավարտվեց",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Կրկին փորձել",
   "flashcardsDueBanner": "{count, plural, one{{count} քարտ կրկնելու ժամանակն է} other{{count} քարտ կրկնելու ժամանակն է}}",
   "flashcardsDueCount": "{count} ժամկետով",
-  "flashcardsNewCount": "{count} նոր",
   "flashcardsMatureRing": "Հասուն քարտեր՝ {percent}",
   "flashcardsValidationNonNegative": "Մուտքագրեք 0 կամ ավելի",
   "flashcardsSearchCards": "Որոնել քարտեր",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 ժամ կենտրոնացում",
   "engageBadgeCards": "100 քարտ կրկնված",
   "engageInviteStudy": "Հրավիրեք ընկերոջը միասին սովորելու",
-  "engageShareWeekly": "Այս շաբաթ ես {time} կենտրոնացած սովորեցի Deep Focus-ով 📚✨\nԱնվճար ձևավորիր կենտրոնացման սովորույթ՝"
+  "engageShareWeekly": "Այս շաբաթ ես {time} կենտրոնացած սովորեցի Deep Focus-ով 📚✨\nԱնվճար ձևավորիր կենտրոնացման սովորույթ՝",
+  "flashSubtitle": "Կազմակերպիր քո քարտերը և սովորիր խելացի",
+  "tasksAddNewButton": "Ավելացնել նոր առաջադրանք",
+  "focusReset": "Զրոյացնել",
+  "backupLast": "Վերջին կրկնօրինակը՝ {when}"
 }

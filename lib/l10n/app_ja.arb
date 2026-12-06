@@ -123,7 +123,6 @@
   "focusLinkedTask": "取り組み中",
   "focusNoTask": "関連付けたタスクなし",
   "focusCycle": "サイクル {current} / {total}",
-  "focusSkipBreak": "休憩をスキップ",
   "focusStartBreak": "休憩を始める",
   "focusStartNext": "次の集中を始める",
   "focusSessionComplete": "セッション完了",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "再試行",
   "flashcardsDueBanner": "{count, plural, other{復習期限のカードが{count}枚あります}}",
   "flashcardsDueCount": "期限 {count}",
-  "flashcardsNewCount": "新規 {count}",
   "flashcardsMatureRing": "定着カード：{percent}",
   "flashcardsValidationNonNegative": "0以上を入力してください",
   "flashcardsSearchCards": "カードを検索",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "集中 5 時間",
   "engageBadgeCards": "100 枚のカードを復習",
   "engageInviteStudy": "友だちを誘って一緒に勉強",
-  "engageShareWeekly": "今週は Deep Focus で {time} 集中して勉強しました 📚✨\n無料で集中習慣を始めよう："
+  "engageShareWeekly": "今週は Deep Focus で {time} 集中して勉強しました 📚✨\n無料で集中習慣を始めよう：",
+  "flashSubtitle": "カードを整理して、賢く学ぼう",
+  "tasksAddNewButton": "新しいタスクを追加",
+  "focusReset": "リセット",
+  "backupLast": "最後のバックアップ: {when}"
 }

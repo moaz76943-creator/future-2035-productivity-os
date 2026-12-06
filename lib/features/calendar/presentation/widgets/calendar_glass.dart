@@ -6,9 +6,9 @@ import '../../../../core/design_system/tokens.dart';
 abstract final class CalendarColors {
   static const backdropTop = Color(0xFFDFF3FB);
   static const backdropBottom = Color(0xFFECF8FD);
-  static const tealDeep = Color(0xFF0F766E);
-  static const tealLight = Color(0xFF14B8A6);
-  static const ink = Color(0xFF142B2D);
+  static const tealDeep = Color(0xFF34B88A);
+  static const tealLight = Color(0xFF6FD8B3);
+  static const ink = Color(0xFF164E63);
   static const aquaStrip = Color(0xFFDDF1F8);
 
   /// Page backdrop: flat pale aqua under the header, so the header artwork

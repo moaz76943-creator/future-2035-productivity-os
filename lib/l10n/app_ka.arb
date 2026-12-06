@@ -123,7 +123,6 @@
   "focusLinkedTask": "მუშაობა",
   "focusNoTask": "ამოცანა არ არის მიბმული",
   "focusCycle": "ციკლი {current}/{total}",
-  "focusSkipBreak": "შესვენების გამოტოვება",
   "focusStartBreak": "შესვენების დაწყება",
   "focusStartNext": "შემდეგი ფოკუსის დაწყება",
   "focusSessionComplete": "სესია დასრულდა",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "ხელახლა ცდა",
   "flashcardsDueBanner": "{count, plural, =1{1 ბარათის გამეორების დროა} other{{count} ბარათის გამეორების დროა}}",
   "flashcardsDueCount": "{count} ვადიანი",
-  "flashcardsNewCount": "{count} ახალი",
   "flashcardsMatureRing": "მომწიფებული ბარათები: {percent}",
   "flashcardsValidationNonNegative": "შეიყვანეთ 0 ან მეტი",
   "flashcardsSearchCards": "ბარათების ძიება",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 საათი ფოკუსი",
   "engageBadgeCards": "100 ბარათი გამეორებულია",
   "engageInviteStudy": "მოიწვიეთ მეგობარი ერთად სასწავლად",
-  "engageShareWeekly": "ამ კვირას Deep Focus-ით {time} კონცენტრირებულად ვისწავლე 📚✨\nშექმენი ფოკუსის ჩვევა უფასოდ:"
+  "engageShareWeekly": "ამ კვირას Deep Focus-ით {time} კონცენტრირებულად ვისწავლე 📚✨\nშექმენი ფოკუსის ჩვევა უფასოდ:",
+  "flashSubtitle": "მოაწესრიგე შენი ბარათები და ისწავლე ჭკვიანურად",
+  "tasksAddNewButton": "ახალი ამოცანის დამატება",
+  "focusReset": "გადატვირთვა",
+  "backupLast": "ბოლო სარეზერვო ასლი: {when}"
 }

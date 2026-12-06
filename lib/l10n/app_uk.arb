@@ -123,7 +123,6 @@
   "focusLinkedTask": "Працюю над",
   "focusNoTask": "Завдання не прив’язано",
   "focusCycle": "Цикл {current} з {total}",
-  "focusSkipBreak": "Пропустити перерву",
   "focusStartBreak": "Почати перерву",
   "focusStartNext": "Почати наступний фокус",
   "focusSessionComplete": "Сеанс завершено",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Спробувати ще раз",
   "flashcardsDueBanner": "{count, plural, one{{count} картка чекає на повторення} few{{count} картки чекають на повторення} many{{count} карток чекають на повторення} other{{count} картки чекають на повторення}}",
   "flashcardsDueCount": "{count} до повторення",
-  "flashcardsNewCount": "{count} нових",
   "flashcardsMatureRing": "Вивчені картки: {percent}",
   "flashcardsValidationNonNegative": "Введіть 0 або більше",
   "flashcardsSearchCards": "Пошук карток",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 годин фокусу",
   "engageBadgeCards": "100 карток повторено",
   "engageInviteStudy": "Запросіть друга вчитися разом",
-  "engageShareWeekly": "Цього тижня я зосереджено вчився {time} у Deep Focus 📚✨\nСтвори звичку до фокусу безкоштовно:"
+  "engageShareWeekly": "Цього тижня я зосереджено вчився {time} у Deep Focus 📚✨\nСтвори звичку до фокусу безкоштовно:",
+  "flashSubtitle": "Впорядкуй свої картки та вчися розумно",
+  "tasksAddNewButton": "Додати нове завдання",
+  "focusReset": "Скинути",
+  "backupLast": "Остання резервна копія: {when}"
 }

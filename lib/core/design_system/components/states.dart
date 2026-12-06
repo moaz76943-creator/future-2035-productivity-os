@@ -89,6 +89,8 @@ class EmptyState extends StatelessWidget {
                   ? orbit
                   : Image.asset(
                       assetPath!,
+                      filterQuality: FilterQuality.high,
+                      isAntiAlias: true,
                       fit: BoxFit.contain,
                       excludeFromSemantics: true,
                       errorBuilder: (_, _, _) => orbit,

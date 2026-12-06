@@ -123,7 +123,6 @@
   "focusLinkedTask": "ചെയ്യുന്നത്",
   "focusNoTask": "ടാസ്‌ക് ലിങ്ക് ചെയ്തിട്ടില്ല",
   "focusCycle": "സൈക്കിൾ {current} / {total}",
-  "focusSkipBreak": "ഇടവേള ഒഴിവാക്കുക",
   "focusStartBreak": "ഇടവേള ആരംഭിക്കുക",
   "focusStartNext": "അടുത്ത ഫോക്കസ് ആരംഭിക്കുക",
   "focusSessionComplete": "സെഷൻ പൂർത്തിയായി",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "വീണ്ടും ശ്രമിക്കുക",
   "flashcardsDueBanner": "{count, plural, =1{1 കാർഡ് അവലോകനത്തിനുണ്ട്} other{{count} കാർഡുകൾ അവലോകനത്തിനുണ്ട്}}",
   "flashcardsDueCount": "{count} സമയമായി",
-  "flashcardsNewCount": "{count} പുതിയത്",
   "flashcardsMatureRing": "പരിചിത കാർഡുകൾ: {percent}",
   "flashcardsValidationNonNegative": "0 അല്ലെങ്കിൽ അതിൽ കൂടുതൽ നൽകുക",
   "flashcardsSearchCards": "കാർഡുകൾ തിരയുക",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 മണിക്കൂർ ഫോക്കസ്",
   "engageBadgeCards": "100 കാർഡുകൾ റിവ്യൂ ചെയ്തു",
   "engageInviteStudy": "ഒരുമിച്ച് പഠിക്കാൻ സുഹൃത്തിനെ ക്ഷണിക്കൂ",
-  "engageShareWeekly": "ഈ ആഴ്ച ഞാൻ Deep Focus-ൽ {time} ശ്രദ്ധയോടെ പഠിച്ചു 📚✨\nസൗജന്യമായി ഫോക്കസ് ശീലം വളർത്തൂ:"
+  "engageShareWeekly": "ഈ ആഴ്ച ഞാൻ Deep Focus-ൽ {time} ശ്രദ്ധയോടെ പഠിച്ചു 📚✨\nസൗജന്യമായി ഫോക്കസ് ശീലം വളർത്തൂ:",
+  "flashSubtitle": "നിങ്ങളുടെ കാർഡുകൾ ക്രമീകരിച്ച് സ്മാർട്ടായി പഠിക്കൂ",
+  "tasksAddNewButton": "പുതിയ ടാസ്‌ക് ചേർക്കുക",
+  "focusReset": "റീസെറ്റ്",
+  "backupLast": "അവസാന ബാക്കപ്പ്: {when}"
 }

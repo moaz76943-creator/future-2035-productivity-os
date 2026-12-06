@@ -123,7 +123,6 @@
   "focusLinkedTask": "Duke punuar me",
   "focusNoTask": "Asnjë detyrë e lidhur",
   "focusCycle": "Cikli {current} nga {total}",
-  "focusSkipBreak": "Kapërce pushimin",
   "focusStartBreak": "Fillo pushimin",
   "focusStartNext": "Fillo përqendrimin tjetër",
   "focusSessionComplete": "Seanca përfundoi",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Provo përsëri",
   "flashcardsDueBanner": "{count, plural, =1{1 kartë pret përsëritjen} other{{count} karta presin përsëritjen}}",
   "flashcardsDueCount": "{count} për përsëritje",
-  "flashcardsNewCount": "{count} të reja",
   "flashcardsMatureRing": "Karta të mësuara: {percent}",
   "flashcardsValidationNonNegative": "Shkruaj 0 ose më shumë",
   "flashcardsSearchCards": "Kërko karta",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 orë fokus",
   "engageBadgeCards": "100 karta të përsëritura",
   "engageInviteStudy": "Fto një shok të studiojë me ty",
-  "engageShareWeekly": "Këtë javë u përqendrova {time} me Deep Focus 📚✨\nNdërto zakonin e përqendrimit falas:"
+  "engageShareWeekly": "Këtë javë u përqendrova {time} me Deep Focus 📚✨\nNdërto zakonin e përqendrimit falas:",
+  "flashSubtitle": "Organizo kartat e tua dhe mëso zgjuar",
+  "tasksAddNewButton": "Shto detyrë të re",
+  "focusReset": "Rivendos",
+  "backupLast": "Kopja e fundit rezervë: {when}"
 }

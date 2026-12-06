@@ -37,7 +37,13 @@ class CalendarHeader extends StatelessWidget {
   final VoidCallback? onBack;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => Directionality(
+    // Widget tests may pump this without a Directionality ancestor.
+    textDirection: Directionality.maybeOf(context) ?? TextDirection.ltr,
+    child: Builder(builder: _content),
+  );
+
+  Widget _content(BuildContext context) {
     final l10n = context.l10n;
     final top = MediaQuery.paddingOf(context).top;
     const bar = 56.0;
@@ -73,7 +79,7 @@ class CalendarHeader extends StatelessWidget {
             ),
           ),
           Padding(
-            padding: EdgeInsets.only(top: top, left: Space.page, right: Space.page),
+            padding: EdgeInsetsDirectional.only(top: top, start: Space.page, end: Space.page),
             child: Column(
               children: [
                 SizedBox(

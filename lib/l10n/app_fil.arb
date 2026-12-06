@@ -123,7 +123,6 @@
   "focusLinkedTask": "Ginagawa",
   "focusNoTask": "Walang naka-link na gawain",
   "focusCycle": "Cycle {current} sa {total}",
-  "focusSkipBreak": "Laktawan ang pahinga",
   "focusStartBreak": "Simulan ang pahinga",
   "focusStartNext": "Simulan ang susunod na focus",
   "focusSessionComplete": "Tapos na ang session",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Subukang muli",
   "flashcardsDueBanner": "{count, plural, one{{count} card ang dapat i-review} other{{count} card ang dapat i-review}}",
   "flashcardsDueCount": "{count} takda",
-  "flashcardsNewCount": "{count} bago",
   "flashcardsMatureRing": "Gamay nang card: {percent}",
   "flashcardsValidationNonNegative": "Maglagay ng 0 o higit pa",
   "flashcardsSearchCards": "Maghanap ng card",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 oras ng focus",
   "engageBadgeCards": "100 card na-review",
   "engageInviteStudy": "Mag-imbita ng kaibigang mag-aral kasama mo",
-  "engageShareWeekly": "Ngayong linggo, {time} akong nag-focus sa Deep Focus 📚✨\nBuuin ang focus habit mo nang libre:"
+  "engageShareWeekly": "Ngayong linggo, {time} akong nag-focus sa Deep Focus 📚✨\nBuuin ang focus habit mo nang libre:",
+  "flashSubtitle": "Ayusin ang iyong mga card at matuto nang matalino",
+  "tasksAddNewButton": "Magdagdag ng bagong gawain",
+  "focusReset": "I-reset",
+  "backupLast": "Huling backup: {when}"
 }

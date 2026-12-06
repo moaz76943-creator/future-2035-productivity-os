@@ -1,7 +1,7 @@
-import 'dart:convert';
 import 'dart:typed_data';
 
 import '../files/zip_reader.dart';
+import 'text_file_decoder.dart';
 import 'transfer_model.dart';
 
 /// What a picked file contains.
@@ -22,10 +22,7 @@ abstract final class TransferReader {
     return PickedKind.text;
   }
 
-  static String text(Uint8List b) {
-    final start = b.length >= 3 && b[0] == 0xEF && b[1] == 0xBB && b[2] == 0xBF ? 3 : 0;
-    return const Utf8Decoder(allowMalformed: true).convert(b, start);
-  }
+  static String text(Uint8List b) => TextFileDecoder.decode(b);
 
   /// Rows of a spreadsheet-like file; null when the file has no table.
   static List<List<String>>? rows(Uint8List b) => switch (sniff(b)) {

@@ -528,10 +528,6 @@
       }
     }
   },
-  "focusSkipBreak": "Skip break",
-  "@focusSkipBreak": {
-    "description": "Button"
-  },
   "focusStartBreak": "Start break",
   "@focusStartBreak": {
     "description": "Button"
@@ -3037,15 +3033,6 @@
   "flashcardsDueCount": "{count} due",
   "@flashcardsDueCount": {
     "description": "Compact pill on a deck: number of cards due for review",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "flashcardsNewCount": "{count} new",
-  "@flashcardsNewCount": {
-    "description": "Compact pill on a deck: number of cards never studied",
     "placeholders": {
       "count": {
         "type": "int"
@@ -7059,6 +7046,27 @@
     "description": "Share message for the weekly focus recap; {time} is the formatted focus time (for example 5 h 20 min); the store link follows",
     "placeholders": {
       "time": {
+        "type": "String"
+      }
+    }
+  },
+  "flashSubtitle": "Organize your cards and learn smart",
+  "@flashSubtitle": {
+    "description": "Short line under the Flashcards header title"
+  },
+  "tasksAddNewButton": "Add new task",
+  "@tasksAddNewButton": {
+    "description": "Tasks empty state: label of the big button that opens the new-task editor"
+  },
+  "focusReset": "Reset",
+  "@focusReset": {
+    "description": "Focus screen: button that resets the timer to its start"
+  },
+  "backupLast": "Last backup: {when}",
+  "@backupLast": {
+    "description": "Backup card: when the last backup file was saved",
+    "placeholders": {
+      "when": {
         "type": "String"
       }
     }

@@ -123,7 +123,6 @@
   "focusLinkedTask": "Delam na",
   "focusNoTask": "Ni povezanega opravila",
   "focusCycle": "Krog {current} od {total}",
-  "focusSkipBreak": "Preskoči premor",
   "focusStartBreak": "Začni premor",
   "focusStartNext": "Začni naslednjo zbranost",
   "focusSessionComplete": "Seja je končana",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Poskusi znova",
   "flashcardsDueBanner": "{count, plural, one{{count} kartica čaka na ponavljanje} two{{count} kartici čakata na ponavljanje} few{{count} kartice čakajo na ponavljanje} other{{count} kartic čaka na ponavljanje}}",
   "flashcardsDueCount": "{count} za ponavljanje",
-  "flashcardsNewCount": "{count} novih",
   "flashcardsMatureRing": "Naučene kartice: {percent}",
   "flashcardsValidationNonNegative": "Vnesite 0 ali več",
   "flashcardsSearchCards": "Išči kartice",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 ur osredotočenosti",
   "engageBadgeCards": "100 pregledanih kartic",
   "engageInviteStudy": "Povabi prijatelja k skupnemu učenju",
-  "engageShareWeekly": "Ta teden sem se osredotočal {time} z Deep Focus 📚✨\nZgradi navado osredotočenosti brezplačno:"
+  "engageShareWeekly": "Ta teden sem se osredotočal {time} z Deep Focus 📚✨\nZgradi navado osredotočenosti brezplačno:",
+  "flashSubtitle": "Uredi svoje kartice in se uči pametno",
+  "tasksAddNewButton": "Dodaj novo opravilo",
+  "focusReset": "Ponastavi",
+  "backupLast": "Zadnja varnostna kopija: {when}"
 }

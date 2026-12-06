@@ -20,6 +20,7 @@ import 'focus_providers.dart';
 
 part 'focus_controller/focus_controller_state.dart';
 part 'focus_controller/chain.dart';
+part 'focus_controller/restore_sync.dart';
 
 /// One-time message about what happened while the app was closed.
 /// [seriesComplete]: the planned number of focus sessions is done.
@@ -96,42 +97,9 @@ class FocusController extends Notifier<FocusControllerState> {
 
   /// Read access for the extension parts (state and ref stay protected).
   FocusControllerState get _current => state;
+  bool get _alive => ref.mounted;
   void _invalidateAccess() {
     if (ref.mounted) ref.invalidate(notificationAccessProvider);
-  }
-
-  // ---------------------------------------------------------------------------
-  // Restore
-
-  Future<void> _restore() async {
-    await Future<void>.value();
-    final saved = await _repo.loadActive();
-    final pending = await _repo.loadPending();
-    if (saved == null) {
-      _set(FocusControllerState(ready: true, pending: pending));
-      return;
-    }
-    if (saved.isRunning && saved.isComplete(_nowUtc)) {
-      _set(FocusControllerState(ready: true, active: saved, linkedTaskId: saved.taskId));
-      await _completeChain(saved);
-      final done = state.notice == FocusNotice.seriesComplete;
-      _set(
-        state.copyWith(
-          notice: done ? FocusNotice.seriesComplete : FocusNotice.completedWhileAway,
-          clearFinished: true,
-        ),
-      );
-      return;
-    }
-    _set(
-      FocusControllerState(
-        ready: true,
-        active: saved,
-        linkedTaskId: saved.taskId,
-        notice: FocusNotice.recovered,
-      ),
-    );
-    await _afterChange();
   }
 
   // ---------------------------------------------------------------------------
@@ -178,6 +146,21 @@ class FocusController extends Notifier<FocusControllerState> {
     final next = FocusEngine.resume(s, _nowUtc);
     await _repo.saveActive(next);
     _set(state.copyWith(active: next, clearNotice: true));
+    await _afterChange();
+  });
+
+  /// Lengthens or shortens the running phase by [deltaMinutes] (timers with a
+  /// target only): at least a minute past what is done, at most ten hours.
+  Future<void> adjustPlanned(int deltaMinutes) => _serial(() async {
+    final s = state.active;
+    final planned = s?.plannedSeconds;
+    if (s == null || planned == null || deltaMinutes == 0 || s.isComplete(_nowUtc)) return;
+    final doneSeconds = (s.elapsed(_nowUtc).inMilliseconds / 1000).ceil();
+    final next = (planned + deltaMinutes * 60).clamp(doneSeconds + 60, 600 * 60);
+    if (next == planned) return;
+    final updated = s.copyWith(plannedSeconds: next);
+    await _repo.saveActive(updated);
+    _set(state.copyWith(active: updated));
     await _afterChange();
   });
 
@@ -237,6 +220,13 @@ class FocusController extends Notifier<FocusControllerState> {
     await _repo.saveActive(s);
     _set(state.copyWith(active: s, clearPending: true, clearNotice: true, clearFinished: true));
     await _afterChange();
+  });
+
+  /// Forgets the saved cycle position (next is a fresh first focus); idle only.
+  Future<void> resetCycle() => _serial(() async {
+    if (state.active != null || state.pending == null) return;
+    await _repo.clearPending();
+    _set(FocusControllerState(ready: true, linkedTaskId: state.linkedTaskId));
   });
 
   /// Skips the current or upcoming break and starts the next focus phase.
@@ -319,60 +309,4 @@ class FocusController extends Notifier<FocusControllerState> {
   void clearNotice() => _set(state.copyWith(clearNotice: true));
 
   void consumeFinished() => _set(state.copyWith(clearFinished: true));
-
-  /// Keeps the phase-end notification and the in-process completion timer
-  /// in step with the current state.
-  Future<void> _afterChange() async {
-    _completionTimer?.cancel();
-    _completionTimer = null;
-    _notificationRetryTimer?.cancel();
-    _notificationRetryTimer = null;
-    final s = state.active;
-    final now = _nowUtc;
-    final end = s?.expectedEndUtc(now);
-    if (s == null || end == null) {
-      await _notifications.cancel(NotificationIds.focus);
-      return;
-    }
-    final settings = _settings;
-    _completionTimer = Timer(
-      end.difference(now) + const Duration(milliseconds: 200),
-      () => unawaited(checkCompletion()),
-    );
-    if (!settings.notificationsEnabled) {
-      await _notifications.cancel(NotificationIds.focus);
-      return;
-    }
-    final scheduled = await _notifications.schedule(
-      focusEndNotification(s, end, settings),
-      silent: !settings.focusSound,
-    );
-    if (!scheduled && ref.mounted) {
-      // If the OS rejects the alert, retry while the same focus phase remains
-      // active. The persisted timer state is still authoritative on restart.
-      _notificationRetryTimer = Timer(
-        const Duration(seconds: 30),
-        () => unawaited(_serial(_afterChange)),
-      );
-    }
-  }
-}
-
-/// The localized alert for the end of the current phase.
-PlannedNotification focusEndNotification(FocusTimerState s, DateTime endUtc, AppSettings settings) {
-  final l10n = notificationL10n(settings);
-  final (title, body) = switch ((s.mode, s.phase)) {
-    (FocusMode.pomodoro, FocusPhase.work) => (l10n.notifFocusDoneTitle, l10n.notifFocusDoneBody),
-    (FocusMode.pomodoro, _) => (l10n.notifBreakDoneTitle, l10n.notifBreakDoneBody),
-    _ => (l10n.notifFocusDoneTitle, l10n.notifTimerDoneBody),
-  };
-  return PlannedNotification(
-    id: NotificationIds.focus,
-    channel: NotificationChannelKind.focus,
-    title: title,
-    body: body,
-    at: endUtc,
-    payload: Routes.focus,
-    tone: EndTone.byName(settings.focusEndTone).resource,
-  );
 }

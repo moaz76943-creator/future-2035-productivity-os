@@ -123,7 +123,6 @@
   "focusLinkedTask": "Dirbama su",
   "focusNoTask": "Užduotis nesusieta",
   "focusCycle": "Ciklas {current} iš {total}",
-  "focusSkipBreak": "Praleisti pertrauką",
   "focusStartBreak": "Pradėti pertrauką",
   "focusStartNext": "Pradėti kitą fokusą",
   "focusSessionComplete": "Sesija baigta",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Bandyti dar kartą",
   "flashcardsDueBanner": "{count, plural, one{Kartoti reikia {count} kortelę} few{Kartoti reikia {count} korteles} other{Kartoti reikia {count} kortelių}}",
   "flashcardsDueCount": "Kartoti: {count}",
-  "flashcardsNewCount": "Naujų: {count}",
   "flashcardsMatureRing": "Įsisavintos kortelės: {percent}",
   "flashcardsValidationNonNegative": "Įveskite 0 arba daugiau",
   "flashcardsSearchCards": "Ieškoti kortelių",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 valandos susikaupimo",
   "engageBadgeCards": "100 kortelių pakartota",
   "engageInviteStudy": "Pakviesk draugą mokytis kartu",
-  "engageShareWeekly": "Šią savaitę su Deep Focus susikaupiau {time} 📚✨\nIšsiugdyk susikaupimo įprotį nemokamai:"
+  "engageShareWeekly": "Šią savaitę su Deep Focus susikaupiau {time} 📚✨\nIšsiugdyk susikaupimo įprotį nemokamai:",
+  "flashSubtitle": "Sutvarkyk savo korteles ir mokykis išmaniai",
+  "tasksAddNewButton": "Pridėti naują užduotį",
+  "focusReset": "Atstatyti",
+  "backupLast": "Paskutinė atsarginė kopija: {when}"
 }

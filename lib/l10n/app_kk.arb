@@ -123,7 +123,6 @@
   "focusLinkedTask": "Жұмыс істеп жатқан",
   "focusNoTask": "Тапсырма байланыстырылмаған",
   "focusCycle": "Цикл {current}/{total}",
-  "focusSkipBreak": "Үзілісті өткізіп жіберу",
   "focusStartBreak": "Үзілісті бастау",
   "focusStartNext": "Келесі фокусты бастау",
   "focusSessionComplete": "Сеанс аяқталды",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Қайталау",
   "flashcardsDueBanner": "{count, plural, =1{1 карточканы қайталау уақыты келді} other{{count} карточканы қайталау уақыты келді}}",
   "flashcardsDueCount": "{count} кезекте",
-  "flashcardsNewCount": "{count} жаңа",
   "flashcardsMatureRing": "Пісіп-жетілген карточкалар: {percent}",
   "flashcardsValidationNonNegative": "0 немесе одан көп енгізіңіз",
   "flashcardsSearchCards": "Карточкаларды іздеу",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 сағат фокус",
   "engageBadgeCards": "100 карточка қайталанды",
   "engageInviteStudy": "Досыңызды бірге оқуға шақырыңыз",
-  "engageShareWeekly": "Осы аптада Deep Focus арқылы {time} зейін қойып оқыдым 📚✨\nКөңіл бөлу әдетін тегін қалыптастыр:"
+  "engageShareWeekly": "Осы аптада Deep Focus арқылы {time} зейін қойып оқыдым 📚✨\nКөңіл бөлу әдетін тегін қалыптастыр:",
+  "flashSubtitle": "Карточкаларыңды реттеп, ақылды үйрен",
+  "tasksAddNewButton": "Жаңа тапсырма қосу",
+  "focusReset": "Қалпына келтіру",
+  "backupLast": "Соңғы сақтық көшірме: {when}"
 }

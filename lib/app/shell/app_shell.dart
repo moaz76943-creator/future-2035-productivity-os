@@ -6,7 +6,9 @@ import '../../core/design_system/tokens.dart';
 import '../../core/theme/deep_focus_visuals.dart';
 import '../../core/widgets/deep_focus_glass.dart';
 import '../localization/app_format.dart';
+import 'banner_slot.dart';
 import 'nav_icons.dart';
+import 'nav_tile.dart';
 import '../../core/ads/bottom_banner_ad_widget.dart';
 
 /// Root frame with the five primary destinations. The navigation bar is the
@@ -19,11 +21,11 @@ class AppShell extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final destinations = [
-      (NavGlyphKind.home, l10n.navHome, DeepFocusAssets.navHomeActive),
-      (NavGlyphKind.tasks, l10n.navTasks, null),
-      (NavGlyphKind.cards, l10n.navCards, DeepFocusAssets.navFlashcards),
-      (NavGlyphKind.focus, l10n.navFocus, DeepFocusAssets.navFocus),
-      (NavGlyphKind.spaces, l10n.navSpaces, DeepFocusAssets.navSpaces),
+      (NavGlyphKind.home, l10n.navHome),
+      (NavGlyphKind.tasks, l10n.navTasks),
+      (NavGlyphKind.cards, l10n.navCards),
+      (NavGlyphKind.focus, l10n.navFocus),
+      (NavGlyphKind.spaces, l10n.navSpaces),
     ];
     return DeepFocusMeshScaffold(
       child: Scaffold(
@@ -60,7 +62,7 @@ class AppShell extends StatelessWidget {
                                 ? FontWeight.w700
                                 : FontWeight.w500,
                             color: states.contains(WidgetState.selected)
-                                ? DeepFocusVisuals.tealPrimary
+                                ? Palette.lagoonInk
                                 : DeepFocusVisuals.textMuted,
                             overflow: TextOverflow.ellipsis,
                           ),
@@ -73,7 +75,7 @@ class AppShell extends StatelessWidget {
                           backgroundColor: Colors.transparent,
                           surfaceTintColor: Colors.transparent,
                           elevation: 0,
-                          // The active capsule is drawn in the icon (slimmer than the default 64px one).
+                          // The active capsule is drawn by `_capsule` (slimmer than the default).
                           indicatorColor: Colors.transparent,
                           labelBehavior: NavigationDestinationLabelBehavior.alwaysShow,
                           selectedIndex: shell.currentIndex,
@@ -82,8 +84,8 @@ class AppShell extends StatelessWidget {
                           destinations: [
                             for (final d in destinations)
                               NavigationDestination(
-                                icon: _navIcon(d.$1, d.$3, selected: false),
-                                selectedIcon: _navIcon(d.$1, d.$3, selected: true),
+                                icon: NavTile(kind: d.$1, selected: false),
+                                selectedIcon: NavTile(kind: d.$1, selected: true),
                                 label: d.$2,
                                 tooltip: d.$2,
                               ),
@@ -93,7 +95,7 @@ class AppShell extends StatelessWidget {
                     ),
                   ),
                 ),
-                const BottomBannerAdWidget(useProductionUnit: true),
+                const BannerSlot(child: BottomBannerAdWidget(useProductionUnit: true)),
               ],
             ),
           ),
@@ -103,45 +105,15 @@ class AppShell extends StatelessWidget {
   }
 }
 
-/// Frosted-glass nav art: the PNG icon when the design has one (Home's active
-/// pill, Flashcards, Focus, Spaces), the vector glyph otherwise.
-Widget _navIcon(NavGlyphKind kind, String? asset, {required bool selected}) {
-  final broken = NavGlyph(
-    kind,
-    color: selected ? DeepFocusVisuals.tealPrimary : DeepFocusVisuals.textMuted,
-    selected: selected,
-  );
-  Widget art(String a, double w, double h) => ExcludeSemantics(
-    child: Image.asset(a, width: w, height: h, fit: BoxFit.contain, errorBuilder: (_, _, _) => broken),
-  );
-  if (asset == null) return _capsule(broken, selected);
-  if (kind == NavGlyphKind.home) {
-    // The active art is the whole pill with its icon; idle Home is the glyph.
-    return selected ? art(asset, 52, 33) : _capsule(broken, false);
-  }
-  return _capsule(art(asset, 26, 26), selected);
-}
-
-Widget _capsule(Widget child, bool selected) => Container(
-  width: 50,
-  height: 30,
-  alignment: Alignment.center,
-  decoration: selected
-      ? BoxDecoration(
-          borderRadius: BorderRadius.circular(DeepFocusVisuals.pillRadius),
-          color: DeepFocusVisuals.aquaGlow.withValues(alpha: 0.22),
-        )
-      : null,
-  child: child,
-);
-
 /// Marks pages hosted inside the shell, whose body runs under the floating
 /// navigation bar. Floating buttons there must sit above the bar.
 class ShellScope extends InheritedWidget {
   const ShellScope({super.key, required super.child});
 
-  /// Height of the floating navigation bar including its outer margin.
-  static const navHeight = 68.0 + Space.sm + 50.0; // navigation + standard banner slot
+  /// Height of the floating navigation bar including its outer margin and the fixed
+  /// banner slot under it: the most space the bottom of the shell can ever take, so
+  /// pages reserve exactly this much at their end.
+  static const navHeight = 68.0 + Space.xs + Space.sm + BannerSlot.height;
 
   static bool of(BuildContext context) =>
       context.getInheritedWidgetOfExactType<ShellScope>() != null;

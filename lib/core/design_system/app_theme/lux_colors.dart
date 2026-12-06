@@ -43,7 +43,7 @@ class LuxColors extends ThemeExtension<LuxColors> {
     surfaceRaised: Palette.white,
     recessed: Palette.mist,
     hairline: Palette.pearl,
-    ink: Color(0xFF132A33),
+    ink: Color(0xFF1E3B46),
     ink2: Palette.ink2,
     ink3: Palette.ink3,
     glass: Color(0xB8FFFFFF),

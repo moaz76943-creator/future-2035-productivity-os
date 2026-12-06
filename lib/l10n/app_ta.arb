@@ -123,7 +123,6 @@
   "focusLinkedTask": "செய்துகொண்டிருப்பது",
   "focusNoTask": "பணி இணைக்கப்படவில்லை",
   "focusCycle": "சுழற்சி {current} / {total}",
-  "focusSkipBreak": "இடைவேளையைத் தவிர்",
   "focusStartBreak": "இடைவேளையைத் தொடங்கு",
   "focusStartNext": "அடுத்த கவனத்தைத் தொடங்கு",
   "focusSessionComplete": "அமர்வு நிறைவடைந்தது",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "மீண்டும் முயல்",
   "flashcardsDueBanner": "{count, plural, =1{1 கார்டு மீள்பார்வைக்கு உள்ளது} other{{count} கார்டுகள் மீள்பார்வைக்கு உள்ளன}}",
   "flashcardsDueCount": "{count} இறுதி",
-  "flashcardsNewCount": "{count} புதியவை",
   "flashcardsMatureRing": "பழகிய கார்டுகள்: {percent}",
   "flashcardsValidationNonNegative": "0 அல்லது அதற்கு மேல் உள்ளிடவும்",
   "flashcardsSearchCards": "கார்டுகளைத் தேடு",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 மணி நேர ஃபோகஸ்",
   "engageBadgeCards": "100 அட்டைகள் மீள்பார்வை",
   "engageInviteStudy": "நண்பரை சேர்ந்து படிக்க அழையுங்கள்",
-  "engageShareWeekly": "இந்த வாரம் Deep Focus மூலம் {time} கவனத்துடன் படித்தேன் 📚✨\nஇலவசமாக கவனப் பழக்கத்தை உருவாக்குங்கள்:"
+  "engageShareWeekly": "இந்த வாரம் Deep Focus மூலம் {time} கவனத்துடன் படித்தேன் 📚✨\nஇலவசமாக கவனப் பழக்கத்தை உருவாக்குங்கள்:",
+  "flashSubtitle": "உங்கள் அட்டைகளை ஒழுங்குபடுத்தி புத்திசாலித்தனமாகக் கற்றுக்கொள்ளுங்கள்",
+  "tasksAddNewButton": "புதிய பணியைச் சேர்",
+  "focusReset": "மீட்டமை",
+  "backupLast": "கடைசி காப்புப்பிரதி: {when}"
 }

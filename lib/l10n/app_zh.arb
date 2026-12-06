@@ -123,7 +123,6 @@
   "focusLinkedTask": "正在进行",
   "focusNoTask": "未关联任务",
   "focusCycle": "第 {current} 轮，共 {total} 轮",
-  "focusSkipBreak": "跳过休息",
   "focusStartBreak": "开始休息",
   "focusStartNext": "开始下一轮专注",
   "focusSessionComplete": "专注时段已完成",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "重试",
   "flashcardsDueBanner": "{count, plural, other{有 {count} 张卡片待复习}}",
   "flashcardsDueCount": "{count} 待复习",
-  "flashcardsNewCount": "{count} 新卡",
   "flashcardsMatureRing": "已掌握卡片：{percent}",
   "flashcardsValidationNonNegative": "请输入 0 或更大的数字",
   "flashcardsSearchCards": "搜索卡片",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "专注满 5 小时",
   "engageBadgeCards": "复习 100 张卡片",
   "engageInviteStudy": "邀请朋友和你一起学习",
-  "engageShareWeekly": "这周我用 Deep Focus 专注学习了 {time} 📚✨\n免费养成专注习惯："
+  "engageShareWeekly": "这周我用 Deep Focus 专注学习了 {time} 📚✨\n免费养成专注习惯：",
+  "flashSubtitle": "整理你的卡片，聪明地学习",
+  "tasksAddNewButton": "添加新任务",
+  "focusReset": "重置",
+  "backupLast": "上次备份：{when}"
 }

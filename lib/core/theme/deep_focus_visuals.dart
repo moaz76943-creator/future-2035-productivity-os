@@ -11,6 +11,7 @@ abstract final class DeepFocusAssets {
   static const String quickFocusPlant = 'assets/images/ui/quick_focus_plant_banner.webp';
   static const String appMeshBg = 'assets/images/ui/app_bg_silk.webp';
   static const String tasksBg = 'assets/images/ui/tasks_bg_leaf.webp';
+  static const String blueSilkBg = 'assets/images/scenery/blue_silk_bg.webp';
   static const String appLeafMark = 'assets/images/ui/app_logo_mark.webp';
   static const String focusFullscreenBg = 'assets/images/ui/focus_fullscreen_bg.webp';
 
@@ -19,10 +20,6 @@ abstract final class DeepFocusAssets {
   static const String quickEvent = 'assets/images/home_cards/calendar.png';
   static const String quickGoal = 'assets/images/home_cards/goals.png';
   static const String homeHeaderMountains = 'assets/images/home_header/header_mountains.png';
-  static const String navHomeActive = 'assets/images/home_nav/nav_home_active.png';
-  static const String navSpaces = 'assets/images/home_nav/nav_spaces.png';
-  static const String navFocus = 'assets/images/home_nav/nav_focus.png';
-  static const String navFlashcards = 'assets/images/home_nav/nav_flashcards.png';
   static const String bannerCalendar = 'assets/images/home_banners/calendar.png';
   static const String bannerGoals = 'assets/images/home_banners/goals.png';
   static const String bannerNotes = 'assets/images/home_banners/notes.png';
@@ -30,6 +27,42 @@ abstract final class DeepFocusAssets {
   static const String bannerSounds = 'assets/images/home_banners/sounds.png';
   static const String quickFocus = 'assets/images/actions/action_focus.webp';
   static const String startMyDay = 'assets/images/actions/action_start_day.webp';
+
+  // --- Glass kit (transparent WebP, trimmed; sizes live in `GlassArt`).
+  // Deck covers.
+  static const String deckEnglishB1 = 'assets/images/decks/deck_english_b1.webp';
+  static const String deckDailyWords = 'assets/images/decks/deck_daily_english_words.webp';
+  static const String deckChemistry = 'assets/images/decks/deck_chemistry.webp';
+  static const String deckWorldCapitals = 'assets/images/decks/deck_world_capitals.webp';
+
+  // Header icon, daily round and glass buttons.
+
+  // Static ring art (arc baked at about half): decoration only. Real progress
+  // is `GlassProgressRing`, drawn in code.
+  static const String ringArtTeal = 'assets/images/glass/ring_art_teal.webp';
+  static const String ringArtLavender = 'assets/images/glass/ring_art_lavender.webp';
+  static const String ringArtMint = 'assets/images/glass/ring_art_mint.webp';
+
+  // Bottom-nav glass set (AppShell): five icons and the active-item backdrop.
+  // The bar itself is a code-drawn GlassPanel (no stretched art).
+  static const String navHomeGlass = 'assets/images/home_nav/nav_home_icon.webp';
+  static const String navSpacesGlass = 'assets/images/home_nav/nav_spaces_icon.webp';
+  static const String navFocusGlass = 'assets/images/home_nav/nav_focus_icon.webp';
+  static const String navFlashcardsGlass = 'assets/images/home_nav/nav_flashcards_icon.webp';
+  static const String navTasksGlass = 'assets/images/home_nav/nav_tasks_icon.webp';
+  static const String navActiveItemBg = 'assets/images/home_nav/nav_active_item_bg.webp';
+
+  // Scenery and ornaments.
+  static const String sceneryLakeBanner = 'assets/images/scenery/scenery_lake_banner.webp';
+  static const String sceneryVerticalBg = 'assets/images/scenery/scenery_vertical_bg.webp';
+  static const String decorBlossomCorner = 'assets/images/scenery/decor_blossom_corner.webp';
+  static const String decorLotusBottom = 'assets/images/scenery/decor_lotus_bottom.webp';
+
+  // Tasks screen: tall light landscape, white jasmine branch (transparent) and the
+  // glass dome over an open book (transparent) shown when the list is empty.
+  static const String tasksVerticalBg = 'assets/images/scenery/tasks_vertical_bg.webp';
+  static const String tasksJasmineBranch = 'assets/images/scenery/tasks_jasmine_branch.webp';
+  static const String tasksDomeBook = 'assets/images/empty/tasks_dome_book.webp';
 
   static const String emptyTasks = 'assets/images/empty/empty_tasks.webp';
   static const String emptyFlashcards = 'assets/images/empty/empty_flashcards.webp';
@@ -51,16 +84,25 @@ abstract final class DeepFocusAssets {
 
 /// ثوابت الألوان والبطاقات الزجاجية (Future 2035 Organic Glass)
 abstract final class DeepFocusVisuals {
-  static const Color tealPrimary = Color(0xFF0D7A7E);
-  static const Color tealBright = Color(0xFF14B8A6);
-  static const Color aquaGlow = Color(0xFF14B8A6);
-  static const Color emeraldAccent = Color(0xFF14B8A6);
+  static const Color tealPrimary = Color(0xFF34B88A); // brand green
+  static const Color tealBright = Color(0xFF5CCFA6);
+  static const Color aquaGlow = Color(0xFF5CCFA6);
+  static const Color emeraldAccent = Color(0xFF5CCFA6);
   static const Color canvasLight = Color(0xFFF4F8FD);
   static const Color canvasSoft = Color(0xFFDFEBF8);
+  // Approved palette board (pearl / glass / aqua / emerald / lavender / mint / gold / ink).
+  static const Color pearl = Color(0xFFF4FAFF);
+  static const Color glassBlue = Color(0xFFDFF2FE);
+  static const Color aqua = Color(0xFF82DCE0);
+  static const Color emerald = Color(0xFF2FAE83);
+  static const Color lavender = Color(0xFFE9E3FF);
+  static const Color mint = Color(0xFFBFEEDC);
+  static const Color gold = Color(0xFFE9C36D);
+  static const Color inkDeep = Color(0xFF1F4250);
   static const double glassFillOpacity = 0.78;
   static const double glassBorderOpacity = 0.92;
   static const double glassBorderWidth = 1.2;
-  static const Color textDark = Color(0xFF132A33);
+  static const Color textDark = Color(0xFF1E3B46);
   static const Color textMuted = Color(0xFF5A737E);
 
   static const double cardRadius = 22.0;
@@ -80,13 +122,7 @@ abstract final class DeepFocusVisuals {
         color: Colors.white.withValues(alpha: glassBorderOpacity),
         width: glassBorderWidth,
       ),
-      boxShadow: const [
-        BoxShadow(
-          color: Color(0x140D7A7E),
-          blurRadius: 18,
-          offset: Offset(0, 8),
-        ),
-      ],
+      boxShadow: const [BoxShadow(color: Color(0x140D7A7E), blurRadius: 18, offset: Offset(0, 8))],
     );
   }
 
@@ -127,7 +163,7 @@ abstract final class DeepFocusVisuals {
       borderRadius: BorderRadius.circular(pillRadius),
       boxShadow: [
         ...edgeGlow(strength: 0.8),
-        const BoxShadow(color: Color(0x2E0D7A7E), blurRadius: 12, offset: Offset(0, 4)),
+        const BoxShadow(color: Color(0x2E34B88A), blurRadius: 12, offset: Offset(0, 4)),
       ],
     );
   }

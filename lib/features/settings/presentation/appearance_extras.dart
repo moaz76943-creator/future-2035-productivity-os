@@ -20,7 +20,7 @@ class AppearanceExtras extends ConsumerWidget {
         .update((s) => s.copyWith(accent: a, flashTextPercent: p));
     String name(String id) => switch (id) {
       'blue' => l10n.accentBlue,
-      'teal' => l10n.accentTeal,
+      'aqua' => l10n.accentTeal,
       'green' => l10n.accentGreen,
       'rose' => l10n.accentRose,
       'amber' => l10n.accentAmber,

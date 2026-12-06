@@ -123,7 +123,6 @@
   "focusLinkedTask": "যে কাজে আছেন",
   "focusNoTask": "কোনো কাজ যুক্ত নেই",
   "focusCycle": "চক্র {current}/{total}",
-  "focusSkipBreak": "বিরতি এড়িয়ে যান",
   "focusStartBreak": "বিরতি শুরু করুন",
   "focusStartNext": "পরের ফোকাস শুরু করুন",
   "focusSessionComplete": "সেশন সম্পন্ন",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "আবার চেষ্টা করুন",
   "flashcardsDueBanner": "{count, plural, other{{count}টি কার্ড রিভিউয়ের অপেক্ষায়}}",
   "flashcardsDueCount": "{count} বাকি",
-  "flashcardsNewCount": "{count} নতুন",
   "flashcardsMatureRing": "আয়ত্তে থাকা কার্ড: {percent}",
   "flashcardsValidationNonNegative": "0 বা তার বেশি লিখুন",
   "flashcardsSearchCards": "কার্ড খুঁজুন",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 ঘণ্টা ফোকাস",
   "engageBadgeCards": "100টি কার্ড রিভিউ",
   "engageInviteStudy": "বন্ধুকে একসঙ্গে পড়তে আমন্ত্রণ জানান",
-  "engageShareWeekly": "এই সপ্তাহে Deep Focus-এ আমি {time} মনোযোগ দিয়ে পড়েছি 📚✨\nবিনামূল্যে মনোযোগের অভ্যাস গড়ে তোলো:"
+  "engageShareWeekly": "এই সপ্তাহে Deep Focus-এ আমি {time} মনোযোগ দিয়ে পড়েছি 📚✨\nবিনামূল্যে মনোযোগের অভ্যাস গড়ে তোলো:",
+  "flashSubtitle": "আপনার কার্ড গুছিয়ে নিন এবং স্মার্টভাবে শিখুন",
+  "tasksAddNewButton": "নতুন কাজ যোগ করুন",
+  "focusReset": "রিসেট",
+  "backupLast": "সর্বশেষ ব্যাকআপ: {when}"
 }

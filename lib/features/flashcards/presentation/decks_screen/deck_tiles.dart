@@ -1,52 +1,8 @@
 part of '../decks_screen.dart';
 
-/// Hero banner with the number of due cards across all decks.
-class _DueBanner extends ConsumerWidget {
-  const _DueBanner();
-
-  Future<void> _reviewNow(BuildContext context, WidgetRef ref) async {
-    final id = await ref.read(flashcardsRepositoryProvider).deckWithMostDue();
-    if (id == null || !context.mounted) return;
-    await context.push(Routes.review(id));
-  }
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final l10n = context.l10n;
-    final total = ref.watch(totalDueProvider).value;
-    // Nothing due: no banner at all (the decks below say what there is).
-    if (total == null || total == 0) return const SizedBox.shrink();
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.lg),
-      child: total == 0
-          ? const SizedBox.shrink()
-          : AuroraCard(
-              hue: _hue,
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    l10n.flashcardsDueBanner(total),
-                    style: context.text.titleMedium?.copyWith(color: Colors.white),
-                  ),
-                  const SizedBox(height: Space.sm),
-                  FilledButton.icon(
-                    key: const Key('reviewNowButton'),
-                    style: FilledButton.styleFrom(
-                      backgroundColor: Colors.white,
-                      foregroundColor: Palette.navy,
-                    ),
-                    onPressed: () => _reviewNow(context, ref),
-                    icon: const Icon(Icons.play_arrow_rounded),
-                    label: Text(l10n.dashReviewNow),
-                  ),
-                ],
-              ),
-            ),
-    );
-  }
-}
-
+/// One deck on snowy glass, one row: the progress ring with the card count in
+/// it (the only place the number appears), the title with the full language
+/// pair, then the 3D cover and the play and options buttons side by side.
 class _DeckTile extends ConsumerWidget {
   const _DeckTile({required this.deck});
   final DeckRow deck;
@@ -54,104 +10,37 @@ class _DeckTile extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = context.l10n;
-    final fmt = context.fmt;
     final stats = ref.watch(deckStatsProvider(deck.id)).value;
-    final color = Color(deck.color);
-    final mature = stats == null || stats.total == 0 ? 0.0 : stats.mature / stats.total;
-    return LuminousGlassCard(
-      accent: color,
+    final playable = stats != null && stats.due + stats.newCount > 0;
+    return GlassWideFrameCard(
+      semanticLabel: deck.name,
       onTap: () => context.push(Routes.deck(deck.id)),
       onLongPress: () => showDeckActions(context, ref, deck),
-      padding: const EdgeInsetsDirectional.fromSTEB(Space.lg, Space.md, Space.xs, Space.md),
       child: Row(
         children: [
-          GlowRing(
-            value: mature,
-            hue: _hue,
-            size: 52,
-            stroke: 5,
-            semanticsLabel: l10n.flashcardsMatureRing(fmt.percent(mature)),
-            child: ExcludeSemantics(
-              child: Text(fmt.number(stats?.total ?? 0), style: context.text.labelLarge),
-            ),
-          ),
-          const SizedBox(width: Space.md),
+          _DeckRing(deck: deck, stats: stats),
+          const SizedBox(width: Space.sm),
           Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  deck.name,
-                  style: context.text.titleMedium,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                ),
-                if (deck.frontLang.isNotEmpty || deck.backLang.isNotEmpty) ...[
-                  const SizedBox(height: 2),
-                  Row(
-                    key: Key('deckLangs_${deck.id}'),
-                    children: [
-                      for (final (i, tag) in [deck.frontLang, deck.backLang].indexed) ...[
-                        if (i == 1)
-                          Padding(
-                            padding: const EdgeInsets.symmetric(horizontal: Space.xxs),
-                            child: Icon(Icons.sync_alt_rounded, size: 14, color: context.lux.ink3),
-                          ),
-                        Flexible(
-                          child: Text(
-                            tag.isEmpty ? l10n.flashcardsLangUnset : languageDisplayName(tag),
-                            style: context.text.labelMedium?.copyWith(color: context.lux.ink2),
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                          ),
-                        ),
-                      ],
-                    ],
-                  ),
-                ],
-                if (deck.description.isNotEmpty) ...[
-                  const SizedBox(height: 2),
-                  Text(
-                    deck.description,
-                    style: context.text.bodySmall?.copyWith(color: context.lux.ink2),
-                    maxLines: 2,
-                    overflow: TextOverflow.ellipsis,
-                  ),
-                ],
-                if (stats != null) ...[
-                  const SizedBox(height: Space.xs),
-                  Wrap(
-                    spacing: Space.xs,
-                    runSpacing: Space.xxs,
-                    children: [
-                      LuxPill(label: l10n.deckCards(stats.total)),
-                      if (stats.due > 0)
-                        LuxPill(
-                          label: l10n.flashcardsDueCount(stats.due),
-                          color: _hue.a,
-                          filled: true,
-                        ),
-                      if (stats.newCount > 0)
-                        LuxPill(label: l10n.flashcardsNewCount(stats.newCount), color: _hue.b),
-                    ],
-                  ),
-                ],
-              ],
-            ),
+            child: _DeckInfo(deck: deck, stats: stats),
           ),
-          if (stats != null && stats.due + stats.newCount > 0)
-            IconButton.filledTonal(
-              key: Key('studyDeck_${deck.id}'),
-              tooltip: l10n.flashStudyNow,
-              icon: const Icon(Icons.play_arrow_rounded),
-              onPressed: () => context.push(Routes.review(deck.id)),
-            )
-          else
-            const SizedBox.shrink(),
-          IconButton(
+          const SizedBox(width: Space.xs),
+          _DeckPicture(deck: deck),
+          // Both buttons always exist, so an empty deck keeps the same row.
+          GlassTileButton(
+            key: Key('studyDeck_${deck.id}'),
+            icon: Icons.play_arrow_rounded,
+            tone: DeepFocusVisuals.tealBright,
+            size: 40,
+            semanticLabel: l10n.flashStudyNow,
+            onPressed: playable ? () => context.push(Routes.review(deck.id)) : null,
+          ),
+          GlassTileButton(
             key: Key('deckMore_${deck.id}'),
-            tooltip: l10n.flashDeckActions,
-            icon: const Icon(Icons.more_vert_rounded),
+            icon: Icons.more_horiz_rounded,
+            tone: DeepFocusVisuals.aqua,
+            size: 36,
+            soft: true,
+            semanticLabel: l10n.flashDeckActions,
             onPressed: () => showDeckActions(context, ref, deck),
           ),
         ],
@@ -160,24 +49,135 @@ class _DeckTile extends ConsumerWidget {
   }
 }
 
-/// One tap: ten of the hardest cards from every deck as a quick drill. It
-/// only practises, so the review schedule is untouched.
-class _DailyRoundCard extends StatelessWidget {
-  const _DailyRoundCard();
+/// The deck's icon: its level (A1, B2, N4 ...) when the deck is a level of a
+/// language, otherwise its language code or a cards symbol. All of them are
+/// the same glass tile, so a list of decks reads calm and even.
+class _DeckPicture extends StatelessWidget {
+  const _DeckPicture({required this.deck});
+
+  final DeckRow deck;
+
+  @override
+  Widget build(BuildContext context) {
+    final level = deckLevelOf(category: deck.category, name: deck.name);
+    return SizedBox(
+      width: 56,
+      child: Center(
+        child: level != null
+            ? DeckLevelIcon(level: level)
+            : DeckKindIcon(languageTag: deck.frontLang),
+      ),
+    );
+  }
+}
+
+/// The glass ring around the card count; the arc is the share of mature
+/// cards and the tone comes from the deck id.
+class _DeckRing extends StatelessWidget {
+  const _DeckRing({required this.deck, required this.stats});
+
+  final DeckRow deck;
+  final DeckStats? stats;
+
+  @override
+  Widget build(BuildContext context) {
+    final fmt = context.fmt;
+    final total = stats?.total ?? 0;
+    final mature = total == 0 ? 0.0 : (stats?.mature ?? 0) / total;
+    return GlassProgressRing(
+      value: mature,
+      size: 46,
+      stroke: 4,
+      tone: GlassTone.values[deckSlot(deck.id) % GlassTone.values.length],
+      semanticsLabel: context.l10n.flashcardsMatureRing(fmt.percent(mature)),
+      child: Padding(
+        padding: const EdgeInsets.all(7),
+        child: ExcludeSemantics(
+          child: FittedBox(
+            child: Text(
+              fmt.number(total),
+              style: context.text.labelSmall?.copyWith(
+                color: DeepFocusVisuals.inkDeep,
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _DeckInfo extends StatelessWidget {
+  const _DeckInfo({required this.deck, required this.stats});
+
+  final DeckRow deck;
+  final DeckStats? stats;
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(Space.page, Space.sm, Space.page, 0),
-      child: DeckShortcutCard(
-        key: const Key('dailyRoundCard'),
-        icon: Icons.bolt_rounded,
-        title: l10n.gameDailyTitle,
-        subtitle: l10n.gameDailyHint,
-        color: _hue.a,
-        onTap: () => context.push(Routes.dailyRound),
-      ),
+    final muted = context.text.labelMedium?.copyWith(color: DeepFocusVisuals.textMuted);
+    final due = stats?.due ?? 0;
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          deck.name,
+          style: context.text.titleMedium?.copyWith(
+            color: DeepFocusVisuals.textDark,
+            fontWeight: FontWeight.w700,
+          ),
+          maxLines: 2,
+          overflow: TextOverflow.ellipsis,
+        ),
+        if (deck.frontLang.isNotEmpty || deck.backLang.isNotEmpty)
+          // Both languages in full: they wrap onto a second line, never "...".
+          Padding(
+            padding: const EdgeInsets.only(top: 2),
+            child: Wrap(
+              key: Key('deckLangs_${deck.id}'),
+              crossAxisAlignment: WrapCrossAlignment.center,
+              children: [
+                for (final (i, tag) in [deck.frontLang, deck.backLang].indexed) ...[
+                  if (i == 1)
+                    const Padding(
+                      padding: EdgeInsets.symmetric(horizontal: Space.xxs),
+                      child: Icon(Icons.sync_alt_rounded, size: 14, color: DeepFocusVisuals.aqua),
+                    ),
+                  Text(
+                    tag.isEmpty ? l10n.flashcardsLangUnset : languageDisplayName(tag),
+                    style: muted,
+                  ),
+                ],
+              ],
+            ),
+          ),
+        if (deck.description.isNotEmpty)
+          Padding(
+            padding: const EdgeInsets.only(top: 2),
+            child: Text(
+              deck.description,
+              style: context.text.bodySmall?.copyWith(color: DeepFocusVisuals.textMuted),
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+            ),
+          ),
+        // What is due is news, not a repeat of the total in the ring.
+        if (due > 0)
+          Padding(
+            padding: const EdgeInsets.only(top: Space.xs),
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              alignment: AlignmentDirectional.centerStart,
+              child: GlassCountBadge(
+                label: l10n.flashcardsDueCount(due),
+                color: DeepFocusVisuals.emerald,
+              ),
+            ),
+          ),
+      ],
     );
   }
 }

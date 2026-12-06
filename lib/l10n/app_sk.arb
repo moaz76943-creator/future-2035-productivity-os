@@ -123,7 +123,6 @@
   "focusLinkedTask": "Pracujem na",
   "focusNoTask": "Žiadna pripojená úloha",
   "focusCycle": "Kolo {current} z {total}",
-  "focusSkipBreak": "Preskočiť prestávku",
   "focusStartBreak": "Začať prestávku",
   "focusStartNext": "Začať ďalšie sústredenie",
   "focusSessionComplete": "Sedenie dokončené",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Skúsiť znova",
   "flashcardsDueBanner": "{count, plural, =1{1 kartička čaká na opakovanie} few{{count} kartičky čakajú na opakovanie} other{{count} kartičiek čaká na opakovanie}}",
   "flashcardsDueCount": "{count} na opakovanie",
-  "flashcardsNewCount": "{count} nových",
   "flashcardsMatureRing": "Naučené kartičky: {percent}",
   "flashcardsValidationNonNegative": "Zadajte 0 alebo viac",
   "flashcardsSearchCards": "Hľadať kartičky",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 hodín sústredenia",
   "engageBadgeCards": "100 zopakovaných kartičiek",
   "engageInviteStudy": "Pozvi kamaráta, aby ste sa učili spolu",
-  "engageShareWeekly": "Tento týždeň som sa sústredil(a) {time} s Deep Focus 📚✨\nVybuduj si návyk sústredenia zadarmo:"
+  "engageShareWeekly": "Tento týždeň som sa sústredil(a) {time} s Deep Focus 📚✨\nVybuduj si návyk sústredenia zadarmo:",
+  "flashSubtitle": "Usporiadaj si karty a uč sa múdro",
+  "tasksAddNewButton": "Pridať novú úlohu",
+  "focusReset": "Obnoviť",
+  "backupLast": "Posledná záloha: {when}"
 }

@@ -123,7 +123,6 @@
   "focusLinkedTask": "આના પર કામ ચાલુ",
   "focusNoTask": "કોઈ કાર્ય લિંક નથી",
   "focusCycle": "ચક્ર {current} / {total}",
-  "focusSkipBreak": "વિરામ છોડો",
   "focusStartBreak": "વિરામ શરૂ કરો",
   "focusStartNext": "આગલું ફોકસ શરૂ કરો",
   "focusSessionComplete": "સત્ર પૂર્ણ થયું",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "ફરી પ્રયાસ કરો",
   "flashcardsDueBanner": "{count, plural, =0{{count} કાર્ડ પુનરાવર્તન માટે નિયત} =1{1 કાર્ડ પુનરાવર્તન માટે નિયત} other{{count} કાર્ડ પુનરાવર્તન માટે નિયત}}",
   "flashcardsDueCount": "{count} નિયત",
-  "flashcardsNewCount": "{count} નવાં",
   "flashcardsMatureRing": "પરિપક્વ કાર્ડ: {percent}",
   "flashcardsValidationNonNegative": "0 અથવા વધુ દાખલ કરો",
   "flashcardsSearchCards": "કાર્ડ શોધો",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 કલાકનું ફોકસ",
   "engageBadgeCards": "100 કાર્ડ રિવ્યૂ",
   "engageInviteStudy": "મિત્રને સાથે ભણવા આમંત્રણ આપો",
-  "engageShareWeekly": "આ અઠવાડિયે મેં Deep Focus પર {time} ધ્યાનપૂર્વક અભ્યાસ કર્યો 📚✨\nમફતમાં ધ્યાનની આદત બનાવો:"
+  "engageShareWeekly": "આ અઠવાડિયે મેં Deep Focus પર {time} ધ્યાનપૂર્વક અભ્યાસ કર્યો 📚✨\nમફતમાં ધ્યાનની આદત બનાવો:",
+  "flashSubtitle": "તમારા કાર્ડ ગોઠવો અને સ્માર્ટ રીતે શીખો",
+  "tasksAddNewButton": "નવું કાર્ય ઉમેરો",
+  "focusReset": "રીસેટ",
+  "backupLast": "છેલ્લું બેકઅપ: {when}"
 }

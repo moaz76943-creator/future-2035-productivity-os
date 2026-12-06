@@ -123,7 +123,6 @@
   "focusLinkedTask": "جس پر کام ہو رہا ہے",
   "focusNoTask": "کوئی کام جڑا نہیں",
   "focusCycle": "چکر {current} از {total}",
-  "focusSkipBreak": "وقفہ چھوڑیں",
   "focusStartBreak": "وقفہ شروع کریں",
   "focusStartNext": "اگلا فوکس شروع کریں",
   "focusSessionComplete": "سیشن مکمل",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "دوبارہ کوشش کریں",
   "flashcardsDueBanner": "{count, plural, =1{1 کارڈ دہرائی کے لیے واجب ہے} other{{count} کارڈ دہرائی کے لیے واجب ہیں}}",
   "flashcardsDueCount": "{count} واجب",
-  "flashcardsNewCount": "{count} نئے",
   "flashcardsMatureRing": "پختہ کارڈز: {percent}",
   "flashcardsValidationNonNegative": "0 یا زیادہ لکھیں",
   "flashcardsSearchCards": "کارڈز میں تلاش",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 گھنٹے فوکس",
   "engageBadgeCards": "100 کارڈز کا ریویو",
   "engageInviteStudy": "دوست کو ساتھ پڑھنے کی دعوت دیں",
-  "engageShareWeekly": "اس ہفتے میں نے Deep Focus پر {time} توجہ سے پڑھائی کی 📚✨\nمفت میں توجہ کی عادت بنائیں:"
+  "engageShareWeekly": "اس ہفتے میں نے Deep Focus پر {time} توجہ سے پڑھائی کی 📚✨\nمفت میں توجہ کی عادت بنائیں:",
+  "flashSubtitle": "اپنے کارڈز ترتیب دیں اور ذہانت سے سیکھیں",
+  "tasksAddNewButton": "نیا کام شامل کریں",
+  "focusReset": "ری سیٹ",
+  "backupLast": "آخری بیک اپ: {when}"
 }

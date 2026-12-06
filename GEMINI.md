@@ -1,26 +1,43 @@
-# Deep Focus — Project Constitution for AI Agents
+# Deep Focus — Constitution for AI Agents (same file: AGENTS.md = CLAUDE.md = GEMINI.md)
 
-Follow these mandatory rules before editing any file in this repository:
+Mandatory for every agent (Claude, Gemini flash, opencode, api_runner via OpenRouter/Groq/DeepSeek).
 
 ## 1. File Size & Modularity
-- Manually written Dart, Kotlin, and Java files MUST stay at or under **400 lines** (ideal target: 150-350 lines).
-- Generated files (`*.g.dart`, `*.freezed.dart`, `*/gen/*`) are excluded from the 400-line cap.
-- Split large screens using `part` / `part of` files and `State` extensions.
-- Keep `initState` and `dispose` centralized in the main State class.
-- Always preserve existing public APIs and required imports.
+- Hand-written Dart/Kotlin/Java files stay under **400 lines** (target 150-350). Generated files
+  (`*.g.dart`, `*.freezed.dart`, `*/gen/*`) are excluded.
+- Split big screens with `part` / `part of` and `State` extensions; keep `initState`/`dispose` in the main State.
+- Preserve existing public APIs and imports.
 
 ## 2. UI & Visual Standards
-- **Light Futuristic UI ONLY:** Keep the interface calm, bright, clean, and effortless for long study sessions. Never introduce dark/black themes or dark backgrounds.
-- **Natural Sound Imagery:** Must be 1:1 cinematic photorealistic imagery with NO embedded text, NO collages, NO human faces, and NO animals.
+- **Light Futuristic UI ONLY**: calm, bright, clean. Never dark/black themes, colors or shadows.
+- **Natural Sound Imagery**: 1:1 photorealistic, NO text, NO collages, NO human faces, NO animals.
 
 ## 3. Localization & Vocabulary Packs
-- Localization is dynamic RTL/LTR driven by `lib/l10n/*.arb` and `lib/l10n/languages.json`. Never hardcode language allowlists.
-- Vocabulary packs load dynamically from the `content-packs` branch (`packs/<lang>.json`).
-- **STRICTLY FORBIDDEN:** Never display written phonetic pronunciation beneath translations.
+- RTL/LTR is dynamic (71 languages) from `lib/l10n/*.arb` + `lib/l10n/languages.json`; never hardcode language lists.
+  Use `EdgeInsetsDirectional` / `AlignmentDirectional`, never left/right.
+- Packs load from the `content-packs` branch (`packs/<lang>.json`).
+- **FORBIDDEN**: written phonetic pronunciation under translations.
 
-## 4. Templates & Verification
-- Before creating new screens, `part` files, or tests, follow `docs/templates/AI_TEMPLATES.md`.
-- Work on branch `claude-dev`. Do NOT modify `release/play-store` or `android-release.yml` unless explicitly requested.
-- Always run `bash tool/fast_check.sh` before committing.
-- If a GitHub Actions run fails, inspect it with `bash tool/last_error.sh`.
-- Check `docs/ui_map.txt` first to locate existing screens and modules quickly.
+## 4. Templates & Branches
+- New screens, `part` files, tests: follow `docs/templates/AI_TEMPLATES.md`.
+- Never touch `release/play-store`, `main` or `android-release.yml` unless explicitly asked. Work on the session
+  branch cut from the latest `claude-dev`; open PRs to `claude-dev`.
+
+## 5. Visual Self-Check & Low-Token Protocol
+1. **No blind repo scanning**: read `docs/ui_map.txt` first to find screen files; never scan the whole tree.
+2. **UI changes** (do this once, after finishing the edits, not per tiny change):
+   - Run `python3 tool/ui_xray.py` (<1 s, no Flutter): dark colors, left/right instead of directional
+     APIs, unprotected `Text` in `Row`, files over 400 lines.
+   - If `flutter` exists: `PREVIEW_TARGET=<screen> bash tool/ui_snap.sh` (`decks_screen`, `dashboard_screen`).
+     It writes `/tmp/preview_rtl.png` (ar) and `/tmp/preview_ltr.png` (en) at 390x844, dpr 1.0, with the real
+     app fonts (never Ahem boxes) and prints a *Geometry & Layout Audit* (overflow, clipped text, (x,y,w,h),
+     overlaps). Look at the PNGs and the numbers, fix every defect, then `rm /tmp/preview_*.png` before committing.
+     Without Flutter (Termux) the script falls back to `ui_xray.py`.
+   - Add a new screen to `test/preview/preview_targets.dart` to make it previewable.
+3. **Minimal token logs**: run only tests of the touched files, e.g.
+   `flutter test test/widget/flashcards/decks_screen_test.dart | tail -n 25`. Never run the full suite locally
+   (20+ min): GitHub Actions does.
+4. **Single CI run**: trigger `Android APK CI` (`workflow_dispatch`) once, after the visual checks and
+   `bash tool/check_all.sh && bash tool/fast_check.sh` pass. If it fails: `bash tool/last_error.sh`.
+5. Always run `bash tool/fast_check.sh` before committing.
+- Models policy (strict): ONLY strong current models (gemini-4-hydrogen, gemini-4-neon, gemini-4-carbon, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash); NEVER use lite, 2.5, 2.0, 1.5, argon, or exp.

@@ -13,18 +13,21 @@ import '../../../../shared/widgets/pickers.dart';
 import '../../application/goals_providers.dart';
 import '../../data/goals_repository.dart';
 import 'goal_visuals.dart';
+import '../../../../core/widgets/glass_kit/glass_kit.dart'
+    show GlassSheetHeader, GlassTintCard, GlassTonePicker;
 import '../../../../core/design_system/components/luminous_glass_card.dart';
 import '../../../../core/design_system/components/app_sheet.dart';
 
+part 'goal_editor_sheet/log_progress_sheet.dart';
+
 /// Opens the goal editor. Creates a goal when [goal] is null, otherwise
 /// edits it. Returns the goal id on save.
-Future<String?> showGoalEditor(BuildContext context, {GoalRow? goal}) =>
-    showAppSheet<String>(
-      context: context,
-      isScrollControlled: true,
-      showDragHandle: true,
-      builder: (_) => GoalEditorSheet(goal: goal),
-    );
+Future<String?> showGoalEditor(BuildContext context, {GoalRow? goal}) => showAppSheet<String>(
+  context: context,
+  isScrollControlled: true,
+  showDragHandle: true,
+  builder: (_) => GoalEditorSheet(goal: goal),
+);
 
 class GoalEditorSheet extends ConsumerStatefulWidget {
   const GoalEditorSheet({super.key, this.goal});
@@ -43,6 +46,7 @@ class _GoalEditorSheetState extends ConsumerState<GoalEditorSheet> {
   late final bool _advanced;
   late GoalPeriod _period;
   DateTime? _due;
+  int? _color;
   bool _saving = false;
 
   @override
@@ -55,6 +59,7 @@ class _GoalEditorSheetState extends ConsumerState<GoalEditorSheet> {
     _unit = TextEditingController(text: g?.unit ?? '');
     _period = g == null ? GoalPeriod.weekly : goalPeriodOf(g);
     _due = g?.dueDate?.toLocal();
+    _color = g?.color;
     _advanced = g != null && (g.target != 1 || g.unit.isNotEmpty || g.dueDate != null);
   }
 
@@ -88,6 +93,7 @@ class _GoalEditorSheetState extends ConsumerState<GoalEditorSheet> {
           unit: _unit.text.trim(),
           description: _description.text.trim(),
           dueDate: _due,
+          color: _color,
         );
       } else {
         id = g.id;
@@ -99,6 +105,7 @@ class _GoalEditorSheetState extends ConsumerState<GoalEditorSheet> {
           unit: _unit.text.trim(),
           description: _description.text.trim(),
           dueDate: _due,
+          color: _color,
         );
       }
       if (mounted) Navigator.pop(context, id);
@@ -127,9 +134,10 @@ class _GoalEditorSheetState extends ConsumerState<GoalEditorSheet> {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             mainAxisSize: MainAxisSize.min,
             children: [
-              Text(
-                widget.goal == null ? l10n.goalNew : l10n.goalEdit,
-                style: context.text.titleLarge,
+              GlassSheetHeader(
+                title: widget.goal == null ? l10n.goalNew : l10n.goalEdit,
+                icon: Icons.flag_rounded,
+                tone: _color == null ? GlassTintCard.green : Color(_color!),
               ),
               const SizedBox(height: Space.md),
               TextFormField(
@@ -170,6 +178,15 @@ class _GoalEditorSheetState extends ConsumerState<GoalEditorSheet> {
                       onSelected: (_) => setState(() => _period = p),
                     ),
                 ],
+              ),
+              const SizedBox(height: Space.md),
+              Text(l10n.projectColor, style: context.text.labelLarge),
+              const SizedBox(height: Space.xs),
+              GlassTonePicker(
+                key: const Key('goalTonePicker'),
+                value: _color,
+                labelOf: l10n.a11yColor,
+                onChanged: (c) => setState(() => _color = c),
               ),
               // A new goal is just a title and a period (done or not). Amount, unit and
               // deadline stay editable only on goals that already use them.
@@ -244,113 +261,6 @@ class _GoalEditorSheetState extends ConsumerState<GoalEditorSheet> {
               ),
             ],
           ),
-        ),
-      ),
-    );
-  }
-}
-
-/// Log-progress sheet: amount and optional note. Returns true when saved.
-Future<bool> showLogProgressSheet(BuildContext context, GoalRow goal) async {
-  final r = await showAppSheet<bool>(
-    context: context,
-    isScrollControlled: true,
-    showDragHandle: true,
-    builder: (_) => _LogProgressSheet(goal: goal),
-  );
-  return r ?? false;
-}
-
-class _LogProgressSheet extends ConsumerStatefulWidget {
-  const _LogProgressSheet({required this.goal});
-  final GoalRow goal;
-  @override
-  ConsumerState<_LogProgressSheet> createState() => _LogProgressSheetState();
-}
-
-class _LogProgressSheetState extends ConsumerState<_LogProgressSheet> {
-  final _form = GlobalKey<FormState>();
-  final _amount = TextEditingController(text: '1');
-  final _note = TextEditingController();
-  bool _saving = false;
-
-  @override
-  void dispose() {
-    _amount.dispose();
-    _note.dispose();
-    super.dispose();
-  }
-
-  Future<void> _save() async {
-    if (_saving || !(_form.currentState?.validate() ?? false)) return;
-    setState(() => _saving = true);
-    try {
-      await ref
-          .read(goalsRepositoryProvider)
-          .addEntry(widget.goal.id, parseGoalAmount(_amount.text)!, note: _note.text.trim());
-      if (mounted) Navigator.pop(context, true);
-    } on Object {
-      if (!mounted) return;
-      setState(() => _saving = false);
-      showMessage(context, context.l10n.errorSaveFailed);
-    }
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = context.l10n;
-    final unit = widget.goal.unit.trim();
-    return Padding(
-      padding: EdgeInsetsDirectional.only(
-        start: Space.page,
-        end: Space.page,
-        bottom: sheetBottomInset(context) + Space.lg,
-      ),
-      child: Form(
-        key: _form,
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Text(l10n.actionLog, style: context.text.titleLarge),
-            const SizedBox(height: Space.xxs),
-            Text(
-              widget.goal.title,
-              style: context.text.bodyMedium?.copyWith(color: context.lux.ink2),
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
-            ),
-            const SizedBox(height: Space.md),
-            TextFormField(
-              key: const ValueKey('log-amount'),
-              controller: _amount,
-              autofocus: true,
-              keyboardType: const TextInputType.numberWithOptions(decimal: true),
-              decoration: InputDecoration(
-                labelText: l10n.goalLogAmount,
-                suffixText: unit.isEmpty ? null : unit,
-              ),
-              validator: (v) {
-                final n = parseGoalAmount(v ?? '');
-                return (n == null || n <= 0) ? l10n.validationPositiveNumber : null;
-              },
-            ),
-            const SizedBox(height: Space.md),
-            TextFormField(
-              key: const ValueKey('log-note'),
-              controller: _note,
-              textCapitalization: TextCapitalization.sentences,
-              maxLines: 3,
-              minLines: 1,
-              decoration: InputDecoration(labelText: l10n.goalLogNote),
-            ),
-            const SizedBox(height: Space.lg),
-            FilledButton(
-              key: const ValueKey('log-save'),
-              onPressed: _saving ? null : _save,
-              child: Text(l10n.actionSave),
-            ),
-          ],
         ),
       ),
     );

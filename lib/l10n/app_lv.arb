@@ -123,7 +123,6 @@
   "focusLinkedTask": "Darbs pie",
   "focusNoTask": "Nav saistīta uzdevuma",
   "focusCycle": "Cikls {current} no {total}",
-  "focusSkipBreak": "Izlaist pauzi",
   "focusStartBreak": "Sākt pauzi",
   "focusStartNext": "Sākt nākamo fokusu",
   "focusSessionComplete": "Sesija pabeigta",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Mēģināt vēlreiz",
   "flashcardsDueBanner": "{count, plural, zero{Jāatkārto {count} kartītes} one{Jāatkārto {count} kartīte} other{Jāatkārto {count} kartītes}}",
   "flashcardsDueCount": "Jāatkārto: {count}",
-  "flashcardsNewCount": "Jaunas: {count}",
   "flashcardsMatureRing": "Apgūtās kartītes: {percent}",
   "flashcardsValidationNonNegative": "Ievadiet 0 vai vairāk",
   "flashcardsSearchCards": "Meklēt kartītes",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 stundas koncentrēšanās",
   "engageBadgeCards": "100 kartīšu atkārtotas",
   "engageInviteStudy": "Uzaicini draugu mācīties kopā",
-  "engageShareWeekly": "Šonedēļ ar Deep Focus koncentrējos {time} 📚✨\nVeido koncentrēšanās ieradumu bez maksas:"
+  "engageShareWeekly": "Šonedēļ ar Deep Focus koncentrējos {time} 📚✨\nVeido koncentrēšanās ieradumu bez maksas:",
+  "flashSubtitle": "Sakārto savas kartītes un mācies gudri",
+  "tasksAddNewButton": "Pievienot jaunu uzdevumu",
+  "focusReset": "Atiestatīt",
+  "backupLast": "Pēdējā rezerves kopija: {when}"
 }

@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -10,10 +12,9 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/components/indicators.dart';
 import '../../../core/design_system/components/landscape.dart';
 import '../../../core/design_system/components/states.dart';
-import '../../../core/design_system/components/surfaces.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/theme/deep_focus_visuals.dart';
-import '../../../core/widgets/deep_focus_glass.dart';
+import '../../../core/widgets/glass_kit/glass_kit.dart';
 import '../../../core/providers/core_providers.dart';
 import '../../../core/time/clock.dart';
 import '../../../core/time/hijri.dart';
@@ -32,6 +33,7 @@ import '../../tasks/application/tasks_providers.dart';
 import '../../tasks/data/tasks_repository.dart';
 import '../../tasks/presentation/widgets/task_tile.dart';
 import '../application/dashboard_providers.dart';
+import '../../backup/presentation/backup_shield.dart';
 import '../../care/presentation/whats_new_sheet.dart';
 import '../../help/presentation/tour_sheet.dart';
 import 'start_my_day.dart';
@@ -67,14 +69,17 @@ class DashboardScreen extends ConsumerWidget {
     final sections = ref.watch(settingsProvider.select((s) => s.dashboardSections));
     return Scaffold(
       // No floating +: the four quick actions below the header already add everything.
-      body: AuroraBackground(
+      body: SilkBackdrop(
+        // The header picture reaches up under the status bar, so only the sides are inset here.
         child: SafeArea(
+          top: false,
           bottom: false,
           child: CustomScrollView(
             slivers: [
               const SliverToBoxAdapter(child: _HeroBackdrop(child: _Header())),
               const SliverToBoxAdapter(child: _QuickActions()),
               const SliverToBoxAdapter(child: _QuickFocusBanner()),
+              const SliverToBoxAdapter(child: BackupNudgeBanner()),
               const SliverToBoxAdapter(child: _HomeBanners()),
               // Flashcards are a pillar: always right under the quick actions.
               if (sections.contains('review')) const SliverToBoxAdapter(child: _ReviewSection()),

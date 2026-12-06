@@ -14,6 +14,7 @@ import '../../../shared/widgets/module_scaffold.dart';
 import '../../engagement/presentation/engagement_share.dart';
 import '../../../shared/widgets/pickers.dart';
 import '../../backup/presentation/backup_flows.dart';
+import '../../backup/presentation/backup_center.dart';
 import '../application/settings_providers.dart';
 import '../data/settings_repository.dart';
 import '../../backup/presentation/auto_backup_sheet.dart';
@@ -74,6 +75,11 @@ class SettingsScreen extends ConsumerWidget {
       slivers: [
         SliverList.list(
           children: [
+            // Backups first: the one thing that protects everything else.
+            const Padding(
+              padding: EdgeInsetsDirectional.only(bottom: Space.md),
+              child: BackupStatusCard(),
+            ),
             // ---------------- General
             _Section(
               title: l10n.settingsGeneral,

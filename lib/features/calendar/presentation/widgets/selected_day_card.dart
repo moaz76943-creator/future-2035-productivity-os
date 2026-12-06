@@ -25,7 +25,13 @@ class SelectedDayCard extends StatelessWidget {
   final Widget? agenda;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => Directionality(
+    // Widget tests may pump this without a Directionality ancestor.
+    textDirection: Directionality.maybeOf(context) ?? TextDirection.ltr,
+    child: Builder(builder: _content),
+  );
+
+  Widget _content(BuildContext context) {
     return LuminousGlassCard(
       key: const Key('calendarDayCard'),
       accentColor: CalendarColors.tealLight,
@@ -130,10 +136,16 @@ class _BlendedArt extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    Widget mask(Widget child, Alignment from, Alignment to) => ShaderMask(
+    // Directional alignments need the reading direction when the shader is built.
+    final dir = Directionality.of(context);
+    Widget mask(Widget child, AlignmentGeometry from, AlignmentGeometry to) => ShaderMask(
       blendMode: BlendMode.dstIn,
-      shaderCallback: (r) =>
-          LinearGradient(begin: from, end: to, colors: _fade, stops: _stops).createShader(r),
+      shaderCallback: (r) => LinearGradient(
+        begin: from,
+        end: to,
+        colors: _fade,
+        stops: _stops,
+      ).createShader(r, textDirection: dir),
       child: child,
     );
     return ExcludeSemantics(
@@ -151,8 +163,8 @@ class _BlendedArt extends StatelessWidget {
                 color: CalendarColors.tealLight,
               ),
             ),
-            Alignment.centerLeft,
-            Alignment.centerRight,
+            AlignmentDirectional.centerStart,
+            AlignmentDirectional.centerEnd,
           ),
           Alignment.topCenter,
           Alignment.bottomCenter,

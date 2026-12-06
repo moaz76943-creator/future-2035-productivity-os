@@ -123,7 +123,6 @@
   "focusLinkedTask": "इस पर काम चल रहा है",
   "focusNoTask": "कोई कार्य लिंक नहीं",
   "focusCycle": "चक्र {current} / {total}",
-  "focusSkipBreak": "ब्रेक छोड़ें",
   "focusStartBreak": "ब्रेक शुरू करें",
   "focusStartNext": "अगला फ़ोकस शुरू करें",
   "focusSessionComplete": "सत्र पूरा हुआ",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "फिर से कोशिश करें",
   "flashcardsDueBanner": "{count, plural, one{{count} कार्ड की समीक्षा बाकी है} other{{count} कार्ड की समीक्षा बाकी है}}",
   "flashcardsDueCount": "{count} बाकी",
-  "flashcardsNewCount": "{count} नए",
   "flashcardsMatureRing": "परिपक्व कार्ड: {percent}",
   "flashcardsValidationNonNegative": "0 या उससे अधिक दर्ज करें",
   "flashcardsSearchCards": "कार्ड खोजें",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 घंटे का फ़ोकस",
   "engageBadgeCards": "100 कार्ड रिव्यू",
   "engageInviteStudy": "किसी दोस्त को साथ पढ़ने के लिए बुलाएं",
-  "engageShareWeekly": "इस हफ़्ते मैंने Deep Focus पर {time} ध्यान लगाकर पढ़ाई की 📚✨\nफ़ोकस की आदत मुफ़्त में बनाओ:"
+  "engageShareWeekly": "इस हफ़्ते मैंने Deep Focus पर {time} ध्यान लगाकर पढ़ाई की 📚✨\nफ़ोकस की आदत मुफ़्त में बनाओ:",
+  "flashSubtitle": "अपने कार्ड व्यवस्थित करें और समझदारी से सीखें",
+  "tasksAddNewButton": "नया कार्य जोड़ें",
+  "focusReset": "रीसेट",
+  "backupLast": "आखिरी बैकअप: {when}"
 }

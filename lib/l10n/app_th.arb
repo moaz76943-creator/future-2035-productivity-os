@@ -123,7 +123,6 @@
   "focusLinkedTask": "กำลังทำ",
   "focusNoTask": "ยังไม่ได้ลิงก์งาน",
   "focusCycle": "รอบที่ {current} จาก {total}",
-  "focusSkipBreak": "ข้ามการพัก",
   "focusStartBreak": "เริ่มพัก",
   "focusStartNext": "เริ่มโฟกัสรอบถัดไป",
   "focusSessionComplete": "เซสชันเสร็จสิ้น",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "ลองอีกครั้ง",
   "flashcardsDueBanner": "{count, plural, other{มีบัตรที่ต้องทบทวน {count} ใบ}}",
   "flashcardsDueCount": "ถึงกำหนด {count}",
-  "flashcardsNewCount": "ใหม่ {count}",
   "flashcardsMatureRing": "บัตรที่จำได้แล้ว: {percent}",
   "flashcardsValidationNonNegative": "ใส่ 0 ขึ้นไป",
   "flashcardsSearchCards": "ค้นหาบัตร",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "โฟกัส 5 ชั่วโมง",
   "engageBadgeCards": "ทบทวน 100 การ์ด",
   "engageInviteStudy": "ชวนเพื่อนมาเรียนด้วยกัน",
-  "engageShareWeekly": "สัปดาห์นี้ฉันโฟกัสเรียน {time} กับ Deep Focus 📚✨\nสร้างนิสัยโฟกัสได้ฟรี:"
+  "engageShareWeekly": "สัปดาห์นี้ฉันโฟกัสเรียน {time} กับ Deep Focus 📚✨\nสร้างนิสัยโฟกัสได้ฟรี:",
+  "flashSubtitle": "จัดระเบียบการ์ดของคุณและเรียนรู้อย่างชาญฉลาด",
+  "tasksAddNewButton": "เพิ่มงานใหม่",
+  "focusReset": "รีเซ็ต",
+  "backupLast": "สำรองข้อมูลล่าสุด: {when}"
 }

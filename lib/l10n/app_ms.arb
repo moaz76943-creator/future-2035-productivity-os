@@ -123,7 +123,6 @@
   "focusLinkedTask": "Sedang mengerjakan",
   "focusNoTask": "Tiada tugasan dipautkan",
   "focusCycle": "Kitaran {current} daripada {total}",
-  "focusSkipBreak": "Langkau rehat",
   "focusStartBreak": "Mula rehat",
   "focusStartNext": "Mula fokus seterusnya",
   "focusSessionComplete": "Sesi selesai",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Cuba lagi",
   "flashcardsDueBanner": "{count, plural, other{{count} kad perlu diulang kaji}}",
   "flashcardsDueCount": "{count} perlu",
-  "flashcardsNewCount": "{count} baharu",
   "flashcardsMatureRing": "Kad matang: {percent}",
   "flashcardsValidationNonNegative": "Masukkan 0 atau lebih",
   "flashcardsSearchCards": "Cari kad",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 jam fokus",
   "engageBadgeCards": "100 kad disemak",
   "engageInviteStudy": "Jemput rakan belajar bersama anda",
-  "engageShareWeekly": "Minggu ini saya fokus {time} dengan Deep Focus 📚✨\nBina tabiat fokus anda secara percuma:"
+  "engageShareWeekly": "Minggu ini saya fokus {time} dengan Deep Focus 📚✨\nBina tabiat fokus anda secara percuma:",
+  "flashSubtitle": "Susun kad anda dan belajar dengan bijak",
+  "tasksAddNewButton": "Tambah tugasan baharu",
+  "focusReset": "Tetap semula",
+  "backupLast": "Sandaran terakhir: {when}"
 }

@@ -1,31 +1,33 @@
 #!/usr/bin/env bash
 cat << 'TXT'
 === DEEP FOCUS COMMANDS CHEAT SHEET ===
-[AI & Coding]
-  dfsmart "task"   -> Gemini edits + auto-heals + runs impact tests
+[AI & Multi-Agent Control]
+  dfsmart "task"   -> Scoped edit + 4-pass self-heal + caller tests
+  dfcouncil "task" -> Architect + Builder + Cross-model Auditor
+  dfauto "task"    -> dfsmart + auto commit & push to claude-dev
+  dfbatch "a | b"  -> Run sequential tasks + commit each + vibrate
   dfheal           -> Auto-fix errors after manual/external AI edit
-  dfpack "task"    -> Copy surgical prompt to clipboard for any web AI
-  dfplan "goal"    -> Generate 3-step split plan before big features
-  dfnew name       -> Scaffold new Light Futuristic screen + part + test
-  dfl10n k "E" "A" -> Add & sync translation key across all 71 locales
+  dfpack "task"    -> Copy surgical prompt to clipboard for web AI
+  dfuse [agent]    -> Switch default agent (gemini/api/opencode/claude)
+  dfwith ag "task" -> Run one task with specific agent (e.g. claude)
+  dfkey [K] [V]    -> View or save API keys in ~/.df_secrets.env
+  dfmodel [p] [m]  -> Switch API provider & model (groq/deepseek/gemini)
+  dfping           -> Check ready CLIs & API keys in 1 second
 
-[Audits & Safety]
-  dfall            -> Run 100% full system, code, store & GitHub audit
-  dfxray           -> Check duplicate/broken imports & missing assets
-  dfaudit          -> Run 14-point architectural & UI guardrails
-  dfsize           -> Audit heavy assets (>500KB) & content packs
-  dfdiff           -> Check line counts of modified files (<=400)
-  dfundo           -> Full rollback to df-before-agent tag
-  dfrestore <file> -> Revert a single file cleanly
+[Code & Safety Guards]
+  dfall            -> Full 100% system, code, store & GitHub audit
+  dfxray           -> Verify imports & assets across all Dart files
+  dfskeleton       -> Guard against lazy code truncation (// ...)
+  dfsplitfix file  -> Auto-split long Dart file into part/part-of
+  dfreview         -> AI review of uncommitted git diff
+  dfnew / dfl10n   -> Scaffold screen or sync key across 71 locales
+  dfundo / dfrevert-> Rollback local agent edit OR revert last push
 
-[GitHub & Store]
-  dfnotify         -> Watch latest CI run & vibrate phone when finished
-  dflive           -> Live watch latest CI run + auto-fetch error
-  dferr / dffix    -> Show or auto-fix latest GitHub Actions error
-  dfrerun          -> Rerun failed GitHub jobs without a new commit
-  dfbump           -> Increment pubspec.yaml build number (+N)
-  dfrel            -> Gate-checked release to release/play-store
-  dfapk            -> Download latest green APK to /sdcard/Download
-  dfclean          -> Free phone storage (old APKs & git gc)
+[Build, Release & Phone]
+  dfship           -> One-tap: bump + CI watch + store release + install
+  dfwatchfix       -> Watch CI, vibrate if green, auto-fix if red
+  dfrel / dfapk    -> Gate-checked store release / download APK
+  dfinstall        -> Open latest downloaded APK installer on phone
+  dfsync / dfclean -> Pull latest claude-dev / free phone storage
 =======================================
 TXT

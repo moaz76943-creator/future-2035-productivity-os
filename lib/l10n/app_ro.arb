@@ -123,7 +123,6 @@
   "focusLinkedTask": "Lucrez la",
   "focusNoTask": "Nicio sarcină legată",
   "focusCycle": "Runda {current} din {total}",
-  "focusSkipBreak": "Omite pauza",
   "focusStartBreak": "Începe pauza",
   "focusStartNext": "Începe următoarea concentrare",
   "focusSessionComplete": "Sesiune finalizată",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Încearcă din nou",
   "flashcardsDueBanner": "{count, plural, =1{1 cartonaș așteaptă recapitularea} few{{count} cartonașe așteaptă recapitularea} other{{count} de cartonașe așteaptă recapitularea}}",
   "flashcardsDueCount": "{count} de recapitulat",
-  "flashcardsNewCount": "{count} noi",
   "flashcardsMatureRing": "Cartonașe învățate: {percent}",
   "flashcardsValidationNonNegative": "Introdu 0 sau mai mult",
   "flashcardsSearchCards": "Caută cartonașe",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 ore de concentrare",
   "engageBadgeCards": "100 de carduri repetate",
   "engageInviteStudy": "Invită un prieten să înveți împreună",
-  "engageShareWeekly": "Săptămâna aceasta m-am concentrat {time} cu Deep Focus 📚✨\nConstruiește-ți obiceiul de concentrare gratuit:"
+  "engageShareWeekly": "Săptămâna aceasta m-am concentrat {time} cu Deep Focus 📚✨\nConstruiește-ți obiceiul de concentrare gratuit:",
+  "flashSubtitle": "Organizează-ți cardurile și învață inteligent",
+  "tasksAddNewButton": "Adaugă o sarcină nouă",
+  "focusReset": "Resetează",
+  "backupLast": "Ultima copie de rezervă: {when}"
 }

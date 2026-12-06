@@ -123,7 +123,6 @@
   "focusLinkedTask": "Unnið að",
   "focusNoTask": "Ekkert verkefni tengt",
   "focusCycle": "Lota {current} af {total}",
-  "focusSkipBreak": "Sleppa hléi",
   "focusStartBreak": "Hefja hlé",
   "focusStartNext": "Hefja næstu einbeitingu",
   "focusSessionComplete": "Lotu lokið",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Reyna aftur",
   "flashcardsDueBanner": "{count, plural, one{{count} spjald bíður upprifjunar} other{{count} spjöld bíða upprifjunar}}",
   "flashcardsDueCount": "{count} á gjalddaga",
-  "flashcardsNewCount": "{count} ný",
   "flashcardsMatureRing": "Lærð spjöld: {percent}",
   "flashcardsValidationNonNegative": "Sláðu inn 0 eða meira",
   "flashcardsSearchCards": "Leita í spjöldum",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 klst. einbeiting",
   "engageBadgeCards": "100 spjöld yfirfarin",
   "engageInviteStudy": "Bjóddu vini að læra með þér",
-  "engageShareWeekly": "Í þessari viku einbeitti ég mér í {time} með Deep Focus 📚✨\nByggðu upp einbeitingarvenju frítt:"
+  "engageShareWeekly": "Í þessari viku einbeitti ég mér í {time} með Deep Focus 📚✨\nByggðu upp einbeitingarvenju frítt:",
+  "flashSubtitle": "Skipuleggðu spilin þín og lærðu á snjallan hátt",
+  "tasksAddNewButton": "Bæta við nýju verkefni",
+  "focusReset": "Endurstilla",
+  "backupLast": "Síðasta afritun: {when}"
 }

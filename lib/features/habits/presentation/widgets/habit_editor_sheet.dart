@@ -1,4 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../../../../core/widgets/glass_kit/glass_kit.dart' show GlassSheetHeader;
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../../../core/design_system/components/surfaces.dart';
@@ -15,13 +18,12 @@ import 'habit_visuals.dart';
 import '../../../../core/design_system/components/app_sheet.dart';
 
 /// Opens the habit editor; creates when [habit] is null. Returns the id.
-Future<String?> showHabitEditor(BuildContext context, {HabitRow? habit}) =>
-    showAppSheet<String>(
-      context: context,
-      isScrollControlled: true,
-      showDragHandle: true,
-      builder: (_) => HabitEditorSheet(habit: habit),
-    );
+Future<String?> showHabitEditor(BuildContext context, {HabitRow? habit}) => showAppSheet<String>(
+  context: context,
+  isScrollControlled: true,
+  showDragHandle: true,
+  builder: (_) => HabitEditorSheet(habit: habit),
+);
 
 class HabitEditorSheet extends ConsumerStatefulWidget {
   const HabitEditorSheet({super.key, this.habit});
@@ -121,9 +123,13 @@ class _HabitEditorSheetState extends ConsumerState<HabitEditorSheet> {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             mainAxisSize: MainAxisSize.min,
             children: [
-              Text(
-                widget.habit == null ? l10n.habitNew : l10n.habitEdit,
-                style: context.text.titleLarge,
+              Semantics(
+                header: true,
+                child: GlassSheetHeader(
+                  title: widget.habit == null ? l10n.habitNew : l10n.habitEdit,
+                  icon: Icons.autorenew_rounded,
+                  tone: Color(_color),
+                ),
               ),
               const SizedBox(height: Space.md),
               TextFormField(

@@ -123,7 +123,6 @@
   "focusLinkedTask": "Üzərində işlənir",
   "focusNoTask": "Əlaqəli tapşırıq yoxdur",
   "focusCycle": "Dövr {current} / {total}",
-  "focusSkipBreak": "Fasiləni ötür",
   "focusStartBreak": "Fasiləyə başla",
   "focusStartNext": "Növbəti fokusa başla",
   "focusSessionComplete": "Sessiya tamamlandı",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Yenidən cəhd et",
   "flashcardsDueBanner": "{count, plural, =1{1 kart təkrar gözləyir} other{{count} kart təkrar gözləyir}}",
   "flashcardsDueCount": "{count} təkrar",
-  "flashcardsNewCount": "{count} yeni",
   "flashcardsMatureRing": "Mənimsənilmiş kartlar: {percent}",
   "flashcardsValidationNonNegative": "0 və ya daha çox daxil edin",
   "flashcardsSearchCards": "Kart axtar",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 saat fokus",
   "engageBadgeCards": "100 kart təkrarlandı",
   "engageInviteStudy": "Dostunu birgə oxumağa dəvət et",
-  "engageShareWeekly": "Bu həftə Deep Focus ilə {time} diqqətlə çalışdım 📚✨\nFokus vərdişini pulsuz qur:"
+  "engageShareWeekly": "Bu həftə Deep Focus ilə {time} diqqətlə çalışdım 📚✨\nFokus vərdişini pulsuz qur:",
+  "flashSubtitle": "Kartlarını təşkil et və ağıllı öyrən",
+  "tasksAddNewButton": "Yeni tapşırıq əlavə et",
+  "focusReset": "Sıfırla",
+  "backupLast": "Son ehtiyat nüsxə: {when}"
 }

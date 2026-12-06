@@ -123,7 +123,6 @@
   "focusLinkedTask": "Töös",
   "focusNoTask": "Ülesannet pole seotud",
   "focusCycle": "Tsükkel {current}/{total}",
-  "focusSkipBreak": "Jäta paus vahele",
   "focusStartBreak": "Alusta pausi",
   "focusStartNext": "Alusta järgmist fookust",
   "focusSessionComplete": "Seanss on lõppenud",
@@ -634,7 +633,6 @@
   "startupErrorRetry": "Proovi uuesti",
   "flashcardsDueBanner": "{count, plural, =1{1 kaart ootab kordamist} other{{count} kaarti ootab kordamist}}",
   "flashcardsDueCount": "{count} korrata",
-  "flashcardsNewCount": "{count} uut",
   "flashcardsMatureRing": "Omandatud kaardid: {percent}",
   "flashcardsValidationNonNegative": "Sisestage 0 või rohkem",
   "flashcardsSearchCards": "Otsi kaarte",
@@ -1466,5 +1464,9 @@
   "engageBadgeFocus": "5 tundi keskendumist",
   "engageBadgeCards": "100 kaarti kordatud",
   "engageInviteStudy": "Kutsu sõber koos õppima",
-  "engageShareWeekly": "Sel nädalal keskendusin Deep Focusiga {time} 📚✨\nLoo keskendumisharjumus tasuta:"
+  "engageShareWeekly": "Sel nädalal keskendusin Deep Focusiga {time} 📚✨\nLoo keskendumisharjumus tasuta:",
+  "flashSubtitle": "Korrasta oma kaardid ja õpi nutikalt",
+  "tasksAddNewButton": "Lisa uus ülesanne",
+  "focusReset": "Lähtesta",
+  "backupLast": "Viimane varukoopia: {when}"
 }

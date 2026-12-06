@@ -1,11 +1,13 @@
 import 'package:flutter/services.dart';
+
+import '../../../../core/widgets/glass_kit/glass_kit.dart' show GlassSheetHeader;
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../../../core/design_system/components/surfaces.dart';
 
 import '../../../../app/localization/app_format.dart';
 import '../../../../core/database/app_database.dart';
-import '../../../../core/design_system/app_theme.dart';
 import '../../../../core/design_system/tokens.dart';
 import '../../../../shared/widgets/pickers.dart';
 import '../../../../core/design_system/components/app_sheet.dart';
@@ -103,7 +105,11 @@ class _DeckFormSheetState extends State<_DeckFormSheet> {
             children: [
               Semantics(
                 header: true,
-                child: Text(editing ? l10n.deckEdit : l10n.deckNew, style: context.text.titleLarge),
+                child: GlassSheetHeader(
+                  title: editing ? l10n.deckEdit : l10n.deckNew,
+                  icon: Icons.style_rounded,
+                  tone: Color(_color),
+                ),
               ),
               const SizedBox(height: Space.md),
               TextFormField(

@@ -71,6 +71,10 @@ class Tasks extends Table with Timestamps {
   IntColumn get sortOrder => integer().withDefault(const Constant(0))();
   DateTimeColumn get deletedAt => dateTime().nullable()();
 
+  /// Card tone chosen for the task (ARGB, one of the glass tones); null = the
+  /// plain white card (schema v10).
+  IntColumn get color => integer().nullable()();
+
   @override
   Set<Column> get primaryKey => {id};
 }
