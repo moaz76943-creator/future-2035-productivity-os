@@ -5299,4 +5299,9 @@ class AppLocalizationsMk extends AppLocalizations {
 
   @override
   String get focusReset => 'Ресетирај';
+
+  @override
+  String backupLast(String when) {
+    return 'Последна резервна копија: $when';
+  }
 }

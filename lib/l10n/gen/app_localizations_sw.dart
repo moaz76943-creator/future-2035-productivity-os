@@ -5281,4 +5281,9 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get focusReset => 'Weka upya';
+
+  @override
+  String backupLast(String when) {
+    return 'Nakala rudufu ya mwisho: $when';
+  }
 }

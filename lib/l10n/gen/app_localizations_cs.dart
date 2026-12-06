@@ -5355,4 +5355,9 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get focusReset => 'Obnovit';
+
+  @override
+  String backupLast(String when) {
+    return 'Poslední záloha: $when';
+  }
 }

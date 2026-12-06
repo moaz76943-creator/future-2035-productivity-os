@@ -5289,4 +5289,9 @@ class AppLocalizationsMn extends AppLocalizations {
 
   @override
   String get focusReset => 'Дахин тохируулах';
+
+  @override
+  String backupLast(String when) {
+    return 'Сүүлийн нөөц: $when';
+  }
 }

@@ -5283,4 +5283,9 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get focusReset => 'Lähtesta';
+
+  @override
+  String backupLast(String when) {
+    return 'Viimane varukoopia: $when';
+  }
 }

@@ -5301,4 +5301,9 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get focusReset => 'Reimposta';
+
+  @override
+  String backupLast(String when) {
+    return 'Ultimo backup: $when';
+  }
 }

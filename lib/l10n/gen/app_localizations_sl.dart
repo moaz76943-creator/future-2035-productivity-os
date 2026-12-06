@@ -5410,4 +5410,9 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get focusReset => 'Ponastavi';
+
+  @override
+  String backupLast(String when) {
+    return 'Zadnja varnostna kopija: $when';
+  }
 }

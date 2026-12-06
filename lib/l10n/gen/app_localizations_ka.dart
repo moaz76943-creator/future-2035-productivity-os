@@ -5284,4 +5284,9 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get focusReset => 'გადატვირთვა';
+
+  @override
+  String backupLast(String when) {
+    return 'ბოლო სარეზერვო ასლი: $when';
+  }
 }

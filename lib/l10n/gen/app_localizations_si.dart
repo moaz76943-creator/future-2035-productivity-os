@@ -5331,4 +5331,9 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String get focusReset => 'යළි සකසන්න';
+
+  @override
+  String backupLast(String when) {
+    return 'අවසන් උපස්ථය: $when';
+  }
 }

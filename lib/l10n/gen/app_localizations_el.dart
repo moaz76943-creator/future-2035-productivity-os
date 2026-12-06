@@ -5311,4 +5311,9 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get focusReset => 'Επαναφορά';
+
+  @override
+  String backupLast(String when) {
+    return 'Τελευταίο αντίγραφο ασφαλείας: $when';
+  }
 }

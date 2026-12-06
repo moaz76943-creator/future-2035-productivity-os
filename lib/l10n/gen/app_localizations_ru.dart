@@ -5410,4 +5410,9 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get focusReset => 'Сбросить';
+
+  @override
+  String backupLast(String when) {
+    return 'Последняя резервная копия: $when';
+  }
 }

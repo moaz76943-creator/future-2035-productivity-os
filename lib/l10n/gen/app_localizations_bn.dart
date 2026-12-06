@@ -5174,4 +5174,9 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get focusReset => 'রিসেট';
+
+  @override
+  String backupLast(String when) {
+    return 'সর্বশেষ ব্যাকআপ: $when';
+  }
 }

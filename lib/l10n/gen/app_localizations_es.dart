@@ -5288,6 +5288,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get focusReset => 'Reiniciar';
+
+  @override
+  String backupLast(String when) {
+    return 'Última copia de seguridad: $when';
+  }
 }
 
 /// The translations for Spanish Castilian, as used in Latin America and the Caribbean (`es_419`).

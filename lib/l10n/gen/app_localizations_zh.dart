@@ -5010,6 +5010,11 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get focusReset => '重置';
+
+  @override
+  String backupLast(String when) {
+    return '上次备份：$when';
+  }
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -10031,4 +10036,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get focusReset => '重設';
+
+  @override
+  String backupLast(String when) {
+    return '上次備份：$when';
+  }
 }

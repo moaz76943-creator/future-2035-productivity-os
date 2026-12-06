@@ -4412,6 +4412,9 @@ class _CustomL10n extends AppLocalizations {
 
   @override
   String engageShareWeekly(String time) => _b.engageShareWeekly(time);
+
+  @override
+  String backupLast(String when) => _b.backupLast(when);
 }
 
 /// Every plain text the user can rename, in the order of the English file.

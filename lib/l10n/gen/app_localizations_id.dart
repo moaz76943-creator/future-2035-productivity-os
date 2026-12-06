@@ -5199,4 +5199,9 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get focusReset => 'Atur ulang';
+
+  @override
+  String backupLast(String when) {
+    return 'Pencadangan terakhir: $when';
+  }
 }

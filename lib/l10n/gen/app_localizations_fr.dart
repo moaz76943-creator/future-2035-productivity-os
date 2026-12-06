@@ -5328,6 +5328,11 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get focusReset => 'Réinitialiser';
+
+  @override
+  String backupLast(String when) {
+    return 'Dernière sauvegarde : $when';
+  }
 }
 
 /// The translations for French, as used in Canada (`fr_CA`).

@@ -5416,4 +5416,9 @@ class AppLocalizationsBe extends AppLocalizations {
 
   @override
   String get focusReset => 'Скінуць';
+
+  @override
+  String backupLast(String when) {
+    return 'Апошняя рэзервовая копія: $when';
+  }
 }

@@ -5272,4 +5272,9 @@ class AppLocalizationsMr extends AppLocalizations {
 
   @override
   String get focusReset => 'रीसेट';
+
+  @override
+  String backupLast(String when) {
+    return 'शेवटचा बॅकअप: $when';
+  }
 }

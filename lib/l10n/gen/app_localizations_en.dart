@@ -5269,6 +5269,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get focusReset => 'Reset';
+
+  @override
+  String backupLast(String when) {
+    return 'Last backup: $when';
+  }
 }
 
 /// The translations for English, as used in the United Kingdom (`en_GB`).

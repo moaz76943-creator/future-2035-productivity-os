@@ -5185,4 +5185,9 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get focusReset => 'Tetap semula';
+
+  @override
+  String backupLast(String when) {
+    return 'Sandaran terakhir: $when';
+  }
 }

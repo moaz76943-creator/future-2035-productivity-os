@@ -5160,4 +5160,9 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get focusReset => 'Đặt lại';
+
+  @override
+  String backupLast(String when) {
+    return 'Bản sao lưu gần nhất: $when';
+  }
 }

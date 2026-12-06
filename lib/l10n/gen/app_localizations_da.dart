@@ -5283,4 +5283,9 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get focusReset => 'Nulstil';
+
+  @override
+  String backupLast(String when) {
+    return 'Seneste sikkerhedskopi: $when';
+  }
 }

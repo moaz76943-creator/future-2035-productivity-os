@@ -5280,4 +5280,9 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get focusReset => 'Tilbakestill';
+
+  @override
+  String backupLast(String when) {
+    return 'Siste sikkerhetskopi: $when';
+  }
 }

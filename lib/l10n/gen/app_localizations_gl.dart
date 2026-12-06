@@ -5294,4 +5294,9 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get focusReset => 'Restablecer';
+
+  @override
+  String backupLast(String when) {
+    return 'Última copia de seguridade: $when';
+  }
 }

@@ -5298,4 +5298,9 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get focusReset => 'Zurücksetzen';
+
+  @override
+  String backupLast(String when) {
+    return 'Letzte Sicherung: $when';
+  }
 }

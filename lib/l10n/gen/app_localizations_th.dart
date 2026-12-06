@@ -5133,4 +5133,9 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get focusReset => 'รีเซ็ต';
+
+  @override
+  String backupLast(String when) {
+    return 'สำรองข้อมูลล่าสุด: $when';
+  }
 }

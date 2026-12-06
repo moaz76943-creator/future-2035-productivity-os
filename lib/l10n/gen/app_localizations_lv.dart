@@ -5341,4 +5341,9 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get focusReset => 'Atiestatīt';
+
+  @override
+  String backupLast(String when) {
+    return 'Pēdējā rezerves kopija: $when';
+  }
 }

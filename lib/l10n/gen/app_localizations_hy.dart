@@ -5294,4 +5294,9 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get focusReset => 'Զրոյացնել';
+
+  @override
+  String backupLast(String when) {
+    return 'Վերջին կրկնօրինակը՝ $when';
+  }
 }

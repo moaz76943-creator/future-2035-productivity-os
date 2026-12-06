@@ -5283,4 +5283,9 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get focusReset => 'Herstel';
+
+  @override
+  String backupLast(String when) {
+    return 'Laaste rugsteun: $when';
+  }
 }

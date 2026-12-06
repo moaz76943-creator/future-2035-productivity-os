@@ -5365,4 +5365,9 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get focusReset => 'Resetează';
+
+  @override
+  String backupLast(String when) {
+    return 'Ultima copie de rezervă: $when';
+  }
 }
