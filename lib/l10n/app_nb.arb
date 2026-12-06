@@ -1468,5 +1468,8 @@
   "backupLast": "Siste sikkerhetskopi: {when}",
   "backupTitle": "Sikkerhetskopier dataene mine",
   "backupDesc": "En kopi av alt. Passord er valgfritt.",
-  "backupPasswordOptionalHint": "Valgfritt. La stå tomt for ikke å bruke passord, eller bruk minst {count} tegn. Et mistet passord kan ikke gjenopprettes."
+  "backupPasswordOptionalHint": "Valgfritt. La stå tomt for ikke å bruke passord, eller bruk minst {count} tegn. Et mistet passord kan ikke gjenopprettes.",
+  "engageShareTasks": "Jeg planlegger dagen med Deep Focus — oppgaver og en rolig fokustimer i én enkel app ✅\nPrøv den gratis på Google Play:",
+  "engageShareGoals": "Jeg jobber mot målene mine med Deep Focus — små steg, fulgt i ro og mak 🎯\nPrøv den gratis på Google Play:",
+  "engageShareSounds": "Jeg fokuserer med rolige naturlyder i Deep Focus — regn, havbølger og skogsfugler 🌿\nPrøv den gratis på Google Play:"
 }

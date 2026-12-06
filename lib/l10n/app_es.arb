@@ -1468,5 +1468,8 @@
   "backupLast": "Última copia de seguridad: {when}",
   "backupTitle": "Hacer copia de seguridad de mis datos",
   "backupDesc": "Una copia de todo. La contraseña es opcional.",
-  "backupPasswordOptionalHint": "Opcional. Déjalo vacío para no usar contraseña, o usa al menos {count} caracteres. Una contraseña perdida no se puede recuperar."
+  "backupPasswordOptionalHint": "Opcional. Déjalo vacío para no usar contraseña, o usa al menos {count} caracteres. Una contraseña perdida no se puede recuperar.",
+  "engageShareTasks": "Organizo mi día con Deep Focus: tareas y un temporizador de concentración tranquilo en una app sencilla ✅\nPruébala gratis en Google Play:",
+  "engageShareGoals": "Avanzo hacia mis metas con Deep Focus: pequeños pasos, con calma 🎯\nPruébala gratis en Google Play:",
+  "engageShareSounds": "Me concentro con sonidos relajantes de la naturaleza en Deep Focus: lluvia, olas del mar y pájaros del bosque 🌿\nPruébala gratis en Google Play:"
 }

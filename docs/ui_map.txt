@@ -157,7 +157,7 @@
     81 lib/features/engagement/domain/engagement_policy.dart  [EngagementState,EngagementPolicy]
     60 lib/features/engagement/domain/milestones.dart  [MilestoneKind,Milestone,Milestones]
    135 lib/features/engagement/presentation/engagement_card.dart  [EngagementCard,_EngagementCardState]
-    60 lib/features/engagement/presentation/engagement_share.dart
+    68 lib/features/engagement/presentation/engagement_share.dart
     86 lib/features/engagement/presentation/milestone_card.dart  [MilestoneCard]
     96 lib/features/engagement/presentation/pride_card_image.dart  [PrideCardImage]
     27 lib/features/engagement/presentation/share_action.dart  [ShareAction]
@@ -295,7 +295,7 @@
    236 lib/features/goals/data/goals_repository.dart  [GoalPeriod,GoalStatus,GoalProgress]
    302 lib/features/goals/presentation/goal_detail_screen/progress_hero.dart  [_ProgressHero,_LinkedTasksSection,_HistorySection]
    124 lib/features/goals/presentation/goal_detail_screen.dart  [_GoalAction,GoalDetailScreen]
-   292 lib/features/goals/presentation/goals_screen.dart  [GoalsScreen,_GoalsScreenState,_FilterRow]
+   293 lib/features/goals/presentation/goals_screen.dart  [GoalsScreen,_GoalsScreenState,_FilterRow]
    108 lib/features/goals/presentation/widgets/goal_editor_sheet/log_progress_sheet.dart  [_LogProgressSheet,_LogProgressSheetState]
    268 lib/features/goals/presentation/widgets/goal_editor_sheet.dart  [GoalEditorSheet,_GoalEditorSheetState]
     58 lib/features/goals/presentation/widgets/goal_visuals.dart
@@ -388,7 +388,7 @@
    173 lib/features/sounds/data/soundscape_platform.dart  [ChannelSoundscape,MemorySoundscape]
    124 lib/features/sounds/domain/nature_sound.dart  [NatureSound,SoundGroup,MusicPick]
     41 lib/features/sounds/domain/sound_preset.dart  [SoundPreset]
-    77 lib/features/sounds/presentation/sounds_screen.dart  [SoundsScreen]
+    78 lib/features/sounds/presentation/sounds_screen.dart  [SoundsScreen]
     71 lib/features/sounds/presentation/widgets/music_card.dart  [MusicCard]
     85 lib/features/sounds/presentation/widgets/nature_sounds_strip.dart  [NatureSoundsRow,NatureSoundsPanel]
    186 lib/features/sounds/presentation/widgets/player_bar.dart  [SoundPlayerBar,_MixerSheet]
@@ -413,10 +413,10 @@
     26 lib/features/tasks/presentation/tasks_screen/tab_controller.dart  [_TabController]
    154 lib/features/tasks/presentation/tasks_screen/task_list.dart  [_TaskList]
    180 lib/features/tasks/presentation/tasks_screen/tasks_empty.dart  [_TasksEmpty,_InviteFrame,_AddTaskButton]
-   202 lib/features/tasks/presentation/tasks_screen/tasks_header.dart  [_TasksHeader,_GlassFace,_GlassIconButton]
+   215 lib/features/tasks/presentation/tasks_screen/tasks_header.dart  [_TasksHeader,_GlassFace,_GlassIconButton]
     53 lib/features/tasks/presentation/tasks_screen/tasks_scene.dart  [_TasksScene,_JasmineBranch]
    154 lib/features/tasks/presentation/tasks_screen/tasks_tabs.dart  [_TabsRow,_FilterCapsule]
-   151 lib/features/tasks/presentation/tasks_screen.dart  [TasksTab,TasksScreen]
+   153 lib/features/tasks/presentation/tasks_screen.dart  [TasksTab,TasksScreen]
     46 lib/features/tasks/presentation/tasks_transfer_sheet.dart
    107 lib/features/tasks/presentation/widgets/task_card_surface.dart  [TaskCardSurface]
    273 lib/features/tasks/presentation/widgets/task_tile.dart  [TaskTile,_Meta,CompletionOrb]

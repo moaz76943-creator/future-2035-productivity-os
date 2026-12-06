@@ -1468,5 +1468,8 @@
   "backupLast": "Huling backup: {when}",
   "backupTitle": "I-back up ang aking data",
   "backupDesc": "Kopya ng lahat. Opsyonal ang password.",
-  "backupPasswordOptionalHint": "Opsyonal. Iwanang walang laman kung walang password, o gumamit ng hindi bababa sa {count} character. Hindi na mababawi ang nawalang password."
+  "backupPasswordOptionalHint": "Opsyonal. Iwanang walang laman kung walang password, o gumamit ng hindi bababa sa {count} character. Hindi na mababawi ang nawalang password.",
+  "engageShareTasks": "Pinaplano ko ang araw ko gamit ang Deep Focus — mga gawain at kalmadong focus timer sa iisang simpleng app ✅\nSubukan nang libre sa Google Play:",
+  "engageShareGoals": "Inaabot ko ang mga layunin ko gamit ang Deep Focus — maliliit na hakbang, kalmadong sinusubaybayan 🎯\nSubukan nang libre sa Google Play:",
+  "engageShareSounds": "Nakatutok ako sa kalmadong tunog ng kalikasan sa Deep Focus — ulan, alon ng dagat at huni ng ibon sa gubat 🌿\nSubukan nang libre sa Google Play:"
 }

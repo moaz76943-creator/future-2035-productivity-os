@@ -11,6 +11,14 @@ String achievementShareText(AppLocalizations l10n, int minutes) =>
 /// The general invitation (settings, decks, the rate/share card) with the link.
 String generalShareText(AppLocalizations l10n) => '${l10n.engageShareGeneral}\n$appDownloadLink';
 
+/// Per-screen invitations. They never include what the user wrote (task or goal
+/// titles stay private); each ends with the store link on its own line.
+String tasksShareText(AppLocalizations l10n) => '${l10n.engageShareTasks}\n$appDownloadLink';
+
+String goalsShareText(AppLocalizations l10n) => '${l10n.engageShareGoals}\n$appDownloadLink';
+
+String soundsShareText(AppLocalizations l10n) => '${l10n.engageShareSounds}\n$appDownloadLink';
+
 Future<void> shareAchievement(BuildContext context, int minutes) =>
     shareText(context, achievementShareText(AppLocalizations.of(context), minutes));
 
