@@ -1,0 +1,1812 @@
+branch,en,si
+home.furniture,chair,පුටුව
+home.furniture,table,මේසය
+home.furniture,sofa,සෝෆාව
+home.furniture,bed,ඇඳ
+home.furniture,wardrobe,ඇඳුම් අල්මාරිය
+home.furniture,bookshelf,පොත් රාක්කය
+home.furniture,desk,ලිවීමේ මේසය
+home.furniture,drawer,ලාච්චුව
+home.furniture,stool,පුංචි පුටුව
+home.furniture,armchair,අත්වැට පුටුව
+home.furniture,cabinet,කැබිනට්ටුව
+home.furniture,shelf,රාක්කය
+home.furniture,dining table,කෑම මේසය
+home.furniture,coffee table,තේ මේසය
+home.furniture,mirror,කැඩපත
+home.furniture,carpet,කම්බලය
+home.furniture,curtain,තිර රෙද්ද
+home.furniture,cushion,සෝෆා කොට්ටය
+home.furniture,bench,බංකුව
+home.furniture,cupboard,අල්මාරිය
+home.furniture,crib,ළමා ඇඳ
+home.furniture,hanger,ඇඳුම් එල්ලනය
+home.furniture,shoe rack,සපත්තු රාක්කය
+home.furniture,nightstand,ඇඳ අසල මේසය
+home.house_rooms,living room,ඉස්සරහ කාමරය
+home.house_rooms,bedroom,නිදන කාමරය
+home.house_rooms,kitchen,මුළුතැන්ගෙය
+home.house_rooms,bathroom,නාන කාමරය
+home.house_rooms,toilet,වැසිකිළිය
+home.house_rooms,hall,ශාලාව
+home.house_rooms,balcony,බැල්කනිය
+home.house_rooms,garage,ගරාජය
+home.house_rooms,attic,ඉහළ මහල
+home.house_rooms,basement,යට මහල
+home.house_rooms,roof,වහලය
+home.house_rooms,corridor,කොරිඩෝව
+home.house_rooms,staircase,පඩිපෙළ
+home.house_rooms,yard,මිදුල
+home.house_rooms,garden,ගෙවත්ත
+home.house_rooms,guest room,අමුත්තන්ගේ කාමරය
+home.house_rooms,study room,අධ්‍යයන කාමරය
+home.house_rooms,storeroom,ගබඩාව
+home.house_rooms,laundry room,රෙදි සේදීමේ කාමරය
+home.house_rooms,entrance,ප්‍රවේශය
+home.house_rooms,ceiling,සිවිලිම
+home.house_rooms,floor,බිම
+home.house_rooms,wall,බිත්තිය
+home.house_rooms,window sill,ජනේල ඉම
+home.tools_repair,hammer,මිටිය
+home.tools_repair,screwdriver,ඉස්කුරුප්පු නියනය
+home.tools_repair,wrench,රෙන්ච්චුව
+home.tools_repair,pliers,ප්ලයර්ස්
+home.tools_repair,saw,කියත
+home.tools_repair,drill,විදින යන්ත්‍රය
+home.tools_repair,nail,ඇණය
+home.tools_repair,screw,ඉස්කුරුප්පුව
+home.tools_repair,bolt,බෝල්ටුව
+home.tools_repair,nut,නට්ටුව
+home.tools_repair,ladder,ඉණිමග
+home.tools_repair,toolbox,මෙවලම් පෙට්ටිය
+home.tools_repair,tape measure,මිනුම් පටිය
+home.tools_repair,glue,ඇලවුම්
+home.tools_repair,paintbrush,තීන්ත බුරුසුව
+home.tools_repair,sandpaper,වැලි කඩදාසි
+home.tools_repair,spirit level,මට්ටම් මිනුම
+home.tools_repair,flashlight,විදුලි පන්දම
+home.tools_repair,extension cord,දිගු කේබලය
+home.tools_repair,spanner,ස්පැනරය
+home.tools_repair,chisel,
+home.tools_repair,shovel,උදැල්ල
+home.tools_repair,rope,ලණුව
+home.tools_repair,repair,අලුත්වැඩියාව
+home.electronics,television,රූපවාහිනිය
+home.electronics,remote control,දුරස්ථ පාලකය
+home.electronics,computer,පරිගණකය
+home.electronics,laptop,ලැප්ටොප් පරිගණකය
+home.electronics,tablet,ටැබ්ලටය
+home.electronics,mobile phone,ජංගම දුරකථනය
+home.electronics,charger,ආරෝපකය
+home.electronics,battery,බැටරිය
+home.electronics,headset,හෙඩ්ෆෝන්
+home.electronics,keyboard,යතුරු පුවරුව
+home.electronics,computer mouse,මූසිකය
+home.electronics,monitor,මොනිටරය
+home.electronics,printer,මුද්‍රණ යන්ත්‍රය
+home.electronics,camera,කැමරාව
+home.electronics,router,රවුටරය
+home.electronics,cable,කේබලය
+home.electronics,plug,ප්ලග් එක
+home.electronics,socket,සොකට්ටුව
+home.electronics,switch,ස්විචය
+home.electronics,power bank,පවර් බැංකුව
+home.electronics,speaker,ස්පීකරය
+home.electronics,display,සංදර්ශකය
+home.electronics,flash drive,ෆ්ලෑෂ් ඩ්‍රයිවය
+home.electronics,smart watch,ස්මාර්ට් ඔරලෝසුව
+home.bedding_laundry,pillow,කොට්ටය
+home.bedding_laundry,blanket,ඇඳ ඇතිරිල්ල
+home.bedding_laundry,bed sheet,ඇඳ රෙද්ද
+home.bedding_laundry,mattress,මෙට්ටය
+home.bedding_laundry,quilt,රෙදි පොරවනය
+home.bedding_laundry,pillowcase,කොට්ට උර
+home.bedding_laundry,duvet,ඝන පොරවනය
+home.bedding_laundry,detergent,සබන් කුඩු
+home.bedding_laundry,washing machine,රෙදි සෝදන යන්ත්‍රය
+home.bedding_laundry,clothesline,රෙදි වැල
+home.bedding_laundry,clothes peg,රෙදි ක්ලිප්පුව
+home.bedding_laundry,iron,ඉස්ත්‍රිපෙට්ටිය
+home.bedding_laundry,ironing board,ඉස්ත්‍රි කරන ලෑල්ල
+home.bedding_laundry,laundry basket,රෙදි කූඩය
+home.bedding_laundry,fabric softener,රෙදි මෘදු කරන දියර
+home.bedding_laundry,stain,ලප
+home.bedding_laundry,dryer,වේළනය
+home.bedding_laundry,folded clothes,නවන ලද රෙදි
+home.bedding_laundry,bed cover,ඇඳ ආවරණය
+home.bedding_laundry,prayer mat,යාච්ඤා පැදුර
+home.cooking_tools,pot,මුට්ටිය
+home.cooking_tools,pan,හැලිය
+home.cooking_tools,frying pan,තාච්චිය
+home.cooking_tools,kettle,කේතලය
+home.cooking_tools,ladle,ලොකු හැන්ද
+home.cooking_tools,spatula,තැටි හැන්ද
+home.cooking_tools,whisk,විස්ක් එක
+home.cooking_tools,grater,ගාන්නා
+home.cooking_tools,colander,පෙරණය
+home.cooking_tools,cutting board,කපන ලෑල්ල
+home.cooking_tools,rolling pin,රෝලිං පින් එක
+home.cooking_tools,measuring cup,මිනුම් කෝප්පය
+home.cooking_tools,pressure cooker,පීඩන උදුන
+home.cooking_tools,teapot,තේ කේතලය
+home.cooking_tools,tongs,අඬුව
+home.cooking_tools,peeler,පොතු ගලවනය
+home.cooking_tools,baking tray,බේක් කරන තැටිය
+home.cooking_tools,lid,පියනය
+home.cooking_tools,mortar and pestle,වංගෙඩිය
+home.cooking_tools,oven mitt,උදුන අත්වැසුම
+home.cooking_tools,blender,බ්ලෙන්ඩරය
+home.cooking_tools,strainer,පෙරහන
+home.cooking_tools,apron,ඇප්‍රොන් එක
+home.doors_windows,door,දොර
+home.doors_windows,window,ජනේලය
+home.doors_windows,handle,හසුරුව
+home.doors_windows,lock,අගුල
+home.doors_windows,key,යතුර
+home.doors_windows,doorbell,දොර සීනුව
+home.doors_windows,hinge,දොර සන්ධිය
+home.doors_windows,gate,ගේට්ටුව
+home.doors_windows,glass,වීදුරුව
+home.doors_windows,curtain rod,තිර දණ්ඩ
+home.doors_windows,shutter,ජනේල වහනය
+home.doors_windows,doorway,දොරටුව
+home.doors_windows,frame,රාමුව
+home.doors_windows,screen door,දැල් දොර
+home.doors_windows,blinds,බ්ලයින්ඩ්ස්
+home.doors_windows,peephole,බැලීමේ සිදුර
+home.doors_windows,latch,අගුලු දණ්ඩ
+home.doors_windows,knock,තට්ටු කිරීම
+home.decor_light,lamp,ලාම්පුව
+home.decor_light,light bulb,විදුලි බල්බය
+home.decor_light,chandelier,සැන්ඩිලියරය
+home.decor_light,candle,ඉටිපන්දම
+home.decor_light,vase,මල් බඳුන
+home.decor_light,picture frame,පින්තූර රාමුව
+home.decor_light,painting,සිතුවම
+home.decor_light,wallpaper,බිත්ති කඩදාසි
+home.decor_light,clock,ඔරලෝසුව
+home.decor_light,rug,පැදුර
+home.decor_light,flower pot,මල් පොච්චිය
+home.decor_light,night light,රාත්‍රී ආලෝකය
+home.decor_light,lantern,ලන්තෑරුම
+home.decor_light,shade,ලාම්පු ආවරණය
+home.decor_light,ornament,ආභරණය
+home.decor_light,sunlight,හිරු එළිය
+home.decor_light,shadow,සෙවණැල්ල
+home.decor_light,bright,දීප්තිමත්
+home.decor_light,dim,අඳුරු
+life.drinks,water,වතුර
+life.drinks,juice,යුෂ
+life.drinks,tea,තේ
+life.drinks,coffee,කෝපි
+life.drinks,milk,කිරි
+life.drinks,lemonade,ලෙමන් පානය
+life.drinks,orange juice,දොඩම් යුෂ
+life.drinks,apple juice,ඇපල් යුෂ
+life.drinks,mineral water,ඛනිජ ජලය
+life.drinks,sparkling water,වායුසහිත ජලය
+life.drinks,soda,සෝඩා
+life.drinks,smoothie,ස්මූතිය
+life.drinks,milkshake,මිල්ක්ෂේක්
+life.drinks,green tea,කොළ තේ
+life.drinks,mint tea,මින්ට් තේ
+life.drinks,hot chocolate,උණු චොකලට්
+life.drinks,buttermilk,මෝරු
+life.drinks,yogurt drink,යෝගට් පානය
+life.drinks,coconut water,කුරුම්බා වතුර
+life.drinks,pomegranate juice,දෙලුම් යුෂ
+life.drinks,carrot juice,කැරට් යුෂ
+life.drinks,ice,අයිස්
+life.drinks,cold drink,සීතල පානය
+life.drinks,hot drink,උණු පානය
+life.drinks,thirsty,පිපාසයි
+life.dairy_bakery,bread,පාන්
+life.dairy_bakery,butter,බටර්
+life.dairy_bakery,cheese,චීස්
+life.dairy_bakery,yogurt,යෝගට්
+life.dairy_bakery,cream,ක්‍රීම්
+life.dairy_bakery,cake,කේක්
+life.dairy_bakery,biscuit,බිස්කට්
+life.dairy_bakery,toast,ටෝස්ට්
+life.dairy_bakery,bun,බනිස්
+life.dairy_bakery,croissant,ක්‍රොසන්ට්
+life.dairy_bakery,flour,පිටි
+life.dairy_bakery,dough,පිටි ද්‍රව්‍ය
+life.dairy_bakery,bakery,බේකරිය
+life.dairy_bakery,pie,පයි
+life.dairy_bakery,muffin,මෆින්
+life.dairy_bakery,baguette,බැගට්
+life.dairy_bakery,flatbread,පැතලි රොටි
+life.dairy_bakery,fresh cheese,අළුත් චීස්
+life.dairy_bakery,ghee,ගිතෙල්
+life.dairy_bakery,cream cheese,ක්‍රීම් චීස්
+life.dairy_bakery,sliced bread,පෙති කළ පාන්
+life.dairy_bakery,whole wheat bread,සම්පූර්ණ ධාන්‍ය පාන්
+life.dairy_bakery,egg,බිත්තරය
+life.dairy_bakery,baked,බේක් කළ
+life.meat_fish,chicken,කුකුල් මස්
+life.meat_fish,beef,ගව මස්
+life.meat_fish,lamb,බැටළු පැටවා මස්
+life.meat_fish,mutton,බැටළු මස්
+life.meat_fish,fish,මාළු
+life.meat_fish,shrimp,ඉස්සන්
+life.meat_fish,tuna,බලයා
+life.meat_fish,salmon,සැමන්
+life.meat_fish,minced meat,කුට්ටි කළ මස්
+life.meat_fish,meatball,මස් බෝල
+life.meat_fish,kebab,කබාබ්
+life.meat_fish,grilled chicken,ගිනි පුච්චූ කුකුල්
+life.meat_fish,roast,පුළුස්සන ලද මස්
+life.meat_fish,steak,ස්ටේක්
+life.meat_fish,liver,අක්මාව
+life.meat_fish,turkey,ටර්කි
+life.meat_fish,sardine,සාඩින්
+life.meat_fish,crab,කකුළුවා
+life.meat_fish,fish fillet,මාළු පෙත්ත
+life.meat_fish,bone broth,ඇට සුප්
+life.meat_fish,halal meat,හලාල් මස්
+life.meat_fish,fresh fish,නැවුම් මාළු
+life.meat_fish,frozen meat,ශීත කළ මස්
+life.meat_fish,butcher,කසාප්පුකරු
+life.sweets_snacks,chocolate,චොකලට්
+life.sweets_snacks,candy,රසකැවිලි
+life.sweets_snacks,ice cream,අයිස්ක්‍රීම්
+life.sweets_snacks,cookie,කුකීස්
+life.sweets_snacks,chips,චිප්ස්
+life.sweets_snacks,popcorn,පොප්කෝන්
+life.sweets_snacks,nuts,ගෙඩි වර්ග
+life.sweets_snacks,almond,බාදම්
+life.sweets_snacks,peanut,රට කජු
+life.sweets_snacks,cashew,කජු
+life.sweets_snacks,raisin,වියළි මිදි
+life.sweets_snacks,dates,ඉඳි
+life.sweets_snacks,honey,මී පැණි
+life.sweets_snacks,jam,ජෑම්
+life.sweets_snacks,pudding,පුඩිං
+life.sweets_snacks,sweet,පැණිරස
+life.sweets_snacks,baklava,බක්ලාවා
+life.sweets_snacks,donut,ඩෝනට්
+life.sweets_snacks,dried fruit,වියළි පළතුරු
+life.sweets_snacks,granola,ග්‍රැනෝලා
+life.sweets_snacks,pancake,පෑන්කේක්
+life.sweets_snacks,snack,කෙටි කෑම
+life.sweets_snacks,sugar,සීනි
+life.sweets_snacks,sweetness,පැණිරස බව
+life.sweets_snacks,dessert,අතුරුපස
+life.cooking_methods,boil,තම්බන්න
+life.cooking_methods,fry,බදින්න
+life.cooking_methods,bake,බේක් කරන්න
+life.cooking_methods,grill,ගිනි මත පුළුස්සන්න
+life.cooking_methods,steam,වාෂ්ප කරන්න
+life.cooking_methods,roast,බැදගන්න
+life.cooking_methods,stir,කලවම් කරන්න
+life.cooking_methods,chop,කපන්න
+life.cooking_methods,slice,පෙති කපන්න
+life.cooking_methods,peel,ලෙලි ඉවත් කරන්න
+life.cooking_methods,mix,මිශ්‍ර කරන්න
+life.cooking_methods,knead,ගුලි කරන්න
+life.cooking_methods,pour,වත් කරන්න
+life.cooking_methods,season,රස කරන්න
+life.cooking_methods,wash vegetables,එළවළු සෝදන්න
+life.cooking_methods,cook,පිසින්න
+life.cooking_methods,heat,රත් කරන්න
+life.cooking_methods,cool down,සිසිල් කරන්න
+life.cooking_methods,taste,රස බලන්න
+life.cooking_methods,serve,පිළිගන්වන්න
+life.cooking_methods,stew,ස්ටූ කරන්න
+life.cooking_methods,sprinkle,ඉසින්න
+life.cooking_methods,cut into cubes,කැට කපන්න
+life.cooking_methods,cooked,පිසූ
+life.restaurant,restaurant,අවන්හල
+life.restaurant,menu,ආහාර ලැයිස්තුව
+life.restaurant,waiter,වේටර්
+life.restaurant,bill,බිල
+life.restaurant,table for two,දෙදෙනාට මේසයක්
+life.restaurant,order,ඇණවුම
+life.restaurant,breakfast,උදේ ආහාරය
+life.restaurant,lunch,දිවා ආහාරය
+life.restaurant,dinner,රාත්‍රී ආහාරය
+life.restaurant,starter,ආරම්භක ආහාරය
+life.restaurant,main course,ප්‍රධාන ආහාරය
+life.restaurant,tip,ටිප්ස්
+life.restaurant,napkin,නැප්කින්
+life.restaurant,plate,පිඟාන
+life.restaurant,fork,ගෑරුප්පුව
+life.restaurant,spoon,හැන්ද
+life.restaurant,knife,පිහිය
+life.restaurant,cup,කෝප්පය
+life.restaurant,bowl,පාත්‍රය
+life.restaurant,reservation,වෙන් කිරීම
+life.restaurant,delicious,රසවත්
+life.restaurant,hungry,බඩගිනි
+life.restaurant,full,කෑමෙන් ඇති
+life.restaurant,takeaway,රැගෙන යාමට
+life.restaurant,chef,සූපවේදියා
+life.personal_care,soap,සබන්
+life.personal_care,shampoo,ෂැම්පු
+life.personal_care,toothbrush,දත් බුරුසුව
+life.personal_care,toothpaste,දත් පේස්ට්
+life.personal_care,towel,තුවාය
+life.personal_care,comb,චීප්පුව
+life.personal_care,razor,රේසරය
+life.personal_care,perfume,සුවඳ විලවුන්
+life.personal_care,lotion,ලෝෂන්
+life.personal_care,sunscreen,හිරු ආවරණය
+life.personal_care,nail clipper,නිය කපනය
+life.personal_care,tissue,ටිෂූ
+life.personal_care,deodorant,ඩියෝඩරන්ට්
+life.personal_care,hair oil,හිස තෙල්
+life.personal_care,cotton,කපු
+life.personal_care,mouthwash,කට සේදීමේ දියර
+life.personal_care,miswak,
+life.personal_care,face wash,මුහුණ සේදීමේ දියර
+life.personal_care,hand wash,අත් සේදීමේ දියර
+life.personal_care,bath,නැහැවීම
+life.personal_care,haircut,කොණ්ඩය කැපීම
+life.personal_care,beard,රැවුල
+life.personal_care,clean hands,පිරිසිදු අත්
+life.personal_care,hygiene,සනීපාරක්ෂාව
+life.personal_care,mirror,දර්පණය
+life.medical,medicine,බෙහෙත්
+life.medical,tablet,පෙති
+life.medical,syrup,සිරප්
+life.medical,injection,එන්නත
+life.medical,bandage,වෙළුම්පට්ටිය
+life.medical,thermometer,උෂ්ණත්වමානය
+life.medical,fever,උණ
+life.medical,cough,කැස්ස
+life.medical,cold,සෙම්ප්‍රතිශ්‍යාව
+life.medical,headache,හිසරදය
+life.medical,stomachache,බඩේ වේදනාව
+life.medical,toothache,දත් කැක්කුම
+life.medical,pain,වේදනාව
+life.medical,wound,තුවාලය
+life.medical,first aid,ප්‍රථමාධාර
+life.medical,ambulance,ගිලන් රථය
+life.medical,pharmacy,ඖෂධ ශාලාව
+life.medical,nurse,හෙදිය
+life.medical,dentist,දන්ත වෛද්‍යවරයා
+life.medical,patient,රෝගියා
+life.medical,prescription,බෙහෙත් වට්ටෝරුව
+life.medical,surgery,ශල්‍යකර්මය
+life.medical,recovery,සුවය
+life.medical,healthy,නිරෝගී
+life.personality,kind,කරුණාවන්ත
+life.personality,honest,අවංක
+life.personality,brave,නිර්භීත
+life.personality,patient,ඉවසිලිවන්ත
+life.personality,polite,ආචාරශීලී
+life.personality,generous,ත්‍යාගශීලී
+life.personality,funny,විහිළු සහගත
+life.personality,smart,බුද්ධිමත්
+life.personality,shy,ලජ්ජාශීලී
+life.personality,lazy,කම්මැලි
+life.personality,hardworking,කඩිසර
+life.personality,calm,සන්සුන්
+life.personality,curious,කුතුහලයෙන් පිරි
+life.personality,careful,පරිස්සම්කාරී
+life.personality,creative,නිර්මාණශීලී
+life.personality,modest,නිහතමානී
+life.personality,trustworthy,විශ්වාසවන්ත
+life.personality,friendly,මිත්‍රශීලී
+life.personality,determined,අධිෂ්ඨානශීලී
+life.personality,grateful,කෘතඥ
+life.personality,stubborn,මුරණ්ඩු
+life.personality,responsible,වගකිවයුතු
+life.personality,selfish,ආත්මාර්ථකාමී
+life.personality,cheerful,ප්‍රසන්න
+life.relationships,friend,මිතුරා
+life.relationships,neighbor,අසල්වැසියා
+life.relationships,colleague,සේවා සගයා
+life.relationships,classmate,පංති සගයා
+life.relationships,teacher,ගුරුවරයා
+life.relationships,guest,අමුත්තා
+life.relationships,host,සත්කාරකයා
+life.relationships,relative,ඥාතියා
+life.relationships,cousin,ඥාති සහෝදරයා
+life.relationships,uncle,මාමා
+life.relationships,aunt,නැන්දා
+life.relationships,grandfather,සීයා
+life.relationships,grandmother,ආච්චි
+life.relationships,nephew,බෑණා
+life.relationships,niece,බැණනිය
+life.relationships,twin,නිවුන්
+life.relationships,husband,සැමියා
+life.relationships,wife,බිරිඳ
+life.relationships,in-laws,විවාහ ඥාතීන්
+life.relationships,stranger,ආගන්තුකයා
+life.relationships,community,ප්‍රජාව
+life.relationships,trust,විශ්වාසය
+life.relationships,help,උදව්ව
+life.relationships,visit,පැමිණීම
+life.relationships,promise,පොරොන්දුව
+life.shopping,shop,කඩය
+life.shopping,market,පොළ
+life.shopping,supermarket,සුපිරි වෙළඳසැල
+life.shopping,price,මිල
+life.shopping,discount,වට්ටම
+life.shopping,cash,මුදල්
+life.shopping,credit card,ණය කාඩ්පත
+life.shopping,receipt,රිසිට්පත
+life.shopping,basket,කූඩය
+life.shopping,shopping cart,සාප්පු කරත්තය
+life.shopping,cashier,මුදල් අයකැමි
+life.shopping,customer,ගනුදෙනුකරු
+life.shopping,seller,විකුණුම්කරු
+life.shopping,buy,මිල දී ගන්න
+life.shopping,sell,විකුණන්න
+life.shopping,pay,ගෙවන්න
+life.shopping,change,ඉතිරි මුදල
+life.shopping,expensive,මිල අධික
+life.shopping,cheap,ලාභ
+life.shopping,size,ප්‍රමාණය
+life.shopping,fit,ගැළපෙන්න
+life.shopping,bag,බෑගය
+life.shopping,shopping list,සාප්පු ලැයිස්තුව
+life.shopping,open,විවෘත
+life.shopping,closed,වසා ඇත
+life.hobbies,reading,කියවීම
+life.hobbies,drawing,චිත්‍ර ඇඳීම
+life.hobbies,painting,සිතුවම් කිරීම
+life.hobbies,photography,ඡායාරූප ශිල්පය
+life.hobbies,gardening,උද්‍යාන වගාව
+life.hobbies,cooking,ආහාර පිසීම
+life.hobbies,fishing,මාළු ඇල්ලීම
+life.hobbies,hiking,කඳු නැගීම
+life.hobbies,cycling,බයිසිකල් පැදීම
+life.hobbies,swimming,පිහිනීම
+life.hobbies,chess,චෙස්
+life.hobbies,puzzle,ප්‍රහේලිකාව
+life.hobbies,collecting,එකතු කිරීම
+life.hobbies,knitting,ගෙතීම
+life.hobbies,sewing,මැසීම
+life.hobbies,writing,ලිවීම
+life.hobbies,calligraphy,අක්ෂර කලාව
+life.hobbies,travel,සංචාරය
+life.hobbies,camping,කඳවුරු බැඳීම
+life.hobbies,football,පාපන්දු
+life.hobbies,cricket,ක්‍රිකට්
+life.hobbies,badminton,බැඩ්මින්ටන්
+life.hobbies,volunteering,ස්වේච්ඡා සේවය
+life.hobbies,learning,ඉගෙනීම
+life.kids_play,toy,සෙල්ලම් බඩුව
+life.kids_play,ball,බෝලය
+life.kids_play,doll,බෝනික්කා
+life.kids_play,puzzle piece,ප්‍රහේලිකා කැබැල්ල
+life.kids_play,building blocks,ගොඩනැගිලි කුට්ටි
+life.kids_play,slide,ලිස්සන තහඩුව
+life.kids_play,swing,ඔංචිල්ල
+life.kids_play,playground,ක්‍රීඩා පිටිය
+life.kids_play,kite,සරුංගලය
+life.kids_play,balloon,බැලූනය
+life.kids_play,crayon,ක්‍රේයොන්
+life.kids_play,coloring book,වර්ණ ගැන්වීමේ පොත
+life.kids_play,story,කතාව
+life.kids_play,hide and seek,සැඟවුම් ක්‍රීඩාව
+life.kids_play,jump rope,පැනීමේ ලණුව
+life.kids_play,marbles,වීදුරු ගෝලි
+life.kids_play,toy car,සෙල්ලම් කාර් එක
+life.kids_play,sandbox,වැලි පෙට්ටිය
+life.kids_play,bicycle,බයිසිකලය
+life.kids_play,play,සෙල්ලම් කරන්න
+life.kids_play,laugh,හිනා වන්න
+life.kids_play,race,තරඟය
+life.kids_play,game,ක්‍රීඩාව
+life.kids_play,team,කණ්ඩායම
+life.appearance,tall,උස
+life.appearance,short,මිටි
+life.appearance,thin,කෙට්ටු
+life.appearance,strong,ශක්තිමත්
+life.appearance,young,තරුණ
+life.appearance,old,මහලු
+life.appearance,beautiful,ලස්සන
+life.appearance,handsome,රූපවත්
+life.appearance,neat,පිළිවෙළ
+life.appearance,black hair,කළු කොණ්ඩය
+life.appearance,long hair,දිගු කොණ්ඩය
+life.appearance,curly hair,රැලි කොණ්ඩය
+life.appearance,brown eyes,දුඹුරු ඇස්
+life.appearance,smile,සිනහව
+life.appearance,glasses,කණ්ණාඩි
+life.appearance,hat,තොප්පිය
+life.appearance,scarf,ගෙල පටිය
+life.appearance,clean clothes,පිරිසිදු ඇඳුම්
+life.appearance,pale,සුදුමැලි
+life.appearance,tanned,තඹ පැහැ
+life.appearance,wrinkle,රැළි
+life.appearance,face,මුහුණ
+life.appearance,height,උසමිනුම
+life.appearance,weight,බර
+life.senses,sight,ඇස් පෙනීම
+life.senses,hearing,ඇසීම
+life.senses,smell,ඝ්‍රාණය
+life.senses,taste,රස විඳීම
+life.senses,touch,ස්පර්ශය
+life.senses,see,බලන්න
+life.senses,hear,අසන්න
+life.senses,feel,දැනෙන්න
+life.senses,loud noise,ඝෝෂාව
+life.senses,silence,නිශ්ශබ්දතාව
+life.senses,sweet taste,පැණි රස
+life.senses,bitter,කටුක
+life.senses,salty,ලුණු රස
+life.senses,sour taste,ඇඹුල්
+life.senses,soft,මෘදු
+life.senses,rough,රළු
+life.senses,smooth,සුමට
+life.senses,hot,උණුසුම්
+life.senses,cold,සීතල
+life.senses,fragrant,සුවඳ
+life.senses,bright light,දීප්තිමත් ආලෝකය
+life.senses,sound,ශබ්දය
+life.senses,color,වර්ණය
+life.senses,blurry,නොපැහැදිලි
+study.subjects,mathematics,ගණිතය
+study.subjects,science,විද්‍යාව
+study.subjects,physics,භෞතික විද්‍යාව
+study.subjects,chemistry,රසායන විද්‍යාව
+study.subjects,biology,ජීව විද්‍යාව
+study.subjects,history,ඉතිහාසය
+study.subjects,geography,භූගෝල විද්‍යාව
+study.subjects,language,භාෂාව
+study.subjects,literature,සාහිත්‍යය
+study.subjects,grammar,ව්‍යාකරණ
+study.subjects,art,කලාව
+study.subjects,physical education,ශාරීරික අධ්‍යාපනය
+study.subjects,computer science,පරිගණක විද්‍යාව
+study.subjects,economics,ආර්ථික විද්‍යාව
+study.subjects,philosophy,දර්ශනය
+study.subjects,psychology,මනෝවිද්‍යාව
+study.subjects,medicine,වෛද්‍ය විද්‍යාව
+study.subjects,engineering,ඉංජිනේරු විද්‍යාව
+study.subjects,law,නීතිය
+study.subjects,astronomy,තාරකා විද්‍යාව
+study.subjects,handwriting,අත් අකුරු
+study.subjects,reading,කියවීමේ කුසලතාව
+study.subjects,spelling,අක්ෂර වින්‍යාසය
+study.subjects,subject,විෂය
+study.math,number,අංකය
+study.math,addition,එකතු කිරීම
+study.math,subtraction,අඩු කිරීම
+study.math,multiplication,ගුණ කිරීම
+study.math,division,බෙදීම
+study.math,fraction,භාග
+study.math,decimal,දශම
+study.math,percentage,ප්‍රතිශතය
+study.math,equation,සමීකරණය
+study.math,angle,කෝණය
+study.math,triangle,ත්‍රිකෝණය
+study.math,square,සමචතුරස්‍රය
+study.math,circle,වෘත්තය
+study.math,rectangle,සෘජුකෝණාස්‍රය
+study.math,line,රේඛාව
+study.math,area,වර්ගඵලය
+study.math,perimeter,පරිමිතිය
+study.math,volume,පරිමාව
+study.math,average,සාමාන්‍යය
+study.math,zero,බිංදුව
+study.math,even number,ඉරට්ටේ සංඛ්‍යාව
+study.math,odd number,ඔත්තේ සංඛ්‍යාව
+study.math,total,මුළු එකතුව
+study.math,calculate,ගණනය කරන්න
+study.science_lab,experiment,පරීක්ෂණය
+study.science_lab,microscope,අන්වීක්ෂය
+study.science_lab,test tube,පරීක්ෂණ නළය
+study.science_lab,beaker,බීකරය
+study.science_lab,magnet,චුම්බකය
+study.science_lab,atom,පරමාණුව
+study.science_lab,molecule,අණුව
+study.science_lab,energy,ශක්තිය
+study.science_lab,force,බලය
+study.science_lab,gravity,ගුරුත්වාකර්ෂණය
+study.science_lab,electricity,විදුලිය
+study.science_lab,circuit,පරිපථය
+study.science_lab,temperature,උෂ්ණත්වය
+study.science_lab,measurement,මැනීම
+study.science_lab,scale,පරිමාණය
+study.science_lab,result,ප්‍රතිඵලය
+study.science_lab,hypothesis,උපකල්පනය
+study.science_lab,observation,නිරීක්ෂණය
+study.science_lab,liquid,ද්‍රව
+study.science_lab,solid,ඝන
+study.science_lab,gas,වායුව
+study.science_lab,oxygen,ඔක්සිජන්
+study.science_lab,cell,සෛලය
+study.science_lab,laboratory,විද්‍යාගාරය
+study.computing,program,වැඩසටහන
+study.computing,software,මෘදුකාංගය
+study.computing,hardware,දෘඩාංගය
+study.computing,file,ගොනුව
+study.computing,folder,ෆෝල්ඩරය
+study.computing,password,මුරපදය
+study.computing,internet,අන්තර්ජාලය
+study.computing,website,වෙබ් අඩවිය
+study.computing,email,ඊමේල්
+study.computing,download,බාගත කරන්න
+study.computing,upload,උඩුගත කරන්න
+study.computing,search,සොයන්න
+study.computing,click,ක්ලික් කරන්න
+study.computing,data,දත්ත
+study.computing,code,කේතය
+study.computing,application,යෙදුම
+study.computing,network,ජාලය
+study.computing,virus,වයිරසය
+study.computing,backup,උපස්ථය
+study.computing,update,යාවත්කාලීන කිරීම
+study.computing,account,ගිණුම
+study.computing,link,සබැඳිය
+study.computing,save,සුරකින්න
+study.computing,delete,මකන්න
+study.phone_comm,phone call,දුරකථන ඇමතුම
+study.phone_comm,message,පණිවිඩය
+study.phone_comm,text message,කෙටි පණිවිඩය
+study.phone_comm,contact,සම්බන්ධතාව
+study.phone_comm,phone number,දුරකථන අංකය
+study.phone_comm,signal,සංඥාව
+study.phone_comm,voicemail,හඬ තැපෑල
+study.phone_comm,video call,වීඩියෝ ඇමතුම
+study.phone_comm,ring,නාද වීම
+study.phone_comm,answer the phone,ඇමතුමට පිළිතුරු දීම
+study.phone_comm,hang up,ඇමතුම නවත්වන්න
+study.phone_comm,busy line,රේඛාව කාර්යබහුලයි
+study.phone_comm,wrong number,වැරදි අංකය
+study.phone_comm,speak slowly,හෙමින් කතා කරන්න
+study.phone_comm,repeat please,කරුණාකර නැවත කියන්න
+study.phone_comm,call back,ආපසු අමතන්න
+study.phone_comm,leave a message,පණිවිඩයක් තබන්න
+study.phone_comm,send,යවන්න
+study.phone_comm,receive,ලබා ගන්න
+study.phone_comm,attachment,ඇමුණුම
+study.phone_comm,reply,පිළිතුරු දෙන්න
+study.phone_comm,forward,ඉදිරියට යවන්න
+study.phone_comm,notification,දැනුම්දීම
+study.phone_comm,online,මාර්ගගතව
+study.adverbs,always,සැමවිටම
+study.adverbs,never,කිසිවිටෙකත් නැත
+study.adverbs,sometimes,සමහර විට
+study.adverbs,often,නිතර
+study.adverbs,usually,සාමාන්‍යයෙන්
+study.adverbs,rarely,කලාතුරකින්
+study.adverbs,now,දැන්
+study.adverbs,soon,ඉක්මනින්
+study.adverbs,already,දැනටමත්
+study.adverbs,yet,තවමත්
+study.adverbs,again,නැවත
+study.adverbs,together,එකට
+study.adverbs,quickly,වේගයෙන්
+study.adverbs,slowly,හෙමින්
+study.adverbs,carefully,පරිස්සමෙන්
+study.adverbs,well,හොඳින්
+study.adverbs,very,ඉතා
+study.adverbs,too,ඕනෑවට වඩා
+study.adverbs,almost,ආසන්නව
+study.adverbs,only,පමණක්
+study.adverbs,here,මෙතන
+study.adverbs,there,එතන
+study.adverbs,everywhere,හැමතැනම
+study.adverbs,today,අද
+study.adverbs,tomorrow,හෙට
+study.adverbs,yesterday,ඊයේ
+study.prepositions,in,තුළ
+study.prepositions,on,මත
+study.prepositions,under,යට
+study.prepositions,above,ඉහළ
+study.prepositions,between,අතර
+study.prepositions,behind,පිටුපස
+study.prepositions,in front of,ඉදිරිපිට
+study.prepositions,next to,ළඟ
+study.prepositions,near,අසල
+study.prepositions,inside,ඇතුළත
+study.prepositions,outside,පිටත
+study.prepositions,with,සමඟ
+study.prepositions,without,නැතිව
+study.prepositions,from,සිට
+study.prepositions,to,දක්වා
+study.prepositions,for,සඳහා
+study.prepositions,about,පිළිබඳව
+study.prepositions,before,පෙර
+study.prepositions,after,පසු
+study.prepositions,during,අතරතුර
+study.prepositions,until,තෙක්
+study.prepositions,across,හරහා
+study.prepositions,through,මැදින්
+study.prepositions,towards,දෙසට
+study.prepositions,around,වටේ
+study.verbs_motion,go,යන්න
+study.verbs_motion,come,එන්න
+study.verbs_motion,walk,ඇවිදින්න
+study.verbs_motion,run,දුවන්න
+study.verbs_motion,jump,පනින්න
+study.verbs_motion,climb,නගින්න
+study.verbs_motion,enter,ඇතුල් වෙන්න
+study.verbs_motion,leave,පිටවන්න
+study.verbs_motion,arrive,පැමිණෙන්න
+study.verbs_motion,return,ආපසු යන්න
+study.verbs_motion,turn,හැරෙන්න
+study.verbs_motion,stop,නවතින්න
+study.verbs_motion,follow,පිටුපස යන්න
+study.verbs_motion,go across,තරණය කරන්න
+study.verbs_motion,fall,වැටෙන්න
+study.verbs_motion,rise,නැගිටින්න
+study.verbs_motion,move,චලනය වෙන්න
+study.verbs_motion,travel,සංචාරය කරන්න
+study.verbs_motion,fly,පියාසර කරන්න
+study.verbs_motion,swim,පිහිනන්න
+study.verbs_motion,ride,පදින්න
+study.verbs_motion,drive,රිය පදවන්න
+study.verbs_motion,carry,රැගෙන යන්න
+study.verbs_motion,push,තල්ලු කරන්න
+study.verbs_motion,pull,ඇදගන්න
+study.verbs_mind,think,සිතන්න
+study.verbs_mind,know,දැන ගන්න
+study.verbs_mind,understand,තේරුම් ගන්න
+study.verbs_mind,remember,මතක තබා ගන්න
+study.verbs_mind,forget,අමතක කරන්න
+study.verbs_mind,believe,විශ්වාස කරන්න
+study.verbs_mind,decide,තීරණය කරන්න
+study.verbs_mind,imagine,පරිකල්පනය කරන්න
+study.verbs_mind,learn,ඉගෙන ගන්න
+study.verbs_mind,wonder,පුදුම වෙන්න
+study.verbs_mind,guess,අනුමාන කරන්න
+study.verbs_mind,doubt,සැක කරන්න
+study.verbs_mind,hope,බලාපොරොත්තු වෙන්න
+study.verbs_mind,want,අවශ්‍ය වෙන්න
+study.verbs_mind,need,ඇවැසි වෙන්න
+study.verbs_mind,like,කැමති වෙන්න
+study.verbs_mind,prefer,වඩා කැමති වෙන්න
+study.verbs_mind,choose,තෝරන්න
+study.verbs_mind,agree,එකඟ වෙන්න
+study.verbs_mind,disagree,එකඟ නොවෙන්න
+study.verbs_mind,focus,අවධානය යොමු කරන්න
+study.verbs_mind,notice,සැලකිල්ලට ගන්න
+study.verbs_mind,realize,වටහා ගන්න
+study.verbs_mind,consider,සලකා බලන්න
+study.business,company,සමාගම
+study.business,manager,කළමනාකරු
+study.business,employee,සේවකයා
+study.business,salary,වැටුප
+study.business,contract,ගිවිසුම
+study.business,customer service,ගනුදෙනුකරු සේවාව
+study.business,profit,ලාභය
+study.business,price list,මිල ලැයිස්තුව
+study.business,invoice,ඉන්වොයිසිය
+study.business,meeting room,රැස්වීම් කාමරය
+study.business,project,ව්‍යාපෘතිය
+study.business,deadline,අවසාන දිනය
+study.business,budget,අයවැය
+study.business,client,සේවාදායකයා
+study.business,partner,හවුල්කරු
+study.business,market,වෙළඳපොළ
+study.business,product,නිෂ්පාදනය
+study.business,service,සේවාව
+study.business,report,වාර්තාව
+study.business,goal,ඉලක්කය
+study.business,team leader,කණ්ඩායම් නායක
+study.business,interview,සම්මුඛ පරීක්ෂණය
+study.business,resume,චරිතාපදානය
+study.business,trade,වෙළඳාම
+study.documents,document,ලේඛනය
+study.documents,form,පෝරමය
+study.documents,signature,අත්සන
+study.documents,passport,විදේශ ගමන් බලපත්‍රය
+study.documents,identity card,හැඳුනුම්පත
+study.documents,certificate,සහතිකය
+study.documents,letter,ලිපිය
+study.documents,envelope,ලියුම් කවරය
+study.documents,stamp,මුද්දර
+study.documents,copy,පිටපත
+study.documents,original,මුල් පිටපත
+study.documents,application form,ඉල්ලුම්පත්‍රය
+study.documents,address,ලිපිනය
+study.documents,year of birth,උපන් වර්ෂය
+study.documents,name,නම
+study.documents,page,පිටුව
+study.documents,folder,ගොනු කවරය
+study.documents,paper,කඩදාසිය
+study.documents,pen,පෑන
+study.documents,print,මුද්‍රණය කරන්න
+study.documents,scan,ස්කෑන් කරන්න
+study.documents,fill in,පුරවන්න
+study.documents,sign,අත්සන් කරන්න
+study.documents,file,ගොනුව
+study.media_news,news,පුවත්
+study.media_news,newspaper,පුවත්පත
+study.media_news,magazine,සඟරාව
+study.media_news,radio,ගුවන් විදුලිය
+study.media_news,television channel,රූපවාහිනී නාලිකාව
+study.media_news,headline,සිරස්තලය
+study.media_news,article,ලිපි රචනාව
+study.media_news,report,වාර්තා කිරීම
+study.media_news,journalist,මාධ්‍යවේදියා
+study.media_news,interview,සම්මුඛ සාකච්ඡාව
+study.media_news,documentary,වාර්තා චිත්‍රපටය
+study.media_news,weather forecast,කාලගුණ අනාවැකිය
+study.media_news,advertisement,දැන්වීම
+study.media_news,source,මූලාශ්‍රය
+study.media_news,fact,කරුණ
+study.media_news,opinion,මතය
+study.media_news,channel,නාලිකාව
+study.media_news,podcast,පොඩ්කාස්ට්
+study.media_news,video,වීඩියෝව
+study.media_news,photo,ඡායාරූපය
+study.media_news,subscribe,දායක වෙන්න
+study.media_news,publish,ප්‍රකාශයට පත් කරන්න
+study.media_news,read the news,පුවත් කියවන්න
+study.media_news,watch,නරඹන්න
+study.media_news,broadcast,විකාශනය
+study.language_learning,word,වචනය
+study.language_learning,sentence,වාක්‍යය
+study.language_learning,letter,අක්ෂරය
+study.language_learning,alphabet,හෝඩිය
+study.language_learning,pronunciation,උච්චාරණය
+study.language_learning,meaning,අර්ථය
+study.language_learning,translation,පරිවර්තනය
+study.language_learning,dictionary,ශබ්දකෝෂය
+study.language_learning,vocabulary,වචන මාලාව
+study.language_learning,conversation,සංවාදය
+study.language_learning,question,ප්‍රශ්නය
+study.language_learning,answer,පිළිතුර
+study.language_learning,example,උදාහරණය
+study.language_learning,mistake,වැරැද්ද
+study.language_learning,correct,නිවැරදි
+study.language_learning,practice,පුහුණුව
+study.language_learning,lesson,පාඩම
+study.language_learning,accent,උච්චාරණ විලාසය
+study.language_learning,native speaker,මවු භාෂා කථිකයා
+study.language_learning,fluent,චතුර
+study.language_learning,beginner,ආරම්භකයා
+study.language_learning,advanced,උසස් මට්ටම
+study.language_learning,memorize,කටපාඩම් කරන්න
+study.language_learning,review,සමාලෝචනය
+study.exams_study,exam,විභාගය
+study.exams_study,test,ටෙස්ට් එක
+study.exams_study,grade,ශ්‍රේණිය
+study.exams_study,pass,සමත් වෙන්න
+study.exams_study,fail,අසමත් වෙන්න
+study.exams_study,homework,ගෙදර වැඩ
+study.exams_study,notebook,සටහන් පොත
+study.exams_study,textbook,පෙළ පොත
+study.exams_study,timetable,කාලසටහන
+study.exams_study,schedule,උපලේඛනය
+study.exams_study,revision,නැවත පරීක්ෂා කිරීම
+study.exams_study,score,ලකුණු
+study.exams_study,diploma,ඩිප්ලෝමාව
+study.exams_study,degree,උපාධිය
+study.exams_study,scholarship,ශිෂ්‍යත්වය
+study.exams_study,semester,වාරය
+study.exams_study,lecture,දේශනය
+study.exams_study,library,පුස්තකාලය
+study.exams_study,student,ශිෂ්‍යයා
+study.exams_study,university,විශ්වවිද්‍යාලය
+study.exams_study,school,පාසල
+study.exams_study,research,පර්යේෂණය
+study.exams_study,knowledge,දැනුම
+study.exams_study,concentrate,අවධානය තබන්න
+study.quantities,a lot,ගොඩක්
+study.quantities,a little,ටිකක්
+study.quantities,many,බොහෝ
+study.quantities,few,ස්වල්ප
+study.quantities,some,සමහර
+study.quantities,all,සියල්ල
+study.quantities,none,කිසිවක් නැත
+study.quantities,half,අඩක්
+study.quantities,quarter,කාලක්
+study.quantities,double,දෙගුණ
+study.quantities,pair,යුගලය
+study.quantities,dozen,දුසිම
+study.quantities,hundred,සියය
+study.quantities,thousand,දහස
+study.quantities,million,මිලියනය
+study.quantities,kilogram,කිලෝග්‍රෑම්
+study.quantities,gram,ග්‍රෑම්
+study.quantities,liter,ලීටරය
+study.quantities,meter,මීටරය
+study.quantities,kilometer,කිලෝමීටරය
+study.quantities,centimeter,සෙන්ටිමීටරය
+study.quantities,piece,කෑල්ල
+study.quantities,bunch,පොකුර
+study.quantities,enough,ප්‍රමාණවත්
+study.quantities,more,වැඩි
+study.quantities,less,අඩු
+study.calendar,day,දවස
+study.calendar,week,සතිය
+study.calendar,month,මාසය
+study.calendar,year,වසර
+study.calendar,Monday,සඳුදා
+study.calendar,Tuesday,අඟහරුවාදා
+study.calendar,Wednesday,බදාදා
+study.calendar,Thursday,බ්‍රහස්පතින්දා
+study.calendar,Friday,සිකුරාදා
+study.calendar,Saturday,සෙනසුරාදා
+study.calendar,Sunday,ඉරිදා
+study.calendar,weekend,සති අන්තය
+study.calendar,January,ජනවාරි
+study.calendar,February,පෙබරවාරි
+study.calendar,March,මාර්තු
+study.calendar,April,අප්‍රේල්
+study.calendar,May,මැයි
+study.calendar,June,ජූනි
+study.calendar,July,ජූලි
+study.calendar,August,අගෝස්තු
+study.calendar,September,සැප්තැම්බර්
+study.calendar,October,ඔක්තෝබර්
+study.calendar,November,නොවැම්බර්
+study.calendar,December,දෙසැම්බර්
+study.calendar,season,සෘතුව
+study.calendar,spring,වසන්තය
+study.calendar,summer,ග්‍රීෂ්මය
+study.calendar,autumn,සරත් සමය
+study.calendar,winter,ශීත සමය
+study.calendar,hour,පැය
+study.calendar,minute,මිනිත්තුව
+study.calendar,second,තත්පරය
+study.calendar,noon,මධ්‍යහ්නය
+study.calendar,midnight,මැදියම
+study.calendar,calendar,දින දර්ශනය
+study.calendar,day of the month,මාසයේ දිනය
+study.calendar,holiday,නිවාඩුව
+study.calendar,Ramadan,රමළාන්
+study.calendar,Eid,ඊද්
+world.geography,mountain,කන්ද
+world.geography,hill,ගිරිය
+world.geography,valley,නිම්නය
+world.geography,river,ගඟ
+world.geography,lake,වැව
+world.geography,sea,මුහුද
+world.geography,ocean,සාගරය
+world.geography,island,දූපත
+world.geography,desert,කාන්තාරය
+world.geography,forest,වනය
+world.geography,plain,තැනිතලාව
+world.geography,plateau,සානුව
+world.geography,coast,වෙරළ
+world.geography,beach,වෙරළ තීරය
+world.geography,waterfall,ජල ඇල්ල
+world.geography,volcano,ගිනි කන්ද
+world.geography,cave,ගුහාව
+world.geography,map,සිතියම
+world.geography,continent,මහාද්වීපය
+world.geography,north,උතුර
+world.geography,south,දකුණ
+world.geography,east,නැගෙනහිර
+world.geography,west,බටහිර
+world.geography,globe,ගෝලය
+world.water_sea,wave,රැල්ල
+world.water_sea,tide,මුහුදු වඩදිය
+world.water_sea,salt water,ලුණු වතුර
+world.water_sea,fresh water,මිරිදිය
+world.water_sea,spring,දිය උල්පත
+world.water_sea,well,ළිඳ
+world.water_sea,pond,පොකුණ
+world.water_sea,stream,දිය කඳ
+world.water_sea,rain,වැස්ස
+world.water_sea,flood,ගංවතුර
+world.water_sea,dam,වේල්ල
+world.water_sea,bay,බොක්ක
+world.water_sea,harbor,වරාය
+world.water_sea,boat,බෝට්ටුව
+world.water_sea,ship,නැව
+world.water_sea,sail,රුවල
+world.water_sea,anchor,ලංගරය
+world.water_sea,lighthouse,ප්‍රදීපාගාරය
+world.water_sea,shell,බෙල්ල
+world.water_sea,coral,කොරල්
+world.water_sea,sand,වැලි
+world.water_sea,deep,ගැඹුරු
+world.water_sea,shallow,නොගැඹුරු
+world.water_sea,drop,බිඳුව
+world.countries,country,රට
+world.countries,capital,අගනුවර
+world.countries,flag,ධජය
+world.countries,border,දේශසීමාව
+world.countries,citizen,පුරවැසියා
+world.countries,nationality,ජාතිකත්වය
+world.countries,Saudi Arabia,සෞදි අරාබිය
+world.countries,Egypt,ඊජිප්තුව
+world.countries,Jordan,ජෝර්දානය
+world.countries,Syria,සිරියාව
+world.countries,Iraq,ඉරාකය
+world.countries,Turkey,තුර්කිය
+world.countries,Iran,ඉරානය
+world.countries,India,ඉන්දියාව
+world.countries,Pakistan,පාකිස්තානය
+world.countries,Bangladesh,බංග්ලාදේශය
+world.countries,China,චීනය
+world.countries,Japan,ජපානය
+world.countries,Indonesia,ඉන්දුනීසියාව
+world.countries,Malaysia,මැලේසියාව
+world.countries,Russia,රුසියාව
+world.countries,Germany,ජර්මනිය
+world.countries,France,ප්‍රංශය
+world.countries,Spain,ස්පාඤ්ඤය
+world.countries,Italy,ඉතාලිය
+world.countries,United Kingdom,එක්සත් රාජධානිය
+world.countries,United States,ඇමරිකා එක්සත් ජනපදය
+world.countries,Canada,කැනඩාව
+world.countries,Brazil,බ්‍රසීලය
+world.countries,Nigeria,නයිජීරියාව
+world.countries,Morocco,මොරොක්කෝව
+world.countries,Australia,ඕස්ට්‍රේලියාව
+world.plants_trees,tree,ගස
+world.plants_trees,flower,මල
+world.plants_trees,rose,රෝස
+world.plants_trees,grass,තණකොළ
+world.plants_trees,leaf,කොළය
+world.plants_trees,branch,අත්ත
+world.plants_trees,root,මුල
+world.plants_trees,seed,බීජය
+world.plants_trees,trunk,කඳ
+world.plants_trees,bush,පඳුර
+world.plants_trees,palm tree,තල් ගස
+world.plants_trees,olive tree,ඔලිව් ගස
+world.plants_trees,oak,ඕක් ගස
+world.plants_trees,pine,පයින් ගස
+world.plants_trees,bamboo,උණ ගස
+world.plants_trees,cactus,කැක්ටසය
+world.plants_trees,moss,පාසි
+world.plants_trees,petal,මල් පෙත්ත
+world.plants_trees,fruit tree,පලතුරු ගස
+world.plants_trees,mango tree,අඹ ගස
+world.plants_trees,banana tree,කෙසෙල් ගස
+world.plants_trees,bloom,මල් පිපෙන්න
+world.plants_trees,grow,වැඩෙන්න
+world.plants_trees,plant,ශාකය
+world.farm,farm,ගොවිපල
+world.farm,farmer,ගොවියා
+world.farm,field,කෙත
+world.farm,crop,අස්වැන්න
+world.farm,harvest,අස්වනු නෙළීම
+world.farm,plow,හීය
+world.farm,tractor,ට්‍රැක්ටරය
+world.farm,barn,අටුව
+world.farm,irrigation,වාරිමාර්ග
+world.farm,wheat,තිරිඟු
+world.farm,rice,සහල්
+world.farm,corn,ඉරිඟු
+world.farm,barley,බාර්ලි
+world.farm,orchard,පලතුරු වතුය
+world.farm,greenhouse,හරිතාගාරය
+world.farm,fertilizer,පොහොර
+world.farm,soil,පස
+world.farm,scarecrow,කුරුලු බිය
+world.farm,well water,ළිං වතුර
+world.farm,hay,වියළි තණකොළ
+world.farm,sheep,බැටළුවා
+world.farm,cow,ගවයා
+world.farm,goat,එළුවා
+world.farm,chicken,කුකුළා
+world.space,sun,සූර්යයා
+world.space,moon,චන්ද්‍රයා
+world.space,star,තාරකාව
+world.space,planet,ග්‍රහලොව
+world.space,earth,පෘථිවිය
+world.space,Mars,අඟහරු
+world.space,Jupiter,බ්‍රහස්පති
+world.space,Saturn,සෙනසුරු
+world.space,galaxy,මන්දාකිණිය
+world.space,sky,අහස
+world.space,cloud,වලාකුළ
+world.space,comet,වල්ගා තරුව
+world.space,rocket,රොකට්ටුව
+world.space,astronaut,ගගනගාමියා
+world.space,telescope,දුරේක්ෂය
+world.space,orbit,කක්ෂය
+world.space,eclipse,ග්‍රහණය
+world.space,universe,විශ්වය
+world.space,satellite,චන්ද්‍රිකාව
+world.space,space,අභ්‍යවකාශය
+world.space,light year,ආලෝක වර්ෂය
+world.space,crescent moon,නව සඳ
+world.space,full moon,පුර සඳ
+world.space,night sky,රාත්‍රී අහස
+world.environment,nature,ස්වාභාවික පරිසරය
+world.environment,environment,පරිසරය
+world.environment,pollution,දූෂණය
+world.environment,recycling,ප්‍රතිචක්‍රීකරණය
+world.environment,waste,අපද්‍රව්‍ය
+world.environment,climate,දේශගුණය
+world.environment,energy saving,ශක්තිය ඉතිරි කිරීම
+world.environment,solar energy,සූර්ය ශක්තිය
+world.environment,wind energy,සුළං ශක්තිය
+world.environment,clean air,පිරිසිදු වාතය
+world.environment,drought,නියඟය
+world.environment,earthquake,භූමිකම්පාව
+world.environment,storm,කුණාටුව
+world.environment,protect,ආරක්ෂා කරන්න
+world.environment,save water,ජලය ඉතිරි කරන්න
+world.environment,plastic,ප්ලාස්ටික්
+world.environment,trash can,කුණු බඳුන
+world.environment,reuse,නැවත භාවිත කරන්න
+world.environment,green,කොළ
+world.environment,wildlife,වන සතුන්
+world.environment,natural resources,ස්වාභාවික සම්පත්
+world.environment,planet earth,පෘථිවි ග්‍රහලෝකය
+world.environment,temperature rise,උෂ්ණත්ව ඉහළ යාම
+world.environment,garbage,කසළ
+world.buildings_places,house,ගෙදර
+world.buildings_places,apartment,මහල් නිවාසය
+world.buildings_places,building,ගොඩනැගිල්ල
+world.buildings_places,school,පාසල
+world.buildings_places,hospital,රෝහල
+world.buildings_places,mosque,මුස්ලිම් පල්ලිය
+world.buildings_places,library,පුස්තකාලය
+world.buildings_places,bank,බැංකුව
+world.buildings_places,post office,තැපැල් කාර්යාලය
+world.buildings_places,police station,පොලිස් ස්ථානය
+world.buildings_places,fire station,ගිනි නිවන ස්ථානය
+world.buildings_places,market place,වෙළඳපොළ
+world.buildings_places,park,උද්‍යානය
+world.buildings_places,museum,කෞතුකාගාරය
+world.buildings_places,stadium,ක්‍රීඩාංගනය
+world.buildings_places,factory,කර්මාන්තශාලාව
+world.buildings_places,bakery,බේකරිය
+world.buildings_places,pharmacy,ඖෂධ ශාලාව
+world.buildings_places,university,විශ්වවිද්‍යාලය
+world.buildings_places,bridge,පාලම
+world.buildings_places,tower,කුළුණ
+world.buildings_places,castle,මාළිගාව
+world.buildings_places,village,ගම
+world.buildings_places,city,නගරය
+world.buildings_places,street,වීදිය
+world.vehicles,car,මෝටර් රථය
+world.vehicles,bus,බස් රථය
+world.vehicles,train,දුම්රිය
+world.vehicles,airplane,ගුවන් යානය
+world.vehicles,bicycle,බයිසිකලය
+world.vehicles,motorcycle,යතුරුපැදිය
+world.vehicles,truck,ට්‍රක් රථය
+world.vehicles,taxi,කුලී රථය
+world.vehicles,tram,ට්‍රෑම් රථය
+world.vehicles,metro,මෙට්‍රෝව
+world.vehicles,helicopter,හෙලිකොප්ටරය
+world.vehicles,ambulance car,ගිලන් රථය
+world.vehicles,tractor,ට්‍රැක්ටරය
+world.vehicles,scooter,ස්කූටරය
+world.vehicles,rickshaw,රික්ෂෝව
+world.vehicles,wheel,රෝදය
+world.vehicles,engine,එන්ජිම
+world.vehicles,fuel,ඉන්ධන
+world.vehicles,tire,ටයරය
+world.vehicles,steering wheel,සුක්කානම
+world.vehicles,seat belt,ආසන පටිය
+world.vehicles,brake,තිරිංගය
+world.vehicles,horn,හෝන් එක
+world.vehicles,license plate,අංක තහඩුව
+world.airport,airport,ගුවන් තොටුපළ
+world.airport,flight,ගුවන් ගමන
+world.airport,ticket,ප්‍රවේශ පත්‍රය
+world.airport,boarding pass,ගුවන් යානා ප්‍රවේශ පත්‍රය
+world.airport,luggage,ගමන් බඩු
+world.airport,suitcase,සූට්කේස් එක
+world.airport,passport control,විදේශ ගමන් බලපත්‍ර පරීක්ෂාව
+world.airport,customs,රේගුව
+world.airport,gate,පිවිසුම් දොරටුව
+world.airport,runway,ධාවන පථය
+world.airport,pilot,ගුවන් නියමුවා
+world.airport,passenger,ගමන්කරු
+world.airport,departure,පිටත්වීම
+world.airport,arrival,පැමිණීම
+world.airport,delay,ප්‍රමාදය
+world.airport,check-in,ලියාපදිංචිය
+world.airport,window seat,ජනේල අසුන
+world.airport,security check,ආරක්ෂක පරීක්ෂාව
+world.airport,visa,වීසා
+world.airport,baggage claim,ගමන් බඩු ලබා ගැනීම
+world.airport,take off,ගුවන්ගත වීම
+world.airport,land,ගොඩබැසීම
+world.airport,round trip,ආපසු යන ගමන සහිත
+world.airport,terminal,ටර්මිනලය
+world.hotel_tourism,hotel,හෝටලය
+world.hotel_tourism,room,කාමරය
+world.hotel_tourism,reception,පිළිගැනීම
+world.hotel_tourism,reservation,කාමර වෙන් කිරීම
+world.hotel_tourism,key card,යතුරු කාඩ්පත
+world.hotel_tourism,breakfast included,උදේ ආහාරය ඇතුළත්
+world.hotel_tourism,tourist,සංචාරකයා
+world.hotel_tourism,guide,මඟපෙන්වන්නා
+world.hotel_tourism,tour,චාරිකාව
+world.hotel_tourism,souvenir,සිහිවටනය
+world.hotel_tourism,postcard,තැපැල් පත
+world.hotel_tourism,sightseeing,නැරඹීම
+world.hotel_tourism,camera,කැමරාව
+world.hotel_tourism,map,ගමන් සිතියම
+world.hotel_tourism,vacation,විවේක කාලය
+world.hotel_tourism,check out,නික්මීම
+world.hotel_tourism,room for one,තනි කාමරය
+world.hotel_tourism,double room,ද්විත්ව කාමරය
+world.hotel_tourism,towel service,තුවා සේවාව
+world.hotel_tourism,elevator,ලිෆ්ට් එක
+world.hotel_tourism,view,දසුන
+world.hotel_tourism,ancient site,පුරාණ ස්ථානය
+world.hotel_tourism,travel bag,ගමන් බෑගය
+world.sports_fitness,exercise,ව්‍යායාමය
+world.sports_fitness,run,දිවීම
+world.sports_fitness,walk,ඇවිදීම
+world.sports_fitness,stretch,දිගු කිරීම
+world.sports_fitness,push-up,පුෂ්-අප්
+world.sports_fitness,sit-up,උදර ව්‍යායාමය
+world.sports_fitness,yoga,යෝග
+world.sports_fitness,gym,ව්‍යායාම ශාලාව
+world.sports_fitness,coach,පුහුණුකරු
+world.sports_fitness,team sport,කණ්ඩායම් ක්‍රීඩාව
+world.sports_fitness,match,ක්‍රීඩා තරගය
+world.sports_fitness,goal,ගෝලය
+world.sports_fitness,referee,තීරකයා
+world.sports_fitness,winner,ජයග්‍රාහකයා
+world.sports_fitness,loser,පරාජිතයා
+world.sports_fitness,medal,පදක්කම
+world.sports_fitness,tennis,ටෙනිස්
+world.sports_fitness,basketball,බාස්කට්බෝල්
+world.sports_fitness,volleyball,වොලිබෝල්
+world.sports_fitness,wrestling,මල්ලවපොර
+world.sports_fitness,archery,ඊතල විදීම
+world.sports_fitness,jogging,සෙමින් දිවීම
+world.sports_fitness,sweat,දහඩිය
+world.sports_fitness,warm up,උණුසුම් කිරීම
+world.sports_fitness,fit,යෝග්‍ය
+world.professions,doctor,වෛද්‍යවරයා
+world.professions,teacher,ගුරුවරයා
+world.professions,engineer,ඉංජිනේරුවා
+world.professions,farmer,ගොවියා
+world.professions,driver,රියදුරා
+world.professions,pilot,නියමුවා
+world.professions,nurse,හෙදිය
+world.professions,lawyer,නීතිඥයා
+world.professions,judge,විනිසුරුවරයා
+world.professions,police officer,පොලිස් නිලධාරියා
+world.professions,firefighter,ගිනි නිවන්නා
+world.professions,baker,බේකරි කරුවා
+world.professions,tailor,රෙදි මසන්නා
+world.professions,carpenter,වඩුවා
+world.professions,plumber,ජල නල කාර්මිකයා
+world.professions,electrician,විදුලි කාර්මිකයා
+world.professions,mechanic,කාර්මිකයා
+world.professions,cook,ඉවුම්පිහුම්කරු
+world.professions,shopkeeper,වෙළෙන්දා
+world.professions,accountant,ගණකාධිකාරී
+world.professions,programmer,ක්‍රමලේඛකයා
+world.professions,writer,ලේඛකයා
+world.professions,artist,කලාකරුවා
+world.professions,scientist,විද්‍යාඥයා
+world.professions,pharmacist,ඖෂධවේදියා
+world.workplace_tools,computer desk,පරිගණක මේසය
+world.workplace_tools,stapler,ස්ටේප්ලරය
+world.workplace_tools,scissors,කතුර
+world.workplace_tools,ruler,කෝදුව
+world.workplace_tools,pencil,පැන්සල
+world.workplace_tools,eraser,මකනය
+world.workplace_tools,marker,මාකරය
+world.workplace_tools,notepad,සටහන් පුවරුව
+world.workplace_tools,calculator,ගණක යන්ත්‍රය
+world.workplace_tools,whiteboard,සුදු පුවරුව
+world.workplace_tools,projector,ප්‍රක්ෂේපකය
+world.workplace_tools,photocopier,ඡායා පිටපත් යන්ත්‍රය
+world.workplace_tools,paper clip,කඩදාසි ක්ලිප්පුව
+world.workplace_tools,helmet,හෙල්මට්ටුව
+world.workplace_tools,gloves,අත්වැසුම්
+world.workplace_tools,safety glasses,ආරක්ෂිත කණ්ණාඩි
+world.workplace_tools,uniform,නිල ඇඳුම
+world.workplace_tools,badge,තිලකය
+world.workplace_tools,forklift,ෆෝක්ලිෆ්ට් එක
+world.workplace_tools,crane,ක්‍රේන් එක
+world.workplace_tools,bulldozer,බුල්ඩෝසරය
+world.workplace_tools,wheelbarrow,අත් ට්‍රොලිය
+world.workplace_tools,workbench,වැඩ මේසය
+world.safety,danger,අනතුර
+world.safety,safe,ආරක්ෂිත
+world.safety,careful,පරෙස්සම්කාරී
+world.safety,fire,ගින්න
+world.safety,fire extinguisher,ගිනි නිවනය
+world.safety,emergency exit,හදිසි පිටවීමේ දොර
+world.safety,help,සහාය
+world.safety,police,පොලිසිය
+world.safety,warning,අවවාදය
+world.safety,alarm,අනතුරු ඇඟවීම
+world.safety,first aid kit,ප්‍රථමාධාර කට්ටලය
+world.safety,seat belt safety,ආසන පටිය පැළඳීම
+world.safety,helmet safety,හෙල්මට් පැළඳීම
+world.safety,crosswalk,මාර්ග හරස් ඉරි
+world.safety,traffic light,ගමනාගමන සංඥා
+world.safety,red light,රතු එළිය
+world.safety,green light,කොළ එළිය
+world.safety,speed limit,වේග සීමාව
+world.safety,accident,රිය අනතුර
+world.safety,lost,අතරමං වූ
+world.safety,slippery,ලිස්සන
+world.safety,do not touch,අත නොතබන්න
+world.safety,no entry,ඇතුල් වීම තහනම්
+world.safety,careful driving,පරෙස්සමින් රිය පැදවීම
+world.directions,left,වම
+world.directions,right,දකුණු පස
+world.directions,straight,කෙළින්
+world.directions,up,ඉහළට
+world.directions,down,පහළට
+world.directions,here,මෙහි
+world.directions,there,එහි
+world.directions,far,දුර
+world.directions,near,ආසන්න
+world.directions,corner,කොනිය
+world.directions,intersection,හන්දිය
+world.directions,turn left,වමට හැරෙන්න
+world.directions,turn right,දකුණට හැරෙන්න
+world.directions,go straight,කෙළින් යන්න
+world.directions,opposite,ඉදිරිපස
+world.directions,beside,පසෙකින්
+world.directions,middle,මැද
+world.directions,where is,කොහෙද
+world.directions,distance,දුර ප්‍රමාණය
+world.directions,address,ලිපිනය
+world.directions,road sign,මාර්ග සලකුණ
+world.directions,map reading,සිතියම කියවීම
+world.directions,lost way,මඟ නැති වීම
+world.directions,route,මාර්ගය
+world.shapes_sizes,round,වටකුරු
+world.shapes_sizes,square shape,සමචතුරස්‍ර හැඩය
+world.shapes_sizes,triangle shape,ත්‍රිකෝණ හැඩය
+world.shapes_sizes,oval,ඉලිප්සාකාර
+world.shapes_sizes,star shape,තරු හැඩය
+world.shapes_sizes,straight line,සරල රේඛාව
+world.shapes_sizes,curve,වක්‍රය
+world.shapes_sizes,big,ලොකු
+world.shapes_sizes,small,පොඩි
+world.shapes_sizes,huge,විශාල
+world.shapes_sizes,tiny,කුඩා
+world.shapes_sizes,wide,පළල්
+world.shapes_sizes,narrow,පටු
+world.shapes_sizes,long,දිගු
+world.shapes_sizes,thick,මහත
+world.shapes_sizes,thin layer,තුනී ස්ථරය
+world.shapes_sizes,flat,පැතලි
+world.shapes_sizes,deep hole,ගැඹුරු සිදුර
+world.shapes_sizes,pattern,රටාව
+world.shapes_sizes,striped,ඉරි සහිත
+world.shapes_sizes,dotted,තිත් සහිත
+world.shapes_sizes,size,ප්‍රමාණය
+world.shapes_sizes,shape,හැඩය
+world.shapes_sizes,corner point,කොන් ලක්ෂ්‍යය
+world.materials,wood,දැව
+world.materials,metal,ලෝහය
+world.materials,iron metal,යකඩ
+world.materials,steel,වානේ
+world.materials,gold,රත්තරන්
+world.materials,silver,රිදී
+world.materials,copper,තඹ
+world.materials,aluminum,ඇලුමිනියම්
+world.materials,glass material,වීදුරු
+world.materials,plastic material,ප්ලාස්ටික්
+world.materials,rubber,රබර්
+world.materials,leather,සම
+world.materials,cotton fabric,කපු රෙදි
+world.materials,wool,ලොම්
+world.materials,silk,සේද
+world.materials,paper material,කඩදාසි
+world.materials,cardboard,කාඩ්බෝඩ්
+world.materials,stone,ගල
+world.materials,brick,ගඩොල
+world.materials,cement,සිමෙන්ති
+world.materials,clay,මැටි
+world.materials,concrete,කොන්ක්‍රීට්
+world.materials,marble,කිරිගරුඬ
+world.materials,ceramic,පිඟන් මැටි
+world.wild_animals,lion,සිංහයා
+world.wild_animals,tiger,ව්‍යාඝ්‍රයා
+world.wild_animals,elephant,අලියා
+world.wild_animals,bear,වලසා
+world.wild_animals,wolf,වෘකයා
+world.wild_animals,fox,නරියා
+world.wild_animals,deer,මුවා
+world.wild_animals,monkey,වඳුරා
+world.wild_animals,giraffe,ජිරාෆ්
+world.wild_animals,zebra,සීබ්‍රා
+world.wild_animals,camel,ඔටුවා
+world.wild_animals,leopard,දිවියා
+world.wild_animals,rhinoceros,රයිනෝසිරස්
+world.wild_animals,hippopotamus,හිපපොටමස්
+world.wild_animals,crocodile,කිඹුලා
+world.wild_animals,snake,සර්පයා
+world.wild_animals,turtle,ඉබ්බා
+world.wild_animals,rabbit,හාවා
+world.wild_animals,squirrel,ලේනා
+world.wild_animals,jackal,ජැකල්
+world.wild_animals,kangaroo,කැන්ගරු
+world.wild_animals,panda,පැන්ඩා
+world.wild_animals,gazelle,ගසෙල්
+world.farm_pets,cat,බළලා
+world.farm_pets,dog,බල්ලා
+world.farm_pets,horse,අශ්වයා
+world.farm_pets,donkey,බූරුවා
+world.farm_pets,cow farm,එළදෙන
+world.farm_pets,buffalo,මී හරකා
+world.farm_pets,goat farm,එළු දෙනා
+world.farm_pets,sheep farm,බැටළු දෙනා
+world.farm_pets,rooster,පිරිමි කුකුළා
+world.farm_pets,duck,තාරාවා
+world.farm_pets,goose,ගූස් කුරුල්ලා
+world.farm_pets,pigeon,පරවියා
+world.farm_pets,parrot,ගිරවා
+world.farm_pets,fish pet,ඇක්වේරියම් මාළු
+world.farm_pets,hamster,හැම්ස්ටරය
+world.farm_pets,kitten,බළල් පැටියා
+world.farm_pets,puppy,බල්ලන් පැටියා
+world.farm_pets,calf,වස්සා
+world.farm_pets,lamb animal,බැටළු පැටවා
+world.farm_pets,pet food,සුරතල් සත්ව ආහාර
+world.farm_pets,pet,සුරතල් සතා
+world.farm_pets,cage,කූඩුව
+world.farm_pets,leash,බල්ලු ලණුව
+world.birds_insects,bird,කුරුල්ලා
+world.birds_insects,eagle,රාජාලියා
+world.birds_insects,owl,බකමූණා
+world.birds_insects,sparrow,ගේ කුරුල්ලා
+world.birds_insects,crow,කපුටා
+world.birds_insects,falcon,උකුස්සා
+world.birds_insects,peacock,මොනරා
+world.birds_insects,swan,හංසයා
+world.birds_insects,ostrich,ඕස්ට්‍රිච්
+world.birds_insects,penguin,පෙන්ගුයින්
+world.birds_insects,bee,මී මැස්සා
+world.birds_insects,butterfly,සමනලයා
+world.birds_insects,ant,කුහුඹුවා
+world.birds_insects,fly,මැස්සා
+world.birds_insects,mosquito,මදුරුවා
+world.birds_insects,spider,මකුළුවා
+world.birds_insects,beetle,කුරුමිණියා
+world.birds_insects,grasshopper,පළගැටියා
+world.birds_insects,dragonfly,
+world.birds_insects,ladybug,ලේඩිබග් කෘමියා
+world.birds_insects,wing,පියාපත
+world.birds_insects,nest,කුරුළු කූඩුව
+world.birds_insects,feather,පිහාටුව
+world.birds_insects,beehive,මී වදය
+world.sea_life,fish,මාළුවා
+world.sea_life,whale,තල්මසා
+world.sea_life,dolphin,ඩොල්ෆින්
+world.sea_life,shark,මෝරා
+world.sea_life,octopus,ඔක්ටෝපසය
+world.sea_life,jellyfish,ජෙලි මාළුවා
+world.sea_life,starfish,තරු මාළුවා
+world.sea_life,seahorse,මුහුදු අශ්වයා
+world.sea_life,crab animal,කකුළුවා
+world.sea_life,lobster,ලොබ්ස්ටර්
+world.sea_life,seal,මුද්‍රා සතා
+world.sea_life,turtle sea,මුහුදු ඉබ්බා
+world.sea_life,clam,බෙල්ලා
+world.sea_life,seaweed,මුහුදු පාසි
+world.sea_life,fin,මත්ස්‍ය පියාපත
+world.sea_life,scales,කොරපොතු
+world.sea_life,gills,කරමල්
+world.sea_life,school of fish,මාළු රංචුව
+life.body_health,skin,ඇඟ සම
+life.body_health,lip,තොල
+life.body_health,forehead,නළල
+life.body_health,eyebrow,ඇහි බැම
+life.body_health,eyelash,ඇහි පිහාටු
+life.body_health,palm,අත්ල
+life.body_health,fist,මිට
+life.body_health,thumb,මාපටැඟිල්ල
+life.body_health,nail,නියපොත්ත
+life.body_health,wrist,මැණික්කටුව
+life.body_health,ankle,වළලුකර
+life.body_health,toe,පාදඟිල්ල
+life.body_health,waist,ඉණ
+life.body_health,throat,උගුර
+life.body_health,lung,පෙණහළු
+life.body_health,kidney,වකුගඩුව
+life.body_health,spine,කොඳු නාරටිය
+life.body_health,vein,නහරය
+life.body_health,tear,කඳුළු
+life.body_health,voice,හඬ
+life.relationships,man,පිරිමියා
+life.relationships,woman,ස්ත්‍රිය
+life.relationships,boy,පිරිමි ළමයා
+life.relationships,girl,ගැහැණු ළමයා
+life.relationships,baby,බිලිඳා
+life.relationships,child,ළමයා
+life.relationships,adult,වැඩිහිටියා
+life.relationships,elder,වැඩිමහල්ලා
+life.relationships,people,මිනිසුන්
+life.relationships,person,පුද්ගලයා
+life.relationships,family,පවුල
+life.relationships,parents,දෙමාපියන්
+life.relationships,brother-in-law,මස්සිනා
+life.relationships,orphan,අනාථයා
+life.relationships,widow,වැන්දඹුව
+life.relationships,leader,නායකයා
+life.relationships,member,සාමාජිකයා
+life.relationships,group,සමූහය
+life.relationships,crowd,සෙනඟ
+life.relationships,pair of friends,මිතුරු යුගලය
+study.verbs_daily,give,දෙන්න
+study.verbs_daily,take,ගන්න
+study.verbs_daily,make,සාදන්න
+study.verbs_daily,say,කියන්න
+study.verbs_daily,tell,පවසන්න
+study.verbs_daily,sit,වාඩි වෙන්න
+study.verbs_daily,stand,සිටගන්න
+study.verbs_daily,live,ජීවත් වෙන්න
+study.verbs_daily,find,සොයා ගන්න
+study.verbs_daily,lose,නැති කරගන්න
+study.verbs_daily,keep,තබා ගන්න
+study.verbs_daily,bring,ගෙන එන්න
+study.verbs_daily,show,පෙන්වන්න
+study.verbs_daily,call,කතා කරන්න
+study.verbs_daily,try,උත්සාහ කරන්න
+study.verbs_daily,use,භාවිත කරන්න
+study.verbs_daily,change,වෙනස් කරන්න
+study.verbs_daily,build,ගොඩනගන්න
+study.verbs_daily,break,කඩන්න
+study.verbs_daily,fix,හදන්න
+study.verbs_daily,cut,සිඳින්න
+study.verbs_daily,wash,සෝදන්න
+study.verbs_daily,cook meal,ආහාර පිසින්න
+study.verbs_daily,eat,කන්න
+study.verbs_daily,drink,බොන්න
+study.verbs_daily,sleep,නිදාගන්න
+study.verbs_daily,wake up,අවදි වෙන්න
+study.verbs_daily,wear,ඇඳගන්න
+study.verbs_daily,open,විවෘත කරන්න
+study.verbs_daily,close,වසන්න
+study.verbs_daily,buy,මිලට ගන්න
+study.verbs_daily,pay for,මුදල් ගෙවන්න
+study.verbs_daily,meet,හමුවෙන්න
+study.verbs_daily,visit,බලන්න යන්න
+study.verbs_daily,invite,ආරාධනා කරන්න
+study.verbs_daily,thank,ස්තූති කරන්න
+study.verbs_daily,love,ආදරය කරන්න
+study.verbs_daily,smile,සිනාසෙන්න
+study.verbs_daily,cry,අඬන්න
+study.verbs_daily,shout,කෑගසන්න
+study.verbs_daily,whisper,කොඳුරන්න
+study.verbs_daily,teach,උගන්වන්න
+study.verbs_daily,count,ගණන් කරන්න
+study.verbs_daily,draw,අඳින්න
+study.verbs_daily,sweep,අමදින්න
+study.verbs_daily,pray,යාච්ඤා කරන්න
+study.verbs_daily,rest,විවේක ගන්න
+study.verbs_daily,born,උපදින්න
+study.verbs_daily,grow up,ලොකු වෙන්න
+study.verbs_daily,die,මිය යන්න
+life.produce,grape,මිදි
+life.produce,apple,ඇපල්
+life.produce,banana,කෙසෙල්
+life.produce,mango,අඹ
+life.produce,watermelon,කොමඩු
+life.produce,melon,මෙලෝන්
+life.produce,pear,පෙයාර්
+life.produce,peach,පීච්
+life.produce,plum,ප්ලම්
+life.produce,fig,අත්තික්කා
+life.produce,pomegranate,දෙළුම්
+life.produce,strawberry,ස්ට්‍රෝබෙරි
+life.produce,guava,පේර
+life.produce,papaya,පැපොල්
+life.produce,tomato,තක්කාලි
+life.produce,potato,අර්තාපල්
+life.produce,eggplant,වම්බටු
+life.produce,cauliflower,මල් ගෝවා
+life.produce,cabbage,ගෝවා
+life.produce,peas,පීස්
+life.produce,beans,බෝංචි
+life.produce,okra,බණ්ඩක්කා
+life.produce,radish,රබු
+life.produce,beetroot,බීට්රූට්
+life.produce,pumpkin,වට්ටක්කා
+life.produce,lettuce,ලෙටිස්
+life.produce,coriander,කොත්තමල්ලි
+life.produce,parsley,පාස්ලි
+life.produce,mint,උදා
+life.produce,green chili,අමු මිරිස්
+life.spices_grains,oil,ගස් තෙල්
+life.spices_grains,salt,ලුණු
+life.spices_grains,black pepper,ගම්මිරිස්
+life.spices_grains,cumin,සූදුරු
+life.spices_grains,turmeric,කහ
+life.spices_grains,cinnamon,කුරුඳු
+life.spices_grains,cardamom,එනසාල්
+life.spices_grains,clove,කරාබුනැටි
+life.spices_grains,vinegar,විනාකිරි
+life.spices_grains,lentils,පරිප්පු
+life.spices_grains,chickpeas,කඩල
+life.spices_grains,oats,ඕට්ස්
+life.spices_grains,semolina,රව්වා
+life.spices_grains,yeast,යීස්ට්
+life.spices_grains,baking powder,බේකින් පවුඩර්
+life.spices_grains,sesame,තල
+life.spices_grains,saffron spice,කුංකුමා
+life.spices_grains,ginger root,ඉඟුරු
+life.spices_grains,garlic clove,සුදු ළූනු
+life.spices_grains,cooking oil,ආහාර තෙල්
+life.clothing,shirt,කමිසය
+life.clothing,trousers,කලිසම
+life.clothing,dress,ගවුම
+life.clothing,skirt,සායක්
+life.clothing,coat,කෝට් එක
+life.clothing,sweater,සැටර් එක
+life.clothing,belt,පටිය
+life.clothing,socks,මේස්
+life.clothing,shoes,සපත්තු
+life.clothing,sandals,සැන්ඩල්
+life.clothing,boots,බූට්ස්
+life.clothing,pocket,සාක්කුව
+life.clothing,button,බොත්තම
+life.clothing,zipper,සිප් එක
+life.clothing,sleeve,අත් කොටස
+life.clothing,collar,කරපටිය
+life.clothing,pajamas,පිජාමාව
+life.clothing,traditional dress,සාම්ප්‍රදායික ඇඳුම
+life.clothing,headscarf,හිස් ආවරණය
+life.clothing,turban,රෙදි පටිය
+life.clothing,cap,කැප් එක
+life.clothing,raincoat,වැසි කබාය
+life.clothing,gloves clothing,අත් ආවරණ
+life.clothing,umbrella,කුඩය
+life.clothing,uniform clothing,ඒකාකාර ඇඳුම
+home.furniture,sofa bed,සෝෆා ඇඳ
+home.furniture,bunk bed,දෙමහල් ඇඳ
+home.furniture,dressing table,සැරසිලි මේසය
+home.furniture,wall shelf,බිත්ති රාක්කය
+home.furniture,office chair,කාර්යාල පුටුව
+home.furniture,folding chair,නැමෙන පුටුව
+home.furniture,chest,පෙට්ටගම
+home.furniture,screen divider,බෙදුම් තිරය
+home.house_rooms,dining room,ආහාර කාමරය
+home.house_rooms,children's room,ළමා කාමරය
+home.house_rooms,prayer room,යාච්ඤා කාමරය
+home.house_rooms,terrace,ටෙරස් එක
+home.house_rooms,porch,ආලින්දය
+home.house_rooms,courtyard,මැද මිදුල
+home.house_rooms,pantry,ආහාර ගබඩාව
+home.house_rooms,stairs,පඩි
+home.house_rooms,chimney,දුම් කුලුණ
+home.house_rooms,fence,වැට
+home.tools_repair,paint,තීන්ත
+home.tools_repair,paint roller,තීන්ත රෝලරය
+home.tools_repair,wire,වයරය
+home.tools_repair,pipe,නළය
+home.tools_repair,tap,ටැප් එක
+home.tools_repair,leak,කාන්දුව
+home.tools_repair,crack,ඉරිතැලීම
+home.tools_repair,hole,සිදුර
+home.tools_repair,tool,මෙවලම
+home.tools_repair,measure,මනින්න
+home.tools_repair,tighten,තද කරන්න
+home.tools_repair,loosen,ලිහිල් කරන්න
+home.tools_repair,paint wall,බිත්තියට තීන්ත ගාන්න
+home.electronics,earphones,ඉයර්ෆෝන්
+home.electronics,microphone,මයික්‍රෆෝනය
+home.electronics,webcam,වෙබ්කැමරාව
+home.electronics,hard drive,දෘඪ තැටිය
+home.electronics,wifi,වයිෆයි
+home.electronics,bluetooth,බ්ලූටූත්
+home.electronics,touch screen,ස්පර්ශ තිරය
+home.electronics,fan,පංකාව
+home.electronics,air conditioner,වායු සමනය
+home.electronics,heater,තාපකය
+home.electronics,refrigerator,ශීතකරණය
+home.electronics,microwave,මයික්‍රෝවේව් උදුන
+home.electronics,vacuum cleaner,රික්ත ශුද්ධකය
+home.electronics,water heater,ජල තාපකය
+home.electronics,electric kettle,විදුලි කේතලය
+home.electronics,remote battery,රිමෝට් බැටරිය
+home.electronics,power cut,විදුලිය විසන්ධි වීම
+home.electronics,turn on,ක්‍රියාත්මක කරන්න
+home.electronics,turn off,නවත්වන්න
+home.electronics,charge,ආරෝපණය කරන්න
+home.electronics,plug in,සම්බන්ධ කරන්න
+life.drinks,cup of tea,තේ කෝප්පයක්
+life.drinks,cup of water,වතුර කෝප්පයක්
+life.drinks,glass,වීදුරු කෝප්පය
+life.drinks,bottle,බෝතලය
+life.drinks,jug,ජෝගුව
+life.drinks,straw,ස්ට්‍රෝ එක
+life.drinks,sugar in tea,තේ වලට සීනි
+life.drinks,black tea,සාදා තේ
+life.drinks,spiced tea,කුළුබඩු තේ
+life.drinks,sweet drink,පැණිරස පානය
+life.drinks,sip,උගුරක් බොන්න
+life.drinks,quench thirst,පිපාසය නිවන්න
+life.drinks,pour water,වතුර වත් කරන්න
+life.drinks,boiled water,තම්බපු වතුර
+life.dairy_bakery,paneer,පැනීර්
+life.dairy_bakery,naan,නාන්
+life.dairy_bakery,roti,රොටි
+life.dairy_bakery,paratha,පරාටා
+life.dairy_bakery,sandwich,සැන්ඩ්විච්
+life.dairy_bakery,pizza,පීසා
+life.dairy_bakery,cereal,ධාන්‍ය ආහාර
+life.dairy_bakery,omelette,ඔම්ලට්
+life.dairy_bakery,boiled egg,තම්බපු බිත්තරය
+life.dairy_bakery,fried egg,බැදපු බිත්තරය
+life.dairy_bakery,whipped cream,ගැස්සූ ක්‍රීම්
+life.dairy_bakery,loaf,පාන් ගෙඩිය
+life.dairy_bakery,crumb,කැබිලි
+life.dairy_bakery,crust,පාන් පොත්ත
+life.meat_fish,rice and chicken,බත් සහ කුකුළු මස්
+life.meat_fish,fish curry,මාළු කරි
+life.meat_fish,chicken breast,කුකුළු පියයුරු
+life.meat_fish,goat meat,එළු මස්
+life.meat_fish,sausage,සොසේජස්
+life.meat_fish,fresh meat,නැවුම් මස්
+life.meat_fish,fishing net,මාළු දැල
+life.meat_fish,fishbone,මාළු ඇට
+life.meat_fish,egg,බිත්තරය
+life.restaurant,waitress,වේටර් කාන්තාව
+life.restaurant,buffet,බෆේ
+life.restaurant,fast food,ඉක්මන් ආහාර
+life.restaurant,café,කැෆේ
+life.restaurant,canteen,කැන්ටිම
+life.restaurant,sweet dish,පැණිරස ආහාරය
+life.restaurant,spicy food,කුළු බඩු ඇති ආහාර
+life.restaurant,not spicy,කුළුබඩු නැති
+life.restaurant,water please,කරුණාකර වතුර
+life.restaurant,the bill please,කරුණාකර බිල
+life.restaurant,enjoy your meal,සුවෙන් අනුභව කරන්න
+life.restaurant,I am vegetarian,මම නිර්මාංශිකයෙකි
+life.restaurant,salt shaker,ලුණු බෝතලය
+life.restaurant,tray,තැටිය
+life.personal_care,shaving,රැවුල කපන්න
+life.personal_care,brushing teeth,දත් මදින්න
+life.personal_care,washing hair,හිස සෝදන්න
+life.personal_care,trimming nails,නියපොතු කපන්න
+life.personal_care,combing hair,කොණ්ඩය පීරන්න
+life.personal_care,ablution,වුළු කිරීම
+life.personal_care,bathroom mirror,නාන කාමර කණ්ණාඩිය
+life.personal_care,bath towel,නාන තුවාය
+life.personal_care,hair dryer,හිස වේළනය
+life.personal_care,cream,ක්‍රීම්
+life.personal_care,henna,මයිලාඤ්චි
+life.personal_care,kohl,කජ්ජල
+life.personal_care,oil massage,තෙල් ඉලීම
+life.medical,sick,රෝගී
+life.medical,sore throat,උගුර රිදීම
+life.medical,runny nose,නාසය දියවීම
+life.medical,sneeze,කිවිසුම
+life.medical,dizzy,කරකැවිල්ල
+life.medical,vomit,වමනය
+life.medical,diarrhea,පාචනය
+life.medical,rash,කුෂ්ඨ
+life.medical,swelling,ඉදිමීම
+life.medical,X-ray,එක්ස් කිරණ
+life.medical,vaccination,එන්නත් කිරීම
+life.medical,eye drops,ඇස් බිංදු
+life.medical,cough syrup,කැස්ස සිරප්
+life.medical,painkiller,වේදනා නාශකය
+life.medical,ointment,ආලේපනය
+life.medical,wheelchair,රෝද පුටුව
+life.medical,crutches,ආධාරක ලී
+life.medical,health,සෞඛ්‍යය
+life.medical,rest,සැහැල්ලුව
+life.shopping,bargain,මිල කතා කිරීම
+life.shopping,sale,අලෙවිය
+life.shopping,brand,වෙළඳ නාමය
+life.shopping,label,ලේබලය
+life.shopping,fresh,නැවුම්
+life.shopping,packet,පැකට්ටුව
+life.shopping,weigh,කිරන්න
+life.shopping,scale shop,තරාදිය
+life.shopping,try on,ඇඳ බලන්න
+life.shopping,fitting room,ඇඳුම් මාරු කාමරය
+life.shopping,return,ආපසු දෙන්න
+life.shopping,refund,මුදල් ආපසු ගෙවීම
+life.shopping,online shopping,මාර්ගගත සාප්පු
+life.shopping,delivery,බෙදාහැරීම
+life.shopping,order online,මාර්ගගතව ඇණවුම් කරන්න
+life.shopping,shopping mall,සාප්පු සංකීර්ණය
+life.shopping,grocery store,ආහාර සාප්පුව
+life.hobbies,reading books,පොත් කියවීම
+life.hobbies,painting pictures,චිත්‍ර අඳින්න
+life.hobbies,taking photos,ඡායාරූප ගැනීම
+life.hobbies,growing plants,ශාක වගා කිරීම
+life.hobbies,bird watching,කුරුල්ලන් නිරීක්ෂණය
+life.hobbies,walking in the park,උද්‍යානයේ ඇවිදීම
+life.hobbies,board game,පුවරු ක්‍රීඩාව
+life.hobbies,carrom,කැරම්
+life.hobbies,ludo,ලූඩෝ
+life.hobbies,jigsaw,ජිග්සෝ
+life.hobbies,embroidery,කසිකම්
+life.hobbies,pottery,මැටි භාණ්ඩ සෑදීම
+life.hobbies,woodwork,ලී වැඩ
+life.hobbies,storytelling,කතා කීම
+life.hobbies,learning languages,භාෂා ඉගෙනීම
+life.hobbies,memorizing,කටපාඩම් කිරීම
+life.hobbies,exploring,ගවේෂණය කිරීම
