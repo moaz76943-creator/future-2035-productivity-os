@@ -1,0 +1,1812 @@
+branch,en,th
+home.furniture,chair,เก้าอี้
+home.furniture,table,โต๊ะ
+home.furniture,sofa,โซฟา
+home.furniture,bed,เตียง
+home.furniture,wardrobe,ตู้เสื้อผ้า
+home.furniture,bookshelf,ชั้นหนังสือ
+home.furniture,desk,โต๊ะทำงาน
+home.furniture,drawer,ลิ้นชัก
+home.furniture,stool,เก้าอี้สตูล
+home.furniture,armchair,เก้าอี้นวม
+home.furniture,cabinet,ตู้เก็บของ
+home.furniture,shelf,ชั้นวางของ
+home.furniture,dining table,โต๊ะอาหาร
+home.furniture,coffee table,โต๊ะกลาง
+home.furniture,mirror,กระจกเงา
+home.furniture,carpet,พรม
+home.furniture,curtain,ผ้าม่าน
+home.furniture,cushion,หมอนอิง
+home.furniture,bench,ม้านั่งยาว
+home.furniture,cupboard,ตู้ครัว
+home.furniture,crib,เปลเด็ก
+home.furniture,hanger,ไม้แขวนเสื้อ
+home.furniture,shoe rack,ชั้นวางรองเท้า
+home.furniture,nightstand,โต๊ะข้างเตียง
+home.house_rooms,living room,ห้องนั่งเล่น
+home.house_rooms,bedroom,ห้องนอน
+home.house_rooms,kitchen,ห้องครัว
+home.house_rooms,bathroom,ห้องอาบน้ำ
+home.house_rooms,toilet,ห้องส้วม
+home.house_rooms,hall,ห้องโถง
+home.house_rooms,balcony,ระเบียง
+home.house_rooms,garage,โรงรถ
+home.house_rooms,attic,ห้องใต้หลังคา
+home.house_rooms,basement,ห้องใต้ดิน
+home.house_rooms,roof,หลังคา
+home.house_rooms,corridor,ทางเดินในอาคาร
+home.house_rooms,staircase,บันได
+home.house_rooms,yard,ลานบ้าน
+home.house_rooms,garden,สวน
+home.house_rooms,guest room,ห้องรับรองแขก
+home.house_rooms,study room,ห้องอ่านหนังสือ
+home.house_rooms,storeroom,ห้องเก็บของ
+home.house_rooms,laundry room,ห้องซักผ้า
+home.house_rooms,entrance,ทางเข้า
+home.house_rooms,ceiling,เพดาน
+home.house_rooms,floor,พื้น
+home.house_rooms,wall,ผนัง
+home.house_rooms,window sill,ขอบหน้าต่าง
+home.tools_repair,hammer,ค้อน
+home.tools_repair,screwdriver,ไขควง
+home.tools_repair,wrench,ประแจ
+home.tools_repair,pliers,คีม
+home.tools_repair,saw,เลื่อย
+home.tools_repair,drill,สว่าน
+home.tools_repair,nail,ตะปู
+home.tools_repair,screw,สกรู
+home.tools_repair,bolt,น็อตตัวผู้
+home.tools_repair,nut,น็อตตัวเมีย
+home.tools_repair,ladder,บันไดพาด
+home.tools_repair,toolbox,กล่องเครื่องมือ
+home.tools_repair,tape measure,ตลับเมตร
+home.tools_repair,glue,กาว
+home.tools_repair,paintbrush,แปรงทาสี
+home.tools_repair,sandpaper,กระดาษทราย
+home.tools_repair,spirit level,ระดับน้ำ
+home.tools_repair,flashlight,ไฟฉาย
+home.tools_repair,extension cord,สายต่อพ่วง
+home.tools_repair,spanner,ประแจปากตาย
+home.tools_repair,chisel,สิ่ว
+home.tools_repair,shovel,พลั่ว
+home.tools_repair,rope,เชือก
+home.tools_repair,repair,การซ่อมแซม
+home.electronics,television,โทรทัศน์
+home.electronics,remote control,รีโมตคอนโทรล
+home.electronics,computer,คอมพิวเตอร์
+home.electronics,laptop,แล็ปท็อป
+home.electronics,tablet,แท็บเล็ต
+home.electronics,mobile phone,โทรศัพท์มือถือ
+home.electronics,charger,ที่ชาร์จ
+home.electronics,battery,แบตเตอรี่
+home.electronics,headset,หูฟังพร้อมไมค์
+home.electronics,keyboard,คีย์บอร์ด
+home.electronics,computer mouse,เมาส์
+home.electronics,monitor,จอมอนิเตอร์
+home.electronics,printer,เครื่องพิมพ์
+home.electronics,camera,กล้องถ่ายรูป
+home.electronics,router,เราเตอร์
+home.electronics,cable,สายเคเบิล
+home.electronics,plug,ปลั๊ก
+home.electronics,socket,เต้ารับ
+home.electronics,switch,สวิตช์
+home.electronics,power bank,แบตสำรอง
+home.electronics,speaker,ลำโพง
+home.electronics,display,หน้าจอแสดงผล
+home.electronics,flash drive,แฟลชไดรฟ์
+home.electronics,smart watch,สมาร์ตวอตช์
+home.bedding_laundry,pillow,หมอน
+home.bedding_laundry,blanket,ผ้าห่ม
+home.bedding_laundry,bed sheet,ผ้าปูที่นอน
+home.bedding_laundry,mattress,ที่นอน
+home.bedding_laundry,quilt,ผ้านวม
+home.bedding_laundry,pillowcase,ปลอกหมอน
+home.bedding_laundry,duvet,ผ้าห่มนวมบาง
+home.bedding_laundry,detergent,ผงซักฟอก
+home.bedding_laundry,washing machine,เครื่องซักผ้า
+home.bedding_laundry,clothesline,ราวตากผ้า
+home.bedding_laundry,clothes peg,ที่หนีบผ้า
+home.bedding_laundry,iron,เตารีด
+home.bedding_laundry,ironing board,โต๊ะรีดผ้า
+home.bedding_laundry,laundry basket,ตะกร้าผ้า
+home.bedding_laundry,fabric softener,น้ำยาปรับผ้านุ่ม
+home.bedding_laundry,stain,คราบสกปรก
+home.bedding_laundry,dryer,เครื่องอบผ้า
+home.bedding_laundry,folded clothes,ผ้าที่พับแล้ว
+home.bedding_laundry,bed cover,ผ้าคลุมเตียง
+home.bedding_laundry,prayer mat,เสื่อละหมาด
+home.cooking_tools,pot,หม้อ
+home.cooking_tools,pan,กระทะ
+home.cooking_tools,frying pan,กระทะแบน
+home.cooking_tools,kettle,กาต้มน้ำ
+home.cooking_tools,ladle,ทัพพี
+home.cooking_tools,spatula,ตะหลิว
+home.cooking_tools,whisk,ที่ตีไข่
+home.cooking_tools,grater,ที่ขูด
+home.cooking_tools,colander,กระชอน
+home.cooking_tools,cutting board,เขียง
+home.cooking_tools,rolling pin,ไม้นวดแป้ง
+home.cooking_tools,measuring cup,ถ้วยตวง
+home.cooking_tools,pressure cooker,หม้ออัดแรงดัน
+home.cooking_tools,teapot,กาน้ำชา
+home.cooking_tools,tongs,ที่คีบอาหาร
+home.cooking_tools,peeler,ที่ปอกเปลือก
+home.cooking_tools,baking tray,ถาดอบ
+home.cooking_tools,lid,ฝา
+home.cooking_tools,mortar and pestle,ครกและสาก
+home.cooking_tools,oven mitt,ถุงมือจับของร้อน
+home.cooking_tools,blender,เครื่องปั่น
+home.cooking_tools,strainer,ที่กรองเล็ก
+home.cooking_tools,apron,ผ้ากันเปื้อน
+home.doors_windows,door,ประตู
+home.doors_windows,window,หน้าต่าง
+home.doors_windows,handle,ที่จับ
+home.doors_windows,lock,แม่กุญแจ
+home.doors_windows,key,ลูกกุญแจ
+home.doors_windows,doorbell,กริ่งประตู
+home.doors_windows,hinge,บานพับ
+home.doors_windows,gate,ประตูรั้ว
+home.doors_windows,glass,แผ่นกระจก
+home.doors_windows,curtain rod,ราวผ้าม่าน
+home.doors_windows,shutter,บานหน้าต่าง
+home.doors_windows,doorway,วงกบประตู
+home.doors_windows,frame,กรอบ
+home.doors_windows,screen door,ประตูมุ้งลวด
+home.doors_windows,blinds,มู่ลี่
+home.doors_windows,peephole,ช่องมองประตู
+home.doors_windows,latch,สลักประตู
+home.doors_windows,knock,เคาะ
+home.decor_light,lamp,โคมไฟ
+home.decor_light,light bulb,หลอดไฟ
+home.decor_light,chandelier,โคมระย้า
+home.decor_light,candle,เทียน
+home.decor_light,vase,แจกัน
+home.decor_light,picture frame,กรอบรูป
+home.decor_light,painting,ภาพวาด
+home.decor_light,wallpaper,วอลเปเปอร์
+home.decor_light,clock,นาฬิกาแขวน
+home.decor_light,rug,พรมผืนเล็ก
+home.decor_light,flower pot,กระถางดอกไม้
+home.decor_light,night light,ไฟกลางคืน
+home.decor_light,lantern,ตะเกียง
+home.decor_light,shade,โคมครอบ
+home.decor_light,ornament,ของตกแต่ง
+home.decor_light,sunlight,แสงแดด
+home.decor_light,shadow,เงา
+home.decor_light,bright,สว่าง
+home.decor_light,dim,สลัว
+life.drinks,water,น้ำ
+life.drinks,juice,น้ำผลไม้
+life.drinks,tea,ชา
+life.drinks,coffee,กาแฟ
+life.drinks,milk,นม
+life.drinks,lemonade,น้ำมะนาว
+life.drinks,orange juice,น้ำส้ม
+life.drinks,apple juice,น้ำแอปเปิล
+life.drinks,mineral water,น้ำแร่
+life.drinks,sparkling water,น้ำอัดลมโซดา
+life.drinks,soda,น้ำอัดลม
+life.drinks,smoothie,สมูทตี้
+life.drinks,milkshake,มิลค์เชค
+life.drinks,green tea,ชาเขียว
+life.drinks,mint tea,ชาสะระแหน่
+life.drinks,hot chocolate,ช็อกโกแลตร้อน
+life.drinks,buttermilk,บัตเตอร์มิลค์
+life.drinks,yogurt drink,โยเกิร์ตดื่ม
+life.drinks,coconut water,น้ำมะพร้าว
+life.drinks,pomegranate juice,น้ำทับทิม
+life.drinks,carrot juice,น้ำแครอท
+life.drinks,ice,น้ำแข็ง
+life.drinks,cold drink,เครื่องดื่มเย็น
+life.drinks,hot drink,เครื่องดื่มร้อน
+life.drinks,thirsty,กระหายน้ำ
+life.dairy_bakery,bread,ขนมปัง
+life.dairy_bakery,butter,เนย
+life.dairy_bakery,cheese,ชีส
+life.dairy_bakery,yogurt,โยเกิร์ต
+life.dairy_bakery,cream,ครีม
+life.dairy_bakery,cake,เค้ก
+life.dairy_bakery,biscuit,บิสกิต
+life.dairy_bakery,toast,ขนมปังปิ้ง
+life.dairy_bakery,bun,ขนมปังก้อนกลม
+life.dairy_bakery,croissant,ครัวซองต์
+life.dairy_bakery,flour,แป้งสาลี
+life.dairy_bakery,dough,แป้งโดว์
+life.dairy_bakery,bakery,ร้านเบเกอรี่
+life.dairy_bakery,pie,พาย
+life.dairy_bakery,muffin,มัฟฟิน
+life.dairy_bakery,baguette,บาแกต
+life.dairy_bakery,flatbread,แผ่นแป้งแบน
+life.dairy_bakery,fresh cheese,ชีสสด
+life.dairy_bakery,ghee,เนยใส
+life.dairy_bakery,cream cheese,ครีมชีส
+life.dairy_bakery,sliced bread,ขนมปังแผ่น
+life.dairy_bakery,whole wheat bread,ขนมปังโฮลวีต
+life.dairy_bakery,egg,ไข่
+life.dairy_bakery,baked,อบสุก
+life.meat_fish,chicken,เนื้อไก่
+life.meat_fish,beef,เนื้อวัว
+life.meat_fish,lamb,เนื้อแกะอ่อน
+life.meat_fish,mutton,เนื้อแพะ
+life.meat_fish,fish,ปลา
+life.meat_fish,shrimp,กุ้ง
+life.meat_fish,tuna,ปลาทูน่า
+life.meat_fish,salmon,ปลาแซลมอน
+life.meat_fish,minced meat,เนื้อสับ
+life.meat_fish,meatball,ลูกชิ้นเนื้อ
+life.meat_fish,kebab,เคบับ
+life.meat_fish,grilled chicken,ไก่ย่าง
+life.meat_fish,roast,เนื้อย่าง
+life.meat_fish,steak,สเต็ก
+life.meat_fish,liver,ตับ
+life.meat_fish,turkey,ไก่งวง
+life.meat_fish,sardine,ปลาซาร์ดีน
+life.meat_fish,crab,ปู
+life.meat_fish,fish fillet,เนื้อปลาชิ้น
+life.meat_fish,bone broth,น้ำซุปกระดูก
+life.meat_fish,halal meat,เนื้อฮาลาล
+life.meat_fish,fresh fish,ปลาสด
+life.meat_fish,frozen meat,เนื้อแช่แข็ง
+life.meat_fish,butcher,คนขายเนื้อ
+life.sweets_snacks,chocolate,ช็อกโกแลต
+life.sweets_snacks,candy,ลูกอม
+life.sweets_snacks,ice cream,ไอศกรีม
+life.sweets_snacks,cookie,คุกกี้
+life.sweets_snacks,chips,มันฝรั่งทอดกรอบ
+life.sweets_snacks,popcorn,ป๊อปคอร์น
+life.sweets_snacks,nuts,ถั่วเมล็ดแห้ง
+life.sweets_snacks,almond,อัลมอนด์
+life.sweets_snacks,peanut,ถั่วลิสง
+life.sweets_snacks,cashew,เม็ดมะม่วงหิมพานต์
+life.sweets_snacks,raisin,ลูกเกด
+life.sweets_snacks,dates,อินทผลัม
+life.sweets_snacks,honey,น้ำผึ้ง
+life.sweets_snacks,jam,แยม
+life.sweets_snacks,pudding,พุดดิ้ง
+life.sweets_snacks,sweet,ของหวาน
+life.sweets_snacks,baklava,บาคลาวา
+life.sweets_snacks,donut,โดนัท
+life.sweets_snacks,dried fruit,ผลไม้แห้ง
+life.sweets_snacks,granola,กราโนลา
+life.sweets_snacks,pancake,แพนเค้ก
+life.sweets_snacks,snack,ของว่าง
+life.sweets_snacks,sugar,น้ำตาล
+life.sweets_snacks,sweetness,ความหวาน
+life.sweets_snacks,dessert,ของหวานหลังอาหาร
+life.cooking_methods,boil,ต้ม
+life.cooking_methods,fry,ทอด
+life.cooking_methods,bake,อบขนม
+life.cooking_methods,grill,ย่างบนตะแกรง
+life.cooking_methods,steam,นึ่ง
+life.cooking_methods,roast,ผัด
+life.cooking_methods,stir,คน
+life.cooking_methods,chop,สับ
+life.cooking_methods,slice,หั่นเป็นชิ้นบาง
+life.cooking_methods,peel,ปอกเปลือก
+life.cooking_methods,mix,ผสม
+life.cooking_methods,knead,นวดแป้ง
+life.cooking_methods,pour,เท
+life.cooking_methods,season,ปรุงรส
+life.cooking_methods,wash vegetables,ล้างผัก
+life.cooking_methods,cook,ทำอาหาร
+life.cooking_methods,heat,อุ่น
+life.cooking_methods,cool down,ทิ้งให้เย็น
+life.cooking_methods,taste,ชิม
+life.cooking_methods,serve,เสิร์ฟ
+life.cooking_methods,stew,เคี่ยวไฟอ่อน
+life.cooking_methods,sprinkle,โรย
+life.cooking_methods,cut into cubes,หั่นเต๋า
+life.cooking_methods,cooked,สุกแล้ว
+life.restaurant,restaurant,ร้านอาหาร
+life.restaurant,menu,รายการอาหาร
+life.restaurant,waiter,พนักงานเสิร์ฟ
+life.restaurant,bill,ใบเสร็จค่าอาหาร
+life.restaurant,table for two,โต๊ะสำหรับสองคน
+life.restaurant,order,สั่งอาหาร
+life.restaurant,breakfast,อาหารเช้า
+life.restaurant,lunch,อาหารกลางวัน
+life.restaurant,dinner,อาหารเย็น
+life.restaurant,starter,อาหารเรียกน้ำย่อย
+life.restaurant,main course,อาหารจานหลัก
+life.restaurant,tip,ทิป
+life.restaurant,napkin,ผ้าเช็ดปาก
+life.restaurant,plate,จาน
+life.restaurant,fork,ส้อม
+life.restaurant,spoon,ช้อน
+life.restaurant,knife,มีด
+life.restaurant,cup,ถ้วย
+life.restaurant,bowl,ชาม
+life.restaurant,reservation,การจองโต๊ะ
+life.restaurant,delicious,อร่อย
+life.restaurant,hungry,หิว
+life.restaurant,full,อิ่ม
+life.restaurant,takeaway,อาหารกลับบ้าน
+life.restaurant,chef,พ่อครัว
+life.personal_care,soap,สบู่
+life.personal_care,shampoo,แชมพู
+life.personal_care,toothbrush,แปรงสีฟัน
+life.personal_care,toothpaste,ยาสีฟัน
+life.personal_care,towel,ผ้าเช็ดตัว
+life.personal_care,comb,หวี
+life.personal_care,razor,มีดโกน
+life.personal_care,perfume,น้ำหอม
+life.personal_care,lotion,โลชั่น
+life.personal_care,sunscreen,ครีมกันแดด
+life.personal_care,nail clipper,ที่ตัดเล็บ
+life.personal_care,tissue,กระดาษทิชชู
+life.personal_care,deodorant,ผลิตภัณฑ์ระงับกลิ่นกาย
+life.personal_care,hair oil,น้ำมันใส่ผม
+life.personal_care,cotton,สำลี
+life.personal_care,mouthwash,น้ำยาบ้วนปาก
+life.personal_care,miswak,ไม้แปรงฟันซิวาก
+life.personal_care,face wash,โฟมล้างหน้า
+life.personal_care,hand wash,สบู่ล้างมือ
+life.personal_care,bath,การอาบน้ำ
+life.personal_care,haircut,การตัดผม
+life.personal_care,beard,เครา
+life.personal_care,clean hands,มือสะอาด
+life.personal_care,hygiene,สุขอนามัย
+life.personal_care,mirror,กระจกห้องน้ำ
+life.medical,medicine,ยา
+life.medical,tablet,ยาเม็ด
+life.medical,syrup,ยาน้ำเชื่อม
+life.medical,injection,ยาฉีด
+life.medical,bandage,ผ้าพันแผล
+life.medical,thermometer,ปรอทวัดไข้
+life.medical,fever,ไข้
+life.medical,cough,อาการไอ
+life.medical,cold,หวัด
+life.medical,headache,ปวดหัว
+life.medical,stomachache,ปวดท้อง
+life.medical,toothache,ปวดฟัน
+life.medical,pain,ความเจ็บปวด
+life.medical,wound,บาดแผล
+life.medical,first aid,ปฐมพยาบาล
+life.medical,ambulance,รถพยาบาล
+life.medical,pharmacy,ร้านขายยา
+life.medical,nurse,พยาบาล
+life.medical,dentist,ทันตแพทย์
+life.medical,patient,ผู้ป่วย
+life.medical,prescription,ใบสั่งยา
+life.medical,surgery,การผ่าตัด
+life.medical,recovery,การฟื้นตัว
+life.medical,healthy,แข็งแรง
+life.personality,kind,ใจดี
+life.personality,honest,ซื่อสัตย์
+life.personality,brave,กล้าหาญ
+life.personality,patient,อดทน
+life.personality,polite,สุภาพ
+life.personality,generous,ใจกว้าง
+life.personality,funny,ตลก
+life.personality,smart,ฉลาด
+life.personality,shy,ขี้อาย
+life.personality,lazy,ขี้เกียจ
+life.personality,hardworking,ขยัน
+life.personality,calm,ใจเย็น
+life.personality,curious,ช่างสงสัย
+life.personality,careful,รอบคอบ
+life.personality,creative,มีความคิดสร้างสรรค์
+life.personality,modest,ถ่อมตัว
+life.personality,trustworthy,น่าเชื่อถือ
+life.personality,friendly,เป็นมิตร
+life.personality,determined,มุ่งมั่น
+life.personality,grateful,กตัญญู
+life.personality,stubborn,ดื้อรั้น
+life.personality,responsible,รับผิดชอบ
+life.personality,selfish,เห็นแก่ตัว
+life.personality,cheerful,ร่าเริง
+life.relationships,friend,เพื่อน
+life.relationships,neighbor,เพื่อนบ้าน
+life.relationships,colleague,เพื่อนร่วมงาน
+life.relationships,classmate,เพื่อนร่วมชั้น
+life.relationships,teacher,ครู
+life.relationships,guest,แขก
+life.relationships,host,เจ้าบ้าน
+life.relationships,relative,ญาติ
+life.relationships,cousin,ลูกพี่ลูกน้อง
+life.relationships,uncle,ลุง
+life.relationships,aunt,ป้า
+life.relationships,grandfather,ปู่
+life.relationships,grandmother,ย่า
+life.relationships,nephew,หลานชาย
+life.relationships,niece,หลานสาว
+life.relationships,twin,แฝด
+life.relationships,husband,สามี
+life.relationships,wife,ภรรยา
+life.relationships,in-laws,ครอบครัวฝ่ายคู่สมรส
+life.relationships,stranger,คนแปลกหน้า
+life.relationships,community,ชุมชน
+life.relationships,trust,ความไว้วางใจ
+life.relationships,help,ความช่วยเหลือ
+life.relationships,visit,การเยี่ยมเยียน
+life.relationships,promise,คำสัญญา
+life.shopping,shop,ร้านค้า
+life.shopping,market,ตลาด
+life.shopping,supermarket,ซูเปอร์มาร์เก็ต
+life.shopping,price,ราคา
+life.shopping,discount,ส่วนลด
+life.shopping,cash,เงินสด
+life.shopping,credit card,บัตรเครดิต
+life.shopping,receipt,ใบเสร็จรับเงิน
+life.shopping,basket,ตะกร้า
+life.shopping,shopping cart,รถเข็นช้อปปิ้ง
+life.shopping,cashier,พนักงานเก็บเงิน
+life.shopping,customer,ลูกค้า
+life.shopping,seller,ผู้ขาย
+life.shopping,buy,ซื้อ
+life.shopping,sell,ขาย
+life.shopping,pay,จ่ายเงิน
+life.shopping,change,เงินทอน
+life.shopping,expensive,แพง
+life.shopping,cheap,ถูก
+life.shopping,size,ขนาด
+life.shopping,fit,พอดี
+life.shopping,bag,ถุง
+life.shopping,shopping list,รายการซื้อของ
+life.shopping,open,เปิดทำการ
+life.shopping,closed,ปิดทำการ
+life.hobbies,reading,การอ่านหนังสือ
+life.hobbies,drawing,การวาดภาพ
+life.hobbies,painting,การระบายสี
+life.hobbies,photography,การถ่ายภาพ
+life.hobbies,gardening,การทำสวน
+life.hobbies,cooking,งานอดิเรกทำอาหาร
+life.hobbies,fishing,การตกปลา
+life.hobbies,hiking,การเดินป่า
+life.hobbies,cycling,การปั่นจักรยาน
+life.hobbies,swimming,การว่ายน้ำ
+life.hobbies,chess,หมากรุกสากล
+life.hobbies,puzzle,ปริศนาตัวต่อ
+life.hobbies,collecting,การสะสม
+life.hobbies,knitting,การถักนิตติ้ง
+life.hobbies,sewing,การเย็บผ้า
+life.hobbies,writing,การเขียน
+life.hobbies,calligraphy,การเขียนลายมือสวย
+life.hobbies,travel,การเดินทางท่องเที่ยว
+life.hobbies,camping,การตั้งแคมป์
+life.hobbies,football,ฟุตบอล
+life.hobbies,cricket,คริกเก็ต
+life.hobbies,badminton,แบดมินตัน
+life.hobbies,volunteering,งานอาสาสมัคร
+life.hobbies,learning,การเรียนรู้
+life.kids_play,toy,ของเล่น
+life.kids_play,ball,ลูกบอล
+life.kids_play,doll,ตุ๊กตา
+life.kids_play,puzzle piece,ชิ้นส่วนจิ๊กซอว์
+life.kids_play,building blocks,บล็อกต่อ
+life.kids_play,slide,สไลเดอร์
+life.kids_play,swing,ชิงช้า
+life.kids_play,playground,สนามเด็กเล่น
+life.kids_play,kite,ว่าว
+life.kids_play,balloon,ลูกโป่ง
+life.kids_play,crayon,สีเทียน
+life.kids_play,coloring book,สมุดระบายสี
+life.kids_play,story,นิทาน
+life.kids_play,hide and seek,เล่นซ่อนหา
+life.kids_play,jump rope,กระโดดเชือก
+life.kids_play,marbles,ลูกแก้ว
+life.kids_play,toy car,รถของเล่น
+life.kids_play,sandbox,กระบะทราย
+life.kids_play,bicycle,จักรยาน
+life.kids_play,play,เล่น
+life.kids_play,laugh,หัวเราะ
+life.kids_play,race,การแข่งขันวิ่ง
+life.kids_play,game,เกม
+life.kids_play,team,ทีม
+life.appearance,tall,สูง
+life.appearance,short,เตี้ย
+life.appearance,thin,ผอม
+life.appearance,strong,แข็งแรงล่ำสัน
+life.appearance,young,หนุ่มสาว
+life.appearance,old,แก่
+life.appearance,beautiful,สวย
+life.appearance,handsome,หล่อ
+life.appearance,neat,เรียบร้อย
+life.appearance,black hair,ผมสีดำ
+life.appearance,long hair,ผมยาว
+life.appearance,curly hair,ผมหยิก
+life.appearance,brown eyes,ตาสีน้ำตาล
+life.appearance,smile,รอยยิ้ม
+life.appearance,glasses,แว่นตา
+life.appearance,hat,หมวก
+life.appearance,scarf,ผ้าพันคอ
+life.appearance,clean clothes,เสื้อผ้าสะอาด
+life.appearance,pale,ซีด
+life.appearance,tanned,ผิวแทน
+life.appearance,wrinkle,รอยย่น
+life.appearance,face,ใบหน้า
+life.appearance,height,ความสูง
+life.appearance,weight,น้ำหนัก
+life.senses,sight,การมองเห็น
+life.senses,hearing,การได้ยิน
+life.senses,smell,การได้กลิ่น
+life.senses,taste,การรับรส
+life.senses,touch,การสัมผัส
+life.senses,see,มอง
+life.senses,hear,ฟัง
+life.senses,feel,รู้สึก
+life.senses,loud noise,เสียงดัง
+life.senses,silence,ความเงียบ
+life.senses,sweet taste,รสหวาน
+life.senses,bitter,ขม
+life.senses,salty,เค็ม
+life.senses,sour taste,รสเปรี้ยว
+life.senses,soft,นุ่ม
+life.senses,rough,หยาบ
+life.senses,smooth,เรียบลื่น
+life.senses,hot,ร้อน
+life.senses,cold,เย็น
+life.senses,fragrant,หอม
+life.senses,bright light,แสงจ้า
+life.senses,sound,เสียง
+life.senses,color,สี
+life.senses,blurry,พร่ามัว
+study.subjects,mathematics,คณิตศาสตร์
+study.subjects,science,วิทยาศาสตร์
+study.subjects,physics,ฟิสิกส์
+study.subjects,chemistry,เคมี
+study.subjects,biology,ชีววิทยา
+study.subjects,history,ประวัติศาสตร์
+study.subjects,geography,ภูมิศาสตร์
+study.subjects,language,ภาษา
+study.subjects,literature,วรรณคดี
+study.subjects,grammar,ไวยากรณ์
+study.subjects,art,ศิลปะ
+study.subjects,physical education,พลศึกษา
+study.subjects,computer science,วิทยาการคอมพิวเตอร์
+study.subjects,economics,เศรษฐศาสตร์
+study.subjects,philosophy,ปรัชญา
+study.subjects,psychology,จิตวิทยา
+study.subjects,medicine,แพทยศาสตร์
+study.subjects,engineering,วิศวกรรมศาสตร์
+study.subjects,law,นิติศาสตร์
+study.subjects,astronomy,ดาราศาสตร์
+study.subjects,handwriting,ลายมือ
+study.subjects,reading,ชั่วโมงอ่าน
+study.subjects,spelling,การสะกดคำ
+study.subjects,subject,รายวิชา
+study.math,number,ตัวเลข
+study.math,addition,การบวก
+study.math,subtraction,การลบ
+study.math,multiplication,การคูณ
+study.math,division,การหาร
+study.math,fraction,เศษส่วน
+study.math,decimal,ทศนิยม
+study.math,percentage,ร้อยละ
+study.math,equation,สมการ
+study.math,angle,มุม
+study.math,triangle,สามเหลี่ยม
+study.math,square,สี่เหลี่ยมจัตุรัส
+study.math,circle,วงกลม
+study.math,rectangle,สี่เหลี่ยมผืนผ้า
+study.math,line,เส้นตรง
+study.math,area,พื้นที่
+study.math,perimeter,เส้นรอบรูป
+study.math,volume,ปริมาตร
+study.math,average,ค่าเฉลี่ย
+study.math,zero,ศูนย์
+study.math,even number,เลขคู่
+study.math,odd number,เลขคี่
+study.math,total,ผลรวม
+study.math,calculate,คำนวณ
+study.science_lab,experiment,การทดลอง
+study.science_lab,microscope,กล้องจุลทรรศน์
+study.science_lab,test tube,หลอดทดลอง
+study.science_lab,beaker,บีกเกอร์
+study.science_lab,magnet,แม่เหล็ก
+study.science_lab,atom,อะตอม
+study.science_lab,molecule,โมเลกุล
+study.science_lab,energy,พลังงาน
+study.science_lab,force,แรง
+study.science_lab,gravity,แรงโน้มถ่วง
+study.science_lab,electricity,ไฟฟ้า
+study.science_lab,circuit,วงจรไฟฟ้า
+study.science_lab,temperature,อุณหภูมิ
+study.science_lab,measurement,การวัด
+study.science_lab,scale,เครื่องชั่ง
+study.science_lab,result,ผลลัพธ์
+study.science_lab,hypothesis,สมมติฐาน
+study.science_lab,observation,การสังเกต
+study.science_lab,liquid,ของเหลว
+study.science_lab,solid,ของแข็ง
+study.science_lab,gas,แก๊ส
+study.science_lab,oxygen,ออกซิเจน
+study.science_lab,cell,เซลล์
+study.science_lab,laboratory,ห้องปฏิบัติการ
+study.computing,program,โปรแกรม
+study.computing,software,ซอฟต์แวร์
+study.computing,hardware,ฮาร์ดแวร์
+study.computing,file,ไฟล์
+study.computing,folder,โฟลเดอร์
+study.computing,password,รหัสผ่าน
+study.computing,internet,อินเทอร์เน็ต
+study.computing,website,เว็บไซต์
+study.computing,email,อีเมล
+study.computing,download,ดาวน์โหลด
+study.computing,upload,อัปโหลด
+study.computing,search,การค้นหา
+study.computing,click,คลิก
+study.computing,data,ข้อมูล
+study.computing,code,รหัสคำสั่ง
+study.computing,application,แอปพลิเคชัน
+study.computing,network,เครือข่าย
+study.computing,virus,ไวรัส
+study.computing,backup,การสำรองข้อมูล
+study.computing,update,การอัปเดต
+study.computing,account,บัญชีผู้ใช้
+study.computing,link,ลิงก์
+study.computing,save,บันทึก
+study.computing,delete,ลบ
+study.phone_comm,phone call,การโทรศัพท์
+study.phone_comm,message,ข้อความ
+study.phone_comm,text message,ข้อความสั้น
+study.phone_comm,contact,รายชื่อติดต่อ
+study.phone_comm,phone number,เบอร์โทรศัพท์
+study.phone_comm,signal,สัญญาณ
+study.phone_comm,voicemail,ข้อความเสียง
+study.phone_comm,video call,วิดีโอคอล
+study.phone_comm,ring,เสียงเรียกเข้า
+study.phone_comm,answer the phone,รับสาย
+study.phone_comm,hang up,วางสาย
+study.phone_comm,busy line,สายไม่ว่าง
+study.phone_comm,wrong number,โทรผิดเบอร์
+study.phone_comm,speak slowly,พูดช้าๆ หน่อย
+study.phone_comm,repeat please,ช่วยพูดอีกครั้ง
+study.phone_comm,call back,โทรกลับ
+study.phone_comm,leave a message,ฝากข้อความ
+study.phone_comm,send,ส่ง
+study.phone_comm,receive,รับ
+study.phone_comm,attachment,ไฟล์แนบ
+study.phone_comm,reply,ตอบกลับ
+study.phone_comm,forward,ส่งต่อ
+study.phone_comm,notification,การแจ้งเตือน
+study.phone_comm,online,ออนไลน์
+study.adverbs,always,เสมอ
+study.adverbs,never,ไม่เคย
+study.adverbs,sometimes,บางครั้ง
+study.adverbs,often,บ่อยครั้ง
+study.adverbs,usually,โดยปกติ
+study.adverbs,rarely,นานๆ ครั้ง
+study.adverbs,now,ตอนนี้
+study.adverbs,soon,เร็วๆ นี้
+study.adverbs,already,แล้ว
+study.adverbs,yet,ยัง
+study.adverbs,again,อีกครั้ง
+study.adverbs,together,ด้วยกัน
+study.adverbs,quickly,อย่างรวดเร็ว
+study.adverbs,slowly,อย่างช้าๆ
+study.adverbs,carefully,อย่างระมัดระวัง
+study.adverbs,well,ดี
+study.adverbs,very,มาก
+study.adverbs,too,เกินไป
+study.adverbs,almost,เกือบ
+study.adverbs,only,เท่านั้น
+study.adverbs,here,ที่นี่
+study.adverbs,there,ที่นั่น
+study.adverbs,everywhere,ทุกที่
+study.adverbs,today,วันนี้
+study.adverbs,tomorrow,พรุ่งนี้
+study.adverbs,yesterday,เมื่อวาน
+study.prepositions,in,ใน
+study.prepositions,on,บน
+study.prepositions,under,ใต้
+study.prepositions,above,เหนือ
+study.prepositions,between,ระหว่าง
+study.prepositions,behind,ข้างหลัง
+study.prepositions,in front of,ข้างหน้า
+study.prepositions,next to,ข้างๆ
+study.prepositions,near,ใกล้
+study.prepositions,inside,ด้านใน
+study.prepositions,outside,ด้านนอก
+study.prepositions,with,กับ
+study.prepositions,without,ไม่มี
+study.prepositions,from,จาก
+study.prepositions,to,ไปยัง
+study.prepositions,for,สำหรับ
+study.prepositions,about,เกี่ยวกับ
+study.prepositions,before,ก่อน
+study.prepositions,after,หลัง
+study.prepositions,during,ในระหว่าง
+study.prepositions,until,จนกระทั่ง
+study.prepositions,across,ข้าม
+study.prepositions,through,ผ่าน
+study.prepositions,towards,มุ่งหน้าสู่
+study.prepositions,around,รอบๆ
+study.verbs_motion,go,ไป
+study.verbs_motion,come,มา
+study.verbs_motion,walk,เดิน
+study.verbs_motion,run,วิ่ง
+study.verbs_motion,jump,กระโดด
+study.verbs_motion,climb,ปีน
+study.verbs_motion,enter,เข้า
+study.verbs_motion,leave,ออกจาก
+study.verbs_motion,arrive,มาถึง
+study.verbs_motion,return,กลับ
+study.verbs_motion,turn,เลี้ยว
+study.verbs_motion,stop,หยุด
+study.verbs_motion,follow,ตาม
+study.verbs_motion,go across,เดินข้าม
+study.verbs_motion,fall,ล้ม
+study.verbs_motion,rise,ลุกขึ้น
+study.verbs_motion,move,เคลื่อนที่
+study.verbs_motion,travel,เดินทางไกล
+study.verbs_motion,fly,บิน
+study.verbs_motion,swim,ว่ายน้ำ
+study.verbs_motion,ride,ขี่
+study.verbs_motion,drive,ขับรถ
+study.verbs_motion,carry,แบก
+study.verbs_motion,push,ผลัก
+study.verbs_motion,pull,ดึง
+study.verbs_mind,think,คิด
+study.verbs_mind,know,รู้
+study.verbs_mind,understand,เข้าใจ
+study.verbs_mind,remember,จำได้
+study.verbs_mind,forget,ลืม
+study.verbs_mind,believe,เชื่อ
+study.verbs_mind,decide,ตัดสินใจ
+study.verbs_mind,imagine,จินตนาการ
+study.verbs_mind,learn,เรียนรู้
+study.verbs_mind,wonder,สงสัย
+study.verbs_mind,guess,เดา
+study.verbs_mind,doubt,ไม่แน่ใจ
+study.verbs_mind,hope,หวัง
+study.verbs_mind,want,ต้องการ
+study.verbs_mind,need,จำเป็นต้อง
+study.verbs_mind,like,ชอบ
+study.verbs_mind,prefer,ชอบมากกว่า
+study.verbs_mind,choose,เลือก
+study.verbs_mind,agree,เห็นด้วย
+study.verbs_mind,disagree,ไม่เห็นด้วย
+study.verbs_mind,focus,ตั้งสมาธิ
+study.verbs_mind,notice,สังเกตเห็น
+study.verbs_mind,realize,ตระหนัก
+study.verbs_mind,consider,พิจารณา
+study.business,company,บริษัท
+study.business,manager,ผู้จัดการ
+study.business,employee,พนักงาน
+study.business,salary,เงินเดือน
+study.business,contract,สัญญาจ้าง
+study.business,customer service,ฝ่ายบริการลูกค้า
+study.business,profit,กำไร
+study.business,price list,รายการราคา
+study.business,invoice,ใบแจ้งหนี้
+study.business,meeting room,ห้องประชุม
+study.business,project,โครงการ
+study.business,deadline,กำหนดส่ง
+study.business,budget,งบประมาณ
+study.business,client,ผู้ว่าจ้าง
+study.business,partner,หุ้นส่วน
+study.business,market,ตลาดการค้า
+study.business,product,สินค้า
+study.business,service,บริการ
+study.business,report,รายงาน
+study.business,goal,เป้าหมาย
+study.business,team leader,หัวหน้าทีม
+study.business,interview,การสัมภาษณ์งาน
+study.business,resume,ประวัติย่อ
+study.business,trade,การค้า
+study.documents,document,เอกสาร
+study.documents,form,แบบฟอร์ม
+study.documents,signature,ลายเซ็น
+study.documents,passport,หนังสือเดินทาง
+study.documents,identity card,บัตรประจำตัว
+study.documents,certificate,ใบรับรอง
+study.documents,letter,จดหมาย
+study.documents,envelope,ซองจดหมาย
+study.documents,stamp,แสตมป์
+study.documents,copy,สำเนา
+study.documents,original,ต้นฉบับ
+study.documents,application form,ใบสมัคร
+study.documents,address,ที่อยู่
+study.documents,year of birth,ปีเกิด
+study.documents,name,ชื่อ
+study.documents,page,หน้ากระดาษ
+study.documents,folder,แฟ้มเอกสาร
+study.documents,paper,กระดาษ
+study.documents,pen,ปากกา
+study.documents,print,พิมพ์ออกมา
+study.documents,scan,สแกน
+study.documents,fill in,กรอก
+study.documents,sign,เซ็นชื่อ
+study.documents,file,ไฟล์เอกสาร
+study.media_news,news,ข่าว
+study.media_news,newspaper,หนังสือพิมพ์
+study.media_news,magazine,นิตยสาร
+study.media_news,radio,วิทยุ
+study.media_news,television channel,ช่องโทรทัศน์
+study.media_news,headline,พาดหัวข่าว
+study.media_news,article,บทความ
+study.media_news,report,รายงานข่าว
+study.media_news,journalist,นักข่าว
+study.media_news,interview,การสัมภาษณ์สื่อ
+study.media_news,documentary,สารคดี
+study.media_news,weather forecast,พยากรณ์อากาศ
+study.media_news,advertisement,โฆษณา
+study.media_news,source,แหล่งข่าว
+study.media_news,fact,ข้อเท็จจริง
+study.media_news,opinion,ความคิดเห็น
+study.media_news,channel,ช่อง
+study.media_news,podcast,พอดแคสต์
+study.media_news,video,วิดีโอ
+study.media_news,photo,รูปภาพ
+study.media_news,subscribe,สมัครติดตาม
+study.media_news,publish,เผยแพร่
+study.media_news,read the news,อ่านข่าว
+study.media_news,watch,ชม
+study.media_news,broadcast,การออกอากาศ
+study.language_learning,word,คำศัพท์
+study.language_learning,sentence,ประโยค
+study.language_learning,letter,ตัวอักษร
+study.language_learning,alphabet,ชุดตัวอักษร
+study.language_learning,pronunciation,การออกเสียง
+study.language_learning,meaning,ความหมาย
+study.language_learning,translation,การแปล
+study.language_learning,dictionary,พจนานุกรม
+study.language_learning,vocabulary,คลังคำศัพท์
+study.language_learning,conversation,บทสนทนา
+study.language_learning,question,คำถาม
+study.language_learning,answer,คำตอบ
+study.language_learning,example,ตัวอย่าง
+study.language_learning,mistake,ข้อผิดพลาด
+study.language_learning,correct,แก้ไข
+study.language_learning,practice,การฝึกฝน
+study.language_learning,lesson,บทเรียน
+study.language_learning,accent,สำเนียง
+study.language_learning,native speaker,เจ้าของภาษา
+study.language_learning,fluent,คล่องแคล่ว
+study.language_learning,beginner,ผู้เริ่มต้น
+study.language_learning,advanced,ระดับสูง
+study.language_learning,memorize,ท่องจำ
+study.language_learning,review,ทบทวน
+study.exams_study,exam,การสอบ
+study.exams_study,test,แบบทดสอบ
+study.exams_study,grade,เกรด
+study.exams_study,pass,สอบผ่าน
+study.exams_study,fail,สอบตก
+study.exams_study,homework,การบ้าน
+study.exams_study,notebook,สมุดจด
+study.exams_study,textbook,หนังสือเรียน
+study.exams_study,timetable,ตารางเรียน
+study.exams_study,schedule,กำหนดการ
+study.exams_study,revision,การอ่านทวน
+study.exams_study,score,คะแนน
+study.exams_study,diploma,ประกาศนียบัตร
+study.exams_study,degree,ปริญญา
+study.exams_study,scholarship,ทุนการศึกษา
+study.exams_study,semester,ภาคการศึกษา
+study.exams_study,lecture,การบรรยาย
+study.exams_study,library,ห้องสมุด
+study.exams_study,student,นักเรียน
+study.exams_study,university,มหาวิทยาลัย
+study.exams_study,school,โรงเรียน
+study.exams_study,research,งานวิจัย
+study.exams_study,knowledge,ความรู้
+study.exams_study,concentrate,การมีสมาธิ
+study.quantities,a lot,จำนวนมาก
+study.quantities,a little,เล็กน้อย
+study.quantities,many,หลาย
+study.quantities,few,ไม่กี่
+study.quantities,some,บาง
+study.quantities,all,ทั้งหมด
+study.quantities,none,ไม่มีเลย
+study.quantities,half,ครึ่งหนึ่ง
+study.quantities,quarter,หนึ่งในสี่
+study.quantities,double,สองเท่า
+study.quantities,pair,คู่
+study.quantities,dozen,โหล
+study.quantities,hundred,หนึ่งร้อย
+study.quantities,thousand,หนึ่งพัน
+study.quantities,million,หนึ่งล้าน
+study.quantities,kilogram,กิโลกรัม
+study.quantities,gram,กรัม
+study.quantities,liter,ลิตร
+study.quantities,meter,เมตร
+study.quantities,kilometer,กิโลเมตร
+study.quantities,centimeter,เซนติเมตร
+study.quantities,piece,ชิ้น
+study.quantities,bunch,พวง
+study.quantities,enough,เพียงพอ
+study.quantities,more,มากกว่า
+study.quantities,less,น้อยกว่า
+study.calendar,day,วัน
+study.calendar,week,สัปดาห์
+study.calendar,month,เดือน
+study.calendar,year,ปี
+study.calendar,Monday,วันจันทร์
+study.calendar,Tuesday,วันอังคาร
+study.calendar,Wednesday,วันพุธ
+study.calendar,Thursday,วันพฤหัสบดี
+study.calendar,Friday,วันศุกร์
+study.calendar,Saturday,วันเสาร์
+study.calendar,Sunday,วันอาทิตย์
+study.calendar,weekend,วันหยุดสุดสัปดาห์
+study.calendar,January,มกราคม
+study.calendar,February,กุมภาพันธ์
+study.calendar,March,มีนาคม
+study.calendar,April,เมษายน
+study.calendar,May,พฤษภาคม
+study.calendar,June,มิถุนายน
+study.calendar,July,กรกฎาคม
+study.calendar,August,สิงหาคม
+study.calendar,September,กันยายน
+study.calendar,October,ตุลาคม
+study.calendar,November,พฤศจิกายน
+study.calendar,December,ธันวาคม
+study.calendar,season,ฤดูกาล
+study.calendar,spring,ฤดูใบไม้ผลิ
+study.calendar,summer,ฤดูร้อน
+study.calendar,autumn,ฤดูใบไม้ร่วง
+study.calendar,winter,ฤดูหนาว
+study.calendar,hour,ชั่วโมง
+study.calendar,minute,นาที
+study.calendar,second,วินาที
+study.calendar,noon,เที่ยงวัน
+study.calendar,midnight,เที่ยงคืน
+study.calendar,calendar,ปฏิทิน
+study.calendar,day of the month,วันที่
+study.calendar,holiday,วันหยุดนักขัตฤกษ์
+study.calendar,Ramadan,เดือนรอมฎอน
+study.calendar,Eid,วันอีด
+world.geography,mountain,ภูเขา
+world.geography,hill,เนินเขา
+world.geography,valley,หุบเขา
+world.geography,river,แม่น้ำ
+world.geography,lake,ทะเลสาบ
+world.geography,sea,ทะเล
+world.geography,ocean,มหาสมุทร
+world.geography,island,เกาะ
+world.geography,desert,ทะเลทราย
+world.geography,forest,ป่า
+world.geography,plain,ที่ราบ
+world.geography,plateau,ที่ราบสูง
+world.geography,coast,ชายฝั่ง
+world.geography,beach,ชายหาด
+world.geography,waterfall,น้ำตก
+world.geography,volcano,ภูเขาไฟ
+world.geography,cave,ถ้ำ
+world.geography,map,แผนที่
+world.geography,continent,ทวีป
+world.geography,north,ทิศเหนือ
+world.geography,south,ทิศใต้
+world.geography,east,ทิศตะวันออก
+world.geography,west,ทิศตะวันตก
+world.geography,globe,ลูกโลก
+world.water_sea,wave,คลื่น
+world.water_sea,tide,น้ำขึ้นน้ำลง
+world.water_sea,salt water,น้ำเค็ม
+world.water_sea,fresh water,น้ำจืด
+world.water_sea,spring,น้ำพุ
+world.water_sea,well,บ่อน้ำ
+world.water_sea,pond,สระน้ำ
+world.water_sea,stream,ลำธาร
+world.water_sea,rain,ฝน
+world.water_sea,flood,น้ำท่วม
+world.water_sea,dam,เขื่อน
+world.water_sea,bay,อ่าว
+world.water_sea,harbor,ท่าเรือ
+world.water_sea,boat,เรือเล็ก
+world.water_sea,ship,เรือใหญ่
+world.water_sea,sail,แล่นใบ
+world.water_sea,anchor,สมอเรือ
+world.water_sea,lighthouse,ประภาคาร
+world.water_sea,shell,เปลือกหอย
+world.water_sea,coral,ปะการัง
+world.water_sea,sand,ทราย
+world.water_sea,deep,ลึก
+world.water_sea,shallow,ตื้น
+world.water_sea,drop,หยดน้ำ
+world.countries,country,ประเทศ
+world.countries,capital,เมืองหลวง
+world.countries,flag,ธงชาติ
+world.countries,border,พรมแดน
+world.countries,citizen,พลเมือง
+world.countries,nationality,สัญชาติ
+world.countries,Saudi Arabia,ซาอุดีอาระเบีย
+world.countries,Egypt,อียิปต์
+world.countries,Jordan,จอร์แดน
+world.countries,Syria,ซีเรีย
+world.countries,Iraq,อิรัก
+world.countries,Turkey,ตุรกี
+world.countries,Iran,อิหร่าน
+world.countries,India,อินเดีย
+world.countries,Pakistan,ปากีสถาน
+world.countries,Bangladesh,บังกลาเทศ
+world.countries,China,จีน
+world.countries,Japan,ญี่ปุ่น
+world.countries,Indonesia,อินโดนีเซีย
+world.countries,Malaysia,มาเลเซีย
+world.countries,Russia,รัสเซีย
+world.countries,Germany,เยอรมนี
+world.countries,France,ฝรั่งเศส
+world.countries,Spain,สเปน
+world.countries,Italy,อิตาลี
+world.countries,United Kingdom,สหราชอาณาจักร
+world.countries,United States,สหรัฐอเมริกา
+world.countries,Canada,แคนาดา
+world.countries,Brazil,บราซิล
+world.countries,Nigeria,ไนจีเรีย
+world.countries,Morocco,โมร็อกโก
+world.countries,Australia,ออสเตรเลีย
+world.plants_trees,tree,ต้นไม้
+world.plants_trees,flower,ดอกไม้
+world.plants_trees,rose,กุหลาบ
+world.plants_trees,grass,หญ้า
+world.plants_trees,leaf,ใบไม้
+world.plants_trees,branch,กิ่งไม้
+world.plants_trees,root,ราก
+world.plants_trees,seed,เมล็ดพันธุ์
+world.plants_trees,trunk,ลำต้น
+world.plants_trees,bush,พุ่มไม้
+world.plants_trees,palm tree,ต้นอินทผลัม
+world.plants_trees,olive tree,ต้นมะกอก
+world.plants_trees,oak,ต้นโอ๊ก
+world.plants_trees,pine,ต้นสน
+world.plants_trees,bamboo,ไผ่
+world.plants_trees,cactus,กระบองเพชร
+world.plants_trees,moss,ตะไคร่น้ำ
+world.plants_trees,petal,กลีบดอก
+world.plants_trees,fruit tree,ต้นไม้ผล
+world.plants_trees,mango tree,ต้นมะม่วง
+world.plants_trees,banana tree,ต้นกล้วย
+world.plants_trees,bloom,ออกดอก
+world.plants_trees,grow,เติบโต
+world.plants_trees,plant,พืช
+world.farm,farm,ฟาร์ม
+world.farm,farmer,เกษตรกร
+world.farm,field,ทุ่งนา
+world.farm,crop,พืชผล
+world.farm,harvest,การเก็บเกี่ยว
+world.farm,plow,ไถนา
+world.farm,tractor,รถแทรกเตอร์
+world.farm,barn,โรงนา
+world.farm,irrigation,การชลประทาน
+world.farm,wheat,ข้าวสาลี
+world.farm,rice,ข้าว
+world.farm,corn,ข้าวโพด
+world.farm,barley,ข้าวบาร์เลย์
+world.farm,orchard,สวนผลไม้
+world.farm,greenhouse,โรงเรือนปลูกพืช
+world.farm,fertilizer,ปุ๋ย
+world.farm,soil,ดิน
+world.farm,scarecrow,หุ่นไล่กา
+world.farm,well water,น้ำบ่อ
+world.farm,hay,ฟางแห้ง
+world.farm,sheep,แกะ
+world.farm,cow,วัว
+world.farm,goat,แพะ
+world.farm,chicken,ไก่
+world.space,sun,ดวงอาทิตย์
+world.space,moon,ดวงจันทร์
+world.space,star,ดวงดาว
+world.space,planet,ดาวเคราะห์
+world.space,earth,โลก
+world.space,Mars,ดาวอังคาร
+world.space,Jupiter,ดาวพฤหัสบดี
+world.space,Saturn,ดาวเสาร์
+world.space,galaxy,กาแล็กซี
+world.space,sky,ท้องฟ้า
+world.space,cloud,เมฆ
+world.space,comet,ดาวหาง
+world.space,rocket,จรวด
+world.space,astronaut,นักบินอวกาศ
+world.space,telescope,กล้องโทรทรรศน์
+world.space,orbit,วงโคจร
+world.space,eclipse,สุริยุปราคา
+world.space,universe,จักรวาล
+world.space,satellite,ดาวเทียม
+world.space,space,อวกาศ
+world.space,light year,ปีแสง
+world.space,crescent moon,จันทร์เสี้ยว
+world.space,full moon,พระจันทร์เต็มดวง
+world.space,night sky,ท้องฟ้ายามค่ำคืน
+world.environment,nature,ธรรมชาติ
+world.environment,environment,สิ่งแวดล้อม
+world.environment,pollution,มลพิษ
+world.environment,recycling,การรีไซเคิล
+world.environment,waste,ของเสีย
+world.environment,climate,ภูมิอากาศ
+world.environment,energy saving,การประหยัดพลังงาน
+world.environment,solar energy,พลังงานแสงอาทิตย์
+world.environment,wind energy,พลังงานลม
+world.environment,clean air,อากาศบริสุทธิ์
+world.environment,drought,ภัยแล้ง
+world.environment,earthquake,แผ่นดินไหว
+world.environment,storm,พายุ
+world.environment,protect,ปกป้อง
+world.environment,save water,ประหยัดน้ำ
+world.environment,plastic,พลาสติก
+world.environment,trash can,ถังขยะ
+world.environment,reuse,นำกลับมาใช้ใหม่
+world.environment,green,สีเขียว
+world.environment,wildlife,สัตว์ป่า
+world.environment,natural resources,ทรัพยากรธรรมชาติ
+world.environment,planet earth,โลกของเรา
+world.environment,temperature rise,อุณหภูมิที่สูงขึ้น
+world.environment,garbage,ขยะ
+world.buildings_places,house,บ้าน
+world.buildings_places,apartment,อพาร์ตเมนต์
+world.buildings_places,building,อาคาร
+world.buildings_places,school,อาคารโรงเรียน
+world.buildings_places,hospital,โรงพยาบาล
+world.buildings_places,mosque,มัสยิด
+world.buildings_places,library,ห้องสมุดสาธารณะ
+world.buildings_places,bank,ธนาคาร
+world.buildings_places,post office,ที่ทำการไปรษณีย์
+world.buildings_places,police station,สถานีตำรวจ
+world.buildings_places,fire station,สถานีดับเพลิง
+world.buildings_places,market place,ย่านตลาด
+world.buildings_places,park,สวนสาธารณะ
+world.buildings_places,museum,พิพิธภัณฑ์
+world.buildings_places,stadium,สนามกีฬา
+world.buildings_places,factory,โรงงาน
+world.buildings_places,bakery,ร้านขนมปัง
+world.buildings_places,pharmacy,ร้านยา
+world.buildings_places,university,วิทยาเขต
+world.buildings_places,bridge,สะพาน
+world.buildings_places,tower,หอคอย
+world.buildings_places,castle,ปราสาท
+world.buildings_places,village,หมู่บ้าน
+world.buildings_places,city,เมือง
+world.buildings_places,street,ถนนสายเล็ก
+world.vehicles,car,รถยนต์
+world.vehicles,bus,รถบัส
+world.vehicles,train,รถไฟ
+world.vehicles,airplane,เครื่องบิน
+world.vehicles,bicycle,จักรยาน
+world.vehicles,motorcycle,รถจักรยานยนต์
+world.vehicles,truck,รถบรรทุก
+world.vehicles,taxi,รถแท็กซี่
+world.vehicles,tram,รถราง
+world.vehicles,metro,รถไฟใต้ดิน
+world.vehicles,helicopter,เฮลิคอปเตอร์
+world.vehicles,ambulance car,รถพยาบาลฉุกเฉิน
+world.vehicles,tractor,รถไถนา
+world.vehicles,scooter,สกู๊ตเตอร์
+world.vehicles,rickshaw,สามล้อ
+world.vehicles,wheel,ล้อ
+world.vehicles,engine,เครื่องยนต์
+world.vehicles,fuel,เชื้อเพลิง
+world.vehicles,tire,ยางรถยนต์
+world.vehicles,steering wheel,พวงมาลัย
+world.vehicles,seat belt,เข็มขัดนิรภัย
+world.vehicles,brake,เบรก
+world.vehicles,horn,แตร
+world.vehicles,license plate,ป้ายทะเบียน
+world.airport,airport,สนามบิน
+world.airport,flight,เที่ยวบิน
+world.airport,ticket,ตั๋ว
+world.airport,boarding pass,บัตรผ่านขึ้นเครื่อง
+world.airport,luggage,สัมภาระ
+world.airport,suitcase,กระเป๋าเดินทาง
+world.airport,passport control,ตรวจหนังสือเดินทาง
+world.airport,customs,ศุลกากร
+world.airport,gate,ประตูขึ้นเครื่อง
+world.airport,runway,ทางวิ่งเครื่องบิน
+world.airport,pilot,นักบิน
+world.airport,passenger,ผู้โดยสาร
+world.airport,departure,ขาออก
+world.airport,arrival,ขาเข้า
+world.airport,delay,ความล่าช้า
+world.airport,check-in,เช็กอิน
+world.airport,window seat,ที่นั่งริมหน้าต่าง
+world.airport,security check,ตรวจรักษาความปลอดภัย
+world.airport,visa,วีซ่า
+world.airport,baggage claim,จุดรับกระเป๋า
+world.airport,take off,ขึ้นบิน
+world.airport,land,ลงจอด
+world.airport,round trip,ตั๋วไปกลับ
+world.airport,terminal,อาคารผู้โดยสาร
+world.hotel_tourism,hotel,โรงแรม
+world.hotel_tourism,room,ห้องพัก
+world.hotel_tourism,reception,แผนกต้อนรับ
+world.hotel_tourism,reservation,การจองห้องพัก
+world.hotel_tourism,key card,คีย์การ์ด
+world.hotel_tourism,breakfast included,รวมอาหารเช้า
+world.hotel_tourism,tourist,นักท่องเที่ยว
+world.hotel_tourism,guide,มัคคุเทศก์
+world.hotel_tourism,tour,ทัวร์
+world.hotel_tourism,souvenir,ของที่ระลึก
+world.hotel_tourism,postcard,โปสการ์ด
+world.hotel_tourism,sightseeing,การเที่ยวชมสถานที่
+world.hotel_tourism,camera,กล้องถ่ายภาพ
+world.hotel_tourism,map,แผนที่เมือง
+world.hotel_tourism,vacation,วันหยุดพักผ่อน
+world.hotel_tourism,check out,เช็กเอาต์
+world.hotel_tourism,room for one,ห้องเดี่ยว
+world.hotel_tourism,double room,ห้องคู่
+world.hotel_tourism,towel service,บริการผ้าเช็ดตัว
+world.hotel_tourism,elevator,ลิฟต์
+world.hotel_tourism,view,วิว
+world.hotel_tourism,ancient site,โบราณสถาน
+world.hotel_tourism,travel bag,กระเป๋าเดินทางใบเล็ก
+world.sports_fitness,exercise,การออกกำลังกาย
+world.sports_fitness,run,วิ่งเหยาะ
+world.sports_fitness,walk,เดินเล่น
+world.sports_fitness,stretch,ยืดเส้น
+world.sports_fitness,push-up,วิดพื้น
+world.sports_fitness,sit-up,ซิตอัพ
+world.sports_fitness,yoga,โยคะ
+world.sports_fitness,gym,ฟิตเนส
+world.sports_fitness,coach,โค้ช
+world.sports_fitness,team sport,กีฬาประเภททีม
+world.sports_fitness,match,การแข่งขัน
+world.sports_fitness,goal,ประตู
+world.sports_fitness,referee,ผู้ตัดสิน
+world.sports_fitness,winner,ผู้ชนะ
+world.sports_fitness,loser,ผู้แพ้
+world.sports_fitness,medal,เหรียญรางวัล
+world.sports_fitness,tennis,เทนนิส
+world.sports_fitness,basketball,บาสเกตบอล
+world.sports_fitness,volleyball,วอลเลย์บอล
+world.sports_fitness,wrestling,มวยปล้ำ
+world.sports_fitness,archery,ยิงธนู
+world.sports_fitness,jogging,จ๊อกกิ้ง
+world.sports_fitness,sweat,เหงื่อ
+world.sports_fitness,warm up,วอร์มอัป
+world.sports_fitness,fit,ร่างกายฟิต
+world.professions,doctor,แพทย์
+world.professions,teacher,อาชีพครู
+world.professions,engineer,วิศวกร
+world.professions,farmer,ชาวนา
+world.professions,driver,คนขับรถ
+world.professions,pilot,นักบินเครื่องบิน
+world.professions,nurse,อาชีพพยาบาล
+world.professions,lawyer,ทนายความ
+world.professions,judge,ผู้พิพากษา
+world.professions,police officer,เจ้าหน้าที่ตำรวจ
+world.professions,firefighter,นักดับเพลิง
+world.professions,baker,คนทำขนมปัง
+world.professions,tailor,ช่างตัดเสื้อ
+world.professions,carpenter,ช่างไม้
+world.professions,plumber,ช่างประปา
+world.professions,electrician,ช่างไฟฟ้า
+world.professions,mechanic,ช่างเครื่อง
+world.professions,cook,แม่ครัว
+world.professions,shopkeeper,เจ้าของร้าน
+world.professions,accountant,นักบัญชี
+world.professions,programmer,โปรแกรมเมอร์
+world.professions,writer,นักเขียน
+world.professions,artist,ศิลปิน
+world.professions,scientist,นักวิทยาศาสตร์
+world.professions,pharmacist,เภสัชกร
+world.workplace_tools,computer desk,โต๊ะคอมพิวเตอร์
+world.workplace_tools,stapler,เครื่องเย็บกระดาษ
+world.workplace_tools,scissors,กรรไกร
+world.workplace_tools,ruler,ไม้บรรทัด
+world.workplace_tools,pencil,ดินสอ
+world.workplace_tools,eraser,ยางลบ
+world.workplace_tools,marker,ปากกามาร์กเกอร์
+world.workplace_tools,notepad,สมุดโน้ต
+world.workplace_tools,calculator,เครื่องคิดเลข
+world.workplace_tools,whiteboard,กระดานไวต์บอร์ด
+world.workplace_tools,projector,โปรเจกเตอร์
+world.workplace_tools,photocopier,เครื่องถ่ายเอกสาร
+world.workplace_tools,paper clip,คลิปหนีบกระดาษ
+world.workplace_tools,helmet,หมวกนิรภัย
+world.workplace_tools,gloves,ถุงมือทำงาน
+world.workplace_tools,safety glasses,แว่นตานิรภัย
+world.workplace_tools,uniform,เครื่องแบบ
+world.workplace_tools,badge,ป้ายชื่อ
+world.workplace_tools,forklift,รถยกโฟล์คลิฟต์
+world.workplace_tools,crane,รถเครน
+world.workplace_tools,bulldozer,รถปราบดิน
+world.workplace_tools,wheelbarrow,รถเข็นทราย
+world.workplace_tools,workbench,โต๊ะช่าง
+world.safety,danger,อันตราย
+world.safety,safe,ปลอดภัย
+world.safety,careful,ระวัง
+world.safety,fire,ไฟ
+world.safety,fire extinguisher,ถังดับเพลิง
+world.safety,emergency exit,ทางหนีไฟ
+world.safety,help,ช่วยด้วย
+world.safety,police,ตำรวจ
+world.safety,warning,คำเตือน
+world.safety,alarm,สัญญาณเตือนภัย
+world.safety,first aid kit,ชุดปฐมพยาบาล
+world.safety,seat belt safety,คาดเข็มขัดนิรภัย
+world.safety,helmet safety,สวมหมวกนิรภัย
+world.safety,crosswalk,ทางม้าลาย
+world.safety,traffic light,ไฟจราจร
+world.safety,red light,ไฟแดง
+world.safety,green light,ไฟเขียว
+world.safety,speed limit,ขีดจำกัดความเร็ว
+world.safety,accident,อุบัติเหตุ
+world.safety,lost,หลงทาง
+world.safety,slippery,ลื่น
+world.safety,do not touch,ห้ามสัมผัส
+world.safety,no entry,ห้ามเข้า
+world.safety,careful driving,ขับรถอย่างระมัดระวัง
+world.directions,left,ซ้าย
+world.directions,right,ขวา
+world.directions,straight,ตรงไป
+world.directions,up,ขึ้นข้างบน
+world.directions,down,ลงข้างล่าง
+world.directions,here,ตรงนี้
+world.directions,there,ตรงนั้น
+world.directions,far,ไกล
+world.directions,near,ใกล้ๆ
+world.directions,corner,มุมถนน
+world.directions,intersection,สี่แยก
+world.directions,turn left,เลี้ยวซ้าย
+world.directions,turn right,เลี้ยวขวา
+world.directions,go straight,ตรงไปเรื่อยๆ
+world.directions,opposite,ตรงข้าม
+world.directions,beside,ข้างเคียง
+world.directions,middle,ตรงกลาง
+world.directions,where is,อยู่ที่ไหน
+world.directions,distance,ระยะทาง
+world.directions,address,ตำแหน่งที่ตั้ง
+world.directions,road sign,ป้ายจราจร
+world.directions,map reading,การอ่านแผนที่
+world.directions,lost way,การหลงทาง
+world.directions,route,เส้นทาง
+world.shapes_sizes,round,ทรงกลม
+world.shapes_sizes,square shape,ทรงสี่เหลี่ยม
+world.shapes_sizes,triangle shape,ทรงสามเหลี่ยม
+world.shapes_sizes,oval,ทรงรี
+world.shapes_sizes,star shape,ทรงดาว
+world.shapes_sizes,straight line,เส้นตรงเดียว
+world.shapes_sizes,curve,เส้นโค้ง
+world.shapes_sizes,big,ใหญ่
+world.shapes_sizes,small,เล็ก
+world.shapes_sizes,huge,ใหญ่โต
+world.shapes_sizes,tiny,เล็กจิ๋ว
+world.shapes_sizes,wide,กว้าง
+world.shapes_sizes,narrow,แคบ
+world.shapes_sizes,long,ยาว
+world.shapes_sizes,thick,หนา
+world.shapes_sizes,thin layer,ชั้นบาง
+world.shapes_sizes,flat,แบน
+world.shapes_sizes,deep hole,หลุมลึก
+world.shapes_sizes,pattern,ลวดลาย
+world.shapes_sizes,striped,ลายทาง
+world.shapes_sizes,dotted,ลายจุด
+world.shapes_sizes,size,ขนาดรูปร่าง
+world.shapes_sizes,shape,รูปทรง
+world.shapes_sizes,corner point,มุมแหลม
+world.materials,wood,ไม้เนื้อแข็ง
+world.materials,metal,โลหะ
+world.materials,iron metal,เหล็ก
+world.materials,steel,เหล็กกล้า
+world.materials,gold,ทองคำ
+world.materials,silver,เงิน
+world.materials,copper,ทองแดง
+world.materials,aluminum,อะลูมิเนียม
+world.materials,glass material,กระจก
+world.materials,plastic material,วัสดุพลาสติก
+world.materials,rubber,ยาง
+world.materials,leather,หนัง
+world.materials,cotton fabric,ผ้าฝ้าย
+world.materials,wool,ขนสัตว์
+world.materials,silk,ไหม
+world.materials,paper material,วัสดุกระดาษ
+world.materials,cardboard,กระดาษแข็ง
+world.materials,stone,หิน
+world.materials,brick,อิฐ
+world.materials,cement,ปูนซีเมนต์
+world.materials,clay,ดินเหนียว
+world.materials,concrete,คอนกรีต
+world.materials,marble,หินอ่อน
+world.materials,ceramic,เซรามิก
+world.wild_animals,lion,สิงโต
+world.wild_animals,tiger,เสือโคร่ง
+world.wild_animals,elephant,ช้าง
+world.wild_animals,bear,หมี
+world.wild_animals,wolf,หมาป่า
+world.wild_animals,fox,จิ้งจอก
+world.wild_animals,deer,กวาง
+world.wild_animals,monkey,ลิง
+world.wild_animals,giraffe,ยีราฟ
+world.wild_animals,zebra,ม้าลาย
+world.wild_animals,camel,อูฐ
+world.wild_animals,leopard,เสือดาว
+world.wild_animals,rhinoceros,แรด
+world.wild_animals,hippopotamus,ฮิปโปโปเตมัส
+world.wild_animals,crocodile,จระเข้
+world.wild_animals,snake,งู
+world.wild_animals,turtle,เต่า
+world.wild_animals,rabbit,กระต่าย
+world.wild_animals,squirrel,กระรอก
+world.wild_animals,jackal,หมาจิ้งจอกทอง
+world.wild_animals,kangaroo,จิงโจ้
+world.wild_animals,panda,แพนด้า
+world.wild_animals,gazelle,ละมั่ง
+world.farm_pets,cat,แมว
+world.farm_pets,dog,สุนัข
+world.farm_pets,horse,ม้า
+world.farm_pets,donkey,ลา
+world.farm_pets,cow farm,วัวเลี้ยง
+world.farm_pets,buffalo,ควาย
+world.farm_pets,goat farm,แพะเลี้ยง
+world.farm_pets,sheep farm,แกะเลี้ยง
+world.farm_pets,rooster,ไก่ตัวผู้
+world.farm_pets,duck,เป็ด
+world.farm_pets,goose,ห่าน
+world.farm_pets,pigeon,นกพิราบ
+world.farm_pets,parrot,นกแก้ว
+world.farm_pets,fish pet,ปลาเลี้ยง
+world.farm_pets,hamster,หนูแฮมสเตอร์
+world.farm_pets,kitten,ลูกแมว
+world.farm_pets,puppy,ลูกสุนัข
+world.farm_pets,calf,ลูกวัว
+world.farm_pets,lamb animal,ลูกแกะ
+world.farm_pets,pet food,อาหารสัตว์เลี้ยง
+world.farm_pets,pet,สัตว์เลี้ยง
+world.farm_pets,cage,กรง
+world.farm_pets,leash,สายจูง
+world.birds_insects,bird,นก
+world.birds_insects,eagle,นกอินทรี
+world.birds_insects,owl,นกฮูก
+world.birds_insects,sparrow,นกกระจอก
+world.birds_insects,crow,อีกา
+world.birds_insects,falcon,เหยี่ยว
+world.birds_insects,peacock,นกยูง
+world.birds_insects,swan,หงส์
+world.birds_insects,ostrich,นกกระจอกเทศ
+world.birds_insects,penguin,เพนกวิน
+world.birds_insects,bee,ผึ้ง
+world.birds_insects,butterfly,ผีเสื้อ
+world.birds_insects,ant,มด
+world.birds_insects,fly,แมลงวัน
+world.birds_insects,mosquito,ยุง
+world.birds_insects,spider,แมงมุม
+world.birds_insects,beetle,ด้วง
+world.birds_insects,grasshopper,ตั๊กแตน
+world.birds_insects,dragonfly,แมลงปอ
+world.birds_insects,ladybug,เต่าทอง
+world.birds_insects,wing,ปีก
+world.birds_insects,nest,รังนก
+world.birds_insects,feather,ขนนก
+world.birds_insects,beehive,รังผึ้ง
+world.sea_life,fish,ปลาชนิดต่างๆ
+world.sea_life,whale,วาฬ
+world.sea_life,dolphin,โลมา
+world.sea_life,shark,ฉลาม
+world.sea_life,octopus,ปลาหมึกยักษ์
+world.sea_life,jellyfish,แมงกะพรุน
+world.sea_life,starfish,ปลาดาว
+world.sea_life,seahorse,ม้าน้ำ
+world.sea_life,crab animal,ปูทะเล
+world.sea_life,lobster,กุ้งมังกร
+world.sea_life,seal,แมวน้ำ
+world.sea_life,turtle sea,เต่าทะเล
+world.sea_life,clam,หอยกาบ
+world.sea_life,seaweed,สาหร่ายทะเล
+world.sea_life,fin,ครีบปลา
+world.sea_life,scales,เกล็ดปลา
+world.sea_life,gills,เหงือกปลา
+world.sea_life,school of fish,ฝูงปลา
+life.body_health,skin,ผิวหนัง
+life.body_health,lip,ริมฝีปาก
+life.body_health,forehead,หน้าผาก
+life.body_health,eyebrow,คิ้ว
+life.body_health,eyelash,ขนตา
+life.body_health,palm,ฝ่ามือ
+life.body_health,fist,กำปั้น
+life.body_health,thumb,นิ้วหัวแม่มือ
+life.body_health,nail,เล็บ
+life.body_health,wrist,ข้อมือ
+life.body_health,ankle,ข้อเท้า
+life.body_health,toe,นิ้วเท้า
+life.body_health,waist,เอว
+life.body_health,throat,ลำคอ
+life.body_health,lung,ปอด
+life.body_health,kidney,ไต
+life.body_health,spine,กระดูกสันหลัง
+life.body_health,vein,หลอดเลือดดำ
+life.body_health,tear,น้ำตา
+life.body_health,voice,เสียงพูด
+life.relationships,man,ผู้ชาย
+life.relationships,woman,ผู้หญิง
+life.relationships,boy,เด็กชาย
+life.relationships,girl,เด็กหญิง
+life.relationships,baby,ทารก
+life.relationships,child,เด็ก
+life.relationships,adult,ผู้ใหญ่
+life.relationships,elder,ผู้สูงอายุ
+life.relationships,people,ผู้คน
+life.relationships,person,บุคคล
+life.relationships,family,ครอบครัว
+life.relationships,parents,พ่อแม่
+life.relationships,brother-in-law,พี่เขย
+life.relationships,orphan,เด็กกำพร้า
+life.relationships,widow,หญิงม่าย
+life.relationships,leader,ผู้นำ
+life.relationships,member,สมาชิก
+life.relationships,group,กลุ่ม
+life.relationships,crowd,ฝูงชน
+life.relationships,pair of friends,เพื่อนคู่หู
+study.verbs_daily,give,ให้
+study.verbs_daily,take,เอา
+study.verbs_daily,make,ทำ
+study.verbs_daily,say,พูด
+study.verbs_daily,tell,บอก
+study.verbs_daily,sit,นั่ง
+study.verbs_daily,stand,ยืน
+study.verbs_daily,live,อยู่อาศัย
+study.verbs_daily,find,พบ
+study.verbs_daily,lose,ทำหาย
+study.verbs_daily,keep,เก็บไว้
+study.verbs_daily,bring,นำมา
+study.verbs_daily,show,แสดงให้ดู
+study.verbs_daily,call,เรียก
+study.verbs_daily,try,พยายาม
+study.verbs_daily,use,ใช้
+study.verbs_daily,change,เปลี่ยน
+study.verbs_daily,build,สร้าง
+study.verbs_daily,break,ทำพัง
+study.verbs_daily,fix,ซ่อม
+study.verbs_daily,cut,ตัด
+study.verbs_daily,wash,ล้าง
+study.verbs_daily,cook meal,ปรุงอาหาร
+study.verbs_daily,eat,กิน
+study.verbs_daily,drink,ดื่ม
+study.verbs_daily,sleep,นอนหลับ
+study.verbs_daily,wake up,ตื่นนอน
+study.verbs_daily,wear,สวมใส่
+study.verbs_daily,open,เปิด
+study.verbs_daily,close,ปิด
+study.verbs_daily,buy,ซื้อของ
+study.verbs_daily,pay for,ชำระเงิน
+study.verbs_daily,meet,พบปะ
+study.verbs_daily,visit,เยี่ยมเยือน
+study.verbs_daily,invite,เชิญ
+study.verbs_daily,thank,ขอบคุณ
+study.verbs_daily,love,รัก
+study.verbs_daily,smile,ยิ้ม
+study.verbs_daily,cry,ร้องไห้
+study.verbs_daily,shout,ตะโกน
+study.verbs_daily,whisper,กระซิบ
+study.verbs_daily,teach,สอน
+study.verbs_daily,count,นับ
+study.verbs_daily,draw,วาดรูป
+study.verbs_daily,sweep,กวาดพื้น
+study.verbs_daily,pray,ละหมาด
+study.verbs_daily,rest,พักผ่อน
+study.verbs_daily,born,เกิด
+study.verbs_daily,grow up,เติบโตเป็นผู้ใหญ่
+study.verbs_daily,die,เสียชีวิต
+life.produce,grape,องุ่น
+life.produce,apple,แอปเปิล
+life.produce,banana,กล้วย
+life.produce,mango,มะม่วง
+life.produce,watermelon,แตงโม
+life.produce,melon,เมลอน
+life.produce,pear,ลูกแพร์
+life.produce,peach,พีช
+life.produce,plum,ลูกพลัม
+life.produce,fig,มะเดื่อ
+life.produce,pomegranate,ทับทิม
+life.produce,strawberry,สตรอว์เบอร์รี
+life.produce,guava,ฝรั่ง
+life.produce,papaya,มะละกอ
+life.produce,tomato,มะเขือเทศ
+life.produce,potato,มันฝรั่ง
+life.produce,eggplant,มะเขือม่วง
+life.produce,cauliflower,ดอกกะหล่ำ
+life.produce,cabbage,กะหล่ำปลี
+life.produce,peas,ถั่วลันเตา
+life.produce,beans,ถั่วฝักยาว
+life.produce,okra,กระเจี๊ยบเขียว
+life.produce,radish,หัวผักกาด
+life.produce,beetroot,บีตรูท
+life.produce,pumpkin,ฟักทอง
+life.produce,lettuce,ผักสลัด
+life.produce,coriander,ผักชี
+life.produce,parsley,พาร์สลีย์
+life.produce,mint,สะระแหน่
+life.produce,green chili,พริกเขียว
+life.spices_grains,oil,น้ำมันปรุงอาหาร
+life.spices_grains,salt,เกลือ
+life.spices_grains,black pepper,พริกไทยดำ
+life.spices_grains,cumin,ยี่หร่า
+life.spices_grains,turmeric,ขมิ้น
+life.spices_grains,cinnamon,อบเชย
+life.spices_grains,cardamom,กระวาน
+life.spices_grains,clove,กานพลู
+life.spices_grains,vinegar,น้ำส้มสายชู
+life.spices_grains,lentils,ถั่วเลนทิล
+life.spices_grains,chickpeas,ถั่วลูกไก่
+life.spices_grains,oats,ข้าวโอ๊ต
+life.spices_grains,semolina,เซโมลินา
+life.spices_grains,yeast,ยีสต์
+life.spices_grains,baking powder,ผงฟู
+life.spices_grains,sesame,งา
+life.spices_grains,saffron spice,หญ้าฝรั่น
+life.spices_grains,ginger root,ขิง
+life.spices_grains,garlic clove,กลีบกระเทียม
+life.spices_grains,cooking oil,น้ำมันบริสุทธิ์
+life.clothing,shirt,เสื้อเชิ้ต
+life.clothing,trousers,กางเกงขายาว
+life.clothing,dress,ชุดเดรส
+life.clothing,skirt,กระโปรง
+life.clothing,coat,เสื้อโค้ท
+life.clothing,sweater,เสื้อไหมพรม
+life.clothing,belt,เข็มขัด
+life.clothing,socks,ถุงเท้า
+life.clothing,shoes,รองเท้า
+life.clothing,sandals,รองเท้าแตะ
+life.clothing,boots,รองเท้าบู๊ต
+life.clothing,pocket,กระเป๋าเสื้อ
+life.clothing,button,กระดุม
+life.clothing,zipper,ซิป
+life.clothing,sleeve,แขนเสื้อ
+life.clothing,collar,ปกเสื้อ
+life.clothing,pajamas,ชุดนอน
+life.clothing,traditional dress,ชุดประจำชาติ
+life.clothing,headscarf,ผ้าคลุมศีรษะ
+life.clothing,turban,ผ้าโพกศีรษะ
+life.clothing,cap,หมวกแก๊ป
+life.clothing,raincoat,เสื้อกันฝน
+life.clothing,gloves clothing,ถุงมือกันหนาว
+life.clothing,umbrella,ร่ม
+life.clothing,uniform clothing,ชุดเครื่องแบบ
+home.furniture,sofa bed,โซฟาเบด
+home.furniture,bunk bed,เตียงสองชั้น
+home.furniture,dressing table,โต๊ะเครื่องแป้ง
+home.furniture,wall shelf,ชั้นติดผนัง
+home.furniture,office chair,เก้าอี้สำนักงาน
+home.furniture,folding chair,เก้าอี้พับ
+home.furniture,chest,หีบ
+home.furniture,screen divider,ฉากกั้นห้อง
+home.house_rooms,dining room,ห้องรับประทานอาหาร
+home.house_rooms,children's room,ห้องเด็ก
+home.house_rooms,prayer room,ห้องละหมาด
+home.house_rooms,terrace,ดาดฟ้า
+home.house_rooms,porch,ชานบ้าน
+home.house_rooms,courtyard,ลานหน้าบ้าน
+home.house_rooms,pantry,ห้องเก็บอาหาร
+home.house_rooms,stairs,ขั้นบันได
+home.house_rooms,chimney,ปล่องควัน
+home.house_rooms,fence,รั้ว
+home.tools_repair,paint,สีทาบ้าน
+home.tools_repair,paint roller,ลูกกลิ้งทาสี
+home.tools_repair,wire,สายไฟฟ้า
+home.tools_repair,pipe,ท่อ
+home.tools_repair,tap,ก๊อกน้ำ
+home.tools_repair,leak,รอยรั่ว
+home.tools_repair,crack,รอยแตก
+home.tools_repair,hole,รู
+home.tools_repair,tool,เครื่องมือช่าง
+home.tools_repair,measure,วัด
+home.tools_repair,tighten,ขันให้แน่น
+home.tools_repair,loosen,คลายให้หลวม
+home.tools_repair,paint wall,ทาสีผนัง
+home.electronics,earphones,หูฟังแบบเสียบหู
+home.electronics,microphone,ไมโครโฟน
+home.electronics,webcam,เว็บแคม
+home.electronics,hard drive,ฮาร์ดดิสก์
+home.electronics,wifi,ไวไฟ
+home.electronics,bluetooth,บลูทูธ
+home.electronics,touch screen,หน้าจอสัมผัส
+home.electronics,fan,พัดลม
+home.electronics,air conditioner,เครื่องปรับอากาศ
+home.electronics,heater,เครื่องทำความร้อน
+home.electronics,refrigerator,ตู้เย็น
+home.electronics,microwave,ไมโครเวฟ
+home.electronics,vacuum cleaner,เครื่องดูดฝุ่น
+home.electronics,water heater,เครื่องทำน้ำอุ่น
+home.electronics,electric kettle,กาต้มน้ำไฟฟ้า
+home.electronics,remote battery,ถ่านรีโมต
+home.electronics,power cut,ไฟดับ
+home.electronics,turn on,เปิดเครื่อง
+home.electronics,turn off,ปิดเครื่อง
+home.electronics,charge,ชาร์จไฟ
+home.electronics,plug in,เสียบปลั๊ก
+life.drinks,cup of tea,ชาหนึ่งถ้วย
+life.drinks,cup of water,น้ำหนึ่งแก้ว
+life.drinks,glass,แก้วน้ำ
+life.drinks,bottle,ขวด
+life.drinks,jug,เหยือก
+life.drinks,straw,หลอดดูด
+life.drinks,sugar in tea,น้ำตาลในชา
+life.drinks,black tea,ชาดำ
+life.drinks,spiced tea,ชามาซาลา
+life.drinks,sweet drink,เครื่องดื่มรสหวาน
+life.drinks,sip,จิบ
+life.drinks,quench thirst,ดับกระหาย
+life.drinks,pour water,รินน้ำ
+life.drinks,boiled water,น้ำต้มสุก
+life.dairy_bakery,paneer,ปานีร์
+life.dairy_bakery,naan,นาน
+life.dairy_bakery,roti,โรตี
+life.dairy_bakery,paratha,ปราตา
+life.dairy_bakery,sandwich,แซนด์วิช
+life.dairy_bakery,pizza,พิซซ่า
+life.dairy_bakery,cereal,ซีเรียลอาหารเช้า
+life.dairy_bakery,omelette,ไข่เจียว
+life.dairy_bakery,boiled egg,ไข่ต้ม
+life.dairy_bakery,fried egg,ไข่ดาว
+life.dairy_bakery,whipped cream,วิปครีม
+life.dairy_bakery,loaf,ก้อนขนมปัง
+life.dairy_bakery,crumb,เศษขนมปัง
+life.dairy_bakery,crust,เปลือกขนมปัง
+life.meat_fish,rice and chicken,ข้าวกับไก่
+life.meat_fish,fish curry,แกงปลา
+life.meat_fish,chicken breast,อกไก่
+life.meat_fish,goat meat,แกงเนื้อแพะ
+life.meat_fish,sausage,ไส้กรอก
+life.meat_fish,fresh meat,เนื้อสด
+life.meat_fish,fishing net,อวนจับปลา
+life.meat_fish,fishbone,ก้างปลา
+life.meat_fish,egg,ไข่ไก่
+life.restaurant,waitress,พนักงานเสิร์ฟหญิง
+life.restaurant,buffet,บุฟเฟต์
+life.restaurant,fast food,ฟาสต์ฟู้ด
+life.restaurant,café,คาเฟ่
+life.restaurant,canteen,โรงอาหาร
+life.restaurant,sweet dish,ของหวานรสหวาน
+life.restaurant,spicy food,อาหารเผ็ด
+life.restaurant,not spicy,อาหารไม่เผ็ด
+life.restaurant,water please,ขอน้ำหน่อย
+life.restaurant,the bill please,ขอบิลหน่อย
+life.restaurant,enjoy your meal,ทานให้อร่อย
+life.restaurant,I am vegetarian,ฉันทานมังสวิรัติ
+life.restaurant,salt shaker,กระปุกเกลือ
+life.restaurant,tray,ถาดเสิร์ฟ
+life.personal_care,shaving,การโกนหนวด
+life.personal_care,brushing teeth,การแปรงฟัน
+life.personal_care,washing hair,การสระผม
+life.personal_care,trimming nails,การตัดเล็บ
+life.personal_care,combing hair,การหวีผม
+life.personal_care,ablution,วูดู
+life.personal_care,bathroom mirror,กระจกบานเล็กในห้องน้ำ
+life.personal_care,bath towel,ผ้าขนหนูอาบน้ำ
+life.personal_care,hair dryer,ไดร์เป่าผม
+life.personal_care,cream,ครีมทาผิว
+life.personal_care,henna,เฮนน่า
+life.personal_care,kohl,โคล
+life.personal_care,oil massage,การนวดน้ำมัน
+life.medical,sick,ป่วย
+life.medical,sore throat,เจ็บคอ
+life.medical,runny nose,น้ำมูกไหล
+life.medical,sneeze,จาม
+life.medical,dizzy,เวียนหัว
+life.medical,vomit,อาเจียน
+life.medical,diarrhea,ท้องเสีย
+life.medical,rash,ผื่นขึ้น
+life.medical,swelling,อาการบวม
+life.medical,X-ray,เอกซเรย์
+life.medical,vaccination,การฉีดวัคซีน
+life.medical,eye drops,ยาหยอดตา
+life.medical,cough syrup,ยาแก้ไอ
+life.medical,painkiller,ยาแก้ปวด
+life.medical,ointment,ยาขี้ผึ้ง
+life.medical,wheelchair,รถเข็นผู้ป่วย
+life.medical,crutches,ไม้ค้ำยัน
+life.medical,health,สุขภาพ
+life.medical,rest,เวลาพัก
+life.shopping,bargain,ต่อราคา
+life.shopping,sale,ลดราคา
+life.shopping,brand,แบรนด์
+life.shopping,label,ป้ายสินค้า
+life.shopping,fresh,ใหม่เอี่ยม
+life.shopping,packet,ห่อเล็ก
+life.shopping,weigh,ชั่งน้ำหนัก
+life.shopping,scale shop,เครื่องชั่งในร้าน
+life.shopping,try on,ลองสวม
+life.shopping,fitting room,ห้องลองเสื้อ
+life.shopping,return,ส่งคืน
+life.shopping,refund,การคืนเงิน
+life.shopping,online shopping,ช้อปปิ้งออนไลน์
+life.shopping,delivery,บริการจัดส่ง
+life.shopping,order online,สั่งซื้อออนไลน์
+life.shopping,shopping mall,ห้างสรรพสินค้า
+life.shopping,grocery store,ร้านขายของชำ
+life.hobbies,reading books,อ่านหนังสือเป็นงานอดิเรก
+life.hobbies,painting pictures,วาดภาพเป็นงานอดิเรก
+life.hobbies,taking photos,ถ่ายรูป
+life.hobbies,growing plants,ปลูกต้นไม้
+life.hobbies,bird watching,ดูนก
+life.hobbies,walking in the park,เดินเล่นในสวน
+life.hobbies,board game,เกมกระดาน
+life.hobbies,carrom,แคร์รอม
+life.hobbies,ludo,ลูโด
+life.hobbies,jigsaw,จิ๊กซอว์
+life.hobbies,embroidery,งานปัก
+life.hobbies,pottery,การปั้นเครื่องปั้นดินเผา
+life.hobbies,woodwork,งานไม้
+life.hobbies,storytelling,การเล่าเรื่อง
+life.hobbies,learning languages,การเรียนภาษา
+life.hobbies,memorizing,การฝึกท่องจำ
+life.hobbies,exploring,การสำรวจ
