@@ -165,9 +165,15 @@ void main() {
     expect(find.text('English'), findsOneWidget);
     await tester.tap(find.byKey(const Key('wordPacksBack')));
     await settle(tester);
+    // While choosing, the current meaning language stays in the list, ticked.
+    expect(find.byIcon(Icons.check_circle_rounded), findsOneWidget);
+    await tester.enterText(find.byKey(const Key('wordPacksLanguage')), 'Deutsch');
+    await settle(tester);
     await tester.tap(find.text('Deutsch').last);
     await settle(tester);
     // Now German is the meaning language and English can be learned.
+    await tester.enterText(find.byKey(const Key('wordPacksLanguage')), 'English');
+    await settle(tester);
     await tester.tap(find.text('English').last);
     await settle(tester);
     await tester.tap(find.byKey(const Key('wordPacksAddAll')));

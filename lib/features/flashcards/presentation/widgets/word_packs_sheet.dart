@@ -73,11 +73,12 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
 
   String get _backTag => _back ?? context.language.tag;
 
-  /// Languages to offer: never the meaning language itself, and while the meaning language
-  /// is being chosen, never the one being learned.
+  /// Languages to offer: to learn, never the meaning language itself; while the meaning
+  /// language is being chosen, every language except the one being learned (the current
+  /// meaning language stays in the list, ticked).
   List<SupportedLanguage> get _choices {
     final seen = <String>{
-      packCode(_backTag),
+      if (!_pickingBack) packCode(_backTag),
       if (_pickingBack && _learn != null) packCode(_learn!),
     };
     return [
@@ -108,7 +109,11 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
           key: Key('wordLang_${l.tag}'),
           title: Text(l.nativeName),
           subtitle: local == l.nativeName ? null : Text(local),
-          trailing: const Icon(Icons.chevron_right_rounded),
+          trailing: Icon(
+            _pickingBack && packCode(l.tag) == packCode(_backTag)
+                ? Icons.check_circle_rounded
+                : Icons.chevron_right_rounded,
+          ),
           onTap: () => _pickingBack ? _setBack(l.tag) : _pick(l.tag),
         ),
       ),
