@@ -65,7 +65,31 @@ catalog branches; always dry-run with `tool/handwork/build_concepts.py`. Conjuga
 - Ideas not done (suggestions only): "ready words" count in the app, "report error" button, paid tier/keys (needs approval).
 
 ## 6. Prompt to paste into a new session (Arabic)
-> اقرأ CLAUDE.md ثم docs/HANDOFF_PACKS.md بالكامل وكمل العمل من حيث توقفنا بدون أسئلة: أولاً تحقق من سلسلة df-packs وأعد تشغيلها (chain=0) إن توقفت
-> وتأكد من وصول الكلمات في packs/STATS.md على فرع content-packs. ثم اكتب كلمات اللغات المتبقية يدويًا بالترتيب الوارد في القسم 3 (ابدأ بإكمال az_b وaz_c ثم ship_lang.sh)،
-> كل لغة تُدمج فور اكتمالها عبر PR إلى claude-dev. بعدها عمّق الهندية (concepts_4.csv). لا تلمس main ولا release/play-store ولا android-release.yml.
-> لا قواميس ولا مجموعات بيانات خارجية، ولا كلمات مخالفة شرعًا أو أخلاقًا، ولا نطق صوتي مكتوب. أرسل لي تقريرًا قصيرًا بالعربية بين كل خطوة وأخرى ولا تتوقف حتى تتحقق شروط التوقف.
+> اقرأ CLAUDE.md ثم docs/HANDOFF_PACKS.md (الأقسام 0 و1 و2 و7 فقط تكفي) وكمل بدون أسئلة. الهدف: رفع اللغات الأقل حصيلة (القسم 7) بأقل توكنز ممكنة.
+> أولاً افحص STATS.md على content-packs وسلسلة df-packs (أعد تشغيلها بـ chain=0 إن توقفت) وتأكد أن hi > 5000 وأن ru/el وصلتا ~2400 كلمة على المفاهيم المشتركة.
+> ثم اكتب اللغات بالترتيب والأسلوب الموفّر للتوكنز في القسم 7 (لغة قريبة كأساس + تعديلات فقط)، كل لغة تُدمج فور اكتمالها عبر PR إلى claude-dev.
+> لا تلمس main ولا release/play-store ولا android-release.yml. لا قواميس ولا مجموعات بيانات خارجية، ولا كلمات مخالفة شرعًا أو أخلاقًا، ولا نطق صوتي مكتوب.
+> تقارير عربية قصيرة جدًا (سطر أو سطران) بين الخطوات، ولا تتوقف حتى تنتهي القائمة أو يطلب المالك.
+
+## 7. Low-resource languages (next session) — token-saving plan
+State (2026-12-07 evening): all 71 UI languages are hand-written and merged. The languages below are NOT UI languages and sit at ~715-870 shared words
+(ha 1613, or 1591, yo 1225, my 1070, om 1062, no/nn/tl done this session — they land after the next df-packs runs):
+ug sd tg mt ps sa tk tt yue ckb eo ku ht lo ln ceb jv hmn cy la am ga dv lb gd ny fy bo fo gn km as zh-CN ff wo so xh sn ti sm rw mg lg mi haw st zu tn qu su ig om my yo or ha pt-BR.
+Priority = most speakers / most useful first: yue, zh-CN, pt-BR (variants: reuse zh/pt with overrides), then am, so, zu, xh, ha, yo, ig, jv, su, ceb, my, km, lo, ps, sd, ku, ckb, tg, tk, tt, ug, mt, cy, ga, gd, la, eo, lb, fy, then the rest.
+Cheap-first order: (1) variants/close relatives via BASE + OVERRIDES, (2) clusters (write one, derive siblings), (3) fully new languages last.
+
+Token-saving method that worked (nn from nb: 402 overrides instead of 1811 words, ~1/4 of the tokens):
+1. Print the base language words once: `python3 - <<EOF ... csv.DictReader(open('packs/hand/lang_<base>.csv')) ... '|'.join(f"{i}:{w}")` (about 8k tokens). Do NOT print the English list again.
+2. Write ONLY the cells that differ as `idx word|idx word|...` (one heredoc), apply them over the base list in python, write `tool/handwork/wip/<code>_{a,b,c}.txt`
+   (a = 0-619, b = 620-1214, c = 1215-1810, lines `idx word`), then `DRY=1 bash tool/handwork/ship_lang.sh <code> <Script> <Name>` and, if ~1790+ accepted, ship without DRY.
+3. Suggested bases (only where the languages really are close, otherwise write fresh): yue<-zh, zh-CN<-zh, pt-BR<-pt, gd<-ga (check), lb<-de, fy<-nl, sa<-hi script Deva,
+   tk<-tr/az, tt<-kk/ru loans, ug<-uz/tr loans (Arab), as<-bn, ckb<->ku (check), zu<->xh<->st<->tn<->sn<->rw<->lg<->ny (Bantu: write zu fully, derive others),
+   ceb<->tl, jv/su<-id, haw/mi/sm (Polynesian cluster), mt (fresh), eo/la (fresh, high quality).
+   If a language is not known well enough to be correct, skip it or leave cells blank (blank = skipped, never invent); a correct short list beats a wrong long one.
+4. Writing in several languages of one cluster in the same session reuses the printed base list (cheaper than a new session per language).
+5. Never run the full test suite; `ship_lang.sh` already runs hand.run checks + fast_check; unit tests only if code changes.
+6. Keep reports to 1-2 Arabic lines; do not re-read files you just wrote.
+Rules that must hold for every cell: script matches the language (`rules.term_problem`), one word or short phrase, no parentheses, no romanization/phonetic spelling,
+no same-branch duplicates, nothing hazardous/unethical/un-Islamic, no all-caps Latin words, Uzbek-style apostrophes ASCII, no stray soft hyphens.
+Quality: an earlier spot-check of 40 ro words flagged 45 % — offer the owner a 40-word spot-check per big language (ro, ru, el, bg, cs, sv, pl) after the tail is done.
+
