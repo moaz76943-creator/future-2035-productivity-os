@@ -47,6 +47,10 @@ if [ -f "tool/check_project_guardrails.py" ]; then
   python3 tool/check_project_guardrails.py
 fi
 
+if [ -f "tool/check_data_safety.py" ]; then
+  python3 tool/check_data_safety.py
+fi
+
 if [ -f "tool/check_vocab_rules.py" ]; then
   python3 tool/check_vocab_rules.py
 fi

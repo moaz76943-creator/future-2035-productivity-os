@@ -9,6 +9,7 @@ import '../../../core/providers/core_providers.dart';
 import '../../../core/security/secret_store.dart';
 import '../../../shared/widgets/dialogs.dart';
 import '../../settings/application/settings_providers.dart';
+import '../application/auto_backup_providers.dart';
 import '../application/backup_status.dart';
 import '../application/backup_ui.dart';
 import 'backup_dialogs.dart';
@@ -87,12 +88,28 @@ Future<void> restoreBackupFlow(BuildContext context, WidgetRef ref) async {
     final count = await runWithProgress(
       context,
       l10n.backupRestoring,
-      () => service.restore(data, password),
+      () async {
+        // Validate the chosen file first, then keep a copy of the current data so
+        // the restore itself can be undone from the automatic backups list.
+        await service.inspect(data, password);
+        await _keepSafetyCopy(ref);
+        return service.restore(data, password);
+      },
     );
     await ref.read(settingsProvider.notifier).reload();
     if (context.mounted) showMessage(context, l10n.backupRestored(count));
   } on Object catch (e) {
     if (context.mounted) showMessage(context, restoreFailureMessage(l10n, e));
+  }
+}
+
+/// A copy of the current data before it is replaced or erased. Never blocks the
+/// action: if the copy cannot be made the user's explicit choice still stands.
+Future<void> _keepSafetyCopy(WidgetRef ref) async {
+  try {
+    await ref.read(autoBackupProvider).saveNow();
+  } on Object {
+    // The restore is atomic anyway; erasing was confirmed twice.
   }
 }
 
@@ -111,6 +128,7 @@ Future<void> eraseAllDataFlow(BuildContext context, WidgetRef ref) async {
   if (!typed || !context.mounted) return;
   final messenger = ScaffoldMessenger.maybeOf(context);
   try {
+    await _keepSafetyCopy(ref);
     await ref.read(databaseProvider).wipeAllUserData();
     await ref.read(secretStoreProvider).delete(SecretKeys.assistantApiKey);
     await ref.read(settingsProvider.notifier).reload();

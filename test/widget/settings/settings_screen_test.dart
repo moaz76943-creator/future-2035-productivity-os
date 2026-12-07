@@ -1,9 +1,15 @@
+import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:cryptography/cryptography.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:future_os/core/backup/backup_service.dart';
+import 'package:future_os/core/providers/core_providers.dart';
+import 'package:future_os/core/security/secret_store.dart';
+import 'package:future_os/features/backup/application/auto_backup_providers.dart';
 import 'package:future_os/features/backup/application/backup_ui.dart';
+import 'package:future_os/features/backup/data/auto_backup.dart';
 import 'package:future_os/features/settings/application/settings_providers.dart';
 import 'package:future_os/features/settings/data/settings_repository.dart';
 import 'package:future_os/features/settings/presentation/settings_screen.dart';
@@ -14,6 +20,22 @@ import 'package:material_ui/material_ui.dart';
 import '../../helpers.dart';
 import '../widget_helpers.dart';
 import 'settings_test_utils.dart';
+
+/// Real file writes never finish inside a widget test's fake clock.
+class _NoSafetyCopy extends AutoBackup {
+  _NoSafetyCopy(Ref ref)
+    : super(
+        service: ref.watch(backupServiceProvider),
+        secrets: ref.watch(secretStoreProvider),
+        clock: ref.watch(clockProvider),
+      );
+  static int copies = 0;
+  @override
+  Future<File> saveNow() async {
+    copies++;
+    return File('none');
+  }
+}
 
 void main() {
   final en = lookupAppLocalizations(const Locale('en'));
@@ -126,7 +148,13 @@ void main() {
   for (final tag in ['en', 'ar']) {
     testWidgets('erase requires the exact localized word ($tag)', (tester) async {
       final l10n = tag == 'ar' ? ar : en;
-      final env = await pumpScreen(tester, const SettingsScreen(), localeTag: tag);
+      _NoSafetyCopy.copies = 0;
+      final env = await pumpScreen(
+        tester,
+        const SettingsScreen(),
+        localeTag: tag,
+        overrides: [autoBackupProvider.overrideWith(_NoSafetyCopy.new)],
+      );
       await TasksRepository(env.db, env.clock).create(const TaskDraft(title: 'keep me?'));
       await SettingsRepository(env.db).save(const AppSettings(onboardingDone: true));
       await settle(tester);
@@ -158,6 +186,7 @@ void main() {
 
       final rows = await env.db.select(env.db.tasks).get();
       expect(rows, isEmpty);
+      expect(_NoSafetyCopy.copies, 1, reason: 'a safety copy is made before erasing');
       final c = containerOf(tester, SettingsScreen);
       expect(c.read(settingsProvider).onboardingDone, isFalse);
       expect(find.text(l10n.settingsErased), findsOneWidget);

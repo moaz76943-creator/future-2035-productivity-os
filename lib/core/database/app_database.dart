@@ -10,6 +10,15 @@ part 'app_database.g.dart';
 /// [TextNormalizer.normalize]. See `database_connection.dart`.
 const String kNormalizeSqlFunction = 'fos_normalize';
 
+/// Thrown when the data on the phone was written by a newer app than this one.
+class DatabaseNewerThanAppException implements Exception {
+  const DatabaseNewerThanAppException(this.found, this.supported);
+  final int found;
+  final int supported;
+  @override
+  String toString() => 'DatabaseNewerThanAppException($found > $supported)';
+}
+
 @DriftDatabase(
   tables: [
     Projects,
@@ -45,7 +54,10 @@ class AppDatabase extends _$AppDatabase {
   /// Bump when the schema changes and add a step in [migration].
   /// Never drop user tables to resolve a migration problem.
   @override
-  int get schemaVersion => 11;
+  int get schemaVersion => currentSchemaVersion;
+
+  /// Also read by the app start (upgrade snapshot) and by tool/check_data_safety.py.
+  static const int currentSchemaVersion = 11;
 
   /// Tables introduced after schema v1, by version. Older backups lack them and
   /// restore them empty instead of being rejected.
@@ -58,77 +70,100 @@ class AppDatabase extends _$AppDatabase {
       await _createIndexes();
     },
     onUpgrade: (m, from, to) async {
-      // One guarded step per version. Never drop or recreate user tables here.
+      // Never drop or recreate user tables here. Every step is guarded and can
+      // be repeated safely (an interrupted upgrade simply runs again).
+      // Data newer than this app is never touched or "downgraded": the app
+      // refuses to open it and the file stays exactly as it is.
+      if (from > to) throw DatabaseNewerThanAppException(from, to);
       if (from < 2) {
         // v2: optional flashcard fields. Existing cards get '' (no extras).
-        await m.addColumn(flashcards, flashcards.extra);
+        await _addColumn(m, flashcards, flashcards.extra);
       }
       if (from < 3) {
         // v3: project milestones.
-        await m.createTable(milestones);
+        await _createTable(m, milestones);
         await customStatement(
           'CREATE INDEX IF NOT EXISTS idx_milestones_project ON milestones (project_id, due_at)',
         );
       }
       if (from < 4) {
         // v4: task work status and archive. Existing tasks: not started, not archived.
-        await m.addColumn(tasks, tasks.status);
-        await m.addColumn(tasks, tasks.archivedAt);
+        await _addColumn(m, tasks, tasks.status);
+        await _addColumn(m, tasks, tasks.archivedAt);
       }
       if (from < 5) {
         // v5: suspended flashcards and per-deck speech languages.
-        await m.addColumn(flashcards, flashcards.suspended);
-        await m.addColumn(decks, decks.frontLang);
-        await m.addColumn(decks, decks.backLang);
+        await _addColumn(m, flashcards, flashcards.suspended);
+        await _addColumn(m, decks, decks.frontLang);
+        await _addColumn(m, decks, decks.backLang);
       }
       if (from < 6) {
         // v6: FSRS-4.5 memory state and favourites. Reviewed cards get a
         // starting state from their SM-2 data: stability = current interval,
         // difficulty from the ease factor (2.5 → 5), last review from history.
-        await m.addColumn(flashcards, flashcards.stability);
-        await m.addColumn(flashcards, flashcards.difficulty);
-        await m.addColumn(flashcards, flashcards.lastReviewAt);
-        await m.addColumn(flashcards, flashcards.favorite);
-        await customStatement('''
+        final fresh = await _addColumn(m, flashcards, flashcards.stability);
+        await _addColumn(m, flashcards, flashcards.difficulty);
+        await _addColumn(m, flashcards, flashcards.lastReviewAt);
+        await _addColumn(m, flashcards, flashcards.favorite);
+        if (fresh) {
+          await customStatement('''
           UPDATE flashcards SET
             stability = MAX(interval_days, 0.5),
             difficulty = MIN(10.0, MAX(1.0, 5.0 + (2500 - ease) / 200.0)),
             last_review_at = (SELECT MAX(reviewed_at) FROM card_reviews r WHERE r.card_id = flashcards.id)
           WHERE state <> 'new'
         ''');
+        }
       }
       if (from < 7) {
         // v7: custom field values and card images / audio.
-        await m.addColumn(flashcards, flashcards.custom);
-        await m.createTable(cardMedia);
+        await _addColumn(m, flashcards, flashcards.custom);
+        await _createTable(m, cardMedia);
         await customStatement(
           'CREATE INDEX IF NOT EXISTS idx_card_media_card ON card_media (card_id)',
         );
       }
       if (from < 8) {
         // v8: pictures in notes.
-        await m.createTable(noteImages);
+        await _createTable(m, noteImages);
         await customStatement(
           'CREATE INDEX IF NOT EXISTS idx_note_images_note ON note_images (note_id)',
         );
       }
       if (from < 9) {
         // v9: hand-made card order.
-        await m.addColumn(flashcards, flashcards.position);
+        await _addColumn(m, flashcards, flashcards.position);
       }
       if (from < 10) {
         // v10: optional card colour per task. Existing tasks keep the white card.
-        await m.addColumn(tasks, tasks.color);
+        await _addColumn(m, tasks, tasks.color);
       }
       if (from < 11) {
         // v11: optional card colour per goal.
-        await m.addColumn(goals, goals.color);
+        await _addColumn(m, goals, goals.color);
       }
     },
     beforeOpen: (details) async {
       await customStatement('PRAGMA foreign_keys = ON');
     },
   );
+
+  /// Adds [column] unless the table already has it. True when it was added.
+  Future<bool> _addColumn(Migrator m, TableInfo<Table, Object?> table, GeneratedColumn<Object> column) async {
+    final rows = await customSelect('PRAGMA table_info(${table.actualTableName})').get();
+    if (rows.any((r) => r.read<String>('name') == column.name)) return false;
+    await m.addColumn(table, column);
+    return true;
+  }
+
+  /// Creates [table] unless it already exists.
+  Future<void> _createTable(Migrator m, TableInfo<Table, Object?> table) async {
+    final rows = await customSelect(
+      'SELECT 1 FROM sqlite_master WHERE type = ? AND name = ?',
+      variables: [Variable.withString('table'), Variable.withString(table.actualTableName)],
+    ).get();
+    if (rows.isEmpty) await m.createTable(table);
+  }
 
   Future<void> _createIndexes() async {
     const statements = [
