@@ -1,0 +1,1812 @@
+branch,en,gu
+home.furniture,chair,ખુરશી
+home.furniture,table,મેજ
+home.furniture,sofa,સોફા
+home.furniture,bed,પલંગ
+home.furniture,wardrobe,કબાટ
+home.furniture,bookshelf,પુસ્તકોનું કબાટ
+home.furniture,desk,લખવાનું મેજ
+home.furniture,drawer,ખાનું
+home.furniture,stool,સ્ટૂલ
+home.furniture,armchair,આરામ ખુરશી
+home.furniture,cabinet,અલમારી
+home.furniture,shelf,છાજલી
+home.furniture,dining table,જમવાનું મેજ
+home.furniture,coffee table,વચ્ચેનું મેજ
+home.furniture,mirror,અરીસો
+home.furniture,carpet,ગાલીચો
+home.furniture,curtain,પડદો
+home.furniture,cushion,તકિયો
+home.furniture,bench,બાંકડો
+home.furniture,cupboard,રસોડાનું કબાટ
+home.furniture,crib,પારણું
+home.furniture,hanger,કપડાં લટકાવવાનું હૂક
+home.furniture,shoe rack,ચંપલ રાખવાનું સ્ટેન્ડ
+home.furniture,nightstand,પલંગ પાસેનું મેજ
+home.house_rooms,living room,બેઠકખંડ
+home.house_rooms,bedroom,શયનખંડ
+home.house_rooms,kitchen,રસોડું
+home.house_rooms,bathroom,સ્નાનગૃહ
+home.house_rooms,toilet,શૌચાલય
+home.house_rooms,hall,સભાખંડ
+home.house_rooms,balcony,બાલ્કની
+home.house_rooms,garage,ગેરેજ
+home.house_rooms,attic,અટારી
+home.house_rooms,basement,ભોંયરું
+home.house_rooms,roof,છત
+home.house_rooms,corridor,ઓસરી
+home.house_rooms,staircase,દાદર
+home.house_rooms,yard,આંગણું
+home.house_rooms,garden,બગીચો
+home.house_rooms,guest room,મહેમાન ખંડ
+home.house_rooms,study room,વાંચન ખંડ
+home.house_rooms,storeroom,ભંડાર ખંડ
+home.house_rooms,laundry room,કપડાં ધોવાની જગ્યા
+home.house_rooms,entrance,પ્રવેશદ્વાર
+home.house_rooms,ceiling,છતની સપાટી
+home.house_rooms,floor,ફર્શ
+home.house_rooms,wall,દીવાલ
+home.house_rooms,window sill,બારીની ધાર
+home.tools_repair,hammer,હથોડી
+home.tools_repair,screwdriver,સ્ક્રુ ડ્રાઇવર
+home.tools_repair,wrench,પાનું
+home.tools_repair,pliers,સાણસી
+home.tools_repair,saw,કરવત
+home.tools_repair,drill,ડ્રિલ
+home.tools_repair,nail,ખીલી
+home.tools_repair,screw,સ્ક્રુ
+home.tools_repair,bolt,બોલ્ટ
+home.tools_repair,nut,નટ
+home.tools_repair,ladder,નિસરણી
+home.tools_repair,toolbox,ઓજારોની પેટી
+home.tools_repair,tape measure,માપપટ્ટી
+home.tools_repair,glue,ગુંદર
+home.tools_repair,paintbrush,પીંછી
+home.tools_repair,sandpaper,રેતી કાગળ
+home.tools_repair,spirit level,લેવલ
+home.tools_repair,flashlight,ટોર્ચ
+home.tools_repair,extension cord,લાંબો વાયર
+home.tools_repair,spanner,સ્પેનર
+home.tools_repair,chisel,છીણી
+home.tools_repair,shovel,પાવડો
+home.tools_repair,rope,દોરડું
+home.tools_repair,repair,સમારકામ
+home.electronics,television,ટેલિવિઝન
+home.electronics,remote control,રિમોટ
+home.electronics,computer,કમ્પ્યૂટર
+home.electronics,laptop,લેપટોપ
+home.electronics,tablet,ટેબ્લેટ
+home.electronics,mobile phone,મોબાઇલ ફોન
+home.electronics,charger,ચાર્જર
+home.electronics,battery,બેટરી
+home.electronics,headset,હેડસેટ
+home.electronics,keyboard,કીબોર્ડ
+home.electronics,computer mouse,માઉસ
+home.electronics,monitor,મોનિટર
+home.electronics,printer,પ્રિન્ટર
+home.electronics,camera,કેમેરા
+home.electronics,router,રાઉટર
+home.electronics,cable,વાયર
+home.electronics,plug,પ્લગ
+home.electronics,socket,સોકેટ
+home.electronics,switch,સ્વિચ
+home.electronics,power bank,પાવર બેંક
+home.electronics,speaker,સ્પીકર
+home.electronics,display,સ્ક્રીન
+home.electronics,flash drive,પેન ડ્રાઇવ
+home.electronics,smart watch,સ્માર્ટ ઘડિયાળ
+home.bedding_laundry,pillow,ઓશીકું
+home.bedding_laundry,blanket,ધાબળો
+home.bedding_laundry,bed sheet,ચાદર
+home.bedding_laundry,mattress,ગાદલું
+home.bedding_laundry,quilt,રજાઈ
+home.bedding_laundry,pillowcase,ઓશીકાનું કવર
+home.bedding_laundry,duvet,પાતળી રજાઈ
+home.bedding_laundry,detergent,કપડાં ધોવાનો પાવડર
+home.bedding_laundry,washing machine,કપડાં ધોવાનું મશીન
+home.bedding_laundry,clothesline,કપડાં સૂકવવાની દોરી
+home.bedding_laundry,clothes peg,કપડાં ક્લિપ
+home.bedding_laundry,iron,ઇસ્ત્રી
+home.bedding_laundry,ironing board,ઇસ્ત્રી કરવાનું મેજ
+home.bedding_laundry,laundry basket,કપડાંની ટોપલી
+home.bedding_laundry,fabric softener,કપડાં નરમ કરવાનું પ્રવાહી
+home.bedding_laundry,stain,ડાઘ
+home.bedding_laundry,dryer,કપડાં સૂકવવાનું મશીન
+home.bedding_laundry,folded clothes,ગડી કરેલાં કપડાં
+home.bedding_laundry,bed cover,પલંગની ચાદર
+home.bedding_laundry,prayer mat,જાનમાઝ
+home.cooking_tools,pot,તપેલું
+home.cooking_tools,pan,તવો
+home.cooking_tools,frying pan,કડાઈ
+home.cooking_tools,kettle,કીટલી
+home.cooking_tools,ladle,કડછી
+home.cooking_tools,spatula,ઝારો
+home.cooking_tools,whisk,વલોણી
+home.cooking_tools,grater,છીણી ખોરાક
+home.cooking_tools,colander,ચાળણી
+home.cooking_tools,cutting board,પાટલી
+home.cooking_tools,rolling pin,વેલણ
+home.cooking_tools,measuring cup,માપવાનો પ્યાલો
+home.cooking_tools,pressure cooker,પ્રેશર કૂકર
+home.cooking_tools,teapot,ચાની કીટલી
+home.cooking_tools,tongs,ચીપિયો
+home.cooking_tools,peeler,છાલ ઉતારવાનું સાધન
+home.cooking_tools,baking tray,બેકિંગ ટ્રે
+home.cooking_tools,lid,ઢાંકણ
+home.cooking_tools,mortar and pestle,ખાંડણી
+home.cooking_tools,oven mitt,ઓવનના મોજા
+home.cooking_tools,blender,બ્લેન્ડર
+home.cooking_tools,strainer,ગળણી
+home.cooking_tools,apron,એપ્રન
+home.doors_windows,door,દરવાજો
+home.doors_windows,window,બારી
+home.doors_windows,handle,હાથો
+home.doors_windows,lock,તાળું
+home.doors_windows,key,ચાવી
+home.doors_windows,doorbell,દરવાજાની ઘંટડી
+home.doors_windows,hinge,મિજાગરું
+home.doors_windows,gate,ફાટક
+home.doors_windows,glass,કાચ
+home.doors_windows,curtain rod,પડદાની લાકડી
+home.doors_windows,shutter,બારણાં
+home.doors_windows,doorway,દરવાજાનો ખુલ્લો ભાગ
+home.doors_windows,frame,ફ્રેમ
+home.doors_windows,screen door,જાળીવાળો દરવાજો
+home.doors_windows,blinds,બ્લાઇન્ડ
+home.doors_windows,peephole,દરવાજાનું કાણું
+home.doors_windows,latch,સાંકળ
+home.doors_windows,knock,ટકોરો
+home.decor_light,lamp,દીવો
+home.decor_light,light bulb,બલ્બ
+home.decor_light,chandelier,ઝુમ્મર
+home.decor_light,candle,મીણબત્તી
+home.decor_light,vase,ફૂલદાની
+home.decor_light,picture frame,ફોટો ફ્રેમ
+home.decor_light,painting,ચિત્ર
+home.decor_light,wallpaper,દીવાલનો કાગળ
+home.decor_light,clock,દીવાલ ઘડિયાળ
+home.decor_light,rug,નાનો ગાલીચો
+home.decor_light,flower pot,ફૂલનું કુંડું
+home.decor_light,night light,રાતનો દીવો
+home.decor_light,lantern,ફાનસ
+home.decor_light,shade,દીવાનું આવરણ
+home.decor_light,ornament,શણગાર
+home.decor_light,sunlight,સૂર્યપ્રકાશ
+home.decor_light,shadow,પડછાયો
+home.decor_light,bright,તેજસ્વી
+home.decor_light,dim,ઝાંખું
+life.drinks,water,પાણી
+life.drinks,juice,રસ
+life.drinks,tea,ચા
+life.drinks,coffee,કોફી
+life.drinks,milk,દૂધ
+life.drinks,lemonade,લીંબુ શરબત
+life.drinks,orange juice,નારંગીનો રસ
+life.drinks,apple juice,સફરજનનો રસ
+life.drinks,mineral water,ખનિજ પાણી
+life.drinks,sparkling water,સોડા
+life.drinks,soda,ઠંડું પીણું
+life.drinks,smoothie,સ્મૂધી
+life.drinks,milkshake,મિલ્કશેક
+life.drinks,green tea,લીલી ચા
+life.drinks,mint tea,ફુદીનાની ચા
+life.drinks,hot chocolate,ગરમ ચોકલેટ
+life.drinks,buttermilk,છાશ
+life.drinks,yogurt drink,દહીંનું પીણું
+life.drinks,coconut water,નારિયેળ પાણી
+life.drinks,pomegranate juice,દાડમનો રસ
+life.drinks,carrot juice,ગાજરનો રસ
+life.drinks,ice,બરફ
+life.drinks,cold drink,ઠંડું પીણું પીવાનું
+life.drinks,hot drink,ગરમ પીણું
+life.drinks,thirsty,તરસ્યું
+life.dairy_bakery,bread,રોટલી
+life.dairy_bakery,butter,માખણ
+life.dairy_bakery,cheese,ચીઝ
+life.dairy_bakery,yogurt,દહીં
+life.dairy_bakery,cream,મલાઈ
+life.dairy_bakery,cake,કેક
+life.dairy_bakery,biscuit,બિસ્કિટ
+life.dairy_bakery,toast,ટોસ્ટ
+life.dairy_bakery,bun,પાંઉ
+life.dairy_bakery,croissant,ક્રોસાં
+life.dairy_bakery,flour,લોટ
+life.dairy_bakery,dough,કણક
+life.dairy_bakery,bakery,બેકરી
+life.dairy_bakery,pie,પાઈ
+life.dairy_bakery,muffin,મફિન
+life.dairy_bakery,baguette,બેગેટ
+life.dairy_bakery,flatbread,પાતળી રોટલી
+life.dairy_bakery,fresh cheese,તાજું પનીર
+life.dairy_bakery,ghee,ઘી
+life.dairy_bakery,cream cheese,ક્રીમ ચીઝ
+life.dairy_bakery,sliced bread,કાપેલો પાંઉ
+life.dairy_bakery,whole wheat bread,ઘઉંનો પાંઉ
+life.dairy_bakery,egg,ઈંડું
+life.dairy_bakery,baked,શેકેલું
+life.meat_fish,chicken,મરઘી
+life.meat_fish,beef,ગોમાંસ
+life.meat_fish,lamb,ઘેટાનું માંસ
+life.meat_fish,mutton,બકરાનું માંસ
+life.meat_fish,fish,માછલી
+life.meat_fish,shrimp,ઝીંગા
+life.meat_fish,tuna,ટ્યૂના
+life.meat_fish,salmon,સૅલ્મન
+life.meat_fish,minced meat,કીમો
+life.meat_fish,meatball,માંસના ગોળા
+life.meat_fish,kebab,કબાબ
+life.meat_fish,grilled chicken,શેકેલી મરઘી
+life.meat_fish,roast,શેકેલું માંસ
+life.meat_fish,steak,સ્ટેક
+life.meat_fish,liver,કલેજું
+life.meat_fish,turkey,ટર્કી
+life.meat_fish,sardine,સાર્ડિન
+life.meat_fish,crab,કરચલો
+life.meat_fish,fish fillet,માછલીનો ટુકડો
+life.meat_fish,bone broth,હાડકાંનો સૂપ
+life.meat_fish,halal meat,હલાલ માંસ
+life.meat_fish,fresh fish,તાજી માછલી
+life.meat_fish,frozen meat,થીજેલું માંસ
+life.meat_fish,butcher,કસાઈ
+life.sweets_snacks,chocolate,ચોકલેટ
+life.sweets_snacks,candy,ગોળી
+life.sweets_snacks,ice cream,આઈસ્ક્રીમ
+life.sweets_snacks,cookie,મીઠી બિસ્કિટ
+life.sweets_snacks,chips,વેફર
+life.sweets_snacks,popcorn,પોપકોર્ન
+life.sweets_snacks,nuts,સૂકો મેવો
+life.sweets_snacks,almond,બદામ
+life.sweets_snacks,peanut,મગફળી
+life.sweets_snacks,cashew,કાજુ
+life.sweets_snacks,raisin,કિસમિસ
+life.sweets_snacks,dates,ખજૂર
+life.sweets_snacks,honey,મધ
+life.sweets_snacks,jam,જામ
+life.sweets_snacks,pudding,પુડિંગ
+life.sweets_snacks,sweet,મીઠાઈ
+life.sweets_snacks,baklava,બકલાવા
+life.sweets_snacks,donut,ડોનટ
+life.sweets_snacks,dried fruit,સૂકાં ફળ
+life.sweets_snacks,granola,ગ્રેનોલા
+life.sweets_snacks,pancake,પૂડલો
+life.sweets_snacks,snack,નાસ્તો
+life.sweets_snacks,sugar,ખાંડ
+life.sweets_snacks,sweetness,મીઠાશ
+life.sweets_snacks,dessert,મીઠી વાનગી
+life.cooking_methods,boil,ઉકાળવું
+life.cooking_methods,fry,તળવું
+life.cooking_methods,bake,શેકવું
+life.cooking_methods,grill,ગ્રિલ કરવું
+life.cooking_methods,steam,બાફવું
+life.cooking_methods,roast,વઘારવું
+life.cooking_methods,stir,હલાવવું
+life.cooking_methods,chop,સમારવું
+life.cooking_methods,slice,ચીરી કરવી
+life.cooking_methods,peel,છાલ ઉતારવી
+life.cooking_methods,mix,ભેળવવું
+life.cooking_methods,knead,બાંધવું
+life.cooking_methods,pour,રેડવું
+life.cooking_methods,season,મસાલો નાખવો
+life.cooking_methods,wash vegetables,શાકભાજી ધોવા
+life.cooking_methods,cook,રાંધવું
+life.cooking_methods,heat,ગરમ કરવું
+life.cooking_methods,cool down,ઠંડું થવું
+life.cooking_methods,taste,સ્વાદ ચાખવો
+life.cooking_methods,serve,પીરસવું
+life.cooking_methods,stew,ધીમે રાંધવું
+life.cooking_methods,sprinkle,છાંટવું
+life.cooking_methods,cut into cubes,ચોરસ ટુકડા કરવા
+life.cooking_methods,cooked,રાંધેલું
+life.restaurant,restaurant,ભોજનાલય
+life.restaurant,menu,ભોજનસૂચિ
+life.restaurant,waiter,પીરસનાર
+life.restaurant,bill,બિલ
+life.restaurant,table for two,બે જણનું મેજ
+life.restaurant,order,ઓર્ડર
+life.restaurant,breakfast,સવારનો નાસ્તો
+life.restaurant,lunch,બપોરનું ભોજન
+life.restaurant,dinner,રાત્રિભોજન
+life.restaurant,starter,શરૂઆતની વાનગી
+life.restaurant,main course,મુખ્ય વાનગી
+life.restaurant,tip,બક્ષિસ
+life.restaurant,napkin,નેપકિન
+life.restaurant,plate,થાળી
+life.restaurant,fork,કાંટો
+life.restaurant,spoon,ચમચી
+life.restaurant,knife,છરી
+life.restaurant,cup,કપ
+life.restaurant,bowl,વાટકી
+life.restaurant,reservation,આરક્ષણ
+life.restaurant,delicious,સ્વાદિષ્ટ
+life.restaurant,hungry,ભૂખ્યું
+life.restaurant,full,તૃપ્ત
+life.restaurant,takeaway,પાર્સલ
+life.restaurant,chef,રસોઇયો
+life.personal_care,soap,સાબુ
+life.personal_care,shampoo,શેમ્પૂ
+life.personal_care,toothbrush,દાંતનું બ્રશ
+life.personal_care,toothpaste,ટૂથપેસ્ટ
+life.personal_care,towel,ટુવાલ
+life.personal_care,comb,કાંસકો
+life.personal_care,razor,રેઝર
+life.personal_care,perfume,અત્તર
+life.personal_care,lotion,લોશન
+life.personal_care,sunscreen,સનસ્ક્રીન
+life.personal_care,nail clipper,નખ કાપવાનું સાધન
+life.personal_care,tissue,ટિશ્યૂ
+life.personal_care,deodorant,ડિયોડરન્ટ
+life.personal_care,hair oil,વાળનું તેલ
+life.personal_care,cotton,રૂ
+life.personal_care,mouthwash,મોં ધોવાનું પ્રવાહી
+life.personal_care,miswak,મિસવાક
+life.personal_care,face wash,ચહેરો ધોવાનું પ્રવાહી
+life.personal_care,hand wash,હાથ ધોવાનો સાબુ
+life.personal_care,bath,સ્નાન
+life.personal_care,haircut,વાળ કાપવા
+life.personal_care,beard,દાઢી
+life.personal_care,clean hands,સ્વચ્છ હાથ
+life.personal_care,hygiene,સ્વચ્છતા
+life.personal_care,mirror,સ્નાનગૃહનો અરીસો
+life.medical,medicine,દવા
+life.medical,tablet,ગોળી દવા
+life.medical,syrup,શરબત દવા
+life.medical,injection,ઇન્જેક્શન
+life.medical,bandage,પાટો
+life.medical,thermometer,થર્મોમીટર
+life.medical,fever,તાવ
+life.medical,cough,ખાંસી
+life.medical,cold,શરદી
+life.medical,headache,માથાનો દુખાવો
+life.medical,stomachache,પેટનો દુખાવો
+life.medical,toothache,દાંતનો દુખાવો
+life.medical,pain,પીડા
+life.medical,wound,ઘા
+life.medical,first aid,પ્રાથમિક સારવાર
+life.medical,ambulance,એમ્બ્યુલન્સ
+life.medical,pharmacy,દવાની દુકાન
+life.medical,nurse,નર્સ
+life.medical,dentist,દંતચિકિત્સક
+life.medical,patient,દર્દી
+life.medical,prescription,દવાની ચિઠ્ઠી
+life.medical,surgery,શસ્ત્રક્રિયા
+life.medical,recovery,સ્વસ્થ થવું
+life.medical,healthy,તંદુરસ્ત
+life.personality,kind,દયાળુ
+life.personality,honest,પ્રામાણિક
+life.personality,brave,બહાદુર
+life.personality,patient,ધીરજવાળું
+life.personality,polite,નમ્ર
+life.personality,generous,ઉદાર
+life.personality,funny,રમૂજી
+life.personality,smart,હોશિયાર
+life.personality,shy,શરમાળ
+life.personality,lazy,આળસુ
+life.personality,hardworking,મહેનતુ
+life.personality,calm,શાંત
+life.personality,curious,જિજ્ઞાસુ
+life.personality,careful,સાવધ
+life.personality,creative,સર્જનાત્મક
+life.personality,modest,વિનમ્ર
+life.personality,trustworthy,વિશ્વાસુ
+life.personality,friendly,મિલનસાર
+life.personality,determined,દૃઢ નિશ્ચયી
+life.personality,grateful,આભારી
+life.personality,stubborn,જિદ્દી
+life.personality,responsible,જવાબદાર
+life.personality,selfish,સ્વાર્થી
+life.personality,cheerful,ખુશમિજાજ
+life.relationships,friend,મિત્ર
+life.relationships,neighbor,પડોશી
+life.relationships,colleague,સહકર્મી
+life.relationships,classmate,સહાધ્યાયી
+life.relationships,teacher,શિક્ષક
+life.relationships,guest,મહેમાન
+life.relationships,host,યજમાન
+life.relationships,relative,સગું
+life.relationships,cousin,પિતરાઈ ભાઈ
+life.relationships,uncle,કાકા
+life.relationships,aunt,માસી
+life.relationships,grandfather,દાદા
+life.relationships,grandmother,દાદી
+life.relationships,nephew,ભત્રીજો
+life.relationships,niece,ભત્રીજી
+life.relationships,twin,જોડિયા
+life.relationships,husband,પતિ
+life.relationships,wife,પત્ની
+life.relationships,in-laws,સાસરિયાં
+life.relationships,stranger,અજાણ્યો
+life.relationships,community,સમાજ
+life.relationships,trust,વિશ્વાસ
+life.relationships,help,મદદ
+life.relationships,visit,મુલાકાત
+life.relationships,promise,વચન
+life.shopping,shop,દુકાન
+life.shopping,market,બજાર
+life.shopping,supermarket,સુપરમાર્કેટ
+life.shopping,price,કિંમત
+life.shopping,discount,છૂટ
+life.shopping,cash,રોકડ
+life.shopping,credit card,ક્રેડિટ કાર્ડ
+life.shopping,receipt,રસીદ
+life.shopping,basket,ટોપલી
+life.shopping,shopping cart,ખરીદીની ગાડી
+life.shopping,cashier,રોકડિયો
+life.shopping,customer,ગ્રાહક
+life.shopping,seller,વેપારી
+life.shopping,buy,ખરીદવું
+life.shopping,sell,વેચવું
+life.shopping,pay,ચૂકવવું
+life.shopping,change,પાછા મળતા પૈસા
+life.shopping,expensive,મોંઘું
+life.shopping,cheap,સસ્તું
+life.shopping,size,માપ
+life.shopping,fit,બંધબેસવું
+life.shopping,bag,થેલી
+life.shopping,shopping list,ખરીદીની યાદી
+life.shopping,open,ખુલ્લું
+life.shopping,closed,બંધ
+life.hobbies,reading,વાંચન
+life.hobbies,drawing,રેખાચિત્ર
+life.hobbies,painting,ચિત્રકામ
+life.hobbies,photography,ફોટોગ્રાફી
+life.hobbies,gardening,બાગકામ
+life.hobbies,cooking,રસોઈનો શોખ
+life.hobbies,fishing,માછીમારી
+life.hobbies,hiking,પદયાત્રા
+life.hobbies,cycling,સાઇકલ ચલાવવી
+life.hobbies,swimming,તરવું
+life.hobbies,chess,શતરંજ
+life.hobbies,puzzle,કોયડો
+life.hobbies,collecting,સંગ્રહ
+life.hobbies,knitting,ગૂંથણ
+life.hobbies,sewing,સીવણ
+life.hobbies,writing,લેખન
+life.hobbies,calligraphy,સુલેખન
+life.hobbies,travel,પ્રવાસ
+life.hobbies,camping,તંબુમાં રહેવું
+life.hobbies,football,ફૂટબોલ
+life.hobbies,cricket,ક્રિકેટ
+life.hobbies,badminton,બેડમિન્ટન
+life.hobbies,volunteering,સ્વયંસેવા
+life.hobbies,learning,શીખવું
+life.kids_play,toy,રમકડું
+life.kids_play,ball,દડો
+life.kids_play,doll,ઢીંગલી
+life.kids_play,puzzle piece,કોયડાનો ટુકડો
+life.kids_play,building blocks,બાંધકામના ચોસલાં
+life.kids_play,slide,લપસણી
+life.kids_play,swing,ઝૂલો
+life.kids_play,playground,રમતનું મેદાન
+life.kids_play,kite,પતંગ
+life.kids_play,balloon,ફુગ્ગો
+life.kids_play,crayon,રંગીન ચોક
+life.kids_play,coloring book,રંગ પૂરવાનું પુસ્તક
+life.kids_play,story,વાર્તા
+life.kids_play,hide and seek,સંતાકૂકડી
+life.kids_play,jump rope,દોરડા કૂદ
+life.kids_play,marbles,લખોટી
+life.kids_play,toy car,રમકડાંની ગાડી
+life.kids_play,sandbox,રેતીની પેટી
+life.kids_play,bicycle,સાઇકલ
+life.kids_play,play,રમવું
+life.kids_play,laugh,હસવું
+life.kids_play,race,દોડ સ્પર્ધા
+life.kids_play,game,રમત
+life.kids_play,team,ટીમ
+life.appearance,tall,ઊંચું
+life.appearance,short,નીચું કદ
+life.appearance,thin,પાતળું
+life.appearance,strong,બળવાન
+life.appearance,young,જુવાન
+life.appearance,old,વૃદ્ધ
+life.appearance,beautiful,સુંદર
+life.appearance,handsome,દેખાવડો
+life.appearance,neat,સુઘડ
+life.appearance,black hair,કાળા વાળ
+life.appearance,long hair,લાંબા વાળ
+life.appearance,curly hair,વાંકડિયા વાળ
+life.appearance,brown eyes,બદામી આંખો
+life.appearance,smile,સ્મિત
+life.appearance,glasses,ચશ્મા
+life.appearance,hat,ટોપી
+life.appearance,scarf,મફલર
+life.appearance,clean clothes,સ્વચ્છ કપડાં
+life.appearance,pale,ફિક્કું
+life.appearance,tanned,તડકામાં કાળું પડેલું
+life.appearance,wrinkle,કરચલી
+life.appearance,face,ચહેરો
+life.appearance,height,ઊંચાઈ
+life.appearance,weight,વજન
+life.senses,sight,દૃષ્ટિ
+life.senses,hearing,શ્રવણશક્તિ
+life.senses,smell,સૂંઘવાની શક્તિ
+life.senses,taste,સ્વાદની શક્તિ
+life.senses,touch,સ્પર્શ
+life.senses,see,જોવું
+life.senses,hear,સાંભળવું
+life.senses,feel,અનુભવવું
+life.senses,loud noise,મોટો અવાજ
+life.senses,silence,શાંતિ
+life.senses,sweet taste,મીઠો સ્વાદ
+life.senses,bitter,કડવું
+life.senses,salty,ખારું
+life.senses,sour taste,ખાટો સ્વાદ
+life.senses,soft,નરમ
+life.senses,rough,ખરબચડું
+life.senses,smooth,લીસું
+life.senses,hot,ગરમ
+life.senses,cold,ઠંડું
+life.senses,fragrant,સુગંધી
+life.senses,bright light,તેજ પ્રકાશ
+life.senses,sound,અવાજ
+life.senses,color,રંગ
+life.senses,blurry,ઝાંખું દૃશ્ય
+study.subjects,mathematics,ગણિત
+study.subjects,science,વિજ્ઞાન
+study.subjects,physics,ભૌતિકશાસ્ત્ર
+study.subjects,chemistry,રસાયણશાસ્ત્ર
+study.subjects,biology,જીવવિજ્ઞાન
+study.subjects,history,ઇતિહાસ
+study.subjects,geography,ભૂગોળ
+study.subjects,language,ભાષા
+study.subjects,literature,સાહિત્ય
+study.subjects,grammar,વ્યાકરણ
+study.subjects,art,કલા
+study.subjects,physical education,શારીરિક શિક્ષણ
+study.subjects,computer science,કમ્પ્યૂટર વિજ્ઞાન
+study.subjects,economics,અર્થશાસ્ત્ર
+study.subjects,philosophy,તત્ત્વજ્ઞાન
+study.subjects,psychology,મનોવિજ્ઞાન
+study.subjects,medicine,તબીબી વિજ્ઞાન
+study.subjects,engineering,ઇજનેરી
+study.subjects,law,કાયદો
+study.subjects,astronomy,ખગોળશાસ્ત્ર
+study.subjects,handwriting,હસ્તાક્ષર
+study.subjects,reading,વાંચનનો વર્ગ
+study.subjects,spelling,જોડણી
+study.subjects,subject,વિષય
+study.math,number,સંખ્યા
+study.math,addition,સરવાળો
+study.math,subtraction,બાદબાકી
+study.math,multiplication,ગુણાકાર
+study.math,division,ભાગાકાર
+study.math,fraction,અપૂર્ણાંક
+study.math,decimal,દશાંશ
+study.math,percentage,ટકાવારી
+study.math,equation,સમીકરણ
+study.math,angle,ખૂણો
+study.math,triangle,ત્રિકોણ
+study.math,square,ચોરસ
+study.math,circle,વર્તુળ
+study.math,rectangle,લંબચોરસ
+study.math,line,રેખા
+study.math,area,ક્ષેત્રફળ
+study.math,perimeter,પરિમિતિ
+study.math,volume,ઘનફળ
+study.math,average,સરેરાશ
+study.math,zero,શૂન્ય
+study.math,even number,બેકી સંખ્યા
+study.math,odd number,એકી સંખ્યા
+study.math,total,કુલ
+study.math,calculate,ગણતરી કરવી
+study.science_lab,experiment,પ્રયોગ
+study.science_lab,microscope,સૂક્ષ્મદર્શક
+study.science_lab,test tube,કસનળી
+study.science_lab,beaker,બીકર
+study.science_lab,magnet,ચુંબક
+study.science_lab,atom,પરમાણુ
+study.science_lab,molecule,અણુ
+study.science_lab,energy,ઊર્જા
+study.science_lab,force,બળ
+study.science_lab,gravity,ગુરુત્વાકર્ષણ
+study.science_lab,electricity,વીજળી
+study.science_lab,circuit,વિદ્યુત પરિપથ
+study.science_lab,temperature,તાપમાન
+study.science_lab,measurement,માપન
+study.science_lab,scale,કાંટો તોલ
+study.science_lab,result,પરિણામ
+study.science_lab,hypothesis,પૂર્વધારણા
+study.science_lab,observation,નિરીક્ષણ
+study.science_lab,liquid,પ્રવાહી
+study.science_lab,solid,ઘન
+study.science_lab,gas,વાયુ
+study.science_lab,oxygen,પ્રાણવાયુ
+study.science_lab,cell,કોષ
+study.science_lab,laboratory,પ્રયોગશાળા
+study.computing,program,પ્રોગ્રામ
+study.computing,software,સોફ્ટવેર
+study.computing,hardware,હાર્ડવેર
+study.computing,file,ફાઇલ
+study.computing,folder,ફોલ્ડર
+study.computing,password,પાસવર્ડ
+study.computing,internet,ઇન્ટરનેટ
+study.computing,website,વેબસાઇટ
+study.computing,email,ઇમેઇલ
+study.computing,download,ડાઉનલોડ કરવું
+study.computing,upload,અપલોડ કરવું
+study.computing,search,શોધ
+study.computing,click,ક્લિક કરવું
+study.computing,data,માહિતી
+study.computing,code,કોડ
+study.computing,application,એપ
+study.computing,network,નેટવર્ક
+study.computing,virus,કમ્પ્યૂટર વાયરસ
+study.computing,backup,બેકઅપ
+study.computing,update,અપડેટ
+study.computing,account,ખાતું
+study.computing,link,લિંક
+study.computing,save,સાચવવું
+study.computing,delete,ભૂંસવું
+study.phone_comm,phone call,ફોન કૉલ
+study.phone_comm,message,સંદેશ
+study.phone_comm,text message,ટેક્સ્ટ સંદેશ
+study.phone_comm,contact,સંપર્ક
+study.phone_comm,phone number,ફોન નંબર
+study.phone_comm,signal,સિગ્નલ
+study.phone_comm,voicemail,વૉઇસમેઇલ
+study.phone_comm,video call,વિડિયો કૉલ
+study.phone_comm,ring,વાગવું
+study.phone_comm,answer the phone,ફોન ઉપાડવો
+study.phone_comm,hang up,ફોન મૂકવો
+study.phone_comm,busy line,વ્યસ્ત
+study.phone_comm,wrong number,ખોટો નંબર
+study.phone_comm,speak slowly,ધીમેથી બોલો
+study.phone_comm,repeat please,ફરીથી કહો
+study.phone_comm,call back,પાછો ફોન કરવો
+study.phone_comm,leave a message,સંદેશ મૂકવો
+study.phone_comm,send,મોકલવું
+study.phone_comm,receive,મેળવવું
+study.phone_comm,attachment,જોડાણ
+study.phone_comm,reply,જવાબ
+study.phone_comm,forward,આગળ મોકલવું
+study.phone_comm,notification,સૂચના
+study.phone_comm,online,ઓનલાઇન
+study.adverbs,always,હંમેશાં
+study.adverbs,never,ક્યારેય નહીં
+study.adverbs,sometimes,ક્યારેક
+study.adverbs,often,વારંવાર
+study.adverbs,usually,સામાન્ય રીતે
+study.adverbs,rarely,ભાગ્યે જ
+study.adverbs,now,હવે
+study.adverbs,soon,જલ્દી
+study.adverbs,already,પહેલેથી
+study.adverbs,yet,હજુ
+study.adverbs,again,ફરીથી
+study.adverbs,together,સાથે
+study.adverbs,quickly,ઝડપથી
+study.adverbs,slowly,ધીમેથી
+study.adverbs,carefully,કાળજીપૂર્વક
+study.adverbs,well,સારી રીતે
+study.adverbs,very,ખૂબ
+study.adverbs,too,પણ
+study.adverbs,almost,લગભગ
+study.adverbs,only,માત્ર
+study.adverbs,here,અહીં
+study.adverbs,there,ત્યાં
+study.adverbs,everywhere,બધે
+study.adverbs,today,આજે
+study.adverbs,tomorrow,આવતીકાલે
+study.adverbs,yesterday,ગઈકાલે
+study.prepositions,in,માં
+study.prepositions,on,ઉપર
+study.prepositions,under,નીચે
+study.prepositions,above,ઉપરની બાજુએ
+study.prepositions,between,વચ્ચે
+study.prepositions,behind,પાછળ
+study.prepositions,in front of,આગળ
+study.prepositions,next to,બાજુમાં
+study.prepositions,near,નજીક
+study.prepositions,inside,અંદર
+study.prepositions,outside,બહાર
+study.prepositions,with,સાથે
+study.prepositions,without,વિના
+study.prepositions,from,થી
+study.prepositions,to,તરફ
+study.prepositions,for,માટે
+study.prepositions,about,વિશે
+study.prepositions,before,પહેલાં
+study.prepositions,after,પછી
+study.prepositions,during,દરમ્યાન
+study.prepositions,until,સુધી
+study.prepositions,across,સામે પાર
+study.prepositions,through,થઈને
+study.prepositions,towards,તરફ જતાં
+study.prepositions,around,આસપાસ
+study.verbs_motion,go,જવું
+study.verbs_motion,come,આવવું
+study.verbs_motion,walk,ચાલવું
+study.verbs_motion,run,દોડવું
+study.verbs_motion,jump,કૂદવું
+study.verbs_motion,climb,ચઢવું
+study.verbs_motion,enter,પ્રવેશવું
+study.verbs_motion,leave,છોડવું
+study.verbs_motion,arrive,પહોંચવું
+study.verbs_motion,return,પાછા ફરવું
+study.verbs_motion,turn,વળવું
+study.verbs_motion,stop,અટકવું
+study.verbs_motion,follow,અનુસરવું
+study.verbs_motion,go across,પાર કરવું
+study.verbs_motion,fall,પડવું
+study.verbs_motion,rise,ઊંચે જવું
+study.verbs_motion,move,હલવું
+study.verbs_motion,travel,પ્રવાસ કરવો
+study.verbs_motion,fly,ઊડવું
+study.verbs_motion,swim,તરવું
+study.verbs_motion,ride,સવારી કરવી
+study.verbs_motion,drive,ચલાવવું
+study.verbs_motion,carry,ઉપાડવું
+study.verbs_motion,push,ધક્કો મારવો
+study.verbs_motion,pull,ખેંચવું
+study.verbs_mind,think,વિચારવું
+study.verbs_mind,know,જાણવું
+study.verbs_mind,understand,સમજવું
+study.verbs_mind,remember,યાદ રાખવું
+study.verbs_mind,forget,ભૂલવું
+study.verbs_mind,believe,માનવું
+study.verbs_mind,decide,નક્કી કરવું
+study.verbs_mind,imagine,કલ્પના કરવી
+study.verbs_mind,learn,શીખવું
+study.verbs_mind,wonder,નવાઈ લાગવી
+study.verbs_mind,guess,અનુમાન કરવું
+study.verbs_mind,doubt,શંકા કરવી
+study.verbs_mind,hope,આશા રાખવી
+study.verbs_mind,want,જોઈએ
+study.verbs_mind,need,જરૂર પડવી
+study.verbs_mind,like,ગમવું
+study.verbs_mind,prefer,પસંદગી આપવી
+study.verbs_mind,choose,પસંદ કરવું
+study.verbs_mind,agree,સંમત થવું
+study.verbs_mind,disagree,અસંમત થવું
+study.verbs_mind,focus,ધ્યાન કેન્દ્રિત કરવું
+study.verbs_mind,notice,નોંધ લેવી
+study.verbs_mind,realize,સમજાવું
+study.verbs_mind,consider,વિચારણા કરવી
+study.business,company,કંપની
+study.business,manager,વ્યવસ્થાપક
+study.business,employee,કર્મચારી
+study.business,salary,પગાર
+study.business,contract,કરાર
+study.business,customer service,ગ્રાહક સેવા
+study.business,profit,નફો
+study.business,price list,ભાવપત્રક
+study.business,invoice,બિલ ચલણ
+study.business,meeting room,બેઠક ખંડ
+study.business,project,પ્રકલ્પ
+study.business,deadline,અંતિમ તારીખ
+study.business,budget,અંદાજપત્ર
+study.business,client,વ્યાવસાયિક ગ્રાહક
+study.business,partner,ભાગીદાર
+study.business,market,વેપારી બજાર
+study.business,product,ઉત્પાદન
+study.business,service,સેવા
+study.business,report,અહેવાલ
+study.business,goal,લક્ષ્ય
+study.business,team leader,ટીમ આગેવાન
+study.business,interview,મુલાકાત
+study.business,resume,બાયોડેટા
+study.business,trade,વેપાર
+study.documents,document,દસ્તાવેજ
+study.documents,form,અરજીપત્ર
+study.documents,signature,સહી
+study.documents,passport,પાસપોર્ટ
+study.documents,identity card,ઓળખપત્ર
+study.documents,certificate,પ્રમાણપત્ર
+study.documents,letter,પત્ર
+study.documents,envelope,પરબીડિયું
+study.documents,stamp,મહોર
+study.documents,copy,નકલ
+study.documents,original,મૂળ પ્રત
+study.documents,application form,અરજી
+study.documents,address,સરનામું
+study.documents,year of birth,જન્મ વર્ષ
+study.documents,name,નામ
+study.documents,page,પાનું
+study.documents,folder,કાગળની ફાઇલ
+study.documents,paper,કાગળ
+study.documents,pen,પેન
+study.documents,print,છાપવું
+study.documents,scan,સ્કેન કરવું
+study.documents,fill in,ભરવું
+study.documents,sign,સહી કરવી
+study.documents,file,નોંધણી કરવી
+study.media_news,news,સમાચાર
+study.media_news,newspaper,અખબાર
+study.media_news,magazine,સામયિક
+study.media_news,radio,રેડિયો
+study.media_news,television channel,ટેલિવિઝન ચેનલ
+study.media_news,headline,મથાળું
+study.media_news,article,લેખ
+study.media_news,report,અહેવાલ
+study.media_news,journalist,પત્રકાર
+study.media_news,interview,મુલાકાત લેવી
+study.media_news,documentary,દસ્તાવેજી ફિલ્મ
+study.media_news,weather forecast,હવામાનની આગાહી
+study.media_news,advertisement,જાહેરાત
+study.media_news,source,સ્રોત
+study.media_news,fact,હકીકત
+study.media_news,opinion,અભિપ્રાય
+study.media_news,channel,ચેનલ
+study.media_news,podcast,પોડકાસ્ટ
+study.media_news,video,વિડિયો
+study.media_news,photo,ફોટો
+study.media_news,subscribe,સભ્યપદ લેવું
+study.media_news,publish,પ્રકાશિત કરવું
+study.media_news,read the news,સમાચાર વાંચવા
+study.media_news,watch,જોવું
+study.media_news,broadcast,પ્રસારણ
+study.language_learning,word,શબ્દ
+study.language_learning,sentence,વાક્ય
+study.language_learning,letter,અક્ષર
+study.language_learning,alphabet,મૂળાક્ષર
+study.language_learning,pronunciation,ઉચ્ચાર
+study.language_learning,meaning,અર્થ
+study.language_learning,translation,અનુવાદ
+study.language_learning,dictionary,શબ્દકોશ
+study.language_learning,vocabulary,શબ્દભંડોળ
+study.language_learning,conversation,વાતચીત
+study.language_learning,question,પ્રશ્ન
+study.language_learning,answer,ઉત્તર
+study.language_learning,example,ઉદાહરણ
+study.language_learning,mistake,ભૂલ
+study.language_learning,correct,સાચું
+study.language_learning,practice,અભ્યાસ
+study.language_learning,lesson,પાઠ
+study.language_learning,accent,બોલીનો લહેકો
+study.language_learning,native speaker,માતૃભાષી
+study.language_learning,fluent,અસ્ખલિત
+study.language_learning,beginner,નવશિખિયો
+study.language_learning,advanced,ઉન્નત
+study.language_learning,memorize,મોઢે કરવું
+study.language_learning,review,પુનરાવર્તન કરવું
+study.exams_study,exam,પરીક્ષા
+study.exams_study,test,કસોટી
+study.exams_study,grade,ગુણ
+study.exams_study,pass,પાસ થવું
+study.exams_study,fail,નાપાસ થવું
+study.exams_study,homework,ગૃહકાર્ય
+study.exams_study,notebook,નોટબુક
+study.exams_study,textbook,પાઠ્યપુસ્તક
+study.exams_study,timetable,સમયપત્રક
+study.exams_study,schedule,કાર્યક્રમ સૂચિ
+study.exams_study,revision,પુનરાવર્તન
+study.exams_study,score,ગુણાંક
+study.exams_study,diploma,ડિપ્લોમા
+study.exams_study,degree,પદવી
+study.exams_study,scholarship,શિષ્યવૃત્તિ
+study.exams_study,semester,સત્ર
+study.exams_study,lecture,વ્યાખ્યાન
+study.exams_study,library,પુસ્તકાલય
+study.exams_study,student,વિદ્યાર્થી
+study.exams_study,university,વિશ્વવિદ્યાલય
+study.exams_study,school,શાળા
+study.exams_study,research,સંશોધન
+study.exams_study,knowledge,જ્ઞાન
+study.exams_study,concentrate,એકાગ્રતા
+study.quantities,a lot,ઘણું
+study.quantities,a little,થોડું
+study.quantities,many,ઘણા
+study.quantities,few,થોડા
+study.quantities,some,કેટલાક
+study.quantities,all,બધા
+study.quantities,none,કોઈ નહીં
+study.quantities,half,અડધું
+study.quantities,quarter,ચોથો ભાગ
+study.quantities,double,બમણું
+study.quantities,pair,જોડી
+study.quantities,dozen,ડઝન
+study.quantities,hundred,સો
+study.quantities,thousand,હજાર
+study.quantities,million,દસ લાખ
+study.quantities,kilogram,કિલોગ્રામ
+study.quantities,gram,ગ્રામ
+study.quantities,liter,લિટર
+study.quantities,meter,મીટર
+study.quantities,kilometer,કિલોમીટર
+study.quantities,centimeter,સેન્ટિમીટર
+study.quantities,piece,ટુકડો
+study.quantities,bunch,ઝૂડો
+study.quantities,enough,પૂરતું
+study.quantities,more,વધુ
+study.quantities,less,ઓછું
+study.calendar,day,દિવસ
+study.calendar,week,અઠવાડિયું
+study.calendar,month,મહિનો
+study.calendar,year,વર્ષ
+study.calendar,Monday,સોમવાર
+study.calendar,Tuesday,મંગળવાર
+study.calendar,Wednesday,બુધવાર
+study.calendar,Thursday,ગુરુવાર
+study.calendar,Friday,શુક્રવાર
+study.calendar,Saturday,શનિવાર
+study.calendar,Sunday,રવિવાર
+study.calendar,weekend,સપ્તાહાંત
+study.calendar,January,જાન્યુઆરી
+study.calendar,February,ફેબ્રુઆરી
+study.calendar,March,માર્ચ
+study.calendar,April,એપ્રિલ
+study.calendar,May,મે
+study.calendar,June,જૂન
+study.calendar,July,જુલાઈ
+study.calendar,August,ઓગસ્ટ
+study.calendar,September,સપ્ટેમ્બર
+study.calendar,October,ઑક્ટોબર
+study.calendar,November,નવેમ્બર
+study.calendar,December,ડિસેમ્બર
+study.calendar,season,ઋતુ
+study.calendar,spring,વસંત
+study.calendar,summer,ઉનાળો
+study.calendar,autumn,પાનખર
+study.calendar,winter,શિયાળો
+study.calendar,hour,કલાક
+study.calendar,minute,મિનિટ
+study.calendar,second,સેકન્ડ
+study.calendar,noon,બપોર
+study.calendar,midnight,મધ્યરાત્રિ
+study.calendar,calendar,કેલેન્ડર
+study.calendar,day of the month,તારીખ
+study.calendar,holiday,રજા
+study.calendar,Ramadan,રમઝાન
+study.calendar,Eid,ઈદ
+world.geography,mountain,પર્વત
+world.geography,hill,ટેકરી
+world.geography,valley,ખીણ
+world.geography,river,નદી
+world.geography,lake,સરોવર
+world.geography,sea,સમુદ્ર
+world.geography,ocean,મહાસાગર
+world.geography,island,ટાપુ
+world.geography,desert,રણ
+world.geography,forest,જંગલ
+world.geography,plain,મેદાન
+world.geography,plateau,ઉચ્ચપ્રદેશ
+world.geography,coast,કિનારો
+world.geography,beach,દરિયાકિનારો
+world.geography,waterfall,ધોધ
+world.geography,volcano,જ્વાળામુખી
+world.geography,cave,ગુફા
+world.geography,map,નકશો
+world.geography,continent,ખંડ
+world.geography,north,ઉત્તર
+world.geography,south,દક્ષિણ
+world.geography,east,પૂર્વ
+world.geography,west,પશ્ચિમ
+world.geography,globe,ગોળો પૃથ્વીનો
+world.water_sea,wave,મોજું
+world.water_sea,tide,ભરતી-ઓટ
+world.water_sea,salt water,ખારું પાણી
+world.water_sea,fresh water,મીઠું પાણી
+world.water_sea,spring,ઝરણું
+world.water_sea,well,કૂવો
+world.water_sea,pond,તળાવ
+world.water_sea,stream,નાળું
+world.water_sea,rain,વરસાદ
+world.water_sea,flood,પૂર
+world.water_sea,dam,બંધ
+world.water_sea,bay,ખાડી
+world.water_sea,harbor,બંદર
+world.water_sea,boat,હોડી
+world.water_sea,ship,જહાજ
+world.water_sea,sail,સઢ
+world.water_sea,anchor,લંગર
+world.water_sea,lighthouse,દીવાદાંડી
+world.water_sea,shell,છીપલું
+world.water_sea,coral,પરવાળું
+world.water_sea,sand,રેતી
+world.water_sea,deep,ઊંડું
+world.water_sea,shallow,છીછરું
+world.water_sea,drop,ટીપું
+world.countries,country,દેશ
+world.countries,capital,રાજધાની
+world.countries,flag,ધ્વજ
+world.countries,border,સરહદ
+world.countries,citizen,નાગરિક
+world.countries,nationality,રાષ્ટ્રીયતા
+world.countries,Saudi Arabia,સાઉદી અરેબિયા
+world.countries,Egypt,ઇજિપ્ત
+world.countries,Jordan,જૉર્ડન
+world.countries,Syria,સીરિયા
+world.countries,Iraq,ઇરાક
+world.countries,Turkey,તુર્કી
+world.countries,Iran,ઈરાન
+world.countries,India,ભારત
+world.countries,Pakistan,પાકિસ્તાન
+world.countries,Bangladesh,બાંગ્લાદેશ
+world.countries,China,ચીન
+world.countries,Japan,જાપાન
+world.countries,Indonesia,ઇન્ડોનેશિયા
+world.countries,Malaysia,મલેશિયા
+world.countries,Russia,રશિયા
+world.countries,Germany,જર્મની
+world.countries,France,ફ્રાન્સ
+world.countries,Spain,સ્પેન
+world.countries,Italy,ઇટાલી
+world.countries,United Kingdom,યુનાઇટેડ કિંગડમ
+world.countries,United States,અમેરિકા
+world.countries,Canada,કેનેડા
+world.countries,Brazil,બ્રાઝિલ
+world.countries,Nigeria,નાઇજીરિયા
+world.countries,Morocco,મોરોક્કો
+world.countries,Australia,ઑસ્ટ્રેલિયા
+world.plants_trees,tree,ઝાડ
+world.plants_trees,flower,ફૂલ
+world.plants_trees,rose,ગુલાબ
+world.plants_trees,grass,ઘાસ
+world.plants_trees,leaf,પાન
+world.plants_trees,branch,ડાળી
+world.plants_trees,root,મૂળ
+world.plants_trees,seed,બી
+world.plants_trees,trunk,થડ
+world.plants_trees,bush,ઝાંખરું
+world.plants_trees,palm tree,તાડનું ઝાડ
+world.plants_trees,olive tree,જૈતૂનનું ઝાડ
+world.plants_trees,oak,ઓકનું ઝાડ
+world.plants_trees,pine,દેવદારનું ઝાડ
+world.plants_trees,bamboo,વાંસ
+world.plants_trees,cactus,થોર
+world.plants_trees,moss,લીલ
+world.plants_trees,petal,પાંખડી
+world.plants_trees,fruit tree,ફળનું ઝાડ
+world.plants_trees,mango tree,આંબો
+world.plants_trees,banana tree,કેળનું ઝાડ
+world.plants_trees,bloom,ખીલવું
+world.plants_trees,grow,ઊગવું
+world.plants_trees,plant,વાવવું
+world.farm,farm,ખેતર
+world.farm,farmer,ખેડૂત
+world.farm,field,ખેતરનું મેદાન
+world.farm,crop,પાક
+world.farm,harvest,લણણી
+world.farm,plow,હળ
+world.farm,tractor,ટ્રેક્ટર
+world.farm,barn,કોઠાર
+world.farm,irrigation,સિંચાઈ
+world.farm,wheat,ઘઉં
+world.farm,rice,ચોખા
+world.farm,corn,મકાઈ
+world.farm,barley,જવ
+world.farm,orchard,ફળોનો બગીચો
+world.farm,greenhouse,ગ્રીનહાઉસ
+world.farm,fertilizer,ખાતર
+world.farm,soil,માટી
+world.farm,scarecrow,બિજુકો
+world.farm,well water,કૂવાનું પાણી
+world.farm,hay,સૂકું ઘાસ
+world.farm,sheep,ઘેટું
+world.farm,cow,ગાય
+world.farm,goat,બકરી
+world.farm,chicken,મરઘી
+world.space,sun,સૂર્ય
+world.space,moon,ચંદ્ર
+world.space,star,તારો
+world.space,planet,ગ્રહ
+world.space,earth,પૃથ્વી
+world.space,Mars,મંગળ
+world.space,Jupiter,ગુરુ
+world.space,Saturn,શનિ
+world.space,galaxy,આકાશગંગા
+world.space,sky,આકાશ
+world.space,cloud,વાદળ
+world.space,comet,ધૂમકેતુ
+world.space,rocket,રૉકેટ
+world.space,astronaut,અંતરિક્ષયાત્રી
+world.space,telescope,દૂરબીન
+world.space,orbit,કક્ષા
+world.space,eclipse,ગ્રહણ
+world.space,universe,બ્રહ્માંડ
+world.space,satellite,ઉપગ્રહ
+world.space,space,અંતરિક્ષ
+world.space,light year,પ્રકાશવર્ષ
+world.space,crescent moon,બીજનો ચંદ્ર
+world.space,full moon,પૂનમનો ચંદ્ર
+world.space,night sky,રાતનું આકાશ
+world.environment,nature,પ્રકૃતિ
+world.environment,environment,પર્યાવરણ
+world.environment,pollution,પ્રદૂષણ
+world.environment,recycling,પુનઃપ્રક્રિયા
+world.environment,waste,કચરો
+world.environment,climate,આબોહવા
+world.environment,energy saving,ઊર્જા બચાવ
+world.environment,solar energy,સૌર ઊર્જા
+world.environment,wind energy,પવન ઊર્જા
+world.environment,clean air,શુદ્ધ હવા
+world.environment,drought,દુકાળ
+world.environment,earthquake,ભૂકંપ
+world.environment,storm,તોફાન
+world.environment,protect,રક્ષણ કરવું
+world.environment,save water,પાણી બચાવવું
+world.environment,plastic,પ્લાસ્ટિક
+world.environment,trash can,કચરાપેટી
+world.environment,reuse,ફરીથી વાપરવું
+world.environment,green,પર્યાવરણ મિત્ર
+world.environment,wildlife,વન્યજીવન
+world.environment,natural resources,કુદરતી સંસાધનો
+world.environment,planet earth,પૃથ્વી ગ્રહ
+world.environment,temperature rise,તાપમાન વધારો
+world.environment,garbage,કચરો
+world.buildings_places,house,ઘર
+world.buildings_places,apartment,ફ્લેટ
+world.buildings_places,building,ઇમારત
+world.buildings_places,school,પ્રાથમિક શાળા
+world.buildings_places,hospital,હૉસ્પિટલ
+world.buildings_places,mosque,મસ્જિદ
+world.buildings_places,library,જાહેર પુસ્તકાલય
+world.buildings_places,bank,બેંક
+world.buildings_places,post office,ટપાલ કચેરી
+world.buildings_places,police station,પોલીસ ચોકી
+world.buildings_places,fire station,અગ્નિશમન કેન્દ્ર
+world.buildings_places,market place,હાટ
+world.buildings_places,park,બગીચો
+world.buildings_places,museum,સંગ્રહાલય
+world.buildings_places,stadium,રમતગમત મેદાન
+world.buildings_places,factory,કારખાનું
+world.buildings_places,bakery,નાકા પરની બેકરી
+world.buildings_places,pharmacy,મહોલ્લાની દવાની દુકાન
+world.buildings_places,university,વિશ્વવિદ્યાલય પરિસર
+world.buildings_places,bridge,પુલ
+world.buildings_places,tower,મિનારો
+world.buildings_places,castle,કિલ્લો
+world.buildings_places,village,ગામ
+world.buildings_places,city,શહેર
+world.buildings_places,street,રસ્તો
+world.vehicles,car,મોટરકાર
+world.vehicles,bus,બસ
+world.vehicles,train,ટ્રેન
+world.vehicles,airplane,વિમાન
+world.vehicles,bicycle,સાઇકલ
+world.vehicles,motorcycle,મોટરસાઇકલ
+world.vehicles,truck,ટ્રક
+world.vehicles,taxi,ટેક્સી
+world.vehicles,tram,ટ્રામ
+world.vehicles,metro,મેટ્રો
+world.vehicles,helicopter,હેલિકૉપ્ટર
+world.vehicles,ambulance car,એમ્બ્યુલન્સ ગાડી
+world.vehicles,tractor,ખેતીનું ટ્રેક્ટર
+world.vehicles,scooter,સ્કૂટર
+world.vehicles,rickshaw,રિક્ષા
+world.vehicles,wheel,પૈડું
+world.vehicles,engine,એન્જિન
+world.vehicles,fuel,બળતણ
+world.vehicles,tire,ટાયર
+world.vehicles,steering wheel,સ્ટિયરિંગ
+world.vehicles,seat belt,સીટ બેલ્ટ
+world.vehicles,brake,બ્રેક
+world.vehicles,horn,હૉર્ન
+world.vehicles,license plate,નંબર પ્લેટ
+world.airport,airport,હવાઈ મથક
+world.airport,flight,ઉડાન
+world.airport,ticket,ટિકિટ
+world.airport,boarding pass,બોર્ડિંગ પાસ
+world.airport,luggage,સામાન
+world.airport,suitcase,સૂટકેસ
+world.airport,passport control,પાસપોર્ટ તપાસ
+world.airport,customs,જકાત
+world.airport,gate,પ્રવેશદ્વાર
+world.airport,runway,ઉડાન પટ્ટી
+world.airport,pilot,વિમાનચાલક
+world.airport,passenger,મુસાફર
+world.airport,departure,પ્રસ્થાન
+world.airport,arrival,આગમન
+world.airport,delay,વિલંબ
+world.airport,check-in,ચેક-ઇન
+world.airport,window seat,બારી પાસેની બેઠક
+world.airport,security check,સુરક્ષા તપાસ
+world.airport,visa,વિઝા
+world.airport,baggage claim,સામાન મેળવવાનું સ્થળ
+world.airport,take off,ઉડાન ભરવી
+world.airport,land,ઉતરાણ કરવું
+world.airport,round trip,આવવું-જવું
+world.airport,terminal,ટર્મિનલ
+world.hotel_tourism,hotel,હોટેલ
+world.hotel_tourism,room,હોટેલનો ઓરડો
+world.hotel_tourism,reception,સ્વાગત કક્ષ
+world.hotel_tourism,reservation,ઓરડો આરક્ષણ
+world.hotel_tourism,key card,ચાવી કાર્ડ
+world.hotel_tourism,breakfast included,નાસ્તા સાથે
+world.hotel_tourism,tourist,પ્રવાસી
+world.hotel_tourism,guide,માર્ગદર્શક
+world.hotel_tourism,tour,પ્રવાસ સહેલ
+world.hotel_tourism,souvenir,યાદગીરી
+world.hotel_tourism,postcard,પોસ્ટકાર્ડ
+world.hotel_tourism,sightseeing,જોવાલાયક સ્થળો
+world.hotel_tourism,camera,પ્રવાસનો કેમેરા
+world.hotel_tourism,map,શહેરનો નકશો
+world.hotel_tourism,vacation,રજાનો પ્રવાસ
+world.hotel_tourism,check out,હોટેલ છોડવી
+world.hotel_tourism,room for one,એક જણનો ઓરડો
+world.hotel_tourism,double room,બે જણનો ઓરડો
+world.hotel_tourism,towel service,ટુવાલ સેવા
+world.hotel_tourism,elevator,લિફ્ટ
+world.hotel_tourism,view,દૃશ્ય
+world.hotel_tourism,ancient site,પ્રાચીન સ્થળ
+world.hotel_tourism,travel bag,પ્રવાસની થેલી
+world.sports_fitness,exercise,કસરત
+world.sports_fitness,run,દોડવું
+world.sports_fitness,walk,લટાર
+world.sports_fitness,stretch,શરીર ખેંચવું
+world.sports_fitness,push-up,દંડ
+world.sports_fitness,sit-up,સિટ-અપ
+world.sports_fitness,yoga,યોગ
+world.sports_fitness,gym,વ્યાયામશાળા
+world.sports_fitness,coach,પ્રશિક્ષક
+world.sports_fitness,team sport,ટીમ રમત
+world.sports_fitness,match,મેચ
+world.sports_fitness,goal,ગોલ
+world.sports_fitness,referee,પંચ
+world.sports_fitness,winner,વિજેતા
+world.sports_fitness,loser,પરાજિત
+world.sports_fitness,medal,ચંદ્રક
+world.sports_fitness,tennis,ટેનિસ
+world.sports_fitness,basketball,બાસ્કેટબૉલ
+world.sports_fitness,volleyball,વૉલીબૉલ
+world.sports_fitness,wrestling,કુસ્તી
+world.sports_fitness,archery,તીરંદાજી
+world.sports_fitness,jogging,ધીમી દોડ
+world.sports_fitness,sweat,પરસેવો
+world.sports_fitness,warm up,શરીર ગરમ કરવું
+world.sports_fitness,fit,તંદુરસ્ત શરીર
+world.professions,doctor,ડૉક્ટર
+world.professions,teacher,અધ્યાપક
+world.professions,engineer,ઇજનેર
+world.professions,farmer,ખેડૂત
+world.professions,driver,ચાલક
+world.professions,pilot,વિમાનચાલક
+world.professions,nurse,સારવાર સેવક
+world.professions,lawyer,વકીલ
+world.professions,judge,ન્યાયાધીશ
+world.professions,police officer,પોલીસ
+world.professions,firefighter,અગ્નિશામક
+world.professions,baker,બેકરીવાળો
+world.professions,tailor,દરજી
+world.professions,carpenter,સુથાર
+world.professions,plumber,નળ કારીગર
+world.professions,electrician,વીજળીનો કારીગર
+world.professions,mechanic,મિકેનિક
+world.professions,cook,રસોઇયો
+world.professions,shopkeeper,દુકાનદાર
+world.professions,accountant,હિસાબનીશ
+world.professions,programmer,પ્રોગ્રામર
+world.professions,writer,લેખક
+world.professions,artist,કલાકાર
+world.professions,scientist,વૈજ્ઞાનિક
+world.professions,pharmacist,દવાવાળો
+world.workplace_tools,computer desk,કમ્પ્યૂટરનું મેજ
+world.workplace_tools,stapler,સ્ટેપલર
+world.workplace_tools,scissors,કાતર
+world.workplace_tools,ruler,માપપટ્ટી
+world.workplace_tools,pencil,પેન્સિલ
+world.workplace_tools,eraser,રબર
+world.workplace_tools,marker,માર્કર
+world.workplace_tools,notepad,નોંધપોથી
+world.workplace_tools,calculator,કેલ્ક્યુલેટર
+world.workplace_tools,whiteboard,સફેદ પાટિયું
+world.workplace_tools,projector,પ્રોજેક્ટર
+world.workplace_tools,photocopier,ફોટોકૉપી મશીન
+world.workplace_tools,paper clip,પેપર ક્લિપ
+world.workplace_tools,helmet,હેલ્મેટ
+world.workplace_tools,gloves,હાથમોજાં
+world.workplace_tools,safety glasses,સુરક્ષા ચશ્મા
+world.workplace_tools,uniform,ગણવેશ
+world.workplace_tools,badge,નામપટ્ટી
+world.workplace_tools,forklift,ફોર્કલિફ્ટ
+world.workplace_tools,crane,ક્રેન
+world.workplace_tools,bulldozer,બુલડોઝર
+world.workplace_tools,wheelbarrow,ઠેલણગાડી
+world.workplace_tools,workbench,કામનું ટેબલ
+world.safety,danger,જોખમ
+world.safety,safe,સલામત
+world.safety,careful,સાવધાન રહેવું
+world.safety,fire,આગ
+world.safety,fire extinguisher,અગ્નિશામક યંત્ર
+world.safety,emergency exit,કટોકટી બહાર નીકળવાનો રસ્તો
+world.safety,help,તાત્કાલિક મદદ
+world.safety,police,પોલીસ દળ
+world.safety,warning,ચેતવણી
+world.safety,alarm,એલાર્મ
+world.safety,first aid kit,પ્રાથમિક સારવારની પેટી
+world.safety,seat belt safety,ગાડીનો સીટ બેલ્ટ
+world.safety,helmet safety,સલામતી હેલ્મેટ
+world.safety,crosswalk,ઝેબ્રા ક્રૉસિંગ
+world.safety,traffic light,ટ્રાફિક લાઇટ
+world.safety,red light,લાલ બત્તી
+world.safety,green light,લીલી બત્તી
+world.safety,speed limit,ગતિ મર્યાદા
+world.safety,accident,અકસ્માત
+world.safety,lost,ખોવાયેલું
+world.safety,slippery,લપસણું
+world.safety,do not touch,અડવું નહીં
+world.safety,no entry,પ્રવેશ બંધ
+world.safety,careful driving,સાવચેતીથી ગાડી ચલાવવી
+world.directions,left,ડાબું
+world.directions,right,જમણું
+world.directions,straight,સીધું
+world.directions,up,ઉપરની તરફ
+world.directions,down,નીચેની તરફ
+world.directions,here,આ તરફ
+world.directions,there,પેલી તરફ
+world.directions,far,દૂર
+world.directions,near,નજીકમાં
+world.directions,corner,ખૂણો
+world.directions,intersection,ચોક
+world.directions,turn left,ડાબે વળવું
+world.directions,turn right,જમણે વળવું
+world.directions,go straight,સીધા જવું
+world.directions,opposite,સામેની બાજુ
+world.directions,beside,બાજુએ
+world.directions,middle,વચ્ચેનો ભાગ
+world.directions,where is,ક્યાં છે
+world.directions,distance,અંતર
+world.directions,address,ઘરનું સરનામું
+world.directions,road sign,રસ્તાની નિશાની
+world.directions,map reading,નકશો વાંચવો
+world.directions,lost way,રસ્તો ભૂલવો
+world.directions,route,માર્ગ
+world.shapes_sizes,round,ગોળ
+world.shapes_sizes,square shape,ચોરસ આકાર
+world.shapes_sizes,triangle shape,ત્રિકોણ આકાર
+world.shapes_sizes,oval,અંડાકાર
+world.shapes_sizes,star shape,તારા આકાર
+world.shapes_sizes,straight line,સીધી રેખા
+world.shapes_sizes,curve,વળાંકવાળી રેખા
+world.shapes_sizes,big,મોટું
+world.shapes_sizes,small,નાનું
+world.shapes_sizes,huge,વિશાળ
+world.shapes_sizes,tiny,અતિ નાનું
+world.shapes_sizes,wide,પહોળું
+world.shapes_sizes,narrow,સાંકડું
+world.shapes_sizes,long,લાંબું
+world.shapes_sizes,thick,જાડું
+world.shapes_sizes,thin layer,પાતળું સ્તર
+world.shapes_sizes,flat,સપાટ
+world.shapes_sizes,deep hole,ઊંડો ખાડો
+world.shapes_sizes,pattern,ભાત
+world.shapes_sizes,striped,પટ્ટાવાળું
+world.shapes_sizes,dotted,ટપકાંવાળું
+world.shapes_sizes,size,વસ્તુનું કદ
+world.shapes_sizes,shape,આકાર
+world.shapes_sizes,corner point,ખૂણાનું બિંદુ
+world.materials,wood,લાકડું
+world.materials,metal,ધાતુ
+world.materials,iron metal,લોખંડ
+world.materials,steel,પોલાદ
+world.materials,gold,સોનું
+world.materials,silver,ચાંદી
+world.materials,copper,તાંબું
+world.materials,aluminum,એલ્યુમિનિયમ
+world.materials,glass material,કાચનો
+world.materials,plastic material,પ્લાસ્ટિકનો
+world.materials,rubber,રબર
+world.materials,leather,ચામડું
+world.materials,cotton fabric,સૂતરાઉ કાપડ
+world.materials,wool,ઊન
+world.materials,silk,રેશમ
+world.materials,paper material,કાગળનો
+world.materials,cardboard,પૂંઠું
+world.materials,stone,પથ્થર
+world.materials,brick,ઈંટ
+world.materials,cement,સિમેન્ટ
+world.materials,clay,ચીકણી માટી
+world.materials,concrete,કોંક્રીટ
+world.materials,marble,આરસ
+world.materials,ceramic,માટીકામ
+world.wild_animals,lion,સિંહ
+world.wild_animals,tiger,વાઘ
+world.wild_animals,elephant,હાથી
+world.wild_animals,bear,રીંછ
+world.wild_animals,wolf,વરુ
+world.wild_animals,fox,શિયાળ
+world.wild_animals,deer,હરણ
+world.wild_animals,monkey,વાંદરો
+world.wild_animals,giraffe,જિરાફ
+world.wild_animals,zebra,ઝેબ્રા
+world.wild_animals,camel,ઊંટ
+world.wild_animals,leopard,દીપડો
+world.wild_animals,rhinoceros,ગેંડો
+world.wild_animals,hippopotamus,હિપોપોટેમસ
+world.wild_animals,crocodile,મગર
+world.wild_animals,snake,સાપ
+world.wild_animals,turtle,કાચબો
+world.wild_animals,rabbit,સસલું
+world.wild_animals,squirrel,ખિસકોલી
+world.wild_animals,jackal,જંગલી કૂતરો
+world.wild_animals,kangaroo,કાંગારૂ
+world.wild_animals,panda,પાંડા
+world.wild_animals,gazelle,ચિંકારા
+world.farm_pets,cat,બિલાડી
+world.farm_pets,dog,કૂતરો
+world.farm_pets,horse,ઘોડો
+world.farm_pets,donkey,ગધેડો
+world.farm_pets,cow farm,તબેલાની ગાય
+world.farm_pets,buffalo,ભેંસ
+world.farm_pets,goat farm,તબેલાની બકરી
+world.farm_pets,sheep farm,તબેલાનું ઘેટું
+world.farm_pets,rooster,કૂકડો
+world.farm_pets,duck,બતક
+world.farm_pets,goose,હંસ
+world.farm_pets,pigeon,કબૂતર
+world.farm_pets,parrot,પોપટ
+world.farm_pets,fish pet,શોખનું માછલું
+world.farm_pets,hamster,હેમ્સ્ટર
+world.farm_pets,kitten,બિલાડીનું બચ્ચું
+world.farm_pets,puppy,કૂતરાનું બચ્ચું
+world.farm_pets,calf,વાછરડું
+world.farm_pets,lamb animal,ઘેટાનું બચ્ચું
+world.farm_pets,pet food,પ્રાણીઓનો ખોરાક
+world.farm_pets,pet,પાળેલું
+world.farm_pets,cage,પાંજરું
+world.farm_pets,leash,પટ્ટો
+world.birds_insects,bird,પક્ષી
+world.birds_insects,eagle,ગરુડ
+world.birds_insects,owl,ઘુવડ
+world.birds_insects,sparrow,ચકલી
+world.birds_insects,crow,કાગડો
+world.birds_insects,falcon,બાજ
+world.birds_insects,peacock,મોર
+world.birds_insects,swan,રાજહંસ
+world.birds_insects,ostrich,શાહમૃગ
+world.birds_insects,penguin,પેંગ્વિન
+world.birds_insects,bee,મધમાખી
+world.birds_insects,butterfly,પતંગિયું
+world.birds_insects,ant,કીડી
+world.birds_insects,fly,માખી
+world.birds_insects,mosquito,મચ્છર
+world.birds_insects,spider,કરોળિયો
+world.birds_insects,beetle,ભમરો
+world.birds_insects,grasshopper,તીડ
+world.birds_insects,dragonfly,ડ્રેગનફ્લાય
+world.birds_insects,ladybug,દેવચકલી
+world.birds_insects,wing,પાંખ
+world.birds_insects,nest,માળો
+world.birds_insects,feather,પીંછું
+world.birds_insects,beehive,મધપૂડો
+world.sea_life,fish,માછલી
+world.sea_life,whale,વ્હેલ
+world.sea_life,dolphin,ડોલ્ફિન
+world.sea_life,shark,શાર્ક
+world.sea_life,octopus,ઓક્ટોપસ
+world.sea_life,jellyfish,જેલીફિશ
+world.sea_life,starfish,તારા માછલી
+world.sea_life,seahorse,દરિયાઈ ઘોડો
+world.sea_life,crab animal,દરિયાઈ કરચલો
+world.sea_life,lobster,લૉબ્સ્ટર
+world.sea_life,seal,સીલ
+world.sea_life,turtle sea,દરિયાઈ કાચબો
+world.sea_life,clam,છીપ
+world.sea_life,seaweed,દરિયાઈ શેવાળ
+world.sea_life,fin,મીનપંખ
+world.sea_life,scales,ભીંગડાં
+world.sea_life,gills,ઝાલર
+world.sea_life,school of fish,માછલીઓનું ટોળું
+life.body_health,skin,ત્વચા
+life.body_health,lip,હોઠ
+life.body_health,forehead,કપાળ
+life.body_health,eyebrow,ભમર
+life.body_health,eyelash,પાંપણ
+life.body_health,palm,હથેળી
+life.body_health,fist,મુઠ્ઠી
+life.body_health,thumb,અંગૂઠો
+life.body_health,nail,નખ
+life.body_health,wrist,કાંડું
+life.body_health,ankle,ઘૂંટી
+life.body_health,toe,પગની આંગળી
+life.body_health,waist,કમર
+life.body_health,throat,ગળું
+life.body_health,lung,ફેફસું
+life.body_health,kidney,કિડની
+life.body_health,spine,કરોડરજ્જુ
+life.body_health,vein,નસ
+life.body_health,tear,આંસુ
+life.body_health,voice,અવાજ
+life.relationships,man,પુરુષ
+life.relationships,woman,સ્ત્રી
+life.relationships,boy,છોકરો
+life.relationships,girl,છોકરી
+life.relationships,baby,શિશુ
+life.relationships,child,બાળક
+life.relationships,adult,પુખ્ત
+life.relationships,elder,વડીલ
+life.relationships,people,લોકો
+life.relationships,person,વ્યક્તિ
+life.relationships,family,પરિવાર
+life.relationships,parents,માતાપિતા
+life.relationships,brother-in-law,બનેવી
+life.relationships,orphan,અનાથ
+life.relationships,widow,વિધવા
+life.relationships,leader,આગેવાન
+life.relationships,member,સભ્ય
+life.relationships,group,સમૂહ
+life.relationships,crowd,ભીડ
+life.relationships,pair of friends,મિત્રોની જોડી
+study.verbs_daily,give,આપવું
+study.verbs_daily,take,લેવું
+study.verbs_daily,make,બનાવવું
+study.verbs_daily,say,કહેવું
+study.verbs_daily,tell,વાર્તા કહેવી
+study.verbs_daily,sit,બેસવું
+study.verbs_daily,stand,ઊભા રહેવું
+study.verbs_daily,live,રહેવું
+study.verbs_daily,find,શોધી કાઢવું
+study.verbs_daily,lose,ગુમાવવું
+study.verbs_daily,keep,રાખી મૂકવું
+study.verbs_daily,bring,લાવવું
+study.verbs_daily,show,બતાવવું
+study.verbs_daily,call,બોલાવવું
+study.verbs_daily,try,પ્રયત્ન કરવો
+study.verbs_daily,use,વાપરવું
+study.verbs_daily,change,બદલવું
+study.verbs_daily,build,બાંધવું
+study.verbs_daily,break,તોડવું
+study.verbs_daily,fix,સમારવું
+study.verbs_daily,cut,કાપવું
+study.verbs_daily,wash,ધોવું
+study.verbs_daily,cook meal,ભોજન બનાવવું
+study.verbs_daily,eat,ખાવું
+study.verbs_daily,drink,પીવું
+study.verbs_daily,sleep,ઊંઘવું
+study.verbs_daily,wake up,જાગવું
+study.verbs_daily,wear,પહેરવું
+study.verbs_daily,open,ખોલવું
+study.verbs_daily,close,બંધ કરવું
+study.verbs_daily,buy,ખરીદી કરવી
+study.verbs_daily,pay for,કિંમત ચૂકવવી
+study.verbs_daily,meet,મળવું
+study.verbs_daily,visit,મુલાકાત લેવી
+study.verbs_daily,invite,નિમંત્રણ આપવું
+study.verbs_daily,thank,આભાર માનવો
+study.verbs_daily,love,પ્રેમ કરવો
+study.verbs_daily,smile,સ્મિત કરવું
+study.verbs_daily,cry,રડવું
+study.verbs_daily,shout,બૂમ પાડવી
+study.verbs_daily,whisper,ગણગણવું
+study.verbs_daily,teach,ભણાવવું
+study.verbs_daily,count,ગણવું
+study.verbs_daily,draw,ચિત્ર દોરવું
+study.verbs_daily,sweep,ઝાડુ મારવું
+study.verbs_daily,pray,પ્રાર્થના કરવી
+study.verbs_daily,rest,આરામ કરવો
+study.verbs_daily,born,જન્મેલું
+study.verbs_daily,grow up,મોટા થવું
+study.verbs_daily,die,મૃત્યુ પામવું
+life.produce,grape,દ્રાક્ષ
+life.produce,apple,સફરજન
+life.produce,banana,કેળું
+life.produce,mango,કેરી
+life.produce,watermelon,તડબૂચ
+life.produce,melon,ટેટી
+life.produce,pear,નાસપતી
+life.produce,peach,આલૂ
+life.produce,plum,આલુબુખારું
+life.produce,fig,અંજીર
+life.produce,pomegranate,દાડમ
+life.produce,strawberry,સ્ટ્રોબેરી
+life.produce,guava,જામફળ
+life.produce,papaya,પપૈયું
+life.produce,tomato,ટામેટું
+life.produce,potato,બટાકા
+life.produce,eggplant,રીંગણ
+life.produce,cauliflower,ફૂલકોબી
+life.produce,cabbage,કોબી
+life.produce,peas,વટાણા
+life.produce,beans,ફળી
+life.produce,okra,ભીંડા
+life.produce,radish,મૂળો
+life.produce,beetroot,બીટ
+life.produce,pumpkin,કોળું
+life.produce,lettuce,લેટ્યૂસ
+life.produce,coriander,કોથમીર
+life.produce,parsley,પાર્સલી
+life.produce,mint,ફુદીનો
+life.produce,green chili,લીલું મરચું
+life.spices_grains,oil,તેલ
+life.spices_grains,salt,મીઠું
+life.spices_grains,black pepper,કાળા મરી
+life.spices_grains,cumin,જીરું
+life.spices_grains,turmeric,હળદર
+life.spices_grains,cinnamon,તજ
+life.spices_grains,cardamom,એલચી
+life.spices_grains,clove,લવિંગ
+life.spices_grains,vinegar,સરકો
+life.spices_grains,lentils,મસૂર
+life.spices_grains,chickpeas,ચણા
+life.spices_grains,oats,ઓટ્સ
+life.spices_grains,semolina,સોજી
+life.spices_grains,yeast,ખમીર
+life.spices_grains,baking powder,બેકિંગ પાવડર
+life.spices_grains,sesame,તલ
+life.spices_grains,saffron spice,કેસર
+life.spices_grains,ginger root,આદુ
+life.spices_grains,garlic clove,લસણની કળી
+life.spices_grains,cooking oil,રસોઈનું તેલ
+life.clothing,shirt,શર્ટ
+life.clothing,trousers,પાટલૂન
+life.clothing,dress,ફ્રોક
+life.clothing,skirt,સ્કર્ટ
+life.clothing,coat,કોટ
+life.clothing,sweater,સ્વેટર
+life.clothing,belt,પટ્ટો
+life.clothing,socks,મોજાં
+life.clothing,shoes,બૂટ
+life.clothing,sandals,ચંપલ
+life.clothing,boots,લાંબા બૂટ
+life.clothing,pocket,ખિસ્સું
+life.clothing,button,બટન
+life.clothing,zipper,ચેન
+life.clothing,sleeve,બાંય
+life.clothing,collar,કૉલર
+life.clothing,pajamas,પાયજામો
+life.clothing,traditional dress,પરંપરાગત પોશાક
+life.clothing,headscarf,દુપટ્ટો
+life.clothing,turban,પાઘડી
+life.clothing,cap,કૅપ
+life.clothing,raincoat,વરસાદી કોટ
+life.clothing,gloves clothing,શિયાળુ હાથમોજાં
+life.clothing,umbrella,છત્રી
+life.clothing,uniform clothing,કામના કપડાં
+home.furniture,sofa bed,સોફા પલંગ
+home.furniture,bunk bed,બે માળનો પલંગ
+home.furniture,dressing table,શણગારનું મેજ
+home.furniture,wall shelf,દીવાલની છાજલી
+home.furniture,office chair,કાર્યાલયની ખુરશી
+home.furniture,folding chair,વાળી શકાય તેવી ખુરશી
+home.furniture,chest,પેટી
+home.furniture,screen divider,પડદો વિભાજક
+home.house_rooms,dining room,જમવાનો ખંડ
+home.house_rooms,children's room,બાળકોનો ખંડ
+home.house_rooms,prayer room,નમાજ ખંડ
+home.house_rooms,terrace,અગાસી
+home.house_rooms,porch,ઓટલો
+home.house_rooms,courtyard,અંદરનું આંગણું
+home.house_rooms,pantry,અનાજ ભંડાર
+home.house_rooms,stairs,પગથિયાં
+home.house_rooms,chimney,ચીમની
+home.house_rooms,fence,વાડ
+home.tools_repair,paint,રંગ
+home.tools_repair,paint roller,રંગ લગાવવાનું રોલર
+home.tools_repair,wire,તાર
+home.tools_repair,pipe,નળી
+home.tools_repair,tap,નળ
+home.tools_repair,leak,ગળતર
+home.tools_repair,crack,તિરાડ
+home.tools_repair,hole,કાણું
+home.tools_repair,tool,ઓજાર
+home.tools_repair,measure,માપવું
+home.tools_repair,tighten,કસવું
+home.tools_repair,loosen,ઢીલું કરવું
+home.tools_repair,paint wall,દીવાલ રંગવી
+home.electronics,earphones,ઇયરફોન
+home.electronics,microphone,માઇક્રોફોન
+home.electronics,webcam,વેબકેમ
+home.electronics,hard drive,હાર્ડ ડિસ્ક
+home.electronics,wifi,વાઇફાઇ
+home.electronics,bluetooth,બ્લૂટૂથ
+home.electronics,touch screen,ટચ સ્ક્રીન
+home.electronics,fan,પંખો
+home.electronics,air conditioner,એર કન્ડિશનર
+home.electronics,heater,હીટર
+home.electronics,refrigerator,ફ્રિજ
+home.electronics,microwave,માઇક્રોવેવ
+home.electronics,vacuum cleaner,વેક્યૂમ ક્લીનર
+home.electronics,water heater,ગીઝર
+home.electronics,electric kettle,વીજળીની કીટલી
+home.electronics,remote battery,રિમોટની બેટરી
+home.electronics,power cut,વીજળી જવી
+home.electronics,turn on,ચાલુ કરવું
+home.electronics,turn off,બંધ કરવું
+home.electronics,charge,ચાર્જ કરવું
+home.electronics,plug in,પ્લગ લગાવવો
+life.drinks,cup of tea,એક કપ ચા
+life.drinks,cup of water,એક ગ્લાસ પાણી
+life.drinks,glass,ગ્લાસ
+life.drinks,bottle,બાટલી
+life.drinks,jug,જગ
+life.drinks,straw,સ્ટ્રો
+life.drinks,sugar in tea,ચામાં ખાંડ
+life.drinks,black tea,કાળી ચા
+life.drinks,spiced tea,મસાલાવાળી ચા
+life.drinks,sweet drink,મીઠું પીણું
+life.drinks,sip,ઘૂંટડો
+life.drinks,quench thirst,તરસ છિપાવવી
+life.drinks,pour water,પાણી રેડવું
+life.drinks,boiled water,ઉકાળેલું પાણી
+life.dairy_bakery,paneer,પનીર
+life.dairy_bakery,naan,નાન
+life.dairy_bakery,roti,ચપાતી
+life.dairy_bakery,paratha,પરાઠા
+life.dairy_bakery,sandwich,સેન્ડવિચ
+life.dairy_bakery,pizza,પિઝા
+life.dairy_bakery,cereal,અનાજનો નાસ્તો
+life.dairy_bakery,omelette,ઑમલેટ
+life.dairy_bakery,boiled egg,બાફેલું ઈંડું
+life.dairy_bakery,fried egg,તળેલું ઈંડું
+life.dairy_bakery,whipped cream,ફીણેલી મલાઈ
+life.dairy_bakery,loaf,આખો પાંઉ
+life.dairy_bakery,crumb,પાંઉનો ભૂકો
+life.dairy_bakery,crust,પાંઉની છાલ
+life.meat_fish,rice and chicken,મરઘી સાથે ભાત
+life.meat_fish,fish curry,માછલીનું શાક
+life.meat_fish,chicken breast,મરઘીની છાતીનું માંસ
+life.meat_fish,goat meat,બકરીનું માંસ
+life.meat_fish,sausage,સોસેજ
+life.meat_fish,fresh meat,તાજું માંસ
+life.meat_fish,fishing net,માછલી પકડવાની જાળી
+life.meat_fish,fishbone,માછલીનું કાંટું
+life.meat_fish,egg,રસોઈનું ઈંડું
+life.restaurant,waitress,પીરસનાર બહેન
+life.restaurant,buffet,બફે
+life.restaurant,fast food,ફાસ્ટ ફૂડ
+life.restaurant,café,કાફે
+life.restaurant,canteen,કેન્ટીન
+life.restaurant,sweet dish,મીઠી વાનગી
+life.restaurant,spicy food,તીખું ભોજન
+life.restaurant,not spicy,તીખું નહીં
+life.restaurant,water please,પાણી આપો
+life.restaurant,the bill please,બિલ આપો
+life.restaurant,enjoy your meal,ભોજનનો આનંદ લો
+life.restaurant,I am vegetarian,હું શાકાહારી છું
+life.restaurant,salt shaker,મીઠાની ડબ્બી
+life.restaurant,tray,થાળી ટ્રે
+life.personal_care,shaving,દાઢી કરવી
+life.personal_care,brushing teeth,દાંત સાફ કરવા
+life.personal_care,washing hair,વાળ ધોવા
+life.personal_care,trimming nails,નખ કાપવા
+life.personal_care,combing hair,વાળ ઓળવા
+life.personal_care,ablution,વજુ
+life.personal_care,bathroom mirror,બાથરૂમનો અરીસો
+life.personal_care,bath towel,સ્નાનનો ટુવાલ
+life.personal_care,hair dryer,વાળ સૂકવવાનું સાધન
+life.personal_care,cream,ક્રીમ
+life.personal_care,henna,મહેંદી
+life.personal_care,kohl,કાજળ
+life.personal_care,oil massage,તેલની માલિશ
+life.medical,sick,બીમાર
+life.medical,sore throat,ગળામાં દુખાવો
+life.medical,runny nose,નાક વહેવું
+life.medical,sneeze,છીંક આવવી
+life.medical,dizzy,ચક્કર આવવા
+life.medical,vomit,ઊલટી કરવી
+life.medical,diarrhea,ઝાડા
+life.medical,rash,ફોડલી
+life.medical,swelling,સોજો
+life.medical,X-ray,એક્સ-રે
+life.medical,vaccination,રસીકરણ
+life.medical,eye drops,આંખનાં ટીપાં
+life.medical,cough syrup,ખાંસીની દવા
+life.medical,painkiller,દુખાવાની દવા
+life.medical,ointment,મલમ
+life.medical,wheelchair,પૈડાવાળી ખુરશી
+life.medical,crutches,ટેકણ લાકડી
+life.medical,health,સ્વાસ્થ્ય
+life.medical,rest,આરામ
+life.shopping,bargain,ભાવતાલ કરવો
+life.shopping,sale,સેલ
+life.shopping,brand,બ્રાન્ડ
+life.shopping,label,લેબલ
+life.shopping,fresh,તાજું
+life.shopping,packet,પૅકેટ
+life.shopping,weigh,તોલવું
+life.shopping,scale shop,દુકાનનો કાંટો
+life.shopping,try on,પહેરીને જોવું
+life.shopping,fitting room,કપડાં બદલવાનો ઓરડો
+life.shopping,return,પાછું આપવું
+life.shopping,refund,પૈસા પરત
+life.shopping,online shopping,ઑનલાઇન ખરીદી
+life.shopping,delivery,ઘરે પહોંચાડવું
+life.shopping,order online,ઑનલાઇન મંગાવવું
+life.shopping,shopping mall,શૉપિંગ મૉલ
+life.shopping,grocery store,કરિયાણાની દુકાન
+life.hobbies,reading books,પુસ્તકો વાંચવાં
+life.hobbies,painting pictures,ચિત્રો દોરવાં
+life.hobbies,taking photos,ફોટા પાડવા
+life.hobbies,growing plants,છોડ ઉછેરવા
+life.hobbies,bird watching,પક્ષી નિરીક્ષણ
+life.hobbies,walking in the park,બગીચામાં ફરવું
+life.hobbies,board game,પટ પરની રમત
+life.hobbies,carrom,કેરમ
+life.hobbies,ludo,લૂડો
+life.hobbies,jigsaw,જીગસૉ કોયડો
+life.hobbies,embroidery,ભરતકામ
+life.hobbies,pottery,કુંભારકામ
+life.hobbies,woodwork,સુથારીકામ
+life.hobbies,storytelling,વાર્તા કહેવાનો શોખ
+life.hobbies,learning languages,ભાષા શીખવી
+life.hobbies,memorizing,મોઢે કરવાની ટેવ
+life.hobbies,exploring,શોધખોળ
