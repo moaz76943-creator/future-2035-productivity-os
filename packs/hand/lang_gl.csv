@@ -1,0 +1,1812 @@
+branch,en,gl
+home.furniture,chair,cadeira
+home.furniture,table,mesa
+home.furniture,sofa,sofá
+home.furniture,bed,cama
+home.furniture,wardrobe,armario da roupa
+home.furniture,bookshelf,andel de libros
+home.furniture,desk,escritorio
+home.furniture,drawer,caixón
+home.furniture,stool,banqueta
+home.furniture,armchair,butaca
+home.furniture,cabinet,armario
+home.furniture,shelf,andel
+home.furniture,dining table,mesa do comedor
+home.furniture,coffee table,mesa de centro
+home.furniture,mirror,espello
+home.furniture,carpet,alfombra
+home.furniture,curtain,cortina
+home.furniture,cushion,almofada
+home.furniture,bench,banco
+home.furniture,cupboard,aparador
+home.furniture,crib,berce
+home.furniture,hanger,percha
+home.furniture,shoe rack,zapateiro
+home.furniture,nightstand,mesiña de noite
+home.house_rooms,living room,sala de estar
+home.house_rooms,bedroom,dormitorio
+home.house_rooms,kitchen,cociña
+home.house_rooms,bathroom,baño
+home.house_rooms,toilet,retrete
+home.house_rooms,hall,vestíbulo
+home.house_rooms,balcony,balcón
+home.house_rooms,garage,garaxe
+home.house_rooms,attic,faiado
+home.house_rooms,basement,soto
+home.house_rooms,roof,tellado
+home.house_rooms,corridor,corredor
+home.house_rooms,staircase,escaleira
+home.house_rooms,yard,patio
+home.house_rooms,garden,xardín
+home.house_rooms,guest room,cuarto de hóspedes
+home.house_rooms,study room,despacho
+home.house_rooms,storeroom,cuarto de trasteiros
+home.house_rooms,laundry room,lavandaría
+home.house_rooms,entrance,entrada
+home.house_rooms,ceiling,teito
+home.house_rooms,floor,chan
+home.house_rooms,wall,parede
+home.house_rooms,window sill,peitoril
+home.tools_repair,hammer,martelo
+home.tools_repair,screwdriver,desaparafusador
+home.tools_repair,wrench,chave inglesa
+home.tools_repair,pliers,alicates
+home.tools_repair,saw,serra
+home.tools_repair,drill,trade
+home.tools_repair,nail,cravo
+home.tools_repair,screw,parafuso
+home.tools_repair,bolt,
+home.tools_repair,nut,porca
+home.tools_repair,ladder,escaleira de man
+home.tools_repair,toolbox,caixa de ferramentas
+home.tools_repair,tape measure,cinta métrica
+home.tools_repair,glue,cola
+home.tools_repair,paintbrush,pincel
+home.tools_repair,sandpaper,lixa
+home.tools_repair,spirit level,nivel
+home.tools_repair,flashlight,lanterna
+home.tools_repair,extension cord,alongador
+home.tools_repair,spanner,chave fixa
+home.tools_repair,chisel,cicel
+home.tools_repair,shovel,pa
+home.tools_repair,rope,corda
+home.tools_repair,repair,reparación
+home.electronics,television,televisor
+home.electronics,remote control,mando a distancia
+home.electronics,computer,ordenador
+home.electronics,laptop,portátil
+home.electronics,tablet,tableta
+home.electronics,mobile phone,teléfono móbil
+home.electronics,charger,cargador
+home.electronics,battery,batería
+home.electronics,headset,auriculares con micrófono
+home.electronics,keyboard,teclado
+home.electronics,computer mouse,rato
+home.electronics,monitor,monitor
+home.electronics,printer,impresora
+home.electronics,camera,cámara
+home.electronics,router,encamiñador
+home.electronics,cable,cable
+home.electronics,plug,enchufe
+home.electronics,socket,tomada de corrente
+home.electronics,switch,interruptor
+home.electronics,power bank,batería externa
+home.electronics,speaker,altofalante
+home.electronics,display,pantalla
+home.electronics,flash drive,memoria USB
+home.electronics,smart watch,reloxo intelixente
+home.bedding_laundry,pillow,almofada da cama
+home.bedding_laundry,blanket,manta
+home.bedding_laundry,bed sheet,lenzol
+home.bedding_laundry,mattress,colchón
+home.bedding_laundry,quilt,edredón
+home.bedding_laundry,pillowcase,funda de almofada
+home.bedding_laundry,duvet,plumón
+home.bedding_laundry,detergent,deterxente
+home.bedding_laundry,washing machine,lavadora
+home.bedding_laundry,clothesline,tendal
+home.bedding_laundry,clothes peg,pinza
+home.bedding_laundry,iron,ferro de pasar
+home.bedding_laundry,ironing board,táboa de pasar
+home.bedding_laundry,laundry basket,cesto da roupa
+home.bedding_laundry,fabric softener,suavizante
+home.bedding_laundry,stain,mancha
+home.bedding_laundry,dryer,secadora
+home.bedding_laundry,folded clothes,roupa dobrada
+home.bedding_laundry,bed cover,colcha
+home.bedding_laundry,prayer mat,alfombra de oración
+home.cooking_tools,pot,pota
+home.cooking_tools,pan,tixola
+home.cooking_tools,frying pan,tixola de freír
+home.cooking_tools,kettle,chaleira
+home.cooking_tools,ladle,culler de servir
+home.cooking_tools,spatula,espátula
+home.cooking_tools,whisk,batedor
+home.cooking_tools,grater,ralador
+home.cooking_tools,colander,escorredor
+home.cooking_tools,cutting board,táboa de cortar
+home.cooking_tools,rolling pin,rodete
+home.cooking_tools,measuring cup,cunca medidora
+home.cooking_tools,pressure cooker,olla a presión
+home.cooking_tools,teapot,tetera
+home.cooking_tools,tongs,pinzas de cociña
+home.cooking_tools,peeler,pelador
+home.cooking_tools,baking tray,bandexa do forno
+home.cooking_tools,lid,tapa
+home.cooking_tools,mortar and pestle,morteiro
+home.cooking_tools,oven mitt,manopla
+home.cooking_tools,blender,batedora
+home.cooking_tools,strainer,peneira
+home.cooking_tools,apron,mandil
+home.doors_windows,door,porta
+home.doors_windows,window,ventá
+home.doors_windows,handle,asa
+home.doors_windows,lock,pechadura
+home.doors_windows,key,chave
+home.doors_windows,doorbell,timbre
+home.doors_windows,hinge,bisagra
+home.doors_windows,gate,cancela
+home.doors_windows,glass,vidro
+home.doors_windows,curtain rod,varal da cortina
+home.doors_windows,shutter,contraventá
+home.doors_windows,doorway,oco da porta
+home.doors_windows,frame,marco
+home.doors_windows,screen door,porta mosquiteira
+home.doors_windows,blinds,persiana
+home.doors_windows,peephole,ollo da porta
+home.doors_windows,latch,pechadoiro
+home.doors_windows,knock,chamar á porta
+home.decor_light,lamp,lámpada
+home.decor_light,light bulb,bombilla
+home.decor_light,chandelier,candelabro
+home.decor_light,candle,vela
+home.decor_light,vase,vaso de flores
+home.decor_light,picture frame,marco de fotos
+home.decor_light,painting,pintura
+home.decor_light,wallpaper,papel pintado
+home.decor_light,clock,reloxo
+home.decor_light,rug,alfombra pequena
+home.decor_light,flower pot,macetas
+home.decor_light,night light,luz de noite
+home.decor_light,lantern,farol
+home.decor_light,shade,pantalla da lámpada
+home.decor_light,ornament,adorno
+home.decor_light,sunlight,luz do sol
+home.decor_light,shadow,sombra
+home.decor_light,bright,luminoso
+home.decor_light,dim,tenue
+life.drinks,water,auga
+life.drinks,juice,zume
+life.drinks,tea,té
+life.drinks,coffee,café
+life.drinks,milk,leite
+life.drinks,lemonade,limonada
+life.drinks,orange juice,zume de laranxa
+life.drinks,apple juice,zume de mazá
+life.drinks,mineral water,auga mineral
+life.drinks,sparkling water,auga con gas
+life.drinks,soda,refresco
+life.drinks,smoothie,batido de froita
+life.drinks,milkshake,batido de leite
+life.drinks,green tea,té verde
+life.drinks,mint tea,té de menta
+life.drinks,hot chocolate,chocolate quente
+life.drinks,buttermilk,leite mazado
+life.drinks,yogurt drink,bebida de iogur
+life.drinks,coconut water,auga de coco
+life.drinks,pomegranate juice,zume de granada
+life.drinks,carrot juice,zume de cenoria
+life.drinks,ice,xeo
+life.drinks,cold drink,bebida fría
+life.drinks,hot drink,bebida quente
+life.drinks,thirsty,sedento
+life.dairy_bakery,bread,pan
+life.dairy_bakery,butter,manteiga
+life.dairy_bakery,cheese,queixo
+life.dairy_bakery,yogurt,iogur
+life.dairy_bakery,cream,nata
+life.dairy_bakery,cake,torta
+life.dairy_bakery,biscuit,galleta
+life.dairy_bakery,toast,torrada
+life.dairy_bakery,bun,panecillo
+life.dairy_bakery,croissant,cruasán
+life.dairy_bakery,flour,fariña
+life.dairy_bakery,dough,masa
+life.dairy_bakery,bakery,panadaría
+life.dairy_bakery,pie,empanada
+life.dairy_bakery,muffin,madalena
+life.dairy_bakery,baguette,baguette
+life.dairy_bakery,flatbread,pan plano
+life.dairy_bakery,fresh cheese,queixo fresco
+life.dairy_bakery,ghee,ghee
+life.dairy_bakery,cream cheese,queixo cremoso
+life.dairy_bakery,sliced bread,pan de molde
+life.dairy_bakery,whole wheat bread,pan integral
+life.dairy_bakery,egg,ovo
+life.dairy_bakery,baked,ao forno
+life.meat_fish,chicken,polo
+life.meat_fish,beef,tenreira
+life.meat_fish,lamb,año
+life.meat_fish,mutton,carne de carneiro
+life.meat_fish,fish,peixe
+life.meat_fish,shrimp,gamba
+life.meat_fish,tuna,atún
+life.meat_fish,salmon,salmón
+life.meat_fish,minced meat,carne picada
+life.meat_fish,meatball,albóndega
+life.meat_fish,kebab,kebab
+life.meat_fish,grilled chicken,polo asado
+life.meat_fish,roast,asado
+life.meat_fish,steak,bistec
+life.meat_fish,liver,fígado
+life.meat_fish,turkey,pavo
+life.meat_fish,sardine,sardiña
+life.meat_fish,crab,cangrexo
+life.meat_fish,fish fillet,filete de peixe
+life.meat_fish,bone broth,caldo de ósos
+life.meat_fish,halal meat,carne halal
+life.meat_fish,fresh fish,peixe fresco
+life.meat_fish,frozen meat,carne conxelada
+life.meat_fish,butcher,carniceiro
+life.sweets_snacks,chocolate,chocolate
+life.sweets_snacks,candy,caramelo
+life.sweets_snacks,ice cream,xeado
+life.sweets_snacks,cookie,galleta doce
+life.sweets_snacks,chips,patacas fritas
+life.sweets_snacks,popcorn,pipocas
+life.sweets_snacks,nuts,froitos secos
+life.sweets_snacks,almond,améndoa
+life.sweets_snacks,peanut,cacahuete
+life.sweets_snacks,cashew,anacardo
+life.sweets_snacks,raisin,pasas
+life.sweets_snacks,dates,dátiles
+life.sweets_snacks,honey,mel
+life.sweets_snacks,jam,marmelada
+life.sweets_snacks,pudding,pudin
+life.sweets_snacks,sweet,doce
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,rosquilla
+life.sweets_snacks,dried fruit,froita desecada
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,filloa
+life.sweets_snacks,snack,merenda
+life.sweets_snacks,sugar,azucre
+life.sweets_snacks,sweetness,doçura
+life.sweets_snacks,dessert,sobremesa
+life.cooking_methods,boil,ferver
+life.cooking_methods,fry,fritir
+life.cooking_methods,bake,cocer ao forno
+life.cooking_methods,grill,asar á grella
+life.cooking_methods,steam,cocer ao vapor
+life.cooking_methods,roast,
+life.cooking_methods,stir,remexer
+life.cooking_methods,chop,picar
+life.cooking_methods,slice,cortar en rodas
+life.cooking_methods,peel,pelar
+life.cooking_methods,mix,mesturar
+life.cooking_methods,knead,amasar
+life.cooking_methods,pour,verter
+life.cooking_methods,season,temperar
+life.cooking_methods,wash vegetables,lavar as verduras
+life.cooking_methods,cook,cociñar
+life.cooking_methods,heat,quentar
+life.cooking_methods,cool down,arrefriar
+life.cooking_methods,taste,probar
+life.cooking_methods,serve,servir
+life.cooking_methods,stew,guiso
+life.cooking_methods,sprinkle,espallar
+life.cooking_methods,cut into cubes,cortar en dados
+life.cooking_methods,cooked,cocido
+life.restaurant,restaurant,restaurante
+life.restaurant,menu,carta
+life.restaurant,waiter,camareiro
+life.restaurant,bill,conta
+life.restaurant,table for two,mesa para dous
+life.restaurant,order,pedido
+life.restaurant,breakfast,almorzo
+life.restaurant,lunch,xantar
+life.restaurant,dinner,cea
+life.restaurant,starter,entrante
+life.restaurant,main course,prato principal
+life.restaurant,tip,propina
+life.restaurant,napkin,servilleta
+life.restaurant,plate,prato
+life.restaurant,fork,garfo
+life.restaurant,spoon,culler
+life.restaurant,knife,coitelo
+life.restaurant,cup,cunca
+life.restaurant,bowl,cunca grande
+life.restaurant,reservation,reserva
+life.restaurant,delicious,delicioso
+life.restaurant,hungry,famento
+life.restaurant,full,cheo
+life.restaurant,takeaway,para levar
+life.restaurant,chef,cociñeiro
+life.personal_care,soap,xabón
+life.personal_care,shampoo,xampú
+life.personal_care,toothbrush,cepillo de dentes
+life.personal_care,toothpaste,pasta de dentes
+life.personal_care,towel,toalla
+life.personal_care,comb,peite
+life.personal_care,razor,navalla
+life.personal_care,perfume,perfume
+life.personal_care,lotion,loción
+life.personal_care,sunscreen,protector solar
+life.personal_care,nail clipper,tesoiras de uñas
+life.personal_care,tissue,pano de papel
+life.personal_care,deodorant,desodorante
+life.personal_care,hair oil,aceite para o cabelo
+life.personal_care,cotton,algodón
+life.personal_care,mouthwash,colutorio
+life.personal_care,miswak,
+life.personal_care,face wash,xabón facial
+life.personal_care,hand wash,xabón de mans
+life.personal_care,bath,baño
+life.personal_care,haircut,corte de pelo
+life.personal_care,beard,barba
+life.personal_care,clean hands,mans limpas
+life.personal_care,hygiene,hixiene
+life.personal_care,mirror,espello
+life.medical,medicine,medicamento
+life.medical,tablet,pastilla
+life.medical,syrup,xarope
+life.medical,injection,inxección
+life.medical,bandage,vendaxe
+life.medical,thermometer,termómetro
+life.medical,fever,febre
+life.medical,cough,tose
+life.medical,cold,arrefriado
+life.medical,headache,dor de cabeza
+life.medical,stomachache,dor de barriga
+life.medical,toothache,dor de dentes
+life.medical,pain,dor
+life.medical,wound,ferida
+life.medical,first aid,primeiros auxilios
+life.medical,ambulance,ambulancia
+life.medical,pharmacy,farmacia
+life.medical,nurse,enfermeira
+life.medical,dentist,dentista
+life.medical,patient,paciente
+life.medical,prescription,receita
+life.medical,surgery,cirurxía
+life.medical,recovery,recuperación
+life.medical,healthy,san
+life.personality,kind,amable
+life.personality,honest,honesto
+life.personality,brave,valente
+life.personality,patient,paciente
+life.personality,polite,educado
+life.personality,generous,xeneroso
+life.personality,funny,divertido
+life.personality,smart,listo
+life.personality,shy,tímido
+life.personality,lazy,preguiceiro
+life.personality,hardworking,traballador
+life.personality,calm,tranquilo
+life.personality,curious,curioso
+life.personality,careful,prudente
+life.personality,creative,creativo
+life.personality,modest,modesto
+life.personality,trustworthy,de confianza
+life.personality,friendly,simpático
+life.personality,determined,decidido
+life.personality,grateful,agradecido
+life.personality,stubborn,teimudo
+life.personality,responsible,responsable
+life.personality,selfish,egoísta
+life.personality,cheerful,alegre
+life.relationships,friend,amigo
+life.relationships,neighbor,veciño
+life.relationships,colleague,compañeiro de traballo
+life.relationships,classmate,compañeiro de clase
+life.relationships,teacher,profesor
+life.relationships,guest,convidado
+life.relationships,host,anfitrión
+life.relationships,relative,parente
+life.relationships,cousin,curmán
+life.relationships,uncle,tío
+life.relationships,aunt,tía
+life.relationships,grandfather,avó
+life.relationships,grandmother,avoa
+life.relationships,nephew,sobriño
+life.relationships,niece,sobriña
+life.relationships,twin,xemelgo
+life.relationships,husband,marido
+life.relationships,wife,muller
+life.relationships,in-laws,sogros
+life.relationships,stranger,descoñecido
+life.relationships,community,comunidade
+life.relationships,trust,confianza
+life.relationships,help,axuda
+life.relationships,visit,visita
+life.relationships,promise,promesa
+life.shopping,shop,tenda
+life.shopping,market,mercado
+life.shopping,supermarket,supermercado
+life.shopping,price,prezo
+life.shopping,discount,desconto
+life.shopping,cash,diñeiro en efectivo
+life.shopping,credit card,tarxeta de crédito
+life.shopping,receipt,recibo
+life.shopping,basket,cesta
+life.shopping,shopping cart,carro da compra
+life.shopping,cashier,caixeiro
+life.shopping,customer,cliente
+life.shopping,seller,vendedor
+life.shopping,buy,mercar
+life.shopping,sell,vender
+life.shopping,pay,pagar
+life.shopping,change,cambio
+life.shopping,expensive,caro
+life.shopping,cheap,barato
+life.shopping,size,talla
+life.shopping,fit,quedar ben
+life.shopping,bag,bolsa
+life.shopping,shopping list,lista da compra
+life.shopping,open,aberto
+life.shopping,closed,pechado
+life.hobbies,reading,lectura
+life.hobbies,drawing,debuxo
+life.hobbies,painting,pintura
+life.hobbies,photography,fotografía
+life.hobbies,gardening,xardinaría
+life.hobbies,cooking,cociña
+life.hobbies,fishing,pesca
+life.hobbies,hiking,sendeirismo
+life.hobbies,cycling,ciclismo
+life.hobbies,swimming,natación
+life.hobbies,chess,xadrez
+life.hobbies,puzzle,crebacabezas
+life.hobbies,collecting,colección
+life.hobbies,knitting,tricotado
+life.hobbies,sewing,costura
+life.hobbies,writing,escritura
+life.hobbies,calligraphy,caligrafía
+life.hobbies,travel,viaxar
+life.hobbies,camping,campismo
+life.hobbies,football,fútbol
+life.hobbies,cricket,cricket
+life.hobbies,badminton,bádminton
+life.hobbies,volunteering,voluntariado
+life.hobbies,learning,aprendizaxe
+life.kids_play,toy,xoguete
+life.kids_play,ball,pelota
+life.kids_play,doll,boneca
+life.kids_play,puzzle piece,peza de crebacabezas
+life.kids_play,building blocks,pezas de construción
+life.kids_play,slide,tobogán
+life.kids_play,swing,bambán
+life.kids_play,playground,parque infantil
+life.kids_play,kite,cometa
+life.kids_play,balloon,globo
+life.kids_play,crayon,lapis de cores
+life.kids_play,coloring book,libro para colorear
+life.kids_play,story,conto
+life.kids_play,hide and seek,agocho
+life.kids_play,jump rope,corda de saltar
+life.kids_play,marbles,bólas
+life.kids_play,toy car,coche de xoguete
+life.kids_play,sandbox,caixa de area
+life.kids_play,bicycle,bicicleta
+life.kids_play,play,xogar
+life.kids_play,laugh,rir
+life.kids_play,race,carreira
+life.kids_play,game,xogo
+life.kids_play,team,equipo
+life.appearance,tall,alto
+life.appearance,short,baixo
+life.appearance,thin,delgado
+life.appearance,strong,forte
+life.appearance,young,novo
+life.appearance,old,vello
+life.appearance,beautiful,fermoso
+life.appearance,handsome,guapo
+life.appearance,neat,ordenado
+life.appearance,black hair,pelo negro
+life.appearance,long hair,pelo longo
+life.appearance,curly hair,pelo rizado
+life.appearance,brown eyes,ollos marróns
+life.appearance,smile,sorriso
+life.appearance,glasses,lentes
+life.appearance,hat,sombreiro
+life.appearance,scarf,bufanda
+life.appearance,clean clothes,roupa limpa
+life.appearance,pale,pálido
+life.appearance,tanned,bronceado
+life.appearance,wrinkle,engurra
+life.appearance,face,cara
+life.appearance,height,altura
+life.appearance,weight,peso
+life.senses,sight,vista
+life.senses,hearing,oído
+life.senses,smell,olfacto
+life.senses,taste,gusto
+life.senses,touch,tacto
+life.senses,see,ver
+life.senses,hear,oír
+life.senses,feel,sentir
+life.senses,loud noise,ruído forte
+life.senses,silence,silencio
+life.senses,sweet taste,sabor doce
+life.senses,bitter,amargo
+life.senses,salty,salgado
+life.senses,sour taste,sabor ácido
+life.senses,soft,brando
+life.senses,rough,áspero
+life.senses,smooth,liso
+life.senses,hot,quente
+life.senses,cold,frío
+life.senses,fragrant,cheiroso
+life.senses,bright light,luz intensa
+life.senses,sound,son
+life.senses,color,cor
+life.senses,blurry,borroso
+study.subjects,mathematics,matemáticas
+study.subjects,science,ciencias
+study.subjects,physics,física
+study.subjects,chemistry,química
+study.subjects,biology,bioloxía
+study.subjects,history,historia
+study.subjects,geography,xeografía
+study.subjects,language,lingua
+study.subjects,literature,literatura
+study.subjects,grammar,gramática
+study.subjects,art,arte
+study.subjects,physical education,educación física
+study.subjects,computer science,informática
+study.subjects,economics,economía
+study.subjects,philosophy,filosofía
+study.subjects,psychology,psicoloxía
+study.subjects,medicine,medicina
+study.subjects,engineering,enxeñaría
+study.subjects,law,dereito
+study.subjects,astronomy,astronomía
+study.subjects,handwriting,letra manuscrita
+study.subjects,reading,lectura en voz alta
+study.subjects,spelling,ortografía
+study.subjects,subject,materia
+study.math,number,número
+study.math,addition,suma
+study.math,subtraction,resta
+study.math,multiplication,multiplicación
+study.math,division,división
+study.math,fraction,fracción
+study.math,decimal,decimal
+study.math,percentage,porcentaxe
+study.math,equation,ecuación
+study.math,angle,ángulo
+study.math,triangle,triángulo
+study.math,square,cadrado
+study.math,circle,círculo
+study.math,rectangle,rectángulo
+study.math,line,liña
+study.math,area,área
+study.math,perimeter,perímetro
+study.math,volume,volume
+study.math,average,media
+study.math,zero,cero
+study.math,even number,número par
+study.math,odd number,número impar
+study.math,total,total
+study.math,calculate,calcular
+study.science_lab,experiment,experimento
+study.science_lab,microscope,microscopio
+study.science_lab,test tube,tubo de ensaio
+study.science_lab,beaker,vaso de precipitados
+study.science_lab,magnet,imán
+study.science_lab,atom,átomo
+study.science_lab,molecule,molécula
+study.science_lab,energy,enerxía
+study.science_lab,force,forza
+study.science_lab,gravity,gravidade
+study.science_lab,electricity,electricidade
+study.science_lab,circuit,circuíto
+study.science_lab,temperature,temperatura
+study.science_lab,measurement,medición
+study.science_lab,scale,escala
+study.science_lab,result,resultado
+study.science_lab,hypothesis,hipótese
+study.science_lab,observation,observación
+study.science_lab,liquid,líquido
+study.science_lab,solid,sólido
+study.science_lab,gas,gas
+study.science_lab,oxygen,osíxeno
+study.science_lab,cell,célula
+study.science_lab,laboratory,laboratorio
+study.computing,program,programa
+study.computing,software,software
+study.computing,hardware,hardware
+study.computing,file,ficheiro
+study.computing,folder,cartafol
+study.computing,password,contrasinal
+study.computing,internet,internet
+study.computing,website,sitio web
+study.computing,email,correo electrónico
+study.computing,download,descarga
+study.computing,upload,carga
+study.computing,search,busca
+study.computing,click,clic
+study.computing,data,datos
+study.computing,code,código
+study.computing,application,aplicación
+study.computing,network,rede
+study.computing,virus,virus
+study.computing,backup,copia de seguranza
+study.computing,update,actualización
+study.computing,account,conta
+study.computing,link,ligazón
+study.computing,save,gardar
+study.computing,delete,eliminar
+study.phone_comm,phone call,chamada telefónica
+study.phone_comm,message,mensaxe
+study.phone_comm,text message,mensaxe de texto
+study.phone_comm,contact,contacto
+study.phone_comm,phone number,número de teléfono
+study.phone_comm,signal,sinal
+study.phone_comm,voicemail,correo de voz
+study.phone_comm,video call,videochamada
+study.phone_comm,ring,soar
+study.phone_comm,answer the phone,atender o teléfono
+study.phone_comm,hang up,colgar
+study.phone_comm,busy line,liña ocupada
+study.phone_comm,wrong number,número equivocado
+study.phone_comm,speak slowly,fala amodo
+study.phone_comm,repeat please,"repite, por favor"
+study.phone_comm,call back,devolver a chamada
+study.phone_comm,leave a message,deixar unha mensaxe
+study.phone_comm,send,enviar
+study.phone_comm,receive,recibir
+study.phone_comm,attachment,anexo
+study.phone_comm,reply,resposta
+study.phone_comm,forward,reenviar
+study.phone_comm,notification,notificación
+study.phone_comm,online,en liña
+study.adverbs,always,sempre
+study.adverbs,never,nunca
+study.adverbs,sometimes,ás veces
+study.adverbs,often,a miúdo
+study.adverbs,usually,normalmente
+study.adverbs,rarely,raramente
+study.adverbs,now,agora
+study.adverbs,soon,en breve
+study.adverbs,already,xa
+study.adverbs,yet,aínda
+study.adverbs,again,outra vez
+study.adverbs,together,xuntos
+study.adverbs,quickly,axiña
+study.adverbs,slowly,amodo
+study.adverbs,carefully,con coidado
+study.adverbs,well,ben
+study.adverbs,very,moi
+study.adverbs,too,demasiado
+study.adverbs,almost,case
+study.adverbs,only,só
+study.adverbs,here,aquí
+study.adverbs,there,alí
+study.adverbs,everywhere,en todas partes
+study.adverbs,today,hoxe
+study.adverbs,tomorrow,mañá
+study.adverbs,yesterday,onte
+study.prepositions,in,en
+study.prepositions,on,sobre
+study.prepositions,under,baixo
+study.prepositions,above,enriba
+study.prepositions,between,entre
+study.prepositions,behind,detrás
+study.prepositions,in front of,diante
+study.prepositions,next to,ao carón
+study.prepositions,near,preto
+study.prepositions,inside,dentro
+study.prepositions,outside,fóra
+study.prepositions,with,con
+study.prepositions,without,sen
+study.prepositions,from,de
+study.prepositions,to,a
+study.prepositions,for,para
+study.prepositions,about,acerca de
+study.prepositions,before,antes
+study.prepositions,after,despois
+study.prepositions,during,durante
+study.prepositions,until,ata
+study.prepositions,across,a través
+study.prepositions,through,por
+study.prepositions,towards,cara a
+study.prepositions,around,arredor
+study.verbs_motion,go,ir
+study.verbs_motion,come,vir
+study.verbs_motion,walk,camiñar
+study.verbs_motion,run,correr
+study.verbs_motion,jump,saltar
+study.verbs_motion,climb,subir
+study.verbs_motion,enter,entrar
+study.verbs_motion,leave,marchar
+study.verbs_motion,arrive,chegar
+study.verbs_motion,return,volver
+study.verbs_motion,turn,xirar
+study.verbs_motion,stop,parar
+study.verbs_motion,follow,seguir
+study.verbs_motion,go across,cruzar
+study.verbs_motion,fall,caer
+study.verbs_motion,rise,erguerse
+study.verbs_motion,move,moverse
+study.verbs_motion,travel,viaxar
+study.verbs_motion,fly,voar
+study.verbs_motion,swim,nadar
+study.verbs_motion,ride,montar
+study.verbs_motion,drive,conducir
+study.verbs_motion,carry,levar
+study.verbs_motion,push,empurrar
+study.verbs_motion,pull,tirar
+study.verbs_mind,think,pensar
+study.verbs_mind,know,saber
+study.verbs_mind,understand,entender
+study.verbs_mind,remember,lembrar
+study.verbs_mind,forget,esquecer
+study.verbs_mind,believe,crer
+study.verbs_mind,decide,decidir
+study.verbs_mind,imagine,imaxinar
+study.verbs_mind,learn,aprender
+study.verbs_mind,wonder,preguntarse
+study.verbs_mind,guess,adiviñar
+study.verbs_mind,doubt,dubidar
+study.verbs_mind,hope,esperar
+study.verbs_mind,want,querer
+study.verbs_mind,need,necesitar
+study.verbs_mind,like,gustar
+study.verbs_mind,prefer,preferir
+study.verbs_mind,choose,escoller
+study.verbs_mind,agree,estar de acordo
+study.verbs_mind,disagree,non estar de acordo
+study.verbs_mind,focus,concentrarse
+study.verbs_mind,notice,notar
+study.verbs_mind,realize,decatarse
+study.verbs_mind,consider,considerar
+study.business,company,empresa
+study.business,manager,xerente
+study.business,employee,empregado
+study.business,salary,salario
+study.business,contract,contrato
+study.business,customer service,atención ao cliente
+study.business,profit,beneficio
+study.business,price list,lista de prezos
+study.business,invoice,factura
+study.business,meeting room,sala de xuntas
+study.business,project,proxecto
+study.business,deadline,prazo
+study.business,budget,orzamento
+study.business,client,cliente
+study.business,partner,socio
+study.business,market,mercado
+study.business,product,produto
+study.business,service,servizo
+study.business,report,informe
+study.business,goal,obxectivo
+study.business,team leader,xefe de equipo
+study.business,interview,entrevista de traballo
+study.business,resume,currículo
+study.business,trade,comercio
+study.documents,document,documento
+study.documents,form,formulario
+study.documents,signature,sinatura
+study.documents,passport,pasaporte
+study.documents,identity card,carné de identidade
+study.documents,certificate,certificado
+study.documents,letter,carta
+study.documents,envelope,sobre
+study.documents,stamp,selo
+study.documents,copy,copia
+study.documents,original,orixinal
+study.documents,application form,formulario de solicitude
+study.documents,address,enderezo
+study.documents,year of birth,ano de nacemento
+study.documents,name,nome
+study.documents,page,páxina
+study.documents,folder,cartafol
+study.documents,paper,papel
+study.documents,pen,bolígrafo
+study.documents,print,imprimir
+study.documents,scan,escanear
+study.documents,fill in,encher
+study.documents,sign,asinar
+study.documents,file,ficheiro
+study.media_news,news,noticias
+study.media_news,newspaper,xornal
+study.media_news,magazine,revista
+study.media_news,radio,radio
+study.media_news,television channel,canle de televisión
+study.media_news,headline,titular
+study.media_news,article,artigo
+study.media_news,report,reportaxe
+study.media_news,journalist,xornalista
+study.media_news,interview,entrevista
+study.media_news,documentary,documental
+study.media_news,weather forecast,predición do tempo
+study.media_news,advertisement,anuncio
+study.media_news,source,fonte
+study.media_news,fact,feito
+study.media_news,opinion,opinión
+study.media_news,channel,canle
+study.media_news,podcast,pódcast
+study.media_news,video,vídeo
+study.media_news,photo,foto
+study.media_news,subscribe,subscribirse
+study.media_news,publish,publicar
+study.media_news,read the news,ler as noticias
+study.media_news,watch,mirar
+study.media_news,broadcast,emitir
+study.language_learning,word,palabra
+study.language_learning,sentence,oración
+study.language_learning,letter,letra
+study.language_learning,alphabet,alfabeto
+study.language_learning,pronunciation,pronuncia
+study.language_learning,meaning,significado
+study.language_learning,translation,tradución
+study.language_learning,dictionary,dicionario
+study.language_learning,vocabulary,vocabulario
+study.language_learning,conversation,conversa
+study.language_learning,question,pregunta
+study.language_learning,answer,resposta
+study.language_learning,example,exemplo
+study.language_learning,mistake,erro
+study.language_learning,correct,corrixir
+study.language_learning,practice,práctica
+study.language_learning,lesson,lección
+study.language_learning,accent,acento
+study.language_learning,native speaker,falante nativo
+study.language_learning,fluent,fluído
+study.language_learning,beginner,principiante
+study.language_learning,advanced,avanzado
+study.language_learning,memorize,memorizar
+study.language_learning,review,repasar
+study.exams_study,exam,exame
+study.exams_study,test,proba
+study.exams_study,grade,nota
+study.exams_study,pass,aprobar
+study.exams_study,fail,suspender
+study.exams_study,homework,deberes
+study.exams_study,notebook,caderno
+study.exams_study,textbook,libro de texto
+study.exams_study,timetable,horario
+study.exams_study,schedule,cronograma
+study.exams_study,revision,repaso
+study.exams_study,score,puntuación
+study.exams_study,diploma,diploma
+study.exams_study,degree,título
+study.exams_study,scholarship,bolsa
+study.exams_study,semester,semestre
+study.exams_study,lecture,conferencia
+study.exams_study,library,biblioteca
+study.exams_study,student,estudante
+study.exams_study,university,universidade
+study.exams_study,school,escola
+study.exams_study,research,investigación
+study.exams_study,knowledge,coñecemento
+study.exams_study,concentrate,
+study.quantities,a lot,moito
+study.quantities,a little,un pouco
+study.quantities,many,moitos
+study.quantities,few,poucos
+study.quantities,some,algúns
+study.quantities,all,todos
+study.quantities,none,ningún
+study.quantities,half,metade
+study.quantities,quarter,cuarto
+study.quantities,double,dobre
+study.quantities,pair,par
+study.quantities,dozen,ducia
+study.quantities,hundred,cen
+study.quantities,thousand,mil
+study.quantities,million,millón
+study.quantities,kilogram,quilogramo
+study.quantities,gram,gramo
+study.quantities,liter,litro
+study.quantities,meter,metro
+study.quantities,kilometer,quilómetro
+study.quantities,centimeter,centímetro
+study.quantities,piece,anaco
+study.quantities,bunch,ramo
+study.quantities,enough,abondo
+study.quantities,more,máis
+study.quantities,less,menos
+study.calendar,day,día
+study.calendar,week,semana
+study.calendar,month,mes
+study.calendar,year,ano
+study.calendar,Monday,luns
+study.calendar,Tuesday,martes
+study.calendar,Wednesday,mércores
+study.calendar,Thursday,xoves
+study.calendar,Friday,venres
+study.calendar,Saturday,sábado
+study.calendar,Sunday,domingo
+study.calendar,weekend,fin de semana
+study.calendar,January,xaneiro
+study.calendar,February,febreiro
+study.calendar,March,marzo
+study.calendar,April,abril
+study.calendar,May,maio
+study.calendar,June,xuño
+study.calendar,July,xullo
+study.calendar,August,agosto
+study.calendar,September,setembro
+study.calendar,October,outubro
+study.calendar,November,novembro
+study.calendar,December,decembro
+study.calendar,season,estación
+study.calendar,spring,primavera
+study.calendar,summer,verán
+study.calendar,autumn,outono
+study.calendar,winter,inverno
+study.calendar,hour,hora
+study.calendar,minute,minuto
+study.calendar,second,segundo
+study.calendar,noon,mediodía
+study.calendar,midnight,medianoite
+study.calendar,calendar,calendario
+study.calendar,day of the month,data
+study.calendar,holiday,festivo
+study.calendar,Ramadan,Ramadán
+study.calendar,Eid,Eid
+world.geography,mountain,montaña
+world.geography,hill,outeiro
+world.geography,valley,val
+world.geography,river,río
+world.geography,lake,lago
+world.geography,sea,mar
+world.geography,ocean,océano
+world.geography,island,illa
+world.geography,desert,deserto
+world.geography,forest,bosque
+world.geography,plain,chaira
+world.geography,plateau,meseta
+world.geography,coast,costa
+world.geography,beach,praia
+world.geography,waterfall,fervenza
+world.geography,volcano,volcán
+world.geography,cave,cova
+world.geography,map,mapa
+world.geography,continent,continente
+world.geography,north,norte
+world.geography,south,sur
+world.geography,east,leste
+world.geography,west,oeste
+world.geography,globe,globo terráqueo
+world.water_sea,wave,onda
+world.water_sea,tide,marea
+world.water_sea,salt water,auga salgada
+world.water_sea,fresh water,auga doce
+world.water_sea,spring,fonte
+world.water_sea,well,pozo
+world.water_sea,pond,estanque
+world.water_sea,stream,regato
+world.water_sea,rain,chuvia
+world.water_sea,flood,inundación
+world.water_sea,dam,encoro
+world.water_sea,bay,baía
+world.water_sea,harbor,porto
+world.water_sea,boat,barca
+world.water_sea,ship,barco
+world.water_sea,sail,vela
+world.water_sea,anchor,áncora
+world.water_sea,lighthouse,faro
+world.water_sea,shell,cuncha
+world.water_sea,coral,coral
+world.water_sea,sand,area
+world.water_sea,deep,profundo
+world.water_sea,shallow,pouco profundo
+world.water_sea,drop,pinga
+world.countries,country,país
+world.countries,capital,capital
+world.countries,flag,bandeira
+world.countries,border,fronteira
+world.countries,citizen,cidadán
+world.countries,nationality,nacionalidade
+world.countries,Saudi Arabia,Arabia Saudita
+world.countries,Egypt,Exipto
+world.countries,Jordan,Xordania
+world.countries,Syria,Siria
+world.countries,Iraq,Iraq
+world.countries,Turkey,Turquía
+world.countries,Iran,Irán
+world.countries,India,India
+world.countries,Pakistan,Paquistán
+world.countries,Bangladesh,Bangladés
+world.countries,China,China
+world.countries,Japan,Xapón
+world.countries,Indonesia,Indonesia
+world.countries,Malaysia,Malaisia
+world.countries,Russia,Rusia
+world.countries,Germany,Alemaña
+world.countries,France,Francia
+world.countries,Spain,España
+world.countries,Italy,Italia
+world.countries,United Kingdom,Reino Unido
+world.countries,United States,Estados Unidos
+world.countries,Canada,Canadá
+world.countries,Brazil,Brasil
+world.countries,Nigeria,Nixeria
+world.countries,Morocco,Marrocos
+world.countries,Australia,Australia
+world.plants_trees,tree,árbore
+world.plants_trees,flower,flor
+world.plants_trees,rose,rosa
+world.plants_trees,grass,herba
+world.plants_trees,leaf,folla
+world.plants_trees,branch,póla
+world.plants_trees,root,raíz
+world.plants_trees,seed,semente
+world.plants_trees,trunk,tronco
+world.plants_trees,bush,arbusto
+world.plants_trees,palm tree,palmeira
+world.plants_trees,olive tree,oliveira
+world.plants_trees,oak,carballo
+world.plants_trees,pine,piñeiro
+world.plants_trees,bamboo,bambú
+world.plants_trees,cactus,cacto
+world.plants_trees,moss,musgo
+world.plants_trees,petal,pétalo
+world.plants_trees,fruit tree,árbore froiteira
+world.plants_trees,mango tree,mangueira
+world.plants_trees,banana tree,bananeira
+world.plants_trees,bloom,florecer
+world.plants_trees,grow,medrar
+world.plants_trees,plant,planta
+world.farm,farm,granxa
+world.farm,farmer,labrego
+world.farm,field,campo
+world.farm,crop,colleita
+world.farm,harvest,sega
+world.farm,plow,arar
+world.farm,tractor,tractor
+world.farm,barn,hórreo
+world.farm,irrigation,rego
+world.farm,wheat,trigo
+world.farm,rice,arroz
+world.farm,corn,millo
+world.farm,barley,cebada
+world.farm,orchard,pomar
+world.farm,greenhouse,invernadoiro
+world.farm,fertilizer,fertilizante
+world.farm,soil,solo
+world.farm,scarecrow,espantallo
+world.farm,well water,auga de pozo
+world.farm,hay,feo
+world.farm,sheep,ovella
+world.farm,cow,vaca
+world.farm,goat,cabra
+world.farm,chicken,galiña
+world.space,sun,sol
+world.space,moon,lúa
+world.space,star,estrela
+world.space,planet,planeta
+world.space,earth,Terra
+world.space,Mars,Marte
+world.space,Jupiter,Xúpiter
+world.space,Saturn,Saturno
+world.space,galaxy,galaxia
+world.space,sky,ceo
+world.space,cloud,nube
+world.space,comet,cometa
+world.space,rocket,foguete
+world.space,astronaut,astronauta
+world.space,telescope,telescopio
+world.space,orbit,órbita
+world.space,eclipse,eclipse
+world.space,universe,universo
+world.space,satellite,satélite
+world.space,space,espazo
+world.space,light year,ano luz
+world.space,crescent moon,lúa nova
+world.space,full moon,lúa chea
+world.space,night sky,ceo nocturno
+world.environment,nature,natureza
+world.environment,environment,medio ambiente
+world.environment,pollution,contaminación
+world.environment,recycling,reciclaxe
+world.environment,waste,residuos
+world.environment,climate,clima
+world.environment,energy saving,aforro de enerxía
+world.environment,solar energy,enerxía solar
+world.environment,wind energy,enerxía eólica
+world.environment,clean air,aire limpo
+world.environment,drought,seca
+world.environment,earthquake,terremoto
+world.environment,storm,tormenta
+world.environment,protect,protexer
+world.environment,save water,aforrar auga
+world.environment,plastic,plástico
+world.environment,trash can,lixeira
+world.environment,reuse,reutilizar
+world.environment,green,verde
+world.environment,wildlife,vida salvaxe
+world.environment,natural resources,recursos naturais
+world.environment,planet earth,planeta Terra
+world.environment,temperature rise,aumento da temperatura
+world.environment,garbage,lixo
+world.buildings_places,house,casa
+world.buildings_places,apartment,piso
+world.buildings_places,building,edificio
+world.buildings_places,school,escola
+world.buildings_places,hospital,hospital
+world.buildings_places,mosque,mesquita
+world.buildings_places,library,biblioteca
+world.buildings_places,bank,banco
+world.buildings_places,post office,correos
+world.buildings_places,police station,comisaría
+world.buildings_places,fire station,parque de bombeiros
+world.buildings_places,market place,praza do mercado
+world.buildings_places,park,parque
+world.buildings_places,museum,museo
+world.buildings_places,stadium,estadio
+world.buildings_places,factory,fábrica
+world.buildings_places,bakery,panadaría
+world.buildings_places,pharmacy,farmacia
+world.buildings_places,university,universidade
+world.buildings_places,bridge,ponte
+world.buildings_places,tower,torre
+world.buildings_places,castle,castelo
+world.buildings_places,village,aldea
+world.buildings_places,city,cidade
+world.buildings_places,street,rúa
+world.vehicles,car,coche
+world.vehicles,bus,autobús
+world.vehicles,train,tren
+world.vehicles,airplane,avión
+world.vehicles,bicycle,bicicleta
+world.vehicles,motorcycle,moto
+world.vehicles,truck,camión
+world.vehicles,taxi,taxi
+world.vehicles,tram,tranvía
+world.vehicles,metro,metro
+world.vehicles,helicopter,helicóptero
+world.vehicles,ambulance car,ambulancia
+world.vehicles,tractor,tractor
+world.vehicles,scooter,patinete
+world.vehicles,rickshaw,rickshaw
+world.vehicles,wheel,roda
+world.vehicles,engine,motor
+world.vehicles,fuel,combustible
+world.vehicles,tire,pneumático
+world.vehicles,steering wheel,volante
+world.vehicles,seat belt,cinto de seguridade
+world.vehicles,brake,freo
+world.vehicles,horn,bucina
+world.vehicles,license plate,matrícula
+world.airport,airport,aeroporto
+world.airport,flight,voo
+world.airport,ticket,billete
+world.airport,boarding pass,tarxeta de embarque
+world.airport,luggage,equipaxe
+world.airport,suitcase,maleta
+world.airport,passport control,control de pasaportes
+world.airport,customs,aduana
+world.airport,gate,porta de embarque
+world.airport,runway,pista
+world.airport,pilot,piloto
+world.airport,passenger,pasaxeiro
+world.airport,departure,saída
+world.airport,arrival,chegada
+world.airport,delay,atraso
+world.airport,check-in,facturación
+world.airport,window seat,asento de xanela
+world.airport,security check,control de seguridade
+world.airport,visa,visado
+world.airport,baggage claim,recollida de equipaxe
+world.airport,take off,despegar
+world.airport,land,aterrar
+world.airport,round trip,viaxe de ida e volta
+world.airport,terminal,terminal
+world.hotel_tourism,hotel,hotel
+world.hotel_tourism,room,habitación
+world.hotel_tourism,reception,recepción
+world.hotel_tourism,reservation,reserva
+world.hotel_tourism,key card,tarxeta chave
+world.hotel_tourism,breakfast included,almorzo incluído
+world.hotel_tourism,tourist,turista
+world.hotel_tourism,guide,guía
+world.hotel_tourism,tour,excursión
+world.hotel_tourism,souvenir,recordo
+world.hotel_tourism,postcard,postal
+world.hotel_tourism,sightseeing,visita turística
+world.hotel_tourism,camera,cámara
+world.hotel_tourism,map,mapa
+world.hotel_tourism,vacation,vacacións
+world.hotel_tourism,check out,deixar a habitación
+world.hotel_tourism,room for one,habitación individual
+world.hotel_tourism,double room,habitación dobre
+world.hotel_tourism,towel service,servizo de toallas
+world.hotel_tourism,elevator,ascensor
+world.hotel_tourism,view,vista
+world.hotel_tourism,ancient site,sitio arqueolóxico
+world.hotel_tourism,travel bag,bolsa de viaxe
+world.sports_fitness,exercise,exercicio
+world.sports_fitness,run,correr
+world.sports_fitness,walk,camiñar
+world.sports_fitness,stretch,estirar
+world.sports_fitness,push-up,flexión
+world.sports_fitness,sit-up,abdominal
+world.sports_fitness,yoga,ioga
+world.sports_fitness,gym,ximnasio
+world.sports_fitness,coach,adestrador
+world.sports_fitness,team sport,deporte de equipo
+world.sports_fitness,match,partido
+world.sports_fitness,goal,gol
+world.sports_fitness,referee,árbitro
+world.sports_fitness,winner,gañador
+world.sports_fitness,loser,perdedor
+world.sports_fitness,medal,medalla
+world.sports_fitness,tennis,tenis
+world.sports_fitness,basketball,baloncesto
+world.sports_fitness,volleyball,voleibol
+world.sports_fitness,wrestling,loita
+world.sports_fitness,archery,tiro con arco
+world.sports_fitness,jogging,footing
+world.sports_fitness,sweat,suor
+world.sports_fitness,warm up,quentar
+world.sports_fitness,fit,en forma
+world.professions,doctor,médico
+world.professions,teacher,profesor
+world.professions,engineer,enxeñeiro
+world.professions,farmer,agricultor
+world.professions,driver,condutor
+world.professions,pilot,piloto
+world.professions,nurse,enfermeiro
+world.professions,lawyer,avogado
+world.professions,judge,xuíz
+world.professions,police officer,axente de policía
+world.professions,firefighter,bombeiro
+world.professions,baker,panadeiro
+world.professions,tailor,xastre
+world.professions,carpenter,carpinteiro
+world.professions,plumber,fontaneiro
+world.professions,electrician,electricista
+world.professions,mechanic,mecánico
+world.professions,cook,cociñeiro
+world.professions,shopkeeper,comerciante
+world.professions,accountant,contable
+world.professions,programmer,programador
+world.professions,writer,escritor
+world.professions,artist,artista
+world.professions,scientist,científico
+world.professions,pharmacist,farmacéutico
+world.workplace_tools,computer desk,mesa de ordenador
+world.workplace_tools,stapler,grampadora
+world.workplace_tools,scissors,tesoiras
+world.workplace_tools,ruler,regra
+world.workplace_tools,pencil,lapis
+world.workplace_tools,eraser,goma de borrar
+world.workplace_tools,marker,rotulador
+world.workplace_tools,notepad,bloc de notas
+world.workplace_tools,calculator,calculadora
+world.workplace_tools,whiteboard,encerado branco
+world.workplace_tools,projector,proxector
+world.workplace_tools,photocopier,fotocopiadora
+world.workplace_tools,paper clip,clip
+world.workplace_tools,helmet,casco
+world.workplace_tools,gloves,luvas
+world.workplace_tools,safety glasses,lentes de protección
+world.workplace_tools,uniform,uniforme
+world.workplace_tools,badge,insignia
+world.workplace_tools,forklift,carretilla elevadora
+world.workplace_tools,crane,guindastre
+world.workplace_tools,bulldozer,buldócer
+world.workplace_tools,wheelbarrow,carriola
+world.workplace_tools,workbench,banco de traballo
+world.safety,danger,perigo
+world.safety,safe,seguro
+world.safety,careful,coidadoso
+world.safety,fire,lume
+world.safety,fire extinguisher,extintor
+world.safety,emergency exit,saída de emerxencia
+world.safety,help,axuda
+world.safety,police,policía
+world.safety,warning,advertencia
+world.safety,alarm,alarma
+world.safety,first aid kit,botiquín
+world.safety,seat belt safety,cinto de seguranza
+world.safety,helmet safety,casco protector
+world.safety,crosswalk,paso de peóns
+world.safety,traffic light,semáforo
+world.safety,red light,luz vermella
+world.safety,green light,luz verde
+world.safety,speed limit,límite de velocidade
+world.safety,accident,accidente
+world.safety,lost,perdido
+world.safety,slippery,esvarante
+world.safety,do not touch,non tocar
+world.safety,no entry,prohibido o paso
+world.safety,careful driving,condución prudente
+world.directions,left,esquerda
+world.directions,right,dereita
+world.directions,straight,recto
+world.directions,up,arriba
+world.directions,down,abaixo
+world.directions,here,aquí
+world.directions,there,alí
+world.directions,far,lonxe
+world.directions,near,preto
+world.directions,corner,esquina
+world.directions,intersection,cruce
+world.directions,turn left,xirar á esquerda
+world.directions,turn right,xirar á dereita
+world.directions,go straight,ir recto
+world.directions,opposite,fronte a
+world.directions,beside,ao lado
+world.directions,middle,medio
+world.directions,where is,onde está
+world.directions,distance,distancia
+world.directions,address,enderezo
+world.directions,road sign,sinal de tráfico
+world.directions,map reading,lectura de mapas
+world.directions,lost way,perder o camiño
+world.directions,route,ruta
+world.shapes_sizes,round,redondo
+world.shapes_sizes,square shape,cadrado
+world.shapes_sizes,triangle shape,triángulo
+world.shapes_sizes,oval,óvalo
+world.shapes_sizes,star shape,estrela
+world.shapes_sizes,straight line,liña recta
+world.shapes_sizes,curve,curva
+world.shapes_sizes,big,grande
+world.shapes_sizes,small,pequeno
+world.shapes_sizes,huge,enorme
+world.shapes_sizes,tiny,miúdo
+world.shapes_sizes,wide,ancho
+world.shapes_sizes,narrow,estreito
+world.shapes_sizes,long,longo
+world.shapes_sizes,thick,groso
+world.shapes_sizes,thin layer,capa fina
+world.shapes_sizes,flat,plano
+world.shapes_sizes,deep hole,burato profundo
+world.shapes_sizes,pattern,patrón
+world.shapes_sizes,striped,raiado
+world.shapes_sizes,dotted,de lunares
+world.shapes_sizes,size,tamaño
+world.shapes_sizes,shape,forma
+world.shapes_sizes,corner point,vértice
+world.materials,wood,madeira
+world.materials,metal,metal
+world.materials,iron metal,ferro
+world.materials,steel,aceiro
+world.materials,gold,ouro
+world.materials,silver,prata
+world.materials,copper,cobre
+world.materials,aluminum,aluminio
+world.materials,glass material,vidro
+world.materials,plastic material,plástico
+world.materials,rubber,goma
+world.materials,leather,coiro
+world.materials,cotton fabric,algodón
+world.materials,wool,la
+world.materials,silk,seda
+world.materials,paper material,papel
+world.materials,cardboard,cartón
+world.materials,stone,pedra
+world.materials,brick,ladrillo
+world.materials,cement,cemento
+world.materials,clay,arxila
+world.materials,concrete,formigón
+world.materials,marble,mármore
+world.materials,ceramic,cerámica
+world.wild_animals,lion,león
+world.wild_animals,tiger,tigre
+world.wild_animals,elephant,elefante
+world.wild_animals,bear,oso
+world.wild_animals,wolf,lobo
+world.wild_animals,fox,raposo
+world.wild_animals,deer,cervo
+world.wild_animals,monkey,mono
+world.wild_animals,giraffe,xirafa
+world.wild_animals,zebra,cebra
+world.wild_animals,camel,camelo
+world.wild_animals,leopard,leopardo
+world.wild_animals,rhinoceros,rinoceronte
+world.wild_animals,hippopotamus,hipopótamo
+world.wild_animals,crocodile,crocodilo
+world.wild_animals,snake,serpe
+world.wild_animals,turtle,tartaruga
+world.wild_animals,rabbit,coello
+world.wild_animals,squirrel,esquío
+world.wild_animals,jackal,chacal
+world.wild_animals,kangaroo,canguro
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,gacela
+world.farm_pets,cat,gato
+world.farm_pets,dog,can
+world.farm_pets,horse,cabalo
+world.farm_pets,donkey,asno
+world.farm_pets,cow farm,vaca
+world.farm_pets,buffalo,búfalo
+world.farm_pets,goat farm,cabra
+world.farm_pets,sheep farm,ovella
+world.farm_pets,rooster,galo
+world.farm_pets,duck,pato
+world.farm_pets,goose,ganso
+world.farm_pets,pigeon,pomba
+world.farm_pets,parrot,papagaio
+world.farm_pets,fish pet,peixe de acuario
+world.farm_pets,hamster,hámster
+world.farm_pets,kitten,gatiño
+world.farm_pets,puppy,cachorro
+world.farm_pets,calf,tenreiro
+world.farm_pets,lamb animal,cordeiro
+world.farm_pets,pet food,comida para mascotas
+world.farm_pets,pet,mascota
+world.farm_pets,cage,gaiola
+world.farm_pets,leash,correa
+world.birds_insects,bird,ave
+world.birds_insects,eagle,aguia
+world.birds_insects,owl,curuxa
+world.birds_insects,sparrow,pardal
+world.birds_insects,crow,corvo
+world.birds_insects,falcon,falcón
+world.birds_insects,peacock,pavo real
+world.birds_insects,swan,cisne
+world.birds_insects,ostrich,avestruz
+world.birds_insects,penguin,pingüín
+world.birds_insects,bee,abella
+world.birds_insects,butterfly,bolboreta
+world.birds_insects,ant,formiga
+world.birds_insects,fly,mosca
+world.birds_insects,mosquito,mosquito
+world.birds_insects,spider,araña
+world.birds_insects,beetle,escaravello
+world.birds_insects,grasshopper,saltón
+world.birds_insects,dragonfly,libélula
+world.birds_insects,ladybug,vaquiña de San Antón
+world.birds_insects,wing,á
+world.birds_insects,nest,niño
+world.birds_insects,feather,pluma
+world.birds_insects,beehive,colmea
+world.sea_life,fish,peixe
+world.sea_life,whale,balea
+world.sea_life,dolphin,golfiño
+world.sea_life,shark,quenlla
+world.sea_life,octopus,polbo
+world.sea_life,jellyfish,medusa
+world.sea_life,starfish,estrela de mar
+world.sea_life,seahorse,cabaliño de mar
+world.sea_life,crab animal,cangrexo
+world.sea_life,lobster,lagosta
+world.sea_life,seal,foca
+world.sea_life,turtle sea,tartaruga mariña
+world.sea_life,clam,ameixa
+world.sea_life,seaweed,alga
+world.sea_life,fin,aleta
+world.sea_life,scales,escamas
+world.sea_life,gills,branquias
+world.sea_life,school of fish,banco de peixes
+life.body_health,skin,pel
+life.body_health,lip,beizo
+life.body_health,forehead,fronte
+life.body_health,eyebrow,cella
+life.body_health,eyelash,pestana
+life.body_health,palm,palma
+life.body_health,fist,puño
+life.body_health,thumb,polgar
+life.body_health,nail,uña
+life.body_health,wrist,pulso
+life.body_health,ankle,nocello
+life.body_health,toe,dedo do pé
+life.body_health,waist,cintura
+life.body_health,throat,gorxa
+life.body_health,lung,pulmón
+life.body_health,kidney,ril
+life.body_health,spine,columna vertebral
+life.body_health,vein,vea
+life.body_health,tear,bágoa
+life.body_health,voice,voz
+life.relationships,man,home
+life.relationships,woman,muller
+life.relationships,boy,rapaz
+life.relationships,girl,rapaza
+life.relationships,baby,bebé
+life.relationships,child,neno
+life.relationships,adult,adulto
+life.relationships,elder,ancián
+life.relationships,people,xente
+life.relationships,person,persoa
+life.relationships,family,familia
+life.relationships,parents,pais
+life.relationships,brother-in-law,cuñado
+life.relationships,orphan,orfo
+life.relationships,widow,viúva
+life.relationships,leader,líder
+life.relationships,member,membro
+life.relationships,group,grupo
+life.relationships,crowd,multitude
+life.relationships,pair of friends,parella de amigos
+study.verbs_daily,give,dar
+study.verbs_daily,take,coller
+study.verbs_daily,make,facer
+study.verbs_daily,say,dicir
+study.verbs_daily,tell,relatar
+study.verbs_daily,sit,sentar
+study.verbs_daily,stand,estar de pé
+study.verbs_daily,live,vivir
+study.verbs_daily,find,atopar
+study.verbs_daily,lose,perder
+study.verbs_daily,keep,manter
+study.verbs_daily,bring,traer
+study.verbs_daily,show,amosar
+study.verbs_daily,call,chamar
+study.verbs_daily,try,tentar
+study.verbs_daily,use,usar
+study.verbs_daily,change,cambiar
+study.verbs_daily,build,construír
+study.verbs_daily,break,romper
+study.verbs_daily,fix,arranxar
+study.verbs_daily,cut,cortar
+study.verbs_daily,wash,lavar
+study.verbs_daily,cook meal,cociñar
+study.verbs_daily,eat,comer
+study.verbs_daily,drink,beber
+study.verbs_daily,sleep,durmir
+study.verbs_daily,wake up,espertar
+study.verbs_daily,wear,vestir
+study.verbs_daily,open,abrir
+study.verbs_daily,close,pechar
+study.verbs_daily,buy,comprar
+study.verbs_daily,pay for,pagar
+study.verbs_daily,meet,atoparse
+study.verbs_daily,visit,visitar
+study.verbs_daily,invite,convidar
+study.verbs_daily,thank,agradecer
+study.verbs_daily,love,amar
+study.verbs_daily,smile,sorrir
+study.verbs_daily,cry,chorar
+study.verbs_daily,shout,berrar
+study.verbs_daily,whisper,murmurar
+study.verbs_daily,teach,ensinar
+study.verbs_daily,count,contar
+study.verbs_daily,draw,debuxar
+study.verbs_daily,sweep,varrer
+study.verbs_daily,pray,rezar
+study.verbs_daily,rest,descansar
+study.verbs_daily,born,nacer
+study.verbs_daily,grow up,crecer
+study.verbs_daily,die,morrer
+life.produce,grape,uva
+life.produce,apple,mazá
+life.produce,banana,banana
+life.produce,mango,mango
+life.produce,watermelon,sandía
+life.produce,melon,melón
+life.produce,pear,pera
+life.produce,peach,pexego
+life.produce,plum,ameixa
+life.produce,fig,figo
+life.produce,pomegranate,granada
+life.produce,strawberry,amorodo
+life.produce,guava,guaiaba
+life.produce,papaya,papaia
+life.produce,tomato,tomate
+life.produce,potato,pataca
+life.produce,eggplant,berenxena
+life.produce,cauliflower,coliflor
+life.produce,cabbage,repolo
+life.produce,peas,chícharos
+life.produce,beans,fabas
+life.produce,okra,quimbombó
+life.produce,radish,rabaniza
+life.produce,beetroot,remolacha
+life.produce,pumpkin,cabaza
+life.produce,lettuce,leituga
+life.produce,coriander,coentro
+life.produce,parsley,perexil
+life.produce,mint,menta
+life.produce,green chili,chile verde
+life.spices_grains,oil,aceite
+life.spices_grains,salt,sal
+life.spices_grains,black pepper,pementa negra
+life.spices_grains,cumin,comiño
+life.spices_grains,turmeric,cúrcuma
+life.spices_grains,cinnamon,canela
+life.spices_grains,cardamom,cardamomo
+life.spices_grains,clove,cravo
+life.spices_grains,vinegar,vinagre
+life.spices_grains,lentils,lentellas
+life.spices_grains,chickpeas,grau de bico
+life.spices_grains,oats,avea
+life.spices_grains,semolina,sémola
+life.spices_grains,yeast,lévedo
+life.spices_grains,baking powder,fermento en po
+life.spices_grains,sesame,sésamo
+life.spices_grains,saffron spice,azafrán
+life.spices_grains,ginger root,xenxibre
+life.spices_grains,garlic clove,dente de allo
+life.spices_grains,cooking oil,aceite de cociña
+life.clothing,shirt,camisa
+life.clothing,trousers,pantalóns
+life.clothing,dress,vestido
+life.clothing,skirt,saia
+life.clothing,coat,abrigo
+life.clothing,sweater,xersei
+life.clothing,belt,cinto
+life.clothing,socks,calcetíns
+life.clothing,shoes,zapatos
+life.clothing,sandals,sandalias
+life.clothing,boots,botas
+life.clothing,pocket,peto
+life.clothing,button,botón
+life.clothing,zipper,cremalleira
+life.clothing,sleeve,manga
+life.clothing,collar,colo
+life.clothing,pajamas,pixama
+life.clothing,traditional dress,traxe tradicional
+life.clothing,headscarf,pano de cabeza
+life.clothing,turban,turbante
+life.clothing,cap,gorra
+life.clothing,raincoat,chuvasqueiro
+life.clothing,gloves clothing,luvas
+life.clothing,umbrella,paraugas
+life.clothing,uniform clothing,uniforme
+home.furniture,sofa bed,sofá cama
+home.furniture,bunk bed,litera
+home.furniture,dressing table,tocador
+home.furniture,wall shelf,andel
+home.furniture,office chair,cadeira de oficina
+home.furniture,folding chair,cadeira pregable
+home.furniture,chest,arca
+home.furniture,screen divider,biombo
+home.house_rooms,dining room,comedor
+home.house_rooms,children's room,cuarto dos nenos
+home.house_rooms,prayer room,sala de oración
+home.house_rooms,terrace,terraza
+home.house_rooms,porch,soportal
+home.house_rooms,courtyard,patio
+home.house_rooms,pantry,despensa
+home.house_rooms,stairs,escaleiras
+home.house_rooms,chimney,cheminea
+home.house_rooms,fence,cerca
+home.tools_repair,paint,pintura
+home.tools_repair,paint roller,rolo de pintar
+home.tools_repair,wire,cable
+home.tools_repair,pipe,tubo
+home.tools_repair,tap,billa
+home.tools_repair,leak,fuga
+home.tools_repair,crack,greta
+home.tools_repair,hole,burato
+home.tools_repair,tool,ferramenta
+home.tools_repair,measure,medir
+home.tools_repair,tighten,apertar
+home.tools_repair,loosen,afrouxar
+home.tools_repair,paint wall,pintar a parede
+home.electronics,earphones,auriculares
+home.electronics,microphone,micrófono
+home.electronics,webcam,cámara web
+home.electronics,hard drive,disco duro
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,pantalla táctil
+home.electronics,fan,ventilador
+home.electronics,air conditioner,aire acondicionado
+home.electronics,heater,calefactor
+home.electronics,refrigerator,frigorífico
+home.electronics,microwave,microondas
+home.electronics,vacuum cleaner,aspiradora
+home.electronics,water heater,quentador de auga
+home.electronics,electric kettle,chaleira eléctrica
+home.electronics,remote battery,pilas do mando
+home.electronics,power cut,corte de luz
+home.electronics,turn on,acender
+home.electronics,turn off,apagar
+home.electronics,charge,cargar
+home.electronics,plug in,enchufar
+life.drinks,cup of tea,cunca de té
+life.drinks,cup of water,vaso de auga
+life.drinks,glass,vaso
+life.drinks,bottle,botella
+life.drinks,jug,xerra
+life.drinks,straw,palla
+life.drinks,sugar in tea,azucre no té
+life.drinks,black tea,té negro
+life.drinks,spiced tea,té con especias
+life.drinks,sweet drink,bebida doce
+life.drinks,sip,sorbo
+life.drinks,quench thirst,matar a sede
+life.drinks,pour water,botar auga
+life.drinks,boiled water,auga fervida
+life.dairy_bakery,paneer,queixo fresco
+life.dairy_bakery,naan,pan naan
+life.dairy_bakery,roti,roti
+life.dairy_bakery,paratha,paratha
+life.dairy_bakery,sandwich,sándwich
+life.dairy_bakery,pizza,pizza
+life.dairy_bakery,cereal,cereais
+life.dairy_bakery,omelette,tortilla
+life.dairy_bakery,boiled egg,ovo cocido
+life.dairy_bakery,fried egg,ovo frito
+life.dairy_bakery,whipped cream,nata montada
+life.dairy_bakery,loaf,barra de pan
+life.dairy_bakery,crumb,miga
+life.dairy_bakery,crust,codia
+life.meat_fish,rice and chicken,arroz con polo
+life.meat_fish,fish curry,curry de peixe
+life.meat_fish,chicken breast,peituga de polo
+life.meat_fish,goat meat,carne de cabra
+life.meat_fish,sausage,salchicha
+life.meat_fish,fresh meat,carne fresca
+life.meat_fish,fishing net,rede de pesca
+life.meat_fish,fishbone,espiña
+life.meat_fish,egg,ovo
+life.restaurant,waitress,camareira
+life.restaurant,buffet,bufé
+life.restaurant,fast food,comida rápida
+life.restaurant,café,cafetería
+life.restaurant,canteen,cantina
+life.restaurant,sweet dish,sobremesa doce
+life.restaurant,spicy food,comida picante
+life.restaurant,not spicy,non picante
+life.restaurant,water please,"auga, por favor"
+life.restaurant,the bill please,"a conta, por favor"
+life.restaurant,enjoy your meal,bo proveito
+life.restaurant,I am vegetarian,son vexetariano
+life.restaurant,salt shaker,saleiro
+life.restaurant,tray,bandexa
+life.personal_care,shaving,afeitado
+life.personal_care,brushing teeth,lavar os dentes
+life.personal_care,washing hair,lavar o pelo
+life.personal_care,trimming nails,cortar as uñas
+life.personal_care,combing hair,peitear o pelo
+life.personal_care,ablution,ablución
+life.personal_care,bathroom mirror,espello do baño
+life.personal_care,bath towel,toalla de baño
+life.personal_care,hair dryer,secador de pelo
+life.personal_care,cream,crema
+life.personal_care,henna,henna
+life.personal_care,kohl,kohl
+life.personal_care,oil massage,masaxe con aceite
+life.medical,sick,enfermo
+life.medical,sore throat,dor de gorxa
+life.medical,runny nose,moqueira
+life.medical,sneeze,esturnudar
+life.medical,dizzy,mareado
+life.medical,vomit,vomitar
+life.medical,diarrhea,diarrea
+life.medical,rash,erupción
+life.medical,swelling,inchazo
+life.medical,X-ray,radiografía
+life.medical,vaccination,vacinación
+life.medical,eye drops,colirio
+life.medical,cough syrup,xarope para a tose
+life.medical,painkiller,analxésico
+life.medical,ointment,pomada
+life.medical,wheelchair,cadeira de rodas
+life.medical,crutches,muletas
+life.medical,health,saúde
+life.medical,rest,repouso
+life.shopping,bargain,regatear
+life.shopping,sale,rebaixas
+life.shopping,brand,marca
+life.shopping,label,etiqueta
+life.shopping,fresh,fresco
+life.shopping,packet,paquete
+life.shopping,weigh,pesar
+life.shopping,scale shop,balanza
+life.shopping,try on,probar
+life.shopping,fitting room,probador
+life.shopping,return,devolver
+life.shopping,refund,reembolso
+life.shopping,online shopping,compras en liña
+life.shopping,delivery,entrega
+life.shopping,order online,pedir en liña
+life.shopping,shopping mall,centro comercial
+life.shopping,grocery store,ultramarinos
+life.hobbies,reading books,ler libros
+life.hobbies,painting pictures,pintar cadros
+life.hobbies,taking photos,sacar fotos
+life.hobbies,growing plants,cultivar plantas
+life.hobbies,bird watching,observación de aves
+life.hobbies,walking in the park,pasear polo parque
+life.hobbies,board game,xogo de mesa
+life.hobbies,carrom,carrom
+life.hobbies,ludo,ludo
+life.hobbies,jigsaw,crebacabezas
+life.hobbies,embroidery,bordado
+life.hobbies,pottery,olaría
+life.hobbies,woodwork,carpintaría
+life.hobbies,storytelling,contacontos
+life.hobbies,learning languages,aprender idiomas
+life.hobbies,memorizing,memorizar
+life.hobbies,exploring,explorar
