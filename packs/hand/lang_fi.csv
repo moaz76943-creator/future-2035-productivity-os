@@ -1,0 +1,1812 @@
+branch,en,fi
+home.furniture,chair,tuoli
+home.furniture,table,pöytä
+home.furniture,sofa,sohva
+home.furniture,bed,sänky
+home.furniture,wardrobe,vaatekaappi
+home.furniture,bookshelf,kirjahylly
+home.furniture,desk,työpöytä
+home.furniture,drawer,laatikko
+home.furniture,stool,jakkara
+home.furniture,armchair,nojatuoli
+home.furniture,cabinet,kaappi
+home.furniture,shelf,hylly
+home.furniture,dining table,ruokapöytä
+home.furniture,coffee table,sohvapöytä
+home.furniture,mirror,peili
+home.furniture,carpet,matto
+home.furniture,curtain,verho
+home.furniture,cushion,sohvatyyny
+home.furniture,bench,penkki
+home.furniture,cupboard,astiakaappi
+home.furniture,crib,vauvan sänky
+home.furniture,hanger,vaateripustin
+home.furniture,shoe rack,kenkäteline
+home.furniture,nightstand,yöpöytä
+home.house_rooms,living room,olohuone
+home.house_rooms,bedroom,makuuhuone
+home.house_rooms,kitchen,keittiö
+home.house_rooms,bathroom,kylpyhuone
+home.house_rooms,toilet,vessa
+home.house_rooms,hall,eteinen
+home.house_rooms,balcony,parveke
+home.house_rooms,garage,autotalli
+home.house_rooms,attic,ullakko
+home.house_rooms,basement,kellari
+home.house_rooms,roof,katto
+home.house_rooms,corridor,käytävä
+home.house_rooms,staircase,portaikko
+home.house_rooms,yard,piha
+home.house_rooms,garden,puutarha
+home.house_rooms,guest room,vierashuone
+home.house_rooms,study room,työhuone
+home.house_rooms,storeroom,varasto
+home.house_rooms,laundry room,pesuhuone
+home.house_rooms,entrance,sisäänkäynti
+home.house_rooms,ceiling,sisäkatto
+home.house_rooms,floor,lattia
+home.house_rooms,wall,seinä
+home.house_rooms,window sill,ikkunalauta
+home.tools_repair,hammer,vasara
+home.tools_repair,screwdriver,ruuvimeisseli
+home.tools_repair,wrench,jakoavain
+home.tools_repair,pliers,pihdit
+home.tools_repair,saw,saha
+home.tools_repair,drill,pora
+home.tools_repair,nail,naula
+home.tools_repair,screw,ruuvi
+home.tools_repair,bolt,
+home.tools_repair,nut,mutteri
+home.tools_repair,ladder,tikkaat
+home.tools_repair,toolbox,työkalulaatikko
+home.tools_repair,tape measure,mittanauha
+home.tools_repair,glue,liima
+home.tools_repair,paintbrush,sivellin
+home.tools_repair,sandpaper,hiekkapaperi
+home.tools_repair,spirit level,vesivaaka
+home.tools_repair,flashlight,taskulamppu
+home.tools_repair,extension cord,jatkojohto
+home.tools_repair,spanner,kiintoavain
+home.tools_repair,chisel,taltta
+home.tools_repair,shovel,lapio
+home.tools_repair,rope,köysi
+home.tools_repair,repair,korjaus
+home.electronics,television,televisio
+home.electronics,remote control,kaukosäädin
+home.electronics,computer,tietokone
+home.electronics,laptop,kannettava tietokone
+home.electronics,tablet,tabletti
+home.electronics,mobile phone,matkapuhelin
+home.electronics,charger,laturi
+home.electronics,battery,akku
+home.electronics,headset,kuulokemikrofoni
+home.electronics,keyboard,näppäimistö
+home.electronics,computer mouse,hiiri
+home.electronics,monitor,näyttö
+home.electronics,printer,tulostin
+home.electronics,camera,kamera
+home.electronics,router,reititin
+home.electronics,cable,kaapeli
+home.electronics,plug,pistoke
+home.electronics,socket,pistorasia
+home.electronics,switch,katkaisija
+home.electronics,power bank,varavirtalähde
+home.electronics,speaker,kaiutin
+home.electronics,display,ruutu
+home.electronics,flash drive,muistitikku
+home.electronics,smart watch,älykello
+home.bedding_laundry,pillow,tyyny
+home.bedding_laundry,blanket,peitto
+home.bedding_laundry,bed sheet,lakana
+home.bedding_laundry,mattress,patja
+home.bedding_laundry,quilt,täkki
+home.bedding_laundry,pillowcase,tyynyliina
+home.bedding_laundry,duvet,untuvapeitto
+home.bedding_laundry,detergent,pesuaine
+home.bedding_laundry,washing machine,pyykkikone
+home.bedding_laundry,clothesline,pyykkinaru
+home.bedding_laundry,clothes peg,pyykkipoika
+home.bedding_laundry,iron,silitysrauta
+home.bedding_laundry,ironing board,silityslauta
+home.bedding_laundry,laundry basket,pyykkikori
+home.bedding_laundry,fabric softener,huuhteluaine
+home.bedding_laundry,stain,tahra
+home.bedding_laundry,dryer,kuivausrumpu
+home.bedding_laundry,folded clothes,viikatut vaatteet
+home.bedding_laundry,bed cover,päiväpeite
+home.bedding_laundry,prayer mat,rukousmatto
+home.cooking_tools,pot,kattila
+home.cooking_tools,pan,pannu
+home.cooking_tools,frying pan,paistinpannu
+home.cooking_tools,kettle,vedenkeitin
+home.cooking_tools,ladle,kauha
+home.cooking_tools,spatula,lasta
+home.cooking_tools,whisk,vispilä
+home.cooking_tools,grater,raastin
+home.cooking_tools,colander,siivilä
+home.cooking_tools,cutting board,leikkuulauta
+home.cooking_tools,rolling pin,kaulin
+home.cooking_tools,measuring cup,mittakuppi
+home.cooking_tools,pressure cooker,painekattila
+home.cooking_tools,teapot,teekannu
+home.cooking_tools,tongs,pihdit
+home.cooking_tools,peeler,kuorimaveitsi
+home.cooking_tools,baking tray,uunipelti
+home.cooking_tools,lid,kansi
+home.cooking_tools,mortar and pestle,huhmare
+home.cooking_tools,oven mitt,patakintas
+home.cooking_tools,blender,tehosekoitin
+home.cooking_tools,strainer,seula
+home.cooking_tools,apron,esiliina
+home.doors_windows,door,ovi
+home.doors_windows,window,ikkuna
+home.doors_windows,handle,kahva
+home.doors_windows,lock,lukko
+home.doors_windows,key,avain
+home.doors_windows,doorbell,ovikello
+home.doors_windows,hinge,sarana
+home.doors_windows,gate,portti
+home.doors_windows,glass,lasi
+home.doors_windows,curtain rod,verhotanko
+home.doors_windows,shutter,ikkunaluukku
+home.doors_windows,doorway,oviaukko
+home.doors_windows,frame,kehys
+home.doors_windows,screen door,hyttysverkko-ovi
+home.doors_windows,blinds,sälekaihtimet
+home.doors_windows,peephole,ovisilmä
+home.doors_windows,latch,salpa
+home.doors_windows,knock,koputus
+home.decor_light,lamp,lamppu
+home.decor_light,light bulb,polttimo
+home.decor_light,chandelier,kattokruunu
+home.decor_light,candle,kynttilä
+home.decor_light,vase,maljakko
+home.decor_light,picture frame,valokuvakehys
+home.decor_light,painting,maalaus
+home.decor_light,wallpaper,tapetti
+home.decor_light,clock,kello
+home.decor_light,rug,pieni matto
+home.decor_light,flower pot,kukkaruukku
+home.decor_light,night light,yövalo
+home.decor_light,lantern,lyhty
+home.decor_light,shade,lampunvarjostin
+home.decor_light,ornament,koriste
+home.decor_light,sunlight,auringonvalo
+home.decor_light,shadow,varjo
+home.decor_light,bright,kirkas
+home.decor_light,dim,himmeä
+life.drinks,water,vesi
+life.drinks,juice,mehu
+life.drinks,tea,tee
+life.drinks,coffee,kahvi
+life.drinks,milk,maito
+life.drinks,lemonade,limonadi
+life.drinks,orange juice,appelsiinimehu
+life.drinks,apple juice,omenamehu
+life.drinks,mineral water,kivennäisvesi
+life.drinks,sparkling water,hiilihapotettu vesi
+life.drinks,soda,virvoitusjuoma
+life.drinks,smoothie,smoothie
+life.drinks,milkshake,pirtelö
+life.drinks,green tea,vihreä tee
+life.drinks,mint tea,piparminttutee
+life.drinks,hot chocolate,kuuma suklaa
+life.drinks,buttermilk,piimä
+life.drinks,yogurt drink,jogurttijuoma
+life.drinks,coconut water,kookosvesi
+life.drinks,pomegranate juice,granaattiomenamehu
+life.drinks,carrot juice,porkkanamehu
+life.drinks,ice,jää
+life.drinks,cold drink,kylmä juoma
+life.drinks,hot drink,kuuma juoma
+life.drinks,thirsty,janoinen
+life.dairy_bakery,bread,leipä
+life.dairy_bakery,butter,voi
+life.dairy_bakery,cheese,juusto
+life.dairy_bakery,yogurt,jogurtti
+life.dairy_bakery,cream,kerma
+life.dairy_bakery,cake,kakku
+life.dairy_bakery,biscuit,keksi
+life.dairy_bakery,toast,paahtoleipä
+life.dairy_bakery,bun,sämpylä
+life.dairy_bakery,croissant,croissant
+life.dairy_bakery,flour,jauhot
+life.dairy_bakery,dough,taikina
+life.dairy_bakery,bakery,leipomo
+life.dairy_bakery,pie,piirakka
+life.dairy_bakery,muffin,muffini
+life.dairy_bakery,baguette,patonki
+life.dairy_bakery,flatbread,lättyleipä
+life.dairy_bakery,fresh cheese,tuorejuusto
+life.dairy_bakery,ghee,ghee
+life.dairy_bakery,cream cheese,levitettävä tuorejuusto
+life.dairy_bakery,sliced bread,viipaloitu leipä
+life.dairy_bakery,whole wheat bread,täysjyväleipä
+life.dairy_bakery,egg,muna
+life.dairy_bakery,baked,uunissa paistettu
+life.meat_fish,chicken,kana
+life.meat_fish,beef,naudanliha
+life.meat_fish,lamb,lampaanliha
+life.meat_fish,mutton,vanhan lampaan liha
+life.meat_fish,fish,kala
+life.meat_fish,shrimp,katkarapu
+life.meat_fish,tuna,tonnikala
+life.meat_fish,salmon,lohi
+life.meat_fish,minced meat,jauheliha
+life.meat_fish,meatball,lihapulla
+life.meat_fish,kebab,kebab
+life.meat_fish,grilled chicken,grillattu kana
+life.meat_fish,roast,paisti
+life.meat_fish,steak,pihvi
+life.meat_fish,liver,maksa
+life.meat_fish,turkey,kalkkuna
+life.meat_fish,sardine,sardiini
+life.meat_fish,crab,rapu
+life.meat_fish,fish fillet,kalafilee
+life.meat_fish,bone broth,luuliemi
+life.meat_fish,halal meat,halal-liha
+life.meat_fish,fresh fish,tuore kala
+life.meat_fish,frozen meat,pakastettu liha
+life.meat_fish,butcher,teurastaja
+life.sweets_snacks,chocolate,suklaa
+life.sweets_snacks,candy,karkki
+life.sweets_snacks,ice cream,jäätelö
+life.sweets_snacks,cookie,pikkuleipä
+life.sweets_snacks,chips,perunalastut
+life.sweets_snacks,popcorn,popcorn
+life.sweets_snacks,nuts,pähkinät
+life.sweets_snacks,almond,manteli
+life.sweets_snacks,peanut,maapähkinä
+life.sweets_snacks,cashew,cashewpähkinä
+life.sweets_snacks,raisin,rusinat
+life.sweets_snacks,dates,taatelit
+life.sweets_snacks,honey,hunaja
+life.sweets_snacks,jam,hillo
+life.sweets_snacks,pudding,vanukas
+life.sweets_snacks,sweet,makeinen
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,donitsi
+life.sweets_snacks,dried fruit,kuivatut hedelmät
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,pannukakku
+life.sweets_snacks,snack,välipala
+life.sweets_snacks,sugar,sokeri
+life.sweets_snacks,sweetness,makeus
+life.sweets_snacks,dessert,jälkiruoka
+life.cooking_methods,boil,keittää
+life.cooking_methods,fry,paistaa pannulla
+life.cooking_methods,bake,paistaa uunissa
+life.cooking_methods,grill,grillata
+life.cooking_methods,steam,höyrystää
+life.cooking_methods,roast,
+life.cooking_methods,stir,sekoittaa
+life.cooking_methods,chop,pilkkoa
+life.cooking_methods,slice,viipaloida
+life.cooking_methods,peel,kuoria
+life.cooking_methods,mix,sekoittaa yhteen
+life.cooking_methods,knead,vaivata
+life.cooking_methods,pour,kaataa
+life.cooking_methods,season,maustaa
+life.cooking_methods,wash vegetables,pestä vihannekset
+life.cooking_methods,cook,valmistaa ruokaa
+life.cooking_methods,heat,lämmittää
+life.cooking_methods,cool down,jäähdyttää
+life.cooking_methods,taste,maistaa
+life.cooking_methods,serve,tarjoilla
+life.cooking_methods,stew,muhennos
+life.cooking_methods,sprinkle,ripotella
+life.cooking_methods,cut into cubes,pilkkoa kuutioiksi
+life.cooking_methods,cooked,keitetty
+life.restaurant,restaurant,ravintola
+life.restaurant,menu,ruokalista
+life.restaurant,waiter,tarjoilija
+life.restaurant,bill,lasku
+life.restaurant,table for two,pöytä kahdelle
+life.restaurant,order,tilaus
+life.restaurant,breakfast,aamiainen
+life.restaurant,lunch,lounas
+life.restaurant,dinner,illallinen
+life.restaurant,starter,alkuruoka
+life.restaurant,main course,pääruoka
+life.restaurant,tip,tippi
+life.restaurant,napkin,lautasliina
+life.restaurant,plate,lautanen
+life.restaurant,fork,haarukka
+life.restaurant,spoon,lusikka
+life.restaurant,knife,veitsi
+life.restaurant,cup,kuppi
+life.restaurant,bowl,kulho
+life.restaurant,reservation,pöytävaraus
+life.restaurant,delicious,herkullinen
+life.restaurant,hungry,nälkäinen
+life.restaurant,full,kylläinen
+life.restaurant,takeaway,noutoruoka
+life.restaurant,chef,kokki
+life.personal_care,soap,saippua
+life.personal_care,shampoo,shampoo
+life.personal_care,toothbrush,hammasharja
+life.personal_care,toothpaste,hammastahna
+life.personal_care,towel,pyyhe
+life.personal_care,comb,kampa
+life.personal_care,razor,partakone
+life.personal_care,perfume,hajuvesi
+life.personal_care,lotion,vartalovoide
+life.personal_care,sunscreen,aurinkovoide
+life.personal_care,nail clipper,kynsisakset
+life.personal_care,tissue,paperinenäliina
+life.personal_care,deodorant,deodorantti
+life.personal_care,hair oil,hiusöljy
+life.personal_care,cotton,vanu
+life.personal_care,mouthwash,suuvesi
+life.personal_care,miswak,
+life.personal_care,face wash,kasvojenpesuaine
+life.personal_care,hand wash,käsisaippua
+life.personal_care,bath,kylpy
+life.personal_care,haircut,hiustenleikkuu
+life.personal_care,beard,parta
+life.personal_care,clean hands,puhtaat kädet
+life.personal_care,hygiene,hygienia
+life.personal_care,mirror,peili
+life.medical,medicine,lääke
+life.medical,tablet,tabletti
+life.medical,syrup,siirappi
+life.medical,injection,pistos
+life.medical,bandage,side
+life.medical,thermometer,kuumemittari
+life.medical,fever,kuume
+life.medical,cough,yskä
+life.medical,cold,vilustuminen
+life.medical,headache,päänsärky
+life.medical,stomachache,vatsakipu
+life.medical,toothache,hammassärky
+life.medical,pain,kipu
+life.medical,wound,haava
+life.medical,first aid,ensiapu
+life.medical,ambulance,ambulanssi
+life.medical,pharmacy,apteekki
+life.medical,nurse,sairaanhoitaja
+life.medical,dentist,hammaslääkäri
+life.medical,patient,potilas
+life.medical,prescription,resepti
+life.medical,surgery,leikkaus
+life.medical,recovery,toipuminen
+life.medical,healthy,terve
+life.personality,kind,ystävällinen
+life.personality,honest,rehellinen
+life.personality,brave,rohkea
+life.personality,patient,kärsivällinen
+life.personality,polite,kohtelias
+life.personality,generous,antelias
+life.personality,funny,hauska
+life.personality,smart,älykäs
+life.personality,shy,ujo
+life.personality,lazy,laiska
+life.personality,hardworking,ahkera
+life.personality,calm,rauhallinen
+life.personality,curious,utelias
+life.personality,careful,varovainen
+life.personality,creative,luova
+life.personality,modest,vaatimaton
+life.personality,trustworthy,luotettava
+life.personality,friendly,sympaattinen
+life.personality,determined,päättäväinen
+life.personality,grateful,kiitollinen
+life.personality,stubborn,itsepäinen
+life.personality,responsible,vastuullinen
+life.personality,selfish,itsekäs
+life.personality,cheerful,iloinen
+life.relationships,friend,ystävä
+life.relationships,neighbor,naapuri
+life.relationships,colleague,työtoveri
+life.relationships,classmate,luokkatoveri
+life.relationships,teacher,opettaja
+life.relationships,guest,vieras
+life.relationships,host,isäntä
+life.relationships,relative,sukulainen
+life.relationships,cousin,serkku
+life.relationships,uncle,setä
+life.relationships,aunt,täti
+life.relationships,grandfather,isoisä
+life.relationships,grandmother,isoäiti
+life.relationships,nephew,veljenpoika
+life.relationships,niece,veljentytär
+life.relationships,twin,kaksonen
+life.relationships,husband,aviomies
+life.relationships,wife,vaimo
+life.relationships,in-laws,appivanhemmat
+life.relationships,stranger,muukalainen
+life.relationships,community,yhteisö
+life.relationships,trust,luottamus
+life.relationships,help,apu
+life.relationships,visit,vierailu
+life.relationships,promise,lupaus
+life.shopping,shop,kauppa
+life.shopping,market,tori
+life.shopping,supermarket,supermarket
+life.shopping,price,hinta
+life.shopping,discount,alennus
+life.shopping,cash,käteinen
+life.shopping,credit card,luottokortti
+life.shopping,receipt,kuitti
+life.shopping,basket,kori
+life.shopping,shopping cart,ostoskärry
+life.shopping,cashier,kassanhoitaja
+life.shopping,customer,asiakas
+life.shopping,seller,myyjä
+life.shopping,buy,ostaa
+life.shopping,sell,myydä
+life.shopping,pay,maksaa
+life.shopping,change,vaihtoraha
+life.shopping,expensive,kallis
+life.shopping,cheap,halpa
+life.shopping,size,koko
+life.shopping,fit,sopia
+life.shopping,bag,laukku
+life.shopping,shopping list,ostoslista
+life.shopping,open,auki
+life.shopping,closed,suljettu
+life.hobbies,reading,lukeminen
+life.hobbies,drawing,piirtäminen
+life.hobbies,painting,maalaaminen
+life.hobbies,photography,valokuvaus
+life.hobbies,gardening,puutarhanhoito
+life.hobbies,cooking,ruoanlaitto
+life.hobbies,fishing,kalastus
+life.hobbies,hiking,vaellus
+life.hobbies,cycling,pyöräily
+life.hobbies,swimming,uinti
+life.hobbies,chess,shakki
+life.hobbies,puzzle,palapeli
+life.hobbies,collecting,keräily
+life.hobbies,knitting,neulominen
+life.hobbies,sewing,ompelu
+life.hobbies,writing,kirjoittaminen
+life.hobbies,calligraphy,kalligrafia
+life.hobbies,travel,matkustaminen
+life.hobbies,camping,telttailu
+life.hobbies,football,jalkapallo
+life.hobbies,cricket,kriketti
+life.hobbies,badminton,sulkapallo
+life.hobbies,volunteering,vapaaehtoistyö
+life.hobbies,learning,oppiminen
+life.kids_play,toy,lelu
+life.kids_play,ball,pallo
+life.kids_play,doll,nukke
+life.kids_play,puzzle piece,palapelin pala
+life.kids_play,building blocks,rakennuspalikat
+life.kids_play,slide,liukumäki
+life.kids_play,swing,keinu
+life.kids_play,playground,leikkipuisto
+life.kids_play,kite,leija
+life.kids_play,balloon,ilmapallo
+life.kids_play,crayon,värikynät
+life.kids_play,coloring book,värityskirja
+life.kids_play,story,tarina
+life.kids_play,hide and seek,piilosta
+life.kids_play,jump rope,hyppynaru
+life.kids_play,marbles,marmorikuulat
+life.kids_play,toy car,leluauto
+life.kids_play,sandbox,hiekkalaatikko
+life.kids_play,bicycle,polkupyörä
+life.kids_play,play,leikkiä
+life.kids_play,laugh,nauraa
+life.kids_play,race,kilpajuoksu
+life.kids_play,game,peli
+life.kids_play,team,joukkue
+life.appearance,tall,pitkä
+life.appearance,short,lyhyt
+life.appearance,thin,laiha
+life.appearance,strong,vahva
+life.appearance,young,nuori
+life.appearance,old,vanha
+life.appearance,beautiful,kaunis
+life.appearance,handsome,komea
+life.appearance,neat,siisti
+life.appearance,black hair,mustat hiukset
+life.appearance,long hair,pitkät hiukset
+life.appearance,curly hair,kiharat hiukset
+life.appearance,brown eyes,ruskeat silmät
+life.appearance,smile,hymy
+life.appearance,glasses,silmälasit
+life.appearance,hat,hattu
+life.appearance,scarf,huivi
+life.appearance,clean clothes,puhtaat vaatteet
+life.appearance,pale,kalpea
+life.appearance,tanned,ruskettunut
+life.appearance,wrinkle,ryppy
+life.appearance,face,kasvot
+life.appearance,height,pituus
+life.appearance,weight,paino
+life.senses,sight,näkö
+life.senses,hearing,kuulo
+life.senses,smell,hajuaisti
+life.senses,taste,makuaisti
+life.senses,touch,tuntoaisti
+life.senses,see,nähdä
+life.senses,hear,kuulla
+life.senses,feel,tuntea
+life.senses,loud noise,kova melu
+life.senses,silence,hiljaisuus
+life.senses,sweet taste,makea maku
+life.senses,bitter,karvas
+life.senses,salty,suolainen
+life.senses,sour taste,hapan maku
+life.senses,soft,pehmeä
+life.senses,rough,karhea
+life.senses,smooth,sileä
+life.senses,hot,kuuma
+life.senses,cold,kylmä
+life.senses,fragrant,tuoksuva
+life.senses,bright light,kirkas valo
+life.senses,sound,ääni
+life.senses,color,väri
+life.senses,blurry,sumea
+study.subjects,mathematics,matematiikka
+study.subjects,science,luonnontieteet
+study.subjects,physics,fysiikka
+study.subjects,chemistry,kemia
+study.subjects,biology,biologia
+study.subjects,history,historia
+study.subjects,geography,maantieto
+study.subjects,language,kieli
+study.subjects,literature,kirjallisuus
+study.subjects,grammar,kielioppi
+study.subjects,art,taide
+study.subjects,physical education,liikunta
+study.subjects,computer science,tietotekniikka
+study.subjects,economics,taloustiede
+study.subjects,philosophy,filosofia
+study.subjects,psychology,psykologia
+study.subjects,medicine,lääketiede
+study.subjects,engineering,tekniikka
+study.subjects,law,oikeustiede
+study.subjects,astronomy,tähtitiede
+study.subjects,handwriting,käsiala
+study.subjects,reading,ääneen lukeminen
+study.subjects,spelling,oikeinkirjoitus
+study.subjects,subject,oppiaine
+study.math,number,luku
+study.math,addition,yhteenlasku
+study.math,subtraction,vähennyslasku
+study.math,multiplication,kertolasku
+study.math,division,jakolasku
+study.math,fraction,murtoluku
+study.math,decimal,desimaaliluku
+study.math,percentage,prosentti
+study.math,equation,yhtälö
+study.math,angle,kulma
+study.math,triangle,kolmio
+study.math,square,neliö
+study.math,circle,ympyrä
+study.math,rectangle,suorakulmio
+study.math,line,viiva
+study.math,area,pinta-ala
+study.math,perimeter,ympärysmitta
+study.math,volume,tilavuus
+study.math,average,keskiarvo
+study.math,zero,nolla
+study.math,even number,parillinen luku
+study.math,odd number,pariton luku
+study.math,total,summa
+study.math,calculate,laskea
+study.science_lab,experiment,koe
+study.science_lab,microscope,mikroskooppi
+study.science_lab,test tube,koeputki
+study.science_lab,beaker,dekantterilasi
+study.science_lab,magnet,magneetti
+study.science_lab,atom,atomi
+study.science_lab,molecule,molekyyli
+study.science_lab,energy,energia
+study.science_lab,force,voima
+study.science_lab,gravity,painovoima
+study.science_lab,electricity,sähkö
+study.science_lab,circuit,virtapiiri
+study.science_lab,temperature,lämpötila
+study.science_lab,measurement,mittaus
+study.science_lab,scale,asteikko
+study.science_lab,result,tulos
+study.science_lab,hypothesis,hypoteesi
+study.science_lab,observation,havainto
+study.science_lab,liquid,neste
+study.science_lab,solid,kiinteä aine
+study.science_lab,gas,kaasu
+study.science_lab,oxygen,happi
+study.science_lab,cell,solu
+study.science_lab,laboratory,laboratorio
+study.computing,program,ohjelma
+study.computing,software,ohjelmisto
+study.computing,hardware,laitteisto
+study.computing,file,tiedosto
+study.computing,folder,kansio
+study.computing,password,salasana
+study.computing,internet,internet
+study.computing,website,verkkosivusto
+study.computing,email,sähköposti
+study.computing,download,lataus
+study.computing,upload,lähetys verkkoon
+study.computing,search,haku
+study.computing,click,napsautus
+study.computing,data,tiedot
+study.computing,code,koodi
+study.computing,application,sovellus
+study.computing,network,verkko
+study.computing,virus,virus
+study.computing,backup,varmuuskopio
+study.computing,update,päivitys
+study.computing,account,tili
+study.computing,link,linkki
+study.computing,save,tallentaa
+study.computing,delete,poistaa
+study.phone_comm,phone call,puhelu
+study.phone_comm,message,viesti
+study.phone_comm,text message,tekstiviesti
+study.phone_comm,contact,yhteystieto
+study.phone_comm,phone number,puhelinnumero
+study.phone_comm,signal,signaali
+study.phone_comm,voicemail,vastaaja
+study.phone_comm,video call,videopuhelu
+study.phone_comm,ring,soida
+study.phone_comm,answer the phone,vastata puhelimeen
+study.phone_comm,hang up,lopettaa puhelu
+study.phone_comm,busy line,linja varattu
+study.phone_comm,wrong number,väärä numero
+study.phone_comm,speak slowly,puhu hitaasti
+study.phone_comm,repeat please,"toista, ole hyvä"
+study.phone_comm,call back,soittaa takaisin
+study.phone_comm,leave a message,jättää viesti
+study.phone_comm,send,lähettää
+study.phone_comm,receive,vastaanottaa
+study.phone_comm,attachment,liite
+study.phone_comm,reply,vastaus
+study.phone_comm,forward,välittää eteenpäin
+study.phone_comm,notification,ilmoitus
+study.phone_comm,online,verkossa
+study.adverbs,always,aina
+study.adverbs,never,ei koskaan
+study.adverbs,sometimes,joskus
+study.adverbs,often,usein
+study.adverbs,usually,yleensä
+study.adverbs,rarely,harvoin
+study.adverbs,now,nyt
+study.adverbs,soon,pian
+study.adverbs,already,jo
+study.adverbs,yet,vielä
+study.adverbs,again,taas
+study.adverbs,together,yhdessä
+study.adverbs,quickly,nopeasti
+study.adverbs,slowly,hitaasti
+study.adverbs,carefully,varovasti
+study.adverbs,well,hyvin
+study.adverbs,very,erittäin
+study.adverbs,too,liian
+study.adverbs,almost,melkein
+study.adverbs,only,vain
+study.adverbs,here,täällä
+study.adverbs,there,siellä
+study.adverbs,everywhere,kaikkialla
+study.adverbs,today,tänään
+study.adverbs,tomorrow,huomenna
+study.adverbs,yesterday,eilen
+study.prepositions,in,sisällä
+study.prepositions,on,päällä
+study.prepositions,under,alla
+study.prepositions,above,yläpuolella
+study.prepositions,between,välillä
+study.prepositions,behind,takana
+study.prepositions,in front of,edessä
+study.prepositions,next to,vieressä
+study.prepositions,near,lähellä
+study.prepositions,inside,sisäpuolella
+study.prepositions,outside,ulkopuolella
+study.prepositions,with,kanssa
+study.prepositions,without,ilman
+study.prepositions,from,
+study.prepositions,to,
+study.prepositions,for,varten
+study.prepositions,about,
+study.prepositions,before,ennen
+study.prepositions,after,jälkeen
+study.prepositions,during,aikana
+study.prepositions,until,asti
+study.prepositions,across,poikki
+study.prepositions,through,läpi
+study.prepositions,towards,kohti
+study.prepositions,around,ympäri
+study.verbs_motion,go,mennä
+study.verbs_motion,come,tulla
+study.verbs_motion,walk,kävellä
+study.verbs_motion,run,juosta
+study.verbs_motion,jump,hypätä
+study.verbs_motion,climb,kiivetä
+study.verbs_motion,enter,tulla sisään
+study.verbs_motion,leave,lähteä
+study.verbs_motion,arrive,saapua
+study.verbs_motion,return,palata
+study.verbs_motion,turn,kääntyä
+study.verbs_motion,stop,pysähtyä
+study.verbs_motion,follow,seurata
+study.verbs_motion,go across,ylittää
+study.verbs_motion,fall,pudota
+study.verbs_motion,rise,nousta
+study.verbs_motion,move,liikkua
+study.verbs_motion,travel,matkustaa
+study.verbs_motion,fly,lentää
+study.verbs_motion,swim,uida
+study.verbs_motion,ride,ratsastaa
+study.verbs_motion,drive,ajaa
+study.verbs_motion,carry,kantaa
+study.verbs_motion,push,työntää
+study.verbs_motion,pull,vetää
+study.verbs_mind,think,ajatella
+study.verbs_mind,know,tietää
+study.verbs_mind,understand,ymmärtää
+study.verbs_mind,remember,muistaa
+study.verbs_mind,forget,unohtaa
+study.verbs_mind,believe,uskoa
+study.verbs_mind,decide,päättää
+study.verbs_mind,imagine,kuvitella
+study.verbs_mind,learn,oppia
+study.verbs_mind,wonder,ihmetellä
+study.verbs_mind,guess,arvata
+study.verbs_mind,doubt,epäillä
+study.verbs_mind,hope,toivoa
+study.verbs_mind,want,haluta
+study.verbs_mind,need,tarvita
+study.verbs_mind,like,pitää
+study.verbs_mind,prefer,suosia
+study.verbs_mind,choose,valita
+study.verbs_mind,agree,olla samaa mieltä
+study.verbs_mind,disagree,olla eri mieltä
+study.verbs_mind,focus,keskittyä
+study.verbs_mind,notice,huomata
+study.verbs_mind,realize,oivaltaa
+study.verbs_mind,consider,harkita
+study.business,company,yritys
+study.business,manager,esimies
+study.business,employee,työntekijä
+study.business,salary,palkka
+study.business,contract,sopimus
+study.business,customer service,asiakaspalvelu
+study.business,profit,voitto
+study.business,price list,hinnasto
+study.business,invoice,myyntilasku
+study.business,meeting room,neuvotteluhuone
+study.business,project,hanke
+study.business,deadline,määräaika
+study.business,budget,budjetti
+study.business,client,asiakas
+study.business,partner,kumppani
+study.business,market,markkinat
+study.business,product,tuote
+study.business,service,palvelu
+study.business,report,raportti
+study.business,goal,tavoite
+study.business,team leader,tiimin vetäjä
+study.business,interview,työhaastattelu
+study.business,resume,ansioluettelo
+study.business,trade,kauppa
+study.documents,document,asiakirja
+study.documents,form,lomake
+study.documents,signature,allekirjoitus
+study.documents,passport,passi
+study.documents,identity card,henkilökortti
+study.documents,certificate,todistus
+study.documents,letter,kirje
+study.documents,envelope,kirjekuori
+study.documents,stamp,postimerkki
+study.documents,copy,kopio
+study.documents,original,alkuperäinen
+study.documents,application form,hakulomake
+study.documents,address,osoite
+study.documents,year of birth,syntymävuosi
+study.documents,name,nimi
+study.documents,page,sivu
+study.documents,folder,kansio
+study.documents,paper,paperi
+study.documents,pen,kynä
+study.documents,print,tulostaa
+study.documents,scan,skannata
+study.documents,fill in,täyttää
+study.documents,sign,allekirjoittaa
+study.documents,file,tiedosto
+study.media_news,news,uutiset
+study.media_news,newspaper,sanomalehti
+study.media_news,magazine,aikakauslehti
+study.media_news,radio,radio
+study.media_news,television channel,tv-kanava
+study.media_news,headline,otsikko
+study.media_news,article,artikkeli
+study.media_news,report,reportaasi
+study.media_news,journalist,toimittaja
+study.media_news,interview,haastattelu
+study.media_news,documentary,dokumenttielokuva
+study.media_news,weather forecast,sääennuste
+study.media_news,advertisement,mainos
+study.media_news,source,lähde
+study.media_news,fact,fakta
+study.media_news,opinion,mielipide
+study.media_news,channel,kanava
+study.media_news,podcast,podcast
+study.media_news,video,video
+study.media_news,photo,valokuva
+study.media_news,subscribe,tilata
+study.media_news,publish,julkaista
+study.media_news,read the news,lukea uutisia
+study.media_news,watch,katsoa
+study.media_news,broadcast,lähettää televisiossa
+study.language_learning,word,sana
+study.language_learning,sentence,lause
+study.language_learning,letter,kirjain
+study.language_learning,alphabet,aakkoset
+study.language_learning,pronunciation,ääntäminen
+study.language_learning,meaning,merkitys
+study.language_learning,translation,käännös
+study.language_learning,dictionary,sanakirja
+study.language_learning,vocabulary,sanasto
+study.language_learning,conversation,keskustelu
+study.language_learning,question,kysymys
+study.language_learning,answer,vastaus
+study.language_learning,example,esimerkki
+study.language_learning,mistake,virhe
+study.language_learning,correct,korjata
+study.language_learning,practice,harjoitus
+study.language_learning,lesson,oppitunti
+study.language_learning,accent,korostus
+study.language_learning,native speaker,äidinkielenpuhuja
+study.language_learning,fluent,sujuva
+study.language_learning,beginner,aloittelija
+study.language_learning,advanced,edistynyt
+study.language_learning,memorize,opetella ulkoa
+study.language_learning,review,kerrata
+study.exams_study,exam,tentti
+study.exams_study,test,koe
+study.exams_study,grade,arvosana
+study.exams_study,pass,läpäistä
+study.exams_study,fail,reputtaa
+study.exams_study,homework,kotitehtävä
+study.exams_study,notebook,vihko
+study.exams_study,textbook,oppikirja
+study.exams_study,timetable,lukujärjestys
+study.exams_study,schedule,aikataulu
+study.exams_study,revision,kertaus
+study.exams_study,score,pisteet
+study.exams_study,diploma,tutkintotodistus
+study.exams_study,degree,tutkinto
+study.exams_study,scholarship,apuraha
+study.exams_study,semester,lukukausi
+study.exams_study,lecture,luento
+study.exams_study,library,kirjasto
+study.exams_study,student,opiskelija
+study.exams_study,university,yliopisto
+study.exams_study,school,koulu
+study.exams_study,research,tutkimus
+study.exams_study,knowledge,tietämys
+study.exams_study,concentrate,
+study.quantities,a lot,paljon
+study.quantities,a little,vähän
+study.quantities,many,monet
+study.quantities,few,harvat
+study.quantities,some,jotkut
+study.quantities,all,kaikki
+study.quantities,none,ei yksikään
+study.quantities,half,puoli
+study.quantities,quarter,neljäsosa
+study.quantities,double,kaksinkertainen
+study.quantities,pair,pari
+study.quantities,dozen,tusina
+study.quantities,hundred,sata
+study.quantities,thousand,tuhat
+study.quantities,million,miljoona
+study.quantities,kilogram,kilogramma
+study.quantities,gram,gramma
+study.quantities,liter,litra
+study.quantities,meter,metri
+study.quantities,kilometer,kilometri
+study.quantities,centimeter,senttimetri
+study.quantities,piece,kappale
+study.quantities,bunch,nippu
+study.quantities,enough,riittävästi
+study.quantities,more,enemmän
+study.quantities,less,vähemmän
+study.calendar,day,päivä
+study.calendar,week,viikko
+study.calendar,month,kuukausi
+study.calendar,year,vuosi
+study.calendar,Monday,maanantai
+study.calendar,Tuesday,tiistai
+study.calendar,Wednesday,keskiviikko
+study.calendar,Thursday,torstai
+study.calendar,Friday,perjantai
+study.calendar,Saturday,lauantai
+study.calendar,Sunday,sunnuntai
+study.calendar,weekend,viikonloppu
+study.calendar,January,tammikuu
+study.calendar,February,helmikuu
+study.calendar,March,maaliskuu
+study.calendar,April,huhtikuu
+study.calendar,May,toukokuu
+study.calendar,June,kesäkuu
+study.calendar,July,heinäkuu
+study.calendar,August,elokuu
+study.calendar,September,syyskuu
+study.calendar,October,lokakuu
+study.calendar,November,marraskuu
+study.calendar,December,joulukuu
+study.calendar,season,vuodenaika
+study.calendar,spring,kevät
+study.calendar,summer,kesä
+study.calendar,autumn,syksy
+study.calendar,winter,talvi
+study.calendar,hour,tunti
+study.calendar,minute,minuutti
+study.calendar,second,sekunti
+study.calendar,noon,keskipäivä
+study.calendar,midnight,keskiyö
+study.calendar,calendar,kalenteri
+study.calendar,day of the month,päivämäärä
+study.calendar,holiday,pyhäpäivä
+study.calendar,Ramadan,ramadan
+study.calendar,Eid,id
+world.geography,mountain,vuori
+world.geography,hill,kukkula
+world.geography,valley,laakso
+world.geography,river,joki
+world.geography,lake,järvi
+world.geography,sea,meri
+world.geography,ocean,valtameri
+world.geography,island,saari
+world.geography,desert,aavikko
+world.geography,forest,metsä
+world.geography,plain,tasanko
+world.geography,plateau,ylänkö
+world.geography,coast,rannikko
+world.geography,beach,ranta
+world.geography,waterfall,vesiputous
+world.geography,volcano,tulivuori
+world.geography,cave,luola
+world.geography,map,kartta
+world.geography,continent,maanosa
+world.geography,north,pohjoinen
+world.geography,south,etelä
+world.geography,east,itä
+world.geography,west,länsi
+world.geography,globe,karttapallo
+world.water_sea,wave,aalto
+world.water_sea,tide,vuorovesi
+world.water_sea,salt water,suolavesi
+world.water_sea,fresh water,makea vesi
+world.water_sea,spring,lähde
+world.water_sea,well,kaivo
+world.water_sea,pond,lampi
+world.water_sea,stream,puro
+world.water_sea,rain,sade
+world.water_sea,flood,tulva
+world.water_sea,dam,pato
+world.water_sea,bay,lahti
+world.water_sea,harbor,satama
+world.water_sea,boat,vene
+world.water_sea,ship,laiva
+world.water_sea,sail,purje
+world.water_sea,anchor,ankkuri
+world.water_sea,lighthouse,majakka
+world.water_sea,shell,simpukankuori
+world.water_sea,coral,koralli
+world.water_sea,sand,hiekka
+world.water_sea,deep,syvä
+world.water_sea,shallow,matala
+world.water_sea,drop,pisara
+world.countries,country,maa
+world.countries,capital,pääkaupunki
+world.countries,flag,lippu
+world.countries,border,raja
+world.countries,citizen,kansalainen
+world.countries,nationality,kansallisuus
+world.countries,Saudi Arabia,Saudi-Arabia
+world.countries,Egypt,Egypti
+world.countries,Jordan,Jordania
+world.countries,Syria,Syyria
+world.countries,Iraq,Irak
+world.countries,Turkey,Turkki
+world.countries,Iran,Iran
+world.countries,India,Intia
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Bangladesh
+world.countries,China,Kiina
+world.countries,Japan,Japani
+world.countries,Indonesia,Indonesia
+world.countries,Malaysia,Malesia
+world.countries,Russia,Venäjä
+world.countries,Germany,Saksa
+world.countries,France,Ranska
+world.countries,Spain,Espanja
+world.countries,Italy,Italia
+world.countries,United Kingdom,Britannia
+world.countries,United States,Yhdysvallat
+world.countries,Canada,Kanada
+world.countries,Brazil,Brasilia
+world.countries,Nigeria,Nigeria
+world.countries,Morocco,Marokko
+world.countries,Australia,Australia
+world.plants_trees,tree,puu
+world.plants_trees,flower,kukka
+world.plants_trees,rose,ruusu
+world.plants_trees,grass,ruoho
+world.plants_trees,leaf,lehti
+world.plants_trees,branch,oksa
+world.plants_trees,root,juuri
+world.plants_trees,seed,siemen
+world.plants_trees,trunk,runko
+world.plants_trees,bush,pensas
+world.plants_trees,palm tree,palmu
+world.plants_trees,olive tree,oliivipuu
+world.plants_trees,oak,tammi
+world.plants_trees,pine,mänty
+world.plants_trees,bamboo,bambu
+world.plants_trees,cactus,kaktus
+world.plants_trees,moss,sammal
+world.plants_trees,petal,terälehti
+world.plants_trees,fruit tree,hedelmäpuu
+world.plants_trees,mango tree,mangopuu
+world.plants_trees,banana tree,banaanipuu
+world.plants_trees,bloom,kukkia
+world.plants_trees,grow,kasvaa
+world.plants_trees,plant,kasvi
+world.farm,farm,maatila
+world.farm,farmer,maanviljelijä
+world.farm,field,pelto
+world.farm,crop,sato
+world.farm,harvest,sadonkorjuu
+world.farm,plow,kyntää
+world.farm,tractor,traktori
+world.farm,barn,lato
+world.farm,irrigation,kastelu
+world.farm,wheat,vehnä
+world.farm,rice,riisi
+world.farm,corn,maissi
+world.farm,barley,ohra
+world.farm,orchard,hedelmätarha
+world.farm,greenhouse,kasvihuone
+world.farm,fertilizer,lannoite
+world.farm,soil,maaperä
+world.farm,scarecrow,linnunpelätin
+world.farm,well water,kaivovesi
+world.farm,hay,heinä
+world.farm,sheep,lammas
+world.farm,cow,lehmä
+world.farm,goat,vuohi
+world.farm,chicken,kana
+world.space,sun,aurinko
+world.space,moon,kuu
+world.space,star,tähti
+world.space,planet,planeetta
+world.space,earth,maapallo
+world.space,Mars,Mars
+world.space,Jupiter,Jupiter
+world.space,Saturn,Saturnus
+world.space,galaxy,galaksi
+world.space,sky,taivas
+world.space,cloud,pilvi
+world.space,comet,komeetta
+world.space,rocket,raketti
+world.space,astronaut,astronautti
+world.space,telescope,kaukoputki
+world.space,orbit,kiertorata
+world.space,eclipse,pimennys
+world.space,universe,maailmankaikkeus
+world.space,satellite,satelliitti
+world.space,space,avaruus
+world.space,light year,valovuosi
+world.space,crescent moon,uusikuu
+world.space,full moon,täysikuu
+world.space,night sky,yötaivas
+world.environment,nature,luonto
+world.environment,environment,ympäristö
+world.environment,pollution,saaste
+world.environment,recycling,kierrätys
+world.environment,waste,jäte
+world.environment,climate,ilmasto
+world.environment,energy saving,energiansäästö
+world.environment,solar energy,aurinkoenergia
+world.environment,wind energy,tuulivoima
+world.environment,clean air,puhdas ilma
+world.environment,drought,kuivuus
+world.environment,earthquake,maanjäristys
+world.environment,storm,myrsky
+world.environment,protect,suojella
+world.environment,save water,säästää vettä
+world.environment,plastic,muovi
+world.environment,trash can,roskakori
+world.environment,reuse,käyttää uudelleen
+world.environment,green,vihreä
+world.environment,wildlife,villieläimet
+world.environment,natural resources,luonnonvarat
+world.environment,planet earth,maapallomme
+world.environment,temperature rise,lämpötilan nousu
+world.environment,garbage,roskat
+world.buildings_places,house,talo
+world.buildings_places,apartment,asunto
+world.buildings_places,building,rakennus
+world.buildings_places,school,koulu
+world.buildings_places,hospital,sairaala
+world.buildings_places,mosque,moskeija
+world.buildings_places,library,kirjasto
+world.buildings_places,bank,pankki
+world.buildings_places,post office,posti
+world.buildings_places,police station,poliisiasema
+world.buildings_places,fire station,paloasema
+world.buildings_places,market place,kauppatori
+world.buildings_places,park,puisto
+world.buildings_places,museum,museo
+world.buildings_places,stadium,stadion
+world.buildings_places,factory,tehdas
+world.buildings_places,bakery,leipomo
+world.buildings_places,pharmacy,apteekki
+world.buildings_places,university,yliopisto
+world.buildings_places,bridge,silta
+world.buildings_places,tower,torni
+world.buildings_places,castle,linna
+world.buildings_places,village,kylä
+world.buildings_places,city,kaupunki
+world.buildings_places,street,katu
+world.vehicles,car,auto
+world.vehicles,bus,bussi
+world.vehicles,train,juna
+world.vehicles,airplane,lentokone
+world.vehicles,bicycle,polkupyörä
+world.vehicles,motorcycle,moottoripyörä
+world.vehicles,truck,kuorma-auto
+world.vehicles,taxi,taksi
+world.vehicles,tram,raitiovaunu
+world.vehicles,metro,metro
+world.vehicles,helicopter,helikopteri
+world.vehicles,ambulance car,ambulanssi
+world.vehicles,tractor,traktori
+world.vehicles,scooter,potkulauta
+world.vehicles,rickshaw,riksa
+world.vehicles,wheel,pyörä
+world.vehicles,engine,moottori
+world.vehicles,fuel,polttoaine
+world.vehicles,tire,rengas
+world.vehicles,steering wheel,ohjauspyörä
+world.vehicles,seat belt,turvavyö
+world.vehicles,brake,jarru
+world.vehicles,horn,torvi
+world.vehicles,license plate,rekisterikilpi
+world.airport,airport,lentokenttä
+world.airport,flight,lento
+world.airport,ticket,lippu
+world.airport,boarding pass,maihinnousukortti
+world.airport,luggage,matkatavarat
+world.airport,suitcase,matkalaukku
+world.airport,passport control,passintarkastus
+world.airport,customs,tulli
+world.airport,gate,portti
+world.airport,runway,kiitotie
+world.airport,pilot,lentäjä
+world.airport,passenger,matkustaja
+world.airport,departure,lähtö
+world.airport,arrival,saapuminen
+world.airport,delay,myöhästyminen
+world.airport,check-in,lähtöselvitys
+world.airport,window seat,ikkunapaikka
+world.airport,security check,turvatarkastus
+world.airport,visa,viisumi
+world.airport,baggage claim,matkatavaroiden nouto
+world.airport,take off,nousta ilmaan
+world.airport,land,laskeutua
+world.airport,round trip,meno-paluumatka
+world.airport,terminal,terminaali
+world.hotel_tourism,hotel,hotelli
+world.hotel_tourism,room,huone
+world.hotel_tourism,reception,vastaanotto
+world.hotel_tourism,reservation,varaus
+world.hotel_tourism,key card,avainkortti
+world.hotel_tourism,breakfast included,aamiainen sisältyy
+world.hotel_tourism,tourist,turisti
+world.hotel_tourism,guide,opas
+world.hotel_tourism,tour,kierros
+world.hotel_tourism,souvenir,matkamuisto
+world.hotel_tourism,postcard,postikortti
+world.hotel_tourism,sightseeing,nähtävyyksien katselu
+world.hotel_tourism,camera,kamera
+world.hotel_tourism,map,kartta
+world.hotel_tourism,vacation,loma
+world.hotel_tourism,check out,kirjautua ulos
+world.hotel_tourism,room for one,yhden hengen huone
+world.hotel_tourism,double room,kahden hengen huone
+world.hotel_tourism,towel service,pyyhepalvelu
+world.hotel_tourism,elevator,hissi
+world.hotel_tourism,view,näköala
+world.hotel_tourism,ancient site,muinainen kohde
+world.hotel_tourism,travel bag,matkalaukku
+world.sports_fitness,exercise,liikunta
+world.sports_fitness,run,juoksu
+world.sports_fitness,walk,kävely
+world.sports_fitness,stretch,venyttely
+world.sports_fitness,push-up,punnerrus
+world.sports_fitness,sit-up,vatsalihasliike
+world.sports_fitness,yoga,jooga
+world.sports_fitness,gym,kuntosali
+world.sports_fitness,coach,valmentaja
+world.sports_fitness,team sport,joukkuelaji
+world.sports_fitness,match,ottelu
+world.sports_fitness,goal,maali
+world.sports_fitness,referee,erotuomari
+world.sports_fitness,winner,voittaja
+world.sports_fitness,loser,häviäjä
+world.sports_fitness,medal,mitali
+world.sports_fitness,tennis,tennis
+world.sports_fitness,basketball,koripallo
+world.sports_fitness,volleyball,lentopallo
+world.sports_fitness,wrestling,paini
+world.sports_fitness,archery,jousiammunta
+world.sports_fitness,jogging,hölkkä
+world.sports_fitness,sweat,hiki
+world.sports_fitness,warm up,lämmittely
+world.sports_fitness,fit,hyvässä kunnossa
+world.professions,doctor,lääkäri
+world.professions,teacher,opettaja
+world.professions,engineer,insinööri
+world.professions,farmer,maanviljelijä
+world.professions,driver,kuljettaja
+world.professions,pilot,lentäjä
+world.professions,nurse,sairaanhoitaja
+world.professions,lawyer,asianajaja
+world.professions,judge,tuomari
+world.professions,police officer,poliisi
+world.professions,firefighter,palomies
+world.professions,baker,leipuri
+world.professions,tailor,räätäli
+world.professions,carpenter,kirvesmies
+world.professions,plumber,putkimies
+world.professions,electrician,sähköasentaja
+world.professions,mechanic,mekaanikko
+world.professions,cook,kokki
+world.professions,shopkeeper,kauppias
+world.professions,accountant,kirjanpitäjä
+world.professions,programmer,ohjelmoija
+world.professions,writer,kirjailija
+world.professions,artist,taiteilija
+world.professions,scientist,tiedemies
+world.professions,pharmacist,proviisori
+world.workplace_tools,computer desk,tietokonepöytä
+world.workplace_tools,stapler,nitoja
+world.workplace_tools,scissors,sakset
+world.workplace_tools,ruler,viivoitin
+world.workplace_tools,pencil,lyijykynä
+world.workplace_tools,eraser,pyyhekumi
+world.workplace_tools,marker,tussi
+world.workplace_tools,notepad,muistilehtiö
+world.workplace_tools,calculator,laskin
+world.workplace_tools,whiteboard,valkotaulu
+world.workplace_tools,projector,projektori
+world.workplace_tools,photocopier,kopiokone
+world.workplace_tools,paper clip,paperiliitin
+world.workplace_tools,helmet,kypärä
+world.workplace_tools,gloves,käsineet
+world.workplace_tools,safety glasses,suojalasit
+world.workplace_tools,uniform,univormu
+world.workplace_tools,badge,tunnus
+world.workplace_tools,forklift,haarukkatrukki
+world.workplace_tools,crane,nosturi
+world.workplace_tools,bulldozer,puskutraktori
+world.workplace_tools,wheelbarrow,kottikärryt
+world.workplace_tools,workbench,työpöytä
+world.safety,danger,vaara
+world.safety,safe,turvallinen
+world.safety,careful,varovainen
+world.safety,fire,tuli
+world.safety,fire extinguisher,sammutin
+world.safety,emergency exit,hätäuloskäynti
+world.safety,help,apua
+world.safety,police,poliisi
+world.safety,warning,varoitus
+world.safety,alarm,hälytys
+world.safety,first aid kit,ensiapulaukku
+world.safety,seat belt safety,kiinnitä turvavyö
+world.safety,helmet safety,pue kypärä päähän
+world.safety,crosswalk,suojatie
+world.safety,traffic light,liikennevalo
+world.safety,red light,punainen valo
+world.safety,green light,vihreä valo
+world.safety,speed limit,nopeusrajoitus
+world.safety,accident,onnettomuus
+world.safety,lost,eksyksissä
+world.safety,slippery,liukas
+world.safety,do not touch,älä koske
+world.safety,no entry,pääsy kielletty
+world.safety,careful driving,aja varovasti
+world.directions,left,vasen
+world.directions,right,oikea
+world.directions,straight,suoraan
+world.directions,up,ylös
+world.directions,down,alas
+world.directions,here,tässä
+world.directions,there,tuolla
+world.directions,far,kaukana
+world.directions,near,lähellä
+world.directions,corner,kulma
+world.directions,intersection,risteys
+world.directions,turn left,käänny vasemmalle
+world.directions,turn right,käänny oikealle
+world.directions,go straight,mene suoraan
+world.directions,opposite,vastapäätä
+world.directions,beside,vieressä
+world.directions,middle,keskellä
+world.directions,where is,missä on
+world.directions,distance,etäisyys
+world.directions,address,osoite
+world.directions,road sign,liikennemerkki
+world.directions,map reading,kartan lukeminen
+world.directions,lost way,eksyminen
+world.directions,route,reitti
+world.shapes_sizes,round,pyöreä
+world.shapes_sizes,square shape,neliönmuotoinen
+world.shapes_sizes,triangle shape,kolmiomainen
+world.shapes_sizes,oval,soikea
+world.shapes_sizes,star shape,tähden muotoinen
+world.shapes_sizes,straight line,suora viiva
+world.shapes_sizes,curve,käyrä
+world.shapes_sizes,big,iso
+world.shapes_sizes,small,pieni
+world.shapes_sizes,huge,valtava
+world.shapes_sizes,tiny,pikkuruinen
+world.shapes_sizes,wide,leveä
+world.shapes_sizes,narrow,kapea
+world.shapes_sizes,long,pitkä
+world.shapes_sizes,thick,paksu
+world.shapes_sizes,thin layer,ohut kerros
+world.shapes_sizes,flat,litteä
+world.shapes_sizes,deep hole,syvä kuoppa
+world.shapes_sizes,pattern,kuvio
+world.shapes_sizes,striped,raidallinen
+world.shapes_sizes,dotted,pilkullinen
+world.shapes_sizes,size,koko
+world.shapes_sizes,shape,muoto
+world.shapes_sizes,corner point,kulman kärki
+world.materials,wood,puu
+world.materials,metal,metalli
+world.materials,iron metal,rauta
+world.materials,steel,teräs
+world.materials,gold,kulta
+world.materials,silver,hopea
+world.materials,copper,kupari
+world.materials,aluminum,alumiini
+world.materials,glass material,lasi
+world.materials,plastic material,muovi
+world.materials,rubber,kumi
+world.materials,leather,nahka
+world.materials,cotton fabric,puuvilla
+world.materials,wool,villa
+world.materials,silk,silkki
+world.materials,paper material,paperi
+world.materials,cardboard,pahvi
+world.materials,stone,kivi
+world.materials,brick,tiili
+world.materials,cement,sementti
+world.materials,clay,savi
+world.materials,concrete,betoni
+world.materials,marble,marmori
+world.materials,ceramic,keramiikka
+world.wild_animals,lion,leijona
+world.wild_animals,tiger,tiikeri
+world.wild_animals,elephant,norsu
+world.wild_animals,bear,karhu
+world.wild_animals,wolf,susi
+world.wild_animals,fox,kettu
+world.wild_animals,deer,peura
+world.wild_animals,monkey,apina
+world.wild_animals,giraffe,kirahvi
+world.wild_animals,zebra,seepra
+world.wild_animals,camel,kameli
+world.wild_animals,leopard,leopardi
+world.wild_animals,rhinoceros,sarvikuono
+world.wild_animals,hippopotamus,virtahepo
+world.wild_animals,crocodile,krokotiili
+world.wild_animals,snake,käärme
+world.wild_animals,turtle,kilpikonna
+world.wild_animals,rabbit,kani
+world.wild_animals,squirrel,orava
+world.wild_animals,jackal,sakaali
+world.wild_animals,kangaroo,kenguru
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,gaselli
+world.farm_pets,cat,kissa
+world.farm_pets,dog,koira
+world.farm_pets,horse,hevonen
+world.farm_pets,donkey,aasi
+world.farm_pets,cow farm,nautakarja
+world.farm_pets,buffalo,puhveli
+world.farm_pets,goat farm,kotivuohi
+world.farm_pets,sheep farm,kotilammas
+world.farm_pets,rooster,kukko
+world.farm_pets,duck,ankka
+world.farm_pets,goose,hanhi
+world.farm_pets,pigeon,kyyhkynen
+world.farm_pets,parrot,papukaija
+world.farm_pets,fish pet,akvaariokala
+world.farm_pets,hamster,hamsteri
+world.farm_pets,kitten,kissanpentu
+world.farm_pets,puppy,koiranpentu
+world.farm_pets,calf,vasikka
+world.farm_pets,lamb animal,karitsa
+world.farm_pets,pet food,lemmikinruoka
+world.farm_pets,pet,lemmikki
+world.farm_pets,cage,häkki
+world.farm_pets,leash,talutushihna
+world.birds_insects,bird,lintu
+world.birds_insects,eagle,kotka
+world.birds_insects,owl,pöllö
+world.birds_insects,sparrow,varpunen
+world.birds_insects,crow,varis
+world.birds_insects,falcon,haukka
+world.birds_insects,peacock,riikinkukko
+world.birds_insects,swan,joutsen
+world.birds_insects,ostrich,strutsi
+world.birds_insects,penguin,pingviini
+world.birds_insects,bee,mehiläinen
+world.birds_insects,butterfly,perhonen
+world.birds_insects,ant,muurahainen
+world.birds_insects,fly,kärpänen
+world.birds_insects,mosquito,hyttynen
+world.birds_insects,spider,hämähäkki
+world.birds_insects,beetle,kovakuoriainen
+world.birds_insects,grasshopper,heinäsirkka
+world.birds_insects,dragonfly,sudenkorento
+world.birds_insects,ladybug,leppäkerttu
+world.birds_insects,wing,siipi
+world.birds_insects,nest,pesä
+world.birds_insects,feather,höyhen
+world.birds_insects,beehive,mehiläispesä
+world.sea_life,fish,kalalaji
+world.sea_life,whale,valas
+world.sea_life,dolphin,delfiini
+world.sea_life,shark,hai
+world.sea_life,octopus,mustekala
+world.sea_life,jellyfish,meduusa
+world.sea_life,starfish,meritähti
+world.sea_life,seahorse,merihevonen
+world.sea_life,crab animal,taskurapu
+world.sea_life,lobster,hummeri
+world.sea_life,seal,hylje
+world.sea_life,turtle sea,merikilpikonna
+world.sea_life,clam,simpukka
+world.sea_life,seaweed,merilevä
+world.sea_life,fin,evä
+world.sea_life,scales,suomu
+world.sea_life,gills,kidukset
+world.sea_life,school of fish,kalaparvi
+life.body_health,skin,iho
+life.body_health,lip,huuli
+life.body_health,forehead,otsa
+life.body_health,eyebrow,kulmakarva
+life.body_health,eyelash,silmäripsi
+life.body_health,palm,kämmen
+life.body_health,fist,nyrkki
+life.body_health,thumb,peukalo
+life.body_health,nail,kynsi
+life.body_health,wrist,ranne
+life.body_health,ankle,nilkka
+life.body_health,toe,varvas
+life.body_health,waist,vyötärö
+life.body_health,throat,kurkku
+life.body_health,lung,keuhko
+life.body_health,kidney,munuainen
+life.body_health,spine,selkäranka
+life.body_health,vein,suoni
+life.body_health,tear,kyynel
+life.body_health,voice,ääni
+life.relationships,man,mies
+life.relationships,woman,nainen
+life.relationships,boy,poika
+life.relationships,girl,tyttö
+life.relationships,baby,vauva
+life.relationships,child,lapsi
+life.relationships,adult,aikuinen
+life.relationships,elder,vanhus
+life.relationships,people,ihmiset
+life.relationships,person,henkilö
+life.relationships,family,perhe
+life.relationships,parents,vanhemmat
+life.relationships,brother-in-law,lanko
+life.relationships,orphan,orpo
+life.relationships,widow,leski
+life.relationships,leader,johtaja
+life.relationships,member,jäsen
+life.relationships,group,ryhmä
+life.relationships,crowd,väkijoukko
+life.relationships,pair of friends,ystävät
+study.verbs_daily,give,antaa
+study.verbs_daily,take,ottaa
+study.verbs_daily,make,tehdä
+study.verbs_daily,say,sanoa
+study.verbs_daily,tell,kertoa
+study.verbs_daily,sit,istua
+study.verbs_daily,stand,seistä
+study.verbs_daily,live,asua
+study.verbs_daily,find,löytää
+study.verbs_daily,lose,hukata
+study.verbs_daily,keep,säilyttää
+study.verbs_daily,bring,tuoda
+study.verbs_daily,show,näyttää
+study.verbs_daily,call,kutsua
+study.verbs_daily,try,yrittää
+study.verbs_daily,use,käyttää
+study.verbs_daily,change,muuttaa
+study.verbs_daily,build,rakentaa
+study.verbs_daily,break,rikkoa
+study.verbs_daily,fix,korjata
+study.verbs_daily,cut,leikata
+study.verbs_daily,wash,pestä
+study.verbs_daily,cook meal,valmistaa ateria
+study.verbs_daily,eat,syödä
+study.verbs_daily,drink,juoda
+study.verbs_daily,sleep,nukkua
+study.verbs_daily,wake up,herätä
+study.verbs_daily,wear,pukea päälle
+study.verbs_daily,open,avata
+study.verbs_daily,close,sulkea
+study.verbs_daily,buy,ostaa
+study.verbs_daily,pay for,maksaa jostakin
+study.verbs_daily,meet,tavata
+study.verbs_daily,visit,vierailla
+study.verbs_daily,invite,kutsua vieraaksi
+study.verbs_daily,thank,kiittää
+study.verbs_daily,love,rakastaa
+study.verbs_daily,smile,hymyillä
+study.verbs_daily,cry,itkeä
+study.verbs_daily,shout,huutaa
+study.verbs_daily,whisper,kuiskata
+study.verbs_daily,teach,opettaa
+study.verbs_daily,count,laskea
+study.verbs_daily,draw,piirtää
+study.verbs_daily,sweep,lakaista
+study.verbs_daily,pray,rukoilla
+study.verbs_daily,rest,levätä
+study.verbs_daily,born,syntyä
+study.verbs_daily,grow up,kasvaa aikuiseksi
+study.verbs_daily,die,kuolla
+life.produce,grape,viinirypäleet
+life.produce,apple,omena
+life.produce,banana,banaani
+life.produce,mango,mango
+life.produce,watermelon,vesimeloni
+life.produce,melon,meloni
+life.produce,pear,päärynä
+life.produce,peach,persikka
+life.produce,plum,luumu
+life.produce,fig,viikuna
+life.produce,pomegranate,granaattiomena
+life.produce,strawberry,mansikka
+life.produce,guava,guava
+life.produce,papaya,papaija
+life.produce,tomato,tomaatti
+life.produce,potato,peruna
+life.produce,eggplant,munakoiso
+life.produce,cauliflower,kukkakaali
+life.produce,cabbage,kaali
+life.produce,peas,herneet
+life.produce,beans,pavut
+life.produce,okra,okra
+life.produce,radish,retiisi
+life.produce,beetroot,punajuuri
+life.produce,pumpkin,kurpitsa
+life.produce,lettuce,salaatti
+life.produce,coriander,korianteri
+life.produce,parsley,persilja
+life.produce,mint,minttu
+life.produce,green chili,vihreä chili
+life.spices_grains,oil,öljy
+life.spices_grains,salt,suola
+life.spices_grains,black pepper,musta pippuri
+life.spices_grains,cumin,kumina
+life.spices_grains,turmeric,kurkuma
+life.spices_grains,cinnamon,kaneli
+life.spices_grains,cardamom,kardemumma
+life.spices_grains,clove,neilikka
+life.spices_grains,vinegar,etikka
+life.spices_grains,lentils,linssit
+life.spices_grains,chickpeas,kikherneet
+life.spices_grains,oats,kaurahiutaleet
+life.spices_grains,semolina,mannaryynit
+life.spices_grains,yeast,hiiva
+life.spices_grains,baking powder,leivinjauhe
+life.spices_grains,sesame,seesami
+life.spices_grains,saffron spice,sahrami
+life.spices_grains,ginger root,inkivääri
+life.spices_grains,garlic clove,valkosipulin kynsi
+life.spices_grains,cooking oil,ruokaöljy
+life.clothing,shirt,paita
+life.clothing,trousers,housut
+life.clothing,dress,mekko
+life.clothing,skirt,hame
+life.clothing,coat,takki
+life.clothing,sweater,villapaita
+life.clothing,belt,vyö
+life.clothing,socks,sukat
+life.clothing,shoes,kengät
+life.clothing,sandals,sandaalit
+life.clothing,boots,saappaat
+life.clothing,pocket,tasku
+life.clothing,button,nappi
+life.clothing,zipper,vetoketju
+life.clothing,sleeve,hiha
+life.clothing,collar,kaulus
+life.clothing,pajamas,pyjama
+life.clothing,traditional dress,kansallispuku
+life.clothing,headscarf,huivi
+life.clothing,turban,turbaani
+life.clothing,cap,lippalakki
+life.clothing,raincoat,sadetakki
+life.clothing,gloves clothing,talvikäsineet
+life.clothing,umbrella,sateenvarjo
+life.clothing,uniform clothing,työvaatteet
+home.furniture,sofa bed,vuodesohva
+home.furniture,bunk bed,kerrossänky
+home.furniture,dressing table,peilipöytä
+home.furniture,wall shelf,seinähylly
+home.furniture,office chair,toimistotuoli
+home.furniture,folding chair,kokoontaitettava tuoli
+home.furniture,chest,arkku
+home.furniture,screen divider,sermi
+home.house_rooms,dining room,ruokailuhuone
+home.house_rooms,children's room,lastenhuone
+home.house_rooms,prayer room,rukoushuone
+home.house_rooms,terrace,terassi
+home.house_rooms,porch,kuisti
+home.house_rooms,courtyard,sisäpiha
+home.house_rooms,pantry,ruokakomero
+home.house_rooms,stairs,portaat
+home.house_rooms,chimney,savupiippu
+home.house_rooms,fence,aita
+home.tools_repair,paint,maali
+home.tools_repair,paint roller,maalitela
+home.tools_repair,wire,johto
+home.tools_repair,pipe,putki
+home.tools_repair,tap,hana
+home.tools_repair,leak,vuoto
+home.tools_repair,crack,halkeama
+home.tools_repair,hole,reikä
+home.tools_repair,tool,työkalu
+home.tools_repair,measure,mitata
+home.tools_repair,tighten,kiristää
+home.tools_repair,loosen,löysätä
+home.tools_repair,paint wall,maalata seinä
+home.electronics,earphones,nappikuulokkeet
+home.electronics,microphone,mikrofoni
+home.electronics,webcam,verkkokamera
+home.electronics,hard drive,kiintolevy
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,kosketusnäyttö
+home.electronics,fan,tuuletin
+home.electronics,air conditioner,ilmastointilaite
+home.electronics,heater,lämmitin
+home.electronics,refrigerator,jääkaappi
+home.electronics,microwave,mikroaaltouuni
+home.electronics,vacuum cleaner,pölynimuri
+home.electronics,water heater,lämminvesivaraaja
+home.electronics,electric kettle,sähkökeitin
+home.electronics,remote battery,kaukosäätimen paristo
+home.electronics,power cut,sähkökatko
+home.electronics,turn on,kytkeä päälle
+home.electronics,turn off,sammuttaa
+home.electronics,charge,ladata
+home.electronics,plug in,kytkeä pistorasiaan
+life.drinks,cup of tea,kupillinen teetä
+life.drinks,cup of water,lasillinen vettä
+life.drinks,glass,juomalasi
+life.drinks,bottle,pullo
+life.drinks,jug,kannu
+life.drinks,straw,pilli
+life.drinks,sugar in tea,sokeri teessä
+life.drinks,black tea,musta tee
+life.drinks,spiced tea,mausteteetä
+life.drinks,sweet drink,makea juoma
+life.drinks,sip,siemailla
+life.drinks,quench thirst,sammuttaa jano
+life.drinks,pour water,kaataa vettä
+life.drinks,boiled water,keitetty vesi
+life.dairy_bakery,paneer,paneer
+life.dairy_bakery,naan,naan
+life.dairy_bakery,roti,roti
+life.dairy_bakery,paratha,paratha
+life.dairy_bakery,sandwich,voileipä
+life.dairy_bakery,pizza,pizza
+life.dairy_bakery,cereal,aamiaismurot
+life.dairy_bakery,omelette,munakas
+life.dairy_bakery,boiled egg,kovaksi keitetty muna
+life.dairy_bakery,fried egg,paistettu muna
+life.dairy_bakery,whipped cream,vaahtokerma
+life.dairy_bakery,loaf,limppu
+life.dairy_bakery,crumb,muru
+life.dairy_bakery,crust,kuori
+life.meat_fish,rice and chicken,riisiä ja kanaa
+life.meat_fish,fish curry,kalacurry
+life.meat_fish,chicken breast,kananrinta
+life.meat_fish,goat meat,vuohenliha
+life.meat_fish,sausage,makkara
+life.meat_fish,fresh meat,tuore liha
+life.meat_fish,fishing net,kalaverkko
+life.meat_fish,fishbone,kalanruoto
+life.meat_fish,egg,kananmuna
+life.restaurant,waitress,tarjoilijatar
+life.restaurant,buffet,noutopöytä
+life.restaurant,fast food,pikaruoka
+life.restaurant,café,kahvila
+life.restaurant,canteen,ruokala
+life.restaurant,sweet dish,makea ruoka
+life.restaurant,spicy food,tulinen ruoka
+life.restaurant,not spicy,mietoa ruokaa
+life.restaurant,water please,"vettä, kiitos"
+life.restaurant,the bill please,"lasku, kiitos"
+life.restaurant,enjoy your meal,hyvää ruokahalua
+life.restaurant,I am vegetarian,olen kasvissyöjä
+life.restaurant,salt shaker,suolasirotin
+life.restaurant,tray,tarjotin
+life.personal_care,shaving,parranajo
+life.personal_care,brushing teeth,hampaiden pesu
+life.personal_care,washing hair,hiusten pesu
+life.personal_care,trimming nails,kynsien leikkaus
+life.personal_care,combing hair,hiusten kampaus
+life.personal_care,ablution,rituaalipesu
+life.personal_care,bathroom mirror,kylpyhuoneen peili
+life.personal_care,bath towel,kylpypyyhe
+life.personal_care,hair dryer,hiustenkuivain
+life.personal_care,cream,ihovoide
+life.personal_care,henna,henna
+life.personal_care,kohl,kajal
+life.personal_care,oil massage,öljyhieronta
+life.medical,sick,sairas
+life.medical,sore throat,kurkkukipu
+life.medical,runny nose,vuotava nenä
+life.medical,sneeze,aivastus
+life.medical,dizzy,huimaus
+life.medical,vomit,oksentaminen
+life.medical,diarrhea,ripuli
+life.medical,rash,ihottuma
+life.medical,swelling,turvotus
+life.medical,X-ray,röntgenkuva
+life.medical,vaccination,rokotus
+life.medical,eye drops,silmätipat
+life.medical,cough syrup,yskänlääke
+life.medical,painkiller,särkylääke
+life.medical,ointment,voide
+life.medical,wheelchair,pyörätuoli
+life.medical,crutches,kainalosauvat
+life.medical,health,terveys
+life.medical,rest,lepo
+life.shopping,bargain,tinkiä
+life.shopping,sale,alennusmyynti
+life.shopping,brand,tuotemerkki
+life.shopping,label,etiketti
+life.shopping,fresh,tuore
+life.shopping,packet,paketti
+life.shopping,weigh,punnita
+life.shopping,scale shop,kauppavaaka
+life.shopping,try on,sovittaa
+life.shopping,fitting room,sovituskoppi
+life.shopping,return,palauttaa
+life.shopping,refund,hyvitys
+life.shopping,online shopping,verkko-ostokset
+life.shopping,delivery,toimitus
+life.shopping,order online,tilata verkosta
+life.shopping,shopping mall,ostoskeskus
+life.shopping,grocery store,ruokakauppa
+life.hobbies,reading books,kirjojen lukeminen
+life.hobbies,painting pictures,maalaaminen
+life.hobbies,taking photos,valokuvaaminen
+life.hobbies,growing plants,kasvien kasvatus
+life.hobbies,bird watching,lintubongaus
+life.hobbies,walking in the park,puistokävely
+life.hobbies,board game,lautapeli
+life.hobbies,carrom,karrom
+life.hobbies,ludo,ludo
+life.hobbies,jigsaw,palapeli
+life.hobbies,embroidery,kirjonta
+life.hobbies,pottery,keramiikka
+life.hobbies,woodwork,puutyöt
+life.hobbies,storytelling,tarinankerronta
+life.hobbies,learning languages,kielten opiskelu
+life.hobbies,memorizing,ulkoa opettelu
+life.hobbies,exploring,tutkiminen
