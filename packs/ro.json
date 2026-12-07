@@ -244,6 +244,7 @@
   "home.garden_clean.ro_1633_a2": "سياج خشبي",
   "home.garden_clean.ro_1634_a2": "قفازات مطاطية",
   "home.garden_clean.ro_1635_a2": "عشب مقصوص",
+  "home.garden_clean.ro_1636_a2": "نبات زينة وعاء",
   "home.kitchen.bowl": "وعاء عميق",
   "home.kitchen.cup": "كوب",
   "home.kitchen.fork": "شوكة",
@@ -358,6 +359,7 @@
   "life.body_health.ro_0290_a2": "رقبة",
   "life.body_health.ro_0291_a2": "كتف",
   "life.body_health.ro_0292_a2": "إصبع",
+  "life.body_health.ro_0293_a2": "ساق",
   "life.body_health.ro_0294_a2": "ركبة",
   "life.body_health.ro_0295_a2": "ظهر",
   "life.body_health.ro_0296_a2": "معدة",
@@ -374,6 +376,105 @@
   "life.body_health.ro_0353_b1": "صحي",
   "life.body_health.ro_0887_a1": "جبهة",
   "life.body_health.ro_0888_a1": "العين اليمنى",
+  "life.body_health.ro_0889_a1": "الأذن اليسرى",
+  "life.body_health.ro_0890_a1": "طرف الأنف",
+  "life.body_health.ro_0891_a1": "تجويف الفم",
+  "life.body_health.ro_0892_a1": "راحة اليد",
+  "life.body_health.ro_0893_a1": "باطن القدم",
+  "life.body_health.ro_0894_a1": "نبض القلب",
+  "life.body_health.ro_0895_a1": "السن الأمامي",
+  "life.body_health.ro_0896_a1": "شعرة",
+  "life.body_health.ro_0897_a1": "حالة صحية",
+  "life.body_health.ro_0961_a2": "ملامح الوجه",
+  "life.body_health.ro_0962_a2": "عضلة الرقبة",
+  "life.body_health.ro_0963_a2": "عظمة الكتف",
+  "life.body_health.ro_0964_a2": "الإصبع السبابة",
+  "life.body_health.ro_0966_a2": "مفصل الركبة",
+  "life.body_health.ro_0968_a2": "الجهاز الهضمي",
+  "life.body_health.ro_0969_a2": "قرص دوائي",
+  "life.body_health.ro_0970_a2": "طبيب العائلة",
+  "life.body_health.ro_1030_b1": "درجة حرارة عالية",
+  "life.body_health.ro_1031_b1": "سعال جاف",
+  "life.body_health.ro_1032_b1": "أنف مسدود",
+  "life.body_health.ro_1033_b1": "قسم المستشفى",
+  "life.body_health.ro_1035_b1": "تعليمات الدواء",
+  "life.body_health.ro_1036_b1": "مفصل المرفق",
+  "life.body_health.ro_1037_b1": "بصحة تامة",
+  "life.body_health.ro_1763_a1": "يد قوية صحية",
+  "life.body_health.ro_1764_a1": "نبض هادئ طبيعي",
+  "life.body_health.ro_1836_a2": "نوم عميق مريح",
+  "life.body_health.ro_1837_a2": "صحة بدنية جيدة",
+  "life.clothing.ro_0216_a1": "قميص",
+  "life.clothing.ro_0217_a1": "بنطال",
+  "life.clothing.ro_0219_a1": "جورب",
+  "life.clothing.ro_0220_a1": "معطف",
+  "life.clothing.ro_0221_a1": "سترة",
+  "life.clothing.ro_0222_a1": "قبعة",
+  "life.clothing.ro_0223_a1": "فستان",
+  "life.clothing.ro_0224_a1": "تنورة",
+  "life.clothing.ro_0225_a1": "تيشيرت",
+  "life.clothing.ro_0226_a1": "ملابس",
+  "life.clothing.ro_0279_a2": "سترة صوفية",
+  "life.clothing.ro_0280_a2": "وشاح",
+  "life.clothing.ro_0281_a2": "قفاز",
+  "life.clothing.ro_0282_a2": "حزام",
+  "life.clothing.ro_0283_a2": "حقيبة",
+  "life.clothing.ro_0284_a2": "نظارة",
+  "life.clothing.ro_0285_a2": "نعل",
+  "life.clothing.ro_0286_a2": "حذاء",
+  "life.clothing.ro_0287_a2": "بيجامة",
+  "life.clothing.ro_0288_a2": "ربطة عنق",
+  "life.clothing.ro_0336_b1": "معطف مطر",
+  "life.clothing.ro_0337_b1": "بدلة رياضية",
+  "life.clothing.ro_0338_b1": "زر",
+  "life.clothing.ro_0339_b1": "سحاب",
+  "life.clothing.ro_0340_b1": "جيب",
+  "life.clothing.ro_0341_b1": "ياقة",
+  "life.clothing.ro_0342_b1": "كفة",
+  "life.clothing.ro_0343_b1": "مقاس",
+  "life.clothing.ro_0344_b1": "يلبس",
+  "life.clothing.ro_0874_a1": "قميص رسمي",
+  "life.clothing.ro_0875_a1": "بنطال",
+  "life.clothing.ro_0876_a1": "حذاء جلدي",
+  "life.clothing.ro_0877_a1": "جورب قطني",
+  "life.clothing.ro_0878_a1": "معطف شتوي",
+  "life.clothing.ro_0879_a1": "جاكيت خفيف",
+  "life.clothing.ro_0880_a1": "قبعة دافئة",
+  "life.clothing.ro_0881_a1": "فستان صيفي",
+  "life.clothing.ro_0882_a1": "تنورة قصيرة",
+  "life.clothing.ro_0883_a1": "قميص رياضي",
+  "life.clothing.ro_0884_a1": "ملابس يومية",
+  "life.clothing.ro_0949_a2": "سترة دافئة",
+  "life.clothing.ro_0950_a2": "وشاح صوف",
+  "life.clothing.ro_0951_a2": "قفاز شتوي",
+  "life.clothing.ro_0952_a2": "حزام جلدي",
+  "life.clothing.ro_0953_a2": "حقيبة كتف",
+  "life.clothing.ro_0954_a2": "نظارة شمسية",
+  "life.clothing.ro_0955_a2": "نعل قطني",
+  "life.clothing.ro_0956_a2": "حذاء عالي",
+  "life.clothing.ro_0957_a2": "بيجامة مريحة",
+  "life.clothing.ro_0958_a2": "ربطة عنق حرير",
+  "life.clothing.ro_1018_b1": "معطف مطر",
+  "life.clothing.ro_1019_b1": "بدلة رياضية",
+  "life.clothing.ro_1020_b1": "زر صغير",
+  "life.clothing.ro_1021_b1": "سحاب معدني",
+  "life.clothing.ro_1022_b1": "جيب جانبي",
+  "life.clothing.ro_1023_b1": "ياقة قميص",
+  "life.clothing.ro_1025_b1": "مقاس الحذاء",
+  "life.clothing.ro_1026_b1": "يلبس معطف سميك",
+  "life.clothing.ro_1750_a1": "سترة دافئة ناعمة",
+  "life.clothing.ro_1751_a1": "قميص خفيف بارد",
+  "life.clothing.ro_1814_a2": "سترة صوف سميكة",
+  "life.clothing.ro_1824_a2": "أحذية جري خفيفة",
+  "life.clothing.ro_1825_a2": "جاكيت جلد كلاسيكي",
+  "life.clothing.ro_6075_a1": "سترة دافئة ناعمة",
+  "life.family_traits.ro_0238_a1": "عائلة",
+  "life.family_traits.ro_0239_a1": "أم",
+  "life.family_traits.ro_0240_a1": "أب",
+  "life.family_traits.ro_0241_a1": "أخ",
+  "life.family_traits.ro_0242_a1": "أخت",
+  "life.family_traits.ro_0243_a1": "ابن",
+  "life.family_traits.ro_0244_a1": "ابنة",
   "study_and_work.career_and_travel.ro_businesstrip_01": "رحلة عمل",
   "study_and_work.career_and_travel.ro_contract_01": "عقد عمل",
   "study_and_work.career_and_travel.ro_interview_01": "مقابلة عمل",
@@ -1323,6 +1424,11 @@
    "en": "cut grass",
    "hi": "कटी घास"
   },
+  "home.garden_clean.ro_1636_a2": {
+   "ar": "نبات زينة وعاء",
+   "en": "potted decorative plant",
+   "hi": "सजावटी गमला पौधा"
+  },
   "home.kitchen.ro_0016": {
    "ar": "سكين",
    "en": "knife",
@@ -1343,6 +1449,11 @@
    "en": "dining table",
    "hi": "भोजन मेज"
   },
+  "home.kitchen.ro_0083": {
+   "ar": "مطحنة",
+   "en": "grinder",
+   "hi": "ग्राइंडर"
+  },
   "home.kitchen.ro_0087": {
    "ar": "منديل",
    "en": "napkin",
@@ -1357,6 +1468,11 @@
    "ar": "منخل",
    "en": "sieve",
    "hi": "छलनी"
+  },
+  "home.kitchen.ro_0142": {
+   "ar": "عصارة",
+   "en": "juicer",
+   "hi": "जूसर"
   },
   "home.kitchen.ro_0143": {
    "ar": "مريول مطبخ",
@@ -1563,6 +1679,16 @@
    "en": "furniture",
    "hi": "फर्नीचर"
   },
+  "home.living.ro_0162": {
+   "ar": "شمعدان",
+   "en": "candelabra",
+   "hi": "कैंडलाब्रा"
+  },
+  "home.living.ro_0163": {
+   "ar": "مدفأة",
+   "en": "fireplace",
+   "hi": "फायरप्लेस"
+  },
   "home.living.ro_0165": {
    "ar": "قاعة",
    "en": "hall",
@@ -1577,6 +1703,11 @@
    "ar": "حافة النافذة",
    "en": "window sill",
    "hi": "खिड़की की चौखट"
+  },
+  "home.living.ro_0168": {
+   "ar": "مرحبا بالمنزل",
+   "en": "welcome home",
+   "hi": "स्वागत घर"
   },
   "home.living.ro_0743_a1": {
    "ar": "غرفة المعيشة",
@@ -1768,6 +1899,11 @@
    "en": "finger",
    "hi": "उंगली"
   },
+  "life.body_health.ro_0293_a2": {
+   "ar": "ساق",
+   "en": "leg",
+   "hi": "पैर"
+  },
   "life.body_health.ro_0294_a2": {
    "ar": "ركبة",
    "en": "knee",
@@ -1847,6 +1983,499 @@
    "ar": "العين اليمنى",
    "en": "right eye",
    "hi": "दाहिनी आंख"
+  },
+  "life.body_health.ro_0889_a1": {
+   "ar": "الأذن اليسرى",
+   "en": "left ear",
+   "hi": "बायाँ कान"
+  },
+  "life.body_health.ro_0890_a1": {
+   "ar": "طرف الأنف",
+   "en": "nose tip",
+   "hi": "नाक की नोक"
+  },
+  "life.body_health.ro_0891_a1": {
+   "ar": "تجويف الفم",
+   "en": "oral cavity",
+   "hi": "मुंह की गुहा"
+  },
+  "life.body_health.ro_0892_a1": {
+   "ar": "راحة اليد",
+   "en": "hand palm",
+   "hi": "हथेली"
+  },
+  "life.body_health.ro_0893_a1": {
+   "ar": "باطن القدم",
+   "en": "foot sole",
+   "hi": "पैर का तलवा"
+  },
+  "life.body_health.ro_0894_a1": {
+   "ar": "نبض القلب",
+   "en": "heartbeat",
+   "hi": "दिल की धड़कन"
+  },
+  "life.body_health.ro_0895_a1": {
+   "ar": "السن الأمامي",
+   "en": "front tooth",
+   "hi": "सामने का दांत"
+  },
+  "life.body_health.ro_0896_a1": {
+   "ar": "شعرة",
+   "en": "hair strand",
+   "hi": "बाल का रेशा"
+  },
+  "life.body_health.ro_0897_a1": {
+   "ar": "حالة صحية",
+   "en": "health condition",
+   "hi": "स्वास्थ्य स्थिति"
+  },
+  "life.body_health.ro_0961_a2": {
+   "ar": "ملامح الوجه",
+   "en": "facial features",
+   "hi": "चेहरे की विशेषताएं"
+  },
+  "life.body_health.ro_0962_a2": {
+   "ar": "عضلة الرقبة",
+   "en": "neck muscle",
+   "hi": "गर्दन की मांसपेशी"
+  },
+  "life.body_health.ro_0963_a2": {
+   "ar": "عظمة الكتف",
+   "en": "shoulder bone",
+   "hi": "कंधे की हड्डी"
+  },
+  "life.body_health.ro_0964_a2": {
+   "ar": "الإصبع السبابة",
+   "en": "index finger",
+   "hi": "तर्जनी"
+  },
+  "life.body_health.ro_0966_a2": {
+   "ar": "مفصل الركبة",
+   "en": "knee joint",
+   "hi": "घुटने का जोड़"
+  },
+  "life.body_health.ro_0968_a2": {
+   "ar": "الجهاز الهضمي",
+   "en": "digestive system",
+   "hi": "पाचन तंत्र"
+  },
+  "life.body_health.ro_0969_a2": {
+   "ar": "قرص دوائي",
+   "en": "medicinal tablet",
+   "hi": "दवा की गोली"
+  },
+  "life.body_health.ro_0970_a2": {
+   "ar": "طبيب العائلة",
+   "en": "family doctor",
+   "hi": "पारिवारिक डॉक्टर"
+  },
+  "life.body_health.ro_1030_b1": {
+   "ar": "درجة حرارة عالية",
+   "en": "high temperature",
+   "hi": "उच्च तापमान"
+  },
+  "life.body_health.ro_1031_b1": {
+   "ar": "سعال جاف",
+   "en": "dry cough",
+   "hi": "सूखी खांसी"
+  },
+  "life.body_health.ro_1032_b1": {
+   "ar": "أنف مسدود",
+   "en": "stuffy nose",
+   "hi": "बंद नाक"
+  },
+  "life.body_health.ro_1033_b1": {
+   "ar": "قسم المستشفى",
+   "en": "hospital ward",
+   "hi": "अस्पताल वार्ड"
+  },
+  "life.body_health.ro_1035_b1": {
+   "ar": "تعليمات الدواء",
+   "en": "medication instructions",
+   "hi": "दवा के निर्देश"
+  },
+  "life.body_health.ro_1036_b1": {
+   "ar": "مفصل المرفق",
+   "en": "elbow joint",
+   "hi": "कोहनी का जोड़"
+  },
+  "life.body_health.ro_1037_b1": {
+   "ar": "بصحة تامة",
+   "en": "fully healthy",
+   "hi": "पूरी तरह स्वस्थ"
+  },
+  "life.body_health.ro_1763_a1": {
+   "ar": "يد قوية صحية",
+   "en": "strong healthy hand",
+   "hi": "मजबूत स्वस्थ हाथ"
+  },
+  "life.body_health.ro_1764_a1": {
+   "ar": "نبض هادئ طبيعي",
+   "en": "calm normal pulse",
+   "hi": "शांत सामान्य नाड़ी"
+  },
+  "life.body_health.ro_1836_a2": {
+   "ar": "نوم عميق مريح",
+   "en": "deep restful sleep",
+   "hi": "गहरी आरामदायक नींद"
+  },
+  "life.body_health.ro_1837_a2": {
+   "ar": "صحة بدنية جيدة",
+   "en": "good physical health",
+   "hi": "अच्छा शारीरिक स्वास्थ्य"
+  },
+  "life.clothing.ro_0216_a1": {
+   "ar": "قميص",
+   "en": "shirt",
+   "hi": "शर्ट"
+  },
+  "life.clothing.ro_0217_a1": {
+   "ar": "بنطال",
+   "en": "pants",
+   "hi": "पैंट"
+  },
+  "life.clothing.ro_0219_a1": {
+   "ar": "جورب",
+   "en": "sock",
+   "hi": "मोजा"
+  },
+  "life.clothing.ro_0220_a1": {
+   "ar": "معطف",
+   "en": "coat",
+   "hi": "कोट"
+  },
+  "life.clothing.ro_0221_a1": {
+   "ar": "سترة",
+   "en": "jacket",
+   "hi": "जैकेट"
+  },
+  "life.clothing.ro_0222_a1": {
+   "ar": "قبعة",
+   "en": "hat",
+   "hi": "टोपी"
+  },
+  "life.clothing.ro_0223_a1": {
+   "ar": "فستان",
+   "en": "dress",
+   "hi": "पोशाक"
+  },
+  "life.clothing.ro_0224_a1": {
+   "ar": "تنورة",
+   "en": "skirt",
+   "hi": "स्कर्ट"
+  },
+  "life.clothing.ro_0225_a1": {
+   "ar": "تيشيرت",
+   "en": "t-shirt",
+   "hi": "टी-शर्ट"
+  },
+  "life.clothing.ro_0226_a1": {
+   "ar": "ملابس",
+   "en": "clothes",
+   "hi": "कपड़े"
+  },
+  "life.clothing.ro_0279_a2": {
+   "ar": "سترة صوفية",
+   "en": "sweater",
+   "hi": "स्वेटर"
+  },
+  "life.clothing.ro_0280_a2": {
+   "ar": "وشاح",
+   "en": "scarf",
+   "hi": "स्कार्फ"
+  },
+  "life.clothing.ro_0281_a2": {
+   "ar": "قفاز",
+   "en": "glove",
+   "hi": "दस्ताना"
+  },
+  "life.clothing.ro_0282_a2": {
+   "ar": "حزام",
+   "en": "belt",
+   "hi": "बेल्ट"
+  },
+  "life.clothing.ro_0283_a2": {
+   "ar": "حقيبة",
+   "en": "bag",
+   "hi": "बैग"
+  },
+  "life.clothing.ro_0284_a2": {
+   "ar": "نظارة",
+   "en": "glasses",
+   "hi": "चश्मा"
+  },
+  "life.clothing.ro_0285_a2": {
+   "ar": "نعل",
+   "en": "slipper",
+   "hi": "चप्पल"
+  },
+  "life.clothing.ro_0286_a2": {
+   "ar": "حذاء",
+   "en": "boot",
+   "hi": "बूट"
+  },
+  "life.clothing.ro_0287_a2": {
+   "ar": "بيجامة",
+   "en": "pajamas",
+   "hi": "पजामा"
+  },
+  "life.clothing.ro_0288_a2": {
+   "ar": "ربطة عنق",
+   "en": "tie",
+   "hi": "टाई"
+  },
+  "life.clothing.ro_0336_b1": {
+   "ar": "معطف مطر",
+   "en": "raincoat",
+   "hi": "रेनकोट"
+  },
+  "life.clothing.ro_0337_b1": {
+   "ar": "بدلة رياضية",
+   "en": "tracksuit",
+   "hi": "ट्रैकसूट"
+  },
+  "life.clothing.ro_0338_b1": {
+   "ar": "زر",
+   "en": "button",
+   "hi": "बटन"
+  },
+  "life.clothing.ro_0339_b1": {
+   "ar": "سحاب",
+   "en": "zipper",
+   "hi": "ज़िपर"
+  },
+  "life.clothing.ro_0340_b1": {
+   "ar": "جيب",
+   "en": "pocket",
+   "hi": "जेब"
+  },
+  "life.clothing.ro_0341_b1": {
+   "ar": "ياقة",
+   "en": "collar",
+   "hi": "कॉलर"
+  },
+  "life.clothing.ro_0342_b1": {
+   "ar": "كفة",
+   "en": "cuff",
+   "hi": "कफ"
+  },
+  "life.clothing.ro_0343_b1": {
+   "ar": "مقاس",
+   "en": "size",
+   "hi": "आकार"
+  },
+  "life.clothing.ro_0344_b1": {
+   "ar": "يلبس",
+   "en": "dress",
+   "hi": "पहनना"
+  },
+  "life.clothing.ro_0874_a1": {
+   "ar": "قميص رسمي",
+   "en": "dress shirt",
+   "hi": "ड्रेस शर्ट"
+  },
+  "life.clothing.ro_0875_a1": {
+   "ar": "بنطال",
+   "en": "trousers",
+   "hi": "पतलून"
+  },
+  "life.clothing.ro_0876_a1": {
+   "ar": "حذاء جلدي",
+   "en": "leather shoe",
+   "hi": "चमड़े का जूता"
+  },
+  "life.clothing.ro_0877_a1": {
+   "ar": "جورب قطني",
+   "en": "cotton sock",
+   "hi": "सूती मोजा"
+  },
+  "life.clothing.ro_0878_a1": {
+   "ar": "معطف شتوي",
+   "en": "winter coat",
+   "hi": "सर्दी का कोट"
+  },
+  "life.clothing.ro_0879_a1": {
+   "ar": "جاكيت خفيف",
+   "en": "light jacket",
+   "hi": "हल्की जैकेट"
+  },
+  "life.clothing.ro_0880_a1": {
+   "ar": "قبعة دافئة",
+   "en": "warm hat",
+   "hi": "गर्म टोपी"
+  },
+  "life.clothing.ro_0881_a1": {
+   "ar": "فستان صيفي",
+   "en": "summer dress",
+   "hi": "गर्मी की पोशाक"
+  },
+  "life.clothing.ro_0882_a1": {
+   "ar": "تنورة قصيرة",
+   "en": "short skirt",
+   "hi": "छोटी स्कर्ट"
+  },
+  "life.clothing.ro_0883_a1": {
+   "ar": "قميص رياضي",
+   "en": "sports shirt",
+   "hi": "स्पोर्ट्स शर्ट"
+  },
+  "life.clothing.ro_0884_a1": {
+   "ar": "ملابس يومية",
+   "en": "everyday clothes",
+   "hi": "रोज़मर्रा के कपड़े"
+  },
+  "life.clothing.ro_0949_a2": {
+   "ar": "سترة دافئة",
+   "en": "warm sweater",
+   "hi": "गर्म स्वेटर"
+  },
+  "life.clothing.ro_0950_a2": {
+   "ar": "وشاح صوف",
+   "en": "wool scarf",
+   "hi": "ऊनी स्कार्फ"
+  },
+  "life.clothing.ro_0951_a2": {
+   "ar": "قفاز شتوي",
+   "en": "winter glove",
+   "hi": "सर्दी का दस्ताना"
+  },
+  "life.clothing.ro_0952_a2": {
+   "ar": "حزام جلدي",
+   "en": "leather belt",
+   "hi": "चमड़े की बेल्ट"
+  },
+  "life.clothing.ro_0953_a2": {
+   "ar": "حقيبة كتف",
+   "en": "shoulder bag",
+   "hi": "कंधे का बैग"
+  },
+  "life.clothing.ro_0954_a2": {
+   "ar": "نظارة شمسية",
+   "en": "sunglasses",
+   "hi": "धूप का चश्मा"
+  },
+  "life.clothing.ro_0955_a2": {
+   "ar": "نعل قطني",
+   "en": "cotton slipper",
+   "hi": "सूती चप्पल"
+  },
+  "life.clothing.ro_0956_a2": {
+   "ar": "حذاء عالي",
+   "en": "high boot",
+   "hi": "ऊंचा बूट"
+  },
+  "life.clothing.ro_0957_a2": {
+   "ar": "بيجامة مريحة",
+   "en": "comfortable pajamas",
+   "hi": "आरामदायक पजामा"
+  },
+  "life.clothing.ro_0958_a2": {
+   "ar": "ربطة عنق حرير",
+   "en": "silk tie",
+   "hi": "रेशमी टाई"
+  },
+  "life.clothing.ro_1018_b1": {
+   "ar": "معطف مطر",
+   "en": "raincoat",
+   "hi": "रेनकोट"
+  },
+  "life.clothing.ro_1019_b1": {
+   "ar": "بدلة رياضية",
+   "en": "sports tracksuit",
+   "hi": "स्पोर्ट्स ट्रैकसूट"
+  },
+  "life.clothing.ro_1020_b1": {
+   "ar": "زر صغير",
+   "en": "small button",
+   "hi": "छोटा बटन"
+  },
+  "life.clothing.ro_1021_b1": {
+   "ar": "سحاب معدني",
+   "en": "metal zipper",
+   "hi": "धातु ज़िपर"
+  },
+  "life.clothing.ro_1022_b1": {
+   "ar": "جيب جانبي",
+   "en": "side pocket",
+   "hi": "साइड जेब"
+  },
+  "life.clothing.ro_1023_b1": {
+   "ar": "ياقة قميص",
+   "en": "shirt collar",
+   "hi": "शर्ट का कॉलर"
+  },
+  "life.clothing.ro_1025_b1": {
+   "ar": "مقاس الحذاء",
+   "en": "shoe size",
+   "hi": "जूते का आकार"
+  },
+  "life.clothing.ro_1026_b1": {
+   "ar": "يلبس معطف سميك",
+   "en": "wear thick coat",
+   "hi": "मोटा कोट पहनना"
+  },
+  "life.clothing.ro_1750_a1": {
+   "ar": "سترة دافئة ناعمة",
+   "en": "soft warm sweater",
+   "hi": "मुलायम गर्म स्वेटर"
+  },
+  "life.clothing.ro_1751_a1": {
+   "ar": "قميص خفيف بارد",
+   "en": "light cool shirt",
+   "hi": "हल्की ठंडी शर्ट"
+  },
+  "life.clothing.ro_1814_a2": {
+   "ar": "سترة صوف سميكة",
+   "en": "thick wool sweater",
+   "hi": "मोटा ऊनी स्वेटर"
+  },
+  "life.clothing.ro_1824_a2": {
+   "ar": "أحذية جري خفيفة",
+   "en": "light running shoes"
+  },
+  "life.clothing.ro_1825_a2": {
+   "ar": "جاكيت جلد كلاسيكي",
+   "en": "classic leather jacket"
+  },
+  "life.clothing.ro_6075_a1": {
+   "ar": "سترة دافئة ناعمة",
+   "en": "warm soft sweater",
+   "hi": "गर्म मुलायम स्वेटर"
+  },
+  "life.family_traits.ro_0238_a1": {
+   "ar": "عائلة",
+   "en": "family",
+   "hi": "परिवार"
+  },
+  "life.family_traits.ro_0239_a1": {
+   "ar": "أم",
+   "en": "mother",
+   "hi": "माँ"
+  },
+  "life.family_traits.ro_0240_a1": {
+   "ar": "أب",
+   "en": "father",
+   "hi": "पिता"
+  },
+  "life.family_traits.ro_0241_a1": {
+   "ar": "أخ",
+   "en": "brother",
+   "hi": "भाई"
+  },
+  "life.family_traits.ro_0242_a1": {
+   "ar": "أخت",
+   "en": "sister",
+   "hi": "बहन"
+  },
+  "life.family_traits.ro_0243_a1": {
+   "ar": "ابن",
+   "en": "son",
+   "hi": "बेटा"
+  },
+  "life.family_traits.ro_0244_a1": {
+   "ar": "ابنة",
+   "en": "daughter",
+   "hi": "बेटी"
   }
  },
  "items": {
