@@ -76,7 +76,7 @@ jobs:
         done\necho \"::warning::could not push; the next hour retries\"\n"
   next-round:
     needs: packs
-    if: ${{ always() && github.repository == 'moaz76943-creator/future-2035-productivity-os' }}
+    if: ${{ !cancelled() && github.repository == 'moaz76943-creator/future-2035-productivity-os' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
