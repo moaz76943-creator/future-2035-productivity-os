@@ -35,6 +35,7 @@
   "home.appliances.fa_0121_a2": "صانعة قهوة",
   "home.appliances.fa_0122": "جهاز تحكم",
   "home.appliances.fa_0123": "مقبس كهرباء",
+  "home.appliances.fa_0124": "مصباح كهربائي",
   "home.appliances.fa_0169": "شفاط مطبخ",
   "home.appliances.fa_0170": "مجفف ملابس",
   "home.appliances.fa_0170_b1": "مجفف ملابس",
@@ -56,8 +57,233 @@
   "home.appliances.fa_0787_a1": "مروحة مكتبية",
   "home.appliances.fa_0788_a1": "مكنسة كهربائية للغرفة",
   "home.appliances.fa_0855_a2": "ميكروويف صغير",
+  "home.appliances.fa_0856_a2": "غلاية كهربائية",
   "home.appliances.fa_0857_a2": "خلاط طعام",
-  "home.appliances.fa_0858_a2": "محمصة خبز"
+  "home.appliances.fa_0858_a2": "محمصة خبز",
+  "home.appliances.fa_0859_a2": "مجفف شعر",
+  "home.appliances.fa_0860_a2": "صانعة قهوة منزلية",
+  "home.appliances.fa_0861_a2": "جهاز تحكم تلفاز",
+  "home.appliances.fa_0862_a2": "مقبس جداري",
+  "home.appliances.fa_0863_a2": "مصباح موفر للطاقة",
+  "home.appliances.fa_0864_a2": "صانعة شاي كهربائية",
+  "home.appliances.fa_0865_a2": "عصارة منزلية",
+  "home.appliances.fa_1633_a2": "صانعة شاي تلقائية",
+  "home.appliances.fa_1634_a2": "عصارة فواكه طازجة",
+  "home.bathroom.fa_0021": "حمام",
+  "home.bathroom.fa_0022": "صابون",
+  "home.bathroom.fa_0023": "منشفة",
+  "home.bathroom.fa_0024": "فرشاة أسنان",
+  "home.bathroom.fa_0025": "معجون أسنان",
+  "home.bathroom.fa_0026": "شامبو",
+  "home.bathroom.fa_0027": "مرآة",
+  "home.bathroom.fa_0028": "مغسلة",
+  "home.bathroom.fa_0029": "صنبور",
+  "home.bathroom.fa_0030": "دش",
+  "home.bathroom.fa_0089": "مشط",
+  "home.bathroom.fa_0090": "ليفة استحمام",
+  "home.bathroom.fa_0091": "حوض استحمام",
+  "home.bathroom.fa_0092": "ورق تواليت",
+  "home.bathroom.fa_0093": "روب استحمام",
+  "home.bathroom.fa_0093_a2": "روب استحمام",
+  "home.bathroom.fa_0094": "صابون يدين سائل",
+  "home.bathroom.fa_0095": "سجادة حمام",
+  "home.bathroom.fa_0096": "سلة غسيل",
+  "home.bathroom.fa_0097": "كريم مرطب",
+  "home.bathroom.fa_0097_a2": "كريم مرطب",
+  "home.bathroom.fa_0148": "بلسم شعر",
+  "home.bathroom.fa_0148_b1": "بلسم شعر",
+  "home.bathroom.fa_0149": "خيط أسنان",
+  "home.bathroom.fa_0150": "قصافة أظافر",
+  "home.bathroom.fa_0150_b1": "قصافة أظافر",
+  "home.bathroom.fa_0151": "رف حمام",
+  "home.bathroom.fa_0152": "بالوعة",
+  "home.bathroom.fa_0153": "صحن صابون",
+  "home.bathroom.fa_0154": "غسل اليدين",
+  "home.bathroom.fa_0745_a1": "غرفة غسيل",
+  "home.bathroom.fa_0747_a1": "منشفة وجه",
+  "home.bathroom.fa_0748_a1": "كوب فرشاة أسنان",
+  "home.bathroom.fa_0749_a1": "أنبوب معجون أسنان",
+  "home.bathroom.fa_0750_a1": "زجاجة شامبو",
+  "home.bathroom.fa_0751_a1": "مرآة حائط",
+  "home.bathroom.fa_0752_a1": "مغسلة يدين",
+  "home.bathroom.fa_0753_a1": "صنبور ماء بارد",
+  "home.bathroom.fa_0754_a1": "رأس الدش",
+  "home.bathroom.fa_0755_a1": "فرشاة أسنان ناعمة",
+  "home.bathroom.fa_0822_a2": "مشط شعر",
+  "home.bathroom.fa_0823_a2": "إسفنجة استحمام",
+  "home.bathroom.fa_0824_a2": "حوض استحمام واسع",
+  "home.bathroom.fa_0825_a2": "لفة ورق تواليت",
+  "home.bathroom.fa_0826_a2": "منشفة استحمام كبيرة",
+  "home.bathroom.fa_0827_a2": "موزع صابون سائل",
+  "home.bathroom.fa_0828_a2": "سجادة أرضية حمام",
+  "home.bathroom.fa_0829_a2": "كيس ملابس متسخة",
+  "home.bathroom.fa_0830_a2": "كريم اليدين",
+  "home.bathroom.fa_0831_a2": "صابون سائل",
+  "home.bathroom.fa_0832_a2": "حوض استحمام",
+  "home.bathroom.fa_0895_b1": "غسول الفم",
+  "home.bathroom.fa_0896_b1": "مبرد أظافر",
+  "home.bathroom.fa_0897_b1": "ملقط صغير",
+  "home.bathroom.fa_0898_b1": "خزانة الحمام",
+  "home.bathroom.fa_0900_b1": "حامل مناشف جداري",
+  "home.bathroom.fa_0902_b1": "رف الحمام",
+  "home.bathroom.fa_0903_b1": "ستارة الحمام",
+  "home.bedroom.fa_0031": "غرفة النوم",
+  "home.bedroom.fa_0032": "سرير",
+  "home.bedroom.fa_0033": "وسادة",
+  "home.bedroom.fa_0034": "بطانية",
+  "home.bedroom.fa_0035": "ملاءة",
+  "home.bedroom.fa_0036": "خزانة ملابس",
+  "home.bedroom.fa_0037": "مصباح ليلي",
+  "home.bedroom.fa_0038": "منبه",
+  "home.bedroom.fa_0038_a1": "منبه",
+  "home.bedroom.fa_0039": "ستارة",
+  "home.bedroom.fa_0040": "نوم",
+  "home.bedroom.fa_0098": "طاولة السرير",
+  "home.bedroom.fa_0099": "غطاء وسادة",
+  "home.bedroom.fa_0100": "مرتبة",
+  "home.bedroom.fa_0101": "علاقة ملابس",
+  "home.bedroom.fa_0101_a2": "علاقة ملابس",
+  "home.bedroom.fa_0102": "درج",
+  "home.bedroom.fa_0103": "مفرش سرير",
+  "home.bedroom.fa_0104": "خزانة أدراج",
+  "home.bedroom.fa_0105": "مهد",
+  "home.bedroom.fa_0106": "لحاف",
+  "home.bedroom.fa_0155": "طقم سرير",
+  "home.bedroom.fa_0156": "سرير بطابقين",
+  "home.bedroom.fa_0157": "وسادة طبية",
+  "home.bedroom.fa_0158": "لوح الرأس",
+  "home.bedroom.fa_0159": "أخذ قيلولة",
+  "home.bedroom.fa_0160": "ترتيب السرير",
+  "home.bedroom.fa_0161": "الاستيقاظ فجرا",
+  "home.bedroom.fa_0756_a1": "غرفة نوم هادئة",
+  "home.bedroom.fa_0758_a1": "وسادة ناعمة",
+  "home.bedroom.fa_0759_a1": "بطانية صوفية",
+  "home.bedroom.fa_0760_a1": "ملاءة قطنية",
+  "home.bedroom.fa_0761_a1": "خزانة ملابس",
+  "home.bedroom.fa_0762_a1": "ضوء ليلي خافت",
+  "home.bedroom.fa_0763_a1": "منبه رقمي",
+  "home.bedroom.fa_0764_a1": "ستارة سميكة",
+  "home.bedroom.fa_0765_a1": "هدوء الليل",
+  "home.bedroom.fa_0766_a1": "سرير استرخاء",
+  "home.bedroom.fa_0833_a2": "طاولة بجانب السرير",
+  "home.bedroom.fa_0834_a2": "غلاف وسادة",
+  "home.bedroom.fa_0835_a2": "مرتبة مريحة",
+  "home.bedroom.fa_0836_a2": "شماعة ملابس",
+  "home.bedroom.fa_0837_a2": "درج صغير",
+  "home.bedroom.fa_0838_a2": "غطاء لحاف",
+  "home.bedroom.fa_0839_a2": "خزانة منخفضة",
+  "home.bedroom.fa_0840_a2": "سرير طفل",
+  "home.bedroom.fa_0841_a2": "لحاف شتوي",
+  "home.bedroom.fa_0842_a2": "مرتبة ناعمة",
+  "home.bedroom.fa_0843_a2": "بطانية سميكة",
+  "home.bedroom.fa_0904_b1": "ملاءات وغطاء سرير",
+  "home.colors.fa_0001": "أحمر",
+  "home.colors.fa_0002": "أزرق",
+  "home.colors.fa_0003": "أخضر",
+  "home.colors.fa_0004": "أصفر",
+  "home.colors.fa_0005": "أبيض",
+  "home.colors.fa_0006": "أسود",
+  "home.colors.fa_0007": "برتقالي",
+  "home.colors.fa_0008": "بني",
+  "home.colors.fa_0008_a1": "بني",
+  "home.colors.fa_0009": "وردي",
+  "home.colors.fa_0010": "لون",
+  "home.colors.fa_0071": "رمادي",
+  "home.colors.fa_0072": "بنفسجي",
+  "home.colors.fa_0073": "أزرق سماوي",
+  "home.colors.fa_0074": "بيج",
+  "home.colors.fa_0075": "فيروزي",
+  "home.colors.fa_0075_a2": "فيروزي",
+  "home.colors.fa_0076": "ذهبي",
+  "home.colors.fa_0077": "فضي",
+  "home.colors.fa_0077_a2": "فضي",
+  "home.colors.fa_0078": "فاتح",
+  "home.colors.fa_0079": "داكن",
+  "home.colors.fa_0134": "قرمزي",
+  "home.colors.fa_0135": "ليلكي",
+  "home.colors.fa_0136": "زيتوني",
+  "home.colors.fa_0137": "كريمي",
+  "home.colors.fa_0138": "شفاف",
+  "home.colors.fa_0139": "مزخرف",
+  "home.colors.fa_0140": "باهت",
+  "home.colors.fa_0140_b1": "باهت",
+  "home.colors.fa_0723_a1": "أحمر داكن",
+  "home.colors.fa_0724_a1": "أزرق داكن",
+  "home.colors.fa_0725_a1": "أخضر فاتح",
+  "home.colors.fa_0726_a1": "أصفر ذهبي",
+  "home.colors.fa_0727_a1": "أبيض ناصع",
+  "home.colors.fa_0728_a1": "أسود فحمي",
+  "home.colors.fa_0729_a1": "برتقالي ساطع",
+  "home.colors.fa_0730_a1": "بني دافئ",
+  "home.colors.fa_0731_a1": "وردي ناعم",
+  "home.colors.fa_0732_a1": "درجة اللون",
+  "home.colors.fa_0733_a1": "لون أساسي",
+  "home.colors.fa_0800_a2": "رمادي داكن",
+  "home.colors.fa_0801_a2": "بنفسجي داكن",
+  "home.colors.fa_0802_a2": "أزرق بحري",
+  "home.colors.fa_0803_a2": "رملي",
+  "home.colors.fa_0804_a2": "أزرق فيروزي",
+  "home.colors.fa_0805_a2": "نحاسي",
+  "home.colors.fa_0806_a2": "معدني لامع",
+  "home.colors.fa_0807_a2": "متناسق الألوان",
+  "home.colors.fa_0808_a2": "متباين الألوان",
+  "home.colors.fa_0809_a2": "زيتوني اللون",
+  "home.colors.fa_0810_a2": "قرمزي داكن",
+  "home.colors.fa_0877_b1": "أحمر قرمزي",
+  "home.colors.fa_0878_b1": "لون الخزامى",
+  "home.colors.fa_0879_b1": "خوخي ناعم",
+  "home.colors.fa_0880_b1": "عاجي",
+  "home.colors.fa_0881_b1": "شبه شفاف",
+  "home.colors.fa_0884_b1": "مزيج الألوان",
+  "home.colors.fa_0885_b1": "طيف الألوان",
+  "home.colors.fa_1498_a1": "برتقالي زاهي",
+  "home.colors.fa_1502_a1": "أرجواني فاتح",
+  "home.colors.fa_1572_a2": "رملي فاتح",
+  "home.colors.fa_1573_a2": "فيروزي أزرق",
+  "home.colors.fa_1574_a2": "نحاسي لامع",
+  "home.colors.fa_1575_a2": "معدني لامع",
+  "home.colors.fa_1576_a2": "تناسق الألوان",
+  "home.colors.fa_1577_a2": "تباين الألوان",
+  "home.colors.fa_1578_a2": "أخضر زيتوني",
+  "home.garden_clean.fa_0061": "حديقة",
+  "home.garden_clean.fa_0062": "مكنسة يدوية",
+  "home.garden_clean.fa_0063": "دلو",
+  "home.garden_clean.fa_0064": "سلة المهملات",
+  "home.garden_clean.fa_0065": "ممسحة",
+  "home.garden_clean.fa_0066": "قماشة التنظيف",
+  "home.garden_clean.fa_0067": "مسحوق الغسيل",
+  "home.garden_clean.fa_0068": "أصيص صغير",
+  "home.garden_clean.fa_0069": "خرطوم المياه",
+  "home.garden_clean.fa_0070": "نظيف",
+  "home.garden_clean.fa_0125": "مجرفة القمامة",
+  "home.garden_clean.fa_0125_a2": "مجرفة القمامة",
+  "home.garden_clean.fa_0126": "كيس القمامة",
+  "home.garden_clean.fa_0127": "إسفنجة الأطباق",
+  "home.garden_clean.fa_0129": "مجرفة صغيرة",
+  "home.garden_clean.fa_0130": "مشط الحديقة",
+  "home.garden_clean.fa_0130_a2": "مشط الحديقة",
+  "home.garden_clean.fa_0131": "عشب الفناء",
+  "home.garden_clean.fa_0132": "سياج الحديقة",
+  "home.garden_clean.fa_0133": "قفازات التنظيف",
+  "home.garden_clean.fa_0177": "مقص الحديقة",
+  "home.garden_clean.fa_0178": "عربة يد",
+  "home.garden_clean.fa_0179": "سماد طبيعي",
+  "home.garden_clean.fa_0180": "منظف الزجاج",
+  "home.garden_clean.fa_0180_b1": "منظف الزجاج",
+  "home.garden_clean.fa_0181": "مسح الغبار",
+  "home.garden_clean.fa_0789_a1": "حديقة منزلية",
+  "home.garden_clean.fa_0790_a1": "مكنسة قش",
+  "home.garden_clean.fa_0791_a1": "دلو بلاستيكي",
+  "home.garden_clean.fa_0792_a1": "سلة مهملات صغيرة",
+  "home.garden_clean.fa_0793_a1": "ممسحة الأرضية",
+  "home.garden_clean.fa_0794_a1": "قماش تنظيف جاف",
+  "home.garden_clean.fa_0796_a1": "أصيص فخاري",
+  "home.garden_clean.fa_0797_a1": "خرطوم الري",
+  "home.garden_clean.fa_0798_a1": "نظيف تماما",
+  "home.garden_clean.fa_0799_a1": "شجرة الفناء",
+  "home.garden_clean.fa_0866_a2": "مجرفة يدوية",
+  "home.garden_clean.fa_0867_a2": "كيس قمامة كبير",
+  "home.garden_clean.fa_0868_a2": "إسفنجة التنظيف"
  },
  "gloss": {
   "advanced_topics.society_and_tech.fa_b2_adv_soc_001": {
@@ -235,6 +461,11 @@
    "en": "power outlet",
    "hi": "बिजली का सॉकेट"
   },
+  "home.appliances.fa_0124": {
+   "ar": "مصباح كهربائي",
+   "en": "light bulb",
+   "hi": "बिजली का बल्ब"
+  },
   "home.appliances.fa_0169": {
    "ar": "شفاط مطبخ",
    "en": "kitchen hood",
@@ -340,6 +571,11 @@
    "en": "small microwave",
    "hi": "छोटा माइक्रोवेव"
   },
+  "home.appliances.fa_0856_a2": {
+   "ar": "غلاية كهربائية",
+   "en": "electric kettle",
+   "hi": "बिजली की केतली"
+  },
   "home.appliances.fa_0857_a2": {
    "ar": "خلاط طعام",
    "en": "food blender",
@@ -349,6 +585,1126 @@
    "ar": "محمصة خبز",
    "en": "bread toaster",
    "hi": "ब्रेड टोस्टर"
+  },
+  "home.appliances.fa_0859_a2": {
+   "ar": "مجفف شعر",
+   "en": "hair dryer",
+   "hi": "बाल सुखाने वाला"
+  },
+  "home.appliances.fa_0860_a2": {
+   "ar": "صانعة قهوة منزلية",
+   "en": "home coffee maker",
+   "hi": "घरेलू कॉफी मशीन"
+  },
+  "home.appliances.fa_0861_a2": {
+   "ar": "جهاز تحكم تلفاز",
+   "en": "tv remote",
+   "hi": "टीवी रिमोट"
+  },
+  "home.appliances.fa_0862_a2": {
+   "ar": "مقبس جداري",
+   "en": "wall outlet",
+   "hi": "दीवार का सॉकेट"
+  },
+  "home.appliances.fa_0863_a2": {
+   "ar": "مصباح موفر للطاقة",
+   "en": "energy saving bulb",
+   "hi": "बचत वाला बल्ब"
+  },
+  "home.appliances.fa_0864_a2": {
+   "ar": "صانعة شاي كهربائية",
+   "en": "electric tea maker",
+   "hi": "बिजली चाय मशीन"
+  },
+  "home.appliances.fa_0865_a2": {
+   "ar": "عصارة منزلية",
+   "en": "home juicer",
+   "hi": "घरेलू रस मशीन"
+  },
+  "home.appliances.fa_1633_a2": {
+   "ar": "صانعة شاي تلقائية",
+   "en": "automatic tea maker",
+   "hi": "स्वचालित चाय मशीन"
+  },
+  "home.appliances.fa_1634_a2": {
+   "ar": "عصارة فواكه طازجة",
+   "en": "fresh fruit juicer",
+   "hi": "ताजे फल मशीन"
+  },
+  "home.bathroom.fa_0021": {
+   "ar": "حمام",
+   "en": "bathroom",
+   "hi": "स्नानघर"
+  },
+  "home.bathroom.fa_0022": {
+   "ar": "صابون",
+   "en": "soap",
+   "hi": "साबुन"
+  },
+  "home.bathroom.fa_0023": {
+   "ar": "منشفة",
+   "en": "towel",
+   "hi": "तौलिया"
+  },
+  "home.bathroom.fa_0024": {
+   "ar": "فرشاة أسنان",
+   "en": "toothbrush",
+   "hi": "दांत का ब्रश"
+  },
+  "home.bathroom.fa_0025": {
+   "ar": "معجون أسنان",
+   "en": "toothpaste",
+   "hi": "दंत मंजन"
+  },
+  "home.bathroom.fa_0026": {
+   "ar": "شامبو",
+   "en": "shampoo",
+   "hi": "शैम्पू"
+  },
+  "home.bathroom.fa_0027": {
+   "ar": "مرآة",
+   "en": "mirror",
+   "hi": "आईना"
+  },
+  "home.bathroom.fa_0028": {
+   "ar": "مغسلة",
+   "en": "washbasin",
+   "hi": "वॉशबेसिन"
+  },
+  "home.bathroom.fa_0029": {
+   "ar": "صنبور",
+   "en": "faucet",
+   "hi": "नल"
+  },
+  "home.bathroom.fa_0030": {
+   "ar": "دش",
+   "en": "shower",
+   "hi": "नहाने का फव्वारा"
+  },
+  "home.bathroom.fa_0089": {
+   "ar": "مشط",
+   "en": "comb",
+   "hi": "कंघी"
+  },
+  "home.bathroom.fa_0090": {
+   "ar": "ليفة استحمام",
+   "en": "bath sponge",
+   "hi": "नहाने का लूफा"
+  },
+  "home.bathroom.fa_0091": {
+   "ar": "حوض استحمام",
+   "en": "bathtub",
+   "hi": "नहाने का टब"
+  },
+  "home.bathroom.fa_0092": {
+   "ar": "ورق تواليت",
+   "en": "toilet paper",
+   "hi": "टॉयलेट पेपर"
+  },
+  "home.bathroom.fa_0093": {
+   "ar": "روب استحمام",
+   "en": "bathrobe",
+   "hi": "नहाने का चोगा"
+  },
+  "home.bathroom.fa_0093_a2": {
+   "ar": "روب استحمام",
+   "en": "bathrobe",
+   "hi": "नहाने का चोगा"
+  },
+  "home.bathroom.fa_0094": {
+   "ar": "صابون يدين سائل",
+   "en": "liquid hand soap",
+   "hi": "तरल साबुन"
+  },
+  "home.bathroom.fa_0095": {
+   "ar": "سجادة حمام",
+   "en": "bath mat",
+   "hi": "स्नानघर की चटाई"
+  },
+  "home.bathroom.fa_0096": {
+   "ar": "سلة غسيل",
+   "en": "laundry basket",
+   "hi": "कपड़ों की टोकरी"
+  },
+  "home.bathroom.fa_0097": {
+   "ar": "كريم مرطب",
+   "en": "moisturizing cream",
+   "hi": "नमी की क्रीम"
+  },
+  "home.bathroom.fa_0097_a2": {
+   "ar": "كريم مرطب",
+   "en": "moisturizing cream",
+   "hi": "नमी की क्रीम"
+  },
+  "home.bathroom.fa_0148": {
+   "ar": "بلسم شعر",
+   "en": "hair conditioner",
+   "hi": "बालों का कंडीशनर"
+  },
+  "home.bathroom.fa_0148_b1": {
+   "ar": "بلسم شعر",
+   "en": "hair conditioner",
+   "hi": "बालों का कंडीशनर"
+  },
+  "home.bathroom.fa_0149": {
+   "ar": "خيط أسنان",
+   "en": "dental floss",
+   "hi": "दांत का धागा"
+  },
+  "home.bathroom.fa_0150": {
+   "ar": "قصافة أظافر",
+   "en": "nail clipper",
+   "hi": "नाखून कटर"
+  },
+  "home.bathroom.fa_0150_b1": {
+   "ar": "قصافة أظافر",
+   "en": "nail clipper",
+   "hi": "नाखून कटर"
+  },
+  "home.bathroom.fa_0151": {
+   "ar": "رف حمام",
+   "en": "bathroom shelf",
+   "hi": "स्नानघर की शेल्फ"
+  },
+  "home.bathroom.fa_0152": {
+   "ar": "بالوعة",
+   "en": "drain",
+   "hi": "नाली"
+  },
+  "home.bathroom.fa_0153": {
+   "ar": "صحن صابون",
+   "en": "soap dish",
+   "hi": "साबुनदानी"
+  },
+  "home.bathroom.fa_0154": {
+   "ar": "غسل اليدين",
+   "en": "hand washing",
+   "hi": "हाथ धोना"
+  },
+  "home.bathroom.fa_0745_a1": {
+   "ar": "غرفة غسيل",
+   "en": "washroom",
+   "hi": "धोने का कमरा"
+  },
+  "home.bathroom.fa_0747_a1": {
+   "ar": "منشفة وجه",
+   "en": "face towel",
+   "hi": "चेहरे का तौलिया"
+  },
+  "home.bathroom.fa_0748_a1": {
+   "ar": "كوب فرشاة أسنان",
+   "en": "toothbrush cup",
+   "hi": "ब्रश का गिलास"
+  },
+  "home.bathroom.fa_0749_a1": {
+   "ar": "أنبوب معجون أسنان",
+   "en": "toothpaste tube",
+   "hi": "मंजन की ट्यूब"
+  },
+  "home.bathroom.fa_0750_a1": {
+   "ar": "زجاجة شامبو",
+   "en": "shampoo bottle",
+   "hi": "शैम्पू की बोतल"
+  },
+  "home.bathroom.fa_0751_a1": {
+   "ar": "مرآة حائط",
+   "en": "wall mirror",
+   "hi": "दीवार का आईना"
+  },
+  "home.bathroom.fa_0752_a1": {
+   "ar": "مغسلة يدين",
+   "en": "hand sink",
+   "hi": "हाथ का बेसिन"
+  },
+  "home.bathroom.fa_0753_a1": {
+   "ar": "صنبور ماء بارد",
+   "en": "cold water tap",
+   "hi": "ठंडा पानी नल"
+  },
+  "home.bathroom.fa_0754_a1": {
+   "ar": "رأس الدش",
+   "en": "shower head",
+   "hi": "नहाने का फव्वारा"
+  },
+  "home.bathroom.fa_0755_a1": {
+   "ar": "فرشاة أسنان ناعمة",
+   "en": "soft toothbrush",
+   "hi": "मुलायम दांत ब्रश"
+  },
+  "home.bathroom.fa_0822_a2": {
+   "ar": "مشط شعر",
+   "en": "hair comb",
+   "hi": "बालों की कंघी"
+  },
+  "home.bathroom.fa_0823_a2": {
+   "ar": "إسفنجة استحمام",
+   "en": "bath sponge",
+   "hi": "नहाने का स्पंज"
+  },
+  "home.bathroom.fa_0824_a2": {
+   "ar": "حوض استحمام واسع",
+   "en": "spacious bathtub",
+   "hi": "बड़ा स्नान टब"
+  },
+  "home.bathroom.fa_0825_a2": {
+   "ar": "لفة ورق تواليت",
+   "en": "toilet paper roll",
+   "hi": "टॉयलेट पेपर रोल"
+  },
+  "home.bathroom.fa_0826_a2": {
+   "ar": "منشفة استحمام كبيرة",
+   "en": "large bath towel",
+   "hi": "बड़ा नहाने तौलिया"
+  },
+  "home.bathroom.fa_0827_a2": {
+   "ar": "موزع صابون سائل",
+   "en": "soap dispenser",
+   "hi": "साबुन का पंप"
+  },
+  "home.bathroom.fa_0828_a2": {
+   "ar": "سجادة أرضية حمام",
+   "en": "bathroom floor mat",
+   "hi": "स्नानघर की चटाई"
+  },
+  "home.bathroom.fa_0829_a2": {
+   "ar": "كيس ملابس متسخة",
+   "en": "laundry bag",
+   "hi": "कपड़ों का थैला"
+  },
+  "home.bathroom.fa_0830_a2": {
+   "ar": "كريم اليدين",
+   "en": "hand cream",
+   "hi": "हाथ की क्रीम"
+  },
+  "home.bathroom.fa_0831_a2": {
+   "ar": "صابون سائل",
+   "en": "liquid soap",
+   "hi": "तरल साबुन"
+  },
+  "home.bathroom.fa_0832_a2": {
+   "ar": "حوض استحمام",
+   "en": "bathtub",
+   "hi": "नहाने का टब"
+  },
+  "home.bathroom.fa_0895_b1": {
+   "ar": "غسول الفم",
+   "en": "mouthwash",
+   "hi": "कुल्ले का घोल"
+  },
+  "home.bathroom.fa_0896_b1": {
+   "ar": "مبرد أظافر",
+   "en": "nail file",
+   "hi": "नाखून की रेती"
+  },
+  "home.bathroom.fa_0897_b1": {
+   "ar": "ملقط صغير",
+   "en": "small tweezers",
+   "hi": "छोटी चिमटी"
+  },
+  "home.bathroom.fa_0898_b1": {
+   "ar": "خزانة الحمام",
+   "en": "bathroom cabinet",
+   "hi": "गुसलखाने की अलमारी"
+  },
+  "home.bathroom.fa_0900_b1": {
+   "ar": "حامل مناشف جداري",
+   "en": "wall towel rack",
+   "hi": "दीवारी तौलिया स्टैंड"
+  },
+  "home.bathroom.fa_0902_b1": {
+   "ar": "رف الحمام",
+   "en": "bathroom shelf",
+   "hi": "गुसलखाने का ताक"
+  },
+  "home.bathroom.fa_0903_b1": {
+   "ar": "ستارة الحمام",
+   "en": "shower curtain",
+   "hi": "गुसलखाने का पर्दा"
+  },
+  "home.bedroom.fa_0031": {
+   "ar": "غرفة النوم",
+   "en": "bedroom",
+   "hi": "सोने का कमरा"
+  },
+  "home.bedroom.fa_0032": {
+   "ar": "سرير",
+   "en": "bed",
+   "hi": "बिस्तर"
+  },
+  "home.bedroom.fa_0033": {
+   "ar": "وسادة",
+   "en": "pillow",
+   "hi": "तकिया"
+  },
+  "home.bedroom.fa_0034": {
+   "ar": "بطانية",
+   "en": "blanket",
+   "hi": "कंबल"
+  },
+  "home.bedroom.fa_0035": {
+   "ar": "ملاءة",
+   "en": "bedsheet",
+   "hi": "चादर"
+  },
+  "home.bedroom.fa_0036": {
+   "ar": "خزانة ملابس",
+   "en": "wardrobe",
+   "hi": "कपड़ों की अलमारी"
+  },
+  "home.bedroom.fa_0037": {
+   "ar": "مصباح ليلي",
+   "en": "night lamp",
+   "hi": "रात की बत्ती"
+  },
+  "home.bedroom.fa_0038": {
+   "ar": "منبه",
+   "en": "alarm clock",
+   "hi": "अलार्म घड़ी"
+  },
+  "home.bedroom.fa_0038_a1": {
+   "ar": "منبه",
+   "en": "alarm clock",
+   "hi": "अलार्म घड़ी"
+  },
+  "home.bedroom.fa_0039": {
+   "ar": "ستارة",
+   "en": "curtain",
+   "hi": "पर्दा"
+  },
+  "home.bedroom.fa_0040": {
+   "ar": "نوم",
+   "en": "sleep",
+   "hi": "नींद"
+  },
+  "home.bedroom.fa_0098": {
+   "ar": "طاولة السرير",
+   "en": "nightstand",
+   "hi": "बिस्तर की मेज"
+  },
+  "home.bedroom.fa_0099": {
+   "ar": "غطاء وسادة",
+   "en": "pillowcase",
+   "hi": "तकिए का गिलाफ"
+  },
+  "home.bedroom.fa_0100": {
+   "ar": "مرتبة",
+   "en": "mattress",
+   "hi": "गद्दा"
+  },
+  "home.bedroom.fa_0101": {
+   "ar": "علاقة ملابس",
+   "en": "clothes rack",
+   "hi": "कपड़ों का स्टैंड"
+  },
+  "home.bedroom.fa_0101_a2": {
+   "ar": "علاقة ملابس",
+   "en": "clothes rack",
+   "hi": "कपड़ों का स्टैंड"
+  },
+  "home.bedroom.fa_0102": {
+   "ar": "درج",
+   "en": "drawer",
+   "hi": "दराज"
+  },
+  "home.bedroom.fa_0103": {
+   "ar": "مفرش سرير",
+   "en": "bedspread",
+   "hi": "पलंगपोश"
+  },
+  "home.bedroom.fa_0104": {
+   "ar": "خزانة أدراج",
+   "en": "dresser",
+   "hi": "दराज वाली अलमारी"
+  },
+  "home.bedroom.fa_0105": {
+   "ar": "مهد",
+   "en": "cradle",
+   "hi": "पालना"
+  },
+  "home.bedroom.fa_0106": {
+   "ar": "لحاف",
+   "en": "quilt",
+   "hi": "रजाई"
+  },
+  "home.bedroom.fa_0155": {
+   "ar": "طقم سرير",
+   "en": "bedding set",
+   "hi": "बिस्तर का सेट"
+  },
+  "home.bedroom.fa_0156": {
+   "ar": "سرير بطابقين",
+   "en": "bunk bed",
+   "hi": "दोमंजिला बिस्तर"
+  },
+  "home.bedroom.fa_0157": {
+   "ar": "وسادة طبية",
+   "en": "orthopedic pillow",
+   "hi": "चिकित्सीय तकिया"
+  },
+  "home.bedroom.fa_0158": {
+   "ar": "لوح الرأس",
+   "en": "headboard",
+   "hi": "पलंग का सिरहाना"
+  },
+  "home.bedroom.fa_0159": {
+   "ar": "أخذ قيلولة",
+   "en": "take a nap",
+   "hi": "झपकी लेना"
+  },
+  "home.bedroom.fa_0160": {
+   "ar": "ترتيب السرير",
+   "en": "make the bed",
+   "hi": "बिस्तर ठीक करना"
+  },
+  "home.bedroom.fa_0161": {
+   "ar": "الاستيقاظ فجرا",
+   "en": "wake at dawn",
+   "hi": "भोर में उठना"
+  },
+  "home.bedroom.fa_0756_a1": {
+   "ar": "غرفة نوم هادئة",
+   "en": "quiet bedroom",
+   "hi": "शांत शयनकक्ष"
+  },
+  "home.bedroom.fa_0758_a1": {
+   "ar": "وسادة ناعمة",
+   "en": "soft pillow",
+   "hi": "मुलायम तकिया"
+  },
+  "home.bedroom.fa_0759_a1": {
+   "ar": "بطانية صوفية",
+   "en": "wool blanket",
+   "hi": "ऊनी कंबल"
+  },
+  "home.bedroom.fa_0760_a1": {
+   "ar": "ملاءة قطنية",
+   "en": "cotton bedsheet",
+   "hi": "सूती चादर"
+  },
+  "home.bedroom.fa_0761_a1": {
+   "ar": "خزانة ملابس",
+   "en": "hanging closet",
+   "hi": "कपड़ों की अलमारी"
+  },
+  "home.bedroom.fa_0762_a1": {
+   "ar": "ضوء ليلي خافت",
+   "en": "soft night light",
+   "hi": "धीमी रात्रि बत्ती"
+  },
+  "home.bedroom.fa_0763_a1": {
+   "ar": "منبه رقمي",
+   "en": "digital alarm clock",
+   "hi": "डिजिटल अलार्म घड़ी"
+  },
+  "home.bedroom.fa_0764_a1": {
+   "ar": "ستارة سميكة",
+   "en": "thick curtain",
+   "hi": "मोटा पर्दा"
+  },
+  "home.bedroom.fa_0765_a1": {
+   "ar": "هدوء الليل",
+   "en": "peaceful night",
+   "hi": "रात का सुकून"
+  },
+  "home.bedroom.fa_0766_a1": {
+   "ar": "سرير استرخاء",
+   "en": "daybed",
+   "hi": "आराम का बिस्तर"
+  },
+  "home.bedroom.fa_0833_a2": {
+   "ar": "طاولة بجانب السرير",
+   "en": "bedside table",
+   "hi": "बिस्तर की मेज"
+  },
+  "home.bedroom.fa_0834_a2": {
+   "ar": "غلاف وسادة",
+   "en": "pillow cover",
+   "hi": "तकिए का गिलाफ"
+  },
+  "home.bedroom.fa_0835_a2": {
+   "ar": "مرتبة مريحة",
+   "en": "comfortable mattress",
+   "hi": "आरामदायक गद्दा"
+  },
+  "home.bedroom.fa_0836_a2": {
+   "ar": "شماعة ملابس",
+   "en": "clothes hanger",
+   "hi": "कपड़ों का हैंगर"
+  },
+  "home.bedroom.fa_0837_a2": {
+   "ar": "درج صغير",
+   "en": "small drawer",
+   "hi": "छोटी दराज"
+  },
+  "home.bedroom.fa_0838_a2": {
+   "ar": "غطاء لحاف",
+   "en": "duvet cover",
+   "hi": "रजाई का गिलाफ"
+  },
+  "home.bedroom.fa_0839_a2": {
+   "ar": "خزانة منخفضة",
+   "en": "low cabinet",
+   "hi": "छोटी अलमारी"
+  },
+  "home.bedroom.fa_0840_a2": {
+   "ar": "سرير طفل",
+   "en": "child bed",
+   "hi": "बच्चे का बिस्तर"
+  },
+  "home.bedroom.fa_0841_a2": {
+   "ar": "لحاف شتوي",
+   "en": "winter quilt",
+   "hi": "सर्दियों की रजाई"
+  },
+  "home.bedroom.fa_0842_a2": {
+   "ar": "مرتبة ناعمة",
+   "en": "soft mattress",
+   "hi": "मुलायम गद्दा"
+  },
+  "home.bedroom.fa_0843_a2": {
+   "ar": "بطانية سميكة",
+   "en": "thick blanket",
+   "hi": "मोटा कंबल"
+  },
+  "home.bedroom.fa_0904_b1": {
+   "ar": "ملاءات وغطاء سرير",
+   "en": "sheets and bedspread",
+   "hi": "चादर और पलंगपोश"
+  },
+  "home.colors.fa_0001": {
+   "ar": "أحمر",
+   "en": "red",
+   "hi": "लाल"
+  },
+  "home.colors.fa_0002": {
+   "ar": "أزرق",
+   "en": "blue",
+   "hi": "नीला"
+  },
+  "home.colors.fa_0003": {
+   "ar": "أخضر",
+   "en": "green",
+   "hi": "हरा"
+  },
+  "home.colors.fa_0004": {
+   "ar": "أصفر",
+   "en": "yellow",
+   "hi": "पीला"
+  },
+  "home.colors.fa_0005": {
+   "ar": "أبيض",
+   "en": "white",
+   "hi": "सफ़ेद"
+  },
+  "home.colors.fa_0006": {
+   "ar": "أسود",
+   "en": "black",
+   "hi": "काला"
+  },
+  "home.colors.fa_0007": {
+   "ar": "برتقالي",
+   "en": "orange",
+   "hi": "नारंगी"
+  },
+  "home.colors.fa_0008": {
+   "ar": "بني",
+   "en": "brown",
+   "hi": "भूरा"
+  },
+  "home.colors.fa_0008_a1": {
+   "ar": "بني",
+   "en": "brown",
+   "hi": "भूरा"
+  },
+  "home.colors.fa_0009": {
+   "ar": "وردي",
+   "en": "pink",
+   "hi": "गुलाबी"
+  },
+  "home.colors.fa_0010": {
+   "ar": "لون",
+   "en": "color",
+   "hi": "रंग"
+  },
+  "home.colors.fa_0071": {
+   "ar": "رمادي",
+   "en": "gray",
+   "hi": "सलेटी"
+  },
+  "home.colors.fa_0072": {
+   "ar": "بنفسجي",
+   "en": "purple",
+   "hi": "बैंगनी"
+  },
+  "home.colors.fa_0073": {
+   "ar": "أزرق سماوي",
+   "en": "sky blue",
+   "hi": "आसमानी नीला"
+  },
+  "home.colors.fa_0074": {
+   "ar": "بيج",
+   "en": "beige",
+   "hi": "हल्का बादामी"
+  },
+  "home.colors.fa_0075": {
+   "ar": "فيروزي",
+   "en": "turquoise",
+   "hi": "फ़िरोज़ी"
+  },
+  "home.colors.fa_0075_a2": {
+   "ar": "فيروزي",
+   "en": "turquoise",
+   "hi": "फ़िरोज़ी"
+  },
+  "home.colors.fa_0076": {
+   "ar": "ذهبي",
+   "en": "golden",
+   "hi": "सुनहरा"
+  },
+  "home.colors.fa_0077": {
+   "ar": "فضي",
+   "en": "silver",
+   "hi": "रूपहला"
+  },
+  "home.colors.fa_0077_a2": {
+   "ar": "فضي",
+   "en": "silver",
+   "hi": "रूपहला"
+  },
+  "home.colors.fa_0078": {
+   "ar": "فاتح",
+   "en": "light",
+   "hi": "हल्का"
+  },
+  "home.colors.fa_0079": {
+   "ar": "داكن",
+   "en": "dark",
+   "hi": "गहरा"
+  },
+  "home.colors.fa_0134": {
+   "ar": "قرمزي",
+   "en": "crimson",
+   "hi": "गहरा लाल"
+  },
+  "home.colors.fa_0135": {
+   "ar": "ليلكي",
+   "en": "lilac",
+   "hi": "हल्का बैंगनी"
+  },
+  "home.colors.fa_0136": {
+   "ar": "زيتوني",
+   "en": "olive",
+   "hi": "जैतूनी"
+  },
+  "home.colors.fa_0137": {
+   "ar": "كريمي",
+   "en": "cream",
+   "hi": "मलाई रंग"
+  },
+  "home.colors.fa_0138": {
+   "ar": "شفاف",
+   "en": "transparent",
+   "hi": "पारदर्शी"
+  },
+  "home.colors.fa_0139": {
+   "ar": "مزخرف",
+   "en": "patterned",
+   "hi": "नक्काशीदार"
+  },
+  "home.colors.fa_0140": {
+   "ar": "باهت",
+   "en": "pale",
+   "hi": "फीका"
+  },
+  "home.colors.fa_0140_b1": {
+   "ar": "باهت",
+   "en": "pale",
+   "hi": "फीका"
+  },
+  "home.colors.fa_0723_a1": {
+   "ar": "أحمر داكن",
+   "en": "dark red",
+   "hi": "गहरा लाल"
+  },
+  "home.colors.fa_0724_a1": {
+   "ar": "أزرق داكن",
+   "en": "dark blue",
+   "hi": "गहरा नीला"
+  },
+  "home.colors.fa_0725_a1": {
+   "ar": "أخضر فاتح",
+   "en": "light green",
+   "hi": "हल्का हरा"
+  },
+  "home.colors.fa_0726_a1": {
+   "ar": "أصفر ذهبي",
+   "en": "golden yellow",
+   "hi": "सुनहरा पीला"
+  },
+  "home.colors.fa_0727_a1": {
+   "ar": "أبيض ناصع",
+   "en": "bright white",
+   "hi": "चमकदार सफ़ेद"
+  },
+  "home.colors.fa_0728_a1": {
+   "ar": "أسود فحمي",
+   "en": "charcoal black",
+   "hi": "कोयला काला"
+  },
+  "home.colors.fa_0729_a1": {
+   "ar": "برتقالي ساطع",
+   "en": "bright orange",
+   "hi": "चमकीला नारंगी"
+  },
+  "home.colors.fa_0730_a1": {
+   "ar": "بني دافئ",
+   "en": "warm brown",
+   "hi": "गर्म भूरा"
+  },
+  "home.colors.fa_0731_a1": {
+   "ar": "وردي ناعم",
+   "en": "soft pink",
+   "hi": "हल्का गुलाबी"
+  },
+  "home.colors.fa_0732_a1": {
+   "ar": "درجة اللون",
+   "en": "color shade",
+   "hi": "रंग की छटा"
+  },
+  "home.colors.fa_0733_a1": {
+   "ar": "لون أساسي",
+   "en": "base color",
+   "hi": "मूल रंग"
+  },
+  "home.colors.fa_0800_a2": {
+   "ar": "رمادي داكن",
+   "en": "dark gray",
+   "hi": "गहरा सलेटी"
+  },
+  "home.colors.fa_0801_a2": {
+   "ar": "بنفسجي داكن",
+   "en": "dark purple",
+   "hi": "गहरा बैंगनी"
+  },
+  "home.colors.fa_0802_a2": {
+   "ar": "أزرق بحري",
+   "en": "navy blue",
+   "hi": "समुद्री नीला"
+  },
+  "home.colors.fa_0803_a2": {
+   "ar": "رملي",
+   "en": "sandy",
+   "hi": "रेतीला रंग"
+  },
+  "home.colors.fa_0804_a2": {
+   "ar": "أزرق فيروزي",
+   "en": "turquoise blue",
+   "hi": "फ़िरोज़ी नीला"
+  },
+  "home.colors.fa_0805_a2": {
+   "ar": "نحاسي",
+   "en": "copper",
+   "hi": "तांबे जैसा"
+  },
+  "home.colors.fa_0806_a2": {
+   "ar": "معدني لامع",
+   "en": "shiny metallic",
+   "hi": "चमकदार धातु जैसा"
+  },
+  "home.colors.fa_0807_a2": {
+   "ar": "متناسق الألوان",
+   "en": "color coordinated",
+   "hi": "रंग में मेल"
+  },
+  "home.colors.fa_0808_a2": {
+   "ar": "متباين الألوان",
+   "en": "contrasting colors",
+   "hi": "विपरीत रंग"
+  },
+  "home.colors.fa_0809_a2": {
+   "ar": "زيتوني اللون",
+   "en": "olive colored",
+   "hi": "जैतूनी रंग"
+  },
+  "home.colors.fa_0810_a2": {
+   "ar": "قرمزي داكن",
+   "en": "dark crimson",
+   "hi": "गहरा लाल"
+  },
+  "home.colors.fa_0877_b1": {
+   "ar": "أحمر قرمزي",
+   "en": "carmine red",
+   "hi": "किरमिज़ी लाल"
+  },
+  "home.colors.fa_0878_b1": {
+   "ar": "لون الخزامى",
+   "en": "lavender",
+   "hi": "हल्का बैंगनी"
+  },
+  "home.colors.fa_0879_b1": {
+   "ar": "خوخي ناعم",
+   "en": "soft peach",
+   "hi": "हल्का आड़ू रंग"
+  },
+  "home.colors.fa_0880_b1": {
+   "ar": "عاجي",
+   "en": "ivory",
+   "hi": "हाथीदांत रंग"
+  },
+  "home.colors.fa_0881_b1": {
+   "ar": "شبه شفاف",
+   "en": "translucent",
+   "hi": "अर्ध पारदर्शी"
+  },
+  "home.colors.fa_0884_b1": {
+   "ar": "مزيج الألوان",
+   "en": "color combination",
+   "hi": "रंग संयोजन"
+  },
+  "home.colors.fa_0885_b1": {
+   "ar": "طيف الألوان",
+   "en": "color spectrum",
+   "hi": "रंग स्पेक्ट्रम"
+  },
+  "home.colors.fa_1498_a1": {
+   "ar": "برتقالي زاهي",
+   "en": "vibrant orange",
+   "hi": "चमकीला नारंगी"
+  },
+  "home.colors.fa_1502_a1": {
+   "ar": "أرجواني فاتح",
+   "en": "light lilac",
+   "hi": "हल्का बैंगनी"
+  },
+  "home.colors.fa_1572_a2": {
+   "ar": "رملي فاتح",
+   "en": "light sand",
+   "hi": "हल्का रेतीला"
+  },
+  "home.colors.fa_1573_a2": {
+   "ar": "فيروزي أزرق",
+   "en": "turquoise blue",
+   "hi": "फिरोजी नीला"
+  },
+  "home.colors.fa_1574_a2": {
+   "ar": "نحاسي لامع",
+   "en": "shiny copper",
+   "hi": "चमकीला तांबा"
+  },
+  "home.colors.fa_1575_a2": {
+   "ar": "معدني لامع",
+   "en": "shiny metallic",
+   "hi": "चमकीला धात्विक"
+  },
+  "home.colors.fa_1576_a2": {
+   "ar": "تناسق الألوان",
+   "en": "color harmony",
+   "hi": "रंग सामंजस्य"
+  },
+  "home.colors.fa_1577_a2": {
+   "ar": "تباين الألوان",
+   "en": "color contrast",
+   "hi": "रंगों का अंतर"
+  },
+  "home.colors.fa_1578_a2": {
+   "ar": "أخضر زيتوني",
+   "en": "olive green",
+   "hi": "जैतून हरा"
+  },
+  "home.garden_clean.fa_0061": {
+   "ar": "حديقة",
+   "en": "garden",
+   "hi": "बगीचा"
+  },
+  "home.garden_clean.fa_0062": {
+   "ar": "مكنسة يدوية",
+   "en": "hand broom",
+   "hi": "छोटी झाड़ू"
+  },
+  "home.garden_clean.fa_0063": {
+   "ar": "دلو",
+   "en": "bucket",
+   "hi": "बालटी"
+  },
+  "home.garden_clean.fa_0064": {
+   "ar": "سلة المهملات",
+   "en": "trash can",
+   "hi": "कूड़ादान"
+  },
+  "home.garden_clean.fa_0065": {
+   "ar": "ممسحة",
+   "en": "mop",
+   "hi": "पोछा"
+  },
+  "home.garden_clean.fa_0066": {
+   "ar": "قماشة التنظيف",
+   "en": "dusting cloth",
+   "hi": "झाड़न"
+  },
+  "home.garden_clean.fa_0067": {
+   "ar": "مسحوق الغسيل",
+   "en": "washing powder",
+   "hi": "वाशिंग पाउडर"
+  },
+  "home.garden_clean.fa_0068": {
+   "ar": "أصيص صغير",
+   "en": "small pot",
+   "hi": "छोटा गमला"
+  },
+  "home.garden_clean.fa_0069": {
+   "ar": "خرطوم المياه",
+   "en": "water hose",
+   "hi": "पानी का पाइप"
+  },
+  "home.garden_clean.fa_0070": {
+   "ar": "نظيف",
+   "en": "clean",
+   "hi": "साफ़"
+  },
+  "home.garden_clean.fa_0125": {
+   "ar": "مجرفة القمامة",
+   "en": "dustpan",
+   "hi": "सूपली"
+  },
+  "home.garden_clean.fa_0125_a2": {
+   "ar": "مجرفة القمامة",
+   "en": "dustpan",
+   "hi": "सूपली"
+  },
+  "home.garden_clean.fa_0126": {
+   "ar": "كيس القمامة",
+   "en": "trash bag",
+   "hi": "कचरा बैग"
+  },
+  "home.garden_clean.fa_0127": {
+   "ar": "إسفنجة الأطباق",
+   "en": "dish sponge",
+   "hi": "बर्तन का स्पंज"
+  },
+  "home.garden_clean.fa_0129": {
+   "ar": "مجرفة صغيرة",
+   "en": "garden trowel",
+   "hi": "खुरपी"
+  },
+  "home.garden_clean.fa_0130": {
+   "ar": "مشط الحديقة",
+   "en": "garden rake",
+   "hi": "बगीचे का रेक"
+  },
+  "home.garden_clean.fa_0130_a2": {
+   "ar": "مشط الحديقة",
+   "en": "garden rake",
+   "hi": "बगीचे का रेक"
+  },
+  "home.garden_clean.fa_0131": {
+   "ar": "عشب الفناء",
+   "en": "yard lawn",
+   "hi": "आंगन की घास"
+  },
+  "home.garden_clean.fa_0132": {
+   "ar": "سياج الحديقة",
+   "en": "garden fence",
+   "hi": "बगीचे की बाड़"
+  },
+  "home.garden_clean.fa_0133": {
+   "ar": "قفازات التنظيف",
+   "en": "cleaning gloves",
+   "hi": "सफाई के दस्ताने"
+  },
+  "home.garden_clean.fa_0177": {
+   "ar": "مقص الحديقة",
+   "en": "pruning shears",
+   "hi": "बगीचे की कैंची"
+  },
+  "home.garden_clean.fa_0178": {
+   "ar": "عربة يد",
+   "en": "wheelbarrow",
+   "hi": "हाथगाड़ी"
+  },
+  "home.garden_clean.fa_0179": {
+   "ar": "سماد طبيعي",
+   "en": "organic fertilizer",
+   "hi": "प्राकृतिक खाद"
+  },
+  "home.garden_clean.fa_0180": {
+   "ar": "منظف الزجاج",
+   "en": "glass cleaner",
+   "hi": "कांच का क्लीनर"
+  },
+  "home.garden_clean.fa_0180_b1": {
+   "ar": "منظف الزجاج",
+   "en": "glass cleaner",
+   "hi": "कांच का क्लीनर"
+  },
+  "home.garden_clean.fa_0181": {
+   "ar": "مسح الغبار",
+   "en": "to dust",
+   "hi": "धूल झाड़ना"
+  },
+  "home.garden_clean.fa_0789_a1": {
+   "ar": "حديقة منزلية",
+   "en": "home garden",
+   "hi": "घरेलू बगीचा"
+  },
+  "home.garden_clean.fa_0790_a1": {
+   "ar": "مكنسة قش",
+   "en": "straw broom",
+   "hi": "घास की झाड़ू"
+  },
+  "home.garden_clean.fa_0791_a1": {
+   "ar": "دلو بلاستيكي",
+   "en": "plastic bucket",
+   "hi": "प्लास्टिक की बाल्टी"
+  },
+  "home.garden_clean.fa_0792_a1": {
+   "ar": "سلة مهملات صغيرة",
+   "en": "small trash can",
+   "hi": "छोटा कूड़ादान"
+  },
+  "home.garden_clean.fa_0793_a1": {
+   "ar": "ممسحة الأرضية",
+   "en": "floor mop",
+   "hi": "फर्श का पोछा"
+  },
+  "home.garden_clean.fa_0794_a1": {
+   "ar": "قماش تنظيف جاف",
+   "en": "dry wipe",
+   "hi": "सूखा कपड़ा"
+  },
+  "home.garden_clean.fa_0796_a1": {
+   "ar": "أصيص فخاري",
+   "en": "clay pot",
+   "hi": "मिट्टी का गमला"
+  },
+  "home.garden_clean.fa_0797_a1": {
+   "ar": "خرطوم الري",
+   "en": "watering hose",
+   "hi": "सिंचाई का पाइप"
+  },
+  "home.garden_clean.fa_0798_a1": {
+   "ar": "نظيف تماما",
+   "en": "spotless",
+   "hi": "बिलकुल साफ़"
+  },
+  "home.garden_clean.fa_0799_a1": {
+   "ar": "شجرة الفناء",
+   "en": "yard tree",
+   "hi": "आंगन का पेड़"
+  },
+  "home.garden_clean.fa_0866_a2": {
+   "ar": "مجرفة يدوية",
+   "en": "hand dustpan",
+   "hi": "हाथ की सूपली"
+  },
+  "home.garden_clean.fa_0867_a2": {
+   "ar": "كيس قمامة كبير",
+   "en": "large trash bag",
+   "hi": "बड़ा कचरा बैग"
+  },
+  "home.garden_clean.fa_0868_a2": {
+   "ar": "إسفنجة التنظيف",
+   "en": "cleaning sponge",
+   "hi": "सफाई का स्पंज"
   }
  },
  "items": {
