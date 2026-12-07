@@ -388,5 +388,30 @@ class HandTest(unittest.TestCase):
         self.assertEqual(pack['items']['a.b.have'], 'पुराना')   # existing words are never replaced
 
 
+class RouterThinkingTest(unittest.TestCase):
+    def test_zero_thinking_budget_with_fallback(self):
+        import io
+        import urllib.error
+        sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        import router
+        calls = []
+
+        def fake_post(url, headers, body, timeout):
+            calls.append(body['generationConfig'].get('thinkingConfig'))
+            if 'old-model' in url and calls[-1]:
+                raise urllib.error.HTTPError(url, 400, 'bad', {}, io.BytesIO(b'{}'))
+            return {'candidates': [{'content': {'parts': [{'text': '{}'}]}}]}
+        real, router._post = router._post, fake_post
+        try:
+            p = {'kind': 'gemini', 'url': 'https://x/{model}'}
+            router._call(p, 'new-model', 'k', 's', 'p')
+            router._call(p, 'old-model', 'k', 's', 'p')
+            router._call(p, 'old-model', 'k', 's', 'p')
+        finally:
+            router._post = real
+            router._THINKING_REQUIRED.clear()
+        self.assertEqual(calls, [{'thinkingBudget': 0}, {'thinkingBudget': 0}, None, None])
+
+
 if __name__ == '__main__':
     unittest.main()
