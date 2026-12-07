@@ -112,7 +112,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | nb | 2488 | 0 | 4 | home.appliances.oven: duplicate of home.appliances.heater |
 | nl | 3413 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | pt | 2947 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
-| is | 730 | 0 | 3 | life.family_traits.uncle: duplicate of life.family_traits.cousin |
+| is | 2490 | 0 | 3 | life.family_traits.uncle: duplicate of life.family_traits.cousin |
 | tr | 4162 | 0 | 3 | study.prepositions.from: punctuation at the edge |
 | da | 2487 | 0 | 2 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | en | 3557 | 0 | 2 | v_en_00867: punctuation at the edge |
