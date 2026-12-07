@@ -81,6 +81,7 @@ tr,tr_3239,1,noun,world,animals_plants,شجرة عالية وارفة في ال�
 tr,tr_3241,1,noun,world,city_directions,شارع واسع منظم في المدينة,geniş şehir caddesi merkezde
 tr,tr_3242,1,verb,verbs,present,يستنشق الهواء الطازج في الصباح,sabahları taze hava alırız
 tr,tr_3243,1,verb,verbs,present,يمشي على الممر بحذر وانتباه,kaldırımda dikkatle yürürüz
+tr,tr_3244,1,noun,world,jobs_sports,مهندس كهرباء ماهر في العمل,uzman elektrik mühendisi işte
 tr,tr_3245,1,noun,world,materials_shop,خشب طبيعي خام في الورشة,doğal ham ahşap atölyede
 tr,tr_3246,1,noun,world,nature_weather,أشعة الشمس المشرقة في النهار,parlak güneş ışınları gündüz
 tr,tr_3247,1,noun,world,nature_weather,سماء صافية زرقاء في الصباح,mavi gökyüzü sabah
@@ -109,6 +110,7 @@ tr,tr_3271,2,noun,life,body_health,نوم عميق مريح في الليل,deri
 tr,tr_3272,2,noun,life,clothing,كنزة صوفية سميكة دافئة في الشتاء,kalın yünlü kazak kışın
 tr,tr_3273,2,noun,life,clothing,حزام جلد أنيق حول الخصر,deri kemer bel çevresinde
 tr,tr_3274,2,verb,verbs,past,أعطى صديقه هدية تذكارية بسيط,arkadaşa hatıra hediyesi verdim
+tr,tr_3275,2,verb,verbs,present,نساعد صديقاً مقرباً بإخلاص,yakın arkadaşa içten yardım ederiz
 tr,tr_3276,2,verb,verbs,past,أعدّ وجبة الغداء الطازجة,taze öğle yemeğini hazırladım
 tr,tr_3277,2,verb,verbs,past,استقبل الضيوف بترحاب وترحيب,misafirleri içtenlikle karşıladım
 tr,tr_3278,2,verb,verbs,past,شرب ماءً دافئاً في الصباح,sabah sıcak su içtim
@@ -182,6 +184,7 @@ tr,tr_3349,3,verb,verbs,future,سيخطط لمستقبله بحكمة وثقة,g
 tr,tr_3350,3,verb,verbs,future,سيشارك تجربة مفيدة مع الآخرين بسرور,yararlı deneyimi severek paylaşırım
 tr,tr_3351,3,verb,verbs,present,يشتري حاجاته الضرورية بنفسه,gerekli şeyleri pazardan kendim alırım
 tr,tr_3352,3,verb,verbs,present,يحترم الكبار بإخلاص وتقدير عميق,büyüklere derin saygıyla davranırım
+tr,tr_3354,3,verb,verbs,future,سنتقدم بثبات مع تقدير قيمة الوقت,zamanın değerini bilerek ilerleriz
 tr,tr_3355,3,verb,verbs,future,سنتعامل بأخلاق حسنة مع الجميع دائماً,herkese güzel ahlakla yaklaşırız
 tr,tr_3356,3,noun,life,family_traits,شخص صادق القول والعمل في الحياة,tamamen dürüst insan ilkelerde
 tr,tr_3357,3,noun,life,family_traits,معلم صبور وحكيم في الدرس,çok sabırlı öğretmen derste
@@ -236,6 +239,7 @@ tr,tr_3408,1,noun,home,kitchen,سكين حاد عملي في المطبخ,keskin
 tr,tr_3409,1,noun,home,living,نافذة نظيفة مشرقة في الغرفة,temiz pencere odada genel
 tr,tr_3410,1,noun,home,living,باب متين واضح في المنزل,sağlam kapı evde genel
 tr,tr_3411,1,noun,life,body_health,يد سليمة قوية في العمل,sağlıklı el iş için
+tr,tr_3412,1,noun,life,body_health,قدم سليمة قوية في المشي,sağlıklı ayak yürümek için
 tr,tr_3413,1,noun,life,clothing,بنطال مريح طويل للعمل والسفر,uzun pantolon yolculuk için
 tr,tr_3414,1,noun,life,clothing,جوارب ناعمة مريحة في الشتاء,yumuşak çorap kış için
 tr,tr_3415,1,verb,verbs,present,يعمل في المنزل بسرور ونشاط,ev işini sevinçle yaparım
@@ -493,6 +497,7 @@ tr,tr_3712,2,noun,life,clothing,حقيبة متينة عملية للسفر,seya
 tr,tr_3713,2,verb,verbs,present,تتبنى عادة جديدة بانتظام,her gün yeni alışkanlık benimser
 tr,tr_3714,2,verb,verbs,past,قدّم فاكهة طازجة للوالدين,anne babaya taze meyve sundum
 tr,tr_3715,2,verb,verbs,present,نشارك في نظافة الحي معاً,mahallede birlikte temizlik yaparız
+tr,tr_3717,2,verb,verbs,present,تقدم المشورة النافعة عند الحاجة,ihtiyaç anında yararlı tavsiye verir
 tr,tr_3718,2,verb,verbs,past,اعتمد عادة صحية مفيدة,yararlı sağlık alışkanlığı edindik
 tr,tr_3719,2,verb,verbs,past,أهدى الصديق دعوة طيبة صادقة,dosta samimi iyi dilek gönderdim
 tr,tr_3720,2,verb,verbs,present,تتعامل مع الجميع بلطف واحترام,herkese nazikçe ve saygıyla yaklaşır
@@ -527,6 +532,7 @@ tr,tr_3750,2,verb,verbs,past,سار في ممر الحديقة بهدوء,bahçe
 tr,tr_3751,2,verb,verbs,present,يلتزم بالوقت المحدد بدقة,belirlenen zamana tam uyar
 tr,tr_3752,2,verb,verbs,past,راجع الوقت المناسب قبل السفر,yolculuktan önce uygun zamanı baktım
 tr,tr_3753,2,verb,verbs,present,يزور أجزاء جديدة في المدينة,şehrin yeni bölgelerini gezeriz
+tr,tr_3754,2,verb,verbs,past,تقدم في المسار الجديد بثبات,yeni yolda kararlılıkla ilerledim
 tr,tr_3755,2,verb,verbs,present,يمشي تحت ضوء الصباح الهادئ,sakin sabah ışığında yürür
 tr,tr_3756,2,noun,world,jobs_sports,مهندس معماري بارع في البناء,inşaatta yetenekli mimar
 tr,tr_3757,2,noun,world,jobs_sports,ملعب رياضي منظم قرب المدرسة,okul yakınında düzenli spor sahası

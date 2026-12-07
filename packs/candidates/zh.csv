@@ -3,6 +3,7 @@ zh,zh_0016,1,noun,home,kitchen,سكين مطبخ,菜刀
 zh,zh_0017,1,noun,home,kitchen,قدر,锅
 zh,zh_0027,1,noun,home,bathroom,صنبور ماء,水龙头
 zh,zh_0045,1,noun,home,living,رف كتب,书架
+zh,zh_0050,1,noun,home,appliances,مروحة كهربائية,电风扇
 zh,zh_0059,1,noun,home,garden_clean,مسحوق غسيل,洗衣粉
 zh,zh_0060,1,noun,home,garden_clean,إسفنجة تنظيف,海绵
 zh,zh_0061,1,noun,home,garden_clean,أصيص نباتات,花盆
@@ -28,6 +29,7 @@ zh,zh_0099,2,noun,home,bedroom,ناموسية,蚊帐
 zh,zh_0106,2,noun,home,living,خزانة أحذية,鞋柜
 zh,zh_0108,2,noun,home,living,مصباح سقف,吊灯
 zh,zh_0109,2,noun,home,appliances,قدر طبخ الأرز,电饭煲
+zh,zh_0110,2,noun,home,appliances,خلاط كهربائي,搅拌机
 zh,zh_0114,2,noun,home,appliances,غسالة صحون,洗碗机
 zh,zh_0117,2,noun,home,appliances,جهاز تحكم عن بعد,遥控器
 zh,zh_0118,2,noun,home,garden_clean,مجرفة قمامة,簸箕
@@ -66,6 +68,8 @@ zh,zh_0164,3,phrase,home,living,تفضل بالجلوس في غرفة المعي
 zh,zh_0165,3,phrase,home,living,أشعة الشمس تملأ الصالة صباحاً,早晨阳光照进客厅
 zh,zh_0166,3,phrase,home,living,ضع المفاتيح عند المدخل,请把钥匙放在玄关
 zh,zh_0170,3,noun,home,appliances,شفاط مطبخ,抽油烟机
+zh,zh_0171,3,noun,home,appliances,وصلة كهرباء متعددة,插线板
+zh,zh_0172,3,verb,home,appliances,يفصل القابس الكهربائي,拔掉插头
 zh,zh_0173,3,phrase,home,appliances,اضبط المكيف على درجة مريحة,请把空调调到舒适的温度
 zh,zh_0174,3,phrase,home,appliances,تأكد من إطفاء الأجهزة قبل الخروج,出门前请检查电器是否关闭
 zh,zh_0175,3,noun,home,garden_clean,منظف الزجاج,玻璃清洁剂

@@ -73,6 +73,7 @@ om,om_0102,1,n,home,living,كرسي خشبي,teessuma muka
 om,om_0103,1,n,home,appliances,ثلاجة منزلية,qabbaneessituu mana
 om,om_0105,2,n,home,living,مصباح أرضي,ibsuu lafaa
 om,om_0107,2,n,home,living,أريكة,teessuma lallaafaa
+om,om_0109,2,n,home,appliances,موقد كهربائي,ibidda elektirikii
 om,om_0110,2,n,home,appliances,مروحة,qilleensaa’oo
 om,om_0111,2,n,home,appliances,تلفاز,televijiinii
 om,om_0112,2,n,home,garden_clean,مكنسة يدوية,har’aa
@@ -280,7 +281,9 @@ om,om_0341,1,n,home,living,رف,iddoo kaa’umsaa
 om,om_0342,1,n,home,living,باب خشبي,balbala muka
 om,om_0343,2,n,home,living,شرفة,barandaa
 om,om_0344,2,n,home,living,ممر,daandii keessaa
+om,om_0346,2,n,home,appliances,غلاية كهربائية,qodaa bishaan danfisuu
 om,om_0347,2,n,home,appliances,خلاط,meeshaa makuu
+om,om_0348,2,n,home,appliances,مكنسة كهربائية,meeshaa qulqulleessuu
 om,om_0349,2,n,home,appliances,مدفأة,meeshaa ho’isuu
 om,om_0351,2,n,home,garden_clean,خرطوم ماء,tuuboo bishaanii
 om,om_0352,2,n,home,garden_clean,أصيص نبات,qodaa biqiltuu
@@ -446,6 +449,7 @@ om,om_0590,2,n,home,garden_clean,شجرة مثمرة,muka fuduraa
 om,om_0591,3,n,home,living,تنسيق الغرفة,qindeessuu kutaa
 om,om_0592,3,n,home,living,هواء منعش,qilleensa haarawa
 om,om_0593,3,n,home,appliances,استخدام آمن,ittifayyadama nageenya qabu
+om,om_0594,3,n,home,appliances,توفير الكهرباء,qubsuu ibsaa
 om,om_0595,3,n,home,garden_clean,حديقة نظيفة,iddoo biqiltuu qulqulluu
 om,om_0596,3,n,home,garden_clean,زراعة الأزهار,dhaabuu abaaboo
 om,om_0597,3,n,home,garden_clean,حماية الحديقة,eeggumsa iddoo biqiltuu
@@ -495,6 +499,7 @@ om,om_0640,3,n,life,clothing,مظهر مرتب,bifa qulqulluu
 om,om_0641,1,n,life,body_health,رأس سليم,mataa fayyaa qabu
 om,om_0642,1,n,life,body_health,يد نظيفة,harka qulqulluu
 om,om_0643,2,n,life,body_health,عين سليمة,ija fayyaa qabu
+om,om_0644,2,n,life,body_health,قدم سليمة,miila fayyaa qabu
 om,om_0645,2,n,life,body_health,تنفس هادئ,hafuurfannaa tasgabbaa’aa
 om,om_0646,2,n,life,body_health,نوم مبكر,hirriba ganamaa
 om,om_0647,3,n,life,body_health,صحة الجسم,fayyaa qaamaa

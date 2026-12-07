@@ -334,6 +334,7 @@ class Agent:
         try:
             if self.shard == 0 and not self.audit_only:
                 concepts.import_seed(self)
+                hand.import_concepts(self)
                 concepts.fill(self)
                 if time.time() < self.concept_until:
                     promote.run(self)
