@@ -69,6 +69,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | hmn | 736 | 0 | 15 | advanced_topics.society_and_tech.63: longer than 48 characters |
 | az | 740 | 0 | 14 | advanced_topics.society_and_tech.az_1: punctuation at the edge |
 | id | 2866 | 0 | 14 | home.kitchen.teapot: duplicate of home.kitchen.pitcher |
+| hu | 2493 | 0 | 13 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ta | 2474 | 0 | 13 | home.bedroom.bedspread: duplicate of home.bedroom.bedsheet |
 | tn | 818 | 0 | 13 | home.appliances.oven: duplicate of home.appliances.iron |
 | bo | 744 | 0 | 12 | advanced_topics.society_and_tech.bo_1: longer than 48 characters |
@@ -92,7 +93,6 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | te | 2907 | 0 | 7 | home.bedroom.duvet: duplicate of home.bedroom.blanket |
 | eu | 753 | 0 | 6 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | hr | 739 | 0 | 6 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
-| hu | 735 | 0 | 6 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ka | 733 | 0 | 6 | home.bedroom.duvet: duplicate of home.bedroom.blanket |
 | ku | 732 | 0 | 6 | study.core_verbs.study: duplicate of study.core_verbs.read |
 | mr | 2768 | 0 | 6 | life.clothing.shoes: duplicate of life.clothing.boots |
@@ -109,12 +109,12 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | lv | 913 | 0 | 4 | home.garden_clean.shovel: duplicate of home.garden_clean.broom |
 | mk | 724 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ml | 2486 | 0 | 4 | life.food_drink.soup: duplicate of life.food_drink.broth |
-| nb | 732 | 0 | 4 | home.appliances.oven: duplicate of home.appliances.heater |
+| nb | 2488 | 0 | 4 | home.appliances.oven: duplicate of home.appliances.heater |
 | nl | 3413 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | pt | 2947 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | is | 730 | 0 | 3 | life.family_traits.uncle: duplicate of life.family_traits.cousin |
 | tr | 4162 | 0 | 3 | study.prepositions.from: punctuation at the edge |
-| da | 733 | 0 | 2 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
+| da | 2487 | 0 | 2 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | en | 1789 | 0 | 2 | v_en_00867: punctuation at the edge |
 | kn | 2436 | 0 | 2 | life.family_traits.polite: duplicate of life.family_traits.humble |
 | ne | 720 | 0 | 2 | study.polite_phrases.could_you_help_me: punctuation at the edge |

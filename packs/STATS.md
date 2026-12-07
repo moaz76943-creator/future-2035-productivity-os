@@ -1,10 +1,10 @@
 # Word packs status
 
-Updated 2026-12-07 13:22 UTC (written by the pack agent).
+Updated 2026-12-07 13:33 UTC (written by the pack agent).
 
 - shared concepts (English): **3597**
 - languages: **127**
-- words in all packs: **193637**
+- words in all packs: **198905**
 
 | language | words | on shared concepts | list words | list words with a bridge (gloss or Arabic) | spot-check error rate |
 |---|---:|---:|---:|---:|---:|
@@ -35,6 +35,9 @@ Updated 2026-12-07 13:22 UTC (written by the pack agent).
 | zh | 2558 | 2189 | 369 | 0 | - |
 | fil | 2505 | 2481 | 24 | 24 | - |
 | gu | 2499 | 2480 | 19 | 19 | - |
+| hu | 2493 | 2478 | 15 | 15 | - |
+| nb | 2488 | 2476 | 12 | 12 | - |
+| da | 2487 | 2474 | 13 | 13 | - |
 | ml | 2486 | 2468 | 18 | 18 | - |
 | ms | 2480 | 2474 | 6 | 0 | - |
 | ta | 2474 | 2468 | 6 | 0 | - |
@@ -101,18 +104,15 @@ Updated 2026-12-07 13:22 UTC (written by the pack agent).
 | la | 736 | 720 | 16 | 16 | - |
 | be | 735 | 715 | 20 | 20 | - |
 | ceb | 735 | 720 | 15 | 15 | - |
-| hu | 735 | 720 | 15 | 15 | - |
 | jv | 735 | 720 | 15 | 15 | - |
 | ln | 735 | 719 | 16 | 16 | - |
 | hy | 734 | 720 | 14 | 14 | - |
-| da | 733 | 720 | 13 | 13 | - |
 | ht | 733 | 719 | 14 | 14 | - |
 | ka | 733 | 720 | 13 | 13 | - |
 | lo | 733 | 720 | 13 | 13 | - |
 | ckb | 732 | 720 | 12 | 12 | - |
 | eo | 732 | 720 | 12 | 12 | - |
 | ku | 732 | 720 | 12 | 12 | - |
-| nb | 732 | 720 | 12 | 12 | - |
 | lt | 731 | 719 | 12 | 12 | - |
 | is | 730 | 719 | 11 | 11 | - |
 | ky | 729 | 718 | 11 | 11 | - |
