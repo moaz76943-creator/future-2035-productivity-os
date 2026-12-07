@@ -30,6 +30,9 @@ RETRY = {408, 409, 425, 429, 500, 502, 503, 504}
 WEAK = re.compile(r'(lite|nano|tts|image|embedding|live|audio|vision-only|aqa|learnlm|8b)', re.I)
 
 
+_THINKING_REQUIRED = set()   # Gemini models that answered 400 to a zero thinking budget
+
+
 class NoModelAvailable(Exception):
     pass
 
@@ -48,7 +51,21 @@ def _call(p, model, key, system, prompt):
             'generationConfig': {'temperature': 0.2, 'responseMimeType': 'application/json'},
         }
         headers = {'Content-Type': 'application/json', 'x-goog-api-key': key}
-        out = _post(p['url'].format(model=model), headers, body, p.get('timeout', 90))
+        url = p['url'].format(model=model)
+        out = None
+        if model not in _THINKING_REQUIRED:
+            # Vocabulary work needs no long reasoning: "thinking" makes answers slow and burns the
+            # daily quota. Models that refuse a zero budget (HTTP 400) are remembered and asked normally.
+            lean = json.loads(json.dumps(body))
+            lean['generationConfig']['thinkingConfig'] = {'thinkingBudget': 0}
+            try:
+                out = _post(url, headers, lean, p.get('timeout', 90))
+            except urllib.error.HTTPError as e:
+                if e.code != 400:
+                    raise
+                _THINKING_REQUIRED.add(model)
+        if out is None:
+            out = _post(url, headers, body, p.get('timeout', 90))
         parts = out['candidates'][0]['content']['parts']
         return ''.join(x.get('text', '') for x in parts)
     body = {

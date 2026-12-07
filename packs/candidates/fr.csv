@@ -80,6 +80,7 @@ fr,fr_0769,1,n,home,living,طاولة خشبية,une table en bois
 fr,fr_0770,1,n,home,living,كرسي خشبي,une chaise en bois
 fr,fr_0771,1,n,home,appliances,ثلاجة منزلية,un réfrigérateur
 fr,fr_0773,2,n,home,living,مصباح أرضي,un lampadaire
+fr,fr_0775,2,n,home,appliances,موقد كهربائي,une cuisinière électrique
 fr,fr_0776,2,n,home,garden_clean,بذور الزهور,des graines de fleurs
 fr,fr_0777,3,n,home,living,إضاءة طبيعية,une lumière naturelle
 fr,fr_0778,3,n,home,appliances,كفاءة الطاقة,l efficacité énergétique
@@ -329,6 +330,7 @@ fr,fr_0112,2,noun,home,appliances,مجفف شعر,sèche cheveux
 fr,fr_0113,2,noun,home,appliances,سخان مياه,chauffe eau
 fr,fr_0114,2,noun,home,appliances,غسالة صحون,lave vaisselle
 fr,fr_0115,2,noun,home,appliances,محمصة خبز,grille pain
+fr,fr_0116,2,noun,home,appliances,مقبس كهربائي,prise électrique
 fr,fr_0117,2,noun,home,appliances,جهاز تحكم عن بعد,télécommande
 fr,fr_0119,2,noun,home,garden_clean,سائل غسيل الصحون,liquide vaisselle
 fr,fr_0120,2,noun,home,garden_clean,سائل غسيل الملابس,lessive liquide
@@ -366,6 +368,8 @@ fr,fr_0164,3,phrase,home,living,تفضل بالجلوس في غرفة المعي
 fr,fr_0167,3,noun,home,appliances,منقي هواء,purificateur d air
 fr,fr_0169,3,noun,home,appliances,مجفف ملابس,sèche linge
 fr,fr_0170,3,noun,home,appliances,شفاط مطبخ,hotte aspirante
+fr,fr_0171,3,noun,home,appliances,وصلة كهرباء متعددة,multiprise
+fr,fr_0172,3,verb,home,appliances,يفصل القابس الكهربائي,débrancher la prise
 fr,fr_0174,3,phrase,home,appliances,تأكد من إطفاء الأجهزة قبل الخروج,éteins les appareils avant de sortir
 fr,fr_0175,3,noun,home,garden_clean,منظف الزجاج,nettoyant vitres
 fr,fr_0176,3,noun,home,garden_clean,قفازات تنظيف,gants de ménage

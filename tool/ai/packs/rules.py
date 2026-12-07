@@ -13,11 +13,30 @@ BANNED = re.compile(
     r'bomb|weapon|kill\w*|murder|blood|dead|death|grave|ghost|devil|demon|hell|curse|stupid|idiot|ugly|'
     r'fat|hate|interest rate|usury|loan)\b', re.I)
 # The same policy for Arabic meanings (the app's bridge language) in the owner's word lists.
-BANNED_AR = re.compile(
-    r'(خمر|نبيذ|بيرة|كحول|مسكر|خنزير|قمار|ميسر|يانصيب|موسيق|أغني|غناء|يغني|رقص|حبيب|عشيق|غرام|قبلة|تقبيل|'
-    r'تدخين|سيجار|دخان|مخدر|حشيش|كنيس|صليب|معبد|وثن|أصنام|تمثال|سحر|ساحر|برج الحظ|تنجيم|بيكيني|مايوه|'
-    r'ملابس داخلية|وشم|قتل|دماء|دم |موت|قبر|جثة|شيطان|إبليس|لعنة|مسدس|بندقية|قنبلة|سلاح|جنس|غبي|قبيح|يكره|'
-    r'كراهية|فوائد البنك|ربا|قرض)')
+_BANNED_AR_WORDS = set(
+    'خمر نبيذ بيرة كحول مسكر خنزير قمار ميسر يانصيب موسيقى موسيقا أغنية أغاني غناء يغني رقص يرقص حبيب عشيق '
+    'قبلة تقبيل تدخين سيجارة سجائر دخان مخدر مخدرات حشيش كنيسة صليب معبد وثن أصنام تمثال سحر ساحر تنجيم '
+    'بيكيني مايوه وشم قتل دماء موت قبر جثة شيطان إبليس لعنة مسدس بندقية قنبلة سلاح جنس جنسي غبي قبيح يكره '
+    'كراهية ربا قرض فوائد'.split())
+
+
+class _ArabicBan:
+    """Whole-word match (an Arabic word may carry the article ال or one-letter prefixes): a plain
+    substring test wrongly refuses كهرباء (contains ربا), كيلوغرام (غرام) or جنسية (جنس)."""
+
+    @staticmethod
+    def search(text):
+        for token in re.findall(r'[\u0621-\u064A]+', str(text or '')):
+            forms = {token, token[2:] if token.startswith('ال') else token}
+            if len(token) > 3 and token[0] in 'وبلفك':
+                forms.add(token[1:])
+                forms.add(token[3:] if token[1:].startswith('ال') else token[1:])
+            if forms & _BANNED_AR_WORDS:
+                return token
+        return None
+
+
+BANNED_AR = _ArabicBan()
 # Emoji that show living beings, body parts or religious/forbidden things are not used.
 BAD_EMOJI = re.compile(
     r'(FACE|PERSON|PEOPLE|RUNNER|SURFER|SWIMMER|ROWER|BICYCLIST|SKIER|SNOWBOARDER|GOLFER|LIFTER|JUGGLING|'
