@@ -495,6 +495,128 @@
    "note": ""
   }
  },
+ "home.bedding_laundry": {
+  "bed_cover": {
+   "ar": "غطاء سرير",
+   "emoji": "",
+   "en": "bed cover",
+   "note": ""
+  },
+  "bed_sheet": {
+   "ar": "شرشف",
+   "emoji": "",
+   "en": "bed sheet",
+   "note": ""
+  },
+  "blanket": {
+   "ar": "بطانية",
+   "emoji": "",
+   "en": "blanket",
+   "note": ""
+  },
+  "clothes_peg": {
+   "ar": "مشبك غسيل",
+   "emoji": "",
+   "en": "clothes peg",
+   "note": ""
+  },
+  "clothesline": {
+   "ar": "حبل غسيل",
+   "emoji": "",
+   "en": "clothesline",
+   "note": ""
+  },
+  "detergent": {
+   "ar": "منظف غسيل",
+   "emoji": "",
+   "en": "detergent",
+   "note": ""
+  },
+  "dryer": {
+   "ar": "مجفف",
+   "emoji": "",
+   "en": "dryer",
+   "note": ""
+  },
+  "duvet": {
+   "ar": "لحاف سميك",
+   "emoji": "",
+   "en": "duvet",
+   "note": ""
+  },
+  "fabric_softener": {
+   "ar": "منعم أقمشة",
+   "emoji": "",
+   "en": "fabric softener",
+   "note": ""
+  },
+  "folded_clothes": {
+   "ar": "ملابس مطوية",
+   "emoji": "",
+   "en": "folded clothes",
+   "note": ""
+  },
+  "iron": {
+   "ar": "مكواة",
+   "emoji": "",
+   "en": "iron",
+   "note": ""
+  },
+  "ironing_board": {
+   "ar": "طاولة كي",
+   "emoji": "",
+   "en": "ironing board",
+   "note": ""
+  },
+  "laundry_basket": {
+   "ar": "سلة غسيل",
+   "emoji": "",
+   "en": "laundry basket",
+   "note": ""
+  },
+  "mattress": {
+   "ar": "فراش",
+   "emoji": "",
+   "en": "mattress",
+   "note": ""
+  },
+  "pillow": {
+   "ar": "وسادة نوم",
+   "emoji": "",
+   "en": "pillow",
+   "note": ""
+  },
+  "pillowcase": {
+   "ar": "غطاء وسادة",
+   "emoji": "",
+   "en": "pillowcase",
+   "note": ""
+  },
+  "prayer_mat": {
+   "ar": "سجادة صلاة",
+   "emoji": "",
+   "en": "prayer mat",
+   "note": ""
+  },
+  "quilt": {
+   "ar": "لحاف",
+   "emoji": "",
+   "en": "quilt",
+   "note": ""
+  },
+  "stain": {
+   "ar": "بقعة",
+   "emoji": "",
+   "en": "stain",
+   "note": ""
+  },
+  "washing_machine": {
+   "ar": "غسالة",
+   "emoji": "",
+   "en": "washing machine",
+   "note": ""
+  }
+ },
  "home.bedroom": {
   "alarm_clock": {
    "ar": "منبه",
@@ -1156,6 +1278,664 @@
    "note": ""
   }
  },
+ "home.cooking_tools": {
+  "apron": {
+   "ar": "مئزر",
+   "emoji": "",
+   "en": "apron",
+   "note": ""
+  },
+  "baking_tray": {
+   "ar": "صينية خبز",
+   "emoji": "",
+   "en": "baking tray",
+   "note": ""
+  },
+  "blender": {
+   "ar": "خلاط",
+   "emoji": "",
+   "en": "blender",
+   "note": ""
+  },
+  "colander": {
+   "ar": "مصفاة",
+   "emoji": "",
+   "en": "colander",
+   "note": ""
+  },
+  "cutting_board": {
+   "ar": "لوح تقطيع",
+   "emoji": "",
+   "en": "cutting board",
+   "note": ""
+  },
+  "frying_pan": {
+   "ar": "مقلاة مسطحة",
+   "emoji": "",
+   "en": "frying pan",
+   "note": ""
+  },
+  "grater": {
+   "ar": "مبشرة",
+   "emoji": "",
+   "en": "grater",
+   "note": ""
+  },
+  "kettle": {
+   "ar": "غلاية",
+   "emoji": "",
+   "en": "kettle",
+   "note": ""
+  },
+  "ladle": {
+   "ar": "مغرفة",
+   "emoji": "",
+   "en": "ladle",
+   "note": ""
+  },
+  "lid": {
+   "ar": "غطاء",
+   "emoji": "",
+   "en": "lid",
+   "note": ""
+  },
+  "measuring_cup": {
+   "ar": "كوب قياس",
+   "emoji": "",
+   "en": "measuring cup",
+   "note": ""
+  },
+  "mortar_and_pestle": {
+   "ar": "هاون",
+   "emoji": "",
+   "en": "mortar and pestle",
+   "note": ""
+  },
+  "oven_mitt": {
+   "ar": "قفاز فرن",
+   "emoji": "",
+   "en": "oven mitt",
+   "note": ""
+  },
+  "pan": {
+   "ar": "مقلاة",
+   "emoji": "",
+   "en": "pan",
+   "note": ""
+  },
+  "peeler": {
+   "ar": "مقشرة",
+   "emoji": "",
+   "en": "peeler",
+   "note": ""
+  },
+  "pot": {
+   "ar": "قدر",
+   "emoji": "",
+   "en": "pot",
+   "note": ""
+  },
+  "pressure_cooker": {
+   "ar": "قدر ضغط",
+   "emoji": "",
+   "en": "pressure cooker",
+   "note": ""
+  },
+  "rolling_pin": {
+   "ar": "شوبك",
+   "emoji": "",
+   "en": "rolling pin",
+   "note": ""
+  },
+  "spatula": {
+   "ar": "ملعقة تقليب",
+   "emoji": "",
+   "en": "spatula",
+   "note": ""
+  },
+  "strainer": {
+   "ar": "مصفاة صغيرة",
+   "emoji": "",
+   "en": "strainer",
+   "note": ""
+  },
+  "teapot": {
+   "ar": "إبريق شاي",
+   "emoji": "",
+   "en": "teapot",
+   "note": ""
+  },
+  "tongs": {
+   "ar": "ملقط",
+   "emoji": "",
+   "en": "tongs",
+   "note": ""
+  },
+  "whisk": {
+   "ar": "مخفقة",
+   "emoji": "",
+   "en": "whisk",
+   "note": ""
+  }
+ },
+ "home.decor_light": {
+  "bright": {
+   "ar": "ساطع",
+   "emoji": "",
+   "en": "bright",
+   "note": ""
+  },
+  "candle": {
+   "ar": "شمعة",
+   "emoji": "",
+   "en": "candle",
+   "note": ""
+  },
+  "chandelier": {
+   "ar": "ثريا",
+   "emoji": "",
+   "en": "chandelier",
+   "note": ""
+  },
+  "clock": {
+   "ar": "ساعة حائط",
+   "emoji": "",
+   "en": "clock",
+   "note": ""
+  },
+  "dim": {
+   "ar": "خافت",
+   "emoji": "",
+   "en": "dim",
+   "note": ""
+  },
+  "flower_pot": {
+   "ar": "أصيص",
+   "emoji": "",
+   "en": "flower pot",
+   "note": ""
+  },
+  "lamp": {
+   "ar": "مصباح",
+   "emoji": "",
+   "en": "lamp",
+   "note": ""
+  },
+  "lantern": {
+   "ar": "فانوس",
+   "emoji": "",
+   "en": "lantern",
+   "note": ""
+  },
+  "light_bulb": {
+   "ar": "لمبة",
+   "emoji": "",
+   "en": "light bulb",
+   "note": ""
+  },
+  "night_light": {
+   "ar": "مصباح ليلي",
+   "emoji": "",
+   "en": "night light",
+   "note": ""
+  },
+  "ornament": {
+   "ar": "زينة",
+   "emoji": "",
+   "en": "ornament",
+   "note": ""
+  },
+  "painting": {
+   "ar": "لوحة",
+   "emoji": "",
+   "en": "painting",
+   "note": ""
+  },
+  "picture_frame": {
+   "ar": "إطار صورة",
+   "emoji": "",
+   "en": "picture frame",
+   "note": ""
+  },
+  "rug": {
+   "ar": "بساط",
+   "emoji": "",
+   "en": "rug",
+   "note": ""
+  },
+  "shade": {
+   "ar": "غطاء مصباح",
+   "emoji": "",
+   "en": "shade",
+   "note": ""
+  },
+  "shadow": {
+   "ar": "ظل",
+   "emoji": "",
+   "en": "shadow",
+   "note": ""
+  },
+  "sunlight": {
+   "ar": "ضوء الشمس",
+   "emoji": "",
+   "en": "sunlight",
+   "note": ""
+  },
+  "vase": {
+   "ar": "مزهرية",
+   "emoji": "",
+   "en": "vase",
+   "note": ""
+  },
+  "wallpaper": {
+   "ar": "ورق جدران",
+   "emoji": "",
+   "en": "wallpaper",
+   "note": ""
+  }
+ },
+ "home.doors_windows": {
+  "blinds": {
+   "ar": "ستائر معدنية",
+   "emoji": "",
+   "en": "blinds",
+   "note": ""
+  },
+  "curtain_rod": {
+   "ar": "عمود ستارة",
+   "emoji": "",
+   "en": "curtain rod",
+   "note": ""
+  },
+  "door": {
+   "ar": "باب",
+   "emoji": "",
+   "en": "door",
+   "note": ""
+  },
+  "doorbell": {
+   "ar": "جرس الباب",
+   "emoji": "",
+   "en": "doorbell",
+   "note": ""
+  },
+  "doorway": {
+   "ar": "مدخل الباب",
+   "emoji": "",
+   "en": "doorway",
+   "note": ""
+  },
+  "frame": {
+   "ar": "إطار",
+   "emoji": "",
+   "en": "frame",
+   "note": ""
+  },
+  "gate": {
+   "ar": "بوابة",
+   "emoji": "",
+   "en": "gate",
+   "note": ""
+  },
+  "glass": {
+   "ar": "زجاج",
+   "emoji": "",
+   "en": "glass",
+   "note": ""
+  },
+  "handle": {
+   "ar": "مقبض",
+   "emoji": "",
+   "en": "handle",
+   "note": ""
+  },
+  "hinge": {
+   "ar": "مفصلة",
+   "emoji": "",
+   "en": "hinge",
+   "note": ""
+  },
+  "key": {
+   "ar": "مفتاح",
+   "emoji": "",
+   "en": "key",
+   "note": ""
+  },
+  "knock": {
+   "ar": "طرق",
+   "emoji": "",
+   "en": "knock",
+   "note": ""
+  },
+  "latch": {
+   "ar": "مزلاج",
+   "emoji": "",
+   "en": "latch",
+   "note": ""
+  },
+  "lock": {
+   "ar": "قفل",
+   "emoji": "",
+   "en": "lock",
+   "note": ""
+  },
+  "peephole": {
+   "ar": "عين سحرية",
+   "emoji": "",
+   "en": "peephole",
+   "note": ""
+  },
+  "screen_door": {
+   "ar": "باب شبكي",
+   "emoji": "",
+   "en": "screen door",
+   "note": ""
+  },
+  "shutter": {
+   "ar": "مصراع",
+   "emoji": "",
+   "en": "shutter",
+   "note": ""
+  },
+  "window": {
+   "ar": "نافذة",
+   "emoji": "",
+   "en": "window",
+   "note": ""
+  }
+ },
+ "home.electronics": {
+  "battery": {
+   "ar": "بطارية",
+   "emoji": "",
+   "en": "battery",
+   "note": ""
+  },
+  "cable": {
+   "ar": "كابل",
+   "emoji": "",
+   "en": "cable",
+   "note": ""
+  },
+  "camera": {
+   "ar": "كاميرا",
+   "emoji": "",
+   "en": "camera",
+   "note": ""
+  },
+  "charger": {
+   "ar": "شاحن",
+   "emoji": "",
+   "en": "charger",
+   "note": ""
+  },
+  "computer": {
+   "ar": "حاسوب",
+   "emoji": "",
+   "en": "computer",
+   "note": ""
+  },
+  "computer_mouse": {
+   "ar": "فأرة حاسوب",
+   "emoji": "",
+   "en": "computer mouse",
+   "note": ""
+  },
+  "display": {
+   "ar": "شاشة عرض",
+   "emoji": "",
+   "en": "display",
+   "note": ""
+  },
+  "flash_drive": {
+   "ar": "ذاكرة فلاشية",
+   "emoji": "",
+   "en": "flash drive",
+   "note": ""
+  },
+  "headset": {
+   "ar": "سماعة رأس",
+   "emoji": "",
+   "en": "headset",
+   "note": ""
+  },
+  "keyboard": {
+   "ar": "لوحة مفاتيح",
+   "emoji": "",
+   "en": "keyboard",
+   "note": ""
+  },
+  "laptop": {
+   "ar": "حاسوب محمول",
+   "emoji": "",
+   "en": "laptop",
+   "note": ""
+  },
+  "mobile_phone": {
+   "ar": "هاتف محمول",
+   "emoji": "",
+   "en": "mobile phone",
+   "note": ""
+  },
+  "monitor": {
+   "ar": "شاشة",
+   "emoji": "",
+   "en": "monitor",
+   "note": ""
+  },
+  "plug": {
+   "ar": "قابس",
+   "emoji": "",
+   "en": "plug",
+   "note": ""
+  },
+  "power_bank": {
+   "ar": "بطارية متنقلة",
+   "emoji": "",
+   "en": "power bank",
+   "note": ""
+  },
+  "printer": {
+   "ar": "طابعة",
+   "emoji": "",
+   "en": "printer",
+   "note": ""
+  },
+  "remote_control": {
+   "ar": "جهاز التحكم",
+   "emoji": "",
+   "en": "remote control",
+   "note": ""
+  },
+  "router": {
+   "ar": "جهاز توجيه",
+   "emoji": "",
+   "en": "router",
+   "note": ""
+  },
+  "smart_watch": {
+   "ar": "ساعة ذكية",
+   "emoji": "",
+   "en": "smart watch",
+   "note": ""
+  },
+  "socket": {
+   "ar": "مقبس",
+   "emoji": "",
+   "en": "socket",
+   "note": ""
+  },
+  "speaker": {
+   "ar": "مكبر صوت",
+   "emoji": "",
+   "en": "speaker",
+   "note": ""
+  },
+  "switch": {
+   "ar": "مفتاح كهرباء",
+   "emoji": "",
+   "en": "switch",
+   "note": ""
+  },
+  "tablet": {
+   "ar": "لوح إلكتروني",
+   "emoji": "",
+   "en": "tablet",
+   "note": ""
+  },
+  "television": {
+   "ar": "تلفاز",
+   "emoji": "",
+   "en": "television",
+   "note": ""
+  }
+ },
+ "home.furniture": {
+  "armchair": {
+   "ar": "كرسي مريح",
+   "emoji": "",
+   "en": "armchair",
+   "note": ""
+  },
+  "bed": {
+   "ar": "سرير",
+   "emoji": "",
+   "en": "bed",
+   "note": ""
+  },
+  "bench": {
+   "ar": "مقعد طويل",
+   "emoji": "",
+   "en": "bench",
+   "note": ""
+  },
+  "bookshelf": {
+   "ar": "رف كتب",
+   "emoji": "",
+   "en": "bookshelf",
+   "note": ""
+  },
+  "cabinet": {
+   "ar": "خزانة",
+   "emoji": "",
+   "en": "cabinet",
+   "note": ""
+  },
+  "carpet": {
+   "ar": "سجادة",
+   "emoji": "",
+   "en": "carpet",
+   "note": ""
+  },
+  "chair": {
+   "ar": "كرسي",
+   "emoji": "",
+   "en": "chair",
+   "note": ""
+  },
+  "coffee_table": {
+   "ar": "طاولة صغيرة",
+   "emoji": "",
+   "en": "coffee table",
+   "note": ""
+  },
+  "crib": {
+   "ar": "سرير أطفال",
+   "emoji": "",
+   "en": "crib",
+   "note": ""
+  },
+  "cupboard": {
+   "ar": "دولاب",
+   "emoji": "",
+   "en": "cupboard",
+   "note": ""
+  },
+  "curtain": {
+   "ar": "ستارة",
+   "emoji": "",
+   "en": "curtain",
+   "note": ""
+  },
+  "cushion": {
+   "ar": "وسادة",
+   "emoji": "",
+   "en": "cushion",
+   "note": ""
+  },
+  "desk": {
+   "ar": "مكتب",
+   "emoji": "",
+   "en": "desk",
+   "note": ""
+  },
+  "dining_table": {
+   "ar": "طاولة طعام",
+   "emoji": "",
+   "en": "dining table",
+   "note": ""
+  },
+  "drawer": {
+   "ar": "درج",
+   "emoji": "",
+   "en": "drawer",
+   "note": ""
+  },
+  "hanger": {
+   "ar": "علاقة ملابس",
+   "emoji": "",
+   "en": "hanger",
+   "note": ""
+  },
+  "mirror": {
+   "ar": "مرآة",
+   "emoji": "",
+   "en": "mirror",
+   "note": ""
+  },
+  "nightstand": {
+   "ar": "طاولة بجانب السرير",
+   "emoji": "",
+   "en": "nightstand",
+   "note": ""
+  },
+  "shelf": {
+   "ar": "رف",
+   "emoji": "",
+   "en": "shelf",
+   "note": ""
+  },
+  "shoe_rack": {
+   "ar": "رف أحذية",
+   "emoji": "",
+   "en": "shoe rack",
+   "note": ""
+  },
+  "sofa": {
+   "ar": "أريكة",
+   "emoji": "",
+   "en": "sofa",
+   "note": ""
+  },
+  "stool": {
+   "ar": "مقعد بلا ظهر",
+   "emoji": "",
+   "en": "stool",
+   "note": ""
+  },
+  "table": {
+   "ar": "طاولة",
+   "emoji": "",
+   "en": "table",
+   "note": ""
+  },
+  "wardrobe": {
+   "ar": "خزانة ملابس",
+   "emoji": "",
+   "en": "wardrobe",
+   "note": ""
+  }
+ },
  "home.garden_clean": {
   "bench": {
    "ar": "مقعد حديقة",
@@ -1311,6 +2091,152 @@
    "ar": "عربة يدوية",
    "emoji": "",
    "en": "wheelbarrow",
+   "note": ""
+  }
+ },
+ "home.house_rooms": {
+  "attic": {
+   "ar": "علية",
+   "emoji": "",
+   "en": "attic",
+   "note": ""
+  },
+  "balcony": {
+   "ar": "شرفة",
+   "emoji": "",
+   "en": "balcony",
+   "note": ""
+  },
+  "basement": {
+   "ar": "قبو",
+   "emoji": "",
+   "en": "basement",
+   "note": ""
+  },
+  "bathroom": {
+   "ar": "حمام",
+   "emoji": "",
+   "en": "bathroom",
+   "note": ""
+  },
+  "bedroom": {
+   "ar": "غرفة نوم",
+   "emoji": "",
+   "en": "bedroom",
+   "note": ""
+  },
+  "ceiling": {
+   "ar": "سقف الغرفة",
+   "emoji": "",
+   "en": "ceiling",
+   "note": ""
+  },
+  "corridor": {
+   "ar": "ممر",
+   "emoji": "",
+   "en": "corridor",
+   "note": ""
+  },
+  "entrance": {
+   "ar": "مدخل",
+   "emoji": "",
+   "en": "entrance",
+   "note": ""
+  },
+  "floor": {
+   "ar": "أرضية",
+   "emoji": "",
+   "en": "floor",
+   "note": ""
+  },
+  "garage": {
+   "ar": "مرآب",
+   "emoji": "",
+   "en": "garage",
+   "note": ""
+  },
+  "garden": {
+   "ar": "حديقة",
+   "emoji": "",
+   "en": "garden",
+   "note": ""
+  },
+  "guest_room": {
+   "ar": "غرفة ضيوف",
+   "emoji": "",
+   "en": "guest room",
+   "note": ""
+  },
+  "hall": {
+   "ar": "صالة",
+   "emoji": "",
+   "en": "hall",
+   "note": ""
+  },
+  "kitchen": {
+   "ar": "مطبخ",
+   "emoji": "",
+   "en": "kitchen",
+   "note": ""
+  },
+  "laundry_room": {
+   "ar": "غرفة الغسيل",
+   "emoji": "",
+   "en": "laundry room",
+   "note": ""
+  },
+  "living_room": {
+   "ar": "غرفة المعيشة",
+   "emoji": "",
+   "en": "living room",
+   "note": ""
+  },
+  "roof": {
+   "ar": "سقف المنزل",
+   "emoji": "",
+   "en": "roof",
+   "note": ""
+  },
+  "staircase": {
+   "ar": "درج السلالم",
+   "emoji": "",
+   "en": "staircase",
+   "note": ""
+  },
+  "storeroom": {
+   "ar": "مخزن",
+   "emoji": "",
+   "en": "storeroom",
+   "note": ""
+  },
+  "study_room": {
+   "ar": "غرفة دراسة",
+   "emoji": "",
+   "en": "study room",
+   "note": ""
+  },
+  "toilet": {
+   "ar": "مرحاض",
+   "emoji": "",
+   "en": "toilet",
+   "note": ""
+  },
+  "wall": {
+   "ar": "جدار",
+   "emoji": "",
+   "en": "wall",
+   "note": ""
+  },
+  "window_sill": {
+   "ar": "حافة النافذة",
+   "emoji": "",
+   "en": "window sill",
+   "note": ""
+  },
+  "yard": {
+   "ar": "فناء",
+   "emoji": "",
+   "en": "yard",
    "note": ""
   }
  },
@@ -1672,6 +2598,298 @@
    "note": ""
   }
  },
+ "home.tools_repair": {
+  "bolt": {
+   "ar": "مسمار قلاووظ",
+   "emoji": "",
+   "en": "bolt",
+   "note": ""
+  },
+  "chisel": {
+   "ar": "إزميل",
+   "emoji": "",
+   "en": "chisel",
+   "note": ""
+  },
+  "drill": {
+   "ar": "مثقاب",
+   "emoji": "",
+   "en": "drill",
+   "note": ""
+  },
+  "extension_cord": {
+   "ar": "وصلة كهرباء",
+   "emoji": "",
+   "en": "extension cord",
+   "note": ""
+  },
+  "flashlight": {
+   "ar": "مصباح يدوي",
+   "emoji": "",
+   "en": "flashlight",
+   "note": ""
+  },
+  "glue": {
+   "ar": "صمغ",
+   "emoji": "",
+   "en": "glue",
+   "note": ""
+  },
+  "hammer": {
+   "ar": "مطرقة",
+   "emoji": "",
+   "en": "hammer",
+   "note": ""
+  },
+  "ladder": {
+   "ar": "سلم",
+   "emoji": "",
+   "en": "ladder",
+   "note": ""
+  },
+  "nail": {
+   "ar": "مسمار",
+   "emoji": "",
+   "en": "nail",
+   "note": ""
+  },
+  "nut": {
+   "ar": "صامولة",
+   "emoji": "",
+   "en": "nut",
+   "note": ""
+  },
+  "paintbrush": {
+   "ar": "فرشاة دهان",
+   "emoji": "",
+   "en": "paintbrush",
+   "note": ""
+  },
+  "pliers": {
+   "ar": "كماشة",
+   "emoji": "",
+   "en": "pliers",
+   "note": ""
+  },
+  "repair": {
+   "ar": "إصلاح",
+   "emoji": "",
+   "en": "repair",
+   "note": ""
+  },
+  "rope": {
+   "ar": "حبل",
+   "emoji": "",
+   "en": "rope",
+   "note": ""
+  },
+  "sandpaper": {
+   "ar": "ورق صنفرة",
+   "emoji": "",
+   "en": "sandpaper",
+   "note": ""
+  },
+  "saw": {
+   "ar": "منشار",
+   "emoji": "",
+   "en": "saw",
+   "note": ""
+  },
+  "screw": {
+   "ar": "برغي",
+   "emoji": "",
+   "en": "screw",
+   "note": ""
+  },
+  "screwdriver": {
+   "ar": "مفك",
+   "emoji": "",
+   "en": "screwdriver",
+   "note": ""
+  },
+  "shovel": {
+   "ar": "مجرفة",
+   "emoji": "",
+   "en": "shovel",
+   "note": ""
+  },
+  "spanner": {
+   "ar": "مفتاح إنجليزي",
+   "emoji": "",
+   "en": "spanner",
+   "note": ""
+  },
+  "spirit_level": {
+   "ar": "ميزان بناء",
+   "emoji": "",
+   "en": "spirit level",
+   "note": ""
+  },
+  "tape_measure": {
+   "ar": "شريط قياس",
+   "emoji": "",
+   "en": "tape measure",
+   "note": ""
+  },
+  "toolbox": {
+   "ar": "صندوق أدوات",
+   "emoji": "",
+   "en": "toolbox",
+   "note": ""
+  },
+  "wrench": {
+   "ar": "مفتاح ربط",
+   "emoji": "",
+   "en": "wrench",
+   "note": ""
+  }
+ },
+ "life.appearance": {
+  "beautiful": {
+   "ar": "جميل",
+   "emoji": "",
+   "en": "beautiful",
+   "note": ""
+  },
+  "black_hair": {
+   "ar": "شعر أسود",
+   "emoji": "",
+   "en": "black hair",
+   "note": ""
+  },
+  "brown_eyes": {
+   "ar": "عيون بنية",
+   "emoji": "",
+   "en": "brown eyes",
+   "note": ""
+  },
+  "clean_clothes": {
+   "ar": "ملابس نظيفة",
+   "emoji": "",
+   "en": "clean clothes",
+   "note": ""
+  },
+  "curly_hair": {
+   "ar": "شعر مجعد",
+   "emoji": "",
+   "en": "curly hair",
+   "note": ""
+  },
+  "face": {
+   "ar": "وجه",
+   "emoji": "",
+   "en": "face",
+   "note": ""
+  },
+  "glasses": {
+   "ar": "نظارة",
+   "emoji": "",
+   "en": "glasses",
+   "note": ""
+  },
+  "handsome": {
+   "ar": "وسيم",
+   "emoji": "",
+   "en": "handsome",
+   "note": ""
+  },
+  "hat": {
+   "ar": "قبعة",
+   "emoji": "",
+   "en": "hat",
+   "note": ""
+  },
+  "height": {
+   "ar": "طول القامة",
+   "emoji": "",
+   "en": "height",
+   "note": ""
+  },
+  "long_hair": {
+   "ar": "شعر طويل",
+   "emoji": "",
+   "en": "long hair",
+   "note": ""
+  },
+  "neat": {
+   "ar": "أنيق",
+   "emoji": "",
+   "en": "neat",
+   "note": ""
+  },
+  "old": {
+   "ar": "مسن",
+   "emoji": "",
+   "en": "old",
+   "note": ""
+  },
+  "pale": {
+   "ar": "شاحب",
+   "emoji": "",
+   "en": "pale",
+   "note": ""
+  },
+  "scarf": {
+   "ar": "وشاح",
+   "emoji": "",
+   "en": "scarf",
+   "note": ""
+  },
+  "short": {
+   "ar": "قصير",
+   "emoji": "",
+   "en": "short",
+   "note": ""
+  },
+  "smile": {
+   "ar": "ابتسامة",
+   "emoji": "",
+   "en": "smile",
+   "note": ""
+  },
+  "strong": {
+   "ar": "قوي البنية",
+   "emoji": "",
+   "en": "strong",
+   "note": ""
+  },
+  "tall": {
+   "ar": "طويل",
+   "emoji": "",
+   "en": "tall",
+   "note": ""
+  },
+  "tanned": {
+   "ar": "سمرة",
+   "emoji": "",
+   "en": "tanned",
+   "note": ""
+  },
+  "thin": {
+   "ar": "نحيف",
+   "emoji": "",
+   "en": "thin",
+   "note": ""
+  },
+  "weight": {
+   "ar": "وزن",
+   "emoji": "",
+   "en": "weight",
+   "note": ""
+  },
+  "wrinkle": {
+   "ar": "تجعيدة",
+   "emoji": "",
+   "en": "wrinkle",
+   "note": ""
+  },
+  "young": {
+   "ar": "شاب",
+   "emoji": "",
+   "en": "young",
+   "note": ""
+  }
+ },
  "life.body_health": {
   "abdomen": {
    "emoji": "",
@@ -1881,6 +3099,18 @@
    "en": "eye",
    "note": ""
   },
+  "eyebrow": {
+   "ar": "حاجب",
+   "emoji": "",
+   "en": "eyebrow",
+   "note": ""
+  },
+  "eyelash": {
+   "ar": "رمش",
+   "emoji": "",
+   "en": "eyelash",
+   "note": ""
+  },
   "face": {
    "ar": "وجه",
    "emoji": "",
@@ -1902,6 +3132,12 @@
    "ar": "إصبع",
    "emoji": "",
    "en": "finger",
+   "note": ""
+  },
+  "fist": {
+   "ar": "قبضة",
+   "emoji": "",
+   "en": "fist",
    "note": ""
   },
   "flu": {
@@ -2023,6 +3259,12 @@
    "en": "intestine",
    "note": "long tube where digestion and nutrient absorption continue"
   },
+  "kidney": {
+   "ar": "كلية",
+   "emoji": "",
+   "en": "kidney",
+   "note": ""
+  },
   "knee": {
    "ar": "ركبة",
    "emoji": "",
@@ -2039,6 +3281,18 @@
    "emoji": "",
    "en": "ligament",
    "note": "tough band connecting bone to bone at joints"
+  },
+  "lip": {
+   "ar": "شفة",
+   "emoji": "",
+   "en": "lip",
+   "note": ""
+  },
+  "lung": {
+   "ar": "رئة",
+   "emoji": "",
+   "en": "lung",
+   "note": ""
   },
   "lymph": {
    "emoji": "",
@@ -2077,6 +3331,12 @@
    "en": "muscle",
    "note": "contractile tissue producing movement and force"
   },
+  "nail": {
+   "ar": "ظفر",
+   "emoji": "",
+   "en": "nail",
+   "note": ""
+  },
   "neck": {
    "ar": "رقبة",
    "emoji": "",
@@ -2103,6 +3363,12 @@
    "emoji": "",
    "en": "osteoporosis",
    "note": "Bone density loss leading to fragile bones"
+  },
+  "palm": {
+   "ar": "كف اليد",
+   "emoji": "",
+   "en": "palm",
+   "note": ""
   },
   "pancreas": {
    "emoji": "",
@@ -2150,6 +3416,18 @@
    "en": "skeleton",
    "note": "framework of bones supporting the body"
   },
+  "skin": {
+   "ar": "جلد",
+   "emoji": "",
+   "en": "skin",
+   "note": ""
+  },
+  "spine": {
+   "ar": "عمود فقري",
+   "emoji": "",
+   "en": "spine",
+   "note": ""
+  },
   "stamina": {
    "emoji": "",
    "en": "stamina",
@@ -2166,15 +3444,39 @@
    "en": "symptom",
    "note": "subjective indication of a disease felt by the patient"
   },
+  "tear": {
+   "ar": "دمعة",
+   "emoji": "",
+   "en": "tear",
+   "note": ""
+  },
   "tendon": {
    "emoji": "",
    "en": "tendon",
    "note": "fibrous cord attaching muscle to bone"
   },
+  "throat": {
+   "ar": "حلق",
+   "emoji": "",
+   "en": "throat",
+   "note": ""
+  },
+  "thumb": {
+   "ar": "إبهام",
+   "emoji": "",
+   "en": "thumb",
+   "note": ""
+  },
   "thyroid": {
    "emoji": "",
    "en": "thyroid",
    "note": "neck gland regulating metabolism via hormones"
+  },
+  "toe": {
+   "ar": "إصبع القدم",
+   "emoji": "",
+   "en": "toe",
+   "note": ""
   },
   "tongue": {
    "ar": "لسان",
@@ -2193,10 +3495,28 @@
    "en": "vaccine",
    "note": "biological preparation that provides immunity to a disease"
   },
+  "vein": {
+   "ar": "وريد",
+   "emoji": "",
+   "en": "vein",
+   "note": ""
+  },
   "vitamin": {
    "ar": "فيتامين",
    "emoji": "",
    "en": "vitamin",
+   "note": ""
+  },
+  "voice": {
+   "ar": "صوت الإنسان",
+   "emoji": "",
+   "en": "voice",
+   "note": ""
+  },
+  "waist": {
+   "ar": "خصر",
+   "emoji": "",
+   "en": "waist",
    "note": ""
   },
   "wrist": {
@@ -2229,6 +3549,12 @@
    "ar": "زر",
    "emoji": "",
    "en": "button",
+   "note": ""
+  },
+  "cap": {
+   "ar": "كاب",
+   "emoji": "",
+   "en": "cap",
    "note": ""
   },
   "coat": {
@@ -2267,6 +3593,12 @@
    "en": "hat",
    "note": ""
   },
+  "headscarf": {
+   "ar": "حجاب",
+   "emoji": "",
+   "en": "headscarf",
+   "note": ""
+  },
   "jacket": {
    "ar": "سترة",
    "emoji": "",
@@ -2289,6 +3621,12 @@
    "ar": "جيب",
    "emoji": "",
    "en": "pocket",
+   "note": ""
+  },
+  "raincoat": {
+   "ar": "معطف مطر",
+   "emoji": "",
+   "en": "raincoat",
    "note": ""
   },
   "sandals": {
@@ -2345,6 +3683,12 @@
    "en": "sock",
    "note": ""
   },
+  "socks": {
+   "ar": "جوارب",
+   "emoji": "",
+   "en": "socks",
+   "note": ""
+  },
   "suit": {
    "ar": "بدلة رسمية",
    "emoji": "",
@@ -2363,16 +3707,180 @@
    "en": "tie",
    "note": ""
   },
+  "traditional_dress": {
+   "ar": "ثوب تقليدي",
+   "emoji": "",
+   "en": "traditional dress",
+   "note": ""
+  },
+  "turban": {
+   "ar": "عمامة",
+   "emoji": "",
+   "en": "turban",
+   "note": ""
+  },
   "umbrella": {
    "ar": "مظلة مطر",
    "emoji": "",
    "en": "umbrella",
    "note": ""
   },
+  "uniform_clothing": {
+   "ar": "زي مدرسي",
+   "emoji": "",
+   "en": "uniform clothing",
+   "note": ""
+  },
   "zipper": {
    "ar": "سحاب",
    "emoji": "",
    "en": "zipper",
+   "note": ""
+  }
+ },
+ "life.cooking_methods": {
+  "bake": {
+   "ar": "يخبز",
+   "emoji": "",
+   "en": "bake",
+   "note": ""
+  },
+  "boil": {
+   "ar": "يغلي",
+   "emoji": "",
+   "en": "boil",
+   "note": ""
+  },
+  "chop": {
+   "ar": "يقطع",
+   "emoji": "",
+   "en": "chop",
+   "note": ""
+  },
+  "cook": {
+   "ar": "يطبخ",
+   "emoji": "",
+   "en": "cook",
+   "note": ""
+  },
+  "cooked": {
+   "ar": "مطبوخ",
+   "emoji": "",
+   "en": "cooked",
+   "note": ""
+  },
+  "cool_down": {
+   "ar": "يبرد",
+   "emoji": "",
+   "en": "cool down",
+   "note": ""
+  },
+  "cut_into_cubes": {
+   "ar": "يقطع مكعبات",
+   "emoji": "",
+   "en": "cut into cubes",
+   "note": ""
+  },
+  "fry": {
+   "ar": "يقلي",
+   "emoji": "",
+   "en": "fry",
+   "note": ""
+  },
+  "grill": {
+   "ar": "يشوي",
+   "emoji": "",
+   "en": "grill",
+   "note": ""
+  },
+  "heat": {
+   "ar": "يسخن",
+   "emoji": "",
+   "en": "heat",
+   "note": ""
+  },
+  "knead": {
+   "ar": "يعجن",
+   "emoji": "",
+   "en": "knead",
+   "note": ""
+  },
+  "mix": {
+   "ar": "يخلط",
+   "emoji": "",
+   "en": "mix",
+   "note": ""
+  },
+  "peel": {
+   "ar": "يقشر",
+   "emoji": "",
+   "en": "peel",
+   "note": ""
+  },
+  "pour": {
+   "ar": "يصب",
+   "emoji": "",
+   "en": "pour",
+   "note": ""
+  },
+  "roast": {
+   "ar": "يحمص",
+   "emoji": "",
+   "en": "roast",
+   "note": ""
+  },
+  "season": {
+   "ar": "يتبل",
+   "emoji": "",
+   "en": "season",
+   "note": ""
+  },
+  "serve": {
+   "ar": "يقدم",
+   "emoji": "",
+   "en": "serve",
+   "note": ""
+  },
+  "slice": {
+   "ar": "يقطع شرائح",
+   "emoji": "",
+   "en": "slice",
+   "note": ""
+  },
+  "sprinkle": {
+   "ar": "يرش",
+   "emoji": "",
+   "en": "sprinkle",
+   "note": ""
+  },
+  "steam": {
+   "ar": "يطهو بالبخار",
+   "emoji": "",
+   "en": "steam",
+   "note": ""
+  },
+  "stew": {
+   "ar": "يطهو ببطء",
+   "emoji": "",
+   "en": "stew",
+   "note": ""
+  },
+  "stir": {
+   "ar": "يحرك",
+   "emoji": "",
+   "en": "stir",
+   "note": ""
+  },
+  "taste": {
+   "ar": "يتذوق",
+   "emoji": "",
+   "en": "taste",
+   "note": ""
+  },
+  "wash_vegetables": {
+   "ar": "يغسل الخضار",
+   "emoji": "",
+   "en": "wash vegetables",
    "note": ""
   }
  },
@@ -2826,6 +4334,304 @@
    "emoji": "✏️",
    "en": "write",
    "note": "to make letters"
+  }
+ },
+ "life.dairy_bakery": {
+  "baguette": {
+   "ar": "باغيت",
+   "emoji": "",
+   "en": "baguette",
+   "note": ""
+  },
+  "baked": {
+   "ar": "مخبوز",
+   "emoji": "",
+   "en": "baked",
+   "note": ""
+  },
+  "bakery": {
+   "ar": "مخبز",
+   "emoji": "",
+   "en": "bakery",
+   "note": ""
+  },
+  "biscuit": {
+   "ar": "بسكويت",
+   "emoji": "",
+   "en": "biscuit",
+   "note": ""
+  },
+  "bread": {
+   "ar": "خبز",
+   "emoji": "",
+   "en": "bread",
+   "note": ""
+  },
+  "bun": {
+   "ar": "كعكة صغيرة",
+   "emoji": "",
+   "en": "bun",
+   "note": ""
+  },
+  "butter": {
+   "ar": "زبدة",
+   "emoji": "",
+   "en": "butter",
+   "note": ""
+  },
+  "cake": {
+   "ar": "كعكة",
+   "emoji": "",
+   "en": "cake",
+   "note": ""
+  },
+  "cheese": {
+   "ar": "جبن",
+   "emoji": "",
+   "en": "cheese",
+   "note": ""
+  },
+  "cream": {
+   "ar": "قشدة",
+   "emoji": "",
+   "en": "cream",
+   "note": ""
+  },
+  "cream_cheese": {
+   "ar": "جبنة كريمية",
+   "emoji": "",
+   "en": "cream cheese",
+   "note": ""
+  },
+  "croissant": {
+   "ar": "كرواسان",
+   "emoji": "",
+   "en": "croissant",
+   "note": ""
+  },
+  "dough": {
+   "ar": "عجين",
+   "emoji": "",
+   "en": "dough",
+   "note": ""
+  },
+  "egg": {
+   "ar": "بيضة",
+   "emoji": "",
+   "en": "egg",
+   "note": ""
+  },
+  "flatbread": {
+   "ar": "خبز مسطح",
+   "emoji": "",
+   "en": "flatbread",
+   "note": ""
+  },
+  "flour": {
+   "ar": "دقيق",
+   "emoji": "",
+   "en": "flour",
+   "note": ""
+  },
+  "fresh_cheese": {
+   "ar": "جبنة طازجة",
+   "emoji": "",
+   "en": "fresh cheese",
+   "note": ""
+  },
+  "ghee": {
+   "ar": "سمن",
+   "emoji": "",
+   "en": "ghee",
+   "note": ""
+  },
+  "muffin": {
+   "ar": "مافن",
+   "emoji": "",
+   "en": "muffin",
+   "note": ""
+  },
+  "pie": {
+   "ar": "فطيرة",
+   "emoji": "",
+   "en": "pie",
+   "note": ""
+  },
+  "sliced_bread": {
+   "ar": "خبز شرائح",
+   "emoji": "",
+   "en": "sliced bread",
+   "note": ""
+  },
+  "toast": {
+   "ar": "خبز محمص",
+   "emoji": "",
+   "en": "toast",
+   "note": ""
+  },
+  "whole_wheat_bread": {
+   "ar": "خبز القمح الكامل",
+   "emoji": "",
+   "en": "whole wheat bread",
+   "note": ""
+  },
+  "yogurt": {
+   "ar": "زبادي",
+   "emoji": "",
+   "en": "yogurt",
+   "note": ""
+  }
+ },
+ "life.drinks": {
+  "apple_juice": {
+   "ar": "عصير تفاح",
+   "emoji": "",
+   "en": "apple juice",
+   "note": ""
+  },
+  "buttermilk": {
+   "ar": "لبن مخيض",
+   "emoji": "",
+   "en": "buttermilk",
+   "note": ""
+  },
+  "carrot_juice": {
+   "ar": "عصير جزر",
+   "emoji": "",
+   "en": "carrot juice",
+   "note": ""
+  },
+  "coconut_water": {
+   "ar": "ماء جوز الهند",
+   "emoji": "",
+   "en": "coconut water",
+   "note": ""
+  },
+  "coffee": {
+   "ar": "قهوة",
+   "emoji": "",
+   "en": "coffee",
+   "note": ""
+  },
+  "cold_drink": {
+   "ar": "مشروب بارد",
+   "emoji": "",
+   "en": "cold drink",
+   "note": ""
+  },
+  "green_tea": {
+   "ar": "شاي أخضر",
+   "emoji": "",
+   "en": "green tea",
+   "note": ""
+  },
+  "hot_chocolate": {
+   "ar": "شوكولاتة ساخنة",
+   "emoji": "",
+   "en": "hot chocolate",
+   "note": ""
+  },
+  "hot_drink": {
+   "ar": "مشروب ساخن",
+   "emoji": "",
+   "en": "hot drink",
+   "note": ""
+  },
+  "ice": {
+   "ar": "ثلج",
+   "emoji": "",
+   "en": "ice",
+   "note": ""
+  },
+  "juice": {
+   "ar": "عصير",
+   "emoji": "",
+   "en": "juice",
+   "note": ""
+  },
+  "lemonade": {
+   "ar": "عصير ليمون",
+   "emoji": "",
+   "en": "lemonade",
+   "note": ""
+  },
+  "milk": {
+   "ar": "حليب",
+   "emoji": "",
+   "en": "milk",
+   "note": ""
+  },
+  "milkshake": {
+   "ar": "ميلك شيك",
+   "emoji": "",
+   "en": "milkshake",
+   "note": ""
+  },
+  "mineral_water": {
+   "ar": "مياه معدنية",
+   "emoji": "",
+   "en": "mineral water",
+   "note": ""
+  },
+  "mint_tea": {
+   "ar": "شاي بالنعناع",
+   "emoji": "",
+   "en": "mint tea",
+   "note": ""
+  },
+  "orange_juice": {
+   "ar": "عصير برتقال",
+   "emoji": "",
+   "en": "orange juice",
+   "note": ""
+  },
+  "pomegranate_juice": {
+   "ar": "عصير رمان",
+   "emoji": "",
+   "en": "pomegranate juice",
+   "note": ""
+  },
+  "smoothie": {
+   "ar": "عصير مخفوق",
+   "emoji": "",
+   "en": "smoothie",
+   "note": ""
+  },
+  "soda": {
+   "ar": "مشروب غازي",
+   "emoji": "",
+   "en": "soda",
+   "note": ""
+  },
+  "sparkling_water": {
+   "ar": "ماء غازي",
+   "emoji": "",
+   "en": "sparkling water",
+   "note": ""
+  },
+  "tea": {
+   "ar": "شاي",
+   "emoji": "",
+   "en": "tea",
+   "note": ""
+  },
+  "thirsty": {
+   "ar": "عطشان",
+   "emoji": "",
+   "en": "thirsty",
+   "note": ""
+  },
+  "water": {
+   "ar": "ماء",
+   "emoji": "",
+   "en": "water",
+   "note": ""
+  },
+  "yogurt_drink": {
+   "ar": "شراب لبن",
+   "emoji": "",
+   "en": "yogurt drink",
+   "note": ""
   }
  },
  "life.family_traits": {
@@ -4705,6 +6511,888 @@
    "note": "greeting or response to thanks"
   }
  },
+ "life.hobbies": {
+  "badminton": {
+   "ar": "ريشة طائرة",
+   "emoji": "",
+   "en": "badminton",
+   "note": ""
+  },
+  "calligraphy": {
+   "ar": "خط",
+   "emoji": "",
+   "en": "calligraphy",
+   "note": ""
+  },
+  "camping": {
+   "ar": "تخييم",
+   "emoji": "",
+   "en": "camping",
+   "note": ""
+  },
+  "chess": {
+   "ar": "شطرنج",
+   "emoji": "",
+   "en": "chess",
+   "note": ""
+  },
+  "collecting": {
+   "ar": "جمع",
+   "emoji": "",
+   "en": "collecting",
+   "note": ""
+  },
+  "cooking": {
+   "ar": "طبخ",
+   "emoji": "",
+   "en": "cooking",
+   "note": ""
+  },
+  "cricket": {
+   "ar": "كريكت",
+   "emoji": "",
+   "en": "cricket",
+   "note": ""
+  },
+  "cycling": {
+   "ar": "ركوب الدراجة",
+   "emoji": "",
+   "en": "cycling",
+   "note": ""
+  },
+  "drawing": {
+   "ar": "رسم",
+   "emoji": "",
+   "en": "drawing",
+   "note": ""
+  },
+  "fishing": {
+   "ar": "صيد سمك",
+   "emoji": "",
+   "en": "fishing",
+   "note": ""
+  },
+  "football": {
+   "ar": "كرة قدم",
+   "emoji": "",
+   "en": "football",
+   "note": ""
+  },
+  "gardening": {
+   "ar": "بستنة",
+   "emoji": "",
+   "en": "gardening",
+   "note": ""
+  },
+  "hiking": {
+   "ar": "تنزه جبلي",
+   "emoji": "",
+   "en": "hiking",
+   "note": ""
+  },
+  "knitting": {
+   "ar": "حياكة",
+   "emoji": "",
+   "en": "knitting",
+   "note": ""
+  },
+  "learning": {
+   "ar": "تعلم",
+   "emoji": "",
+   "en": "learning",
+   "note": ""
+  },
+  "painting": {
+   "ar": "تلوين",
+   "emoji": "",
+   "en": "painting",
+   "note": ""
+  },
+  "photography": {
+   "ar": "تصوير",
+   "emoji": "",
+   "en": "photography",
+   "note": ""
+  },
+  "puzzle": {
+   "ar": "لغز",
+   "emoji": "",
+   "en": "puzzle",
+   "note": ""
+  },
+  "reading": {
+   "ar": "قراءة",
+   "emoji": "",
+   "en": "reading",
+   "note": ""
+  },
+  "sewing": {
+   "ar": "خياطة",
+   "emoji": "",
+   "en": "sewing",
+   "note": ""
+  },
+  "swimming": {
+   "ar": "سباحة",
+   "emoji": "",
+   "en": "swimming",
+   "note": ""
+  },
+  "travel": {
+   "ar": "سفر",
+   "emoji": "",
+   "en": "travel",
+   "note": ""
+  },
+  "volunteering": {
+   "ar": "تطوع",
+   "emoji": "",
+   "en": "volunteering",
+   "note": ""
+  },
+  "writing": {
+   "ar": "كتابة",
+   "emoji": "",
+   "en": "writing",
+   "note": ""
+  }
+ },
+ "life.kids_play": {
+  "ball": {
+   "ar": "كرة",
+   "emoji": "",
+   "en": "ball",
+   "note": ""
+  },
+  "balloon": {
+   "ar": "بالون",
+   "emoji": "",
+   "en": "balloon",
+   "note": ""
+  },
+  "bicycle": {
+   "ar": "دراجة",
+   "emoji": "",
+   "en": "bicycle",
+   "note": ""
+  },
+  "building_blocks": {
+   "ar": "مكعبات بناء",
+   "emoji": "",
+   "en": "building blocks",
+   "note": ""
+  },
+  "coloring_book": {
+   "ar": "كتاب تلوين",
+   "emoji": "",
+   "en": "coloring book",
+   "note": ""
+  },
+  "crayon": {
+   "ar": "قلم تلوين",
+   "emoji": "",
+   "en": "crayon",
+   "note": ""
+  },
+  "doll": {
+   "ar": "دمية",
+   "emoji": "",
+   "en": "doll",
+   "note": ""
+  },
+  "game": {
+   "ar": "لعبة جماعية",
+   "emoji": "",
+   "en": "game",
+   "note": ""
+  },
+  "hide_and_seek": {
+   "ar": "غميضة",
+   "emoji": "",
+   "en": "hide and seek",
+   "note": ""
+  },
+  "jump_rope": {
+   "ar": "حبل قفز",
+   "emoji": "",
+   "en": "jump rope",
+   "note": ""
+  },
+  "kite": {
+   "ar": "طائرة ورقية",
+   "emoji": "",
+   "en": "kite",
+   "note": ""
+  },
+  "laugh": {
+   "ar": "يضحك",
+   "emoji": "",
+   "en": "laugh",
+   "note": ""
+  },
+  "marbles": {
+   "ar": "بلي",
+   "emoji": "",
+   "en": "marbles",
+   "note": ""
+  },
+  "play": {
+   "ar": "يلعب",
+   "emoji": "",
+   "en": "play",
+   "note": ""
+  },
+  "playground": {
+   "ar": "ملعب أطفال",
+   "emoji": "",
+   "en": "playground",
+   "note": ""
+  },
+  "puzzle_piece": {
+   "ar": "قطعة أحجية",
+   "emoji": "",
+   "en": "puzzle piece",
+   "note": ""
+  },
+  "race": {
+   "ar": "سباق",
+   "emoji": "",
+   "en": "race",
+   "note": ""
+  },
+  "sandbox": {
+   "ar": "صندوق رمل",
+   "emoji": "",
+   "en": "sandbox",
+   "note": ""
+  },
+  "slide": {
+   "ar": "زحليقة",
+   "emoji": "",
+   "en": "slide",
+   "note": ""
+  },
+  "story": {
+   "ar": "قصة",
+   "emoji": "",
+   "en": "story",
+   "note": ""
+  },
+  "swing": {
+   "ar": "أرجوحة",
+   "emoji": "",
+   "en": "swing",
+   "note": ""
+  },
+  "team": {
+   "ar": "فريق",
+   "emoji": "",
+   "en": "team",
+   "note": ""
+  },
+  "toy": {
+   "ar": "لعبة",
+   "emoji": "",
+   "en": "toy",
+   "note": ""
+  },
+  "toy_car": {
+   "ar": "سيارة لعبة",
+   "emoji": "",
+   "en": "toy car",
+   "note": ""
+  }
+ },
+ "life.meat_fish": {
+  "beef": {
+   "ar": "لحم بقري",
+   "emoji": "",
+   "en": "beef",
+   "note": ""
+  },
+  "bone_broth": {
+   "ar": "مرق عظام",
+   "emoji": "",
+   "en": "bone broth",
+   "note": ""
+  },
+  "butcher": {
+   "ar": "جزار",
+   "emoji": "",
+   "en": "butcher",
+   "note": ""
+  },
+  "chicken": {
+   "ar": "دجاج",
+   "emoji": "",
+   "en": "chicken",
+   "note": ""
+  },
+  "crab": {
+   "ar": "سلطعون",
+   "emoji": "",
+   "en": "crab",
+   "note": ""
+  },
+  "fish": {
+   "ar": "سمك",
+   "emoji": "",
+   "en": "fish",
+   "note": ""
+  },
+  "fish_fillet": {
+   "ar": "شريحة سمك",
+   "emoji": "",
+   "en": "fish fillet",
+   "note": ""
+  },
+  "fresh_fish": {
+   "ar": "سمك طازج",
+   "emoji": "",
+   "en": "fresh fish",
+   "note": ""
+  },
+  "frozen_meat": {
+   "ar": "لحم مجمد",
+   "emoji": "",
+   "en": "frozen meat",
+   "note": ""
+  },
+  "grilled_chicken": {
+   "ar": "دجاج مشوي",
+   "emoji": "",
+   "en": "grilled chicken",
+   "note": ""
+  },
+  "halal_meat": {
+   "ar": "لحم حلال",
+   "emoji": "",
+   "en": "halal meat",
+   "note": ""
+  },
+  "kebab": {
+   "ar": "كباب",
+   "emoji": "",
+   "en": "kebab",
+   "note": ""
+  },
+  "lamb": {
+   "ar": "لحم ضأن",
+   "emoji": "",
+   "en": "lamb",
+   "note": ""
+  },
+  "liver": {
+   "ar": "كبدة",
+   "emoji": "",
+   "en": "liver",
+   "note": ""
+  },
+  "meatball": {
+   "ar": "كرة لحم",
+   "emoji": "",
+   "en": "meatball",
+   "note": ""
+  },
+  "minced_meat": {
+   "ar": "لحم مفروم",
+   "emoji": "",
+   "en": "minced meat",
+   "note": ""
+  },
+  "mutton": {
+   "ar": "لحم غنم",
+   "emoji": "",
+   "en": "mutton",
+   "note": ""
+  },
+  "roast": {
+   "ar": "مشوي في الفرن",
+   "emoji": "",
+   "en": "roast",
+   "note": ""
+  },
+  "salmon": {
+   "ar": "سلمون",
+   "emoji": "",
+   "en": "salmon",
+   "note": ""
+  },
+  "sardine": {
+   "ar": "سردين",
+   "emoji": "",
+   "en": "sardine",
+   "note": ""
+  },
+  "shrimp": {
+   "ar": "روبيان",
+   "emoji": "",
+   "en": "shrimp",
+   "note": ""
+  },
+  "steak": {
+   "ar": "ستيك",
+   "emoji": "",
+   "en": "steak",
+   "note": ""
+  },
+  "tuna": {
+   "ar": "تونة",
+   "emoji": "",
+   "en": "tuna",
+   "note": ""
+  },
+  "turkey": {
+   "ar": "ديك رومي",
+   "emoji": "",
+   "en": "turkey",
+   "note": ""
+  }
+ },
+ "life.medical": {
+  "ambulance": {
+   "ar": "سيارة إسعاف",
+   "emoji": "",
+   "en": "ambulance",
+   "note": ""
+  },
+  "bandage": {
+   "ar": "ضمادة",
+   "emoji": "",
+   "en": "bandage",
+   "note": ""
+  },
+  "cold": {
+   "ar": "زكام",
+   "emoji": "",
+   "en": "cold",
+   "note": ""
+  },
+  "cough": {
+   "ar": "سعال",
+   "emoji": "",
+   "en": "cough",
+   "note": ""
+  },
+  "dentist": {
+   "ar": "طبيب أسنان",
+   "emoji": "",
+   "en": "dentist",
+   "note": ""
+  },
+  "fever": {
+   "ar": "حمى",
+   "emoji": "",
+   "en": "fever",
+   "note": ""
+  },
+  "first_aid": {
+   "ar": "إسعاف أولي",
+   "emoji": "",
+   "en": "first aid",
+   "note": ""
+  },
+  "headache": {
+   "ar": "صداع",
+   "emoji": "",
+   "en": "headache",
+   "note": ""
+  },
+  "healthy": {
+   "ar": "صحي",
+   "emoji": "",
+   "en": "healthy",
+   "note": ""
+  },
+  "injection": {
+   "ar": "حقنة",
+   "emoji": "",
+   "en": "injection",
+   "note": ""
+  },
+  "medicine": {
+   "ar": "دواء",
+   "emoji": "",
+   "en": "medicine",
+   "note": ""
+  },
+  "nurse": {
+   "ar": "ممرضة",
+   "emoji": "",
+   "en": "nurse",
+   "note": ""
+  },
+  "pain": {
+   "ar": "ألم",
+   "emoji": "",
+   "en": "pain",
+   "note": ""
+  },
+  "patient": {
+   "ar": "مريض",
+   "emoji": "",
+   "en": "patient",
+   "note": ""
+  },
+  "pharmacy": {
+   "ar": "صيدلية",
+   "emoji": "",
+   "en": "pharmacy",
+   "note": ""
+  },
+  "prescription": {
+   "ar": "وصفة طبية",
+   "emoji": "",
+   "en": "prescription",
+   "note": ""
+  },
+  "recovery": {
+   "ar": "شفاء",
+   "emoji": "",
+   "en": "recovery",
+   "note": ""
+  },
+  "stomachache": {
+   "ar": "ألم معدة",
+   "emoji": "",
+   "en": "stomachache",
+   "note": ""
+  },
+  "surgery": {
+   "ar": "عملية جراحية",
+   "emoji": "",
+   "en": "surgery",
+   "note": ""
+  },
+  "syrup": {
+   "ar": "شراب دواء",
+   "emoji": "",
+   "en": "syrup",
+   "note": ""
+  },
+  "tablet": {
+   "ar": "قرص",
+   "emoji": "",
+   "en": "tablet",
+   "note": ""
+  },
+  "thermometer": {
+   "ar": "ميزان حرارة",
+   "emoji": "",
+   "en": "thermometer",
+   "note": ""
+  },
+  "toothache": {
+   "ar": "ألم أسنان",
+   "emoji": "",
+   "en": "toothache",
+   "note": ""
+  },
+  "wound": {
+   "ar": "جرح",
+   "emoji": "",
+   "en": "wound",
+   "note": ""
+  }
+ },
+ "life.personal_care": {
+  "bath": {
+   "ar": "استحمام",
+   "emoji": "",
+   "en": "bath",
+   "note": ""
+  },
+  "beard": {
+   "ar": "لحية",
+   "emoji": "",
+   "en": "beard",
+   "note": ""
+  },
+  "clean_hands": {
+   "ar": "أيدٍ نظيفة",
+   "emoji": "",
+   "en": "clean hands",
+   "note": ""
+  },
+  "comb": {
+   "ar": "مشط",
+   "emoji": "",
+   "en": "comb",
+   "note": ""
+  },
+  "cotton": {
+   "ar": "قطن",
+   "emoji": "",
+   "en": "cotton",
+   "note": ""
+  },
+  "deodorant": {
+   "ar": "مزيل عرق",
+   "emoji": "",
+   "en": "deodorant",
+   "note": ""
+  },
+  "face_wash": {
+   "ar": "غسول وجه",
+   "emoji": "",
+   "en": "face wash",
+   "note": ""
+  },
+  "hair_oil": {
+   "ar": "زيت شعر",
+   "emoji": "",
+   "en": "hair oil",
+   "note": ""
+  },
+  "haircut": {
+   "ar": "قص الشعر",
+   "emoji": "",
+   "en": "haircut",
+   "note": ""
+  },
+  "hand_wash": {
+   "ar": "صابون سائل لليدين",
+   "emoji": "",
+   "en": "hand wash",
+   "note": ""
+  },
+  "hygiene": {
+   "ar": "نظافة شخصية",
+   "emoji": "",
+   "en": "hygiene",
+   "note": ""
+  },
+  "lotion": {
+   "ar": "مرطب",
+   "emoji": "",
+   "en": "lotion",
+   "note": ""
+  },
+  "mirror": {
+   "ar": "مرآة",
+   "emoji": "",
+   "en": "mirror",
+   "note": ""
+  },
+  "miswak": {
+   "ar": "سواك",
+   "emoji": "",
+   "en": "miswak",
+   "note": ""
+  },
+  "mouthwash": {
+   "ar": "غسول فم",
+   "emoji": "",
+   "en": "mouthwash",
+   "note": ""
+  },
+  "nail_clipper": {
+   "ar": "مقص أظافر",
+   "emoji": "",
+   "en": "nail clipper",
+   "note": ""
+  },
+  "perfume": {
+   "ar": "عطر",
+   "emoji": "",
+   "en": "perfume",
+   "note": ""
+  },
+  "razor": {
+   "ar": "شفرة حلاقة",
+   "emoji": "",
+   "en": "razor",
+   "note": ""
+  },
+  "shampoo": {
+   "ar": "شامبو",
+   "emoji": "",
+   "en": "shampoo",
+   "note": ""
+  },
+  "soap": {
+   "ar": "صابون",
+   "emoji": "",
+   "en": "soap",
+   "note": ""
+  },
+  "sunscreen": {
+   "ar": "واقي شمس",
+   "emoji": "",
+   "en": "sunscreen",
+   "note": ""
+  },
+  "tissue": {
+   "ar": "منديل ورقي",
+   "emoji": "",
+   "en": "tissue",
+   "note": ""
+  },
+  "toothbrush": {
+   "ar": "فرشاة أسنان",
+   "emoji": "",
+   "en": "toothbrush",
+   "note": ""
+  },
+  "toothpaste": {
+   "ar": "معجون أسنان",
+   "emoji": "",
+   "en": "toothpaste",
+   "note": ""
+  },
+  "towel": {
+   "ar": "منشفة",
+   "emoji": "",
+   "en": "towel",
+   "note": ""
+  }
+ },
+ "life.personality": {
+  "brave": {
+   "ar": "شجاع",
+   "emoji": "",
+   "en": "brave",
+   "note": ""
+  },
+  "calm": {
+   "ar": "هادئ",
+   "emoji": "",
+   "en": "calm",
+   "note": ""
+  },
+  "careful": {
+   "ar": "حذر",
+   "emoji": "",
+   "en": "careful",
+   "note": ""
+  },
+  "cheerful": {
+   "ar": "بشوش",
+   "emoji": "",
+   "en": "cheerful",
+   "note": ""
+  },
+  "creative": {
+   "ar": "مبدع",
+   "emoji": "",
+   "en": "creative",
+   "note": ""
+  },
+  "curious": {
+   "ar": "فضولي",
+   "emoji": "",
+   "en": "curious",
+   "note": ""
+  },
+  "determined": {
+   "ar": "عازم",
+   "emoji": "",
+   "en": "determined",
+   "note": ""
+  },
+  "friendly": {
+   "ar": "ودود",
+   "emoji": "",
+   "en": "friendly",
+   "note": ""
+  },
+  "funny": {
+   "ar": "مرح",
+   "emoji": "",
+   "en": "funny",
+   "note": ""
+  },
+  "generous": {
+   "ar": "كريم",
+   "emoji": "",
+   "en": "generous",
+   "note": ""
+  },
+  "grateful": {
+   "ar": "شاكر",
+   "emoji": "",
+   "en": "grateful",
+   "note": ""
+  },
+  "hardworking": {
+   "ar": "مجتهد",
+   "emoji": "",
+   "en": "hardworking",
+   "note": ""
+  },
+  "honest": {
+   "ar": "صادق",
+   "emoji": "",
+   "en": "honest",
+   "note": ""
+  },
+  "kind": {
+   "ar": "لطيف",
+   "emoji": "",
+   "en": "kind",
+   "note": ""
+  },
+  "lazy": {
+   "ar": "كسول",
+   "emoji": "",
+   "en": "lazy",
+   "note": ""
+  },
+  "modest": {
+   "ar": "متواضع",
+   "emoji": "",
+   "en": "modest",
+   "note": ""
+  },
+  "patient": {
+   "ar": "صبور",
+   "emoji": "",
+   "en": "patient",
+   "note": ""
+  },
+  "polite": {
+   "ar": "مهذب",
+   "emoji": "",
+   "en": "polite",
+   "note": ""
+  },
+  "responsible": {
+   "ar": "مسؤول",
+   "emoji": "",
+   "en": "responsible",
+   "note": ""
+  },
+  "selfish": {
+   "ar": "أناني",
+   "emoji": "",
+   "en": "selfish",
+   "note": ""
+  },
+  "shy": {
+   "ar": "خجول",
+   "emoji": "",
+   "en": "shy",
+   "note": ""
+  },
+  "smart": {
+   "ar": "ذكي",
+   "emoji": "",
+   "en": "smart",
+   "note": ""
+  },
+  "stubborn": {
+   "ar": "عنيد",
+   "emoji": "",
+   "en": "stubborn",
+   "note": ""
+  },
+  "trustworthy": {
+   "ar": "أمين",
+   "emoji": "",
+   "en": "trustworthy",
+   "note": ""
+  }
+ },
  "life.produce": {
   "apple": {
    "ar": "تفاحة",
@@ -4722,6 +7410,18 @@
    "ar": "موزة",
    "emoji": "",
    "en": "banana",
+   "note": ""
+  },
+  "beans": {
+   "ar": "فاصولياء",
+   "emoji": "",
+   "en": "beans",
+   "note": ""
+  },
+  "beetroot": {
+   "ar": "شمندر",
+   "emoji": "",
+   "en": "beetroot",
    "note": ""
   },
   "bell_pepper": {
@@ -4766,6 +7466,12 @@
    "en": "cherry",
    "note": ""
   },
+  "coriander": {
+   "ar": "كزبرة",
+   "emoji": "",
+   "en": "coriander",
+   "note": ""
+  },
   "corn": {
    "ar": "ذرة",
    "emoji": "",
@@ -4802,6 +7508,18 @@
    "en": "grapes",
    "note": ""
   },
+  "green_chili": {
+   "ar": "فلفل أخضر حار",
+   "emoji": "",
+   "en": "green chili",
+   "note": ""
+  },
+  "guava": {
+   "ar": "جوافة",
+   "emoji": "",
+   "en": "guava",
+   "note": ""
+  },
   "lemon": {
    "ar": "ليمون",
    "emoji": "",
@@ -4820,10 +7538,40 @@
    "en": "mango",
    "note": ""
   },
+  "melon": {
+   "ar": "شمام",
+   "emoji": "",
+   "en": "melon",
+   "note": ""
+  },
+  "mint": {
+   "ar": "نعناع",
+   "emoji": "",
+   "en": "mint",
+   "note": ""
+  },
+  "okra": {
+   "ar": "بامية",
+   "emoji": "",
+   "en": "okra",
+   "note": ""
+  },
   "onion": {
    "ar": "بصل",
    "emoji": "",
    "en": "onion",
+   "note": ""
+  },
+  "papaya": {
+   "ar": "بابايا",
+   "emoji": "",
+   "en": "papaya",
+   "note": ""
+  },
+  "parsley": {
+   "ar": "بقدونس",
+   "emoji": "",
+   "en": "parsley",
    "note": ""
   },
   "peach": {
@@ -4838,10 +7586,22 @@
    "en": "pear",
    "note": ""
   },
+  "peas": {
+   "ar": "بازلاء",
+   "emoji": "",
+   "en": "peas",
+   "note": ""
+  },
   "pineapple": {
    "ar": "أناناس",
    "emoji": "",
    "en": "pineapple",
+   "note": ""
+  },
+  "plum": {
+   "ar": "برقوق",
+   "emoji": "",
+   "en": "plum",
    "note": ""
   },
   "pomegranate": {
@@ -4854,6 +7614,12 @@
    "ar": "بطاطس",
    "emoji": "",
    "en": "potato",
+   "note": ""
+  },
+  "pumpkin": {
+   "ar": "يقطين",
+   "emoji": "",
+   "en": "pumpkin",
    "note": ""
   },
   "radish": {
@@ -4899,11 +7665,739 @@
    "note": ""
   }
  },
+ "life.relationships": {
+  "adult": {
+   "ar": "بالغ",
+   "emoji": "",
+   "en": "adult",
+   "note": ""
+  },
+  "aunt": {
+   "ar": "عمة",
+   "emoji": "",
+   "en": "aunt",
+   "note": ""
+  },
+  "baby": {
+   "ar": "رضيع",
+   "emoji": "",
+   "en": "baby",
+   "note": ""
+  },
+  "boy": {
+   "ar": "ولد",
+   "emoji": "",
+   "en": "boy",
+   "note": ""
+  },
+  "brother_in_law": {
+   "ar": "صهر",
+   "emoji": "",
+   "en": "brother-in-law",
+   "note": ""
+  },
+  "child": {
+   "ar": "طفل",
+   "emoji": "",
+   "en": "child",
+   "note": ""
+  },
+  "classmate": {
+   "ar": "زميل دراسة",
+   "emoji": "",
+   "en": "classmate",
+   "note": ""
+  },
+  "colleague": {
+   "ar": "زميل عمل",
+   "emoji": "",
+   "en": "colleague",
+   "note": ""
+  },
+  "community": {
+   "ar": "مجتمع محلي",
+   "emoji": "",
+   "en": "community",
+   "note": ""
+  },
+  "cousin": {
+   "ar": "ابن العم",
+   "emoji": "",
+   "en": "cousin",
+   "note": ""
+  },
+  "crowd": {
+   "ar": "حشد",
+   "emoji": "",
+   "en": "crowd",
+   "note": ""
+  },
+  "elder": {
+   "ar": "كبير السن",
+   "emoji": "",
+   "en": "elder",
+   "note": ""
+  },
+  "family": {
+   "ar": "عائلة",
+   "emoji": "",
+   "en": "family",
+   "note": ""
+  },
+  "friend": {
+   "ar": "صديق",
+   "emoji": "",
+   "en": "friend",
+   "note": ""
+  },
+  "girl": {
+   "ar": "بنت",
+   "emoji": "",
+   "en": "girl",
+   "note": ""
+  },
+  "grandfather": {
+   "ar": "جد",
+   "emoji": "",
+   "en": "grandfather",
+   "note": ""
+  },
+  "grandmother": {
+   "ar": "جدة",
+   "emoji": "",
+   "en": "grandmother",
+   "note": ""
+  },
+  "group": {
+   "ar": "مجموعة",
+   "emoji": "",
+   "en": "group",
+   "note": ""
+  },
+  "guest": {
+   "ar": "ضيف",
+   "emoji": "",
+   "en": "guest",
+   "note": ""
+  },
+  "help": {
+   "ar": "مساعدة",
+   "emoji": "",
+   "en": "help",
+   "note": ""
+  },
+  "host": {
+   "ar": "مضيف",
+   "emoji": "",
+   "en": "host",
+   "note": ""
+  },
+  "husband": {
+   "ar": "زوج",
+   "emoji": "",
+   "en": "husband",
+   "note": ""
+  },
+  "in_laws": {
+   "ar": "أصهار",
+   "emoji": "",
+   "en": "in-laws",
+   "note": ""
+  },
+  "leader": {
+   "ar": "قائد",
+   "emoji": "",
+   "en": "leader",
+   "note": ""
+  },
+  "man": {
+   "ar": "رجل",
+   "emoji": "",
+   "en": "man",
+   "note": ""
+  },
+  "member": {
+   "ar": "عضو",
+   "emoji": "",
+   "en": "member",
+   "note": ""
+  },
+  "neighbor": {
+   "ar": "جار",
+   "emoji": "",
+   "en": "neighbor",
+   "note": ""
+  },
+  "nephew": {
+   "ar": "ابن الأخ",
+   "emoji": "",
+   "en": "nephew",
+   "note": ""
+  },
+  "niece": {
+   "ar": "ابنة الأخ",
+   "emoji": "",
+   "en": "niece",
+   "note": ""
+  },
+  "orphan": {
+   "ar": "يتيم",
+   "emoji": "",
+   "en": "orphan",
+   "note": ""
+  },
+  "pair_of_friends": {
+   "ar": "صديقان",
+   "emoji": "",
+   "en": "pair of friends",
+   "note": ""
+  },
+  "parents": {
+   "ar": "والدان",
+   "emoji": "",
+   "en": "parents",
+   "note": ""
+  },
+  "people": {
+   "ar": "ناس",
+   "emoji": "",
+   "en": "people",
+   "note": ""
+  },
+  "person": {
+   "ar": "شخص",
+   "emoji": "",
+   "en": "person",
+   "note": ""
+  },
+  "promise": {
+   "ar": "وعد",
+   "emoji": "",
+   "en": "promise",
+   "note": ""
+  },
+  "relative": {
+   "ar": "قريب",
+   "emoji": "",
+   "en": "relative",
+   "note": ""
+  },
+  "stranger": {
+   "ar": "غريب",
+   "emoji": "",
+   "en": "stranger",
+   "note": ""
+  },
+  "teacher": {
+   "ar": "معلم",
+   "emoji": "",
+   "en": "teacher",
+   "note": ""
+  },
+  "trust": {
+   "ar": "ثقة",
+   "emoji": "",
+   "en": "trust",
+   "note": ""
+  },
+  "twin": {
+   "ar": "توأم",
+   "emoji": "",
+   "en": "twin",
+   "note": ""
+  },
+  "uncle": {
+   "ar": "عم",
+   "emoji": "",
+   "en": "uncle",
+   "note": ""
+  },
+  "visit": {
+   "ar": "زيارة",
+   "emoji": "",
+   "en": "visit",
+   "note": ""
+  },
+  "widow": {
+   "ar": "أرملة",
+   "emoji": "",
+   "en": "widow",
+   "note": ""
+  },
+  "wife": {
+   "ar": "زوجة",
+   "emoji": "",
+   "en": "wife",
+   "note": ""
+  },
+  "woman": {
+   "ar": "امرأة",
+   "emoji": "",
+   "en": "woman",
+   "note": ""
+  }
+ },
+ "life.restaurant": {
+  "bill": {
+   "ar": "فاتورة",
+   "emoji": "",
+   "en": "bill",
+   "note": ""
+  },
+  "bowl": {
+   "ar": "وعاء",
+   "emoji": "",
+   "en": "bowl",
+   "note": ""
+  },
+  "breakfast": {
+   "ar": "فطور",
+   "emoji": "",
+   "en": "breakfast",
+   "note": ""
+  },
+  "chef": {
+   "ar": "طاهي",
+   "emoji": "",
+   "en": "chef",
+   "note": ""
+  },
+  "cup": {
+   "ar": "فنجان",
+   "emoji": "",
+   "en": "cup",
+   "note": ""
+  },
+  "delicious": {
+   "ar": "لذيذ",
+   "emoji": "",
+   "en": "delicious",
+   "note": ""
+  },
+  "dinner": {
+   "ar": "عشاء",
+   "emoji": "",
+   "en": "dinner",
+   "note": ""
+  },
+  "fork": {
+   "ar": "شوكة",
+   "emoji": "",
+   "en": "fork",
+   "note": ""
+  },
+  "full": {
+   "ar": "شبعان",
+   "emoji": "",
+   "en": "full",
+   "note": ""
+  },
+  "hungry": {
+   "ar": "جائع",
+   "emoji": "",
+   "en": "hungry",
+   "note": ""
+  },
+  "knife": {
+   "ar": "سكين",
+   "emoji": "",
+   "en": "knife",
+   "note": ""
+  },
+  "lunch": {
+   "ar": "غداء",
+   "emoji": "",
+   "en": "lunch",
+   "note": ""
+  },
+  "main_course": {
+   "ar": "طبق رئيسي",
+   "emoji": "",
+   "en": "main course",
+   "note": ""
+  },
+  "menu": {
+   "ar": "قائمة الطعام",
+   "emoji": "",
+   "en": "menu",
+   "note": ""
+  },
+  "napkin": {
+   "ar": "منديل طعام",
+   "emoji": "",
+   "en": "napkin",
+   "note": ""
+  },
+  "order": {
+   "ar": "طلب",
+   "emoji": "",
+   "en": "order",
+   "note": ""
+  },
+  "plate": {
+   "ar": "صحن",
+   "emoji": "",
+   "en": "plate",
+   "note": ""
+  },
+  "reservation": {
+   "ar": "حجز",
+   "emoji": "",
+   "en": "reservation",
+   "note": ""
+  },
+  "restaurant": {
+   "ar": "مطعم",
+   "emoji": "",
+   "en": "restaurant",
+   "note": ""
+  },
+  "spoon": {
+   "ar": "ملعقة",
+   "emoji": "",
+   "en": "spoon",
+   "note": ""
+  },
+  "starter": {
+   "ar": "مقبلات",
+   "emoji": "",
+   "en": "starter",
+   "note": ""
+  },
+  "table_for_two": {
+   "ar": "طاولة لشخصين",
+   "emoji": "",
+   "en": "table for two",
+   "note": ""
+  },
+  "takeaway": {
+   "ar": "طعام للخارج",
+   "emoji": "",
+   "en": "takeaway",
+   "note": ""
+  },
+  "tip": {
+   "ar": "بقشيش",
+   "emoji": "",
+   "en": "tip",
+   "note": ""
+  },
+  "waiter": {
+   "ar": "نادل",
+   "emoji": "",
+   "en": "waiter",
+   "note": ""
+  }
+ },
+ "life.senses": {
+  "bitter": {
+   "ar": "مر",
+   "emoji": "",
+   "en": "bitter",
+   "note": ""
+  },
+  "blurry": {
+   "ar": "ضبابي",
+   "emoji": "",
+   "en": "blurry",
+   "note": ""
+  },
+  "bright_light": {
+   "ar": "ضوء ساطع",
+   "emoji": "",
+   "en": "bright light",
+   "note": ""
+  },
+  "cold": {
+   "ar": "بارد",
+   "emoji": "",
+   "en": "cold",
+   "note": ""
+  },
+  "color": {
+   "ar": "لون",
+   "emoji": "",
+   "en": "color",
+   "note": ""
+  },
+  "feel": {
+   "ar": "يشعر",
+   "emoji": "",
+   "en": "feel",
+   "note": ""
+  },
+  "fragrant": {
+   "ar": "عطر",
+   "emoji": "",
+   "en": "fragrant",
+   "note": ""
+  },
+  "hear": {
+   "ar": "يسمع",
+   "emoji": "",
+   "en": "hear",
+   "note": ""
+  },
+  "hearing": {
+   "ar": "سمع",
+   "emoji": "",
+   "en": "hearing",
+   "note": ""
+  },
+  "hot": {
+   "ar": "ساخن",
+   "emoji": "",
+   "en": "hot",
+   "note": ""
+  },
+  "loud_noise": {
+   "ar": "ضجيج عال",
+   "emoji": "",
+   "en": "loud noise",
+   "note": ""
+  },
+  "rough": {
+   "ar": "خشن",
+   "emoji": "",
+   "en": "rough",
+   "note": ""
+  },
+  "salty": {
+   "ar": "مالح",
+   "emoji": "",
+   "en": "salty",
+   "note": ""
+  },
+  "see": {
+   "ar": "يرى",
+   "emoji": "",
+   "en": "see",
+   "note": ""
+  },
+  "sight": {
+   "ar": "بصر",
+   "emoji": "",
+   "en": "sight",
+   "note": ""
+  },
+  "silence": {
+   "ar": "صمت",
+   "emoji": "",
+   "en": "silence",
+   "note": ""
+  },
+  "smell": {
+   "ar": "شم",
+   "emoji": "",
+   "en": "smell",
+   "note": ""
+  },
+  "smooth": {
+   "ar": "أملس",
+   "emoji": "",
+   "en": "smooth",
+   "note": ""
+  },
+  "soft": {
+   "ar": "ناعم",
+   "emoji": "",
+   "en": "soft",
+   "note": ""
+  },
+  "sound": {
+   "ar": "صوت",
+   "emoji": "",
+   "en": "sound",
+   "note": ""
+  },
+  "sour_taste": {
+   "ar": "طعم حامض",
+   "emoji": "",
+   "en": "sour taste",
+   "note": ""
+  },
+  "sweet_taste": {
+   "ar": "طعم حلو",
+   "emoji": "",
+   "en": "sweet taste",
+   "note": ""
+  },
+  "taste": {
+   "ar": "ذوق",
+   "emoji": "",
+   "en": "taste",
+   "note": ""
+  },
+  "touch": {
+   "ar": "لمس",
+   "emoji": "",
+   "en": "touch",
+   "note": ""
+  }
+ },
+ "life.shopping": {
+  "bag": {
+   "ar": "كيس",
+   "emoji": "",
+   "en": "bag",
+   "note": ""
+  },
+  "basket": {
+   "ar": "سلة",
+   "emoji": "",
+   "en": "basket",
+   "note": ""
+  },
+  "buy": {
+   "ar": "يشتري",
+   "emoji": "",
+   "en": "buy",
+   "note": ""
+  },
+  "cash": {
+   "ar": "نقد",
+   "emoji": "",
+   "en": "cash",
+   "note": ""
+  },
+  "cashier": {
+   "ar": "أمين صندوق",
+   "emoji": "",
+   "en": "cashier",
+   "note": ""
+  },
+  "change": {
+   "ar": "فكة",
+   "emoji": "",
+   "en": "change",
+   "note": ""
+  },
+  "cheap": {
+   "ar": "رخيص",
+   "emoji": "",
+   "en": "cheap",
+   "note": ""
+  },
+  "closed": {
+   "ar": "مغلق",
+   "emoji": "",
+   "en": "closed",
+   "note": ""
+  },
+  "credit_card": {
+   "ar": "بطاقة ائتمان",
+   "emoji": "",
+   "en": "credit card",
+   "note": ""
+  },
+  "customer": {
+   "ar": "زبون",
+   "emoji": "",
+   "en": "customer",
+   "note": ""
+  },
+  "discount": {
+   "ar": "خصم",
+   "emoji": "",
+   "en": "discount",
+   "note": ""
+  },
+  "expensive": {
+   "ar": "غالٍ",
+   "emoji": "",
+   "en": "expensive",
+   "note": ""
+  },
+  "fit": {
+   "ar": "يناسب",
+   "emoji": "",
+   "en": "fit",
+   "note": ""
+  },
+  "market": {
+   "ar": "سوق",
+   "emoji": "",
+   "en": "market",
+   "note": ""
+  },
+  "open": {
+   "ar": "مفتوح",
+   "emoji": "",
+   "en": "open",
+   "note": ""
+  },
+  "pay": {
+   "ar": "يدفع",
+   "emoji": "",
+   "en": "pay",
+   "note": ""
+  },
+  "price": {
+   "ar": "سعر",
+   "emoji": "",
+   "en": "price",
+   "note": ""
+  },
+  "receipt": {
+   "ar": "إيصال",
+   "emoji": "",
+   "en": "receipt",
+   "note": ""
+  },
+  "sell": {
+   "ar": "يبيع",
+   "emoji": "",
+   "en": "sell",
+   "note": ""
+  },
+  "seller": {
+   "ar": "بائع",
+   "emoji": "",
+   "en": "seller",
+   "note": ""
+  },
+  "shop": {
+   "ar": "متجر",
+   "emoji": "",
+   "en": "shop",
+   "note": ""
+  },
+  "shopping_cart": {
+   "ar": "عربة تسوق",
+   "emoji": "",
+   "en": "shopping cart",
+   "note": ""
+  },
+  "shopping_list": {
+   "ar": "قائمة مشتريات",
+   "emoji": "",
+   "en": "shopping list",
+   "note": ""
+  },
+  "size": {
+   "ar": "مقاس",
+   "emoji": "",
+   "en": "size",
+   "note": ""
+  },
+  "supermarket": {
+   "ar": "سوبر ماركت",
+   "emoji": "",
+   "en": "supermarket",
+   "note": ""
+  }
+ },
  "life.spices_grains": {
   "almond": {
    "ar": "لوز",
    "emoji": "",
    "en": "almond",
+   "note": ""
+  },
+  "baking_powder": {
+   "ar": "بيكنج باودر",
+   "emoji": "",
+   "en": "baking powder",
    "note": ""
   },
   "barley": {
@@ -4948,6 +8442,12 @@
    "en": "clove",
    "note": ""
   },
+  "cooking_oil": {
+   "ar": "زيت طبخ",
+   "emoji": "",
+   "en": "cooking oil",
+   "note": ""
+  },
   "coriander": {
    "ar": "كزبرة",
    "emoji": "",
@@ -4964,6 +8464,12 @@
    "ar": "دقيق",
    "emoji": "",
    "en": "flour",
+   "note": ""
+  },
+  "garlic_clove": {
+   "ar": "فص ثوم",
+   "emoji": "",
+   "en": "garlic clove",
    "note": ""
   },
   "ginger": {
@@ -4990,6 +8496,12 @@
    "en": "oats",
    "note": ""
   },
+  "oil": {
+   "ar": "زيت",
+   "emoji": "",
+   "en": "oil",
+   "note": ""
+  },
   "parsley": {
    "ar": "بقدونس",
    "emoji": "",
@@ -5002,10 +8514,22 @@
    "en": "rice",
    "note": ""
   },
+  "saffron_spice": {
+   "ar": "زعفران",
+   "emoji": "",
+   "en": "saffron spice",
+   "note": ""
+  },
   "salt": {
    "ar": "ملح",
    "emoji": "",
    "en": "salt",
+   "note": ""
+  },
+  "semolina": {
+   "ar": "سميد",
+   "emoji": "",
+   "en": "semolina",
    "note": ""
   },
   "sesame": {
@@ -5032,6 +8556,12 @@
    "en": "turmeric",
    "note": ""
   },
+  "vinegar": {
+   "ar": "خل",
+   "emoji": "",
+   "en": "vinegar",
+   "note": ""
+  },
   "walnut": {
    "ar": "جوز",
    "emoji": "",
@@ -5042,6 +8572,164 @@
    "ar": "قمح",
    "emoji": "",
    "en": "wheat",
+   "note": ""
+  },
+  "yeast": {
+   "ar": "خميرة",
+   "emoji": "",
+   "en": "yeast",
+   "note": ""
+  }
+ },
+ "life.sweets_snacks": {
+  "almond": {
+   "ar": "لوز",
+   "emoji": "",
+   "en": "almond",
+   "note": ""
+  },
+  "baklava": {
+   "ar": "بقلاوة",
+   "emoji": "",
+   "en": "baklava",
+   "note": ""
+  },
+  "candy": {
+   "ar": "حلوى",
+   "emoji": "",
+   "en": "candy",
+   "note": ""
+  },
+  "cashew": {
+   "ar": "كاجو",
+   "emoji": "",
+   "en": "cashew",
+   "note": ""
+  },
+  "chips": {
+   "ar": "رقائق البطاطس",
+   "emoji": "",
+   "en": "chips",
+   "note": ""
+  },
+  "chocolate": {
+   "ar": "شوكولاتة",
+   "emoji": "",
+   "en": "chocolate",
+   "note": ""
+  },
+  "cookie": {
+   "ar": "كوكيز",
+   "emoji": "",
+   "en": "cookie",
+   "note": ""
+  },
+  "dates": {
+   "ar": "تمر",
+   "emoji": "",
+   "en": "dates",
+   "note": ""
+  },
+  "dessert": {
+   "ar": "تحلية",
+   "emoji": "",
+   "en": "dessert",
+   "note": ""
+  },
+  "donut": {
+   "ar": "دونات",
+   "emoji": "",
+   "en": "donut",
+   "note": ""
+  },
+  "dried_fruit": {
+   "ar": "فواكه مجففة",
+   "emoji": "",
+   "en": "dried fruit",
+   "note": ""
+  },
+  "granola": {
+   "ar": "غرانولا",
+   "emoji": "",
+   "en": "granola",
+   "note": ""
+  },
+  "honey": {
+   "ar": "عسل",
+   "emoji": "",
+   "en": "honey",
+   "note": ""
+  },
+  "ice_cream": {
+   "ar": "بوظة",
+   "emoji": "",
+   "en": "ice cream",
+   "note": ""
+  },
+  "jam": {
+   "ar": "مربى",
+   "emoji": "",
+   "en": "jam",
+   "note": ""
+  },
+  "nuts": {
+   "ar": "مكسرات",
+   "emoji": "",
+   "en": "nuts",
+   "note": ""
+  },
+  "pancake": {
+   "ar": "فطيرة محلاة",
+   "emoji": "",
+   "en": "pancake",
+   "note": ""
+  },
+  "peanut": {
+   "ar": "فول سوداني",
+   "emoji": "",
+   "en": "peanut",
+   "note": ""
+  },
+  "popcorn": {
+   "ar": "فشار",
+   "emoji": "",
+   "en": "popcorn",
+   "note": ""
+  },
+  "pudding": {
+   "ar": "بودينغ",
+   "emoji": "",
+   "en": "pudding",
+   "note": ""
+  },
+  "raisin": {
+   "ar": "زبيب",
+   "emoji": "",
+   "en": "raisin",
+   "note": ""
+  },
+  "snack": {
+   "ar": "وجبة خفيفة",
+   "emoji": "",
+   "en": "snack",
+   "note": ""
+  },
+  "sugar": {
+   "ar": "سكر",
+   "emoji": "",
+   "en": "sugar",
+   "note": ""
+  },
+  "sweet": {
+   "ar": "حلويات",
+   "emoji": "",
+   "en": "sweet",
+   "note": ""
+  },
+  "sweetness": {
+   "ar": "حلاوة",
+   "emoji": "",
+   "en": "sweetness",
    "note": ""
   }
  },
@@ -5345,6 +9033,692 @@
    "emoji": "",
    "en": "versatile",
    "note": "capable of handling many different tasks"
+  }
+ },
+ "study.adverbs": {
+  "again": {
+   "ar": "مرة أخرى",
+   "emoji": "",
+   "en": "again",
+   "note": ""
+  },
+  "almost": {
+   "ar": "تقريباً",
+   "emoji": "",
+   "en": "almost",
+   "note": ""
+  },
+  "already": {
+   "ar": "بالفعل",
+   "emoji": "",
+   "en": "already",
+   "note": ""
+  },
+  "always": {
+   "ar": "دائماً",
+   "emoji": "",
+   "en": "always",
+   "note": ""
+  },
+  "carefully": {
+   "ar": "بعناية",
+   "emoji": "",
+   "en": "carefully",
+   "note": ""
+  },
+  "everywhere": {
+   "ar": "في كل مكان",
+   "emoji": "",
+   "en": "everywhere",
+   "note": ""
+  },
+  "here": {
+   "ar": "هنا",
+   "emoji": "",
+   "en": "here",
+   "note": ""
+  },
+  "never": {
+   "ar": "أبداً",
+   "emoji": "",
+   "en": "never",
+   "note": ""
+  },
+  "now": {
+   "ar": "الآن",
+   "emoji": "",
+   "en": "now",
+   "note": ""
+  },
+  "often": {
+   "ar": "غالباً",
+   "emoji": "",
+   "en": "often",
+   "note": ""
+  },
+  "only": {
+   "ar": "فقط",
+   "emoji": "",
+   "en": "only",
+   "note": ""
+  },
+  "quickly": {
+   "ar": "بسرعة",
+   "emoji": "",
+   "en": "quickly",
+   "note": ""
+  },
+  "rarely": {
+   "ar": "نادراً",
+   "emoji": "",
+   "en": "rarely",
+   "note": ""
+  },
+  "slowly": {
+   "ar": "ببطء",
+   "emoji": "",
+   "en": "slowly",
+   "note": ""
+  },
+  "sometimes": {
+   "ar": "أحياناً",
+   "emoji": "",
+   "en": "sometimes",
+   "note": ""
+  },
+  "soon": {
+   "ar": "قريباً",
+   "emoji": "",
+   "en": "soon",
+   "note": ""
+  },
+  "there": {
+   "ar": "هناك",
+   "emoji": "",
+   "en": "there",
+   "note": ""
+  },
+  "today": {
+   "ar": "اليوم",
+   "emoji": "",
+   "en": "today",
+   "note": ""
+  },
+  "together": {
+   "ar": "معاً",
+   "emoji": "",
+   "en": "together",
+   "note": ""
+  },
+  "tomorrow": {
+   "ar": "غداً",
+   "emoji": "",
+   "en": "tomorrow",
+   "note": ""
+  },
+  "too": {
+   "ar": "أيضاً",
+   "emoji": "",
+   "en": "too",
+   "note": ""
+  },
+  "usually": {
+   "ar": "عادةً",
+   "emoji": "",
+   "en": "usually",
+   "note": ""
+  },
+  "very": {
+   "ar": "جداً",
+   "emoji": "",
+   "en": "very",
+   "note": ""
+  },
+  "well": {
+   "ar": "جيداً",
+   "emoji": "",
+   "en": "well",
+   "note": ""
+  },
+  "yesterday": {
+   "ar": "أمس",
+   "emoji": "",
+   "en": "yesterday",
+   "note": ""
+  },
+  "yet": {
+   "ar": "بعد",
+   "emoji": "",
+   "en": "yet",
+   "note": ""
+  }
+ },
+ "study.business": {
+  "budget": {
+   "ar": "ميزانية",
+   "emoji": "",
+   "en": "budget",
+   "note": ""
+  },
+  "client": {
+   "ar": "عميل",
+   "emoji": "",
+   "en": "client",
+   "note": ""
+  },
+  "company": {
+   "ar": "شركة",
+   "emoji": "",
+   "en": "company",
+   "note": ""
+  },
+  "contract": {
+   "ar": "عقد",
+   "emoji": "",
+   "en": "contract",
+   "note": ""
+  },
+  "customer_service": {
+   "ar": "خدمة العملاء",
+   "emoji": "",
+   "en": "customer service",
+   "note": ""
+  },
+  "deadline": {
+   "ar": "موعد نهائي",
+   "emoji": "",
+   "en": "deadline",
+   "note": ""
+  },
+  "employee": {
+   "ar": "موظف",
+   "emoji": "",
+   "en": "employee",
+   "note": ""
+  },
+  "goal": {
+   "ar": "هدف",
+   "emoji": "",
+   "en": "goal",
+   "note": ""
+  },
+  "interview": {
+   "ar": "مقابلة عمل",
+   "emoji": "",
+   "en": "interview",
+   "note": ""
+  },
+  "invoice": {
+   "ar": "فاتورة تجارية",
+   "emoji": "",
+   "en": "invoice",
+   "note": ""
+  },
+  "manager": {
+   "ar": "مدير",
+   "emoji": "",
+   "en": "manager",
+   "note": ""
+  },
+  "market": {
+   "ar": "سوق تجاري",
+   "emoji": "",
+   "en": "market",
+   "note": ""
+  },
+  "meeting_room": {
+   "ar": "قاعة اجتماعات",
+   "emoji": "",
+   "en": "meeting room",
+   "note": ""
+  },
+  "partner": {
+   "ar": "شريك",
+   "emoji": "",
+   "en": "partner",
+   "note": ""
+  },
+  "price_list": {
+   "ar": "قائمة أسعار",
+   "emoji": "",
+   "en": "price list",
+   "note": ""
+  },
+  "product": {
+   "ar": "منتج",
+   "emoji": "",
+   "en": "product",
+   "note": ""
+  },
+  "profit": {
+   "ar": "ربح",
+   "emoji": "",
+   "en": "profit",
+   "note": ""
+  },
+  "project": {
+   "ar": "مشروع",
+   "emoji": "",
+   "en": "project",
+   "note": ""
+  },
+  "report": {
+   "ar": "تقرير",
+   "emoji": "",
+   "en": "report",
+   "note": ""
+  },
+  "resume": {
+   "ar": "سيرة ذاتية",
+   "emoji": "",
+   "en": "resume",
+   "note": ""
+  },
+  "salary": {
+   "ar": "راتب",
+   "emoji": "",
+   "en": "salary",
+   "note": ""
+  },
+  "service": {
+   "ar": "خدمة",
+   "emoji": "",
+   "en": "service",
+   "note": ""
+  },
+  "team_leader": {
+   "ar": "قائد فريق",
+   "emoji": "",
+   "en": "team leader",
+   "note": ""
+  },
+  "trade": {
+   "ar": "تجارة",
+   "emoji": "",
+   "en": "trade",
+   "note": ""
+  }
+ },
+ "study.calendar": {
+  "april": {
+   "ar": "أبريل",
+   "emoji": "",
+   "en": "April",
+   "note": ""
+  },
+  "august": {
+   "ar": "أغسطس",
+   "emoji": "",
+   "en": "August",
+   "note": ""
+  },
+  "autumn": {
+   "ar": "خريف",
+   "emoji": "",
+   "en": "autumn",
+   "note": ""
+  },
+  "calendar": {
+   "ar": "تقويم",
+   "emoji": "",
+   "en": "calendar",
+   "note": ""
+  },
+  "day": {
+   "ar": "يوم",
+   "emoji": "",
+   "en": "day",
+   "note": ""
+  },
+  "day_of_the_month": {
+   "ar": "تاريخ اليوم",
+   "emoji": "",
+   "en": "day of the month",
+   "note": ""
+  },
+  "december": {
+   "ar": "ديسمبر",
+   "emoji": "",
+   "en": "December",
+   "note": ""
+  },
+  "eid": {
+   "ar": "عيد",
+   "emoji": "",
+   "en": "Eid",
+   "note": ""
+  },
+  "february": {
+   "ar": "فبراير",
+   "emoji": "",
+   "en": "February",
+   "note": ""
+  },
+  "friday": {
+   "ar": "الجمعة",
+   "emoji": "",
+   "en": "Friday",
+   "note": ""
+  },
+  "holiday": {
+   "ar": "إجازة",
+   "emoji": "",
+   "en": "holiday",
+   "note": ""
+  },
+  "hour": {
+   "ar": "ساعة",
+   "emoji": "",
+   "en": "hour",
+   "note": ""
+  },
+  "january": {
+   "ar": "يناير",
+   "emoji": "",
+   "en": "January",
+   "note": ""
+  },
+  "july": {
+   "ar": "يوليو",
+   "emoji": "",
+   "en": "July",
+   "note": ""
+  },
+  "june": {
+   "ar": "يونيو",
+   "emoji": "",
+   "en": "June",
+   "note": ""
+  },
+  "march": {
+   "ar": "مارس",
+   "emoji": "",
+   "en": "March",
+   "note": ""
+  },
+  "may": {
+   "ar": "مايو",
+   "emoji": "",
+   "en": "May",
+   "note": ""
+  },
+  "midnight": {
+   "ar": "منتصف الليل",
+   "emoji": "",
+   "en": "midnight",
+   "note": ""
+  },
+  "minute": {
+   "ar": "دقيقة",
+   "emoji": "",
+   "en": "minute",
+   "note": ""
+  },
+  "monday": {
+   "ar": "الاثنين",
+   "emoji": "",
+   "en": "Monday",
+   "note": ""
+  },
+  "month": {
+   "ar": "شهر",
+   "emoji": "",
+   "en": "month",
+   "note": ""
+  },
+  "noon": {
+   "ar": "ظهر",
+   "emoji": "",
+   "en": "noon",
+   "note": ""
+  },
+  "november": {
+   "ar": "نوفمبر",
+   "emoji": "",
+   "en": "November",
+   "note": ""
+  },
+  "october": {
+   "ar": "أكتوبر",
+   "emoji": "",
+   "en": "October",
+   "note": ""
+  },
+  "ramadan": {
+   "ar": "رمضان",
+   "emoji": "",
+   "en": "Ramadan",
+   "note": ""
+  },
+  "saturday": {
+   "ar": "السبت",
+   "emoji": "",
+   "en": "Saturday",
+   "note": ""
+  },
+  "season": {
+   "ar": "فصل",
+   "emoji": "",
+   "en": "season",
+   "note": ""
+  },
+  "second": {
+   "ar": "ثانية",
+   "emoji": "",
+   "en": "second",
+   "note": ""
+  },
+  "september": {
+   "ar": "سبتمبر",
+   "emoji": "",
+   "en": "September",
+   "note": ""
+  },
+  "spring": {
+   "ar": "ربيع",
+   "emoji": "",
+   "en": "spring",
+   "note": ""
+  },
+  "summer": {
+   "ar": "صيف",
+   "emoji": "",
+   "en": "summer",
+   "note": ""
+  },
+  "sunday": {
+   "ar": "الأحد",
+   "emoji": "",
+   "en": "Sunday",
+   "note": ""
+  },
+  "thursday": {
+   "ar": "الخميس",
+   "emoji": "",
+   "en": "Thursday",
+   "note": ""
+  },
+  "tuesday": {
+   "ar": "الثلاثاء",
+   "emoji": "",
+   "en": "Tuesday",
+   "note": ""
+  },
+  "wednesday": {
+   "ar": "الأربعاء",
+   "emoji": "",
+   "en": "Wednesday",
+   "note": ""
+  },
+  "week": {
+   "ar": "أسبوع",
+   "emoji": "",
+   "en": "week",
+   "note": ""
+  },
+  "weekend": {
+   "ar": "عطلة نهاية الأسبوع",
+   "emoji": "",
+   "en": "weekend",
+   "note": ""
+  },
+  "winter": {
+   "ar": "شتاء",
+   "emoji": "",
+   "en": "winter",
+   "note": ""
+  },
+  "year": {
+   "ar": "سنة",
+   "emoji": "",
+   "en": "year",
+   "note": ""
+  }
+ },
+ "study.computing": {
+  "account": {
+   "ar": "حساب",
+   "emoji": "",
+   "en": "account",
+   "note": ""
+  },
+  "application": {
+   "ar": "تطبيق",
+   "emoji": "",
+   "en": "application",
+   "note": ""
+  },
+  "backup": {
+   "ar": "نسخة احتياطية",
+   "emoji": "",
+   "en": "backup",
+   "note": ""
+  },
+  "click": {
+   "ar": "ينقر",
+   "emoji": "",
+   "en": "click",
+   "note": ""
+  },
+  "code": {
+   "ar": "شيفرة برمجية",
+   "emoji": "",
+   "en": "code",
+   "note": ""
+  },
+  "data": {
+   "ar": "بيانات",
+   "emoji": "",
+   "en": "data",
+   "note": ""
+  },
+  "delete": {
+   "ar": "يحذف",
+   "emoji": "",
+   "en": "delete",
+   "note": ""
+  },
+  "download": {
+   "ar": "تنزيل",
+   "emoji": "",
+   "en": "download",
+   "note": ""
+  },
+  "email": {
+   "ar": "بريد إلكتروني",
+   "emoji": "",
+   "en": "email",
+   "note": ""
+  },
+  "file": {
+   "ar": "ملف",
+   "emoji": "",
+   "en": "file",
+   "note": ""
+  },
+  "folder": {
+   "ar": "مجلد",
+   "emoji": "",
+   "en": "folder",
+   "note": ""
+  },
+  "hardware": {
+   "ar": "عتاد",
+   "emoji": "",
+   "en": "hardware",
+   "note": ""
+  },
+  "internet": {
+   "ar": "إنترنت",
+   "emoji": "",
+   "en": "internet",
+   "note": ""
+  },
+  "link": {
+   "ar": "رابط",
+   "emoji": "",
+   "en": "link",
+   "note": ""
+  },
+  "network": {
+   "ar": "شبكة",
+   "emoji": "",
+   "en": "network",
+   "note": ""
+  },
+  "password": {
+   "ar": "كلمة مرور",
+   "emoji": "",
+   "en": "password",
+   "note": ""
+  },
+  "program": {
+   "ar": "برنامج",
+   "emoji": "",
+   "en": "program",
+   "note": ""
+  },
+  "save": {
+   "ar": "يحفظ",
+   "emoji": "",
+   "en": "save",
+   "note": ""
+  },
+  "search": {
+   "ar": "بحث",
+   "emoji": "",
+   "en": "search",
+   "note": ""
+  },
+  "software": {
+   "ar": "برمجيات",
+   "emoji": "",
+   "en": "software",
+   "note": ""
+  },
+  "update": {
+   "ar": "تحديث",
+   "emoji": "",
+   "en": "update",
+   "note": ""
+  },
+  "upload": {
+   "ar": "رفع",
+   "emoji": "",
+   "en": "upload",
+   "note": ""
+  },
+  "virus": {
+   "ar": "فيروس حاسوبي",
+   "emoji": "",
+   "en": "virus",
+   "note": ""
+  },
+  "website": {
+   "ar": "موقع إلكتروني",
+   "emoji": "",
+   "en": "website",
+   "note": ""
   }
  },
  "study.core_verbs": {
@@ -5884,6 +10258,298 @@
    "note": ""
   }
  },
+ "study.documents": {
+  "address": {
+   "ar": "عنوان",
+   "emoji": "",
+   "en": "address",
+   "note": ""
+  },
+  "application_form": {
+   "ar": "طلب",
+   "emoji": "",
+   "en": "application form",
+   "note": ""
+  },
+  "certificate": {
+   "ar": "شهادة",
+   "emoji": "",
+   "en": "certificate",
+   "note": ""
+  },
+  "copy": {
+   "ar": "نسخة",
+   "emoji": "",
+   "en": "copy",
+   "note": ""
+  },
+  "document": {
+   "ar": "مستند",
+   "emoji": "",
+   "en": "document",
+   "note": ""
+  },
+  "envelope": {
+   "ar": "ظرف",
+   "emoji": "",
+   "en": "envelope",
+   "note": ""
+  },
+  "file": {
+   "ar": "يؤرشف",
+   "emoji": "",
+   "en": "file",
+   "note": ""
+  },
+  "fill_in": {
+   "ar": "يملأ",
+   "emoji": "",
+   "en": "fill in",
+   "note": ""
+  },
+  "folder": {
+   "ar": "ملف ورقي",
+   "emoji": "",
+   "en": "folder",
+   "note": ""
+  },
+  "form": {
+   "ar": "استمارة",
+   "emoji": "",
+   "en": "form",
+   "note": ""
+  },
+  "identity_card": {
+   "ar": "بطاقة هوية",
+   "emoji": "",
+   "en": "identity card",
+   "note": ""
+  },
+  "letter": {
+   "ar": "خطاب",
+   "emoji": "",
+   "en": "letter",
+   "note": ""
+  },
+  "name": {
+   "ar": "اسم",
+   "emoji": "",
+   "en": "name",
+   "note": ""
+  },
+  "original": {
+   "ar": "أصل",
+   "emoji": "",
+   "en": "original",
+   "note": ""
+  },
+  "page": {
+   "ar": "صفحة",
+   "emoji": "",
+   "en": "page",
+   "note": ""
+  },
+  "paper": {
+   "ar": "ورقة",
+   "emoji": "",
+   "en": "paper",
+   "note": ""
+  },
+  "passport": {
+   "ar": "جواز سفر",
+   "emoji": "",
+   "en": "passport",
+   "note": ""
+  },
+  "pen": {
+   "ar": "قلم حبر",
+   "emoji": "",
+   "en": "pen",
+   "note": ""
+  },
+  "print": {
+   "ar": "يطبع",
+   "emoji": "",
+   "en": "print",
+   "note": ""
+  },
+  "scan": {
+   "ar": "يمسح ضوئياً",
+   "emoji": "",
+   "en": "scan",
+   "note": ""
+  },
+  "sign": {
+   "ar": "يوقع",
+   "emoji": "",
+   "en": "sign",
+   "note": ""
+  },
+  "signature": {
+   "ar": "توقيع",
+   "emoji": "",
+   "en": "signature",
+   "note": ""
+  },
+  "stamp": {
+   "ar": "ختم",
+   "emoji": "",
+   "en": "stamp",
+   "note": ""
+  },
+  "year_of_birth": {
+   "ar": "تاريخ الميلاد",
+   "emoji": "",
+   "en": "year of birth",
+   "note": ""
+  }
+ },
+ "study.exams_study": {
+  "concentrate": {
+   "ar": "يركز في الدراسة",
+   "emoji": "",
+   "en": "concentrate",
+   "note": ""
+  },
+  "degree": {
+   "ar": "شهادة جامعية",
+   "emoji": "",
+   "en": "degree",
+   "note": ""
+  },
+  "diploma": {
+   "ar": "دبلوم",
+   "emoji": "",
+   "en": "diploma",
+   "note": ""
+  },
+  "exam": {
+   "ar": "امتحان",
+   "emoji": "",
+   "en": "exam",
+   "note": ""
+  },
+  "fail": {
+   "ar": "يرسب",
+   "emoji": "",
+   "en": "fail",
+   "note": ""
+  },
+  "grade": {
+   "ar": "درجة",
+   "emoji": "",
+   "en": "grade",
+   "note": ""
+  },
+  "homework": {
+   "ar": "واجب منزلي",
+   "emoji": "",
+   "en": "homework",
+   "note": ""
+  },
+  "knowledge": {
+   "ar": "معرفة",
+   "emoji": "",
+   "en": "knowledge",
+   "note": ""
+  },
+  "lecture": {
+   "ar": "محاضرة",
+   "emoji": "",
+   "en": "lecture",
+   "note": ""
+  },
+  "library": {
+   "ar": "مكتبة",
+   "emoji": "",
+   "en": "library",
+   "note": ""
+  },
+  "notebook": {
+   "ar": "دفتر",
+   "emoji": "",
+   "en": "notebook",
+   "note": ""
+  },
+  "pass": {
+   "ar": "ينجح",
+   "emoji": "",
+   "en": "pass",
+   "note": ""
+  },
+  "research": {
+   "ar": "بحث علمي",
+   "emoji": "",
+   "en": "research",
+   "note": ""
+  },
+  "revision": {
+   "ar": "مراجعة",
+   "emoji": "",
+   "en": "revision",
+   "note": ""
+  },
+  "schedule": {
+   "ar": "جدول زمني",
+   "emoji": "",
+   "en": "schedule",
+   "note": ""
+  },
+  "scholarship": {
+   "ar": "منحة دراسية",
+   "emoji": "",
+   "en": "scholarship",
+   "note": ""
+  },
+  "school": {
+   "ar": "مدرسة",
+   "emoji": "",
+   "en": "school",
+   "note": ""
+  },
+  "score": {
+   "ar": "علامة",
+   "emoji": "",
+   "en": "score",
+   "note": ""
+  },
+  "semester": {
+   "ar": "فصل دراسي",
+   "emoji": "",
+   "en": "semester",
+   "note": ""
+  },
+  "student": {
+   "ar": "طالب",
+   "emoji": "",
+   "en": "student",
+   "note": ""
+  },
+  "test": {
+   "ar": "اختبار",
+   "emoji": "",
+   "en": "test",
+   "note": ""
+  },
+  "textbook": {
+   "ar": "كتاب مدرسي",
+   "emoji": "",
+   "en": "textbook",
+   "note": ""
+  },
+  "timetable": {
+   "ar": "جدول دراسي",
+   "emoji": "",
+   "en": "timetable",
+   "note": ""
+  },
+  "university": {
+   "ar": "جامعة",
+   "emoji": "",
+   "en": "university",
+   "note": ""
+  }
+ },
  "study.grammar_links": {
   "accordingly": {
    "emoji": "",
@@ -6413,6 +11079,450 @@
    "ar": "أنت",
    "emoji": "",
    "en": "you",
+   "note": ""
+  }
+ },
+ "study.language_learning": {
+  "accent": {
+   "ar": "لهجة",
+   "emoji": "",
+   "en": "accent",
+   "note": ""
+  },
+  "advanced": {
+   "ar": "متقدم",
+   "emoji": "",
+   "en": "advanced",
+   "note": ""
+  },
+  "alphabet": {
+   "ar": "أبجدية",
+   "emoji": "",
+   "en": "alphabet",
+   "note": ""
+  },
+  "answer": {
+   "ar": "جواب",
+   "emoji": "",
+   "en": "answer",
+   "note": ""
+  },
+  "beginner": {
+   "ar": "مبتدئ",
+   "emoji": "",
+   "en": "beginner",
+   "note": ""
+  },
+  "conversation": {
+   "ar": "محادثة",
+   "emoji": "",
+   "en": "conversation",
+   "note": ""
+  },
+  "correct": {
+   "ar": "صحيح",
+   "emoji": "",
+   "en": "correct",
+   "note": ""
+  },
+  "dictionary": {
+   "ar": "قاموس",
+   "emoji": "",
+   "en": "dictionary",
+   "note": ""
+  },
+  "example": {
+   "ar": "مثال",
+   "emoji": "",
+   "en": "example",
+   "note": ""
+  },
+  "fluent": {
+   "ar": "طليق",
+   "emoji": "",
+   "en": "fluent",
+   "note": ""
+  },
+  "lesson": {
+   "ar": "درس",
+   "emoji": "",
+   "en": "lesson",
+   "note": ""
+  },
+  "letter": {
+   "ar": "حرف",
+   "emoji": "",
+   "en": "letter",
+   "note": ""
+  },
+  "meaning": {
+   "ar": "معنى",
+   "emoji": "",
+   "en": "meaning",
+   "note": ""
+  },
+  "memorize": {
+   "ar": "يحفظ",
+   "emoji": "",
+   "en": "memorize",
+   "note": ""
+  },
+  "mistake": {
+   "ar": "خطأ",
+   "emoji": "",
+   "en": "mistake",
+   "note": ""
+  },
+  "native_speaker": {
+   "ar": "متحدث أصلي",
+   "emoji": "",
+   "en": "native speaker",
+   "note": ""
+  },
+  "practice": {
+   "ar": "تدريب",
+   "emoji": "",
+   "en": "practice",
+   "note": ""
+  },
+  "pronunciation": {
+   "ar": "نطق",
+   "emoji": "",
+   "en": "pronunciation",
+   "note": ""
+  },
+  "question": {
+   "ar": "سؤال",
+   "emoji": "",
+   "en": "question",
+   "note": ""
+  },
+  "review": {
+   "ar": "يراجع",
+   "emoji": "",
+   "en": "review",
+   "note": ""
+  },
+  "sentence": {
+   "ar": "جملة",
+   "emoji": "",
+   "en": "sentence",
+   "note": ""
+  },
+  "translation": {
+   "ar": "ترجمة",
+   "emoji": "",
+   "en": "translation",
+   "note": ""
+  },
+  "vocabulary": {
+   "ar": "مفردات",
+   "emoji": "",
+   "en": "vocabulary",
+   "note": ""
+  },
+  "word": {
+   "ar": "كلمة",
+   "emoji": "",
+   "en": "word",
+   "note": ""
+  }
+ },
+ "study.math": {
+  "addition": {
+   "ar": "جمع",
+   "emoji": "",
+   "en": "addition",
+   "note": ""
+  },
+  "angle": {
+   "ar": "زاوية",
+   "emoji": "",
+   "en": "angle",
+   "note": ""
+  },
+  "area": {
+   "ar": "مساحة",
+   "emoji": "",
+   "en": "area",
+   "note": ""
+  },
+  "average": {
+   "ar": "متوسط",
+   "emoji": "",
+   "en": "average",
+   "note": ""
+  },
+  "calculate": {
+   "ar": "يحسب",
+   "emoji": "",
+   "en": "calculate",
+   "note": ""
+  },
+  "circle": {
+   "ar": "دائرة",
+   "emoji": "",
+   "en": "circle",
+   "note": ""
+  },
+  "decimal": {
+   "ar": "عدد عشري",
+   "emoji": "",
+   "en": "decimal",
+   "note": ""
+  },
+  "division": {
+   "ar": "قسمة",
+   "emoji": "",
+   "en": "division",
+   "note": ""
+  },
+  "equation": {
+   "ar": "معادلة",
+   "emoji": "",
+   "en": "equation",
+   "note": ""
+  },
+  "even_number": {
+   "ar": "عدد زوجي",
+   "emoji": "",
+   "en": "even number",
+   "note": ""
+  },
+  "fraction": {
+   "ar": "كسر",
+   "emoji": "",
+   "en": "fraction",
+   "note": ""
+  },
+  "line": {
+   "ar": "خط مستقيم",
+   "emoji": "",
+   "en": "line",
+   "note": ""
+  },
+  "multiplication": {
+   "ar": "ضرب",
+   "emoji": "",
+   "en": "multiplication",
+   "note": ""
+  },
+  "number": {
+   "ar": "عدد",
+   "emoji": "",
+   "en": "number",
+   "note": ""
+  },
+  "odd_number": {
+   "ar": "عدد فردي",
+   "emoji": "",
+   "en": "odd number",
+   "note": ""
+  },
+  "percentage": {
+   "ar": "نسبة مئوية",
+   "emoji": "",
+   "en": "percentage",
+   "note": ""
+  },
+  "perimeter": {
+   "ar": "محيط",
+   "emoji": "",
+   "en": "perimeter",
+   "note": ""
+  },
+  "rectangle": {
+   "ar": "مستطيل",
+   "emoji": "",
+   "en": "rectangle",
+   "note": ""
+  },
+  "square": {
+   "ar": "مربع",
+   "emoji": "",
+   "en": "square",
+   "note": ""
+  },
+  "subtraction": {
+   "ar": "طرح",
+   "emoji": "",
+   "en": "subtraction",
+   "note": ""
+  },
+  "total": {
+   "ar": "مجموع",
+   "emoji": "",
+   "en": "total",
+   "note": ""
+  },
+  "triangle": {
+   "ar": "مثلث",
+   "emoji": "",
+   "en": "triangle",
+   "note": ""
+  },
+  "volume": {
+   "ar": "حجم",
+   "emoji": "",
+   "en": "volume",
+   "note": ""
+  },
+  "zero": {
+   "ar": "صفر",
+   "emoji": "",
+   "en": "zero",
+   "note": ""
+  }
+ },
+ "study.media_news": {
+  "advertisement": {
+   "ar": "إعلان",
+   "emoji": "",
+   "en": "advertisement",
+   "note": ""
+  },
+  "article": {
+   "ar": "مقال",
+   "emoji": "",
+   "en": "article",
+   "note": ""
+  },
+  "broadcast": {
+   "ar": "بث",
+   "emoji": "",
+   "en": "broadcast",
+   "note": ""
+  },
+  "channel": {
+   "ar": "قناة",
+   "emoji": "",
+   "en": "channel",
+   "note": ""
+  },
+  "documentary": {
+   "ar": "فيلم وثائقي",
+   "emoji": "",
+   "en": "documentary",
+   "note": ""
+  },
+  "fact": {
+   "ar": "حقيقة",
+   "emoji": "",
+   "en": "fact",
+   "note": ""
+  },
+  "headline": {
+   "ar": "عنوان رئيسي",
+   "emoji": "",
+   "en": "headline",
+   "note": ""
+  },
+  "interview": {
+   "ar": "حوار صحفي",
+   "emoji": "",
+   "en": "interview",
+   "note": ""
+  },
+  "journalist": {
+   "ar": "صحفي",
+   "emoji": "",
+   "en": "journalist",
+   "note": ""
+  },
+  "magazine": {
+   "ar": "مجلة",
+   "emoji": "",
+   "en": "magazine",
+   "note": ""
+  },
+  "news": {
+   "ar": "أخبار",
+   "emoji": "",
+   "en": "news",
+   "note": ""
+  },
+  "newspaper": {
+   "ar": "صحيفة",
+   "emoji": "",
+   "en": "newspaper",
+   "note": ""
+  },
+  "opinion": {
+   "ar": "رأي",
+   "emoji": "",
+   "en": "opinion",
+   "note": ""
+  },
+  "photo": {
+   "ar": "صورة",
+   "emoji": "",
+   "en": "photo",
+   "note": ""
+  },
+  "podcast": {
+   "ar": "بودكاست",
+   "emoji": "",
+   "en": "podcast",
+   "note": ""
+  },
+  "publish": {
+   "ar": "ينشر",
+   "emoji": "",
+   "en": "publish",
+   "note": ""
+  },
+  "radio": {
+   "ar": "راديو",
+   "emoji": "",
+   "en": "radio",
+   "note": ""
+  },
+  "read_the_news": {
+   "ar": "يقرأ الأخبار",
+   "emoji": "",
+   "en": "read the news",
+   "note": ""
+  },
+  "report": {
+   "ar": "خبر",
+   "emoji": "",
+   "en": "report",
+   "note": ""
+  },
+  "source": {
+   "ar": "مصدر",
+   "emoji": "",
+   "en": "source",
+   "note": ""
+  },
+  "subscribe": {
+   "ar": "يشترك",
+   "emoji": "",
+   "en": "subscribe",
+   "note": ""
+  },
+  "television_channel": {
+   "ar": "قناة تلفزيونية",
+   "emoji": "",
+   "en": "television channel",
+   "note": ""
+  },
+  "video": {
+   "ar": "فيديو",
+   "emoji": "",
+   "en": "video",
+   "note": ""
+  },
+  "watch": {
+   "ar": "يشاهد",
+   "emoji": "",
+   "en": "watch",
+   "note": ""
+  },
+  "weather_forecast": {
+   "ar": "نشرة الطقس",
+   "emoji": "",
+   "en": "weather forecast",
    "note": ""
   }
  },
@@ -7282,6 +12392,152 @@
    "note": "in early stage of life"
   }
  },
+ "study.phone_comm": {
+  "answer_the_phone": {
+   "ar": "يرد على الهاتف",
+   "emoji": "",
+   "en": "answer the phone",
+   "note": ""
+  },
+  "attachment": {
+   "ar": "مرفق",
+   "emoji": "",
+   "en": "attachment",
+   "note": ""
+  },
+  "busy_line": {
+   "ar": "الخط مشغول",
+   "emoji": "",
+   "en": "busy line",
+   "note": ""
+  },
+  "call_back": {
+   "ar": "يعاود الاتصال",
+   "emoji": "",
+   "en": "call back",
+   "note": ""
+  },
+  "contact": {
+   "ar": "جهة اتصال",
+   "emoji": "",
+   "en": "contact",
+   "note": ""
+  },
+  "forward": {
+   "ar": "يعيد توجيه",
+   "emoji": "",
+   "en": "forward",
+   "note": ""
+  },
+  "hang_up": {
+   "ar": "ينهي المكالمة",
+   "emoji": "",
+   "en": "hang up",
+   "note": ""
+  },
+  "leave_a_message": {
+   "ar": "يترك رسالة",
+   "emoji": "",
+   "en": "leave a message",
+   "note": ""
+  },
+  "message": {
+   "ar": "رسالة",
+   "emoji": "",
+   "en": "message",
+   "note": ""
+  },
+  "notification": {
+   "ar": "إشعار",
+   "emoji": "",
+   "en": "notification",
+   "note": ""
+  },
+  "online": {
+   "ar": "متصل",
+   "emoji": "",
+   "en": "online",
+   "note": ""
+  },
+  "phone_call": {
+   "ar": "مكالمة هاتفية",
+   "emoji": "",
+   "en": "phone call",
+   "note": ""
+  },
+  "phone_number": {
+   "ar": "رقم هاتف",
+   "emoji": "",
+   "en": "phone number",
+   "note": ""
+  },
+  "receive": {
+   "ar": "يستقبل",
+   "emoji": "",
+   "en": "receive",
+   "note": ""
+  },
+  "repeat_please": {
+   "ar": "أعد من فضلك",
+   "emoji": "",
+   "en": "repeat please",
+   "note": ""
+  },
+  "reply": {
+   "ar": "رد",
+   "emoji": "",
+   "en": "reply",
+   "note": ""
+  },
+  "ring": {
+   "ar": "يرن",
+   "emoji": "",
+   "en": "ring",
+   "note": ""
+  },
+  "send": {
+   "ar": "يرسل",
+   "emoji": "",
+   "en": "send",
+   "note": ""
+  },
+  "signal": {
+   "ar": "إشارة",
+   "emoji": "",
+   "en": "signal",
+   "note": ""
+  },
+  "speak_slowly": {
+   "ar": "تحدث ببطء",
+   "emoji": "",
+   "en": "speak slowly",
+   "note": ""
+  },
+  "text_message": {
+   "ar": "رسالة نصية",
+   "emoji": "",
+   "en": "text message",
+   "note": ""
+  },
+  "video_call": {
+   "ar": "مكالمة فيديو",
+   "emoji": "",
+   "en": "video call",
+   "note": ""
+  },
+  "voicemail": {
+   "ar": "بريد صوتي",
+   "emoji": "",
+   "en": "voicemail",
+   "note": ""
+  },
+  "wrong_number": {
+   "ar": "رقم خاطئ",
+   "emoji": "",
+   "en": "wrong number",
+   "note": ""
+  }
+ },
  "study.polite_phrases": {
   "after_you": {
    "emoji": "",
@@ -7809,6 +13065,316 @@
    "note": "Formal sign‑off"
   }
  },
+ "study.prepositions": {
+  "about": {
+   "ar": "حول",
+   "emoji": "",
+   "en": "about",
+   "note": ""
+  },
+  "above": {
+   "ar": "فوق",
+   "emoji": "",
+   "en": "above",
+   "note": ""
+  },
+  "across": {
+   "ar": "عبر",
+   "emoji": "",
+   "en": "across",
+   "note": ""
+  },
+  "after": {
+   "ar": "بعد",
+   "emoji": "",
+   "en": "after",
+   "note": ""
+  },
+  "around": {
+   "ar": "حول المكان",
+   "emoji": "",
+   "en": "around",
+   "note": ""
+  },
+  "before": {
+   "ar": "قبل",
+   "emoji": "",
+   "en": "before",
+   "note": ""
+  },
+  "behind": {
+   "ar": "خلف",
+   "emoji": "",
+   "en": "behind",
+   "note": ""
+  },
+  "between": {
+   "ar": "بين",
+   "emoji": "",
+   "en": "between",
+   "note": ""
+  },
+  "during": {
+   "ar": "أثناء",
+   "emoji": "",
+   "en": "during",
+   "note": ""
+  },
+  "for": {
+   "ar": "من أجل",
+   "emoji": "",
+   "en": "for",
+   "note": ""
+  },
+  "from": {
+   "ar": "من",
+   "emoji": "",
+   "en": "from",
+   "note": ""
+  },
+  "in": {
+   "ar": "في",
+   "emoji": "",
+   "en": "in",
+   "note": ""
+  },
+  "in_front_of": {
+   "ar": "أمام",
+   "emoji": "",
+   "en": "in front of",
+   "note": ""
+  },
+  "inside": {
+   "ar": "داخل",
+   "emoji": "",
+   "en": "inside",
+   "note": ""
+  },
+  "near": {
+   "ar": "قرب",
+   "emoji": "",
+   "en": "near",
+   "note": ""
+  },
+  "next_to": {
+   "ar": "بجانب",
+   "emoji": "",
+   "en": "next to",
+   "note": ""
+  },
+  "on": {
+   "ar": "على",
+   "emoji": "",
+   "en": "on",
+   "note": ""
+  },
+  "outside": {
+   "ar": "خارج",
+   "emoji": "",
+   "en": "outside",
+   "note": ""
+  },
+  "through": {
+   "ar": "من خلال",
+   "emoji": "",
+   "en": "through",
+   "note": ""
+  },
+  "to": {
+   "ar": "إلى",
+   "emoji": "",
+   "en": "to",
+   "note": ""
+  },
+  "towards": {
+   "ar": "نحو",
+   "emoji": "",
+   "en": "towards",
+   "note": ""
+  },
+  "under": {
+   "ar": "تحت",
+   "emoji": "",
+   "en": "under",
+   "note": ""
+  },
+  "until": {
+   "ar": "حتى",
+   "emoji": "",
+   "en": "until",
+   "note": ""
+  },
+  "with": {
+   "ar": "مع",
+   "emoji": "",
+   "en": "with",
+   "note": ""
+  },
+  "without": {
+   "ar": "بدون",
+   "emoji": "",
+   "en": "without",
+   "note": ""
+  }
+ },
+ "study.quantities": {
+  "a_little": {
+   "ar": "قليل",
+   "emoji": "",
+   "en": "a little",
+   "note": ""
+  },
+  "a_lot": {
+   "ar": "كثير",
+   "emoji": "",
+   "en": "a lot",
+   "note": ""
+  },
+  "all": {
+   "ar": "كل",
+   "emoji": "",
+   "en": "all",
+   "note": ""
+  },
+  "bunch": {
+   "ar": "حزمة",
+   "emoji": "",
+   "en": "bunch",
+   "note": ""
+  },
+  "centimeter": {
+   "ar": "سنتيمتر",
+   "emoji": "",
+   "en": "centimeter",
+   "note": ""
+  },
+  "double": {
+   "ar": "ضعف",
+   "emoji": "",
+   "en": "double",
+   "note": ""
+  },
+  "dozen": {
+   "ar": "دزينة",
+   "emoji": "",
+   "en": "dozen",
+   "note": ""
+  },
+  "enough": {
+   "ar": "كافٍ",
+   "emoji": "",
+   "en": "enough",
+   "note": ""
+  },
+  "few": {
+   "ar": "قلة",
+   "emoji": "",
+   "en": "few",
+   "note": ""
+  },
+  "gram": {
+   "ar": "غرام",
+   "emoji": "",
+   "en": "gram",
+   "note": ""
+  },
+  "half": {
+   "ar": "نصف",
+   "emoji": "",
+   "en": "half",
+   "note": ""
+  },
+  "hundred": {
+   "ar": "مئة",
+   "emoji": "",
+   "en": "hundred",
+   "note": ""
+  },
+  "kilogram": {
+   "ar": "كيلوغرام",
+   "emoji": "",
+   "en": "kilogram",
+   "note": ""
+  },
+  "kilometer": {
+   "ar": "كيلومتر",
+   "emoji": "",
+   "en": "kilometer",
+   "note": ""
+  },
+  "less": {
+   "ar": "أقل",
+   "emoji": "",
+   "en": "less",
+   "note": ""
+  },
+  "liter": {
+   "ar": "لتر",
+   "emoji": "",
+   "en": "liter",
+   "note": ""
+  },
+  "many": {
+   "ar": "عديد",
+   "emoji": "",
+   "en": "many",
+   "note": ""
+  },
+  "meter": {
+   "ar": "متر",
+   "emoji": "",
+   "en": "meter",
+   "note": ""
+  },
+  "million": {
+   "ar": "مليون",
+   "emoji": "",
+   "en": "million",
+   "note": ""
+  },
+  "more": {
+   "ar": "أكثر",
+   "emoji": "",
+   "en": "more",
+   "note": ""
+  },
+  "none": {
+   "ar": "لا شيء",
+   "emoji": "",
+   "en": "none",
+   "note": ""
+  },
+  "pair": {
+   "ar": "زوج",
+   "emoji": "",
+   "en": "pair",
+   "note": ""
+  },
+  "piece": {
+   "ar": "قطعة",
+   "emoji": "",
+   "en": "piece",
+   "note": ""
+  },
+  "quarter": {
+   "ar": "ربع",
+   "emoji": "",
+   "en": "quarter",
+   "note": ""
+  },
+  "some": {
+   "ar": "بعض",
+   "emoji": "",
+   "en": "some",
+   "note": ""
+  },
+  "thousand": {
+   "ar": "ألف",
+   "emoji": "",
+   "en": "thousand",
+   "note": ""
+  }
+ },
  "study.questions_pron": {
   "another": {
    "emoji": "",
@@ -8258,6 +13824,298 @@
    "note": ""
   }
  },
+ "study.science_lab": {
+  "atom": {
+   "ar": "ذرة",
+   "emoji": "",
+   "en": "atom",
+   "note": ""
+  },
+  "beaker": {
+   "ar": "كأس مخبري",
+   "emoji": "",
+   "en": "beaker",
+   "note": ""
+  },
+  "cell": {
+   "ar": "خلية",
+   "emoji": "",
+   "en": "cell",
+   "note": ""
+  },
+  "circuit": {
+   "ar": "دارة كهربائية",
+   "emoji": "",
+   "en": "circuit",
+   "note": ""
+  },
+  "electricity": {
+   "ar": "كهرباء",
+   "emoji": "",
+   "en": "electricity",
+   "note": ""
+  },
+  "energy": {
+   "ar": "طاقة",
+   "emoji": "",
+   "en": "energy",
+   "note": ""
+  },
+  "experiment": {
+   "ar": "تجربة",
+   "emoji": "",
+   "en": "experiment",
+   "note": ""
+  },
+  "force": {
+   "ar": "قوة",
+   "emoji": "",
+   "en": "force",
+   "note": ""
+  },
+  "gas": {
+   "ar": "غاز",
+   "emoji": "",
+   "en": "gas",
+   "note": ""
+  },
+  "gravity": {
+   "ar": "جاذبية",
+   "emoji": "",
+   "en": "gravity",
+   "note": ""
+  },
+  "hypothesis": {
+   "ar": "فرضية",
+   "emoji": "",
+   "en": "hypothesis",
+   "note": ""
+  },
+  "laboratory": {
+   "ar": "مختبر",
+   "emoji": "",
+   "en": "laboratory",
+   "note": ""
+  },
+  "liquid": {
+   "ar": "سائل",
+   "emoji": "",
+   "en": "liquid",
+   "note": ""
+  },
+  "magnet": {
+   "ar": "مغناطيس",
+   "emoji": "",
+   "en": "magnet",
+   "note": ""
+  },
+  "measurement": {
+   "ar": "قياس",
+   "emoji": "",
+   "en": "measurement",
+   "note": ""
+  },
+  "microscope": {
+   "ar": "مجهر",
+   "emoji": "",
+   "en": "microscope",
+   "note": ""
+  },
+  "molecule": {
+   "ar": "جزيء",
+   "emoji": "",
+   "en": "molecule",
+   "note": ""
+  },
+  "observation": {
+   "ar": "ملاحظة",
+   "emoji": "",
+   "en": "observation",
+   "note": ""
+  },
+  "oxygen": {
+   "ar": "أكسجين",
+   "emoji": "",
+   "en": "oxygen",
+   "note": ""
+  },
+  "result": {
+   "ar": "نتيجة",
+   "emoji": "",
+   "en": "result",
+   "note": ""
+  },
+  "scale": {
+   "ar": "ميزان",
+   "emoji": "",
+   "en": "scale",
+   "note": ""
+  },
+  "solid": {
+   "ar": "صلب",
+   "emoji": "",
+   "en": "solid",
+   "note": ""
+  },
+  "temperature": {
+   "ar": "درجة حرارة",
+   "emoji": "",
+   "en": "temperature",
+   "note": ""
+  },
+  "test_tube": {
+   "ar": "أنبوب اختبار",
+   "emoji": "",
+   "en": "test tube",
+   "note": ""
+  }
+ },
+ "study.subjects": {
+  "art": {
+   "ar": "فن",
+   "emoji": "",
+   "en": "art",
+   "note": ""
+  },
+  "astronomy": {
+   "ar": "فلك",
+   "emoji": "",
+   "en": "astronomy",
+   "note": ""
+  },
+  "biology": {
+   "ar": "أحياء",
+   "emoji": "",
+   "en": "biology",
+   "note": ""
+  },
+  "chemistry": {
+   "ar": "كيمياء",
+   "emoji": "",
+   "en": "chemistry",
+   "note": ""
+  },
+  "computer_science": {
+   "ar": "علوم الحاسوب",
+   "emoji": "",
+   "en": "computer science",
+   "note": ""
+  },
+  "economics": {
+   "ar": "اقتصاد",
+   "emoji": "",
+   "en": "economics",
+   "note": ""
+  },
+  "engineering": {
+   "ar": "هندسة",
+   "emoji": "",
+   "en": "engineering",
+   "note": ""
+  },
+  "geography": {
+   "ar": "جغرافيا",
+   "emoji": "",
+   "en": "geography",
+   "note": ""
+  },
+  "grammar": {
+   "ar": "قواعد اللغة",
+   "emoji": "",
+   "en": "grammar",
+   "note": ""
+  },
+  "handwriting": {
+   "ar": "خط يد",
+   "emoji": "",
+   "en": "handwriting",
+   "note": ""
+  },
+  "history": {
+   "ar": "تاريخ",
+   "emoji": "",
+   "en": "history",
+   "note": ""
+  },
+  "language": {
+   "ar": "لغة",
+   "emoji": "",
+   "en": "language",
+   "note": ""
+  },
+  "law": {
+   "ar": "قانون",
+   "emoji": "",
+   "en": "law",
+   "note": ""
+  },
+  "literature": {
+   "ar": "أدب",
+   "emoji": "",
+   "en": "literature",
+   "note": ""
+  },
+  "mathematics": {
+   "ar": "رياضيات",
+   "emoji": "",
+   "en": "mathematics",
+   "note": ""
+  },
+  "medicine": {
+   "ar": "طب",
+   "emoji": "",
+   "en": "medicine",
+   "note": ""
+  },
+  "philosophy": {
+   "ar": "فلسفة",
+   "emoji": "",
+   "en": "philosophy",
+   "note": ""
+  },
+  "physical_education": {
+   "ar": "تربية بدنية",
+   "emoji": "",
+   "en": "physical education",
+   "note": ""
+  },
+  "physics": {
+   "ar": "فيزياء",
+   "emoji": "",
+   "en": "physics",
+   "note": ""
+  },
+  "psychology": {
+   "ar": "علم النفس",
+   "emoji": "",
+   "en": "psychology",
+   "note": ""
+  },
+  "reading": {
+   "ar": "قراءة مدرسية",
+   "emoji": "",
+   "en": "reading",
+   "note": ""
+  },
+  "science": {
+   "ar": "علوم",
+   "emoji": "",
+   "en": "science",
+   "note": ""
+  },
+  "spelling": {
+   "ar": "إملاء",
+   "emoji": "",
+   "en": "spelling",
+   "note": ""
+  },
+  "subject": {
+   "ar": "مادة دراسية",
+   "emoji": "",
+   "en": "subject",
+   "note": ""
+  }
+ },
  "study.verbs_daily": {
   "answer": {
    "emoji": "",
@@ -8269,10 +14127,46 @@
    "en": "ask",
    "note": "to request information"
   },
+  "born": {
+   "ar": "يولد",
+   "emoji": "",
+   "en": "born",
+   "note": ""
+  },
+  "break": {
+   "ar": "يكسر",
+   "emoji": "",
+   "en": "break",
+   "note": ""
+  },
+  "bring": {
+   "ar": "يحضر",
+   "emoji": "",
+   "en": "bring",
+   "note": ""
+  },
+  "build": {
+   "ar": "يبني",
+   "emoji": "",
+   "en": "build",
+   "note": ""
+  },
+  "buy": {
+   "ar": "يشتري",
+   "emoji": "",
+   "en": "buy",
+   "note": ""
+  },
   "call": {
    "emoji": "",
    "en": "call",
    "note": "to phone someone"
+  },
+  "change": {
+   "ar": "يغير",
+   "emoji": "",
+   "en": "change",
+   "note": ""
   },
   "check": {
    "emoji": "",
@@ -8284,6 +14178,60 @@
    "en": "clean",
    "note": "to make tidy"
   },
+  "close": {
+   "ar": "يغلق",
+   "emoji": "",
+   "en": "close",
+   "note": ""
+  },
+  "cook_meal": {
+   "ar": "يطهو وجبة",
+   "emoji": "",
+   "en": "cook meal",
+   "note": ""
+  },
+  "count": {
+   "ar": "يعد",
+   "emoji": "",
+   "en": "count",
+   "note": ""
+  },
+  "cry": {
+   "ar": "يبكي",
+   "emoji": "",
+   "en": "cry",
+   "note": ""
+  },
+  "cut": {
+   "ar": "يقطع",
+   "emoji": "",
+   "en": "cut",
+   "note": ""
+  },
+  "die": {
+   "ar": "يموت",
+   "emoji": "",
+   "en": "die",
+   "note": ""
+  },
+  "draw": {
+   "ar": "يرسم",
+   "emoji": "",
+   "en": "draw",
+   "note": ""
+  },
+  "drink": {
+   "ar": "يشرب",
+   "emoji": "",
+   "en": "drink",
+   "note": ""
+  },
+  "eat": {
+   "ar": "يأكل",
+   "emoji": "",
+   "en": "eat",
+   "note": ""
+  },
   "email": {
    "emoji": "",
    "en": "email",
@@ -8294,20 +14242,56 @@
    "en": "explain",
    "note": "to make clear"
   },
+  "find": {
+   "ar": "يجد",
+   "emoji": "",
+   "en": "find",
+   "note": ""
+  },
   "finish": {
    "emoji": "",
    "en": "finish",
    "note": "to complete a task"
+  },
+  "fix": {
+   "ar": "يصلح",
+   "emoji": "",
+   "en": "fix",
+   "note": ""
   },
   "forget": {
    "emoji": "",
    "en": "forget",
    "note": "to lose memory of"
   },
+  "give": {
+   "ar": "يعطي",
+   "emoji": "",
+   "en": "give",
+   "note": ""
+  },
+  "grow_up": {
+   "ar": "يكبر",
+   "emoji": "",
+   "en": "grow up",
+   "note": ""
+  },
   "help": {
    "emoji": "",
    "en": "help",
    "note": "to assist someone"
+  },
+  "invite": {
+   "ar": "يدعو",
+   "emoji": "",
+   "en": "invite",
+   "note": ""
+  },
+  "keep": {
+   "ar": "يحتفظ",
+   "emoji": "",
+   "en": "keep",
+   "note": ""
   },
   "learn": {
    "emoji": "",
@@ -8319,10 +14303,52 @@
    "en": "listen",
    "note": "to hear carefully"
   },
+  "live": {
+   "ar": "يعيش",
+   "emoji": "",
+   "en": "live",
+   "note": ""
+  },
+  "lose": {
+   "ar": "يفقد",
+   "emoji": "",
+   "en": "lose",
+   "note": ""
+  },
+  "love": {
+   "ar": "يحب بشدة",
+   "emoji": "",
+   "en": "love",
+   "note": ""
+  },
+  "make": {
+   "ar": "يصنع",
+   "emoji": "",
+   "en": "make",
+   "note": ""
+  },
+  "meet": {
+   "ar": "يقابل",
+   "emoji": "",
+   "en": "meet",
+   "note": ""
+  },
+  "open": {
+   "ar": "يفتح",
+   "emoji": "",
+   "en": "open",
+   "note": ""
+  },
   "organize": {
    "emoji": "",
    "en": "organize",
    "note": "to arrange things"
+  },
+  "pay_for": {
+   "ar": "يدفع ثمن",
+   "emoji": "",
+   "en": "pay for",
+   "note": ""
   },
   "plan": {
    "emoji": "",
@@ -8333,6 +14359,12 @@
    "emoji": "",
    "en": "practice",
    "note": "to repeat to improve"
+  },
+  "pray": {
+   "ar": "يصلي",
+   "emoji": "",
+   "en": "pray",
+   "note": ""
   },
   "prepare": {
    "emoji": "",
@@ -8359,20 +14391,68 @@
    "en": "repeat",
    "note": "to do again"
   },
+  "rest": {
+   "ar": "يستريح",
+   "emoji": "",
+   "en": "rest",
+   "note": ""
+  },
   "review": {
    "emoji": "",
    "en": "review",
    "note": "to look over again"
+  },
+  "say": {
+   "ar": "يقول",
+   "emoji": "",
+   "en": "say",
+   "note": ""
   },
   "send": {
    "emoji": "",
    "en": "send",
    "note": "to dispatch something"
   },
+  "shout": {
+   "ar": "يصرخ",
+   "emoji": "",
+   "en": "shout",
+   "note": ""
+  },
+  "show": {
+   "ar": "يُري",
+   "emoji": "",
+   "en": "show",
+   "note": ""
+  },
+  "sit": {
+   "ar": "يجلس",
+   "emoji": "",
+   "en": "sit",
+   "note": ""
+  },
+  "sleep": {
+   "ar": "ينام",
+   "emoji": "",
+   "en": "sleep",
+   "note": ""
+  },
+  "smile": {
+   "ar": "يبتسم",
+   "emoji": "",
+   "en": "smile",
+   "note": ""
+  },
   "speak": {
    "emoji": "",
    "en": "speak",
    "note": "to say words aloud"
+  },
+  "stand": {
+   "ar": "يقف",
+   "emoji": "",
+   "en": "stand",
+   "note": ""
   },
   "start": {
    "emoji": "",
@@ -8389,15 +14469,87 @@
    "en": "study",
    "note": "to spend time learning"
   },
+  "sweep": {
+   "ar": "يكنس",
+   "emoji": "",
+   "en": "sweep",
+   "note": ""
+  },
+  "take": {
+   "ar": "يأخذ",
+   "emoji": "",
+   "en": "take",
+   "note": ""
+  },
+  "teach": {
+   "ar": "يعلم",
+   "emoji": "",
+   "en": "teach",
+   "note": ""
+  },
+  "tell": {
+   "ar": "يخبر",
+   "emoji": "",
+   "en": "tell",
+   "note": ""
+  },
+  "thank": {
+   "ar": "يشكر",
+   "emoji": "",
+   "en": "thank",
+   "note": ""
+  },
+  "try": {
+   "ar": "يحاول",
+   "emoji": "",
+   "en": "try",
+   "note": ""
+  },
   "understand": {
    "emoji": "",
    "en": "understand",
    "note": "to grasp meaning"
   },
+  "use": {
+   "ar": "يستخدم",
+   "emoji": "",
+   "en": "use",
+   "note": ""
+  },
+  "visit": {
+   "ar": "يزور",
+   "emoji": "",
+   "en": "visit",
+   "note": ""
+  },
   "wait": {
    "emoji": "",
    "en": "wait",
    "note": "to stay until something happens"
+  },
+  "wake_up": {
+   "ar": "يستيقظ",
+   "emoji": "",
+   "en": "wake up",
+   "note": ""
+  },
+  "wash": {
+   "ar": "يغسل",
+   "emoji": "",
+   "en": "wash",
+   "note": ""
+  },
+  "wear": {
+   "ar": "يلبس",
+   "emoji": "",
+   "en": "wear",
+   "note": ""
+  },
+  "whisper": {
+   "ar": "يهمس",
+   "emoji": "",
+   "en": "whisper",
+   "note": ""
   },
   "work": {
    "emoji": "",
@@ -8408,6 +14560,450 @@
    "emoji": "",
    "en": "write",
    "note": "to put words on paper"
+  }
+ },
+ "study.verbs_mind": {
+  "agree": {
+   "ar": "يوافق",
+   "emoji": "",
+   "en": "agree",
+   "note": ""
+  },
+  "believe": {
+   "ar": "يصدق",
+   "emoji": "",
+   "en": "believe",
+   "note": ""
+  },
+  "choose": {
+   "ar": "يختار",
+   "emoji": "",
+   "en": "choose",
+   "note": ""
+  },
+  "consider": {
+   "ar": "يعتبر",
+   "emoji": "",
+   "en": "consider",
+   "note": ""
+  },
+  "decide": {
+   "ar": "يقرر",
+   "emoji": "",
+   "en": "decide",
+   "note": ""
+  },
+  "disagree": {
+   "ar": "يخالف",
+   "emoji": "",
+   "en": "disagree",
+   "note": ""
+  },
+  "doubt": {
+   "ar": "يشك",
+   "emoji": "",
+   "en": "doubt",
+   "note": ""
+  },
+  "focus": {
+   "ar": "يركز",
+   "emoji": "",
+   "en": "focus",
+   "note": ""
+  },
+  "forget": {
+   "ar": "ينسى",
+   "emoji": "",
+   "en": "forget",
+   "note": ""
+  },
+  "guess": {
+   "ar": "يخمن",
+   "emoji": "",
+   "en": "guess",
+   "note": ""
+  },
+  "hope": {
+   "ar": "يأمل",
+   "emoji": "",
+   "en": "hope",
+   "note": ""
+  },
+  "imagine": {
+   "ar": "يتخيل",
+   "emoji": "",
+   "en": "imagine",
+   "note": ""
+  },
+  "know": {
+   "ar": "يعرف",
+   "emoji": "",
+   "en": "know",
+   "note": ""
+  },
+  "learn": {
+   "ar": "يتعلم",
+   "emoji": "",
+   "en": "learn",
+   "note": ""
+  },
+  "like": {
+   "ar": "يحب",
+   "emoji": "",
+   "en": "like",
+   "note": ""
+  },
+  "need": {
+   "ar": "يحتاج",
+   "emoji": "",
+   "en": "need",
+   "note": ""
+  },
+  "notice": {
+   "ar": "يلاحظ",
+   "emoji": "",
+   "en": "notice",
+   "note": ""
+  },
+  "prefer": {
+   "ar": "يفضل",
+   "emoji": "",
+   "en": "prefer",
+   "note": ""
+  },
+  "realize": {
+   "ar": "يدرك",
+   "emoji": "",
+   "en": "realize",
+   "note": ""
+  },
+  "remember": {
+   "ar": "يتذكر",
+   "emoji": "",
+   "en": "remember",
+   "note": ""
+  },
+  "think": {
+   "ar": "يفكر",
+   "emoji": "",
+   "en": "think",
+   "note": ""
+  },
+  "understand": {
+   "ar": "يفهم",
+   "emoji": "",
+   "en": "understand",
+   "note": ""
+  },
+  "want": {
+   "ar": "يريد",
+   "emoji": "",
+   "en": "want",
+   "note": ""
+  },
+  "wonder": {
+   "ar": "يتساءل",
+   "emoji": "",
+   "en": "wonder",
+   "note": ""
+  }
+ },
+ "study.verbs_motion": {
+  "arrive": {
+   "ar": "يصل",
+   "emoji": "",
+   "en": "arrive",
+   "note": ""
+  },
+  "carry": {
+   "ar": "يحمل",
+   "emoji": "",
+   "en": "carry",
+   "note": ""
+  },
+  "climb": {
+   "ar": "يتسلق",
+   "emoji": "",
+   "en": "climb",
+   "note": ""
+  },
+  "come": {
+   "ar": "يأتي",
+   "emoji": "",
+   "en": "come",
+   "note": ""
+  },
+  "drive": {
+   "ar": "يقود",
+   "emoji": "",
+   "en": "drive",
+   "note": ""
+  },
+  "enter": {
+   "ar": "يدخل",
+   "emoji": "",
+   "en": "enter",
+   "note": ""
+  },
+  "fall": {
+   "ar": "يسقط",
+   "emoji": "",
+   "en": "fall",
+   "note": ""
+  },
+  "fly": {
+   "ar": "يطير",
+   "emoji": "",
+   "en": "fly",
+   "note": ""
+  },
+  "follow": {
+   "ar": "يتبع",
+   "emoji": "",
+   "en": "follow",
+   "note": ""
+  },
+  "go": {
+   "ar": "يذهب",
+   "emoji": "",
+   "en": "go",
+   "note": ""
+  },
+  "go_across": {
+   "ar": "يعبر",
+   "emoji": "",
+   "en": "go across",
+   "note": ""
+  },
+  "jump": {
+   "ar": "يقفز",
+   "emoji": "",
+   "en": "jump",
+   "note": ""
+  },
+  "leave": {
+   "ar": "يغادر",
+   "emoji": "",
+   "en": "leave",
+   "note": ""
+  },
+  "move": {
+   "ar": "يتحرك",
+   "emoji": "",
+   "en": "move",
+   "note": ""
+  },
+  "pull": {
+   "ar": "يسحب",
+   "emoji": "",
+   "en": "pull",
+   "note": ""
+  },
+  "push": {
+   "ar": "يدفع",
+   "emoji": "",
+   "en": "push",
+   "note": ""
+  },
+  "return": {
+   "ar": "يعود",
+   "emoji": "",
+   "en": "return",
+   "note": ""
+  },
+  "ride": {
+   "ar": "يركب",
+   "emoji": "",
+   "en": "ride",
+   "note": ""
+  },
+  "rise": {
+   "ar": "يرتفع",
+   "emoji": "",
+   "en": "rise",
+   "note": ""
+  },
+  "run": {
+   "ar": "يركض",
+   "emoji": "",
+   "en": "run",
+   "note": ""
+  },
+  "stop": {
+   "ar": "يتوقف",
+   "emoji": "",
+   "en": "stop",
+   "note": ""
+  },
+  "swim": {
+   "ar": "يسبح",
+   "emoji": "",
+   "en": "swim",
+   "note": ""
+  },
+  "travel": {
+   "ar": "يسافر",
+   "emoji": "",
+   "en": "travel",
+   "note": ""
+  },
+  "turn": {
+   "ar": "يلتف",
+   "emoji": "",
+   "en": "turn",
+   "note": ""
+  },
+  "walk": {
+   "ar": "يمشي",
+   "emoji": "",
+   "en": "walk",
+   "note": ""
+  }
+ },
+ "world.airport": {
+  "airport": {
+   "ar": "مطار",
+   "emoji": "",
+   "en": "airport",
+   "note": ""
+  },
+  "arrival": {
+   "ar": "وصول",
+   "emoji": "",
+   "en": "arrival",
+   "note": ""
+  },
+  "baggage_claim": {
+   "ar": "استلام الأمتعة",
+   "emoji": "",
+   "en": "baggage claim",
+   "note": ""
+  },
+  "boarding_pass": {
+   "ar": "بطاقة صعود",
+   "emoji": "",
+   "en": "boarding pass",
+   "note": ""
+  },
+  "check_in": {
+   "ar": "تسجيل الوصول",
+   "emoji": "",
+   "en": "check-in",
+   "note": ""
+  },
+  "customs": {
+   "ar": "جمارك",
+   "emoji": "",
+   "en": "customs",
+   "note": ""
+  },
+  "delay": {
+   "ar": "تأخير",
+   "emoji": "",
+   "en": "delay",
+   "note": ""
+  },
+  "departure": {
+   "ar": "إقلاع",
+   "emoji": "",
+   "en": "departure",
+   "note": ""
+  },
+  "flight": {
+   "ar": "رحلة جوية",
+   "emoji": "",
+   "en": "flight",
+   "note": ""
+  },
+  "gate": {
+   "ar": "بوابة الصعود",
+   "emoji": "",
+   "en": "gate",
+   "note": ""
+  },
+  "land": {
+   "ar": "يهبط",
+   "emoji": "",
+   "en": "land",
+   "note": ""
+  },
+  "luggage": {
+   "ar": "أمتعة",
+   "emoji": "",
+   "en": "luggage",
+   "note": ""
+  },
+  "passenger": {
+   "ar": "راكب",
+   "emoji": "",
+   "en": "passenger",
+   "note": ""
+  },
+  "passport_control": {
+   "ar": "ختم الجوازات",
+   "emoji": "",
+   "en": "passport control",
+   "note": ""
+  },
+  "pilot": {
+   "ar": "طيار",
+   "emoji": "",
+   "en": "pilot",
+   "note": ""
+  },
+  "round_trip": {
+   "ar": "ذهاب وإياب",
+   "emoji": "",
+   "en": "round trip",
+   "note": ""
+  },
+  "runway": {
+   "ar": "مدرج",
+   "emoji": "",
+   "en": "runway",
+   "note": ""
+  },
+  "security_check": {
+   "ar": "تفتيش أمني",
+   "emoji": "",
+   "en": "security check",
+   "note": ""
+  },
+  "suitcase": {
+   "ar": "حقيبة سفر",
+   "emoji": "",
+   "en": "suitcase",
+   "note": ""
+  },
+  "take_off": {
+   "ar": "يقلع",
+   "emoji": "",
+   "en": "take off",
+   "note": ""
+  },
+  "terminal": {
+   "ar": "صالة المطار",
+   "emoji": "",
+   "en": "terminal",
+   "note": ""
+  },
+  "ticket": {
+   "ar": "تذكرة",
+   "emoji": "",
+   "en": "ticket",
+   "note": ""
+  },
+  "visa": {
+   "ar": "تأشيرة",
+   "emoji": "",
+   "en": "visa",
+   "note": ""
+  },
+  "window_seat": {
+   "ar": "مقعد بجانب النافذة",
+   "emoji": "",
+   "en": "window seat",
+   "note": ""
   }
  },
  "world.animals_plants": {
@@ -8589,6 +15185,304 @@
    "ar": "حوت",
    "emoji": "",
    "en": "whale",
+   "note": ""
+  }
+ },
+ "world.birds_insects": {
+  "ant": {
+   "ar": "نملة",
+   "emoji": "",
+   "en": "ant",
+   "note": ""
+  },
+  "bee": {
+   "ar": "نحلة",
+   "emoji": "",
+   "en": "bee",
+   "note": ""
+  },
+  "beehive": {
+   "ar": "خلية نحل",
+   "emoji": "",
+   "en": "beehive",
+   "note": ""
+  },
+  "beetle": {
+   "ar": "خنفساء",
+   "emoji": "",
+   "en": "beetle",
+   "note": ""
+  },
+  "bird": {
+   "ar": "طائر",
+   "emoji": "",
+   "en": "bird",
+   "note": ""
+  },
+  "butterfly": {
+   "ar": "فراشة",
+   "emoji": "",
+   "en": "butterfly",
+   "note": ""
+  },
+  "crow": {
+   "ar": "غراب",
+   "emoji": "",
+   "en": "crow",
+   "note": ""
+  },
+  "dragonfly": {
+   "ar": "يعسوب",
+   "emoji": "",
+   "en": "dragonfly",
+   "note": ""
+  },
+  "eagle": {
+   "ar": "نسر",
+   "emoji": "",
+   "en": "eagle",
+   "note": ""
+  },
+  "falcon": {
+   "ar": "صقر",
+   "emoji": "",
+   "en": "falcon",
+   "note": ""
+  },
+  "feather": {
+   "ar": "ريشة",
+   "emoji": "",
+   "en": "feather",
+   "note": ""
+  },
+  "fly": {
+   "ar": "ذبابة",
+   "emoji": "",
+   "en": "fly",
+   "note": ""
+  },
+  "grasshopper": {
+   "ar": "جندب",
+   "emoji": "",
+   "en": "grasshopper",
+   "note": ""
+  },
+  "ladybug": {
+   "ar": "دعسوقة",
+   "emoji": "",
+   "en": "ladybug",
+   "note": ""
+  },
+  "mosquito": {
+   "ar": "بعوضة",
+   "emoji": "",
+   "en": "mosquito",
+   "note": ""
+  },
+  "nest": {
+   "ar": "عش",
+   "emoji": "",
+   "en": "nest",
+   "note": ""
+  },
+  "ostrich": {
+   "ar": "نعامة",
+   "emoji": "",
+   "en": "ostrich",
+   "note": ""
+  },
+  "owl": {
+   "ar": "بومة",
+   "emoji": "",
+   "en": "owl",
+   "note": ""
+  },
+  "peacock": {
+   "ar": "طاووس",
+   "emoji": "",
+   "en": "peacock",
+   "note": ""
+  },
+  "penguin": {
+   "ar": "بطريق",
+   "emoji": "",
+   "en": "penguin",
+   "note": ""
+  },
+  "sparrow": {
+   "ar": "عصفور",
+   "emoji": "",
+   "en": "sparrow",
+   "note": ""
+  },
+  "spider": {
+   "ar": "عنكبوت",
+   "emoji": "",
+   "en": "spider",
+   "note": ""
+  },
+  "swan": {
+   "ar": "بجعة",
+   "emoji": "",
+   "en": "swan",
+   "note": ""
+  },
+  "wing": {
+   "ar": "جناح",
+   "emoji": "",
+   "en": "wing",
+   "note": ""
+  }
+ },
+ "world.buildings_places": {
+  "apartment": {
+   "ar": "شقة",
+   "emoji": "",
+   "en": "apartment",
+   "note": ""
+  },
+  "bakery": {
+   "ar": "مخبز",
+   "emoji": "",
+   "en": "bakery",
+   "note": ""
+  },
+  "bank": {
+   "ar": "بنك",
+   "emoji": "",
+   "en": "bank",
+   "note": ""
+  },
+  "bridge": {
+   "ar": "جسر",
+   "emoji": "",
+   "en": "bridge",
+   "note": ""
+  },
+  "building": {
+   "ar": "مبنى",
+   "emoji": "",
+   "en": "building",
+   "note": ""
+  },
+  "castle": {
+   "ar": "قلعة",
+   "emoji": "",
+   "en": "castle",
+   "note": ""
+  },
+  "city": {
+   "ar": "مدينة",
+   "emoji": "",
+   "en": "city",
+   "note": ""
+  },
+  "factory": {
+   "ar": "مصنع",
+   "emoji": "",
+   "en": "factory",
+   "note": ""
+  },
+  "fire_station": {
+   "ar": "مركز إطفاء",
+   "emoji": "",
+   "en": "fire station",
+   "note": ""
+  },
+  "hospital": {
+   "ar": "مستشفى",
+   "emoji": "",
+   "en": "hospital",
+   "note": ""
+  },
+  "house": {
+   "ar": "بيت",
+   "emoji": "",
+   "en": "house",
+   "note": ""
+  },
+  "library": {
+   "ar": "مكتبة عامة",
+   "emoji": "",
+   "en": "library",
+   "note": ""
+  },
+  "market_place": {
+   "ar": "سوق شعبي",
+   "emoji": "",
+   "en": "market place",
+   "note": ""
+  },
+  "mosque": {
+   "ar": "مسجد",
+   "emoji": "",
+   "en": "mosque",
+   "note": ""
+  },
+  "museum": {
+   "ar": "متحف",
+   "emoji": "",
+   "en": "museum",
+   "note": ""
+  },
+  "park": {
+   "ar": "حديقة عامة",
+   "emoji": "",
+   "en": "park",
+   "note": ""
+  },
+  "pharmacy": {
+   "ar": "صيدلية الحي",
+   "emoji": "",
+   "en": "pharmacy",
+   "note": ""
+  },
+  "police_station": {
+   "ar": "مركز شرطة",
+   "emoji": "",
+   "en": "police station",
+   "note": ""
+  },
+  "post_office": {
+   "ar": "مكتب بريد",
+   "emoji": "",
+   "en": "post office",
+   "note": ""
+  },
+  "school": {
+   "ar": "مدرسة",
+   "emoji": "",
+   "en": "school",
+   "note": ""
+  },
+  "stadium": {
+   "ar": "ملعب",
+   "emoji": "",
+   "en": "stadium",
+   "note": ""
+  },
+  "street": {
+   "ar": "شارع",
+   "emoji": "",
+   "en": "street",
+   "note": ""
+  },
+  "tower": {
+   "ar": "برج",
+   "emoji": "",
+   "en": "tower",
+   "note": ""
+  },
+  "university": {
+   "ar": "حرم جامعي",
+   "emoji": "",
+   "en": "university",
+   "note": ""
+  },
+  "village": {
+   "ar": "قرية",
+   "emoji": "",
+   "en": "village",
    "note": ""
   }
  },
@@ -8774,6 +15668,1064 @@
    "note": ""
   }
  },
+ "world.countries": {
+  "australia": {
+   "ar": "أستراليا",
+   "emoji": "",
+   "en": "Australia",
+   "note": ""
+  },
+  "bangladesh": {
+   "ar": "بنغلاديش",
+   "emoji": "",
+   "en": "Bangladesh",
+   "note": ""
+  },
+  "border": {
+   "ar": "حدود",
+   "emoji": "",
+   "en": "border",
+   "note": ""
+  },
+  "brazil": {
+   "ar": "البرازيل",
+   "emoji": "",
+   "en": "Brazil",
+   "note": ""
+  },
+  "canada": {
+   "ar": "كندا",
+   "emoji": "",
+   "en": "Canada",
+   "note": ""
+  },
+  "capital": {
+   "ar": "عاصمة",
+   "emoji": "",
+   "en": "capital",
+   "note": ""
+  },
+  "china": {
+   "ar": "الصين",
+   "emoji": "",
+   "en": "China",
+   "note": ""
+  },
+  "citizen": {
+   "ar": "مواطن",
+   "emoji": "",
+   "en": "citizen",
+   "note": ""
+  },
+  "country": {
+   "ar": "بلد",
+   "emoji": "",
+   "en": "country",
+   "note": ""
+  },
+  "egypt": {
+   "ar": "مصر",
+   "emoji": "",
+   "en": "Egypt",
+   "note": ""
+  },
+  "flag": {
+   "ar": "علم",
+   "emoji": "",
+   "en": "flag",
+   "note": ""
+  },
+  "france": {
+   "ar": "فرنسا",
+   "emoji": "",
+   "en": "France",
+   "note": ""
+  },
+  "germany": {
+   "ar": "ألمانيا",
+   "emoji": "",
+   "en": "Germany",
+   "note": ""
+  },
+  "india": {
+   "ar": "الهند",
+   "emoji": "",
+   "en": "India",
+   "note": ""
+  },
+  "indonesia": {
+   "ar": "إندونيسيا",
+   "emoji": "",
+   "en": "Indonesia",
+   "note": ""
+  },
+  "iran": {
+   "ar": "إيران",
+   "emoji": "",
+   "en": "Iran",
+   "note": ""
+  },
+  "iraq": {
+   "ar": "العراق",
+   "emoji": "",
+   "en": "Iraq",
+   "note": ""
+  },
+  "italy": {
+   "ar": "إيطاليا",
+   "emoji": "",
+   "en": "Italy",
+   "note": ""
+  },
+  "japan": {
+   "ar": "اليابان",
+   "emoji": "",
+   "en": "Japan",
+   "note": ""
+  },
+  "jordan": {
+   "ar": "الأردن",
+   "emoji": "",
+   "en": "Jordan",
+   "note": ""
+  },
+  "malaysia": {
+   "ar": "ماليزيا",
+   "emoji": "",
+   "en": "Malaysia",
+   "note": ""
+  },
+  "morocco": {
+   "ar": "المغرب",
+   "emoji": "",
+   "en": "Morocco",
+   "note": ""
+  },
+  "nationality": {
+   "ar": "جنسية",
+   "emoji": "",
+   "en": "nationality",
+   "note": ""
+  },
+  "nigeria": {
+   "ar": "نيجيريا",
+   "emoji": "",
+   "en": "Nigeria",
+   "note": ""
+  },
+  "pakistan": {
+   "ar": "باكستان",
+   "emoji": "",
+   "en": "Pakistan",
+   "note": ""
+  },
+  "russia": {
+   "ar": "روسيا",
+   "emoji": "",
+   "en": "Russia",
+   "note": ""
+  },
+  "saudi_arabia": {
+   "ar": "السعودية",
+   "emoji": "",
+   "en": "Saudi Arabia",
+   "note": ""
+  },
+  "spain": {
+   "ar": "إسبانيا",
+   "emoji": "",
+   "en": "Spain",
+   "note": ""
+  },
+  "syria": {
+   "ar": "سوريا",
+   "emoji": "",
+   "en": "Syria",
+   "note": ""
+  },
+  "turkey": {
+   "ar": "تركيا",
+   "emoji": "",
+   "en": "Turkey",
+   "note": ""
+  },
+  "united_kingdom": {
+   "ar": "المملكة المتحدة",
+   "emoji": "",
+   "en": "United Kingdom",
+   "note": ""
+  },
+  "united_states": {
+   "ar": "الولايات المتحدة",
+   "emoji": "",
+   "en": "United States",
+   "note": ""
+  }
+ },
+ "world.directions": {
+  "address": {
+   "ar": "عنوان المكان",
+   "emoji": "",
+   "en": "address",
+   "note": ""
+  },
+  "beside": {
+   "ar": "بجوار",
+   "emoji": "",
+   "en": "beside",
+   "note": ""
+  },
+  "corner": {
+   "ar": "زاوية الشارع",
+   "emoji": "",
+   "en": "corner",
+   "note": ""
+  },
+  "distance": {
+   "ar": "مسافة",
+   "emoji": "",
+   "en": "distance",
+   "note": ""
+  },
+  "down": {
+   "ar": "أسفل",
+   "emoji": "",
+   "en": "down",
+   "note": ""
+  },
+  "far": {
+   "ar": "بعيد",
+   "emoji": "",
+   "en": "far",
+   "note": ""
+  },
+  "go_straight": {
+   "ar": "امش مباشرة",
+   "emoji": "",
+   "en": "go straight",
+   "note": ""
+  },
+  "here": {
+   "ar": "هنا بالضبط",
+   "emoji": "",
+   "en": "here",
+   "note": ""
+  },
+  "intersection": {
+   "ar": "تقاطع",
+   "emoji": "",
+   "en": "intersection",
+   "note": ""
+  },
+  "left": {
+   "ar": "يسار",
+   "emoji": "",
+   "en": "left",
+   "note": ""
+  },
+  "lost_way": {
+   "ar": "ضللت الطريق",
+   "emoji": "",
+   "en": "lost way",
+   "note": ""
+  },
+  "map_reading": {
+   "ar": "قراءة الخريطة",
+   "emoji": "",
+   "en": "map reading",
+   "note": ""
+  },
+  "middle": {
+   "ar": "وسط",
+   "emoji": "",
+   "en": "middle",
+   "note": ""
+  },
+  "near": {
+   "ar": "قريب",
+   "emoji": "",
+   "en": "near",
+   "note": ""
+  },
+  "opposite": {
+   "ar": "مقابل",
+   "emoji": "",
+   "en": "opposite",
+   "note": ""
+  },
+  "right": {
+   "ar": "يمين",
+   "emoji": "",
+   "en": "right",
+   "note": ""
+  },
+  "road_sign": {
+   "ar": "لافتة طريق",
+   "emoji": "",
+   "en": "road sign",
+   "note": ""
+  },
+  "route": {
+   "ar": "مسار",
+   "emoji": "",
+   "en": "route",
+   "note": ""
+  },
+  "straight": {
+   "ar": "مباشرة",
+   "emoji": "",
+   "en": "straight",
+   "note": ""
+  },
+  "there": {
+   "ar": "هناك بالضبط",
+   "emoji": "",
+   "en": "there",
+   "note": ""
+  },
+  "turn_left": {
+   "ar": "انعطف يساراً",
+   "emoji": "",
+   "en": "turn left",
+   "note": ""
+  },
+  "turn_right": {
+   "ar": "انعطف يميناً",
+   "emoji": "",
+   "en": "turn right",
+   "note": ""
+  },
+  "up": {
+   "ar": "أعلى",
+   "emoji": "",
+   "en": "up",
+   "note": ""
+  },
+  "where_is": {
+   "ar": "أين",
+   "emoji": "",
+   "en": "where is",
+   "note": ""
+  }
+ },
+ "world.environment": {
+  "clean_air": {
+   "ar": "هواء نقي",
+   "emoji": "",
+   "en": "clean air",
+   "note": ""
+  },
+  "climate": {
+   "ar": "مناخ",
+   "emoji": "",
+   "en": "climate",
+   "note": ""
+  },
+  "drought": {
+   "ar": "جفاف",
+   "emoji": "",
+   "en": "drought",
+   "note": ""
+  },
+  "earthquake": {
+   "ar": "زلزال",
+   "emoji": "",
+   "en": "earthquake",
+   "note": ""
+  },
+  "energy_saving": {
+   "ar": "توفير الطاقة",
+   "emoji": "",
+   "en": "energy saving",
+   "note": ""
+  },
+  "environment": {
+   "ar": "بيئة",
+   "emoji": "",
+   "en": "environment",
+   "note": ""
+  },
+  "garbage": {
+   "ar": "قمامة",
+   "emoji": "",
+   "en": "garbage",
+   "note": ""
+  },
+  "green": {
+   "ar": "أخضر بيئي",
+   "emoji": "",
+   "en": "green",
+   "note": ""
+  },
+  "natural_resources": {
+   "ar": "موارد طبيعية",
+   "emoji": "",
+   "en": "natural resources",
+   "note": ""
+  },
+  "nature": {
+   "ar": "طبيعة",
+   "emoji": "",
+   "en": "nature",
+   "note": ""
+  },
+  "planet_earth": {
+   "ar": "كوكب الأرض",
+   "emoji": "",
+   "en": "planet earth",
+   "note": ""
+  },
+  "plastic": {
+   "ar": "بلاستيك",
+   "emoji": "",
+   "en": "plastic",
+   "note": ""
+  },
+  "pollution": {
+   "ar": "تلوث",
+   "emoji": "",
+   "en": "pollution",
+   "note": ""
+  },
+  "protect": {
+   "ar": "يحمي",
+   "emoji": "",
+   "en": "protect",
+   "note": ""
+  },
+  "recycling": {
+   "ar": "إعادة تدوير",
+   "emoji": "",
+   "en": "recycling",
+   "note": ""
+  },
+  "reuse": {
+   "ar": "يعيد الاستخدام",
+   "emoji": "",
+   "en": "reuse",
+   "note": ""
+  },
+  "save_water": {
+   "ar": "يوفر الماء",
+   "emoji": "",
+   "en": "save water",
+   "note": ""
+  },
+  "solar_energy": {
+   "ar": "طاقة شمسية",
+   "emoji": "",
+   "en": "solar energy",
+   "note": ""
+  },
+  "storm": {
+   "ar": "عاصفة",
+   "emoji": "",
+   "en": "storm",
+   "note": ""
+  },
+  "temperature_rise": {
+   "ar": "ارتفاع الحرارة",
+   "emoji": "",
+   "en": "temperature rise",
+   "note": ""
+  },
+  "trash_can": {
+   "ar": "سلة قمامة",
+   "emoji": "",
+   "en": "trash can",
+   "note": ""
+  },
+  "waste": {
+   "ar": "نفايات",
+   "emoji": "",
+   "en": "waste",
+   "note": ""
+  },
+  "wildlife": {
+   "ar": "حياة برية",
+   "emoji": "",
+   "en": "wildlife",
+   "note": ""
+  },
+  "wind_energy": {
+   "ar": "طاقة الرياح",
+   "emoji": "",
+   "en": "wind energy",
+   "note": ""
+  }
+ },
+ "world.farm": {
+  "barley": {
+   "ar": "شعير",
+   "emoji": "",
+   "en": "barley",
+   "note": ""
+  },
+  "barn": {
+   "ar": "حظيرة",
+   "emoji": "",
+   "en": "barn",
+   "note": ""
+  },
+  "chicken": {
+   "ar": "دجاجة",
+   "emoji": "",
+   "en": "chicken",
+   "note": ""
+  },
+  "corn": {
+   "ar": "ذرة",
+   "emoji": "",
+   "en": "corn",
+   "note": ""
+  },
+  "cow": {
+   "ar": "بقرة",
+   "emoji": "",
+   "en": "cow",
+   "note": ""
+  },
+  "crop": {
+   "ar": "محصول",
+   "emoji": "",
+   "en": "crop",
+   "note": ""
+  },
+  "farm": {
+   "ar": "مزرعة",
+   "emoji": "",
+   "en": "farm",
+   "note": ""
+  },
+  "farmer": {
+   "ar": "مزارع",
+   "emoji": "",
+   "en": "farmer",
+   "note": ""
+  },
+  "fertilizer": {
+   "ar": "سماد",
+   "emoji": "",
+   "en": "fertilizer",
+   "note": ""
+  },
+  "field": {
+   "ar": "حقل",
+   "emoji": "",
+   "en": "field",
+   "note": ""
+  },
+  "goat": {
+   "ar": "ماعز",
+   "emoji": "",
+   "en": "goat",
+   "note": ""
+  },
+  "greenhouse": {
+   "ar": "بيت زجاجي",
+   "emoji": "",
+   "en": "greenhouse",
+   "note": ""
+  },
+  "harvest": {
+   "ar": "حصاد",
+   "emoji": "",
+   "en": "harvest",
+   "note": ""
+  },
+  "hay": {
+   "ar": "قش",
+   "emoji": "",
+   "en": "hay",
+   "note": ""
+  },
+  "irrigation": {
+   "ar": "ري",
+   "emoji": "",
+   "en": "irrigation",
+   "note": ""
+  },
+  "orchard": {
+   "ar": "بستان",
+   "emoji": "",
+   "en": "orchard",
+   "note": ""
+  },
+  "plow": {
+   "ar": "محراث",
+   "emoji": "",
+   "en": "plow",
+   "note": ""
+  },
+  "rice": {
+   "ar": "أرز",
+   "emoji": "",
+   "en": "rice",
+   "note": ""
+  },
+  "scarecrow": {
+   "ar": "فزاعة",
+   "emoji": "",
+   "en": "scarecrow",
+   "note": ""
+  },
+  "sheep": {
+   "ar": "غنم",
+   "emoji": "",
+   "en": "sheep",
+   "note": ""
+  },
+  "soil": {
+   "ar": "تربة",
+   "emoji": "",
+   "en": "soil",
+   "note": ""
+  },
+  "tractor": {
+   "ar": "جرار",
+   "emoji": "",
+   "en": "tractor",
+   "note": ""
+  },
+  "well_water": {
+   "ar": "ماء البئر",
+   "emoji": "",
+   "en": "well water",
+   "note": ""
+  },
+  "wheat": {
+   "ar": "قمح",
+   "emoji": "",
+   "en": "wheat",
+   "note": ""
+  }
+ },
+ "world.farm_pets": {
+  "buffalo": {
+   "ar": "جاموس",
+   "emoji": "",
+   "en": "buffalo",
+   "note": ""
+  },
+  "cage": {
+   "ar": "قفص",
+   "emoji": "",
+   "en": "cage",
+   "note": ""
+  },
+  "calf": {
+   "ar": "عجل",
+   "emoji": "",
+   "en": "calf",
+   "note": ""
+  },
+  "cat": {
+   "ar": "قطة",
+   "emoji": "",
+   "en": "cat",
+   "note": ""
+  },
+  "cow_farm": {
+   "ar": "بقرة حلوب",
+   "emoji": "",
+   "en": "cow farm",
+   "note": ""
+  },
+  "dog": {
+   "ar": "كلب",
+   "emoji": "",
+   "en": "dog",
+   "note": ""
+  },
+  "donkey": {
+   "ar": "حمار",
+   "emoji": "",
+   "en": "donkey",
+   "note": ""
+  },
+  "duck": {
+   "ar": "بطة",
+   "emoji": "",
+   "en": "duck",
+   "note": ""
+  },
+  "fish_pet": {
+   "ar": "سمكة زينة",
+   "emoji": "",
+   "en": "fish pet",
+   "note": ""
+  },
+  "goat_farm": {
+   "ar": "عنزة",
+   "emoji": "",
+   "en": "goat farm",
+   "note": ""
+  },
+  "goose": {
+   "ar": "إوزة",
+   "emoji": "",
+   "en": "goose",
+   "note": ""
+  },
+  "hamster": {
+   "ar": "هامستر",
+   "emoji": "",
+   "en": "hamster",
+   "note": ""
+  },
+  "horse": {
+   "ar": "حصان",
+   "emoji": "",
+   "en": "horse",
+   "note": ""
+  },
+  "kitten": {
+   "ar": "هر صغير",
+   "emoji": "",
+   "en": "kitten",
+   "note": ""
+  },
+  "lamb_animal": {
+   "ar": "حمل صغير",
+   "emoji": "",
+   "en": "lamb animal",
+   "note": ""
+  },
+  "leash": {
+   "ar": "رسن",
+   "emoji": "",
+   "en": "leash",
+   "note": ""
+  },
+  "parrot": {
+   "ar": "ببغاء",
+   "emoji": "",
+   "en": "parrot",
+   "note": ""
+  },
+  "pet": {
+   "ar": "حيوان أليف",
+   "emoji": "",
+   "en": "pet",
+   "note": ""
+  },
+  "pet_food": {
+   "ar": "طعام حيوانات",
+   "emoji": "",
+   "en": "pet food",
+   "note": ""
+  },
+  "pigeon": {
+   "ar": "حمامة",
+   "emoji": "",
+   "en": "pigeon",
+   "note": ""
+  },
+  "puppy": {
+   "ar": "جرو",
+   "emoji": "",
+   "en": "puppy",
+   "note": ""
+  },
+  "rooster": {
+   "ar": "ديك",
+   "emoji": "",
+   "en": "rooster",
+   "note": ""
+  },
+  "sheep_farm": {
+   "ar": "خروف",
+   "emoji": "",
+   "en": "sheep farm",
+   "note": ""
+  }
+ },
+ "world.geography": {
+  "beach": {
+   "ar": "شاطئ",
+   "emoji": "",
+   "en": "beach",
+   "note": ""
+  },
+  "cave": {
+   "ar": "كهف",
+   "emoji": "",
+   "en": "cave",
+   "note": ""
+  },
+  "coast": {
+   "ar": "ساحل",
+   "emoji": "",
+   "en": "coast",
+   "note": ""
+  },
+  "continent": {
+   "ar": "قارة",
+   "emoji": "",
+   "en": "continent",
+   "note": ""
+  },
+  "desert": {
+   "ar": "صحراء",
+   "emoji": "",
+   "en": "desert",
+   "note": ""
+  },
+  "east": {
+   "ar": "شرق",
+   "emoji": "",
+   "en": "east",
+   "note": ""
+  },
+  "forest": {
+   "ar": "غابة",
+   "emoji": "",
+   "en": "forest",
+   "note": ""
+  },
+  "globe": {
+   "ar": "كرة أرضية",
+   "emoji": "",
+   "en": "globe",
+   "note": ""
+  },
+  "hill": {
+   "ar": "تلة",
+   "emoji": "",
+   "en": "hill",
+   "note": ""
+  },
+  "island": {
+   "ar": "جزيرة",
+   "emoji": "",
+   "en": "island",
+   "note": ""
+  },
+  "lake": {
+   "ar": "بحيرة",
+   "emoji": "",
+   "en": "lake",
+   "note": ""
+  },
+  "map": {
+   "ar": "خريطة",
+   "emoji": "",
+   "en": "map",
+   "note": ""
+  },
+  "mountain": {
+   "ar": "جبل",
+   "emoji": "",
+   "en": "mountain",
+   "note": ""
+  },
+  "north": {
+   "ar": "شمال",
+   "emoji": "",
+   "en": "north",
+   "note": ""
+  },
+  "ocean": {
+   "ar": "محيط",
+   "emoji": "",
+   "en": "ocean",
+   "note": ""
+  },
+  "plain": {
+   "ar": "سهل",
+   "emoji": "",
+   "en": "plain",
+   "note": ""
+  },
+  "plateau": {
+   "ar": "هضبة",
+   "emoji": "",
+   "en": "plateau",
+   "note": ""
+  },
+  "river": {
+   "ar": "نهر",
+   "emoji": "",
+   "en": "river",
+   "note": ""
+  },
+  "sea": {
+   "ar": "بحر",
+   "emoji": "",
+   "en": "sea",
+   "note": ""
+  },
+  "south": {
+   "ar": "جنوب",
+   "emoji": "",
+   "en": "south",
+   "note": ""
+  },
+  "valley": {
+   "ar": "وادٍ",
+   "emoji": "",
+   "en": "valley",
+   "note": ""
+  },
+  "volcano": {
+   "ar": "بركان",
+   "emoji": "",
+   "en": "volcano",
+   "note": ""
+  },
+  "waterfall": {
+   "ar": "شلال",
+   "emoji": "",
+   "en": "waterfall",
+   "note": ""
+  },
+  "west": {
+   "ar": "غرب",
+   "emoji": "",
+   "en": "west",
+   "note": ""
+  }
+ },
+ "world.hotel_tourism": {
+  "ancient_site": {
+   "ar": "موقع أثري",
+   "emoji": "",
+   "en": "ancient site",
+   "note": ""
+  },
+  "breakfast_included": {
+   "ar": "الفطور مشمول",
+   "emoji": "",
+   "en": "breakfast included",
+   "note": ""
+  },
+  "camera": {
+   "ar": "كاميرا سياحية",
+   "emoji": "",
+   "en": "camera",
+   "note": ""
+  },
+  "check_out": {
+   "ar": "يغادر الفندق",
+   "emoji": "",
+   "en": "check out",
+   "note": ""
+  },
+  "double_room": {
+   "ar": "غرفة مزدوجة",
+   "emoji": "",
+   "en": "double room",
+   "note": ""
+  },
+  "elevator": {
+   "ar": "مصعد",
+   "emoji": "",
+   "en": "elevator",
+   "note": ""
+  },
+  "guide": {
+   "ar": "مرشد سياحي",
+   "emoji": "",
+   "en": "guide",
+   "note": ""
+  },
+  "hotel": {
+   "ar": "فندق",
+   "emoji": "",
+   "en": "hotel",
+   "note": ""
+  },
+  "key_card": {
+   "ar": "بطاقة مفتاح",
+   "emoji": "",
+   "en": "key card",
+   "note": ""
+  },
+  "map": {
+   "ar": "خريطة سياحية",
+   "emoji": "",
+   "en": "map",
+   "note": ""
+  },
+  "postcard": {
+   "ar": "بطاقة بريدية",
+   "emoji": "",
+   "en": "postcard",
+   "note": ""
+  },
+  "reception": {
+   "ar": "استقبال",
+   "emoji": "",
+   "en": "reception",
+   "note": ""
+  },
+  "reservation": {
+   "ar": "حجز غرفة",
+   "emoji": "",
+   "en": "reservation",
+   "note": ""
+  },
+  "room": {
+   "ar": "غرفة فندق",
+   "emoji": "",
+   "en": "room",
+   "note": ""
+  },
+  "room_for_one": {
+   "ar": "غرفة مفردة",
+   "emoji": "",
+   "en": "room for one",
+   "note": ""
+  },
+  "sightseeing": {
+   "ar": "معالم سياحية",
+   "emoji": "",
+   "en": "sightseeing",
+   "note": ""
+  },
+  "souvenir": {
+   "ar": "تذكار",
+   "emoji": "",
+   "en": "souvenir",
+   "note": ""
+  },
+  "tour": {
+   "ar": "جولة",
+   "emoji": "",
+   "en": "tour",
+   "note": ""
+  },
+  "tourist": {
+   "ar": "سائح",
+   "emoji": "",
+   "en": "tourist",
+   "note": ""
+  },
+  "towel_service": {
+   "ar": "خدمة المناشف",
+   "emoji": "",
+   "en": "towel service",
+   "note": ""
+  },
+  "travel_bag": {
+   "ar": "حقيبة سفر صغيرة",
+   "emoji": "",
+   "en": "travel bag",
+   "note": ""
+  },
+  "vacation": {
+   "ar": "عطلة",
+   "emoji": "",
+   "en": "vacation",
+   "note": ""
+  },
+  "view": {
+   "ar": "منظر",
+   "emoji": "",
+   "en": "view",
+   "note": ""
+  }
+ },
  "world.jobs_sports": {
   "archery": {
    "ar": "رماية بالقوس",
@@ -8953,6 +16905,152 @@
    "ar": "كرة طائرة",
    "emoji": "",
    "en": "volleyball",
+   "note": ""
+  }
+ },
+ "world.materials": {
+  "aluminum": {
+   "ar": "ألمنيوم",
+   "emoji": "",
+   "en": "aluminum",
+   "note": ""
+  },
+  "brick": {
+   "ar": "طوب",
+   "emoji": "",
+   "en": "brick",
+   "note": ""
+  },
+  "cardboard": {
+   "ar": "كرتون",
+   "emoji": "",
+   "en": "cardboard",
+   "note": ""
+  },
+  "cement": {
+   "ar": "إسمنت",
+   "emoji": "",
+   "en": "cement",
+   "note": ""
+  },
+  "ceramic": {
+   "ar": "خزف",
+   "emoji": "",
+   "en": "ceramic",
+   "note": ""
+  },
+  "clay": {
+   "ar": "طين",
+   "emoji": "",
+   "en": "clay",
+   "note": ""
+  },
+  "concrete": {
+   "ar": "خرسانة",
+   "emoji": "",
+   "en": "concrete",
+   "note": ""
+  },
+  "copper": {
+   "ar": "نحاس",
+   "emoji": "",
+   "en": "copper",
+   "note": ""
+  },
+  "cotton_fabric": {
+   "ar": "قطن قماش",
+   "emoji": "",
+   "en": "cotton fabric",
+   "note": ""
+  },
+  "glass_material": {
+   "ar": "مادة الزجاج",
+   "emoji": "",
+   "en": "glass material",
+   "note": ""
+  },
+  "gold": {
+   "ar": "ذهب",
+   "emoji": "",
+   "en": "gold",
+   "note": ""
+  },
+  "iron_metal": {
+   "ar": "حديد",
+   "emoji": "",
+   "en": "iron metal",
+   "note": ""
+  },
+  "leather": {
+   "ar": "جلد",
+   "emoji": "",
+   "en": "leather",
+   "note": ""
+  },
+  "marble": {
+   "ar": "رخام",
+   "emoji": "",
+   "en": "marble",
+   "note": ""
+  },
+  "metal": {
+   "ar": "معدن",
+   "emoji": "",
+   "en": "metal",
+   "note": ""
+  },
+  "paper_material": {
+   "ar": "مادة الورق",
+   "emoji": "",
+   "en": "paper material",
+   "note": ""
+  },
+  "plastic_material": {
+   "ar": "مادة البلاستيك",
+   "emoji": "",
+   "en": "plastic material",
+   "note": ""
+  },
+  "rubber": {
+   "ar": "مطاط",
+   "emoji": "",
+   "en": "rubber",
+   "note": ""
+  },
+  "silk": {
+   "ar": "حرير",
+   "emoji": "",
+   "en": "silk",
+   "note": ""
+  },
+  "silver": {
+   "ar": "فضة",
+   "emoji": "",
+   "en": "silver",
+   "note": ""
+  },
+  "steel": {
+   "ar": "فولاذ",
+   "emoji": "",
+   "en": "steel",
+   "note": ""
+  },
+  "stone": {
+   "ar": "حجر",
+   "emoji": "",
+   "en": "stone",
+   "note": ""
+  },
+  "wood": {
+   "ar": "خشب",
+   "emoji": "",
+   "en": "wood",
+   "note": ""
+  },
+  "wool": {
+   "ar": "صوف",
+   "emoji": "",
+   "en": "wool",
    "note": ""
   }
  },
@@ -9320,6 +17418,1004 @@
    "note": ""
   }
  },
+ "world.plants_trees": {
+  "bamboo": {
+   "ar": "خيزران",
+   "emoji": "",
+   "en": "bamboo",
+   "note": ""
+  },
+  "banana_tree": {
+   "ar": "شجرة موز",
+   "emoji": "",
+   "en": "banana tree",
+   "note": ""
+  },
+  "bloom": {
+   "ar": "يزهر",
+   "emoji": "",
+   "en": "bloom",
+   "note": ""
+  },
+  "branch": {
+   "ar": "غصن",
+   "emoji": "",
+   "en": "branch",
+   "note": ""
+  },
+  "bush": {
+   "ar": "شجيرة",
+   "emoji": "",
+   "en": "bush",
+   "note": ""
+  },
+  "cactus": {
+   "ar": "صبار",
+   "emoji": "",
+   "en": "cactus",
+   "note": ""
+  },
+  "flower": {
+   "ar": "زهرة",
+   "emoji": "",
+   "en": "flower",
+   "note": ""
+  },
+  "fruit_tree": {
+   "ar": "شجرة مثمرة",
+   "emoji": "",
+   "en": "fruit tree",
+   "note": ""
+  },
+  "grass": {
+   "ar": "عشب",
+   "emoji": "",
+   "en": "grass",
+   "note": ""
+  },
+  "grow": {
+   "ar": "ينمو",
+   "emoji": "",
+   "en": "grow",
+   "note": ""
+  },
+  "leaf": {
+   "ar": "ورقة شجر",
+   "emoji": "",
+   "en": "leaf",
+   "note": ""
+  },
+  "mango_tree": {
+   "ar": "شجرة مانجو",
+   "emoji": "",
+   "en": "mango tree",
+   "note": ""
+  },
+  "moss": {
+   "ar": "طحلب",
+   "emoji": "",
+   "en": "moss",
+   "note": ""
+  },
+  "oak": {
+   "ar": "بلوط",
+   "emoji": "",
+   "en": "oak",
+   "note": ""
+  },
+  "olive_tree": {
+   "ar": "شجرة زيتون",
+   "emoji": "",
+   "en": "olive tree",
+   "note": ""
+  },
+  "palm_tree": {
+   "ar": "نخلة",
+   "emoji": "",
+   "en": "palm tree",
+   "note": ""
+  },
+  "petal": {
+   "ar": "بتلة",
+   "emoji": "",
+   "en": "petal",
+   "note": ""
+  },
+  "pine": {
+   "ar": "صنوبر",
+   "emoji": "",
+   "en": "pine",
+   "note": ""
+  },
+  "plant": {
+   "ar": "يزرع",
+   "emoji": "",
+   "en": "plant",
+   "note": ""
+  },
+  "root": {
+   "ar": "جذر",
+   "emoji": "",
+   "en": "root",
+   "note": ""
+  },
+  "rose": {
+   "ar": "وردة",
+   "emoji": "",
+   "en": "rose",
+   "note": ""
+  },
+  "seed": {
+   "ar": "بذرة",
+   "emoji": "",
+   "en": "seed",
+   "note": ""
+  },
+  "tree": {
+   "ar": "شجرة",
+   "emoji": "",
+   "en": "tree",
+   "note": ""
+  },
+  "trunk": {
+   "ar": "جذع",
+   "emoji": "",
+   "en": "trunk",
+   "note": ""
+  }
+ },
+ "world.professions": {
+  "accountant": {
+   "ar": "محاسب",
+   "emoji": "",
+   "en": "accountant",
+   "note": ""
+  },
+  "artist": {
+   "ar": "فنان",
+   "emoji": "",
+   "en": "artist",
+   "note": ""
+  },
+  "baker": {
+   "ar": "خباز",
+   "emoji": "",
+   "en": "baker",
+   "note": ""
+  },
+  "carpenter": {
+   "ar": "نجار",
+   "emoji": "",
+   "en": "carpenter",
+   "note": ""
+  },
+  "cook": {
+   "ar": "طباخ",
+   "emoji": "",
+   "en": "cook",
+   "note": ""
+  },
+  "doctor": {
+   "ar": "طبيب",
+   "emoji": "",
+   "en": "doctor",
+   "note": ""
+  },
+  "driver": {
+   "ar": "سائق",
+   "emoji": "",
+   "en": "driver",
+   "note": ""
+  },
+  "electrician": {
+   "ar": "كهربائي",
+   "emoji": "",
+   "en": "electrician",
+   "note": ""
+  },
+  "engineer": {
+   "ar": "مهندس",
+   "emoji": "",
+   "en": "engineer",
+   "note": ""
+  },
+  "farmer": {
+   "ar": "فلاح",
+   "emoji": "",
+   "en": "farmer",
+   "note": ""
+  },
+  "firefighter": {
+   "ar": "رجل إطفاء",
+   "emoji": "",
+   "en": "firefighter",
+   "note": ""
+  },
+  "judge": {
+   "ar": "قاضي",
+   "emoji": "",
+   "en": "judge",
+   "note": ""
+  },
+  "lawyer": {
+   "ar": "محامي",
+   "emoji": "",
+   "en": "lawyer",
+   "note": ""
+  },
+  "mechanic": {
+   "ar": "ميكانيكي",
+   "emoji": "",
+   "en": "mechanic",
+   "note": ""
+  },
+  "nurse": {
+   "ar": "ممرض",
+   "emoji": "",
+   "en": "nurse",
+   "note": ""
+  },
+  "pharmacist": {
+   "ar": "صيدلي",
+   "emoji": "",
+   "en": "pharmacist",
+   "note": ""
+  },
+  "pilot": {
+   "ar": "ربان",
+   "emoji": "",
+   "en": "pilot",
+   "note": ""
+  },
+  "plumber": {
+   "ar": "سباك",
+   "emoji": "",
+   "en": "plumber",
+   "note": ""
+  },
+  "police_officer": {
+   "ar": "شرطي",
+   "emoji": "",
+   "en": "police officer",
+   "note": ""
+  },
+  "programmer": {
+   "ar": "مبرمج",
+   "emoji": "",
+   "en": "programmer",
+   "note": ""
+  },
+  "scientist": {
+   "ar": "عالم",
+   "emoji": "",
+   "en": "scientist",
+   "note": ""
+  },
+  "shopkeeper": {
+   "ar": "صاحب متجر",
+   "emoji": "",
+   "en": "shopkeeper",
+   "note": ""
+  },
+  "tailor": {
+   "ar": "خياط",
+   "emoji": "",
+   "en": "tailor",
+   "note": ""
+  },
+  "teacher": {
+   "ar": "مدرس",
+   "emoji": "",
+   "en": "teacher",
+   "note": ""
+  },
+  "writer": {
+   "ar": "كاتب",
+   "emoji": "",
+   "en": "writer",
+   "note": ""
+  }
+ },
+ "world.safety": {
+  "accident": {
+   "ar": "حادث",
+   "emoji": "",
+   "en": "accident",
+   "note": ""
+  },
+  "alarm": {
+   "ar": "إنذار",
+   "emoji": "",
+   "en": "alarm",
+   "note": ""
+  },
+  "careful": {
+   "ar": "احذر",
+   "emoji": "",
+   "en": "careful",
+   "note": ""
+  },
+  "careful_driving": {
+   "ar": "قيادة آمنة",
+   "emoji": "",
+   "en": "careful driving",
+   "note": ""
+  },
+  "crosswalk": {
+   "ar": "معبر مشاة",
+   "emoji": "",
+   "en": "crosswalk",
+   "note": ""
+  },
+  "danger": {
+   "ar": "خطر",
+   "emoji": "",
+   "en": "danger",
+   "note": ""
+  },
+  "do_not_touch": {
+   "ar": "لا تلمس",
+   "emoji": "",
+   "en": "do not touch",
+   "note": ""
+  },
+  "emergency_exit": {
+   "ar": "مخرج طوارئ",
+   "emoji": "",
+   "en": "emergency exit",
+   "note": ""
+  },
+  "fire": {
+   "ar": "حريق",
+   "emoji": "",
+   "en": "fire",
+   "note": ""
+  },
+  "fire_extinguisher": {
+   "ar": "طفاية حريق",
+   "emoji": "",
+   "en": "fire extinguisher",
+   "note": ""
+  },
+  "first_aid_kit": {
+   "ar": "حقيبة إسعاف",
+   "emoji": "",
+   "en": "first aid kit",
+   "note": ""
+  },
+  "green_light": {
+   "ar": "ضوء أخضر",
+   "emoji": "",
+   "en": "green light",
+   "note": ""
+  },
+  "helmet_safety": {
+   "ar": "لبس الخوذة",
+   "emoji": "",
+   "en": "helmet safety",
+   "note": ""
+  },
+  "help": {
+   "ar": "النجدة",
+   "emoji": "",
+   "en": "help",
+   "note": ""
+  },
+  "lost": {
+   "ar": "ضائع",
+   "emoji": "",
+   "en": "lost",
+   "note": ""
+  },
+  "no_entry": {
+   "ar": "ممنوع الدخول",
+   "emoji": "",
+   "en": "no entry",
+   "note": ""
+  },
+  "police": {
+   "ar": "شرطة",
+   "emoji": "",
+   "en": "police",
+   "note": ""
+  },
+  "red_light": {
+   "ar": "ضوء أحمر",
+   "emoji": "",
+   "en": "red light",
+   "note": ""
+  },
+  "safe": {
+   "ar": "آمن",
+   "emoji": "",
+   "en": "safe",
+   "note": ""
+  },
+  "seat_belt_safety": {
+   "ar": "ربط الحزام",
+   "emoji": "",
+   "en": "seat belt safety",
+   "note": ""
+  },
+  "slippery": {
+   "ar": "زلق",
+   "emoji": "",
+   "en": "slippery",
+   "note": ""
+  },
+  "speed_limit": {
+   "ar": "حد السرعة",
+   "emoji": "",
+   "en": "speed limit",
+   "note": ""
+  },
+  "traffic_light": {
+   "ar": "إشارة مرور",
+   "emoji": "",
+   "en": "traffic light",
+   "note": ""
+  },
+  "warning": {
+   "ar": "تحذير",
+   "emoji": "",
+   "en": "warning",
+   "note": ""
+  }
+ },
+ "world.sea_life": {
+  "clam": {
+   "ar": "محار",
+   "emoji": "",
+   "en": "clam",
+   "note": ""
+  },
+  "crab_animal": {
+   "ar": "سرطان البحر",
+   "emoji": "",
+   "en": "crab animal",
+   "note": ""
+  },
+  "dolphin": {
+   "ar": "دلفين",
+   "emoji": "",
+   "en": "dolphin",
+   "note": ""
+  },
+  "fin": {
+   "ar": "زعنفة",
+   "emoji": "",
+   "en": "fin",
+   "note": ""
+  },
+  "fish": {
+   "ar": "سمكة",
+   "emoji": "",
+   "en": "fish",
+   "note": ""
+  },
+  "gills": {
+   "ar": "خياشيم",
+   "emoji": "",
+   "en": "gills",
+   "note": ""
+  },
+  "jellyfish": {
+   "ar": "قنديل بحر",
+   "emoji": "",
+   "en": "jellyfish",
+   "note": ""
+  },
+  "lobster": {
+   "ar": "جراد البحر",
+   "emoji": "",
+   "en": "lobster",
+   "note": ""
+  },
+  "octopus": {
+   "ar": "أخطبوط",
+   "emoji": "",
+   "en": "octopus",
+   "note": ""
+  },
+  "scales": {
+   "ar": "حراشف",
+   "emoji": "",
+   "en": "scales",
+   "note": ""
+  },
+  "school_of_fish": {
+   "ar": "سرب أسماك",
+   "emoji": "",
+   "en": "school of fish",
+   "note": ""
+  },
+  "seahorse": {
+   "ar": "حصان البحر",
+   "emoji": "",
+   "en": "seahorse",
+   "note": ""
+  },
+  "seal": {
+   "ar": "فقمة",
+   "emoji": "",
+   "en": "seal",
+   "note": ""
+  },
+  "seaweed": {
+   "ar": "أعشاب بحرية",
+   "emoji": "",
+   "en": "seaweed",
+   "note": ""
+  },
+  "shark": {
+   "ar": "قرش",
+   "emoji": "",
+   "en": "shark",
+   "note": ""
+  },
+  "starfish": {
+   "ar": "نجم البحر",
+   "emoji": "",
+   "en": "starfish",
+   "note": ""
+  },
+  "turtle_sea": {
+   "ar": "سلحفاة بحرية",
+   "emoji": "",
+   "en": "turtle sea",
+   "note": ""
+  },
+  "whale": {
+   "ar": "حوت",
+   "emoji": "",
+   "en": "whale",
+   "note": ""
+  }
+ },
+ "world.shapes_sizes": {
+  "big": {
+   "ar": "كبير",
+   "emoji": "",
+   "en": "big",
+   "note": ""
+  },
+  "corner_point": {
+   "ar": "زاوية الشكل",
+   "emoji": "",
+   "en": "corner point",
+   "note": ""
+  },
+  "curve": {
+   "ar": "منحنى",
+   "emoji": "",
+   "en": "curve",
+   "note": ""
+  },
+  "deep_hole": {
+   "ar": "حفرة عميقة",
+   "emoji": "",
+   "en": "deep hole",
+   "note": ""
+  },
+  "dotted": {
+   "ar": "منقط",
+   "emoji": "",
+   "en": "dotted",
+   "note": ""
+  },
+  "flat": {
+   "ar": "مسطح",
+   "emoji": "",
+   "en": "flat",
+   "note": ""
+  },
+  "huge": {
+   "ar": "ضخم",
+   "emoji": "",
+   "en": "huge",
+   "note": ""
+  },
+  "long": {
+   "ar": "طويل المدى",
+   "emoji": "",
+   "en": "long",
+   "note": ""
+  },
+  "narrow": {
+   "ar": "ضيق",
+   "emoji": "",
+   "en": "narrow",
+   "note": ""
+  },
+  "oval": {
+   "ar": "بيضاوي",
+   "emoji": "",
+   "en": "oval",
+   "note": ""
+  },
+  "pattern": {
+   "ar": "نقش",
+   "emoji": "",
+   "en": "pattern",
+   "note": ""
+  },
+  "round": {
+   "ar": "مستدير",
+   "emoji": "",
+   "en": "round",
+   "note": ""
+  },
+  "shape": {
+   "ar": "شكل",
+   "emoji": "",
+   "en": "shape",
+   "note": ""
+  },
+  "size": {
+   "ar": "حجم الشيء",
+   "emoji": "",
+   "en": "size",
+   "note": ""
+  },
+  "small": {
+   "ar": "صغير",
+   "emoji": "",
+   "en": "small",
+   "note": ""
+  },
+  "square_shape": {
+   "ar": "مربع الشكل",
+   "emoji": "",
+   "en": "square shape",
+   "note": ""
+  },
+  "star_shape": {
+   "ar": "شكل نجمة",
+   "emoji": "",
+   "en": "star shape",
+   "note": ""
+  },
+  "straight_line": {
+   "ar": "خط مستقيم",
+   "emoji": "",
+   "en": "straight line",
+   "note": ""
+  },
+  "striped": {
+   "ar": "مخطط",
+   "emoji": "",
+   "en": "striped",
+   "note": ""
+  },
+  "thick": {
+   "ar": "سميك",
+   "emoji": "",
+   "en": "thick",
+   "note": ""
+  },
+  "thin_layer": {
+   "ar": "رقيق",
+   "emoji": "",
+   "en": "thin layer",
+   "note": ""
+  },
+  "tiny": {
+   "ar": "دقيق الحجم",
+   "emoji": "",
+   "en": "tiny",
+   "note": ""
+  },
+  "triangle_shape": {
+   "ar": "مثلث الشكل",
+   "emoji": "",
+   "en": "triangle shape",
+   "note": ""
+  },
+  "wide": {
+   "ar": "عريض",
+   "emoji": "",
+   "en": "wide",
+   "note": ""
+  }
+ },
+ "world.space": {
+  "astronaut": {
+   "ar": "رائد فضاء",
+   "emoji": "",
+   "en": "astronaut",
+   "note": ""
+  },
+  "cloud": {
+   "ar": "سحابة",
+   "emoji": "",
+   "en": "cloud",
+   "note": ""
+  },
+  "comet": {
+   "ar": "مذنب",
+   "emoji": "",
+   "en": "comet",
+   "note": ""
+  },
+  "crescent_moon": {
+   "ar": "هلال",
+   "emoji": "",
+   "en": "crescent moon",
+   "note": ""
+  },
+  "earth": {
+   "ar": "الأرض",
+   "emoji": "",
+   "en": "earth",
+   "note": ""
+  },
+  "eclipse": {
+   "ar": "كسوف",
+   "emoji": "",
+   "en": "eclipse",
+   "note": ""
+  },
+  "full_moon": {
+   "ar": "بدر",
+   "emoji": "",
+   "en": "full moon",
+   "note": ""
+  },
+  "galaxy": {
+   "ar": "مجرة",
+   "emoji": "",
+   "en": "galaxy",
+   "note": ""
+  },
+  "jupiter": {
+   "ar": "المشتري",
+   "emoji": "",
+   "en": "Jupiter",
+   "note": ""
+  },
+  "light_year": {
+   "ar": "سنة ضوئية",
+   "emoji": "",
+   "en": "light year",
+   "note": ""
+  },
+  "mars": {
+   "ar": "المريخ",
+   "emoji": "",
+   "en": "Mars",
+   "note": ""
+  },
+  "moon": {
+   "ar": "قمر",
+   "emoji": "",
+   "en": "moon",
+   "note": ""
+  },
+  "night_sky": {
+   "ar": "سماء الليل",
+   "emoji": "",
+   "en": "night sky",
+   "note": ""
+  },
+  "orbit": {
+   "ar": "مدار",
+   "emoji": "",
+   "en": "orbit",
+   "note": ""
+  },
+  "planet": {
+   "ar": "كوكب",
+   "emoji": "",
+   "en": "planet",
+   "note": ""
+  },
+  "rocket": {
+   "ar": "صاروخ",
+   "emoji": "",
+   "en": "rocket",
+   "note": ""
+  },
+  "satellite": {
+   "ar": "قمر صناعي",
+   "emoji": "",
+   "en": "satellite",
+   "note": ""
+  },
+  "saturn": {
+   "ar": "زحل",
+   "emoji": "",
+   "en": "Saturn",
+   "note": ""
+  },
+  "sky": {
+   "ar": "سماء",
+   "emoji": "",
+   "en": "sky",
+   "note": ""
+  },
+  "space": {
+   "ar": "فضاء",
+   "emoji": "",
+   "en": "space",
+   "note": ""
+  },
+  "star": {
+   "ar": "نجمة",
+   "emoji": "",
+   "en": "star",
+   "note": ""
+  },
+  "sun": {
+   "ar": "شمس",
+   "emoji": "",
+   "en": "sun",
+   "note": ""
+  },
+  "telescope": {
+   "ar": "تلسكوب",
+   "emoji": "",
+   "en": "telescope",
+   "note": ""
+  },
+  "universe": {
+   "ar": "كون",
+   "emoji": "",
+   "en": "universe",
+   "note": ""
+  }
+ },
+ "world.sports_fitness": {
+  "archery": {
+   "ar": "رماية بالقوس",
+   "emoji": "",
+   "en": "archery",
+   "note": ""
+  },
+  "basketball": {
+   "ar": "كرة سلة",
+   "emoji": "",
+   "en": "basketball",
+   "note": ""
+  },
+  "coach": {
+   "ar": "مدرب",
+   "emoji": "",
+   "en": "coach",
+   "note": ""
+  },
+  "exercise": {
+   "ar": "تمرين",
+   "emoji": "",
+   "en": "exercise",
+   "note": ""
+  },
+  "fit": {
+   "ar": "لائق بدنياً",
+   "emoji": "",
+   "en": "fit",
+   "note": ""
+  },
+  "goal": {
+   "ar": "هدف رياضي",
+   "emoji": "",
+   "en": "goal",
+   "note": ""
+  },
+  "gym": {
+   "ar": "صالة رياضية",
+   "emoji": "",
+   "en": "gym",
+   "note": ""
+  },
+  "jogging": {
+   "ar": "هرولة",
+   "emoji": "",
+   "en": "jogging",
+   "note": ""
+  },
+  "loser": {
+   "ar": "خاسر",
+   "emoji": "",
+   "en": "loser",
+   "note": ""
+  },
+  "match": {
+   "ar": "مباراة",
+   "emoji": "",
+   "en": "match",
+   "note": ""
+  },
+  "medal": {
+   "ar": "ميدالية",
+   "emoji": "",
+   "en": "medal",
+   "note": ""
+  },
+  "push_up": {
+   "ar": "ضغط",
+   "emoji": "",
+   "en": "push-up",
+   "note": ""
+  },
+  "referee": {
+   "ar": "حكم",
+   "emoji": "",
+   "en": "referee",
+   "note": ""
+  },
+  "run": {
+   "ar": "ركض",
+   "emoji": "",
+   "en": "run",
+   "note": ""
+  },
+  "sit_up": {
+   "ar": "تمرين بطن",
+   "emoji": "",
+   "en": "sit-up",
+   "note": ""
+  },
+  "stretch": {
+   "ar": "تمدد",
+   "emoji": "",
+   "en": "stretch",
+   "note": ""
+  },
+  "sweat": {
+   "ar": "عرق",
+   "emoji": "",
+   "en": "sweat",
+   "note": ""
+  },
+  "team_sport": {
+   "ar": "رياضة جماعية",
+   "emoji": "",
+   "en": "team sport",
+   "note": ""
+  },
+  "tennis": {
+   "ar": "تنس",
+   "emoji": "",
+   "en": "tennis",
+   "note": ""
+  },
+  "volleyball": {
+   "ar": "كرة طائرة",
+   "emoji": "",
+   "en": "volleyball",
+   "note": ""
+  },
+  "walk": {
+   "ar": "مشي",
+   "emoji": "",
+   "en": "walk",
+   "note": ""
+  },
+  "warm_up": {
+   "ar": "يسخن",
+   "emoji": "",
+   "en": "warm up",
+   "note": ""
+  },
+  "winner": {
+   "ar": "فائز",
+   "emoji": "",
+   "en": "winner",
+   "note": ""
+  },
+  "wrestling": {
+   "ar": "مصارعة",
+   "emoji": "",
+   "en": "wrestling",
+   "note": ""
+  },
+  "yoga": {
+   "ar": "يوغا",
+   "emoji": "",
+   "en": "yoga",
+   "note": ""
+  }
+ },
  "world.transport_travel": {
   "airplane": {
    "ar": "طائرة",
@@ -9499,6 +18595,578 @@
    "ar": "عجلة",
    "emoji": "",
    "en": "wheel",
+   "note": ""
+  }
+ },
+ "world.vehicles": {
+  "airplane": {
+   "ar": "طائرة",
+   "emoji": "",
+   "en": "airplane",
+   "note": ""
+  },
+  "ambulance_car": {
+   "ar": "إسعاف",
+   "emoji": "",
+   "en": "ambulance car",
+   "note": ""
+  },
+  "bicycle": {
+   "ar": "دراجة هوائية",
+   "emoji": "",
+   "en": "bicycle",
+   "note": ""
+  },
+  "brake": {
+   "ar": "فرامل",
+   "emoji": "",
+   "en": "brake",
+   "note": ""
+  },
+  "bus": {
+   "ar": "حافلة",
+   "emoji": "",
+   "en": "bus",
+   "note": ""
+  },
+  "car": {
+   "ar": "سيارة",
+   "emoji": "",
+   "en": "car",
+   "note": ""
+  },
+  "engine": {
+   "ar": "محرك",
+   "emoji": "",
+   "en": "engine",
+   "note": ""
+  },
+  "fuel": {
+   "ar": "وقود",
+   "emoji": "",
+   "en": "fuel",
+   "note": ""
+  },
+  "helicopter": {
+   "ar": "مروحية",
+   "emoji": "",
+   "en": "helicopter",
+   "note": ""
+  },
+  "horn": {
+   "ar": "منبه سيارة",
+   "emoji": "",
+   "en": "horn",
+   "note": ""
+  },
+  "license_plate": {
+   "ar": "لوحة سيارة",
+   "emoji": "",
+   "en": "license plate",
+   "note": ""
+  },
+  "metro": {
+   "ar": "مترو",
+   "emoji": "",
+   "en": "metro",
+   "note": ""
+  },
+  "motorcycle": {
+   "ar": "دراجة نارية",
+   "emoji": "",
+   "en": "motorcycle",
+   "note": ""
+  },
+  "rickshaw": {
+   "ar": "ريكشا",
+   "emoji": "",
+   "en": "rickshaw",
+   "note": ""
+  },
+  "scooter": {
+   "ar": "سكوتر",
+   "emoji": "",
+   "en": "scooter",
+   "note": ""
+  },
+  "seat_belt": {
+   "ar": "حزام أمان",
+   "emoji": "",
+   "en": "seat belt",
+   "note": ""
+  },
+  "steering_wheel": {
+   "ar": "مقود",
+   "emoji": "",
+   "en": "steering wheel",
+   "note": ""
+  },
+  "taxi": {
+   "ar": "سيارة أجرة",
+   "emoji": "",
+   "en": "taxi",
+   "note": ""
+  },
+  "tire": {
+   "ar": "إطار سيارة",
+   "emoji": "",
+   "en": "tire",
+   "note": ""
+  },
+  "tractor": {
+   "ar": "جرار زراعي",
+   "emoji": "",
+   "en": "tractor",
+   "note": ""
+  },
+  "train": {
+   "ar": "قطار",
+   "emoji": "",
+   "en": "train",
+   "note": ""
+  },
+  "tram": {
+   "ar": "ترام",
+   "emoji": "",
+   "en": "tram",
+   "note": ""
+  },
+  "truck": {
+   "ar": "شاحنة",
+   "emoji": "",
+   "en": "truck",
+   "note": ""
+  },
+  "wheel": {
+   "ar": "عجلة",
+   "emoji": "",
+   "en": "wheel",
+   "note": ""
+  }
+ },
+ "world.water_sea": {
+  "anchor": {
+   "ar": "مرساة",
+   "emoji": "",
+   "en": "anchor",
+   "note": ""
+  },
+  "bay": {
+   "ar": "خليج",
+   "emoji": "",
+   "en": "bay",
+   "note": ""
+  },
+  "boat": {
+   "ar": "قارب",
+   "emoji": "",
+   "en": "boat",
+   "note": ""
+  },
+  "coral": {
+   "ar": "مرجان",
+   "emoji": "",
+   "en": "coral",
+   "note": ""
+  },
+  "dam": {
+   "ar": "سد",
+   "emoji": "",
+   "en": "dam",
+   "note": ""
+  },
+  "deep": {
+   "ar": "عميق",
+   "emoji": "",
+   "en": "deep",
+   "note": ""
+  },
+  "drop": {
+   "ar": "قطرة",
+   "emoji": "",
+   "en": "drop",
+   "note": ""
+  },
+  "flood": {
+   "ar": "فيضان",
+   "emoji": "",
+   "en": "flood",
+   "note": ""
+  },
+  "fresh_water": {
+   "ar": "ماء عذب",
+   "emoji": "",
+   "en": "fresh water",
+   "note": ""
+  },
+  "harbor": {
+   "ar": "ميناء",
+   "emoji": "",
+   "en": "harbor",
+   "note": ""
+  },
+  "lighthouse": {
+   "ar": "منارة",
+   "emoji": "",
+   "en": "lighthouse",
+   "note": ""
+  },
+  "pond": {
+   "ar": "بركة",
+   "emoji": "",
+   "en": "pond",
+   "note": ""
+  },
+  "rain": {
+   "ar": "مطر",
+   "emoji": "",
+   "en": "rain",
+   "note": ""
+  },
+  "sail": {
+   "ar": "شراع",
+   "emoji": "",
+   "en": "sail",
+   "note": ""
+  },
+  "salt_water": {
+   "ar": "ماء مالح",
+   "emoji": "",
+   "en": "salt water",
+   "note": ""
+  },
+  "sand": {
+   "ar": "رمل",
+   "emoji": "",
+   "en": "sand",
+   "note": ""
+  },
+  "shallow": {
+   "ar": "ضحل",
+   "emoji": "",
+   "en": "shallow",
+   "note": ""
+  },
+  "shell": {
+   "ar": "صدفة",
+   "emoji": "",
+   "en": "shell",
+   "note": ""
+  },
+  "ship": {
+   "ar": "سفينة",
+   "emoji": "",
+   "en": "ship",
+   "note": ""
+  },
+  "spring": {
+   "ar": "عين ماء",
+   "emoji": "",
+   "en": "spring",
+   "note": ""
+  },
+  "stream": {
+   "ar": "جدول",
+   "emoji": "",
+   "en": "stream",
+   "note": ""
+  },
+  "tide": {
+   "ar": "مد وجزر",
+   "emoji": "",
+   "en": "tide",
+   "note": ""
+  },
+  "wave": {
+   "ar": "موجة",
+   "emoji": "",
+   "en": "wave",
+   "note": ""
+  },
+  "well": {
+   "ar": "بئر",
+   "emoji": "",
+   "en": "well",
+   "note": ""
+  }
+ },
+ "world.wild_animals": {
+  "bear": {
+   "ar": "دب",
+   "emoji": "",
+   "en": "bear",
+   "note": ""
+  },
+  "camel": {
+   "ar": "جمل",
+   "emoji": "",
+   "en": "camel",
+   "note": ""
+  },
+  "crocodile": {
+   "ar": "تمساح",
+   "emoji": "",
+   "en": "crocodile",
+   "note": ""
+  },
+  "deer": {
+   "ar": "غزال",
+   "emoji": "",
+   "en": "deer",
+   "note": ""
+  },
+  "elephant": {
+   "ar": "فيل",
+   "emoji": "",
+   "en": "elephant",
+   "note": ""
+  },
+  "fox": {
+   "ar": "ثعلب",
+   "emoji": "",
+   "en": "fox",
+   "note": ""
+  },
+  "gazelle": {
+   "ar": "ظبي",
+   "emoji": "",
+   "en": "gazelle",
+   "note": ""
+  },
+  "giraffe": {
+   "ar": "زرافة",
+   "emoji": "",
+   "en": "giraffe",
+   "note": ""
+  },
+  "hippopotamus": {
+   "ar": "فرس النهر",
+   "emoji": "",
+   "en": "hippopotamus",
+   "note": ""
+  },
+  "jackal": {
+   "ar": "ابن آوى",
+   "emoji": "",
+   "en": "jackal",
+   "note": ""
+  },
+  "kangaroo": {
+   "ar": "كنغر",
+   "emoji": "",
+   "en": "kangaroo",
+   "note": ""
+  },
+  "leopard": {
+   "ar": "فهد",
+   "emoji": "",
+   "en": "leopard",
+   "note": ""
+  },
+  "lion": {
+   "ar": "أسد",
+   "emoji": "",
+   "en": "lion",
+   "note": ""
+  },
+  "monkey": {
+   "ar": "قرد",
+   "emoji": "",
+   "en": "monkey",
+   "note": ""
+  },
+  "panda": {
+   "ar": "باندا",
+   "emoji": "",
+   "en": "panda",
+   "note": ""
+  },
+  "rabbit": {
+   "ar": "أرنب",
+   "emoji": "",
+   "en": "rabbit",
+   "note": ""
+  },
+  "rhinoceros": {
+   "ar": "وحيد القرن",
+   "emoji": "",
+   "en": "rhinoceros",
+   "note": ""
+  },
+  "snake": {
+   "ar": "ثعبان",
+   "emoji": "",
+   "en": "snake",
+   "note": ""
+  },
+  "squirrel": {
+   "ar": "سنجاب",
+   "emoji": "",
+   "en": "squirrel",
+   "note": ""
+  },
+  "tiger": {
+   "ar": "نمر",
+   "emoji": "",
+   "en": "tiger",
+   "note": ""
+  },
+  "turtle": {
+   "ar": "سلحفاة",
+   "emoji": "",
+   "en": "turtle",
+   "note": ""
+  },
+  "wolf": {
+   "ar": "ذئب",
+   "emoji": "",
+   "en": "wolf",
+   "note": ""
+  },
+  "zebra": {
+   "ar": "حمار وحشي",
+   "emoji": "",
+   "en": "zebra",
+   "note": ""
+  }
+ },
+ "world.workplace_tools": {
+  "badge": {
+   "ar": "شارة",
+   "emoji": "",
+   "en": "badge",
+   "note": ""
+  },
+  "bulldozer": {
+   "ar": "جرافة",
+   "emoji": "",
+   "en": "bulldozer",
+   "note": ""
+  },
+  "calculator": {
+   "ar": "آلة حاسبة",
+   "emoji": "",
+   "en": "calculator",
+   "note": ""
+  },
+  "computer_desk": {
+   "ar": "مكتب حاسوب",
+   "emoji": "",
+   "en": "computer desk",
+   "note": ""
+  },
+  "crane": {
+   "ar": "رافعة",
+   "emoji": "",
+   "en": "crane",
+   "note": ""
+  },
+  "eraser": {
+   "ar": "ممحاة",
+   "emoji": "",
+   "en": "eraser",
+   "note": ""
+  },
+  "forklift": {
+   "ar": "رافعة شوكية",
+   "emoji": "",
+   "en": "forklift",
+   "note": ""
+  },
+  "gloves": {
+   "ar": "قفازات",
+   "emoji": "",
+   "en": "gloves",
+   "note": ""
+  },
+  "helmet": {
+   "ar": "خوذة",
+   "emoji": "",
+   "en": "helmet",
+   "note": ""
+  },
+  "marker": {
+   "ar": "قلم تحديد",
+   "emoji": "",
+   "en": "marker",
+   "note": ""
+  },
+  "notepad": {
+   "ar": "مفكرة",
+   "emoji": "",
+   "en": "notepad",
+   "note": ""
+  },
+  "paper_clip": {
+   "ar": "مشبك ورق",
+   "emoji": "",
+   "en": "paper clip",
+   "note": ""
+  },
+  "pencil": {
+   "ar": "قلم رصاص",
+   "emoji": "",
+   "en": "pencil",
+   "note": ""
+  },
+  "photocopier": {
+   "ar": "آلة تصوير",
+   "emoji": "",
+   "en": "photocopier",
+   "note": ""
+  },
+  "projector": {
+   "ar": "جهاز عرض",
+   "emoji": "",
+   "en": "projector",
+   "note": ""
+  },
+  "ruler": {
+   "ar": "مسطرة",
+   "emoji": "",
+   "en": "ruler",
+   "note": ""
+  },
+  "safety_glasses": {
+   "ar": "نظارات واقية",
+   "emoji": "",
+   "en": "safety glasses",
+   "note": ""
+  },
+  "scissors": {
+   "ar": "مقص",
+   "emoji": "",
+   "en": "scissors",
+   "note": ""
+  },
+  "stapler": {
+   "ar": "دباسة",
+   "emoji": "",
+   "en": "stapler",
+   "note": ""
+  },
+  "uniform": {
+   "ar": "زي موحد",
+   "emoji": "",
+   "en": "uniform",
+   "note": ""
+  },
+  "wheelbarrow": {
+   "ar": "عربة يد",
+   "emoji": "",
+   "en": "wheelbarrow",
+   "note": ""
+  },
+  "whiteboard": {
+   "ar": "سبورة بيضاء",
+   "emoji": "",
+   "en": "whiteboard",
+   "note": ""
+  },
+  "workbench": {
+   "ar": "طاولة عمل",
+   "emoji": "",
+   "en": "workbench",
    "note": ""
   }
  }
