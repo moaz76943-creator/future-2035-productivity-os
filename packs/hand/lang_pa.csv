@@ -1,0 +1,1812 @@
+branch,en,pa
+home.furniture,chair,ਕੁਰਸੀ
+home.furniture,table,ਮੇਜ਼
+home.furniture,sofa,ਸੋਫ਼ਾ
+home.furniture,bed,ਮੰਜਾ
+home.furniture,wardrobe,ਅਲਮਾਰੀ
+home.furniture,bookshelf,ਕਿਤਾਬਾਂ ਦੀ ਅਲਮਾਰੀ
+home.furniture,desk,ਲਿਖਣ ਵਾਲਾ ਮੇਜ਼
+home.furniture,drawer,ਦਰਾਜ਼
+home.furniture,stool,ਸਟੂਲ
+home.furniture,armchair,ਆਰਾਮ ਕੁਰਸੀ
+home.furniture,cabinet,ਕੱਪਬੋਰਡ
+home.furniture,shelf,ਛੱਜਾ
+home.furniture,dining table,ਖਾਣ ਵਾਲਾ ਮੇਜ਼
+home.furniture,coffee table,ਵਿਚਕਾਰਲਾ ਮੇਜ਼
+home.furniture,mirror,ਸ਼ੀਸ਼ਾ
+home.furniture,carpet,ਗਲੀਚਾ
+home.furniture,curtain,ਪਰਦਾ
+home.furniture,cushion,ਸਰ੍ਹਾਣਾ
+home.furniture,bench,ਬੈਂਚ
+home.furniture,cupboard,ਰਸੋਈ ਦੀ ਅਲਮਾਰੀ
+home.furniture,crib,ਪੰਘੂੜਾ
+home.furniture,hanger,ਕੱਪੜੇ ਟੰਗਣ ਵਾਲਾ ਹੈਂਗਰ
+home.furniture,shoe rack,ਜੁੱਤੀਆਂ ਦੀ ਰੈਕ
+home.furniture,nightstand,ਸਰ੍ਹਾਣੇ ਵਾਲਾ ਮੇਜ਼
+home.house_rooms,living room,ਬੈਠਕ
+home.house_rooms,bedroom,ਸੌਣ ਵਾਲਾ ਕਮਰਾ
+home.house_rooms,kitchen,ਰਸੋਈ
+home.house_rooms,bathroom,ਗ਼ੁਸਲਖ਼ਾਨਾ
+home.house_rooms,toilet,ਪਖਾਨਾ
+home.house_rooms,hall,ਹਾਲ
+home.house_rooms,balcony,ਬਾਲਕਨੀ
+home.house_rooms,garage,ਗੈਰਾਜ
+home.house_rooms,attic,ਚੁਬਾਰਾ
+home.house_rooms,basement,ਤਹਿਖ਼ਾਨਾ
+home.house_rooms,roof,ਛੱਤ
+home.house_rooms,corridor,ਲਾਂਘਾ
+home.house_rooms,staircase,ਪੌੜੀਆਂ
+home.house_rooms,yard,ਵਿਹੜਾ
+home.house_rooms,garden,ਬਾਗ਼
+home.house_rooms,guest room,ਮਹਿਮਾਨ ਕਮਰਾ
+home.house_rooms,study room,ਪੜ੍ਹਾਈ ਦਾ ਕਮਰਾ
+home.house_rooms,storeroom,ਸਟੋਰ
+home.house_rooms,laundry room,ਕੱਪੜੇ ਧੋਣ ਵਾਲਾ ਕਮਰਾ
+home.house_rooms,entrance,ਦਾਖ਼ਲਾ
+home.house_rooms,ceiling,ਛੱਤ ਅੰਦਰਲੀ
+home.house_rooms,floor,ਫ਼ਰਸ਼
+home.house_rooms,wall,ਕੰਧ
+home.house_rooms,window sill,ਖਿੜਕੀ ਦੀ ਚੌਖਟ
+home.tools_repair,hammer,ਹਥੌੜਾ
+home.tools_repair,screwdriver,ਪੇਚਕਸ
+home.tools_repair,wrench,ਪਾਨਾ
+home.tools_repair,pliers,ਪਲਾਸ
+home.tools_repair,saw,ਆਰੀ
+home.tools_repair,drill,ਡ੍ਰਿੱਲ
+home.tools_repair,nail,ਕਿੱਲ
+home.tools_repair,screw,ਪੇਚ
+home.tools_repair,bolt,ਬੋਲਟ
+home.tools_repair,nut,ਨਟ
+home.tools_repair,ladder,ਪੌੜੀ
+home.tools_repair,toolbox,ਸੰਦਾਂ ਦਾ ਡੱਬਾ
+home.tools_repair,tape measure,ਫ਼ੀਤਾ
+home.tools_repair,glue,ਗੂੰਦ
+home.tools_repair,paintbrush,ਬੁਰਸ਼
+home.tools_repair,sandpaper,ਰੇਗਮਾਲ
+home.tools_repair,spirit level,ਲੈਵਲ
+home.tools_repair,flashlight,ਟਾਰਚ
+home.tools_repair,extension cord,ਲੰਮੀ ਤਾਰ
+home.tools_repair,spanner,ਸਪੈਨਰ
+home.tools_repair,chisel,ਛੀਨੀ
+home.tools_repair,shovel,ਬੇਲਚਾ
+home.tools_repair,rope,ਰੱਸੀ
+home.tools_repair,repair,ਮੁਰੰਮਤ
+home.electronics,television,ਟੈਲੀਵਿਜ਼ਨ
+home.electronics,remote control,ਰਿਮੋਟ
+home.electronics,computer,ਕੰਪਿਊਟਰ
+home.electronics,laptop,ਲੈਪਟਾਪ
+home.electronics,tablet,ਟੈਬਲੇਟ
+home.electronics,mobile phone,ਮੋਬਾਈਲ ਫ਼ੋਨ
+home.electronics,charger,ਚਾਰਜਰ
+home.electronics,battery,ਬੈਟਰੀ
+home.electronics,headset,ਹੈੱਡਸੈੱਟ
+home.electronics,keyboard,ਕੀਬੋਰਡ
+home.electronics,computer mouse,ਮਾਊਸ
+home.electronics,monitor,ਮਾਨੀਟਰ
+home.electronics,printer,ਪ੍ਰਿੰਟਰ
+home.electronics,camera,ਕੈਮਰਾ
+home.electronics,router,ਰਾਊਟਰ
+home.electronics,cable,ਤਾਰ
+home.electronics,plug,ਪਲੱਗ
+home.electronics,socket,ਸਾਕਟ
+home.electronics,switch,ਸਵਿੱਚ
+home.electronics,power bank,ਪਾਵਰ ਬੈਂਕ
+home.electronics,speaker,ਸਪੀਕਰ
+home.electronics,display,ਸਕਰੀਨ
+home.electronics,flash drive,ਪੈੱਨ ਡ੍ਰਾਈਵ
+home.electronics,smart watch,ਸਮਾਰਟ ਘੜੀ
+home.bedding_laundry,pillow,ਸਰ੍ਹਾਣਾ ਸੌਣ ਵਾਲਾ
+home.bedding_laundry,blanket,ਕੰਬਲ
+home.bedding_laundry,bed sheet,ਚਾਦਰ
+home.bedding_laundry,mattress,ਗੱਦਾ
+home.bedding_laundry,quilt,ਰਜ਼ਾਈ
+home.bedding_laundry,pillowcase,ਸਰ੍ਹਾਣੇ ਦਾ ਗਿਲਾਫ਼
+home.bedding_laundry,duvet,ਪਤਲੀ ਰਜ਼ਾਈ
+home.bedding_laundry,detergent,ਕੱਪੜੇ ਧੋਣ ਦਾ ਪਾਊਡਰ
+home.bedding_laundry,washing machine,ਕੱਪੜੇ ਧੋਣ ਵਾਲੀ ਮਸ਼ੀਨ
+home.bedding_laundry,clothesline,ਕੱਪੜੇ ਸੁਕਾਉਣ ਵਾਲੀ ਰੱਸੀ
+home.bedding_laundry,clothes peg,ਕੱਪੜਿਆਂ ਦੀ ਚਿਮਟੀ
+home.bedding_laundry,iron,ਇਸਤਰੀ
+home.bedding_laundry,ironing board,ਇਸਤਰੀ ਕਰਨ ਵਾਲਾ ਮੇਜ਼
+home.bedding_laundry,laundry basket,ਕੱਪੜਿਆਂ ਦੀ ਟੋਕਰੀ
+home.bedding_laundry,fabric softener,ਕੱਪੜੇ ਨਰਮ ਕਰਨ ਵਾਲਾ ਤਰਲ
+home.bedding_laundry,stain,ਦਾਗ਼
+home.bedding_laundry,dryer,ਕੱਪੜੇ ਸੁਕਾਉਣ ਵਾਲੀ ਮਸ਼ੀਨ
+home.bedding_laundry,folded clothes,ਤਹਿ ਕੀਤੇ ਕੱਪੜੇ
+home.bedding_laundry,bed cover,ਮੰਜੇ ਦੀ ਚਾਦਰ
+home.bedding_laundry,prayer mat,ਜਾਨਮਾਜ਼
+home.cooking_tools,pot,ਪਤੀਲਾ
+home.cooking_tools,pan,ਤਵਾ
+home.cooking_tools,frying pan,ਕੜਾਹੀ
+home.cooking_tools,kettle,ਕੇਤਲੀ
+home.cooking_tools,ladle,ਕੜਛੀ
+home.cooking_tools,spatula,ਝਾਰਾ
+home.cooking_tools,whisk,ਮਧਾਣੀ
+home.cooking_tools,grater,ਕੱਦੂਕਸ
+home.cooking_tools,colander,ਛਾਣਨੀ
+home.cooking_tools,cutting board,ਚੌਕੀ
+home.cooking_tools,rolling pin,ਵੇਲਣਾ
+home.cooking_tools,measuring cup,ਮਾਪਣ ਵਾਲਾ ਕੱਪ
+home.cooking_tools,pressure cooker,ਪ੍ਰੈਸ਼ਰ ਕੁੱਕਰ
+home.cooking_tools,teapot,ਚਾਹ ਦੀ ਕੇਤਲੀ
+home.cooking_tools,tongs,ਚਿਮਟਾ
+home.cooking_tools,peeler,ਛਿੱਲਣ ਵਾਲਾ ਔਜ਼ਾਰ
+home.cooking_tools,baking tray,ਬੇਕਿੰਗ ਟ੍ਰੇ
+home.cooking_tools,lid,ਢੱਕਣ
+home.cooking_tools,mortar and pestle,ਇਮਾਮਦਸਤਾ
+home.cooking_tools,oven mitt,ਓਵਨ ਦੇ ਦਸਤਾਨੇ
+home.cooking_tools,blender,ਬਲੈਂਡਰ
+home.cooking_tools,strainer,ਛਾਣਨੀ ਛੋਟੀ
+home.cooking_tools,apron,ਐਪਰਨ
+home.doors_windows,door,ਦਰਵਾਜ਼ਾ
+home.doors_windows,window,ਖਿੜਕੀ
+home.doors_windows,handle,ਹੱਥਾ
+home.doors_windows,lock,ਤਾਲਾ
+home.doors_windows,key,ਚਾਬੀ
+home.doors_windows,doorbell,ਦਰਵਾਜ਼ੇ ਦੀ ਘੰਟੀ
+home.doors_windows,hinge,ਕਬਜ਼ਾ
+home.doors_windows,gate,ਫਾਟਕ
+home.doors_windows,glass,ਸ਼ੀਸ਼ਾ ਕੱਚ ਦਾ
+home.doors_windows,curtain rod,ਪਰਦੇ ਦਾ ਡੰਡਾ
+home.doors_windows,shutter,ਬਾਰੀ
+home.doors_windows,doorway,ਦਰਵਾਜ਼ੇ ਦਾ ਖੁੱਲ੍ਹਾ ਹਿੱਸਾ
+home.doors_windows,frame,ਚੌਖਟਾ
+home.doors_windows,screen door,ਜਾਲੀਦਾਰ ਦਰਵਾਜ਼ਾ
+home.doors_windows,blinds,ਬਲਾਈਂਡ
+home.doors_windows,peephole,ਦਰਵਾਜ਼ੇ ਦਾ ਛੇਕ
+home.doors_windows,latch,ਕੁੰਡੀ
+home.doors_windows,knock,ਖੜਕਾਉਣਾ
+home.decor_light,lamp,ਦੀਵਾ
+home.decor_light,light bulb,ਬਲਬ
+home.decor_light,chandelier,ਝਾੜ-ਫ਼ਾਨੂਸ
+home.decor_light,candle,ਮੋਮਬੱਤੀ
+home.decor_light,vase,ਗੁਲਦਾਨ
+home.decor_light,picture frame,ਤਸਵੀਰ ਦਾ ਫ਼੍ਰੇਮ
+home.decor_light,painting,ਚਿੱਤਰ
+home.decor_light,wallpaper,ਕੰਧ ਦਾ ਕਾਗ਼ਜ਼
+home.decor_light,clock,ਕੰਧ ਘੜੀ
+home.decor_light,rug,ਛੋਟਾ ਗਲੀਚਾ
+home.decor_light,flower pot,ਫੁੱਲਾਂ ਦਾ ਗਮਲਾ
+home.decor_light,night light,ਰਾਤ ਦੀ ਬੱਤੀ
+home.decor_light,lantern,ਲਾਲਟੈਨ
+home.decor_light,shade,ਦੀਵੇ ਦਾ ਢੱਕਣ
+home.decor_light,ornament,ਸਜਾਵਟ
+home.decor_light,sunlight,ਧੁੱਪ
+home.decor_light,shadow,ਪਰਛਾਵਾਂ
+home.decor_light,bright,ਚਮਕਦਾਰ
+home.decor_light,dim,ਮੱਧਮ
+life.drinks,water,ਪਾਣੀ
+life.drinks,juice,ਰਸ
+life.drinks,tea,ਚਾਹ
+life.drinks,coffee,ਕੌਫ਼ੀ
+life.drinks,milk,ਦੁੱਧ
+life.drinks,lemonade,ਸ਼ਿਕੰਜਵੀ
+life.drinks,orange juice,ਸੰਤਰੇ ਦਾ ਰਸ
+life.drinks,apple juice,ਸੇਬ ਦਾ ਰਸ
+life.drinks,mineral water,ਖਣਿਜ ਪਾਣੀ
+life.drinks,sparkling water,ਸੋਡਾ
+life.drinks,soda,ਠੰਢਾ ਪੀਣ
+life.drinks,smoothie,ਸਮੂਦੀ
+life.drinks,milkshake,ਮਿਲਕਸ਼ੇਕ
+life.drinks,green tea,ਹਰੀ ਚਾਹ
+life.drinks,mint tea,ਪੁਦੀਨੇ ਦੀ ਚਾਹ
+life.drinks,hot chocolate,ਗਰਮ ਚਾਕਲੇਟ
+life.drinks,buttermilk,ਲੱਸੀ
+life.drinks,yogurt drink,ਦਹੀਂ ਦਾ ਪੀਣ
+life.drinks,coconut water,ਨਾਰੀਅਲ ਪਾਣੀ
+life.drinks,pomegranate juice,ਅਨਾਰ ਦਾ ਰਸ
+life.drinks,carrot juice,ਗਾਜਰ ਦਾ ਰਸ
+life.drinks,ice,ਬਰਫ਼
+life.drinks,cold drink,ਠੰਢਾ ਪੇਅ
+life.drinks,hot drink,ਗਰਮ ਪੇਅ
+life.drinks,thirsty,ਪਿਆਸਾ
+life.dairy_bakery,bread,ਰੋਟੀ
+life.dairy_bakery,butter,ਮੱਖਣ
+life.dairy_bakery,cheese,ਚੀਜ਼
+life.dairy_bakery,yogurt,ਦਹੀਂ
+life.dairy_bakery,cream,ਮਲਾਈ
+life.dairy_bakery,cake,ਕੇਕ
+life.dairy_bakery,biscuit,ਬਿਸਕੁਟ
+life.dairy_bakery,toast,ਟੋਸਟ
+life.dairy_bakery,bun,ਬਨ
+life.dairy_bakery,croissant,ਕ੍ਰੋਸਾਂ
+life.dairy_bakery,flour,ਆਟਾ
+life.dairy_bakery,dough,ਗੁੰਨ੍ਹਿਆ ਆਟਾ
+life.dairy_bakery,bakery,ਬੇਕਰੀ
+life.dairy_bakery,pie,ਪਾਈ
+life.dairy_bakery,muffin,ਮਫ਼ਿਨ
+life.dairy_bakery,baguette,ਬੈਗੇਟ
+life.dairy_bakery,flatbread,ਪਤਲੀ ਰੋਟੀ
+life.dairy_bakery,fresh cheese,ਤਾਜ਼ਾ ਪਨੀਰ
+life.dairy_bakery,ghee,ਘਿਓ
+life.dairy_bakery,cream cheese,ਕ੍ਰੀਮ ਚੀਜ਼
+life.dairy_bakery,sliced bread,ਕੱਟੀ ਹੋਈ ਡਬਲ ਰੋਟੀ
+life.dairy_bakery,whole wheat bread,ਕਣਕ ਦੀ ਡਬਲ ਰੋਟੀ
+life.dairy_bakery,egg,ਆਂਡਾ
+life.dairy_bakery,baked,ਭੁੰਨਿਆ ਹੋਇਆ
+life.meat_fish,chicken,ਮੁਰਗ਼ੀ
+life.meat_fish,beef,ਗਾਂ ਦਾ ਮਾਸ
+life.meat_fish,lamb,ਲੇਲੇ ਦਾ ਮਾਸ
+life.meat_fish,mutton,ਬੱਕਰੇ ਦਾ ਮਾਸ
+life.meat_fish,fish,ਮੱਛੀ
+life.meat_fish,shrimp,ਝੀਂਗਾ
+life.meat_fish,tuna,ਟੂਨਾ
+life.meat_fish,salmon,ਸੈਲਮਨ
+life.meat_fish,minced meat,ਕੀਮਾ
+life.meat_fish,meatball,ਕੋਫ਼ਤੇ
+life.meat_fish,kebab,ਕਬਾਬ
+life.meat_fish,grilled chicken,ਭੁੰਨੀ ਮੁਰਗ਼ੀ
+life.meat_fish,roast,ਭੁੰਨਿਆ ਮਾਸ
+life.meat_fish,steak,ਸਟੇਕ
+life.meat_fish,liver,ਕਲੇਜੀ
+life.meat_fish,turkey,ਟਰਕੀ
+life.meat_fish,sardine,ਸਾਰਡੀਨ
+life.meat_fish,crab,ਕੇਕੜਾ
+life.meat_fish,fish fillet,ਮੱਛੀ ਦਾ ਟੁਕੜਾ
+life.meat_fish,bone broth,ਹੱਡੀਆਂ ਦਾ ਸੂਪ
+life.meat_fish,halal meat,ਹਲਾਲ ਮਾਸ
+life.meat_fish,fresh fish,ਤਾਜ਼ੀ ਮੱਛੀ
+life.meat_fish,frozen meat,ਜੰਮਿਆ ਹੋਇਆ ਮਾਸ
+life.meat_fish,butcher,ਕਸਾਈ
+life.sweets_snacks,chocolate,ਚਾਕਲੇਟ
+life.sweets_snacks,candy,ਟੌਫ਼ੀ
+life.sweets_snacks,ice cream,ਆਈਸਕ੍ਰੀਮ
+life.sweets_snacks,cookie,ਮਿੱਠਾ ਬਿਸਕੁਟ
+life.sweets_snacks,chips,ਚਿਪਸ
+life.sweets_snacks,popcorn,ਪੌਪਕੌਰਨ
+life.sweets_snacks,nuts,ਮੇਵੇ
+life.sweets_snacks,almond,ਬਦਾਮ
+life.sweets_snacks,peanut,ਮੂੰਗਫਲੀ
+life.sweets_snacks,cashew,ਕਾਜੂ
+life.sweets_snacks,raisin,ਕਿਸ਼ਮਿਸ਼
+life.sweets_snacks,dates,ਖਜੂਰ
+life.sweets_snacks,honey,ਸ਼ਹਿਦ
+life.sweets_snacks,jam,ਜੈਮ
+life.sweets_snacks,pudding,ਪੁਡਿੰਗ
+life.sweets_snacks,sweet,ਮਠਿਆਈ
+life.sweets_snacks,baklava,ਬਕਲਾਵਾ
+life.sweets_snacks,donut,ਡੋਨਟ
+life.sweets_snacks,dried fruit,ਸੁੱਕੇ ਮੇਵੇ
+life.sweets_snacks,granola,ਗ੍ਰੈਨੋਲਾ
+life.sweets_snacks,pancake,ਪੂੜਾ
+life.sweets_snacks,snack,ਹਲਕਾ ਖਾਣਾ
+life.sweets_snacks,sugar,ਖੰਡ
+life.sweets_snacks,sweetness,ਮਿਠਾਸ
+life.sweets_snacks,dessert,ਮਿੱਠਾ ਪਕਵਾਨ
+life.cooking_methods,boil,ਉਬਾਲਣਾ
+life.cooking_methods,fry,ਤਲਣਾ
+life.cooking_methods,bake,ਸੇਕਣਾ
+life.cooking_methods,grill,ਭੁੰਨਣਾ
+life.cooking_methods,steam,ਭਾਫ਼ ਵਿੱਚ ਪਕਾਉਣਾ
+life.cooking_methods,roast,ਤੜਕਾ ਲਾਉਣਾ
+life.cooking_methods,stir,ਹਿਲਾਉਣਾ
+life.cooking_methods,chop,ਕੱਟਣਾ
+life.cooking_methods,slice,ਫਾੜੀਆਂ ਕਰਨਾ
+life.cooking_methods,peel,ਛਿੱਲਣਾ
+life.cooking_methods,mix,ਮਿਲਾਉਣਾ
+life.cooking_methods,knead,ਗੁੰਨ੍ਹਣਾ
+life.cooking_methods,pour,ਪਾਉਣਾ
+life.cooking_methods,season,ਮਸਾਲਾ ਪਾਉਣਾ
+life.cooking_methods,wash vegetables,ਸਬਜ਼ੀਆਂ ਧੋਣਾ
+life.cooking_methods,cook,ਪਕਾਉਣਾ
+life.cooking_methods,heat,ਗਰਮ ਕਰਨਾ
+life.cooking_methods,cool down,ਠੰਢਾ ਹੋਣਾ
+life.cooking_methods,taste,ਸੁਆਦ ਚੱਖਣਾ
+life.cooking_methods,serve,ਪਰੋਸਣਾ
+life.cooking_methods,stew,ਧੀਮੀ ਆਂਚ ਤੇ ਪਕਾਉਣਾ
+life.cooking_methods,sprinkle,ਛਿੜਕਣਾ
+life.cooking_methods,cut into cubes,ਚੌਰਸ ਟੁਕੜੇ ਕਰਨਾ
+life.cooking_methods,cooked,ਪਕਾਇਆ ਹੋਇਆ
+life.restaurant,restaurant,ਰੈਸਟੋਰੈਂਟ
+life.restaurant,menu,ਮੀਨੂ
+life.restaurant,waiter,ਵੇਟਰ
+life.restaurant,bill,ਬਿੱਲ
+life.restaurant,table for two,ਦੋ ਜਣਿਆਂ ਦਾ ਮੇਜ਼
+life.restaurant,order,ਆਰਡਰ
+life.restaurant,breakfast,ਨਾਸ਼ਤਾ
+life.restaurant,lunch,ਦੁਪਹਿਰ ਦਾ ਖਾਣਾ
+life.restaurant,dinner,ਰਾਤ ਦਾ ਖਾਣਾ
+life.restaurant,starter,ਸ਼ੁਰੂਆਤੀ ਪਕਵਾਨ
+life.restaurant,main course,ਮੁੱਖ ਪਕਵਾਨ
+life.restaurant,tip,ਇਨਾਮ ਰਕਮ
+life.restaurant,napkin,ਰੁਮਾਲ
+life.restaurant,plate,ਥਾਲੀ
+life.restaurant,fork,ਕਾਂਟਾ
+life.restaurant,spoon,ਚਮਚਾ
+life.restaurant,knife,ਚਾਕੂ
+life.restaurant,cup,ਕੱਪ
+life.restaurant,bowl,ਕੌਲੀ
+life.restaurant,reservation,ਰਿਜ਼ਰਵੇਸ਼ਨ
+life.restaurant,delicious,ਸੁਆਦਲਾ
+life.restaurant,hungry,ਭੁੱਖਾ
+life.restaurant,full,ਰੱਜਿਆ ਹੋਇਆ
+life.restaurant,takeaway,ਬੰਨ੍ਹਵਾ ਕੇ ਲੈ ਜਾਣ ਵਾਲਾ ਖਾਣਾ
+life.restaurant,chef,ਰਸੋਈਆ
+life.personal_care,soap,ਸਾਬਣ
+life.personal_care,shampoo,ਸ਼ੈਂਪੂ
+life.personal_care,toothbrush,ਦੰਦਾਂ ਦਾ ਬੁਰਸ਼
+life.personal_care,toothpaste,ਟੁੱਥਪੇਸਟ
+life.personal_care,towel,ਤੌਲੀਆ
+life.personal_care,comb,ਕੰਘੀ
+life.personal_care,razor,ਉਸਤਰਾ
+life.personal_care,perfume,ਅਤਰ
+life.personal_care,lotion,ਲੋਸ਼ਨ
+life.personal_care,sunscreen,ਸਨਸਕ੍ਰੀਨ
+life.personal_care,nail clipper,ਨੌਹ ਕੱਟਣ ਵਾਲਾ
+life.personal_care,tissue,ਟਿਸ਼ੂ
+life.personal_care,deodorant,ਡੀਓਡਰੈਂਟ
+life.personal_care,hair oil,ਵਾਲਾਂ ਦਾ ਤੇਲ
+life.personal_care,cotton,ਰੂੰ
+life.personal_care,mouthwash,ਕੁੱਲੀ ਦਾ ਤਰਲ
+life.personal_care,miswak,ਮਿਸਵਾਕ
+life.personal_care,face wash,ਚਿਹਰਾ ਧੋਣ ਵਾਲਾ ਤਰਲ
+life.personal_care,hand wash,ਹੱਥ ਧੋਣ ਦਾ ਸਾਬਣ
+life.personal_care,bath,ਇਸ਼ਨਾਨ
+life.personal_care,haircut,ਵਾਲ ਕਟਵਾਉਣਾ
+life.personal_care,beard,ਦਾੜ੍ਹੀ
+life.personal_care,clean hands,ਸਾਫ਼ ਹੱਥ
+life.personal_care,hygiene,ਸਫ਼ਾਈ
+life.personal_care,mirror,ਗ਼ੁਸਲਖ਼ਾਨੇ ਦਾ ਸ਼ੀਸ਼ਾ
+life.medical,medicine,ਦਵਾਈ
+life.medical,tablet,ਗੋਲੀ
+life.medical,syrup,ਸ਼ਰਬਤ ਦਵਾਈ
+life.medical,injection,ਟੀਕਾ
+life.medical,bandage,ਪੱਟੀ
+life.medical,thermometer,ਥਰਮਾਮੀਟਰ
+life.medical,fever,ਬੁਖ਼ਾਰ
+life.medical,cough,ਖੰਘ
+life.medical,cold,ਜ਼ੁਕਾਮ
+life.medical,headache,ਸਿਰ ਦਰਦ
+life.medical,stomachache,ਪੇਟ ਦਰਦ
+life.medical,toothache,ਦੰਦ ਦਰਦ
+life.medical,pain,ਦਰਦ
+life.medical,wound,ਜ਼ਖ਼ਮ
+life.medical,first aid,ਮੁੱਢਲੀ ਸਹਾਇਤਾ
+life.medical,ambulance,ਐਂਬੂਲੈਂਸ
+life.medical,pharmacy,ਦਵਾਈਆਂ ਦੀ ਦੁਕਾਨ
+life.medical,nurse,ਨਰਸ
+life.medical,dentist,ਦੰਦਾਂ ਦਾ ਡਾਕਟਰ
+life.medical,patient,ਮਰੀਜ਼
+life.medical,prescription,ਦਵਾਈ ਦੀ ਪਰਚੀ
+life.medical,surgery,ਅਪਰੇਸ਼ਨ
+life.medical,recovery,ਠੀਕ ਹੋਣਾ
+life.medical,healthy,ਤੰਦਰੁਸਤ
+life.personality,kind,ਦਿਆਲੂ
+life.personality,honest,ਇਮਾਨਦਾਰ
+life.personality,brave,ਬਹਾਦਰ
+life.personality,patient,ਸਬਰ ਵਾਲਾ
+life.personality,polite,ਨਿਮਰ
+life.personality,generous,ਦਾਨੀ
+life.personality,funny,ਹਸਾਉਣ ਵਾਲਾ
+life.personality,smart,ਸਿਆਣਾ
+life.personality,shy,ਸ਼ਰਮੀਲਾ
+life.personality,lazy,ਆਲਸੀ
+life.personality,hardworking,ਮਿਹਨਤੀ
+life.personality,calm,ਸ਼ਾਂਤ
+life.personality,curious,ਜਗਿਆਸੂ
+life.personality,careful,ਸਾਵਧਾਨ
+life.personality,creative,ਰਚਨਾਤਮਕ
+life.personality,modest,ਨਿਮਾਣਾ
+life.personality,trustworthy,ਭਰੋਸੇਮੰਦ
+life.personality,friendly,ਮਿਲਣਸਾਰ
+life.personality,determined,ਪੱਕੇ ਇਰਾਦੇ ਵਾਲਾ
+life.personality,grateful,ਸ਼ੁਕਰਗੁਜ਼ਾਰ
+life.personality,stubborn,ਜ਼ਿੱਦੀ
+life.personality,responsible,ਜ਼ਿੰਮੇਵਾਰ
+life.personality,selfish,ਸੁਆਰਥੀ
+life.personality,cheerful,ਖ਼ੁਸ਼ਦਿਲ
+life.relationships,friend,ਦੋਸਤ
+life.relationships,neighbor,ਗੁਆਂਢੀ
+life.relationships,colleague,ਸਹਿਕਰਮੀ
+life.relationships,classmate,ਜਮਾਤੀ
+life.relationships,teacher,ਅਧਿਆਪਕ
+life.relationships,guest,ਪ੍ਰਾਹੁਣਾ
+life.relationships,host,ਮੇਜ਼ਬਾਨ
+life.relationships,relative,ਰਿਸ਼ਤੇਦਾਰ
+life.relationships,cousin,ਚਚੇਰਾ ਭਰਾ
+life.relationships,uncle,ਚਾਚਾ
+life.relationships,aunt,ਮਾਸੀ
+life.relationships,grandfather,ਦਾਦਾ
+life.relationships,grandmother,ਦਾਦੀ
+life.relationships,nephew,ਭਤੀਜਾ
+life.relationships,niece,ਭਤੀਜੀ
+life.relationships,twin,ਜੁੜਵਾਂ
+life.relationships,husband,ਪਤੀ
+life.relationships,wife,ਪਤਨੀ
+life.relationships,in-laws,ਸਹੁਰਾ ਪਰਿਵਾਰ
+life.relationships,stranger,ਅਜਨਬੀ
+life.relationships,community,ਭਾਈਚਾਰਾ
+life.relationships,trust,ਭਰੋਸਾ
+life.relationships,help,ਮਦਦ
+life.relationships,visit,ਮੁਲਾਕਾਤ
+life.relationships,promise,ਵਾਅਦਾ
+life.shopping,shop,ਦੁਕਾਨ
+life.shopping,market,ਬਾਜ਼ਾਰ
+life.shopping,supermarket,ਸੁਪਰਮਾਰਕੀਟ
+life.shopping,price,ਕੀਮਤ
+life.shopping,discount,ਛੋਟ
+life.shopping,cash,ਨਕਦ
+life.shopping,credit card,ਕ੍ਰੈਡਿਟ ਕਾਰਡ
+life.shopping,receipt,ਰਸੀਦ
+life.shopping,basket,ਟੋਕਰੀ
+life.shopping,shopping cart,ਖ਼ਰੀਦਦਾਰੀ ਦੀ ਗੱਡੀ
+life.shopping,cashier,ਕੈਸ਼ੀਅਰ
+life.shopping,customer,ਗਾਹਕ
+life.shopping,seller,ਵੇਚਣ ਵਾਲਾ
+life.shopping,buy,ਖ਼ਰੀਦਣਾ
+life.shopping,sell,ਵੇਚਣਾ
+life.shopping,pay,ਭੁਗਤਾਨ ਕਰਨਾ
+life.shopping,change,ਬਾਕੀ ਪੈਸੇ
+life.shopping,expensive,ਮਹਿੰਗਾ
+life.shopping,cheap,ਸਸਤਾ
+life.shopping,size,ਨਾਪ
+life.shopping,fit,ਮੇਲ ਖਾਣਾ
+life.shopping,bag,ਥੈਲਾ
+life.shopping,shopping list,ਖ਼ਰੀਦਦਾਰੀ ਦੀ ਸੂਚੀ
+life.shopping,open,ਖੁੱਲ੍ਹਾ
+life.shopping,closed,ਬੰਦ
+life.hobbies,reading,ਪੜ੍ਹਨਾ ਸ਼ੌਕ
+life.hobbies,drawing,ਰੇਖਾ-ਚਿੱਤਰ
+life.hobbies,painting,ਚਿੱਤਰਕਾਰੀ
+life.hobbies,photography,ਫ਼ੋਟੋਗ੍ਰਾਫ਼ੀ
+life.hobbies,gardening,ਬਾਗ਼ਬਾਨੀ
+life.hobbies,cooking,ਰਸੋਈ ਦਾ ਸ਼ੌਕ
+life.hobbies,fishing,ਮੱਛੀਆਂ ਫੜਨਾ
+life.hobbies,hiking,ਪੈਦਲ ਯਾਤਰਾ
+life.hobbies,cycling,ਸਾਈਕਲ ਚਲਾਉਣਾ
+life.hobbies,swimming,ਤੈਰਾਕੀ
+life.hobbies,chess,ਸ਼ਤਰੰਜ
+life.hobbies,puzzle,ਬੁਝਾਰਤ
+life.hobbies,collecting,ਇਕੱਠਾ ਕਰਨਾ
+life.hobbies,knitting,ਬੁਣਾਈ
+life.hobbies,sewing,ਸਿਲਾਈ
+life.hobbies,writing,ਲਿਖਣਾ
+life.hobbies,calligraphy,ਖ਼ੁਸ਼ਖ਼ਤੀ
+life.hobbies,travel,ਸਫ਼ਰ
+life.hobbies,camping,ਤੰਬੂ ਲਾ ਕੇ ਰਹਿਣਾ
+life.hobbies,football,ਫੁੱਟਬਾਲ
+life.hobbies,cricket,ਕ੍ਰਿਕਟ
+life.hobbies,badminton,ਬੈਡਮਿੰਟਨ
+life.hobbies,volunteering,ਸੇਵਾ
+life.hobbies,learning,ਸਿੱਖਣਾ
+life.kids_play,toy,ਖਿਡੌਣਾ
+life.kids_play,ball,ਗੇਂਦ
+life.kids_play,doll,ਗੁੱਡੀ
+life.kids_play,puzzle piece,ਬੁਝਾਰਤ ਦਾ ਟੁਕੜਾ
+life.kids_play,building blocks,ਜੋੜਨ ਵਾਲੇ ਬਲਾਕ
+life.kids_play,slide,ਤਿਲਕਣੀ
+life.kids_play,swing,ਝੂਲਾ
+life.kids_play,playground,ਖੇਡ ਦਾ ਮੈਦਾਨ
+life.kids_play,kite,ਪਤੰਗ
+life.kids_play,balloon,ਗੁਬਾਰਾ
+life.kids_play,crayon,ਰੰਗੀਨ ਮੋਮ
+life.kids_play,coloring book,ਰੰਗ ਭਰਨ ਵਾਲੀ ਕਿਤਾਬ
+life.kids_play,story,ਕਹਾਣੀ
+life.kids_play,hide and seek,ਲੁਕਣਮੀਟੀ
+life.kids_play,jump rope,ਰੱਸੀ ਟੱਪਣਾ
+life.kids_play,marbles,ਕੰਚੇ
+life.kids_play,toy car,ਖਿਡੌਣਾ ਗੱਡੀ
+life.kids_play,sandbox,ਰੇਤ ਦਾ ਡੱਬਾ
+life.kids_play,bicycle,ਸਾਈਕਲ
+life.kids_play,play,ਖੇਡਣਾ
+life.kids_play,laugh,ਹੱਸਣਾ
+life.kids_play,race,ਦੌੜ ਮੁਕਾਬਲਾ
+life.kids_play,game,ਖੇਡ
+life.kids_play,team,ਟੀਮ
+life.appearance,tall,ਲੰਮਾ
+life.appearance,short,ਛੋਟਾ ਕੱਦ
+life.appearance,thin,ਪਤਲਾ
+life.appearance,strong,ਤਾਕਤਵਰ
+life.appearance,young,ਜਵਾਨ
+life.appearance,old,ਬਜ਼ੁਰਗ
+life.appearance,beautiful,ਸੋਹਣਾ
+life.appearance,handsome,ਸੁੰਦਰ ਮਰਦ
+life.appearance,neat,ਸਲੀਕੇ ਵਾਲਾ
+life.appearance,black hair,ਕਾਲੇ ਵਾਲ
+life.appearance,long hair,ਲੰਮੇ ਵਾਲ
+life.appearance,curly hair,ਘੁੰਗਰਾਲੇ ਵਾਲ
+life.appearance,brown eyes,ਭੂਰੀਆਂ ਅੱਖਾਂ
+life.appearance,smile,ਮੁਸਕਰਾਹਟ
+life.appearance,glasses,ਐਨਕ
+life.appearance,hat,ਟੋਪੀ
+life.appearance,scarf,ਮਫ਼ਲਰ
+life.appearance,clean clothes,ਸਾਫ਼ ਕੱਪੜੇ
+life.appearance,pale,ਪੀਲਾ ਚਿਹਰਾ
+life.appearance,tanned,ਧੁੱਪ ਨਾਲ ਸਾਂਵਲਾ
+life.appearance,wrinkle,ਝੁਰੜੀ
+life.appearance,face,ਚਿਹਰਾ
+life.appearance,height,ਕੱਦ
+life.appearance,weight,ਭਾਰ
+life.senses,sight,ਨਜ਼ਰ
+life.senses,hearing,ਸੁਣਨ ਸ਼ਕਤੀ
+life.senses,smell,ਸੁੰਘਣ ਸ਼ਕਤੀ
+life.senses,taste,ਸੁਆਦ ਦੀ ਪਛਾਣ
+life.senses,touch,ਛੋਹ
+life.senses,see,ਵੇਖਣਾ
+life.senses,hear,ਸੁਣਨਾ
+life.senses,feel,ਮਹਿਸੂਸ ਕਰਨਾ
+life.senses,loud noise,ਉੱਚਾ ਸ਼ੋਰ
+life.senses,silence,ਚੁੱਪ
+life.senses,sweet taste,ਮਿੱਠਾ ਸੁਆਦ
+life.senses,bitter,ਕੌੜਾ
+life.senses,salty,ਨਮਕੀਨ
+life.senses,sour taste,ਖੱਟਾ ਸੁਆਦ
+life.senses,soft,ਨਰਮ
+life.senses,rough,ਖੁਰਦਰਾ
+life.senses,smooth,ਮੁਲਾਇਮ
+life.senses,hot,ਗਰਮ
+life.senses,cold,ਠੰਢਾ
+life.senses,fragrant,ਖ਼ੁਸ਼ਬੂਦਾਰ
+life.senses,bright light,ਤੇਜ਼ ਰੌਸ਼ਨੀ
+life.senses,sound,ਆਵਾਜ਼
+life.senses,color,ਰੰਗ
+life.senses,blurry,ਧੁੰਦਲਾ
+study.subjects,mathematics,ਹਿਸਾਬ
+study.subjects,science,ਵਿਗਿਆਨ
+study.subjects,physics,ਭੌਤਿਕ ਵਿਗਿਆਨ
+study.subjects,chemistry,ਰਸਾਇਣ ਵਿਗਿਆਨ
+study.subjects,biology,ਜੀਵ ਵਿਗਿਆਨ
+study.subjects,history,ਇਤਿਹਾਸ
+study.subjects,geography,ਭੂਗੋਲ
+study.subjects,language,ਭਾਸ਼ਾ
+study.subjects,literature,ਸਾਹਿਤ
+study.subjects,grammar,ਵਿਆਕਰਣ
+study.subjects,art,ਕਲਾ
+study.subjects,physical education,ਸਰੀਰਕ ਸਿੱਖਿਆ
+study.subjects,computer science,ਕੰਪਿਊਟਰ ਵਿਗਿਆਨ
+study.subjects,economics,ਅਰਥ ਸ਼ਾਸਤਰ
+study.subjects,philosophy,ਫ਼ਲਸਫ਼ਾ
+study.subjects,psychology,ਮਨੋਵਿਗਿਆਨ
+study.subjects,medicine,ਡਾਕਟਰੀ ਵਿਗਿਆਨ
+study.subjects,engineering,ਇੰਜੀਨੀਅਰਿੰਗ
+study.subjects,law,ਕਾਨੂੰਨ
+study.subjects,astronomy,ਖਗੋਲ ਵਿਗਿਆਨ
+study.subjects,handwriting,ਲਿਖਾਈ
+study.subjects,reading,ਪੜ੍ਹਨ ਦੀ ਜਮਾਤ
+study.subjects,spelling,ਸ਼ੁੱਧ ਲਿਖਾਈ
+study.subjects,subject,ਵਿਸ਼ਾ
+study.math,number,ਅੰਕ
+study.math,addition,ਜੋੜ
+study.math,subtraction,ਘਟਾਓ
+study.math,multiplication,ਗੁਣਾ
+study.math,division,ਭਾਗ
+study.math,fraction,ਭਿੰਨ
+study.math,decimal,ਦਸ਼ਮਲਵ
+study.math,percentage,ਪ੍ਰਤੀਸ਼ਤ
+study.math,equation,ਸਮੀਕਰਨ
+study.math,angle,ਕੋਣ
+study.math,triangle,ਤਿਕੋਣ
+study.math,square,ਵਰਗ
+study.math,circle,ਚੱਕਰ
+study.math,rectangle,ਆਇਤ
+study.math,line,ਰੇਖਾ
+study.math,area,ਖੇਤਰਫਲ
+study.math,perimeter,ਘੇਰਾ
+study.math,volume,ਆਇਤਨ
+study.math,average,ਔਸਤ
+study.math,zero,ਸਿਫ਼ਰ
+study.math,even number,ਜਿਸਤ ਸੰਖਿਆ
+study.math,odd number,ਟਾਂਕ ਸੰਖਿਆ
+study.math,total,ਜੋੜਫਲ
+study.math,calculate,ਗਿਣਤੀ ਕਰਨਾ
+study.science_lab,experiment,ਪ੍ਰਯੋਗ
+study.science_lab,microscope,ਸੂਖਮਦਰਸ਼ੀ
+study.science_lab,test tube,ਪਰਖ ਨਲੀ
+study.science_lab,beaker,ਬੀਕਰ
+study.science_lab,magnet,ਚੁੰਬਕ
+study.science_lab,atom,ਪਰਮਾਣੂ
+study.science_lab,molecule,ਅਣੂ
+study.science_lab,energy,ਊਰਜਾ
+study.science_lab,force,ਬਲ
+study.science_lab,gravity,ਗੁਰੂਤਾ ਖਿੱਚ
+study.science_lab,electricity,ਬਿਜਲੀ
+study.science_lab,circuit,ਬਿਜਲਈ ਸਰਕਟ
+study.science_lab,temperature,ਤਾਪਮਾਨ
+study.science_lab,measurement,ਮਾਪ
+study.science_lab,scale,ਤੱਕੜੀ
+study.science_lab,result,ਨਤੀਜਾ
+study.science_lab,hypothesis,ਕਲਪਨਾ ਪਰਿਕਲਪਨਾ
+study.science_lab,observation,ਨਿਰੀਖਣ
+study.science_lab,liquid,ਤਰਲ
+study.science_lab,solid,ਠੋਸ
+study.science_lab,gas,ਗੈਸ
+study.science_lab,oxygen,ਆਕਸੀਜਨ
+study.science_lab,cell,ਸੈੱਲ
+study.science_lab,laboratory,ਪ੍ਰਯੋਗਸ਼ਾਲਾ
+study.computing,program,ਪ੍ਰੋਗਰਾਮ
+study.computing,software,ਸਾਫ਼ਟਵੇਅਰ
+study.computing,hardware,ਹਾਰਡਵੇਅਰ
+study.computing,file,ਫ਼ਾਈਲ
+study.computing,folder,ਫ਼ੋਲਡਰ
+study.computing,password,ਪਾਸਵਰਡ
+study.computing,internet,ਇੰਟਰਨੈੱਟ
+study.computing,website,ਵੈੱਬਸਾਈਟ
+study.computing,email,ਈਮੇਲ
+study.computing,download,ਡਾਊਨਲੋਡ
+study.computing,upload,ਅੱਪਲੋਡ
+study.computing,search,ਖੋਜ
+study.computing,click,ਕਲਿੱਕ
+study.computing,data,ਅੰਕੜੇ
+study.computing,code,ਕੋਡ
+study.computing,application,ਐਪ
+study.computing,network,ਨੈੱਟਵਰਕ
+study.computing,virus,ਵਾਇਰਸ
+study.computing,backup,ਬੈਕਅੱਪ
+study.computing,update,ਅੱਪਡੇਟ
+study.computing,account,ਖਾਤਾ
+study.computing,link,ਲਿੰਕ
+study.computing,save,ਸੰਭਾਲਣਾ
+study.computing,delete,ਮਿਟਾਉਣਾ
+study.phone_comm,phone call,ਫ਼ੋਨ ਕਾਲ
+study.phone_comm,message,ਸੁਨੇਹਾ
+study.phone_comm,text message,ਲਿਖਤੀ ਸੁਨੇਹਾ
+study.phone_comm,contact,ਸੰਪਰਕ
+study.phone_comm,phone number,ਫ਼ੋਨ ਨੰਬਰ
+study.phone_comm,signal,ਸਿਗਨਲ
+study.phone_comm,voicemail,ਵੌਇਸ ਮੇਲ
+study.phone_comm,video call,ਵੀਡੀਓ ਕਾਲ
+study.phone_comm,ring,ਘੰਟੀ ਵੱਜਣਾ
+study.phone_comm,answer the phone,ਫ਼ੋਨ ਚੁੱਕਣਾ
+study.phone_comm,hang up,ਫ਼ੋਨ ਕੱਟਣਾ
+study.phone_comm,busy line,ਰੁੱਝੀ ਲਾਈਨ
+study.phone_comm,wrong number,ਗ਼ਲਤ ਨੰਬਰ
+study.phone_comm,speak slowly,ਹੌਲੀ ਬੋਲੋ
+study.phone_comm,repeat please,ਕਿਰਪਾ ਕਰਕੇ ਦੁਹਰਾਓ
+study.phone_comm,call back,ਮੁੜ ਫ਼ੋਨ ਕਰਨਾ
+study.phone_comm,leave a message,ਸੁਨੇਹਾ ਛੱਡਣਾ
+study.phone_comm,send,ਭੇਜਣਾ
+study.phone_comm,receive,ਪ੍ਰਾਪਤ ਕਰਨਾ
+study.phone_comm,attachment,ਨੱਥੀ ਫ਼ਾਈਲ
+study.phone_comm,reply,ਜਵਾਬ ਦੇਣਾ
+study.phone_comm,forward,ਅੱਗੇ ਭੇਜਣਾ
+study.phone_comm,notification,ਸੂਚਨਾ
+study.phone_comm,online,ਆਨਲਾਈਨ
+study.adverbs,always,ਹਮੇਸ਼ਾ
+study.adverbs,never,ਕਦੇ ਨਹੀਂ
+study.adverbs,sometimes,ਕਦੇ-ਕਦੇ
+study.adverbs,often,ਅਕਸਰ
+study.adverbs,usually,ਆਮ ਤੌਰ ਤੇ
+study.adverbs,rarely,ਬਹੁਤ ਘੱਟ
+study.adverbs,now,ਹੁਣ
+study.adverbs,soon,ਛੇਤੀ ਹੀ
+study.adverbs,already,ਪਹਿਲਾਂ ਹੀ
+study.adverbs,yet,ਹਾਲੇ
+study.adverbs,again,ਫਿਰ ਤੋਂ
+study.adverbs,together,ਇਕੱਠੇ
+study.adverbs,quickly,ਤੇਜ਼ੀ ਨਾਲ
+study.adverbs,slowly,ਹੌਲੀ-ਹੌਲੀ
+study.adverbs,carefully,ਧਿਆਨ ਨਾਲ
+study.adverbs,well,ਚੰਗੀ ਤਰ੍ਹਾਂ
+study.adverbs,very,ਬਹੁਤ
+study.adverbs,too,ਲੋੜ ਤੋਂ ਵੱਧ
+study.adverbs,almost,ਲਗਭਗ
+study.adverbs,only,ਸਿਰਫ਼
+study.adverbs,here,ਇੱਥੇ
+study.adverbs,there,ਉੱਥੇ
+study.adverbs,everywhere,ਹਰ ਥਾਂ
+study.adverbs,today,ਅੱਜ
+study.adverbs,tomorrow,ਭਲਕੇ
+study.adverbs,yesterday,ਕੱਲ੍ਹ
+study.prepositions,in,ਵਿੱਚ
+study.prepositions,on,ਉੱਤੇ
+study.prepositions,under,ਹੇਠਾਂ
+study.prepositions,above,ਉੱਪਰ
+study.prepositions,between,ਵਿਚਕਾਰ
+study.prepositions,behind,ਪਿੱਛੇ
+study.prepositions,in front of,ਸਾਹਮਣੇ
+study.prepositions,next to,ਨਾਲ ਲੱਗਦਾ
+study.prepositions,near,ਨੇੜੇ
+study.prepositions,inside,ਅੰਦਰ
+study.prepositions,outside,ਬਾਹਰ
+study.prepositions,with,ਨਾਲ
+study.prepositions,without,ਬਿਨਾਂ
+study.prepositions,from,ਤੋਂ
+study.prepositions,to,ਤੱਕ
+study.prepositions,for,ਵਾਸਤੇ
+study.prepositions,about,ਬਾਰੇ
+study.prepositions,before,ਪਹਿਲਾਂ
+study.prepositions,after,ਬਾਅਦ
+study.prepositions,during,ਦੌਰਾਨ
+study.prepositions,until,ਜਦੋਂ ਤੱਕ
+study.prepositions,across,ਪਾਰ
+study.prepositions,through,ਵਿੱਚੋਂ ਦੀ
+study.prepositions,towards,ਵੱਲ
+study.prepositions,around,ਆਲੇ-ਦੁਆਲੇ
+study.verbs_motion,go,ਜਾਣਾ
+study.verbs_motion,come,ਆਉਣਾ
+study.verbs_motion,walk,ਤੁਰਨਾ
+study.verbs_motion,run,ਦੌੜਨਾ
+study.verbs_motion,jump,ਛਾਲ ਮਾਰਨਾ
+study.verbs_motion,climb,ਚੜ੍ਹਨਾ
+study.verbs_motion,enter,ਅੰਦਰ ਆਉਣਾ
+study.verbs_motion,leave,ਛੱਡ ਕੇ ਜਾਣਾ
+study.verbs_motion,arrive,ਪਹੁੰਚਣਾ
+study.verbs_motion,return,ਮੁੜਨਾ
+study.verbs_motion,turn,ਮੋੜ ਕੱਟਣਾ
+study.verbs_motion,stop,ਰੁਕਣਾ
+study.verbs_motion,follow,ਪਿੱਛੇ ਚੱਲਣਾ
+study.verbs_motion,go across,ਪਾਰ ਲੰਘਣਾ
+study.verbs_motion,fall,ਡਿੱਗਣਾ
+study.verbs_motion,rise,ਉੱਠਣਾ
+study.verbs_motion,move,ਹਿੱਲਣਾ
+study.verbs_motion,travel,ਸਫ਼ਰ ਕਰਨਾ
+study.verbs_motion,fly,ਉੱਡਣਾ
+study.verbs_motion,swim,ਤੈਰਨਾ
+study.verbs_motion,ride,ਸਵਾਰੀ ਕਰਨਾ
+study.verbs_motion,drive,ਗੱਡੀ ਚਲਾਉਣਾ
+study.verbs_motion,carry,ਚੁੱਕਣਾ
+study.verbs_motion,push,ਧੱਕਣਾ
+study.verbs_motion,pull,ਖਿੱਚਣਾ
+study.verbs_mind,think,ਸੋਚਣਾ
+study.verbs_mind,know,ਜਾਣਨਾ
+study.verbs_mind,understand,ਸਮਝਣਾ
+study.verbs_mind,remember,ਯਾਦ ਰੱਖਣਾ
+study.verbs_mind,forget,ਭੁੱਲਣਾ
+study.verbs_mind,believe,ਯਕੀਨ ਕਰਨਾ
+study.verbs_mind,decide,ਫ਼ੈਸਲਾ ਕਰਨਾ
+study.verbs_mind,imagine,ਕਲਪਨਾ ਕਰਨਾ
+study.verbs_mind,learn,ਸਿੱਖਣਾ
+study.verbs_mind,wonder,ਹੈਰਾਨ ਹੋਣਾ
+study.verbs_mind,guess,ਅੰਦਾਜ਼ਾ ਲਾਉਣਾ
+study.verbs_mind,doubt,ਸ਼ੱਕ ਕਰਨਾ
+study.verbs_mind,hope,ਉਮੀਦ ਕਰਨਾ
+study.verbs_mind,want,ਚਾਹੁਣਾ
+study.verbs_mind,need,ਲੋੜ ਹੋਣਾ
+study.verbs_mind,like,ਪਸੰਦ ਕਰਨਾ
+study.verbs_mind,prefer,ਤਰਜੀਹ ਦੇਣਾ
+study.verbs_mind,choose,ਚੁਣਨਾ
+study.verbs_mind,agree,ਸਹਿਮਤ ਹੋਣਾ
+study.verbs_mind,disagree,ਅਸਹਿਮਤ ਹੋਣਾ
+study.verbs_mind,focus,ਧਿਆਨ ਕੇਂਦਰਿਤ ਕਰਨਾ
+study.verbs_mind,notice,ਧਿਆਨ ਦੇਣਾ
+study.verbs_mind,realize,ਅਹਿਸਾਸ ਹੋਣਾ
+study.verbs_mind,consider,ਵਿਚਾਰਨਾ
+study.business,company,ਕੰਪਨੀ
+study.business,manager,ਮੈਨੇਜਰ
+study.business,employee,ਮੁਲਾਜ਼ਮ
+study.business,salary,ਤਨਖ਼ਾਹ
+study.business,contract,ਇਕਰਾਰਨਾਮਾ
+study.business,customer service,ਗਾਹਕ ਸੇਵਾ
+study.business,profit,ਮੁਨਾਫ਼ਾ
+study.business,price list,ਕੀਮਤ ਸੂਚੀ
+study.business,invoice,ਬਿੱਲ ਪਰਚੀ
+study.business,meeting room,ਮੀਟਿੰਗ ਕਮਰਾ
+study.business,project,ਪ੍ਰੋਜੈਕਟ
+study.business,deadline,ਆਖ਼ਰੀ ਤਾਰੀਖ਼
+study.business,budget,ਬਜਟ
+study.business,client,ਮੁਵੱਕਲ
+study.business,partner,ਭਾਈਵਾਲ
+study.business,market,ਮੰਡੀ
+study.business,product,ਉਤਪਾਦ
+study.business,service,ਸੇਵਾਵਾਂ
+study.business,report,ਰਿਪੋਰਟ
+study.business,goal,ਟੀਚਾ
+study.business,team leader,ਟੀਮ ਆਗੂ
+study.business,interview,ਇੰਟਰਵਿਊ
+study.business,resume,ਬਾਇਓਡਾਟਾ
+study.business,trade,ਵਪਾਰ
+study.documents,document,ਦਸਤਾਵੇਜ਼
+study.documents,form,ਫਾਰਮ
+study.documents,signature,ਦਸਤਖ਼ਤ
+study.documents,passport,ਪਾਸਪੋਰਟ
+study.documents,identity card,ਪਛਾਣ ਪੱਤਰ
+study.documents,certificate,ਸਰਟੀਫ਼ਿਕੇਟ
+study.documents,letter,ਚਿੱਠੀ
+study.documents,envelope,ਲਿਫ਼ਾਫ਼ਾ
+study.documents,stamp,ਡਾਕ ਟਿਕਟ
+study.documents,copy,ਨਕਲ
+study.documents,original,ਅਸਲ ਕਾਪੀ
+study.documents,application form,ਅਰਜ਼ੀ ਫਾਰਮ
+study.documents,address,ਪਤਾ
+study.documents,year of birth,ਜਨਮ ਸਾਲ
+study.documents,name,ਨਾਂ
+study.documents,page,ਸਫ਼ਾ
+study.documents,folder,ਫ਼ੋਲਡਰ
+study.documents,paper,ਕਾਗ਼ਜ਼
+study.documents,pen,ਕਲਮ
+study.documents,print,ਛਾਪਣਾ
+study.documents,scan,ਸਕੈਨ ਕਰਨਾ
+study.documents,fill in,ਭਰਨਾ
+study.documents,sign,ਦਸਤਖ਼ਤ ਕਰਨਾ
+study.documents,file,ਫ਼ਾਈਲ
+study.media_news,news,ਖ਼ਬਰਾਂ
+study.media_news,newspaper,ਅਖ਼ਬਾਰ
+study.media_news,magazine,ਰਸਾਲਾ
+study.media_news,radio,ਰੇਡੀਓ
+study.media_news,television channel,ਟੀਵੀ ਚੈਨਲ
+study.media_news,headline,ਸੁਰਖ਼ੀ
+study.media_news,article,ਲੇਖ
+study.media_news,report,ਖ਼ਬਰ ਰਿਪੋਰਟ
+study.media_news,journalist,ਪੱਤਰਕਾਰ
+study.media_news,interview,ਮੁਲਾਕਾਤੀ ਗੱਲਬਾਤ
+study.media_news,documentary,ਦਸਤਾਵੇਜ਼ੀ ਫ਼ਿਲਮ
+study.media_news,weather forecast,ਮੌਸਮ ਦੀ ਭਵਿੱਖਬਾਣੀ
+study.media_news,advertisement,ਇਸ਼ਤਿਹਾਰ
+study.media_news,source,ਸਰੋਤ
+study.media_news,fact,ਤੱਥ
+study.media_news,opinion,ਰਾਇ
+study.media_news,channel,ਚੈਨਲ
+study.media_news,podcast,ਪੌਡਕਾਸਟ
+study.media_news,video,ਵੀਡੀਓ
+study.media_news,photo,ਫ਼ੋਟੋ
+study.media_news,subscribe,ਗਾਹਕ ਬਣਨਾ
+study.media_news,publish,ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਨਾ
+study.media_news,read the news,ਖ਼ਬਰਾਂ ਪੜ੍ਹਨਾ
+study.media_news,watch,ਵੇਖਣਾ
+study.media_news,broadcast,ਪ੍ਰਸਾਰਣ
+study.language_learning,word,ਸ਼ਬਦ
+study.language_learning,sentence,ਵਾਕ
+study.language_learning,letter,ਅੱਖਰ
+study.language_learning,alphabet,ਵਰਣਮਾਲਾ
+study.language_learning,pronunciation,ਉਚਾਰਨ
+study.language_learning,meaning,ਅਰਥ
+study.language_learning,translation,ਅਨੁਵਾਦ
+study.language_learning,dictionary,ਸ਼ਬਦਕੋਸ਼
+study.language_learning,vocabulary,ਸ਼ਬਦਾਵਲੀ
+study.language_learning,conversation,ਗੱਲਬਾਤ
+study.language_learning,question,ਸਵਾਲ
+study.language_learning,answer,ਜਵਾਬ
+study.language_learning,example,ਮਿਸਾਲ
+study.language_learning,mistake,ਗ਼ਲਤੀ
+study.language_learning,correct,ਸੁਧਾਰਨਾ
+study.language_learning,practice,ਅਭਿਆਸ
+study.language_learning,lesson,ਪਾਠ
+study.language_learning,accent,ਲਹਿਜਾ
+study.language_learning,native speaker,ਮਾਂ-ਬੋਲੀ ਵਾਲਾ
+study.language_learning,fluent,ਰਵਾਂ
+study.language_learning,beginner,ਨਵਾਂ ਸਿਖਿਆਰਥੀ
+study.language_learning,advanced,ਉੱਚ ਪੱਧਰ
+study.language_learning,memorize,ਯਾਦ ਕਰਨਾ
+study.language_learning,review,ਦੁਹਰਾਈ
+study.exams_study,exam,ਇਮਤਿਹਾਨ
+study.exams_study,test,ਪਰਖ
+study.exams_study,grade,ਦਰਜਾ
+study.exams_study,pass,ਪਾਸ ਹੋਣਾ
+study.exams_study,fail,ਫ਼ੇਲ੍ਹ ਹੋਣਾ
+study.exams_study,homework,ਘਰ ਦਾ ਕੰਮ
+study.exams_study,notebook,ਕਾਪੀ
+study.exams_study,textbook,ਪਾਠ ਪੁਸਤਕ
+study.exams_study,timetable,ਸਮਾਂ ਸਾਰਣੀ
+study.exams_study,schedule,ਕਾਰਜਕ੍ਰਮ
+study.exams_study,revision,ਪੁਨਰ ਅਭਿਆਸ
+study.exams_study,score,ਅੰਕ ਗਿਣਤੀ
+study.exams_study,diploma,ਡਿਪਲੋਮਾ
+study.exams_study,degree,ਡਿਗਰੀ
+study.exams_study,scholarship,ਵਜ਼ੀਫ਼ਾ
+study.exams_study,semester,ਸਮੈਸਟਰ
+study.exams_study,lecture,ਭਾਸ਼ਣ
+study.exams_study,library,ਲਾਇਬ੍ਰੇਰੀ
+study.exams_study,student,ਵਿਦਿਆਰਥੀ
+study.exams_study,university,ਯੂਨੀਵਰਸਿਟੀ
+study.exams_study,school,ਸਕੂਲ
+study.exams_study,research,ਖੋਜ ਕਾਰਜ
+study.exams_study,knowledge,ਗਿਆਨ
+study.exams_study,concentrate,ਇਕਾਗਰ ਹੋਣਾ
+study.quantities,a lot,ਬਹੁਤ ਸਾਰਾ
+study.quantities,a little,ਥੋੜ੍ਹਾ
+study.quantities,many,ਕਈ
+study.quantities,few,ਕੁਝ ਕੁ
+study.quantities,some,ਕੁਝ
+study.quantities,all,ਸਾਰੇ
+study.quantities,none,ਕੋਈ ਨਹੀਂ
+study.quantities,half,ਅੱਧਾ
+study.quantities,quarter,ਚੌਥਾਈ
+study.quantities,double,ਦੁੱਗਣਾ
+study.quantities,pair,ਜੋੜਾ
+study.quantities,dozen,ਦਰਜਨ
+study.quantities,hundred,ਸੌ
+study.quantities,thousand,ਹਜ਼ਾਰ
+study.quantities,million,ਦਸ ਲੱਖ
+study.quantities,kilogram,ਕਿਲੋਗ੍ਰਾਮ
+study.quantities,gram,ਗ੍ਰਾਮ
+study.quantities,liter,ਲੀਟਰ
+study.quantities,meter,ਮੀਟਰ
+study.quantities,kilometer,ਕਿਲੋਮੀਟਰ
+study.quantities,centimeter,ਸੈਂਟੀਮੀਟਰ
+study.quantities,piece,ਟੁਕੜਾ
+study.quantities,bunch,ਗੁੱਛਾ
+study.quantities,enough,ਕਾਫ਼ੀ
+study.quantities,more,ਹੋਰ
+study.quantities,less,ਘੱਟ
+study.calendar,day,ਦਿਨ
+study.calendar,week,ਹਫ਼ਤਾ
+study.calendar,month,ਮਹੀਨਾ
+study.calendar,year,ਸਾਲ
+study.calendar,Monday,ਸੋਮਵਾਰ
+study.calendar,Tuesday,ਮੰਗਲਵਾਰ
+study.calendar,Wednesday,ਬੁੱਧਵਾਰ
+study.calendar,Thursday,ਵੀਰਵਾਰ
+study.calendar,Friday,ਸ਼ੁੱਕਰਵਾਰ
+study.calendar,Saturday,ਸ਼ਨਿੱਚਰਵਾਰ
+study.calendar,Sunday,ਐਤਵਾਰ
+study.calendar,weekend,ਹਫ਼ਤੇ ਦੇ ਅੰਤ ਦੀ ਛੁੱਟੀ
+study.calendar,January,ਜਨਵਰੀ
+study.calendar,February,ਫ਼ਰਵਰੀ
+study.calendar,March,ਮਾਰਚ
+study.calendar,April,ਅਪ੍ਰੈਲ
+study.calendar,May,ਮਈ
+study.calendar,June,ਜੂਨ
+study.calendar,July,ਜੁਲਾਈ
+study.calendar,August,ਅਗਸਤ
+study.calendar,September,ਸਤੰਬਰ
+study.calendar,October,ਅਕਤੂਬਰ
+study.calendar,November,ਨਵੰਬਰ
+study.calendar,December,ਦਸੰਬਰ
+study.calendar,season,ਰੁੱਤ
+study.calendar,spring,ਬਸੰਤ
+study.calendar,summer,ਗਰਮੀ ਦੀ ਰੁੱਤ
+study.calendar,autumn,ਪਤਝੜ
+study.calendar,winter,ਸਰਦੀ ਦੀ ਰੁੱਤ
+study.calendar,hour,ਘੰਟਾ
+study.calendar,minute,ਮਿੰਟ
+study.calendar,second,ਸਕਿੰਟ
+study.calendar,noon,ਦੁਪਹਿਰ ਦਾ ਵੇਲਾ
+study.calendar,midnight,ਅੱਧੀ ਰਾਤ
+study.calendar,calendar,ਕੈਲੰਡਰ
+study.calendar,day of the month,ਮਹੀਨੇ ਦੀ ਤਾਰੀਖ਼
+study.calendar,holiday,ਛੁੱਟੀ ਦਾ ਦਿਨ
+study.calendar,Ramadan,ਰਮਜ਼ਾਨ
+study.calendar,Eid,ਈਦ
+world.geography,mountain,ਪਹਾੜ
+world.geography,hill,ਟਿੱਬਾ
+world.geography,valley,ਘਾਟੀ
+world.geography,river,ਦਰਿਆ
+world.geography,lake,ਝੀਲ
+world.geography,sea,ਸਮੁੰਦਰ
+world.geography,ocean,ਮਹਾਂਸਾਗਰ
+world.geography,island,ਟਾਪੂ
+world.geography,desert,ਰੇਗਿਸਤਾਨ
+world.geography,forest,ਜੰਗਲ
+world.geography,plain,ਮੈਦਾਨ
+world.geography,plateau,ਪਠਾਰ
+world.geography,coast,ਤੱਟ
+world.geography,beach,ਸਮੁੰਦਰੀ ਕੰਢਾ
+world.geography,waterfall,ਝਰਨਾ
+world.geography,volcano,ਜਵਾਲਾਮੁਖੀ
+world.geography,cave,ਗੁਫ਼ਾ
+world.geography,map,ਨਕਸ਼ਾ
+world.geography,continent,ਮਹਾਂਦੀਪ
+world.geography,north,ਉੱਤਰ
+world.geography,south,ਦੱਖਣ
+world.geography,east,ਪੂਰਬ
+world.geography,west,ਪੱਛਮ
+world.geography,globe,ਗੋਲਾ
+world.water_sea,wave,ਲਹਿਰ
+world.water_sea,tide,ਜਵਾਰਭਾਟਾ
+world.water_sea,salt water,ਖਾਰਾ ਪਾਣੀ
+world.water_sea,fresh water,ਮਿੱਠਾ ਪਾਣੀ
+world.water_sea,spring,ਚਸ਼ਮਾ
+world.water_sea,well,ਖੂਹ
+world.water_sea,pond,ਛੱਪੜ
+world.water_sea,stream,ਨਾਲਾ
+world.water_sea,rain,ਮੀਂਹ
+world.water_sea,flood,ਹੜ੍ਹ
+world.water_sea,dam,ਬੰਨ੍ਹ
+world.water_sea,bay,ਖਾੜੀ
+world.water_sea,harbor,ਬੰਦਰਗਾਹ
+world.water_sea,boat,ਕਿਸ਼ਤੀ
+world.water_sea,ship,ਜਹਾਜ਼
+world.water_sea,sail,ਬਾਦਬਾਨੀ ਕਰਨਾ
+world.water_sea,anchor,ਲੰਗਰ
+world.water_sea,lighthouse,ਰੌਸ਼ਨੀ ਮੁਨਾਰਾ
+world.water_sea,shell,ਸਿੱਪੀ
+world.water_sea,coral,ਮੂੰਗਾ
+world.water_sea,sand,ਰੇਤ
+world.water_sea,deep,ਡੂੰਘਾ
+world.water_sea,shallow,ਘੱਟ ਡੂੰਘਾ
+world.water_sea,drop,ਬੂੰਦ
+world.countries,country,ਦੇਸ਼
+world.countries,capital,ਰਾਜਧਾਨੀ
+world.countries,flag,ਝੰਡਾ
+world.countries,border,ਸਰਹੱਦ
+world.countries,citizen,ਨਾਗਰਿਕ
+world.countries,nationality,ਕੌਮੀਅਤ
+world.countries,Saudi Arabia,ਸਾਊਦੀ ਅਰਬ
+world.countries,Egypt,ਮਿਸਰ
+world.countries,Jordan,ਜਾਰਡਨ
+world.countries,Syria,ਸੀਰੀਆ
+world.countries,Iraq,ਇਰਾਕ
+world.countries,Turkey,ਤੁਰਕੀ
+world.countries,Iran,ਈਰਾਨ
+world.countries,India,ਭਾਰਤ
+world.countries,Pakistan,ਪਾਕਿਸਤਾਨ
+world.countries,Bangladesh,ਬੰਗਲਾਦੇਸ਼
+world.countries,China,ਚੀਨ
+world.countries,Japan,ਜਪਾਨ
+world.countries,Indonesia,ਇੰਡੋਨੇਸ਼ੀਆ
+world.countries,Malaysia,ਮਲੇਸ਼ੀਆ
+world.countries,Russia,ਰੂਸ
+world.countries,Germany,ਜਰਮਨੀ
+world.countries,France,ਫ਼ਰਾਂਸ
+world.countries,Spain,ਸਪੇਨ
+world.countries,Italy,ਇਟਲੀ
+world.countries,United Kingdom,ਬਰਤਾਨੀਆ
+world.countries,United States,ਅਮਰੀਕਾ
+world.countries,Canada,ਕੈਨੇਡਾ
+world.countries,Brazil,ਬ੍ਰਾਜ਼ੀਲ
+world.countries,Nigeria,ਨਾਈਜੀਰੀਆ
+world.countries,Morocco,ਮੋਰੱਕੋ
+world.countries,Australia,ਆਸਟ੍ਰੇਲੀਆ
+world.plants_trees,tree,ਰੁੱਖ
+world.plants_trees,flower,ਫੁੱਲ
+world.plants_trees,rose,ਗੁਲਾਬ
+world.plants_trees,grass,ਘਾਹ
+world.plants_trees,leaf,ਪੱਤਾ
+world.plants_trees,branch,ਟਹਿਣੀ
+world.plants_trees,root,ਜੜ੍ਹ
+world.plants_trees,seed,ਬੀਜ
+world.plants_trees,trunk,ਤਣਾ
+world.plants_trees,bush,ਝਾੜੀ
+world.plants_trees,palm tree,ਖਜੂਰ ਦਾ ਰੁੱਖ
+world.plants_trees,olive tree,ਜ਼ੈਤੂਨ ਦਾ ਰੁੱਖ
+world.plants_trees,oak,ਬਲੂਤ
+world.plants_trees,pine,ਚੀਲ
+world.plants_trees,bamboo,ਬਾਂਸ
+world.plants_trees,cactus,ਥੋਹਰ
+world.plants_trees,moss,ਕਾਈ
+world.plants_trees,petal,ਪੰਖੁੜੀ
+world.plants_trees,fruit tree,ਫਲਦਾਰ ਰੁੱਖ
+world.plants_trees,mango tree,ਅੰਬ ਦਾ ਰੁੱਖ
+world.plants_trees,banana tree,ਕੇਲੇ ਦਾ ਬੂਟਾ
+world.plants_trees,bloom,ਖਿੜਨਾ
+world.plants_trees,grow,ਵਧਣਾ
+world.plants_trees,plant,ਬੂਟਾ
+world.farm,farm,ਫ਼ਾਰਮ
+world.farm,farmer,ਕਿਸਾਨ
+world.farm,field,ਖੇਤ
+world.farm,crop,ਫ਼ਸਲ
+world.farm,harvest,ਵਾਢੀ
+world.farm,plow,ਹਲ ਵਾਹੁਣਾ
+world.farm,tractor,ਟ੍ਰੈਕਟਰ
+world.farm,barn,ਕੋਠਾ
+world.farm,irrigation,ਸਿੰਚਾਈ
+world.farm,wheat,ਕਣਕ
+world.farm,rice,ਚੌਲ
+world.farm,corn,ਮੱਕੀ
+world.farm,barley,ਜੌਂ
+world.farm,orchard,ਫਲਾਂ ਦਾ ਬਾਗ਼
+world.farm,greenhouse,ਪੌਲੀਹਾਊਸ
+world.farm,fertilizer,ਖਾਦ
+world.farm,soil,ਮਿੱਟੀ
+world.farm,scarecrow,ਡਰਾਵਾ
+world.farm,well water,ਖੂਹ ਦਾ ਪਾਣੀ
+world.farm,hay,ਪੱਠੇ
+world.farm,sheep,ਭੇਡ
+world.farm,cow,ਗਾਂ
+world.farm,goat,ਬੱਕਰੀ
+world.farm,chicken,ਮੁਰਗ਼ੀ
+world.space,sun,ਸੂਰਜ
+world.space,moon,ਚੰਨ
+world.space,star,ਤਾਰਾ
+world.space,planet,ਗ੍ਰਹਿ
+world.space,earth,ਧਰਤੀ
+world.space,Mars,ਮੰਗਲ ਗ੍ਰਹਿ
+world.space,Jupiter,ਬ੍ਰਿਹਸਪਤੀ ਗ੍ਰਹਿ
+world.space,Saturn,ਸ਼ਨੀ ਗ੍ਰਹਿ
+world.space,galaxy,ਆਕਾਸ਼ ਗੰਗਾ
+world.space,sky,ਆਸਮਾਨ
+world.space,cloud,ਬੱਦਲ
+world.space,comet,ਪੂਛਲ ਤਾਰਾ
+world.space,rocket,ਰਾਕਟ
+world.space,astronaut,ਪੁਲਾੜ ਯਾਤਰੀ
+world.space,telescope,ਦੂਰਬੀਨ
+world.space,orbit,ਪਰਿਕਰਮਾ ਪੰਧ
+world.space,eclipse,ਗ੍ਰਹਿਣ
+world.space,universe,ਬ੍ਰਹਿਮੰਡ
+world.space,satellite,ਉਪਗ੍ਰਹਿ
+world.space,space,ਪੁਲਾੜ
+world.space,light year,ਪ੍ਰਕਾਸ਼ ਸਾਲ
+world.space,crescent moon,ਨਵਾਂ ਚੰਨ
+world.space,full moon,ਪੂਰਨਮਾਸ਼ੀ
+world.space,night sky,ਰਾਤ ਦਾ ਆਸਮਾਨ
+world.environment,nature,ਕੁਦਰਤ
+world.environment,environment,ਵਾਤਾਵਰਣ
+world.environment,pollution,ਪ੍ਰਦੂਸ਼ਣ
+world.environment,recycling,ਰੀਸਾਈਕਲਿੰਗ
+world.environment,waste,ਕੂੜਾ-ਕਰਕਟ
+world.environment,climate,ਜਲਵਾਯੂ
+world.environment,energy saving,ਊਰਜਾ ਦੀ ਬੱਚਤ
+world.environment,solar energy,ਸੂਰਜੀ ਊਰਜਾ
+world.environment,wind energy,ਪੌਣ ਊਰਜਾ
+world.environment,clean air,ਸਾਫ਼ ਹਵਾ
+world.environment,drought,ਸੋਕਾ
+world.environment,earthquake,ਭੂਚਾਲ
+world.environment,storm,ਤੂਫ਼ਾਨ
+world.environment,protect,ਬਚਾਉਣਾ
+world.environment,save water,ਪਾਣੀ ਬਚਾਉਣਾ
+world.environment,plastic,ਪਲਾਸਟਿਕ
+world.environment,trash can,ਕੂੜੇਦਾਨ
+world.environment,reuse,ਦੁਬਾਰਾ ਵਰਤਣਾ
+world.environment,green,ਹਰਾ
+world.environment,wildlife,ਜੰਗਲੀ ਜੀਵਨ
+world.environment,natural resources,ਕੁਦਰਤੀ ਸਾਧਨ
+world.environment,planet earth,ਧਰਤੀ ਗ੍ਰਹਿ
+world.environment,temperature rise,ਤਾਪਮਾਨ ਵਿੱਚ ਵਾਧਾ
+world.environment,garbage,ਕਚਰਾ
+world.buildings_places,house,ਘਰ
+world.buildings_places,apartment,ਫ਼ਲੈਟ
+world.buildings_places,building,ਇਮਾਰਤ
+world.buildings_places,school,ਸਕੂਲ
+world.buildings_places,hospital,ਹਸਪਤਾਲ
+world.buildings_places,mosque,ਮਸਜਿਦ
+world.buildings_places,library,ਪੁਸਤਕਾਲਾ
+world.buildings_places,bank,ਬੈਂਕ
+world.buildings_places,post office,ਡਾਕਖ਼ਾਨਾ
+world.buildings_places,police station,ਥਾਣਾ
+world.buildings_places,fire station,ਫ਼ਾਇਰ ਸਟੇਸ਼ਨ
+world.buildings_places,market place,ਮੰਡੀ ਦੀ ਥਾਂ
+world.buildings_places,park,ਪਾਰਕ
+world.buildings_places,museum,ਅਜਾਇਬ ਘਰ
+world.buildings_places,stadium,ਸਟੇਡੀਅਮ
+world.buildings_places,factory,ਕਾਰਖ਼ਾਨਾ
+world.buildings_places,bakery,ਨਾਨਬਾਈ ਦੀ ਦੁਕਾਨ
+world.buildings_places,pharmacy,ਦਵਾਖ਼ਾਨਾ
+world.buildings_places,university,ਯੂਨੀਵਰਸਿਟੀ
+world.buildings_places,bridge,ਪੁਲ
+world.buildings_places,tower,ਮੀਨਾਰ
+world.buildings_places,castle,ਕਿਲ੍ਹਾ
+world.buildings_places,village,ਪਿੰਡ
+world.buildings_places,city,ਸ਼ਹਿਰ
+world.buildings_places,street,ਗਲੀ
+world.vehicles,car,ਕਾਰ
+world.vehicles,bus,ਬੱਸ
+world.vehicles,train,ਰੇਲਗੱਡੀ
+world.vehicles,airplane,ਹਵਾਈ ਜਹਾਜ਼
+world.vehicles,bicycle,ਸਾਈਕਲ
+world.vehicles,motorcycle,ਮੋਟਰਸਾਈਕਲ
+world.vehicles,truck,ਟਰੱਕ
+world.vehicles,taxi,ਟੈਕਸੀ
+world.vehicles,tram,ਟਰਾਮ
+world.vehicles,metro,ਮੈਟਰੋ
+world.vehicles,helicopter,ਹੈਲੀਕਾਪਟਰ
+world.vehicles,ambulance car,ਐਂਬੂਲੈਂਸ ਗੱਡੀ
+world.vehicles,tractor,ਟ੍ਰੈਕਟਰ
+world.vehicles,scooter,ਸਕੂਟਰ
+world.vehicles,rickshaw,ਰਿਕਸ਼ਾ
+world.vehicles,wheel,ਪਹੀਆ
+world.vehicles,engine,ਇੰਜਣ
+world.vehicles,fuel,ਤੇਲ
+world.vehicles,tire,ਟਾਇਰ
+world.vehicles,steering wheel,ਸਟੀਅਰਿੰਗ
+world.vehicles,seat belt,ਸੀਟ ਬੈਲਟ
+world.vehicles,brake,ਬ੍ਰੇਕ
+world.vehicles,horn,ਹਾਰਨ
+world.vehicles,license plate,ਨੰਬਰ ਪਲੇਟ
+world.airport,airport,ਹਵਾਈ ਅੱਡਾ
+world.airport,flight,ਉਡਾਣ
+world.airport,ticket,ਟਿਕਟ
+world.airport,boarding pass,ਬੋਰਡਿੰਗ ਪਾਸ
+world.airport,luggage,ਸਮਾਨ
+world.airport,suitcase,ਸੂਟਕੇਸ
+world.airport,passport control,ਪਾਸਪੋਰਟ ਜਾਂਚ
+world.airport,customs,ਕਸਟਮ
+world.airport,gate,ਗੇਟ
+world.airport,runway,ਹਵਾਈ ਪੱਟੀ
+world.airport,pilot,ਪਾਇਲਟ
+world.airport,passenger,ਮੁਸਾਫ਼ਰ
+world.airport,departure,ਰਵਾਨਗੀ
+world.airport,arrival,ਆਮਦ
+world.airport,delay,ਦੇਰੀ
+world.airport,check-in,ਚੈੱਕ-ਇਨ
+world.airport,window seat,ਖਿੜਕੀ ਵਾਲੀ ਸੀਟ
+world.airport,security check,ਸੁਰੱਖਿਆ ਜਾਂਚ
+world.airport,visa,ਵੀਜ਼ਾ
+world.airport,baggage claim,ਸਮਾਨ ਲੈਣ ਦੀ ਥਾਂ
+world.airport,take off,ਉਡਾਣ ਭਰਨਾ
+world.airport,land,ਉਤਰਨਾ
+world.airport,round trip,ਆਉਣ-ਜਾਣ ਦੀ ਟਿਕਟ
+world.airport,terminal,ਟਰਮੀਨਲ
+world.hotel_tourism,hotel,ਹੋਟਲ
+world.hotel_tourism,room,ਕਮਰਾ
+world.hotel_tourism,reception,ਰਿਸੈਪਸ਼ਨ
+world.hotel_tourism,reservation,ਪੇਸ਼ਗੀ ਬੁਕਿੰਗ
+world.hotel_tourism,key card,ਚਾਬੀ ਕਾਰਡ
+world.hotel_tourism,breakfast included,ਨਾਸ਼ਤੇ ਸਮੇਤ
+world.hotel_tourism,tourist,ਸੈਲਾਨੀ
+world.hotel_tourism,guide,ਗਾਈਡ
+world.hotel_tourism,tour,ਸੈਰ
+world.hotel_tourism,souvenir,ਯਾਦਗਾਰ
+world.hotel_tourism,postcard,ਪੋਸਟਕਾਰਡ
+world.hotel_tourism,sightseeing,ਸੈਰ-ਸਪਾਟਾ
+world.hotel_tourism,camera,ਕੈਮਰਾ
+world.hotel_tourism,map,ਨਕਸ਼ਾ
+world.hotel_tourism,vacation,ਛੁੱਟੀਆਂ
+world.hotel_tourism,check out,ਹੋਟਲ ਛੱਡਣਾ
+world.hotel_tourism,room for one,ਇੱਕ ਜਣੇ ਦਾ ਕਮਰਾ
+world.hotel_tourism,double room,ਦੋ ਜਣਿਆਂ ਦਾ ਕਮਰਾ
+world.hotel_tourism,towel service,ਤੌਲੀਏ ਦੀ ਸੇਵਾ
+world.hotel_tourism,elevator,ਲਿਫ਼ਟ
+world.hotel_tourism,view,ਨਜ਼ਾਰਾ
+world.hotel_tourism,ancient site,ਪੁਰਾਤਨ ਥਾਂ
+world.hotel_tourism,travel bag,ਸਫ਼ਰੀ ਝੋਲਾ
+world.sports_fitness,exercise,ਕਸਰਤ
+world.sports_fitness,run,ਦੌੜ
+world.sports_fitness,walk,ਸੈਰ ਕਰਨਾ
+world.sports_fitness,stretch,ਖਿੱਚਣਾ ਕਸਰਤ
+world.sports_fitness,push-up,ਡੰਡ
+world.sports_fitness,sit-up,ਬੈਠਕ
+world.sports_fitness,yoga,ਯੋਗਾ
+world.sports_fitness,gym,ਜਿਮ
+world.sports_fitness,coach,ਕੋਚ
+world.sports_fitness,team sport,ਟੀਮ ਖੇਡ
+world.sports_fitness,match,ਮੈਚ
+world.sports_fitness,goal,ਗੋਲ
+world.sports_fitness,referee,ਰੈਫ਼ਰੀ
+world.sports_fitness,winner,ਜੇਤੂ
+world.sports_fitness,loser,ਹਾਰਨ ਵਾਲਾ
+world.sports_fitness,medal,ਤਮਗ਼ਾ
+world.sports_fitness,tennis,ਟੈਨਿਸ
+world.sports_fitness,basketball,ਬਾਸਕਟਬਾਲ
+world.sports_fitness,volleyball,ਵਾਲੀਬਾਲ
+world.sports_fitness,wrestling,ਕੁਸ਼ਤੀ
+world.sports_fitness,archery,ਤੀਰਅੰਦਾਜ਼ੀ
+world.sports_fitness,jogging,ਹੌਲੀ ਦੌੜ
+world.sports_fitness,sweat,ਪਸੀਨਾ
+world.sports_fitness,warm up,ਸਰੀਰ ਗਰਮ ਕਰਨਾ
+world.sports_fitness,fit,ਤੰਦਰੁਸਤ ਸਰੀਰ
+world.professions,doctor,ਡਾਕਟਰ
+world.professions,teacher,ਅਧਿਆਪਕ ਪੇਸ਼ਾ
+world.professions,engineer,ਇੰਜੀਨੀਅਰ
+world.professions,farmer,ਕਿਸਾਨ ਪੇਸ਼ਾ
+world.professions,driver,ਡਰਾਈਵਰ
+world.professions,pilot,ਹਵਾਈ ਚਾਲਕ
+world.professions,nurse,ਨਰਸ ਪੇਸ਼ਾ
+world.professions,lawyer,ਵਕੀਲ
+world.professions,judge,ਜੱਜ
+world.professions,police officer,ਪੁਲਿਸ ਵਾਲਾ
+world.professions,firefighter,ਫ਼ਾਇਰਮੈਨ
+world.professions,baker,ਨਾਨਬਾਈ
+world.professions,tailor,ਦਰਜ਼ੀ
+world.professions,carpenter,ਤਰਖਾਣ
+world.professions,plumber,ਪਲੰਬਰ
+world.professions,electrician,ਬਿਜਲੀ ਮਿਸਤਰੀ
+world.professions,mechanic,ਮਕੈਨਿਕ
+world.professions,cook,ਬਾਵਰਚੀ
+world.professions,shopkeeper,ਦੁਕਾਨਦਾਰ
+world.professions,accountant,ਮੁਨੀਮ
+world.professions,programmer,ਪ੍ਰੋਗਰਾਮਰ
+world.professions,writer,ਲੇਖਕ
+world.professions,artist,ਕਲਾਕਾਰ
+world.professions,scientist,ਵਿਗਿਆਨੀ
+world.professions,pharmacist,ਦਵਾਈ ਵੇਚਣ ਵਾਲਾ
+world.workplace_tools,computer desk,ਕੰਪਿਊਟਰ ਮੇਜ਼
+world.workplace_tools,stapler,ਸਟੇਪਲਰ
+world.workplace_tools,scissors,ਕੈਂਚੀ
+world.workplace_tools,ruler,ਪੈਮਾਨਾ
+world.workplace_tools,pencil,ਪੈਨਸਿਲ
+world.workplace_tools,eraser,ਰਬੜ
+world.workplace_tools,marker,ਮਾਰਕਰ
+world.workplace_tools,notepad,ਨੋਟਪੈਡ
+world.workplace_tools,calculator,ਕੈਲਕੁਲੇਟਰ
+world.workplace_tools,whiteboard,ਵ੍ਹਾਈਟਬੋਰਡ
+world.workplace_tools,projector,ਪ੍ਰੋਜੈਕਟਰ
+world.workplace_tools,photocopier,ਫ਼ੋਟੋਕਾਪੀ ਮਸ਼ੀਨ
+world.workplace_tools,paper clip,ਕਲਿੱਪ
+world.workplace_tools,helmet,ਹੈਲਮੈੱਟ
+world.workplace_tools,gloves,ਦਸਤਾਨੇ
+world.workplace_tools,safety glasses,ਸੁਰੱਖਿਆ ਐਨਕ
+world.workplace_tools,uniform,ਵਰਦੀ
+world.workplace_tools,badge,ਬਿੱਲਾ
+world.workplace_tools,forklift,ਫ਼ੋਰਕਲਿਫ਼ਟ
+world.workplace_tools,crane,ਕਰੇਨ
+world.workplace_tools,bulldozer,ਬੁਲਡੋਜ਼ਰ
+world.workplace_tools,wheelbarrow,ਰੇੜ੍ਹੀ
+world.workplace_tools,workbench,ਕੰਮ ਵਾਲਾ ਮੇਜ਼
+world.safety,danger,ਖ਼ਤਰਾ
+world.safety,safe,ਸੁਰੱਖਿਅਤ
+world.safety,careful,ਸਾਵਧਾਨੀ
+world.safety,fire,ਅੱਗ
+world.safety,fire extinguisher,ਅੱਗ ਬੁਝਾਊ ਯੰਤਰ
+world.safety,emergency exit,ਐਮਰਜੈਂਸੀ ਨਿਕਾਸ
+world.safety,help,ਮਦਦ ਕਰੋ
+world.safety,police,ਪੁਲਿਸ
+world.safety,warning,ਚੇਤਾਵਨੀ
+world.safety,alarm,ਖ਼ਤਰੇ ਦੀ ਘੰਟੀ
+world.safety,first aid kit,ਫ਼ਸਟ ਏਡ ਡੱਬਾ
+world.safety,seat belt safety,ਸੀਟ ਬੈਲਟ ਬੰਨ੍ਹੋ
+world.safety,helmet safety,ਹੈਲਮੈੱਟ ਪਹਿਨੋ
+world.safety,crosswalk,ਪੈਦਲ ਲਾਂਘਾ
+world.safety,traffic light,ਟ੍ਰੈਫ਼ਿਕ ਬੱਤੀ
+world.safety,red light,ਲਾਲ ਬੱਤੀ
+world.safety,green light,ਹਰੀ ਬੱਤੀ
+world.safety,speed limit,ਗਤੀ ਸੀਮਾ
+world.safety,accident,ਹਾਦਸਾ
+world.safety,lost,ਗੁਆਚਿਆ
+world.safety,slippery,ਤਿਲਕਣ ਵਾਲਾ
+world.safety,do not touch,ਹੱਥ ਨਾ ਲਾਓ
+world.safety,no entry,ਦਾਖ਼ਲਾ ਮਨ੍ਹਾ ਹੈ
+world.safety,careful driving,ਸੰਭਲ ਕੇ ਚਲਾਓ
+world.directions,left,ਖੱਬਾ
+world.directions,right,ਸੱਜਾ
+world.directions,straight,ਸਿੱਧਾ
+world.directions,up,ਉੱਪਰ ਵੱਲ
+world.directions,down,ਹੇਠਾਂ ਵੱਲ
+world.directions,here,ਇਸ ਥਾਂ
+world.directions,there,ਉਸ ਥਾਂ
+world.directions,far,ਦੂਰ
+world.directions,near,ਨੇੜੇ ਦਾ
+world.directions,corner,ਨੁੱਕਰ
+world.directions,intersection,ਚੌਰਾਹਾ
+world.directions,turn left,ਖੱਬੇ ਮੁੜੋ
+world.directions,turn right,ਸੱਜੇ ਮੁੜੋ
+world.directions,go straight,ਸਿੱਧੇ ਚੱਲੋ
+world.directions,opposite,ਸਾਹਮਣੇ ਵਾਲਾ
+world.directions,beside,ਕੋਲ
+world.directions,middle,ਵਿਚਕਾਰਲਾ
+world.directions,where is,ਕਿੱਥੇ ਹੈ
+world.directions,distance,ਦੂਰੀ
+world.directions,address,ਟਿਕਾਣਾ
+world.directions,road sign,ਸੜਕ ਦਾ ਨਿਸ਼ਾਨ
+world.directions,map reading,ਨਕਸ਼ਾ ਪੜ੍ਹਨਾ
+world.directions,lost way,ਰਾਹ ਭੁੱਲਣਾ
+world.directions,route,ਰਸਤਾ
+world.shapes_sizes,round,ਗੋਲ
+world.shapes_sizes,square shape,ਚੌਰਸ ਆਕਾਰ
+world.shapes_sizes,triangle shape,ਤਿਕੋਣਾ ਆਕਾਰ
+world.shapes_sizes,oval,ਅੰਡਾਕਾਰ
+world.shapes_sizes,star shape,ਤਾਰੇ ਦਾ ਆਕਾਰ
+world.shapes_sizes,straight line,ਸਿੱਧੀ ਲਕੀਰ
+world.shapes_sizes,curve,ਵਕਰ
+world.shapes_sizes,big,ਵੱਡਾ
+world.shapes_sizes,small,ਛੋਟਾ
+world.shapes_sizes,huge,ਬਹੁਤ ਵੱਡਾ
+world.shapes_sizes,tiny,ਨਿੱਕਾ
+world.shapes_sizes,wide,ਚੌੜਾ
+world.shapes_sizes,narrow,ਭੀੜਾ
+world.shapes_sizes,long,ਲੰਮਾ ਆਕਾਰ
+world.shapes_sizes,thick,ਮੋਟਾ
+world.shapes_sizes,thin layer,ਪਤਲੀ ਪਰਤ
+world.shapes_sizes,flat,ਪੱਧਰਾ
+world.shapes_sizes,deep hole,ਡੂੰਘਾ ਟੋਆ
+world.shapes_sizes,pattern,ਨਮੂਨਾ
+world.shapes_sizes,striped,ਧਾਰੀਦਾਰ
+world.shapes_sizes,dotted,ਬਿੰਦੀਆਂ ਵਾਲਾ
+world.shapes_sizes,size,ਮਾਪ ਆਕਾਰ
+world.shapes_sizes,shape,ਬਣਤਰ
+world.shapes_sizes,corner point,ਕੋਨਾ
+world.materials,wood,ਲੱਕੜ
+world.materials,metal,ਧਾਤ
+world.materials,iron metal,ਲੋਹਾ
+world.materials,steel,ਫ਼ੌਲਾਦ
+world.materials,gold,ਸੋਨਾ
+world.materials,silver,ਚਾਂਦੀ
+world.materials,copper,ਤਾਂਬਾ
+world.materials,aluminum,ਐਲੂਮੀਨੀਅਮ
+world.materials,glass material,ਕੱਚ
+world.materials,plastic material,ਪਲਾਸਟਿਕ ਸਮੱਗਰੀ
+world.materials,rubber,ਰਬੜ ਸਮੱਗਰੀ
+world.materials,leather,ਚਮੜਾ
+world.materials,cotton fabric,ਸੂਤੀ ਕੱਪੜਾ
+world.materials,wool,ਉੱਨ
+world.materials,silk,ਰੇਸ਼ਮ
+world.materials,paper material,ਕਾਗ਼ਜ਼ ਸਮੱਗਰੀ
+world.materials,cardboard,ਗੱਤਾ
+world.materials,stone,ਪੱਥਰ
+world.materials,brick,ਇੱਟ
+world.materials,cement,ਸੀਮਿੰਟ
+world.materials,clay,ਚਿੱਕੜ ਮਿੱਟੀ
+world.materials,concrete,ਕੰਕਰੀਟ
+world.materials,marble,ਸੰਗਮਰਮਰ
+world.materials,ceramic,ਚੀਨੀ ਮਿੱਟੀ
+world.wild_animals,lion,ਸ਼ੇਰ
+world.wild_animals,tiger,ਬਾਘ
+world.wild_animals,elephant,ਹਾਥੀ
+world.wild_animals,bear,ਰਿੱਛ
+world.wild_animals,wolf,ਬਘਿਆੜ
+world.wild_animals,fox,ਲੂੰਬੜੀ
+world.wild_animals,deer,ਹਿਰਨ
+world.wild_animals,monkey,ਬਾਂਦਰ
+world.wild_animals,giraffe,ਜਿਰਾਫ਼
+world.wild_animals,zebra,ਜ਼ੈਬਰਾ
+world.wild_animals,camel,ਊਠ
+world.wild_animals,leopard,ਚੀਤਾ
+world.wild_animals,rhinoceros,ਗੈਂਡਾ
+world.wild_animals,hippopotamus,ਦਰਿਆਈ ਘੋੜਾ
+world.wild_animals,crocodile,ਮਗਰਮੱਛ
+world.wild_animals,snake,ਸੱਪ
+world.wild_animals,turtle,ਕੱਛੂ
+world.wild_animals,rabbit,ਖ਼ਰਗੋਸ਼
+world.wild_animals,squirrel,ਗਿਲਹਰੀ
+world.wild_animals,jackal,ਗਿੱਦੜ
+world.wild_animals,kangaroo,ਕੰਗਾਰੂ
+world.wild_animals,panda,ਪਾਂਡਾ
+world.wild_animals,gazelle,ਚਿਕਾਰਾ
+world.farm_pets,cat,ਬਿੱਲੀ
+world.farm_pets,dog,ਕੁੱਤਾ
+world.farm_pets,horse,ਘੋੜਾ
+world.farm_pets,donkey,ਖੋਤਾ
+world.farm_pets,cow farm,ਪਾਲਤੂ ਗਾਂ
+world.farm_pets,buffalo,ਮੱਝ
+world.farm_pets,goat farm,ਪਾਲਤੂ ਬੱਕਰੀ
+world.farm_pets,sheep farm,ਪਾਲਤੂ ਭੇਡ
+world.farm_pets,rooster,ਕੁੱਕੜ
+world.farm_pets,duck,ਬੱਤਖ਼
+world.farm_pets,goose,ਹੰਸ
+world.farm_pets,pigeon,ਕਬੂਤਰ
+world.farm_pets,parrot,ਤੋਤਾ
+world.farm_pets,fish pet,ਪਾਲਤੂ ਮੱਛੀ
+world.farm_pets,hamster,ਹੈਮਸਟਰ
+world.farm_pets,kitten,ਬਿੱਲੀ ਦਾ ਬੱਚਾ
+world.farm_pets,puppy,ਕੁੱਤੇ ਦਾ ਬੱਚਾ
+world.farm_pets,calf,ਵੱਛਾ
+world.farm_pets,lamb animal,ਲੇਲਾ
+world.farm_pets,pet food,ਪਾਲਤੂ ਪਸ਼ੂ ਦਾ ਭੋਜਨ
+world.farm_pets,pet,ਪਾਲਤੂ ਜਾਨਵਰ
+world.farm_pets,cage,ਪਿੰਜਰਾ
+world.farm_pets,leash,ਪੱਟਾ
+world.birds_insects,bird,ਪੰਛੀ
+world.birds_insects,eagle,ਉਕਾਬ
+world.birds_insects,owl,ਉੱਲੂ
+world.birds_insects,sparrow,ਚਿੜੀ
+world.birds_insects,crow,ਕਾਂ
+world.birds_insects,falcon,ਬਾਜ਼
+world.birds_insects,peacock,ਮੋਰ
+world.birds_insects,swan,ਰਾਜ ਹੰਸ
+world.birds_insects,ostrich,ਸ਼ੁਤਰਮੁਰਗ਼
+world.birds_insects,penguin,ਪੈਂਗੁਇਨ
+world.birds_insects,bee,ਮਧੂ ਮੱਖੀ
+world.birds_insects,butterfly,ਤਿਤਲੀ
+world.birds_insects,ant,ਕੀੜੀ
+world.birds_insects,fly,ਮੱਖੀ
+world.birds_insects,mosquito,ਮੱਛਰ
+world.birds_insects,spider,ਮੱਕੜੀ
+world.birds_insects,beetle,ਭੂੰਡ
+world.birds_insects,grasshopper,ਟਿੱਡਾ
+world.birds_insects,dragonfly,ਡਰੈਗਨਫ਼ਲਾਈ
+world.birds_insects,ladybug,ਲੇਡੀਬੱਗ
+world.birds_insects,wing,ਖੰਭ
+world.birds_insects,nest,ਆਲ੍ਹਣਾ
+world.birds_insects,feather,ਪਰ
+world.birds_insects,beehive,ਮਧੂ ਮੱਖੀਆਂ ਦਾ ਛੱਤਾ
+world.sea_life,fish,ਮੱਛੀ ਜਲ ਜੀਵ
+world.sea_life,whale,ਵ੍ਹੇਲ
+world.sea_life,dolphin,ਡਾਲਫ਼ਿਨ
+world.sea_life,shark,ਸ਼ਾਰਕ
+world.sea_life,octopus,ਅਸ਼ਟਭੁਜ ਜੀਵ
+world.sea_life,jellyfish,ਜੈਲੀਫ਼ਿਸ਼
+world.sea_life,starfish,ਤਾਰਾ ਮੱਛੀ
+world.sea_life,seahorse,ਸਮੁੰਦਰੀ ਘੋੜਾ
+world.sea_life,crab animal,ਕੇਕੜਾ ਜੀਵ
+world.sea_life,lobster,ਝੀਂਗਾ ਵੱਡਾ
+world.sea_life,seal,ਸੀਲ
+world.sea_life,turtle sea,ਸਮੁੰਦਰੀ ਕੱਛੂ
+world.sea_life,clam,ਸਿੱਪੀ ਜੀਵ
+world.sea_life,seaweed,ਸਮੁੰਦਰੀ ਘਾਹ
+world.sea_life,fin,ਪਰ ਮੱਛੀ ਦਾ
+world.sea_life,scales,ਖੱਲ ਕਣ
+world.sea_life,gills,ਗਿੱਲ
+world.sea_life,school of fish,ਮੱਛੀਆਂ ਦਾ ਝੁੰਡ
+life.body_health,skin,ਚਮੜੀ
+life.body_health,lip,ਬੁੱਲ੍ਹ
+life.body_health,forehead,ਮੱਥਾ
+life.body_health,eyebrow,ਭਰਵੱਟਾ
+life.body_health,eyelash,ਪਲਕ ਦੇ ਵਾਲ
+life.body_health,palm,ਹਥੇਲੀ
+life.body_health,fist,ਮੁੱਠੀ
+life.body_health,thumb,ਅੰਗੂਠਾ
+life.body_health,nail,ਨਹੁੰ
+life.body_health,wrist,ਗੁੱਟ
+life.body_health,ankle,ਗਿੱਟਾ
+life.body_health,toe,ਪੈਰ ਦੀ ਉਂਗਲ
+life.body_health,waist,ਕਮਰ
+life.body_health,throat,ਗਲਾ
+life.body_health,lung,ਫੇਫੜਾ
+life.body_health,kidney,ਗੁਰਦਾ
+life.body_health,spine,ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ
+life.body_health,vein,ਨਾੜੀ
+life.body_health,tear,ਹੰਝੂ
+life.body_health,voice,ਬੋਲ
+life.relationships,man,ਆਦਮੀ
+life.relationships,woman,ਔਰਤ
+life.relationships,boy,ਮੁੰਡਾ
+life.relationships,girl,ਕੁੜੀ
+life.relationships,baby,ਨਵਜਾਤ
+life.relationships,child,ਬੱਚਾ
+life.relationships,adult,ਬਾਲਗ਼
+life.relationships,elder,ਬਜ਼ੁਰਗ ਵਿਅਕਤੀ
+life.relationships,people,ਲੋਕ
+life.relationships,person,ਵਿਅਕਤੀ
+life.relationships,family,ਪਰਿਵਾਰ
+life.relationships,parents,ਮਾਪੇ
+life.relationships,brother-in-law,ਸਾਲਾ
+life.relationships,orphan,ਯਤੀਮ
+life.relationships,widow,ਵਿਧਵਾ
+life.relationships,leader,ਆਗੂ
+life.relationships,member,ਮੈਂਬਰ
+life.relationships,group,ਸਮੂਹ
+life.relationships,crowd,ਭੀੜ
+life.relationships,pair of friends,ਦੋਸਤਾਂ ਦੀ ਜੋੜੀ
+study.verbs_daily,give,ਦੇਣਾ
+study.verbs_daily,take,ਲੈਣਾ
+study.verbs_daily,make,ਬਣਾਉਣਾ
+study.verbs_daily,say,ਕਹਿਣਾ
+study.verbs_daily,tell,ਦੱਸਣਾ
+study.verbs_daily,sit,ਬੈਠਣਾ
+study.verbs_daily,stand,ਖੜ੍ਹਨਾ
+study.verbs_daily,live,ਜਿਉਣਾ
+study.verbs_daily,find,ਲੱਭਣਾ
+study.verbs_daily,lose,ਗੁਆਉਣਾ
+study.verbs_daily,keep,ਰੱਖਣਾ
+study.verbs_daily,bring,ਲਿਆਉਣਾ
+study.verbs_daily,show,ਵਿਖਾਉਣਾ
+study.verbs_daily,call,ਬੁਲਾਉਣਾ
+study.verbs_daily,try,ਕੋਸ਼ਿਸ਼ ਕਰਨਾ
+study.verbs_daily,use,ਵਰਤਣਾ
+study.verbs_daily,change,ਬਦਲਣਾ
+study.verbs_daily,build,ਉਸਾਰਨਾ
+study.verbs_daily,break,ਤੋੜਨਾ
+study.verbs_daily,fix,ਠੀਕ ਕਰਨਾ
+study.verbs_daily,cut,ਵੱਢਣਾ
+study.verbs_daily,wash,ਧੋਣਾ
+study.verbs_daily,cook meal,ਖਾਣਾ ਬਣਾਉਣਾ
+study.verbs_daily,eat,ਖਾਣਾ ਕ੍ਰਿਆ
+study.verbs_daily,drink,ਪੀਣਾ
+study.verbs_daily,sleep,ਸੌਣਾ
+study.verbs_daily,wake up,ਜਾਗਣਾ
+study.verbs_daily,wear,ਪਹਿਨਣਾ
+study.verbs_daily,open,ਖੋਲ੍ਹਣਾ
+study.verbs_daily,close,ਬੰਦ ਕਰਨਾ
+study.verbs_daily,buy,ਮੁੱਲ ਲੈਣਾ
+study.verbs_daily,pay for,ਅਦਾ ਕਰਨਾ
+study.verbs_daily,meet,ਮਿਲਣਾ
+study.verbs_daily,visit,ਮਿਲਣ ਜਾਣਾ
+study.verbs_daily,invite,ਸੱਦਾ ਦੇਣਾ
+study.verbs_daily,thank,ਸ਼ੁਕਰੀਆ ਕਹਿਣਾ
+study.verbs_daily,love,ਪਿਆਰ ਕਰਨਾ
+study.verbs_daily,smile,ਮੁਸਕੁਰਾਉਣਾ
+study.verbs_daily,cry,ਰੋਣਾ
+study.verbs_daily,shout,ਚੀਕਣਾ
+study.verbs_daily,whisper,ਘੁਸਰ-ਮੁਸਰ ਕਰਨਾ
+study.verbs_daily,teach,ਪੜ੍ਹਾਉਣਾ
+study.verbs_daily,count,ਗਿਣਨਾ
+study.verbs_daily,draw,ਚਿੱਤਰ ਬਣਾਉਣਾ
+study.verbs_daily,sweep,ਝਾੜੂ ਲਾਉਣਾ
+study.verbs_daily,pray,ਨਮਾਜ਼ ਪੜ੍ਹਨਾ
+study.verbs_daily,rest,ਆਰਾਮ ਕਰਨਾ
+study.verbs_daily,born,ਜਨਮ ਲੈਣਾ
+study.verbs_daily,grow up,ਵੱਡਾ ਹੋਣਾ
+study.verbs_daily,die,ਮਰਨਾ
+life.produce,grape,ਅੰਗੂਰ
+life.produce,apple,ਸੇਬ
+life.produce,banana,ਕੇਲਾ
+life.produce,mango,ਅੰਬ
+life.produce,watermelon,ਤਰਬੂਜ਼
+life.produce,melon,ਖ਼ਰਬੂਜ਼ਾ
+life.produce,pear,ਨਾਸ਼ਪਾਤੀ
+life.produce,peach,ਆੜੂ
+life.produce,plum,ਆਲੂਬੁਖ਼ਾਰਾ
+life.produce,fig,ਅੰਜੀਰ
+life.produce,pomegranate,ਅਨਾਰ
+life.produce,strawberry,ਸਟ੍ਰਾਬੇਰੀ
+life.produce,guava,ਅਮਰੂਦ
+life.produce,papaya,ਪਪੀਤਾ
+life.produce,tomato,ਟਮਾਟਰ
+life.produce,potato,ਆਲੂ
+life.produce,eggplant,ਬੈਂਗਣ
+life.produce,cauliflower,ਫੁੱਲ ਗੋਭੀ
+life.produce,cabbage,ਬੰਦ ਗੋਭੀ
+life.produce,peas,ਮਟਰ
+life.produce,beans,ਫਲੀਆਂ
+life.produce,okra,ਭਿੰਡੀ
+life.produce,radish,ਮੂਲੀ
+life.produce,beetroot,ਚੁਕੰਦਰ
+life.produce,pumpkin,ਕੱਦੂ ਸਬਜ਼ੀ
+life.produce,lettuce,ਸਲਾਦ ਪੱਤਾ
+life.produce,coriander,ਧਨੀਆ
+life.produce,parsley,ਪਾਰਸਲੇ
+life.produce,mint,ਪੁਦੀਨਾ
+life.produce,green chili,ਹਰੀ ਮਿਰਚ
+life.spices_grains,oil,ਤੇਲ ਖਾਣ ਵਾਲਾ
+life.spices_grains,salt,ਲੂਣ
+life.spices_grains,black pepper,ਕਾਲੀ ਮਿਰਚ
+life.spices_grains,cumin,ਜੀਰਾ
+life.spices_grains,turmeric,ਹਲਦੀ
+life.spices_grains,cinnamon,ਦਾਲਚੀਨੀ
+life.spices_grains,cardamom,ਇਲਾਇਚੀ
+life.spices_grains,clove,ਲੌਂਗ
+life.spices_grains,vinegar,ਸਿਰਕਾ
+life.spices_grains,lentils,ਦਾਲਾਂ
+life.spices_grains,chickpeas,ਛੋਲੇ
+life.spices_grains,oats,ਜਵੀ
+life.spices_grains,semolina,ਸੂਜੀ
+life.spices_grains,yeast,ਖ਼ਮੀਰ
+life.spices_grains,baking powder,ਬੇਕਿੰਗ ਪਾਊਡਰ
+life.spices_grains,sesame,ਤਿਲ
+life.spices_grains,saffron spice,ਕੇਸਰ
+life.spices_grains,ginger root,ਅਦਰਕ
+life.spices_grains,garlic clove,ਲਸਣ ਦੀ ਗੰਢੀ
+life.spices_grains,cooking oil,ਰਿਫ਼ਾਈਂਡ ਤੇਲ
+life.clothing,shirt,ਕਮੀਜ਼
+life.clothing,trousers,ਪਤਲੂਨ
+life.clothing,dress,ਪਹਿਰਾਵਾ
+life.clothing,skirt,ਸਕਰਟ
+life.clothing,coat,ਕੋਟ
+life.clothing,sweater,ਸਵੈਟਰ
+life.clothing,belt,ਪਟਕਾ ਪੇਟੀ
+life.clothing,socks,ਜੁਰਾਬਾਂ
+life.clothing,shoes,ਜੁੱਤੀ
+life.clothing,sandals,ਚੱਪਲ
+life.clothing,boots,ਬੂਟ
+life.clothing,pocket,ਜੇਬ
+life.clothing,button,ਬਟਨ
+life.clothing,zipper,ਜ਼ਿੱਪ
+life.clothing,sleeve,ਬਾਂਹ ਦੀ ਆਸਤੀਨ
+life.clothing,collar,ਕਾਲਰ
+life.clothing,pajamas,ਪਜਾਮਾ
+life.clothing,traditional dress,ਰਵਾਇਤੀ ਪੁਸ਼ਾਕ
+life.clothing,headscarf,ਦੁਪੱਟਾ
+life.clothing,turban,ਪੱਗ
+life.clothing,cap,ਟੋਪੀ ਛੋਟੀ
+life.clothing,raincoat,ਬਰਸਾਤੀ
+life.clothing,gloves clothing,ਦਸਤਾਨੇ ਪਹਿਨਣ ਵਾਲੇ
+life.clothing,umbrella,ਛੱਤਰੀ
+life.clothing,uniform clothing,ਵਰਦੀ ਪੋਸ਼ਾਕ
+home.furniture,sofa bed,ਸੋਫ਼ਾ ਬੈੱਡ
+home.furniture,bunk bed,ਦੋ ਮੰਜ਼ਲਾ ਮੰਜਾ
+home.furniture,dressing table,ਸ਼ਿੰਗਾਰ ਮੇਜ਼
+home.furniture,wall shelf,ਕੰਧ ਦਾ ਛੱਜਾ
+home.furniture,office chair,ਦਫ਼ਤਰੀ ਕੁਰਸੀ
+home.furniture,folding chair,ਮੁੜਨ ਵਾਲੀ ਕੁਰਸੀ
+home.furniture,chest,ਸੰਦੂਕ
+home.furniture,screen divider,ਓਟ ਵਾਲਾ ਪਰਦਾ
+home.house_rooms,dining room,ਖਾਣੇ ਦਾ ਕਮਰਾ
+home.house_rooms,children's room,ਬੱਚਿਆਂ ਦਾ ਕਮਰਾ
+home.house_rooms,prayer room,ਨਮਾਜ਼ ਵਾਲਾ ਕਮਰਾ
+home.house_rooms,terrace,ਖੁੱਲ੍ਹੀ ਛੱਤ
+home.house_rooms,porch,ਡਿਉੜੀ
+home.house_rooms,courtyard,ਵੇਹੜਾ
+home.house_rooms,pantry,ਭੰਡਾਰ ਘਰ
+home.house_rooms,stairs,ਪੌੜੀਆਂ ਸੀੜ੍ਹੀ
+home.house_rooms,chimney,ਚਿਮਨੀ
+home.house_rooms,fence,ਵਾੜ
+home.tools_repair,paint,ਰੰਗ
+home.tools_repair,paint roller,ਰੰਗ ਕਰਨ ਵਾਲਾ ਰੋਲਰ
+home.tools_repair,wire,ਤਾਰ ਬਿਜਲੀ ਦੀ
+home.tools_repair,pipe,ਨਲੀ
+home.tools_repair,tap,ਟੂਟੀ
+home.tools_repair,leak,ਰਿਸਾਅ
+home.tools_repair,crack,ਤਰੇੜ
+home.tools_repair,hole,ਮੋਰੀ
+home.tools_repair,tool,ਔਜ਼ਾਰ
+home.tools_repair,measure,ਮਾਪਣਾ
+home.tools_repair,tighten,ਕੱਸਣਾ
+home.tools_repair,loosen,ਢਿੱਲਾ ਕਰਨਾ
+home.tools_repair,paint wall,ਕੰਧ ਰੰਗਣਾ
+home.electronics,earphones,ਈਅਰਫ਼ੋਨ
+home.electronics,microphone,ਮਾਈਕ੍ਰੋਫ਼ੋਨ
+home.electronics,webcam,ਵੈੱਬਕੈਮ
+home.electronics,hard drive,ਹਾਰਡ ਡ੍ਰਾਈਵ
+home.electronics,wifi,ਵਾਈ-ਫ਼ਾਈ
+home.electronics,bluetooth,ਬਲੂਟੁੱਥ
+home.electronics,touch screen,ਟੱਚ ਸਕਰੀਨ
+home.electronics,fan,ਪੱਖਾ
+home.electronics,air conditioner,ਏਅਰ ਕੰਡੀਸ਼ਨਰ
+home.electronics,heater,ਹੀਟਰ
+home.electronics,refrigerator,ਫ਼ਰਿੱਜ
+home.electronics,microwave,ਮਾਈਕ੍ਰੋਵੇਵ
+home.electronics,vacuum cleaner,ਵੈਕਿਊਮ ਕਲੀਨਰ
+home.electronics,water heater,ਗੀਜ਼ਰ
+home.electronics,electric kettle,ਬਿਜਲਈ ਕੇਤਲੀ
+home.electronics,remote battery,ਰਿਮੋਟ ਦਾ ਸੈੱਲ
+home.electronics,power cut,ਬਿਜਲੀ ਬੰਦ ਹੋਣਾ
+home.electronics,turn on,ਚਾਲੂ ਕਰਨਾ
+home.electronics,turn off,ਬੰਦ ਕਰਨਾ ਸਵਿੱਚ
+home.electronics,charge,ਚਾਰਜ ਕਰਨਾ
+home.electronics,plug in,ਪਲੱਗ ਲਾਉਣਾ
+life.drinks,cup of tea,ਚਾਹ ਦਾ ਕੱਪ
+life.drinks,cup of water,ਪਾਣੀ ਦਾ ਕੱਪ
+life.drinks,glass,ਗਲਾਸ
+life.drinks,bottle,ਬੋਤਲ
+life.drinks,jug,ਜੱਗ
+life.drinks,straw,ਨਲੀ ਪੀਣ ਵਾਲੀ
+life.drinks,sugar in tea,ਚਾਹ ਵਿੱਚ ਖੰਡ
+life.drinks,black tea,ਕਾਲੀ ਚਾਹ
+life.drinks,spiced tea,ਮਸਾਲਾ ਚਾਹ
+life.drinks,sweet drink,ਮਿੱਠਾ ਪੀਣ ਵਾਲਾ
+life.drinks,sip,ਘੁੱਟ
+life.drinks,quench thirst,ਪਿਆਸ ਬੁਝਾਉਣਾ
+life.drinks,pour water,ਪਾਣੀ ਪਾਉਣਾ
+life.drinks,boiled water,ਉਬਲਿਆ ਪਾਣੀ
+life.dairy_bakery,paneer,ਪਨੀਰ
+life.dairy_bakery,naan,ਨਾਨ
+life.dairy_bakery,roti,ਫੁਲਕਾ
+life.dairy_bakery,paratha,ਪਰਾਂਠਾ
+life.dairy_bakery,sandwich,ਸੈਂਡਵਿਚ
+life.dairy_bakery,pizza,ਪੀਜ਼ਾ
+life.dairy_bakery,cereal,ਨਾਸ਼ਤੇ ਦਾ ਅਨਾਜ
+life.dairy_bakery,omelette,ਆਮਲੇਟ
+life.dairy_bakery,boiled egg,ਉਬਲਿਆ ਆਂਡਾ
+life.dairy_bakery,fried egg,ਤਲਿਆ ਆਂਡਾ
+life.dairy_bakery,whipped cream,ਫੈਂਟੀ ਹੋਈ ਮਲਾਈ
+life.dairy_bakery,loaf,ਡਬਲ ਰੋਟੀ ਦਾ ਡਲਾ
+life.dairy_bakery,crumb,ਚੂਰਾ
+life.dairy_bakery,crust,ਛਿਲਕਾ ਰੋਟੀ ਦਾ
+life.meat_fish,rice and chicken,ਚੌਲ ਤੇ ਮੁਰਗ਼ੀ
+life.meat_fish,fish curry,ਮੱਛੀ ਦਾ ਸਾਲਣ
+life.meat_fish,chicken breast,ਮੁਰਗ਼ੀ ਦੀ ਛਾਤੀ
+life.meat_fish,goat meat,ਬੱਕਰੇ ਦਾ ਗੋਸ਼ਤ
+life.meat_fish,sausage,ਸੌਸੇਜ
+life.meat_fish,fresh meat,ਤਾਜ਼ਾ ਗੋਸ਼ਤ
+life.meat_fish,fishing net,ਮੱਛੀ ਫੜਨ ਦਾ ਜਾਲ
+life.meat_fish,fishbone,ਮੱਛੀ ਦਾ ਕੰਡਾ
+life.meat_fish,egg,ਅੰਡਾ
+life.restaurant,waitress,ਵੇਟਰੈੱਸ
+life.restaurant,buffet,ਬੁਫ਼ੇ
+life.restaurant,fast food,ਫ਼ਾਸਟ ਫ਼ੂਡ
+life.restaurant,café,ਕੈਫ਼ੇ
+life.restaurant,canteen,ਕੰਟੀਨ
+life.restaurant,sweet dish,ਮਿੱਠੀ ਚੀਜ਼
+life.restaurant,spicy food,ਮਿਰਚ ਵਾਲਾ ਖਾਣਾ
+life.restaurant,not spicy,ਫਿੱਕਾ ਖਾਣਾ
+life.restaurant,water please,ਕਿਰਪਾ ਕਰਕੇ ਪਾਣੀ ਦਿਓ
+life.restaurant,the bill please,ਕਿਰਪਾ ਕਰਕੇ ਬਿੱਲ ਲਿਆਓ
+life.restaurant,enjoy your meal,ਖਾਣਾ ਮੁਬਾਰਕ
+life.restaurant,I am vegetarian,ਮੈਂ ਸ਼ਾਕਾਹਾਰੀ ਹਾਂ
+life.restaurant,salt shaker,ਲੂਣਦਾਨੀ
+life.restaurant,tray,ਪਰਾਤ
+life.personal_care,shaving,ਸ਼ੇਵ ਕਰਨਾ
+life.personal_care,brushing teeth,ਦੰਦ ਸਾਫ਼ ਕਰਨਾ
+life.personal_care,washing hair,ਵਾਲ ਧੋਣਾ
+life.personal_care,trimming nails,ਨਹੁੰ ਕੱਟਣਾ
+life.personal_care,combing hair,ਵਾਲ ਵਾਹੁਣਾ
+life.personal_care,ablution,ਵੁਜ਼ੂ
+life.personal_care,bathroom mirror,ਗ਼ੁਸਲਖ਼ਾਨੇ ਦਾ ਸ਼ੀਸ਼ਾ ਛੋਟਾ
+life.personal_care,bath towel,ਨਹਾਉਣ ਵਾਲਾ ਤੌਲੀਆ
+life.personal_care,hair dryer,ਵਾਲ ਸੁਕਾਉਣ ਵਾਲਾ
+life.personal_care,cream,ਕਰੀਮ
+life.personal_care,henna,ਮਹਿੰਦੀ
+life.personal_care,kohl,ਸੁਰਮਾ
+life.personal_care,oil massage,ਤੇਲ ਦੀ ਮਾਲਿਸ਼
+life.medical,sick,ਬੀਮਾਰ
+life.medical,sore throat,ਗਲੇ ਦੀ ਖ਼ਰਾਸ਼
+life.medical,runny nose,ਨੱਕ ਵਗਣਾ
+life.medical,sneeze,ਛਿੱਕ
+life.medical,dizzy,ਚੱਕਰ ਆਉਣਾ
+life.medical,vomit,ਉਲਟੀ
+life.medical,diarrhea,ਦਸਤ
+life.medical,rash,ਖਾਰਸ਼ ਦੇ ਦਾਣੇ
+life.medical,swelling,ਸੋਜ
+life.medical,X-ray,ਐਕਸ-ਰੇ
+life.medical,vaccination,ਟੀਕਾਕਰਨ
+life.medical,eye drops,ਅੱਖਾਂ ਦੀਆਂ ਬੂੰਦਾਂ
+life.medical,cough syrup,ਖੰਘ ਦੀ ਦਵਾਈ
+life.medical,painkiller,ਦਰਦ ਨਿਵਾਰਕ
+life.medical,ointment,ਮਲ੍ਹਮ
+life.medical,wheelchair,ਪਹੀਏ ਵਾਲੀ ਕੁਰਸੀ
+life.medical,crutches,ਬੈਸਾਖੀਆਂ
+life.medical,health,ਸਿਹਤ
+life.medical,rest,ਆਰਾਮ
+life.shopping,bargain,ਮੁੱਲ ਭਾਅ ਕਰਨਾ
+life.shopping,sale,ਸੇਲ
+life.shopping,brand,ਬ੍ਰਾਂਡ
+life.shopping,label,ਲੇਬਲ
+life.shopping,fresh,ਤਾਜ਼ਾ ਚੀਜ਼
+life.shopping,packet,ਪੈਕਟ
+life.shopping,weigh,ਤੋਲਣਾ
+life.shopping,scale shop,ਦੁਕਾਨ ਦੀ ਤੱਕੜੀ
+life.shopping,try on,ਪਹਿਨ ਕੇ ਵੇਖਣਾ
+life.shopping,fitting room,ਬਦਲਣ ਵਾਲਾ ਕਮਰਾ
+life.shopping,return,ਵਾਪਸ ਕਰਨਾ
+life.shopping,refund,ਪੈਸੇ ਵਾਪਸੀ
+life.shopping,online shopping,ਆਨਲਾਈਨ ਖ਼ਰੀਦਦਾਰੀ
+life.shopping,delivery,ਡਿਲੀਵਰੀ
+life.shopping,order online,ਆਨਲਾਈਨ ਮੰਗਵਾਉਣਾ
+life.shopping,shopping mall,ਮਾਲ
+life.shopping,grocery store,ਕਰਿਆਨੇ ਦੀ ਦੁਕਾਨ
+life.hobbies,reading books,ਕਿਤਾਬਾਂ ਪੜ੍ਹਨਾ
+life.hobbies,painting pictures,ਤਸਵੀਰਾਂ ਬਣਾਉਣਾ
+life.hobbies,taking photos,ਫ਼ੋਟੋਆਂ ਖਿੱਚਣਾ
+life.hobbies,growing plants,ਬੂਟੇ ਲਾਉਣਾ
+life.hobbies,bird watching,ਪੰਛੀ ਵੇਖਣਾ
+life.hobbies,walking in the park,ਪਾਰਕ ਵਿੱਚ ਸੈਰ
+life.hobbies,board game,ਬੋਰਡ ਖੇਡ
+life.hobbies,carrom,ਕੈਰਮ
+life.hobbies,ludo,ਲੂਡੋ
+life.hobbies,jigsaw,ਜਿਗਸਾ
+life.hobbies,embroidery,ਕਢਾਈ
+life.hobbies,pottery,ਮਿੱਟੀ ਦੇ ਭਾਂਡੇ ਬਣਾਉਣਾ
+life.hobbies,woodwork,ਲੱਕੜ ਦਾ ਕੰਮ
+life.hobbies,storytelling,ਕਹਾਣੀ ਸੁਣਾਉਣਾ
+life.hobbies,learning languages,ਭਾਸ਼ਾਵਾਂ ਸਿੱਖਣਾ
+life.hobbies,memorizing,ਯਾਦ ਕਰਨ ਦਾ ਅਭਿਆਸ
+life.hobbies,exploring,ਖੋਜ ਯਾਤਰਾ
