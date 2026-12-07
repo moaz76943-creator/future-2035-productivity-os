@@ -37,4 +37,15 @@ void main() {
     expect(conjugate('de', 'machen', 'present'), isNull);
     expect(conjugationLanguages, containsAll(['en', 'es', 'fr', 'ar']));
   });
+
+  test('every language has a title, tense names and six person labels', () {
+    for (final l in conjugationLanguages) {
+      final r = conjugationRulesFor(l)!;
+      expect(r.title, isNotEmpty);
+      expect(r.pronouns, hasLength(6));
+      for (final t in r.tenses) {
+        expect(r.tenseLabels[t], isNotNull, reason: '$l $t');
+      }
+    }
+  });
 }

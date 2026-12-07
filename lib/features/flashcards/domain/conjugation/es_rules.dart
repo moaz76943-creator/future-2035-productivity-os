@@ -39,6 +39,15 @@ class SpanishRules implements ConjugationRules {
   };
 
   @override
+  String get title => 'Conjugación';
+
+  @override
+  Map<String, String> get tenseLabels => const {'present': 'Presente', 'past': 'Pretérito'};
+
+  @override
+  List<String> get pronouns => const ['yo', 'tú', 'él / ella', 'nosotros', 'vosotros', 'ellos'];
+
+  @override
   List<String> get tenses => const ['present', 'past'];
 
   @override

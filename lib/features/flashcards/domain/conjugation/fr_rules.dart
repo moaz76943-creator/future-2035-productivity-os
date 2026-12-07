@@ -27,6 +27,15 @@ class FrenchRules implements ConjugationRules {
 
   /// "past" here is the imperfect (one simple past form for every verb).
   @override
+  String get title => 'Conjugaison';
+
+  @override
+  Map<String, String> get tenseLabels => const {'present': 'Présent', 'past': 'Imparfait'};
+
+  @override
+  List<String> get pronouns => const ['je', 'tu', 'il / elle', 'nous', 'vous', 'ils'];
+
+  @override
   List<String> get tenses => const ['present', 'past'];
 
   @override
