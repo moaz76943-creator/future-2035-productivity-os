@@ -1035,6 +1035,11 @@
    "en": "ruby",
    "note": "deep red"
   },
+  "russet": {
+   "emoji": "🍂",
+   "en": "russet",
+   "note": "a reddish-brown color like autumn leaves"
+  },
   "saffron": {
    "emoji": "",
    "en": "saffron",
@@ -2243,6 +2248,11 @@
    "en": "appetite",
    "note": "natural desire to eat food"
   },
+  "aroma": {
+   "emoji": "🌿",
+   "en": "aroma",
+   "note": "a distinctive, usually pleasant smell of food or drink"
+  },
   "avocado": {
    "emoji": "🥑",
    "en": "avocado",
@@ -2265,10 +2275,20 @@
    "en": "biscuit",
    "note": ""
   },
+  "blanch": {
+   "emoji": "🥦",
+   "en": "blanch",
+   "note": "to briefly boil food then plunge into cold water"
+  },
   "blend": {
    "emoji": "",
    "en": "blend",
    "note": "mix ingredients together until smooth"
+  },
+  "bouillon": {
+   "emoji": "🍲",
+   "en": "bouillon",
+   "note": "a clear, seasoned broth made from meat or vegetables"
   },
   "bread": {
    "ar": "خبز",
@@ -2320,6 +2340,11 @@
    "en": "carrot",
    "note": "a crunchy orange root vegetable"
   },
+  "casserole": {
+   "emoji": "🥘",
+   "en": "casserole",
+   "note": "a slow-cooked dish baked in a deep pot"
+  },
   "cheese": {
    "ar": "جبن",
    "emoji": "",
@@ -2331,6 +2356,11 @@
    "emoji": "",
    "en": "chicken",
    "note": ""
+  },
+  "chutney": {
+   "emoji": "🫙",
+   "en": "chutney",
+   "note": "a spiced condiment made from fruit or vegetables"
   },
   "coconut": {
    "emoji": "🥥",
@@ -2381,6 +2411,11 @@
    "en": "egg",
    "note": ""
   },
+  "feast": {
+   "emoji": "🥘",
+   "en": "feast",
+   "note": "a large, celebratory meal with abundant food"
+  },
   "fish": {
    "ar": "سمك",
    "emoji": "",
@@ -2429,6 +2464,11 @@
    "en": "ice cream",
    "note": ""
   },
+  "infusion": {
+   "emoji": "☕",
+   "en": "infusion",
+   "note": "a drink made by steeping herbs or fruit in hot water"
+  },
   "ingredient": {
    "emoji": "",
    "en": "ingredient",
@@ -2473,6 +2513,11 @@
    "emoji": "",
    "en": "milk",
    "note": ""
+  },
+  "morsel": {
+   "emoji": "🍞",
+   "en": "morsel",
+   "note": "a small piece or bite of food"
   },
   "nourishment": {
    "emoji": "",
@@ -2541,6 +2586,11 @@
    "en": "recipe",
    "note": "written instructions for preparing a particular dish"
   },
+  "relish": {
+   "emoji": "🫙",
+   "en": "relish",
+   "note": "a chopped pickled condiment; also, hearty enjoyment"
+  },
   "salad": {
    "ar": "سلطة",
    "emoji": "",
@@ -2562,6 +2612,11 @@
    "emoji": "🧂",
    "en": "seasoning",
    "note": "a substance such as salt or spices added to food"
+  },
+  "simmer": {
+   "emoji": "🍲",
+   "en": "simmer",
+   "note": "to cook gently just below boiling point"
   },
   "snack": {
    "ar": "وجبة خفيفة",
@@ -2985,6 +3040,11 @@
    "en": "adapt",
    "note": "adjust to new conditions"
   },
+  "advise": {
+   "emoji": "",
+   "en": "advise",
+   "note": "Offer expert recommendations"
+  },
   "allocate": {
    "emoji": "",
    "en": "allocate",
@@ -3001,6 +3061,11 @@
    "emoji": "",
    "en": "answer",
    "note": ""
+  },
+  "architect": {
+   "emoji": "",
+   "en": "architect",
+   "note": "Design the overall structure of a system"
   },
   "articulate": {
    "emoji": "",
@@ -3022,6 +3087,11 @@
    "emoji": "",
    "en": "audit",
    "note": "examine systematically"
+  },
+  "automate": {
+   "emoji": "",
+   "en": "automate",
+   "note": "Make a process operate automatically"
   },
   "benchmark": {
    "emoji": "",
@@ -3066,6 +3136,11 @@
    "en": "close",
    "note": ""
   },
+  "coach": {
+   "emoji": "",
+   "en": "coach",
+   "note": "Train someone to improve performance"
+  },
   "collaborate": {
    "emoji": "",
    "en": "collaborate",
@@ -3093,10 +3168,20 @@
    "en": "conceptualize",
    "note": "form a concept"
   },
+  "consult": {
+   "emoji": "",
+   "en": "consult",
+   "note": "Seek or provide professional advice"
+  },
   "coordinate": {
    "emoji": "",
    "en": "coordinate",
    "note": "organize different parts together"
+  },
+  "craft": {
+   "emoji": "",
+   "en": "craft",
+   "note": "Create skillfully with attention to detail"
   },
   "curate": {
    "emoji": "",
@@ -3117,6 +3202,21 @@
    "emoji": "",
    "en": "delineate",
    "note": "describe precisely"
+  },
+  "deploy": {
+   "emoji": "",
+   "en": "deploy",
+   "note": "Release a system or resource for use"
+  },
+  "design": {
+   "emoji": "",
+   "en": "design",
+   "note": "Plan the form and function of something"
+  },
+  "devise": {
+   "emoji": "",
+   "en": "devise",
+   "note": "Invent a method or plan"
   },
   "discover": {
    "ar": "يكتشف",
@@ -3222,6 +3322,11 @@
    "en": "improve",
    "note": ""
   },
+  "innovate": {
+   "emoji": "",
+   "en": "innovate",
+   "note": "Introduce new ideas or methods"
+  },
   "integrate": {
    "emoji": "",
    "en": "integrate",
@@ -3265,6 +3370,11 @@
    "en": "mediate",
    "note": "resolve differences"
   },
+  "mentor": {
+   "emoji": "",
+   "en": "mentor",
+   "note": "Guide and support a less experienced person"
+  },
   "monitor": {
    "emoji": "",
    "en": "monitor",
@@ -3292,6 +3402,11 @@
    "en": "organize",
    "note": ""
   },
+  "pilot": {
+   "emoji": "",
+   "en": "pilot",
+   "note": "Test a new process on a small scale"
+  },
   "play": {
    "ar": "يلعب",
    "emoji": "",
@@ -3307,6 +3422,11 @@
    "emoji": "",
    "en": "prioritize",
    "note": "arrange by importance"
+  },
+  "prototype": {
+   "emoji": "",
+   "en": "prototype",
+   "note": "Create an early model of a product"
   },
   "quantify": {
    "emoji": "",
@@ -3339,6 +3459,11 @@
    "emoji": "",
    "en": "resolve",
    "note": "find a solution"
+  },
+  "scale": {
+   "emoji": "",
+   "en": "scale",
+   "note": "Expand capacity or scope"
   },
   "see": {
    "ar": "يرى",
@@ -3635,6 +3760,11 @@
    "en": "annum",
    "note": "Latin for year, used in formal contexts"
   },
+  "asynchronous": {
+   "emoji": "",
+   "en": "asynchronous",
+   "note": "not happening at the same time or rate"
+  },
   "autumn": {
    "ar": "فصل الخريف",
    "emoji": "",
@@ -3645,6 +3775,11 @@
    "emoji": "",
    "en": "average",
    "note": "arithmetic mean value"
+  },
+  "belated": {
+   "emoji": "",
+   "en": "belated",
+   "note": "coming later than the expected or proper time"
   },
   "benchmark": {
    "emoji": "",
@@ -3698,6 +3833,11 @@
    "en": "chronometric",
    "note": "relating to precise time measurement"
   },
+  "consecutive": {
+   "emoji": "",
+   "en": "consecutive",
+   "note": "following one after another without interruption"
+  },
   "cycle": {
    "emoji": "",
    "en": "cycle",
@@ -3747,6 +3887,16 @@
    "en": "evening",
    "note": ""
   },
+  "eventual": {
+   "emoji": "",
+   "en": "eventual",
+   "note": "happening at a later time, especially as a result"
+  },
+  "finite": {
+   "emoji": "",
+   "en": "finite",
+   "note": "having limits or bounds; not infinite"
+  },
   "fiscal": {
    "emoji": "",
    "en": "fiscal",
@@ -3773,6 +3923,21 @@
    "emoji": "",
    "en": "hundred",
    "note": ""
+  },
+  "imminent": {
+   "emoji": "",
+   "en": "imminent",
+   "note": "about to happen very soon"
+  },
+  "interim": {
+   "emoji": "",
+   "en": "interim",
+   "note": "temporary, intended to last until something permanent is arr"
+  },
+  "intermittent": {
+   "emoji": "",
+   "en": "intermittent",
+   "note": "stopping and starting at intervals; not continuous"
   },
   "interval": {
    "emoji": "",
@@ -3850,6 +4015,11 @@
    "en": "one",
    "note": ""
   },
+  "overdue": {
+   "emoji": "",
+   "en": "overdue",
+   "note": "past the expected or required time"
+  },
   "percentage": {
    "emoji": "",
    "en": "percentage",
@@ -3870,10 +4040,30 @@
    "en": "phase",
    "note": "a distinct stage in a process"
   },
+  "preliminary": {
+   "emoji": "",
+   "en": "preliminary",
+   "note": "happening before the main event or action"
+  },
   "projection": {
    "emoji": "",
    "en": "projection",
    "note": "estimate based on current trends"
+  },
+  "provisional": {
+   "emoji": "",
+   "en": "provisional",
+   "note": "arranged for the time being and subject to change"
+  },
+  "punctual": {
+   "emoji": "",
+   "en": "punctual",
+   "note": "happening or done at the agreed or expected time"
+  },
+  "punctuality": {
+   "emoji": "",
+   "en": "punctuality",
+   "note": "the habit or fact of being on time"
   },
   "quadrennial": {
    "emoji": "",
@@ -3922,6 +4112,16 @@
    "en": "semester",
    "note": "half of an academic year"
   },
+  "sequential": {
+   "emoji": "",
+   "en": "sequential",
+   "note": "following a logical order or sequence"
+  },
+  "sporadic": {
+   "emoji": "",
+   "en": "sporadic",
+   "note": "occurring at irregular intervals or only in a few places"
+  },
   "spring": {
    "ar": "فصل الربيع",
    "emoji": "",
@@ -3944,6 +4144,11 @@
    "en": "summer",
    "note": ""
   },
+  "synchronous": {
+   "emoji": "",
+   "en": "synchronous",
+   "note": "happening at the same time or rate"
+  },
   "temporal": {
    "emoji": "",
    "en": "temporal",
@@ -3954,6 +4159,11 @@
    "emoji": "",
    "en": "ten",
    "note": ""
+  },
+  "tentative": {
+   "emoji": "",
+   "en": "tentative",
+   "note": "not yet certain or agreed; provisional"
   },
   "thousand": {
    "ar": "ألف",
