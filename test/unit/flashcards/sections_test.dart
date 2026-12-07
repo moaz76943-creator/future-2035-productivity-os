@@ -45,6 +45,13 @@ void main() {
     expect(leafByWord(g, tax)['herz'], 'body_organs');
   });
 
+  test('titles of one language by id, missing ones left out', () {
+    final t = tax.localTitles({'Home': 'Haus', 'Kitchen & table': 'Küche'});
+    expect(t['home'], 'Haus');
+    expect(t['home.kitchen_dishes'], 'Küche');
+    expect(t.containsKey('body'), isFalse);
+  });
+
   test('card tags: hand-made section wins and other tags stay', () {
     expect(sectionTagOf('A1 Home sec_kitchen_dishes'), 'kitchen_dishes');
     expect(sectionTagOf('A1 Home'), isNull);

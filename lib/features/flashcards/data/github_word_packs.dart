@@ -17,6 +17,7 @@ class GithubWordPacks implements WordPackSource {
     http.Client? client,
     Future<Directory> Function()? storage,
     this.taxonomy,
+    this.sectionNames,
   }) : _client = client ?? http.Client(),
        _storage = storage ?? getApplicationSupportDirectory;
 
@@ -26,6 +27,9 @@ class GithubWordPacks implements WordPackSource {
   final Future<Directory> Function() _storage;
   /// Loads the section tree; when set, every pack is regrouped into it.
   final Future<Taxonomy> Function()? taxonomy;
+
+  /// Section titles of a language (English title -> translation), for the regrouped packs.
+  final Future<Map<String, String>> Function(String code)? sectionNames;
   Taxonomy? _tax;
   final _cache = <String, WordPack>{};
   final _pending = <String, Future<WordPack>>{};
@@ -73,7 +77,12 @@ class GithubWordPacks implements WordPackSource {
     if (load == null) return pack;
     try {
       final t = _tax ??= await load();
-      return pack.regrouped(t, english: code == 'en');
+      final names = code == 'en' ? null : await sectionNames?.call(packCode(code));
+      return pack.regrouped(
+        t,
+        english: code == 'en',
+        localNames: names == null ? const {} : t.localTitles(names),
+      );
     } on Object {
       return pack; // the old topics still work if the taxonomy cannot be read
     }
