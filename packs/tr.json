@@ -49,6 +49,33 @@
   "home.appliances.tr_0173": "مقلاة هوائية",
   "home.appliances.tr_0174": "سخان ماء",
   "home.appliances.tr_0175": "سلك توصيل كهربائي",
+  "home.appliances.tr_0773_a1": "ثلاجة منزلية",
+  "home.appliances.tr_0774_a1": "غسالة ملابس أوتوماتيكية",
+  "home.appliances.tr_0775_a1": "غسالة الصحون",
+  "home.appliances.tr_0776_a1": "فرن كهربائي",
+  "home.appliances.tr_0777_a1": "موقد غاز",
+  "home.appliances.tr_0778_a1": "تلفاز ذكي",
+  "home.appliances.tr_0779_a1": "مكواة بخار",
+  "home.appliances.tr_0780_a1": "مكنسة كهربائية يدوية",
+  "home.appliances.tr_0781_a1": "مكيف هواء منزلي",
+  "home.appliances.tr_0782_a1": "مروحة طاولة",
+  "home.appliances.tr_0838_a2": "فرن ميكروويف صغير",
+  "home.appliances.tr_0839_a2": "غلاية كهربائية",
+  "home.appliances.tr_0840_a2": "خلاط مطبخ",
+  "home.appliances.tr_0841_a2": "محمصة خبز",
+  "home.appliances.tr_0842_a2": "مجفف شعر كهربائي",
+  "home.appliances.tr_0843_a2": "آلة صنع القهوة",
+  "home.appliances.tr_0844_a2": "جهاز تحكم التلفاز",
+  "home.appliances.tr_0845_a2": "مقبس كهربائي جداري",
+  "home.appliances.tr_0846_a2": "مصباح موفر للطاقة",
+  "home.appliances.tr_0891_b1": "شفاط المطبخ",
+  "home.appliances.tr_0892_b1": "مجففة ملابس",
+  "home.appliances.tr_0893_b1": "صندوق تجميد",
+  "home.appliances.tr_0894_b1": "منقي هواء منزلي",
+  "home.appliances.tr_0895_b1": "سخان ماء منزلي",
+  "home.appliances.tr_0897_b1": "مفتاح إضاءة جداري",
+  "home.appliances.tr_1586_a2": "غلاية كهربائية تلقائية",
+  "home.appliances.tr_1587_a2": "عصارة فواكه",
   "home.appliances.vacuum_cleaner": "مكنسة كهربائية",
   "home.appliances.washing_machine": "غسالة ملابس",
   "home.bathroom.comb": "مشط",
@@ -77,6 +104,23 @@
   "home.bathroom.tr_0152": "خزانة الحمام",
   "home.bathroom.tr_0153": "مصرف المياه",
   "home.bathroom.tr_0154": "يغسل يديه",
+  "home.bathroom.tr_0743_a1": "غرفة استحمام",
+  "home.bathroom.tr_0745_a1": "منشفة وجه",
+  "home.bathroom.tr_0747_a1": "أنبوب معجون أسنان",
+  "home.bathroom.tr_0749_a1": "مرآة جدارية",
+  "home.bathroom.tr_0752_a1": "مرش الدش",
+  "home.bathroom.tr_0811_a2": "مشط شعر",
+  "home.bathroom.tr_0813_a2": "حوض استحمام واسع",
+  "home.bathroom.tr_0815_a2": "منشفة حمام",
+  "home.bathroom.tr_0816_a2": "موزع صابون سائل",
+  "home.bathroom.tr_0817_a2": "سجادة أرضية حمام",
+  "home.bathroom.tr_0818_a2": "كيس غسيل",
+  "home.bathroom.tr_0871_b1": "مبرد أظافر",
+  "home.bathroom.tr_0872_b1": "ملقط صغير",
+  "home.bathroom.tr_0873_b1": "خزانة رفوف حمام",
+  "home.bathroom.tr_0874_b1": "مصرف أرضي",
+  "home.bathroom.tr_0875_b1": "علاقة مناشف",
+  "home.bathroom.tr_1554_a2": "حوض استحمام عميق",
   "home.bedroom.bed": "سرير",
   "home.bedroom.bedsheet": "ملاءة سرير",
   "home.bedroom.blanket": "بطانية",
@@ -759,6 +803,523 @@
   "world.transport_travel.tr_0694": "بطاقة صعود الطائرة",
   "world.transport_travel.tr_0695": "يسافر",
   "world.transport_travel.train": "قطار"
+ },
+ "gloss": {
+  "advanced_topics.society_and_tech.tr-adv-tech-01": {
+   "ar": "حماية البيانات الشخصية",
+   "en": "personal data protection",
+   "hi": "निजी डेटा सुरक्षा"
+  },
+  "advanced_topics.society_and_tech.tr-adv-tech-02": {
+   "ar": "الذكاء الاصطناعي",
+   "en": "artificial intelligence",
+   "hi": "कृत्रिम बुद्धिमत्ता"
+  },
+  "advanced_topics.society_and_tech.tr-adv-tech-03": {
+   "ar": "تغير المناخ",
+   "en": "climate change",
+   "hi": "जलवायु परिवर्तन"
+  },
+  "advanced_topics.society_and_tech.tr-adv-tech-04": {
+   "ar": "الطاقة المتجددة",
+   "en": "renewable energy",
+   "hi": "नवीकरणीय ऊर्जा"
+  },
+  "advanced_topics.society_and_tech.tr-adv-tech-05": {
+   "ar": "وسائل التواصل الاجتماعي",
+   "en": "social media",
+   "hi": "सोशल मीडिया"
+  },
+  "advanced_topics.society_and_tech.tr-adv-tech-06": {
+   "ar": "الأمن السيبراني",
+   "en": "cybersecurity",
+   "hi": "साइबर सुरक्षा"
+  },
+  "advanced_topics.society_and_tech.tr-adv-tech-07": {
+   "ar": "تلوث البيئة",
+   "en": "environmental pollution",
+   "hi": "पर्यावरण प्रदूषण"
+  },
+  "advanced_topics.society_and_tech.tr-adv-tech-08": {
+   "ar": "العدالة الاجتماعية",
+   "en": "social justice",
+   "hi": "सामाजिक न्याय"
+  },
+  "advanced_topics.society_and_tech.tr-adv-tech-09": {
+   "ar": "التطور التكنولوجي",
+   "en": "technological development",
+   "hi": "तकनीकी विकास"
+  },
+  "advanced_topics.society_and_tech.tr-adv-tech-10": {
+   "ar": "الفجوة الرقمية",
+   "en": "digital divide",
+   "hi": "डिजिटल अंतर"
+  },
+  "advanced_topics.society_and_tech.tr-adv-tech-12": {
+   "ar": "الرأي العام",
+   "en": "public opinion",
+   "hi": "जनमत"
+  },
+  "advanced_topics.society_and_tech.tr-adv-tech-13": {
+   "ar": "التنمية المستدامة",
+   "en": "sustainable development",
+   "hi": "सतत विकास"
+  },
+  "advanced_topics.society_and_tech.tr-adv-tech-14": {
+   "ar": "الأثر الاجتماعي",
+   "en": "social impact",
+   "hi": "सामाजिक प्रभाव"
+  },
+  "core_basics.actions_and_movement.tr_v_03": {
+   "ar": "يمشي",
+   "en": "to walk",
+   "hi": "चलना"
+  },
+  "core_basics.actions_and_movement.tr_v_04": {
+   "ar": "يركض",
+   "en": "to run",
+   "hi": "दौड़ना"
+  },
+  "core_basics.actions_and_movement.tr_v_05": {
+   "ar": "يجلس",
+   "en": "to sit",
+   "hi": "बैठना"
+  },
+  "core_basics.actions_and_movement.tr_v_06": {
+   "ar": "يقف",
+   "en": "to stand",
+   "hi": "खड़े होना"
+  },
+  "core_basics.actions_and_movement.tr_v_07": {
+   "ar": "يقفز",
+   "en": "to jump",
+   "hi": "कूदना"
+  },
+  "core_basics.actions_and_movement.tr_v_08": {
+   "ar": "يتوقف",
+   "en": "to stop",
+   "hi": "रुकना"
+  },
+  "core_basics.actions_and_movement.tr_v_12": {
+   "ar": "يأكل",
+   "en": "to eat",
+   "hi": "खाना"
+  },
+  "daily_life.food_and_shopping.tr_006": {
+   "ar": "سوبرماركت",
+   "en": "supermarket",
+   "hi": "सुपरमार्केट"
+  },
+  "daily_life.food_and_shopping.tr_012": {
+   "ar": "طازج",
+   "en": "fresh",
+   "hi": "ताज़ा"
+  },
+  "daily_life.home_and_city.tr_dl_hc_02": {
+   "ar": "شارع",
+   "en": "street",
+   "hi": "गली"
+  },
+  "daily_life.home_and_city.tr_dl_hc_08": {
+   "ar": "غرفة",
+   "en": "room",
+   "hi": "कमरा"
+  },
+  "home.appliances.tr_0053": {
+   "ar": "غسالة أطباق",
+   "en": "dishwasher",
+   "hi": "डिशवॉशर"
+  },
+  "home.appliances.tr_0055": {
+   "ar": "موقد",
+   "en": "stove",
+   "hi": "चूल्हा"
+  },
+  "home.appliances.tr_0116": {
+   "ar": "فرن ميكروويف",
+   "en": "microwave oven",
+   "hi": "माइक्रोवेव ओवन"
+  },
+  "home.appliances.tr_0117": {
+   "ar": "سخان ماء",
+   "en": "water heater",
+   "hi": "वाटर हीटर"
+  },
+  "home.appliances.tr_0118": {
+   "ar": "خلاط",
+   "en": "blender",
+   "hi": "मिक्सी"
+  },
+  "home.appliances.tr_0121": {
+   "ar": "صانعة القهوة",
+   "en": "coffee maker",
+   "hi": "कॉफी मशीन"
+  },
+  "home.appliances.tr_0122": {
+   "ar": "جهاز التحكم",
+   "en": "remote control",
+   "hi": "रिमोट कंट्रोल"
+  },
+  "home.appliances.tr_0169": {
+   "ar": "شفاط مطبخ",
+   "en": "range hood",
+   "hi": "रसोई चिमनी"
+  },
+  "home.appliances.tr_0171": {
+   "ar": "مجمد عميق",
+   "en": "deep freezer",
+   "hi": "डीप फ्रीजर"
+  },
+  "home.appliances.tr_0172": {
+   "ar": "منقي الهواء",
+   "en": "air purifier",
+   "hi": "हवा शुद्ध करनेवाला"
+  },
+  "home.appliances.tr_0173": {
+   "ar": "قلاية هوائية",
+   "en": "air fryer",
+   "hi": "एयर फ्रायर"
+  },
+  "home.appliances.tr_0175": {
+   "ar": "سلك تمديد",
+   "en": "extension cord",
+   "hi": "एक्सटेंशन तार"
+  },
+  "home.appliances.tr_0773_a1": {
+   "ar": "ثلاجة منزلية",
+   "en": "home refrigerator",
+   "hi": "घरेलू फ्रिज"
+  },
+  "home.appliances.tr_0774_a1": {
+   "ar": "غسالة ملابس أوتوماتيكية",
+   "en": "automatic washing machine",
+   "hi": "ऑटोमैटिक वॉशिंग मशीन"
+  },
+  "home.appliances.tr_0775_a1": {
+   "ar": "غسالة الصحون",
+   "en": "dishwashing machine",
+   "hi": "डिशवॉशर मशीन"
+  },
+  "home.appliances.tr_0776_a1": {
+   "ar": "فرن كهربائي",
+   "en": "electric oven",
+   "hi": "इलेक्ट्रिक ओवन"
+  },
+  "home.appliances.tr_0777_a1": {
+   "ar": "موقد غاز",
+   "en": "gas stove",
+   "hi": "गैस चूल्हा"
+  },
+  "home.appliances.tr_0778_a1": {
+   "ar": "تلفاز ذكي",
+   "en": "smart television",
+   "hi": "स्मार्ट टीवी"
+  },
+  "home.appliances.tr_0779_a1": {
+   "ar": "مكواة بخار",
+   "en": "steam iron",
+   "hi": "भाप वाली इस्त्री"
+  },
+  "home.appliances.tr_0780_a1": {
+   "ar": "مكنسة كهربائية يدوية",
+   "en": "handheld vacuum cleaner",
+   "hi": "हैंड वैक्यूम क्लीनर"
+  },
+  "home.appliances.tr_0781_a1": {
+   "ar": "مكيف هواء منزلي",
+   "en": "home air conditioner",
+   "hi": "घरेलू एसी"
+  },
+  "home.appliances.tr_0782_a1": {
+   "ar": "مروحة طاولة",
+   "en": "table fan",
+   "hi": "टेबल पंखा"
+  },
+  "home.appliances.tr_0838_a2": {
+   "ar": "فرن ميكروويف صغير",
+   "en": "small microwave oven",
+   "hi": "छोटा माइक्रोवेव ओवन"
+  },
+  "home.appliances.tr_0839_a2": {
+   "ar": "غلاية كهربائية",
+   "en": "electric kettle",
+   "hi": "इलेक्ट्रिक केतली"
+  },
+  "home.appliances.tr_0840_a2": {
+   "ar": "خلاط مطبخ",
+   "en": "kitchen blender",
+   "hi": "रसोई मिक्सी"
+  },
+  "home.appliances.tr_0841_a2": {
+   "ar": "محمصة خبز",
+   "en": "toaster",
+   "hi": "टोस्टर"
+  },
+  "home.appliances.tr_0842_a2": {
+   "ar": "مجفف شعر كهربائي",
+   "en": "electric hair dryer",
+   "hi": "हेयर ड्रायर"
+  },
+  "home.appliances.tr_0843_a2": {
+   "ar": "آلة صنع القهوة",
+   "en": "coffee making machine",
+   "hi": "कॉफी मेकर"
+  },
+  "home.appliances.tr_0844_a2": {
+   "ar": "جهاز تحكم التلفاز",
+   "en": "television remote control",
+   "hi": "टीवी रिमोट"
+  },
+  "home.appliances.tr_0845_a2": {
+   "ar": "مقبس كهربائي جداري",
+   "en": "wall power outlet",
+   "hi": "दीवार बिजली सॉकेट"
+  },
+  "home.appliances.tr_0846_a2": {
+   "ar": "مصباح موفر للطاقة",
+   "en": "energy saving bulb",
+   "hi": "बिजली बचत बल्ब"
+  },
+  "home.appliances.tr_0891_b1": {
+   "ar": "شفاط المطبخ",
+   "en": "kitchen range hood",
+   "hi": "किचन चिमनी"
+  },
+  "home.appliances.tr_0892_b1": {
+   "ar": "مجففة ملابس",
+   "en": "clothes dryer",
+   "hi": "कपड़े ड्रायर"
+  },
+  "home.appliances.tr_0893_b1": {
+   "ar": "صندوق تجميد",
+   "en": "chest freezer",
+   "hi": "चेस्ट फ्रीजर"
+  },
+  "home.appliances.tr_0894_b1": {
+   "ar": "منقي هواء منزلي",
+   "en": "home air purifier",
+   "hi": "घरेलू हवा शोधक"
+  },
+  "home.appliances.tr_0895_b1": {
+   "ar": "سخان ماء منزلي",
+   "en": "home water heater",
+   "hi": "पानी गरम यंत्र"
+  },
+  "home.appliances.tr_0897_b1": {
+   "ar": "مفتاح إضاءة جداري",
+   "en": "wall light switch",
+   "hi": "दीवार बत्ती खटका"
+  },
+  "home.appliances.tr_1586_a2": {
+   "ar": "غلاية كهربائية تلقائية",
+   "en": "automatic electric kettle",
+   "hi": "स्वचालित बिजली केतली"
+  },
+  "home.appliances.tr_1587_a2": {
+   "ar": "عصارة فواكه",
+   "en": "fruit juicer",
+   "hi": "फल रस यंत्र"
+  },
+  "home.bathroom.tr_0021": {
+   "ar": "حمام",
+   "en": "bathroom",
+   "hi": "स्नानघर"
+  },
+  "home.bathroom.tr_0029": {
+   "ar": "صنبور",
+   "en": "faucet",
+   "hi": "नल"
+  },
+  "home.bathroom.tr_0030": {
+   "ar": "دش",
+   "en": "shower",
+   "hi": "फव्वारा"
+  },
+  "home.bathroom.tr_0090": {
+   "ar": "ليفة استحمام",
+   "en": "bath loofah",
+   "hi": "नहाने का झांवा"
+  },
+  "home.bathroom.tr_0091": {
+   "ar": "حوض استحمام",
+   "en": "bathtub",
+   "hi": "स्नान कुंड"
+  },
+  "home.bathroom.tr_0092": {
+   "ar": "ورق مرحاض",
+   "en": "toilet paper",
+   "hi": "शौच कागज"
+  },
+  "home.bathroom.tr_0093": {
+   "ar": "رداء حمام",
+   "en": "bathrobe",
+   "hi": "नहाने का चोगा"
+  },
+  "home.bathroom.tr_0094": {
+   "ar": "صابون سائل",
+   "en": "liquid soap",
+   "hi": "तरल साबुन"
+  },
+  "home.bathroom.tr_0095": {
+   "ar": "سجادة حمام",
+   "en": "bath mat",
+   "hi": "स्नानघर चटाई"
+  },
+  "home.bathroom.tr_0096": {
+   "ar": "سلة غسيل",
+   "en": "laundry basket",
+   "hi": "कपड़ों की टोकरी"
+  },
+  "home.bathroom.tr_0149": {
+   "ar": "رأس الدش",
+   "en": "showerhead",
+   "hi": "नहाने का फव्वारा"
+  },
+  "home.bathroom.tr_0150": {
+   "ar": "خيط أسنان",
+   "en": "dental floss",
+   "hi": "दांत का धागा"
+  },
+  "home.bathroom.tr_0151": {
+   "ar": "مقلمة أظافر",
+   "en": "nail clippers",
+   "hi": "नाखून काटनेवाला"
+  },
+  "home.bathroom.tr_0152": {
+   "ar": "خزانة حمام",
+   "en": "bathroom cabinet",
+   "hi": "स्नानघर अलमारी"
+  },
+  "home.bathroom.tr_0153": {
+   "ar": "مصرف ماء",
+   "en": "water drain",
+   "hi": "पानी की नाली"
+  },
+  "home.bathroom.tr_0154": {
+   "ar": "غسل اليدين",
+   "en": "wash hands",
+   "hi": "हाथ धोना"
+  },
+  "home.bathroom.tr_0743_a1": {
+   "ar": "غرفة استحمام",
+   "en": "washroom",
+   "hi": "नहाने का कमरा"
+  },
+  "home.bathroom.tr_0745_a1": {
+   "ar": "منشفة وجه",
+   "en": "face towel",
+   "hi": "चेहरे का तौलिया"
+  },
+  "home.bathroom.tr_0747_a1": {
+   "ar": "أنبوب معجون أسنان",
+   "en": "toothpaste tube",
+   "hi": "मंजन की नली"
+  },
+  "home.bathroom.tr_0749_a1": {
+   "ar": "مرآة جدارية",
+   "en": "wall mirror",
+   "hi": "दीवार का आईना"
+  },
+  "home.bathroom.tr_0752_a1": {
+   "ar": "مرش الدش",
+   "en": "shower nozzle",
+   "hi": "फव्वारे की टोटी"
+  },
+  "home.bathroom.tr_0811_a2": {
+   "ar": "مشط شعر",
+   "en": "hair comb",
+   "hi": "बालों की कंघी"
+  },
+  "home.bathroom.tr_0813_a2": {
+   "ar": "حوض استحمام واسع",
+   "en": "wide bathtub",
+   "hi": "चौड़ा स्नान कुंड"
+  },
+  "home.bathroom.tr_0815_a2": {
+   "ar": "منشفة حمام",
+   "en": "bath towel",
+   "hi": "नहाने का तौलिया"
+  },
+  "home.bathroom.tr_0816_a2": {
+   "ar": "موزع صابون سائل",
+   "en": "soap dispenser",
+   "hi": "तरल साबुनदानी"
+  },
+  "home.bathroom.tr_0817_a2": {
+   "ar": "سجادة أرضية حمام",
+   "en": "bathroom rug",
+   "hi": "स्नानघर का गलीचा"
+  },
+  "home.bathroom.tr_0818_a2": {
+   "ar": "كيس غسيل",
+   "en": "laundry bag",
+   "hi": "कपड़ों का थैला"
+  },
+  "home.bathroom.tr_0871_b1": {
+   "ar": "مبرد أظافر",
+   "en": "nail file",
+   "hi": "नाखून रेतनी"
+  },
+  "home.bathroom.tr_0872_b1": {
+   "ar": "ملقط صغير",
+   "en": "small tweezers",
+   "hi": "छोटी चिमटी"
+  },
+  "home.bathroom.tr_0873_b1": {
+   "ar": "خزانة رفوف حمام",
+   "en": "bathroom shelf cabinet",
+   "hi": "स्नानघर ताक अलमारी"
+  },
+  "home.bathroom.tr_0874_b1": {
+   "ar": "مصرف أرضي",
+   "en": "floor drain",
+   "hi": "फर्श की नाली"
+  },
+  "home.bathroom.tr_0875_b1": {
+   "ar": "علاقة مناشف",
+   "en": "towel rack",
+   "hi": "तौलिया टांगनी"
+  },
+  "home.bathroom.tr_1554_a2": {
+   "ar": "حوض استحمام عميق",
+   "en": "deep bathtub",
+   "hi": "गहरा स्नान कुंड"
+  },
+  "home.bedroom.tr_0031": {
+   "ar": "غرفة نوم",
+   "en": "bedroom",
+   "hi": "सोने का कमरा"
+  },
+  "home.bedroom.tr_0038": {
+   "ar": "مصباح طاولة",
+   "en": "table lamp",
+   "hi": "मेज का दीपक"
+  },
+  "home.bedroom.tr_0039": {
+   "ar": "ساعة منبه",
+   "en": "alarm clock",
+   "hi": "जगाने वाली घड़ी"
+  },
+  "home.bedroom.tr_0040": {
+   "ar": "ستارة",
+   "en": "curtain",
+   "hi": "पर्दा"
+  },
+  "home.bedroom.tr_0098": {
+   "ar": "طاولة سرير جانبية",
+   "en": "nightstand",
+   "hi": "बिस्तर बगल मेज"
+  },
+  "home.bedroom.tr_0099": {
+   "ar": "غطاء وسادة",
+   "en": "pillowcase",
+   "hi": "तकिये का गिलाफ"
+  },
+  "home.bedroom.tr_0100": {
+   "ar": "مرتبة سرير",
+   "en": "mattress",
+   "hi": "गद्दा"
+  }
  },
  "items": {
   "advanced_topics.society_and_tech.tr-adv-tech-01": "kişisel verilerin korunması",
