@@ -1,0 +1,1812 @@
+branch,en,tr
+home.furniture,chair,sandalye
+home.furniture,table,masa
+home.furniture,sofa,kanepe
+home.furniture,bed,yatak
+home.furniture,wardrobe,gardırop
+home.furniture,bookshelf,kitaplık
+home.furniture,desk,çalışma masası
+home.furniture,drawer,çekmece
+home.furniture,stool,tabure
+home.furniture,armchair,koltuk
+home.furniture,cabinet,dolap
+home.furniture,shelf,raf
+home.furniture,dining table,yemek masası
+home.furniture,coffee table,sehpa
+home.furniture,mirror,ayna
+home.furniture,carpet,halı
+home.furniture,curtain,perde
+home.furniture,cushion,yastık
+home.furniture,bench,bank
+home.furniture,cupboard,mutfak dolabı
+home.furniture,crib,beşik
+home.furniture,hanger,elbise askısı
+home.furniture,shoe rack,ayakkabılık
+home.furniture,nightstand,komodin
+home.house_rooms,living room,oturma odası
+home.house_rooms,bedroom,yatak odası
+home.house_rooms,kitchen,mutfak
+home.house_rooms,bathroom,banyo
+home.house_rooms,toilet,tuvalet
+home.house_rooms,hall,salon
+home.house_rooms,balcony,balkon
+home.house_rooms,garage,garaj
+home.house_rooms,attic,çatı arası
+home.house_rooms,basement,bodrum
+home.house_rooms,roof,çatı
+home.house_rooms,corridor,koridor
+home.house_rooms,staircase,merdiven
+home.house_rooms,yard,avlu
+home.house_rooms,garden,bahçe
+home.house_rooms,guest room,misafir odası
+home.house_rooms,study room,çalışma odası
+home.house_rooms,storeroom,kiler
+home.house_rooms,laundry room,çamaşır odası
+home.house_rooms,entrance,giriş
+home.house_rooms,ceiling,tavan
+home.house_rooms,floor,zemin
+home.house_rooms,wall,duvar
+home.house_rooms,window sill,pencere pervazı
+home.tools_repair,hammer,çekiç
+home.tools_repair,screwdriver,tornavida
+home.tools_repair,wrench,İngiliz anahtarı
+home.tools_repair,pliers,pense
+home.tools_repair,saw,testere
+home.tools_repair,drill,matkap
+home.tools_repair,nail,çivi
+home.tools_repair,screw,vida
+home.tools_repair,bolt,cıvata
+home.tools_repair,nut,somun
+home.tools_repair,ladder,el merdiveni
+home.tools_repair,toolbox,alet çantası
+home.tools_repair,tape measure,metre
+home.tools_repair,glue,yapıştırıcı
+home.tools_repair,paintbrush,fırça
+home.tools_repair,sandpaper,zımpara kâğıdı
+home.tools_repair,spirit level,su terazisi
+home.tools_repair,flashlight,el feneri
+home.tools_repair,extension cord,uzatma kablosu
+home.tools_repair,spanner,anahtar takımı
+home.tools_repair,chisel,keski
+home.tools_repair,shovel,kürek
+home.tools_repair,rope,ip
+home.tools_repair,repair,tamir
+home.electronics,television,televizyon
+home.electronics,remote control,uzaktan kumanda
+home.electronics,computer,bilgisayar
+home.electronics,laptop,dizüstü bilgisayar
+home.electronics,tablet,tablet
+home.electronics,mobile phone,cep telefonu
+home.electronics,charger,şarj aleti
+home.electronics,battery,pil
+home.electronics,headset,kulaklık
+home.electronics,keyboard,klavye
+home.electronics,computer mouse,fare
+home.electronics,monitor,ekran
+home.electronics,printer,yazıcı
+home.electronics,camera,kamera
+home.electronics,router,yönlendirici
+home.electronics,cable,kablo
+home.electronics,plug,fiş
+home.electronics,socket,priz
+home.electronics,switch,anahtar
+home.electronics,power bank,powerbank
+home.electronics,speaker,hoparlör
+home.electronics,display,gösterge
+home.electronics,flash drive,flash bellek
+home.electronics,smart watch,akıllı saat
+home.bedding_laundry,pillow,yastık
+home.bedding_laundry,blanket,battaniye
+home.bedding_laundry,bed sheet,çarşaf
+home.bedding_laundry,mattress,şilte
+home.bedding_laundry,quilt,yorgan
+home.bedding_laundry,pillowcase,yastık kılıfı
+home.bedding_laundry,duvet,nevresim
+home.bedding_laundry,detergent,çamaşır deterjanı
+home.bedding_laundry,washing machine,çamaşır makinesi
+home.bedding_laundry,clothesline,çamaşır ipi
+home.bedding_laundry,clothes peg,çamaşır mandalı
+home.bedding_laundry,iron,ütü
+home.bedding_laundry,ironing board,ütü masası
+home.bedding_laundry,laundry basket,çamaşır sepeti
+home.bedding_laundry,fabric softener,yumuşatıcı
+home.bedding_laundry,stain,leke
+home.bedding_laundry,dryer,kurutma makinesi
+home.bedding_laundry,folded clothes,katlanmış çamaşır
+home.bedding_laundry,bed cover,yatak örtüsü
+home.bedding_laundry,prayer mat,seccade
+home.cooking_tools,pot,tencere
+home.cooking_tools,pan,tava
+home.cooking_tools,frying pan,kızartma tavası
+home.cooking_tools,kettle,çaydanlık
+home.cooking_tools,ladle,kepçe
+home.cooking_tools,spatula,spatula
+home.cooking_tools,whisk,çırpıcı
+home.cooking_tools,grater,rende
+home.cooking_tools,colander,süzgeç
+home.cooking_tools,cutting board,kesme tahtası
+home.cooking_tools,rolling pin,oklava
+home.cooking_tools,measuring cup,ölçü kabı
+home.cooking_tools,pressure cooker,düdüklü tencere
+home.cooking_tools,teapot,demlik
+home.cooking_tools,tongs,maşa
+home.cooking_tools,peeler,soyacak
+home.cooking_tools,baking tray,fırın tepsisi
+home.cooking_tools,lid,kapak
+home.cooking_tools,mortar and pestle,havan
+home.cooking_tools,oven mitt,fırın eldiveni
+home.cooking_tools,blender,blender
+home.cooking_tools,strainer,süzgeç
+home.cooking_tools,apron,önlük
+home.doors_windows,door,kapı
+home.doors_windows,window,pencere
+home.doors_windows,handle,kulp
+home.doors_windows,lock,kilit
+home.doors_windows,key,anahtar
+home.doors_windows,doorbell,kapı zili
+home.doors_windows,hinge,menteşe
+home.doors_windows,gate,kapı
+home.doors_windows,glass,cam
+home.doors_windows,curtain rod,perde çubuğu
+home.doors_windows,shutter,panjur
+home.doors_windows,doorway,kapı aralığı
+home.doors_windows,frame,çerçeve
+home.doors_windows,screen door,sineklikli kapı
+home.doors_windows,blinds,jaluzi
+home.doors_windows,peephole,gözetleme deliği
+home.doors_windows,latch,sürgü
+home.doors_windows,knock,kapı çalma
+home.decor_light,lamp,lamba
+home.decor_light,light bulb,ampul
+home.decor_light,chandelier,avize
+home.decor_light,candle,mum
+home.decor_light,vase,vazo
+home.decor_light,picture frame,resim çerçevesi
+home.decor_light,painting,tablo
+home.decor_light,wallpaper,duvar kâğıdı
+home.decor_light,clock,saat
+home.decor_light,rug,kilim
+home.decor_light,flower pot,saksı
+home.decor_light,night light,gece lambası
+home.decor_light,lantern,fener
+home.decor_light,shade,abajur
+home.decor_light,ornament,süs
+home.decor_light,sunlight,güneş ışığı
+home.decor_light,shadow,gölge
+home.decor_light,bright,parlak
+home.decor_light,dim,loş
+life.drinks,water,su
+life.drinks,juice,meyve suyu
+life.drinks,tea,çay
+life.drinks,coffee,kahve
+life.drinks,milk,süt
+life.drinks,lemonade,limonata
+life.drinks,orange juice,portakal suyu
+life.drinks,apple juice,elma suyu
+life.drinks,mineral water,maden suyu
+life.drinks,sparkling water,soda
+life.drinks,soda,gazlı içecek
+life.drinks,smoothie,smoothie
+life.drinks,milkshake,milkshake
+life.drinks,green tea,yeşil çay
+life.drinks,mint tea,nane çayı
+life.drinks,hot chocolate,sıcak çikolata
+life.drinks,buttermilk,ayran
+life.drinks,yogurt drink,yoğurtlu içecek
+life.drinks,coconut water,hindistan cevizi suyu
+life.drinks,pomegranate juice,nar suyu
+life.drinks,carrot juice,havuç suyu
+life.drinks,ice,buz
+life.drinks,cold drink,soğuk içecek
+life.drinks,hot drink,sıcak içecek
+life.drinks,thirsty,susamış
+life.dairy_bakery,bread,ekmek
+life.dairy_bakery,butter,tereyağı
+life.dairy_bakery,cheese,peynir
+life.dairy_bakery,yogurt,yoğurt
+life.dairy_bakery,cream,krema
+life.dairy_bakery,cake,kek
+life.dairy_bakery,biscuit,bisküvi
+life.dairy_bakery,toast,tost
+life.dairy_bakery,bun,poğaça
+life.dairy_bakery,croissant,kruvasan
+life.dairy_bakery,flour,un
+life.dairy_bakery,dough,hamur
+life.dairy_bakery,bakery,fırın
+life.dairy_bakery,pie,börek
+life.dairy_bakery,muffin,muffin
+life.dairy_bakery,baguette,baget
+life.dairy_bakery,flatbread,pide
+life.dairy_bakery,fresh cheese,taze peynir
+life.dairy_bakery,ghee,sade yağ
+life.dairy_bakery,cream cheese,krem peynir
+life.dairy_bakery,sliced bread,dilimlenmiş ekmek
+life.dairy_bakery,whole wheat bread,tam buğday ekmeği
+life.dairy_bakery,egg,yumurta
+life.dairy_bakery,baked,fırında pişmiş
+life.meat_fish,chicken,tavuk
+life.meat_fish,beef,sığır eti
+life.meat_fish,lamb,kuzu eti
+life.meat_fish,mutton,koyun eti
+life.meat_fish,fish,balık
+life.meat_fish,shrimp,karides
+life.meat_fish,tuna,ton balığı
+life.meat_fish,salmon,somon
+life.meat_fish,minced meat,kıyma
+life.meat_fish,meatball,köfte
+life.meat_fish,kebab,kebap
+life.meat_fish,grilled chicken,ızgara tavuk
+life.meat_fish,roast,kızartma
+life.meat_fish,steak,biftek
+life.meat_fish,liver,ciğer
+life.meat_fish,turkey,hindi
+life.meat_fish,sardine,sardalya
+life.meat_fish,crab,yengeç
+life.meat_fish,fish fillet,balık fileto
+life.meat_fish,bone broth,kemik suyu
+life.meat_fish,halal meat,helal et
+life.meat_fish,fresh fish,taze balık
+life.meat_fish,frozen meat,dondurulmuş et
+life.meat_fish,butcher,kasap
+life.sweets_snacks,chocolate,çikolata
+life.sweets_snacks,candy,şeker
+life.sweets_snacks,ice cream,dondurma
+life.sweets_snacks,cookie,kurabiye
+life.sweets_snacks,chips,cips
+life.sweets_snacks,popcorn,patlamış mısır
+life.sweets_snacks,nuts,kuruyemiş
+life.sweets_snacks,almond,badem
+life.sweets_snacks,peanut,yer fıstığı
+life.sweets_snacks,cashew,kaju
+life.sweets_snacks,raisin,kuru üzüm
+life.sweets_snacks,dates,hurma
+life.sweets_snacks,honey,bal
+life.sweets_snacks,jam,reçel
+life.sweets_snacks,pudding,puding
+life.sweets_snacks,sweet,tatlı
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,donut
+life.sweets_snacks,dried fruit,kuru meyve
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,gözleme
+life.sweets_snacks,snack,atıştırmalık
+life.sweets_snacks,sugar,şeker
+life.sweets_snacks,sweetness,tatlılık
+life.sweets_snacks,dessert,tatlı
+life.cooking_methods,boil,haşlamak
+life.cooking_methods,fry,kızartmak
+life.cooking_methods,bake,fırında pişirmek
+life.cooking_methods,grill,ızgara yapmak
+life.cooking_methods,steam,buharda pişirmek
+life.cooking_methods,roast,kavurmak
+life.cooking_methods,stir,karıştırmak
+life.cooking_methods,chop,doğramak
+life.cooking_methods,slice,dilimlemek
+life.cooking_methods,peel,soymak
+life.cooking_methods,mix,karıştırmak
+life.cooking_methods,knead,yoğurmak
+life.cooking_methods,pour,dökmek
+life.cooking_methods,season,baharat eklemek
+life.cooking_methods,wash vegetables,sebze yıkamak
+life.cooking_methods,cook,pişirmek
+life.cooking_methods,heat,ısıtmak
+life.cooking_methods,cool down,soğumak
+life.cooking_methods,taste,tatmak
+life.cooking_methods,serve,servis etmek
+life.cooking_methods,stew,közlemek
+life.cooking_methods,sprinkle,serpmek
+life.cooking_methods,cut into cubes,küp küp doğramak
+life.cooking_methods,cooked,pişmiş
+life.restaurant,restaurant,restoran
+life.restaurant,menu,menü
+life.restaurant,waiter,garson
+life.restaurant,bill,hesap
+life.restaurant,table for two,iki kişilik masa
+life.restaurant,order,sipariş
+life.restaurant,breakfast,kahvaltı
+life.restaurant,lunch,öğle yemeği
+life.restaurant,dinner,akşam yemeği
+life.restaurant,starter,başlangıç
+life.restaurant,main course,ana yemek
+life.restaurant,tip,bahşiş
+life.restaurant,napkin,peçete
+life.restaurant,plate,tabak
+life.restaurant,fork,çatal
+life.restaurant,spoon,kaşık
+life.restaurant,knife,bıçak
+life.restaurant,cup,fincan
+life.restaurant,bowl,kase
+life.restaurant,reservation,rezervasyon
+life.restaurant,delicious,lezzetli
+life.restaurant,hungry,aç
+life.restaurant,full,tok
+life.restaurant,takeaway,paket servis
+life.restaurant,chef,şef
+life.personal_care,soap,sabun
+life.personal_care,shampoo,şampuan
+life.personal_care,toothbrush,diş fırçası
+life.personal_care,toothpaste,diş macunu
+life.personal_care,towel,havlu
+life.personal_care,comb,tarak
+life.personal_care,razor,tıraş bıçağı
+life.personal_care,perfume,parfüm
+life.personal_care,lotion,losyon
+life.personal_care,sunscreen,güneş kremi
+life.personal_care,nail clipper,tırnak makası
+life.personal_care,tissue,mendil
+life.personal_care,deodorant,deodorant
+life.personal_care,hair oil,saç yağı
+life.personal_care,cotton,pamuk
+life.personal_care,mouthwash,gargara
+life.personal_care,miswak,misvak
+life.personal_care,face wash,yüz yıkama jeli
+life.personal_care,hand wash,el sabunu
+life.personal_care,bath,banyo
+life.personal_care,haircut,saç kesimi
+life.personal_care,beard,sakal
+life.personal_care,clean hands,temiz eller
+life.personal_care,hygiene,hijyen
+life.personal_care,mirror,banyo aynası
+life.medical,medicine,ilaç
+life.medical,tablet,hap
+life.medical,syrup,şurup
+life.medical,injection,iğne
+life.medical,bandage,sargı bezi
+life.medical,thermometer,ateş ölçer
+life.medical,fever,ateş
+life.medical,cough,öksürük
+life.medical,cold,soğuk algınlığı
+life.medical,headache,baş ağrısı
+life.medical,stomachache,karın ağrısı
+life.medical,toothache,diş ağrısı
+life.medical,pain,ağrı
+life.medical,wound,yara
+life.medical,first aid,ilk yardım
+life.medical,ambulance,ambulans
+life.medical,pharmacy,eczane
+life.medical,nurse,hemşire
+life.medical,dentist,diş hekimi
+life.medical,patient,hasta
+life.medical,prescription,reçete
+life.medical,surgery,ameliyat
+life.medical,recovery,iyileşme
+life.medical,healthy,sağlıklı
+life.personality,kind,nazik
+life.personality,honest,dürüst
+life.personality,brave,cesur
+life.personality,patient,sabırlı
+life.personality,polite,kibar
+life.personality,generous,cömert
+life.personality,funny,komik
+life.personality,smart,akıllı
+life.personality,shy,utangaç
+life.personality,lazy,tembel
+life.personality,hardworking,çalışkan
+life.personality,calm,sakin
+life.personality,curious,meraklı
+life.personality,careful,dikkatli
+life.personality,creative,yaratıcı
+life.personality,modest,alçakgönüllü
+life.personality,trustworthy,güvenilir
+life.personality,friendly,samimi
+life.personality,determined,kararlı
+life.personality,grateful,minnettar
+life.personality,stubborn,inatçı
+life.personality,responsible,sorumlu
+life.personality,selfish,bencil
+life.personality,cheerful,neşeli
+life.relationships,friend,arkadaş
+life.relationships,neighbor,komşu
+life.relationships,colleague,meslektaş
+life.relationships,classmate,sınıf arkadaşı
+life.relationships,teacher,öğretmen
+life.relationships,guest,misafir
+life.relationships,host,ev sahibi
+life.relationships,relative,akraba
+life.relationships,cousin,kuzen
+life.relationships,uncle,amca
+life.relationships,aunt,teyze
+life.relationships,grandfather,büyükbaba
+life.relationships,grandmother,büyükanne
+life.relationships,nephew,yeğen
+life.relationships,niece,kız yeğen
+life.relationships,twin,ikiz
+life.relationships,husband,koca
+life.relationships,wife,eş
+life.relationships,in-laws,görümce ve kayınlar
+life.relationships,stranger,yabancı
+life.relationships,community,topluluk
+life.relationships,trust,güven
+life.relationships,help,yardım
+life.relationships,visit,ziyaret
+life.relationships,promise,söz
+life.shopping,shop,dükkân
+life.shopping,market,pazar
+life.shopping,supermarket,süpermarket
+life.shopping,price,fiyat
+life.shopping,discount,indirim
+life.shopping,cash,nakit
+life.shopping,credit card,kredi kartı
+life.shopping,receipt,fiş
+life.shopping,basket,sepet
+life.shopping,shopping cart,alışveriş arabası
+life.shopping,cashier,kasiyer
+life.shopping,customer,müşteri
+life.shopping,seller,satıcı
+life.shopping,buy,satın almak
+life.shopping,sell,satmak
+life.shopping,pay,ödemek
+life.shopping,change,para üstü
+life.shopping,expensive,pahalı
+life.shopping,cheap,ucuz
+life.shopping,size,beden
+life.shopping,fit,uymak
+life.shopping,bag,çanta
+life.shopping,shopping list,alışveriş listesi
+life.shopping,open,açık
+life.shopping,closed,kapalı
+life.hobbies,reading,okuma
+life.hobbies,drawing,çizim
+life.hobbies,painting,resim yapma
+life.hobbies,photography,fotoğrafçılık
+life.hobbies,gardening,bahçıvanlık
+life.hobbies,cooking,yemek yapma
+life.hobbies,fishing,balık tutma
+life.hobbies,hiking,yürüyüş
+life.hobbies,cycling,bisiklete binme
+life.hobbies,swimming,yüzme
+life.hobbies,chess,satranç
+life.hobbies,puzzle,bulmaca
+life.hobbies,collecting,koleksiyon
+life.hobbies,knitting,örgü
+life.hobbies,sewing,dikiş
+life.hobbies,writing,yazı yazma
+life.hobbies,calligraphy,hat sanatı
+life.hobbies,travel,seyahat
+life.hobbies,camping,kamp
+life.hobbies,football,futbol
+life.hobbies,cricket,kriket
+life.hobbies,badminton,badminton
+life.hobbies,volunteering,gönüllülük
+life.hobbies,learning,öğrenme
+life.kids_play,toy,oyuncak
+life.kids_play,ball,top
+life.kids_play,doll,bebek
+life.kids_play,puzzle piece,yapboz parçası
+life.kids_play,building blocks,yapı blokları
+life.kids_play,slide,kaydırak
+life.kids_play,swing,salıncak
+life.kids_play,playground,oyun parkı
+life.kids_play,kite,uçurtma
+life.kids_play,balloon,balon
+life.kids_play,crayon,pastel boya
+life.kids_play,coloring book,boyama kitabı
+life.kids_play,story,hikâye
+life.kids_play,hide and seek,saklambaç
+life.kids_play,jump rope,ip atlama
+life.kids_play,marbles,misket
+life.kids_play,toy car,oyuncak araba
+life.kids_play,sandbox,kum havuzu
+life.kids_play,bicycle,bisiklet
+life.kids_play,play,oynamak
+life.kids_play,laugh,gülmek
+life.kids_play,race,yarış
+life.kids_play,game,oyun
+life.kids_play,team,takım
+life.appearance,tall,uzun boylu
+life.appearance,short,kısa boylu
+life.appearance,thin,zayıf
+life.appearance,strong,güçlü
+life.appearance,young,genç
+life.appearance,old,yaşlı
+life.appearance,beautiful,güzel
+life.appearance,handsome,yakışıklı
+life.appearance,neat,bakımlı
+life.appearance,black hair,siyah saç
+life.appearance,long hair,uzun saç
+life.appearance,curly hair,kıvırcık saç
+life.appearance,brown eyes,kahverengi gözler
+life.appearance,smile,gülümseme
+life.appearance,glasses,gözlük
+life.appearance,hat,şapka
+life.appearance,scarf,atkı
+life.appearance,clean clothes,temiz kıyafet
+life.appearance,pale,solgun
+life.appearance,tanned,bronzlaşmış
+life.appearance,wrinkle,kırışıklık
+life.appearance,face,yüz
+life.appearance,height,boy
+life.appearance,weight,kilo
+life.senses,sight,görme
+life.senses,hearing,işitme
+life.senses,smell,koku alma
+life.senses,taste,tat alma
+life.senses,touch,dokunma
+life.senses,see,görmek
+life.senses,hear,işitmek
+life.senses,feel,hissetmek
+life.senses,loud noise,yüksek gürültü
+life.senses,silence,sessizlik
+life.senses,sweet taste,tatlı tat
+life.senses,bitter,acı
+life.senses,salty,tuzlu
+life.senses,sour taste,ekşi tat
+life.senses,soft,yumuşak
+life.senses,rough,pürüzlü
+life.senses,smooth,pürüzsüz
+life.senses,hot,sıcak
+life.senses,cold,soğuk
+life.senses,fragrant,güzel kokulu
+life.senses,bright light,parlak ışık
+life.senses,sound,ses
+life.senses,color,renk
+life.senses,blurry,bulanık
+study.subjects,mathematics,matematik
+study.subjects,science,fen bilimleri
+study.subjects,physics,fizik
+study.subjects,chemistry,kimya
+study.subjects,biology,biyoloji
+study.subjects,history,tarih
+study.subjects,geography,coğrafya
+study.subjects,language,dil
+study.subjects,literature,edebiyat
+study.subjects,grammar,dilbilgisi
+study.subjects,art,sanat
+study.subjects,physical education,beden eğitimi
+study.subjects,computer science,bilgisayar bilimi
+study.subjects,economics,ekonomi
+study.subjects,philosophy,felsefe
+study.subjects,psychology,psikoloji
+study.subjects,medicine,tıp
+study.subjects,engineering,mühendislik
+study.subjects,law,hukuk
+study.subjects,astronomy,astronomi
+study.subjects,handwriting,el yazısı
+study.subjects,reading,okuma dersi
+study.subjects,spelling,yazım
+study.subjects,subject,ders
+study.math,number,sayı
+study.math,addition,toplama
+study.math,subtraction,çıkarma
+study.math,multiplication,çarpma
+study.math,division,bölme
+study.math,fraction,kesir
+study.math,decimal,ondalık sayı
+study.math,percentage,yüzde
+study.math,equation,denklem
+study.math,angle,açı
+study.math,triangle,üçgen
+study.math,square,kare
+study.math,circle,daire
+study.math,rectangle,dikdörtgen
+study.math,line,çizgi
+study.math,area,alan
+study.math,perimeter,çevre
+study.math,volume,hacim
+study.math,average,ortalama
+study.math,zero,sıfır
+study.math,even number,çift sayı
+study.math,odd number,tek sayı
+study.math,total,toplam
+study.math,calculate,hesaplamak
+study.science_lab,experiment,deney
+study.science_lab,microscope,mikroskop
+study.science_lab,test tube,deney tüpü
+study.science_lab,beaker,beher
+study.science_lab,magnet,mıknatıs
+study.science_lab,atom,atom
+study.science_lab,molecule,molekül
+study.science_lab,energy,enerji
+study.science_lab,force,kuvvet
+study.science_lab,gravity,yerçekimi
+study.science_lab,electricity,elektrik
+study.science_lab,circuit,devre
+study.science_lab,temperature,sıcaklık
+study.science_lab,measurement,ölçüm
+study.science_lab,scale,terazi
+study.science_lab,result,sonuç
+study.science_lab,hypothesis,hipotez
+study.science_lab,observation,gözlem
+study.science_lab,liquid,sıvı
+study.science_lab,solid,katı
+study.science_lab,gas,gaz
+study.science_lab,oxygen,oksijen
+study.science_lab,cell,hücre
+study.science_lab,laboratory,laboratuvar
+study.computing,program,program
+study.computing,software,yazılım
+study.computing,hardware,donanım
+study.computing,file,dosya
+study.computing,folder,klasör
+study.computing,password,şifre
+study.computing,internet,internet
+study.computing,website,web sitesi
+study.computing,email,e-posta
+study.computing,download,indirmek
+study.computing,upload,yüklemek
+study.computing,search,arama
+study.computing,click,tıklamak
+study.computing,data,veri
+study.computing,code,kod
+study.computing,application,uygulama
+study.computing,network,ağ
+study.computing,virus,virüs
+study.computing,backup,yedekleme
+study.computing,update,güncelleme
+study.computing,account,hesap
+study.computing,link,bağlantı
+study.computing,save,kaydetmek
+study.computing,delete,silmek
+study.phone_comm,phone call,telefon görüşmesi
+study.phone_comm,message,mesaj
+study.phone_comm,text message,kısa mesaj
+study.phone_comm,contact,kişi
+study.phone_comm,phone number,telefon numarası
+study.phone_comm,signal,sinyal
+study.phone_comm,voicemail,sesli mesaj
+study.phone_comm,video call,görüntülü arama
+study.phone_comm,ring,çalmak
+study.phone_comm,answer the phone,telefonu açmak
+study.phone_comm,hang up,telefonu kapatmak
+study.phone_comm,busy line,meşgul hat
+study.phone_comm,wrong number,yanlış numara
+study.phone_comm,speak slowly,yavaş konuşun
+study.phone_comm,repeat please,tekrar edin lütfen
+study.phone_comm,call back,geri aramak
+study.phone_comm,leave a message,mesaj bırakmak
+study.phone_comm,send,göndermek
+study.phone_comm,receive,almak
+study.phone_comm,attachment,ek dosya
+study.phone_comm,reply,yanıt
+study.phone_comm,forward,iletmek
+study.phone_comm,notification,bildirim
+study.phone_comm,online,çevrimiçi
+study.adverbs,always,her zaman
+study.adverbs,never,asla
+study.adverbs,sometimes,bazen
+study.adverbs,often,sık sık
+study.adverbs,usually,genellikle
+study.adverbs,rarely,nadiren
+study.adverbs,now,şimdi
+study.adverbs,soon,yakında
+study.adverbs,already,zaten
+study.adverbs,yet,henüz
+study.adverbs,again,yine
+study.adverbs,together,birlikte
+study.adverbs,quickly,hızlı
+study.adverbs,slowly,yavaş
+study.adverbs,carefully,dikkatlice
+study.adverbs,well,iyi
+study.adverbs,very,çok
+study.adverbs,too,de
+study.adverbs,almost,neredeyse
+study.adverbs,only,sadece
+study.adverbs,here,burada
+study.adverbs,there,orada
+study.adverbs,everywhere,her yerde
+study.adverbs,today,bugün
+study.adverbs,tomorrow,yarın
+study.adverbs,yesterday,dün
+study.prepositions,in,içinde
+study.prepositions,on,üzerinde
+study.prepositions,under,altında
+study.prepositions,above,yukarısında
+study.prepositions,between,arasında
+study.prepositions,behind,arkasında
+study.prepositions,in front of,önünde
+study.prepositions,next to,yanında
+study.prepositions,near,yakınında
+study.prepositions,inside,içeride
+study.prepositions,outside,dışarıda
+study.prepositions,with,ile
+study.prepositions,without,olmadan
+study.prepositions,from,-den
+study.prepositions,to,-e
+study.prepositions,for,için
+study.prepositions,about,hakkında
+study.prepositions,before,önce
+study.prepositions,after,sonra
+study.prepositions,during,sırasında
+study.prepositions,until,-e kadar
+study.prepositions,across,karşısında
+study.prepositions,through,içinden
+study.prepositions,towards,doğru
+study.prepositions,around,etrafında
+study.verbs_motion,go,gitmek
+study.verbs_motion,come,gelmek
+study.verbs_motion,walk,yürümek
+study.verbs_motion,run,koşmak
+study.verbs_motion,jump,zıplamak
+study.verbs_motion,climb,tırmanmak
+study.verbs_motion,enter,girmek
+study.verbs_motion,leave,ayrılmak
+study.verbs_motion,arrive,varmak
+study.verbs_motion,return,dönmek
+study.verbs_motion,turn,dönmek
+study.verbs_motion,stop,durmak
+study.verbs_motion,follow,takip etmek
+study.verbs_motion,go across,karşıya geçmek
+study.verbs_motion,fall,düşmek
+study.verbs_motion,rise,yükselmek
+study.verbs_motion,move,hareket etmek
+study.verbs_motion,travel,seyahat etmek
+study.verbs_motion,fly,uçmak
+study.verbs_motion,swim,yüzmek
+study.verbs_motion,ride,binmek
+study.verbs_motion,drive,sürmek
+study.verbs_motion,carry,taşımak
+study.verbs_motion,push,itmek
+study.verbs_motion,pull,çekmek
+study.verbs_mind,think,düşünmek
+study.verbs_mind,know,bilmek
+study.verbs_mind,understand,anlamak
+study.verbs_mind,remember,hatırlamak
+study.verbs_mind,forget,unutmak
+study.verbs_mind,believe,inanmak
+study.verbs_mind,decide,karar vermek
+study.verbs_mind,imagine,hayal etmek
+study.verbs_mind,learn,öğrenmek
+study.verbs_mind,wonder,merak etmek
+study.verbs_mind,guess,tahmin etmek
+study.verbs_mind,doubt,şüphe etmek
+study.verbs_mind,hope,ummak
+study.verbs_mind,want,istemek
+study.verbs_mind,need,ihtiyaç duymak
+study.verbs_mind,like,sevmek
+study.verbs_mind,prefer,tercih etmek
+study.verbs_mind,choose,seçmek
+study.verbs_mind,agree,kabul etmek
+study.verbs_mind,disagree,aynı fikirde olmamak
+study.verbs_mind,focus,odaklanmak
+study.verbs_mind,notice,fark etmek
+study.verbs_mind,realize,farkına varmak
+study.verbs_mind,consider,dikkate almak
+study.business,company,şirket
+study.business,manager,müdür
+study.business,employee,çalışan
+study.business,salary,maaş
+study.business,contract,sözleşme
+study.business,customer service,müşteri hizmetleri
+study.business,profit,kâr
+study.business,price list,fiyat listesi
+study.business,invoice,fatura
+study.business,meeting room,toplantı odası
+study.business,project,proje
+study.business,deadline,son teslim tarihi
+study.business,budget,bütçe
+study.business,client,müşteri
+study.business,partner,ortak
+study.business,market,piyasa
+study.business,product,ürün
+study.business,service,hizmet
+study.business,report,rapor
+study.business,goal,hedef
+study.business,team leader,takım lideri
+study.business,interview,mülakat
+study.business,resume,özgeçmiş
+study.business,trade,ticaret
+study.documents,document,belge
+study.documents,form,form
+study.documents,signature,imza
+study.documents,passport,pasaport
+study.documents,identity card,kimlik kartı
+study.documents,certificate,sertifika
+study.documents,letter,mektup
+study.documents,envelope,zarf
+study.documents,stamp,damga
+study.documents,copy,kopya
+study.documents,original,asıl
+study.documents,application form,başvuru formu
+study.documents,address,adres
+study.documents,year of birth,doğum yılı
+study.documents,name,ad
+study.documents,page,sayfa
+study.documents,folder,dosya
+study.documents,paper,kâğıt
+study.documents,pen,kalem
+study.documents,print,yazdırmak
+study.documents,scan,taramak
+study.documents,fill in,doldurmak
+study.documents,sign,imzalamak
+study.documents,file,dosyalamak
+study.media_news,news,haberler
+study.media_news,newspaper,gazete
+study.media_news,magazine,dergi
+study.media_news,radio,radyo
+study.media_news,television channel,televizyon kanalı
+study.media_news,headline,manşet
+study.media_news,article,makale
+study.media_news,report,haber
+study.media_news,journalist,gazeteci
+study.media_news,interview,röportaj
+study.media_news,documentary,belgesel
+study.media_news,weather forecast,hava durumu
+study.media_news,advertisement,reklam
+study.media_news,source,kaynak
+study.media_news,fact,gerçek
+study.media_news,opinion,görüş
+study.media_news,channel,kanal
+study.media_news,podcast,podcast
+study.media_news,video,video
+study.media_news,photo,fotoğraf
+study.media_news,subscribe,abone olmak
+study.media_news,publish,yayımlamak
+study.media_news,read the news,haber okumak
+study.media_news,watch,izlemek
+study.media_news,broadcast,yayın
+study.language_learning,word,kelime
+study.language_learning,sentence,cümle
+study.language_learning,letter,harf
+study.language_learning,alphabet,alfabe
+study.language_learning,pronunciation,telaffuz
+study.language_learning,meaning,anlam
+study.language_learning,translation,çeviri
+study.language_learning,dictionary,sözlük
+study.language_learning,vocabulary,kelime hazinesi
+study.language_learning,conversation,konuşma
+study.language_learning,question,soru
+study.language_learning,answer,cevap
+study.language_learning,example,örnek
+study.language_learning,mistake,hata
+study.language_learning,correct,doğru
+study.language_learning,practice,alıştırma
+study.language_learning,lesson,ders
+study.language_learning,accent,aksan
+study.language_learning,native speaker,anadili konuşuru
+study.language_learning,fluent,akıcı
+study.language_learning,beginner,başlangıç seviyesi
+study.language_learning,advanced,ileri seviye
+study.language_learning,memorize,ezberlemek
+study.language_learning,review,tekrar etmek
+study.exams_study,exam,sınav
+study.exams_study,test,test
+study.exams_study,grade,not
+study.exams_study,pass,geçmek
+study.exams_study,fail,kalmak
+study.exams_study,homework,ödev
+study.exams_study,notebook,defter
+study.exams_study,textbook,ders kitabı
+study.exams_study,timetable,ders programı
+study.exams_study,schedule,program
+study.exams_study,revision,tekrar
+study.exams_study,score,puan
+study.exams_study,diploma,diploma
+study.exams_study,degree,lisans derecesi
+study.exams_study,scholarship,burs
+study.exams_study,semester,dönem
+study.exams_study,lecture,konferans
+study.exams_study,library,kütüphane
+study.exams_study,student,öğrenci
+study.exams_study,university,üniversite
+study.exams_study,school,okul
+study.exams_study,research,araştırma
+study.exams_study,knowledge,bilgi
+study.exams_study,concentrate,yoğunlaşmak
+study.quantities,a lot,çok
+study.quantities,a little,biraz
+study.quantities,many,birçok
+study.quantities,few,az
+study.quantities,some,bazı
+study.quantities,all,hepsi
+study.quantities,none,hiçbiri
+study.quantities,half,yarım
+study.quantities,quarter,çeyrek
+study.quantities,double,çift
+study.quantities,pair,çift
+study.quantities,dozen,düzine
+study.quantities,hundred,yüz
+study.quantities,thousand,bin
+study.quantities,million,milyon
+study.quantities,kilogram,kilogram
+study.quantities,gram,gram
+study.quantities,liter,litre
+study.quantities,meter,metre
+study.quantities,kilometer,kilometre
+study.quantities,centimeter,santimetre
+study.quantities,piece,parça
+study.quantities,bunch,demet
+study.quantities,enough,yeterli
+study.quantities,more,daha fazla
+study.quantities,less,daha az
+study.calendar,day,gün
+study.calendar,week,hafta
+study.calendar,month,ay
+study.calendar,year,yıl
+study.calendar,Monday,pazartesi
+study.calendar,Tuesday,salı
+study.calendar,Wednesday,çarşamba
+study.calendar,Thursday,perşembe
+study.calendar,Friday,cuma
+study.calendar,Saturday,cumartesi
+study.calendar,Sunday,pazar
+study.calendar,weekend,hafta sonu
+study.calendar,January,ocak
+study.calendar,February,şubat
+study.calendar,March,mart
+study.calendar,April,nisan
+study.calendar,May,mayıs
+study.calendar,June,haziran
+study.calendar,July,temmuz
+study.calendar,August,ağustos
+study.calendar,September,eylül
+study.calendar,October,ekim
+study.calendar,November,kasım
+study.calendar,December,aralık
+study.calendar,season,mevsim
+study.calendar,spring,ilkbahar
+study.calendar,summer,yaz
+study.calendar,autumn,sonbahar
+study.calendar,winter,kış
+study.calendar,hour,saat
+study.calendar,minute,dakika
+study.calendar,second,saniye
+study.calendar,noon,öğle
+study.calendar,midnight,gece yarısı
+study.calendar,calendar,takvim
+study.calendar,day of the month,ayın günü
+study.calendar,holiday,tatil
+study.calendar,Ramadan,Ramazan
+study.calendar,Eid,Bayram
+world.geography,mountain,dağ
+world.geography,hill,tepe
+world.geography,valley,vadi
+world.geography,river,nehir
+world.geography,lake,göl
+world.geography,sea,deniz
+world.geography,ocean,okyanus
+world.geography,island,ada
+world.geography,desert,çöl
+world.geography,forest,orman
+world.geography,plain,ova
+world.geography,plateau,yayla
+world.geography,coast,kıyı
+world.geography,beach,plaj
+world.geography,waterfall,şelale
+world.geography,volcano,yanardağ
+world.geography,cave,mağara
+world.geography,map,harita
+world.geography,continent,kıta
+world.geography,north,kuzey
+world.geography,south,güney
+world.geography,east,doğu
+world.geography,west,batı
+world.geography,globe,küre
+world.water_sea,wave,dalga
+world.water_sea,tide,gelgit
+world.water_sea,salt water,tuzlu su
+world.water_sea,fresh water,tatlı su
+world.water_sea,spring,pınar
+world.water_sea,well,kuyu
+world.water_sea,pond,gölet
+world.water_sea,stream,dere
+world.water_sea,rain,yağmur
+world.water_sea,flood,sel
+world.water_sea,dam,baraj
+world.water_sea,bay,koy
+world.water_sea,harbor,liman
+world.water_sea,boat,tekne
+world.water_sea,ship,gemi
+world.water_sea,sail,yelken
+world.water_sea,anchor,çapa
+world.water_sea,lighthouse,deniz feneri
+world.water_sea,shell,deniz kabuğu
+world.water_sea,coral,mercan
+world.water_sea,sand,kum
+world.water_sea,deep,derin
+world.water_sea,shallow,sığ
+world.water_sea,drop,damla
+world.countries,country,ülke
+world.countries,capital,başkent
+world.countries,flag,bayrak
+world.countries,border,sınır
+world.countries,citizen,vatandaş
+world.countries,nationality,uyruk
+world.countries,Saudi Arabia,Suudi Arabistan
+world.countries,Egypt,Mısır
+world.countries,Jordan,Ürdün
+world.countries,Syria,Suriye
+world.countries,Iraq,Irak
+world.countries,Turkey,Türkiye
+world.countries,Iran,İran
+world.countries,India,Hindistan
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Bangladeş
+world.countries,China,Çin
+world.countries,Japan,Japonya
+world.countries,Indonesia,Endonezya
+world.countries,Malaysia,Malezya
+world.countries,Russia,Rusya
+world.countries,Germany,Almanya
+world.countries,France,Fransa
+world.countries,Spain,İspanya
+world.countries,Italy,İtalya
+world.countries,United Kingdom,Birleşik Krallık
+world.countries,United States,Amerika Birleşik Devletleri
+world.countries,Canada,Kanada
+world.countries,Brazil,Brezilya
+world.countries,Nigeria,Nijerya
+world.countries,Morocco,Fas
+world.countries,Australia,Avustralya
+world.plants_trees,tree,ağaç
+world.plants_trees,flower,çiçek
+world.plants_trees,rose,gül
+world.plants_trees,grass,çimen
+world.plants_trees,leaf,yaprak
+world.plants_trees,branch,dal
+world.plants_trees,root,kök
+world.plants_trees,seed,tohum
+world.plants_trees,trunk,gövde
+world.plants_trees,bush,çalı
+world.plants_trees,palm tree,palmiye
+world.plants_trees,olive tree,zeytin ağacı
+world.plants_trees,oak,meşe
+world.plants_trees,pine,çam
+world.plants_trees,bamboo,bambu
+world.plants_trees,cactus,kaktüs
+world.plants_trees,moss,yosun
+world.plants_trees,petal,taç yaprağı
+world.plants_trees,fruit tree,meyve ağacı
+world.plants_trees,mango tree,mango ağacı
+world.plants_trees,banana tree,muz ağacı
+world.plants_trees,bloom,çiçek açmak
+world.plants_trees,grow,büyümek
+world.plants_trees,plant,dikmek
+world.farm,farm,çiftlik
+world.farm,farmer,çiftçi
+world.farm,field,tarla
+world.farm,crop,ürün
+world.farm,harvest,hasat
+world.farm,plow,pulluk
+world.farm,tractor,traktör
+world.farm,barn,ambar
+world.farm,irrigation,sulama
+world.farm,wheat,buğday
+world.farm,rice,pirinç
+world.farm,corn,mısır
+world.farm,barley,arpa
+world.farm,orchard,meyve bahçesi
+world.farm,greenhouse,sera
+world.farm,fertilizer,gübre
+world.farm,soil,toprak
+world.farm,scarecrow,korkuluk
+world.farm,well water,kuyu suyu
+world.farm,hay,kuru ot
+world.farm,sheep,koyun
+world.farm,cow,inek
+world.farm,goat,keçi
+world.farm,chicken,tavuk
+world.space,sun,güneş
+world.space,moon,ay
+world.space,star,yıldız
+world.space,planet,gezegen
+world.space,earth,dünya
+world.space,Mars,Mars
+world.space,Jupiter,Jüpiter
+world.space,Saturn,Satürn
+world.space,galaxy,galaksi
+world.space,sky,gökyüzü
+world.space,cloud,bulut
+world.space,comet,kuyruklu yıldız
+world.space,rocket,roket
+world.space,astronaut,astronot
+world.space,telescope,teleskop
+world.space,orbit,yörünge
+world.space,eclipse,tutulma
+world.space,universe,evren
+world.space,satellite,uydu
+world.space,space,uzay
+world.space,light year,ışık yılı
+world.space,crescent moon,hilal
+world.space,full moon,dolunay
+world.space,night sky,gece gökyüzü
+world.environment,nature,doğa
+world.environment,environment,çevre
+world.environment,pollution,kirlilik
+world.environment,recycling,geri dönüşüm
+world.environment,waste,atık
+world.environment,climate,iklim
+world.environment,energy saving,enerji tasarrufu
+world.environment,solar energy,güneş enerjisi
+world.environment,wind energy,rüzgâr enerjisi
+world.environment,clean air,temiz hava
+world.environment,drought,kuraklık
+world.environment,earthquake,deprem
+world.environment,storm,fırtına
+world.environment,protect,korumak
+world.environment,save water,su tasarrufu
+world.environment,plastic,plastik
+world.environment,trash can,çöp kutusu
+world.environment,reuse,yeniden kullanmak
+world.environment,green,çevre dostu
+world.environment,wildlife,yaban hayatı
+world.environment,natural resources,doğal kaynaklar
+world.environment,planet earth,dünya gezegeni
+world.environment,temperature rise,sıcaklık artışı
+world.environment,garbage,çöp
+world.buildings_places,house,ev
+world.buildings_places,apartment,daire
+world.buildings_places,building,bina
+world.buildings_places,school,okul binası
+world.buildings_places,hospital,hastane
+world.buildings_places,mosque,cami
+world.buildings_places,library,halk kütüphanesi
+world.buildings_places,bank,banka
+world.buildings_places,post office,postane
+world.buildings_places,police station,karakol
+world.buildings_places,fire station,itfaiye
+world.buildings_places,market place,pazar yeri
+world.buildings_places,park,park
+world.buildings_places,museum,müze
+world.buildings_places,stadium,stadyum
+world.buildings_places,factory,fabrika
+world.buildings_places,bakery,köşedeki fırın
+world.buildings_places,pharmacy,mahalle eczanesi
+world.buildings_places,university,üniversite kampüsü
+world.buildings_places,bridge,köprü
+world.buildings_places,tower,kule
+world.buildings_places,castle,kale
+world.buildings_places,village,köy
+world.buildings_places,city,şehir
+world.buildings_places,street,sokak
+world.vehicles,car,araba
+world.vehicles,bus,otobüs
+world.vehicles,train,tren
+world.vehicles,airplane,uçak
+world.vehicles,bicycle,bisiklet
+world.vehicles,motorcycle,motosiklet
+world.vehicles,truck,kamyon
+world.vehicles,taxi,taksi
+world.vehicles,tram,tramvay
+world.vehicles,metro,metro
+world.vehicles,helicopter,helikopter
+world.vehicles,ambulance car,ambulans aracı
+world.vehicles,tractor,tarım traktörü
+world.vehicles,scooter,scooter
+world.vehicles,rickshaw,çekçek
+world.vehicles,wheel,tekerlek
+world.vehicles,engine,motor
+world.vehicles,fuel,yakıt
+world.vehicles,tire,lastik
+world.vehicles,steering wheel,direksiyon
+world.vehicles,seat belt,emniyet kemeri
+world.vehicles,brake,fren
+world.vehicles,horn,korna
+world.vehicles,license plate,plaka
+world.airport,airport,havalimanı
+world.airport,flight,uçuş
+world.airport,ticket,bilet
+world.airport,boarding pass,biniş kartı
+world.airport,luggage,bagaj
+world.airport,suitcase,bavul
+world.airport,passport control,pasaport kontrolü
+world.airport,customs,gümrük
+world.airport,gate,kapı
+world.airport,runway,pist
+world.airport,pilot,pilot
+world.airport,passenger,yolcu
+world.airport,departure,kalkış
+world.airport,arrival,varış
+world.airport,delay,gecikme
+world.airport,check-in,check-in
+world.airport,window seat,cam kenarı koltuk
+world.airport,security check,güvenlik kontrolü
+world.airport,visa,vize
+world.airport,baggage claim,bagaj teslim
+world.airport,take off,havalanmak
+world.airport,land,inmek
+world.airport,round trip,gidiş dönüş
+world.airport,terminal,terminal
+world.hotel_tourism,hotel,otel
+world.hotel_tourism,room,otel odası
+world.hotel_tourism,reception,resepsiyon
+world.hotel_tourism,reservation,oda rezervasyonu
+world.hotel_tourism,key card,anahtar kart
+world.hotel_tourism,breakfast included,kahvaltı dahil
+world.hotel_tourism,tourist,turist
+world.hotel_tourism,guide,rehber
+world.hotel_tourism,tour,tur
+world.hotel_tourism,souvenir,hediyelik eşya
+world.hotel_tourism,postcard,kartpostal
+world.hotel_tourism,sightseeing,gezilecek yerler
+world.hotel_tourism,camera,seyahat kamerası
+world.hotel_tourism,map,şehir haritası
+world.hotel_tourism,vacation,tatil
+world.hotel_tourism,check out,otelden çıkış yapmak
+world.hotel_tourism,room for one,tek kişilik oda
+world.hotel_tourism,double room,çift kişilik oda
+world.hotel_tourism,towel service,havlu hizmeti
+world.hotel_tourism,elevator,asansör
+world.hotel_tourism,view,manzara
+world.hotel_tourism,ancient site,antik alan
+world.hotel_tourism,travel bag,seyahat çantası
+world.sports_fitness,exercise,egzersiz
+world.sports_fitness,run,koşmak
+world.sports_fitness,walk,yürümek
+world.sports_fitness,stretch,esnemek
+world.sports_fitness,push-up,şınav
+world.sports_fitness,sit-up,mekik
+world.sports_fitness,yoga,yoga
+world.sports_fitness,gym,spor salonu
+world.sports_fitness,coach,antrenör
+world.sports_fitness,team sport,takım sporu
+world.sports_fitness,match,maç
+world.sports_fitness,goal,gol
+world.sports_fitness,referee,hakem
+world.sports_fitness,winner,kazanan
+world.sports_fitness,loser,kaybeden
+world.sports_fitness,medal,madalya
+world.sports_fitness,tennis,tenis
+world.sports_fitness,basketball,basketbol
+world.sports_fitness,volleyball,voleybol
+world.sports_fitness,wrestling,güreş
+world.sports_fitness,archery,okçuluk
+world.sports_fitness,jogging,koşu
+world.sports_fitness,sweat,ter
+world.sports_fitness,warm up,ısınmak
+world.sports_fitness,fit,formda
+world.professions,doctor,doktor
+world.professions,teacher,öğretmen
+world.professions,engineer,mühendis
+world.professions,farmer,çiftçi
+world.professions,driver,şoför
+world.professions,pilot,pilot
+world.professions,nurse,hemşire
+world.professions,lawyer,avukat
+world.professions,judge,hâkim
+world.professions,police officer,polis
+world.professions,firefighter,itfaiyeci
+world.professions,baker,fırıncı
+world.professions,tailor,terzi
+world.professions,carpenter,marangoz
+world.professions,plumber,tesisatçı
+world.professions,electrician,elektrikçi
+world.professions,mechanic,tamirci
+world.professions,cook,aşçı
+world.professions,shopkeeper,dükkâncı
+world.professions,accountant,muhasebeci
+world.professions,programmer,programcı
+world.professions,writer,yazar
+world.professions,artist,sanatçı
+world.professions,scientist,bilim insanı
+world.professions,pharmacist,eczacı
+world.workplace_tools,computer desk,bilgisayar masası
+world.workplace_tools,stapler,zımba
+world.workplace_tools,scissors,makas
+world.workplace_tools,ruler,cetvel
+world.workplace_tools,pencil,kurşun kalem
+world.workplace_tools,eraser,silgi
+world.workplace_tools,marker,keçeli kalem
+world.workplace_tools,notepad,not defteri
+world.workplace_tools,calculator,hesap makinesi
+world.workplace_tools,whiteboard,yazı tahtası
+world.workplace_tools,projector,projeksiyon
+world.workplace_tools,photocopier,fotokopi makinesi
+world.workplace_tools,paper clip,ataş
+world.workplace_tools,helmet,kask
+world.workplace_tools,gloves,eldiven
+world.workplace_tools,safety glasses,koruyucu gözlük
+world.workplace_tools,uniform,üniforma
+world.workplace_tools,badge,künye
+world.workplace_tools,forklift,forklift
+world.workplace_tools,crane,vinç
+world.workplace_tools,bulldozer,buldozer
+world.workplace_tools,wheelbarrow,el arabası
+world.workplace_tools,workbench,tezgâh
+world.safety,danger,tehlike
+world.safety,safe,güvenli
+world.safety,careful,dikkatli olmak
+world.safety,fire,ateş
+world.safety,fire extinguisher,yangın söndürücü
+world.safety,emergency exit,acil çıkış
+world.safety,help,acil yardım
+world.safety,police,polis
+world.safety,warning,uyarı
+world.safety,alarm,alarm
+world.safety,first aid kit,ilk yardım çantası
+world.safety,seat belt safety,araçta emniyet kemeri
+world.safety,helmet safety,koruyucu kask
+world.safety,crosswalk,yaya geçidi
+world.safety,traffic light,trafik ışığı
+world.safety,red light,kırmızı ışık
+world.safety,green light,yeşil ışık
+world.safety,speed limit,hız sınırı
+world.safety,accident,kaza
+world.safety,lost,kayıp
+world.safety,slippery,kaygan
+world.safety,do not touch,dokunmayın
+world.safety,no entry,girilmez
+world.safety,careful driving,dikkatli sürmek
+world.directions,left,sol
+world.directions,right,sağ
+world.directions,straight,düz
+world.directions,up,yukarı
+world.directions,down,aşağı
+world.directions,here,burası
+world.directions,there,orası
+world.directions,far,uzak
+world.directions,near,yakın
+world.directions,corner,köşe
+world.directions,intersection,kavşak
+world.directions,turn left,sola dönmek
+world.directions,turn right,sağa dönmek
+world.directions,go straight,düz gitmek
+world.directions,opposite,karşı
+world.directions,beside,yan
+world.directions,middle,orta
+world.directions,where is,nerede
+world.directions,distance,mesafe
+world.directions,address,adres
+world.directions,road sign,trafik levhası
+world.directions,map reading,harita okuma
+world.directions,lost way,yolunu kaybetmek
+world.directions,route,güzergâh
+world.shapes_sizes,round,yuvarlak
+world.shapes_sizes,square shape,kare biçimli
+world.shapes_sizes,triangle shape,üçgen biçimli
+world.shapes_sizes,oval,oval
+world.shapes_sizes,star shape,yıldız biçimli
+world.shapes_sizes,straight line,düz çizgi
+world.shapes_sizes,curve,eğri
+world.shapes_sizes,big,büyük
+world.shapes_sizes,small,küçük
+world.shapes_sizes,huge,kocaman
+world.shapes_sizes,tiny,minicik
+world.shapes_sizes,wide,geniş
+world.shapes_sizes,narrow,dar
+world.shapes_sizes,long,uzun
+world.shapes_sizes,thick,kalın
+world.shapes_sizes,thin layer,ince
+world.shapes_sizes,flat,düz yüzey
+world.shapes_sizes,deep hole,derin çukur
+world.shapes_sizes,pattern,desen
+world.shapes_sizes,striped,çizgili
+world.shapes_sizes,dotted,benekli
+world.shapes_sizes,size,boyut
+world.shapes_sizes,shape,şekil
+world.shapes_sizes,corner point,köşe noktası
+world.materials,wood,ahşap
+world.materials,metal,metal
+world.materials,iron metal,demir
+world.materials,steel,çelik
+world.materials,gold,altın
+world.materials,silver,gümüş
+world.materials,copper,bakır
+world.materials,aluminum,alüminyum
+world.materials,glass material,cam malzeme
+world.materials,plastic material,plastik malzeme
+world.materials,rubber,lastik
+world.materials,leather,deri
+world.materials,cotton fabric,pamuklu kumaş
+world.materials,wool,yün
+world.materials,silk,ipek
+world.materials,paper material,kâğıt malzeme
+world.materials,cardboard,karton
+world.materials,stone,taş
+world.materials,brick,tuğla
+world.materials,cement,çimento
+world.materials,clay,kil
+world.materials,concrete,beton
+world.materials,marble,mermer
+world.materials,ceramic,seramik
+world.wild_animals,lion,aslan
+world.wild_animals,tiger,kaplan
+world.wild_animals,elephant,fil
+world.wild_animals,bear,ayı
+world.wild_animals,wolf,kurt
+world.wild_animals,fox,tilki
+world.wild_animals,deer,geyik
+world.wild_animals,monkey,maymun
+world.wild_animals,giraffe,zürafa
+world.wild_animals,zebra,zebra
+world.wild_animals,camel,deve
+world.wild_animals,leopard,leopar
+world.wild_animals,rhinoceros,gergedan
+world.wild_animals,hippopotamus,su aygırı
+world.wild_animals,crocodile,timsah
+world.wild_animals,snake,yılan
+world.wild_animals,turtle,kaplumbağa
+world.wild_animals,rabbit,tavşan
+world.wild_animals,squirrel,sincap
+world.wild_animals,jackal,çakal
+world.wild_animals,kangaroo,kanguru
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,ceylan
+world.farm_pets,cat,kedi
+world.farm_pets,dog,köpek
+world.farm_pets,horse,at
+world.farm_pets,donkey,eşek
+world.farm_pets,cow farm,çiftlik ineği
+world.farm_pets,buffalo,manda
+world.farm_pets,goat farm,çiftlik keçisi
+world.farm_pets,sheep farm,çiftlik koyunu
+world.farm_pets,rooster,horoz
+world.farm_pets,duck,ördek
+world.farm_pets,goose,kaz
+world.farm_pets,pigeon,güvercin
+world.farm_pets,parrot,papağan
+world.farm_pets,fish pet,akvaryum balığı
+world.farm_pets,hamster,hamster
+world.farm_pets,kitten,yavru kedi
+world.farm_pets,puppy,yavru köpek
+world.farm_pets,calf,buzağı
+world.farm_pets,lamb animal,kuzu
+world.farm_pets,pet food,evcil hayvan maması
+world.farm_pets,pet,evcil hayvan
+world.farm_pets,cage,kafes
+world.farm_pets,leash,tasma
+world.birds_insects,bird,kuş
+world.birds_insects,eagle,kartal
+world.birds_insects,owl,baykuş
+world.birds_insects,sparrow,serçe
+world.birds_insects,crow,karga
+world.birds_insects,falcon,şahin
+world.birds_insects,peacock,tavus kuşu
+world.birds_insects,swan,kuğu
+world.birds_insects,ostrich,devekuşu
+world.birds_insects,penguin,penguen
+world.birds_insects,bee,arı
+world.birds_insects,butterfly,kelebek
+world.birds_insects,ant,karınca
+world.birds_insects,fly,sinek
+world.birds_insects,mosquito,sivrisinek
+world.birds_insects,spider,örümcek
+world.birds_insects,beetle,böcek
+world.birds_insects,grasshopper,çekirge
+world.birds_insects,dragonfly,yusufçuk
+world.birds_insects,ladybug,uğur böceği
+world.birds_insects,wing,kanat
+world.birds_insects,nest,yuva
+world.birds_insects,feather,tüy
+world.birds_insects,beehive,arı kovanı
+world.sea_life,fish,balık
+world.sea_life,whale,balina
+world.sea_life,dolphin,yunus
+world.sea_life,shark,köpekbalığı
+world.sea_life,octopus,ahtapot
+world.sea_life,jellyfish,denizanası
+world.sea_life,starfish,deniz yıldızı
+world.sea_life,seahorse,denizatı
+world.sea_life,crab animal,yengeç
+world.sea_life,lobster,istakoz
+world.sea_life,seal,fok
+world.sea_life,turtle sea,deniz kaplumbağası
+world.sea_life,clam,midye
+world.sea_life,seaweed,deniz yosunu
+world.sea_life,fin,yüzgeç
+world.sea_life,scales,pul
+world.sea_life,gills,solungaç
+world.sea_life,school of fish,balık sürüsü
+life.body_health,skin,deri
+life.body_health,lip,dudak
+life.body_health,forehead,alın
+life.body_health,eyebrow,kaş
+life.body_health,eyelash,kirpik
+life.body_health,palm,avuç içi
+life.body_health,fist,yumruk
+life.body_health,thumb,başparmak
+life.body_health,nail,tırnak
+life.body_health,wrist,bilek
+life.body_health,ankle,ayak bileği
+life.body_health,toe,ayak parmağı
+life.body_health,waist,bel
+life.body_health,throat,boğaz
+life.body_health,lung,akciğer
+life.body_health,kidney,böbrek
+life.body_health,spine,omurga
+life.body_health,vein,damar
+life.body_health,tear,gözyaşı
+life.body_health,voice,ses
+life.relationships,man,erkek
+life.relationships,woman,kadın
+life.relationships,boy,oğlan
+life.relationships,girl,kız
+life.relationships,baby,bebek
+life.relationships,child,çocuk
+life.relationships,adult,yetişkin
+life.relationships,elder,yaşlı kişi
+life.relationships,people,insanlar
+life.relationships,person,kişi
+life.relationships,family,aile
+life.relationships,parents,ebeveynler
+life.relationships,brother-in-law,enişte
+life.relationships,orphan,yetim
+life.relationships,widow,dul
+life.relationships,leader,lider
+life.relationships,member,üye
+life.relationships,group,grup
+life.relationships,crowd,kalabalık
+life.relationships,pair of friends,arkadaş çifti
+study.verbs_daily,give,vermek
+study.verbs_daily,take,almak
+study.verbs_daily,make,yapmak
+study.verbs_daily,say,söylemek
+study.verbs_daily,tell,anlatmak
+study.verbs_daily,sit,oturmak
+study.verbs_daily,stand,ayakta durmak
+study.verbs_daily,live,yaşamak
+study.verbs_daily,find,bulmak
+study.verbs_daily,lose,kaybetmek
+study.verbs_daily,keep,saklamak
+study.verbs_daily,bring,getirmek
+study.verbs_daily,show,göstermek
+study.verbs_daily,call,çağırmak
+study.verbs_daily,try,denemek
+study.verbs_daily,use,kullanmak
+study.verbs_daily,change,değiştirmek
+study.verbs_daily,build,inşa etmek
+study.verbs_daily,break,kırmak
+study.verbs_daily,fix,onarmak
+study.verbs_daily,cut,kesmek
+study.verbs_daily,wash,yıkamak
+study.verbs_daily,cook meal,yemek hazırlamak
+study.verbs_daily,eat,yemek
+study.verbs_daily,drink,içmek
+study.verbs_daily,sleep,uyumak
+study.verbs_daily,wake up,uyanmak
+study.verbs_daily,wear,giymek
+study.verbs_daily,open,açmak
+study.verbs_daily,close,kapatmak
+study.verbs_daily,buy,alışveriş yapmak
+study.verbs_daily,pay for,ücretini ödemek
+study.verbs_daily,meet,buluşmak
+study.verbs_daily,visit,ziyaret etmek
+study.verbs_daily,invite,davet etmek
+study.verbs_daily,thank,teşekkür etmek
+study.verbs_daily,love,sevmek
+study.verbs_daily,smile,gülümsemek
+study.verbs_daily,cry,ağlamak
+study.verbs_daily,shout,bağırmak
+study.verbs_daily,whisper,fısıldamak
+study.verbs_daily,teach,öğretmek
+study.verbs_daily,count,saymak
+study.verbs_daily,draw,çizmek
+study.verbs_daily,sweep,süpürmek
+study.verbs_daily,pray,dua etmek
+study.verbs_daily,rest,dinlenmek
+study.verbs_daily,born,doğmuş
+study.verbs_daily,grow up,büyümek
+study.verbs_daily,die,ölmek
+life.produce,grape,üzüm
+life.produce,apple,elma
+life.produce,banana,muz
+life.produce,mango,mango
+life.produce,watermelon,karpuz
+life.produce,melon,kavun
+life.produce,pear,armut
+life.produce,peach,şeftali
+life.produce,plum,erik
+life.produce,fig,incir
+life.produce,pomegranate,nar
+life.produce,strawberry,çilek
+life.produce,guava,guava
+life.produce,papaya,papaya
+life.produce,tomato,domates
+life.produce,potato,patates
+life.produce,eggplant,patlıcan
+life.produce,cauliflower,karnabahar
+life.produce,cabbage,lahana
+life.produce,peas,bezelye
+life.produce,beans,fasulye
+life.produce,okra,bamya
+life.produce,radish,turp
+life.produce,beetroot,pancar
+life.produce,pumpkin,kabak
+life.produce,lettuce,marul
+life.produce,coriander,kişniş
+life.produce,parsley,maydanoz
+life.produce,mint,nane
+life.produce,green chili,yeşil biber
+life.spices_grains,oil,yağ
+life.spices_grains,salt,tuz
+life.spices_grains,black pepper,karabiber
+life.spices_grains,cumin,kimyon
+life.spices_grains,turmeric,zerdeçal
+life.spices_grains,cinnamon,tarçın
+life.spices_grains,cardamom,kardamom
+life.spices_grains,clove,karanfil
+life.spices_grains,vinegar,sirke
+life.spices_grains,lentils,mercimek
+life.spices_grains,chickpeas,nohut
+life.spices_grains,oats,yulaf
+life.spices_grains,semolina,irmik
+life.spices_grains,yeast,maya
+life.spices_grains,baking powder,kabartma tozu
+life.spices_grains,sesame,susam
+life.spices_grains,saffron spice,safran
+life.spices_grains,ginger root,zencefil
+life.spices_grains,garlic clove,sarımsak dişi
+life.spices_grains,cooking oil,yemeklik yağ
+life.clothing,shirt,gömlek
+life.clothing,trousers,pantolon
+life.clothing,dress,elbise
+life.clothing,skirt,etek
+life.clothing,coat,palto
+life.clothing,sweater,kazak
+life.clothing,belt,kemer
+life.clothing,socks,çorap
+life.clothing,shoes,ayakkabı
+life.clothing,sandals,sandalet
+life.clothing,boots,bot
+life.clothing,pocket,cep
+life.clothing,button,düğme
+life.clothing,zipper,fermuar
+life.clothing,sleeve,kol
+life.clothing,collar,yaka
+life.clothing,pajamas,pijama
+life.clothing,traditional dress,geleneksel kıyafet
+life.clothing,headscarf,başörtüsü
+life.clothing,turban,sarık
+life.clothing,cap,kasket
+life.clothing,raincoat,yağmurluk
+life.clothing,gloves clothing,eldiven
+life.clothing,umbrella,şemsiye
+life.clothing,uniform clothing,iş kıyafeti
+home.furniture,sofa bed,çekyat
+home.furniture,bunk bed,ranza
+home.furniture,dressing table,makyaj masası
+home.furniture,wall shelf,duvar rafı
+home.furniture,office chair,ofis koltuğu
+home.furniture,folding chair,katlanır sandalye
+home.furniture,chest,sandık
+home.furniture,screen divider,paravan
+home.house_rooms,dining room,yemek odası
+home.house_rooms,children's room,çocuk odası
+home.house_rooms,prayer room,namaz odası
+home.house_rooms,terrace,teras
+home.house_rooms,porch,sundurma
+home.house_rooms,courtyard,iç avlu
+home.house_rooms,pantry,kiler
+home.house_rooms,stairs,merdiven basamakları
+home.house_rooms,chimney,baca
+home.house_rooms,fence,çit
+home.tools_repair,paint,boya
+home.tools_repair,paint roller,boya silindiri
+home.tools_repair,wire,tel
+home.tools_repair,pipe,boru
+home.tools_repair,tap,musluk
+home.tools_repair,leak,sızıntı
+home.tools_repair,crack,çatlak
+home.tools_repair,hole,delik
+home.tools_repair,tool,alet
+home.tools_repair,measure,ölçmek
+home.tools_repair,tighten,sıkmak
+home.tools_repair,loosen,gevşetmek
+home.tools_repair,paint wall,duvarı boyamak
+home.electronics,earphones,kulaklık
+home.electronics,microphone,mikrofon
+home.electronics,webcam,web kamerası
+home.electronics,hard drive,sabit disk
+home.electronics,wifi,kablosuz ağ
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,dokunmatik ekran
+home.electronics,fan,vantilatör
+home.electronics,air conditioner,klima
+home.electronics,heater,ısıtıcı
+home.electronics,refrigerator,buzdolabı
+home.electronics,microwave,mikrodalga fırın
+home.electronics,vacuum cleaner,elektrik süpürgesi
+home.electronics,water heater,şofben
+home.electronics,electric kettle,elektrikli su ısıtıcısı
+home.electronics,remote battery,kumanda pili
+home.electronics,power cut,elektrik kesintisi
+home.electronics,turn on,açmak
+home.electronics,turn off,kapatmak
+home.electronics,charge,şarj etmek
+home.electronics,plug in,fişe takmak
+life.drinks,cup of tea,bir bardak çay
+life.drinks,cup of water,bir bardak su
+life.drinks,glass,bardak
+life.drinks,bottle,şişe
+life.drinks,jug,sürahi
+life.drinks,straw,pipet
+life.drinks,sugar in tea,çayda şeker
+life.drinks,black tea,siyah çay
+life.drinks,spiced tea,baharatlı çay
+life.drinks,sweet drink,tatlı içecek
+life.drinks,sip,yudum
+life.drinks,quench thirst,susuzluğu gidermek
+life.drinks,pour water,su dökmek
+life.drinks,boiled water,kaynatılmış su
+life.dairy_bakery,paneer,lor peyniri
+life.dairy_bakery,naan,nan
+life.dairy_bakery,roti,yufka ekmek
+life.dairy_bakery,paratha,katmer
+life.dairy_bakery,sandwich,sandviç
+life.dairy_bakery,pizza,pizza
+life.dairy_bakery,cereal,mısır gevreği
+life.dairy_bakery,omelette,omlet
+life.dairy_bakery,boiled egg,haşlanmış yumurta
+life.dairy_bakery,fried egg,sahanda yumurta
+life.dairy_bakery,whipped cream,çırpılmış krema
+life.dairy_bakery,loaf,somun
+life.dairy_bakery,crumb,ekmek içi
+life.dairy_bakery,crust,ekmek kabuğu
+life.meat_fish,rice and chicken,tavuklu pilav
+life.meat_fish,fish curry,balık yemeği
+life.meat_fish,chicken breast,tavuk göğsü
+life.meat_fish,goat meat,keçi eti
+life.meat_fish,sausage,sosis
+life.meat_fish,fresh meat,taze et
+life.meat_fish,fishing net,balık ağı
+life.meat_fish,fishbone,balık kılçığı
+life.meat_fish,egg,yumurta
+life.restaurant,waitress,kadın garson
+life.restaurant,buffet,açık büfe
+life.restaurant,fast food,fast food
+life.restaurant,café,kafe
+life.restaurant,canteen,kantin
+life.restaurant,sweet dish,tatlı yemek
+life.restaurant,spicy food,acılı yemek
+life.restaurant,not spicy,acısız
+life.restaurant,water please,su lütfen
+life.restaurant,the bill please,hesap lütfen
+life.restaurant,enjoy your meal,afiyet olsun
+life.restaurant,I am vegetarian,ben vejetaryenim
+life.restaurant,salt shaker,tuzluk
+life.restaurant,tray,tepsi
+life.personal_care,shaving,tıraş olma
+life.personal_care,brushing teeth,diş fırçalama
+life.personal_care,washing hair,saç yıkama
+life.personal_care,trimming nails,tırnak kesme
+life.personal_care,combing hair,saç tarama
+life.personal_care,ablution,abdest
+life.personal_care,bathroom mirror,banyo aynası
+life.personal_care,bath towel,banyo havlusu
+life.personal_care,hair dryer,saç kurutma makinesi
+life.personal_care,cream,krem
+life.personal_care,henna,kına
+life.personal_care,kohl,sürme
+life.personal_care,oil massage,yağ masajı
+life.medical,sick,hasta
+life.medical,sore throat,boğaz ağrısı
+life.medical,runny nose,burun akıntısı
+life.medical,sneeze,hapşırmak
+life.medical,dizzy,başı dönen
+life.medical,vomit,kusmak
+life.medical,diarrhea,ishal
+life.medical,rash,döküntü
+life.medical,swelling,şişlik
+life.medical,X-ray,röntgen
+life.medical,vaccination,aşı
+life.medical,eye drops,göz damlası
+life.medical,cough syrup,öksürük şurubu
+life.medical,painkiller,ağrı kesici
+life.medical,ointment,merhem
+life.medical,wheelchair,tekerlekli sandalye
+life.medical,crutches,koltuk değneği
+life.medical,health,sağlık
+life.medical,rest,dinlenme
+life.shopping,bargain,pazarlık etmek
+life.shopping,sale,indirim satışı
+life.shopping,brand,marka
+life.shopping,label,etiket
+life.shopping,fresh,taze
+life.shopping,packet,paket
+life.shopping,weigh,tartmak
+life.shopping,scale shop,dükkân terazisi
+life.shopping,try on,denemek
+life.shopping,fitting room,deneme kabini
+life.shopping,return,iade etmek
+life.shopping,refund,para iadesi
+life.shopping,online shopping,çevrimiçi alışveriş
+life.shopping,delivery,teslimat
+life.shopping,order online,çevrimiçi sipariş vermek
+life.shopping,shopping mall,alışveriş merkezi
+life.shopping,grocery store,market
+life.hobbies,reading books,kitap okumak
+life.hobbies,painting pictures,resim yapmak
+life.hobbies,taking photos,fotoğraf çekmek
+life.hobbies,growing plants,bitki yetiştirmek
+life.hobbies,bird watching,kuş gözlemciliği
+life.hobbies,walking in the park,parkta yürüyüş
+life.hobbies,board game,masa oyunu
+life.hobbies,carrom,karom
+life.hobbies,ludo,ludo
+life.hobbies,jigsaw,yapboz
+life.hobbies,embroidery,nakış
+life.hobbies,pottery,çömlekçilik
+life.hobbies,woodwork,ahşap işçiliği
+life.hobbies,storytelling,hikâye anlatma
+life.hobbies,learning languages,dil öğrenme
+life.hobbies,memorizing,ezberleme
+life.hobbies,exploring,keşfetme
