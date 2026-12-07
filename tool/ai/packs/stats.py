@@ -26,7 +26,9 @@ def collect(root):
         shared = sum(1 for k in items if k in en)
         listed = len(items) - shared
         bridged = sum(1 for k in items if k not in en and (k in (p.get('gloss') or {}) or k in (p.get('ar') or {})))
-        rows.append({'code': code, 'words': len(items), 'shared': shared, 'list': listed,
+        qa = p.get('qa') if isinstance(p.get('qa'), dict) else {}
+        rate = f"{100 * qa.get('flagged', 0) / qa['checked']:.1f}% of {qa['checked']}" if qa.get('checked') else '-'
+        rows.append({'code': code, 'words': len(items), 'shared': shared, 'list': listed, 'qa': rate,
                      'gloss': len(p.get('gloss') or {}), 'bridged': bridged})
     return len(en), rows
 
@@ -39,9 +41,9 @@ def render(root):
              f'Updated {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC (written by the pack agent).', '',
              f'- shared concepts (English): **{concepts}**', f'- languages: **{len(rows)}**',
              f'- words in all packs: **{total}**', '',
-             '| language | words | on shared concepts | list words | list words with a bridge (gloss or Arabic) |',
-             '|---|---:|---:|---:|---:|']
-    lines += [f"| {r['code']} | {r['words']} | {r['shared']} | {r['list']} | {r['bridged']} |" for r in rows]
+             '| language | words | on shared concepts | list words | list words with a bridge (gloss or Arabic) | spot-check error rate |',
+             '|---|---:|---:|---:|---:|---:|']
+    lines += [f"| {r['code']} | {r['words']} | {r['shared']} | {r['list']} | {r['bridged']} | {r['qa']} |" for r in rows]
     return '\n'.join(lines) + '\n'
 
 

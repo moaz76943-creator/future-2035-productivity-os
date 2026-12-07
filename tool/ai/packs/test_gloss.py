@@ -250,6 +250,51 @@ class AuditTests(unittest.TestCase):
         self.assertEqual(list(gone), ['a.b.bad'])
         self.assertEqual(pack['items']['a.b.k'], 'کتاب')
 
+class SpotcheckTest(unittest.TestCase):
+    class Fake:
+        def __init__(self, root, bad):
+            self.root, self.bad, self.pack, self.lines = root, bad, None, []
+
+        def load_pack(self, code):
+            return self.pack
+
+        def save_pack(self, code, pack):
+            self.pack = pack
+
+        def critic(self, task, items, drafted_by):
+            return None if self.bad is None else {k for k in self.bad if k in items}
+
+        def log(self, line):
+            self.lines.append(line)
+
+    def make(self, bad):
+        import tempfile
+        agent = self.Fake(tempfile.mkdtemp(), bad)
+        agent.pack = {'items': {f'a.b.w{i}': f'w{i}' for i in range(60)}, 'ar': {'a.b.w1': 'x'}}
+        return agent
+
+    def test_flagged_words_are_quarantined_and_rate_kept(self):
+        import spotcheck
+        agent = self.make({f'a.b.w{i}' for i in range(60)})
+        n = spotcheck.run(agent, {'code': 'xx', 'english': 'Xish'}, {'a.b.w2': 'two'}, n=40)
+        self.assertEqual(n, 40)
+        self.assertEqual(len(agent.pack['items']), 20)
+        self.assertEqual(agent.pack['qa'], {'checked': 40, 'flagged': 40})
+        self.assertEqual(spotcheck.error_rate(agent.pack), 1.0)
+
+    def test_no_critic_changes_nothing_and_small_packs_are_skipped(self):
+        import spotcheck
+        agent = self.make(None)
+        self.assertIsNone(spotcheck.run(agent, {'code': 'xx', 'english': 'X'}, {}, n=40))
+        self.assertEqual(len(agent.pack['items']), 60)
+        agent.pack = {'items': {'a': 'b'}}
+        self.assertEqual(spotcheck.run(agent, {'code': 'xx', 'english': 'X'}, {}, n=40), 0)
+
+    def test_sample_carries_meanings(self):
+        import spotcheck
+        rows = spotcheck.sample({'items': {'a.b.k': 'kitab'}, 'ar': {'a.b.k': 'كتاب'}}, {'a.b.k': 'book'}, 5)
+        self.assertEqual(rows['a.b.k'], {'word': 'kitab', 'en': 'book', 'ar': 'كتاب'})
+
 
 if __name__ == '__main__':
     unittest.main()
