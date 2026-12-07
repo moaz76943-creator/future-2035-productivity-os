@@ -4,7 +4,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 
 | language | words | errors | warnings | example |
 |---|---:|---:|---:|---|
-| fi | 1455 | 0 | 688 | home.appliances.food_processor: duplicate of home.appliances.fi_0151 |
+| fi | 3207 | 0 | 688 | home.appliances.food_processor: duplicate of home.appliances.fi_0151 |
 | it | 4064 | 0 | 673 | home.appliances.it_0133: duplicate of home.appliances.fan |
 | bn | 3836 | 0 | 663 | advanced_topics.society_and_tech.bn_4: longer than 48 characters |
 | kk | 1375 | 0 | 662 | home.appliances.light_bulb: duplicate of home.appliances.kk_0138 |
@@ -60,7 +60,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | wo | 771 | 0 | 24 | home.garden_clean.watering_can: duplicate of home.garden_clean.fence |
 | ca | 737 | 0 | 20 | advanced_topics.society_and_tech.ca_1: longer than 48 characters |
 | haw | 793 | 0 | 20 | home.appliances.stove: duplicate of home.appliances.oven |
-| af | 738 | 0 | 19 | advanced_topics.society_and_tech.af_1: longer than 48 characters |
+| af | 2491 | 0 | 19 | advanced_topics.society_and_tech.af_1: longer than 48 characters |
 | mi | 792 | 0 | 18 | home.appliances.stove: duplicate of home.appliances.oven |
 | hi | 3928 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
 | zu | 802 | 0 | 17 | home.bedroom.bedspread: duplicate of home.bedroom.bed |
@@ -79,16 +79,16 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | ru | 5635 | 0 | 11 | v_ru_02678: longer than 48 characters |
 | uk | 810 | 0 | 11 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | de | 3589 | 0 | 9 | advanced_topics.society_and_tech.de_b2_002: longer than 48 characters |
+| et | 2498 | 0 | 9 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | fil | 2505 | 0 | 9 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | pa | 2398 | 0 | 9 | home.colors.navy: duplicate of home.colors.indigo |
 | as | 749 | 0 | 8 | advanced_topics.society_and_tech.as_2: longer than 48 characters |
 | dv | 738 | 0 | 8 | advanced_topics.society_and_tech.dv_b2_005: longer than 48 characters |
-| et | 742 | 0 | 8 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | lt | 2483 | 0 | 8 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | or | 1591 | 0 | 8 | home.colors.navy: duplicate of home.colors.indigo |
 | el | 5642 | 0 | 7 | advanced_topics.society_and_tech.el_b2_002: longer than 48 characters |
 | fr | 3188 | 0 | 7 | basics.numbers_and_time.general.fr_0808: punctuation at the edge |
-| gl | 741 | 0 | 7 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
+| gl | 2493 | 0 | 7 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ln | 735 | 0 | 7 | life.body_health.hand: duplicate of life.body_health.arm |
 | te | 2907 | 0 | 7 | home.bedroom.duvet: duplicate of home.bedroom.blanket |
 | eu | 753 | 0 | 6 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
@@ -106,7 +106,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | sq | 720 | 0 | 5 | home.kitchen.mug: duplicate of home.kitchen.cup |
 | cy | 736 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | gu | 2499 | 0 | 4 | home.kitchen.strainer: duplicate of home.kitchen.colander |
-| lv | 913 | 0 | 4 | home.garden_clean.shovel: duplicate of home.garden_clean.broom |
+| lv | 2669 | 0 | 4 | home.garden_clean.shovel: duplicate of home.garden_clean.broom |
 | mk | 724 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ml | 2486 | 0 | 4 | life.food_drink.soup: duplicate of life.food_drink.broth |
 | nb | 2488 | 0 | 4 | home.appliances.oven: duplicate of home.appliances.heater |
