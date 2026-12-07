@@ -1,0 +1,1812 @@
+branch,en,is
+home.furniture,chair,stóll
+home.furniture,table,borð
+home.furniture,sofa,sófi
+home.furniture,bed,rúm
+home.furniture,wardrobe,fataskápur
+home.furniture,bookshelf,bókahilla
+home.furniture,desk,skrifborð
+home.furniture,drawer,skúffa
+home.furniture,stool,kollur
+home.furniture,armchair,hægindastóll
+home.furniture,cabinet,skápur
+home.furniture,shelf,hilla
+home.furniture,dining table,borðstofuborð
+home.furniture,coffee table,sófaborð
+home.furniture,mirror,spegill
+home.furniture,carpet,teppi
+home.furniture,curtain,gluggatjald
+home.furniture,cushion,púði
+home.furniture,bench,bekkur
+home.furniture,cupboard,eldhússkápur
+home.furniture,crib,vagga
+home.furniture,hanger,herðatré
+home.furniture,shoe rack,skógrind
+home.furniture,nightstand,náttborð
+home.house_rooms,living room,stofa
+home.house_rooms,bedroom,svefnherbergi
+home.house_rooms,kitchen,eldhús
+home.house_rooms,bathroom,baðherbergi
+home.house_rooms,toilet,salerni
+home.house_rooms,hall,salur
+home.house_rooms,balcony,svalir
+home.house_rooms,garage,bílskúr
+home.house_rooms,attic,háaloft
+home.house_rooms,basement,kjallari
+home.house_rooms,roof,þak
+home.house_rooms,corridor,gangur
+home.house_rooms,staircase,stigi
+home.house_rooms,yard,húsagarður
+home.house_rooms,garden,garður
+home.house_rooms,guest room,gestaherbergi
+home.house_rooms,study room,vinnuherbergi
+home.house_rooms,storeroom,geymsla
+home.house_rooms,laundry room,þvottahús
+home.house_rooms,entrance,inngangur
+home.house_rooms,ceiling,loft
+home.house_rooms,floor,gólf
+home.house_rooms,wall,veggur
+home.house_rooms,window sill,gluggakista
+home.tools_repair,hammer,hamar
+home.tools_repair,screwdriver,skrúfjárn
+home.tools_repair,wrench,skiptilykill
+home.tools_repair,pliers,töng
+home.tools_repair,saw,sög
+home.tools_repair,drill,borvél
+home.tools_repair,nail,nagli
+home.tools_repair,screw,skrúfa
+home.tools_repair,bolt,bolti
+home.tools_repair,nut,skrúfró
+home.tools_repair,ladder,tréstigi
+home.tools_repair,toolbox,verkfærakassi
+home.tools_repair,tape measure,málband
+home.tools_repair,glue,lím
+home.tools_repair,paintbrush,málningarpensill
+home.tools_repair,sandpaper,sandpappír
+home.tools_repair,spirit level,hallamál
+home.tools_repair,flashlight,vasaljós
+home.tools_repair,extension cord,framlengingarsnúra
+home.tools_repair,spanner,gafflalykill
+home.tools_repair,chisel,meitill
+home.tools_repair,shovel,skófla
+home.tools_repair,rope,reipi
+home.tools_repair,repair,viðgerð
+home.electronics,television,sjónvarp
+home.electronics,remote control,fjarstýring
+home.electronics,computer,tölva
+home.electronics,laptop,fartölva
+home.electronics,tablet,spjaldtölva
+home.electronics,mobile phone,farsími
+home.electronics,charger,hleðslutæki
+home.electronics,battery,rafhlaða
+home.electronics,headset,heyrnartól með hljóðnema
+home.electronics,keyboard,lyklaborð
+home.electronics,computer mouse,mús
+home.electronics,monitor,tölvuskjár
+home.electronics,printer,prentari
+home.electronics,camera,myndavél
+home.electronics,router,beinir
+home.electronics,cable,snúra
+home.electronics,plug,kló
+home.electronics,socket,innstunga
+home.electronics,switch,rofi
+home.electronics,power bank,hleðslubanki
+home.electronics,speaker,hátalari
+home.electronics,display,skjár
+home.electronics,flash drive,minnislykill
+home.electronics,smart watch,snjallúr
+home.bedding_laundry,pillow,koddi
+home.bedding_laundry,blanket,teppi
+home.bedding_laundry,bed sheet,lak
+home.bedding_laundry,mattress,dýna
+home.bedding_laundry,quilt,sæng
+home.bedding_laundry,pillowcase,koddaver
+home.bedding_laundry,duvet,dúnsæng
+home.bedding_laundry,detergent,þvottaefni
+home.bedding_laundry,washing machine,þvottavél
+home.bedding_laundry,clothesline,þvottasnúra
+home.bedding_laundry,clothes peg,þvottaklemma
+home.bedding_laundry,iron,straujárn
+home.bedding_laundry,ironing board,strauborð
+home.bedding_laundry,laundry basket,þvottakarfa
+home.bedding_laundry,fabric softener,mýkingarefni
+home.bedding_laundry,stain,blettur
+home.bedding_laundry,dryer,þurrkari
+home.bedding_laundry,folded clothes,samanbrotin föt
+home.bedding_laundry,bed cover,rúmteppi
+home.bedding_laundry,prayer mat,bænamotta
+home.cooking_tools,pot,pottur
+home.cooking_tools,pan,panna
+home.cooking_tools,frying pan,steikarpanna
+home.cooking_tools,kettle,ketill
+home.cooking_tools,ladle,sleif
+home.cooking_tools,spatula,spaði
+home.cooking_tools,whisk,þeytari
+home.cooking_tools,grater,rifjárn
+home.cooking_tools,colander,sigti
+home.cooking_tools,cutting board,skurðarbretti
+home.cooking_tools,rolling pin,kökukefli
+home.cooking_tools,measuring cup,málbolli
+home.cooking_tools,pressure cooker,hraðsuðupottur
+home.cooking_tools,teapot,tekanna
+home.cooking_tools,tongs,töng
+home.cooking_tools,peeler,flysjari
+home.cooking_tools,baking tray,bökunarplata
+home.cooking_tools,lid,lok
+home.cooking_tools,mortar and pestle,mortél
+home.cooking_tools,oven mitt,ofnhanski
+home.cooking_tools,blender,blandari
+home.cooking_tools,strainer,sía
+home.cooking_tools,apron,svunta
+home.doors_windows,door,hurð
+home.doors_windows,window,gluggi
+home.doors_windows,handle,handfang
+home.doors_windows,lock,lás
+home.doors_windows,key,lykill
+home.doors_windows,doorbell,dyrabjalla
+home.doors_windows,hinge,löm
+home.doors_windows,gate,hlið
+home.doors_windows,glass,gler
+home.doors_windows,curtain rod,gardínustöng
+home.doors_windows,shutter,gluggahleri
+home.doors_windows,doorway,dyragátt
+home.doors_windows,frame,rammi
+home.doors_windows,screen door,flugnahurð
+home.doors_windows,blinds,rimlatjald
+home.doors_windows,peephole,kíkir í hurð
+home.doors_windows,latch,slagbrandur
+home.doors_windows,knock,bank
+home.decor_light,lamp,lampi
+home.decor_light,light bulb,ljósapera
+home.decor_light,chandelier,ljósakróna
+home.decor_light,candle,kerti
+home.decor_light,vase,blómavasi
+home.decor_light,picture frame,myndarammi
+home.decor_light,painting,málverk
+home.decor_light,wallpaper,veggfóður
+home.decor_light,clock,klukka
+home.decor_light,rug,motta
+home.decor_light,flower pot,blómapottur
+home.decor_light,night light,náttljós
+home.decor_light,lantern,ljósker
+home.decor_light,shade,lampaskermur
+home.decor_light,ornament,skraut
+home.decor_light,sunlight,sólskin
+home.decor_light,shadow,skuggi
+home.decor_light,bright,bjartur
+home.decor_light,dim,dauft
+life.drinks,water,vatn
+life.drinks,juice,safi
+life.drinks,tea,te
+life.drinks,coffee,kaffi
+life.drinks,milk,mjólk
+life.drinks,lemonade,límonaði
+life.drinks,orange juice,appelsínusafi
+life.drinks,apple juice,eplasafi
+life.drinks,mineral water,sódavatn
+life.drinks,sparkling water,freyðivatn
+life.drinks,soda,gosdrykkur
+life.drinks,smoothie,smoothie
+life.drinks,milkshake,mjólkurhristingur
+life.drinks,green tea,grænt te
+life.drinks,mint tea,myntute
+life.drinks,hot chocolate,heitt súkkulaði
+life.drinks,buttermilk,súrmjólk
+life.drinks,yogurt drink,drykkjarjógúrt
+life.drinks,coconut water,kókosvatn
+life.drinks,pomegranate juice,granateplasafi
+life.drinks,carrot juice,gulrótarsafi
+life.drinks,ice,klaki
+life.drinks,cold drink,kaldur drykkur
+life.drinks,hot drink,heitur drykkur
+life.drinks,thirsty,þyrstur
+life.dairy_bakery,bread,brauð
+life.dairy_bakery,butter,smjör
+life.dairy_bakery,cheese,ostur
+life.dairy_bakery,yogurt,jógúrt
+life.dairy_bakery,cream,rjómi
+life.dairy_bakery,cake,kaka
+life.dairy_bakery,biscuit,kex
+life.dairy_bakery,toast,ristað brauð
+life.dairy_bakery,bun,bolla
+life.dairy_bakery,croissant,smjördeigshorn
+life.dairy_bakery,flour,hveiti
+life.dairy_bakery,dough,deig
+life.dairy_bakery,bakery,bakarí
+life.dairy_bakery,pie,baka
+life.dairy_bakery,muffin,múffa
+life.dairy_bakery,baguette,snittubrauð
+life.dairy_bakery,flatbread,flatbrauð
+life.dairy_bakery,fresh cheese,nýr ostur
+life.dairy_bakery,ghee,skýrt smjör
+life.dairy_bakery,cream cheese,rjómaostur
+life.dairy_bakery,sliced bread,brauðsneiðar
+life.dairy_bakery,whole wheat bread,heilhveitibrauð
+life.dairy_bakery,egg,egg
+life.dairy_bakery,baked,bakaður
+life.meat_fish,chicken,kjúklingur
+life.meat_fish,beef,nautakjöt
+life.meat_fish,lamb,lambakjöt
+life.meat_fish,mutton,kindakjöt
+life.meat_fish,fish,fiskur
+life.meat_fish,shrimp,rækja
+life.meat_fish,tuna,túnfiskur
+life.meat_fish,salmon,lax
+life.meat_fish,minced meat,hakk
+life.meat_fish,meatball,kjötbolla
+life.meat_fish,kebab,kebab
+life.meat_fish,grilled chicken,grillaður kjúklingur
+life.meat_fish,roast,ofnsteik
+life.meat_fish,steak,nautasteik
+life.meat_fish,liver,lifur
+life.meat_fish,turkey,kalkúnn
+life.meat_fish,sardine,sardína
+life.meat_fish,crab,krabbi
+life.meat_fish,fish fillet,fiskflak
+life.meat_fish,bone broth,beinasoð
+life.meat_fish,halal meat,hallal kjöt
+life.meat_fish,fresh fish,ferskur fiskur
+life.meat_fish,frozen meat,frosið kjöt
+life.meat_fish,butcher,slátrari
+life.sweets_snacks,chocolate,súkkulaði
+life.sweets_snacks,candy,sælgæti
+life.sweets_snacks,ice cream,rjómaís
+life.sweets_snacks,cookie,smákaka
+life.sweets_snacks,chips,franskar flögur
+life.sweets_snacks,popcorn,popp
+life.sweets_snacks,nuts,hnetur
+life.sweets_snacks,almond,möndla
+life.sweets_snacks,peanut,jarðhneta
+life.sweets_snacks,cashew,kasjúhneta
+life.sweets_snacks,raisin,rúsína
+life.sweets_snacks,dates,döðlur
+life.sweets_snacks,honey,hunang
+life.sweets_snacks,jam,sulta
+life.sweets_snacks,pudding,búðingur
+life.sweets_snacks,sweet,sætindi
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,kleinuhringur
+life.sweets_snacks,dried fruit,þurrkaðir ávextir
+life.sweets_snacks,granola,múslí
+life.sweets_snacks,pancake,pönnukaka
+life.sweets_snacks,snack,snarl
+life.sweets_snacks,sugar,sykur
+life.sweets_snacks,sweetness,sætleiki
+life.sweets_snacks,dessert,eftirréttur
+life.cooking_methods,boil,sjóða
+life.cooking_methods,fry,steikja
+life.cooking_methods,bake,baka í ofni
+life.cooking_methods,grill,grilla
+life.cooking_methods,steam,gufusjóða
+life.cooking_methods,roast,ofnsteikja
+life.cooking_methods,stir,hræra
+life.cooking_methods,chop,saxa
+life.cooking_methods,slice,skera í sneiðar
+life.cooking_methods,peel,afhýða
+life.cooking_methods,mix,blanda
+life.cooking_methods,knead,hnoða
+life.cooking_methods,pour,hella
+life.cooking_methods,season,krydda
+life.cooking_methods,wash vegetables,þvo grænmeti
+life.cooking_methods,cook,elda
+life.cooking_methods,heat,hita
+life.cooking_methods,cool down,kæla
+life.cooking_methods,taste,smakka
+life.cooking_methods,serve,bera fram
+life.cooking_methods,stew,krauma
+life.cooking_methods,sprinkle,strá
+life.cooking_methods,cut into cubes,skera í teninga
+life.cooking_methods,cooked,eldaður
+life.restaurant,restaurant,veitingahús
+life.restaurant,menu,matseðill
+life.restaurant,waiter,þjónn
+life.restaurant,bill,reikningur
+life.restaurant,table for two,borð fyrir tvo
+life.restaurant,order,panta
+life.restaurant,breakfast,morgunmatur
+life.restaurant,lunch,hádegismatur
+life.restaurant,dinner,kvöldmatur
+life.restaurant,starter,forréttur
+life.restaurant,main course,aðalréttur
+life.restaurant,tip,þjórfé
+life.restaurant,napkin,servíetta
+life.restaurant,plate,diskur
+life.restaurant,fork,gaffall
+life.restaurant,spoon,skeið
+life.restaurant,knife,hnífur
+life.restaurant,cup,bolli
+life.restaurant,bowl,skál
+life.restaurant,reservation,borðapöntun
+life.restaurant,delicious,ljúffengur
+life.restaurant,hungry,svangur
+life.restaurant,full,saddur
+life.restaurant,takeaway,take away
+life.restaurant,chef,kokkur
+life.personal_care,soap,sápa
+life.personal_care,shampoo,sjampó
+life.personal_care,toothbrush,tannbursti
+life.personal_care,toothpaste,tannkrem
+life.personal_care,towel,handklæði
+life.personal_care,comb,greiða
+life.personal_care,razor,rakvél
+life.personal_care,perfume,ilmvatn
+life.personal_care,lotion,húðkrem
+life.personal_care,sunscreen,sólarvörn
+life.personal_care,nail clipper,naglaklippur
+life.personal_care,tissue,pappírsþurrka
+life.personal_care,deodorant,svitalyktareyðir
+life.personal_care,hair oil,hárolía
+life.personal_care,cotton,bómull
+life.personal_care,mouthwash,munnskol
+life.personal_care,miswak,miswak
+life.personal_care,face wash,andlitshreinsir
+life.personal_care,hand wash,handsápa
+life.personal_care,bath,bað
+life.personal_care,haircut,klipping
+life.personal_care,beard,skegg
+life.personal_care,clean hands,handþvottur
+life.personal_care,hygiene,hreinlæti
+life.personal_care,mirror,spegill
+life.medical,medicine,lyf
+life.medical,tablet,tafla
+life.medical,syrup,síróp
+life.medical,injection,sprauta
+life.medical,bandage,sárabindi
+life.medical,thermometer,hitamælir
+life.medical,fever,hiti
+life.medical,cough,hósti
+life.medical,cold,kvef
+life.medical,headache,höfuðverkur
+life.medical,stomachache,magaverkur
+life.medical,toothache,tannpína
+life.medical,pain,verkur
+life.medical,wound,sár
+life.medical,first aid,skyndihjálp
+life.medical,ambulance,sjúkrabíll
+life.medical,pharmacy,apótek
+life.medical,nurse,hjúkrunarfræðingur
+life.medical,dentist,tannlæknir
+life.medical,patient,sjúklingur
+life.medical,prescription,lyfseðill
+life.medical,surgery,aðgerð
+life.medical,recovery,bati
+life.medical,healthy,heilbrigður
+life.personality,kind,góðhjartaður
+life.personality,honest,heiðarlegur
+life.personality,brave,hugrakkur
+life.personality,patient,þolinmóður
+life.personality,polite,kurteis
+life.personality,generous,rausnarlegur
+life.personality,funny,fyndinn
+life.personality,smart,klár
+life.personality,shy,feiminn
+life.personality,lazy,latur
+life.personality,hardworking,duglegur
+life.personality,calm,rólegur
+life.personality,curious,forvitinn
+life.personality,careful,varkár
+life.personality,creative,skapandi
+life.personality,modest,hógvær
+life.personality,trustworthy,áreiðanlegur
+life.personality,friendly,vingjarnlegur
+life.personality,determined,ákveðinn
+life.personality,grateful,þakklátur
+life.personality,stubborn,þrjóskur
+life.personality,responsible,ábyrgur
+life.personality,selfish,eigingjarn
+life.personality,cheerful,glaður
+life.relationships,friend,vinur
+life.relationships,neighbor,nágranni
+life.relationships,colleague,samstarfsmaður
+life.relationships,classmate,bekkjarfélagi
+life.relationships,teacher,kennari
+life.relationships,guest,gestur
+life.relationships,host,gestgjafi
+life.relationships,relative,ættingi
+life.relationships,cousin,systkinabarn
+life.relationships,uncle,frændi
+life.relationships,aunt,frænka
+life.relationships,grandfather,afi
+life.relationships,grandmother,amma
+life.relationships,nephew,bróðursonur
+life.relationships,niece,bróðurdóttir
+life.relationships,twin,tvíburi
+life.relationships,husband,eiginmaður
+life.relationships,wife,eiginkona
+life.relationships,in-laws,tengdafólk
+life.relationships,stranger,ókunnugur
+life.relationships,community,samfélag
+life.relationships,trust,traust
+life.relationships,help,hjálp
+life.relationships,visit,heimsókn
+life.relationships,promise,loforð
+life.shopping,shop,búð
+life.shopping,market,markaður
+life.shopping,supermarket,stórmarkaður
+life.shopping,price,verð
+life.shopping,discount,afsláttur
+life.shopping,cash,reiðufé
+life.shopping,credit card,kreditkort
+life.shopping,receipt,kvittun
+life.shopping,basket,karfa
+life.shopping,shopping cart,innkaupakerra
+life.shopping,cashier,gjaldkeri
+life.shopping,customer,viðskiptavinur
+life.shopping,seller,seljandi
+life.shopping,buy,kaupa
+life.shopping,sell,selja
+life.shopping,pay,borga
+life.shopping,change,afgangur
+life.shopping,expensive,dýr
+life.shopping,cheap,ódýr
+life.shopping,size,stærð
+life.shopping,fit,passa
+life.shopping,bag,taska
+life.shopping,shopping list,innkaupalisti
+life.shopping,open,opið
+life.shopping,closed,lokað
+life.hobbies,reading,bóklestur
+life.hobbies,drawing,teikning
+life.hobbies,painting,málun
+life.hobbies,photography,ljósmyndun
+life.hobbies,gardening,garðyrkja
+life.hobbies,cooking,matargerð
+life.hobbies,fishing,veiði
+life.hobbies,hiking,gönguferðir
+life.hobbies,cycling,hjólreiðar
+life.hobbies,swimming,sund
+life.hobbies,chess,skák
+life.hobbies,puzzle,þraut
+life.hobbies,collecting,söfnun
+life.hobbies,knitting,prjón
+life.hobbies,sewing,saumaskapur
+life.hobbies,writing,skrift
+life.hobbies,calligraphy,skrautskrift
+life.hobbies,travel,ferðalög
+life.hobbies,camping,útilega
+life.hobbies,football,fótbolti
+life.hobbies,cricket,krikket
+life.hobbies,badminton,badminton
+life.hobbies,volunteering,sjálfboðastarf
+life.hobbies,learning,nám
+life.kids_play,toy,leikfang
+life.kids_play,ball,bolti
+life.kids_play,doll,dúkka
+life.kids_play,puzzle piece,púslbiti
+life.kids_play,building blocks,byggingarkubbar
+life.kids_play,slide,rennibraut
+life.kids_play,swing,róla
+life.kids_play,playground,leikvöllur
+life.kids_play,kite,flugdreki
+life.kids_play,balloon,blaðra
+life.kids_play,crayon,vaxlitur
+life.kids_play,coloring book,litabók
+life.kids_play,story,saga
+life.kids_play,hide and seek,feluleikur
+life.kids_play,jump rope,sippuband
+life.kids_play,marbles,marmarakúlur
+life.kids_play,toy car,leikfangabíll
+life.kids_play,sandbox,sandkassi
+life.kids_play,bicycle,reiðhjól
+life.kids_play,play,leika
+life.kids_play,laugh,hlæja
+life.kids_play,race,kapphlaup
+life.kids_play,game,leikur
+life.kids_play,team,lið
+life.appearance,tall,hávaxinn
+life.appearance,short,lágvaxinn
+life.appearance,thin,grannur
+life.appearance,strong,sterkur
+life.appearance,young,ungur
+life.appearance,old,gamall
+life.appearance,beautiful,fallegur
+life.appearance,handsome,myndarlegur
+life.appearance,neat,snyrtilegur
+life.appearance,black hair,svart hár
+life.appearance,long hair,sítt hár
+life.appearance,curly hair,krullað hár
+life.appearance,brown eyes,brún augu
+life.appearance,smile,bros
+life.appearance,glasses,gleraugu
+life.appearance,hat,hattur
+life.appearance,scarf,trefill
+life.appearance,clean clothes,hrein föt
+life.appearance,pale,fölur
+life.appearance,tanned,sólbrúnn
+life.appearance,wrinkle,hrukka
+life.appearance,face,andlit
+life.appearance,height,hæð
+life.appearance,weight,þyngd
+life.senses,sight,sjón
+life.senses,hearing,heyrn
+life.senses,smell,lykt
+life.senses,taste,bragð
+life.senses,touch,snerting
+life.senses,see,sjá
+life.senses,hear,heyra
+life.senses,feel,finna
+life.senses,loud noise,hávaði
+life.senses,silence,þögn
+life.senses,sweet taste,sætt bragð
+life.senses,bitter,bitur
+life.senses,salty,saltur
+life.senses,sour taste,súrt bragð
+life.senses,soft,mjúkur
+life.senses,rough,grófur
+life.senses,smooth,sléttur
+life.senses,hot,heitur
+life.senses,cold,kaldur
+life.senses,fragrant,ilmandi
+life.senses,bright light,skært ljós
+life.senses,sound,hljóð
+life.senses,color,litur
+life.senses,blurry,óskýr
+study.subjects,mathematics,stærðfræði
+study.subjects,science,náttúrufræði
+study.subjects,physics,eðlisfræði
+study.subjects,chemistry,efnafræði
+study.subjects,biology,líffræði
+study.subjects,history,saga
+study.subjects,geography,landafræði
+study.subjects,language,tungumál
+study.subjects,literature,bókmenntir
+study.subjects,grammar,málfræði
+study.subjects,art,list
+study.subjects,physical education,íþróttir
+study.subjects,computer science,tölvunarfræði
+study.subjects,economics,hagfræði
+study.subjects,philosophy,heimspeki
+study.subjects,psychology,sálfræði
+study.subjects,medicine,læknisfræði
+study.subjects,engineering,verkfræði
+study.subjects,law,lögfræði
+study.subjects,astronomy,stjörnufræði
+study.subjects,handwriting,rithönd
+study.subjects,reading,lestur
+study.subjects,spelling,stafsetning
+study.subjects,subject,námsgrein
+study.math,number,tala
+study.math,addition,samlagning
+study.math,subtraction,frádráttur
+study.math,multiplication,margföldun
+study.math,division,deiling
+study.math,fraction,brot
+study.math,decimal,tugabrot
+study.math,percentage,prósenta
+study.math,equation,jafna
+study.math,angle,horn
+study.math,triangle,þríhyrningur
+study.math,square,ferningur
+study.math,circle,hringur
+study.math,rectangle,rétthyrningur
+study.math,line,lína
+study.math,area,flatarmál
+study.math,perimeter,ummál
+study.math,volume,rúmmál
+study.math,average,meðaltal
+study.math,zero,núll
+study.math,even number,jöfn tala
+study.math,odd number,oddatala
+study.math,total,samtals
+study.math,calculate,reikna
+study.science_lab,experiment,tilraun
+study.science_lab,microscope,smásjá
+study.science_lab,test tube,tilraunaglas
+study.science_lab,beaker,bikarglas
+study.science_lab,magnet,segull
+study.science_lab,atom,atóm
+study.science_lab,molecule,sameind
+study.science_lab,energy,orka
+study.science_lab,force,kraftur
+study.science_lab,gravity,þyngdarafl
+study.science_lab,electricity,rafmagn
+study.science_lab,circuit,rafrás
+study.science_lab,temperature,hitastig
+study.science_lab,measurement,mæling
+study.science_lab,scale,kvarði
+study.science_lab,result,niðurstaða
+study.science_lab,hypothesis,tilgáta
+study.science_lab,observation,athugun
+study.science_lab,liquid,vökvi
+study.science_lab,solid,fast efni
+study.science_lab,gas,gas
+study.science_lab,oxygen,súrefni
+study.science_lab,cell,fruma
+study.science_lab,laboratory,rannsóknarstofa
+study.computing,program,forrit
+study.computing,software,hugbúnaður
+study.computing,hardware,vélbúnaður
+study.computing,file,skrá
+study.computing,folder,mappa
+study.computing,password,lykilorð
+study.computing,internet,internet
+study.computing,website,vefsíða
+study.computing,email,tölvupóstur
+study.computing,download,niðurhala
+study.computing,upload,hlaða upp
+study.computing,search,leit
+study.computing,click,smella
+study.computing,data,gögn
+study.computing,code,kóði
+study.computing,application,smáforrit
+study.computing,network,net
+study.computing,virus,veira
+study.computing,backup,öryggisafrit
+study.computing,update,uppfærsla
+study.computing,account,reikningur
+study.computing,link,tengill
+study.computing,save,vista
+study.computing,delete,eyða
+study.phone_comm,phone call,símtal
+study.phone_comm,message,skilaboð
+study.phone_comm,text message,smáskilaboð
+study.phone_comm,contact,tengiliður
+study.phone_comm,phone number,símanúmer
+study.phone_comm,signal,merki
+study.phone_comm,voicemail,talhólf
+study.phone_comm,video call,myndsímtal
+study.phone_comm,ring,hringja
+study.phone_comm,answer the phone,svara í símann
+study.phone_comm,hang up,leggja á
+study.phone_comm,busy line,á tali
+study.phone_comm,wrong number,rangt númer
+study.phone_comm,speak slowly,talaðu hægt
+study.phone_comm,repeat please,endurtaktu
+study.phone_comm,call back,hringja til baka
+study.phone_comm,leave a message,skilja eftir skilaboð
+study.phone_comm,send,senda
+study.phone_comm,receive,fá
+study.phone_comm,attachment,viðhengi
+study.phone_comm,reply,svara
+study.phone_comm,forward,áframsenda
+study.phone_comm,notification,tilkynning
+study.phone_comm,online,nettengdur
+study.adverbs,always,alltaf
+study.adverbs,never,aldrei
+study.adverbs,sometimes,stundum
+study.adverbs,often,oft
+study.adverbs,usually,venjulega
+study.adverbs,rarely,sjaldan
+study.adverbs,now,núna
+study.adverbs,soon,bráðum
+study.adverbs,already,þegar
+study.adverbs,yet,ennþá
+study.adverbs,again,aftur
+study.adverbs,together,saman
+study.adverbs,quickly,hratt
+study.adverbs,slowly,hægt
+study.adverbs,carefully,vandlega
+study.adverbs,well,vel
+study.adverbs,very,mjög
+study.adverbs,too,of
+study.adverbs,almost,næstum
+study.adverbs,only,aðeins
+study.adverbs,here,hér
+study.adverbs,there,þar
+study.adverbs,everywhere,alls staðar
+study.adverbs,today,í dag
+study.adverbs,tomorrow,á morgun
+study.adverbs,yesterday,í gær
+study.prepositions,in,í
+study.prepositions,on,á
+study.prepositions,under,undir
+study.prepositions,above,fyrir ofan
+study.prepositions,between,milli
+study.prepositions,behind,á bak við
+study.prepositions,in front of,fyrir framan
+study.prepositions,next to,við hliðina á
+study.prepositions,near,nálægt
+study.prepositions,inside,inni í
+study.prepositions,outside,úti
+study.prepositions,with,með
+study.prepositions,without,án
+study.prepositions,from,frá
+study.prepositions,to,til
+study.prepositions,for,fyrir
+study.prepositions,about,um
+study.prepositions,before,áður en
+study.prepositions,after,eftir
+study.prepositions,during,meðan á
+study.prepositions,until,þar til
+study.prepositions,across,yfir
+study.prepositions,through,í gegnum
+study.prepositions,towards,í átt að
+study.prepositions,around,í kringum
+study.verbs_motion,go,fara
+study.verbs_motion,come,koma
+study.verbs_motion,walk,ganga
+study.verbs_motion,run,hlaupa
+study.verbs_motion,jump,stökkva
+study.verbs_motion,climb,klifra
+study.verbs_motion,enter,ganga inn
+study.verbs_motion,leave,yfirgefa
+study.verbs_motion,arrive,koma á áfangastað
+study.verbs_motion,return,snúa aftur
+study.verbs_motion,turn,beygja
+study.verbs_motion,stop,stoppa
+study.verbs_motion,follow,fylgja
+study.verbs_motion,go across,fara yfir
+study.verbs_motion,fall,detta
+study.verbs_motion,rise,rísa
+study.verbs_motion,move,hreyfa
+study.verbs_motion,travel,ferðast
+study.verbs_motion,fly,fljúga
+study.verbs_motion,swim,synda
+study.verbs_motion,ride,ríða
+study.verbs_motion,drive,aka
+study.verbs_motion,carry,bera
+study.verbs_motion,push,ýta
+study.verbs_motion,pull,toga
+study.verbs_mind,think,hugsa
+study.verbs_mind,know,vita
+study.verbs_mind,understand,skilja
+study.verbs_mind,remember,muna
+study.verbs_mind,forget,gleyma
+study.verbs_mind,believe,trúa
+study.verbs_mind,decide,ákveða
+study.verbs_mind,imagine,ímynda sér
+study.verbs_mind,learn,læra
+study.verbs_mind,wonder,undrast
+study.verbs_mind,guess,giska
+study.verbs_mind,doubt,efast
+study.verbs_mind,hope,vona
+study.verbs_mind,want,vilja
+study.verbs_mind,need,þurfa
+study.verbs_mind,like,líka við
+study.verbs_mind,prefer,kjósa frekar
+study.verbs_mind,choose,velja
+study.verbs_mind,agree,samþykkja
+study.verbs_mind,disagree,vera ósammála
+study.verbs_mind,focus,beina athyglinni
+study.verbs_mind,notice,taka eftir
+study.verbs_mind,realize,átta sig á
+study.verbs_mind,consider,íhuga
+study.business,company,fyrirtæki
+study.business,manager,framkvæmdastjóri
+study.business,employee,starfsmaður
+study.business,salary,laun
+study.business,contract,samningur
+study.business,customer service,þjónustuver
+study.business,profit,hagnaður
+study.business,price list,verðlisti
+study.business,invoice,reikningur
+study.business,meeting room,fundarherbergi
+study.business,project,verkefni
+study.business,deadline,frestur
+study.business,budget,fjárhagsáætlun
+study.business,client,skjólstæðingur
+study.business,partner,samstarfsaðili
+study.business,market,markaður
+study.business,product,vara
+study.business,service,þjónusta
+study.business,report,skýrsla
+study.business,goal,markmið
+study.business,team leader,liðsstjóri
+study.business,interview,viðtal
+study.business,resume,ferilskrá
+study.business,trade,viðskipti
+study.documents,document,skjal
+study.documents,form,eyðublað
+study.documents,signature,undirskrift
+study.documents,passport,vegabréf
+study.documents,identity card,nafnskírteini
+study.documents,certificate,vottorð
+study.documents,letter,bréf
+study.documents,envelope,umslag
+study.documents,stamp,frímerki
+study.documents,copy,afrit
+study.documents,original,frumrit
+study.documents,application form,umsóknareyðublað
+study.documents,address,heimilisfang
+study.documents,year of birth,fæðingarár
+study.documents,name,nafn
+study.documents,page,blaðsíða
+study.documents,folder,mappa
+study.documents,paper,pappír
+study.documents,pen,penni
+study.documents,print,prenta
+study.documents,scan,skanna
+study.documents,fill in,fylla út
+study.documents,sign,skrifa undir
+study.documents,file,skrá
+study.media_news,news,fréttir
+study.media_news,newspaper,dagblað
+study.media_news,magazine,tímarit
+study.media_news,radio,útvarp
+study.media_news,television channel,sjónvarpsstöð
+study.media_news,headline,fyrirsögn
+study.media_news,article,grein
+study.media_news,report,fréttaskýring
+study.media_news,journalist,blaðamaður
+study.media_news,interview,viðtal
+study.media_news,documentary,heimildarmynd
+study.media_news,weather forecast,veðurspá
+study.media_news,advertisement,auglýsing
+study.media_news,source,heimild
+study.media_news,fact,staðreynd
+study.media_news,opinion,skoðun
+study.media_news,channel,rás
+study.media_news,podcast,hlaðvarp
+study.media_news,video,myndband
+study.media_news,photo,ljósmynd
+study.media_news,subscribe,gerast áskrifandi
+study.media_news,publish,gefa út
+study.media_news,read the news,lesa fréttir
+study.media_news,watch,horfa
+study.media_news,broadcast,útvarpa
+study.language_learning,word,orð
+study.language_learning,sentence,setning
+study.language_learning,letter,bókstafur
+study.language_learning,alphabet,stafróf
+study.language_learning,pronunciation,framburður
+study.language_learning,meaning,merking
+study.language_learning,translation,þýðing
+study.language_learning,dictionary,orðabók
+study.language_learning,vocabulary,orðaforði
+study.language_learning,conversation,samtal
+study.language_learning,question,spurning
+study.language_learning,answer,svar
+study.language_learning,example,dæmi
+study.language_learning,mistake,villa
+study.language_learning,correct,leiðrétta
+study.language_learning,practice,æfing
+study.language_learning,lesson,kennslustund
+study.language_learning,accent,hreimur
+study.language_learning,native speaker,móðurmálsmælandi
+study.language_learning,fluent,reiprennandi
+study.language_learning,beginner,byrjandi
+study.language_learning,advanced,framhaldsstig
+study.language_learning,memorize,leggja á minnið
+study.language_learning,review,rifja upp
+study.exams_study,exam,próf
+study.exams_study,test,prófun
+study.exams_study,grade,einkunn
+study.exams_study,pass,standast
+study.exams_study,fail,falla
+study.exams_study,homework,heimavinna
+study.exams_study,notebook,stílabók
+study.exams_study,textbook,kennslubók
+study.exams_study,timetable,stundaskrá
+study.exams_study,schedule,dagskrá
+study.exams_study,revision,upprifjun
+study.exams_study,score,stig
+study.exams_study,diploma,prófskírteini
+study.exams_study,degree,gráða
+study.exams_study,scholarship,námsstyrkur
+study.exams_study,semester,önn
+study.exams_study,lecture,fyrirlestur
+study.exams_study,library,bókasafn
+study.exams_study,student,nemandi
+study.exams_study,university,háskóli
+study.exams_study,school,skóli
+study.exams_study,research,rannsóknir
+study.exams_study,knowledge,þekking
+study.exams_study,concentrate,einbeita sér
+study.quantities,a lot,mikið
+study.quantities,a little,svolítið
+study.quantities,many,margir
+study.quantities,few,fáir
+study.quantities,some,sumir
+study.quantities,all,allir
+study.quantities,none,enginn
+study.quantities,half,helmingur
+study.quantities,quarter,fjórðungur
+study.quantities,double,tvöfaldur
+study.quantities,pair,par
+study.quantities,dozen,tugur
+study.quantities,hundred,hundrað
+study.quantities,thousand,þúsund
+study.quantities,million,milljón
+study.quantities,kilogram,kílógramm
+study.quantities,gram,gramm
+study.quantities,liter,lítri
+study.quantities,meter,metri
+study.quantities,kilometer,kílómetri
+study.quantities,centimeter,sentímetri
+study.quantities,piece,stykki
+study.quantities,bunch,knippi
+study.quantities,enough,nóg
+study.quantities,more,meira
+study.quantities,less,minna
+study.calendar,day,dagur
+study.calendar,week,vika
+study.calendar,month,mánuður
+study.calendar,year,ár
+study.calendar,Monday,mánudagur
+study.calendar,Tuesday,þriðjudagur
+study.calendar,Wednesday,miðvikudagur
+study.calendar,Thursday,fimmtudagur
+study.calendar,Friday,föstudagur
+study.calendar,Saturday,laugardagur
+study.calendar,Sunday,sunnudagur
+study.calendar,weekend,helgi
+study.calendar,January,janúar
+study.calendar,February,febrúar
+study.calendar,March,mars
+study.calendar,April,apríl
+study.calendar,May,maí
+study.calendar,June,júní
+study.calendar,July,júlí
+study.calendar,August,ágúst
+study.calendar,September,september
+study.calendar,October,október
+study.calendar,November,nóvember
+study.calendar,December,desember
+study.calendar,season,árstíð
+study.calendar,spring,vor
+study.calendar,summer,sumar
+study.calendar,autumn,haust
+study.calendar,winter,vetur
+study.calendar,hour,klukkustund
+study.calendar,minute,mínúta
+study.calendar,second,sekúnda
+study.calendar,noon,hádegi
+study.calendar,midnight,miðnætti
+study.calendar,calendar,dagatal
+study.calendar,day of the month,mánaðardagur
+study.calendar,holiday,frídagur
+study.calendar,Ramadan,ramadan
+study.calendar,Eid,eid
+world.geography,mountain,fjall
+world.geography,hill,hæð
+world.geography,valley,dalur
+world.geography,river,á
+world.geography,lake,vatn
+world.geography,sea,haf
+world.geography,ocean,úthaf
+world.geography,island,eyja
+world.geography,desert,eyðimörk
+world.geography,forest,skógur
+world.geography,plain,slétta
+world.geography,plateau,hásletta
+world.geography,coast,strönd
+world.geography,beach,baðströnd
+world.geography,waterfall,foss
+world.geography,volcano,eldfjall
+world.geography,cave,hellir
+world.geography,map,kort
+world.geography,continent,heimsálfa
+world.geography,north,norður
+world.geography,south,suður
+world.geography,east,austur
+world.geography,west,vestur
+world.geography,globe,hnöttur
+world.water_sea,wave,alda
+world.water_sea,tide,sjávarföll
+world.water_sea,salt water,saltvatn
+world.water_sea,fresh water,ferskvatn
+world.water_sea,spring,lind
+world.water_sea,well,brunnur
+world.water_sea,pond,tjörn
+world.water_sea,stream,lækur
+world.water_sea,rain,rigning
+world.water_sea,flood,flóð
+world.water_sea,dam,stífla
+world.water_sea,bay,vík
+world.water_sea,harbor,höfn
+world.water_sea,boat,bátur
+world.water_sea,ship,skip
+world.water_sea,sail,segl
+world.water_sea,anchor,akkeri
+world.water_sea,lighthouse,viti
+world.water_sea,shell,skel
+world.water_sea,coral,kórall
+world.water_sea,sand,sandur
+world.water_sea,deep,djúpur
+world.water_sea,shallow,grunnur
+world.water_sea,drop,dropi
+world.countries,country,land
+world.countries,capital,höfuðborg
+world.countries,flag,fáni
+world.countries,border,landamæri
+world.countries,citizen,ríkisborgari
+world.countries,nationality,þjóðerni
+world.countries,Saudi Arabia,Sádi-Arabía
+world.countries,Egypt,Egyptaland
+world.countries,Jordan,Jórdanía
+world.countries,Syria,Sýrland
+world.countries,Iraq,Írak
+world.countries,Turkey,Tyrkland
+world.countries,Iran,Íran
+world.countries,India,Indland
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Bangladess
+world.countries,China,Kína
+world.countries,Japan,Japan
+world.countries,Indonesia,Indónesía
+world.countries,Malaysia,Malasía
+world.countries,Russia,Rússland
+world.countries,Germany,Þýskaland
+world.countries,France,Frakkland
+world.countries,Spain,Spánn
+world.countries,Italy,Ítalía
+world.countries,United Kingdom,Bretland
+world.countries,United States,Bandaríkin
+world.countries,Canada,Kanada
+world.countries,Brazil,Brasilía
+world.countries,Nigeria,Nígería
+world.countries,Morocco,Marokkó
+world.countries,Australia,Ástralía
+world.plants_trees,tree,tré
+world.plants_trees,flower,blóm
+world.plants_trees,rose,rós
+world.plants_trees,grass,gras
+world.plants_trees,leaf,laufblað
+world.plants_trees,branch,grein
+world.plants_trees,root,rót
+world.plants_trees,seed,fræ
+world.plants_trees,trunk,trjábolur
+world.plants_trees,bush,runni
+world.plants_trees,palm tree,pálmatré
+world.plants_trees,olive tree,ólífutré
+world.plants_trees,oak,eik
+world.plants_trees,pine,fura
+world.plants_trees,bamboo,bambus
+world.plants_trees,cactus,kaktus
+world.plants_trees,moss,mosi
+world.plants_trees,petal,krónublað
+world.plants_trees,fruit tree,ávaxtatré
+world.plants_trees,mango tree,mangótré
+world.plants_trees,banana tree,bananatré
+world.plants_trees,bloom,blómstra
+world.plants_trees,grow,vaxa
+world.plants_trees,plant,gróðursetja
+world.farm,farm,bú
+world.farm,farmer,bóndi
+world.farm,field,akur
+world.farm,crop,nytjaplöntur
+world.farm,harvest,uppskera
+world.farm,plow,plógur
+world.farm,tractor,dráttarvél
+world.farm,barn,hlaða
+world.farm,irrigation,áveita
+world.farm,wheat,hveiti
+world.farm,rice,hrísgrjón
+world.farm,corn,maís
+world.farm,barley,bygg
+world.farm,orchard,aldingarður
+world.farm,greenhouse,gróðurhús
+world.farm,fertilizer,áburður
+world.farm,soil,jarðvegur
+world.farm,scarecrow,fuglahræða
+world.farm,well water,brunnvatn
+world.farm,hay,hey
+world.farm,sheep,kind
+world.farm,cow,kýr
+world.farm,goat,geit
+world.farm,chicken,hæna
+world.space,sun,sól
+world.space,moon,tungl
+world.space,star,stjarna
+world.space,planet,reikistjarna
+world.space,earth,jörðin
+world.space,Mars,Mars
+world.space,Jupiter,Júpíter
+world.space,Saturn,Satúrnus
+world.space,galaxy,vetrarbraut
+world.space,sky,himinn
+world.space,cloud,ský
+world.space,comet,halastjarna
+world.space,rocket,eldflaug
+world.space,astronaut,geimfari
+world.space,telescope,sjónauki
+world.space,orbit,sporbraut
+world.space,eclipse,myrkvi
+world.space,universe,alheimur
+world.space,satellite,gervihnöttur
+world.space,space,geimur
+world.space,light year,ljósár
+world.space,crescent moon,hálfmáni
+world.space,full moon,fullt tungl
+world.space,night sky,næturhiminn
+world.environment,nature,náttúra
+world.environment,environment,umhverfi
+world.environment,pollution,mengun
+world.environment,recycling,endurvinnsla
+world.environment,waste,úrgangur
+world.environment,climate,loftslag
+world.environment,energy saving,orkusparnaður
+world.environment,solar energy,sólarorka
+world.environment,wind energy,vindorka
+world.environment,clean air,hreint loft
+world.environment,drought,þurrkur
+world.environment,earthquake,jarðskjálfti
+world.environment,storm,stormur
+world.environment,protect,vernda
+world.environment,save water,vatnssparnaður
+world.environment,plastic,plast
+world.environment,trash can,ruslafata
+world.environment,reuse,endurnýting
+world.environment,green,grænn
+world.environment,wildlife,villt dýralíf
+world.environment,natural resources,náttúruauðlindir
+world.environment,planet earth,jörðin okkar
+world.environment,temperature rise,hækkandi hitastig
+world.environment,garbage,sorp
+world.buildings_places,house,hús
+world.buildings_places,apartment,íbúð
+world.buildings_places,building,bygging
+world.buildings_places,school,skóli
+world.buildings_places,hospital,sjúkrahús
+world.buildings_places,mosque,moska
+world.buildings_places,library,bókasafn
+world.buildings_places,bank,banki
+world.buildings_places,post office,pósthús
+world.buildings_places,police station,lögreglustöð
+world.buildings_places,fire station,slökkvistöð
+world.buildings_places,market place,torg
+world.buildings_places,park,garður
+world.buildings_places,museum,safn
+world.buildings_places,stadium,leikvangur
+world.buildings_places,factory,verksmiðja
+world.buildings_places,bakery,bakarí
+world.buildings_places,pharmacy,apótek
+world.buildings_places,university,háskóli
+world.buildings_places,bridge,brú
+world.buildings_places,tower,turn
+world.buildings_places,castle,kastali
+world.buildings_places,village,þorp
+world.buildings_places,city,borg
+world.buildings_places,street,gata
+world.vehicles,car,bíll
+world.vehicles,bus,strætó
+world.vehicles,train,lest
+world.vehicles,airplane,flugvél
+world.vehicles,bicycle,reiðhjól
+world.vehicles,motorcycle,mótorhjól
+world.vehicles,truck,vörubíll
+world.vehicles,taxi,leigubíll
+world.vehicles,tram,sporvagn
+world.vehicles,metro,neðanjarðarlest
+world.vehicles,helicopter,þyrla
+world.vehicles,ambulance car,sjúkrabíll
+world.vehicles,tractor,dráttarvél
+world.vehicles,scooter,rafhlaupahjól
+world.vehicles,rickshaw,riksja
+world.vehicles,wheel,hjól
+world.vehicles,engine,vél
+world.vehicles,fuel,eldsneyti
+world.vehicles,tire,dekk
+world.vehicles,steering wheel,stýri
+world.vehicles,seat belt,öryggisbelti
+world.vehicles,brake,bremsa
+world.vehicles,horn,flauta
+world.vehicles,license plate,bílnúmer
+world.airport,airport,flugvöllur
+world.airport,flight,flug
+world.airport,ticket,miði
+world.airport,boarding pass,brottfararspjald
+world.airport,luggage,farangur
+world.airport,suitcase,ferðataska
+world.airport,passport control,vegabréfaskoðun
+world.airport,customs,tollur
+world.airport,gate,hlið
+world.airport,runway,flugbraut
+world.airport,pilot,flugstjóri
+world.airport,passenger,farþegi
+world.airport,departure,brottför
+world.airport,arrival,koma
+world.airport,delay,seinkun
+world.airport,check-in,innritun
+world.airport,window seat,gluggasæti
+world.airport,security check,öryggisleit
+world.airport,visa,vegabréfsáritun
+world.airport,baggage claim,farangursafhending
+world.airport,take off,taka á loft
+world.airport,land,lenda
+world.airport,round trip,far fram og til baka
+world.airport,terminal,flugstöð
+world.hotel_tourism,hotel,hótel
+world.hotel_tourism,room,herbergi
+world.hotel_tourism,reception,móttaka
+world.hotel_tourism,reservation,bókun
+world.hotel_tourism,key card,lykilkort
+world.hotel_tourism,breakfast included,morgunmatur innifalinn
+world.hotel_tourism,tourist,ferðamaður
+world.hotel_tourism,guide,leiðsögumaður
+world.hotel_tourism,tour,skoðunarferð
+world.hotel_tourism,souvenir,minjagripur
+world.hotel_tourism,postcard,póstkort
+world.hotel_tourism,sightseeing,skoðun staða
+world.hotel_tourism,camera,myndavél
+world.hotel_tourism,map,kort
+world.hotel_tourism,vacation,frí
+world.hotel_tourism,check out,útskráning
+world.hotel_tourism,room for one,einstaklingsherbergi
+world.hotel_tourism,double room,tveggja manna herbergi
+world.hotel_tourism,towel service,handklæðaþjónusta
+world.hotel_tourism,elevator,lyfta
+world.hotel_tourism,view,útsýni
+world.hotel_tourism,ancient site,fornminjastaður
+world.hotel_tourism,travel bag,ferðataska
+world.sports_fitness,exercise,líkamsrækt
+world.sports_fitness,run,hlaup
+world.sports_fitness,walk,ganga
+world.sports_fitness,stretch,teygjur
+world.sports_fitness,push-up,armbeygjur
+world.sports_fitness,sit-up,magaæfingar
+world.sports_fitness,yoga,jóga
+world.sports_fitness,gym,líkamsræktarstöð
+world.sports_fitness,coach,þjálfari
+world.sports_fitness,team sport,hópíþrótt
+world.sports_fitness,match,leikur
+world.sports_fitness,goal,mark
+world.sports_fitness,referee,dómari
+world.sports_fitness,winner,sigurvegari
+world.sports_fitness,loser,tapari
+world.sports_fitness,medal,verðlaunapeningur
+world.sports_fitness,tennis,tennis
+world.sports_fitness,basketball,körfubolti
+world.sports_fitness,volleyball,blak
+world.sports_fitness,wrestling,glíma
+world.sports_fitness,archery,bogfimi
+world.sports_fitness,jogging,skokk
+world.sports_fitness,sweat,sviti
+world.sports_fitness,warm up,upphitun
+world.sports_fitness,fit,í formi
+world.professions,doctor,læknir
+world.professions,teacher,kennari
+world.professions,engineer,verkfræðingur
+world.professions,farmer,bóndi
+world.professions,driver,bílstjóri
+world.professions,pilot,flugmaður
+world.professions,nurse,hjúkrunarfræðingur
+world.professions,lawyer,lögmaður
+world.professions,judge,dómari
+world.professions,police officer,lögreglumaður
+world.professions,firefighter,slökkviliðsmaður
+world.professions,baker,bakari
+world.professions,tailor,klæðskeri
+world.professions,carpenter,smiður
+world.professions,plumber,pípulagningamaður
+world.professions,electrician,rafvirki
+world.professions,mechanic,vélvirki
+world.professions,cook,matreiðslumaður
+world.professions,shopkeeper,kaupmaður
+world.professions,accountant,bókari
+world.professions,programmer,forritari
+world.professions,writer,rithöfundur
+world.professions,artist,listamaður
+world.professions,scientist,vísindamaður
+world.professions,pharmacist,lyfjafræðingur
+world.workplace_tools,computer desk,tölvuborð
+world.workplace_tools,stapler,heftari
+world.workplace_tools,scissors,skæri
+world.workplace_tools,ruler,reglustika
+world.workplace_tools,pencil,blýantur
+world.workplace_tools,eraser,strokleður
+world.workplace_tools,marker,tússpenni
+world.workplace_tools,notepad,minnisblokk
+world.workplace_tools,calculator,reiknivél
+world.workplace_tools,whiteboard,hvít tafla
+world.workplace_tools,projector,skjávarpi
+world.workplace_tools,photocopier,ljósritunarvél
+world.workplace_tools,paper clip,bréfaklemma
+world.workplace_tools,helmet,hjálmur
+world.workplace_tools,gloves,hanskar
+world.workplace_tools,safety glasses,öryggisgleraugu
+world.workplace_tools,uniform,einkennisbúningur
+world.workplace_tools,badge,skilti
+world.workplace_tools,forklift,lyftari
+world.workplace_tools,crane,krani
+world.workplace_tools,bulldozer,jarðýta
+world.workplace_tools,wheelbarrow,hjólbörur
+world.workplace_tools,workbench,vinnubekkur
+world.safety,danger,hætta
+world.safety,safe,öruggur
+world.safety,careful,varlega
+world.safety,fire,eldur
+world.safety,fire extinguisher,slökkvitæki
+world.safety,emergency exit,neyðarútgangur
+world.safety,help,hjálp
+world.safety,police,lögregla
+world.safety,warning,viðvörun
+world.safety,alarm,viðvörunarkerfi
+world.safety,first aid kit,sjúkrakassi
+world.safety,seat belt safety,bílbelti
+world.safety,helmet safety,öryggishjálmur
+world.safety,crosswalk,gangbraut
+world.safety,traffic light,umferðarljós
+world.safety,red light,rautt ljós
+world.safety,green light,grænt ljós
+world.safety,speed limit,hámarkshraði
+world.safety,accident,slys
+world.safety,lost,villtur
+world.safety,slippery,háll
+world.safety,do not touch,ekki snerta
+world.safety,no entry,bannað að fara inn
+world.safety,careful driving,aka varlega
+world.directions,left,vinstri
+world.directions,right,hægri
+world.directions,straight,beint áfram
+world.directions,up,upp
+world.directions,down,niður
+world.directions,here,einmitt hér
+world.directions,there,einmitt þar
+world.directions,far,langt
+world.directions,near,nálægt
+world.directions,corner,horn
+world.directions,intersection,gatnamót
+world.directions,turn left,beygja til vinstri
+world.directions,turn right,beygja til hægri
+world.directions,go straight,fara beint
+world.directions,opposite,á móti
+world.directions,beside,við hliðina
+world.directions,middle,í miðjunni
+world.directions,where is,hvar er
+world.directions,distance,fjarlægð
+world.directions,address,heimilisfang
+world.directions,road sign,vegvísir
+world.directions,map reading,kortalestur
+world.directions,lost way,villast
+world.directions,route,leið
+world.shapes_sizes,round,kringlóttur
+world.shapes_sizes,square shape,ferhyrndur
+world.shapes_sizes,triangle shape,þríhyrndur
+world.shapes_sizes,oval,sporöskjulaga
+world.shapes_sizes,star shape,stjörnulaga
+world.shapes_sizes,straight line,bein lína
+world.shapes_sizes,curve,ferill
+world.shapes_sizes,big,stór
+world.shapes_sizes,small,lítill
+world.shapes_sizes,huge,risastór
+world.shapes_sizes,tiny,pínulítill
+world.shapes_sizes,wide,breiður
+world.shapes_sizes,narrow,mjór
+world.shapes_sizes,long,langur
+world.shapes_sizes,thick,þykkur
+world.shapes_sizes,thin layer,þunnt lag
+world.shapes_sizes,flat,flatur
+world.shapes_sizes,deep hole,djúp hola
+world.shapes_sizes,pattern,mynstur
+world.shapes_sizes,striped,röndóttur
+world.shapes_sizes,dotted,doppóttur
+world.shapes_sizes,size,stærð
+world.shapes_sizes,shape,lögun
+world.shapes_sizes,corner point,hornpunktur
+world.materials,wood,tré
+world.materials,metal,málmur
+world.materials,iron metal,járn
+world.materials,steel,stál
+world.materials,gold,gull
+world.materials,silver,silfur
+world.materials,copper,kopar
+world.materials,aluminum,ál
+world.materials,glass material,gler
+world.materials,plastic material,plast
+world.materials,rubber,gúmmí
+world.materials,leather,leður
+world.materials,cotton fabric,bómull
+world.materials,wool,ull
+world.materials,silk,silki
+world.materials,paper material,pappír
+world.materials,cardboard,pappi
+world.materials,stone,steinn
+world.materials,brick,múrsteinn
+world.materials,cement,sement
+world.materials,clay,leir
+world.materials,concrete,steinsteypa
+world.materials,marble,marmari
+world.materials,ceramic,keramik
+world.wild_animals,lion,ljón
+world.wild_animals,tiger,tígrisdýr
+world.wild_animals,elephant,fíll
+world.wild_animals,bear,björn
+world.wild_animals,wolf,úlfur
+world.wild_animals,fox,refur
+world.wild_animals,deer,hjörtur
+world.wild_animals,monkey,api
+world.wild_animals,giraffe,gíraffi
+world.wild_animals,zebra,sebrahestur
+world.wild_animals,camel,úlfaldi
+world.wild_animals,leopard,hlébarði
+world.wild_animals,rhinoceros,nashyrningur
+world.wild_animals,hippopotamus,flóðhestur
+world.wild_animals,crocodile,krókódíll
+world.wild_animals,snake,snákur
+world.wild_animals,turtle,skjaldbaka
+world.wild_animals,rabbit,kanína
+world.wild_animals,squirrel,íkorni
+world.wild_animals,jackal,sjakali
+world.wild_animals,kangaroo,kengúra
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,gasella
+world.farm_pets,cat,köttur
+world.farm_pets,dog,hundur
+world.farm_pets,horse,hestur
+world.farm_pets,donkey,asni
+world.farm_pets,cow farm,kýr
+world.farm_pets,buffalo,vísundur
+world.farm_pets,goat farm,geit
+world.farm_pets,sheep farm,kind
+world.farm_pets,rooster,hani
+world.farm_pets,duck,önd
+world.farm_pets,goose,gæs
+world.farm_pets,pigeon,dúfa
+world.farm_pets,parrot,páfagaukur
+world.farm_pets,fish pet,skrautfiskur
+world.farm_pets,hamster,hamstur
+world.farm_pets,kitten,kettlingur
+world.farm_pets,puppy,hvolpur
+world.farm_pets,calf,kálfur
+world.farm_pets,lamb animal,lamb
+world.farm_pets,pet food,gæludýrafóður
+world.farm_pets,pet,gæludýr
+world.farm_pets,cage,búr
+world.farm_pets,leash,ól
+world.birds_insects,bird,fugl
+world.birds_insects,eagle,örn
+world.birds_insects,owl,ugla
+world.birds_insects,sparrow,spörfugl
+world.birds_insects,crow,hrafn
+world.birds_insects,falcon,fálki
+world.birds_insects,peacock,páfugl
+world.birds_insects,swan,svanur
+world.birds_insects,ostrich,strútur
+world.birds_insects,penguin,mörgæs
+world.birds_insects,bee,býfluga
+world.birds_insects,butterfly,fiðrildi
+world.birds_insects,ant,maur
+world.birds_insects,fly,fluga
+world.birds_insects,mosquito,moskítófluga
+world.birds_insects,spider,könguló
+world.birds_insects,beetle,bjalla
+world.birds_insects,grasshopper,engispretta
+world.birds_insects,dragonfly,drekafluga
+world.birds_insects,ladybug,maríuhæna
+world.birds_insects,wing,vængur
+world.birds_insects,nest,hreiður
+world.birds_insects,feather,fjöður
+world.birds_insects,beehive,býflugnabú
+world.sea_life,fish,fiskur
+world.sea_life,whale,hvalur
+world.sea_life,dolphin,höfrungur
+world.sea_life,shark,hákarl
+world.sea_life,octopus,kolkrabbi
+world.sea_life,jellyfish,marglytta
+world.sea_life,starfish,sjóstjarna
+world.sea_life,seahorse,sæhestur
+world.sea_life,crab animal,krabbi
+world.sea_life,lobster,humar
+world.sea_life,seal,selur
+world.sea_life,turtle sea,sæskjaldbaka
+world.sea_life,clam,samloka
+world.sea_life,seaweed,þang
+world.sea_life,fin,ugga
+world.sea_life,scales,hreistur
+world.sea_life,gills,tálkn
+world.sea_life,school of fish,torfa
+life.body_health,skin,húð
+life.body_health,lip,vör
+life.body_health,forehead,enni
+life.body_health,eyebrow,augabrún
+life.body_health,eyelash,augnhár
+life.body_health,palm,lófi
+life.body_health,fist,hnefi
+life.body_health,thumb,þumalfingur
+life.body_health,nail,nögl
+life.body_health,wrist,úlnliður
+life.body_health,ankle,ökkli
+life.body_health,toe,tá
+life.body_health,waist,mitti
+life.body_health,throat,háls
+life.body_health,lung,lunga
+life.body_health,kidney,nýra
+life.body_health,spine,hryggur
+life.body_health,vein,æð
+life.body_health,tear,tár
+life.body_health,voice,rödd
+life.relationships,man,maður
+life.relationships,woman,kona
+life.relationships,boy,drengur
+life.relationships,girl,stúlka
+life.relationships,baby,ungabarn
+life.relationships,child,barn
+life.relationships,adult,fullorðinn
+life.relationships,elder,aldraður
+life.relationships,people,fólk
+life.relationships,person,einstaklingur
+life.relationships,family,fjölskylda
+life.relationships,parents,foreldrar
+life.relationships,brother-in-law,mágur
+life.relationships,orphan,munaðarleysingi
+life.relationships,widow,ekkja
+life.relationships,leader,leiðtogi
+life.relationships,member,félagi
+life.relationships,group,hópur
+life.relationships,crowd,mannfjöldi
+life.relationships,pair of friends,vinapar
+study.verbs_daily,give,gefa
+study.verbs_daily,take,taka
+study.verbs_daily,make,búa til
+study.verbs_daily,say,segja
+study.verbs_daily,tell,tjá
+study.verbs_daily,sit,sitja
+study.verbs_daily,stand,standa
+study.verbs_daily,live,búa
+study.verbs_daily,find,finna
+study.verbs_daily,lose,týna
+study.verbs_daily,keep,geyma
+study.verbs_daily,bring,færa
+study.verbs_daily,show,sýna
+study.verbs_daily,call,kalla
+study.verbs_daily,try,reyna
+study.verbs_daily,use,nota
+study.verbs_daily,change,breyta
+study.verbs_daily,build,byggja
+study.verbs_daily,break,brjóta
+study.verbs_daily,fix,laga
+study.verbs_daily,cut,skera
+study.verbs_daily,wash,þvo
+study.verbs_daily,cook meal,elda mat
+study.verbs_daily,eat,borða
+study.verbs_daily,drink,drekka
+study.verbs_daily,sleep,sofa
+study.verbs_daily,wake up,vakna
+study.verbs_daily,wear,klæðast
+study.verbs_daily,open,opna
+study.verbs_daily,close,loka
+study.verbs_daily,buy,kaupa
+study.verbs_daily,pay for,borga fyrir
+study.verbs_daily,meet,hitta
+study.verbs_daily,visit,heimsækja
+study.verbs_daily,invite,bjóða
+study.verbs_daily,thank,þakka
+study.verbs_daily,love,elska
+study.verbs_daily,smile,brosa
+study.verbs_daily,cry,gráta
+study.verbs_daily,shout,hrópa
+study.verbs_daily,whisper,hvísla
+study.verbs_daily,teach,kenna
+study.verbs_daily,count,telja
+study.verbs_daily,draw,teikna
+study.verbs_daily,sweep,sópa
+study.verbs_daily,pray,biðja
+study.verbs_daily,rest,hvíla sig
+study.verbs_daily,born,fæðast
+study.verbs_daily,grow up,alast upp
+study.verbs_daily,die,deyja
+life.produce,grape,vínber
+life.produce,apple,epli
+life.produce,banana,banani
+life.produce,mango,mangó
+life.produce,watermelon,vatnsmelóna
+life.produce,melon,melóna
+life.produce,pear,pera
+life.produce,peach,ferskja
+life.produce,plum,plóma
+life.produce,fig,fíkja
+life.produce,pomegranate,granatepli
+life.produce,strawberry,jarðarber
+life.produce,guava,gúafa
+life.produce,papaya,papaja
+life.produce,tomato,tómatur
+life.produce,potato,kartafla
+life.produce,eggplant,eggaldin
+life.produce,cauliflower,blómkál
+life.produce,cabbage,hvítkál
+life.produce,peas,ertur
+life.produce,beans,baunir
+life.produce,okra,okra
+life.produce,radish,radísa
+life.produce,beetroot,rauðrófa
+life.produce,pumpkin,grasker
+life.produce,lettuce,salat
+life.produce,coriander,kóríander
+life.produce,parsley,steinselja
+life.produce,mint,mynta
+life.produce,green chili,grænn chili
+life.spices_grains,oil,olía
+life.spices_grains,salt,salt
+life.spices_grains,black pepper,svartur pipar
+life.spices_grains,cumin,kúmen
+life.spices_grains,turmeric,túrmerik
+life.spices_grains,cinnamon,kanill
+life.spices_grains,cardamom,kardimomma
+life.spices_grains,clove,negull
+life.spices_grains,vinegar,edik
+life.spices_grains,lentils,linsubaunir
+life.spices_grains,chickpeas,kjúklingabaunir
+life.spices_grains,oats,hafrar
+life.spices_grains,semolina,semólína
+life.spices_grains,yeast,ger
+life.spices_grains,baking powder,lyftiduft
+life.spices_grains,sesame,sesamfræ
+life.spices_grains,saffron spice,saffran
+life.spices_grains,ginger root,engifer
+life.spices_grains,garlic clove,hvítlauksrif
+life.spices_grains,cooking oil,matarolía
+life.clothing,shirt,skyrta
+life.clothing,trousers,buxur
+life.clothing,dress,kjóll
+life.clothing,skirt,pils
+life.clothing,coat,kápa
+life.clothing,sweater,peysa
+life.clothing,belt,belti
+life.clothing,socks,sokkar
+life.clothing,shoes,skór
+life.clothing,sandals,sandalar
+life.clothing,boots,stígvél
+life.clothing,pocket,vasi
+life.clothing,button,hnappur
+life.clothing,zipper,rennilás
+life.clothing,sleeve,ermi
+life.clothing,collar,kragi
+life.clothing,pajamas,náttföt
+life.clothing,traditional dress,þjóðbúningur
+life.clothing,headscarf,slæða
+life.clothing,turban,vefjarhöttur
+life.clothing,cap,derhúfa
+life.clothing,raincoat,regnkápa
+life.clothing,gloves clothing,hanskar
+life.clothing,umbrella,regnhlíf
+life.clothing,uniform clothing,skólabúningur
+home.furniture,sofa bed,svefnsófi
+home.furniture,bunk bed,koja
+home.furniture,dressing table,snyrtiborð
+home.furniture,wall shelf,veggjahilla
+home.furniture,office chair,skrifstofustóll
+home.furniture,folding chair,samanbrjótanlegur stóll
+home.furniture,chest,kista
+home.furniture,screen divider,skilrúm
+home.house_rooms,dining room,borðstofa
+home.house_rooms,children's room,barnaherbergi
+home.house_rooms,prayer room,bænaherbergi
+home.house_rooms,terrace,pallur
+home.house_rooms,porch,útitröppur
+home.house_rooms,courtyard,innri húsagarður
+home.house_rooms,pantry,búr
+home.house_rooms,stairs,tröppur
+home.house_rooms,chimney,reykháfur
+home.house_rooms,fence,girðing
+home.tools_repair,paint,málning
+home.tools_repair,paint roller,málningarrúlla
+home.tools_repair,wire,vír
+home.tools_repair,pipe,pípa
+home.tools_repair,tap,krani
+home.tools_repair,leak,leki
+home.tools_repair,crack,sprunga
+home.tools_repair,hole,gat
+home.tools_repair,tool,verkfæri
+home.tools_repair,measure,mæla
+home.tools_repair,tighten,herða
+home.tools_repair,loosen,losa
+home.tools_repair,paint wall,mála vegginn
+home.electronics,earphones,heyrnartól
+home.electronics,microphone,hljóðnemi
+home.electronics,webcam,vefmyndavél
+home.electronics,hard drive,harður diskur
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,snertiskjár
+home.electronics,fan,vifta
+home.electronics,air conditioner,loftkæling
+home.electronics,heater,hitari
+home.electronics,refrigerator,ísskápur
+home.electronics,microwave,örbylgjuofn
+home.electronics,vacuum cleaner,ryksuga
+home.electronics,water heater,vatnshitari
+home.electronics,electric kettle,rafmagnsketill
+home.electronics,remote battery,fjarstýringarrafhlaða
+home.electronics,power cut,rafmagnsleysi
+home.electronics,turn on,kveikja
+home.electronics,turn off,slökkva
+home.electronics,charge,hlaða
+home.electronics,plug in,stinga í samband
+life.drinks,cup of tea,bolli af te
+life.drinks,cup of water,glas af vatni
+life.drinks,glass,glas
+life.drinks,bottle,flaska
+life.drinks,jug,kanna
+life.drinks,straw,strá
+life.drinks,sugar in tea,sykur í te
+life.drinks,black tea,svart te
+life.drinks,spiced tea,kryddte
+life.drinks,sweet drink,sætur drykkur
+life.drinks,sip,sötra
+life.drinks,quench thirst,slökkva þorsta
+life.drinks,pour water,hella vatni
+life.drinks,boiled water,soðið vatn
+life.dairy_bakery,paneer,paneer ostur
+life.dairy_bakery,naan,naan brauð
+life.dairy_bakery,roti,rotí
+life.dairy_bakery,paratha,paratha
+life.dairy_bakery,sandwich,samloka
+life.dairy_bakery,pizza,pítsa
+life.dairy_bakery,cereal,morgunkorn
+life.dairy_bakery,omelette,eggjakaka
+life.dairy_bakery,boiled egg,soðið egg
+life.dairy_bakery,fried egg,steikt egg
+life.dairy_bakery,whipped cream,þeyttur rjómi
+life.dairy_bakery,loaf,brauðhleifur
+life.dairy_bakery,crumb,mylsna
+life.dairy_bakery,crust,skorpa
+life.meat_fish,rice and chicken,kjúklingur með hrísgrjónum
+life.meat_fish,fish curry,fiskréttur
+life.meat_fish,chicken breast,kjúklingabringa
+life.meat_fish,goat meat,geitakjöt
+life.meat_fish,sausage,pylsa
+life.meat_fish,fresh meat,ferskt kjöt
+life.meat_fish,fishing net,veiðinet
+life.meat_fish,fishbone,fiskbein
+life.meat_fish,egg,egg
+life.restaurant,waitress,þjónustustúlka
+life.restaurant,buffet,hlaðborð
+life.restaurant,fast food,skyndibiti
+life.restaurant,café,kaffihús
+life.restaurant,canteen,mötuneyti
+life.restaurant,sweet dish,sætur réttur
+life.restaurant,spicy food,sterkur matur
+life.restaurant,not spicy,ekki sterkt
+life.restaurant,water please,"vatn, takk"
+life.restaurant,the bill please,"reikninginn, takk"
+life.restaurant,enjoy your meal,njóttu máltíðarinnar
+life.restaurant,I am vegetarian,ég er grænmetisæta
+life.restaurant,salt shaker,saltstaukur
+life.restaurant,tray,bakki
+life.personal_care,shaving,rakstur
+life.personal_care,brushing teeth,tannburstun
+life.personal_care,washing hair,hárþvottur
+life.personal_care,trimming nails,naglaklipping
+life.personal_care,combing hair,hárgreiðsla
+life.personal_care,ablution,bænaþvottur
+life.personal_care,bathroom mirror,baðherbergisspegill
+life.personal_care,bath towel,baðhandklæði
+life.personal_care,hair dryer,hárþurrka
+life.personal_care,cream,krem
+life.personal_care,henna,henna
+life.personal_care,kohl,kohl
+life.personal_care,oil massage,olíunudd
+life.medical,sick,veikur
+life.medical,sore throat,særindi í hálsi
+life.medical,runny nose,nefrennsli
+life.medical,sneeze,hnerra
+life.medical,dizzy,svimi
+life.medical,vomit,æla
+life.medical,diarrhea,niðurgangur
+life.medical,rash,útbrot
+life.medical,swelling,bólga
+life.medical,X-ray,röntgenmynd
+life.medical,vaccination,bólusetning
+life.medical,eye drops,augndropar
+life.medical,cough syrup,hóstasaft
+life.medical,painkiller,verkjalyf
+life.medical,ointment,smyrsl
+life.medical,wheelchair,hjólastóll
+life.medical,crutches,hækjur
+life.medical,health,heilsa
+life.medical,rest,hvíld
+life.shopping,bargain,prútta
+life.shopping,sale,útsala
+life.shopping,brand,vörumerki
+life.shopping,label,merkimiði
+life.shopping,fresh,ferskur
+life.shopping,packet,pakki
+life.shopping,weigh,vigta
+life.shopping,scale shop,búðarvog
+life.shopping,try on,máta
+life.shopping,fitting room,mátunarklefi
+life.shopping,return,skila
+life.shopping,refund,endurgreiðsla
+life.shopping,online shopping,netverslun
+life.shopping,delivery,sending
+life.shopping,order online,panta á netinu
+life.shopping,shopping mall,verslunarmiðstöð
+life.shopping,grocery store,matvöruverslun
+life.hobbies,reading books,bókalestur
+life.hobbies,painting pictures,málun mynda
+life.hobbies,taking photos,ljósmyndataka
+life.hobbies,growing plants,plönturækt
+life.hobbies,bird watching,fuglaskoðun
+life.hobbies,walking in the park,ganga í garðinum
+life.hobbies,board game,borðspil
+life.hobbies,carrom,karrom
+life.hobbies,ludo,ludo
+life.hobbies,jigsaw,púsluspil
+life.hobbies,embroidery,útsaumur
+life.hobbies,pottery,leirkerasmíði
+life.hobbies,woodwork,trésmíði
+life.hobbies,storytelling,sögustund
+life.hobbies,learning languages,tungumálanám
+life.hobbies,memorizing,utanbókarlærdómur
+life.hobbies,exploring,könnun
