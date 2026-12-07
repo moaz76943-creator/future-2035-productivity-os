@@ -1,11 +1,35 @@
 {
+ "home.appliances.heater": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "heater"
+ },
  "life.produce.celery": {
   "reason": "not in Latn script",
   "word": "телина"
  },
+ "life.produce.ro_6974": {
+  "reason": "candidate rejected by reviewer",
+  "word": "ardei gras verde dulce legumă"
+ },
+ "study.core_verbs.ro_7227": {
+  "reason": "candidate rejected by reviewer",
+  "word": "iau stilou birou"
+ },
+ "v_ro_01614": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "portocală proaspătă zemoasă"
+ },
+ "v_ro_01650": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "șosetă moale bumbac"
+ },
  "v_ro_01920": {
   "reason": "repeated word (degenerate text)",
   "word": "piper negru măcinat nou nou"
+ },
+ "v_ro_01984": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "tastatură wireless birou nou"
  },
  "v_ro_02041": {
   "reason": "repeated word (degenerate text)",
@@ -14,6 +38,10 @@
  "v_ro_02154": {
   "reason": "repeated word (degenerate text)",
   "word": "robinet apă rece nou nou"
+ },
+ "v_ro_02182": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "cuptor electric în bucătărie acasă"
  },
  "v_ro_02201": {
   "reason": "repeated word (degenerate text)",
@@ -390,6 +418,10 @@
  "v_ro_02467": {
   "reason": "repeated word (degenerate text)",
   "word": "periuță moale dinți baie nou nou"
+ },
+ "v_ro_02474": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "lampă veghe blândă dormitor nou"
  },
  "v_ro_02500": {
   "reason": "repeated word (degenerate text)",
@@ -2131,6 +2163,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "pom fructifer în grădină nou nou nou"
  },
+ "v_ro_03143": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "morcov portocaliu dulce rădăcină"
+ },
  "v_ro_03208": {
   "reason": "repeated word (degenerate text)",
   "word": "școală primară cartier oraș nou nou nou nou"
@@ -2551,9 +2587,17 @@
   "reason": "repeated word (degenerate text)",
   "word": "sunt bine mulțumesc nou nou"
  },
+ "v_ro_03636": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "nuanță vișinie închisă perdea casnică"
+ },
  "v_ro_03659": {
   "reason": "repeated word (degenerate text)",
   "word": "noptieră lângă pat nou nou"
+ },
+ "v_ro_03717": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "miere naturală flori nou"
  },
  "v_ro_03787": {
   "reason": "repeated word (degenerate text)",
@@ -2850,6 +2894,10 @@
  "v_ro_04151": {
   "reason": "repeated word (degenerate text)",
   "word": "elefant mare gri nou nou"
+ },
+ "v_ro_04183": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "direcție vestică drum nou"
  },
  "v_ro_04184": {
   "reason": "repeated word (degenerate text)",
@@ -4799,6 +4847,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "șofer experimentat autobuz linie nou nou nou nou"
  },
+ "v_ro_05035": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "port mare maritim țărm"
+ },
  "v_ro_05036": {
   "reason": "repeated word (degenerate text)",
   "word": "plecări zilnice trenuri gară nou nou nou nou"
@@ -4923,9 +4975,17 @@
   "reason": "repeated word (degenerate text)",
   "word": "din când când rar"
  },
+ "v_ro_05432": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "soluție curățat geamuri casnice"
+ },
  "v_ro_05468": {
   "reason": "repeated word (degenerate text)",
   "word": "busuioc uscat aromat nou nou"
+ },
+ "v_ro_05551": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "complet fără motiv"
  },
  "v_ro_05601": {
   "reason": "repeated word (degenerate text)",
@@ -4942,6 +5002,10 @@
  "v_ro_05696": {
   "reason": "repeated word (degenerate text)",
   "word": "tăiere primăvară pomi fructiferi nou nou"
+ },
+ "v_ro_05699": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "caisă dulce uscată"
  },
  "v_ro_05701": {
   "reason": "repeated word (degenerate text)",
@@ -5130,6 +5194,10 @@
  "v_ro_05795": {
   "reason": "repeated word (degenerate text)",
   "word": "timp liber seară nou nou"
+ },
+ "v_ro_05796": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "dată exactă eveniment nou"
  },
  "v_ro_05799": {
   "reason": "repeated word (degenerate text)",
@@ -6207,6 +6275,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "asta deloc nu am înțeles nou nou"
  },
+ "v_ro_06343": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "poți asta repeți te rog"
+ },
  "v_ro_06346": {
   "reason": "repeated word (degenerate text)",
   "word": "mulțumesc timpul tău prețios nou nou nou"
@@ -6234,6 +6306,10 @@
  "v_ro_06357": {
   "reason": "repeated word (degenerate text)",
   "word": "nivel umiditate aer afară nou nou nou"
+ },
+ "v_ro_06359": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "sunet profund tunet cer"
  },
  "v_ro_06360": {
   "reason": "repeated word (degenerate text)",
@@ -6930,5 +7006,9 @@
  "v_ro_06782": {
   "reason": "not in Latn script",
   "word": "телина"
+ },
+ "world.city_directions.ro_2182_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "poartă veche oraș"
  }
 }
