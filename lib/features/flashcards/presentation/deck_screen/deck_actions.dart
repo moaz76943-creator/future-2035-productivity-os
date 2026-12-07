@@ -272,6 +272,11 @@ extension _DeckActions on _DeckScreenState {
             onUndo: () => repo.moveCards(ids, widget.deckId),
           );
         }
+      case 'section':
+        final uid = await _pickSection();
+        if (uid == null) return;
+        await repo.setSection(ids, uid.substring(2));
+        if (mounted) showUndoSnack(context, l10n.flashcardsMoved(ids.length));
       case 'delete':
         await repo.deleteCards(ids);
         if (mounted) {

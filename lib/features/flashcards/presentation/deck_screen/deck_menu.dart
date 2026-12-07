@@ -101,6 +101,13 @@ extension _DeckMenuSheet on _DeckScreenState {
                     item(_DeckMenu.edit, Icons.edit_outlined, l10n.deckEdit),
                     item(_DeckMenu.pair, Icons.translate_rounded, l10n.pairTitle),
                     item(_DeckMenu.stats, Icons.insights_rounded, l10n.flashcardsStats),
+                    item(
+                      _DeckMenu.statsTop,
+                      ref.read(sectionPrefsProvider).value?.showStats ?? false
+                          ? Icons.check_box_outlined
+                          : Icons.check_box_outline_blank_rounded,
+                      l10n.sectionsShowStats,
+                    ),
                     item(_DeckMenu.layout, Icons.view_agenda_outlined, l10n.flashcardsLayoutTitle),
                     item(_DeckMenu.speech, Icons.record_voice_over_outlined, l10n.speechTitle),
                     item(
@@ -133,6 +140,8 @@ extension _DeckMenuSheet on _DeckScreenState {
         await showDeckLanguagePair(context, ref, deck);
       case _DeckMenu.stats:
         await context.push(Routes.deckStats(deck.id));
+      case _DeckMenu.statsTop:
+        _setPrefs((p) => p.copyWith(showStats: !p.showStats));
       case _DeckMenu.layout:
         await showLayoutSheet(context, deck);
       case _DeckMenu.speech:

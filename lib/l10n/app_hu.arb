@@ -1469,5 +1469,21 @@
   "pairTitle": "Nyelvpár",
   "pairLearn": "Tanulom",
   "pairMine": "Az én nyelvem",
-  "pairSwap": "Nyelvek cseréje"
+  "pairSwap": "Nyelvek cseréje",
+  "sectionsMyWords": "Saját szavaim",
+  "sectionsBrowse": "Szakaszok",
+  "sectionsAll": "Minden szó",
+  "sectionsAsCards": "Megjelenítés kártyákként",
+  "sectionsAsList": "Megjelenítés listaként",
+  "sectionsNew": "Új szakasz",
+  "sectionsName": "Szakasz neve",
+  "sectionsHidden": "Rejtett szakaszok",
+  "sectionsHide": "Elrejtés",
+  "sectionsRename": "Átnevezés",
+  "sectionsMerge": "Egyesítés ide…",
+  "sectionsMove": "Áthelyezés szakaszba",
+  "sectionsStudyThis": "Ennek a szakasznak a tanulása",
+  "sectionsStudyAll": "Mindent tanulok",
+  "sectionsEmpty": "Itt még nincs semmi",
+  "sectionsShowStats": "Statisztika megjelenítése felül"
 }

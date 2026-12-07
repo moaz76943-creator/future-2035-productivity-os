@@ -7074,5 +7074,69 @@
   "pairSwap": "Swap languages",
   "@pairSwap": {
     "description": "Language pair: pairSwap"
+  },
+  "sectionsMyWords": "My words",
+  "@sectionsMyWords": {
+    "description": "Section holding the words the user added or moved by hand"
+  },
+  "sectionsBrowse": "Sections",
+  "@sectionsBrowse": {
+    "description": "Chip: browse the deck by sections"
+  },
+  "sectionsAll": "All words",
+  "@sectionsAll": {
+    "description": "Chip: flat list of all words"
+  },
+  "sectionsAsCards": "Show as cards",
+  "@sectionsAsCards": {
+    "description": "Tooltip: switch sections to cards"
+  },
+  "sectionsAsList": "Show as list",
+  "@sectionsAsList": {
+    "description": "Tooltip: switch sections to rows"
+  },
+  "sectionsNew": "New section",
+  "@sectionsNew": {
+    "description": "Create a section of my own"
+  },
+  "sectionsName": "Section name",
+  "@sectionsName": {
+    "description": "Hint of the section name field"
+  },
+  "sectionsHidden": "Hidden sections",
+  "@sectionsHidden": {
+    "description": "Title of the list of hidden sections"
+  },
+  "sectionsHide": "Hide",
+  "@sectionsHide": {
+    "description": "Hide a section"
+  },
+  "sectionsRename": "Rename",
+  "@sectionsRename": {
+    "description": "Rename a section"
+  },
+  "sectionsMerge": "Merge into…",
+  "@sectionsMerge": {
+    "description": "Merge a section into another"
+  },
+  "sectionsMove": "Move to section",
+  "@sectionsMove": {
+    "description": "Move cards to a section"
+  },
+  "sectionsStudyThis": "Study this section",
+  "@sectionsStudyThis": {
+    "description": "Bottom bar: study the open section"
+  },
+  "sectionsStudyAll": "Study all",
+  "@sectionsStudyAll": {
+    "description": "Bottom bar: study everything"
+  },
+  "sectionsEmpty": "Nothing here yet",
+  "@sectionsEmpty": {
+    "description": "Empty state inside sections"
+  },
+  "sectionsShowStats": "Show statistics on top",
+  "@sectionsShowStats": {
+    "description": "Deck menu: keep the statistics card on top"
   }
 }

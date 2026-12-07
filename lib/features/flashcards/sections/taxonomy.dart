@@ -37,8 +37,11 @@ class Taxonomy {
         for (final l in s.children) {
           _leafGroup[l.id] = g.id;
           _leaves[l.id] = l;
+          _byUid[l.uid] = l;
         }
+        _byUid[s.uid] = s;
       }
+      _byUid[g.uid] = g;
     }
   }
 
@@ -47,6 +50,7 @@ class Taxonomy {
   final Map<String, Map<String, String>> _split;
   final _leafGroup = <String, String>{};
   final _leaves = <String, SecNode>{};
+  final _byUid = <String, SecNode>{};
 
   static Taxonomy parse(String sectionsJson, String aliasJson) {
     final t = jsonDecode(sectionsJson) as Map<String, dynamic>;
@@ -83,6 +87,9 @@ class Taxonomy {
   );
 
   SecNode? leaf(String id) => _leaves[id];
+
+  /// Any fixed node by its uid ('g:home', 's:kitchen', 'l:kitchen_dishes').
+  SecNode? byUid(String uid) => _byUid[uid];
 
   String? groupOfLeaf(String leafId) => _leafGroup[leafId];
 

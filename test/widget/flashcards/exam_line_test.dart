@@ -13,6 +13,8 @@ void main() {
     tester,
   ) async {
     final env = TestEnv(); // 16 Nov 2026
+    // The calm one-line progress is the default; these tests use the full statistics card.
+    await tester.runAsync(() => env.db.writeValue('flash.sections.prefs', '{"stats":true}'));
     final repo = FlashcardsRepository(env.db, env.clock);
     late String deck;
     await tester.runAsync(() async {

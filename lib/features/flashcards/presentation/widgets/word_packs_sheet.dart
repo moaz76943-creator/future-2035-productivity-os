@@ -11,6 +11,7 @@ import '../../../../core/design_system/tokens.dart';
 import '../../../../l10n/gen/app_localizations.dart';
 import '../../../../shared/widgets/dialogs.dart';
 import '../../application/flashcards_providers.dart';
+import '../../application/section_edits_provider.dart';
 import '../../data/flashcards_repository.dart';
 import '../../data/word_packs.dart';
 import '../../domain/card_import.dart';

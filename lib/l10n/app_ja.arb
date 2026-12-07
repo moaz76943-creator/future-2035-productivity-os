@@ -1469,5 +1469,21 @@
   "pairTitle": "言語ペア",
   "pairLearn": "学習中",
   "pairMine": "自分の言語",
-  "pairSwap": "言語を入れ替える"
+  "pairSwap": "言語を入れ替える",
+  "sectionsMyWords": "自分の単語",
+  "sectionsBrowse": "セクション",
+  "sectionsAll": "すべての単語",
+  "sectionsAsCards": "カードで表示",
+  "sectionsAsList": "リストで表示",
+  "sectionsNew": "新しいセクション",
+  "sectionsName": "セクション名",
+  "sectionsHidden": "非表示のセクション",
+  "sectionsHide": "非表示にする",
+  "sectionsRename": "名前を変更",
+  "sectionsMerge": "統合先…",
+  "sectionsMove": "セクションに移動",
+  "sectionsStudyThis": "このセクションを学習",
+  "sectionsStudyAll": "すべて学習",
+  "sectionsEmpty": "まだ何もありません",
+  "sectionsShowStats": "統計を上部に表示"
 }
