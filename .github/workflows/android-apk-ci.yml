@@ -78,6 +78,7 @@ jobs:
           python3 tool/check_l10n.py
           python3 tool/third_party_licenses.py --check
           python3 tool/check_file_size.py
+          python3 tool/check_data_safety.py
 
       - name: Run unit tests
         if: matrix.shard == 0

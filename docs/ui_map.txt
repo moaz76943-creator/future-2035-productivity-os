@@ -1,5 +1,5 @@
     88 lib/app/app.dart  [FutureOsApp]
-    91 lib/app/bootstrap/bootstrap.dart
+   108 lib/app/bootstrap/bootstrap.dart
     19 lib/app/bootstrap/font_licenses.dart
     61 lib/app/bootstrap/startup_error_app.dart  [StartupFailure,StartupErrorApp]
    115 lib/app/home_widget_link.dart  [HomeWidgetData,HomeWidgetPlatform,ChannelHomeWidget]
@@ -18,11 +18,12 @@
     16 lib/core/backup/backup_errors.dart  [BackupError,BackupException]
    395 lib/core/backup/backup_service.dart  [BackupService]
     16 lib/core/backup/backup_values.dart
-   193 lib/core/database/app_database.dart  [AppDatabase]
+   228 lib/core/database/app_database.dart  [DatabaseNewerThanAppException,AppDatabase]
     67 lib/core/database/database_connection.dart  [CipherUnavailableException]
     98 lib/core/database/tables/goals.dart  [Goals,GoalEntries,GoalTasks]
    340 lib/core/database/tables/projects.dart  [Projects,Milestones,Tasks]
     19 lib/core/database/tables.dart  [Timestamps]
+    96 lib/core/database/upgrade_snapshot.dart  [UpgradeSnapshot]
    163 lib/core/design_system/app_theme/lux_colors.dart  [LuxColors,LuxThemeX,AppFonts]
    313 lib/core/design_system/app_theme.dart  [AppTheme]
     82 lib/core/design_system/components/app_sheet.dart  [SheetBottomGuard]
@@ -105,11 +106,11 @@
     58 lib/features/backup/application/auto_backup_providers.dart
     57 lib/features/backup/application/backup_status.dart
    106 lib/features/backup/application/backup_ui.dart  [BackupSaveResult,BackupFiles,PlatformBackupFiles]
-   157 lib/features/backup/data/auto_backup.dart  [AutoBackupFile,AutoBackup,AutoBackupCheckResult]
+   172 lib/features/backup/data/auto_backup.dart  [AutoBackupFile,AutoBackup,AutoBackupCheckResult]
    119 lib/features/backup/presentation/auto_backup_sheet.dart  [_AutoBackupSheet,_AutoBackupSheetState]
    175 lib/features/backup/presentation/backup_center.dart  [_BackupAction,_BackupCenterSheet,_CenterRow]
    214 lib/features/backup/presentation/backup_dialogs.dart  [_PasswordDialog,_PasswordDialogState,BackupDestination]
-   125 lib/features/backup/presentation/backup_flows.dart
+   143 lib/features/backup/presentation/backup_flows.dart
    135 lib/features/backup/presentation/backup_options.dart  [BackupChoice,_OptionsDialog,_OptionsDialogState]
    101 lib/features/backup/presentation/backup_shield.dart  [BackupShieldButton,BackupNudgeBanner]
    219 lib/features/calendar/application/calendar_layout.dart  [CalendarView,DateRange,CalendarMath]

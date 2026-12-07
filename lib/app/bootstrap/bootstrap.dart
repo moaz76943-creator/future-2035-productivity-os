@@ -12,6 +12,7 @@ import 'package:path_provider/path_provider.dart';
 
 import '../../core/database/app_database.dart';
 import '../../core/database/database_connection.dart';
+import '../../core/database/upgrade_snapshot.dart';
 import '../../core/diagnostics/error_log.dart';
 import '../../core/providers/core_providers.dart';
 import '../../core/security/secret_store.dart';
@@ -53,12 +54,23 @@ Future<void> bootstrap() async {
 
   const secrets = PlatformSecretStore();
   AppDatabase? db;
+  UpgradeSnapshot? snapshot;
   try {
     final dir = await getApplicationSupportDirectory();
     final file = File(p.join(dir.path, databaseFileName));
     final key = await obtainDatabaseKey(secrets, databaseExists: await file.exists());
+    // An update that changes the data layout first copies the file, so a failed
+    // upgrade puts the user's data back exactly as it was.
+    snapshot = await UpgradeSnapshot.prepare(
+      dbFile: file,
+      root: dir,
+      targetVersion: AppDatabase.currentSchemaVersion,
+      hexKey: key,
+    );
     db = AppDatabase(openEncryptedDatabase(file: file, hexKey: key));
     final settings = await SettingsRepository(db).load();
+    await snapshot?.commit();
+    snapshot = null;
     try {
       await EngagementRepository(db).touchFirstOpen(const SystemClock().now());
     } on Object {
@@ -80,6 +92,11 @@ Future<void> bootstrap() async {
     );
   } on Object catch (e) {
     await db?.close();
+    try {
+      await snapshot?.restore();
+    } on Object {
+      // The copy stays in pre_upgrade/ even if putting it back failed.
+    }
     runApp(
       StartupErrorApp(
         reason: e is CipherUnavailableException
