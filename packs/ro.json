@@ -72,6 +72,7 @@
   "home.bathroom.ro_0153": "حامل الصابون",
   "home.bathroom.ro_0154": "يغسل يديه",
   "home.bathroom.ro_0733_a1": "غرفة غسيل",
+  "home.bathroom.ro_0734_a1": "قطعة صابون",
   "home.bathroom.ro_0735_a1": "منشفة وجه",
   "home.bathroom.ro_0736_a1": "كوب فرشاة أسنان",
   "home.bathroom.ro_0737_a1": "أنبوب معجون الأسنان",
@@ -189,6 +190,7 @@
   "home.colors.ro_1638_b1": "لافندر ناعم",
   "home.colors.ro_1639_b1": "درجة وردي خوخي",
   "home.colors.ro_1640_b1": "درجة أبيض عاجي",
+  "home.colors.ro_1641_b1": "قماش شبه شفاف",
   "home.colors.ro_1643_b1": "تشطيب سطح مات",
   "home.colors.ro_1644_b1": "نظام ألوان",
   "home.colors.ro_1645_b1": "طيف لوني واسع",
@@ -230,6 +232,7 @@
   "home.garden_clean.ro_0757_a1": "ممسحة مبللة",
   "home.garden_clean.ro_0788_a2": "قماش مسح جاف",
   "home.garden_clean.ro_0790_a2": "قدر طيني",
+  "home.garden_clean.ro_0792_a2": "نظيف تماما",
   "home.garden_clean.ro_0829_b1": "سلة مهملات",
   "home.garden_clean.ro_0830_b1": "كيس قمامة",
   "home.garden_clean.ro_0831_b1": "فرشاة تنظيف",
@@ -237,6 +240,7 @@
   "home.garden_clean.ro_0833_b1": "مجرفة حديقة",
   "home.garden_clean.ro_0834_b1": "مجرفة يد",
   "home.garden_clean.ro_1559_a1": "شجرة فاكهة",
+  "home.garden_clean.ro_1632_a2": "عشب أخضر موحد",
   "home.garden_clean.ro_1633_a2": "سياج خشبي",
   "home.garden_clean.ro_1634_a2": "قفازات مطاطية",
   "home.garden_clean.ro_1635_a2": "عشب مقصوص",
@@ -262,6 +266,30 @@
   "home.kitchen.ro_0145": "سطح العمل في المطبخ",
   "home.kitchen.ro_0146": "أواني المطبخ",
   "home.kitchen.ro_0147": "يطهو الطعام",
+  "home.kitchen.ro_0728_a1": "زاوية المطبخ",
+  "home.kitchen.ro_0729_a1": "طبق عميق",
+  "home.kitchen.ro_0730_a1": "كوب زجاجي",
+  "home.kitchen.ro_0731_a1": "ملعقة صغيرة",
+  "home.kitchen.ro_0732_a1": "ملعقة كبيرة",
+  "home.kitchen.ro_0763_a2": "سكين خبز",
+  "home.kitchen.ro_0764_a2": "قدر طهي",
+  "home.kitchen.ro_0765_a2": "مقلاة عميقة",
+  "home.kitchen.ro_0766_a2": "فنجان قهوة",
+  "home.kitchen.ro_0767_a2": "طاولة إفطار",
+  "home.kitchen.ro_0799_b1": "قارورة ماء",
+  "home.kitchen.ro_0800_b1": "وعاء سلطة",
+  "home.kitchen.ro_0801_b1": "صينية خبز",
+  "home.kitchen.ro_0802_b1": "صينية تقديم",
+  "home.kitchen.ro_0803_b1": "مصفاة شاي",
+  "home.kitchen.ro_0804_b1": "مبشرة جبن",
+  "home.kitchen.ro_1504_a1": "كوب ماء",
+  "home.kitchen.ro_1577_a2": "ملعقة حساء عميقة",
+  "home.kitchen.ro_1579_a2": "صندوق تخزين طعام",
+  "home.kitchen.ro_1580_a2": "سلة فواكه منسوجة",
+  "home.kitchen.ro_1581_a2": "قالب كيك معدني",
+  "home.kitchen.ro_1646_b1": "فتاحة علب عملية",
+  "home.kitchen.ro_1647_b1": "عصارة حمضيات يدوية",
+  "home.kitchen.ro_1648_b1": "قفاز فرن",
   "home.kitchen.spoon": "ملعقة",
   "home.kitchen.strainer": "مصفاة",
   "home.kitchen.teapot": "إبريق شاي",
@@ -288,10 +316,64 @@
   "home.living.ro_0166": "ممسحة الأرجل",
   "home.living.ro_0167": "عتبة النافذة",
   "home.living.ro_0168": "أهلاً بكم في بيتنا",
+  "home.living.ro_0743_a1": "غرفة المعيشة",
+  "home.living.ro_0744_a1": "أريكة",
+  "home.living.ro_0745_a1": "كرسي خشبي",
+  "home.living.ro_0746_a1": "طاولة مستديرة",
+  "home.living.ro_0747_a1": "سجادة",
+  "home.living.ro_0778_a2": "نافذة كبيرة",
+  "home.living.ro_0779_a2": "باب المدخل",
+  "home.living.ro_0780_a2": "جدار أبيض",
+  "home.living.ro_0781_a2": "مصباح أرضي",
+  "home.living.ro_0782_a2": "كرسي مريح",
+  "home.living.ro_0817_b1": "طاولة جانبية",
+  "home.living.ro_0818_b1": "رف كتب",
+  "home.living.ro_0819_b1": "رف خشبي",
+  "home.living.ro_0820_b1": "فن جداري",
+  "home.living.ro_0821_b1": "مزهرة زجاجية",
+  "home.living.ro_1537_a1": "سجادة كبيرة",
+  "home.living.ro_1610_a2": "سقف عالي",
+  "home.living.ro_1611_a2": "أرضية خشبية دافئة",
+  "home.living.ro_1612_a2": "أثاث",
+  "home.living.ro_1613_a2": "وسادة زخرفية",
+  "home.living.ro_1614_a2": "ستارة خفيفة",
+  "home.living.ro_5930_a2": "خزانة خشبية",
+  "home.living.ro_5932_a2": "صورة بإطار",
   "home.living.sofa": "أريكة",
   "home.living.table": "طاولة",
   "home.living.wall_clock": "ساعة حائط",
   "home.living.window": "نافذة",
+  "life.body_health.ro_0227_a1": "رأس",
+  "life.body_health.ro_0228_a1": "عين",
+  "life.body_health.ro_0229_a1": "أذن",
+  "life.body_health.ro_0230_a1": "أنف",
+  "life.body_health.ro_0231_a1": "فم",
+  "life.body_health.ro_0232_a1": "يد",
+  "life.body_health.ro_0233_a1": "رجل",
+  "life.body_health.ro_0234_a1": "قلب",
+  "life.body_health.ro_0235_a1": "سن",
+  "life.body_health.ro_0236_a1": "شعر",
+  "life.body_health.ro_0237_a1": "صحة",
+  "life.body_health.ro_0289_a2": "وجه",
+  "life.body_health.ro_0290_a2": "رقبة",
+  "life.body_health.ro_0291_a2": "كتف",
+  "life.body_health.ro_0292_a2": "إصبع",
+  "life.body_health.ro_0294_a2": "ركبة",
+  "life.body_health.ro_0295_a2": "ظهر",
+  "life.body_health.ro_0296_a2": "معدة",
+  "life.body_health.ro_0297_a2": "دواء",
+  "life.body_health.ro_0298_a2": "طبيب",
+  "life.body_health.ro_0345_b1": "صداع",
+  "life.body_health.ro_0346_b1": "حمى",
+  "life.body_health.ro_0347_b1": "سعال",
+  "life.body_health.ro_0348_b1": "زكام",
+  "life.body_health.ro_0349_b1": "مستشفى",
+  "life.body_health.ro_0350_b1": "صيدلية",
+  "life.body_health.ro_0351_b1": "وصفة طبية",
+  "life.body_health.ro_0352_b1": "كوع",
+  "life.body_health.ro_0353_b1": "صحي",
+  "life.body_health.ro_0887_a1": "جبهة",
+  "life.body_health.ro_0888_a1": "العين اليمنى",
   "study_and_work.career_and_travel.ro_businesstrip_01": "رحلة عمل",
   "study_and_work.career_and_travel.ro_contract_01": "عقد عمل",
   "study_and_work.career_and_travel.ro_interview_01": "مقابلة عمل",
@@ -586,6 +668,11 @@
    "en": "laundry room",
    "hi": "धुलाई का कमरा"
   },
+  "home.bathroom.ro_0734_a1": {
+   "ar": "قطعة صابون",
+   "en": "soap piece",
+   "hi": "साबुन टुकड़ा"
+  },
   "home.bathroom.ro_0735_a1": {
    "ar": "منشفة وجه",
    "en": "face towel",
@@ -720,6 +807,11 @@
    "ar": "مفروشات سرير",
    "en": "bed linen",
    "hi": "बेड लिनेन"
+  },
+  "home.bedroom.ro_0157": {
+   "ar": "وسادة مريحة",
+   "en": "ergonomic pillow",
+   "hi": "एर्गोनोमिक तकिया"
   },
   "home.bedroom.ro_0159": {
    "ar": "قيلولة",
@@ -1016,6 +1108,11 @@
    "en": "ivory white tone",
    "hi": "हाथीदांत सफेद टोन"
   },
+  "home.colors.ro_1641_b1": {
+   "ar": "قماش شبه شفاف",
+   "en": "semi transparent fabric",
+   "hi": "अर्धपारदर्शी कपड़ा"
+  },
   "home.colors.ro_1643_b1": {
    "ar": "تشطيب سطح مات",
    "en": "matte surface finish",
@@ -1121,6 +1218,11 @@
    "en": "window cleaner",
    "hi": "खिड़की क्लीनर"
   },
+  "home.garden_clean.ro_0181": {
+   "ar": "مسح الغبار",
+   "en": "dust wipe",
+   "hi": "धूल पोंछा"
+  },
   "home.garden_clean.ro_0182": {
    "ar": "سقي الزهور",
    "en": "water flowers",
@@ -1161,6 +1263,11 @@
    "en": "clay pot",
    "hi": "मिट्टी बर्तन"
   },
+  "home.garden_clean.ro_0792_a2": {
+   "ar": "نظيف تماما",
+   "en": "fully clean",
+   "hi": "पूरी तरह साफ"
+  },
   "home.garden_clean.ro_0829_b1": {
    "ar": "سلة مهملات",
    "en": "trash can",
@@ -1196,6 +1303,11 @@
    "en": "fruit tree",
    "hi": "फल पेड़"
   },
+  "home.garden_clean.ro_1632_a2": {
+   "ar": "عشب أخضر موحد",
+   "en": "uniform green lawn",
+   "hi": "एकसमान हरा लॉन"
+  },
   "home.garden_clean.ro_1633_a2": {
    "ar": "سياج خشبي",
    "en": "wooden fence",
@@ -1216,6 +1328,11 @@
    "en": "knife",
    "hi": "चाकू"
   },
+  "home.kitchen.ro_0017": {
+   "ar": "قدر",
+   "en": "pot",
+   "hi": "बर्तन"
+  },
   "home.kitchen.ro_0019": {
    "ar": "كوب",
    "en": "cup",
@@ -1225,6 +1342,511 @@
    "ar": "طاولة طعام",
    "en": "dining table",
    "hi": "भोजन मेज"
+  },
+  "home.kitchen.ro_0087": {
+   "ar": "منديل",
+   "en": "napkin",
+   "hi": "नैपकिन"
+  },
+  "home.kitchen.ro_0088": {
+   "ar": "برطمان",
+   "en": "jar",
+   "hi": "जार"
+  },
+  "home.kitchen.ro_0141": {
+   "ar": "منخل",
+   "en": "sieve",
+   "hi": "छलनी"
+  },
+  "home.kitchen.ro_0143": {
+   "ar": "مريول مطبخ",
+   "en": "kitchen apron",
+   "hi": "रसोई एप्रन"
+  },
+  "home.kitchen.ro_0144": {
+   "ar": "خزانة مطبخ",
+   "en": "kitchen cabinet",
+   "hi": "रसोई अलमारी"
+  },
+  "home.kitchen.ro_0145": {
+   "ar": "سطح مطبخ",
+   "en": "kitchen countertop",
+   "hi": "रसोई काउंटरटॉप"
+  },
+  "home.kitchen.ro_0146": {
+   "ar": "أواني طهي",
+   "en": "cooking pots",
+   "hi": "खाना पकाने बर्तन"
+  },
+  "home.kitchen.ro_0147": {
+   "ar": "اطبخ الطعام",
+   "en": "cook food",
+   "hi": "खाना पकाएं"
+  },
+  "home.kitchen.ro_0728_a1": {
+   "ar": "زاوية المطبخ",
+   "en": "kitchen corner",
+   "hi": "रसोई कोना"
+  },
+  "home.kitchen.ro_0729_a1": {
+   "ar": "طبق عميق",
+   "en": "deep plate",
+   "hi": "गहरी प्लेट"
+  },
+  "home.kitchen.ro_0730_a1": {
+   "ar": "كوب زجاجي",
+   "en": "glass cup",
+   "hi": "कांच का कप"
+  },
+  "home.kitchen.ro_0731_a1": {
+   "ar": "ملعقة صغيرة",
+   "en": "small spoon",
+   "hi": "छोटी चम्मच"
+  },
+  "home.kitchen.ro_0732_a1": {
+   "ar": "ملعقة كبيرة",
+   "en": "large spoon",
+   "hi": "बड़ी चम्मच"
+  },
+  "home.kitchen.ro_0763_a2": {
+   "ar": "سكين خبز",
+   "en": "bread knife",
+   "hi": "रोटी चाकू"
+  },
+  "home.kitchen.ro_0764_a2": {
+   "ar": "قدر طهي",
+   "en": "cooking pot",
+   "hi": "खाना पकाने बर्तन"
+  },
+  "home.kitchen.ro_0765_a2": {
+   "ar": "مقلاة عميقة",
+   "en": "deep pan",
+   "hi": "गहरी कड़ाही"
+  },
+  "home.kitchen.ro_0766_a2": {
+   "ar": "فنجان قهوة",
+   "en": "coffee cup",
+   "hi": "कॉफी कप"
+  },
+  "home.kitchen.ro_0767_a2": {
+   "ar": "طاولة إفطار",
+   "en": "breakfast table",
+   "hi": "नाश्ते की मेज"
+  },
+  "home.kitchen.ro_0799_b1": {
+   "ar": "قارورة ماء",
+   "en": "water carafe",
+   "hi": "पानी का कैराफ"
+  },
+  "home.kitchen.ro_0800_b1": {
+   "ar": "وعاء سلطة",
+   "en": "salad bowl",
+   "hi": "सलाद कटोरा"
+  },
+  "home.kitchen.ro_0801_b1": {
+   "ar": "صينية خبز",
+   "en": "baking tray",
+   "hi": "बेकिंग ट्रे"
+  },
+  "home.kitchen.ro_0802_b1": {
+   "ar": "صينية تقديم",
+   "en": "serving platter",
+   "hi": "परोसने की थाली"
+  },
+  "home.kitchen.ro_0803_b1": {
+   "ar": "مصفاة شاي",
+   "en": "tea strainer",
+   "hi": "चाय छलनी"
+  },
+  "home.kitchen.ro_0804_b1": {
+   "ar": "مبشرة جبن",
+   "en": "cheese grater",
+   "hi": "पनीर कद्दूकस"
+  },
+  "home.kitchen.ro_1504_a1": {
+   "ar": "كوب ماء",
+   "en": "water glass",
+   "hi": "पानी का गिलास"
+  },
+  "home.kitchen.ro_1577_a2": {
+   "ar": "ملعقة حساء عميقة",
+   "en": "deep soup ladle",
+   "hi": "गहरा सूप चमचा"
+  },
+  "home.kitchen.ro_1579_a2": {
+   "ar": "صندوق تخزين طعام",
+   "en": "food storage box",
+   "hi": "भोजन भंडारण डिब्बा"
+  },
+  "home.kitchen.ro_1580_a2": {
+   "ar": "سلة فواكه منسوجة",
+   "en": "woven fruit basket",
+   "hi": "बुनी फलों टोकरी"
+  },
+  "home.kitchen.ro_1581_a2": {
+   "ar": "قالب كيك معدني",
+   "en": "metal cake pan",
+   "hi": "धातु केक पैन"
+  },
+  "home.kitchen.ro_1646_b1": {
+   "ar": "فتاحة علب عملية",
+   "en": "practical can opener",
+   "hi": "व्यावहारिक कैन ओपनर"
+  },
+  "home.kitchen.ro_1647_b1": {
+   "ar": "عصارة حمضيات يدوية",
+   "en": "manual citrus juicer",
+   "hi": "मैनुअल साइट्रस जूसर"
+  },
+  "home.kitchen.ro_1648_b1": {
+   "ar": "قفاز فرن",
+   "en": "oven mitt",
+   "hi": "ओवन मिट"
+  },
+  "home.living.ro_0041": {
+   "ar": "غرفة معيشة",
+   "en": "living room",
+   "hi": "लिविंग रूम"
+  },
+  "home.living.ro_0048": {
+   "ar": "جدار",
+   "en": "wall",
+   "hi": "दीवार"
+  },
+  "home.living.ro_0049": {
+   "ar": "مصباح",
+   "en": "lamp",
+   "hi": "लैंप"
+  },
+  "home.living.ro_0050": {
+   "ar": "كرسي بذراعين",
+   "en": "armchair",
+   "hi": "आर्मचेयर"
+  },
+  "home.living.ro_0107": {
+   "ar": "طاولة قهوة",
+   "en": "coffee table",
+   "hi": "कॉफी टेबल"
+  },
+  "home.living.ro_0108": {
+   "ar": "رف كتب",
+   "en": "bookshelf",
+   "hi": "बुकशेल्फ"
+  },
+  "home.living.ro_0109": {
+   "ar": "رف حائط",
+   "en": "wall shelf",
+   "hi": "दीवार शेल्फ"
+  },
+  "home.living.ro_0110": {
+   "ar": "إطار صورة",
+   "en": "photo frame",
+   "hi": "फोटो फ्रेम"
+  },
+  "home.living.ro_0111": {
+   "ar": "مزهرة",
+   "en": "vase",
+   "hi": "फूलदान"
+  },
+  "home.living.ro_0113": {
+   "ar": "سقف",
+   "en": "ceiling",
+   "hi": "छत"
+  },
+  "home.living.ro_0114": {
+   "ar": "أرضية",
+   "en": "floor",
+   "hi": "फर्श"
+  },
+  "home.living.ro_0115": {
+   "ar": "أثاث",
+   "en": "furniture",
+   "hi": "फर्नीचर"
+  },
+  "home.living.ro_0165": {
+   "ar": "قاعة",
+   "en": "hall",
+   "hi": "हॉल"
+  },
+  "home.living.ro_0166": {
+   "ar": "كاشط الأحذية",
+   "en": "shoe scraper",
+   "hi": "जूता खुरचनी"
+  },
+  "home.living.ro_0167": {
+   "ar": "حافة النافذة",
+   "en": "window sill",
+   "hi": "खिड़की की चौखट"
+  },
+  "home.living.ro_0743_a1": {
+   "ar": "غرفة المعيشة",
+   "en": "living room",
+   "hi": "बैठक कक्ष"
+  },
+  "home.living.ro_0744_a1": {
+   "ar": "أريكة",
+   "en": "sofa",
+   "hi": "सोफा"
+  },
+  "home.living.ro_0745_a1": {
+   "ar": "كرسي خشبي",
+   "en": "wooden chair",
+   "hi": "लकड़ी की कुर्सी"
+  },
+  "home.living.ro_0746_a1": {
+   "ar": "طاولة مستديرة",
+   "en": "round table",
+   "hi": "गोल मेज"
+  },
+  "home.living.ro_0747_a1": {
+   "ar": "سجادة",
+   "en": "rug",
+   "hi": "कालीन"
+  },
+  "home.living.ro_0778_a2": {
+   "ar": "نافذة كبيرة",
+   "en": "large window",
+   "hi": "बड़ी खिड़की"
+  },
+  "home.living.ro_0779_a2": {
+   "ar": "باب المدخل",
+   "en": "front door",
+   "hi": "मुख्य द्वार"
+  },
+  "home.living.ro_0780_a2": {
+   "ar": "جدار أبيض",
+   "en": "white wall",
+   "hi": "सफेद दीवार"
+  },
+  "home.living.ro_0781_a2": {
+   "ar": "مصباح أرضي",
+   "en": "floor lamp",
+   "hi": "फर्श लैंप"
+  },
+  "home.living.ro_0782_a2": {
+   "ar": "كرسي مريح",
+   "en": "armchair",
+   "hi": "आरामदायक कुर्सी"
+  },
+  "home.living.ro_0817_b1": {
+   "ar": "طاولة جانبية",
+   "en": "side table",
+   "hi": "साइड टेबल"
+  },
+  "home.living.ro_0818_b1": {
+   "ar": "رف كتب",
+   "en": "bookshelf",
+   "hi": "किताबों की अलमारी"
+  },
+  "home.living.ro_0819_b1": {
+   "ar": "رف خشبي",
+   "en": "wooden shelf",
+   "hi": "लकड़ी का शेल्फ"
+  },
+  "home.living.ro_0820_b1": {
+   "ar": "فن جداري",
+   "en": "wall art",
+   "hi": "दीवार कला"
+  },
+  "home.living.ro_0821_b1": {
+   "ar": "مزهرة زجاجية",
+   "en": "glass vase",
+   "hi": "कांच का फूलदान"
+  },
+  "home.living.ro_1537_a1": {
+   "ar": "سجادة كبيرة",
+   "en": "large rug",
+   "hi": "बड़ा कालीन"
+  },
+  "home.living.ro_1610_a2": {
+   "ar": "سقف عالي",
+   "en": "high ceiling",
+   "hi": "ऊंची छत"
+  },
+  "home.living.ro_1611_a2": {
+   "ar": "أرضية خشبية دافئة",
+   "en": "warm wooden floor",
+   "hi": "गर्म लकड़ी फर्श"
+  },
+  "home.living.ro_1612_a2": {
+   "ar": "أثاث",
+   "en": "furniture",
+   "hi": "फर्नीचर"
+  },
+  "home.living.ro_1613_a2": {
+   "ar": "وسادة زخرفية",
+   "en": "decorative pillow",
+   "hi": "सजावटी तकिया"
+  },
+  "home.living.ro_1614_a2": {
+   "ar": "ستارة خفيفة",
+   "en": "light curtain",
+   "hi": "हल्का पर्दा"
+  },
+  "home.living.ro_5930_a2": {
+   "ar": "خزانة خشبية",
+   "en": "wooden wardrobe",
+   "hi": "लकड़ी की अलमारी"
+  },
+  "home.living.ro_5932_a2": {
+   "ar": "صورة بإطار",
+   "en": "framed picture",
+   "hi": "फ्रेम की तस्वीर"
+  },
+  "life.body_health.ro_0227_a1": {
+   "ar": "رأس",
+   "en": "head",
+   "hi": "सिर"
+  },
+  "life.body_health.ro_0228_a1": {
+   "ar": "عين",
+   "en": "eye",
+   "hi": "आंख"
+  },
+  "life.body_health.ro_0229_a1": {
+   "ar": "أذن",
+   "en": "ear",
+   "hi": "कान"
+  },
+  "life.body_health.ro_0230_a1": {
+   "ar": "أنف",
+   "en": "nose",
+   "hi": "नाक"
+  },
+  "life.body_health.ro_0231_a1": {
+   "ar": "فم",
+   "en": "mouth",
+   "hi": "मुंह"
+  },
+  "life.body_health.ro_0232_a1": {
+   "ar": "يد",
+   "en": "hand",
+   "hi": "हाथ"
+  },
+  "life.body_health.ro_0233_a1": {
+   "ar": "رجل",
+   "en": "leg",
+   "hi": "पैर"
+  },
+  "life.body_health.ro_0234_a1": {
+   "ar": "قلب",
+   "en": "heart",
+   "hi": "दिल"
+  },
+  "life.body_health.ro_0235_a1": {
+   "ar": "سن",
+   "en": "tooth",
+   "hi": "दांत"
+  },
+  "life.body_health.ro_0236_a1": {
+   "ar": "شعر",
+   "en": "hair",
+   "hi": "बाल"
+  },
+  "life.body_health.ro_0237_a1": {
+   "ar": "صحة",
+   "en": "health",
+   "hi": "स्वास्थ्य"
+  },
+  "life.body_health.ro_0289_a2": {
+   "ar": "وجه",
+   "en": "face",
+   "hi": "चेहरा"
+  },
+  "life.body_health.ro_0290_a2": {
+   "ar": "رقبة",
+   "en": "neck",
+   "hi": "गर्दन"
+  },
+  "life.body_health.ro_0291_a2": {
+   "ar": "كتف",
+   "en": "shoulder",
+   "hi": "कंधा"
+  },
+  "life.body_health.ro_0292_a2": {
+   "ar": "إصبع",
+   "en": "finger",
+   "hi": "उंगली"
+  },
+  "life.body_health.ro_0294_a2": {
+   "ar": "ركبة",
+   "en": "knee",
+   "hi": "घुटना"
+  },
+  "life.body_health.ro_0295_a2": {
+   "ar": "ظهر",
+   "en": "back",
+   "hi": "पीठ"
+  },
+  "life.body_health.ro_0296_a2": {
+   "ar": "معدة",
+   "en": "stomach",
+   "hi": "पेट"
+  },
+  "life.body_health.ro_0297_a2": {
+   "ar": "دواء",
+   "en": "medicine",
+   "hi": "दवा"
+  },
+  "life.body_health.ro_0298_a2": {
+   "ar": "طبيب",
+   "en": "doctor",
+   "hi": "डॉक्टर"
+  },
+  "life.body_health.ro_0345_b1": {
+   "ar": "صداع",
+   "en": "headache",
+   "hi": "सिरदर्द"
+  },
+  "life.body_health.ro_0346_b1": {
+   "ar": "حمى",
+   "en": "fever",
+   "hi": "बुखार"
+  },
+  "life.body_health.ro_0347_b1": {
+   "ar": "سعال",
+   "en": "cough",
+   "hi": "खांसी"
+  },
+  "life.body_health.ro_0348_b1": {
+   "ar": "زكام",
+   "en": "cold",
+   "hi": "जुकाम"
+  },
+  "life.body_health.ro_0349_b1": {
+   "ar": "مستشفى",
+   "en": "hospital",
+   "hi": "अस्पताल"
+  },
+  "life.body_health.ro_0350_b1": {
+   "ar": "صيدلية",
+   "en": "pharmacy",
+   "hi": "फार्मेसी"
+  },
+  "life.body_health.ro_0351_b1": {
+   "ar": "وصفة طبية",
+   "en": "prescription",
+   "hi": "नुस्खा"
+  },
+  "life.body_health.ro_0352_b1": {
+   "ar": "كوع",
+   "en": "elbow",
+   "hi": "कोहनी"
+  },
+  "life.body_health.ro_0353_b1": {
+   "ar": "صحي",
+   "en": "healthy",
+   "hi": "स्वस्थ"
+  },
+  "life.body_health.ro_0887_a1": {
+   "ar": "جبهة",
+   "en": "forehead",
+   "hi": "माथा"
+  },
+  "life.body_health.ro_0888_a1": {
+   "ar": "العين اليمنى",
+   "en": "right eye",
+   "hi": "दाहिनी आंख"
   }
  },
  "items": {
