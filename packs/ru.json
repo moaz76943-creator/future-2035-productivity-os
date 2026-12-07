@@ -45,6 +45,28 @@
   "home.appliances.ru_0173": "سخان ماء",
   "home.appliances.ru_0174": "سلك توصيل كهربائي",
   "home.appliances.ru_0175": "مفتاح الكهرباء",
+  "home.appliances.ru_0773_a1": "ثلاجة",
+  "home.appliances.ru_0774_a1": "غسالة ملابس",
+  "home.appliances.ru_0775_a1": "غسالة صحون",
+  "home.appliances.ru_0776_a1": "فرن كهربائي",
+  "home.appliances.ru_0777_a1": "موقد غاز",
+  "home.appliances.ru_0778_a1": "تلفاز ذكي",
+  "home.appliances.ru_0779_a1": "مكواة بخار",
+  "home.appliances.ru_0780_a1": "مكنسة يدوية",
+  "home.appliances.ru_0781_a1": "مكيف هواء",
+  "home.appliances.ru_0782_a1": "مروحة مكتب",
+  "home.appliances.ru_0838_a2": "ميكروويف صغير",
+  "home.appliances.ru_0839_a2": "غلاية حفظ الحرارة",
+  "home.appliances.ru_0840_a2": "خلاط مطبخ",
+  "home.appliances.ru_0841_a2": "محمصة خبز",
+  "home.appliances.ru_0842_a2": "مجفف شعر",
+  "home.appliances.ru_0843_a2": "صانع قهوة",
+  "home.appliances.ru_0844_a2": "ريموت تلفاز",
+  "home.appliances.ru_0845_a2": "مقبس حائط",
+  "home.appliances.ru_0846_a2": "مصباح موفر للطاقة",
+  "home.appliances.ru_1510_a1": "مكنسة قوية",
+  "home.appliances.ru_1586_a2": "غلاية شاي كهربائية",
+  "home.appliances.ru_1587_a2": "عصارة طرد مركزي",
   "home.appliances.socket": "مقبس كهرباء",
   "home.appliances.television": "تلفاز",
   "home.appliances.toaster": "محمصة خبز",
@@ -759,6 +781,293 @@
   "world.transport_travel.taxi": "سيارة أجرة",
   "world.transport_travel.ticket": "تذكرة",
   "world.transport_travel.train": "قطار"
+ },
+ "gloss": {
+  "advanced_topics.society_and_tech.ru-adv-tech-01": {
+   "ar": "حماية البيانات",
+   "en": "data protection",
+   "hi": "डेटा सुरक्षा"
+  },
+  "advanced_topics.society_and_tech.ru-adv-tech-02": {
+   "ar": "ذكاء اصطناعي",
+   "en": "artificial intelligence",
+   "hi": "कृत्रिम बुद्धिमत्ता"
+  },
+  "advanced_topics.society_and_tech.ru-adv-tech-03": {
+   "ar": "تغير المناخ",
+   "en": "climate change",
+   "hi": "जलवायु परिवर्तन"
+  },
+  "advanced_topics.society_and_tech.ru-adv-tech-04": {
+   "ar": "طاقة متجددة",
+   "en": "renewable energy",
+   "hi": "नवीकरणीय ऊर्जा"
+  },
+  "advanced_topics.society_and_tech.ru-adv-tech-05": {
+   "ar": "وسائل التواصل الاجتماعي",
+   "en": "social media",
+   "hi": "सोशल मीडिया"
+  },
+  "advanced_topics.society_and_tech.ru-adv-tech-06": {
+   "ar": "أمن سيبراني",
+   "en": "cybersecurity",
+   "hi": "साइबर सुरक्षा"
+  },
+  "advanced_topics.society_and_tech.ru-adv-tech-07": {
+   "ar": "تلوث بيئي",
+   "en": "environmental pollution",
+   "hi": "पर्यावरण प्रदूषण"
+  },
+  "advanced_topics.society_and_tech.ru-adv-tech-08": {
+   "ar": "عدالة اجتماعية",
+   "en": "social justice",
+   "hi": "सामाजिक न्याय"
+  },
+  "advanced_topics.society_and_tech.ru-adv-tech-09": {
+   "ar": "تطور تقني",
+   "en": "technological development",
+   "hi": "तकनीकी विकास"
+  },
+  "advanced_topics.society_and_tech.ru-adv-tech-10": {
+   "ar": "فجوة رقمية",
+   "en": "digital divide",
+   "hi": "डिजिटल विभाजन"
+  },
+  "advanced_topics.society_and_tech.ru-adv-tech-11": {
+   "ar": "عمل عن بعد",
+   "en": "remote work",
+   "hi": "दूरस्थ कार्य"
+  },
+  "advanced_topics.society_and_tech.ru-adv-tech-12": {
+   "ar": "رأي عام",
+   "en": "public opinion",
+   "hi": "जनमत"
+  },
+  "advanced_topics.society_and_tech.ru-adv-tech-13": {
+   "ar": "تنمية مستدامة",
+   "en": "sustainable development",
+   "hi": "सतत विकास"
+  },
+  "advanced_topics.society_and_tech.ru-adv-tech-14": {
+   "ar": "تأثير اجتماعي",
+   "en": "social impact",
+   "hi": "सामाजिक प्रभाव"
+  },
+  "core_basics.actions_and_movement.ru_v_03": {
+   "ar": "مشي",
+   "en": "walk",
+   "hi": "टहलना"
+  },
+  "core_basics.actions_and_movement.ru_v_04": {
+   "ar": "جري",
+   "en": "run",
+   "hi": "दौड़ना"
+  },
+  "core_basics.actions_and_movement.ru_v_05": {
+   "ar": "جلوس",
+   "en": "sit",
+   "hi": "बैठना"
+  },
+  "core_basics.actions_and_movement.ru_v_06": {
+   "ar": "وقوف",
+   "en": "stand",
+   "hi": "खड़ा होना"
+  },
+  "core_basics.actions_and_movement.ru_v_07": {
+   "ar": "قفز",
+   "en": "jump",
+   "hi": "कूदना"
+  },
+  "core_basics.actions_and_movement.ru_v_08": {
+   "ar": "توقف",
+   "en": "stop",
+   "hi": "रुकना"
+  },
+  "daily_life.food_and_shopping.ru_006": {
+   "ar": "سوبرماركت",
+   "en": "supermarket",
+   "hi": "सुपरमार्केट"
+  },
+  "daily_life.food_and_shopping.ru_012": {
+   "ar": "طازج",
+   "en": "fresh",
+   "hi": "ताज़ा"
+  },
+  "daily_life.food_and_shopping.ru_013": {
+   "ar": "رخيص",
+   "en": "cheap",
+   "hi": "सस्ता"
+  },
+  "daily_life.home_and_city.ru_dl_hc_08": {
+   "ar": "غرفة",
+   "en": "room",
+   "hi": "कमरा"
+  },
+  "home.appliances.ru_0053": {
+   "ar": "غسالة صحون",
+   "en": "dishwasher",
+   "hi": "डिशवॉशर"
+  },
+  "home.appliances.ru_0055": {
+   "ar": "موقد",
+   "en": "stove",
+   "hi": "स्टोव"
+  },
+  "home.appliances.ru_0116": {
+   "ar": "ميكروويف",
+   "en": "microwave",
+   "hi": "माइक्रोवेव"
+  },
+  "home.appliances.ru_0117": {
+   "ar": "غلاية كهربائية",
+   "en": "electric kettle",
+   "hi": "इलेक्ट्रिक केतली"
+  },
+  "home.appliances.ru_0118": {
+   "ar": "خلاط",
+   "en": "blender",
+   "hi": "ब्लेंडर"
+  },
+  "home.appliances.ru_0121": {
+   "ar": "آلة قهوة",
+   "en": "coffee machine",
+   "hi": "कॉफी मशीन"
+  },
+  "home.appliances.ru_0171": {
+   "ar": "فريزر",
+   "en": "freezer",
+   "hi": "फ्रीजर"
+  },
+  "home.appliances.ru_0172": {
+   "ar": "منقي هواء",
+   "en": "air purifier",
+   "hi": "एयर प्यूरीफायर"
+  },
+  "home.appliances.ru_0173": {
+   "ar": "سخان ماء",
+   "en": "water heater",
+   "hi": "वॉटर हीटर"
+  },
+  "home.appliances.ru_0174": {
+   "ar": "سلك تمديد",
+   "en": "extension cord",
+   "hi": "एक्सटेंशन कॉर्ड"
+  },
+  "home.appliances.ru_0175": {
+   "ar": "مفتاح",
+   "en": "switch",
+   "hi": "स्विच"
+  },
+  "home.appliances.ru_0773_a1": {
+   "ar": "ثلاجة",
+   "en": "refrigerator",
+   "hi": "रेफ्रिजरेटर"
+  },
+  "home.appliances.ru_0774_a1": {
+   "ar": "غسالة ملابس",
+   "en": "washing machine",
+   "hi": "वॉशिंग मशीन"
+  },
+  "home.appliances.ru_0775_a1": {
+   "ar": "غسالة صحون",
+   "en": "dishwasher",
+   "hi": "डिशवॉशर"
+  },
+  "home.appliances.ru_0776_a1": {
+   "ar": "فرن كهربائي",
+   "en": "electric oven",
+   "hi": "इलेक्ट्रिक ओवन"
+  },
+  "home.appliances.ru_0777_a1": {
+   "ar": "موقد غاز",
+   "en": "gas stove",
+   "hi": "गैस स्टोव"
+  },
+  "home.appliances.ru_0778_a1": {
+   "ar": "تلفاز ذكي",
+   "en": "smart tv",
+   "hi": "स्मार्ट टीवी"
+  },
+  "home.appliances.ru_0779_a1": {
+   "ar": "مكواة بخار",
+   "en": "steam iron",
+   "hi": "स्टीम आयरन"
+  },
+  "home.appliances.ru_0780_a1": {
+   "ar": "مكنسة يدوية",
+   "en": "handheld vacuum",
+   "hi": "हैंडहेल्ड वैक्यूम"
+  },
+  "home.appliances.ru_0781_a1": {
+   "ar": "مكيف هواء",
+   "en": "air conditioner",
+   "hi": "एयर कंडीशनर"
+  },
+  "home.appliances.ru_0782_a1": {
+   "ar": "مروحة مكتب",
+   "en": "desk fan",
+   "hi": "डेस्क फैन"
+  },
+  "home.appliances.ru_0838_a2": {
+   "ar": "ميكروويف صغير",
+   "en": "compact microwave",
+   "hi": "कॉम्पैक्ट माइक्रोवेव"
+  },
+  "home.appliances.ru_0839_a2": {
+   "ar": "غلاية حفظ الحرارة",
+   "en": "keep warm kettle",
+   "hi": "कीप वार्म केतली"
+  },
+  "home.appliances.ru_0840_a2": {
+   "ar": "خلاط مطبخ",
+   "en": "kitchen blender",
+   "hi": "किचन ब्लेंडर"
+  },
+  "home.appliances.ru_0841_a2": {
+   "ar": "محمصة خبز",
+   "en": "bread toaster",
+   "hi": "ब्रेड टोस्टर"
+  },
+  "home.appliances.ru_0842_a2": {
+   "ar": "مجفف شعر",
+   "en": "hair dryer",
+   "hi": "हेयर ड्रायर"
+  },
+  "home.appliances.ru_0843_a2": {
+   "ar": "صانع قهوة",
+   "en": "coffee maker",
+   "hi": "कॉफी मेकर"
+  },
+  "home.appliances.ru_0844_a2": {
+   "ar": "ريموت تلفاز",
+   "en": "tv remote",
+   "hi": "टीवी रिमोट"
+  },
+  "home.appliances.ru_0845_a2": {
+   "ar": "مقبس حائط",
+   "en": "wall outlet",
+   "hi": "वॉल आउटलेट"
+  },
+  "home.appliances.ru_0846_a2": {
+   "ar": "مصباح موفر للطاقة",
+   "en": "energy saving bulb",
+   "hi": "एनर्जी सेविंग बल्ब"
+  },
+  "home.appliances.ru_1510_a1": {
+   "ar": "مكنسة قوية",
+   "en": "powerful vacuum",
+   "hi": "पावरफुल वैक्यूम"
+  },
+  "home.appliances.ru_1586_a2": {
+   "ar": "غلاية شاي كهربائية",
+   "en": "electric tea kettle",
+   "hi": "इलेक्ट्रिक टी केतली"
+  },
+  "home.appliances.ru_1587_a2": {
+   "ar": "عصارة طرد مركزي",
+   "en": "centrifugal juicer",
+   "hi": "सेंट्रीफ्यूगल जूसर"
+  }
  },
  "items": {
   "advanced_topics.society_and_tech.ru-adv-tech-01": "защита персональных данных",
