@@ -23,6 +23,13 @@ def too_many_dropped(drafted, kept):
     return drafted >= MIN_BATCH and (drafted - kept) > DROP_LIMIT * drafted
 
 
+def same_word_in_branch(items, key, word):
+    """True if another word of the same topic already has this exact text (compared without case)."""
+    branch = key.rsplit('.', 1)[0] + '.'
+    low = word.lower()
+    return any(k.startswith(branch) and isinstance(w, str) and w.lower() == low for k, w in items.items())
+
+
 def dedupe(kept, branch_words):
     """Drops words repeated inside one branch (existing words win). Returns the cleaned dict."""
     seen = {w.strip().lower() for w in branch_words}
@@ -60,3 +67,107 @@ def backcheck(agent, name, items, drafted_by):
               'a wrong word or a bad second meaning is not).')
     bad = agent.critic(review, doubt, label)
     return bad if bad is not None else set()
+
+
+# ---- deterministic audit of finished packs ------------------------------------------------
+import unicodedata  # noqa: E402
+
+import rules  # noqa: E402
+
+_INVISIBLE = re.compile('[​‍‎‏‪-‮⁠﻿­]')
+_CONTROL = re.compile(r'[\x00-\x08\x0b-\x1f\x7f]')
+_PERSIAN_LANGS = {'fa', 'ur'}
+_ARAB_MAP = {'ي': 'ی', 'ك': 'ک', 'ى': 'ی'}   # ي ك ى -> ی ک ی
+_ZWNJ_SCRIPTS = {'Arab'}
+_EDGE_PUNCT = re.compile(r'^[\s.,;:!?"“”()\[\]/\\-]+|[\s.,;:!?"“”()\[\]/\\-]+$')
+_LATIN = re.compile('[A-Za-z]')
+
+
+def normalize(text, code, script='Latn'):
+    """The same word, cleaned: NFC, no invisible marks (ZWNJ stays in Arabic script), single
+    spaces, and the Persian/Urdu letters instead of the Arabic look-alikes."""
+    t = unicodedata.normalize('NFC', str(text))
+    t = _INVISIBLE.sub('', t)
+    if script not in _ZWNJ_SCRIPTS:
+        t = t.replace('‌', '')
+    if code.split('-')[0] in _PERSIAN_LANGS:
+        t = ''.join(_ARAB_MAP.get(ch, ch) for ch in t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+
+def word_problems(word, code, script, trusted=False):
+    """(errors, warnings) for one word. Errors are certain defects (the word is quarantined and
+    redone); warnings are only reported. `trusted` = the user's own list word (long phrases and
+    Latin letters only warn); `script` None = a language the app has no script table for."""
+    errors, warns = [], []
+    w = str(word)
+    if _CONTROL.search(w) or '<' in w or '{' in w:
+        errors.append('control character or markup')
+    if not w.strip():
+        errors.append('empty')
+    tokens = w.lower().split()
+    if any(a == b and len(a) > 1 for a, b in zip(tokens, tokens[1:])) or any(tokens.count(t) >= 3 for t in set(tokens)):
+        errors.append('repeated word (degenerate text)')
+    if len(w) > 48:
+        (warns if trusted else errors).append('longer than 48 characters')
+    if script:
+        problem = rules.term_problem(w[:48], script)
+        if problem and problem != 'bad text':
+            errors.append(problem)
+        if script != 'Latn' and _LATIN.search(w):
+            (warns if trusted else errors).append('latin letters in a non-Latin script')
+    if _EDGE_PUNCT.search(w) and len(w) > 1:
+        warns.append('punctuation at the edge')
+    return errors, warns
+
+
+def audit_pack(pack, code, script, concept_keys):
+    """Audit one pack. Returns {'errors': [(key, reason)], 'warnings': [(key, reason)]}.
+    The user's own list words (keys that are not shared concepts) get warnings for long phrases
+    and Latin letters; the agents' concept words are held to the strict rules."""
+    out = {'errors': [], 'warnings': []}
+    seen = {}
+    for key, word in pack.get('items', {}).items():
+        errs, warns = word_problems(word, code, script, trusted=key not in concept_keys)
+        out['errors'] += [(key, e) for e in errs]
+        out['warnings'] += [(key, w) for w in warns]
+        branch = '.'.join(key.split('.')[:2])
+        dup = seen.setdefault((branch, str(word).strip().lower()), key)
+        if dup != key:
+            out['warnings'].append((key, f'duplicate of {dup}'))
+    if 'pron' in pack:
+        out['errors'].append(('pron', 'written pronunciation is not allowed'))
+    return out
+
+
+def quarantine(pack, errors):
+    """Moves defective words out of the pack (items, levels, gloss, ar). Returns {key: {word, reason}}."""
+    gone = {}
+    for key, reason in errors:
+        if key in pack.get('items', {}):
+            gone[key] = {'word': pack['items'].pop(key), 'reason': reason}
+            for field in ('levels', 'gloss', 'ar'):
+                if isinstance(pack.get(field), dict):
+                    pack[field].pop(key, None)
+    pack.pop('pron', None)
+    return gone
+
+
+MAX_QUARANTINE_SHARE = 0.5   # more than this many "defects" means the rule is suspect, not the pack
+
+
+def clean_pack(pack, code, script, concept_keys):
+    """Normalizes words and quarantines certain defects. Returns (changed, gone, note).
+    Nothing is removed when more than half of a pack would go (a bug in a rule must not wipe a pack)."""
+    changed = False
+    items = pack.get('items', {})
+    for k, w in list(items.items()):
+        n = normalize(w, code, script or 'Latn')
+        if n and n != w:
+            items[k], changed = n, True
+    res = audit_pack(pack, code, script, concept_keys)
+    bad = {k for k, _ in res['errors'] if k in items}
+    if items and len(bad) > MAX_QUARANTINE_SHARE * len(items):
+        return changed, {}, f'{len(bad)} of {len(items)} words look defective: not removed, check the rules'
+    gone = quarantine(pack, res['errors'])
+    return changed or bool(gone), gone, ''

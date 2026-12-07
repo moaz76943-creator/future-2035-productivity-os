@@ -1,0 +1,261 @@
+lang,id,lvl,pos,main,sub,ar,target
+es,es_0438,1,adv,study,numbers_time,غداً,el día de mañana
+es,es_0452,1,v,study,core_verbs,يحاول,intento
+es,es_0453,1,v,study,core_verbs,يبدأ,empiezo
+es,es_0454,1,v,study,core_verbs,ينهي,termino
+es,es_0455,1,v,study,core_verbs,يبني,construyo
+es,es_0456,1,v,study,core_verbs,يختار,elijo
+es,es_0457,1,v,study,core_verbs,يبحث,busco
+es,es_0458,1,v,study,core_verbs,يجد,encuentro
+es,es_0459,1,v,study,core_verbs,يشتري,compro
+es,es_0460,1,v,study,core_verbs,يطبخ,cocino
+es,es_0461,1,v,study,core_verbs,ينظف,limpio
+es,es_0462,1,v,study,core_verbs,يحلل,analizo
+es,es_0463,1,v,study,core_verbs,يقارن,comparo
+es,es_0464,1,v,study,core_verbs,ينظم,organizo
+es,es_0465,1,v,study,core_verbs,يحسن,mejoro
+es,es_0466,1,v,study,core_verbs,يكتشف,descubro
+es,es_0467,1,v,study,core_verbs,يلخص,resumo
+es,es_0468,1,v,study,core_verbs,يطور,desarrollo
+es,es_0469,1,v,study,core_verbs,يشارك,comparto
+es,es_0470,2,v,study,core_verbs,يحفظ,guardo
+es,es_0471,2,v,study,core_verbs,يخطط,planeo
+es,es_0472,3,v,study,verbs_daily,يتدرب,practico
+es,es_0545,1,n,world,nature_weather,سحابة,la nube
+es,es_0554,1,n,world,nature_weather,جزيرة,la isla
+es,es_0647,2,n,world,city_directions,صيدلية,la farmacia
+es,es_0661,1,n,world,jobs_sports,طبيب,el médico
+es,es_0721,1,adj,home,colors,أحمر فاتح,rojo claro
+es,es_0722,1,adj,home,colors,أزرق فاتح,azul claro
+es,es_0723,1,adj,home,colors,أخضر فاتح,verde claro
+es,es_0724,1,adj,home,colors,أصفر فاتح,amarillo claro
+es,es_0725,1,adj,home,colors,أزرق داكن,azul oscuro
+es,es_0726,1,adj,home,colors,أخضر داكن,verde oscuro
+es,es_0727,2,adj,home,colors,برتقالي فاتح,naranja claro
+es,es_0728,2,adj,home,colors,وردي فاتح,rosa claro
+es,es_0729,2,adj,home,colors,بنفسجي داكن,morado oscuro
+es,es_0730,2,adj,home,colors,بني فاتح,marrón claro
+es,es_0731,3,adj,home,colors,لون محايد,color neutro
+es,es_0732,3,adj,home,colors,لون دافئ,color cálido
+es,es_0733,1,n,home,kitchen,ملعقة صغيرة,una cucharadita
+es,es_0735,1,n,home,kitchen,وعاء طعام,un tazón de comida
+es,es_0736,1,n,home,kitchen,كوب ماء,una taza de agua
+es,es_0737,2,n,home,kitchen,إناء طبخ,una olla de cocina
+es,es_0738,2,n,home,kitchen,طقم أطباق,un juego de platos
+es,es_0739,2,n,home,kitchen,حامل أواني,un agarrador de ollas
+es,es_0740,2,n,home,kitchen,برطمان زجاجي,un frasco de vidrio
+es,es_0741,3,n,home,kitchen,مقياس المطبخ,una balanza de cocina
+es,es_0742,3,n,home,kitchen,مؤقت الطبخ,un temporizador de cocina
+es,es_0743,3,n,home,kitchen,وعاء خلط,un bol para mezclar
+es,es_0744,3,n,home,kitchen,رف التوابل,un especiero
+es,es_0745,1,n,home,bathroom,منشفة صغيرة,una toalla pequeña
+es,es_0747,1,n,home,bathroom,صابون يدين,un jabón de manos
+es,es_0748,2,n,home,bathroom,حوض الاستحمام,una bañera
+es,es_0749,2,n,home,bathroom,رف الحمام,un estante de baño
+es,es_0750,2,n,home,bathroom,حامل فرشاة الأسنان,un portacepillos
+es,es_0751,2,n,home,bathroom,موزع الصابون,un dispensador de jabón
+es,es_0752,2,n,home,bathroom,منشفة قطنية,una toalla de algodón
+es,es_0753,3,n,home,bathroom,خزانة الأدوية,un botiquín
+es,es_0754,3,n,home,bathroom,تهوية الحمام,una ventilación del baño
+es,es_0755,3,n,home,bathroom,ممسحة الحمام,una escobilla de baño
+es,es_0756,3,n,home,bathroom,حوض غسيل الوجه,un lavabo de cara
+es,es_0757,1,n,home,bedroom,وسادة ناعمة,una almohada suave
+es,es_0758,1,n,home,bedroom,بطانية دافئة,una manta cálida
+es,es_0759,1,n,home,bedroom,سرير مفرد,una cama individual
+es,es_0760,2,n,home,bedroom,سرير مزدوج,una cama doble
+es,es_0761,2,n,home,bedroom,خزانة الثياب,un ropero
+es,es_0762,2,n,home,bedroom,مصباح السرير,una lámpara de cama
+es,es_0763,2,n,home,bedroom,ملاءة نظيفة,una sábana limpia
+es,es_0764,2,n,home,bedroom,بطانية قطنية,una manta de algodón
+es,es_0765,3,n,home,bedroom,غرفة هادئة,una habitación tranquila
+es,es_0766,3,n,home,bedroom,مسند الظهر,un respaldo
+es,es_0767,3,n,home,bedroom,مقعد صغير,un taburete pequeño
+es,es_0768,3,n,home,bedroom,غطاء المرتبة,una funda de colchón
+es,es_0769,1,n,home,living,طاولة خشبية,una mesa de madera
+es,es_0770,1,n,home,living,كرسي خشبي,una silla de madera
+es,es_0771,1,n,home,appliances,ثلاجة منزلية,una nevera
+es,es_0773,2,n,home,living,مصباح أرضي,una lámpara de pie
+es,es_0776,2,n,home,garden_clean,بذور الزهور,semillas de flores
+es,es_0777,3,n,home,living,إضاءة طبيعية,una luz natural
+es,es_0778,3,n,home,appliances,كفاءة الطاقة,la eficiencia energética
+es,es_0779,3,n,home,garden_clean,أدوات البستنة,herramientas de jardinería
+es,es_0780,3,n,home,garden_clean,سقي النباتات,regar las plantas
+es,es_0781,1,n,life,produce,تفاحة خضراء,una manzana verde
+es,es_0782,1,n,life,produce,موز طازج,un plátano fresco
+es,es_0783,1,n,life,produce,بطاطس مسلوقة,una papa cocida
+es,es_0784,2,n,life,produce,فواكه طازجة,frutas frescas
+es,es_0785,2,n,life,produce,خضروات طازجة,verduras frescas
+es,es_0786,2,n,life,produce,عصير طازج,un jugo fresco
+es,es_0787,2,n,life,produce,شريحة ليمون,una rodaja de limón
+es,es_0788,3,n,life,produce,حصاد الموسم,la cosecha de temporada
+es,es_0789,3,n,life,produce,منتجات عضوية,productos orgánicos
+es,es_0790,3,n,life,produce,قيمة غذائية,el valor nutricional
+es,es_0791,1,n,life,food_drink,كوب حليب,un vaso de leche
+es,es_0792,1,n,life,food_drink,قطعة خبز,un trozo de pan
+es,es_0793,1,n,life,food_drink,ماء بارد,agua fría
+es,es_0794,2,n,life,food_drink,حساء ساخن,una sopa caliente
+es,es_0795,2,n,life,food_drink,شاي دافئ,un té tibio
+es,es_0796,2,n,life,food_drink,وجبة متوازنة,una comida equilibrada
+es,es_0797,2,n,life,food_drink,سمك مشوي,un pescado asado
+es,es_0798,3,n,life,food_drink,نظام غذائي صحي,una dieta saludable
+es,es_0799,3,n,life,food_drink,طعام منزلي,comida casera
+es,es_0800,3,n,life,food_drink,شرب الماء,beber agua
+es,es_0801,1,n,life,spices_grains,أرز أبيض,arroz blanco
+es,es_0802,1,n,life,spices_grains,ملح الطعام,la sal de mesa
+es,es_0803,2,n,life,spices_grains,حبوب كاملة,granos enteros
+es,es_0804,2,n,life,spices_grains,أرز بني,arroz integral
+es,es_0805,2,n,life,spices_grains,تتبيلة طبيعية,un condimento natural
+es,es_0806,2,n,life,spices_grains,عشبة عطرية,una hierba aromática
+es,es_0807,3,n,life,spices_grains,بذور صحية,semillas saludables
+es,es_0808,3,n,life,spices_grains,دقيق القمح,harina de trigo
+es,es_0809,3,n,life,spices_grains,مكسرات طبيعية,frutos secos naturales
+es,es_0810,3,n,life,spices_grains,توابل خفيفة,especias suaves
+es,es_0811,1,n,life,clothing,قميص أبيض,una camisa blanca
+es,es_0812,1,n,life,clothing,بنطال أزرق,un pantalón azul
+es,es_0813,2,n,life,clothing,معطف شتوي,un abrigo de invierno
+es,es_0814,2,n,life,clothing,حذاء مريح,un zapato cómodo
+es,es_0815,2,n,life,clothing,ملابس قطنية,ropa de algodón
+es,es_0816,2,n,life,clothing,قبعة شمسية,un sombrero para el sol
+es,es_0817,3,n,life,clothing,ملابس يومية,ropa de diario
+es,es_0818,3,n,life,clothing,قماش ناعم,una tela suave
+es,es_0819,3,n,life,clothing,مقاس مناسب,una talla adecuada
+es,es_0820,3,n,life,clothing,حقيبة مدرسية,una mochila escolar
+es,es_0821,1,n,life,body_health,يد يمنى,la mano derecha
+es,es_0822,1,n,life,body_health,يد يسرى,la mano izquierda
+es,es_0823,2,n,life,body_health,جسم سليم,un cuerpo sano
+es,es_0824,2,n,life,body_health,تنفس عميق,una respiración profunda
+es,es_0825,2,n,life,body_health,نوم كافٍ,suficiente sueño
+es,es_0826,2,n,life,body_health,نشاط بدني,actividad física
+es,es_0827,3,n,life,body_health,عادات صحية,hábitos saludables
+es,es_0828,3,n,life,body_health,رعاية صحية,la atención médica
+es,es_0829,3,n,life,body_health,تركيز ذهني,la concentración mental
+es,es_0830,3,n,life,body_health,تعافٍ سريع,una recuperación rápida
+es,es_0831,1,n,life,family_traits,فرد العائلة,un miembro de la familia
+es,es_0832,1,adj,life,family_traits,طيب القلب,de buen corazón
+es,es_0833,2,n,life,family_traits,صديق مخلص,un amigo leal
+es,es_0834,2,adj,life,family_traits,متعاون جداً,muy colaborador
+es,es_0835,2,adj,life,family_traits,منضبط,disciplinado
+es,es_0836,2,adj,life,family_traits,محترم,respetuoso
+es,es_0837,3,n,life,family_traits,روح التعاون,el espíritu de equipo
+es,es_0838,3,adj,life,family_traits,واثق بنفسه,seguro de sí mismo
+es,es_0839,3,adj,life,family_traits,حريص على التعلم,ansioso por aprender
+es,es_0840,3,adj,life,family_traits,متزن,equilibrado
+es,es_0841,3,v,study,verbs_daily,يقرأ الآن,está leyendo
+es,es_0842,3,v,study,verbs_daily,قرأ أمس,leyó ayer
+es,es_0843,3,v,study,verbs_daily,سيقرأ غداً,leerá mañana
+es,es_0844,3,v,study,verbs_daily,يكتب الآن,está escribiendo
+es,es_0845,3,v,study,verbs_daily,كتب رسالة,escribió una nota
+es,es_0846,3,v,study,verbs_daily,يتعلم بجد,aprende rápido
+es,es_0847,3,v,study,verbs_daily,تعلم درساً,aprendió una lección
+es,es_0848,3,v,study,verbs_daily,يدرس يومياً,estudia a diario
+es,es_0849,3,v,study,verbs_daily,درس بتركيز,estudió con atención
+es,es_0850,3,v,study,verbs_daily,يستمع جيداً,escucha con atención
+es,es_0851,3,v,study,verbs_daily,يتحدث بوضوح,habla con claridad
+es,es_0852,3,v,study,verbs_daily,يذهب مبكراً,va temprano
+es,es_0853,3,v,study,verbs_daily,ذهب إلى المدرسة,fue a la escuela
+es,es_0854,3,v,study,verbs_daily,يأكل ببطء,come despacio
+es,es_0855,3,v,study,verbs_daily,يشرب الماء,bebe agua
+es,es_0856,3,v,study,verbs_daily,ينام مبكراً,duerme temprano
+es,es_0857,3,v,study,verbs_daily,يعمل بجدية,trabaja duro
+es,es_0858,3,v,study,verbs_daily,يلعب خارجاً,juega afuera
+es,es_0859,3,v,study,verbs_daily,يساعد الآخرين,ayuda a los demás
+es,es_0860,3,v,study,verbs_daily,يفهم القاعدة,entiende la regla
+es,es_0861,3,v,study,verbs_daily,يتذكر بوضوح,recuerda con claridad
+es,es_0862,3,v,study,verbs_daily,يشرح الفكرة,explica la idea
+es,es_0863,3,v,study,verbs_daily,يبدأ المشروع,empieza hoy
+es,es_0864,3,v,study,verbs_daily,ينهي المهمة,termina temprano
+es,es_0865,3,v,study,verbs_daily,ينظم الوقت,organiza el tiempo
+es,es_0866,1,n,study,school,قلم أزرق,un bolígrafo azul
+es,es_0867,1,n,study,school,ورقة بيضاء,una hoja blanca
+es,es_0868,1,n,study,numbers_time,اثنان,dos
+es,es_0869,1,n,study,numbers_time,ثلاثة,tres
+es,es_0870,1,n,study,numbers_time,أربعة,cuatro
+es,es_0871,1,n,study,numbers_time,خمسة,cinco
+es,es_0872,1,n,study,numbers_time,ستة,seis
+es,es_0873,1,n,study,numbers_time,سبعة,siete
+es,es_0874,1,n,study,numbers_time,ثمانية,ocho
+es,es_0875,1,n,study,numbers_time,تسعة,nueve
+es,es_0876,1,adv,study,grammar_links,الآن فوراً,ahora mismo
+es,es_0877,1,phr,study,polite_phrases,أهلاً وسهلاً,bienvenido aquí
+es,es_0878,2,n,study,school,ملاحظة مهمة,una nota importante
+es,es_0879,2,n,study,school,خطة دراسية,un plan de estudio
+es,es_0880,2,n,study,office_tech,شاشة لمس,una pantalla táctil
+es,es_0881,2,n,study,office_tech,اتصال سريع,una conexión rápida
+es,es_0882,2,n,study,numbers_time,ربع ساعة,un cuarto de hora
+es,es_0883,2,n,study,numbers_time,يوم دراسي,un día escolar
+es,es_0884,2,adv,study,grammar_links,في كل مكان,en todas partes
+es,es_0885,2,adv,study,grammar_links,بهدوء,con calma
+es,es_0886,2,phr,study,polite_phrases,شكراً على المساعدة,gracias por ayudar
+es,es_0887,2,phr,study,polite_phrases,أراك غداً,hasta mañana
+es,es_0888,3,n,study,school,مهارة القراءة,la habilidad lectora
+es,es_0889,3,n,study,school,مهارة الكتابة,la habilidad escrita
+es,es_0890,3,n,study,school,فهم المقروء,la comprensión lectora
+es,es_0891,3,n,study,office_tech,أداة ذكية,una herramienta inteligente
+es,es_0892,3,n,study,office_tech,تنظيم الملفات,la organización de archivos
+es,es_0893,3,n,study,numbers_time,جدول يومي,un horario diario
+es,es_0894,3,n,study,numbers_time,فترة تركيز,una sesión de enfoque
+es,es_0895,3,adv,study,grammar_links,بشكل منظم,de forma ordenada
+es,es_0896,3,adv,study,grammar_links,خطوة بخطوة,paso a paso
+es,es_0897,3,adv,study,grammar_links,في الوقت المحدد,a tiempo
+es,es_0898,3,phr,study,polite_phrases,يسعدني مساعدتك,me alegra ayudarte
+es,es_0899,3,phr,study,polite_phrases,بداية موفقة,un buen comienzo
+es,es_0900,1,n,world,nature_weather,شمس مشرقة,un sol brillante
+es,es_0901,1,n,world,nature_weather,سماء زرقاء,un cielo azul
+es,es_0902,1,n,world,animals_plants,طائر صغير,un pájaro pequeño
+es,es_0903,1,n,world,animals_plants,كلب ودود,un perro amigable
+es,es_0904,1,n,world,transport_travel,سيارة جديدة,un coche nuevo
+es,es_0905,1,n,world,transport_travel,قطار سريع,un tren rápido
+es,es_0906,1,n,world,city_directions,شارع نظيف,una calle limpia
+es,es_0908,1,n,world,jobs_sports,طبيب ماهر,un médico hábil
+es,es_0909,1,n,world,materials_shop,صندوق صغير,una caja pequeña
+es,es_0910,2,n,world,nature_weather,نسيم الصباح,una brisa matinal
+es,es_0911,2,n,world,nature_weather,طقس معتدل,un clima templado
+es,es_0912,2,n,world,nature_weather,بحر هادئ,un mar tranquilo
+es,es_0913,2,n,world,nature_weather,جبل عالٍ,una montaña alta
+es,es_0914,2,n,world,animals_plants,غابة خضراء,un bosque verde
+es,es_0915,2,n,world,animals_plants,نبات منزلي,una planta de interior
+es,es_0916,2,n,world,animals_plants,حياة بحرية,la vida marina
+es,es_0917,2,n,world,animals_plants,زهرة برية,una flor silvestre
+es,es_0918,2,n,world,transport_travel,حقيبة خفيفة,una maleta ligera
+es,es_0919,2,n,world,transport_travel,رحلة قصيرة,un viaje corto
+es,es_0920,2,n,world,transport_travel,محطة القطار,la estación de tren
+es,es_0921,2,n,world,transport_travel,مقعد المسافر,el asiento del pasajero
+es,es_0922,2,n,world,city_directions,حديقة المدينة,un parque urbano
+es,es_0923,2,n,world,city_directions,طريق مستقيم,un camino recto
+es,es_0924,2,n,world,city_directions,اتجاه الشمال,la dirección norte
+es,es_0925,2,n,world,city_directions,محطة الحافلات,una parada de autobús
+es,es_0926,2,n,world,jobs_sports,عمل جماعي,el trabajo en equipo
+es,es_0927,2,n,world,jobs_sports,تدريب رياضي,un entrenamiento deportivo
+es,es_0928,2,n,world,jobs_sports,مهندس معماري,un arquitecto
+es,es_0929,2,n,world,jobs_sports,سباق الجري,una carrera a pie
+es,es_0930,2,n,world,materials_shop,مادة خام,una materia prima
+es,es_0931,2,n,world,materials_shop,سعر مناسب,un precio justo
+es,es_0932,2,n,world,materials_shop,مقياس الوزن,una báscula de peso
+es,es_0933,2,n,world,materials_shop,تغليف آمن,un embalaje seguro
+es,es_0934,3,n,world,nature_weather,تغير الفصول,el cambio de estaciones
+es,es_0935,3,n,world,nature_weather,حماية البيئة,el cuidado ambiental
+es,es_0936,3,n,world,nature_weather,ضوء النهار,la luz del día
+es,es_0937,3,n,world,nature_weather,ساحل رملي,una costa arenosa
+es,es_0938,3,n,world,animals_plants,توازن بيئي,el equilibrio ecológico
+es,es_0939,3,n,world,animals_plants,موطن طبيعي,un hábitat natural
+es,es_0940,3,n,world,animals_plants,أشجار الظل,árboles de sombra
+es,es_0941,3,n,world,animals_plants,نباتات موسمية,plantas de temporada
+es,es_0942,3,n,world,transport_travel,وسيلة نقل,un medio de transporte
+es,es_0943,3,n,world,transport_travel,تخطيط الرحلة,la planificación del viaje
+es,es_0944,3,n,world,transport_travel,سلامة السفر,la seguridad del viaje
+es,es_0945,3,n,world,transport_travel,مسار مباشر,una ruta directa
+es,es_0946,3,n,world,city_directions,تخطيط المدينة,el diseño urbano
+es,es_0947,3,n,world,city_directions,إشارات واضحة,señales claras
+es,es_0948,3,n,world,city_directions,منطقة سكنية,una zona residencial
+es,es_0949,3,n,world,city_directions,ممر آمن,un paso seguro
+es,es_0950,3,n,world,jobs_sports,تطوير المهارات,el desarrollo de habilidades
+es,es_0951,3,n,world,jobs_sports,لياقة بدنية,la condición física
+es,es_0952,3,n,world,jobs_sports,روح رياضية,el espíritu deportivo
+es,es_0953,3,n,world,jobs_sports,مهنة علمية,una carrera científica
+es,es_0954,3,n,world,materials_shop,معيار الجودة,un estándar de calidad
+es,es_0955,3,n,world,materials_shop,تقدير الكمية,la estimación de cantidad
+es,es_0956,3,n,world,materials_shop,وحدة قياس,una unidad de medida
+es,es_0957,3,n,world,materials_shop,حفظ المنتجات,el almacenamiento de productos
+es,es_0958,3,n,world,materials_shop,دقة القياس,la precisión de medida
+es,es_0959,3,n,world,materials_shop,مواد متينة,materiales duraderos
+es,es_0960,2,n,home,living,مقعد مريح,un asiento cómodo

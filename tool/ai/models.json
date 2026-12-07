@@ -36,14 +36,13 @@
         "nvidia/nemotron-3-ultra-550b-a55b:free",
         "google/gemma-4-31b-it:free",
         "particle-ai/particle-1:free",
-        "baidu/ernie-5.5-flash-preview:free",
         "nvidia/nemotron-3.5-super-vl:free",
         "openrouter/free"
       ],
       "paid_models": [
         "google/gemini-4-neon"
       ],
-      "timeout": 120
+      "timeout": 75
     },
     {
       "name": "groq",
@@ -73,7 +72,7 @@
         "moonshotai/kimi-k3.1-pro",
         "z-ai/glm-5.3-flash"
       ],
-      "timeout": 120
+      "timeout": 75
     }
   ],
   "scores": {
@@ -91,7 +90,6 @@
     "qwen/qwen3.8-27b": 73,
     "google/gemma-4-31b-it:free": 72,
     "nvidia/nemotron-3.5-super-vl:free": 72,
-    "baidu/ernie-5.5-flash-preview:free": 70,
     "openai/gpt-oss-20b": 62,
     "particle-ai/particle-1:free": 60,
     "openrouter/free": 50
