@@ -1,0 +1,1812 @@
+branch,en,cy
+home.furniture,chair,cadair
+home.furniture,table,bwrdd
+home.furniture,sofa,soffa
+home.furniture,bed,gwely
+home.furniture,wardrobe,cwpwrdd dillad
+home.furniture,bookshelf,silff lyfrau
+home.furniture,desk,desg
+home.furniture,drawer,drôr
+home.furniture,stool,
+home.furniture,armchair,
+home.furniture,cabinet,
+home.furniture,shelf,
+home.furniture,dining table,
+home.furniture,coffee table,
+home.furniture,mirror,drych
+home.furniture,carpet,carped
+home.furniture,curtain,llen
+home.furniture,cushion,
+home.furniture,bench,
+home.furniture,cupboard,
+home.furniture,crib,
+home.furniture,hanger,
+home.furniture,shoe rack,
+home.furniture,nightstand,
+home.house_rooms,living room,lolfa
+home.house_rooms,bedroom,ystafell wely
+home.house_rooms,kitchen,cegin
+home.house_rooms,bathroom,ystafell ymolchi
+home.house_rooms,toilet,toiled
+home.house_rooms,hall,
+home.house_rooms,balcony,
+home.house_rooms,garage,
+home.house_rooms,attic,
+home.house_rooms,basement,
+home.house_rooms,roof,to
+home.house_rooms,corridor,
+home.house_rooms,staircase,
+home.house_rooms,yard,
+home.house_rooms,garden,gardd
+home.house_rooms,guest room,
+home.house_rooms,study room,
+home.house_rooms,storeroom,
+home.house_rooms,laundry room,
+home.house_rooms,entrance,
+home.house_rooms,ceiling,nenfwd
+home.house_rooms,floor,llawr
+home.house_rooms,wall,wal
+home.house_rooms,window sill,
+home.tools_repair,hammer,morthwyl
+home.tools_repair,screwdriver,
+home.tools_repair,wrench,
+home.tools_repair,pliers,
+home.tools_repair,saw,llif
+home.tools_repair,drill,
+home.tools_repair,nail,hoelen
+home.tools_repair,screw,
+home.tools_repair,bolt,
+home.tools_repair,nut,
+home.tools_repair,ladder,ysgol
+home.tools_repair,toolbox,
+home.tools_repair,tape measure,
+home.tools_repair,glue,
+home.tools_repair,paintbrush,
+home.tools_repair,sandpaper,
+home.tools_repair,spirit level,
+home.tools_repair,flashlight,
+home.tools_repair,extension cord,
+home.tools_repair,spanner,
+home.tools_repair,chisel,
+home.tools_repair,shovel,
+home.tools_repair,rope,rhaff
+home.tools_repair,repair,
+home.electronics,television,
+home.electronics,remote control,
+home.electronics,computer,
+home.electronics,laptop,
+home.electronics,tablet,
+home.electronics,mobile phone,
+home.electronics,charger,
+home.electronics,battery,
+home.electronics,headset,
+home.electronics,keyboard,
+home.electronics,computer mouse,
+home.electronics,monitor,
+home.electronics,printer,
+home.electronics,camera,
+home.electronics,router,
+home.electronics,cable,
+home.electronics,plug,
+home.electronics,socket,
+home.electronics,switch,
+home.electronics,power bank,
+home.electronics,speaker,
+home.electronics,display,
+home.electronics,flash drive,
+home.electronics,smart watch,
+home.bedding_laundry,pillow,
+home.bedding_laundry,blanket,
+home.bedding_laundry,bed sheet,
+home.bedding_laundry,mattress,
+home.bedding_laundry,quilt,
+home.bedding_laundry,pillowcase,
+home.bedding_laundry,duvet,
+home.bedding_laundry,detergent,
+home.bedding_laundry,washing machine,
+home.bedding_laundry,clothesline,
+home.bedding_laundry,clothes peg,
+home.bedding_laundry,iron,
+home.bedding_laundry,ironing board,
+home.bedding_laundry,laundry basket,
+home.bedding_laundry,fabric softener,
+home.bedding_laundry,stain,
+home.bedding_laundry,dryer,
+home.bedding_laundry,folded clothes,
+home.bedding_laundry,bed cover,
+home.bedding_laundry,prayer mat,
+home.cooking_tools,pot,
+home.cooking_tools,pan,
+home.cooking_tools,frying pan,
+home.cooking_tools,kettle,
+home.cooking_tools,ladle,
+home.cooking_tools,spatula,
+home.cooking_tools,whisk,
+home.cooking_tools,grater,
+home.cooking_tools,colander,
+home.cooking_tools,cutting board,
+home.cooking_tools,rolling pin,
+home.cooking_tools,measuring cup,
+home.cooking_tools,pressure cooker,
+home.cooking_tools,teapot,
+home.cooking_tools,tongs,
+home.cooking_tools,peeler,
+home.cooking_tools,baking tray,
+home.cooking_tools,lid,
+home.cooking_tools,mortar and pestle,
+home.cooking_tools,oven mitt,
+home.cooking_tools,blender,
+home.cooking_tools,strainer,
+home.cooking_tools,apron,
+home.doors_windows,door,drws
+home.doors_windows,window,ffenest
+home.doors_windows,handle,
+home.doors_windows,lock,clo
+home.doors_windows,key,allwedd
+home.doors_windows,doorbell,
+home.doors_windows,hinge,
+home.doors_windows,gate,
+home.doors_windows,glass,
+home.doors_windows,curtain rod,
+home.doors_windows,shutter,
+home.doors_windows,doorway,
+home.doors_windows,frame,
+home.doors_windows,screen door,
+home.doors_windows,blinds,
+home.doors_windows,peephole,
+home.doors_windows,latch,
+home.doors_windows,knock,
+home.decor_light,lamp,lamp
+home.decor_light,light bulb,
+home.decor_light,chandelier,
+home.decor_light,candle,cannwyll
+home.decor_light,vase,
+home.decor_light,picture frame,
+home.decor_light,painting,
+home.decor_light,wallpaper,
+home.decor_light,clock,cloc
+home.decor_light,rug,
+home.decor_light,flower pot,
+home.decor_light,night light,
+home.decor_light,lantern,
+home.decor_light,shade,
+home.decor_light,ornament,
+home.decor_light,sunlight,
+home.decor_light,shadow,
+home.decor_light,bright,
+home.decor_light,dim,
+life.drinks,water,dŵr
+life.drinks,juice,sudd
+life.drinks,tea,te
+life.drinks,coffee,coffi
+life.drinks,milk,llaeth
+life.drinks,lemonade,
+life.drinks,orange juice,
+life.drinks,apple juice,
+life.drinks,mineral water,
+life.drinks,sparkling water,
+life.drinks,soda,
+life.drinks,smoothie,
+life.drinks,milkshake,
+life.drinks,green tea,
+life.drinks,mint tea,
+life.drinks,hot chocolate,
+life.drinks,buttermilk,
+life.drinks,yogurt drink,
+life.drinks,coconut water,
+life.drinks,pomegranate juice,
+life.drinks,carrot juice,
+life.drinks,ice,iâ
+life.drinks,cold drink,
+life.drinks,hot drink,
+life.drinks,thirsty,
+life.dairy_bakery,bread,bara
+life.dairy_bakery,butter,menyn
+life.dairy_bakery,cheese,caws
+life.dairy_bakery,yogurt,
+life.dairy_bakery,cream,
+life.dairy_bakery,cake,teisen
+life.dairy_bakery,biscuit,
+life.dairy_bakery,toast,
+life.dairy_bakery,bun,
+life.dairy_bakery,croissant,
+life.dairy_bakery,flour,blawd
+life.dairy_bakery,dough,
+life.dairy_bakery,bakery,
+life.dairy_bakery,pie,
+life.dairy_bakery,muffin,
+life.dairy_bakery,baguette,
+life.dairy_bakery,flatbread,
+life.dairy_bakery,fresh cheese,
+life.dairy_bakery,ghee,
+life.dairy_bakery,cream cheese,
+life.dairy_bakery,sliced bread,
+life.dairy_bakery,whole wheat bread,
+life.dairy_bakery,egg,wy
+life.dairy_bakery,baked,
+life.meat_fish,chicken,cyw iâr
+life.meat_fish,beef,cig eidion
+life.meat_fish,lamb,
+life.meat_fish,mutton,
+life.meat_fish,fish,pysgodyn
+life.meat_fish,shrimp,
+life.meat_fish,tuna,
+life.meat_fish,salmon,
+life.meat_fish,minced meat,
+life.meat_fish,meatball,
+life.meat_fish,kebab,
+life.meat_fish,grilled chicken,
+life.meat_fish,roast,
+life.meat_fish,steak,
+life.meat_fish,liver,
+life.meat_fish,turkey,
+life.meat_fish,sardine,
+life.meat_fish,crab,
+life.meat_fish,fish fillet,
+life.meat_fish,bone broth,
+life.meat_fish,halal meat,
+life.meat_fish,fresh fish,
+life.meat_fish,frozen meat,
+life.meat_fish,butcher,
+life.sweets_snacks,chocolate,
+life.sweets_snacks,candy,
+life.sweets_snacks,ice cream,
+life.sweets_snacks,cookie,
+life.sweets_snacks,chips,
+life.sweets_snacks,popcorn,
+life.sweets_snacks,nuts,
+life.sweets_snacks,almond,
+life.sweets_snacks,peanut,
+life.sweets_snacks,cashew,
+life.sweets_snacks,raisin,
+life.sweets_snacks,dates,
+life.sweets_snacks,honey,mêl
+life.sweets_snacks,jam,
+life.sweets_snacks,pudding,
+life.sweets_snacks,sweet,
+life.sweets_snacks,baklava,
+life.sweets_snacks,donut,
+life.sweets_snacks,dried fruit,
+life.sweets_snacks,granola,
+life.sweets_snacks,pancake,
+life.sweets_snacks,snack,
+life.sweets_snacks,sugar,siwgr
+life.sweets_snacks,sweetness,
+life.sweets_snacks,dessert,
+life.cooking_methods,boil,
+life.cooking_methods,fry,
+life.cooking_methods,bake,
+life.cooking_methods,grill,
+life.cooking_methods,steam,
+life.cooking_methods,roast,
+life.cooking_methods,stir,
+life.cooking_methods,chop,
+life.cooking_methods,slice,
+life.cooking_methods,peel,
+life.cooking_methods,mix,
+life.cooking_methods,knead,
+life.cooking_methods,pour,
+life.cooking_methods,season,tymor
+life.cooking_methods,wash vegetables,
+life.cooking_methods,cook,cogydd
+life.cooking_methods,heat,
+life.cooking_methods,cool down,
+life.cooking_methods,taste,
+life.cooking_methods,serve,
+life.cooking_methods,stew,
+life.cooking_methods,sprinkle,
+life.cooking_methods,cut into cubes,
+life.cooking_methods,cooked,
+life.restaurant,restaurant,bwyty
+life.restaurant,menu,
+life.restaurant,waiter,
+life.restaurant,bill,
+life.restaurant,table for two,
+life.restaurant,order,
+life.restaurant,breakfast,brecwast
+life.restaurant,lunch,cinio
+life.restaurant,dinner,swper
+life.restaurant,starter,
+life.restaurant,main course,
+life.restaurant,tip,
+life.restaurant,napkin,
+life.restaurant,plate,plât
+life.restaurant,fork,fforc
+life.restaurant,spoon,llwy
+life.restaurant,knife,cyllell
+life.restaurant,cup,cwpan
+life.restaurant,bowl,powlen
+life.restaurant,reservation,
+life.restaurant,delicious,
+life.restaurant,hungry,
+life.restaurant,full,
+life.restaurant,takeaway,
+life.restaurant,chef,
+life.personal_care,soap,sebon
+life.personal_care,shampoo,
+life.personal_care,toothbrush,brws dannedd
+life.personal_care,toothpaste,
+life.personal_care,towel,tywel
+life.personal_care,comb,crib
+life.personal_care,razor,
+life.personal_care,perfume,
+life.personal_care,lotion,
+life.personal_care,sunscreen,
+life.personal_care,nail clipper,
+life.personal_care,tissue,
+life.personal_care,deodorant,
+life.personal_care,hair oil,
+life.personal_care,cotton,
+life.personal_care,mouthwash,
+life.personal_care,miswak,
+life.personal_care,face wash,
+life.personal_care,hand wash,
+life.personal_care,bath,
+life.personal_care,haircut,
+life.personal_care,beard,
+life.personal_care,clean hands,
+life.personal_care,hygiene,
+life.personal_care,mirror,
+life.medical,medicine,meddygaeth
+life.medical,tablet,
+life.medical,syrup,
+life.medical,injection,
+life.medical,bandage,
+life.medical,thermometer,
+life.medical,fever,twymyn
+life.medical,cough,peswch
+life.medical,cold,
+life.medical,headache,pen tost
+life.medical,stomachache,
+life.medical,toothache,dannodd
+life.medical,pain,poen
+life.medical,wound,clwyf
+life.medical,first aid,
+life.medical,ambulance,ambiwlans
+life.medical,pharmacy,fferyllfa
+life.medical,nurse,nyrs
+life.medical,dentist,deintydd
+life.medical,patient,claf
+life.medical,prescription,
+life.medical,surgery,
+life.medical,recovery,
+life.medical,healthy,iach
+life.personality,kind,caredig
+life.personality,honest,gonest
+life.personality,brave,dewr
+life.personality,patient,
+life.personality,polite,cwrtais
+life.personality,generous,hael
+life.personality,funny,doniol
+life.personality,smart,clyfar
+life.personality,shy,swil
+life.personality,lazy,diog
+life.personality,hardworking,
+life.personality,calm,tawel
+life.personality,curious,
+life.personality,careful,
+life.personality,creative,
+life.personality,modest,
+life.personality,trustworthy,
+life.personality,friendly,
+life.personality,determined,
+life.personality,grateful,
+life.personality,stubborn,
+life.personality,responsible,
+life.personality,selfish,
+life.personality,cheerful,
+life.relationships,friend,ffrind
+life.relationships,neighbor,cymydog
+life.relationships,colleague,
+life.relationships,classmate,
+life.relationships,teacher,athro
+life.relationships,guest,gwestai
+life.relationships,host,
+life.relationships,relative,perthynas
+life.relationships,cousin,cefnder
+life.relationships,uncle,ewythr
+life.relationships,aunt,modryb
+life.relationships,grandfather,taid
+life.relationships,grandmother,nain
+life.relationships,nephew,nai
+life.relationships,niece,nith
+life.relationships,twin,gefaill
+life.relationships,husband,gŵr
+life.relationships,wife,gwraig
+life.relationships,in-laws,
+life.relationships,stranger,dieithryn
+life.relationships,community,
+life.relationships,trust,
+life.relationships,help,
+life.relationships,visit,
+life.relationships,promise,
+life.shopping,shop,siop
+life.shopping,market,marchnad
+life.shopping,supermarket,archfarchnad
+life.shopping,price,pris
+life.shopping,discount,gostyngiad
+life.shopping,cash,arian parod
+life.shopping,credit card,cerdyn credyd
+life.shopping,receipt,
+life.shopping,basket,basged
+life.shopping,shopping cart,
+life.shopping,cashier,
+life.shopping,customer,cwsmer
+life.shopping,seller,
+life.shopping,buy,prynu
+life.shopping,sell,gwerthu
+life.shopping,pay,talu
+life.shopping,change,
+life.shopping,expensive,drud
+life.shopping,cheap,rhad
+life.shopping,size,
+life.shopping,fit,
+life.shopping,bag,bag
+life.shopping,shopping list,
+life.shopping,open,
+life.shopping,closed,
+life.hobbies,reading,darllen
+life.hobbies,drawing,darlunio
+life.hobbies,painting,peintio
+life.hobbies,photography,ffotograffiaeth
+life.hobbies,gardening,garddio
+life.hobbies,cooking,coginio
+life.hobbies,fishing,pysgota
+life.hobbies,hiking,
+life.hobbies,cycling,
+life.hobbies,swimming,nofio
+life.hobbies,chess,gwyddbwyll
+life.hobbies,puzzle,pos
+life.hobbies,collecting,
+life.hobbies,knitting,
+life.hobbies,sewing,
+life.hobbies,writing,
+life.hobbies,calligraphy,
+life.hobbies,travel,
+life.hobbies,camping,
+life.hobbies,football,pêl-droed
+life.hobbies,cricket,
+life.hobbies,badminton,
+life.hobbies,volunteering,
+life.hobbies,learning,dysgu
+life.kids_play,toy,tegan
+life.kids_play,ball,pêl
+life.kids_play,doll,doli
+life.kids_play,puzzle piece,
+life.kids_play,building blocks,
+life.kids_play,slide,
+life.kids_play,swing,
+life.kids_play,playground,
+life.kids_play,kite,
+life.kids_play,balloon,
+life.kids_play,crayon,
+life.kids_play,coloring book,
+life.kids_play,story,stori
+life.kids_play,hide and seek,
+life.kids_play,jump rope,
+life.kids_play,marbles,
+life.kids_play,toy car,
+life.kids_play,sandbox,
+life.kids_play,bicycle,beic
+life.kids_play,play,
+life.kids_play,laugh,
+life.kids_play,race,
+life.kids_play,game,gêm
+life.kids_play,team,tîm
+life.appearance,tall,tal
+life.appearance,short,byr
+life.appearance,thin,tenau
+life.appearance,strong,cryf
+life.appearance,young,ifanc
+life.appearance,old,hen
+life.appearance,beautiful,hardd
+life.appearance,handsome,
+life.appearance,neat,
+life.appearance,black hair,
+life.appearance,long hair,
+life.appearance,curly hair,
+life.appearance,brown eyes,
+life.appearance,smile,
+life.appearance,glasses,
+life.appearance,hat,het
+life.appearance,scarf,sgarff
+life.appearance,clean clothes,
+life.appearance,pale,
+life.appearance,tanned,
+life.appearance,wrinkle,
+life.appearance,face,wyneb
+life.appearance,height,taldra
+life.appearance,weight,pwysau
+life.senses,sight,
+life.senses,hearing,
+life.senses,smell,
+life.senses,taste,
+life.senses,touch,
+life.senses,see,gweld
+life.senses,hear,clywed
+life.senses,feel,teimlo
+life.senses,loud noise,
+life.senses,silence,distawrwydd
+life.senses,sweet taste,melys
+life.senses,bitter,chwerw
+life.senses,salty,hallt
+life.senses,sour taste,
+life.senses,soft,meddal
+life.senses,rough,garw
+life.senses,smooth,llyfn
+life.senses,hot,poeth
+life.senses,cold,oer
+life.senses,fragrant,
+life.senses,bright light,
+life.senses,sound,sain
+life.senses,color,lliw
+life.senses,blurry,
+study.subjects,mathematics,mathemateg
+study.subjects,science,gwyddoniaeth
+study.subjects,physics,ffiseg
+study.subjects,chemistry,cemeg
+study.subjects,biology,bioleg
+study.subjects,history,hanes
+study.subjects,geography,daearyddiaeth
+study.subjects,language,iaith
+study.subjects,literature,llenyddiaeth
+study.subjects,grammar,gramadeg
+study.subjects,art,celf
+study.subjects,physical education,
+study.subjects,computer science,
+study.subjects,economics,
+study.subjects,philosophy,athroniaeth
+study.subjects,psychology,seicoleg
+study.subjects,medicine,
+study.subjects,engineering,peirianneg
+study.subjects,law,cyfraith
+study.subjects,astronomy,seryddiaeth
+study.subjects,handwriting,
+study.subjects,reading,
+study.subjects,spelling,
+study.subjects,subject,
+study.math,number,rhif
+study.math,addition,adio
+study.math,subtraction,tynnu
+study.math,multiplication,lluosi
+study.math,division,rhannu
+study.math,fraction,ffracsiwn
+study.math,decimal,
+study.math,percentage,canran
+study.math,equation,
+study.math,angle,ongl
+study.math,triangle,triongl
+study.math,square,sgwâr
+study.math,circle,cylch
+study.math,rectangle,petryal
+study.math,line,llinell
+study.math,area,arwynebedd
+study.math,perimeter,
+study.math,volume,cyfaint
+study.math,average,cyfartaledd
+study.math,zero,sero
+study.math,even number,
+study.math,odd number,
+study.math,total,cyfanswm
+study.math,calculate,cyfrifo
+study.science_lab,experiment,arbrawf
+study.science_lab,microscope,microsgop
+study.science_lab,test tube,
+study.science_lab,beaker,
+study.science_lab,magnet,magnet
+study.science_lab,atom,atom
+study.science_lab,molecule,moleciwl
+study.science_lab,energy,egni
+study.science_lab,force,grym
+study.science_lab,gravity,disgyrchiant
+study.science_lab,electricity,trydan
+study.science_lab,circuit,
+study.science_lab,temperature,tymheredd
+study.science_lab,measurement,
+study.science_lab,scale,
+study.science_lab,result,canlyniad
+study.science_lab,hypothesis,
+study.science_lab,observation,
+study.science_lab,liquid,hylif
+study.science_lab,solid,solid
+study.science_lab,gas,nwy
+study.science_lab,oxygen,ocsigen
+study.science_lab,cell,cell
+study.science_lab,laboratory,labordy
+study.computing,program,rhaglen
+study.computing,software,meddalwedd
+study.computing,hardware,
+study.computing,file,ffeil
+study.computing,folder,ffolder
+study.computing,password,cyfrinair
+study.computing,internet,rhyngrwyd
+study.computing,website,gwefan
+study.computing,email,e-bost
+study.computing,download,lawrlwytho
+study.computing,upload,
+study.computing,search,chwilio
+study.computing,click,
+study.computing,data,data
+study.computing,code,
+study.computing,application,
+study.computing,network,rhwydwaith
+study.computing,virus,firws
+study.computing,backup,
+study.computing,update,
+study.computing,account,cyfrif
+study.computing,link,dolen
+study.computing,save,cadw
+study.computing,delete,dileu
+study.phone_comm,phone call,
+study.phone_comm,message,neges
+study.phone_comm,text message,
+study.phone_comm,contact,
+study.phone_comm,phone number,rhif ffôn
+study.phone_comm,signal,
+study.phone_comm,voicemail,
+study.phone_comm,video call,
+study.phone_comm,ring,
+study.phone_comm,answer the phone,
+study.phone_comm,hang up,
+study.phone_comm,busy line,
+study.phone_comm,wrong number,
+study.phone_comm,speak slowly,
+study.phone_comm,repeat please,
+study.phone_comm,call back,
+study.phone_comm,leave a message,
+study.phone_comm,send,anfon
+study.phone_comm,receive,derbyn
+study.phone_comm,attachment,
+study.phone_comm,reply,
+study.phone_comm,forward,
+study.phone_comm,notification,
+study.phone_comm,online,
+study.adverbs,always,bob amser
+study.adverbs,never,byth
+study.adverbs,sometimes,weithiau
+study.adverbs,often,yn aml
+study.adverbs,usually,fel arfer
+study.adverbs,rarely,anaml
+study.adverbs,now,nawr
+study.adverbs,soon,cyn bo hir
+study.adverbs,already,eisoes
+study.adverbs,yet,
+study.adverbs,again,eto
+study.adverbs,together,gyda'i gilydd
+study.adverbs,quickly,yn gyflym
+study.adverbs,slowly,yn araf
+study.adverbs,carefully,yn ofalus
+study.adverbs,well,yn dda
+study.adverbs,very,iawn
+study.adverbs,too,
+study.adverbs,almost,
+study.adverbs,only,yn unig
+study.adverbs,here,yma
+study.adverbs,there,yno
+study.adverbs,everywhere,ym mhobman
+study.adverbs,today,heddiw
+study.adverbs,tomorrow,yfory
+study.adverbs,yesterday,ddoe
+study.prepositions,in,yn
+study.prepositions,on,ar
+study.prepositions,under,o dan
+study.prepositions,above,uwchben
+study.prepositions,between,rhwng
+study.prepositions,behind,y tu ôl i
+study.prepositions,in front of,o flaen
+study.prepositions,next to,wrth ymyl
+study.prepositions,near,agos
+study.prepositions,inside,y tu mewn
+study.prepositions,outside,y tu allan
+study.prepositions,with,gyda
+study.prepositions,without,heb
+study.prepositions,from,o
+study.prepositions,to,i
+study.prepositions,for,ar gyfer
+study.prepositions,about,am
+study.prepositions,before,cyn
+study.prepositions,after,ar ôl
+study.prepositions,during,yn ystod
+study.prepositions,until,tan
+study.prepositions,across,ar draws
+study.prepositions,through,drwy
+study.prepositions,towards,tuag at
+study.prepositions,around,o gwmpas
+study.verbs_motion,go,mynd
+study.verbs_motion,come,dod
+study.verbs_motion,walk,cerdded
+study.verbs_motion,run,rhedeg
+study.verbs_motion,jump,neidio
+study.verbs_motion,climb,dringo
+study.verbs_motion,enter,mynd i mewn
+study.verbs_motion,leave,gadael
+study.verbs_motion,arrive,cyrraedd
+study.verbs_motion,return,dychwelyd
+study.verbs_motion,turn,troi
+study.verbs_motion,stop,stopio
+study.verbs_motion,follow,dilyn
+study.verbs_motion,go across,
+study.verbs_motion,fall,cwympo
+study.verbs_motion,rise,codi
+study.verbs_motion,move,symud
+study.verbs_motion,travel,
+study.verbs_motion,fly,hedfan
+study.verbs_motion,swim,
+study.verbs_motion,ride,reidio
+study.verbs_motion,drive,gyrru
+study.verbs_motion,carry,cario
+study.verbs_motion,push,gwthio
+study.verbs_motion,pull,tynnu
+study.verbs_mind,think,meddwl
+study.verbs_mind,know,gwybod
+study.verbs_mind,understand,deall
+study.verbs_mind,remember,cofio
+study.verbs_mind,forget,anghofio
+study.verbs_mind,believe,credu
+study.verbs_mind,decide,penderfynu
+study.verbs_mind,imagine,dychmygu
+study.verbs_mind,learn,dysgu
+study.verbs_mind,wonder,rhyfeddu
+study.verbs_mind,guess,dyfalu
+study.verbs_mind,doubt,amau
+study.verbs_mind,hope,gobeithio
+study.verbs_mind,want,eisiau
+study.verbs_mind,need,angen
+study.verbs_mind,like,hoffi
+study.verbs_mind,prefer,well gan
+study.verbs_mind,choose,dewis
+study.verbs_mind,agree,cytuno
+study.verbs_mind,disagree,
+study.verbs_mind,focus,
+study.verbs_mind,notice,
+study.verbs_mind,realize,
+study.verbs_mind,consider,
+study.business,company,cwmni
+study.business,manager,rheolwr
+study.business,employee,
+study.business,salary,cyflog
+study.business,contract,contract
+study.business,customer service,
+study.business,profit,elw
+study.business,price list,
+study.business,invoice,
+study.business,meeting room,
+study.business,project,prosiect
+study.business,deadline,
+study.business,budget,
+study.business,client,
+study.business,partner,
+study.business,market,
+study.business,product,
+study.business,service,
+study.business,report,
+study.business,goal,nod
+study.business,team leader,
+study.business,interview,cyfweliad
+study.business,resume,
+study.business,trade,masnach
+study.documents,document,dogfen
+study.documents,form,ffurflen
+study.documents,signature,llofnod
+study.documents,passport,pasbort
+study.documents,identity card,
+study.documents,certificate,tystysgrif
+study.documents,letter,llythyr
+study.documents,envelope,amlen
+study.documents,stamp,stamp
+study.documents,copy,copi
+study.documents,original,
+study.documents,application form,
+study.documents,address,cyfeiriad
+study.documents,year of birth,
+study.documents,name,enw
+study.documents,page,tudalen
+study.documents,folder,
+study.documents,paper,papur
+study.documents,pen,pen
+study.documents,print,argraffu
+study.documents,scan,
+study.documents,fill in,
+study.documents,sign,llofnodi
+study.documents,file,
+study.media_news,news,newyddion
+study.media_news,newspaper,papur newydd
+study.media_news,magazine,cylchgrawn
+study.media_news,radio,radio
+study.media_news,television channel,
+study.media_news,headline,
+study.media_news,article,erthygl
+study.media_news,report,
+study.media_news,journalist,newyddiadurwr
+study.media_news,interview,
+study.media_news,documentary,
+study.media_news,weather forecast,
+study.media_news,advertisement,
+study.media_news,source,ffynhonnell
+study.media_news,fact,ffaith
+study.media_news,opinion,barn
+study.media_news,channel,
+study.media_news,podcast,
+study.media_news,video,fideo
+study.media_news,photo,llun
+study.media_news,subscribe,
+study.media_news,publish,cyhoeddi
+study.media_news,read the news,
+study.media_news,watch,gwylio
+study.media_news,broadcast,
+study.language_learning,word,gair
+study.language_learning,sentence,brawddeg
+study.language_learning,letter,llythyren
+study.language_learning,alphabet,yr wyddor
+study.language_learning,pronunciation,ynganiad
+study.language_learning,meaning,ystyr
+study.language_learning,translation,cyfieithiad
+study.language_learning,dictionary,geiriadur
+study.language_learning,vocabulary,geirfa
+study.language_learning,conversation,sgwrs
+study.language_learning,question,cwestiwn
+study.language_learning,answer,ateb
+study.language_learning,example,enghraifft
+study.language_learning,mistake,camgymeriad
+study.language_learning,correct,cywir
+study.language_learning,practice,ymarfer
+study.language_learning,lesson,gwers
+study.language_learning,accent,acen
+study.language_learning,native speaker,
+study.language_learning,fluent,rhugl
+study.language_learning,beginner,dechreuwr
+study.language_learning,advanced,
+study.language_learning,memorize,
+study.language_learning,review,
+study.exams_study,exam,arholiad
+study.exams_study,test,prawf
+study.exams_study,grade,gradd
+study.exams_study,pass,pasio
+study.exams_study,fail,methu
+study.exams_study,homework,gwaith cartref
+study.exams_study,notebook,llyfr nodiadau
+study.exams_study,textbook,gwerslyfr
+study.exams_study,timetable,
+study.exams_study,schedule,amserlen
+study.exams_study,revision,
+study.exams_study,score,
+study.exams_study,diploma,diploma
+study.exams_study,degree,
+study.exams_study,scholarship,ysgoloriaeth
+study.exams_study,semester,
+study.exams_study,lecture,darlith
+study.exams_study,library,llyfrgell
+study.exams_study,student,myfyriwr
+study.exams_study,university,prifysgol
+study.exams_study,school,ysgol
+study.exams_study,research,ymchwil
+study.exams_study,knowledge,gwybodaeth
+study.exams_study,concentrate,
+study.quantities,a lot,llawer
+study.quantities,a little,ychydig
+study.quantities,many,llawer iawn
+study.quantities,few,ychydig o
+study.quantities,some,rhai
+study.quantities,all,pob un
+study.quantities,none,dim un
+study.quantities,half,hanner
+study.quantities,quarter,chwarter
+study.quantities,double,dwbl
+study.quantities,pair,pâr
+study.quantities,dozen,
+study.quantities,hundred,cant
+study.quantities,thousand,mil
+study.quantities,million,miliwn
+study.quantities,kilogram,cilogram
+study.quantities,gram,gram
+study.quantities,liter,litr
+study.quantities,meter,metr
+study.quantities,kilometer,cilometr
+study.quantities,centimeter,centimetr
+study.quantities,piece,darn
+study.quantities,bunch,
+study.quantities,enough,digon
+study.quantities,more,mwy
+study.quantities,less,llai
+study.calendar,day,diwrnod
+study.calendar,week,wythnos
+study.calendar,month,mis
+study.calendar,year,blwyddyn
+study.calendar,Monday,dydd Llun
+study.calendar,Tuesday,dydd Mawrth
+study.calendar,Wednesday,dydd Mercher
+study.calendar,Thursday,dydd Iau
+study.calendar,Friday,dydd Gwener
+study.calendar,Saturday,dydd Sadwrn
+study.calendar,Sunday,dydd Sul
+study.calendar,weekend,penwythnos
+study.calendar,January,Ionawr
+study.calendar,February,Chwefror
+study.calendar,March,Mawrth
+study.calendar,April,Ebrill
+study.calendar,May,Mai
+study.calendar,June,Mehefin
+study.calendar,July,Gorffennaf
+study.calendar,August,Awst
+study.calendar,September,Medi
+study.calendar,October,Hydref
+study.calendar,November,Tachwedd
+study.calendar,December,Rhagfyr
+study.calendar,season,
+study.calendar,spring,gwanwyn
+study.calendar,summer,haf
+study.calendar,autumn,cwymp
+study.calendar,winter,gaeaf
+study.calendar,hour,awr
+study.calendar,minute,munud
+study.calendar,second,eiliad
+study.calendar,noon,hanner dydd
+study.calendar,midnight,hanner nos
+study.calendar,calendar,calendr
+study.calendar,day of the month,
+study.calendar,holiday,gwyliau
+study.calendar,Ramadan,
+study.calendar,Eid,
+world.geography,mountain,mynydd
+world.geography,hill,bryn
+world.geography,valley,cwm
+world.geography,river,afon
+world.geography,lake,llyn
+world.geography,sea,môr
+world.geography,ocean,cefnfor
+world.geography,island,ynys
+world.geography,desert,anialwch
+world.geography,forest,coedwig
+world.geography,plain,gwastadedd
+world.geography,plateau,lwyfandir
+world.geography,coast,arfordir
+world.geography,beach,traeth
+world.geography,waterfall,rhaeadr
+world.geography,volcano,llosgfynydd
+world.geography,cave,ogof
+world.geography,map,map
+world.geography,continent,cyfandir
+world.geography,north,gogledd
+world.geography,south,de
+world.geography,east,dwyrain
+world.geography,west,gorllewin
+world.geography,globe,glôb
+world.water_sea,wave,ton
+world.water_sea,tide,llanw
+world.water_sea,salt water,dŵr hallt
+world.water_sea,fresh water,dŵr croyw
+world.water_sea,spring,ffynnon
+world.water_sea,well,
+world.water_sea,pond,pwll
+world.water_sea,stream,nant
+world.water_sea,rain,glaw
+world.water_sea,flood,llifogydd
+world.water_sea,dam,argae
+world.water_sea,bay,bae
+world.water_sea,harbor,harbwr
+world.water_sea,boat,cwch
+world.water_sea,ship,llong
+world.water_sea,sail,hwyl
+world.water_sea,anchor,angor
+world.water_sea,lighthouse,goleudy
+world.water_sea,shell,cragen
+world.water_sea,coral,cwrel
+world.water_sea,sand,tywod
+world.water_sea,deep,dwfn
+world.water_sea,shallow,bas
+world.water_sea,drop,diferyn
+world.countries,country,gwlad
+world.countries,capital,prifddinas
+world.countries,flag,baner
+world.countries,border,ffin
+world.countries,citizen,dinesydd
+world.countries,nationality,
+world.countries,Saudi Arabia,
+world.countries,Egypt,yr Aifft
+world.countries,Jordan,
+world.countries,Syria,Syria
+world.countries,Iraq,Irac
+world.countries,Turkey,Twrci
+world.countries,Iran,Iran
+world.countries,India,India
+world.countries,Pakistan,
+world.countries,Bangladesh,
+world.countries,China,Tsieina
+world.countries,Japan,Japan
+world.countries,Indonesia,
+world.countries,Malaysia,
+world.countries,Russia,Rwsia
+world.countries,Germany,yr Almaen
+world.countries,France,Ffrainc
+world.countries,Spain,Sbaen
+world.countries,Italy,yr Eidal
+world.countries,United Kingdom,y Deyrnas Unedig
+world.countries,United States,yr Unol Daleithiau
+world.countries,Canada,Canada
+world.countries,Brazil,Brasil
+world.countries,Nigeria,Nigeria
+world.countries,Morocco,Moroco
+world.countries,Australia,Awstralia
+world.plants_trees,tree,coeden
+world.plants_trees,flower,blodyn
+world.plants_trees,rose,rhosyn
+world.plants_trees,grass,glaswellt
+world.plants_trees,leaf,deilen
+world.plants_trees,branch,cangen
+world.plants_trees,root,gwreiddyn
+world.plants_trees,seed,hedyn
+world.plants_trees,trunk,boncyff
+world.plants_trees,bush,llwyn
+world.plants_trees,palm tree,
+world.plants_trees,olive tree,
+world.plants_trees,oak,derwen
+world.plants_trees,pine,
+world.plants_trees,bamboo,bambŵ
+world.plants_trees,cactus,cactws
+world.plants_trees,moss,mwsogl
+world.plants_trees,petal,
+world.plants_trees,fruit tree,
+world.plants_trees,mango tree,
+world.plants_trees,banana tree,
+world.plants_trees,bloom,
+world.plants_trees,grow,
+world.plants_trees,plant,
+world.farm,farm,fferm
+world.farm,farmer,ffermwr
+world.farm,field,cae
+world.farm,crop,cnwd
+world.farm,harvest,cynhaeaf
+world.farm,plow,aradr
+world.farm,tractor,tractor
+world.farm,barn,ysgubor
+world.farm,irrigation,
+world.farm,wheat,gwenith
+world.farm,rice,reis
+world.farm,corn,
+world.farm,barley,
+world.farm,orchard,perllan
+world.farm,greenhouse,tŷ gwydr
+world.farm,fertilizer,gwrtaith
+world.farm,soil,pridd
+world.farm,scarecrow,
+world.farm,well water,
+world.farm,hay,gwair
+world.farm,sheep,dafad
+world.farm,cow,buwch
+world.farm,goat,gafr
+world.farm,chicken,
+world.space,sun,haul
+world.space,moon,lleuad
+world.space,star,seren
+world.space,planet,planed
+world.space,earth,daear
+world.space,Mars,
+world.space,Jupiter,Iau
+world.space,Saturn,Sadwrn
+world.space,galaxy,galaeth
+world.space,sky,awyr
+world.space,cloud,cwmwl
+world.space,comet,comed
+world.space,rocket,roced
+world.space,astronaut,gofodwr
+world.space,telescope,telesgop
+world.space,orbit,orbit
+world.space,eclipse,eclips
+world.space,universe,bydysawd
+world.space,satellite,lloeren
+world.space,space,gofod
+world.space,light year,
+world.space,crescent moon,
+world.space,full moon,
+world.space,night sky,
+world.environment,nature,natur
+world.environment,environment,amgylchedd
+world.environment,pollution,llygredd
+world.environment,recycling,ailgylchu
+world.environment,waste,gwastraff
+world.environment,climate,hinsawdd
+world.environment,energy saving,
+world.environment,solar energy,
+world.environment,wind energy,
+world.environment,clean air,
+world.environment,drought,sychder
+world.environment,earthquake,daeargryn
+world.environment,storm,storm
+world.environment,protect,amddiffyn
+world.environment,save water,
+world.environment,plastic,plastig
+world.environment,trash can,
+world.environment,reuse,
+world.environment,green,
+world.environment,wildlife,
+world.environment,natural resources,
+world.environment,planet earth,
+world.environment,temperature rise,
+world.environment,garbage,sbwriel
+world.buildings_places,house,tŷ
+world.buildings_places,apartment,fflat
+world.buildings_places,building,adeilad
+world.buildings_places,school,
+world.buildings_places,hospital,ysbyty
+world.buildings_places,mosque,mosg
+world.buildings_places,library,
+world.buildings_places,bank,banc
+world.buildings_places,post office,swyddfa'r post
+world.buildings_places,police station,
+world.buildings_places,fire station,
+world.buildings_places,market place,
+world.buildings_places,park,
+world.buildings_places,museum,amgueddfa
+world.buildings_places,stadium,stadiwm
+world.buildings_places,factory,ffatri
+world.buildings_places,bakery,
+world.buildings_places,pharmacy,
+world.buildings_places,university,
+world.buildings_places,bridge,pont
+world.buildings_places,tower,tŵr
+world.buildings_places,castle,castell
+world.buildings_places,village,pentref
+world.buildings_places,city,dinas
+world.buildings_places,street,stryd
+world.vehicles,car,car
+world.vehicles,bus,bws
+world.vehicles,train,trên
+world.vehicles,airplane,awyren
+world.vehicles,bicycle,
+world.vehicles,motorcycle,beic modur
+world.vehicles,truck,lori
+world.vehicles,taxi,tacsi
+world.vehicles,tram,
+world.vehicles,metro,
+world.vehicles,helicopter,hofrennydd
+world.vehicles,ambulance car,
+world.vehicles,tractor,
+world.vehicles,scooter,
+world.vehicles,rickshaw,
+world.vehicles,wheel,olwyn
+world.vehicles,engine,injan
+world.vehicles,fuel,tanwydd
+world.vehicles,tire,teiar
+world.vehicles,steering wheel,
+world.vehicles,seat belt,
+world.vehicles,brake,brêc
+world.vehicles,horn,
+world.vehicles,license plate,
+world.airport,airport,maes awyr
+world.airport,flight,
+world.airport,ticket,tocyn
+world.airport,boarding pass,
+world.airport,luggage,bagiau
+world.airport,suitcase,cês
+world.airport,passport control,
+world.airport,customs,tollau
+world.airport,gate,
+world.airport,runway,
+world.airport,pilot,peilot
+world.airport,passenger,teithiwr
+world.airport,departure,
+world.airport,arrival,
+world.airport,delay,
+world.airport,check-in,
+world.airport,window seat,
+world.airport,security check,
+world.airport,visa,fisa
+world.airport,baggage claim,
+world.airport,take off,
+world.airport,land,
+world.airport,round trip,
+world.airport,terminal,
+world.hotel_tourism,hotel,gwesty
+world.hotel_tourism,room,
+world.hotel_tourism,reception,
+world.hotel_tourism,reservation,
+world.hotel_tourism,key card,
+world.hotel_tourism,breakfast included,
+world.hotel_tourism,tourist,twrist
+world.hotel_tourism,guide,tywysydd
+world.hotel_tourism,tour,
+world.hotel_tourism,souvenir,
+world.hotel_tourism,postcard,
+world.hotel_tourism,sightseeing,
+world.hotel_tourism,camera,
+world.hotel_tourism,map,
+world.hotel_tourism,vacation,
+world.hotel_tourism,check out,
+world.hotel_tourism,room for one,
+world.hotel_tourism,double room,
+world.hotel_tourism,towel service,
+world.hotel_tourism,elevator,lifft
+world.hotel_tourism,view,golygfa
+world.hotel_tourism,ancient site,
+world.hotel_tourism,travel bag,
+world.sports_fitness,exercise,
+world.sports_fitness,run,
+world.sports_fitness,walk,
+world.sports_fitness,stretch,
+world.sports_fitness,push-up,
+world.sports_fitness,sit-up,
+world.sports_fitness,yoga,ioga
+world.sports_fitness,gym,campfa
+world.sports_fitness,coach,hyfforddwr
+world.sports_fitness,team sport,
+world.sports_fitness,match,
+world.sports_fitness,goal,
+world.sports_fitness,referee,dyfarnwr
+world.sports_fitness,winner,enillydd
+world.sports_fitness,loser,collwr
+world.sports_fitness,medal,medal
+world.sports_fitness,tennis,tenis
+world.sports_fitness,basketball,pêl-fasged
+world.sports_fitness,volleyball,pêl-foli
+world.sports_fitness,wrestling,reslo
+world.sports_fitness,archery,saethyddiaeth
+world.sports_fitness,jogging,
+world.sports_fitness,sweat,chwys
+world.sports_fitness,warm up,
+world.sports_fitness,fit,
+world.professions,doctor,meddyg
+world.professions,teacher,
+world.professions,engineer,peiriannydd
+world.professions,farmer,
+world.professions,driver,gyrrwr
+world.professions,pilot,
+world.professions,nurse,
+world.professions,lawyer,cyfreithiwr
+world.professions,judge,barnwr
+world.professions,police officer,heddwas
+world.professions,firefighter,diffoddwr tân
+world.professions,baker,pobydd
+world.professions,tailor,teiliwr
+world.professions,carpenter,saer
+world.professions,plumber,plymwr
+world.professions,electrician,trydanwr
+world.professions,mechanic,mecanydd
+world.professions,cook,
+world.professions,shopkeeper,siopwr
+world.professions,accountant,cyfrifydd
+world.professions,programmer,rhaglennydd
+world.professions,writer,awdur
+world.professions,artist,artist
+world.professions,scientist,gwyddonydd
+world.professions,pharmacist,fferyllydd
+world.workplace_tools,computer desk,
+world.workplace_tools,stapler,
+world.workplace_tools,scissors,siswrn
+world.workplace_tools,ruler,riwl
+world.workplace_tools,pencil,pensil
+world.workplace_tools,eraser,rwber
+world.workplace_tools,marker,
+world.workplace_tools,notepad,
+world.workplace_tools,calculator,cyfrifiannell
+world.workplace_tools,whiteboard,
+world.workplace_tools,projector,
+world.workplace_tools,photocopier,
+world.workplace_tools,paper clip,
+world.workplace_tools,helmet,helmed
+world.workplace_tools,gloves,menig
+world.workplace_tools,safety glasses,
+world.workplace_tools,uniform,
+world.workplace_tools,badge,
+world.workplace_tools,forklift,
+world.workplace_tools,crane,craen
+world.workplace_tools,bulldozer,
+world.workplace_tools,wheelbarrow,
+world.workplace_tools,workbench,
+world.safety,danger,perygl
+world.safety,safe,diogel
+world.safety,careful,
+world.safety,fire,tân
+world.safety,fire extinguisher,
+world.safety,emergency exit,
+world.safety,help,
+world.safety,police,
+world.safety,warning,rhybudd
+world.safety,alarm,larwm
+world.safety,first aid kit,
+world.safety,seat belt safety,
+world.safety,helmet safety,
+world.safety,crosswalk,
+world.safety,traffic light,
+world.safety,red light,
+world.safety,green light,
+world.safety,speed limit,
+world.safety,accident,damwain
+world.safety,lost,
+world.safety,slippery,llithrig
+world.safety,do not touch,
+world.safety,no entry,
+world.safety,careful driving,
+world.directions,left,chwith
+world.directions,right,dde
+world.directions,straight,syth
+world.directions,up,i fyny
+world.directions,down,i lawr
+world.directions,here,
+world.directions,there,
+world.directions,far,pell
+world.directions,near,
+world.directions,corner,cornel
+world.directions,intersection,croesffordd
+world.directions,turn left,
+world.directions,turn right,
+world.directions,go straight,
+world.directions,opposite,
+world.directions,beside,
+world.directions,middle,canol
+world.directions,where is,
+world.directions,distance,pellter
+world.directions,address,
+world.directions,road sign,
+world.directions,map reading,
+world.directions,lost way,
+world.directions,route,
+world.shapes_sizes,round,crwn
+world.shapes_sizes,square shape,
+world.shapes_sizes,triangle shape,
+world.shapes_sizes,oval,hirgrwn
+world.shapes_sizes,star shape,
+world.shapes_sizes,straight line,
+world.shapes_sizes,curve,cromlin
+world.shapes_sizes,big,mawr
+world.shapes_sizes,small,bach
+world.shapes_sizes,huge,enfawr
+world.shapes_sizes,tiny,bychan
+world.shapes_sizes,wide,llydan
+world.shapes_sizes,narrow,cul
+world.shapes_sizes,long,hir
+world.shapes_sizes,thick,trwchus
+world.shapes_sizes,thin layer,
+world.shapes_sizes,flat,gwastad
+world.shapes_sizes,deep hole,
+world.shapes_sizes,pattern,patrwm
+world.shapes_sizes,striped,
+world.shapes_sizes,dotted,
+world.shapes_sizes,size,
+world.shapes_sizes,shape,siâp
+world.shapes_sizes,corner point,
+world.materials,wood,pren
+world.materials,metal,metel
+world.materials,iron metal,
+world.materials,steel,dur
+world.materials,gold,aur
+world.materials,silver,arian
+world.materials,copper,copr
+world.materials,aluminum,alwminiwm
+world.materials,glass material,
+world.materials,plastic material,
+world.materials,rubber,
+world.materials,leather,lledr
+world.materials,cotton fabric,
+world.materials,wool,gwlân
+world.materials,silk,sidan
+world.materials,paper material,
+world.materials,cardboard,cardbord
+world.materials,stone,carreg
+world.materials,brick,bricsen
+world.materials,cement,sment
+world.materials,clay,clai
+world.materials,concrete,concrit
+world.materials,marble,marmor
+world.materials,ceramic,
+world.wild_animals,lion,llew
+world.wild_animals,tiger,teigr
+world.wild_animals,elephant,eliffant
+world.wild_animals,bear,arth
+world.wild_animals,wolf,blaidd
+world.wild_animals,fox,llwynog
+world.wild_animals,deer,carw
+world.wild_animals,monkey,mwnci
+world.wild_animals,giraffe,jiráff
+world.wild_animals,zebra,sebra
+world.wild_animals,camel,camel
+world.wild_animals,leopard,llewpard
+world.wild_animals,rhinoceros,rhinoseros
+world.wild_animals,hippopotamus,hipopotamws
+world.wild_animals,crocodile,crocodeil
+world.wild_animals,snake,neidr
+world.wild_animals,turtle,crwban
+world.wild_animals,rabbit,cwningen
+world.wild_animals,squirrel,gwiwer
+world.wild_animals,jackal,
+world.wild_animals,kangaroo,cangarŵ
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,
+world.farm_pets,cat,cath
+world.farm_pets,dog,ci
+world.farm_pets,horse,ceffyl
+world.farm_pets,donkey,asyn
+world.farm_pets,cow farm,
+world.farm_pets,buffalo,byffalo
+world.farm_pets,goat farm,
+world.farm_pets,sheep farm,
+world.farm_pets,rooster,ceiliog
+world.farm_pets,duck,hwyaden
+world.farm_pets,goose,gŵydd
+world.farm_pets,pigeon,colomen
+world.farm_pets,parrot,parot
+world.farm_pets,fish pet,
+world.farm_pets,hamster,
+world.farm_pets,kitten,
+world.farm_pets,puppy,
+world.farm_pets,calf,
+world.farm_pets,lamb animal,
+world.farm_pets,pet food,
+world.farm_pets,pet,anifail anwes
+world.farm_pets,cage,cawell
+world.farm_pets,leash,
+world.birds_insects,bird,aderyn
+world.birds_insects,eagle,eryr
+world.birds_insects,owl,tylluan
+world.birds_insects,sparrow,aderyn y to
+world.birds_insects,crow,brân
+world.birds_insects,falcon,hebog
+world.birds_insects,peacock,paun
+world.birds_insects,swan,alarch
+world.birds_insects,ostrich,estrys
+world.birds_insects,penguin,pengwin
+world.birds_insects,bee,gwenynen
+world.birds_insects,butterfly,glöyn byw
+world.birds_insects,ant,morgrugyn
+world.birds_insects,fly,pry
+world.birds_insects,mosquito,mosgito
+world.birds_insects,spider,pry cop
+world.birds_insects,beetle,chwilen
+world.birds_insects,grasshopper,ceiliog y rhedyn
+world.birds_insects,dragonfly,gwas y neidr
+world.birds_insects,ladybug,buwch goch gota
+world.birds_insects,wing,adain
+world.birds_insects,nest,nyth
+world.birds_insects,feather,pluen
+world.birds_insects,beehive,cwch gwenyn
+world.sea_life,fish,
+world.sea_life,whale,morfil
+world.sea_life,dolphin,dolffin
+world.sea_life,shark,siarc
+world.sea_life,octopus,octopws
+world.sea_life,jellyfish,slefren fôr
+world.sea_life,starfish,seren fôr
+world.sea_life,seahorse,morfarch
+world.sea_life,crab animal,
+world.sea_life,lobster,cimwch
+world.sea_life,seal,morlo
+world.sea_life,turtle sea,
+world.sea_life,clam,
+world.sea_life,seaweed,gwymon
+world.sea_life,fin,asgell
+world.sea_life,scales,cen
+world.sea_life,gills,tagellau
+world.sea_life,school of fish,
+life.body_health,skin,croen
+life.body_health,lip,gwefus
+life.body_health,forehead,talcen
+life.body_health,eyebrow,ael
+life.body_health,eyelash,
+life.body_health,palm,cledr
+life.body_health,fist,dwrn
+life.body_health,thumb,bawd
+life.body_health,nail,ewin
+life.body_health,wrist,arddwrn
+life.body_health,ankle,ffêr
+life.body_health,toe,bys troed
+life.body_health,waist,gwasg
+life.body_health,throat,gwddf
+life.body_health,lung,ysgyfaint
+life.body_health,kidney,aren
+life.body_health,spine,asgwrn cefn
+life.body_health,vein,gwythïen
+life.body_health,tear,deigryn
+life.body_health,voice,llais
+life.relationships,man,dyn
+life.relationships,woman,menyw
+life.relationships,boy,bachgen
+life.relationships,girl,merch
+life.relationships,baby,babi
+life.relationships,child,plentyn
+life.relationships,adult,oedolyn
+life.relationships,elder,
+life.relationships,people,pobl
+life.relationships,person,person
+life.relationships,family,teulu
+life.relationships,parents,rhieni
+life.relationships,brother-in-law,
+life.relationships,orphan,amddifad
+life.relationships,widow,gweddw
+life.relationships,leader,arweinydd
+life.relationships,member,
+life.relationships,group,grŵp
+life.relationships,crowd,torf
+life.relationships,pair of friends,
+study.verbs_daily,give,rhoi
+study.verbs_daily,take,cymryd
+study.verbs_daily,make,gwneud
+study.verbs_daily,say,dweud
+study.verbs_daily,tell,
+study.verbs_daily,sit,eistedd
+study.verbs_daily,stand,sefyll
+study.verbs_daily,live,byw
+study.verbs_daily,find,
+study.verbs_daily,lose,colli
+study.verbs_daily,keep,cadw
+study.verbs_daily,bring,
+study.verbs_daily,show,dangos
+study.verbs_daily,call,galw
+study.verbs_daily,try,ceisio
+study.verbs_daily,use,defnyddio
+study.verbs_daily,change,
+study.verbs_daily,build,adeiladu
+study.verbs_daily,break,torri
+study.verbs_daily,fix,trwsio
+study.verbs_daily,cut,
+study.verbs_daily,wash,golchi
+study.verbs_daily,cook meal,
+study.verbs_daily,eat,bwyta
+study.verbs_daily,drink,yfed
+study.verbs_daily,sleep,cysgu
+study.verbs_daily,wake up,deffro
+study.verbs_daily,wear,gwisgo
+study.verbs_daily,open,agor
+study.verbs_daily,close,cau
+study.verbs_daily,buy,
+study.verbs_daily,pay for,
+study.verbs_daily,meet,cwrdd
+study.verbs_daily,visit,
+study.verbs_daily,invite,gwahodd
+study.verbs_daily,thank,diolch
+study.verbs_daily,love,caru
+study.verbs_daily,smile,
+study.verbs_daily,cry,crio
+study.verbs_daily,shout,gweiddi
+study.verbs_daily,whisper,sibrwd
+study.verbs_daily,teach,dysgu
+study.verbs_daily,count,cyfrif
+study.verbs_daily,draw,
+study.verbs_daily,sweep,ysgubo
+study.verbs_daily,pray,gweddïo
+study.verbs_daily,rest,gorffwys
+study.verbs_daily,born,
+study.verbs_daily,grow up,tyfu
+study.verbs_daily,die,marw
+life.produce,grape,grawnwin
+life.produce,apple,afal
+life.produce,banana,banana
+life.produce,mango,
+life.produce,watermelon,melon dŵr
+life.produce,melon,melon
+life.produce,pear,gellygen
+life.produce,peach,
+life.produce,plum,eirinen
+life.produce,fig,ffigysen
+life.produce,pomegranate,pomgranad
+life.produce,strawberry,mefusen
+life.produce,guava,
+life.produce,papaya,
+life.produce,tomato,tomato
+life.produce,potato,tatws
+life.produce,eggplant,
+life.produce,cauliflower,
+life.produce,cabbage,bresychen
+life.produce,peas,pys
+life.produce,beans,ffa
+life.produce,okra,
+life.produce,radish,radis
+life.produce,beetroot,
+life.produce,pumpkin,pwmpen
+life.produce,lettuce,letys
+life.produce,coriander,
+life.produce,parsley,persli
+life.produce,mint,mintys
+life.produce,green chili,
+life.spices_grains,oil,olew
+life.spices_grains,salt,halen
+life.spices_grains,black pepper,pupur du
+life.spices_grains,cumin,
+life.spices_grains,turmeric,
+life.spices_grains,cinnamon,sinamon
+life.spices_grains,cardamom,
+life.spices_grains,clove,
+life.spices_grains,vinegar,finegr
+life.spices_grains,lentils,corbys
+life.spices_grains,chickpeas,
+life.spices_grains,oats,ceirch
+life.spices_grains,semolina,
+life.spices_grains,yeast,burum
+life.spices_grains,baking powder,
+life.spices_grains,sesame,
+life.spices_grains,saffron spice,
+life.spices_grains,ginger root,sinsir
+life.spices_grains,garlic clove,
+life.spices_grains,cooking oil,
+life.clothing,shirt,crys
+life.clothing,trousers,trowsus
+life.clothing,dress,ffrog
+life.clothing,skirt,sgert
+life.clothing,coat,cot
+life.clothing,sweater,siwmper
+life.clothing,belt,gwregys
+life.clothing,socks,sanau
+life.clothing,shoes,esgidiau
+life.clothing,sandals,sandalau
+life.clothing,boots,bŵts
+life.clothing,pocket,poced
+life.clothing,button,botwm
+life.clothing,zipper,sip
+life.clothing,sleeve,llawes
+life.clothing,collar,coler
+life.clothing,pajamas,pyjamas
+life.clothing,traditional dress,
+life.clothing,headscarf,
+life.clothing,turban,
+life.clothing,cap,cap
+life.clothing,raincoat,
+life.clothing,gloves clothing,
+life.clothing,umbrella,ymbarél
+life.clothing,uniform clothing,
+home.furniture,sofa bed,
+home.furniture,bunk bed,
+home.furniture,dressing table,
+home.furniture,wall shelf,
+home.furniture,office chair,
+home.furniture,folding chair,
+home.furniture,chest,
+home.furniture,screen divider,
+home.house_rooms,dining room,
+home.house_rooms,children's room,
+home.house_rooms,prayer room,
+home.house_rooms,terrace,
+home.house_rooms,porch,
+home.house_rooms,courtyard,
+home.house_rooms,pantry,
+home.house_rooms,stairs,
+home.house_rooms,chimney,
+home.house_rooms,fence,
+home.tools_repair,paint,
+home.tools_repair,paint roller,
+home.tools_repair,wire,
+home.tools_repair,pipe,
+home.tools_repair,tap,
+home.tools_repair,leak,
+home.tools_repair,crack,
+home.tools_repair,hole,
+home.tools_repair,tool,
+home.tools_repair,measure,
+home.tools_repair,tighten,
+home.tools_repair,loosen,
+home.tools_repair,paint wall,
+home.electronics,earphones,
+home.electronics,microphone,
+home.electronics,webcam,
+home.electronics,hard drive,
+home.electronics,wifi,
+home.electronics,bluetooth,
+home.electronics,touch screen,
+home.electronics,fan,
+home.electronics,air conditioner,
+home.electronics,heater,
+home.electronics,refrigerator,
+home.electronics,microwave,
+home.electronics,vacuum cleaner,
+home.electronics,water heater,
+home.electronics,electric kettle,
+home.electronics,remote battery,
+home.electronics,power cut,
+home.electronics,turn on,
+home.electronics,turn off,
+home.electronics,charge,
+home.electronics,plug in,
+life.drinks,cup of tea,
+life.drinks,cup of water,
+life.drinks,glass,
+life.drinks,bottle,
+life.drinks,jug,
+life.drinks,straw,
+life.drinks,sugar in tea,
+life.drinks,black tea,
+life.drinks,spiced tea,
+life.drinks,sweet drink,
+life.drinks,sip,
+life.drinks,quench thirst,
+life.drinks,pour water,
+life.drinks,boiled water,
+life.dairy_bakery,paneer,
+life.dairy_bakery,naan,
+life.dairy_bakery,roti,
+life.dairy_bakery,paratha,
+life.dairy_bakery,sandwich,
+life.dairy_bakery,pizza,
+life.dairy_bakery,cereal,
+life.dairy_bakery,omelette,
+life.dairy_bakery,boiled egg,
+life.dairy_bakery,fried egg,
+life.dairy_bakery,whipped cream,
+life.dairy_bakery,loaf,
+life.dairy_bakery,crumb,
+life.dairy_bakery,crust,
+life.meat_fish,rice and chicken,
+life.meat_fish,fish curry,
+life.meat_fish,chicken breast,
+life.meat_fish,goat meat,
+life.meat_fish,sausage,
+life.meat_fish,fresh meat,
+life.meat_fish,fishing net,
+life.meat_fish,fishbone,
+life.meat_fish,egg,
+life.restaurant,waitress,
+life.restaurant,buffet,
+life.restaurant,fast food,
+life.restaurant,café,
+life.restaurant,canteen,
+life.restaurant,sweet dish,
+life.restaurant,spicy food,
+life.restaurant,not spicy,
+life.restaurant,water please,
+life.restaurant,the bill please,
+life.restaurant,enjoy your meal,
+life.restaurant,I am vegetarian,
+life.restaurant,salt shaker,
+life.restaurant,tray,
+life.personal_care,shaving,
+life.personal_care,brushing teeth,
+life.personal_care,washing hair,
+life.personal_care,trimming nails,
+life.personal_care,combing hair,
+life.personal_care,ablution,
+life.personal_care,bathroom mirror,
+life.personal_care,bath towel,
+life.personal_care,hair dryer,
+life.personal_care,cream,
+life.personal_care,henna,
+life.personal_care,kohl,
+life.personal_care,oil massage,
+life.medical,sick,
+life.medical,sore throat,
+life.medical,runny nose,
+life.medical,sneeze,
+life.medical,dizzy,
+life.medical,vomit,
+life.medical,diarrhea,
+life.medical,rash,
+life.medical,swelling,
+life.medical,X-ray,
+life.medical,vaccination,
+life.medical,eye drops,
+life.medical,cough syrup,
+life.medical,painkiller,
+life.medical,ointment,
+life.medical,wheelchair,
+life.medical,crutches,
+life.medical,health,iechyd
+life.medical,rest,
+life.shopping,bargain,
+life.shopping,sale,
+life.shopping,brand,
+life.shopping,label,
+life.shopping,fresh,
+life.shopping,packet,
+life.shopping,weigh,
+life.shopping,scale shop,
+life.shopping,try on,
+life.shopping,fitting room,
+life.shopping,return,
+life.shopping,refund,
+life.shopping,online shopping,
+life.shopping,delivery,
+life.shopping,order online,
+life.shopping,shopping mall,
+life.shopping,grocery store,
+life.hobbies,reading books,
+life.hobbies,painting pictures,
+life.hobbies,taking photos,
+life.hobbies,growing plants,
+life.hobbies,bird watching,
+life.hobbies,walking in the park,
+life.hobbies,board game,
+life.hobbies,carrom,
+life.hobbies,ludo,
+life.hobbies,jigsaw,
+life.hobbies,embroidery,
+life.hobbies,pottery,
+life.hobbies,woodwork,
+life.hobbies,storytelling,
+life.hobbies,learning languages,
+life.hobbies,memorizing,
+life.hobbies,exploring,

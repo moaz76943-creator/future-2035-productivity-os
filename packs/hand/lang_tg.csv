@@ -1,0 +1,1812 @@
+branch,en,tg
+home.furniture,chair,курсӣ
+home.furniture,table,миз
+home.furniture,sofa,диван
+home.furniture,bed,кати
+home.furniture,wardrobe,ҷевон
+home.furniture,bookshelf,рафи китоб
+home.furniture,desk,мизи корӣ
+home.furniture,drawer,
+home.furniture,stool,
+home.furniture,armchair,
+home.furniture,cabinet,
+home.furniture,shelf,
+home.furniture,dining table,
+home.furniture,coffee table,
+home.furniture,mirror,оина
+home.furniture,carpet,қолин
+home.furniture,curtain,парда
+home.furniture,cushion,болишт
+home.furniture,bench,
+home.furniture,cupboard,
+home.furniture,crib,
+home.furniture,hanger,
+home.furniture,shoe rack,
+home.furniture,nightstand,
+home.house_rooms,living room,меҳмонхона
+home.house_rooms,bedroom,хонаи хоб
+home.house_rooms,kitchen,ошхона
+home.house_rooms,bathroom,ҳаммом
+home.house_rooms,toilet,ҳоҷатхона
+home.house_rooms,hall,толор
+home.house_rooms,balcony,балкон
+home.house_rooms,garage,гараж
+home.house_rooms,attic,чордоқ
+home.house_rooms,basement,таҳхона
+home.house_rooms,roof,бом
+home.house_rooms,corridor,долон
+home.house_rooms,staircase,зинапоя
+home.house_rooms,yard,ҳавлӣ
+home.house_rooms,garden,боғ
+home.house_rooms,guest room,
+home.house_rooms,study room,
+home.house_rooms,storeroom,
+home.house_rooms,laundry room,
+home.house_rooms,entrance,даромадгоҳ
+home.house_rooms,ceiling,шифт
+home.house_rooms,floor,фарш
+home.house_rooms,wall,девор
+home.house_rooms,window sill,
+home.tools_repair,hammer,болға
+home.tools_repair,screwdriver,
+home.tools_repair,wrench,
+home.tools_repair,pliers,
+home.tools_repair,saw,арра
+home.tools_repair,drill,
+home.tools_repair,nail,мех
+home.tools_repair,screw,винт
+home.tools_repair,bolt,
+home.tools_repair,nut,
+home.tools_repair,ladder,нардбон
+home.tools_repair,toolbox,
+home.tools_repair,tape measure,
+home.tools_repair,glue,ширеш
+home.tools_repair,paintbrush,
+home.tools_repair,sandpaper,
+home.tools_repair,spirit level,
+home.tools_repair,flashlight,
+home.tools_repair,extension cord,
+home.tools_repair,spanner,
+home.tools_repair,chisel,
+home.tools_repair,shovel,
+home.tools_repair,rope,ресмон
+home.tools_repair,repair,таъмир
+home.electronics,television,телевизор
+home.electronics,remote control,пулт
+home.electronics,computer,компютер
+home.electronics,laptop,ноутбук
+home.electronics,tablet,планшет
+home.electronics,mobile phone,телефони мобилӣ
+home.electronics,charger,шоргер
+home.electronics,battery,батарея
+home.electronics,headset,
+home.electronics,keyboard,клавиатура
+home.electronics,computer mouse,
+home.electronics,monitor,монитор
+home.electronics,printer,чопгар
+home.electronics,camera,камера
+home.electronics,router,роутер
+home.electronics,cable,сим
+home.electronics,plug,
+home.electronics,socket,розетка
+home.electronics,switch,тугма
+home.electronics,power bank,
+home.electronics,speaker,баландгӯяк
+home.electronics,display,
+home.electronics,flash drive,
+home.electronics,smart watch,
+home.bedding_laundry,pillow,болиш
+home.bedding_laundry,blanket,кӯрпа
+home.bedding_laundry,bed sheet,чойшаб
+home.bedding_laundry,mattress,матрас
+home.bedding_laundry,quilt,
+home.bedding_laundry,pillowcase,
+home.bedding_laundry,duvet,
+home.bedding_laundry,detergent,
+home.bedding_laundry,washing machine,мошини кирмоӣ
+home.bedding_laundry,clothesline,
+home.bedding_laundry,clothes peg,
+home.bedding_laundry,iron,дарзмол
+home.bedding_laundry,ironing board,
+home.bedding_laundry,laundry basket,
+home.bedding_laundry,fabric softener,
+home.bedding_laundry,stain,доғ
+home.bedding_laundry,dryer,
+home.bedding_laundry,folded clothes,
+home.bedding_laundry,bed cover,
+home.bedding_laundry,prayer mat,ҷойнамоз
+home.cooking_tools,pot,дег
+home.cooking_tools,pan,
+home.cooking_tools,frying pan,тобаи бирён
+home.cooking_tools,kettle,чойник
+home.cooking_tools,ladle,кафгир
+home.cooking_tools,spatula,
+home.cooking_tools,whisk,
+home.cooking_tools,grater,
+home.cooking_tools,colander,сузгич
+home.cooking_tools,cutting board,тахтаи буриш
+home.cooking_tools,rolling pin,
+home.cooking_tools,measuring cup,
+home.cooking_tools,pressure cooker,
+home.cooking_tools,teapot,чойҷӯш
+home.cooking_tools,tongs,
+home.cooking_tools,peeler,пӯстканак
+home.cooking_tools,baking tray,
+home.cooking_tools,lid,сарпӯш
+home.cooking_tools,mortar and pestle,
+home.cooking_tools,oven mitt,
+home.cooking_tools,blender,блендер
+home.cooking_tools,strainer,
+home.cooking_tools,apron,пешдомани
+home.doors_windows,door,дар
+home.doors_windows,window,тиреза
+home.doors_windows,handle,даста
+home.doors_windows,lock,қулф
+home.doors_windows,key,калид
+home.doors_windows,doorbell,занги дар
+home.doors_windows,hinge,ошиқ
+home.doors_windows,gate,дарвоза
+home.doors_windows,glass,шиша
+home.doors_windows,curtain rod,
+home.doors_windows,shutter,
+home.doors_windows,doorway,
+home.doors_windows,frame,чорчӯба
+home.doors_windows,screen door,
+home.doors_windows,blinds,
+home.doors_windows,peephole,
+home.doors_windows,latch,
+home.doors_windows,knock,
+home.decor_light,lamp,чароғ
+home.decor_light,light bulb,лампа
+home.decor_light,chandelier,люстра
+home.decor_light,candle,шамъ
+home.decor_light,vase,гулдон
+home.decor_light,picture frame,
+home.decor_light,painting,расм
+home.decor_light,wallpaper,обои
+home.decor_light,clock,соат
+home.decor_light,rug,
+home.decor_light,flower pot,
+home.decor_light,night light,
+home.decor_light,lantern,фонус
+home.decor_light,shade,
+home.decor_light,ornament,
+home.decor_light,sunlight,нури офтоб
+home.decor_light,shadow,соя
+home.decor_light,bright,равшан
+home.decor_light,dim,
+life.drinks,water,об
+life.drinks,juice,шарбат
+life.drinks,tea,чой
+life.drinks,coffee,қаҳва
+life.drinks,milk,шир
+life.drinks,lemonade,лимонад
+life.drinks,orange juice,шарбати афлесун
+life.drinks,apple juice,шарбати себ
+life.drinks,mineral water,оби маъданӣ
+life.drinks,sparkling water,
+life.drinks,soda,нӯшокии газдор
+life.drinks,smoothie,
+life.drinks,milkshake,
+life.drinks,green tea,чойи сабз
+life.drinks,mint tea,чойи пудина
+life.drinks,hot chocolate,шоколади гарм
+life.drinks,buttermilk,дуғ
+life.drinks,yogurt drink,
+life.drinks,coconut water,оби норгил
+life.drinks,pomegranate juice,шарбати анор
+life.drinks,carrot juice,шарбати сабзӣ
+life.drinks,ice,ях
+life.drinks,cold drink,нӯшокии хунук
+life.drinks,hot drink,нӯшокии гарм
+life.drinks,thirsty,ташна
+life.dairy_bakery,bread,нон
+life.dairy_bakery,butter,равған
+life.dairy_bakery,cheese,панир
+life.dairy_bakery,yogurt,йогурт
+life.dairy_bakery,cream,қаймоқ
+life.dairy_bakery,cake,торт
+life.dairy_bakery,biscuit,печенье
+life.dairy_bakery,toast,тост
+life.dairy_bakery,bun,
+life.dairy_bakery,croissant,круассан
+life.dairy_bakery,flour,орд
+life.dairy_bakery,dough,хамир
+life.dairy_bakery,bakery,нонвойхона
+life.dairy_bakery,pie,
+life.dairy_bakery,muffin,
+life.dairy_bakery,baguette,
+life.dairy_bakery,flatbread,кулча
+life.dairy_bakery,fresh cheese,
+life.dairy_bakery,ghee,
+life.dairy_bakery,cream cheese,
+life.dairy_bakery,sliced bread,
+life.dairy_bakery,whole wheat bread,
+life.dairy_bakery,egg,тухм
+life.dairy_bakery,baked,
+life.meat_fish,chicken,мурғ
+life.meat_fish,beef,гӯшти гов
+life.meat_fish,lamb,гӯшти барра
+life.meat_fish,mutton,гӯшти гӯсфанд
+life.meat_fish,fish,моҳӣ
+life.meat_fish,shrimp,креветка
+life.meat_fish,tuna,
+life.meat_fish,salmon,
+life.meat_fish,minced meat,қима
+life.meat_fish,meatball,кофта
+life.meat_fish,kebab,кабоб
+life.meat_fish,grilled chicken,мурғи бирён
+life.meat_fish,roast,
+life.meat_fish,steak,стейк
+life.meat_fish,liver,ҷигар
+life.meat_fish,turkey,мурғи марҷон
+life.meat_fish,sardine,
+life.meat_fish,crab,харчанг
+life.meat_fish,fish fillet,
+life.meat_fish,bone broth,
+life.meat_fish,halal meat,гӯшти ҳалол
+life.meat_fish,fresh fish,
+life.meat_fish,frozen meat,
+life.meat_fish,butcher,қассоб
+life.sweets_snacks,chocolate,шоколад
+life.sweets_snacks,candy,конфет
+life.sweets_snacks,ice cream,яхмос
+life.sweets_snacks,cookie,печеньеи ширин
+life.sweets_snacks,chips,чипс
+life.sweets_snacks,popcorn,попкорн
+life.sweets_snacks,nuts,
+life.sweets_snacks,almond,бодом
+life.sweets_snacks,peanut,арахис
+life.sweets_snacks,cashew,
+life.sweets_snacks,raisin,мавиз
+life.sweets_snacks,dates,хурмо
+life.sweets_snacks,honey,асал
+life.sweets_snacks,jam,мураббо
+life.sweets_snacks,pudding,пудинг
+life.sweets_snacks,sweet,
+life.sweets_snacks,baklava,пахлава
+life.sweets_snacks,donut,пончик
+life.sweets_snacks,dried fruit,меваи хушк
+life.sweets_snacks,granola,
+life.sweets_snacks,pancake,
+life.sweets_snacks,snack,газак
+life.sweets_snacks,sugar,шакар
+life.sweets_snacks,sweetness,ширинӣ
+life.sweets_snacks,dessert,шириниҳо
+life.cooking_methods,boil,ҷӯшондан
+life.cooking_methods,fry,
+life.cooking_methods,bake,пухтан
+life.cooking_methods,grill,
+life.cooking_methods,steam,
+life.cooking_methods,roast,
+life.cooking_methods,stir,
+life.cooking_methods,chop,
+life.cooking_methods,slice,
+life.cooking_methods,peel,
+life.cooking_methods,mix,
+life.cooking_methods,knead,
+life.cooking_methods,pour,
+life.cooking_methods,season,фасл
+life.cooking_methods,wash vegetables,
+life.cooking_methods,cook,пухтани хӯрок
+life.cooking_methods,heat,
+life.cooking_methods,cool down,
+life.cooking_methods,taste,таъм
+life.cooking_methods,serve,
+life.cooking_methods,stew,
+life.cooking_methods,sprinkle,
+life.cooking_methods,cut into cubes,
+life.cooking_methods,cooked,
+life.restaurant,restaurant,тарабхона
+life.restaurant,menu,меню
+life.restaurant,waiter,пешхизмат
+life.restaurant,bill,ҳисоб
+life.restaurant,table for two,
+life.restaurant,order,фармоиш
+life.restaurant,breakfast,ноништа
+life.restaurant,lunch,хӯроки нисфирӯзӣ
+life.restaurant,dinner,хӯроки шом
+life.restaurant,starter,
+life.restaurant,main course,
+life.restaurant,tip,чойпулӣ
+life.restaurant,napkin,сачоқ
+life.restaurant,plate,табақ
+life.restaurant,fork,чангча
+life.restaurant,spoon,қошуқ
+life.restaurant,knife,корд
+life.restaurant,cup,пиёла
+life.restaurant,bowl,коса
+life.restaurant,reservation,бронкунӣ
+life.restaurant,delicious,болаззат
+life.restaurant,hungry,гурусна
+life.restaurant,full,сер
+life.restaurant,takeaway,
+life.restaurant,chef,ошпаз
+life.personal_care,soap,собун
+life.personal_care,shampoo,шампун
+life.personal_care,toothbrush,чӯткаи дандон
+life.personal_care,toothpaste,хамираи дандон
+life.personal_care,towel,дастмол
+life.personal_care,comb,шона
+life.personal_care,razor,теғча
+life.personal_care,perfume,атр
+life.personal_care,lotion,лосьон
+life.personal_care,sunscreen,
+life.personal_care,nail clipper,нохунгир
+life.personal_care,tissue,
+life.personal_care,deodorant,дезодорант
+life.personal_care,hair oil,
+life.personal_care,cotton,пахта
+life.personal_care,mouthwash,
+life.personal_care,miswak,
+life.personal_care,face wash,
+life.personal_care,hand wash,
+life.personal_care,bath,
+life.personal_care,haircut,
+life.personal_care,beard,риш
+life.personal_care,clean hands,
+life.personal_care,hygiene,гигиена
+life.personal_care,mirror,
+life.medical,medicine,тиб
+life.medical,tablet,ҳаб
+life.medical,syrup,
+life.medical,injection,сӯзандору
+life.medical,bandage,бинт
+life.medical,thermometer,термометр
+life.medical,fever,таб
+life.medical,cough,сулфа
+life.medical,cold,зуком
+life.medical,headache,дарди сар
+life.medical,stomachache,дарди шикам
+life.medical,toothache,дарди дандон
+life.medical,pain,дард
+life.medical,wound,ҷароҳат
+life.medical,first aid,ёрии аввалия
+life.medical,ambulance,ёрии таъҷилӣ
+life.medical,pharmacy,дорухона
+life.medical,nurse,ҳамшира
+life.medical,dentist,духтури дандон
+life.medical,patient,бемор
+life.medical,prescription,
+life.medical,surgery,ҷарроҳӣ
+life.medical,recovery,
+life.medical,healthy,солим
+life.personality,kind,меҳрубон
+life.personality,honest,ростгӯ
+life.personality,brave,ҷасур
+life.personality,patient,
+life.personality,polite,боадаб
+life.personality,generous,саховатманд
+life.personality,funny,хандаовар
+life.personality,smart,доно
+life.personality,shy,шармгин
+life.personality,lazy,танбал
+life.personality,hardworking,меҳнатдӯст
+life.personality,calm,ором
+life.personality,curious,кунҷков
+life.personality,careful,эҳтиёткор
+life.personality,creative,эҷодкор
+life.personality,modest,фурӯтан
+life.personality,trustworthy,боэътимод
+life.personality,friendly,дӯстона
+life.personality,determined,
+life.personality,grateful,миннатдор
+life.personality,stubborn,
+life.personality,responsible,масъулиятнок
+life.personality,selfish,худпараст
+life.personality,cheerful,хушҳол
+life.relationships,friend,дӯст
+life.relationships,neighbor,ҳамсоя
+life.relationships,colleague,ҳамкор
+life.relationships,classmate,ҳамсинф
+life.relationships,teacher,муаллим
+life.relationships,guest,меҳмон
+life.relationships,host,мизбон
+life.relationships,relative,хешованд
+life.relationships,cousin,амакбача
+life.relationships,uncle,амак
+life.relationships,aunt,амма
+life.relationships,grandfather,бобо
+life.relationships,grandmother,буба
+life.relationships,nephew,ҷиян
+life.relationships,niece,
+life.relationships,twin,дугоник
+life.relationships,husband,шавҳар
+life.relationships,wife,зан
+life.relationships,in-laws,
+life.relationships,stranger,бегона
+life.relationships,community,ҷомеа
+life.relationships,trust,эътимод
+life.relationships,help,кумак
+life.relationships,visit,боздид
+life.relationships,promise,ваъда
+life.shopping,shop,мағоза
+life.shopping,market,бозор
+life.shopping,supermarket,супермаркет
+life.shopping,price,нарх
+life.shopping,discount,тахфиф
+life.shopping,cash,пули нақд
+life.shopping,credit card,корти кредитӣ
+life.shopping,receipt,квитансия
+life.shopping,basket,сабад
+life.shopping,shopping cart,
+life.shopping,cashier,хазинадор
+life.shopping,customer,харидор
+life.shopping,seller,фурӯшанда
+life.shopping,buy,харидан
+life.shopping,sell,фурӯхтан
+life.shopping,pay,пардохтан
+life.shopping,change,пули хурд
+life.shopping,expensive,қимат
+life.shopping,cheap,арзон
+life.shopping,size,андоза
+life.shopping,fit,
+life.shopping,bag,сумка
+life.shopping,shopping list,рӯйхати харид
+life.shopping,open,
+life.shopping,closed,
+life.hobbies,reading,хондан
+life.hobbies,drawing,расмкашӣ
+life.hobbies,painting,наққошӣ
+life.hobbies,photography,аксбардорӣ
+life.hobbies,gardening,боғдорӣ
+life.hobbies,cooking,ошпазӣ
+life.hobbies,fishing,моҳигирӣ
+life.hobbies,hiking,сайругашт
+life.hobbies,cycling,велосипедронӣ
+life.hobbies,swimming,шиноварӣ
+life.hobbies,chess,шоҳмот
+life.hobbies,puzzle,муаммо
+life.hobbies,collecting,коллексия
+life.hobbies,knitting,бофандагӣ
+life.hobbies,sewing,дарзӣ
+life.hobbies,writing,навиштан
+life.hobbies,calligraphy,хушнависӣ
+life.hobbies,travel,сафар
+life.hobbies,camping,кемпинг
+life.hobbies,football,футбол
+life.hobbies,cricket,крикет
+life.hobbies,badminton,бадминтон
+life.hobbies,volunteering,ихтиёрӣ
+life.hobbies,learning,омӯзиш
+life.kids_play,toy,бозича
+life.kids_play,ball,тӯб
+life.kids_play,doll,лӯхтак
+life.kids_play,puzzle piece,
+life.kids_play,building blocks,кубикҳо
+life.kids_play,slide,ғелонак
+life.kids_play,swing,арғунчак
+life.kids_play,playground,майдончаи бозӣ
+life.kids_play,kite,бодбодак
+life.kids_play,balloon,шорӣ
+life.kids_play,crayon,қаламранг
+life.kids_play,coloring book,
+life.kids_play,story,ҳикоя
+life.kids_play,hide and seek,пинҳонбозӣ
+life.kids_play,jump rope,
+life.kids_play,marbles,
+life.kids_play,toy car,мошини бозича
+life.kids_play,sandbox,
+life.kids_play,bicycle,велосипед
+life.kids_play,play,бозӣ кардан
+life.kids_play,laugh,хандидан
+life.kids_play,race,мусобиқа
+life.kids_play,game,бозӣ
+life.kids_play,team,даста
+life.appearance,tall,баландқад
+life.appearance,short,паст
+life.appearance,thin,лоғар
+life.appearance,strong,қавӣ
+life.appearance,young,ҷавон
+life.appearance,old,пир
+life.appearance,beautiful,зебо
+life.appearance,handsome,хушрӯй
+life.appearance,neat,озода
+life.appearance,black hair,мӯи сиёҳ
+life.appearance,long hair,мӯи дароз
+life.appearance,curly hair,мӯи ҷингила
+life.appearance,brown eyes,
+life.appearance,smile,табассум
+life.appearance,glasses,айнак
+life.appearance,hat,кулоҳ
+life.appearance,scarf,шарф
+life.appearance,clean clothes,либоси тоза
+life.appearance,pale,рангпарида
+life.appearance,tanned,
+life.appearance,wrinkle,чинӣ
+life.appearance,face,рӯй
+life.appearance,height,қад
+life.appearance,weight,вазн
+life.senses,sight,
+life.senses,hearing,шунавоӣ
+life.senses,smell,
+life.senses,taste,
+life.senses,touch,ламс
+life.senses,see,дидан
+life.senses,hear,шунидан
+life.senses,feel,ҳис кардан
+life.senses,loud noise,
+life.senses,silence,хомӯшӣ
+life.senses,sweet taste,таъми ширин
+life.senses,bitter,талх
+life.senses,salty,шӯр
+life.senses,sour taste,турш
+life.senses,soft,нарм
+life.senses,rough,дағал
+life.senses,smooth,ҳамвор
+life.senses,hot,гарм
+life.senses,cold,сард
+life.senses,fragrant,хушбӯй
+life.senses,bright light,
+life.senses,sound,садо
+life.senses,color,ранг
+life.senses,blurry,норавшан
+study.subjects,mathematics,математика
+study.subjects,science,илм
+study.subjects,physics,физика
+study.subjects,chemistry,химия
+study.subjects,biology,биология
+study.subjects,history,таърих
+study.subjects,geography,ҷуғрофия
+study.subjects,language,забон
+study.subjects,literature,адабиёт
+study.subjects,grammar,грамматика
+study.subjects,art,санъат
+study.subjects,physical education,тарбияи ҷисмонӣ
+study.subjects,computer science,информатика
+study.subjects,economics,иқтисод
+study.subjects,philosophy,фалсафа
+study.subjects,psychology,психология
+study.subjects,medicine,
+study.subjects,engineering,муҳандисӣ
+study.subjects,law,ҳуқуқ
+study.subjects,astronomy,астрономия
+study.subjects,handwriting,хати даст
+study.subjects,reading,
+study.subjects,spelling,имло
+study.subjects,subject,фан
+study.math,number,рақам
+study.math,addition,ҷамъ
+study.math,subtraction,тарҳ
+study.math,multiplication,зарб
+study.math,division,тақсим
+study.math,fraction,каср
+study.math,decimal,даҳӣ
+study.math,percentage,фоиз
+study.math,equation,муодила
+study.math,angle,кунҷ
+study.math,triangle,секунҷа
+study.math,square,мураббаъ
+study.math,circle,давра
+study.math,rectangle,росткунҷа
+study.math,line,хат
+study.math,area,масоҳат
+study.math,perimeter,периметр
+study.math,volume,ҳаҷм
+study.math,average,миёна
+study.math,zero,сифр
+study.math,even number,
+study.math,odd number,
+study.math,total,маҷмӯъ
+study.math,calculate,ҳисоб кардан
+study.science_lab,experiment,таҷриба
+study.science_lab,microscope,микроскоп
+study.science_lab,test tube,
+study.science_lab,beaker,
+study.science_lab,magnet,магнит
+study.science_lab,atom,атом
+study.science_lab,molecule,молекула
+study.science_lab,energy,энергия
+study.science_lab,force,қувва
+study.science_lab,gravity,ҷозиба
+study.science_lab,electricity,барқ
+study.science_lab,circuit,занҷир
+study.science_lab,temperature,ҳарорат
+study.science_lab,measurement,ченкунӣ
+study.science_lab,scale,тарозу
+study.science_lab,result,натиҷа
+study.science_lab,hypothesis,фарзия
+study.science_lab,observation,мушоҳида
+study.science_lab,liquid,моеъ
+study.science_lab,solid,сахт
+study.science_lab,gas,газ
+study.science_lab,oxygen,оксиген
+study.science_lab,cell,ҳуҷайра
+study.science_lab,laboratory,озмоишгоҳ
+study.computing,program,барнома
+study.computing,software,нармафзор
+study.computing,hardware,сахтафзор
+study.computing,file,файл
+study.computing,folder,ҷузвдон
+study.computing,password,парол
+study.computing,internet,интернет
+study.computing,website,сомона
+study.computing,email,почтаи электронӣ
+study.computing,download,боргирӣ
+study.computing,upload,боркунӣ
+study.computing,search,ҷустуҷӯ
+study.computing,click,
+study.computing,data,маълумот
+study.computing,code,
+study.computing,application,
+study.computing,network,шабака
+study.computing,virus,вирус
+study.computing,backup,нусхаи эҳтиётӣ
+study.computing,update,навсозӣ
+study.computing,account,
+study.computing,link,пайванд
+study.computing,save,захира кардан
+study.computing,delete,нест кардан
+study.phone_comm,phone call,занг
+study.phone_comm,message,паём
+study.phone_comm,text message,паёмак
+study.phone_comm,contact,тамос
+study.phone_comm,phone number,рақами телефон
+study.phone_comm,signal,сигнал
+study.phone_comm,voicemail,паёми овозӣ
+study.phone_comm,video call,занги видеоӣ
+study.phone_comm,ring,занг задан
+study.phone_comm,answer the phone,ҷавоб додан
+study.phone_comm,hang up,
+study.phone_comm,busy line,банд
+study.phone_comm,wrong number,рақами нодуруст
+study.phone_comm,speak slowly,
+study.phone_comm,repeat please,
+study.phone_comm,call back,занг задан дубора
+study.phone_comm,leave a message,паём гузоштан
+study.phone_comm,send,фиристодан
+study.phone_comm,receive,қабул кардан
+study.phone_comm,attachment,замима
+study.phone_comm,reply,ҷавоб
+study.phone_comm,forward,пеш фиристодан
+study.phone_comm,notification,огоҳинома
+study.phone_comm,online,онлайн
+study.adverbs,always,ҳамеша
+study.adverbs,never,ҳеҷ гоҳ
+study.adverbs,sometimes,баъзан
+study.adverbs,often,аксар вақт
+study.adverbs,usually,одатан
+study.adverbs,rarely,кам
+study.adverbs,now,ҳозир
+study.adverbs,soon,ба қарибӣ
+study.adverbs,already,аллакай
+study.adverbs,yet,
+study.adverbs,again,боз
+study.adverbs,together,якҷоя
+study.adverbs,quickly,зуд
+study.adverbs,slowly,оҳиста
+study.adverbs,carefully,
+study.adverbs,well,чоҳ
+study.adverbs,very,хеле
+study.adverbs,too,низ
+study.adverbs,almost,қариб
+study.adverbs,only,танҳо
+study.adverbs,here,ин ҷо
+study.adverbs,there,он ҷо
+study.adverbs,everywhere,ҳама ҷо
+study.adverbs,today,имрӯз
+study.adverbs,tomorrow,фардо
+study.adverbs,yesterday,дирӯз
+study.prepositions,in,дар
+study.prepositions,on,бар
+study.prepositions,under,зери
+study.prepositions,above,болои
+study.prepositions,between,байни
+study.prepositions,behind,паси
+study.prepositions,in front of,пеши
+study.prepositions,next to,паҳлуи
+study.prepositions,near,наздик
+study.prepositions,inside,дарун
+study.prepositions,outside,берун
+study.prepositions,with,бо
+study.prepositions,without,бе
+study.prepositions,from,аз
+study.prepositions,to,ба
+study.prepositions,for,барои
+study.prepositions,about,дар бораи
+study.prepositions,before,пеш аз
+study.prepositions,after,баъд аз
+study.prepositions,during,ҳангоми
+study.prepositions,until,то
+study.prepositions,across,
+study.prepositions,through,
+study.prepositions,towards,
+study.prepositions,around,дар атрофи
+study.verbs_motion,go,рафтан
+study.verbs_motion,come,омадан
+study.verbs_motion,walk,роҳ рафтан
+study.verbs_motion,run,давидан
+study.verbs_motion,jump,ҷаҳидан
+study.verbs_motion,climb,боло баромадан
+study.verbs_motion,enter,даромадан
+study.verbs_motion,leave,баромадан
+study.verbs_motion,arrive,расидан
+study.verbs_motion,return,баргаштан
+study.verbs_motion,turn,гаштан
+study.verbs_motion,stop,истодан
+study.verbs_motion,follow,пайравӣ кардан
+study.verbs_motion,go across,
+study.verbs_motion,fall,афтодан
+study.verbs_motion,rise,хестан
+study.verbs_motion,move,ҳаракат кардан
+study.verbs_motion,travel,сафар кардан
+study.verbs_motion,fly,паридан
+study.verbs_motion,swim,шино кардан
+study.verbs_motion,ride,
+study.verbs_motion,drive,рондан
+study.verbs_motion,carry,бурдан
+study.verbs_motion,push,тела додан
+study.verbs_motion,pull,кашидан
+study.verbs_mind,think,фикр кардан
+study.verbs_mind,know,донистан
+study.verbs_mind,understand,фаҳмидан
+study.verbs_mind,remember,ба ёд овардан
+study.verbs_mind,forget,фаромӯш кардан
+study.verbs_mind,believe,бовар кардан
+study.verbs_mind,decide,қарор додан
+study.verbs_mind,imagine,тасаввур кардан
+study.verbs_mind,learn,омӯхтан
+study.verbs_mind,wonder,ҳайрон шудан
+study.verbs_mind,guess,тахмин кардан
+study.verbs_mind,doubt,шубҳа кардан
+study.verbs_mind,hope,умедвор будан
+study.verbs_mind,want,хостан
+study.verbs_mind,need,лозим доштан
+study.verbs_mind,like,дӯст доштан
+study.verbs_mind,prefer,афзал донистан
+study.verbs_mind,choose,интихоб кардан
+study.verbs_mind,agree,розӣ шудан
+study.verbs_mind,disagree,розӣ нашудан
+study.verbs_mind,focus,
+study.verbs_mind,notice,пай бурдан
+study.verbs_mind,realize,дарк кардан
+study.verbs_mind,consider,баррасӣ кардан
+study.business,company,ширкат
+study.business,manager,мудир
+study.business,employee,корманд
+study.business,salary,маош
+study.business,contract,шартнома
+study.business,customer service,
+study.business,profit,фоида
+study.business,price list,нархнома
+study.business,invoice,ҳисобнома
+study.business,meeting room,толори маҷлис
+study.business,project,лоиҳа
+study.business,deadline,мӯҳлат
+study.business,budget,буҷа
+study.business,client,мизоҷ
+study.business,partner,шарик
+study.business,market,
+study.business,product,маҳсулот
+study.business,service,хизмат
+study.business,report,ҳисобот
+study.business,goal,ҳадаф
+study.business,team leader,
+study.business,interview,мусоҳиба
+study.business,resume,
+study.business,trade,тиҷорат
+study.documents,document,ҳуҷҷат
+study.documents,form,анкета
+study.documents,signature,имзо
+study.documents,passport,шиноснома
+study.documents,identity card,
+study.documents,certificate,шаҳодатнома
+study.documents,letter,мактуб
+study.documents,envelope,лифофа
+study.documents,stamp,мӯҳр
+study.documents,copy,нусха
+study.documents,original,асл
+study.documents,application form,
+study.documents,address,суроға
+study.documents,year of birth,соли таваллуд
+study.documents,name,ном
+study.documents,page,саҳифа
+study.documents,folder,
+study.documents,paper,коғаз
+study.documents,pen,қалам
+study.documents,print,чоп кардан
+study.documents,scan,
+study.documents,fill in,пур кардан
+study.documents,sign,имзо кардан
+study.documents,file,
+study.media_news,news,хабарҳо
+study.media_news,newspaper,рӯзнома
+study.media_news,magazine,маҷалла
+study.media_news,radio,радио
+study.media_news,television channel,
+study.media_news,headline,сарлавҳа
+study.media_news,article,мақола
+study.media_news,report,
+study.media_news,journalist,рӯзноманигор
+study.media_news,interview,
+study.media_news,documentary,филми ҳуҷҷатӣ
+study.media_news,weather forecast,пешгӯии обу ҳаво
+study.media_news,advertisement,реклама
+study.media_news,source,сарчашма
+study.media_news,fact,далел
+study.media_news,opinion,андеша
+study.media_news,channel,канал
+study.media_news,podcast,подкаст
+study.media_news,video,видео
+study.media_news,photo,акс
+study.media_news,subscribe,обуна шудан
+study.media_news,publish,нашр кардан
+study.media_news,read the news,
+study.media_news,watch,тамошо кардан
+study.media_news,broadcast,
+study.language_learning,word,калима
+study.language_learning,sentence,ҷумла
+study.language_learning,letter,ҳарф
+study.language_learning,alphabet,алифбо
+study.language_learning,pronunciation,талаффуз
+study.language_learning,meaning,маъно
+study.language_learning,translation,тарҷума
+study.language_learning,dictionary,луғат
+study.language_learning,vocabulary,вожаҳо
+study.language_learning,conversation,гуфтугӯ
+study.language_learning,question,савол
+study.language_learning,answer,ҷавоб
+study.language_learning,example,мисол
+study.language_learning,mistake,хато
+study.language_learning,correct,дуруст
+study.language_learning,practice,машқ
+study.language_learning,lesson,дарс
+study.language_learning,accent,лаҳҷа
+study.language_learning,native speaker,соҳибзабон
+study.language_learning,fluent,равон
+study.language_learning,beginner,навомӯз
+study.language_learning,advanced,пешрафта
+study.language_learning,memorize,ҳифз кардан
+study.language_learning,review,
+study.exams_study,exam,имтиҳон
+study.exams_study,test,санҷиш
+study.exams_study,grade,баҳо
+study.exams_study,pass,гузаштан
+study.exams_study,fail,нагузаштан
+study.exams_study,homework,вазифаи хонагӣ
+study.exams_study,notebook,дафтар
+study.exams_study,textbook,китоби дарсӣ
+study.exams_study,timetable,ҷадвали дарсӣ
+study.exams_study,schedule,ҷадвал
+study.exams_study,revision,
+study.exams_study,score,холҳо
+study.exams_study,diploma,диплом
+study.exams_study,degree,дараҷа
+study.exams_study,scholarship,стипендия
+study.exams_study,semester,семестр
+study.exams_study,lecture,лексия
+study.exams_study,library,китобхона
+study.exams_study,student,донишҷӯ
+study.exams_study,university,донишгоҳ
+study.exams_study,school,мактаб
+study.exams_study,research,таҳқиқот
+study.exams_study,knowledge,дониш
+study.exams_study,concentrate,диққат додан
+study.quantities,a lot,бисёр
+study.quantities,a little,каме
+study.quantities,many,зиёд
+study.quantities,few,кам
+study.quantities,some,чанд
+study.quantities,all,ҳама
+study.quantities,none,ҳеҷ
+study.quantities,half,нисф
+study.quantities,quarter,
+study.quantities,double,дучанд
+study.quantities,pair,ҷуфт
+study.quantities,dozen,
+study.quantities,hundred,сад
+study.quantities,thousand,ҳазор
+study.quantities,million,миллион
+study.quantities,kilogram,килограмм
+study.quantities,gram,грамм
+study.quantities,liter,литр
+study.quantities,meter,метр
+study.quantities,kilometer,километр
+study.quantities,centimeter,сантиметр
+study.quantities,piece,порча
+study.quantities,bunch,
+study.quantities,enough,кифоя
+study.quantities,more,зиёдтар
+study.quantities,less,камтар
+study.calendar,day,рӯз
+study.calendar,week,ҳафта
+study.calendar,month,моҳ
+study.calendar,year,сол
+study.calendar,Monday,душанбе
+study.calendar,Tuesday,сешанбе
+study.calendar,Wednesday,чоршанбе
+study.calendar,Thursday,панҷшанбе
+study.calendar,Friday,ҷумъа
+study.calendar,Saturday,шанбе
+study.calendar,Sunday,якшанбе
+study.calendar,weekend,рӯзҳои истироҳат
+study.calendar,January,январ
+study.calendar,February,феврал
+study.calendar,March,март
+study.calendar,April,апрел
+study.calendar,May,май
+study.calendar,June,июн
+study.calendar,July,июл
+study.calendar,August,август
+study.calendar,September,сентябр
+study.calendar,October,октябр
+study.calendar,November,ноябр
+study.calendar,December,декабр
+study.calendar,season,
+study.calendar,spring,баҳор
+study.calendar,summer,тобистон
+study.calendar,autumn,тирамоҳ
+study.calendar,winter,зимистон
+study.calendar,hour,соат
+study.calendar,minute,дақиқа
+study.calendar,second,сония
+study.calendar,noon,нисфирӯзӣ
+study.calendar,midnight,нимашаб
+study.calendar,calendar,тақвим
+study.calendar,day of the month,сана
+study.calendar,holiday,ҷашн
+study.calendar,Ramadan,Рамазон
+study.calendar,Eid,Ид
+world.geography,mountain,кӯҳ
+world.geography,hill,теппа
+world.geography,valley,водӣ
+world.geography,river,дарё
+world.geography,lake,кӯл
+world.geography,sea,баҳр
+world.geography,ocean,уқёнус
+world.geography,island,ҷазира
+world.geography,desert,биёбон
+world.geography,forest,ҷангал
+world.geography,plain,дашт
+world.geography,plateau,пуштакӯҳ
+world.geography,coast,соҳил
+world.geography,beach,
+world.geography,waterfall,шаршара
+world.geography,volcano,вулқон
+world.geography,cave,ғор
+world.geography,map,харита
+world.geography,continent,қитъа
+world.geography,north,шимол
+world.geography,south,ҷануб
+world.geography,east,шарқ
+world.geography,west,ғарб
+world.geography,globe,глобус
+world.water_sea,wave,мавҷ
+world.water_sea,tide,мадди баҳр
+world.water_sea,salt water,оби шӯр
+world.water_sea,fresh water,оби ширин
+world.water_sea,spring,чашма
+world.water_sea,well,
+world.water_sea,pond,ҳавз
+world.water_sea,stream,ҷӯй
+world.water_sea,rain,борон
+world.water_sea,flood,обхезӣ
+world.water_sea,dam,сарбанд
+world.water_sea,bay,халиҷ
+world.water_sea,harbor,бандар
+world.water_sea,boat,қаиқ
+world.water_sea,ship,киштӣ
+world.water_sea,sail,бодбон
+world.water_sea,anchor,лангар
+world.water_sea,lighthouse,маёк
+world.water_sea,shell,садаф
+world.water_sea,coral,марҷон
+world.water_sea,sand,рег
+world.water_sea,deep,чуқур
+world.water_sea,shallow,камоб
+world.water_sea,drop,қатра
+world.countries,country,кишвар
+world.countries,capital,пойтахт
+world.countries,flag,парчам
+world.countries,border,марз
+world.countries,citizen,шаҳрванд
+world.countries,nationality,
+world.countries,Saudi Arabia,Арабистони Саудӣ
+world.countries,Egypt,Миср
+world.countries,Jordan,Урдун
+world.countries,Syria,Сурия
+world.countries,Iraq,Ироқ
+world.countries,Turkey,Туркия
+world.countries,Iran,Эрон
+world.countries,India,Ҳиндустон
+world.countries,Pakistan,Покистон
+world.countries,Bangladesh,Бангладеш
+world.countries,China,Хитой
+world.countries,Japan,Ҷопон
+world.countries,Indonesia,Индонезия
+world.countries,Malaysia,Малайзия
+world.countries,Russia,Русия
+world.countries,Germany,Олмон
+world.countries,France,Фаронса
+world.countries,Spain,Испания
+world.countries,Italy,Итолиё
+world.countries,United Kingdom,Британияи Кабир
+world.countries,United States,Амрико
+world.countries,Canada,Канада
+world.countries,Brazil,Бразилия
+world.countries,Nigeria,Нигерия
+world.countries,Morocco,Марокаш
+world.countries,Australia,Австралия
+world.plants_trees,tree,дарахт
+world.plants_trees,flower,гул
+world.plants_trees,rose,
+world.plants_trees,grass,алаф
+world.plants_trees,leaf,барг
+world.plants_trees,branch,шоха
+world.plants_trees,root,реша
+world.plants_trees,seed,тухмӣ
+world.plants_trees,trunk,тана
+world.plants_trees,bush,бутта
+world.plants_trees,palm tree,
+world.plants_trees,olive tree,зайтун
+world.plants_trees,oak,
+world.plants_trees,pine,санавбар
+world.plants_trees,bamboo,бамбук
+world.plants_trees,cactus,кактус
+world.plants_trees,moss,
+world.plants_trees,petal,гулбарг
+world.plants_trees,fruit tree,дарахти мева
+world.plants_trees,mango tree,
+world.plants_trees,banana tree,
+world.plants_trees,bloom,
+world.plants_trees,grow,
+world.plants_trees,plant,шинондан
+world.farm,farm,хоҷагии кишоварзӣ
+world.farm,farmer,деҳқон
+world.farm,field,киштзор
+world.farm,crop,ҳосил
+world.farm,harvest,
+world.farm,plow,шудгор
+world.farm,tractor,трактор
+world.farm,barn,анбор
+world.farm,irrigation,обёрӣ
+world.farm,wheat,гандум
+world.farm,rice,биринҷ
+world.farm,corn,ҷуворимакка
+world.farm,barley,ҷав
+world.farm,orchard,богистон
+world.farm,greenhouse,гармхона
+world.farm,fertilizer,нуриҳо
+world.farm,soil,хок
+world.farm,scarecrow,
+world.farm,well water,
+world.farm,hay,коҳ
+world.farm,sheep,гӯсфанд
+world.farm,cow,гов
+world.farm,goat,буз
+world.farm,chicken,
+world.space,sun,офтоб
+world.space,moon,моҳ
+world.space,star,ситора
+world.space,planet,сайёра
+world.space,earth,замин
+world.space,Mars,
+world.space,Jupiter,
+world.space,Saturn,
+world.space,galaxy,галактика
+world.space,sky,осмон
+world.space,cloud,абр
+world.space,comet,комета
+world.space,rocket,ракета
+world.space,astronaut,кайҳоннавард
+world.space,telescope,телескоп
+world.space,orbit,мадор
+world.space,eclipse,
+world.space,universe,коинот
+world.space,satellite,радиф
+world.space,space,кайҳон
+world.space,light year,соли нурӣ
+world.space,crescent moon,
+world.space,full moon,моҳи тамом
+world.space,night sky,
+world.environment,nature,табиат
+world.environment,environment,муҳити зист
+world.environment,pollution,ифлосшавӣ
+world.environment,recycling,
+world.environment,waste,партов
+world.environment,climate,иқлим
+world.environment,energy saving,
+world.environment,solar energy,
+world.environment,wind energy,
+world.environment,clean air,
+world.environment,drought,хушксолӣ
+world.environment,earthquake,зилзила
+world.environment,storm,тӯфон
+world.environment,protect,ҳифз кардан
+world.environment,save water,
+world.environment,plastic,пластик
+world.environment,trash can,
+world.environment,reuse,
+world.environment,green,
+world.environment,wildlife,
+world.environment,natural resources,
+world.environment,planet earth,
+world.environment,temperature rise,
+world.environment,garbage,ахлот
+world.buildings_places,house,хона
+world.buildings_places,apartment,манзил
+world.buildings_places,building,бино
+world.buildings_places,school,
+world.buildings_places,hospital,беморхона
+world.buildings_places,mosque,масҷид
+world.buildings_places,library,
+world.buildings_places,bank,бонк
+world.buildings_places,post office,почта
+world.buildings_places,police station,
+world.buildings_places,fire station,
+world.buildings_places,market place,
+world.buildings_places,park,
+world.buildings_places,museum,осорхона
+world.buildings_places,stadium,варзишгоҳ
+world.buildings_places,factory,корхона
+world.buildings_places,bakery,
+world.buildings_places,pharmacy,
+world.buildings_places,university,
+world.buildings_places,bridge,пул
+world.buildings_places,tower,манора
+world.buildings_places,castle,қалъа
+world.buildings_places,village,деҳа
+world.buildings_places,city,шаҳр
+world.buildings_places,street,кӯча
+world.vehicles,car,мошин
+world.vehicles,bus,автобус
+world.vehicles,train,қатор
+world.vehicles,airplane,ҳавопаймо
+world.vehicles,bicycle,
+world.vehicles,motorcycle,мотосикл
+world.vehicles,truck,мошини боркаш
+world.vehicles,taxi,таксӣ
+world.vehicles,tram,трамвай
+world.vehicles,metro,метро
+world.vehicles,helicopter,чархбол
+world.vehicles,ambulance car,
+world.vehicles,tractor,
+world.vehicles,scooter,
+world.vehicles,rickshaw,
+world.vehicles,wheel,чарх
+world.vehicles,engine,муҳаррик
+world.vehicles,fuel,сӯзишворӣ
+world.vehicles,tire,шина
+world.vehicles,steering wheel,руль
+world.vehicles,seat belt,камарбанди бехатарӣ
+world.vehicles,brake,тормоз
+world.vehicles,horn,
+world.vehicles,license plate,
+world.airport,airport,фурудгоҳ
+world.airport,flight,парвоз
+world.airport,ticket,чипта
+world.airport,boarding pass,
+world.airport,luggage,бор
+world.airport,suitcase,чомадон
+world.airport,passport control,
+world.airport,customs,гумрук
+world.airport,gate,
+world.airport,runway,
+world.airport,pilot,халабон
+world.airport,passenger,мусофир
+world.airport,departure,
+world.airport,arrival,
+world.airport,delay,
+world.airport,check-in,
+world.airport,window seat,
+world.airport,security check,
+world.airport,visa,раводид
+world.airport,baggage claim,
+world.airport,take off,
+world.airport,land,
+world.airport,round trip,
+world.airport,terminal,
+world.hotel_tourism,hotel,меҳмонхона
+world.hotel_tourism,room,
+world.hotel_tourism,reception,
+world.hotel_tourism,reservation,
+world.hotel_tourism,key card,
+world.hotel_tourism,breakfast included,
+world.hotel_tourism,tourist,сайёҳ
+world.hotel_tourism,guide,роҳнамо
+world.hotel_tourism,tour,
+world.hotel_tourism,souvenir,армуғон
+world.hotel_tourism,postcard,
+world.hotel_tourism,sightseeing,
+world.hotel_tourism,camera,
+world.hotel_tourism,map,
+world.hotel_tourism,vacation,таътил
+world.hotel_tourism,check out,
+world.hotel_tourism,room for one,
+world.hotel_tourism,double room,
+world.hotel_tourism,towel service,
+world.hotel_tourism,elevator,лифт
+world.hotel_tourism,view,манзара
+world.hotel_tourism,ancient site,
+world.hotel_tourism,travel bag,
+world.sports_fitness,exercise,машқ
+world.sports_fitness,run,
+world.sports_fitness,walk,
+world.sports_fitness,stretch,
+world.sports_fitness,push-up,
+world.sports_fitness,sit-up,
+world.sports_fitness,yoga,йога
+world.sports_fitness,gym,толори варзишӣ
+world.sports_fitness,coach,мураббӣ
+world.sports_fitness,team sport,
+world.sports_fitness,match,
+world.sports_fitness,goal,
+world.sports_fitness,referee,довар
+world.sports_fitness,winner,ғолиб
+world.sports_fitness,loser,мағлуб
+world.sports_fitness,medal,медал
+world.sports_fitness,tennis,теннис
+world.sports_fitness,basketball,баскетбол
+world.sports_fitness,volleyball,волейбол
+world.sports_fitness,wrestling,гӯштин
+world.sports_fitness,archery,тирандозӣ
+world.sports_fitness,jogging,
+world.sports_fitness,sweat,арақ
+world.sports_fitness,warm up,
+world.sports_fitness,fit,
+world.professions,doctor,духтур
+world.professions,teacher,
+world.professions,engineer,муҳандис
+world.professions,farmer,
+world.professions,driver,ронанда
+world.professions,pilot,
+world.professions,nurse,
+world.professions,lawyer,ҳуқуқшинос
+world.professions,judge,судя
+world.professions,police officer,полис
+world.professions,firefighter,оташнишон
+world.professions,baker,нонвой
+world.professions,tailor,дузанда
+world.professions,carpenter,дуредгар
+world.professions,plumber,сантехник
+world.professions,electrician,электрик
+world.professions,mechanic,механик
+world.professions,cook,
+world.professions,shopkeeper,дукондор
+world.professions,accountant,ҳисобдор
+world.professions,programmer,барномасоз
+world.professions,writer,нависанда
+world.professions,artist,рассом
+world.professions,scientist,олим
+world.professions,pharmacist,доруфурӯш
+world.workplace_tools,computer desk,
+world.workplace_tools,stapler,степлер
+world.workplace_tools,scissors,қайчӣ
+world.workplace_tools,ruler,ҷадвал
+world.workplace_tools,pencil,қалами сурб
+world.workplace_tools,eraser,хаткӯр
+world.workplace_tools,marker,маркер
+world.workplace_tools,notepad,
+world.workplace_tools,calculator,калкулятор
+world.workplace_tools,whiteboard,тахтаи сафед
+world.workplace_tools,projector,проектор
+world.workplace_tools,photocopier,
+world.workplace_tools,paper clip,
+world.workplace_tools,helmet,
+world.workplace_tools,gloves,дастпона
+world.workplace_tools,safety glasses,
+world.workplace_tools,uniform,либоси расмӣ
+world.workplace_tools,badge,
+world.workplace_tools,forklift,
+world.workplace_tools,crane,кран
+world.workplace_tools,bulldozer,булдозер
+world.workplace_tools,wheelbarrow,
+world.workplace_tools,workbench,
+world.safety,danger,хатар
+world.safety,safe,бехатар
+world.safety,careful,
+world.safety,fire,оташ
+world.safety,fire extinguisher,оташхомӯшкунак
+world.safety,emergency exit,
+world.safety,help,
+world.safety,police,
+world.safety,warning,огоҳӣ
+world.safety,alarm,ҳушдор
+world.safety,first aid kit,
+world.safety,seat belt safety,
+world.safety,helmet safety,
+world.safety,crosswalk,
+world.safety,traffic light,чароғак
+world.safety,red light,
+world.safety,green light,
+world.safety,speed limit,маҳдудияти суръат
+world.safety,accident,садама
+world.safety,lost,
+world.safety,slippery,лағжиш
+world.safety,do not touch,
+world.safety,no entry,
+world.safety,careful driving,
+world.directions,left,чап
+world.directions,right,рост
+world.directions,straight,
+world.directions,up,боло
+world.directions,down,поён
+world.directions,here,
+world.directions,there,
+world.directions,far,дур
+world.directions,near,
+world.directions,corner,гӯша
+world.directions,intersection,чорраҳа
+world.directions,turn left,
+world.directions,turn right,
+world.directions,go straight,
+world.directions,opposite,муқобил
+world.directions,beside,паҳлу
+world.directions,middle,
+world.directions,where is,
+world.directions,distance,масофа
+world.directions,address,
+world.directions,road sign,
+world.directions,map reading,
+world.directions,lost way,
+world.directions,route,масир
+world.shapes_sizes,round,
+world.shapes_sizes,square shape,
+world.shapes_sizes,triangle shape,
+world.shapes_sizes,oval,
+world.shapes_sizes,star shape,
+world.shapes_sizes,straight line,
+world.shapes_sizes,curve,
+world.shapes_sizes,big,калон
+world.shapes_sizes,small,хурд
+world.shapes_sizes,huge,азим
+world.shapes_sizes,tiny,
+world.shapes_sizes,wide,васеъ
+world.shapes_sizes,narrow,танг
+world.shapes_sizes,long,дароз
+world.shapes_sizes,thick,ғафс
+world.shapes_sizes,thin layer,
+world.shapes_sizes,flat,ҳамвор
+world.shapes_sizes,deep hole,
+world.shapes_sizes,pattern,нақш
+world.shapes_sizes,striped,
+world.shapes_sizes,dotted,
+world.shapes_sizes,size,
+world.shapes_sizes,shape,шакл
+world.shapes_sizes,corner point,
+world.materials,wood,чӯб
+world.materials,metal,металл
+world.materials,iron metal,
+world.materials,steel,пӯлод
+world.materials,gold,тилло
+world.materials,silver,нуқра
+world.materials,copper,мис
+world.materials,aluminum,алюминий
+world.materials,glass material,
+world.materials,plastic material,
+world.materials,rubber,
+world.materials,leather,чарм
+world.materials,cotton fabric,
+world.materials,wool,пашм
+world.materials,silk,ипак
+world.materials,paper material,
+world.materials,cardboard,картон
+world.materials,stone,санг
+world.materials,brick,хишт
+world.materials,cement,семент
+world.materials,clay,гил
+world.materials,concrete,бетон
+world.materials,marble,мармар
+world.materials,ceramic,сафол
+world.wild_animals,lion,шер
+world.wild_animals,tiger,паланг
+world.wild_animals,elephant,фил
+world.wild_animals,bear,хирс
+world.wild_animals,wolf,гург
+world.wild_animals,fox,рӯбоҳ
+world.wild_animals,deer,оҳу
+world.wild_animals,monkey,маймун
+world.wild_animals,giraffe,заррофа
+world.wild_animals,zebra,зебра
+world.wild_animals,camel,шутур
+world.wild_animals,leopard,қоплон
+world.wild_animals,rhinoceros,каркадан
+world.wild_animals,hippopotamus,гиппопотам
+world.wild_animals,crocodile,тимсоҳ
+world.wild_animals,snake,мор
+world.wild_animals,turtle,сангпушт
+world.wild_animals,rabbit,харгӯш
+world.wild_animals,squirrel,санҷоб
+world.wild_animals,jackal,шағол
+world.wild_animals,kangaroo,кенгуру
+world.wild_animals,panda,панда
+world.wild_animals,gazelle,
+world.farm_pets,cat,гурба
+world.farm_pets,dog,саг
+world.farm_pets,horse,асп
+world.farm_pets,donkey,хар
+world.farm_pets,cow farm,
+world.farm_pets,buffalo,говмеш
+world.farm_pets,goat farm,
+world.farm_pets,sheep farm,
+world.farm_pets,rooster,хурӯс
+world.farm_pets,duck,мурғобӣ
+world.farm_pets,goose,ғоз
+world.farm_pets,pigeon,кабӯтар
+world.farm_pets,parrot,тӯтӣ
+world.farm_pets,fish pet,
+world.farm_pets,hamster,
+world.farm_pets,kitten,
+world.farm_pets,puppy,
+world.farm_pets,calf,
+world.farm_pets,lamb animal,
+world.farm_pets,pet food,
+world.farm_pets,pet,ҳайвони хонагӣ
+world.farm_pets,cage,қафас
+world.farm_pets,leash,
+world.birds_insects,bird,парранда
+world.birds_insects,eagle,уқоб
+world.birds_insects,owl,бум
+world.birds_insects,sparrow,гунҷишк
+world.birds_insects,crow,зоғ
+world.birds_insects,falcon,боз
+world.birds_insects,peacock,товус
+world.birds_insects,swan,қу
+world.birds_insects,ostrich,шутурмурғ
+world.birds_insects,penguin,пингвин
+world.birds_insects,bee,
+world.birds_insects,butterfly,шапалак
+world.birds_insects,ant,мӯрча
+world.birds_insects,fly,
+world.birds_insects,mosquito,хасак
+world.birds_insects,spider,тортанак
+world.birds_insects,beetle,
+world.birds_insects,grasshopper,малах
+world.birds_insects,dragonfly,сӯзанак
+world.birds_insects,ladybug,
+world.birds_insects,wing,болу
+world.birds_insects,nest,лона
+world.birds_insects,feather,пар
+world.birds_insects,beehive,
+world.sea_life,fish,
+world.sea_life,whale,наҳанг
+world.sea_life,dolphin,делфин
+world.sea_life,shark,акула
+world.sea_life,octopus,ҳаштпо
+world.sea_life,jellyfish,медуза
+world.sea_life,starfish,
+world.sea_life,seahorse,
+world.sea_life,crab animal,
+world.sea_life,lobster,омар
+world.sea_life,seal,
+world.sea_life,turtle sea,
+world.sea_life,clam,
+world.sea_life,seaweed,алгаи баҳрӣ
+world.sea_life,fin,
+world.sea_life,scales,
+world.sea_life,gills,
+world.sea_life,school of fish,
+life.body_health,skin,пӯст
+life.body_health,lip,лаб
+life.body_health,forehead,пешона
+life.body_health,eyebrow,абрӯ
+life.body_health,eyelash,мижа
+life.body_health,palm,кафи даст
+life.body_health,fist,мушт
+life.body_health,thumb,ангушти калон
+life.body_health,nail,нохун
+life.body_health,wrist,банди даст
+life.body_health,ankle,
+life.body_health,toe,ангушти по
+life.body_health,waist,миён
+life.body_health,throat,гулӯ
+life.body_health,lung,шуш
+life.body_health,kidney,гурда
+life.body_health,spine,сутунмӯҳра
+life.body_health,vein,раг
+life.body_health,tear,ашк
+life.body_health,voice,овоз
+life.relationships,man,мард
+life.relationships,woman,бону
+life.relationships,boy,писар
+life.relationships,girl,духтар
+life.relationships,baby,тифл
+life.relationships,child,кӯдак
+life.relationships,adult,калонсол
+life.relationships,elder,пирамард
+life.relationships,people,мардум
+life.relationships,person,шахс
+life.relationships,family,оила
+life.relationships,parents,волидайн
+life.relationships,brother-in-law,
+life.relationships,orphan,ятим
+life.relationships,widow,бевазан
+life.relationships,leader,пешво
+life.relationships,member,аъзо
+life.relationships,group,гурӯҳ
+life.relationships,crowd,издиҳом
+life.relationships,pair of friends,
+study.verbs_daily,give,додан
+study.verbs_daily,take,гирифтан
+study.verbs_daily,make,
+study.verbs_daily,say,гуфтан
+study.verbs_daily,tell,
+study.verbs_daily,sit,нишастан
+study.verbs_daily,stand,истодан
+study.verbs_daily,live,
+study.verbs_daily,find,ёфтан
+study.verbs_daily,lose,гум кардан
+study.verbs_daily,keep,нигоҳ доштан
+study.verbs_daily,bring,овардан
+study.verbs_daily,show,нишон додан
+study.verbs_daily,call,
+study.verbs_daily,try,кӯшиш кардан
+study.verbs_daily,use,истифода бурдан
+study.verbs_daily,change,
+study.verbs_daily,build,
+study.verbs_daily,break,шикастан
+study.verbs_daily,fix,ислоҳ кардан
+study.verbs_daily,cut,буридан
+study.verbs_daily,wash,шустан
+study.verbs_daily,cook meal,
+study.verbs_daily,eat,хӯрдан
+study.verbs_daily,drink,нӯшидан
+study.verbs_daily,sleep,хуфтан
+study.verbs_daily,wake up,бедор шудан
+study.verbs_daily,wear,пӯшидан
+study.verbs_daily,open,кушодан
+study.verbs_daily,close,бастан
+study.verbs_daily,buy,
+study.verbs_daily,pay for,
+study.verbs_daily,meet,вохӯрдан
+study.verbs_daily,visit,
+study.verbs_daily,invite,даъват кардан
+study.verbs_daily,thank,ташаккур гуфтан
+study.verbs_daily,love,
+study.verbs_daily,smile,
+study.verbs_daily,cry,гиристан
+study.verbs_daily,shout,фарёд задан
+study.verbs_daily,whisper,пичиррос задан
+study.verbs_daily,teach,таълим додан
+study.verbs_daily,count,шумурдан
+study.verbs_daily,draw,
+study.verbs_daily,sweep,рӯфтан
+study.verbs_daily,pray,намоз хондан
+study.verbs_daily,rest,истироҳат кардан
+study.verbs_daily,born,таваллуд шудан
+study.verbs_daily,grow up,калон шудан
+study.verbs_daily,die,мурдан
+life.produce,grape,ангур
+life.produce,apple,себ
+life.produce,banana,банан
+life.produce,mango,
+life.produce,watermelon,тарбуз
+life.produce,melon,харбуза
+life.produce,pear,нок
+life.produce,peach,шафтолу
+life.produce,plum,олу
+life.produce,fig,анҷир
+life.produce,pomegranate,анор
+life.produce,strawberry,қулфинай
+life.produce,guava,
+life.produce,papaya,
+life.produce,tomato,помидор
+life.produce,potato,картошка
+life.produce,eggplant,боимҷон
+life.produce,cauliflower,гулкарам
+life.produce,cabbage,карам
+life.produce,peas,
+life.produce,beans,лӯбиё
+life.produce,okra,бомия
+life.produce,radish,шалғамча
+life.produce,beetroot,лаблабу
+life.produce,pumpkin,каду
+life.produce,lettuce,коҳу
+life.produce,coriander,кашнич
+life.produce,parsley,петрушка
+life.produce,mint,пудина
+life.produce,green chili,
+life.spices_grains,oil,равғани растанӣ
+life.spices_grains,salt,намак
+life.spices_grains,black pepper,қаламфури сиёҳ
+life.spices_grains,cumin,зира
+life.spices_grains,turmeric,зардчӯба
+life.spices_grains,cinnamon,дорчин
+life.spices_grains,cardamom,
+life.spices_grains,clove,
+life.spices_grains,vinegar,сирко
+life.spices_grains,lentils,наск
+life.spices_grains,chickpeas,нахӯд
+life.spices_grains,oats,овёс
+life.spices_grains,semolina,манка
+life.spices_grains,yeast,хамиртуруш
+life.spices_grains,baking powder,
+life.spices_grains,sesame,кунҷид
+life.spices_grains,saffron spice,заъфарон
+life.spices_grains,ginger root,занҷабил
+life.spices_grains,garlic clove,
+life.spices_grains,cooking oil,
+life.clothing,shirt,курта
+life.clothing,trousers,шим
+life.clothing,dress,либос
+life.clothing,skirt,юбка
+life.clothing,coat,палто
+life.clothing,sweater,свитер
+life.clothing,belt,камарбанд
+life.clothing,socks,ҷӯроб
+life.clothing,shoes,пойафзол
+life.clothing,sandals,сандал
+life.clothing,boots,мӯза
+life.clothing,pocket,киса
+life.clothing,button,тугма
+life.clothing,zipper,занҷирак
+life.clothing,sleeve,остин
+life.clothing,collar,гиребон
+life.clothing,pajamas,пижама
+life.clothing,traditional dress,либоси миллӣ
+life.clothing,headscarf,рӯймол
+life.clothing,turban,салла
+life.clothing,cap,тақия
+life.clothing,raincoat,борони
+life.clothing,gloves clothing,
+life.clothing,umbrella,чатр
+life.clothing,uniform clothing,
+home.furniture,sofa bed,
+home.furniture,bunk bed,
+home.furniture,dressing table,
+home.furniture,wall shelf,
+home.furniture,office chair,
+home.furniture,folding chair,
+home.furniture,chest,
+home.furniture,screen divider,
+home.house_rooms,dining room,
+home.house_rooms,children's room,
+home.house_rooms,prayer room,
+home.house_rooms,terrace,
+home.house_rooms,porch,
+home.house_rooms,courtyard,
+home.house_rooms,pantry,
+home.house_rooms,stairs,
+home.house_rooms,chimney,
+home.house_rooms,fence,
+home.tools_repair,paint,
+home.tools_repair,paint roller,
+home.tools_repair,wire,
+home.tools_repair,pipe,
+home.tools_repair,tap,
+home.tools_repair,leak,
+home.tools_repair,crack,
+home.tools_repair,hole,
+home.tools_repair,tool,
+home.tools_repair,measure,
+home.tools_repair,tighten,
+home.tools_repair,loosen,
+home.tools_repair,paint wall,
+home.electronics,earphones,
+home.electronics,microphone,
+home.electronics,webcam,
+home.electronics,hard drive,
+home.electronics,wifi,
+home.electronics,bluetooth,
+home.electronics,touch screen,
+home.electronics,fan,
+home.electronics,air conditioner,
+home.electronics,heater,
+home.electronics,refrigerator,
+home.electronics,microwave,
+home.electronics,vacuum cleaner,
+home.electronics,water heater,
+home.electronics,electric kettle,
+home.electronics,remote battery,
+home.electronics,power cut,
+home.electronics,turn on,
+home.electronics,turn off,
+home.electronics,charge,
+home.electronics,plug in,
+life.drinks,cup of tea,
+life.drinks,cup of water,
+life.drinks,glass,
+life.drinks,bottle,
+life.drinks,jug,
+life.drinks,straw,
+life.drinks,sugar in tea,
+life.drinks,black tea,
+life.drinks,spiced tea,
+life.drinks,sweet drink,
+life.drinks,sip,
+life.drinks,quench thirst,
+life.drinks,pour water,
+life.drinks,boiled water,
+life.dairy_bakery,paneer,
+life.dairy_bakery,naan,
+life.dairy_bakery,roti,
+life.dairy_bakery,paratha,
+life.dairy_bakery,sandwich,
+life.dairy_bakery,pizza,
+life.dairy_bakery,cereal,
+life.dairy_bakery,omelette,
+life.dairy_bakery,boiled egg,
+life.dairy_bakery,fried egg,
+life.dairy_bakery,whipped cream,
+life.dairy_bakery,loaf,
+life.dairy_bakery,crumb,
+life.dairy_bakery,crust,
+life.meat_fish,rice and chicken,
+life.meat_fish,fish curry,
+life.meat_fish,chicken breast,
+life.meat_fish,goat meat,
+life.meat_fish,sausage,
+life.meat_fish,fresh meat,
+life.meat_fish,fishing net,
+life.meat_fish,fishbone,
+life.meat_fish,egg,
+life.restaurant,waitress,
+life.restaurant,buffet,
+life.restaurant,fast food,
+life.restaurant,café,
+life.restaurant,canteen,
+life.restaurant,sweet dish,
+life.restaurant,spicy food,
+life.restaurant,not spicy,
+life.restaurant,water please,
+life.restaurant,the bill please,
+life.restaurant,enjoy your meal,
+life.restaurant,I am vegetarian,
+life.restaurant,salt shaker,
+life.restaurant,tray,
+life.personal_care,shaving,
+life.personal_care,brushing teeth,
+life.personal_care,washing hair,
+life.personal_care,trimming nails,
+life.personal_care,combing hair,
+life.personal_care,ablution,
+life.personal_care,bathroom mirror,
+life.personal_care,bath towel,
+life.personal_care,hair dryer,
+life.personal_care,cream,
+life.personal_care,henna,
+life.personal_care,kohl,
+life.personal_care,oil massage,
+life.medical,sick,
+life.medical,sore throat,
+life.medical,runny nose,
+life.medical,sneeze,
+life.medical,dizzy,
+life.medical,vomit,
+life.medical,diarrhea,
+life.medical,rash,
+life.medical,swelling,
+life.medical,X-ray,
+life.medical,vaccination,
+life.medical,eye drops,
+life.medical,cough syrup,
+life.medical,painkiller,
+life.medical,ointment,
+life.medical,wheelchair,
+life.medical,crutches,
+life.medical,health,
+life.medical,rest,
+life.shopping,bargain,
+life.shopping,sale,
+life.shopping,brand,
+life.shopping,label,
+life.shopping,fresh,
+life.shopping,packet,
+life.shopping,weigh,
+life.shopping,scale shop,
+life.shopping,try on,
+life.shopping,fitting room,
+life.shopping,return,
+life.shopping,refund,
+life.shopping,online shopping,
+life.shopping,delivery,
+life.shopping,order online,
+life.shopping,shopping mall,
+life.shopping,grocery store,
+life.hobbies,reading books,
+life.hobbies,painting pictures,
+life.hobbies,taking photos,
+life.hobbies,growing plants,
+life.hobbies,bird watching,
+life.hobbies,walking in the park,
+life.hobbies,board game,
+life.hobbies,carrom,
+life.hobbies,ludo,
+life.hobbies,jigsaw,
+life.hobbies,embroidery,
+life.hobbies,pottery,
+life.hobbies,woodwork,
+life.hobbies,storytelling,
+life.hobbies,learning languages,
+life.hobbies,memorizing,
+life.hobbies,exploring,

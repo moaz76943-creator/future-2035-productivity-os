@@ -1,0 +1,1812 @@
+branch,en,ps
+home.furniture,chair,چوکۍ
+home.furniture,table,میز
+home.furniture,sofa,
+home.furniture,bed,بستره
+home.furniture,wardrobe,
+home.furniture,bookshelf,
+home.furniture,desk,
+home.furniture,drawer,
+home.furniture,stool,
+home.furniture,armchair,
+home.furniture,cabinet,
+home.furniture,shelf,
+home.furniture,dining table,
+home.furniture,coffee table,
+home.furniture,mirror,هینداره
+home.furniture,carpet,غالۍ
+home.furniture,curtain,پرده
+home.furniture,cushion,
+home.furniture,bench,
+home.furniture,cupboard,
+home.furniture,crib,
+home.furniture,hanger,
+home.furniture,shoe rack,
+home.furniture,nightstand,
+home.house_rooms,living room,
+home.house_rooms,bedroom,
+home.house_rooms,kitchen,پخلنځی
+home.house_rooms,bathroom,غسلخانه
+home.house_rooms,toilet,
+home.house_rooms,hall,
+home.house_rooms,balcony,
+home.house_rooms,garage,
+home.house_rooms,attic,
+home.house_rooms,basement,
+home.house_rooms,roof,چت
+home.house_rooms,corridor,
+home.house_rooms,staircase,
+home.house_rooms,yard,
+home.house_rooms,garden,باغ
+home.house_rooms,guest room,
+home.house_rooms,study room,
+home.house_rooms,storeroom,
+home.house_rooms,laundry room,
+home.house_rooms,entrance,
+home.house_rooms,ceiling,
+home.house_rooms,floor,فرش
+home.house_rooms,wall,دیوال
+home.house_rooms,window sill,
+home.tools_repair,hammer,
+home.tools_repair,screwdriver,
+home.tools_repair,wrench,
+home.tools_repair,pliers,
+home.tools_repair,saw,
+home.tools_repair,drill,
+home.tools_repair,nail,
+home.tools_repair,screw,
+home.tools_repair,bolt,
+home.tools_repair,nut,
+home.tools_repair,ladder,
+home.tools_repair,toolbox,
+home.tools_repair,tape measure,
+home.tools_repair,glue,
+home.tools_repair,paintbrush,
+home.tools_repair,sandpaper,
+home.tools_repair,spirit level,
+home.tools_repair,flashlight,
+home.tools_repair,extension cord,
+home.tools_repair,spanner,
+home.tools_repair,chisel,
+home.tools_repair,shovel,
+home.tools_repair,rope,رسۍ
+home.tools_repair,repair,
+home.electronics,television,تلویزیون
+home.electronics,remote control,
+home.electronics,computer,کمپیوټر
+home.electronics,laptop,
+home.electronics,tablet,
+home.electronics,mobile phone,ګرځنده تلیفون
+home.electronics,charger,
+home.electronics,battery,بیټرۍ
+home.electronics,headset,
+home.electronics,keyboard,کیبورډ
+home.electronics,computer mouse,
+home.electronics,monitor,
+home.electronics,printer,
+home.electronics,camera,کیمره
+home.electronics,router,
+home.electronics,cable,
+home.electronics,plug,
+home.electronics,socket,
+home.electronics,switch,
+home.electronics,power bank,
+home.electronics,speaker,
+home.electronics,display,
+home.electronics,flash drive,
+home.electronics,smart watch,
+home.bedding_laundry,pillow,بالښت
+home.bedding_laundry,blanket,کمبل
+home.bedding_laundry,bed sheet,
+home.bedding_laundry,mattress,
+home.bedding_laundry,quilt,
+home.bedding_laundry,pillowcase,
+home.bedding_laundry,duvet,
+home.bedding_laundry,detergent,
+home.bedding_laundry,washing machine,
+home.bedding_laundry,clothesline,
+home.bedding_laundry,clothes peg,
+home.bedding_laundry,iron,
+home.bedding_laundry,ironing board,
+home.bedding_laundry,laundry basket,
+home.bedding_laundry,fabric softener,
+home.bedding_laundry,stain,
+home.bedding_laundry,dryer,
+home.bedding_laundry,folded clothes,
+home.bedding_laundry,bed cover,
+home.bedding_laundry,prayer mat,
+home.cooking_tools,pot,
+home.cooking_tools,pan,
+home.cooking_tools,frying pan,
+home.cooking_tools,kettle,
+home.cooking_tools,ladle,
+home.cooking_tools,spatula,
+home.cooking_tools,whisk,
+home.cooking_tools,grater,
+home.cooking_tools,colander,
+home.cooking_tools,cutting board,
+home.cooking_tools,rolling pin,
+home.cooking_tools,measuring cup,
+home.cooking_tools,pressure cooker,
+home.cooking_tools,teapot,
+home.cooking_tools,tongs,
+home.cooking_tools,peeler,
+home.cooking_tools,baking tray,
+home.cooking_tools,lid,
+home.cooking_tools,mortar and pestle,
+home.cooking_tools,oven mitt,
+home.cooking_tools,blender,
+home.cooking_tools,strainer,
+home.cooking_tools,apron,
+home.doors_windows,door,دروازه
+home.doors_windows,window,کړکۍ
+home.doors_windows,handle,
+home.doors_windows,lock,تالا
+home.doors_windows,key,کیلي
+home.doors_windows,doorbell,
+home.doors_windows,hinge,
+home.doors_windows,gate,
+home.doors_windows,glass,
+home.doors_windows,curtain rod,
+home.doors_windows,shutter,
+home.doors_windows,doorway,
+home.doors_windows,frame,
+home.doors_windows,screen door,
+home.doors_windows,blinds,
+home.doors_windows,peephole,
+home.doors_windows,latch,
+home.doors_windows,knock,
+home.decor_light,lamp,څراغ
+home.decor_light,light bulb,
+home.decor_light,chandelier,
+home.decor_light,candle,شمع
+home.decor_light,vase,
+home.decor_light,picture frame,
+home.decor_light,painting,
+home.decor_light,wallpaper,
+home.decor_light,clock,ساعت
+home.decor_light,rug,
+home.decor_light,flower pot,
+home.decor_light,night light,
+home.decor_light,lantern,
+home.decor_light,shade,
+home.decor_light,ornament,
+home.decor_light,sunlight,
+home.decor_light,shadow,
+home.decor_light,bright,
+home.decor_light,dim,
+life.drinks,water,اوبه
+life.drinks,juice,شربت
+life.drinks,tea,چای
+life.drinks,coffee,
+life.drinks,milk,شیدې
+life.drinks,lemonade,
+life.drinks,orange juice,
+life.drinks,apple juice,
+life.drinks,mineral water,
+life.drinks,sparkling water,
+life.drinks,soda,
+life.drinks,smoothie,
+life.drinks,milkshake,
+life.drinks,green tea,
+life.drinks,mint tea,
+life.drinks,hot chocolate,
+life.drinks,buttermilk,
+life.drinks,yogurt drink,
+life.drinks,coconut water,
+life.drinks,pomegranate juice,
+life.drinks,carrot juice,
+life.drinks,ice,یخ
+life.drinks,cold drink,
+life.drinks,hot drink,
+life.drinks,thirsty,تږی
+life.dairy_bakery,bread,ډوډۍ
+life.dairy_bakery,butter,
+life.dairy_bakery,cheese,پنیر
+life.dairy_bakery,yogurt,
+life.dairy_bakery,cream,
+life.dairy_bakery,cake,
+life.dairy_bakery,biscuit,
+life.dairy_bakery,toast,
+life.dairy_bakery,bun,
+life.dairy_bakery,croissant,
+life.dairy_bakery,flour,
+life.dairy_bakery,dough,
+life.dairy_bakery,bakery,
+life.dairy_bakery,pie,
+life.dairy_bakery,muffin,
+life.dairy_bakery,baguette,
+life.dairy_bakery,flatbread,
+life.dairy_bakery,fresh cheese,
+life.dairy_bakery,ghee,
+life.dairy_bakery,cream cheese,
+life.dairy_bakery,sliced bread,
+life.dairy_bakery,whole wheat bread,
+life.dairy_bakery,egg,هګۍ
+life.dairy_bakery,baked,
+life.meat_fish,chicken,چرګ
+life.meat_fish,beef,
+life.meat_fish,lamb,
+life.meat_fish,mutton,
+life.meat_fish,fish,کب
+life.meat_fish,shrimp,
+life.meat_fish,tuna,
+life.meat_fish,salmon,
+life.meat_fish,minced meat,
+life.meat_fish,meatball,
+life.meat_fish,kebab,
+life.meat_fish,grilled chicken,
+life.meat_fish,roast,
+life.meat_fish,steak,
+life.meat_fish,liver,
+life.meat_fish,turkey,
+life.meat_fish,sardine,
+life.meat_fish,crab,
+life.meat_fish,fish fillet,
+life.meat_fish,bone broth,
+life.meat_fish,halal meat,
+life.meat_fish,fresh fish,
+life.meat_fish,frozen meat,
+life.meat_fish,butcher,
+life.sweets_snacks,chocolate,
+life.sweets_snacks,candy,
+life.sweets_snacks,ice cream,
+life.sweets_snacks,cookie,
+life.sweets_snacks,chips,
+life.sweets_snacks,popcorn,
+life.sweets_snacks,nuts,
+life.sweets_snacks,almond,
+life.sweets_snacks,peanut,
+life.sweets_snacks,cashew,
+life.sweets_snacks,raisin,
+life.sweets_snacks,dates,
+life.sweets_snacks,honey,شات
+life.sweets_snacks,jam,
+life.sweets_snacks,pudding,
+life.sweets_snacks,sweet,
+life.sweets_snacks,baklava,
+life.sweets_snacks,donut,
+life.sweets_snacks,dried fruit,
+life.sweets_snacks,granola,
+life.sweets_snacks,pancake,
+life.sweets_snacks,snack,
+life.sweets_snacks,sugar,بوره
+life.sweets_snacks,sweetness,
+life.sweets_snacks,dessert,
+life.cooking_methods,boil,
+life.cooking_methods,fry,
+life.cooking_methods,bake,
+life.cooking_methods,grill,
+life.cooking_methods,steam,
+life.cooking_methods,roast,
+life.cooking_methods,stir,
+life.cooking_methods,chop,
+life.cooking_methods,slice,
+life.cooking_methods,peel,
+life.cooking_methods,mix,
+life.cooking_methods,knead,
+life.cooking_methods,pour,
+life.cooking_methods,season,فصل
+life.cooking_methods,wash vegetables,
+life.cooking_methods,cook,
+life.cooking_methods,heat,
+life.cooking_methods,cool down,
+life.cooking_methods,taste,
+life.cooking_methods,serve,
+life.cooking_methods,stew,
+life.cooking_methods,sprinkle,
+life.cooking_methods,cut into cubes,
+life.cooking_methods,cooked,
+life.restaurant,restaurant,
+life.restaurant,menu,
+life.restaurant,waiter,
+life.restaurant,bill,
+life.restaurant,table for two,
+life.restaurant,order,
+life.restaurant,breakfast,سهارنۍ
+life.restaurant,lunch,غرمنۍ
+life.restaurant,dinner,ماښامنۍ
+life.restaurant,starter,
+life.restaurant,main course,
+life.restaurant,tip,
+life.restaurant,napkin,
+life.restaurant,plate,پلیټ
+life.restaurant,fork,
+life.restaurant,spoon,کاشوغه
+life.restaurant,knife,چاړه
+life.restaurant,cup,پیاله
+life.restaurant,bowl,کاسه
+life.restaurant,reservation,
+life.restaurant,delicious,
+life.restaurant,hungry,وږی
+life.restaurant,full,
+life.restaurant,takeaway,
+life.restaurant,chef,
+life.personal_care,soap,صابون
+life.personal_care,shampoo,
+life.personal_care,toothbrush,
+life.personal_care,toothpaste,
+life.personal_care,towel,دستمال
+life.personal_care,comb,کنګی
+life.personal_care,razor,
+life.personal_care,perfume,
+life.personal_care,lotion,
+life.personal_care,sunscreen,
+life.personal_care,nail clipper,
+life.personal_care,tissue,
+life.personal_care,deodorant,
+life.personal_care,hair oil,
+life.personal_care,cotton,
+life.personal_care,mouthwash,
+life.personal_care,miswak,
+life.personal_care,face wash,
+life.personal_care,hand wash,
+life.personal_care,bath,
+life.personal_care,haircut,
+life.personal_care,beard,
+life.personal_care,clean hands,
+life.personal_care,hygiene,
+life.personal_care,mirror,
+life.medical,medicine,طب
+life.medical,tablet,
+life.medical,syrup,
+life.medical,injection,
+life.medical,bandage,
+life.medical,thermometer,
+life.medical,fever,تبه
+life.medical,cough,ټوخی
+life.medical,cold,
+life.medical,headache,سر درد
+life.medical,stomachache,
+life.medical,toothache,
+life.medical,pain,درد
+life.medical,wound,ټپ
+life.medical,first aid,
+life.medical,ambulance,
+life.medical,pharmacy,
+life.medical,nurse,نرسه
+life.medical,dentist,
+life.medical,patient,ناروغ
+life.medical,prescription,
+life.medical,surgery,
+life.medical,recovery,
+life.medical,healthy,روغ
+life.personality,kind,مهربان
+life.personality,honest,رښتینی
+life.personality,brave,زړور
+life.personality,patient,
+life.personality,polite,مودب
+life.personality,generous,سخي
+life.personality,funny,
+life.personality,smart,هوښیار
+life.personality,shy,
+life.personality,lazy,سست
+life.personality,hardworking,
+life.personality,calm,آرام
+life.personality,curious,
+life.personality,careful,
+life.personality,creative,
+life.personality,modest,
+life.personality,trustworthy,
+life.personality,friendly,
+life.personality,determined,
+life.personality,grateful,
+life.personality,stubborn,
+life.personality,responsible,
+life.personality,selfish,
+life.personality,cheerful,
+life.relationships,friend,ملګری
+life.relationships,neighbor,ګاونډی
+life.relationships,colleague,
+life.relationships,classmate,
+life.relationships,teacher,ښوونکی
+life.relationships,guest,میلمه
+life.relationships,host,
+life.relationships,relative,
+life.relationships,cousin,
+life.relationships,uncle,
+life.relationships,aunt,
+life.relationships,grandfather,
+life.relationships,grandmother,
+life.relationships,nephew,
+life.relationships,niece,
+life.relationships,twin,
+life.relationships,husband,میړه
+life.relationships,wife,مېرمن
+life.relationships,in-laws,
+life.relationships,stranger,پردی
+life.relationships,community,
+life.relationships,trust,
+life.relationships,help,مرسته
+life.relationships,visit,
+life.relationships,promise,ژمنه
+life.shopping,shop,دوکان
+life.shopping,market,بازار
+life.shopping,supermarket,
+life.shopping,price,بیه
+life.shopping,discount,
+life.shopping,cash,
+life.shopping,credit card,
+life.shopping,receipt,
+life.shopping,basket,
+life.shopping,shopping cart,
+life.shopping,cashier,
+life.shopping,customer,
+life.shopping,seller,
+life.shopping,buy,
+life.shopping,sell,
+life.shopping,pay,
+life.shopping,change,
+life.shopping,expensive,ګران
+life.shopping,cheap,ارزانه
+life.shopping,size,
+life.shopping,fit,
+life.shopping,bag,
+life.shopping,shopping list,
+life.shopping,open,
+life.shopping,closed,
+life.hobbies,reading,
+life.hobbies,drawing,
+life.hobbies,painting,
+life.hobbies,photography,
+life.hobbies,gardening,
+life.hobbies,cooking,
+life.hobbies,fishing,
+life.hobbies,hiking,
+life.hobbies,cycling,
+life.hobbies,swimming,لامبو
+life.hobbies,chess,شطرنج
+life.hobbies,puzzle,
+life.hobbies,collecting,
+life.hobbies,knitting,
+life.hobbies,sewing,
+life.hobbies,writing,
+life.hobbies,calligraphy,
+life.hobbies,travel,
+life.hobbies,camping,
+life.hobbies,football,فوټبال
+life.hobbies,cricket,کرکټ
+life.hobbies,badminton,
+life.hobbies,volunteering,
+life.hobbies,learning,
+life.kids_play,toy,لوبۍ
+life.kids_play,ball,توپ
+life.kids_play,doll,
+life.kids_play,puzzle piece,
+life.kids_play,building blocks,
+life.kids_play,slide,
+life.kids_play,swing,
+life.kids_play,playground,
+life.kids_play,kite,ګودۍ
+life.kids_play,balloon,
+life.kids_play,crayon,
+life.kids_play,coloring book,
+life.kids_play,story,کيسه
+life.kids_play,hide and seek,
+life.kids_play,jump rope,
+life.kids_play,marbles,
+life.kids_play,toy car,
+life.kids_play,sandbox,
+life.kids_play,bicycle,بایسکل
+life.kids_play,play,
+life.kids_play,laugh,خندا
+life.kids_play,race,
+life.kids_play,game,لوبه
+life.kids_play,team,
+life.appearance,tall,لوړ
+life.appearance,short,ټيټ
+life.appearance,thin,نری
+life.appearance,strong,قوي
+life.appearance,young,ځوان
+life.appearance,old,زوړ
+life.appearance,beautiful,ښکلی
+life.appearance,handsome,
+life.appearance,neat,
+life.appearance,black hair,تور وېښتان
+life.appearance,long hair,اوږده وېښتان
+life.appearance,curly hair,
+life.appearance,brown eyes,
+life.appearance,smile,موسکا
+life.appearance,glasses,عینکې
+life.appearance,hat,خولۍ
+life.appearance,scarf,
+life.appearance,clean clothes,
+life.appearance,pale,
+life.appearance,tanned,
+life.appearance,wrinkle,
+life.appearance,face,مخ
+life.appearance,height,لوړوالی
+life.appearance,weight,
+life.senses,sight,
+life.senses,hearing,
+life.senses,smell,
+life.senses,taste,
+life.senses,touch,
+life.senses,see,
+life.senses,hear,
+life.senses,feel,
+life.senses,loud noise,
+life.senses,silence,چوپتیا
+life.senses,sweet taste,خوږ
+life.senses,bitter,تریخ
+life.senses,salty,مالګین
+life.senses,sour taste,
+life.senses,soft,نرم
+life.senses,rough,
+life.senses,smooth,
+life.senses,hot,ګرم
+life.senses,cold,سړی
+life.senses,fragrant,
+life.senses,bright light,
+life.senses,sound,غږ
+life.senses,color,رنګ
+life.senses,blurry,
+study.subjects,mathematics,ریاضي
+study.subjects,science,علم
+study.subjects,physics,فزیک
+study.subjects,chemistry,کیمیا
+study.subjects,biology,بیولوژي
+study.subjects,history,تاریخ
+study.subjects,geography,جغرافیه
+study.subjects,language,ژبه
+study.subjects,literature,ادب
+study.subjects,grammar,
+study.subjects,art,هنر
+study.subjects,physical education,
+study.subjects,computer science,
+study.subjects,economics,اقتصاد
+study.subjects,philosophy,فلسفه
+study.subjects,psychology,ارواپوهنه
+study.subjects,medicine,
+study.subjects,engineering,انجینري
+study.subjects,law,قانون
+study.subjects,astronomy,ستورپوهنه
+study.subjects,handwriting,
+study.subjects,reading,
+study.subjects,spelling,
+study.subjects,subject,
+study.math,number,شمېره
+study.math,addition,
+study.math,subtraction,
+study.math,multiplication,
+study.math,division,
+study.math,fraction,
+study.math,decimal,
+study.math,percentage,
+study.math,equation,
+study.math,angle,
+study.math,triangle,درې کنجی
+study.math,square,
+study.math,circle,دایره
+study.math,rectangle,
+study.math,line,کرښه
+study.math,area,مساحت
+study.math,perimeter,
+study.math,volume,
+study.math,average,
+study.math,zero,صفر
+study.math,even number,
+study.math,odd number,
+study.math,total,
+study.math,calculate,
+study.science_lab,experiment,
+study.science_lab,microscope,
+study.science_lab,test tube,
+study.science_lab,beaker,
+study.science_lab,magnet,
+study.science_lab,atom,
+study.science_lab,molecule,
+study.science_lab,energy,انرژي
+study.science_lab,force,
+study.science_lab,gravity,
+study.science_lab,electricity,بریښنا
+study.science_lab,circuit,
+study.science_lab,temperature,تودوخه
+study.science_lab,measurement,
+study.science_lab,scale,
+study.science_lab,result,
+study.science_lab,hypothesis,
+study.science_lab,observation,
+study.science_lab,liquid,
+study.science_lab,solid,
+study.science_lab,gas,ګاز
+study.science_lab,oxygen,اکسیجن
+study.science_lab,cell,
+study.science_lab,laboratory,لابراتوار
+study.computing,program,
+study.computing,software,
+study.computing,hardware,
+study.computing,file,دوتنه
+study.computing,folder,
+study.computing,password,پټنوم
+study.computing,internet,انټرنیټ
+study.computing,website,ویب پاڼه
+study.computing,email,برېښنالیک
+study.computing,download,
+study.computing,upload,
+study.computing,search,
+study.computing,click,
+study.computing,data,
+study.computing,code,
+study.computing,application,
+study.computing,network,
+study.computing,virus,
+study.computing,backup,
+study.computing,update,
+study.computing,account,
+study.computing,link,
+study.computing,save,
+study.computing,delete,
+study.phone_comm,phone call,تلیفون
+study.phone_comm,message,پیغام
+study.phone_comm,text message,
+study.phone_comm,contact,
+study.phone_comm,phone number,د تلیفون شمېره
+study.phone_comm,signal,
+study.phone_comm,voicemail,
+study.phone_comm,video call,
+study.phone_comm,ring,
+study.phone_comm,answer the phone,
+study.phone_comm,hang up,
+study.phone_comm,busy line,
+study.phone_comm,wrong number,
+study.phone_comm,speak slowly,
+study.phone_comm,repeat please,
+study.phone_comm,call back,
+study.phone_comm,leave a message,
+study.phone_comm,send,
+study.phone_comm,receive,
+study.phone_comm,attachment,
+study.phone_comm,reply,
+study.phone_comm,forward,
+study.phone_comm,notification,
+study.phone_comm,online,
+study.adverbs,always,تل
+study.adverbs,never,هیڅکله
+study.adverbs,sometimes,ځینې وختونه
+study.adverbs,often,
+study.adverbs,usually,
+study.adverbs,rarely,
+study.adverbs,now,اوس
+study.adverbs,soon,
+study.adverbs,already,
+study.adverbs,yet,
+study.adverbs,again,بیا
+study.adverbs,together,یو ځای
+study.adverbs,quickly,ژر
+study.adverbs,slowly,ورو
+study.adverbs,carefully,
+study.adverbs,well,
+study.adverbs,very,ډېر
+study.adverbs,too,
+study.adverbs,almost,
+study.adverbs,only,یوازې
+study.adverbs,here,دلته
+study.adverbs,there,هلته
+study.adverbs,everywhere,
+study.adverbs,today,نن
+study.adverbs,tomorrow,سبا
+study.adverbs,yesterday,پرون
+study.prepositions,in,
+study.prepositions,on,
+study.prepositions,under,لاندې
+study.prepositions,above,
+study.prepositions,between,ترمنځ
+study.prepositions,behind,تر شا
+study.prepositions,in front of,
+study.prepositions,next to,
+study.prepositions,near,نژدې
+study.prepositions,inside,دننه
+study.prepositions,outside,بهر
+study.prepositions,with,سره
+study.prepositions,without,بې
+study.prepositions,from,
+study.prepositions,to,
+study.prepositions,for,لپاره
+study.prepositions,about,
+study.prepositions,before,مخکې
+study.prepositions,after,وروسته
+study.prepositions,during,
+study.prepositions,until,
+study.prepositions,across,
+study.prepositions,through,
+study.prepositions,towards,
+study.prepositions,around,
+study.verbs_motion,go,تلل
+study.verbs_motion,come,راتلل
+study.verbs_motion,walk,
+study.verbs_motion,run,منډې وهل
+study.verbs_motion,jump,ټوپ وهل
+study.verbs_motion,climb,
+study.verbs_motion,enter,ننوتل
+study.verbs_motion,leave,
+study.verbs_motion,arrive,رسېدل
+study.verbs_motion,return,راستنېدل
+study.verbs_motion,turn,
+study.verbs_motion,stop,ودرېدل
+study.verbs_motion,follow,
+study.verbs_motion,go across,
+study.verbs_motion,fall,ولوېدل
+study.verbs_motion,rise,
+study.verbs_motion,move,
+study.verbs_motion,travel,
+study.verbs_motion,fly,الوتل
+study.verbs_motion,swim,لامبو وهل
+study.verbs_motion,ride,
+study.verbs_motion,drive,موټر چلول
+study.verbs_motion,carry,وړل
+study.verbs_motion,push,تیله کول
+study.verbs_motion,pull,کش کول
+study.verbs_mind,think,فکر کول
+study.verbs_mind,know,پوهېدل
+study.verbs_mind,understand,
+study.verbs_mind,remember,یادول
+study.verbs_mind,forget,هېرول
+study.verbs_mind,believe,باور کول
+study.verbs_mind,decide,پریکړه کول
+study.verbs_mind,imagine,
+study.verbs_mind,learn,زده کول
+study.verbs_mind,wonder,
+study.verbs_mind,guess,
+study.verbs_mind,doubt,
+study.verbs_mind,hope,
+study.verbs_mind,want,غوښتل
+study.verbs_mind,need,
+study.verbs_mind,like,خوښول
+study.verbs_mind,prefer,
+study.verbs_mind,choose,ټاکل
+study.verbs_mind,agree,
+study.verbs_mind,disagree,
+study.verbs_mind,focus,
+study.verbs_mind,notice,
+study.verbs_mind,realize,
+study.verbs_mind,consider,
+study.business,company,شرکت
+study.business,manager,مدیر
+study.business,employee,کارمند
+study.business,salary,معاش
+study.business,contract,قرارداد
+study.business,customer service,
+study.business,profit,
+study.business,price list,
+study.business,invoice,
+study.business,meeting room,
+study.business,project,پروژه
+study.business,deadline,
+study.business,budget,
+study.business,client,
+study.business,partner,
+study.business,market,
+study.business,product,
+study.business,service,
+study.business,report,
+study.business,goal,موخه
+study.business,team leader,
+study.business,interview,
+study.business,resume,
+study.business,trade,سوداګري
+study.documents,document,سند
+study.documents,form,
+study.documents,signature,لاسلیک
+study.documents,passport,پاسپورټ
+study.documents,identity card,
+study.documents,certificate,
+study.documents,letter,لیک
+study.documents,envelope,
+study.documents,stamp,
+study.documents,copy,
+study.documents,original,
+study.documents,application form,
+study.documents,address,پته
+study.documents,year of birth,
+study.documents,name,نوم
+study.documents,page,پاڼه
+study.documents,folder,
+study.documents,paper,کاغذ
+study.documents,pen,قلم
+study.documents,print,
+study.documents,scan,
+study.documents,fill in,
+study.documents,sign,
+study.documents,file,
+study.media_news,news,خبرونه
+study.media_news,newspaper,ورځپاڼه
+study.media_news,magazine,
+study.media_news,radio,راډیو
+study.media_news,television channel,
+study.media_news,headline,
+study.media_news,article,
+study.media_news,report,
+study.media_news,journalist,
+study.media_news,interview,
+study.media_news,documentary,
+study.media_news,weather forecast,
+study.media_news,advertisement,
+study.media_news,source,
+study.media_news,fact,
+study.media_news,opinion,
+study.media_news,channel,
+study.media_news,podcast,
+study.media_news,video,ویډیو
+study.media_news,photo,انځور
+study.media_news,subscribe,
+study.media_news,publish,
+study.media_news,read the news,
+study.media_news,watch,
+study.media_news,broadcast,
+study.language_learning,word,کلمه
+study.language_learning,sentence,جمله
+study.language_learning,letter,
+study.language_learning,alphabet,الفبا
+study.language_learning,pronunciation,
+study.language_learning,meaning,مانا
+study.language_learning,translation,ژباړه
+study.language_learning,dictionary,قاموس
+study.language_learning,vocabulary,
+study.language_learning,conversation,
+study.language_learning,question,پوښتنه
+study.language_learning,answer,ځواب
+study.language_learning,example,مثال
+study.language_learning,mistake,غلطي
+study.language_learning,correct,سم
+study.language_learning,practice,
+study.language_learning,lesson,درس
+study.language_learning,accent,
+study.language_learning,native speaker,
+study.language_learning,fluent,
+study.language_learning,beginner,
+study.language_learning,advanced,
+study.language_learning,memorize,
+study.language_learning,review,
+study.exams_study,exam,ازموینه
+study.exams_study,test,
+study.exams_study,grade,نمره
+study.exams_study,pass,
+study.exams_study,fail,
+study.exams_study,homework,کورنۍ دنده
+study.exams_study,notebook,کتابچه
+study.exams_study,textbook,
+study.exams_study,timetable,
+study.exams_study,schedule,
+study.exams_study,revision,
+study.exams_study,score,
+study.exams_study,diploma,
+study.exams_study,degree,
+study.exams_study,scholarship,
+study.exams_study,semester,
+study.exams_study,lecture,
+study.exams_study,library,کتابتون
+study.exams_study,student,زده کوونکی
+study.exams_study,university,پوهنتون
+study.exams_study,school,ښوونځی
+study.exams_study,research,څېړنه
+study.exams_study,knowledge,پوهه
+study.exams_study,concentrate,
+study.quantities,a lot,
+study.quantities,a little,
+study.quantities,many,ډېر
+study.quantities,few,لږ
+study.quantities,some,
+study.quantities,all,ټول
+study.quantities,none,
+study.quantities,half,نیمه
+study.quantities,quarter,
+study.quantities,double,
+study.quantities,pair,
+study.quantities,dozen,
+study.quantities,hundred,سل
+study.quantities,thousand,زر
+study.quantities,million,ملیون
+study.quantities,kilogram,کیلوګرام
+study.quantities,gram,
+study.quantities,liter,لیتر
+study.quantities,meter,متر
+study.quantities,kilometer,کیلومتر
+study.quantities,centimeter,
+study.quantities,piece,
+study.quantities,bunch,
+study.quantities,enough,
+study.quantities,more,
+study.quantities,less,
+study.calendar,day,ورځ
+study.calendar,week,اونۍ
+study.calendar,month,میاشت
+study.calendar,year,کال
+study.calendar,Monday,دوشنبه
+study.calendar,Tuesday,سه شنبه
+study.calendar,Wednesday,چهارشنبه
+study.calendar,Thursday,پنجشنبه
+study.calendar,Friday,جمعه
+study.calendar,Saturday,شنبه
+study.calendar,Sunday,یکشنبه
+study.calendar,weekend,
+study.calendar,January,
+study.calendar,February,
+study.calendar,March,
+study.calendar,April,
+study.calendar,May,
+study.calendar,June,
+study.calendar,July,
+study.calendar,August,
+study.calendar,September,
+study.calendar,October,
+study.calendar,November,
+study.calendar,December,
+study.calendar,season,
+study.calendar,spring,پسرلی
+study.calendar,summer,دوبی
+study.calendar,autumn,منی
+study.calendar,winter,ژمی
+study.calendar,hour,ساعت
+study.calendar,minute,دقیقه
+study.calendar,second,ثانیه
+study.calendar,noon,
+study.calendar,midnight,
+study.calendar,calendar,
+study.calendar,day of the month,
+study.calendar,holiday,رخصتي
+study.calendar,Ramadan,رمضان
+study.calendar,Eid,اختر
+world.geography,mountain,غر
+world.geography,hill,غونډۍ
+world.geography,valley,دره
+world.geography,river,سیند
+world.geography,lake,جهیل
+world.geography,sea,سمندر
+world.geography,ocean,
+world.geography,island,ټاپو
+world.geography,desert,صحرا
+world.geography,forest,ځنګل
+world.geography,plain,دښته
+world.geography,plateau,
+world.geography,coast,ساحل
+world.geography,beach,
+world.geography,waterfall,ابشار
+world.geography,volcano,
+world.geography,cave,غار
+world.geography,map,نقشه
+world.geography,continent,
+world.geography,north,شمال
+world.geography,south,جنوب
+world.geography,east,ختیځ
+world.geography,west,لودیځ
+world.geography,globe,
+world.water_sea,wave,څپه
+world.water_sea,tide,
+world.water_sea,salt water,
+world.water_sea,fresh water,
+world.water_sea,spring,
+world.water_sea,well,
+world.water_sea,pond,
+world.water_sea,stream,
+world.water_sea,rain,باران
+world.water_sea,flood,سیلاب
+world.water_sea,dam,
+world.water_sea,bay,
+world.water_sea,harbor,
+world.water_sea,boat,کښتۍ
+world.water_sea,ship,بېړۍ
+world.water_sea,sail,
+world.water_sea,anchor,
+world.water_sea,lighthouse,
+world.water_sea,shell,
+world.water_sea,coral,
+world.water_sea,sand,شګه
+world.water_sea,deep,ژور
+world.water_sea,shallow,
+world.water_sea,drop,
+world.countries,country,هېواد
+world.countries,capital,پلازمېنه
+world.countries,flag,بیرغ
+world.countries,border,پوله
+world.countries,citizen,وګړی
+world.countries,nationality,
+world.countries,Saudi Arabia,سعودي عربستان
+world.countries,Egypt,مصر
+world.countries,Jordan,
+world.countries,Syria,سوریه
+world.countries,Iraq,عراق
+world.countries,Turkey,ترکیه
+world.countries,Iran,ایران
+world.countries,India,هند
+world.countries,Pakistan,پاکستان
+world.countries,Bangladesh,
+world.countries,China,چین
+world.countries,Japan,جاپان
+world.countries,Indonesia,
+world.countries,Malaysia,
+world.countries,Russia,روسیه
+world.countries,Germany,آلمان
+world.countries,France,فرانسه
+world.countries,Spain,
+world.countries,Italy,ایټالیا
+world.countries,United Kingdom,
+world.countries,United States,
+world.countries,Canada,کاناډا
+world.countries,Brazil,
+world.countries,Nigeria,
+world.countries,Morocco,
+world.countries,Australia,آسټرالیا
+world.plants_trees,tree,ونه
+world.plants_trees,flower,ګل
+world.plants_trees,rose,
+world.plants_trees,grass,واښه
+world.plants_trees,leaf,پاڼه
+world.plants_trees,branch,ښاخ
+world.plants_trees,root,ریښه
+world.plants_trees,seed,تخم
+world.plants_trees,trunk,
+world.plants_trees,bush,
+world.plants_trees,palm tree,
+world.plants_trees,olive tree,
+world.plants_trees,oak,
+world.plants_trees,pine,
+world.plants_trees,bamboo,
+world.plants_trees,cactus,
+world.plants_trees,moss,
+world.plants_trees,petal,
+world.plants_trees,fruit tree,
+world.plants_trees,mango tree,
+world.plants_trees,banana tree,
+world.plants_trees,bloom,
+world.plants_trees,grow,
+world.plants_trees,plant,
+world.farm,farm,فارم
+world.farm,farmer,بزګر
+world.farm,field,ځمکه
+world.farm,crop,حاصل
+world.farm,harvest,
+world.farm,plow,
+world.farm,tractor,ټراکټور
+world.farm,barn,ګودام
+world.farm,irrigation,
+world.farm,wheat,غنم
+world.farm,rice,وريجې
+world.farm,corn,
+world.farm,barley,
+world.farm,orchard,باغ
+world.farm,greenhouse,
+world.farm,fertilizer,
+world.farm,soil,خاوره
+world.farm,scarecrow,
+world.farm,well water,
+world.farm,hay,
+world.farm,sheep,پسه
+world.farm,cow,غوا
+world.farm,goat,وزه
+world.farm,chicken,
+world.space,sun,لمر
+world.space,moon,سپوږمۍ
+world.space,star,ستوری
+world.space,planet,سیاره
+world.space,earth,ځمکه
+world.space,Mars,
+world.space,Jupiter,
+world.space,Saturn,
+world.space,galaxy,
+world.space,sky,اسمان
+world.space,cloud,ورېځ
+world.space,comet,
+world.space,rocket,راکټ
+world.space,astronaut,
+world.space,telescope,دوربین
+world.space,orbit,
+world.space,eclipse,
+world.space,universe,
+world.space,satellite,
+world.space,space,فضا
+world.space,light year,
+world.space,crescent moon,
+world.space,full moon,
+world.space,night sky,
+world.environment,nature,طبیعت
+world.environment,environment,چاپیریال
+world.environment,pollution,
+world.environment,recycling,
+world.environment,waste,
+world.environment,climate,اقلیم
+world.environment,energy saving,
+world.environment,solar energy,
+world.environment,wind energy,
+world.environment,clean air,
+world.environment,drought,
+world.environment,earthquake,زلزله
+world.environment,storm,طوفان
+world.environment,protect,
+world.environment,save water,
+world.environment,plastic,
+world.environment,trash can,
+world.environment,reuse,
+world.environment,green,
+world.environment,wildlife,
+world.environment,natural resources,
+world.environment,planet earth,
+world.environment,temperature rise,
+world.environment,garbage,
+world.buildings_places,house,کور
+world.buildings_places,apartment,
+world.buildings_places,building,ودانۍ
+world.buildings_places,school,
+world.buildings_places,hospital,روغتون
+world.buildings_places,mosque,جومات
+world.buildings_places,library,
+world.buildings_places,bank,بانک
+world.buildings_places,post office,
+world.buildings_places,police station,
+world.buildings_places,fire station,
+world.buildings_places,market place,
+world.buildings_places,park,
+world.buildings_places,museum,موزیم
+world.buildings_places,stadium,
+world.buildings_places,factory,
+world.buildings_places,bakery,
+world.buildings_places,pharmacy,
+world.buildings_places,university,
+world.buildings_places,bridge,پل
+world.buildings_places,tower,برج
+world.buildings_places,castle,
+world.buildings_places,village,کلی
+world.buildings_places,city,ښار
+world.buildings_places,street,سړک
+world.vehicles,car,موټر
+world.vehicles,bus,بس
+world.vehicles,train,ریل
+world.vehicles,airplane,الوتکه
+world.vehicles,bicycle,
+world.vehicles,motorcycle,
+world.vehicles,truck,ټرک
+world.vehicles,taxi,تکسي
+world.vehicles,tram,
+world.vehicles,metro,
+world.vehicles,helicopter,
+world.vehicles,ambulance car,
+world.vehicles,tractor,
+world.vehicles,scooter,
+world.vehicles,rickshaw,
+world.vehicles,wheel,څرخ
+world.vehicles,engine,انجن
+world.vehicles,fuel,تیل
+world.vehicles,tire,
+world.vehicles,steering wheel,
+world.vehicles,seat belt,
+world.vehicles,brake,
+world.vehicles,horn,
+world.vehicles,license plate,
+world.airport,airport,هوايي ډګر
+world.airport,flight,الوتنه
+world.airport,ticket,ټکټ
+world.airport,boarding pass,
+world.airport,luggage,
+world.airport,suitcase,بکس
+world.airport,passport control,
+world.airport,customs,
+world.airport,gate,
+world.airport,runway,
+world.airport,pilot,پیلوټ
+world.airport,passenger,مسافر
+world.airport,departure,
+world.airport,arrival,
+world.airport,delay,
+world.airport,check-in,
+world.airport,window seat,
+world.airport,security check,
+world.airport,visa,
+world.airport,baggage claim,
+world.airport,take off,
+world.airport,land,
+world.airport,round trip,
+world.airport,terminal,
+world.hotel_tourism,hotel,هوټل
+world.hotel_tourism,room,
+world.hotel_tourism,reception,
+world.hotel_tourism,reservation,
+world.hotel_tourism,key card,
+world.hotel_tourism,breakfast included,
+world.hotel_tourism,tourist,سیلانی
+world.hotel_tourism,guide,
+world.hotel_tourism,tour,
+world.hotel_tourism,souvenir,
+world.hotel_tourism,postcard,
+world.hotel_tourism,sightseeing,
+world.hotel_tourism,camera,
+world.hotel_tourism,map,
+world.hotel_tourism,vacation,
+world.hotel_tourism,check out,
+world.hotel_tourism,room for one,
+world.hotel_tourism,double room,
+world.hotel_tourism,towel service,
+world.hotel_tourism,elevator,
+world.hotel_tourism,view,
+world.hotel_tourism,ancient site,
+world.hotel_tourism,travel bag,
+world.sports_fitness,exercise,تمرین
+world.sports_fitness,run,
+world.sports_fitness,walk,
+world.sports_fitness,stretch,
+world.sports_fitness,push-up,
+world.sports_fitness,sit-up,
+world.sports_fitness,yoga,
+world.sports_fitness,gym,جمنازیم
+world.sports_fitness,coach,روزونکی
+world.sports_fitness,team sport,
+world.sports_fitness,match,
+world.sports_fitness,goal,
+world.sports_fitness,referee,
+world.sports_fitness,winner,ګټونکی
+world.sports_fitness,loser,
+world.sports_fitness,medal,مډال
+world.sports_fitness,tennis,ټنس
+world.sports_fitness,basketball,باسکټبال
+world.sports_fitness,volleyball,والیبال
+world.sports_fitness,wrestling,
+world.sports_fitness,archery,
+world.sports_fitness,jogging,
+world.sports_fitness,sweat,
+world.sports_fitness,warm up,
+world.sports_fitness,fit,
+world.professions,doctor,ډاکټر
+world.professions,teacher,
+world.professions,engineer,انجنیر
+world.professions,farmer,
+world.professions,driver,چلوونکی
+world.professions,pilot,
+world.professions,nurse,
+world.professions,lawyer,وکیل
+world.professions,judge,قاضي
+world.professions,police officer,پولیس
+world.professions,firefighter,اور وژونکی
+world.professions,baker,نانوای
+world.professions,tailor,خیاط
+world.professions,carpenter,ترکاڼ
+world.professions,plumber,
+world.professions,electrician,
+world.professions,mechanic,میخانیک
+world.professions,cook,
+world.professions,shopkeeper,دوکاندار
+world.professions,accountant,محاسب
+world.professions,programmer,پروګرامر
+world.professions,writer,لیکوال
+world.professions,artist,هنرمند
+world.professions,scientist,عالم
+world.professions,pharmacist,
+world.workplace_tools,computer desk,
+world.workplace_tools,stapler,
+world.workplace_tools,scissors,قېچۍ
+world.workplace_tools,ruler,خط کش
+world.workplace_tools,pencil,پنسل
+world.workplace_tools,eraser,
+world.workplace_tools,marker,
+world.workplace_tools,notepad,
+world.workplace_tools,calculator,کیلکولیټر
+world.workplace_tools,whiteboard,
+world.workplace_tools,projector,
+world.workplace_tools,photocopier,
+world.workplace_tools,paper clip,
+world.workplace_tools,helmet,
+world.workplace_tools,gloves,
+world.workplace_tools,safety glasses,
+world.workplace_tools,uniform,
+world.workplace_tools,badge,
+world.workplace_tools,forklift,
+world.workplace_tools,crane,
+world.workplace_tools,bulldozer,
+world.workplace_tools,wheelbarrow,
+world.workplace_tools,workbench,
+world.safety,danger,خطر
+world.safety,safe,خوندي
+world.safety,careful,
+world.safety,fire,اور
+world.safety,fire extinguisher,
+world.safety,emergency exit,
+world.safety,help,
+world.safety,police,
+world.safety,warning,خبرداری
+world.safety,alarm,آلارم
+world.safety,first aid kit,
+world.safety,seat belt safety,
+world.safety,helmet safety,
+world.safety,crosswalk,
+world.safety,traffic light,
+world.safety,red light,
+world.safety,green light,
+world.safety,speed limit,
+world.safety,accident,حادثه
+world.safety,lost,
+world.safety,slippery,
+world.safety,do not touch,
+world.safety,no entry,
+world.safety,careful driving,
+world.directions,left,چپ
+world.directions,right,ښي
+world.directions,straight,
+world.directions,up,پورته
+world.directions,down,ښکته
+world.directions,here,
+world.directions,there,
+world.directions,far,لرې
+world.directions,near,
+world.directions,corner,کنج
+world.directions,intersection,
+world.directions,turn left,
+world.directions,turn right,
+world.directions,go straight,
+world.directions,opposite,
+world.directions,beside,
+world.directions,middle,
+world.directions,where is,
+world.directions,distance,واټن
+world.directions,address,
+world.directions,road sign,
+world.directions,map reading,
+world.directions,lost way,
+world.directions,route,لار
+world.shapes_sizes,round,
+world.shapes_sizes,square shape,
+world.shapes_sizes,triangle shape,
+world.shapes_sizes,oval,
+world.shapes_sizes,star shape,
+world.shapes_sizes,straight line,
+world.shapes_sizes,curve,
+world.shapes_sizes,big,لوی
+world.shapes_sizes,small,کوچنی
+world.shapes_sizes,huge,ستر
+world.shapes_sizes,tiny,
+world.shapes_sizes,wide,پراخ
+world.shapes_sizes,narrow,تنګ
+world.shapes_sizes,long,اوږد
+world.shapes_sizes,thick,غټ
+world.shapes_sizes,thin layer,
+world.shapes_sizes,flat,هموار
+world.shapes_sizes,deep hole,
+world.shapes_sizes,pattern,
+world.shapes_sizes,striped,
+world.shapes_sizes,dotted,
+world.shapes_sizes,size,
+world.shapes_sizes,shape,شکل
+world.shapes_sizes,corner point,
+world.materials,wood,لرګی
+world.materials,metal,فلز
+world.materials,iron metal,
+world.materials,steel,فولاد
+world.materials,gold,سره زر
+world.materials,silver,سپین زر
+world.materials,copper,مس
+world.materials,aluminum,
+world.materials,glass material,
+world.materials,plastic material,
+world.materials,rubber,
+world.materials,leather,څرمن
+world.materials,cotton fabric,
+world.materials,wool,وړۍ
+world.materials,silk,ورېښم
+world.materials,paper material,
+world.materials,cardboard,
+world.materials,stone,تیږه
+world.materials,brick,خښتې
+world.materials,cement,سیمنټ
+world.materials,clay,خټه
+world.materials,concrete,
+world.materials,marble,مرمر
+world.materials,ceramic,
+world.wild_animals,lion,زمری
+world.wild_animals,tiger,
+world.wild_animals,elephant,هاتۍ
+world.wild_animals,bear,ریچ
+world.wild_animals,wolf,لیوه
+world.wild_animals,fox,ګیدړ
+world.wild_animals,deer,هوسۍ
+world.wild_animals,monkey,بندر
+world.wild_animals,giraffe,
+world.wild_animals,zebra,
+world.wild_animals,camel,اوښ
+world.wild_animals,leopard,
+world.wild_animals,rhinoceros,
+world.wild_animals,hippopotamus,
+world.wild_animals,crocodile,
+world.wild_animals,snake,مار
+world.wild_animals,turtle,
+world.wild_animals,rabbit,خرګوش
+world.wild_animals,squirrel,
+world.wild_animals,jackal,
+world.wild_animals,kangaroo,
+world.wild_animals,panda,
+world.wild_animals,gazelle,
+world.farm_pets,cat,پیشو
+world.farm_pets,dog,سپی
+world.farm_pets,horse,آس
+world.farm_pets,donkey,خر
+world.farm_pets,cow farm,
+world.farm_pets,buffalo,
+world.farm_pets,goat farm,
+world.farm_pets,sheep farm,
+world.farm_pets,rooster,
+world.farm_pets,duck,مرغابی
+world.farm_pets,goose,غاز
+world.farm_pets,pigeon,کوتره
+world.farm_pets,parrot,طوطی
+world.farm_pets,fish pet,
+world.farm_pets,hamster,
+world.farm_pets,kitten,
+world.farm_pets,puppy,
+world.farm_pets,calf,
+world.farm_pets,lamb animal,
+world.farm_pets,pet food,
+world.farm_pets,pet,پالتو
+world.farm_pets,cage,قفس
+world.farm_pets,leash,
+world.birds_insects,bird,مرغه
+world.birds_insects,eagle,عقاب
+world.birds_insects,owl,
+world.birds_insects,sparrow,
+world.birds_insects,crow,کارګه
+world.birds_insects,falcon,باز
+world.birds_insects,peacock,طاووس
+world.birds_insects,swan,
+world.birds_insects,ostrich,
+world.birds_insects,penguin,
+world.birds_insects,bee,
+world.birds_insects,butterfly,
+world.birds_insects,ant,مرۍ
+world.birds_insects,fly,
+world.birds_insects,mosquito,ماشه
+world.birds_insects,spider,
+world.birds_insects,beetle,
+world.birds_insects,grasshopper,
+world.birds_insects,dragonfly,
+world.birds_insects,ladybug,
+world.birds_insects,wing,وزر
+world.birds_insects,nest,ځاله
+world.birds_insects,feather,
+world.birds_insects,beehive,
+world.sea_life,fish,
+world.sea_life,whale,
+world.sea_life,dolphin,ډولفین
+world.sea_life,shark,شارک
+world.sea_life,octopus,
+world.sea_life,jellyfish,
+world.sea_life,starfish,
+world.sea_life,seahorse,
+world.sea_life,crab animal,
+world.sea_life,lobster,
+world.sea_life,seal,
+world.sea_life,turtle sea,
+world.sea_life,clam,
+world.sea_life,seaweed,
+world.sea_life,fin,
+world.sea_life,scales,
+world.sea_life,gills,
+world.sea_life,school of fish,
+life.body_health,skin,پوټکی
+life.body_health,lip,شونډه
+life.body_health,forehead,تندی
+life.body_health,eyebrow,وروځې
+life.body_health,eyelash,
+life.body_health,palm,ورغوی
+life.body_health,fist,مټ
+life.body_health,thumb,غټه ګوته
+life.body_health,nail,نوکان
+life.body_health,wrist,مچ
+life.body_health,ankle,
+life.body_health,toe,
+life.body_health,waist,ملا
+life.body_health,throat,ستونی
+life.body_health,lung,سږی
+life.body_health,kidney,پښتورګی
+life.body_health,spine,
+life.body_health,vein,
+life.body_health,tear,اوښکه
+life.body_health,voice,غږ
+life.relationships,man,سړی
+life.relationships,woman,ښځه
+life.relationships,boy,هلک
+life.relationships,girl,نجلۍ
+life.relationships,baby,ماشوم
+life.relationships,child,
+life.relationships,adult,لوی
+life.relationships,elder,مشر
+life.relationships,people,خلک
+life.relationships,person,کس
+life.relationships,family,کورنۍ
+life.relationships,parents,والدین
+life.relationships,brother-in-law,
+life.relationships,orphan,یتیم
+life.relationships,widow,کونډه
+life.relationships,leader,رهبر
+life.relationships,member,
+life.relationships,group,ډله
+life.relationships,crowd,ګڼه ګوڼه
+life.relationships,pair of friends,
+study.verbs_daily,give,ورکول
+study.verbs_daily,take,اخیستل
+study.verbs_daily,make,
+study.verbs_daily,say,ویل
+study.verbs_daily,tell,
+study.verbs_daily,sit,ناستل
+study.verbs_daily,stand,
+study.verbs_daily,live,
+study.verbs_daily,find,موندل
+study.verbs_daily,lose,له لاسه ورکول
+study.verbs_daily,keep,ساتل
+study.verbs_daily,bring,راوړل
+study.verbs_daily,show,ښودل
+study.verbs_daily,call,
+study.verbs_daily,try,هڅه کول
+study.verbs_daily,use,کارول
+study.verbs_daily,change,
+study.verbs_daily,build,
+study.verbs_daily,break,ماتول
+study.verbs_daily,fix,جوړول
+study.verbs_daily,cut,پرې کول
+study.verbs_daily,wash,مینځل
+study.verbs_daily,cook meal,
+study.verbs_daily,eat,خوړل
+study.verbs_daily,drink,څښل
+study.verbs_daily,sleep,ويده کېدل
+study.verbs_daily,wake up,را ویښ کېدل
+study.verbs_daily,wear,اغوستل
+study.verbs_daily,open,
+study.verbs_daily,close,بندول
+study.verbs_daily,buy,
+study.verbs_daily,pay for,
+study.verbs_daily,meet,
+study.verbs_daily,visit,
+study.verbs_daily,invite,بلل
+study.verbs_daily,thank,
+study.verbs_daily,love,
+study.verbs_daily,smile,
+study.verbs_daily,cry,ژړل
+study.verbs_daily,shout,چیغې وهل
+study.verbs_daily,whisper,
+study.verbs_daily,teach,درس ورکول
+study.verbs_daily,count,شمېرل
+study.verbs_daily,draw,
+study.verbs_daily,sweep,
+study.verbs_daily,pray,لمونځ کول
+study.verbs_daily,rest,آرام کول
+study.verbs_daily,born,
+study.verbs_daily,grow up,
+study.verbs_daily,die,مړ کېدل
+life.produce,grape,انګور
+life.produce,apple,مڼه
+life.produce,banana,کیله
+life.produce,mango,
+life.produce,watermelon,هندوانه
+life.produce,melon,خټکی
+life.produce,pear,ناک
+life.produce,peach,هلو
+life.produce,plum,الوچه
+life.produce,fig,انځر
+life.produce,pomegranate,انار
+life.produce,strawberry,
+life.produce,guava,
+life.produce,papaya,
+life.produce,tomato,رومي بانجان
+life.produce,potato,کچالو
+life.produce,eggplant,بانجان
+life.produce,cauliflower,
+life.produce,cabbage,
+life.produce,peas,
+life.produce,beans,لوبیا
+life.produce,okra,باميه
+life.produce,radish,مولۍ
+life.produce,beetroot,
+life.produce,pumpkin,کدو
+life.produce,lettuce,کاهو
+life.produce,coriander,
+life.produce,parsley,جعفري
+life.produce,mint,پودینه
+life.produce,green chili,
+life.spices_grains,oil,غوړ
+life.spices_grains,salt,مالګه
+life.spices_grains,black pepper,تور مرچ
+life.spices_grains,cumin,زيره
+life.spices_grains,turmeric,
+life.spices_grains,cinnamon,دارچيني
+life.spices_grains,cardamom,
+life.spices_grains,clove,
+life.spices_grains,vinegar,سرکه
+life.spices_grains,lentils,مسور
+life.spices_grains,chickpeas,نخود
+life.spices_grains,oats,
+life.spices_grains,semolina,
+life.spices_grains,yeast,
+life.spices_grains,baking powder,
+life.spices_grains,sesame,
+life.spices_grains,saffron spice,
+life.spices_grains,ginger root,
+life.spices_grains,garlic clove,
+life.spices_grains,cooking oil,
+life.clothing,shirt,کميس
+life.clothing,trousers,پتلون
+life.clothing,dress,جامه
+life.clothing,skirt,دامن
+life.clothing,coat,کوټ
+life.clothing,sweater,سویټر
+life.clothing,belt,کمربند
+life.clothing,socks,جرابې
+life.clothing,shoes,بوټان
+life.clothing,sandals,چپلۍ
+life.clothing,boots,موزې
+life.clothing,pocket,جیب
+life.clothing,button,تڼۍ
+life.clothing,zipper,
+life.clothing,sleeve,لستوڼی
+life.clothing,collar,ګرېوان
+life.clothing,pajamas,پيجامه
+life.clothing,traditional dress,
+life.clothing,headscarf,
+life.clothing,turban,پګړۍ
+life.clothing,cap,
+life.clothing,raincoat,
+life.clothing,gloves clothing,
+life.clothing,umbrella,چتر
+life.clothing,uniform clothing,
+home.furniture,sofa bed,
+home.furniture,bunk bed,
+home.furniture,dressing table,
+home.furniture,wall shelf,
+home.furniture,office chair,
+home.furniture,folding chair,
+home.furniture,chest,
+home.furniture,screen divider,
+home.house_rooms,dining room,
+home.house_rooms,children's room,
+home.house_rooms,prayer room,
+home.house_rooms,terrace,
+home.house_rooms,porch,
+home.house_rooms,courtyard,
+home.house_rooms,pantry,
+home.house_rooms,stairs,
+home.house_rooms,chimney,
+home.house_rooms,fence,
+home.tools_repair,paint,
+home.tools_repair,paint roller,
+home.tools_repair,wire,
+home.tools_repair,pipe,
+home.tools_repair,tap,
+home.tools_repair,leak,
+home.tools_repair,crack,
+home.tools_repair,hole,
+home.tools_repair,tool,
+home.tools_repair,measure,
+home.tools_repair,tighten,
+home.tools_repair,loosen,
+home.tools_repair,paint wall,
+home.electronics,earphones,
+home.electronics,microphone,
+home.electronics,webcam,
+home.electronics,hard drive,
+home.electronics,wifi,
+home.electronics,bluetooth,
+home.electronics,touch screen,
+home.electronics,fan,
+home.electronics,air conditioner,
+home.electronics,heater,
+home.electronics,refrigerator,
+home.electronics,microwave,
+home.electronics,vacuum cleaner,
+home.electronics,water heater,
+home.electronics,electric kettle,
+home.electronics,remote battery,
+home.electronics,power cut,
+home.electronics,turn on,
+home.electronics,turn off,
+home.electronics,charge,
+home.electronics,plug in,
+life.drinks,cup of tea,
+life.drinks,cup of water,
+life.drinks,glass,
+life.drinks,bottle,
+life.drinks,jug,
+life.drinks,straw,
+life.drinks,sugar in tea,
+life.drinks,black tea,
+life.drinks,spiced tea,
+life.drinks,sweet drink,
+life.drinks,sip,
+life.drinks,quench thirst,
+life.drinks,pour water,
+life.drinks,boiled water,
+life.dairy_bakery,paneer,
+life.dairy_bakery,naan,
+life.dairy_bakery,roti,
+life.dairy_bakery,paratha,
+life.dairy_bakery,sandwich,
+life.dairy_bakery,pizza,
+life.dairy_bakery,cereal,
+life.dairy_bakery,omelette,
+life.dairy_bakery,boiled egg,
+life.dairy_bakery,fried egg,
+life.dairy_bakery,whipped cream,
+life.dairy_bakery,loaf,
+life.dairy_bakery,crumb,
+life.dairy_bakery,crust,
+life.meat_fish,rice and chicken,
+life.meat_fish,fish curry,
+life.meat_fish,chicken breast,
+life.meat_fish,goat meat,
+life.meat_fish,sausage,
+life.meat_fish,fresh meat,
+life.meat_fish,fishing net,
+life.meat_fish,fishbone,
+life.meat_fish,egg,
+life.restaurant,waitress,
+life.restaurant,buffet,
+life.restaurant,fast food,
+life.restaurant,café,
+life.restaurant,canteen,
+life.restaurant,sweet dish,
+life.restaurant,spicy food,
+life.restaurant,not spicy,
+life.restaurant,water please,
+life.restaurant,the bill please,
+life.restaurant,enjoy your meal,
+life.restaurant,I am vegetarian,
+life.restaurant,salt shaker,
+life.restaurant,tray,
+life.personal_care,shaving,
+life.personal_care,brushing teeth,
+life.personal_care,washing hair,
+life.personal_care,trimming nails,
+life.personal_care,combing hair,
+life.personal_care,ablution,
+life.personal_care,bathroom mirror,
+life.personal_care,bath towel,
+life.personal_care,hair dryer,
+life.personal_care,cream,
+life.personal_care,henna,
+life.personal_care,kohl,
+life.personal_care,oil massage,
+life.medical,sick,
+life.medical,sore throat,
+life.medical,runny nose,
+life.medical,sneeze,
+life.medical,dizzy,
+life.medical,vomit,
+life.medical,diarrhea,
+life.medical,rash,
+life.medical,swelling,
+life.medical,X-ray,
+life.medical,vaccination,
+life.medical,eye drops,
+life.medical,cough syrup,
+life.medical,painkiller,
+life.medical,ointment,
+life.medical,wheelchair,
+life.medical,crutches,
+life.medical,health,
+life.medical,rest,
+life.shopping,bargain,
+life.shopping,sale,
+life.shopping,brand,
+life.shopping,label,
+life.shopping,fresh,
+life.shopping,packet,
+life.shopping,weigh,
+life.shopping,scale shop,
+life.shopping,try on,
+life.shopping,fitting room,
+life.shopping,return,
+life.shopping,refund,
+life.shopping,online shopping,
+life.shopping,delivery,
+life.shopping,order online,
+life.shopping,shopping mall,
+life.shopping,grocery store,
+life.hobbies,reading books,
+life.hobbies,painting pictures,
+life.hobbies,taking photos,
+life.hobbies,growing plants,
+life.hobbies,bird watching,
+life.hobbies,walking in the park,
+life.hobbies,board game,
+life.hobbies,carrom,
+life.hobbies,ludo,
+life.hobbies,jigsaw,
+life.hobbies,embroidery,
+life.hobbies,pottery,
+life.hobbies,woodwork,
+life.hobbies,storytelling,
+life.hobbies,learning languages,
+life.hobbies,memorizing,
+life.hobbies,exploring,
