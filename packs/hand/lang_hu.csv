@@ -1,0 +1,1812 @@
+branch,en,hu
+home.furniture,chair,szék
+home.furniture,table,asztal
+home.furniture,sofa,kanapé
+home.furniture,bed,ágy
+home.furniture,wardrobe,ruhásszekrény
+home.furniture,bookshelf,könyvespolc
+home.furniture,desk,íróasztal
+home.furniture,drawer,fiók
+home.furniture,stool,zsámoly
+home.furniture,armchair,fotel
+home.furniture,cabinet,szekrény
+home.furniture,shelf,polc
+home.furniture,dining table,étkezőasztal
+home.furniture,coffee table,dohányzóasztal
+home.furniture,mirror,tükör
+home.furniture,carpet,szőnyeg
+home.furniture,curtain,függöny
+home.furniture,cushion,díszpárna
+home.furniture,bench,pad
+home.furniture,cupboard,tálalószekrény
+home.furniture,crib,kiságy
+home.furniture,hanger,vállfa
+home.furniture,shoe rack,cipőtartó
+home.furniture,nightstand,éjjeliszekrény
+home.house_rooms,living room,nappali
+home.house_rooms,bedroom,hálószoba
+home.house_rooms,kitchen,konyha
+home.house_rooms,bathroom,fürdőszoba
+home.house_rooms,toilet,vécé
+home.house_rooms,hall,előcsarnok
+home.house_rooms,balcony,erkély
+home.house_rooms,garage,garázs
+home.house_rooms,attic,padlás
+home.house_rooms,basement,pince
+home.house_rooms,roof,tető
+home.house_rooms,corridor,folyosó
+home.house_rooms,staircase,lépcsőház
+home.house_rooms,yard,udvar
+home.house_rooms,garden,kert
+home.house_rooms,guest room,vendégszoba
+home.house_rooms,study room,dolgozószoba
+home.house_rooms,storeroom,kamra
+home.house_rooms,laundry room,mosókonyha
+home.house_rooms,entrance,bejárat
+home.house_rooms,ceiling,mennyezet
+home.house_rooms,floor,padló
+home.house_rooms,wall,fal
+home.house_rooms,window sill,ablakpárkány
+home.tools_repair,hammer,kalapács
+home.tools_repair,screwdriver,csavarhúzó
+home.tools_repair,wrench,csavarkulcs
+home.tools_repair,pliers,fogó
+home.tools_repair,saw,fűrész
+home.tools_repair,drill,fúró
+home.tools_repair,nail,szög
+home.tools_repair,screw,csavar
+home.tools_repair,bolt,
+home.tools_repair,nut,csavaranya
+home.tools_repair,ladder,létra
+home.tools_repair,toolbox,szerszámosláda
+home.tools_repair,tape measure,mérőszalag
+home.tools_repair,glue,ragasztó
+home.tools_repair,paintbrush,ecset
+home.tools_repair,sandpaper,smirgli
+home.tools_repair,spirit level,vízmérték
+home.tools_repair,flashlight,zseblámpa
+home.tools_repair,extension cord,hosszabbító
+home.tools_repair,spanner,villáskulcs
+home.tools_repair,chisel,véső
+home.tools_repair,shovel,ásó
+home.tools_repair,rope,kötél
+home.tools_repair,repair,javítás
+home.electronics,television,televízió
+home.electronics,remote control,távirányító
+home.electronics,computer,számítógép
+home.electronics,laptop,laptop
+home.electronics,tablet,táblagép
+home.electronics,mobile phone,mobiltelefon
+home.electronics,charger,töltő
+home.electronics,battery,elem
+home.electronics,headset,fejhallgató
+home.electronics,keyboard,billentyűzet
+home.electronics,computer mouse,egér
+home.electronics,monitor,monitor
+home.electronics,printer,nyomtató
+home.electronics,camera,fényképezőgép
+home.electronics,router,router
+home.electronics,cable,kábel
+home.electronics,plug,dugó
+home.electronics,socket,konnektor
+home.electronics,switch,kapcsoló
+home.electronics,power bank,powerbank
+home.electronics,speaker,hangszóró
+home.electronics,display,kijelző
+home.electronics,flash drive,pendrive
+home.electronics,smart watch,okosóra
+home.bedding_laundry,pillow,párna
+home.bedding_laundry,blanket,takaró
+home.bedding_laundry,bed sheet,lepedő
+home.bedding_laundry,mattress,matrac
+home.bedding_laundry,quilt,paplan
+home.bedding_laundry,pillowcase,párnahuzat
+home.bedding_laundry,duvet,dunyha
+home.bedding_laundry,detergent,mosószer
+home.bedding_laundry,washing machine,mosógép
+home.bedding_laundry,clothesline,ruhaszárító kötél
+home.bedding_laundry,clothes peg,ruhacsipesz
+home.bedding_laundry,iron,vasaló
+home.bedding_laundry,ironing board,vasalódeszka
+home.bedding_laundry,laundry basket,szennyestartó
+home.bedding_laundry,fabric softener,öblítő
+home.bedding_laundry,stain,folt
+home.bedding_laundry,dryer,szárítógép
+home.bedding_laundry,folded clothes,összehajtogatott ruha
+home.bedding_laundry,bed cover,ágytakaró
+home.bedding_laundry,prayer mat,imaszőnyeg
+home.cooking_tools,pot,fazék
+home.cooking_tools,pan,lábas
+home.cooking_tools,frying pan,serpenyő
+home.cooking_tools,kettle,vízforraló
+home.cooking_tools,ladle,merőkanál
+home.cooking_tools,spatula,spatula
+home.cooking_tools,whisk,habverő
+home.cooking_tools,grater,reszelő
+home.cooking_tools,colander,tésztaszűrő
+home.cooking_tools,cutting board,vágódeszka
+home.cooking_tools,rolling pin,sodrófa
+home.cooking_tools,measuring cup,mérőpohár
+home.cooking_tools,pressure cooker,kukta
+home.cooking_tools,teapot,teáskanna
+home.cooking_tools,tongs,konyhai fogó
+home.cooking_tools,peeler,hámozó
+home.cooking_tools,baking tray,tepsi
+home.cooking_tools,lid,fedő
+home.cooking_tools,mortar and pestle,mozsár
+home.cooking_tools,oven mitt,edényfogó kesztyű
+home.cooking_tools,blender,turmixgép
+home.cooking_tools,strainer,szita
+home.cooking_tools,apron,kötény
+home.doors_windows,door,ajtó
+home.doors_windows,window,ablak
+home.doors_windows,handle,kilincs
+home.doors_windows,lock,zár
+home.doors_windows,key,kulcs
+home.doors_windows,doorbell,ajtócsengő
+home.doors_windows,hinge,zsanér
+home.doors_windows,gate,kapu
+home.doors_windows,glass,üveg
+home.doors_windows,curtain rod,karnis
+home.doors_windows,shutter,redőny
+home.doors_windows,doorway,ajtónyílás
+home.doors_windows,frame,keret
+home.doors_windows,screen door,szúnyogháló
+home.doors_windows,blinds,reluxa
+home.doors_windows,peephole,kukucskáló
+home.doors_windows,latch,retesz
+home.doors_windows,knock,kopogás
+home.decor_light,lamp,lámpa
+home.decor_light,light bulb,izzó
+home.decor_light,chandelier,csillár
+home.decor_light,candle,gyertya
+home.decor_light,vase,váza
+home.decor_light,picture frame,képkeret
+home.decor_light,painting,festmény
+home.decor_light,wallpaper,tapéta
+home.decor_light,clock,óra
+home.decor_light,rug,kisszőnyeg
+home.decor_light,flower pot,virágcserép
+home.decor_light,night light,éjjeli lámpa
+home.decor_light,lantern,lámpás
+home.decor_light,shade,lámpaernyő
+home.decor_light,ornament,dísztárgy
+home.decor_light,sunlight,napfény
+home.decor_light,shadow,árnyék
+home.decor_light,bright,fényes
+home.decor_light,dim,homályos
+life.drinks,water,víz
+life.drinks,juice,gyümölcslé
+life.drinks,tea,tea
+life.drinks,coffee,kávé
+life.drinks,milk,tej
+life.drinks,lemonade,limonádé
+life.drinks,orange juice,narancslé
+life.drinks,apple juice,almalé
+life.drinks,mineral water,ásványvíz
+life.drinks,sparkling water,szénsavas víz
+life.drinks,soda,üdítő
+life.drinks,smoothie,smoothie
+life.drinks,milkshake,tejshake
+life.drinks,green tea,zöld tea
+life.drinks,mint tea,mentatea
+life.drinks,hot chocolate,forró csokoládé
+life.drinks,buttermilk,író
+life.drinks,yogurt drink,joghurtital
+life.drinks,coconut water,kókuszvíz
+life.drinks,pomegranate juice,gránátalmalé
+life.drinks,carrot juice,répalé
+life.drinks,ice,jég
+life.drinks,cold drink,hideg ital
+life.drinks,hot drink,meleg ital
+life.drinks,thirsty,szomjas
+life.dairy_bakery,bread,kenyér
+life.dairy_bakery,butter,vaj
+life.dairy_bakery,cheese,sajt
+life.dairy_bakery,yogurt,joghurt
+life.dairy_bakery,cream,tejszín
+life.dairy_bakery,cake,torta
+life.dairy_bakery,biscuit,keksz
+life.dairy_bakery,toast,pirítós
+life.dairy_bakery,bun,zsemle
+life.dairy_bakery,croissant,croissant
+life.dairy_bakery,flour,liszt
+life.dairy_bakery,dough,tészta
+life.dairy_bakery,bakery,pékség
+life.dairy_bakery,pie,pite
+life.dairy_bakery,muffin,muffin
+life.dairy_bakery,baguette,bagett
+life.dairy_bakery,flatbread,lapos kenyér
+life.dairy_bakery,fresh cheese,túró
+life.dairy_bakery,ghee,ghí
+life.dairy_bakery,cream cheese,krémsajt
+life.dairy_bakery,sliced bread,szeletelt kenyér
+life.dairy_bakery,whole wheat bread,teljes kiőrlésű kenyér
+life.dairy_bakery,egg,tojás
+life.dairy_bakery,baked,sütött
+life.meat_fish,chicken,csirke
+life.meat_fish,beef,marhahús
+life.meat_fish,lamb,bárányhús
+life.meat_fish,mutton,birkahús
+life.meat_fish,fish,hal
+life.meat_fish,shrimp,garnélarák
+life.meat_fish,tuna,tonhal
+life.meat_fish,salmon,lazac
+life.meat_fish,minced meat,darált hús
+life.meat_fish,meatball,húsgolyó
+life.meat_fish,kebab,kebab
+life.meat_fish,grilled chicken,grillcsirke
+life.meat_fish,roast,sült hús
+life.meat_fish,steak,steak
+life.meat_fish,liver,máj
+life.meat_fish,turkey,pulyka
+life.meat_fish,sardine,szardínia
+life.meat_fish,crab,rák
+life.meat_fish,fish fillet,halfilé
+life.meat_fish,bone broth,csontleves
+life.meat_fish,halal meat,halal hús
+life.meat_fish,fresh fish,friss hal
+life.meat_fish,frozen meat,fagyasztott hús
+life.meat_fish,butcher,hentes
+life.sweets_snacks,chocolate,csokoládé
+life.sweets_snacks,candy,cukorka
+life.sweets_snacks,ice cream,fagylalt
+life.sweets_snacks,cookie,süti
+life.sweets_snacks,chips,chips
+life.sweets_snacks,popcorn,pattogatott kukorica
+life.sweets_snacks,nuts,diófélék
+life.sweets_snacks,almond,mandula
+life.sweets_snacks,peanut,földimogyoró
+life.sweets_snacks,cashew,kesudió
+life.sweets_snacks,raisin,mazsola
+life.sweets_snacks,dates,datolya
+life.sweets_snacks,honey,méz
+life.sweets_snacks,jam,lekvár
+life.sweets_snacks,pudding,puding
+life.sweets_snacks,sweet,édesség
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,fánk
+life.sweets_snacks,dried fruit,szárított gyümölcs
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,palacsinta
+life.sweets_snacks,snack,nasi
+life.sweets_snacks,sugar,cukor
+life.sweets_snacks,sweetness,édes íz
+life.sweets_snacks,dessert,desszert
+life.cooking_methods,boil,forral
+life.cooking_methods,fry,olajban süt
+life.cooking_methods,bake,sütőben süt
+life.cooking_methods,grill,grillez
+life.cooking_methods,steam,gőzöl
+life.cooking_methods,roast,
+life.cooking_methods,stir,kavar
+life.cooking_methods,chop,apróra vág
+life.cooking_methods,slice,szeletel
+life.cooking_methods,peel,hámoz
+life.cooking_methods,mix,összekever
+life.cooking_methods,knead,gyúr
+life.cooking_methods,pour,önt
+life.cooking_methods,season,fűszerez
+life.cooking_methods,wash vegetables,zöldséget mos
+life.cooking_methods,cook,főz
+life.cooking_methods,heat,melegít
+life.cooking_methods,cool down,lehűl
+life.cooking_methods,taste,megkóstol
+life.cooking_methods,serve,felszolgál
+life.cooking_methods,stew,pörkölt
+life.cooking_methods,sprinkle,megszór
+life.cooking_methods,cut into cubes,kockára vág
+life.cooking_methods,cooked,főtt
+life.restaurant,restaurant,étterem
+life.restaurant,menu,étlap
+life.restaurant,waiter,pincér
+life.restaurant,bill,számla
+life.restaurant,table for two,asztal két főre
+life.restaurant,order,rendelés
+life.restaurant,breakfast,reggeli
+life.restaurant,lunch,ebéd
+life.restaurant,dinner,vacsora
+life.restaurant,starter,előétel
+life.restaurant,main course,főétel
+life.restaurant,tip,borravaló
+life.restaurant,napkin,szalvéta
+life.restaurant,plate,tányér
+life.restaurant,fork,villa
+life.restaurant,spoon,kanál
+life.restaurant,knife,kés
+life.restaurant,cup,csésze
+life.restaurant,bowl,tál
+life.restaurant,reservation,foglalás
+life.restaurant,delicious,finom
+life.restaurant,hungry,éhes
+life.restaurant,full,jóllakott
+life.restaurant,takeaway,elvitelre
+life.restaurant,chef,séf
+life.personal_care,soap,szappan
+life.personal_care,shampoo,sampon
+life.personal_care,toothbrush,fogkefe
+life.personal_care,toothpaste,fogkrém
+life.personal_care,towel,törölköző
+life.personal_care,comb,fésű
+life.personal_care,razor,borotva
+life.personal_care,perfume,parfüm
+life.personal_care,lotion,testápoló
+life.personal_care,sunscreen,fényvédő
+life.personal_care,nail clipper,körömcsipesz
+life.personal_care,tissue,papírzsebkendő
+life.personal_care,deodorant,dezodor
+life.personal_care,hair oil,hajolaj
+life.personal_care,cotton,vatta
+life.personal_care,mouthwash,szájvíz
+life.personal_care,miswak,
+life.personal_care,face wash,arclemosó
+life.personal_care,hand wash,kézmosó szappan
+life.personal_care,bath,fürdés
+life.personal_care,haircut,hajvágás
+life.personal_care,beard,szakáll
+life.personal_care,clean hands,tiszta kezek
+life.personal_care,hygiene,higiénia
+life.personal_care,mirror,tükör
+life.medical,medicine,gyógyszer
+life.medical,tablet,tabletta
+life.medical,syrup,szirup
+life.medical,injection,injekció
+life.medical,bandage,kötés
+life.medical,thermometer,lázmérő
+life.medical,fever,láz
+life.medical,cough,köhögés
+life.medical,cold,megfázás
+life.medical,headache,fejfájás
+life.medical,stomachache,gyomorfájás
+life.medical,toothache,fogfájás
+life.medical,pain,fájdalom
+life.medical,wound,seb
+life.medical,first aid,elsősegély
+life.medical,ambulance,mentő
+life.medical,pharmacy,gyógyszertár
+life.medical,nurse,ápoló
+life.medical,dentist,fogorvos
+life.medical,patient,beteg
+life.medical,prescription,recept
+life.medical,surgery,műtét
+life.medical,recovery,felépülés
+life.medical,healthy,egészséges
+life.personality,kind,kedves
+life.personality,honest,őszinte
+life.personality,brave,bátor
+life.personality,patient,türelmes
+life.personality,polite,udvarias
+life.personality,generous,nagylelkű
+life.personality,funny,vicces
+life.personality,smart,okos
+life.personality,shy,félénk
+life.personality,lazy,lusta
+life.personality,hardworking,szorgalmas
+life.personality,calm,nyugodt
+life.personality,curious,kíváncsi
+life.personality,careful,óvatos
+life.personality,creative,kreatív
+life.personality,modest,szerény
+life.personality,trustworthy,megbízható
+life.personality,friendly,barátságos
+life.personality,determined,elszánt
+life.personality,grateful,hálás
+life.personality,stubborn,makacs
+life.personality,responsible,felelősségteljes
+life.personality,selfish,önző
+life.personality,cheerful,vidám
+life.relationships,friend,barát
+life.relationships,neighbor,szomszéd
+life.relationships,colleague,kolléga
+life.relationships,classmate,osztálytárs
+life.relationships,teacher,tanár
+life.relationships,guest,vendég
+life.relationships,host,házigazda
+life.relationships,relative,rokon
+life.relationships,cousin,unokatestvér
+life.relationships,uncle,nagybácsi
+life.relationships,aunt,nagynéni
+life.relationships,grandfather,nagyapa
+life.relationships,grandmother,nagymama
+life.relationships,nephew,unokaöcs
+life.relationships,niece,unokahúg
+life.relationships,twin,iker
+life.relationships,husband,férj
+life.relationships,wife,feleség
+life.relationships,in-laws,após és anyós
+life.relationships,stranger,idegen
+life.relationships,community,közösség
+life.relationships,trust,bizalom
+life.relationships,help,segítség
+life.relationships,visit,látogatás
+life.relationships,promise,ígéret
+life.shopping,shop,bolt
+life.shopping,market,piac
+life.shopping,supermarket,szupermarket
+life.shopping,price,ár
+life.shopping,discount,kedvezmény
+life.shopping,cash,készpénz
+life.shopping,credit card,bankkártya
+life.shopping,receipt,nyugta
+life.shopping,basket,kosár
+life.shopping,shopping cart,bevásárlókocsi
+life.shopping,cashier,pénztáros
+life.shopping,customer,vásárló
+life.shopping,seller,eladó
+life.shopping,buy,vásárol
+life.shopping,sell,elad
+life.shopping,pay,fizet
+life.shopping,change,visszajáró
+life.shopping,expensive,drága
+life.shopping,cheap,olcsó
+life.shopping,size,méret
+life.shopping,fit,passzol
+life.shopping,bag,táska
+life.shopping,shopping list,bevásárlólista
+life.shopping,open,nyitva
+life.shopping,closed,zárva
+life.hobbies,reading,olvasás
+life.hobbies,drawing,rajzolás
+life.hobbies,painting,festés
+life.hobbies,photography,fényképezés
+life.hobbies,gardening,kertészkedés
+life.hobbies,cooking,főzés
+life.hobbies,fishing,horgászat
+life.hobbies,hiking,túrázás
+life.hobbies,cycling,kerékpározás
+life.hobbies,swimming,úszás
+life.hobbies,chess,sakk
+life.hobbies,puzzle,kirakós
+life.hobbies,collecting,gyűjtés
+life.hobbies,knitting,kötés
+life.hobbies,sewing,varrás
+life.hobbies,writing,írás
+life.hobbies,calligraphy,kalligráfia
+life.hobbies,travel,utazás
+life.hobbies,camping,kempingezés
+life.hobbies,football,labdarúgás
+life.hobbies,cricket,krikett
+life.hobbies,badminton,tollaslabda
+life.hobbies,volunteering,önkéntesség
+life.hobbies,learning,tanulás
+life.kids_play,toy,játék
+life.kids_play,ball,labda
+life.kids_play,doll,baba
+life.kids_play,puzzle piece,puzzle-darab
+life.kids_play,building blocks,építőkocka
+life.kids_play,slide,csúszda
+life.kids_play,swing,hinta
+life.kids_play,playground,játszótér
+life.kids_play,kite,sárkány
+life.kids_play,balloon,lufi
+life.kids_play,crayon,zsírkréta
+life.kids_play,coloring book,kifestő
+life.kids_play,story,mese
+life.kids_play,hide and seek,bújócska
+life.kids_play,jump rope,ugrókötél
+life.kids_play,marbles,golyó
+life.kids_play,toy car,játékautó
+life.kids_play,sandbox,homokozó
+life.kids_play,bicycle,kerékpár
+life.kids_play,play,játszik
+life.kids_play,laugh,nevet
+life.kids_play,race,verseny
+life.kids_play,game,játszma
+life.kids_play,team,csapat
+life.appearance,tall,magas
+life.appearance,short,alacsony
+life.appearance,thin,sovány
+life.appearance,strong,erős
+life.appearance,young,fiatal
+life.appearance,old,öreg
+life.appearance,beautiful,szép
+life.appearance,handsome,jóképű
+life.appearance,neat,rendezett
+life.appearance,black hair,fekete haj
+life.appearance,long hair,hosszú haj
+life.appearance,curly hair,göndör haj
+life.appearance,brown eyes,barna szem
+life.appearance,smile,mosoly
+life.appearance,glasses,szemüveg
+life.appearance,hat,kalap
+life.appearance,scarf,sál
+life.appearance,clean clothes,tiszta ruha
+life.appearance,pale,sápadt
+life.appearance,tanned,lebarnult
+life.appearance,wrinkle,ránc
+life.appearance,face,arc
+life.appearance,height,magasság
+life.appearance,weight,súly
+life.senses,sight,látás
+life.senses,hearing,hallás
+life.senses,smell,szaglás
+life.senses,taste,ízlelés
+life.senses,touch,tapintás
+life.senses,see,lát
+life.senses,hear,hall
+life.senses,feel,érez
+life.senses,loud noise,hangos zaj
+life.senses,silence,csend
+life.senses,sweet taste,édes íz
+life.senses,bitter,keserű
+life.senses,salty,sós
+life.senses,sour taste,savanyú íz
+life.senses,soft,puha
+life.senses,rough,érdes
+life.senses,smooth,sima
+life.senses,hot,forró
+life.senses,cold,hideg
+life.senses,fragrant,illatos
+life.senses,bright light,erős fény
+life.senses,sound,hang
+life.senses,color,szín
+life.senses,blurry,elmosódott
+study.subjects,mathematics,matematika
+study.subjects,science,természettudomány
+study.subjects,physics,fizika
+study.subjects,chemistry,kémia
+study.subjects,biology,biológia
+study.subjects,history,történelem
+study.subjects,geography,földrajz
+study.subjects,language,nyelv
+study.subjects,literature,irodalom
+study.subjects,grammar,nyelvtan
+study.subjects,art,művészet
+study.subjects,physical education,testnevelés
+study.subjects,computer science,informatika
+study.subjects,economics,közgazdaságtan
+study.subjects,philosophy,filozófia
+study.subjects,psychology,pszichológia
+study.subjects,medicine,orvostudomány
+study.subjects,engineering,mérnöki tudomány
+study.subjects,law,jog
+study.subjects,astronomy,csillagászat
+study.subjects,handwriting,kézírás
+study.subjects,reading,olvasás
+study.subjects,spelling,helyesírás
+study.subjects,subject,tantárgy
+study.math,number,szám
+study.math,addition,összeadás
+study.math,subtraction,kivonás
+study.math,multiplication,szorzás
+study.math,division,osztás
+study.math,fraction,tört
+study.math,decimal,tizedes tört
+study.math,percentage,százalék
+study.math,equation,egyenlet
+study.math,angle,szög
+study.math,triangle,háromszög
+study.math,square,négyzet
+study.math,circle,kör
+study.math,rectangle,téglalap
+study.math,line,vonal
+study.math,area,terület
+study.math,perimeter,kerület
+study.math,volume,térfogat
+study.math,average,átlag
+study.math,zero,nulla
+study.math,even number,páros szám
+study.math,odd number,páratlan szám
+study.math,total,összeg
+study.math,calculate,kiszámol
+study.science_lab,experiment,kísérlet
+study.science_lab,microscope,mikroszkóp
+study.science_lab,test tube,kémcső
+study.science_lab,beaker,főzőpohár
+study.science_lab,magnet,mágnes
+study.science_lab,atom,atom
+study.science_lab,molecule,molekula
+study.science_lab,energy,energia
+study.science_lab,force,erő
+study.science_lab,gravity,gravitáció
+study.science_lab,electricity,elektromosság
+study.science_lab,circuit,áramkör
+study.science_lab,temperature,hőmérséklet
+study.science_lab,measurement,mérés
+study.science_lab,scale,skála
+study.science_lab,result,eredmény
+study.science_lab,hypothesis,hipotézis
+study.science_lab,observation,megfigyelés
+study.science_lab,liquid,folyadék
+study.science_lab,solid,szilárd anyag
+study.science_lab,gas,gáz
+study.science_lab,oxygen,oxigén
+study.science_lab,cell,sejt
+study.science_lab,laboratory,laboratórium
+study.computing,program,program
+study.computing,software,szoftver
+study.computing,hardware,hardver
+study.computing,file,fájl
+study.computing,folder,mappa
+study.computing,password,jelszó
+study.computing,internet,internet
+study.computing,website,weboldal
+study.computing,email,e-mail
+study.computing,download,letöltés
+study.computing,upload,feltöltés
+study.computing,search,keresés
+study.computing,click,kattintás
+study.computing,data,adat
+study.computing,code,kód
+study.computing,application,alkalmazás
+study.computing,network,hálózat
+study.computing,virus,vírus
+study.computing,backup,biztonsági mentés
+study.computing,update,frissítés
+study.computing,account,fiók
+study.computing,link,hivatkozás
+study.computing,save,mentés
+study.computing,delete,törlés
+study.phone_comm,phone call,telefonhívás
+study.phone_comm,message,üzenet
+study.phone_comm,text message,szöveges üzenet
+study.phone_comm,contact,névjegy
+study.phone_comm,phone number,telefonszám
+study.phone_comm,signal,jel
+study.phone_comm,voicemail,hangposta
+study.phone_comm,video call,videóhívás
+study.phone_comm,ring,csöng
+study.phone_comm,answer the phone,felveszi a telefont
+study.phone_comm,hang up,leteszi a telefont
+study.phone_comm,busy line,foglalt vonal
+study.phone_comm,wrong number,téves szám
+study.phone_comm,speak slowly,beszélj lassan
+study.phone_comm,repeat please,"ismételd meg, kérlek"
+study.phone_comm,call back,visszahív
+study.phone_comm,leave a message,üzenetet hagy
+study.phone_comm,send,küld
+study.phone_comm,receive,kap
+study.phone_comm,attachment,melléklet
+study.phone_comm,reply,válasz
+study.phone_comm,forward,továbbít
+study.phone_comm,notification,értesítés
+study.phone_comm,online,online
+study.adverbs,always,mindig
+study.adverbs,never,soha
+study.adverbs,sometimes,néha
+study.adverbs,often,gyakran
+study.adverbs,usually,általában
+study.adverbs,rarely,ritkán
+study.adverbs,now,most
+study.adverbs,soon,hamarosan
+study.adverbs,already,már
+study.adverbs,yet,még
+study.adverbs,again,újra
+study.adverbs,together,együtt
+study.adverbs,quickly,gyorsan
+study.adverbs,slowly,lassan
+study.adverbs,carefully,óvatosan
+study.adverbs,well,jól
+study.adverbs,very,nagyon
+study.adverbs,too,túl
+study.adverbs,almost,majdnem
+study.adverbs,only,csak
+study.adverbs,here,itt
+study.adverbs,there,ott
+study.adverbs,everywhere,mindenhol
+study.adverbs,today,ma
+study.adverbs,tomorrow,holnap
+study.adverbs,yesterday,tegnap
+study.prepositions,in,-ban/-ben
+study.prepositions,on,-on/-en/-ön
+study.prepositions,under,alatt
+study.prepositions,above,fölött
+study.prepositions,between,között
+study.prepositions,behind,mögött
+study.prepositions,in front of,előtt
+study.prepositions,next to,mellett
+study.prepositions,near,közel
+study.prepositions,inside,belül
+study.prepositions,outside,kívül
+study.prepositions,with,-val/-vel
+study.prepositions,without,nélkül
+study.prepositions,from,-tól/-től
+study.prepositions,to,-hoz/-hez/-höz
+study.prepositions,for,számára
+study.prepositions,about,-ról/-ről
+study.prepositions,before,azelőtt
+study.prepositions,after,után
+study.prepositions,during,során
+study.prepositions,until,-ig
+study.prepositions,across,keresztül
+study.prepositions,through,át
+study.prepositions,towards,felé
+study.prepositions,around,körül
+study.verbs_motion,go,megy
+study.verbs_motion,come,jön
+study.verbs_motion,walk,sétál
+study.verbs_motion,run,fut
+study.verbs_motion,jump,ugrik
+study.verbs_motion,climb,mászik
+study.verbs_motion,enter,belép
+study.verbs_motion,leave,elmegy
+study.verbs_motion,arrive,megérkezik
+study.verbs_motion,return,visszatér
+study.verbs_motion,turn,fordul
+study.verbs_motion,stop,megáll
+study.verbs_motion,follow,követ
+study.verbs_motion,go across,átkel
+study.verbs_motion,fall,esik
+study.verbs_motion,rise,emelkedik
+study.verbs_motion,move,mozog
+study.verbs_motion,travel,utazik
+study.verbs_motion,fly,repül
+study.verbs_motion,swim,úszik
+study.verbs_motion,ride,lovagol
+study.verbs_motion,drive,vezet
+study.verbs_motion,carry,visz
+study.verbs_motion,push,tol
+study.verbs_motion,pull,húz
+study.verbs_mind,think,gondolkodik
+study.verbs_mind,know,tud
+study.verbs_mind,understand,ért
+study.verbs_mind,remember,emlékszik
+study.verbs_mind,forget,elfelejt
+study.verbs_mind,believe,hisz
+study.verbs_mind,decide,eldönt
+study.verbs_mind,imagine,elképzel
+study.verbs_mind,learn,tanul
+study.verbs_mind,wonder,elgondolkodik
+study.verbs_mind,guess,megtippel
+study.verbs_mind,doubt,kételkedik
+study.verbs_mind,hope,remél
+study.verbs_mind,want,akar
+study.verbs_mind,need,szüksége van
+study.verbs_mind,like,szeret
+study.verbs_mind,prefer,jobban szeret
+study.verbs_mind,choose,választ
+study.verbs_mind,agree,egyetért
+study.verbs_mind,disagree,nem ért egyet
+study.verbs_mind,focus,összpontosít
+study.verbs_mind,notice,észrevesz
+study.verbs_mind,realize,rájön
+study.verbs_mind,consider,megfontol
+study.business,company,cég
+study.business,manager,vezető
+study.business,employee,alkalmazott
+study.business,salary,fizetés
+study.business,contract,szerződés
+study.business,customer service,ügyfélszolgálat
+study.business,profit,nyereség
+study.business,price list,árlista
+study.business,invoice,számla
+study.business,meeting room,tárgyaló
+study.business,project,projekt
+study.business,deadline,határidő
+study.business,budget,költségvetés
+study.business,client,ügyfél
+study.business,partner,partner
+study.business,market,piac
+study.business,product,termék
+study.business,service,szolgáltatás
+study.business,report,jelentés
+study.business,goal,cél
+study.business,team leader,csoportvezető
+study.business,interview,állásinterjú
+study.business,resume,önéletrajz
+study.business,trade,kereskedelem
+study.documents,document,dokumentum
+study.documents,form,űrlap
+study.documents,signature,aláírás
+study.documents,passport,útlevél
+study.documents,identity card,személyi igazolvány
+study.documents,certificate,bizonyítvány
+study.documents,letter,levél
+study.documents,envelope,boríték
+study.documents,stamp,bélyeg
+study.documents,copy,másolat
+study.documents,original,eredeti
+study.documents,application form,jelentkezési lap
+study.documents,address,cím
+study.documents,year of birth,születési év
+study.documents,name,név
+study.documents,page,oldal
+study.documents,folder,mappa
+study.documents,paper,papír
+study.documents,pen,toll
+study.documents,print,nyomtat
+study.documents,scan,szkennel
+study.documents,fill in,kitölt
+study.documents,sign,aláír
+study.documents,file,fájl
+study.media_news,news,hírek
+study.media_news,newspaper,újság
+study.media_news,magazine,magazin
+study.media_news,radio,rádió
+study.media_news,television channel,tévécsatorna
+study.media_news,headline,főcím
+study.media_news,article,cikk
+study.media_news,report,tudósítás
+study.media_news,journalist,újságíró
+study.media_news,interview,interjú
+study.media_news,documentary,dokumentumfilm
+study.media_news,weather forecast,időjárás-előrejelzés
+study.media_news,advertisement,reklám
+study.media_news,source,forrás
+study.media_news,fact,tény
+study.media_news,opinion,vélemény
+study.media_news,channel,csatorna
+study.media_news,podcast,podcast
+study.media_news,video,videó
+study.media_news,photo,fotó
+study.media_news,subscribe,feliratkozik
+study.media_news,publish,közzétesz
+study.media_news,read the news,híreket olvas
+study.media_news,watch,néz
+study.media_news,broadcast,sugároz
+study.language_learning,word,szó
+study.language_learning,sentence,mondat
+study.language_learning,letter,betű
+study.language_learning,alphabet,ábécé
+study.language_learning,pronunciation,kiejtés
+study.language_learning,meaning,jelentés
+study.language_learning,translation,fordítás
+study.language_learning,dictionary,szótár
+study.language_learning,vocabulary,szókincs
+study.language_learning,conversation,beszélgetés
+study.language_learning,question,kérdés
+study.language_learning,answer,válasz
+study.language_learning,example,példa
+study.language_learning,mistake,hiba
+study.language_learning,correct,javít
+study.language_learning,practice,gyakorlás
+study.language_learning,lesson,lecke
+study.language_learning,accent,akcentus
+study.language_learning,native speaker,anyanyelvi beszélő
+study.language_learning,fluent,folyékony
+study.language_learning,beginner,kezdő
+study.language_learning,advanced,haladó
+study.language_learning,memorize,megtanul
+study.language_learning,review,átismétel
+study.exams_study,exam,vizsga
+study.exams_study,test,teszt
+study.exams_study,grade,jegy
+study.exams_study,pass,átmegy
+study.exams_study,fail,megbukik
+study.exams_study,homework,házi feladat
+study.exams_study,notebook,füzet
+study.exams_study,textbook,tankönyv
+study.exams_study,timetable,órarend
+study.exams_study,schedule,menetrend
+study.exams_study,revision,ismétlés
+study.exams_study,score,pontszám
+study.exams_study,diploma,oklevél
+study.exams_study,degree,diploma
+study.exams_study,scholarship,ösztöndíj
+study.exams_study,semester,félév
+study.exams_study,lecture,előadás
+study.exams_study,library,könyvtár
+study.exams_study,student,diák
+study.exams_study,university,egyetem
+study.exams_study,school,iskola
+study.exams_study,research,kutatás
+study.exams_study,knowledge,tudás
+study.exams_study,concentrate,koncentrál
+study.quantities,a lot,sok
+study.quantities,a little,egy kicsit
+study.quantities,many,számos
+study.quantities,few,kevés
+study.quantities,some,néhány
+study.quantities,all,mind
+study.quantities,none,egyik sem
+study.quantities,half,fél
+study.quantities,quarter,negyed
+study.quantities,double,dupla
+study.quantities,pair,pár
+study.quantities,dozen,tucat
+study.quantities,hundred,száz
+study.quantities,thousand,ezer
+study.quantities,million,millió
+study.quantities,kilogram,kilogramm
+study.quantities,gram,gramm
+study.quantities,liter,liter
+study.quantities,meter,méter
+study.quantities,kilometer,kilométer
+study.quantities,centimeter,centiméter
+study.quantities,piece,darab
+study.quantities,bunch,csokor
+study.quantities,enough,elég
+study.quantities,more,több
+study.quantities,less,kevesebb
+study.calendar,day,nap
+study.calendar,week,hét
+study.calendar,month,hónap
+study.calendar,year,év
+study.calendar,Monday,hétfő
+study.calendar,Tuesday,kedd
+study.calendar,Wednesday,szerda
+study.calendar,Thursday,csütörtök
+study.calendar,Friday,péntek
+study.calendar,Saturday,szombat
+study.calendar,Sunday,vasárnap
+study.calendar,weekend,hétvége
+study.calendar,January,január
+study.calendar,February,február
+study.calendar,March,március
+study.calendar,April,április
+study.calendar,May,május
+study.calendar,June,június
+study.calendar,July,július
+study.calendar,August,augusztus
+study.calendar,September,szeptember
+study.calendar,October,október
+study.calendar,November,november
+study.calendar,December,december
+study.calendar,season,évszak
+study.calendar,spring,tavasz
+study.calendar,summer,nyár
+study.calendar,autumn,ősz
+study.calendar,winter,tél
+study.calendar,hour,óra
+study.calendar,minute,perc
+study.calendar,second,másodperc
+study.calendar,noon,dél
+study.calendar,midnight,éjfél
+study.calendar,calendar,naptár
+study.calendar,day of the month,dátum
+study.calendar,holiday,ünnep
+study.calendar,Ramadan,ramadán
+study.calendar,Eid,bajram
+world.geography,mountain,hegy
+world.geography,hill,domb
+world.geography,valley,völgy
+world.geography,river,folyó
+world.geography,lake,tó
+world.geography,sea,tenger
+world.geography,ocean,óceán
+world.geography,island,sziget
+world.geography,desert,sivatag
+world.geography,forest,erdő
+world.geography,plain,síkság
+world.geography,plateau,fennsík
+world.geography,coast,tengerpart
+world.geography,beach,strand
+world.geography,waterfall,vízesés
+world.geography,volcano,vulkán
+world.geography,cave,barlang
+world.geography,map,térkép
+world.geography,continent,kontinens
+world.geography,north,észak
+world.geography,south,dél
+world.geography,east,kelet
+world.geography,west,nyugat
+world.geography,globe,földgömb
+world.water_sea,wave,hullám
+world.water_sea,tide,dagály
+world.water_sea,salt water,sós víz
+world.water_sea,fresh water,édesvíz
+world.water_sea,spring,forrás
+world.water_sea,well,kút
+world.water_sea,pond,tavacska
+world.water_sea,stream,patak
+world.water_sea,rain,eső
+world.water_sea,flood,árvíz
+world.water_sea,dam,gát
+world.water_sea,bay,öböl
+world.water_sea,harbor,kikötő
+world.water_sea,boat,csónak
+world.water_sea,ship,hajó
+world.water_sea,sail,vitorla
+world.water_sea,anchor,horgony
+world.water_sea,lighthouse,világítótorony
+world.water_sea,shell,kagyló
+world.water_sea,coral,korall
+world.water_sea,sand,homok
+world.water_sea,deep,mély
+world.water_sea,shallow,sekély
+world.water_sea,drop,csepp
+world.countries,country,ország
+world.countries,capital,főváros
+world.countries,flag,zászló
+world.countries,border,határ
+world.countries,citizen,állampolgár
+world.countries,nationality,nemzetiség
+world.countries,Saudi Arabia,Szaúd-Arábia
+world.countries,Egypt,Egyiptom
+world.countries,Jordan,Jordánia
+world.countries,Syria,Szíria
+world.countries,Iraq,Irak
+world.countries,Turkey,Törökország
+world.countries,Iran,Irán
+world.countries,India,India
+world.countries,Pakistan,Pakisztán
+world.countries,Bangladesh,Banglades
+world.countries,China,Kína
+world.countries,Japan,Japán
+world.countries,Indonesia,Indonézia
+world.countries,Malaysia,Malajzia
+world.countries,Russia,Oroszország
+world.countries,Germany,Németország
+world.countries,France,Franciaország
+world.countries,Spain,Spanyolország
+world.countries,Italy,Olaszország
+world.countries,United Kingdom,Egyesült Királyság
+world.countries,United States,Egyesült Államok
+world.countries,Canada,Kanada
+world.countries,Brazil,Brazília
+world.countries,Nigeria,Nigéria
+world.countries,Morocco,Marokkó
+world.countries,Australia,Ausztrália
+world.plants_trees,tree,fa
+world.plants_trees,flower,virág
+world.plants_trees,rose,rózsa
+world.plants_trees,grass,fű
+world.plants_trees,leaf,levél
+world.plants_trees,branch,ág
+world.plants_trees,root,gyökér
+world.plants_trees,seed,mag
+world.plants_trees,trunk,törzs
+world.plants_trees,bush,bokor
+world.plants_trees,palm tree,pálmafa
+world.plants_trees,olive tree,olajfa
+world.plants_trees,oak,tölgy
+world.plants_trees,pine,fenyő
+world.plants_trees,bamboo,bambusz
+world.plants_trees,cactus,kaktusz
+world.plants_trees,moss,moha
+world.plants_trees,petal,szirom
+world.plants_trees,fruit tree,gyümölcsfa
+world.plants_trees,mango tree,mangófa
+world.plants_trees,banana tree,banánfa
+world.plants_trees,bloom,virágzik
+world.plants_trees,grow,nő
+world.plants_trees,plant,növény
+world.farm,farm,gazdaság
+world.farm,farmer,gazda
+world.farm,field,mező
+world.farm,crop,termés
+world.farm,harvest,betakarítás
+world.farm,plow,szánt
+world.farm,tractor,traktor
+world.farm,barn,pajta
+world.farm,irrigation,öntözés
+world.farm,wheat,búza
+world.farm,rice,rizs
+world.farm,corn,kukorica
+world.farm,barley,árpa
+world.farm,orchard,gyümölcsös
+world.farm,greenhouse,üvegház
+world.farm,fertilizer,műtrágya
+world.farm,soil,talaj
+world.farm,scarecrow,madárijesztő
+world.farm,well water,kútvíz
+world.farm,hay,széna
+world.farm,sheep,juh
+world.farm,cow,tehén
+world.farm,goat,kecske
+world.farm,chicken,tyúk
+world.space,sun,nap
+world.space,moon,hold
+world.space,star,csillag
+world.space,planet,bolygó
+world.space,earth,Föld
+world.space,Mars,Mars
+world.space,Jupiter,Jupiter
+world.space,Saturn,Szaturnusz
+world.space,galaxy,galaxis
+world.space,sky,ég
+world.space,cloud,felhő
+world.space,comet,üstökös
+world.space,rocket,rakéta
+world.space,astronaut,űrhajós
+world.space,telescope,távcső
+world.space,orbit,pálya
+world.space,eclipse,napfogyatkozás
+world.space,universe,világegyetem
+world.space,satellite,műhold
+world.space,space,világűr
+world.space,light year,fényév
+world.space,crescent moon,holdsarló
+world.space,full moon,telihold
+world.space,night sky,éjszakai égbolt
+world.environment,nature,természet
+world.environment,environment,környezet
+world.environment,pollution,szennyezés
+world.environment,recycling,újrahasznosítás
+world.environment,waste,hulladék
+world.environment,climate,éghajlat
+world.environment,energy saving,energiatakarékosság
+world.environment,solar energy,napenergia
+world.environment,wind energy,szélenergia
+world.environment,clean air,tiszta levegő
+world.environment,drought,aszály
+world.environment,earthquake,földrengés
+world.environment,storm,vihar
+world.environment,protect,véd
+world.environment,save water,vízmegtakarítás
+world.environment,plastic,műanyag
+world.environment,trash can,szemetes
+world.environment,reuse,újrahasznál
+world.environment,green,zöld
+world.environment,wildlife,vadvilág
+world.environment,natural resources,természeti erőforrások
+world.environment,planet earth,bolygónk
+world.environment,temperature rise,hőmérséklet-emelkedés
+world.environment,garbage,szemét
+world.buildings_places,house,ház
+world.buildings_places,apartment,lakás
+world.buildings_places,building,épület
+world.buildings_places,school,iskola
+world.buildings_places,hospital,kórház
+world.buildings_places,mosque,mecset
+world.buildings_places,library,könyvtár
+world.buildings_places,bank,bank
+world.buildings_places,post office,posta
+world.buildings_places,police station,rendőrség
+world.buildings_places,fire station,tűzoltóság
+world.buildings_places,market place,piactér
+world.buildings_places,park,park
+world.buildings_places,museum,múzeum
+world.buildings_places,stadium,stadion
+world.buildings_places,factory,gyár
+world.buildings_places,bakery,pékség
+world.buildings_places,pharmacy,gyógyszertár
+world.buildings_places,university,egyetem
+world.buildings_places,bridge,híd
+world.buildings_places,tower,torony
+world.buildings_places,castle,kastély
+world.buildings_places,village,falu
+world.buildings_places,city,város
+world.buildings_places,street,utca
+world.vehicles,car,autó
+world.vehicles,bus,busz
+world.vehicles,train,vonat
+world.vehicles,airplane,repülőgép
+world.vehicles,bicycle,kerékpár
+world.vehicles,motorcycle,motorkerékpár
+world.vehicles,truck,teherautó
+world.vehicles,taxi,taxi
+world.vehicles,tram,villamos
+world.vehicles,metro,metró
+world.vehicles,helicopter,helikopter
+world.vehicles,ambulance car,mentőautó
+world.vehicles,tractor,traktor
+world.vehicles,scooter,roller
+world.vehicles,rickshaw,riksa
+world.vehicles,wheel,kerék
+world.vehicles,engine,motor
+world.vehicles,fuel,üzemanyag
+world.vehicles,tire,gumiabroncs
+world.vehicles,steering wheel,kormány
+world.vehicles,seat belt,biztonsági öv
+world.vehicles,brake,fék
+world.vehicles,horn,duda
+world.vehicles,license plate,rendszámtábla
+world.airport,airport,repülőtér
+world.airport,flight,repülőút
+world.airport,ticket,jegy
+world.airport,boarding pass,beszállókártya
+world.airport,luggage,poggyász
+world.airport,suitcase,bőrönd
+world.airport,passport control,útlevél-ellenőrzés
+world.airport,customs,vám
+world.airport,gate,kapu
+world.airport,runway,kifutópálya
+world.airport,pilot,pilóta
+world.airport,passenger,utas
+world.airport,departure,indulás
+world.airport,arrival,érkezés
+world.airport,delay,késés
+world.airport,check-in,becsekkolás
+world.airport,window seat,ablak melletti ülés
+world.airport,security check,biztonsági ellenőrzés
+world.airport,visa,vízum
+world.airport,baggage claim,poggyászkiadás
+world.airport,take off,felszáll
+world.airport,land,leszáll
+world.airport,round trip,oda-vissza út
+world.airport,terminal,terminál
+world.hotel_tourism,hotel,szálloda
+world.hotel_tourism,room,szoba
+world.hotel_tourism,reception,recepció
+world.hotel_tourism,reservation,foglalás
+world.hotel_tourism,key card,kulcskártya
+world.hotel_tourism,breakfast included,reggeli az árban
+world.hotel_tourism,tourist,turista
+world.hotel_tourism,guide,idegenvezető
+world.hotel_tourism,tour,túra
+world.hotel_tourism,souvenir,szuvenír
+world.hotel_tourism,postcard,képeslap
+world.hotel_tourism,sightseeing,városnézés
+world.hotel_tourism,camera,fényképezőgép
+world.hotel_tourism,map,térkép
+world.hotel_tourism,vacation,nyaralás
+world.hotel_tourism,check out,kijelentkezés
+world.hotel_tourism,room for one,egyágyas szoba
+world.hotel_tourism,double room,kétágyas szoba
+world.hotel_tourism,towel service,törölközőszolgáltatás
+world.hotel_tourism,elevator,lift
+world.hotel_tourism,view,kilátás
+world.hotel_tourism,ancient site,ősi helyszín
+world.hotel_tourism,travel bag,utazótáska
+world.sports_fitness,exercise,testmozgás
+world.sports_fitness,run,futás
+world.sports_fitness,walk,séta
+world.sports_fitness,stretch,nyújtás
+world.sports_fitness,push-up,fekvőtámasz
+world.sports_fitness,sit-up,felülés
+world.sports_fitness,yoga,jóga
+world.sports_fitness,gym,edzőterem
+world.sports_fitness,coach,edző
+world.sports_fitness,team sport,csapatsport
+world.sports_fitness,match,mérkőzés
+world.sports_fitness,goal,gól
+world.sports_fitness,referee,játékvezető
+world.sports_fitness,winner,győztes
+world.sports_fitness,loser,vesztes
+world.sports_fitness,medal,érem
+world.sports_fitness,tennis,tenisz
+world.sports_fitness,basketball,kosárlabda
+world.sports_fitness,volleyball,röplabda
+world.sports_fitness,wrestling,birkózás
+world.sports_fitness,archery,íjászat
+world.sports_fitness,jogging,kocogás
+world.sports_fitness,sweat,izzadság
+world.sports_fitness,warm up,bemelegítés
+world.sports_fitness,fit,formában lévő
+world.professions,doctor,orvos
+world.professions,teacher,tanár
+world.professions,engineer,mérnök
+world.professions,farmer,gazdálkodó
+world.professions,driver,sofőr
+world.professions,pilot,pilóta
+world.professions,nurse,nővér
+world.professions,lawyer,ügyvéd
+world.professions,judge,bíró
+world.professions,police officer,rendőr
+world.professions,firefighter,tűzoltó
+world.professions,baker,pék
+world.professions,tailor,szabó
+world.professions,carpenter,asztalos
+world.professions,plumber,vízvezeték-szerelő
+world.professions,electrician,villanyszerelő
+world.professions,mechanic,szerelő
+world.professions,cook,szakács
+world.professions,shopkeeper,boltos
+world.professions,accountant,könyvelő
+world.professions,programmer,programozó
+world.professions,writer,író
+world.professions,artist,művész
+world.professions,scientist,tudós
+world.professions,pharmacist,gyógyszerész
+world.workplace_tools,computer desk,számítógépasztal
+world.workplace_tools,stapler,tűzőgép
+world.workplace_tools,scissors,olló
+world.workplace_tools,ruler,vonalzó
+world.workplace_tools,pencil,ceruza
+world.workplace_tools,eraser,radír
+world.workplace_tools,marker,filctoll
+world.workplace_tools,notepad,jegyzetfüzet
+world.workplace_tools,calculator,számológép
+world.workplace_tools,whiteboard,fehér tábla
+world.workplace_tools,projector,projektor
+world.workplace_tools,photocopier,fénymásoló
+world.workplace_tools,paper clip,gemkapocs
+world.workplace_tools,helmet,védősisak
+world.workplace_tools,gloves,kesztyű
+world.workplace_tools,safety glasses,védőszemüveg
+world.workplace_tools,uniform,egyenruha
+world.workplace_tools,badge,jelvény
+world.workplace_tools,forklift,targonca
+world.workplace_tools,crane,daru
+world.workplace_tools,bulldozer,buldózer
+world.workplace_tools,wheelbarrow,talicska
+world.workplace_tools,workbench,munkapad
+world.safety,danger,veszély
+world.safety,safe,biztonságos
+world.safety,careful,óvatos
+world.safety,fire,tűz
+world.safety,fire extinguisher,tűzoltó készülék
+world.safety,emergency exit,vészkijárat
+world.safety,help,segítség
+world.safety,police,rendőrség
+world.safety,warning,figyelmeztetés
+world.safety,alarm,riasztó
+world.safety,first aid kit,elsősegélydoboz
+world.safety,seat belt safety,becsatolt biztonsági öv
+world.safety,helmet safety,sisak viselése
+world.safety,crosswalk,gyalogátkelő
+world.safety,traffic light,közlekedési lámpa
+world.safety,red light,piros lámpa
+world.safety,green light,zöld lámpa
+world.safety,speed limit,sebességkorlátozás
+world.safety,accident,baleset
+world.safety,lost,eltévedt
+world.safety,slippery,csúszós
+world.safety,do not touch,ne érintse
+world.safety,no entry,belépni tilos
+world.safety,careful driving,óvatos vezetés
+world.directions,left,bal
+world.directions,right,jobb
+world.directions,straight,egyenesen
+world.directions,up,fel
+world.directions,down,le
+world.directions,here,itt
+world.directions,there,ott
+world.directions,far,messze
+world.directions,near,közel
+world.directions,corner,sarok
+world.directions,intersection,kereszteződés
+world.directions,turn left,balra fordul
+world.directions,turn right,jobbra fordul
+world.directions,go straight,egyenesen megy
+world.directions,opposite,szemben
+world.directions,beside,mellett
+world.directions,middle,közép
+world.directions,where is,hol van
+world.directions,distance,távolság
+world.directions,address,cím
+world.directions,road sign,útjelző tábla
+world.directions,map reading,térképolvasás
+world.directions,lost way,eltévedés
+world.directions,route,útvonal
+world.shapes_sizes,round,kerek
+world.shapes_sizes,square shape,négyzet alakú
+world.shapes_sizes,triangle shape,háromszög alakú
+world.shapes_sizes,oval,ovális
+world.shapes_sizes,star shape,csillag alakú
+world.shapes_sizes,straight line,egyenes vonal
+world.shapes_sizes,curve,görbe
+world.shapes_sizes,big,nagy
+world.shapes_sizes,small,kicsi
+world.shapes_sizes,huge,hatalmas
+world.shapes_sizes,tiny,apró
+world.shapes_sizes,wide,széles
+world.shapes_sizes,narrow,keskeny
+world.shapes_sizes,long,hosszú
+world.shapes_sizes,thick,vastag
+world.shapes_sizes,thin layer,vékony réteg
+world.shapes_sizes,flat,lapos
+world.shapes_sizes,deep hole,mély gödör
+world.shapes_sizes,pattern,minta
+world.shapes_sizes,striped,csíkos
+world.shapes_sizes,dotted,pöttyös
+world.shapes_sizes,size,méret
+world.shapes_sizes,shape,alak
+world.shapes_sizes,corner point,sarokpont
+world.materials,wood,faanyag
+world.materials,metal,fém
+world.materials,iron metal,vas
+world.materials,steel,acél
+world.materials,gold,arany
+world.materials,silver,ezüst
+world.materials,copper,réz
+world.materials,aluminum,alumínium
+world.materials,glass material,üveg
+world.materials,plastic material,műanyag
+world.materials,rubber,gumi
+world.materials,leather,bőr
+world.materials,cotton fabric,pamutszövet
+world.materials,wool,gyapjú
+world.materials,silk,selyem
+world.materials,paper material,papír
+world.materials,cardboard,karton
+world.materials,stone,kő
+world.materials,brick,tégla
+world.materials,cement,cement
+world.materials,clay,agyag
+world.materials,concrete,beton
+world.materials,marble,márvány
+world.materials,ceramic,kerámia
+world.wild_animals,lion,oroszlán
+world.wild_animals,tiger,tigris
+world.wild_animals,elephant,elefánt
+world.wild_animals,bear,medve
+world.wild_animals,wolf,farkas
+world.wild_animals,fox,róka
+world.wild_animals,deer,szarvas
+world.wild_animals,monkey,majom
+world.wild_animals,giraffe,zsiráf
+world.wild_animals,zebra,zebra
+world.wild_animals,camel,teve
+world.wild_animals,leopard,leopárd
+world.wild_animals,rhinoceros,orrszarvú
+world.wild_animals,hippopotamus,víziló
+world.wild_animals,crocodile,krokodil
+world.wild_animals,snake,kígyó
+world.wild_animals,turtle,teknős
+world.wild_animals,rabbit,nyúl
+world.wild_animals,squirrel,mókus
+world.wild_animals,jackal,sakál
+world.wild_animals,kangaroo,kenguru
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,gazella
+world.farm_pets,cat,macska
+world.farm_pets,dog,kutya
+world.farm_pets,horse,ló
+world.farm_pets,donkey,szamár
+world.farm_pets,cow farm,szarvasmarha
+world.farm_pets,buffalo,bivaly
+world.farm_pets,goat farm,házi kecske
+world.farm_pets,sheep farm,birka
+world.farm_pets,rooster,kakas
+world.farm_pets,duck,kacsa
+world.farm_pets,goose,liba
+world.farm_pets,pigeon,galamb
+world.farm_pets,parrot,papagáj
+world.farm_pets,fish pet,akváriumi hal
+world.farm_pets,hamster,hörcsög
+world.farm_pets,kitten,kiscica
+world.farm_pets,puppy,kiskutya
+world.farm_pets,calf,borjú
+world.farm_pets,lamb animal,bárány
+world.farm_pets,pet food,állateledel
+world.farm_pets,pet,házi kedvenc
+world.farm_pets,cage,ketrec
+world.farm_pets,leash,póráz
+world.birds_insects,bird,madár
+world.birds_insects,eagle,sas
+world.birds_insects,owl,bagoly
+world.birds_insects,sparrow,veréb
+world.birds_insects,crow,holló
+world.birds_insects,falcon,sólyom
+world.birds_insects,peacock,páva
+world.birds_insects,swan,hattyú
+world.birds_insects,ostrich,strucc
+world.birds_insects,penguin,pingvin
+world.birds_insects,bee,méh
+world.birds_insects,butterfly,pillangó
+world.birds_insects,ant,hangya
+world.birds_insects,fly,légy
+world.birds_insects,mosquito,szúnyog
+world.birds_insects,spider,pók
+world.birds_insects,beetle,bogár
+world.birds_insects,grasshopper,sáska
+world.birds_insects,dragonfly,szitakötő
+world.birds_insects,ladybug,katicabogár
+world.birds_insects,wing,szárny
+world.birds_insects,nest,fészek
+world.birds_insects,feather,toll
+world.birds_insects,beehive,méhkas
+world.sea_life,fish,halfaj
+world.sea_life,whale,bálna
+world.sea_life,dolphin,delfin
+world.sea_life,shark,cápa
+world.sea_life,octopus,polip
+world.sea_life,jellyfish,medúza
+world.sea_life,starfish,tengeri csillag
+world.sea_life,seahorse,csikóhal
+world.sea_life,crab animal,tengeri rák
+world.sea_life,lobster,homár
+world.sea_life,seal,fóka
+world.sea_life,turtle sea,tengeri teknős
+world.sea_life,clam,kagyló
+world.sea_life,seaweed,hínár
+world.sea_life,fin,uszony
+world.sea_life,scales,pikkely
+world.sea_life,gills,kopoltyú
+world.sea_life,school of fish,halraj
+life.body_health,skin,bőr
+life.body_health,lip,ajak
+life.body_health,forehead,homlok
+life.body_health,eyebrow,szemöldök
+life.body_health,eyelash,szempilla
+life.body_health,palm,tenyér
+life.body_health,fist,ököl
+life.body_health,thumb,hüvelykujj
+life.body_health,nail,köröm
+life.body_health,wrist,csukló
+life.body_health,ankle,boka
+life.body_health,toe,lábujj
+life.body_health,waist,derék
+life.body_health,throat,torok
+life.body_health,lung,tüdő
+life.body_health,kidney,vese
+life.body_health,spine,gerinc
+life.body_health,vein,véna
+life.body_health,tear,könnycsepp
+life.body_health,voice,hang
+life.relationships,man,férfi
+life.relationships,woman,nő
+life.relationships,boy,fiú
+life.relationships,girl,lány
+life.relationships,baby,csecsemő
+life.relationships,child,gyerek
+life.relationships,adult,felnőtt
+life.relationships,elder,idős
+life.relationships,people,emberek
+life.relationships,person,személy
+life.relationships,family,család
+life.relationships,parents,szülők
+life.relationships,brother-in-law,sógor
+life.relationships,orphan,árva
+life.relationships,widow,özvegy
+life.relationships,leader,vezér
+life.relationships,member,tag
+life.relationships,group,csoport
+life.relationships,crowd,tömeg
+life.relationships,pair of friends,barátok
+study.verbs_daily,give,ad
+study.verbs_daily,take,elvesz
+study.verbs_daily,make,csinál
+study.verbs_daily,say,mond
+study.verbs_daily,tell,elmond
+study.verbs_daily,sit,ül
+study.verbs_daily,stand,áll
+study.verbs_daily,live,él
+study.verbs_daily,find,talál
+study.verbs_daily,lose,elveszít
+study.verbs_daily,keep,megtart
+study.verbs_daily,bring,hoz
+study.verbs_daily,show,mutat
+study.verbs_daily,call,hív
+study.verbs_daily,try,próbál
+study.verbs_daily,use,használ
+study.verbs_daily,change,változtat
+study.verbs_daily,build,épít
+study.verbs_daily,break,eltör
+study.verbs_daily,fix,megjavít
+study.verbs_daily,cut,vág
+study.verbs_daily,wash,mos
+study.verbs_daily,cook meal,ételt készít
+study.verbs_daily,eat,eszik
+study.verbs_daily,drink,iszik
+study.verbs_daily,sleep,alszik
+study.verbs_daily,wake up,felébred
+study.verbs_daily,wear,visel
+study.verbs_daily,open,kinyit
+study.verbs_daily,close,bezár
+study.verbs_daily,buy,vesz
+study.verbs_daily,pay for,kifizet
+study.verbs_daily,meet,találkozik
+study.verbs_daily,visit,meglátogat
+study.verbs_daily,invite,meghív
+study.verbs_daily,thank,megköszön
+study.verbs_daily,love,szeret
+study.verbs_daily,smile,mosolyog
+study.verbs_daily,cry,sír
+study.verbs_daily,shout,kiabál
+study.verbs_daily,whisper,suttog
+study.verbs_daily,teach,tanít
+study.verbs_daily,count,számol
+study.verbs_daily,draw,rajzol
+study.verbs_daily,sweep,söpör
+study.verbs_daily,pray,imádkozik
+study.verbs_daily,rest,pihen
+study.verbs_daily,born,megszületik
+study.verbs_daily,grow up,felnő
+study.verbs_daily,die,meghal
+life.produce,grape,szőlő
+life.produce,apple,alma
+life.produce,banana,banán
+life.produce,mango,mangó
+life.produce,watermelon,görögdinnye
+life.produce,melon,sárgadinnye
+life.produce,pear,körte
+life.produce,peach,őszibarack
+life.produce,plum,szilva
+life.produce,fig,füge
+life.produce,pomegranate,gránátalma
+life.produce,strawberry,eper
+life.produce,guava,guava
+life.produce,papaya,papaja
+life.produce,tomato,paradicsom
+life.produce,potato,burgonya
+life.produce,eggplant,padlizsán
+life.produce,cauliflower,karfiol
+life.produce,cabbage,káposzta
+life.produce,peas,borsó
+life.produce,beans,bab
+life.produce,okra,okra
+life.produce,radish,retek
+life.produce,beetroot,cékla
+life.produce,pumpkin,tök
+life.produce,lettuce,saláta
+life.produce,coriander,koriander
+life.produce,parsley,petrezselyem
+life.produce,mint,menta
+life.produce,green chili,zöld chili
+life.spices_grains,oil,olaj
+life.spices_grains,salt,só
+life.spices_grains,black pepper,fekete bors
+life.spices_grains,cumin,kömény
+life.spices_grains,turmeric,kurkuma
+life.spices_grains,cinnamon,fahéj
+life.spices_grains,cardamom,kardamom
+life.spices_grains,clove,szegfűszeg
+life.spices_grains,vinegar,ecet
+life.spices_grains,lentils,lencse
+life.spices_grains,chickpeas,csicseriborsó
+life.spices_grains,oats,zab
+life.spices_grains,semolina,búzadara
+life.spices_grains,yeast,élesztő
+life.spices_grains,baking powder,sütőpor
+life.spices_grains,sesame,szezámmag
+life.spices_grains,saffron spice,sáfrány
+life.spices_grains,ginger root,gyömbér
+life.spices_grains,garlic clove,fokhagymagerezd
+life.spices_grains,cooking oil,étolaj
+life.clothing,shirt,ing
+life.clothing,trousers,nadrág
+life.clothing,dress,ruha
+life.clothing,skirt,szoknya
+life.clothing,coat,kabát
+life.clothing,sweater,pulóver
+life.clothing,belt,öv
+life.clothing,socks,zokni
+life.clothing,shoes,cipő
+life.clothing,sandals,szandál
+life.clothing,boots,csizma
+life.clothing,pocket,zseb
+life.clothing,button,gomb
+life.clothing,zipper,cipzár
+life.clothing,sleeve,ujj
+life.clothing,collar,gallér
+life.clothing,pajamas,pizsama
+life.clothing,traditional dress,népviselet
+life.clothing,headscarf,fejkendő
+life.clothing,turban,turbán
+life.clothing,cap,sapka
+life.clothing,raincoat,esőkabát
+life.clothing,gloves clothing,téli kesztyű
+life.clothing,umbrella,esernyő
+life.clothing,uniform clothing,munkaruha
+home.furniture,sofa bed,kanapéágy
+home.furniture,bunk bed,emeletes ágy
+home.furniture,dressing table,fésülködőasztal
+home.furniture,wall shelf,falipolc
+home.furniture,office chair,irodai szék
+home.furniture,folding chair,összecsukható szék
+home.furniture,chest,láda
+home.furniture,screen divider,paraván
+home.house_rooms,dining room,étkező
+home.house_rooms,children's room,gyerekszoba
+home.house_rooms,prayer room,imaszoba
+home.house_rooms,terrace,terasz
+home.house_rooms,porch,veranda
+home.house_rooms,courtyard,belső udvar
+home.house_rooms,pantry,éléskamra
+home.house_rooms,stairs,lépcső
+home.house_rooms,chimney,kémény
+home.house_rooms,fence,kerítés
+home.tools_repair,paint,festék
+home.tools_repair,paint roller,festőhenger
+home.tools_repair,wire,vezeték
+home.tools_repair,pipe,cső
+home.tools_repair,tap,csap
+home.tools_repair,leak,szivárgás
+home.tools_repair,crack,repedés
+home.tools_repair,hole,lyuk
+home.tools_repair,tool,szerszám
+home.tools_repair,measure,mér
+home.tools_repair,tighten,meghúz
+home.tools_repair,loosen,meglazít
+home.tools_repair,paint wall,falat fest
+home.electronics,earphones,fülhallgató
+home.electronics,microphone,mikrofon
+home.electronics,webcam,webkamera
+home.electronics,hard drive,merevlemez
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,érintőképernyő
+home.electronics,fan,ventilátor
+home.electronics,air conditioner,légkondicionáló
+home.electronics,heater,fűtőtest
+home.electronics,refrigerator,hűtőszekrény
+home.electronics,microwave,mikrohullámú sütő
+home.electronics,vacuum cleaner,porszívó
+home.electronics,water heater,bojler
+home.electronics,electric kettle,elektromos vízforraló
+home.electronics,remote battery,távirányító elem
+home.electronics,power cut,áramszünet
+home.electronics,turn on,bekapcsol
+home.electronics,turn off,kikapcsol
+home.electronics,charge,tölt
+home.electronics,plug in,csatlakoztat
+life.drinks,cup of tea,egy csésze tea
+life.drinks,cup of water,egy pohár víz
+life.drinks,glass,pohár
+life.drinks,bottle,palack
+life.drinks,jug,kancsó
+life.drinks,straw,szívószál
+life.drinks,sugar in tea,cukor a teában
+life.drinks,black tea,fekete tea
+life.drinks,spiced tea,fűszeres tea
+life.drinks,sweet drink,édes ital
+life.drinks,sip,kortyol
+life.drinks,quench thirst,szomjat olt
+life.drinks,pour water,vizet önt
+life.drinks,boiled water,forralt víz
+life.dairy_bakery,paneer,paneer
+life.dairy_bakery,naan,naan
+life.dairy_bakery,roti,roti
+life.dairy_bakery,paratha,paratha
+life.dairy_bakery,sandwich,szendvics
+life.dairy_bakery,pizza,pizza
+life.dairy_bakery,cereal,gabonapehely
+life.dairy_bakery,omelette,omlett
+life.dairy_bakery,boiled egg,főtt tojás
+life.dairy_bakery,fried egg,tükörtojás
+life.dairy_bakery,whipped cream,tejszínhab
+life.dairy_bakery,loaf,cipó
+life.dairy_bakery,crumb,morzsa
+life.dairy_bakery,crust,kenyérhéj
+life.meat_fish,rice and chicken,rizs csirkével
+life.meat_fish,fish curry,halcurry
+life.meat_fish,chicken breast,csirkemell
+life.meat_fish,goat meat,kecskehús
+life.meat_fish,sausage,kolbász
+life.meat_fish,fresh meat,friss hús
+life.meat_fish,fishing net,halászháló
+life.meat_fish,fishbone,halszálka
+life.meat_fish,egg,tyúktojás
+life.restaurant,waitress,pincérnő
+life.restaurant,buffet,svédasztal
+life.restaurant,fast food,gyorsétterem
+life.restaurant,café,kávézó
+life.restaurant,canteen,menza
+life.restaurant,sweet dish,édes étel
+life.restaurant,spicy food,csípős étel
+life.restaurant,not spicy,nem csípős
+life.restaurant,water please,egy pohár vizet kérek
+life.restaurant,the bill please,a számlát kérem
+life.restaurant,enjoy your meal,jó étvágyat
+life.restaurant,I am vegetarian,vegetáriánus vagyok
+life.restaurant,salt shaker,sószóró
+life.restaurant,tray,tálca
+life.personal_care,shaving,borotválkozás
+life.personal_care,brushing teeth,fogmosás
+life.personal_care,washing hair,hajmosás
+life.personal_care,trimming nails,körömvágás
+life.personal_care,combing hair,hajfésülés
+life.personal_care,ablution,rituális mosdás
+life.personal_care,bathroom mirror,fürdőszobai tükör
+life.personal_care,bath towel,fürdőlepedő
+life.personal_care,hair dryer,hajszárító
+life.personal_care,cream,bőrápoló krém
+life.personal_care,henna,henna
+life.personal_care,kohl,kohl
+life.personal_care,oil massage,olajmasszázs
+life.medical,sick,rosszul van
+life.medical,sore throat,torokfájás
+life.medical,runny nose,folyó orr
+life.medical,sneeze,tüsszentés
+life.medical,dizzy,szédülés
+life.medical,vomit,hányás
+life.medical,diarrhea,hasmenés
+life.medical,rash,kiütés
+life.medical,swelling,duzzanat
+life.medical,X-ray,röntgen
+life.medical,vaccination,oltás
+life.medical,eye drops,szemcsepp
+life.medical,cough syrup,köhögés elleni szirup
+life.medical,painkiller,fájdalomcsillapító
+life.medical,ointment,kenőcs
+life.medical,wheelchair,kerekesszék
+life.medical,crutches,mankó
+life.medical,health,egészség
+life.medical,rest,pihenés
+life.shopping,bargain,alkudozik
+life.shopping,sale,akció
+life.shopping,brand,márka
+life.shopping,label,címke
+life.shopping,fresh,friss
+life.shopping,packet,csomag
+life.shopping,weigh,megmér
+life.shopping,scale shop,bolti mérleg
+life.shopping,try on,felpróbál
+life.shopping,fitting room,próbafülke
+life.shopping,return,visszavisz
+life.shopping,refund,visszatérítés
+life.shopping,online shopping,online vásárlás
+life.shopping,delivery,kiszállítás
+life.shopping,order online,online rendel
+life.shopping,shopping mall,bevásárlóközpont
+life.shopping,grocery store,élelmiszerbolt
+life.hobbies,reading books,könyvolvasás
+life.hobbies,painting pictures,képfestés
+life.hobbies,taking photos,fotózás
+life.hobbies,growing plants,növénytermesztés
+life.hobbies,bird watching,madármegfigyelés
+life.hobbies,walking in the park,parkban séta
+life.hobbies,board game,társasjáték
+life.hobbies,carrom,karrom
+life.hobbies,ludo,ludo
+life.hobbies,jigsaw,kirakójáték
+life.hobbies,embroidery,hímzés
+life.hobbies,pottery,fazekasság
+life.hobbies,woodwork,famegmunkálás
+life.hobbies,storytelling,mesemondás
+life.hobbies,learning languages,nyelvtanulás
+life.hobbies,memorizing,memorizálás
+life.hobbies,exploring,felfedezés

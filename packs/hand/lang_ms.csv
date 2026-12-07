@@ -1,0 +1,1812 @@
+branch,en,ms
+home.furniture,chair,kerusi
+home.furniture,table,meja
+home.furniture,sofa,sofa
+home.furniture,bed,katil
+home.furniture,wardrobe,almari pakaian
+home.furniture,bookshelf,rak buku
+home.furniture,desk,meja tulis
+home.furniture,drawer,laci
+home.furniture,stool,bangku kecil
+home.furniture,armchair,kerusi berlengan
+home.furniture,cabinet,kabinet
+home.furniture,shelf,rak
+home.furniture,dining table,meja makan
+home.furniture,coffee table,meja kopi
+home.furniture,mirror,cermin
+home.furniture,carpet,permaidani
+home.furniture,curtain,langsir
+home.furniture,cushion,kusyen
+home.furniture,bench,bangku panjang
+home.furniture,cupboard,almari dapur
+home.furniture,crib,buaian bayi
+home.furniture,hanger,penyangkut baju
+home.furniture,shoe rack,rak kasut
+home.furniture,nightstand,meja sisi katil
+home.house_rooms,living room,ruang tamu
+home.house_rooms,bedroom,bilik tidur
+home.house_rooms,kitchen,dapur
+home.house_rooms,bathroom,bilik mandi
+home.house_rooms,toilet,tandas
+home.house_rooms,hall,dewan
+home.house_rooms,balcony,balkoni
+home.house_rooms,garage,garaj
+home.house_rooms,attic,loteng
+home.house_rooms,basement,ruang bawah tanah
+home.house_rooms,roof,bumbung
+home.house_rooms,corridor,koridor
+home.house_rooms,staircase,tangga
+home.house_rooms,yard,halaman
+home.house_rooms,garden,taman
+home.house_rooms,guest room,bilik tetamu
+home.house_rooms,study room,bilik belajar
+home.house_rooms,storeroom,bilik stor
+home.house_rooms,laundry room,bilik dobi
+home.house_rooms,entrance,pintu masuk
+home.house_rooms,ceiling,siling
+home.house_rooms,floor,lantai
+home.house_rooms,wall,dinding
+home.house_rooms,window sill,ambang tingkap
+home.tools_repair,hammer,tukul
+home.tools_repair,screwdriver,pemutar skru
+home.tools_repair,wrench,sepana
+home.tools_repair,pliers,playar
+home.tools_repair,saw,gergaji
+home.tools_repair,drill,gerudi
+home.tools_repair,nail,paku
+home.tools_repair,screw,skru
+home.tools_repair,bolt,bolt
+home.tools_repair,nut,nat
+home.tools_repair,ladder,tangga alih
+home.tools_repair,toolbox,kotak perkakas
+home.tools_repair,tape measure,pita pengukur
+home.tools_repair,glue,gam
+home.tools_repair,paintbrush,berus cat
+home.tools_repair,sandpaper,kertas pasir
+home.tools_repair,spirit level,alat penyukat aras
+home.tools_repair,flashlight,lampu suluh
+home.tools_repair,extension cord,kabel sambungan
+home.tools_repair,spanner,sepana mulut
+home.tools_repair,chisel,pahat
+home.tools_repair,shovel,penyodok
+home.tools_repair,rope,tali
+home.tools_repair,repair,pembaikan
+home.electronics,television,televisyen
+home.electronics,remote control,alat kawalan jauh
+home.electronics,computer,komputer
+home.electronics,laptop,komputer riba
+home.electronics,tablet,tablet
+home.electronics,mobile phone,telefon bimbit
+home.electronics,charger,pengecas
+home.electronics,battery,bateri
+home.electronics,headset,set kepala
+home.electronics,keyboard,papan kekunci
+home.electronics,computer mouse,tetikus
+home.electronics,monitor,monitor
+home.electronics,printer,pencetak
+home.electronics,camera,kamera
+home.electronics,router,penghala
+home.electronics,cable,kabel
+home.electronics,plug,palam
+home.electronics,socket,soket
+home.electronics,switch,suis
+home.electronics,power bank,bank kuasa
+home.electronics,speaker,pembesar suara
+home.electronics,display,paparan
+home.electronics,flash drive,pemacu pen
+home.electronics,smart watch,jam pintar
+home.bedding_laundry,pillow,bantal
+home.bedding_laundry,blanket,selimut
+home.bedding_laundry,bed sheet,cadar
+home.bedding_laundry,mattress,tilam
+home.bedding_laundry,quilt,gebar
+home.bedding_laundry,pillowcase,sarung bantal
+home.bedding_laundry,duvet,gebar nipis
+home.bedding_laundry,detergent,serbuk pencuci
+home.bedding_laundry,washing machine,mesin basuh
+home.bedding_laundry,clothesline,ampaian
+home.bedding_laundry,clothes peg,sepit baju
+home.bedding_laundry,iron,seterika
+home.bedding_laundry,ironing board,papan seterika
+home.bedding_laundry,laundry basket,bakul pakaian kotor
+home.bedding_laundry,fabric softener,pelembut fabrik
+home.bedding_laundry,stain,kesan kotoran
+home.bedding_laundry,dryer,pengering pakaian
+home.bedding_laundry,folded clothes,pakaian berlipat
+home.bedding_laundry,bed cover,penutup katil
+home.bedding_laundry,prayer mat,sejadah
+home.cooking_tools,pot,periuk
+home.cooking_tools,pan,kuali
+home.cooking_tools,frying pan,kuali leper
+home.cooking_tools,kettle,cerek
+home.cooking_tools,ladle,senduk
+home.cooking_tools,spatula,sudip
+home.cooking_tools,whisk,pemukul telur
+home.cooking_tools,grater,parutan
+home.cooking_tools,colander,colander
+home.cooking_tools,cutting board,papan pemotong
+home.cooking_tools,rolling pin,penggelek adunan
+home.cooking_tools,measuring cup,cawan penyukat
+home.cooking_tools,pressure cooker,periuk tekanan
+home.cooking_tools,teapot,teko
+home.cooking_tools,tongs,playar penyepit
+home.cooking_tools,peeler,pengupas
+home.cooking_tools,baking tray,dulang pembakar
+home.cooking_tools,lid,penutup
+home.cooking_tools,mortar and pestle,lesung batu
+home.cooking_tools,oven mitt,sarung tangan ketuhar
+home.cooking_tools,blender,pengisar
+home.cooking_tools,strainer,penapis
+home.cooking_tools,apron,apron
+home.doors_windows,door,pintu
+home.doors_windows,window,tingkap
+home.doors_windows,handle,pemegang
+home.doors_windows,lock,kunci mangga
+home.doors_windows,key,anak kunci
+home.doors_windows,doorbell,loceng pintu
+home.doors_windows,hinge,engsel
+home.doors_windows,gate,pagar
+home.doors_windows,glass,kaca
+home.doors_windows,curtain rod,rod langsir
+home.doors_windows,shutter,daun tingkap
+home.doors_windows,doorway,ambang pintu
+home.doors_windows,frame,bingkai
+home.doors_windows,screen door,pintu kasa
+home.doors_windows,blinds,bidai
+home.doors_windows,peephole,lubang intai
+home.doors_windows,latch,selak
+home.doors_windows,knock,ketuk
+home.decor_light,lamp,lampu
+home.decor_light,light bulb,mentol
+home.decor_light,chandelier,lampu gantung
+home.decor_light,candle,lilin
+home.decor_light,vase,pasu bunga
+home.decor_light,picture frame,bingkai gambar
+home.decor_light,painting,lukisan
+home.decor_light,wallpaper,kertas dinding
+home.decor_light,clock,jam dinding
+home.decor_light,rug,permaidani kecil
+home.decor_light,flower pot,pasu tanaman
+home.decor_light,night light,lampu tidur
+home.decor_light,lantern,tanglung
+home.decor_light,shade,pelindung lampu
+home.decor_light,ornament,perhiasan
+home.decor_light,sunlight,cahaya matahari
+home.decor_light,shadow,bayang
+home.decor_light,bright,terang
+home.decor_light,dim,suram
+life.drinks,water,air
+life.drinks,juice,jus
+life.drinks,tea,teh
+life.drinks,coffee,kopi
+life.drinks,milk,susu
+life.drinks,lemonade,limonad
+life.drinks,orange juice,jus oren
+life.drinks,apple juice,jus epal
+life.drinks,mineral water,air mineral
+life.drinks,sparkling water,air berkarbonat
+life.drinks,soda,minuman bergas
+life.drinks,smoothie,smoothie
+life.drinks,milkshake,susu kocak
+life.drinks,green tea,teh hijau
+life.drinks,mint tea,teh pudina
+life.drinks,hot chocolate,coklat panas
+life.drinks,buttermilk,susu masam
+life.drinks,yogurt drink,minuman yogurt
+life.drinks,coconut water,air kelapa
+life.drinks,pomegranate juice,jus delima
+life.drinks,carrot juice,jus lobak merah
+life.drinks,ice,ais
+life.drinks,cold drink,minuman sejuk
+life.drinks,hot drink,minuman panas
+life.drinks,thirsty,dahaga
+life.dairy_bakery,bread,roti
+life.dairy_bakery,butter,mentega
+life.dairy_bakery,cheese,keju
+life.dairy_bakery,yogurt,yogurt
+life.dairy_bakery,cream,krim
+life.dairy_bakery,cake,kek
+life.dairy_bakery,biscuit,biskut
+life.dairy_bakery,toast,roti bakar
+life.dairy_bakery,bun,roti bun
+life.dairy_bakery,croissant,kroisan
+life.dairy_bakery,flour,tepung
+life.dairy_bakery,dough,doh
+life.dairy_bakery,bakery,kedai roti
+life.dairy_bakery,pie,pai
+life.dairy_bakery,muffin,muffin
+life.dairy_bakery,baguette,baguette
+life.dairy_bakery,flatbread,roti pipih
+life.dairy_bakery,fresh cheese,keju segar
+life.dairy_bakery,ghee,minyak sapi
+life.dairy_bakery,cream cheese,keju krim
+life.dairy_bakery,sliced bread,roti hiris
+life.dairy_bakery,whole wheat bread,roti gandum penuh
+life.dairy_bakery,egg,telur
+life.dairy_bakery,baked,yang dibakar
+life.meat_fish,chicken,ayam
+life.meat_fish,beef,daging lembu
+life.meat_fish,lamb,daging kambing muda
+life.meat_fish,mutton,daging kambing
+life.meat_fish,fish,ikan
+life.meat_fish,shrimp,udang
+life.meat_fish,tuna,tuna
+life.meat_fish,salmon,salmon
+life.meat_fish,minced meat,daging cincang
+life.meat_fish,meatball,bebola daging
+life.meat_fish,kebab,kebab
+life.meat_fish,grilled chicken,ayam panggang
+life.meat_fish,roast,daging panggang
+life.meat_fish,steak,stik
+life.meat_fish,liver,hati
+life.meat_fish,turkey,ayam belanda
+life.meat_fish,sardine,ikan sardin
+life.meat_fish,crab,ketam
+life.meat_fish,fish fillet,filet ikan
+life.meat_fish,bone broth,sup tulang
+life.meat_fish,halal meat,daging halal
+life.meat_fish,fresh fish,ikan segar
+life.meat_fish,frozen meat,daging beku
+life.meat_fish,butcher,penjual daging
+life.sweets_snacks,chocolate,coklat
+life.sweets_snacks,candy,gula-gula
+life.sweets_snacks,ice cream,aiskrim
+life.sweets_snacks,cookie,biskut manis
+life.sweets_snacks,chips,kerepek
+life.sweets_snacks,popcorn,bertih jagung
+life.sweets_snacks,nuts,kacang
+life.sweets_snacks,almond,badam
+life.sweets_snacks,peanut,kacang tanah
+life.sweets_snacks,cashew,gajus
+life.sweets_snacks,raisin,kismis
+life.sweets_snacks,dates,kurma
+life.sweets_snacks,honey,madu
+life.sweets_snacks,jam,jem
+life.sweets_snacks,pudding,puding
+life.sweets_snacks,sweet,manisan
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,donat
+life.sweets_snacks,dried fruit,buah kering
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,lempeng
+life.sweets_snacks,snack,snek
+life.sweets_snacks,sugar,gula
+life.sweets_snacks,sweetness,kemanisan
+life.sweets_snacks,dessert,pencuci mulut
+life.cooking_methods,boil,mendidih
+life.cooking_methods,fry,menggoreng
+life.cooking_methods,bake,membakar
+life.cooking_methods,grill,memanggang
+life.cooking_methods,steam,mengukus
+life.cooking_methods,roast,menumis
+life.cooking_methods,stir,mengacau
+life.cooking_methods,chop,mencincang
+life.cooking_methods,slice,menghiris
+life.cooking_methods,peel,mengupas
+life.cooking_methods,mix,mencampur
+life.cooking_methods,knead,menguli
+life.cooking_methods,pour,menuang
+life.cooking_methods,season,membumbu
+life.cooking_methods,wash vegetables,membasuh sayur
+life.cooking_methods,cook,memasak
+life.cooking_methods,heat,memanaskan
+life.cooking_methods,cool down,menyejuk
+life.cooking_methods,taste,merasa
+life.cooking_methods,serve,menghidang
+life.cooking_methods,stew,merebus perlahan
+life.cooking_methods,sprinkle,menaburkan
+life.cooking_methods,cut into cubes,memotong dadu
+life.cooking_methods,cooked,masak
+life.restaurant,restaurant,restoran
+life.restaurant,menu,menu
+life.restaurant,waiter,pelayan
+life.restaurant,bill,bil
+life.restaurant,table for two,meja untuk dua orang
+life.restaurant,order,pesanan
+life.restaurant,breakfast,sarapan
+life.restaurant,lunch,makan tengah hari
+life.restaurant,dinner,makan malam
+life.restaurant,starter,pembuka selera
+life.restaurant,main course,hidangan utama
+life.restaurant,tip,tip
+life.restaurant,napkin,serbet
+life.restaurant,plate,pinggan
+life.restaurant,fork,garpu
+life.restaurant,spoon,sudu
+life.restaurant,knife,pisau
+life.restaurant,cup,cawan
+life.restaurant,bowl,mangkuk
+life.restaurant,reservation,tempahan
+life.restaurant,delicious,sedap
+life.restaurant,hungry,lapar
+life.restaurant,full,kenyang
+life.restaurant,takeaway,makanan bungkus
+life.restaurant,chef,tukang masak
+life.personal_care,soap,sabun
+life.personal_care,shampoo,syampu
+life.personal_care,toothbrush,berus gigi
+life.personal_care,toothpaste,ubat gigi
+life.personal_care,towel,tuala
+life.personal_care,comb,sikat
+life.personal_care,razor,pisau cukur
+life.personal_care,perfume,minyak wangi
+life.personal_care,lotion,losyen
+life.personal_care,sunscreen,pelindung matahari
+life.personal_care,nail clipper,pemotong kuku
+life.personal_care,tissue,tisu
+life.personal_care,deodorant,deodoran
+life.personal_care,hair oil,minyak rambut
+life.personal_care,cotton,kapas
+life.personal_care,mouthwash,ubat kumur
+life.personal_care,miswak,sugi
+life.personal_care,face wash,pencuci muka
+life.personal_care,hand wash,sabun tangan
+life.personal_care,bath,mandi
+life.personal_care,haircut,gunting rambut
+life.personal_care,beard,janggut
+life.personal_care,clean hands,tangan bersih
+life.personal_care,hygiene,kebersihan
+life.personal_care,mirror,cermin bilik mandi
+life.medical,medicine,ubat
+life.medical,tablet,pil
+life.medical,syrup,ubat sirap
+life.medical,injection,suntikan
+life.medical,bandage,pembalut
+life.medical,thermometer,termometer
+life.medical,fever,demam
+life.medical,cough,batuk
+life.medical,cold,selesema
+life.medical,headache,sakit kepala
+life.medical,stomachache,sakit perut
+life.medical,toothache,sakit gigi
+life.medical,pain,kesakitan
+life.medical,wound,luka
+life.medical,first aid,pertolongan cemas
+life.medical,ambulance,ambulans
+life.medical,pharmacy,farmasi
+life.medical,nurse,jururawat
+life.medical,dentist,doktor gigi
+life.medical,patient,pesakit
+life.medical,prescription,preskripsi
+life.medical,surgery,pembedahan
+life.medical,recovery,pemulihan
+life.medical,healthy,sihat
+life.personality,kind,baik hati
+life.personality,honest,jujur
+life.personality,brave,berani
+life.personality,patient,sabar
+life.personality,polite,sopan
+life.personality,generous,pemurah
+life.personality,funny,lucu
+life.personality,smart,bijak
+life.personality,shy,pemalu
+life.personality,lazy,malas
+life.personality,hardworking,rajin
+life.personality,calm,tenang
+life.personality,curious,ingin tahu
+life.personality,careful,berhati-hati
+life.personality,creative,kreatif
+life.personality,modest,rendah hati
+life.personality,trustworthy,boleh dipercayai
+life.personality,friendly,mesra
+life.personality,determined,tabah
+life.personality,grateful,bersyukur
+life.personality,stubborn,degil
+life.personality,responsible,bertanggungjawab
+life.personality,selfish,mementingkan diri
+life.personality,cheerful,ceria
+life.relationships,friend,kawan
+life.relationships,neighbor,jiran
+life.relationships,colleague,rakan sekerja
+life.relationships,classmate,rakan sekelas
+life.relationships,teacher,guru
+life.relationships,guest,tetamu
+life.relationships,host,tuan rumah
+life.relationships,relative,saudara-mara
+life.relationships,cousin,sepupu
+life.relationships,uncle,bapa saudara
+life.relationships,aunt,mak cik
+life.relationships,grandfather,datuk
+life.relationships,grandmother,nenek
+life.relationships,nephew,anak saudara lelaki
+life.relationships,niece,anak saudara perempuan
+life.relationships,twin,kembar
+life.relationships,husband,suami
+life.relationships,wife,isteri
+life.relationships,in-laws,keluarga mentua
+life.relationships,stranger,orang asing
+life.relationships,community,komuniti
+life.relationships,trust,kepercayaan
+life.relationships,help,bantuan
+life.relationships,visit,lawatan
+life.relationships,promise,janji
+life.shopping,shop,kedai
+life.shopping,market,pasar
+life.shopping,supermarket,pasar raya
+life.shopping,price,harga
+life.shopping,discount,diskaun
+life.shopping,cash,tunai
+life.shopping,credit card,kad kredit
+life.shopping,receipt,resit
+life.shopping,basket,bakul
+life.shopping,shopping cart,troli membeli-belah
+life.shopping,cashier,juruwang
+life.shopping,customer,pelanggan
+life.shopping,seller,penjual
+life.shopping,buy,membeli
+life.shopping,sell,menjual
+life.shopping,pay,membayar
+life.shopping,change,baki wang
+life.shopping,expensive,mahal
+life.shopping,cheap,murah
+life.shopping,size,saiz
+life.shopping,fit,muat
+life.shopping,bag,beg
+life.shopping,shopping list,senarai belian
+life.shopping,open,buka
+life.shopping,closed,tutup
+life.hobbies,reading,membaca
+life.hobbies,drawing,melukis
+life.hobbies,painting,mewarna lukisan
+life.hobbies,photography,fotografi
+life.hobbies,gardening,berkebun
+life.hobbies,cooking,memasak sebagai hobi
+life.hobbies,fishing,memancing
+life.hobbies,hiking,mendaki
+life.hobbies,cycling,berbasikal
+life.hobbies,swimming,berenang
+life.hobbies,chess,catur
+life.hobbies,puzzle,teka-teki
+life.hobbies,collecting,mengumpul
+life.hobbies,knitting,mengait
+life.hobbies,sewing,menjahit
+life.hobbies,writing,menulis
+life.hobbies,calligraphy,khat
+life.hobbies,travel,melancong
+life.hobbies,camping,berkhemah
+life.hobbies,football,bola sepak
+life.hobbies,cricket,kriket
+life.hobbies,badminton,badminton
+life.hobbies,volunteering,kerja sukarela
+life.hobbies,learning,belajar
+life.kids_play,toy,mainan
+life.kids_play,ball,bola
+life.kids_play,doll,anak patung
+life.kids_play,puzzle piece,kepingan teka-teki
+life.kids_play,building blocks,blok binaan
+life.kids_play,slide,gelongsor
+life.kids_play,swing,buaian
+life.kids_play,playground,taman permainan
+life.kids_play,kite,layang-layang
+life.kids_play,balloon,belon
+life.kids_play,crayon,pensel warna
+life.kids_play,coloring book,buku mewarna
+life.kids_play,story,cerita
+life.kids_play,hide and seek,sorok-sorok
+life.kids_play,jump rope,lompat tali
+life.kids_play,marbles,guli
+life.kids_play,toy car,kereta mainan
+life.kids_play,sandbox,kotak pasir
+life.kids_play,bicycle,basikal
+life.kids_play,play,bermain
+life.kids_play,laugh,ketawa
+life.kids_play,race,perlumbaan
+life.kids_play,game,permainan
+life.kids_play,team,pasukan
+life.appearance,tall,tinggi
+life.appearance,short,rendah
+life.appearance,thin,kurus
+life.appearance,strong,kuat
+life.appearance,young,muda
+life.appearance,old,tua
+life.appearance,beautiful,cantik
+life.appearance,handsome,kacak
+life.appearance,neat,kemas
+life.appearance,black hair,rambut hitam
+life.appearance,long hair,rambut panjang
+life.appearance,curly hair,rambut kerinting
+life.appearance,brown eyes,mata coklat
+life.appearance,smile,senyuman
+life.appearance,glasses,cermin mata
+life.appearance,hat,topi
+life.appearance,scarf,skarf
+life.appearance,clean clothes,pakaian bersih
+life.appearance,pale,pucat
+life.appearance,tanned,sawo matang
+life.appearance,wrinkle,kedutan
+life.appearance,face,muka
+life.appearance,height,ketinggian
+life.appearance,weight,berat badan
+life.senses,sight,penglihatan
+life.senses,hearing,pendengaran
+life.senses,smell,deria bau
+life.senses,taste,deria rasa
+life.senses,touch,deria sentuh
+life.senses,see,melihat
+life.senses,hear,mendengar
+life.senses,feel,merasai
+life.senses,loud noise,bunyi kuat
+life.senses,silence,kesunyian
+life.senses,sweet taste,rasa manis
+life.senses,bitter,pahit
+life.senses,salty,masin
+life.senses,sour taste,rasa masam
+life.senses,soft,lembut
+life.senses,rough,kasar
+life.senses,smooth,licin
+life.senses,hot,panas
+life.senses,cold,sejuk
+life.senses,fragrant,wangi
+life.senses,bright light,cahaya silau
+life.senses,sound,bunyi
+life.senses,color,warna
+life.senses,blurry,kabur
+study.subjects,mathematics,matematik
+study.subjects,science,sains
+study.subjects,physics,fizik
+study.subjects,chemistry,kimia
+study.subjects,biology,biologi
+study.subjects,history,sejarah
+study.subjects,geography,geografi
+study.subjects,language,bahasa
+study.subjects,literature,sastera
+study.subjects,grammar,tatabahasa
+study.subjects,art,seni
+study.subjects,physical education,pendidikan jasmani
+study.subjects,computer science,sains komputer
+study.subjects,economics,ekonomi
+study.subjects,philosophy,falsafah
+study.subjects,psychology,psikologi
+study.subjects,medicine,perubatan
+study.subjects,engineering,kejuruteraan
+study.subjects,law,undang-undang
+study.subjects,astronomy,astronomi
+study.subjects,handwriting,tulisan tangan
+study.subjects,reading,kelas membaca
+study.subjects,spelling,ejaan
+study.subjects,subject,mata pelajaran
+study.math,number,nombor
+study.math,addition,penambahan
+study.math,subtraction,penolakan
+study.math,multiplication,pendaraban
+study.math,division,pembahagian
+study.math,fraction,pecahan
+study.math,decimal,perpuluhan
+study.math,percentage,peratusan
+study.math,equation,persamaan
+study.math,angle,sudut
+study.math,triangle,segi tiga
+study.math,square,segi empat sama
+study.math,circle,bulatan
+study.math,rectangle,segi empat tepat
+study.math,line,garisan
+study.math,area,luas
+study.math,perimeter,perimeter
+study.math,volume,isi padu
+study.math,average,purata
+study.math,zero,sifar
+study.math,even number,nombor genap
+study.math,odd number,nombor ganjil
+study.math,total,jumlah
+study.math,calculate,mengira
+study.science_lab,experiment,eksperimen
+study.science_lab,microscope,mikroskop
+study.science_lab,test tube,tabung uji
+study.science_lab,beaker,bikar
+study.science_lab,magnet,magnet
+study.science_lab,atom,atom
+study.science_lab,molecule,molekul
+study.science_lab,energy,tenaga
+study.science_lab,force,daya
+study.science_lab,gravity,graviti
+study.science_lab,electricity,elektrik
+study.science_lab,circuit,litar
+study.science_lab,temperature,suhu
+study.science_lab,measurement,ukuran
+study.science_lab,scale,penimbang
+study.science_lab,result,keputusan
+study.science_lab,hypothesis,hipotesis
+study.science_lab,observation,pemerhatian
+study.science_lab,liquid,cecair
+study.science_lab,solid,pepejal
+study.science_lab,gas,gas
+study.science_lab,oxygen,oksigen
+study.science_lab,cell,sel
+study.science_lab,laboratory,makmal
+study.computing,program,program
+study.computing,software,perisian
+study.computing,hardware,perkakasan
+study.computing,file,fail
+study.computing,folder,folder
+study.computing,password,kata laluan
+study.computing,internet,internet
+study.computing,website,laman web
+study.computing,email,e-mel
+study.computing,download,muat turun
+study.computing,upload,muat naik
+study.computing,search,carian
+study.computing,click,klik
+study.computing,data,data
+study.computing,code,kod
+study.computing,application,aplikasi
+study.computing,network,rangkaian
+study.computing,virus,virus
+study.computing,backup,sandaran
+study.computing,update,kemas kini
+study.computing,account,akaun
+study.computing,link,pautan
+study.computing,save,simpan
+study.computing,delete,padam
+study.phone_comm,phone call,panggilan telefon
+study.phone_comm,message,mesej
+study.phone_comm,text message,mesej teks
+study.phone_comm,contact,kenalan
+study.phone_comm,phone number,nombor telefon
+study.phone_comm,signal,isyarat
+study.phone_comm,voicemail,mel suara
+study.phone_comm,video call,panggilan video
+study.phone_comm,ring,berdering
+study.phone_comm,answer the phone,menjawab telefon
+study.phone_comm,hang up,meletakkan telefon
+study.phone_comm,busy line,talian sibuk
+study.phone_comm,wrong number,nombor salah
+study.phone_comm,speak slowly,cakap perlahan-lahan
+study.phone_comm,repeat please,sila ulang
+study.phone_comm,call back,telefon balik
+study.phone_comm,leave a message,tinggalkan mesej
+study.phone_comm,send,hantar
+study.phone_comm,receive,terima
+study.phone_comm,attachment,lampiran
+study.phone_comm,reply,balas
+study.phone_comm,forward,majukan
+study.phone_comm,notification,pemberitahuan
+study.phone_comm,online,dalam talian
+study.adverbs,always,selalu
+study.adverbs,never,tidak pernah
+study.adverbs,sometimes,kadang-kadang
+study.adverbs,often,kerap
+study.adverbs,usually,biasanya
+study.adverbs,rarely,jarang
+study.adverbs,now,sekarang
+study.adverbs,soon,tidak lama lagi
+study.adverbs,already,sudah
+study.adverbs,yet,masih
+study.adverbs,again,sekali lagi
+study.adverbs,together,bersama
+study.adverbs,quickly,dengan pantas
+study.adverbs,slowly,dengan perlahan
+study.adverbs,carefully,dengan teliti
+study.adverbs,well,dengan baik
+study.adverbs,very,sangat
+study.adverbs,too,terlalu
+study.adverbs,almost,hampir
+study.adverbs,only,sahaja
+study.adverbs,here,di sini
+study.adverbs,there,di sana
+study.adverbs,everywhere,di mana-mana
+study.adverbs,today,hari ini
+study.adverbs,tomorrow,esok
+study.adverbs,yesterday,semalam
+study.prepositions,in,dalam
+study.prepositions,on,atas
+study.prepositions,under,bawah
+study.prepositions,above,di atas
+study.prepositions,between,antara
+study.prepositions,behind,belakang
+study.prepositions,in front of,di hadapan
+study.prepositions,next to,sebelah
+study.prepositions,near,dekat
+study.prepositions,inside,di dalam
+study.prepositions,outside,di luar
+study.prepositions,with,dengan
+study.prepositions,without,tanpa
+study.prepositions,from,dari
+study.prepositions,to,ke
+study.prepositions,for,untuk
+study.prepositions,about,tentang
+study.prepositions,before,sebelum
+study.prepositions,after,selepas
+study.prepositions,during,semasa
+study.prepositions,until,sehingga
+study.prepositions,across,merentasi
+study.prepositions,through,melalui
+study.prepositions,towards,menuju
+study.prepositions,around,sekeliling
+study.verbs_motion,go,pergi
+study.verbs_motion,come,datang
+study.verbs_motion,walk,berjalan
+study.verbs_motion,run,berlari
+study.verbs_motion,jump,melompat
+study.verbs_motion,climb,memanjat
+study.verbs_motion,enter,masuk
+study.verbs_motion,leave,keluar
+study.verbs_motion,arrive,tiba
+study.verbs_motion,return,pulang
+study.verbs_motion,turn,membelok
+study.verbs_motion,stop,berhenti
+study.verbs_motion,follow,mengikut
+study.verbs_motion,go across,melintas
+study.verbs_motion,fall,jatuh
+study.verbs_motion,rise,naik
+study.verbs_motion,move,bergerak
+study.verbs_motion,travel,mengembara
+study.verbs_motion,fly,terbang
+study.verbs_motion,swim,berenang
+study.verbs_motion,ride,menunggang
+study.verbs_motion,drive,memandu
+study.verbs_motion,carry,membawa
+study.verbs_motion,push,menolak
+study.verbs_motion,pull,menarik
+study.verbs_mind,think,berfikir
+study.verbs_mind,know,tahu
+study.verbs_mind,understand,faham
+study.verbs_mind,remember,ingat
+study.verbs_mind,forget,lupa
+study.verbs_mind,believe,percaya
+study.verbs_mind,decide,memutuskan
+study.verbs_mind,imagine,membayangkan
+study.verbs_mind,learn,mempelajari
+study.verbs_mind,wonder,tertanya-tanya
+study.verbs_mind,guess,meneka
+study.verbs_mind,doubt,meragui
+study.verbs_mind,hope,berharap
+study.verbs_mind,want,mahu
+study.verbs_mind,need,perlu
+study.verbs_mind,like,suka
+study.verbs_mind,prefer,lebih suka
+study.verbs_mind,choose,memilih
+study.verbs_mind,agree,bersetuju
+study.verbs_mind,disagree,tidak bersetuju
+study.verbs_mind,focus,menumpukan perhatian
+study.verbs_mind,notice,perasan
+study.verbs_mind,realize,menyedari
+study.verbs_mind,consider,mempertimbangkan
+study.business,company,syarikat
+study.business,manager,pengurus
+study.business,employee,pekerja
+study.business,salary,gaji
+study.business,contract,kontrak
+study.business,customer service,khidmat pelanggan
+study.business,profit,keuntungan
+study.business,price list,senarai harga
+study.business,invoice,invois
+study.business,meeting room,bilik mesyuarat
+study.business,project,projek
+study.business,deadline,tarikh akhir
+study.business,budget,bajet
+study.business,client,klien
+study.business,partner,rakan kongsi
+study.business,market,pasaran
+study.business,product,produk
+study.business,service,perkhidmatan
+study.business,report,laporan
+study.business,goal,matlamat
+study.business,team leader,ketua pasukan
+study.business,interview,temu duga
+study.business,resume,resume
+study.business,trade,perdagangan
+study.documents,document,dokumen
+study.documents,form,borang
+study.documents,signature,tandatangan
+study.documents,passport,pasport
+study.documents,identity card,kad pengenalan
+study.documents,certificate,sijil
+study.documents,letter,surat
+study.documents,envelope,sampul surat
+study.documents,stamp,setem
+study.documents,copy,salinan
+study.documents,original,asal
+study.documents,application form,borang permohonan
+study.documents,address,alamat
+study.documents,year of birth,tahun lahir
+study.documents,name,nama
+study.documents,page,muka surat
+study.documents,folder,folder fail
+study.documents,paper,kertas
+study.documents,pen,pen
+study.documents,print,mencetak
+study.documents,scan,mengimbas
+study.documents,fill in,mengisi
+study.documents,sign,menandatangani
+study.documents,file,fail
+study.media_news,news,berita
+study.media_news,newspaper,akhbar
+study.media_news,magazine,majalah
+study.media_news,radio,radio
+study.media_news,television channel,saluran televisyen
+study.media_news,headline,tajuk utama
+study.media_news,article,rencana
+study.media_news,report,laporan berita
+study.media_news,journalist,wartawan
+study.media_news,interview,wawancara
+study.media_news,documentary,dokumentari
+study.media_news,weather forecast,ramalan cuaca
+study.media_news,advertisement,iklan
+study.media_news,source,sumber
+study.media_news,fact,fakta
+study.media_news,opinion,pendapat
+study.media_news,channel,saluran
+study.media_news,podcast,podcast
+study.media_news,video,video
+study.media_news,photo,gambar
+study.media_news,subscribe,melanggan
+study.media_news,publish,menerbitkan
+study.media_news,read the news,membaca berita
+study.media_news,watch,menonton
+study.media_news,broadcast,siaran
+study.language_learning,word,perkataan
+study.language_learning,sentence,ayat
+study.language_learning,letter,huruf
+study.language_learning,alphabet,abjad
+study.language_learning,pronunciation,sebutan
+study.language_learning,meaning,makna
+study.language_learning,translation,terjemahan
+study.language_learning,dictionary,kamus
+study.language_learning,vocabulary,perbendaharaan kata
+study.language_learning,conversation,perbualan
+study.language_learning,question,soalan
+study.language_learning,answer,jawapan
+study.language_learning,example,contoh
+study.language_learning,mistake,kesilapan
+study.language_learning,correct,membetulkan
+study.language_learning,practice,latihan
+study.language_learning,lesson,pelajaran
+study.language_learning,accent,loghat
+study.language_learning,native speaker,penutur asli
+study.language_learning,fluent,fasih
+study.language_learning,beginner,pemula
+study.language_learning,advanced,lanjutan
+study.language_learning,memorize,menghafal
+study.language_learning,review,ulang kaji
+study.exams_study,exam,peperiksaan
+study.exams_study,test,ujian
+study.exams_study,grade,gred
+study.exams_study,pass,lulus
+study.exams_study,fail,gagal
+study.exams_study,homework,kerja rumah
+study.exams_study,notebook,buku nota
+study.exams_study,textbook,buku teks
+study.exams_study,timetable,jadual waktu
+study.exams_study,schedule,jadual
+study.exams_study,revision,pengulangan
+study.exams_study,score,markah
+study.exams_study,diploma,diploma
+study.exams_study,degree,ijazah
+study.exams_study,scholarship,biasiswa
+study.exams_study,semester,semester
+study.exams_study,lecture,kuliah
+study.exams_study,library,perpustakaan
+study.exams_study,student,pelajar
+study.exams_study,university,universiti
+study.exams_study,school,sekolah
+study.exams_study,research,penyelidikan
+study.exams_study,knowledge,ilmu
+study.exams_study,concentrate,menumpukan fikiran
+study.quantities,a lot,banyak
+study.quantities,a little,sedikit
+study.quantities,many,ramai
+study.quantities,few,segelintir
+study.quantities,some,sesetengah
+study.quantities,all,semua
+study.quantities,none,tiada
+study.quantities,half,separuh
+study.quantities,quarter,suku
+study.quantities,double,dua kali ganda
+study.quantities,pair,pasangan
+study.quantities,dozen,dozen
+study.quantities,hundred,seratus
+study.quantities,thousand,seribu
+study.quantities,million,sejuta
+study.quantities,kilogram,kilogram
+study.quantities,gram,gram
+study.quantities,liter,liter
+study.quantities,meter,meter
+study.quantities,kilometer,kilometer
+study.quantities,centimeter,sentimeter
+study.quantities,piece,keping
+study.quantities,bunch,tandan
+study.quantities,enough,cukup
+study.quantities,more,lebih
+study.quantities,less,kurang
+study.calendar,day,hari
+study.calendar,week,minggu
+study.calendar,month,bulan
+study.calendar,year,tahun
+study.calendar,Monday,Isnin
+study.calendar,Tuesday,Selasa
+study.calendar,Wednesday,Rabu
+study.calendar,Thursday,Khamis
+study.calendar,Friday,Jumaat
+study.calendar,Saturday,Sabtu
+study.calendar,Sunday,Ahad
+study.calendar,weekend,hujung minggu
+study.calendar,January,Januari
+study.calendar,February,Februari
+study.calendar,March,Mac
+study.calendar,April,April
+study.calendar,May,Mei
+study.calendar,June,Jun
+study.calendar,July,Julai
+study.calendar,August,Ogos
+study.calendar,September,September
+study.calendar,October,Oktober
+study.calendar,November,November
+study.calendar,December,Disember
+study.calendar,season,musim
+study.calendar,spring,musim bunga
+study.calendar,summer,musim panas
+study.calendar,autumn,musim luruh
+study.calendar,winter,musim sejuk
+study.calendar,hour,jam
+study.calendar,minute,minit
+study.calendar,second,saat
+study.calendar,noon,tengah hari
+study.calendar,midnight,tengah malam
+study.calendar,calendar,kalendar
+study.calendar,day of the month,tarikh
+study.calendar,holiday,cuti
+study.calendar,Ramadan,Ramadan
+study.calendar,Eid,Aidilfitri
+world.geography,mountain,gunung
+world.geography,hill,bukit
+world.geography,valley,lembah
+world.geography,river,sungai
+world.geography,lake,tasik
+world.geography,sea,laut
+world.geography,ocean,lautan
+world.geography,island,pulau
+world.geography,desert,padang pasir
+world.geography,forest,hutan
+world.geography,plain,dataran
+world.geography,plateau,dataran tinggi
+world.geography,coast,pesisir
+world.geography,beach,pantai
+world.geography,waterfall,air terjun
+world.geography,volcano,gunung berapi
+world.geography,cave,gua
+world.geography,map,peta
+world.geography,continent,benua
+world.geography,north,utara
+world.geography,south,selatan
+world.geography,east,timur
+world.geography,west,barat
+world.geography,globe,glob
+world.water_sea,wave,ombak
+world.water_sea,tide,pasang surut
+world.water_sea,salt water,air masin
+world.water_sea,fresh water,air tawar
+world.water_sea,spring,mata air
+world.water_sea,well,perigi
+world.water_sea,pond,kolam
+world.water_sea,stream,anak sungai
+world.water_sea,rain,hujan
+world.water_sea,flood,banjir
+world.water_sea,dam,empangan
+world.water_sea,bay,teluk
+world.water_sea,harbor,pelabuhan
+world.water_sea,boat,bot
+world.water_sea,ship,kapal
+world.water_sea,sail,belayar
+world.water_sea,anchor,sauh
+world.water_sea,lighthouse,rumah api
+world.water_sea,shell,kulit kerang
+world.water_sea,coral,batu karang
+world.water_sea,sand,pasir
+world.water_sea,deep,dalam
+world.water_sea,shallow,cetek
+world.water_sea,drop,titisan
+world.countries,country,negara
+world.countries,capital,ibu negara
+world.countries,flag,bendera
+world.countries,border,sempadan
+world.countries,citizen,warganegara
+world.countries,nationality,kewarganegaraan
+world.countries,Saudi Arabia,Arab Saudi
+world.countries,Egypt,Mesir
+world.countries,Jordan,Jordan
+world.countries,Syria,Syria
+world.countries,Iraq,Iraq
+world.countries,Turkey,Turki
+world.countries,Iran,Iran
+world.countries,India,India
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Bangladesh
+world.countries,China,China
+world.countries,Japan,Jepun
+world.countries,Indonesia,Indonesia
+world.countries,Malaysia,Malaysia
+world.countries,Russia,Rusia
+world.countries,Germany,Jerman
+world.countries,France,Perancis
+world.countries,Spain,Sepanyol
+world.countries,Italy,Itali
+world.countries,United Kingdom,United Kingdom
+world.countries,United States,Amerika Syarikat
+world.countries,Canada,Kanada
+world.countries,Brazil,Brazil
+world.countries,Nigeria,Nigeria
+world.countries,Morocco,Maghribi
+world.countries,Australia,Australia
+world.plants_trees,tree,pokok
+world.plants_trees,flower,bunga
+world.plants_trees,rose,mawar
+world.plants_trees,grass,rumput
+world.plants_trees,leaf,daun
+world.plants_trees,branch,dahan
+world.plants_trees,root,akar
+world.plants_trees,seed,biji benih
+world.plants_trees,trunk,batang pokok
+world.plants_trees,bush,semak
+world.plants_trees,palm tree,pokok kurma
+world.plants_trees,olive tree,pokok zaitun
+world.plants_trees,oak,pokok oak
+world.plants_trees,pine,pokok pain
+world.plants_trees,bamboo,buluh
+world.plants_trees,cactus,kaktus
+world.plants_trees,moss,lumut
+world.plants_trees,petal,kelopak
+world.plants_trees,fruit tree,pokok buah-buahan
+world.plants_trees,mango tree,pokok mangga
+world.plants_trees,banana tree,pokok pisang
+world.plants_trees,bloom,berbunga
+world.plants_trees,grow,membesar
+world.plants_trees,plant,tumbuhan
+world.farm,farm,ladang
+world.farm,farmer,petani
+world.farm,field,bendang
+world.farm,crop,hasil tanaman
+world.farm,harvest,menuai
+world.farm,plow,membajak
+world.farm,tractor,traktor
+world.farm,barn,bangsal
+world.farm,irrigation,pengairan
+world.farm,wheat,gandum
+world.farm,rice,beras
+world.farm,corn,jagung
+world.farm,barley,barli
+world.farm,orchard,kebun buah
+world.farm,greenhouse,rumah hijau
+world.farm,fertilizer,baja
+world.farm,soil,tanah
+world.farm,scarecrow,orang-orangan sawah
+world.farm,well water,air perigi
+world.farm,hay,jerami
+world.farm,sheep,biri-biri
+world.farm,cow,lembu
+world.farm,goat,kambing
+world.farm,chicken,ayam betina
+world.space,sun,matahari
+world.space,moon,bulan
+world.space,star,bintang
+world.space,planet,planet
+world.space,earth,bumi
+world.space,Mars,Marikh
+world.space,Jupiter,Musytari
+world.space,Saturn,Zuhal
+world.space,galaxy,galaksi
+world.space,sky,langit
+world.space,cloud,awan
+world.space,comet,komet
+world.space,rocket,roket
+world.space,astronaut,angkasawan
+world.space,telescope,teleskop
+world.space,orbit,orbit
+world.space,eclipse,gerhana
+world.space,universe,alam semesta
+world.space,satellite,satelit
+world.space,space,angkasa
+world.space,light year,tahun cahaya
+world.space,crescent moon,bulan sabit
+world.space,full moon,bulan purnama
+world.space,night sky,langit malam
+world.environment,nature,alam semula jadi
+world.environment,environment,alam sekitar
+world.environment,pollution,pencemaran
+world.environment,recycling,kitar semula
+world.environment,waste,sisa
+world.environment,climate,iklim
+world.environment,energy saving,penjimatan tenaga
+world.environment,solar energy,tenaga suria
+world.environment,wind energy,tenaga angin
+world.environment,clean air,udara bersih
+world.environment,drought,kemarau
+world.environment,earthquake,gempa bumi
+world.environment,storm,ribut
+world.environment,protect,melindungi
+world.environment,save water,menjimatkan air
+world.environment,plastic,plastik
+world.environment,trash can,tong sampah
+world.environment,reuse,guna semula
+world.environment,green,hijau
+world.environment,wildlife,hidupan liar
+world.environment,natural resources,sumber asli
+world.environment,planet earth,planet bumi
+world.environment,temperature rise,kenaikan suhu
+world.environment,garbage,sampah
+world.buildings_places,house,rumah
+world.buildings_places,apartment,pangsapuri
+world.buildings_places,building,bangunan
+world.buildings_places,school,bangunan sekolah
+world.buildings_places,hospital,hospital
+world.buildings_places,mosque,masjid
+world.buildings_places,library,perpustakaan awam
+world.buildings_places,bank,bank
+world.buildings_places,post office,pejabat pos
+world.buildings_places,police station,balai polis
+world.buildings_places,fire station,balai bomba
+world.buildings_places,market place,tapak pasar
+world.buildings_places,park,taman rekreasi
+world.buildings_places,museum,muzium
+world.buildings_places,stadium,stadium
+world.buildings_places,factory,kilang
+world.buildings_places,bakery,kedai kek
+world.buildings_places,pharmacy,kedai ubat
+world.buildings_places,university,kampus universiti
+world.buildings_places,bridge,jambatan
+world.buildings_places,tower,menara
+world.buildings_places,castle,kubu
+world.buildings_places,village,kampung
+world.buildings_places,city,bandar
+world.buildings_places,street,jalan
+world.vehicles,car,kereta
+world.vehicles,bus,bas
+world.vehicles,train,kereta api
+world.vehicles,airplane,kapal terbang
+world.vehicles,bicycle,basikal
+world.vehicles,motorcycle,motosikal
+world.vehicles,truck,lori
+world.vehicles,taxi,teksi
+world.vehicles,tram,trem
+world.vehicles,metro,metro
+world.vehicles,helicopter,helikopter
+world.vehicles,ambulance car,kenderaan ambulans
+world.vehicles,tractor,traktor ladang
+world.vehicles,scooter,skuter
+world.vehicles,rickshaw,beca
+world.vehicles,wheel,roda
+world.vehicles,engine,enjin
+world.vehicles,fuel,bahan api
+world.vehicles,tire,tayar
+world.vehicles,steering wheel,stereng
+world.vehicles,seat belt,tali pinggang keselamatan
+world.vehicles,brake,brek
+world.vehicles,horn,hon
+world.vehicles,license plate,plat nombor
+world.airport,airport,lapangan terbang
+world.airport,flight,penerbangan
+world.airport,ticket,tiket
+world.airport,boarding pass,pas masuk pesawat
+world.airport,luggage,bagasi
+world.airport,suitcase,beg pakaian
+world.airport,passport control,pemeriksaan pasport
+world.airport,customs,kastam
+world.airport,gate,pintu berlepas
+world.airport,runway,landasan
+world.airport,pilot,juruterbang
+world.airport,passenger,penumpang
+world.airport,departure,pelepasan
+world.airport,arrival,ketibaan
+world.airport,delay,kelewatan
+world.airport,check-in,daftar masuk
+world.airport,window seat,tempat duduk tepi tingkap
+world.airport,security check,pemeriksaan keselamatan
+world.airport,visa,visa
+world.airport,baggage claim,tempat tuntutan bagasi
+world.airport,take off,berlepas
+world.airport,land,mendarat
+world.airport,round trip,tiket pergi balik
+world.airport,terminal,terminal
+world.hotel_tourism,hotel,hotel
+world.hotel_tourism,room,bilik
+world.hotel_tourism,reception,kaunter penerimaan tetamu
+world.hotel_tourism,reservation,tempahan bilik
+world.hotel_tourism,key card,kad kunci
+world.hotel_tourism,breakfast included,termasuk sarapan
+world.hotel_tourism,tourist,pelancong
+world.hotel_tourism,guide,pemandu pelancong
+world.hotel_tourism,tour,lawatan berpandu
+world.hotel_tourism,souvenir,cenderamata
+world.hotel_tourism,postcard,poskad
+world.hotel_tourism,sightseeing,melawat tempat menarik
+world.hotel_tourism,camera,kamera foto
+world.hotel_tourism,map,peta bandar
+world.hotel_tourism,vacation,percutian
+world.hotel_tourism,check out,daftar keluar
+world.hotel_tourism,room for one,bilik untuk seorang
+world.hotel_tourism,double room,bilik untuk dua orang
+world.hotel_tourism,towel service,perkhidmatan tuala
+world.hotel_tourism,elevator,lif
+world.hotel_tourism,view,pemandangan
+world.hotel_tourism,ancient site,tapak purba
+world.hotel_tourism,travel bag,beg perjalanan
+world.sports_fitness,exercise,senaman
+world.sports_fitness,run,berlari anak
+world.sports_fitness,walk,berjalan kaki
+world.sports_fitness,stretch,regangan
+world.sports_fitness,push-up,tekan tubi
+world.sports_fitness,sit-up,bangkit tubi
+world.sports_fitness,yoga,yoga
+world.sports_fitness,gym,gimnasium
+world.sports_fitness,coach,jurulatih
+world.sports_fitness,team sport,sukan berpasukan
+world.sports_fitness,match,perlawanan
+world.sports_fitness,goal,gol
+world.sports_fitness,referee,pengadil
+world.sports_fitness,winner,pemenang
+world.sports_fitness,loser,yang kalah
+world.sports_fitness,medal,pingat
+world.sports_fitness,tennis,tenis
+world.sports_fitness,basketball,bola keranjang
+world.sports_fitness,volleyball,bola tampar
+world.sports_fitness,wrestling,gusti
+world.sports_fitness,archery,memanah
+world.sports_fitness,jogging,jogging
+world.sports_fitness,sweat,peluh
+world.sports_fitness,warm up,memanaskan badan
+world.sports_fitness,fit,cergas
+world.professions,doctor,doktor
+world.professions,teacher,profesion guru
+world.professions,engineer,jurutera
+world.professions,farmer,petani kebun
+world.professions,driver,pemandu
+world.professions,pilot,juruterbang pesawat
+world.professions,nurse,profesion jururawat
+world.professions,lawyer,peguam
+world.professions,judge,hakim
+world.professions,police officer,pegawai polis
+world.professions,firefighter,anggota bomba
+world.professions,baker,tukang roti
+world.professions,tailor,tukang jahit
+world.professions,carpenter,tukang kayu
+world.professions,plumber,tukang paip
+world.professions,electrician,juruelektrik
+world.professions,mechanic,mekanik
+world.professions,cook,tukang masak restoran
+world.professions,shopkeeper,pekedai
+world.professions,accountant,akauntan
+world.professions,programmer,pengaturcara
+world.professions,writer,penulis
+world.professions,artist,artis
+world.professions,scientist,saintis
+world.professions,pharmacist,ahli farmasi
+world.workplace_tools,computer desk,meja komputer
+world.workplace_tools,stapler,pengokot
+world.workplace_tools,scissors,gunting
+world.workplace_tools,ruler,pembaris
+world.workplace_tools,pencil,pensel
+world.workplace_tools,eraser,pemadam
+world.workplace_tools,marker,pen penanda
+world.workplace_tools,notepad,buku catatan
+world.workplace_tools,calculator,kalkulator
+world.workplace_tools,whiteboard,papan putih
+world.workplace_tools,projector,projektor
+world.workplace_tools,photocopier,mesin fotokopi
+world.workplace_tools,paper clip,klip kertas
+world.workplace_tools,helmet,topi keledar
+world.workplace_tools,gloves,sarung tangan kerja
+world.workplace_tools,safety glasses,cermin mata keselamatan
+world.workplace_tools,uniform,pakaian seragam
+world.workplace_tools,badge,lencana
+world.workplace_tools,forklift,forklift
+world.workplace_tools,crane,kren
+world.workplace_tools,bulldozer,jentolak
+world.workplace_tools,wheelbarrow,kereta sorong
+world.workplace_tools,workbench,meja kerja
+world.safety,danger,bahaya
+world.safety,safe,selamat
+world.safety,careful,awas
+world.safety,fire,api
+world.safety,fire extinguisher,alat pemadam api
+world.safety,emergency exit,pintu keluar kecemasan
+world.safety,help,minta tolong
+world.safety,police,polis
+world.safety,warning,amaran
+world.safety,alarm,penggera
+world.safety,first aid kit,peti pertolongan cemas
+world.safety,seat belt safety,pakai tali pinggang keselamatan
+world.safety,helmet safety,pakai topi keledar
+world.safety,crosswalk,lintasan pejalan kaki
+world.safety,traffic light,lampu isyarat
+world.safety,red light,lampu merah
+world.safety,green light,lampu hijau
+world.safety,speed limit,had laju
+world.safety,accident,kemalangan
+world.safety,lost,sesat
+world.safety,slippery,licin
+world.safety,do not touch,jangan sentuh
+world.safety,no entry,dilarang masuk
+world.safety,careful driving,pandu dengan berhati-hati
+world.directions,left,kiri
+world.directions,right,kanan
+world.directions,straight,lurus
+world.directions,up,ke atas
+world.directions,down,ke bawah
+world.directions,here,tempat ini
+world.directions,there,tempat itu
+world.directions,far,jauh
+world.directions,near,hampir
+world.directions,corner,sudut jalan
+world.directions,intersection,persimpangan
+world.directions,turn left,belok kiri
+world.directions,turn right,belok kanan
+world.directions,go straight,terus ke hadapan
+world.directions,opposite,bertentangan
+world.directions,beside,di sebelah
+world.directions,middle,tengah
+world.directions,where is,di manakah
+world.directions,distance,jarak
+world.directions,address,lokasi
+world.directions,road sign,papan tanda jalan
+world.directions,map reading,membaca peta
+world.directions,lost way,tersesat jalan
+world.directions,route,laluan
+world.shapes_sizes,round,bulat
+world.shapes_sizes,square shape,bentuk segi empat
+world.shapes_sizes,triangle shape,bentuk segi tiga
+world.shapes_sizes,oval,bujur
+world.shapes_sizes,star shape,bentuk bintang
+world.shapes_sizes,straight line,garis lurus
+world.shapes_sizes,curve,lengkung
+world.shapes_sizes,big,besar
+world.shapes_sizes,small,kecil
+world.shapes_sizes,huge,amat besar
+world.shapes_sizes,tiny,sangat kecil
+world.shapes_sizes,wide,lebar
+world.shapes_sizes,narrow,sempit
+world.shapes_sizes,long,panjang
+world.shapes_sizes,thick,tebal
+world.shapes_sizes,thin layer,lapisan nipis
+world.shapes_sizes,flat,rata
+world.shapes_sizes,deep hole,lubang dalam
+world.shapes_sizes,pattern,corak
+world.shapes_sizes,striped,berjalur
+world.shapes_sizes,dotted,berbintik
+world.shapes_sizes,size,ukuran saiz
+world.shapes_sizes,shape,bentuk
+world.shapes_sizes,corner point,titik sudut
+world.materials,wood,kayu
+world.materials,metal,logam
+world.materials,iron metal,besi
+world.materials,steel,keluli
+world.materials,gold,emas
+world.materials,silver,perak
+world.materials,copper,tembaga
+world.materials,aluminum,aluminium
+world.materials,glass material,bahan kaca
+world.materials,plastic material,bahan plastik
+world.materials,rubber,getah
+world.materials,leather,kulit
+world.materials,cotton fabric,kain kapas
+world.materials,wool,bulu biri-biri
+world.materials,silk,sutera
+world.materials,paper material,bahan kertas
+world.materials,cardboard,kadbod
+world.materials,stone,batu
+world.materials,brick,bata
+world.materials,cement,simen
+world.materials,clay,tanah liat
+world.materials,concrete,konkrit
+world.materials,marble,marmar
+world.materials,ceramic,seramik
+world.wild_animals,lion,singa
+world.wild_animals,tiger,harimau
+world.wild_animals,elephant,gajah
+world.wild_animals,bear,beruang
+world.wild_animals,wolf,serigala
+world.wild_animals,fox,musang
+world.wild_animals,deer,rusa
+world.wild_animals,monkey,monyet
+world.wild_animals,giraffe,zirafah
+world.wild_animals,zebra,zebra
+world.wild_animals,camel,unta
+world.wild_animals,leopard,harimau bintang
+world.wild_animals,rhinoceros,badak sumbu
+world.wild_animals,hippopotamus,badak air
+world.wild_animals,crocodile,buaya
+world.wild_animals,snake,ular
+world.wild_animals,turtle,kura-kura
+world.wild_animals,rabbit,arnab
+world.wild_animals,squirrel,tupai
+world.wild_animals,jackal,serigala
+world.wild_animals,kangaroo,kanggaru
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,kijang
+world.farm_pets,cat,kucing
+world.farm_pets,dog,anjing
+world.farm_pets,horse,kuda
+world.farm_pets,donkey,keldai
+world.farm_pets,cow farm,lembu ternakan
+world.farm_pets,buffalo,kerbau
+world.farm_pets,goat farm,kambing ternakan
+world.farm_pets,sheep farm,biri-biri ternakan
+world.farm_pets,rooster,ayam jantan
+world.farm_pets,duck,itik
+world.farm_pets,goose,angsa
+world.farm_pets,pigeon,merpati
+world.farm_pets,parrot,burung kakak tua
+world.farm_pets,fish pet,ikan peliharaan
+world.farm_pets,hamster,hamster
+world.farm_pets,kitten,anak kucing
+world.farm_pets,puppy,anak anjing
+world.farm_pets,calf,anak lembu
+world.farm_pets,lamb animal,anak biri-biri
+world.farm_pets,pet food,makanan haiwan peliharaan
+world.farm_pets,pet,haiwan peliharaan
+world.farm_pets,cage,sangkar
+world.farm_pets,leash,tali leher haiwan
+world.birds_insects,bird,burung
+world.birds_insects,eagle,helang
+world.birds_insects,owl,burung hantu
+world.birds_insects,sparrow,burung pipit
+world.birds_insects,crow,gagak
+world.birds_insects,falcon,lang
+world.birds_insects,peacock,merak
+world.birds_insects,swan,undan
+world.birds_insects,ostrich,burung unta
+world.birds_insects,penguin,penguin
+world.birds_insects,bee,lebah
+world.birds_insects,butterfly,rama-rama
+world.birds_insects,ant,semut
+world.birds_insects,fly,lalat
+world.birds_insects,mosquito,nyamuk
+world.birds_insects,spider,labah-labah
+world.birds_insects,beetle,kumbang
+world.birds_insects,grasshopper,belalang
+world.birds_insects,dragonfly,pepatung
+world.birds_insects,ladybug,kumbang kura-kura
+world.birds_insects,wing,sayap
+world.birds_insects,nest,sarang
+world.birds_insects,feather,bulu pelepah
+world.birds_insects,beehive,sarang lebah
+world.sea_life,fish,jenis ikan
+world.sea_life,whale,ikan paus
+world.sea_life,dolphin,ikan lumba-lumba
+world.sea_life,shark,jerung
+world.sea_life,octopus,sotong kurita
+world.sea_life,jellyfish,obor-obor
+world.sea_life,starfish,tapak sulaiman
+world.sea_life,seahorse,kuda laut
+world.sea_life,crab animal,ketam laut
+world.sea_life,lobster,udang galah
+world.sea_life,seal,anjing laut
+world.sea_life,turtle sea,penyu
+world.sea_life,clam,kupang
+world.sea_life,seaweed,rumpai laut
+world.sea_life,fin,sirip
+world.sea_life,scales,sisik
+world.sea_life,gills,insang
+world.sea_life,school of fish,kawanan ikan
+life.body_health,skin,kulit badan
+life.body_health,lip,bibir
+life.body_health,forehead,dahi
+life.body_health,eyebrow,kening
+life.body_health,eyelash,bulu mata
+life.body_health,palm,tapak tangan
+life.body_health,fist,genggam penumbuk
+life.body_health,thumb,ibu jari
+life.body_health,nail,kuku
+life.body_health,wrist,pergelangan tangan
+life.body_health,ankle,buku lali
+life.body_health,toe,jari kaki
+life.body_health,waist,pinggang
+life.body_health,throat,kerongkong
+life.body_health,lung,paru-paru
+life.body_health,kidney,buah pinggang
+life.body_health,spine,tulang belakang
+life.body_health,vein,saraf
+life.body_health,tear,air mata
+life.body_health,voice,suara
+life.relationships,man,lelaki
+life.relationships,woman,perempuan
+life.relationships,boy,budak lelaki
+life.relationships,girl,budak perempuan
+life.relationships,baby,bayi
+life.relationships,child,kanak-kanak
+life.relationships,adult,orang dewasa
+life.relationships,elder,orang tua
+life.relationships,people,orang ramai
+life.relationships,person,individu
+life.relationships,family,keluarga
+life.relationships,parents,ibu bapa
+life.relationships,brother-in-law,ipar lelaki
+life.relationships,orphan,anak yatim
+life.relationships,widow,balu
+life.relationships,leader,pemimpin
+life.relationships,member,ahli
+life.relationships,group,kumpulan
+life.relationships,crowd,orang berkerumun
+life.relationships,pair of friends,pasangan kawan
+study.verbs_daily,give,memberi
+study.verbs_daily,take,mengambil
+study.verbs_daily,make,membuat
+study.verbs_daily,say,berkata
+study.verbs_daily,tell,memberitahu
+study.verbs_daily,sit,duduk
+study.verbs_daily,stand,berdiri
+study.verbs_daily,live,hidup
+study.verbs_daily,find,menjumpai
+study.verbs_daily,lose,kehilangan
+study.verbs_daily,keep,menyimpan
+study.verbs_daily,bring,membawa datang
+study.verbs_daily,show,menunjukkan
+study.verbs_daily,call,memanggil
+study.verbs_daily,try,mencuba
+study.verbs_daily,use,menggunakan
+study.verbs_daily,change,menukar
+study.verbs_daily,build,membina
+study.verbs_daily,break,memecahkan
+study.verbs_daily,fix,membaiki
+study.verbs_daily,cut,memotong
+study.verbs_daily,wash,membasuh
+study.verbs_daily,cook meal,memasak hidangan
+study.verbs_daily,eat,makan
+study.verbs_daily,drink,minum
+study.verbs_daily,sleep,tidur
+study.verbs_daily,wake up,bangun tidur
+study.verbs_daily,wear,memakai
+study.verbs_daily,open,membuka
+study.verbs_daily,close,menutup
+study.verbs_daily,buy,membeli barang
+study.verbs_daily,pay for,membayar harga
+study.verbs_daily,meet,bertemu
+study.verbs_daily,visit,melawat
+study.verbs_daily,invite,menjemput
+study.verbs_daily,thank,mengucapkan terima kasih
+study.verbs_daily,love,mencintai
+study.verbs_daily,smile,tersenyum
+study.verbs_daily,cry,menangis
+study.verbs_daily,shout,menjerit
+study.verbs_daily,whisper,berbisik
+study.verbs_daily,teach,mengajar
+study.verbs_daily,count,menghitung
+study.verbs_daily,draw,melukis gambar
+study.verbs_daily,sweep,menyapu
+study.verbs_daily,pray,bersolat
+study.verbs_daily,rest,berehat
+study.verbs_daily,born,dilahirkan
+study.verbs_daily,grow up,membesar dewasa
+study.verbs_daily,die,meninggal dunia
+life.produce,grape,anggur
+life.produce,apple,epal
+life.produce,banana,pisang
+life.produce,mango,mangga
+life.produce,watermelon,tembikai
+life.produce,melon,tembikai susu
+life.produce,pear,pir
+life.produce,peach,pic
+life.produce,plum,plum
+life.produce,fig,buah ara
+life.produce,pomegranate,delima
+life.produce,strawberry,strawberi
+life.produce,guava,jambu batu
+life.produce,papaya,betik
+life.produce,tomato,tomato
+life.produce,potato,kentang
+life.produce,eggplant,terung
+life.produce,cauliflower,kembang kol
+life.produce,cabbage,kubis
+life.produce,peas,kacang pea
+life.produce,beans,kacang buncis
+life.produce,okra,bendi
+life.produce,radish,lobak
+life.produce,beetroot,ubi bit
+life.produce,pumpkin,labu
+life.produce,lettuce,salad
+life.produce,coriander,ketumbar
+life.produce,parsley,pasli
+life.produce,mint,pudina
+life.produce,green chili,cili hijau
+life.spices_grains,oil,minyak masak
+life.spices_grains,salt,garam
+life.spices_grains,black pepper,lada hitam
+life.spices_grains,cumin,jintan
+life.spices_grains,turmeric,kunyit
+life.spices_grains,cinnamon,kayu manis
+life.spices_grains,cardamom,buah pelaga
+life.spices_grains,clove,cengkih
+life.spices_grains,vinegar,cuka
+life.spices_grains,lentils,lentil
+life.spices_grains,chickpeas,kacang kuda
+life.spices_grains,oats,oat
+life.spices_grains,semolina,semolina
+life.spices_grains,yeast,yis
+life.spices_grains,baking powder,serbuk penaik
+life.spices_grains,sesame,bijan
+life.spices_grains,saffron spice,safron
+life.spices_grains,ginger root,halia
+life.spices_grains,garlic clove,ulas bawang putih
+life.spices_grains,cooking oil,minyak tulen
+life.clothing,shirt,baju kemeja
+life.clothing,trousers,seluar panjang
+life.clothing,dress,gaun
+life.clothing,skirt,skirt
+life.clothing,coat,kot
+life.clothing,sweater,baju sejuk
+life.clothing,belt,tali pinggang
+life.clothing,socks,stoking
+life.clothing,shoes,kasut
+life.clothing,sandals,sandal
+life.clothing,boots,but
+life.clothing,pocket,poket
+life.clothing,button,butang
+life.clothing,zipper,zip
+life.clothing,sleeve,lengan baju
+life.clothing,collar,kolar
+life.clothing,pajamas,pijama
+life.clothing,traditional dress,pakaian tradisional
+life.clothing,headscarf,tudung
+life.clothing,turban,serban
+life.clothing,cap,kopiah
+life.clothing,raincoat,baju hujan
+life.clothing,gloves clothing,sarung tangan musim sejuk
+life.clothing,umbrella,payung
+life.clothing,uniform clothing,pakaian seragam kerja
+home.furniture,sofa bed,sofa katil
+home.furniture,bunk bed,katil dua tingkat
+home.furniture,dressing table,meja solek
+home.furniture,wall shelf,rak dinding
+home.furniture,office chair,kerusi pejabat
+home.furniture,folding chair,kerusi lipat
+home.furniture,chest,peti
+home.furniture,screen divider,skrin pembahagi
+home.house_rooms,dining room,ruang makan
+home.house_rooms,children's room,bilik kanak-kanak
+home.house_rooms,prayer room,bilik solat
+home.house_rooms,terrace,teres
+home.house_rooms,porch,beranda
+home.house_rooms,courtyard,halaman rumah
+home.house_rooms,pantry,bilik simpanan makanan
+home.house_rooms,stairs,anak tangga
+home.house_rooms,chimney,serombong
+home.house_rooms,fence,pagar kawat
+home.tools_repair,paint,cat
+home.tools_repair,paint roller,penggelek cat
+home.tools_repair,wire,dawai elektrik
+home.tools_repair,pipe,paip air
+home.tools_repair,tap,pili air
+home.tools_repair,leak,kebocoran
+home.tools_repair,crack,retak
+home.tools_repair,hole,lubang kecil
+home.tools_repair,tool,alat
+home.tools_repair,measure,mengukur
+home.tools_repair,tighten,mengetatkan
+home.tools_repair,loosen,melonggarkan
+home.tools_repair,paint wall,mengecat dinding
+home.electronics,earphones,fon telinga
+home.electronics,microphone,mikrofon
+home.electronics,webcam,kamera web
+home.electronics,hard drive,cakera keras
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,skrin sentuh
+home.electronics,fan,kipas
+home.electronics,air conditioner,penghawa dingin
+home.electronics,heater,pemanas
+home.electronics,refrigerator,peti sejuk
+home.electronics,microwave,ketuhar gelombang mikro
+home.electronics,vacuum cleaner,pembersih vakum
+home.electronics,water heater,pemanas air
+home.electronics,electric kettle,cerek elektrik
+home.electronics,remote battery,bateri alat kawalan
+home.electronics,power cut,gangguan bekalan elektrik
+home.electronics,turn on,menghidupkan
+home.electronics,turn off,mematikan
+home.electronics,charge,mengecas
+home.electronics,plug in,mencucuk palam
+life.drinks,cup of tea,secawan teh
+life.drinks,cup of water,secawan air
+life.drinks,glass,gelas
+life.drinks,bottle,botol
+life.drinks,jug,jag
+life.drinks,straw,penyedut minuman
+life.drinks,sugar in tea,gula dalam teh
+life.drinks,black tea,teh o
+life.drinks,spiced tea,teh masala
+life.drinks,sweet drink,minuman manis
+life.drinks,sip,teguk
+life.drinks,quench thirst,menghilangkan dahaga
+life.drinks,pour water,menuang air
+life.drinks,boiled water,air masak
+life.dairy_bakery,paneer,paneer
+life.dairy_bakery,naan,naan
+life.dairy_bakery,roti,roti
+life.dairy_bakery,paratha,paratha
+life.dairy_bakery,sandwich,sandwic
+life.dairy_bakery,pizza,piza
+life.dairy_bakery,cereal,bijirin sarapan
+life.dairy_bakery,omelette,telur dadar
+life.dairy_bakery,boiled egg,telur rebus
+life.dairy_bakery,fried egg,telur goreng
+life.dairy_bakery,whipped cream,krim putar
+life.dairy_bakery,loaf,seketul roti
+life.dairy_bakery,crumb,serpihan roti
+life.dairy_bakery,crust,kerak roti
+life.meat_fish,rice and chicken,nasi dan ayam
+life.meat_fish,fish curry,kari ikan
+life.meat_fish,chicken breast,dada ayam
+life.meat_fish,goat meat,kari kambing
+life.meat_fish,sausage,sosej
+life.meat_fish,fresh meat,daging segar
+life.meat_fish,fishing net,jaring ikan
+life.meat_fish,fishbone,tulang ikan
+life.meat_fish,egg,telur ayam
+life.restaurant,waitress,pelayan wanita
+life.restaurant,buffet,bufet
+life.restaurant,fast food,makanan segera
+life.restaurant,café,kafe
+life.restaurant,canteen,kantin
+life.restaurant,sweet dish,hidangan manis
+life.restaurant,spicy food,makanan pedas
+life.restaurant,not spicy,makanan tidak pedas
+life.restaurant,water please,tolong beri air
+life.restaurant,the bill please,tolong bawa bil
+life.restaurant,enjoy your meal,selamat menjamu selera
+life.restaurant,I am vegetarian,saya vegetarian
+life.restaurant,salt shaker,bekas garam
+life.restaurant,tray,dulang makan
+life.personal_care,shaving,bercukur
+life.personal_care,brushing teeth,memberus gigi
+life.personal_care,washing hair,membasuh rambut
+life.personal_care,trimming nails,memotong kuku
+life.personal_care,combing hair,menyikat rambut
+life.personal_care,ablution,wuduk
+life.personal_care,bathroom mirror,cermin kecil bilik mandi
+life.personal_care,bath towel,tuala mandi
+life.personal_care,hair dryer,pengering rambut
+life.personal_care,cream,krim muka
+life.personal_care,henna,inai
+life.personal_care,kohl,celak
+life.personal_care,oil massage,urutan minyak
+life.medical,sick,sakit
+life.medical,sore throat,sakit tekak
+life.medical,runny nose,hidung berair
+life.medical,sneeze,bersin
+life.medical,dizzy,pening
+life.medical,vomit,muntah
+life.medical,diarrhea,cirit-birit
+life.medical,rash,ruam
+life.medical,swelling,bengkak
+life.medical,X-ray,sinar-X
+life.medical,vaccination,vaksinasi
+life.medical,eye drops,titis mata
+life.medical,cough syrup,ubat batuk
+life.medical,painkiller,ubat tahan sakit
+life.medical,ointment,salap
+life.medical,wheelchair,kerusi roda
+life.medical,crutches,tongkat ketiak
+life.medical,health,kesihatan
+life.medical,rest,waktu rehat
+life.shopping,bargain,tawar-menawar
+life.shopping,sale,jualan murah
+life.shopping,brand,jenama
+life.shopping,label,label
+life.shopping,fresh,baru segar
+life.shopping,packet,bungkusan
+life.shopping,weigh,menimbang
+life.shopping,scale shop,penimbang kedai
+life.shopping,try on,mencuba pakaian
+life.shopping,fitting room,bilik persalinan
+life.shopping,return,memulangkan
+life.shopping,refund,bayaran balik
+life.shopping,online shopping,membeli-belah dalam talian
+life.shopping,delivery,penghantaran
+life.shopping,order online,membuat pesanan dalam talian
+life.shopping,shopping mall,pusat membeli-belah
+life.shopping,grocery store,kedai runcit
+life.hobbies,reading books,membaca buku
+life.hobbies,painting pictures,melukis
+life.hobbies,taking photos,mengambil gambar
+life.hobbies,growing plants,menanam tumbuhan
+life.hobbies,bird watching,memerhati burung
+life.hobbies,walking in the park,berjalan di taman
+life.hobbies,board game,permainan papan
+life.hobbies,carrom,karom
+life.hobbies,ludo,ludo
+life.hobbies,jigsaw,teka-teki jigsaw
+life.hobbies,embroidery,sulaman
+life.hobbies,pottery,membuat tembikar
+life.hobbies,woodwork,kerja kayu
+life.hobbies,storytelling,bercerita
+life.hobbies,learning languages,belajar bahasa
+life.hobbies,memorizing,latihan menghafal
+life.hobbies,exploring,meneroka

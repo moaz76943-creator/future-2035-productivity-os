@@ -12,6 +12,17 @@ def collect(root):
             en = json.load(f).get('items', {})
     except (OSError, ValueError):
         pass
+    # shared concepts = the English pack plus every branch.concept of the catalog (packs/concepts.json),
+    # so hand-written words that link through the catalog are counted as shared too
+    en = dict(en)
+    try:
+        with open(os.path.join(root, 'packs', 'concepts.json'), encoding='utf-8') as f:
+            for branch, cids in json.load(f).items():
+                if isinstance(cids, dict):
+                    for cid in cids:
+                        en.setdefault(f'{branch}.{cid}', None)
+    except (OSError, ValueError):
+        pass
     rows = []
     for f in sorted(glob.glob(os.path.join(root, 'packs', '*.json'))):
         code = os.path.basename(f)[:-5]
