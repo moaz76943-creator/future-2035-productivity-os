@@ -41,15 +41,18 @@ extension _PacksBody on _WordPacksSheetState {
     // List packs use their own ids but share Arabic meanings: match through them.
     final mineByAr = mine.byArabic();
     final enByAr = en.byArabic();
-    final arabicApp = packCode(context.language.tag) == 'ar';
+    final appCode = packCode(context.language.tag);
+    final enKeys = en.keyByWord();
     String? meaningOf(String key) => packMeaning(
       key,
       learn: learn,
       mine: mine,
       en: en,
-      arabicApp: arabicApp,
+      arabicApp: appCode == 'ar',
       mineByArabic: mineByAr,
       enByArabic: enByAr,
+      appCode: appCode,
+      enKeyByWord: enKeys,
     );
     int translated(String b) =>
         learn.branch(b, level: level).keys.where((k) => meaningOf(k) != null).length;

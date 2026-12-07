@@ -195,5 +195,20 @@
       "world.jobs_sports",
       "world.materials_shop"
     ]
+  },
+  "priority_langs": [
+    "hi"
+  ],
+  "pivot_langs": [
+    "en",
+    "hi",
+    "ar"
+  ],
+  "lang_overrides": {
+    "hi": {
+      "per_branch": 100,
+      "max_items": 2800,
+      "max_level": 6
+    }
   }
 }

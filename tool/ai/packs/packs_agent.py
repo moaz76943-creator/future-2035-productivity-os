@@ -24,6 +24,7 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.dirname(HERE))
+import gloss  # noqa: E402
 import levels  # noqa: E402
 import rules  # noqa: E402
 from router import NoModelAvailable, Router  # noqa: E402
@@ -69,14 +70,16 @@ def as_json(text):
 
 
 class Agent:
-    def __init__(self, root, src, shard, shards, minutes):
+    def __init__(self, root, src, shard, shards, minutes, only=()):
         self.root, self.src, self.shard, self.shards = root, src, shard, shards
+        self.only = [c for c in only if c]
         self.stop_at = time.time() + minutes * 60
         self.catalog = {k: v for k, v in load(os.path.join(HERE, 'catalog.json'), {}).items() if k[0] != '_'}
         self.concepts_path = os.path.join(root, 'packs', 'concepts.json')
         self.concepts = load(self.concepts_path, {})
         _BY_AR.clear()
         _BY_AR.update(levels.concept_index(load(os.path.join(root, 'packs', 'ar.json'), {}).get('items')))
+        self.shared = gloss.concept_keys(self.concepts, load(os.path.join(root, 'packs', 'en.json'), {}).get('items'))
         self.router = Router(log=self.log)
         self.lines = []
         self.seeds = self.load_seeds()
@@ -128,6 +131,15 @@ class Agent:
         print(msg)
         if msg.startswith('-'):  # the log file keeps results only (cheap to review)
             self.lines.append(msg)
+
+    def pack_path(self, code):
+        return os.path.join(self.root, 'packs', f'{code}.json')
+
+    def load_pack(self, code):
+        return norm_pack(load(self.pack_path(code), {'lang': code, 'names': {}, 'items': {}}), code)
+
+    def save_pack(self, code, pack):
+        save(self.pack_path(code), pack)
 
     def time_left(self):
         return time.time() < self.stop_at
@@ -201,10 +213,19 @@ class Agent:
     def languages(self):
         langs = [x for x in load(os.path.join(self.src, 'lib', 'l10n', 'languages.json'), [])
                  if not x.get('base') and x['code'] != 'en' and x['code'].lower().split('-')[0] not in FORBIDDEN]
-        mine = [x for i, x in enumerate(langs) if i % self.shards == self.shard]
-        t1 = [x for x in mine if levels.lang_tier(x['code']) == 1 and len(norm_pack(load(os.path.join(self.root, 'packs', f"{x['code']}.json"), {}), x['code'])['items']) < levels.lang_cap(x['code'])['max_items']]
-        pool = t1 or mine
-        return sorted(pool, key=lambda x: (levels.lang_tier(x['code']), x['code'] not in self.seeds and x['code'] != 'ar', random.random()))
+        if self.only:  # explicit list: language k of the list goes to shard k % shards (never two writers)
+            mine = [x for x in langs if x['code'] in self.only and self.only.index(x['code']) % self.shards == self.shard]
+        else:
+            mine = [x for i, x in enumerate(langs) if i % self.shards == self.shard]
+
+        def todo(x):  # still below its cap, or list words still without meaning bridges
+            pack = self.load_pack(x['code'])
+            return len(pack['items']) < levels.lang_cap(x['code'])['max_items'] or bool(gloss.targets(pack, self.shared))
+        t1 = [x for x in mine if levels.lang_tier(x['code']) == 1 and todo(x)]
+        pool = self.only and mine or t1 or mine
+        prio = levels.priority_langs()  # hub language (Hindi) is always handled first
+        return sorted(pool, key=lambda x: (x['code'] not in prio, levels.lang_tier(x['code']),
+                                          x['code'] not in self.seeds and x['code'] != 'ar', random.random()))
 
     def translate(self, lang, max_branches=16):
         code, name, script = lang['code'], lang['english'], lang.get('script', 'Latn')
@@ -219,7 +240,9 @@ class Agent:
                   'Follow the conventions of this language (gender, articles, formality, regional '
                   'standard) rather than English ones. Never include written pronunciation '
                   'or romanization. '
-                  'Answer JSON {"id": {"word": "..."}, ...}.')
+                  'Answer JSON {"id": {"word": "..."}, ...}.' +
+                  (f' Project rules for {name} (written in Arabic, follow them): {levels.lang_rules(code)}'
+                   if levels.lang_rules(code) else ''))
         review = (f'You are a native {name} reviewer. Flag ids whose {name} word is wrong, unnatural, a '
                   f'literal calque, a different sense than the note, misspelled, not in {script} script, '
                   f'or rude or inappropriate in any common meaning. {RULES}')
@@ -333,6 +356,8 @@ class Agent:
                 if not self.time_left():
                     break
                 self.translate(lang)
+                if self.time_left():
+                    gloss.run(self, lang, self.shared)
         except NoModelAvailable:
             self.log('- every model is resting; progress so far is saved')
         finally:
@@ -350,4 +375,4 @@ def arg(name, default):
 
 if __name__ == '__main__':
     Agent(arg('--root', '.'), arg('--src', '.'), int(arg('--shard', '0')), int(arg('--shards', '1')),
-          float(arg('--minutes', '30'))).run()
+          float(arg('--minutes', '30')), arg('--langs', '').replace(',', ' ').split()).run()
