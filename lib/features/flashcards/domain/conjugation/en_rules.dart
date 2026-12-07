@@ -11,7 +11,15 @@ class EnglishRules implements ConjugationRules {
     'read': 'read', 'say': 'said', 'know': 'knew', 'think': 'thought', 'buy': 'bought',
     'sit': 'sat', 'run': 'ran', 'speak': 'spoke', 'sleep': 'slept', 'find': 'found',
   };
-  static const _pron = ['I', 'you', 'he/she', 'we', 'you', 'they'];
+
+  @override
+  String get title => 'Conjugation';
+
+  @override
+  Map<String, String> get tenseLabels => const {'present': 'Present', 'past': 'Past'};
+
+  @override
+  List<String> get pronouns => const ['I', 'you', 'he / she', 'we', 'you', 'they'];
 
   @override
   List<String> get tenses => const ['present', 'past'];
@@ -54,6 +62,4 @@ class EnglishRules implements ConjugationRules {
     return '${v}ed';
   }
 
-  /// Pronouns shown beside the six slots.
-  static List<String> get pronouns => _pron;
 }

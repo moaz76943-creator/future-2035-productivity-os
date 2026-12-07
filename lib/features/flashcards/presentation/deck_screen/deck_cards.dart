@@ -245,6 +245,7 @@ extension _DeckCards on _DeckScreenState {
                       );
                       return _CardTile(
                         card: c,
+                        lang: deck.frontLang,
                         selecting: _selected.isNotEmpty,
                         selected: _selected.contains(c.id),
                         onTap: _selected.isNotEmpty

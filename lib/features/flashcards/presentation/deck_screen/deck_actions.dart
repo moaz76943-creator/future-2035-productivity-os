@@ -234,6 +234,11 @@ extension _DeckActions on _DeckScreenState {
         }
       case _CardAction.suspend:
         await _toggleSuspend(card);
+      case _CardAction.conjugate:
+        final deck = ref.read(deckProvider(widget.deckId)).value;
+        if (deck != null && mounted) {
+          await showConjugation(context, lang: deck.frontLang, lemma: card.front.trim().toLowerCase());
+        }
     }
   }
 

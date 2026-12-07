@@ -7,6 +7,11 @@ import 'fr_rules.dart';
 /// Irregular verbs are the only explicit data (their own tables in each `*_rules.dart`).
 /// Pronoun labels are the person slots: 0 I, 1 you, 2 he/she, 3 we, 4 you (pl.), 5 they.
 abstract interface class ConjugationRules {
+  /// Heading, tense names and person labels in the verb's own language (no app strings needed).
+  String get title;
+  Map<String, String> get tenseLabels;
+  List<String> get pronouns;
+
   /// Tenses the language offers, in display order ('present', 'past', 'imperative' ...).
   List<String> get tenses;
 

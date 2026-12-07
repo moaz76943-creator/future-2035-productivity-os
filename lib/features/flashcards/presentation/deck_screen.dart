@@ -49,6 +49,7 @@ import '../data/card_file_import.dart';
 import '../data/cards_transfer.dart';
 import '../data/flashcards_repository.dart';
 import 'widgets/card_form_sheet.dart';
+import 'widgets/conjugation_sheet.dart';
 import 'widgets/deck_form_sheet.dart';
 import '../../../core/design_system/components/app_sheet.dart';
 
@@ -67,7 +68,7 @@ enum _DeckMenu { paste, importFile, exportJson, exportCsv, edit, stats, layout, 
 /// Card list filters.
 enum _CardFilter { all, newCards, due, hard, favorites, suspended }
 
-enum _CardAction { favorite, duplicate, move, suspend }
+enum _CardAction { favorite, duplicate, move, suspend, conjugate }
 
 class DeckScreen extends ConsumerStatefulWidget {
   const DeckScreen({super.key, required this.deckId});

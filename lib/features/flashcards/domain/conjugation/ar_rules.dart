@@ -7,6 +7,15 @@ class ArabicRules implements ConjugationRules {
   const ArabicRules();
 
   @override
+  String get title => 'التصريف';
+
+  @override
+  Map<String, String> get tenseLabels => const {'past': 'الماضي', 'present': 'المضارع'};
+
+  @override
+  List<String> get pronouns => const ['أنا', 'أنتَ', 'هو', 'نحن', 'أنتم', 'هم'];
+
+  @override
   List<String> get tenses => const ['past', 'present'];
 
   @override
