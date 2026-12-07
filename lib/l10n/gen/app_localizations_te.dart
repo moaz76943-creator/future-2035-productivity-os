@@ -22,9 +22,6 @@ class AppLocalizationsTe extends AppLocalizations {
   String get navFocus => 'ఫోకస్';
 
   @override
-  String get navCalendar => 'క్యాలెండర్';
-
-  @override
   String get navSpaces => 'స్పేస్‌లు';
 
   @override
@@ -407,9 +404,6 @@ class AppLocalizationsTe extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'సైకిల్ $current / $total';
   }
-
-  @override
-  String get focusSkipBreak => 'విరామాన్ని దాటవేయి';
 
   @override
   String get focusStartBreak => 'విరామాన్ని ప్రారంభించు';
@@ -1744,12 +1738,6 @@ class AppLocalizationsTe extends AppLocalizations {
       'మీ డేటా ఈ పరికరంలో మాత్రమే నిల్వ చేయబడి ఎన్‌క్రిప్ట్ చేయబడుతుంది. ఖాతా, అనలిటిక్స్, ట్రాకింగ్ ఏవీ లేవు.';
 
   @override
-  String get backupTitle => 'నా డేటాను బ్యాకప్ చేయండి';
-
-  @override
-  String get backupDesc => 'అన్నింటి కాపీ. పాస్‌వర్డ్ ఐచ్ఛికం.';
-
-  @override
   String get settingsRestore => 'బ్యాకప్ నుండి పునరుద్ధరించు';
 
   @override
@@ -1780,11 +1768,6 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'పాస్‌వర్డ్‌ను నిర్ధారించండి';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'ఐచ్ఛికం. పాస్‌వర్డ్ వద్దనుకుంటే ఖాళీగా వదలండి, లేదా కనీసం $count అక్షరాలు వాడండి. పోయిన పాస్‌వర్డ్‌ను తిరిగి పొందలేరు.';
-  }
 
   @override
   String get backupPasswordMismatch => 'పాస్‌వర్డ్‌లు సరిపోలలేదు';
@@ -2302,11 +2285,6 @@ class AppLocalizationsTe extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count గడువు';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count కొత్తవి';
   }
 
   @override
@@ -4327,7 +4305,7 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'పొమోడోరో, కౌంట్‌డౌన్ లేదా పరిమితి లేని సమయాన్ని ఎంచుకుని ప్రారంభించు నొక్కండి; విరామాలు ఆటోమేటిక్‌గా అనుసరించవచ్చు. సెట్టింగ్‌లలో ముగింపు శబ్దాన్ని ఎంచుకోవచ్చు, ఫోకస్ సమయంలో అంతరాయం కలిగించవద్దును ఆన్ చేయవచ్చు, ప్రతి సెషన్‌తో ప్రకృతి శబ్దాలను ప్లే చేయవచ్చు.';
+      'పొమోడోరో, కౌంట్‌డౌన్ లేదా పరిమితి లేని సమయాన్ని ఎంచుకుని ప్రారంభించు నొక్కండి; విరామాలు ఆటోమేటిక్‌గా అనుసరించవచ్చు. ఫోకస్ స్క్రీన్‌లో సెషన్ ప్లాన్ కింద ముగింపు శబ్దాన్ని, ప్రతి సెషన్ ప్రకృతి శబ్దాలను ఎంచుకోండి. ఫోకస్ సమయంలో అంతరాయం కలిగించవద్దును సెట్టింగ్‌లలో ఆన్ చేయండి.';
 
   @override
   String get faqSoundsQ => 'ప్రకృతి శబ్దాలను కలపవచ్చా?';
@@ -5101,4 +5079,227 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'బంగారం';
+
+  @override
+  String get gameSentenceTitle => 'వాక్యాన్ని పూర్తి చేయండి';
+
+  @override
+  String get gameNeedSentences => 'ఈ ఆట ఆడటానికి ఉదాహరణలో పదం ఉన్న కనీసం 4 కార్డులను జోడించండి.';
+
+  @override
+  String get gameStatsTitle => 'ఆటలు';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count రౌండ్లు',
+      one: '1 రౌండ్',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'ఆటలు ఏమిటి?';
+
+  @override
+  String get faqGamesA =>
+      'ఆరు ఆటలు మీ రివ్యూ షెడ్యూల్‌ను తాకకుండా డెక్‌ను సాధన చేయిస్తాయి. రోజువారీ రౌండ్ అన్ని డెక్‌ల కష్టమైన కార్డులను కలుపుతుంది. పతకాలు మీ ఉత్తమ స్కోరును చూపుతాయి: కాంస్యం 60%, వెండి 80%, బంగారం 95%.';
+
+  @override
+  String get inviteFriendTitle => 'స్నేహితుడిని ఆహ్వానించండి';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" లో నాకు $total లో $right వచ్చాయి. మీరు నన్ను ఓడించగలరా?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'రోజువారీ రౌండ్ సిద్ధంగా ఉంది';
+
+  @override
+  String get notifDailyRoundBody => 'ఒక చిన్న ఆట మీ పదాలను తాజాగా ఉంచుతుంది.';
+
+  @override
+  String get settingsDailyRoundReminder => 'రోజువారీ రౌండ్ రిమైండర్';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'రోజుకు ఒకసారి, 4 కార్డులు ఆడదగినవిగా ఉన్నప్పుడు మాత్రమే. డిఫాల్ట్‌గా ఆఫ్.';
+
+  @override
+  String get packTopicHome => 'ఇల్లు';
+
+  @override
+  String get packTopicLife => 'జీవితం';
+
+  @override
+  String get packTopicStudy => 'చదువు';
+
+  @override
+  String get packTopicWorld => 'ప్రపంచం';
+
+  @override
+  String get packTopicStudyWork => 'చదువు మరియు పని';
+
+  @override
+  String get packTopicDailyLife => 'రోజువారీ జీవితం';
+
+  @override
+  String get packTopicBasics => 'ప్రాథమికాలు';
+
+  @override
+  String get packTopicAdvanced => 'అధునాతన అంశాలు';
+
+  @override
+  String get packTopicTravel => 'ప్రయాణం';
+
+  @override
+  String get packTopicWork => 'పని';
+
+  @override
+  String get packTopicHealth => 'ఆరోగ్యం';
+
+  @override
+  String get packTopicCareerTravel => 'వృత్తి మరియు ప్రయాణం';
+
+  @override
+  String get packTopicSocietyTech => 'సమాజం మరియు సాంకేతికత';
+
+  @override
+  String get packTopicFoodDrink => 'ఆహారం మరియు పానీయాలు';
+
+  @override
+  String get notifBriefTitle => 'మీ రోజు';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'ఈ రోజు పనులు: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'పునశ్చరణ కార్డులు: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'తదుపరి నమాజ్: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'ఉదయపు సారాంశం';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'ఈ రోజు పనులు, పునశ్చరణ కార్డులు, తదుపరి నమాజ్ ఒకే నోటిఫికేషన్‌లో';
+
+  @override
+  String get settingsMorningBriefTime => 'సారాంశ సమయం';
+
+  @override
+  String get reviewTrickyWord => 'కఠినమైన పదం';
+
+  @override
+  String get reviewCalmVisuals => 'కళ్లకు సౌకర్యం';
+
+  @override
+  String get reviewTravelMode => 'ప్రయాణ మోడ్';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus మీకు ఉపయోగపడుతోందా?';
+
+  @override
+  String get engagePromptBody =>
+      'ఇది మీ చదువుకు సహాయపడితే, త్వరిత రేటింగ్ లేదా స్నేహితునితో షేర్ చేయడం మాకు చాలా ముఖ్యం.';
+
+  @override
+  String get engageRate => 'యాప్‌ను రేట్ చేయండి';
+
+  @override
+  String get engageDone => 'మళ్ళీ అడగవద్దు';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'నేను ఇప్పుడే Deep Focus లో $minutes నిమిషాల అంతరాయం లేని ఫోకస్ సెషన్ పూర్తి చేశాను 🎯\nఆఫ్‌లైన్ స్టడీ టైమర్, స్మార్ట్ ఫ్లాష్‌కార్డ్‌లు మరియు డైలీ ప్లానర్:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Deep Focus తో తెలివిగా చదువుతున్నాను — ఆఫ్‌లైన్ పోమోడోరో టైమర్, స్మార్ట్ ఫ్లాష్‌కార్డ్‌లు మరియు పనులు ఒకే ప్రశాంత యాప్‌లో 📚✨\nGoogle Play లో ఉచితంగా ప్రయత్నించండి:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus లో వరుసగా $days రోజుల అధ్యయన స్ట్రీక్ సాధించాను 📚✨\nఉచితంగా మీ ఫోకస్ అలవాటును పెంచుకోండి:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus తో తయారు చేసిన నా స్టడీ నోట్స్ షేర్ చేస్తున్నాను 📖💡\nGoogle Play లో ఉచితంగా డౌన్‌లోడ్ చేసి ఆఫ్‌లైన్‌లో తెలివిగా చదవండి:';
+
+  @override
+  String get engageShareChallenge =>
+      'నేటి స్టడీ ఛాలెంజ్: మీరు ఎన్ని నిమిషాలు ఫోకస్ చేయగలరు? ⏱️🚀\nDeep Focus లో నాతో చేరండి (ఉచిత ఆఫ్‌లైన్ టైమర్ మరియు ఫ్లాష్‌కార్డ్‌లు):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus లో “$badge” బ్యాడ్జ్ సాధించాను 🏅\nఉచితంగా మీ ఫోకస్ అలవాటును పెంచుకోండి:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days రోజుల అధ్యయన స్ట్రీక్!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 గంటల ఫోకస్';
+
+  @override
+  String get engageBadgeCards => '100 కార్డ్‌లు రివ్యూ';
+
+  @override
+  String get engageInviteStudy => 'స్నేహితుడిని కలిసి చదవడానికి ఆహ్వానించండి';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'ఈ వారం నేను Deep Focus తో $time శ్రద్ధగా చదివాను 📚✨\nఉచితంగా ఫోకస్ అలవాటు పెంచుకోండి:';
+  }
+
+  @override
+  String get flashSubtitle => 'మీ కార్డులను క్రమబద్ధీకరించి తెలివిగా నేర్చుకోండి';
+
+  @override
+  String get tasksAddNewButton => 'కొత్త పనిని జోడించండి';
+
+  @override
+  String get focusReset => 'రీసెట్';
+
+  @override
+  String backupLast(String when) {
+    return 'చివరి బ్యాకప్: $when';
+  }
+
+  @override
+  String get backupTitle => 'నా డేటాను బ్యాకప్ చేయండి';
+
+  @override
+  String get backupDesc => 'అన్నింటి కాపీ. పాస్‌వర్డ్ ఐచ్ఛికం.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'ఐచ్ఛికం. పాస్‌వర్డ్ వద్దనుకుంటే ఖాళీగా వదలండి, లేదా కనీసం $count అక్షరాలు వాడండి. పోయిన పాస్‌వర్డ్‌ను తిరిగి పొందలేరు.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Deep Focus తో నా రోజును ప్లాన్ చేస్తున్నాను — పనులు మరియు ప్రశాంత ఫోకస్ టైమర్ ఒకే సరళ యాప్‌లో ✅\nGoogle Play లో ఉచితంగా ప్రయత్నించండి:';
+
+  @override
+  String get engageShareGoals =>
+      'Deep Focus తో నా లక్ష్యాల వైపు సాగుతున్నాను — చిన్న అడుగులు, ప్రశాంతంగా ట్రాకింగ్ 🎯\nGoogle Play లో ఉచితంగా ప్రయత్నించండి:';
+
+  @override
+  String get engageShareSounds =>
+      'Deep Focus లో ప్రకృతి ప్రశాంత శబ్దాలతో ఏకాగ్రత వహిస్తున్నాను — వర్షం, సముద్ర అలలు, అడవి పక్షులు 🌿\nGoogle Play లో ఉచితంగా ప్రయత్నించండి:';
 }

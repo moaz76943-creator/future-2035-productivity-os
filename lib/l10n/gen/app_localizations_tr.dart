@@ -22,9 +22,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get navFocus => 'Odak';
 
   @override
-  String get navCalendar => 'Takvim';
-
-  @override
   String get navSpaces => 'Alanlar';
 
   @override
@@ -405,9 +402,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Döngü $current / $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Molayı atla';
 
   @override
   String get focusStartBreak => 'Molayı başlat';
@@ -1734,12 +1728,6 @@ class AppLocalizationsTr extends AppLocalizations {
       'Verilerin yalnızca bu cihazda, şifreli olarak saklanır. Hesap yok, analiz yok, takip yok.';
 
   @override
-  String get backupTitle => 'Verilerimi yedekle';
-
-  @override
-  String get backupDesc => 'Her şeyin bir kopyası. Parola isteğe bağlıdır.';
-
-  @override
   String get settingsRestore => 'Yedekten geri yükle';
 
   @override
@@ -1770,11 +1758,6 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Parolayı onayla';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'İsteğe bağlı. Parolasız için boş bırakın veya en az $count karakter kullanın. Kaybolan parola geri alınamaz.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Parolalar eşleşmiyor';
@@ -2291,11 +2274,6 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count bekliyor';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count yeni';
   }
 
   @override
@@ -4315,7 +4293,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Pomodoro, geri sayım ya da serbest süreyi seç ve Başlat\'a bas; molalar otomatik gelebilir. Ayarlar\'da bitiş sesini seçebilir, odaklanırken Rahatsız Etmeyin\'i açabilir ve doğa seslerini her oturumla çalabilirsin.';
+      'Pomodoro, geri sayım ya da serbest süreyi seç ve Başlat\'a bas; molalar otomatik gelebilir. Odak ekranında oturum planının altında bitiş sesini ve her oturumun doğa seslerini seçebilirsin. Odaklanırken Rahatsız Etmeyin\'i Ayarlar\'dan açabilirsin.';
 
   @override
   String get faqSoundsQ => 'Doğa seslerini karıştırabilir miyim?';
@@ -5088,4 +5066,228 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Altın';
+
+  @override
+  String get gameSentenceTitle => 'Cümleyi tamamla';
+
+  @override
+  String get gameNeedSentences =>
+      'Bu oyunu oynamak için örneğinde kelimenin geçtiği en az 4 kart ekle.';
+
+  @override
+  String get gameStatsTitle => 'Oyunlar';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count tur',
+      one: '1 tur',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Oyunlar nedir?';
+
+  @override
+  String get faqGamesA =>
+      'Altı oyun, tekrar takvimine dokunmadan bir desteyi çalıştırır. Günlük tur tüm destelerin en zor kartlarını karıştırır. Madalyalar en iyi skorunu gösterir: bronz %60, gümüş %80, altın %95.';
+
+  @override
+  String get inviteFriendTitle => 'Arkadaşını davet et';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" oyununda $total sorudan $right doğru yaptım. Beni geçebilir misin?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Günlük tur hazır';
+
+  @override
+  String get notifDailyRoundBody => 'Kısa bir oyun kelimelerini taze tutar.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Günlük tur hatırlatıcısı';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Günde bir kez, yalnızca 4 kart oynanabilir olduğunda. Varsayılan olarak kapalı.';
+
+  @override
+  String get packTopicHome => 'Ev';
+
+  @override
+  String get packTopicLife => 'Yaşam';
+
+  @override
+  String get packTopicStudy => 'Eğitim';
+
+  @override
+  String get packTopicWorld => 'Dünya';
+
+  @override
+  String get packTopicStudyWork => 'Eğitim ve iş';
+
+  @override
+  String get packTopicDailyLife => 'Günlük yaşam';
+
+  @override
+  String get packTopicBasics => 'Temel bilgiler';
+
+  @override
+  String get packTopicAdvanced => 'İleri konular';
+
+  @override
+  String get packTopicTravel => 'Seyahat';
+
+  @override
+  String get packTopicWork => 'İş';
+
+  @override
+  String get packTopicHealth => 'Sağlık';
+
+  @override
+  String get packTopicCareerTravel => 'Kariyer ve seyahat';
+
+  @override
+  String get packTopicSocietyTech => 'Toplum ve teknoloji';
+
+  @override
+  String get packTopicFoodDrink => 'Yiyecek ve içecek';
+
+  @override
+  String get notifBriefTitle => 'Günün';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Bugünkü görevler: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Tekrar kartları: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Sonraki namaz: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Sabah özeti';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Bugünkü görevler, tekrar kartları ve sonraki namaz tek bildirimde';
+
+  @override
+  String get settingsMorningBriefTime => 'Özet saati';
+
+  @override
+  String get reviewTrickyWord => 'Zor kelime';
+
+  @override
+  String get reviewCalmVisuals => 'Göz konforu';
+
+  @override
+  String get reviewTravelMode => 'Seyahat modu';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus işine yarıyor mu?';
+
+  @override
+  String get engagePromptBody =>
+      'Çalışmanıza yardımcı oluyorsa, kısa bir puan ya da bir arkadaşınla paylaşmak bizim için çok değerli.';
+
+  @override
+  String get engageRate => 'Uygulamayı puanla';
+
+  @override
+  String get engageDone => 'Bir daha sorma';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Deep Focus’ta az önce $minutes dakikalık dikkat dağıtmayan bir odak oturumunu tamamladım 🎯\nÇevrimdışı çalışma zamanlayıcısı, akıllı kartlar ve günlük planlayıcı:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Deep Focus ile daha akıllı çalışıyorum — çevrimdışı Pomodoro zamanlayıcısı, akıllı kartlar ve görevler tek sakin uygulamada 📚✨\nGoogle Play’de ücretsiz deneyin:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus’ta $days günlük çalışma serisine ulaştım 📚✨\nOdak alışkanlığını ücretsiz oluştur:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus ile hazırladığım çalışma notlarını paylaşıyorum 📖💡\nGoogle Play’den ücretsiz indir, çevrimdışı daha akıllı çalış:';
+
+  @override
+  String get engageShareChallenge =>
+      'Bugünün çalışma meydan okuması: kaç dakika odaklanabilirsin? ⏱️🚀\nDeep Focus’ta bana katıl (ücretsiz çevrimdışı zamanlayıcı ve kartlar):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus’ta “$badge” rozetini kazandım 🏅\nOdak alışkanlığını ücretsiz oluştur:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days günlük çalışma serisi!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 saat odak';
+
+  @override
+  String get engageBadgeCards => '100 kart tekrarlandı';
+
+  @override
+  String get engageInviteStudy => 'Bir arkadaşını birlikte çalışmaya davet et';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Bu hafta Deep Focus ile $time odaklandım 📚✨\nOdak alışkanlığını ücretsiz oluştur:';
+  }
+
+  @override
+  String get flashSubtitle => 'Kartlarını düzenle ve akıllıca öğren';
+
+  @override
+  String get tasksAddNewButton => 'Yeni görev ekle';
+
+  @override
+  String get focusReset => 'Sıfırla';
+
+  @override
+  String backupLast(String when) {
+    return 'Son yedek: $when';
+  }
+
+  @override
+  String get backupTitle => 'Verilerimi yedekle';
+
+  @override
+  String get backupDesc => 'Her şeyin bir kopyası. Parola isteğe bağlıdır.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'İsteğe bağlı. Parolasız için boş bırakın veya en az $count karakter kullanın. Kaybolan parola geri alınamaz.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Günümü Deep Focus ile planlıyorum — görevler ve sakin bir odak zamanlayıcısı tek bir basit uygulamada ✅\nGoogle Play’de ücretsiz deneyin:';
+
+  @override
+  String get engageShareGoals =>
+      'Deep Focus ile hedeflerime ilerliyorum — küçük adımlar, sakin takip 🎯\nGoogle Play’de ücretsiz deneyin:';
+
+  @override
+  String get engageShareSounds =>
+      'Deep Focus’ta sakin doğa sesleriyle odaklanıyorum — yağmur, deniz dalgaları ve orman kuşları 🌿\nGoogle Play’de ücretsiz deneyin:';
 }

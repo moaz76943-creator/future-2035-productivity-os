@@ -22,9 +22,6 @@ class AppLocalizationsKa extends AppLocalizations {
   String get navFocus => 'ფოკუსი';
 
   @override
-  String get navCalendar => 'კალენდარი';
-
-  @override
   String get navSpaces => 'სივრცეები';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsKa extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'ციკლი $current/$total';
   }
-
-  @override
-  String get focusSkipBreak => 'შესვენების გამოტოვება';
 
   @override
   String get focusStartBreak => 'შესვენების დაწყება';
@@ -1741,12 +1735,6 @@ class AppLocalizationsKa extends AppLocalizations {
       'თქვენი მონაცემები მხოლოდ ამ მოწყობილობაზე ინახება და დაშიფრულია. არ არის ანგარიში, ანალიტიკა ან თვალთვალი.';
 
   @override
-  String get backupTitle => 'მონაცემების სარეზერვო ასლის შექმნა';
-
-  @override
-  String get backupDesc => 'ყველაფრის ასლი. პაროლი არჩევითია.';
-
-  @override
   String get settingsRestore => 'სარეზერვო ასლიდან აღდგენა';
 
   @override
@@ -1777,11 +1765,6 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'დაადასტურეთ პაროლი';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'არჩევითია. დატოვეთ ცარიელი პაროლის გარეშე ან გამოიყენეთ მინიმუმ $count სიმბოლო. დაკარგული პაროლის აღდგენა შეუძლებელია.';
-  }
 
   @override
   String get backupPasswordMismatch => 'პაროლები არ ემთხვევა';
@@ -2298,11 +2281,6 @@ class AppLocalizationsKa extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count ვადიანი';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count ახალი';
   }
 
   @override
@@ -4326,7 +4304,7 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'აირჩიეთ პომოდორო, უკუთვლა ან ღია დრო და დააჭირეთ „დაწყებას“; შესვენებები შეიძლება ავტომატურად მოჰყვეს. პარამეტრებში შეგიძლიათ აირჩიოთ დასრულების ხმა, ჩართოთ „არ შემაწუხოთ“ ფოკუსისას და დაუკრათ ბუნების ხმები ყოველ სესიაზე.';
+      'აირჩიეთ პომოდორო, უკუთვლა ან ღია დრო და დააჭირეთ „დაწყებას“; შესვენებები შეიძლება ავტომატურად მოჰყვეს. ფოკუსის ეკრანზე, სესიების გეგმის ქვემოთ, აირჩიეთ დასრულების ხმა და ყოველი სესიის ბუნების ხმები. „არ შემაწუხოთ“ ფოკუსისას ჩართეთ პარამეტრებში.';
 
   @override
   String get faqSoundsQ => 'შეიძლება ბუნების ხმების შერევა?';
@@ -5099,4 +5077,228 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'ოქრო';
+
+  @override
+  String get gameSentenceTitle => 'დაასრულე წინადადება';
+
+  @override
+  String get gameNeedSentences =>
+      'ამ თამაშისთვის დაამატე მინიმუმ 4 ბარათი, რომელთა მაგალითი სიტყვას შეიცავს.';
+
+  @override
+  String get gameStatsTitle => 'თამაშები';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count რაუნდი',
+      one: '1 რაუნდი',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'რა არის თამაშები?';
+
+  @override
+  String get faqGamesA =>
+      'ექვსი თამაში ივარჯიშებს დასტას გამეორების გრაფიკის შეხების გარეშე. დღის რაუნდი ყველა დასტის ყველაზე რთულ ბარათებს ურევს. მედლები გიჩვენებს საუკეთესო შედეგს: ბრინჯაო 60%, ვერცხლი 80%, ოქრო 95%.';
+
+  @override
+  String get inviteFriendTitle => 'მოიწვიე მეგობარი';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" თამაშში $total-დან $right სწორი მქონდა. შეგიძლია მომიგო?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'დღის რაუნდი მზადაა';
+
+  @override
+  String get notifDailyRoundBody => 'მოკლე თამაში სიტყვებს ახალს ინახავს.';
+
+  @override
+  String get settingsDailyRoundReminder => 'დღის რაუნდის შეხსენება';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'დღეში ერთხელ, მხოლოდ როცა 4 ბარათით თამაშია შესაძლებელი. ნაგულისხმევად გამორთულია.';
+
+  @override
+  String get packTopicHome => 'სახლი';
+
+  @override
+  String get packTopicLife => 'ცხოვრება';
+
+  @override
+  String get packTopicStudy => 'სწავლა';
+
+  @override
+  String get packTopicWorld => 'მსოფლიო';
+
+  @override
+  String get packTopicStudyWork => 'სწავლა და სამუშაო';
+
+  @override
+  String get packTopicDailyLife => 'ყოველდღიური ცხოვრება';
+
+  @override
+  String get packTopicBasics => 'საფუძვლები';
+
+  @override
+  String get packTopicAdvanced => 'რთული თემები';
+
+  @override
+  String get packTopicTravel => 'მოგზაურობა';
+
+  @override
+  String get packTopicWork => 'სამუშაო';
+
+  @override
+  String get packTopicHealth => 'ჯანმრთელობა';
+
+  @override
+  String get packTopicCareerTravel => 'კარიერა და მოგზაურობა';
+
+  @override
+  String get packTopicSocietyTech => 'საზოგადოება და ტექნოლოგია';
+
+  @override
+  String get packTopicFoodDrink => 'საკვები და სასმელი';
+
+  @override
+  String get notifBriefTitle => 'თქვენი დღე';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'დღევანდელი ამოცანები: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'გასამეორებელი ბარათები: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'შემდეგი ლოცვა: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'დილის შეჯამება';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'დღევანდელი ამოცანები, გასამეორებელი ბარათები და შემდეგი ლოცვა ერთ შეტყობინებაში';
+
+  @override
+  String get settingsMorningBriefTime => 'შეჯამების დრო';
+
+  @override
+  String get reviewTrickyWord => 'რთული სიტყვა';
+
+  @override
+  String get reviewCalmVisuals => 'თვალის კომფორტი';
+
+  @override
+  String get reviewTravelMode => 'მოგზაურობის რეჟიმი';
+
+  @override
+  String get engagePromptTitle => 'გეხმარებათ Deep Focus?';
+
+  @override
+  String get engagePromptBody =>
+      'თუ სწავლაში გეხმარებათ, სწრაფი შეფასება ან მეგობრისთვის გაზიარება ჩვენთვის ძალიან ბევრს ნიშნავს.';
+
+  @override
+  String get engageRate => 'აპის შეფასება';
+
+  @override
+  String get engageDone => 'აღარ მკითხო';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'ახლახან დავასრულე $minutes-წუთიანი ფოკუს სესია Deep Focus-ში, ყურადღების გაფანტვის გარეშე 🎯\nსასწავლო ტაიმერი, ჭკვიანი ბარათები და დღის დამგეგმავი ინტერნეტის გარეშე:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'უფრო ჭკვიანურად ვსწავლობ Deep Focus-ით — ოფლაინ Pomodoro ტაიმერი, ჭკვიანი ბარათები და ამოცანები ერთ მშვიდ აპში 📚✨\nსცადეთ უფასოდ Google Play-ზე:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus-ში $days დღიანი სწავლის სერია მივიღე 📚✨\nშექმენით კონცენტრაციის ჩვევა უფასოდ:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'ვიზიარებ Deep Focus-ით შექმნილ სასწავლო ჩანაწერებს 📖💡\nჩამოტვირთეთ უფასოდ Google Play-დან და ისწავლეთ ჭკვიანურად ინტერნეტის გარეშე:';
+
+  @override
+  String get engageShareChallenge =>
+      'დღევანდელი სასწავლო გამოწვევა: რამდენ წუთს შეძლებთ კონცენტრაციას? ⏱️🚀\nგამომყევით Deep Focus-ში (უფასო ოფლაინ ტაიმერი და ბარათები):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus-ში მივიღე «$badge» ნიშანი 🏅\nშექმენით კონცენტრაციის ჩვევა უფასოდ:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days დღიანი სწავლის სერია!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 საათი ფოკუსი';
+
+  @override
+  String get engageBadgeCards => '100 ბარათი გამეორებულია';
+
+  @override
+  String get engageInviteStudy => 'მოიწვიეთ მეგობარი ერთად სასწავლად';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'ამ კვირას Deep Focus-ით $time კონცენტრირებულად ვისწავლე 📚✨\nშექმენი ფოკუსის ჩვევა უფასოდ:';
+  }
+
+  @override
+  String get flashSubtitle => 'მოაწესრიგე შენი ბარათები და ისწავლე ჭკვიანურად';
+
+  @override
+  String get tasksAddNewButton => 'ახალი ამოცანის დამატება';
+
+  @override
+  String get focusReset => 'გადატვირთვა';
+
+  @override
+  String backupLast(String when) {
+    return 'ბოლო სარეზერვო ასლი: $when';
+  }
+
+  @override
+  String get backupTitle => 'მონაცემების სარეზერვო ასლის შექმნა';
+
+  @override
+  String get backupDesc => 'ყველაფრის ასლი. პაროლი არჩევითია.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'არჩევითია. დატოვეთ ცარიელი პაროლის გარეშე ან გამოიყენეთ მინიმუმ $count სიმბოლო. დაკარგული პაროლის აღდგენა შეუძლებელია.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'ჩემს დღეს Deep Focus-ით ვგეგმავ — ამოცანები და მშვიდი ფოკუსის ტაიმერი ერთ მარტივ აპში ✅\nსცადეთ უფასოდ Google Play-ზე:';
+
+  @override
+  String get engageShareGoals =>
+      'Deep Focus-ით ჩემი მიზნებისკენ მივიწევ — პატარა ნაბიჯები, მშვიდად თვალყურმოდევნებული 🎯\nსცადეთ უფასოდ Google Play-ზე:';
+
+  @override
+  String get engageShareSounds =>
+      'Deep Focus-ში ბუნების მშვიდ ხმებზე ვკონცენტრირდები — წვიმა, ოკეანის ტალღები და ტყის ფრინველები 🌿\nსცადეთ უფასოდ Google Play-ზე:';
 }

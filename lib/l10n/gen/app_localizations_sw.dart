@@ -22,9 +22,6 @@ class AppLocalizationsSw extends AppLocalizations {
   String get navFocus => 'Umakini';
 
   @override
-  String get navCalendar => 'Kalenda';
-
-  @override
   String get navSpaces => 'Nafasi';
 
   @override
@@ -405,9 +402,6 @@ class AppLocalizationsSw extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Mzunguko $current kati ya $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Ruka mapumziko';
 
   @override
   String get focusStartBreak => 'Anza mapumziko';
@@ -1739,12 +1733,6 @@ class AppLocalizationsSw extends AppLocalizations {
       'Data yako huhifadhiwa kwenye kifaa hiki pekee na imesimbwa. Hakuna akaunti, hakuna takwimu na hakuna ufuatiliaji.';
 
   @override
-  String get backupTitle => 'Hifadhi nakala ya data yangu';
-
-  @override
-  String get backupDesc => 'Nakala ya kila kitu. Nenosiri si lazima.';
-
-  @override
   String get settingsRestore => 'Rejesha kutoka nakala rudufu';
 
   @override
@@ -1775,11 +1763,6 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Thibitisha nenosiri';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Hiari. Acha wazi kama hutaki nenosiri, au tumia angalau herufi $count. Nenosiri lililopotea haliwezi kurejeshwa.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Manenosiri hayalingani';
@@ -2296,11 +2279,6 @@ class AppLocalizationsSw extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count za kurudia';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count mpya';
   }
 
   @override
@@ -4323,7 +4301,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Chagua Pomodoro, kuhesabu kurudi nyuma au muda huru na ubonyeze Anza; mapumziko yanaweza kufuata kiotomatiki. Katika Mipangilio unaweza kuchagua sauti ya mwisho, kuwasha Usinisumbue wakati wa umakini, na kucheza sauti zako za asili kila kipindi.';
+      'Chagua Pomodoro, kuhesabu kurudi nyuma au muda huru na ubonyeze Anza; mapumziko yanaweza kufuata kiotomatiki. Kwenye skrini ya Umakini, chini ya mpango wa vipindi, chagua sauti ya mwisho na sauti za asili kwa kila kipindi. Washa Usinisumbue wakati wa umakini katika Mipangilio.';
 
   @override
   String get faqSoundsQ => 'Je, ninaweza kuchanganya sauti za asili?';
@@ -5096,4 +5074,228 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Dhahabu';
+
+  @override
+  String get gameSentenceTitle => 'Kamilisha sentensi';
+
+  @override
+  String get gameNeedSentences =>
+      'Ili kucheza mchezo huu, ongeza kadi angalau 4 ambazo mfano wake una neno.';
+
+  @override
+  String get gameStatsTitle => 'Michezo';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'raundi $count',
+      one: 'raundi 1',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Michezo ni nini?';
+
+  @override
+  String get faqGamesA =>
+      'Michezo sita hufanyisha mazoezi ya seti bila kugusa ratiba yako ya marudio. Raundi ya kila siku huchanganya kadi ngumu zaidi za seti zote. Medali huonyesha alama yako bora: shaba 60%, fedha 80%, dhahabu 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Mwalike rafiki';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Nilipata $right kati ya $total katika \"$game\". Unaweza kunishinda?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Raundi ya kila siku iko tayari';
+
+  @override
+  String get notifDailyRoundBody => 'Mchezo mfupi huweka maneno yako mapya.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Kikumbusho cha raundi ya kila siku';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Mara moja kwa siku, tu wakati kadi 4 zinaweza kuchezwa. Imezimwa kwa chaguo-msingi.';
+
+  @override
+  String get packTopicHome => 'Nyumbani';
+
+  @override
+  String get packTopicLife => 'Maisha';
+
+  @override
+  String get packTopicStudy => 'Masomo';
+
+  @override
+  String get packTopicWorld => 'Dunia';
+
+  @override
+  String get packTopicStudyWork => 'Masomo na kazi';
+
+  @override
+  String get packTopicDailyLife => 'Maisha ya kila siku';
+
+  @override
+  String get packTopicBasics => 'Misingi';
+
+  @override
+  String get packTopicAdvanced => 'Mada za juu';
+
+  @override
+  String get packTopicTravel => 'Safari';
+
+  @override
+  String get packTopicWork => 'Kazi';
+
+  @override
+  String get packTopicHealth => 'Afya';
+
+  @override
+  String get packTopicCareerTravel => 'Kazi na safari';
+
+  @override
+  String get packTopicSocietyTech => 'Jamii na teknolojia';
+
+  @override
+  String get packTopicFoodDrink => 'Chakula na vinywaji';
+
+  @override
+  String get notifBriefTitle => 'Siku yako';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Kazi za leo: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kadi za kurudia: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Swala inayofuata: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Muhtasari wa asubuhi';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Kazi za leo, kadi za kurudia na swala inayofuata katika arifa moja';
+
+  @override
+  String get settingsMorningBriefTime => 'Muda wa muhtasari';
+
+  @override
+  String get reviewTrickyWord => 'Neno gumu';
+
+  @override
+  String get reviewCalmVisuals => 'Faraja ya macho';
+
+  @override
+  String get reviewTravelMode => 'Hali ya safari';
+
+  @override
+  String get engagePromptTitle => 'Je, Deep Focus inakusaidia?';
+
+  @override
+  String get engagePromptBody =>
+      'Ikiwa inasaidia masomo yako, ukadiriaji wa haraka au kuishiriki na rafiki kunamaanisha mengi.';
+
+  @override
+  String get engageRate => 'Kadiria programu';
+
+  @override
+  String get engageDone => 'Usiulize tena';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Nimemaliza kipindi cha kuzingatia cha dakika $minutes bila usumbufu kwenye Deep Focus 🎯\nSaa ya kusoma, kadi mahiri na mpangaji wa kila siku bila intaneti:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Nasoma kwa busara zaidi na Deep Focus — saa ya Pomodoro bila intaneti, kadi mahiri na kazi katika programu moja tulivu 📚✨\nIjaribu bila malipo kwenye Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Nimefikia mfululizo wa siku $days za kusoma kwenye Deep Focus 📚✨\nJenga mazoea yako ya kuzingatia bila malipo:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Nashiriki maelezo yangu ya kusoma yaliyotengenezwa kwa Deep Focus 📖💡\nPakua bila malipo kwenye Google Play na usome kwa busara bila intaneti:';
+
+  @override
+  String get engageShareChallenge =>
+      'Changamoto ya kusoma ya leo: unaweza kuzingatia dakika ngapi? ⏱️🚀\nJiunge nami kwenye Deep Focus (kipima muda na kadi bila malipo, bila intaneti):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Nimepata beji ya “$badge” kwenye Deep Focus 🏅\nJenga mazoea yako ya kuzingatia bila malipo:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'Mfululizo wa siku $days za kusoma!';
+  }
+
+  @override
+  String get engageBadgeFocus => 'Saa 5 za kuzingatia';
+
+  @override
+  String get engageBadgeCards => 'Kadi 100 zimerudiwa';
+
+  @override
+  String get engageInviteStudy => 'Mwalike rafiki asome nawe';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Wiki hii nimejikita $time na Deep Focus 📚✨\nJenga tabia ya umakini bila malipo:';
+  }
+
+  @override
+  String get flashSubtitle => 'Panga kadi zako na ujifunze kwa busara';
+
+  @override
+  String get tasksAddNewButton => 'Ongeza jukumu jipya';
+
+  @override
+  String get focusReset => 'Weka upya';
+
+  @override
+  String backupLast(String when) {
+    return 'Nakala rudufu ya mwisho: $when';
+  }
+
+  @override
+  String get backupTitle => 'Hifadhi nakala ya data yangu';
+
+  @override
+  String get backupDesc => 'Nakala ya kila kitu. Nenosiri si lazima.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Hiari. Acha wazi kama hutaki nenosiri, au tumia angalau herufi $count. Nenosiri lililopotea haliwezi kurejeshwa.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Napanga siku yangu na Deep Focus — kazi na kipima muda tulivu cha umakini katika programu moja rahisi ✅\nIjaribu bila malipo kwenye Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Nafuatilia malengo yangu na Deep Focus — hatua ndogo, kwa utulivu 🎯\nIjaribu bila malipo kwenye Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Nakazia fikira kwa sauti tulivu za asili katika Deep Focus — mvua, mawimbi ya bahari na ndege wa msituni 🌿\nIjaribu bila malipo kwenye Google Play:';
 }

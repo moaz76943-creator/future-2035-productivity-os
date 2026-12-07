@@ -22,9 +22,6 @@ class AppLocalizationsMn extends AppLocalizations {
   String get navFocus => 'Төвлөрөл';
 
   @override
-  String get navCalendar => 'Хуанли';
-
-  @override
   String get navSpaces => 'Орон зай';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsMn extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Мөчлөг $current/$total';
   }
-
-  @override
-  String get focusSkipBreak => 'Завсарлагыг алгасах';
 
   @override
   String get focusStartBreak => 'Завсарлага эхлүүлэх';
@@ -1745,12 +1739,6 @@ class AppLocalizationsMn extends AppLocalizations {
       'Таны өгөгдөл зөвхөн энэ төхөөрөмжид шифрлэгдэн хадгалагдана. Бүртгэл, аналитик, хяналт байхгүй.';
 
   @override
-  String get backupTitle => 'Миний өгөгдлийн нөөц хуулбар үүсгэх';
-
-  @override
-  String get backupDesc => 'Бүх зүйлийн хуулбар. Нууц үг заавал биш.';
-
-  @override
   String get settingsRestore => 'Нөөц хуулбараас сэргээх';
 
   @override
@@ -1781,11 +1769,6 @@ class AppLocalizationsMn extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Нууц үгээ баталгаажуулах';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Заавал биш. Нууц үггүй бол хоосон орхино уу, эсвэл дор хаяж $count тэмдэгт ашиглана уу. Алдсан нууц үгийг сэргээх боломжгүй.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Нууц үг таарахгүй байна';
@@ -2303,11 +2286,6 @@ class AppLocalizationsMn extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count хүлээгдэж буй';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count шинэ';
   }
 
   @override
@@ -4329,7 +4307,7 @@ class AppLocalizationsMn extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Помодоро, буурах тоолол эсвэл нээлттэй цагийг сонгоод «Эхлэх» дарна уу; завсарлага автоматаар үргэлжилж болно. Тохиргоонд дуусах дуугаа сонгох, төвлөрөх үед «Бүү саад бол»-ыг асаах, байгалийн дуугаа сесс бүртэй хамт тоглуулах боломжтой.';
+      'Помодоро, буурах тоолол эсвэл нээлттэй цагийг сонгоод «Эхлэх» дарна уу; завсарлага автоматаар үргэлжилж болно. Төвлөрөх дэлгэцэн дээр сессийн төлөвлөгөөний доор дуусах дуу болон сесс бүрийн байгалийн дуугаа сонгоно. Төвлөрөх үеийн «Бүү саад бол»-ыг Тохиргооноос асаана.';
 
   @override
   String get faqSoundsQ => 'Байгалийн дууг хольж болох уу?';
@@ -5104,4 +5082,228 @@ class AppLocalizationsMn extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Алт';
+
+  @override
+  String get gameSentenceTitle => 'Өгүүлбэрийг гүйцээ';
+
+  @override
+  String get gameNeedSentences =>
+      'Энэ тоглоомыг тоглохын тулд жишээнд нь үг агуулсан 4-өөс доошгүй карт нэм.';
+
+  @override
+  String get gameStatsTitle => 'Тоглоомууд';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count тойрог',
+      one: '1 тойрог',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Тоглоомууд гэж юу вэ?';
+
+  @override
+  String get faqGamesA =>
+      'Зургаан тоглоом давтлагын хуваарьт хүрэлгүйгээр багцыг дадлагжуулна. Өдрийн тойрог бүх багцын хамгийн хэцүү картуудыг холино. Медаль таны шилдэг дүнг харуулна: хүрэл 60%, мөнгө 80%, алт 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Найзаа урь';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" тоглоомд $total-аас $right зөв хариуллаа. Чи намайг ялж чадах уу?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Өдрийн тойрог бэлэн боллоо';
+
+  @override
+  String get notifDailyRoundBody => 'Богино тоглоом үгсийг чинь шинэ байлгана.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Өдрийн тойргийн сануулга';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Өдөрт нэг удаа, 4 карт тоглох боломжтой үед л. Анхдагчаар унтраалттай.';
+
+  @override
+  String get packTopicHome => 'Гэр';
+
+  @override
+  String get packTopicLife => 'Амьдрал';
+
+  @override
+  String get packTopicStudy => 'Сургууль';
+
+  @override
+  String get packTopicWorld => 'Дэлхий';
+
+  @override
+  String get packTopicStudyWork => 'Сурлага ба ажил';
+
+  @override
+  String get packTopicDailyLife => 'Өдөр тутмын амьдрал';
+
+  @override
+  String get packTopicBasics => 'Үндэс';
+
+  @override
+  String get packTopicAdvanced => 'Ахисан сэдэв';
+
+  @override
+  String get packTopicTravel => 'Аялал';
+
+  @override
+  String get packTopicWork => 'Ажил';
+
+  @override
+  String get packTopicHealth => 'Эрүүл мэнд';
+
+  @override
+  String get packTopicCareerTravel => 'Карьер ба аялал';
+
+  @override
+  String get packTopicSocietyTech => 'Нийгэм ба технологи';
+
+  @override
+  String get packTopicFoodDrink => 'Хоол ба ундаа';
+
+  @override
+  String get notifBriefTitle => 'Таны өдөр';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Өнөөдрийн ажил: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Давтах карт: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Дараагийн мөргөл: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Өглөөний тойм';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Өнөөдрийн ажил, давтах карт болон дараагийн мөргөлийг нэг мэдэгдлээр';
+
+  @override
+  String get settingsMorningBriefTime => 'Тоймын цаг';
+
+  @override
+  String get reviewTrickyWord => 'Хэцүү үг';
+
+  @override
+  String get reviewCalmVisuals => 'Нүдэнд тайвшрал';
+
+  @override
+  String get reviewTravelMode => 'Аяллын горим';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus танд тусалж байна уу?';
+
+  @override
+  String get engagePromptBody =>
+      'Хичээлд тусалдаг бол түргэн үнэлгээ өгөх эсвэл найздаа хуваалцах нь бидэнд маш чухал.';
+
+  @override
+  String get engageRate => 'Апп-ыг үнэлэх';
+
+  @override
+  String get engageDone => 'Дахиж бүү асуу';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Deep Focus дээр $minutes минутын сатаарахгүй фокус хичээлээ дөнгөж дуусгалаа 🎯\nОфлайн хичээлийн таймер, ухаалаг картууд, өдрийн төлөвлөгч:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Deep Focus-аар илүү ухаалгаар сурч байна — офлайн Pomodoro таймер, ухаалаг картууд, даалгавар нэг тайван апп-д 📚✨\nGoogle Play дээр үнэгүй туршаарай:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus дээр $days өдрийн дараалсан суралцах цувралд хүрлээ 📚✨\nФокусын дадлаа үнэгүй бий болго:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus-аар хийсэн хичээлийн тэмдэглэлээ хуваалцаж байна 📖💡\nGoogle Play-ээс үнэгүй татаж, офлайнаар ухаалаг суралц:';
+
+  @override
+  String get engageShareChallenge =>
+      'Өнөөдрийн суралцах сорилт: хэдэн минут фокуслаж чадах вэ? ⏱️🚀\nDeep Focus дээр надтай нэгд (үнэгүй офлайн таймер ба картууд):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus дээр “$badge” тэмдэг авлаа 🏅\nФокусын дадлаа үнэгүй бий болго:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days өдрийн суралцах цуврал!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 цагийн фокус';
+
+  @override
+  String get engageBadgeCards => '100 карт давтсан';
+
+  @override
+  String get engageInviteStudy => 'Найзаа хамт суралцахыг урь';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Энэ долоо хоногт Deep Focus-аар $time төвлөрч суралцлаа 📚✨\nТөвлөрөх зуршлаа үнэгүй бий болго:';
+  }
+
+  @override
+  String get flashSubtitle => 'Картуудаа цэгцэлж, ухаалгаар сур';
+
+  @override
+  String get tasksAddNewButton => 'Шинэ даалгавар нэмэх';
+
+  @override
+  String get focusReset => 'Дахин тохируулах';
+
+  @override
+  String backupLast(String when) {
+    return 'Сүүлийн нөөц: $when';
+  }
+
+  @override
+  String get backupTitle => 'Миний өгөгдлийн нөөц хуулбар үүсгэх';
+
+  @override
+  String get backupDesc => 'Бүх зүйлийн хуулбар. Нууц үг заавал биш.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Заавал биш. Нууц үггүй бол хоосон орхино уу, эсвэл дор хаяж $count тэмдэгт ашиглана уу. Алдсан нууц үгийг сэргээх боломжгүй.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Deep Focus-аар өдрөө төлөвлөж байна — даалгавар болон тайван анхаарлын таймер нэг энгийн апп-д ✅\nGoogle Play дээр үнэгүй туршаарай:';
+
+  @override
+  String get engageShareGoals =>
+      'Deep Focus-аар зорилгууд руугаа алхаж байна — жижиг алхмууд, тайван хянана 🎯\nGoogle Play дээр үнэгүй туршаарай:';
+
+  @override
+  String get engageShareSounds =>
+      'Deep Focus-д байгалийн тайван дуунуудаар төвлөрч байна — бороо, далайн давалгаа, ойн шувууд 🌿\nGoogle Play дээр үнэгүй туршаарай:';
 }

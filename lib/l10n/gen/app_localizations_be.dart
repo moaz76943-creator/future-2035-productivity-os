@@ -22,9 +22,6 @@ class AppLocalizationsBe extends AppLocalizations {
   String get navFocus => 'Фокус';
 
   @override
-  String get navCalendar => 'Каляндар';
-
-  @override
   String get navSpaces => 'Прасторы';
 
   @override
@@ -410,9 +407,6 @@ class AppLocalizationsBe extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Цыкл $current з $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Прапусціць перапынак';
 
   @override
   String get focusStartBreak => 'Пачаць перапынак';
@@ -1809,12 +1803,6 @@ class AppLocalizationsBe extends AppLocalizations {
       'Вашы даныя захоўваюцца толькі на гэтай прыладзе і зашыфраваны. Няма ўліковага запісу, аналітыкі і адсочвання.';
 
   @override
-  String get backupTitle => 'Зрабіць рэзервовую копію даных';
-
-  @override
-  String get backupDesc => 'Копія ўсяго. Пароль неабавязковы.';
-
-  @override
   String get settingsRestore => 'Аднавіць з рэзервовай копіі';
 
   @override
@@ -1845,11 +1833,6 @@ class AppLocalizationsBe extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Пацвердзіце пароль';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Неабавязкова. Пакіньце пустым — без пароля, або ўвядзіце мінімум $count сімвалаў. Згублены пароль аднавіць нельга.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Паролі не супадаюць';
@@ -2384,11 +2367,6 @@ class AppLocalizationsBe extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return 'Да паўтарэння: $count';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return 'Новых: $count';
   }
 
   @override
@@ -4450,7 +4428,7 @@ class AppLocalizationsBe extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Выберыце Pomodoro, таймер або свабодны час і націсніце «Пачаць»; перапынкі могуць пачынацца аўтаматычна. У наладах можна выбраць гук завяршэння, уключыць «Не турбаваць» падчас фокусу і ўключаць гукі прыроды з кожным сеансам.';
+      'Выберыце Pomodoro, таймер або свабодны час і націсніце «Пачаць»; перапынкі могуць пачынацца аўтаматычна. На экране фокусу пад планам сеансаў выберыце гук завяршэння і гукі прыроды для кожнага сеанса. «Не турбаваць» падчас фокусу ўключаецца ў наладах.';
 
   @override
   String get faqSoundsQ => 'Ці можна змешваць гукі прыроды?';
@@ -5229,4 +5207,230 @@ class AppLocalizationsBe extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Золата';
+
+  @override
+  String get gameSentenceTitle => 'Дапоўніце сказ';
+
+  @override
+  String get gameNeedSentences =>
+      'Дадайце не менш за 4 карткі, у прыкладзе якіх ёсць слова, каб гуляць у гэтую гульню.';
+
+  @override
+  String get gameStatsTitle => 'Гульні';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count раўнда',
+      many: '$count раўндаў',
+      few: '$count раўнды',
+      one: '$count раўнд',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Што за гульні?';
+
+  @override
+  String get faqGamesA =>
+      'Шэсць гульняў трэніруюць калоду, не кранаючы графік паўтарэння. Штодзённы раўнд змешвае самыя цяжкія карткі ўсіх калод. Медалі паказваюць лепшы вынік: бронза 60%, срэбра 80%, золата 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Запрасіць сябра';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Я атрымаў $right з $total у гульні \"$game\". Зможаш мяне абыграць?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Штодзённы раўнд гатовы';
+
+  @override
+  String get notifDailyRoundBody => 'Кароткая гульня трымае вашы словы свежымі.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Напамін пра штодзённы раўнд';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Раз на дзень, толькі калі можна згуляць 4 карткамі. Па змаўчанні выключана.';
+
+  @override
+  String get packTopicHome => 'Дом';
+
+  @override
+  String get packTopicLife => 'Жыццё';
+
+  @override
+  String get packTopicStudy => 'Вучоба';
+
+  @override
+  String get packTopicWorld => 'Свет';
+
+  @override
+  String get packTopicStudyWork => 'Вучоба і праца';
+
+  @override
+  String get packTopicDailyLife => 'Штодзённае жыццё';
+
+  @override
+  String get packTopicBasics => 'Асновы';
+
+  @override
+  String get packTopicAdvanced => 'Складаныя тэмы';
+
+  @override
+  String get packTopicTravel => 'Падарожжы';
+
+  @override
+  String get packTopicWork => 'Праца';
+
+  @override
+  String get packTopicHealth => 'Здароўе';
+
+  @override
+  String get packTopicCareerTravel => 'Кар\'ера і падарожжы';
+
+  @override
+  String get packTopicSocietyTech => 'Грамадства і тэхналогіі';
+
+  @override
+  String get packTopicFoodDrink => 'Ежа і напоі';
+
+  @override
+  String get notifBriefTitle => 'Ваш дзень';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Задачы на сёння: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Картак да паўтору: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Наступная малітва: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Ранішняя зводка';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Задачы на сёння, карткі да паўтору і наступная малітва ў адным апавяшчэнні';
+
+  @override
+  String get settingsMorningBriefTime => 'Час зводкі';
+
+  @override
+  String get reviewTrickyWord => 'Складанае слова';
+
+  @override
+  String get reviewCalmVisuals => 'Камфорт для вачэй';
+
+  @override
+  String get reviewTravelMode => 'Рэжым падарожжа';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus вам дапамагае?';
+
+  @override
+  String get engagePromptBody =>
+      'Калі ён дапамагае вучыцца, хуткая ацэнка або рэкамендацыя сябру шмат значаць.';
+
+  @override
+  String get engageRate => 'Ацаніць праграму';
+
+  @override
+  String get engageDone => 'Больш не пытацца';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Толькі што завяршыў(ла) $minutes-хвілінную сесію без адцягнення ў Deep Focus 🎯\nТаймер для вучобы, разумныя картачкі і планавальнік без інтэрнэту:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Вучуся разумней з Deep Focus — таймер Pomodoro без інтэрнэту, разумныя картачкі і задачы ў адной спакойнай праграме 📚✨\nПаспрабуйце бясплатна ў Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Серыя вучобы ў Deep Focus — $days дзён запар 📚✨\nСфарміруйце звычку да фокусу бясплатна:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Дзялюся канспектамі, зробленымі ў Deep Focus 📖💡\nСцягніце бясплатна ў Google Play і вучыцеся разумней без інтэрнэту:';
+
+  @override
+  String get engageShareChallenge =>
+      'Выклік па вучобе на сёння: колькі хвілін фокусу вы здолееце? ⏱️🚀\nПрыядноўвайцеся да Deep Focus (бясплатны таймер і картачкі без інтэрнэту):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Атрымаў(ла) значок «$badge» у Deep Focus 🏅\nСфарміруйце звычку да фокусу бясплатна:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'Серыя вучобы: $days дзён!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 гадзін фокусу';
+
+  @override
+  String get engageBadgeCards => '100 картак паўторана';
+
+  @override
+  String get engageInviteStudy => 'Запрасіце сябра вучыцца разам';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'На гэтым тыдні я засяроджана займаўся $time у Deep Focus 📚✨\nСтвары звычку засяроджвацца бясплатна:';
+  }
+
+  @override
+  String get flashSubtitle => 'Упарадкуй свае карткі і вучыся разумна';
+
+  @override
+  String get tasksAddNewButton => 'Дадаць новую задачу';
+
+  @override
+  String get focusReset => 'Скінуць';
+
+  @override
+  String backupLast(String when) {
+    return 'Апошняя рэзервовая копія: $when';
+  }
+
+  @override
+  String get backupTitle => 'Зрабіць рэзервовую копію даных';
+
+  @override
+  String get backupDesc => 'Копія ўсяго. Пароль неабавязковы.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Неабавязкова. Пакіньце пустым — без пароля, або ўвядзіце мінімум $count сімвалаў. Згублены пароль аднавіць нельга.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Планую дзень з Deep Focus — задачы і спакойны таймер засяроджання ў адной простай праграме ✅\nПаспрабуйце бясплатна ў Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Іду да сваіх мэт з Deep Focus — невялікія крокі, спакойны ўлік 🎯\nПаспрабуйце бясплатна ў Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Засяроджваюся пад спакойныя гукі прыроды ў Deep Focus — дождж, хвалі акіяна і птушкі ў лесе 🌿\nПаспрабуйце бясплатна ў Google Play:';
 }

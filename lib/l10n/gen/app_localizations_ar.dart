@@ -22,9 +22,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get navFocus => 'التركيز';
 
   @override
-  String get navCalendar => 'التقويم';
-
-  @override
   String get navSpaces => 'المساحات';
 
   @override
@@ -411,9 +408,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'الدورة $current من $total';
   }
-
-  @override
-  String get focusSkipBreak => 'تخطَّ الاستراحة';
 
   @override
   String get focusStartBreak => 'ابدأ الاستراحة';
@@ -1827,12 +1821,6 @@ class AppLocalizationsAr extends AppLocalizations {
       'تُخزَّن بياناتك على هذا الجهاز فقط وهي مشفّرة. لا حساب، ولا تحليلات، ولا تتبّع.';
 
   @override
-  String get backupTitle => 'احفظ نسخة من بياناتي';
-
-  @override
-  String get backupDesc => 'نسخة من كل شيء. كلمة المرور اختيارية.';
-
-  @override
   String get settingsRestore => 'الاستعادة من نسخة احتياطية';
 
   @override
@@ -1863,11 +1851,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'تأكيد كلمة المرور';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'اختياري. اتركها فارغة بدون كلمة مرور، أو استخدم $count أحرف على الأقل. لا يمكن استرجاع كلمة مرور مفقودة.';
-  }
 
   @override
   String get backupPasswordMismatch => 'كلمتا المرور غير متطابقتين';
@@ -2417,11 +2400,6 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count مستحقة';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count جديدة';
   }
 
   @override
@@ -4494,7 +4472,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'اختر بومودورو أو العد التنازلي أو وقتاً مفتوحاً واضغط «ابدأ»، ويمكن أن تبدأ الاستراحات تلقائياً. من الإعدادات تختار صوت الانتهاء، وتفعّل عدم الإزعاج أثناء التركيز، وتشغّل أصوات الطبيعة مع كل جلسة.';
+      'اختر بومودورو أو العد التنازلي أو وقتاً مفتوحاً واضغط «ابدأ»، ويمكن أن تبدأ الاستراحات تلقائياً. في شاشة التركيز أسفل خطة الجلسات تختار صوت الانتهاء وأصوات الطبيعة لكل جلسة، ومن الإعدادات تفعّل عدم الإزعاج أثناء التركيز.';
 
   @override
   String get faqSoundsQ => 'هل يمكنني مزج أصوات الطبيعة؟';
@@ -5271,4 +5249,228 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'ذهبي';
+
+  @override
+  String get gameSentenceTitle => 'أكمل الجملة';
+
+  @override
+  String get gameNeedSentences =>
+      'أضف 4 بطاقات على الأقل يحتوي مثالها على الكلمة لتلعب هذه اللعبة.';
+
+  @override
+  String get gameStatsTitle => 'ألعاب';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count جولات',
+      one: 'جولة واحدة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'ما الألعاب؟';
+
+  @override
+  String get faqGamesA =>
+      'ست ألعاب تدرّبك على الرزمة دون أن تمس جدول مراجعتك. الجولة اليومية تجمع أصعب البطاقات من كل الرزم. الميداليات تعرض أفضل نتيجة: برونزية 60%، فضية 80%، ذهبية 95%.';
+
+  @override
+  String get inviteFriendTitle => 'ادعُ صديقاً';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'حصلت على $right من $total في \"$game\". هل تستطيع التغلب عليّ؟';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'الجولة اليومية جاهزة';
+
+  @override
+  String get notifDailyRoundBody => 'لعبة قصيرة تُبقي كلماتك طازجة.';
+
+  @override
+  String get settingsDailyRoundReminder => 'تذكير الجولة اليومية';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'مرة في اليوم، فقط عند توفر 4 بطاقات صالحة للعب. مُطفأ افتراضياً.';
+
+  @override
+  String get packTopicHome => 'المنزل';
+
+  @override
+  String get packTopicLife => 'الحياة';
+
+  @override
+  String get packTopicStudy => 'الدراسة';
+
+  @override
+  String get packTopicWorld => 'العالم';
+
+  @override
+  String get packTopicStudyWork => 'الدراسة والعمل';
+
+  @override
+  String get packTopicDailyLife => 'الحياة اليومية';
+
+  @override
+  String get packTopicBasics => 'الأساسيات';
+
+  @override
+  String get packTopicAdvanced => 'مواضيع متقدمة';
+
+  @override
+  String get packTopicTravel => 'السفر';
+
+  @override
+  String get packTopicWork => 'العمل';
+
+  @override
+  String get packTopicHealth => 'الصحة';
+
+  @override
+  String get packTopicCareerTravel => 'المهنة والسفر';
+
+  @override
+  String get packTopicSocietyTech => 'المجتمع والتقنية';
+
+  @override
+  String get packTopicFoodDrink => 'الطعام والشراب';
+
+  @override
+  String get notifBriefTitle => 'يومك';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'مهام اليوم: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'بطاقات للمراجعة: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'الصلاة القادمة: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'ملخص الصباح';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'مهام اليوم والبطاقات المستحقة والصلاة القادمة في تنبيه واحد';
+
+  @override
+  String get settingsMorningBriefTime => 'وقت الملخص';
+
+  @override
+  String get reviewTrickyWord => 'كلمة متعثرة';
+
+  @override
+  String get reviewCalmVisuals => 'الراحة البصرية';
+
+  @override
+  String get reviewTravelMode => 'وضع السفر';
+
+  @override
+  String get engagePromptTitle => 'هل يفيدك Deep Focus؟';
+
+  @override
+  String get engagePromptBody =>
+      'إن كان يساعدك في دراستك، فتقييم سريع أو مشاركته مع صديق يعني لنا الكثير.';
+
+  @override
+  String get engageRate => 'قيّم التطبيق';
+
+  @override
+  String get engageDone => 'لا تسألني مرة أخرى';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'أنهيت للتو جلسة تركيز لمدة $minutes دقيقة بدون تشتيت على تطبيق Deep Focus 🎯\nمؤقت دراسة وبطاقات ذكية تعمل بدون إنترنت:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'أذاكر وأنظّم وقتي على تطبيق Deep Focus — مؤقت بومودورو، بطاقات ذكية، ومهام في مكان واحد وبدون إنترنت 📚✨\nجرّبه مجاناً من هنا:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'حافظت على سلسلة مذاكرة متواصلة لمدة $days أيام على Deep Focus 📚✨\nابدأ رحلة تركيزك مجاناً:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'أشاركك هذا الملخص من دراستي عبر تطبيق Deep Focus 📖💡\nحمّل التطبيق مجاناً وذاكر بذكاء بدون إنترنت:';
+
+  @override
+  String get engageShareChallenge =>
+      'تحدّي مذاكرة اليوم: كم دقيقة تركيز تقدر تنجز؟ ⏱️🚀\nأنا أستخدم تطبيق Deep Focus المجاني للمؤقت والبطاقات الذكية، جرّبه الآن:';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'حصلت على شارة «$badge» في Deep Focus 🏅\nابدأ رحلة تركيزك مجاناً:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'سلسلة مذاكرة $days أيام!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 ساعات تركيز';
+
+  @override
+  String get engageBadgeCards => 'مراجعة 100 بطاقة';
+
+  @override
+  String get engageInviteStudy => 'ادعُ صديقاً للمذاكرة معك';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'ذاكرت هذا الأسبوع $time بتركيز على Deep Focus 📚✨\nابنِ عادة التركيز مجاناً:';
+  }
+
+  @override
+  String get flashSubtitle => 'نظّم بطاقاتك وتعلّم بذكاء';
+
+  @override
+  String get tasksAddNewButton => 'إضافة مهمة جديدة';
+
+  @override
+  String get focusReset => 'إعادة تعيين';
+
+  @override
+  String backupLast(String when) {
+    return 'آخر نسخة احتياطية: $when';
+  }
+
+  @override
+  String get backupTitle => 'احفظ نسخة من بياناتي';
+
+  @override
+  String get backupDesc => 'نسخة من كل شيء. كلمة المرور اختيارية.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'اختياري. اتركها فارغة بدون كلمة مرور، أو استخدم $count أحرف على الأقل. لا يمكن استرجاع كلمة مرور مفقودة.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'أنظّم يومي مع Deep Focus — مهام ومؤقت تركيز هادئ في تطبيق واحد بسيط ✅\nجرّبه مجاناً من هنا:';
+
+  @override
+  String get engageShareGoals =>
+      'أعمل نحو أهدافي مع Deep Focus — خطوات صغيرة أتابعها بهدوء 🎯\nجرّبه مجاناً من هنا:';
+
+  @override
+  String get engageShareSounds =>
+      'أركّز مع أصوات الطبيعة الهادئة على Deep Focus — مطر وأمواج وطيور الغابة 🌿\nجرّبه مجاناً من هنا:';
 }

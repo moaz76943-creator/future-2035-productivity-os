@@ -22,9 +22,6 @@ class AppLocalizationsSl extends AppLocalizations {
   String get navFocus => 'Zbranost';
 
   @override
-  String get navCalendar => 'Koledar';
-
-  @override
   String get navSpaces => 'Prostori';
 
   @override
@@ -410,9 +407,6 @@ class AppLocalizationsSl extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Krog $current od $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Preskoči premor';
 
   @override
   String get focusStartBreak => 'Začni premor';
@@ -1804,12 +1798,6 @@ class AppLocalizationsSl extends AppLocalizations {
       'Vaši podatki so shranjeni samo v tej napravi in so šifrirani. Brez računa, brez analitike in brez sledenja.';
 
   @override
-  String get backupTitle => 'Varnostno kopiraj moje podatke';
-
-  @override
-  String get backupDesc => 'Kopija vsega. Geslo ni obvezno.';
-
-  @override
   String get settingsRestore => 'Obnovi iz varnostne kopije';
 
   @override
@@ -1840,11 +1828,6 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Potrdite geslo';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Neobvezno. Pustite prazno za brez gesla ali uporabite vsaj $count znakov. Izgubljenega gesla ni mogoče obnoviti.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Gesli se ne ujemata';
@@ -2377,11 +2360,6 @@ class AppLocalizationsSl extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count za ponavljanje';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count novih';
   }
 
   @override
@@ -4443,7 +4421,7 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Izberite Pomodoro, odštevanje ali prosti čas in pritisnite »Začni«; premori lahko sledijo samodejno. V nastavitvah lahko izberete zvok ob koncu, vklopite »Ne moti« med zbranostjo in ob vsaki seji predvajate zvoke narave.';
+      'Izberite Pomodoro, odštevanje ali prosti čas in pritisnite »Začni«; premori lahko sledijo samodejno. Na zaslonu zbranosti pod načrtom sej izberete zvok ob koncu in zvoke narave za vsako sejo. »Ne moti« med zbranostjo vklopite v nastavitvah.';
 
   @override
   String get faqSoundsQ => 'Ali lahko mešam zvoke narave?';
@@ -5223,4 +5201,230 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Zlato';
+
+  @override
+  String get gameSentenceTitle => 'Dopolni poved';
+
+  @override
+  String get gameNeedSentences =>
+      'Za igranje te igre dodaj vsaj 4 kartice, katerih primer vsebuje besedo.';
+
+  @override
+  String get gameStatsTitle => 'Igre';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count krogov',
+      few: '$count krogi',
+      two: '$count kroga',
+      one: '$count krog',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Kaj so igre?';
+
+  @override
+  String get faqGamesA =>
+      'Šest iger vadi kupček, ne da bi se dotaknilo načrta ponavljanja. Dnevni krog meša najtežje kartice iz vseh kupčkov. Medalje kažejo najboljši rezultat: bron 60 %, srebro 80 %, zlato 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Povabi prijatelja';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'V \"$game\" sem dosegel $right od $total. Me lahko premagaš?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Dnevni krog je pripravljen';
+
+  @override
+  String get notifDailyRoundBody => 'Kratka igra ohranja tvoje besede sveže.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Opomnik za dnevni krog';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Enkrat na dan, le kadar je mogoče igrati s 4 karticami. Privzeto izklopljeno.';
+
+  @override
+  String get packTopicHome => 'Dom';
+
+  @override
+  String get packTopicLife => 'Življenje';
+
+  @override
+  String get packTopicStudy => 'Študij';
+
+  @override
+  String get packTopicWorld => 'Svet';
+
+  @override
+  String get packTopicStudyWork => 'Študij in delo';
+
+  @override
+  String get packTopicDailyLife => 'Vsakdanje življenje';
+
+  @override
+  String get packTopicBasics => 'Osnove';
+
+  @override
+  String get packTopicAdvanced => 'Zahtevnejše teme';
+
+  @override
+  String get packTopicTravel => 'Potovanja';
+
+  @override
+  String get packTopicWork => 'Delo';
+
+  @override
+  String get packTopicHealth => 'Zdravje';
+
+  @override
+  String get packTopicCareerTravel => 'Kariera in potovanja';
+
+  @override
+  String get packTopicSocietyTech => 'Družba in tehnologija';
+
+  @override
+  String get packTopicFoodDrink => 'Hrana in pijača';
+
+  @override
+  String get notifBriefTitle => 'Vaš dan';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Današnja opravila: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kartice za ponavljanje: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Naslednja molitev: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Jutranji povzetek';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Današnja opravila, kartice za ponavljanje in naslednja molitev v enem obvestilu';
+
+  @override
+  String get settingsMorningBriefTime => 'Čas povzetka';
+
+  @override
+  String get reviewTrickyWord => 'Težka beseda';
+
+  @override
+  String get reviewCalmVisuals => 'Udobje za oči';
+
+  @override
+  String get reviewTravelMode => 'Način potovanja';
+
+  @override
+  String get engagePromptTitle => 'Vam Deep Focus pomaga?';
+
+  @override
+  String get engagePromptBody =>
+      'Če vam pomaga pri učenju, hitra ocena ali deljenje s prijateljem veliko pomeni.';
+
+  @override
+  String get engageRate => 'Oceni aplikacijo';
+
+  @override
+  String get engageDone => 'Ne vprašaj več';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Pravkar sem končal(a) $minutes-minutno osredotočeno sejo brez motenj v Deep Focus 🎯\nUčni časovnik, pametne kartice in dnevni načrtovalnik tudi brez interneta:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Učim se pametneje z Deep Focus — Pomodoro časovnik brez interneta, pametne kartice in naloge v eni mirni aplikaciji 📚✨\nBrezplačno preizkusite v Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Dosegel/-a sem $days-dnevni učni niz v Deep Focus 📚✨\nBrezplačno zgradi navado osredotočenosti:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Delim svoje učne zapiske, narejene z Deep Focus 📖💡\nBrezplačno prenesi iz Google Play in se uči pametneje brez interneta:';
+
+  @override
+  String get engageShareChallenge =>
+      'Današnji učni izziv: koliko minut osredotočenosti zmoreš? ⏱️🚀\nPridruži se mi v Deep Focus (brezplačen časovnik in kartice brez interneta):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'V Deep Focus sem prejel/-a značko »$badge« 🏅\nBrezplačno zgradi navado osredotočenosti:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days-dnevni učni niz!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 ur osredotočenosti';
+
+  @override
+  String get engageBadgeCards => '100 pregledanih kartic';
+
+  @override
+  String get engageInviteStudy => 'Povabi prijatelja k skupnemu učenju';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Ta teden sem se osredotočal $time z Deep Focus 📚✨\nZgradi navado osredotočenosti brezplačno:';
+  }
+
+  @override
+  String get flashSubtitle => 'Uredi svoje kartice in se uči pametno';
+
+  @override
+  String get tasksAddNewButton => 'Dodaj novo opravilo';
+
+  @override
+  String get focusReset => 'Ponastavi';
+
+  @override
+  String backupLast(String when) {
+    return 'Zadnja varnostna kopija: $when';
+  }
+
+  @override
+  String get backupTitle => 'Varnostno kopiraj moje podatke';
+
+  @override
+  String get backupDesc => 'Kopija vsega. Geslo ni obvezno.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Neobvezno. Pustite prazno za brez gesla ali uporabite vsaj $count znakov. Izgubljenega gesla ni mogoče obnoviti.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Dan načrtujem z Deep Focus — naloge in miren časovnik za osredotočenost v eni preprosti aplikaciji ✅\nBrezplačno preizkusite v Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'S Deep Focus se približujem svojim ciljem — majhni koraki, mirno spremljani 🎯\nBrezplačno preizkusite v Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Z Deep Focus se osredotočam ob pomirjujočih zvokih narave — dež, morski valovi in gozdne ptice 🌿\nBrezplačno preizkusite v Google Play:';
 }

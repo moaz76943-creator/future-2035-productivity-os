@@ -22,9 +22,6 @@ class AppLocalizationsNl extends AppLocalizations {
   String get navFocus => 'Focus';
 
   @override
-  String get navCalendar => 'Agenda';
-
-  @override
   String get navSpaces => 'Ruimtes';
 
   @override
@@ -405,9 +402,6 @@ class AppLocalizationsNl extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Ronde $current van $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Pauze overslaan';
 
   @override
   String get focusStartBreak => 'Pauze starten';
@@ -1743,12 +1737,6 @@ class AppLocalizationsNl extends AppLocalizations {
       'Je gegevens staan alleen op dit toestel en zijn versleuteld. Er is geen account, geen analyse en geen tracking.';
 
   @override
-  String get backupTitle => 'Mijn gegevens back-uppen';
-
-  @override
-  String get backupDesc => 'Een kopie van alles. Een wachtwoord is optioneel.';
-
-  @override
   String get settingsRestore => 'Herstellen uit back-up';
 
   @override
@@ -1779,11 +1767,6 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Wachtwoord bevestigen';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Optioneel. Laat leeg voor geen wachtwoord, of gebruik minstens $count tekens. Een kwijtgeraakt wachtwoord is niet te herstellen.';
-  }
 
   @override
   String get backupPasswordMismatch => 'De wachtwoorden komen niet overeen';
@@ -2302,11 +2285,6 @@ class AppLocalizationsNl extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count te herhalen';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count nieuw';
   }
 
   @override
@@ -4332,7 +4310,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Kies Pomodoro, een aftelling of vrije tijd en tik op Starten; pauzes kunnen automatisch volgen. In Instellingen kies je het eindgeluid, zet je Niet storen aan tijdens het focussen en laat je je natuurgeluiden bij elke sessie spelen.';
+      'Kies Pomodoro, een aftelling of vrije tijd en tik op Starten; pauzes kunnen automatisch volgen. Op het focusscherm, onder het sessieplan, kies je het eindgeluid en de natuurgeluiden voor elke sessie. Niet storen tijdens het focussen zet je aan in Instellingen.';
 
   @override
   String get faqSoundsQ => 'Kan ik natuurgeluiden combineren?';
@@ -5108,4 +5086,228 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Goud';
+
+  @override
+  String get gameSentenceTitle => 'Maak de zin af';
+
+  @override
+  String get gameNeedSentences =>
+      'Voeg minstens 4 kaarten toe waarvan het voorbeeld het woord bevat om dit spel te spelen.';
+
+  @override
+  String get gameStatsTitle => 'Spelletjes';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rondes',
+      one: '1 ronde',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Wat zijn de spellen?';
+
+  @override
+  String get faqGamesA =>
+      'Zes spellen oefenen een stapel zonder je herhaalschema aan te raken. De dagelijkse ronde mengt de moeilijkste kaarten van alle stapels. Medailles tonen je beste score: brons 60%, zilver 80%, goud 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Nodig een vriend uit';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Ik had $right van de $total bij \"$game\". Kun jij mij verslaan?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'De dagelijkse ronde staat klaar';
+
+  @override
+  String get notifDailyRoundBody => 'Een kort spel houdt je woorden fris.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Herinnering voor de dagelijkse ronde';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Eén keer per dag, alleen als er 4 kaarten speelbaar zijn. Standaard uit.';
+
+  @override
+  String get packTopicHome => 'Thuis';
+
+  @override
+  String get packTopicLife => 'Leven';
+
+  @override
+  String get packTopicStudy => 'Studie';
+
+  @override
+  String get packTopicWorld => 'Wereld';
+
+  @override
+  String get packTopicStudyWork => 'Studie en werk';
+
+  @override
+  String get packTopicDailyLife => 'Dagelijks leven';
+
+  @override
+  String get packTopicBasics => 'Basis';
+
+  @override
+  String get packTopicAdvanced => 'Gevorderde onderwerpen';
+
+  @override
+  String get packTopicTravel => 'Reizen';
+
+  @override
+  String get packTopicWork => 'Werk';
+
+  @override
+  String get packTopicHealth => 'Gezondheid';
+
+  @override
+  String get packTopicCareerTravel => 'Carrière en reizen';
+
+  @override
+  String get packTopicSocietyTech => 'Samenleving en technologie';
+
+  @override
+  String get packTopicFoodDrink => 'Eten en drinken';
+
+  @override
+  String get notifBriefTitle => 'Je dag';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Taken vandaag: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kaarten om te herhalen: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Volgend gebed: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Ochtendoverzicht';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'De taken van vandaag, kaarten om te herhalen en het volgende gebed in één melding';
+
+  @override
+  String get settingsMorningBriefTime => 'Tijd van het overzicht';
+
+  @override
+  String get reviewTrickyWord => 'Lastig woord';
+
+  @override
+  String get reviewCalmVisuals => 'Oogcomfort';
+
+  @override
+  String get reviewTravelMode => 'Reismodus';
+
+  @override
+  String get engagePromptTitle => 'Helpt Deep Focus je?';
+
+  @override
+  String get engagePromptBody =>
+      'Als het je helpt met studeren, betekent een snelle beoordeling of delen met een vriend veel.';
+
+  @override
+  String get engageRate => 'Beoordeel de app';
+
+  @override
+  String get engageDone => 'Niet meer vragen';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Zojuist een focussessie van $minutes minuten zonder afleiding afgerond in Deep Focus 🎯\nStudietimer, slimme flashcards en dagplanner, ook offline:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Slimmer studeren met Deep Focus — offline Pomodoro-timer, slimme flashcards en taken in één rustige app 📚✨\nProbeer het gratis op Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Een studiereeks van $days dagen bereikt in Deep Focus 📚✨\nBouw gratis je focusgewoonte op:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Ik deel mijn studienotities gemaakt met Deep Focus 📖💡\nDownload gratis in Google Play en studeer slimmer offline:';
+
+  @override
+  String get engageShareChallenge =>
+      'Studie-uitdaging van vandaag: hoeveel focusminuten haal jij? ⏱️🚀\nDoe mee met Deep Focus (gratis offline timer en flashcards):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'De badge “$badge” verdiend in Deep Focus 🏅\nBouw gratis je focusgewoonte op:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'Studiereeks van $days dagen!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 uur focus';
+
+  @override
+  String get engageBadgeCards => '100 kaarten herhaald';
+
+  @override
+  String get engageInviteStudy => 'Nodig een vriend uit om samen te studeren';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Deze week heb ik $time gefocust met Deep Focus 📚✨\nBouw gratis je focusgewoonte op:';
+  }
+
+  @override
+  String get flashSubtitle => 'Orden je kaarten en leer slim';
+
+  @override
+  String get tasksAddNewButton => 'Nieuwe taak toevoegen';
+
+  @override
+  String get focusReset => 'Resetten';
+
+  @override
+  String backupLast(String when) {
+    return 'Laatste back-up: $when';
+  }
+
+  @override
+  String get backupTitle => 'Mijn gegevens back-uppen';
+
+  @override
+  String get backupDesc => 'Een kopie van alles. Een wachtwoord is optioneel.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Optioneel. Laat leeg voor geen wachtwoord, of gebruik minstens $count tekens. Een kwijtgeraakt wachtwoord is niet te herstellen.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Mijn dag plannen met Deep Focus — taken en een rustige focustimer in één eenvoudige app ✅\nProbeer het gratis op Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Met Deep Focus werk ik aan mijn doelen — kleine stappen, rustig bijgehouden 🎯\nProbeer het gratis op Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Focussen met rustige natuurgeluiden in Deep Focus — regen, zeegolven en bosvogels 🌿\nProbeer het gratis op Google Play:';
 }

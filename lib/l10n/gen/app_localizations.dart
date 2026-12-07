@@ -253,12 +253,6 @@ abstract class AppLocalizations {
   /// **'Focus'**
   String get navFocus;
 
-  /// Bottom navigation: calendar tab
-  ///
-  /// In en, this message translates to:
-  /// **'Calendar'**
-  String get navCalendar;
-
   /// Bottom navigation: hub with all other modules
   ///
   /// In en, this message translates to:
@@ -972,12 +966,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Cycle {current} of {total}'**
   String focusCycle(int current, int total);
-
-  /// Button
-  ///
-  /// In en, this message translates to:
-  /// **'Skip break'**
-  String get focusSkipBreak;
 
   /// Button
   ///
@@ -3199,18 +3187,6 @@ abstract class AppLocalizations {
   /// **'Your data is stored only on this device and encrypted. There is no account, no analytics and no tracking.'**
   String get settingsPrivacyStatement;
 
-  /// Title of the backup card, sheet and dialog
-  ///
-  /// In en, this message translates to:
-  /// **'Back up my data'**
-  String get backupTitle;
-
-  /// Subtitle of the backup card when no backup was saved yet
-  ///
-  /// In en, this message translates to:
-  /// **'A copy of everything. A password is optional.'**
-  String get backupDesc;
-
   /// Setting
   ///
   /// In en, this message translates to:
@@ -3270,12 +3246,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Confirm password'**
   String get backupPasswordConfirm;
-
-  /// Help text under the optional backup password field
-  ///
-  /// In en, this message translates to:
-  /// **'Optional. Leave empty for no password, or use at least {count} characters. A lost password cannot be recovered.'**
-  String backupPasswordOptionalHint(int count);
 
   /// Validation
   ///
@@ -4038,12 +4008,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{count} due'**
   String flashcardsDueCount(int count);
-
-  /// Compact pill on a deck: number of cards never studied
-  ///
-  /// In en, this message translates to:
-  /// **'{count} new'**
-  String flashcardsNewCount(int count);
 
   /// Screen reader label for the ring showing the share of mature cards (interval of 21 days or more). percent is a formatted percentage
   ///
@@ -7390,7 +7354,7 @@ abstract class AppLocalizations {
   /// FAQ answer
   ///
   /// In en, this message translates to:
-  /// **'Choose Pomodoro, a countdown or open time and press Start; breaks can follow automatically. In Settings you can pick the end sound, turn on Do Not Disturb while focusing, and play your nature sounds with each session.'**
+  /// **'Choose Pomodoro, a countdown or open time and press Start; breaks can follow automatically. On the Focus screen, below the session plan, pick the end sound and the nature sounds for each session. Turn on Do Not Disturb while focusing in Settings.'**
   String get faqFocusA;
 
   /// FAQ question
@@ -8730,6 +8694,372 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Gold'**
   String get gameLevelGold;
+
+  /// Game name: complete the sentence
+  ///
+  /// In en, this message translates to:
+  /// **'Complete the sentence'**
+  String get gameSentenceTitle;
+
+  /// Sentence game needs cards with an example containing the word
+  ///
+  /// In en, this message translates to:
+  /// **'Add at least 4 cards whose example sentence contains the word to play this game.'**
+  String get gameNeedSentences;
+
+  /// Deck statistics section: games
+  ///
+  /// In en, this message translates to:
+  /// **'Games'**
+  String get gameStatsTitle;
+
+  /// Rounds of a game finished
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 round} other{{count} rounds}}'**
+  String gameRoundsCount(int count);
+
+  /// FAQ question
+  ///
+  /// In en, this message translates to:
+  /// **'What are the games?'**
+  String get faqGamesQ;
+
+  /// FAQ answer
+  ///
+  /// In en, this message translates to:
+  /// **'Six games practise a deck without touching your review schedule. The Daily round mixes the hardest cards of all decks. Medals show your best score: bronze 60%, silver 80%, gold 95%.'**
+  String get faqGamesA;
+
+  /// Settings About: invite a friend (share sheet)
+  ///
+  /// In en, this message translates to:
+  /// **'Invite a friend'**
+  String get inviteFriendTitle;
+
+  /// Share text after a game: score and challenge
+  ///
+  /// In en, this message translates to:
+  /// **'I got {right} of {total} in \"{game}\". Can you beat me?'**
+  String gameShareChallenge(int right, int total, String game);
+
+  /// Notification title: daily round
+  ///
+  /// In en, this message translates to:
+  /// **'Daily round is ready'**
+  String get notifDailyRoundTitle;
+
+  /// Notification body: daily round
+  ///
+  /// In en, this message translates to:
+  /// **'A short game keeps your words fresh.'**
+  String get notifDailyRoundBody;
+
+  /// Settings: daily round reminder switch
+  ///
+  /// In en, this message translates to:
+  /// **'Daily round reminder'**
+  String get settingsDailyRoundReminder;
+
+  /// Settings: daily round reminder hint
+  ///
+  /// In en, this message translates to:
+  /// **'Once a day, only when 4 cards can be played. Off by default.'**
+  String get settingsDailyRoundReminderHint;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get packTopicHome;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Life'**
+  String get packTopicLife;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Study'**
+  String get packTopicStudy;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'World'**
+  String get packTopicWorld;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Study and work'**
+  String get packTopicStudyWork;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Daily life'**
+  String get packTopicDailyLife;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Basics'**
+  String get packTopicBasics;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Advanced topics'**
+  String get packTopicAdvanced;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Travel'**
+  String get packTopicTravel;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Work'**
+  String get packTopicWork;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Health'**
+  String get packTopicHealth;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Career and travel'**
+  String get packTopicCareerTravel;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Society and technology'**
+  String get packTopicSocietyTech;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Food and drink'**
+  String get packTopicFoodDrink;
+
+  /// Title of the morning summary notification
+  ///
+  /// In en, this message translates to:
+  /// **'Your day'**
+  String get notifBriefTitle;
+
+  /// Morning summary: number of tasks due today
+  ///
+  /// In en, this message translates to:
+  /// **'Tasks today: {count}'**
+  String notifBriefTasks(int count);
+
+  /// Morning summary: number of flashcards due
+  ///
+  /// In en, this message translates to:
+  /// **'Cards due: {count}'**
+  String notifBriefCards(int count);
+
+  /// Morning summary: the next prayer name and its time
+  ///
+  /// In en, this message translates to:
+  /// **'Next prayer: {name} {time}'**
+  String notifBriefPrayer(String name, String time);
+
+  /// Settings switch: one morning notification summarising the day
+  ///
+  /// In en, this message translates to:
+  /// **'Morning summary'**
+  String get settingsMorningBrief;
+
+  /// Settings hint under the morning summary switch
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s tasks, due cards and the next prayer in one note'**
+  String get settingsMorningBriefHint;
+
+  /// Settings row: time of the morning summary
+  ///
+  /// In en, this message translates to:
+  /// **'Summary time'**
+  String get settingsMorningBriefTime;
+
+  /// Quiet hint on the flipped review card for a word missed 4 or more times
+  ///
+  /// In en, this message translates to:
+  /// **'Tricky word'**
+  String get reviewTrickyWord;
+
+  /// Review screen menu: softer contrast and colours for long sessions
+  ///
+  /// In en, this message translates to:
+  /// **'Visual comfort'**
+  String get reviewCalmVisuals;
+
+  /// Review screen menu: reads cards aloud for hands-free study while travelling
+  ///
+  /// In en, this message translates to:
+  /// **'Travel mode'**
+  String get reviewTravelMode;
+
+  /// Card on the summary after a focus session or study round: asks gently for a rating or share
+  ///
+  /// In en, this message translates to:
+  /// **'Enjoying Deep Focus?'**
+  String get engagePromptTitle;
+
+  /// Body of the rate/share card
+  ///
+  /// In en, this message translates to:
+  /// **'If it helps your study, a quick rating or a share with a friend means a lot.'**
+  String get engagePromptBody;
+
+  /// Button: opens the app page on Google Play to rate it
+  ///
+  /// In en, this message translates to:
+  /// **'Rate the app'**
+  String get engageRate;
+
+  /// Button: never show the rate/share card again
+  ///
+  /// In en, this message translates to:
+  /// **'Don\'t ask again'**
+  String get engageDone;
+
+  /// Share message after a focus session; the store link is added after it
+  ///
+  /// In en, this message translates to:
+  /// **'Just completed a {minutes}-minute distraction-free focus session on Deep Focus 🎯\nOffline study timer, smart flashcards & daily planner:'**
+  String engageShareAchievement(int minutes);
+
+  /// General share message (settings, deck share, rate/share card); the store link is added after it
+  ///
+  /// In en, this message translates to:
+  /// **'Studying smarter with Deep Focus — offline Pomodoro timer, smart flashcards & tasks in one calm app 📚✨\nTry it free on Google Play:'**
+  String get engageShareGeneral;
+
+  /// Share message for a study streak; the store link follows
+  ///
+  /// In en, this message translates to:
+  /// **'Hit a {days}-day study streak on Deep Focus 📚✨\nBuild your focus habit free:'**
+  String engageShareStreak(int days);
+
+  /// Share message for notes or a summary; the store link follows
+  ///
+  /// In en, this message translates to:
+  /// **'Sharing my study notes made with Deep Focus 📖💡\nDownload free on Google Play and study smarter offline:'**
+  String get engageShareNotes;
+
+  /// Study challenge invitation; the store link follows
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s study challenge: how many focused minutes can you complete? ⏱️🚀\nJoin me on Deep Focus (free offline timer & flashcards):'**
+  String get engageShareChallenge;
+
+  /// Share message for a badge; the store link follows
+  ///
+  /// In en, this message translates to:
+  /// **'Earned the “{badge}” badge on Deep Focus 🏅\nBuild your focus habit free:'**
+  String engageShareBadge(String badge);
+
+  /// Card title: study streak reached
+  ///
+  /// In en, this message translates to:
+  /// **'{days}-day study streak!'**
+  String engageStreakTitle(int days);
+
+  /// Badge: 5 hours of focus
+  ///
+  /// In en, this message translates to:
+  /// **'5 hours of focus'**
+  String get engageBadgeFocus;
+
+  /// Badge: 100 cards reviewed
+  ///
+  /// In en, this message translates to:
+  /// **'100 cards reviewed'**
+  String get engageBadgeCards;
+
+  /// Button on the statistics screen: share a study challenge invitation
+  ///
+  /// In en, this message translates to:
+  /// **'Invite a friend to study with you'**
+  String get engageInviteStudy;
+
+  /// Share message for the weekly focus recap; {time} is the formatted focus time (for example 5 h 20 min); the store link follows
+  ///
+  /// In en, this message translates to:
+  /// **'This week I focused {time} on Deep Focus 📚✨\nBuild your focus habit free:'**
+  String engageShareWeekly(String time);
+
+  /// Short line under the Flashcards header title
+  ///
+  /// In en, this message translates to:
+  /// **'Organize your cards and learn smart'**
+  String get flashSubtitle;
+
+  /// Tasks empty state: label of the big button that opens the new-task editor
+  ///
+  /// In en, this message translates to:
+  /// **'Add new task'**
+  String get tasksAddNewButton;
+
+  /// Focus screen: button that resets the timer to its start
+  ///
+  /// In en, this message translates to:
+  /// **'Reset'**
+  String get focusReset;
+
+  /// Backup card: when the last backup file was saved
+  ///
+  /// In en, this message translates to:
+  /// **'Last backup: {when}'**
+  String backupLast(String when);
+
+  /// Title of the backup card, sheet and dialog
+  ///
+  /// In en, this message translates to:
+  /// **'Back up my data'**
+  String get backupTitle;
+
+  /// Subtitle of the backup card when no backup was saved yet
+  ///
+  /// In en, this message translates to:
+  /// **'A copy of everything. A password is optional.'**
+  String get backupDesc;
+
+  /// Help text under the optional backup password field
+  ///
+  /// In en, this message translates to:
+  /// **'Optional. Leave empty for no password, or use at least {count} characters. A lost password cannot be recovered.'**
+  String backupPasswordOptionalHint(int count);
+
+  /// Share text from the Tasks screen (no task content is ever included); the store link follows on a new line
+  ///
+  /// In en, this message translates to:
+  /// **'Planning my day with Deep Focus — tasks and a calm focus timer in one simple app ✅\nTry it free on Google Play:'**
+  String get engageShareTasks;
+
+  /// Share text from the Goals screen (no goal content is ever included); the store link follows on a new line
+  ///
+  /// In en, this message translates to:
+  /// **'Working toward my goals with Deep Focus — small steps, tracked calmly 🎯\nTry it free on Google Play:'**
+  String get engageShareGoals;
+
+  /// Share text from the Sounds screen; the store link follows on a new line
+  ///
+  /// In en, this message translates to:
+  /// **'Focusing with calm nature sounds on Deep Focus — rain, ocean waves and forest birds 🌿\nTry it free on Google Play:'**
+  String get engageShareSounds;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
