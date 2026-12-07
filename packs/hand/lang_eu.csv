@@ -1,0 +1,1812 @@
+branch,en,eu
+home.furniture,chair,aulki
+home.furniture,table,mahai
+home.furniture,sofa,sofa
+home.furniture,bed,ohe
+home.furniture,wardrobe,armairu
+home.furniture,bookshelf,liburutegi
+home.furniture,desk,idazmahai
+home.furniture,drawer,tiradera
+home.furniture,stool,aulkitxo
+home.furniture,armchair,besaulki
+home.furniture,cabinet,kabinete
+home.furniture,shelf,apal
+home.furniture,dining table,bazkari-mahai
+home.furniture,coffee table,kafe-mahai
+home.furniture,mirror,ispilu
+home.furniture,carpet,alfonbra
+home.furniture,curtain,gortina
+home.furniture,cushion,kuxin
+home.furniture,bench,banku
+home.furniture,cupboard,aparador
+home.furniture,crib,sehaska
+home.furniture,hanger,zintzilikario
+home.furniture,shoe rack,zapata-apal
+home.furniture,nightstand,mahaitxo
+home.house_rooms,living room,egongela
+home.house_rooms,bedroom,logela
+home.house_rooms,kitchen,sukalde
+home.house_rooms,bathroom,bainugela
+home.house_rooms,toilet,komun
+home.house_rooms,hall,aretoa
+home.house_rooms,balcony,balkoi
+home.house_rooms,garage,garaje
+home.house_rooms,attic,ganbara
+home.house_rooms,basement,sotoa
+home.house_rooms,roof,teilatu
+home.house_rooms,corridor,korridore
+home.house_rooms,staircase,eskailera
+home.house_rooms,yard,patio
+home.house_rooms,garden,lorategi
+home.house_rooms,guest room,gonbidatuen gela
+home.house_rooms,study room,ikasgela
+home.house_rooms,storeroom,biltegi
+home.house_rooms,laundry room,garbitegi
+home.house_rooms,entrance,sarrera
+home.house_rooms,ceiling,sabai
+home.house_rooms,floor,zoru
+home.house_rooms,wall,horma
+home.house_rooms,window sill,leiho-ertz
+home.tools_repair,hammer,mailu
+home.tools_repair,screwdriver,tornuilu-giltza
+home.tools_repair,wrench,giltza ingelesa
+home.tools_repair,pliers,pintza
+home.tools_repair,saw,zerra
+home.tools_repair,drill,zulagailu
+home.tools_repair,nail,iltze
+home.tools_repair,screw,torloju
+home.tools_repair,bolt,bulon
+home.tools_repair,nut,azkoin
+home.tools_repair,ladder,eskaila eramangarria
+home.tools_repair,toolbox,tresna-kutxa
+home.tools_repair,tape measure,metro-zinta
+home.tools_repair,glue,kola
+home.tools_repair,paintbrush,pintzel
+home.tools_repair,sandpaper,zapi-papera
+home.tools_repair,spirit level,mailatzaile
+home.tools_repair,flashlight,linterna
+home.tools_repair,extension cord,luzagailu
+home.tools_repair,spanner,giltza finkoa
+home.tools_repair,chisel,zizel
+home.tools_repair,shovel,pala
+home.tools_repair,rope,soka
+home.tools_repair,repair,konponketa
+home.electronics,television,telebista
+home.electronics,remote control,urrutiko agintea
+home.electronics,computer,ordenagailu
+home.electronics,laptop,ordenagailu eramangarri
+home.electronics,tablet,tableta
+home.electronics,mobile phone,telefono mugikor
+home.electronics,charger,kargagailu
+home.electronics,battery,bateria
+home.electronics,headset,entzungailu mikrofonodun
+home.electronics,keyboard,teklatu
+home.electronics,computer mouse,sagu
+home.electronics,monitor,monitore
+home.electronics,printer,inprimagailu
+home.electronics,camera,kamera
+home.electronics,router,router
+home.electronics,cable,kable
+home.electronics,plug,entxufe
+home.electronics,socket,entxufe-zulo
+home.electronics,switch,etengailu
+home.electronics,power bank,kanpoko bateria
+home.electronics,speaker,bozgorailu
+home.electronics,display,pantaila
+home.electronics,flash drive,USB memoria
+home.electronics,smart watch,erloju adimendun
+home.bedding_laundry,pillow,burko
+home.bedding_laundry,blanket,manta
+home.bedding_laundry,bed sheet,izara
+home.bedding_laundry,mattress,koltxoi
+home.bedding_laundry,quilt,edredoi
+home.bedding_laundry,pillowcase,burko-zorro
+home.bedding_laundry,duvet,lumazko edredoi
+home.bedding_laundry,detergent,garbikari
+home.bedding_laundry,washing machine,garbigailu
+home.bedding_laundry,clothesline,arropa-sokak
+home.bedding_laundry,clothes peg,arropa-pintza
+home.bedding_laundry,iron,burdina
+home.bedding_laundry,ironing board,lisatze-taula
+home.bedding_laundry,laundry basket,arropa-saski
+home.bedding_laundry,fabric softener,biguntzaile
+home.bedding_laundry,stain,orban
+home.bedding_laundry,dryer,lehorgailu
+home.bedding_laundry,folded clothes,tolestutako arropa
+home.bedding_laundry,bed cover,oheko estalkia
+home.bedding_laundry,prayer mat,otoitz-alfonbra
+home.cooking_tools,pot,lapiko
+home.cooking_tools,pan,kazola
+home.cooking_tools,frying pan,zartagin
+home.cooking_tools,kettle,irakingailu
+home.cooking_tools,ladle,zopa-kutxara
+home.cooking_tools,spatula,espatula
+home.cooking_tools,whisk,irabiagailu
+home.cooking_tools,grater,birringailu
+home.cooking_tools,colander,iragazki
+home.cooking_tools,cutting board,mozteko taula
+home.cooking_tools,rolling pin,orantza
+home.cooking_tools,measuring cup,neurri-edalontzi
+home.cooking_tools,pressure cooker,presio-eltze
+home.cooking_tools,teapot,te-eltze
+home.cooking_tools,tongs,sukaldeko pintza
+home.cooking_tools,peeler,zurritzaile
+home.cooking_tools,baking tray,labe-erretilu
+home.cooking_tools,lid,estalki
+home.cooking_tools,mortar and pestle,mortero
+home.cooking_tools,oven mitt,labe-eskularru
+home.cooking_tools,blender,irabiagailu elektriko
+home.cooking_tools,strainer,bahe
+home.cooking_tools,apron,mandil
+home.doors_windows,door,ate
+home.doors_windows,window,leiho
+home.doors_windows,handle,heldulekua
+home.doors_windows,lock,sarraila
+home.doors_windows,key,giltza
+home.doors_windows,doorbell,txirrina
+home.doors_windows,hinge,bisagra
+home.doors_windows,gate,ate nagusia
+home.doors_windows,glass,beira
+home.doors_windows,curtain rod,gortina-barra
+home.doors_windows,shutter,leiho-oholak
+home.doors_windows,doorway,atari
+home.doors_windows,frame,marko
+home.doors_windows,screen door,eltxo-sareko atea
+home.doors_windows,blinds,pertsiana
+home.doors_windows,peephole,begiratzeko zuloa
+home.doors_windows,latch,mandar
+home.doors_windows,knock,ate-joka
+home.decor_light,lamp,lanpara
+home.decor_light,light bulb,bonbilla
+home.decor_light,chandelier,armiarma-lanpara
+home.decor_light,candle,kandela
+home.decor_light,vase,loreontzi
+home.decor_light,picture frame,argazki-marko
+home.decor_light,painting,margolana
+home.decor_light,wallpaper,horma-papera
+home.decor_light,clock,erloju
+home.decor_light,rug,alfonbratxo
+home.decor_light,flower pot,lore-landarontzi
+home.decor_light,night light,gaueko argia
+home.decor_light,lantern,farol
+home.decor_light,shade,lanpara-pantaila
+home.decor_light,ornament,apaindura
+home.decor_light,sunlight,eguzki-argia
+home.decor_light,shadow,itzala
+home.decor_light,bright,argitsu
+home.decor_light,dim,argi gutxiko
+life.drinks,water,ura
+life.drinks,juice,zumoa
+life.drinks,tea,tea
+life.drinks,coffee,kafea
+life.drinks,milk,esnea
+life.drinks,lemonade,limonada
+life.drinks,orange juice,laranja-zukua
+life.drinks,apple juice,sagar-zukua
+life.drinks,mineral water,ur mineral
+life.drinks,sparkling water,ur gaseosoa
+life.drinks,soda,freskagarria
+life.drinks,smoothie,smoothie
+life.drinks,milkshake,esne-irabiakia
+life.drinks,green tea,te berdea
+life.drinks,mint tea,menta-tea
+life.drinks,hot chocolate,txokolate beroa
+life.drinks,buttermilk,gurinaren esnea
+life.drinks,yogurt drink,jogurt edangarria
+life.drinks,coconut water,koko-ura
+life.drinks,pomegranate juice,granada-zukua
+life.drinks,carrot juice,azenario-zukua
+life.drinks,ice,izotza
+life.drinks,cold drink,edari hotza
+life.drinks,hot drink,edari beroa
+life.drinks,thirsty,egarri
+life.dairy_bakery,bread,ogia
+life.dairy_bakery,butter,gurina
+life.dairy_bakery,cheese,gazta
+life.dairy_bakery,yogurt,jogurta
+life.dairy_bakery,cream,esnegaina
+life.dairy_bakery,cake,pastela
+life.dairy_bakery,biscuit,galleta
+life.dairy_bakery,toast,ogi txigortua
+life.dairy_bakery,bun,opil txiki
+life.dairy_bakery,croissant,kruasana
+life.dairy_bakery,flour,irina
+life.dairy_bakery,dough,ore
+life.dairy_bakery,bakery,okindegi
+life.dairy_bakery,pie,enpanada
+life.dairy_bakery,muffin,mafin
+life.dairy_bakery,baguette,baguette
+life.dairy_bakery,flatbread,ogi lau
+life.dairy_bakery,fresh cheese,gazta fresko
+life.dairy_bakery,ghee,gurin garbitu
+life.dairy_bakery,cream cheese,gazta kremosoa
+life.dairy_bakery,sliced bread,xerratutako ogia
+life.dairy_bakery,whole wheat bread,ogi integrala
+life.dairy_bakery,egg,arrautza
+life.dairy_bakery,baked,labean egina
+life.meat_fish,chicken,oilaskoa
+life.meat_fish,beef,behi-haragia
+life.meat_fish,lamb,arkume-haragia
+life.meat_fish,mutton,ardi-haragia
+life.meat_fish,fish,arraina
+life.meat_fish,shrimp,ganbak
+life.meat_fish,tuna,hegaluzea
+life.meat_fish,salmon,izokina
+life.meat_fish,minced meat,haragi xehea
+life.meat_fish,meatball,albondiga
+life.meat_fish,kebab,kebab
+life.meat_fish,grilled chicken,oilasko plantxan
+life.meat_fish,roast,errea
+life.meat_fish,steak,txuleta
+life.meat_fish,liver,gibela
+life.meat_fish,turkey,indioilarra
+life.meat_fish,sardine,sardina
+life.meat_fish,crab,karramarroa
+life.meat_fish,fish fillet,arrain-xerra
+life.meat_fish,bone broth,hezur-salda
+life.meat_fish,halal meat,haragi halal
+life.meat_fish,fresh fish,arrain fresko
+life.meat_fish,frozen meat,haragi izoztua
+life.meat_fish,butcher,harakina
+life.sweets_snacks,chocolate,txokolatea
+life.sweets_snacks,candy,gozokia
+life.sweets_snacks,ice cream,izozkia
+life.sweets_snacks,cookie,galleta txokolatezkoa
+life.sweets_snacks,chips,patata frijituak
+life.sweets_snacks,popcorn,krispetak
+life.sweets_snacks,nuts,fruitu lehorrak
+life.sweets_snacks,almond,almendra
+life.sweets_snacks,peanut,kakahuete
+life.sweets_snacks,cashew,anakardo
+life.sweets_snacks,raisin,mahaspasa
+life.sweets_snacks,dates,datila
+life.sweets_snacks,honey,eztia
+life.sweets_snacks,jam,marmelada
+life.sweets_snacks,pudding,budina
+life.sweets_snacks,sweet,gozoa
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,donut
+life.sweets_snacks,dried fruit,fruta lehorra
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,krepea
+life.sweets_snacks,snack,askaria
+life.sweets_snacks,sugar,azukrea
+life.sweets_snacks,sweetness,gozotasuna
+life.sweets_snacks,dessert,postrea
+life.cooking_methods,boil,egosi
+life.cooking_methods,fry,frijitu
+life.cooking_methods,bake,labean egin
+life.cooking_methods,grill,plantxan egin
+life.cooking_methods,steam,lurrunetan egin
+life.cooking_methods,roast,erre
+life.cooking_methods,stir,mugitu
+life.cooking_methods,chop,txikitu
+life.cooking_methods,slice,xerratu
+life.cooking_methods,peel,zurritu
+life.cooking_methods,mix,nahastu
+life.cooking_methods,knead,oratu
+life.cooking_methods,pour,isuri
+life.cooking_methods,season,ongarritu
+life.cooking_methods,wash vegetables,barazkiak garbitu
+life.cooking_methods,cook,sukaldatu
+life.cooking_methods,heat,berotu
+life.cooking_methods,cool down,hozten utzi
+life.cooking_methods,taste,dastatu
+life.cooking_methods,serve,zerbitzatu
+life.cooking_methods,stew,gisatu
+life.cooking_methods,sprinkle,zabaldu
+life.cooking_methods,cut into cubes,kubotan ebaki
+life.cooking_methods,cooked,egosia
+life.restaurant,restaurant,jatetxe
+life.restaurant,menu,menua
+life.restaurant,waiter,zerbitzari
+life.restaurant,bill,faktura
+life.restaurant,table for two,bi lagunentzako mahaia
+life.restaurant,order,eskatu
+life.restaurant,breakfast,gosaria
+life.restaurant,lunch,bazkaria
+life.restaurant,dinner,afaria
+life.restaurant,starter,lehen platera
+life.restaurant,main course,bigarren platera
+life.restaurant,tip,tipa
+life.restaurant,napkin,ahozapia
+life.restaurant,plate,plater
+life.restaurant,fork,sardea
+life.restaurant,spoon,koilara
+life.restaurant,knife,labana
+life.restaurant,cup,kopa
+life.restaurant,bowl,ontzi
+life.restaurant,reservation,erreserba
+life.restaurant,delicious,goxoa
+life.restaurant,hungry,gose
+life.restaurant,full,bete
+life.restaurant,takeaway,eramateko
+life.restaurant,chef,sukaldari
+life.personal_care,soap,xaboia
+life.personal_care,shampoo,xanpua
+life.personal_care,toothbrush,hortz-eskuila
+life.personal_care,toothpaste,hortz-pasta
+life.personal_care,towel,eskuoihala
+life.personal_care,comb,orrazia
+life.personal_care,razor,bizar-labana
+life.personal_care,perfume,lurrina
+life.personal_care,lotion,loziona
+life.personal_care,sunscreen,eguzkitako krema
+life.personal_care,nail clipper,iltze-mozkailu
+life.personal_care,tissue,paperezko zapi
+life.personal_care,deodorant,desodorante
+life.personal_care,hair oil,ile-olioa
+life.personal_care,cotton,kotoia
+life.personal_care,mouthwash,ahoa garbitzeko likidoa
+life.personal_care,miswak,miswak
+life.personal_care,face wash,aurpegia garbitzeko xaboia
+life.personal_care,hand wash,esku-xaboia
+life.personal_care,bath,bainua
+life.personal_care,haircut,ile-mozketa
+life.personal_care,beard,bizarra
+life.personal_care,clean hands,eskuak garbitzea
+life.personal_care,hygiene,higiene
+life.personal_care,mirror,ispilu
+life.medical,medicine,sendagaia
+life.medical,tablet,pilula
+life.medical,syrup,xarabea
+life.medical,injection,injekzioa
+life.medical,bandage,benda
+life.medical,thermometer,termometroa
+life.medical,fever,sukarra
+life.medical,cough,eztula
+life.medical,cold,hotzeria
+life.medical,headache,buruko mina
+life.medical,stomachache,urdaileko mina
+life.medical,toothache,hortzetako mina
+life.medical,pain,mina
+life.medical,wound,zauria
+life.medical,first aid,lehen sorospena
+life.medical,ambulance,anbulantzia
+life.medical,pharmacy,farmazia
+life.medical,nurse,erizaina
+life.medical,dentist,hortz-medikua
+life.medical,patient,paziente
+life.medical,prescription,errezeta
+life.medical,surgery,ebakuntza
+life.medical,recovery,sendatzea
+life.medical,healthy,osasuntsu
+life.personality,kind,ona
+life.personality,honest,zintzoa
+life.personality,brave,ausarta
+life.personality,patient,pazientzia handikoa
+life.personality,polite,adeitsua
+life.personality,generous,eskuzabala
+life.personality,funny,barregarria
+life.personality,smart,jakintsua
+life.personality,shy,lotsatia
+life.personality,lazy,alferra
+life.personality,hardworking,langilea
+life.personality,calm,lasaia
+life.personality,curious,jakin-mina duena
+life.personality,careful,zuhurra
+life.personality,creative,sortzailea
+life.personality,modest,xumea
+life.personality,trustworthy,fidagarria
+life.personality,friendly,atsegina
+life.personality,determined,erabakitzailea
+life.personality,grateful,esker oneko
+life.personality,stubborn,burugogorra
+life.personality,responsible,arduratsua
+life.personality,selfish,berekoia
+life.personality,cheerful,alaia
+life.relationships,friend,lagun
+life.relationships,neighbor,bizilagun
+life.relationships,colleague,lankide
+life.relationships,classmate,ikaskide
+life.relationships,teacher,irakasle
+life.relationships,guest,gonbidatu
+life.relationships,host,ostalari
+life.relationships,relative,ahaide
+life.relationships,cousin,lehengusu
+life.relationships,uncle,osaba
+life.relationships,aunt,izeba
+life.relationships,grandfather,aitona
+life.relationships,grandmother,amona
+life.relationships,nephew,mutil iloba
+life.relationships,niece,neska iloba
+life.relationships,twin,bikia
+life.relationships,husband,senarra
+life.relationships,wife,emaztea
+life.relationships,in-laws,ezkontza-familia
+life.relationships,stranger,arrotz
+life.relationships,community,komunitatea
+life.relationships,trust,konfiantza
+life.relationships,help,laguntza
+life.relationships,visit,bisita
+life.relationships,promise,promesa
+life.shopping,shop,denda
+life.shopping,market,azoka
+life.shopping,supermarket,supermerkatu
+life.shopping,price,prezioa
+life.shopping,discount,deskontua
+life.shopping,cash,dirua eskura
+life.shopping,credit card,kreditu-txartela
+life.shopping,receipt,ordainagiria
+life.shopping,basket,saski
+life.shopping,shopping cart,erosketa-gurdi
+life.shopping,cashier,kutxazain
+life.shopping,customer,bezero
+life.shopping,seller,saltzaile
+life.shopping,buy,erosi
+life.shopping,sell,saldu
+life.shopping,pay,ordaindu
+life.shopping,change,itzulia
+life.shopping,expensive,garestia
+life.shopping,cheap,merkea
+life.shopping,size,neurria
+life.shopping,fit,ondo zaizkio
+life.shopping,bag,poltsa
+life.shopping,shopping list,erosketa-zerrenda
+life.shopping,open,irekita
+life.shopping,closed,itxita
+life.hobbies,reading,irakurketa
+life.hobbies,drawing,marrazketa
+life.hobbies,painting,pintura
+life.hobbies,photography,argazkigintza
+life.hobbies,gardening,lorezaintza
+life.hobbies,cooking,sukaldaritza
+life.hobbies,fishing,arrantza
+life.hobbies,hiking,mendi-ibilaldia
+life.hobbies,cycling,txirrindularitza
+life.hobbies,swimming,igeriketa
+life.hobbies,chess,xakea
+life.hobbies,puzzle,puzzlea
+life.hobbies,collecting,bilduma
+life.hobbies,knitting,puntua
+life.hobbies,sewing,josteta
+life.hobbies,writing,idazketa
+life.hobbies,calligraphy,kaligrafia
+life.hobbies,travel,bidaia
+life.hobbies,camping,kanpin
+life.hobbies,football,futbola
+life.hobbies,cricket,kriketa
+life.hobbies,badminton,badmintona
+life.hobbies,volunteering,boluntariotza
+life.hobbies,learning,ikaskuntza
+life.kids_play,toy,jostailua
+life.kids_play,ball,baloia
+life.kids_play,doll,panpina
+life.kids_play,puzzle piece,puzzle-pieza
+life.kids_play,building blocks,eraikuntza-kuboak
+life.kids_play,slide,txirristra
+life.kids_play,swing,kulunka
+life.kids_play,playground,jolasleku
+life.kids_play,kite,kometa
+life.kids_play,balloon,globoa
+life.kids_play,crayon,koloretako argizaria
+life.kids_play,coloring book,margotzeko liburua
+life.kids_play,story,ipuina
+life.kids_play,hide and seek,ezkutaketa
+life.kids_play,jump rope,soka-jauzia
+life.kids_play,marbles,kanikak
+life.kids_play,toy car,jostailu-autoa
+life.kids_play,sandbox,hondar-kutxa
+life.kids_play,bicycle,bizikleta
+life.kids_play,play,jolastu
+life.kids_play,laugh,barre egin
+life.kids_play,race,lasterketa
+life.kids_play,game,jokoa
+life.kids_play,team,taldea
+life.appearance,tall,altua
+life.appearance,short,baxua
+life.appearance,thin,argala
+life.appearance,strong,indartsua
+life.appearance,young,gaztea
+life.appearance,old,zaharra
+life.appearance,beautiful,ederra
+life.appearance,handsome,dotorea
+life.appearance,neat,txukuna
+life.appearance,black hair,ile beltza
+life.appearance,long hair,ile luzea
+life.appearance,curly hair,ile kizkurra
+life.appearance,brown eyes,begi marroiak
+life.appearance,smile,irribarrea
+life.appearance,glasses,betaurrekoak
+life.appearance,hat,kapela
+life.appearance,scarf,bufanda
+life.appearance,clean clothes,arropa garbia
+life.appearance,pale,zurbila
+life.appearance,tanned,beltzarana
+life.appearance,wrinkle,zimurra
+life.appearance,face,aurpegia
+life.appearance,height,garaiera
+life.appearance,weight,pisua
+life.senses,sight,ikusmena
+life.senses,hearing,entzumena
+life.senses,smell,usaimena
+life.senses,taste,dastamena
+life.senses,touch,ukimena
+life.senses,see,ikusi
+life.senses,hear,entzun
+life.senses,feel,sentitu
+life.senses,loud noise,zarata handia
+life.senses,silence,isiltasuna
+life.senses,sweet taste,zapore gozoa
+life.senses,bitter,mingotsa
+life.senses,salty,gazia
+life.senses,sour taste,zapore garratza
+life.senses,soft,biguna
+life.senses,rough,latza
+life.senses,smooth,leuna
+life.senses,hot,beroa
+life.senses,cold,hotza
+life.senses,fragrant,usaintsua
+life.senses,bright light,argi bizia
+life.senses,sound,soinua
+life.senses,color,kolorea
+life.senses,blurry,lausoa
+study.subjects,mathematics,matematika
+study.subjects,science,zientzia
+study.subjects,physics,fisika
+study.subjects,chemistry,kimika
+study.subjects,biology,biologia
+study.subjects,history,historia
+study.subjects,geography,geografia
+study.subjects,language,hizkuntza
+study.subjects,literature,literatura
+study.subjects,grammar,gramatika
+study.subjects,art,artea
+study.subjects,physical education,gorputz-hezkuntza
+study.subjects,computer science,informatika
+study.subjects,economics,ekonomia
+study.subjects,philosophy,filosofia
+study.subjects,psychology,psikologia
+study.subjects,medicine,medikuntza
+study.subjects,engineering,ingeniaritza
+study.subjects,law,zuzenbidea
+study.subjects,astronomy,astronomia
+study.subjects,handwriting,eskuz idaztea
+study.subjects,reading,irakurmena
+study.subjects,spelling,ortografia
+study.subjects,subject,ikasgaia
+study.math,number,zenbakia
+study.math,addition,batuketa
+study.math,subtraction,kenketa
+study.math,multiplication,biderketa
+study.math,division,zatiketa
+study.math,fraction,zatikia
+study.math,decimal,hamartarra
+study.math,percentage,ehunekoa
+study.math,equation,ekuazioa
+study.math,angle,angelua
+study.math,triangle,triangelua
+study.math,square,karratua
+study.math,circle,zirkulua
+study.math,rectangle,laukizuzena
+study.math,line,lerroa
+study.math,area,azalera
+study.math,perimeter,perimetroa
+study.math,volume,bolumena
+study.math,average,batez bestekoa
+study.math,zero,zero
+study.math,even number,zenbaki bikoitia
+study.math,odd number,zenbaki bakoitia
+study.math,total,guztira
+study.math,calculate,kalkulatu
+study.science_lab,experiment,esperimentua
+study.science_lab,microscope,mikroskopioa
+study.science_lab,test tube,saiakuntza-hodia
+study.science_lab,beaker,beira-ontzia
+study.science_lab,magnet,iman
+study.science_lab,atom,atomoa
+study.science_lab,molecule,molekula
+study.science_lab,energy,energia
+study.science_lab,force,indarra
+study.science_lab,gravity,grabitatea
+study.science_lab,electricity,elektrizitatea
+study.science_lab,circuit,zirkuitua
+study.science_lab,temperature,tenperatura
+study.science_lab,measurement,neurketa
+study.science_lab,scale,eskala
+study.science_lab,result,emaitza
+study.science_lab,hypothesis,hipotesia
+study.science_lab,observation,behaketa
+study.science_lab,liquid,likidoa
+study.science_lab,solid,solidoa
+study.science_lab,gas,gasa
+study.science_lab,oxygen,oxigenoa
+study.science_lab,cell,zelula
+study.science_lab,laboratory,laborategia
+study.computing,program,programa
+study.computing,software,softwarea
+study.computing,hardware,hardwarea
+study.computing,file,fitxategia
+study.computing,folder,karpeta
+study.computing,password,pasahitza
+study.computing,internet,internet
+study.computing,website,webgune
+study.computing,email,posta elektroniko
+study.computing,download,deskargatu
+study.computing,upload,igo
+study.computing,search,bilaketa
+study.computing,click,klik egin
+study.computing,data,datuak
+study.computing,code,kodea
+study.computing,application,aplikazioa
+study.computing,network,sarea
+study.computing,virus,birusa
+study.computing,backup,babeskopia
+study.computing,update,eguneraketa
+study.computing,account,kontua
+study.computing,link,esteka
+study.computing,save,gorde
+study.computing,delete,ezabatu
+study.phone_comm,phone call,telefono-deia
+study.phone_comm,message,mezua
+study.phone_comm,text message,SMS
+study.phone_comm,contact,kontaktua
+study.phone_comm,phone number,telefono-zenbakia
+study.phone_comm,signal,seinalea
+study.phone_comm,voicemail,erantzungailua
+study.phone_comm,video call,bideo-deia
+study.phone_comm,ring,dei egin
+study.phone_comm,answer the phone,telefonoa hartu
+study.phone_comm,hang up,zintzilikatu
+study.phone_comm,busy line,lerro okupatua
+study.phone_comm,wrong number,zenbaki okerra
+study.phone_comm,speak slowly,hitz egin poliki
+study.phone_comm,repeat please,errepikatu mesedez
+study.phone_comm,call back,berriz deitu
+study.phone_comm,leave a message,mezua utzi
+study.phone_comm,send,bidali
+study.phone_comm,receive,jaso
+study.phone_comm,attachment,eranskina
+study.phone_comm,reply,erantzun
+study.phone_comm,forward,birbidali
+study.phone_comm,notification,jakinarazpena
+study.phone_comm,online,linean
+study.adverbs,always,beti
+study.adverbs,never,inoiz ez
+study.adverbs,sometimes,batzuetan
+study.adverbs,often,sarritan
+study.adverbs,usually,normalean
+study.adverbs,rarely,oso gutxitan
+study.adverbs,now,orain
+study.adverbs,soon,laster
+study.adverbs,already,dagoeneko
+study.adverbs,yet,oraindik
+study.adverbs,again,berriro
+study.adverbs,together,elkarrekin
+study.adverbs,quickly,azkar
+study.adverbs,slowly,poliki
+study.adverbs,carefully,kontuz
+study.adverbs,well,ondo
+study.adverbs,very,oso
+study.adverbs,too,gehiegi
+study.adverbs,almost,ia
+study.adverbs,only,bakarrik
+study.adverbs,here,hemen
+study.adverbs,there,han
+study.adverbs,everywhere,nonahi
+study.adverbs,today,gaur
+study.adverbs,tomorrow,bihar
+study.adverbs,yesterday,atzo
+study.prepositions,in,barruan
+study.prepositions,on,gainean
+study.prepositions,under,azpian
+study.prepositions,above,goian
+study.prepositions,between,artean
+study.prepositions,behind,atzean
+study.prepositions,in front of,aurrean
+study.prepositions,next to,ondoan
+study.prepositions,near,gertu
+study.prepositions,inside,barnealdean
+study.prepositions,outside,kanpoan
+study.prepositions,with,-rekin
+study.prepositions,without,gabe
+study.prepositions,from,-tik
+study.prepositions,to,-ra
+study.prepositions,for,-rentzat
+study.prepositions,about,buruz
+study.prepositions,before,aurretik
+study.prepositions,after,ondoren
+study.prepositions,during,bitartean
+study.prepositions,until,arte
+study.prepositions,across,zeharkatuz
+study.prepositions,through,bidez
+study.prepositions,towards,alderantz
+study.prepositions,around,inguruan
+study.verbs_motion,go,joan
+study.verbs_motion,come,etorri
+study.verbs_motion,walk,ibili
+study.verbs_motion,run,korrika egin
+study.verbs_motion,jump,jauzi egin
+study.verbs_motion,climb,igo
+study.verbs_motion,enter,sartu
+study.verbs_motion,leave,irten
+study.verbs_motion,arrive,iritsi
+study.verbs_motion,return,itzuli
+study.verbs_motion,turn,biratu
+study.verbs_motion,stop,gelditu
+study.verbs_motion,follow,jarraitu
+study.verbs_motion,go across,zeharkatu
+study.verbs_motion,fall,erori
+study.verbs_motion,rise,jaiki
+study.verbs_motion,move,mugitu
+study.verbs_motion,travel,bidaiatu
+study.verbs_motion,fly,hegan egin
+study.verbs_motion,swim,igeri egin
+study.verbs_motion,ride,ibili zaldiz
+study.verbs_motion,drive,gidatu
+study.verbs_motion,carry,eraman
+study.verbs_motion,push,bultzatu
+study.verbs_motion,pull,tiratu
+study.verbs_mind,think,pentsatu
+study.verbs_mind,know,jakin
+study.verbs_mind,understand,ulertu
+study.verbs_mind,remember,gogoratu
+study.verbs_mind,forget,ahaztu
+study.verbs_mind,believe,sinetsi
+study.verbs_mind,decide,erabaki
+study.verbs_mind,imagine,irudikatu
+study.verbs_mind,learn,ikasi
+study.verbs_mind,wonder,galdetu
+study.verbs_mind,guess,asmatu
+study.verbs_mind,doubt,zalantzan jarri
+study.verbs_mind,hope,espero izan
+study.verbs_mind,want,nahi izan
+study.verbs_mind,need,behar izan
+study.verbs_mind,like,gustatu
+study.verbs_mind,prefer,nahiago izan
+study.verbs_mind,choose,aukeratu
+study.verbs_mind,agree,ados egon
+study.verbs_mind,disagree,ez egon ados
+study.verbs_mind,focus,arreta jarri
+study.verbs_mind,notice,ohartu
+study.verbs_mind,realize,konturatu
+study.verbs_mind,consider,kontuan hartu
+study.business,company,enpresa
+study.business,manager,zuzendari
+study.business,employee,langile
+study.business,salary,soldata
+study.business,contract,kontratua
+study.business,customer service,bezeroarentzako arreta
+study.business,profit,irabazia
+study.business,price list,prezio-zerrenda
+study.business,invoice,faktura
+study.business,meeting room,bilera-gela
+study.business,project,proiektua
+study.business,deadline,epe-muga
+study.business,budget,aurrekontua
+study.business,client,bezero
+study.business,partner,bazkide
+study.business,market,merkatua
+study.business,product,produktua
+study.business,service,zerbitzua
+study.business,report,txostena
+study.business,goal,helburua
+study.business,team leader,talde-buru
+study.business,interview,elkarrizketa
+study.business,resume,curriculuma
+study.business,trade,merkataritza
+study.documents,document,dokumentua
+study.documents,form,inprimakia
+study.documents,signature,sinadura
+study.documents,passport,pasaportea
+study.documents,identity card,nortasun-agiria
+study.documents,certificate,ziurtagiria
+study.documents,letter,gutuna
+study.documents,envelope,gutun-azala
+study.documents,stamp,zigilua
+study.documents,copy,kopia
+study.documents,original,jatorrizkoa
+study.documents,application form,eskaera-inprimakia
+study.documents,address,helbidea
+study.documents,year of birth,jaiotze-urtea
+study.documents,name,izena
+study.documents,page,orrialdea
+study.documents,folder,karpeta
+study.documents,paper,papera
+study.documents,pen,boligrafoa
+study.documents,print,inprimatu
+study.documents,scan,eskaneatu
+study.documents,fill in,bete
+study.documents,sign,sinatu
+study.documents,file,fitxategia
+study.media_news,news,berriak
+study.media_news,newspaper,egunkaria
+study.media_news,magazine,aldizkaria
+study.media_news,radio,irratia
+study.media_news,television channel,telebista-katea
+study.media_news,headline,titularra
+study.media_news,article,artikulua
+study.media_news,report,erreportajea
+study.media_news,journalist,kazetaria
+study.media_news,interview,elkarrizketa
+study.media_news,documentary,dokumentala
+study.media_news,weather forecast,eguraldi-iragarpena
+study.media_news,advertisement,publizitatea
+study.media_news,source,iturria
+study.media_news,fact,egitatea
+study.media_news,opinion,iritzia
+study.media_news,channel,kanala
+study.media_news,podcast,podcasta
+study.media_news,video,bideoa
+study.media_news,photo,argazkia
+study.media_news,subscribe,harpidetu
+study.media_news,publish,argitaratu
+study.media_news,read the news,berriak irakurri
+study.media_news,watch,ikusi
+study.media_news,broadcast,igorri
+study.language_learning,word,hitza
+study.language_learning,sentence,esaldia
+study.language_learning,letter,letra
+study.language_learning,alphabet,alfabetoa
+study.language_learning,pronunciation,ahoskera
+study.language_learning,meaning,esanahia
+study.language_learning,translation,itzulpena
+study.language_learning,dictionary,hiztegia
+study.language_learning,vocabulary,lexikoa
+study.language_learning,conversation,solasaldia
+study.language_learning,question,galdera
+study.language_learning,answer,erantzuna
+study.language_learning,example,adibidea
+study.language_learning,mistake,akatsa
+study.language_learning,correct,zuzendu
+study.language_learning,practice,praktika
+study.language_learning,lesson,ikasgaia
+study.language_learning,accent,azentua
+study.language_learning,native speaker,hiztun natiboa
+study.language_learning,fluent,jariakorra
+study.language_learning,beginner,hasiberria
+study.language_learning,advanced,maila aurreratua
+study.language_learning,memorize,buruz ikasi
+study.language_learning,review,berrikusi
+study.exams_study,exam,azterketa
+study.exams_study,test,proba
+study.exams_study,grade,nota
+study.exams_study,pass,gainditu
+study.exams_study,fail,suspendatu
+study.exams_study,homework,etxeko lanak
+study.exams_study,notebook,koadernoa
+study.exams_study,textbook,testu-liburua
+study.exams_study,timetable,ordutegia
+study.exams_study,schedule,programazioa
+study.exams_study,revision,berrikuspena
+study.exams_study,score,puntuazioa
+study.exams_study,diploma,diploma
+study.exams_study,degree,titulua
+study.exams_study,scholarship,beka
+study.exams_study,semester,seihilekoa
+study.exams_study,lecture,hitzaldia
+study.exams_study,library,liburutegia
+study.exams_study,student,ikaslea
+study.exams_study,university,unibertsitatea
+study.exams_study,school,ikastetxea
+study.exams_study,research,ikerketa
+study.exams_study,knowledge,ezagutza
+study.exams_study,concentrate,arreta bildu
+study.quantities,a lot,asko
+study.quantities,a little,pixka bat
+study.quantities,many,anitz
+study.quantities,few,gutxi
+study.quantities,some,batzuk
+study.quantities,all,guztiak
+study.quantities,none,bat ere ez
+study.quantities,half,erdia
+study.quantities,quarter,laurdena
+study.quantities,double,bikoitza
+study.quantities,pair,bikote
+study.quantities,dozen,dozena
+study.quantities,hundred,ehun
+study.quantities,thousand,mila
+study.quantities,million,milioi
+study.quantities,kilogram,kilogramo
+study.quantities,gram,gramo
+study.quantities,liter,litro
+study.quantities,meter,metro
+study.quantities,kilometer,kilometro
+study.quantities,centimeter,zentimetro
+study.quantities,piece,pieza
+study.quantities,bunch,sorta
+study.quantities,enough,nahikoa
+study.quantities,more,gehiago
+study.quantities,less,gutxiago
+study.calendar,day,eguna
+study.calendar,week,astea
+study.calendar,month,hilabetea
+study.calendar,year,urtea
+study.calendar,Monday,astelehena
+study.calendar,Tuesday,asteartea
+study.calendar,Wednesday,asteazkena
+study.calendar,Thursday,osteguna
+study.calendar,Friday,ostirala
+study.calendar,Saturday,larunbata
+study.calendar,Sunday,igandea
+study.calendar,weekend,asteburua
+study.calendar,January,urtarrila
+study.calendar,February,otsaila
+study.calendar,March,martxoa
+study.calendar,April,apirila
+study.calendar,May,maiatza
+study.calendar,June,ekaina
+study.calendar,July,uztaila
+study.calendar,August,abuztua
+study.calendar,September,iraila
+study.calendar,October,urria
+study.calendar,November,azaroa
+study.calendar,December,abendua
+study.calendar,season,urtaroa
+study.calendar,spring,udaberria
+study.calendar,summer,uda
+study.calendar,autumn,udazkena
+study.calendar,winter,negua
+study.calendar,hour,ordua
+study.calendar,minute,minutua
+study.calendar,second,segundoa
+study.calendar,noon,eguerdia
+study.calendar,midnight,gauerdia
+study.calendar,calendar,egutegia
+study.calendar,day of the month,hilabeteko eguna
+study.calendar,holiday,jaia
+study.calendar,Ramadan,Ramadan
+study.calendar,Eid,Eid
+world.geography,mountain,mendia
+world.geography,hill,muinoa
+world.geography,valley,ibarra
+world.geography,river,ibaia
+world.geography,lake,lakua
+world.geography,sea,itsasoa
+world.geography,ocean,ozeanoa
+world.geography,island,irla
+world.geography,desert,basamortua
+world.geography,forest,basoa
+world.geography,plain,lautada
+world.geography,plateau,goi-ordokia
+world.geography,coast,kosta
+world.geography,beach,hondartza
+world.geography,waterfall,ur-jauzia
+world.geography,volcano,sumendia
+world.geography,cave,kobazuloa
+world.geography,map,mapa
+world.geography,continent,kontinentea
+world.geography,north,iparra
+world.geography,south,hegoa
+world.geography,east,ekialdea
+world.geography,west,mendebaldea
+world.geography,globe,globo
+world.water_sea,wave,olatua
+world.water_sea,tide,mareak
+world.water_sea,salt water,ur gazia
+world.water_sea,fresh water,ur geza
+world.water_sea,spring,iturria
+world.water_sea,well,putzua
+world.water_sea,pond,urmaela
+world.water_sea,stream,erreka
+world.water_sea,rain,euria
+world.water_sea,flood,uholdea
+world.water_sea,dam,presa
+world.water_sea,bay,badia
+world.water_sea,harbor,portua
+world.water_sea,boat,txalupa
+world.water_sea,ship,ontzia
+world.water_sea,sail,bela
+world.water_sea,anchor,aingura
+world.water_sea,lighthouse,itsasargia
+world.water_sea,shell,maskorra
+world.water_sea,coral,koralea
+world.water_sea,sand,harea
+world.water_sea,deep,sakona
+world.water_sea,shallow,azaleko
+world.water_sea,drop,tanta
+world.countries,country,herrialdea
+world.countries,capital,hiriburua
+world.countries,flag,bandera
+world.countries,border,muga
+world.countries,citizen,herritarra
+world.countries,nationality,nazionalitatea
+world.countries,Saudi Arabia,Saudi Arabia
+world.countries,Egypt,Egipto
+world.countries,Jordan,Jordania
+world.countries,Syria,Siria
+world.countries,Iraq,Irak
+world.countries,Turkey,Turkia
+world.countries,Iran,Iran
+world.countries,India,India
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Bangladesh
+world.countries,China,Txina
+world.countries,Japan,Japonia
+world.countries,Indonesia,Indonesia
+world.countries,Malaysia,Malaysia
+world.countries,Russia,Errusia
+world.countries,Germany,Alemania
+world.countries,France,Frantzia
+world.countries,Spain,Espainia
+world.countries,Italy,Italia
+world.countries,United Kingdom,Erresuma Batua
+world.countries,United States,Estatu Batuak
+world.countries,Canada,Kanada
+world.countries,Brazil,Brasil
+world.countries,Nigeria,Nigeria
+world.countries,Morocco,Maroko
+world.countries,Australia,Australia
+world.plants_trees,tree,zuhaitza
+world.plants_trees,flower,lorea
+world.plants_trees,rose,arrosa
+world.plants_trees,grass,belarra
+world.plants_trees,leaf,hostoa
+world.plants_trees,branch,adarra
+world.plants_trees,root,sustraia
+world.plants_trees,seed,hazia
+world.plants_trees,trunk,enborra
+world.plants_trees,bush,zuhaixka
+world.plants_trees,palm tree,palmondoa
+world.plants_trees,olive tree,olibondoa
+world.plants_trees,oak,haritza
+world.plants_trees,pine,pinua
+world.plants_trees,bamboo,banbua
+world.plants_trees,cactus,kaktusa
+world.plants_trees,moss,goroldioa
+world.plants_trees,petal,lore-petaloa
+world.plants_trees,fruit tree,fruta-arbola
+world.plants_trees,mango tree,mango-arbola
+world.plants_trees,banana tree,banana-arbola
+world.plants_trees,bloom,loratu
+world.plants_trees,grow,hazi
+world.plants_trees,plant,landatu
+world.farm,farm,baserria
+world.farm,farmer,nekazaria
+world.farm,field,soroa
+world.farm,crop,laborantza
+world.farm,harvest,uzta-bilketa
+world.farm,plow,goldea
+world.farm,tractor,traktorea
+world.farm,barn,ukuilua
+world.farm,irrigation,ureztatzea
+world.farm,wheat,garia
+world.farm,rice,arroza
+world.farm,corn,artoa
+world.farm,barley,garagarra
+world.farm,orchard,fruta-baratza
+world.farm,greenhouse,berotegia
+world.farm,fertilizer,ongarria
+world.farm,soil,lurra
+world.farm,scarecrow,txori-beldurgarria
+world.farm,well water,putzuko ura
+world.farm,hay,belar lehorra
+world.farm,sheep,ardia
+world.farm,cow,behia
+world.farm,goat,ahuntza
+world.farm,chicken,oilaskoa
+world.space,sun,eguzkia
+world.space,moon,ilargia
+world.space,star,izarra
+world.space,planet,planeta
+world.space,earth,Lurra
+world.space,Mars,Marte
+world.space,Jupiter,Jupiter
+world.space,Saturn,Saturno
+world.space,galaxy,galaxia
+world.space,sky,zerua
+world.space,cloud,hodeia
+world.space,comet,kometa
+world.space,rocket,suziria
+world.space,astronaut,astronauta
+world.space,telescope,teleskopioa
+world.space,orbit,orbita
+world.space,eclipse,eklipsea
+world.space,universe,unibertsoa
+world.space,satellite,satelitea
+world.space,space,espazioa
+world.space,light year,argi-urtea
+world.space,crescent moon,ilargi ertza
+world.space,full moon,ilargi betea
+world.space,night sky,gaueko zerua
+world.environment,nature,natura
+world.environment,environment,ingurumena
+world.environment,pollution,kutsadura
+world.environment,recycling,birziklapena
+world.environment,waste,hondakinak
+world.environment,climate,klima
+world.environment,energy saving,energia aurrezpena
+world.environment,solar energy,eguzki-energia
+world.environment,wind energy,haize-energia
+world.environment,clean air,aire garbia
+world.environment,drought,lehorte
+world.environment,earthquake,lurrikara
+world.environment,storm,ekaitza
+world.environment,protect,babestu
+world.environment,save water,ur aurrezpena
+world.environment,plastic,plastikoa
+world.environment,trash can,zabor-ontzia
+world.environment,reuse,berrerabilpena
+world.environment,green,berdea
+world.environment,wildlife,fauna basatia
+world.environment,natural resources,baliabide naturalak
+world.environment,planet earth,Lur planeta
+world.environment,temperature rise,tenperatura-igoera
+world.environment,garbage,zaborra
+world.buildings_places,house,etxea
+world.buildings_places,apartment,apartamentua
+world.buildings_places,building,eraikina
+world.buildings_places,school,eskola
+world.buildings_places,hospital,ospitalea
+world.buildings_places,mosque,meskita
+world.buildings_places,library,liburutegia
+world.buildings_places,bank,banku
+world.buildings_places,post office,posta
+world.buildings_places,police station,polizia-etxea
+world.buildings_places,fire station,suhiltzaile-parkea
+world.buildings_places,market place,plaza
+world.buildings_places,park,parkea
+world.buildings_places,museum,museoa
+world.buildings_places,stadium,estadioa
+world.buildings_places,factory,fabrika
+world.buildings_places,bakery,okindegia
+world.buildings_places,pharmacy,farmazia
+world.buildings_places,university,unibertsitatea
+world.buildings_places,bridge,zubia
+world.buildings_places,tower,dorrea
+world.buildings_places,castle,gaztelua
+world.buildings_places,village,herria
+world.buildings_places,city,hiria
+world.buildings_places,street,kalea
+world.vehicles,car,autoa
+world.vehicles,bus,autobusa
+world.vehicles,train,trena
+world.vehicles,airplane,hegazkina
+world.vehicles,bicycle,bizikleta
+world.vehicles,motorcycle,motozikleta
+world.vehicles,truck,kamioia
+world.vehicles,taxi,taxia
+world.vehicles,tram,tranbia
+world.vehicles,metro,metroa
+world.vehicles,helicopter,helikopteroa
+world.vehicles,ambulance car,anbulantzia
+world.vehicles,tractor,traktorea
+world.vehicles,scooter,patinete
+world.vehicles,rickshaw,errikxa
+world.vehicles,wheel,gurpila
+world.vehicles,engine,motorra
+world.vehicles,fuel,erregaia
+world.vehicles,tire,pneumatikoa
+world.vehicles,steering wheel,boloia
+world.vehicles,seat belt,segurtasun-uhala
+world.vehicles,brake,balaztak
+world.vehicles,horn,klaxona
+world.vehicles,license plate,matrikula
+world.airport,airport,aireportua
+world.airport,flight,hegaldia
+world.airport,ticket,txartela
+world.airport,boarding pass,enbarkatze-txartela
+world.airport,luggage,ekipajea
+world.airport,suitcase,maleta
+world.airport,passport control,pasaporte-kontrola
+world.airport,customs,aduana
+world.airport,gate,irteera-atea
+world.airport,runway,pista
+world.airport,pilot,pilotua
+world.airport,passenger,bidaiaria
+world.airport,departure,irteera
+world.airport,arrival,iristea
+world.airport,delay,atzerapena
+world.airport,check-in,check-in
+world.airport,window seat,leiho ondoko eserlekua
+world.airport,security check,segurtasun-kontrola
+world.airport,visa,bisatua
+world.airport,baggage claim,ekipajea jasotzea
+world.airport,take off,hegan hasi
+world.airport,land,lurreratu
+world.airport,round trip,joan-etorria
+world.airport,terminal,terminala
+world.hotel_tourism,hotel,hotela
+world.hotel_tourism,room,gela
+world.hotel_tourism,reception,harrera
+world.hotel_tourism,reservation,erreserba
+world.hotel_tourism,key card,giltza-txartela
+world.hotel_tourism,breakfast included,gosaria barne
+world.hotel_tourism,tourist,turista
+world.hotel_tourism,guide,gidaria
+world.hotel_tourism,tour,bidaia gidatua
+world.hotel_tourism,souvenir,oroigarria
+world.hotel_tourism,postcard,postala
+world.hotel_tourism,sightseeing,ikuskapena
+world.hotel_tourism,camera,kamera
+world.hotel_tourism,map,mapa
+world.hotel_tourism,vacation,oporrak
+world.hotel_tourism,check out,gela utzi
+world.hotel_tourism,room for one,gela bakarra
+world.hotel_tourism,double room,gela bikoitza
+world.hotel_tourism,towel service,eskuoihal zerbitzua
+world.hotel_tourism,elevator,igogailua
+world.hotel_tourism,view,ikuspegia
+world.hotel_tourism,ancient site,antzinako gunea
+world.hotel_tourism,travel bag,bidaia-poltsa
+world.sports_fitness,exercise,ariketa
+world.sports_fitness,run,korrika
+world.sports_fitness,walk,ibilaldia
+world.sports_fitness,stretch,luzaketa
+world.sports_fitness,push-up,flexioak
+world.sports_fitness,sit-up,abdominalak
+world.sports_fitness,yoga,yoga
+world.sports_fitness,gym,gimnasioa
+world.sports_fitness,coach,entrenatzailea
+world.sports_fitness,team sport,talde-kirola
+world.sports_fitness,match,partida
+world.sports_fitness,goal,gola
+world.sports_fitness,referee,arbitroa
+world.sports_fitness,winner,irabazlea
+world.sports_fitness,loser,galtzailea
+world.sports_fitness,medal,domina
+world.sports_fitness,tennis,tenisa
+world.sports_fitness,basketball,saskibaloia
+world.sports_fitness,volleyball,boleibola
+world.sports_fitness,wrestling,borroka
+world.sports_fitness,archery,arku-tiroa
+world.sports_fitness,jogging,trotea
+world.sports_fitness,sweat,izerdia
+world.sports_fitness,warm up,berotzea
+world.sports_fitness,fit,formaren onean
+world.professions,doctor,medikua
+world.professions,teacher,irakaslea
+world.professions,engineer,ingeniaria
+world.professions,farmer,nekazaria
+world.professions,driver,gidaria
+world.professions,pilot,pilotua
+world.professions,nurse,erizaina
+world.professions,lawyer,abokatua
+world.professions,judge,epailea
+world.professions,police officer,polizia
+world.professions,firefighter,suhiltzailea
+world.professions,baker,okina
+world.professions,tailor,jostuna
+world.professions,carpenter,arotza
+world.professions,plumber,iturgina
+world.professions,electrician,elektrikaria
+world.professions,mechanic,mekanikaria
+world.professions,cook,sukaldaria
+world.professions,shopkeeper,dendaria
+world.professions,accountant,kontulari
+world.professions,programmer,programatzailea
+world.professions,writer,idazlea
+world.professions,artist,artista
+world.professions,scientist,zientzialaria
+world.professions,pharmacist,farmazialaria
+world.workplace_tools,computer desk,ordenagailu-mahaia
+world.workplace_tools,stapler,grapagailua
+world.workplace_tools,scissors,guraizeak
+world.workplace_tools,ruler,erregela
+world.workplace_tools,pencil,arkatza
+world.workplace_tools,eraser,borragoma
+world.workplace_tools,marker,errotulagailua
+world.workplace_tools,notepad,oharren koadernoa
+world.workplace_tools,calculator,kalkulagailua
+world.workplace_tools,whiteboard,arbel zuria
+world.workplace_tools,projector,proiektorea
+world.workplace_tools,photocopier,fotokopiagailua
+world.workplace_tools,paper clip,paper-klipa
+world.workplace_tools,helmet,kaskoa
+world.workplace_tools,gloves,eskularruak
+world.workplace_tools,safety glasses,segurtasun-betaurrekoak
+world.workplace_tools,uniform,uniformea
+world.workplace_tools,badge,txapa
+world.workplace_tools,forklift,gurdi jasogailua
+world.workplace_tools,crane,garabia
+world.workplace_tools,bulldozer,bulldozerra
+world.workplace_tools,wheelbarrow,eskuko gurdia
+world.workplace_tools,workbench,lan-mahaia
+world.safety,danger,arriskua
+world.safety,safe,seguru
+world.safety,careful,kontuz ibili
+world.safety,fire,sua
+world.safety,fire extinguisher,itzalgailua
+world.safety,emergency exit,larrialdi-irteera
+world.safety,help,laguntza
+world.safety,police,polizia
+world.safety,warning,abisua
+world.safety,alarm,alarma
+world.safety,first aid kit,lehen sorospen-kutxa
+world.safety,seat belt safety,segurtasun-uhala
+world.safety,helmet safety,segurtasun-kaskoa
+world.safety,crosswalk,pasabide
+world.safety,traffic light,semaforoa
+world.safety,red light,argi gorria
+world.safety,green light,argi berdea
+world.safety,speed limit,abiadura-muga
+world.safety,accident,istripua
+world.safety,lost,galduta
+world.safety,slippery,irristakorra
+world.safety,do not touch,ez ukitu
+world.safety,no entry,sarrera debekatua
+world.safety,careful driving,kontuz gidatu
+world.directions,left,ezkerra
+world.directions,right,eskuina
+world.directions,straight,zuzen
+world.directions,up,gora
+world.directions,down,behera
+world.directions,here,hemen bertan
+world.directions,there,hor bertan
+world.directions,far,urrun
+world.directions,near,gertu
+world.directions,corner,izkina
+world.directions,intersection,bidegurutzea
+world.directions,turn left,ezkerrera bira
+world.directions,turn right,eskuinera bira
+world.directions,go straight,zuzen joan
+world.directions,opposite,aurrez aurre
+world.directions,beside,ondoan
+world.directions,middle,erdian
+world.directions,where is,non dago
+world.directions,distance,distantzia
+world.directions,address,helbidea
+world.directions,road sign,bide-seinalea
+world.directions,map reading,mapa irakurtzea
+world.directions,lost way,bidea galtzea
+world.directions,route,ibilbidea
+world.shapes_sizes,round,borobila
+world.shapes_sizes,square shape,karratua
+world.shapes_sizes,triangle shape,triangeluarra
+world.shapes_sizes,oval,obaloa
+world.shapes_sizes,star shape,izar-forma
+world.shapes_sizes,straight line,lerro zuzena
+world.shapes_sizes,curve,kurba
+world.shapes_sizes,big,handia
+world.shapes_sizes,small,txikia
+world.shapes_sizes,huge,erraldoia
+world.shapes_sizes,tiny,ñimiñoa
+world.shapes_sizes,wide,zabala
+world.shapes_sizes,narrow,estua
+world.shapes_sizes,long,luzea
+world.shapes_sizes,thick,lodia
+world.shapes_sizes,thin layer,geruza mehea
+world.shapes_sizes,flat,laua
+world.shapes_sizes,deep hole,zulo sakona
+world.shapes_sizes,pattern,eredua
+world.shapes_sizes,striped,marradun
+world.shapes_sizes,dotted,puntuduna
+world.shapes_sizes,size,tamaina
+world.shapes_sizes,shape,forma
+world.shapes_sizes,corner point,erpin-puntua
+world.materials,wood,egurra
+world.materials,metal,metala
+world.materials,iron metal,burdina
+world.materials,steel,altzairua
+world.materials,gold,urrea
+world.materials,silver,zilarra
+world.materials,copper,kobrea
+world.materials,aluminum,aluminioa
+world.materials,glass material,beira
+world.materials,plastic material,plastikoa
+world.materials,rubber,kautxua
+world.materials,leather,larrua
+world.materials,cotton fabric,kotoia
+world.materials,wool,artilea
+world.materials,silk,zeta
+world.materials,paper material,papera
+world.materials,cardboard,kartoia
+world.materials,stone,harria
+world.materials,brick,adreilua
+world.materials,cement,zementua
+world.materials,clay,buztina
+world.materials,concrete,hormigoia
+world.materials,marble,marmola
+world.materials,ceramic,zeramika
+world.wild_animals,lion,lehoia
+world.wild_animals,tiger,tigrea
+world.wild_animals,elephant,elefantea
+world.wild_animals,bear,hartza
+world.wild_animals,wolf,otsoa
+world.wild_animals,fox,azeria
+world.wild_animals,deer,oreina
+world.wild_animals,monkey,tximinoa
+world.wild_animals,giraffe,jirafa
+world.wild_animals,zebra,zebra
+world.wild_animals,camel,gamelua
+world.wild_animals,leopard,leopardoa
+world.wild_animals,rhinoceros,errinozeroa
+world.wild_animals,hippopotamus,hipopotamoa
+world.wild_animals,crocodile,krokodiloa
+world.wild_animals,snake,sugea
+world.wild_animals,turtle,dortoka
+world.wild_animals,rabbit,untxia
+world.wild_animals,squirrel,katagorria
+world.wild_animals,jackal,txakala
+world.wild_animals,kangaroo,kanguroa
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,gazela
+world.farm_pets,cat,katua
+world.farm_pets,dog,txakurra
+world.farm_pets,horse,zaldia
+world.farm_pets,donkey,astoa
+world.farm_pets,cow farm,behia
+world.farm_pets,buffalo,ur-zezena
+world.farm_pets,goat farm,ahuntza
+world.farm_pets,sheep farm,ardia
+world.farm_pets,rooster,oilarra
+world.farm_pets,duck,ahatea
+world.farm_pets,goose,antzara
+world.farm_pets,pigeon,usoa
+world.farm_pets,parrot,loroa
+world.farm_pets,fish pet,akuarioko arraina
+world.farm_pets,hamster,hamsterra
+world.farm_pets,kitten,katu-kumea
+world.farm_pets,puppy,txakur-kumea
+world.farm_pets,calf,txahala
+world.farm_pets,lamb animal,bildotsa
+world.farm_pets,pet food,maskoten janaria
+world.farm_pets,pet,maskota
+world.farm_pets,cage,kaiola
+world.farm_pets,leash,uhala
+world.birds_insects,bird,txoria
+world.birds_insects,eagle,arranoa
+world.birds_insects,owl,hontza
+world.birds_insects,sparrow,txolarrea
+world.birds_insects,crow,belea
+world.birds_insects,falcon,belatza
+world.birds_insects,peacock,pagoa
+world.birds_insects,swan,zisnea
+world.birds_insects,ostrich,ostruka
+world.birds_insects,penguin,pinguinoa
+world.birds_insects,bee,erlea
+world.birds_insects,butterfly,tximeleta
+world.birds_insects,ant,inurria
+world.birds_insects,fly,euliak
+world.birds_insects,mosquito,eltxoa
+world.birds_insects,spider,armiarma
+world.birds_insects,beetle,kakalardoa
+world.birds_insects,grasshopper,matxinsalto
+world.birds_insects,dragonfly,sorgin-orratza
+world.birds_insects,ladybug,marigorringoa
+world.birds_insects,wing,hegala
+world.birds_insects,nest,habia
+world.birds_insects,feather,luma
+world.birds_insects,beehive,erlauntza
+world.sea_life,fish,arraina
+world.sea_life,whale,balea
+world.sea_life,dolphin,izurdea
+world.sea_life,shark,marrazoa
+world.sea_life,octopus,olagarroa
+world.sea_life,jellyfish,medusa
+world.sea_life,starfish,itsas izarra
+world.sea_life,seahorse,itsas zaldia
+world.sea_life,crab animal,karramarroa
+world.sea_life,lobster,otarraina
+world.sea_life,seal,foka
+world.sea_life,turtle sea,itsas dortoka
+world.sea_life,clam,muskuilua
+world.sea_life,seaweed,algak
+world.sea_life,fin,hegatsa
+world.sea_life,scales,ezkatak
+world.sea_life,gills,brankiak
+world.sea_life,school of fish,arrain-banku
+life.body_health,skin,larruazala
+life.body_health,lip,ezpaina
+life.body_health,forehead,kopeta
+life.body_health,eyebrow,bekainak
+life.body_health,eyelash,betile
+life.body_health,palm,ahurra
+life.body_health,fist,ukabila
+life.body_health,thumb,erpuru
+life.body_health,nail,iltzea
+life.body_health,wrist,eskumuturra
+life.body_health,ankle,orkatila
+life.body_health,toe,behatza
+life.body_health,waist,gerria
+life.body_health,throat,eztarria
+life.body_health,lung,biriketa
+life.body_health,kidney,giltzurruna
+life.body_health,spine,bizkarrezurra
+life.body_health,vein,zain
+life.body_health,tear,malkoa
+life.body_health,voice,ahotsa
+life.relationships,man,gizona
+life.relationships,woman,emakumea
+life.relationships,boy,mutila
+life.relationships,girl,neska
+life.relationships,baby,haurtxoa
+life.relationships,child,haurra
+life.relationships,adult,heldua
+life.relationships,elder,adinekoa
+life.relationships,people,jendea
+life.relationships,person,pertsona
+life.relationships,family,familia
+life.relationships,parents,gurasoak
+life.relationships,brother-in-law,koinatua
+life.relationships,orphan,umezurtza
+life.relationships,widow,alarguna
+life.relationships,leader,buruzagia
+life.relationships,member,kidea
+life.relationships,group,taldea
+life.relationships,crowd,jendetza
+life.relationships,pair of friends,bi lagun
+study.verbs_daily,give,eman
+study.verbs_daily,take,hartu
+study.verbs_daily,make,egin
+study.verbs_daily,say,esan
+study.verbs_daily,tell,kontatu
+study.verbs_daily,sit,eseri
+study.verbs_daily,stand,zutik egon
+study.verbs_daily,live,bizi
+study.verbs_daily,find,aurkitu
+study.verbs_daily,lose,galdu
+study.verbs_daily,keep,gorde
+study.verbs_daily,bring,ekarri
+study.verbs_daily,show,erakutsi
+study.verbs_daily,call,deitu
+study.verbs_daily,try,saiatu
+study.verbs_daily,use,erabili
+study.verbs_daily,change,aldatu
+study.verbs_daily,build,eraiki
+study.verbs_daily,break,apurtu
+study.verbs_daily,fix,konpondu
+study.verbs_daily,cut,moztu
+study.verbs_daily,wash,garbitu
+study.verbs_daily,cook meal,janaria prestatu
+study.verbs_daily,eat,jan
+study.verbs_daily,drink,edan
+study.verbs_daily,sleep,lo egin
+study.verbs_daily,wake up,esnatu
+study.verbs_daily,wear,jantzi
+study.verbs_daily,open,ireki
+study.verbs_daily,close,itxi
+study.verbs_daily,buy,erosi
+study.verbs_daily,pay for,ordaindu
+study.verbs_daily,meet,elkartu
+study.verbs_daily,visit,bisitatu
+study.verbs_daily,invite,gonbidatu
+study.verbs_daily,thank,eskerrak eman
+study.verbs_daily,love,maitatu
+study.verbs_daily,smile,irribarre egin
+study.verbs_daily,cry,negar egin
+study.verbs_daily,shout,oihu egin
+study.verbs_daily,whisper,xuxurlatu
+study.verbs_daily,teach,irakatsi
+study.verbs_daily,count,zenbatu
+study.verbs_daily,draw,marraztu
+study.verbs_daily,sweep,erratza pasatu
+study.verbs_daily,pray,otoitz egin
+study.verbs_daily,rest,atseden hartu
+study.verbs_daily,born,jaio
+study.verbs_daily,grow up,heldutu
+study.verbs_daily,die,hil
+life.produce,grape,mahatsa
+life.produce,apple,sagarra
+life.produce,banana,banana
+life.produce,mango,mangoa
+life.produce,watermelon,angurria
+life.produce,melon,meloia
+life.produce,pear,udarea
+life.produce,peach,muxikina
+life.produce,plum,aranbila
+life.produce,fig,pikua
+life.produce,pomegranate,granada
+life.produce,strawberry,marrubia
+life.produce,guava,guayaba
+life.produce,papaya,papaia
+life.produce,tomato,tomatea
+life.produce,potato,patata
+life.produce,eggplant,alberjinia
+life.produce,cauliflower,azalorea
+life.produce,cabbage,aza
+life.produce,peas,ilarrak
+life.produce,beans,babarrunak
+life.produce,okra,okra
+life.produce,radish,errefaua
+life.produce,beetroot,erremolatxa
+life.produce,pumpkin,kalabaza
+life.produce,lettuce,letxuga
+life.produce,coriander,korianderra
+life.produce,parsley,perrexila
+life.produce,mint,menta
+life.produce,green chili,piper berde pikantea
+life.spices_grains,oil,olioa
+life.spices_grains,salt,gatza
+life.spices_grains,black pepper,piper beltza
+life.spices_grains,cumin,ziapea
+life.spices_grains,turmeric,kurkuma
+life.spices_grains,cinnamon,kanela
+life.spices_grains,cardamom,kardamomoa
+life.spices_grains,clove,iltze-belarra
+life.spices_grains,vinegar,ozpina
+life.spices_grains,lentils,dilista
+life.spices_grains,chickpeas,txitxirioak
+life.spices_grains,oats,oloa
+life.spices_grains,semolina,semolina
+life.spices_grains,yeast,legamia
+life.spices_grains,baking powder,gozogai-hautsa
+life.spices_grains,sesame,sesamoa
+life.spices_grains,saffron spice,azafrana
+life.spices_grains,ginger root,jengibrea
+life.spices_grains,garlic clove,baratxuri-atala
+life.spices_grains,cooking oil,sukaldaritzako olioa
+life.clothing,shirt,alkandora
+life.clothing,trousers,prakak
+life.clothing,dress,soinekoa
+life.clothing,skirt,gona
+life.clothing,coat,berokia
+life.clothing,sweater,jertsea
+life.clothing,belt,gerrikoa
+life.clothing,socks,galtzerdiak
+life.clothing,shoes,zapatak
+life.clothing,sandals,sandaliak
+life.clothing,boots,botak
+life.clothing,pocket,poltsikoa
+life.clothing,button,botoia
+life.clothing,zipper,zipa
+life.clothing,sleeve,mahuka
+life.clothing,collar,lepoko
+life.clothing,pajamas,pijama
+life.clothing,traditional dress,jantzi tradizionala
+life.clothing,headscarf,zapia
+life.clothing,turban,turbantea
+life.clothing,cap,txapela
+life.clothing,raincoat,euri-berokia
+life.clothing,gloves clothing,eskularruak
+life.clothing,umbrella,aterkia
+life.clothing,uniform clothing,eskola-uniformea
+home.furniture,sofa bed,sofa-ohea
+home.furniture,bunk bed,ohe-literak
+home.furniture,dressing table,apaintzeko mahaia
+home.furniture,wall shelf,horma-apala
+home.furniture,office chair,bulego-aulkia
+home.furniture,folding chair,aulki tolesgarria
+home.furniture,chest,kutxa
+home.furniture,screen divider,tarteko pantaila
+home.house_rooms,dining room,jantokia
+home.house_rooms,children's room,haurren gela
+home.house_rooms,prayer room,otoitz-gela
+home.house_rooms,terrace,terraza
+home.house_rooms,porch,atarikoa
+home.house_rooms,courtyard,barruko patioa
+home.house_rooms,pantry,despentsa
+home.house_rooms,stairs,eskailerak
+home.house_rooms,chimney,tximinia
+home.house_rooms,fence,hesia
+home.tools_repair,paint,pintura
+home.tools_repair,paint roller,pintura-arrabioa
+home.tools_repair,wire,haria
+home.tools_repair,pipe,hodia
+home.tools_repair,tap,txorrota
+home.tools_repair,leak,ihesa
+home.tools_repair,crack,pitzadura
+home.tools_repair,hole,zuloa
+home.tools_repair,tool,tresna
+home.tools_repair,measure,neurtu
+home.tools_repair,tighten,estutu
+home.tools_repair,loosen,askatu
+home.tools_repair,paint wall,horma margotu
+home.electronics,earphones,entzungailuak
+home.electronics,microphone,mikrofonoa
+home.electronics,webcam,web-kamera
+home.electronics,hard drive,disko gogorra
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,ukipen-pantaila
+home.electronics,fan,haizagailua
+home.electronics,air conditioner,aire girotua
+home.electronics,heater,berogailua
+home.electronics,refrigerator,hozkailua
+home.electronics,microwave,mikrouhin-labea
+home.electronics,vacuum cleaner,xurgagailua
+home.electronics,water heater,ur-berogailua
+home.electronics,electric kettle,irakingailu elektrikoa
+home.electronics,remote battery,urrutiko aginteko bateria
+home.electronics,power cut,argi-mozketa
+home.electronics,turn on,piztu
+home.electronics,turn off,itzali
+home.electronics,charge,kargatu
+home.electronics,plug in,entxufatu
+life.drinks,cup of tea,te-kikara bat
+life.drinks,cup of water,edalontzi bat ur
+life.drinks,glass,edalontzia
+life.drinks,bottle,botila
+life.drinks,jug,pitxerra
+life.drinks,straw,lastoa
+life.drinks,sugar in tea,azukrea tean
+life.drinks,black tea,te beltza
+life.drinks,spiced tea,te espeziatua
+life.drinks,sweet drink,edari gozoa
+life.drinks,sip,zurrutatu
+life.drinks,quench thirst,egarria asetu
+life.drinks,pour water,ura isuri
+life.drinks,boiled water,ur egosia
+life.dairy_bakery,paneer,gazta fresko hindua
+life.dairy_bakery,naan,naan ogia
+life.dairy_bakery,roti,roti
+life.dairy_bakery,paratha,paratha
+life.dairy_bakery,sandwich,ogitartekoa
+life.dairy_bakery,pizza,pizza
+life.dairy_bakery,cereal,zerealak
+life.dairy_bakery,omelette,tortilla
+life.dairy_bakery,boiled egg,arrautza egosia
+life.dairy_bakery,fried egg,arrautza frijitua
+life.dairy_bakery,whipped cream,nata irabiatua
+life.dairy_bakery,loaf,ogi-hogaza
+life.dairy_bakery,crumb,apurrak
+life.dairy_bakery,crust,ogi-azala
+life.meat_fish,rice and chicken,oilasko arroza
+life.meat_fish,fish curry,arrain-saltsa
+life.meat_fish,chicken breast,oilasko-bularkia
+life.meat_fish,goat meat,ahuntz-haragia
+life.meat_fish,sausage,saltxitxa
+life.meat_fish,fresh meat,haragi freskoa
+life.meat_fish,fishing net,arrantza-sarea
+life.meat_fish,fishbone,arrain-hezurra
+life.meat_fish,egg,arrautza
+life.restaurant,waitress,zerbitzari emakumezkoa
+life.restaurant,buffet,bufeta
+life.restaurant,fast food,janari azkarra
+life.restaurant,café,kafetegia
+life.restaurant,canteen,kantina
+life.restaurant,sweet dish,plater gozoa
+life.restaurant,spicy food,janari pikantea
+life.restaurant,not spicy,ez pikantea
+life.restaurant,water please,ura mesedez
+life.restaurant,the bill please,kontua mesedez
+life.restaurant,enjoy your meal,on egin
+life.restaurant,I am vegetarian,begetarianoa naiz
+life.restaurant,salt shaker,gatz-ontzia
+life.restaurant,tray,erretilua
+life.personal_care,shaving,bizarra kentzea
+life.personal_care,brushing teeth,hortzak garbitzea
+life.personal_care,washing hair,ilea garbitzea
+life.personal_care,trimming nails,iltzeak mozte
+life.personal_care,combing hair,ilea orraztea
+life.personal_care,ablution,abdesta
+life.personal_care,bathroom mirror,bainugelako ispilua
+life.personal_care,bath towel,bainu-oihala
+life.personal_care,hair dryer,ile-lehorgailua
+life.personal_care,cream,krema
+life.personal_care,henna,henna
+life.personal_care,kohl,kohl
+life.personal_care,oil massage,olio-masajea
+life.medical,sick,gaixo
+life.medical,sore throat,eztarriko mina
+life.medical,runny nose,sudur-jarioa
+life.medical,sneeze,doministiku egin
+life.medical,dizzy,zorabioa
+life.medical,vomit,oka egin
+life.medical,diarrhea,beherakoa
+life.medical,rash,erupzioa
+life.medical,swelling,hantura
+life.medical,X-ray,X izpiak
+life.medical,vaccination,txertoa
+life.medical,eye drops,begi-tantak
+life.medical,cough syrup,eztul-xarabea
+life.medical,painkiller,minkaligabea
+life.medical,ointment,pomada
+life.medical,wheelchair,gurpil-aulkia
+life.medical,crutches,makuluak
+life.medical,health,osasuna
+life.medical,rest,atsedena
+life.shopping,bargain,tratua
+life.shopping,sale,eskaintza
+life.shopping,brand,marka
+life.shopping,label,etiketa
+life.shopping,fresh,freskoa
+life.shopping,packet,paketea
+life.shopping,weigh,pisatu
+life.shopping,scale shop,dendako balantza
+life.shopping,try on,probatu
+life.shopping,fitting room,probagela
+life.shopping,return,itzuli
+life.shopping,refund,dirua itzultzea
+life.shopping,online shopping,online erosketa
+life.shopping,delivery,bidalketa
+life.shopping,order online,online eskatu
+life.shopping,shopping mall,merkatal gunea
+life.shopping,grocery store,janari-denda
+life.hobbies,reading books,liburuak irakurtzea
+life.hobbies,painting pictures,irudiak margotzea
+life.hobbies,taking photos,argazkiak ateratzea
+life.hobbies,growing plants,landareak hazitzea
+life.hobbies,bird watching,txoriak behatzea
+life.hobbies,walking in the park,parkean ibiltzea
+life.hobbies,board game,mahai-jokoa
+life.hobbies,carrom,karroma
+life.hobbies,ludo,ludoa
+life.hobbies,jigsaw,puzzle
+life.hobbies,embroidery,brodatua
+life.hobbies,pottery,zeramikagintza
+life.hobbies,woodwork,egurgintza
+life.hobbies,storytelling,ipuinak kontatzea
+life.hobbies,learning languages,hizkuntzak ikastea
+life.hobbies,memorizing,buruz ikastea
+life.hobbies,exploring,esploratzea
