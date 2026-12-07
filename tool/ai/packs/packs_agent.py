@@ -29,6 +29,7 @@ import audit  # noqa: E402
 import concepts  # noqa: E402
 import gloss  # noqa: E402
 import levels  # noqa: E402
+import lists  # noqa: E402
 import promote  # noqa: E402
 import quality  # noqa: E402
 import rules  # noqa: E402
@@ -85,6 +86,7 @@ class Agent:
         _BY_AR.update(levels.concept_index(load(os.path.join(root, 'packs', 'ar.json'), {}).get('items')))
         self.en_items = load(os.path.join(root, 'packs', 'en.json'), {}).get('items') or {}
         self.shared = gloss.concept_keys(self.concepts, self.en_items)
+        self.by_ar = _BY_AR
         self.router = Router(log=self.log)
         self.lines = []
         self.seeds = self.load_seeds()
@@ -352,6 +354,8 @@ class Agent:
                 if big:
                     gloss.run(self, lang, self.shared)
                 self.translate(lang)
+                if self.time_left():
+                    lists.run(self, lang)   # the owner's own lists, reviewed
                 if not big and self.time_left():
                     gloss.run(self, lang, self.shared)
                 if self.time_left():

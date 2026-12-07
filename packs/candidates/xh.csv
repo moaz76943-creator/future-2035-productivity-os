@@ -1,0 +1,696 @@
+lang,id,lvl,pos,main,sub,ar,target
+xh,xh_0001,1,adj,home,colors,أحمر,bomvu
+xh,xh_0002,1,adj,home,colors,أزرق,luhlaza okwesibhakabhaka
+xh,xh_0003,1,adj,home,colors,أخضر,luhlaza
+xh,xh_0004,1,adj,home,colors,أصفر,mthubi
+xh,xh_0005,1,adj,home,colors,أبيض,mhlophe
+xh,xh_0006,1,adj,home,colors,أسود,mnyama
+xh,xh_0007,1,n,home,kitchen,مطبخ,ikhishi
+xh,xh_0011,1,n,home,kitchen,شوكة,ifolokhwe
+xh,xh_0012,1,n,home,bathroom,حمام,indlu yokuhlambela
+xh,xh_0021,1,n,life,produce,تفاحة,apile
+xh,xh_0023,1,n,life,produce,برتقال فاكهة,iorenji
+xh,xh_0031,1,n,life,clothing,قميص,ihempe
+xh,xh_0033,1,n,life,clothing,حذاء,isihlangu
+xh,xh_0038,1,n,life,family_traits,عائلة,usapho
+xh,xh_0050,1,n,study,numbers_time,اثنان,mbini
+xh,xh_0051,1,n,study,numbers_time,ثلاثة,ntathu
+xh,xh_0052,1,n,study,numbers_time,أربعة,ne
+xh,xh_0053,1,n,study,numbers_time,خمسة,hlanu
+xh,xh_0057,1,n,world,nature_weather,سماء,isibhakabhaka
+xh,xh_0061,2,adj,home,colors,برتقالي,orenji
+xh,xh_0064,2,adj,home,colors,بني,mdaka
+xh,xh_0066,2,n,home,kitchen,قدر طبخ,imbiza yokupheka
+xh,xh_0068,2,n,home,kitchen,إبريق شاي,ibhodwe leti
+xh,xh_0069,2,n,home,kitchen,وعاء طعام,isitya sokutya
+xh,xh_0072,2,n,home,bedroom,بطانية,ingubo yokulala
+xh,xh_0073,2,n,home,bedroom,خزانة ملابس,ikhabhathi yeempahla
+xh,xh_0075,2,n,home,appliances,ثلاجة,isikhenkcezisi
+xh,xh_0079,2,n,life,produce,طماطم,itapile elibomvu
+xh,xh_0080,2,n,life,produce,بصل,itswele
+xh,xh_0081,2,n,life,produce,جزر,ikherothi
+xh,xh_0090,2,n,life,family_traits,لطيف,nobubele
+xh,xh_0091,2,adj,life,family_traits,قوي,unamandla
+xh,xh_0099,2,v,study,core_verbs,يتعلم,ukufunda izinto
+xh,xh_0101,2,v,study,core_verbs,يأتي,ukuza
+xh,xh_0103,2,v,study,core_verbs,يشرب,ukusela
+xh,xh_0104,2,v,study,core_verbs,يعمل,ukusebenza
+xh,xh_0105,2,v,study,core_verbs,يساعد,ukunceda
+xh,xh_0106,2,v,study,core_verbs,يفهم,ukuqonda
+xh,xh_0107,2,v,study,core_verbs,يتذكر,ukukhumbula
+xh,xh_0108,2,v,study,core_verbs,يشرح,ukuchaza
+xh,xh_0109,2,v,study,core_verbs,يبدأ,ukuqala
+xh,xh_0110,2,v,study,core_verbs,ينهي,ukugqiba
+xh,xh_0112,2,n,world,nature_weather,بحر,ulwandle
+xh,xh_0119,2,n,world,city_directions,شارع,isitalato
+xh,xh_0120,2,n,world,materials_shop,خشب,ipulangwe
+xh,xh_0121,3,adj,home,colors,لون فاتح,umbala okhanyayo
+xh,xh_0122,3,n,home,kitchen,مؤقت الطبخ,ixesha lokupheka
+xh,xh_0124,3,n,home,bedroom,غرفة هادئة,igumbi elizolile
+xh,xh_0125,3,n,home,living,إضاءة طبيعية,ukukhanya kwendalo
+xh,xh_0126,3,n,home,appliances,كفاءة الطاقة,ukonga umbane
+xh,xh_0127,3,n,home,garden_clean,سقي النباتات,ukunkcenkceshela izityalo
+xh,xh_0128,3,n,life,produce,فواكه طازجة,izithelo ezitsha
+xh,xh_0129,3,n,life,food_drink,وجبة متوازنة,isidlo esilinganiselwe
+xh,xh_0130,3,n,life,spices_grains,حبوب كاملة,iinkozo ezipheleleyo
+xh,xh_0131,3,n,life,clothing,ملابس يومية,impahla yemihla ngemihla
+xh,xh_0132,3,n,life,body_health,تنفس عميق,ukuphefumla nzulu
+xh,xh_0133,3,adj,life,family_traits,متعاون,uyancedisana
+xh,xh_0134,3,n,study,school,مهارة القراءة,isakhono sokufunda
+xh,xh_0135,3,n,study,office_tech,تنظيم الملفات,ukucwangcisa iifayile
+xh,xh_0136,3,n,study,numbers_time,جدول يومي,isicwangciso semihla ngemihla
+xh,xh_0137,3,v,study,verbs_daily,أقرأ الآن,ndiyafunda ngoku
+xh,xh_0138,3,v,study,verbs_daily,قرأت أمس,ndifunde izolo
+xh,xh_0139,3,v,study,verbs_daily,سأقرأ غداً,ndizakufunda ngomso
+xh,xh_0140,3,v,study,verbs_daily,أكتب الآن,ndiyabhala ngoku
+xh,xh_0141,3,v,study,verbs_daily,أتعلم بجد,ndifunda nzima
+xh,xh_0142,3,v,study,verbs_daily,نحن نقرأ معاً,siyafunda kunye
+xh,xh_0143,3,v,study,verbs_daily,نحن نكتب بوضوح,sibhala ngokucacileyo
+xh,xh_0144,3,v,study,verbs_daily,نحن نتعلم كل يوم,sifunda imihla ngemihla
+xh,xh_0145,3,v,study,verbs_daily,نحن نذهب مبكراً,sihamba kusasa
+xh,xh_0146,3,v,study,verbs_daily,نحن نعمل بجد,siyasebenza nzima
+xh,xh_0147,3,v,study,verbs_daily,نحن نساعد بعضنا,siyancedana
+xh,xh_0148,3,v,study,verbs_daily,نحن نفهم الدرس,siyaqonda isifundo
+xh,xh_0149,3,v,study,verbs_daily,هو يقرأ كتاباً,ufunda incwadi
+xh,xh_0150,3,v,study,verbs_daily,هو يكتب رسالة,ubhala umyalezo
+xh,xh_0151,3,v,study,verbs_daily,هو يتعلم بجد,ufunda nzima
+xh,xh_0152,3,v,study,verbs_daily,هو يعمل بجدية,usebenza nzima
+xh,xh_0153,3,v,study,verbs_daily,هو يساعد الآخرين,unceda abanye
+xh,xh_0154,3,v,study,verbs_daily,هو يفهم الدرس,uyaqonda isifundo
+xh,xh_0155,3,v,study,verbs_daily,هو يتذكر جيداً,ukhumbula kakuhle
+xh,xh_0156,3,v,study,verbs_daily,هو يشرح الفكرة,uchaza umbono
+xh,xh_0157,3,v,study,verbs_daily,هو يبدأ العمل,uqala umsebenzi
+xh,xh_0158,3,v,study,verbs_daily,هو ينهي المهمة,ugqiba umsebenzi
+xh,xh_0161,3,v,study,verbs_daily,هي تتعلم بسرعة,ufunda ngokukhawuleza
+xh,xh_0162,3,v,study,verbs_daily,هي تدرس كل يوم,ufunda imihla ngemihla
+xh,xh_0163,3,v,study,verbs_daily,هي تساعد صديقها,unceda umhlobo wakhe
+xh,xh_0164,3,v,study,verbs_daily,نحن نراجع الدرس,siphinda isifundo
+xh,xh_0165,3,v,study,verbs_daily,نحن ننظم الوقت,sicwangcisa ixesha
+xh,xh_0166,3,v,study,verbs_daily,نحن نشرح الفكرة,sichaza umbono
+xh,xh_0167,3,v,study,verbs_daily,نحن نبدأ اليوم,siqala namhlanje
+xh,xh_0168,3,v,study,verbs_daily,نحن ننهي العمل,sigqiba umsebenzi
+xh,xh_0169,3,n,world,nature_weather,حماية البيئة,ukukhusela indalo
+xh,xh_0170,3,n,world,nature_weather,تغير الفصول,ukutshintsha kwezinto zonyaka
+xh,xh_0171,3,n,world,animals_plants,توازن بيئي,ukulingana kwendalo
+xh,xh_0172,3,n,world,animals_plants,موطن طبيعي,indawo yokuhlala yendalo
+xh,xh_0173,3,n,world,transport_travel,تخطيط الرحلة,ukucwangcisa uhambo
+xh,xh_0174,3,n,world,transport_travel,سلامة السفر,ukhuseleko kohambo
+xh,xh_0175,3,n,world,city_directions,تخطيط المدينة,ukucwangcisa isixeko
+xh,xh_0176,3,n,world,jobs_sports,تطوير المهارات,ukuphuhlisa izakhono
+xh,xh_0177,3,n,world,jobs_sports,لياقة بدنية,ukomelela komzimba
+xh,xh_0178,3,n,world,materials_shop,معيار الجودة,umgangatho womgangatho
+xh,xh_0179,3,n,world,materials_shop,مواد متينة,izinto eziqinileyo
+xh,xh_0181,1,adj,home,colors,أحمر فاتح,bomvu okukhanyayo
+xh,xh_0182,1,adj,home,colors,أزرق فاتح,luhlaza okwesibhakabhaka okukhanyayo
+xh,xh_0183,1,adj,home,colors,أخضر فاتح,luhlaza okukhanyayo
+xh,xh_0184,1,adj,home,colors,أصفر فاتح,mthubi okukhanyayo
+xh,xh_0185,1,adj,home,colors,برتقالي فاتح,orenji okukhanyayo
+xh,xh_0186,1,adj,home,colors,وردي فاتح,pinki okukhanyayo
+xh,xh_0187,1,adj,home,colors,بنفسجي فاتح,mfusa okukhanyayo
+xh,xh_0188,1,adj,home,colors,بني فاتح,mdaka okukhanyayo
+xh,xh_0189,1,adj,home,colors,رمادي فاتح,ngwevu okukhanyayo
+xh,xh_0190,1,adj,home,colors,أبيض ناصع,mhlophe qwa
+xh,xh_0191,1,n,home,kitchen,ملعقة صغيرة,icephe elincane
+xh,xh_0193,1,n,home,kitchen,كوب ماء,ikomityi yamanzi
+xh,xh_0194,1,n,home,kitchen,شوكة صغيرة,ifolokhwe encane
+xh,xh_0195,1,n,home,kitchen,طبق صغير,isitya esincane
+xh,xh_0196,1,n,home,kitchen,كوب صغير,ikomityi encane
+xh,xh_0197,1,n,home,kitchen,ملعقة نظيفة,icephe elicocekileyo
+xh,xh_0198,1,n,home,kitchen,كوب نظيف,ikomityi ecocekileyo
+xh,xh_0199,1,n,home,kitchen,صحن نظيف,isitya esicocekileyo
+xh,xh_0200,1,n,home,bathroom,منشفة صغيرة,itawuli encane
+xh,xh_0202,1,n,home,bathroom,صابون يدين,isepha yezandla
+xh,xh_0203,1,n,home,bathroom,صابون نظيف,isepha ecocekileyo
+xh,xh_0204,1,n,home,bathroom,منشفة نظيفة,itawuli ecocekileyo
+xh,xh_0205,1,n,home,bathroom,فرشاة نظيفة,ibrashi ecocekileyo
+xh,xh_0206,1,n,home,bathroom,مرآة نظيفة,isipili esicocekileyo
+xh,xh_0207,1,n,home,bathroom,حوض نظيف,ibhafu ecocekileyo
+xh,xh_0208,1,n,home,bathroom,صابون أبيض,isepha emhlophe
+xh,xh_0209,1,n,home,bathroom,منشفة بيضاء,itawuli emhlophe
+xh,xh_0210,1,n,home,bedroom,وسادة ناعمة,umqamelo othambileyo
+xh,xh_0211,1,n,home,bedroom,بطانية دافئة,ingubo yokulala efudumeleyo
+xh,xh_0212,1,n,home,bedroom,سرير مفرد,ibhedi enye
+xh,xh_0213,1,n,home,bedroom,سرير نظيف,ibhedi ecocekileyo
+xh,xh_0214,1,n,home,bedroom,وسادة نظيفة,umqamelo ococekileyo
+xh,xh_0215,1,n,home,bedroom,بطانية نظيفة,ingubo yokulala ecocekileyo
+xh,xh_0216,1,n,home,bedroom,وسادة بيضاء,umqamelo omhlophe
+xh,xh_0217,1,n,home,bedroom,بطانية بيضاء,ingubo yokulala emhlophe
+xh,xh_0218,1,n,home,bedroom,وسادة صغيرة,umqamelo omncane
+xh,xh_0219,1,n,home,bedroom,سرير مريح,ibhedi ekhululekileyo
+xh,xh_0220,1,n,home,living,طاولة خشبية,itafile yomthi
+xh,xh_0221,1,n,home,living,كرسي خشبي,isitulo somthi
+xh,xh_0222,1,n,home,living,طاولة نظيفة,itafile ecocekileyo
+xh,xh_0223,1,n,home,living,كرسي نظيف,isitulo esicocekileyo
+xh,xh_0224,1,n,home,living,باب نظيف,ucango olucocekileyo
+xh,xh_0225,1,n,home,living,نافذة نظيفة,ifestile ecocekileyo
+xh,xh_0226,1,n,home,appliances,ثلاجة نظيفة,isikhenkcezisi esicocekileyo
+xh,xh_0227,1,n,home,appliances,مروحة نظيفة,ifeni ecocekileyo
+xh,xh_0228,1,n,home,garden_clean,حديقة نظيفة,igadi ecocekileyo
+xh,xh_0229,1,n,home,garden_clean,شجرة خضراء,umthi oluhlaza
+xh,xh_0230,1,n,life,produce,تفاحة حمراء,apile elibomvu
+xh,xh_0231,1,n,life,produce,موز طازج,ibhanana elitsha
+xh,xh_0232,1,n,life,produce,برتقال حلو,iorenji elimnandi
+xh,xh_0233,1,n,life,produce,تفاحة صغيرة,apile elincane
+xh,xh_0234,1,n,life,produce,موزة صغيرة,ibhanana elincane
+xh,xh_0235,1,n,life,food_drink,ماء نظيف,amanzi acocekileyo
+xh,xh_0236,1,n,life,food_drink,خبز طازج,isonka esitsha
+xh,xh_0237,1,n,life,food_drink,حليب طازج,ubisi olutsha
+xh,xh_0238,1,n,life,food_drink,خبز دافئ,isonka esifudumeleyo
+xh,xh_0239,1,n,life,food_drink,حليب دافئ,ubisi olufudumeleyo
+xh,xh_0240,2,adj,home,colors,أزرق داكن,luhlaza okwesibhakabhaka okumnyama
+xh,xh_0241,2,adj,home,colors,أخضر داكن,luhlaza okumnyama
+xh,xh_0242,2,adj,home,colors,أصفر داكن,mthubi omnyama
+xh,xh_0243,2,adj,home,colors,برتقالي داكن,orenji omnyama
+xh,xh_0244,2,adj,home,colors,وردي داكن,pinki omnyama
+xh,xh_0245,2,adj,home,colors,بنفسجي داكن,mfusa omnyama
+xh,xh_0246,2,adj,home,colors,بني داكن,mdaka omnyama
+xh,xh_0247,2,adj,home,colors,رمادي داكن,ngwevu emnyama
+xh,xh_0248,2,adj,home,colors,لون مشرق,umbala oqaqambileyo
+xh,xh_0249,2,adj,home,colors,لون طبيعي,umbala wendalo
+xh,xh_0250,2,n,home,kitchen,قدر ماء كبير,imbiza yamanzi enkulu
+xh,xh_0252,2,n,home,kitchen,مبشرة,isixhobo sokukrwempa
+xh,xh_0253,2,n,home,kitchen,مقشرة,isixhobo sokuxobula
+xh,xh_0254,2,n,home,kitchen,منديل طعام,itawuli yokusula umlomo
+xh,xh_0256,2,n,home,kitchen,كوب زجاجي نظيف,ikomityi yeglasi ecocekileyo
+xh,xh_0257,2,n,home,kitchen,شوكة طعام نظيفة,ifolokhwe ecocekileyo
+xh,xh_0258,2,n,home,kitchen,ملعقة خشبية نظيفة,icephe lomthi elicocekileyo
+xh,xh_0259,2,n,home,kitchen,إبريق شاي نظيف,ibhodwe leti ecocekileyo
+xh,xh_0260,2,n,home,bathroom,فرشاة شعر ناعمة,ibrashi yeenwele ethambileyo
+xh,xh_0261,2,n,home,bathroom,فرشاة أسنان نظيفة,ibrashi yamazinyo ecocekileyo
+xh,xh_0262,2,n,home,bathroom,مرآة حائط نظيفة,isipili sodonga esicocekileyo
+xh,xh_0263,2,n,home,bathroom,صابون ناعم,isepha ethambileyo
+xh,xh_0264,2,n,home,bathroom,منشفة قطنية,itawuli yekotini
+xh,xh_0265,2,n,home,bathroom,رداء استحمام,ingubo yokuhlamba
+xh,xh_0266,2,n,home,bathroom,رف الحمام,ishelufu yendlu yokuhlambela
+xh,xh_0267,2,n,home,bathroom,حوض استحمام واسع,ibhafu elibanzi
+xh,xh_0269,2,n,home,bathroom,صابون يدين نظيف,isepha yezandla ecocekileyo
+xh,xh_0270,2,n,home,bedroom,سرير مزدوج,ibhedi yababini
+xh,xh_0271,2,n,home,bedroom,مصباح السرير,isibane esisecaleni kwebhedi
+xh,xh_0272,2,n,home,bedroom,ملاءة نظيفة,ishidi elicocekileyo
+xh,xh_0273,2,n,home,bedroom,بطانية قطنية,ingubo yokulala yekotini
+xh,xh_0276,2,n,home,bedroom,خزانة خشبية,ikhabhathi yomthi
+xh,xh_0277,2,n,home,bedroom,منبه صباحي,iwashi lokuvuka ekuseni
+xh,xh_0278,2,n,home,bedroom,مرتبة سرير نظيفة,umatilasi ococekileyo
+xh,xh_0279,2,n,home,bedroom,علاقة ملابس نظيفة,isiphanyeko sezingubo esicocekileyo
+xh,xh_0282,2,n,home,living,طاولة خشبية نظيفة,itafile yomthi ecocekileyo
+xh,xh_0283,2,n,home,living,كرسي خشبي مريح,isitulo somthi esikhululekileyo
+xh,xh_0284,2,n,home,living,باب خشبي نظيف,ucango lomthi olucocekileyo
+xh,xh_0285,2,n,home,living,نافذة زجاجية نظيفة,ifestile yeglasi ecocekileyo
+xh,xh_0287,2,n,home,appliances,مروحة منزلية نظيفة,ifeni yasekhaya ecocekileyo
+xh,xh_0288,2,n,home,garden_clean,شجرة حديقة خضراء,umthi wegadi oluhlaza
+xh,xh_0289,2,n,home,garden_clean,عشب حديقة أخضر,ingca yegadi eluhlaza
+xh,xh_0290,2,n,life,produce,بطاطس طازجة,itapile elitsha
+xh,xh_0291,2,n,life,produce,طماطم طازجة,itapile elibomvu elitsha
+xh,xh_0292,2,n,life,produce,بصل طازج,itswele elitsha
+xh,xh_0293,2,n,life,produce,جزر طازج,ikherothi elitsha
+xh,xh_0294,2,n,life,food_drink,حساء دافئ,isuphu efudumeleyo
+xh,xh_0295,2,n,life,food_drink,شاي دافئ,iti efudumeleyo
+xh,xh_0296,2,n,life,spices_grains,أرز أبيض مسلوق,irayisi emhlophe ebilisiweyo
+xh,xh_0297,2,n,life,spices_grains,ملح ناعم نظيف,ityuwa ecocekileyo
+xh,xh_0298,2,n,life,clothing,قميص قطني أبيض,ihempe yekotini emhlophe
+xh,xh_0299,2,n,life,clothing,بنطال قطني أزرق,ibhulukhwe yekotini eluhlaza
+xh,xh_0300,2,n,life,body_health,يد يمنى نظيفة,isandla sasekunene esicocekileyo
+xh,xh_0301,2,n,life,body_health,يد يسرى نظيفة,isandla sasekhohlo esicocekileyo
+xh,xh_0302,2,n,life,body_health,نوم كافٍ,ukulala okwaneleyo
+xh,xh_0303,2,n,life,body_health,راحة الجسم,ukuphumla komzimba
+xh,xh_0304,2,n,life,family_traits,أسرة سعيدة,usapho olonwabileyo
+xh,xh_0305,2,n,life,family_traits,صديق مخلص,umhlobo othembekileyo
+xh,xh_0306,2,adj,life,family_traits,منضبط,uziphatha kakuhle
+xh,xh_0307,2,adj,life,family_traits,محترم,unenhlonipho
+xh,xh_0308,2,n,study,school,كتاب جديد,incwadi entsha
+xh,xh_0309,2,n,study,school,دفتر ملاحظات,incwadi yokubhalela
+xh,xh_0310,2,n,study,school,فصل دراسي,iklasi
+xh,xh_0311,2,n,study,school,واجب منزلي,umsebenzi wesikolo
+xh,xh_0312,2,n,study,school,خطة دراسية,isicwangciso sokufunda
+xh,xh_0313,2,n,study,office_tech,إنترنت سريع,i-intanethi ekhawulezayo
+xh,xh_0314,2,n,study,office_tech,ملف نظيف,ifayile ecocekileyo
+xh,xh_0315,2,n,study,office_tech,رسالة واضحة,umyalezo ocacileyo
+xh,xh_0316,2,n,study,numbers_time,أسبوع دراسي,iveki yesikolo
+xh,xh_0317,2,n,study,numbers_time,يوم دراسي,usuku lwesikolo
+xh,xh_0318,2,v,study,core_verbs,يتذكر بوضوح,ukukhumbula ngokucacileyo
+xh,xh_0319,2,v,study,core_verbs,يشرح بوضوح,ukuchaza ngokucacileyo
+xh,xh_0320,3,adj,home,colors,تناسق الألوان,ukuhambelana kwemibala
+xh,xh_0321,3,n,home,kitchen,تنظيم المطبخ,ukucwangcisa ikhishi
+xh,xh_0322,3,n,home,bathroom,العناية بالنظافة,ukukhathalela ucoceko
+xh,xh_0323,3,n,home,bedroom,ترتيب غرفة النوم,ukucwangcisa igumbi lokulala
+xh,xh_0324,3,n,home,living,إضاءة طبيعية هادئة,ukukhanya kwendalo okuzolileyo
+xh,xh_0325,3,n,home,appliances,ترشيد الطاقة,ukonga amandla ombane
+xh,xh_0326,3,n,home,garden_clean,العناية بالحديقة,ukukhathalela igadi
+xh,xh_0327,3,n,life,produce,أهمية الفواكه الطازجة,iinzuzo zeziqhamo ezitsha
+xh,xh_0328,3,n,life,food_drink,عادات الأكل الصحية,izithethe zokutya okunempilo
+xh,xh_0329,3,n,life,spices_grains,قيمة الحبوب الكاملة,ixabiso leenkozo ezipheleleyo
+xh,xh_0330,3,n,life,clothing,اختيار الملابس المناسبة,ukukhetha impahla efanelekileyo
+xh,xh_0331,3,n,life,body_health,صحة الجسم والعقل,impilo yomzimba nengqondo
+xh,xh_0332,3,adj,life,family_traits,التعاون في الأسرة,ukusebenzisana kusapho
+xh,xh_0333,3,adj,life,family_traits,الحرص على التعلم,ukulangazelela ukufunda
+xh,xh_0334,3,n,study,school,ملخص الدرس اليومي,isishwankathelo sesifundo semihla ngemihla
+xh,xh_0335,3,n,study,school,منهج دراسي متكامل,isicwangciso sezifundo esipheleleyo
+xh,xh_0336,3,n,study,office_tech,أداة ذكية للتعلم,isixhobo esilumkileyo sokufunda
+xh,xh_0337,3,n,study,numbers_time,جدول يومي للدراسة,isicwangciso semihla ngemihla sokufunda
+xh,xh_0338,3,n,study,numbers_time,فترة تركيز طويلة,ixesha elide lokugxila
+xh,xh_0340,3,v,study,verbs_daily,أدرس بانتظام كل يوم,ndifunda rhoqo imihla ngemihla
+xh,xh_0341,3,v,study,verbs_daily,أستمع بانتباه كامل,ndimamela ngokunakekela okupheleleyo
+xh,xh_0342,3,v,study,verbs_daily,أتحدث بوضوح تام,ndithetha ngokucacileyo impela
+xh,xh_0343,3,v,study,verbs_daily,أذهب مبكراً كل صباح,ndihamba kusasa rhoqo
+xh,xh_0344,3,v,study,verbs_daily,أشرب الماء النقي,ndisela amanzi acocekileyo
+xh,xh_0345,3,v,study,verbs_daily,أعمل بجدية وإتقان,ndisebenza nzima nangobuchule
+xh,xh_0346,3,v,study,verbs_daily,أساعد أصدقائي دائماً,ndinceda abahlobo bam rhoqo
+xh,xh_0347,3,v,study,verbs_daily,أفهم الدرس بوضوح,ndiqonda isifundo ngokucacileyo
+xh,xh_0348,3,v,study,verbs_daily,أتذكر الكلمات جيداً,ndikhumbula amagama kakuhle
+xh,xh_0349,3,v,study,verbs_daily,أشرح الفكرة ببساطة,ndichaza umbono lula
+xh,xh_0350,3,v,study,verbs_daily,أبدأ العمل مبكراً,ndiqala umsebenzi kusasa
+xh,xh_0351,3,v,study,verbs_daily,أنهي المهمة في الوقت,ndigqiba umsebenzi ngexesha
+xh,xh_0352,3,v,study,verbs_daily,أنظم وقتي جيداً,ndicwangcisa ixesha lam kakuhle
+xh,xh_0353,3,v,study,verbs_daily,نحن نكتب الدروس بوضوح,sibhala izifundo ngokucacileyo
+xh,xh_0354,3,v,study,verbs_daily,نحن نتعلم بجدية,sifunda nzima
+xh,xh_0355,3,v,study,verbs_daily,نحن نذهب إلى المدرسة,sihamba esikolweni
+xh,xh_0356,3,v,study,verbs_daily,نحن نساعد بعضنا البعض,siyancedana sonke
+xh,xh_0357,3,v,study,verbs_daily,نحن نفهم القاعدة,siyaqonda umthetho
+xh,xh_0358,3,v,study,verbs_daily,هو يقرأ الدرس بصوت واضح,ufunda isifundo ngezwi elicacileyo
+xh,xh_0359,3,v,study,verbs_daily,هو يكتب الملاحظات,ubhala amanqaku
+xh,xh_0360,3,v,study,verbs_daily,هو يتعلم كل يوم,ufunda imihla ngemihla kakuhle
+xh,xh_0361,3,v,study,verbs_daily,هو يعمل بإتقان,usebenza ngobuchule
+xh,xh_0362,3,v,study,verbs_daily,هي تقرأ الكتاب اليوم,ifunda incwadi namhlanje
+xh,xh_0363,3,v,study,verbs_daily,هي تكتب الرسالة اليوم,ibhala umyalezo namhlanje
+xh,xh_0364,3,v,study,verbs_daily,هي تفهم القاعدة بوضوح,iqonda umthetho ngokucacileyo
+xh,xh_0365,3,v,study,verbs_daily,هي تتعلم بجدية,ifunda nzima
+xh,xh_0366,3,v,study,verbs_daily,هي تستمع بعناية,imamela ngokucophelela
+xh,xh_0367,3,v,study,verbs_daily,هي تتحدث بوضوح تام,ithetha ngokucacileyo kakhulu
+xh,xh_0368,3,v,study,verbs_daily,هي تذهب إلى العمل,ihamba emsebenzini
+xh,xh_0369,3,v,study,verbs_daily,هي تساعد أسرتها,incedisa usapho lwayo
+xh,xh_0370,3,v,study,verbs_daily,نحن نراجع الدروس معاً,siphinda izifundo kunye
+xh,xh_0371,3,v,study,verbs_daily,نحن ننظم أوقاتنا,sicwangcisa amaxesha ethu
+xh,xh_0372,3,v,study,verbs_daily,نحن نشرح الأفكار,sichaza iingcamango
+xh,xh_0374,3,v,study,verbs_daily,نحن ننهي الدراسة اليوم,sigqiba ukufunda namhlanje
+xh,xh_0375,3,v,study,verbs_daily,هو يراجع دروسه,uphinda izifundo zakhe
+xh,xh_0376,3,v,study,verbs_daily,هو ينظم وقته جيداً,ucwangcisa ixesha lakhe kakuhle
+xh,xh_0377,3,v,study,verbs_daily,هو يشرح الدرس بوضوح,uchaza isifundo ngokucacileyo
+xh,xh_0378,3,v,study,verbs_daily,هو يبدأ القراءة,uqala ukufunda
+xh,xh_0379,3,v,study,verbs_daily,هو ينهي الكتابة,ugqiba ukubhala
+xh,xh_0380,3,v,study,verbs_daily,هي تراجع دروسها,iphinda izifundo zayo
+xh,xh_0381,3,v,study,verbs_daily,هي تنظم وقتها جيداً,icwangcisa ixesha layo kakuhle
+xh,xh_0382,3,v,study,verbs_daily,هي تشرح الفكرة بوضوح,ichaza umbono ngokucacileyo
+xh,xh_0383,3,v,study,verbs_daily,هي تبدأ التعلم,iqala ukufunda okutsha
+xh,xh_0384,3,v,study,verbs_daily,هي تنهي المراجعة,igqiba ukuphindaphinda
+xh,xh_0385,3,v,study,verbs_daily,هم يقرأون الكتب المفيدة,bafunda iincwadi eziluncedo
+xh,xh_0386,3,v,study,verbs_daily,هم يكتبون الملاحظات,babhala amanqaku amaninzi
+xh,xh_0387,3,v,study,verbs_daily,هم يتعلمون بانتظام,bafunda rhoqo
+xh,xh_0388,3,v,study,verbs_daily,هم يعملون بجدية تامة,basebenza nzima kakhulu
+xh,xh_0389,3,v,study,verbs_daily,هم يساعدون بعضهم بصدق,bayancedana ngokunyanisekileyo
+xh,xh_0390,3,n,world,nature_weather,نسيم صباحي لطيف,umoya wasekuseni omnandi
+xh,xh_0391,3,n,world,nature_weather,طقس صافي جميل,imozulu ecacileyo entle
+xh,xh_0392,3,n,world,nature_weather,بحر واسع هادئ,ulwandle olubanzi oluzolileyo
+xh,xh_0393,3,n,world,nature_weather,جبل مرتفع عالٍ,intaba ephakamileyo kakhulu
+xh,xh_0394,3,n,world,animals_plants,غابة خضراء واسعة,ihlathi eliluhlaza elikhulu
+xh,xh_0395,3,n,world,animals_plants,نبات منزلي مفيد,isityalo sasendlini esiluncedo
+xh,xh_0396,3,n,world,transport_travel,رحلة قصيرة مريحة,uhambo olufutshane olukhululekileyo
+xh,xh_0397,3,n,world,city_directions,تنظيم الطرق والمدن,ukucwangcisa iindlela nezixeko
+xh,xh_0398,3,n,world,jobs_sports,تطوير اللياقة البدنية,ukuphuhlisa ukomelela komzimba
+xh,xh_0399,3,n,world,materials_shop,الحفاظ على الجودة,ukugcina umgangatho ophezulu
+xh,xh_0401,1,n,world,nature_weather,سماء زرقاء صافية,isibhakabhaka esiluhlaza esicacileyo
+xh,xh_0402,1,n,world,animals_plants,طائر صغير جميل,intaka encane entle
+xh,xh_0403,1,n,world,animals_plants,كلب ودود صغير,inja encane enobubele
+xh,xh_0404,1,n,world,transport_travel,سيارة جديدة نظيفة,imoto entsha ecocekileyo
+xh,xh_0405,1,n,world,transport_travel,قطار سريع حديث,uloliwe okhawulezayo omtsha
+xh,xh_0406,1,n,world,city_directions,شارع نظيف واسع,isitalato esicocekileyo esibanzi
+xh,xh_0408,1,n,world,jobs_sports,طبيب ماهر مخلص,ugqirha onekhono othembekileyo
+xh,xh_0409,1,n,world,materials_shop,صندوق خشبي صغير,ibhokisi yomthi encane
+xh,xh_0410,2,n,world,animals_plants,حياة بحرية متنوعة,ubomi baselwandle obahlukeneyo
+xh,xh_0411,2,n,world,animals_plants,زهرة برية جميلة,intyatyambo yasendle entle
+xh,xh_0412,2,n,world,transport_travel,حقيبة خفيفة للسفر,ibhegi elula yokuhamba
+xh,xh_0414,2,n,world,transport_travel,مقعد مسافر مريح,isihlalo somkhweli esikhululekileyo
+xh,xh_0415,2,n,world,city_directions,حديقة مدينة نظيفة,ipaki yesixeko ecocekileyo
+xh,xh_0416,2,n,world,city_directions,طريق مستقيم واسع,indlela ethe ngqo ebanzi
+xh,xh_0417,2,n,world,city_directions,اتجاه الشمال الشرقي,icala elisemantla empuma
+xh,xh_0418,2,n,world,city_directions,محطة حافلات نظيفة,isikhululo sebhasi esicocekileyo
+xh,xh_0419,2,n,world,jobs_sports,عمل جماعي مثمر,ukusebenza ngokubambisana okuhle
+xh,xh_0420,2,n,world,jobs_sports,تدريب رياضي منتظم,uqeqesho lwezemidlalo oluqhelekileyo
+xh,xh_0431,1,n,home,kitchen,ملعقة خشبية صغيرة,icephe lomthi elincane
+xh,xh_0433,1,n,home,kitchen,كوب زجاجي صغير,ikomityi yeglasi encane
+xh,xh_0434,1,n,home,kitchen,كوب زجاجي كبير,ikomityi yeglasi enkulu
+xh,xh_0435,1,n,home,kitchen,صحن كبير نظيف,isitya esikhulu esicocekileyo
+xh,xh_0436,1,n,home,kitchen,قدر ماء نظيف,imbiza yamanzi ecocekileyo
+xh,xh_0437,1,n,home,kitchen,مقلاة نظيفة,ipani ecocekileyo
+xh,xh_0439,1,n,home,kitchen,إبريق شاي صغير,ibhodwe leti encane
+xh,xh_0440,1,n,home,kitchen,وعاء طعام صغير,isitya sokutya esincane
+xh,xh_0441,1,n,home,bathroom,منشفة صغيرة نظيفة,itawuli encane ecocekileyo
+xh,xh_0443,1,n,home,bathroom,صابون أبيض نظيف,isepha emhlophe ecocekileyo
+xh,xh_0444,1,n,home,bathroom,فرشاة صغيرة,ibrashi encane
+xh,xh_0445,1,n,home,bathroom,مرآة صغيرة,isipili esincane
+xh,xh_0446,1,n,home,bathroom,حوض صغير,ibhafu encane
+xh,xh_0447,1,n,home,bathroom,منشفة بيضاء نظيفة,itawuli emhlophe ecocekileyo
+xh,xh_0448,1,n,home,bathroom,فرشاة شعر نظيفة,ibrashi yeenwele ecocekileyo
+xh,xh_0449,1,n,home,bathroom,منشفة قطنية نظيفة,itawuli yekotini ecocekileyo
+xh,xh_0451,1,n,home,bedroom,وسادة بيضاء ناعمة,umqamelo omhlophe othambileyo
+xh,xh_0452,1,n,home,bedroom,بطانية بيضاء ناعمة,ingubo yokulala emhlophe ethambileyo
+xh,xh_0453,1,n,home,bedroom,وسادة سرير بيضاء,umqamelo webhedi omhlophe
+xh,xh_0454,1,n,home,bedroom,بطانية سرير بيضاء,ingubo yebhedi emhlophe
+xh,xh_0455,1,n,home,bedroom,ملاءة بيضاء نظيفة,ishidi elimhlophe elicocekileyo
+xh,xh_0456,1,n,home,bedroom,خزانة ملابس نظيفة,ikhabhathi yeempahla ecocekileyo
+xh,xh_0457,1,n,home,bedroom,سرير مريح نظيف,ibhedi ekhululekileyo necocekileyo
+xh,xh_0458,1,n,home,living,طاولة خشبية صغيرة,itafile yomthi encane
+xh,xh_0459,1,n,home,living,كرسي خشبي صغير,isitulo somthi esincane
+xh,xh_0460,1,n,home,living,باب خشبي كبير,ucango lomthi olukhulu
+xh,xh_0462,1,n,home,appliances,ثلاجة منزلية نظيفة,isikhenkcezisi sasekhaya esicocekileyo
+xh,xh_0463,1,n,home,appliances,مروحة صغيرة نظيفة,ifeni encane ecocekileyo
+xh,xh_0465,1,n,home,garden_clean,عشب أخضر ناعم,ingca eluhlaza ethambileyo
+xh,xh_0466,1,n,home,garden_clean,حديقة منزلية نظيفة,igadi yasekhaya ecocekileyo
+xh,xh_0467,1,n,home,garden_clean,مكنسة يدوية نظيفة,umtshayelo wesandla ococekileyo
+xh,xh_0468,1,n,life,produce,تفاحة حمراء طازجة,apile elibomvu elitsha
+xh,xh_0469,1,n,life,produce,موز حلو طازج,ibhanana elimnandi elitsha
+xh,xh_0470,1,n,life,produce,برتقال حلو طازج,iorenji elimnandi elitsha
+xh,xh_0471,1,n,life,produce,تفاحة صفراء طازجة,apile elimthubi elitsha
+xh,xh_0472,1,n,life,produce,موزة صفراء طازجة,ibhanana elimthubi elitsha
+xh,xh_0473,1,n,life,food_drink,ماء شرب نقي بارد,amanzi okusela acocekileyo abandayo
+xh,xh_0474,1,n,life,food_drink,خبز طازج دافئ,isonka esitsha esifudumeleyo
+xh,xh_0475,1,n,life,food_drink,حليب طازج دافئ,ubisi olutsha olufudumeleyo
+xh,xh_0476,1,n,life,spices_grains,أرز أبيض نظيف,irayisi emhlophe ecocekileyo
+xh,xh_0477,1,n,life,spices_grains,ملح طعام ناعم,ityuwa yetafile ecocekileyo
+xh,xh_0487,2,adj,home,colors,لون طبيعي جميل,umbala wendalo omhle
+xh,xh_0490,2,n,home,kitchen,مبشرة مطبخ,isixhobo sokukrwempa sasekhishini
+xh,xh_0491,2,n,home,kitchen,مقشرة مطبخ,isixhobo sokuxobula sasekhishini
+xh,xh_0492,2,n,home,kitchen,منديل سفرة أبيض,itawuli letafile elimhlophe
+xh,xh_0500,2,n,home,bathroom,مرآة حمام نظيفة,isipili sendlu yokuhlambela esicocekileyo
+xh,xh_0503,2,n,home,bathroom,رداء استحمام دافئ,ingubo yokuhlamba efudumeleyo
+xh,xh_0504,2,n,home,bathroom,رف حمام خشبي,ishelufu yomthi yendlu yokuhlambela
+xh,xh_0506,2,n,home,bathroom,منشفة صغيرة ناعمة,itawuli encane ethambileyo
+xh,xh_0507,2,n,home,bathroom,صابون يدين ناعم,isepha yezandla ethambileyo
+xh,xh_0508,2,n,home,bedroom,سرير مزدوج مريح,ibhedi yababini ekhululekileyo
+xh,xh_0509,2,n,home,bedroom,مصباح السرير المريح,isibane esisecaleni kwebhedi esihle
+xh,xh_0511,2,n,home,bedroom,بطانية قطنية ناعمة,ingubo yokulala yekotini ethambileyo
+xh,xh_0512,2,n,home,bedroom,وسادة ناعمة مريحة,umqamelo othambileyo nokhululekileyo
+xh,xh_0513,2,n,home,bedroom,بطانية دافئة مريحة,ingubo yokulala efudumeleyo nekhululekileyo
+xh,xh_0514,2,n,home,bedroom,خزانة خشبية نظيفة,ikhabhathi yomthi ecocekileyo
+xh,xh_0515,2,n,home,bedroom,منبه هادئ,iwashi lokuvuka elizolileyo
+xh,xh_0517,2,n,home,bedroom,علاقة ملابس متينة,isiphanyeko sezingubo esiqinileyo
+xh,xh_0521,2,n,home,living,كرسي خشبي كبير,isitulo somthi esikhulu
+xh,xh_0522,2,n,home,living,باب خشبي مزدوج,ucango lomthi olukhulu kakhulu
+xh,xh_0526,2,n,home,garden_clean,شجرة حديقة مثمرة,umthi wegadi weziqhamo
+xh,xh_0528,2,n,life,produce,بطاطس طازجة نظيفة,itapile elitsha nelicocekileyo
+xh,xh_0529,2,n,life,produce,طماطم طازجة لذيذة,itapile elibomvu elitsha elimnandi
+xh,xh_0530,2,n,life,produce,بصل طازج أحمر,itswele elitsha elibomvu
+xh,xh_0531,2,n,life,produce,جزر طازج نظيف,ikherothi elitsha nelicocekileyo
+xh,xh_0532,2,n,life,food_drink,حساء دافئ لذيذ,isuphu efudumeleyo emnandi
+xh,xh_0533,2,n,life,food_drink,شاي دافئ حلو,iti efudumeleyo emnandi
+xh,xh_0534,2,n,life,spices_grains,أرز أبيض مطبوخ,irayisi emhlophe ephekiweyo
+xh,xh_0536,2,n,life,clothing,قميص قطني نظيف,ihempe yekotini ecocekileyo
+xh,xh_0537,2,n,life,clothing,بنطال قطني نظيف,ibhulukhwe yekotini ecocekileyo
+xh,xh_0538,2,n,life,body_health,يد يمنى قوية,isandla sasekunene esinamandla
+xh,xh_0539,2,n,life,body_health,يد يسرى قوية,isandla sasekhohlo esinamandla
+xh,xh_0540,2,n,life,body_health,نوم كافٍ وصحي,ukulala okwaneleyo nokunempilo
+xh,xh_0541,2,n,life,body_health,راحة الجسم اليومية,ukuphumla komzimba kwemihla ngemihla
+xh,xh_0544,2,adj,life,family_traits,منضبط جداً,uziphatha kakuhle kakhulu
+xh,xh_0545,2,adj,life,family_traits,محترم جداً,unenhlonipho enkulu kakhulu
+xh,xh_0546,2,n,study,school,كتاب دراسي جديد,incwadi yesikolo entsha
+xh,xh_0547,2,n,study,school,دفتر ملاحظات جديد,incwadi yokubhalela entsha
+xh,xh_0548,2,n,study,school,فصل دراسي نظيف,iklasi ecocekileyo
+xh,xh_0549,2,n,study,school,واجب منزلي منظم,umsebenzi wesikolo ohleliweyo
+xh,xh_0550,2,n,study,school,خطة دراسية شاملة,isicwangciso sokufunda esibanzi
+xh,xh_0552,2,n,study,office_tech,ملف نظيف منظم,ifayile ecocekileyo nehleliweyo
+xh,xh_0554,2,n,study,numbers_time,أسبوع دراسي كامل,iveki yesikolo epheleleyo
+xh,xh_0555,2,n,study,numbers_time,يوم دراسي كامل,usuku lwesikolo olupheleleyo
+xh,xh_0558,3,adj,home,colors,تناسق الألوان الجميل,ukuhambelana kwemibala okuhle
+xh,xh_0559,3,n,home,kitchen,تنظيم المطبخ اليومي,ukucwangcisa ikhishi kwemihla ngemihla
+xh,xh_0560,3,n,home,bathroom,العناية بالنظافة الشخصية,ukukhathalela ucoceko lomuntu
+xh,xh_0561,3,n,home,bedroom,ترتيب غرفة النوم يومياً,ukucwangcisa igumbi lokulala imihla ngemihla
+xh,xh_0562,3,n,home,living,إضاءة طبيعية مريحة,ukukhanya kwendalo okukhululekileyo
+xh,xh_0563,3,n,home,appliances,ترشيد الطاقة اليومي,ukonga amandla ombane kwemihla ngemihla
+xh,xh_0564,3,n,home,garden_clean,العناية بالحديقة يومياً,ukukhathalela igadi imihla ngemihla
+xh,xh_0565,3,n,life,produce,أهمية الفواكه اليومية,iinzuzo zeziqhamo zemihla ngemihla
+xh,xh_0566,3,n,life,food_drink,عادات الأكل اليومية,izithethe zokutya zemihla ngemihla
+xh,xh_0567,3,n,life,spices_grains,قيمة الحبوب اليومية,ixabiso leenkozo zemihla ngemihla
+xh,xh_0568,3,n,life,clothing,اختيار الملابس اليومية,ukukhetha impahla yemihla ngemihla
+xh,xh_0569,3,n,life,body_health,صحة الجسم اليومية,impilo yomzimba yemihla ngemihla
+xh,xh_0570,3,adj,life,family_traits,التعاون اليومي في الأسرة,ukusebenzisana kusapho imihla ngemihla
+xh,xh_0571,3,adj,life,family_traits,الحرص اليومي على التعلم,ukulangazelela ukufunda imihla ngemihla
+xh,xh_0572,3,n,study,school,ملخص الدرس الأسبوعي,isishwankathelo sesifundo seveki
+xh,xh_0573,3,n,study,school,منهج دراسي حديث,isicwangciso sezifundo esitsha
+xh,xh_0574,3,n,study,office_tech,أداة ذكية للدراسة,isixhobo esilumkileyo sokufunda kahle
+xh,xh_0575,3,n,study,numbers_time,جدول يومي للمذاكرة,isicwangciso semihla ngemihla sokuphindaphinda
+xh,xh_0576,3,n,study,numbers_time,فترة تركيز مثمرة,ixesha lokugxila elinenjongo
+xh,xh_0578,3,v,study,verbs_daily,أدرس كل صباح بجد,ndifunda kusasa ngokuzikhandla
+xh,xh_0579,3,v,study,verbs_daily,أستمع للمعلم جيداً,ndimamela utitshala kakuhle
+xh,xh_0580,3,v,study,verbs_daily,أتحدث بوضوح وصراحة,ndithetha ngokucacileyo nangokunyaniseka
+xh,xh_0581,3,v,study,verbs_daily,أذهب إلى الصف مبكراً,ndihamba eklasini kusasa
+xh,xh_0582,3,v,study,verbs_daily,أشرب الماء البارد,ndisela amanzi abandayo
+xh,xh_0583,3,v,study,verbs_daily,أعمل بجدية كل يوم,ndisebenza nzima imihla ngemihla
+xh,xh_0584,3,v,study,verbs_daily,أساعد أصدقائي بصدق,ndinceda abahlobo bam ngokunyanisekileyo
+xh,xh_0585,3,v,study,verbs_daily,أفهم الدروس بسهولة,ndiqonda izifundo lula
+xh,xh_0586,3,v,study,verbs_daily,أتذكر القواعد بسهولة,ndikhumbula imithetho lula
+xh,xh_0587,3,v,study,verbs_daily,أشرح الفكرة بوضوح,ndichaza umbono ngokucacileyo kakuhle
+xh,xh_0588,3,v,study,verbs_daily,أبدأ المذاكرة مبكراً,ndiqala ukuphindaphinda kusasa
+xh,xh_0589,3,v,study,verbs_daily,أنهي واجباتي مبكراً,ndigqiba imisebenzi yam kusasa
+xh,xh_0590,3,v,study,verbs_daily,أنظم وقتي كل يوم,ndicwangcisa ixesha lam imihla ngemihla
+xh,xh_0591,3,v,study,verbs_daily,نحن نكتب الملاحظات بوضوح,sibhala amanqaku ngokucacileyo
+xh,xh_0592,3,v,study,verbs_daily,نحن نتعلم معاً كل يوم,sifunda kunye imihla ngemihla
+xh,xh_0593,3,v,study,verbs_daily,نحن نذهب إلى المكتبة,sihamba kwithala leencwadi
+xh,xh_0594,3,v,study,verbs_daily,نحن نساعد بعضنا بصدق,siyancedana ngokunyaniseka
+xh,xh_0595,3,v,study,verbs_daily,نحن نفهم الدروس جيداً,siyaqonda izifundo kakuhle
+xh,xh_0596,3,v,study,verbs_daily,هو يقرأ الكتاب بوضوح,ufunda incwadi ngokucacileyo
+xh,xh_0597,3,v,study,verbs_daily,هو يكتب الدرس اليوم,ubhala isifundo namhlanje
+xh,xh_0598,3,v,study,verbs_daily,هو يعمل بجدية تامة,usebenza nzima kakhulu
+xh,xh_0599,3,v,study,verbs_daily,هي تقرأ الدرس بوضوح,ifunda isifundo ngokucacileyo
+xh,xh_0600,3,v,study,verbs_daily,هي تكتب الملاحظات اليوم,ibhala amanqaku namhlanje
+xh,xh_0601,3,v,study,verbs_daily,هي تفهم الدرس جيداً,iqonda isifundo kakuhle
+xh,xh_0602,3,v,study,verbs_daily,هي تتعلم كل يوم,ifunda imihla ngemihla kakuhle
+xh,xh_0603,3,v,study,verbs_daily,هي تستمع بانتباه,imamela ngokunakekela
+xh,xh_0604,3,v,study,verbs_daily,هي تتحدث بوضوح,ithetha ngokucacileyo kakuhle
+xh,xh_0605,3,v,study,verbs_daily,هي تذهب إلى المدرسة,ihamba esikolweni
+xh,xh_0606,3,v,study,verbs_daily,هي تساعد أصدقاءها,incedisa abahlobo bayo
+xh,xh_0607,3,v,study,verbs_daily,نحن نراجع الدروس جيداً,siphinda izifundo kakuhle
+xh,xh_0608,3,v,study,verbs_daily,نحن ننظم أوقاتنا جيداً,sicwangcisa amaxesha ethu kakuhle
+xh,xh_0609,3,v,study,verbs_daily,نحن نشرح الدروس بوضوح,sichaza izifundo ngokucacileyo
+xh,xh_0610,3,v,study,verbs_daily,نحن نبدأ العمل مبكراً,siqala umsebenzi kusasa
+xh,xh_0611,3,v,study,verbs_daily,نحن ننهي العمل اليوم,sigqiba umsebenzi namhlanje
+xh,xh_0612,3,v,study,verbs_daily,هو يراجع الدرس اليوم,uphinda isifundo namhlanje
+xh,xh_0613,3,v,study,verbs_daily,هو ينظم وقته كل يوم,ucwangcisa ixesha lakhe imihla ngemihla
+xh,xh_0614,3,v,study,verbs_daily,هو يشرح الفكرة جيداً,uchaza umbono kakuhle
+xh,xh_0615,3,v,study,verbs_daily,هو يبدأ القراءة اليوم,uqala ukufunda namhlanje
+xh,xh_0616,3,v,study,verbs_daily,هو ينهي الكتابة اليوم,ugqiba ukubhala namhlanje
+xh,xh_0617,3,v,study,verbs_daily,هي تراجع الدرس اليوم,iphinda isifundo namhlanje
+xh,xh_0618,3,v,study,verbs_daily,هي تنظم وقتها كل يوم,icwangcisa ixesha layo imihla ngemihla
+xh,xh_0619,3,v,study,verbs_daily,هي تشرح الفكرة جيداً,ichaza umbono kakuhle
+xh,xh_0620,3,v,study,verbs_daily,هي تبدأ التعلم اليوم,iqala ukufunda namhlanje okutsha
+xh,xh_0621,3,v,study,verbs_daily,هي تنهي المراجعة اليوم,igqiba ukuphindaphinda namhlanje
+xh,xh_0622,3,v,study,verbs_daily,هم يقرأون الكتب اليوم,bafunda iincwadi namhlanje
+xh,xh_0623,3,v,study,verbs_daily,هم يكتبون الملاحظات اليوم,babhala amanqaku namhlanje
+xh,xh_0624,3,v,study,verbs_daily,هم يتعلمون بجد كل يوم,bafunda nzima imihla ngemihla
+xh,xh_0625,3,v,study,verbs_daily,هم يعملون بجد كل يوم,basebenza nzima imihla ngemihla
+xh,xh_0626,3,v,study,verbs_daily,هم يساعدون بعضهم كل يوم,bayancedana imihla ngemihla
+xh,xh_0627,3,n,world,nature_weather,نسيم صباحي منعش,umoya wasekuseni ohlaziyayo
+xh,xh_0628,3,n,world,nature_weather,طقس صافي لطيف,imozulu ecacileyo emnandi
+xh,xh_0629,3,n,world,nature_weather,بحر واسع صافٍ,ulwandle olubanzi olucacileyo
+xh,xh_0630,3,n,world,nature_weather,جبل مرتفع جميل,intaba ephakamileyo entle
+xh,xh_0631,3,n,world,animals_plants,غابة خضراء كثيفة,ihlathi eliluhlaza elishinyeneyo
+xh,xh_0632,3,n,world,animals_plants,نبات منزلي جميل,isityalo sasendlini esihle
+xh,xh_0633,3,n,world,transport_travel,رحلة قصيرة ممتعة,uhambo olufutshane olumnandi
+xh,xh_0634,3,n,world,city_directions,تنظيم الطرق الحديثة,ukucwangcisa iindlela zanamuhla
+xh,xh_0635,3,n,world,jobs_sports,تطوير اللياقة اليومية,ukuphuhlisa ukomelela kwemihla ngemihla
+xh,xh_0636,3,n,world,materials_shop,الحفاظ على الجودة العالية,ukugcina umgangatho ophezulu kakhulu
+xh,xh_0637,1,n,world,nature_weather,شمس الصباح المشرقة,ilanga lasekuseni eliqaqambileyo
+xh,xh_0638,1,n,world,nature_weather,سماء صافية جميلة,isibhakabhaka esicacileyo esihle
+xh,xh_0639,1,n,world,animals_plants,طائر جميل صغير,intaka entle encane
+xh,xh_0646,1,n,world,materials_shop,صندوق خشبي متين,ibhokisi yomthi eqinileyo
+xh,xh_0647,2,n,world,animals_plants,حياة بحرية غنية,ubomi baselwandle obutyebileyo
+xh,xh_0648,2,n,world,animals_plants,زهرة برية صفراء,intyatyambo yasendle emthubi
+xh,xh_0649,2,n,world,transport_travel,حقيبة سفر نظيفة,ibhegi yokuhamba ecocekileyo
+xh,xh_0650,2,n,world,transport_travel,محطة قطار نظيفة,isikhululo sololiwe esicocekileyo
+xh,xh_0651,2,n,world,transport_travel,مقعد قطار مريح,isihlalo sololiwe esikhululekileyo
+xh,xh_0653,2,n,world,city_directions,طريق مستقيم نظيف,indlela ethe ngqo ecocekileyo
+xh,xh_0654,2,n,world,city_directions,اتجاه الشمال الغربي,icala elisemantla ntshona
+xh,xh_0656,2,n,world,jobs_sports,عمل جماعي منظم,ukusebenza ngokubambisana okuhleliweyo
+xh,xh_0657,2,n,world,jobs_sports,تدريب بدني منتظم,uqeqesho lomzimba oluqhelekileyo
+xh,xh_0658,2,n,world,jobs_sports,مهندس بناء ماهر,umakhi wezakhiwo onekhono elikhulu
+xh,xh_0659,2,n,world,jobs_sports,سباق جري طويل,ugqatso lokubaleka olude
+xh,xh_0660,2,n,world,materials_shop,مادة خام طبيعية,impahla ekrwada yendalo
+xh,xh_0661,1,adj,home,colors,أحمر قاتم,bomvu okukhulu
+xh,xh_0662,1,adj,home,colors,أزرق بحري,luhlaza lolwandle
+xh,xh_0663,1,adj,home,colors,أخضر غامق,luhlaza olumnyama kakhulu
+xh,xh_0664,1,adj,home,colors,أصفر ليموني,mthubi welamuni
+xh,xh_0665,1,adj,home,colors,برتقالي دافئ,orenji efudumeleyo
+xh,xh_0666,1,adj,home,colors,وردي ناعم,pinki ethambileyo
+xh,xh_0667,1,adj,home,colors,بنفسجي هادئ,mfusa ezolileyo
+xh,xh_0668,1,adj,home,colors,بني دافئ,mdaka efudumeleyo
+xh,xh_0670,1,adj,home,colors,أبيض نقي,mhlophe cocekileyo
+xh,xh_0671,1,n,home,kitchen,ملعقة شاي,icephe leti
+xh,xh_0672,1,n,home,kitchen,ملعقة طعام,icephe lokutya
+xh,xh_0673,1,n,home,kitchen,كوب ماء نظيف,ikomityi yamanzi acocekileyo
+xh,xh_0674,1,n,home,kitchen,وعاء ماء نظيف,isitya samanzi acocekileyo
+xh,xh_0675,1,n,home,kitchen,شوكة صغيرة نظيفة,ifolokhwe encane ecocekileyo
+xh,xh_0676,1,n,home,kitchen,طبق صغير نظيف,isitya esincane esicocekileyo
+xh,xh_0677,1,n,home,kitchen,كوب صغير نظيف,ikomityi encane ecocekileyo
+xh,xh_0679,1,n,home,kitchen,كوب كبير نظيف,ikomityi enkulu ecocekileyo
+xh,xh_0680,1,n,home,kitchen,صحن عميق نظيف,isitya esijulileyo esicocekileyo
+xh,xh_0681,1,n,home,bathroom,منشفة يد نظيفة,itawuli yezandla ecocekileyo
+xh,xh_0683,1,n,home,bathroom,صابون يدين أبيض,isepha yezandla emhlophe
+xh,xh_0684,1,n,home,bathroom,فرشاة صغيرة نظيفة,ibrashi encane ecocekileyo
+xh,xh_0685,1,n,home,bathroom,مرآة صغيرة نظيفة,isipili esincane esicocekileyo
+xh,xh_0686,1,n,home,bathroom,حوض صغير نظيف,ibhafu encane ecocekileyo
+xh,xh_0687,1,n,home,bathroom,منشفة وجه صغيرة,itawuli yobuso encane
+xh,xh_0688,1,n,home,bathroom,صابون لطيف نظيف,isepha ethambileyo necocekileyo
+xh,xh_0689,1,n,home,bathroom,فرشاة شعر صغيرة,ibrashi yeenwele encane
+xh,xh_0690,1,n,home,bathroom,منشفة قطنية صغيرة,itawuli yekotini encane
+xh,xh_0691,1,n,home,bedroom,وسادة ناعمة نظيفة,umqamelo othambileyo nococekileyo
+xh,xh_0692,1,n,home,bedroom,بطانية دافئة نظيفة,ingubo yokulala efudumeleyo necocekileyo
+xh,xh_0693,1,n,home,bedroom,سرير مفرد نظيف,ibhedi enye ecocekileyo
+xh,xh_0694,1,n,home,bedroom,وسادة بيضاء نظيفة,umqamelo omhlophe ococekileyo
+xh,xh_0695,1,n,home,bedroom,بطانية بيضاء نظيفة,ingubo yokulala emhlophe ecocekileyo
+xh,xh_0698,1,n,home,bedroom,ملاءة بيضاء ناعمة,ishidi elimhlophe elithambileyo
+xh,xh_0699,1,n,home,bedroom,خزانة ملابس صغيرة,ikhabhathi yeempahla encane
+xh,xh_0700,1,n,home,bedroom,سرير مريح صغير,ibhedi ekhululekileyo encane
+xh,xh_0705,1,n,home,garden_clean,شجرة حديقة نظيفة,umthi wegadi ococekileyo
+xh,xh_0706,1,n,home,garden_clean,عشب أخضر نظيف,ingca eluhlaza ecocekileyo
+xh,xh_0707,1,n,home,garden_clean,حديقة منزلية جميلة,igadi yasekhaya entle
+xh,xh_0708,1,n,home,garden_clean,مكنسة يدوية صغيرة,umtshayelo wesandla omncane
+xh,xh_0709,1,n,life,produce,تفاحة حمراء صغيرة,apile elibomvu elincane
+xh,xh_0710,1,n,life,produce,موز حلو صغير,ibhanana elimnandi elincane
+xh,xh_0711,1,n,life,produce,برتقال حلو صغير,iorenji elimnandi elincane
+xh,xh_0712,1,n,life,produce,تفاحة صفراء صغيرة,apile elimthubi elincane
+xh,xh_0713,1,n,life,produce,موزة صفراء صغيرة,ibhanana elimthubi elincane
+xh,xh_0714,1,n,life,food_drink,ماء شرب نقي دافئ,amanzi okusela acocekileyo afudumeleyo
+xh,xh_0715,1,n,life,food_drink,خبز طازج ناعم,isonka esitsha esithambileyo
+xh,xh_0716,1,n,life,food_drink,حليب طازج نقي,ubisi olutsha nolucocekileyo
+xh,xh_0717,1,n,life,spices_grains,أرز أبيض نقي,irayisi emhlophe ecocekileyo kakhulu
+xh,xh_0718,1,n,life,spices_grains,ملح طعام نقي,ityuwa yetafile ecocekileyo kakhulu
+xh,xh_0719,2,adj,home,colors,أزرق داكن هادئ,luhlaza okwesibhakabhaka okumnyama okuzolileyo
+xh,xh_0720,2,adj,home,colors,أخضر داكن هادئ,luhlaza okumnyama okuzolileyo
+xh,xh_0721,2,adj,home,colors,أصفر داكن هادئ,mthubi omnyama ozolileyo
+xh,xh_0722,2,adj,home,colors,برتقالي داكن هادئ,orenji omnyama ozolileyo
+xh,xh_0723,2,adj,home,colors,وردي داكن هادئ,pinki omnyama ozolileyo
+xh,xh_0724,2,adj,home,colors,بنفسجي داكن هادئ,mfusa omnyama ozolileyo
+xh,xh_0725,2,adj,home,colors,بني داكن هادئ,mdaka omnyama ozolileyo
+xh,xh_0726,2,adj,home,colors,رمادي داكن هادئ,ngwevu emnyama ezolileyo
+xh,xh_0727,2,adj,home,colors,لون مشرق هادئ,umbala oqaqambileyo nozolileyo
+xh,xh_0728,2,adj,home,colors,لون طبيعي هادئ,umbala wendalo ozolileyo
+xh,xh_0729,2,n,home,kitchen,قدر ماء كبير نظيف,imbiza yamanzi enkulu ecocekileyo
+xh,xh_0731,2,n,home,kitchen,مبشرة مطبخ نظيفة,isixhobo sokukrwempa sasekhishini esicocekileyo
+xh,xh_0732,2,n,home,kitchen,مقشرة مطبخ نظيفة,isixhobo sokuxobula sasekhishini esicocekileyo
+xh,xh_0733,2,n,home,kitchen,منديل سفرة نظيف,itawuli letafile ecocekileyo
+xh,xh_0735,2,n,home,kitchen,كوب زجاجي كبير نظيف,ikomityi yeglasi enkulu ecocekileyo
+xh,xh_0738,2,n,home,kitchen,إبريق شاي كبير نظيف,ibhodwe leti enkulu ecocekileyo
+xh,xh_0742,2,n,home,bathroom,صابون ناعم نظيف,isepha ethambileyo necocekileyo kakhulu
+xh,xh_0743,2,n,home,bathroom,منشفة قطنية ناعمة نظيفة,itawuli yekotini ethambileyo necocekileyo
+xh,xh_0744,2,n,home,bathroom,رداء استحمام دافئ نظيف,ingubo yokuhlamba efudumeleyo necocekileyo
+xh,xh_0745,2,n,home,bathroom,رف حمام خشبي نظيف,ishelufu yomthi yendlu yokuhlambela ecocekileyo
+xh,xh_0746,2,n,home,bathroom,حوض استحمام واسع نظيف,ibhafu elibanzi nelicocekileyo
+xh,xh_0747,2,n,home,bathroom,منشفة صغيرة ناعمة نظيفة,itawuli encane ethambileyo necocekileyo
+xh,xh_0748,2,n,home,bathroom,صابون يدين ناعم نظيف,isepha yezandla ethambileyo necocekileyo
+xh,xh_0749,2,n,home,bedroom,سرير مزدوج نظيف مريح,ibhedi yababini ecocekileyo nekhululekileyo
+xh,xh_0750,2,n,home,bedroom,مصباح السرير الهادئ,isibane esisecaleni kwebhedi esizolileyo
+xh,xh_0751,2,n,home,bedroom,ملاءة سرير بيضاء نظيفة,ishidi lebhedi elimhlophe elicocekileyo
+xh,xh_0753,2,n,home,bedroom,وسادة ناعمة مريحة نظيفة,umqamelo othambileyo okhululekileyo nococekileyo
+xh,xh_0756,2,n,home,bedroom,منبه هادئ نظيف,iwashi lokuvuka elizolileyo nelicocekileyo
+xh,xh_0757,2,n,home,bedroom,مرتبة سرير مريحة نظيفة,umatilasi okhululekileyo nococekileyo
+xh,xh_0758,2,n,home,bedroom,علاقة ملابس خشبية متينة,isiphanyeko sezingubo somthi esiqinileyo
+xh,xh_0759,2,n,home,living,طاولة خشبية صغيرة نظيفة,itafile yomthi encane ecocekileyo
+xh,xh_0760,2,n,home,living,كرسي خشبي مريح نظيف,isitulo somthi esikhululekileyo nesicocekileyo
+xh,xh_0762,2,n,home,living,كرسي خشبي كبير مريح,isitulo somthi esikhulu nesikhululekileyo
+xh,xh_0763,2,n,home,living,باب خشبي نظيف متين,ucango lomthi olucocekileyo noluqinileyo
+xh,xh_0767,2,n,home,garden_clean,شجرة حديقة مثمرة نظيفة,umthi wegadi weziqhamo ococekileyo
+xh,xh_0768,2,n,home,garden_clean,عشب حديقة أخضر نظيف,ingca yegadi eluhlaza ecocekileyo
+xh,xh_0769,2,n,life,produce,بطاطس طازجة لذيذة نظيفة,itapile elitsha elimnandi nelicocekileyo
+xh,xh_0770,2,n,life,produce,بصل طازج أحمر نظيف,itswele elitsha elibomvu nelicocekileyo
+xh,xh_0771,2,n,life,produce,جزر طازج حلو نظيف,ikherothi elitsha elimnandi nelicocekileyo
+xh,xh_0772,2,n,life,food_drink,حساء دافئ لذيذ نظيف,isuphu efudumeleyo emnandi necocekileyo
+xh,xh_0773,2,n,life,food_drink,شاي دافئ حلو نظيف,iti efudumeleyo emnandi necocekileyo
+xh,xh_0774,2,n,life,spices_grains,أرز أبيض مطبوخ نظيف,irayisi emhlophe ephekiweyo necocekileyo
+xh,xh_0776,2,n,life,clothing,قميص قطني أبيض نظيف,ihempe yekotini emhlophe ecocekileyo
+xh,xh_0777,2,n,life,clothing,بنطال قطني أزرق نظيف,ibhulukhwe yekotini eluhlaza ecocekileyo
+xh,xh_0778,2,n,life,body_health,يد يمنى قوية نظيفة,isandla sasekunene esinamandla nesicocekileyo
+xh,xh_0779,2,n,life,body_health,يد يسرى قوية نظيفة,isandla sasekhohlo esinamandla nesicocekileyo
+xh,xh_0780,2,n,life,body_health,نوم كافٍ وصحي وهادئ,ukulala okwaneleyo okunempilo nokuzolileyo
+xh,xh_0781,2,n,life,body_health,راحة الجسم والذهن,ukuphumla komzimba nengqondo
+xh,xh_0782,2,n,life,family_traits,أسرة سعيدة ومتعاونة,usapho olonwabileyo nolusebenzisanayo
+xh,xh_0783,2,n,life,family_traits,صديق مخلص وطيب,umhlobo othembekileyo nonobubele
+xh,xh_0784,2,adj,life,family_traits,منضبط ومتعاون,uziphatha kakuhle kwaye uyancedisana
+xh,xh_0785,2,adj,life,family_traits,محترم ومتعاون,unenhlonipho kwaye uyancedisana
+xh,xh_0786,2,n,study,school,كتاب دراسي جديد نظيف,incwadi yesikolo entsha necocekileyo
+xh,xh_0787,2,n,study,school,دفتر ملاحظات جديد نظيف,incwadi yokubhalela entsha necocekileyo
+xh,xh_0788,2,n,study,school,فصل دراسي نظيف ومنظم,iklasi ecocekileyo nehleliweyo
+xh,xh_0789,2,n,study,school,واجب منزلي نظيف ومنظم,umsebenzi wesikolo ococekileyo nohleliweyo
+xh,xh_0790,2,n,study,school,خطة دراسية واضحة ومنظمة,isicwangciso sokufunda esicacileyo nesihleliweyo
+xh,xh_0791,2,n,study,office_tech,إنترنت سريع ومستقر,i-intanethi ekhawulezayo nezinzileyo
+xh,xh_0792,2,n,study,office_tech,ملف رقمي نظيف ومنظم,ifayile yedijithali ecocekileyo nehleliweyo
+xh,xh_0793,2,n,study,office_tech,رسالة واضحة ومفيدة,umyalezo ocacileyo nonoluncedo
+xh,xh_0794,2,n,study,numbers_time,أسبوع دراسي مثمر,iveki yesikolo enenjongo
+xh,xh_0795,2,n,study,numbers_time,يوم دراسي منظم,usuku lwesikolo oluhleliweyo
+xh,xh_0796,2,v,study,core_verbs,يتذكر الدروس بوضوح,ukukhumbula izifundo ngokucacileyo
+xh,xh_0797,2,v,study,core_verbs,يشرح الدروس بوضوح,ukuchaza izifundo ngokucacileyo
+xh,xh_0798,3,adj,home,colors,تناسق الألوان الطبيعي,ukuhambelana kwemibala kwendalo
+xh,xh_0799,3,n,home,kitchen,تنظيم المطبخ بكفاءة,ukucwangcisa ikhishi ngobuchule
+xh,xh_0800,3,n,home,bathroom,العناية بالنظافة اليومية,ukukhathalela ucoceko lwemihla ngemihla
+xh,xh_0801,3,n,home,bedroom,ترتيب غرفة النوم بهدوء,ukucwangcisa igumbi lokulala ngokuzolileyo
+xh,xh_0802,3,n,home,living,إضاءة طبيعية مستدامة,ukukhanya kwendalo okuqhubekayo
+xh,xh_0804,3,n,home,garden_clean,العناية بالحديقة والأشجار,ukukhathalela igadi nemithi
+xh,xh_0805,3,n,life,produce,أهمية الفواكه والخضروات,iinzuzo zeziqhamo nemifino
+xh,xh_0806,3,n,life,food_drink,عادات الأكل الصحية السليمة,izithethe zokutya okunempilo nokufanelekileyo
+xh,xh_0807,3,n,life,spices_grains,قيمة الحبوب والغذاء,ixabiso leenkozo nokutya
+xh,xh_0808,3,n,life,clothing,اختيار الملابس المريحة,ukukhetha impahla ekhululekileyo
+xh,xh_0809,3,n,life,body_health,صحة الجسم والعقل والذهن,impilo yomzimba nengqondo nentliziyo
+xh,xh_0810,3,adj,life,family_traits,التعاون المستمر في الأسرة,ukusebenzisana okuqhubekayo kusapho
+xh,xh_0811,3,adj,life,family_traits,الحرص المستمر على التعلم,ukulangazelela ukufunda okuqhubekayo
+xh,xh_0812,3,n,study,school,ملخص الدرس الشهري,isishwankathelo sesifundo senyanga
+xh,xh_0813,3,n,study,school,منهج دراسي متوازن,isicwangciso sezifundo esilinganiselweyo
+xh,xh_0816,3,n,study,numbers_time,فترة تركيز يومية,ixesha lokugxila lemihla ngemihla
+xh,xh_0818,3,v,study,verbs_daily,أدرس كل مساء بجد,ndingokuhlwa ndifunda nzima
+xh,xh_0819,3,v,study,verbs_daily,أستمع للدروس بانتباه,ndimamela izifundo ngokunakekela
+xh,xh_0820,3,v,study,verbs_daily,أتحدث بلغة واضحة,ndithetha ngolwimi olucacileyo
+xh,xh_0821,3,v,study,verbs_daily,أذهب إلى المكتبة مبكراً,ndihamba kwithala leencwadi kusasa
+xh,xh_0822,3,v,study,verbs_daily,أشرب الماء الصافي,ndisela amanzi acacileyo
+xh,xh_0823,3,v,study,verbs_daily,أعمل بجدية وإخلاص,ndisebenza nzima nangokunyaniseka
+xh,xh_0824,3,v,study,verbs_daily,أساعد زملائي بصدق,ndinceda abalingane bam ngokunyanisekileyo
+xh,xh_0825,3,v,study,verbs_daily,أفهم الدروس بوضوح تام,ndiqonda izifundo ngokucacileyo impela
+xh,xh_0827,3,v,study,verbs_daily,أشرح الأفكار ببساطة,ndichaza iingcamango lula
+xh,xh_0828,3,v,study,verbs_daily,أبدأ العمل اليومي مبكراً,ndiqala umsebenzi wemihla ngemihla kusasa
+xh,xh_0829,3,v,study,verbs_daily,أنهي المهمة اليومية في الوقت,ndigqiba umsebenzi wemihla ngemihla ngexesha
+xh,xh_0830,3,v,study,verbs_daily,أنظم وقتي بانتظام,ndicwangcisa ixesha lam rhoqo
+xh,xh_0831,3,v,study,verbs_daily,نحن نكتب الدروس بوضوح تام,sibhala izifundo ngokucacileyo impela
+xh,xh_0832,3,v,study,verbs_daily,نحن نتعلم بجدية كل يوم,sifunda nzima imihla ngemihla
+xh,xh_0833,3,v,study,verbs_daily,نحن نذهب إلى الصف مبكرين,sihamba eklasini kusasa
+xh,xh_0834,3,v,study,verbs_daily,نحن نساعد بعضنا كل يوم,siyancedana imihla ngemihla
+xh,xh_0835,3,v,study,verbs_daily,نحن نفهم القواعد جيداً,siyaqonda imithetho kakuhle
+xh,xh_0836,3,v,study,verbs_daily,هو يقرأ الكتاب بوضوح تام,ufunda incwadi ngokucacileyo impela
+xh,xh_0837,3,v,study,verbs_daily,هو يكتب الدرس اليومي,ubhala isifundo semihla ngemihla
+xh,xh_0839,3,v,study,verbs_daily,هو يعمل بإتقان كبير,usebenza ngobuchule obukhulu
+xh,xh_0840,3,v,study,verbs_daily,هي تقرأ الكتاب بوضوح,ifunda incwadi ngokucacileyo
+xh,xh_0841,3,v,study,verbs_daily,هي تكتب الدرس اليوم,ibhala isifundo namhlanje
+xh,xh_0842,3,v,study,verbs_daily,هي تفهم القاعدة جيداً,iqonda umthetho kakuhle
+xh,xh_0843,3,v,study,verbs_daily,هي تتعلم بجدية كل يوم,ifunda nzima imihla ngemihla
+xh,xh_0844,3,v,study,verbs_daily,هي تستمع بانتباه كامل,imamela ngokunakekela okupheleleyo
+xh,xh_0845,3,v,study,verbs_daily,هي تتحدث بوضوح وصراحة,ithetha ngokucacileyo nangokunyaniseka
+xh,xh_0846,3,v,study,verbs_daily,هي تذهب إلى المكتبة,ihamba kwithala leencwadi
+xh,xh_0847,3,v,study,verbs_daily,هي تساعد زملاءها,incedisa abalingane bayo
+xh,xh_0848,3,v,study,verbs_daily,نحن نراجع الدروس بانتظام,siphinda izifundo rhoqo
+xh,xh_0849,3,v,study,verbs_daily,نحن ننظم أوقاتنا بانتظام,sicwangcisa amaxesha ethu rhoqo
+xh,xh_0850,3,v,study,verbs_daily,نحن نشرح الأفكار بوضوح,sichaza iingcamango ngokucacileyo
+xh,xh_0851,3,v,study,verbs_daily,نحن نبدأ الدراسة مبكرين,siqala ukufunda kusasa
+xh,xh_0852,3,v,study,verbs_daily,نحن ننهي الدراسة مبكرين,sigqiba ukufunda kusasa
+xh,xh_0853,3,v,study,verbs_daily,هو يراجع دروسه بانتظام,uphinda izifundo zakhe rhoqo
+xh,xh_0854,3,v,study,verbs_daily,هو ينظم وقته بانتظام,ucwangcisa ixesha lakhe rhoqo
+xh,xh_0855,3,v,study,verbs_daily,هو يشرح الفكرة ببساطة,uchaza umbono lula
+xh,xh_0856,3,v,study,verbs_daily,هو يبدأ القراءة مبكراً,uqala ukufunda kusasa
+xh,xh_0857,3,v,study,verbs_daily,هو ينهي الكتابة مبكراً,ugqiba ukubhala kusasa
+xh,xh_0858,3,v,study,verbs_daily,هي تراجع دروسها بانتظام,iphinda izifundo zayo rhoqo
+xh,xh_0859,3,v,study,verbs_daily,هي تنظم وقتها بانتظام,icwangcisa ixesha layo rhoqo
+xh,xh_0860,3,v,study,verbs_daily,هي تشرح الفكرة ببساطة,ichaza umbono lula
+xh,xh_0861,3,v,study,verbs_daily,هي تبدأ التعلم مبكراً,iqala ukufunda okutsha kusasa
+xh,xh_0862,3,v,study,verbs_daily,هي تنهي المراجعة مبكراً,igqiba ukuphindaphinda kusasa
+xh,xh_0863,3,v,study,verbs_daily,هم يقرأون الكتب اليومية,bafunda iincwadi zemihla ngemihla
+xh,xh_0864,3,v,study,verbs_daily,هم يكتبون الدروس اليومية,babhala izifundo zemihla ngemihla
+xh,xh_0865,3,v,study,verbs_daily,هم يتعلمون معاً بجد,bafunda kunye nzima
+xh,xh_0866,3,v,study,verbs_daily,هم يعملون معاً بجد,basebenza kunye nzima
+xh,xh_0867,3,v,study,verbs_daily,هم يساعدون بعضهم بانتظام,bayancedana rhoqo
+xh,xh_0868,3,n,world,nature_weather,نسيم صباحي هادئ,umoya wasekuseni ozolileyo
+xh,xh_0869,3,n,world,nature_weather,طقس صافي دافئ,imozulu ecacileyo efudumeleyo
+xh,xh_0870,3,n,world,nature_weather,بحر واسع جميل,ulwandle olubanzi oluhle
+xh,xh_0871,3,n,world,nature_weather,جبل مرتفع شاهق,intaba ephakamileyo kakhulu impela
+xh,xh_0872,3,n,world,animals_plants,غابة خضراء جميلة,ihlathi eliluhlaza elihle
+xh,xh_0873,3,n,world,animals_plants,نبات منزلي نظيف,isityalo sasendlini esicocekileyo
+xh,xh_0874,3,n,world,transport_travel,رحلة قصيرة آمنة,uhambo olufutshane olukhuselekileyo
+xh,xh_0875,3,n,world,city_directions,تنظيم الطرق السليمة,ukucwangcisa iindlela ezifanelekileyo
+xh,xh_0876,3,n,world,jobs_sports,تطوير اللياقة المستدامة,ukuphuhlisa ukomelela okuqhubekayo
+xh,xh_0877,3,n,world,materials_shop,الحفاظ على الجودة الدائمة,ukugcina umgangatho ophezulu rhoqo
+xh,xh_0878,1,n,world,nature_weather,شمس الظهيرة المشرقة,ilanga lasemini eliqaqambileyo
+xh,xh_0879,1,n,world,nature_weather,سماء صافية هادئة,isibhakabhaka esicacileyo esizolileyo
+xh,xh_0889,2,n,world,animals_plants,زهرة برية زرقاء,intyatyambo yasendle eluhlaza okwesibhakabhaka
+xh,xh_0895,2,n,world,city_directions,اتجاه الجنوب الشرقي,icala elisemzantsi empuma

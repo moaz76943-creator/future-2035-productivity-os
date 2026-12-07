@@ -1,0 +1,733 @@
+lang,id,lvl,pos,main,sub,ar,target
+om,om_0002,1,adj,home,colors,أزرق,cuqulisaa
+om,om_0007,2,adj,home,colors,برتقالي,burtukaana
+om,om_0010,3,adj,home,colors,لون فاتح,halluu ifaa
+om,om_0011,1,n,home,kitchen,مطبخ,kushini
+om,om_0012,1,n,home,kitchen,طبق,saanii
+om,om_0014,1,n,home,kitchen,ملعقة,fal’aana
+om,om_0015,2,n,home,kitchen,قدر طبخ,distii
+om,om_0016,3,n,home,kitchen,مقياس المطبخ,safartuu kushinii
+om,om_0017,1,n,home,bathroom,حمام,mana dhiqannaa
+om,om_0018,1,n,home,bathroom,صابون,saamunaa
+om,om_0019,2,n,home,bathroom,منشفة,fooxaa
+om,om_0020,3,n,home,bathroom,مرآة,daawwitii
+om,om_0021,1,n,home,bedroom,غرفة نوم,kutaa ciisichaa
+om,om_0022,1,n,home,bedroom,سرير,siree
+om,om_0023,2,n,home,bedroom,وسادة,boraatii
+om,om_0024,3,n,home,bedroom,بطانية,uffata ciisichaa
+om,om_0025,1,n,home,living,طاولة,minjaala
+om,om_0026,1,n,home,living,كرسي,teessuma
+om,om_0029,1,n,life,produce,تفاحة,appilii
+om,om_0031,2,n,life,produce,برتقال فاكهة,burtukaana nyaataa
+om,om_0032,3,n,life,produce,بطاطس,dinnicha
+om,om_0034,1,n,life,food_drink,خبز,daabboo
+om,om_0036,3,n,life,food_drink,وجبة متوازنة,nyaata madaalawaa
+om,om_0040,3,n,life,spices_grains,حبوب كاملة,midhaan guutuu
+om,om_0041,1,n,life,clothing,قميص,kootii
+om,om_0043,2,n,life,clothing,قبعة,kofoo
+om,om_0044,3,n,life,clothing,ملابس يومية,uffata guyyaa
+om,om_0048,3,n,life,body_health,تنفس عميق,hafuurfannaa gadi fagoo
+om,om_0057,3,v,study,verbs_daily,أقرأ الآن,ani amma nan dubbisa
+om,om_0058,3,v,study,verbs_daily,أكتب بوضوح,ani ifatti nan barreessa
+om,om_0059,1,n,world,nature_weather,شمس,biiftuu
+om,om_0061,1,adj,home,colors,أحمر فاتح,diimaa ifaa
+om,om_0062,1,adj,home,colors,أزرق فاتح,cuqulisaa ifaa
+om,om_0063,1,adj,home,colors,أخضر فاتح,magariisa ifaa
+om,om_0064,2,adj,home,colors,أصفر فاتح,keelloo ifaa
+om,om_0065,2,adj,home,colors,أزرق داكن,cuqulisaa dukkanaa
+om,om_0066,2,adj,home,colors,أخضر داكن,magariisa dukkanaa
+om,om_0067,2,adj,home,colors,وردي,roozii
+om,om_0068,2,adj,home,colors,بنفسجي,dhiilgee
+om,om_0069,3,adj,home,colors,لون داكن,halluu dukkanaa
+om,om_0070,3,adj,home,colors,لون محايد,halluu giddugaleessaa
+om,om_0071,1,n,home,kitchen,ملعقة صغيرة,falana xiqqoo
+om,om_0073,1,n,home,kitchen,وعاء طعام,qodaa nyaataa
+om,om_0074,1,n,home,kitchen,كوب ماء,xoofoo bishaanii
+om,om_0075,2,n,home,kitchen,مقلاة,eelee waaddii
+om,om_0076,2,n,home,kitchen,إبريق شاي,qodaa shaayii
+om,om_0077,2,n,home,kitchen,مغرفة,qabee itti qaban
+om,om_0078,2,n,home,kitchen,لوح تقطيع,gabatee itti muran
+om,om_0079,3,n,home,kitchen,مؤقت الطبخ,saatii itti qopheessan
+om,om_0080,3,n,home,kitchen,رف التوابل,iddoo mi’eessaa
+om,om_0081,1,n,home,bathroom,منشفة صغيرة,fooxaa xiqqoo
+om,om_0083,1,n,home,bathroom,صابون يدين,saamunaa harkaa
+om,om_0084,2,n,home,bathroom,حوض الاستحمام,qodaa dhiqannaa guddaa
+om,om_0085,2,n,home,bathroom,فرشاة أسنان,burushi ilkaanii
+om,om_0086,2,n,home,bathroom,منشفة قطنية,fooxaa jirbii
+om,om_0087,3,n,home,bathroom,تهوية الحمام,qilleensa mana dhiqannaa
+om,om_0088,3,n,home,bathroom,ممسحة الحمام,haaduu mana dhiqannaa
+om,om_0089,3,n,home,bathroom,حوض غسيل الوجه,qodaa fuula itti dhiqatan
+om,om_0090,3,n,home,bathroom,خزانة الأدوية,saanduqa qorichaa
+om,om_0091,1,n,home,bedroom,وسادة ناعمة,boraatii lallaafaa
+om,om_0092,1,n,home,bedroom,بطانية دافئة,uffata ciisichaa ho’aa
+om,om_0093,1,n,home,bedroom,سرير مفرد,siree tokkoo
+om,om_0094,2,n,home,bedroom,سرير مزدوج,siree lamaa
+om,om_0095,2,n,home,bedroom,خزانة ملابس,saanduqa uffataa
+om,om_0096,2,n,home,bedroom,مصباح السرير,ibsuu cinaa siree
+om,om_0097,2,n,home,bedroom,ملاءة نظيفة,uffata siree qulqulluu
+om,om_0098,3,n,home,bedroom,غرفة هادئة,kutaa tasgabbaa’aa
+om,om_0099,3,n,home,bedroom,مقعد صغير,teessuma xiqqoo
+om,om_0100,3,n,home,bedroom,غطاء المرتبة,haguuggii firaashii
+om,om_0101,1,n,home,living,طاولة خشبية,minjaala muka
+om,om_0102,1,n,home,living,كرسي خشبي,teessuma muka
+om,om_0103,1,n,home,appliances,ثلاجة منزلية,qabbaneessituu mana
+om,om_0105,2,n,home,living,مصباح أرضي,ibsuu lafaa
+om,om_0107,2,n,home,living,أريكة,teessuma lallaafaa
+om,om_0110,2,n,home,appliances,مروحة,qilleensaa’oo
+om,om_0111,2,n,home,appliances,تلفاز,televijiinii
+om,om_0112,2,n,home,garden_clean,مكنسة يدوية,har’aa
+om,om_0113,2,n,home,garden_clean,دلو,baaldii
+om,om_0114,2,n,home,garden_clean,بذور الزهور,sanyii abaaboo
+om,om_0115,3,n,home,living,إضاءة طبيعية,ifa uumamaa
+om,om_0116,3,n,home,living,سجادة,fitaatii
+om,om_0117,3,n,home,living,ستارة,golgaa foddaa
+om,om_0118,3,n,home,appliances,كفاءة الطاقة,qubsuu humnaa
+om,om_0119,3,n,home,garden_clean,أدوات البستنة,meeshaalee biqiltuu
+om,om_0120,3,n,home,garden_clean,سقي النباتات,biqiltuu obaasuu
+om,om_0121,1,n,life,produce,تفاحة خضراء,appilii magariisa
+om,om_0122,1,n,life,produce,موز طازج,muuzii haarawa
+om,om_0123,1,n,life,produce,بطاطس مسلوقة,dinnicha affeelame
+om,om_0124,2,n,life,produce,فواكه طازجة,fuduraa haarawa
+om,om_0125,2,n,life,produce,خضروات طازجة,mudraa haarawa
+om,om_0126,2,n,life,produce,طماطم,timaatii
+om,om_0127,2,n,life,produce,بصل,shunkurii
+om,om_0128,2,n,life,produce,جزر,kaaroottii
+om,om_0130,3,n,life,produce,حصاد الموسم,oomisha yeroo
+om,om_0131,1,n,life,food_drink,كوب حليب,xoofoo aannanii
+om,om_0132,1,n,life,food_drink,قطعة خبز,ciccita daabboo
+om,om_0133,1,n,life,food_drink,ماء بارد,bishaan qabbanaa’aa
+om,om_0134,2,n,life,food_drink,بيضة,hanqaaquu
+om,om_0135,2,n,life,food_drink,عسل,dammuu
+om,om_0139,3,n,life,food_drink,طعام منزلي,nyaata mana keessaa
+om,om_0140,3,n,life,food_drink,شرب الماء,bishaan dhuguu
+om,om_0141,1,n,life,spices_grains,أرز أبيض,ruuzii adii
+om,om_0142,1,n,life,spices_grains,ملح الطعام,soogidda maaddii
+om,om_0143,2,n,life,spices_grains,أرز بني,ruuzii bunaa
+om,om_0145,2,n,life,spices_grains,زنجبيل,jinjibila
+om,om_0146,2,n,life,spices_grains,زيت نباتي,zayita biqiltuu
+om,om_0147,3,n,life,spices_grains,تتبيلة طبيعية,mi’eessaa uumamaa
+om,om_0148,3,n,life,spices_grains,عشبة عطرية,baala urgaa’aa
+om,om_0149,3,n,life,spices_grains,دقيق القمح,daakuu qamadii
+om,om_0150,3,n,life,spices_grains,توابل خفيفة,mi’eessaa salphaa
+om,om_0151,1,n,life,clothing,قميص أبيض,kootii adii
+om,om_0152,1,n,life,clothing,بنطال,kofoo dheeraa
+om,om_0153,2,n,life,clothing,حذاء مريح,kophee mijataa
+om,om_0154,2,n,life,clothing,ملابس قطنية,uffata jirbii
+om,om_0155,2,n,life,clothing,معطف,koottii qabbanaa
+om,om_0156,2,n,life,clothing,جورب,kaalsii
+om,om_0157,3,n,life,clothing,قماش ناعم,uffata lallaafaa
+om,om_0158,3,n,life,clothing,مقاس مناسب,safara sirrii
+om,om_0159,3,n,life,clothing,حقيبة مدرسية,boorsaa barumsaa
+om,om_0160,3,n,life,clothing,حزام,sabata
+om,om_0161,1,n,life,body_health,يد يمنى,harka mirgaa
+om,om_0162,1,n,life,body_health,يد يسرى,harka bitaa
+om,om_0164,1,n,life,body_health,قدم,miila
+om,om_0165,2,n,life,body_health,جسم سليم,qaama fayyaa qabu
+om,om_0166,2,n,life,body_health,نوم كافٍ,hirriba gahaa
+om,om_0167,2,n,life,body_health,نشاط بدني,sochii qaamaa
+om,om_0168,3,n,life,body_health,عادات صحية,amala fayyaa
+om,om_0169,3,n,life,body_health,رعاية صحية,kununsa fayyaa
+om,om_0170,3,n,life,body_health,تركيز ذهني,xiyyeeffannaa sammuu
+om,om_0171,1,n,life,family_traits,فرد العائلة,miseensa maatii
+om,om_0175,2,adj,life,family_traits,منضبط,naamusa qabeessa
+om,om_0176,2,adj,life,family_traits,محترم,kabajaa qabu
+om,om_0177,3,n,life,family_traits,روح التعاون,hafuurri walta’iinsaa
+om,om_0178,3,adj,life,family_traits,واثق بنفسه,ofitti amanamaa
+om,om_0179,3,adj,life,family_traits,حريص على التعلم,barachuuf fedhii qabu
+om,om_0180,3,adj,life,family_traits,متزن,madaalawaa
+om,om_0181,1,n,study,school,قلم,qalama
+om,om_0184,2,n,study,school,درس,barumsa
+om,om_0185,2,n,study,school,دفتر,dabtarri
+om,om_0186,2,n,study,school,خطة دراسية,karoora barumsaa
+om,om_0187,3,n,study,school,مهارة القراءة,dandeettii dubbisuu
+om,om_0188,3,n,study,school,مهارة الكتابة,dandeettii barreessuu
+om,om_0189,1,n,study,office_tech,حاسوب,kompiitara
+om,om_0192,2,n,study,office_tech,ملف,faayilii
+om,om_0193,2,n,study,office_tech,اتصال سريع,walqunnamtii saffisaa
+om,om_0194,3,n,study,office_tech,أداة ذكية,meeshaa hubannoo qabu
+om,om_0195,3,n,study,office_tech,تنظيم الملفات,qindeessuu faayilii
+om,om_0197,1,n,study,numbers_time,اثنان,lama
+om,om_0198,1,n,study,numbers_time,ثلاثة,sadii
+om,om_0199,1,n,study,numbers_time,أربعة,afur
+om,om_0204,2,n,study,numbers_time,شهر,ji’a
+om,om_0206,3,n,study,numbers_time,جدول يومي,sagantaa guyyaa
+om,om_0207,3,n,study,numbers_time,فترة تركيز,yeroo xiyyeeffannaa
+om,om_0212,2,v,study,core_verbs,يعمل,hojjachuu
+om,om_0215,2,v,study,core_verbs,يتعلم,barachuu
+om,om_0216,3,v,study,verbs_daily,قرأت أمس,ani kaleessa dubbiseera
+om,om_0217,3,v,study,verbs_daily,سأقرأ غداً,ani bor nan dubbisa
+om,om_0218,3,v,study,verbs_daily,أكتب الآن,ani amma nan barreessa
+om,om_0219,3,v,study,verbs_daily,أتعلم بجد,ani ciminaan nan baradha
+om,om_0220,3,v,study,verbs_daily,أدرس يومياً,ani guyyaa guyyaan nan baradha
+om,om_0221,3,v,study,verbs_daily,أستمع جيداً,ani sirriitti nan dhaggeeffadha
+om,om_0222,3,v,study,verbs_daily,أتحدث بوضوح,ani ifatti nan dubbadha
+om,om_0223,3,v,study,verbs_daily,أذهب مبكراً,ani ganama nan deema
+om,om_0224,3,v,study,verbs_daily,أشرب الماء,ani bishaan nan dhuga
+om,om_0225,3,v,study,verbs_daily,أعمل بجدية,ani ciminaan nan hojjedha
+om,om_0226,3,v,study,verbs_daily,أساعد الآخرين,ani warra kaan nan gargaara
+om,om_0227,3,v,study,verbs_daily,أفهم الدرس,ani barumsa nan hubadha
+om,om_0228,3,v,study,verbs_daily,أتذكر بوضوح,ani ifatti nan yaadadha
+om,om_0229,3,v,study,verbs_daily,أشرح الفكرة,ani yaada nan ibsa
+om,om_0230,3,v,study,verbs_daily,أبدأ اليوم,ani har’a nan jalqaba
+om,om_0231,3,v,study,verbs_daily,أنهي المهمة,ani hojii nan xumura
+om,om_0232,3,v,study,verbs_daily,أنظم وقتي,ani yeroo koo nan qindeessa
+om,om_0233,3,v,study,verbs_daily,نحن نقرأ معاً,nuti walin dubbisna
+om,om_0234,3,v,study,verbs_daily,نحن نعمل بجد,nuti ciminaan hojjenna
+om,om_0235,3,v,study,verbs_daily,هو يقرأ كتاباً,inni kitaaba dubbisa
+om,om_0236,3,v,study,verbs_daily,هو يكتب رسالة,inni ergaa barreessa
+om,om_0237,3,v,study,verbs_daily,هي تتعلم بسرعة,ishiin dafee baratti
+om,om_0238,1,n,world,nature_weather,شمس مشرقة,biiftuu iftuu
+om,om_0239,1,n,world,nature_weather,سماء زرقاء,samii cuqulisaa
+om,om_0240,1,n,world,animals_plants,طائر صغير,simbira xiqqoo
+om,om_0241,1,n,world,animals_plants,كلب ودود,sareedaa gaarii
+om,om_0242,1,n,world,transport_travel,سيارة جديدة,konkolaataa haarawa
+om,om_0243,1,n,world,transport_travel,قطار سريع,baabura saffisaa
+om,om_0244,1,n,world,city_directions,شارع نظيف,daandii qulqulluu
+om,om_0246,1,n,world,jobs_sports,طبيب ماهر,doktora dandeettii qabu
+om,om_0247,1,n,world,materials_shop,صندوق صغير,saanduqa xiqqoo
+om,om_0248,2,n,world,nature_weather,نسيم الصباح,qilleensa ganamaa
+om,om_0249,2,n,world,nature_weather,طقس معتدل,haala qilleensaa madaalawaa
+om,om_0250,2,n,world,nature_weather,بحر هادئ,garba tasgabbaa’aa
+om,om_0251,2,n,world,nature_weather,جبل عالٍ,gaara dheeraa
+om,om_0252,2,n,world,animals_plants,غابة خضراء,bosona magariisaa
+om,om_0253,2,n,world,animals_plants,نبات منزلي,biqiltuu mana keessaa
+om,om_0254,2,n,world,animals_plants,حياة بحرية,jireenya bishaanii
+om,om_0255,2,n,world,animals_plants,زهرة برية,abaaboo bosonaa
+om,om_0256,2,n,world,transport_travel,حقيبة خفيفة,boorsaa salphaa
+om,om_0257,2,n,world,transport_travel,رحلة قصيرة,imala gabaabaa
+om,om_0258,2,n,world,transport_travel,محطة القطار,buufata baaburaa
+om,om_0259,2,n,world,transport_travel,مقعد المسافر,teessuma imaltootaa
+om,om_0260,2,n,world,city_directions,حديقة المدينة,iddoo bashannana magaalaa
+om,om_0261,2,n,world,city_directions,طريق مستقيم,daandii qajeelaa
+om,om_0262,2,n,world,city_directions,اتجاه الشمال,kallattii kaabaa
+om,om_0263,2,n,world,city_directions,محطة الحافلات,buufata otoo
+om,om_0264,2,n,world,jobs_sports,عمل جماعي,hojii garee
+om,om_0265,2,n,world,jobs_sports,تدريب رياضي,leenjii ispoortii
+om,om_0266,2,n,world,jobs_sports,مهندس معماري,injinara ijaarsaa
+om,om_0267,2,n,world,jobs_sports,سباق الجري,dorgommii fiigichaa
+om,om_0268,2,n,world,materials_shop,مادة خام,meeshaa dheedhii
+om,om_0269,2,n,world,materials_shop,سعر مناسب,gatii madaalawaa
+om,om_0270,2,n,world,materials_shop,مقياس الوزن,safartuu ulfaatinaa
+om,om_0271,2,n,world,materials_shop,تغليف آمن,baabsuu nageenya qabu
+om,om_0272,3,n,world,nature_weather,تغير الفصول,jijjiirama yeroo
+om,om_0273,3,n,world,nature_weather,حماية البيئة,eeggumsa naannoo
+om,om_0274,3,n,world,nature_weather,ضوء النهار,ifa guyyaa
+om,om_0275,3,n,world,nature_weather,ساحل رملي,qarqara cirrachaa
+om,om_0276,3,n,world,animals_plants,توازن بيئي,madaallii naannoo
+om,om_0277,3,n,world,animals_plants,موطن طبيعي,iddoo jireenya uumamaa
+om,om_0278,3,n,world,animals_plants,أشجار الظل,muka gaaddisaa
+om,om_0279,3,n,world,animals_plants,نباتات موسمية,biqiltuu yeroo
+om,om_0280,3,n,world,transport_travel,وسيلة نقل,meeshaa geejjibaa
+om,om_0281,3,n,world,transport_travel,تخطيط الرحلة,karoorsuu imalaa
+om,om_0282,3,n,world,transport_travel,سلامة السفر,nageenya imalaa
+om,om_0283,3,n,world,transport_travel,مسار مباشر,daandii kallattii
+om,om_0284,3,n,world,city_directions,تخطيط المدينة,karoorsuu magaalaa
+om,om_0285,3,n,world,city_directions,إشارات واضحة,mallattoo ifa ta’e
+om,om_0286,3,n,world,city_directions,منطقة سكنية,naannoo jireenyaa
+om,om_0287,3,n,world,city_directions,ممر آمن,daandii nageenya qabu
+om,om_0288,3,n,world,jobs_sports,تطوير المهارات,guddina dandeettii
+om,om_0289,3,n,world,jobs_sports,لياقة بدنية,qulqullina qaamaa
+om,om_0290,3,n,world,jobs_sports,روح رياضية,hafuurri ispoortii
+om,om_0291,3,n,world,jobs_sports,مهنة علمية,hojii saayinsii
+om,om_0292,3,n,world,materials_shop,معيار الجودة,sadarkaa qulqullinaa
+om,om_0293,3,n,world,materials_shop,تقدير الكمية,tilmaama baay’inaa
+om,om_0294,3,n,world,materials_shop,وحدة قياس,safartuu tokkoo
+om,om_0295,3,n,world,materials_shop,حفظ المنتجات,eeggumsa oomishaa
+om,om_0296,3,n,world,materials_shop,دقة القياس,sirrummaa safartuu
+om,om_0297,3,n,world,materials_shop,مواد متينة,meeshaalee jabaa
+om,om_0298,1,n,study,numbers_time,ستة,ja’a
+om,om_0299,1,n,study,numbers_time,سبعة,torba
+om,om_0300,1,n,study,numbers_time,ثمانية,saddeet
+om,om_0302,1,adj,home,colors,أصفر داكن,keelloo dukkanaa
+om,om_0303,2,adj,home,colors,برتقالي فاتح,burtukaana ifaa
+om,om_0304,2,adj,home,colors,وردي فاتح,roozii ifaa
+om,om_0305,2,adj,home,colors,بنفسجي داكن,dhiilgee dukkanaa
+om,om_0306,2,adj,home,colors,بني داكن,bunaa dukkanaa
+om,om_0307,3,adj,home,colors,رمادي فاتح,daalacha ifaa
+om,om_0308,3,adj,home,colors,لون مشرق,halluu ifaa gaarii
+om,om_0309,3,adj,home,colors,لون طبيعي,halluu uumamaa
+om,om_0310,3,adj,home,colors,لون متناسق,halluu walgitu
+om,om_0311,1,n,home,kitchen,ملعقة خشبية,falana muka
+om,om_0312,1,n,home,kitchen,كوب زجاجي,xoofoo qaruuraa
+om,om_0313,1,n,home,kitchen,صحن كبير,saanii guddaa
+om,om_0314,2,n,home,kitchen,إناء ماء,distii bishaanii
+om,om_0315,2,n,home,kitchen,مقلاة صغيرة,eelee waaddii xiqqoo
+om,om_0316,2,n,home,kitchen,مبشرة,qirixuu nyaataa
+om,om_0317,2,n,home,kitchen,مقشرة,qoruu itti baasan
+om,om_0318,2,n,home,kitchen,منديل طعام,fooxaa nyaataa
+om,om_0319,3,n,home,kitchen,خزانة مطبخ,saanduqa kushinii
+om,om_0320,3,n,home,kitchen,مخزن المؤن,mana kuusaa nyaataa
+om,om_0321,1,n,home,bathroom,دش استحمام,dhiqannaa bishaanii
+om,om_0322,1,n,home,bathroom,فرشاة شعر,burushi rifeensaa
+om,om_0323,2,n,home,bathroom,رف الحمام,iddoo kaa’umsaa mana dhiqannaa
+om,om_0324,2,n,home,bathroom,حامل فرشاة الأسنان,qabee burushi ilkaanii
+om,om_0325,2,n,home,bathroom,موزع الصابون,meeshaa saamunaa
+om,om_0326,2,n,home,bathroom,رداء استحمام,uffata dhiqannaa
+om,om_0327,3,n,home,bathroom,غسول فم,bishaan afaan itti luqqifatan
+om,om_0328,3,n,home,bathroom,مجرى ماء,bo’oo bishaanii
+om,om_0329,3,n,home,bathroom,سجادة الحمام,fitaatii mana dhiqannaa
+om,om_0330,3,n,home,bathroom,نظافة شخصية,qulqullina dhuunfaa
+om,om_0331,1,n,home,bedroom,منبه,saatii dammaqsituu
+om,om_0332,1,n,home,bedroom,علاقة ملابس,fannifuu uffataa
+om,om_0333,2,n,home,bedroom,بطانية قطنية,uffata ciisichaa jirbii
+om,om_0334,2,n,home,bedroom,لحاف,uffata ciisichaa furdaa
+om,om_0335,2,n,home,bedroom,درج,saanduqa harkisaa
+om,om_0336,2,n,home,bedroom,مهد طفل,siree daa’imaa
+om,om_0337,2,n,home,bedroom,مرتبة سرير,firaashii siree
+om,om_0338,3,n,home,bedroom,مفرش سرير,haguuggii siree
+om,om_0340,3,n,home,bedroom,وسادة مريحة,boraatii mijataa
+om,om_0341,1,n,home,living,رف,iddoo kaa’umsaa
+om,om_0342,1,n,home,living,باب خشبي,balbala muka
+om,om_0343,2,n,home,living,شرفة,barandaa
+om,om_0344,2,n,home,living,ممر,daandii keessaa
+om,om_0347,2,n,home,appliances,خلاط,meeshaa makuu
+om,om_0349,2,n,home,appliances,مدفأة,meeshaa ho’isuu
+om,om_0351,2,n,home,garden_clean,خرطوم ماء,tuuboo bishaanii
+om,om_0352,2,n,home,garden_clean,أصيص نبات,qodaa biqiltuu
+om,om_0353,2,n,home,garden_clean,سلة غسيل,guuboo uffataa
+om,om_0355,3,n,home,living,درج المنزل,kortoo mana keessaa
+om,om_0356,3,n,home,appliances,منظم حرارة,to’ataa ho’aa
+om,om_0357,3,n,home,appliances,منقي هواء,qulqulleessituu qilleensaa
+om,om_0358,3,n,home,garden_clean,مشبك غسيل,qabduu uffataa
+om,om_0360,3,n,home,garden_clean,مرشة ماء,biifuu bishaanii
+om,om_0361,1,n,life,produce,فراولة,firaawulii
+om,om_0362,1,n,life,produce,خس,salaxa
+om,om_0364,2,n,life,produce,مانجو,maangoo
+om,om_0365,2,n,life,produce,أناناس,anaanansii
+om,om_0366,2,n,life,produce,بطيخ,buqqee bishaanii
+om,om_0367,2,n,life,produce,سبانخ,baala mudraa
+om,om_0369,3,n,life,produce,رمان,roomaanii
+om,om_0370,3,n,life,produce,أفوكادو,avokaadoo
+om,om_0373,1,n,life,food_drink,عصير,dhangala’aa fuduraa
+om,om_0374,2,n,life,food_drink,لحم بقر,foon loonii
+om,om_0375,2,n,life,food_drink,دجاج,foon lukkuu
+om,om_0376,2,n,life,food_drink,سلطة,salaaxaa mudraa
+om,om_0377,2,n,life,food_drink,كعكة,keekii
+om,om_0378,2,n,life,food_drink,عسل نقي,dammuu qulqulluu
+om,om_0379,3,n,life,food_drink,وجبة خفيفة,nyaata salphaa
+om,om_0380,3,n,life,food_drink,ماء نقي,bishaan qulqulluu
+om,om_0382,1,n,life,spices_grains,فلفل أسود,barbaree gurraacha
+om,om_0383,2,n,life,spices_grains,حمص,shumburaa
+om,om_0384,2,n,life,spices_grains,شعير,garbuu
+om,om_0385,2,n,life,spices_grains,قرفة,qarafaa
+om,om_0386,2,n,life,spices_grains,سمسم,salixii
+om,om_0387,2,n,life,spices_grains,فول سوداني,loozii
+om,om_0388,3,n,life,spices_grains,كركم,hardii
+om,om_0389,3,n,life,spices_grains,هيل,heellii
+om,om_0390,3,n,life,spices_grains,قرنفل,qurunfulii
+om,om_0391,1,n,life,clothing,سترة,jaakeetii
+om,om_0392,1,n,life,clothing,نظارات,burjummoo ijaa
+om,om_0393,2,n,life,clothing,وشاح,maramaa
+om,om_0394,2,n,life,clothing,قفازات,uffata harkaa
+om,om_0395,2,n,life,clothing,حذاء رياضي,kophee ispoortii
+om,om_0396,2,n,life,clothing,جيب,kiisii uffataa
+om,om_0397,2,n,life,clothing,زر,qulfii uffataa
+om,om_0398,3,n,life,clothing,سحاب,ziippii
+om,om_0399,3,n,life,clothing,نظارة شمسية,burjummoo aduu
+om,om_0400,3,n,life,clothing,خياطة,hodhaa uffataa
+om,om_0403,1,n,life,body_health,ذراع,irree
+om,om_0404,2,n,life,body_health,رقبة,morma
+om,om_0406,2,n,life,body_health,ظهر,dugda
+om,om_0410,3,n,life,body_health,راحة,boqonnaa
+om,om_0413,2,n,life,family_traits,عم أو خال,eessuma
+om,om_0415,2,adj,life,family_traits,هادئ,tasgabbaa’aa
+om,om_0417,2,adj,life,family_traits,صبور,obsaa qabu
+om,om_0418,3,adj,life,family_traits,كريم,arjaa
+om,om_0420,3,adj,life,family_traits,عادل,haqa qabeessa
+om,om_0421,1,n,study,school,قلم رصاص,qalama irsaasaa
+om,om_0422,1,n,study,school,ممحاة,haqituu
+om,om_0424,2,n,study,school,واجب منزلي,hojii manaa
+om,om_0426,2,n,study,school,جامعة,yuunivarsiitii
+om,om_0429,1,n,study,office_tech,شاشة,iskiriinii
+om,om_0430,1,n,study,office_tech,مكتب,waajjira
+om,om_0431,2,n,study,office_tech,كلمة مرور,jecha iccitii
+om,om_0433,2,n,study,office_tech,تطبيق,sagantaa bilbilaa
+om,om_0437,1,n,study,numbers_time,صفر,zeeroo
+om,om_0438,1,n,study,numbers_time,تسعة,sagal
+om,om_0440,1,adv,study,numbers_time,اليوم,har’a
+om,om_0441,1,adv,study,numbers_time,غداً,bor
+om,om_0443,2,n,study,numbers_time,تقويم,kaalawaa
+om,om_0444,2,n,study,numbers_time,ربع ساعة,rubbii sa’aatii
+om,om_0445,2,n,study,numbers_time,يوم دراسي,guyyaa barumsaa
+om,om_0455,2,v,study,core_verbs,يبحث,barbaaduu
+om,om_0456,3,v,study,verbs_daily,نحن نكتب بوضوح,nuti ifatti barreessina
+om,om_0457,3,v,study,verbs_daily,نحن نتعلم كل يوم,nuti guyyaa hundaa baranna
+om,om_0458,3,v,study,verbs_daily,نحن نذهب مبكراً,nuti ganama deemna
+om,om_0459,3,v,study,verbs_daily,نحن نشرب الماء,nuti bishaan dhugna
+om,om_0460,3,v,study,verbs_daily,نحن ننام مبكراً,nuti ganama rafna
+om,om_0461,3,v,study,verbs_daily,نحن نساعد بعضنا,nuti wal gargaarra
+om,om_0462,3,v,study,verbs_daily,نحن نفهم الدرس,nuti barumsa hubanna
+om,om_0463,3,v,study,verbs_daily,نحن نتذكر جيداً,nuti gaariitti yaadanna
+om,om_0464,3,v,study,verbs_daily,نحن نشرح الفكرة,nuti yaada ibsina
+om,om_0465,3,v,study,verbs_daily,نحن نبدأ اليوم,nuti har’a jalqabna
+om,om_0466,3,v,study,verbs_daily,نحن ننهي العمل,nuti hojii xumurra
+om,om_0467,3,v,study,verbs_daily,نحن ننظم الوقت,nuti yeroo qindeessina
+om,om_0468,3,v,study,verbs_daily,هو يتعلم بجد,inni ciminaan barata
+om,om_0469,3,v,study,verbs_daily,هو يدرس يومياً,inni guyyaa guyyaan barata
+om,om_0470,3,v,study,verbs_daily,هو يستمع جيداً,inni sirriitti dhaggeeffata
+om,om_0471,3,v,study,verbs_daily,هو يتحدث بوضوح,inni ifatti dubbata
+om,om_0472,3,v,study,verbs_daily,هو يذهب مبكراً,inni ganama deema
+om,om_0473,3,v,study,verbs_daily,هو يعمل بجدية,inni ciminaan hojjeta
+om,om_0474,3,v,study,verbs_daily,هو يساعد الآخرين,inni namoota gargaara
+om,om_0475,3,v,study,verbs_daily,هو يفهم القاعدة,inni seera hubata
+om,om_0476,3,v,study,verbs_daily,هو يشرح الفكرة,inni yaada ibsa
+om,om_0477,3,v,study,verbs_daily,هو يبدأ المشروع,inni pirojektii jalqaba
+om,om_0478,3,v,study,verbs_daily,هو ينهي المهمة,inni hojii xumura
+om,om_0479,3,v,study,verbs_daily,هو ينظم وقته,inni yeroo isaa qindeessa
+om,om_0480,3,v,study,verbs_daily,هي تقرأ بوضوح,ishiin ifatti dubbisti
+om,om_0481,1,n,world,nature_weather,قمر,ji’a halkanii
+om,om_0487,2,n,world,nature_weather,ضباب,hurrii
+om,om_0488,2,n,world,nature_weather,قوس قزح,sabbaan waaqayyoo
+om,om_0489,3,n,world,nature_weather,مناخ معتدل,qilleensa madaalawaa
+om,om_0490,3,n,world,nature_weather,موارد طبيعية,qabeenya uumamaa
+om,om_0491,1,n,world,animals_plants,سمكة صغيرة,qurxummii xiqqoo
+om,om_0492,1,n,world,animals_plants,ورقة شجر,baala muka
+om,om_0494,2,n,world,animals_plants,غزال,bosonuu
+om,om_0495,2,n,world,animals_plants,فراشة,bilaacha
+om,om_0496,2,n,world,animals_plants,نحلة,kannisaa
+om,om_0498,2,n,world,animals_plants,نبات أخضر,biqiltuu magariisaa
+om,om_0502,1,n,world,transport_travel,حافلة,atoo
+om,om_0505,2,n,world,transport_travel,تذكرة,tikkeettii
+om,om_0512,1,n,world,city_directions,مستشفى,hospitaala
+om,om_0521,1,n,world,jobs_sports,عمل,hojii
+om,om_0522,1,n,world,jobs_sports,ممرض,neersii
+om,om_0523,1,n,world,jobs_sports,بناء,ijaaraa
+om,om_0525,2,n,world,jobs_sports,سباحة,daakicha
+om,om_0531,1,n,world,materials_shop,زجاج,qaruuraa
+om,om_0532,1,n,world,materials_shop,ورق مقوى,kaartoonii
+om,om_0536,2,n,world,materials_shop,ميزان,safartuu
+om,om_0537,2,n,world,materials_shop,تغليف,baabsuu
+om,om_0541,1,adj,home,colors,أحمر ناصع,diimaa ifaa guddaa
+om,om_0542,1,adj,home,colors,أزرق سماوي فاتح,cuqulisaa samii ifaa
+om,om_0543,2,adj,home,colors,أخضر زاهي,magariisa ifaa gaarii
+om,om_0544,2,adj,home,colors,أصفر ذهبي,keelloo warqee
+om,om_0545,2,adj,home,colors,برتقالي داكن,burtukaana dukkanaa
+om,om_0546,2,adj,home,colors,وردي داكن,roozii dukkanaa
+om,om_0547,2,adj,home,colors,بنفسجي فاتح,dhiilgee ifaa
+om,om_0548,2,adj,home,colors,بني متوسط,bunaa giddugaleessaa
+om,om_0549,3,adj,home,colors,رمادي داكن,daalacha dukkanaa
+om,om_0551,1,n,home,kitchen,صحن صغير,saanii xiqqoo
+om,om_0552,1,n,home,kitchen,شوكة صغيرة,shookaa xiqqoo
+om,om_0553,1,n,home,kitchen,كوب زجاجي صغير,xoofoo qaruuraa xiqqoo
+om,om_0554,2,n,home,kitchen,قدر كبير,distii guddaa
+om,om_0556,2,n,home,kitchen,إبريق ماء كبير,qodaa bishaanii guddaa
+om,om_0557,2,n,home,kitchen,مصفاة شاي,gingilchaa shaayii
+om,om_0558,2,n,home,kitchen,وعاء فواكه,qodaa fuduraa
+om,om_0559,3,n,home,kitchen,مقياس المطبخ الرقمي,safartuu nyaataa
+om,om_0560,3,n,home,kitchen,تنظيم المطبخ,qindeessuu kushinii
+om,om_0561,1,n,home,bathroom,صابون أبيض,saamunaa adii
+om,om_0562,1,n,home,bathroom,منشفة نظيفة,fooxaa qulqulluu
+om,om_0563,2,n,home,bathroom,حوض غسيل اليدين,qodaa harka itti dhiqatan
+om,om_0564,2,n,home,bathroom,فرشاة ناعمة,burushi lallaafaa
+om,om_0565,2,n,home,bathroom,مرآة حائط,daawwitii dallaa
+om,om_0566,2,n,home,bathroom,صنبور ماء,tuuboo dhiqannaa
+om,om_0567,3,n,home,bathroom,تهوية جيدة,qilleensa gaarii
+om,om_0568,3,n,home,bathroom,تنظيف الحمام,qulqulleessuu mana dhiqannaa
+om,om_0569,3,n,home,bathroom,أدوات النظافة,meeshaalee qulqullinaa
+om,om_0570,3,n,home,bathroom,عناية يومية,kununsa guyyaa guyyaan
+om,om_0571,1,n,home,bedroom,سرير نظيف,siree qulqulluu
+om,om_0572,1,n,home,bedroom,وسادة بيضاء,boraatii adii
+om,om_0573,2,n,home,bedroom,بطانية زرقاء,uffata ciisichaa cuqulisaa
+om,om_0574,2,n,home,bedroom,خزانة خشبية,saanduqa muka
+om,om_0575,2,n,home,bedroom,مصباح ليلي,ibsuu halkanii
+om,om_0576,2,n,home,bedroom,ملاءة قطنية,uffata siree jirbii
+om,om_0577,2,n,home,bedroom,مسند مريح,hirkata mijataa
+om,om_0578,3,n,home,bedroom,ترتيب الغرفة,qindeessuu kutaa ciisichaa
+om,om_0579,3,n,home,bedroom,هدوء الليل,tasgabbii halkanii
+om,om_0580,3,n,home,bedroom,راحة النوم,boqonnaa hirribaa
+om,om_0581,1,n,home,living,طاولة صغيرة,minjaala xiqqoo
+om,om_0582,1,n,home,living,كرسي مريح,teessuma mijataa
+om,om_0583,2,n,home,living,نافذة مفتوحة,foddaa banamaa
+om,om_0584,2,n,home,living,باب المنزل,balbala mana
+om,om_0586,2,n,home,living,ستارة ناعمة,golgaa lallaafaa
+om,om_0588,2,n,home,appliances,مروحة صغيرة,qilleensaa’oo xiqqoo
+om,om_0589,2,n,home,appliances,مصباح ساطع,ibsuu ifaa
+om,om_0590,2,n,home,garden_clean,شجرة مثمرة,muka fuduraa
+om,om_0591,3,n,home,living,تنسيق الغرفة,qindeessuu kutaa
+om,om_0592,3,n,home,living,هواء منعش,qilleensa haarawa
+om,om_0593,3,n,home,appliances,استخدام آمن,ittifayyadama nageenya qabu
+om,om_0595,3,n,home,garden_clean,حديقة نظيفة,iddoo biqiltuu qulqulluu
+om,om_0596,3,n,home,garden_clean,زراعة الأزهار,dhaabuu abaaboo
+om,om_0597,3,n,home,garden_clean,حماية الحديقة,eeggumsa iddoo biqiltuu
+om,om_0598,3,n,home,garden_clean,نظافة المنزل,qulqullina mana
+om,om_0599,3,n,home,garden_clean,ترتيب الحديقة,qindeessuu iddoo biqiltuu
+om,om_0600,3,n,home,garden_clean,عناية بالأشجار,kununsa mukaa
+om,om_0601,1,n,life,produce,تفاحة حمراء,appilii diimaa
+om,om_0602,1,n,life,produce,موز حلو,muuzii mi’aawaa
+om,om_0603,1,n,life,produce,برتقال حلو,burtukaana mi’aawaa
+om,om_0604,2,n,life,produce,بطاطس طازجة,dinnicha haarawa
+om,om_0605,2,n,life,produce,طماطم طازجة,timaatii haarawa
+om,om_0606,2,n,life,produce,بصل طازج,shunkurii haarawa
+om,om_0607,2,n,life,produce,جزر طازج,kaaroottii haarawa
+om,om_0608,3,n,life,produce,ذرة طازجة,boqqolloo haarawa
+om,om_0609,3,n,life,produce,زراعة صحية,qonna fayyaa qabu
+om,om_0610,3,n,life,produce,أهمية الفواكه,faayidaa fuduraa
+om,om_0611,1,n,life,food_drink,ماء نظيف,bishaan qulqulluu gaarii
+om,om_0612,1,n,life,food_drink,خبز طازج,daabboo haarawa
+om,om_0613,1,n,life,food_drink,حليب طازج,aannan haarawa
+om,om_0614,2,n,life,food_drink,حساء دافئ,maraqii ho’aa
+om,om_0615,2,n,life,food_drink,شاي بالنعناع,shaayii naanaa
+om,om_0616,2,n,life,food_drink,وجبة غداء,nyaata guyyaa
+om,om_0617,2,n,life,food_drink,وجبة عشاء,nyaata galgalaa
+om,om_0618,3,n,life,food_drink,تغذية سليمة,nyaata sirrii
+om,om_0619,3,n,life,food_drink,أهمية الماء,faayidaa bishaanii
+om,om_0620,3,n,life,food_drink,إعداد الطعام,qopheessuu nyaataa
+om,om_0621,1,n,life,spices_grains,أرز نظيف,ruuzii qulqulluu
+om,om_0622,1,n,life,spices_grains,ملح ناعم,soogidda lallaafaa
+om,om_0623,2,n,life,spices_grains,قمح نظيف,qamadii qulqulluu
+om,om_0624,2,n,life,spices_grains,عدس أحمر,misira diimaa
+om,om_0625,2,n,life,spices_grains,زنجبيل طازج,jinjibila haarawa
+om,om_0626,2,n,life,spices_grains,حبوب طازجة,midhaan haarawa
+om,om_0627,3,n,life,spices_grains,قيمة الحبوب,faayidaa midhaanii
+om,om_0628,3,n,life,spices_grains,حفظ الحبوب,eeggumsa midhaanii
+om,om_0629,3,n,life,spices_grains,نكهة طبيعية,dhandhama uumamaa
+om,om_0630,3,n,life,spices_grains,مكونات صحية,wantoota fayyaa qabu
+om,om_0631,1,n,life,clothing,قميص نظيف,kootii qulqulluu
+om,om_0632,1,n,life,clothing,حذاء نظيف,kophee qulqulluu
+om,om_0633,2,n,life,clothing,قبعة قطنية,kofoo jirbii
+om,om_0634,2,n,life,clothing,معطف دافئ,koottii ho’aa
+om,om_0635,2,n,life,clothing,ملابس نظيفة,uffata qulqulluu
+om,om_0636,2,n,life,clothing,جورب قطني,kaalsii jirbii
+om,om_0637,3,n,life,clothing,اختيار الملابس,filachuu uffataa
+om,om_0638,3,n,life,clothing,عناية بالملابس,kununsa uffataa
+om,om_0639,3,n,life,clothing,لباس مريح,uffata mijataa
+om,om_0640,3,n,life,clothing,مظهر مرتب,bifa qulqulluu
+om,om_0641,1,n,life,body_health,رأس سليم,mataa fayyaa qabu
+om,om_0642,1,n,life,body_health,يد نظيفة,harka qulqulluu
+om,om_0643,2,n,life,body_health,عين سليمة,ija fayyaa qabu
+om,om_0645,2,n,life,body_health,تنفس هادئ,hafuurfannaa tasgabbaa’aa
+om,om_0646,2,n,life,body_health,نوم مبكر,hirriba ganamaa
+om,om_0647,3,n,life,body_health,صحة الجسم,fayyaa qaamaa
+om,om_0648,3,n,life,body_health,متابعة الصحة,hordoffii fayyaa
+om,om_0649,3,n,life,body_health,نشاط صباحي,sochii ganamaa
+om,om_0650,3,n,life,body_health,توازن صحي,madaallii fayyaa
+om,om_0651,1,n,life,family_traits,أسرة سعيدة,maatii gammadaa
+om,om_0652,1,n,life,family_traits,صديق مخلص,hiriyyaa amanamaa
+om,om_0653,2,adj,life,family_traits,متعاون جداً,gargaaraa guddaa
+om,om_0654,2,adj,life,family_traits,منضبط جداً,naamusa qabeessa guddaa
+om,om_0655,2,adj,life,family_traits,محترم جداً,kabajaa qabu guddaa
+om,om_0656,2,adj,life,family_traits,طيب جداً,gaarii guddaa
+om,om_0657,3,n,life,family_traits,تعاون الأسرة,walta’iinsa maatii
+om,om_0658,3,adj,life,family_traits,حرص على العلم,fedhii barumsaa
+om,om_0659,3,adj,life,family_traits,ثقة بالنفس,amanamummaa ofii
+om,om_0660,3,adj,life,family_traits,اتزان الشخصية,madaallii amalaa
+om,om_0661,1,n,study,school,كتاب جديد,kitaaba haarawa
+om,om_0662,1,n,study,school,مدرسة قريبة,mana barumsaa dhihoo
+om,om_0663,2,n,study,school,قلم أزرق,qalama cuqulisaa
+om,om_0664,2,n,study,school,معلم ماهر,barsiisaa dandeettii qabu
+om,om_0665,2,n,study,school,طالب مجتهد,barataa cimaa
+om,om_0666,2,n,study,school,درس مفيد,barumsa faayidaa qabu
+om,om_0667,3,n,study,school,فهم المقروء,hubannoo dubbisuu
+om,om_0668,3,n,study,school,ملخص الدرس,cuunfaa barumsa
+om,om_0669,1,n,study,office_tech,حاسوب محمول,kompiitara socho’aa
+om,om_0670,1,n,study,office_tech,هاتف ذكي,bilbila hubannoo qabu
+om,om_0671,2,n,study,office_tech,رسالة واضحة,ergaa ifaa
+om,om_0672,2,n,study,office_tech,ملف منظم,faayilii qindaa’e
+om,om_0673,2,n,study,office_tech,شاشة واضحة,iskiriinii ifaa
+om,om_0674,3,n,study,office_tech,حفظ الملفات,eeggumsa faayilii
+om,om_0675,3,n,study,office_tech,إدارة الوقت,bulchiinsa yeroo
+om,om_0676,1,n,study,numbers_time,وقت مناسب,yeroo mijataa
+om,om_0677,1,n,study,numbers_time,يوم جديد,guyyaa haarawa
+om,om_0678,2,n,study,numbers_time,أسبوع دراسي,torban barumsaa
+om,om_0679,2,n,study,numbers_time,شهر جديد,ji’a haarawa
+om,om_0680,2,n,study,numbers_time,سنة جديدة,waggaa haarawa
+om,om_0681,3,n,study,numbers_time,تنظيم الجدول,qindeessuu sagantaa
+om,om_0682,3,n,study,numbers_time,استمرارية التعلم,itti fufinsa barumsaa
+om,om_0690,3,v,study,verbs_daily,نحن نتعلم بجد,nuti ciminaan baranna
+om,om_0691,3,v,study,verbs_daily,نحن ندرس يومياً,nuti guyyaa guyyaan baranna
+om,om_0692,3,v,study,verbs_daily,نحن نستمع جيداً,nuti sirriitti dhaggeeffanna
+om,om_0693,3,v,study,verbs_daily,نحن نتحدث بوضوح,nuti ifatti dubbanna
+om,om_0694,3,v,study,verbs_daily,نحن نأكل معاً,nuti walin nyaanna
+om,om_0696,3,v,study,verbs_daily,نحن نبدأ المشروع,nuti pirojektii jalqabna
+om,om_0697,3,v,study,verbs_daily,نحن ننهي المهمة,nuti hojii xumurra gaarii
+om,om_0699,3,v,study,verbs_daily,نحن نراجع الدرس,nuti barumsa irra deebina
+om,om_0701,3,v,study,verbs_daily,هو قرأ أمس,inni kaleessa dubbiseera
+om,om_0702,3,v,study,verbs_daily,هو سيقرأ غداً,inni bor dubbisa
+om,om_0704,3,v,study,verbs_daily,هو كتب رسالة,inni ergaa barreesseera
+om,om_0705,3,v,study,verbs_daily,هو يأكل ببطء,inni suuta nyaata
+om,om_0706,3,v,study,verbs_daily,هو يشرب الماء,inni bishaan dhuga
+om,om_0707,3,v,study,verbs_daily,هو ينام مبكراً,inni ganama rafa
+om,om_0708,3,v,study,verbs_daily,هو يتذكر بوضوح,inni ifatti yaadata
+om,om_0709,3,v,study,verbs_daily,هي تكتب بوضوح,ishiin ifatti barreessiti
+om,om_0710,3,v,study,verbs_daily,هي تدرس يومياً,ishiin guyyaa guyyaan baratti
+om,om_0711,3,v,study,verbs_daily,هي تستمع جيداً,ishiin sirriitti dhaggeeffatti
+om,om_0712,3,v,study,verbs_daily,هي تتحدث بوضوح,ishiin ifatti dubbatti
+om,om_0713,3,v,study,verbs_daily,هي تذهب مبكراً,ishiin ganama deemti
+om,om_0714,3,v,study,verbs_daily,هي تساعد الآخرين,ishiin namoota gargaarti
+om,om_0715,1,n,world,nature_weather,شمس دافئة,biiftuu ho’aa
+om,om_0716,1,n,world,nature_weather,سماء صافية,samii ifaa
+om,om_0717,1,n,world,animals_plants,طائر جميل,simbira bareedaa
+om,om_0718,1,n,world,animals_plants,كلب وفي,sareedaa amanamaa
+om,om_0719,1,n,world,transport_travel,سيارة نظيفة,konkolaataa qulqulluu
+om,om_0720,1,n,world,transport_travel,قطار حديث,baabura haarawa
+om,om_0721,1,n,world,city_directions,شارع واسع,daandii bal’aa
+om,om_0722,1,n,world,city_directions,مدينة جميلة,magaalaa bareedaa
+om,om_0723,1,n,world,jobs_sports,طبيب مخلص,doktora amanamaa
+om,om_0724,2,n,world,nature_weather,نسيم لطيف,qilleensa gaarii ganamaa
+om,om_0725,2,n,world,nature_weather,طقس صافي,haala qilleensaa ifaa
+om,om_0726,2,n,world,nature_weather,بحر واسع,garba bal’aa
+om,om_0727,2,n,world,nature_weather,جبل مرتفع,gaara ol’aanaa
+om,om_0728,2,n,world,animals_plants,غابة كثيفة,bosona furdaa
+om,om_0729,2,n,world,animals_plants,نبات مفيد,biqiltuu faayidaa qabu
+om,om_0730,2,n,world,animals_plants,بيئة مائية,naannoo bishaanii
+om,om_0731,2,n,world,animals_plants,زهرة صفراء,abaaboo keelloo
+om,om_0732,2,n,world,transport_travel,حقيبة سفر خفيفة,boorsaa imalaa salphaa
+om,om_0733,2,n,world,transport_travel,رحلة مريحة,imala mijataa
+om,om_0734,2,n,world,transport_travel,محطة القطار الرئيسية,buufata baaburaa guddaa
+om,om_0735,2,n,world,transport_travel,مقعد مريح,teessuma imaltootaa mijataa
+om,om_0736,2,n,world,city_directions,حديقة عامة نظيفة,iddoo bashannanaa qulqulluu
+om,om_0738,2,n,world,city_directions,اتجاه الجنوب,kallattii kibbaa
+om,om_0739,2,n,world,city_directions,محطة الحافلات القريبة,buufata atoo dhihoo
+om,om_0740,2,n,world,jobs_sports,عمل تعاوني,hojii walta’iinsaa
+om,om_0741,2,n,world,jobs_sports,تدريب بدني,leenjii qaamaa
+om,om_0742,2,n,world,jobs_sports,مهندس بارع,injinara dandeettii qabu
+om,om_0743,2,n,world,jobs_sports,سباق سريع,dorgommii fiigichaa saffisaa
+om,om_0744,2,n,world,materials_shop,مواد خام طبيعية,meeshaalee dheedhii uumamaa
+om,om_0745,2,n,world,materials_shop,سعر عادل,gatii sirrii
+om,om_0746,2,n,world,materials_shop,ميزان دقيق,safartuu sirrii
+om,om_0747,2,n,world,materials_shop,تغليف نظيف,baabsuu qulqulluu
+om,om_0748,3,n,world,nature_weather,تغير الفصول السنوي,jijjiirama yeroo waggaa
+om,om_0749,3,n,world,nature_weather,صيانة البيئة,kununsa naannoo
+om,om_0750,3,n,world,nature_weather,نور النهار,ifa guyyaa ifaa
+om,om_0751,3,n,world,nature_weather,شاطئ رملي,qarqara cirrachaa bareedaa
+om,om_0752,3,n,world,animals_plants,توازن الطبيعة,madaallii uumamaa guutuu
+om,om_0753,3,n,world,animals_plants,بيئة طبيعية,naannoo uumamaa
+om,om_0754,3,n,world,animals_plants,أشجار خضراء,muka magariisaa guddaa
+om,om_0755,3,n,world,animals_plants,نباتات موسمية مفيدة,biqiltuu yeroo gaarii
+om,om_0756,3,n,world,transport_travel,وسيلة نقل آمنة,meeshaa geejjibaa nageenya qabu
+om,om_0757,3,n,world,transport_travel,إعداد الرحلة,qopheessuu imalaa
+om,om_0758,3,n,world,transport_travel,أمان المسافر,nageenya imaltootaa
+om,om_0759,3,n,world,transport_travel,طريق مباشر,daandii qajeelaa kallattii
+om,om_0760,3,n,world,city_directions,تنظيم المدينة,qindeessuu magaalaa
+om,om_0761,3,n,world,city_directions,لافتات واضحة,mallattoo ifaa gaarii
+om,om_0762,3,n,world,city_directions,حي سكني هادئ,naannoo jireenyaa tasgabbaa’aa
+om,om_0763,3,n,world,city_directions,ممر مشاة آمن,daandii miilaa nageenya qabu
+om,om_0764,3,n,world,jobs_sports,تنمية المهارات,guddina dandeettii namaa
+om,om_0765,3,n,world,jobs_sports,صحة بدنية,fayyaa qaamaa gaarii
+om,om_0766,3,n,world,jobs_sports,أخلاق رياضية,amala ispoortii gaarii
+om,om_0767,3,n,world,jobs_sports,تخصص علمي,barumsa saayinsii
+om,om_0768,3,n,world,materials_shop,معايير الجودة,sadarkaa qulqullinaa gaarii
+om,om_0769,3,n,world,materials_shop,حساب الكمية,herrega baay’inaa
+om,om_0770,3,n,world,materials_shop,وحدة قياس دقيقة,safartuu sirrii tokkoo
+om,om_0771,3,n,world,materials_shop,تخزين المنتجات,kuusuu oomishaa
+om,om_0772,3,n,world,materials_shop,دقة القياس العالية,sirrummaa safartuu ol’aanaa
+om,om_0773,3,n,world,materials_shop,مواد عالية المتانة,meeshaalee jajjabaa gaarii
+om,om_0777,2,n,home,kitchen,ملعقة نظيفة,falana qulqulluu
+om,om_0778,2,n,life,food_drink,خبز دافئ,daabboo ho’aa
+om,om_0779,3,n,study,school,قراءة يومية,dubbisuu guyyaa guyyaan
+om,om_0780,3,n,world,nature_weather,حفظ المياه,eeggumsa bishaanii
+om,om_0781,1,adj,home,colors,أحمر قاتم,diimaa baay’ee dukkanaa
+om,om_0782,1,adj,home,colors,أزرق بحري,cuqulisaa garbaa
+om,om_0783,2,adj,home,colors,أخضر غامق,magariisa baay’ee dukkanaa
+om,om_0784,2,adj,home,colors,أصفر ليموني,keelloo loomii
+om,om_0785,3,adj,home,colors,تناسق الألوان,walgituu halluuwwanii
+om,om_0786,1,n,home,kitchen,كأس ماء نظيف,xoofoo bishaanii qulqulluu
+om,om_0787,1,n,home,kitchen,ملعقة شاي,falana shaayii
+om,om_0788,2,n,home,kitchen,قدر طبخ صغير,distii xiqqoo
+om,om_0789,2,n,home,kitchen,لوح خشبي للمطبخ,gabatee muka kushinii
+om,om_0790,3,n,home,kitchen,سلامة المطبخ,nageenya kushinii
+om,om_0791,1,n,home,bathroom,صابون نظيف,saamunaa qulqulluu
+om,om_0792,2,n,home,bathroom,منشفة يد صغيرة,fooxaa harka xiqqoo
+om,om_0793,2,n,home,bathroom,فرشاة نظيفة,burushi qulqulluu
+om,om_0794,3,n,home,bathroom,صيانة الحمام,kununsa mana dhiqannaa
+om,om_0795,3,n,home,bathroom,قواعد النظافة,seera qulqullinaa
+om,om_0796,1,n,home,bedroom,سرير مريح,siree mijataa
+om,om_0798,2,n,home,bedroom,بطانية خفيفة,uffata ciisichaa salphaa
+om,om_0799,3,n,home,bedroom,بيئة نوم هادئة,naannoo hirribaa tasgabbaa’aa
+om,om_0800,3,n,home,bedroom,انتظام النوم,sirna hirribaa
+om,om_0801,1,n,home,living,طاولة خشبية صغيرة,minjaala muka xiqqoo
+om,om_0802,1,n,home,living,كرسي خشبي مريح,teessuma muka mijataa
+om,om_0803,2,n,home,living,نافذة نظيفة,foddaa qulqulluu
+om,om_0804,2,n,home,appliances,ثلاجة نظيفة,qabbaneessituu qulqulluu
+om,om_0805,2,n,home,appliances,موقد نظيف,ibidda elektirikii qulqulluu
+om,om_0806,2,n,home,garden_clean,شجرة ظليلة,muka gaaddisaa gaarii
+om,om_0807,3,n,home,living,راحة الجلوس,boqonnaa teessumaa
+om,om_0808,3,n,home,appliances,ترشيد الاستهلاك,qubsuu ittifayyadamaa
+om,om_0809,3,n,home,garden_clean,تنظيف الحديقة,qulqulleessuu iddoo biqiltuu
+om,om_0810,3,n,home,garden_clean,زراعة الأشجار المثمرة,dhaabuu muka fuduraa
+om,om_0811,1,n,life,produce,تفاحة لذيذة,appilii mi’aawaa
+om,om_0812,1,n,life,produce,موز أصفر,muuzii keelloo
+om,om_0813,2,n,life,produce,برتقال طازج,burtukaana haarawa
+om,om_0814,3,n,life,produce,تنوع المحاصيل,gosa oomishaa
+om,om_0815,3,n,life,produce,إنتاج زراعي,oomisha qonnaa
+om,om_0816,1,n,life,food_drink,ماء عذب,bishaan mi’aawaa
+om,om_0817,1,n,life,food_drink,خبز شهي,daabboo mi’aawaa
+om,om_0818,2,n,life,food_drink,حليب ساخن,aannan ho’aa
+om,om_0819,3,n,life,food_drink,وجبة صباحية,nyaata ganamaa
+om,om_0820,3,n,life,food_drink,عادات الأكل الصحية,amala nyaata fayyaa qabu
+om,om_0821,1,n,life,spices_grains,أرز مسلوق,ruuzii affeelame
+om,om_0822,2,n,life,spices_grains,ملح نقي,soogidda qulqulluu
+om,om_0823,3,n,life,spices_grains,حبوب مغذية,midhaan nyaataa gaarii
+om,om_0824,3,n,life,spices_grains,تحضير التوابل,qopheessuu mi’eessaa
+om,om_0825,1,n,life,clothing,قميص مريح,kootii mijataa
+om,om_0826,2,n,life,clothing,حذاء خفيف,kophee salphaa
+om,om_0827,3,n,life,clothing,ملابس ملائمة,uffata sirrii gaarii
+om,om_0828,3,n,life,clothing,حفظ الملابس,eeggumsa uffataa
+om,om_0829,1,n,life,body_health,يد سليمة,harka fayyaa qabu
+om,om_0830,2,n,life,body_health,جسم نشيط,qaama dammaaqaa
+om,om_0831,3,n,life,body_health,وقاية صحية,ittisa fayyaa
+om,om_0832,3,n,life,body_health,راحة الجسد,boqonnaa qaamaa
+om,om_0833,1,n,life,family_traits,أخ كريم,obboleessa arjaa
+om,om_0834,1,n,life,family_traits,أخت طيبة,obboleettii gaarii
+om,om_0835,2,adj,life,family_traits,متعاون مع الجميع,gargaaraa hunda
+om,om_0836,2,adj,life,family_traits,منضبط في عمله,naamusa hojii qabu
+om,om_0837,3,n,life,family_traits,تضامن الأسرة,tokkummaa maatii
+om,om_0838,3,adj,life,family_traits,مثابرة في التعلم,cimina barumsaa
+om,om_0839,3,adj,life,family_traits,أمانة الصديق,amanamummaa hiriyyaa
+om,om_0840,3,adj,life,family_traits,توازن الحياة,madaallii jireenyaa
+om,om_0841,1,n,study,school,كتاب دراسي,kitaaba barumsaa
+om,om_0842,1,n,study,school,قلم كتابة,qalama barreessaa
+om,om_0843,2,n,study,school,معلم مخلص,barsiisaa amanamaa
+om,om_0844,2,n,study,school,طالب متفوق,barataa gaarii
+om,om_0845,3,n,study,school,مهارات الدراسة,dandeettii barumsaa
+om,om_0846,3,n,study,school,مراجعة منتظمة,irra deebii sirrii
+om,om_0847,1,n,study,office_tech,حاسوب مكتبي,kompiitara waajjiraa
+om,om_0848,2,n,study,office_tech,رسالة إلكترونية,ergaa dijitaalaa
+om,om_0849,3,n,study,office_tech,ترتيب البيانات,qindeessuu odeeffannoo
+om,om_0850,3,n,study,office_tech,أمن المعلومات,nageenya odeeffannoo
+om,om_0851,1,n,study,numbers_time,ساعة واحدة,sa’aatii tokko
+om,om_0852,2,n,study,numbers_time,أسبوع كامل,torban guutuu
+om,om_0853,3,n,study,numbers_time,توزيع الوقت,hiruu yeroo
+om,om_0854,3,n,study,numbers_time,التزام بالموعد,eeggumsa yeroo
+om,om_0855,2,v,study,core_verbs,يراجع,irra deebi’uu
+om,om_0856,2,v,study,core_verbs,يخطط,karoorsuu
+om,om_0857,2,v,study,core_verbs,يطور,guddina kennuu
+om,om_0858,3,v,study,core_verbs,يحفظ الدرس,yaadatti qabachuu
+om,om_0859,3,v,study,core_verbs,يشارك المعرفة,beekumsa qooduu
+om,om_0860,3,v,study,verbs_daily,نحن نقرأ بانتظام,nuti yeroo hundaa dubbisna
+om,om_0861,3,v,study,verbs_daily,نحن نكتب بانتظام,nuti yeroo hundaa barreessina
+om,om_0862,3,v,study,verbs_daily,نحن ندرس بانتظام,nuti yeroo hundaa baranna
+om,om_0863,3,v,study,verbs_daily,نحن نستمع بوضوح,nuti ifatti dhaggeeffanna
+om,om_0864,3,v,study,verbs_daily,نحن نتحدث بوضوح تام,nuti ifatti guddaa dubbanna
+om,om_0865,3,v,study,verbs_daily,نحن نذهب مبكرين,nuti ganama deemna gaarii
+om,om_0866,3,v,study,verbs_daily,نحن نساعد أصدقاءنا,nuti hiriyyoota keenya gargaarra
+om,om_0867,3,v,study,verbs_daily,نحن نفهم القاعدة,nuti seera hubanna gaarii
+om,om_0868,3,v,study,verbs_daily,هو يقرأ بانتظام,inni yeroo hundaa dubbisa
+om,om_0869,3,v,study,verbs_daily,هو يكتب بانتظام,inni yeroo hundaa barreessa
+om,om_0870,3,v,study,verbs_daily,هو يفهم الدرس جيداً,inni barumsa gaariitti hubata
+om,om_0871,3,v,study,verbs_daily,هو يتذكر القاعدة,inni seera yaadata
+om,om_0874,3,v,study,verbs_daily,هي تفهم الدرس,ishiin barumsa hubatti
+om,om_0875,3,v,study,verbs_daily,هي تنظم وقتها,ishiin yeroo ishee qindeessiti
+om,om_0876,1,n,world,nature_weather,شمس الصباح,biiftuu ganamaa
+om,om_0877,1,n,world,nature_weather,سماء الربيع,samii arfaasaa
+om,om_0878,2,n,world,nature_weather,بحر صافٍ,garba qulqulluu
+om,om_0879,3,n,world,nature_weather,استدامة البيئة,eeggumsa naannoo itti fufaa
+om,om_0880,1,n,world,animals_plants,طائر مغرد,simbira gaarii
+om,om_0881,2,n,world,animals_plants,شجرة خضراء,muka magariisaa
+om,om_0882,3,n,world,animals_plants,حماية الغابات,eeggumsa bosonaa
+om,om_0883,1,n,world,transport_travel,سيارة سريعة,konkolaataa saffisaa
+om,om_0885,3,n,world,transport_travel,تنظيم السفر,qindeessuu imalaa
+om,om_0886,1,n,world,city_directions,مدينة نظيفة,magaalaa qulqulluu
+om,om_0887,2,n,world,city_directions,شارع مستقيم,daandii qajeelaa guddaa
+om,om_0888,3,n,world,city_directions,تنمية المدينة,guddina magaalaa
+om,om_0889,1,n,world,jobs_sports,طبيب بارع,doktora gaarii
+om,om_0890,2,n,world,jobs_sports,مهندس ماهر,injinara gaarii
+om,om_0891,2,n,world,jobs_sports,رياضة مفيدة,ispoortii faayidaa qabu
+om,om_0892,3,n,world,jobs_sports,إتقان العمل,hojii gaarii hojjechuu
+om,om_0893,3,n,world,jobs_sports,صحة الرياضيين,fayyaa ispoortii
+om,om_0894,1,n,world,materials_shop,صندوق نظيف,saanduqa qulqulluu
+om,om_0895,2,n,world,materials_shop,متجر كبير,suuqii guddaa
+om,om_0897,2,n,world,materials_shop,ميزان إلكتروني,safartuu dijitaalaa
+om,om_0898,3,n,world,materials_shop,جودة المنتجات,qulqullina oomishaa
+om,om_0899,3,n,world,materials_shop,إدارة المخزون,bulchiinsa kuusaa
+om,om_0900,3,n,world,materials_shop,مواد خام نقية,meeshaalee dheedhii qulqulluu

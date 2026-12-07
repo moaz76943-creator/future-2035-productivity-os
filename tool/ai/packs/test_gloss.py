@@ -296,5 +296,66 @@ class SpotcheckTest(unittest.TestCase):
         self.assertEqual(rows['a.b.k'], {'word': 'kitab', 'en': 'book', 'ar': 'كتاب'})
 
 
+class ListsTest(unittest.TestCase):
+    def setUp(self):
+        import csv
+        import os
+        import tempfile
+        self.src, self.root = tempfile.mkdtemp(), tempfile.mkdtemp()
+        os.makedirs(os.path.join(self.src, 'packs', 'candidates'))
+        rows = [('xx_1', 'home', 'kitchen', 'ملعقة', 'kaşık'), ('xx_2', 'home', 'kitchen', 'شوكة', 'çatal'),
+                ('xx_3', 'home', 'kitchen', 'سكين', 'bıçak'), ('xx_4', 'verbs', 'past', 'ذهب', 'gitti')]
+        with open(os.path.join(self.src, 'packs', 'candidates', 'tr.csv'), 'w', encoding='utf-8', newline='') as f:
+            w = csv.writer(f)
+            w.writerow(['lang', 'id', 'lvl', 'pos', 'main', 'sub', 'ar', 'target'])
+            for i, m, s, ar, word in rows:
+                w.writerow(['tr', i, '1', 'n', m, s, ar, word])
+        outer = self
+        self.pack = {'lang': 'tr', 'names': {}, 'items': {'home.kitchen.spoon': 'kaşık'}}
+
+        class Fake:
+            src, root, lines = outer.src, outer.root, []
+            by_ar = {'home.kitchen': {'شوكة': 'home.kitchen.fork'}}
+
+            def load_pack(self, code):
+                return outer.pack
+
+            def save_pack(self, code, pack):
+                outer.pack = pack
+
+            def critic(self, task, items, by):
+                return {'xx_3'}
+
+            def time_left(self):
+                return True
+
+            def log(self, m):
+                self.lines.append(m)
+        self.agent = Fake()
+
+    def test_reviewed_words_enter_duplicates_and_rejected_do_not(self):
+        import lists
+        n = lists.run(self.agent, {'code': 'tr', 'english': 'Turkish'})
+        items = self.pack['items']
+        self.assertEqual(n, 2)
+        self.assertEqual(items['home.kitchen.fork'], 'çatal')       # became the shared concept
+        self.assertEqual(items['verbs.past.xx_4'], 'gitti')          # the conjugation section
+        self.assertNotIn('bıçak', items.values())                   # rejected by the reviewer
+        self.assertEqual(list(items.values()).count('kaşık'), 1)    # the duplicate was not added
+        self.assertEqual(self.pack['ar']['verbs.past.xx_4'], 'ذهب')
+        self.assertEqual(lists.pending(self.agent, 'tr'), [])   # nothing is reviewed twice
+        import os
+        self.assertTrue(os.path.exists(os.path.join(self.root, 'packs', 'quarantine', 'tr.json')))
+
+    def test_make_candidates_routes_tense_sentences_and_filters_padding(self):
+        import make_candidates as mc
+        self.assertEqual(mc.route({'main': 'study', 'sub': 'core_verbs', 'ar': 'يتعلم لغة جديدة ماضٍ جمع'}),
+                         ('verbs', 'past', 'يتعلم لغة جديدة'))
+        self.assertEqual(mc.route({'main': 'x', 'sub': 'verb_conjugation', 'ar': 'يشرح'}), ('study', 'verbs_daily', 'يشرح'))
+        self.assertTrue(mc.leak('fa', 'من ہم'))
+        self.assertTrue(mc.leak('ro', 'măr roșu dulce nou'))
+        self.assertFalse(mc.leak('ro', 'măr roșu'))
+
+
 if __name__ == '__main__':
     unittest.main()

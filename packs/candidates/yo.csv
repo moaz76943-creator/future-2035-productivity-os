@@ -1,0 +1,625 @@
+lang,id,lvl,pos,main,sub,ar,target
+yo,yo_0242,1,n,life,produce,موزة,ọgẹdẹ
+yo,yo_0243,1,n,life,produce,عنب,eso ajara
+yo,yo_0244,1,n,life,produce,بطيخ,elegede omi
+yo,yo_0245,1,n,life,produce,فراولة,sitiroberi
+yo,yo_0246,1,n,life,produce,ليمون,ọrombo wewe
+yo,yo_0248,1,n,life,produce,بطاطس,ọdunkun
+yo,yo_0249,1,n,life,produce,جزر,karọọti
+yo,yo_0251,1,n,life,produce,خيار,kukumba
+yo,yo_0252,1,n,life,produce,ثوم,ayu
+yo,yo_0253,1,n,life,produce,خس,lẹtọọsi
+yo,yo_0254,1,n,life,produce,ذرة,agbado
+yo,yo_0255,1,n,life,produce,كمثرى,pia
+yo,yo_0256,1,n,life,produce,خوخ,pisi
+yo,yo_0257,2,n,life,produce,برتقال فاكهة,ọrombo
+yo,yo_0259,2,n,life,produce,أناناس,ọpẹ oyinbo
+yo,yo_0260,2,n,life,produce,كرز,ṣẹri
+yo,yo_0261,2,n,life,produce,مشمش,apirikooti
+yo,yo_0262,2,n,life,produce,تين,ọpọtọ
+yo,yo_0263,2,n,life,produce,رمان,pọmegiraneti
+yo,yo_0264,2,n,life,produce,يوسفي,tangirini
+yo,yo_0265,2,n,life,produce,فلفل حلو,ata rodo
+yo,yo_0266,2,n,life,produce,سبانخ,ẹfọ tẹtẹ
+yo,yo_0269,2,n,life,produce,كوسا,sukuwashi
+yo,yo_0270,2,n,life,produce,ليمون أخضر,ọrombo kikan
+yo,yo_0271,3,n,life,produce,بروكلي,burọkọli
+yo,yo_0272,3,n,life,produce,قرنبيط,kọliflawa
+yo,yo_0274,3,n,life,produce,كرفس,seleri
+yo,yo_0275,3,n,life,produce,شمام,mẹlọọni
+yo,yo_0276,3,n,life,produce,كيوي,kiiwi
+yo,yo_0277,3,n,life,produce,توت أزرق,bulubẹri
+yo,yo_0278,3,n,life,produce,توت العليق,rasibẹri
+yo,yo_0280,3,n,life,produce,أفوكادو,pia oyinbo
+yo,yo_0283,1,n,life,food_drink,حليب,witi
+yo,yo_0286,1,n,life,food_drink,زبدة,bọta
+yo,yo_0290,1,n,life,food_drink,عصير,oje eso
+yo,yo_0291,1,n,life,food_drink,دجاج,ẹran adiye
+yo,yo_0293,1,n,life,food_drink,لحم بقر,ẹran malu
+yo,yo_0295,1,n,life,food_drink,كعكة,akara oyinbo
+yo,yo_0296,2,n,life,food_drink,زبادي,yọgọọti
+yo,yo_0297,2,n,life,food_drink,مربى,jamu eso
+yo,yo_0299,2,n,life,food_drink,شطيرة,sanwiisi
+yo,yo_0300,2,n,life,food_drink,بسكويت,bisikiiti
+yo,yo_0301,2,n,life,food_drink,مثلجات,aisikiriimu
+yo,yo_0302,2,n,life,food_drink,لحم ضأن,ẹran agutan
+yo,yo_0303,2,n,life,food_drink,فطيرة,paii
+yo,yo_0304,2,n,life,food_drink,فطور,ounjẹ owurọ
+yo,yo_0306,2,n,life,food_drink,عشاء,ounjẹ alẹ
+yo,yo_0307,2,n,life,food_drink,عصير برتقال,oje ọrombo
+yo,yo_0308,2,n,life,food_drink,عصير تفاح,oje apulu
+yo,yo_0309,2,n,life,food_drink,خبز محمص,burẹdi sisun
+yo,yo_0310,3,n,life,food_drink,وجبة خفيفة,ipanu
+yo,yo_0311,3,n,life,food_drink,حساء مرق,omi ọbẹ
+yo,yo_0312,3,n,life,food_drink,عجينة,ẹmu iyẹfun
+yo,yo_0313,3,n,life,food_drink,شاي أعشاب,tii eweko
+yo,yo_0314,3,n,life,food_drink,لحم ديك رومي,ẹran tolọtolo
+yo,yo_0315,3,n,life,food_drink,شوكولاتة ساخنة,ṣokolẹẹti gbigbona
+yo,yo_0316,3,n,life,food_drink,كعكة صغيرة,akara kekere
+yo,yo_0317,3,n,life,food_drink,فطيرة فاكهة,paii eso
+yo,yo_0318,3,n,life,food_drink,شراب فاكهة,ohun mimu eso
+yo,yo_0320,1,n,life,spices_grains,أرز,irẹsi
+yo,yo_0322,1,n,life,spices_grains,سكر,ṣuga
+yo,yo_0323,1,n,life,spices_grains,دقيق,iyẹfun
+yo,yo_0324,1,n,life,spices_grains,فلفل أسود,ata dudu
+yo,yo_0325,1,n,life,spices_grains,قمح,alikaama
+yo,yo_0327,2,n,life,spices_grains,عدس,lẹntili
+yo,yo_0328,2,n,life,spices_grains,حمص,ẹwa cikii
+yo,yo_0329,2,n,life,spices_grains,شوفان,ootsi
+yo,yo_0330,2,n,life,spices_grains,شعير,baali
+yo,yo_0331,2,n,life,spices_grains,قرفة,sinamọọnu
+yo,yo_0332,2,n,life,spices_grains,كمون,kẹmini
+yo,yo_0333,2,n,life,spices_grains,نعناع,minti
+yo,yo_0334,2,n,life,spices_grains,زعتر,taimu
+yo,yo_0335,2,n,life,spices_grains,زنجبيل,ataalẹ
+yo,yo_0336,2,n,life,spices_grains,سمسم,ekuku
+yo,yo_0337,2,n,life,spices_grains,لوز,amọọndi
+yo,yo_0338,2,n,life,spices_grains,جوز,awusa
+yo,yo_0339,2,n,life,spices_grains,زيت نباتي,epo ọgbin
+yo,yo_0340,2,n,life,spices_grains,زيت زيتون,epo olifi
+yo,yo_0341,2,n,life,spices_grains,خل طبيعي,kikan
+yo,yo_0342,2,n,life,spices_grains,بندق,heisilinọọti
+yo,yo_0343,2,n,life,spices_grains,فستق,pisitaṣio
+yo,yo_0344,3,n,life,spices_grains,كركم,kọọkuma
+yo,yo_0345,3,n,life,spices_grains,هيل,kadanimọọmu
+yo,yo_0346,3,n,life,spices_grains,قرنفل,kanafuru
+yo,yo_0347,3,n,life,spices_grains,كزبرة,kọrianda
+yo,yo_0348,3,n,life,spices_grains,بقدونس,pasili
+yo,yo_0349,3,n,life,spices_grains,ريحان,ẹfirin
+yo,yo_0350,3,n,life,spices_grains,إكليل الجبل,rosimari
+yo,yo_0351,3,n,life,spices_grains,كمون أسود,kẹmini dudu
+yo,yo_0352,3,n,life,spices_grains,بذور عباد الشمس,irugbin sunflower
+yo,yo_0353,3,n,life,spices_grains,بذور الكتان,irugbin lẹẹsi
+yo,yo_0354,3,n,life,spices_grains,نشاء,sitasi
+yo,yo_0355,3,n,life,spices_grains,خميرة,iwukara
+yo,yo_0356,1,n,life,clothing,قميص,ẹwu
+yo,yo_0357,1,n,life,clothing,بنطال,ṣokoto
+yo,yo_0359,1,n,life,clothing,جورب,ibọsẹ
+yo,yo_0360,1,n,life,clothing,معطف,ẹwu igba otutu
+yo,yo_0361,1,n,life,clothing,سترة,jakẹẹti
+yo,yo_0363,1,n,life,clothing,فستان,aṣọ obinrin
+yo,yo_0364,1,n,life,clothing,تنورة,sikẹẹti
+yo,yo_0365,1,n,life,clothing,حزام,igbanu
+yo,yo_0367,1,n,life,clothing,نظارات,gilaasi oju
+yo,yo_0368,2,n,life,clothing,كنزة صوفية,suwẹta
+yo,yo_0369,2,n,life,clothing,وشاح,ibori ọrun
+yo,yo_0370,2,n,life,clothing,قفازات,ibọwọ
+yo,yo_0371,2,n,life,clothing,حذاء رياضي,bata ere idaraya
+yo,yo_0372,2,n,life,clothing,حذاء طويل,bata gigun
+yo,yo_0373,2,n,life,clothing,صندل,bata rirọ
+yo,yo_0374,2,n,life,clothing,خف منزلي,bata inu ile
+yo,yo_0375,2,n,life,clothing,بدلة رسمية,aṣọ aṣa
+yo,yo_0376,2,n,life,clothing,ربطة عنق,tai ọrun
+yo,yo_0377,2,n,life,clothing,ملابس نوم,aṣọ isun
+yo,yo_0378,2,n,life,clothing,جيب,apo ẹwu
+yo,yo_0379,2,n,life,clothing,زر,bọtini ẹwu
+yo,yo_0380,2,n,life,clothing,قميص قطني,tiṣaaṣi
+yo,yo_0381,2,n,life,clothing,سترة رياضية,ẹwu idaraya
+yo,yo_0382,2,n,life,clothing,قبعة صوفية,fila otutu
+yo,yo_0383,2,n,life,clothing,جوارب طويلة,ibọsẹ gigun
+yo,yo_0384,3,n,life,clothing,سحاب,sipu
+yo,yo_0385,3,n,life,clothing,ياقة,ọrun ẹwu
+yo,yo_0386,3,n,life,clothing,كم القميص,apa ẹwu
+yo,yo_0388,3,n,life,clothing,معطف مطر,ẹwu ojo
+yo,yo_0389,3,n,life,clothing,سترة صوفية مفتوحة,kadiigani
+yo,yo_0390,3,n,life,clothing,حقيبة يد,apo ọwọ
+yo,yo_0391,3,n,life,clothing,حقيبة كتف,apo ejika
+yo,yo_0392,3,n,life,clothing,نظارة شمسية,gilaasi oorun
+yo,yo_0393,3,n,life,clothing,بطانة معطف,aṣọ inu ẹwu
+yo,yo_0394,3,n,life,clothing,خياطة,ranṣẹ
+yo,yo_0398,1,n,life,body_health,عين,oju ara
+yo,yo_0399,1,n,life,body_health,أذن,eti
+yo,yo_0400,1,n,life,body_health,أنف,imu
+yo,yo_0405,1,n,life,body_health,إصبع,ika ọwọ
+yo,yo_0407,1,n,life,body_health,ساق,ẹsẹ
+yo,yo_0408,1,n,life,body_health,قدم,atẹlẹsẹ
+yo,yo_0410,1,n,life,body_health,صحة,ilera
+yo,yo_0411,1,n,life,body_health,دواء,oogun
+yo,yo_0413,2,n,life,body_health,كتف,ejika
+yo,yo_0414,2,n,life,body_health,ظهر,ẹhin
+yo,yo_0416,2,n,life,body_health,معدة,ikun
+yo,yo_0417,2,n,life,body_health,لسان,ahọn
+yo,yo_0418,2,n,life,body_health,جبين,iwaju ori
+yo,yo_0419,2,n,life,body_health,كوع,igbonwọ
+yo,yo_0420,2,n,life,body_health,معصم,ọrun ọwọ
+yo,yo_0421,2,n,life,body_health,كاحل,kokosẹ
+yo,yo_0424,2,n,life,body_health,صداع,efori
+yo,yo_0425,2,n,life,body_health,إصبع القدم,ika ẹsẹ
+yo,yo_0427,3,n,life,body_health,فيتامين,fitamini
+yo,yo_0428,3,n,life,body_health,مناعة,agbara ajesara
+yo,yo_0429,3,n,life,body_health,نوم هانئ,oorun didun
+yo,yo_0430,3,n,life,body_health,راحة,isinmi
+yo,yo_0431,3,n,life,body_health,تنفس,mimi
+yo,yo_0432,3,n,life,body_health,شفاء,iwosan
+yo,yo_0433,3,n,life,body_health,فحص طبي,ayẹwo ilera
+yo,yo_0434,3,n,life,body_health,حاسة البصر,agbara iran
+yo,yo_0435,3,n,life,body_health,حاسة السمع,agbara igbọran
+yo,yo_0436,1,n,life,family_traits,عائلة,ẹbi
+yo,yo_0437,1,n,life,family_traits,أب,baba
+yo,yo_0438,1,n,life,family_traits,أم,mama
+yo,yo_0439,1,n,life,family_traits,أخ,ẹgbọn okunrin
+yo,yo_0440,1,n,life,family_traits,أخت,arabirin
+yo,yo_0441,1,n,life,family_traits,ابن,ọmọ okunrin
+yo,yo_0442,1,n,life,family_traits,ابنة,ọmọ obinrin
+yo,yo_0443,1,n,life,family_traits,جد,baba agba
+yo,yo_0444,1,n,life,family_traits,جدة,mama agba
+yo,yo_0445,1,n,life,family_traits,صديق,ọrẹ
+yo,yo_0447,1,adj,life,family_traits,سعيد,dun
+yo,yo_0449,1,adj,life,family_traits,قوي,lagbara
+yo,yo_0451,1,adj,life,family_traits,هادئ,pẹlẹ
+yo,yo_0452,2,n,life,family_traits,عم أو خال,arakunrin baba
+yo,yo_0453,2,n,life,family_traits,عمة أو خالة,arabirin baba
+yo,yo_0454,2,n,life,family_traits,ابن العم,ọmọ ẹbi
+yo,yo_0455,2,n,life,family_traits,جار,aladuugbo
+yo,yo_0456,2,adj,life,family_traits,صادق,olootọ
+yo,yo_0457,2,adj,life,family_traits,شجاع,onigboya
+yo,yo_0458,2,adj,life,family_traits,صبور,suuru
+yo,yo_0459,2,adj,life,family_traits,مهذب,bọwọ
+yo,yo_0460,2,adj,life,family_traits,نشيط,alagbara iṣẹ
+yo,yo_0461,2,adj,life,family_traits,متعاون,onifọwọsowọpọ
+yo,yo_0462,2,adj,life,family_traits,ممتن,dupẹ
+yo,yo_0463,2,adj,life,family_traits,متفائل,ireti
+yo,yo_0464,2,adj,life,family_traits,مجتهد,alakitiyan
+yo,yo_0465,2,adj,life,family_traits,ودود,ọrẹẹta
+yo,yo_0466,3,adj,life,family_traits,كريم,lawọ
+yo,yo_0467,3,adj,life,family_traits,متواضع,irẹlẹ
+yo,yo_0468,3,adj,life,family_traits,حكيم,ọlọgbọn jinlẹ
+yo,yo_0470,3,adj,life,family_traits,فضولي للعلم,fẹ mọ
+yo,yo_0471,3,adj,life,family_traits,مبدع,onilẹṣẹ
+yo,yo_0472,3,adj,life,family_traits,متفهم,oṣe oye
+yo,yo_0473,3,adj,life,family_traits,مخلص,olootọ gidi
+yo,yo_0474,3,adj,life,family_traits,مثابر,farada
+yo,yo_0475,2,n,life,produce,تفاحة حمراء,apulu pupa
+yo,yo_0476,2,n,life,food_drink,خبز طازج,burẹdi tuntun
+yo,yo_0477,2,n,life,spices_grains,ملح ناعم,iyọ rirọ
+yo,yo_0478,2,n,life,clothing,حذاء جديد,bata tuntun
+yo,yo_0479,2,n,life,body_health,يد نظيفة,ọwọ mimọ
+yo,yo_0480,2,n,life,family_traits,صديق قريب,ọrẹ to sunmọ
+yo,yo_0483,1,n,study,school,دفتر,iwe ikọwe
+yo,yo_0485,1,n,study,school,قلم رصاص,pẹnsulu
+yo,yo_0486,1,n,study,school,ممحاة,ohun iparẹ
+yo,yo_0487,1,n,study,school,مسطرة,rula wiwọn
+yo,yo_0488,1,n,study,school,حقيبة ظهر,apo ẹhin
+yo,yo_0489,1,n,study,school,فصل دراسي,yara ikawe
+yo,yo_0493,1,n,study,school,واجب منزلي,iṣẹ amurele
+yo,yo_0495,1,n,study,school,مكتبة,ikawe
+yo,yo_0497,2,n,study,school,سبورة,pako ikọwe
+yo,yo_0498,2,n,study,school,مبراة,ohun pipọn pẹnsulu
+yo,yo_0499,2,n,study,school,مقص ورق,makasi
+yo,yo_0500,2,n,study,school,صمغ,lẹẹ ilẹmọ
+yo,yo_0501,2,n,study,school,قاموس,iwe itumọ ọrọ
+yo,yo_0502,2,n,study,school,صفحة,oju iwe
+yo,yo_0503,2,n,study,school,مادة دراسية,kọọsi ẹkọ
+yo,yo_0504,2,n,study,school,درجة علمية,ami idanwo
+yo,yo_0505,2,n,study,school,شهادة,iwe ẹri
+yo,yo_0506,2,n,study,school,مختبر,yara idanwo
+yo,yo_0507,2,n,study,school,مقعد دراسي,aga ikawe
+yo,yo_0508,2,n,study,school,طباشير,ṣọọki
+yo,yo_0509,3,n,study,school,منهج دراسي,eto ẹkọ
+yo,yo_0510,3,n,study,school,محاضرة,ikọni
+yo,yo_0511,3,n,study,school,بحث علمي,iwadii
+yo,yo_0512,3,n,study,school,تخرج,ipari ẹkọ
+yo,yo_0513,3,n,study,school,حصة دراسية,akoko ẹkọ
+yo,yo_0514,3,n,study,school,استراحة مدرسية,isinmi ọsan
+yo,yo_0515,3,n,study,school,فصل أكاديمي,taamu ẹkọ
+yo,yo_0516,3,n,study,school,مقالة علمية,arọkọ
+yo,yo_0517,3,n,study,school,تمرين تطبيقي,idaro ẹkọ
+yo,yo_0518,3,n,study,school,قاعة دراسية,gbọngan ikọni
+yo,yo_0519,3,n,study,school,تعلم ذاتي,kẹkọọ ara ẹni
+yo,yo_0520,3,n,study,school,مراجعة الدرس,atunyewo ẹkọ
+yo,yo_0523,1,n,study,office_tech,شاشة,iboju
+yo,yo_0524,1,n,study,office_tech,لوحة مفاتيح,bọọdi ikọwe
+yo,yo_0525,1,n,study,office_tech,فأرة حاسوب,asin kọmputa
+yo,yo_0527,1,n,study,office_tech,مكتب,tabili iṣẹ
+yo,yo_0528,1,n,study,office_tech,ورقة,iwe pẹlẹbẹ
+yo,yo_0529,1,n,study,office_tech,ملف,faili
+yo,yo_0530,1,n,study,office_tech,رسالة,ifiranṣẹ
+yo,yo_0532,1,n,study,office_tech,بطارية,batiri
+yo,yo_0533,1,n,study,office_tech,شاحن,ṣaja
+yo,yo_0534,2,n,study,office_tech,حاسوب محمول,kọmputa alagbeka
+yo,yo_0535,2,n,study,office_tech,جهاز لوحي,tabulẹẹti
+yo,yo_0536,2,n,study,office_tech,طابعة,ẹrọ itẹwe
+yo,yo_0537,2,n,study,office_tech,مجلد,folda
+yo,yo_0538,2,n,study,office_tech,كلمة مرور,ọrọ aṣina
+yo,yo_0539,2,n,study,office_tech,موقع إلكتروني,oju opo wẹẹbu
+yo,yo_0540,2,n,study,office_tech,تطبيق,ohun elo
+yo,yo_0541,2,n,study,office_tech,سماعات رأس,afeti eti
+yo,yo_0542,2,n,study,office_tech,مكبر صوت,agbọrọsọ
+yo,yo_0543,2,n,study,office_tech,كاميرا,kamẹra
+yo,yo_0544,2,n,study,office_tech,دباسة,ohun isọpọ iwe
+yo,yo_0545,2,n,study,office_tech,مشبك ورق,kilipu iwe
+yo,yo_0547,2,n,study,office_tech,ذاكرة تخزين,iranti ẹrọ
+yo,yo_0548,2,n,study,office_tech,شبكة اتصال,nẹtiwọọki
+yo,yo_0549,3,n,study,office_tech,برمجيات,sọfitiwia
+yo,yo_0550,3,n,study,office_tech,عتاد حاسوب,haadiwia
+yo,yo_0551,3,n,study,office_tech,قاعدة بيانات,ipilẹ data
+yo,yo_0552,3,n,study,office_tech,نسخة احتياطية,ẹda ipamọ
+yo,yo_0553,3,n,study,office_tech,تحديث,imudojuiwọn
+yo,yo_0554,3,n,study,office_tech,إعدادات,eto ẹrọ
+yo,yo_0555,3,n,study,office_tech,مستند,iwe aṣẹ
+yo,yo_0556,3,n,study,office_tech,جدول بيانات,tabili data
+yo,yo_0557,3,n,study,office_tech,ميكروفون,maikurofoonu
+yo,yo_0558,3,n,study,office_tech,كابل بيانات,okun data
+yo,yo_0559,3,n,study,office_tech,ماسح ضوئي,sikana iwe
+yo,yo_0560,3,n,study,office_tech,واجهة مستخدم,oju iboju
+yo,yo_0562,1,n,study,numbers_time,عشرة,mẹwaa
+yo,yo_0563,1,n,study,numbers_time,مئة,ọgọrun
+yo,yo_0564,1,n,study,numbers_time,ألف,ẹgbẹrun
+yo,yo_0566,1,n,study,numbers_time,ثانية,iṣẹju aaya
+yo,yo_0576,1,adv,study,numbers_time,اليوم,oni
+yo,yo_0577,1,adv,study,numbers_time,غداً,ọla
+yo,yo_0579,2,n,study,numbers_time,ظهيرة,ọsan gangan
+yo,yo_0580,2,n,study,numbers_time,منتصف الليل,ọganjọ alẹ
+yo,yo_0582,2,n,study,numbers_time,جدول مواعيد,eto akoko
+yo,yo_0583,2,n,study,numbers_time,فصل الربيع,igba iru
+yo,yo_0584,2,n,study,numbers_time,فصل الصيف,igba ẹẹrun
+yo,yo_0585,2,n,study,numbers_time,فصل الخريف,igba ikore
+yo,yo_0586,2,n,study,numbers_time,فصل الشتاء,igba otutu
+yo,yo_0587,2,n,study,numbers_time,ساعة يدوية,aago ọwọ
+yo,yo_0588,2,n,study,numbers_time,تاريخ,ọjọ ori
+yo,yo_0589,2,n,study,numbers_time,عطلة نهاية الأسبوع,ipari ọsẹ
+yo,yo_0590,3,n,study,numbers_time,عقد زمني,ọdun mẹwaa
+yo,yo_0591,3,n,study,numbers_time,قرن زمني,ọrundun
+yo,yo_0592,3,n,study,numbers_time,موعد نهائي,akoko ipari
+yo,yo_0593,3,n,study,numbers_time,فترة زمنية,asiko
+yo,yo_0594,3,n,study,numbers_time,بداية,ibẹrẹ
+yo,yo_0595,3,n,study,numbers_time,نهاية,opin
+yo,yo_0596,3,n,study,numbers_time,مدة زمنية,iye akoko
+yo,yo_0597,3,n,study,numbers_time,لحظة,iṣẹju kan
+yo,yo_0598,3,n,study,numbers_time,مليون,miliọnu
+yo,yo_0599,3,n,study,numbers_time,نصف ساعة,idaji wakati
+yo,yo_0600,1,v,study,core_verbs,يقرأ,ka iwe
+yo,yo_0601,1,v,study,core_verbs,يكتب,kọwe
+yo,yo_0602,1,v,study,core_verbs,يتعلم,kọ ẹkọ
+yo,yo_0603,1,v,study,core_verbs,يدرس,kẹkọọ
+yo,yo_0604,1,v,study,core_verbs,يسمع,gbọ
+yo,yo_0605,1,v,study,core_verbs,يتحدث,sọrọ
+yo,yo_0606,1,v,study,core_verbs,يرى,ri
+yo,yo_0608,1,v,study,core_verbs,يأتي,wa
+yo,yo_0611,1,v,study,core_verbs,ينام,sun
+yo,yo_0612,1,v,study,core_verbs,يعمل,ṣiṣẹ
+yo,yo_0613,1,v,study,core_verbs,يلعب,ṣere
+yo,yo_0614,1,v,study,core_verbs,يساعد,ran lọwọ
+yo,yo_0616,1,v,study,core_verbs,يفكر,ronu
+yo,yo_0617,1,v,study,core_verbs,يفتح,ṣi
+yo,yo_0618,1,v,study,core_verbs,يغلق,ti
+yo,yo_0619,2,v,study,core_verbs,يفهم,ye
+yo,yo_0620,2,v,study,core_verbs,يتذكر,ranti
+yo,yo_0621,3,v,study,verbs_daily,ينسى,gbagbe
+yo,yo_0623,3,v,study,verbs_daily,يسأل,beere
+yo,yo_0624,3,v,study,verbs_daily,يجيب,dahun
+yo,yo_0626,3,v,study,verbs_daily,يبدأ,bẹrẹ
+yo,yo_0627,3,v,study,verbs_daily,أحمر عنابي,rouge bordeaux
+yo,yo_0628,3,v,study,verbs_daily,يبني,kọ ile
+yo,yo_0630,3,v,study,verbs_daily,يبحث,wa kiri
+yo,yo_0631,3,v,study,verbs_daily,يجد,ri iye
+yo,yo_0633,3,v,study,verbs_daily,يطبخ,dana
+yo,yo_0634,3,v,study,verbs_daily,ينظف,fọ mọ
+yo,yo_0635,3,v,study,verbs_daily,يحلل,ṣe itupalẹ
+yo,yo_0636,3,v,study,verbs_daily,يقارن,ṣe afiwe
+yo,yo_0637,3,v,study,verbs_daily,ينظم,ṣeto
+yo,yo_0638,3,v,study,verbs_daily,يحسن,mu dara si
+yo,yo_0639,3,v,study,verbs_daily,يكتشف,ṣawari
+yo,yo_0640,3,v,study,verbs_daily,يلخص,ṣe akopọ
+yo,yo_0641,3,v,study,verbs_daily,يطور,dagbasoke
+yo,yo_0642,3,v,study,verbs_daily,يشارك,pin
+yo,yo_0643,3,v,study,verbs_daily,يحفظ,pa mọ
+yo,yo_0644,3,v,study,verbs_daily,يخطط,gbero
+yo,yo_0645,1,n,study,grammar_links,أنا,emi
+yo,yo_0646,1,n,study,grammar_links,أنت,iwọ
+yo,yo_0647,1,n,study,grammar_links,نحن,awa
+yo,yo_0648,1,n,study,grammar_links,هو,oun
+yo,yo_0649,1,n,study,grammar_links,هي,oun obinrin
+yo,yo_0650,1,adv,study,grammar_links,هنا,nibi
+yo,yo_0651,1,adv,study,grammar_links,هناك,nibẹ
+yo,yo_0652,1,adv,study,grammar_links,الآن,bayii
+yo,yo_0653,1,adv,study,grammar_links,دائماً,nigbagbogbo
+yo,yo_0654,1,adv,study,grammar_links,أبداً,ko ṣẹlẹ ri
+yo,yo_0655,1,adv,study,grammar_links,معاً,papọ
+yo,yo_0656,1,adv,study,grammar_links,و,ati
+yo,yo_0657,1,adv,study,grammar_links,أو,tabi
+yo,yo_0658,1,adv,study,grammar_links,لكن,ṣugbọn
+yo,yo_0664,2,adv,study,grammar_links,قبل,ṣaaju
+yo,yo_0668,2,adv,study,grammar_links,غالباً,nigba pupọ
+yo,yo_0670,2,adv,study,grammar_links,ببطء,diẹdiẹ
+yo,yo_0671,2,adv,study,grammar_links,فقط,nikan
+yo,yo_0672,2,adv,study,grammar_links,أيضاً,pẹlu
+yo,yo_0674,2,adv,study,grammar_links,مع,pẹlu rẹ
+yo,yo_0675,3,adv,study,grammar_links,ومع ذلك,sibẹsibẹ
+yo,yo_0676,3,adv,study,grammar_links,لذلك,nitorina
+yo,yo_0677,3,adv,study,grammar_links,بينما,nigbati ti
+yo,yo_0678,3,adv,study,grammar_links,بسبب,nitori idi eyi
+yo,yo_0679,3,adv,study,grammar_links,رغم ذلك,bi o tilẹ jẹ pe
+yo,yo_0680,3,adv,study,grammar_links,تقريباً,fẹrẹẹ
+yo,yo_0681,3,adv,study,grammar_links,مباشرة,taara
+yo,yo_0682,3,adv,study,grammar_links,بوضوح,kedere
+yo,yo_0683,3,adv,study,grammar_links,غالباً جداً,nigbagbogbo pupọ
+yo,yo_0684,3,adv,study,grammar_links,في الخارج,ni ita
+yo,yo_0685,1,phr,study,polite_phrases,مرحباً,bawo ni
+yo,yo_0686,1,phr,study,polite_phrases,صباح الخير,ẹ kaarọ
+yo,yo_0687,1,phr,study,polite_phrases,مساء الخير,ẹ kaalẹ
+yo,yo_0688,1,phr,study,polite_phrases,تصبح على خير,o dabo alẹ
+yo,yo_0689,1,phr,study,polite_phrases,من فضلك,jọwọ
+yo,yo_0690,1,phr,study,polite_phrases,شكراً لك,ẹ ṣeun
+yo,yo_0691,1,phr,study,polite_phrases,عفواً,ko to pẹ
+yo,yo_0692,1,phr,study,polite_phrases,لو سمحت,ẹ jọwọ
+yo,yo_0693,1,phr,study,polite_phrases,أنا آسف,ma binu
+yo,yo_0694,1,phr,study,polite_phrases,إلى اللقاء,o dabo
+yo,yo_0695,1,phr,study,polite_phrases,نعم,bẹẹni
+yo,yo_0696,1,phr,study,polite_phrases,لا,rara
+yo,yo_0697,2,phr,study,polite_phrases,كيف حالك,bawo lo ṣe wa
+yo,yo_0698,2,phr,study,polite_phrases,أنا بخير,mo wa daadaa
+yo,yo_0699,2,phr,study,polite_phrases,تشرفت بلقائك,inun mi dun lati pade rẹ
+yo,yo_0700,2,phr,study,polite_phrases,أراك لاحقاً,a o ri ara wa lẹhin
+yo,yo_0701,2,phr,study,polite_phrases,اعتن بنفسك,tọju ara rẹ
+yo,yo_0702,2,phr,study,polite_phrases,لا مشكلة,ko si wahala
+yo,yo_0703,2,phr,study,polite_phrases,بالتأكيد,dajudaju
+yo,yo_0704,2,phr,study,polite_phrases,عمل رائع,iṣẹ to dara
+yo,yo_0705,2,phr,study,polite_phrases,مرحباً بك,kaabọ
+yo,yo_0706,2,phr,study,polite_phrases,إلى الغد,di ọla
+yo,yo_0707,2,phr,study,polite_phrases,بكل سرور,pẹlu ayọ
+yo,yo_0708,2,phr,study,polite_phrases,حظاً سعيداً,oriire
+yo,yo_0709,3,phr,study,polite_phrases,أقدر مساعدتك,mo dupẹ fun iranlọwọ rẹ
+yo,yo_0710,3,phr,study,polite_phrases,هل يمكنك المساعدة,ṣe o le ran mi lọwọ
+yo,yo_0711,3,phr,study,polite_phrases,يوم سعيد لك,ki ọjọ rẹ ki o dun
+yo,yo_0712,3,phr,study,polite_phrases,أتمنى لك التوفيق,mo fẹ ki o ṣaṣeyọri
+yo,yo_0713,3,phr,study,polite_phrases,أشكرك جزيلاً,ẹ ṣeun pupọ
+yo,yo_0714,3,phr,study,polite_phrases,شكراً على وقتك,ẹ ṣeun fun akoko rẹ
+yo,yo_0715,3,phr,study,polite_phrases,رحلة موفقة,arinrin ajo alaafia
+yo,yo_0716,3,phr,study,polite_phrases,هل تفهم ذلك,ṣe o ye ọ
+yo,yo_0717,3,phr,study,polite_phrases,أعد ذلك لو سمحت,tun sọ jọwọ
+yo,yo_0718,3,phr,study,polite_phrases,تفضل بالدخول,wọle jọwọ
+yo,yo_0719,3,phr,study,polite_phrases,أنت محق,o sọ otitọ
+yo,yo_0720,2,n,study,school,كتاب جديد,iwe tuntun
+yo,yo_0721,1,adj,home,colors,أحمر فاتح,pupa fẹẹrẹ
+yo,yo_0722,1,adj,home,colors,أزرق فاتح,buluu fẹẹrẹ
+yo,yo_0723,1,adj,home,colors,أخضر فاتح,alawo ewe fẹẹrẹ
+yo,yo_0724,1,adj,home,colors,أصفر فاتح,ofeefee fẹẹrẹ
+yo,yo_0725,1,adj,home,colors,أزرق داكن,buluu dudu
+yo,yo_0726,1,adj,home,colors,أخضر داكن,alawo ewe dudu
+yo,yo_0727,2,adj,home,colors,برتقالي فاتح,osan fẹẹrẹ
+yo,yo_0728,2,adj,home,colors,وردي فاتح,alawanna pupa fẹẹrẹ
+yo,yo_0729,2,adj,home,colors,بنفسجي داكن,elese alogo dudu
+yo,yo_0730,2,adj,home,colors,بني فاتح,awọ ile fẹẹrẹ
+yo,yo_0731,3,adj,home,colors,لون محايد,awọ didọgba
+yo,yo_0732,3,adj,home,colors,لون دافئ,awọ gbigbona
+yo,yo_0733,1,n,home,kitchen,ملعقة صغيرة,sibẹ kekere
+yo,yo_0735,1,n,home,kitchen,وعاء طعام,awo ounjẹ
+yo,yo_0736,1,n,home,kitchen,كوب ماء,ago omi
+yo,yo_0737,2,n,home,kitchen,إناء طبخ,ikoko sise
+yo,yo_0738,2,n,home,kitchen,طقم أطباق,eto awo
+yo,yo_0739,2,n,home,kitchen,حامل أواني,ohun imu ikoko
+yo,yo_0740,2,n,home,kitchen,برطمان زجاجي,igo gilasi
+yo,yo_0741,3,n,home,kitchen,مقياس المطبخ,iwọn idana
+yo,yo_0742,3,n,home,kitchen,مؤقت الطبخ,aago idana
+yo,yo_0743,3,n,home,kitchen,وعاء خلط,awo idapọ
+yo,yo_0744,3,n,home,kitchen,رف التوابل,selifu turari
+yo,yo_0745,1,n,home,bathroom,منشفة صغيرة,inura kekere
+yo,yo_0747,1,n,home,bathroom,صابون يدين,ọṣẹ ọwọ
+yo,yo_0748,2,n,home,bathroom,حوض الاستحمام,kondo iwẹ nla
+yo,yo_0749,2,n,home,bathroom,رف الحمام,selifu baluwe
+yo,yo_0750,2,n,home,bathroom,حامل فرشاة الأسنان,ibi ikọ buroṣi ehin
+yo,yo_0751,2,n,home,bathroom,موزع الصابون,ẹrọ ọṣẹ
+yo,yo_0752,2,n,home,bathroom,منشفة قطنية,inura owu rirọ
+yo,yo_0753,3,n,home,bathroom,خزانة الأدوية,kọbọọdu oogun
+yo,yo_0754,3,n,home,bathroom,تهوية الحمام,afẹfẹ baluwe
+yo,yo_0755,3,n,home,bathroom,ممسحة الحمام,ohun ifọ baluwe
+yo,yo_0756,3,n,home,bathroom,حوض غسيل الوجه,awo ifọ oju
+yo,yo_0757,1,n,home,bedroom,وسادة ناعمة,irọri fẹẹrẹ
+yo,yo_0758,1,n,home,bedroom,بطانية دافئة,aṣọ ibora gbigbona
+yo,yo_0759,1,n,home,bedroom,سرير مفرد,ibusun ẹyọkan
+yo,yo_0760,2,n,home,bedroom,سرير مزدوج,ibusun meji
+yo,yo_0761,2,n,home,bedroom,خزانة الثياب,kọbọọdu aṣọ nla
+yo,yo_0762,2,n,home,bedroom,مصباح السرير,atupa ẹgbẹ ibusun
+yo,yo_0763,2,n,home,bedroom,ملاءة نظيفة,aṣọ ibusun mimọ
+yo,yo_0764,2,n,home,bedroom,بطانية قطنية,aṣọ ibora owu
+yo,yo_0765,3,n,home,bedroom,غرفة هادئة,yara idakẹjẹ
+yo,yo_0766,3,n,home,bedroom,مسند الظهر,ohun atilẹyin ẹhin
+yo,yo_0767,3,n,home,bedroom,مقعد صغير,aga kekere
+yo,yo_0768,3,n,home,bedroom,غطاء المرتبة,ideri matiresi
+yo,yo_0769,1,n,home,living,طاولة خشبية,tabili igi
+yo,yo_0770,1,n,home,living,كرسي خشبي,aga igi
+yo,yo_0771,1,n,home,appliances,ثلاجة منزلية,firiji ile
+yo,yo_0773,2,n,home,living,مصباح أرضي,atupa ilẹ
+yo,yo_0776,2,n,home,garden_clean,بذور الزهور,irugbin ododo
+yo,yo_0777,3,n,home,living,إضاءة طبيعية,imọlẹ adayeba
+yo,yo_0778,3,n,home,appliances,كفاءة الطاقة,ilera agbara
+yo,yo_0779,3,n,home,garden_clean,أدوات البستنة,ohun elo ọgba
+yo,yo_0780,3,n,home,garden_clean,سقي النباتات,bomi fun irugbin
+yo,yo_0781,1,n,life,produce,تفاحة خضراء,apulu alawo ewe
+yo,yo_0782,1,n,life,produce,موز طازج,ọgẹdẹ tuntun
+yo,yo_0783,1,n,life,produce,بطاطس مسلوقة,ọdunkun sise
+yo,yo_0784,2,n,life,produce,فواكه طازجة,eso tuntun
+yo,yo_0785,2,n,life,produce,خضروات طازجة,ẹfọ tuntun
+yo,yo_0786,2,n,life,produce,عصير طازج,oje eso tuntun
+yo,yo_0787,2,n,life,produce,شريحة ليمون,pẹlẹbẹ ọrombo wewe
+yo,yo_0788,3,n,life,produce,حصاد الموسم,ikore akoko
+yo,yo_0789,3,n,life,produce,منتجات عضوية,ọja adayeba
+yo,yo_0790,3,n,life,produce,قيمة غذائية,iye ounjẹ
+yo,yo_0791,1,n,life,food_drink,كوب حليب,ago witi
+yo,yo_0792,1,n,life,food_drink,قطعة خبز,ẹla burẹdi
+yo,yo_0793,1,n,life,food_drink,ماء بارد,omi tutu
+yo,yo_0794,2,n,life,food_drink,حساء ساخن,ọbẹ gbigbona
+yo,yo_0795,2,n,life,food_drink,شاي دافئ,tii gbigbona
+yo,yo_0796,2,n,life,food_drink,وجبة متوازنة,ounjẹ to dọgba
+yo,yo_0797,2,n,life,food_drink,سمك مشوي,ẹja sisun
+yo,yo_0798,3,n,life,food_drink,نظام غذائي صحي,eto ounjẹ ilera
+yo,yo_0799,3,n,life,food_drink,طعام منزلي,ounjẹ ile
+yo,yo_0800,3,n,life,food_drink,شرب الماء,mimu omi
+yo,yo_0801,1,n,life,spices_grains,أرز أبيض,irẹsi funfun
+yo,yo_0802,1,n,life,spices_grains,ملح الطعام,iyọ tabili
+yo,yo_0803,2,n,life,spices_grains,حبوب كاملة,irugbin odidi
+yo,yo_0804,2,n,life,spices_grains,أرز بني,irẹsi awọ ile
+yo,yo_0805,2,n,life,spices_grains,تتبيلة طبيعية,ohun amunidun adayeba
+yo,yo_0806,2,n,life,spices_grains,عشبة عطرية,ewe turari
+yo,yo_0807,3,n,life,spices_grains,بذور صحية,irugbin ilera
+yo,yo_0808,3,n,life,spices_grains,دقيق القمح,iyẹfun alikaama
+yo,yo_0809,3,n,life,spices_grains,مكسرات طبيعية,eso igi adayeba
+yo,yo_0810,3,n,life,spices_grains,توابل خفيفة,ata fẹẹrẹ
+yo,yo_0811,1,n,life,clothing,قميص أبيض,ẹwu funfun
+yo,yo_0812,1,n,life,clothing,بنطال أزرق,ṣokoto buluu
+yo,yo_0813,2,n,life,clothing,معطف شتوي,ẹwu otutu
+yo,yo_0814,2,n,life,clothing,حذاء مريح,bata rirọ fun ẹsẹ
+yo,yo_0815,2,n,life,clothing,ملابس قطنية,aṣọ owu
+yo,yo_0816,2,n,life,clothing,قبعة شمسية,fila oorun
+yo,yo_0817,3,n,life,clothing,ملابس يومية,aṣọ ojoojumọ
+yo,yo_0818,3,n,life,clothing,قماش ناعم,aṣọ rirọ
+yo,yo_0819,3,n,life,clothing,مقاس مناسب,iwọn to yẹ
+yo,yo_0820,3,n,life,clothing,حقيبة مدرسية,apo ile iwe
+yo,yo_0821,1,n,life,body_health,يد يمنى,ọwọ ọtun
+yo,yo_0822,1,n,life,body_health,يد يسرى,ọwọ osi
+yo,yo_0823,2,n,life,body_health,جسم سليم,ara to ni ilera
+yo,yo_0824,2,n,life,body_health,تنفس عميق,mimi jinlẹ
+yo,yo_0825,2,n,life,body_health,نوم كافٍ,oorun to peye
+yo,yo_0826,2,n,life,body_health,نشاط بدني,idaraya ara
+yo,yo_0827,3,n,life,body_health,عادات صحية,iṣe ilera
+yo,yo_0828,3,n,life,body_health,رعاية صحية,itọju ilera
+yo,yo_0829,3,n,life,body_health,تركيز ذهني,ifọkansi ọkan
+yo,yo_0830,3,n,life,body_health,تعافٍ سريع,iwosan kiakia
+yo,yo_0831,1,n,life,family_traits,فرد العائلة,ọmọ ẹbi kan
+yo,yo_0832,1,adj,life,family_traits,طيب القلب,oninuure gidi
+yo,yo_0833,2,n,life,family_traits,صديق مخلص,ọrẹ olootọ
+yo,yo_0834,2,adj,life,family_traits,متعاون جداً,oniranlọwọ pupọ
+yo,yo_0835,2,adj,life,family_traits,منضبط,alailẹgbẹ iṣe
+yo,yo_0836,2,adj,life,family_traits,محترم,bọwọ fun ara
+yo,yo_0837,3,n,life,family_traits,روح التعاون,ẹmi ifọwọsowọpọ
+yo,yo_0838,3,adj,life,family_traits,واثق بنفسه,gbẹkẹle ara ẹni
+yo,yo_0839,3,adj,life,family_traits,حريص على التعلم,murasilẹ lati kẹkọọ
+yo,yo_0840,3,adj,life,family_traits,متزن,onidọgba
+yo,yo_0841,3,v,study,verbs_daily,يقرأ الآن,o n ka iwe bayii
+yo,yo_0842,3,v,study,verbs_daily,قرأ أمس,o ka iwe lana
+yo,yo_0843,3,v,study,verbs_daily,سيقرأ غداً,yoo ka iwe lọla
+yo,yo_0844,3,v,study,verbs_daily,يكتب الآن,o n kọwe bayii
+yo,yo_0845,3,v,study,verbs_daily,كتب رسالة,o kọ ifiranṣẹ
+yo,yo_0846,3,v,study,verbs_daily,يتعلم بجد,o n kọ ẹkọ gidigidi
+yo,yo_0847,3,v,study,verbs_daily,تعلم درساً,o kọ ẹkọ kan
+yo,yo_0848,3,v,study,verbs_daily,يدرس يومياً,o n kẹkọọ lojoojumọ
+yo,yo_0849,3,v,study,verbs_daily,درس بتركيز,o kẹkọọ pẹlu ifọkansi
+yo,yo_0850,3,v,study,verbs_daily,يستمع جيداً,o n gbọ daradara
+yo,yo_0851,3,v,study,verbs_daily,يتحدث بوضوح,o n sọrọ kedere
+yo,yo_0852,3,v,study,verbs_daily,يذهب مبكراً,o n lọ ni kutukutu
+yo,yo_0853,3,v,study,verbs_daily,ذهب إلى المدرسة,o lọ si ile iwe
+yo,yo_0854,3,v,study,verbs_daily,يأكل ببطء,o n jẹun diẹdiẹ
+yo,yo_0855,3,v,study,verbs_daily,يشرب الماء,o n mu omi
+yo,yo_0856,3,v,study,verbs_daily,ينام مبكراً,o n sun ni kutukutu
+yo,yo_0857,3,v,study,verbs_daily,يعمل بجدية,o n ṣiṣẹ takuntakun
+yo,yo_0858,3,v,study,verbs_daily,يلعب خارجاً,o n ṣere ni ita
+yo,yo_0859,3,v,study,verbs_daily,يساعد الآخرين,o n ran awọn elomiran lọwọ
+yo,yo_0860,3,v,study,verbs_daily,يفهم القاعدة,o ye ofin naa
+yo,yo_0861,3,v,study,verbs_daily,يتذكر بوضوح,o ranti daradara
+yo,yo_0862,3,v,study,verbs_daily,يشرح الفكرة,o n ṣalaye imọran
+yo,yo_0863,3,v,study,verbs_daily,يبدأ المشروع,o n bẹrẹ iṣẹ naa
+yo,yo_0865,3,v,study,verbs_daily,ينظم الوقت,o n ṣeto akoko
+yo,yo_0866,1,n,study,school,قلم أزرق,kalamu buluu
+yo,yo_0867,1,n,study,school,ورقة بيضاء,iwe pẹlẹbẹ funfun
+yo,yo_0868,1,n,study,numbers_time,اثنان,meji
+yo,yo_0869,1,n,study,numbers_time,ثلاثة,mẹta
+yo,yo_0870,1,n,study,numbers_time,أربعة,mẹrin
+yo,yo_0871,1,n,study,numbers_time,خمسة,marun un
+yo,yo_0872,1,n,study,numbers_time,ستة,mẹfa
+yo,yo_0873,1,n,study,numbers_time,سبعة,meje
+yo,yo_0874,1,n,study,numbers_time,ثمانية,mẹjọ
+yo,yo_0875,1,n,study,numbers_time,تسعة,mẹsan an
+yo,yo_0876,1,adv,study,grammar_links,الآن فوراً,bayii gangan
+yo,yo_0877,1,phr,study,polite_phrases,أهلاً وسهلاً,kaabọ si ibi
+yo,yo_0878,2,n,study,school,ملاحظة مهمة,akọsilẹ pataki
+yo,yo_0879,2,n,study,school,خطة دراسية,eto ikawe
+yo,yo_0880,2,n,study,office_tech,شاشة لمس,iboju ifọwọkan
+yo,yo_0881,2,n,study,office_tech,اتصال سريع,asopọ kiakia
+yo,yo_0883,2,n,study,numbers_time,يوم دراسي,ọjọ ile iwe
+yo,yo_0884,2,adv,study,grammar_links,في كل مكان,ni gbogbo ibi
+yo,yo_0885,2,adv,study,grammar_links,بهدوء,pẹlu ifọkanbalẹ
+yo,yo_0886,2,phr,study,polite_phrases,شكراً على المساعدة,ẹ ṣeun fun iranlọwọ
+yo,yo_0887,2,phr,study,polite_phrases,أراك غداً,a o ri ara wa lọla
+yo,yo_0888,3,n,study,school,مهارة القراءة,ọgbọn kikawe
+yo,yo_0889,3,n,study,school,مهارة الكتابة,ọgbọn kikọwe
+yo,yo_0890,3,n,study,school,فهم المقروء,oye kikawe
+yo,yo_0891,3,n,study,office_tech,أداة ذكية,ohun elo ọlọgbọn
+yo,yo_0892,3,n,study,office_tech,تنظيم الملفات,ṣiṣeto awọn faili
+yo,yo_0893,3,n,study,numbers_time,جدول يومي,eto ojoojumọ
+yo,yo_0894,3,n,study,numbers_time,فترة تركيز,akoko ifọkansi
+yo,yo_0895,3,adv,study,grammar_links,بشكل منظم,ni ọna ti o ṣeto
+yo,yo_0896,3,adv,study,grammar_links,خطوة بخطوة,igbesẹ nipasẹ igbesẹ
+yo,yo_0897,3,adv,study,grammar_links,في الوقت المحدد,ni akoko ti a yan
+yo,yo_0898,3,phr,study,polite_phrases,أتمنى لك يوماً جميلاً,ki ọjọ rẹ ki o dara
+yo,yo_0900,3,phr,study,polite_phrases,بداية موفقة,ibẹrẹ to dara
+yo,yo_0901,1,n,world,nature_weather,شمس مشرقة,oorun didan
+yo,yo_0902,1,n,world,nature_weather,سماء زرقاء,sanma buluu
+yo,yo_0903,1,n,world,animals_plants,طائر صغير,tsuntsu kekere
+yo,yo_0904,1,n,world,animals_plants,كلب ودود,aja oninuure
+yo,yo_0905,1,n,world,transport_travel,سيارة جديدة,ọkọ ayọkẹlẹ tuntun
+yo,yo_0906,1,n,world,transport_travel,قطار سريع,ọkọ oju irin kiakia
+yo,yo_0907,1,n,world,city_directions,شارع نظيف,titi mimọ
+yo,yo_0909,1,n,world,jobs_sports,طبيب ماهر,dokita ọlọgbọn
+yo,yo_0910,1,n,world,materials_shop,صندوق صغير,apoti kekere
+yo,yo_0911,2,n,world,nature_weather,نسيم الصباح,afẹfẹ owurọ
+yo,yo_0912,2,n,world,nature_weather,طقس معتدل,oju ọjọ to dọgba
+yo,yo_0913,2,n,world,nature_weather,بحر هادئ,okun idakẹjẹ
+yo,yo_0914,2,n,world,nature_weather,جبل عالٍ,oke giga
+yo,yo_0915,2,n,world,animals_plants,غابة خضراء,igbo alawo ewe
+yo,yo_0916,2,n,world,animals_plants,نبات منزلي,ọgbin inu ile
+yo,yo_0917,2,n,world,animals_plants,حياة بحرية,igbesi aye inu omi
+yo,yo_0918,2,n,world,animals_plants,زهرة برية,ododo igbo
+yo,yo_0919,2,n,world,transport_travel,حقيبة خفيفة,apo fẹẹrẹ
+yo,yo_0920,2,n,world,transport_travel,رحلة قصيرة,irin ajo kukuru
+yo,yo_0921,2,n,world,transport_travel,محطة القطار,ibudo ọkọ oju irin
+yo,yo_0922,2,n,world,transport_travel,مقعد المسافر,ijoko ero
+yo,yo_0923,2,n,world,city_directions,حديقة المدينة,ọgba ilu
+yo,yo_0924,2,n,world,city_directions,طريق مستقيم,ọna tọọrọ
+yo,yo_0925,2,n,world,city_directions,اتجاه الشمال,apakan ariwa
+yo,yo_0926,2,n,world,city_directions,محطة الحافلات,ibudo bọọsi
+yo,yo_0927,2,n,world,jobs_sports,عمل جماعي,iṣẹ ajọṣepọ
+yo,yo_0928,2,n,world,jobs_sports,تدريب رياضي,ikẹkọọ idaraya
+yo,yo_0929,2,n,world,jobs_sports,مهندس معماري,ayaworan ile
+yo,yo_0930,2,n,world,jobs_sports,سباق الجري,ere sisa
+yo,yo_0931,2,n,world,materials_shop,مادة خام,ohun elo akọkọ
+yo,yo_0932,2,n,world,materials_shop,سعر مناسب,iye owo to tọ
+yo,yo_0933,2,n,world,materials_shop,مقياس الوزن,iwọn iwuwo
+yo,yo_0934,2,n,world,materials_shop,تغليف آمن,apoti aabo
+yo,yo_0935,3,n,world,nature_weather,تغير الفصول,iyipada awọn akoko
+yo,yo_0936,3,n,world,nature_weather,حماية البيئة,itọju ayika
+yo,yo_0937,3,n,world,nature_weather,ضوء النهار,imọlẹ ọsan
+yo,yo_0938,3,n,world,nature_weather,ساحل رملي,eti okun iyanrin
+yo,yo_0939,3,n,world,animals_plants,توازن بيئي,iwontunwọnsi ayika
+yo,yo_0940,3,n,world,animals_plants,موطن طبيعي,ibi gbe adayeba
+yo,yo_0941,3,n,world,animals_plants,أشجار الظل,igi iboji
+yo,yo_0942,3,n,world,animals_plants,نباتات موسمية,awọn ọgbin akoko
+yo,yo_0943,3,n,world,transport_travel,وسيلة نقل,ọna irinna
+yo,yo_0944,3,n,world,transport_travel,تخطيط الرحلة,eto irin ajo
+yo,yo_0945,3,n,world,transport_travel,سلامة السفر,aabo irin ajo
+yo,yo_0946,3,n,world,transport_travel,مسار مباشر,ọna taara
+yo,yo_0947,3,n,world,city_directions,تخطيط المدينة,eto ilu
+yo,yo_0948,3,n,world,city_directions,إشارات واضحة,awọn ami kedere
+yo,yo_0949,3,n,world,city_directions,منطقة سكنية,agbegbe ibugbe
+yo,yo_0950,3,n,world,city_directions,ممر آمن,ọna aabo
+yo,yo_0951,3,n,world,jobs_sports,تطوير المهارات,idagbasoke ọgbọn
+yo,yo_0952,3,n,world,jobs_sports,لياقة بدنية,amọdaju ara
+yo,yo_0953,3,n,world,jobs_sports,روح رياضية,ẹmi idaraya
+yo,yo_0954,3,n,world,jobs_sports,مهنة علمية,iṣẹ imọ sẹẹnsi
+yo,yo_0955,3,n,world,materials_shop,معيار الجودة,iwọn didara
+yo,yo_0956,3,n,world,materials_shop,تقدير الكمية,iṣiro iye
+yo,yo_0957,3,n,world,materials_shop,وحدة قياس,ẹyọ iwọn
+yo,yo_0958,3,n,world,materials_shop,حفظ المنتجات,itọju awọn ọja
+yo,yo_0959,3,n,world,materials_shop,دقة القياس,pipe iwọn
+yo,yo_0960,3,n,world,materials_shop,مواد متينة,awọn ohun elo to pẹ
+yo,yo_0961,3,v,study,verbs_daily,يقرأ بانتظام,o n ka iwe nigbagbogbo
