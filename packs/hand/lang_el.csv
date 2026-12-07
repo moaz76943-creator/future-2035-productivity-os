@@ -1,0 +1,1812 @@
+branch,en,el
+home.furniture,chair,καρέκλα
+home.furniture,table,τραπέζι
+home.furniture,sofa,καναπές
+home.furniture,bed,κρεβάτι
+home.furniture,wardrobe,ντουλάπα
+home.furniture,bookshelf,βιβλιοθήκη
+home.furniture,desk,γραφείο
+home.furniture,drawer,συρτάρι
+home.furniture,stool,σκαμπό
+home.furniture,armchair,πολυθρόνα
+home.furniture,cabinet,βιτρίνα
+home.furniture,shelf,ράφι
+home.furniture,dining table,τραπέζι τραπεζαρίας
+home.furniture,coffee table,τραπεζάκι σαλονιού
+home.furniture,mirror,καθρέφτης
+home.furniture,carpet,χαλί
+home.furniture,curtain,κουρτίνα
+home.furniture,cushion,διακοσμητικό μαξιλάρι
+home.furniture,bench,παγκάκι
+home.furniture,cupboard,μπουφές
+home.furniture,crib,βρεφικό κρεβάτι
+home.furniture,hanger,κρεμάστρα
+home.furniture,shoe rack,παπουτσοθήκη
+home.furniture,nightstand,κομοδίνο
+home.house_rooms,living room,σαλόνι
+home.house_rooms,bedroom,υπνοδωμάτιο
+home.house_rooms,kitchen,κουζίνα
+home.house_rooms,bathroom,μπάνιο
+home.house_rooms,toilet,τουαλέτα
+home.house_rooms,hall,χολ
+home.house_rooms,balcony,μπαλκόνι
+home.house_rooms,garage,γκαράζ
+home.house_rooms,attic,σοφίτα
+home.house_rooms,basement,υπόγειο
+home.house_rooms,roof,στέγη
+home.house_rooms,corridor,διάδρομος
+home.house_rooms,staircase,σκάλα
+home.house_rooms,yard,αυλή
+home.house_rooms,garden,κήπος
+home.house_rooms,guest room,δωμάτιο επισκεπτών
+home.house_rooms,study room,δωμάτιο μελέτης
+home.house_rooms,storeroom,αποθήκη
+home.house_rooms,laundry room,πλυσταριό
+home.house_rooms,entrance,είσοδος
+home.house_rooms,ceiling,ταβάνι
+home.house_rooms,floor,πάτωμα
+home.house_rooms,wall,τοίχος
+home.house_rooms,window sill,περβάζι
+home.tools_repair,hammer,σφυρί
+home.tools_repair,screwdriver,κατσαβίδι
+home.tools_repair,wrench,γαλλικό κλειδί
+home.tools_repair,pliers,πένσα
+home.tools_repair,saw,πριόνι
+home.tools_repair,drill,τρυπάνι
+home.tools_repair,nail,καρφί
+home.tools_repair,screw,βίδα
+home.tools_repair,bolt,μπουλόνι
+home.tools_repair,nut,παξιμάδι
+home.tools_repair,ladder,σκάλα χειρός
+home.tools_repair,toolbox,εργαλειοθήκη
+home.tools_repair,tape measure,μετροταινία
+home.tools_repair,glue,κόλλα
+home.tools_repair,paintbrush,πινέλο
+home.tools_repair,sandpaper,γυαλόχαρτο
+home.tools_repair,spirit level,αλφάδι
+home.tools_repair,flashlight,φακός
+home.tools_repair,extension cord,προέκταση
+home.tools_repair,spanner,γερμανικό κλειδί
+home.tools_repair,chisel,καλέμι
+home.tools_repair,shovel,φτυάρι
+home.tools_repair,rope,σχοινί
+home.tools_repair,repair,επισκευή
+home.electronics,television,τηλεόραση
+home.electronics,remote control,τηλεχειριστήριο
+home.electronics,computer,υπολογιστής
+home.electronics,laptop,φορητός υπολογιστής
+home.electronics,tablet,ταμπλέτα
+home.electronics,mobile phone,κινητό τηλέφωνο
+home.electronics,charger,φορτιστής
+home.electronics,battery,μπαταρία
+home.electronics,headset,ακουστικά με μικρόφωνο
+home.electronics,keyboard,πληκτρολόγιο
+home.electronics,computer mouse,ποντίκι
+home.electronics,monitor,οθόνη υπολογιστή
+home.electronics,printer,εκτυπωτής
+home.electronics,camera,φωτογραφική μηχανή
+home.electronics,router,δρομολογητής
+home.electronics,cable,καλώδιο
+home.electronics,plug,φις
+home.electronics,socket,πρίζα
+home.electronics,switch,διακόπτης
+home.electronics,power bank,εξωτερική μπαταρία
+home.electronics,speaker,ηχείο
+home.electronics,display,οθόνη
+home.electronics,flash drive,στικάκι μνήμης
+home.electronics,smart watch,έξυπνο ρολόι
+home.bedding_laundry,pillow,μαξιλάρι
+home.bedding_laundry,blanket,κουβέρτα
+home.bedding_laundry,bed sheet,σεντόνι
+home.bedding_laundry,mattress,στρώμα
+home.bedding_laundry,quilt,πάπλωμα
+home.bedding_laundry,pillowcase,μαξιλαροθήκη
+home.bedding_laundry,duvet,παπλωματοθήκη
+home.bedding_laundry,detergent,απορρυπαντικό
+home.bedding_laundry,washing machine,πλυντήριο ρούχων
+home.bedding_laundry,clothesline,σκοινί απλώματος
+home.bedding_laundry,clothes peg,μανταλάκι
+home.bedding_laundry,iron,σίδερο
+home.bedding_laundry,ironing board,σιδερώστρα
+home.bedding_laundry,laundry basket,καλάθι ρούχων
+home.bedding_laundry,fabric softener,μαλακτικό
+home.bedding_laundry,stain,λεκές
+home.bedding_laundry,dryer,στεγνωτήριο
+home.bedding_laundry,folded clothes,διπλωμένα ρούχα
+home.bedding_laundry,bed cover,κάλυμμα κρεβατιού
+home.bedding_laundry,prayer mat,προσευχητάρι
+home.cooking_tools,pot,κατσαρόλα
+home.cooking_tools,pan,κατσαρολάκι
+home.cooking_tools,frying pan,τηγάνι
+home.cooking_tools,kettle,βραστήρας
+home.cooking_tools,ladle,κουτάλα
+home.cooking_tools,spatula,σπάτουλα
+home.cooking_tools,whisk,σύρμα χτυπήματος
+home.cooking_tools,grater,τρίφτης
+home.cooking_tools,colander,σουρωτήρι
+home.cooking_tools,cutting board,ξύλο κοπής
+home.cooking_tools,rolling pin,πλάστης
+home.cooking_tools,measuring cup,μεζούρα
+home.cooking_tools,pressure cooker,χύτρα ταχύτητας
+home.cooking_tools,teapot,τσαγιέρα
+home.cooking_tools,tongs,λαβίδα
+home.cooking_tools,peeler,αποφλοιωτής
+home.cooking_tools,baking tray,ταψί
+home.cooking_tools,lid,καπάκι
+home.cooking_tools,mortar and pestle,γουδί
+home.cooking_tools,oven mitt,γάντι φούρνου
+home.cooking_tools,blender,μπλέντερ
+home.cooking_tools,strainer,σίτα
+home.cooking_tools,apron,ποδιά
+home.doors_windows,door,πόρτα
+home.doors_windows,window,παράθυρο
+home.doors_windows,handle,λαβή
+home.doors_windows,lock,κλειδαριά
+home.doors_windows,key,κλειδί
+home.doors_windows,doorbell,κουδούνι
+home.doors_windows,hinge,μεντεσές
+home.doors_windows,gate,αυλόπορτα
+home.doors_windows,glass,τζάμι
+home.doors_windows,curtain rod,κουρτινόξυλο
+home.doors_windows,shutter,ρολό
+home.doors_windows,doorway,άνοιγμα πόρτας
+home.doors_windows,frame,κάσα
+home.doors_windows,screen door,σίτα πόρτας
+home.doors_windows,blinds,περσίδες
+home.doors_windows,peephole,ματάκι
+home.doors_windows,latch,σύρτης
+home.doors_windows,knock,χτύπημα
+home.decor_light,lamp,λάμπα
+home.decor_light,light bulb,λαμπτήρας
+home.decor_light,chandelier,πολυέλαιος
+home.decor_light,candle,κερί
+home.decor_light,vase,βάζο
+home.decor_light,picture frame,κορνίζα
+home.decor_light,painting,πίνακας
+home.decor_light,wallpaper,ταπετσαρία
+home.decor_light,clock,ρολόι τοίχου
+home.decor_light,rug,ταπέτο
+home.decor_light,flower pot,γλάστρα
+home.decor_light,night light,φωτάκι νυκτός
+home.decor_light,lantern,φανάρι
+home.decor_light,shade,αμπαζούρ
+home.decor_light,ornament,στολίδι
+home.decor_light,sunlight,ηλιακό φως
+home.decor_light,shadow,σκιά
+home.decor_light,bright,φωτεινός
+home.decor_light,dim,αμυδρός
+life.drinks,water,νερό
+life.drinks,juice,χυμός
+life.drinks,tea,τσάι
+life.drinks,coffee,καφές
+life.drinks,milk,γάλα
+life.drinks,lemonade,λεμονάδα
+life.drinks,orange juice,χυμός πορτοκάλι
+life.drinks,apple juice,χυμός μήλου
+life.drinks,mineral water,μεταλλικό νερό
+life.drinks,sparkling water,ανθρακούχο νερό
+life.drinks,soda,αναψυκτικό
+life.drinks,smoothie,σμούθι
+life.drinks,milkshake,μιλκσέικ
+life.drinks,green tea,πράσινο τσάι
+life.drinks,mint tea,τσάι μέντας
+life.drinks,hot chocolate,ζεστή σοκολάτα
+life.drinks,buttermilk,βουτυρόγαλα
+life.drinks,yogurt drink,ποτό γιαουρτιού
+life.drinks,coconut water,νερό καρύδας
+life.drinks,pomegranate juice,χυμός ροδιού
+life.drinks,carrot juice,χυμός καρότου
+life.drinks,ice,πάγος
+life.drinks,cold drink,κρύο ποτό
+life.drinks,hot drink,ζεστό ποτό
+life.drinks,thirsty,διψασμένος
+life.dairy_bakery,bread,ψωμί
+life.dairy_bakery,butter,βούτυρο
+life.dairy_bakery,cheese,τυρί
+life.dairy_bakery,yogurt,γιαούρτι
+life.dairy_bakery,cream,κρέμα γάλακτος
+life.dairy_bakery,cake,τούρτα
+life.dairy_bakery,biscuit,μπισκότο
+life.dairy_bakery,toast,φρυγανιά
+life.dairy_bakery,bun,ψωμάκι
+life.dairy_bakery,croissant,κρουασάν
+life.dairy_bakery,flour,αλεύρι
+life.dairy_bakery,dough,ζύμη
+life.dairy_bakery,bakery,αρτοποιείο
+life.dairy_bakery,pie,πίτα
+life.dairy_bakery,muffin,μάφιν
+life.dairy_bakery,baguette,μπαγκέτα
+life.dairy_bakery,flatbread,λαγάνα
+life.dairy_bakery,fresh cheese,φρέσκο τυρί
+life.dairy_bakery,ghee,καθαρισμένο βούτυρο
+life.dairy_bakery,cream cheese,τυρί κρέμα
+life.dairy_bakery,sliced bread,ψωμί σε φέτες
+life.dairy_bakery,whole wheat bread,ψωμί ολικής αλέσεως
+life.dairy_bakery,egg,αυγό
+life.dairy_bakery,baked,ψημένος
+life.meat_fish,chicken,κοτόπουλο
+life.meat_fish,beef,μοσχαρίσιο κρέας
+life.meat_fish,lamb,αρνίσιο κρέας
+life.meat_fish,mutton,κρέας προβάτου
+life.meat_fish,fish,ψάρι
+life.meat_fish,shrimp,γαρίδα
+life.meat_fish,tuna,τόνος
+life.meat_fish,salmon,σολομός
+life.meat_fish,minced meat,κιμάς
+life.meat_fish,meatball,κεφτές
+life.meat_fish,kebab,κεμπάπ
+life.meat_fish,grilled chicken,κοτόπουλο ψητό
+life.meat_fish,roast,ψητό
+life.meat_fish,steak,μπριζόλα
+life.meat_fish,liver,συκώτι
+life.meat_fish,turkey,γαλοπούλα
+life.meat_fish,sardine,σαρδέλα
+life.meat_fish,crab,καβούρι
+life.meat_fish,fish fillet,φιλέτο ψαριού
+life.meat_fish,bone broth,ζωμός οστών
+life.meat_fish,halal meat,χαλάλ κρέας
+life.meat_fish,fresh fish,φρέσκο ψάρι
+life.meat_fish,frozen meat,κατεψυγμένο κρέας
+life.meat_fish,butcher,χασάπης
+life.sweets_snacks,chocolate,σοκολάτα
+life.sweets_snacks,candy,καραμέλα
+life.sweets_snacks,ice cream,παγωτό
+life.sweets_snacks,cookie,κουλουράκι
+life.sweets_snacks,chips,πατατάκια
+life.sweets_snacks,popcorn,ποπ κορν
+life.sweets_snacks,nuts,ξηροί καρποί
+life.sweets_snacks,almond,αμύγδαλο
+life.sweets_snacks,peanut,φυστίκι
+life.sweets_snacks,cashew,κάσιους
+life.sweets_snacks,raisin,σταφίδα
+life.sweets_snacks,dates,χουρμάδες
+life.sweets_snacks,honey,μέλι
+life.sweets_snacks,jam,μαρμελάδα
+life.sweets_snacks,pudding,πουτίγκα
+life.sweets_snacks,sweet,γλυκό
+life.sweets_snacks,baklava,μπακλαβάς
+life.sweets_snacks,donut,λουκουμάς
+life.sweets_snacks,dried fruit,αποξηραμένα φρούτα
+life.sweets_snacks,granola,γκρανόλα
+life.sweets_snacks,pancake,τηγανίτα
+life.sweets_snacks,snack,σνακ
+life.sweets_snacks,sugar,ζάχαρη
+life.sweets_snacks,sweetness,γλυκύτητα
+life.sweets_snacks,dessert,επιδόρπιο
+life.cooking_methods,boil,βράζω
+life.cooking_methods,fry,τηγανίζω
+life.cooking_methods,bake,ψήνω
+life.cooking_methods,grill,ψήνω στη σχάρα
+life.cooking_methods,steam,μαγειρεύω στον ατμό
+life.cooking_methods,roast,καβουρδίζω
+life.cooking_methods,stir,ανακατεύω
+life.cooking_methods,chop,ψιλοκόβω
+life.cooking_methods,slice,κόβω σε φέτες
+life.cooking_methods,peel,ξεφλουδίζω
+life.cooking_methods,mix,αναμειγνύω
+life.cooking_methods,knead,ζυμώνω
+life.cooking_methods,pour,ρίχνω
+life.cooking_methods,season,καρυκεύω
+life.cooking_methods,wash vegetables,πλένω λαχανικά
+life.cooking_methods,cook,μαγειρεύω
+life.cooking_methods,heat,ζεσταίνω
+life.cooking_methods,cool down,ψύχω
+life.cooking_methods,taste,γεύομαι
+life.cooking_methods,serve,σερβίρω
+life.cooking_methods,stew,σιγοβράζω
+life.cooking_methods,sprinkle,πασπαλίζω
+life.cooking_methods,cut into cubes,κόβω σε κύβους
+life.cooking_methods,cooked,μαγειρεμένος
+life.restaurant,restaurant,εστιατόριο
+life.restaurant,menu,μενού
+life.restaurant,waiter,σερβιτόρος
+life.restaurant,bill,λογαριασμός
+life.restaurant,table for two,τραπέζι για δύο
+life.restaurant,order,παραγγελία
+life.restaurant,breakfast,πρωινό
+life.restaurant,lunch,μεσημεριανό
+life.restaurant,dinner,βραδινό
+life.restaurant,starter,ορεκτικό
+life.restaurant,main course,κυρίως πιάτο
+life.restaurant,tip,φιλοδώρημα
+life.restaurant,napkin,χαρτοπετσέτα
+life.restaurant,plate,πιάτο
+life.restaurant,fork,πιρούνι
+life.restaurant,spoon,κουτάλι
+life.restaurant,knife,μαχαίρι
+life.restaurant,cup,φλιτζάνι
+life.restaurant,bowl,μπολ
+life.restaurant,reservation,κράτηση
+life.restaurant,delicious,νόστιμος
+life.restaurant,hungry,πεινασμένος
+life.restaurant,full,χορτάτος
+life.restaurant,takeaway,πακέτο
+life.restaurant,chef,σεφ
+life.personal_care,soap,σαπούνι
+life.personal_care,shampoo,σαμπουάν
+life.personal_care,toothbrush,οδοντόβουρτσα
+life.personal_care,toothpaste,οδοντόκρεμα
+life.personal_care,towel,πετσέτα
+life.personal_care,comb,χτένα
+life.personal_care,razor,ξυραφάκι
+life.personal_care,perfume,άρωμα
+life.personal_care,lotion,λοσιόν
+life.personal_care,sunscreen,αντηλιακό
+life.personal_care,nail clipper,νυχοκόπτης
+life.personal_care,tissue,χαρτομάντιλο
+life.personal_care,deodorant,αποσμητικό
+life.personal_care,hair oil,λάδι μαλλιών
+life.personal_care,cotton,βαμβάκι
+life.personal_care,mouthwash,στοματικό διάλυμα
+life.personal_care,miswak,
+life.personal_care,face wash,καθαριστικό προσώπου
+life.personal_care,hand wash,υγρό σαπούνι
+life.personal_care,bath,λουτρό
+life.personal_care,haircut,κούρεμα
+life.personal_care,beard,γένια
+life.personal_care,clean hands,καθαρά χέρια
+life.personal_care,hygiene,υγιεινή
+life.personal_care,mirror,καθρεφτάκι
+life.medical,medicine,φάρμακο
+life.medical,tablet,χάπι
+life.medical,syrup,σιρόπι
+life.medical,injection,ένεση
+life.medical,bandage,επίδεσμος
+life.medical,thermometer,θερμόμετρο
+life.medical,fever,πυρετός
+life.medical,cough,βήχας
+life.medical,cold,κρυολόγημα
+life.medical,headache,πονοκέφαλος
+life.medical,stomachache,στομαχόπονος
+life.medical,toothache,πονόδοντος
+life.medical,pain,πόνος
+life.medical,wound,πληγή
+life.medical,first aid,πρώτες βοήθειες
+life.medical,ambulance,ασθενοφόρο
+life.medical,pharmacy,φαρμακείο
+life.medical,nurse,νοσοκόμα
+life.medical,dentist,οδοντίατρος
+life.medical,patient,ασθενής
+life.medical,prescription,συνταγή
+life.medical,surgery,χειρουργείο
+life.medical,recovery,ανάρρωση
+life.medical,healthy,υγιής
+life.personality,kind,καλοσυνάτος
+life.personality,honest,ειλικρινής
+life.personality,brave,θαρραλέος
+life.personality,patient,υπομονετικός
+life.personality,polite,ευγενικός
+life.personality,generous,γενναιόδωρος
+life.personality,funny,αστείος
+life.personality,smart,έξυπνος
+life.personality,shy,ντροπαλός
+life.personality,lazy,τεμπέλης
+life.personality,hardworking,εργατικός
+life.personality,calm,ήρεμος
+life.personality,curious,περίεργος
+life.personality,careful,προσεκτικός
+life.personality,creative,δημιουργικός
+life.personality,modest,ταπεινός
+life.personality,trustworthy,αξιόπιστος
+life.personality,friendly,φιλικός
+life.personality,determined,αποφασιστικός
+life.personality,grateful,ευγνώμων
+life.personality,stubborn,πεισματάρης
+life.personality,responsible,υπεύθυνος
+life.personality,selfish,εγωιστής
+life.personality,cheerful,χαρούμενος
+life.relationships,friend,φίλος
+life.relationships,neighbor,γείτονας
+life.relationships,colleague,συνάδελφος
+life.relationships,classmate,συμμαθητής
+life.relationships,teacher,δάσκαλος
+life.relationships,guest,επισκέπτης
+life.relationships,host,οικοδεσπότης
+life.relationships,relative,συγγενής
+life.relationships,cousin,ξάδελφος
+life.relationships,uncle,θείος
+life.relationships,aunt,θεία
+life.relationships,grandfather,παππούς
+life.relationships,grandmother,γιαγιά
+life.relationships,nephew,ανιψιός
+life.relationships,niece,ανιψιά
+life.relationships,twin,δίδυμο
+life.relationships,husband,άνδρας
+life.relationships,wife,σύζυγος
+life.relationships,in-laws,πεθερικά
+life.relationships,stranger,ξένος
+life.relationships,community,κοινότητα
+life.relationships,trust,εμπιστοσύνη
+life.relationships,help,βοήθεια
+life.relationships,visit,επίσκεψη
+life.relationships,promise,υπόσχεση
+life.shopping,shop,μαγαζί
+life.shopping,market,αγορά
+life.shopping,supermarket,σούπερ μάρκετ
+life.shopping,price,τιμή
+life.shopping,discount,έκπτωση
+life.shopping,cash,μετρητά
+life.shopping,credit card,πιστωτική κάρτα
+life.shopping,receipt,απόδειξη
+life.shopping,basket,καλάθι
+life.shopping,shopping cart,καρότσι αγορών
+life.shopping,cashier,ταμίας
+life.shopping,customer,πελάτης
+life.shopping,seller,πωλητής
+life.shopping,buy,αγοράζω
+life.shopping,sell,πουλάω
+life.shopping,pay,πληρώνω
+life.shopping,change,ρέστα
+life.shopping,expensive,ακριβός
+life.shopping,cheap,φθηνός
+life.shopping,size,μέγεθος
+life.shopping,fit,ταιριάζει
+life.shopping,bag,τσάντα
+life.shopping,shopping list,λίστα αγορών
+life.shopping,open,ανοιχτό
+life.shopping,closed,κλειστό
+life.hobbies,reading,διάβασμα
+life.hobbies,drawing,σχέδιο
+life.hobbies,painting,ζωγραφική
+life.hobbies,photography,φωτογραφία
+life.hobbies,gardening,κηπουρική
+life.hobbies,cooking,μαγειρική
+life.hobbies,fishing,ψάρεμα
+life.hobbies,hiking,πεζοπορία
+life.hobbies,cycling,ποδηλασία
+life.hobbies,swimming,κολύμπι
+life.hobbies,chess,σκάκι
+life.hobbies,puzzle,γρίφος
+life.hobbies,collecting,συλλογή
+life.hobbies,knitting,πλέξιμο
+life.hobbies,sewing,ράψιμο
+life.hobbies,writing,γράψιμο
+life.hobbies,calligraphy,καλλιγραφία
+life.hobbies,travel,ταξίδι
+life.hobbies,camping,κάμπινγκ
+life.hobbies,football,ποδόσφαιρο
+life.hobbies,cricket,κρίκετ
+life.hobbies,badminton,μπάντμιντον
+life.hobbies,volunteering,εθελοντισμός
+life.hobbies,learning,εκμάθηση
+life.kids_play,toy,παιχνιδάκι
+life.kids_play,ball,μπάλα
+life.kids_play,doll,κούκλα
+life.kids_play,puzzle piece,κομμάτι παζλ
+life.kids_play,building blocks,τουβλάκια
+life.kids_play,slide,τσουλήθρα
+life.kids_play,swing,κούνια
+life.kids_play,playground,παιδική χαρά
+life.kids_play,kite,χαρταετός
+life.kids_play,balloon,μπαλόνι
+life.kids_play,crayon,κηρομπογιές
+life.kids_play,coloring book,βιβλίο ζωγραφικής
+life.kids_play,story,ιστορία
+life.kids_play,hide and seek,κρυφτό
+life.kids_play,jump rope,σχοινάκι
+life.kids_play,marbles,βώλοι
+life.kids_play,toy car,αυτοκινητάκι
+life.kids_play,sandbox,αμμοδοχείο
+life.kids_play,bicycle,ποδήλατο
+life.kids_play,play,παίζω
+life.kids_play,laugh,γελάω
+life.kids_play,race,κούρσα
+life.kids_play,game,παιχνίδι
+life.kids_play,team,ομάδα
+life.appearance,tall,ψηλός
+life.appearance,short,κοντός
+life.appearance,thin,αδύνατος
+life.appearance,strong,δυνατός
+life.appearance,young,νέος
+life.appearance,old,ηλικιωμένος
+life.appearance,beautiful,όμορφος
+life.appearance,handsome,ωραίος
+life.appearance,neat,περιποιημένος
+life.appearance,black hair,μαύρα μαλλιά
+life.appearance,long hair,μακριά μαλλιά
+life.appearance,curly hair,σγουρά μαλλιά
+life.appearance,brown eyes,καστανά μάτια
+life.appearance,smile,χαμόγελο
+life.appearance,glasses,γυαλιά
+life.appearance,hat,καπέλο
+life.appearance,scarf,κασκόλ
+life.appearance,clean clothes,καθαρά ρούχα
+life.appearance,pale,χλωμός
+life.appearance,tanned,μαυρισμένος
+life.appearance,wrinkle,ρυτίδα
+life.appearance,face,πρόσωπο
+life.appearance,height,ύψος
+life.appearance,weight,βάρος
+life.senses,sight,όραση
+life.senses,hearing,ακοή
+life.senses,smell,όσφρηση
+life.senses,taste,γεύση
+life.senses,touch,αφή
+life.senses,see,βλέπω
+life.senses,hear,ακούω
+life.senses,feel,αισθάνομαι
+life.senses,loud noise,δυνατός θόρυβος
+life.senses,silence,ησυχία
+life.senses,sweet taste,γλυκιά γεύση
+life.senses,bitter,πικρός
+life.senses,salty,αλμυρός
+life.senses,sour taste,ξινή γεύση
+life.senses,soft,μαλακός
+life.senses,rough,τραχύς
+life.senses,smooth,λείος
+life.senses,hot,καυτός
+life.senses,cold,κρύος
+life.senses,fragrant,μυρωδάτος
+life.senses,bright light,έντονο φως
+life.senses,sound,ήχος
+life.senses,color,χρώμα
+life.senses,blurry,θολός
+study.subjects,mathematics,μαθηματικά
+study.subjects,science,φυσικές επιστήμες
+study.subjects,physics,φυσική
+study.subjects,chemistry,χημεία
+study.subjects,biology,βιολογία
+study.subjects,history,ιστορία
+study.subjects,geography,γεωγραφία
+study.subjects,language,γλώσσα
+study.subjects,literature,λογοτεχνία
+study.subjects,grammar,γραμματική
+study.subjects,art,τέχνη
+study.subjects,physical education,φυσική αγωγή
+study.subjects,computer science,πληροφορική
+study.subjects,economics,οικονομία
+study.subjects,philosophy,φιλοσοφία
+study.subjects,psychology,ψυχολογία
+study.subjects,medicine,ιατρική
+study.subjects,engineering,μηχανική
+study.subjects,law,νομική
+study.subjects,astronomy,αστρονομία
+study.subjects,handwriting,γραφή
+study.subjects,reading,ανάγνωση
+study.subjects,spelling,ορθογραφία
+study.subjects,subject,μάθημα
+study.math,number,αριθμός
+study.math,addition,πρόσθεση
+study.math,subtraction,αφαίρεση
+study.math,multiplication,πολλαπλασιασμός
+study.math,division,διαίρεση
+study.math,fraction,κλάσμα
+study.math,decimal,δεκαδικός
+study.math,percentage,ποσοστό
+study.math,equation,εξίσωση
+study.math,angle,γωνία
+study.math,triangle,τρίγωνο
+study.math,square,τετράγωνο
+study.math,circle,κύκλος
+study.math,rectangle,ορθογώνιο
+study.math,line,γραμμή
+study.math,area,εμβαδόν
+study.math,perimeter,περίμετρος
+study.math,volume,όγκος
+study.math,average,μέσος όρος
+study.math,zero,μηδέν
+study.math,even number,ζυγός αριθμός
+study.math,odd number,μονός αριθμός
+study.math,total,σύνολο
+study.math,calculate,υπολογίζω
+study.science_lab,experiment,πείραμα
+study.science_lab,microscope,μικροσκόπιο
+study.science_lab,test tube,δοκιμαστικός σωλήνας
+study.science_lab,beaker,ποτήρι ζέσεως
+study.science_lab,magnet,μαγνήτης
+study.science_lab,atom,άτομο
+study.science_lab,molecule,μόριο
+study.science_lab,energy,ενέργεια
+study.science_lab,force,δύναμη
+study.science_lab,gravity,βαρύτητα
+study.science_lab,electricity,ηλεκτρισμός
+study.science_lab,circuit,ηλεκτρικό κύκλωμα
+study.science_lab,temperature,θερμοκρασία
+study.science_lab,measurement,μέτρηση
+study.science_lab,scale,κλίμακα
+study.science_lab,result,αποτέλεσμα
+study.science_lab,hypothesis,υπόθεση
+study.science_lab,observation,παρατήρηση
+study.science_lab,liquid,υγρό
+study.science_lab,solid,στερεό
+study.science_lab,gas,αέριο
+study.science_lab,oxygen,οξυγόνο
+study.science_lab,cell,κύτταρο
+study.science_lab,laboratory,εργαστήριο
+study.computing,program,πρόγραμμα
+study.computing,software,λογισμικό
+study.computing,hardware,υλικό
+study.computing,file,αρχείο
+study.computing,folder,φάκελος
+study.computing,password,κωδικός πρόσβασης
+study.computing,internet,διαδίκτυο
+study.computing,website,ιστότοπος
+study.computing,email,ηλεκτρονικό ταχυδρομείο
+study.computing,download,λήψη
+study.computing,upload,μεταφόρτωση
+study.computing,search,αναζήτηση
+study.computing,click,κλικ
+study.computing,data,δεδομένα
+study.computing,code,κώδικας
+study.computing,application,εφαρμογή
+study.computing,network,δίκτυο
+study.computing,virus,ιός
+study.computing,backup,αντίγραφο ασφαλείας
+study.computing,update,ενημέρωση
+study.computing,account,λογαριασμός
+study.computing,link,σύνδεσμος
+study.computing,save,αποθηκεύω
+study.computing,delete,διαγράφω
+study.phone_comm,phone call,τηλεφώνημα
+study.phone_comm,message,μήνυμα
+study.phone_comm,text message,γραπτό μήνυμα
+study.phone_comm,contact,επαφή
+study.phone_comm,phone number,αριθμός τηλεφώνου
+study.phone_comm,signal,σήμα
+study.phone_comm,voicemail,τηλεφωνητής
+study.phone_comm,video call,βιντεοκλήση
+study.phone_comm,ring,χτυπάω
+study.phone_comm,answer the phone,σηκώνω το τηλέφωνο
+study.phone_comm,hang up,κλείνω το τηλέφωνο
+study.phone_comm,busy line,κατειλημμένο
+study.phone_comm,wrong number,λάθος νούμερο
+study.phone_comm,speak slowly,μιλήστε αργά
+study.phone_comm,repeat please,επαναλάβετε παρακαλώ
+study.phone_comm,call back,ξαναπαίρνω τηλέφωνο
+study.phone_comm,leave a message,αφήνω μήνυμα
+study.phone_comm,send,στέλνω
+study.phone_comm,receive,λαμβάνω
+study.phone_comm,attachment,συνημμένο
+study.phone_comm,reply,απαντώ
+study.phone_comm,forward,προωθώ
+study.phone_comm,notification,ειδοποίηση
+study.phone_comm,online,σε σύνδεση
+study.adverbs,always,πάντα
+study.adverbs,never,ποτέ
+study.adverbs,sometimes,μερικές φορές
+study.adverbs,often,συχνά
+study.adverbs,usually,συνήθως
+study.adverbs,rarely,σπάνια
+study.adverbs,now,τώρα
+study.adverbs,soon,σύντομα
+study.adverbs,already,ήδη
+study.adverbs,yet,ακόμα
+study.adverbs,again,πάλι
+study.adverbs,together,μαζί
+study.adverbs,quickly,γρήγορα
+study.adverbs,slowly,αργά
+study.adverbs,carefully,προσεκτικά
+study.adverbs,well,καλά
+study.adverbs,very,πολύ
+study.adverbs,too,υπερβολικά
+study.adverbs,almost,σχεδόν
+study.adverbs,only,μόνο
+study.adverbs,here,εδώ
+study.adverbs,there,εκεί
+study.adverbs,everywhere,παντού
+study.adverbs,today,σήμερα
+study.adverbs,tomorrow,αύριο
+study.adverbs,yesterday,χθες
+study.prepositions,in,σε
+study.prepositions,on,πάνω σε
+study.prepositions,under,κάτω από
+study.prepositions,above,πάνω από
+study.prepositions,between,ανάμεσα
+study.prepositions,behind,πίσω από
+study.prepositions,in front of,μπροστά από
+study.prepositions,next to,δίπλα σε
+study.prepositions,near,κοντά σε
+study.prepositions,inside,μέσα σε
+study.prepositions,outside,έξω από
+study.prepositions,with,με
+study.prepositions,without,χωρίς
+study.prepositions,from,από
+study.prepositions,to,προς
+study.prepositions,for,για
+study.prepositions,about,σχετικά με
+study.prepositions,before,πριν
+study.prepositions,after,μετά
+study.prepositions,during,κατά τη διάρκεια
+study.prepositions,until,μέχρι
+study.prepositions,across,απέναντι
+study.prepositions,through,μέσα από
+study.prepositions,towards,προς το
+study.prepositions,around,γύρω από
+study.verbs_motion,go,πηγαίνω
+study.verbs_motion,come,έρχομαι
+study.verbs_motion,walk,περπατάω
+study.verbs_motion,run,τρέχω
+study.verbs_motion,jump,πηδάω
+study.verbs_motion,climb,σκαρφαλώνω
+study.verbs_motion,enter,μπαίνω
+study.verbs_motion,leave,φεύγω
+study.verbs_motion,arrive,φτάνω
+study.verbs_motion,return,επιστρέφω
+study.verbs_motion,turn,στρίβω
+study.verbs_motion,stop,σταματάω
+study.verbs_motion,follow,ακολουθώ
+study.verbs_motion,go across,διασχίζω
+study.verbs_motion,fall,πέφτω
+study.verbs_motion,rise,ανεβαίνω
+study.verbs_motion,move,κινούμαι
+study.verbs_motion,travel,ταξιδεύω
+study.verbs_motion,fly,πετάω
+study.verbs_motion,swim,κολυμπάω
+study.verbs_motion,ride,ιππεύω
+study.verbs_motion,drive,οδηγώ
+study.verbs_motion,carry,κουβαλάω
+study.verbs_motion,push,σπρώχνω
+study.verbs_motion,pull,τραβάω
+study.verbs_mind,think,σκέφτομαι
+study.verbs_mind,know,ξέρω
+study.verbs_mind,understand,καταλαβαίνω
+study.verbs_mind,remember,θυμάμαι
+study.verbs_mind,forget,ξεχνάω
+study.verbs_mind,believe,πιστεύω
+study.verbs_mind,decide,αποφασίζω
+study.verbs_mind,imagine,φαντάζομαι
+study.verbs_mind,learn,μαθαίνω
+study.verbs_mind,wonder,αναρωτιέμαι
+study.verbs_mind,guess,μαντεύω
+study.verbs_mind,doubt,αμφιβάλλω
+study.verbs_mind,hope,ελπίζω
+study.verbs_mind,want,θέλω
+study.verbs_mind,need,χρειάζομαι
+study.verbs_mind,like,μου αρέσει
+study.verbs_mind,prefer,προτιμώ
+study.verbs_mind,choose,επιλέγω
+study.verbs_mind,agree,συμφωνώ
+study.verbs_mind,disagree,διαφωνώ
+study.verbs_mind,focus,εστιάζω
+study.verbs_mind,notice,παρατηρώ
+study.verbs_mind,realize,αντιλαμβάνομαι
+study.verbs_mind,consider,εξετάζω
+study.business,company,εταιρεία
+study.business,manager,διευθυντής
+study.business,employee,υπάλληλος
+study.business,salary,μισθός
+study.business,contract,συμβόλαιο
+study.business,customer service,εξυπηρέτηση πελατών
+study.business,profit,κέρδος
+study.business,price list,τιμοκατάλογος
+study.business,invoice,τιμολόγιο
+study.business,meeting room,αίθουσα συσκέψεων
+study.business,project,έργο
+study.business,deadline,προθεσμία
+study.business,budget,προϋπολογισμός
+study.business,client,πελάτης
+study.business,partner,συνεργάτης
+study.business,market,αγορά αγαθών
+study.business,product,προϊόν
+study.business,service,υπηρεσία
+study.business,report,αναφορά
+study.business,goal,στόχος
+study.business,team leader,επικεφαλής ομάδας
+study.business,interview,συνέντευξη εργασίας
+study.business,resume,βιογραφικό
+study.business,trade,επάγγελμα
+study.documents,document,έγγραφο
+study.documents,form,φόρμα
+study.documents,signature,υπογραφή
+study.documents,passport,διαβατήριο
+study.documents,identity card,ταυτότητα
+study.documents,certificate,πιστοποιητικό
+study.documents,letter,επιστολή
+study.documents,envelope,φάκελος
+study.documents,stamp,γραμματόσημο
+study.documents,copy,αντίγραφο
+study.documents,original,πρωτότυπο
+study.documents,application form,αίτηση
+study.documents,address,διεύθυνση
+study.documents,year of birth,έτος γέννησης
+study.documents,name,όνομα
+study.documents,page,σελίδα
+study.documents,folder,ντοσιέ
+study.documents,paper,χαρτί
+study.documents,pen,στυλό
+study.documents,print,εκτυπώνω
+study.documents,scan,σαρώνω
+study.documents,fill in,συμπληρώνω
+study.documents,sign,υπογράφω
+study.documents,file,αρχείο
+study.media_news,news,ειδήσεις
+study.media_news,newspaper,εφημερίδα
+study.media_news,magazine,περιοδικό
+study.media_news,radio,ραδιόφωνο
+study.media_news,television channel,τηλεοπτικό κανάλι
+study.media_news,headline,τίτλος
+study.media_news,article,άρθρο
+study.media_news,report,ρεπορτάζ
+study.media_news,journalist,δημοσιογράφος
+study.media_news,interview,συνέντευξη
+study.media_news,documentary,ντοκιμαντέρ
+study.media_news,weather forecast,πρόγνωση καιρού
+study.media_news,advertisement,διαφήμιση
+study.media_news,source,πηγή
+study.media_news,fact,γεγονός
+study.media_news,opinion,γνώμη
+study.media_news,channel,κανάλι ειδήσεων
+study.media_news,podcast,ποντκάστ
+study.media_news,video,βίντεο
+study.media_news,photo,φωτογραφία
+study.media_news,subscribe,εγγράφομαι
+study.media_news,publish,δημοσιεύω
+study.media_news,read the news,διαβάζω ειδήσεις
+study.media_news,watch,παρακολουθώ
+study.media_news,broadcast,μετάδοση
+study.language_learning,word,λέξη
+study.language_learning,sentence,πρόταση
+study.language_learning,letter,γράμμα
+study.language_learning,alphabet,αλφάβητο
+study.language_learning,pronunciation,προφορά
+study.language_learning,meaning,νόημα
+study.language_learning,translation,μετάφραση
+study.language_learning,dictionary,λεξικό
+study.language_learning,vocabulary,λεξιλόγιο
+study.language_learning,conversation,συζήτηση
+study.language_learning,question,ερώτηση
+study.language_learning,answer,απάντηση
+study.language_learning,example,παράδειγμα
+study.language_learning,mistake,λάθος
+study.language_learning,correct,διορθώνω
+study.language_learning,practice,εξάσκηση
+study.language_learning,lesson,μάθημα
+study.language_learning,accent,τόνος φωνής
+study.language_learning,native speaker,φυσικός ομιλητής
+study.language_learning,fluent,άνετος
+study.language_learning,beginner,αρχάριος
+study.language_learning,advanced,προχωρημένος
+study.language_learning,memorize,απομνημονεύω
+study.language_learning,review,επανάληψη
+study.exams_study,exam,εξέταση
+study.exams_study,test,τεστ
+study.exams_study,grade,βαθμός
+study.exams_study,pass,περνάω
+study.exams_study,fail,αποτυγχάνω
+study.exams_study,homework,εργασία για το σπίτι
+study.exams_study,notebook,τετράδιο
+study.exams_study,textbook,σχολικό βιβλίο
+study.exams_study,timetable,ωρολόγιο πρόγραμμα
+study.exams_study,schedule,πρόγραμμα
+study.exams_study,revision,αναθεώρηση
+study.exams_study,score,βαθμολογία
+study.exams_study,diploma,δίπλωμα
+study.exams_study,degree,πτυχίο
+study.exams_study,scholarship,υποτροφία
+study.exams_study,semester,εξάμηνο
+study.exams_study,lecture,διάλεξη
+study.exams_study,library,βιβλιοθήκη
+study.exams_study,student,φοιτητής
+study.exams_study,university,πανεπιστήμιο
+study.exams_study,school,σχολείο
+study.exams_study,research,έρευνα
+study.exams_study,knowledge,γνώση
+study.exams_study,concentrate,συγκεντρώνομαι
+study.quantities,a lot,πολύ
+study.quantities,a little,λίγο
+study.quantities,many,πολλοί
+study.quantities,few,λίγοι
+study.quantities,some,μερικοί
+study.quantities,all,όλοι
+study.quantities,none,κανένας
+study.quantities,half,μισό
+study.quantities,quarter,τέταρτο
+study.quantities,double,διπλάσιο
+study.quantities,pair,ζευγάρι
+study.quantities,dozen,δωδεκάδα
+study.quantities,hundred,εκατό
+study.quantities,thousand,χίλια
+study.quantities,million,εκατομμύριο
+study.quantities,kilogram,κιλό
+study.quantities,gram,γραμμάριο
+study.quantities,liter,λίτρο
+study.quantities,meter,μέτρο
+study.quantities,kilometer,χιλιόμετρο
+study.quantities,centimeter,εκατοστό
+study.quantities,piece,κομμάτι
+study.quantities,bunch,ματσάκι
+study.quantities,enough,αρκετά
+study.quantities,more,περισσότερο
+study.quantities,less,λιγότερο
+study.calendar,day,ημέρα
+study.calendar,week,εβδομάδα
+study.calendar,month,μήνας
+study.calendar,year,έτος
+study.calendar,Monday,Δευτέρα
+study.calendar,Tuesday,Τρίτη
+study.calendar,Wednesday,Τετάρτη
+study.calendar,Thursday,Πέμπτη
+study.calendar,Friday,Παρασκευή
+study.calendar,Saturday,Σάββατο
+study.calendar,Sunday,Κυριακή
+study.calendar,weekend,Σαββατοκύριακο
+study.calendar,January,Ιανουάριος
+study.calendar,February,Φεβρουάριος
+study.calendar,March,Μάρτιος
+study.calendar,April,Απρίλιος
+study.calendar,May,Μάιος
+study.calendar,June,Ιούνιος
+study.calendar,July,Ιούλιος
+study.calendar,August,Αύγουστος
+study.calendar,September,Σεπτέμβριος
+study.calendar,October,Οκτώβριος
+study.calendar,November,Νοέμβριος
+study.calendar,December,Δεκέμβριος
+study.calendar,season,εποχή
+study.calendar,spring,άνοιξη
+study.calendar,summer,καλοκαίρι
+study.calendar,autumn,φθινόπωρο
+study.calendar,winter,χειμώνας
+study.calendar,hour,ώρα
+study.calendar,minute,λεπτό
+study.calendar,second,δευτερόλεπτο
+study.calendar,noon,μεσημέρι
+study.calendar,midnight,μεσάνυχτα
+study.calendar,calendar,ημερολόγιο
+study.calendar,day of the month,ημερομηνία
+study.calendar,holiday,γιορτή
+study.calendar,Ramadan,Ραμαζάνι
+study.calendar,Eid,Μπαϊράμι
+world.geography,mountain,βουνό
+world.geography,hill,λόφος
+world.geography,valley,κοιλάδα
+world.geography,river,ποτάμι
+world.geography,lake,λίμνη
+world.geography,sea,θάλασσα
+world.geography,ocean,ωκεανός
+world.geography,island,νησί
+world.geography,desert,έρημος
+world.geography,forest,δάσος
+world.geography,plain,πεδιάδα
+world.geography,plateau,οροπέδιο
+world.geography,coast,ακτή
+world.geography,beach,παραλία
+world.geography,waterfall,καταρράκτης
+world.geography,volcano,ηφαίστειο
+world.geography,cave,σπηλιά
+world.geography,map,χάρτης
+world.geography,continent,ήπειρος
+world.geography,north,βορράς
+world.geography,south,νότος
+world.geography,east,ανατολή
+world.geography,west,δύση
+world.geography,globe,υδρόγειος
+world.water_sea,wave,κύμα
+world.water_sea,tide,παλίρροια
+world.water_sea,salt water,αλμυρό νερό
+world.water_sea,fresh water,γλυκό νερό
+world.water_sea,spring,πηγή
+world.water_sea,well,πηγάδι
+world.water_sea,pond,λιμνούλα
+world.water_sea,stream,ρυάκι
+world.water_sea,rain,βροχή
+world.water_sea,flood,πλημμύρα
+world.water_sea,dam,φράγμα
+world.water_sea,bay,κόλπος
+world.water_sea,harbor,λιμάνι
+world.water_sea,boat,βάρκα
+world.water_sea,ship,πλοίο
+world.water_sea,sail,ιστίο
+world.water_sea,anchor,άγκυρα
+world.water_sea,lighthouse,φάρος
+world.water_sea,shell,κοχύλι
+world.water_sea,coral,κοράλλι
+world.water_sea,sand,άμμος
+world.water_sea,deep,βαθύς
+world.water_sea,shallow,ρηχός
+world.water_sea,drop,σταγόνα
+world.countries,country,χώρα
+world.countries,capital,πρωτεύουσα
+world.countries,flag,σημαία
+world.countries,border,σύνορο
+world.countries,citizen,πολίτης
+world.countries,nationality,εθνικότητα
+world.countries,Saudi Arabia,Σαουδική Αραβία
+world.countries,Egypt,Αίγυπτος
+world.countries,Jordan,Ιορδανία
+world.countries,Syria,Συρία
+world.countries,Iraq,Ιράκ
+world.countries,Turkey,Τουρκία
+world.countries,Iran,Ιράν
+world.countries,India,Ινδία
+world.countries,Pakistan,Πακιστάν
+world.countries,Bangladesh,Μπαγκλαντές
+world.countries,China,Κίνα
+world.countries,Japan,Ιαπωνία
+world.countries,Indonesia,Ινδονησία
+world.countries,Malaysia,Μαλαισία
+world.countries,Russia,Ρωσία
+world.countries,Germany,Γερμανία
+world.countries,France,Γαλλία
+world.countries,Spain,Ισπανία
+world.countries,Italy,Ιταλία
+world.countries,United Kingdom,Ηνωμένο Βασίλειο
+world.countries,United States,Ηνωμένες Πολιτείες
+world.countries,Canada,Καναδάς
+world.countries,Brazil,Βραζιλία
+world.countries,Nigeria,Νιγηρία
+world.countries,Morocco,Μαρόκο
+world.countries,Australia,Αυστραλία
+world.plants_trees,tree,δέντρο
+world.plants_trees,flower,λουλούδι
+world.plants_trees,rose,τριαντάφυλλο
+world.plants_trees,grass,γρασίδι
+world.plants_trees,leaf,φύλλο
+world.plants_trees,branch,κλαδί
+world.plants_trees,root,ρίζα
+world.plants_trees,seed,σπόρος
+world.plants_trees,trunk,κορμός
+world.plants_trees,bush,θάμνος
+world.plants_trees,palm tree,φοινικόδεντρο
+world.plants_trees,olive tree,ελιά
+world.plants_trees,oak,βελανιδιά
+world.plants_trees,pine,πεύκο
+world.plants_trees,bamboo,μπαμπού
+world.plants_trees,cactus,κάκτος
+world.plants_trees,moss,βρύο
+world.plants_trees,petal,πέταλο
+world.plants_trees,fruit tree,οπωροφόρο δέντρο
+world.plants_trees,mango tree,μανγκιά
+world.plants_trees,banana tree,μπανανιά
+world.plants_trees,bloom,ανθίζω
+world.plants_trees,grow,μεγαλώνω
+world.plants_trees,plant,φυτεύω
+world.farm,farm,αγρόκτημα
+world.farm,farmer,αγρότης
+world.farm,field,χωράφι
+world.farm,crop,σοδειά
+world.farm,harvest,συγκομιδή
+world.farm,plow,οργώνω
+world.farm,tractor,τρακτέρ
+world.farm,barn,αχυρώνας
+world.farm,irrigation,άρδευση
+world.farm,wheat,σιτάρι
+world.farm,rice,ρύζι
+world.farm,corn,καλαμπόκι
+world.farm,barley,κριθάρι
+world.farm,orchard,περιβόλι
+world.farm,greenhouse,θερμοκήπιο
+world.farm,fertilizer,λίπασμα
+world.farm,soil,έδαφος
+world.farm,scarecrow,σκιάχτρο
+world.farm,well water,νερό πηγαδιού
+world.farm,hay,σανός
+world.farm,sheep,πρόβατο
+world.farm,cow,αγελάδα
+world.farm,goat,κατσίκα
+world.farm,chicken,κότα
+world.space,sun,ήλιος
+world.space,moon,φεγγάρι
+world.space,star,αστέρι
+world.space,planet,πλανήτης
+world.space,earth,γη
+world.space,Mars,Άρης
+world.space,Jupiter,Δίας
+world.space,Saturn,Κρόνος
+world.space,galaxy,γαλαξίας
+world.space,sky,ουρανός
+world.space,cloud,σύννεφο
+world.space,comet,κομήτης
+world.space,rocket,πύραυλος
+world.space,astronaut,αστροναύτης
+world.space,telescope,τηλεσκόπιο
+world.space,orbit,τροχιά
+world.space,eclipse,έκλειψη
+world.space,universe,σύμπαν
+world.space,satellite,δορυφόρος
+world.space,space,διάστημα
+world.space,light year,έτος φωτός
+world.space,crescent moon,μισοφέγγαρο
+world.space,full moon,πανσέληνος
+world.space,night sky,νυχτερινός ουρανός
+world.environment,nature,φύση
+world.environment,environment,περιβάλλον
+world.environment,pollution,ρύπανση
+world.environment,recycling,ανακύκλωση
+world.environment,waste,απόβλητα
+world.environment,climate,κλίμα
+world.environment,energy saving,εξοικονόμηση ενέργειας
+world.environment,solar energy,ηλιακή ενέργεια
+world.environment,wind energy,αιολική ενέργεια
+world.environment,clean air,καθαρός αέρας
+world.environment,drought,ξηρασία
+world.environment,earthquake,σεισμός
+world.environment,storm,καταιγίδα
+world.environment,protect,προστατεύω
+world.environment,save water,εξοικονομώ νερό
+world.environment,plastic,πλαστικό
+world.environment,trash can,κάδος σκουπιδιών
+world.environment,reuse,επαναχρησιμοποιώ
+world.environment,green,πράσινος
+world.environment,wildlife,άγρια ζωή
+world.environment,natural resources,φυσικοί πόροι
+world.environment,planet earth,πλανήτης Γη
+world.environment,temperature rise,άνοδος θερμοκρασίας
+world.environment,garbage,σκουπίδια
+world.buildings_places,house,σπίτι
+world.buildings_places,apartment,διαμέρισμα
+world.buildings_places,building,κτίριο
+world.buildings_places,school,σχολείο
+world.buildings_places,hospital,νοσοκομείο
+world.buildings_places,mosque,τζαμί
+world.buildings_places,library,βιβλιοθήκη
+world.buildings_places,bank,τράπεζα
+world.buildings_places,post office,ταχυδρομείο
+world.buildings_places,police station,αστυνομικό τμήμα
+world.buildings_places,fire station,πυροσβεστικός σταθμός
+world.buildings_places,market place,λαϊκή αγορά
+world.buildings_places,park,πάρκο
+world.buildings_places,museum,μουσείο
+world.buildings_places,stadium,στάδιο
+world.buildings_places,factory,εργοστάσιο
+world.buildings_places,bakery,φούρνος
+world.buildings_places,pharmacy,φαρμακείο
+world.buildings_places,university,πανεπιστήμιο
+world.buildings_places,bridge,γέφυρα
+world.buildings_places,tower,πύργος
+world.buildings_places,castle,κάστρο
+world.buildings_places,village,χωριό
+world.buildings_places,city,πόλη
+world.buildings_places,street,δρόμος
+world.vehicles,car,αυτοκίνητο
+world.vehicles,bus,λεωφορείο
+world.vehicles,train,τρένο
+world.vehicles,airplane,αεροπλάνο
+world.vehicles,bicycle,ποδήλατο
+world.vehicles,motorcycle,μοτοσικλέτα
+world.vehicles,truck,φορτηγό
+world.vehicles,taxi,ταξί
+world.vehicles,tram,τραμ
+world.vehicles,metro,μετρό
+world.vehicles,helicopter,ελικόπτερο
+world.vehicles,ambulance car,ασθενοφόρο
+world.vehicles,tractor,τρακτέρ
+world.vehicles,scooter,πατίνι
+world.vehicles,rickshaw,ρίκσο
+world.vehicles,wheel,τροχός
+world.vehicles,engine,κινητήρας
+world.vehicles,fuel,καύσιμο
+world.vehicles,tire,ελαστικό
+world.vehicles,steering wheel,τιμόνι
+world.vehicles,seat belt,ζώνη ασφαλείας
+world.vehicles,brake,φρένο
+world.vehicles,horn,κόρνα
+world.vehicles,license plate,πινακίδα κυκλοφορίας
+world.airport,airport,αεροδρόμιο
+world.airport,flight,πτήση
+world.airport,ticket,εισιτήριο
+world.airport,boarding pass,κάρτα επιβίβασης
+world.airport,luggage,αποσκευές
+world.airport,suitcase,βαλίτσα
+world.airport,passport control,έλεγχος διαβατηρίων
+world.airport,customs,τελωνείο
+world.airport,gate,πύλη
+world.airport,runway,διάδρομος απογείωσης
+world.airport,pilot,πιλότος
+world.airport,passenger,επιβάτης
+world.airport,departure,αναχώρηση
+world.airport,arrival,άφιξη
+world.airport,delay,καθυστέρηση
+world.airport,check-in,παράδοση αποσκευών
+world.airport,window seat,θέση δίπλα στο παράθυρο
+world.airport,security check,έλεγχος ασφαλείας
+world.airport,visa,βίζα
+world.airport,baggage claim,παραλαβή αποσκευών
+world.airport,take off,απογειώνομαι
+world.airport,land,προσγειώνομαι
+world.airport,round trip,εισιτήριο με επιστροφή
+world.airport,terminal,τερματικός σταθμός
+world.hotel_tourism,hotel,ξενοδοχείο
+world.hotel_tourism,room,δωμάτιο
+world.hotel_tourism,reception,ρεσεψιόν
+world.hotel_tourism,reservation,κράτηση δωματίου
+world.hotel_tourism,key card,κάρτα δωματίου
+world.hotel_tourism,breakfast included,πρωινό περιλαμβάνεται
+world.hotel_tourism,tourist,τουρίστας
+world.hotel_tourism,guide,ξεναγός
+world.hotel_tourism,tour,εκδρομή
+world.hotel_tourism,souvenir,σουβενίρ
+world.hotel_tourism,postcard,καρτ ποστάλ
+world.hotel_tourism,sightseeing,αξιοθέατα
+world.hotel_tourism,camera,φωτογραφική μηχανή
+world.hotel_tourism,map,χάρτης
+world.hotel_tourism,vacation,διακοπές
+world.hotel_tourism,check out,αποχωρώ από το δωμάτιο
+world.hotel_tourism,room for one,μονόκλινο
+world.hotel_tourism,double room,δίκλινο
+world.hotel_tourism,towel service,υπηρεσία πετσετών
+world.hotel_tourism,elevator,ασανσέρ
+world.hotel_tourism,view,θέα
+world.hotel_tourism,ancient site,αρχαιολογικός χώρος
+world.hotel_tourism,travel bag,ταξιδιωτική τσάντα
+world.sports_fitness,exercise,άσκηση
+world.sports_fitness,run,τρέξιμο
+world.sports_fitness,walk,περπάτημα
+world.sports_fitness,stretch,διατάσεις
+world.sports_fitness,push-up,κάμψεις
+world.sports_fitness,sit-up,κοιλιακοί
+world.sports_fitness,yoga,γιόγκα
+world.sports_fitness,gym,γυμναστήριο
+world.sports_fitness,coach,προπονητής
+world.sports_fitness,team sport,ομαδικό άθλημα
+world.sports_fitness,match,αγώνας
+world.sports_fitness,goal,γκολ
+world.sports_fitness,referee,διαιτητής
+world.sports_fitness,winner,νικητής
+world.sports_fitness,loser,ηττημένος
+world.sports_fitness,medal,μετάλλιο
+world.sports_fitness,tennis,τένις
+world.sports_fitness,basketball,μπάσκετ
+world.sports_fitness,volleyball,βόλεϊ
+world.sports_fitness,wrestling,πάλη
+world.sports_fitness,archery,τοξοβολία
+world.sports_fitness,jogging,τζόγκινγκ
+world.sports_fitness,sweat,ιδρώτας
+world.sports_fitness,warm up,ζέσταμα
+world.sports_fitness,fit,σε φόρμα
+world.professions,doctor,γιατρός
+world.professions,teacher,δάσκαλος
+world.professions,engineer,μηχανικός
+world.professions,farmer,αγρότης
+world.professions,driver,οδηγός
+world.professions,pilot,πιλότος
+world.professions,nurse,νοσοκόμος
+world.professions,lawyer,δικηγόρος
+world.professions,judge,δικαστής
+world.professions,police officer,αστυνομικός
+world.professions,firefighter,πυροσβέστης
+world.professions,baker,φούρναρης
+world.professions,tailor,ράφτης
+world.professions,carpenter,ξυλουργός
+world.professions,plumber,υδραυλικός
+world.professions,electrician,ηλεκτρολόγος
+world.professions,mechanic,μηχανικός αυτοκινήτων
+world.professions,cook,μάγειρας
+world.professions,shopkeeper,καταστηματάρχης
+world.professions,accountant,λογιστής
+world.professions,programmer,προγραμματιστής
+world.professions,writer,συγγραφέας
+world.professions,artist,καλλιτέχνης
+world.professions,scientist,επιστήμονας
+world.professions,pharmacist,φαρμακοποιός
+world.workplace_tools,computer desk,γραφείο υπολογιστή
+world.workplace_tools,stapler,συρραπτικό
+world.workplace_tools,scissors,ψαλίδι
+world.workplace_tools,ruler,χάρακας
+world.workplace_tools,pencil,μολύβι
+world.workplace_tools,eraser,γόμα
+world.workplace_tools,marker,μαρκαδόρος
+world.workplace_tools,notepad,σημειωματάριο
+world.workplace_tools,calculator,αριθμομηχανή
+world.workplace_tools,whiteboard,λευκός πίνακας
+world.workplace_tools,projector,προτζέκτορας
+world.workplace_tools,photocopier,φωτοτυπικό
+world.workplace_tools,paper clip,συνδετήρας
+world.workplace_tools,helmet,κράνος
+world.workplace_tools,gloves,γάντια
+world.workplace_tools,safety glasses,γυαλιά προστασίας
+world.workplace_tools,uniform,στολή
+world.workplace_tools,badge,κονκάρδα
+world.workplace_tools,forklift,περονοφόρο
+world.workplace_tools,crane,γερανός
+world.workplace_tools,bulldozer,μπουλντόζα
+world.workplace_tools,wheelbarrow,καρότσι χειρός
+world.workplace_tools,workbench,πάγκος εργασίας
+world.safety,danger,κίνδυνος
+world.safety,safe,ασφαλής
+world.safety,careful,προσεκτικός
+world.safety,fire,φωτιά
+world.safety,fire extinguisher,πυροσβεστήρας
+world.safety,emergency exit,έξοδος κινδύνου
+world.safety,help,βοήθεια
+world.safety,police,αστυνομία
+world.safety,warning,προειδοποίηση
+world.safety,alarm,συναγερμός
+world.safety,first aid kit,κουτί πρώτων βοηθειών
+world.safety,seat belt safety,ζώνη ασφαλείας
+world.safety,helmet safety,κράνος ασφαλείας
+world.safety,crosswalk,διάβαση πεζών
+world.safety,traffic light,φανάρι
+world.safety,red light,κόκκινο φως
+world.safety,green light,πράσινο φως
+world.safety,speed limit,όριο ταχύτητας
+world.safety,accident,ατύχημα
+world.safety,lost,χαμένος
+world.safety,slippery,ολισθηρός
+world.safety,do not touch,μην αγγίζετε
+world.safety,no entry,απαγορεύεται η είσοδος
+world.safety,careful driving,προσεκτική οδήγηση
+world.directions,left,αριστερά
+world.directions,right,δεξιά
+world.directions,straight,ευθεία
+world.directions,up,πάνω
+world.directions,down,κάτω
+world.directions,here,εδώ
+world.directions,there,εκεί
+world.directions,far,μακριά
+world.directions,near,κοντά
+world.directions,corner,γωνία
+world.directions,intersection,διασταύρωση
+world.directions,turn left,στρίψτε αριστερά
+world.directions,turn right,στρίψτε δεξιά
+world.directions,go straight,πηγαίνετε ευθεία
+world.directions,opposite,απέναντι
+world.directions,beside,δίπλα
+world.directions,middle,στη μέση
+world.directions,where is,πού είναι
+world.directions,distance,απόσταση
+world.directions,address,διεύθυνση
+world.directions,road sign,πινακίδα
+world.directions,map reading,ανάγνωση χάρτη
+world.directions,lost way,χαμένος δρόμος
+world.directions,route,διαδρομή
+world.shapes_sizes,round,στρογγυλός
+world.shapes_sizes,square shape,τετράγωνο σχήμα
+world.shapes_sizes,triangle shape,τριγωνικό σχήμα
+world.shapes_sizes,oval,οβάλ
+world.shapes_sizes,star shape,σχήμα αστεριού
+world.shapes_sizes,straight line,ευθεία γραμμή
+world.shapes_sizes,curve,καμπύλη
+world.shapes_sizes,big,μεγάλος
+world.shapes_sizes,small,μικρός
+world.shapes_sizes,huge,τεράστιος
+world.shapes_sizes,tiny,μικροσκοπικός
+world.shapes_sizes,wide,πλατύς
+world.shapes_sizes,narrow,στενός
+world.shapes_sizes,long,μακρύς
+world.shapes_sizes,thick,χοντρός
+world.shapes_sizes,thin layer,λεπτό στρώμα
+world.shapes_sizes,flat,επίπεδος
+world.shapes_sizes,deep hole,βαθιά τρύπα
+world.shapes_sizes,pattern,μοτίβο
+world.shapes_sizes,striped,ριγέ
+world.shapes_sizes,dotted,βούλες
+world.shapes_sizes,size,μέγεθος
+world.shapes_sizes,shape,σχήμα
+world.shapes_sizes,corner point,κορυφή γωνίας
+world.materials,wood,ξύλο
+world.materials,metal,μέταλλο
+world.materials,iron metal,σίδηρος
+world.materials,steel,ατσάλι
+world.materials,gold,χρυσός
+world.materials,silver,ασήμι
+world.materials,copper,χαλκός
+world.materials,aluminum,αλουμίνιο
+world.materials,glass material,γυαλί
+world.materials,plastic material,πλαστικό
+world.materials,rubber,καουτσούκ
+world.materials,leather,δέρμα
+world.materials,cotton fabric,βαμβακερό ύφασμα
+world.materials,wool,μαλλί
+world.materials,silk,μετάξι
+world.materials,paper material,χαρτί
+world.materials,cardboard,χαρτόνι
+world.materials,stone,πέτρα
+world.materials,brick,τούβλο
+world.materials,cement,τσιμέντο
+world.materials,clay,πηλός
+world.materials,concrete,μπετόν
+world.materials,marble,μάρμαρο
+world.materials,ceramic,κεραμικό
+world.wild_animals,lion,λιοντάρι
+world.wild_animals,tiger,τίγρη
+world.wild_animals,elephant,ελέφαντας
+world.wild_animals,bear,αρκούδα
+world.wild_animals,wolf,λύκος
+world.wild_animals,fox,αλεπού
+world.wild_animals,deer,ελάφι
+world.wild_animals,monkey,μαϊμού
+world.wild_animals,giraffe,καμηλοπάρδαλη
+world.wild_animals,zebra,ζέβρα
+world.wild_animals,camel,καμήλα
+world.wild_animals,leopard,λεοπάρδαλη
+world.wild_animals,rhinoceros,ρινόκερος
+world.wild_animals,hippopotamus,ιπποπόταμος
+world.wild_animals,crocodile,κροκόδειλος
+world.wild_animals,snake,φίδι
+world.wild_animals,turtle,χελώνα
+world.wild_animals,rabbit,κουνέλι
+world.wild_animals,squirrel,σκίουρος
+world.wild_animals,jackal,τσακάλι
+world.wild_animals,kangaroo,καγκουρό
+world.wild_animals,panda,πάντα
+world.wild_animals,gazelle,γαζέλα
+world.farm_pets,cat,γάτα
+world.farm_pets,dog,σκύλος
+world.farm_pets,horse,άλογο
+world.farm_pets,donkey,γάιδαρος
+world.farm_pets,cow farm,αγελάδα
+world.farm_pets,buffalo,βουβάλι
+world.farm_pets,goat farm,κατσίκα
+world.farm_pets,sheep farm,πρόβατο
+world.farm_pets,rooster,κόκορας
+world.farm_pets,duck,πάπια
+world.farm_pets,goose,χήνα
+world.farm_pets,pigeon,περιστέρι
+world.farm_pets,parrot,παπαγάλος
+world.farm_pets,fish pet,ψαράκι
+world.farm_pets,hamster,χάμστερ
+world.farm_pets,kitten,γατάκι
+world.farm_pets,puppy,κουτάβι
+world.farm_pets,calf,μοσχάρι
+world.farm_pets,lamb animal,αρνάκι
+world.farm_pets,pet food,τροφή κατοικίδιων
+world.farm_pets,pet,κατοικίδιο
+world.farm_pets,cage,κλουβί
+world.farm_pets,leash,λουρί
+world.birds_insects,bird,πουλί
+world.birds_insects,eagle,αετός
+world.birds_insects,owl,κουκουβάγια
+world.birds_insects,sparrow,σπουργίτι
+world.birds_insects,crow,κοράκι
+world.birds_insects,falcon,γεράκι
+world.birds_insects,peacock,παγώνι
+world.birds_insects,swan,κύκνος
+world.birds_insects,ostrich,στρουθοκάμηλος
+world.birds_insects,penguin,πιγκουίνος
+world.birds_insects,bee,μέλισσα
+world.birds_insects,butterfly,πεταλούδα
+world.birds_insects,ant,μυρμήγκι
+world.birds_insects,fly,μύγα
+world.birds_insects,mosquito,κουνούπι
+world.birds_insects,spider,αράχνη
+world.birds_insects,beetle,σκαθάρι
+world.birds_insects,grasshopper,ακρίδα
+world.birds_insects,dragonfly,λιβελούλα
+world.birds_insects,ladybug,πασχαλίτσα
+world.birds_insects,wing,φτερούγα
+world.birds_insects,nest,φωλιά
+world.birds_insects,feather,φτερό
+world.birds_insects,beehive,κυψέλη
+world.sea_life,fish,ψάρι
+world.sea_life,whale,φάλαινα
+world.sea_life,dolphin,δελφίνι
+world.sea_life,shark,καρχαρίας
+world.sea_life,octopus,χταπόδι
+world.sea_life,jellyfish,μέδουσα
+world.sea_life,starfish,αστερίας
+world.sea_life,seahorse,ιππόκαμπος
+world.sea_life,crab animal,καβούρι
+world.sea_life,lobster,αστακός
+world.sea_life,seal,φώκια
+world.sea_life,turtle sea,θαλάσσια χελώνα
+world.sea_life,clam,μύδι
+world.sea_life,seaweed,φύκια
+world.sea_life,fin,πτερύγιο
+world.sea_life,scales,λέπια
+world.sea_life,gills,βράγχια
+world.sea_life,school of fish,κοπάδι ψαριών
+life.body_health,skin,δέρμα
+life.body_health,lip,χείλος
+life.body_health,forehead,μέτωπο
+life.body_health,eyebrow,φρύδι
+life.body_health,eyelash,βλεφαρίδα
+life.body_health,palm,παλάμη
+life.body_health,fist,γροθιά
+life.body_health,thumb,αντίχειρας
+life.body_health,nail,νύχι
+life.body_health,wrist,καρπός
+life.body_health,ankle,αστράγαλος
+life.body_health,toe,δάχτυλο ποδιού
+life.body_health,waist,μέση
+life.body_health,throat,λαιμός
+life.body_health,lung,πνεύμονας
+life.body_health,kidney,νεφρό
+life.body_health,spine,σπονδυλική στήλη
+life.body_health,vein,φλέβα
+life.body_health,tear,δάκρυ
+life.body_health,voice,φωνή
+life.relationships,man,άντρας
+life.relationships,woman,γυναίκα
+life.relationships,boy,αγόρι
+life.relationships,girl,κορίτσι
+life.relationships,baby,μωρό
+life.relationships,child,παιδί
+life.relationships,adult,ενήλικας
+life.relationships,elder,ηλικιωμένος
+life.relationships,people,άνθρωποι
+life.relationships,person,άτομο
+life.relationships,family,οικογένεια
+life.relationships,parents,γονείς
+life.relationships,brother-in-law,κουνιάδος
+life.relationships,orphan,ορφανό
+life.relationships,widow,χήρα
+life.relationships,leader,ηγέτης
+life.relationships,member,μέλος
+life.relationships,group,ομάδα
+life.relationships,crowd,πλήθος
+life.relationships,pair of friends,ζευγάρι φίλων
+study.verbs_daily,give,δίνω
+study.verbs_daily,take,παίρνω
+study.verbs_daily,make,κάνω
+study.verbs_daily,say,λέω
+study.verbs_daily,tell,διηγούμαι
+study.verbs_daily,sit,κάθομαι
+study.verbs_daily,stand,στέκομαι
+study.verbs_daily,live,ζω
+study.verbs_daily,find,βρίσκω
+study.verbs_daily,lose,χάνω
+study.verbs_daily,keep,κρατάω
+study.verbs_daily,bring,φέρνω
+study.verbs_daily,show,δείχνω
+study.verbs_daily,call,φωνάζω
+study.verbs_daily,try,δοκιμάζω
+study.verbs_daily,use,χρησιμοποιώ
+study.verbs_daily,change,αλλάζω
+study.verbs_daily,build,χτίζω
+study.verbs_daily,break,σπάω
+study.verbs_daily,fix,επισκευάζω
+study.verbs_daily,cut,κόβω
+study.verbs_daily,wash,πλένω
+study.verbs_daily,cook meal,ετοιμάζω φαγητό
+study.verbs_daily,eat,τρώω
+study.verbs_daily,drink,πίνω
+study.verbs_daily,sleep,κοιμάμαι
+study.verbs_daily,wake up,ξυπνάω
+study.verbs_daily,wear,φοράω
+study.verbs_daily,open,ανοίγω
+study.verbs_daily,close,κλείνω
+study.verbs_daily,buy,αγοράζω
+study.verbs_daily,pay for,πληρώνω
+study.verbs_daily,meet,συναντώ
+study.verbs_daily,visit,επισκέπτομαι
+study.verbs_daily,invite,καλώ
+study.verbs_daily,thank,ευχαριστώ
+study.verbs_daily,love,αγαπώ
+study.verbs_daily,smile,χαμογελάω
+study.verbs_daily,cry,κλαίω
+study.verbs_daily,shout,κραυγάζω
+study.verbs_daily,whisper,ψιθυρίζω
+study.verbs_daily,teach,διδάσκω
+study.verbs_daily,count,μετράω
+study.verbs_daily,draw,ζωγραφίζω
+study.verbs_daily,sweep,σκουπίζω
+study.verbs_daily,pray,προσεύχομαι
+study.verbs_daily,rest,ξεκουράζομαι
+study.verbs_daily,born,γεννημένος
+study.verbs_daily,grow up,ενηλικιώνομαι
+study.verbs_daily,die,πεθαίνω
+life.produce,grape,σταφύλι
+life.produce,apple,μήλο
+life.produce,banana,μπανάνα
+life.produce,mango,μάνγκο
+life.produce,watermelon,καρπούζι
+life.produce,melon,πεπόνι
+life.produce,pear,αχλάδι
+life.produce,peach,ροδάκινο
+life.produce,plum,δαμάσκηνο
+life.produce,fig,σύκο
+life.produce,pomegranate,ρόδι
+life.produce,strawberry,φράουλα
+life.produce,guava,γκουάβα
+life.produce,papaya,παπάγια
+life.produce,tomato,ντομάτα
+life.produce,potato,πατάτα
+life.produce,eggplant,μελιτζάνα
+life.produce,cauliflower,κουνουπίδι
+life.produce,cabbage,λάχανο
+life.produce,peas,μπιζέλια
+life.produce,beans,φασόλια
+life.produce,okra,μπάμιες
+life.produce,radish,ραπανάκι
+life.produce,beetroot,παντζάρι
+life.produce,pumpkin,κολοκύθα
+life.produce,lettuce,μαρούλι
+life.produce,coriander,κόλιανδρος
+life.produce,parsley,μαϊντανός
+life.produce,mint,δυόσμος
+life.produce,green chili,πράσινη καυτερή πιπεριά
+life.spices_grains,oil,λάδι
+life.spices_grains,salt,αλάτι
+life.spices_grains,black pepper,μαύρο πιπέρι
+life.spices_grains,cumin,κύμινο
+life.spices_grains,turmeric,κουρκουμάς
+life.spices_grains,cinnamon,κανέλα
+life.spices_grains,cardamom,κάρδαμο
+life.spices_grains,clove,γαρύφαλλο
+life.spices_grains,vinegar,ξίδι
+life.spices_grains,lentils,φακές
+life.spices_grains,chickpeas,ρεβίθια
+life.spices_grains,oats,βρώμη
+life.spices_grains,semolina,σιμιγδάλι
+life.spices_grains,yeast,μαγιά
+life.spices_grains,baking powder,μπέικιν πάουντερ
+life.spices_grains,sesame,σουσάμι
+life.spices_grains,saffron spice,ζαφορά
+life.spices_grains,ginger root,τζίντζερ
+life.spices_grains,garlic clove,σκελίδα σκόρδου
+life.spices_grains,cooking oil,μαγειρικό λάδι
+life.clothing,shirt,πουκάμισο
+life.clothing,trousers,παντελόνι
+life.clothing,dress,φόρεμα
+life.clothing,skirt,φούστα
+life.clothing,coat,παλτό
+life.clothing,sweater,πουλόβερ
+life.clothing,belt,ζώνη
+life.clothing,socks,κάλτσες
+life.clothing,shoes,παπούτσια
+life.clothing,sandals,σανδάλια
+life.clothing,boots,μπότες
+life.clothing,pocket,τσέπη
+life.clothing,button,κουμπί
+life.clothing,zipper,φερμουάρ
+life.clothing,sleeve,μανίκι
+life.clothing,collar,γιακάς
+life.clothing,pajamas,πιτζάμες
+life.clothing,traditional dress,παραδοσιακή φορεσιά
+life.clothing,headscarf,μαντίλα
+life.clothing,turban,τουρμπάνι
+life.clothing,cap,κασκέτο
+life.clothing,raincoat,αδιάβροχο
+life.clothing,gloves clothing,γάντια
+life.clothing,umbrella,ομπρέλα
+life.clothing,uniform clothing,στολή
+home.furniture,sofa bed,καναπές κρεβάτι
+home.furniture,bunk bed,κουκέτα
+home.furniture,dressing table,τραπεζάκι μακιγιάζ
+home.furniture,wall shelf,ράφι τοίχου
+home.furniture,office chair,καρέκλα γραφείου
+home.furniture,folding chair,πτυσσόμενη καρέκλα
+home.furniture,chest,μπαούλο
+home.furniture,screen divider,παραβάν
+home.house_rooms,dining room,τραπεζαρία
+home.house_rooms,children's room,παιδικό δωμάτιο
+home.house_rooms,prayer room,δωμάτιο προσευχής
+home.house_rooms,terrace,ταράτσα
+home.house_rooms,porch,βεράντα
+home.house_rooms,courtyard,εσωτερική αυλή
+home.house_rooms,pantry,κελάρι
+home.house_rooms,stairs,σκαλιά
+home.house_rooms,chimney,καμινάδα
+home.house_rooms,fence,φράχτης
+home.tools_repair,paint,μπογιά
+home.tools_repair,paint roller,ρολό βαφής
+home.tools_repair,wire,σύρμα
+home.tools_repair,pipe,σωλήνα
+home.tools_repair,tap,βρύση
+home.tools_repair,leak,διαρροή
+home.tools_repair,crack,ρωγμή
+home.tools_repair,hole,τρύπα
+home.tools_repair,tool,εργαλείο
+home.tools_repair,measure,μετράω
+home.tools_repair,tighten,σφίγγω
+home.tools_repair,loosen,χαλαρώνω
+home.tools_repair,paint wall,βάφω τοίχο
+home.electronics,earphones,ακουστικά
+home.electronics,microphone,μικρόφωνο
+home.electronics,webcam,διαδικτυακή κάμερα
+home.electronics,hard drive,σκληρός δίσκος
+home.electronics,wifi,ασύρματο δίκτυο
+home.electronics,bluetooth,μπλουτουθ
+home.electronics,touch screen,οθόνη αφής
+home.electronics,fan,ανεμιστήρας
+home.electronics,air conditioner,κλιματιστικό
+home.electronics,heater,θερμαντικό σώμα
+home.electronics,refrigerator,ψυγείο
+home.electronics,microwave,φούρνος μικροκυμάτων
+home.electronics,vacuum cleaner,ηλεκτρική σκούπα
+home.electronics,water heater,θερμοσίφωνας
+home.electronics,electric kettle,ηλεκτρικός βραστήρας
+home.electronics,remote battery,μπαταρία τηλεχειριστηρίου
+home.electronics,power cut,διακοπή ρεύματος
+home.electronics,turn on,ανάβω
+home.electronics,turn off,σβήνω
+home.electronics,charge,φορτίζω
+home.electronics,plug in,βάζω στην πρίζα
+life.drinks,cup of tea,φλιτζάνι τσάι
+life.drinks,cup of water,ποτήρι νερό
+life.drinks,glass,ποτήρι
+life.drinks,bottle,μπουκάλι
+life.drinks,jug,κανάτα
+life.drinks,straw,καλαμάκι
+life.drinks,sugar in tea,ζάχαρη στο τσάι
+life.drinks,black tea,μαύρο τσάι
+life.drinks,spiced tea,τσάι με μπαχαρικά
+life.drinks,sweet drink,γλυκό ρόφημα
+life.drinks,sip,γουλιά
+life.drinks,quench thirst,ξεδιψώ
+life.drinks,pour water,ρίχνω νερό
+life.drinks,boiled water,βρασμένο νερό
+life.dairy_bakery,paneer,ινδικό τυρί
+life.dairy_bakery,naan,ψωμί νααν
+life.dairy_bakery,roti,πλακέ ψωμί
+life.dairy_bakery,paratha,σφολιάτα ψωμί
+life.dairy_bakery,sandwich,σάντουιτς
+life.dairy_bakery,pizza,πίτσα
+life.dairy_bakery,cereal,δημητριακά
+life.dairy_bakery,omelette,ομελέτα
+life.dairy_bakery,boiled egg,βραστό αυγό
+life.dairy_bakery,fried egg,τηγανητό αυγό
+life.dairy_bakery,whipped cream,σαντιγί
+life.dairy_bakery,loaf,καρβέλι
+life.dairy_bakery,crumb,ψίχουλα
+life.dairy_bakery,crust,κόρα ψωμιού
+life.meat_fish,rice and chicken,ρύζι με κοτόπουλο
+life.meat_fish,fish curry,ψαρόσουπα
+life.meat_fish,chicken breast,στήθος κοτόπουλου
+life.meat_fish,goat meat,κρέας κατσίκας
+life.meat_fish,sausage,λουκάνικο
+life.meat_fish,fresh meat,φρέσκο κρέας
+life.meat_fish,fishing net,δίχτυ ψαρέματος
+life.meat_fish,fishbone,ψαροκόκαλο
+life.meat_fish,egg,αυγό
+life.restaurant,waitress,σερβιτόρα
+life.restaurant,buffet,μπουφές
+life.restaurant,fast food,γρήγορο φαγητό
+life.restaurant,café,καφέ
+life.restaurant,canteen,κυλικείο
+life.restaurant,sweet dish,γλυκό πιάτο
+life.restaurant,spicy food,πικάντικο φαγητό
+life.restaurant,not spicy,όχι καυτερό
+life.restaurant,water please,νερό παρακαλώ
+life.restaurant,the bill please,τον λογαριασμό παρακαλώ
+life.restaurant,enjoy your meal,καλή όρεξη
+life.restaurant,I am vegetarian,είμαι χορτοφάγος
+life.restaurant,salt shaker,αλατιέρα
+life.restaurant,tray,δίσκος
+life.personal_care,shaving,ξύρισμα
+life.personal_care,brushing teeth,βούρτσισμα δοντιών
+life.personal_care,washing hair,λούσιμο μαλλιών
+life.personal_care,trimming nails,κόψιμο νυχιών
+life.personal_care,combing hair,χτένισμα
+life.personal_care,ablution,τελετουργικός καθαρισμός
+life.personal_care,bathroom mirror,καθρέφτης μπάνιου
+life.personal_care,bath towel,πετσέτα μπάνιου
+life.personal_care,hair dryer,πιστολάκι μαλλιών
+life.personal_care,cream,κρέμα
+life.personal_care,henna,χένα
+life.personal_care,kohl,κόλ
+life.personal_care,oil massage,μασάζ με λάδι
+life.medical,sick,άρρωστος
+life.medical,sore throat,πονόλαιμος
+life.medical,runny nose,μύτη που τρέχει
+life.medical,sneeze,φτάρνισμα
+life.medical,dizzy,ζαλισμένος
+life.medical,vomit,εμετός
+life.medical,diarrhea,διάρροια
+life.medical,rash,εξάνθημα
+life.medical,swelling,πρήξιμο
+life.medical,X-ray,ακτινογραφία
+life.medical,vaccination,εμβολιασμός
+life.medical,eye drops,σταγόνες ματιών
+life.medical,cough syrup,σιρόπι βήχα
+life.medical,painkiller,παυσίπονο
+life.medical,ointment,αλοιφή
+life.medical,wheelchair,αναπηρικό αμαξίδιο
+life.medical,crutches,πατερίτσες
+life.medical,health,υγεία
+life.medical,rest,ξεκούραση
+life.shopping,bargain,παζάρι
+life.shopping,sale,προσφορά
+life.shopping,brand,μάρκα
+life.shopping,label,ετικέτα
+life.shopping,fresh,φρέσκος
+life.shopping,packet,πακέτο
+life.shopping,weigh,ζυγίζω
+life.shopping,scale shop,ζυγαριά
+life.shopping,try on,δοκιμάζω ρούχα
+life.shopping,fitting room,δοκιμαστήριο
+life.shopping,return,επιστροφή
+life.shopping,refund,επιστροφή χρημάτων
+life.shopping,online shopping,ηλεκτρονικό εμπόριο
+life.shopping,delivery,παράδοση
+life.shopping,order online,παραγγέλνω διαδικτυακά
+life.shopping,shopping mall,εμπορικό κέντρο
+life.shopping,grocery store,παντοπωλείο
+life.hobbies,reading books,ανάγνωση βιβλίων
+life.hobbies,painting pictures,ζωγραφική πινάκων
+life.hobbies,taking photos,λήψη φωτογραφιών
+life.hobbies,growing plants,καλλιέργεια φυτών
+life.hobbies,bird watching,παρατήρηση πουλιών
+life.hobbies,walking in the park,βόλτα στο πάρκο
+life.hobbies,board game,επιτραπέζιο παιχνίδι
+life.hobbies,carrom,
+life.hobbies,ludo,λούντο
+life.hobbies,jigsaw,παζλ
+life.hobbies,embroidery,κέντημα
+life.hobbies,pottery,κεραμική
+life.hobbies,woodwork,ξυλουργική
+life.hobbies,storytelling,αφήγηση ιστοριών
+life.hobbies,learning languages,εκμάθηση γλωσσών
+life.hobbies,memorizing,απομνημόνευση
+life.hobbies,exploring,εξερεύνηση
