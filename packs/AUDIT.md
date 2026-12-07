@@ -64,10 +64,10 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | mi | 792 | 0 | 18 | home.appliances.stove: duplicate of home.appliances.oven |
 | hi | 3930 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
 | zu | 802 | 0 | 17 | home.bedroom.bedspread: duplicate of home.bedroom.bed |
+| az | 2499 | 0 | 16 | advanced_topics.society_and_tech.az_1: punctuation at the edge |
 | be | 735 | 0 | 16 | advanced_topics.society_and_tech.be_1: punctuation at the edge |
 | bs | 2494 | 0 | 15 | advanced_topics.society_and_tech.bs_1: punctuation at the edge |
 | hmn | 736 | 0 | 15 | advanced_topics.society_and_tech.63: longer than 48 characters |
-| az | 740 | 0 | 14 | advanced_topics.society_and_tech.az_1: punctuation at the edge |
 | id | 2866 | 0 | 14 | home.kitchen.teapot: duplicate of home.kitchen.pitcher |
 | hu | 2493 | 0 | 13 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ta | 2474 | 0 | 13 | home.bedroom.bedspread: duplicate of home.bedroom.bedsheet |
@@ -103,7 +103,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | km | 745 | 0 | 5 | life.family_traits.polite: duplicate of life.family_traits.humble |
 | ms | 2480 | 0 | 5 | home.garden_clean.dustpan: duplicate of home.garden_clean.broom |
 | ps | 719 | 0 | 5 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
-| sq | 720 | 0 | 5 | home.kitchen.mug: duplicate of home.kitchen.cup |
+| sq | 2482 | 0 | 5 | home.kitchen.mug: duplicate of home.kitchen.cup |
 | cy | 736 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | gu | 2499 | 0 | 4 | home.kitchen.strainer: duplicate of home.kitchen.colander |
 | lv | 2669 | 0 | 4 | home.garden_clean.shovel: duplicate of home.garden_clean.broom |
