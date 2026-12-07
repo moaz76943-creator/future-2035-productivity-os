@@ -64,7 +64,7 @@ jobs:
         agent stopped; saved work is kept\"\n"
     - name: Validate and push
       if: env.SKIP != '1'
-      run: "set -euo pipefail\ncd content\n# Only valid JSON under packs/ may be pushed.\n\
+      run: "set -euo pipefail\ncd content\ngit config user.name df-packs\ngit config user.email df-packs@users.noreply.github.com   # the rebase below needs an identity too\n# Only valid JSON under packs/ may be pushed.\n\
         for f in $(git ls-files -mo --exclude-standard packs); do\n  case \"$f\" in\
         \ *.json) python3 -m json.tool \"$f\" >/dev/null || git checkout -q -- \"\
         $f\" 2>/dev/null || rm -f \"$f\";; esac\ndone\ngit add -A packs\ngit diff\
