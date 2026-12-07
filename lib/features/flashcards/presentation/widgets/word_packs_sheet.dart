@@ -15,6 +15,7 @@ import '../../data/flashcards_repository.dart';
 import '../../data/word_packs.dart';
 import '../../domain/card_import.dart';
 import '../../domain/world_languages.dart';
+import '../../sections/taxonomy.dart';
 import 'language_pair_bar.dart';
 import 'word_pack_level_bar.dart';
 import 'word_pack_topics.dart';
@@ -22,7 +23,9 @@ import 'word_pack_topics.dart';
 part 'word_packs_sheet/packs_body.dart';
 part 'word_packs_sheet/packs_add.dart';
 
-final wordPackSourceProvider = Provider<WordPackSource>((_) => GithubWordPacks());
+final wordPackSourceProvider = Provider<WordPackSource>(
+  (_) => GithubWordPacks(taxonomy: Taxonomy.fromAssets),
+);
 
 /// Topic tree of downloadable words for one language to learn. Each branch becomes
 /// an ordinary deck (rename, reorder, edit or delete it like any other).

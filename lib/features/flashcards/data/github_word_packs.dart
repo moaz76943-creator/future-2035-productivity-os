@@ -5,20 +5,28 @@ import 'dart:io';
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 
+import '../sections/pack_regroup.dart';
+import '../sections/taxonomy.dart';
 import 'word_packs.dart';
 
 /// Loads packs from the content-packs branch and keeps each downloaded file on the phone,
 /// so a language opens at once (also offline); a saved copy is refreshed quietly in the
 /// background once per app run.
 class GithubWordPacks implements WordPackSource {
-  GithubWordPacks({http.Client? client, Future<Directory> Function()? storage})
-    : _client = client ?? http.Client(),
-      _storage = storage ?? getApplicationSupportDirectory;
+  GithubWordPacks({
+    http.Client? client,
+    Future<Directory> Function()? storage,
+    Future<Taxonomy> Function()? taxonomy,
+  }) : _client = client ?? http.Client(),
+       _storage = storage ?? getApplicationSupportDirectory,
+       _taxonomy = taxonomy;
 
   static const _base =
       'https://raw.githubusercontent.com/moaz76943-creator/future-2035-productivity-os/content-packs/packs';
   final http.Client _client;
   final Future<Directory> Function() _storage;
+  final Future<Taxonomy> Function()? _taxonomy;
+  Taxonomy? _tax;
   final _cache = <String, WordPack>{};
   final _pending = <String, Future<WordPack>>{};
 
@@ -28,7 +36,7 @@ class GithubWordPacks implements WordPackSource {
     final saved = await _readSaved(code);
     if (saved != null) {
       try {
-        final pack = _cache[code] = WordPack.parse(saved, code: code);
+        final pack = _cache[code] = await _parse(saved, code);
         unawaited(refresh(code).then((_) {}, onError: (Object _) {}));
         return pack;
       } on Object {
@@ -53,9 +61,22 @@ class GithubWordPacks implements WordPackSource {
     if (r.statusCode == 404) return const WordPack(names: {}, items: {});
     if (r.statusCode != 200) throw http.ClientException('HTTP ${r.statusCode}');
     final body = utf8.decode(r.bodyBytes);
-    final pack = _cache[code] = WordPack.parse(body, code: code);
+    final pack = _cache[code] = await _parse(body, code);
     await _save(code, body);
     return pack;
+  }
+
+  /// Parses a pack file and, when a taxonomy is wired in, regroups it into the section tree.
+  Future<WordPack> _parse(String body, String code) async {
+    final pack = WordPack.parse(body, code: code);
+    final load = _taxonomy;
+    if (load == null) return pack;
+    try {
+      final t = _tax ??= await load();
+      return pack.regrouped(t, english: code == 'en');
+    } on Object {
+      return pack; // the old topics still work if the taxonomy cannot be read
+    }
   }
 
   Map<String, String>? _levels;
@@ -68,9 +89,15 @@ class GithubWordPacks implements WordPackSource {
       if (r.statusCode != 200) return const {};
       final j = jsonDecode(utf8.decode(r.bodyBytes));
       if (j is! Map || j['levels'] is! Map) return const {};
+      Taxonomy? t;
+      try {
+        t = _tax ??= await _taxonomy?.call();
+      } on Object {
+        t = null;
+      }
       return _levels = {
         for (final e in (j['levels'] as Map).entries)
-          if (e.value is String) '${e.key}': e.value as String,
+          if (e.value is String) t?.remapKey('${e.key}') ?? '${e.key}': e.value as String,
       };
     } on Object {
       return const {};

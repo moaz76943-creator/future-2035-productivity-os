@@ -90,6 +90,7 @@ flutter:
 
   assets:
     - assets/config/
+    - assets/taxonomy/
     - assets/images/ui/
     - assets/images/spaces/
     - assets/images/actions/
