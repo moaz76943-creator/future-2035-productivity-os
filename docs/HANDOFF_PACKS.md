@@ -106,3 +106,10 @@ Quality: an earlier spot-check of 40 ro words flagged 45 % — offer the owner a
 - Still open (next): ckb lb fy ht ln hmn dv ny bo fo gn as ff wo ti sm rw mg lg mi haw st tn qu om or sn gd. Offer the owner a 40-word spot-check for ro ru el bg cs sv pl.
 - Features requested after the packs (each in its own PR): reorderable flashcards (drag handle), language-pair download (learning + native only),
   CEFR levels per concept (separate file, applied to all languages), verb conjugation by rules (ar en es fr first; wait for the owner's rules agreement).
+
+## 9. Features added (this session)
+- Decks: drag handle beside each deck (single column) – `decks_screen/deck_sections.dart`, `moveDeckInOrder`.
+- Language pair: only learn + native + en packs are kept (`GithubWordPacks.prune`), `pairedKeys` hides concepts missing on one side.
+- Levels: `python3 tool/handwork/build_levels.py` -> `packs/hand/levels.json` (CEFR per concept, one file for all languages); copy it to `content-packs/packs/levels.json` (the app reads it from there, 404 = old behaviour).
+- Conjugation: `lib/features/flashcards/domain/conjugation/` – rules per language (en es fr ar form I) + explicit irregulars. NOT wired into the UI yet: the owner must agree the rules first for big languages (de ru pt it tr ...).
+- Done languages this round: ug 958, ckb 1241, lb 1532, fy 1483 (of 1811). Next: ht ln hmn dv ny bo fo gn as ff wo ti sm rw mg lg mi haw st tn qu om or sn gd.
