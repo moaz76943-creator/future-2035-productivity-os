@@ -1,0 +1,1812 @@
+branch,en,ga
+home.furniture,chair,cathaoir
+home.furniture,table,bord
+home.furniture,sofa,tolg
+home.furniture,bed,leaba
+home.furniture,wardrobe,cófra éadaigh
+home.furniture,bookshelf,seilf leabhar
+home.furniture,desk,deasc
+home.furniture,drawer,tarraiceán
+home.furniture,stool,
+home.furniture,armchair,
+home.furniture,cabinet,
+home.furniture,shelf,
+home.furniture,dining table,
+home.furniture,coffee table,
+home.furniture,mirror,scáthán
+home.furniture,carpet,cairpéad
+home.furniture,curtain,cuirtín
+home.furniture,cushion,
+home.furniture,bench,
+home.furniture,cupboard,
+home.furniture,crib,
+home.furniture,hanger,
+home.furniture,shoe rack,
+home.furniture,nightstand,
+home.house_rooms,living room,seomra suí
+home.house_rooms,bedroom,seomra codlata
+home.house_rooms,kitchen,cistin
+home.house_rooms,bathroom,seomra folctha
+home.house_rooms,toilet,leithreas
+home.house_rooms,hall,
+home.house_rooms,balcony,
+home.house_rooms,garage,
+home.house_rooms,attic,
+home.house_rooms,basement,
+home.house_rooms,roof,díon
+home.house_rooms,corridor,
+home.house_rooms,staircase,
+home.house_rooms,yard,
+home.house_rooms,garden,gairdín
+home.house_rooms,guest room,
+home.house_rooms,study room,
+home.house_rooms,storeroom,
+home.house_rooms,laundry room,
+home.house_rooms,entrance,
+home.house_rooms,ceiling,uasteach
+home.house_rooms,floor,urlár
+home.house_rooms,wall,balla
+home.house_rooms,window sill,
+home.tools_repair,hammer,casúr
+home.tools_repair,screwdriver,
+home.tools_repair,wrench,
+home.tools_repair,pliers,
+home.tools_repair,saw,sábh
+home.tools_repair,drill,
+home.tools_repair,nail,tairne
+home.tools_repair,screw,
+home.tools_repair,bolt,
+home.tools_repair,nut,
+home.tools_repair,ladder,dréimire
+home.tools_repair,toolbox,
+home.tools_repair,tape measure,
+home.tools_repair,glue,
+home.tools_repair,paintbrush,
+home.tools_repair,sandpaper,
+home.tools_repair,spirit level,
+home.tools_repair,flashlight,
+home.tools_repair,extension cord,
+home.tools_repair,spanner,
+home.tools_repair,chisel,
+home.tools_repair,shovel,
+home.tools_repair,rope,rópa
+home.tools_repair,repair,
+home.electronics,television,
+home.electronics,remote control,
+home.electronics,computer,
+home.electronics,laptop,
+home.electronics,tablet,
+home.electronics,mobile phone,
+home.electronics,charger,
+home.electronics,battery,
+home.electronics,headset,
+home.electronics,keyboard,
+home.electronics,computer mouse,
+home.electronics,monitor,
+home.electronics,printer,
+home.electronics,camera,
+home.electronics,router,
+home.electronics,cable,
+home.electronics,plug,
+home.electronics,socket,
+home.electronics,switch,
+home.electronics,power bank,
+home.electronics,speaker,
+home.electronics,display,
+home.electronics,flash drive,
+home.electronics,smart watch,
+home.bedding_laundry,pillow,
+home.bedding_laundry,blanket,
+home.bedding_laundry,bed sheet,
+home.bedding_laundry,mattress,
+home.bedding_laundry,quilt,
+home.bedding_laundry,pillowcase,
+home.bedding_laundry,duvet,
+home.bedding_laundry,detergent,
+home.bedding_laundry,washing machine,
+home.bedding_laundry,clothesline,
+home.bedding_laundry,clothes peg,
+home.bedding_laundry,iron,
+home.bedding_laundry,ironing board,
+home.bedding_laundry,laundry basket,
+home.bedding_laundry,fabric softener,
+home.bedding_laundry,stain,
+home.bedding_laundry,dryer,
+home.bedding_laundry,folded clothes,
+home.bedding_laundry,bed cover,
+home.bedding_laundry,prayer mat,
+home.cooking_tools,pot,
+home.cooking_tools,pan,
+home.cooking_tools,frying pan,
+home.cooking_tools,kettle,
+home.cooking_tools,ladle,
+home.cooking_tools,spatula,
+home.cooking_tools,whisk,
+home.cooking_tools,grater,
+home.cooking_tools,colander,
+home.cooking_tools,cutting board,
+home.cooking_tools,rolling pin,
+home.cooking_tools,measuring cup,
+home.cooking_tools,pressure cooker,
+home.cooking_tools,teapot,
+home.cooking_tools,tongs,
+home.cooking_tools,peeler,
+home.cooking_tools,baking tray,
+home.cooking_tools,lid,
+home.cooking_tools,mortar and pestle,
+home.cooking_tools,oven mitt,
+home.cooking_tools,blender,
+home.cooking_tools,strainer,
+home.cooking_tools,apron,
+home.doors_windows,door,doras
+home.doors_windows,window,fuinneog
+home.doors_windows,handle,
+home.doors_windows,lock,glas
+home.doors_windows,key,eochair
+home.doors_windows,doorbell,
+home.doors_windows,hinge,
+home.doors_windows,gate,
+home.doors_windows,glass,
+home.doors_windows,curtain rod,
+home.doors_windows,shutter,
+home.doors_windows,doorway,
+home.doors_windows,frame,
+home.doors_windows,screen door,
+home.doors_windows,blinds,
+home.doors_windows,peephole,
+home.doors_windows,latch,
+home.doors_windows,knock,
+home.decor_light,lamp,lampa
+home.decor_light,light bulb,
+home.decor_light,chandelier,
+home.decor_light,candle,coinneal
+home.decor_light,vase,
+home.decor_light,picture frame,
+home.decor_light,painting,
+home.decor_light,wallpaper,
+home.decor_light,clock,clog
+home.decor_light,rug,
+home.decor_light,flower pot,
+home.decor_light,night light,
+home.decor_light,lantern,
+home.decor_light,shade,
+home.decor_light,ornament,
+home.decor_light,sunlight,
+home.decor_light,shadow,
+home.decor_light,bright,
+home.decor_light,dim,
+life.drinks,water,uisce
+life.drinks,juice,sú
+life.drinks,tea,tae
+life.drinks,coffee,caife
+life.drinks,milk,bainne
+life.drinks,lemonade,
+life.drinks,orange juice,
+life.drinks,apple juice,
+life.drinks,mineral water,
+life.drinks,sparkling water,
+life.drinks,soda,
+life.drinks,smoothie,
+life.drinks,milkshake,
+life.drinks,green tea,
+life.drinks,mint tea,
+life.drinks,hot chocolate,
+life.drinks,buttermilk,
+life.drinks,yogurt drink,
+life.drinks,coconut water,
+life.drinks,pomegranate juice,
+life.drinks,carrot juice,
+life.drinks,ice,oighear
+life.drinks,cold drink,
+life.drinks,hot drink,
+life.drinks,thirsty,
+life.dairy_bakery,bread,arán
+life.dairy_bakery,butter,im
+life.dairy_bakery,cheese,cáis
+life.dairy_bakery,yogurt,
+life.dairy_bakery,cream,
+life.dairy_bakery,cake,císte
+life.dairy_bakery,biscuit,
+life.dairy_bakery,toast,
+life.dairy_bakery,bun,
+life.dairy_bakery,croissant,
+life.dairy_bakery,flour,plúr
+life.dairy_bakery,dough,
+life.dairy_bakery,bakery,
+life.dairy_bakery,pie,
+life.dairy_bakery,muffin,
+life.dairy_bakery,baguette,
+life.dairy_bakery,flatbread,
+life.dairy_bakery,fresh cheese,
+life.dairy_bakery,ghee,
+life.dairy_bakery,cream cheese,
+life.dairy_bakery,sliced bread,
+life.dairy_bakery,whole wheat bread,
+life.dairy_bakery,egg,ubh
+life.dairy_bakery,baked,
+life.meat_fish,chicken,sicín
+life.meat_fish,beef,mairteoil
+life.meat_fish,lamb,
+life.meat_fish,mutton,
+life.meat_fish,fish,iasc
+life.meat_fish,shrimp,
+life.meat_fish,tuna,
+life.meat_fish,salmon,
+life.meat_fish,minced meat,
+life.meat_fish,meatball,
+life.meat_fish,kebab,
+life.meat_fish,grilled chicken,
+life.meat_fish,roast,
+life.meat_fish,steak,
+life.meat_fish,liver,
+life.meat_fish,turkey,
+life.meat_fish,sardine,
+life.meat_fish,crab,
+life.meat_fish,fish fillet,
+life.meat_fish,bone broth,
+life.meat_fish,halal meat,
+life.meat_fish,fresh fish,
+life.meat_fish,frozen meat,
+life.meat_fish,butcher,
+life.sweets_snacks,chocolate,
+life.sweets_snacks,candy,
+life.sweets_snacks,ice cream,
+life.sweets_snacks,cookie,
+life.sweets_snacks,chips,
+life.sweets_snacks,popcorn,
+life.sweets_snacks,nuts,
+life.sweets_snacks,almond,
+life.sweets_snacks,peanut,
+life.sweets_snacks,cashew,
+life.sweets_snacks,raisin,
+life.sweets_snacks,dates,
+life.sweets_snacks,honey,mil
+life.sweets_snacks,jam,
+life.sweets_snacks,pudding,
+life.sweets_snacks,sweet,
+life.sweets_snacks,baklava,
+life.sweets_snacks,donut,
+life.sweets_snacks,dried fruit,
+life.sweets_snacks,granola,
+life.sweets_snacks,pancake,
+life.sweets_snacks,snack,
+life.sweets_snacks,sugar,siúcra
+life.sweets_snacks,sweetness,
+life.sweets_snacks,dessert,
+life.cooking_methods,boil,
+life.cooking_methods,fry,
+life.cooking_methods,bake,
+life.cooking_methods,grill,
+life.cooking_methods,steam,
+life.cooking_methods,roast,
+life.cooking_methods,stir,
+life.cooking_methods,chop,
+life.cooking_methods,slice,
+life.cooking_methods,peel,
+life.cooking_methods,mix,
+life.cooking_methods,knead,
+life.cooking_methods,pour,
+life.cooking_methods,season,séasúr
+life.cooking_methods,wash vegetables,
+life.cooking_methods,cook,cócaire
+life.cooking_methods,heat,
+life.cooking_methods,cool down,
+life.cooking_methods,taste,
+life.cooking_methods,serve,
+life.cooking_methods,stew,
+life.cooking_methods,sprinkle,
+life.cooking_methods,cut into cubes,
+life.cooking_methods,cooked,
+life.restaurant,restaurant,bialann
+life.restaurant,menu,
+life.restaurant,waiter,
+life.restaurant,bill,
+life.restaurant,table for two,
+life.restaurant,order,
+life.restaurant,breakfast,bricfeasta
+life.restaurant,lunch,lón
+life.restaurant,dinner,dinnéar
+life.restaurant,starter,
+life.restaurant,main course,
+life.restaurant,tip,
+life.restaurant,napkin,
+life.restaurant,plate,pláta
+life.restaurant,fork,forc
+life.restaurant,spoon,spúnóg
+life.restaurant,knife,scian
+life.restaurant,cup,cupán
+life.restaurant,bowl,babhla
+life.restaurant,reservation,
+life.restaurant,delicious,
+life.restaurant,hungry,
+life.restaurant,full,
+life.restaurant,takeaway,
+life.restaurant,chef,
+life.personal_care,soap,gallúnach
+life.personal_care,shampoo,
+life.personal_care,toothbrush,scuab fiacla
+life.personal_care,toothpaste,
+life.personal_care,towel,tuáille
+life.personal_care,comb,cíor
+life.personal_care,razor,
+life.personal_care,perfume,
+life.personal_care,lotion,
+life.personal_care,sunscreen,
+life.personal_care,nail clipper,
+life.personal_care,tissue,
+life.personal_care,deodorant,
+life.personal_care,hair oil,
+life.personal_care,cotton,
+life.personal_care,mouthwash,
+life.personal_care,miswak,
+life.personal_care,face wash,
+life.personal_care,hand wash,
+life.personal_care,bath,
+life.personal_care,haircut,
+life.personal_care,beard,
+life.personal_care,clean hands,
+life.personal_care,hygiene,
+life.personal_care,mirror,
+life.medical,medicine,leigheas
+life.medical,tablet,
+life.medical,syrup,
+life.medical,injection,
+life.medical,bandage,
+life.medical,thermometer,
+life.medical,fever,fiabhras
+life.medical,cough,casacht
+life.medical,cold,
+life.medical,headache,tinneas cinn
+life.medical,stomachache,
+life.medical,toothache,tinneas fiacaile
+life.medical,pain,pian
+life.medical,wound,créacht
+life.medical,first aid,
+life.medical,ambulance,otharcharr
+life.medical,pharmacy,cógaslann
+life.medical,nurse,banaltra
+life.medical,dentist,fiaclóir
+life.medical,patient,othar
+life.medical,prescription,
+life.medical,surgery,
+life.medical,recovery,
+life.medical,healthy,sláintiúil
+life.personality,kind,cineálta
+life.personality,honest,macánta
+life.personality,brave,cróga
+life.personality,patient,
+life.personality,polite,múinte
+life.personality,generous,flaithiúil
+life.personality,funny,greannmhar
+life.personality,smart,cliste
+life.personality,shy,cúthail
+life.personality,lazy,leisciúil
+life.personality,hardworking,
+life.personality,calm,ciúin
+life.personality,curious,
+life.personality,careful,
+life.personality,creative,
+life.personality,modest,
+life.personality,trustworthy,
+life.personality,friendly,
+life.personality,determined,
+life.personality,grateful,
+life.personality,stubborn,
+life.personality,responsible,
+life.personality,selfish,
+life.personality,cheerful,
+life.relationships,friend,cara
+life.relationships,neighbor,comharsa
+life.relationships,colleague,
+life.relationships,classmate,
+life.relationships,teacher,múinteoir
+life.relationships,guest,aoi
+life.relationships,host,
+life.relationships,relative,gaol
+life.relationships,cousin,col ceathrar
+life.relationships,uncle,uncail
+life.relationships,aunt,aint
+life.relationships,grandfather,seanathair
+life.relationships,grandmother,seanmháthair
+life.relationships,nephew,nia
+life.relationships,niece,neacht
+life.relationships,twin,cúpla
+life.relationships,husband,fear céile
+life.relationships,wife,bean chéile
+life.relationships,in-laws,
+life.relationships,stranger,strainséir
+life.relationships,community,
+life.relationships,trust,
+life.relationships,help,
+life.relationships,visit,
+life.relationships,promise,
+life.shopping,shop,siopa
+life.shopping,market,margadh
+life.shopping,supermarket,ollmhargadh
+life.shopping,price,praghas
+life.shopping,discount,lacáiste
+life.shopping,cash,airgead tirim
+life.shopping,credit card,cárta creidmheasa
+life.shopping,receipt,
+life.shopping,basket,ciseán
+life.shopping,shopping cart,
+life.shopping,cashier,
+life.shopping,customer,custaiméir
+life.shopping,seller,
+life.shopping,buy,ceannaigh
+life.shopping,sell,díol
+life.shopping,pay,íoc
+life.shopping,change,
+life.shopping,expensive,daor
+life.shopping,cheap,saor
+life.shopping,size,
+life.shopping,fit,
+life.shopping,bag,mála
+life.shopping,shopping list,
+life.shopping,open,
+life.shopping,closed,
+life.hobbies,reading,léamh
+life.hobbies,drawing,líníocht
+life.hobbies,painting,péintéireacht
+life.hobbies,photography,grianghrafadóireacht
+life.hobbies,gardening,garraíodóireacht
+life.hobbies,cooking,cócaireacht
+life.hobbies,fishing,iascaireacht
+life.hobbies,hiking,
+life.hobbies,cycling,
+life.hobbies,swimming,snámh
+life.hobbies,chess,ficheall
+life.hobbies,puzzle,tomhas
+life.hobbies,collecting,
+life.hobbies,knitting,
+life.hobbies,sewing,
+life.hobbies,writing,
+life.hobbies,calligraphy,
+life.hobbies,travel,
+life.hobbies,camping,
+life.hobbies,football,peil
+life.hobbies,cricket,
+life.hobbies,badminton,
+life.hobbies,volunteering,
+life.hobbies,learning,foghlaim
+life.kids_play,toy,bréagán
+life.kids_play,ball,liathróid
+life.kids_play,doll,bábóg
+life.kids_play,puzzle piece,
+life.kids_play,building blocks,
+life.kids_play,slide,
+life.kids_play,swing,
+life.kids_play,playground,
+life.kids_play,kite,
+life.kids_play,balloon,
+life.kids_play,crayon,
+life.kids_play,coloring book,
+life.kids_play,story,scéal
+life.kids_play,hide and seek,
+life.kids_play,jump rope,
+life.kids_play,marbles,
+life.kids_play,toy car,
+life.kids_play,sandbox,
+life.kids_play,bicycle,rothar
+life.kids_play,play,
+life.kids_play,laugh,
+life.kids_play,race,
+life.kids_play,game,cluiche
+life.kids_play,team,foireann
+life.appearance,tall,ard
+life.appearance,short,íseal
+life.appearance,thin,tanaí
+life.appearance,strong,láidir
+life.appearance,young,óg
+life.appearance,old,sean
+life.appearance,beautiful,álainn
+life.appearance,handsome,
+life.appearance,neat,
+life.appearance,black hair,
+life.appearance,long hair,
+life.appearance,curly hair,
+life.appearance,brown eyes,
+life.appearance,smile,
+life.appearance,glasses,
+life.appearance,hat,hata
+life.appearance,scarf,scairf
+life.appearance,clean clothes,
+life.appearance,pale,
+life.appearance,tanned,
+life.appearance,wrinkle,
+life.appearance,face,aghaidh
+life.appearance,height,airde
+life.appearance,weight,meáchan
+life.senses,sight,
+life.senses,hearing,
+life.senses,smell,
+life.senses,taste,
+life.senses,touch,
+life.senses,see,feic
+life.senses,hear,cluin
+life.senses,feel,mothaigh
+life.senses,loud noise,
+life.senses,silence,ciúnas
+life.senses,sweet taste,milis
+life.senses,bitter,searbh
+life.senses,salty,sailleach
+life.senses,sour taste,
+life.senses,soft,bog
+life.senses,rough,garbh
+life.senses,smooth,mín
+life.senses,hot,te
+life.senses,cold,fuar
+life.senses,fragrant,
+life.senses,bright light,
+life.senses,sound,fuaim
+life.senses,color,dath
+life.senses,blurry,
+study.subjects,mathematics,matamaitic
+study.subjects,science,eolaíocht
+study.subjects,physics,fisic
+study.subjects,chemistry,ceimic
+study.subjects,biology,bitheolaíocht
+study.subjects,history,stair
+study.subjects,geography,tíreolaíocht
+study.subjects,language,teanga
+study.subjects,literature,litríocht
+study.subjects,grammar,gramadach
+study.subjects,art,ealaín
+study.subjects,physical education,
+study.subjects,computer science,
+study.subjects,economics,
+study.subjects,philosophy,fealsúnacht
+study.subjects,psychology,síceolaíocht
+study.subjects,medicine,
+study.subjects,engineering,innealtóireacht
+study.subjects,law,dlí
+study.subjects,astronomy,réalteolaíocht
+study.subjects,handwriting,
+study.subjects,reading,
+study.subjects,spelling,
+study.subjects,subject,
+study.math,number,uimhir
+study.math,addition,suimiú
+study.math,subtraction,dealú
+study.math,multiplication,iolrú
+study.math,division,roinnt
+study.math,fraction,codán
+study.math,decimal,
+study.math,percentage,céatadán
+study.math,equation,
+study.math,angle,uillinn
+study.math,triangle,triantán
+study.math,square,cearnóg
+study.math,circle,ciorcal
+study.math,rectangle,dronuilleog
+study.math,line,líne
+study.math,area,achar
+study.math,perimeter,
+study.math,volume,toirt
+study.math,average,meán
+study.math,zero,nialas
+study.math,even number,
+study.math,odd number,
+study.math,total,iomlán
+study.math,calculate,áirigh
+study.science_lab,experiment,turgnamh
+study.science_lab,microscope,micreascóp
+study.science_lab,test tube,
+study.science_lab,beaker,
+study.science_lab,magnet,maighnéad
+study.science_lab,atom,adamh
+study.science_lab,molecule,móilín
+study.science_lab,energy,fuinneamh
+study.science_lab,force,fórsa
+study.science_lab,gravity,imtharraingt
+study.science_lab,electricity,leictreachas
+study.science_lab,circuit,
+study.science_lab,temperature,teocht
+study.science_lab,measurement,
+study.science_lab,scale,
+study.science_lab,result,toradh
+study.science_lab,hypothesis,
+study.science_lab,observation,
+study.science_lab,liquid,leacht
+study.science_lab,solid,sholadach
+study.science_lab,gas,gás
+study.science_lab,oxygen,ocsaigin
+study.science_lab,cell,cill
+study.science_lab,laboratory,saotharlann
+study.computing,program,clár
+study.computing,software,bogearraí
+study.computing,hardware,
+study.computing,file,comhad
+study.computing,folder,fillteán
+study.computing,password,pasfhocal
+study.computing,internet,idirlíon
+study.computing,website,suíomh gréasáin
+study.computing,email,ríomhphost
+study.computing,download,íoslódáil
+study.computing,upload,
+study.computing,search,cuardach
+study.computing,click,
+study.computing,data,sonraí
+study.computing,code,
+study.computing,application,
+study.computing,network,líonra
+study.computing,virus,víreas
+study.computing,backup,
+study.computing,update,
+study.computing,account,cuntas
+study.computing,link,nasc
+study.computing,save,sábháil
+study.computing,delete,scrios
+study.phone_comm,phone call,
+study.phone_comm,message,teachtaireacht
+study.phone_comm,text message,
+study.phone_comm,contact,
+study.phone_comm,phone number,uimhir theileafóin
+study.phone_comm,signal,
+study.phone_comm,voicemail,
+study.phone_comm,video call,
+study.phone_comm,ring,
+study.phone_comm,answer the phone,
+study.phone_comm,hang up,
+study.phone_comm,busy line,
+study.phone_comm,wrong number,
+study.phone_comm,speak slowly,
+study.phone_comm,repeat please,
+study.phone_comm,call back,
+study.phone_comm,leave a message,
+study.phone_comm,send,seol
+study.phone_comm,receive,faigh
+study.phone_comm,attachment,
+study.phone_comm,reply,
+study.phone_comm,forward,
+study.phone_comm,notification,
+study.phone_comm,online,
+study.adverbs,always,i gcónaí
+study.adverbs,never,choíche
+study.adverbs,sometimes,uaireanta
+study.adverbs,often,go minic
+study.adverbs,usually,de ghnáth
+study.adverbs,rarely,annamh
+study.adverbs,now,anois
+study.adverbs,soon,go luath
+study.adverbs,already,cheana
+study.adverbs,yet,
+study.adverbs,again,arís
+study.adverbs,together,le chéile
+study.adverbs,quickly,go tapa
+study.adverbs,slowly,go mall
+study.adverbs,carefully,go cúramach
+study.adverbs,well,tobar
+study.adverbs,very,an-
+study.adverbs,too,
+study.adverbs,almost,
+study.adverbs,only,amháin
+study.adverbs,here,anseo
+study.adverbs,there,ansin
+study.adverbs,everywhere,i ngach áit
+study.adverbs,today,inniu
+study.adverbs,tomorrow,amárach
+study.adverbs,yesterday,inné
+study.prepositions,in,i
+study.prepositions,on,ar
+study.prepositions,under,faoi
+study.prepositions,above,os cionn
+study.prepositions,between,idir
+study.prepositions,behind,taobh thiar de
+study.prepositions,in front of,os comhair
+study.prepositions,next to,in aice
+study.prepositions,near,in aice láimhe
+study.prepositions,inside,istigh
+study.prepositions,outside,amuigh
+study.prepositions,with,le
+study.prepositions,without,gan
+study.prepositions,from,ó
+study.prepositions,to,go
+study.prepositions,for,do
+study.prepositions,about,faoi
+study.prepositions,before,roimh
+study.prepositions,after,tar éis
+study.prepositions,during,le linn
+study.prepositions,until,go dtí
+study.prepositions,across,trasna
+study.prepositions,through,trí
+study.prepositions,towards,i dtreo
+study.prepositions,around,timpeall
+study.verbs_motion,go,téigh
+study.verbs_motion,come,tar
+study.verbs_motion,walk,siúil
+study.verbs_motion,run,rith
+study.verbs_motion,jump,léim
+study.verbs_motion,climb,dreap
+study.verbs_motion,enter,téigh isteach
+study.verbs_motion,leave,fág
+study.verbs_motion,arrive,sroich
+study.verbs_motion,return,fill
+study.verbs_motion,turn,cas
+study.verbs_motion,stop,stop
+study.verbs_motion,follow,lean
+study.verbs_motion,go across,
+study.verbs_motion,fall,tit
+study.verbs_motion,rise,éirigh
+study.verbs_motion,move,bog
+study.verbs_motion,travel,
+study.verbs_motion,fly,eitil
+study.verbs_motion,swim,
+study.verbs_motion,ride,marcaigh
+study.verbs_motion,drive,tiomáin
+study.verbs_motion,carry,iompair
+study.verbs_motion,push,brúigh
+study.verbs_motion,pull,tarraing
+study.verbs_mind,think,smaoinigh
+study.verbs_mind,know,bheith ar an eolas
+study.verbs_mind,understand,tuig
+study.verbs_mind,remember,cuimhnigh
+study.verbs_mind,forget,déan dearmad
+study.verbs_mind,believe,creid
+study.verbs_mind,decide,socraigh
+study.verbs_mind,imagine,samhlaigh
+study.verbs_mind,learn,foghlaim
+study.verbs_mind,wonder,déan iontas
+study.verbs_mind,guess,buille faoi thuairim
+study.verbs_mind,doubt,amhras
+study.verbs_mind,hope,súil
+study.verbs_mind,want,ba mhaith le
+study.verbs_mind,need,teastaigh
+study.verbs_mind,like,is maith le
+study.verbs_mind,prefer,is fearr le
+study.verbs_mind,choose,roghnaigh
+study.verbs_mind,agree,aontaigh
+study.verbs_mind,disagree,
+study.verbs_mind,focus,
+study.verbs_mind,notice,
+study.verbs_mind,realize,
+study.verbs_mind,consider,
+study.business,company,cuideachta
+study.business,manager,bainisteoir
+study.business,employee,
+study.business,salary,tuarastal
+study.business,contract,conradh
+study.business,customer service,
+study.business,profit,brabús
+study.business,price list,
+study.business,invoice,
+study.business,meeting room,
+study.business,project,tionscadal
+study.business,deadline,
+study.business,budget,
+study.business,client,
+study.business,partner,
+study.business,market,
+study.business,product,
+study.business,service,
+study.business,report,
+study.business,goal,sprioc
+study.business,team leader,
+study.business,interview,agallamh
+study.business,resume,
+study.business,trade,trádáil
+study.documents,document,doiciméad
+study.documents,form,foirm
+study.documents,signature,síniú
+study.documents,passport,pas
+study.documents,identity card,
+study.documents,certificate,teastas
+study.documents,letter,litir
+study.documents,envelope,clúdach litreach
+study.documents,stamp,stampa
+study.documents,copy,cóip
+study.documents,original,
+study.documents,application form,
+study.documents,address,seoladh
+study.documents,year of birth,
+study.documents,name,ainm
+study.documents,page,leathanach
+study.documents,folder,
+study.documents,paper,páipéar
+study.documents,pen,peann
+study.documents,print,priontáil
+study.documents,scan,
+study.documents,fill in,
+study.documents,sign,sínigh
+study.documents,file,
+study.media_news,news,nuacht
+study.media_news,newspaper,nuachtán
+study.media_news,magazine,iris
+study.media_news,radio,raidió
+study.media_news,television channel,
+study.media_news,headline,
+study.media_news,article,alt
+study.media_news,report,
+study.media_news,journalist,iriseoir
+study.media_news,interview,
+study.media_news,documentary,
+study.media_news,weather forecast,
+study.media_news,advertisement,
+study.media_news,source,foinse
+study.media_news,fact,fíric
+study.media_news,opinion,tuairim
+study.media_news,channel,
+study.media_news,podcast,
+study.media_news,video,físeán
+study.media_news,photo,grianghraf
+study.media_news,subscribe,
+study.media_news,publish,foilsigh
+study.media_news,read the news,
+study.media_news,watch,féach
+study.media_news,broadcast,
+study.language_learning,word,focal
+study.language_learning,sentence,abairt
+study.language_learning,letter,litir
+study.language_learning,alphabet,aibítir
+study.language_learning,pronunciation,fuaimniú
+study.language_learning,meaning,brí
+study.language_learning,translation,aistriúchán
+study.language_learning,dictionary,foclóir
+study.language_learning,vocabulary,stór focal
+study.language_learning,conversation,comhrá
+study.language_learning,question,ceist
+study.language_learning,answer,freagra
+study.language_learning,example,sampla
+study.language_learning,mistake,botún
+study.language_learning,correct,ceart
+study.language_learning,practice,cleachtadh
+study.language_learning,lesson,ceacht
+study.language_learning,accent,blas
+study.language_learning,native speaker,
+study.language_learning,fluent,líofa
+study.language_learning,beginner,tosaitheoir
+study.language_learning,advanced,
+study.language_learning,memorize,
+study.language_learning,review,
+study.exams_study,exam,scrúdú
+study.exams_study,test,tástáil
+study.exams_study,grade,grád
+study.exams_study,pass,pas
+study.exams_study,fail,teip
+study.exams_study,homework,obair bhaile
+study.exams_study,notebook,leabhar nótaí
+study.exams_study,textbook,téacsleabhar
+study.exams_study,timetable,
+study.exams_study,schedule,sceideal
+study.exams_study,revision,
+study.exams_study,score,
+study.exams_study,diploma,dioplóma
+study.exams_study,degree,
+study.exams_study,scholarship,scoláireacht
+study.exams_study,semester,
+study.exams_study,lecture,léacht
+study.exams_study,library,leabharlann
+study.exams_study,student,mac léinn
+study.exams_study,university,ollscoil
+study.exams_study,school,scoil
+study.exams_study,research,taighde
+study.exams_study,knowledge,eolas
+study.exams_study,concentrate,
+study.quantities,a lot,a lán
+study.quantities,a little,beagán
+study.quantities,many,go leor
+study.quantities,few,beagán
+study.quantities,some,roinnt
+study.quantities,all,gach
+study.quantities,none,aon
+study.quantities,half,leath
+study.quantities,quarter,ceathrú
+study.quantities,double,dúbailte
+study.quantities,pair,péire
+study.quantities,dozen,
+study.quantities,hundred,céad
+study.quantities,thousand,míle
+study.quantities,million,milliún
+study.quantities,kilogram,cileagram
+study.quantities,gram,gram
+study.quantities,liter,lítear
+study.quantities,meter,méadar
+study.quantities,kilometer,ciliméadar
+study.quantities,centimeter,ceintiméadar
+study.quantities,piece,píosa
+study.quantities,bunch,
+study.quantities,enough,go leor
+study.quantities,more,níos mó
+study.quantities,less,níos lú
+study.calendar,day,lá
+study.calendar,week,seachtain
+study.calendar,month,mí
+study.calendar,year,bliain
+study.calendar,Monday,Dé Luain
+study.calendar,Tuesday,Dé Máirt
+study.calendar,Wednesday,Dé Céadaoin
+study.calendar,Thursday,Déardaoin
+study.calendar,Friday,Dé hAoine
+study.calendar,Saturday,Dé Sathairn
+study.calendar,Sunday,Dé Domhnaigh
+study.calendar,weekend,deireadh seachtaine
+study.calendar,January,Eanáir
+study.calendar,February,Feabhra
+study.calendar,March,Márta
+study.calendar,April,Aibreán
+study.calendar,May,Bealtaine
+study.calendar,June,Meitheamh
+study.calendar,July,Iúil
+study.calendar,August,Lúnasa
+study.calendar,September,Meán Fómhair
+study.calendar,October,Deireadh Fómhair
+study.calendar,November,Samhain
+study.calendar,December,Nollaig
+study.calendar,season,
+study.calendar,spring,earrach
+study.calendar,summer,samhradh
+study.calendar,autumn,fómhar
+study.calendar,winter,geimhreadh
+study.calendar,hour,uair
+study.calendar,minute,nóiméad
+study.calendar,second,soicind
+study.calendar,noon,meán lae
+study.calendar,midnight,meán oíche
+study.calendar,calendar,féilire
+study.calendar,day of the month,
+study.calendar,holiday,saoire
+study.calendar,Ramadan,
+study.calendar,Eid,
+world.geography,mountain,sliabh
+world.geography,hill,cnoc
+world.geography,valley,gleann
+world.geography,river,abhainn
+world.geography,lake,loch
+world.geography,sea,farraige
+world.geography,ocean,aigéan
+world.geography,island,oileán
+world.geography,desert,fásach
+world.geography,forest,foraois
+world.geography,plain,machaire
+world.geography,plateau,ardchlár
+world.geography,coast,cósta
+world.geography,beach,trá
+world.geography,waterfall,eas
+world.geography,volcano,bolcán
+world.geography,cave,uaimh
+world.geography,map,léarscáil
+world.geography,continent,ilchríoch
+world.geography,north,ó thuaidh
+world.geography,south,ó dheas
+world.geography,east,soir
+world.geography,west,siar
+world.geography,globe,cruinneog
+world.water_sea,wave,tonn
+world.water_sea,tide,taoide
+world.water_sea,salt water,uisce sáile
+world.water_sea,fresh water,uisce úr
+world.water_sea,spring,
+world.water_sea,well,
+world.water_sea,pond,lochán
+world.water_sea,stream,sruthán
+world.water_sea,rain,báisteach
+world.water_sea,flood,tuile
+world.water_sea,dam,damba
+world.water_sea,bay,bá
+world.water_sea,harbor,cuan
+world.water_sea,boat,bád
+world.water_sea,ship,long
+world.water_sea,sail,seol
+world.water_sea,anchor,ancaire
+world.water_sea,lighthouse,teach solais
+world.water_sea,shell,sliogán
+world.water_sea,coral,cóiréal
+world.water_sea,sand,gaineamh
+world.water_sea,deep,domhain
+world.water_sea,shallow,éadomhain
+world.water_sea,drop,braon
+world.countries,country,tír
+world.countries,capital,príomhchathair
+world.countries,flag,bratach
+world.countries,border,teorainn
+world.countries,citizen,saoránach
+world.countries,nationality,
+world.countries,Saudi Arabia,
+world.countries,Egypt,an Éigipt
+world.countries,Jordan,
+world.countries,Syria,an tSiria
+world.countries,Iraq,an Iaráic
+world.countries,Turkey,an Tuirc
+world.countries,Iran,an Iaráin
+world.countries,India,an India
+world.countries,Pakistan,
+world.countries,Bangladesh,
+world.countries,China,an tSín
+world.countries,Japan,an tSeapáin
+world.countries,Indonesia,
+world.countries,Malaysia,
+world.countries,Russia,an Rúis
+world.countries,Germany,an Ghearmáin
+world.countries,France,an Fhrainc
+world.countries,Spain,an Spáinn
+world.countries,Italy,an Iodáil
+world.countries,United Kingdom,an Ríocht Aontaithe
+world.countries,United States,Stáit Aontaithe Mheiriceá
+world.countries,Canada,Ceanada
+world.countries,Brazil,an Bhrasaíl
+world.countries,Nigeria,an Nigéir
+world.countries,Morocco,Maracó
+world.countries,Australia,an Astráil
+world.plants_trees,tree,crann
+world.plants_trees,flower,bláth
+world.plants_trees,rose,rós
+world.plants_trees,grass,féar
+world.plants_trees,leaf,duilleog
+world.plants_trees,branch,craobh
+world.plants_trees,root,fréamh
+world.plants_trees,seed,síol
+world.plants_trees,trunk,stoc
+world.plants_trees,bush,tor
+world.plants_trees,palm tree,
+world.plants_trees,olive tree,
+world.plants_trees,oak,dair
+world.plants_trees,pine,péine
+world.plants_trees,bamboo,bambú
+world.plants_trees,cactus,cachtas
+world.plants_trees,moss,caonach
+world.plants_trees,petal,peiteal
+world.plants_trees,fruit tree,
+world.plants_trees,mango tree,
+world.plants_trees,banana tree,
+world.plants_trees,bloom,
+world.plants_trees,grow,
+world.plants_trees,plant,
+world.farm,farm,feirm
+world.farm,farmer,feirmeoir
+world.farm,field,páirc
+world.farm,crop,barr
+world.farm,harvest,fómhar
+world.farm,plow,céachta
+world.farm,tractor,tarracóir
+world.farm,barn,scioból
+world.farm,irrigation,
+world.farm,wheat,cruithneacht
+world.farm,rice,rís
+world.farm,corn,
+world.farm,barley,
+world.farm,orchard,úllord
+world.farm,greenhouse,teach gloine
+world.farm,fertilizer,múcla
+world.farm,soil,ithir
+world.farm,scarecrow,
+world.farm,well water,
+world.farm,hay,féar tirim
+world.farm,sheep,caora
+world.farm,cow,bó
+world.farm,goat,gabhar
+world.farm,chicken,
+world.space,sun,grian
+world.space,moon,gealach
+world.space,star,réalta
+world.space,planet,pláinéad
+world.space,earth,domhan
+world.space,Mars,Mars
+world.space,Jupiter,Iúpatar
+world.space,Saturn,Satarn
+world.space,galaxy,réaltra
+world.space,sky,spéir
+world.space,cloud,scamall
+world.space,comet,cóiméad
+world.space,rocket,roicéad
+world.space,astronaut,spásaire
+world.space,telescope,teileascóp
+world.space,orbit,fithis
+world.space,eclipse,urú
+world.space,universe,cruinne
+world.space,satellite,satailít
+world.space,space,spás
+world.space,light year,
+world.space,crescent moon,
+world.space,full moon,
+world.space,night sky,
+world.environment,nature,nádúr
+world.environment,environment,timpeallacht
+world.environment,pollution,truailliú
+world.environment,recycling,athchúrsáil
+world.environment,waste,dramhaíl
+world.environment,climate,aeráid
+world.environment,energy saving,
+world.environment,solar energy,
+world.environment,wind energy,
+world.environment,clean air,
+world.environment,drought,triomach
+world.environment,earthquake,crith talún
+world.environment,storm,stoirm
+world.environment,protect,cosain
+world.environment,save water,
+world.environment,plastic,plaisteach
+world.environment,trash can,
+world.environment,reuse,
+world.environment,green,
+world.environment,wildlife,
+world.environment,natural resources,
+world.environment,planet earth,
+world.environment,temperature rise,
+world.environment,garbage,truflais
+world.buildings_places,house,teach
+world.buildings_places,apartment,árasán
+world.buildings_places,building,foirgneamh
+world.buildings_places,school,
+world.buildings_places,hospital,ospidéal
+world.buildings_places,mosque,mosc
+world.buildings_places,library,
+world.buildings_places,bank,banc
+world.buildings_places,post office,oifig an phoist
+world.buildings_places,police station,
+world.buildings_places,fire station,
+world.buildings_places,market place,
+world.buildings_places,park,
+world.buildings_places,museum,músaem
+world.buildings_places,stadium,staidiam
+world.buildings_places,factory,monarcha
+world.buildings_places,bakery,
+world.buildings_places,pharmacy,
+world.buildings_places,university,
+world.buildings_places,bridge,droichead
+world.buildings_places,tower,túr
+world.buildings_places,castle,caisleán
+world.buildings_places,village,sráidbhaile
+world.buildings_places,city,cathair
+world.buildings_places,street,sráid
+world.vehicles,car,carr
+world.vehicles,bus,bus
+world.vehicles,train,traein
+world.vehicles,airplane,eitleán
+world.vehicles,bicycle,
+world.vehicles,motorcycle,gluaisrothar
+world.vehicles,truck,trucail
+world.vehicles,taxi,tacsaí
+world.vehicles,tram,
+world.vehicles,metro,
+world.vehicles,helicopter,héileacaptar
+world.vehicles,ambulance car,
+world.vehicles,tractor,
+world.vehicles,scooter,
+world.vehicles,rickshaw,
+world.vehicles,wheel,roth
+world.vehicles,engine,inneall
+world.vehicles,fuel,breosla
+world.vehicles,tire,bonn
+world.vehicles,steering wheel,
+world.vehicles,seat belt,
+world.vehicles,brake,coscán
+world.vehicles,horn,
+world.vehicles,license plate,
+world.airport,airport,aerfort
+world.airport,flight,eitilt
+world.airport,ticket,ticéad
+world.airport,boarding pass,
+world.airport,luggage,bagáiste
+world.airport,suitcase,cás taistil
+world.airport,passport control,
+world.airport,customs,custaim
+world.airport,gate,
+world.airport,runway,
+world.airport,pilot,píolóta
+world.airport,passenger,paisinéir
+world.airport,departure,
+world.airport,arrival,
+world.airport,delay,
+world.airport,check-in,
+world.airport,window seat,
+world.airport,security check,
+world.airport,visa,víosa
+world.airport,baggage claim,
+world.airport,take off,
+world.airport,land,
+world.airport,round trip,
+world.airport,terminal,
+world.hotel_tourism,hotel,óstán
+world.hotel_tourism,room,
+world.hotel_tourism,reception,
+world.hotel_tourism,reservation,
+world.hotel_tourism,key card,
+world.hotel_tourism,breakfast included,
+world.hotel_tourism,tourist,turasóir
+world.hotel_tourism,guide,treoraí
+world.hotel_tourism,tour,
+world.hotel_tourism,souvenir,
+world.hotel_tourism,postcard,
+world.hotel_tourism,sightseeing,
+world.hotel_tourism,camera,
+world.hotel_tourism,map,
+world.hotel_tourism,vacation,laethanta saoire
+world.hotel_tourism,check out,
+world.hotel_tourism,room for one,
+world.hotel_tourism,double room,
+world.hotel_tourism,towel service,
+world.hotel_tourism,elevator,ardaitheoir
+world.hotel_tourism,view,radharc
+world.hotel_tourism,ancient site,
+world.hotel_tourism,travel bag,
+world.sports_fitness,exercise,
+world.sports_fitness,run,
+world.sports_fitness,walk,
+world.sports_fitness,stretch,
+world.sports_fitness,push-up,
+world.sports_fitness,sit-up,
+world.sports_fitness,yoga,yóga
+world.sports_fitness,gym,giomnáisiam
+world.sports_fitness,coach,traenálaí
+world.sports_fitness,team sport,
+world.sports_fitness,match,
+world.sports_fitness,goal,
+world.sports_fitness,referee,réiteoir
+world.sports_fitness,winner,buaiteoir
+world.sports_fitness,loser,cailliúnaí
+world.sports_fitness,medal,bonn
+world.sports_fitness,tennis,leadóg
+world.sports_fitness,basketball,cispheil
+world.sports_fitness,volleyball,eitpheil
+world.sports_fitness,wrestling,coraíocht
+world.sports_fitness,archery,boghdóireacht
+world.sports_fitness,jogging,
+world.sports_fitness,sweat,allas
+world.sports_fitness,warm up,
+world.sports_fitness,fit,
+world.professions,doctor,dochtúir
+world.professions,teacher,
+world.professions,engineer,innealtóir
+world.professions,farmer,
+world.professions,driver,tiománaí
+world.professions,pilot,
+world.professions,nurse,
+world.professions,lawyer,dlíodóir
+world.professions,judge,breitheamh
+world.professions,police officer,garda
+world.professions,firefighter,comhraiceoir dóiteáin
+world.professions,baker,báicéir
+world.professions,tailor,táilliúir
+world.professions,carpenter,siúinéir
+world.professions,plumber,pluiméir
+world.professions,electrician,leictreoir
+world.professions,mechanic,meicneoir
+world.professions,cook,
+world.professions,shopkeeper,siopadóir
+world.professions,accountant,cuntasóir
+world.professions,programmer,ríomhchláraitheoir
+world.professions,writer,scríbhneoir
+world.professions,artist,ealaíontóir
+world.professions,scientist,eolaí
+world.professions,pharmacist,cógaiseoir
+world.workplace_tools,computer desk,
+world.workplace_tools,stapler,
+world.workplace_tools,scissors,siosúr
+world.workplace_tools,ruler,rialóir
+world.workplace_tools,pencil,peann luaidhe
+world.workplace_tools,eraser,scriosán
+world.workplace_tools,marker,
+world.workplace_tools,notepad,
+world.workplace_tools,calculator,áireamhán
+world.workplace_tools,whiteboard,
+world.workplace_tools,projector,
+world.workplace_tools,photocopier,
+world.workplace_tools,paper clip,
+world.workplace_tools,helmet,clogad
+world.workplace_tools,gloves,lámhainní
+world.workplace_tools,safety glasses,
+world.workplace_tools,uniform,
+world.workplace_tools,badge,
+world.workplace_tools,forklift,
+world.workplace_tools,crane,craein
+world.workplace_tools,bulldozer,
+world.workplace_tools,wheelbarrow,
+world.workplace_tools,workbench,
+world.safety,danger,contúirt
+world.safety,safe,sábháilte
+world.safety,careful,
+world.safety,fire,tine
+world.safety,fire extinguisher,
+world.safety,emergency exit,
+world.safety,help,
+world.safety,police,
+world.safety,warning,rabhadh
+world.safety,alarm,aláram
+world.safety,first aid kit,
+world.safety,seat belt safety,
+world.safety,helmet safety,
+world.safety,crosswalk,
+world.safety,traffic light,
+world.safety,red light,
+world.safety,green light,
+world.safety,speed limit,
+world.safety,accident,timpiste
+world.safety,lost,
+world.safety,slippery,sleamhain
+world.safety,do not touch,
+world.safety,no entry,
+world.safety,careful driving,
+world.directions,left,clé
+world.directions,right,deas
+world.directions,straight,díreach
+world.directions,up,suas
+world.directions,down,síos
+world.directions,here,
+world.directions,there,
+world.directions,far,i bhfad
+world.directions,near,
+world.directions,corner,cúinne
+world.directions,intersection,crosbhóthar
+world.directions,turn left,
+world.directions,turn right,
+world.directions,go straight,
+world.directions,opposite,
+world.directions,beside,
+world.directions,middle,lár
+world.directions,where is,
+world.directions,distance,achar
+world.directions,address,
+world.directions,road sign,
+world.directions,map reading,
+world.directions,lost way,
+world.directions,route,
+world.shapes_sizes,round,cruinn
+world.shapes_sizes,square shape,
+world.shapes_sizes,triangle shape,
+world.shapes_sizes,oval,ubhchruthach
+world.shapes_sizes,star shape,
+world.shapes_sizes,straight line,
+world.shapes_sizes,curve,cuar
+world.shapes_sizes,big,mór
+world.shapes_sizes,small,beag
+world.shapes_sizes,huge,ollmhór
+world.shapes_sizes,tiny,bídeach
+world.shapes_sizes,wide,leathan
+world.shapes_sizes,narrow,caol
+world.shapes_sizes,long,fada
+world.shapes_sizes,thick,tiubh
+world.shapes_sizes,thin layer,
+world.shapes_sizes,flat,cothrom
+world.shapes_sizes,deep hole,
+world.shapes_sizes,pattern,patrún
+world.shapes_sizes,striped,
+world.shapes_sizes,dotted,
+world.shapes_sizes,size,
+world.shapes_sizes,shape,cruth
+world.shapes_sizes,corner point,
+world.materials,wood,adhmad
+world.materials,metal,miotal
+world.materials,iron metal,
+world.materials,steel,cruach
+world.materials,gold,ór
+world.materials,silver,airgead
+world.materials,copper,copar
+world.materials,aluminum,alúmanam
+world.materials,glass material,
+world.materials,plastic material,
+world.materials,rubber,
+world.materials,leather,leathar
+world.materials,cotton fabric,
+world.materials,wool,olann
+world.materials,silk,síoda
+world.materials,paper material,
+world.materials,cardboard,cairtchlár
+world.materials,stone,cloch
+world.materials,brick,bríce
+world.materials,cement,stroighin
+world.materials,clay,cré
+world.materials,concrete,coincréit
+world.materials,marble,marmar
+world.materials,ceramic,
+world.wild_animals,lion,leon
+world.wild_animals,tiger,tíogair
+world.wild_animals,elephant,eilifint
+world.wild_animals,bear,béar
+world.wild_animals,wolf,mac tíre
+world.wild_animals,fox,sionnach
+world.wild_animals,deer,fia
+world.wild_animals,monkey,moncaí
+world.wild_animals,giraffe,sioráf
+world.wild_animals,zebra,séabra
+world.wild_animals,camel,camall
+world.wild_animals,leopard,liopard
+world.wild_animals,rhinoceros,srónbheannach
+world.wild_animals,hippopotamus,dobhareach
+world.wild_animals,crocodile,crogall
+world.wild_animals,snake,nathair
+world.wild_animals,turtle,turtar
+world.wild_animals,rabbit,coinín
+world.wild_animals,squirrel,iora rua
+world.wild_animals,jackal,
+world.wild_animals,kangaroo,cangarú
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,
+world.farm_pets,cat,cat
+world.farm_pets,dog,madra
+world.farm_pets,horse,capall
+world.farm_pets,donkey,asal
+world.farm_pets,cow farm,
+world.farm_pets,buffalo,buabhall
+world.farm_pets,goat farm,
+world.farm_pets,sheep farm,
+world.farm_pets,rooster,coileach
+world.farm_pets,duck,lacha
+world.farm_pets,goose,gé
+world.farm_pets,pigeon,colm
+world.farm_pets,parrot,pearóid
+world.farm_pets,fish pet,
+world.farm_pets,hamster,
+world.farm_pets,kitten,
+world.farm_pets,puppy,
+world.farm_pets,calf,
+world.farm_pets,lamb animal,
+world.farm_pets,pet food,
+world.farm_pets,pet,peata
+world.farm_pets,cage,cás
+world.farm_pets,leash,
+world.birds_insects,bird,éan
+world.birds_insects,eagle,iolar
+world.birds_insects,owl,ulchabhán
+world.birds_insects,sparrow,gealbhan
+world.birds_insects,crow,préachán
+world.birds_insects,falcon,seabhac
+world.birds_insects,peacock,péacóg
+world.birds_insects,swan,eala
+world.birds_insects,ostrich,ostrais
+world.birds_insects,penguin,piongain
+world.birds_insects,bee,beach
+world.birds_insects,butterfly,féileacán
+world.birds_insects,ant,seangán
+world.birds_insects,fly,cuil
+world.birds_insects,mosquito,ceithreach
+world.birds_insects,spider,damhán alla
+world.birds_insects,beetle,ciaróg
+world.birds_insects,grasshopper,dreancaid fhéir
+world.birds_insects,dragonfly,snáthaid mhór
+world.birds_insects,ladybug,bóín Dé
+world.birds_insects,wing,sciathán
+world.birds_insects,nest,nead
+world.birds_insects,feather,cleite
+world.birds_insects,beehive,cadhnra
+world.sea_life,fish,
+world.sea_life,whale,míol mór
+world.sea_life,dolphin,deilf
+world.sea_life,shark,siorc
+world.sea_life,octopus,ochtapas
+world.sea_life,jellyfish,smugairle róin
+world.sea_life,starfish,crosóg mhara
+world.sea_life,seahorse,
+world.sea_life,crab animal,
+world.sea_life,lobster,gliomach
+world.sea_life,seal,rón
+world.sea_life,turtle sea,
+world.sea_life,clam,
+world.sea_life,seaweed,feamainn
+world.sea_life,fin,eite
+world.sea_life,scales,lannaí
+world.sea_life,gills,gill
+world.sea_life,school of fish,
+life.body_health,skin,craiceann
+life.body_health,lip,liopa
+life.body_health,forehead,clár éadain
+life.body_health,eyebrow,malaí
+life.body_health,eyelash,
+life.body_health,palm,bos
+life.body_health,fist,dorn
+life.body_health,thumb,ordóg
+life.body_health,nail,ionga
+life.body_health,wrist,rosta
+life.body_health,ankle,murcholl
+life.body_health,toe,ladhar coise
+life.body_health,waist,choim
+life.body_health,throat,scornach
+life.body_health,lung,scamhóg
+life.body_health,kidney,duáin
+life.body_health,spine,cnámh droma
+life.body_health,vein,féith
+life.body_health,tear,deoir
+life.body_health,voice,guth
+life.relationships,man,fear
+life.relationships,woman,bean
+life.relationships,boy,buachaill
+life.relationships,girl,cailín
+life.relationships,baby,leanbh
+life.relationships,child,páiste
+life.relationships,adult,duine fásta
+life.relationships,elder,
+life.relationships,people,daoine
+life.relationships,person,duine
+life.relationships,family,teaghlach
+life.relationships,parents,tuismitheoirí
+life.relationships,brother-in-law,
+life.relationships,orphan,dílleachta
+life.relationships,widow,baintreach
+life.relationships,leader,ceannaire
+life.relationships,member,
+life.relationships,group,grúpa
+life.relationships,crowd,slua
+life.relationships,pair of friends,
+study.verbs_daily,give,tabhair
+study.verbs_daily,take,tóg
+study.verbs_daily,make,déan
+study.verbs_daily,say,abair
+study.verbs_daily,tell,
+study.verbs_daily,sit,suigh
+study.verbs_daily,stand,seas
+study.verbs_daily,live,cónaigh
+study.verbs_daily,find,
+study.verbs_daily,lose,caill
+study.verbs_daily,keep,coinnigh
+study.verbs_daily,bring,
+study.verbs_daily,show,taispeáin
+study.verbs_daily,call,glaoigh
+study.verbs_daily,try,triail
+study.verbs_daily,use,úsáid
+study.verbs_daily,change,
+study.verbs_daily,build,tóg
+study.verbs_daily,break,bris
+study.verbs_daily,fix,deisigh
+study.verbs_daily,cut,gearr
+study.verbs_daily,wash,nigh
+study.verbs_daily,cook meal,
+study.verbs_daily,eat,ith
+study.verbs_daily,drink,ól
+study.verbs_daily,sleep,codail
+study.verbs_daily,wake up,dúisigh
+study.verbs_daily,wear,caith
+study.verbs_daily,open,oscail
+study.verbs_daily,close,dún
+study.verbs_daily,buy,
+study.verbs_daily,pay for,
+study.verbs_daily,meet,buail le
+study.verbs_daily,visit,
+study.verbs_daily,invite,tabhair cuireadh
+study.verbs_daily,thank,gabh buíochas
+study.verbs_daily,love,grá
+study.verbs_daily,smile,
+study.verbs_daily,cry,caoin
+study.verbs_daily,shout,scairt
+study.verbs_daily,whisper,cogar
+study.verbs_daily,teach,múin
+study.verbs_daily,count,comhair
+study.verbs_daily,draw,tarraing
+study.verbs_daily,sweep,scuab
+study.verbs_daily,pray,guigh
+study.verbs_daily,rest,scíth
+study.verbs_daily,born,
+study.verbs_daily,grow up,
+study.verbs_daily,die,bás
+life.produce,grape,caor fíniúna
+life.produce,apple,úll
+life.produce,banana,banana
+life.produce,mango,
+life.produce,watermelon,
+life.produce,melon,mealbhacán
+life.produce,pear,piorra
+life.produce,peach,péitseog
+life.produce,plum,pluma
+life.produce,fig,fige
+life.produce,pomegranate,pomagránait
+life.produce,strawberry,sú talún
+life.produce,guava,
+life.produce,papaya,
+life.produce,tomato,tráta
+life.produce,potato,práta
+life.produce,eggplant,
+life.produce,cauliflower,
+life.produce,cabbage,cabáiste
+life.produce,peas,pis
+life.produce,beans,pónairí
+life.produce,okra,
+life.produce,radish,meacan dearg
+life.produce,beetroot,
+life.produce,pumpkin,puimcín
+life.produce,lettuce,leitís
+life.produce,coriander,
+life.produce,parsley,peirsil
+life.produce,mint,mismín
+life.produce,green chili,
+life.spices_grains,oil,ola
+life.spices_grains,salt,salann
+life.spices_grains,black pepper,piobar dubh
+life.spices_grains,cumin,
+life.spices_grains,turmeric,
+life.spices_grains,cinnamon,cainéal
+life.spices_grains,cardamom,
+life.spices_grains,clove,
+life.spices_grains,vinegar,fínéagar
+life.spices_grains,lentils,lintilí
+life.spices_grains,chickpeas,
+life.spices_grains,oats,coirce
+life.spices_grains,semolina,
+life.spices_grains,yeast,giost
+life.spices_grains,baking powder,
+life.spices_grains,sesame,
+life.spices_grains,saffron spice,
+life.spices_grains,ginger root,sinséar
+life.spices_grains,garlic clove,
+life.spices_grains,cooking oil,
+life.clothing,shirt,léine
+life.clothing,trousers,bríste
+life.clothing,dress,gúna
+life.clothing,skirt,sciorta
+life.clothing,coat,cóta
+life.clothing,sweater,geansaí
+life.clothing,belt,crios
+life.clothing,socks,stocaí
+life.clothing,shoes,bróga
+life.clothing,sandals,cuaráin
+life.clothing,boots,buataisí
+life.clothing,pocket,póca
+life.clothing,button,cnaipe
+life.clothing,zipper,zip
+life.clothing,sleeve,muinchille
+life.clothing,collar,bóna
+life.clothing,pajamas,pitseámaí
+life.clothing,traditional dress,
+life.clothing,headscarf,
+life.clothing,turban,
+life.clothing,cap,caipín
+life.clothing,raincoat,
+life.clothing,gloves clothing,
+life.clothing,umbrella,scáth fearthainne
+life.clothing,uniform clothing,
+home.furniture,sofa bed,
+home.furniture,bunk bed,
+home.furniture,dressing table,
+home.furniture,wall shelf,
+home.furniture,office chair,
+home.furniture,folding chair,
+home.furniture,chest,
+home.furniture,screen divider,
+home.house_rooms,dining room,
+home.house_rooms,children's room,
+home.house_rooms,prayer room,
+home.house_rooms,terrace,
+home.house_rooms,porch,
+home.house_rooms,courtyard,
+home.house_rooms,pantry,
+home.house_rooms,stairs,
+home.house_rooms,chimney,
+home.house_rooms,fence,
+home.tools_repair,paint,
+home.tools_repair,paint roller,
+home.tools_repair,wire,
+home.tools_repair,pipe,
+home.tools_repair,tap,
+home.tools_repair,leak,
+home.tools_repair,crack,
+home.tools_repair,hole,
+home.tools_repair,tool,
+home.tools_repair,measure,
+home.tools_repair,tighten,
+home.tools_repair,loosen,
+home.tools_repair,paint wall,
+home.electronics,earphones,
+home.electronics,microphone,
+home.electronics,webcam,
+home.electronics,hard drive,
+home.electronics,wifi,
+home.electronics,bluetooth,
+home.electronics,touch screen,
+home.electronics,fan,
+home.electronics,air conditioner,
+home.electronics,heater,
+home.electronics,refrigerator,
+home.electronics,microwave,
+home.electronics,vacuum cleaner,
+home.electronics,water heater,
+home.electronics,electric kettle,
+home.electronics,remote battery,
+home.electronics,power cut,
+home.electronics,turn on,
+home.electronics,turn off,
+home.electronics,charge,
+home.electronics,plug in,
+life.drinks,cup of tea,
+life.drinks,cup of water,
+life.drinks,glass,
+life.drinks,bottle,
+life.drinks,jug,
+life.drinks,straw,
+life.drinks,sugar in tea,
+life.drinks,black tea,
+life.drinks,spiced tea,
+life.drinks,sweet drink,
+life.drinks,sip,
+life.drinks,quench thirst,
+life.drinks,pour water,
+life.drinks,boiled water,
+life.dairy_bakery,paneer,
+life.dairy_bakery,naan,
+life.dairy_bakery,roti,
+life.dairy_bakery,paratha,
+life.dairy_bakery,sandwich,
+life.dairy_bakery,pizza,
+life.dairy_bakery,cereal,
+life.dairy_bakery,omelette,
+life.dairy_bakery,boiled egg,
+life.dairy_bakery,fried egg,
+life.dairy_bakery,whipped cream,
+life.dairy_bakery,loaf,
+life.dairy_bakery,crumb,
+life.dairy_bakery,crust,
+life.meat_fish,rice and chicken,
+life.meat_fish,fish curry,
+life.meat_fish,chicken breast,
+life.meat_fish,goat meat,
+life.meat_fish,sausage,
+life.meat_fish,fresh meat,
+life.meat_fish,fishing net,
+life.meat_fish,fishbone,
+life.meat_fish,egg,
+life.restaurant,waitress,
+life.restaurant,buffet,
+life.restaurant,fast food,
+life.restaurant,café,
+life.restaurant,canteen,
+life.restaurant,sweet dish,
+life.restaurant,spicy food,
+life.restaurant,not spicy,
+life.restaurant,water please,
+life.restaurant,the bill please,
+life.restaurant,enjoy your meal,
+life.restaurant,I am vegetarian,
+life.restaurant,salt shaker,
+life.restaurant,tray,
+life.personal_care,shaving,
+life.personal_care,brushing teeth,
+life.personal_care,washing hair,
+life.personal_care,trimming nails,
+life.personal_care,combing hair,
+life.personal_care,ablution,
+life.personal_care,bathroom mirror,
+life.personal_care,bath towel,
+life.personal_care,hair dryer,
+life.personal_care,cream,
+life.personal_care,henna,
+life.personal_care,kohl,
+life.personal_care,oil massage,
+life.medical,sick,
+life.medical,sore throat,
+life.medical,runny nose,
+life.medical,sneeze,
+life.medical,dizzy,
+life.medical,vomit,
+life.medical,diarrhea,
+life.medical,rash,
+life.medical,swelling,
+life.medical,X-ray,
+life.medical,vaccination,
+life.medical,eye drops,
+life.medical,cough syrup,
+life.medical,painkiller,
+life.medical,ointment,
+life.medical,wheelchair,
+life.medical,crutches,
+life.medical,health,sláinte
+life.medical,rest,
+life.shopping,bargain,
+life.shopping,sale,
+life.shopping,brand,
+life.shopping,label,
+life.shopping,fresh,
+life.shopping,packet,
+life.shopping,weigh,
+life.shopping,scale shop,
+life.shopping,try on,
+life.shopping,fitting room,
+life.shopping,return,
+life.shopping,refund,
+life.shopping,online shopping,
+life.shopping,delivery,
+life.shopping,order online,
+life.shopping,shopping mall,
+life.shopping,grocery store,
+life.hobbies,reading books,
+life.hobbies,painting pictures,
+life.hobbies,taking photos,
+life.hobbies,growing plants,
+life.hobbies,bird watching,
+life.hobbies,walking in the park,
+life.hobbies,board game,
+life.hobbies,carrom,
+life.hobbies,ludo,
+life.hobbies,jigsaw,
+life.hobbies,embroidery,
+life.hobbies,pottery,
+life.hobbies,woodwork,
+life.hobbies,storytelling,
+life.hobbies,learning languages,
+life.hobbies,memorizing,
+life.hobbies,exploring,
