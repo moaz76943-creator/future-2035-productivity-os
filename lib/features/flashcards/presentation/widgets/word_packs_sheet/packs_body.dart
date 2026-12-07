@@ -1,13 +1,16 @@
 part of '../word_packs_sheet.dart';
 
 /// What the chosen language offers at the chosen level: topics, their branches
-/// (each topic becomes a tag in the one deck) and the word count.
+/// (each topic becomes a tag in the one deck) and the word count. Only words that have
+/// a meaning in the app language count, so the numbers match what is really added.
 class _PackPlan {
   const _PackPlan({
     required this.packs,
     required this.levelCounts,
     required this.level,
     required this.ready,
+    required this.words,
+    required this.meaningOf,
   });
 
   final LoadedPacks packs;
@@ -17,9 +20,13 @@ class _PackPlan {
   /// Topic id -> branch ids with enough words.
   final Map<String, List<String>> ready;
 
-  List<String> get branches => [for (final t in ready.values) ...t];
+  /// Words that will be added (those with a meaning in the app language).
+  final int words;
 
-  int get words => branches.fold<int>(0, (n, b) => n + packs.$1.branch(b, level: level).length);
+  /// The meaning of a word key in the app language, or null when none is known.
+  final String? Function(String key) meaningOf;
+
+  List<String> get branches => [for (final t in ready.values) ...t];
 }
 
 extension _PacksBody on _WordPacksSheetState {
@@ -27,23 +34,49 @@ extension _PacksBody on _WordPacksSheetState {
   _PackPlan? _plan() {
     final data = _data;
     if (data == null) return null;
-    final (learn, _, en) = data;
+    final (learn, mine, en) = data;
     final levelCounts = learn.levelCounts();
     final level = _level != null && levelCounts.containsKey(_level) ? _level : null;
     final minWords = level == null ? 5 : 1;
+    // List packs use their own ids but share Arabic meanings: match through them.
+    final mineByAr = mine.byArabic();
+    final enByAr = en.byArabic();
+    final arabicApp = packCode(context.language.tag) == 'ar';
+    String? meaningOf(String key) => packMeaning(
+      key,
+      learn: learn,
+      mine: mine,
+      en: en,
+      arabicApp: arabicApp,
+      mineByArabic: mineByAr,
+      enByArabic: enByAr,
+    );
+    int translated(String b) =>
+        learn.branch(b, level: level).keys.where((k) => meaningOf(k) != null).length;
     // English order first, then branches only this language has (list packs
     // use their own ids), so no branch with words is ever left out.
     final ready = <String, List<String>>{};
+    var words = 0;
     for (final tree in [en.tree(), learn.tree()]) {
       for (final e in tree.entries) {
         for (final b in e.value) {
-          if (learn.branch(b, level: level).length < minWords) continue;
+          final n = translated(b);
+          if (n < minWords) continue;
           final list = ready.putIfAbsent(e.key, () => []);
-          if (!list.contains(b)) list.add(b);
+          if (list.contains(b)) continue;
+          list.add(b);
+          words += n;
         }
       }
     }
-    return _PackPlan(packs: data, levelCounts: levelCounts, level: level, ready: ready);
+    return _PackPlan(
+      packs: data,
+      levelCounts: levelCounts,
+      level: level,
+      ready: ready,
+      words: words,
+      meaningOf: meaningOf,
+    );
   }
 
   String _name(String id) {
@@ -163,10 +196,7 @@ extension _PacksBody on _WordPacksSheetState {
       ),
       child: Padding(
         padding: const EdgeInsets.fromLTRB(Space.page, Space.sm, Space.page, 0),
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 52),
-          child: button,
-        ),
+        child: ConstrainedBox(constraints: const BoxConstraints(minHeight: 52), child: button),
       ),
     );
   }
