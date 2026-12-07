@@ -271,6 +271,11 @@ String? packMeaning(
       gloss['en'];
 }
 
+/// Concept keys of [learn] that also have a word in [mine]: a concept missing in one language of
+/// the pair is hidden for that pair instead of showing an empty side.
+Set<String> pairedKeys(WordPack learn, WordPack mine) =>
+    learn.items.keys.where(mine.items.containsKey).toSet();
+
 abstract interface class WordPackSource {
   Future<WordPack> load(String code);
 }
@@ -324,6 +329,27 @@ class GithubWordPacks implements WordPackSource {
     final pack = _cache[code] = WordPack.parse(body, code: code);
     await _save(code, body);
     return pack;
+  }
+
+  /// Deletes the saved packs of every language not in [keep] (the learning language, the learner's
+  /// own language and English), so switching or dropping a language leaves no old file behind.
+  /// Cards already made keep their words: they never depend on a saved pack.
+  Future<void> prune(Set<String> keep) async {
+    try {
+      final dir = Directory('${(await _storage()).path}/word_packs');
+      if (!await dir.exists()) return;
+      await for (final f in dir.list()) {
+        if (f is! File) continue;
+        final name = f.uri.pathSegments.last;
+        final code = name.endsWith('.json') ? name.substring(0, name.length - 5) : name;
+        if (!keep.contains(code)) {
+          _cache.remove(code);
+          await f.delete();
+        }
+      }
+    } on Object {
+      // Housekeeping only.
+    }
   }
 
   Future<File> _file(String code) async => File('${(await _storage()).path}/word_packs/$code.json');

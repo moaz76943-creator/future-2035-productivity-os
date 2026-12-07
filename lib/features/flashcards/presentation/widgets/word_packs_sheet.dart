@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -174,6 +176,9 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
         source.load(mineCode),
         source.load('en'),
       ).wait;
+      if (source is GithubWordPacks) {
+        unawaited(source.prune({packCode(tag), mineCode, 'en'}));
+      }
       if (mounted && id == _loadId) setState(() => _data = data);
     } catch (_) {
       if (mounted && id == _loadId) setState(() => _failed = true);
