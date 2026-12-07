@@ -1,0 +1,358 @@
+{
+ "home.appliances.iron": {
+  "reason": "not in Guru script",
+  "word": "ਇস্তਰੀ"
+ },
+ "home.appliances.microwave": {
+  "reason": "not in Guru script",
+  "word": "ਮைக்ਰੋਵੇਵ"
+ },
+ "home.appliances.refrigerator": {
+  "reason": "not in Guru script",
+  "word": "ਫ്രിਜ"
+ },
+ "home.appliances.thermostat": {
+  "reason": "not in Guru script",
+  "word": "ਥਰਮੋਸਟאַਤ"
+ },
+ "home.bathroom.drain": {
+  "reason": "not in Guru script",
+  "word": "ਨಳੀ"
+ },
+ "home.colors.pink": {
+  "reason": "not in Guru script",
+  "word": "गुਲਾबी"
+ },
+ "home.colors.purple": {
+  "reason": "not in Guru script",
+  "word": "बैंगणी"
+ },
+ "home.kitchen.glass": {
+  "reason": "not in Guru script",
+  "word": "ਗਲਾ스"
+ },
+ "home.kitchen.lid": {
+  "reason": "not in Guru script",
+  "word": "ढक्कन"
+ },
+ "home.kitchen.pantry": {
+  "reason": "not in Guru script",
+  "word": "ਕੋठри"
+ },
+ "home.kitchen.peeler": {
+  "reason": "not in Guru script",
+  "word": "ਛილਣੀ"
+ },
+ "home.kitchen.tongs": {
+  "reason": "not in Guru script",
+  "word": "ਚิมਟਾ"
+ },
+ "home.living.chandelier": {
+  "reason": "not in Guru script",
+  "word": "ਝूमਰ"
+ },
+ "home.living.window": {
+  "reason": "not in Guru script",
+  "word": "ਖਿੜકી"
+ },
+ "life.body_health.ankle": {
+  "reason": "not in Guru script",
+  "word": "ਗਿੱਟა"
+ },
+ "life.clothing.belt": {
+  "reason": "not in Guru script",
+  "word": "ਪੇટી"
+ },
+ "life.clothing.collar": {
+  "reason": "not in Guru script",
+  "word": "ਕולਰ"
+ },
+ "life.clothing.pants": {
+  "reason": "not in Guru script",
+  "word": "ਪ্যান্ট"
+ },
+ "life.family_traits.aunt": {
+  "reason": "not in Guru script",
+  "word": "चाची"
+ },
+ "life.family_traits.happy": {
+  "reason": "not in Guru script",
+  "word": "खुश"
+ },
+ "life.family_traits.honest": {
+  "reason": "not in Guru script",
+  "word": "ਈमानदार"
+ },
+ "life.family_traits.kind": {
+  "reason": "not in Guru script",
+  "word": "दयालु"
+ },
+ "life.family_traits.polite": {
+  "reason": "not in Guru script",
+  "word": "विनम्र"
+ },
+ "life.produce.carrot": {
+  "reason": "not in Guru script",
+  "word": "ਗাজਰ"
+ },
+ "life.produce.zucchini": {
+  "reason": "not in Guru script",
+  "word": "ਘിയਾ ਤੋਰੀ"
+ },
+ "life.spices_grains.almond": {
+  "reason": "not in Guru script",
+  "word": "ਬาดाम"
+ },
+ "life.spices_grains.oats": {
+  "reason": "not in Guru script",
+  "word": "ਜוਈ"
+ },
+ "study.grammar_links.sometimes": {
+  "reason": "not in Guru script",
+  "word": "ਕ્યારેਕ"
+ },
+ "study.office_tech.hardware": {
+  "reason": "not in Guru script",
+  "word": "ਹਾਰ্ডਵੇਅਰ"
+ },
+ "study.office_tech.mouse": {
+  "reason": "not in Guru script",
+  "word": "ਮਾউਸ"
+ },
+ "study.office_tech.password": {
+  "reason": "not in Guru script",
+  "word": "ਪਾਸਵर्ड"
+ },
+ "study.office_tech.phone": {
+  "reason": "not in Guru script",
+  "word": "ਫೋನ್"
+ },
+ "study.office_tech.screen": {
+  "reason": "not in Guru script",
+  "word": "ਸਕ੍ਰੀన్"
+ },
+ "study.polite_phrases.have_a_nice_day": {
+  "reason": "not in Guru script",
+  "word": "ਆਪ ਦਾ ਦਿन ਚੰਗਾ ਰਹੇ"
+ },
+ "study.polite_phrases.of_course": {
+  "reason": "not in Guru script",
+  "word": "ਬਿਲkul"
+ },
+ "study.polite_phrases.take_care": {
+  "reason": "not in Guru script",
+  "word": "अपना ਖ਼ਿਆਲ ਰੱਖਣਾ"
+ },
+ "study.polite_phrases.thank_you_very_much": {
+  "reason": "repeated word (degenerate text)",
+  "word": "ਬਹੁਤ ਬਹੁਤ ਧੰਨਵਾਦ"
+ },
+ "study.school.classroom": {
+  "reason": "not in Guru script",
+  "word": "ਕਲਾס"
+ },
+ "study.school.pen": {
+  "reason": "not in Guru script",
+  "word": "ਪੈﻦ"
+ },
+ "v_pa_00718": {
+  "reason": "not in Guru script",
+  "word": "मूंगा"
+ },
+ "world.animals_plants.ant": {
+  "reason": "not in Guru script",
+  "word": "चींटी"
+ },
+ "world.animals_plants.branch": {
+  "reason": "not in Guru script",
+  "word": "शाखा"
+ },
+ "world.animals_plants.butterfly": {
+  "reason": "not in Guru script",
+  "word": "तितली"
+ },
+ "world.animals_plants.deer": {
+  "reason": "not in Guru script",
+  "word": "हिरण"
+ },
+ "world.animals_plants.eagle": {
+  "reason": "not in Guru script",
+  "word": "उकाब"
+ },
+ "world.animals_plants.falcon": {
+  "reason": "not in Guru script",
+  "word": "बाज"
+ },
+ "world.animals_plants.palm_tree": {
+  "reason": "not in Guru script",
+  "word": "खजूर"
+ },
+ "world.animals_plants.penguin": {
+  "reason": "not in Guru script",
+  "word": "पेंगुइन"
+ },
+ "world.animals_plants.pigeon": {
+  "reason": "not in Guru script",
+  "word": "कबूतर"
+ },
+ "world.animals_plants.rabbit": {
+  "reason": "not in Guru script",
+  "word": "ਖਰগোਸ਼"
+ },
+ "world.animals_plants.root": {
+  "reason": "not in Guru script",
+  "word": "जड़"
+ },
+ "world.animals_plants.seed": {
+  "reason": "not in Guru script",
+  "word": "बीज"
+ },
+ "world.animals_plants.turtle": {
+  "reason": "not in Guru script",
+  "word": "कछुआ"
+ },
+ "world.animals_plants.whale": {
+  "reason": "not in Guru script",
+  "word": "ह्वेल"
+ },
+ "world.city_directions.bakery": {
+  "reason": "not in Guru script",
+  "word": "बेकरी"
+ },
+ "world.city_directions.bridge": {
+  "reason": "not in Guru script",
+  "word": "पुल"
+ },
+ "world.city_directions.building": {
+  "reason": "not in Guru script",
+  "word": "इमारत"
+ },
+ "world.city_directions.city": {
+  "reason": "not in Guru script",
+  "word": "शहर"
+ },
+ "world.city_directions.crosswalk": {
+  "reason": "not in Guru script",
+  "word": "जेब्रा क्रासिंग"
+ },
+ "world.city_directions.downtown": {
+  "reason": "not in Guru script",
+  "word": "शहर का केंद्र"
+ },
+ "world.city_directions.east": {
+  "reason": "not in Guru script",
+  "word": "पूर्व"
+ },
+ "world.city_directions.hospital": {
+  "reason": "not in Guru script",
+  "word": "अस्पताल"
+ },
+ "world.city_directions.house": {
+  "reason": "not in Guru script",
+  "word": "घर"
+ },
+ "world.city_directions.intersection": {
+  "reason": "not in Guru script",
+  "word": "चौराहा"
+ },
+ "world.city_directions.left": {
+  "reason": "not in Guru script",
+  "word": "खब्बे"
+ },
+ "world.city_directions.market": {
+  "reason": "not in Guru script",
+  "word": "बाजार"
+ },
+ "world.city_directions.museum": {
+  "reason": "not in Guru script",
+  "word": "संग्रहालय"
+ },
+ "world.city_directions.neighborhood": {
+  "reason": "not in Guru script",
+  "word": "मोहल्ला"
+ },
+ "world.city_directions.north": {
+  "reason": "not in Guru script",
+  "word": "उत्तर"
+ },
+ "world.city_directions.park": {
+  "reason": "not in Guru script",
+  "word": "पार्क"
+ },
+ "world.city_directions.parking_lot": {
+  "reason": "not in Guru script",
+  "word": "पार्किंग"
+ },
+ "world.city_directions.pharmacy": {
+  "reason": "not in Guru script",
+  "word": "दवाखाना"
+ },
+ "world.city_directions.post_office": {
+  "reason": "not in Guru script",
+  "word": "डाकघर"
+ },
+ "world.city_directions.restaurant": {
+  "reason": "not in Guru script",
+  "word": "रेस्तरां"
+ },
+ "world.city_directions.right": {
+  "reason": "not in Guru script",
+  "word": "सज्जा"
+ },
+ "world.city_directions.shop": {
+  "reason": "not in Guru script",
+  "word": "दुकान"
+ },
+ "world.city_directions.sidewalk": {
+  "reason": "not in Guru script",
+  "word": "फुटपाथ"
+ },
+ "world.city_directions.south": {
+  "reason": "not in Guru script",
+  "word": "दक्षिण"
+ },
+ "world.city_directions.square": {
+  "reason": "not in Guru script",
+  "word": "चौक"
+ },
+ "world.city_directions.street": {
+  "reason": "not in Guru script",
+  "word": "सड़क"
+ },
+ "world.city_directions.traffic_light": {
+  "reason": "not in Guru script",
+  "word": "ट्रैफिक लाइट"
+ },
+ "world.city_directions.tunnel": {
+  "reason": "not in Guru script",
+  "word": "सुरंग"
+ },
+ "world.city_directions.village": {
+  "reason": "not in Guru script",
+  "word": "पंड"
+ },
+ "world.city_directions.west": {
+  "reason": "not in Guru script",
+  "word": "पश्चिम"
+ },
+ "world.materials_shop.kilogram": {
+  "reason": "not in Guru script",
+  "word": "ਕിലੋਗ੍ਰਾਮ"
+ },
+ "world.nature_weather.breeze": {
+  "reason": "not in Guru script",
+  "word": "ਮন্দੀ ਹਵਾ"
+ },
+ "world.nature_weather.horizon": {
+  "reason": "not in Guru script",
+  "word": "क्षितिज"
+ },
+ "world.nature_weather.valley": {
+  "reason": "not in Guru script",
+  "word": "ਘਾટી"
+ },
+ "world.transport_travel.passport": {
+  "reason": "not in Guru script",
+  "word": "ਪਾਸਪੋਰ্ট"
+ }
+}
