@@ -150,7 +150,7 @@
    185 lib/features/dashboard/presentation/dashboard_screen/quick_actions.dart  [_QuickActions,_ActionArt]
     92 lib/features/dashboard/presentation/dashboard_screen/quick_focus_banner.dart  [_QuickFocusBanner]
     17 lib/features/dashboard/presentation/dashboard_screen/stats.dart  [_HeroBackdrop]
-   115 lib/features/dashboard/presentation/dashboard_screen.dart  [DashboardScreen]
+   114 lib/features/dashboard/presentation/dashboard_screen.dart  [DashboardScreen]
     69 lib/features/dashboard/presentation/quick_add_sheet.dart  [QuickAddButton,_QuickAddSheet]
    154 lib/features/dashboard/presentation/start_my_day.dart  [StartMyDayCard,_MyDaySheet]
     23 lib/features/engagement/application/engagement_providers.dart
@@ -416,7 +416,7 @@
    135 lib/features/tasks/data/tasks_transfer.dart  [TransferImportResult,TasksTransfer]
     89 lib/features/tasks/presentation/task_editor_screen/linked_notes.dart  [_LinkedNotes,_SubHeader,_InlineAdd]
    334 lib/features/tasks/presentation/task_editor_screen/section.dart  [_Section,_PrioritySelector,GlowDotLite]
-   281 lib/features/tasks/presentation/task_editor_screen/task_editor_actions.dart  [_TaskEditorActions]
+   280 lib/features/tasks/presentation/task_editor_screen/task_editor_actions.dart  [_TaskEditorActions]
    291 lib/features/tasks/presentation/task_editor_screen/task_editor_screen_state.dart  [_TaskEditorScreenState]
     48 lib/features/tasks/presentation/task_editor_screen.dart  [TaskEditorScreen]
    141 lib/features/tasks/presentation/tasks_screen/filter_sheet.dart  [_FilterSheet]

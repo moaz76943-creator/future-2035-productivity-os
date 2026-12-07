@@ -41,6 +41,8 @@ void main() {
     await tester.scrollUntilVisible(find.byKey(const Key('homeBackup')), -300);
     // Amber (no backup file yet) until one is saved.
     expect(find.byIcon(Icons.shield_outlined), findsWidgets);
+    await tester.ensureVisible(find.byKey(const Key('homeBackup')));
+    await tester.pump();
     await tester.tap(find.byKey(const Key('homeBackup')));
     await settle(tester);
     expect(find.byKey(const Key('backupCenterNow')), findsOneWidget);

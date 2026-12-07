@@ -48,8 +48,8 @@ class GlassPageScaffold extends StatefulWidget {
   /// Blue silk backdrop (Cards) instead of the light landscape.
   final bool silk;
 
-  /// A taller lake picture without the blossom corner, and the header card set lower
-  /// (the Cards screen): the header is the page's main box.
+  /// A lake picture without the blossom corner and the header card set a little lower
+  /// (the Cards screen), kept short so the decks start high on the screen.
   final bool showcase;
 
   @override
@@ -75,8 +75,8 @@ class _GlassPageScaffoldState extends State<GlassPageScaffold> {
           child: GlassSceneTop(
             gutter: GlassPageScaffold.gutter,
             maxContentWidth: GlassPageScaffold.maxContentWidth,
-            sky: widget.showcase ? 140 : 40,
-            bannerScale: widget.showcase ? 1.7 : 0.95,
+            sky: widget.showcase ? 56 : 40,
+            bannerScale: widget.showcase ? 1.0 : 0.95,
             blossom: !widget.showcase,
             child: widget.header,
           ),
