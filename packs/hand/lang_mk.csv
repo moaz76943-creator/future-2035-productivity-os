@@ -1,0 +1,1812 @@
+branch,en,mk
+home.furniture,chair,стол
+home.furniture,table,маса
+home.furniture,sofa,софа
+home.furniture,bed,кревет
+home.furniture,wardrobe,плакар
+home.furniture,bookshelf,полица за книги
+home.furniture,desk,биро
+home.furniture,drawer,фиока
+home.furniture,stool,табуретка
+home.furniture,armchair,фотелја
+home.furniture,cabinet,ормарче
+home.furniture,shelf,полица
+home.furniture,dining table,трпезариска маса
+home.furniture,coffee table,маса за кафе
+home.furniture,mirror,огледало
+home.furniture,carpet,тепих
+home.furniture,curtain,завеса
+home.furniture,cushion,перниче
+home.furniture,bench,клупа
+home.furniture,cupboard,орман за садови
+home.furniture,crib,колевка
+home.furniture,hanger,закачалка
+home.furniture,shoe rack,полица за чевли
+home.furniture,nightstand,ноќно ормарче
+home.house_rooms,living room,дневна соба
+home.house_rooms,bedroom,спална соба
+home.house_rooms,kitchen,кујна
+home.house_rooms,bathroom,бања
+home.house_rooms,toilet,тоалет
+home.house_rooms,hall,сала
+home.house_rooms,balcony,балкон
+home.house_rooms,garage,гаража
+home.house_rooms,attic,поткровје
+home.house_rooms,basement,подрум
+home.house_rooms,roof,покрив
+home.house_rooms,corridor,ходник
+home.house_rooms,staircase,скалиште
+home.house_rooms,yard,двор
+home.house_rooms,garden,градина
+home.house_rooms,guest room,соба за гости
+home.house_rooms,study room,работна соба
+home.house_rooms,storeroom,остава
+home.house_rooms,laundry room,перална
+home.house_rooms,entrance,влез
+home.house_rooms,ceiling,таван
+home.house_rooms,floor,под
+home.house_rooms,wall,ѕид
+home.house_rooms,window sill,клупче на прозорец
+home.tools_repair,hammer,чекан
+home.tools_repair,screwdriver,шрафцигер
+home.tools_repair,wrench,француски клуч
+home.tools_repair,pliers,клешти
+home.tools_repair,saw,пила
+home.tools_repair,drill,дупчалка
+home.tools_repair,nail,клинец
+home.tools_repair,screw,шраф
+home.tools_repair,bolt,завртка
+home.tools_repair,nut,навртка
+home.tools_repair,ladder,лестви
+home.tools_repair,toolbox,кутија за алат
+home.tools_repair,tape measure,метар
+home.tools_repair,glue,лепило
+home.tools_repair,paintbrush,четка за боја
+home.tools_repair,sandpaper,шмиргла
+home.tools_repair,spirit level,либела
+home.tools_repair,flashlight,батериска ламба
+home.tools_repair,extension cord,продолжен кабел
+home.tools_repair,spanner,виљушкест клуч
+home.tools_repair,chisel,длето
+home.tools_repair,shovel,лопата
+home.tools_repair,rope,јаже
+home.tools_repair,repair,поправка
+home.electronics,television,телевизор
+home.electronics,remote control,далечински управувач
+home.electronics,computer,компјутер
+home.electronics,laptop,лаптоп
+home.electronics,tablet,таблет
+home.electronics,mobile phone,мобилен телефон
+home.electronics,charger,полнач
+home.electronics,battery,батерија
+home.electronics,headset,слушалки со микрофон
+home.electronics,keyboard,тастатура
+home.electronics,computer mouse,глушец
+home.electronics,monitor,монитор
+home.electronics,printer,печатач
+home.electronics,camera,камера
+home.electronics,router,рутер
+home.electronics,cable,кабел
+home.electronics,plug,приклучок
+home.electronics,socket,штекер
+home.electronics,switch,прекинувач
+home.electronics,power bank,надворешна батерија
+home.electronics,speaker,звучник
+home.electronics,display,екран
+home.electronics,flash drive,УСБ меморија
+home.electronics,smart watch,паметен часовник
+home.bedding_laundry,pillow,перница
+home.bedding_laundry,blanket,ќебе
+home.bedding_laundry,bed sheet,чаршав
+home.bedding_laundry,mattress,душек
+home.bedding_laundry,quilt,јорган
+home.bedding_laundry,pillowcase,навлака за перница
+home.bedding_laundry,duvet,ватиран јорган
+home.bedding_laundry,detergent,детергент
+home.bedding_laundry,washing machine,машина за перење
+home.bedding_laundry,clothesline,јаже за алишта
+home.bedding_laundry,clothes peg,штипка
+home.bedding_laundry,iron,пегла
+home.bedding_laundry,ironing board,даска за пеглање
+home.bedding_laundry,laundry basket,кошница за алишта
+home.bedding_laundry,fabric softener,омекнувач
+home.bedding_laundry,stain,дамка
+home.bedding_laundry,dryer,сушилка
+home.bedding_laundry,folded clothes,преклопена облека
+home.bedding_laundry,bed cover,прекривка
+home.bedding_laundry,prayer mat,серџада
+home.cooking_tools,pot,тенџере
+home.cooking_tools,pan,тиган
+home.cooking_tools,frying pan,тава
+home.cooking_tools,kettle,чајник
+home.cooking_tools,ladle,кутлача
+home.cooking_tools,spatula,шпатула
+home.cooking_tools,whisk,жица за матење
+home.cooking_tools,grater,ренде
+home.cooking_tools,colander,цедалка
+home.cooking_tools,cutting board,даска за сечење
+home.cooking_tools,rolling pin,оклагија
+home.cooking_tools,measuring cup,мерка
+home.cooking_tools,pressure cooker,тенџере под притисок
+home.cooking_tools,teapot,ибрик
+home.cooking_tools,tongs,клешти за готвење
+home.cooking_tools,peeler,лупач
+home.cooking_tools,baking tray,плех за печење
+home.cooking_tools,lid,капак
+home.cooking_tools,mortar and pestle,аван
+home.cooking_tools,oven mitt,ракавица за рерна
+home.cooking_tools,blender,блендер
+home.cooking_tools,strainer,сито
+home.cooking_tools,apron,престилка
+home.doors_windows,door,врата
+home.doors_windows,window,прозорец
+home.doors_windows,handle,рачка
+home.doors_windows,lock,брава
+home.doors_windows,key,клуч
+home.doors_windows,doorbell,ѕвонче
+home.doors_windows,hinge,шарка
+home.doors_windows,gate,порта
+home.doors_windows,glass,стакло
+home.doors_windows,curtain rod,шипка за завеса
+home.doors_windows,shutter,капак
+home.doors_windows,doorway,праг
+home.doors_windows,frame,рамка
+home.doors_windows,screen door,врата со мрежа
+home.doors_windows,blinds,ролетна
+home.doors_windows,peephole,шпионка
+home.doors_windows,latch,резе
+home.doors_windows,knock,чукање
+home.decor_light,lamp,ламба
+home.decor_light,light bulb,сијалица
+home.decor_light,chandelier,лустер
+home.decor_light,candle,свеќа
+home.decor_light,vase,ваза
+home.decor_light,picture frame,рамка за слика
+home.decor_light,painting,слика
+home.decor_light,wallpaper,тапет
+home.decor_light,clock,часовник
+home.decor_light,rug,килимче
+home.decor_light,flower pot,саксија
+home.decor_light,night light,ноќна лампа
+home.decor_light,lantern,фенер
+home.decor_light,shade,абажур
+home.decor_light,ornament,украс
+home.decor_light,sunlight,сончева светлина
+home.decor_light,shadow,сенка
+home.decor_light,bright,светол
+home.decor_light,dim,слабо осветлен
+life.drinks,water,вода
+life.drinks,juice,сок
+life.drinks,tea,чај
+life.drinks,coffee,кафе
+life.drinks,milk,млеко
+life.drinks,lemonade,лимонада
+life.drinks,orange juice,сок од портокал
+life.drinks,apple juice,сок од јаболко
+life.drinks,mineral water,минерална вода
+life.drinks,sparkling water,газирана вода
+life.drinks,soda,газиран пијалок
+life.drinks,smoothie,смути
+life.drinks,milkshake,милкшејк
+life.drinks,green tea,зелен чај
+life.drinks,mint tea,чај од нане
+life.drinks,hot chocolate,топло чоколадо
+life.drinks,buttermilk,матеница
+life.drinks,yogurt drink,јогурт за пиење
+life.drinks,coconut water,кокосова вода
+life.drinks,pomegranate juice,сок од анар
+life.drinks,carrot juice,сок од морков
+life.drinks,ice,мраз
+life.drinks,cold drink,студен пијалок
+life.drinks,hot drink,топол пијалок
+life.drinks,thirsty,жеден
+life.dairy_bakery,bread,леб
+life.dairy_bakery,butter,путер
+life.dairy_bakery,cheese,сирење
+life.dairy_bakery,yogurt,јогурт
+life.dairy_bakery,cream,павлака
+life.dairy_bakery,cake,торта
+life.dairy_bakery,biscuit,кекс
+life.dairy_bakery,toast,тост
+life.dairy_bakery,bun,лепче
+life.dairy_bakery,croissant,кроасан
+life.dairy_bakery,flour,брашно
+life.dairy_bakery,dough,тесто
+life.dairy_bakery,bakery,пекара
+life.dairy_bakery,pie,пита
+life.dairy_bakery,muffin,мафин
+life.dairy_bakery,baguette,багет
+life.dairy_bakery,flatbread,лепиња
+life.dairy_bakery,fresh cheese,свежо сирење
+life.dairy_bakery,ghee,топен путер
+life.dairy_bakery,cream cheese,крем сирење
+life.dairy_bakery,sliced bread,леб на парчиња
+life.dairy_bakery,whole wheat bread,интегрален леб
+life.dairy_bakery,egg,јајце
+life.dairy_bakery,baked,печен
+life.meat_fish,chicken,пилешко
+life.meat_fish,beef,говедско
+life.meat_fish,lamb,јагнешко
+life.meat_fish,mutton,овчо месо
+life.meat_fish,fish,риба
+life.meat_fish,shrimp,ракчиња
+life.meat_fish,tuna,туна
+life.meat_fish,salmon,лосос
+life.meat_fish,minced meat,мелено месо
+life.meat_fish,meatball,ќофте
+life.meat_fish,kebab,ќебап
+life.meat_fish,grilled chicken,пилешко на скара
+life.meat_fish,roast,печеница
+life.meat_fish,steak,бифтек
+life.meat_fish,liver,црн дроб
+life.meat_fish,turkey,мисирка
+life.meat_fish,sardine,сардина
+life.meat_fish,crab,рак
+life.meat_fish,fish fillet,филе од риба
+life.meat_fish,bone broth,супа од коски
+life.meat_fish,halal meat,халал месо
+life.meat_fish,fresh fish,свежа риба
+life.meat_fish,frozen meat,замрзнато месо
+life.meat_fish,butcher,месар
+life.sweets_snacks,chocolate,чоколадо
+life.sweets_snacks,candy,бонбона
+life.sweets_snacks,ice cream,сладолед
+life.sweets_snacks,cookie,колаче
+life.sweets_snacks,chips,чипс
+life.sweets_snacks,popcorn,пуканки
+life.sweets_snacks,nuts,ореви
+life.sweets_snacks,almond,бадем
+life.sweets_snacks,peanut,кикирики
+life.sweets_snacks,cashew,индиски орев
+life.sweets_snacks,raisin,суво грозје
+life.sweets_snacks,dates,урми
+life.sweets_snacks,honey,мед
+life.sweets_snacks,jam,џем
+life.sweets_snacks,pudding,пудинг
+life.sweets_snacks,sweet,слатко
+life.sweets_snacks,baklava,баклава
+life.sweets_snacks,donut,крофна
+life.sweets_snacks,dried fruit,сушено овошје
+life.sweets_snacks,granola,гранола
+life.sweets_snacks,pancake,палачинка
+life.sweets_snacks,snack,закуска
+life.sweets_snacks,sugar,шеќер
+life.sweets_snacks,sweetness,слаткост
+life.sweets_snacks,dessert,десерт
+life.cooking_methods,boil,вари
+life.cooking_methods,fry,пржи
+life.cooking_methods,bake,пече
+life.cooking_methods,grill,вари на скара
+life.cooking_methods,steam,вари на пареа
+life.cooking_methods,roast,пече во рерна
+life.cooking_methods,stir,меша
+life.cooking_methods,chop,сецка
+life.cooking_methods,slice,сече на парчиња
+life.cooking_methods,peel,лупи
+life.cooking_methods,mix,меша заедно
+life.cooking_methods,knead,меси
+life.cooking_methods,pour,сипува
+life.cooking_methods,season,зачинува
+life.cooking_methods,wash vegetables,мие зеленчук
+life.cooking_methods,cook,готви
+life.cooking_methods,heat,загрева
+life.cooking_methods,cool down,лади
+life.cooking_methods,taste,вкусува
+life.cooking_methods,serve,служи
+life.cooking_methods,stew,динста
+life.cooking_methods,sprinkle,посипува
+life.cooking_methods,cut into cubes,сече на коцки
+life.cooking_methods,cooked,зготвен
+life.restaurant,restaurant,ресторан
+life.restaurant,menu,мени
+life.restaurant,waiter,келнер
+life.restaurant,bill,сметка
+life.restaurant,table for two,маса за двајца
+life.restaurant,order,нарачува
+life.restaurant,breakfast,појадок
+life.restaurant,lunch,ручек
+life.restaurant,dinner,вечера
+life.restaurant,starter,претјадење
+life.restaurant,main course,главно јадење
+life.restaurant,tip,бакшиш
+life.restaurant,napkin,салфета
+life.restaurant,plate,чинија
+life.restaurant,fork,вилушка
+life.restaurant,spoon,лажица
+life.restaurant,knife,нож
+life.restaurant,cup,шолја
+life.restaurant,bowl,сад
+life.restaurant,reservation,резервација
+life.restaurant,delicious,вкусен
+life.restaurant,hungry,гладен
+life.restaurant,full,сит
+life.restaurant,takeaway,за носење
+life.restaurant,chef,готвач
+life.personal_care,soap,сапун
+life.personal_care,shampoo,шампон
+life.personal_care,toothbrush,четка за заби
+life.personal_care,toothpaste,паста за заби
+life.personal_care,towel,пешкир
+life.personal_care,comb,чешел
+life.personal_care,razor,бричач
+life.personal_care,perfume,парфем
+life.personal_care,lotion,лосион
+life.personal_care,sunscreen,крема за сончање
+life.personal_care,nail clipper,ножички за нокти
+life.personal_care,tissue,хартиена марамче
+life.personal_care,deodorant,дезодоранс
+life.personal_care,hair oil,масло за коса
+life.personal_care,cotton,памук
+life.personal_care,mouthwash,вода за плакнење на уста
+life.personal_care,miswak,мисвак
+life.personal_care,face wash,средство за миење лице
+life.personal_care,hand wash,течен сапун
+life.personal_care,bath,бањање
+life.personal_care,haircut,потстрижување
+life.personal_care,beard,брада
+life.personal_care,clean hands,миење раце
+life.personal_care,hygiene,хигиена
+life.personal_care,mirror,огледало
+life.medical,medicine,лек
+life.medical,tablet,таблета
+life.medical,syrup,сируп
+life.medical,injection,инјекција
+life.medical,bandage,завој
+life.medical,thermometer,топломер
+life.medical,fever,треска
+life.medical,cough,кашлица
+life.medical,cold,настинка
+life.medical,headache,главоболка
+life.medical,stomachache,болка во стомак
+life.medical,toothache,забоболка
+life.medical,pain,болка
+life.medical,wound,рана
+life.medical,first aid,прва помош
+life.medical,ambulance,брза помош
+life.medical,pharmacy,аптека
+life.medical,nurse,медицинска сестра
+life.medical,dentist,забар
+life.medical,patient,пациент
+life.medical,prescription,рецепт
+life.medical,surgery,операција
+life.medical,recovery,закрепнување
+life.medical,healthy,здрав
+life.personality,kind,љубезен
+life.personality,honest,искрен
+life.personality,brave,храбар
+life.personality,patient,трпелив
+life.personality,polite,учтив
+life.personality,generous,великодушен
+life.personality,funny,смешен
+life.personality,smart,паметен
+life.personality,shy,срамежлив
+life.personality,lazy,мрзлив
+life.personality,hardworking,вреден
+life.personality,calm,мирен
+life.personality,curious,љубопитен
+life.personality,careful,претпазлив
+life.personality,creative,креативен
+life.personality,modest,скромен
+life.personality,trustworthy,доверлив
+life.personality,friendly,пријателски
+life.personality,determined,решителен
+life.personality,grateful,благодарен
+life.personality,stubborn,тврдоглав
+life.personality,responsible,одговорен
+life.personality,selfish,себичен
+life.personality,cheerful,весел
+life.relationships,friend,пријател
+life.relationships,neighbor,сосед
+life.relationships,colleague,колега
+life.relationships,classmate,соученик
+life.relationships,teacher,наставник
+life.relationships,guest,гостин
+life.relationships,host,домаќин
+life.relationships,relative,роднина
+life.relationships,cousin,братучед
+life.relationships,uncle,вујко
+life.relationships,aunt,тетка
+life.relationships,grandfather,дедо
+life.relationships,grandmother,баба
+life.relationships,nephew,внук
+life.relationships,niece,внука
+life.relationships,twin,близнак
+life.relationships,husband,маж
+life.relationships,wife,сопруга
+life.relationships,in-laws,сватови
+life.relationships,stranger,странец
+life.relationships,community,заедница
+life.relationships,trust,доверба
+life.relationships,help,помош
+life.relationships,visit,посета
+life.relationships,promise,ветување
+life.shopping,shop,продавница
+life.shopping,market,пазар
+life.shopping,supermarket,супермаркет
+life.shopping,price,цена
+life.shopping,discount,попуст
+life.shopping,cash,готовина
+life.shopping,credit card,кредитна картичка
+life.shopping,receipt,фискална сметка
+life.shopping,basket,кошница
+life.shopping,shopping cart,количка за купување
+life.shopping,cashier,касиер
+life.shopping,customer,купувач
+life.shopping,seller,продавач
+life.shopping,buy,купува
+life.shopping,sell,продава
+life.shopping,pay,плаќа
+life.shopping,change,кусур
+life.shopping,expensive,скап
+life.shopping,cheap,ефтин
+life.shopping,size,големина
+life.shopping,fit,одговара
+life.shopping,bag,торба
+life.shopping,shopping list,список за купување
+life.shopping,open,отворено
+life.shopping,closed,затворено
+life.hobbies,reading,читање
+life.hobbies,drawing,цртање
+life.hobbies,painting,сликање
+life.hobbies,photography,фотографија
+life.hobbies,gardening,градинарство
+life.hobbies,cooking,готвење
+life.hobbies,fishing,риболов
+life.hobbies,hiking,планинарење
+life.hobbies,cycling,велосипедизам
+life.hobbies,swimming,пливање
+life.hobbies,chess,шах
+life.hobbies,puzzle,слагалка
+life.hobbies,collecting,собирање
+life.hobbies,knitting,плетење
+life.hobbies,sewing,шиење
+life.hobbies,writing,пишување
+life.hobbies,calligraphy,калиграфија
+life.hobbies,travel,патување
+life.hobbies,camping,кампување
+life.hobbies,football,фудбал
+life.hobbies,cricket,крикет
+life.hobbies,badminton,бадминтон
+life.hobbies,volunteering,волонтирање
+life.hobbies,learning,учење
+life.kids_play,toy,играчка
+life.kids_play,ball,топка
+life.kids_play,doll,кукла
+life.kids_play,puzzle piece,парче од слагалка
+life.kids_play,building blocks,коцки за градење
+life.kids_play,slide,тобоган
+life.kids_play,swing,лулашка
+life.kids_play,playground,игралиште
+life.kids_play,kite,змеј
+life.kids_play,balloon,балон
+life.kids_play,crayon,воштана боица
+life.kids_play,coloring book,бојанка
+life.kids_play,story,приказна
+life.kids_play,hide and seek,криење
+life.kids_play,jump rope,јаже за скокање
+life.kids_play,marbles,стаклени топчиња
+life.kids_play,toy car,автомобилче
+life.kids_play,sandbox,песочник
+life.kids_play,bicycle,велосипед
+life.kids_play,play,си игра
+life.kids_play,laugh,смее се
+life.kids_play,race,трка
+life.kids_play,game,игра
+life.kids_play,team,тим
+life.appearance,tall,висок
+life.appearance,short,низок
+life.appearance,thin,слаб
+life.appearance,strong,силен
+life.appearance,young,млад
+life.appearance,old,стар
+life.appearance,beautiful,убав
+life.appearance,handsome,згоден
+life.appearance,neat,уреден
+life.appearance,black hair,црна коса
+life.appearance,long hair,долга коса
+life.appearance,curly hair,кадрава коса
+life.appearance,brown eyes,кафени очи
+life.appearance,smile,насмевка
+life.appearance,glasses,очила
+life.appearance,hat,капа
+life.appearance,scarf,шал
+life.appearance,clean clothes,чиста облека
+life.appearance,pale,блед
+life.appearance,tanned,препланул
+life.appearance,wrinkle,брчка
+life.appearance,face,лице
+life.appearance,height,висина
+life.appearance,weight,тежина
+life.senses,sight,вид
+life.senses,hearing,слух
+life.senses,smell,мирис
+life.senses,taste,вкус
+life.senses,touch,допир
+life.senses,see,гледа
+life.senses,hear,слуша
+life.senses,feel,чувствува
+life.senses,loud noise,силна бучава
+life.senses,silence,тишина
+life.senses,sweet taste,сладок вкус
+life.senses,bitter,горчлив
+life.senses,salty,солен
+life.senses,sour taste,кисел вкус
+life.senses,soft,мек
+life.senses,rough,груб
+life.senses,smooth,мазен
+life.senses,hot,топол
+life.senses,cold,студен
+life.senses,fragrant,миризлив
+life.senses,bright light,силна светлина
+life.senses,sound,звук
+life.senses,color,боја
+life.senses,blurry,заматен
+study.subjects,mathematics,математика
+study.subjects,science,природни науки
+study.subjects,physics,физика
+study.subjects,chemistry,хемија
+study.subjects,biology,биологија
+study.subjects,history,историја
+study.subjects,geography,географија
+study.subjects,language,јазик
+study.subjects,literature,литература
+study.subjects,grammar,граматика
+study.subjects,art,уметност
+study.subjects,physical education,физичко образование
+study.subjects,computer science,информатика
+study.subjects,economics,економија
+study.subjects,philosophy,филозофија
+study.subjects,psychology,психологија
+study.subjects,medicine,медицина
+study.subjects,engineering,инженерство
+study.subjects,law,право
+study.subjects,astronomy,астрономија
+study.subjects,handwriting,ракопис
+study.subjects,reading,читање
+study.subjects,spelling,правопис
+study.subjects,subject,предмет
+study.math,number,број
+study.math,addition,собирање
+study.math,subtraction,одземање
+study.math,multiplication,множење
+study.math,division,делење
+study.math,fraction,дропка
+study.math,decimal,децимален број
+study.math,percentage,процент
+study.math,equation,равенка
+study.math,angle,агол
+study.math,triangle,триаголник
+study.math,square,квадрат
+study.math,circle,круг
+study.math,rectangle,правоаголник
+study.math,line,линија
+study.math,area,површина
+study.math,perimeter,периметар
+study.math,volume,волумен
+study.math,average,просек
+study.math,zero,нула
+study.math,even number,парен број
+study.math,odd number,непарен број
+study.math,total,вкупно
+study.math,calculate,пресметува
+study.science_lab,experiment,експеримент
+study.science_lab,microscope,микроскоп
+study.science_lab,test tube,епрувета
+study.science_lab,beaker,лабораториска чаша
+study.science_lab,magnet,магнет
+study.science_lab,atom,атом
+study.science_lab,molecule,молекул
+study.science_lab,energy,енергија
+study.science_lab,force,сила
+study.science_lab,gravity,гравитација
+study.science_lab,electricity,електрицитет
+study.science_lab,circuit,струјно коло
+study.science_lab,temperature,температура
+study.science_lab,measurement,мерење
+study.science_lab,scale,скала
+study.science_lab,result,резултат
+study.science_lab,hypothesis,хипотеза
+study.science_lab,observation,набљудување
+study.science_lab,liquid,течност
+study.science_lab,solid,цврсто тело
+study.science_lab,gas,гас
+study.science_lab,oxygen,кислород
+study.science_lab,cell,клетка
+study.science_lab,laboratory,лабораторија
+study.computing,program,програма
+study.computing,software,софтвер
+study.computing,hardware,хардвер
+study.computing,file,датотека
+study.computing,folder,папка
+study.computing,password,лозинка
+study.computing,internet,интернет
+study.computing,website,веб-страница
+study.computing,email,е-пошта
+study.computing,download,преземање
+study.computing,upload,качување
+study.computing,search,пребарување
+study.computing,click,кликнување
+study.computing,data,податоци
+study.computing,code,код
+study.computing,application,апликација
+study.computing,network,мрежа
+study.computing,virus,вирус
+study.computing,backup,резервна копија
+study.computing,update,ажурирање
+study.computing,account,сметка
+study.computing,link,врска
+study.computing,save,зачувува
+study.computing,delete,брише
+study.phone_comm,phone call,телефонски повик
+study.phone_comm,message,порака
+study.phone_comm,text message,СМС
+study.phone_comm,contact,контакт
+study.phone_comm,phone number,телефонски број
+study.phone_comm,signal,сигнал
+study.phone_comm,voicemail,говорна пошта
+study.phone_comm,video call,видео повик
+study.phone_comm,ring,ѕвони
+study.phone_comm,answer the phone,одговара на телефон
+study.phone_comm,hang up,спушта слушалка
+study.phone_comm,busy line,зафатена линија
+study.phone_comm,wrong number,погрешен број
+study.phone_comm,speak slowly,зборувајте полека
+study.phone_comm,repeat please,повторете молам
+study.phone_comm,call back,повикува назад
+study.phone_comm,leave a message,остава порака
+study.phone_comm,send,испраќа
+study.phone_comm,receive,прима
+study.phone_comm,attachment,прилог
+study.phone_comm,reply,одговара
+study.phone_comm,forward,препраќа
+study.phone_comm,notification,известување
+study.phone_comm,online,на интернет
+study.adverbs,always,секогаш
+study.adverbs,never,никогаш
+study.adverbs,sometimes,понекогаш
+study.adverbs,often,често
+study.adverbs,usually,обично
+study.adverbs,rarely,ретко
+study.adverbs,now,сега
+study.adverbs,soon,наскоро
+study.adverbs,already,веќе
+study.adverbs,yet,уште
+study.adverbs,again,повторно
+study.adverbs,together,заедно
+study.adverbs,quickly,брзо
+study.adverbs,slowly,бавно
+study.adverbs,carefully,внимателно
+study.adverbs,well,добро
+study.adverbs,very,многу
+study.adverbs,too,премногу
+study.adverbs,almost,речиси
+study.adverbs,only,само
+study.adverbs,here,овде
+study.adverbs,there,таму
+study.adverbs,everywhere,насекаде
+study.adverbs,today,денес
+study.adverbs,tomorrow,утре
+study.adverbs,yesterday,вчера
+study.prepositions,in,во
+study.prepositions,on,на
+study.prepositions,under,под
+study.prepositions,above,над
+study.prepositions,between,меѓу
+study.prepositions,behind,зад
+study.prepositions,in front of,пред
+study.prepositions,next to,покрај
+study.prepositions,near,блиску
+study.prepositions,inside,внатре
+study.prepositions,outside,надвор
+study.prepositions,with,со
+study.prepositions,without,без
+study.prepositions,from,од
+study.prepositions,to,кон
+study.prepositions,for,за
+study.prepositions,about,во врска со
+study.prepositions,before,порано од
+study.prepositions,after,по
+study.prepositions,during,за време на
+study.prepositions,until,до
+study.prepositions,across,преку
+study.prepositions,through,низ
+study.prepositions,towards,накај
+study.prepositions,around,околу
+study.verbs_motion,go,оди
+study.verbs_motion,come,доаѓа
+study.verbs_motion,walk,одат пешки
+study.verbs_motion,run,трча
+study.verbs_motion,jump,скока
+study.verbs_motion,climb,се качува
+study.verbs_motion,enter,влегува
+study.verbs_motion,leave,излегува
+study.verbs_motion,arrive,пристигнува
+study.verbs_motion,return,се враќа
+study.verbs_motion,turn,свртува
+study.verbs_motion,stop,запира
+study.verbs_motion,follow,следи
+study.verbs_motion,go across,поминува
+study.verbs_motion,fall,паѓа
+study.verbs_motion,rise,станува
+study.verbs_motion,move,се движи
+study.verbs_motion,travel,патува
+study.verbs_motion,fly,лета
+study.verbs_motion,swim,плива
+study.verbs_motion,ride,јава
+study.verbs_motion,drive,вози
+study.verbs_motion,carry,носи
+study.verbs_motion,push,турка
+study.verbs_motion,pull,влече
+study.verbs_mind,think,мисли
+study.verbs_mind,know,знае
+study.verbs_mind,understand,разбира
+study.verbs_mind,remember,се сеќава
+study.verbs_mind,forget,заборава
+study.verbs_mind,believe,верува
+study.verbs_mind,decide,одлучува
+study.verbs_mind,imagine,замислува
+study.verbs_mind,learn,учи
+study.verbs_mind,wonder,се прашува
+study.verbs_mind,guess,погодува
+study.verbs_mind,doubt,се сомнева
+study.verbs_mind,hope,се надева
+study.verbs_mind,want,сака
+study.verbs_mind,need,треба
+study.verbs_mind,like,му се допаѓа
+study.verbs_mind,prefer,претпочита
+study.verbs_mind,choose,избира
+study.verbs_mind,agree,се согласува
+study.verbs_mind,disagree,не се согласува
+study.verbs_mind,focus,се фокусира
+study.verbs_mind,notice,забележува
+study.verbs_mind,realize,сфаќа
+study.verbs_mind,consider,разгледува
+study.business,company,компанија
+study.business,manager,менаџер
+study.business,employee,вработен
+study.business,salary,плата
+study.business,contract,договор
+study.business,customer service,услуга за клиенти
+study.business,profit,добивка
+study.business,price list,ценовник
+study.business,invoice,фактура
+study.business,meeting room,сала за состаноци
+study.business,project,проект
+study.business,deadline,краен рок
+study.business,budget,буџет
+study.business,client,клиент
+study.business,partner,партнер
+study.business,market,пазар
+study.business,product,производ
+study.business,service,услуга
+study.business,report,извештај
+study.business,goal,цел
+study.business,team leader,водач на тим
+study.business,interview,интервју
+study.business,resume,биографија
+study.business,trade,трговија
+study.documents,document,документ
+study.documents,form,образец
+study.documents,signature,потпис
+study.documents,passport,пасош
+study.documents,identity card,лична карта
+study.documents,certificate,сертификат
+study.documents,letter,писмо
+study.documents,envelope,плик
+study.documents,stamp,марка
+study.documents,copy,копија
+study.documents,original,оригинал
+study.documents,application form,образец за пријава
+study.documents,address,адреса
+study.documents,year of birth,година на раѓање
+study.documents,name,име
+study.documents,page,страница
+study.documents,folder,папка
+study.documents,paper,хартија
+study.documents,pen,пенкало
+study.documents,print,печати
+study.documents,scan,скенира
+study.documents,fill in,пополнува
+study.documents,sign,потпишува
+study.documents,file,досие
+study.media_news,news,вести
+study.media_news,newspaper,весник
+study.media_news,magazine,списание
+study.media_news,radio,радио
+study.media_news,television channel,телевизиски канал
+study.media_news,headline,наслов
+study.media_news,article,статија
+study.media_news,report,репортажа
+study.media_news,journalist,новинар
+study.media_news,interview,интервју
+study.media_news,documentary,документарец
+study.media_news,weather forecast,временска прогноза
+study.media_news,advertisement,реклама
+study.media_news,source,извор
+study.media_news,fact,факт
+study.media_news,opinion,мислење
+study.media_news,channel,канал
+study.media_news,podcast,подкаст
+study.media_news,video,видео
+study.media_news,photo,фотографија
+study.media_news,subscribe,се претплаќа
+study.media_news,publish,објавува
+study.media_news,read the news,чита вести
+study.media_news,watch,гледа
+study.media_news,broadcast,емитува
+study.language_learning,word,збор
+study.language_learning,sentence,реченица
+study.language_learning,letter,буква
+study.language_learning,alphabet,азбука
+study.language_learning,pronunciation,изговор
+study.language_learning,meaning,значење
+study.language_learning,translation,превод
+study.language_learning,dictionary,речник
+study.language_learning,vocabulary,вокабулар
+study.language_learning,conversation,разговор
+study.language_learning,question,прашање
+study.language_learning,answer,одговор
+study.language_learning,example,пример
+study.language_learning,mistake,грешка
+study.language_learning,correct,поправа
+study.language_learning,practice,вежба
+study.language_learning,lesson,час
+study.language_learning,accent,нагласок
+study.language_learning,native speaker,мајчин говорник
+study.language_learning,fluent,течно
+study.language_learning,beginner,почетник
+study.language_learning,advanced,напреден
+study.language_learning,memorize,учи напамет
+study.language_learning,review,повторува
+study.exams_study,exam,испит
+study.exams_study,test,тест
+study.exams_study,grade,оценка
+study.exams_study,pass,положува
+study.exams_study,fail,паѓа
+study.exams_study,homework,домашна задача
+study.exams_study,notebook,тетратка
+study.exams_study,textbook,учебник
+study.exams_study,timetable,распоред на часови
+study.exams_study,schedule,распоред
+study.exams_study,revision,повторување
+study.exams_study,score,бодови
+study.exams_study,diploma,диплома
+study.exams_study,degree,степен
+study.exams_study,scholarship,стипендија
+study.exams_study,semester,семестар
+study.exams_study,lecture,предавање
+study.exams_study,library,библиотека
+study.exams_study,student,студент
+study.exams_study,university,универзитет
+study.exams_study,school,училиште
+study.exams_study,research,истражување
+study.exams_study,knowledge,знаење
+study.exams_study,concentrate,се концентрира
+study.quantities,a lot,многу
+study.quantities,a little,малку
+study.quantities,many,мнозина
+study.quantities,few,неколку
+study.quantities,some,некои
+study.quantities,all,сите
+study.quantities,none,ниеден
+study.quantities,half,половина
+study.quantities,quarter,четвртина
+study.quantities,double,двојно
+study.quantities,pair,пар
+study.quantities,dozen,дузина
+study.quantities,hundred,сто
+study.quantities,thousand,илјада
+study.quantities,million,милион
+study.quantities,kilogram,килограм
+study.quantities,gram,грам
+study.quantities,liter,литар
+study.quantities,meter,метар
+study.quantities,kilometer,километар
+study.quantities,centimeter,сантиметар
+study.quantities,piece,парче
+study.quantities,bunch,куп
+study.quantities,enough,доволно
+study.quantities,more,повеќе
+study.quantities,less,помалку
+study.calendar,day,ден
+study.calendar,week,седмица
+study.calendar,month,месец
+study.calendar,year,година
+study.calendar,Monday,понеделник
+study.calendar,Tuesday,вторник
+study.calendar,Wednesday,среда
+study.calendar,Thursday,четврток
+study.calendar,Friday,петок
+study.calendar,Saturday,сабота
+study.calendar,Sunday,недела
+study.calendar,weekend,викенд
+study.calendar,January,јануари
+study.calendar,February,февруари
+study.calendar,March,март
+study.calendar,April,април
+study.calendar,May,мај
+study.calendar,June,јуни
+study.calendar,July,јули
+study.calendar,August,август
+study.calendar,September,септември
+study.calendar,October,октомври
+study.calendar,November,ноември
+study.calendar,December,декември
+study.calendar,season,годишно време
+study.calendar,spring,пролет
+study.calendar,summer,лето
+study.calendar,autumn,есен
+study.calendar,winter,зима
+study.calendar,hour,час
+study.calendar,minute,минута
+study.calendar,second,секунда
+study.calendar,noon,пладне
+study.calendar,midnight,полноќ
+study.calendar,calendar,календар
+study.calendar,day of the month,ден од месецот
+study.calendar,holiday,празник
+study.calendar,Ramadan,рамазан
+study.calendar,Eid,бајрам
+world.geography,mountain,планина
+world.geography,hill,рид
+world.geography,valley,долина
+world.geography,river,река
+world.geography,lake,езеро
+world.geography,sea,море
+world.geography,ocean,океан
+world.geography,island,остров
+world.geography,desert,пустина
+world.geography,forest,шума
+world.geography,plain,рамнина
+world.geography,plateau,висорамнина
+world.geography,coast,брег
+world.geography,beach,плажа
+world.geography,waterfall,водопад
+world.geography,volcano,вулкан
+world.geography,cave,пештера
+world.geography,map,мапа
+world.geography,continent,континент
+world.geography,north,север
+world.geography,south,југ
+world.geography,east,исток
+world.geography,west,запад
+world.geography,globe,глобус
+world.water_sea,wave,бран
+world.water_sea,tide,плима
+world.water_sea,salt water,солена вода
+world.water_sea,fresh water,свежа вода
+world.water_sea,spring,извор
+world.water_sea,well,бунар
+world.water_sea,pond,бара
+world.water_sea,stream,поток
+world.water_sea,rain,дожд
+world.water_sea,flood,поплава
+world.water_sea,dam,брана
+world.water_sea,bay,залив
+world.water_sea,harbor,пристаниште
+world.water_sea,boat,чамец
+world.water_sea,ship,брод
+world.water_sea,sail,едро
+world.water_sea,anchor,сидро
+world.water_sea,lighthouse,светилник
+world.water_sea,shell,школка
+world.water_sea,coral,корал
+world.water_sea,sand,песок
+world.water_sea,deep,длабок
+world.water_sea,shallow,плиток
+world.water_sea,drop,капка
+world.countries,country,држава
+world.countries,capital,главен град
+world.countries,flag,знаме
+world.countries,border,граница
+world.countries,citizen,граѓанин
+world.countries,nationality,националност
+world.countries,Saudi Arabia,Саудиска Арабија
+world.countries,Egypt,Египет
+world.countries,Jordan,Јордан
+world.countries,Syria,Сирија
+world.countries,Iraq,Ирак
+world.countries,Turkey,Турција
+world.countries,Iran,Иран
+world.countries,India,Индија
+world.countries,Pakistan,Пакистан
+world.countries,Bangladesh,Бангладеш
+world.countries,China,Кина
+world.countries,Japan,Јапонија
+world.countries,Indonesia,Индонезија
+world.countries,Malaysia,Малезија
+world.countries,Russia,Русија
+world.countries,Germany,Германија
+world.countries,France,Франција
+world.countries,Spain,Шпанија
+world.countries,Italy,Италија
+world.countries,United Kingdom,Обединето Кралство
+world.countries,United States,Соединети Американски Држави
+world.countries,Canada,Канада
+world.countries,Brazil,Бразил
+world.countries,Nigeria,Нигерија
+world.countries,Morocco,Мароко
+world.countries,Australia,Австралија
+world.plants_trees,tree,дрво
+world.plants_trees,flower,цвет
+world.plants_trees,rose,роза
+world.plants_trees,grass,трева
+world.plants_trees,leaf,лист
+world.plants_trees,branch,гранка
+world.plants_trees,root,корен
+world.plants_trees,seed,семе
+world.plants_trees,trunk,стебло
+world.plants_trees,bush,грмушка
+world.plants_trees,palm tree,палма
+world.plants_trees,olive tree,маслинка
+world.plants_trees,oak,даб
+world.plants_trees,pine,бор
+world.plants_trees,bamboo,бамбус
+world.plants_trees,cactus,кактус
+world.plants_trees,moss,мов
+world.plants_trees,petal,ливче
+world.plants_trees,fruit tree,овошка
+world.plants_trees,mango tree,дрво манго
+world.plants_trees,banana tree,дрво банана
+world.plants_trees,bloom,цвета
+world.plants_trees,grow,расте
+world.plants_trees,plant,сади
+world.farm,farm,фарма
+world.farm,farmer,фармер
+world.farm,field,нива
+world.farm,crop,посеви
+world.farm,harvest,жетва
+world.farm,plow,плуг
+world.farm,tractor,трактор
+world.farm,barn,штала
+world.farm,irrigation,наводнување
+world.farm,wheat,пченица
+world.farm,rice,ориз
+world.farm,corn,пченка
+world.farm,barley,јачмен
+world.farm,orchard,овоштарник
+world.farm,greenhouse,стаклена градина
+world.farm,fertilizer,ѓубриво
+world.farm,soil,почва
+world.farm,scarecrow,страшило
+world.farm,well water,бунарска вода
+world.farm,hay,сено
+world.farm,sheep,овца
+world.farm,cow,крава
+world.farm,goat,коза
+world.farm,chicken,кокошка
+world.space,sun,сонце
+world.space,moon,месечина
+world.space,star,ѕвезда
+world.space,planet,планета
+world.space,earth,Земја
+world.space,Mars,Марс
+world.space,Jupiter,Јупитер
+world.space,Saturn,Сатурн
+world.space,galaxy,галаксија
+world.space,sky,небо
+world.space,cloud,облак
+world.space,comet,комета
+world.space,rocket,ракета
+world.space,astronaut,астронаут
+world.space,telescope,телескоп
+world.space,orbit,орбита
+world.space,eclipse,затемнување
+world.space,universe,универзум
+world.space,satellite,сателит
+world.space,space,вселена
+world.space,light year,светлосна година
+world.space,crescent moon,срп на месечина
+world.space,full moon,полна месечина
+world.space,night sky,ноќно небо
+world.environment,nature,природа
+world.environment,environment,животна средина
+world.environment,pollution,загадување
+world.environment,recycling,рециклирање
+world.environment,waste,отпад
+world.environment,climate,клима
+world.environment,energy saving,заштеда на енергија
+world.environment,solar energy,сончева енергија
+world.environment,wind energy,енергија од ветер
+world.environment,clean air,чист воздух
+world.environment,drought,суша
+world.environment,earthquake,земјотрес
+world.environment,storm,бура
+world.environment,protect,штити
+world.environment,save water,заштеда на вода
+world.environment,plastic,пластика
+world.environment,trash can,кофа за ѓубре
+world.environment,reuse,повторна употреба
+world.environment,green,зелен
+world.environment,wildlife,дива природа
+world.environment,natural resources,природни ресурси
+world.environment,planet earth,планетата Земја
+world.environment,temperature rise,пораст на температурата
+world.environment,garbage,ѓубре
+world.buildings_places,house,куќа
+world.buildings_places,apartment,стан
+world.buildings_places,building,зграда
+world.buildings_places,school,училиште
+world.buildings_places,hospital,болница
+world.buildings_places,mosque,џамија
+world.buildings_places,library,библиотека
+world.buildings_places,bank,банка
+world.buildings_places,post office,пошта
+world.buildings_places,police station,полициска станица
+world.buildings_places,fire station,противпожарна станица
+world.buildings_places,market place,пазарче
+world.buildings_places,park,парк
+world.buildings_places,museum,музеј
+world.buildings_places,stadium,стадион
+world.buildings_places,factory,фабрика
+world.buildings_places,bakery,пекара
+world.buildings_places,pharmacy,аптека
+world.buildings_places,university,универзитет
+world.buildings_places,bridge,мост
+world.buildings_places,tower,кула
+world.buildings_places,castle,замок
+world.buildings_places,village,село
+world.buildings_places,city,град
+world.buildings_places,street,улица
+world.vehicles,car,автомобил
+world.vehicles,bus,автобус
+world.vehicles,train,воз
+world.vehicles,airplane,авион
+world.vehicles,bicycle,велосипед
+world.vehicles,motorcycle,мотор
+world.vehicles,truck,камион
+world.vehicles,taxi,такси
+world.vehicles,tram,трамвај
+world.vehicles,metro,метро
+world.vehicles,helicopter,хеликоптер
+world.vehicles,ambulance car,брза помош возило
+world.vehicles,tractor,трактор
+world.vehicles,scooter,тротинет
+world.vehicles,rickshaw,рикша
+world.vehicles,wheel,тркало
+world.vehicles,engine,мотор на возило
+world.vehicles,fuel,гориво
+world.vehicles,tire,гума
+world.vehicles,steering wheel,воланот
+world.vehicles,seat belt,безбедносен појас
+world.vehicles,brake,сопирачка
+world.vehicles,horn,сирена
+world.vehicles,license plate,регистарска табличка
+world.airport,airport,аеродром
+world.airport,flight,лет
+world.airport,ticket,билет
+world.airport,boarding pass,картичка за качување
+world.airport,luggage,багаж
+world.airport,suitcase,куфер
+world.airport,passport control,пасошка контрола
+world.airport,customs,царина
+world.airport,gate,излез
+world.airport,runway,писта
+world.airport,pilot,пилот
+world.airport,passenger,патник
+world.airport,departure,поаѓање
+world.airport,arrival,пристигнување
+world.airport,delay,задоцнување
+world.airport,check-in,пријавување
+world.airport,window seat,седиште до прозорец
+world.airport,security check,безбедносна проверка
+world.airport,visa,виза
+world.airport,baggage claim,подигање на багаж
+world.airport,take off,полетува
+world.airport,land,слетува
+world.airport,round trip,повратен билет
+world.airport,terminal,терминал
+world.hotel_tourism,hotel,хотел
+world.hotel_tourism,room,соба
+world.hotel_tourism,reception,рецепција
+world.hotel_tourism,reservation,резервација
+world.hotel_tourism,key card,картичка за соба
+world.hotel_tourism,breakfast included,вклучен појадок
+world.hotel_tourism,tourist,турист
+world.hotel_tourism,guide,водич
+world.hotel_tourism,tour,тура
+world.hotel_tourism,souvenir,сувенир
+world.hotel_tourism,postcard,разгледница
+world.hotel_tourism,sightseeing,разгледување
+world.hotel_tourism,camera,фотоапарат
+world.hotel_tourism,map,мапа
+world.hotel_tourism,vacation,одмор
+world.hotel_tourism,check out,одјавување
+world.hotel_tourism,room for one,еднокреветна соба
+world.hotel_tourism,double room,двокреветна соба
+world.hotel_tourism,towel service,услуга со пешкири
+world.hotel_tourism,elevator,лифт
+world.hotel_tourism,view,поглед
+world.hotel_tourism,ancient site,антички локалитет
+world.hotel_tourism,travel bag,патна торба
+world.sports_fitness,exercise,вежбање
+world.sports_fitness,run,трчање
+world.sports_fitness,walk,одење
+world.sports_fitness,stretch,истегнување
+world.sports_fitness,push-up,склекови
+world.sports_fitness,sit-up,трбушници
+world.sports_fitness,yoga,јога
+world.sports_fitness,gym,теретана
+world.sports_fitness,coach,тренер
+world.sports_fitness,team sport,тимски спорт
+world.sports_fitness,match,натпревар
+world.sports_fitness,goal,гол
+world.sports_fitness,referee,арбитер
+world.sports_fitness,winner,победник
+world.sports_fitness,loser,губитник
+world.sports_fitness,medal,медал
+world.sports_fitness,tennis,тенис
+world.sports_fitness,basketball,кошарка
+world.sports_fitness,volleyball,одбојка
+world.sports_fitness,wrestling,борење
+world.sports_fitness,archery,стрелање со лак
+world.sports_fitness,jogging,џогирање
+world.sports_fitness,sweat,пот
+world.sports_fitness,warm up,загревање
+world.sports_fitness,fit,во форма
+world.professions,doctor,лекар
+world.professions,teacher,учител
+world.professions,engineer,инженер
+world.professions,farmer,земјоделец
+world.professions,driver,возач
+world.professions,pilot,пилот
+world.professions,nurse,медицинска сестра
+world.professions,lawyer,адвокат
+world.professions,judge,судија
+world.professions,police officer,полицаец
+world.professions,firefighter,пожарникар
+world.professions,baker,пекар
+world.professions,tailor,кројач
+world.professions,carpenter,столар
+world.professions,plumber,водоинсталатер
+world.professions,electrician,електричар
+world.professions,mechanic,механичар
+world.professions,cook,готвач
+world.professions,shopkeeper,трговец
+world.professions,accountant,сметководител
+world.professions,programmer,програмер
+world.professions,writer,писател
+world.professions,artist,уметник
+world.professions,scientist,научник
+world.professions,pharmacist,фармацевт
+world.workplace_tools,computer desk,компјутерска маса
+world.workplace_tools,stapler,хефталка
+world.workplace_tools,scissors,ножици
+world.workplace_tools,ruler,линијар
+world.workplace_tools,pencil,молив
+world.workplace_tools,eraser,гумичка
+world.workplace_tools,marker,маркер
+world.workplace_tools,notepad,блок
+world.workplace_tools,calculator,калкулатор
+world.workplace_tools,whiteboard,бела табла
+world.workplace_tools,projector,проектор
+world.workplace_tools,photocopier,копир апарат
+world.workplace_tools,paper clip,спојувалка
+world.workplace_tools,helmet,шлем
+world.workplace_tools,gloves,ракавици
+world.workplace_tools,safety glasses,заштитни очила
+world.workplace_tools,uniform,униформа
+world.workplace_tools,badge,значка
+world.workplace_tools,forklift,виљушкар
+world.workplace_tools,crane,кран
+world.workplace_tools,bulldozer,булдожер
+world.workplace_tools,wheelbarrow,рачна количка
+world.workplace_tools,workbench,работна маса
+world.safety,danger,опасност
+world.safety,safe,безбедно
+world.safety,careful,внимание
+world.safety,fire,оган
+world.safety,fire extinguisher,апарат за гаснење пожар
+world.safety,emergency exit,излез во случај на опасност
+world.safety,help,помош
+world.safety,police,полиција
+world.safety,warning,предупредување
+world.safety,alarm,аларм
+world.safety,first aid kit,комплет за прва помош
+world.safety,seat belt safety,безбедносен појас
+world.safety,helmet safety,заштитен шлем
+world.safety,crosswalk,пешачки премин
+world.safety,traffic light,семафор
+world.safety,red light,црвено светло
+world.safety,green light,зелено светло
+world.safety,speed limit,ограничување на брзина
+world.safety,accident,несреќа
+world.safety,lost,изгубен
+world.safety,slippery,лизгаво
+world.safety,do not touch,не допирај
+world.safety,no entry,забранет влез
+world.safety,careful driving,вози внимателно
+world.directions,left,лево
+world.directions,right,десно
+world.directions,straight,право
+world.directions,up,горе
+world.directions,down,долу
+world.directions,here,токму овде
+world.directions,there,токму таму
+world.directions,far,далеку
+world.directions,near,блиску
+world.directions,corner,агол
+world.directions,intersection,раскрсница
+world.directions,turn left,сврти лево
+world.directions,turn right,сврти десно
+world.directions,go straight,оди право
+world.directions,opposite,спроти
+world.directions,beside,покрај
+world.directions,middle,во средина
+world.directions,where is,каде е
+world.directions,distance,растојание
+world.directions,address,адреса
+world.directions,road sign,сообраќаен знак
+world.directions,map reading,читање мапа
+world.directions,lost way,губење пат
+world.directions,route,рута
+world.shapes_sizes,round,кружен
+world.shapes_sizes,square shape,квадратен
+world.shapes_sizes,triangle shape,триаголен
+world.shapes_sizes,oval,овален
+world.shapes_sizes,star shape,облик на ѕвезда
+world.shapes_sizes,straight line,права линија
+world.shapes_sizes,curve,крива
+world.shapes_sizes,big,голем
+world.shapes_sizes,small,мал
+world.shapes_sizes,huge,огромен
+world.shapes_sizes,tiny,ситен
+world.shapes_sizes,wide,широк
+world.shapes_sizes,narrow,тесен
+world.shapes_sizes,long,долг
+world.shapes_sizes,thick,дебел
+world.shapes_sizes,thin layer,тенок слој
+world.shapes_sizes,flat,рамен
+world.shapes_sizes,deep hole,длабока дупка
+world.shapes_sizes,pattern,шара
+world.shapes_sizes,striped,пругаст
+world.shapes_sizes,dotted,точкест
+world.shapes_sizes,size,големина
+world.shapes_sizes,shape,облик
+world.shapes_sizes,corner point,аглова точка
+world.materials,wood,дрво
+world.materials,metal,метал
+world.materials,iron metal,железо
+world.materials,steel,челик
+world.materials,gold,злато
+world.materials,silver,сребро
+world.materials,copper,бакар
+world.materials,aluminum,алуминиум
+world.materials,glass material,стакло
+world.materials,plastic material,пластика
+world.materials,rubber,гума
+world.materials,leather,кожа
+world.materials,cotton fabric,памук
+world.materials,wool,волна
+world.materials,silk,свила
+world.materials,paper material,хартија
+world.materials,cardboard,картон
+world.materials,stone,камен
+world.materials,brick,тула
+world.materials,cement,цемент
+world.materials,clay,глина
+world.materials,concrete,бетон
+world.materials,marble,мермер
+world.materials,ceramic,керамика
+world.wild_animals,lion,лав
+world.wild_animals,tiger,тигар
+world.wild_animals,elephant,слон
+world.wild_animals,bear,мечка
+world.wild_animals,wolf,волк
+world.wild_animals,fox,лисица
+world.wild_animals,deer,елен
+world.wild_animals,monkey,мајмун
+world.wild_animals,giraffe,жирафа
+world.wild_animals,zebra,зебра
+world.wild_animals,camel,камила
+world.wild_animals,leopard,леопард
+world.wild_animals,rhinoceros,носорог
+world.wild_animals,hippopotamus,хипопотам
+world.wild_animals,crocodile,крокодил
+world.wild_animals,snake,змија
+world.wild_animals,turtle,желка
+world.wild_animals,rabbit,зајак
+world.wild_animals,squirrel,верверица
+world.wild_animals,jackal,шакал
+world.wild_animals,kangaroo,кенгур
+world.wild_animals,panda,панда
+world.wild_animals,gazelle,газела
+world.farm_pets,cat,мачка
+world.farm_pets,dog,куче
+world.farm_pets,horse,коњ
+world.farm_pets,donkey,магаре
+world.farm_pets,cow farm,крава
+world.farm_pets,buffalo,бивол
+world.farm_pets,goat farm,коза
+world.farm_pets,sheep farm,овца
+world.farm_pets,rooster,петел
+world.farm_pets,duck,патка
+world.farm_pets,goose,гуска
+world.farm_pets,pigeon,гулаб
+world.farm_pets,parrot,папагал
+world.farm_pets,fish pet,украсна рипка
+world.farm_pets,hamster,хрчак
+world.farm_pets,kitten,мачиња
+world.farm_pets,puppy,кученце
+world.farm_pets,calf,теле
+world.farm_pets,lamb animal,јагне
+world.farm_pets,pet food,храна за миленичиња
+world.farm_pets,pet,миленик
+world.farm_pets,cage,кафез
+world.farm_pets,leash,каиш
+world.birds_insects,bird,птица
+world.birds_insects,eagle,орел
+world.birds_insects,owl,бувак
+world.birds_insects,sparrow,врапче
+world.birds_insects,crow,гавран
+world.birds_insects,falcon,сокол
+world.birds_insects,peacock,паун
+world.birds_insects,swan,лебед
+world.birds_insects,ostrich,ној
+world.birds_insects,penguin,пингвин
+world.birds_insects,bee,пчела
+world.birds_insects,butterfly,пеперутка
+world.birds_insects,ant,мравка
+world.birds_insects,fly,мува
+world.birds_insects,mosquito,комарец
+world.birds_insects,spider,пајак
+world.birds_insects,beetle,бубачка
+world.birds_insects,grasshopper,скакулец
+world.birds_insects,dragonfly,вилинско коњче
+world.birds_insects,ladybug,бубамара
+world.birds_insects,wing,крило
+world.birds_insects,nest,гнездо
+world.birds_insects,feather,пердув
+world.birds_insects,beehive,кошница
+world.sea_life,fish,риба
+world.sea_life,whale,кит
+world.sea_life,dolphin,делфин
+world.sea_life,shark,ајкула
+world.sea_life,octopus,октопод
+world.sea_life,jellyfish,медуза
+world.sea_life,starfish,морска ѕвезда
+world.sea_life,seahorse,морско коњче
+world.sea_life,crab animal,рак
+world.sea_life,lobster,јастог
+world.sea_life,seal,фока
+world.sea_life,turtle sea,морска желка
+world.sea_life,clam,школка
+world.sea_life,seaweed,алги
+world.sea_life,fin,перка
+world.sea_life,scales,лушпи
+world.sea_life,gills,жабри
+world.sea_life,school of fish,јато
+life.body_health,skin,кожа
+life.body_health,lip,усна
+life.body_health,forehead,чело
+life.body_health,eyebrow,веѓа
+life.body_health,eyelash,трепка
+life.body_health,palm,дланка
+life.body_health,fist,тупаница
+life.body_health,thumb,палец
+life.body_health,nail,нокт
+life.body_health,wrist,зглоб на рака
+life.body_health,ankle,глужд
+life.body_health,toe,прст на нога
+life.body_health,waist,струк
+life.body_health,throat,грло
+life.body_health,lung,бел дроб
+life.body_health,kidney,бубрег
+life.body_health,spine,'рбетен столб
+life.body_health,vein,вена
+life.body_health,tear,солза
+life.body_health,voice,глас
+life.relationships,man,мушкарец
+life.relationships,woman,жена
+life.relationships,boy,момче
+life.relationships,girl,девојче
+life.relationships,baby,бебе
+life.relationships,child,дете
+life.relationships,adult,возрасен
+life.relationships,elder,постар човек
+life.relationships,people,луѓе
+life.relationships,person,личност
+life.relationships,family,семејство
+life.relationships,parents,родители
+life.relationships,brother-in-law,зет
+life.relationships,orphan,сираче
+life.relationships,widow,вдовица
+life.relationships,leader,лидер
+life.relationships,member,член
+life.relationships,group,група
+life.relationships,crowd,толпа
+life.relationships,pair of friends,двајца пријатели
+study.verbs_daily,give,дава
+study.verbs_daily,take,зема
+study.verbs_daily,make,прави
+study.verbs_daily,say,кажува
+study.verbs_daily,tell,раскажува
+study.verbs_daily,sit,седи
+study.verbs_daily,stand,стои
+study.verbs_daily,live,живее
+study.verbs_daily,find,наоѓа
+study.verbs_daily,lose,губи
+study.verbs_daily,keep,чува
+study.verbs_daily,bring,носи
+study.verbs_daily,show,покажува
+study.verbs_daily,call,вика
+study.verbs_daily,try,се обидува
+study.verbs_daily,use,користи
+study.verbs_daily,change,менува
+study.verbs_daily,build,гради
+study.verbs_daily,break,крши
+study.verbs_daily,fix,поправа
+study.verbs_daily,cut,сече
+study.verbs_daily,wash,мие
+study.verbs_daily,cook meal,готви оброк
+study.verbs_daily,eat,јаде
+study.verbs_daily,drink,пие
+study.verbs_daily,sleep,спие
+study.verbs_daily,wake up,се буди
+study.verbs_daily,wear,се облекува
+study.verbs_daily,open,отвора
+study.verbs_daily,close,затвора
+study.verbs_daily,buy,купува
+study.verbs_daily,pay for,плаќа за
+study.verbs_daily,meet,се среќава
+study.verbs_daily,visit,посетува
+study.verbs_daily,invite,поканува
+study.verbs_daily,thank,заблагодарува
+study.verbs_daily,love,сака
+study.verbs_daily,smile,се смее
+study.verbs_daily,cry,плаче
+study.verbs_daily,shout,вика гласно
+study.verbs_daily,whisper,шепоти
+study.verbs_daily,teach,предава
+study.verbs_daily,count,брои
+study.verbs_daily,draw,црта
+study.verbs_daily,sweep,мете
+study.verbs_daily,pray,се моли
+study.verbs_daily,rest,се одмора
+study.verbs_daily,born,се раѓа
+study.verbs_daily,grow up,пораснува
+study.verbs_daily,die,умира
+life.produce,grape,грозје
+life.produce,apple,јаболко
+life.produce,banana,банана
+life.produce,mango,манго
+life.produce,watermelon,лубеница
+life.produce,melon,диња
+life.produce,pear,круша
+life.produce,peach,праска
+life.produce,plum,слива
+life.produce,fig,смоква
+life.produce,pomegranate,анар
+life.produce,strawberry,јагода
+life.produce,guava,гуава
+life.produce,papaya,папаја
+life.produce,tomato,домат
+life.produce,potato,компир
+life.produce,eggplant,модар патлиџан
+life.produce,cauliflower,карфиол
+life.produce,cabbage,зелка
+life.produce,peas,грашок
+life.produce,beans,грав
+life.produce,okra,бамја
+life.produce,radish,ротквица
+life.produce,beetroot,цвекло
+life.produce,pumpkin,тиква
+life.produce,lettuce,зелена салата
+life.produce,coriander,коријандер
+life.produce,parsley,магдонос
+life.produce,mint,нане
+life.produce,green chili,зелена лута пиперка
+life.spices_grains,oil,масло
+life.spices_grains,salt,сол
+life.spices_grains,black pepper,црн пипер
+life.spices_grains,cumin,ким
+life.spices_grains,turmeric,куркума
+life.spices_grains,cinnamon,цимет
+life.spices_grains,cardamom,кардамон
+life.spices_grains,clove,каранфилче
+life.spices_grains,vinegar,оцет
+life.spices_grains,lentils,леќа
+life.spices_grains,chickpeas,наут
+life.spices_grains,oats,овесни снегулки
+life.spices_grains,semolina,гриз
+life.spices_grains,yeast,квасец
+life.spices_grains,baking powder,прашок за пециво
+life.spices_grains,sesame,сусам
+life.spices_grains,saffron spice,шафран
+life.spices_grains,ginger root,ѓумбир
+life.spices_grains,garlic clove,забче лук
+life.spices_grains,cooking oil,масло за готвење
+life.clothing,shirt,кошула
+life.clothing,trousers,панталони
+life.clothing,dress,фустан
+life.clothing,skirt,здолниште
+life.clothing,coat,палто
+life.clothing,sweater,џемпер
+life.clothing,belt,ремен
+life.clothing,socks,чорапи
+life.clothing,shoes,чевли
+life.clothing,sandals,сандали
+life.clothing,boots,чизми
+life.clothing,pocket,џеб
+life.clothing,button,копче
+life.clothing,zipper,ѕип
+life.clothing,sleeve,ракав
+life.clothing,collar,јака
+life.clothing,pajamas,пижами
+life.clothing,traditional dress,традиционална облека
+life.clothing,headscarf,марама
+life.clothing,turban,турбан
+life.clothing,cap,качкет
+life.clothing,raincoat,мантил за дожд
+life.clothing,gloves clothing,ракавици
+life.clothing,umbrella,чадор
+life.clothing,uniform clothing,училишна униформа
+home.furniture,sofa bed,разложлива софа
+home.furniture,bunk bed,кревет на кат
+home.furniture,dressing table,тоалетна маса
+home.furniture,wall shelf,ѕидна полица
+home.furniture,office chair,канцелариски стол
+home.furniture,folding chair,преклоплив стол
+home.furniture,chest,ковчег
+home.furniture,screen divider,параван
+home.house_rooms,dining room,трпезарија
+home.house_rooms,children's room,детска соба
+home.house_rooms,prayer room,соба за молитва
+home.house_rooms,terrace,тераса
+home.house_rooms,porch,трем
+home.house_rooms,courtyard,внатрешен двор
+home.house_rooms,pantry,ќилер
+home.house_rooms,stairs,скали
+home.house_rooms,chimney,оџак
+home.house_rooms,fence,ограда
+home.tools_repair,paint,боја
+home.tools_repair,paint roller,валјак за боење
+home.tools_repair,wire,жица
+home.tools_repair,pipe,цевка
+home.tools_repair,tap,чешма
+home.tools_repair,leak,протекување
+home.tools_repair,crack,пукнатина
+home.tools_repair,hole,дупка
+home.tools_repair,tool,алатка
+home.tools_repair,measure,мери
+home.tools_repair,tighten,затегнува
+home.tools_repair,loosen,олабавува
+home.tools_repair,paint wall,боење ѕид
+home.electronics,earphones,слушалки
+home.electronics,microphone,микрофон
+home.electronics,webcam,веб-камера
+home.electronics,hard drive,хард диск
+home.electronics,wifi,вај-фај
+home.electronics,bluetooth,блутут
+home.electronics,touch screen,екран на допир
+home.electronics,fan,вентилатор
+home.electronics,air conditioner,клима-уред
+home.electronics,heater,греалка
+home.electronics,refrigerator,фрижидер
+home.electronics,microwave,микробранова
+home.electronics,vacuum cleaner,правосмукалка
+home.electronics,water heater,бојлер
+home.electronics,electric kettle,електричен чајник
+home.electronics,remote battery,батерија за далечинско
+home.electronics,power cut,снемување струја
+home.electronics,turn on,вклучува
+home.electronics,turn off,исклучува
+home.electronics,charge,полни
+home.electronics,plug in,приклучува
+life.drinks,cup of tea,чаша чај
+life.drinks,cup of water,чаша вода
+life.drinks,glass,чаша
+life.drinks,bottle,шише
+life.drinks,jug,бокал
+life.drinks,straw,сламка
+life.drinks,sugar in tea,шеќер во чај
+life.drinks,black tea,црн чај
+life.drinks,spiced tea,зачинет чај
+life.drinks,sweet drink,сладок пијалок
+life.drinks,sip,пие на голтки
+life.drinks,quench thirst,ја гаси жедта
+life.drinks,pour water,сипува вода
+life.drinks,boiled water,преварена вода
+life.dairy_bakery,paneer,панир сирење
+life.dairy_bakery,naan,наан
+life.dairy_bakery,roti,роти
+life.dairy_bakery,paratha,парата
+life.dairy_bakery,sandwich,сендвич
+life.dairy_bakery,pizza,пица
+life.dairy_bakery,cereal,житарки
+life.dairy_bakery,omelette,омлет
+life.dairy_bakery,boiled egg,варено јајце
+life.dairy_bakery,fried egg,пржено јајце
+life.dairy_bakery,whipped cream,шлаг
+life.dairy_bakery,loaf,векна
+life.dairy_bakery,crumb,трошки
+life.dairy_bakery,crust,кора
+life.meat_fish,rice and chicken,пилешко со ориз
+life.meat_fish,fish curry,риба во сос
+life.meat_fish,chicken breast,пилешки гради
+life.meat_fish,goat meat,козјо месо
+life.meat_fish,sausage,колбас
+life.meat_fish,fresh meat,свежо месо
+life.meat_fish,fishing net,рибарска мрежа
+life.meat_fish,fishbone,рибја коска
+life.meat_fish,egg,јајце
+life.restaurant,waitress,келнерка
+life.restaurant,buffet,шведска маса
+life.restaurant,fast food,брза храна
+life.restaurant,café,кафуле
+life.restaurant,canteen,кантина
+life.restaurant,sweet dish,сладок оброк
+life.restaurant,spicy food,лута храна
+life.restaurant,not spicy,не е лута
+life.restaurant,water please,"вода, молам"
+life.restaurant,the bill please,"сметка, молам"
+life.restaurant,enjoy your meal,пријатно
+life.restaurant,I am vegetarian,јас сум вегетаријанец
+life.restaurant,salt shaker,солница
+life.restaurant,tray,послужавник
+life.personal_care,shaving,бричење
+life.personal_care,brushing teeth,миење заби
+life.personal_care,washing hair,миење коса
+life.personal_care,trimming nails,сечење нокти
+life.personal_care,combing hair,чешлање
+life.personal_care,ablution,абдест
+life.personal_care,bathroom mirror,огледало во бања
+life.personal_care,bath towel,пешкир за бања
+life.personal_care,hair dryer,фен
+life.personal_care,cream,крем
+life.personal_care,henna,ќина
+life.personal_care,kohl,кајал
+life.personal_care,oil massage,масажа со масло
+life.medical,sick,болен
+life.medical,sore throat,болка во грло
+life.medical,runny nose,течење на нос
+life.medical,sneeze,кивнува
+life.medical,dizzy,вртоглавица
+life.medical,vomit,повраќа
+life.medical,diarrhea,дијареја
+life.medical,rash,осип
+life.medical,swelling,оток
+life.medical,X-ray,рендген
+life.medical,vaccination,вакцинација
+life.medical,eye drops,капки за очи
+life.medical,cough syrup,сируп за кашлица
+life.medical,painkiller,лек против болка
+life.medical,ointment,маст
+life.medical,wheelchair,инвалидска количка
+life.medical,crutches,патерици
+life.medical,health,здравје
+life.medical,rest,одмор
+life.shopping,bargain,пазарење
+life.shopping,sale,распродажба
+life.shopping,brand,бренд
+life.shopping,label,етикета
+life.shopping,fresh,свеж
+life.shopping,packet,пакување
+life.shopping,weigh,мери тежина
+life.shopping,scale shop,ваган во продавница
+life.shopping,try on,пробува
+life.shopping,fitting room,кабина за пробување
+life.shopping,return,враќање
+life.shopping,refund,враќање на пари
+life.shopping,online shopping,купување преку интернет
+life.shopping,delivery,достава
+life.shopping,order online,нарачува онлајн
+life.shopping,shopping mall,трговски центар
+life.shopping,grocery store,бакалница
+life.hobbies,reading books,читање книги
+life.hobbies,painting pictures,сликање слики
+life.hobbies,taking photos,фотографирање
+life.hobbies,growing plants,одгледување растенија
+life.hobbies,bird watching,набљудување птици
+life.hobbies,walking in the park,шетање во парк
+life.hobbies,board game,друштвена игра
+life.hobbies,carrom,карам
+life.hobbies,ludo,лудо
+life.hobbies,jigsaw,пазл
+life.hobbies,embroidery,везење
+life.hobbies,pottery,грнчарство
+life.hobbies,woodwork,столарство
+life.hobbies,storytelling,раскажување приказни
+life.hobbies,learning languages,учење јазици
+life.hobbies,memorizing,учење напамет
+life.hobbies,exploring,истражување
