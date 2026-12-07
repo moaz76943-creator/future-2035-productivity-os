@@ -1,4 +1,4 @@
-# Handoff — word-pack work (Deep Focus)  ·  updated 2026-12-07
+# Handoff — word-pack work (Deep Focus)  ·  updated 2026-12-07 (late)
 
 Everything below lets a fresh agent session continue the pack work with no other context.
 Read `CLAUDE.md` first (constitution). All user messages are in Arabic; reply to the user in Arabic.
@@ -93,3 +93,16 @@ Rules that must hold for every cell: script matches the language (`rules.term_pr
 no same-branch duplicates, nothing hazardous/unethical/un-Islamic, no all-caps Latin words, Uzbek-style apostrophes ASCII, no stray soft hyphens.
 Quality: an earlier spot-check of 40 ro words flagged 45 % — offer the owner a 40-word spot-check per big language (ro, ru, el, bg, cs, sv, pl) after the tail is done.
 
+
+## 8. Session log (2026-12-07 late) — English-keyed writing (`by_en.py`)
+- STATS check: hi 5348 words (4783 on shared), ru 2220, el 2210, ro 2465 — near the 2400 target; df-packs chain had stopped and was re-dispatched with `chain=0`.
+- Merged this session (PR 130-155), on top of the 71 UI languages: zh-CN yue pt-BR am so zu xh ha yo eo la cy ga ig jv su ceb my km lo tg ps sd ku mt tk tt
+  (each lifts a language from ~180 to roughly 600-1200 of 1811 shared concepts; blank = skipped, never invented).
+- Faster loop that replaced the idx-based files: write one plain file `english=word` per language (one line per concept; `english@N=word` picks the N-th
+  concept with that English, a repeated plain key also means the next one — 60 English keys are ambiguous, e.g. mirror, nail, glass, cook, fly, letter), then
+  `python3 tool/handwork/by_en.py <code> words.txt` (writes `tool/handwork/wip/<code>_{a,b,c}.txt`, prints filled / unknown keys) and
+  `DRY=1 bash tool/handwork/ship_lang.sh <code> <Script> <Name>`. REJ lines with an empty word are just skipped cells; fix REJ lines that show a word
+  (usually `same_word_in_branch`), then run without DRY. Afterwards `rm -rf tool/handwork/wip` and keep `git status` clean.
+- Still open (next): ckb lb fy ht ln hmn dv ny bo fo gn as ff wo ti sm rw mg lg mi haw st tn qu om or sn gd. Offer the owner a 40-word spot-check for ro ru el bg cs sv pl.
+- Features requested after the packs (each in its own PR): reorderable flashcards (drag handle), language-pair download (learning + native only),
+  CEFR levels per concept (separate file, applied to all languages), verb conjugation by rules (ar en es fr first; wait for the owner's rules agreement).
