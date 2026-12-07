@@ -35,6 +35,7 @@ import '../../../core/design_system/components/app_sheet.dart';
 part 'note_editor_screen/note_editor_screen_state.dart';
 part 'note_editor_screen/directional_field.dart';
 part 'note_editor_screen/note_editor_actions.dart';
+part 'note_editor_screen/image_options.dart';
 
 enum NoteSaveStatus { saved, unsaved, saving, failed }
 
