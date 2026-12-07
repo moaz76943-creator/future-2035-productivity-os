@@ -721,7 +721,9 @@
   "life.produce.bg_5997_a2": "رمان",
   "life.produce.bg_5998_a2": "ليمون",
   "life.produce.bg_5999_a2": "ثوم",
+  "life.produce.bg_6000_a2": "فلفلة خضراء حلوة",
   "life.produce.bg_6001_a2": "باذنجان",
+  "life.produce.bg_6002_a2": "كوسة خضراء صغيرة",
   "life.produce.bg_6003_a2": "خس",
   "life.produce.bg_6004_a2": "ملفوف",
   "life.produce.bg_6005_a2": "سبانخ",
@@ -772,14 +774,18 @@
   "life.spices_grains.bg_0864_a1": "نعناع",
   "life.spices_grains.bg_0930_a2": "كمون",
   "life.spices_grains.bg_0931_a2": "قرفة مطحونة",
+  "life.spices_grains.bg_0932_a2": "عدس بري",
   "life.spices_grains.bg_0933_a2": "بذرة سمسم",
   "life.spices_grains.bg_0934_a2": "برغل ناعم",
+  "life.spices_grains.bg_0935_a2": "بذور الشوفان",
+  "life.spices_grains.bg_0936_a2": "جذر الزنجبيل",
   "life.spices_grains.bg_0937_a2": "مسحوق الكركم",
   "life.spices_grains.bg_0938_a2": "شبت أخضر",
   "life.spices_grains.bg_0939_a2": "بهارات متنوعة",
   "life.spices_grains.bg_1628_a1": "ملح بحر طبيعي",
   "life.spices_grains.bg_1629_a1": "سكر بني طبيعي",
   "life.spices_grains.bg_1703_a2": "فلفل حلو مطحون",
+  "life.spices_grains.bg_1704_a2": "فلفل أسود كامل",
   "life.spices_grains.bg_5942_a1": "ملح طهي ناعم",
   "life.spices_grains.bg_5943_a1": "سكر بلوري أبيض",
   "life.spices_grains.bg_5944_a1": "أرز أبيض طويل",
@@ -788,18 +794,23 @@
   "life.spices_grains.bg_5947_a1": "عدس أحمر مقشر",
   "life.spices_grains.bg_5948_a1": "حمص مطبوخ",
   "life.spices_grains.bg_5949_a1": "فاصوليا بيضاء جافة",
+  "life.spices_grains.bg_5950_a1": "حقول حبوب ذهبية",
+  "life.spices_grains.bg_5951_a1": "بذور بطيخ حلوة",
   "life.spices_grains.bg_5952_a1": "أوراق نعناع طازجة",
   "life.spices_grains.bg_5953_a1": "ملح بحر طبيعي",
   "life.spices_grains.bg_5954_a1": "سكر قصب طبيعي",
   "life.spices_grains.bg_6018_a2": "كمون مطحون",
   "life.spices_grains.bg_6019_a2": "قرفة مطحونة",
+  "life.spices_grains.bg_6020_a2": "عدس بري مجفف",
   "life.spices_grains.bg_6021_a2": "بذور سمسم محمصة",
   "life.spices_grains.bg_6022_a2": "برغل ناعم",
+  "life.spices_grains.bg_6023_a2": "شوفان حبوب كاملة",
   "life.spices_grains.bg_6024_a2": "جذر زنجبيل طازج",
   "life.spices_grains.bg_6025_a2": "كركم مطحون",
   "life.spices_grains.bg_6026_a2": "شبت طازج",
   "life.spices_grains.bg_6027_a2": "بهارات مطبخ",
   "life.spices_grains.bg_6028_a2": "فلفل أحمر مطحون",
+  "life.spices_grains.bg_6029_a2": "فلفل أسود كامل",
   "life.spices_grains.black_pepper": "فلفل أسود",
   "life.spices_grains.cardamom": "هيل",
   "life.spices_grains.chickpeas": "حمص",
@@ -837,9 +848,18 @@
   "study.core_verbs.bg_1093_a1": "أفعل خير",
   "study.core_verbs.bg_1158_a2": "أفهم الدرس",
   "study.core_verbs.bg_1159_a2": "أعرف الحقيقة",
+  "study.core_verbs.bg_1160_a2": "تعلم لغة جديدة",
   "study.core_verbs.bg_1161_a2": "أدرس بجد",
   "study.core_verbs.bg_1162_a2": "أفتح الباب",
   "study.core_verbs.bg_1163_a2": "أغلق النافذة",
+  "study.core_verbs.bg_1164_a2": "قدم هدية",
+  "study.core_verbs.bg_1165_a2": "خذ مواد كيميائية",
+  "study.core_verbs.bg_1166_a2": "ساعد صديقاً",
+  "study.core_verbs.bg_1167_a2": "انتظر الحافلة",
+  "study.core_verbs.bg_1857_a1": "اقرأ صحيفة الصباح",
+  "study.core_verbs.bg_1931_a2": "ساعد في المنزل",
+  "study.core_verbs.bg_1932_a2": "تعلم اللغة البلغارية",
+  "study.core_verbs.bg_6256_a2": "ساعد في المنزل",
   "study.core_verbs.choose": "يختار",
   "study.core_verbs.close": "يغلق",
   "study.core_verbs.come": "يأتي",
@@ -888,6 +908,31 @@
   "study.grammar_links.bg_0531": "بالطبع",
   "study.grammar_links.bg_0532": "ربما",
   "study.grammar_links.bg_0533": "خاصة",
+  "study.grammar_links.bg_1096_a1": "و",
+  "study.grammar_links.bg_1097_a1": "أو",
+  "study.grammar_links.bg_1098_a1": "لكن",
+  "study.grammar_links.bg_1099_a1": "لأن",
+  "study.grammar_links.bg_1100_a1": "هذا",
+  "study.grammar_links.bg_1101_a1": "ذلك",
+  "study.grammar_links.bg_1102_a1": "هنا",
+  "study.grammar_links.bg_1103_a1": "هناك",
+  "study.grammar_links.bg_1104_a1": "الآن",
+  "study.grammar_links.bg_1105_a1": "جدا",
+  "study.grammar_links.bg_1106_a1": "مع",
+  "study.grammar_links.bg_1170_a2": "قبل ذلك",
+  "study.grammar_links.bg_1171_a2": "بعد ذلك",
+  "study.grammar_links.bg_1172_a2": "لهذا الغرض",
+  "study.grammar_links.bg_1173_a2": "كما في المثال",
+  "study.grammar_links.bg_1174_a2": "إذا",
+  "study.grammar_links.bg_1175_a2": "أيضا",
+  "study.grammar_links.bg_1176_a2": "فقط",
+  "study.grammar_links.bg_1177_a2": "قليلاً أقل",
+  "study.grammar_links.bg_1178_a2": "ماذا",
+  "study.grammar_links.bg_1179_a2": "أين",
+  "study.grammar_links.bg_1870_a1": "قريب منا",
+  "study.grammar_links.bg_1871_a1": "صباحاً مبكراً",
+  "study.grammar_links.bg_1943_a2": "تقريباً دائماً",
+  "study.grammar_links.bg_1944_a2": "واضح تماماً",
   "study.grammar_links.but": "لكن",
   "study.grammar_links.here": "هنا",
   "study.grammar_links.however": "ومع ذلك",
@@ -909,6 +954,37 @@
   "study.numbers_time.bg_0513": "دائماً",
   "study.numbers_time.bg_0514": "أحياناً",
   "study.numbers_time.bg_0515": "مبكراً",
+  "study.numbers_time.bg_1070_a1": "رقم واحد",
+  "study.numbers_time.bg_1071_a1": "رقم اثنان",
+  "study.numbers_time.bg_1072_a1": "رقم ثلاثة",
+  "study.numbers_time.bg_1073_a1": "رقم أربعة",
+  "study.numbers_time.bg_1074_a1": "رقم خمسة",
+  "study.numbers_time.bg_1076_a1": "يوم عمل",
+  "study.numbers_time.bg_1077_a1": "ساعة كاملة",
+  "study.numbers_time.bg_1078_a1": "اليوم بالضبط",
+  "study.numbers_time.bg_1079_a1": "غداً بالفعل",
+  "study.numbers_time.bg_1080_a1": "أمس بالفعل",
+  "study.numbers_time.bg_1146_a2": "رقم ستة",
+  "study.numbers_time.bg_1147_a2": "رقم سبعة",
+  "study.numbers_time.bg_1148_a2": "رقم ثمانية",
+  "study.numbers_time.bg_1149_a2": "رقم تسعة",
+  "study.numbers_time.bg_1151_a2": "أسبوع كامل",
+  "study.numbers_time.bg_1152_a2": "شهر كامل",
+  "study.numbers_time.bg_1153_a2": "سنة كاملة",
+  "study.numbers_time.bg_1154_a2": "دقيقة واحدة",
+  "study.numbers_time.bg_1155_a2": "وقت الصباح",
+  "study.numbers_time.bg_1844_a1": "ساعة الصباح الباكر",
+  "study.numbers_time.bg_1845_a1": "يوم راحة",
+  "study.numbers_time.bg_6158_a1": "الرقم الأول واحد",
+  "study.numbers_time.bg_6159_a1": "الرقم الثاني اثنان",
+  "study.numbers_time.bg_6160_a1": "الرقم الثالث ثلاثة",
+  "study.numbers_time.bg_6161_a1": "الرقم الرابع أربعة",
+  "study.numbers_time.bg_6162_a1": "الرقم الخامس خمسة",
+  "study.numbers_time.bg_6163_a1": "الرقم العاشر عشرة",
+  "study.numbers_time.bg_6234_a2": "الرقم السادس ستة",
+  "study.numbers_time.bg_6235_a2": "السابع",
+  "study.numbers_time.bg_6236_a2": "الثامن",
+  "study.numbers_time.bg_6237_a2": "التاسع",
   "study.numbers_time.calendar": "تقويم",
   "study.numbers_time.day": "يوم",
   "study.numbers_time.evening": "مساء",
@@ -939,6 +1015,28 @@
   "study.office_tech.bg_0503": "تحديث برمجي",
   "study.office_tech.bg_0505": "دباسة ورق",
   "study.office_tech.bg_0506": "ماسح ضوئي",
+  "study.office_tech.bg_1057_a1": "كمبيوتر مكتبي",
+  "study.office_tech.bg_1058_a1": "هاتف محمول",
+  "study.office_tech.bg_1059_a1": "شاشة المراقب",
+  "study.office_tech.bg_1060_a1": "لوحة مفاتيح لاسلكية",
+  "study.office_tech.bg_1061_a1": "ماوس لاسلكي",
+  "study.office_tech.bg_1062_a1": "شبكة الإنترنت",
+  "study.office_tech.bg_1063_a1": "مكتب الإدارة",
+  "study.office_tech.bg_1064_a1": "ملف نصي",
+  "study.office_tech.bg_1065_a1": "رسالة نصية",
+  "study.office_tech.bg_1066_a1": "ورقة بيضاء",
+  "study.office_tech.bg_1067_a1": "طابعة ليزر",
+  "study.office_tech.bg_1134_a2": "كمبيوتر محمول خفيف",
+  "study.office_tech.bg_1135_a2": "جهاز لوحي رقمي",
+  "study.office_tech.bg_1136_a2": "شاحن سريع",
+  "study.office_tech.bg_1138_a2": "سماعات أذن",
+  "study.office_tech.bg_1139_a2": "كاميرا رقمية",
+  "study.office_tech.bg_1140_a2": "كلمة مرور قوية",
+  "study.office_tech.bg_1141_a2": "مجلد به مستندات",
+  "study.office_tech.bg_1142_a2": "تطبيق محمول",
+  "study.office_tech.bg_1143_a2": "بريد إلكتروني",
+  "study.office_tech.bg_1831_a1": "مكتب مريح",
+  "study.office_tech.bg_1908_a2": "اتصال شبكة سريع",
   "study.office_tech.camera": "كاميرا",
   "study.office_tech.charger": "شاحن",
   "study.office_tech.computer": "حاسوب",
@@ -973,6 +1071,29 @@
   "study.polite_phrases.bg_0540": "بكل سرور",
   "study.polite_phrases.bg_0541": "أتمنى لك الشفاء",
   "study.polite_phrases.bg_0542": "أحسنت صنعاً",
+  "study.polite_phrases.bg_1109_a1": "مرحباً صديقي",
+  "study.polite_phrases.bg_1110_a1": "صباح الخير للجميع",
+  "study.polite_phrases.bg_1111_a1": "مساء الخير",
+  "study.polite_phrases.bg_1112_a1": "تصبحون على خير",
+  "study.polite_phrases.bg_1113_a1": "شكرا جزيلا",
+  "study.polite_phrases.bg_1114_a1": "عفوا",
+  "study.polite_phrases.bg_1115_a1": "من فضلك ساعدني",
+  "study.polite_phrases.bg_1116_a1": "نعم صحيح تماما",
+  "study.polite_phrases.bg_1118_a1": "مع السلامة قريبا",
+  "study.polite_phrases.bg_1119_a1": "أهلا بالجميع",
+  "study.polite_phrases.bg_1182_a2": "كيف حالك اليوم",
+  "study.polite_phrases.bg_1183_a2": "حقيبة طالب مريحة",
+  "study.polite_phrases.bg_1184_a2": "آسف جدا",
+  "study.polite_phrases.bg_1185_a2": "اعذرني للإزعاج",
+  "study.polite_phrases.bg_1188_a2": "يوم سعيد",
+  "study.polite_phrases.bg_1189_a2": "شهية طيبة",
+  "study.polite_phrases.bg_1190_a2": "لا تقلق",
+  "study.polite_phrases.bg_1191_a2": "شكرا من القلب",
+  "study.polite_phrases.bg_1883_a1": "يوم سعيد",
+  "study.polite_phrases.bg_1884_a1": "شكرا من القلب",
+  "study.polite_phrases.bg_1955_a2": "مساء سعيد",
+  "study.polite_phrases.bg_1956_a2": "لا مشكلة",
+  "study.polite_phrases.bg_6276_a2": "أتمنى يوما طيبا",
   "study.polite_phrases.excuse_me": "لو سمحت",
   "study.polite_phrases.good_evening": "مساء الخير",
   "study.polite_phrases.good_morning": "صباح الخير",
@@ -997,6 +1118,26 @@
   "study.school.bg_0494": "ملاحظة دراسية",
   "study.school.bg_0496": "درجة الامتحان",
   "study.school.bg_0497": "مقلمة",
+  "study.school.bg_1044_a1": "مدرسة ابتدائية",
+  "study.school.bg_1045_a1": "معلم الفصل",
+  "study.school.bg_1046_a1": "طالب مجتهد",
+  "study.school.bg_1047_a1": "كتاب مدرسي",
+  "study.school.bg_1048_a1": "دفتر ملاحظات",
+  "study.school.bg_1050_a1": "ممحاة",
+  "study.school.bg_1051_a1": "مدرسة ابتدائية عامة",
+  "study.school.bg_1053_a1": "معلم في الفصل",
+  "study.school.bg_1054_a1": "سبورة بيضاء",
+  "study.school.bg_1122_a2": "قلم رصاص خشبي",
+  "study.school.bg_1124_a2": "مسطرة طالب",
+  "study.school.bg_1125_a2": "طالب شاب مجتهد",
+  "study.school.bg_1126_a2": "امتحان نهائي",
+  "study.school.bg_1127_a2": "مكتبة جامعية",
+  "study.school.bg_1128_a2": "قاموس لغوي",
+  "study.school.bg_1129_a2": "صفحة كتاب",
+  "study.school.bg_1130_a2": "سؤال صعب",
+  "study.school.bg_1131_a2": "إجابة صحيحة",
+  "study.school.bg_1895_a2": "دفتر مدرج",
+  "study.school.bg_1896_a2": "حصة مدرسية",
   "study.school.book": "كتاب",
   "study.school.dictionary": "قاموس",
   "study.school.eraser": "ممحاة",
@@ -1326,6 +1467,11 @@
    "ar": "سخان ماء",
    "en": "water heater",
    "hi": "पानी हीटर"
+  },
+  "home.appliances.bg_0174": {
+   "ar": "موزع",
+   "en": "splitter",
+   "hi": "विभाजक"
   },
   "home.appliances.bg_0175": {
    "ar": "مفتاح ضوء",
@@ -2231,6 +2377,11 @@
    "ar": "مبراة",
    "en": "sharpener",
    "hi": "तेज़ करने वाला"
+  },
+  "home.kitchen.bg_0143": {
+   "ar": "مفرش مائدة",
+   "en": "placemat",
+   "hi": "भोजन चटाई"
   },
   "home.kitchen.bg_0144": {
    "ar": "خزانة مطبخ",
@@ -3961,10 +4112,20 @@
    "en": "garlic",
    "hi": "लहसुन"
   },
+  "life.produce.bg_6000_a2": {
+   "ar": "فلفلة خضراء حلوة",
+   "en": "sweet green pepper",
+   "hi": "मीठी हरी मिर्च"
+  },
   "life.produce.bg_6001_a2": {
    "ar": "باذنجان",
    "en": "eggplant",
    "hi": "बैंगन"
+  },
+  "life.produce.bg_6002_a2": {
+   "ar": "كوسة خضراء صغيرة",
+   "en": "young green zucchini",
+   "hi": "छोटी हरी ज़ुकिनी"
   },
   "life.produce.bg_6003_a2": {
    "ar": "خس",
@@ -4096,6 +4257,11 @@
    "en": "ground cinnamon",
    "hi": "पिसी दालचीनी"
   },
+  "life.spices_grains.bg_0932_a2": {
+   "ar": "عدس بري",
+   "en": "wild lentil",
+   "hi": "जंगली मसूर"
+  },
   "life.spices_grains.bg_0933_a2": {
    "ar": "بذرة سمسم",
    "en": "sesame seed",
@@ -4105,6 +4271,16 @@
    "ar": "برغل ناعم",
    "en": "fine bulgur",
    "hi": "बारीक बुलगुर"
+  },
+  "life.spices_grains.bg_0935_a2": {
+   "ar": "بذور الشوفان",
+   "en": "oat seeds",
+   "hi": "जई बीज"
+  },
+  "life.spices_grains.bg_0936_a2": {
+   "ar": "جذر الزنجبيل",
+   "en": "ginger root",
+   "hi": "अदरक जड़"
   },
   "life.spices_grains.bg_0937_a2": {
    "ar": "مسحوق الكركم",
@@ -4135,6 +4311,11 @@
    "ar": "فلفل حلو مطحون",
    "en": "sweet ground pepper",
    "hi": "मीठी पिसी मिर्च"
+  },
+  "life.spices_grains.bg_1704_a2": {
+   "ar": "فلفل أسود كامل",
+   "en": "whole black pepper",
+   "hi": "पूरा काली मिर्च"
   },
   "life.spices_grains.bg_5942_a1": {
    "ar": "ملح طهي ناعم",
@@ -4176,6 +4357,16 @@
    "en": "dry white beans",
    "hi": "सूखे सफेद सेम"
   },
+  "life.spices_grains.bg_5950_a1": {
+   "ar": "حقول حبوب ذهبية",
+   "en": "golden grain fields",
+   "hi": "सुनहरे अनाज खेत"
+  },
+  "life.spices_grains.bg_5951_a1": {
+   "ar": "بذور بطيخ حلوة",
+   "en": "sweet watermelon seeds",
+   "hi": "मीठे तरबूज बीज"
+  },
   "life.spices_grains.bg_5952_a1": {
    "ar": "أوراق نعناع طازجة",
    "en": "fresh mint leaves",
@@ -4201,6 +4392,11 @@
    "en": "ground cinnamon",
    "hi": "पिसी दालचीनी"
   },
+  "life.spices_grains.bg_6020_a2": {
+   "ar": "عدس بري مجفف",
+   "en": "dried wild lentil",
+   "hi": "सूखी जंगली मसूर"
+  },
   "life.spices_grains.bg_6021_a2": {
    "ar": "بذور سمسم محمصة",
    "en": "roasted sesame seeds",
@@ -4210,6 +4406,11 @@
    "ar": "برغل ناعم",
    "en": "fine bulgur",
    "hi": "बारीक बुलगुर"
+  },
+  "life.spices_grains.bg_6023_a2": {
+   "ar": "شوفان حبوب كاملة",
+   "en": "whole grain oats",
+   "hi": "साबुत अनाज जई"
   },
   "life.spices_grains.bg_6024_a2": {
    "ar": "جذر زنجبيل طازج",
@@ -4235,6 +4436,11 @@
    "ar": "فلفل أحمر مطحون",
    "en": "ground red pepper",
    "hi": "पिसी लाल मिर्च"
+  },
+  "life.spices_grains.bg_6029_a2": {
+   "ar": "فلفل أسود كامل",
+   "en": "whole black pepper",
+   "hi": "पूरा काली मिर्च"
   },
   "study.core_verbs.bg_0406": {
    "ar": "أفعل",
@@ -4326,6 +4532,11 @@
    "en": "know truth",
    "hi": "सच जानना"
   },
+  "study.core_verbs.bg_1160_a2": {
+   "ar": "تعلم لغة جديدة",
+   "en": "learn new language",
+   "hi": "नई भाषा सीखें"
+  },
   "study.core_verbs.bg_1161_a2": {
    "ar": "أدرس بجد",
    "en": "study hard",
@@ -4340,6 +4551,994 @@
    "ar": "أغلق النافذة",
    "en": "close window",
    "hi": "खिड़की बंद करना"
+  },
+  "study.core_verbs.bg_1164_a2": {
+   "ar": "قدم هدية",
+   "en": "give gift",
+   "hi": "उपहार दें"
+  },
+  "study.core_verbs.bg_1165_a2": {
+   "ar": "خذ مواد كيميائية",
+   "en": "take chemicals",
+   "hi": "रसायन लें"
+  },
+  "study.core_verbs.bg_1166_a2": {
+   "ar": "ساعد صديقاً",
+   "en": "help friend",
+   "hi": "मित्र मदद करें"
+  },
+  "study.core_verbs.bg_1167_a2": {
+   "ar": "انتظر الحافلة",
+   "en": "wait for bus",
+   "hi": "बस इंतज़ार करें"
+  },
+  "study.core_verbs.bg_1857_a1": {
+   "ar": "اقرأ صحيفة الصباح",
+   "en": "read morning newspaper",
+   "hi": "सुबह अखबार पढ़ें"
+  },
+  "study.core_verbs.bg_1931_a2": {
+   "ar": "ساعد في المنزل",
+   "en": "help at home",
+   "hi": "घर मदद करें"
+  },
+  "study.core_verbs.bg_1932_a2": {
+   "ar": "تعلم اللغة البلغارية",
+   "en": "learn bulgarian language",
+   "hi": "बुल्गारिया भाषा सीखें"
+  },
+  "study.core_verbs.bg_6256_a2": {
+   "ar": "ساعد في المنزل",
+   "en": "help at home",
+   "hi": "घर मदद करें"
+  },
+  "study.grammar_links.bg_0411": {
+   "ar": "هذا",
+   "en": "this",
+   "hi": "यह"
+  },
+  "study.grammar_links.bg_0412": {
+   "ar": "ذلك",
+   "en": "that",
+   "hi": "वह"
+  },
+  "study.grammar_links.bg_0416": {
+   "ar": "كثير",
+   "en": "many",
+   "hi": "बहुत"
+  },
+  "study.grammar_links.bg_0417": {
+   "ar": "مع",
+   "en": "with",
+   "hi": "साथ"
+  },
+  "study.grammar_links.bg_0471": {
+   "ar": "لأجل",
+   "en": "for",
+   "hi": "लिए"
+  },
+  "study.grammar_links.bg_0472": {
+   "ar": "مثل",
+   "en": "like",
+   "hi": "जैसा"
+  },
+  "study.grammar_links.bg_0473": {
+   "ar": "إذا",
+   "en": "if",
+   "hi": "यदि"
+  },
+  "study.grammar_links.bg_0474": {
+   "ar": "أيضاً",
+   "en": "also",
+   "hi": "भी"
+  },
+  "study.grammar_links.bg_0475": {
+   "ar": "فقط",
+   "en": "only",
+   "hi": "केवल"
+  },
+  "study.grammar_links.bg_0476": {
+   "ar": "قليل",
+   "en": "little",
+   "hi": "कम"
+  },
+  "study.grammar_links.bg_0477": {
+   "ar": "ماذا",
+   "en": "what",
+   "hi": "क्या"
+  },
+  "study.grammar_links.bg_0478": {
+   "ar": "أين",
+   "en": "where",
+   "hi": "कहाँ"
+  },
+  "study.grammar_links.bg_0527": {
+   "ar": "بدلاً",
+   "en": "instead",
+   "hi": "बजाय"
+  },
+  "study.grammar_links.bg_0528": {
+   "ar": "حول",
+   "en": "around",
+   "hi": "चारों"
+  },
+  "study.grammar_links.bg_0529": {
+   "ar": "بدون",
+   "en": "without",
+   "hi": "बिना"
+  },
+  "study.grammar_links.bg_0530": {
+   "ar": "مثال",
+   "en": "for example",
+   "hi": "उदाहरण"
+  },
+  "study.grammar_links.bg_0531": {
+   "ar": "بالطبع",
+   "en": "of course",
+   "hi": "निश्चित"
+  },
+  "study.grammar_links.bg_0532": {
+   "ar": "ربما",
+   "en": "maybe",
+   "hi": "शायद"
+  },
+  "study.grammar_links.bg_0533": {
+   "ar": "خاصة",
+   "en": "especially",
+   "hi": "विशेष"
+  },
+  "study.grammar_links.bg_1096_a1": {
+   "ar": "و",
+   "en": "and",
+   "hi": "और"
+  },
+  "study.grammar_links.bg_1097_a1": {
+   "ar": "أو",
+   "en": "or",
+   "hi": "या"
+  },
+  "study.grammar_links.bg_1098_a1": {
+   "ar": "لكن",
+   "en": "but",
+   "hi": "लेकिन"
+  },
+  "study.grammar_links.bg_1099_a1": {
+   "ar": "لأن",
+   "en": "because",
+   "hi": "क्योंकि"
+  },
+  "study.grammar_links.bg_1100_a1": {
+   "ar": "هذا",
+   "en": "this",
+   "hi": "यह"
+  },
+  "study.grammar_links.bg_1101_a1": {
+   "ar": "ذلك",
+   "en": "that",
+   "hi": "वह"
+  },
+  "study.grammar_links.bg_1102_a1": {
+   "ar": "هنا",
+   "en": "here",
+   "hi": "यहाँ"
+  },
+  "study.grammar_links.bg_1103_a1": {
+   "ar": "هناك",
+   "en": "there",
+   "hi": "वहाँ"
+  },
+  "study.grammar_links.bg_1104_a1": {
+   "ar": "الآن",
+   "en": "now",
+   "hi": "अब"
+  },
+  "study.grammar_links.bg_1105_a1": {
+   "ar": "جدا",
+   "en": "very",
+   "hi": "बहुत"
+  },
+  "study.grammar_links.bg_1106_a1": {
+   "ar": "مع",
+   "en": "with",
+   "hi": "साथ"
+  },
+  "study.grammar_links.bg_1170_a2": {
+   "ar": "قبل ذلك",
+   "en": "before this",
+   "hi": "इससे पहले"
+  },
+  "study.grammar_links.bg_1171_a2": {
+   "ar": "بعد ذلك",
+   "en": "after that",
+   "hi": "उसके बाद"
+  },
+  "study.grammar_links.bg_1172_a2": {
+   "ar": "لهذا الغرض",
+   "en": "for this",
+   "hi": "इसके लिए"
+  },
+  "study.grammar_links.bg_1173_a2": {
+   "ar": "كما في المثال",
+   "en": "as in example",
+   "hi": "उदाहरण की तरह"
+  },
+  "study.grammar_links.bg_1174_a2": {
+   "ar": "إذا",
+   "en": "if",
+   "hi": "अगर"
+  },
+  "study.grammar_links.bg_1175_a2": {
+   "ar": "أيضا",
+   "en": "also",
+   "hi": "भी"
+  },
+  "study.grammar_links.bg_1176_a2": {
+   "ar": "فقط",
+   "en": "only",
+   "hi": "केवल"
+  },
+  "study.grammar_links.bg_1177_a2": {
+   "ar": "قليلاً أقل",
+   "en": "a little less",
+   "hi": "थोड़ा कम"
+  },
+  "study.grammar_links.bg_1178_a2": {
+   "ar": "ماذا",
+   "en": "what",
+   "hi": "क्या"
+  },
+  "study.grammar_links.bg_1179_a2": {
+   "ar": "أين",
+   "en": "where",
+   "hi": "कहाँ"
+  },
+  "study.grammar_links.bg_1870_a1": {
+   "ar": "قريب منا",
+   "en": "close to us",
+   "hi": "हमारे करीब"
+  },
+  "study.grammar_links.bg_1871_a1": {
+   "ar": "صباحاً مبكراً",
+   "en": "early morning",
+   "hi": "सुबह जल्दी"
+  },
+  "study.grammar_links.bg_1943_a2": {
+   "ar": "تقريباً دائماً",
+   "en": "almost always",
+   "hi": "लगभग हमेशा"
+  },
+  "study.grammar_links.bg_1944_a2": {
+   "ar": "واضح تماماً",
+   "en": "completely clear",
+   "hi": "पूरी तरह स्पष्ट"
+  },
+  "study.numbers_time.bg_0386": {
+   "ar": "اثنان",
+   "en": "two",
+   "hi": "दो"
+  },
+  "study.numbers_time.bg_0387": {
+   "ar": "ثلاثة",
+   "en": "three",
+   "hi": "तीन"
+  },
+  "study.numbers_time.bg_0388": {
+   "ar": "أربعة",
+   "en": "four",
+   "hi": "चार"
+  },
+  "study.numbers_time.bg_0389": {
+   "ar": "خمسة",
+   "en": "five",
+   "hi": "पांच"
+  },
+  "study.numbers_time.bg_0449": {
+   "ar": "ستة",
+   "en": "six",
+   "hi": "छह"
+  },
+  "study.numbers_time.bg_0450": {
+   "ar": "سبعة",
+   "en": "seven",
+   "hi": "सात"
+  },
+  "study.numbers_time.bg_0451": {
+   "ar": "ثمانية",
+   "en": "eight",
+   "hi": "आठ"
+  },
+  "study.numbers_time.bg_0452": {
+   "ar": "تسعة",
+   "en": "nine",
+   "hi": "नौ"
+  },
+  "study.numbers_time.bg_0453": {
+   "ar": "مئة",
+   "en": "hundred",
+   "hi": "सौ"
+  },
+  "study.numbers_time.bg_0511": {
+   "ar": "اجتماع مجدول",
+   "en": "scheduled meeting",
+   "hi": "निर्धारित बैठक"
+  },
+  "study.numbers_time.bg_0512": {
+   "ar": "عطلة نهاية الأسبوع",
+   "en": "weekend",
+   "hi": "सप्ताहांत"
+  },
+  "study.numbers_time.bg_0513": {
+   "ar": "دائماً",
+   "en": "always",
+   "hi": "हमेशा"
+  },
+  "study.numbers_time.bg_0514": {
+   "ar": "أحياناً",
+   "en": "sometimes",
+   "hi": "कभी कभी"
+  },
+  "study.numbers_time.bg_0515": {
+   "ar": "مبكراً",
+   "en": "early",
+   "hi": "जल्दी"
+  },
+  "study.numbers_time.bg_1070_a1": {
+   "ar": "رقم واحد",
+   "en": "digit one",
+   "hi": "अंक एक"
+  },
+  "study.numbers_time.bg_1071_a1": {
+   "ar": "رقم اثنان",
+   "en": "digit two",
+   "hi": "अंक दो"
+  },
+  "study.numbers_time.bg_1072_a1": {
+   "ar": "رقم ثلاثة",
+   "en": "digit three",
+   "hi": "अंक तीन"
+  },
+  "study.numbers_time.bg_1073_a1": {
+   "ar": "رقم أربعة",
+   "en": "digit four",
+   "hi": "अंक चार"
+  },
+  "study.numbers_time.bg_1074_a1": {
+   "ar": "رقم خمسة",
+   "en": "digit five",
+   "hi": "अंक पांच"
+  },
+  "study.numbers_time.bg_1076_a1": {
+   "ar": "يوم عمل",
+   "en": "working day",
+   "hi": "कार्य दिवस"
+  },
+  "study.numbers_time.bg_1077_a1": {
+   "ar": "ساعة كاملة",
+   "en": "full hour",
+   "hi": "पूरा घंटा"
+  },
+  "study.numbers_time.bg_1078_a1": {
+   "ar": "اليوم بالضبط",
+   "en": "exactly today",
+   "hi": "आज ही"
+  },
+  "study.numbers_time.bg_1079_a1": {
+   "ar": "غداً بالفعل",
+   "en": "already tomorrow",
+   "hi": "कल ही"
+  },
+  "study.numbers_time.bg_1080_a1": {
+   "ar": "أمس بالفعل",
+   "en": "already yesterday",
+   "hi": "कल ही"
+  },
+  "study.numbers_time.bg_1146_a2": {
+   "ar": "رقم ستة",
+   "en": "digit six",
+   "hi": "अंक छह"
+  },
+  "study.numbers_time.bg_1147_a2": {
+   "ar": "رقم سبعة",
+   "en": "digit seven",
+   "hi": "अंक सात"
+  },
+  "study.numbers_time.bg_1148_a2": {
+   "ar": "رقم ثمانية",
+   "en": "digit eight",
+   "hi": "अंक आठ"
+  },
+  "study.numbers_time.bg_1149_a2": {
+   "ar": "رقم تسعة",
+   "en": "digit nine",
+   "hi": "अंक नौ"
+  },
+  "study.numbers_time.bg_1151_a2": {
+   "ar": "أسبوع كامل",
+   "en": "whole week",
+   "hi": "पूरा सप्ताह"
+  },
+  "study.numbers_time.bg_1152_a2": {
+   "ar": "شهر كامل",
+   "en": "whole month",
+   "hi": "पूरा महीना"
+  },
+  "study.numbers_time.bg_1153_a2": {
+   "ar": "سنة كاملة",
+   "en": "whole year",
+   "hi": "पूरा साल"
+  },
+  "study.numbers_time.bg_1154_a2": {
+   "ar": "دقيقة واحدة",
+   "en": "one minute",
+   "hi": "एक मिनट"
+  },
+  "study.numbers_time.bg_1155_a2": {
+   "ar": "وقت الصباح",
+   "en": "morning time",
+   "hi": "सुबह का समय"
+  },
+  "study.numbers_time.bg_1844_a1": {
+   "ar": "ساعة الصباح الباكر",
+   "en": "early morning",
+   "hi": "सुबह जल्दी"
+  },
+  "study.numbers_time.bg_1845_a1": {
+   "ar": "يوم راحة",
+   "en": "day off",
+   "hi": "छुट्टी का दिन"
+  },
+  "study.numbers_time.bg_6158_a1": {
+   "ar": "الرقم الأول واحد",
+   "en": "first number one",
+   "hi": "पहली संख्या एक"
+  },
+  "study.numbers_time.bg_6159_a1": {
+   "ar": "الرقم الثاني اثنان",
+   "en": "second number two",
+   "hi": "दूसरी संख्या दो"
+  },
+  "study.numbers_time.bg_6160_a1": {
+   "ar": "الرقم الثالث ثلاثة",
+   "en": "third number three",
+   "hi": "तीसरी संख्या तीन"
+  },
+  "study.numbers_time.bg_6161_a1": {
+   "ar": "الرقم الرابع أربعة",
+   "en": "fourth number four",
+   "hi": "चौथी संख्या चार"
+  },
+  "study.numbers_time.bg_6162_a1": {
+   "ar": "الرقم الخامس خمسة",
+   "en": "fifth number five",
+   "hi": "पांचवीं संख्या पांच"
+  },
+  "study.numbers_time.bg_6163_a1": {
+   "ar": "الرقم العاشر عشرة",
+   "en": "tenth number ten",
+   "hi": "दसवीं संख्या दस"
+  },
+  "study.numbers_time.bg_6234_a2": {
+   "ar": "الرقم السادس ستة",
+   "en": "sixth number six",
+   "hi": "छठी संख्या छह"
+  },
+  "study.numbers_time.bg_6235_a2": {
+   "ar": "السابع",
+   "en": "seventh",
+   "hi": "सातवाँ"
+  },
+  "study.numbers_time.bg_6236_a2": {
+   "ar": "الثامن",
+   "en": "eighth",
+   "hi": "आठवाँ"
+  },
+  "study.numbers_time.bg_6237_a2": {
+   "ar": "التاسع",
+   "en": "ninth",
+   "hi": "नौवाँ"
+  },
+  "study.office_tech.bg_0378": {
+   "ar": "ماوس الحاسوب",
+   "en": "computer mouse",
+   "hi": "कंप्यूटर माउस"
+  },
+  "study.office_tech.bg_0380": {
+   "ar": "مكتب",
+   "en": "office",
+   "hi": "ऑफिस"
+  },
+  "study.office_tech.bg_0381": {
+   "ar": "ملف",
+   "en": "file",
+   "hi": "फाइल"
+  },
+  "study.office_tech.bg_0445": {
+   "ar": "كلمة مرور",
+   "en": "password",
+   "hi": "पासवर्ड"
+  },
+  "study.office_tech.bg_0447": {
+   "ar": "تطبيق",
+   "en": "app",
+   "hi": "ऐप"
+  },
+  "study.office_tech.bg_0498": {
+   "ar": "مستند",
+   "en": "document",
+   "hi": "दस्तावेज"
+  },
+  "study.office_tech.bg_0499": {
+   "ar": "اجتماع",
+   "en": "meeting",
+   "hi": "मीटिंग"
+  },
+  "study.office_tech.bg_0500": {
+   "ar": "مشروع",
+   "en": "project",
+   "hi": "प्रोजेक्ट"
+  },
+  "study.office_tech.bg_0501": {
+   "ar": "تقرير",
+   "en": "report",
+   "hi": "रिपोर्ट"
+  },
+  "study.office_tech.bg_0502": {
+   "ar": "نسخة احتياطية",
+   "en": "backup",
+   "hi": "बैकअप"
+  },
+  "study.office_tech.bg_0503": {
+   "ar": "تحديث",
+   "en": "update",
+   "hi": "अपडेट"
+  },
+  "study.office_tech.bg_0506": {
+   "ar": "ماسح ضوئي",
+   "en": "scanner",
+   "hi": "स्कैनर"
+  },
+  "study.office_tech.bg_1057_a1": {
+   "ar": "كمبيوتر مكتبي",
+   "en": "desktop computer",
+   "hi": "डेस्कटॉप कंप्यूटर"
+  },
+  "study.office_tech.bg_1058_a1": {
+   "ar": "هاتف محمول",
+   "en": "mobile phone",
+   "hi": "मोबाइल फोन"
+  },
+  "study.office_tech.bg_1059_a1": {
+   "ar": "شاشة المراقب",
+   "en": "monitor screen",
+   "hi": "मॉनिटर स्क्रीन"
+  },
+  "study.office_tech.bg_1060_a1": {
+   "ar": "لوحة مفاتيح لاسلكية",
+   "en": "wireless keyboard",
+   "hi": "वायरलेस कीबोर्ड"
+  },
+  "study.office_tech.bg_1061_a1": {
+   "ar": "ماوس لاسلكي",
+   "en": "wireless mouse",
+   "hi": "वायरलेस माउस"
+  },
+  "study.office_tech.bg_1062_a1": {
+   "ar": "شبكة الإنترنت",
+   "en": "internet network",
+   "hi": "इंटरनेट नेटवर्क"
+  },
+  "study.office_tech.bg_1063_a1": {
+   "ar": "مكتب الإدارة",
+   "en": "admin office",
+   "hi": "एडमिन ऑफिस"
+  },
+  "study.office_tech.bg_1064_a1": {
+   "ar": "ملف نصي",
+   "en": "text file",
+   "hi": "टेक्स्ट फाइल"
+  },
+  "study.office_tech.bg_1065_a1": {
+   "ar": "رسالة نصية",
+   "en": "text message",
+   "hi": "टेक्स्ट मैसेज"
+  },
+  "study.office_tech.bg_1066_a1": {
+   "ar": "ورقة بيضاء",
+   "en": "white paper sheet",
+   "hi": "सफेद कागज"
+  },
+  "study.office_tech.bg_1067_a1": {
+   "ar": "طابعة ليزر",
+   "en": "laser printer",
+   "hi": "लेजर प्रिंटर"
+  },
+  "study.office_tech.bg_1134_a2": {
+   "ar": "كمبيوتر محمول خفيف",
+   "en": "light portable laptop",
+   "hi": "हल्का पोर्टेबल लैपटॉप"
+  },
+  "study.office_tech.bg_1135_a2": {
+   "ar": "جهاز لوحي رقمي",
+   "en": "digital tablet",
+   "hi": "डिजिटल टैबलेट"
+  },
+  "study.office_tech.bg_1136_a2": {
+   "ar": "شاحن سريع",
+   "en": "fast charger",
+   "hi": "फास्ट चार्जर"
+  },
+  "study.office_tech.bg_1137_a2": {
+   "en": "rechargeable battery",
+   "hi": "रिचार्जेबल बैटरी"
+  },
+  "study.office_tech.bg_1138_a2": {
+   "ar": "سماعات أذن",
+   "en": "earphones",
+   "hi": "ईयरफोन"
+  },
+  "study.office_tech.bg_1139_a2": {
+   "ar": "كاميرا رقمية",
+   "en": "digital camera",
+   "hi": "डिजिटल कैमरा"
+  },
+  "study.office_tech.bg_1140_a2": {
+   "ar": "كلمة مرور قوية",
+   "en": "strong password",
+   "hi": "मजबूत पासवर्ड"
+  },
+  "study.office_tech.bg_1141_a2": {
+   "ar": "مجلد به مستندات",
+   "en": "folder with documents",
+   "hi": "दस्तावेजों वाला फोल्डर"
+  },
+  "study.office_tech.bg_1142_a2": {
+   "ar": "تطبيق محمول",
+   "en": "mobile app",
+   "hi": "मोबाइल ऐप"
+  },
+  "study.office_tech.bg_1143_a2": {
+   "ar": "بريد إلكتروني",
+   "en": "email",
+   "hi": "ईमेल"
+  },
+  "study.office_tech.bg_1831_a1": {
+   "ar": "مكتب مريح",
+   "en": "comfortable desk",
+   "hi": "आरामदायक डेस्क"
+  },
+  "study.office_tech.bg_1907_a2": {
+   "en": "secure personal password",
+   "hi": "सुरक्षित व्यक्तिगत पासवर्ड"
+  },
+  "study.office_tech.bg_1908_a2": {
+   "ar": "اتصال شبكة سريع",
+   "en": "fast network connection",
+   "hi": "तेज नेटवर्क कनेक्शन"
+  },
+  "study.polite_phrases.bg_0427": {
+   "ar": "مع السلامة",
+   "en": "goodbye",
+   "hi": "अलविदा"
+  },
+  "study.polite_phrases.bg_0428": {
+   "ar": "أهلاً بك",
+   "en": "welcome",
+   "hi": "स्वागत"
+  },
+  "study.polite_phrases.bg_0480": {
+   "ar": "بخير شكراً",
+   "en": "fine thanks",
+   "hi": "ठीक धन्यवाद"
+  },
+  "study.polite_phrases.bg_0481": {
+   "ar": "آسف",
+   "en": "sorry",
+   "hi": "माफ़ करें"
+  },
+  "study.polite_phrases.bg_0486": {
+   "ar": "شهية طيبة",
+   "en": "bon appétit"
+  },
+  "study.polite_phrases.bg_0487": {
+   "ar": "لا مشكلة",
+   "en": "no problem",
+   "hi": "कोई समस्या नहीं"
+  },
+  "study.polite_phrases.bg_0535": {
+   "ar": "لم أفهم",
+   "en": "i didn't understand"
+  },
+  "study.polite_phrases.bg_0536": {
+   "ar": "هل يمكنك التكرار",
+   "en": "can you repeat"
+  },
+  "study.polite_phrases.bg_0538": {
+   "ar": "نجاح في التعلم",
+   "en": "success in learning",
+   "hi": "सीखने में सफलता"
+  },
+  "study.polite_phrases.bg_0540": {
+   "ar": "بسرور كبير",
+   "en": "with great pleasure"
+  },
+  "study.polite_phrases.bg_0541": {
+   "ar": "شفاء عاجل",
+   "en": "get well soon"
+  },
+  "study.polite_phrases.bg_0542": {
+   "ar": "أحسنت عمل رائع",
+   "en": "bravo great job",
+   "hi": "शाबाश बढ़िया काम"
+  },
+  "study.polite_phrases.bg_1109_a1": {
+   "ar": "مرحباً صديقي",
+   "en": "hello friend",
+   "hi": "नमस्ते दोस्त"
+  },
+  "study.polite_phrases.bg_1110_a1": {
+   "ar": "صباح الخير للجميع",
+   "en": "good morning everyone",
+   "hi": "सुप्रभात सबको"
+  },
+  "study.polite_phrases.bg_1111_a1": {
+   "ar": "مساء الخير",
+   "en": "good evening",
+   "hi": "शुभ संध्या"
+  },
+  "study.polite_phrases.bg_1112_a1": {
+   "ar": "تصبحون على خير",
+   "en": "good night everyone",
+   "hi": "शुभ रात्रि सबको"
+  },
+  "study.polite_phrases.bg_1113_a1": {
+   "ar": "شكرا جزيلا",
+   "en": "thanks a lot",
+   "hi": "बहुत धन्यवाद"
+  },
+  "study.polite_phrases.bg_1114_a1": {
+   "ar": "عفوا",
+   "en": "you are welcome",
+   "hi": "कोई बात नहीं"
+  },
+  "study.polite_phrases.bg_1115_a1": {
+   "ar": "من فضلك ساعدني",
+   "en": "please help me",
+   "hi": "कृपया मदद करो"
+  },
+  "study.polite_phrases.bg_1116_a1": {
+   "ar": "نعم صحيح تماما",
+   "en": "yes absolutely correct",
+   "hi": "हाँ बिल्कुल सही"
+  },
+  "study.polite_phrases.bg_1118_a1": {
+   "ar": "مع السلامة قريبا",
+   "en": "bye see soon",
+   "hi": "अलविदा जल्द मिलते"
+  },
+  "study.polite_phrases.bg_1119_a1": {
+   "ar": "أهلا بالجميع",
+   "en": "welcome everyone",
+   "hi": "सबका स्वागत"
+  },
+  "study.polite_phrases.bg_1182_a2": {
+   "ar": "كيف حالك اليوم",
+   "en": "how are you",
+   "hi": "आप कैसे हैं"
+  },
+  "study.polite_phrases.bg_1183_a2": {
+   "ar": "حقيبة طالب مريحة",
+   "en": "student comfortable backpack",
+   "hi": "छात्र आरामदायक बैग"
+  },
+  "study.polite_phrases.bg_1184_a2": {
+   "ar": "آسف جدا",
+   "en": "very sorry",
+   "hi": "बहुत खेद"
+  },
+  "study.polite_phrases.bg_1185_a2": {
+   "ar": "اعذرني للإزعاج",
+   "en": "excuse me inconvenience",
+   "hi": "क्षमा करें असुविधा"
+  },
+  "study.polite_phrases.bg_1188_a2": {
+   "ar": "يوم سعيد",
+   "en": "have nice day",
+   "hi": "अच्छा दिन हो"
+  },
+  "study.polite_phrases.bg_1189_a2": {
+   "ar": "شهية طيبة",
+   "en": "bon appetit friend",
+   "hi": "भोजन का आनंद"
+  },
+  "study.polite_phrases.bg_1190_a2": {
+   "ar": "لا تقلق",
+   "en": "don't worry",
+   "hi": "चिंता न करें"
+  },
+  "study.polite_phrases.bg_1191_a2": {
+   "ar": "شكرا من القلب",
+   "en": "thank you heart",
+   "hi": "दिल से धन्यवाद"
+  },
+  "study.polite_phrases.bg_1883_a1": {
+   "ar": "يوم سعيد",
+   "en": "have nice day",
+   "hi": "अच्छा दिन हो"
+  },
+  "study.polite_phrases.bg_1884_a1": {
+   "ar": "شكرا من القلب",
+   "en": "heartfelt thanks all",
+   "hi": "दिल से धन्यवाद"
+  },
+  "study.polite_phrases.bg_1955_a2": {
+   "ar": "مساء سعيد",
+   "en": "wish nice evening",
+   "hi": "अच्छी शाम हो"
+  },
+  "study.polite_phrases.bg_1956_a2": {
+   "ar": "لا مشكلة",
+   "en": "no problem",
+   "hi": "कोई समस्या नहीं"
+  },
+  "study.polite_phrases.bg_6276_a2": {
+   "ar": "أتمنى يوما طيبا",
+   "en": "wish pleasant day",
+   "hi": "सुखद दिन"
+  },
+  "study.school.bg_0370": {
+   "ar": "فصل دراسي",
+   "en": "classroom",
+   "hi": "कक्षा"
+  },
+  "study.school.bg_0372": {
+   "ar": "حقيبة مدرسية",
+   "en": "school backpack",
+   "hi": "स्कूल बैग"
+  },
+  "study.school.bg_0434": {
+   "ar": "مكتبة عامة",
+   "en": "public library",
+   "hi": "सार्वजनिक पुस्तकालय"
+  },
+  "study.school.bg_0437": {
+   "ar": "سؤال",
+   "en": "question",
+   "hi": "प्रश्न"
+  },
+  "study.school.bg_0438": {
+   "ar": "إجابة",
+   "en": "answer",
+   "hi": "उत्तर"
+  },
+  "study.school.bg_0491": {
+   "ar": "منهج دراسي",
+   "en": "curriculum",
+   "hi": "पाठ्यक्रम"
+  },
+  "study.school.bg_0492": {
+   "ar": "شهادة",
+   "en": "diploma",
+   "hi": "डिप्लोमा"
+  },
+  "study.school.bg_0493": {
+   "ar": "استراحة",
+   "en": "break",
+   "hi": "अंतराल"
+  },
+  "study.school.bg_0494": {
+   "ar": "ملاحظة",
+   "en": "note",
+   "hi": "नोट"
+  },
+  "study.school.bg_0496": {
+   "ar": "درجة",
+   "en": "grade",
+   "hi": "ग्रेड"
+  },
+  "study.school.bg_0497": {
+   "ar": "علبة أقلام",
+   "en": "pencil case",
+   "hi": "पेंसिल बॉक्स"
+  },
+  "study.school.bg_1044_a1": {
+   "ar": "مدرسة ابتدائية",
+   "en": "primary school",
+   "hi": "प्राथमिक विद्यालय"
+  },
+  "study.school.bg_1045_a1": {
+   "ar": "معلم الفصل",
+   "en": "class teacher",
+   "hi": "कक्षा शिक्षक"
+  },
+  "study.school.bg_1046_a1": {
+   "ar": "طالب مجتهد",
+   "en": "diligent student",
+   "hi": "मेहनती छात्र"
+  },
+  "study.school.bg_1047_a1": {
+   "ar": "كتاب مدرسي",
+   "en": "textbook",
+   "hi": "पाठ्यपुस्तक"
+  },
+  "study.school.bg_1048_a1": {
+   "ar": "دفتر ملاحظات",
+   "en": "notebook",
+   "hi": "नोटबुक"
+  },
+  "study.school.bg_1050_a1": {
+   "ar": "ممحاة",
+   "en": "eraser",
+   "hi": "इरेज़र"
+  },
+  "study.school.bg_1051_a1": {
+   "ar": "مدرسة ابتدائية عامة",
+   "en": "primary public school",
+   "hi": "प्राथमिक सार्वजनिक विद्यालय"
+  },
+  "study.school.bg_1053_a1": {
+   "ar": "معلم في الفصل",
+   "en": "teacher in classroom",
+   "hi": "कक्षा में शिक्षक"
+  },
+  "study.school.bg_1054_a1": {
+   "ar": "سبورة بيضاء",
+   "en": "whiteboard",
+   "hi": "व्हाइटबोर्ड"
+  },
+  "study.school.bg_1122_a2": {
+   "ar": "قلم رصاص خشبي",
+   "en": "wooden pencil",
+   "hi": "लकड़ी की पेंसिल"
+  },
+  "study.school.bg_1124_a2": {
+   "ar": "مسطرة طالب",
+   "en": "student ruler",
+   "hi": "छात्र स्केल"
+  },
+  "study.school.bg_1125_a2": {
+   "ar": "طالب شاب مجتهد",
+   "en": "diligent young student",
+   "hi": "मेहनती युवा छात्र"
+  },
+  "study.school.bg_1126_a2": {
+   "ar": "امتحان نهائي",
+   "en": "final exam",
+   "hi": "अंतिम परीक्षा"
+  },
+  "study.school.bg_1127_a2": {
+   "ar": "مكتبة جامعية",
+   "en": "university library",
+   "hi": "विश्वविद्यालय पुस्तकालय"
+  },
+  "study.school.bg_1128_a2": {
+   "ar": "قاموس لغوي",
+   "en": "language dictionary",
+   "hi": "भाषा शब्दकोश"
+  },
+  "study.school.bg_1129_a2": {
+   "ar": "صفحة كتاب",
+   "en": "book page",
+   "hi": "किताब का पन्ना"
+  },
+  "study.school.bg_1130_a2": {
+   "ar": "سؤال صعب",
+   "en": "difficult question",
+   "hi": "कठिन प्रश्न"
+  },
+  "study.school.bg_1131_a2": {
+   "ar": "إجابة صحيحة",
+   "en": "correct answer",
+   "hi": "सही उत्तर"
+  },
+  "study.school.bg_1895_a2": {
+   "ar": "دفتر مدرج",
+   "en": "lined notebook",
+   "hi": "लाइनदार नोटबुक"
+  },
+  "study.school.bg_1896_a2": {
+   "ar": "حصة مدرسية",
+   "en": "school lesson",
+   "hi": "स्कूल पाठ"
   }
  },
  "items": {
@@ -17546,6 +18745,7 @@
   "life.produce": "Плодове и зеленчуци",
   "life.relationships": "Роднини и отношения",
   "life.restaurant": "Ресторант и ястия",
+  "life.senses": "Чувства",
   "life.shopping": "Покупки и пари",
   "life.spices_grains": "Подправки и зърна",
   "life.sweets_snacks": "Сладкиши и закуски",
