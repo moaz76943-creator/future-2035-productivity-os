@@ -1,0 +1,1384 @@
+{
+ "version": 1,
+ "groups": [
+  {
+   "id": "basics",
+   "en": "Basics & Phrases",
+   "emoji": "👋",
+   "sections": [
+    {
+     "id": "greet",
+     "en": "Greetings & manners",
+     "emoji": "🤝",
+     "leaves": [
+      {
+       "id": "greetings",
+       "en": "Greetings",
+       "emoji": "👋",
+       "n": 44
+      },
+      {
+       "id": "thanks_sorry",
+       "en": "Thanks & sorry",
+       "emoji": "🙏",
+       "n": 21
+      },
+      {
+       "id": "etiquette",
+       "en": "Etiquette",
+       "emoji": "🎩",
+       "n": 20
+      },
+      {
+       "id": "manner_traits",
+       "en": "Polite character",
+       "emoji": "😊",
+       "n": 20
+      },
+      {
+       "id": "talk_verbs",
+       "en": "Speaking politely",
+       "emoji": "💬",
+       "n": 10
+      }
+     ]
+    },
+    {
+     "id": "polite",
+     "en": "Polite phrases",
+     "emoji": "💌",
+     "leaves": [
+      {
+       "id": "polite_thanks",
+       "en": "Thanking",
+       "emoji": "🌸",
+       "n": 23
+      },
+      {
+       "id": "polite_requests",
+       "en": "Asking kindly",
+       "emoji": "🙋",
+       "n": 30
+      },
+      {
+       "id": "polite_closings",
+       "en": "Wishes & closings",
+       "emoji": "✉️",
+       "n": 20
+      },
+      {
+       "id": "polite_replies",
+       "en": "Answers & apologies",
+       "emoji": "💭",
+       "n": 27
+      }
+     ]
+    },
+    {
+     "id": "asking",
+     "en": "Questions & pronouns",
+     "emoji": "❓",
+     "leaves": [
+      {
+       "id": "question_words",
+       "en": "Question words",
+       "emoji": "❓",
+       "n": 24
+      },
+      {
+       "id": "pronouns",
+       "en": "Pronouns",
+       "emoji": "👤",
+       "n": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "en": "Time & Numbers",
+   "emoji": "⏰",
+   "sections": [
+    {
+     "id": "numbers",
+     "en": "Numbers",
+     "emoji": "🔢",
+     "leaves": [
+      {
+       "id": "numbers_basic",
+       "en": "Counting",
+       "emoji": "🔢",
+       "n": 23
+      },
+      {
+       "id": "numbers_math_words",
+       "en": "Amounts & statistics",
+       "emoji": "📊",
+       "n": 11
+      }
+     ]
+    },
+    {
+     "id": "calendar",
+     "en": "Calendar",
+     "emoji": "📅",
+     "leaves": [
+      {
+       "id": "months",
+       "en": "Months",
+       "emoji": "🗓️",
+       "n": 12
+      },
+      {
+       "id": "weekdays",
+       "en": "Days & weeks",
+       "emoji": "📆",
+       "n": 20
+      },
+      {
+       "id": "seasons_events",
+       "en": "Seasons & holidays",
+       "emoji": "🌸",
+       "n": 16
+      },
+      {
+       "id": "day_parts",
+       "en": "Parts of the day",
+       "emoji": "🌅",
+       "n": 13
+      }
+     ]
+    },
+    {
+     "id": "time_words",
+     "en": "Time words",
+     "emoji": "⌛",
+     "leaves": [
+      {
+       "id": "time_periods",
+       "en": "Periods of time",
+       "emoji": "⏳",
+       "n": 39
+      },
+      {
+       "id": "time_flow",
+       "en": "Timing & schedule",
+       "emoji": "🕰️",
+       "n": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "en": "Home",
+   "emoji": "🏠",
+   "sections": [
+    {
+     "id": "rooms",
+     "en": "Rooms",
+     "emoji": "🚪",
+     "leaves": [
+      {
+       "id": "house_rooms",
+       "en": "Parts of the house",
+       "emoji": "🏠",
+       "n": 47
+      },
+      {
+       "id": "doors_windows",
+       "en": "Doors & windows",
+       "emoji": "🚪",
+       "n": 32
+      }
+     ]
+    },
+    {
+     "id": "living",
+     "en": "Living room",
+     "emoji": "🛋️",
+     "leaves": [
+      {
+       "id": "living_room",
+       "en": "Living room",
+       "emoji": "🛋️",
+       "n": 38
+      },
+      {
+       "id": "decor_light",
+       "en": "Decor & light",
+       "emoji": "💡",
+       "n": 31
+      }
+     ]
+    },
+    {
+     "id": "bedroom",
+     "en": "Bedroom",
+     "emoji": "🛏️",
+     "leaves": [
+      {
+       "id": "bedroom",
+       "en": "Bedroom",
+       "emoji": "🛏️",
+       "n": 33
+      },
+      {
+       "id": "bedding_laundry",
+       "en": "Bedding & laundry",
+       "emoji": "🧺",
+       "n": 34
+      }
+     ]
+    },
+    {
+     "id": "bathroom",
+     "en": "Bathroom",
+     "emoji": "🛁",
+     "leaves": [
+      {
+       "id": "bathroom",
+       "en": "Bathroom",
+       "emoji": "🛁",
+       "n": 36
+      }
+     ]
+    },
+    {
+     "id": "kitchen",
+     "en": "Kitchen",
+     "emoji": "🍳",
+     "leaves": [
+      {
+       "id": "kitchen_dishes",
+       "en": "Kitchen & table",
+       "emoji": "🍽️",
+       "n": 45
+      },
+      {
+       "id": "cooking_tools",
+       "en": "Cooking tools",
+       "emoji": "🥘",
+       "n": 37
+      },
+      {
+       "id": "kitchen_appliances",
+       "en": "Kitchen appliances",
+       "emoji": "🔌",
+       "n": 41
+      }
+     ]
+    },
+    {
+     "id": "furniture",
+     "en": "Furniture",
+     "emoji": "🪑",
+     "leaves": [
+      {
+       "id": "furniture",
+       "en": "Furniture",
+       "emoji": "🪑",
+       "n": 43
+      }
+     ]
+    },
+    {
+     "id": "devices",
+     "en": "Devices",
+     "emoji": "📱",
+     "leaves": [
+      {
+       "id": "devices_gadgets",
+       "en": "Gadgets & computers",
+       "emoji": "💻",
+       "n": 36
+      },
+      {
+       "id": "devices_power",
+       "en": "Power & home devices",
+       "emoji": "🔋",
+       "n": 24
+      }
+     ]
+    },
+    {
+     "id": "garden_tools",
+     "en": "Garden, cleaning & tools",
+     "emoji": "🧰",
+     "leaves": [
+      {
+       "id": "garden_clean",
+       "en": "Garden & cleaning",
+       "emoji": "🧹",
+       "n": 39
+      },
+      {
+       "id": "tools_hand",
+       "en": "Hand tools",
+       "emoji": "🔧",
+       "n": 24
+      },
+      {
+       "id": "tools_repair",
+       "en": "Repair & paint",
+       "emoji": "🎨",
+       "n": 26
+      }
+     ]
+    },
+    {
+     "id": "colors",
+     "en": "Colors",
+     "emoji": "🎨",
+     "leaves": [
+      {
+       "id": "colors_basic",
+       "en": "Basic colors",
+       "emoji": "🌈",
+       "n": 24
+      },
+      {
+       "id": "colors_warm",
+       "en": "Warm shades",
+       "emoji": "🍂",
+       "n": 31
+      },
+      {
+       "id": "colors_cool",
+       "en": "Cool shades",
+       "emoji": "🌊",
+       "n": 27
+      },
+      {
+       "id": "colors_gems",
+       "en": "Light & shiny",
+       "emoji": "💎",
+       "n": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "en": "Food & Drink",
+   "emoji": "🍽️",
+   "sections": [
+    {
+     "id": "produce",
+     "en": "Fruit & vegetables",
+     "emoji": "🍎",
+     "leaves": [
+      {
+       "id": "fruits",
+       "en": "Fruits",
+       "emoji": "🍎",
+       "n": 34
+      },
+      {
+       "id": "vegetables",
+       "en": "Vegetables",
+       "emoji": "🥕",
+       "n": 38
+      }
+     ]
+    },
+    {
+     "id": "pantry",
+     "en": "Spices & grains",
+     "emoji": "🌾",
+     "leaves": [
+      {
+       "id": "spices",
+       "en": "Spices & herbs",
+       "emoji": "🌿",
+       "n": 27
+      },
+      {
+       "id": "grains_pantry",
+       "en": "Grains & pantry",
+       "emoji": "🍚",
+       "n": 31
+      }
+     ]
+    },
+    {
+     "id": "dairy_bakery",
+     "en": "Dairy & bakery",
+     "emoji": "🥐",
+     "leaves": [
+      {
+       "id": "dairy_eggs",
+       "en": "Dairy & eggs",
+       "emoji": "🧀",
+       "n": 23
+      },
+      {
+       "id": "bakery",
+       "en": "Bread & bakery",
+       "emoji": "🥖",
+       "n": 31
+      }
+     ]
+    },
+    {
+     "id": "meat_sweets",
+     "en": "Meat, fish & sweets",
+     "emoji": "🍗",
+     "leaves": [
+      {
+       "id": "meat_fish",
+       "en": "Meat & fish",
+       "emoji": "🍗",
+       "n": 46
+      },
+      {
+       "id": "sweets_snacks",
+       "en": "Sweets & snacks",
+       "emoji": "🍰",
+       "n": 43
+      }
+     ]
+    },
+    {
+     "id": "drinks",
+     "en": "Drinks",
+     "emoji": "🥤",
+     "leaves": [
+      {
+       "id": "drinks_hot",
+       "en": "Tea & coffee",
+       "emoji": "☕",
+       "n": 18
+      },
+      {
+       "id": "drinks_cold",
+       "en": "Cold drinks & water",
+       "emoji": "🥤",
+       "n": 37
+      }
+     ]
+    },
+    {
+     "id": "cooking",
+     "en": "Cooking",
+     "emoji": "👩‍🍳",
+     "leaves": [
+      {
+       "id": "cooking_methods",
+       "en": "Cooking methods",
+       "emoji": "🔥",
+       "n": 40
+      },
+      {
+       "id": "food_ingredients",
+       "en": "Everyday foods",
+       "emoji": "🥗",
+       "n": 57
+      },
+      {
+       "id": "food_cooking",
+       "en": "Recipes & preparation",
+       "emoji": "📖",
+       "n": 24
+      },
+      {
+       "id": "food_taste",
+       "en": "Taste & flavor",
+       "emoji": "👅",
+       "n": 19
+      }
+     ]
+    },
+    {
+     "id": "restaurant",
+     "en": "Restaurant",
+     "emoji": "🍴",
+     "leaves": [
+      {
+       "id": "restaurant_order",
+       "en": "Ordering",
+       "emoji": "🧾",
+       "n": 31
+      },
+      {
+       "id": "restaurant_table",
+       "en": "Table & cutlery",
+       "emoji": "🥄",
+       "n": 13
+      },
+      {
+       "id": "restaurant_requests",
+       "en": "Wishes & taste",
+       "emoji": "😋",
+       "n": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "en": "Body & Health",
+   "emoji": "🩺",
+   "sections": [
+    {
+     "id": "body_parts",
+     "en": "The body",
+     "emoji": "🧍",
+     "leaves": [
+      {
+       "id": "body_head",
+       "en": "Head & face",
+       "emoji": "🙂",
+       "n": 23
+      },
+      {
+       "id": "body_limbs",
+       "en": "Arms, legs & trunk",
+       "emoji": "🦵",
+       "n": 25
+      },
+      {
+       "id": "body_organs",
+       "en": "Organs & bones",
+       "emoji": "🫀",
+       "n": 33
+      },
+      {
+       "id": "senses",
+       "en": "Senses",
+       "emoji": "👁️",
+       "n": 42
+      }
+     ]
+    },
+    {
+     "id": "health",
+     "en": "Health",
+     "emoji": "💚",
+     "leaves": [
+      {
+       "id": "health_conditions",
+       "en": "Illnesses",
+       "emoji": "🤒",
+       "n": 29
+      },
+      {
+       "id": "health_care",
+       "en": "Healthy living",
+       "emoji": "🍎",
+       "n": 25
+      }
+     ]
+    },
+    {
+     "id": "medical",
+     "en": "Doctor & medicine",
+     "emoji": "🏥",
+     "leaves": [
+      {
+       "id": "medical_care",
+       "en": "Clinic & hospital",
+       "emoji": "🏥",
+       "n": 22
+      },
+      {
+       "id": "medical_symptoms",
+       "en": "Symptoms",
+       "emoji": "🌡️",
+       "n": 17
+      },
+      {
+       "id": "medicines",
+       "en": "Medicine & first aid",
+       "emoji": "💊",
+       "n": 19
+      }
+     ]
+    },
+    {
+     "id": "care",
+     "en": "Personal care",
+     "emoji": "🧼",
+     "leaves": [
+      {
+       "id": "care_hygiene",
+       "en": "Hygiene",
+       "emoji": "🧼",
+       "n": 22
+      },
+      {
+       "id": "care_beauty",
+       "en": "Grooming & beauty",
+       "emoji": "💄",
+       "n": 31
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "en": "People & Feelings",
+   "emoji": "👥",
+   "sections": [
+    {
+     "id": "family",
+     "en": "Family & friends",
+     "emoji": "👨‍👩‍👧",
+     "leaves": [
+      {
+       "id": "relatives_family",
+       "en": "Family",
+       "emoji": "👨‍👩‍👧",
+       "n": 39
+      },
+      {
+       "id": "life_stages",
+       "en": "Ages & people",
+       "emoji": "🧒",
+       "n": 14
+      },
+      {
+       "id": "social_life",
+       "en": "Friends & occasions",
+       "emoji": "🎉",
+       "n": 27
+      }
+     ]
+    },
+    {
+     "id": "character",
+     "en": "Character",
+     "emoji": "🌟",
+     "leaves": [
+      {
+       "id": "personality",
+       "en": "Personality",
+       "emoji": "🌟",
+       "n": 43
+      },
+      {
+       "id": "traits_kind",
+       "en": "Kind traits",
+       "emoji": "💛",
+       "n": 29
+      },
+      {
+       "id": "traits_strong",
+       "en": "Strong traits",
+       "emoji": "💪",
+       "n": 56
+      }
+     ]
+    },
+    {
+     "id": "feelings",
+     "en": "Feelings",
+     "emoji": "💗",
+     "leaves": [
+      {
+       "id": "feelings_joy",
+       "en": "Joy & calm",
+       "emoji": "😊",
+       "n": 29
+      },
+      {
+       "id": "feelings_sad",
+       "en": "Sadness & low mood",
+       "emoji": "😔",
+       "n": 35
+      },
+      {
+       "id": "feelings_stress",
+       "en": "Worry & anger",
+       "emoji": "😟",
+       "n": 36
+      }
+     ]
+    },
+    {
+     "id": "looks",
+     "en": "Appearance",
+     "emoji": "🪞",
+     "leaves": [
+      {
+       "id": "appearance",
+       "en": "Appearance",
+       "emoji": "🪞",
+       "n": 37
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "daily",
+   "en": "Daily Life",
+   "emoji": "🧺",
+   "sections": [
+    {
+     "id": "routine",
+     "en": "Daily routine",
+     "emoji": "🌤️",
+     "leaves": [
+      {
+       "id": "routine_day",
+       "en": "Through the day",
+       "emoji": "🌤️",
+       "n": 28
+      },
+      {
+       "id": "routine_habits",
+       "en": "Habits & planning",
+       "emoji": "📝",
+       "n": 32
+      },
+      {
+       "id": "routine_wellbeing",
+       "en": "Rest & energy",
+       "emoji": "😴",
+       "n": 20
+      },
+      {
+       "id": "routine_items",
+       "en": "Everyday things",
+       "emoji": "🎒",
+       "n": 20
+      }
+     ]
+    },
+    {
+     "id": "shopping",
+     "en": "Shopping",
+     "emoji": "🛍️",
+     "leaves": [
+      {
+       "id": "shopping_store",
+       "en": "In the store",
+       "emoji": "🛒",
+       "n": 37
+      },
+      {
+       "id": "shopping_pay",
+       "en": "Prices & paying",
+       "emoji": "💳",
+       "n": 22
+      }
+     ]
+    },
+    {
+     "id": "clothing",
+     "en": "Clothing",
+     "emoji": "👕",
+     "leaves": [
+      {
+       "id": "clothes_wear",
+       "en": "Clothes",
+       "emoji": "👕",
+       "n": 29
+      },
+      {
+       "id": "clothes_accessories",
+       "en": "Shoes & accessories",
+       "emoji": "👟",
+       "n": 23
+      }
+     ]
+    },
+    {
+     "id": "hobbies",
+     "en": "Hobbies",
+     "emoji": "🎨",
+     "leaves": [
+      {
+       "id": "hobbies_creative",
+       "en": "Creative hobbies",
+       "emoji": "🎨",
+       "n": 21
+      },
+      {
+       "id": "hobbies_active",
+       "en": "Active hobbies",
+       "emoji": "🚴",
+       "n": 15
+      },
+      {
+       "id": "hobbies_calm",
+       "en": "Calm & games",
+       "emoji": "♟️",
+       "n": 18
+      },
+      {
+       "id": "sports_fitness",
+       "en": "Sports & fitness",
+       "emoji": "🏅",
+       "n": 42
+      },
+      {
+       "id": "kids_play",
+       "en": "Kids & play",
+       "emoji": "🧸",
+       "n": 39
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "en": "World & Nature",
+   "emoji": "🌍",
+   "sections": [
+    {
+     "id": "nature",
+     "en": "Nature",
+     "emoji": "🌿",
+     "leaves": [
+      {
+       "id": "nature_weather",
+       "en": "Weather & nature",
+       "emoji": "⛅",
+       "n": 47
+      },
+      {
+       "id": "geography",
+       "en": "Landscapes",
+       "emoji": "⛰️",
+       "n": 43
+      },
+      {
+       "id": "environment",
+       "en": "Environment",
+       "emoji": "♻️",
+       "n": 40
+      },
+      {
+       "id": "plants_trees",
+       "en": "Plants & trees",
+       "emoji": "🌳",
+       "n": 41
+      }
+     ]
+    },
+    {
+     "id": "animals",
+     "en": "Animals",
+     "emoji": "🐾",
+     "leaves": [
+      {
+       "id": "animals_basic",
+       "en": "Common animals",
+       "emoji": "🐾",
+       "n": 30
+      },
+      {
+       "id": "wild_animals",
+       "en": "Wild animals",
+       "emoji": "🦁",
+       "n": 38
+      },
+      {
+       "id": "farm_pets",
+       "en": "Pets & farm animals",
+       "emoji": "🐄",
+       "n": 39
+      },
+      {
+       "id": "birds_insects",
+       "en": "Birds & insects",
+       "emoji": "🦋",
+       "n": 42
+      },
+      {
+       "id": "sea_life",
+       "en": "Sea life",
+       "emoji": "🐟",
+       "n": 32
+      }
+     ]
+    },
+    {
+     "id": "farm_sea",
+     "en": "Farm & water",
+     "emoji": "🚜",
+     "leaves": [
+      {
+       "id": "farm",
+       "en": "Farm",
+       "emoji": "🚜",
+       "n": 40
+      },
+      {
+       "id": "water_sea",
+       "en": "Sea & water",
+       "emoji": "🌊",
+       "n": 39
+      }
+     ]
+    },
+    {
+     "id": "safety",
+     "en": "Safety",
+     "emoji": "⚠️",
+     "leaves": [
+      {
+       "id": "safety",
+       "en": "Safety",
+       "emoji": "⚠️",
+       "n": 37
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "en": "Travel & City",
+   "emoji": "🧭",
+   "sections": [
+    {
+     "id": "transport",
+     "en": "Transport",
+     "emoji": "🚌",
+     "leaves": [
+      {
+       "id": "vehicles",
+       "en": "Vehicles",
+       "emoji": "🚗",
+       "n": 40
+      },
+      {
+       "id": "transport_travel",
+       "en": "Travel & transport",
+       "emoji": "🚆",
+       "n": 46
+      }
+     ]
+    },
+    {
+     "id": "trip",
+     "en": "Airport & hotel",
+     "emoji": "✈️",
+     "leaves": [
+      {
+       "id": "airport",
+       "en": "Airport",
+       "emoji": "🛫",
+       "n": 40
+      },
+      {
+       "id": "hotel_tourism",
+       "en": "Hotel & tourism",
+       "emoji": "🏨",
+       "n": 40
+      }
+     ]
+    },
+    {
+     "id": "city",
+     "en": "City",
+     "emoji": "🏙️",
+     "leaves": [
+      {
+       "id": "buildings_places",
+       "en": "Buildings & places",
+       "emoji": "🏛️",
+       "n": 44
+      },
+      {
+       "id": "city_directions",
+       "en": "Streets & city",
+       "emoji": "🚏",
+       "n": 44
+      },
+      {
+       "id": "directions",
+       "en": "Directions",
+       "emoji": "🧭",
+       "n": 39
+      }
+     ]
+    },
+    {
+     "id": "countries",
+     "en": "Countries",
+     "emoji": "🗺️",
+     "leaves": [
+      {
+       "id": "countries_arab",
+       "en": "Arab countries",
+       "emoji": "🕌",
+       "n": 17
+      },
+      {
+       "id": "countries_asia",
+       "en": "Asia",
+       "emoji": "🏯",
+       "n": 18
+      },
+      {
+       "id": "countries_west",
+       "en": "Europe & beyond",
+       "emoji": "🌎",
+       "n": 23
+      },
+      {
+       "id": "countries_terms",
+       "en": "Country words",
+       "emoji": "🏳️",
+       "n": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "en": "Work & School",
+   "emoji": "💼",
+   "sections": [
+    {
+     "id": "school",
+     "en": "School",
+     "emoji": "🎒",
+     "leaves": [
+      {
+       "id": "school_life",
+       "en": "In school",
+       "emoji": "🏫",
+       "n": 48
+      },
+      {
+       "id": "exams_study",
+       "en": "Exams & study",
+       "emoji": "📝",
+       "n": 43
+      },
+      {
+       "id": "subjects",
+       "en": "Subjects",
+       "emoji": "📚",
+       "n": 46
+      }
+     ]
+    },
+    {
+     "id": "office",
+     "en": "Business & office",
+     "emoji": "🏢",
+     "leaves": [
+      {
+       "id": "business",
+       "en": "Business",
+       "emoji": "💼",
+       "n": 50
+      },
+      {
+       "id": "documents",
+       "en": "Documents",
+       "emoji": "📄",
+       "n": 40
+      },
+      {
+       "id": "office_tech",
+       "en": "Office & gadgets",
+       "emoji": "🖨️",
+       "n": 45
+      },
+      {
+       "id": "phone_comm",
+       "en": "Phone & messages",
+       "emoji": "📞",
+       "n": 41
+      }
+     ]
+    },
+    {
+     "id": "jobs",
+     "en": "Jobs",
+     "emoji": "👷",
+     "leaves": [
+      {
+       "id": "professions",
+       "en": "Professions",
+       "emoji": "🧑‍⚕️",
+       "n": 45
+      },
+      {
+       "id": "workplace_tools",
+       "en": "Workplace tools",
+       "emoji": "🏗️",
+       "n": 38
+      },
+      {
+       "id": "jobs_sports",
+       "en": "Jobs & sports",
+       "emoji": "🏆",
+       "n": 48
+      }
+     ]
+    },
+    {
+     "id": "tech",
+     "en": "Computers & media",
+     "emoji": "💻",
+     "leaves": [
+      {
+       "id": "computing",
+       "en": "Computers",
+       "emoji": "💻",
+       "n": 45
+      },
+      {
+       "id": "media_news",
+       "en": "Media & news",
+       "emoji": "📰",
+       "n": 43
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "en": "Science & Math",
+   "emoji": "🔬",
+   "sections": [
+    {
+     "id": "math",
+     "en": "Math",
+     "emoji": "➗",
+     "leaves": [
+      {
+       "id": "math_numbers",
+       "en": "Numbers & operations",
+       "emoji": "➕",
+       "n": 36
+      },
+      {
+       "id": "math_shapes",
+       "en": "Geometry",
+       "emoji": "📐",
+       "n": 17
+      },
+      {
+       "id": "shapes_sizes",
+       "en": "Shapes & sizes",
+       "emoji": "🔷",
+       "n": 39
+      }
+     ]
+    },
+    {
+     "id": "lab",
+     "en": "Science",
+     "emoji": "🧪",
+     "leaves": [
+      {
+       "id": "science_lab",
+       "en": "Laboratory",
+       "emoji": "🧪",
+       "n": 48
+      },
+      {
+       "id": "space",
+       "en": "Space",
+       "emoji": "🪐",
+       "n": 40
+      }
+     ]
+    },
+    {
+     "id": "materials",
+     "en": "Materials",
+     "emoji": "🧱",
+     "leaves": [
+      {
+       "id": "materials",
+       "en": "Materials",
+       "emoji": "🧱",
+       "n": 43
+      },
+      {
+       "id": "materials_shop",
+       "en": "Market & materials",
+       "emoji": "🛒",
+       "n": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "language",
+   "en": "Language",
+   "emoji": "🔤",
+   "sections": [
+    {
+     "id": "learning",
+     "en": "Learning languages",
+     "emoji": "🗣️",
+     "leaves": [
+      {
+       "id": "language_learning",
+       "en": "Language learning",
+       "emoji": "🗣️",
+       "n": 47
+      }
+     ]
+    },
+    {
+     "id": "verbs",
+     "en": "Verbs",
+     "emoji": "🏃",
+     "leaves": [
+      {
+       "id": "verbs_basic",
+       "en": "Essential verbs",
+       "emoji": "🏃",
+       "n": 29
+      },
+      {
+       "id": "verbs_daily_home",
+       "en": "Home & routine verbs",
+       "emoji": "🏠",
+       "n": 27
+      },
+      {
+       "id": "verbs_social",
+       "en": "Talking & meeting verbs",
+       "emoji": "💬",
+       "n": 25
+      },
+      {
+       "id": "verbs_daily_misc",
+       "en": "Common verbs",
+       "emoji": "✅",
+       "n": 48
+      },
+      {
+       "id": "verbs_analyze",
+       "en": "Analyze & check",
+       "emoji": "🔍",
+       "n": 20
+      },
+      {
+       "id": "verbs_create",
+       "en": "Design & build",
+       "emoji": "🛠️",
+       "n": 14
+      },
+      {
+       "id": "verbs_manage",
+       "en": "Organize & improve",
+       "emoji": "📋",
+       "n": 37
+      },
+      {
+       "id": "verbs_mind",
+       "en": "Thinking verbs",
+       "emoji": "🧠",
+       "n": 39
+      },
+      {
+       "id": "verbs_motion",
+       "en": "Motion verbs",
+       "emoji": "🚶",
+       "n": 44
+      }
+     ]
+    },
+    {
+     "id": "describing",
+     "en": "Describing",
+     "emoji": "🎨",
+     "leaves": [
+      {
+       "id": "adj_everyday",
+       "en": "Everyday adjectives",
+       "emoji": "🌤️",
+       "n": 51
+      },
+      {
+       "id": "adj_character",
+       "en": "Character adjectives",
+       "emoji": "🌟",
+       "n": 24
+      },
+      {
+       "id": "adj_work_style",
+       "en": "Work-style adjectives",
+       "emoji": "📈",
+       "n": 25
+      },
+      {
+       "id": "opposites_size",
+       "en": "Opposites: space",
+       "emoji": "↔️",
+       "n": 24
+      },
+      {
+       "id": "opposites_quality",
+       "en": "Opposites: quality",
+       "emoji": "☯️",
+       "n": 33
+      },
+      {
+       "id": "adverbs",
+       "en": "Adverbs",
+       "emoji": "⏩",
+       "n": 47
+      }
+     ]
+    },
+    {
+     "id": "grammar",
+     "en": "Small words",
+     "emoji": "🔗",
+     "leaves": [
+      {
+       "id": "prepositions",
+       "en": "Prepositions",
+       "emoji": "📍",
+       "n": 39
+      },
+      {
+       "id": "quantities",
+       "en": "Quantities",
+       "emoji": "⚖️",
+       "n": 44
+      },
+      {
+       "id": "links_contrast",
+       "en": "Contrast words",
+       "emoji": "↔️",
+       "n": 17
+      },
+      {
+       "id": "links_addition",
+       "en": "Addition & result",
+       "emoji": "➕",
+       "n": 29
+      },
+      {
+       "id": "links_time",
+       "en": "Time & order words",
+       "emoji": "🕐",
+       "n": 27
+      },
+      {
+       "id": "links_other",
+       "en": "Other link words",
+       "emoji": "🔗",
+       "n": 21
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
