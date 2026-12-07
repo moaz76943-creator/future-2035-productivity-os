@@ -4,7 +4,6 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 
 | language | words | errors | warnings | example |
 |---|---:|---:|---:|---|
-| ml | 738 | 13 | 4 | home.colors.purple: not in Mlym script |
 | fi | 1455 | 0 | 688 | home.appliances.food_processor: duplicate of home.appliances.fi_0151 |
 | it | 2302 | 0 | 673 | home.appliances.it_0133: duplicate of home.appliances.fan |
 | bn | 2075 | 0 | 663 | advanced_topics.society_and_tech.bn_4: longer than 48 characters |
@@ -30,24 +29,19 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | tk | 720 | 1 | 14 | pron: written pronunciation is not allowed |
 | fo | 744 | 1 | 12 | pron: written pronunciation is not allowed |
 | st | 799 | 1 | 11 | pron: written pronunciation is not allowed |
-| de | 1835 | 1 | 9 | pron: written pronunciation is not allowed |
 | ht | 733 | 1 | 9 | pron: written pronunciation is not allowed |
 | tt | 720 | 1 | 9 | pron: written pronunciation is not allowed |
 | mg | 786 | 1 | 7 | pron: written pronunciation is not allowed |
 | ug | 717 | 1 | 7 | pron: written pronunciation is not allowed |
 | ckb | 732 | 1 | 6 | pron: written pronunciation is not allowed |
-| eu | 753 | 1 | 6 | pron: written pronunciation is not allowed |
 | gd | 741 | 1 | 6 | pron: written pronunciation is not allowed |
 | su | 857 | 1 | 6 | pron: written pronunciation is not allowed |
 | yue | 720 | 1 | 6 | pron: written pronunciation is not allowed |
 | fy | 742 | 1 | 5 | pron: written pronunciation is not allowed |
-| hy | 734 | 1 | 5 | pron: written pronunciation is not allowed |
 | ff | 754 | 1 | 4 | pron: written pronunciation is not allowed |
 | ga | 737 | 1 | 4 | pron: written pronunciation is not allowed |
 | la | 736 | 1 | 4 | pron: written pronunciation is not allowed |
-| lv | 913 | 1 | 4 | pron: written pronunciation is not allowed |
 | mt | 719 | 1 | 4 | pron: written pronunciation is not allowed |
-| nl | 1650 | 1 | 4 | pron: written pronunciation is not allowed |
 | nn | 1045 | 1 | 4 | pron: written pronunciation is not allowed |
 | no | 1063 | 1 | 4 | pron: written pronunciation is not allowed |
 | sa | 720 | 1 | 4 | pron: written pronunciation is not allowed |
@@ -57,7 +51,6 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | ti | 778 | 1 | 3 | pron: written pronunciation is not allowed |
 | eo | 732 | 1 | 2 | pron: written pronunciation is not allowed |
 | th | 1969 | 0 | 102 | home.appliances.th_0049_a1: duplicate of home.appliances.television |
-| ur | 2382 | 1 | 0 | v_ur_02280: repeated word (degenerate text) |
 | qu | 818 | 0 | 45 | home.appliances.refrigerator: duplicate of home.appliances.microwave |
 | ja | 1112 | 0 | 40 | home.appliances.ja_0050: duplicate of home.appliances.fan |
 | ha | 1613 | 0 | 33 | home.bathroom.toothbrush: duplicate of home.bathroom.hairbrush |
@@ -69,7 +62,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | haw | 793 | 0 | 20 | home.appliances.stove: duplicate of home.appliances.oven |
 | af | 738 | 0 | 19 | advanced_topics.society_and_tech.af_1: longer than 48 characters |
 | mi | 792 | 0 | 18 | home.appliances.stove: duplicate of home.appliances.oven |
-| hi | 1445 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
+| hi | 3753 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
 | zu | 802 | 0 | 17 | home.bedroom.bedspread: duplicate of home.bedroom.bed |
 | be | 735 | 0 | 16 | advanced_topics.society_and_tech.be_1: punctuation at the edge |
 | bs | 739 | 0 | 15 | advanced_topics.society_and_tech.bs_1: punctuation at the edge |
@@ -84,6 +77,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | ky | 729 | 0 | 11 | home.appliances.food_processor: duplicate of home.appliances.blender |
 | ru | 5635 | 0 | 11 | v_ru_02678: longer than 48 characters |
 | uk | 810 | 0 | 11 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
+| de | 1835 | 0 | 9 | advanced_topics.society_and_tech.de_b2_002: longer than 48 characters |
 | fil | 744 | 0 | 9 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | pa | 631 | 0 | 9 | home.colors.navy: duplicate of home.colors.indigo |
 | as | 749 | 0 | 8 | advanced_topics.society_and_tech.as_2: longer than 48 characters |
@@ -96,6 +90,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | gl | 741 | 0 | 7 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ln | 735 | 0 | 7 | life.body_health.hand: duplicate of life.body_health.arm |
 | te | 1143 | 0 | 7 | home.bedroom.duvet: duplicate of home.bedroom.blanket |
+| eu | 753 | 0 | 6 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | hr | 739 | 0 | 6 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | hu | 735 | 0 | 6 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ka | 733 | 0 | 6 | home.bedroom.duvet: duplicate of home.bedroom.blanket |
@@ -104,14 +99,18 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | si | 615 | 0 | 6 | home.appliances.refrigerator: duplicate of home.appliances.freezer |
 | sl | 720 | 0 | 6 | home.kitchen.pitcher: duplicate of home.kitchen.mug |
 | uz | 670 | 0 | 6 | home.appliances.refrigerator: duplicate of home.appliances.freezer |
+| hy | 734 | 0 | 5 | home.bathroom.bathtub: duplicate of home.bathroom.bathroom |
 | km | 745 | 0 | 5 | life.family_traits.polite: duplicate of life.family_traits.humble |
 | ms | 720 | 0 | 5 | home.garden_clean.dustpan: duplicate of home.garden_clean.broom |
 | ps | 719 | 0 | 5 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | sq | 720 | 0 | 5 | home.kitchen.mug: duplicate of home.kitchen.cup |
 | cy | 736 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | gu | 738 | 0 | 4 | home.kitchen.strainer: duplicate of home.kitchen.colander |
+| lv | 913 | 0 | 4 | home.garden_clean.shovel: duplicate of home.garden_clean.broom |
 | mk | 724 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
+| ml | 727 | 0 | 4 | life.food_drink.soup: duplicate of life.food_drink.broth |
 | nb | 732 | 0 | 4 | home.appliances.oven: duplicate of home.appliances.heater |
+| nl | 1650 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | pt | 1182 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | is | 730 | 0 | 3 | life.family_traits.uncle: duplicate of life.family_traits.cousin |
 | da | 733 | 0 | 2 | home.bedroom.quilt: duplicate of home.bedroom.duvet |

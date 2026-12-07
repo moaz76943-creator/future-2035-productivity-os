@@ -1645,10 +1645,22 @@
   }
  },
  "home.electronics": {
+  "air_conditioner": {
+   "ar": "مكيف",
+   "emoji": "",
+   "en": "air conditioner",
+   "note": ""
+  },
   "battery": {
    "ar": "بطارية",
    "emoji": "",
    "en": "battery",
+   "note": ""
+  },
+  "bluetooth": {
+   "ar": "بلوتوث",
+   "emoji": "",
+   "en": "bluetooth",
    "note": ""
   },
   "cable": {
@@ -1661,6 +1673,12 @@
    "ar": "كاميرا",
    "emoji": "",
    "en": "camera",
+   "note": ""
+  },
+  "charge": {
+   "ar": "يشحن",
+   "emoji": "",
+   "en": "charge",
    "note": ""
   },
   "charger": {
@@ -1687,16 +1705,46 @@
    "en": "display",
    "note": ""
   },
+  "earphones": {
+   "ar": "سماعات أذن",
+   "emoji": "",
+   "en": "earphones",
+   "note": ""
+  },
+  "electric_kettle": {
+   "ar": "غلاية كهربائية",
+   "emoji": "",
+   "en": "electric kettle",
+   "note": ""
+  },
+  "fan": {
+   "ar": "مروحة",
+   "emoji": "",
+   "en": "fan",
+   "note": ""
+  },
   "flash_drive": {
    "ar": "ذاكرة فلاشية",
    "emoji": "",
    "en": "flash drive",
    "note": ""
   },
+  "hard_drive": {
+   "ar": "قرص صلب",
+   "emoji": "",
+   "en": "hard drive",
+   "note": ""
+  },
   "headset": {
    "ar": "سماعة رأس",
    "emoji": "",
    "en": "headset",
+   "note": ""
+  },
+  "heater": {
+   "ar": "مدفأة",
+   "emoji": "",
+   "en": "heater",
    "note": ""
   },
   "keyboard": {
@@ -1709,6 +1757,18 @@
    "ar": "حاسوب محمول",
    "emoji": "",
    "en": "laptop",
+   "note": ""
+  },
+  "microphone": {
+   "ar": "ميكروفون",
+   "emoji": "",
+   "en": "microphone",
+   "note": ""
+  },
+  "microwave": {
+   "ar": "ميكروويف",
+   "emoji": "",
+   "en": "microwave",
    "note": ""
   },
   "mobile_phone": {
@@ -1729,16 +1789,40 @@
    "en": "plug",
    "note": ""
   },
+  "plug_in": {
+   "ar": "يوصل",
+   "emoji": "",
+   "en": "plug in",
+   "note": ""
+  },
   "power_bank": {
    "ar": "بطارية متنقلة",
    "emoji": "",
    "en": "power bank",
    "note": ""
   },
+  "power_cut": {
+   "ar": "انقطاع الكهرباء",
+   "emoji": "",
+   "en": "power cut",
+   "note": ""
+  },
   "printer": {
    "ar": "طابعة",
    "emoji": "",
    "en": "printer",
+   "note": ""
+  },
+  "refrigerator": {
+   "ar": "ثلاجة",
+   "emoji": "",
+   "en": "refrigerator",
+   "note": ""
+  },
+  "remote_battery": {
+   "ar": "بطارية الريموت",
+   "emoji": "",
+   "en": "remote battery",
    "note": ""
   },
   "remote_control": {
@@ -1788,6 +1872,48 @@
    "emoji": "",
    "en": "television",
    "note": ""
+  },
+  "touch_screen": {
+   "ar": "شاشة لمس",
+   "emoji": "",
+   "en": "touch screen",
+   "note": ""
+  },
+  "turn_off": {
+   "ar": "يطفئ",
+   "emoji": "",
+   "en": "turn off",
+   "note": ""
+  },
+  "turn_on": {
+   "ar": "يشغل",
+   "emoji": "",
+   "en": "turn on",
+   "note": ""
+  },
+  "vacuum_cleaner": {
+   "ar": "مكنسة كهربائية",
+   "emoji": "",
+   "en": "vacuum cleaner",
+   "note": ""
+  },
+  "water_heater": {
+   "ar": "سخان ماء",
+   "emoji": "",
+   "en": "water heater",
+   "note": ""
+  },
+  "webcam": {
+   "ar": "كاميرا ويب",
+   "emoji": "",
+   "en": "webcam",
+   "note": ""
+  },
+  "wifi": {
+   "ar": "واي فاي",
+   "emoji": "",
+   "en": "wifi",
+   "note": ""
   }
  },
  "home.furniture": {
@@ -1815,6 +1941,12 @@
    "en": "bookshelf",
    "note": ""
   },
+  "bunk_bed": {
+   "ar": "سرير بطابقين",
+   "emoji": "",
+   "en": "bunk bed",
+   "note": ""
+  },
   "cabinet": {
    "ar": "خزانة",
    "emoji": "",
@@ -1831,6 +1963,12 @@
    "ar": "كرسي",
    "emoji": "",
    "en": "chair",
+   "note": ""
+  },
+  "chest": {
+   "ar": "صندوق",
+   "emoji": "",
+   "en": "chest",
    "note": ""
   },
   "coffee_table": {
@@ -1881,6 +2019,18 @@
    "en": "drawer",
    "note": ""
   },
+  "dressing_table": {
+   "ar": "منضدة زينة",
+   "emoji": "",
+   "en": "dressing table",
+   "note": ""
+  },
+  "folding_chair": {
+   "ar": "كرسي قابل للطي",
+   "emoji": "",
+   "en": "folding chair",
+   "note": ""
+  },
   "hanger": {
    "ar": "علاقة ملابس",
    "emoji": "",
@@ -1897,6 +2047,18 @@
    "ar": "طاولة بجانب السرير",
    "emoji": "",
    "en": "nightstand",
+   "note": ""
+  },
+  "office_chair": {
+   "ar": "كرسي مكتب",
+   "emoji": "",
+   "en": "office chair",
+   "note": ""
+  },
+  "screen_divider": {
+   "ar": "حاجز",
+   "emoji": "",
+   "en": "screen divider",
    "note": ""
   },
   "shelf": {
@@ -1917,6 +2079,12 @@
    "en": "sofa",
    "note": ""
   },
+  "sofa_bed": {
+   "ar": "سرير أريكة",
+   "emoji": "",
+   "en": "sofa bed",
+   "note": ""
+  },
   "stool": {
    "ar": "مقعد بلا ظهر",
    "emoji": "",
@@ -1927,6 +2095,12 @@
    "ar": "طاولة",
    "emoji": "",
    "en": "table",
+   "note": ""
+  },
+  "wall_shelf": {
+   "ar": "رف جداري",
+   "emoji": "",
+   "en": "wall shelf",
    "note": ""
   },
   "wardrobe": {
@@ -2131,16 +2305,46 @@
    "en": "ceiling",
    "note": ""
   },
+  "children_s_room": {
+   "ar": "غرفة أطفال",
+   "emoji": "",
+   "en": "children's room",
+   "note": ""
+  },
+  "chimney": {
+   "ar": "مدخنة",
+   "emoji": "",
+   "en": "chimney",
+   "note": ""
+  },
   "corridor": {
    "ar": "ممر",
    "emoji": "",
    "en": "corridor",
    "note": ""
   },
+  "courtyard": {
+   "ar": "فناء داخلي",
+   "emoji": "",
+   "en": "courtyard",
+   "note": ""
+  },
+  "dining_room": {
+   "ar": "غرفة طعام",
+   "emoji": "",
+   "en": "dining room",
+   "note": ""
+  },
   "entrance": {
    "ar": "مدخل",
    "emoji": "",
    "en": "entrance",
+   "note": ""
+  },
+  "fence": {
+   "ar": "سياج",
+   "emoji": "",
+   "en": "fence",
    "note": ""
   },
   "floor": {
@@ -2191,6 +2395,24 @@
    "en": "living room",
    "note": ""
   },
+  "pantry": {
+   "ar": "مخزن طعام",
+   "emoji": "",
+   "en": "pantry",
+   "note": ""
+  },
+  "porch": {
+   "ar": "رواق",
+   "emoji": "",
+   "en": "porch",
+   "note": ""
+  },
+  "prayer_room": {
+   "ar": "مصلى",
+   "emoji": "",
+   "en": "prayer room",
+   "note": ""
+  },
   "roof": {
    "ar": "سقف المنزل",
    "emoji": "",
@@ -2203,6 +2425,12 @@
    "en": "staircase",
    "note": ""
   },
+  "stairs": {
+   "ar": "درجات",
+   "emoji": "",
+   "en": "stairs",
+   "note": ""
+  },
   "storeroom": {
    "ar": "مخزن",
    "emoji": "",
@@ -2213,6 +2441,12 @@
    "ar": "غرفة دراسة",
    "emoji": "",
    "en": "study room",
+   "note": ""
+  },
+  "terrace": {
+   "ar": "تراس",
+   "emoji": "",
+   "en": "terrace",
    "note": ""
   },
   "toilet": {
@@ -2611,6 +2845,12 @@
    "en": "chisel",
    "note": ""
   },
+  "crack": {
+   "ar": "شق",
+   "emoji": "",
+   "en": "crack",
+   "note": ""
+  },
   "drill": {
    "ar": "مثقاب",
    "emoji": "",
@@ -2641,10 +2881,34 @@
    "en": "hammer",
    "note": ""
   },
+  "hole": {
+   "ar": "ثقب",
+   "emoji": "",
+   "en": "hole",
+   "note": ""
+  },
   "ladder": {
    "ar": "سلم",
    "emoji": "",
    "en": "ladder",
+   "note": ""
+  },
+  "leak": {
+   "ar": "تسريب",
+   "emoji": "",
+   "en": "leak",
+   "note": ""
+  },
+  "loosen": {
+   "ar": "يرخي",
+   "emoji": "",
+   "en": "loosen",
+   "note": ""
+  },
+  "measure": {
+   "ar": "يقيس",
+   "emoji": "",
+   "en": "measure",
    "note": ""
   },
   "nail": {
@@ -2659,10 +2923,34 @@
    "en": "nut",
    "note": ""
   },
+  "paint": {
+   "ar": "دهان",
+   "emoji": "",
+   "en": "paint",
+   "note": ""
+  },
+  "paint_roller": {
+   "ar": "بكرة دهان",
+   "emoji": "",
+   "en": "paint roller",
+   "note": ""
+  },
+  "paint_wall": {
+   "ar": "يدهن الجدار",
+   "emoji": "",
+   "en": "paint wall",
+   "note": ""
+  },
   "paintbrush": {
    "ar": "فرشاة دهان",
    "emoji": "",
    "en": "paintbrush",
+   "note": ""
+  },
+  "pipe": {
+   "ar": "أنبوب",
+   "emoji": "",
+   "en": "pipe",
    "note": ""
   },
   "pliers": {
@@ -2725,16 +3013,40 @@
    "en": "spirit level",
    "note": ""
   },
+  "tap": {
+   "ar": "صنبور",
+   "emoji": "",
+   "en": "tap",
+   "note": ""
+  },
   "tape_measure": {
    "ar": "شريط قياس",
    "emoji": "",
    "en": "tape measure",
    "note": ""
   },
+  "tighten": {
+   "ar": "يشد",
+   "emoji": "",
+   "en": "tighten",
+   "note": ""
+  },
+  "tool": {
+   "ar": "أداة",
+   "emoji": "",
+   "en": "tool",
+   "note": ""
+  },
   "toolbox": {
    "ar": "صندوق أدوات",
    "emoji": "",
    "en": "toolbox",
+   "note": ""
+  },
+  "wire": {
+   "ar": "سلك",
+   "emoji": "",
+   "en": "wire",
    "note": ""
   },
   "wrench": {
@@ -4361,6 +4673,12 @@
    "en": "biscuit",
    "note": ""
   },
+  "boiled_egg": {
+   "ar": "بيض مسلوق",
+   "emoji": "",
+   "en": "boiled egg",
+   "note": ""
+  },
   "bread": {
    "ar": "خبز",
    "emoji": "",
@@ -4385,6 +4703,12 @@
    "en": "cake",
    "note": ""
   },
+  "cereal": {
+   "ar": "حبوب الإفطار",
+   "emoji": "",
+   "en": "cereal",
+   "note": ""
+  },
   "cheese": {
    "ar": "جبن",
    "emoji": "",
@@ -4407,6 +4731,18 @@
    "ar": "كرواسان",
    "emoji": "",
    "en": "croissant",
+   "note": ""
+  },
+  "crumb": {
+   "ar": "فتات",
+   "emoji": "",
+   "en": "crumb",
+   "note": ""
+  },
+  "crust": {
+   "ar": "قشرة الخبز",
+   "emoji": "",
+   "en": "crust",
    "note": ""
   },
   "dough": {
@@ -4439,10 +4775,22 @@
    "en": "fresh cheese",
    "note": ""
   },
+  "fried_egg": {
+   "ar": "بيض مقلي",
+   "emoji": "",
+   "en": "fried egg",
+   "note": ""
+  },
   "ghee": {
    "ar": "سمن",
    "emoji": "",
    "en": "ghee",
+   "note": ""
+  },
+  "loaf": {
+   "ar": "رغيف",
+   "emoji": "",
+   "en": "loaf",
    "note": ""
   },
   "muffin": {
@@ -4451,10 +4799,52 @@
    "en": "muffin",
    "note": ""
   },
+  "naan": {
+   "ar": "خبز نان",
+   "emoji": "",
+   "en": "naan",
+   "note": ""
+  },
+  "omelette": {
+   "ar": "عجة",
+   "emoji": "",
+   "en": "omelette",
+   "note": ""
+  },
+  "paneer": {
+   "ar": "جبن هندي",
+   "emoji": "",
+   "en": "paneer",
+   "note": ""
+  },
+  "paratha": {
+   "ar": "فطيرة محشوة",
+   "emoji": "",
+   "en": "paratha",
+   "note": ""
+  },
   "pie": {
    "ar": "فطيرة",
    "emoji": "",
    "en": "pie",
+   "note": ""
+  },
+  "pizza": {
+   "ar": "بيتزا",
+   "emoji": "",
+   "en": "pizza",
+   "note": ""
+  },
+  "roti": {
+   "ar": "خبز رقاق",
+   "emoji": "",
+   "en": "roti",
+   "note": ""
+  },
+  "sandwich": {
+   "ar": "ساندويتش",
+   "emoji": "",
+   "en": "sandwich",
    "note": ""
   },
   "sliced_bread": {
@@ -4467,6 +4857,12 @@
    "ar": "خبز محمص",
    "emoji": "",
    "en": "toast",
+   "note": ""
+  },
+  "whipped_cream": {
+   "ar": "كريمة مخفوقة",
+   "emoji": "",
+   "en": "whipped cream",
    "note": ""
   },
   "whole_wheat_bread": {
@@ -4487,6 +4883,24 @@
    "ar": "عصير تفاح",
    "emoji": "",
    "en": "apple juice",
+   "note": ""
+  },
+  "black_tea": {
+   "ar": "شاي أسود",
+   "emoji": "",
+   "en": "black tea",
+   "note": ""
+  },
+  "boiled_water": {
+   "ar": "ماء مغلي",
+   "emoji": "",
+   "en": "boiled water",
+   "note": ""
+  },
+  "bottle": {
+   "ar": "زجاجة",
+   "emoji": "",
+   "en": "bottle",
    "note": ""
   },
   "buttermilk": {
@@ -4519,6 +4933,24 @@
    "en": "cold drink",
    "note": ""
   },
+  "cup_of_tea": {
+   "ar": "كوب شاي",
+   "emoji": "",
+   "en": "cup of tea",
+   "note": ""
+  },
+  "cup_of_water": {
+   "ar": "كوب ماء",
+   "emoji": "",
+   "en": "cup of water",
+   "note": ""
+  },
+  "glass": {
+   "ar": "كأس",
+   "emoji": "",
+   "en": "glass",
+   "note": ""
+  },
   "green_tea": {
    "ar": "شاي أخضر",
    "emoji": "",
@@ -4541,6 +4973,12 @@
    "ar": "ثلج",
    "emoji": "",
    "en": "ice",
+   "note": ""
+  },
+  "jug": {
+   "ar": "إبريق",
+   "emoji": "",
+   "en": "jug",
    "note": ""
   },
   "juice": {
@@ -4591,6 +5029,24 @@
    "en": "pomegranate juice",
    "note": ""
   },
+  "pour_water": {
+   "ar": "يصب الماء",
+   "emoji": "",
+   "en": "pour water",
+   "note": ""
+  },
+  "quench_thirst": {
+   "ar": "يروي العطش",
+   "emoji": "",
+   "en": "quench thirst",
+   "note": ""
+  },
+  "sip": {
+   "ar": "يرتشف",
+   "emoji": "",
+   "en": "sip",
+   "note": ""
+  },
   "smoothie": {
    "ar": "عصير مخفوق",
    "emoji": "",
@@ -4607,6 +5063,30 @@
    "ar": "ماء غازي",
    "emoji": "",
    "en": "sparkling water",
+   "note": ""
+  },
+  "spiced_tea": {
+   "ar": "شاي بالتوابل",
+   "emoji": "",
+   "en": "spiced tea",
+   "note": ""
+  },
+  "straw": {
+   "ar": "ماصة",
+   "emoji": "",
+   "en": "straw",
+   "note": ""
+  },
+  "sugar_in_tea": {
+   "ar": "سكر في الشاي",
+   "emoji": "",
+   "en": "sugar in tea",
+   "note": ""
+  },
+  "sweet_drink": {
+   "ar": "مشروب حلو",
+   "emoji": "",
+   "en": "sweet drink",
    "note": ""
   },
   "tea": {
@@ -6465,6 +6945,11 @@
    "en": "salutations",
    "note": "formal words of greeting or farewell"
   },
+  "salute": {
+   "emoji": "",
+   "en": "salute",
+   "note": "a formal gesture of greeting or recognition"
+  },
   "sir": {
    "emoji": "",
    "en": "sir",
@@ -6518,6 +7003,18 @@
    "en": "badminton",
    "note": ""
   },
+  "bird_watching": {
+   "ar": "مراقبة الطيور",
+   "emoji": "",
+   "en": "bird watching",
+   "note": ""
+  },
+  "board_game": {
+   "ar": "لعبة لوحية",
+   "emoji": "",
+   "en": "board game",
+   "note": ""
+  },
   "calligraphy": {
    "ar": "خط",
    "emoji": "",
@@ -6528,6 +7025,12 @@
    "ar": "تخييم",
    "emoji": "",
    "en": "camping",
+   "note": ""
+  },
+  "carrom": {
+   "ar": "كاروم",
+   "emoji": "",
+   "en": "carrom",
    "note": ""
   },
   "chess": {
@@ -6566,6 +7069,18 @@
    "en": "drawing",
    "note": ""
   },
+  "embroidery": {
+   "ar": "تطريز",
+   "emoji": "",
+   "en": "embroidery",
+   "note": ""
+  },
+  "exploring": {
+   "ar": "استكشاف",
+   "emoji": "",
+   "en": "exploring",
+   "note": ""
+  },
   "fishing": {
    "ar": "صيد سمك",
    "emoji": "",
@@ -6584,10 +7099,22 @@
    "en": "gardening",
    "note": ""
   },
+  "growing_plants": {
+   "ar": "زراعة النباتات",
+   "emoji": "",
+   "en": "growing plants",
+   "note": ""
+  },
   "hiking": {
    "ar": "تنزه جبلي",
    "emoji": "",
    "en": "hiking",
+   "note": ""
+  },
+  "jigsaw": {
+   "ar": "أحجية قطع",
+   "emoji": "",
+   "en": "jigsaw",
    "note": ""
   },
   "knitting": {
@@ -6602,16 +7129,46 @@
    "en": "learning",
    "note": ""
   },
+  "learning_languages": {
+   "ar": "تعلم اللغات",
+   "emoji": "",
+   "en": "learning languages",
+   "note": ""
+  },
+  "ludo": {
+   "ar": "لودو",
+   "emoji": "",
+   "en": "ludo",
+   "note": ""
+  },
+  "memorizing": {
+   "ar": "الحفظ",
+   "emoji": "",
+   "en": "memorizing",
+   "note": ""
+  },
   "painting": {
    "ar": "تلوين",
    "emoji": "",
    "en": "painting",
    "note": ""
   },
+  "painting_pictures": {
+   "ar": "رسم لوحات",
+   "emoji": "",
+   "en": "painting pictures",
+   "note": ""
+  },
   "photography": {
    "ar": "تصوير",
    "emoji": "",
    "en": "photography",
+   "note": ""
+  },
+  "pottery": {
+   "ar": "فخار",
+   "emoji": "",
+   "en": "pottery",
    "note": ""
   },
   "puzzle": {
@@ -6626,16 +7183,34 @@
    "en": "reading",
    "note": ""
   },
+  "reading_books": {
+   "ar": "قراءة الكتب",
+   "emoji": "",
+   "en": "reading books",
+   "note": ""
+  },
   "sewing": {
    "ar": "خياطة",
    "emoji": "",
    "en": "sewing",
    "note": ""
   },
+  "storytelling": {
+   "ar": "رواية القصص",
+   "emoji": "",
+   "en": "storytelling",
+   "note": ""
+  },
   "swimming": {
    "ar": "سباحة",
    "emoji": "",
    "en": "swimming",
+   "note": ""
+  },
+  "taking_photos": {
+   "ar": "التقاط الصور",
+   "emoji": "",
+   "en": "taking photos",
    "note": ""
   },
   "travel": {
@@ -6648,6 +7223,18 @@
    "ar": "تطوع",
    "emoji": "",
    "en": "volunteering",
+   "note": ""
+  },
+  "walking_in_the_park": {
+   "ar": "المشي في الحديقة",
+   "emoji": "",
+   "en": "walking in the park",
+   "note": ""
+  },
+  "woodwork": {
+   "ar": "نجارة",
+   "emoji": "",
+   "en": "woodwork",
    "note": ""
   },
   "writing": {
@@ -6828,10 +7415,22 @@
    "en": "chicken",
    "note": ""
   },
+  "chicken_breast": {
+   "ar": "صدر دجاج",
+   "emoji": "",
+   "en": "chicken breast",
+   "note": ""
+  },
   "crab": {
    "ar": "سلطعون",
    "emoji": "",
    "en": "crab",
+   "note": ""
+  },
+  "egg": {
+   "ar": "بيض",
+   "emoji": "",
+   "en": "egg",
    "note": ""
   },
   "fish": {
@@ -6840,10 +7439,28 @@
    "en": "fish",
    "note": ""
   },
+  "fish_curry": {
+   "ar": "سمك بالصلصة",
+   "emoji": "",
+   "en": "fish curry",
+   "note": ""
+  },
   "fish_fillet": {
    "ar": "شريحة سمك",
    "emoji": "",
    "en": "fish fillet",
+   "note": ""
+  },
+  "fishbone": {
+   "ar": "شوكة سمك",
+   "emoji": "",
+   "en": "fishbone",
+   "note": ""
+  },
+  "fishing_net": {
+   "ar": "شبكة صيد",
+   "emoji": "",
+   "en": "fishing net",
    "note": ""
   },
   "fresh_fish": {
@@ -6852,10 +7469,22 @@
    "en": "fresh fish",
    "note": ""
   },
+  "fresh_meat": {
+   "ar": "لحم طازج",
+   "emoji": "",
+   "en": "fresh meat",
+   "note": ""
+  },
   "frozen_meat": {
    "ar": "لحم مجمد",
    "emoji": "",
    "en": "frozen meat",
+   "note": ""
+  },
+  "goat_meat": {
+   "ar": "لحم ماعز",
+   "emoji": "",
+   "en": "goat meat",
    "note": ""
   },
   "grilled_chicken": {
@@ -6906,6 +7535,12 @@
    "en": "mutton",
    "note": ""
   },
+  "rice_and_chicken": {
+   "ar": "أرز مع دجاج",
+   "emoji": "",
+   "en": "rice and chicken",
+   "note": ""
+  },
   "roast": {
    "ar": "مشوي في الفرن",
    "emoji": "",
@@ -6922,6 +7557,12 @@
    "ar": "سردين",
    "emoji": "",
    "en": "sardine",
+   "note": ""
+  },
+  "sausage": {
+   "ar": "نقانق",
+   "emoji": "",
+   "en": "sausage",
    "note": ""
   },
   "shrimp": {
@@ -6974,10 +7615,40 @@
    "en": "cough",
    "note": ""
   },
+  "cough_syrup": {
+   "ar": "شراب سعال",
+   "emoji": "",
+   "en": "cough syrup",
+   "note": ""
+  },
+  "crutches": {
+   "ar": "عكازات",
+   "emoji": "",
+   "en": "crutches",
+   "note": ""
+  },
   "dentist": {
    "ar": "طبيب أسنان",
    "emoji": "",
    "en": "dentist",
+   "note": ""
+  },
+  "diarrhea": {
+   "ar": "إسهال",
+   "emoji": "",
+   "en": "diarrhea",
+   "note": ""
+  },
+  "dizzy": {
+   "ar": "دوار",
+   "emoji": "",
+   "en": "dizzy",
+   "note": ""
+  },
+  "eye_drops": {
+   "ar": "قطرة عين",
+   "emoji": "",
+   "en": "eye drops",
    "note": ""
   },
   "fever": {
@@ -6996,6 +7667,12 @@
    "ar": "صداع",
    "emoji": "",
    "en": "headache",
+   "note": ""
+  },
+  "health": {
+   "ar": "صحة",
+   "emoji": "",
+   "en": "health",
    "note": ""
   },
   "healthy": {
@@ -7022,10 +7699,22 @@
    "en": "nurse",
    "note": ""
   },
+  "ointment": {
+   "ar": "مرهم",
+   "emoji": "",
+   "en": "ointment",
+   "note": ""
+  },
   "pain": {
    "ar": "ألم",
    "emoji": "",
    "en": "pain",
+   "note": ""
+  },
+  "painkiller": {
+   "ar": "مسكن",
+   "emoji": "",
+   "en": "painkiller",
    "note": ""
   },
   "patient": {
@@ -7046,10 +7735,40 @@
    "en": "prescription",
    "note": ""
   },
+  "rash": {
+   "ar": "طفح جلدي",
+   "emoji": "",
+   "en": "rash",
+   "note": ""
+  },
   "recovery": {
    "ar": "شفاء",
    "emoji": "",
    "en": "recovery",
+   "note": ""
+  },
+  "rest": {
+   "ar": "راحة",
+   "emoji": "",
+   "en": "rest",
+   "note": ""
+  },
+  "runny_nose": {
+   "ar": "سيلان الأنف",
+   "emoji": "",
+   "en": "runny nose",
+   "note": ""
+  },
+  "sneeze": {
+   "ar": "يعطس",
+   "emoji": "",
+   "en": "sneeze",
+   "note": ""
+  },
+  "sore_throat": {
+   "ar": "التهاب حلق",
+   "emoji": "",
+   "en": "sore throat",
    "note": ""
   },
   "stomachache": {
@@ -7062,6 +7781,12 @@
    "ar": "عملية جراحية",
    "emoji": "",
    "en": "surgery",
+   "note": ""
+  },
+  "swelling": {
+   "ar": "تورم",
+   "emoji": "",
+   "en": "swelling",
    "note": ""
   },
   "syrup": {
@@ -7088,24 +7813,72 @@
    "en": "toothache",
    "note": ""
   },
+  "vaccination": {
+   "ar": "تطعيم",
+   "emoji": "",
+   "en": "vaccination",
+   "note": ""
+  },
+  "vomit": {
+   "ar": "يتقيأ",
+   "emoji": "",
+   "en": "vomit",
+   "note": ""
+  },
+  "wheelchair": {
+   "ar": "كرسي متحرك",
+   "emoji": "",
+   "en": "wheelchair",
+   "note": ""
+  },
   "wound": {
    "ar": "جرح",
    "emoji": "",
    "en": "wound",
    "note": ""
+  },
+  "x_ray": {
+   "ar": "أشعة سينية",
+   "emoji": "",
+   "en": "X-ray",
+   "note": ""
   }
  },
  "life.personal_care": {
+  "ablution": {
+   "ar": "وضوء",
+   "emoji": "",
+   "en": "ablution",
+   "note": ""
+  },
   "bath": {
    "ar": "استحمام",
    "emoji": "",
    "en": "bath",
    "note": ""
   },
+  "bath_towel": {
+   "ar": "منشفة استحمام",
+   "emoji": "",
+   "en": "bath towel",
+   "note": ""
+  },
+  "bathroom_mirror": {
+   "ar": "مرآة الحمام",
+   "emoji": "",
+   "en": "bathroom mirror",
+   "note": ""
+  },
   "beard": {
    "ar": "لحية",
    "emoji": "",
    "en": "beard",
+   "note": ""
+  },
+  "brushing_teeth": {
+   "ar": "تنظيف الأسنان",
+   "emoji": "",
+   "en": "brushing teeth",
    "note": ""
   },
   "clean_hands": {
@@ -7120,10 +7893,22 @@
    "en": "comb",
    "note": ""
   },
+  "combing_hair": {
+   "ar": "تمشيط الشعر",
+   "emoji": "",
+   "en": "combing hair",
+   "note": ""
+  },
   "cotton": {
    "ar": "قطن",
    "emoji": "",
    "en": "cotton",
+   "note": ""
+  },
+  "cream": {
+   "ar": "كريم",
+   "emoji": "",
+   "en": "cream",
    "note": ""
   },
   "deodorant": {
@@ -7136,6 +7921,12 @@
    "ar": "غسول وجه",
    "emoji": "",
    "en": "face wash",
+   "note": ""
+  },
+  "hair_dryer": {
+   "ar": "مجفف شعر",
+   "emoji": "",
+   "en": "hair dryer",
    "note": ""
   },
   "hair_oil": {
@@ -7156,10 +7947,22 @@
    "en": "hand wash",
    "note": ""
   },
+  "henna": {
+   "ar": "حناء",
+   "emoji": "",
+   "en": "henna",
+   "note": ""
+  },
   "hygiene": {
    "ar": "نظافة شخصية",
    "emoji": "",
    "en": "hygiene",
+   "note": ""
+  },
+  "kohl": {
+   "ar": "كحل",
+   "emoji": "",
+   "en": "kohl",
    "note": ""
   },
   "lotion": {
@@ -7192,6 +7995,12 @@
    "en": "nail clipper",
    "note": ""
   },
+  "oil_massage": {
+   "ar": "تدليك بالزيت",
+   "emoji": "",
+   "en": "oil massage",
+   "note": ""
+  },
   "perfume": {
    "ar": "عطر",
    "emoji": "",
@@ -7208,6 +8017,12 @@
    "ar": "شامبو",
    "emoji": "",
    "en": "shampoo",
+   "note": ""
+  },
+  "shaving": {
+   "ar": "حلاقة",
+   "emoji": "",
+   "en": "shaving",
    "note": ""
   },
   "soap": {
@@ -7244,6 +8059,18 @@
    "ar": "منشفة",
    "emoji": "",
    "en": "towel",
+   "note": ""
+  },
+  "trimming_nails": {
+   "ar": "قص الأظافر",
+   "emoji": "",
+   "en": "trimming nails",
+   "note": ""
+  },
+  "washing_hair": {
+   "ar": "غسل الشعر",
+   "emoji": "",
+   "en": "washing hair",
    "note": ""
   }
  },
@@ -7956,6 +8783,24 @@
    "en": "breakfast",
    "note": ""
   },
+  "buffet": {
+   "ar": "بوفيه",
+   "emoji": "",
+   "en": "buffet",
+   "note": ""
+  },
+  "caf": {
+   "ar": "مقهى",
+   "emoji": "",
+   "en": "café",
+   "note": ""
+  },
+  "canteen": {
+   "ar": "كافتيريا",
+   "emoji": "",
+   "en": "canteen",
+   "note": ""
+  },
   "chef": {
    "ar": "طاهي",
    "emoji": "",
@@ -7980,6 +8825,18 @@
    "en": "dinner",
    "note": ""
   },
+  "enjoy_your_meal": {
+   "ar": "بالهناء والشفاء",
+   "emoji": "",
+   "en": "enjoy your meal",
+   "note": ""
+  },
+  "fast_food": {
+   "ar": "وجبات سريعة",
+   "emoji": "",
+   "en": "fast food",
+   "note": ""
+  },
   "fork": {
    "ar": "شوكة",
    "emoji": "",
@@ -7996,6 +8853,12 @@
    "ar": "جائع",
    "emoji": "",
    "en": "hungry",
+   "note": ""
+  },
+  "i_am_vegetarian": {
+   "ar": "أنا نباتي",
+   "emoji": "",
+   "en": "I am vegetarian",
    "note": ""
   },
   "knife": {
@@ -8028,6 +8891,12 @@
    "en": "napkin",
    "note": ""
   },
+  "not_spicy": {
+   "ar": "غير حار",
+   "emoji": "",
+   "en": "not spicy",
+   "note": ""
+  },
   "order": {
    "ar": "طلب",
    "emoji": "",
@@ -8052,6 +8921,18 @@
    "en": "restaurant",
    "note": ""
   },
+  "salt_shaker": {
+   "ar": "مملحة",
+   "emoji": "",
+   "en": "salt shaker",
+   "note": ""
+  },
+  "spicy_food": {
+   "ar": "طعام حار",
+   "emoji": "",
+   "en": "spicy food",
+   "note": ""
+  },
   "spoon": {
    "ar": "ملعقة",
    "emoji": "",
@@ -8062,6 +8943,12 @@
    "ar": "مقبلات",
    "emoji": "",
    "en": "starter",
+   "note": ""
+  },
+  "sweet_dish": {
+   "ar": "طبق حلو",
+   "emoji": "",
+   "en": "sweet dish",
    "note": ""
   },
   "table_for_two": {
@@ -8076,16 +8963,40 @@
    "en": "takeaway",
    "note": ""
   },
+  "the_bill_please": {
+   "ar": "الحساب من فضلك",
+   "emoji": "",
+   "en": "the bill please",
+   "note": ""
+  },
   "tip": {
    "ar": "بقشيش",
    "emoji": "",
    "en": "tip",
    "note": ""
   },
+  "tray": {
+   "ar": "صينية",
+   "emoji": "",
+   "en": "tray",
+   "note": ""
+  },
   "waiter": {
    "ar": "نادل",
    "emoji": "",
    "en": "waiter",
+   "note": ""
+  },
+  "waitress": {
+   "ar": "نادلة",
+   "emoji": "",
+   "en": "waitress",
+   "note": ""
+  },
+  "water_please": {
+   "ar": "ماء من فضلك",
+   "emoji": "",
+   "en": "water please",
    "note": ""
   }
  },
@@ -8242,10 +9153,22 @@
    "en": "bag",
    "note": ""
   },
+  "bargain": {
+   "ar": "مساومة",
+   "emoji": "",
+   "en": "bargain",
+   "note": ""
+  },
   "basket": {
    "ar": "سلة",
    "emoji": "",
    "en": "basket",
+   "note": ""
+  },
+  "brand": {
+   "ar": "ماركة",
+   "emoji": "",
+   "en": "brand",
    "note": ""
   },
   "buy": {
@@ -8296,6 +9219,12 @@
    "en": "customer",
    "note": ""
   },
+  "delivery": {
+   "ar": "توصيل",
+   "emoji": "",
+   "en": "delivery",
+   "note": ""
+  },
   "discount": {
    "ar": "خصم",
    "emoji": "",
@@ -8314,16 +9243,58 @@
    "en": "fit",
    "note": ""
   },
+  "fitting_room": {
+   "ar": "غرفة قياس",
+   "emoji": "",
+   "en": "fitting room",
+   "note": ""
+  },
+  "fresh": {
+   "ar": "طازج",
+   "emoji": "",
+   "en": "fresh",
+   "note": ""
+  },
+  "grocery_store": {
+   "ar": "بقالة",
+   "emoji": "",
+   "en": "grocery store",
+   "note": ""
+  },
+  "label": {
+   "ar": "بطاقة سعر",
+   "emoji": "",
+   "en": "label",
+   "note": ""
+  },
   "market": {
    "ar": "سوق",
    "emoji": "",
    "en": "market",
    "note": ""
   },
+  "online_shopping": {
+   "ar": "تسوق إلكتروني",
+   "emoji": "",
+   "en": "online shopping",
+   "note": ""
+  },
   "open": {
    "ar": "مفتوح",
    "emoji": "",
    "en": "open",
+   "note": ""
+  },
+  "order_online": {
+   "ar": "يطلب عبر الإنترنت",
+   "emoji": "",
+   "en": "order online",
+   "note": ""
+  },
+  "packet": {
+   "ar": "علبة",
+   "emoji": "",
+   "en": "packet",
    "note": ""
   },
   "pay": {
@@ -8342,6 +9313,30 @@
    "ar": "إيصال",
    "emoji": "",
    "en": "receipt",
+   "note": ""
+  },
+  "refund": {
+   "ar": "استرداد",
+   "emoji": "",
+   "en": "refund",
+   "note": ""
+  },
+  "return": {
+   "ar": "يرجع",
+   "emoji": "",
+   "en": "return",
+   "note": ""
+  },
+  "sale": {
+   "ar": "تخفيضات",
+   "emoji": "",
+   "en": "sale",
+   "note": ""
+  },
+  "scale_shop": {
+   "ar": "ميزان المحل",
+   "emoji": "",
+   "en": "scale shop",
    "note": ""
   },
   "sell": {
@@ -8374,6 +9369,12 @@
    "en": "shopping list",
    "note": ""
   },
+  "shopping_mall": {
+   "ar": "مركز تسوق",
+   "emoji": "",
+   "en": "shopping mall",
+   "note": ""
+  },
   "size": {
    "ar": "مقاس",
    "emoji": "",
@@ -8384,6 +9385,18 @@
    "ar": "سوبر ماركت",
    "emoji": "",
    "en": "supermarket",
+   "note": ""
+  },
+  "try_on": {
+   "ar": "يجرب",
+   "emoji": "",
+   "en": "try on",
+   "note": ""
+  },
+  "weigh": {
+   "ar": "يزن",
+   "emoji": "",
+   "en": "weigh",
    "note": ""
   }
  },
