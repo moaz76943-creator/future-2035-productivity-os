@@ -388,6 +388,8 @@ class BackupService {
         }
       }
     });
+    // The tables were emptied with plain statements: tell every open screen to read again.
+    _db.markTablesUpdated(_db.allTables);
     return count;
   }
 }

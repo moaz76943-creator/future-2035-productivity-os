@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Από αρχείο",
   "speechTitle": "Ομιλία",
   "speechAppLanguage": "Γλώσσα εφαρμογής",
-  "speechFrontLanguage": "Γλώσσα μπροστινής όψης",
-  "speechBackLanguage": "Γλώσσα πίσω όψης",
   "speechRepeat": "Επανάληψη κάθε ανάγνωσης",
   "speechRate": "Ταχύτητα",
   "speechAutoRead": "Αυτόματη ανάγνωση της ερώτησης",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Προαιρετικό. Αφήστε κενό για χωρίς κωδικό ή χρησιμοποιήστε τουλάχιστον {count} χαρακτήρες. Ένας χαμένος κωδικός δεν ανακτάται.",
   "engageShareTasks": "Οργανώνω τη μέρα μου με το Deep Focus — εργασίες και ένα ήρεμο χρονόμετρο συγκέντρωσης σε μία απλή εφαρμογή ✅\nΔοκιμάστε δωρεάν στο Google Play:",
   "engageShareGoals": "Προχωρώ προς τους στόχους μου με το Deep Focus — μικρά βήματα, με ηρεμία 🎯\nΔοκιμάστε δωρεάν στο Google Play:",
-  "engageShareSounds": "Συγκεντρώνομαι με ήρεμους ήχους της φύσης στο Deep Focus — βροχή, κύματα και πουλιά του δάσους 🌿\nΔοκιμάστε δωρεάν στο Google Play:"
+  "engageShareSounds": "Συγκεντρώνομαι με ήρεμους ήχους της φύσης στο Deep Focus — βροχή, κύματα και πουλιά του δάσους 🌿\nΔοκιμάστε δωρεάν στο Google Play:",
+  "pairTitle": "Ζεύγος γλωσσών",
+  "pairLearn": "Μαθαίνω",
+  "pairMine": "Η γλώσσα μου",
+  "pairSwap": "Εναλλαγή γλωσσών"
 }

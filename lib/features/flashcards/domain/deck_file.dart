@@ -2,9 +2,18 @@ import 'dart:convert';
 
 /// Header of a deck file shared by another copy of the app.
 class DeckFileInfo {
-  const DeckFileInfo({required this.name, required this.description});
+  const DeckFileInfo({
+    required this.name,
+    required this.description,
+    this.frontLang = '',
+    this.backLang = '',
+  });
   final String name;
   final String description;
+
+  /// Language tags of the two sides ('' = not set).
+  final String frontLang;
+  final String backLang;
 }
 
 /// Reads the deck header from [text]; null when it is not this app's deck
@@ -18,8 +27,16 @@ DeckFileInfo? parseDeckFile(String text) {
     return DeckFileInfo(
       name: name.isEmpty ? 'Deck' : (name.length > 80 ? name.substring(0, 80) : name),
       description: '${j['description'] ?? ''}',
+      frontLang: _tag(j['frontLang']),
+      backLang: _tag(j['backLang']),
     );
   } on Object {
     return null;
   }
+}
+
+/// A language tag from a file: letters, digits, `-` and `_` only, at most 16 characters.
+String _tag(Object? v) {
+  final s = '${v ?? ''}'.trim();
+  return RegExp(r'^[A-Za-z0-9_-]{1,16}$').hasMatch(s) ? s : '';
 }

@@ -14,6 +14,9 @@ extension FlashcardsTransfer on FlashcardsRepository {
       'version': 1,
       'name': deck.name,
       'description': deck.description,
+      // The language pair travels with the deck (readers of version 1 ignore unknown keys).
+      if (deck.frontLang.isNotEmpty) 'frontLang': deck.frontLang,
+      if (deck.backLang.isNotEmpty) 'backLang': deck.backLang,
       'cards': [
         for (final c in cards)
           {

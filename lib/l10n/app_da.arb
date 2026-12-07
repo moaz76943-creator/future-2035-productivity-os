@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Fra fil",
   "speechTitle": "Tale",
   "speechAppLanguage": "Appens sprog",
-  "speechFrontLanguage": "Forsidens sprog",
-  "speechBackLanguage": "Bagsidens sprog",
   "speechRepeat": "Gentag hver oplæsning",
   "speechRate": "Hastighed",
   "speechAutoRead": "Læs spørgsmålet op automatisk",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Valgfrit. Lad feltet stå tomt for ingen adgangskode, eller brug mindst {count} tegn. En mistet adgangskode kan ikke gendannes.",
   "engageShareTasks": "Jeg planlægger min dag med Deep Focus — opgaver og en rolig fokustimer i én enkel app ✅\nPrøv den gratis på Google Play:",
   "engageShareGoals": "Jeg arbejder mod mine mål med Deep Focus — små skridt, fulgt i ro og mag 🎯\nPrøv den gratis på Google Play:",
-  "engageShareSounds": "Jeg fokuserer med rolige naturlyde i Deep Focus — regn, havbølger og fugle i skoven 🌿\nPrøv den gratis på Google Play:"
+  "engageShareSounds": "Jeg fokuserer med rolige naturlyde i Deep Focus — regn, havbølger og fugle i skoven 🌿\nPrøv den gratis på Google Play:",
+  "pairTitle": "Sprogpar",
+  "pairLearn": "Jeg lærer",
+  "pairMine": "Mit sprog",
+  "pairSwap": "Byt sprog"
 }

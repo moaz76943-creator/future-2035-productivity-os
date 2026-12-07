@@ -884,8 +884,6 @@
   "flashcardsImportFile": "ફાઇલમાંથી",
   "speechTitle": "વાણી",
   "speechAppLanguage": "ઍપની ભાષા",
-  "speechFrontLanguage": "આગળની બાજુની ભાષા",
-  "speechBackLanguage": "પાછળની બાજુની ભાષા",
   "speechRepeat": "દરેક વાંચન ફરી કરો",
   "speechRate": "ઝડપ",
   "speechAutoRead": "પ્રશ્ન આપમેળે વાંચો",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "વૈકલ્પિક. પાસવર્ડ વિના રાખવા ખાલી છોડો, અથવા ઓછામાં ઓછા {count} અક્ષરો વાપરો. ગુમ થયેલો પાસવર્ડ પાછો મેળવી શકાતો નથી.",
   "engageShareTasks": "Deep Focus સાથે મારો દિવસ ગોઠવું છું — ટાસ્ક અને શાંત ફોકસ ટાઈમર એક સરળ એપમાં ✅\nGoogle Play પર મફત અજમાવો:",
   "engageShareGoals": "Deep Focus સાથે મારા લક્ષ્ય તરફ આગળ વધું છું — નાના પગલાં, શાંતિથી ટ્રેક કરેલા 🎯\nGoogle Play પર મફત અજમાવો:",
-  "engageShareSounds": "Deep Focus પર કુદરતના શાંત અવાજો સાથે ધ્યાન કેન્દ્રિત કરું છું — વરસાદ, દરિયાના મોજાં અને જંગલનાં પક્ષીઓ 🌿\nGoogle Play પર મફત અજમાવો:"
+  "engageShareSounds": "Deep Focus પર કુદરતના શાંત અવાજો સાથે ધ્યાન કેન્દ્રિત કરું છું — વરસાદ, દરિયાના મોજાં અને જંગલનાં પક્ષીઓ 🌿\nGoogle Play પર મફત અજમાવો:",
+  "pairTitle": "ભાષા જોડી",
+  "pairLearn": "હું શીખું છું",
+  "pairMine": "મારી ભાષા",
+  "pairSwap": "ભાષાઓ અદલાબદલી કરો"
 }

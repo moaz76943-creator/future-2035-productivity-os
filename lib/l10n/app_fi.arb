@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Tiedostosta",
   "speechTitle": "Puhe",
   "speechAppLanguage": "Sovelluksen kieli",
-  "speechFrontLanguage": "Etupuolen kieli",
-  "speechBackLanguage": "Takapuolen kieli",
   "speechRepeat": "Toista jokainen luenta",
   "speechRate": "Nopeus",
   "speechAutoRead": "Lue kysymys automaattisesti",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Valinnainen. Jätä tyhjäksi, jos et halua salasanaa, tai käytä vähintään {count} merkkiä. Kadonnutta salasanaa ei voi palauttaa.",
   "engageShareTasks": "Suunnittelen päiväni Deep Focusilla — tehtävät ja rauhallinen keskittymisajastin yhdessä yksinkertaisessa sovelluksessa ✅\nKokeile ilmaiseksi Google Playssa:",
   "engageShareGoals": "Etenen kohti tavoitteitani Deep Focusilla — pieniä askelia, rauhassa seurattuna 🎯\nKokeile ilmaiseksi Google Playssa:",
-  "engageShareSounds": "Keskityn Deep Focusissa rauhallisten luonnonäänten kanssa — sade, meren aallot ja metsän linnut 🌿\nKokeile ilmaiseksi Google Playssa:"
+  "engageShareSounds": "Keskityn Deep Focusissa rauhallisten luonnonäänten kanssa — sade, meren aallot ja metsän linnut 🌿\nKokeile ilmaiseksi Google Playssa:",
+  "pairTitle": "Kielipari",
+  "pairLearn": "Opiskelen",
+  "pairMine": "Oma kieleni",
+  "pairSwap": "Vaihda kielet"
 }

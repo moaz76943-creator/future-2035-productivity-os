@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Uit lêer",
   "speechTitle": "Spraak",
   "speechAppLanguage": "Apptaal",
-  "speechFrontLanguage": "Taal van voorkant",
-  "speechBackLanguage": "Taal van agterkant",
   "speechRepeat": "Herhaal elke lesing",
   "speechRate": "Spoed",
   "speechAutoRead": "Lees die vraag outomaties",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Opsioneel. Los leeg vir geen wagwoord, of gebruik minstens {count} karakters. ’n Verlore wagwoord kan nie herwin word nie.",
   "engageShareTasks": "Beplan my dag met Deep Focus — take en ’n kalm fokustimer in een eenvoudige toep ✅\nProbeer dit gratis op Google Play:",
   "engageShareGoals": "Werk aan my doelwitte met Deep Focus — klein stappies, kalm opgevolg 🎯\nProbeer dit gratis op Google Play:",
-  "engageShareSounds": "Fokus met kalm natuurgeluide op Deep Focus — reën, seegolwe en woudvoëls 🌿\nProbeer dit gratis op Google Play:"
+  "engageShareSounds": "Fokus met kalm natuurgeluide op Deep Focus — reën, seegolwe en woudvoëls 🌿\nProbeer dit gratis op Google Play:",
+  "pairTitle": "Taalpaar",
+  "pairLearn": "Ek leer",
+  "pairMine": "My taal",
+  "pairSwap": "Wissel tale"
 }

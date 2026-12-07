@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Dosyadan",
   "speechTitle": "Sesli okuma",
   "speechAppLanguage": "Uygulama dili",
-  "speechFrontLanguage": "Ön yüz dili",
-  "speechBackLanguage": "Arka yüz dili",
   "speechRepeat": "Her okumayı tekrarla",
   "speechRate": "Hız",
   "speechAutoRead": "Soruyu otomatik oku",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "İsteğe bağlı. Parolasız için boş bırakın veya en az {count} karakter kullanın. Kaybolan parola geri alınamaz.",
   "engageShareTasks": "Günümü Deep Focus ile planlıyorum — görevler ve sakin bir odak zamanlayıcısı tek bir basit uygulamada ✅\nGoogle Play’de ücretsiz deneyin:",
   "engageShareGoals": "Deep Focus ile hedeflerime ilerliyorum — küçük adımlar, sakin takip 🎯\nGoogle Play’de ücretsiz deneyin:",
-  "engageShareSounds": "Deep Focus’ta sakin doğa sesleriyle odaklanıyorum — yağmur, deniz dalgaları ve orman kuşları 🌿\nGoogle Play’de ücretsiz deneyin:"
+  "engageShareSounds": "Deep Focus’ta sakin doğa sesleriyle odaklanıyorum — yağmur, deniz dalgaları ve orman kuşları 🌿\nGoogle Play’de ücretsiz deneyin:",
+  "pairTitle": "Dil çifti",
+  "pairLearn": "Öğreniyorum",
+  "pairMine": "Dilim",
+  "pairSwap": "Dilleri değiştir"
 }

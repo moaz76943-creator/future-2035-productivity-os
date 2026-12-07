@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Из файла",
   "speechTitle": "Озвучивание",
   "speechAppLanguage": "Язык приложения",
-  "speechFrontLanguage": "Язык лицевой стороны",
-  "speechBackLanguage": "Язык оборотной стороны",
   "speechRepeat": "Повторять чтение",
   "speechRate": "Скорость",
   "speechAutoRead": "Читать вопрос автоматически",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Необязательно. Оставьте пустым, чтобы не использовать пароль, или введите не менее {count} символов. Утерянный пароль восстановить нельзя.",
   "engageShareTasks": "Планирую день с Deep Focus — задачи и спокойный таймер фокуса в одном простом приложении ✅\nПопробуйте бесплатно в Google Play:",
   "engageShareGoals": "Иду к своим целям с Deep Focus — маленькие шаги, спокойный учёт 🎯\nПопробуйте бесплатно в Google Play:",
-  "engageShareSounds": "Сосредотачиваюсь под спокойные звуки природы в Deep Focus — дождь, морской прибой и лесные птицы 🌿\nПопробуйте бесплатно в Google Play:"
+  "engageShareSounds": "Сосредотачиваюсь под спокойные звуки природы в Deep Focus — дождь, морской прибой и лесные птицы 🌿\nПопробуйте бесплатно в Google Play:",
+  "pairTitle": "Языковая пара",
+  "pairLearn": "Я изучаю",
+  "pairMine": "Мой язык",
+  "pairSwap": "Поменять языки"
 }

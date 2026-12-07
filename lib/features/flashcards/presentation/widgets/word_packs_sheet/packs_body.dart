@@ -53,6 +53,7 @@ extension _PacksBody on _WordPacksSheetState {
       enByArabic: enByAr,
       appCode: appCode,
       enKeyByWord: enKeys,
+      englishFallback: appCode == 'en',
     );
     int translated(String b) =>
         learn.branch(b, level: level).keys.where((k) => meaningOf(k) != null).length;
@@ -88,24 +89,7 @@ extension _PacksBody on _WordPacksSheetState {
   }
 
   List<Widget> _packsSection(AppLocalizations l10n, TextStyle? muted, _PackPlan? plan) {
-    final chosen = _choices.where((l) => l.tag == _learn).firstOrNull;
     return [
-      if (chosen != null)
-        Padding(
-          padding: const EdgeInsets.only(bottom: Space.sm),
-          child: ListTile(
-            key: const Key('wordPacksChosen'),
-            shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(Radii.md),
-              side: BorderSide(color: context.lux.hairline),
-            ),
-            leading: const Icon(Icons.translate_rounded),
-            title: Text(chosen.nativeName),
-            trailing: const Icon(Icons.swap_horiz_rounded),
-            onTap: _backToLanguages,
-          ),
-        ),
-      if (chosen != null) _backTile(l10n),
       if (_failed)
         Column(
           key: const Key('wordPacksError'),

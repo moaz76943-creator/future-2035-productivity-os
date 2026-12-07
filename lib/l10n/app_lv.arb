@@ -884,8 +884,6 @@
   "flashcardsImportFile": "No faila",
   "speechTitle": "Runa",
   "speechAppLanguage": "Lietotnes valoda",
-  "speechFrontLanguage": "Priekšpuses valoda",
-  "speechBackLanguage": "Aizmugures valoda",
   "speechRepeat": "Atkārtot katru nolasīšanu",
   "speechRate": "Ātrums",
   "speechAutoRead": "Automātiski nolasīt jautājumu",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Nav obligāti. Atstājiet tukšu, ja paroles nav, vai izmantojiet vismaz {count} rakstzīmes. Pazaudētu paroli atjaunot nevar.",
   "engageShareTasks": "Plānoju dienu ar Deep Focus — uzdevumi un mierīgs koncentrēšanās taimeris vienā vienkāršā lietotnē ✅\nIzmēģiniet bez maksas Google Play:",
   "engageShareGoals": "Virzos uz saviem mērķiem ar Deep Focus — mazi soļi, mierīgi izsekoti 🎯\nIzmēģiniet bez maksas Google Play:",
-  "engageShareSounds": "Koncentrējos ar mierīgām dabas skaņām Deep Focus — lietus, jūras viļņi un meža putni 🌿\nIzmēģiniet bez maksas Google Play:"
+  "engageShareSounds": "Koncentrējos ar mierīgām dabas skaņām Deep Focus — lietus, jūras viļņi un meža putni 🌿\nIzmēģiniet bez maksas Google Play:",
+  "pairTitle": "Valodu pāris",
+  "pairLearn": "Es mācos",
+  "pairMine": "Mana valoda",
+  "pairSwap": "Apmainīt valodas"
 }

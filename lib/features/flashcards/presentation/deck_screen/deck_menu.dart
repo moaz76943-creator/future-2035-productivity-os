@@ -99,6 +99,7 @@ extension _DeckMenuSheet on _DeckScreenState {
                     item(_DeckMenu.exportCsv, Icons.table_view_rounded, l10n.transferDeckFormats),
                     SectionHeader(title: l10n.flashMenuDeck),
                     item(_DeckMenu.edit, Icons.edit_outlined, l10n.deckEdit),
+                    item(_DeckMenu.pair, Icons.translate_rounded, l10n.pairTitle),
                     item(_DeckMenu.stats, Icons.insights_rounded, l10n.flashcardsStats),
                     item(_DeckMenu.layout, Icons.view_agenda_outlined, l10n.flashcardsLayoutTitle),
                     item(_DeckMenu.speech, Icons.record_voice_over_outlined, l10n.speechTitle),
@@ -128,6 +129,8 @@ extension _DeckMenuSheet on _DeckScreenState {
         await _exportFormats(deck);
       case _DeckMenu.edit:
         await _editDeck(deck);
+      case _DeckMenu.pair:
+        await showDeckLanguagePair(context, ref, deck);
       case _DeckMenu.stats:
         await context.push(Routes.deckStats(deck.id));
       case _DeckMenu.layout:

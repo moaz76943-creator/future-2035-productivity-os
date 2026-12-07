@@ -38,6 +38,9 @@ final incomingDeckProvider = Provider<void>((ref) {
         color: Palette.swatches[(info.name.hashCode & 0x7fffffff) % Palette.swatches.length]
             .toARGB32(),
       );
+      if (info.frontLang.isNotEmpty || info.backLang.isNotEmpty) {
+        await repo.setDeckLanguages(deckId, front: info.frontLang, back: info.backLang);
+      }
       added = (await repo.importCards(deckId, text)).added;
     } on Object {
       deckId = null;

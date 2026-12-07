@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Dari file",
   "speechTitle": "Ucapan",
   "speechAppLanguage": "Bahasa aplikasi",
-  "speechFrontLanguage": "Bahasa sisi depan",
-  "speechBackLanguage": "Bahasa sisi belakang",
   "speechRepeat": "Ulangi setiap bacaan",
   "speechRate": "Kecepatan",
   "speechAutoRead": "Bacakan pertanyaan otomatis",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Opsional. Kosongkan jika tanpa kata sandi, atau gunakan minimal {count} karakter. Kata sandi yang hilang tidak dapat dipulihkan.",
   "engageShareTasks": "Merencanakan hari dengan Deep Focus — tugas dan timer fokus yang tenang dalam satu aplikasi sederhana ✅\nCoba gratis di Google Play:",
   "engageShareGoals": "Menuju tujuan dengan Deep Focus — langkah kecil, dipantau dengan tenang 🎯\nCoba gratis di Google Play:",
-  "engageShareSounds": "Fokus dengan suara alam yang menenangkan di Deep Focus — hujan, ombak laut, dan burung hutan 🌿\nCoba gratis di Google Play:"
+  "engageShareSounds": "Fokus dengan suara alam yang menenangkan di Deep Focus — hujan, ombak laut, dan burung hutan 🌿\nCoba gratis di Google Play:",
+  "pairTitle": "Pasangan bahasa",
+  "pairLearn": "Saya belajar",
+  "pairMine": "Bahasa saya",
+  "pairSwap": "Tukar bahasa"
 }

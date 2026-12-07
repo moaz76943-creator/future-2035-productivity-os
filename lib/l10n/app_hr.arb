@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Iz datoteke",
   "speechTitle": "Govor",
   "speechAppLanguage": "Jezik aplikacije",
-  "speechFrontLanguage": "Jezik prednje strane",
-  "speechBackLanguage": "Jezik stražnje strane",
   "speechRepeat": "Ponovi svako čitanje",
   "speechRate": "Brzina",
   "speechAutoRead": "Automatski pročitaj pitanje",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Nije obavezno. Ostavite prazno za bez lozinke ili unesite najmanje {count} znakova. Izgubljena lozinka ne može se povratiti.",
   "engageShareTasks": "Planiram dan uz Deep Focus — zadaci i mirni tajmer za fokus u jednoj jednostavnoj aplikaciji ✅\nIsprobajte besplatno na Google Playu:",
   "engageShareGoals": "Radim na svojim ciljevima uz Deep Focus — mali koraci, mirno praćeni 🎯\nIsprobajte besplatno na Google Playu:",
-  "engageShareSounds": "Fokusiram se uz umirujuće zvukove prirode u Deep Focusu — kiša, morski valovi i šumske ptice 🌿\nIsprobajte besplatno na Google Playu:"
+  "engageShareSounds": "Fokusiram se uz umirujuće zvukove prirode u Deep Focusu — kiša, morski valovi i šumske ptice 🌿\nIsprobajte besplatno na Google Playu:",
+  "pairTitle": "Jezični par",
+  "pairLearn": "Učim",
+  "pairMine": "Moj jezik",
+  "pairSwap": "Zamijeni jezike"
 }

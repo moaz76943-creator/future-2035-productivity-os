@@ -149,7 +149,7 @@ class _SpeechSheetState extends ConsumerState<_SpeechSheet> {
           Semantics(header: true, child: Text(l10n.speechTitle, style: context.text.titleLarge)),
           const SizedBox(height: Space.md),
           _side(
-            l10n.speechFrontLanguage,
+            l10n.pairLearn,
             _front,
             (v) => _front = v,
             const Key('speechFront'),
@@ -157,7 +157,7 @@ class _SpeechSheetState extends ConsumerState<_SpeechSheet> {
           ),
           const SizedBox(height: Space.md),
           _side(
-            l10n.speechBackLanguage,
+            l10n.pairMine,
             _back,
             (v) => _back = v,
             const Key('speechBack'),

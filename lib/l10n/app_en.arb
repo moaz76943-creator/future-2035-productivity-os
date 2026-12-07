@@ -4335,14 +4335,6 @@
   "@speechAppLanguage": {
     "description": "speechAppLanguage"
   },
-  "speechFrontLanguage": "Front language",
-  "@speechFrontLanguage": {
-    "description": "speechFrontLanguage"
-  },
-  "speechBackLanguage": "Back language",
-  "@speechBackLanguage": {
-    "description": "speechBackLanguage"
-  },
   "speechRepeat": "Repeat each reading",
   "@speechRepeat": {
     "description": "speechRepeat"
@@ -7082,5 +7074,21 @@
   "engageShareSounds": "Focusing with calm nature sounds on Deep Focus — rain, ocean waves and forest birds 🌿\nTry it free on Google Play:",
   "@engageShareSounds": {
     "description": "Share text from the Sounds screen; the store link follows on a new line"
+  },
+  "pairTitle": "Language pair",
+  "@pairTitle": {
+    "description": "Language pair: pairTitle"
+  },
+  "pairLearn": "I'm learning",
+  "@pairLearn": {
+    "description": "Language pair: pairLearn"
+  },
+  "pairMine": "My language",
+  "@pairMine": {
+    "description": "Language pair: pairMine"
+  },
+  "pairSwap": "Swap languages",
+  "@pairSwap": {
+    "description": "Language pair: pairSwap"
   }
 }

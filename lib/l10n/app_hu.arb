@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Fájlból",
   "speechTitle": "Beszéd",
   "speechAppLanguage": "Az alkalmazás nyelve",
-  "speechFrontLanguage": "Az előlap nyelve",
-  "speechBackLanguage": "A hátlap nyelve",
   "speechRepeat": "Minden felolvasás ismétlése",
   "speechRate": "Sebesség",
   "speechAutoRead": "A kérdés automatikus felolvasása",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Nem kötelező. Hagyja üresen jelszó nélkül, vagy adjon meg legalább {count} karaktert. Az elveszett jelszó nem állítható vissza.",
   "engageShareTasks": "A napomat a Deep Focusszal tervezem — feladatok és nyugodt fókuszidőzítő egyetlen egyszerű appban ✅\nPróbáld ki ingyen a Google Playen:",
   "engageShareGoals": "A céljaim felé haladok a Deep Focusszal — apró lépések, nyugodtan követve 🎯\nPróbáld ki ingyen a Google Playen:",
-  "engageShareSounds": "Nyugtató természeti hangokra fókuszálok a Deep Focusban — eső, tengerhullámok és erdei madarak 🌿\nPróbáld ki ingyen a Google Playen:"
+  "engageShareSounds": "Nyugtató természeti hangokra fókuszálok a Deep Focusban — eső, tengerhullámok és erdei madarak 🌿\nPróbáld ki ingyen a Google Playen:",
+  "pairTitle": "Nyelvpár",
+  "pairLearn": "Tanulom",
+  "pairMine": "Az én nyelvem",
+  "pairSwap": "Nyelvek cseréje"
 }

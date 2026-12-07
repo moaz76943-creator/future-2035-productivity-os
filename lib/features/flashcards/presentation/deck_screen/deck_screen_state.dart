@@ -41,6 +41,9 @@ class _DeckScreenState extends ConsumerState<DeckScreen> {
                 child: ErrorState(
                   title: l10n.errorGenericTitle,
                   message: l10n.flashcardsDeckNotFound,
+                  // Never a dead end: one tap back to the list of decks.
+                  retryLabel: l10n.dashOpenDecks,
+                  onRetry: () => context.go(Routes.flashcards),
                 ),
               ),
             ],

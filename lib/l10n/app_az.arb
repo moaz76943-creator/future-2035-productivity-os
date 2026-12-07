@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Fayldan",
   "speechTitle": "Nitq",
   "speechAppLanguage": "Tətbiq dili",
-  "speechFrontLanguage": "Ön tərəfin dili",
-  "speechBackLanguage": "Arxa tərəfin dili",
   "speechRepeat": "Hər oxunu təkrarla",
   "speechRate": "Sürət",
   "speechAutoRead": "Sualı avtomatik oxu",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "İstəyə bağlı. Parolsuz üçün boş buraxın və ya ən azı {count} simvol istifadə edin. İtirilmiş parol bərpa olunmur.",
   "engageShareTasks": "Günümü Deep Focus ilə planlaşdırıram — tapşırıqlar və sakit fokus taymeri bir sadə tətbiqdə ✅\nGoogle Play-də pulsuz sınayın:",
   "engageShareGoals": "Deep Focus ilə məqsədlərimə doğru irəliləyirəm — kiçik addımlar, sakit izləmə 🎯\nGoogle Play-də pulsuz sınayın:",
-  "engageShareSounds": "Deep Focus-da sakit təbiət səsləri ilə fokuslanıram — yağış, okean dalğaları və meşə quşları 🌿\nGoogle Play-də pulsuz sınayın:"
+  "engageShareSounds": "Deep Focus-da sakit təbiət səsləri ilə fokuslanıram — yağış, okean dalğaları və meşə quşları 🌿\nGoogle Play-də pulsuz sınayın:",
+  "pairTitle": "Dil cütü",
+  "pairLearn": "Öyrənirəm",
+  "pairMine": "Dilim",
+  "pairSwap": "Dilləri dəyiş"
 }

@@ -15,6 +15,7 @@ import '../../data/flashcards_repository.dart';
 import '../../data/word_packs.dart';
 import '../../domain/card_import.dart';
 import '../../domain/world_languages.dart';
+import 'language_pair_bar.dart';
 import 'word_pack_level_bar.dart';
 import 'word_pack_topics.dart';
 
@@ -25,19 +26,27 @@ final wordPackSourceProvider = Provider<WordPackSource>((_) => GithubWordPacks()
 
 /// Topic tree of downloadable words for one language to learn. Each branch becomes
 /// an ordinary deck (rename, reorder, edit or delete it like any other).
-Future<void> showWordPacks(BuildContext context) => showAppSheet<void>(
-  context: context,
-  showDragHandle: true,
-  isScrollControlled: true,
-  builder: (_) => const WordPacksSheet(),
-);
+///
+/// With [learn] and [back] (language tags) the sheet opens already on that pair, for example from a
+/// deck's language pair.
+Future<void> showWordPacks(BuildContext context, {String? learn, String? back}) =>
+    showAppSheet<void>(
+      context: context,
+      showDragHandle: true,
+      isScrollControlled: true,
+      builder: (_) => WordPacksSheet(learn: learn, back: back),
+    );
 
 /// The three packs a language needs: the one to learn, the app language's
 /// (for meanings and titles) and English (fallback).
 typedef LoadedPacks = (WordPack learn, WordPack mine, WordPack en);
 
 class WordPacksSheet extends ConsumerStatefulWidget {
-  const WordPacksSheet({super.key});
+  const WordPacksSheet({super.key, this.learn, this.back});
+
+  /// Optional starting pair (language tags): the language to learn and the one for the meanings.
+  final String? learn;
+  final String? back;
 
   @override
   ConsumerState<WordPacksSheet> createState() => _WordPacksSheetState();
@@ -66,6 +75,27 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
 
   /// `setState` for the extensions in the part files.
   void _update(VoidCallback fn) => setState(fn);
+
+  @override
+  void initState() {
+    super.initState();
+    final back = widget.back;
+    if (back != null && back.isNotEmpty) _back = _known(back);
+    final learn = widget.learn;
+    if (learn != null && learn.isNotEmpty) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) unawaited(_pick(_known(learn)));
+      });
+    }
+  }
+
+  /// The app's own tag for a language ('zh' -> 'zh-CN'), so the lists tick the right entry.
+  String _known(String tag) =>
+      AppLocales.all
+          .where((l) => l.tag == tag || packCode(l.tag) == packCode(tag))
+          .firstOrNull
+          ?.tag ??
+      tag;
 
   @override
   void dispose() {
@@ -133,29 +163,37 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
     if (_learn != null) _pick(_learn!);
   }
 
-  /// Shows and changes the meaning language: any language, not only the app's.
-  Widget _backTile(AppLocalizations l10n) {
-    final code = packCode(_backTag);
-    final name = AppLocales.all.where((l) => packCode(l.tag) == code).firstOrNull?.nativeName;
-    return Padding(
-      padding: const EdgeInsets.only(bottom: Space.sm),
-      child: ListTile(
-        key: const Key('wordPacksBack'),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(Radii.md),
-          side: BorderSide(color: context.lux.hairline),
-        ),
-        leading: const Icon(Icons.translate_rounded),
-        title: Text(l10n.speechBackLanguage),
-        subtitle: Text(name ?? _backTag),
-        trailing: Icon(_pickingBack ? Icons.close_rounded : Icons.edit_rounded),
-        onTap: () => setState(() {
-          _pickingBack = !_pickingBack;
-          _query = '';
-          _search.clear();
-        }),
-      ),
-    );
+  String? _nameOf(String? tag) {
+    if (tag == null) return null;
+    final code = packCode(tag);
+    return AppLocales.all.where((l) => packCode(l.tag) == code).firstOrNull?.nativeName ?? tag;
+  }
+
+  /// Both languages of the pair on top: tap one to change it, or swap them in one tap.
+  Widget _pairBar() => LanguagePairBar(
+    learn: _nameOf(_learn),
+    mine: _nameOf(_backTag),
+    learnActive: _learn == null && !_pickingBack,
+    mineActive: _pickingBack,
+    onLearn: () {
+      _search.clear();
+      _query = '';
+      _backToLanguages();
+    },
+    onMine: () => setState(() {
+      _pickingBack = !_pickingBack;
+      _query = '';
+      _search.clear();
+    }),
+    onSwap: _learn == null ? null : _swap,
+  );
+
+  /// The language you learn becomes the meaning language and the other way round.
+  void _swap() {
+    final learn = _learn, mine = _backTag;
+    if (learn == null) return;
+    setState(() => _back = learn);
+    unawaited(_pick(mine));
   }
 
   /// Chooses a language and downloads its packs; a failure shows a message with
@@ -171,11 +209,7 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
       _failed = false;
     });
     try {
-      var data = await (
-        source.load(packCode(tag)),
-        source.load(mineCode),
-        source.load('en'),
-      ).wait;
+      var data = await (source.load(packCode(tag)), source.load(mineCode), source.load('en')).wait;
       if (source is GithubWordPacks) {
         final shared = await source.loadLevels();
         data = (data.$1.withSharedLevels(shared), data.$2, data.$3);
@@ -224,6 +258,8 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
                 const SizedBox(height: Space.xxs),
                 Text(l10n.wordPacksHint, style: muted),
                 const SizedBox(height: Space.sm),
+                _pairBar(),
+                const SizedBox(height: Space.sm),
                 TextField(
                   key: const Key('wordPacksLanguage'),
                   controller: _search,
@@ -250,7 +286,6 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
               padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.lg),
               children: [
                 if (picked == null || _pickingBack) ...[
-                  _backTile(l10n),
                   for (final l in choices) _languageTile(l),
                 ] else
                   ..._packsSection(l10n, muted, plan),
