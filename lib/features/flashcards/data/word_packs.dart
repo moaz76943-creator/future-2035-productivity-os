@@ -181,8 +181,7 @@ class WordPack {
   /// This pack's word for an Arabic meaning (list packs share Arabic meanings),
   /// so a word can be explained in the app language even when ids differ.
   Map<String, String> byArabic() => {
-    for (final e in fallbackMeanings.entries)
-      e.value: ?items[e.key],
+    for (final e in fallbackMeanings.entries) e.value: ?items[e.key],
   };
 
   /// Available proficiency levels in canonical order with word counts.
@@ -213,6 +212,29 @@ class WordPack {
 
 /// Pack file code for an app language tag (pt-BR -> pt, zh-TW -> zh_Hant).
 String packCode(String tag) => tag == 'zh-TW' ? 'zh_Hant' : tag.split('-').first;
+
+/// The meaning of one learned word, in the learner's language, or null when none is known.
+///
+/// Order: the app-language pack (same concept key), then that pack through the shared Arabic
+/// meaning, Arabic itself only when the app is Arabic, then English the same two ways. Arabic is
+/// never a last resort for another app language: a card must not silently come out in a
+/// language the learner did not choose, so the word is left out instead.
+String? packMeaning(
+  String key, {
+  required WordPack learn,
+  required WordPack mine,
+  required WordPack en,
+  required bool arabicApp,
+  required Map<String, String> mineByArabic,
+  required Map<String, String> enByArabic,
+}) {
+  final ar = learn.fallbackMeanings[key];
+  return mine.items[key] ??
+      mineByArabic[ar] ??
+      (arabicApp ? ar : null) ??
+      en.items[key] ??
+      enByArabic[ar];
+}
 
 abstract interface class WordPackSource {
   Future<WordPack> load(String code);
@@ -269,8 +291,7 @@ class GithubWordPacks implements WordPackSource {
     return pack;
   }
 
-  Future<File> _file(String code) async =>
-      File('${(await _storage()).path}/word_packs/$code.json');
+  Future<File> _file(String code) async => File('${(await _storage()).path}/word_packs/$code.json');
 
   Future<String?> _readSaved(String code) async {
     try {

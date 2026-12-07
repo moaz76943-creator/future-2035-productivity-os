@@ -181,7 +181,7 @@
    148 lib/features/flashcards/data/flashcards_repository/transfer.dart  [FlashcardsTransfer]
    199 lib/features/flashcards/data/flashcards_repository.dart  [FlashcardsRepository,PracticeFilter]
     55 lib/features/flashcards/data/word_pack_media.dart  [WordPackMedia,GithubWordPackMedia]
-   295 lib/features/flashcards/data/word_packs.dart  [WordPack,GithubWordPacks]
+   316 lib/features/flashcards/data/word_packs.dart  [WordPack,GithubWordPacks]
     47 lib/features/flashcards/domain/card_extras.dart  [CardField,CardExtras]
     29 lib/features/flashcards/domain/card_field_labels.dart
    168 lib/features/flashcards/domain/card_game.dart  [GameKind,GameLevel,GameRules]
@@ -198,7 +198,7 @@
     17 lib/features/flashcards/domain/session_again_scheduler.dart  [SessionAgainScheduler]
     40 lib/features/flashcards/domain/speech_language.dart
    337 lib/features/flashcards/domain/srs_scheduler.dart  [CardState,ReviewRating,SrsCard]
-   252 lib/features/flashcards/domain/starter_decks.dart  [StarterDeck]
+   255 lib/features/flashcards/domain/starter_decks.dart  [StarterDeck]
    129 lib/features/flashcards/domain/study.dart  [StudyMode,StudyScope,StudyOrder]
     20 lib/features/flashcards/domain/study_habit.dart
     51 lib/features/flashcards/domain/study_streak.dart  [StudyStreak]
@@ -259,8 +259,8 @@
    225 lib/features/flashcards/presentation/widgets/study_summary.dart  [TodayStudyCard,_WeekSheet,_Line]
    112 lib/features/flashcards/presentation/widgets/word_pack_level_bar.dart  [WordPackLevelBar]
     45 lib/features/flashcards/presentation/widgets/word_pack_topics.dart
-    77 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_add.dart  [_PacksAdd]
-   173 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_body.dart  [_PackPlan,_PacksBody]
+    69 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_add.dart  [_PacksAdd]
+   203 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_body.dart  [_PackPlan,_PacksBody]
    204 lib/features/flashcards/presentation/widgets/word_packs_sheet.dart  [WordPacksSheet,_WordPacksSheetState]
     11 lib/features/focus/application/end_tone_labels.dart
    101 lib/features/focus/application/focus_controller/chain.dart  [FocusChain]
