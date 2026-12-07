@@ -24,22 +24,22 @@ List<PopupMenuEntry<String>> _appsMenu(AppLocalizations l10n) => [
 ];
 
 /// Sunrise-over-the-mountains picture across the full width and up under the
-/// status bar (never boxed or cropped to a card), fading softly into the page.
+/// status bar, in a short band that fades softly into the page.
 /// Three glass circles sit on it: the leaf logo (the apps menu) at the reading
 /// start, search and customise at the end.
 class _MountainHeader extends StatelessWidget {
   const _MountainHeader();
 
-  /// The picture is 1200x675: shown whole at the full width (nothing cut off at the
-  /// sides or the bottom), and never shorter than the status bar plus the buttons.
-  static const _ratio = 675 / 1200;
+  /// A compact band like the Tasks page: the status bar plus this much picture,
+  /// so the greeting and the shortcuts start high on the screen. The picture is
+  /// cover-fitted to the bottom (mountains and forest line stay, only sky is cut).
+  static const _band = 110.0;
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final top = MediaQuery.paddingOf(context).top;
-    final width = MediaQuery.sizeOf(context).width;
-    final height = math.max(width * _ratio, top + 150);
+    final height = top + _band;
     return SizedBox(
       height: height,
       child: Stack(

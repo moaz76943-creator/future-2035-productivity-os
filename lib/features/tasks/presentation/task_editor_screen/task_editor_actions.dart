@@ -268,7 +268,6 @@ extension _TaskEditorActions on _TaskEditorScreenState {
               if (onClear != null)
                 IconButton(
                   tooltip: context.l10n.taskRemoveDate,
-                  visualDensity: VisualDensity.compact,
                   icon: const Icon(Icons.close_rounded, size: 18),
                   onPressed: onClear,
                 ),

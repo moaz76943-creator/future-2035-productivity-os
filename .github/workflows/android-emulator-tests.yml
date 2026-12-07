@@ -90,3 +90,21 @@ jobs:
           script: |
             adb shell pm path com.deepfocus.study > /dev/null 2>&1 && adb uninstall com.deepfocus.study || echo "app not installed: nothing to uninstall"
             timeout 1500 flutter test integration_test --timeout 20m -d emulator-5554 || timeout 900 flutter test integration_test --timeout 20m -d emulator-5554 || (adb logcat -d -t 2000 | grep -iE "flutter|AndroidRuntime|FATAL|future_os|deepfocus|ANR" | tail -300; exit 1)
+
+  alert:
+    name: CI alert
+    needs: [emulator]
+    if: always() && github.event_name != 'pull_request' && !contains(needs.*.result, 'cancelled')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: claude-dev, sparse-checkout: tool, fetch-depth: 1}
+      - name: Open or close the alert issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash tool/ci_alert.sh "Android emulator tests" "${{ contains(needs.*.result, 'failure') && 'failed' || 'ok' }}"

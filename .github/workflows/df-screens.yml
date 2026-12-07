@@ -41,3 +41,21 @@ jobs:
           path: build/preview_*.png
           if-no-files-found: ignore
           retention-days: 14
+
+  alert:
+    name: CI alert
+    needs: [screens]
+    if: always() && github.event_name != 'pull_request' && !contains(needs.*.result, 'cancelled')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: claude-dev, sparse-checkout: tool, fetch-depth: 1}
+      - name: Open or close the alert issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash tool/ci_alert.sh "DF screens" "${{ contains(needs.*.result, 'failure') && 'failed' || 'ok' }}"
