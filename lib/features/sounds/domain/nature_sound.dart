@@ -6,13 +6,14 @@ import 'dart:convert';
 /// plus white, pink and brown noise generated on the device.
 enum NatureSound {
   rain(SoundGroup.nature),
-  storm(SoundGroup.nature),
   river(SoundGroup.nature),
   ocean(SoundGroup.nature),
   fire(SoundGroup.nature),
   forest(SoundGroup.nature),
   night(SoundGroup.nature),
   forestrain(SoundGroup.nature),
+  // Last of the nature sounds: the most dramatic scene closes the list.
+  storm(SoundGroup.nature),
   white(SoundGroup.noise),
   pink(SoundGroup.noise),
   brown(SoundGroup.noise);

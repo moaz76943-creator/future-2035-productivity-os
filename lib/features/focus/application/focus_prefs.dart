@@ -7,48 +7,23 @@ import '../../../core/providers/core_providers.dart';
 /// Newer focus choices, kept as one small JSON value in the settings store so
 /// more can be added without touching the main settings schema.
 class FocusPrefs {
-  const FocusPrefs({
-    this.calmPacing = false,
-    this.immersiveBlack = false,
-    this.flipToFocus = false,
-    this.immersiveScene = 'night',
-  });
+  const FocusPrefs({this.calmPacing = false, this.immersiveScene = 'night'});
 
   /// Hide the ticking seconds: show whole minutes and the ring only.
   final bool calmPacing;
 
-  /// Immersive mode on a pure black screen (AMOLED) instead of a dim photo.
-  final bool immersiveBlack;
-
-  /// Start the timer by turning the phone face down; lifting it pauses.
-  final bool flipToFocus;
-
   /// The photo behind the immersive clock (a nature sound's name).
   final String immersiveScene;
 
-  FocusPrefs copyWith({
-    bool? calmPacing,
-    bool? immersiveBlack,
-    bool? flipToFocus,
-    String? immersiveScene,
-  }) => FocusPrefs(
+  FocusPrefs copyWith({bool? calmPacing, String? immersiveScene}) => FocusPrefs(
     calmPacing: calmPacing ?? this.calmPacing,
-    immersiveBlack: immersiveBlack ?? this.immersiveBlack,
-    flipToFocus: flipToFocus ?? this.flipToFocus,
     immersiveScene: immersiveScene ?? this.immersiveScene,
   );
 
-  Map<String, Object> toJson() => {
-    'calmPacing': calmPacing,
-    'immersiveBlack': immersiveBlack,
-    'flipToFocus': flipToFocus,
-    'immersiveScene': immersiveScene,
-  };
+  Map<String, Object> toJson() => {'calmPacing': calmPacing, 'immersiveScene': immersiveScene};
 
   static FocusPrefs fromJson(Map<String, Object?> j) => FocusPrefs(
     calmPacing: j['calmPacing'] == true,
-    immersiveBlack: j['immersiveBlack'] == true,
-    flipToFocus: j['flipToFocus'] == true,
     immersiveScene: j['immersiveScene'] is String ? j['immersiveScene']! as String : 'night',
   );
 }

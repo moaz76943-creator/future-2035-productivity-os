@@ -2,9 +2,8 @@ part of '../focus_screen.dart';
 
 class _FocusScreenState extends ConsumerState<FocusScreen> with WidgetsBindingObserver {
   Timer? _ticker;
-  late final FlipToFocus _flip = FlipToFocus(ref);
 
-  // The set-up session lives in a provider so flip and immersive start the same one.
+  // The set-up session lives in a provider so the full-screen timer starts the same one.
   FocusMode get _mode => ref.read(focusDraftProvider).mode;
   int get _countdownMinutes => ref.read(focusDraftProvider).countdownMinutes;
   FocusDraftNotifier get _draft => ref.read(focusDraftProvider.notifier);
@@ -33,7 +32,6 @@ class _FocusScreenState extends ConsumerState<FocusScreen> with WidgetsBindingOb
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
     _ticker?.cancel();
-    unawaited(_flip.cancel());
     super.dispose();
   }
 
@@ -60,17 +58,6 @@ class _FocusScreenState extends ConsumerState<FocusScreen> with WidgetsBindingOb
     }
   }
 
-  /// Flip to focus while this tab is the visible screen (not under another page).
-  void _syncFlip(bool on) {
-    final visible =
-        TickerMode.valuesOf(context).enabled && (ModalRoute.of(context)?.isCurrent ?? true);
-    if (on && visible) {
-      _flip.listen();
-    } else if (_flip.listening) {
-      unawaited(_flip.cancel());
-    }
-  }
-
   Future<void> _checkBatteryHint() async {
     if (_batteryChecked) return;
     _batteryChecked = true;
@@ -86,7 +73,6 @@ class _FocusScreenState extends ConsumerState<FocusScreen> with WidgetsBindingOb
     final fs = ref.watch(focusControllerProvider);
     _syncTicker(fs.active);
     ref.watch(focusDraftProvider);
-    _syncFlip(ref.watch(focusPrefsProvider).value?.flipToFocus ?? false);
     ref.listen<FocusControllerState>(focusControllerProvider, (prev, next) {
       final f = next.justFinished;
       if (f != null && prev?.justFinished?.id != f.id) {
@@ -231,12 +217,23 @@ class _FocusScreenState extends ConsumerState<FocusScreen> with WidgetsBindingOb
                   onChanged: (m) => _draft.setMinutes(m),
                 ),
               ),
-            // All sounds at the end of the page, under the plan: the timer-end
-            // sound and the nature mix (same settings as the Sounds screen).
-            const _FocusSoundsSection(),
           ],
         ),
       ),
+      // All sounds at the end of the page, under the plan, exactly as on the Sounds
+      // screen (same sections, same order, same settings and mix).
+      SliverToBoxAdapter(
+        key: const Key('focusSoundsSection'),
+        child: SectionHeader(title: l10n.soundsTitle),
+      ),
+      ...soundsSections(context, ref, keyPrefix: 'focusSound_', showHint: false),
+      if (!ref.watch(soundsControllerProvider.select((m) => m.isSilent)))
+        const SliverToBoxAdapter(
+          child: Padding(
+            padding: EdgeInsets.only(top: Space.md),
+            child: Center(child: SoundPlayerBar()),
+          ),
+        ),
       SliverToBoxAdapter(child: SectionHeader(title: l10n.focusHistory)),
       _HistorySliver(onDelete: _deleteSession),
       SliverToBoxAdapter(child: SizedBox(height: _focusEndSpace(context))),

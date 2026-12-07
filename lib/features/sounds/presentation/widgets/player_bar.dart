@@ -135,7 +135,7 @@ class _MixerSheet extends ConsumerWidget {
               child: TextButton.icon(
                 key: const Key('soundsSavePreset'),
                 onPressed: () => saveMixDialog(context, ref),
-                icon: const Icon(Icons.bookmark_add_outlined),
+                icon: const Icon(Icons.star_outline_rounded),
                 label: Text(l10n.soundsSaveMix),
               ),
             ),
@@ -156,7 +156,23 @@ class _MixerSheet extends ConsumerWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(soundName(l10n, e.key), style: context.text.titleSmall),
+                        Row(
+                          children: [
+                            Expanded(
+                              child: Text(soundName(l10n, e.key), style: context.text.titleSmall),
+                            ),
+                            Text(
+                              context.fmt.percent(e.value),
+                              key: Key('soundPercent_${e.key.name}'),
+                              maxLines: 1,
+                              style: context.text.labelLarge?.copyWith(
+                                color: ModuleHue.sounds.a,
+                                fontWeight: FontWeight.w700,
+                                fontFeatures: const [FontFeature.tabularFigures()],
+                              ),
+                            ),
+                          ],
+                        ),
                         Slider(
                           key: Key('soundVolume_${e.key.name}'),
                           value: e.value,

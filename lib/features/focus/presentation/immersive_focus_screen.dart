@@ -7,6 +7,8 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
+import '../../../app/shell/banner_slot.dart';
+import '../../../core/ads/bottom_banner_ad_widget.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/platform/focus_tools.dart';
 import '../../../core/providers/core_providers.dart';
@@ -20,9 +22,9 @@ import '../application/focus_prefs.dart';
 import '../domain/focus_timer_state.dart';
 import 'focus_screen.dart' show focusPhaseLabel;
 
-/// Full-screen focus: a dim nature photo (or pure black for AMOLED), one big
-/// clock, nothing else. Tap to show the controls. With "flip to focus", putting
-/// the phone face down starts or resumes the timer and lifting it pauses.
+/// Full-screen focus: a dim nature photo, one big clock and a few controls. Tap to
+/// show the controls. The ad banner stays at the bottom exactly as on every other
+/// page.
 class ImmersiveFocusScreen extends ConsumerStatefulWidget {
   const ImmersiveFocusScreen({super.key});
 
@@ -33,7 +35,6 @@ class ImmersiveFocusScreen extends ConsumerStatefulWidget {
 class _ImmersiveFocusScreenState extends ConsumerState<ImmersiveFocusScreen> {
   Timer? _tick;
   Timer? _hide;
-  late final FlipToFocus _flip = FlipToFocus(ref);
   bool _controls = true;
   late final FocusTools _tools = ref.read(focusToolsProvider);
 
@@ -45,7 +46,6 @@ class _ImmersiveFocusScreenState extends ConsumerState<ImmersiveFocusScreen> {
     _tick = Timer.periodic(const Duration(seconds: 1), (_) {
       if (mounted) setState(() {});
     });
-    _flip.listen();
     _scheduleHide();
   }
 
@@ -53,7 +53,6 @@ class _ImmersiveFocusScreenState extends ConsumerState<ImmersiveFocusScreen> {
   void dispose() {
     _tick?.cancel();
     _hide?.cancel();
-    unawaited(_flip.cancel());
     unawaited(_tools.keepAwake(false));
     unawaited(SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge));
     super.dispose();
@@ -107,7 +106,7 @@ class _ImmersiveFocusScreenState extends ConsumerState<ImmersiveFocusScreen> {
     const white = Colors.white;
 
     return Scaffold(
-      backgroundColor: Colors.black,
+      backgroundColor: DeepFocusVisuals.pearl,
       body: GestureDetector(
         key: const Key('immersiveSurface'),
         behavior: HitTestBehavior.opaque,
@@ -115,7 +114,7 @@ class _ImmersiveFocusScreenState extends ConsumerState<ImmersiveFocusScreen> {
         child: Stack(
           fit: StackFit.expand,
           children: [
-            if (!prefs.immersiveBlack) ...[
+            ...[
               if (scene == NatureSound.night)
                 Image.asset(
                   DeepFocusAssets.focusFullscreenBg,
@@ -133,7 +132,8 @@ class _ImmersiveFocusScreenState extends ConsumerState<ImmersiveFocusScreen> {
                   gradient: LinearGradient(
                     begin: Alignment.topCenter,
                     end: Alignment.bottomCenter,
-                    colors: [Color(0xA6000000), Color(0x8C06161A), Color(0xB3000000)],
+                    // A deep-teal veil (never black) so the white clock stays legible.
+                    colors: [Color(0x990F3238), Color(0x730F3238), Color(0x990F3238)],
                   ),
                 ),
               ),
@@ -165,14 +165,6 @@ class _ImmersiveFocusScreenState extends ConsumerState<ImmersiveFocusScreen> {
                       ),
                     ),
                   ),
-                  if (prefs.flipToFocus && (a == null || !a.isRunning)) ...[
-                    const SizedBox(height: Space.md),
-                    Text(
-                      l10n.focusFlipHint,
-                      style: context.text.bodyMedium?.copyWith(color: white.withValues(alpha: 0.7)),
-                      textAlign: TextAlign.center,
-                    ),
-                  ],
                   const Spacer(flex: 4),
                   AnimatedOpacity(
                     opacity: _controls ? 1 : 0,
@@ -197,6 +189,9 @@ class _ImmersiveFocusScreenState extends ConsumerState<ImmersiveFocusScreen> {
                     ),
                   ),
                   const SizedBox(height: Space.lg),
+                  // Same banner, size and behaviour as under the navigation bar on
+                  // every other page; it takes no space until an ad is really shown.
+                  const BannerSlot(child: BottomBannerAdWidget(useProductionUnit: true)),
                 ],
               ),
             ),

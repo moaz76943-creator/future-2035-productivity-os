@@ -9,6 +9,7 @@ import 'package:future_os/features/flashcards/data/flashcards_repository.dart';
 import 'package:future_os/features/flashcards/presentation/decks_screen.dart';
 import 'package:future_os/core/widgets/glass_kit/glass_kit.dart';
 import 'package:future_os/features/focus/presentation/focus_screen.dart';
+import 'package:future_os/features/sounds/presentation/sounds_screen.dart';
 import 'package:future_os/features/spaces/presentation/spaces_screen.dart';
 import 'package:future_os/features/tasks/data/tasks_repository.dart';
 import 'package:future_os/features/tasks/presentation/tasks_screen.dart';
@@ -29,6 +30,7 @@ final previewTargets = <String, PreviewTarget>{
   'decks_screen': PreviewTarget(() => const DecksScreen(), _seedDecks),
   'dashboard_screen': PreviewTarget(() => const DashboardScreen(), _seedHome),
   'focus_screen': PreviewTarget(() => const FocusScreen()),
+  'sounds_screen': PreviewTarget(() => const SoundsScreen()),
   'spaces_screen': PreviewTarget(() => const SpacesScreen()),
   'tasks_screen': PreviewTarget(() => const TasksScreen(), _seedTasks),
   'goals_screen': PreviewTarget(() => const GoalsScreen(), _seedGoals),

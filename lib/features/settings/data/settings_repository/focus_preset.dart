@@ -37,7 +37,7 @@ class FocusPreset {
       _ => null,
     };
     final work = n('work', 1, 240), short = n('short', 1, 60), long = n('long', 1, 120);
-    final every = n('every', 2, 12), rounds = n('rounds', 0, 99);
+    final every = n('every', 2, 20), rounds = n('rounds', 0, 99);
     if (name is! String || name.trim().isEmpty || name.length > maxName) return null;
     if (work == null || short == null || long == null || every == null || rounds == null) {
       return null;
