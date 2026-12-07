@@ -1,0 +1,1812 @@
+branch,en,de
+home.furniture,chair,der Stuhl
+home.furniture,table,der Tisch
+home.furniture,sofa,das Sofa
+home.furniture,bed,das Bett
+home.furniture,wardrobe,der Kleiderschrank
+home.furniture,bookshelf,das Bücherregal
+home.furniture,desk,der Schreibtisch
+home.furniture,drawer,die Schublade
+home.furniture,stool,der Hocker
+home.furniture,armchair,der Sessel
+home.furniture,cabinet,der Schrank
+home.furniture,shelf,das Regal
+home.furniture,dining table,der Esstisch
+home.furniture,coffee table,der Couchtisch
+home.furniture,mirror,der Spiegel
+home.furniture,carpet,der Teppich
+home.furniture,curtain,der Vorhang
+home.furniture,cushion,das Kissen
+home.furniture,bench,die Bank
+home.furniture,cupboard,der Küchenschrank
+home.furniture,crib,das Kinderbett
+home.furniture,hanger,der Kleiderbügel
+home.furniture,shoe rack,das Schuhregal
+home.furniture,nightstand,der Nachttisch
+home.house_rooms,living room,das Wohnzimmer
+home.house_rooms,bedroom,das Schlafzimmer
+home.house_rooms,kitchen,die Küche
+home.house_rooms,bathroom,das Badezimmer
+home.house_rooms,toilet,die Toilette
+home.house_rooms,hall,die Diele
+home.house_rooms,balcony,der Balkon
+home.house_rooms,garage,die Garage
+home.house_rooms,attic,der Dachboden
+home.house_rooms,basement,der Keller
+home.house_rooms,roof,das Dach
+home.house_rooms,corridor,der Flur
+home.house_rooms,staircase,die Treppe
+home.house_rooms,yard,der Hof
+home.house_rooms,garden,der Garten
+home.house_rooms,guest room,das Gästezimmer
+home.house_rooms,study room,das Arbeitszimmer
+home.house_rooms,storeroom,die Abstellkammer
+home.house_rooms,laundry room,die Waschküche
+home.house_rooms,entrance,der Eingang
+home.house_rooms,ceiling,die Zimmerdecke
+home.house_rooms,floor,der Boden
+home.house_rooms,wall,die Wand
+home.house_rooms,window sill,die Fensterbank
+home.tools_repair,hammer,der Hammer
+home.tools_repair,screwdriver,der Schraubendreher
+home.tools_repair,wrench,der Schraubenschlüssel
+home.tools_repair,pliers,die Zange
+home.tools_repair,saw,die Säge
+home.tools_repair,drill,die Bohrmaschine
+home.tools_repair,nail,der Nagel
+home.tools_repair,screw,die Schraube
+home.tools_repair,bolt,der Bolzen
+home.tools_repair,nut,die Mutter
+home.tools_repair,ladder,die Leiter
+home.tools_repair,toolbox,der Werkzeugkasten
+home.tools_repair,tape measure,das Maßband
+home.tools_repair,glue,der Kleber
+home.tools_repair,paintbrush,der Pinsel
+home.tools_repair,sandpaper,das Schleifpapier
+home.tools_repair,spirit level,die Wasserwaage
+home.tools_repair,flashlight,die Taschenlampe
+home.tools_repair,extension cord,das Verlängerungskabel
+home.tools_repair,spanner,der Maulschlüssel
+home.tools_repair,chisel,der Meißel
+home.tools_repair,shovel,die Schaufel
+home.tools_repair,rope,das Seil
+home.tools_repair,repair,die Reparatur
+home.electronics,television,der Fernseher
+home.electronics,remote control,die Fernbedienung
+home.electronics,computer,der Computer
+home.electronics,laptop,der Laptop
+home.electronics,tablet,das Tablet
+home.electronics,mobile phone,das Handy
+home.electronics,charger,das Ladegerät
+home.electronics,battery,die Batterie
+home.electronics,headset,das Headset
+home.electronics,keyboard,die Tastatur
+home.electronics,computer mouse,die Computermaus
+home.electronics,monitor,der Monitor
+home.electronics,printer,der Drucker
+home.electronics,camera,die Kamera
+home.electronics,router,der Router
+home.electronics,cable,das Kabel
+home.electronics,plug,der Stecker
+home.electronics,socket,die Steckdose
+home.electronics,switch,der Schalter
+home.electronics,power bank,die Powerbank
+home.electronics,speaker,der Lautsprecher
+home.electronics,display,die Anzeige
+home.electronics,flash drive,der USB-Stick
+home.electronics,smart watch,die Smartwatch
+home.bedding_laundry,pillow,das Kopfkissen
+home.bedding_laundry,blanket,die Decke
+home.bedding_laundry,bed sheet,das Bettlaken
+home.bedding_laundry,mattress,die Matratze
+home.bedding_laundry,quilt,die Steppdecke
+home.bedding_laundry,pillowcase,der Kissenbezug
+home.bedding_laundry,duvet,die Bettdecke
+home.bedding_laundry,detergent,das Waschmittel
+home.bedding_laundry,washing machine,die Waschmaschine
+home.bedding_laundry,clothesline,die Wäscheleine
+home.bedding_laundry,clothes peg,die Wäscheklammer
+home.bedding_laundry,iron,das Bügeleisen
+home.bedding_laundry,ironing board,das Bügelbrett
+home.bedding_laundry,laundry basket,der Wäschekorb
+home.bedding_laundry,fabric softener,der Weichspüler
+home.bedding_laundry,stain,der Fleck
+home.bedding_laundry,dryer,der Wäschetrockner
+home.bedding_laundry,folded clothes,die gefaltete Wäsche
+home.bedding_laundry,bed cover,die Tagesdecke
+home.bedding_laundry,prayer mat,der Gebetsteppich
+home.cooking_tools,pot,der Topf
+home.cooking_tools,pan,die Pfanne
+home.cooking_tools,frying pan,die Bratpfanne
+home.cooking_tools,kettle,der Wasserkocher
+home.cooking_tools,ladle,die Schöpfkelle
+home.cooking_tools,spatula,der Pfannenwender
+home.cooking_tools,whisk,der Schneebesen
+home.cooking_tools,grater,die Reibe
+home.cooking_tools,colander,das Sieb
+home.cooking_tools,cutting board,das Schneidebrett
+home.cooking_tools,rolling pin,das Nudelholz
+home.cooking_tools,measuring cup,der Messbecher
+home.cooking_tools,pressure cooker,der Schnellkochtopf
+home.cooking_tools,teapot,die Teekanne
+home.cooking_tools,tongs,die Küchenzange
+home.cooking_tools,peeler,der Schäler
+home.cooking_tools,baking tray,das Backblech
+home.cooking_tools,lid,der Deckel
+home.cooking_tools,mortar and pestle,der Mörser
+home.cooking_tools,oven mitt,der Topfhandschuh
+home.cooking_tools,blender,der Mixer
+home.cooking_tools,strainer,das kleine Sieb
+home.cooking_tools,apron,die Schürze
+home.doors_windows,door,die Tür
+home.doors_windows,window,das Fenster
+home.doors_windows,handle,der Griff
+home.doors_windows,lock,das Schloss
+home.doors_windows,key,der Schlüssel
+home.doors_windows,doorbell,die Türklingel
+home.doors_windows,hinge,das Scharnier
+home.doors_windows,gate,das Tor
+home.doors_windows,glass,das Glas
+home.doors_windows,curtain rod,die Gardinenstange
+home.doors_windows,shutter,der Fensterladen
+home.doors_windows,doorway,die Türöffnung
+home.doors_windows,frame,der Rahmen
+home.doors_windows,screen door,die Fliegengittertür
+home.doors_windows,blinds,die Jalousie
+home.doors_windows,peephole,der Türspion
+home.doors_windows,latch,der Riegel
+home.doors_windows,knock,das Klopfen
+home.decor_light,lamp,die Lampe
+home.decor_light,light bulb,die Glühbirne
+home.decor_light,chandelier,der Kronleuchter
+home.decor_light,candle,die Kerze
+home.decor_light,vase,die Vase
+home.decor_light,picture frame,der Bilderrahmen
+home.decor_light,painting,das Gemälde
+home.decor_light,wallpaper,die Tapete
+home.decor_light,clock,die Wanduhr
+home.decor_light,rug,der Läufer
+home.decor_light,flower pot,der Blumentopf
+home.decor_light,night light,das Nachtlicht
+home.decor_light,lantern,die Laterne
+home.decor_light,shade,der Lampenschirm
+home.decor_light,ornament,die Dekoration
+home.decor_light,sunlight,das Sonnenlicht
+home.decor_light,shadow,der Schatten
+home.decor_light,bright,hell
+home.decor_light,dim,gedämpft
+life.drinks,water,das Wasser
+life.drinks,juice,der Saft
+life.drinks,tea,der Tee
+life.drinks,coffee,der Kaffee
+life.drinks,milk,die Milch
+life.drinks,lemonade,die Limonade
+life.drinks,orange juice,der Orangensaft
+life.drinks,apple juice,der Apfelsaft
+life.drinks,mineral water,das Mineralwasser
+life.drinks,sparkling water,das Sprudelwasser
+life.drinks,soda,die Brause
+life.drinks,smoothie,der Smoothie
+life.drinks,milkshake,der Milchshake
+life.drinks,green tea,der grüne Tee
+life.drinks,mint tea,der Pfefferminztee
+life.drinks,hot chocolate,die heiße Schokolade
+life.drinks,buttermilk,die Buttermilch
+life.drinks,yogurt drink,das Joghurtgetränk
+life.drinks,coconut water,das Kokoswasser
+life.drinks,pomegranate juice,der Granatapfelsaft
+life.drinks,carrot juice,der Karottensaft
+life.drinks,ice,das Eis
+life.drinks,cold drink,das kalte Getränk
+life.drinks,hot drink,das heiße Getränk
+life.drinks,thirsty,durstig
+life.dairy_bakery,bread,das Brot
+life.dairy_bakery,butter,die Butter
+life.dairy_bakery,cheese,der Käse
+life.dairy_bakery,yogurt,der Joghurt
+life.dairy_bakery,cream,die Sahne
+life.dairy_bakery,cake,der Kuchen
+life.dairy_bakery,biscuit,der Keks
+life.dairy_bakery,toast,der Toast
+life.dairy_bakery,bun,das Brötchen
+life.dairy_bakery,croissant,das Croissant
+life.dairy_bakery,flour,das Mehl
+life.dairy_bakery,dough,der Teig
+life.dairy_bakery,bakery,die Bäckerei
+life.dairy_bakery,pie,die Pastete
+life.dairy_bakery,muffin,der Muffin
+life.dairy_bakery,baguette,das Baguette
+life.dairy_bakery,flatbread,das Fladenbrot
+life.dairy_bakery,fresh cheese,der Frischkäse
+life.dairy_bakery,ghee,das Butterschmalz
+life.dairy_bakery,cream cheese,der Doppelrahmfrischkäse
+life.dairy_bakery,sliced bread,das Scheibenbrot
+life.dairy_bakery,whole wheat bread,das Vollkornbrot
+life.dairy_bakery,egg,das Ei
+life.dairy_bakery,baked,gebacken
+life.meat_fish,chicken,das Hähnchen
+life.meat_fish,beef,das Rindfleisch
+life.meat_fish,lamb,das Lammfleisch
+life.meat_fish,mutton,das Hammelfleisch
+life.meat_fish,fish,der Fisch
+life.meat_fish,shrimp,die Garnele
+life.meat_fish,tuna,der Thunfisch
+life.meat_fish,salmon,der Lachs
+life.meat_fish,minced meat,das Hackfleisch
+life.meat_fish,meatball,die Fleischbällchen
+life.meat_fish,kebab,der Kebab
+life.meat_fish,grilled chicken,das Grillhähnchen
+life.meat_fish,roast,der Braten
+life.meat_fish,steak,das Steak
+life.meat_fish,liver,die Leber
+life.meat_fish,turkey,der Truthahn
+life.meat_fish,sardine,die Sardine
+life.meat_fish,crab,die Krabbe
+life.meat_fish,fish fillet,das Fischfilet
+life.meat_fish,bone broth,die Knochenbrühe
+life.meat_fish,halal meat,das Halal-Fleisch
+life.meat_fish,fresh fish,der frische Fisch
+life.meat_fish,frozen meat,das Tiefkühlfleisch
+life.meat_fish,butcher,der Metzger
+life.sweets_snacks,chocolate,die Schokolade
+life.sweets_snacks,candy,das Bonbon
+life.sweets_snacks,ice cream,das Eis am Stiel
+life.sweets_snacks,cookie,der Keks süß
+life.sweets_snacks,chips,die Chips
+life.sweets_snacks,popcorn,das Popcorn
+life.sweets_snacks,nuts,die Nüsse
+life.sweets_snacks,almond,die Mandel
+life.sweets_snacks,peanut,die Erdnuss
+life.sweets_snacks,cashew,die Cashewnuss
+life.sweets_snacks,raisin,die Rosine
+life.sweets_snacks,dates,die Datteln
+life.sweets_snacks,honey,der Honig
+life.sweets_snacks,jam,die Marmelade
+life.sweets_snacks,pudding,der Pudding
+life.sweets_snacks,sweet,die Süßigkeit
+life.sweets_snacks,baklava,das Baklava
+life.sweets_snacks,donut,der Berliner
+life.sweets_snacks,dried fruit,das Trockenobst
+life.sweets_snacks,granola,das Granola
+life.sweets_snacks,pancake,der Pfannkuchen
+life.sweets_snacks,snack,der Imbiss
+life.sweets_snacks,sugar,der Zucker
+life.sweets_snacks,sweetness,die Süße
+life.sweets_snacks,dessert,der Nachtisch
+life.cooking_methods,boil,kochen
+life.cooking_methods,fry,braten
+life.cooking_methods,bake,backen
+life.cooking_methods,grill,grillen
+life.cooking_methods,steam,dämpfen
+life.cooking_methods,roast,rösten
+life.cooking_methods,stir,umrühren
+life.cooking_methods,chop,hacken
+life.cooking_methods,slice,in Scheiben schneiden
+life.cooking_methods,peel,schälen
+life.cooking_methods,mix,mischen
+life.cooking_methods,knead,kneten
+life.cooking_methods,pour,gießen
+life.cooking_methods,season,würzen
+life.cooking_methods,wash vegetables,Gemüse waschen
+life.cooking_methods,cook,zubereiten
+life.cooking_methods,heat,erhitzen
+life.cooking_methods,cool down,abkühlen
+life.cooking_methods,taste,probieren
+life.cooking_methods,serve,servieren
+life.cooking_methods,stew,schmoren
+life.cooking_methods,sprinkle,bestreuen
+life.cooking_methods,cut into cubes,würfeln
+life.cooking_methods,cooked,gekocht
+life.restaurant,restaurant,das Restaurant
+life.restaurant,menu,die Speisekarte
+life.restaurant,waiter,der Kellner
+life.restaurant,bill,die Rechnung
+life.restaurant,table for two,der Tisch für zwei
+life.restaurant,order,die Bestellung
+life.restaurant,breakfast,das Frühstück
+life.restaurant,lunch,das Mittagessen
+life.restaurant,dinner,das Abendessen
+life.restaurant,starter,die Vorspeise
+life.restaurant,main course,das Hauptgericht
+life.restaurant,tip,das Trinkgeld
+life.restaurant,napkin,die Serviette
+life.restaurant,plate,der Teller
+life.restaurant,fork,die Gabel
+life.restaurant,spoon,der Löffel
+life.restaurant,knife,das Messer
+life.restaurant,cup,die Tasse
+life.restaurant,bowl,die Schüssel
+life.restaurant,reservation,die Reservierung
+life.restaurant,delicious,lecker
+life.restaurant,hungry,hungrig
+life.restaurant,full,satt
+life.restaurant,takeaway,das Essen zum Mitnehmen
+life.restaurant,chef,der Koch
+life.personal_care,soap,die Seife
+life.personal_care,shampoo,das Shampoo
+life.personal_care,toothbrush,die Zahnbürste
+life.personal_care,toothpaste,die Zahnpasta
+life.personal_care,towel,das Handtuch
+life.personal_care,comb,der Kamm
+life.personal_care,razor,der Rasierer
+life.personal_care,perfume,das Parfüm
+life.personal_care,lotion,die Lotion
+life.personal_care,sunscreen,die Sonnencreme
+life.personal_care,nail clipper,der Nagelknipser
+life.personal_care,tissue,das Taschentuch
+life.personal_care,deodorant,das Deodorant
+life.personal_care,hair oil,das Haaröl
+life.personal_care,cotton,die Watte
+life.personal_care,mouthwash,die Mundspülung
+life.personal_care,miswak,der Miswak
+life.personal_care,face wash,das Gesichtswasser
+life.personal_care,hand wash,die Handseife
+life.personal_care,bath,das Bad
+life.personal_care,haircut,der Haarschnitt
+life.personal_care,beard,der Bart
+life.personal_care,clean hands,saubere Hände
+life.personal_care,hygiene,die Hygiene
+life.personal_care,mirror,der Badezimmerspiegel
+life.medical,medicine,das Medikament
+life.medical,tablet,die Tablette
+life.medical,syrup,der Sirup
+life.medical,injection,die Spritze
+life.medical,bandage,der Verband
+life.medical,thermometer,das Fieberthermometer
+life.medical,fever,das Fieber
+life.medical,cough,der Husten
+life.medical,cold,die Erkältung
+life.medical,headache,die Kopfschmerzen
+life.medical,stomachache,die Bauchschmerzen
+life.medical,toothache,die Zahnschmerzen
+life.medical,pain,der Schmerz
+life.medical,wound,die Wunde
+life.medical,first aid,die Erste Hilfe
+life.medical,ambulance,der Krankenwagen
+life.medical,pharmacy,die Apotheke
+life.medical,nurse,die Krankenschwester
+life.medical,dentist,der Zahnarzt
+life.medical,patient,der Patient
+life.medical,prescription,das Rezept
+life.medical,surgery,die Operation
+life.medical,recovery,die Genesung
+life.medical,healthy,gesund
+life.personality,kind,freundlich
+life.personality,honest,ehrlich
+life.personality,brave,mutig
+life.personality,patient,geduldig
+life.personality,polite,höflich
+life.personality,generous,großzügig
+life.personality,funny,lustig
+life.personality,smart,klug
+life.personality,shy,schüchtern
+life.personality,lazy,faul
+life.personality,hardworking,fleißig
+life.personality,calm,ruhig
+life.personality,curious,neugierig
+life.personality,careful,vorsichtig
+life.personality,creative,kreativ
+life.personality,modest,bescheiden
+life.personality,trustworthy,vertrauenswürdig
+life.personality,friendly,nett
+life.personality,determined,entschlossen
+life.personality,grateful,dankbar
+life.personality,stubborn,stur
+life.personality,responsible,verantwortungsbewusst
+life.personality,selfish,egoistisch
+life.personality,cheerful,fröhlich
+life.relationships,friend,der Freund
+life.relationships,neighbor,der Nachbar
+life.relationships,colleague,der Kollege
+life.relationships,classmate,der Klassenkamerad
+life.relationships,teacher,der Lehrer
+life.relationships,guest,der Gast
+life.relationships,host,der Gastgeber
+life.relationships,relative,der Verwandte
+life.relationships,cousin,der Cousin
+life.relationships,uncle,der Onkel
+life.relationships,aunt,die Tante
+life.relationships,grandfather,der Großvater
+life.relationships,grandmother,die Großmutter
+life.relationships,nephew,der Neffe
+life.relationships,niece,die Nichte
+life.relationships,twin,der Zwilling
+life.relationships,husband,der Ehemann
+life.relationships,wife,die Ehefrau
+life.relationships,in-laws,die angeheiratete Verwandtschaft
+life.relationships,stranger,der Fremde
+life.relationships,community,die Gemeinschaft
+life.relationships,trust,das Vertrauen
+life.relationships,help,die Hilfe
+life.relationships,visit,der Besuch
+life.relationships,promise,das Versprechen
+life.shopping,shop,das Geschäft
+life.shopping,market,der Markt
+life.shopping,supermarket,der Supermarkt
+life.shopping,price,der Preis
+life.shopping,discount,der Rabatt
+life.shopping,cash,das Bargeld
+life.shopping,credit card,die Kreditkarte
+life.shopping,receipt,der Kassenbon
+life.shopping,basket,der Korb
+life.shopping,shopping cart,der Einkaufswagen
+life.shopping,cashier,der Kassierer
+life.shopping,customer,der Kunde
+life.shopping,seller,der Verkäufer
+life.shopping,buy,kaufen
+life.shopping,sell,verkaufen
+life.shopping,pay,bezahlen
+life.shopping,change,das Wechselgeld
+life.shopping,expensive,teuer
+life.shopping,cheap,billig
+life.shopping,size,die Größe
+life.shopping,fit,passen
+life.shopping,bag,die Tasche
+life.shopping,shopping list,die Einkaufsliste
+life.shopping,open,geöffnet
+life.shopping,closed,geschlossen
+life.hobbies,reading,das Lesen
+life.hobbies,drawing,das Zeichnen
+life.hobbies,painting,das Malen
+life.hobbies,photography,die Fotografie
+life.hobbies,gardening,die Gartenarbeit
+life.hobbies,cooking,das Kochen
+life.hobbies,fishing,das Angeln
+life.hobbies,hiking,das Wandern
+life.hobbies,cycling,das Radfahren
+life.hobbies,swimming,das Schwimmen
+life.hobbies,chess,das Schach
+life.hobbies,puzzle,das Rätsel
+life.hobbies,collecting,das Sammeln
+life.hobbies,knitting,das Stricken
+life.hobbies,sewing,das Nähen
+life.hobbies,writing,das Schreiben
+life.hobbies,calligraphy,die Kalligrafie
+life.hobbies,travel,das Reisen
+life.hobbies,camping,das Zelten
+life.hobbies,football,der Fußball
+life.hobbies,cricket,das Kricket
+life.hobbies,badminton,das Badminton
+life.hobbies,volunteering,das Ehrenamt
+life.hobbies,learning,das Lernen
+life.kids_play,toy,das Spielzeug
+life.kids_play,ball,der Ball
+life.kids_play,doll,die Puppe
+life.kids_play,puzzle piece,das Puzzleteil
+life.kids_play,building blocks,die Bausteine
+life.kids_play,slide,die Rutsche
+life.kids_play,swing,die Schaukel
+life.kids_play,playground,der Spielplatz
+life.kids_play,kite,der Drachen
+life.kids_play,balloon,der Luftballon
+life.kids_play,crayon,der Wachsmalstift
+life.kids_play,coloring book,das Malbuch
+life.kids_play,story,die Geschichte
+life.kids_play,hide and seek,das Versteckspiel
+life.kids_play,jump rope,das Springseil
+life.kids_play,marbles,die Murmeln
+life.kids_play,toy car,das Spielzeugauto
+life.kids_play,sandbox,der Sandkasten
+life.kids_play,bicycle,das Fahrrad
+life.kids_play,play,spielen
+life.kids_play,laugh,lachen
+life.kids_play,race,das Rennen
+life.kids_play,game,das Spiel
+life.kids_play,team,das Team
+life.appearance,tall,groß
+life.appearance,short,klein von Körpergröße
+life.appearance,thin,dünn
+life.appearance,strong,stark
+life.appearance,young,jung
+life.appearance,old,alt
+life.appearance,beautiful,schön
+life.appearance,handsome,gutaussehend
+life.appearance,neat,gepflegt
+life.appearance,black hair,schwarze Haare
+life.appearance,long hair,lange Haare
+life.appearance,curly hair,lockige Haare
+life.appearance,brown eyes,braune Augen
+life.appearance,smile,das Lächeln
+life.appearance,glasses,die Brille
+life.appearance,hat,der Hut
+life.appearance,scarf,der Schal
+life.appearance,clean clothes,saubere Kleidung
+life.appearance,pale,blass
+life.appearance,tanned,gebräunt
+life.appearance,wrinkle,die Falte
+life.appearance,face,das Gesicht
+life.appearance,height,die Körpergröße
+life.appearance,weight,das Gewicht
+life.senses,sight,der Sehsinn
+life.senses,hearing,das Gehör
+life.senses,smell,der Geruchssinn
+life.senses,taste,der Geschmackssinn
+life.senses,touch,der Tastsinn
+life.senses,see,sehen
+life.senses,hear,hören
+life.senses,feel,fühlen
+life.senses,loud noise,der laute Lärm
+life.senses,silence,die Stille
+life.senses,sweet taste,süßer Geschmack
+life.senses,bitter,bitter
+life.senses,salty,salzig
+life.senses,sour taste,saurer Geschmack
+life.senses,soft,weich
+life.senses,rough,rau
+life.senses,smooth,glatt
+life.senses,hot,heiß
+life.senses,cold,kalt
+life.senses,fragrant,duftend
+life.senses,bright light,grelles Licht
+life.senses,sound,der Klang
+life.senses,color,die Farbe
+life.senses,blurry,verschwommen
+study.subjects,mathematics,die Mathematik
+study.subjects,science,die Naturwissenschaft
+study.subjects,physics,die Physik
+study.subjects,chemistry,die Chemie
+study.subjects,biology,die Biologie
+study.subjects,history,die Geschichte
+study.subjects,geography,die Geografie
+study.subjects,language,die Sprache
+study.subjects,literature,die Literatur
+study.subjects,grammar,die Grammatik
+study.subjects,art,die Kunst
+study.subjects,physical education,der Sportunterricht
+study.subjects,computer science,die Informatik
+study.subjects,economics,die Wirtschaft
+study.subjects,philosophy,die Philosophie
+study.subjects,psychology,die Psychologie
+study.subjects,medicine,die Medizin
+study.subjects,engineering,das Ingenieurwesen
+study.subjects,law,das Recht
+study.subjects,astronomy,die Astronomie
+study.subjects,handwriting,die Handschrift
+study.subjects,reading,das Lesen
+study.subjects,spelling,die Rechtschreibung
+study.subjects,subject,das Schulfach
+study.math,number,die Zahl
+study.math,addition,die Addition
+study.math,subtraction,die Subtraktion
+study.math,multiplication,die Multiplikation
+study.math,division,die Division
+study.math,fraction,der Bruch
+study.math,decimal,die Dezimalzahl
+study.math,percentage,der Prozentsatz
+study.math,equation,die Gleichung
+study.math,angle,der Winkel
+study.math,triangle,das Dreieck
+study.math,square,das Quadrat
+study.math,circle,der Kreis
+study.math,rectangle,das Rechteck
+study.math,line,die Linie
+study.math,area,die Fläche
+study.math,perimeter,der Umfang
+study.math,volume,das Volumen
+study.math,average,der Durchschnitt
+study.math,zero,die Null
+study.math,even number,die gerade Zahl
+study.math,odd number,die ungerade Zahl
+study.math,total,die Summe
+study.math,calculate,rechnen
+study.science_lab,experiment,das Experiment
+study.science_lab,microscope,das Mikroskop
+study.science_lab,test tube,das Reagenzglas
+study.science_lab,beaker,das Becherglas
+study.science_lab,magnet,der Magnet
+study.science_lab,atom,das Atom
+study.science_lab,molecule,das Molekül
+study.science_lab,energy,die Energie
+study.science_lab,force,die Kraft
+study.science_lab,gravity,die Schwerkraft
+study.science_lab,electricity,der Strom
+study.science_lab,circuit,der Stromkreis
+study.science_lab,temperature,die Temperatur
+study.science_lab,measurement,die Messung
+study.science_lab,scale,die Waage
+study.science_lab,result,das Ergebnis
+study.science_lab,hypothesis,die Hypothese
+study.science_lab,observation,die Beobachtung
+study.science_lab,liquid,die Flüssigkeit
+study.science_lab,solid,der Feststoff
+study.science_lab,gas,das Gas
+study.science_lab,oxygen,der Sauerstoff
+study.science_lab,cell,die Zelle
+study.science_lab,laboratory,das Labor
+study.computing,program,das Programm
+study.computing,software,die Software
+study.computing,hardware,die Hardware
+study.computing,file,die Datei
+study.computing,folder,der Ordner
+study.computing,password,das Passwort
+study.computing,internet,das Internet
+study.computing,website,die Website
+study.computing,email,die E-Mail
+study.computing,download,herunterladen
+study.computing,upload,hochladen
+study.computing,search,die Suche
+study.computing,click,klicken
+study.computing,data,die Daten
+study.computing,code,der Code
+study.computing,application,die App
+study.computing,network,das Netzwerk
+study.computing,virus,der Computervirus
+study.computing,backup,die Datensicherung
+study.computing,update,das Update
+study.computing,account,das Konto
+study.computing,link,der Link
+study.computing,save,speichern
+study.computing,delete,löschen
+study.phone_comm,phone call,der Anruf
+study.phone_comm,message,die Nachricht
+study.phone_comm,text message,die SMS
+study.phone_comm,contact,der Kontakt
+study.phone_comm,phone number,die Telefonnummer
+study.phone_comm,signal,das Signal
+study.phone_comm,voicemail,die Mailbox
+study.phone_comm,video call,der Videoanruf
+study.phone_comm,ring,klingeln
+study.phone_comm,answer the phone,den Hörer abnehmen
+study.phone_comm,hang up,auflegen
+study.phone_comm,busy line,besetzt
+study.phone_comm,wrong number,falsch verbunden
+study.phone_comm,speak slowly,sprechen Sie langsam
+study.phone_comm,repeat please,bitte wiederholen
+study.phone_comm,call back,zurückrufen
+study.phone_comm,leave a message,eine Nachricht hinterlassen
+study.phone_comm,send,senden
+study.phone_comm,receive,empfangen
+study.phone_comm,attachment,der Anhang
+study.phone_comm,reply,die Antwort
+study.phone_comm,forward,weiterleiten
+study.phone_comm,notification,die Benachrichtigung
+study.phone_comm,online,online
+study.adverbs,always,immer
+study.adverbs,never,nie
+study.adverbs,sometimes,manchmal
+study.adverbs,often,oft
+study.adverbs,usually,normalerweise
+study.adverbs,rarely,selten
+study.adverbs,now,jetzt
+study.adverbs,soon,bald
+study.adverbs,already,schon
+study.adverbs,yet,noch
+study.adverbs,again,wieder
+study.adverbs,together,zusammen
+study.adverbs,quickly,schnell
+study.adverbs,slowly,langsam
+study.adverbs,carefully,sorgfältig
+study.adverbs,well,gut
+study.adverbs,very,sehr
+study.adverbs,too,auch
+study.adverbs,almost,fast
+study.adverbs,only,nur
+study.adverbs,here,hier
+study.adverbs,there,dort
+study.adverbs,everywhere,überall
+study.adverbs,today,heute
+study.adverbs,tomorrow,morgen
+study.adverbs,yesterday,gestern
+study.prepositions,in,in
+study.prepositions,on,auf
+study.prepositions,under,unter
+study.prepositions,above,über
+study.prepositions,between,zwischen
+study.prepositions,behind,hinter
+study.prepositions,in front of,vor
+study.prepositions,next to,neben
+study.prepositions,near,nahe bei
+study.prepositions,inside,drinnen
+study.prepositions,outside,draußen
+study.prepositions,with,mit
+study.prepositions,without,ohne
+study.prepositions,from,von
+study.prepositions,to,nach
+study.prepositions,for,für
+study.prepositions,about,über ein Thema
+study.prepositions,before,vor der Zeit
+study.prepositions,after,nach der Zeit
+study.prepositions,during,während
+study.prepositions,until,bis
+study.prepositions,across,über die Straße hinweg
+study.prepositions,through,durch
+study.prepositions,towards,zu
+study.prepositions,around,um
+study.verbs_motion,go,gehen
+study.verbs_motion,come,kommen
+study.verbs_motion,walk,laufen
+study.verbs_motion,run,rennen
+study.verbs_motion,jump,springen
+study.verbs_motion,climb,klettern
+study.verbs_motion,enter,eintreten
+study.verbs_motion,leave,verlassen
+study.verbs_motion,arrive,ankommen
+study.verbs_motion,return,zurückkehren
+study.verbs_motion,turn,abbiegen
+study.verbs_motion,stop,anhalten
+study.verbs_motion,follow,folgen
+study.verbs_motion,go across,überqueren
+study.verbs_motion,fall,fallen
+study.verbs_motion,rise,aufsteigen
+study.verbs_motion,move,sich bewegen
+study.verbs_motion,travel,reisen
+study.verbs_motion,fly,fliegen
+study.verbs_motion,swim,schwimmen
+study.verbs_motion,ride,reiten
+study.verbs_motion,drive,fahren
+study.verbs_motion,carry,tragen
+study.verbs_motion,push,schieben
+study.verbs_motion,pull,ziehen
+study.verbs_mind,think,denken
+study.verbs_mind,know,wissen
+study.verbs_mind,understand,verstehen
+study.verbs_mind,remember,sich erinnern
+study.verbs_mind,forget,vergessen
+study.verbs_mind,believe,glauben
+study.verbs_mind,decide,entscheiden
+study.verbs_mind,imagine,sich vorstellen
+study.verbs_mind,learn,lernen
+study.verbs_mind,wonder,sich fragen
+study.verbs_mind,guess,raten
+study.verbs_mind,doubt,zweifeln
+study.verbs_mind,hope,hoffen
+study.verbs_mind,want,wollen
+study.verbs_mind,need,brauchen
+study.verbs_mind,like,mögen
+study.verbs_mind,prefer,bevorzugen
+study.verbs_mind,choose,wählen
+study.verbs_mind,agree,zustimmen
+study.verbs_mind,disagree,widersprechen
+study.verbs_mind,focus,sich konzentrieren
+study.verbs_mind,notice,bemerken
+study.verbs_mind,realize,erkennen
+study.verbs_mind,consider,in Betracht ziehen
+study.business,company,das Unternehmen
+study.business,manager,der Manager
+study.business,employee,der Angestellte
+study.business,salary,das Gehalt
+study.business,contract,der Vertrag
+study.business,customer service,der Kundenservice
+study.business,profit,der Gewinn
+study.business,price list,die Preisliste
+study.business,invoice,die Rechnung im Geschäft
+study.business,meeting room,der Besprechungsraum
+study.business,project,das Projekt
+study.business,deadline,die Frist
+study.business,budget,das Budget
+study.business,client,der Geschäftskunde
+study.business,partner,der Partner
+study.business,market,der Handelsmarkt
+study.business,product,das Produkt
+study.business,service,die Dienstleistung
+study.business,report,der Bericht
+study.business,goal,das Ziel
+study.business,team leader,der Teamleiter
+study.business,interview,das Vorstellungsgespräch
+study.business,resume,der Lebenslauf
+study.business,trade,der Handel
+study.documents,document,das Dokument
+study.documents,form,das Formular
+study.documents,signature,die Unterschrift
+study.documents,passport,der Reisepass
+study.documents,identity card,der Personalausweis
+study.documents,certificate,das Zertifikat
+study.documents,letter,der Brief
+study.documents,envelope,der Briefumschlag
+study.documents,stamp,der Stempel
+study.documents,copy,die Kopie
+study.documents,original,das Original
+study.documents,application form,der Antrag
+study.documents,address,die Adresse
+study.documents,year of birth,das Geburtsjahr
+study.documents,name,der Name
+study.documents,page,die Seite
+study.documents,folder,die Aktenmappe
+study.documents,paper,das Papier
+study.documents,pen,der Kugelschreiber
+study.documents,print,drucken
+study.documents,scan,scannen
+study.documents,fill in,ausfüllen
+study.documents,sign,unterschreiben
+study.documents,file,ablegen
+study.media_news,news,die Nachrichten
+study.media_news,newspaper,die Zeitung
+study.media_news,magazine,die Zeitschrift
+study.media_news,radio,das Radio
+study.media_news,television channel,der Fernsehsender
+study.media_news,headline,die Schlagzeile
+study.media_news,article,der Artikel
+study.media_news,report,die Meldung
+study.media_news,journalist,der Journalist
+study.media_news,interview,das Zeitungsinterview
+study.media_news,documentary,die Dokumentation
+study.media_news,weather forecast,die Wettervorhersage
+study.media_news,advertisement,die Werbung
+study.media_news,source,die Quelle
+study.media_news,fact,die Tatsache
+study.media_news,opinion,die Meinung
+study.media_news,channel,der Kanal
+study.media_news,podcast,der Podcast
+study.media_news,video,das Video
+study.media_news,photo,das Foto
+study.media_news,subscribe,abonnieren
+study.media_news,publish,veröffentlichen
+study.media_news,read the news,die Nachrichten lesen
+study.media_news,watch,anschauen
+study.media_news,broadcast,die Sendung
+study.language_learning,word,das Wort
+study.language_learning,sentence,der Satz
+study.language_learning,letter,der Buchstabe
+study.language_learning,alphabet,das Alphabet
+study.language_learning,pronunciation,die Aussprache
+study.language_learning,meaning,die Bedeutung
+study.language_learning,translation,die Übersetzung
+study.language_learning,dictionary,das Wörterbuch
+study.language_learning,vocabulary,der Wortschatz
+study.language_learning,conversation,das Gespräch
+study.language_learning,question,die Frage
+study.language_learning,answer,die Antwort auf eine Frage
+study.language_learning,example,das Beispiel
+study.language_learning,mistake,der Fehler
+study.language_learning,correct,richtig
+study.language_learning,practice,die Übung
+study.language_learning,lesson,die Lektion
+study.language_learning,accent,der Akzent
+study.language_learning,native speaker,der Muttersprachler
+study.language_learning,fluent,fließend
+study.language_learning,beginner,der Anfänger
+study.language_learning,advanced,fortgeschritten
+study.language_learning,memorize,auswendig lernen
+study.language_learning,review,wiederholen
+study.exams_study,exam,die Prüfung
+study.exams_study,test,der Test
+study.exams_study,grade,die Note
+study.exams_study,pass,bestehen
+study.exams_study,fail,durchfallen
+study.exams_study,homework,die Hausaufgaben
+study.exams_study,notebook,das Heft
+study.exams_study,textbook,das Lehrbuch
+study.exams_study,timetable,der Stundenplan
+study.exams_study,schedule,der Zeitplan
+study.exams_study,revision,die Wiederholung
+study.exams_study,score,die Punktzahl
+study.exams_study,diploma,das Diplom
+study.exams_study,degree,der Hochschulabschluss
+study.exams_study,scholarship,das Stipendium
+study.exams_study,semester,das Semester
+study.exams_study,lecture,die Vorlesung
+study.exams_study,library,die Bibliothek
+study.exams_study,student,der Student
+study.exams_study,university,die Universität
+study.exams_study,school,die Schule
+study.exams_study,research,die Forschung
+study.exams_study,knowledge,das Wissen
+study.exams_study,concentrate,sich beim Lernen konzentrieren
+study.quantities,a lot,viel
+study.quantities,a little,ein bisschen
+study.quantities,many,viele
+study.quantities,few,wenige
+study.quantities,some,einige
+study.quantities,all,alle
+study.quantities,none,keiner
+study.quantities,half,die Hälfte
+study.quantities,quarter,das Viertel
+study.quantities,double,doppelt
+study.quantities,pair,das Paar
+study.quantities,dozen,das Dutzend
+study.quantities,hundred,hundert
+study.quantities,thousand,tausend
+study.quantities,million,die Million
+study.quantities,kilogram,das Kilogramm
+study.quantities,gram,das Gramm
+study.quantities,liter,der Liter
+study.quantities,meter,der Meter
+study.quantities,kilometer,der Kilometer
+study.quantities,centimeter,der Zentimeter
+study.quantities,piece,das Stück
+study.quantities,bunch,das Bündel
+study.quantities,enough,genug
+study.quantities,more,mehr
+study.quantities,less,weniger
+study.calendar,day,der Tag
+study.calendar,week,die Woche
+study.calendar,month,der Monat
+study.calendar,year,das Jahr
+study.calendar,Monday,der Montag
+study.calendar,Tuesday,der Dienstag
+study.calendar,Wednesday,der Mittwoch
+study.calendar,Thursday,der Donnerstag
+study.calendar,Friday,der Freitag
+study.calendar,Saturday,der Samstag
+study.calendar,Sunday,der Sonntag
+study.calendar,weekend,das Wochenende
+study.calendar,January,der Januar
+study.calendar,February,der Februar
+study.calendar,March,der März
+study.calendar,April,der April
+study.calendar,May,der Mai
+study.calendar,June,der Juni
+study.calendar,July,der Juli
+study.calendar,August,der August
+study.calendar,September,der September
+study.calendar,October,der Oktober
+study.calendar,November,der November
+study.calendar,December,der Dezember
+study.calendar,season,die Jahreszeit
+study.calendar,spring,der Frühling
+study.calendar,summer,der Sommer
+study.calendar,autumn,der Herbst
+study.calendar,winter,der Winter
+study.calendar,hour,die Stunde
+study.calendar,minute,die Minute
+study.calendar,second,die Sekunde
+study.calendar,noon,der Mittag
+study.calendar,midnight,die Mitternacht
+study.calendar,calendar,der Kalender
+study.calendar,day of the month,der Tag
+study.calendar,holiday,der Feiertag
+study.calendar,Ramadan,der Ramadan
+study.calendar,Eid,das Opferfest
+world.geography,mountain,der Berg
+world.geography,hill,der Hügel
+world.geography,valley,das Tal
+world.geography,river,der Fluss
+world.geography,lake,der See
+world.geography,sea,das Meer
+world.geography,ocean,der Ozean
+world.geography,island,die Insel
+world.geography,desert,die Wüste
+world.geography,forest,der Wald
+world.geography,plain,die Ebene
+world.geography,plateau,das Plateau
+world.geography,coast,die Küste
+world.geography,beach,der Strand
+world.geography,waterfall,der Wasserfall
+world.geography,volcano,der Vulkan
+world.geography,cave,die Höhle
+world.geography,map,die Landkarte
+world.geography,continent,der Kontinent
+world.geography,north,der Norden
+world.geography,south,der Süden
+world.geography,east,der Osten
+world.geography,west,der Westen
+world.geography,globe,der Globus
+world.water_sea,wave,die Welle
+world.water_sea,tide,die Gezeiten
+world.water_sea,salt water,das Salzwasser
+world.water_sea,fresh water,das Süßwasser
+world.water_sea,spring,die Quelle am Berg
+world.water_sea,well,der Brunnen
+world.water_sea,pond,der Teich
+world.water_sea,stream,der Bach
+world.water_sea,rain,der Regen
+world.water_sea,flood,die Überschwemmung
+world.water_sea,dam,der Staudamm
+world.water_sea,bay,die Bucht
+world.water_sea,harbor,der Hafen
+world.water_sea,boat,das Boot
+world.water_sea,ship,das Schiff
+world.water_sea,sail,das Segel
+world.water_sea,anchor,der Anker
+world.water_sea,lighthouse,der Leuchtturm
+world.water_sea,shell,die Muschel
+world.water_sea,coral,die Koralle
+world.water_sea,sand,der Sand
+world.water_sea,deep,tief
+world.water_sea,shallow,flach
+world.water_sea,drop,der Tropfen
+world.countries,country,das Land
+world.countries,capital,die Hauptstadt
+world.countries,flag,die Flagge
+world.countries,border,die Grenze
+world.countries,citizen,der Bürger
+world.countries,nationality,die Staatsangehörigkeit
+world.countries,Saudi Arabia,Saudi-Arabien
+world.countries,Egypt,Ägypten
+world.countries,Jordan,Jordanien
+world.countries,Syria,Syrien
+world.countries,Iraq,der Irak
+world.countries,Turkey,die Türkei
+world.countries,Iran,der Iran
+world.countries,India,Indien
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Bangladesch
+world.countries,China,China
+world.countries,Japan,Japan
+world.countries,Indonesia,Indonesien
+world.countries,Malaysia,Malaysia
+world.countries,Russia,Russland
+world.countries,Germany,Deutschland
+world.countries,France,Frankreich
+world.countries,Spain,Spanien
+world.countries,Italy,Italien
+world.countries,United Kingdom,das Vereinigte Königreich
+world.countries,United States,die Vereinigten Staaten
+world.countries,Canada,Kanada
+world.countries,Brazil,Brasilien
+world.countries,Nigeria,Nigeria
+world.countries,Morocco,Marokko
+world.countries,Australia,Australien
+world.plants_trees,tree,der Baum
+world.plants_trees,flower,die Blume
+world.plants_trees,rose,die Rose
+world.plants_trees,grass,das Gras
+world.plants_trees,leaf,das Blatt
+world.plants_trees,branch,der Ast
+world.plants_trees,root,die Wurzel
+world.plants_trees,seed,der Samen
+world.plants_trees,trunk,der Stamm
+world.plants_trees,bush,der Busch
+world.plants_trees,palm tree,die Palme
+world.plants_trees,olive tree,der Olivenbaum
+world.plants_trees,oak,die Eiche
+world.plants_trees,pine,die Kiefer
+world.plants_trees,bamboo,der Bambus
+world.plants_trees,cactus,der Kaktus
+world.plants_trees,moss,das Moos
+world.plants_trees,petal,das Blütenblatt
+world.plants_trees,fruit tree,der Obstbaum
+world.plants_trees,mango tree,der Mangobaum
+world.plants_trees,banana tree,die Bananenstaude
+world.plants_trees,bloom,blühen
+world.plants_trees,grow,wachsen
+world.plants_trees,plant,pflanzen
+world.farm,farm,der Bauernhof
+world.farm,farmer,der Landwirt
+world.farm,field,das Feld
+world.farm,crop,die Ernte
+world.farm,harvest,die Erntezeit
+world.farm,plow,der Pflug
+world.farm,tractor,der Traktor
+world.farm,barn,die Scheune
+world.farm,irrigation,die Bewässerung
+world.farm,wheat,der Weizen
+world.farm,rice,der Reis
+world.farm,corn,der Mais
+world.farm,barley,die Gerste
+world.farm,orchard,die Obstplantage
+world.farm,greenhouse,das Gewächshaus
+world.farm,fertilizer,der Dünger
+world.farm,soil,die Erde
+world.farm,scarecrow,die Vogelscheuche
+world.farm,well water,das Brunnenwasser
+world.farm,hay,das Heu
+world.farm,sheep,das Schaf
+world.farm,cow,die Kuh
+world.farm,goat,die Ziege
+world.farm,chicken,das Huhn
+world.space,sun,die Sonne
+world.space,moon,der Mond
+world.space,star,der Stern
+world.space,planet,der Planet
+world.space,earth,die Erde
+world.space,Mars,der Mars
+world.space,Jupiter,der Jupiter
+world.space,Saturn,der Saturn
+world.space,galaxy,die Galaxie
+world.space,sky,der Himmel
+world.space,cloud,die Wolke
+world.space,comet,der Komet
+world.space,rocket,die Rakete
+world.space,astronaut,der Astronaut
+world.space,telescope,das Teleskop
+world.space,orbit,die Umlaufbahn
+world.space,eclipse,die Finsternis
+world.space,universe,das Universum
+world.space,satellite,der Satellit
+world.space,space,der Weltraum
+world.space,light year,das Lichtjahr
+world.space,crescent moon,die Mondsichel
+world.space,full moon,der Vollmond
+world.space,night sky,der Nachthimmel
+world.environment,nature,die Natur
+world.environment,environment,die Umwelt
+world.environment,pollution,die Verschmutzung
+world.environment,recycling,das Recycling
+world.environment,waste,der Abfall
+world.environment,climate,das Klima
+world.environment,energy saving,das Energiesparen
+world.environment,solar energy,die Sonnenenergie
+world.environment,wind energy,die Windenergie
+world.environment,clean air,die saubere Luft
+world.environment,drought,die Dürre
+world.environment,earthquake,das Erdbeben
+world.environment,storm,der Sturm
+world.environment,protect,schützen
+world.environment,save water,Wasser sparen
+world.environment,plastic,das Plastik
+world.environment,trash can,der Mülleimer
+world.environment,reuse,wiederverwenden
+world.environment,green,umweltfreundlich
+world.environment,wildlife,die Tierwelt
+world.environment,natural resources,die Bodenschätze
+world.environment,planet earth,der Planet Erde
+world.environment,temperature rise,der Temperaturanstieg
+world.environment,garbage,der Müll
+world.buildings_places,house,das Haus
+world.buildings_places,apartment,die Wohnung
+world.buildings_places,building,das Gebäude
+world.buildings_places,school,die Grundschule
+world.buildings_places,hospital,das Krankenhaus
+world.buildings_places,mosque,die Moschee
+world.buildings_places,library,die Stadtbibliothek
+world.buildings_places,bank,die Bank
+world.buildings_places,post office,die Post
+world.buildings_places,police station,die Polizeiwache
+world.buildings_places,fire station,die Feuerwache
+world.buildings_places,market place,der Wochenmarkt
+world.buildings_places,park,der Park
+world.buildings_places,museum,das Museum
+world.buildings_places,stadium,das Stadion
+world.buildings_places,factory,die Fabrik
+world.buildings_places,bakery,die Bäckerei an der Ecke
+world.buildings_places,pharmacy,die Apotheke im Viertel
+world.buildings_places,university,der Universitätscampus
+world.buildings_places,bridge,die Brücke
+world.buildings_places,tower,der Turm
+world.buildings_places,castle,die Burg
+world.buildings_places,village,das Dorf
+world.buildings_places,city,die Stadt
+world.buildings_places,street,die Straße
+world.vehicles,car,das Auto
+world.vehicles,bus,der Bus
+world.vehicles,train,der Zug
+world.vehicles,airplane,das Flugzeug
+world.vehicles,bicycle,das Rad
+world.vehicles,motorcycle,das Motorrad
+world.vehicles,truck,der Lastwagen
+world.vehicles,taxi,das Taxi
+world.vehicles,tram,die Straßenbahn
+world.vehicles,metro,die U-Bahn
+world.vehicles,helicopter,der Hubschrauber
+world.vehicles,ambulance car,das Rettungsfahrzeug
+world.vehicles,tractor,der Landwirtschaftstraktor
+world.vehicles,scooter,der Roller
+world.vehicles,rickshaw,die Rikscha
+world.vehicles,wheel,das Rad am Auto
+world.vehicles,engine,der Motor
+world.vehicles,fuel,der Kraftstoff
+world.vehicles,tire,der Reifen
+world.vehicles,steering wheel,das Lenkrad
+world.vehicles,seat belt,der Sicherheitsgurt
+world.vehicles,brake,die Bremse
+world.vehicles,horn,die Hupe
+world.vehicles,license plate,das Nummernschild
+world.airport,airport,der Flughafen
+world.airport,flight,der Flug
+world.airport,ticket,das Ticket
+world.airport,boarding pass,die Bordkarte
+world.airport,luggage,das Gepäck
+world.airport,suitcase,der Koffer
+world.airport,passport control,die Passkontrolle
+world.airport,customs,der Zoll
+world.airport,gate,das Gate
+world.airport,runway,die Landebahn
+world.airport,pilot,der Pilot
+world.airport,passenger,der Passagier
+world.airport,departure,der Abflug
+world.airport,arrival,die Ankunft
+world.airport,delay,die Verspätung
+world.airport,check-in,der Check-in
+world.airport,window seat,der Fensterplatz
+world.airport,security check,die Sicherheitskontrolle
+world.airport,visa,das Visum
+world.airport,baggage claim,die Gepäckausgabe
+world.airport,take off,abheben
+world.airport,land,landen
+world.airport,round trip,hin und zurück
+world.airport,terminal,das Terminal
+world.hotel_tourism,hotel,das Hotel
+world.hotel_tourism,room,das Hotelzimmer
+world.hotel_tourism,reception,die Rezeption
+world.hotel_tourism,reservation,die Zimmerreservierung
+world.hotel_tourism,key card,die Schlüsselkarte
+world.hotel_tourism,breakfast included,inklusive Frühstück
+world.hotel_tourism,tourist,der Tourist
+world.hotel_tourism,guide,der Reiseführer
+world.hotel_tourism,tour,die Rundfahrt
+world.hotel_tourism,souvenir,das Souvenir
+world.hotel_tourism,postcard,die Postkarte
+world.hotel_tourism,sightseeing,die Sehenswürdigkeiten
+world.hotel_tourism,camera,die Reisekamera
+world.hotel_tourism,map,der Stadtplan
+world.hotel_tourism,vacation,der Urlaub
+world.hotel_tourism,check out,auschecken
+world.hotel_tourism,room for one,das Einzelzimmer
+world.hotel_tourism,double room,das Doppelzimmer
+world.hotel_tourism,towel service,der Handtuchservice
+world.hotel_tourism,elevator,der Aufzug
+world.hotel_tourism,view,die Aussicht
+world.hotel_tourism,ancient site,die antike Stätte
+world.hotel_tourism,travel bag,die Reisetasche
+world.sports_fitness,exercise,die Übung
+world.sports_fitness,run,rennen
+world.sports_fitness,walk,gehen
+world.sports_fitness,stretch,dehnen
+world.sports_fitness,push-up,der Liegestütz
+world.sports_fitness,sit-up,der Sit-up
+world.sports_fitness,yoga,das Yoga
+world.sports_fitness,gym,das Fitnessstudio
+world.sports_fitness,coach,der Trainer
+world.sports_fitness,team sport,der Mannschaftssport
+world.sports_fitness,match,das Spiel im Stadion
+world.sports_fitness,goal,das Tor im Spiel
+world.sports_fitness,referee,der Schiedsrichter
+world.sports_fitness,winner,der Gewinner
+world.sports_fitness,loser,der Verlierer
+world.sports_fitness,medal,die Medaille
+world.sports_fitness,tennis,das Tennis
+world.sports_fitness,basketball,der Basketball
+world.sports_fitness,volleyball,der Volleyball
+world.sports_fitness,wrestling,das Ringen
+world.sports_fitness,archery,das Bogenschießen
+world.sports_fitness,jogging,das Joggen
+world.sports_fitness,sweat,der Schweiß
+world.sports_fitness,warm up,sich aufwärmen
+world.sports_fitness,fit,fit
+world.professions,doctor,der Arzt
+world.professions,teacher,der Lehrer
+world.professions,engineer,der Ingenieur
+world.professions,farmer,der Bauer
+world.professions,driver,der Fahrer
+world.professions,pilot,der Pilot
+world.professions,nurse,der Krankenpfleger
+world.professions,lawyer,der Rechtsanwalt
+world.professions,judge,der Richter
+world.professions,police officer,der Polizist
+world.professions,firefighter,der Feuerwehrmann
+world.professions,baker,der Bäcker
+world.professions,tailor,der Schneider
+world.professions,carpenter,der Tischler
+world.professions,plumber,der Klempner
+world.professions,electrician,der Elektriker
+world.professions,mechanic,der Mechaniker
+world.professions,cook,der Koch
+world.professions,shopkeeper,der Ladenbesitzer
+world.professions,accountant,der Buchhalter
+world.professions,programmer,der Programmierer
+world.professions,writer,der Schriftsteller
+world.professions,artist,der Künstler
+world.professions,scientist,der Wissenschaftler
+world.professions,pharmacist,der Apotheker
+world.workplace_tools,computer desk,der Computertisch
+world.workplace_tools,stapler,der Hefter
+world.workplace_tools,scissors,die Schere
+world.workplace_tools,ruler,das Lineal
+world.workplace_tools,pencil,der Bleistift
+world.workplace_tools,eraser,der Radiergummi
+world.workplace_tools,marker,der Filzstift
+world.workplace_tools,notepad,der Notizblock
+world.workplace_tools,calculator,der Taschenrechner
+world.workplace_tools,whiteboard,das Whiteboard
+world.workplace_tools,projector,der Projektor
+world.workplace_tools,photocopier,der Kopierer
+world.workplace_tools,paper clip,die Büroklammer
+world.workplace_tools,helmet,der Helm
+world.workplace_tools,gloves,die Handschuhe
+world.workplace_tools,safety glasses,die Schutzbrille
+world.workplace_tools,uniform,die Uniform
+world.workplace_tools,badge,das Namensschild
+world.workplace_tools,forklift,der Gabelstapler
+world.workplace_tools,crane,der Kran
+world.workplace_tools,bulldozer,der Bulldozer
+world.workplace_tools,wheelbarrow,die Schubkarre
+world.workplace_tools,workbench,die Werkbank
+world.safety,danger,die Gefahr
+world.safety,safe,sicher
+world.safety,careful,vorsichtig sein
+world.safety,fire,das Feuer
+world.safety,fire extinguisher,der Feuerlöscher
+world.safety,emergency exit,der Notausgang
+world.safety,help,die Hilfe im Notfall
+world.safety,police,die Polizei
+world.safety,warning,die Warnung
+world.safety,alarm,der Alarm
+world.safety,first aid kit,der Verbandskasten
+world.safety,seat belt safety,der Sicherheitsgurt im Auto
+world.safety,helmet safety,der Schutzhelm
+world.safety,crosswalk,der Zebrastreifen
+world.safety,traffic light,die Ampel
+world.safety,red light,das rote Licht
+world.safety,green light,das grüne Licht
+world.safety,speed limit,die Geschwindigkeitsbegrenzung
+world.safety,accident,der Unfall
+world.safety,lost,verloren
+world.safety,slippery,rutschig
+world.safety,do not touch,nicht berühren
+world.safety,no entry,kein Zutritt
+world.safety,careful driving,vorsichtig fahren
+world.directions,left,links
+world.directions,right,rechts
+world.directions,straight,geradeaus
+world.directions,up,oben
+world.directions,down,unten
+world.directions,here,hier
+world.directions,there,dort
+world.directions,far,weit
+world.directions,near,nah
+world.directions,corner,die Ecke
+world.directions,intersection,die Kreuzung
+world.directions,turn left,links abbiegen
+world.directions,turn right,rechts abbiegen
+world.directions,go straight,geradeaus gehen
+world.directions,opposite,gegenüber
+world.directions,beside,daneben
+world.directions,middle,die Mitte
+world.directions,where is,wo ist
+world.directions,distance,die Entfernung
+world.directions,address,die Anschrift
+world.directions,road sign,das Verkehrsschild
+world.directions,map reading,das Kartenlesen
+world.directions,lost way,sich verlaufen
+world.directions,route,die Route
+world.shapes_sizes,round,rund
+world.shapes_sizes,square shape,viereckig
+world.shapes_sizes,triangle shape,dreieckig
+world.shapes_sizes,oval,oval
+world.shapes_sizes,star shape,sternförmig
+world.shapes_sizes,straight line,die gerade Linie
+world.shapes_sizes,curve,die Kurve
+world.shapes_sizes,big,groß
+world.shapes_sizes,small,klein
+world.shapes_sizes,huge,riesig
+world.shapes_sizes,tiny,winzig
+world.shapes_sizes,wide,breit
+world.shapes_sizes,narrow,schmal
+world.shapes_sizes,long,lang
+world.shapes_sizes,thick,dick
+world.shapes_sizes,thin layer,dünn als Schicht
+world.shapes_sizes,flat,flach
+world.shapes_sizes,deep hole,das tiefe Loch
+world.shapes_sizes,pattern,das Muster
+world.shapes_sizes,striped,gestreift
+world.shapes_sizes,dotted,gepunktet
+world.shapes_sizes,size,die Größe
+world.shapes_sizes,shape,die Form
+world.shapes_sizes,corner point,der Eckpunkt
+world.materials,wood,das Holz
+world.materials,metal,das Metall
+world.materials,iron metal,das Eisen
+world.materials,steel,der Stahl
+world.materials,gold,das Gold
+world.materials,silver,das Silber
+world.materials,copper,das Kupfer
+world.materials,aluminum,das Aluminium
+world.materials,glass material,das Glas
+world.materials,plastic material,der Kunststoff
+world.materials,rubber,der Gummi
+world.materials,leather,das Leder
+world.materials,cotton fabric,die Baumwolle
+world.materials,wool,die Wolle
+world.materials,silk,die Seide
+world.materials,paper material,das Papier
+world.materials,cardboard,die Pappe
+world.materials,stone,der Stein
+world.materials,brick,der Ziegel
+world.materials,cement,der Zement
+world.materials,clay,der Ton
+world.materials,concrete,der Beton
+world.materials,marble,der Marmor
+world.materials,ceramic,die Keramik
+world.wild_animals,lion,der Löwe
+world.wild_animals,tiger,der Tiger
+world.wild_animals,elephant,der Elefant
+world.wild_animals,bear,der Bär
+world.wild_animals,wolf,der Wolf
+world.wild_animals,fox,der Fuchs
+world.wild_animals,deer,der Hirsch
+world.wild_animals,monkey,der Affe
+world.wild_animals,giraffe,die Giraffe
+world.wild_animals,zebra,das Zebra
+world.wild_animals,camel,das Kamel
+world.wild_animals,leopard,der Leopard
+world.wild_animals,rhinoceros,das Nashorn
+world.wild_animals,hippopotamus,das Nilpferd
+world.wild_animals,crocodile,das Krokodil
+world.wild_animals,snake,die Schlange
+world.wild_animals,turtle,die Schildkröte
+world.wild_animals,rabbit,das Kaninchen
+world.wild_animals,squirrel,das Eichhörnchen
+world.wild_animals,jackal,der Schakal
+world.wild_animals,kangaroo,das Känguru
+world.wild_animals,panda,der Panda
+world.wild_animals,gazelle,die Gazelle
+world.farm_pets,cat,die Katze
+world.farm_pets,dog,der Hund
+world.farm_pets,horse,das Pferd
+world.farm_pets,donkey,der Esel
+world.farm_pets,cow farm,die Kuh
+world.farm_pets,buffalo,der Büffel
+world.farm_pets,goat farm,die Ziege
+world.farm_pets,sheep farm,das Schaf
+world.farm_pets,rooster,der Hahn
+world.farm_pets,duck,die Ente
+world.farm_pets,goose,die Gans
+world.farm_pets,pigeon,die Taube
+world.farm_pets,parrot,der Papagei
+world.farm_pets,fish pet,der Zierfisch
+world.farm_pets,hamster,der Hamster
+world.farm_pets,kitten,das Kätzchen
+world.farm_pets,puppy,der Welpe
+world.farm_pets,calf,das Kalb
+world.farm_pets,lamb animal,das Lamm
+world.farm_pets,pet food,das Tierfutter
+world.farm_pets,pet,das Haustier
+world.farm_pets,cage,der Käfig
+world.farm_pets,leash,die Leine
+world.birds_insects,bird,der Vogel
+world.birds_insects,eagle,der Adler
+world.birds_insects,owl,die Eule
+world.birds_insects,sparrow,der Spatz
+world.birds_insects,crow,die Krähe
+world.birds_insects,falcon,der Falke
+world.birds_insects,peacock,der Pfau
+world.birds_insects,swan,der Schwan
+world.birds_insects,ostrich,der Strauß
+world.birds_insects,penguin,der Pinguin
+world.birds_insects,bee,die Biene
+world.birds_insects,butterfly,der Schmetterling
+world.birds_insects,ant,die Ameise
+world.birds_insects,fly,die Fliege
+world.birds_insects,mosquito,die Mücke
+world.birds_insects,spider,die Spinne
+world.birds_insects,beetle,der Käfer
+world.birds_insects,grasshopper,die Heuschrecke
+world.birds_insects,dragonfly,die Libelle
+world.birds_insects,ladybug,der Marienkäfer
+world.birds_insects,wing,der Flügel
+world.birds_insects,nest,das Nest
+world.birds_insects,feather,die Feder
+world.birds_insects,beehive,der Bienenstock
+world.sea_life,fish,der Fisch
+world.sea_life,whale,der Wal
+world.sea_life,dolphin,der Delfin
+world.sea_life,shark,der Hai
+world.sea_life,octopus,der Tintenfisch
+world.sea_life,jellyfish,die Qualle
+world.sea_life,starfish,der Seestern
+world.sea_life,seahorse,das Seepferdchen
+world.sea_life,crab animal,die Krabbe
+world.sea_life,lobster,der Hummer
+world.sea_life,seal,die Robbe
+world.sea_life,turtle sea,die Meeresschildkröte
+world.sea_life,clam,die Auster
+world.sea_life,seaweed,der Seetang
+world.sea_life,fin,die Flosse
+world.sea_life,scales,die Schuppen
+world.sea_life,gills,die Kiemen
+world.sea_life,school of fish,der Fischschwarm
+life.body_health,skin,die Haut
+life.body_health,lip,die Lippe
+life.body_health,forehead,die Stirn
+life.body_health,eyebrow,die Augenbraue
+life.body_health,eyelash,die Wimper
+life.body_health,palm,die Handfläche
+life.body_health,fist,die Faust
+life.body_health,thumb,der Daumen
+life.body_health,nail,der Fingernagel
+life.body_health,wrist,das Handgelenk
+life.body_health,ankle,der Knöchel
+life.body_health,toe,der Zeh
+life.body_health,waist,die Taille
+life.body_health,throat,die Kehle
+life.body_health,lung,die Lunge
+life.body_health,kidney,die Niere
+life.body_health,spine,die Wirbelsäule
+life.body_health,vein,die Vene
+life.body_health,tear,die Träne
+life.body_health,voice,die Stimme
+life.relationships,man,der Mann
+life.relationships,woman,die Frau
+life.relationships,boy,der Junge
+life.relationships,girl,das Mädchen
+life.relationships,baby,das Baby
+life.relationships,child,das Kind
+life.relationships,adult,der Erwachsene
+life.relationships,elder,der Senior
+life.relationships,people,die Leute
+life.relationships,person,die Person
+life.relationships,family,die Familie
+life.relationships,parents,die Eltern
+life.relationships,brother-in-law,der Schwager
+life.relationships,orphan,die Waise
+life.relationships,widow,die Witwe
+life.relationships,leader,der Anführer
+life.relationships,member,das Mitglied
+life.relationships,group,die Gruppe
+life.relationships,crowd,die Menschenmenge
+life.relationships,pair of friends,das Freundespaar
+study.verbs_daily,give,geben
+study.verbs_daily,take,nehmen
+study.verbs_daily,make,machen
+study.verbs_daily,say,sagen
+study.verbs_daily,tell,erzählen
+study.verbs_daily,sit,sitzen
+study.verbs_daily,stand,stehen
+study.verbs_daily,live,leben
+study.verbs_daily,find,finden
+study.verbs_daily,lose,verlieren
+study.verbs_daily,keep,behalten
+study.verbs_daily,bring,bringen
+study.verbs_daily,show,zeigen
+study.verbs_daily,call,rufen
+study.verbs_daily,try,versuchen
+study.verbs_daily,use,benutzen
+study.verbs_daily,change,ändern
+study.verbs_daily,build,bauen
+study.verbs_daily,break,zerbrechen
+study.verbs_daily,fix,reparieren
+study.verbs_daily,cut,schneiden
+study.verbs_daily,wash,waschen
+study.verbs_daily,cook meal,eine Mahlzeit zubereiten
+study.verbs_daily,eat,essen
+study.verbs_daily,drink,trinken
+study.verbs_daily,sleep,schlafen
+study.verbs_daily,wake up,aufwachen
+study.verbs_daily,wear,anziehen
+study.verbs_daily,open,öffnen
+study.verbs_daily,close,schließen
+study.verbs_daily,buy,einkaufen
+study.verbs_daily,pay for,bezahlen für
+study.verbs_daily,meet,treffen
+study.verbs_daily,visit,besuchen
+study.verbs_daily,invite,einladen
+study.verbs_daily,thank,danken
+study.verbs_daily,love,lieben
+study.verbs_daily,smile,lächeln
+study.verbs_daily,cry,weinen
+study.verbs_daily,shout,schreien
+study.verbs_daily,whisper,flüstern
+study.verbs_daily,teach,unterrichten
+study.verbs_daily,count,zählen
+study.verbs_daily,draw,zeichnen
+study.verbs_daily,sweep,fegen
+study.verbs_daily,pray,beten
+study.verbs_daily,rest,sich ausruhen
+study.verbs_daily,born,geboren
+study.verbs_daily,grow up,aufwachsen
+study.verbs_daily,die,sterben
+life.produce,grape,die Traube
+life.produce,apple,der Apfel
+life.produce,banana,die Banane
+life.produce,mango,die Mango
+life.produce,watermelon,die Wassermelone
+life.produce,melon,die Melone
+life.produce,pear,die Birne
+life.produce,peach,der Pfirsich
+life.produce,plum,die Pflaume
+life.produce,fig,die Feige
+life.produce,pomegranate,der Granatapfel
+life.produce,strawberry,die Erdbeere
+life.produce,guava,die Guave
+life.produce,papaya,die Papaya
+life.produce,tomato,die Tomate
+life.produce,potato,die Kartoffel
+life.produce,eggplant,die Aubergine
+life.produce,cauliflower,der Blumenkohl
+life.produce,cabbage,der Kohl
+life.produce,peas,die Erbsen
+life.produce,beans,die Bohnen
+life.produce,okra,die Okra
+life.produce,radish,das Radieschen
+life.produce,beetroot,die Rote Bete
+life.produce,pumpkin,der Kürbis
+life.produce,lettuce,der Salat
+life.produce,coriander,der Koriander
+life.produce,parsley,die Petersilie
+life.produce,mint,die Minze
+life.produce,green chili,die grüne Chilischote
+life.spices_grains,oil,das Öl
+life.spices_grains,salt,das Salz
+life.spices_grains,black pepper,der schwarze Pfeffer
+life.spices_grains,cumin,der Kreuzkümmel
+life.spices_grains,turmeric,die Kurkuma
+life.spices_grains,cinnamon,der Zimt
+life.spices_grains,cardamom,der Kardamom
+life.spices_grains,clove,die Gewürznelke
+life.spices_grains,vinegar,der Essig
+life.spices_grains,lentils,die Linsen
+life.spices_grains,chickpeas,die Kichererbsen
+life.spices_grains,oats,der Hafer
+life.spices_grains,semolina,der Grieß
+life.spices_grains,yeast,die Hefe
+life.spices_grains,baking powder,das Backpulver
+life.spices_grains,sesame,der Sesam
+life.spices_grains,saffron spice,der Safran
+life.spices_grains,ginger root,der Ingwer
+life.spices_grains,garlic clove,die Knoblauchzehe
+life.spices_grains,cooking oil,das Speiseöl
+life.clothing,shirt,das Hemd
+life.clothing,trousers,die Hose
+life.clothing,dress,das Kleid
+life.clothing,skirt,der Rock
+life.clothing,coat,der Mantel
+life.clothing,sweater,der Pullover
+life.clothing,belt,der Gürtel
+life.clothing,socks,die Socken
+life.clothing,shoes,die Schuhe
+life.clothing,sandals,die Sandalen
+life.clothing,boots,die Stiefel
+life.clothing,pocket,die Tasche
+life.clothing,button,der Knopf
+life.clothing,zipper,der Reißverschluss
+life.clothing,sleeve,der Ärmel
+life.clothing,collar,der Kragen
+life.clothing,pajamas,der Schlafanzug
+life.clothing,traditional dress,die Tracht
+life.clothing,headscarf,das Kopftuch
+life.clothing,turban,der Turban
+life.clothing,cap,die Mütze
+life.clothing,raincoat,der Regenmantel
+life.clothing,gloves clothing,die Handschuhe
+life.clothing,umbrella,der Regenschirm
+life.clothing,uniform clothing,die Dienstkleidung
+home.furniture,sofa bed,das Schlafsofa
+home.furniture,bunk bed,das Etagenbett
+home.furniture,dressing table,der Frisiertisch
+home.furniture,wall shelf,das Wandregal
+home.furniture,office chair,der Bürostuhl
+home.furniture,folding chair,der Klappstuhl
+home.furniture,chest,die Truhe
+home.furniture,screen divider,der Raumteiler
+home.house_rooms,dining room,das Esszimmer
+home.house_rooms,children's room,das Kinderzimmer
+home.house_rooms,prayer room,der Gebetsraum
+home.house_rooms,terrace,die Terrasse
+home.house_rooms,porch,die Veranda
+home.house_rooms,courtyard,der Innenhof
+home.house_rooms,pantry,die Speisekammer
+home.house_rooms,stairs,die Treppenstufen
+home.house_rooms,chimney,der Schornstein
+home.house_rooms,fence,der Zaun
+home.tools_repair,paint,die Farbe zum Streichen
+home.tools_repair,paint roller,die Farbrolle
+home.tools_repair,wire,der Draht
+home.tools_repair,pipe,das Rohr
+home.tools_repair,tap,der Wasserhahn
+home.tools_repair,leak,das Leck
+home.tools_repair,crack,der Riss
+home.tools_repair,hole,das Loch
+home.tools_repair,tool,das Werkzeug
+home.tools_repair,measure,messen
+home.tools_repair,tighten,festziehen
+home.tools_repair,loosen,lockern
+home.tools_repair,paint wall,die Wand streichen
+home.electronics,earphones,die Ohrhörer
+home.electronics,microphone,das Mikrofon
+home.electronics,webcam,die Webcam
+home.electronics,hard drive,die Festplatte
+home.electronics,wifi,das WLAN
+home.electronics,bluetooth,das Bluetooth
+home.electronics,touch screen,der Touchscreen
+home.electronics,fan,der Ventilator
+home.electronics,air conditioner,die Klimaanlage
+home.electronics,heater,die Heizung
+home.electronics,refrigerator,der Kühlschrank
+home.electronics,microwave,die Mikrowelle
+home.electronics,vacuum cleaner,der Staubsauger
+home.electronics,water heater,der Boiler
+home.electronics,electric kettle,der Elektrokocher
+home.electronics,remote battery,die Batterie der Fernbedienung
+home.electronics,power cut,der Stromausfall
+home.electronics,turn on,einschalten
+home.electronics,turn off,ausschalten
+home.electronics,charge,aufladen
+home.electronics,plug in,einstecken
+life.drinks,cup of tea,die Tasse Tee
+life.drinks,cup of water,das Glas Wasser
+life.drinks,glass,das Trinkglas
+life.drinks,bottle,die Flasche
+life.drinks,jug,der Krug
+life.drinks,straw,der Strohhalm
+life.drinks,sugar in tea,der Zucker im Tee
+life.drinks,black tea,der schwarze Tee
+life.drinks,spiced tea,der Gewürztee
+life.drinks,sweet drink,das süße Getränk
+life.drinks,sip,der Schluck
+life.drinks,quench thirst,den Durst löschen
+life.drinks,pour water,Wasser eingießen
+life.drinks,boiled water,das abgekochte Wasser
+life.dairy_bakery,paneer,der Paneer
+life.dairy_bakery,naan,das Naan
+life.dairy_bakery,roti,das Roti
+life.dairy_bakery,paratha,der Paratha
+life.dairy_bakery,sandwich,das Sandwich
+life.dairy_bakery,pizza,die Pizza
+life.dairy_bakery,cereal,die Frühstücksflocken
+life.dairy_bakery,omelette,das Omelett
+life.dairy_bakery,boiled egg,das gekochte Ei
+life.dairy_bakery,fried egg,das Spiegelei
+life.dairy_bakery,whipped cream,die Schlagsahne
+life.dairy_bakery,loaf,der Laib
+life.dairy_bakery,crumb,die Krume
+life.dairy_bakery,crust,die Kruste
+life.meat_fish,rice and chicken,der Reis mit Hähnchen
+life.meat_fish,fish curry,das Fischcurry
+life.meat_fish,chicken breast,die Hähnchenbrust
+life.meat_fish,goat meat,das Ziegenfleisch
+life.meat_fish,sausage,die Wurst
+life.meat_fish,fresh meat,das frische Fleisch
+life.meat_fish,fishing net,das Fischernetz
+life.meat_fish,fishbone,die Gräte
+life.meat_fish,egg,das Ei
+life.restaurant,waitress,die Kellnerin
+life.restaurant,buffet,das Büffet
+life.restaurant,fast food,das Fast Food
+life.restaurant,café,das Café
+life.restaurant,canteen,die Kantine
+life.restaurant,sweet dish,die süße Speise
+life.restaurant,spicy food,das scharfe Essen
+life.restaurant,not spicy,nicht scharf
+life.restaurant,water please,Wasser bitte
+life.restaurant,the bill please,die Rechnung bitte
+life.restaurant,enjoy your meal,guten Appetit
+life.restaurant,I am vegetarian,ich bin Vegetarier
+life.restaurant,salt shaker,der Salzstreuer
+life.restaurant,tray,das Tablett
+life.personal_care,shaving,das Rasieren
+life.personal_care,brushing teeth,das Zähneputzen
+life.personal_care,washing hair,das Haarewaschen
+life.personal_care,trimming nails,das Nägelschneiden
+life.personal_care,combing hair,das Haarekämmen
+life.personal_care,ablution,die rituelle Waschung
+life.personal_care,bathroom mirror,der Spiegel
+life.personal_care,bath towel,das Badetuch
+life.personal_care,hair dryer,der Föhn
+life.personal_care,cream,die Creme
+life.personal_care,henna,die Henna
+life.personal_care,kohl,der Kajal
+life.personal_care,oil massage,die Ölmassage
+life.medical,sick,krank
+life.medical,sore throat,die Halsschmerzen
+life.medical,runny nose,die laufende Nase
+life.medical,sneeze,niesen
+life.medical,dizzy,schwindlig
+life.medical,vomit,sich übergeben
+life.medical,diarrhea,der Durchfall
+life.medical,rash,der Ausschlag
+life.medical,swelling,die Schwellung
+life.medical,X-ray,das Röntgenbild
+life.medical,vaccination,die Impfung
+life.medical,eye drops,die Augentropfen
+life.medical,cough syrup,der Hustensaft
+life.medical,painkiller,das Schmerzmittel
+life.medical,ointment,die Salbe
+life.medical,wheelchair,der Rollstuhl
+life.medical,crutches,die Krücken
+life.medical,health,die Gesundheit
+life.medical,rest,die Ruhe
+life.shopping,bargain,feilschen
+life.shopping,sale,der Ausverkauf
+life.shopping,brand,die Marke
+life.shopping,label,das Etikett
+life.shopping,fresh,frisch
+life.shopping,packet,die Packung
+life.shopping,weigh,wiegen
+life.shopping,scale shop,die Ladenwaage
+life.shopping,try on,anprobieren
+life.shopping,fitting room,die Umkleidekabine
+life.shopping,return,zurückgeben
+life.shopping,refund,die Rückerstattung
+life.shopping,online shopping,das Online-Shopping
+life.shopping,delivery,die Lieferung
+life.shopping,order online,online bestellen
+life.shopping,shopping mall,das Einkaufszentrum
+life.shopping,grocery store,der Lebensmittelladen
+life.hobbies,reading books,Bücher lesen
+life.hobbies,painting pictures,Bilder malen
+life.hobbies,taking photos,Fotos machen
+life.hobbies,growing plants,Pflanzen ziehen
+life.hobbies,bird watching,die Vogelbeobachtung
+life.hobbies,walking in the park,im Park spazieren gehen
+life.hobbies,board game,das Brettspiel
+life.hobbies,carrom,das Carrom
+life.hobbies,ludo,das Mensch ärgere dich nicht
+life.hobbies,jigsaw,das Puzzle
+life.hobbies,embroidery,das Sticken
+life.hobbies,pottery,die Töpferei
+life.hobbies,woodwork,die Holzarbeit
+life.hobbies,storytelling,das Geschichtenerzählen
+life.hobbies,learning languages,Sprachen lernen
+life.hobbies,memorizing,auswendig lernen
+life.hobbies,exploring,das Erkunden

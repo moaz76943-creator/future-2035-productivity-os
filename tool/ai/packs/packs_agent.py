@@ -346,12 +346,13 @@ class Agent:
                 audit.run(self.root, self.src, fix=[c for c in extra if c not in known and c not in ('concepts', 'media_manifest')])
             for lang in langs:   # file-only: every language is audited each run, even if time runs out later
                 self.clean(lang)
+                if not self.audit_only:
+                    hand.run(self, lang)   # hand-written words (packs/hand): no model, never skipped when models rest
             for lang in langs:
                 if not self.time_left():
                     break
                 if self.audit_only:
                     continue
-                hand.run(self, lang)   # hand-written words (packs/hand), no model needed
                 # A big pile of list words nobody can read yet comes first: more words are worth
                 # less than making the existing ones usable in every app language.
                 big = len(gloss.targets(self.load_pack(lang['code']), self.shared)) > 500

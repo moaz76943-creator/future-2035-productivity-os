@@ -1,0 +1,1812 @@
+branch,en,fa
+home.furniture,chair,صندلی
+home.furniture,table,میز
+home.furniture,sofa,مبل
+home.furniture,bed,تخت
+home.furniture,wardrobe,کمد لباس
+home.furniture,bookshelf,قفسه کتاب
+home.furniture,desk,میز تحریر
+home.furniture,drawer,کشو
+home.furniture,stool,چهارپایه
+home.furniture,armchair,صندلی راحتی
+home.furniture,cabinet,کمد
+home.furniture,shelf,قفسه
+home.furniture,dining table,میز ناهارخوری
+home.furniture,coffee table,میز جلو مبلی
+home.furniture,mirror,آینه
+home.furniture,carpet,فرش
+home.furniture,curtain,پرده
+home.furniture,cushion,کوسن
+home.furniture,bench,نیمکت
+home.furniture,cupboard,کابینت آشپزخانه
+home.furniture,crib,گهواره
+home.furniture,hanger,چوب‌لباسی
+home.furniture,shoe rack,جاکفشی
+home.furniture,nightstand,پاتختی
+home.house_rooms,living room,اتاق نشیمن
+home.house_rooms,bedroom,اتاق خواب
+home.house_rooms,kitchen,آشپزخانه
+home.house_rooms,bathroom,حمام
+home.house_rooms,toilet,توالت
+home.house_rooms,hall,سالن
+home.house_rooms,balcony,بالکن
+home.house_rooms,garage,گاراژ
+home.house_rooms,attic,اتاق زیر شیروانی
+home.house_rooms,basement,زیرزمین
+home.house_rooms,roof,بام
+home.house_rooms,corridor,راهرو
+home.house_rooms,staircase,پلکان
+home.house_rooms,yard,حیاط
+home.house_rooms,garden,باغچه
+home.house_rooms,guest room,اتاق مهمان
+home.house_rooms,study room,اتاق مطالعه
+home.house_rooms,storeroom,انباری
+home.house_rooms,laundry room,رختشوی‌خانه
+home.house_rooms,entrance,ورودی
+home.house_rooms,ceiling,سقف
+home.house_rooms,floor,کف
+home.house_rooms,wall,دیوار
+home.house_rooms,window sill,طاقچه پنجره
+home.tools_repair,hammer,چکش
+home.tools_repair,screwdriver,پیچ‌گوشتی
+home.tools_repair,wrench,آچار فرانسه
+home.tools_repair,pliers,انبردست
+home.tools_repair,saw,اره
+home.tools_repair,drill,دریل
+home.tools_repair,nail,میخ
+home.tools_repair,screw,پیچ
+home.tools_repair,bolt,پیچ بلند
+home.tools_repair,nut,مهره
+home.tools_repair,ladder,نردبان
+home.tools_repair,toolbox,جعبه ابزار
+home.tools_repair,tape measure,متر نواری
+home.tools_repair,glue,چسب
+home.tools_repair,paintbrush,قلم‌مو
+home.tools_repair,sandpaper,سنباده
+home.tools_repair,spirit level,تراز
+home.tools_repair,flashlight,چراغ‌قوه
+home.tools_repair,extension cord,سیم رابط
+home.tools_repair,spanner,آچار تخت
+home.tools_repair,chisel,قلم تراشکاری
+home.tools_repair,shovel,بیل
+home.tools_repair,rope,طناب
+home.tools_repair,repair,تعمیر
+home.electronics,television,تلویزیون
+home.electronics,remote control,کنترل از راه دور
+home.electronics,computer,رایانه
+home.electronics,laptop,لپ‌تاپ
+home.electronics,tablet,رایانه لوحی
+home.electronics,mobile phone,تلفن همراه
+home.electronics,charger,شارژر
+home.electronics,battery,باتری
+home.electronics,headset,هدست
+home.electronics,keyboard,صفحه‌کلید
+home.electronics,computer mouse,موشواره
+home.electronics,monitor,نمایشگر
+home.electronics,printer,چاپگر
+home.electronics,camera,دوربین
+home.electronics,router,مسیریاب
+home.electronics,cable,کابل
+home.electronics,plug,دوشاخه
+home.electronics,socket,پریز
+home.electronics,switch,کلید برق
+home.electronics,power bank,شارژر همراه
+home.electronics,speaker,بلندگو
+home.electronics,display,صفحه نمایش
+home.electronics,flash drive,حافظه فلش
+home.electronics,smart watch,ساعت هوشمند
+home.bedding_laundry,pillow,بالش
+home.bedding_laundry,blanket,پتو
+home.bedding_laundry,bed sheet,ملافه
+home.bedding_laundry,mattress,تشک
+home.bedding_laundry,quilt,لحاف
+home.bedding_laundry,pillowcase,روبالشی
+home.bedding_laundry,duvet,روتختی
+home.bedding_laundry,detergent,پودر لباسشویی
+home.bedding_laundry,washing machine,ماشین لباسشویی
+home.bedding_laundry,clothesline,بند رخت
+home.bedding_laundry,clothes peg,گیره لباس
+home.bedding_laundry,iron,اتو
+home.bedding_laundry,ironing board,میز اتو
+home.bedding_laundry,laundry basket,سبد لباس
+home.bedding_laundry,fabric softener,نرم‌کننده
+home.bedding_laundry,stain,لکه
+home.bedding_laundry,dryer,خشک‌کن
+home.bedding_laundry,folded clothes,لباس تا شده
+home.bedding_laundry,bed cover,رو تختی
+home.bedding_laundry,prayer mat,جانماز
+home.cooking_tools,pot,قابلمه
+home.cooking_tools,pan,ماهیتابه
+home.cooking_tools,frying pan,تابه
+home.cooking_tools,kettle,کتری
+home.cooking_tools,ladle,ملاقه
+home.cooking_tools,spatula,کفگیر
+home.cooking_tools,whisk,همزن
+home.cooking_tools,grater,رنده
+home.cooking_tools,colander,آبکش
+home.cooking_tools,cutting board,تخته برش
+home.cooking_tools,rolling pin,وردنه
+home.cooking_tools,measuring cup,پیمانه
+home.cooking_tools,pressure cooker,زودپز
+home.cooking_tools,teapot,قوری
+home.cooking_tools,tongs,انبر آشپزخانه
+home.cooking_tools,peeler,پوست‌کن
+home.cooking_tools,baking tray,سینی فر
+home.cooking_tools,lid,در قابلمه
+home.cooking_tools,mortar and pestle,هاون
+home.cooking_tools,oven mitt,دستکش فر
+home.cooking_tools,blender,مخلوط‌کن
+home.cooking_tools,strainer,صافی
+home.cooking_tools,apron,پیش‌بند
+home.doors_windows,door,در
+home.doors_windows,window,پنجره
+home.doors_windows,handle,دستگیره
+home.doors_windows,lock,قفل
+home.doors_windows,key,کلید
+home.doors_windows,doorbell,زنگ در
+home.doors_windows,hinge,لولا
+home.doors_windows,gate,دروازه
+home.doors_windows,glass,شیشه
+home.doors_windows,curtain rod,میله پرده
+home.doors_windows,shutter,کرکره
+home.doors_windows,doorway,چارچوب در
+home.doors_windows,frame,قاب
+home.doors_windows,screen door,درب توری
+home.doors_windows,blinds,پرده کرکره‌ای
+home.doors_windows,peephole,چشمی در
+home.doors_windows,latch,چفت
+home.doors_windows,knock,تقه به در
+home.decor_light,lamp,چراغ
+home.decor_light,light bulb,لامپ
+home.decor_light,chandelier,لوستر
+home.decor_light,candle,شمع
+home.decor_light,vase,گلدان
+home.decor_light,picture frame,قاب عکس
+home.decor_light,painting,تابلو
+home.decor_light,wallpaper,کاغذ دیواری
+home.decor_light,clock,ساعت دیواری
+home.decor_light,rug,قالیچه
+home.decor_light,flower pot,گلدان گل
+home.decor_light,night light,چراغ خواب
+home.decor_light,lantern,فانوس
+home.decor_light,shade,آباژور
+home.decor_light,ornament,تزیین
+home.decor_light,sunlight,نور خورشید
+home.decor_light,shadow,سایه
+home.decor_light,bright,روشن
+home.decor_light,dim,کم‌نور
+life.drinks,water,آب
+life.drinks,juice,آب‌میوه
+life.drinks,tea,چای
+life.drinks,coffee,قهوه
+life.drinks,milk,شیر
+life.drinks,lemonade,لیموناد
+life.drinks,orange juice,آب پرتقال
+life.drinks,apple juice,آب سیب
+life.drinks,mineral water,آب معدنی
+life.drinks,sparkling water,آب گازدار
+life.drinks,soda,نوشابه
+life.drinks,smoothie,اسموتی
+life.drinks,milkshake,میلک‌شیک
+life.drinks,green tea,چای سبز
+life.drinks,mint tea,چای نعناع
+life.drinks,hot chocolate,شکلات داغ
+life.drinks,buttermilk,دوغ
+life.drinks,yogurt drink,نوشیدنی ماستی
+life.drinks,coconut water,آب نارگیل
+life.drinks,pomegranate juice,آب انار
+life.drinks,carrot juice,آب هویج
+life.drinks,ice,یخ
+life.drinks,cold drink,نوشیدنی سرد
+life.drinks,hot drink,نوشیدنی گرم
+life.drinks,thirsty,تشنه
+life.dairy_bakery,bread,نان
+life.dairy_bakery,butter,کره
+life.dairy_bakery,cheese,پنیر
+life.dairy_bakery,yogurt,ماست
+life.dairy_bakery,cream,خامه
+life.dairy_bakery,cake,کیک
+life.dairy_bakery,biscuit,بیسکویت
+life.dairy_bakery,toast,نان تست
+life.dairy_bakery,bun,نان کوچک
+life.dairy_bakery,croissant,کروسان
+life.dairy_bakery,flour,آرد
+life.dairy_bakery,dough,خمیر
+life.dairy_bakery,bakery,نانوایی
+life.dairy_bakery,pie,پای
+life.dairy_bakery,muffin,مافین
+life.dairy_bakery,baguette,باگت
+life.dairy_bakery,flatbread,نان لواش
+life.dairy_bakery,fresh cheese,پنیر تازه
+life.dairy_bakery,ghee,روغن حیوانی
+life.dairy_bakery,cream cheese,پنیر خامه‌ای
+life.dairy_bakery,sliced bread,نان برش‌خورده
+life.dairy_bakery,whole wheat bread,نان سبوس‌دار
+life.dairy_bakery,egg,تخم‌مرغ
+life.dairy_bakery,baked,پخته در فر
+life.meat_fish,chicken,مرغ
+life.meat_fish,beef,گوشت گاو
+life.meat_fish,lamb,گوشت بره
+life.meat_fish,mutton,گوشت گوسفند
+life.meat_fish,fish,ماهی
+life.meat_fish,shrimp,میگو
+life.meat_fish,tuna,ماهی تن
+life.meat_fish,salmon,ماهی سالمون
+life.meat_fish,minced meat,گوشت چرخ‌کرده
+life.meat_fish,meatball,کوفته
+life.meat_fish,kebab,کباب
+life.meat_fish,grilled chicken,مرغ کبابی
+life.meat_fish,roast,کباب تابه‌ای
+life.meat_fish,steak,استیک
+life.meat_fish,liver,جگر
+life.meat_fish,turkey,بوقلمون
+life.meat_fish,sardine,ساردین
+life.meat_fish,crab,خرچنگ
+life.meat_fish,fish fillet,فیله ماهی
+life.meat_fish,bone broth,آب استخوان
+life.meat_fish,halal meat,گوشت حلال
+life.meat_fish,fresh fish,ماهی تازه
+life.meat_fish,frozen meat,گوشت منجمد
+life.meat_fish,butcher,قصاب
+life.sweets_snacks,chocolate,شکلات
+life.sweets_snacks,candy,آب‌نبات
+life.sweets_snacks,ice cream,بستنی
+life.sweets_snacks,cookie,شیرینی
+life.sweets_snacks,chips,چیپس
+life.sweets_snacks,popcorn,پاپ‌کورن
+life.sweets_snacks,nuts,آجیل
+life.sweets_snacks,almond,بادام
+life.sweets_snacks,peanut,بادام زمینی
+life.sweets_snacks,cashew,بادام هندی
+life.sweets_snacks,raisin,کشمش
+life.sweets_snacks,dates,خرما
+life.sweets_snacks,honey,عسل
+life.sweets_snacks,jam,مربا
+life.sweets_snacks,pudding,پودینگ
+life.sweets_snacks,sweet,شیرینی‌جات
+life.sweets_snacks,baklava,باقلوا
+life.sweets_snacks,donut,دونات
+life.sweets_snacks,dried fruit,میوه خشک
+life.sweets_snacks,granola,گرانولا
+life.sweets_snacks,pancake,پنکیک
+life.sweets_snacks,snack,تنقلات
+life.sweets_snacks,sugar,شکر
+life.sweets_snacks,sweetness,شیرینی مزه
+life.sweets_snacks,dessert,دسر
+life.cooking_methods,boil,جوشاندن
+life.cooking_methods,fry,سرخ کردن
+life.cooking_methods,bake,پختن در فر
+life.cooking_methods,grill,کباب کردن
+life.cooking_methods,steam,بخارپز کردن
+life.cooking_methods,roast,برشته کردن
+life.cooking_methods,stir,هم زدن
+life.cooking_methods,chop,خرد کردن
+life.cooking_methods,slice,ورقه کردن
+life.cooking_methods,peel,پوست کندن
+life.cooking_methods,mix,مخلوط کردن
+life.cooking_methods,knead,ورز دادن
+life.cooking_methods,pour,ریختن
+life.cooking_methods,season,چاشنی زدن
+life.cooking_methods,wash vegetables,شستن سبزیجات
+life.cooking_methods,cook,پختن
+life.cooking_methods,heat,گرم کردن
+life.cooking_methods,cool down,خنک شدن
+life.cooking_methods,taste,چشیدن
+life.cooking_methods,serve,سرو کردن
+life.cooking_methods,stew,دم کردن
+life.cooking_methods,sprinkle,پاشیدن
+life.cooking_methods,cut into cubes,خرد کردن به مکعب
+life.cooking_methods,cooked,پخته
+life.restaurant,restaurant,رستوران
+life.restaurant,menu,منو
+life.restaurant,waiter,پیشخدمت
+life.restaurant,bill,صورتحساب
+life.restaurant,table for two,میز دو نفره
+life.restaurant,order,سفارش
+life.restaurant,breakfast,صبحانه
+life.restaurant,lunch,ناهار
+life.restaurant,dinner,شام
+life.restaurant,starter,پیش‌غذا
+life.restaurant,main course,غذای اصلی
+life.restaurant,tip,انعام
+life.restaurant,napkin,دستمال سفره
+life.restaurant,plate,بشقاب
+life.restaurant,fork,چنگال
+life.restaurant,spoon,قاشق
+life.restaurant,knife,چاقو
+life.restaurant,cup,فنجان
+life.restaurant,bowl,کاسه
+life.restaurant,reservation,رزرو
+life.restaurant,delicious,خوشمزه
+life.restaurant,hungry,گرسنه
+life.restaurant,full,سیر
+life.restaurant,takeaway,غذای بیرون‌بر
+life.restaurant,chef,سرآشپز
+life.personal_care,soap,صابون
+life.personal_care,shampoo,شامپو
+life.personal_care,toothbrush,مسواک
+life.personal_care,toothpaste,خمیردندان
+life.personal_care,towel,حوله
+life.personal_care,comb,شانه
+life.personal_care,razor,ریش‌تراش
+life.personal_care,perfume,عطر
+life.personal_care,lotion,لوسیون
+life.personal_care,sunscreen,ضدآفتاب
+life.personal_care,nail clipper,ناخن‌گیر
+life.personal_care,tissue,دستمال کاغذی
+life.personal_care,deodorant,دئودورانت
+life.personal_care,hair oil,روغن مو
+life.personal_care,cotton,پنبه
+life.personal_care,mouthwash,دهان‌شویه
+life.personal_care,miswak,مسواک چوبی
+life.personal_care,face wash,ژل شستشوی صورت
+life.personal_care,hand wash,مایع دستشویی
+life.personal_care,bath,حمام کردن
+life.personal_care,haircut,اصلاح مو
+life.personal_care,beard,ریش
+life.personal_care,clean hands,دست‌های تمیز
+life.personal_care,hygiene,بهداشت
+life.personal_care,mirror,آینه حمام
+life.medical,medicine,دارو
+life.medical,tablet,قرص
+life.medical,syrup,شربت
+life.medical,injection,آمپول
+life.medical,bandage,باند
+life.medical,thermometer,تب‌سنج
+life.medical,fever,تب
+life.medical,cough,سرفه
+life.medical,cold,سرماخوردگی
+life.medical,headache,سردرد
+life.medical,stomachache,دل‌درد
+life.medical,toothache,دندان‌درد
+life.medical,pain,درد
+life.medical,wound,زخم
+life.medical,first aid,کمک‌های اولیه
+life.medical,ambulance,آمبولانس
+life.medical,pharmacy,داروخانه
+life.medical,nurse,پرستار
+life.medical,dentist,دندان‌پزشک
+life.medical,patient,بیمار
+life.medical,prescription,نسخه
+life.medical,surgery,جراحی
+life.medical,recovery,بهبودی
+life.medical,healthy,سالم
+life.personality,kind,مهربان
+life.personality,honest,درستکار
+life.personality,brave,شجاع
+life.personality,patient,صبور
+life.personality,polite,مؤدب
+life.personality,generous,بخشنده
+life.personality,funny,بامزه
+life.personality,smart,باهوش
+life.personality,shy,خجالتی
+life.personality,lazy,تنبل
+life.personality,hardworking,کوشا
+life.personality,calm,آرام
+life.personality,curious,کنجکاو
+life.personality,careful,محتاط
+life.personality,creative,خلاق
+life.personality,modest,فروتن
+life.personality,trustworthy,قابل‌اعتماد
+life.personality,friendly,صمیمی
+life.personality,determined,مصمم
+life.personality,grateful,سپاسگزار
+life.personality,stubborn,لجباز
+life.personality,responsible,مسئولیت‌پذیر
+life.personality,selfish,خودخواه
+life.personality,cheerful,شاد
+life.relationships,friend,دوست
+life.relationships,neighbor,همسایه
+life.relationships,colleague,همکار
+life.relationships,classmate,همکلاسی
+life.relationships,teacher,معلم
+life.relationships,guest,مهمان
+life.relationships,host,میزبان
+life.relationships,relative,خویشاوند
+life.relationships,cousin,پسرعمو
+life.relationships,uncle,عمو
+life.relationships,aunt,عمه
+life.relationships,grandfather,پدربزرگ
+life.relationships,grandmother,مادربزرگ
+life.relationships,nephew,برادرزاده
+life.relationships,niece,خواهرزاده
+life.relationships,twin,دوقلو
+life.relationships,husband,شوهر
+life.relationships,wife,همسر
+life.relationships,in-laws,خانواده همسر
+life.relationships,stranger,غریبه
+life.relationships,community,جامعه
+life.relationships,trust,اعتماد
+life.relationships,help,کمک
+life.relationships,visit,دیدار
+life.relationships,promise,قول
+life.shopping,shop,مغازه
+life.shopping,market,بازار
+life.shopping,supermarket,سوپرمارکت
+life.shopping,price,قیمت
+life.shopping,discount,تخفیف
+life.shopping,cash,پول نقد
+life.shopping,credit card,کارت اعتباری
+life.shopping,receipt,رسید
+life.shopping,basket,سبد
+life.shopping,shopping cart,چرخ خرید
+life.shopping,cashier,صندوقدار
+life.shopping,customer,مشتری
+life.shopping,seller,فروشنده
+life.shopping,buy,خریدن
+life.shopping,sell,فروختن
+life.shopping,pay,پرداختن
+life.shopping,change,پول خرد
+life.shopping,expensive,گران
+life.shopping,cheap,ارزان
+life.shopping,size,اندازه
+life.shopping,fit,اندازه بودن
+life.shopping,bag,کیف
+life.shopping,shopping list,فهرست خرید
+life.shopping,open,باز
+life.shopping,closed,بسته
+life.hobbies,reading,مطالعه
+life.hobbies,drawing,طراحی
+life.hobbies,painting,نقاشی
+life.hobbies,photography,عکاسی
+life.hobbies,gardening,باغبانی
+life.hobbies,cooking,آشپزی
+life.hobbies,fishing,ماهیگیری
+life.hobbies,hiking,کوهنوردی
+life.hobbies,cycling,دوچرخه‌سواری
+life.hobbies,swimming,شنا
+life.hobbies,chess,شطرنج
+life.hobbies,puzzle,معما
+life.hobbies,collecting,جمع‌آوری
+life.hobbies,knitting,بافندگی
+life.hobbies,sewing,خیاطی
+life.hobbies,writing,نویسندگی
+life.hobbies,calligraphy,خوشنویسی
+life.hobbies,travel,سفر
+life.hobbies,camping,چادرزنی
+life.hobbies,football,فوتبال
+life.hobbies,cricket,کریکت
+life.hobbies,badminton,بدمینتون
+life.hobbies,volunteering,داوطلبی
+life.hobbies,learning,یادگیری
+life.kids_play,toy,اسباب‌بازی
+life.kids_play,ball,توپ
+life.kids_play,doll,عروسک
+life.kids_play,puzzle piece,قطعه پازل
+life.kids_play,building blocks,مکعب‌های ساختنی
+life.kids_play,slide,سرسره
+life.kids_play,swing,تاب
+life.kids_play,playground,زمین بازی
+life.kids_play,kite,بادبادک
+life.kids_play,balloon,بادکنک
+life.kids_play,crayon,مداد شمعی
+life.kids_play,coloring book,کتاب رنگ‌آمیزی
+life.kids_play,story,داستان
+life.kids_play,hide and seek,قایم‌باشک
+life.kids_play,jump rope,طناب‌بازی
+life.kids_play,marbles,تیله
+life.kids_play,toy car,ماشین اسباب‌بازی
+life.kids_play,sandbox,جعبه شن
+life.kids_play,bicycle,دوچرخه
+life.kids_play,play,بازی کردن
+life.kids_play,laugh,خندیدن
+life.kids_play,race,مسابقه
+life.kids_play,game,بازی
+life.kids_play,team,تیم
+life.appearance,tall,بلندقد
+life.appearance,short,کوتاه‌قد
+life.appearance,thin,لاغر
+life.appearance,strong,قوی
+life.appearance,young,جوان
+life.appearance,old,پیر
+life.appearance,beautiful,زیبا
+life.appearance,handsome,خوش‌چهره
+life.appearance,neat,مرتب
+life.appearance,black hair,موی مشکی
+life.appearance,long hair,موی بلند
+life.appearance,curly hair,موی فرفری
+life.appearance,brown eyes,چشم قهوه‌ای
+life.appearance,smile,لبخند
+life.appearance,glasses,عینک
+life.appearance,hat,کلاه
+life.appearance,scarf,شال‌گردن
+life.appearance,clean clothes,لباس تمیز
+life.appearance,pale,رنگ‌پریده
+life.appearance,tanned,برنزه
+life.appearance,wrinkle,چین و چروک
+life.appearance,face,صورت
+life.appearance,height,قد
+life.appearance,weight,وزن
+life.senses,sight,بینایی
+life.senses,hearing,شنوایی
+life.senses,smell,بویایی
+life.senses,taste,چشایی
+life.senses,touch,لامسه
+life.senses,see,دیدن
+life.senses,hear,شنیدن
+life.senses,feel,احساس کردن
+life.senses,loud noise,سروصدای بلند
+life.senses,silence,سکوت
+life.senses,sweet taste,مزه شیرین
+life.senses,bitter,تلخ
+life.senses,salty,شور
+life.senses,sour taste,مزه ترش
+life.senses,soft,نرم
+life.senses,rough,زبر
+life.senses,smooth,صاف
+life.senses,hot,داغ
+life.senses,cold,سرد
+life.senses,fragrant,خوشبو
+life.senses,bright light,نور شدید
+life.senses,sound,صدا
+life.senses,color,رنگ
+life.senses,blurry,تار
+study.subjects,mathematics,ریاضی
+study.subjects,science,علوم
+study.subjects,physics,فیزیک
+study.subjects,chemistry,شیمی
+study.subjects,biology,زیست‌شناسی
+study.subjects,history,تاریخ
+study.subjects,geography,جغرافیا
+study.subjects,language,زبان
+study.subjects,literature,ادبیات
+study.subjects,grammar,دستور زبان
+study.subjects,art,هنر
+study.subjects,physical education,تربیت‌بدنی
+study.subjects,computer science,علوم رایانه
+study.subjects,economics,اقتصاد
+study.subjects,philosophy,فلسفه
+study.subjects,psychology,روان‌شناسی
+study.subjects,medicine,پزشکی
+study.subjects,engineering,مهندسی
+study.subjects,law,حقوق
+study.subjects,astronomy,اخترشناسی
+study.subjects,handwriting,دست‌خط
+study.subjects,reading,درس خواندن
+study.subjects,spelling,املا
+study.subjects,subject,درس
+study.math,number,عدد
+study.math,addition,جمع
+study.math,subtraction,تفریق
+study.math,multiplication,ضرب
+study.math,division,تقسیم
+study.math,fraction,کسر
+study.math,decimal,عدد اعشاری
+study.math,percentage,درصد
+study.math,equation,معادله
+study.math,angle,زاویه
+study.math,triangle,مثلث
+study.math,square,مربع
+study.math,circle,دایره
+study.math,rectangle,مستطیل
+study.math,line,خط
+study.math,area,مساحت
+study.math,perimeter,محیط
+study.math,volume,حجم
+study.math,average,میانگین
+study.math,zero,صفر
+study.math,even number,عدد زوج
+study.math,odd number,عدد فرد
+study.math,total,مجموع
+study.math,calculate,محاسبه کردن
+study.science_lab,experiment,آزمایش
+study.science_lab,microscope,میکروسکوپ
+study.science_lab,test tube,لوله آزمایش
+study.science_lab,beaker,بشر
+study.science_lab,magnet,آهنربا
+study.science_lab,atom,اتم
+study.science_lab,molecule,مولکول
+study.science_lab,energy,انرژی
+study.science_lab,force,نیرو
+study.science_lab,gravity,گرانش
+study.science_lab,electricity,برق
+study.science_lab,circuit,مدار
+study.science_lab,temperature,دما
+study.science_lab,measurement,اندازه‌گیری
+study.science_lab,scale,ترازو
+study.science_lab,result,نتیجه
+study.science_lab,hypothesis,فرضیه
+study.science_lab,observation,مشاهده
+study.science_lab,liquid,مایع
+study.science_lab,solid,جامد
+study.science_lab,gas,گاز
+study.science_lab,oxygen,اکسیژن
+study.science_lab,cell,سلول
+study.science_lab,laboratory,آزمایشگاه
+study.computing,program,برنامه
+study.computing,software,نرم‌افزار
+study.computing,hardware,سخت‌افزار
+study.computing,file,پرونده
+study.computing,folder,پوشه
+study.computing,password,گذرواژه
+study.computing,internet,اینترنت
+study.computing,website,وب‌سایت
+study.computing,email,رایانامه
+study.computing,download,بارگیری
+study.computing,upload,بارگذاری
+study.computing,search,جست‌وجو
+study.computing,click,کلیک کردن
+study.computing,data,داده
+study.computing,code,کد
+study.computing,application,برنامه کاربردی
+study.computing,network,شبکه
+study.computing,virus,ویروس رایانه
+study.computing,backup,پشتیبان‌گیری
+study.computing,update,به‌روزرسانی
+study.computing,account,حساب کاربری
+study.computing,link,پیوند
+study.computing,save,ذخیره کردن
+study.computing,delete,حذف کردن
+study.phone_comm,phone call,تماس تلفنی
+study.phone_comm,message,پیام
+study.phone_comm,text message,پیامک
+study.phone_comm,contact,مخاطب
+study.phone_comm,phone number,شماره تلفن
+study.phone_comm,signal,آنتن
+study.phone_comm,voicemail,پیام صوتی
+study.phone_comm,video call,تماس تصویری
+study.phone_comm,ring,زنگ خوردن
+study.phone_comm,answer the phone,گوشی را برداشتن
+study.phone_comm,hang up,قطع کردن
+study.phone_comm,busy line,اشغال
+study.phone_comm,wrong number,شماره اشتباه
+study.phone_comm,speak slowly,آهسته صحبت کنید
+study.phone_comm,repeat please,لطفاً تکرار کنید
+study.phone_comm,call back,پس زنگ زدن
+study.phone_comm,leave a message,پیام گذاشتن
+study.phone_comm,send,فرستادن
+study.phone_comm,receive,دریافت کردن
+study.phone_comm,attachment,پیوست
+study.phone_comm,reply,پاسخ
+study.phone_comm,forward,بازارسال
+study.phone_comm,notification,اعلان
+study.phone_comm,online,برخط
+study.adverbs,always,همیشه
+study.adverbs,never,هرگز
+study.adverbs,sometimes,گاهی
+study.adverbs,often,اغلب
+study.adverbs,usually,معمولاً
+study.adverbs,rarely,به‌ندرت
+study.adverbs,now,اکنون
+study.adverbs,soon,به‌زودی
+study.adverbs,already,قبلاً
+study.adverbs,yet,هنوز
+study.adverbs,again,دوباره
+study.adverbs,together,با هم
+study.adverbs,quickly,سریع
+study.adverbs,slowly,آهسته
+study.adverbs,carefully,با دقت
+study.adverbs,well,خوب
+study.adverbs,very,خیلی
+study.adverbs,too,همچنین
+study.adverbs,almost,تقریباً
+study.adverbs,only,فقط
+study.adverbs,here,اینجا
+study.adverbs,there,آنجا
+study.adverbs,everywhere,همه‌جا
+study.adverbs,today,امروز
+study.adverbs,tomorrow,فردا
+study.adverbs,yesterday,دیروز
+study.prepositions,in,در
+study.prepositions,on,روی
+study.prepositions,under,زیر
+study.prepositions,above,بالای
+study.prepositions,between,میان
+study.prepositions,behind,پشت
+study.prepositions,in front of,جلوی
+study.prepositions,next to,کنار
+study.prepositions,near,نزدیک
+study.prepositions,inside,داخل
+study.prepositions,outside,بیرون
+study.prepositions,with,با
+study.prepositions,without,بدون
+study.prepositions,from,از
+study.prepositions,to,به
+study.prepositions,for,برای
+study.prepositions,about,درباره
+study.prepositions,before,پیش از
+study.prepositions,after,پس از
+study.prepositions,during,در طول
+study.prepositions,until,تا
+study.prepositions,across,آن‌سوی
+study.prepositions,through,از میان
+study.prepositions,towards,به‌سوی
+study.prepositions,around,پیرامون
+study.verbs_motion,go,رفتن
+study.verbs_motion,come,آمدن
+study.verbs_motion,walk,راه رفتن
+study.verbs_motion,run,دویدن
+study.verbs_motion,jump,پریدن
+study.verbs_motion,climb,بالا رفتن
+study.verbs_motion,enter,وارد شدن
+study.verbs_motion,leave,ترک کردن
+study.verbs_motion,arrive,رسیدن
+study.verbs_motion,return,برگشتن
+study.verbs_motion,turn,پیچیدن
+study.verbs_motion,stop,ایستادن
+study.verbs_motion,follow,دنبال کردن
+study.verbs_motion,go across,عبور کردن
+study.verbs_motion,fall,افتادن
+study.verbs_motion,rise,بالا آمدن
+study.verbs_motion,move,حرکت کردن
+study.verbs_motion,travel,سفر کردن
+study.verbs_motion,fly,پرواز کردن
+study.verbs_motion,swim,شنا کردن
+study.verbs_motion,ride,سوار شدن
+study.verbs_motion,drive,رانندگی کردن
+study.verbs_motion,carry,حمل کردن
+study.verbs_motion,push,هل دادن
+study.verbs_motion,pull,کشیدن
+study.verbs_mind,think,فکر کردن
+study.verbs_mind,know,دانستن
+study.verbs_mind,understand,فهمیدن
+study.verbs_mind,remember,به یاد آوردن
+study.verbs_mind,forget,فراموش کردن
+study.verbs_mind,believe,باور داشتن
+study.verbs_mind,decide,تصمیم گرفتن
+study.verbs_mind,imagine,تصور کردن
+study.verbs_mind,learn,یاد گرفتن
+study.verbs_mind,wonder,شگفت‌زده شدن
+study.verbs_mind,guess,حدس زدن
+study.verbs_mind,doubt,شک داشتن
+study.verbs_mind,hope,امید داشتن
+study.verbs_mind,want,خواستن
+study.verbs_mind,need,نیاز داشتن
+study.verbs_mind,like,دوست داشتن
+study.verbs_mind,prefer,ترجیح دادن
+study.verbs_mind,choose,انتخاب کردن
+study.verbs_mind,agree,موافقت کردن
+study.verbs_mind,disagree,مخالفت کردن
+study.verbs_mind,focus,تمرکز کردن
+study.verbs_mind,notice,متوجه شدن
+study.verbs_mind,realize,پی بردن
+study.verbs_mind,consider,در نظر گرفتن
+study.business,company,شرکت
+study.business,manager,مدیر
+study.business,employee,کارمند
+study.business,salary,حقوق
+study.business,contract,قرارداد
+study.business,customer service,خدمات مشتریان
+study.business,profit,سود
+study.business,price list,فهرست قیمت
+study.business,invoice,فاکتور
+study.business,meeting room,اتاق جلسه
+study.business,project,پروژه
+study.business,deadline,مهلت
+study.business,budget,بودجه
+study.business,client,مشتری تجاری
+study.business,partner,شریک
+study.business,market,بازار تجارت
+study.business,product,محصول
+study.business,service,خدمت
+study.business,report,گزارش
+study.business,goal,هدف
+study.business,team leader,سرپرست تیم
+study.business,interview,مصاحبه شغلی
+study.business,resume,رزومه
+study.business,trade,تجارت
+study.documents,document,سند
+study.documents,form,فرم
+study.documents,signature,امضا
+study.documents,passport,گذرنامه
+study.documents,identity card,کارت شناسایی
+study.documents,certificate,گواهی
+study.documents,letter,نامه
+study.documents,envelope,پاکت نامه
+study.documents,stamp,مهر
+study.documents,copy,رونوشت
+study.documents,original,اصل
+study.documents,application form,درخواست‌نامه
+study.documents,address,نشانی
+study.documents,year of birth,سال تولد
+study.documents,name,نام
+study.documents,page,صفحه
+study.documents,folder,پوشه اسناد
+study.documents,paper,کاغذ
+study.documents,pen,خودکار
+study.documents,print,چاپ کردن
+study.documents,scan,اسکن کردن
+study.documents,fill in,پر کردن
+study.documents,sign,امضا کردن
+study.documents,file,بایگانی کردن
+study.media_news,news,اخبار
+study.media_news,newspaper,روزنامه
+study.media_news,magazine,مجله
+study.media_news,radio,رادیو
+study.media_news,television channel,شبکه تلویزیونی
+study.media_news,headline,تیتر
+study.media_news,article,مقاله
+study.media_news,report,گزارش خبری
+study.media_news,journalist,روزنامه‌نگار
+study.media_news,interview,گفت‌وگوی خبری
+study.media_news,documentary,مستند
+study.media_news,weather forecast,پیش‌بینی هوا
+study.media_news,advertisement,آگهی
+study.media_news,source,منبع
+study.media_news,fact,واقعیت
+study.media_news,opinion,نظر
+study.media_news,channel,کانال
+study.media_news,podcast,پادکست
+study.media_news,video,ویدیو
+study.media_news,photo,عکس
+study.media_news,subscribe,مشترک شدن
+study.media_news,publish,منتشر کردن
+study.media_news,read the news,خواندن اخبار
+study.media_news,watch,تماشا کردن
+study.media_news,broadcast,پخش
+study.language_learning,word,واژه
+study.language_learning,sentence,جمله
+study.language_learning,letter,حرف
+study.language_learning,alphabet,الفبا
+study.language_learning,pronunciation,تلفظ
+study.language_learning,meaning,معنی
+study.language_learning,translation,ترجمه
+study.language_learning,dictionary,فرهنگ لغت
+study.language_learning,vocabulary,دایره واژگان
+study.language_learning,conversation,گفت‌وگو
+study.language_learning,question,پرسش
+study.language_learning,answer,پاسخ پرسش
+study.language_learning,example,مثال
+study.language_learning,mistake,اشتباه
+study.language_learning,correct,درست
+study.language_learning,practice,تمرین
+study.language_learning,lesson,درس
+study.language_learning,accent,لهجه
+study.language_learning,native speaker,گویشور بومی
+study.language_learning,fluent,روان
+study.language_learning,beginner,مبتدی
+study.language_learning,advanced,پیشرفته
+study.language_learning,memorize,حفظ کردن
+study.language_learning,review,مرور کردن
+study.exams_study,exam,امتحان
+study.exams_study,test,آزمون
+study.exams_study,grade,نمره
+study.exams_study,pass,قبول شدن
+study.exams_study,fail,رد شدن
+study.exams_study,homework,تکلیف
+study.exams_study,notebook,دفتر
+study.exams_study,textbook,کتاب درسی
+study.exams_study,timetable,برنامه کلاسی
+study.exams_study,schedule,زمان‌بندی
+study.exams_study,revision,بازبینی
+study.exams_study,score,امتیاز
+study.exams_study,diploma,دیپلم
+study.exams_study,degree,مدرک تحصیلی
+study.exams_study,scholarship,بورسیه
+study.exams_study,semester,نیم‌سال
+study.exams_study,lecture,سخنرانی
+study.exams_study,library,کتابخانه
+study.exams_study,student,دانشجو
+study.exams_study,university,دانشگاه
+study.exams_study,school,مدرسه
+study.exams_study,research,پژوهش
+study.exams_study,knowledge,دانش
+study.exams_study,concentrate,تمرکز داشتن
+study.quantities,a lot,زیاد
+study.quantities,a little,کمی
+study.quantities,many,بسیار
+study.quantities,few,اندک
+study.quantities,some,چند
+study.quantities,all,همه
+study.quantities,none,هیچ‌کدام
+study.quantities,half,نیم
+study.quantities,quarter,یک‌چهارم
+study.quantities,double,دوبرابر
+study.quantities,pair,جفت
+study.quantities,dozen,دوجین
+study.quantities,hundred,صد
+study.quantities,thousand,هزار
+study.quantities,million,میلیون
+study.quantities,kilogram,کیلوگرم
+study.quantities,gram,گرم
+study.quantities,liter,لیتر
+study.quantities,meter,متر
+study.quantities,kilometer,کیلومتر
+study.quantities,centimeter,سانتی‌متر
+study.quantities,piece,تکه
+study.quantities,bunch,دسته
+study.quantities,enough,کافی
+study.quantities,more,بیشتر
+study.quantities,less,کمتر
+study.calendar,day,روز
+study.calendar,week,هفته
+study.calendar,month,ماه
+study.calendar,year,سال
+study.calendar,Monday,دوشنبه
+study.calendar,Tuesday,سه‌شنبه
+study.calendar,Wednesday,چهارشنبه
+study.calendar,Thursday,پنجشنبه
+study.calendar,Friday,جمعه
+study.calendar,Saturday,شنبه
+study.calendar,Sunday,یکشنبه
+study.calendar,weekend,آخر هفته
+study.calendar,January,ژانویه
+study.calendar,February,فوریه
+study.calendar,March,مارس
+study.calendar,April,آوریل
+study.calendar,May,مه
+study.calendar,June,ژوئن
+study.calendar,July,ژوئیه
+study.calendar,August,اوت
+study.calendar,September,سپتامبر
+study.calendar,October,اکتبر
+study.calendar,November,نوامبر
+study.calendar,December,دسامبر
+study.calendar,season,فصل
+study.calendar,spring,بهار
+study.calendar,summer,تابستان
+study.calendar,autumn,پاییز
+study.calendar,winter,زمستان
+study.calendar,hour,ساعت
+study.calendar,minute,دقیقه
+study.calendar,second,ثانیه
+study.calendar,noon,ظهر
+study.calendar,midnight,نیمه‌شب
+study.calendar,calendar,تقویم
+study.calendar,day of the month,روز ماه
+study.calendar,holiday,تعطیلات
+study.calendar,Ramadan,رمضان
+study.calendar,Eid,عید
+world.geography,mountain,کوه
+world.geography,hill,تپه
+world.geography,valley,دره
+world.geography,river,رود
+world.geography,lake,دریاچه
+world.geography,sea,دریا
+world.geography,ocean,اقیانوس
+world.geography,island,جزیره
+world.geography,desert,بیابان
+world.geography,forest,جنگل
+world.geography,plain,دشت
+world.geography,plateau,فلات
+world.geography,coast,ساحل
+world.geography,beach,کناره دریا
+world.geography,waterfall,آبشار
+world.geography,volcano,آتشفشان
+world.geography,cave,غار
+world.geography,map,نقشه
+world.geography,continent,قاره
+world.geography,north,شمال
+world.geography,south,جنوب
+world.geography,east,شرق
+world.geography,west,غرب
+world.geography,globe,کره جغرافیایی
+world.water_sea,wave,موج
+world.water_sea,tide,جزر و مد
+world.water_sea,salt water,آب شور
+world.water_sea,fresh water,آب شیرین
+world.water_sea,spring,چشمه
+world.water_sea,well,چاه
+world.water_sea,pond,برکه
+world.water_sea,stream,جویبار
+world.water_sea,rain,باران
+world.water_sea,flood,سیل
+world.water_sea,dam,سد
+world.water_sea,bay,خلیج
+world.water_sea,harbor,بندر
+world.water_sea,boat,قایق
+world.water_sea,ship,کشتی
+world.water_sea,sail,بادبان
+world.water_sea,anchor,لنگر
+world.water_sea,lighthouse,فانوس دریایی
+world.water_sea,shell,صدف
+world.water_sea,coral,مرجان
+world.water_sea,sand,شن
+world.water_sea,deep,عمیق
+world.water_sea,shallow,کم‌عمق
+world.water_sea,drop,قطره
+world.countries,country,کشور
+world.countries,capital,پایتخت
+world.countries,flag,پرچم
+world.countries,border,مرز
+world.countries,citizen,شهروند
+world.countries,nationality,تابعیت
+world.countries,Saudi Arabia,عربستان سعودی
+world.countries,Egypt,مصر
+world.countries,Jordan,اردن
+world.countries,Syria,سوریه
+world.countries,Iraq,عراق
+world.countries,Turkey,ترکیه
+world.countries,Iran,ایران
+world.countries,India,هند
+world.countries,Pakistan,پاکستان
+world.countries,Bangladesh,بنگلادش
+world.countries,China,چین
+world.countries,Japan,ژاپن
+world.countries,Indonesia,اندونزی
+world.countries,Malaysia,مالزی
+world.countries,Russia,روسیه
+world.countries,Germany,آلمان
+world.countries,France,فرانسه
+world.countries,Spain,اسپانیا
+world.countries,Italy,ایتالیا
+world.countries,United Kingdom,بریتانیا
+world.countries,United States,ایالات متحده
+world.countries,Canada,کانادا
+world.countries,Brazil,برزیل
+world.countries,Nigeria,نیجریه
+world.countries,Morocco,مراکش
+world.countries,Australia,استرالیا
+world.plants_trees,tree,درخت
+world.plants_trees,flower,گل
+world.plants_trees,rose,گل سرخ
+world.plants_trees,grass,چمن
+world.plants_trees,leaf,برگ
+world.plants_trees,branch,شاخه
+world.plants_trees,root,ریشه
+world.plants_trees,seed,دانه
+world.plants_trees,trunk,تنه
+world.plants_trees,bush,بوته
+world.plants_trees,palm tree,نخل
+world.plants_trees,olive tree,درخت زیتون
+world.plants_trees,oak,بلوط
+world.plants_trees,pine,کاج
+world.plants_trees,bamboo,بامبو
+world.plants_trees,cactus,کاکتوس
+world.plants_trees,moss,خزه
+world.plants_trees,petal,گلبرگ
+world.plants_trees,fruit tree,درخت میوه
+world.plants_trees,mango tree,درخت انبه
+world.plants_trees,banana tree,درخت موز
+world.plants_trees,bloom,شکوفا شدن
+world.plants_trees,grow,رشد کردن
+world.plants_trees,plant,کاشتن
+world.farm,farm,مزرعه
+world.farm,farmer,کشاورز
+world.farm,field,کشتزار
+world.farm,crop,محصول کشاورزی
+world.farm,harvest,برداشت
+world.farm,plow,گاوآهن
+world.farm,tractor,تراکتور
+world.farm,barn,انبار کشاورزی
+world.farm,irrigation,آبیاری
+world.farm,wheat,گندم
+world.farm,rice,برنج
+world.farm,corn,ذرت
+world.farm,barley,جو
+world.farm,orchard,باغ میوه
+world.farm,greenhouse,گلخانه
+world.farm,fertilizer,کود
+world.farm,soil,خاک
+world.farm,scarecrow,مترسک
+world.farm,well water,آب چاه
+world.farm,hay,کاه خشک
+world.farm,sheep,گوسفند
+world.farm,cow,گاو
+world.farm,goat,بز
+world.farm,chicken,مرغ خانگی
+world.space,sun,خورشید
+world.space,moon,ماه
+world.space,star,ستاره
+world.space,planet,سیاره
+world.space,earth,زمین
+world.space,Mars,مریخ
+world.space,Jupiter,مشتری
+world.space,Saturn,زحل
+world.space,galaxy,کهکشان
+world.space,sky,آسمان
+world.space,cloud,ابر
+world.space,comet,دنباله‌دار
+world.space,rocket,موشک
+world.space,astronaut,فضانورد
+world.space,telescope,تلسکوپ
+world.space,orbit,مدار
+world.space,eclipse,گرفتگی
+world.space,universe,جهان
+world.space,satellite,ماهواره
+world.space,space,فضا
+world.space,light year,سال نوری
+world.space,crescent moon,هلال ماه
+world.space,full moon,ماه کامل
+world.space,night sky,آسمان شب
+world.environment,nature,طبیعت
+world.environment,environment,محیط زیست
+world.environment,pollution,آلودگی
+world.environment,recycling,بازیافت
+world.environment,waste,پسماند
+world.environment,climate,اقلیم
+world.environment,energy saving,صرفه‌جویی انرژی
+world.environment,solar energy,انرژی خورشیدی
+world.environment,wind energy,انرژی بادی
+world.environment,clean air,هوای پاک
+world.environment,drought,خشکسالی
+world.environment,earthquake,زلزله
+world.environment,storm,طوفان
+world.environment,protect,محافظت کردن
+world.environment,save water,صرفه‌جویی آب
+world.environment,plastic,پلاستیک
+world.environment,trash can,سطل زباله
+world.environment,reuse,بازاستفاده کردن
+world.environment,green,سازگار با محیط زیست
+world.environment,wildlife,حیات وحش
+world.environment,natural resources,منابع طبیعی
+world.environment,planet earth,سیاره زمین
+world.environment,temperature rise,افزایش دما
+world.environment,garbage,زباله
+world.buildings_places,house,خانه
+world.buildings_places,apartment,آپارتمان
+world.buildings_places,building,ساختمان
+world.buildings_places,school,مدرسه ابتدایی
+world.buildings_places,hospital,بیمارستان
+world.buildings_places,mosque,مسجد
+world.buildings_places,library,کتابخانه عمومی
+world.buildings_places,bank,بانک
+world.buildings_places,post office,پست‌خانه
+world.buildings_places,police station,کلانتری
+world.buildings_places,fire station,آتش‌نشانی
+world.buildings_places,market place,بازار محلی
+world.buildings_places,park,پارک
+world.buildings_places,museum,موزه
+world.buildings_places,stadium,ورزشگاه
+world.buildings_places,factory,کارخانه
+world.buildings_places,bakery,نانوایی سر کوچه
+world.buildings_places,pharmacy,داروخانه محله
+world.buildings_places,university,پردیس دانشگاه
+world.buildings_places,bridge,پل
+world.buildings_places,tower,برج
+world.buildings_places,castle,قلعه
+world.buildings_places,village,روستا
+world.buildings_places,city,شهر
+world.buildings_places,street,خیابان
+world.vehicles,car,خودرو
+world.vehicles,bus,اتوبوس
+world.vehicles,train,قطار
+world.vehicles,airplane,هواپیما
+world.vehicles,bicycle,دوچرخه
+world.vehicles,motorcycle,موتورسیکلت
+world.vehicles,truck,کامیون
+world.vehicles,taxi,تاکسی
+world.vehicles,tram,تراموا
+world.vehicles,metro,مترو
+world.vehicles,helicopter,هلی‌کوپتر
+world.vehicles,ambulance car,خودروی آمبولانس
+world.vehicles,tractor,تراکتور کشاورزی
+world.vehicles,scooter,اسکوتر
+world.vehicles,rickshaw,ریکشا
+world.vehicles,wheel,چرخ
+world.vehicles,engine,موتور
+world.vehicles,fuel,سوخت
+world.vehicles,tire,لاستیک
+world.vehicles,steering wheel,فرمان
+world.vehicles,seat belt,کمربند ایمنی
+world.vehicles,brake,ترمز
+world.vehicles,horn,بوق
+world.vehicles,license plate,پلاک
+world.airport,airport,فرودگاه
+world.airport,flight,پرواز
+world.airport,ticket,بلیت
+world.airport,boarding pass,کارت پرواز
+world.airport,luggage,چمدان‌ها
+world.airport,suitcase,چمدان
+world.airport,passport control,کنترل گذرنامه
+world.airport,customs,گمرک
+world.airport,gate,گیت پرواز
+world.airport,runway,باند فرود
+world.airport,pilot,خلبان
+world.airport,passenger,مسافر
+world.airport,departure,خروج
+world.airport,arrival,ورود
+world.airport,delay,تأخیر
+world.airport,check-in,تحویل بار
+world.airport,window seat,صندلی کنار پنجره
+world.airport,security check,بازرسی امنیتی
+world.airport,visa,روادید
+world.airport,baggage claim,تحویل چمدان
+world.airport,take off,بلند شدن هواپیما
+world.airport,land,فرود آمدن
+world.airport,round trip,رفت و برگشت
+world.airport,terminal,ترمینال
+world.hotel_tourism,hotel,هتل
+world.hotel_tourism,room,اتاق هتل
+world.hotel_tourism,reception,پذیرش
+world.hotel_tourism,reservation,رزرو اتاق
+world.hotel_tourism,key card,کارت کلید
+world.hotel_tourism,breakfast included,صبحانه همراه
+world.hotel_tourism,tourist,گردشگر
+world.hotel_tourism,guide,راهنما
+world.hotel_tourism,tour,تور
+world.hotel_tourism,souvenir,سوغاتی
+world.hotel_tourism,postcard,کارت‌پستال
+world.hotel_tourism,sightseeing,جاهای دیدنی
+world.hotel_tourism,camera,دوربین سفر
+world.hotel_tourism,map,نقشه شهر
+world.hotel_tourism,vacation,تعطیلات سفر
+world.hotel_tourism,check out,تسویه حساب هتل
+world.hotel_tourism,room for one,اتاق یک‌نفره
+world.hotel_tourism,double room,اتاق دونفره
+world.hotel_tourism,towel service,خدمات حوله
+world.hotel_tourism,elevator,آسانسور
+world.hotel_tourism,view,منظره
+world.hotel_tourism,ancient site,محوطه باستانی
+world.hotel_tourism,travel bag,ساک سفر
+world.sports_fitness,exercise,ورزش
+world.sports_fitness,run,دویدن
+world.sports_fitness,walk,قدم زدن
+world.sports_fitness,stretch,کشش بدن
+world.sports_fitness,push-up,شنای سوئدی
+world.sports_fitness,sit-up,دراز و نشست
+world.sports_fitness,yoga,یوگا
+world.sports_fitness,gym,باشگاه ورزشی
+world.sports_fitness,coach,مربی
+world.sports_fitness,team sport,ورزش تیمی
+world.sports_fitness,match,مسابقه
+world.sports_fitness,goal,گل
+world.sports_fitness,referee,داور
+world.sports_fitness,winner,برنده
+world.sports_fitness,loser,بازنده
+world.sports_fitness,medal,مدال
+world.sports_fitness,tennis,تنیس
+world.sports_fitness,basketball,بسکتبال
+world.sports_fitness,volleyball,والیبال
+world.sports_fitness,wrestling,کشتی
+world.sports_fitness,archery,تیراندازی با کمان
+world.sports_fitness,jogging,دوی نرم
+world.sports_fitness,sweat,عرق
+world.sports_fitness,warm up,گرم کردن بدن
+world.sports_fitness,fit,خوش‌اندام
+world.professions,doctor,پزشک
+world.professions,teacher,آموزگار
+world.professions,engineer,مهندس
+world.professions,farmer,کشاورز
+world.professions,driver,راننده
+world.professions,pilot,خلبان
+world.professions,nurse,پرستار بیمارستان
+world.professions,lawyer,وکیل
+world.professions,judge,قاضی
+world.professions,police officer,پلیس
+world.professions,firefighter,آتش‌نشان
+world.professions,baker,نانوا
+world.professions,tailor,خیاط
+world.professions,carpenter,نجار
+world.professions,plumber,لوله‌کش
+world.professions,electrician,برقکار
+world.professions,mechanic,مکانیک
+world.professions,cook,آشپز
+world.professions,shopkeeper,مغازه‌دار
+world.professions,accountant,حسابدار
+world.professions,programmer,برنامه‌نویس
+world.professions,writer,نویسنده
+world.professions,artist,هنرمند
+world.professions,scientist,دانشمند
+world.professions,pharmacist,داروساز
+world.workplace_tools,computer desk,میز رایانه
+world.workplace_tools,stapler,منگنه
+world.workplace_tools,scissors,قیچی
+world.workplace_tools,ruler,خط‌کش
+world.workplace_tools,pencil,مداد
+world.workplace_tools,eraser,پاک‌کن
+world.workplace_tools,marker,ماژیک
+world.workplace_tools,notepad,دفترچه یادداشت
+world.workplace_tools,calculator,ماشین‌حساب
+world.workplace_tools,whiteboard,تخته سفید
+world.workplace_tools,projector,ویدئو پروژکتور
+world.workplace_tools,photocopier,دستگاه کپی
+world.workplace_tools,paper clip,گیره کاغذ
+world.workplace_tools,helmet,کلاه ایمنی
+world.workplace_tools,gloves,دستکش
+world.workplace_tools,safety glasses,عینک ایمنی
+world.workplace_tools,uniform,یونیفرم
+world.workplace_tools,badge,کارت شناسایی کارمند
+world.workplace_tools,forklift,لیفتراک
+world.workplace_tools,crane,جرثقیل
+world.workplace_tools,bulldozer,بولدوزر
+world.workplace_tools,wheelbarrow,فرغون
+world.workplace_tools,workbench,میز کار
+world.safety,danger,خطر
+world.safety,safe,ایمن
+world.safety,careful,مراقب بودن
+world.safety,fire,آتش
+world.safety,fire extinguisher,کپسول آتش‌نشانی
+world.safety,emergency exit,خروج اضطراری
+world.safety,help,کمک اضطراری
+world.safety,police,پلیس انتظامی
+world.safety,warning,هشدار
+world.safety,alarm,آلارم
+world.safety,first aid kit,جعبه کمک‌های اولیه
+world.safety,seat belt safety,کمربند ایمنی خودرو
+world.safety,helmet safety,کلاه ایمنی کار
+world.safety,crosswalk,خط عابر پیاده
+world.safety,traffic light,چراغ راهنمایی
+world.safety,red light,چراغ قرمز
+world.safety,green light,چراغ سبز
+world.safety,speed limit,محدودیت سرعت
+world.safety,accident,تصادف
+world.safety,lost,گم‌شده
+world.safety,slippery,لغزنده
+world.safety,do not touch,دست نزنید
+world.safety,no entry,ورود ممنوع
+world.safety,careful driving,رانندگی با احتیاط
+world.directions,left,چپ
+world.directions,right,راست
+world.directions,straight,مستقیم
+world.directions,up,بالا
+world.directions,down,پایین
+world.directions,here,این‌جا
+world.directions,there,آن‌جا
+world.directions,far,دور
+world.directions,near,نزدیک بودن
+world.directions,corner,گوشه
+world.directions,intersection,چهارراه
+world.directions,turn left,به چپ پیچیدن
+world.directions,turn right,به راست پیچیدن
+world.directions,go straight,مستقیم رفتن
+world.directions,opposite,روبه‌رو
+world.directions,beside,پهلو
+world.directions,middle,وسط
+world.directions,where is,کجاست
+world.directions,distance,فاصله
+world.directions,address,نشانی خانه
+world.directions,road sign,تابلوی راهنمایی
+world.directions,map reading,نقشه‌خوانی
+world.directions,lost way,راه را گم کردن
+world.directions,route,مسیر
+world.shapes_sizes,round,گرد
+world.shapes_sizes,square shape,چهارگوش
+world.shapes_sizes,triangle shape,سه‌گوش
+world.shapes_sizes,oval,بیضی
+world.shapes_sizes,star shape,ستاره‌ای
+world.shapes_sizes,straight line,خط راست
+world.shapes_sizes,curve,منحنی
+world.shapes_sizes,big,بزرگ
+world.shapes_sizes,small,کوچک
+world.shapes_sizes,huge,عظیم
+world.shapes_sizes,tiny,ریز
+world.shapes_sizes,wide,پهن
+world.shapes_sizes,narrow,باریک
+world.shapes_sizes,long,دراز
+world.shapes_sizes,thick,ضخیم
+world.shapes_sizes,thin layer,نازک
+world.shapes_sizes,flat,هموار
+world.shapes_sizes,deep hole,گودال عمیق
+world.shapes_sizes,pattern,الگو
+world.shapes_sizes,striped,راه‌راه
+world.shapes_sizes,dotted,خال‌خالی
+world.shapes_sizes,size,اندازه شیء
+world.shapes_sizes,shape,شکل
+world.shapes_sizes,corner point,رأس
+world.materials,wood,چوب
+world.materials,metal,فلز
+world.materials,iron metal,آهن
+world.materials,steel,فولاد
+world.materials,gold,طلا
+world.materials,silver,نقره
+world.materials,copper,مس
+world.materials,aluminum,آلومینیوم
+world.materials,glass material,جنس شیشه
+world.materials,plastic material,جنس پلاستیک
+world.materials,rubber,لاستیک خام
+world.materials,leather,چرم
+world.materials,cotton fabric,پارچه نخی
+world.materials,wool,پشم
+world.materials,silk,ابریشم
+world.materials,paper material,جنس کاغذ
+world.materials,cardboard,مقوا
+world.materials,stone,سنگ
+world.materials,brick,آجر
+world.materials,cement,سیمان
+world.materials,clay,خاک رس
+world.materials,concrete,بتن
+world.materials,marble,مرمر
+world.materials,ceramic,سرامیک
+world.wild_animals,lion,شیر
+world.wild_animals,tiger,ببر
+world.wild_animals,elephant,فیل
+world.wild_animals,bear,خرس
+world.wild_animals,wolf,گرگ
+world.wild_animals,fox,روباه
+world.wild_animals,deer,گوزن
+world.wild_animals,monkey,میمون
+world.wild_animals,giraffe,زرافه
+world.wild_animals,zebra,گورخر
+world.wild_animals,camel,شتر
+world.wild_animals,leopard,پلنگ
+world.wild_animals,rhinoceros,کرگدن
+world.wild_animals,hippopotamus,اسب آبی
+world.wild_animals,crocodile,تمساح
+world.wild_animals,snake,مار
+world.wild_animals,turtle,لاک‌پشت
+world.wild_animals,rabbit,خرگوش
+world.wild_animals,squirrel,سنجاب
+world.wild_animals,jackal,شغال
+world.wild_animals,kangaroo,کانگورو
+world.wild_animals,panda,پاندا
+world.wild_animals,gazelle,غزال
+world.farm_pets,cat,گربه
+world.farm_pets,dog,سگ
+world.farm_pets,horse,اسب
+world.farm_pets,donkey,الاغ
+world.farm_pets,cow farm,گاو مزرعه
+world.farm_pets,buffalo,گاومیش
+world.farm_pets,goat farm,بز مزرعه
+world.farm_pets,sheep farm,گوسفند مزرعه
+world.farm_pets,rooster,خروس
+world.farm_pets,duck,اردک
+world.farm_pets,goose,غاز
+world.farm_pets,pigeon,کبوتر
+world.farm_pets,parrot,طوطی
+world.farm_pets,fish pet,ماهی تزئینی
+world.farm_pets,hamster,همستر
+world.farm_pets,kitten,بچه‌گربه
+world.farm_pets,puppy,توله‌سگ
+world.farm_pets,calf,گوساله
+world.farm_pets,lamb animal,بره
+world.farm_pets,pet food,غذای حیوانات
+world.farm_pets,pet,حیوان خانگی
+world.farm_pets,cage,قفس
+world.farm_pets,leash,قلاده
+world.birds_insects,bird,پرنده
+world.birds_insects,eagle,عقاب
+world.birds_insects,owl,جغد
+world.birds_insects,sparrow,گنجشک
+world.birds_insects,crow,کلاغ
+world.birds_insects,falcon,شاهین
+world.birds_insects,peacock,طاووس
+world.birds_insects,swan,قو
+world.birds_insects,ostrich,شترمرغ
+world.birds_insects,penguin,پنگوئن
+world.birds_insects,bee,زنبور عسل
+world.birds_insects,butterfly,پروانه
+world.birds_insects,ant,مورچه
+world.birds_insects,fly,مگس
+world.birds_insects,mosquito,پشه
+world.birds_insects,spider,عنکبوت
+world.birds_insects,beetle,سوسک
+world.birds_insects,grasshopper,ملخ
+world.birds_insects,dragonfly,سنجاقک
+world.birds_insects,ladybug,کفشدوزک
+world.birds_insects,wing,بال
+world.birds_insects,nest,لانه
+world.birds_insects,feather,پر
+world.birds_insects,beehive,کندوی عسل
+world.sea_life,fish,ماهی جانور
+world.sea_life,whale,نهنگ
+world.sea_life,dolphin,دلفین
+world.sea_life,shark,کوسه
+world.sea_life,octopus,هشت‌پا
+world.sea_life,jellyfish,چتر دریایی
+world.sea_life,starfish,ستاره دریایی
+world.sea_life,seahorse,اسب دریایی
+world.sea_life,crab animal,خرچنگ دریایی
+world.sea_life,lobster,خرچنگ بزرگ
+world.sea_life,seal,فوک
+world.sea_life,turtle sea,لاک‌پشت دریایی
+world.sea_life,clam,صدف خوراکی
+world.sea_life,seaweed,جلبک دریایی
+world.sea_life,fin,باله
+world.sea_life,scales,فلس
+world.sea_life,gills,آبشش
+world.sea_life,school of fish,دسته ماهی
+life.body_health,skin,پوست
+life.body_health,lip,لب
+life.body_health,forehead,پیشانی
+life.body_health,eyebrow,ابرو
+life.body_health,eyelash,مژه
+life.body_health,palm,کف دست
+life.body_health,fist,مشت
+life.body_health,thumb,شست
+life.body_health,nail,ناخن
+life.body_health,wrist,مچ دست
+life.body_health,ankle,مچ پا
+life.body_health,toe,انگشت پا
+life.body_health,waist,کمر
+life.body_health,throat,گلو
+life.body_health,lung,ریه
+life.body_health,kidney,کلیه
+life.body_health,spine,ستون فقرات
+life.body_health,vein,رگ
+life.body_health,tear,اشک
+life.body_health,voice,صدا
+life.relationships,man,مرد
+life.relationships,woman,زن
+life.relationships,boy,پسر
+life.relationships,girl,دختر
+life.relationships,baby,نوزاد
+life.relationships,child,کودک
+life.relationships,adult,بزرگسال
+life.relationships,elder,سالمند
+life.relationships,people,مردم
+life.relationships,person,فرد
+life.relationships,family,خانواده
+life.relationships,parents,والدین
+life.relationships,brother-in-law,شوهرخواهر
+life.relationships,orphan,یتیم
+life.relationships,widow,بیوه
+life.relationships,leader,رهبر
+life.relationships,member,عضو
+life.relationships,group,گروه
+life.relationships,crowd,جمعیت
+life.relationships,pair of friends,دو دوست
+study.verbs_daily,give,دادن
+study.verbs_daily,take,گرفتن
+study.verbs_daily,make,ساختن
+study.verbs_daily,say,گفتن
+study.verbs_daily,tell,تعریف کردن
+study.verbs_daily,sit,نشستن
+study.verbs_daily,stand,ایستادن
+study.verbs_daily,live,زندگی کردن
+study.verbs_daily,find,پیدا کردن
+study.verbs_daily,lose,گم کردن
+study.verbs_daily,keep,نگه داشتن
+study.verbs_daily,bring,آوردن
+study.verbs_daily,show,نشان دادن
+study.verbs_daily,call,صدا زدن
+study.verbs_daily,try,تلاش کردن
+study.verbs_daily,use,استفاده کردن
+study.verbs_daily,change,تغییر دادن
+study.verbs_daily,build,ساختن بنا
+study.verbs_daily,break,شکستن
+study.verbs_daily,fix,تعمیر کردن
+study.verbs_daily,cut,بریدن
+study.verbs_daily,wash,شستن
+study.verbs_daily,cook meal,غذا آماده کردن
+study.verbs_daily,eat,خوردن
+study.verbs_daily,drink,نوشیدن
+study.verbs_daily,sleep,خوابیدن
+study.verbs_daily,wake up,بیدار شدن
+study.verbs_daily,wear,پوشیدن
+study.verbs_daily,open,باز کردن
+study.verbs_daily,close,بستن
+study.verbs_daily,buy,خرید کردن
+study.verbs_daily,pay for,هزینه پرداختن
+study.verbs_daily,meet,ملاقات کردن
+study.verbs_daily,visit,دیدار کردن
+study.verbs_daily,invite,دعوت کردن
+study.verbs_daily,thank,تشکر کردن
+study.verbs_daily,love,عاشق بودن
+study.verbs_daily,smile,لبخند زدن
+study.verbs_daily,cry,گریه کردن
+study.verbs_daily,shout,فریاد زدن
+study.verbs_daily,whisper,پچ‌پچ کردن
+study.verbs_daily,teach,آموزش دادن
+study.verbs_daily,count,شمردن
+study.verbs_daily,draw,کشیدن نقاشی
+study.verbs_daily,sweep,جارو کردن
+study.verbs_daily,pray,نماز خواندن
+study.verbs_daily,rest,استراحت کردن
+study.verbs_daily,born,متولد شده
+study.verbs_daily,grow up,بزرگ شدن
+study.verbs_daily,die,مردن
+life.produce,grape,انگور
+life.produce,apple,سیب
+life.produce,banana,موز
+life.produce,mango,انبه
+life.produce,watermelon,هندوانه
+life.produce,melon,خربزه
+life.produce,pear,گلابی
+life.produce,peach,هلو
+life.produce,plum,آلو
+life.produce,fig,انجیر
+life.produce,pomegranate,انار
+life.produce,strawberry,توت‌فرنگی
+life.produce,guava,گواوا
+life.produce,papaya,پاپایا
+life.produce,tomato,گوجه‌فرنگی
+life.produce,potato,سیب‌زمینی
+life.produce,eggplant,بادمجان
+life.produce,cauliflower,گل‌کلم
+life.produce,cabbage,کلم
+life.produce,peas,نخود فرنگی
+life.produce,beans,لوبیا
+life.produce,okra,بامیه
+life.produce,radish,تربچه
+life.produce,beetroot,چغندر
+life.produce,pumpkin,کدو
+life.produce,lettuce,کاهو
+life.produce,coriander,گشنیز
+life.produce,parsley,جعفری
+life.produce,mint,نعناع
+life.produce,green chili,فلفل سبز
+life.spices_grains,oil,روغن
+life.spices_grains,salt,نمک
+life.spices_grains,black pepper,فلفل سیاه
+life.spices_grains,cumin,زیره
+life.spices_grains,turmeric,زردچوبه
+life.spices_grains,cinnamon,دارچین
+life.spices_grains,cardamom,هل
+life.spices_grains,clove,میخک
+life.spices_grains,vinegar,سرکه
+life.spices_grains,lentils,عدس
+life.spices_grains,chickpeas,نخود
+life.spices_grains,oats,جو دوسر
+life.spices_grains,semolina,سمولینا
+life.spices_grains,yeast,خمیرمایه
+life.spices_grains,baking powder,بیکینگ پودر
+life.spices_grains,sesame,کنجد
+life.spices_grains,saffron spice,زعفران
+life.spices_grains,ginger root,زنجبیل
+life.spices_grains,garlic clove,حبه سیر
+life.spices_grains,cooking oil,روغن پخت‌وپز
+life.clothing,shirt,پیراهن
+life.clothing,trousers,شلوار
+life.clothing,dress,پیراهن زنانه
+life.clothing,skirt,دامن
+life.clothing,coat,پالتو
+life.clothing,sweater,پلیور
+life.clothing,belt,کمربند
+life.clothing,socks,جوراب
+life.clothing,shoes,کفش
+life.clothing,sandals,صندل
+life.clothing,boots,چکمه
+life.clothing,pocket,جیب
+life.clothing,button,دکمه
+life.clothing,zipper,زیپ
+life.clothing,sleeve,آستین
+life.clothing,collar,یقه
+life.clothing,pajamas,لباس خواب
+life.clothing,traditional dress,لباس سنتی
+life.clothing,headscarf,روسری
+life.clothing,turban,دستار
+life.clothing,cap,کلاه لبه‌دار
+life.clothing,raincoat,بارانی
+life.clothing,gloves clothing,دستکش زمستانی
+life.clothing,umbrella,چتر
+life.clothing,uniform clothing,لباس کار
+home.furniture,sofa bed,مبل تختخواب‌شو
+home.furniture,bunk bed,تخت دو‌طبقه
+home.furniture,dressing table,میز آرایش
+home.furniture,wall shelf,قفسه دیواری
+home.furniture,office chair,صندلی اداری
+home.furniture,folding chair,صندلی تاشو
+home.furniture,chest,صندوق
+home.furniture,screen divider,پارتیشن
+home.house_rooms,dining room,اتاق غذاخوری
+home.house_rooms,children's room,اتاق کودک
+home.house_rooms,prayer room,اتاق نماز
+home.house_rooms,terrace,تراس
+home.house_rooms,porch,ایوان
+home.house_rooms,courtyard,حیاط داخلی
+home.house_rooms,pantry,انبار مواد غذایی
+home.house_rooms,stairs,پله‌ها
+home.house_rooms,chimney,دودکش
+home.house_rooms,fence,نرده
+home.tools_repair,paint,رنگ ساختمان
+home.tools_repair,paint roller,غلتک رنگ
+home.tools_repair,wire,سیم
+home.tools_repair,pipe,لوله
+home.tools_repair,tap,شیر آب
+home.tools_repair,leak,نشتی
+home.tools_repair,crack,ترک
+home.tools_repair,hole,سوراخ
+home.tools_repair,tool,ابزار
+home.tools_repair,measure,اندازه گرفتن
+home.tools_repair,tighten,سفت کردن
+home.tools_repair,loosen,شل کردن
+home.tools_repair,paint wall,رنگ زدن دیوار
+home.electronics,earphones,هدفون
+home.electronics,microphone,میکروفون
+home.electronics,webcam,وب‌کم
+home.electronics,hard drive,هارد دیسک
+home.electronics,wifi,وای‌فای
+home.electronics,bluetooth,بلوتوث
+home.electronics,touch screen,صفحه لمسی
+home.electronics,fan,پنکه
+home.electronics,air conditioner,کولر گازی
+home.electronics,heater,بخاری
+home.electronics,refrigerator,یخچال
+home.electronics,microwave,مایکروویو
+home.electronics,vacuum cleaner,جاروبرقی
+home.electronics,water heater,آبگرمکن
+home.electronics,electric kettle,کتری برقی
+home.electronics,remote battery,باتری کنترل
+home.electronics,power cut,قطع برق
+home.electronics,turn on,روشن کردن
+home.electronics,turn off,خاموش کردن
+home.electronics,charge,شارژ کردن
+home.electronics,plug in,به برق زدن
+life.drinks,cup of tea,یک فنجان چای
+life.drinks,cup of water,یک لیوان آب
+life.drinks,glass,لیوان
+life.drinks,bottle,بطری
+life.drinks,jug,پارچ
+life.drinks,straw,نی
+life.drinks,sugar in tea,قند در چای
+life.drinks,black tea,چای سیاه
+life.drinks,spiced tea,چای ادویه‌دار
+life.drinks,sweet drink,نوشیدنی شیرین
+life.drinks,sip,جرعه
+life.drinks,quench thirst,رفع تشنگی
+life.drinks,pour water,آب ریختن
+life.drinks,boiled water,آب جوشیده
+life.dairy_bakery,paneer,پنیر پانیر
+life.dairy_bakery,naan,نان هندی
+life.dairy_bakery,roti,نان روتی
+life.dairy_bakery,paratha,پراتا
+life.dairy_bakery,sandwich,ساندویچ
+life.dairy_bakery,pizza,پیتزا
+life.dairy_bakery,cereal,غلات صبحانه
+life.dairy_bakery,omelette,املت
+life.dairy_bakery,boiled egg,تخم‌مرغ آب‌پز
+life.dairy_bakery,fried egg,تخم‌مرغ نیمرو
+life.dairy_bakery,whipped cream,خامه فرم‌گرفته
+life.dairy_bakery,loaf,قرص نان
+life.dairy_bakery,crumb,خمیر نان
+life.dairy_bakery,crust,پوسته نان
+life.meat_fish,rice and chicken,برنج با مرغ
+life.meat_fish,fish curry,خورش ماهی
+life.meat_fish,chicken breast,سینه مرغ
+life.meat_fish,goat meat,گوشت بز
+life.meat_fish,sausage,سوسیس
+life.meat_fish,fresh meat,گوشت تازه
+life.meat_fish,fishing net,تور ماهیگیری
+life.meat_fish,fishbone,استخوان ماهی
+life.meat_fish,egg,تخم‌مرغ مواد غذایی
+life.restaurant,waitress,پیشخدمت خانم
+life.restaurant,buffet,بوفه
+life.restaurant,fast food,فست‌فود
+life.restaurant,café,کافه
+life.restaurant,canteen,کافه‌تریا
+life.restaurant,sweet dish,غذای شیرین
+life.restaurant,spicy food,غذای تند
+life.restaurant,not spicy,بدون تندی
+life.restaurant,water please,آب لطفاً
+life.restaurant,the bill please,صورتحساب لطفاً
+life.restaurant,enjoy your meal,نوش جان
+life.restaurant,I am vegetarian,من گیاهخوارم
+life.restaurant,salt shaker,نمکدان
+life.restaurant,tray,سینی
+life.personal_care,shaving,اصلاح صورت
+life.personal_care,brushing teeth,مسواک زدن
+life.personal_care,washing hair,شستن مو
+life.personal_care,trimming nails,گرفتن ناخن
+life.personal_care,combing hair,شانه زدن مو
+life.personal_care,ablution,وضو
+life.personal_care,bathroom mirror,آینه دستشویی
+life.personal_care,bath towel,حوله حمام
+life.personal_care,hair dryer,سشوار
+life.personal_care,cream,کرم
+life.personal_care,henna,حنا
+life.personal_care,kohl,سرمه
+life.personal_care,oil massage,ماساژ با روغن
+life.medical,sick,بیمار شدن
+life.medical,sore throat,گلودرد
+life.medical,runny nose,آبریزش بینی
+life.medical,sneeze,عطسه کردن
+life.medical,dizzy,سرگیجه
+life.medical,vomit,استفراغ کردن
+life.medical,diarrhea,اسهال
+life.medical,rash,جوش پوستی
+life.medical,swelling,ورم
+life.medical,X-ray,عکس رادیولوژی
+life.medical,vaccination,واکسیناسیون
+life.medical,eye drops,قطره چشمی
+life.medical,cough syrup,شربت سرفه
+life.medical,painkiller,مسکن
+life.medical,ointment,پماد
+life.medical,wheelchair,صندلی چرخدار
+life.medical,crutches,عصای زیر بغل
+life.medical,health,سلامتی
+life.medical,rest,استراحت بدن
+life.shopping,bargain,چانه زدن
+life.shopping,sale,حراج
+life.shopping,brand,برند
+life.shopping,label,برچسب
+life.shopping,fresh,تازه
+life.shopping,packet,بسته
+life.shopping,weigh,وزن کردن
+life.shopping,scale shop,ترازوی مغازه
+life.shopping,try on,امتحان کردن لباس
+life.shopping,fitting room,اتاق پرو
+life.shopping,return,پس دادن
+life.shopping,refund,بازپرداخت
+life.shopping,online shopping,خرید اینترنتی
+life.shopping,delivery,تحویل کالا
+life.shopping,order online,سفارش اینترنتی
+life.shopping,shopping mall,مرکز خرید
+life.shopping,grocery store,خواربارفروشی
+life.hobbies,reading books,کتاب خواندن
+life.hobbies,painting pictures,نقاشی کردن
+life.hobbies,taking photos,عکس گرفتن
+life.hobbies,growing plants,پرورش گیاه
+life.hobbies,bird watching,پرنده‌نگری
+life.hobbies,walking in the park,قدم زدن در پارک
+life.hobbies,board game,بازی رومیزی
+life.hobbies,carrom,کاروم
+life.hobbies,ludo,لودو
+life.hobbies,jigsaw,پازل تصویری
+life.hobbies,embroidery,گلدوزی
+life.hobbies,pottery,سفالگری
+life.hobbies,woodwork,نجاری هنری
+life.hobbies,storytelling,قصه‌گویی
+life.hobbies,learning languages,یادگیری زبان‌ها
+life.hobbies,memorizing,از بر کردن
+life.hobbies,exploring,کاوش

@@ -1,0 +1,1811 @@
+branch,en,ur
+home.furniture,chair,کرسی
+home.furniture,table,میز
+home.furniture,sofa,صوفہ
+home.furniture,bed,بستر
+home.furniture,wardrobe,الماری
+home.furniture,bookshelf,کتابوں کی الماری
+home.furniture,desk,لکھنے کی میز
+home.furniture,drawer,دراز
+home.furniture,stool,اسٹول
+home.furniture,armchair,آرام کرسی
+home.furniture,cabinet,کیبنٹ
+home.furniture,shelf,شیلف
+home.furniture,dining table,کھانے کی میز
+home.furniture,coffee table,چھوٹی میز
+home.furniture,mirror,آئینہ
+home.furniture,carpet,قالین
+home.furniture,curtain,پردہ
+home.furniture,cushion,گدی
+home.furniture,bench,بینچ
+home.furniture,cupboard,الماری خانہ
+home.furniture,crib,جھولا
+home.furniture,hanger,ہینگر
+home.furniture,shoe rack,جوتوں کا اسٹینڈ
+home.furniture,nightstand,سرہانے کی میز
+home.house_rooms,living room,بیٹھک
+home.house_rooms,bedroom,خواب گاہ
+home.house_rooms,kitchen,باورچی خانہ
+home.house_rooms,bathroom,غسل خانہ
+home.house_rooms,toilet,بیت الخلا
+home.house_rooms,hall,ہال
+home.house_rooms,balcony,بالکنی
+home.house_rooms,garage,گیراج
+home.house_rooms,attic,چھت کا کمرہ
+home.house_rooms,basement,تہ خانہ
+home.house_rooms,roof,چھت
+home.house_rooms,corridor,راہداری
+home.house_rooms,staircase,سیڑھیاں
+home.house_rooms,yard,صحن
+home.house_rooms,garden,باغ
+home.house_rooms,guest room,مہمان خانہ
+home.house_rooms,study room,مطالعے کا کمرہ
+home.house_rooms,storeroom,گودام
+home.house_rooms,laundry room,کپڑے دھونے کا کمرہ
+home.house_rooms,entrance,داخلی دروازہ
+home.house_rooms,ceiling,چھت اندرونی
+home.house_rooms,floor,فرش
+home.house_rooms,wall,دیوار
+home.house_rooms,window sill,کھڑکی کی چوکھٹ
+home.tools_repair,hammer,ہتھوڑا
+home.tools_repair,screwdriver,پیچ کس
+home.tools_repair,wrench,رینچ
+home.tools_repair,pliers,پلاس
+home.tools_repair,saw,آری
+home.tools_repair,drill,ڈرل
+home.tools_repair,nail,کیل
+home.tools_repair,screw,پیچ
+home.tools_repair,bolt,بولٹ
+home.tools_repair,nut,نٹ
+home.tools_repair,ladder,سیڑھی
+home.tools_repair,toolbox,اوزاروں کا ڈبہ
+home.tools_repair,tape measure,فیتہ
+home.tools_repair,glue,گوند
+home.tools_repair,paintbrush,رنگ کا برش
+home.tools_repair,sandpaper,ریگ مال
+home.tools_repair,spirit level,لیول
+home.tools_repair,flashlight,ٹارچ
+home.tools_repair,extension cord,ایکسٹینشن تار
+home.tools_repair,spanner,پانا
+home.tools_repair,chisel,چھینی
+home.tools_repair,shovel,بیلچہ
+home.tools_repair,rope,رسی
+home.tools_repair,repair,مرمت
+home.electronics,television,ٹیلی ویژن
+home.electronics,remote control,ریموٹ
+home.electronics,computer,کمپیوٹر
+home.electronics,laptop,لیپ ٹاپ
+home.electronics,tablet,ٹیبلیٹ
+home.electronics,mobile phone,موبائل فون
+home.electronics,charger,چارجر
+home.electronics,battery,بیٹری
+home.electronics,headset,ہیڈ سیٹ
+home.electronics,keyboard,کی بورڈ
+home.electronics,computer mouse,ماؤس
+home.electronics,monitor,مانیٹر
+home.electronics,printer,پرنٹر
+home.electronics,camera,کیمرا
+home.electronics,router,راؤٹر
+home.electronics,cable,تار
+home.electronics,plug,پلگ
+home.electronics,socket,ساکٹ
+home.electronics,switch,سوئچ
+home.electronics,power bank,پاور بینک
+home.electronics,speaker,اسپیکر
+home.electronics,display,اسکرین
+home.electronics,flash drive,یو ایس بی ڈرائیو
+home.electronics,smart watch,اسمارٹ گھڑی
+home.bedding_laundry,pillow,تکیہ
+home.bedding_laundry,blanket,کمبل
+home.bedding_laundry,bed sheet,چادر
+home.bedding_laundry,mattress,گدا
+home.bedding_laundry,quilt,رضائی
+home.bedding_laundry,pillowcase,تکیے کا غلاف
+home.bedding_laundry,duvet,موٹی رضائی
+home.bedding_laundry,detergent,کپڑے دھونے کا صابن
+home.bedding_laundry,washing machine,واشنگ مشین
+home.bedding_laundry,clothesline,کپڑے سکھانے کی رسی
+home.bedding_laundry,clothes peg,کپڑے کی کلپ
+home.bedding_laundry,iron,استری
+home.bedding_laundry,ironing board,استری کی میز
+home.bedding_laundry,laundry basket,کپڑوں کی ٹوکری
+home.bedding_laundry,fabric softener,کپڑے نرم کرنے والا محلول
+home.bedding_laundry,stain,داغ
+home.bedding_laundry,dryer,ڈرائر
+home.bedding_laundry,folded clothes,تہ کیے ہوئے کپڑے
+home.bedding_laundry,bed cover,بستر کی چادر
+home.bedding_laundry,prayer mat,جائے نماز
+home.cooking_tools,pot,دیگچی
+home.cooking_tools,pan,کڑاہی
+home.cooking_tools,frying pan,توا
+home.cooking_tools,kettle,کیتلی
+home.cooking_tools,ladle,کفگیر
+home.cooking_tools,spatula,پلٹا
+home.cooking_tools,whisk,پھینٹنے کا آلہ
+home.cooking_tools,grater,کدوکش
+home.cooking_tools,colander,چھلنی
+home.cooking_tools,cutting board,تختہ کاٹنے کا
+home.cooking_tools,rolling pin,بیلن
+home.cooking_tools,measuring cup,ناپنے کا پیالہ
+home.cooking_tools,pressure cooker,پریشر کوکر
+home.cooking_tools,teapot,چائے دانی
+home.cooking_tools,tongs,چمٹا
+home.cooking_tools,peeler,چھلنی چھیلنے والا
+home.cooking_tools,baking tray,بیکنگ ٹرے
+home.cooking_tools,lid,ڈھکن
+home.cooking_tools,mortar and pestle,کھرل
+home.cooking_tools,oven mitt,اوون کے دستانے
+home.cooking_tools,blender,بلینڈر
+home.cooking_tools,strainer,چھوٹی چھلنی
+home.cooking_tools,apron,ایپرن
+home.doors_windows,door,دروازہ
+home.doors_windows,window,کھڑکی
+home.doors_windows,handle,دستہ
+home.doors_windows,lock,تالا
+home.doors_windows,key,چابی
+home.doors_windows,doorbell,گھنٹی
+home.doors_windows,hinge,قبضہ
+home.doors_windows,gate,پھاٹک
+home.doors_windows,glass,شیشہ
+home.doors_windows,curtain rod,پردے کی چھڑی
+home.doors_windows,shutter,پٹ
+home.doors_windows,doorway,چوکھٹ
+home.doors_windows,frame,فریم
+home.doors_windows,screen door,جالی والا دروازہ
+home.doors_windows,blinds,بلائنڈز
+home.doors_windows,peephole,دروازے کا سوراخ
+home.doors_windows,latch,کنڈی
+home.doors_windows,knock,دستک
+home.decor_light,lamp,چراغ
+home.decor_light,light bulb,بلب
+home.decor_light,chandelier,جھاڑ فانوس
+home.decor_light,candle,موم بتی
+home.decor_light,vase,پھول دان
+home.decor_light,picture frame,تصویر کا فریم
+home.decor_light,painting,تصویر
+home.decor_light,wallpaper,دیواری کاغذ
+home.decor_light,clock,دیوار گھڑی
+home.decor_light,rug,دری
+home.decor_light,flower pot,گملا
+home.decor_light,night light,رات کی بتی
+home.decor_light,lantern,لالٹین
+home.decor_light,shade,شیڈ
+home.decor_light,ornament,آرائش
+home.decor_light,sunlight,دھوپ
+home.decor_light,shadow,سایہ
+home.decor_light,bright,چمکدار
+home.decor_light,dim,مدھم
+life.drinks,water,پانی
+life.drinks,juice,رس
+life.drinks,tea,چائے
+life.drinks,coffee,کافی
+life.drinks,milk,دودھ
+life.drinks,lemonade,لیموں پانی
+life.drinks,orange juice,مالٹے کا رس
+life.drinks,apple juice,سیب کا رس
+life.drinks,mineral water,معدنی پانی
+life.drinks,sparkling water,سوڈا واٹر
+life.drinks,soda,ٹھنڈا مشروب
+life.drinks,smoothie,اسموتھی
+life.drinks,milkshake,ملک شیک
+life.drinks,green tea,سبز چائے
+life.drinks,mint tea,پودینے کی چائے
+life.drinks,hot chocolate,گرم چاکلیٹ
+life.drinks,buttermilk,چھاچھ
+life.drinks,yogurt drink,لسی
+life.drinks,coconut water,ناریل کا پانی
+life.drinks,pomegranate juice,انار کا رس
+life.drinks,carrot juice,گاجر کا رس
+life.drinks,ice,برف
+life.drinks,cold drink,ٹھنڈا پینے کی چیز
+life.drinks,hot drink,گرم پینے کی چیز
+life.drinks,thirsty,پیاسا
+life.dairy_bakery,bread,روٹی
+life.dairy_bakery,butter,مکھن
+life.dairy_bakery,cheese,پنیر
+life.dairy_bakery,yogurt,دہی
+life.dairy_bakery,cream,ملائی
+life.dairy_bakery,cake,کیک
+life.dairy_bakery,biscuit,بسکٹ
+life.dairy_bakery,toast,ٹوسٹ
+life.dairy_bakery,bun,بن
+life.dairy_bakery,croissant,کروسان
+life.dairy_bakery,flour,آٹا
+life.dairy_bakery,dough,گندھا ہوا آٹا
+life.dairy_bakery,bakery,بیکری
+life.dairy_bakery,pie,پائی
+life.dairy_bakery,muffin,مفن
+life.dairy_bakery,baguette,بیگیٹ
+life.dairy_bakery,flatbread,چپاتی
+life.dairy_bakery,fresh cheese,تازہ پنیر
+life.dairy_bakery,ghee,گھی
+life.dairy_bakery,cream cheese,کریم چیز
+life.dairy_bakery,sliced bread,کٹی ہوئی ڈبل روٹی
+life.dairy_bakery,whole wheat bread,گندم کی روٹی
+life.dairy_bakery,egg,انڈا
+life.dairy_bakery,baked,سینکا ہوا
+life.meat_fish,chicken,مرغی کا گوشت
+life.meat_fish,beef,گائے کا گوشت
+life.meat_fish,lamb,بھیڑ کا گوشت
+life.meat_fish,mutton,بکرے کا گوشت
+life.meat_fish,fish,مچھلی
+life.meat_fish,shrimp,جھینگا
+life.meat_fish,tuna,ٹونا
+life.meat_fish,salmon,سامن
+life.meat_fish,minced meat,قیمہ
+life.meat_fish,meatball,کوفتہ
+life.meat_fish,kebab,کباب
+life.meat_fish,grilled chicken,بھنا ہوا مرغ
+life.meat_fish,roast,بھنا ہوا گوشت
+life.meat_fish,steak,اسٹیک
+life.meat_fish,liver,کلیجی
+life.meat_fish,turkey,ٹرکی کا گوشت
+life.meat_fish,sardine,سارڈین
+life.meat_fish,crab,کیکڑا
+life.meat_fish,fish fillet,مچھلی کا ٹکڑا
+life.meat_fish,bone broth,ہڈیوں کا شوربہ
+life.meat_fish,halal meat,حلال گوشت
+life.meat_fish,fresh fish,تازہ مچھلی
+life.meat_fish,frozen meat,جما ہوا گوشت
+life.meat_fish,butcher,قصائی
+life.sweets_snacks,chocolate,چاکلیٹ
+life.sweets_snacks,candy,ٹافی
+life.sweets_snacks,ice cream,آئس کریم
+life.sweets_snacks,cookie,کوکی
+life.sweets_snacks,chips,چپس
+life.sweets_snacks,popcorn,پاپ کارن
+life.sweets_snacks,nuts,میوے
+life.sweets_snacks,almond,بادام
+life.sweets_snacks,peanut,مونگ پھلی
+life.sweets_snacks,cashew,کاجو
+life.sweets_snacks,raisin,کشمش
+life.sweets_snacks,dates,کھجور
+life.sweets_snacks,honey,شہد
+life.sweets_snacks,jam,مربہ
+life.sweets_snacks,pudding,کھیر
+life.sweets_snacks,sweet,مٹھائی
+life.sweets_snacks,baklava,باقلوا
+life.sweets_snacks,donut,ڈونٹ
+life.sweets_snacks,dried fruit,خشک میوہ
+life.sweets_snacks,granola,گرینولا
+life.sweets_snacks,pancake,پین کیک
+life.sweets_snacks,snack,ناشتہ ہلکا
+life.sweets_snacks,sugar,چینی
+life.sweets_snacks,sweetness,مٹھاس
+life.sweets_snacks,dessert,میٹھا
+life.cooking_methods,boil,ابالنا
+life.cooking_methods,fry,تلنا
+life.cooking_methods,bake,سینکنا
+life.cooking_methods,grill,بھوننا
+life.cooking_methods,steam,بھاپ میں پکانا
+life.cooking_methods,roast,بھوننا خشک
+life.cooking_methods,stir,ہلانا
+life.cooking_methods,chop,کاٹنا
+life.cooking_methods,slice,قتلے کرنا
+life.cooking_methods,peel,چھیلنا
+life.cooking_methods,mix,ملانا
+life.cooking_methods,knead,گوندھنا
+life.cooking_methods,pour,انڈیلنا
+life.cooking_methods,season,مسالا لگانا
+life.cooking_methods,wash vegetables,سبزیاں دھونا
+life.cooking_methods,cook,پکانا
+life.cooking_methods,heat,گرم کرنا
+life.cooking_methods,cool down,ٹھنڈا کرنا
+life.cooking_methods,taste,چکھنا
+life.cooking_methods,serve,پیش کرنا
+life.cooking_methods,stew,دھیمی آنچ پر پکانا
+life.cooking_methods,sprinkle,چھڑکنا
+life.cooking_methods,cut into cubes,چوکور ٹکڑے کرنا
+life.cooking_methods,cooked,پکا ہوا
+life.restaurant,restaurant,ریستوراں
+life.restaurant,menu,مینو
+life.restaurant,waiter,بیرا
+life.restaurant,bill,بل
+life.restaurant,table for two,دو افراد کی میز
+life.restaurant,order,آرڈر
+life.restaurant,breakfast,صبح کا ناشتہ
+life.restaurant,lunch,دوپہر کا کھانا
+life.restaurant,dinner,رات کا کھانا
+life.restaurant,starter,ابتدائی کھانا
+life.restaurant,main course,اصل کھانا
+life.restaurant,tip,انعامی رقم
+life.restaurant,napkin,نیپکن
+life.restaurant,plate,طشتری
+life.restaurant,fork,کانٹا
+life.restaurant,spoon,چمچ
+life.restaurant,knife,چھری
+life.restaurant,cup,پیالی
+life.restaurant,bowl,کٹورا
+life.restaurant,reservation,بکنگ
+life.restaurant,delicious,لذیذ
+life.restaurant,hungry,بھوکا
+life.restaurant,full,سیر
+life.restaurant,takeaway,ساتھ لے جانے والا کھانا
+life.restaurant,chef,باورچی
+life.personal_care,soap,صابن
+life.personal_care,shampoo,شیمپو
+life.personal_care,toothbrush,ٹوتھ برش
+life.personal_care,toothpaste,ٹوتھ پیسٹ
+life.personal_care,towel,تولیہ
+life.personal_care,comb,کنگھی
+life.personal_care,razor,استرا
+life.personal_care,perfume,عطر
+life.personal_care,lotion,لوشن
+life.personal_care,sunscreen,سن اسکرین
+life.personal_care,nail clipper,ناخن کاٹنے والا
+life.personal_care,tissue,ٹشو
+life.personal_care,deodorant,ڈیوڈورنٹ
+life.personal_care,hair oil,بالوں کا تیل
+life.personal_care,cotton,روئی
+life.personal_care,mouthwash,ماؤتھ واش
+life.personal_care,miswak,مسواک
+life.personal_care,face wash,فیس واش
+life.personal_care,hand wash,ہینڈ واش
+life.personal_care,bath,غسل
+life.personal_care,haircut,بال کٹوانا
+life.personal_care,beard,داڑھی
+life.personal_care,clean hands,صاف ہاتھ
+life.personal_care,hygiene,صفائی
+life.personal_care,mirror,غسل خانے کا آئینہ
+life.medical,medicine,دوا
+life.medical,tablet,گولی
+life.medical,syrup,شربت
+life.medical,injection,ٹیکہ
+life.medical,bandage,پٹی
+life.medical,thermometer,تھرمامیٹر
+life.medical,fever,بخار
+life.medical,cough,کھانسی
+life.medical,cold,زکام
+life.medical,headache,سر درد
+life.medical,stomachache,پیٹ درد
+life.medical,toothache,دانت درد
+life.medical,pain,درد
+life.medical,wound,زخم
+life.medical,first aid,ابتدائی طبی امداد
+life.medical,ambulance,ایمبولینس
+life.medical,pharmacy,دوا خانہ
+life.medical,nurse,نرس
+life.medical,dentist,دانتوں کا ڈاکٹر
+life.medical,patient,مریض
+life.medical,prescription,نسخہ
+life.medical,surgery,جراحی
+life.medical,recovery,صحت یابی
+life.medical,healthy,تندرست
+life.personality,kind,مہربان
+life.personality,honest,ایماندار
+life.personality,brave,بہادر
+life.personality,patient,صابر
+life.personality,polite,مہذب
+life.personality,generous,سخی
+life.personality,funny,مزاحیہ
+life.personality,smart,ہوشیار
+life.personality,shy,شرمیلا
+life.personality,lazy,سست
+life.personality,hardworking,محنتی
+life.personality,calm,پرسکون
+life.personality,curious,متجسس
+life.personality,careful,محتاط
+life.personality,creative,تخلیقی
+life.personality,modest,منکسر
+life.personality,trustworthy,قابل اعتماد
+life.personality,friendly,ملنسار
+life.personality,determined,پرعزم
+life.personality,grateful,شکر گزار
+life.personality,stubborn,ضدی
+life.personality,responsible,ذمہ دار
+life.personality,selfish,خود غرض
+life.personality,cheerful,خوش مزاج
+life.relationships,friend,دوست
+life.relationships,neighbor,پڑوسی
+life.relationships,colleague,ساتھی کارکن
+life.relationships,classmate,ہم جماعت
+life.relationships,teacher,استاد
+life.relationships,guest,مہمان
+life.relationships,host,میزبان
+life.relationships,relative,رشتہ دار
+life.relationships,cousin,چچازاد
+life.relationships,uncle,چچا
+life.relationships,aunt,پھوپھی
+life.relationships,grandfather,دادا
+life.relationships,grandmother,دادی
+life.relationships,nephew,بھتیجا
+life.relationships,niece,بھتیجی
+life.relationships,twin,جڑواں
+life.relationships,husband,شوہر
+life.relationships,wife,بیوی
+life.relationships,in-laws,سسرال والے
+life.relationships,stranger,اجنبی
+life.relationships,community,برادری
+life.relationships,trust,بھروسا
+life.relationships,help,مدد
+life.relationships,visit,ملاقات
+life.relationships,promise,وعدہ
+life.shopping,shop,دکان
+life.shopping,market,بازار
+life.shopping,supermarket,سپر مارکیٹ
+life.shopping,price,قیمت
+life.shopping,discount,رعایت
+life.shopping,cash,نقد
+life.shopping,credit card,کریڈٹ کارڈ
+life.shopping,receipt,رسید
+life.shopping,basket,ٹوکری
+life.shopping,shopping cart,خریداری کی گاڑی
+life.shopping,cashier,کیشیئر
+life.shopping,customer,گاہک
+life.shopping,seller,بیچنے والا
+life.shopping,buy,خریدنا
+life.shopping,sell,بیچنا
+life.shopping,pay,ادائیگی کرنا
+life.shopping,change,ریزگاری
+life.shopping,expensive,مہنگا
+life.shopping,cheap,سستا
+life.shopping,size,ناپ
+life.shopping,fit,ٹھیک آنا
+life.shopping,bag,تھیلا
+life.shopping,shopping list,خریداری کی فہرست
+life.shopping,open,کھلا
+life.shopping,closed,بند
+life.hobbies,reading,مطالعہ
+life.hobbies,drawing,ڈرائنگ
+life.hobbies,painting,رنگ سازی
+life.hobbies,photography,فوٹوگرافی
+life.hobbies,gardening,باغبانی
+life.hobbies,cooking,کھانا پکانا شوق
+life.hobbies,fishing,ماہی گیری
+life.hobbies,hiking,پہاڑوں میں سیر
+life.hobbies,cycling,سائیکل چلانا
+life.hobbies,swimming,تیراکی
+life.hobbies,chess,شطرنج
+life.hobbies,puzzle,پہیلی
+life.hobbies,collecting,جمع کرنا
+life.hobbies,knitting,بُنائی
+life.hobbies,sewing,سلائی
+life.hobbies,writing,تحریر
+life.hobbies,calligraphy,خطاطی
+life.hobbies,travel,سفر
+life.hobbies,camping,خیمہ بندی
+life.hobbies,football,فٹ بال
+life.hobbies,cricket,کرکٹ
+life.hobbies,badminton,بیڈمنٹن
+life.hobbies,volunteering,رضاکارانہ خدمت
+life.hobbies,learning,سیکھنا
+life.kids_play,toy,کھلونا
+life.kids_play,ball,گیند
+life.kids_play,doll,گڑیا
+life.kids_play,puzzle piece,پہیلی کا ٹکڑا
+life.kids_play,building blocks,بلاکس
+life.kids_play,slide,پھسلن
+life.kids_play,swing,جھولا
+life.kids_play,playground,کھیل کا میدان
+life.kids_play,kite,پتنگ
+life.kids_play,balloon,غبارہ
+life.kids_play,crayon,موم کے رنگ
+life.kids_play,coloring book,رنگ بھرنے کی کتاب
+life.kids_play,story,کہانی
+life.kids_play,hide and seek,آنکھ مچولی
+life.kids_play,jump rope,رسی کودنا
+life.kids_play,marbles,کنچے
+life.kids_play,toy car,کھلونا گاڑی
+life.kids_play,sandbox,ریت کا ڈبہ
+life.kids_play,bicycle,سائیکل
+life.kids_play,play,کھیلنا
+life.kids_play,laugh,ہنسنا
+life.kids_play,race,دوڑ
+life.kids_play,game,کھیل
+life.kids_play,team,ٹیم
+life.appearance,tall,لمبا
+life.appearance,short,چھوٹا قد
+life.appearance,thin,دبلا
+life.appearance,strong,مضبوط
+life.appearance,young,جوان
+life.appearance,old,بوڑھا
+life.appearance,beautiful,خوبصورت
+life.appearance,handsome,وجیہ
+life.appearance,neat,صاف ستھرا
+life.appearance,black hair,کالے بال
+life.appearance,long hair,لمبے بال
+life.appearance,curly hair,گھنگھریالے بال
+life.appearance,brown eyes,بھوری آنکھیں
+life.appearance,smile,مسکراہٹ
+life.appearance,glasses,چشمہ
+life.appearance,hat,ٹوپی
+life.appearance,scarf,دوپٹہ
+life.appearance,clean clothes,صاف کپڑے
+life.appearance,pale,زرد چہرہ
+life.appearance,tanned,سانولا
+life.appearance,wrinkle,جھری
+life.appearance,face,چہرہ
+life.appearance,height,قد
+life.appearance,weight,وزن
+life.senses,sight,بینائی
+life.senses,hearing,سماعت
+life.senses,smell,سونگھنے کی حس
+life.senses,taste,ذائقہ
+life.senses,touch,لمس
+life.senses,see,دیکھنا
+life.senses,hear,سننا
+life.senses,feel,محسوس کرنا
+life.senses,loud noise,تیز شور
+life.senses,silence,خاموشی
+life.senses,sweet taste,میٹھا ذائقہ
+life.senses,bitter,کڑوا
+life.senses,salty,نمکین
+life.senses,sour taste,کھٹا ذائقہ
+life.senses,soft,نرم
+life.senses,rough,کھردرا
+life.senses,smooth,چکنا
+life.senses,hot,گرم
+life.senses,cold,ٹھنڈا
+life.senses,fragrant,خوشبودار
+life.senses,bright light,تیز روشنی
+life.senses,sound,آواز
+life.senses,color,رنگ
+life.senses,blurry,دھندلا
+study.subjects,mathematics,ریاضی
+study.subjects,science,سائنس
+study.subjects,physics,طبیعیات
+study.subjects,chemistry,کیمیا
+study.subjects,biology,حیاتیات
+study.subjects,history,تاریخ
+study.subjects,geography,جغرافیہ
+study.subjects,language,زبان
+study.subjects,literature,ادب
+study.subjects,grammar,قواعد
+study.subjects,art,فن
+study.subjects,physical education,جسمانی تعلیم
+study.subjects,computer science,کمپیوٹر سائنس
+study.subjects,economics,معاشیات
+study.subjects,philosophy,فلسفہ
+study.subjects,psychology,نفسیات
+study.subjects,medicine,طب
+study.subjects,engineering,انجینئری
+study.subjects,law,قانون
+study.subjects,astronomy,فلکیات
+study.subjects,handwriting,خوشخطی
+study.subjects,reading,پڑھائی
+study.subjects,spelling,املا
+study.subjects,subject,مضمون
+study.math,number,عدد
+study.math,addition,جمع
+study.math,subtraction,تفریق
+study.math,multiplication,ضرب
+study.math,division,تقسیم
+study.math,fraction,کسر
+study.math,decimal,اعشاریہ
+study.math,percentage,فیصد
+study.math,equation,مساوات
+study.math,angle,زاویہ
+study.math,triangle,تکون
+study.math,square,مربع
+study.math,circle,دائرہ
+study.math,rectangle,مستطیل
+study.math,line,لکیر
+study.math,area,رقبہ
+study.math,perimeter,احاطہ
+study.math,volume,حجم
+study.math,average,اوسط
+study.math,zero,صفر
+study.math,even number,جفت عدد
+study.math,odd number,طاق عدد
+study.math,total,مجموعہ
+study.math,calculate,حساب لگانا
+study.science_lab,experiment,تجربہ
+study.science_lab,microscope,خردبین
+study.science_lab,test tube,ٹیسٹ ٹیوب
+study.science_lab,beaker,بیکر
+study.science_lab,magnet,مقناطیس
+study.science_lab,atom,ایٹم
+study.science_lab,molecule,سالمہ
+study.science_lab,energy,توانائی
+study.science_lab,force,قوت
+study.science_lab,gravity,کششِ ثقل
+study.science_lab,electricity,بجلی
+study.science_lab,circuit,برقی دور
+study.science_lab,temperature,درجۂ حرارت
+study.science_lab,measurement,پیمائش
+study.science_lab,scale,ترازو
+study.science_lab,result,نتیجہ
+study.science_lab,hypothesis,مفروضہ
+study.science_lab,observation,مشاہدہ
+study.science_lab,liquid,مائع
+study.science_lab,solid,ٹھوس
+study.science_lab,gas,گیس
+study.science_lab,oxygen,آکسیجن
+study.science_lab,cell,خلیہ
+study.science_lab,laboratory,تجربہ گاہ
+study.computing,program,پروگرام
+study.computing,software,سافٹ ویئر
+study.computing,hardware,ہارڈ ویئر
+study.computing,file,فائل
+study.computing,folder,فولڈر
+study.computing,password,پاس ورڈ
+study.computing,internet,انٹرنیٹ
+study.computing,website,ویب سائٹ
+study.computing,email,ای میل
+study.computing,download,ڈاؤن لوڈ کرنا
+study.computing,upload,اپ لوڈ کرنا
+study.computing,search,تلاش
+study.computing,click,کلک کرنا
+study.computing,data,اعداد و شمار
+study.computing,code,کوڈ
+study.computing,application,ایپ
+study.computing,network,نیٹ ورک
+study.computing,virus,وائرس
+study.computing,backup,بیک اپ
+study.computing,update,اپ ڈیٹ
+study.computing,account,کھاتہ
+study.computing,link,لنک
+study.computing,save,محفوظ کرنا
+study.computing,delete,مٹانا
+study.phone_comm,phone call,فون کال
+study.phone_comm,message,پیغام
+study.phone_comm,text message,ایس ایم ایس
+study.phone_comm,contact,رابطہ
+study.phone_comm,phone number,فون نمبر
+study.phone_comm,signal,سگنل
+study.phone_comm,voicemail,وائس میل
+study.phone_comm,video call,ویڈیو کال
+study.phone_comm,ring,گھنٹی بجنا
+study.phone_comm,answer the phone,فون اٹھانا
+study.phone_comm,hang up,فون رکھنا
+study.phone_comm,busy line,لائن مصروف
+study.phone_comm,wrong number,غلط نمبر
+study.phone_comm,speak slowly,آہستہ بولیے
+study.phone_comm,repeat please,براہِ کرم دہرائیے
+study.phone_comm,call back,واپس فون کرنا
+study.phone_comm,leave a message,پیغام چھوڑنا
+study.phone_comm,send,بھیجنا
+study.phone_comm,receive,وصول کرنا
+study.phone_comm,attachment,منسلکہ
+study.phone_comm,reply,جواب
+study.phone_comm,forward,آگے بھیجنا
+study.phone_comm,notification,اطلاع
+study.phone_comm,online,آن لائن
+study.adverbs,always,ہمیشہ
+study.adverbs,never,کبھی نہیں
+study.adverbs,often,اکثر
+study.adverbs,usually,عموماً
+study.adverbs,rarely,شاذ و نادر
+study.adverbs,now,اب
+study.adverbs,soon,جلد ہی
+study.adverbs,already,پہلے سے
+study.adverbs,yet,ابھی تک
+study.adverbs,again,دوبارہ
+study.adverbs,together,ساتھ مل کر
+study.adverbs,quickly,جلدی سے
+study.adverbs,slowly,آہستہ سے
+study.adverbs,carefully,احتیاط سے
+study.adverbs,well,اچھی طرح
+study.adverbs,very,بہت
+study.adverbs,too,بھی
+study.adverbs,almost,تقریباً
+study.adverbs,only,صرف
+study.adverbs,here,یہاں
+study.adverbs,there,وہاں
+study.adverbs,everywhere,ہر جگہ
+study.adverbs,today,آج
+study.adverbs,tomorrow,آنے والا کل
+study.adverbs,yesterday,گزرا ہوا کل
+study.prepositions,in,میں
+study.prepositions,on,پر
+study.prepositions,under,کے نیچے
+study.prepositions,above,کے اوپر
+study.prepositions,between,کے درمیان
+study.prepositions,behind,کے پیچھے
+study.prepositions,in front of,کے سامنے
+study.prepositions,next to,کے ساتھ والا
+study.prepositions,near,کے قریب
+study.prepositions,inside,اندر
+study.prepositions,outside,باہر
+study.prepositions,with,کے ساتھ
+study.prepositions,without,کے بغیر
+study.prepositions,from,سے
+study.prepositions,to,کو
+study.prepositions,for,کے لیے
+study.prepositions,about,کے بارے میں
+study.prepositions,before,سے پہلے
+study.prepositions,after,کے بعد
+study.prepositions,during,کے دوران
+study.prepositions,until,تک
+study.prepositions,across,کے پار
+study.prepositions,through,کے ذریعے
+study.prepositions,towards,کی طرف
+study.prepositions,around,کے گرد
+study.verbs_motion,go,جانا
+study.verbs_motion,come,آنا
+study.verbs_motion,walk,چلنا
+study.verbs_motion,run,دوڑنا
+study.verbs_motion,jump,کودنا
+study.verbs_motion,climb,چڑھنا
+study.verbs_motion,enter,داخل ہونا
+study.verbs_motion,leave,روانہ ہونا
+study.verbs_motion,arrive,پہنچنا
+study.verbs_motion,return,لوٹنا
+study.verbs_motion,turn,مڑنا
+study.verbs_motion,stop,رکنا
+study.verbs_motion,follow,پیچھے چلنا
+study.verbs_motion,go across,پار کرنا
+study.verbs_motion,fall,گرنا
+study.verbs_motion,rise,اوپر اٹھنا
+study.verbs_motion,move,ہلنا
+study.verbs_motion,travel,سفر کرنا
+study.verbs_motion,fly,اڑنا
+study.verbs_motion,swim,تیرنا
+study.verbs_motion,ride,سواری کرنا
+study.verbs_motion,drive,چلانا
+study.verbs_motion,carry,اٹھانا
+study.verbs_motion,push,دھکیلنا
+study.verbs_motion,pull,کھینچنا
+study.verbs_mind,think,سوچنا
+study.verbs_mind,know,جاننا
+study.verbs_mind,understand,سمجھنا
+study.verbs_mind,remember,یاد کرنا
+study.verbs_mind,forget,بھول جانا
+study.verbs_mind,believe,یقین کرنا
+study.verbs_mind,decide,فیصلہ کرنا
+study.verbs_mind,imagine,تصور کرنا
+study.verbs_mind,learn,سیکھنا
+study.verbs_mind,wonder,سوچ میں پڑنا
+study.verbs_mind,guess,اندازہ لگانا
+study.verbs_mind,doubt,شک کرنا
+study.verbs_mind,hope,امید رکھنا
+study.verbs_mind,want,چاہنا
+study.verbs_mind,need,ضرورت ہونا
+study.verbs_mind,like,پسند کرنا
+study.verbs_mind,prefer,ترجیح دینا
+study.verbs_mind,choose,منتخب کرنا
+study.verbs_mind,agree,متفق ہونا
+study.verbs_mind,disagree,اختلاف کرنا
+study.verbs_mind,focus,توجہ مرکوز کرنا
+study.verbs_mind,notice,غور کرنا
+study.verbs_mind,realize,احساس ہونا
+study.verbs_mind,consider,سمجھنا غور کے بعد
+study.business,company,کمپنی
+study.business,manager,منیجر
+study.business,employee,ملازم
+study.business,salary,تنخواہ
+study.business,contract,معاہدہ
+study.business,customer service,صارف خدمت
+study.business,profit,منافع
+study.business,price list,نرخ نامہ
+study.business,invoice,رسید تجارتی
+study.business,meeting room,اجلاس کا کمرہ
+study.business,project,منصوبہ
+study.business,deadline,آخری تاریخ
+study.business,budget,بجٹ
+study.business,client,مؤکل
+study.business,partner,ساجھے دار
+study.business,market,منڈی
+study.business,product,مصنوعات
+study.business,service,خدمت
+study.business,report,رپورٹ
+study.business,goal,مقصد
+study.business,team leader,ٹیم لیڈر
+study.business,interview,انٹرویو
+study.business,resume,بائیو ڈیٹا
+study.business,trade,تجارت
+study.documents,document,دستاویز
+study.documents,form,فارم
+study.documents,signature,دستخط
+study.documents,passport,پاسپورٹ
+study.documents,identity card,شناختی کارڈ
+study.documents,certificate,سند
+study.documents,letter,خط
+study.documents,envelope,لفافہ
+study.documents,stamp,مہر
+study.documents,copy,نقل
+study.documents,original,اصل
+study.documents,application form,درخواست فارم
+study.documents,address,پتا
+study.documents,year of birth,سالِ پیدائش
+study.documents,name,نام
+study.documents,page,صفحہ
+study.documents,folder,فائل کور
+study.documents,paper,کاغذ
+study.documents,pen,قلم
+study.documents,print,چھاپنا
+study.documents,scan,اسکین کرنا
+study.documents,fill in,پُر کرنا
+study.documents,sign,دستخط کرنا
+study.documents,file,درج کرنا
+study.media_news,news,خبریں
+study.media_news,newspaper,اخبار
+study.media_news,magazine,رسالہ
+study.media_news,radio,ریڈیو
+study.media_news,television channel,ٹی وی چینل
+study.media_news,headline,سرخی
+study.media_news,article,مضمون
+study.media_news,report,خبر
+study.media_news,journalist,صحافی
+study.media_news,interview,انٹرویو صحافتی
+study.media_news,documentary,دستاویزی فلم
+study.media_news,weather forecast,موسم کی پیش گوئی
+study.media_news,advertisement,اشتہار
+study.media_news,source,ذریعہ
+study.media_news,fact,حقیقت
+study.media_news,opinion,رائے
+study.media_news,channel,چینل
+study.media_news,podcast,پوڈکاسٹ
+study.media_news,video,ویڈیو
+study.media_news,photo,تصویر
+study.media_news,subscribe,رکنیت لینا
+study.media_news,publish,شائع کرنا
+study.media_news,read the news,خبریں پڑھنا
+study.media_news,watch,دیکھنا
+study.media_news,broadcast,نشریات
+study.language_learning,word,لفظ
+study.language_learning,sentence,جملہ
+study.language_learning,letter,حرف
+study.language_learning,alphabet,حروفِ تہجی
+study.language_learning,pronunciation,تلفظ
+study.language_learning,meaning,مطلب
+study.language_learning,translation,ترجمہ
+study.language_learning,dictionary,لغت
+study.language_learning,vocabulary,ذخیرۂ الفاظ
+study.language_learning,conversation,گفتگو
+study.language_learning,question,سوال
+study.language_learning,answer,جواب
+study.language_learning,example,مثال
+study.language_learning,mistake,غلطی
+study.language_learning,correct,درست
+study.language_learning,practice,مشق
+study.language_learning,lesson,سبق
+study.language_learning,accent,لہجہ
+study.language_learning,native speaker,مادری زبان بولنے والا
+study.language_learning,fluent,فصیح
+study.language_learning,beginner,مبتدی
+study.language_learning,advanced,اعلیٰ درجے کا
+study.language_learning,memorize,یاد کرنا رٹ کر
+study.language_learning,review,دہرانا
+study.exams_study,exam,امتحان
+study.exams_study,test,جانچ
+study.exams_study,grade,درجہ
+study.exams_study,pass,کامیاب ہونا
+study.exams_study,fail,ناکام ہونا
+study.exams_study,homework,گھر کا کام
+study.exams_study,notebook,کاپی
+study.exams_study,textbook,نصابی کتاب
+study.exams_study,timetable,اوقاتِ کار
+study.exams_study,schedule,جدول
+study.exams_study,revision,دہرائی
+study.exams_study,score,نمبر
+study.exams_study,diploma,ڈپلومہ
+study.exams_study,degree,ڈگری
+study.exams_study,scholarship,وظیفہ
+study.exams_study,semester,سمیسٹر
+study.exams_study,lecture,لیکچر
+study.exams_study,library,کتب خانہ
+study.exams_study,student,طالب علم
+study.exams_study,university,جامعہ
+study.exams_study,school,مدرسہ
+study.exams_study,research,تحقیق
+study.exams_study,knowledge,علم
+study.exams_study,concentrate,دل لگا کر پڑھنا
+study.quantities,a lot,بہت زیادہ
+study.quantities,a little,تھوڑا سا
+study.quantities,many,کئی
+study.quantities,few,چند
+study.quantities,some,کچھ
+study.quantities,all,سب
+study.quantities,none,کوئی نہیں
+study.quantities,half,آدھا
+study.quantities,quarter,چوتھائی
+study.quantities,double,دوگنا
+study.quantities,pair,جوڑا
+study.quantities,dozen,درجن
+study.quantities,hundred,سو
+study.quantities,thousand,ہزار
+study.quantities,million,دس لاکھ
+study.quantities,kilogram,کلوگرام
+study.quantities,gram,گرام
+study.quantities,liter,لیٹر
+study.quantities,meter,میٹر
+study.quantities,kilometer,کلومیٹر
+study.quantities,centimeter,سینٹی میٹر
+study.quantities,piece,ٹکڑا
+study.quantities,bunch,گچھا
+study.quantities,enough,کافی
+study.quantities,more,زیادہ
+study.quantities,less,کم
+study.calendar,day,دن
+study.calendar,week,ہفتہ
+study.calendar,month,مہینہ
+study.calendar,year,سال
+study.calendar,Monday,پیر
+study.calendar,Tuesday,منگل
+study.calendar,Wednesday,بدھ
+study.calendar,Thursday,جمعرات
+study.calendar,Friday,جمعہ
+study.calendar,Saturday,ہفتہ دن
+study.calendar,Sunday,اتوار
+study.calendar,weekend,ہفتہ وار تعطیل
+study.calendar,January,جنوری
+study.calendar,February,فروری
+study.calendar,March,مارچ
+study.calendar,April,اپریل
+study.calendar,May,مئی
+study.calendar,June,جون
+study.calendar,July,جولائی
+study.calendar,August,اگست
+study.calendar,September,ستمبر
+study.calendar,October,اکتوبر
+study.calendar,November,نومبر
+study.calendar,December,دسمبر
+study.calendar,season,موسم کا دور
+study.calendar,spring,بہار
+study.calendar,summer,گرمی
+study.calendar,autumn,خزاں
+study.calendar,winter,سردی
+study.calendar,hour,گھنٹہ
+study.calendar,minute,منٹ
+study.calendar,second,سیکنڈ
+study.calendar,noon,دوپہر
+study.calendar,midnight,آدھی رات
+study.calendar,calendar,جنتری
+study.calendar,day of the month,مہینے کا دن
+study.calendar,holiday,چھٹی
+study.calendar,Ramadan,رمضان
+study.calendar,Eid,عید
+world.geography,mountain,پہاڑ
+world.geography,hill,ٹیلہ
+world.geography,valley,وادی
+world.geography,river,دریا
+world.geography,lake,جھیل
+world.geography,sea,سمندر
+world.geography,ocean,بحرِ اعظم
+world.geography,island,جزیرہ
+world.geography,desert,صحرا
+world.geography,forest,جنگل
+world.geography,plain,میدان
+world.geography,plateau,سطح مرتفع
+world.geography,coast,ساحل
+world.geography,beach,سمندری کنارہ
+world.geography,waterfall,آبشار
+world.geography,volcano,آتش فشاں
+world.geography,cave,غار
+world.geography,map,نقشہ
+world.geography,continent,براعظم
+world.geography,north,شمال
+world.geography,south,جنوب
+world.geography,east,مشرق
+world.geography,west,مغرب
+world.geography,globe,گلوب
+world.water_sea,wave,لہر
+world.water_sea,tide,مد و جزر
+world.water_sea,salt water,کھارا پانی
+world.water_sea,fresh water,میٹھا پانی
+world.water_sea,spring,چشمہ
+world.water_sea,well,کنواں
+world.water_sea,pond,تالاب
+world.water_sea,stream,ندی
+world.water_sea,rain,بارش
+world.water_sea,flood,سیلاب
+world.water_sea,dam,بند
+world.water_sea,bay,خلیج
+world.water_sea,harbor,بندرگاہ
+world.water_sea,boat,کشتی
+world.water_sea,ship,جہاز
+world.water_sea,sail,بادبان
+world.water_sea,anchor,لنگر
+world.water_sea,lighthouse,روشنی مینار
+world.water_sea,shell,سیپی
+world.water_sea,coral,مرجان
+world.water_sea,sand,ریت
+world.water_sea,deep,گہرا
+world.water_sea,shallow,اتھلا
+world.water_sea,drop,قطرہ
+world.countries,country,ملک
+world.countries,capital,دارالحکومت
+world.countries,flag,جھنڈا
+world.countries,border,سرحد
+world.countries,citizen,شہری
+world.countries,nationality,قومیت
+world.countries,Saudi Arabia,سعودی عرب
+world.countries,Egypt,مصر
+world.countries,Jordan,اردن
+world.countries,Syria,شام
+world.countries,Iraq,عراق
+world.countries,Turkey,ترکی
+world.countries,Iran,ایران
+world.countries,India,بھارت
+world.countries,Pakistan,پاکستان
+world.countries,Bangladesh,بنگلہ دیش
+world.countries,China,چین
+world.countries,Japan,جاپان
+world.countries,Indonesia,انڈونیشیا
+world.countries,Malaysia,ملائیشیا
+world.countries,Russia,روس
+world.countries,Germany,جرمنی
+world.countries,France,فرانس
+world.countries,Spain,ہسپانیہ
+world.countries,Italy,اٹلی
+world.countries,United Kingdom,برطانیہ
+world.countries,United States,ریاستہائے متحدہ امریکا
+world.countries,Canada,کینیڈا
+world.countries,Brazil,برازیل
+world.countries,Nigeria,نائجیریا
+world.countries,Morocco,مراکش
+world.countries,Australia,آسٹریلیا
+world.plants_trees,tree,درخت
+world.plants_trees,flower,پھول
+world.plants_trees,rose,گلاب
+world.plants_trees,grass,گھاس
+world.plants_trees,leaf,پتا
+world.plants_trees,branch,ٹہنی
+world.plants_trees,root,جڑ
+world.plants_trees,seed,بیج
+world.plants_trees,trunk,تنا
+world.plants_trees,bush,جھاڑی
+world.plants_trees,palm tree,کھجور کا درخت
+world.plants_trees,olive tree,زیتون کا درخت
+world.plants_trees,oak,بلوط
+world.plants_trees,pine,صنوبر
+world.plants_trees,bamboo,بانس
+world.plants_trees,cactus,ناگ پھنی
+world.plants_trees,moss,کائی
+world.plants_trees,petal,پنکھڑی
+world.plants_trees,fruit tree,پھل دار درخت
+world.plants_trees,mango tree,آم کا درخت
+world.plants_trees,banana tree,کیلے کا درخت
+world.plants_trees,bloom,کھلنا
+world.plants_trees,grow,اگنا
+world.plants_trees,plant,پودا لگانا
+world.farm,farm,کھیت باڑی
+world.farm,farmer,کسان
+world.farm,field,کھیت
+world.farm,crop,فصل
+world.farm,harvest,کٹائی
+world.farm,plow,ہل
+world.farm,tractor,ٹریکٹر
+world.farm,barn,کھلیان
+world.farm,irrigation,آبپاشی
+world.farm,wheat,گندم
+world.farm,rice,چاول
+world.farm,corn,مکئی
+world.farm,barley,جو
+world.farm,orchard,باغ پھلوں کا
+world.farm,greenhouse,گرین ہاؤس
+world.farm,fertilizer,کھاد
+world.farm,soil,مٹی
+world.farm,scarecrow,ڈرانا
+world.farm,well water,کنویں کا پانی
+world.farm,hay,بھوسا
+world.farm,sheep,بھیڑ
+world.farm,cow,گائے
+world.farm,goat,بکری
+world.farm,chicken,مرغی
+world.space,sun,سورج
+world.space,moon,چاند
+world.space,star,ستارہ
+world.space,planet,سیارہ
+world.space,earth,زمین
+world.space,Mars,مریخ
+world.space,Jupiter,مشتری
+world.space,Saturn,زحل
+world.space,galaxy,کہکشاں
+world.space,sky,آسمان
+world.space,cloud,بادل
+world.space,comet,دم دار ستارہ
+world.space,rocket,راکٹ
+world.space,astronaut,خلا باز
+world.space,telescope,دوربین
+world.space,orbit,مدار
+world.space,eclipse,گرہن
+world.space,universe,کائنات
+world.space,satellite,مصنوعی سیارہ
+world.space,space,خلا
+world.space,light year,نوری سال
+world.space,crescent moon,ہلال
+world.space,full moon,پورا چاند
+world.space,night sky,رات کا آسمان
+world.environment,nature,قدرت
+world.environment,environment,ماحول
+world.environment,pollution,آلودگی
+world.environment,recycling,ری سائیکلنگ
+world.environment,waste,کچرا
+world.environment,climate,آب و ہوا
+world.environment,energy saving,توانائی کی بچت
+world.environment,solar energy,شمسی توانائی
+world.environment,wind energy,ہوا سے توانائی
+world.environment,clean air,صاف ہوا
+world.environment,drought,قحط
+world.environment,earthquake,زلزلہ
+world.environment,storm,طوفان
+world.environment,protect,حفاظت کرنا
+world.environment,save water,پانی بچانا
+world.environment,plastic,پلاسٹک
+world.environment,trash can,کوڑے دان
+world.environment,reuse,دوبارہ استعمال کرنا
+world.environment,green,سبز
+world.environment,wildlife,جنگلی حیات
+world.environment,natural resources,قدرتی وسائل
+world.environment,planet earth,کرۂ ارض
+world.environment,temperature rise,درجۂ حرارت میں اضافہ
+world.environment,garbage,گندگی
+world.buildings_places,house,گھر
+world.buildings_places,apartment,فلیٹ
+world.buildings_places,building,عمارت
+world.buildings_places,school,اسکول
+world.buildings_places,hospital,ہسپتال
+world.buildings_places,mosque,مسجد
+world.buildings_places,library,عوامی کتب خانہ
+world.buildings_places,bank,بینک
+world.buildings_places,post office,ڈاک خانہ
+world.buildings_places,police station,تھانہ
+world.buildings_places,fire station,فائر اسٹیشن
+world.buildings_places,market place,ہاٹ بازار
+world.buildings_places,park,پارک
+world.buildings_places,museum,عجائب گھر
+world.buildings_places,stadium,اسٹیڈیم
+world.buildings_places,factory,کارخانہ
+world.buildings_places,bakery,بیکری کی دکان
+world.buildings_places,pharmacy,محلے کی دوا خانہ
+world.buildings_places,university,جامعہ کا احاطہ
+world.buildings_places,bridge,پل
+world.buildings_places,tower,مینار
+world.buildings_places,castle,قلعہ
+world.buildings_places,village,گاؤں
+world.buildings_places,city,شہر
+world.buildings_places,street,سڑک
+world.vehicles,car,کار
+world.vehicles,bus,بس
+world.vehicles,train,ریل گاڑی
+world.vehicles,airplane,ہوائی جہاز
+world.vehicles,bicycle,سڑک کی سائیکل
+world.vehicles,motorcycle,موٹر سائیکل
+world.vehicles,truck,ٹرک
+world.vehicles,taxi,ٹیکسی
+world.vehicles,tram,ٹرام
+world.vehicles,metro,میٹرو
+world.vehicles,helicopter,ہیلی کاپٹر
+world.vehicles,ambulance car,ایمبولینس گاڑی
+world.vehicles,tractor,کھیت کا ٹریکٹر
+world.vehicles,scooter,اسکوٹر
+world.vehicles,rickshaw,رکشا
+world.vehicles,wheel,پہیہ
+world.vehicles,engine,انجن
+world.vehicles,fuel,ایندھن
+world.vehicles,tire,ٹائر
+world.vehicles,steering wheel,اسٹیئرنگ
+world.vehicles,seat belt,سیٹ بیلٹ
+world.vehicles,brake,بریک
+world.vehicles,horn,ہارن
+world.vehicles,license plate,نمبر پلیٹ
+world.airport,airport,ہوائی اڈا
+world.airport,flight,پرواز
+world.airport,ticket,ٹکٹ
+world.airport,boarding pass,بورڈنگ پاس
+world.airport,luggage,سامان
+world.airport,suitcase,سوٹ کیس
+world.airport,passport control,پاسپورٹ کی جانچ
+world.airport,customs,کسٹم
+world.airport,gate,گیٹ
+world.airport,runway,رن وے
+world.airport,pilot,پائلٹ
+world.airport,passenger,مسافر
+world.airport,departure,روانگی
+world.airport,arrival,آمد
+world.airport,delay,تاخیر
+world.airport,check-in,چیک اِن
+world.airport,window seat,کھڑکی والی نشست
+world.airport,security check,حفاظتی جانچ
+world.airport,visa,ویزا
+world.airport,baggage claim,سامان وصول کرنے کی جگہ
+world.airport,take off,اڑان بھرنا
+world.airport,land,اترنا
+world.airport,round trip,آنا جانا
+world.airport,terminal,ٹرمینل
+world.hotel_tourism,hotel,ہوٹل
+world.hotel_tourism,room,کمرہ
+world.hotel_tourism,reception,استقبالیہ
+world.hotel_tourism,reservation,کمرے کی بکنگ
+world.hotel_tourism,key card,چابی کارڈ
+world.hotel_tourism,breakfast included,ناشتہ شامل
+world.hotel_tourism,tourist,سیاح
+world.hotel_tourism,guide,رہنما
+world.hotel_tourism,tour,سیر
+world.hotel_tourism,souvenir,یادگار
+world.hotel_tourism,postcard,پوسٹ کارڈ
+world.hotel_tourism,sightseeing,سیر و تفریح
+world.hotel_tourism,camera,سیاحتی کیمرا
+world.hotel_tourism,map,سیاحتی نقشہ
+world.hotel_tourism,vacation,چھٹیاں
+world.hotel_tourism,check out,ہوٹل چھوڑنا
+world.hotel_tourism,room for one,اکیلے کا کمرہ
+world.hotel_tourism,double room,دو بستروں والا کمرہ
+world.hotel_tourism,towel service,تولیہ سروس
+world.hotel_tourism,elevator,لفٹ
+world.hotel_tourism,view,منظر
+world.hotel_tourism,ancient site,قدیم مقام
+world.hotel_tourism,travel bag,سفری تھیلا
+world.sports_fitness,exercise,ورزش
+world.sports_fitness,run,دوڑ لگانا
+world.sports_fitness,walk,چہل قدمی
+world.sports_fitness,stretch,جسم کھینچنا
+world.sports_fitness,push-up,ڈنڈ
+world.sports_fitness,sit-up,پیٹ کی ورزش
+world.sports_fitness,yoga,یوگا
+world.sports_fitness,gym,جِم
+world.sports_fitness,coach,کوچ
+world.sports_fitness,team sport,ٹیم کا کھیل
+world.sports_fitness,match,میچ
+world.sports_fitness,goal,گول
+world.sports_fitness,referee,ریفری
+world.sports_fitness,winner,فاتح
+world.sports_fitness,loser,ہارنے والا
+world.sports_fitness,medal,تمغہ
+world.sports_fitness,tennis,ٹینس
+world.sports_fitness,basketball,باسکٹ بال
+world.sports_fitness,volleyball,والی بال
+world.sports_fitness,wrestling,کشتی
+world.sports_fitness,archery,تیر اندازی
+world.sports_fitness,jogging,ہلکی دوڑ
+world.sports_fitness,sweat,پسینہ
+world.sports_fitness,warm up,جسم گرم کرنا
+world.sports_fitness,fit,تندرست و توانا
+world.professions,doctor,ڈاکٹر
+world.professions,teacher,معلم
+world.professions,engineer,انجینئر
+world.professions,farmer,کاشتکار
+world.professions,driver,ڈرائیور
+world.professions,pilot,ہوا باز
+world.professions,nurse,نرس مرد
+world.professions,lawyer,وکیل
+world.professions,judge,جج
+world.professions,police officer,پولیس والا
+world.professions,firefighter,فائر مین
+world.professions,baker,نانبائی
+world.professions,tailor,درزی
+world.professions,carpenter,بڑھئی
+world.professions,plumber,نلساز
+world.professions,electrician,بجلی مستری
+world.professions,mechanic,مستری
+world.professions,cook,باورچی گھر کا
+world.professions,shopkeeper,دکاندار
+world.professions,accountant,حساب دان
+world.professions,programmer,پروگرامر
+world.professions,writer,مصنف
+world.professions,artist,فنکار
+world.professions,scientist,سائنس دان
+world.professions,pharmacist,دوا ساز
+world.workplace_tools,computer desk,کمپیوٹر کی میز
+world.workplace_tools,stapler,اسٹیپلر
+world.workplace_tools,scissors,قینچی
+world.workplace_tools,ruler,پٹھی
+world.workplace_tools,pencil,پنسل
+world.workplace_tools,eraser,ربڑ
+world.workplace_tools,marker,مارکر
+world.workplace_tools,notepad,نوٹ پیڈ
+world.workplace_tools,calculator,کیلکولیٹر
+world.workplace_tools,whiteboard,وائٹ بورڈ
+world.workplace_tools,projector,پروجیکٹر
+world.workplace_tools,photocopier,فوٹو کاپی مشین
+world.workplace_tools,paper clip,پیپر کلپ
+world.workplace_tools,helmet,ہیلمٹ
+world.workplace_tools,gloves,دستانے
+world.workplace_tools,safety glasses,حفاظتی چشمہ
+world.workplace_tools,uniform,وردی
+world.workplace_tools,badge,شناختی بیج
+world.workplace_tools,forklift,فورک لفٹ
+world.workplace_tools,crane,کرین
+world.workplace_tools,bulldozer,بلڈوزر
+world.workplace_tools,wheelbarrow,ٹھیلا
+world.workplace_tools,workbench,کام کی میز
+world.safety,danger,خطرہ
+world.safety,safe,محفوظ
+world.safety,careful,خبردار
+world.safety,fire,آگ
+world.safety,fire extinguisher,آگ بجھانے کا آلہ
+world.safety,emergency exit,ہنگامی دروازہ
+world.safety,help,مدد کے لیے پکار
+world.safety,police,پولیس
+world.safety,warning,تنبیہ
+world.safety,alarm,خطرے کی گھنٹی
+world.safety,first aid kit,ابتدائی طبی امداد کا ڈبہ
+world.safety,seat belt safety,سیٹ بیلٹ باندھنا
+world.safety,helmet safety,ہیلمٹ پہننا
+world.safety,crosswalk,پیدل پار گزرگاہ
+world.safety,traffic light,ٹریفک کی بتی
+world.safety,red light,سرخ بتی
+world.safety,green light,سبز بتی
+world.safety,speed limit,رفتار کی حد
+world.safety,accident,حادثہ
+world.safety,lost,کھویا ہوا
+world.safety,slippery,پھسلن والا
+world.safety,do not touch,چھونا منع ہے
+world.safety,no entry,داخلہ ممنوع
+world.safety,careful driving,احتیاط سے گاڑی چلانا
+world.directions,left,بایاں
+world.directions,right,دایاں
+world.directions,straight,سیدھا
+world.directions,up,اوپر
+world.directions,down,نیچے
+world.directions,here,یہیں
+world.directions,there,وہیں
+world.directions,far,دور
+world.directions,near,نزدیک
+world.directions,corner,موڑ
+world.directions,intersection,چوراہا
+world.directions,turn left,بائیں مڑیے
+world.directions,turn right,دائیں مڑیے
+world.directions,go straight,سیدھے جائیے
+world.directions,opposite,سامنے
+world.directions,beside,برابر میں
+world.directions,middle,بیچ میں
+world.directions,where is,کہاں ہے
+world.directions,distance,فاصلہ
+world.directions,address,ٹھکانہ
+world.directions,road sign,سڑک کا نشان
+world.directions,map reading,نقشہ پڑھنا
+world.directions,lost way,راستہ بھٹکنا
+world.directions,route,راستہ
+world.shapes_sizes,round,گول
+world.shapes_sizes,square shape,چوکور
+world.shapes_sizes,triangle shape,تکونا
+world.shapes_sizes,oval,بیضوی
+world.shapes_sizes,star shape,ستارے کی شکل کا
+world.shapes_sizes,straight line,سیدھی لکیر
+world.shapes_sizes,curve,خم
+world.shapes_sizes,big,بڑا
+world.shapes_sizes,small,چھوٹا
+world.shapes_sizes,huge,بہت بڑا
+world.shapes_sizes,tiny,ننھا
+world.shapes_sizes,wide,چوڑا
+world.shapes_sizes,narrow,تنگ
+world.shapes_sizes,long,لمبا فاصلہ
+world.shapes_sizes,thick,موٹا
+world.shapes_sizes,thin layer,پتلا تہہ
+world.shapes_sizes,flat,ہموار
+world.shapes_sizes,deep hole,گہرا گڑھا
+world.shapes_sizes,pattern,نمونہ
+world.shapes_sizes,striped,دھاری دار
+world.shapes_sizes,dotted,نقطے دار
+world.shapes_sizes,size,جسامت
+world.shapes_sizes,shape,شکل
+world.shapes_sizes,corner point,کونا
+world.materials,wood,لکڑی
+world.materials,metal,دھات
+world.materials,iron metal,لوہا
+world.materials,steel,فولاد
+world.materials,gold,سونا
+world.materials,silver,چاندی
+world.materials,copper,تانبا
+world.materials,aluminum,ایلومینیم
+world.materials,glass material,شیشہ مادہ
+world.materials,plastic material,پلاسٹک مادہ
+world.materials,rubber,ربڑ مادہ
+world.materials,leather,چمڑا
+world.materials,cotton fabric,سوتی کپڑا
+world.materials,wool,اون
+world.materials,silk,ریشم
+world.materials,paper material,کاغذ مادہ
+world.materials,cardboard,گتہ
+world.materials,stone,پتھر
+world.materials,brick,اینٹ
+world.materials,cement,سیمنٹ
+world.materials,clay,چکنی مٹی
+world.materials,concrete,کنکریٹ
+world.materials,marble,سنگ مرمر
+world.materials,ceramic,چینی مٹی
+world.wild_animals,lion,شیر
+world.wild_animals,tiger,باگھ
+world.wild_animals,elephant,ہاتھی
+world.wild_animals,bear,ریچھ
+world.wild_animals,wolf,بھیڑیا
+world.wild_animals,fox,لومڑی
+world.wild_animals,deer,ہرن
+world.wild_animals,monkey,بندر
+world.wild_animals,giraffe,زرافہ
+world.wild_animals,zebra,زیبرا
+world.wild_animals,camel,اونٹ
+world.wild_animals,leopard,تیندوا
+world.wild_animals,rhinoceros,گینڈا
+world.wild_animals,hippopotamus,دریائی گھوڑا
+world.wild_animals,crocodile,مگرمچھ
+world.wild_animals,snake,سانپ
+world.wild_animals,turtle,کچھوا
+world.wild_animals,rabbit,خرگوش
+world.wild_animals,squirrel,گلہری
+world.wild_animals,jackal,گیدڑ
+world.wild_animals,kangaroo,کینگرو
+world.wild_animals,panda,پانڈا
+world.wild_animals,gazelle,چنکارا
+world.farm_pets,cat,بلی
+world.farm_pets,dog,کتا
+world.farm_pets,horse,گھوڑا
+world.farm_pets,donkey,گدھا
+world.farm_pets,cow farm,دودھ دینے والی گائے
+world.farm_pets,buffalo,بھینس
+world.farm_pets,goat farm,بکری فارم
+world.farm_pets,sheep farm,میمنا فارم
+world.farm_pets,rooster,مرغا
+world.farm_pets,duck,بطخ
+world.farm_pets,goose,راج ہنس
+world.farm_pets,pigeon,کبوتر
+world.farm_pets,parrot,طوطا
+world.farm_pets,fish pet,سجاوٹی مچھلی
+world.farm_pets,hamster,ہیمسٹر
+world.farm_pets,kitten,بلی کا بچہ
+world.farm_pets,puppy,پلا
+world.farm_pets,calf,بچھڑا
+world.farm_pets,lamb animal,میمنا
+world.farm_pets,pet food,پالتو جانور کا کھانا
+world.farm_pets,pet,پالتو جانور
+world.farm_pets,cage,پنجرہ
+world.farm_pets,leash,پٹا
+world.birds_insects,bird,پرندہ
+world.birds_insects,eagle,عقاب
+world.birds_insects,owl,الو
+world.birds_insects,sparrow,چڑیا
+world.birds_insects,crow,کوا
+world.birds_insects,falcon,باز
+world.birds_insects,peacock,مور
+world.birds_insects,swan,ہنس
+world.birds_insects,ostrich,شتر مرغ
+world.birds_insects,penguin,پینگوئن
+world.birds_insects,bee,شہد کی مکھی
+world.birds_insects,butterfly,تتلی
+world.birds_insects,ant,چیونٹی
+world.birds_insects,fly,مکھی
+world.birds_insects,mosquito,مچھر
+world.birds_insects,spider,مکڑی
+world.birds_insects,beetle,بھنورا
+world.birds_insects,grasshopper,ٹڈا
+world.birds_insects,dragonfly,ڈریگن فلائی
+world.birds_insects,ladybug,لیڈی بگ
+world.birds_insects,wing,پر
+world.birds_insects,nest,گھونسلا
+world.birds_insects,feather,پنکھ
+world.birds_insects,beehive,شہد کا چھتا
+world.sea_life,fish,مچھلی سمندری
+world.sea_life,whale,وہیل
+world.sea_life,dolphin,ڈولفن
+world.sea_life,shark,شارک
+world.sea_life,octopus,آکٹوپس
+world.sea_life,jellyfish,جیلی فش
+world.sea_life,starfish,تارا مچھلی
+world.sea_life,seahorse,سمندری گھوڑا
+world.sea_life,crab animal,سمندری کیکڑا
+world.sea_life,lobster,جھینگا مچھلی
+world.sea_life,seal,سمندری شیر
+world.sea_life,turtle sea,سمندری کچھوا
+world.sea_life,clam,سیپ
+world.sea_life,seaweed,سمندری گھاس
+world.sea_life,fin,مچھلی کا پر
+world.sea_life,scales,چھلکے
+world.sea_life,gills,گلپھڑے
+world.sea_life,school of fish,مچھلیوں کا جھنڈ
+life.body_health,skin,جلد
+life.body_health,lip,ہونٹ
+life.body_health,forehead,ماتھا
+life.body_health,eyebrow,بھنویں
+life.body_health,eyelash,پلک
+life.body_health,palm,ہتھیلی
+life.body_health,fist,مٹھی
+life.body_health,thumb,انگوٹھا
+life.body_health,nail,ناخن
+life.body_health,wrist,کلائی
+life.body_health,ankle,ٹخنہ
+life.body_health,toe,پاؤں کی انگلی
+life.body_health,waist,کمر
+life.body_health,throat,گلا
+life.body_health,lung,پھیپھڑا
+life.body_health,kidney,گردہ
+life.body_health,spine,ریڑھ کی ہڈی
+life.body_health,vein,رگ
+life.body_health,tear,آنسو
+life.body_health,voice,آواز انسانی
+life.relationships,man,آدمی
+life.relationships,woman,عورت
+life.relationships,boy,لڑکا
+life.relationships,girl,لڑکی
+life.relationships,baby,شیر خوار
+life.relationships,child,بچہ
+life.relationships,adult,بالغ
+life.relationships,elder,بزرگ
+life.relationships,people,لوگ
+life.relationships,person,شخص
+life.relationships,family,خاندان
+life.relationships,parents,والدین
+life.relationships,brother-in-law,بہنوئی
+life.relationships,orphan,یتیم
+life.relationships,widow,بیوہ
+life.relationships,leader,رہنما
+life.relationships,member,رکن
+life.relationships,group,گروہ
+life.relationships,crowd,ہجوم
+life.relationships,pair of friends,دو دوست
+study.verbs_daily,give,دینا
+study.verbs_daily,take,لینا
+study.verbs_daily,make,بنانا
+study.verbs_daily,say,کہنا
+study.verbs_daily,tell,بتانا
+study.verbs_daily,sit,بیٹھنا
+study.verbs_daily,stand,کھڑا ہونا
+study.verbs_daily,live,رہنا
+study.verbs_daily,find,ڈھونڈنا
+study.verbs_daily,lose,کھونا
+study.verbs_daily,keep,رکھنا
+study.verbs_daily,bring,لانا
+study.verbs_daily,show,دکھانا
+study.verbs_daily,call,بلانا
+study.verbs_daily,try,کوشش کرنا
+study.verbs_daily,use,استعمال کرنا
+study.verbs_daily,change,بدلنا
+study.verbs_daily,build,تعمیر کرنا
+study.verbs_daily,break,توڑنا
+study.verbs_daily,fix,ٹھیک کرنا
+study.verbs_daily,cut,کاٹنا کام
+study.verbs_daily,wash,دھونا
+study.verbs_daily,cook meal,کھانا تیار کرنا
+study.verbs_daily,eat,کھانا
+study.verbs_daily,drink,پینا
+study.verbs_daily,sleep,سونا
+study.verbs_daily,wake up,جاگنا
+study.verbs_daily,wear,پہننا
+study.verbs_daily,open,کھولنا
+study.verbs_daily,close,بند کرنا
+study.verbs_daily,buy,خریدنا دکان سے
+study.verbs_daily,pay for,قیمت چکانا
+study.verbs_daily,meet,ملنا
+study.verbs_daily,visit,ملنے جانا
+study.verbs_daily,invite,دعوت دینا
+study.verbs_daily,thank,شکریہ کہنا
+study.verbs_daily,love,محبت کرنا
+study.verbs_daily,smile,مسکرانا
+study.verbs_daily,cry,رونا
+study.verbs_daily,shout,چلانا آواز
+study.verbs_daily,whisper,سرگوشی کرنا
+study.verbs_daily,teach,سکھانا
+study.verbs_daily,count,گننا
+study.verbs_daily,draw,تصویر بنانا
+study.verbs_daily,sweep,جھاڑو دینا
+study.verbs_daily,pray,نماز پڑھنا
+study.verbs_daily,rest,آرام کرنا
+study.verbs_daily,born,پیدا ہونا
+study.verbs_daily,grow up,بڑا ہونا
+study.verbs_daily,die,مرنا
+life.produce,grape,انگور
+life.produce,apple,سیب
+life.produce,banana,کیلا
+life.produce,mango,آم
+life.produce,watermelon,تربوز
+life.produce,melon,خربوزہ
+life.produce,pear,ناشپاتی
+life.produce,peach,آڑو
+life.produce,plum,آلو بخارا
+life.produce,fig,انجیر
+life.produce,pomegranate,انار
+life.produce,strawberry,اسٹرابیری
+life.produce,guava,امرود
+life.produce,papaya,پپیتا
+life.produce,tomato,ٹماٹر
+life.produce,potato,آلو
+life.produce,eggplant,بینگن
+life.produce,cauliflower,پھول گوبھی
+life.produce,cabbage,بند گوبھی
+life.produce,peas,مٹر
+life.produce,beans,پھلیاں
+life.produce,okra,بھنڈی
+life.produce,radish,مولی
+life.produce,beetroot,چقندر
+life.produce,pumpkin,کدو
+life.produce,lettuce,سلاد پتہ
+life.produce,coriander,دھنیا
+life.produce,parsley,اجمود
+life.produce,mint,پودینہ
+life.produce,green chili,ہری مرچ
+life.spices_grains,oil,تیل
+life.spices_grains,salt,نمک
+life.spices_grains,black pepper,کالی مرچ
+life.spices_grains,cumin,زیرہ
+life.spices_grains,turmeric,ہلدی
+life.spices_grains,cinnamon,دار چینی
+life.spices_grains,cardamom,الائچی
+life.spices_grains,clove,لونگ
+life.spices_grains,vinegar,سرکہ
+life.spices_grains,lentils,دال
+life.spices_grains,chickpeas,چنا
+life.spices_grains,oats,جئی
+life.spices_grains,semolina,سوجی
+life.spices_grains,yeast,خمیر
+life.spices_grains,baking powder,بیکنگ پاؤڈر
+life.spices_grains,sesame,تل
+life.spices_grains,saffron spice,زعفران
+life.spices_grains,ginger root,ادرک
+life.spices_grains,garlic clove,لہسن کی کلی
+life.spices_grains,cooking oil,کھانا پکانے کا تیل
+life.clothing,shirt,قمیض
+life.clothing,trousers,پتلون
+life.clothing,dress,لباس
+life.clothing,skirt,اسکرٹ
+life.clothing,coat,کوٹ
+life.clothing,sweater,سویٹر
+life.clothing,belt,پٹکا
+life.clothing,socks,جرابیں
+life.clothing,shoes,جوتے
+life.clothing,sandals,چپل
+life.clothing,boots,لمبے جوتے
+life.clothing,pocket,جیب
+life.clothing,button,بٹن
+life.clothing,zipper,زپ
+life.clothing,sleeve,آستین
+life.clothing,collar,کالر
+life.clothing,pajamas,پاجامہ
+life.clothing,traditional dress,روایتی لباس
+life.clothing,headscarf,سر کا اسکارف
+life.clothing,turban,پگڑی
+life.clothing,cap,ٹوپی کیپ
+life.clothing,raincoat,برساتی
+life.clothing,gloves clothing,سردی کے دستانے
+life.clothing,umbrella,چھتری
+life.clothing,uniform clothing,اسکول کی وردی
+home.furniture,sofa bed,صوفہ کم بیڈ
+home.furniture,bunk bed,دو منزلہ پلنگ
+home.furniture,dressing table,سنگھار میز
+home.furniture,wall shelf,دیوار کی شیلف
+home.furniture,office chair,دفتری کرسی
+home.furniture,folding chair,تہ ہونے والی کرسی
+home.furniture,chest,صندوق
+home.furniture,screen divider,پارٹیشن
+home.house_rooms,dining room,کھانے کا کمرہ
+home.house_rooms,children's room,بچوں کا کمرہ
+home.house_rooms,prayer room,نماز کا کمرہ
+home.house_rooms,terrace,کھلی چھت
+home.house_rooms,porch,برآمدہ
+home.house_rooms,courtyard,اندرونی صحن
+home.house_rooms,pantry,باورچی خانے کا ذخیرہ
+home.house_rooms,stairs,زینے
+home.house_rooms,chimney,چمنی
+home.house_rooms,fence,باڑ
+home.tools_repair,paint,رنگ روغن
+home.tools_repair,paint roller,پینٹ رولر
+home.tools_repair,wire,تار دھات کا
+home.tools_repair,pipe,پائپ
+home.tools_repair,tap,نل
+home.tools_repair,leak,رساؤ
+home.tools_repair,crack,دراڑ
+home.tools_repair,hole,سوراخ
+home.tools_repair,tool,اوزار
+home.tools_repair,measure,ناپنا
+home.tools_repair,tighten,کسنا
+home.tools_repair,loosen,ڈھیلا کرنا
+home.tools_repair,paint wall,دیوار رنگنا
+home.electronics,earphones,ایئر فون
+home.electronics,microphone,مائیکروفون
+home.electronics,webcam,ویب کیم
+home.electronics,hard drive,ہارڈ ڈسک
+home.electronics,wifi,وائی فائی
+home.electronics,bluetooth,بلوٹوتھ
+home.electronics,touch screen,ٹچ اسکرین
+home.electronics,fan,پنکھا
+home.electronics,air conditioner,ایئر کنڈیشنر
+home.electronics,heater,ہیٹر
+home.electronics,refrigerator,فرج
+home.electronics,microwave,مائیکروویو
+home.electronics,vacuum cleaner,ویکیوم کلینر
+home.electronics,water heater,گیزر
+home.electronics,electric kettle,برقی کیتلی
+home.electronics,remote battery,ریموٹ کا سیل
+home.electronics,power cut,بجلی جانا
+home.electronics,turn on,چالو کرنا
+home.electronics,turn off,بند کرنا بجلی
+home.electronics,charge,چارج کرنا
+home.electronics,plug in,پلگ لگانا
+life.drinks,cup of tea,ایک پیالی چائے
+life.drinks,cup of water,ایک گلاس پانی
+life.drinks,glass,گلاس
+life.drinks,bottle,بوتل
+life.drinks,jug,جگ
+life.drinks,straw,اسٹرا
+life.drinks,sugar in tea,چائے میں چینی
+life.drinks,black tea,کالی چائے
+life.drinks,spiced tea,مسالہ چائے
+life.drinks,sweet drink,میٹھا مشروب
+life.drinks,sip,چسکی لینا
+life.drinks,quench thirst,پیاس بجھانا
+life.drinks,pour water,پانی ڈالنا
+life.drinks,boiled water,ابلا ہوا پانی
+life.dairy_bakery,paneer,پنیر دیسی
+life.dairy_bakery,naan,نان
+life.dairy_bakery,roti,روٹی توے کی
+life.dairy_bakery,paratha,پراٹھا
+life.dairy_bakery,sandwich,سینڈوچ
+life.dairy_bakery,pizza,پیزا
+life.dairy_bakery,cereal,اناج کا ناشتہ
+life.dairy_bakery,omelette,آملیٹ
+life.dairy_bakery,boiled egg,ابلا ہوا انڈا
+life.dairy_bakery,fried egg,تلا ہوا انڈا
+life.dairy_bakery,whipped cream,پھینٹی ہوئی ملائی
+life.dairy_bakery,loaf,ڈبل روٹی کا بڑا ٹکڑا
+life.dairy_bakery,crumb,چورا
+life.dairy_bakery,crust,پپڑی
+life.meat_fish,rice and chicken,چاول اور مرغی
+life.meat_fish,fish curry,مچھلی کا سالن
+life.meat_fish,chicken breast,مرغی کا سینہ
+life.meat_fish,goat meat,بکری کا گوشت
+life.meat_fish,sausage,ساسیج
+life.meat_fish,fresh meat,تازہ گوشت
+life.meat_fish,fishing net,مچھلی کا جال
+life.meat_fish,fishbone,مچھلی کا کانٹا
+life.meat_fish,egg,انڈے
+life.restaurant,waitress,بیرا عورت
+life.restaurant,buffet,بوفے
+life.restaurant,fast food,فاسٹ فوڈ
+life.restaurant,café,کیفے
+life.restaurant,canteen,کینٹین
+life.restaurant,sweet dish,میٹھا پکوان
+life.restaurant,spicy food,تیز مسالے والا کھانا
+life.restaurant,not spicy,کم مرچ والا
+life.restaurant,water please,پانی دیجیے
+life.restaurant,the bill please,براہِ کرم بل دیجیے
+life.restaurant,enjoy your meal,نوشِ جاں فرمائیے
+life.restaurant,I am vegetarian,میں سبزی خور ہوں
+life.restaurant,salt shaker,نمک دان
+life.restaurant,tray,طشت
+life.personal_care,shaving,حجامت بنانا
+life.personal_care,brushing teeth,دانت صاف کرنا
+life.personal_care,washing hair,بال دھونا
+life.personal_care,trimming nails,ناخن تراشنا
+life.personal_care,combing hair,کنگھی کرنا
+life.personal_care,ablution,وضو
+life.personal_care,bathroom mirror,غسل خانے کا شیشہ
+life.personal_care,bath towel,نہانے کا تولیہ
+life.personal_care,hair dryer,ہیئر ڈرائر
+life.personal_care,cream,کریم
+life.personal_care,henna,مہندی
+life.personal_care,kohl,کاجل
+life.personal_care,oil massage,تیل کی مالش
+life.medical,sick,بیمار
+life.medical,sore throat,گلے میں خراش
+life.medical,runny nose,بہتی ناک
+life.medical,sneeze,چھینکنا
+life.medical,dizzy,چکر آنا
+life.medical,vomit,قے کرنا
+life.medical,diarrhea,اسہال
+life.medical,rash,دانے
+life.medical,swelling,سوجن
+life.medical,X-ray,ایکس رے
+life.medical,vaccination,ٹیکہ کاری
+life.medical,eye drops,آنکھوں کے قطرے
+life.medical,cough syrup,کھانسی کا شربت
+life.medical,painkiller,درد کی دوا
+life.medical,ointment,مرہم
+life.medical,wheelchair,پہیے دار کرسی
+life.medical,crutches,بیساکھیاں
+life.medical,health,صحت
+life.medical,rest,آرام
+life.shopping,bargain,مول تول
+life.shopping,sale,سیل
+life.shopping,brand,برانڈ
+life.shopping,label,لیبل
+life.shopping,fresh,تازہ
+life.shopping,packet,پیکٹ
+life.shopping,weigh,تولنا
+life.shopping,scale shop,دکان کا ترازو
+life.shopping,try on,پہن کر دیکھنا
+life.shopping,fitting room,ٹرائل روم
+life.shopping,return,واپس کرنا
+life.shopping,refund,رقم کی واپسی
+life.shopping,online shopping,آن لائن خریداری
+life.shopping,delivery,ڈیلیوری
+life.shopping,order online,آن لائن آرڈر کرنا
+life.shopping,shopping mall,شاپنگ مال
+life.shopping,grocery store,پرچون کی دکان
+life.hobbies,reading books,کتابیں پڑھنا
+life.hobbies,painting pictures,تصویریں بنانا
+life.hobbies,taking photos,تصویریں کھینچنا
+life.hobbies,growing plants,پودے اگانا
+life.hobbies,bird watching,پرندوں کا مشاہدہ
+life.hobbies,walking in the park,باغ میں ٹہلنا
+life.hobbies,board game,بورڈ گیم
+life.hobbies,carrom,کیرم
+life.hobbies,ludo,لوڈو
+life.hobbies,jigsaw,جگ سا
+life.hobbies,embroidery,کڑھائی
+life.hobbies,pottery,مٹی کے برتن بنانا
+life.hobbies,woodwork,لکڑی کا کام
+life.hobbies,storytelling,کہانی سنانا
+life.hobbies,learning languages,زبانیں سیکھنا
+life.hobbies,memorizing,زبانی یاد کرنا
+life.hobbies,exploring,کھوج لگانا
