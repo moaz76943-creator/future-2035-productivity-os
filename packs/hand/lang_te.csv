@@ -1,0 +1,1812 @@
+branch,en,te
+home.furniture,chair,కుర్చీ
+home.furniture,table,బల్ల
+home.furniture,sofa,సోఫా
+home.furniture,bed,మంచం
+home.furniture,wardrobe,బీరువా
+home.furniture,bookshelf,పుస్తకాల అర
+home.furniture,desk,రాసే బల్ల
+home.furniture,drawer,సొరుగు
+home.furniture,stool,పీట
+home.furniture,armchair,చేతుల కుర్చీ
+home.furniture,cabinet,అల్మారా
+home.furniture,shelf,అర
+home.furniture,dining table,భోజనం బల్ల
+home.furniture,coffee table,మధ్య బల్ల
+home.furniture,mirror,అద్దం
+home.furniture,carpet,తివాచీ
+home.furniture,curtain,తెర
+home.furniture,cushion,తలగడ
+home.furniture,bench,పొడవైన బల్ల
+home.furniture,cupboard,వంటగది అర
+home.furniture,crib,ఊయల
+home.furniture,hanger,బట్టల హ్యాంగర్
+home.furniture,shoe rack,చెప్పుల స్టాండ్
+home.furniture,nightstand,పడక పక్క బల్ల
+home.house_rooms,living room,హాలు గది
+home.house_rooms,bedroom,పడకగది
+home.house_rooms,kitchen,వంటగది
+home.house_rooms,bathroom,స్నానాల గది
+home.house_rooms,toilet,మరుగుదొడ్డి
+home.house_rooms,hall,సభా మందిరం
+home.house_rooms,balcony,బాల్కనీ
+home.house_rooms,garage,వాహనాల షెడ్డు
+home.house_rooms,attic,అటకగది
+home.house_rooms,basement,నేలమాళిగ
+home.house_rooms,roof,పైకప్పు
+home.house_rooms,corridor,నడవ
+home.house_rooms,staircase,మెట్లు
+home.house_rooms,yard,ముంగిలి
+home.house_rooms,garden,తోట
+home.house_rooms,guest room,అతిథుల గది
+home.house_rooms,study room,చదువుకునే గది
+home.house_rooms,storeroom,సామాను గది
+home.house_rooms,laundry room,బట్టలుతికే గది
+home.house_rooms,entrance,ప్రవేశ ద్వారం
+home.house_rooms,ceiling,సీలింగ్
+home.house_rooms,floor,నేల
+home.house_rooms,wall,గోడ
+home.house_rooms,window sill,కిటికీ అంచు
+home.tools_repair,hammer,సుత్తి
+home.tools_repair,screwdriver,స్క్రూడ్రైవర్
+home.tools_repair,wrench,రెంచి
+home.tools_repair,pliers,కటింగ్ ప్లైయర్
+home.tools_repair,saw,రంపం
+home.tools_repair,drill,డ్రిల్
+home.tools_repair,nail,మేకు
+home.tools_repair,screw,స్క్రూ
+home.tools_repair,bolt,బోల్టు
+home.tools_repair,nut,నట్టు
+home.tools_repair,ladder,నిచ్చెన
+home.tools_repair,toolbox,పనిముట్ల పెట్టె
+home.tools_repair,tape measure,కొలత టేపు
+home.tools_repair,glue,జిగురు
+home.tools_repair,paintbrush,రంగుల కుంచె
+home.tools_repair,sandpaper,అరగదీసే కాగితం
+home.tools_repair,spirit level,నీటిమట్టం
+home.tools_repair,flashlight,టార్చి
+home.tools_repair,extension cord,పొడిగింపు తీగ
+home.tools_repair,spanner,స్పానర్
+home.tools_repair,chisel,ఉలి
+home.tools_repair,shovel,పార
+home.tools_repair,rope,తాడు
+home.tools_repair,repair,మరమ్మతు
+home.electronics,television,టెలివిజన్
+home.electronics,remote control,రిమోట్
+home.electronics,computer,కంప్యూటర్
+home.electronics,laptop,ల్యాప్‌టాప్
+home.electronics,tablet,టాబ్లెట్
+home.electronics,mobile phone,చరవాణి
+home.electronics,charger,ఛార్జర్
+home.electronics,battery,బ్యాటరీ
+home.electronics,headset,హెడ్‌సెట్
+home.electronics,keyboard,కీబోర్డు
+home.electronics,computer mouse,మౌస్
+home.electronics,monitor,మానిటర్
+home.electronics,printer,ప్రింటర్
+home.electronics,camera,కెమెరా
+home.electronics,router,రౌటర్
+home.electronics,cable,కేబుల్
+home.electronics,plug,ప్లగ్గు
+home.electronics,socket,సాకెట్
+home.electronics,switch,స్విచ్చి
+home.electronics,power bank,పవర్ బ్యాంక్
+home.electronics,speaker,స్పీకర్
+home.electronics,display,తెర ప్రదర్శన
+home.electronics,flash drive,పెన్ డ్రైవ్
+home.electronics,smart watch,స్మార్ట్ గడియారం
+home.bedding_laundry,pillow,దిండు
+home.bedding_laundry,blanket,దుప్పటి
+home.bedding_laundry,bed sheet,పరుపు దుప్పటి
+home.bedding_laundry,mattress,పరుపు
+home.bedding_laundry,quilt,రజాయి
+home.bedding_laundry,pillowcase,దిండు గలీబు
+home.bedding_laundry,duvet,పల్చని రజాయి
+home.bedding_laundry,detergent,బట్టల సబ్బు పొడి
+home.bedding_laundry,washing machine,బట్టలుతికే యంత్రం
+home.bedding_laundry,clothesline,బట్టలు ఆరేసే తీగ
+home.bedding_laundry,clothes peg,బట్టల క్లిప్పు
+home.bedding_laundry,iron,ఇస్త్రీ పెట్టె
+home.bedding_laundry,ironing board,ఇస్త్రీ బల్ల
+home.bedding_laundry,laundry basket,మురికి బట్టల బుట్ట
+home.bedding_laundry,fabric softener,బట్టలను మెత్తబరిచే ద్రవం
+home.bedding_laundry,stain,మరక
+home.bedding_laundry,dryer,బట్టలు ఆరబెట్టే యంత్రం
+home.bedding_laundry,folded clothes,మడిచిన బట్టలు
+home.bedding_laundry,bed cover,పడక కప్పు
+home.bedding_laundry,prayer mat,నమాజు చాప
+home.cooking_tools,pot,పాత్ర
+home.cooking_tools,pan,మూకుడు
+home.cooking_tools,frying pan,పెనం
+home.cooking_tools,kettle,కెటిల్
+home.cooking_tools,ladle,గరిటె
+home.cooking_tools,spatula,అట్లకాడ
+home.cooking_tools,whisk,చిలికే కవ్వం
+home.cooking_tools,grater,తురుము పీట
+home.cooking_tools,colander,వడకట్టే జల్లెడ
+home.cooking_tools,cutting board,కూరగాయలు తరిగే పీట
+home.cooking_tools,rolling pin,అప్పడాల కర్ర
+home.cooking_tools,measuring cup,కొలత గ్లాసు
+home.cooking_tools,pressure cooker,ప్రెషర్ కుక్కర్
+home.cooking_tools,teapot,టీ పాత్ర
+home.cooking_tools,tongs,పట్టకారు
+home.cooking_tools,peeler,తొక్క తీసే సాధనం
+home.cooking_tools,baking tray,బేకింగ్ ట్రే
+home.cooking_tools,lid,మూత
+home.cooking_tools,mortar and pestle,రోలు రోకలి
+home.cooking_tools,oven mitt,ఓవెన్ చేతి తొడుగు
+home.cooking_tools,blender,మిక్సీ
+home.cooking_tools,strainer,చిన్న జల్లెడ
+home.cooking_tools,apron,వంట ఆప్రాన్
+home.doors_windows,door,తలుపు
+home.doors_windows,window,కిటికీ
+home.doors_windows,handle,పిడి
+home.doors_windows,lock,తాళం
+home.doors_windows,key,తాళం చెవి
+home.doors_windows,doorbell,తలుపు గంట
+home.doors_windows,hinge,బందు
+home.doors_windows,gate,ప్రవేశ గేటు
+home.doors_windows,glass,గాజు పలక
+home.doors_windows,curtain rod,తెర కడ్డీ
+home.doors_windows,shutter,కిటికీ రెక్క
+home.doors_windows,doorway,గడప
+home.doors_windows,frame,చట్రం
+home.doors_windows,screen door,జాలీ తలుపు
+home.doors_windows,blinds,కిటికీ తెరలు
+home.doors_windows,peephole,తలుపు రంధ్రం
+home.doors_windows,latch,గడియ
+home.doors_windows,knock,తలుపు తట్టడం
+home.decor_light,lamp,దీపం
+home.decor_light,light bulb,బల్బు
+home.decor_light,chandelier,షాండిలియర్
+home.decor_light,candle,కొవ్వొత్తి
+home.decor_light,vase,పూల కుండీ
+home.decor_light,picture frame,చిత్రపటం చట్రం
+home.decor_light,painting,చిత్రం
+home.decor_light,wallpaper,గోడ కాగితం
+home.decor_light,clock,గోడ గడియారం
+home.decor_light,rug,చిన్న తివాచీ
+home.decor_light,flower pot,పూల తొట్టి
+home.decor_light,night light,రాత్రి దీపం
+home.decor_light,lantern,లాంతరు
+home.decor_light,shade,దీపం కవచం
+home.decor_light,ornament,అలంకరణ వస్తువు
+home.decor_light,sunlight,ఎండ
+home.decor_light,shadow,నీడ
+home.decor_light,bright,ప్రకాశవంతమైన
+home.decor_light,dim,మసకగా ఉన్న
+life.drinks,water,నీరు
+life.drinks,juice,రసం
+life.drinks,tea,తేనీరు
+life.drinks,coffee,కాఫీ
+life.drinks,milk,పాలు
+life.drinks,lemonade,నిమ్మరసం
+life.drinks,orange juice,నారింజ రసం
+life.drinks,apple juice,ఆపిల్ రసం
+life.drinks,mineral water,ఖనిజ జలం
+life.drinks,sparkling water,సోడా
+life.drinks,soda,శీతల పానీయం
+life.drinks,smoothie,స్మూతీ
+life.drinks,milkshake,మిల్క్ షేక్
+life.drinks,green tea,గ్రీన్ టీ
+life.drinks,mint tea,పుదీనా టీ
+life.drinks,hot chocolate,వేడి చాక్లెట్
+life.drinks,buttermilk,మజ్జిగ
+life.drinks,yogurt drink,పెరుగు పానీయం
+life.drinks,coconut water,కొబ్బరి నీళ్లు
+life.drinks,pomegranate juice,దానిమ్మ రసం
+life.drinks,carrot juice,క్యారెట్ రసం
+life.drinks,ice,మంచు ముక్క
+life.drinks,cold drink,చల్లని పానీయం
+life.drinks,hot drink,వేడి పానీయం
+life.drinks,thirsty,దాహం
+life.dairy_bakery,bread,రొట్టె
+life.dairy_bakery,butter,వెన్న
+life.dairy_bakery,cheese,జున్ను
+life.dairy_bakery,yogurt,పెరుగు
+life.dairy_bakery,cream,మీగడ
+life.dairy_bakery,cake,కేకు
+life.dairy_bakery,biscuit,బిస్కెట్టు
+life.dairy_bakery,toast,కాల్చిన రొట్టె
+life.dairy_bakery,bun,బన్ను
+life.dairy_bakery,croissant,క్రొయసాన్
+life.dairy_bakery,flour,పిండి
+life.dairy_bakery,dough,కలిపిన పిండి
+life.dairy_bakery,bakery,బేకరీ
+life.dairy_bakery,pie,పై
+life.dairy_bakery,muffin,మఫిన్
+life.dairy_bakery,baguette,బాగెట్
+life.dairy_bakery,flatbread,చపాతీ
+life.dairy_bakery,fresh cheese,తాజా జున్ను
+life.dairy_bakery,ghee,నెయ్యి
+life.dairy_bakery,cream cheese,క్రీమ్ చీజ్
+life.dairy_bakery,sliced bread,ముక్కలుగా కోసిన రొట్టె
+life.dairy_bakery,whole wheat bread,గోధుమ రొట్టె
+life.dairy_bakery,egg,గుడ్డు
+life.dairy_bakery,baked,కాల్చిన
+life.meat_fish,chicken,కోడి మాంసం
+life.meat_fish,beef,గొడ్డు మాంసం
+life.meat_fish,lamb,గొర్రె పిల్ల మాంసం
+life.meat_fish,mutton,మేక మాంసం
+life.meat_fish,fish,చేప
+life.meat_fish,shrimp,రొయ్య
+life.meat_fish,tuna,ట్యూనా
+life.meat_fish,salmon,సాల్మన్
+life.meat_fish,minced meat,కీమా
+life.meat_fish,meatball,మాంసం ఉండలు
+life.meat_fish,kebab,కబాబ్
+life.meat_fish,grilled chicken,కాల్చిన కోడి
+life.meat_fish,roast,వేయించిన మాంసం
+life.meat_fish,steak,స్టేక్
+life.meat_fish,liver,కాలేయం
+life.meat_fish,turkey,టర్కీ కోడి
+life.meat_fish,sardine,సార్డిన్ చేప
+life.meat_fish,crab,పీత
+life.meat_fish,fish fillet,చేప ముక్క
+life.meat_fish,bone broth,ఎముకల పులుసు
+life.meat_fish,halal meat,హలాల్ మాంసం
+life.meat_fish,fresh fish,తాజా చేప
+life.meat_fish,frozen meat,గడ్డకట్టిన మాంసం
+life.meat_fish,butcher,మాంసం అమ్మేవాడు
+life.sweets_snacks,chocolate,చాక్లెట్
+life.sweets_snacks,candy,మిఠాయి
+life.sweets_snacks,ice cream,ఐస్ క్రీమ్
+life.sweets_snacks,cookie,కుకీ
+life.sweets_snacks,chips,చిప్స్
+life.sweets_snacks,popcorn,పాప్‌కార్న్
+life.sweets_snacks,nuts,గింజలు
+life.sweets_snacks,almond,బాదం
+life.sweets_snacks,peanut,వేరుశనగ
+life.sweets_snacks,cashew,జీడిపప్పు
+life.sweets_snacks,raisin,ఎండు ద్రాక్ష
+life.sweets_snacks,dates,ఖర్జూరం
+life.sweets_snacks,honey,తేనె
+life.sweets_snacks,jam,జామ్
+life.sweets_snacks,pudding,పుడ్డింగ్
+life.sweets_snacks,sweet,తీపి పదార్థం
+life.sweets_snacks,baklava,బక్లావా
+life.sweets_snacks,donut,డోనట్
+life.sweets_snacks,dried fruit,ఎండిన పండ్లు
+life.sweets_snacks,granola,గ్రానోలా
+life.sweets_snacks,pancake,పాన్‌కేక్
+life.sweets_snacks,snack,చిరుతిండి
+life.sweets_snacks,sugar,చక్కెర
+life.sweets_snacks,sweetness,తీపిదనం
+life.sweets_snacks,dessert,డెజర్ట్
+life.cooking_methods,boil,మరిగించడం
+life.cooking_methods,fry,వేయించడం
+life.cooking_methods,bake,కాల్చడం
+life.cooking_methods,grill,నిప్పుమీద కాల్చడం
+life.cooking_methods,steam,ఆవిరిపై ఉడికించడం
+life.cooking_methods,roast,దోరగా వేయించడం
+life.cooking_methods,stir,కలియబెట్టడం
+life.cooking_methods,chop,తరగడం
+life.cooking_methods,slice,ముక్కలుగా కోయడం
+life.cooking_methods,peel,తొక్క తీయడం
+life.cooking_methods,mix,కలపడం
+life.cooking_methods,knead,పిసకడం
+life.cooking_methods,pour,పోయడం
+life.cooking_methods,season,పోపు వేయడం
+life.cooking_methods,wash vegetables,కూరగాయలు కడగడం
+life.cooking_methods,cook,వండడం
+life.cooking_methods,heat,వేడి చేయడం
+life.cooking_methods,cool down,చల్లారడం
+life.cooking_methods,taste,రుచి చూడడం
+life.cooking_methods,serve,వడ్డించడం
+life.cooking_methods,stew,మెల్లగా ఉడికించడం
+life.cooking_methods,sprinkle,చల్లడం
+life.cooking_methods,cut into cubes,చతురస్రాకారంలో కోయడం
+life.cooking_methods,cooked,వండిన
+life.restaurant,restaurant,హోటలు
+life.restaurant,menu,భోజన పట్టిక
+life.restaurant,waiter,వడ్డించేవాడు
+life.restaurant,bill,బిల్లు
+life.restaurant,table for two,ఇద్దరి బల్ల
+life.restaurant,order,ఆర్డరు
+life.restaurant,breakfast,ఉదయం అల్పాహారం
+life.restaurant,lunch,మధ్యాహ్న భోజనం
+life.restaurant,dinner,రాత్రి భోజనం
+life.restaurant,starter,ప్రారంభ వంటకం
+life.restaurant,main course,ప్రధాన వంటకం
+life.restaurant,tip,బహుమతి సొమ్ము
+life.restaurant,napkin,నాప్కిన్
+life.restaurant,plate,పళ్లెం
+life.restaurant,fork,ముల్లు చెంచా
+life.restaurant,spoon,చెంచా
+life.restaurant,knife,కత్తి
+life.restaurant,cup,కప్పు
+life.restaurant,bowl,గిన్నె
+life.restaurant,reservation,ముందస్తు బుకింగ్
+life.restaurant,delicious,రుచికరమైన
+life.restaurant,hungry,ఆకలిగా ఉన్న
+life.restaurant,full,కడుపు నిండిన
+life.restaurant,takeaway,పార్సెల్ భోజనం
+life.restaurant,chef,వంటవాడు
+life.personal_care,soap,సబ్బు
+life.personal_care,shampoo,షాంపూ
+life.personal_care,toothbrush,పళ్ల బ్రష్
+life.personal_care,toothpaste,టూత్ పేస్ట్
+life.personal_care,towel,తువ్వాలు
+life.personal_care,comb,దువ్వెన
+life.personal_care,razor,మంగలి కత్తి
+life.personal_care,perfume,అత్తరు
+life.personal_care,lotion,లోషన్
+life.personal_care,sunscreen,సన్‌స్క్రీన్
+life.personal_care,nail clipper,గోళ్లు కత్తిరించే పరికరం
+life.personal_care,tissue,టిష్యూ
+life.personal_care,deodorant,చెమట వాసన నివారిణి
+life.personal_care,hair oil,తలనూనె
+life.personal_care,cotton,దూది
+life.personal_care,mouthwash,నోరు పుక్కిలించే ద్రవం
+life.personal_care,miswak,మిస్వాక్
+life.personal_care,face wash,ముఖం కడిగే ద్రవం
+life.personal_care,hand wash,చేతులు కడిగే సబ్బు
+life.personal_care,bath,స్నానం
+life.personal_care,haircut,జుట్టు కత్తిరింపు
+life.personal_care,beard,గడ్డం
+life.personal_care,clean hands,శుభ్రమైన చేతులు
+life.personal_care,hygiene,పరిశుభ్రత
+life.personal_care,mirror,స్నానాల గది అద్దం
+life.medical,medicine,మందు
+life.medical,tablet,మాత్ర
+life.medical,syrup,మందు సిరప్
+life.medical,injection,ఇంజెక్షన్
+life.medical,bandage,కట్టు
+life.medical,thermometer,థర్మామీటర్
+life.medical,fever,జ్వరం
+life.medical,cough,దగ్గు
+life.medical,cold,జలుబు
+life.medical,headache,తలనొప్పి
+life.medical,stomachache,కడుపు నొప్పి
+life.medical,toothache,పంటి నొప్పి
+life.medical,pain,నొప్పి
+life.medical,wound,గాయం
+life.medical,first aid,ప్రథమ చికిత్స
+life.medical,ambulance,అంబులెన్స్
+life.medical,pharmacy,మందుల దుకాణం
+life.medical,nurse,నర్సు
+life.medical,dentist,దంత వైద్యుడు
+life.medical,patient,రోగి
+life.medical,prescription,మందుల చీటీ
+life.medical,surgery,శస్త్రచికిత్స
+life.medical,recovery,కోలుకోవడం
+life.medical,healthy,ఆరోగ్యవంతమైన
+life.personality,kind,దయగల
+life.personality,honest,నిజాయితీ గల
+life.personality,brave,ధైర్యవంతుడైన
+life.personality,patient,ఓపికగల
+life.personality,polite,వినయశీలి
+life.personality,generous,ఉదారుడైన
+life.personality,funny,హాస్యప్రియుడైన
+life.personality,smart,తెలివైన
+life.personality,shy,సిగ్గరి
+life.personality,lazy,బద్ధకస్తుడు
+life.personality,hardworking,కష్టపడి పనిచేసే
+life.personality,calm,ప్రశాంతమైన
+life.personality,curious,ఆసక్తిగల
+life.personality,careful,జాగ్రత్తగల
+life.personality,creative,సృజనాత్మక
+life.personality,modest,నిరాడంబరమైన
+life.personality,trustworthy,నమ్మదగిన
+life.personality,friendly,స్నేహశీలి
+life.personality,determined,దృఢ నిశ్చయం గల
+life.personality,grateful,కృతజ్ఞతగల
+life.personality,stubborn,మొండివాడు
+life.personality,responsible,బాధ్యతాయుతమైన
+life.personality,selfish,స్వార్థపరుడు
+life.personality,cheerful,ఉల్లాసంగా ఉన్న
+life.relationships,friend,స్నేహితుడు
+life.relationships,neighbor,పొరుగువాడు
+life.relationships,colleague,సహోద్యోగి
+life.relationships,classmate,సహ విద్యార్థి
+life.relationships,teacher,ఉపాధ్యాయుడు
+life.relationships,guest,అతిథి
+life.relationships,host,ఆతిథ్యం ఇచ్చేవాడు
+life.relationships,relative,బంధువు
+life.relationships,cousin,పిన్ని కొడుకు
+life.relationships,uncle,మేనమామ
+life.relationships,aunt,పిన్ని
+life.relationships,grandfather,తాతయ్య
+life.relationships,grandmother,బామ్మ
+life.relationships,nephew,మేనల్లుడు
+life.relationships,niece,మేనకోడలు
+life.relationships,twin,కవలలు
+life.relationships,husband,భర్త
+life.relationships,wife,భార్య
+life.relationships,in-laws,అత్తమామలు
+life.relationships,stranger,అపరిచితుడు
+life.relationships,community,సమాజం
+life.relationships,trust,నమ్మకం
+life.relationships,help,సహాయం
+life.relationships,visit,సందర్శన
+life.relationships,promise,వాగ్దానం
+life.shopping,shop,దుకాణం
+life.shopping,market,సంత
+life.shopping,supermarket,సూపర్ మార్కెట్
+life.shopping,price,ధర
+life.shopping,discount,రాయితీ
+life.shopping,cash,నగదు
+life.shopping,credit card,క్రెడిట్ కార్డు
+life.shopping,receipt,రసీదు
+life.shopping,basket,బుట్ట
+life.shopping,shopping cart,షాపింగ్ బండి
+life.shopping,cashier,క్యాషియర్
+life.shopping,customer,కొనుగోలుదారు
+life.shopping,seller,అమ్మకందారు
+life.shopping,buy,కొనడం
+life.shopping,sell,అమ్మడం
+life.shopping,pay,డబ్బు చెల్లించడం
+life.shopping,change,మిగిలిన చిల్లర
+life.shopping,expensive,ఖరీదైన
+life.shopping,cheap,చవకైన
+life.shopping,size,కొలత
+life.shopping,fit,సరిపోవడం
+life.shopping,bag,సంచి
+life.shopping,shopping list,కొనుగోలు జాబితా
+life.shopping,open,తెరిచి ఉన్న
+life.shopping,closed,మూసి ఉన్న
+life.hobbies,reading,చదవడం అలవాటు
+life.hobbies,drawing,బొమ్మలు గీయడం
+life.hobbies,painting,చిత్రలేఖనం
+life.hobbies,photography,ఛాయాగ్రహణం
+life.hobbies,gardening,తోటపని
+life.hobbies,cooking,వంట హాబీ
+life.hobbies,fishing,చేపలు పట్టడం
+life.hobbies,hiking,కాలినడక యాత్ర
+life.hobbies,cycling,సైకిల్ తొక్కడం
+life.hobbies,swimming,ఈత
+life.hobbies,chess,చదరంగం
+life.hobbies,puzzle,పజిల్
+life.hobbies,collecting,సేకరణ
+life.hobbies,knitting,అల్లిక
+life.hobbies,sewing,కుట్టుపని
+life.hobbies,writing,రాయడం
+life.hobbies,calligraphy,అక్షర సౌందర్యం
+life.hobbies,travel,ప్రయాణం
+life.hobbies,camping,డేరాలు వేసుకుని ఉండడం
+life.hobbies,football,ఫుట్‌బాల్
+life.hobbies,cricket,క్రికెట్
+life.hobbies,badminton,బ్యాడ్మింటన్
+life.hobbies,volunteering,స్వచ్ఛంద సేవ
+life.hobbies,learning,నేర్చుకోవడం
+life.kids_play,toy,ఆట బొమ్మ
+life.kids_play,ball,బంతి
+life.kids_play,doll,బొమ్మ పాప
+life.kids_play,puzzle piece,పజిల్ ముక్క
+life.kids_play,building blocks,దిమ్మెలు
+life.kids_play,slide,జారుడు బల్ల
+life.kids_play,swing,ఉయ్యాల
+life.kids_play,playground,ఆటస్థలం
+life.kids_play,kite,గాలిపటం
+life.kids_play,balloon,బెలూన్
+life.kids_play,crayon,రంగు పెన్సిల్
+life.kids_play,coloring book,రంగులు వేసే పుస్తకం
+life.kids_play,story,కథ
+life.kids_play,hide and seek,దాగుడు మూతలు
+life.kids_play,jump rope,తాడాట
+life.kids_play,marbles,గోళీలు
+life.kids_play,toy car,బొమ్మ కారు
+life.kids_play,sandbox,ఇసుక పెట్టె
+life.kids_play,bicycle,సైకిలు
+life.kids_play,play,ఆడడం
+life.kids_play,laugh,నవ్వడం
+life.kids_play,race,పరుగు పందెం
+life.kids_play,game,ఆట
+life.kids_play,team,జట్టు
+life.appearance,tall,పొడవైన
+life.appearance,short,పొట్టి
+life.appearance,thin,సన్నని
+life.appearance,strong,బలమైన
+life.appearance,young,యువకుడైన
+life.appearance,old,వృద్ధుడైన
+life.appearance,beautiful,అందమైన
+life.appearance,handsome,అందగాడు
+life.appearance,neat,చక్కగా ఉన్న
+life.appearance,black hair,నల్లని జుట్టు
+life.appearance,long hair,పొడవైన జుట్టు
+life.appearance,curly hair,ఉంగరాల జుట్టు
+life.appearance,brown eyes,గోధుమ రంగు కళ్లు
+life.appearance,smile,చిరునవ్వు
+life.appearance,glasses,కళ్లద్దాలు
+life.appearance,hat,టోపీ
+life.appearance,scarf,మెడ చుట్టు గుడ్డ
+life.appearance,clean clothes,శుభ్రమైన బట్టలు
+life.appearance,pale,పాలిపోయిన
+life.appearance,tanned,ఎండకు కమిలిన
+life.appearance,wrinkle,ముడత
+life.appearance,face,ముఖం
+life.appearance,height,ఎత్తు
+life.appearance,weight,బరువు
+life.senses,sight,చూపు
+life.senses,hearing,వినికిడి
+life.senses,smell,వాసన తెలిసే శక్తి
+life.senses,taste,రుచి తెలిసే శక్తి
+life.senses,touch,స్పర్శ
+life.senses,see,చూడడం
+life.senses,hear,వినడం
+life.senses,feel,అనుభవించడం
+life.senses,loud noise,పెద్ద శబ్దం
+life.senses,silence,నిశ్శబ్దం
+life.senses,sweet taste,తీపి రుచి
+life.senses,bitter,చేదు
+life.senses,salty,ఉప్పగా
+life.senses,sour taste,పులుపు రుచి
+life.senses,soft,మెత్తని
+life.senses,rough,గరుకు
+life.senses,smooth,నున్నని
+life.senses,hot,వేడి
+life.senses,cold,చలి
+life.senses,fragrant,సువాసనగల
+life.senses,bright light,కళ్లు చెదిరే వెలుతురు
+life.senses,sound,శబ్దం
+life.senses,color,రంగు
+life.senses,blurry,మసక దృష్టి
+study.subjects,mathematics,గణితం
+study.subjects,science,శాస్త్రం
+study.subjects,physics,భౌతిక శాస్త్రం
+study.subjects,chemistry,రసాయన శాస్త్రం
+study.subjects,biology,జీవ శాస్త్రం
+study.subjects,history,చరిత్ర
+study.subjects,geography,భూగోళ శాస్త్రం
+study.subjects,language,భాష
+study.subjects,literature,సాహిత్యం
+study.subjects,grammar,వ్యాకరణం
+study.subjects,art,కళ
+study.subjects,physical education,శారీరక విద్య
+study.subjects,computer science,కంప్యూటర్ శాస్త్రం
+study.subjects,economics,ఆర్థిక శాస్త్రం
+study.subjects,philosophy,తత్వశాస్త్రం
+study.subjects,psychology,మనస్తత్వ శాస్త్రం
+study.subjects,medicine,వైద్య శాస్త్రం
+study.subjects,engineering,ఇంజనీరింగ్
+study.subjects,law,న్యాయశాస్త్రం
+study.subjects,astronomy,ఖగోళ శాస్త్రం
+study.subjects,handwriting,చేతి రాత
+study.subjects,reading,చదివే తరగతి
+study.subjects,spelling,అక్షర క్రమం
+study.subjects,subject,పాఠ్యాంశం
+study.math,number,సంఖ్య
+study.math,addition,కూడిక
+study.math,subtraction,తీసివేత
+study.math,multiplication,గుణకారం
+study.math,division,భాగహారం
+study.math,fraction,భిన్నం
+study.math,decimal,దశాంశం
+study.math,percentage,శాతం
+study.math,equation,సమీకరణం
+study.math,angle,కోణం
+study.math,triangle,త్రిభుజం
+study.math,square,చతురస్రం
+study.math,circle,వృత్తం
+study.math,rectangle,దీర్ఘచతురస్రం
+study.math,line,రేఖ
+study.math,area,వైశాల్యం
+study.math,perimeter,చుట్టుకొలత
+study.math,volume,ఘనపరిమాణం
+study.math,average,సగటు
+study.math,zero,సున్నా
+study.math,even number,సరి సంఖ్య
+study.math,odd number,బేసి సంఖ్య
+study.math,total,మొత్తం
+study.math,calculate,లెక్కించడం
+study.science_lab,experiment,ప్రయోగం
+study.science_lab,microscope,సూక్ష్మదర్శిని
+study.science_lab,test tube,పరీక్ష నాళిక
+study.science_lab,beaker,బీకరు
+study.science_lab,magnet,అయస్కాంతం
+study.science_lab,atom,పరమాణువు
+study.science_lab,molecule,అణువు
+study.science_lab,energy,శక్తి
+study.science_lab,force,బలం
+study.science_lab,gravity,గురుత్వాకర్షణ
+study.science_lab,electricity,విద్యుత్తు
+study.science_lab,circuit,విద్యుత్ వలయం
+study.science_lab,temperature,ఉష్ణోగ్రత
+study.science_lab,measurement,కొలత పరిమాణం
+study.science_lab,scale,త్రాసు
+study.science_lab,result,ఫలితం
+study.science_lab,hypothesis,ఊహాత్మక సిద్ధాంతం
+study.science_lab,observation,పరిశీలన
+study.science_lab,liquid,ద్రవం
+study.science_lab,solid,ఘనం
+study.science_lab,gas,వాయువు
+study.science_lab,oxygen,ప్రాణవాయువు
+study.science_lab,cell,కణం
+study.science_lab,laboratory,ప్రయోగశాల
+study.computing,program,ప్రోగ్రామ్
+study.computing,software,సాఫ్ట్‌వేర్
+study.computing,hardware,హార్డ్‌వేర్
+study.computing,file,ఫైలు
+study.computing,folder,ఫోల్డరు
+study.computing,password,పాస్‌వర్డ్
+study.computing,internet,ఇంటర్నెట్
+study.computing,website,వెబ్‌సైట్
+study.computing,email,ఈమెయిల్
+study.computing,download,డౌన్‌లోడ్
+study.computing,upload,అప్‌లోడ్
+study.computing,search,వెతుకులాట
+study.computing,click,నొక్కడం
+study.computing,data,సమాచారం
+study.computing,code,కోడ్
+study.computing,application,యాప్
+study.computing,network,నెట్‌వర్క్
+study.computing,virus,వైరస్
+study.computing,backup,బ్యాకప్
+study.computing,update,నవీకరణ
+study.computing,account,ఖాతా
+study.computing,link,లింకు
+study.computing,save,భద్రపరచడం
+study.computing,delete,తొలగించడం
+study.phone_comm,phone call,ఫోన్ కాల్
+study.phone_comm,message,సందేశం
+study.phone_comm,text message,వచన సందేశం
+study.phone_comm,contact,సంప్రదింపు
+study.phone_comm,phone number,ఫోన్ నంబరు
+study.phone_comm,signal,సంకేతం
+study.phone_comm,voicemail,వాయిస్ మెయిల్
+study.phone_comm,video call,వీడియో కాల్
+study.phone_comm,ring,గంట మోగడం
+study.phone_comm,answer the phone,ఫోన్ ఎత్తడం
+study.phone_comm,hang up,ఫోన్ పెట్టేయడం
+study.phone_comm,busy line,బిజీ లైను
+study.phone_comm,wrong number,తప్పు నంబరు
+study.phone_comm,speak slowly,నెమ్మదిగా మాట్లాడండి
+study.phone_comm,repeat please,దయచేసి మళ్లీ చెప్పండి
+study.phone_comm,call back,తిరిగి ఫోన్ చేయడం
+study.phone_comm,leave a message,సందేశం వదిలివెళ్లడం
+study.phone_comm,send,పంపడం
+study.phone_comm,receive,అందుకోవడం
+study.phone_comm,attachment,జతపరచిన ఫైలు
+study.phone_comm,reply,బదులివ్వడం
+study.phone_comm,forward,ముందుకు పంపడం
+study.phone_comm,notification,నోటిఫికేషన్
+study.phone_comm,online,ఆన్‌లైన్
+study.adverbs,always,ఎల్లప్పుడూ
+study.adverbs,never,ఎన్నడూ కాదు
+study.adverbs,sometimes,అప్పుడప్పుడు
+study.adverbs,often,తరచుగా
+study.adverbs,usually,సాధారణంగా
+study.adverbs,rarely,అరుదుగా
+study.adverbs,now,ఇప్పుడు
+study.adverbs,soon,త్వరలో
+study.adverbs,already,ఇప్పటికే
+study.adverbs,yet,ఇంకా
+study.adverbs,again,మళ్లీ
+study.adverbs,together,కలిసి
+study.adverbs,quickly,వేగంగా
+study.adverbs,slowly,నెమ్మదిగా
+study.adverbs,carefully,జాగ్రత్తగా
+study.adverbs,well,బాగా
+study.adverbs,very,చాలా
+study.adverbs,too,మరీ ఎక్కువగా
+study.adverbs,almost,దాదాపు
+study.adverbs,only,మాత్రమే
+study.adverbs,here,ఇక్కడ
+study.adverbs,there,అక్కడ
+study.adverbs,everywhere,అన్ని చోట్ల
+study.adverbs,today,ఈ రోజు
+study.adverbs,tomorrow,రేపు
+study.adverbs,yesterday,నిన్న
+study.prepositions,in,లోపల
+study.prepositions,on,మీద
+study.prepositions,under,కింద
+study.prepositions,above,పైన
+study.prepositions,between,మధ్య
+study.prepositions,behind,వెనుక
+study.prepositions,in front of,ముందు
+study.prepositions,next to,పక్కన
+study.prepositions,near,దగ్గరలో
+study.prepositions,inside,లోపలి వైపు
+study.prepositions,outside,బయట
+study.prepositions,with,తో
+study.prepositions,without,లేకుండా
+study.prepositions,from,నుండి
+study.prepositions,to,వరకు
+study.prepositions,for,కోసం
+study.prepositions,about,గురించి
+study.prepositions,before,పూర్వం
+study.prepositions,after,తర్వాత
+study.prepositions,during,సమయంలో
+study.prepositions,until,వరకూ
+study.prepositions,across,అడ్డంగా
+study.prepositions,through,గుండా
+study.prepositions,towards,వైపు
+study.prepositions,around,చుట్టూ
+study.verbs_motion,go,వెళ్లడం
+study.verbs_motion,come,రావడం
+study.verbs_motion,walk,నడవడం
+study.verbs_motion,run,పరుగెత్తడం
+study.verbs_motion,jump,దూకడం
+study.verbs_motion,climb,ఎక్కడం
+study.verbs_motion,enter,ప్రవేశించడం
+study.verbs_motion,leave,బయలుదేరడం
+study.verbs_motion,arrive,చేరుకోవడం
+study.verbs_motion,return,తిరిగి రావడం
+study.verbs_motion,turn,మలుపు తిరగడం
+study.verbs_motion,stop,ఆగడం
+study.verbs_motion,follow,వెంబడించడం
+study.verbs_motion,go across,దాటి వెళ్లడం
+study.verbs_motion,fall,పడిపోవడం
+study.verbs_motion,rise,పైకి లేవడం
+study.verbs_motion,move,కదలడం
+study.verbs_motion,travel,ప్రయాణించడం
+study.verbs_motion,fly,ఎగరడం
+study.verbs_motion,swim,ఈదడం
+study.verbs_motion,ride,స్వారీ చేయడం
+study.verbs_motion,drive,వాహనం నడపడం
+study.verbs_motion,carry,మోయడం
+study.verbs_motion,push,తోయడం
+study.verbs_motion,pull,లాగడం
+study.verbs_mind,think,ఆలోచించడం
+study.verbs_mind,know,తెలుసుకోవడం
+study.verbs_mind,understand,అర్థం చేసుకోవడం
+study.verbs_mind,remember,గుర్తుంచుకోవడం
+study.verbs_mind,forget,మరచిపోవడం
+study.verbs_mind,believe,నమ్మడం
+study.verbs_mind,decide,నిర్ణయించడం
+study.verbs_mind,imagine,ఊహించుకోవడం
+study.verbs_mind,learn,అభ్యసించడం
+study.verbs_mind,wonder,ఆశ్చర్యపడడం
+study.verbs_mind,guess,అంచనా వేయడం
+study.verbs_mind,doubt,అనుమానించడం
+study.verbs_mind,hope,ఆశించడం
+study.verbs_mind,want,కోరుకోవడం
+study.verbs_mind,need,అవసరం కావడం
+study.verbs_mind,like,ఇష్టపడడం
+study.verbs_mind,prefer,ప్రాధాన్యత ఇవ్వడం
+study.verbs_mind,choose,ఎంచుకోవడం
+study.verbs_mind,agree,అంగీకరించడం
+study.verbs_mind,disagree,ఒప్పుకోకపోవడం
+study.verbs_mind,focus,దృష్టి కేంద్రీకరించడం
+study.verbs_mind,notice,గమనించడం
+study.verbs_mind,realize,గ్రహించడం
+study.verbs_mind,consider,పరిగణించడం
+study.business,company,సంస్థ
+study.business,manager,నిర్వాహకుడు
+study.business,employee,ఉద్యోగి
+study.business,salary,జీతం
+study.business,contract,ఒప్పందం
+study.business,customer service,వినియోగదారు సేవ
+study.business,profit,లాభం
+study.business,price list,ధరల జాబితా
+study.business,invoice,ఇన్వాయిస్
+study.business,meeting room,సమావేశ గది
+study.business,project,ప్రాజెక్టు
+study.business,deadline,గడువు తేదీ
+study.business,budget,బడ్జెట్
+study.business,client,క్లయింటు
+study.business,partner,భాగస్వామి
+study.business,market,మార్కెట్టు
+study.business,product,ఉత్పత్తి
+study.business,service,సేవ
+study.business,report,నివేదిక
+study.business,goal,లక్ష్యం
+study.business,team leader,బృంద నాయకుడు
+study.business,interview,ముఖాముఖి
+study.business,resume,బయోడేటా
+study.business,trade,వాణిజ్యం
+study.documents,document,పత్రం
+study.documents,form,దరఖాస్తు ఫారం
+study.documents,signature,సంతకం
+study.documents,passport,పాస్‌పోర్టు
+study.documents,identity card,గుర్తింపు కార్డు
+study.documents,certificate,ధ్రువపత్రం
+study.documents,letter,లేఖ
+study.documents,envelope,కవరు
+study.documents,stamp,తపాలా బిళ్ల
+study.documents,copy,నకలు
+study.documents,original,అసలు ప్రతి
+study.documents,application form,అర్జీ పత్రం
+study.documents,address,చిరునామా
+study.documents,year of birth,పుట్టిన సంవత్సరం
+study.documents,name,పేరు
+study.documents,page,పేజీ
+study.documents,folder,ఫైళ్ల కవరు
+study.documents,paper,కాగితం
+study.documents,pen,కలం
+study.documents,print,ముద్రించడం
+study.documents,scan,స్కాన్ చేయడం
+study.documents,fill in,నింపడం
+study.documents,sign,సంతకం చేయడం
+study.documents,file,దస్త్రం
+study.media_news,news,వార్తలు
+study.media_news,newspaper,వార్తాపత్రిక
+study.media_news,magazine,పత్రిక
+study.media_news,radio,రేడియో
+study.media_news,television channel,టీవీ ఛానెల్
+study.media_news,headline,శీర్షిక
+study.media_news,article,వ్యాసం
+study.media_news,report,వార్తా నివేదిక
+study.media_news,journalist,పాత్రికేయుడు
+study.media_news,interview,ఇంటర్వ్యూ
+study.media_news,documentary,డాక్యుమెంటరీ
+study.media_news,weather forecast,వాతావరణ సూచన
+study.media_news,advertisement,ప్రకటన
+study.media_news,source,మూలం
+study.media_news,fact,వాస్తవం
+study.media_news,opinion,అభిప్రాయం
+study.media_news,channel,ఛానెల్
+study.media_news,podcast,పాడ్‌కాస్ట్
+study.media_news,video,వీడియో
+study.media_news,photo,ఫోటో
+study.media_news,subscribe,చందా కట్టడం
+study.media_news,publish,ప్రచురించడం
+study.media_news,read the news,వార్తలు చదవడం
+study.media_news,watch,వీక్షించడం
+study.media_news,broadcast,ప్రసారం
+study.language_learning,word,పదం
+study.language_learning,sentence,వాక్యం
+study.language_learning,letter,అక్షరం
+study.language_learning,alphabet,వర్ణమాల
+study.language_learning,pronunciation,ఉచ్చారణ
+study.language_learning,meaning,అర్థం
+study.language_learning,translation,అనువాదం
+study.language_learning,dictionary,నిఘంటువు
+study.language_learning,vocabulary,పదసంపద
+study.language_learning,conversation,సంభాషణ
+study.language_learning,question,ప్రశ్న
+study.language_learning,answer,సమాధానం
+study.language_learning,example,ఉదాహరణ
+study.language_learning,mistake,పొరపాటు
+study.language_learning,correct,సరిదిద్దడం
+study.language_learning,practice,సాధన
+study.language_learning,lesson,పాఠం
+study.language_learning,accent,యాస
+study.language_learning,native speaker,మాతృభాష మాట్లాడేవాడు
+study.language_learning,fluent,అనర్గళమైన
+study.language_learning,beginner,ప్రారంభ స్థాయి
+study.language_learning,advanced,ఉన్నత స్థాయి
+study.language_learning,memorize,కంఠస్థం చేయడం
+study.language_learning,review,పునశ్చరణ
+study.exams_study,exam,పరీక్ష
+study.exams_study,test,పరీక్షా పత్రం
+study.exams_study,grade,శ్రేణి
+study.exams_study,pass,ఉత్తీర్ణులు కావడం
+study.exams_study,fail,తప్పడం
+study.exams_study,homework,ఇంటి పని
+study.exams_study,notebook,నోటు పుస్తకం
+study.exams_study,textbook,పాఠ్య పుస్తకం
+study.exams_study,timetable,సమయ పట్టిక
+study.exams_study,schedule,కార్యక్రమ పట్టిక
+study.exams_study,revision,పునఃపరిశీలన
+study.exams_study,score,మార్కులు
+study.exams_study,diploma,డిప్లొమా
+study.exams_study,degree,పట్టా
+study.exams_study,scholarship,ఉపకార వేతనం
+study.exams_study,semester,సెమిస్టరు
+study.exams_study,lecture,ఉపన్యాసం
+study.exams_study,library,గ్రంథాలయం
+study.exams_study,student,విద్యార్థి
+study.exams_study,university,విశ్వవిద్యాలయం
+study.exams_study,school,పాఠశాల
+study.exams_study,research,పరిశోధన
+study.exams_study,knowledge,జ్ఞానం
+study.exams_study,concentrate,ఏకాగ్రత
+study.quantities,a lot,చాలా ఎక్కువ
+study.quantities,a little,కొంచెం
+study.quantities,many,అనేక
+study.quantities,few,కొన్ని
+study.quantities,some,కాస్త
+study.quantities,all,అన్నీ
+study.quantities,none,ఏదీ కాదు
+study.quantities,half,సగం
+study.quantities,quarter,పావు
+study.quantities,double,రెట్టింపు
+study.quantities,pair,జత
+study.quantities,dozen,డజను
+study.quantities,hundred,వంద
+study.quantities,thousand,వెయ్యి
+study.quantities,million,పది లక్షలు
+study.quantities,kilogram,కిలోగ్రాము
+study.quantities,gram,గ్రాము
+study.quantities,liter,లీటరు
+study.quantities,meter,మీటరు
+study.quantities,kilometer,కిలోమీటరు
+study.quantities,centimeter,సెంటీమీటరు
+study.quantities,piece,ముక్క
+study.quantities,bunch,గుత్తి
+study.quantities,enough,సరిపడా
+study.quantities,more,ఇంకా ఎక్కువ
+study.quantities,less,తక్కువ
+study.calendar,day,రోజు
+study.calendar,week,వారం
+study.calendar,month,నెల
+study.calendar,year,సంవత్సరం
+study.calendar,Monday,సోమవారం
+study.calendar,Tuesday,మంగళవారం
+study.calendar,Wednesday,బుధవారం
+study.calendar,Thursday,గురువారం
+study.calendar,Friday,శుక్రవారం
+study.calendar,Saturday,శనివారం
+study.calendar,Sunday,ఆదివారం
+study.calendar,weekend,వారాంతం
+study.calendar,January,జనవరి
+study.calendar,February,ఫిబ్రవరి
+study.calendar,March,మార్చి
+study.calendar,April,ఏప్రిల్
+study.calendar,May,మే నెల
+study.calendar,June,జూన్
+study.calendar,July,జూలై
+study.calendar,August,ఆగస్టు
+study.calendar,September,సెప్టెంబరు
+study.calendar,October,అక్టోబరు
+study.calendar,November,నవంబరు
+study.calendar,December,డిసెంబరు
+study.calendar,season,ఋతువు
+study.calendar,spring,వసంత ఋతువు
+study.calendar,summer,గ్రీష్మ ఋతువు
+study.calendar,autumn,శరదృతువు
+study.calendar,winter,శీతాకాలం
+study.calendar,hour,గంట
+study.calendar,minute,నిమిషం
+study.calendar,second,క్షణం
+study.calendar,noon,మధ్యాహ్నం
+study.calendar,midnight,అర్ధరాత్రి
+study.calendar,calendar,క్యాలెండరు
+study.calendar,day of the month,నెలలోని తేదీ
+study.calendar,holiday,సెలవు రోజు
+study.calendar,Ramadan,రంజాన్
+study.calendar,Eid,ఈద్
+world.geography,mountain,పర్వతం
+world.geography,hill,కొండ
+world.geography,valley,లోయ
+world.geography,river,నది
+world.geography,lake,సరస్సు
+world.geography,sea,సముద్రం
+world.geography,ocean,మహాసముద్రం
+world.geography,island,ద్వీపం
+world.geography,desert,ఎడారి
+world.geography,forest,అడవి
+world.geography,plain,మైదానం
+world.geography,plateau,పీఠభూమి
+world.geography,coast,తీర ప్రాంతం
+world.geography,beach,సముద్ర తీరం
+world.geography,waterfall,జలపాతం
+world.geography,volcano,అగ్నిపర్వతం
+world.geography,cave,గుహ
+world.geography,map,పటం
+world.geography,continent,ఖండం
+world.geography,north,ఉత్తరం
+world.geography,south,దక్షిణం
+world.geography,east,తూర్పు
+world.geography,west,పడమర
+world.geography,globe,భూగోళం
+world.water_sea,wave,అల
+world.water_sea,tide,ఆటుపోట్లు
+world.water_sea,salt water,ఉప్పు నీరు
+world.water_sea,fresh water,మంచి నీరు
+world.water_sea,spring,ఊట
+world.water_sea,well,బావి
+world.water_sea,pond,చెరువు
+world.water_sea,stream,వాగు
+world.water_sea,rain,వర్షం
+world.water_sea,flood,వరద
+world.water_sea,dam,ఆనకట్ట
+world.water_sea,bay,సింధుశాఖ
+world.water_sea,harbor,ఓడరేవు
+world.water_sea,boat,పడవ
+world.water_sea,ship,ఓడ
+world.water_sea,sail,తెరచాప నడపడం
+world.water_sea,anchor,లంగరు
+world.water_sea,lighthouse,దీపస్తంభం
+world.water_sea,shell,ఆల్చిప్ప
+world.water_sea,coral,పగడం
+world.water_sea,sand,ఇసుక
+world.water_sea,deep,లోతైన
+world.water_sea,shallow,లోతు తక్కువ
+world.water_sea,drop,చుక్క
+world.countries,country,దేశం
+world.countries,capital,రాజధాని
+world.countries,flag,జెండా
+world.countries,border,సరిహద్దు
+world.countries,citizen,పౌరుడు
+world.countries,nationality,జాతీయత
+world.countries,Saudi Arabia,సౌదీ అరేబియా
+world.countries,Egypt,ఈజిప్టు
+world.countries,Jordan,జోర్డాన్
+world.countries,Syria,సిరియా
+world.countries,Iraq,ఇరాక్
+world.countries,Turkey,టర్కీ
+world.countries,Iran,ఇరాన్
+world.countries,India,భారతదేశం
+world.countries,Pakistan,పాకిస్తాన్
+world.countries,Bangladesh,బంగ్లాదేశ్
+world.countries,China,చైనా
+world.countries,Japan,జపాన్
+world.countries,Indonesia,ఇండోనేషియా
+world.countries,Malaysia,మలేషియా
+world.countries,Russia,రష్యా
+world.countries,Germany,జర్మనీ
+world.countries,France,ఫ్రాన్స్
+world.countries,Spain,స్పెయిన్
+world.countries,Italy,ఇటలీ
+world.countries,United Kingdom,యునైటెడ్ కింగ్‌డమ్
+world.countries,United States,అమెరికా సంయుక్త రాష్ట్రాలు
+world.countries,Canada,కెనడా
+world.countries,Brazil,బ్రెజిల్
+world.countries,Nigeria,నైజీరియా
+world.countries,Morocco,మొరాకో
+world.countries,Australia,ఆస్ట్రేలియా
+world.plants_trees,tree,చెట్టు
+world.plants_trees,flower,పువ్వు
+world.plants_trees,rose,గులాబీ
+world.plants_trees,grass,గడ్డి
+world.plants_trees,leaf,ఆకు
+world.plants_trees,branch,కొమ్మ
+world.plants_trees,root,వేరు
+world.plants_trees,seed,విత్తనం
+world.plants_trees,trunk,మొద్దు
+world.plants_trees,bush,పొద
+world.plants_trees,palm tree,తాటి చెట్టు
+world.plants_trees,olive tree,ఆలివ్ చెట్టు
+world.plants_trees,oak,ఓక్ చెట్టు
+world.plants_trees,pine,పైన్ చెట్టు
+world.plants_trees,bamboo,వెదురు
+world.plants_trees,cactus,బ్రహ్మజెముడు
+world.plants_trees,moss,నాచు
+world.plants_trees,petal,పూరేకు
+world.plants_trees,fruit tree,పండ్ల చెట్టు
+world.plants_trees,mango tree,మామిడి చెట్టు
+world.plants_trees,banana tree,అరటి చెట్టు
+world.plants_trees,bloom,పూయడం
+world.plants_trees,grow,పెరగడం
+world.plants_trees,plant,మొక్క
+world.farm,farm,వ్యవసాయ క్షేత్రం
+world.farm,farmer,రైతు
+world.farm,field,పొలం
+world.farm,crop,పంట
+world.farm,harvest,కోత
+world.farm,plow,దున్నడం
+world.farm,tractor,ట్రాక్టర్
+world.farm,barn,ధాన్యాగారం
+world.farm,irrigation,నీటిపారుదల
+world.farm,wheat,గోధుమ
+world.farm,rice,బియ్యం
+world.farm,corn,మొక్కజొన్న
+world.farm,barley,బార్లీ
+world.farm,orchard,పండ్ల తోట
+world.farm,greenhouse,గ్రీన్‌హౌస్
+world.farm,fertilizer,ఎరువు
+world.farm,soil,మట్టి
+world.farm,scarecrow,బెదురు బొమ్మ
+world.farm,well water,బావి నీరు
+world.farm,hay,ఎండుగడ్డి
+world.farm,sheep,గొర్రె
+world.farm,cow,ఆవు
+world.farm,goat,మేక
+world.farm,chicken,కోడి పెట్ట
+world.space,sun,సూర్యుడు
+world.space,moon,చంద్రుడు
+world.space,star,నక్షత్రం
+world.space,planet,గ్రహం
+world.space,earth,భూమి
+world.space,Mars,అంగారక గ్రహం
+world.space,Jupiter,బృహస్పతి
+world.space,Saturn,శని గ్రహం
+world.space,galaxy,పాలపుంత
+world.space,sky,ఆకాశం
+world.space,cloud,మేఘం
+world.space,comet,తోకచుక్క
+world.space,rocket,రాకెట్
+world.space,astronaut,వ్యోమగామి
+world.space,telescope,దూరదర్శిని
+world.space,orbit,కక్ష్య
+world.space,eclipse,గ్రహణం
+world.space,universe,విశ్వం
+world.space,satellite,ఉపగ్రహం
+world.space,space,అంతరిక్షం
+world.space,light year,కాంతి సంవత్సరం
+world.space,crescent moon,నెలవంక
+world.space,full moon,పౌర్ణమి చంద్రుడు
+world.space,night sky,రాత్రి ఆకాశం
+world.environment,nature,ప్రకృతి
+world.environment,environment,పర్యావరణం
+world.environment,pollution,కాలుష్యం
+world.environment,recycling,పునర్వినియోగం
+world.environment,waste,వ్యర్థాలు
+world.environment,climate,వాతావరణం
+world.environment,energy saving,శక్తి ఆదా
+world.environment,solar energy,సౌర శక్తి
+world.environment,wind energy,పవన శక్తి
+world.environment,clean air,స్వచ్ఛమైన గాలి
+world.environment,drought,కరవు
+world.environment,earthquake,భూకంపం
+world.environment,storm,తుఫాను
+world.environment,protect,రక్షించడం
+world.environment,save water,నీటిని ఆదా చేయడం
+world.environment,plastic,ప్లాస్టిక్
+world.environment,trash can,చెత్త డబ్బా
+world.environment,reuse,మళ్లీ వాడడం
+world.environment,green,పచ్చదనం
+world.environment,wildlife,వన్యప్రాణులు
+world.environment,natural resources,సహజ వనరులు
+world.environment,planet earth,భూగ్రహం
+world.environment,temperature rise,ఉష్ణోగ్రత పెరుగుదల
+world.environment,garbage,చెత్త
+world.buildings_places,house,ఇల్లు
+world.buildings_places,apartment,అపార్టుమెంటు
+world.buildings_places,building,భవనం
+world.buildings_places,school,పాఠశాల భవనం
+world.buildings_places,hospital,ఆసుపత్రి
+world.buildings_places,mosque,మసీదు
+world.buildings_places,library,పుస్తకాలయం
+world.buildings_places,bank,బ్యాంకు
+world.buildings_places,post office,తపాలా కార్యాలయం
+world.buildings_places,police station,పోలీసు స్టేషను
+world.buildings_places,fire station,అగ్నిమాపక కేంద్రం
+world.buildings_places,market place,సంత స్థలం
+world.buildings_places,park,ఉద్యానవనం
+world.buildings_places,museum,మ్యూజియం
+world.buildings_places,stadium,క్రీడా మైదానం
+world.buildings_places,factory,కర్మాగారం
+world.buildings_places,bakery,రొట్టెల దుకాణం
+world.buildings_places,pharmacy,మందుల షాపు
+world.buildings_places,university,విశ్వవిద్యాలయ ఆవరణ
+world.buildings_places,bridge,వంతెన
+world.buildings_places,tower,గోపురం
+world.buildings_places,castle,కోట
+world.buildings_places,village,గ్రామం
+world.buildings_places,city,నగరం
+world.buildings_places,street,వీధి
+world.vehicles,car,కారు
+world.vehicles,bus,బస్సు
+world.vehicles,train,రైలు
+world.vehicles,airplane,విమానం
+world.vehicles,bicycle,సైకిల్
+world.vehicles,motorcycle,మోటారు సైకిల్
+world.vehicles,truck,లారీ
+world.vehicles,taxi,టాక్సీ
+world.vehicles,tram,ట్రామ్
+world.vehicles,metro,మెట్రో
+world.vehicles,helicopter,హెలికాప్టర్
+world.vehicles,ambulance car,అంబులెన్స్ వాహనం
+world.vehicles,tractor,వ్యవసాయ ట్రాక్టర్
+world.vehicles,scooter,స్కూటర్
+world.vehicles,rickshaw,రిక్షా
+world.vehicles,wheel,చక్రం
+world.vehicles,engine,ఇంజను
+world.vehicles,fuel,ఇంధనం
+world.vehicles,tire,టైరు
+world.vehicles,steering wheel,స్టీరింగ్
+world.vehicles,seat belt,సీటు బెల్టు
+world.vehicles,brake,బ్రేకు
+world.vehicles,horn,హారన్
+world.vehicles,license plate,నంబరు ప్లేటు
+world.airport,airport,విమానాశ్రయం
+world.airport,flight,విమాన ప్రయాణం
+world.airport,ticket,టికెట్టు
+world.airport,boarding pass,బోర్డింగ్ పాసు
+world.airport,luggage,సామాను
+world.airport,suitcase,సూట్‌కేసు
+world.airport,passport control,పాస్‌పోర్టు తనిఖీ
+world.airport,customs,కస్టమ్స్
+world.airport,gate,గేటు
+world.airport,runway,రన్‌వే
+world.airport,pilot,పైలట్
+world.airport,passenger,ప్రయాణికుడు
+world.airport,departure,బయలుదేరే సమయం
+world.airport,arrival,రాక
+world.airport,delay,ఆలస్యం
+world.airport,check-in,చెక్-ఇన్
+world.airport,window seat,కిటికీ పక్క సీటు
+world.airport,security check,భద్రతా తనిఖీ
+world.airport,visa,వీసా
+world.airport,baggage claim,సామాను తీసుకునే చోటు
+world.airport,take off,గాలిలోకి లేవడం
+world.airport,land,దిగడం
+world.airport,round trip,రానుపోను టికెట్టు
+world.airport,terminal,టెర్మినల్
+world.hotel_tourism,hotel,హోటల్
+world.hotel_tourism,room,గది
+world.hotel_tourism,reception,స్వాగత కేంద్రం
+world.hotel_tourism,reservation,గది బుకింగ్
+world.hotel_tourism,key card,కీ కార్డు
+world.hotel_tourism,breakfast included,అల్పాహారంతో కలిపి
+world.hotel_tourism,tourist,పర్యాటకుడు
+world.hotel_tourism,guide,మార్గదర్శి
+world.hotel_tourism,tour,విహార యాత్ర
+world.hotel_tourism,souvenir,జ్ఞాపిక
+world.hotel_tourism,postcard,పోస్టుకార్డు
+world.hotel_tourism,sightseeing,సందర్శనీయ స్థలాలు చూడడం
+world.hotel_tourism,camera,ఛాయాచిత్ర కెమెరా
+world.hotel_tourism,map,నగర పటం
+world.hotel_tourism,vacation,సెలవు యాత్ర
+world.hotel_tourism,check out,గది ఖాళీ చేయడం
+world.hotel_tourism,room for one,ఒక్కరి గది
+world.hotel_tourism,double room,ఇద్దరి గది
+world.hotel_tourism,towel service,తువ్వాళ్ల సేవ
+world.hotel_tourism,elevator,లిఫ్టు
+world.hotel_tourism,view,దృశ్యం
+world.hotel_tourism,ancient site,ప్రాచీన స్థలం
+world.hotel_tourism,travel bag,ప్రయాణపు సంచి
+world.sports_fitness,exercise,వ్యాయామం
+world.sports_fitness,run,పరుగు
+world.sports_fitness,walk,నడక
+world.sports_fitness,stretch,శరీరం సాగదీయడం
+world.sports_fitness,push-up,పుష్-అప్
+world.sports_fitness,sit-up,సిట్-అప్
+world.sports_fitness,yoga,యోగా
+world.sports_fitness,gym,వ్యాయామశాల
+world.sports_fitness,coach,శిక్షకుడు
+world.sports_fitness,team sport,జట్టు క్రీడ
+world.sports_fitness,match,మ్యాచ్
+world.sports_fitness,goal,గోల్
+world.sports_fitness,referee,రిఫరీ
+world.sports_fitness,winner,విజేత
+world.sports_fitness,loser,ఓడినవాడు
+world.sports_fitness,medal,పతకం
+world.sports_fitness,tennis,టెన్నిస్
+world.sports_fitness,basketball,బాస్కెట్‌బాల్
+world.sports_fitness,volleyball,వాలీబాల్
+world.sports_fitness,wrestling,కుస్తీ
+world.sports_fitness,archery,విలువిద్య
+world.sports_fitness,jogging,నెమ్మది పరుగు
+world.sports_fitness,sweat,చెమట
+world.sports_fitness,warm up,వార్మప్
+world.sports_fitness,fit,దృఢకాయం
+world.professions,doctor,వైద్యుడు
+world.professions,teacher,ఉపాధ్యాయ వృత్తి
+world.professions,engineer,ఇంజనీరు
+world.professions,farmer,సేద్యగాడు
+world.professions,driver,డ్రైవరు
+world.professions,pilot,విమాన చోదకుడు
+world.professions,nurse,నర్సు వృత్తి
+world.professions,lawyer,న్యాయవాది
+world.professions,judge,న్యాయమూర్తి
+world.professions,police officer,పోలీసు అధికారి
+world.professions,firefighter,అగ్నిమాపక సిబ్బంది
+world.professions,baker,రొట్టెల తయారీదారు
+world.professions,tailor,దర్జీ
+world.professions,carpenter,వడ్రంగి
+world.professions,plumber,ప్లంబరు
+world.professions,electrician,ఎలక్ట్రీషియన్
+world.professions,mechanic,మెకానిక్
+world.professions,cook,వంట మనిషి
+world.professions,shopkeeper,దుకాణదారుడు
+world.professions,accountant,లెక్కల అధికారి
+world.professions,programmer,ప్రోగ్రామరు
+world.professions,writer,రచయిత
+world.professions,artist,కళాకారుడు
+world.professions,scientist,శాస్త్రవేత్త
+world.professions,pharmacist,మందుల విక్రేత
+world.workplace_tools,computer desk,కంప్యూటర్ బల్ల
+world.workplace_tools,stapler,స్టేప్లర్
+world.workplace_tools,scissors,కత్తెర
+world.workplace_tools,ruler,కొలబద్ద
+world.workplace_tools,pencil,పెన్సిల్
+world.workplace_tools,eraser,రబ్బరు
+world.workplace_tools,marker,మార్కర్
+world.workplace_tools,notepad,నోట్‌ప్యాడ్
+world.workplace_tools,calculator,కాలిక్యులేటర్
+world.workplace_tools,whiteboard,తెల్లబోర్డు
+world.workplace_tools,projector,ప్రొజెక్టరు
+world.workplace_tools,photocopier,ఫోటోకాపీ యంత్రం
+world.workplace_tools,paper clip,కాగితపు క్లిప్పు
+world.workplace_tools,helmet,శిరస్త్రాణం
+world.workplace_tools,gloves,చేతి తొడుగులు
+world.workplace_tools,safety glasses,రక్షణ కళ్లద్దాలు
+world.workplace_tools,uniform,యూనిఫారం
+world.workplace_tools,badge,బిళ్ల
+world.workplace_tools,forklift,ఫోర్క్‌లిఫ్ట్
+world.workplace_tools,crane,క్రేన్
+world.workplace_tools,bulldozer,బుల్‌డోజర్
+world.workplace_tools,wheelbarrow,తోపుడు బండి
+world.workplace_tools,workbench,పని బల్ల
+world.safety,danger,ప్రమాదం
+world.safety,safe,సురక్షితమైన
+world.safety,careful,జాగ్రత్త
+world.safety,fire,నిప్పు
+world.safety,fire extinguisher,అగ్నిమాపక పరికరం
+world.safety,emergency exit,అత్యవసర మార్గం
+world.safety,help,సహాయం చేయండి
+world.safety,police,పోలీసులు
+world.safety,warning,హెచ్చరిక
+world.safety,alarm,ప్రమాద ఘంటిక
+world.safety,first aid kit,ప్రథమ చికిత్స పెట్టె
+world.safety,seat belt safety,సీటు బెల్టు పెట్టుకోండి
+world.safety,helmet safety,శిరస్త్రాణం ధరించండి
+world.safety,crosswalk,పాదచారుల మార్గం
+world.safety,traffic light,ట్రాఫిక్ లైటు
+world.safety,red light,ఎర్ర లైటు
+world.safety,green light,ఆకుపచ్చ లైటు
+world.safety,speed limit,వేగ పరిమితి
+world.safety,accident,ప్రమాద సంఘటన
+world.safety,lost,దారి తప్పిన
+world.safety,slippery,జారుడుగా ఉన్న
+world.safety,do not touch,ముట్టుకోకండి
+world.safety,no entry,ప్రవేశం నిషిద్ధం
+world.safety,careful driving,జాగ్రత్తగా నడపండి
+world.directions,left,ఎడమ
+world.directions,right,కుడి
+world.directions,straight,నేరుగా
+world.directions,up,పైకి
+world.directions,down,కిందికి
+world.directions,here,ఈ చోటు
+world.directions,there,ఆ చోటు
+world.directions,far,దూరంగా
+world.directions,near,దగ్గరగా
+world.directions,corner,మూల
+world.directions,intersection,కూడలి
+world.directions,turn left,ఎడమవైపు తిరగండి
+world.directions,turn right,కుడివైపు తిరగండి
+world.directions,go straight,నేరుగా వెళ్లండి
+world.directions,opposite,ఎదురుగా
+world.directions,beside,పక్కనే
+world.directions,middle,నడుమ
+world.directions,where is,ఎక్కడ ఉంది
+world.directions,distance,దూరం
+world.directions,address,ఉనికి
+world.directions,road sign,రహదారి గుర్తు
+world.directions,map reading,పటం చదవడం
+world.directions,lost way,దారి తప్పడం
+world.directions,route,మార్గం
+world.shapes_sizes,round,గుండ్రని
+world.shapes_sizes,square shape,చతురస్రాకారం
+world.shapes_sizes,triangle shape,త్రిభుజాకారం
+world.shapes_sizes,oval,అండాకారం
+world.shapes_sizes,star shape,నక్షత్రాకారం
+world.shapes_sizes,straight line,సరళ రేఖ
+world.shapes_sizes,curve,వంపు
+world.shapes_sizes,big,పెద్ద
+world.shapes_sizes,small,చిన్న
+world.shapes_sizes,huge,భారీ
+world.shapes_sizes,tiny,సూక్ష్మమైన
+world.shapes_sizes,wide,వెడల్పైన
+world.shapes_sizes,narrow,ఇరుకైన
+world.shapes_sizes,long,పొడవైన ఆకారం
+world.shapes_sizes,thick,మందపాటి
+world.shapes_sizes,thin layer,పలుచని పొర
+world.shapes_sizes,flat,చదునైన
+world.shapes_sizes,deep hole,లోతైన గుంత
+world.shapes_sizes,pattern,నమూనా
+world.shapes_sizes,striped,చారలు గల
+world.shapes_sizes,dotted,చుక్కలు గల
+world.shapes_sizes,size,పరిమాణం
+world.shapes_sizes,shape,ఆకృతి
+world.shapes_sizes,corner point,మూల బిందువు
+world.materials,wood,కలప
+world.materials,metal,లోహం
+world.materials,iron metal,ఇనుము
+world.materials,steel,ఉక్కు
+world.materials,gold,బంగారం
+world.materials,silver,వెండి
+world.materials,copper,రాగి
+world.materials,aluminum,అల్యూమినియం
+world.materials,glass material,గాజు పదార్థం
+world.materials,plastic material,ప్లాస్టిక్ పదార్థం
+world.materials,rubber,రబ్బరు పదార్థం
+world.materials,leather,తోలు
+world.materials,cotton fabric,నూలు వస్త్రం
+world.materials,wool,ఉన్ని
+world.materials,silk,పట్టు
+world.materials,paper material,కాగితం పదార్థం
+world.materials,cardboard,అట్ట
+world.materials,stone,రాయి
+world.materials,brick,ఇటుక
+world.materials,cement,సిమెంటు
+world.materials,clay,బంకమట్టి
+world.materials,concrete,కాంక్రీటు
+world.materials,marble,పాలరాయి
+world.materials,ceramic,పింగాణీ
+world.wild_animals,lion,సింహం
+world.wild_animals,tiger,పులి
+world.wild_animals,elephant,ఏనుగు
+world.wild_animals,bear,ఎలుగుబంటి
+world.wild_animals,wolf,తోడేలు
+world.wild_animals,fox,నక్క
+world.wild_animals,deer,జింక
+world.wild_animals,monkey,కోతి
+world.wild_animals,giraffe,జిరాఫీ
+world.wild_animals,zebra,జీబ్రా
+world.wild_animals,camel,ఒంటె
+world.wild_animals,leopard,చిరుతపులి
+world.wild_animals,rhinoceros,ఖడ్గమృగం
+world.wild_animals,hippopotamus,నీటి గుర్రం
+world.wild_animals,crocodile,మొసలి
+world.wild_animals,snake,పాము
+world.wild_animals,turtle,తాబేలు
+world.wild_animals,rabbit,కుందేలు
+world.wild_animals,squirrel,ఉడుత
+world.wild_animals,jackal,గుంటనక్క
+world.wild_animals,kangaroo,కంగారు
+world.wild_animals,panda,పాండా
+world.wild_animals,gazelle,దుప్పి
+world.farm_pets,cat,పిల్లి
+world.farm_pets,dog,కుక్క
+world.farm_pets,horse,గుర్రం
+world.farm_pets,donkey,గాడిద
+world.farm_pets,cow farm,పెంపుడు ఆవు
+world.farm_pets,buffalo,గేదె
+world.farm_pets,goat farm,పెంపుడు మేక
+world.farm_pets,sheep farm,పెంపుడు గొర్రె
+world.farm_pets,rooster,కోడిపుంజు
+world.farm_pets,duck,బాతు
+world.farm_pets,goose,హంస
+world.farm_pets,pigeon,పావురం
+world.farm_pets,parrot,చిలుక
+world.farm_pets,fish pet,పెంపుడు చేప
+world.farm_pets,hamster,హ్యామ్‌స్టర్
+world.farm_pets,kitten,పిల్లి పిల్ల
+world.farm_pets,puppy,కుక్క పిల్ల
+world.farm_pets,calf,దూడ
+world.farm_pets,lamb animal,గొర్రె పిల్ల
+world.farm_pets,pet food,పెంపుడు జంతువు ఆహారం
+world.farm_pets,pet,పెంపుడు జంతువు
+world.farm_pets,cage,పంజరం
+world.farm_pets,leash,పట్టీ
+world.birds_insects,bird,పక్షి
+world.birds_insects,eagle,గద్ద
+world.birds_insects,owl,గుడ్లగూబ
+world.birds_insects,sparrow,పిచ్చుక
+world.birds_insects,crow,కాకి
+world.birds_insects,falcon,డేగ
+world.birds_insects,peacock,నెమలి
+world.birds_insects,swan,రాజహంస
+world.birds_insects,ostrich,ఉష్ట్రపక్షి
+world.birds_insects,penguin,పెంగ్విన్
+world.birds_insects,bee,తేనెటీగ
+world.birds_insects,butterfly,సీతాకోకచిలుక
+world.birds_insects,ant,చీమ
+world.birds_insects,fly,ఈగ
+world.birds_insects,mosquito,దోమ
+world.birds_insects,spider,సాలీడు
+world.birds_insects,beetle,పురుగు
+world.birds_insects,grasshopper,మిడత
+world.birds_insects,dragonfly,తూనీగ
+world.birds_insects,ladybug,లేడీబగ్
+world.birds_insects,wing,రెక్క
+world.birds_insects,nest,గూడు
+world.birds_insects,feather,ఈక
+world.birds_insects,beehive,తేనె తుట్ట
+world.sea_life,fish,చేప జాతి
+world.sea_life,whale,తిమింగలం
+world.sea_life,dolphin,డాల్ఫిన్
+world.sea_life,shark,సొరచేప
+world.sea_life,octopus,ఆక్టోపస్
+world.sea_life,jellyfish,జెల్లీ ఫిష్
+world.sea_life,starfish,నక్షత్ర చేప
+world.sea_life,seahorse,సముద్ర గుర్రం
+world.sea_life,crab animal,సముద్రపు పీత
+world.sea_life,lobster,పెద్ద రొయ్య
+world.sea_life,seal,సీల్
+world.sea_life,turtle sea,సముద్ర తాబేలు
+world.sea_life,clam,నత్త గుల్ల
+world.sea_life,seaweed,సముద్ర నాచు
+world.sea_life,fin,చేప రెక్క
+world.sea_life,scales,పొలుసు
+world.sea_life,gills,మొప్ప
+world.sea_life,school of fish,చేపల గుంపు
+life.body_health,skin,చర్మం
+life.body_health,lip,పెదవి
+life.body_health,forehead,నుదురు
+life.body_health,eyebrow,కనుబొమ
+life.body_health,eyelash,కనురెప్ప వెంట్రుక
+life.body_health,palm,అరచేయి
+life.body_health,fist,పిడికిలి
+life.body_health,thumb,బొటనవేలు
+life.body_health,nail,గోరు
+life.body_health,wrist,మణికట్టు
+life.body_health,ankle,చీలమండ
+life.body_health,toe,కాలి వేలు
+life.body_health,waist,నడుము
+life.body_health,throat,గొంతు
+life.body_health,lung,ఊపిరితిత్తి
+life.body_health,kidney,మూత్రపిండం
+life.body_health,spine,వెన్నెముక
+life.body_health,vein,నరం
+life.body_health,tear,కన్నీరు
+life.body_health,voice,స్వరం
+life.relationships,man,పురుషుడు
+life.relationships,woman,స్త్రీ
+life.relationships,boy,అబ్బాయి
+life.relationships,girl,అమ్మాయి
+life.relationships,baby,పసికందు
+life.relationships,child,పిల్లవాడు
+life.relationships,adult,పెద్దవాడు
+life.relationships,elder,వృద్ధుడు
+life.relationships,people,ప్రజలు
+life.relationships,person,వ్యక్తి
+life.relationships,family,కుటుంబం
+life.relationships,parents,తల్లిదండ్రులు
+life.relationships,brother-in-law,బావమరిది
+life.relationships,orphan,అనాథ
+life.relationships,widow,వితంతువు
+life.relationships,leader,నాయకుడు
+life.relationships,member,సభ్యుడు
+life.relationships,group,సమూహం
+life.relationships,crowd,జనసందోహం
+life.relationships,pair of friends,స్నేహితుల జత
+study.verbs_daily,give,ఇవ్వడం
+study.verbs_daily,take,తీసుకోవడం
+study.verbs_daily,make,చేయడం
+study.verbs_daily,say,అనడం
+study.verbs_daily,tell,చెప్పడం
+study.verbs_daily,sit,కూర్చోవడం
+study.verbs_daily,stand,నిలబడడం
+study.verbs_daily,live,జీవించడం
+study.verbs_daily,find,కనుగొనడం
+study.verbs_daily,lose,పోగొట్టుకోవడం
+study.verbs_daily,keep,ఉంచుకోవడం
+study.verbs_daily,bring,తీసుకురావడం
+study.verbs_daily,show,చూపించడం
+study.verbs_daily,call,పిలవడం
+study.verbs_daily,try,ప్రయత్నించడం
+study.verbs_daily,use,వాడడం
+study.verbs_daily,change,మార్చడం
+study.verbs_daily,build,నిర్మించడం
+study.verbs_daily,break,విరగ్గొట్టడం
+study.verbs_daily,fix,బాగుచేయడం
+study.verbs_daily,cut,కోయడం
+study.verbs_daily,wash,కడగడం
+study.verbs_daily,cook meal,భోజనం వండడం
+study.verbs_daily,eat,తినడం
+study.verbs_daily,drink,తాగడం
+study.verbs_daily,sleep,నిద్రపోవడం
+study.verbs_daily,wake up,మేల్కొనడం
+study.verbs_daily,wear,ధరించడం
+study.verbs_daily,open,తెరవడం
+study.verbs_daily,close,మూసివేయడం
+study.verbs_daily,buy,కొనుగోలు చేయడం
+study.verbs_daily,pay for,చెల్లించడం
+study.verbs_daily,meet,కలవడం
+study.verbs_daily,visit,సందర్శించడం
+study.verbs_daily,invite,ఆహ్వానించడం
+study.verbs_daily,thank,కృతజ్ఞతలు చెప్పడం
+study.verbs_daily,love,ప్రేమించడం
+study.verbs_daily,smile,చిరునవ్వు నవ్వడం
+study.verbs_daily,cry,ఏడ్వడం
+study.verbs_daily,shout,అరవడం
+study.verbs_daily,whisper,గుసగుసలాడడం
+study.verbs_daily,teach,బోధించడం
+study.verbs_daily,count,లెక్కపెట్టడం
+study.verbs_daily,draw,బొమ్మ వేయడం
+study.verbs_daily,sweep,ఊడ్చడం
+study.verbs_daily,pray,ప్రార్థన చేయడం
+study.verbs_daily,rest,విశ్రాంతి తీసుకోవడం
+study.verbs_daily,born,జన్మించడం
+study.verbs_daily,grow up,పెద్దవాడు కావడం
+study.verbs_daily,die,మరణించడం
+life.produce,grape,ద్రాక్ష
+life.produce,apple,ఆపిల్
+life.produce,banana,అరటిపండు
+life.produce,mango,మామిడిపండు
+life.produce,watermelon,పుచ్చకాయ
+life.produce,melon,కర్బూజ
+life.produce,pear,బేరిపండు
+life.produce,peach,పీచ్ పండు
+life.produce,plum,ప్లమ్ పండు
+life.produce,fig,అంజీరం
+life.produce,pomegranate,దానిమ్మ
+life.produce,strawberry,స్ట్రాబెర్రీ
+life.produce,guava,జామపండు
+life.produce,papaya,బొప్పాయి
+life.produce,tomato,టమోటా
+life.produce,potato,బంగాళాదుంప
+life.produce,eggplant,వంకాయ
+life.produce,cauliflower,కాలీఫ్లవర్
+life.produce,cabbage,క్యాబేజీ
+life.produce,peas,బఠాణీ
+life.produce,beans,చిక్కుళ్లు
+life.produce,okra,బెండకాయ
+life.produce,radish,ముల్లంగి
+life.produce,beetroot,బీట్‌రూట్
+life.produce,pumpkin,గుమ్మడికాయ
+life.produce,lettuce,ఆకుకూర
+life.produce,coriander,కొత్తిమీర
+life.produce,parsley,పార్స్లీ
+life.produce,mint,పుదీనా
+life.produce,green chili,పచ్చి మిరపకాయ
+life.spices_grains,oil,వంట నూనె
+life.spices_grains,salt,ఉప్పు
+life.spices_grains,black pepper,మిరియాలు
+life.spices_grains,cumin,జీలకర్ర
+life.spices_grains,turmeric,పసుపు
+life.spices_grains,cinnamon,దాల్చిన చెక్క
+life.spices_grains,cardamom,యాలకులు
+life.spices_grains,clove,లవంగం
+life.spices_grains,vinegar,వెనిగర్
+life.spices_grains,lentils,పప్పు దినుసులు
+life.spices_grains,chickpeas,శనగలు
+life.spices_grains,oats,ఓట్స్
+life.spices_grains,semolina,సెమోలినా
+life.spices_grains,yeast,పులియబెట్టే పదార్థం
+life.spices_grains,baking powder,బేకింగ్ పౌడర్
+life.spices_grains,sesame,నువ్వులు
+life.spices_grains,saffron spice,కుంకుమపువ్వు
+life.spices_grains,ginger root,అల్లం
+life.spices_grains,garlic clove,వెల్లుల్లి రెబ్బ
+life.spices_grains,cooking oil,శుద్ధి చేసిన నూనె
+life.clothing,shirt,చొక్కా
+life.clothing,trousers,ప్యాంటు
+life.clothing,dress,గౌను
+life.clothing,skirt,స్కర్టు
+life.clothing,coat,కోటు
+life.clothing,sweater,స్వెట్టర్
+life.clothing,belt,బెల్టు
+life.clothing,socks,సాక్సులు
+life.clothing,shoes,బూట్లు
+life.clothing,sandals,చెప్పులు
+life.clothing,boots,పొడవైన బూట్లు
+life.clothing,pocket,జేబు
+life.clothing,button,గుండీ
+life.clothing,zipper,జిప్పు
+life.clothing,sleeve,చేతి చొక్కా
+life.clothing,collar,కాలరు
+life.clothing,pajamas,నిద్ర దుస్తులు
+life.clothing,traditional dress,సంప్రదాయ దుస్తులు
+life.clothing,headscarf,తలగుడ్డ
+life.clothing,turban,తలపాగా
+life.clothing,cap,చిన్న టోపీ
+life.clothing,raincoat,వర్షపు కోటు
+life.clothing,gloves clothing,చలికాలపు చేతి తొడుగులు
+life.clothing,umbrella,గొడుగు
+life.clothing,uniform clothing,యూనిఫారం దుస్తులు
+home.furniture,sofa bed,సోఫా కమ్ బెడ్
+home.furniture,bunk bed,అంతస్తుల మంచం
+home.furniture,dressing table,అలంకరణ బల్ల
+home.furniture,wall shelf,గోడ అర
+home.furniture,office chair,ఆఫీసు కుర్చీ
+home.furniture,folding chair,మడత కుర్చీ
+home.furniture,chest,పెట్టె
+home.furniture,screen divider,అడ్డు తెర
+home.house_rooms,dining room,భోజనశాల
+home.house_rooms,children's room,పిల్లల గది
+home.house_rooms,prayer room,ప్రార్థన గది
+home.house_rooms,terrace,డాబా
+home.house_rooms,porch,అరుగు
+home.house_rooms,courtyard,ఇంటి ముంగిలి
+home.house_rooms,pantry,వంట సామాను గది
+home.house_rooms,stairs,మెట్ల వరుస
+home.house_rooms,chimney,పొగ గొట్టం
+home.house_rooms,fence,కంచె
+home.tools_repair,paint,రంగు
+home.tools_repair,paint roller,రంగు రోలరు
+home.tools_repair,wire,విద్యుత్ తీగ
+home.tools_repair,pipe,గొట్టం
+home.tools_repair,tap,కుళాయి
+home.tools_repair,leak,లీకేజీ
+home.tools_repair,crack,పగులు
+home.tools_repair,hole,రంధ్రం
+home.tools_repair,tool,పనిముట్టు
+home.tools_repair,measure,కొలవడం
+home.tools_repair,tighten,బిగించడం
+home.tools_repair,loosen,వదులు చేయడం
+home.tools_repair,paint wall,గోడకు రంగు వేయడం
+home.electronics,earphones,ఇయర్‌ఫోన్లు
+home.electronics,microphone,మైక్రోఫోన్
+home.electronics,webcam,వెబ్‌క్యామ్
+home.electronics,hard drive,హార్డ్ డిస్క్
+home.electronics,wifi,వైఫై
+home.electronics,bluetooth,బ్లూటూత్
+home.electronics,touch screen,టచ్ స్క్రీన్
+home.electronics,fan,ఫ్యాను
+home.electronics,air conditioner,ఎయిర్ కండిషనర్
+home.electronics,heater,హీటరు
+home.electronics,refrigerator,ఫ్రిజ్
+home.electronics,microwave,మైక్రోవేవ్
+home.electronics,vacuum cleaner,వాక్యూమ్ క్లీనర్
+home.electronics,water heater,గీజర్
+home.electronics,electric kettle,విద్యుత్ కెటిల్
+home.electronics,remote battery,రిమోట్ బ్యాటరీ
+home.electronics,power cut,కరెంటు పోవడం
+home.electronics,turn on,ఆన్ చేయడం
+home.electronics,turn off,ఆఫ్ చేయడం
+home.electronics,charge,ఛార్జ్ చేయడం
+home.electronics,plug in,ప్లగ్గులో పెట్టడం
+life.drinks,cup of tea,ఒక కప్పు టీ
+life.drinks,cup of water,ఒక కప్పు నీళ్లు
+life.drinks,glass,గ్లాసు
+life.drinks,bottle,సీసా
+life.drinks,jug,కూజా
+life.drinks,straw,స్ట్రా
+life.drinks,sugar in tea,టీలో చక్కెర
+life.drinks,black tea,బ్లాక్ టీ
+life.drinks,spiced tea,మసాలా టీ
+life.drinks,sweet drink,తియ్యని పానీయం
+life.drinks,sip,గుక్క
+life.drinks,quench thirst,దాహం తీర్చుకోవడం
+life.drinks,pour water,నీళ్లు పోయడం
+life.drinks,boiled water,మరిగించిన నీరు
+life.dairy_bakery,paneer,పనీర్
+life.dairy_bakery,naan,నాన్
+life.dairy_bakery,roti,రోటీ
+life.dairy_bakery,paratha,పరోటా
+life.dairy_bakery,sandwich,శాండ్‌విచ్
+life.dairy_bakery,pizza,పిజ్జా
+life.dairy_bakery,cereal,తృణధాన్యాల అల్పాహారం
+life.dairy_bakery,omelette,ఆమ్లెట్
+life.dairy_bakery,boiled egg,ఉడికించిన గుడ్డు
+life.dairy_bakery,fried egg,వేయించిన గుడ్డు
+life.dairy_bakery,whipped cream,గిలకొట్టిన మీగడ
+life.dairy_bakery,loaf,రొట్టె ముద్ద
+life.dairy_bakery,crumb,రొట్టె ముక్కల పొడి
+life.dairy_bakery,crust,రొట్టె పైపొర
+life.meat_fish,rice and chicken,అన్నం కోడి కూర
+life.meat_fish,fish curry,చేపల కూర
+life.meat_fish,chicken breast,కోడి రొమ్ము
+life.meat_fish,goat meat,మేక మాంసం కూర
+life.meat_fish,sausage,సాసేజ్
+life.meat_fish,fresh meat,తాజా మాంసం
+life.meat_fish,fishing net,చేపల వల
+life.meat_fish,fishbone,చేప ముల్లు
+life.meat_fish,egg,కోడి గుడ్డు
+life.restaurant,waitress,వడ్డించే మహిళ
+life.restaurant,buffet,బఫే
+life.restaurant,fast food,ఫాస్ట్ ఫుడ్
+life.restaurant,café,కేఫ్
+life.restaurant,canteen,క్యాంటీన్
+life.restaurant,sweet dish,తీపి వంటకం
+life.restaurant,spicy food,కారం గల ఆహారం
+life.restaurant,not spicy,కారం లేని ఆహారం
+life.restaurant,water please,దయచేసి నీళ్లు ఇవ్వండి
+life.restaurant,the bill please,దయచేసి బిల్లు ఇవ్వండి
+life.restaurant,enjoy your meal,భోజనం ఆస్వాదించండి
+life.restaurant,I am vegetarian,నేను శాకాహారిని
+life.restaurant,salt shaker,ఉప్పు డబ్బా
+life.restaurant,tray,పళ్లెం ట్రే
+life.personal_care,shaving,గడ్డం గీసుకోవడం
+life.personal_care,brushing teeth,పళ్లు తోముకోవడం
+life.personal_care,washing hair,తల స్నానం
+life.personal_care,trimming nails,గోళ్లు కత్తిరించడం
+life.personal_care,combing hair,జుట్టు దువ్వుకోవడం
+life.personal_care,ablution,వుజూ
+life.personal_care,bathroom mirror,స్నానాల గది చిన్న అద్దం
+life.personal_care,bath towel,స్నానపు తువ్వాలు
+life.personal_care,hair dryer,జుట్టు ఆరబెట్టే యంత్రం
+life.personal_care,cream,క్రీము
+life.personal_care,henna,గోరింటాకు
+life.personal_care,kohl,కాటుక
+life.personal_care,oil massage,నూనె మర్దనా
+life.medical,sick,అనారోగ్యంగా ఉన్న
+life.medical,sore throat,గొంతు నొప్పి
+life.medical,runny nose,ముక్కు కారడం
+life.medical,sneeze,తుమ్ము
+life.medical,dizzy,తల తిరగడం
+life.medical,vomit,వాంతి
+life.medical,diarrhea,విరేచనాలు
+life.medical,rash,దద్దుర్లు
+life.medical,swelling,వాపు
+life.medical,X-ray,ఎక్స్-రే
+life.medical,vaccination,టీకా
+life.medical,eye drops,కంటి చుక్కలు
+life.medical,cough syrup,దగ్గు మందు
+life.medical,painkiller,నొప్పి నివారిణి
+life.medical,ointment,లేపనం
+life.medical,wheelchair,చక్రాల కుర్చీ
+life.medical,crutches,ఊతకర్రలు
+life.medical,health,ఆరోగ్యం
+life.medical,rest,విశ్రాంతి సమయం
+life.shopping,bargain,బేరం ఆడడం
+life.shopping,sale,అమ్మకం రాయితీ
+life.shopping,brand,బ్రాండు
+life.shopping,label,లేబుల్
+life.shopping,fresh,సరికొత్త
+life.shopping,packet,పొట్లం
+life.shopping,weigh,తూకం వేయడం
+life.shopping,scale shop,దుకాణం త్రాసు
+life.shopping,try on,తొడిగి చూడడం
+life.shopping,fitting room,దుస్తులు మార్చుకునే గది
+life.shopping,return,తిరిగి ఇవ్వడం
+life.shopping,refund,డబ్బు వాపసు
+life.shopping,online shopping,ఆన్‌లైన్ కొనుగోలు
+life.shopping,delivery,ఇంటికి అందజేత
+life.shopping,order online,ఆన్‌లైన్‌లో ఆర్డరు చేయడం
+life.shopping,shopping mall,షాపింగ్ మాల్
+life.shopping,grocery store,కిరాణా దుకాణం
+life.hobbies,reading books,పుస్తకాలు చదవడం
+life.hobbies,painting pictures,బొమ్మలు గీయడం పని
+life.hobbies,taking photos,ఫోటోలు తీయడం
+life.hobbies,growing plants,మొక్కలు పెంచడం
+life.hobbies,bird watching,పక్షులను గమనించడం
+life.hobbies,walking in the park,ఉద్యానవనంలో నడక
+life.hobbies,board game,బోర్డు ఆట
+life.hobbies,carrom,క్యారమ్స్
+life.hobbies,ludo,లూడో
+life.hobbies,jigsaw,జిగ్‌సా పజిల్
+life.hobbies,embroidery,ఎంబ్రాయిడరీ
+life.hobbies,pottery,కుండల తయారీ
+life.hobbies,woodwork,వడ్రంగి పని
+life.hobbies,storytelling,కథలు చెప్పడం
+life.hobbies,learning languages,భాషలు నేర్చుకోవడం
+life.hobbies,memorizing,కంఠస్థ సాధన
+life.hobbies,exploring,అన్వేషణ
