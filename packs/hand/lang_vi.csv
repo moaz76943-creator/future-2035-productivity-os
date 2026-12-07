@@ -1,0 +1,1812 @@
+branch,en,vi
+home.furniture,chair,cái ghế
+home.furniture,table,cái bàn
+home.furniture,sofa,ghế sofa
+home.furniture,bed,cái giường
+home.furniture,wardrobe,tủ quần áo
+home.furniture,bookshelf,giá sách
+home.furniture,desk,bàn làm việc
+home.furniture,drawer,ngăn kéo
+home.furniture,stool,ghế đẩu
+home.furniture,armchair,ghế bành
+home.furniture,cabinet,tủ đựng đồ
+home.furniture,shelf,cái kệ
+home.furniture,dining table,bàn ăn
+home.furniture,coffee table,bàn trà
+home.furniture,mirror,cái gương
+home.furniture,carpet,tấm thảm
+home.furniture,curtain,rèm cửa
+home.furniture,cushion,gối ôm
+home.furniture,bench,ghế dài
+home.furniture,cupboard,tủ bếp
+home.furniture,crib,cái nôi
+home.furniture,hanger,móc áo
+home.furniture,shoe rack,kệ giày
+home.furniture,nightstand,tủ đầu giường
+home.house_rooms,living room,phòng khách
+home.house_rooms,bedroom,phòng ngủ
+home.house_rooms,kitchen,nhà bếp
+home.house_rooms,bathroom,phòng tắm
+home.house_rooms,toilet,nhà vệ sinh
+home.house_rooms,hall,đại sảnh
+home.house_rooms,balcony,ban công
+home.house_rooms,garage,nhà để xe
+home.house_rooms,attic,gác mái
+home.house_rooms,basement,tầng hầm
+home.house_rooms,roof,mái nhà
+home.house_rooms,corridor,hành lang
+home.house_rooms,staircase,cầu thang
+home.house_rooms,yard,sân nhà
+home.house_rooms,garden,vườn
+home.house_rooms,guest room,phòng dành cho khách
+home.house_rooms,study room,phòng học
+home.house_rooms,storeroom,kho chứa đồ
+home.house_rooms,laundry room,phòng giặt
+home.house_rooms,entrance,lối vào
+home.house_rooms,ceiling,trần nhà
+home.house_rooms,floor,sàn nhà
+home.house_rooms,wall,bức tường
+home.house_rooms,window sill,bệ cửa sổ
+home.tools_repair,hammer,cái búa
+home.tools_repair,screwdriver,cái tua vít
+home.tools_repair,wrench,cờ lê
+home.tools_repair,pliers,cái kìm
+home.tools_repair,saw,cái cưa
+home.tools_repair,drill,máy khoan
+home.tools_repair,nail,cái đinh
+home.tools_repair,screw,con ốc vít
+home.tools_repair,bolt,bu lông
+home.tools_repair,nut,đai ốc
+home.tools_repair,ladder,cái thang
+home.tools_repair,toolbox,hộp dụng cụ
+home.tools_repair,tape measure,thước dây
+home.tools_repair,glue,keo dán
+home.tools_repair,paintbrush,cọ sơn
+home.tools_repair,sandpaper,giấy nhám
+home.tools_repair,spirit level,thước thủy
+home.tools_repair,flashlight,đèn pin
+home.tools_repair,extension cord,dây nối dài
+home.tools_repair,spanner,cờ lê miệng
+home.tools_repair,chisel,cái đục
+home.tools_repair,shovel,cái xẻng
+home.tools_repair,rope,sợi dây thừng
+home.tools_repair,repair,sửa chữa
+home.electronics,television,ti vi
+home.electronics,remote control,điều khiển từ xa
+home.electronics,computer,máy tính
+home.electronics,laptop,máy tính xách tay
+home.electronics,tablet,máy tính bảng
+home.electronics,mobile phone,điện thoại di động
+home.electronics,charger,bộ sạc
+home.electronics,battery,pin
+home.electronics,headset,tai nghe có micro
+home.electronics,keyboard,bàn phím
+home.electronics,computer mouse,chuột máy tính
+home.electronics,monitor,màn hình
+home.electronics,printer,máy in
+home.electronics,camera,máy ảnh
+home.electronics,router,bộ định tuyến
+home.electronics,cable,dây cáp
+home.electronics,plug,phích cắm
+home.electronics,socket,ổ cắm
+home.electronics,switch,công tắc
+home.electronics,power bank,sạc dự phòng
+home.electronics,speaker,loa
+home.electronics,display,màn hình hiển thị
+home.electronics,flash drive,ổ USB
+home.electronics,smart watch,đồng hồ thông minh
+home.bedding_laundry,pillow,gối
+home.bedding_laundry,blanket,cái chăn
+home.bedding_laundry,bed sheet,ga trải giường
+home.bedding_laundry,mattress,tấm nệm
+home.bedding_laundry,quilt,chăn bông
+home.bedding_laundry,pillowcase,vỏ gối
+home.bedding_laundry,duvet,chăn mỏng
+home.bedding_laundry,detergent,bột giặt
+home.bedding_laundry,washing machine,máy giặt
+home.bedding_laundry,clothesline,dây phơi
+home.bedding_laundry,clothes peg,kẹp quần áo
+home.bedding_laundry,iron,bàn ủi
+home.bedding_laundry,ironing board,bàn để ủi đồ
+home.bedding_laundry,laundry basket,giỏ đựng đồ giặt
+home.bedding_laundry,fabric softener,nước xả vải
+home.bedding_laundry,stain,vết bẩn
+home.bedding_laundry,dryer,máy sấy
+home.bedding_laundry,folded clothes,quần áo gấp gọn
+home.bedding_laundry,bed cover,tấm phủ giường
+home.bedding_laundry,prayer mat,thảm cầu nguyện
+home.cooking_tools,pot,cái nồi
+home.cooking_tools,pan,cái chảo
+home.cooking_tools,frying pan,chảo rán
+home.cooking_tools,kettle,ấm đun nước
+home.cooking_tools,ladle,cái muôi
+home.cooking_tools,spatula,cái vá
+home.cooking_tools,whisk,cái phới
+home.cooking_tools,grater,dụng cụ bào
+home.cooking_tools,colander,cái rây lọc
+home.cooking_tools,cutting board,thớt
+home.cooking_tools,rolling pin,cây cán bột
+home.cooking_tools,measuring cup,cốc đong
+home.cooking_tools,pressure cooker,nồi áp suất
+home.cooking_tools,teapot,ấm trà
+home.cooking_tools,tongs,cái kẹp gắp
+home.cooking_tools,peeler,dụng cụ gọt vỏ
+home.cooking_tools,baking tray,khay nướng
+home.cooking_tools,lid,cái nắp
+home.cooking_tools,mortar and pestle,cối giã
+home.cooking_tools,oven mitt,găng tay lò nướng
+home.cooking_tools,blender,máy xay sinh tố
+home.cooking_tools,strainer,cái rây nhỏ
+home.cooking_tools,apron,tạp dề
+home.doors_windows,door,cánh cửa
+home.doors_windows,window,cửa sổ
+home.doors_windows,handle,tay nắm cửa
+home.doors_windows,lock,ổ khóa
+home.doors_windows,key,chìa khóa
+home.doors_windows,doorbell,chuông cửa
+home.doors_windows,hinge,bản lề
+home.doors_windows,gate,cổng
+home.doors_windows,glass,kính
+home.doors_windows,curtain rod,thanh treo rèm
+home.doors_windows,shutter,cánh cửa sổ
+home.doors_windows,doorway,ngưỡng cửa
+home.doors_windows,frame,khung cửa
+home.doors_windows,screen door,cửa lưới
+home.doors_windows,blinds,rèm cuốn
+home.doors_windows,peephole,mắt thần
+home.doors_windows,latch,chốt cửa
+home.doors_windows,knock,gõ cửa
+home.decor_light,lamp,cái đèn
+home.decor_light,light bulb,bóng đèn
+home.decor_light,chandelier,đèn chùm
+home.decor_light,candle,ngọn nến
+home.decor_light,vase,bình hoa
+home.decor_light,picture frame,khung ảnh
+home.decor_light,painting,bức tranh
+home.decor_light,wallpaper,giấy dán tường
+home.decor_light,clock,đồng hồ treo tường
+home.decor_light,rug,tấm thảm nhỏ
+home.decor_light,flower pot,chậu hoa
+home.decor_light,night light,đèn ngủ
+home.decor_light,lantern,đèn lồng
+home.decor_light,shade,chao đèn
+home.decor_light,ornament,đồ trang trí
+home.decor_light,sunlight,ánh nắng
+home.decor_light,shadow,bóng râm
+home.decor_light,bright,sáng
+home.decor_light,dim,mờ
+life.drinks,water,nước
+life.drinks,juice,nước ép
+life.drinks,tea,trà
+life.drinks,coffee,cà phê
+life.drinks,milk,sữa
+life.drinks,lemonade,nước chanh
+life.drinks,orange juice,nước cam
+life.drinks,apple juice,nước táo
+life.drinks,mineral water,nước khoáng
+life.drinks,sparkling water,nước có ga
+life.drinks,soda,nước ngọt
+life.drinks,smoothie,sinh tố
+life.drinks,milkshake,sữa lắc
+life.drinks,green tea,trà xanh
+life.drinks,mint tea,trà bạc hà
+life.drinks,hot chocolate,sô cô la nóng
+life.drinks,buttermilk,sữa bơ
+life.drinks,yogurt drink,sữa chua uống
+life.drinks,coconut water,nước dừa
+life.drinks,pomegranate juice,nước lựu
+life.drinks,carrot juice,nước ép cà rốt
+life.drinks,ice,đá viên
+life.drinks,cold drink,đồ uống lạnh
+life.drinks,hot drink,đồ uống nóng
+life.drinks,thirsty,khát nước
+life.dairy_bakery,bread,bánh mì
+life.dairy_bakery,butter,bơ
+life.dairy_bakery,cheese,phô mai
+life.dairy_bakery,yogurt,sữa chua
+life.dairy_bakery,cream,kem tươi
+life.dairy_bakery,cake,bánh ngọt
+life.dairy_bakery,biscuit,bánh quy
+life.dairy_bakery,toast,bánh mì nướng
+life.dairy_bakery,bun,bánh bao ngọt
+life.dairy_bakery,croissant,bánh sừng bò
+life.dairy_bakery,flour,bột mì
+life.dairy_bakery,dough,bột nhào
+life.dairy_bakery,bakery,tiệm bánh
+life.dairy_bakery,pie,bánh nhân
+life.dairy_bakery,muffin,bánh nướng nhỏ
+life.dairy_bakery,baguette,bánh mì dài
+life.dairy_bakery,flatbread,bánh dẹt
+life.dairy_bakery,fresh cheese,phô mai tươi
+life.dairy_bakery,ghee,bơ ghee
+life.dairy_bakery,cream cheese,phô mai kem
+life.dairy_bakery,sliced bread,bánh mì cắt lát
+life.dairy_bakery,whole wheat bread,bánh mì nguyên cám
+life.dairy_bakery,egg,quả trứng
+life.dairy_bakery,baked,nướng
+life.meat_fish,chicken,thịt gà
+life.meat_fish,beef,thịt bò
+life.meat_fish,lamb,thịt cừu non
+life.meat_fish,mutton,thịt dê
+life.meat_fish,fish,con cá
+life.meat_fish,shrimp,con tôm
+life.meat_fish,tuna,cá ngừ
+life.meat_fish,salmon,cá hồi
+life.meat_fish,minced meat,thịt băm
+life.meat_fish,meatball,thịt viên
+life.meat_fish,kebab,thịt nướng xiên
+life.meat_fish,grilled chicken,gà nướng
+life.meat_fish,roast,thịt quay
+life.meat_fish,steak,bít tết
+life.meat_fish,liver,gan
+life.meat_fish,turkey,gà tây
+life.meat_fish,sardine,cá mòi
+life.meat_fish,crab,con cua
+life.meat_fish,fish fillet,phi lê cá
+life.meat_fish,bone broth,nước hầm xương
+life.meat_fish,halal meat,thịt halal
+life.meat_fish,fresh fish,cá tươi
+life.meat_fish,frozen meat,thịt đông lạnh
+life.meat_fish,butcher,người bán thịt
+life.sweets_snacks,chocolate,sô cô la
+life.sweets_snacks,candy,kẹo
+life.sweets_snacks,ice cream,kem
+life.sweets_snacks,cookie,bánh quy ngọt
+life.sweets_snacks,chips,khoai tây chiên
+life.sweets_snacks,popcorn,bắp rang
+life.sweets_snacks,nuts,các loại hạt
+life.sweets_snacks,almond,hạnh nhân
+life.sweets_snacks,peanut,đậu phộng
+life.sweets_snacks,cashew,hạt điều
+life.sweets_snacks,raisin,nho khô
+life.sweets_snacks,dates,chà là
+life.sweets_snacks,honey,mật ong
+life.sweets_snacks,jam,mứt
+life.sweets_snacks,pudding,bánh pudding
+life.sweets_snacks,sweet,đồ ngọt
+life.sweets_snacks,baklava,bánh baklava
+life.sweets_snacks,donut,bánh vòng
+life.sweets_snacks,dried fruit,trái cây sấy
+life.sweets_snacks,granola,ngũ cốc granola
+life.sweets_snacks,pancake,bánh kếp
+life.sweets_snacks,snack,đồ ăn vặt
+life.sweets_snacks,sugar,đường
+life.sweets_snacks,sweetness,vị ngọt
+life.sweets_snacks,dessert,món tráng miệng
+life.cooking_methods,boil,luộc
+life.cooking_methods,fry,chiên
+life.cooking_methods,bake,nướng lò
+life.cooking_methods,grill,nướng vỉ
+life.cooking_methods,steam,hấp
+life.cooking_methods,roast,xào
+life.cooking_methods,stir,khuấy
+life.cooking_methods,chop,băm
+life.cooking_methods,slice,thái lát
+life.cooking_methods,peel,gọt vỏ
+life.cooking_methods,mix,trộn
+life.cooking_methods,knead,nhào bột
+life.cooking_methods,pour,rót
+life.cooking_methods,season,nêm gia vị
+life.cooking_methods,wash vegetables,rửa rau
+life.cooking_methods,cook,nấu ăn
+life.cooking_methods,heat,hâm nóng
+life.cooking_methods,cool down,để nguội
+life.cooking_methods,taste,nếm thử
+life.cooking_methods,serve,dọn món
+life.cooking_methods,stew,ninh nhỏ lửa
+life.cooking_methods,sprinkle,rắc
+life.cooking_methods,cut into cubes,thái hạt lựu
+life.cooking_methods,cooked,đã nấu chín
+life.restaurant,restaurant,nhà hàng
+life.restaurant,menu,thực đơn
+life.restaurant,waiter,người phục vụ
+life.restaurant,bill,hóa đơn
+life.restaurant,table for two,bàn cho hai người
+life.restaurant,order,gọi món
+life.restaurant,breakfast,bữa sáng
+life.restaurant,lunch,bữa trưa
+life.restaurant,dinner,bữa tối
+life.restaurant,starter,món khai vị
+life.restaurant,main course,món chính
+life.restaurant,tip,tiền boa
+life.restaurant,napkin,khăn ăn
+life.restaurant,plate,cái đĩa
+life.restaurant,fork,cái nĩa
+life.restaurant,spoon,cái thìa
+life.restaurant,knife,con dao
+life.restaurant,cup,cái tách
+life.restaurant,bowl,cái bát
+life.restaurant,reservation,đặt chỗ trước
+life.restaurant,delicious,ngon
+life.restaurant,hungry,đói
+life.restaurant,full,no
+life.restaurant,takeaway,đồ ăn mang đi
+life.restaurant,chef,đầu bếp
+life.personal_care,soap,xà phòng
+life.personal_care,shampoo,dầu gội
+life.personal_care,toothbrush,bàn chải đánh răng
+life.personal_care,toothpaste,kem đánh răng
+life.personal_care,towel,khăn tắm
+life.personal_care,comb,cái lược
+life.personal_care,razor,dao cạo
+life.personal_care,perfume,nước hoa
+life.personal_care,lotion,kem dưỡng da
+life.personal_care,sunscreen,kem chống nắng
+life.personal_care,nail clipper,bấm móng tay
+life.personal_care,tissue,khăn giấy
+life.personal_care,deodorant,lăn khử mùi
+life.personal_care,hair oil,dầu dưỡng tóc
+life.personal_care,cotton,bông gòn
+life.personal_care,mouthwash,nước súc miệng
+life.personal_care,miswak,cành siwak
+life.personal_care,face wash,sữa rửa mặt
+life.personal_care,hand wash,xà phòng rửa tay
+life.personal_care,bath,tắm
+life.personal_care,haircut,cắt tóc
+life.personal_care,beard,bộ râu
+life.personal_care,clean hands,bàn tay sạch
+life.personal_care,hygiene,vệ sinh
+life.personal_care,mirror,gương phòng tắm
+life.medical,medicine,thuốc
+life.medical,tablet,viên thuốc
+life.medical,syrup,thuốc siro
+life.medical,injection,mũi tiêm
+life.medical,bandage,băng gạc
+life.medical,thermometer,nhiệt kế
+life.medical,fever,sốt
+life.medical,cough,ho
+life.medical,cold,cảm lạnh
+life.medical,headache,đau đầu
+life.medical,stomachache,đau bụng
+life.medical,toothache,đau răng
+life.medical,pain,cơn đau
+life.medical,wound,vết thương
+life.medical,first aid,sơ cứu
+life.medical,ambulance,xe cứu thương
+life.medical,pharmacy,hiệu thuốc
+life.medical,nurse,y tá
+life.medical,dentist,nha sĩ
+life.medical,patient,bệnh nhân
+life.medical,prescription,đơn thuốc
+life.medical,surgery,phẫu thuật
+life.medical,recovery,hồi phục
+life.medical,healthy,khỏe mạnh
+life.personality,kind,tốt bụng
+life.personality,honest,trung thực
+life.personality,brave,dũng cảm
+life.personality,patient,kiên nhẫn
+life.personality,polite,lịch sự
+life.personality,generous,hào phóng
+life.personality,funny,hài hước
+life.personality,smart,thông minh
+life.personality,shy,nhút nhát
+life.personality,lazy,lười biếng
+life.personality,hardworking,chăm chỉ
+life.personality,calm,điềm tĩnh
+life.personality,curious,tò mò
+life.personality,careful,cẩn thận
+life.personality,creative,sáng tạo
+life.personality,modest,khiêm tốn
+life.personality,trustworthy,đáng tin cậy
+life.personality,friendly,thân thiện
+life.personality,determined,kiên định
+life.personality,grateful,biết ơn
+life.personality,stubborn,bướng bỉnh
+life.personality,responsible,có trách nhiệm
+life.personality,selfish,ích kỷ
+life.personality,cheerful,vui vẻ
+life.relationships,friend,người bạn
+life.relationships,neighbor,hàng xóm
+life.relationships,colleague,đồng nghiệp
+life.relationships,classmate,bạn cùng lớp
+life.relationships,teacher,giáo viên
+life.relationships,guest,khách mời
+life.relationships,host,chủ nhà
+life.relationships,relative,họ hàng
+life.relationships,cousin,anh em họ
+life.relationships,uncle,chú
+life.relationships,aunt,dì
+life.relationships,grandfather,ông nội
+life.relationships,grandmother,bà nội
+life.relationships,nephew,cháu trai
+life.relationships,niece,cháu gái
+life.relationships,twin,anh em sinh đôi
+life.relationships,husband,chồng
+life.relationships,wife,vợ
+life.relationships,in-laws,gia đình thông gia
+life.relationships,stranger,người lạ
+life.relationships,community,cộng đồng
+life.relationships,trust,sự tin tưởng
+life.relationships,help,sự giúp đỡ
+life.relationships,visit,chuyến thăm
+life.relationships,promise,lời hứa
+life.shopping,shop,cửa hàng
+life.shopping,market,chợ
+life.shopping,supermarket,siêu thị
+life.shopping,price,giá cả
+life.shopping,discount,giảm giá
+life.shopping,cash,tiền mặt
+life.shopping,credit card,thẻ tín dụng
+life.shopping,receipt,biên lai
+life.shopping,basket,cái giỏ
+life.shopping,shopping cart,xe đẩy hàng
+life.shopping,cashier,thu ngân
+life.shopping,customer,khách hàng
+life.shopping,seller,người bán
+life.shopping,buy,mua
+life.shopping,sell,bán
+life.shopping,pay,thanh toán
+life.shopping,change,tiền thừa
+life.shopping,expensive,đắt
+life.shopping,cheap,rẻ
+life.shopping,size,kích cỡ
+life.shopping,fit,vừa vặn
+life.shopping,bag,túi xách
+life.shopping,shopping list,danh sách mua sắm
+life.shopping,open,đang mở cửa
+life.shopping,closed,đã đóng cửa
+life.hobbies,reading,đọc sách
+life.hobbies,drawing,vẽ
+life.hobbies,painting,hội họa
+life.hobbies,photography,nhiếp ảnh
+life.hobbies,gardening,làm vườn
+life.hobbies,cooking,sở thích nấu ăn
+life.hobbies,fishing,câu cá
+life.hobbies,hiking,đi bộ đường dài
+life.hobbies,cycling,đạp xe
+life.hobbies,swimming,bơi lội
+life.hobbies,chess,cờ vua
+life.hobbies,puzzle,trò xếp hình
+life.hobbies,collecting,sưu tầm
+life.hobbies,knitting,đan len
+life.hobbies,sewing,may vá
+life.hobbies,writing,viết lách
+life.hobbies,calligraphy,thư pháp
+life.hobbies,travel,du lịch
+life.hobbies,camping,cắm trại
+life.hobbies,football,bóng đá
+life.hobbies,cricket,crikê
+life.hobbies,badminton,cầu lông
+life.hobbies,volunteering,tình nguyện
+life.hobbies,learning,học tập
+life.kids_play,toy,đồ chơi
+life.kids_play,ball,quả bóng
+life.kids_play,doll,búp bê
+life.kids_play,puzzle piece,mảnh ghép
+life.kids_play,building blocks,khối xếp hình
+life.kids_play,slide,cầu trượt
+life.kids_play,swing,cái xích đu
+life.kids_play,playground,sân chơi
+life.kids_play,kite,con diều
+life.kids_play,balloon,quả bóng bay
+life.kids_play,crayon,bút sáp màu
+life.kids_play,coloring book,sách tô màu
+life.kids_play,story,câu chuyện
+life.kids_play,hide and seek,trốn tìm
+life.kids_play,jump rope,nhảy dây
+life.kids_play,marbles,bi ve
+life.kids_play,toy car,xe đồ chơi
+life.kids_play,sandbox,hố cát
+life.kids_play,bicycle,xe đạp
+life.kids_play,play,chơi
+life.kids_play,laugh,cười
+life.kids_play,race,cuộc đua
+life.kids_play,game,trò chơi
+life.kids_play,team,đội
+life.appearance,tall,cao
+life.appearance,short,thấp
+life.appearance,thin,gầy
+life.appearance,strong,khỏe
+life.appearance,young,trẻ
+life.appearance,old,già
+life.appearance,beautiful,xinh đẹp
+life.appearance,handsome,đẹp trai
+life.appearance,neat,gọn gàng
+life.appearance,black hair,tóc đen
+life.appearance,long hair,tóc dài
+life.appearance,curly hair,tóc xoăn
+life.appearance,brown eyes,mắt nâu
+life.appearance,smile,nụ cười
+life.appearance,glasses,kính mắt
+life.appearance,hat,mũ
+life.appearance,scarf,khăn quàng
+life.appearance,clean clothes,quần áo sạch
+life.appearance,pale,xanh xao
+life.appearance,tanned,rám nắng
+life.appearance,wrinkle,nếp nhăn
+life.appearance,face,khuôn mặt
+life.appearance,height,chiều cao
+life.appearance,weight,cân nặng
+life.senses,sight,thị giác
+life.senses,hearing,thính giác
+life.senses,smell,khứu giác
+life.senses,taste,vị giác
+life.senses,touch,xúc giác
+life.senses,see,nhìn
+life.senses,hear,nghe
+life.senses,feel,cảm nhận
+life.senses,loud noise,tiếng ồn lớn
+life.senses,silence,sự im lặng
+life.senses,sweet taste,vị ngọt đường
+life.senses,bitter,đắng
+life.senses,salty,mặn
+life.senses,sour taste,vị chua
+life.senses,soft,mềm
+life.senses,rough,thô ráp
+life.senses,smooth,mịn
+life.senses,hot,nóng
+life.senses,cold,lạnh
+life.senses,fragrant,thơm
+life.senses,bright light,ánh sáng chói
+life.senses,sound,âm thanh
+life.senses,color,màu sắc
+life.senses,blurry,mờ nhòe
+study.subjects,mathematics,toán học
+study.subjects,science,khoa học
+study.subjects,physics,vật lý
+study.subjects,chemistry,hóa học
+study.subjects,biology,sinh học
+study.subjects,history,lịch sử
+study.subjects,geography,địa lý
+study.subjects,language,ngôn ngữ
+study.subjects,literature,văn học
+study.subjects,grammar,ngữ pháp
+study.subjects,art,mỹ thuật
+study.subjects,physical education,thể dục
+study.subjects,computer science,tin học
+study.subjects,economics,kinh tế học
+study.subjects,philosophy,triết học
+study.subjects,psychology,tâm lý học
+study.subjects,medicine,y học
+study.subjects,engineering,kỹ thuật
+study.subjects,law,luật
+study.subjects,astronomy,thiên văn học
+study.subjects,handwriting,chữ viết tay
+study.subjects,reading,tiết đọc
+study.subjects,spelling,chính tả
+study.subjects,subject,môn học
+study.math,number,con số
+study.math,addition,phép cộng
+study.math,subtraction,phép trừ
+study.math,multiplication,phép nhân
+study.math,division,phép chia
+study.math,fraction,phân số
+study.math,decimal,số thập phân
+study.math,percentage,phần trăm
+study.math,equation,phương trình
+study.math,angle,góc
+study.math,triangle,hình tam giác
+study.math,square,hình vuông
+study.math,circle,hình tròn
+study.math,rectangle,hình chữ nhật
+study.math,line,đường thẳng
+study.math,area,diện tích
+study.math,perimeter,chu vi
+study.math,volume,thể tích
+study.math,average,trung bình
+study.math,zero,số không
+study.math,even number,số chẵn
+study.math,odd number,số lẻ
+study.math,total,tổng
+study.math,calculate,tính toán
+study.science_lab,experiment,thí nghiệm
+study.science_lab,microscope,kính hiển vi
+study.science_lab,test tube,ống nghiệm
+study.science_lab,beaker,cốc thủy tinh
+study.science_lab,magnet,nam châm
+study.science_lab,atom,nguyên tử
+study.science_lab,molecule,phân tử
+study.science_lab,energy,năng lượng
+study.science_lab,force,lực
+study.science_lab,gravity,trọng lực
+study.science_lab,electricity,điện
+study.science_lab,circuit,mạch điện
+study.science_lab,temperature,nhiệt độ
+study.science_lab,measurement,phép đo
+study.science_lab,scale,cái cân
+study.science_lab,result,kết quả
+study.science_lab,hypothesis,giả thuyết
+study.science_lab,observation,quan sát
+study.science_lab,liquid,chất lỏng
+study.science_lab,solid,chất rắn
+study.science_lab,gas,chất khí
+study.science_lab,oxygen,ôxy
+study.science_lab,cell,tế bào
+study.science_lab,laboratory,phòng thí nghiệm
+study.computing,program,chương trình
+study.computing,software,phần mềm
+study.computing,hardware,phần cứng
+study.computing,file,tập tin
+study.computing,folder,thư mục
+study.computing,password,mật khẩu
+study.computing,internet,mạng internet
+study.computing,website,trang web
+study.computing,email,thư điện tử
+study.computing,download,tải xuống
+study.computing,upload,tải lên
+study.computing,search,tìm kiếm
+study.computing,click,nhấp chuột
+study.computing,data,dữ liệu
+study.computing,code,mã lệnh
+study.computing,application,ứng dụng
+study.computing,network,mạng lưới
+study.computing,virus,vi-rút
+study.computing,backup,sao lưu
+study.computing,update,cập nhật
+study.computing,account,tài khoản
+study.computing,link,đường liên kết
+study.computing,save,lưu lại
+study.computing,delete,xóa bỏ
+study.phone_comm,phone call,cuộc gọi điện thoại
+study.phone_comm,message,tin nhắn
+study.phone_comm,text message,tin nhắn văn bản
+study.phone_comm,contact,danh bạ liên lạc
+study.phone_comm,phone number,số điện thoại
+study.phone_comm,signal,tín hiệu
+study.phone_comm,voicemail,hộp thư thoại
+study.phone_comm,video call,cuộc gọi video
+study.phone_comm,ring,chuông reo
+study.phone_comm,answer the phone,nghe máy
+study.phone_comm,hang up,cúp máy
+study.phone_comm,busy line,máy bận
+study.phone_comm,wrong number,gọi nhầm số
+study.phone_comm,speak slowly,nói chậm thôi
+study.phone_comm,repeat please,xin nhắc lại
+study.phone_comm,call back,gọi lại
+study.phone_comm,leave a message,để lại lời nhắn
+study.phone_comm,send,gửi đi
+study.phone_comm,receive,nhận được
+study.phone_comm,attachment,tệp đính kèm
+study.phone_comm,reply,trả lời
+study.phone_comm,forward,chuyển tiếp
+study.phone_comm,notification,thông báo
+study.phone_comm,online,trực tuyến
+study.adverbs,always,luôn luôn
+study.adverbs,never,không bao giờ
+study.adverbs,sometimes,thỉnh thoảng
+study.adverbs,often,thường xuyên
+study.adverbs,usually,thông thường
+study.adverbs,rarely,hiếm khi
+study.adverbs,now,bây giờ
+study.adverbs,soon,sắp tới
+study.adverbs,already,đã rồi
+study.adverbs,yet,vẫn chưa
+study.adverbs,again,một lần nữa
+study.adverbs,together,cùng nhau
+study.adverbs,quickly,nhanh chóng
+study.adverbs,slowly,chậm rãi
+study.adverbs,carefully,cẩn thận
+study.adverbs,well,tốt
+study.adverbs,very,rất
+study.adverbs,too,quá
+study.adverbs,almost,gần như
+study.adverbs,only,chỉ
+study.adverbs,here,ở đây
+study.adverbs,there,ở đó
+study.adverbs,everywhere,khắp nơi
+study.adverbs,today,hôm nay
+study.adverbs,tomorrow,ngày mai
+study.adverbs,yesterday,hôm qua
+study.prepositions,in,trong
+study.prepositions,on,trên
+study.prepositions,under,dưới
+study.prepositions,above,phía trên
+study.prepositions,between,giữa
+study.prepositions,behind,phía sau
+study.prepositions,in front of,phía trước
+study.prepositions,next to,bên cạnh
+study.prepositions,near,gần
+study.prepositions,inside,bên trong
+study.prepositions,outside,bên ngoài
+study.prepositions,with,cùng với
+study.prepositions,without,không có
+study.prepositions,from,từ
+study.prepositions,to,đến
+study.prepositions,for,dành cho
+study.prepositions,about,về
+study.prepositions,before,trước khi
+study.prepositions,after,sau khi
+study.prepositions,during,trong lúc
+study.prepositions,until,cho đến khi
+study.prepositions,across,băng qua
+study.prepositions,through,xuyên qua
+study.prepositions,towards,hướng về
+study.prepositions,around,xung quanh
+study.verbs_motion,go,đi
+study.verbs_motion,come,đến nơi
+study.verbs_motion,walk,đi bộ
+study.verbs_motion,run,chạy
+study.verbs_motion,jump,nhảy
+study.verbs_motion,climb,leo
+study.verbs_motion,enter,bước vào
+study.verbs_motion,leave,rời đi
+study.verbs_motion,arrive,tới nơi
+study.verbs_motion,return,quay về
+study.verbs_motion,turn,rẽ
+study.verbs_motion,stop,dừng lại
+study.verbs_motion,follow,đi theo
+study.verbs_motion,go across,đi ngang qua
+study.verbs_motion,fall,ngã
+study.verbs_motion,rise,nâng lên
+study.verbs_motion,move,di chuyển
+study.verbs_motion,travel,đi du hành
+study.verbs_motion,fly,bay
+study.verbs_motion,swim,bơi
+study.verbs_motion,ride,cưỡi
+study.verbs_motion,drive,lái xe
+study.verbs_motion,carry,mang vác
+study.verbs_motion,push,đẩy
+study.verbs_motion,pull,kéo
+study.verbs_mind,think,suy nghĩ
+study.verbs_mind,know,biết
+study.verbs_mind,understand,hiểu
+study.verbs_mind,remember,nhớ
+study.verbs_mind,forget,quên
+study.verbs_mind,believe,tin tưởng
+study.verbs_mind,decide,quyết định
+study.verbs_mind,imagine,tưởng tượng
+study.verbs_mind,learn,học hỏi
+study.verbs_mind,wonder,tự hỏi
+study.verbs_mind,guess,đoán
+study.verbs_mind,doubt,nghi ngờ
+study.verbs_mind,hope,hy vọng
+study.verbs_mind,want,muốn
+study.verbs_mind,need,cần
+study.verbs_mind,like,thích
+study.verbs_mind,prefer,ưa chuộng hơn
+study.verbs_mind,choose,lựa chọn
+study.verbs_mind,agree,đồng ý
+study.verbs_mind,disagree,không đồng ý
+study.verbs_mind,focus,tập trung
+study.verbs_mind,notice,để ý
+study.verbs_mind,realize,nhận ra
+study.verbs_mind,consider,cân nhắc
+study.business,company,công ty
+study.business,manager,quản lý
+study.business,employee,nhân viên
+study.business,salary,tiền lương
+study.business,contract,hợp đồng
+study.business,customer service,dịch vụ khách hàng
+study.business,profit,lợi nhuận
+study.business,price list,bảng giá
+study.business,invoice,hóa đơn bán hàng
+study.business,meeting room,phòng họp
+study.business,project,dự án
+study.business,deadline,hạn chót
+study.business,budget,ngân sách
+study.business,client,thân chủ
+study.business,partner,đối tác
+study.business,market,thị trường
+study.business,product,sản phẩm
+study.business,service,dịch vụ
+study.business,report,bản báo cáo
+study.business,goal,mục tiêu
+study.business,team leader,trưởng nhóm
+study.business,interview,buổi phỏng vấn
+study.business,resume,sơ yếu lý lịch
+study.business,trade,thương mại
+study.documents,document,tài liệu
+study.documents,form,mẫu đơn
+study.documents,signature,chữ ký
+study.documents,passport,hộ chiếu
+study.documents,identity card,thẻ căn cước
+study.documents,certificate,giấy chứng nhận
+study.documents,letter,bức thư
+study.documents,envelope,phong bì
+study.documents,stamp,con tem
+study.documents,copy,bản sao
+study.documents,original,bản gốc
+study.documents,application form,đơn xin
+study.documents,address,địa chỉ
+study.documents,year of birth,năm sinh
+study.documents,name,tên
+study.documents,page,trang giấy
+study.documents,folder,bìa hồ sơ
+study.documents,paper,tờ giấy
+study.documents,pen,cây bút
+study.documents,print,in ấn
+study.documents,scan,quét hình
+study.documents,fill in,điền vào
+study.documents,sign,ký tên
+study.documents,file,tệp
+study.media_news,news,tin tức
+study.media_news,newspaper,tờ báo
+study.media_news,magazine,tạp chí
+study.media_news,radio,đài phát thanh
+study.media_news,television channel,kênh truyền hình
+study.media_news,headline,tiêu đề chính
+study.media_news,article,bài báo
+study.media_news,report,bản tin
+study.media_news,journalist,nhà báo
+study.media_news,interview,cuộc phỏng vấn báo chí
+study.media_news,documentary,phim tài liệu
+study.media_news,weather forecast,dự báo thời tiết
+study.media_news,advertisement,quảng cáo
+study.media_news,source,nguồn tin
+study.media_news,fact,sự thật
+study.media_news,opinion,ý kiến
+study.media_news,channel,kênh
+study.media_news,podcast,podcast
+study.media_news,video,video
+study.media_news,photo,bức ảnh
+study.media_news,subscribe,đăng ký theo dõi
+study.media_news,publish,xuất bản
+study.media_news,read the news,đọc tin tức
+study.media_news,watch,xem
+study.media_news,broadcast,phát sóng
+study.language_learning,word,từ ngữ
+study.language_learning,sentence,câu văn
+study.language_learning,letter,chữ cái
+study.language_learning,alphabet,bảng chữ cái
+study.language_learning,pronunciation,cách phát âm
+study.language_learning,meaning,ý nghĩa
+study.language_learning,translation,bản dịch
+study.language_learning,dictionary,từ điển
+study.language_learning,vocabulary,vốn từ vựng
+study.language_learning,conversation,cuộc trò chuyện
+study.language_learning,question,câu hỏi
+study.language_learning,answer,câu trả lời
+study.language_learning,example,ví dụ
+study.language_learning,mistake,lỗi sai
+study.language_learning,correct,sửa lỗi
+study.language_learning,practice,luyện tập
+study.language_learning,lesson,bài học
+study.language_learning,accent,giọng điệu
+study.language_learning,native speaker,người bản ngữ
+study.language_learning,fluent,lưu loát
+study.language_learning,beginner,người mới học
+study.language_learning,advanced,trình độ cao
+study.language_learning,memorize,ghi nhớ
+study.language_learning,review,ôn tập
+study.exams_study,exam,kỳ thi
+study.exams_study,test,bài kiểm tra
+study.exams_study,grade,điểm số
+study.exams_study,pass,đỗ
+study.exams_study,fail,trượt
+study.exams_study,homework,bài tập về nhà
+study.exams_study,notebook,quyển vở
+study.exams_study,textbook,sách giáo khoa
+study.exams_study,timetable,thời khóa biểu
+study.exams_study,schedule,lịch trình
+study.exams_study,revision,ôn lại
+study.exams_study,score,số điểm
+study.exams_study,diploma,bằng cao đẳng
+study.exams_study,degree,bằng đại học
+study.exams_study,scholarship,học bổng
+study.exams_study,semester,học kỳ
+study.exams_study,lecture,bài giảng
+study.exams_study,library,thư viện
+study.exams_study,student,sinh viên
+study.exams_study,university,trường đại học
+study.exams_study,school,trường học
+study.exams_study,research,nghiên cứu
+study.exams_study,knowledge,kiến thức
+study.exams_study,concentrate,tập trung tư tưởng
+study.quantities,a lot,rất nhiều
+study.quantities,a little,một chút
+study.quantities,many,nhiều
+study.quantities,few,vài
+study.quantities,some,một số
+study.quantities,all,tất cả
+study.quantities,none,không có gì
+study.quantities,half,một nửa
+study.quantities,quarter,một phần tư
+study.quantities,double,gấp đôi
+study.quantities,pair,cặp
+study.quantities,dozen,tá
+study.quantities,hundred,một trăm
+study.quantities,thousand,một nghìn
+study.quantities,million,một triệu
+study.quantities,kilogram,ki-lô-gam
+study.quantities,gram,gam
+study.quantities,liter,lít
+study.quantities,meter,mét
+study.quantities,kilometer,ki-lô-mét
+study.quantities,centimeter,xen-ti-mét
+study.quantities,piece,mẩu
+study.quantities,bunch,chùm
+study.quantities,enough,đủ
+study.quantities,more,nhiều hơn
+study.quantities,less,ít hơn
+study.calendar,day,ngày
+study.calendar,week,tuần
+study.calendar,month,tháng
+study.calendar,year,năm
+study.calendar,Monday,thứ Hai
+study.calendar,Tuesday,thứ Ba
+study.calendar,Wednesday,thứ Tư
+study.calendar,Thursday,thứ Năm
+study.calendar,Friday,thứ Sáu
+study.calendar,Saturday,thứ Bảy
+study.calendar,Sunday,Chủ nhật
+study.calendar,weekend,cuối tuần
+study.calendar,January,tháng Một
+study.calendar,February,tháng Hai
+study.calendar,March,tháng Ba
+study.calendar,April,tháng Tư
+study.calendar,May,tháng Năm
+study.calendar,June,tháng Sáu
+study.calendar,July,tháng Bảy
+study.calendar,August,tháng Tám
+study.calendar,September,tháng Chín
+study.calendar,October,tháng Mười
+study.calendar,November,tháng Mười Một
+study.calendar,December,tháng Mười Hai
+study.calendar,season,mùa
+study.calendar,spring,mùa xuân
+study.calendar,summer,mùa hè
+study.calendar,autumn,mùa thu
+study.calendar,winter,mùa đông
+study.calendar,hour,giờ
+study.calendar,minute,phút
+study.calendar,second,giây
+study.calendar,noon,buổi trưa
+study.calendar,midnight,nửa đêm
+study.calendar,calendar,lịch
+study.calendar,day of the month,ngày trong tháng
+study.calendar,holiday,ngày nghỉ lễ
+study.calendar,Ramadan,tháng Ramadan
+study.calendar,Eid,lễ Eid
+world.geography,mountain,ngọn núi
+world.geography,hill,ngọn đồi
+world.geography,valley,thung lũng
+world.geography,river,dòng sông
+world.geography,lake,hồ nước
+world.geography,sea,biển
+world.geography,ocean,đại dương
+world.geography,island,hòn đảo
+world.geography,desert,sa mạc
+world.geography,forest,rừng
+world.geography,plain,đồng bằng
+world.geography,plateau,cao nguyên
+world.geography,coast,bờ biển
+world.geography,beach,bãi biển
+world.geography,waterfall,thác nước
+world.geography,volcano,núi lửa
+world.geography,cave,hang động
+world.geography,map,bản đồ
+world.geography,continent,châu lục
+world.geography,north,phía bắc
+world.geography,south,phía nam
+world.geography,east,phía đông
+world.geography,west,phía tây
+world.geography,globe,quả địa cầu
+world.water_sea,wave,con sóng
+world.water_sea,tide,thủy triều
+world.water_sea,salt water,nước mặn
+world.water_sea,fresh water,nước ngọt
+world.water_sea,spring,mạch nước
+world.water_sea,well,giếng nước
+world.water_sea,pond,cái ao
+world.water_sea,stream,con suối
+world.water_sea,rain,mưa
+world.water_sea,flood,lũ lụt
+world.water_sea,dam,con đập
+world.water_sea,bay,vịnh
+world.water_sea,harbor,bến cảng
+world.water_sea,boat,chiếc thuyền
+world.water_sea,ship,con tàu
+world.water_sea,sail,chèo thuyền buồm
+world.water_sea,anchor,mỏ neo
+world.water_sea,lighthouse,ngọn hải đăng
+world.water_sea,shell,vỏ sò
+world.water_sea,coral,san hô
+world.water_sea,sand,cát
+world.water_sea,deep,sâu
+world.water_sea,shallow,nông
+world.water_sea,drop,giọt nước
+world.countries,country,quốc gia
+world.countries,capital,thủ đô
+world.countries,flag,lá cờ
+world.countries,border,biên giới
+world.countries,citizen,công dân
+world.countries,nationality,quốc tịch
+world.countries,Saudi Arabia,Ả Rập Xê Út
+world.countries,Egypt,Ai Cập
+world.countries,Jordan,Gioóc-đa-ni
+world.countries,Syria,Xy-ri
+world.countries,Iraq,I-rắc
+world.countries,Turkey,Thổ Nhĩ Kỳ
+world.countries,Iran,I-ran
+world.countries,India,Ấn Độ
+world.countries,Pakistan,Pa-ki-xtan
+world.countries,Bangladesh,Băng-la-đét
+world.countries,China,Trung Quốc
+world.countries,Japan,Nhật Bản
+world.countries,Indonesia,In-đô-nê-xi-a
+world.countries,Malaysia,Ma-lai-xi-a
+world.countries,Russia,Nga
+world.countries,Germany,Đức
+world.countries,France,Pháp
+world.countries,Spain,Tây Ban Nha
+world.countries,Italy,Ý
+world.countries,United Kingdom,Vương quốc Anh
+world.countries,United States,Hoa Kỳ
+world.countries,Canada,Ca-na-đa
+world.countries,Brazil,Bra-xin
+world.countries,Nigeria,Ni-giê-ri-a
+world.countries,Morocco,Ma-rốc
+world.countries,Australia,Úc
+world.plants_trees,tree,cây
+world.plants_trees,flower,bông hoa
+world.plants_trees,rose,hoa hồng
+world.plants_trees,grass,cỏ
+world.plants_trees,leaf,chiếc lá
+world.plants_trees,branch,cành cây
+world.plants_trees,root,rễ cây
+world.plants_trees,seed,hạt giống
+world.plants_trees,trunk,thân cây
+world.plants_trees,bush,bụi cây
+world.plants_trees,palm tree,cây cọ
+world.plants_trees,olive tree,cây ô liu
+world.plants_trees,oak,cây sồi
+world.plants_trees,pine,cây thông
+world.plants_trees,bamboo,cây tre
+world.plants_trees,cactus,xương rồng
+world.plants_trees,moss,rêu
+world.plants_trees,petal,cánh hoa
+world.plants_trees,fruit tree,cây ăn quả
+world.plants_trees,mango tree,cây xoài
+world.plants_trees,banana tree,cây chuối
+world.plants_trees,bloom,nở hoa
+world.plants_trees,grow,lớn lên
+world.plants_trees,plant,cây trồng
+world.farm,farm,nông trại
+world.farm,farmer,nông dân
+world.farm,field,cánh đồng
+world.farm,crop,mùa màng
+world.farm,harvest,thu hoạch
+world.farm,plow,cày ruộng
+world.farm,tractor,máy cày
+world.farm,barn,chuồng trại
+world.farm,irrigation,tưới tiêu
+world.farm,wheat,lúa mì
+world.farm,rice,lúa gạo
+world.farm,corn,ngô
+world.farm,barley,lúa mạch
+world.farm,orchard,vườn cây ăn quả
+world.farm,greenhouse,nhà kính
+world.farm,fertilizer,phân bón
+world.farm,soil,đất
+world.farm,scarecrow,bù nhìn
+world.farm,well water,nước giếng
+world.farm,hay,rơm khô
+world.farm,sheep,con cừu
+world.farm,cow,con bò
+world.farm,goat,con dê
+world.farm,chicken,gà
+world.space,sun,mặt trời
+world.space,moon,mặt trăng
+world.space,star,ngôi sao
+world.space,planet,hành tinh
+world.space,earth,trái đất
+world.space,Mars,sao Hỏa
+world.space,Jupiter,sao Mộc
+world.space,Saturn,sao Thổ
+world.space,galaxy,thiên hà
+world.space,sky,bầu trời
+world.space,cloud,đám mây
+world.space,comet,sao chổi
+world.space,rocket,tên lửa
+world.space,astronaut,phi hành gia
+world.space,telescope,kính viễn vọng
+world.space,orbit,quỹ đạo
+world.space,eclipse,nhật thực
+world.space,universe,vũ trụ
+world.space,satellite,vệ tinh
+world.space,space,không gian
+world.space,light year,năm ánh sáng
+world.space,crescent moon,trăng lưỡi liềm
+world.space,full moon,trăng tròn
+world.space,night sky,bầu trời đêm
+world.environment,nature,thiên nhiên
+world.environment,environment,môi trường
+world.environment,pollution,ô nhiễm
+world.environment,recycling,tái chế
+world.environment,waste,chất thải
+world.environment,climate,khí hậu
+world.environment,energy saving,tiết kiệm năng lượng
+world.environment,solar energy,năng lượng mặt trời
+world.environment,wind energy,năng lượng gió
+world.environment,clean air,không khí sạch
+world.environment,drought,hạn hán
+world.environment,earthquake,động đất
+world.environment,storm,cơn bão
+world.environment,protect,bảo vệ
+world.environment,save water,tiết kiệm nước
+world.environment,plastic,nhựa
+world.environment,trash can,thùng rác
+world.environment,reuse,tái sử dụng
+world.environment,green,xanh
+world.environment,wildlife,động vật hoang dã
+world.environment,natural resources,tài nguyên thiên nhiên
+world.environment,planet earth,hành tinh xanh
+world.environment,temperature rise,nhiệt độ tăng
+world.environment,garbage,rác thải
+world.buildings_places,house,ngôi nhà
+world.buildings_places,apartment,căn hộ
+world.buildings_places,building,tòa nhà
+world.buildings_places,school,trường học
+world.buildings_places,hospital,bệnh viện
+world.buildings_places,mosque,nhà thờ Hồi giáo
+world.buildings_places,library,thư viện
+world.buildings_places,bank,ngân hàng
+world.buildings_places,post office,bưu điện
+world.buildings_places,police station,đồn cảnh sát
+world.buildings_places,fire station,trạm cứu hỏa
+world.buildings_places,market place,khu chợ
+world.buildings_places,park,công viên
+world.buildings_places,museum,viện bảo tàng
+world.buildings_places,stadium,sân vận động
+world.buildings_places,factory,nhà máy
+world.buildings_places,bakery,lò bánh mì
+world.buildings_places,pharmacy,nhà thuốc
+world.buildings_places,university,trường đại học lớn
+world.buildings_places,bridge,cây cầu
+world.buildings_places,tower,tòa tháp
+world.buildings_places,castle,lâu đài
+world.buildings_places,village,làng quê
+world.buildings_places,city,thành phố
+world.buildings_places,street,con phố
+world.vehicles,car,xe hơi
+world.vehicles,bus,xe buýt
+world.vehicles,train,tàu hỏa
+world.vehicles,airplane,máy bay
+world.vehicles,bicycle,xe đạp
+world.vehicles,motorcycle,xe máy
+world.vehicles,truck,xe tải
+world.vehicles,taxi,xe taxi
+world.vehicles,tram,xe điện bánh sắt
+world.vehicles,metro,tàu điện ngầm
+world.vehicles,helicopter,trực thăng
+world.vehicles,ambulance car,xe cấp cứu
+world.vehicles,tractor,máy kéo nông nghiệp
+world.vehicles,scooter,xe tay ga
+world.vehicles,rickshaw,xe xích lô
+world.vehicles,wheel,bánh xe
+world.vehicles,engine,động cơ
+world.vehicles,fuel,nhiên liệu
+world.vehicles,tire,lốp xe
+world.vehicles,steering wheel,vô lăng
+world.vehicles,seat belt,dây an toàn
+world.vehicles,brake,phanh
+world.vehicles,horn,còi xe
+world.vehicles,license plate,biển số xe
+world.airport,airport,sân bay
+world.airport,flight,chuyến bay
+world.airport,ticket,vé
+world.airport,boarding pass,thẻ lên máy bay
+world.airport,luggage,hành lý
+world.airport,suitcase,va li
+world.airport,passport control,kiểm tra hộ chiếu
+world.airport,customs,hải quan
+world.airport,gate,cửa lên máy bay
+world.airport,runway,đường băng
+world.airport,pilot,phi công
+world.airport,passenger,hành khách
+world.airport,departure,giờ khởi hành
+world.airport,arrival,giờ đến
+world.airport,delay,sự chậm trễ
+world.airport,check-in,làm thủ tục
+world.airport,window seat,ghế cạnh cửa sổ
+world.airport,security check,kiểm tra an ninh
+world.airport,visa,thị thực
+world.airport,baggage claim,nơi nhận hành lý
+world.airport,take off,cất cánh
+world.airport,land,hạ cánh
+world.airport,round trip,vé khứ hồi
+world.airport,terminal,nhà ga
+world.hotel_tourism,hotel,khách sạn
+world.hotel_tourism,room,phòng nghỉ
+world.hotel_tourism,reception,quầy lễ tân
+world.hotel_tourism,reservation,đặt phòng
+world.hotel_tourism,key card,thẻ chìa khóa
+world.hotel_tourism,breakfast included,bao gồm bữa sáng
+world.hotel_tourism,tourist,khách du lịch
+world.hotel_tourism,guide,hướng dẫn viên
+world.hotel_tourism,tour,chuyến tham quan
+world.hotel_tourism,souvenir,quà lưu niệm
+world.hotel_tourism,postcard,bưu thiếp
+world.hotel_tourism,sightseeing,ngắm cảnh
+world.hotel_tourism,camera,máy chụp hình
+world.hotel_tourism,map,bản đồ thành phố
+world.hotel_tourism,vacation,kỳ nghỉ
+world.hotel_tourism,check out,trả phòng
+world.hotel_tourism,room for one,phòng đơn
+world.hotel_tourism,double room,phòng đôi
+world.hotel_tourism,towel service,dịch vụ khăn tắm
+world.hotel_tourism,elevator,thang máy
+world.hotel_tourism,view,cảnh quan
+world.hotel_tourism,ancient site,di tích cổ
+world.hotel_tourism,travel bag,túi du lịch
+world.sports_fitness,exercise,tập thể dục
+world.sports_fitness,run,chạy bộ
+world.sports_fitness,walk,đi dạo
+world.sports_fitness,stretch,giãn cơ
+world.sports_fitness,push-up,chống đẩy
+world.sports_fitness,sit-up,gập bụng
+world.sports_fitness,yoga,yoga
+world.sports_fitness,gym,phòng tập
+world.sports_fitness,coach,huấn luyện viên
+world.sports_fitness,team sport,môn thể thao đồng đội
+world.sports_fitness,match,trận đấu
+world.sports_fitness,goal,bàn thắng
+world.sports_fitness,referee,trọng tài
+world.sports_fitness,winner,người thắng cuộc
+world.sports_fitness,loser,người thua cuộc
+world.sports_fitness,medal,huy chương
+world.sports_fitness,tennis,quần vợt
+world.sports_fitness,basketball,bóng rổ
+world.sports_fitness,volleyball,bóng chuyền
+world.sports_fitness,wrestling,đấu vật
+world.sports_fitness,archery,bắn cung
+world.sports_fitness,jogging,chạy chậm
+world.sports_fitness,sweat,mồ hôi
+world.sports_fitness,warm up,khởi động
+world.sports_fitness,fit,cân đối
+world.professions,doctor,bác sĩ
+world.professions,teacher,nghề giáo viên
+world.professions,engineer,kỹ sư
+world.professions,farmer,người nông dân
+world.professions,driver,tài xế
+world.professions,pilot,phi công lái máy bay
+world.professions,nurse,nghề y tá
+world.professions,lawyer,luật sư
+world.professions,judge,thẩm phán
+world.professions,police officer,cảnh sát viên
+world.professions,firefighter,lính cứu hỏa
+world.professions,baker,thợ làm bánh
+world.professions,tailor,thợ may
+world.professions,carpenter,thợ mộc
+world.professions,plumber,thợ sửa ống nước
+world.professions,electrician,thợ điện
+world.professions,mechanic,thợ cơ khí
+world.professions,cook,đầu bếp nấu ăn
+world.professions,shopkeeper,chủ tiệm
+world.professions,accountant,kế toán
+world.professions,programmer,lập trình viên
+world.professions,writer,nhà văn
+world.professions,artist,nghệ sĩ
+world.professions,scientist,nhà khoa học
+world.professions,pharmacist,dược sĩ
+world.workplace_tools,computer desk,bàn máy tính
+world.workplace_tools,stapler,cái dập ghim
+world.workplace_tools,scissors,cái kéo
+world.workplace_tools,ruler,cái thước kẻ
+world.workplace_tools,pencil,bút chì
+world.workplace_tools,eraser,cục tẩy
+world.workplace_tools,marker,bút dạ
+world.workplace_tools,notepad,sổ ghi chép
+world.workplace_tools,calculator,máy tính bỏ túi
+world.workplace_tools,whiteboard,bảng trắng
+world.workplace_tools,projector,máy chiếu
+world.workplace_tools,photocopier,máy photocopy
+world.workplace_tools,paper clip,cái kẹp giấy
+world.workplace_tools,helmet,mũ bảo hiểm
+world.workplace_tools,gloves,găng tay bảo hộ
+world.workplace_tools,safety glasses,kính bảo hộ
+world.workplace_tools,uniform,đồng phục
+world.workplace_tools,badge,huy hiệu
+world.workplace_tools,forklift,xe nâng
+world.workplace_tools,crane,cần cẩu
+world.workplace_tools,bulldozer,xe ủi đất
+world.workplace_tools,wheelbarrow,xe cút kít
+world.workplace_tools,workbench,bàn thợ
+world.safety,danger,nguy hiểm
+world.safety,safe,an toàn
+world.safety,careful,cẩn trọng
+world.safety,fire,lửa
+world.safety,fire extinguisher,bình chữa cháy
+world.safety,emergency exit,lối thoát hiểm
+world.safety,help,cứu giúp
+world.safety,police,công an
+world.safety,warning,cảnh báo
+world.safety,alarm,chuông báo động
+world.safety,first aid kit,hộp sơ cứu
+world.safety,seat belt safety,thắt dây an toàn
+world.safety,helmet safety,đội mũ bảo hiểm
+world.safety,crosswalk,vạch qua đường
+world.safety,traffic light,đèn giao thông
+world.safety,red light,đèn đỏ
+world.safety,green light,đèn xanh
+world.safety,speed limit,giới hạn tốc độ
+world.safety,accident,tai nạn
+world.safety,lost,bị lạc
+world.safety,slippery,trơn trượt
+world.safety,do not touch,không được chạm vào
+world.safety,no entry,cấm vào
+world.safety,careful driving,lái xe cẩn thận
+world.directions,left,bên trái
+world.directions,right,bên phải
+world.directions,straight,thẳng
+world.directions,up,hướng lên
+world.directions,down,hướng xuống
+world.directions,here,chỗ này
+world.directions,there,chỗ kia
+world.directions,far,xa
+world.directions,near,ở gần
+world.directions,corner,góc phố
+world.directions,intersection,ngã tư
+world.directions,turn left,rẽ trái
+world.directions,turn right,rẽ phải
+world.directions,go straight,đi thẳng
+world.directions,opposite,đối diện
+world.directions,beside,kế bên
+world.directions,middle,ở giữa
+world.directions,where is,ở đâu
+world.directions,distance,khoảng cách
+world.directions,address,vị trí
+world.directions,road sign,biển báo đường
+world.directions,map reading,xem bản đồ
+world.directions,lost way,lạc đường
+world.directions,route,tuyến đường
+world.shapes_sizes,round,hình tròn
+world.shapes_sizes,square shape,hình vuông vức
+world.shapes_sizes,triangle shape,hình tam giác đều
+world.shapes_sizes,oval,hình bầu dục
+world.shapes_sizes,star shape,hình ngôi sao
+world.shapes_sizes,straight line,đường kẻ thẳng
+world.shapes_sizes,curve,đường cong
+world.shapes_sizes,big,lớn
+world.shapes_sizes,small,nhỏ
+world.shapes_sizes,huge,khổng lồ
+world.shapes_sizes,tiny,bé tí
+world.shapes_sizes,wide,rộng
+world.shapes_sizes,narrow,hẹp
+world.shapes_sizes,long,dài
+world.shapes_sizes,thick,dày
+world.shapes_sizes,thin layer,lớp mỏng
+world.shapes_sizes,flat,phẳng
+world.shapes_sizes,deep hole,hố sâu
+world.shapes_sizes,pattern,họa tiết
+world.shapes_sizes,striped,kẻ sọc
+world.shapes_sizes,dotted,chấm bi
+world.shapes_sizes,size,kích thước
+world.shapes_sizes,shape,hình dạng
+world.shapes_sizes,corner point,đỉnh góc
+world.materials,wood,gỗ
+world.materials,metal,kim loại
+world.materials,iron metal,sắt
+world.materials,steel,thép
+world.materials,gold,vàng
+world.materials,silver,bạc
+world.materials,copper,đồng
+world.materials,aluminum,nhôm
+world.materials,glass material,chất liệu thủy tinh
+world.materials,plastic material,chất liệu nhựa
+world.materials,rubber,cao su
+world.materials,leather,da thuộc
+world.materials,cotton fabric,vải cotton
+world.materials,wool,len
+world.materials,silk,lụa
+world.materials,paper material,chất liệu giấy
+world.materials,cardboard,bìa cứng
+world.materials,stone,đá
+world.materials,brick,gạch
+world.materials,cement,xi măng
+world.materials,clay,đất sét
+world.materials,concrete,bê tông
+world.materials,marble,đá cẩm thạch
+world.materials,ceramic,đồ gốm sứ
+world.wild_animals,lion,sư tử
+world.wild_animals,tiger,con hổ
+world.wild_animals,elephant,con voi
+world.wild_animals,bear,con gấu
+world.wild_animals,wolf,chó sói
+world.wild_animals,fox,con cáo
+world.wild_animals,deer,con nai
+world.wild_animals,monkey,con khỉ
+world.wild_animals,giraffe,hươu cao cổ
+world.wild_animals,zebra,ngựa vằn
+world.wild_animals,camel,con lạc đà
+world.wild_animals,leopard,con báo
+world.wild_animals,rhinoceros,con tê giác
+world.wild_animals,hippopotamus,hà mã
+world.wild_animals,crocodile,cá sấu
+world.wild_animals,snake,con rắn
+world.wild_animals,turtle,con rùa
+world.wild_animals,rabbit,con thỏ
+world.wild_animals,squirrel,con sóc
+world.wild_animals,jackal,chó rừng
+world.wild_animals,kangaroo,chuột túi
+world.wild_animals,panda,gấu trúc
+world.wild_animals,gazelle,linh dương
+world.farm_pets,cat,con mèo
+world.farm_pets,dog,con chó
+world.farm_pets,horse,con ngựa
+world.farm_pets,donkey,con lừa
+world.farm_pets,cow farm,bò nuôi
+world.farm_pets,buffalo,con trâu
+world.farm_pets,goat farm,dê nuôi
+world.farm_pets,sheep farm,cừu nuôi
+world.farm_pets,rooster,gà trống
+world.farm_pets,duck,con vịt
+world.farm_pets,goose,con ngỗng
+world.farm_pets,pigeon,chim bồ câu
+world.farm_pets,parrot,con vẹt
+world.farm_pets,fish pet,cá cảnh
+world.farm_pets,hamster,chuột đồng hamster
+world.farm_pets,kitten,mèo con
+world.farm_pets,puppy,chó con
+world.farm_pets,calf,bê con
+world.farm_pets,lamb animal,cừu con
+world.farm_pets,pet food,thức ăn thú cưng
+world.farm_pets,pet,thú cưng
+world.farm_pets,cage,cái lồng
+world.farm_pets,leash,dây xích dắt
+world.birds_insects,bird,con chim
+world.birds_insects,eagle,chim đại bàng
+world.birds_insects,owl,con cú
+world.birds_insects,sparrow,chim sẻ
+world.birds_insects,crow,con quạ
+world.birds_insects,falcon,chim ưng
+world.birds_insects,peacock,con công
+world.birds_insects,swan,thiên nga
+world.birds_insects,ostrich,đà điểu
+world.birds_insects,penguin,chim cánh cụt
+world.birds_insects,bee,con ong
+world.birds_insects,butterfly,con bướm
+world.birds_insects,ant,con kiến
+world.birds_insects,fly,con ruồi
+world.birds_insects,mosquito,con muỗi
+world.birds_insects,spider,con nhện
+world.birds_insects,beetle,bọ cánh cứng
+world.birds_insects,grasshopper,châu chấu
+world.birds_insects,dragonfly,chuồn chuồn
+world.birds_insects,ladybug,bọ rùa
+world.birds_insects,wing,cánh chim
+world.birds_insects,nest,cái tổ
+world.birds_insects,feather,lông vũ
+world.birds_insects,beehive,tổ ong
+world.sea_life,fish,các loài cá
+world.sea_life,whale,cá voi
+world.sea_life,dolphin,cá heo
+world.sea_life,shark,cá mập
+world.sea_life,octopus,con bạch tuộc
+world.sea_life,jellyfish,con sứa
+world.sea_life,starfish,sao biển
+world.sea_life,seahorse,cá ngựa
+world.sea_life,crab animal,cua biển
+world.sea_life,lobster,tôm hùm
+world.sea_life,seal,hải cẩu
+world.sea_life,turtle sea,rùa biển
+world.sea_life,clam,con ngao
+world.sea_life,seaweed,rong biển
+world.sea_life,fin,vây cá
+world.sea_life,scales,vảy cá
+world.sea_life,gills,mang cá
+world.sea_life,school of fish,đàn cá
+life.body_health,skin,làn da
+life.body_health,lip,đôi môi
+life.body_health,forehead,vầng trán
+life.body_health,eyebrow,lông mày
+life.body_health,eyelash,lông mi
+life.body_health,palm,lòng bàn tay
+life.body_health,fist,nắm đấm
+life.body_health,thumb,ngón tay cái
+life.body_health,nail,móng tay
+life.body_health,wrist,cổ tay
+life.body_health,ankle,mắt cá chân
+life.body_health,toe,ngón chân
+life.body_health,waist,vòng eo
+life.body_health,throat,cổ họng
+life.body_health,lung,lá phổi
+life.body_health,kidney,quả thận
+life.body_health,spine,cột sống
+life.body_health,vein,tĩnh mạch
+life.body_health,tear,giọt nước mắt
+life.body_health,voice,tiếng nói
+life.relationships,man,người đàn ông
+life.relationships,woman,người phụ nữ
+life.relationships,boy,cậu bé
+life.relationships,girl,cô bé
+life.relationships,baby,em bé sơ sinh
+life.relationships,child,đứa trẻ
+life.relationships,adult,người lớn
+life.relationships,elder,người cao tuổi
+life.relationships,people,mọi người
+life.relationships,person,con người
+life.relationships,family,gia đình
+life.relationships,parents,cha mẹ
+life.relationships,brother-in-law,anh rể
+life.relationships,orphan,trẻ mồ côi
+life.relationships,widow,góa phụ
+life.relationships,leader,người lãnh đạo
+life.relationships,member,thành viên
+life.relationships,group,nhóm
+life.relationships,crowd,đám đông
+life.relationships,pair of friends,đôi bạn
+study.verbs_daily,give,cho
+study.verbs_daily,take,lấy
+study.verbs_daily,make,làm ra
+study.verbs_daily,say,nói rằng
+study.verbs_daily,tell,kể
+study.verbs_daily,sit,ngồi
+study.verbs_daily,stand,đứng
+study.verbs_daily,live,sống
+study.verbs_daily,find,tìm thấy
+study.verbs_daily,lose,đánh mất
+study.verbs_daily,keep,giữ
+study.verbs_daily,bring,mang đến
+study.verbs_daily,show,trình bày
+study.verbs_daily,call,gọi
+study.verbs_daily,try,thử
+study.verbs_daily,use,sử dụng
+study.verbs_daily,change,thay đổi
+study.verbs_daily,build,xây dựng
+study.verbs_daily,break,làm vỡ
+study.verbs_daily,fix,sửa
+study.verbs_daily,cut,cắt
+study.verbs_daily,wash,rửa
+study.verbs_daily,cook meal,nấu bữa
+study.verbs_daily,eat,ăn
+study.verbs_daily,drink,uống
+study.verbs_daily,sleep,ngủ
+study.verbs_daily,wake up,thức dậy
+study.verbs_daily,wear,mặc
+study.verbs_daily,open,mở
+study.verbs_daily,close,đóng
+study.verbs_daily,buy,mua sắm
+study.verbs_daily,pay for,trả tiền
+study.verbs_daily,meet,gặp gỡ
+study.verbs_daily,visit,thăm viếng
+study.verbs_daily,invite,mời
+study.verbs_daily,thank,cảm ơn
+study.verbs_daily,love,yêu
+study.verbs_daily,smile,mỉm cười
+study.verbs_daily,cry,khóc
+study.verbs_daily,shout,hét
+study.verbs_daily,whisper,thì thầm
+study.verbs_daily,teach,dạy
+study.verbs_daily,count,đếm
+study.verbs_daily,draw,vẽ tranh
+study.verbs_daily,sweep,quét nhà
+study.verbs_daily,pray,cầu nguyện
+study.verbs_daily,rest,nghỉ ngơi
+study.verbs_daily,born,được sinh ra
+study.verbs_daily,grow up,trưởng thành
+study.verbs_daily,die,qua đời
+life.produce,grape,quả nho
+life.produce,apple,quả táo
+life.produce,banana,quả chuối
+life.produce,mango,quả xoài
+life.produce,watermelon,dưa hấu
+life.produce,melon,dưa lê
+life.produce,pear,quả lê
+life.produce,peach,quả đào
+life.produce,plum,quả mận
+life.produce,fig,quả sung
+life.produce,pomegranate,quả lựu
+life.produce,strawberry,dâu tây
+life.produce,guava,quả ổi
+life.produce,papaya,đu đủ
+life.produce,tomato,cà chua
+life.produce,potato,khoai tây
+life.produce,eggplant,cà tím
+life.produce,cauliflower,súp lơ
+life.produce,cabbage,bắp cải
+life.produce,peas,đậu Hà Lan
+life.produce,beans,đậu que
+life.produce,okra,đậu bắp
+life.produce,radish,củ cải
+life.produce,beetroot,củ dền
+life.produce,pumpkin,bí ngô
+life.produce,lettuce,rau xà lách
+life.produce,coriander,rau mùi
+life.produce,parsley,mùi tây
+life.produce,mint,rau bạc hà
+life.produce,green chili,ớt xanh
+life.spices_grains,oil,dầu ăn
+life.spices_grains,salt,muối
+life.spices_grains,black pepper,hạt tiêu đen
+life.spices_grains,cumin,thì là Ai Cập
+life.spices_grains,turmeric,nghệ
+life.spices_grains,cinnamon,quế
+life.spices_grains,cardamom,bạch đậu khấu
+life.spices_grains,clove,đinh hương
+life.spices_grains,vinegar,giấm
+life.spices_grains,lentils,đậu lăng
+life.spices_grains,chickpeas,đậu gà
+life.spices_grains,oats,yến mạch
+life.spices_grains,semolina,bột báng
+life.spices_grains,yeast,men nở
+life.spices_grains,baking powder,bột nở
+life.spices_grains,sesame,mè
+life.spices_grains,saffron spice,nhụy hoa nghệ tây
+life.spices_grains,ginger root,gừng
+life.spices_grains,garlic clove,tép tỏi
+life.spices_grains,cooking oil,dầu tinh luyện
+life.clothing,shirt,áo sơ mi
+life.clothing,trousers,quần dài
+life.clothing,dress,chiếc váy liền
+life.clothing,skirt,chân váy
+life.clothing,coat,áo khoác dài
+life.clothing,sweater,áo len
+life.clothing,belt,thắt lưng
+life.clothing,socks,đôi tất
+life.clothing,shoes,đôi giày
+life.clothing,sandals,dép xăng đan
+life.clothing,boots,ủng
+life.clothing,pocket,túi áo
+life.clothing,button,cúc áo
+life.clothing,zipper,khóa kéo
+life.clothing,sleeve,ống tay áo
+life.clothing,collar,cổ áo
+life.clothing,pajamas,bộ đồ ngủ
+life.clothing,traditional dress,trang phục truyền thống
+life.clothing,headscarf,khăn trùm đầu
+life.clothing,turban,khăn quấn đầu
+life.clothing,cap,mũ lưỡi trai
+life.clothing,raincoat,áo mưa
+life.clothing,gloves clothing,găng tay mùa đông
+life.clothing,umbrella,cái ô
+life.clothing,uniform clothing,đồng phục làm việc
+home.furniture,sofa bed,ghế sofa giường
+home.furniture,bunk bed,giường tầng
+home.furniture,dressing table,bàn trang điểm
+home.furniture,wall shelf,kệ treo tường
+home.furniture,office chair,ghế văn phòng
+home.furniture,folding chair,ghế gấp
+home.furniture,chest,cái rương
+home.furniture,screen divider,tấm bình phong
+home.house_rooms,dining room,phòng ăn
+home.house_rooms,children's room,phòng trẻ em
+home.house_rooms,prayer room,phòng cầu nguyện
+home.house_rooms,terrace,sân thượng
+home.house_rooms,porch,hiên nhà
+home.house_rooms,courtyard,sân trong
+home.house_rooms,pantry,phòng chứa thực phẩm
+home.house_rooms,stairs,bậc thang
+home.house_rooms,chimney,ống khói
+home.house_rooms,fence,hàng rào
+home.tools_repair,paint,sơn
+home.tools_repair,paint roller,con lăn sơn
+home.tools_repair,wire,dây điện
+home.tools_repair,pipe,đường ống
+home.tools_repair,tap,vòi nước
+home.tools_repair,leak,chỗ rò rỉ
+home.tools_repair,crack,vết nứt
+home.tools_repair,hole,cái lỗ
+home.tools_repair,tool,công cụ
+home.tools_repair,measure,đo đạc
+home.tools_repair,tighten,siết chặt
+home.tools_repair,loosen,nới lỏng
+home.tools_repair,paint wall,sơn tường
+home.electronics,earphones,tai nghe nhét tai
+home.electronics,microphone,micro
+home.electronics,webcam,camera máy tính
+home.electronics,hard drive,ổ cứng
+home.electronics,wifi,mạng wifi
+home.electronics,bluetooth,kết nối bluetooth
+home.electronics,touch screen,màn hình cảm ứng
+home.electronics,fan,quạt
+home.electronics,air conditioner,máy lạnh
+home.electronics,heater,máy sưởi
+home.electronics,refrigerator,tủ lạnh
+home.electronics,microwave,lò vi sóng
+home.electronics,vacuum cleaner,máy hút bụi
+home.electronics,water heater,bình nóng lạnh
+home.electronics,electric kettle,ấm điện
+home.electronics,remote battery,pin điều khiển
+home.electronics,power cut,mất điện
+home.electronics,turn on,bật lên
+home.electronics,turn off,tắt đi
+home.electronics,charge,sạc điện
+home.electronics,plug in,cắm điện
+life.drinks,cup of tea,tách trà
+life.drinks,cup of water,cốc nước
+life.drinks,glass,cái ly
+life.drinks,bottle,cái chai
+life.drinks,jug,bình nước
+life.drinks,straw,ống hút
+life.drinks,sugar in tea,đường trong trà
+life.drinks,black tea,trà đen
+life.drinks,spiced tea,trà gia vị
+life.drinks,sweet drink,đồ uống ngọt
+life.drinks,sip,ngụm nhỏ
+life.drinks,quench thirst,giải khát
+life.drinks,pour water,rót nước
+life.drinks,boiled water,nước đun sôi
+life.dairy_bakery,paneer,phô mai paneer
+life.dairy_bakery,naan,bánh naan
+life.dairy_bakery,roti,bánh mì dẹt
+life.dairy_bakery,paratha,bánh paratha
+life.dairy_bakery,sandwich,bánh sandwich
+life.dairy_bakery,pizza,bánh pizza
+life.dairy_bakery,cereal,ngũ cốc ăn sáng
+life.dairy_bakery,omelette,trứng ốp la
+life.dairy_bakery,boiled egg,trứng luộc
+life.dairy_bakery,fried egg,trứng chiên
+life.dairy_bakery,whipped cream,kem đánh bông
+life.dairy_bakery,loaf,ổ bánh mì
+life.dairy_bakery,crumb,vụn bánh
+life.dairy_bakery,crust,vỏ bánh mì
+life.meat_fish,rice and chicken,cơm gà
+life.meat_fish,fish curry,cá nấu cà ri
+life.meat_fish,chicken breast,ức gà
+life.meat_fish,goat meat,thịt dê hầm
+life.meat_fish,sausage,xúc xích
+life.meat_fish,fresh meat,thịt tươi sống
+life.meat_fish,fishing net,lưới đánh cá
+life.meat_fish,fishbone,xương cá
+life.meat_fish,egg,trứng gà
+life.restaurant,waitress,nữ phục vụ
+life.restaurant,buffet,tiệc buffet
+life.restaurant,fast food,đồ ăn nhanh
+life.restaurant,café,quán cà phê
+life.restaurant,canteen,căng tin
+life.restaurant,sweet dish,món ngọt
+life.restaurant,spicy food,món cay
+life.restaurant,not spicy,món không cay
+life.restaurant,water please,cho xin nước
+life.restaurant,the bill please,cho xin hóa đơn
+life.restaurant,enjoy your meal,chúc ngon miệng
+life.restaurant,I am vegetarian,tôi ăn chay
+life.restaurant,salt shaker,lọ muối
+life.restaurant,tray,khay bưng
+life.personal_care,shaving,cạo râu
+life.personal_care,brushing teeth,đánh răng
+life.personal_care,washing hair,gội đầu
+life.personal_care,trimming nails,cắt móng tay
+life.personal_care,combing hair,chải tóc
+life.personal_care,ablution,rửa tay chân nghi lễ
+life.personal_care,bathroom mirror,gương nhỏ phòng tắm
+life.personal_care,bath towel,khăn lau người
+life.personal_care,hair dryer,máy sấy tóc
+life.personal_care,cream,kem bôi
+life.personal_care,henna,lá móng
+life.personal_care,kohl,chì kẻ mắt
+life.personal_care,oil massage,xoa bóp dầu
+life.medical,sick,bị ốm
+life.medical,sore throat,đau họng
+life.medical,runny nose,sổ mũi
+life.medical,sneeze,hắt hơi
+life.medical,dizzy,chóng mặt
+life.medical,vomit,nôn mửa
+life.medical,diarrhea,tiêu chảy
+life.medical,rash,phát ban
+life.medical,swelling,sưng tấy
+life.medical,X-ray,chụp X-quang
+life.medical,vaccination,tiêm chủng
+life.medical,eye drops,thuốc nhỏ mắt
+life.medical,cough syrup,siro ho
+life.medical,painkiller,thuốc giảm đau
+life.medical,ointment,thuốc mỡ
+life.medical,wheelchair,xe lăn
+life.medical,crutches,cái nạng
+life.medical,health,sức khỏe
+life.medical,rest,thời gian nghỉ
+life.shopping,bargain,mặc cả
+life.shopping,sale,đợt khuyến mãi
+life.shopping,brand,thương hiệu
+life.shopping,label,nhãn mác
+life.shopping,fresh,mới tinh
+life.shopping,packet,gói hàng nhỏ
+life.shopping,weigh,cân đo
+life.shopping,scale shop,cái cân cửa hàng
+life.shopping,try on,mặc thử
+life.shopping,fitting room,phòng thử đồ
+life.shopping,return,trả hàng
+life.shopping,refund,hoàn tiền
+life.shopping,online shopping,mua sắm trực tuyến
+life.shopping,delivery,giao hàng
+life.shopping,order online,đặt hàng trực tuyến
+life.shopping,shopping mall,trung tâm thương mại
+life.shopping,grocery store,cửa hàng tạp hóa
+life.hobbies,reading books,thú đọc sách
+life.hobbies,painting pictures,hội họa nghiệp dư
+life.hobbies,taking photos,chụp ảnh
+life.hobbies,growing plants,trồng cây
+life.hobbies,bird watching,ngắm chim
+life.hobbies,walking in the park,đi dạo trong công viên
+life.hobbies,board game,trò chơi bàn cờ
+life.hobbies,carrom,trò carrom
+life.hobbies,ludo,cờ cá ngựa
+life.hobbies,jigsaw,trò ghép hình
+life.hobbies,embroidery,thêu
+life.hobbies,pottery,làm đồ gốm
+life.hobbies,woodwork,nghề mộc
+life.hobbies,storytelling,kể chuyện
+life.hobbies,learning languages,học ngoại ngữ
+life.hobbies,memorizing,luyện học thuộc
+life.hobbies,exploring,khám phá
