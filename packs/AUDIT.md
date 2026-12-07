@@ -62,7 +62,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | haw | 793 | 0 | 20 | home.appliances.stove: duplicate of home.appliances.oven |
 | af | 2491 | 0 | 19 | advanced_topics.society_and_tech.af_1: longer than 48 characters |
 | mi | 792 | 0 | 18 | home.appliances.stove: duplicate of home.appliances.oven |
-| hi | 3928 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
+| hi | 3930 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
 | zu | 802 | 0 | 17 | home.bedroom.bedspread: duplicate of home.bedroom.bed |
 | be | 735 | 0 | 16 | advanced_topics.society_and_tech.be_1: punctuation at the edge |
 | bs | 2494 | 0 | 15 | advanced_topics.society_and_tech.bs_1: punctuation at the edge |

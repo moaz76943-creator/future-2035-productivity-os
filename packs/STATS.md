@@ -1,10 +1,10 @@
 # Word packs status
 
-Updated 2026-12-07 14:14 UTC (written by the pack agent).
+Updated 2026-12-07 14:20 UTC (written by the pack agent).
 
 - shared concepts (English): **3597**
 - languages: **127**
-- words in all packs: **216458**
+- words in all packs: **216460**
 
 | language | words | on shared concepts | list words | list words with a bridge (gloss or Arabic) | spot-check error rate |
 |---|---:|---:|---:|---:|---:|
@@ -18,7 +18,7 @@ Updated 2026-12-07 14:14 UTC (written by the pack agent).
 | tr | 4162 | 2235 | 1927 | 386 | - |
 | ur | 4145 | 2178 | 1967 | 345 | - |
 | it | 4064 | 2476 | 1588 | 0 | - |
-| hi | 3928 | 3424 | 504 | 84 | - |
+| hi | 3930 | 3426 | 504 | 84 | - |
 | bn | 3836 | 2432 | 1404 | 0 | - |
 | th | 3725 | 2465 | 1260 | 0 | - |
 | vi | 3704 | 2471 | 1233 | 0 | - |
