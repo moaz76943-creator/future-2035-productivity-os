@@ -1,4 +1,356 @@
 {
+ "ar": {
+  "advanced_topics.society_and_tech.fa_b2_adv_soc_001": "تأثير الذكاء الاصطناعي",
+  "advanced_topics.society_and_tech.fa_b2_adv_soc_002": "حماية البيانات الشخصية",
+  "advanced_topics.society_and_tech.fa_b2_adv_soc_003": "التحول الرقمي للمجتمع",
+  "advanced_topics.society_and_tech.fa_b2_adv_soc_004": "تحديات التقنية الأخلاقية",
+  "advanced_topics.society_and_tech.fa_b2_adv_soc_005": "نشر المعلومات الخاطئة",
+  "advanced_topics.society_and_tech.fa_b2_adv_soc_006": "الوصول للتقنية الحديثة",
+  "advanced_topics.society_and_tech.fa_b2_adv_soc_007": "تطوير التقنية المستدامة",
+  "core_basics.actions_and_movement.cbm_act_fa_03": "المشي",
+  "core_basics.actions_and_movement.cbm_act_fa_05": "الجلوس",
+  "core_basics.actions_and_movement.cbm_act_fa_06": "الوقوف",
+  "core_basics.actions_and_movement.cbm_act_fa_07": "القفز",
+  "daily_life.food_and_shopping.fa_fs_001": "سوبر ماركت",
+  "daily_life.food_and_shopping.fa_fs_002": "إيصال",
+  "daily_life.food_and_shopping.fa_fs_005": "طازج",
+  "daily_life.food_and_shopping.fa_fs_006": "خضروات",
+  "home.appliances.fa_0051": "ثلاجة",
+  "home.appliances.fa_0052": "غسالة ملابس",
+  "home.appliances.fa_0053": "غسالة أطباق",
+  "home.appliances.fa_0054": "فرن",
+  "home.appliances.fa_0055": "موقد غاز",
+  "home.appliances.fa_0056": "تلفاز",
+  "home.appliances.fa_0057": "مكواة",
+  "home.appliances.fa_0058": "مكنسة كهربائية",
+  "home.appliances.fa_0059": "مكيف هواء",
+  "home.appliances.fa_0060": "مروحة",
+  "home.appliances.fa_0116": "ميكروويف",
+  "home.appliances.fa_0117": "غلاية كهربائية",
+  "home.appliances.fa_0118": "خلاط",
+  "home.appliances.fa_0118_a2": "خلاط",
+  "home.appliances.fa_0119": "محمصة خبز",
+  "home.appliances.fa_0120": "مجفف شعر",
+  "home.appliances.fa_0121": "صانعة قهوة",
+  "home.appliances.fa_0121_a2": "صانعة قهوة",
+  "home.appliances.fa_0122": "جهاز تحكم",
+  "home.appliances.fa_0123": "مقبس كهرباء",
+  "home.appliances.fa_0169": "شفاط مطبخ",
+  "home.appliances.fa_0170": "مجفف ملابس",
+  "home.appliances.fa_0170_b1": "مجفف ملابس",
+  "home.appliances.fa_0171": "مجمد",
+  "home.appliances.fa_0172": "منقي هواء",
+  "home.appliances.fa_0172_b1": "منقي هواء",
+  "home.appliances.fa_0173": "سخان ماء",
+  "home.appliances.fa_0174": "سلك تمديد",
+  "home.appliances.fa_0175": "مفتاح كهرباء",
+  "home.appliances.fa_0778_a1": "ثلاجة منزلية",
+  "home.appliances.fa_0779_a1": "غسالة ملابس أوتوماتيكية",
+  "home.appliances.fa_0780_a1": "غسالة صحون",
+  "home.appliances.fa_0781_a1": "فرن كهربائي",
+  "home.appliances.fa_0782_a1": "موقد غاز للمطبخ",
+  "home.appliances.fa_0783_a1": "تلفاز ذكي",
+  "home.appliances.fa_0784_a1": "مكواة بخار",
+  "home.appliances.fa_0785_a1": "مكنسة كهربائية يدوية",
+  "home.appliances.fa_0786_a1": "مكيف هواء منزلي",
+  "home.appliances.fa_0787_a1": "مروحة مكتبية",
+  "home.appliances.fa_0788_a1": "مكنسة كهربائية للغرفة",
+  "home.appliances.fa_0855_a2": "ميكروويف صغير",
+  "home.appliances.fa_0857_a2": "خلاط طعام",
+  "home.appliances.fa_0858_a2": "محمصة خبز"
+ },
+ "gloss": {
+  "advanced_topics.society_and_tech.fa_b2_adv_soc_001": {
+   "ar": "تأثير الذكاء الاصطناعي",
+   "en": "artificial intelligence impact",
+   "hi": "कृत्रिम बुद्धिमत्ता प्रभाव"
+  },
+  "advanced_topics.society_and_tech.fa_b2_adv_soc_002": {
+   "ar": "حماية البيانات الشخصية",
+   "en": "personal data protection",
+   "hi": "निजी डेटा सुरक्षा"
+  },
+  "advanced_topics.society_and_tech.fa_b2_adv_soc_003": {
+   "ar": "التحول الرقمي للمجتمع",
+   "en": "society digital transformation",
+   "hi": "डिजिटल सामाजिक बदलाव"
+  },
+  "advanced_topics.society_and_tech.fa_b2_adv_soc_004": {
+   "ar": "تحديات التقنية الأخلاقية",
+   "en": "ethical technology challenges",
+   "hi": "तकनीकी नैतिक चुनौतियाँ"
+  },
+  "advanced_topics.society_and_tech.fa_b2_adv_soc_005": {
+   "ar": "نشر المعلومات الخاطئة",
+   "en": "spreading false information",
+   "hi": "गलत जानकारी फैलाना"
+  },
+  "advanced_topics.society_and_tech.fa_b2_adv_soc_006": {
+   "ar": "الوصول للتقنية الحديثة",
+   "en": "accessing new technology",
+   "hi": "नई तकनीक पहुँच"
+  },
+  "advanced_topics.society_and_tech.fa_b2_adv_soc_007": {
+   "ar": "تطوير التقنية المستدامة",
+   "en": "sustainable technology development",
+   "hi": "सतत तकनीक विकास"
+  },
+  "core_basics.actions_and_movement.cbm_act_fa_03": {
+   "ar": "المشي",
+   "en": "walk",
+   "hi": "चलना"
+  },
+  "core_basics.actions_and_movement.cbm_act_fa_05": {
+   "ar": "الجلوس",
+   "en": "sit",
+   "hi": "बैठना"
+  },
+  "core_basics.actions_and_movement.cbm_act_fa_06": {
+   "ar": "الوقوف",
+   "en": "stand",
+   "hi": "खड़े होना"
+  },
+  "core_basics.actions_and_movement.cbm_act_fa_07": {
+   "ar": "القفز",
+   "en": "jump",
+   "hi": "कूदना"
+  },
+  "daily_life.food_and_shopping.fa_fs_001": {
+   "ar": "سوبر ماركت",
+   "en": "supermarket",
+   "hi": "सुपरमार्केट"
+  },
+  "daily_life.food_and_shopping.fa_fs_002": {
+   "ar": "إيصال",
+   "en": "receipt",
+   "hi": "रसीद"
+  },
+  "daily_life.food_and_shopping.fa_fs_005": {
+   "ar": "طازج",
+   "en": "fresh",
+   "hi": "ताज़ा"
+  },
+  "daily_life.food_and_shopping.fa_fs_006": {
+   "ar": "خضروات",
+   "en": "vegetables",
+   "hi": "सब्ज़ियाँ"
+  },
+  "home.appliances.fa_0051": {
+   "ar": "ثلاجة",
+   "en": "refrigerator",
+   "hi": "फ्रिज"
+  },
+  "home.appliances.fa_0052": {
+   "ar": "غسالة ملابس",
+   "en": "washing machine",
+   "hi": "वाशिंग मशीन"
+  },
+  "home.appliances.fa_0053": {
+   "ar": "غسالة أطباق",
+   "en": "dishwasher",
+   "hi": "बर्तन धोने मशीन"
+  },
+  "home.appliances.fa_0054": {
+   "ar": "فرن",
+   "en": "oven",
+   "hi": "ओवन"
+  },
+  "home.appliances.fa_0055": {
+   "ar": "موقد غاز",
+   "en": "gas stove",
+   "hi": "गैस चूल्हा"
+  },
+  "home.appliances.fa_0056": {
+   "ar": "تلفاز",
+   "en": "television",
+   "hi": "टीवी"
+  },
+  "home.appliances.fa_0057": {
+   "ar": "مكواة",
+   "en": "iron",
+   "hi": "इस्तरी"
+  },
+  "home.appliances.fa_0058": {
+   "ar": "مكنسة كهربائية",
+   "en": "vacuum cleaner",
+   "hi": "वैक्यूम क्लीनर"
+  },
+  "home.appliances.fa_0059": {
+   "ar": "مكيف هواء",
+   "en": "air conditioner",
+   "hi": "एयर कंडीशनर"
+  },
+  "home.appliances.fa_0060": {
+   "ar": "مروحة",
+   "en": "fan",
+   "hi": "पंखा"
+  },
+  "home.appliances.fa_0116": {
+   "ar": "ميكروويف",
+   "en": "microwave",
+   "hi": "माइक्रोवेव"
+  },
+  "home.appliances.fa_0117": {
+   "ar": "غلاية كهربائية",
+   "en": "electric kettle",
+   "hi": "बिजली की केतली"
+  },
+  "home.appliances.fa_0118": {
+   "ar": "خلاط",
+   "en": "blender",
+   "hi": "मिक्सर"
+  },
+  "home.appliances.fa_0118_a2": {
+   "ar": "خلاط",
+   "en": "blender",
+   "hi": "मिक्सर"
+  },
+  "home.appliances.fa_0119": {
+   "ar": "محمصة خبز",
+   "en": "toaster",
+   "hi": "टोस्टर"
+  },
+  "home.appliances.fa_0120": {
+   "ar": "مجفف شعر",
+   "en": "hair dryer",
+   "hi": "हेयर ड्रायर"
+  },
+  "home.appliances.fa_0121": {
+   "ar": "صانعة قهوة",
+   "en": "coffee maker",
+   "hi": "कॉफ़ी मेकर"
+  },
+  "home.appliances.fa_0121_a2": {
+   "ar": "صانعة قهوة",
+   "en": "coffee maker",
+   "hi": "कॉफ़ी मेकर"
+  },
+  "home.appliances.fa_0122": {
+   "ar": "جهاز تحكم",
+   "en": "remote control",
+   "hi": "रिमोट कंट्रोल"
+  },
+  "home.appliances.fa_0123": {
+   "ar": "مقبس كهرباء",
+   "en": "power outlet",
+   "hi": "बिजली का सॉकेट"
+  },
+  "home.appliances.fa_0169": {
+   "ar": "شفاط مطبخ",
+   "en": "kitchen hood",
+   "hi": "रसोई की चिमनी"
+  },
+  "home.appliances.fa_0170": {
+   "ar": "مجفف ملابس",
+   "en": "clothes dryer",
+   "hi": "कपड़े सुखाने मशीन"
+  },
+  "home.appliances.fa_0170_b1": {
+   "ar": "مجفف ملابس",
+   "en": "clothes dryer",
+   "hi": "कपड़े सुखाने मशीन"
+  },
+  "home.appliances.fa_0171": {
+   "ar": "مجمد",
+   "en": "freezer",
+   "hi": "फ़्रीज़र"
+  },
+  "home.appliances.fa_0172": {
+   "ar": "منقي هواء",
+   "en": "air purifier",
+   "hi": "एयर प्यूरीफायर"
+  },
+  "home.appliances.fa_0172_b1": {
+   "ar": "منقي هواء",
+   "en": "air purifier",
+   "hi": "एयर प्यूरीफायर"
+  },
+  "home.appliances.fa_0173": {
+   "ar": "سخان ماء",
+   "en": "water heater",
+   "hi": "गीज़र"
+  },
+  "home.appliances.fa_0174": {
+   "ar": "سلك تمديد",
+   "en": "extension cord",
+   "hi": "एक्सटेंशन तार"
+  },
+  "home.appliances.fa_0175": {
+   "ar": "مفتاح كهرباء",
+   "en": "light switch",
+   "hi": "बिजली का स्विच"
+  },
+  "home.appliances.fa_0778_a1": {
+   "ar": "ثلاجة منزلية",
+   "en": "home refrigerator",
+   "hi": "घरेलू फ्रिज"
+  },
+  "home.appliances.fa_0779_a1": {
+   "ar": "غسالة ملابس أوتوماتيكية",
+   "en": "automatic washing machine",
+   "hi": "स्वचालित वाशिंग मशीन"
+  },
+  "home.appliances.fa_0780_a1": {
+   "ar": "غسالة صحون",
+   "en": "dishwashing machine",
+   "hi": "बर्तन धोने मशीन"
+  },
+  "home.appliances.fa_0781_a1": {
+   "ar": "فرن كهربائي",
+   "en": "electric oven",
+   "hi": "बिजली का ओवन"
+  },
+  "home.appliances.fa_0782_a1": {
+   "ar": "موقد غاز للمطبخ",
+   "en": "kitchen gas stove",
+   "hi": "रसोई गैस चूल्हा"
+  },
+  "home.appliances.fa_0783_a1": {
+   "ar": "تلفاز ذكي",
+   "en": "smart television",
+   "hi": "स्मार्ट टीवी"
+  },
+  "home.appliances.fa_0784_a1": {
+   "ar": "مكواة بخار",
+   "en": "steam iron",
+   "hi": "भाप वाली इस्तरी"
+  },
+  "home.appliances.fa_0785_a1": {
+   "ar": "مكنسة كهربائية يدوية",
+   "en": "handheld vacuum cleaner",
+   "hi": "हाथ वैक्यूम क्लीनर"
+  },
+  "home.appliances.fa_0786_a1": {
+   "ar": "مكيف هواء منزلي",
+   "en": "home air conditioner",
+   "hi": "घरेलू एयर कंडीशनर"
+  },
+  "home.appliances.fa_0787_a1": {
+   "ar": "مروحة مكتبية",
+   "en": "desk fan",
+   "hi": "मेज़ का पंखा"
+  },
+  "home.appliances.fa_0788_a1": {
+   "ar": "مكنسة كهربائية للغرفة",
+   "en": "room vacuum cleaner",
+   "hi": "कमरा वैक्यूम क्लीनर"
+  },
+  "home.appliances.fa_0855_a2": {
+   "ar": "ميكروويف صغير",
+   "en": "small microwave",
+   "hi": "छोटा माइक्रोवेव"
+  },
+  "home.appliances.fa_0857_a2": {
+   "ar": "خلاط طعام",
+   "en": "food blender",
+   "hi": "खाना मिक्सर"
+  },
+  "home.appliances.fa_0858_a2": {
+   "ar": "محمصة خبز",
+   "en": "bread toaster",
+   "hi": "ब्रेड टोस्टर"
+  }
+ },
  "items": {
   "advanced_topics.society_and_tech.fa_b2_adv_soc_001": "تأثیر هوش مصنوعی",
   "advanced_topics.society_and_tech.fa_b2_adv_soc_002": "حفاظت از داده‌های شخصی",
