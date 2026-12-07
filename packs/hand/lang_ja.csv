@@ -1,0 +1,1812 @@
+branch,en,ja
+home.furniture,chair,椅子
+home.furniture,table,テーブル
+home.furniture,sofa,ソファ
+home.furniture,bed,ベッド
+home.furniture,wardrobe,衣装だんす
+home.furniture,bookshelf,本棚
+home.furniture,desk,机
+home.furniture,drawer,引き出し
+home.furniture,stool,スツール
+home.furniture,armchair,肘掛け椅子
+home.furniture,cabinet,戸棚
+home.furniture,shelf,棚
+home.furniture,dining table,食卓
+home.furniture,coffee table,ローテーブル
+home.furniture,mirror,鏡
+home.furniture,carpet,カーペット
+home.furniture,curtain,カーテン
+home.furniture,cushion,クッション
+home.furniture,bench,ベンチ
+home.furniture,cupboard,食器棚
+home.furniture,crib,ベビーベッド
+home.furniture,hanger,ハンガー
+home.furniture,shoe rack,靴棚
+home.furniture,nightstand,ナイトテーブル
+home.house_rooms,living room,リビング
+home.house_rooms,bedroom,寝室
+home.house_rooms,kitchen,台所
+home.house_rooms,bathroom,浴室
+home.house_rooms,toilet,トイレ
+home.house_rooms,hall,ホール
+home.house_rooms,balcony,ベランダ
+home.house_rooms,garage,車庫
+home.house_rooms,attic,屋根裏
+home.house_rooms,basement,地下室
+home.house_rooms,roof,屋根
+home.house_rooms,corridor,廊下
+home.house_rooms,staircase,階段
+home.house_rooms,yard,庭
+home.house_rooms,garden,菜園
+home.house_rooms,guest room,客間
+home.house_rooms,study room,書斎
+home.house_rooms,storeroom,物置
+home.house_rooms,laundry room,洗濯室
+home.house_rooms,entrance,玄関
+home.house_rooms,ceiling,天井
+home.house_rooms,floor,床
+home.house_rooms,wall,壁
+home.house_rooms,window sill,窓辺
+home.tools_repair,hammer,ハンマー
+home.tools_repair,screwdriver,ドライバー
+home.tools_repair,wrench,レンチ
+home.tools_repair,pliers,ペンチ
+home.tools_repair,saw,のこぎり
+home.tools_repair,drill,ドリル
+home.tools_repair,nail,くぎ
+home.tools_repair,screw,ねじ
+home.tools_repair,bolt,ボルト
+home.tools_repair,nut,ナット
+home.tools_repair,ladder,はしご
+home.tools_repair,toolbox,道具箱
+home.tools_repair,tape measure,メジャー
+home.tools_repair,glue,接着剤
+home.tools_repair,paintbrush,刷毛
+home.tools_repair,sandpaper,紙やすり
+home.tools_repair,spirit level,水準器
+home.tools_repair,flashlight,懐中電灯
+home.tools_repair,extension cord,延長コード
+home.tools_repair,spanner,スパナ
+home.tools_repair,chisel,のみ
+home.tools_repair,shovel,シャベル
+home.tools_repair,rope,縄
+home.tools_repair,repair,修理
+home.electronics,television,テレビ
+home.electronics,remote control,リモコン
+home.electronics,computer,コンピューター
+home.electronics,laptop,ノートパソコン
+home.electronics,tablet,タブレット
+home.electronics,mobile phone,携帯電話
+home.electronics,charger,充電器
+home.electronics,battery,電池
+home.electronics,headset,ヘッドセット
+home.electronics,keyboard,キーボード
+home.electronics,computer mouse,マウス
+home.electronics,monitor,モニター
+home.electronics,printer,プリンター
+home.electronics,camera,カメラ
+home.electronics,router,ルーター
+home.electronics,cable,ケーブル
+home.electronics,plug,プラグ
+home.electronics,socket,コンセント
+home.electronics,switch,スイッチ
+home.electronics,power bank,モバイルバッテリー
+home.electronics,speaker,スピーカー
+home.electronics,display,ディスプレイ
+home.electronics,flash drive,フラッシュメモリ
+home.electronics,smart watch,スマートウォッチ
+home.bedding_laundry,pillow,枕
+home.bedding_laundry,blanket,毛布
+home.bedding_laundry,bed sheet,シーツ
+home.bedding_laundry,mattress,マットレス
+home.bedding_laundry,quilt,掛け布団
+home.bedding_laundry,pillowcase,枕カバー
+home.bedding_laundry,duvet,羽毛布団
+home.bedding_laundry,detergent,洗剤
+home.bedding_laundry,washing machine,洗濯機
+home.bedding_laundry,clothesline,物干しロープ
+home.bedding_laundry,clothes peg,洗濯ばさみ
+home.bedding_laundry,iron,アイロン
+home.bedding_laundry,ironing board,アイロン台
+home.bedding_laundry,laundry basket,洗濯かご
+home.bedding_laundry,fabric softener,柔軟剤
+home.bedding_laundry,stain,しみ
+home.bedding_laundry,dryer,乾燥機
+home.bedding_laundry,folded clothes,たたんだ服
+home.bedding_laundry,bed cover,ベッドカバー
+home.bedding_laundry,prayer mat,礼拝用マット
+home.cooking_tools,pot,鍋
+home.cooking_tools,pan,フライパン
+home.cooking_tools,frying pan,炒め鍋
+home.cooking_tools,kettle,やかん
+home.cooking_tools,ladle,おたま
+home.cooking_tools,spatula,フライ返し
+home.cooking_tools,whisk,泡立て器
+home.cooking_tools,grater,おろし金
+home.cooking_tools,colander,ざる
+home.cooking_tools,cutting board,まな板
+home.cooking_tools,rolling pin,めん棒
+home.cooking_tools,measuring cup,計量カップ
+home.cooking_tools,pressure cooker,圧力鍋
+home.cooking_tools,teapot,急須
+home.cooking_tools,tongs,トング
+home.cooking_tools,peeler,ピーラー
+home.cooking_tools,baking tray,天板
+home.cooking_tools,lid,ふた
+home.cooking_tools,mortar and pestle,すり鉢
+home.cooking_tools,oven mitt,オーブンミット
+home.cooking_tools,blender,ミキサー
+home.cooking_tools,strainer,こし器
+home.cooking_tools,apron,エプロン
+home.doors_windows,door,ドア
+home.doors_windows,window,窓
+home.doors_windows,handle,取っ手
+home.doors_windows,lock,錠
+home.doors_windows,key,鍵
+home.doors_windows,doorbell,ドアベル
+home.doors_windows,hinge,蝶番
+home.doors_windows,gate,門
+home.doors_windows,glass,ガラス
+home.doors_windows,curtain rod,カーテンレール
+home.doors_windows,shutter,雨戸
+home.doors_windows,doorway,戸口
+home.doors_windows,frame,枠
+home.doors_windows,screen door,網戸
+home.doors_windows,blinds,ブラインド
+home.doors_windows,peephole,のぞき穴
+home.doors_windows,latch,掛け金
+home.doors_windows,knock,ノック
+home.decor_light,lamp,ランプ
+home.decor_light,light bulb,電球
+home.decor_light,chandelier,シャンデリア
+home.decor_light,candle,ろうそく
+home.decor_light,vase,花瓶
+home.decor_light,picture frame,写真立て
+home.decor_light,painting,絵画
+home.decor_light,wallpaper,壁紙
+home.decor_light,clock,掛け時計
+home.decor_light,rug,ラグ
+home.decor_light,flower pot,植木鉢
+home.decor_light,night light,常夜灯
+home.decor_light,lantern,ランタン
+home.decor_light,shade,ランプシェード
+home.decor_light,ornament,飾り
+home.decor_light,sunlight,日光
+home.decor_light,shadow,影
+home.decor_light,bright,明るい
+home.decor_light,dim,薄暗い
+life.drinks,water,水
+life.drinks,juice,ジュース
+life.drinks,tea,お茶
+life.drinks,coffee,コーヒー
+life.drinks,milk,牛乳
+life.drinks,lemonade,レモネード
+life.drinks,orange juice,オレンジジュース
+life.drinks,apple juice,りんごジュース
+life.drinks,mineral water,ミネラルウォーター
+life.drinks,sparkling water,炭酸水
+life.drinks,soda,ソーダ
+life.drinks,smoothie,スムージー
+life.drinks,milkshake,ミルクセーキ
+life.drinks,green tea,緑茶
+life.drinks,mint tea,ミントティー
+life.drinks,hot chocolate,ホットチョコレート
+life.drinks,buttermilk,バターミルク
+life.drinks,yogurt drink,ヨーグルトドリンク
+life.drinks,coconut water,ココナッツウォーター
+life.drinks,pomegranate juice,ざくろジュース
+life.drinks,carrot juice,にんじんジュース
+life.drinks,ice,氷
+life.drinks,cold drink,冷たい飲み物
+life.drinks,hot drink,温かい飲み物
+life.drinks,thirsty,のどが渇いた
+life.dairy_bakery,bread,パン
+life.dairy_bakery,butter,バター
+life.dairy_bakery,cheese,チーズ
+life.dairy_bakery,yogurt,ヨーグルト
+life.dairy_bakery,cream,クリーム
+life.dairy_bakery,cake,ケーキ
+life.dairy_bakery,biscuit,ビスケット
+life.dairy_bakery,toast,トースト
+life.dairy_bakery,bun,ロールパン
+life.dairy_bakery,croissant,クロワッサン
+life.dairy_bakery,flour,小麦粉
+life.dairy_bakery,dough,生地
+life.dairy_bakery,bakery,パン屋
+life.dairy_bakery,pie,パイ
+life.dairy_bakery,muffin,マフィン
+life.dairy_bakery,baguette,バゲット
+life.dairy_bakery,flatbread,平たいパン
+life.dairy_bakery,fresh cheese,フレッシュチーズ
+life.dairy_bakery,ghee,ギー
+life.dairy_bakery,cream cheese,クリームチーズ
+life.dairy_bakery,sliced bread,食パン
+life.dairy_bakery,whole wheat bread,全粒粉パン
+life.dairy_bakery,egg,卵
+life.dairy_bakery,baked,焼いた
+life.meat_fish,chicken,鶏肉
+life.meat_fish,beef,牛肉
+life.meat_fish,lamb,子羊肉
+life.meat_fish,mutton,羊肉
+life.meat_fish,fish,魚
+life.meat_fish,shrimp,えび
+life.meat_fish,tuna,まぐろ
+life.meat_fish,salmon,鮭
+life.meat_fish,minced meat,ひき肉
+life.meat_fish,meatball,肉団子
+life.meat_fish,kebab,ケバブ
+life.meat_fish,grilled chicken,グリルチキン
+life.meat_fish,roast,ロースト
+life.meat_fish,steak,ステーキ
+life.meat_fish,liver,レバー
+life.meat_fish,turkey,七面鳥
+life.meat_fish,sardine,いわし
+life.meat_fish,crab,かに
+life.meat_fish,fish fillet,魚の切り身
+life.meat_fish,bone broth,骨のスープ
+life.meat_fish,halal meat,ハラール肉
+life.meat_fish,fresh fish,新鮮な魚
+life.meat_fish,frozen meat,冷凍肉
+life.meat_fish,butcher,肉屋
+life.sweets_snacks,chocolate,チョコレート
+life.sweets_snacks,candy,キャンディー
+life.sweets_snacks,ice cream,アイスクリーム
+life.sweets_snacks,cookie,クッキー
+life.sweets_snacks,chips,ポテトチップス
+life.sweets_snacks,popcorn,ポップコーン
+life.sweets_snacks,nuts,ナッツ
+life.sweets_snacks,almond,アーモンド
+life.sweets_snacks,peanut,ピーナッツ
+life.sweets_snacks,cashew,カシューナッツ
+life.sweets_snacks,raisin,干しぶどう
+life.sweets_snacks,dates,デーツ
+life.sweets_snacks,honey,はちみつ
+life.sweets_snacks,jam,ジャム
+life.sweets_snacks,pudding,プリン
+life.sweets_snacks,sweet,お菓子
+life.sweets_snacks,baklava,バクラヴァ
+life.sweets_snacks,donut,ドーナツ
+life.sweets_snacks,dried fruit,ドライフルーツ
+life.sweets_snacks,granola,グラノーラ
+life.sweets_snacks,pancake,パンケーキ
+life.sweets_snacks,snack,軽食
+life.sweets_snacks,sugar,砂糖
+life.sweets_snacks,sweetness,甘さ
+life.sweets_snacks,dessert,デザート
+life.cooking_methods,boil,ゆでる
+life.cooking_methods,fry,揚げる
+life.cooking_methods,bake,焼く
+life.cooking_methods,grill,グリルする
+life.cooking_methods,steam,蒸す
+life.cooking_methods,roast,炒る
+life.cooking_methods,stir,かき混ぜる
+life.cooking_methods,chop,刻む
+life.cooking_methods,slice,薄切りにする
+life.cooking_methods,peel,皮をむく
+life.cooking_methods,mix,混ぜる
+life.cooking_methods,knead,こねる
+life.cooking_methods,pour,注ぐ
+life.cooking_methods,season,味付けする
+life.cooking_methods,wash vegetables,野菜を洗う
+life.cooking_methods,cook,料理する
+life.cooking_methods,heat,温める
+life.cooking_methods,cool down,冷める
+life.cooking_methods,taste,味見する
+life.cooking_methods,serve,出す
+life.cooking_methods,stew,煮込む
+life.cooking_methods,sprinkle,振りかける
+life.cooking_methods,cut into cubes,さいの目に切る
+life.cooking_methods,cooked,調理済みの
+life.restaurant,restaurant,レストラン
+life.restaurant,menu,メニュー
+life.restaurant,waiter,ウェイター
+life.restaurant,bill,勘定書
+life.restaurant,table for two,二人用のテーブル
+life.restaurant,order,注文
+life.restaurant,breakfast,朝食
+life.restaurant,lunch,昼食
+life.restaurant,dinner,夕食
+life.restaurant,starter,前菜
+life.restaurant,main course,主菜
+life.restaurant,tip,チップ
+life.restaurant,napkin,ナプキン
+life.restaurant,plate,皿
+life.restaurant,fork,フォーク
+life.restaurant,spoon,スプーン
+life.restaurant,knife,ナイフ
+life.restaurant,cup,カップ
+life.restaurant,bowl,ボウル
+life.restaurant,reservation,予約
+life.restaurant,delicious,おいしい
+life.restaurant,hungry,空腹の
+life.restaurant,full,満腹の
+life.restaurant,takeaway,持ち帰り
+life.restaurant,chef,シェフ
+life.personal_care,soap,石けん
+life.personal_care,shampoo,シャンプー
+life.personal_care,toothbrush,歯ブラシ
+life.personal_care,toothpaste,歯磨き粉
+life.personal_care,towel,タオル
+life.personal_care,comb,くし
+life.personal_care,razor,かみそり
+life.personal_care,perfume,香水
+life.personal_care,lotion,ローション
+life.personal_care,sunscreen,日焼け止め
+life.personal_care,nail clipper,爪切り
+life.personal_care,tissue,ティッシュ
+life.personal_care,deodorant,制汗剤
+life.personal_care,hair oil,ヘアオイル
+life.personal_care,cotton,脱脂綿
+life.personal_care,mouthwash,洗口液
+life.personal_care,miswak,ミスワーク
+life.personal_care,face wash,洗顔料
+life.personal_care,hand wash,ハンドソープ
+life.personal_care,bath,入浴
+life.personal_care,haircut,散髪
+life.personal_care,beard,ひげ
+life.personal_care,clean hands,きれいな手
+life.personal_care,hygiene,衛生
+life.personal_care,mirror,洗面所の鏡
+life.medical,medicine,薬
+life.medical,tablet,錠剤
+life.medical,syrup,シロップ
+life.medical,injection,注射
+life.medical,bandage,包帯
+life.medical,thermometer,体温計
+life.medical,fever,熱
+life.medical,cough,せき
+life.medical,cold,風邪
+life.medical,headache,頭痛
+life.medical,stomachache,腹痛
+life.medical,toothache,歯痛
+life.medical,pain,痛み
+life.medical,wound,傷
+life.medical,first aid,応急手当
+life.medical,ambulance,救急車
+life.medical,pharmacy,薬局
+life.medical,nurse,看護師
+life.medical,dentist,歯医者
+life.medical,patient,患者
+life.medical,prescription,処方せん
+life.medical,surgery,手術
+life.medical,recovery,回復
+life.medical,healthy,健康な
+life.personality,kind,親切な
+life.personality,honest,正直な
+life.personality,brave,勇敢な
+life.personality,patient,忍耐強い
+life.personality,polite,礼儀正しい
+life.personality,generous,気前のよい
+life.personality,funny,面白い
+life.personality,smart,賢い
+life.personality,shy,恥ずかしがりの
+life.personality,lazy,怠け者の
+life.personality,hardworking,勤勉な
+life.personality,calm,穏やかな
+life.personality,curious,好奇心旺盛な
+life.personality,careful,慎重な
+life.personality,creative,創造的な
+life.personality,modest,謙虚な
+life.personality,trustworthy,信頼できる
+life.personality,friendly,友好的な
+life.personality,determined,決意の固い
+life.personality,grateful,感謝している
+life.personality,stubborn,頑固な
+life.personality,responsible,責任感のある
+life.personality,selfish,わがままな
+life.personality,cheerful,陽気な
+life.relationships,friend,友達
+life.relationships,neighbor,隣人
+life.relationships,colleague,同僚
+life.relationships,classmate,クラスメート
+life.relationships,teacher,先生
+life.relationships,guest,客
+life.relationships,host,主人役
+life.relationships,relative,親戚
+life.relationships,cousin,いとこ
+life.relationships,uncle,おじ
+life.relationships,aunt,おば
+life.relationships,grandfather,祖父
+life.relationships,grandmother,祖母
+life.relationships,nephew,甥
+life.relationships,niece,姪
+life.relationships,twin,双子
+life.relationships,husband,夫
+life.relationships,wife,妻
+life.relationships,in-laws,姻戚
+life.relationships,stranger,見知らぬ人
+life.relationships,community,地域社会
+life.relationships,trust,信頼
+life.relationships,help,助け
+life.relationships,visit,訪問
+life.relationships,promise,約束
+life.shopping,shop,店
+life.shopping,market,市場
+life.shopping,supermarket,スーパーマーケット
+life.shopping,price,値段
+life.shopping,discount,割引
+life.shopping,cash,現金
+life.shopping,credit card,クレジットカード
+life.shopping,receipt,レシート
+life.shopping,basket,かご
+life.shopping,shopping cart,ショッピングカート
+life.shopping,cashier,レジ係
+life.shopping,customer,客
+life.shopping,seller,売り手
+life.shopping,buy,買う
+life.shopping,sell,売る
+life.shopping,pay,支払う
+life.shopping,change,おつり
+life.shopping,expensive,高価な
+life.shopping,cheap,安い
+life.shopping,size,サイズ
+life.shopping,fit,合う
+life.shopping,bag,かばん
+life.shopping,shopping list,買い物リスト
+life.shopping,open,営業中
+life.shopping,closed,閉店
+life.hobbies,reading,読書
+life.hobbies,drawing,スケッチ
+life.hobbies,painting,絵を描くこと
+life.hobbies,photography,写真撮影
+life.hobbies,gardening,園芸
+life.hobbies,cooking,料理の趣味
+life.hobbies,fishing,釣り
+life.hobbies,hiking,ハイキング
+life.hobbies,cycling,サイクリング
+life.hobbies,swimming,水泳
+life.hobbies,chess,チェス
+life.hobbies,puzzle,パズル
+life.hobbies,collecting,収集
+life.hobbies,knitting,編み物
+life.hobbies,sewing,裁縫
+life.hobbies,writing,執筆
+life.hobbies,calligraphy,書道
+life.hobbies,travel,旅行
+life.hobbies,camping,キャンプ
+life.hobbies,football,サッカー
+life.hobbies,cricket,クリケット
+life.hobbies,badminton,バドミントン
+life.hobbies,volunteering,ボランティア
+life.hobbies,learning,学習
+life.kids_play,toy,おもちゃ
+life.kids_play,ball,ボール
+life.kids_play,doll,人形
+life.kids_play,puzzle piece,パズルのピース
+life.kids_play,building blocks,積み木
+life.kids_play,slide,滑り台
+life.kids_play,swing,ブランコ
+life.kids_play,playground,遊び場
+life.kids_play,kite,たこ
+life.kids_play,balloon,風船
+life.kids_play,crayon,クレヨン
+life.kids_play,coloring book,ぬり絵
+life.kids_play,story,物語
+life.kids_play,hide and seek,かくれんぼ
+life.kids_play,jump rope,縄跳び
+life.kids_play,marbles,ビー玉
+life.kids_play,toy car,おもちゃの車
+life.kids_play,sandbox,砂場
+life.kids_play,bicycle,自転車
+life.kids_play,play,遊ぶ
+life.kids_play,laugh,笑う
+life.kids_play,race,競走
+life.kids_play,game,ゲーム
+life.kids_play,team,チーム
+life.appearance,tall,背が高い
+life.appearance,short,背が低い
+life.appearance,thin,やせた
+life.appearance,strong,強い
+life.appearance,young,若い
+life.appearance,old,年老いた
+life.appearance,beautiful,美しい
+life.appearance,handsome,ハンサムな
+life.appearance,neat,きちんとした
+life.appearance,black hair,黒髪
+life.appearance,long hair,長い髪
+life.appearance,curly hair,巻き毛
+life.appearance,brown eyes,茶色の目
+life.appearance,smile,笑顔
+life.appearance,glasses,めがね
+life.appearance,hat,帽子
+life.appearance,scarf,マフラー
+life.appearance,clean clothes,清潔な服
+life.appearance,pale,青白い
+life.appearance,tanned,日焼けした
+life.appearance,wrinkle,しわ
+life.appearance,face,顔
+life.appearance,height,身長
+life.appearance,weight,体重
+life.senses,sight,視覚
+life.senses,hearing,聴覚
+life.senses,smell,嗅覚
+life.senses,taste,味覚
+life.senses,touch,触覚
+life.senses,see,見る
+life.senses,hear,聞く
+life.senses,feel,感じる
+life.senses,loud noise,大きな騒音
+life.senses,silence,静けさ
+life.senses,sweet taste,甘い味
+life.senses,bitter,苦い
+life.senses,salty,しょっぱい
+life.senses,sour taste,酸っぱい味
+life.senses,soft,柔らかい
+life.senses,rough,ざらざらした
+life.senses,smooth,なめらかな
+life.senses,hot,熱い
+life.senses,cold,冷たい
+life.senses,fragrant,香りのよい
+life.senses,bright light,まぶしい光
+life.senses,sound,音
+life.senses,color,色
+life.senses,blurry,ぼやけた
+study.subjects,mathematics,数学
+study.subjects,science,理科
+study.subjects,physics,物理学
+study.subjects,chemistry,化学
+study.subjects,biology,生物学
+study.subjects,history,歴史
+study.subjects,geography,地理
+study.subjects,language,言語
+study.subjects,literature,文学
+study.subjects,grammar,文法
+study.subjects,art,美術
+study.subjects,physical education,体育
+study.subjects,computer science,情報科学
+study.subjects,economics,経済学
+study.subjects,philosophy,哲学
+study.subjects,psychology,心理学
+study.subjects,medicine,医学
+study.subjects,engineering,工学
+study.subjects,law,法律
+study.subjects,astronomy,天文学
+study.subjects,handwriting,手書き
+study.subjects,reading,国語の授業
+study.subjects,spelling,つづり
+study.subjects,subject,教科
+study.math,number,数
+study.math,addition,足し算
+study.math,subtraction,引き算
+study.math,multiplication,掛け算
+study.math,division,割り算
+study.math,fraction,分数
+study.math,decimal,小数
+study.math,percentage,パーセント
+study.math,equation,方程式
+study.math,angle,角度
+study.math,triangle,三角形
+study.math,square,正方形
+study.math,circle,円
+study.math,rectangle,長方形
+study.math,line,線
+study.math,area,面積
+study.math,perimeter,周囲の長さ
+study.math,volume,体積
+study.math,average,平均
+study.math,zero,ゼロ
+study.math,even number,偶数
+study.math,odd number,奇数
+study.math,total,合計
+study.math,calculate,計算する
+study.science_lab,experiment,実験
+study.science_lab,microscope,顕微鏡
+study.science_lab,test tube,試験管
+study.science_lab,beaker,ビーカー
+study.science_lab,magnet,磁石
+study.science_lab,atom,原子
+study.science_lab,molecule,分子
+study.science_lab,energy,エネルギー
+study.science_lab,force,力
+study.science_lab,gravity,重力
+study.science_lab,electricity,電気
+study.science_lab,circuit,回路
+study.science_lab,temperature,温度
+study.science_lab,measurement,測定
+study.science_lab,scale,はかり
+study.science_lab,result,結果
+study.science_lab,hypothesis,仮説
+study.science_lab,observation,観察
+study.science_lab,liquid,液体
+study.science_lab,solid,固体
+study.science_lab,gas,気体
+study.science_lab,oxygen,酸素
+study.science_lab,cell,細胞
+study.science_lab,laboratory,実験室
+study.computing,program,プログラム
+study.computing,software,ソフトウェア
+study.computing,hardware,ハードウェア
+study.computing,file,ファイル
+study.computing,folder,フォルダー
+study.computing,password,パスワード
+study.computing,internet,インターネット
+study.computing,website,ウェブサイト
+study.computing,email,メール
+study.computing,download,ダウンロードする
+study.computing,upload,アップロードする
+study.computing,search,検索
+study.computing,click,クリックする
+study.computing,data,データ
+study.computing,code,コード
+study.computing,application,アプリ
+study.computing,network,ネットワーク
+study.computing,virus,コンピューターウイルス
+study.computing,backup,バックアップ
+study.computing,update,更新
+study.computing,account,アカウント
+study.computing,link,リンク
+study.computing,save,保存する
+study.computing,delete,削除する
+study.phone_comm,phone call,電話
+study.phone_comm,message,メッセージ
+study.phone_comm,text message,ショートメッセージ
+study.phone_comm,contact,連絡先
+study.phone_comm,phone number,電話番号
+study.phone_comm,signal,電波
+study.phone_comm,voicemail,留守番電話
+study.phone_comm,video call,ビデオ通話
+study.phone_comm,ring,鳴る
+study.phone_comm,answer the phone,電話に出る
+study.phone_comm,hang up,電話を切る
+study.phone_comm,busy line,話し中
+study.phone_comm,wrong number,間違い電話
+study.phone_comm,speak slowly,ゆっくり話してください
+study.phone_comm,repeat please,もう一度お願いします
+study.phone_comm,call back,折り返し電話する
+study.phone_comm,leave a message,伝言を残す
+study.phone_comm,send,送る
+study.phone_comm,receive,受け取る
+study.phone_comm,attachment,添付ファイル
+study.phone_comm,reply,返信
+study.phone_comm,forward,転送する
+study.phone_comm,notification,通知
+study.phone_comm,online,オンライン
+study.adverbs,always,いつも
+study.adverbs,never,決して
+study.adverbs,sometimes,ときどき
+study.adverbs,often,よく
+study.adverbs,usually,たいてい
+study.adverbs,rarely,めったに
+study.adverbs,now,今
+study.adverbs,soon,まもなく
+study.adverbs,already,すでに
+study.adverbs,yet,まだ
+study.adverbs,again,また
+study.adverbs,together,一緒に
+study.adverbs,quickly,速く
+study.adverbs,slowly,ゆっくり
+study.adverbs,carefully,注意深く
+study.adverbs,well,上手に
+study.adverbs,very,とても
+study.adverbs,too,も
+study.adverbs,almost,ほとんど
+study.adverbs,only,だけ
+study.adverbs,here,ここ
+study.adverbs,there,あそこ
+study.adverbs,everywhere,至る所
+study.adverbs,today,今日
+study.adverbs,tomorrow,明日
+study.adverbs,yesterday,昨日
+study.prepositions,in,中に
+study.prepositions,on,上に
+study.prepositions,under,下に
+study.prepositions,above,上方に
+study.prepositions,between,間に
+study.prepositions,behind,後ろに
+study.prepositions,in front of,前に
+study.prepositions,next to,隣に
+study.prepositions,near,近くに
+study.prepositions,inside,屋内
+study.prepositions,outside,屋外
+study.prepositions,with,と一緒に
+study.prepositions,without,なしで
+study.prepositions,from,から
+study.prepositions,to,へ
+study.prepositions,for,のために
+study.prepositions,about,について
+study.prepositions,before,前
+study.prepositions,after,後
+study.prepositions,during,の間
+study.prepositions,until,まで
+study.prepositions,across,向こう側に
+study.prepositions,through,通って
+study.prepositions,towards,に向かって
+study.prepositions,around,周りに
+study.verbs_motion,go,行く
+study.verbs_motion,come,来る
+study.verbs_motion,walk,歩く
+study.verbs_motion,run,走る
+study.verbs_motion,jump,跳ぶ
+study.verbs_motion,climb,登る
+study.verbs_motion,enter,入る
+study.verbs_motion,leave,出る
+study.verbs_motion,arrive,到着する
+study.verbs_motion,return,戻る
+study.verbs_motion,turn,曲がる
+study.verbs_motion,stop,止まる
+study.verbs_motion,follow,ついて行く
+study.verbs_motion,go across,渡る
+study.verbs_motion,fall,落ちる
+study.verbs_motion,rise,上がる
+study.verbs_motion,move,動く
+study.verbs_motion,travel,旅する
+study.verbs_motion,fly,飛ぶ
+study.verbs_motion,swim,泳ぐ
+study.verbs_motion,ride,乗る
+study.verbs_motion,drive,運転する
+study.verbs_motion,carry,運ぶ
+study.verbs_motion,push,押す
+study.verbs_motion,pull,引く
+study.verbs_mind,think,考える
+study.verbs_mind,know,知る
+study.verbs_mind,understand,理解する
+study.verbs_mind,remember,覚えている
+study.verbs_mind,forget,忘れる
+study.verbs_mind,believe,信じる
+study.verbs_mind,decide,決める
+study.verbs_mind,imagine,想像する
+study.verbs_mind,learn,学ぶ
+study.verbs_mind,wonder,不思議に思う
+study.verbs_mind,guess,推測する
+study.verbs_mind,doubt,疑う
+study.verbs_mind,hope,望む
+study.verbs_mind,want,欲しい
+study.verbs_mind,need,必要とする
+study.verbs_mind,like,好む
+study.verbs_mind,prefer,より好む
+study.verbs_mind,choose,選ぶ
+study.verbs_mind,agree,同意する
+study.verbs_mind,disagree,反対する
+study.verbs_mind,focus,集中する
+study.verbs_mind,notice,気づく
+study.verbs_mind,realize,悟る
+study.verbs_mind,consider,検討する
+study.business,company,会社
+study.business,manager,マネージャー
+study.business,employee,従業員
+study.business,salary,給料
+study.business,contract,契約
+study.business,customer service,カスタマーサービス
+study.business,profit,利益
+study.business,price list,価格表
+study.business,invoice,請求書
+study.business,meeting room,会議室
+study.business,project,プロジェクト
+study.business,deadline,締め切り
+study.business,budget,予算
+study.business,client,取引先
+study.business,partner,パートナー
+study.business,market,取引市場
+study.business,product,製品
+study.business,service,サービス
+study.business,report,報告書
+study.business,goal,目標
+study.business,team leader,チームリーダー
+study.business,interview,面接
+study.business,resume,履歴書
+study.business,trade,貿易
+study.documents,document,書類
+study.documents,form,用紙
+study.documents,signature,署名
+study.documents,passport,パスポート
+study.documents,identity card,身分証明書
+study.documents,certificate,証明書
+study.documents,letter,手紙
+study.documents,envelope,封筒
+study.documents,stamp,スタンプ
+study.documents,copy,コピー
+study.documents,original,原本
+study.documents,application form,申請書
+study.documents,address,住所
+study.documents,year of birth,生まれた年
+study.documents,name,名前
+study.documents,page,ページ
+study.documents,folder,書類ばさみ
+study.documents,paper,紙
+study.documents,pen,ペン
+study.documents,print,印刷する
+study.documents,scan,スキャンする
+study.documents,fill in,記入する
+study.documents,sign,署名する
+study.documents,file,ファイリングする
+study.media_news,news,ニュース
+study.media_news,newspaper,新聞
+study.media_news,magazine,雑誌
+study.media_news,radio,ラジオ
+study.media_news,television channel,テレビ局
+study.media_news,headline,見出し
+study.media_news,article,記事
+study.media_news,report,報道
+study.media_news,journalist,記者
+study.media_news,interview,インタビュー
+study.media_news,documentary,ドキュメンタリー
+study.media_news,weather forecast,天気予報
+study.media_news,advertisement,広告
+study.media_news,source,情報源
+study.media_news,fact,事実
+study.media_news,opinion,意見
+study.media_news,channel,チャンネル
+study.media_news,podcast,ポッドキャスト
+study.media_news,video,動画
+study.media_news,photo,写真
+study.media_news,subscribe,登録する
+study.media_news,publish,公開する
+study.media_news,read the news,ニュースを読む
+study.media_news,watch,見る
+study.media_news,broadcast,放送
+study.language_learning,word,単語
+study.language_learning,sentence,文
+study.language_learning,letter,文字
+study.language_learning,alphabet,アルファベット
+study.language_learning,pronunciation,発音
+study.language_learning,meaning,意味
+study.language_learning,translation,翻訳
+study.language_learning,dictionary,辞書
+study.language_learning,vocabulary,語彙
+study.language_learning,conversation,会話
+study.language_learning,question,質問
+study.language_learning,answer,答え
+study.language_learning,example,例
+study.language_learning,mistake,間違い
+study.language_learning,correct,正しい
+study.language_learning,practice,練習
+study.language_learning,lesson,レッスン
+study.language_learning,accent,なまり
+study.language_learning,native speaker,母語話者
+study.language_learning,fluent,流暢な
+study.language_learning,beginner,初心者
+study.language_learning,advanced,上級の
+study.language_learning,memorize,暗記する
+study.language_learning,review,復習する
+study.exams_study,exam,試験
+study.exams_study,test,テスト
+study.exams_study,grade,成績
+study.exams_study,pass,合格する
+study.exams_study,fail,不合格になる
+study.exams_study,homework,宿題
+study.exams_study,notebook,ノート
+study.exams_study,textbook,教科書
+study.exams_study,timetable,時間割
+study.exams_study,schedule,スケジュール
+study.exams_study,revision,見直し
+study.exams_study,score,得点
+study.exams_study,diploma,卒業証書
+study.exams_study,degree,学位
+study.exams_study,scholarship,奨学金
+study.exams_study,semester,学期
+study.exams_study,lecture,講義
+study.exams_study,library,図書館
+study.exams_study,student,学生
+study.exams_study,university,大学
+study.exams_study,school,学校
+study.exams_study,research,研究
+study.exams_study,knowledge,知識
+study.exams_study,concentrate,集中力
+study.quantities,a lot,たくさん
+study.quantities,a little,少し
+study.quantities,many,多くの
+study.quantities,few,少数の
+study.quantities,some,いくつかの
+study.quantities,all,すべて
+study.quantities,none,一つもない
+study.quantities,half,半分
+study.quantities,quarter,四分の一
+study.quantities,double,二倍
+study.quantities,pair,一組
+study.quantities,dozen,ダース
+study.quantities,hundred,百
+study.quantities,thousand,千
+study.quantities,million,百万
+study.quantities,kilogram,キログラム
+study.quantities,gram,グラム
+study.quantities,liter,リットル
+study.quantities,meter,メートル
+study.quantities,kilometer,キロメートル
+study.quantities,centimeter,センチメートル
+study.quantities,piece,一切れ
+study.quantities,bunch,束
+study.quantities,enough,十分な
+study.quantities,more,もっと
+study.quantities,less,より少なく
+study.calendar,day,日
+study.calendar,week,週
+study.calendar,month,月
+study.calendar,year,年
+study.calendar,Monday,月曜日
+study.calendar,Tuesday,火曜日
+study.calendar,Wednesday,水曜日
+study.calendar,Thursday,木曜日
+study.calendar,Friday,金曜日
+study.calendar,Saturday,土曜日
+study.calendar,Sunday,日曜日
+study.calendar,weekend,週末
+study.calendar,January,一月
+study.calendar,February,二月
+study.calendar,March,三月
+study.calendar,April,四月
+study.calendar,May,五月
+study.calendar,June,六月
+study.calendar,July,七月
+study.calendar,August,八月
+study.calendar,September,九月
+study.calendar,October,十月
+study.calendar,November,十一月
+study.calendar,December,十二月
+study.calendar,season,季節
+study.calendar,spring,春
+study.calendar,summer,夏
+study.calendar,autumn,秋
+study.calendar,winter,冬
+study.calendar,hour,時間
+study.calendar,minute,分
+study.calendar,second,秒
+study.calendar,noon,正午
+study.calendar,midnight,真夜中
+study.calendar,calendar,カレンダー
+study.calendar,day of the month,日付
+study.calendar,holiday,祝日
+study.calendar,Ramadan,ラマダン
+study.calendar,Eid,イード
+world.geography,mountain,山
+world.geography,hill,丘
+world.geography,valley,谷
+world.geography,river,川
+world.geography,lake,湖
+world.geography,sea,海
+world.geography,ocean,大洋
+world.geography,island,島
+world.geography,desert,砂漠
+world.geography,forest,森
+world.geography,plain,平野
+world.geography,plateau,高原
+world.geography,coast,海岸
+world.geography,beach,浜辺
+world.geography,waterfall,滝
+world.geography,volcano,火山
+world.geography,cave,洞窟
+world.geography,map,地図
+world.geography,continent,大陸
+world.geography,north,北
+world.geography,south,南
+world.geography,east,東
+world.geography,west,西
+world.geography,globe,地球儀
+world.water_sea,wave,波
+world.water_sea,tide,潮
+world.water_sea,salt water,塩水
+world.water_sea,fresh water,淡水
+world.water_sea,spring,泉
+world.water_sea,well,井戸
+world.water_sea,pond,池
+world.water_sea,stream,小川
+world.water_sea,rain,雨
+world.water_sea,flood,洪水
+world.water_sea,dam,ダム
+world.water_sea,bay,湾
+world.water_sea,harbor,港
+world.water_sea,boat,ボート
+world.water_sea,ship,船
+world.water_sea,sail,帆
+world.water_sea,anchor,いかり
+world.water_sea,lighthouse,灯台
+world.water_sea,shell,貝殻
+world.water_sea,coral,サンゴ
+world.water_sea,sand,砂
+world.water_sea,deep,深い
+world.water_sea,shallow,浅い
+world.water_sea,drop,しずく
+world.countries,country,国
+world.countries,capital,首都
+world.countries,flag,国旗
+world.countries,border,国境
+world.countries,citizen,市民
+world.countries,nationality,国籍
+world.countries,Saudi Arabia,サウジアラビア
+world.countries,Egypt,エジプト
+world.countries,Jordan,ヨルダン
+world.countries,Syria,シリア
+world.countries,Iraq,イラク
+world.countries,Turkey,トルコ
+world.countries,Iran,イラン
+world.countries,India,インド
+world.countries,Pakistan,パキスタン
+world.countries,Bangladesh,バングラデシュ
+world.countries,China,中国
+world.countries,Japan,日本
+world.countries,Indonesia,インドネシア
+world.countries,Malaysia,マレーシア
+world.countries,Russia,ロシア
+world.countries,Germany,ドイツ
+world.countries,France,フランス
+world.countries,Spain,スペイン
+world.countries,Italy,イタリア
+world.countries,United Kingdom,イギリス
+world.countries,United States,アメリカ合衆国
+world.countries,Canada,カナダ
+world.countries,Brazil,ブラジル
+world.countries,Nigeria,ナイジェリア
+world.countries,Morocco,モロッコ
+world.countries,Australia,オーストラリア
+world.plants_trees,tree,木
+world.plants_trees,flower,花
+world.plants_trees,rose,バラ
+world.plants_trees,grass,草
+world.plants_trees,leaf,葉
+world.plants_trees,branch,枝
+world.plants_trees,root,根
+world.plants_trees,seed,種
+world.plants_trees,trunk,幹
+world.plants_trees,bush,低木
+world.plants_trees,palm tree,ヤシの木
+world.plants_trees,olive tree,オリーブの木
+world.plants_trees,oak,かしの木
+world.plants_trees,pine,松
+world.plants_trees,bamboo,竹
+world.plants_trees,cactus,サボテン
+world.plants_trees,moss,こけ
+world.plants_trees,petal,花びら
+world.plants_trees,fruit tree,果樹
+world.plants_trees,mango tree,マンゴーの木
+world.plants_trees,banana tree,バナナの木
+world.plants_trees,bloom,咲く
+world.plants_trees,grow,育つ
+world.plants_trees,plant,植える
+world.farm,farm,農場
+world.farm,farmer,農家
+world.farm,field,畑
+world.farm,crop,作物
+world.farm,harvest,収穫
+world.farm,plow,すき
+world.farm,tractor,トラクター
+world.farm,barn,納屋
+world.farm,irrigation,灌漑
+world.farm,wheat,小麦
+world.farm,rice,米
+world.farm,corn,とうもろこし
+world.farm,barley,大麦
+world.farm,orchard,果樹園
+world.farm,greenhouse,温室
+world.farm,fertilizer,肥料
+world.farm,soil,土
+world.farm,scarecrow,かかし
+world.farm,well water,井戸水
+world.farm,hay,干し草
+world.farm,sheep,羊
+world.farm,cow,牛
+world.farm,goat,やぎ
+world.farm,chicken,にわとり
+world.space,sun,太陽
+world.space,moon,月
+world.space,star,星
+world.space,planet,惑星
+world.space,earth,地球
+world.space,Mars,火星
+world.space,Jupiter,木星
+world.space,Saturn,土星
+world.space,galaxy,銀河
+world.space,sky,空
+world.space,cloud,雲
+world.space,comet,すい星
+world.space,rocket,ロケット
+world.space,astronaut,宇宙飛行士
+world.space,telescope,望遠鏡
+world.space,orbit,軌道
+world.space,eclipse,日食
+world.space,universe,宇宙
+world.space,satellite,人工衛星
+world.space,space,宇宙空間
+world.space,light year,光年
+world.space,crescent moon,三日月
+world.space,full moon,満月
+world.space,night sky,夜空
+world.environment,nature,自然
+world.environment,environment,環境
+world.environment,pollution,汚染
+world.environment,recycling,リサイクル
+world.environment,waste,廃棄物
+world.environment,climate,気候
+world.environment,energy saving,省エネ
+world.environment,solar energy,太陽エネルギー
+world.environment,wind energy,風力エネルギー
+world.environment,clean air,きれいな空気
+world.environment,drought,干ばつ
+world.environment,earthquake,地震
+world.environment,storm,嵐
+world.environment,protect,守る
+world.environment,save water,節水
+world.environment,plastic,プラスチック
+world.environment,trash can,ごみ箱
+world.environment,reuse,再利用する
+world.environment,green,環境にやさしい
+world.environment,wildlife,野生動物
+world.environment,natural resources,天然資源
+world.environment,planet earth,惑星地球
+world.environment,temperature rise,気温上昇
+world.environment,garbage,ごみ
+world.buildings_places,house,家
+world.buildings_places,apartment,アパート
+world.buildings_places,building,建物
+world.buildings_places,school,小学校
+world.buildings_places,hospital,病院
+world.buildings_places,mosque,モスク
+world.buildings_places,library,公共図書館
+world.buildings_places,bank,銀行
+world.buildings_places,post office,郵便局
+world.buildings_places,police station,警察署
+world.buildings_places,fire station,消防署
+world.buildings_places,market place,青空市場
+world.buildings_places,park,公園
+world.buildings_places,museum,博物館
+world.buildings_places,stadium,競技場
+world.buildings_places,factory,工場
+world.buildings_places,bakery,角のパン屋
+world.buildings_places,pharmacy,近所の薬局
+world.buildings_places,university,大学のキャンパス
+world.buildings_places,bridge,橋
+world.buildings_places,tower,塔
+world.buildings_places,castle,城
+world.buildings_places,village,村
+world.buildings_places,city,都市
+world.buildings_places,street,通り
+world.vehicles,car,車
+world.vehicles,bus,バス
+world.vehicles,train,電車
+world.vehicles,airplane,飛行機
+world.vehicles,bicycle,自転車
+world.vehicles,motorcycle,オートバイ
+world.vehicles,truck,トラック
+world.vehicles,taxi,タクシー
+world.vehicles,tram,路面電車
+world.vehicles,metro,地下鉄
+world.vehicles,helicopter,ヘリコプター
+world.vehicles,ambulance car,救急車両
+world.vehicles,tractor,農業用トラクター
+world.vehicles,scooter,スクーター
+world.vehicles,rickshaw,人力車
+world.vehicles,wheel,車輪
+world.vehicles,engine,エンジン
+world.vehicles,fuel,燃料
+world.vehicles,tire,タイヤ
+world.vehicles,steering wheel,ハンドル
+world.vehicles,seat belt,シートベルト
+world.vehicles,brake,ブレーキ
+world.vehicles,horn,クラクション
+world.vehicles,license plate,ナンバープレート
+world.airport,airport,空港
+world.airport,flight,フライト
+world.airport,ticket,チケット
+world.airport,boarding pass,搭乗券
+world.airport,luggage,荷物
+world.airport,suitcase,スーツケース
+world.airport,passport control,入国審査
+world.airport,customs,税関
+world.airport,gate,搭乗ゲート
+world.airport,runway,滑走路
+world.airport,pilot,パイロット
+world.airport,passenger,乗客
+world.airport,departure,出発
+world.airport,arrival,到着
+world.airport,delay,遅延
+world.airport,check-in,チェックイン
+world.airport,window seat,窓側の席
+world.airport,security check,保安検査
+world.airport,visa,ビザ
+world.airport,baggage claim,手荷物受取所
+world.airport,take off,離陸する
+world.airport,land,着陸する
+world.airport,round trip,往復
+world.airport,terminal,ターミナル
+world.hotel_tourism,hotel,ホテル
+world.hotel_tourism,room,客室
+world.hotel_tourism,reception,フロント
+world.hotel_tourism,reservation,部屋の予約
+world.hotel_tourism,key card,カードキー
+world.hotel_tourism,breakfast included,朝食付き
+world.hotel_tourism,tourist,観光客
+world.hotel_tourism,guide,ガイド
+world.hotel_tourism,tour,ツアー
+world.hotel_tourism,souvenir,お土産
+world.hotel_tourism,postcard,絵はがき
+world.hotel_tourism,sightseeing,名所
+world.hotel_tourism,camera,旅行用カメラ
+world.hotel_tourism,map,市街地図
+world.hotel_tourism,vacation,休暇
+world.hotel_tourism,check out,チェックアウトする
+world.hotel_tourism,room for one,シングルルーム
+world.hotel_tourism,double room,ダブルルーム
+world.hotel_tourism,towel service,タオルサービス
+world.hotel_tourism,elevator,エレベーター
+world.hotel_tourism,view,景色
+world.hotel_tourism,ancient site,古代遺跡
+world.hotel_tourism,travel bag,旅行かばん
+world.sports_fitness,exercise,運動
+world.sports_fitness,run,走ること
+world.sports_fitness,walk,散歩
+world.sports_fitness,stretch,ストレッチ
+world.sports_fitness,push-up,腕立て伏せ
+world.sports_fitness,sit-up,腹筋運動
+world.sports_fitness,yoga,ヨガ
+world.sports_fitness,gym,ジム
+world.sports_fitness,coach,コーチ
+world.sports_fitness,team sport,団体競技
+world.sports_fitness,match,試合
+world.sports_fitness,goal,ゴール
+world.sports_fitness,referee,審判
+world.sports_fitness,winner,勝者
+world.sports_fitness,loser,敗者
+world.sports_fitness,medal,メダル
+world.sports_fitness,tennis,テニス
+world.sports_fitness,basketball,バスケットボール
+world.sports_fitness,volleyball,バレーボール
+world.sports_fitness,wrestling,レスリング
+world.sports_fitness,archery,アーチェリー
+world.sports_fitness,jogging,ジョギング
+world.sports_fitness,sweat,汗
+world.sports_fitness,warm up,準備運動をする
+world.sports_fitness,fit,体力のある
+world.professions,doctor,医者
+world.professions,teacher,教師
+world.professions,engineer,エンジニア
+world.professions,farmer,農夫
+world.professions,driver,運転手
+world.professions,pilot,操縦士
+world.professions,nurse,看護職員
+world.professions,lawyer,弁護士
+world.professions,judge,裁判官
+world.professions,police officer,警察官
+world.professions,firefighter,消防士
+world.professions,baker,パン職人
+world.professions,tailor,仕立て屋
+world.professions,carpenter,大工
+world.professions,plumber,配管工
+world.professions,electrician,電気技師
+world.professions,mechanic,整備士
+world.professions,cook,料理人
+world.professions,shopkeeper,店主
+world.professions,accountant,会計士
+world.professions,programmer,プログラマー
+world.professions,writer,作家
+world.professions,artist,芸術家
+world.professions,scientist,科学者
+world.professions,pharmacist,薬剤師
+world.workplace_tools,computer desk,パソコン机
+world.workplace_tools,stapler,ホチキス
+world.workplace_tools,scissors,はさみ
+world.workplace_tools,ruler,定規
+world.workplace_tools,pencil,鉛筆
+world.workplace_tools,eraser,消しゴム
+world.workplace_tools,marker,マーカー
+world.workplace_tools,notepad,メモ帳
+world.workplace_tools,calculator,電卓
+world.workplace_tools,whiteboard,ホワイトボード
+world.workplace_tools,projector,プロジェクター
+world.workplace_tools,photocopier,コピー機
+world.workplace_tools,paper clip,クリップ
+world.workplace_tools,helmet,ヘルメット
+world.workplace_tools,gloves,手袋
+world.workplace_tools,safety glasses,保護めがね
+world.workplace_tools,uniform,制服
+world.workplace_tools,badge,名札
+world.workplace_tools,forklift,フォークリフト
+world.workplace_tools,crane,クレーン
+world.workplace_tools,bulldozer,ブルドーザー
+world.workplace_tools,wheelbarrow,手押し車
+world.workplace_tools,workbench,作業台
+world.safety,danger,危険
+world.safety,safe,安全な
+world.safety,careful,気をつける
+world.safety,fire,火
+world.safety,fire extinguisher,消火器
+world.safety,emergency exit,非常口
+world.safety,help,緊急の助け
+world.safety,police,警察
+world.safety,warning,警告
+world.safety,alarm,警報
+world.safety,first aid kit,救急箱
+world.safety,seat belt safety,車のシートベルト
+world.safety,helmet safety,安全ヘルメット
+world.safety,crosswalk,横断歩道
+world.safety,traffic light,信号機
+world.safety,red light,赤信号
+world.safety,green light,青信号
+world.safety,speed limit,制限速度
+world.safety,accident,事故
+world.safety,lost,迷子の
+world.safety,slippery,滑りやすい
+world.safety,do not touch,触れないでください
+world.safety,no entry,立入禁止
+world.safety,careful driving,安全運転
+world.directions,left,左
+world.directions,right,右
+world.directions,straight,まっすぐ
+world.directions,up,上
+world.directions,down,下
+world.directions,here,こちら
+world.directions,there,あちら
+world.directions,far,遠い
+world.directions,near,近い
+world.directions,corner,角
+world.directions,intersection,交差点
+world.directions,turn left,左に曲がる
+world.directions,turn right,右に曲がる
+world.directions,go straight,まっすぐ進む
+world.directions,opposite,向かい側
+world.directions,beside,横
+world.directions,middle,真ん中
+world.directions,where is,どこ
+world.directions,distance,距離
+world.directions,address,自宅の住所
+world.directions,road sign,道路標識
+world.directions,map reading,地図を読むこと
+world.directions,lost way,道に迷う
+world.directions,route,道順
+world.shapes_sizes,round,丸い
+world.shapes_sizes,square shape,四角い形
+world.shapes_sizes,triangle shape,三角の形
+world.shapes_sizes,oval,楕円形
+world.shapes_sizes,star shape,星形
+world.shapes_sizes,straight line,直線
+world.shapes_sizes,curve,曲線
+world.shapes_sizes,big,大きい
+world.shapes_sizes,small,小さい
+world.shapes_sizes,huge,巨大な
+world.shapes_sizes,tiny,とても小さい
+world.shapes_sizes,wide,広い
+world.shapes_sizes,narrow,狭い
+world.shapes_sizes,long,長い
+world.shapes_sizes,thick,厚い
+world.shapes_sizes,thin layer,薄い
+world.shapes_sizes,flat,平らな
+world.shapes_sizes,deep hole,深い穴
+world.shapes_sizes,pattern,模様
+world.shapes_sizes,striped,縞模様の
+world.shapes_sizes,dotted,水玉の
+world.shapes_sizes,size,物の大きさ
+world.shapes_sizes,shape,形
+world.shapes_sizes,corner point,頂点
+world.materials,wood,木材
+world.materials,metal,金属
+world.materials,iron metal,鉄
+world.materials,steel,鋼
+world.materials,gold,金
+world.materials,silver,銀
+world.materials,copper,銅
+world.materials,aluminum,アルミニウム
+world.materials,glass material,ガラス素材
+world.materials,plastic material,プラスチック素材
+world.materials,rubber,ゴム
+world.materials,leather,革
+world.materials,cotton fabric,綿の布
+world.materials,wool,羊毛
+world.materials,silk,絹
+world.materials,paper material,紙素材
+world.materials,cardboard,厚紙
+world.materials,stone,石
+world.materials,brick,れんが
+world.materials,cement,セメント
+world.materials,clay,粘土
+world.materials,concrete,コンクリート
+world.materials,marble,大理石
+world.materials,ceramic,陶器
+world.wild_animals,lion,ライオン
+world.wild_animals,tiger,トラ
+world.wild_animals,elephant,ゾウ
+world.wild_animals,bear,クマ
+world.wild_animals,wolf,オオカミ
+world.wild_animals,fox,キツネ
+world.wild_animals,deer,シカ
+world.wild_animals,monkey,サル
+world.wild_animals,giraffe,キリン
+world.wild_animals,zebra,シマウマ
+world.wild_animals,camel,ラクダ
+world.wild_animals,leopard,ヒョウ
+world.wild_animals,rhinoceros,サイ
+world.wild_animals,hippopotamus,カバ
+world.wild_animals,crocodile,ワニ
+world.wild_animals,snake,ヘビ
+world.wild_animals,turtle,カメ
+world.wild_animals,rabbit,ウサギ
+world.wild_animals,squirrel,リス
+world.wild_animals,jackal,ジャッカル
+world.wild_animals,kangaroo,カンガルー
+world.wild_animals,panda,パンダ
+world.wild_animals,gazelle,ガゼル
+world.farm_pets,cat,ネコ
+world.farm_pets,dog,イヌ
+world.farm_pets,horse,ウマ
+world.farm_pets,donkey,ロバ
+world.farm_pets,cow farm,農場の牛
+world.farm_pets,buffalo,水牛
+world.farm_pets,goat farm,農場のヤギ
+world.farm_pets,sheep farm,農場のヒツジ
+world.farm_pets,rooster,オンドリ
+world.farm_pets,duck,アヒル
+world.farm_pets,goose,ガチョウ
+world.farm_pets,pigeon,ハト
+world.farm_pets,parrot,オウム
+world.farm_pets,fish pet,観賞魚
+world.farm_pets,hamster,ハムスター
+world.farm_pets,kitten,子ネコ
+world.farm_pets,puppy,子イヌ
+world.farm_pets,calf,子牛
+world.farm_pets,lamb animal,子ヒツジ
+world.farm_pets,pet food,ペットフード
+world.farm_pets,pet,ペット
+world.farm_pets,cage,かご
+world.farm_pets,leash,リード
+world.birds_insects,bird,鳥
+world.birds_insects,eagle,ワシ
+world.birds_insects,owl,フクロウ
+world.birds_insects,sparrow,スズメ
+world.birds_insects,crow,カラス
+world.birds_insects,falcon,ハヤブサ
+world.birds_insects,peacock,クジャク
+world.birds_insects,swan,ハクチョウ
+world.birds_insects,ostrich,ダチョウ
+world.birds_insects,penguin,ペンギン
+world.birds_insects,bee,ミツバチ
+world.birds_insects,butterfly,チョウ
+world.birds_insects,ant,アリ
+world.birds_insects,fly,ハエ
+world.birds_insects,mosquito,蚊
+world.birds_insects,spider,クモ
+world.birds_insects,beetle,カブトムシ
+world.birds_insects,grasshopper,バッタ
+world.birds_insects,dragonfly,トンボ
+world.birds_insects,ladybug,テントウムシ
+world.birds_insects,wing,翼
+world.birds_insects,nest,巣
+world.birds_insects,feather,羽
+world.birds_insects,beehive,ミツバチの巣
+world.sea_life,fish,魚類
+world.sea_life,whale,クジラ
+world.sea_life,dolphin,イルカ
+world.sea_life,shark,サメ
+world.sea_life,octopus,タコ
+world.sea_life,jellyfish,クラゲ
+world.sea_life,starfish,ヒトデ
+world.sea_life,seahorse,タツノオトシゴ
+world.sea_life,crab animal,海のカニ
+world.sea_life,lobster,ロブスター
+world.sea_life,seal,アザラシ
+world.sea_life,turtle sea,ウミガメ
+world.sea_life,clam,二枚貝
+world.sea_life,seaweed,海藻
+world.sea_life,fin,ひれ
+world.sea_life,scales,うろこ
+world.sea_life,gills,えら
+world.sea_life,school of fish,魚の群れ
+life.body_health,skin,皮膚
+life.body_health,lip,くちびる
+life.body_health,forehead,おでこ
+life.body_health,eyebrow,まゆ毛
+life.body_health,eyelash,まつ毛
+life.body_health,palm,手のひら
+life.body_health,fist,こぶし
+life.body_health,thumb,親指
+life.body_health,nail,つめ
+life.body_health,wrist,手首
+life.body_health,ankle,足首
+life.body_health,toe,足の指
+life.body_health,waist,腰
+life.body_health,throat,のど
+life.body_health,lung,肺
+life.body_health,kidney,腎臓
+life.body_health,spine,背骨
+life.body_health,vein,静脈
+life.body_health,tear,涙
+life.body_health,voice,声
+life.relationships,man,男性
+life.relationships,woman,女性
+life.relationships,boy,男の子
+life.relationships,girl,女の子
+life.relationships,baby,赤ちゃん
+life.relationships,child,子ども
+life.relationships,adult,大人
+life.relationships,elder,高齢者
+life.relationships,people,人びと
+life.relationships,person,人
+life.relationships,family,家族
+life.relationships,parents,両親
+life.relationships,brother-in-law,義兄
+life.relationships,orphan,孤児
+life.relationships,widow,未亡人
+life.relationships,leader,リーダー
+life.relationships,member,メンバー
+life.relationships,group,グループ
+life.relationships,crowd,群衆
+life.relationships,pair of friends,友達同士
+study.verbs_daily,give,与える
+study.verbs_daily,take,取る
+study.verbs_daily,make,作る
+study.verbs_daily,say,言う
+study.verbs_daily,tell,話す
+study.verbs_daily,sit,座る
+study.verbs_daily,stand,立つ
+study.verbs_daily,live,住む
+study.verbs_daily,find,見つける
+study.verbs_daily,lose,失う
+study.verbs_daily,keep,とっておく
+study.verbs_daily,bring,持ってくる
+study.verbs_daily,show,見せる
+study.verbs_daily,call,呼ぶ
+study.verbs_daily,try,試みる
+study.verbs_daily,use,使う
+study.verbs_daily,change,変える
+study.verbs_daily,build,建てる
+study.verbs_daily,break,壊す
+study.verbs_daily,fix,直す
+study.verbs_daily,cut,切る
+study.verbs_daily,wash,洗う
+study.verbs_daily,cook meal,食事を作る
+study.verbs_daily,eat,食べる
+study.verbs_daily,drink,飲む
+study.verbs_daily,sleep,眠る
+study.verbs_daily,wake up,目を覚ます
+study.verbs_daily,wear,着る
+study.verbs_daily,open,開ける
+study.verbs_daily,close,閉める
+study.verbs_daily,buy,買い物をする
+study.verbs_daily,pay for,代金を払う
+study.verbs_daily,meet,会う
+study.verbs_daily,visit,訪ねる
+study.verbs_daily,invite,招待する
+study.verbs_daily,thank,感謝する
+study.verbs_daily,love,愛する
+study.verbs_daily,smile,ほほえむ
+study.verbs_daily,cry,泣く
+study.verbs_daily,shout,叫ぶ
+study.verbs_daily,whisper,ささやく
+study.verbs_daily,teach,教える
+study.verbs_daily,count,数える
+study.verbs_daily,draw,図を描く
+study.verbs_daily,sweep,掃く
+study.verbs_daily,pray,礼拝する
+study.verbs_daily,rest,休む
+study.verbs_daily,born,生まれた
+study.verbs_daily,grow up,成長する
+study.verbs_daily,die,亡くなる
+life.produce,grape,ぶどう
+life.produce,apple,りんご
+life.produce,banana,バナナ
+life.produce,mango,マンゴー
+life.produce,watermelon,すいか
+life.produce,melon,メロン
+life.produce,pear,洋なし
+life.produce,peach,もも
+life.produce,plum,すもも
+life.produce,fig,いちじく
+life.produce,pomegranate,ざくろ
+life.produce,strawberry,いちご
+life.produce,guava,グアバ
+life.produce,papaya,パパイヤ
+life.produce,tomato,トマト
+life.produce,potato,じゃがいも
+life.produce,eggplant,なす
+life.produce,cauliflower,カリフラワー
+life.produce,cabbage,キャベツ
+life.produce,peas,えんどう豆
+life.produce,beans,豆
+life.produce,okra,オクラ
+life.produce,radish,大根
+life.produce,beetroot,ビーツ
+life.produce,pumpkin,かぼちゃ
+life.produce,lettuce,レタス
+life.produce,coriander,パクチー
+life.produce,parsley,パセリ
+life.produce,mint,ミント
+life.produce,green chili,青唐辛子
+life.spices_grains,oil,油
+life.spices_grains,salt,塩
+life.spices_grains,black pepper,黒こしょう
+life.spices_grains,cumin,クミン
+life.spices_grains,turmeric,ターメリック
+life.spices_grains,cinnamon,シナモン
+life.spices_grains,cardamom,カルダモン
+life.spices_grains,clove,クローブ
+life.spices_grains,vinegar,酢
+life.spices_grains,lentils,レンズ豆
+life.spices_grains,chickpeas,ひよこ豆
+life.spices_grains,oats,オート麦
+life.spices_grains,semolina,セモリナ
+life.spices_grains,yeast,イースト
+life.spices_grains,baking powder,ベーキングパウダー
+life.spices_grains,sesame,ごま
+life.spices_grains,saffron spice,サフラン
+life.spices_grains,ginger root,しょうが
+life.spices_grains,garlic clove,にんにく一片
+life.spices_grains,cooking oil,食用油
+life.clothing,shirt,シャツ
+life.clothing,trousers,ズボン
+life.clothing,dress,ワンピース
+life.clothing,skirt,スカート
+life.clothing,coat,コート
+life.clothing,sweater,セーター
+life.clothing,belt,ベルト
+life.clothing,socks,靴下
+life.clothing,shoes,靴
+life.clothing,sandals,サンダル
+life.clothing,boots,ブーツ
+life.clothing,pocket,ポケット
+life.clothing,button,ボタン
+life.clothing,zipper,ファスナー
+life.clothing,sleeve,そで
+life.clothing,collar,えり
+life.clothing,pajamas,パジャマ
+life.clothing,traditional dress,民族衣装
+life.clothing,headscarf,スカーフ
+life.clothing,turban,ターバン
+life.clothing,cap,キャップ
+life.clothing,raincoat,レインコート
+life.clothing,gloves clothing,冬用手袋
+life.clothing,umbrella,傘
+life.clothing,uniform clothing,作業服
+home.furniture,sofa bed,ソファベッド
+home.furniture,bunk bed,二段ベッド
+home.furniture,dressing table,ドレッサー
+home.furniture,wall shelf,壁棚
+home.furniture,office chair,事務椅子
+home.furniture,folding chair,折りたたみ椅子
+home.furniture,chest,長持ち
+home.furniture,screen divider,衝立
+home.house_rooms,dining room,ダイニング
+home.house_rooms,children's room,子ども部屋
+home.house_rooms,prayer room,礼拝室
+home.house_rooms,terrace,テラス
+home.house_rooms,porch,ポーチ
+home.house_rooms,courtyard,中庭
+home.house_rooms,pantry,食料庫
+home.house_rooms,stairs,階段の段
+home.house_rooms,chimney,煙突
+home.house_rooms,fence,柵
+home.tools_repair,paint,ペンキ
+home.tools_repair,paint roller,ローラー
+home.tools_repair,wire,針金
+home.tools_repair,pipe,パイプ
+home.tools_repair,tap,蛇口
+home.tools_repair,leak,水漏れ
+home.tools_repair,crack,ひび
+home.tools_repair,hole,穴
+home.tools_repair,tool,道具
+home.tools_repair,measure,測る
+home.tools_repair,tighten,締める
+home.tools_repair,loosen,ゆるめる
+home.tools_repair,paint wall,壁を塗る
+home.electronics,earphones,イヤホン
+home.electronics,microphone,マイク
+home.electronics,webcam,ウェブカメラ
+home.electronics,hard drive,ハードディスク
+home.electronics,wifi,ワイファイ
+home.electronics,bluetooth,ブルートゥース
+home.electronics,touch screen,タッチスクリーン
+home.electronics,fan,扇風機
+home.electronics,air conditioner,エアコン
+home.electronics,heater,暖房器具
+home.electronics,refrigerator,冷蔵庫
+home.electronics,microwave,電子レンジ
+home.electronics,vacuum cleaner,掃除機
+home.electronics,water heater,給湯器
+home.electronics,electric kettle,電気ケトル
+home.electronics,remote battery,リモコンの電池
+home.electronics,power cut,停電
+home.electronics,turn on,電源を入れる
+home.electronics,turn off,電源を切る
+home.electronics,charge,充電する
+home.electronics,plug in,プラグを差す
+life.drinks,cup of tea,お茶一杯
+life.drinks,cup of water,コップ一杯の水
+life.drinks,glass,コップ
+life.drinks,bottle,びん
+life.drinks,jug,水差し
+life.drinks,straw,ストロー
+life.drinks,sugar in tea,お茶の砂糖
+life.drinks,black tea,紅茶
+life.drinks,spiced tea,スパイスティー
+life.drinks,sweet drink,甘い飲み物
+life.drinks,sip,一口
+life.drinks,quench thirst,渇きをいやす
+life.drinks,pour water,水を注ぐ
+life.drinks,boiled water,湯冷まし
+life.dairy_bakery,paneer,パニール
+life.dairy_bakery,naan,ナン
+life.dairy_bakery,roti,ロティ
+life.dairy_bakery,paratha,パラタ
+life.dairy_bakery,sandwich,サンドイッチ
+life.dairy_bakery,pizza,ピザ
+life.dairy_bakery,cereal,シリアル
+life.dairy_bakery,omelette,オムレツ
+life.dairy_bakery,boiled egg,ゆで卵
+life.dairy_bakery,fried egg,目玉焼き
+life.dairy_bakery,whipped cream,ホイップクリーム
+life.dairy_bakery,loaf,パンの塊
+life.dairy_bakery,crumb,パンくず
+life.dairy_bakery,crust,パンの耳
+life.meat_fish,rice and chicken,チキンライス
+life.meat_fish,fish curry,魚カレー
+life.meat_fish,chicken breast,鶏むね肉
+life.meat_fish,goat meat,ヤギ肉
+life.meat_fish,sausage,ソーセージ
+life.meat_fish,fresh meat,生肉
+life.meat_fish,fishing net,漁網
+life.meat_fish,fishbone,魚の骨
+life.meat_fish,egg,食材の卵
+life.restaurant,waitress,女性ウェイター
+life.restaurant,buffet,ビュッフェ
+life.restaurant,fast food,ファストフード
+life.restaurant,café,カフェ
+life.restaurant,canteen,食堂
+life.restaurant,sweet dish,甘い料理
+life.restaurant,spicy food,辛い料理
+life.restaurant,not spicy,辛くない
+life.restaurant,water please,お水をください
+life.restaurant,the bill please,お会計をお願いします
+life.restaurant,enjoy your meal,召し上がれ
+life.restaurant,I am vegetarian,私はベジタリアンです
+life.restaurant,salt shaker,塩入れ
+life.restaurant,tray,お盆
+life.personal_care,shaving,ひげそり
+life.personal_care,brushing teeth,歯みがき
+life.personal_care,washing hair,洗髪
+life.personal_care,trimming nails,爪切り作業
+life.personal_care,combing hair,髪をとかすこと
+life.personal_care,ablution,ウドゥー
+life.personal_care,bathroom mirror,洗面台の鏡
+life.personal_care,bath towel,バスタオル
+life.personal_care,hair dryer,ドライヤー
+life.personal_care,cream,クリーム
+life.personal_care,henna,ヘナ
+life.personal_care,kohl,コール
+life.personal_care,oil massage,オイルマッサージ
+life.medical,sick,病気の
+life.medical,sore throat,のどの痛み
+life.medical,runny nose,鼻水
+life.medical,sneeze,くしゃみをする
+life.medical,dizzy,めまいがする
+life.medical,vomit,吐く
+life.medical,diarrhea,下痢
+life.medical,rash,発疹
+life.medical,swelling,腫れ
+life.medical,X-ray,レントゲン
+life.medical,vaccination,予防接種
+life.medical,eye drops,目薬
+life.medical,cough syrup,せき止めシロップ
+life.medical,painkiller,痛み止め
+life.medical,ointment,軟こう
+life.medical,wheelchair,車いす
+life.medical,crutches,松葉づえ
+life.medical,health,健康状態
+life.medical,rest,安静
+life.shopping,bargain,値切る
+life.shopping,sale,セール
+life.shopping,brand,ブランド
+life.shopping,label,ラベル
+life.shopping,fresh,新鮮な
+life.shopping,packet,パック
+life.shopping,weigh,重さを量る
+life.shopping,scale shop,店のはかり
+life.shopping,try on,試着する
+life.shopping,fitting room,試着室
+life.shopping,return,返品する
+life.shopping,refund,払い戻し
+life.shopping,online shopping,ネットショッピング
+life.shopping,delivery,配達
+life.shopping,order online,オンライン注文する
+life.shopping,shopping mall,ショッピングモール
+life.shopping,grocery store,食料品店
+life.hobbies,reading books,本を読む
+life.hobbies,painting pictures,絵画制作
+life.hobbies,taking photos,写真を撮る
+life.hobbies,growing plants,植物を育てる
+life.hobbies,bird watching,野鳥観察
+life.hobbies,walking in the park,公園を散歩する
+life.hobbies,board game,ボードゲーム
+life.hobbies,carrom,キャロム
+life.hobbies,ludo,ルードー
+life.hobbies,jigsaw,ジグソーパズル
+life.hobbies,embroidery,刺しゅう
+life.hobbies,pottery,陶芸
+life.hobbies,woodwork,木工細工
+life.hobbies,storytelling,物語を語ること
+life.hobbies,learning languages,語学の勉強
+life.hobbies,memorizing,暗記の趣味
+life.hobbies,exploring,探検

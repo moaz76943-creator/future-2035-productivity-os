@@ -1,0 +1,1812 @@
+branch,en,zh
+home.furniture,chair,椅子
+home.furniture,table,桌子
+home.furniture,sofa,沙发
+home.furniture,bed,床
+home.furniture,wardrobe,衣柜
+home.furniture,bookshelf,书架
+home.furniture,desk,书桌
+home.furniture,drawer,抽屉
+home.furniture,stool,凳子
+home.furniture,armchair,扶手椅
+home.furniture,cabinet,柜子
+home.furniture,shelf,架子
+home.furniture,dining table,餐桌
+home.furniture,coffee table,茶几
+home.furniture,mirror,镜子
+home.furniture,carpet,地毯
+home.furniture,curtain,窗帘
+home.furniture,cushion,靠垫
+home.furniture,bench,长椅
+home.furniture,cupboard,橱柜
+home.furniture,crib,婴儿床
+home.furniture,hanger,衣架
+home.furniture,shoe rack,鞋架
+home.furniture,nightstand,床头柜
+home.house_rooms,living room,客厅
+home.house_rooms,bedroom,卧室
+home.house_rooms,kitchen,厨房
+home.house_rooms,bathroom,浴室
+home.house_rooms,toilet,厕所
+home.house_rooms,hall,大厅
+home.house_rooms,balcony,阳台
+home.house_rooms,garage,车库
+home.house_rooms,attic,阁楼
+home.house_rooms,basement,地下室
+home.house_rooms,roof,屋顶
+home.house_rooms,corridor,走廊
+home.house_rooms,staircase,楼梯
+home.house_rooms,yard,院子
+home.house_rooms,garden,花园
+home.house_rooms,guest room,客房
+home.house_rooms,study room,书房
+home.house_rooms,storeroom,储藏室
+home.house_rooms,laundry room,洗衣房
+home.house_rooms,entrance,入口
+home.house_rooms,ceiling,天花板
+home.house_rooms,floor,地板
+home.house_rooms,wall,墙
+home.house_rooms,window sill,窗台
+home.tools_repair,hammer,锤子
+home.tools_repair,screwdriver,螺丝刀
+home.tools_repair,wrench,扳手
+home.tools_repair,pliers,钳子
+home.tools_repair,saw,锯子
+home.tools_repair,drill,电钻
+home.tools_repair,nail,钉子
+home.tools_repair,screw,螺丝
+home.tools_repair,bolt,螺栓
+home.tools_repair,nut,螺母
+home.tools_repair,ladder,梯子
+home.tools_repair,toolbox,工具箱
+home.tools_repair,tape measure,卷尺
+home.tools_repair,glue,胶水
+home.tools_repair,paintbrush,画笔
+home.tools_repair,sandpaper,砂纸
+home.tools_repair,spirit level,水平仪
+home.tools_repair,flashlight,手电筒
+home.tools_repair,extension cord,延长线
+home.tools_repair,spanner,呆扳手
+home.tools_repair,chisel,凿子
+home.tools_repair,shovel,铲子
+home.tools_repair,rope,绳子
+home.tools_repair,repair,修理
+home.electronics,television,电视
+home.electronics,remote control,遥控器
+home.electronics,computer,电脑
+home.electronics,laptop,笔记本电脑
+home.electronics,tablet,平板电脑
+home.electronics,mobile phone,手机
+home.electronics,charger,充电器
+home.electronics,battery,电池
+home.electronics,headset,耳麦
+home.electronics,keyboard,键盘
+home.electronics,computer mouse,鼠标
+home.electronics,monitor,显示器
+home.electronics,printer,打印机
+home.electronics,camera,相机
+home.electronics,router,路由器
+home.electronics,cable,电线
+home.electronics,plug,插头
+home.electronics,socket,插座
+home.electronics,switch,开关
+home.electronics,power bank,充电宝
+home.electronics,speaker,音箱
+home.electronics,display,显示屏
+home.electronics,flash drive,优盘
+home.electronics,smart watch,智能手表
+home.bedding_laundry,pillow,枕头
+home.bedding_laundry,blanket,毯子
+home.bedding_laundry,bed sheet,床单
+home.bedding_laundry,mattress,床垫
+home.bedding_laundry,quilt,被子
+home.bedding_laundry,pillowcase,枕套
+home.bedding_laundry,duvet,羽绒被
+home.bedding_laundry,detergent,洗衣粉
+home.bedding_laundry,washing machine,洗衣机
+home.bedding_laundry,clothesline,晾衣绳
+home.bedding_laundry,clothes peg,衣夹
+home.bedding_laundry,iron,熨斗
+home.bedding_laundry,ironing board,熨衣板
+home.bedding_laundry,laundry basket,洗衣篮
+home.bedding_laundry,fabric softener,柔顺剂
+home.bedding_laundry,stain,污渍
+home.bedding_laundry,dryer,烘干机
+home.bedding_laundry,folded clothes,叠好的衣服
+home.bedding_laundry,bed cover,床罩
+home.bedding_laundry,prayer mat,礼拜毯
+home.cooking_tools,pot,锅
+home.cooking_tools,pan,平底锅
+home.cooking_tools,frying pan,煎锅
+home.cooking_tools,kettle,水壶
+home.cooking_tools,ladle,汤勺
+home.cooking_tools,spatula,锅铲
+home.cooking_tools,whisk,打蛋器
+home.cooking_tools,grater,擦菜板
+home.cooking_tools,colander,滤网
+home.cooking_tools,cutting board,菜板
+home.cooking_tools,rolling pin,擀面杖
+home.cooking_tools,measuring cup,量杯
+home.cooking_tools,pressure cooker,高压锅
+home.cooking_tools,teapot,茶壶
+home.cooking_tools,tongs,食品夹
+home.cooking_tools,peeler,削皮器
+home.cooking_tools,baking tray,烤盘
+home.cooking_tools,lid,锅盖
+home.cooking_tools,mortar and pestle,研钵
+home.cooking_tools,oven mitt,烤箱手套
+home.cooking_tools,blender,搅拌机
+home.cooking_tools,strainer,小筛子
+home.cooking_tools,apron,围裙
+home.doors_windows,door,门
+home.doors_windows,window,窗户
+home.doors_windows,handle,把手
+home.doors_windows,lock,锁
+home.doors_windows,key,钥匙
+home.doors_windows,doorbell,门铃
+home.doors_windows,hinge,合页
+home.doors_windows,gate,大门
+home.doors_windows,glass,玻璃
+home.doors_windows,curtain rod,窗帘杆
+home.doors_windows,shutter,百叶窗板
+home.doors_windows,doorway,门洞
+home.doors_windows,frame,框架
+home.doors_windows,screen door,纱门
+home.doors_windows,blinds,百叶帘
+home.doors_windows,peephole,猫眼
+home.doors_windows,latch,门闩
+home.doors_windows,knock,敲门声
+home.decor_light,lamp,台灯
+home.decor_light,light bulb,灯泡
+home.decor_light,chandelier,吊灯
+home.decor_light,candle,蜡烛
+home.decor_light,vase,花瓶
+home.decor_light,picture frame,相框
+home.decor_light,painting,油画
+home.decor_light,wallpaper,壁纸
+home.decor_light,clock,挂钟
+home.decor_light,rug,小地毯
+home.decor_light,flower pot,花盆
+home.decor_light,night light,夜灯
+home.decor_light,lantern,灯笼
+home.decor_light,shade,灯罩
+home.decor_light,ornament,装饰品
+home.decor_light,sunlight,阳光
+home.decor_light,shadow,影子
+home.decor_light,bright,明亮
+home.decor_light,dim,昏暗
+life.drinks,water,水
+life.drinks,juice,果汁
+life.drinks,tea,茶
+life.drinks,coffee,咖啡
+life.drinks,milk,牛奶
+life.drinks,lemonade,柠檬水
+life.drinks,orange juice,橙汁
+life.drinks,apple juice,苹果汁
+life.drinks,mineral water,矿泉水
+life.drinks,sparkling water,气泡水
+life.drinks,soda,汽水
+life.drinks,smoothie,果昔
+life.drinks,milkshake,奶昔
+life.drinks,green tea,绿茶
+life.drinks,mint tea,薄荷茶
+life.drinks,hot chocolate,热巧克力
+life.drinks,buttermilk,酪乳
+life.drinks,yogurt drink,酸奶饮料
+life.drinks,coconut water,椰子水
+life.drinks,pomegranate juice,石榴汁
+life.drinks,carrot juice,胡萝卜汁
+life.drinks,ice,冰
+life.drinks,cold drink,冷饮
+life.drinks,hot drink,热饮
+life.drinks,thirsty,口渴
+life.dairy_bakery,bread,面包
+life.dairy_bakery,butter,黄油
+life.dairy_bakery,cheese,奶酪
+life.dairy_bakery,yogurt,酸奶
+life.dairy_bakery,cream,奶油
+life.dairy_bakery,cake,蛋糕
+life.dairy_bakery,biscuit,饼干
+life.dairy_bakery,toast,吐司
+life.dairy_bakery,bun,小面包
+life.dairy_bakery,croissant,牛角包
+life.dairy_bakery,flour,面粉
+life.dairy_bakery,dough,面团
+life.dairy_bakery,bakery,面包店
+life.dairy_bakery,pie,派
+life.dairy_bakery,muffin,玛芬
+life.dairy_bakery,baguette,法棍
+life.dairy_bakery,flatbread,馕饼
+life.dairy_bakery,fresh cheese,新鲜奶酪
+life.dairy_bakery,ghee,酥油
+life.dairy_bakery,cream cheese,奶油奶酪
+life.dairy_bakery,sliced bread,切片面包
+life.dairy_bakery,whole wheat bread,全麦面包
+life.dairy_bakery,egg,鸡蛋
+life.dairy_bakery,baked,烘烤的
+life.meat_fish,chicken,鸡肉
+life.meat_fish,beef,牛肉
+life.meat_fish,lamb,羊羔肉
+life.meat_fish,mutton,羊肉
+life.meat_fish,fish,鱼
+life.meat_fish,shrimp,虾
+life.meat_fish,tuna,金枪鱼
+life.meat_fish,salmon,三文鱼
+life.meat_fish,minced meat,肉末
+life.meat_fish,meatball,肉丸
+life.meat_fish,kebab,烤肉串
+life.meat_fish,grilled chicken,烤鸡
+life.meat_fish,roast,烤肉
+life.meat_fish,steak,牛排
+life.meat_fish,liver,肝
+life.meat_fish,turkey,火鸡
+life.meat_fish,sardine,沙丁鱼
+life.meat_fish,crab,螃蟹
+life.meat_fish,fish fillet,鱼片
+life.meat_fish,bone broth,骨汤
+life.meat_fish,halal meat,清真肉
+life.meat_fish,fresh fish,鲜鱼
+life.meat_fish,frozen meat,冷冻肉
+life.meat_fish,butcher,屠夫
+life.sweets_snacks,chocolate,巧克力
+life.sweets_snacks,candy,糖果
+life.sweets_snacks,ice cream,冰淇淋
+life.sweets_snacks,cookie,甜饼干
+life.sweets_snacks,chips,薯片
+life.sweets_snacks,popcorn,爆米花
+life.sweets_snacks,nuts,坚果
+life.sweets_snacks,almond,杏仁
+life.sweets_snacks,peanut,花生
+life.sweets_snacks,cashew,腰果
+life.sweets_snacks,raisin,葡萄干
+life.sweets_snacks,dates,椰枣
+life.sweets_snacks,honey,蜂蜜
+life.sweets_snacks,jam,果酱
+life.sweets_snacks,pudding,布丁
+life.sweets_snacks,sweet,甜点心
+life.sweets_snacks,baklava,果仁蜜饼
+life.sweets_snacks,donut,甜甜圈
+life.sweets_snacks,dried fruit,干果
+life.sweets_snacks,granola,燕麦脆
+life.sweets_snacks,pancake,煎饼
+life.sweets_snacks,snack,小吃
+life.sweets_snacks,sugar,糖
+life.sweets_snacks,sweetness,甜味
+life.sweets_snacks,dessert,甜品
+life.cooking_methods,boil,煮
+life.cooking_methods,fry,炸
+life.cooking_methods,bake,烤
+life.cooking_methods,grill,烧烤
+life.cooking_methods,steam,蒸
+life.cooking_methods,roast,炒熟
+life.cooking_methods,stir,搅拌
+life.cooking_methods,chop,剁碎
+life.cooking_methods,slice,切片
+life.cooking_methods,peel,削皮
+life.cooking_methods,mix,混合
+life.cooking_methods,knead,揉面
+life.cooking_methods,pour,倒
+life.cooking_methods,season,调味
+life.cooking_methods,wash vegetables,洗蔬菜
+life.cooking_methods,cook,烹饪
+life.cooking_methods,heat,加热
+life.cooking_methods,cool down,冷却
+life.cooking_methods,taste,尝
+life.cooking_methods,serve,上菜
+life.cooking_methods,stew,炖
+life.cooking_methods,sprinkle,撒
+life.cooking_methods,cut into cubes,切丁
+life.cooking_methods,cooked,煮熟的
+life.restaurant,restaurant,餐厅
+life.restaurant,menu,菜单
+life.restaurant,waiter,服务员
+life.restaurant,bill,账单
+life.restaurant,table for two,两人桌
+life.restaurant,order,点菜
+life.restaurant,breakfast,早餐
+life.restaurant,lunch,午餐
+life.restaurant,dinner,晚餐
+life.restaurant,starter,前菜
+life.restaurant,main course,主菜
+life.restaurant,tip,小费
+life.restaurant,napkin,餐巾
+life.restaurant,plate,盘子
+life.restaurant,fork,叉子
+life.restaurant,spoon,勺子
+life.restaurant,knife,刀
+life.restaurant,cup,杯子
+life.restaurant,bowl,碗
+life.restaurant,reservation,预订
+life.restaurant,delicious,美味
+life.restaurant,hungry,饿
+life.restaurant,full,饱
+life.restaurant,takeaway,外卖
+life.restaurant,chef,厨师长
+life.personal_care,soap,肥皂
+life.personal_care,shampoo,洗发水
+life.personal_care,toothbrush,牙刷
+life.personal_care,toothpaste,牙膏
+life.personal_care,towel,毛巾
+life.personal_care,comb,梳子
+life.personal_care,razor,剃须刀
+life.personal_care,perfume,香水
+life.personal_care,lotion,乳液
+life.personal_care,sunscreen,防晒霜
+life.personal_care,nail clipper,指甲刀
+life.personal_care,tissue,纸巾
+life.personal_care,deodorant,止汗剂
+life.personal_care,hair oil,护发油
+life.personal_care,cotton,棉花
+life.personal_care,mouthwash,漱口水
+life.personal_care,miswak,木牙刷
+life.personal_care,face wash,洗面奶
+life.personal_care,hand wash,洗手液
+life.personal_care,bath,洗澡
+life.personal_care,haircut,理发
+life.personal_care,beard,胡子
+life.personal_care,clean hands,干净的手
+life.personal_care,hygiene,卫生
+life.personal_care,mirror,浴室镜
+life.medical,medicine,药
+life.medical,tablet,药片
+life.medical,syrup,糖浆
+life.medical,injection,注射
+life.medical,bandage,绷带
+life.medical,thermometer,体温计
+life.medical,fever,发烧
+life.medical,cough,咳嗽
+life.medical,cold,感冒
+life.medical,headache,头痛
+life.medical,stomachache,肚子疼
+life.medical,toothache,牙痛
+life.medical,pain,疼痛
+life.medical,wound,伤口
+life.medical,first aid,急救
+life.medical,ambulance,救护车
+life.medical,pharmacy,药店
+life.medical,nurse,护士
+life.medical,dentist,牙医
+life.medical,patient,病人
+life.medical,prescription,处方
+life.medical,surgery,手术
+life.medical,recovery,康复
+life.medical,healthy,健康的
+life.personality,kind,善良
+life.personality,honest,诚实
+life.personality,brave,勇敢
+life.personality,patient,耐心
+life.personality,polite,有礼貌
+life.personality,generous,慷慨
+life.personality,funny,有趣
+life.personality,smart,聪明
+life.personality,shy,害羞
+life.personality,lazy,懒惰
+life.personality,hardworking,勤奋
+life.personality,calm,冷静
+life.personality,curious,好奇
+life.personality,careful,谨慎
+life.personality,creative,有创意
+life.personality,modest,谦虚
+life.personality,trustworthy,可靠
+life.personality,friendly,友好
+life.personality,determined,坚定
+life.personality,grateful,感恩
+life.personality,stubborn,固执
+life.personality,responsible,负责
+life.personality,selfish,自私
+life.personality,cheerful,开朗
+life.relationships,friend,朋友
+life.relationships,neighbor,邻居
+life.relationships,colleague,同事
+life.relationships,classmate,同学
+life.relationships,teacher,老师
+life.relationships,guest,客人
+life.relationships,host,主人
+life.relationships,relative,亲戚
+life.relationships,cousin,堂兄弟
+life.relationships,uncle,叔叔
+life.relationships,aunt,阿姨
+life.relationships,grandfather,爷爷
+life.relationships,grandmother,奶奶
+life.relationships,nephew,侄子
+life.relationships,niece,侄女
+life.relationships,twin,双胞胎
+life.relationships,husband,丈夫
+life.relationships,wife,妻子
+life.relationships,in-laws,姻亲
+life.relationships,stranger,陌生人
+life.relationships,community,社区
+life.relationships,trust,信任
+life.relationships,help,帮助
+life.relationships,visit,拜访
+life.relationships,promise,承诺
+life.shopping,shop,商店
+life.shopping,market,市场
+life.shopping,supermarket,超市
+life.shopping,price,价格
+life.shopping,discount,折扣
+life.shopping,cash,现金
+life.shopping,credit card,信用卡
+life.shopping,receipt,收据
+life.shopping,basket,篮子
+life.shopping,shopping cart,购物车
+life.shopping,cashier,收银员
+life.shopping,customer,顾客
+life.shopping,seller,卖家
+life.shopping,buy,买
+life.shopping,sell,卖
+life.shopping,pay,付款
+life.shopping,change,找零
+life.shopping,expensive,贵
+life.shopping,cheap,便宜
+life.shopping,size,尺码
+life.shopping,fit,合身
+life.shopping,bag,包
+life.shopping,shopping list,购物清单
+life.shopping,open,营业中
+life.shopping,closed,已关门
+life.hobbies,reading,阅读
+life.hobbies,drawing,绘画
+life.hobbies,painting,画画
+life.hobbies,photography,摄影
+life.hobbies,gardening,园艺
+life.hobbies,cooking,烹饪爱好
+life.hobbies,fishing,钓鱼
+life.hobbies,hiking,徒步
+life.hobbies,cycling,骑行
+life.hobbies,swimming,游泳
+life.hobbies,chess,国际象棋
+life.hobbies,puzzle,谜题
+life.hobbies,collecting,收藏
+life.hobbies,knitting,编织
+life.hobbies,sewing,缝纫
+life.hobbies,writing,写作
+life.hobbies,calligraphy,书法
+life.hobbies,travel,旅行
+life.hobbies,camping,露营
+life.hobbies,football,足球
+life.hobbies,cricket,板球
+life.hobbies,badminton,羽毛球
+life.hobbies,volunteering,志愿服务
+life.hobbies,learning,学习
+life.kids_play,toy,玩具
+life.kids_play,ball,球
+life.kids_play,doll,洋娃娃
+life.kids_play,puzzle piece,拼图块
+life.kids_play,building blocks,积木
+life.kids_play,slide,滑梯
+life.kids_play,swing,秋千
+life.kids_play,playground,游乐场
+life.kids_play,kite,风筝
+life.kids_play,balloon,气球
+life.kids_play,crayon,蜡笔
+life.kids_play,coloring book,涂色书
+life.kids_play,story,故事
+life.kids_play,hide and seek,捉迷藏
+life.kids_play,jump rope,跳绳
+life.kids_play,marbles,弹珠
+life.kids_play,toy car,玩具车
+life.kids_play,sandbox,沙坑
+life.kids_play,bicycle,自行车
+life.kids_play,play,玩耍
+life.kids_play,laugh,笑
+life.kids_play,race,比赛跑
+life.kids_play,game,游戏
+life.kids_play,team,团队
+life.appearance,tall,高
+life.appearance,short,矮
+life.appearance,thin,瘦
+life.appearance,strong,强壮
+life.appearance,young,年轻
+life.appearance,old,年老
+life.appearance,beautiful,漂亮
+life.appearance,handsome,英俊
+life.appearance,neat,整洁
+life.appearance,black hair,黑发
+life.appearance,long hair,长发
+life.appearance,curly hair,卷发
+life.appearance,brown eyes,棕色眼睛
+life.appearance,smile,微笑
+life.appearance,glasses,眼镜
+life.appearance,hat,帽子
+life.appearance,scarf,围巾
+life.appearance,clean clothes,干净衣服
+life.appearance,pale,苍白
+life.appearance,tanned,晒黑
+life.appearance,wrinkle,皱纹
+life.appearance,face,脸
+life.appearance,height,身高
+life.appearance,weight,体重
+life.senses,sight,视觉
+life.senses,hearing,听觉
+life.senses,smell,嗅觉
+life.senses,taste,味觉
+life.senses,touch,触觉
+life.senses,see,看
+life.senses,hear,听
+life.senses,feel,感觉
+life.senses,loud noise,噪音
+life.senses,silence,寂静
+life.senses,sweet taste,甜味道
+life.senses,bitter,苦
+life.senses,salty,咸
+life.senses,sour taste,酸味
+life.senses,soft,柔软
+life.senses,rough,粗糙
+life.senses,smooth,光滑
+life.senses,hot,热
+life.senses,cold,冷
+life.senses,fragrant,香
+life.senses,bright light,强光
+life.senses,sound,声音
+life.senses,color,颜色
+life.senses,blurry,模糊
+study.subjects,mathematics,数学
+study.subjects,science,科学
+study.subjects,physics,物理
+study.subjects,chemistry,化学
+study.subjects,biology,生物
+study.subjects,history,历史
+study.subjects,geography,地理
+study.subjects,language,语言
+study.subjects,literature,文学
+study.subjects,grammar,语法
+study.subjects,art,艺术
+study.subjects,physical education,体育
+study.subjects,computer science,计算机科学
+study.subjects,economics,经济学
+study.subjects,philosophy,哲学
+study.subjects,psychology,心理学
+study.subjects,medicine,医学
+study.subjects,engineering,工程
+study.subjects,law,法律
+study.subjects,astronomy,天文学
+study.subjects,handwriting,书写
+study.subjects,reading,阅读课
+study.subjects,spelling,拼写
+study.subjects,subject,学科
+study.math,number,数字
+study.math,addition,加法
+study.math,subtraction,减法
+study.math,multiplication,乘法
+study.math,division,除法
+study.math,fraction,分数
+study.math,decimal,小数
+study.math,percentage,百分比
+study.math,equation,方程
+study.math,angle,角
+study.math,triangle,三角形
+study.math,square,正方形
+study.math,circle,圆
+study.math,rectangle,长方形
+study.math,line,线
+study.math,area,面积
+study.math,perimeter,周长
+study.math,volume,体积
+study.math,average,平均数
+study.math,zero,零
+study.math,even number,偶数
+study.math,odd number,奇数
+study.math,total,总和
+study.math,calculate,计算
+study.science_lab,experiment,实验
+study.science_lab,microscope,显微镜
+study.science_lab,test tube,试管
+study.science_lab,beaker,烧杯
+study.science_lab,magnet,磁铁
+study.science_lab,atom,原子
+study.science_lab,molecule,分子
+study.science_lab,energy,能量
+study.science_lab,force,力
+study.science_lab,gravity,重力
+study.science_lab,electricity,电
+study.science_lab,circuit,电路
+study.science_lab,temperature,温度
+study.science_lab,measurement,测量
+study.science_lab,scale,秤
+study.science_lab,result,结果
+study.science_lab,hypothesis,假设
+study.science_lab,observation,观察
+study.science_lab,liquid,液体
+study.science_lab,solid,固体
+study.science_lab,gas,气体
+study.science_lab,oxygen,氧气
+study.science_lab,cell,细胞
+study.science_lab,laboratory,实验室
+study.computing,program,程序
+study.computing,software,软件
+study.computing,hardware,硬件
+study.computing,file,文件
+study.computing,folder,文件夹
+study.computing,password,密码
+study.computing,internet,互联网
+study.computing,website,网站
+study.computing,email,电子邮件
+study.computing,download,下载
+study.computing,upload,上传
+study.computing,search,搜索
+study.computing,click,点击
+study.computing,data,数据
+study.computing,code,代码
+study.computing,application,应用程序
+study.computing,network,网络
+study.computing,virus,电脑病毒
+study.computing,backup,备份
+study.computing,update,更新
+study.computing,account,账户
+study.computing,link,链接
+study.computing,save,保存
+study.computing,delete,删除
+study.phone_comm,phone call,电话
+study.phone_comm,message,消息
+study.phone_comm,text message,短信
+study.phone_comm,contact,联系人
+study.phone_comm,phone number,电话号码
+study.phone_comm,signal,信号
+study.phone_comm,voicemail,语音信箱
+study.phone_comm,video call,视频通话
+study.phone_comm,ring,响铃
+study.phone_comm,answer the phone,接电话
+study.phone_comm,hang up,挂电话
+study.phone_comm,busy line,占线
+study.phone_comm,wrong number,打错电话
+study.phone_comm,speak slowly,请说慢一点
+study.phone_comm,repeat please,请再说一遍
+study.phone_comm,call back,回电话
+study.phone_comm,leave a message,留言
+study.phone_comm,send,发送
+study.phone_comm,receive,接收
+study.phone_comm,attachment,附件
+study.phone_comm,reply,回复
+study.phone_comm,forward,转发
+study.phone_comm,notification,通知
+study.phone_comm,online,在线
+study.adverbs,always,总是
+study.adverbs,never,从不
+study.adverbs,sometimes,有时
+study.adverbs,often,经常
+study.adverbs,usually,通常
+study.adverbs,rarely,很少
+study.adverbs,now,现在
+study.adverbs,soon,很快
+study.adverbs,already,已经
+study.adverbs,yet,还
+study.adverbs,again,又
+study.adverbs,together,一起
+study.adverbs,quickly,快速地
+study.adverbs,slowly,慢慢地
+study.adverbs,carefully,仔细地
+study.adverbs,well,好好地
+study.adverbs,very,非常
+study.adverbs,too,也
+study.adverbs,almost,几乎
+study.adverbs,only,只
+study.adverbs,here,这里
+study.adverbs,there,那里
+study.adverbs,everywhere,到处
+study.adverbs,today,今天
+study.adverbs,tomorrow,明天
+study.adverbs,yesterday,昨天
+study.prepositions,in,在里面
+study.prepositions,on,在上面
+study.prepositions,under,在下面
+study.prepositions,above,在上方
+study.prepositions,between,在之间
+study.prepositions,behind,在后面
+study.prepositions,in front of,在前面
+study.prepositions,next to,在旁边
+study.prepositions,near,附近
+study.prepositions,inside,里面
+study.prepositions,outside,外面
+study.prepositions,with,和
+study.prepositions,without,没有
+study.prepositions,from,从
+study.prepositions,to,到
+study.prepositions,for,为了
+study.prepositions,about,关于
+study.prepositions,before,之前
+study.prepositions,after,之后
+study.prepositions,during,期间
+study.prepositions,until,直到
+study.prepositions,across,对面
+study.prepositions,through,穿过
+study.prepositions,towards,朝向
+study.prepositions,around,周围
+study.verbs_motion,go,去
+study.verbs_motion,come,来
+study.verbs_motion,walk,走
+study.verbs_motion,run,跑
+study.verbs_motion,jump,跳
+study.verbs_motion,climb,爬
+study.verbs_motion,enter,进入
+study.verbs_motion,leave,离开
+study.verbs_motion,arrive,到达
+study.verbs_motion,return,返回
+study.verbs_motion,turn,转弯
+study.verbs_motion,stop,停
+study.verbs_motion,follow,跟随
+study.verbs_motion,go across,穿越
+study.verbs_motion,fall,掉落
+study.verbs_motion,rise,上升
+study.verbs_motion,move,移动
+study.verbs_motion,travel,旅行
+study.verbs_motion,fly,飞
+study.verbs_motion,swim,游泳
+study.verbs_motion,ride,骑
+study.verbs_motion,drive,驾驶
+study.verbs_motion,carry,搬运
+study.verbs_motion,push,推
+study.verbs_motion,pull,拉
+study.verbs_mind,think,想
+study.verbs_mind,know,知道
+study.verbs_mind,understand,明白
+study.verbs_mind,remember,记得
+study.verbs_mind,forget,忘记
+study.verbs_mind,believe,相信
+study.verbs_mind,decide,决定
+study.verbs_mind,imagine,想象
+study.verbs_mind,learn,学
+study.verbs_mind,wonder,好奇
+study.verbs_mind,guess,猜
+study.verbs_mind,doubt,怀疑
+study.verbs_mind,hope,希望
+study.verbs_mind,want,想要
+study.verbs_mind,need,需要
+study.verbs_mind,like,喜欢
+study.verbs_mind,prefer,更喜欢
+study.verbs_mind,choose,选择
+study.verbs_mind,agree,同意
+study.verbs_mind,disagree,不同意
+study.verbs_mind,focus,专注
+study.verbs_mind,notice,注意到
+study.verbs_mind,realize,意识到
+study.verbs_mind,consider,考虑
+study.business,company,公司
+study.business,manager,经理
+study.business,employee,员工
+study.business,salary,工资
+study.business,contract,合同
+study.business,customer service,客户服务
+study.business,profit,利润
+study.business,price list,价目表
+study.business,invoice,发票
+study.business,meeting room,会议室
+study.business,project,项目
+study.business,deadline,截止日期
+study.business,budget,预算
+study.business,client,客户
+study.business,partner,合伙人
+study.business,market,贸易市场
+study.business,product,产品
+study.business,service,服务
+study.business,report,报告
+study.business,goal,目标
+study.business,team leader,组长
+study.business,interview,面试
+study.business,resume,简历
+study.business,trade,贸易
+study.documents,document,文件
+study.documents,form,表格
+study.documents,signature,签名
+study.documents,passport,护照
+study.documents,identity card,身份证
+study.documents,certificate,证书
+study.documents,letter,信
+study.documents,envelope,信封
+study.documents,stamp,印章
+study.documents,copy,复印件
+study.documents,original,原件
+study.documents,application form,申请表
+study.documents,address,地址
+study.documents,year of birth,出生年份
+study.documents,name,名字
+study.documents,page,页
+study.documents,folder,文件夹
+study.documents,paper,纸
+study.documents,pen,笔
+study.documents,print,打印
+study.documents,scan,扫描
+study.documents,fill in,填写
+study.documents,sign,签署
+study.documents,file,归档
+study.media_news,news,新闻
+study.media_news,newspaper,报纸
+study.media_news,magazine,杂志
+study.media_news,radio,广播
+study.media_news,television channel,电视频道
+study.media_news,headline,头条
+study.media_news,article,文章
+study.media_news,report,报道
+study.media_news,journalist,记者
+study.media_news,interview,采访
+study.media_news,documentary,纪录片
+study.media_news,weather forecast,天气预报
+study.media_news,advertisement,广告
+study.media_news,source,来源
+study.media_news,fact,事实
+study.media_news,opinion,意见
+study.media_news,channel,频道
+study.media_news,podcast,播客
+study.media_news,video,视频
+study.media_news,photo,照片
+study.media_news,subscribe,订阅
+study.media_news,publish,发布
+study.media_news,read the news,读新闻
+study.media_news,watch,观看
+study.media_news,broadcast,播出
+study.language_learning,word,词
+study.language_learning,sentence,句子
+study.language_learning,letter,字母
+study.language_learning,alphabet,字母表
+study.language_learning,pronunciation,发音
+study.language_learning,meaning,意思
+study.language_learning,translation,翻译
+study.language_learning,dictionary,词典
+study.language_learning,vocabulary,词汇
+study.language_learning,conversation,对话
+study.language_learning,question,问题
+study.language_learning,answer,答案
+study.language_learning,example,例子
+study.language_learning,mistake,错误
+study.language_learning,correct,正确
+study.language_learning,practice,练习
+study.language_learning,lesson,课
+study.language_learning,accent,口音
+study.language_learning,native speaker,母语者
+study.language_learning,fluent,流利
+study.language_learning,beginner,初学者
+study.language_learning,advanced,高级
+study.language_learning,memorize,背诵
+study.language_learning,review,复习
+study.exams_study,exam,考试
+study.exams_study,test,测验
+study.exams_study,grade,成绩
+study.exams_study,pass,及格
+study.exams_study,fail,不及格
+study.exams_study,homework,作业
+study.exams_study,notebook,笔记本
+study.exams_study,textbook,课本
+study.exams_study,timetable,课程表
+study.exams_study,schedule,日程表
+study.exams_study,revision,温习
+study.exams_study,score,分数线
+study.exams_study,diploma,文凭
+study.exams_study,degree,学位
+study.exams_study,scholarship,奖学金
+study.exams_study,semester,学期
+study.exams_study,lecture,讲座
+study.exams_study,library,图书馆
+study.exams_study,student,学生
+study.exams_study,university,大学
+study.exams_study,school,学校
+study.exams_study,research,研究
+study.exams_study,knowledge,知识
+study.exams_study,concentrate,集中注意力
+study.quantities,a lot,很多
+study.quantities,a little,一点
+study.quantities,many,许多
+study.quantities,few,很少的
+study.quantities,some,一些
+study.quantities,all,全部
+study.quantities,none,没有一个
+study.quantities,half,一半
+study.quantities,quarter,四分之一
+study.quantities,double,两倍
+study.quantities,pair,一对
+study.quantities,dozen,一打
+study.quantities,hundred,一百
+study.quantities,thousand,一千
+study.quantities,million,百万
+study.quantities,kilogram,千克
+study.quantities,gram,克
+study.quantities,liter,升
+study.quantities,meter,米
+study.quantities,kilometer,公里
+study.quantities,centimeter,厘米
+study.quantities,piece,一块
+study.quantities,bunch,一束
+study.quantities,enough,足够
+study.quantities,more,更多
+study.quantities,less,更少
+study.calendar,day,天
+study.calendar,week,周
+study.calendar,month,月
+study.calendar,year,年
+study.calendar,Monday,星期一
+study.calendar,Tuesday,星期二
+study.calendar,Wednesday,星期三
+study.calendar,Thursday,星期四
+study.calendar,Friday,星期五
+study.calendar,Saturday,星期六
+study.calendar,Sunday,星期日
+study.calendar,weekend,周末
+study.calendar,January,一月
+study.calendar,February,二月
+study.calendar,March,三月
+study.calendar,April,四月
+study.calendar,May,五月
+study.calendar,June,六月
+study.calendar,July,七月
+study.calendar,August,八月
+study.calendar,September,九月
+study.calendar,October,十月
+study.calendar,November,十一月
+study.calendar,December,十二月
+study.calendar,season,季节
+study.calendar,spring,春天
+study.calendar,summer,夏天
+study.calendar,autumn,秋天
+study.calendar,winter,冬天
+study.calendar,hour,小时
+study.calendar,minute,分钟
+study.calendar,second,秒
+study.calendar,noon,中午
+study.calendar,midnight,午夜
+study.calendar,calendar,日历
+study.calendar,day of the month,日期
+study.calendar,holiday,假日
+study.calendar,Ramadan,斋月
+study.calendar,Eid,开斋节
+world.geography,mountain,山
+world.geography,hill,小山
+world.geography,valley,山谷
+world.geography,river,河
+world.geography,lake,湖
+world.geography,sea,海
+world.geography,ocean,海洋
+world.geography,island,岛
+world.geography,desert,沙漠
+world.geography,forest,森林
+world.geography,plain,平原
+world.geography,plateau,高原
+world.geography,coast,海岸
+world.geography,beach,海滩
+world.geography,waterfall,瀑布
+world.geography,volcano,火山
+world.geography,cave,洞穴
+world.geography,map,地图
+world.geography,continent,大洲
+world.geography,north,北
+world.geography,south,南
+world.geography,east,东
+world.geography,west,西
+world.geography,globe,地球仪
+world.water_sea,wave,波浪
+world.water_sea,tide,潮汐
+world.water_sea,salt water,咸水
+world.water_sea,fresh water,淡水
+world.water_sea,spring,泉水
+world.water_sea,well,井
+world.water_sea,pond,池塘
+world.water_sea,stream,小溪
+world.water_sea,rain,雨
+world.water_sea,flood,洪水
+world.water_sea,dam,水坝
+world.water_sea,bay,海湾
+world.water_sea,harbor,港口
+world.water_sea,boat,小船
+world.water_sea,ship,轮船
+world.water_sea,sail,帆
+world.water_sea,anchor,锚
+world.water_sea,lighthouse,灯塔
+world.water_sea,shell,贝壳
+world.water_sea,coral,珊瑚
+world.water_sea,sand,沙
+world.water_sea,deep,深
+world.water_sea,shallow,浅
+world.water_sea,drop,水滴
+world.countries,country,国家
+world.countries,capital,首都
+world.countries,flag,国旗
+world.countries,border,边界
+world.countries,citizen,公民
+world.countries,nationality,国籍
+world.countries,Saudi Arabia,沙特阿拉伯
+world.countries,Egypt,埃及
+world.countries,Jordan,约旦
+world.countries,Syria,叙利亚
+world.countries,Iraq,伊拉克
+world.countries,Turkey,土耳其
+world.countries,Iran,伊朗
+world.countries,India,印度
+world.countries,Pakistan,巴基斯坦
+world.countries,Bangladesh,孟加拉国
+world.countries,China,中国
+world.countries,Japan,日本
+world.countries,Indonesia,印度尼西亚
+world.countries,Malaysia,马来西亚
+world.countries,Russia,俄罗斯
+world.countries,Germany,德国
+world.countries,France,法国
+world.countries,Spain,西班牙
+world.countries,Italy,意大利
+world.countries,United Kingdom,英国
+world.countries,United States,美国
+world.countries,Canada,加拿大
+world.countries,Brazil,巴西
+world.countries,Nigeria,尼日利亚
+world.countries,Morocco,摩洛哥
+world.countries,Australia,澳大利亚
+world.plants_trees,tree,树
+world.plants_trees,flower,花
+world.plants_trees,rose,玫瑰
+world.plants_trees,grass,草
+world.plants_trees,leaf,叶子
+world.plants_trees,branch,树枝
+world.plants_trees,root,根
+world.plants_trees,seed,种子
+world.plants_trees,trunk,树干
+world.plants_trees,bush,灌木
+world.plants_trees,palm tree,棕榈树
+world.plants_trees,olive tree,橄榄树
+world.plants_trees,oak,橡树
+world.plants_trees,pine,松树
+world.plants_trees,bamboo,竹子
+world.plants_trees,cactus,仙人掌
+world.plants_trees,moss,苔藓
+world.plants_trees,petal,花瓣
+world.plants_trees,fruit tree,果树
+world.plants_trees,mango tree,芒果树
+world.plants_trees,banana tree,香蕉树
+world.plants_trees,bloom,开花
+world.plants_trees,grow,生长
+world.plants_trees,plant,种植
+world.farm,farm,农场
+world.farm,farmer,农民
+world.farm,field,田地
+world.farm,crop,庄稼
+world.farm,harvest,收获
+world.farm,plow,犁
+world.farm,tractor,拖拉机
+world.farm,barn,谷仓
+world.farm,irrigation,灌溉
+world.farm,wheat,小麦
+world.farm,rice,稻米
+world.farm,corn,玉米
+world.farm,barley,大麦
+world.farm,orchard,果园
+world.farm,greenhouse,温室
+world.farm,fertilizer,肥料
+world.farm,soil,土壤
+world.farm,scarecrow,稻草人
+world.farm,well water,井水
+world.farm,hay,干草
+world.farm,sheep,绵羊
+world.farm,cow,奶牛
+world.farm,goat,山羊
+world.farm,chicken,母鸡
+world.space,sun,太阳
+world.space,moon,月亮
+world.space,star,星星
+world.space,planet,行星
+world.space,earth,地球
+world.space,Mars,火星
+world.space,Jupiter,木星
+world.space,Saturn,土星
+world.space,galaxy,星系
+world.space,sky,天空
+world.space,cloud,云
+world.space,comet,彗星
+world.space,rocket,火箭
+world.space,astronaut,宇航员
+world.space,telescope,望远镜
+world.space,orbit,轨道
+world.space,eclipse,日食
+world.space,universe,宇宙
+world.space,satellite,卫星
+world.space,space,太空
+world.space,light year,光年
+world.space,crescent moon,月牙
+world.space,full moon,满月
+world.space,night sky,夜空
+world.environment,nature,自然
+world.environment,environment,环境
+world.environment,pollution,污染
+world.environment,recycling,回收
+world.environment,waste,废物
+world.environment,climate,气候
+world.environment,energy saving,节能
+world.environment,solar energy,太阳能
+world.environment,wind energy,风能
+world.environment,clean air,清洁空气
+world.environment,drought,干旱
+world.environment,earthquake,地震
+world.environment,storm,风暴
+world.environment,protect,保护
+world.environment,save water,节约用水
+world.environment,plastic,塑料
+world.environment,trash can,垃圾桶
+world.environment,reuse,重复使用
+world.environment,green,环保
+world.environment,wildlife,野生动物
+world.environment,natural resources,自然资源
+world.environment,planet earth,地球星球
+world.environment,temperature rise,气温上升
+world.environment,garbage,垃圾
+world.buildings_places,house,房子
+world.buildings_places,apartment,公寓
+world.buildings_places,building,大楼
+world.buildings_places,school,小学
+world.buildings_places,hospital,医院
+world.buildings_places,mosque,清真寺
+world.buildings_places,library,公共图书馆
+world.buildings_places,bank,银行
+world.buildings_places,post office,邮局
+world.buildings_places,police station,派出所
+world.buildings_places,fire station,消防站
+world.buildings_places,market place,集市
+world.buildings_places,park,公园
+world.buildings_places,museum,博物馆
+world.buildings_places,stadium,体育场
+world.buildings_places,factory,工厂
+world.buildings_places,bakery,街角面包店
+world.buildings_places,pharmacy,社区药房
+world.buildings_places,university,大学校园
+world.buildings_places,bridge,桥
+world.buildings_places,tower,塔
+world.buildings_places,castle,城堡
+world.buildings_places,village,村庄
+world.buildings_places,city,城市
+world.buildings_places,street,街道
+world.vehicles,car,汽车
+world.vehicles,bus,公共汽车
+world.vehicles,train,火车
+world.vehicles,airplane,飞机
+world.vehicles,bicycle,自行车
+world.vehicles,motorcycle,摩托车
+world.vehicles,truck,卡车
+world.vehicles,taxi,出租车
+world.vehicles,tram,有轨电车
+world.vehicles,metro,地铁
+world.vehicles,helicopter,直升机
+world.vehicles,ambulance car,救护车辆
+world.vehicles,tractor,农用拖拉机
+world.vehicles,scooter,滑板车
+world.vehicles,rickshaw,人力车
+world.vehicles,wheel,车轮
+world.vehicles,engine,发动机
+world.vehicles,fuel,燃料
+world.vehicles,tire,轮胎
+world.vehicles,steering wheel,方向盘
+world.vehicles,seat belt,安全带
+world.vehicles,brake,刹车
+world.vehicles,horn,喇叭
+world.vehicles,license plate,车牌
+world.airport,airport,机场
+world.airport,flight,航班
+world.airport,ticket,机票
+world.airport,boarding pass,登机牌
+world.airport,luggage,行李
+world.airport,suitcase,行李箱
+world.airport,passport control,边检
+world.airport,customs,海关
+world.airport,gate,登机口
+world.airport,runway,跑道
+world.airport,pilot,飞行员
+world.airport,passenger,乘客
+world.airport,departure,出发
+world.airport,arrival,到达时间
+world.airport,delay,延误
+world.airport,check-in,办理登机
+world.airport,window seat,靠窗座位
+world.airport,security check,安检
+world.airport,visa,签证
+world.airport,baggage claim,行李提取
+world.airport,take off,起飞
+world.airport,land,降落
+world.airport,round trip,往返
+world.airport,terminal,航站楼
+world.hotel_tourism,hotel,酒店
+world.hotel_tourism,room,客房
+world.hotel_tourism,reception,前台
+world.hotel_tourism,reservation,订房
+world.hotel_tourism,key card,房卡
+world.hotel_tourism,breakfast included,含早餐
+world.hotel_tourism,tourist,游客
+world.hotel_tourism,guide,导游
+world.hotel_tourism,tour,旅行团
+world.hotel_tourism,souvenir,纪念品
+world.hotel_tourism,postcard,明信片
+world.hotel_tourism,sightseeing,名胜古迹
+world.hotel_tourism,camera,旅行相机
+world.hotel_tourism,map,城市地图
+world.hotel_tourism,vacation,假期
+world.hotel_tourism,check out,退房
+world.hotel_tourism,room for one,单人房
+world.hotel_tourism,double room,双人房
+world.hotel_tourism,towel service,毛巾服务
+world.hotel_tourism,elevator,电梯
+world.hotel_tourism,view,风景
+world.hotel_tourism,ancient site,古迹
+world.hotel_tourism,travel bag,旅行包
+world.sports_fitness,exercise,锻炼
+world.sports_fitness,run,跑步
+world.sports_fitness,walk,散步
+world.sports_fitness,stretch,拉伸
+world.sports_fitness,push-up,俯卧撑
+world.sports_fitness,sit-up,仰卧起坐
+world.sports_fitness,yoga,瑜伽
+world.sports_fitness,gym,健身房
+world.sports_fitness,coach,教练
+world.sports_fitness,team sport,团队运动
+world.sports_fitness,match,比赛
+world.sports_fitness,goal,进球
+world.sports_fitness,referee,裁判
+world.sports_fitness,winner,获胜者
+world.sports_fitness,loser,失败者
+world.sports_fitness,medal,奖牌
+world.sports_fitness,tennis,网球
+world.sports_fitness,basketball,篮球
+world.sports_fitness,volleyball,排球
+world.sports_fitness,wrestling,摔跤
+world.sports_fitness,archery,射箭
+world.sports_fitness,jogging,慢跑
+world.sports_fitness,sweat,汗水
+world.sports_fitness,warm up,热身
+world.sports_fitness,fit,健壮
+world.professions,doctor,医生
+world.professions,teacher,教师
+world.professions,engineer,工程师
+world.professions,farmer,农夫
+world.professions,driver,司机
+world.professions,pilot,飞行员职业
+world.professions,nurse,护理员
+world.professions,lawyer,律师
+world.professions,judge,法官
+world.professions,police officer,警察
+world.professions,firefighter,消防员
+world.professions,baker,面包师
+world.professions,tailor,裁缝
+world.professions,carpenter,木匠
+world.professions,plumber,水管工
+world.professions,electrician,电工
+world.professions,mechanic,机修工
+world.professions,cook,厨师
+world.professions,shopkeeper,店主
+world.professions,accountant,会计
+world.professions,programmer,程序员
+world.professions,writer,作家
+world.professions,artist,艺术家
+world.professions,scientist,科学家
+world.professions,pharmacist,药剂师
+world.workplace_tools,computer desk,电脑桌
+world.workplace_tools,stapler,订书机
+world.workplace_tools,scissors,剪刀
+world.workplace_tools,ruler,尺子
+world.workplace_tools,pencil,铅笔
+world.workplace_tools,eraser,橡皮
+world.workplace_tools,marker,记号笔
+world.workplace_tools,notepad,记事本
+world.workplace_tools,calculator,计算器
+world.workplace_tools,whiteboard,白板
+world.workplace_tools,projector,投影仪
+world.workplace_tools,photocopier,复印机
+world.workplace_tools,paper clip,回形针
+world.workplace_tools,helmet,头盔
+world.workplace_tools,gloves,手套
+world.workplace_tools,safety glasses,护目镜
+world.workplace_tools,uniform,制服
+world.workplace_tools,badge,工牌
+world.workplace_tools,forklift,叉车
+world.workplace_tools,crane,起重机
+world.workplace_tools,bulldozer,推土机
+world.workplace_tools,wheelbarrow,手推车
+world.workplace_tools,workbench,工作台
+world.safety,danger,危险
+world.safety,safe,安全
+world.safety,careful,小心
+world.safety,fire,火
+world.safety,fire extinguisher,灭火器
+world.safety,emergency exit,紧急出口
+world.safety,help,紧急求助
+world.safety,police,警方
+world.safety,warning,警告
+world.safety,alarm,警报
+world.safety,first aid kit,急救箱
+world.safety,seat belt safety,汽车安全带
+world.safety,helmet safety,安全头盔
+world.safety,crosswalk,斑马线
+world.safety,traffic light,红绿灯
+world.safety,red light,红灯
+world.safety,green light,绿灯
+world.safety,speed limit,限速
+world.safety,accident,事故
+world.safety,lost,迷路的
+world.safety,slippery,湿滑
+world.safety,do not touch,请勿触摸
+world.safety,no entry,禁止入内
+world.safety,careful driving,小心驾驶
+world.directions,left,左
+world.directions,right,右
+world.directions,straight,直
+world.directions,up,上
+world.directions,down,下
+world.directions,here,这边
+world.directions,there,那边
+world.directions,far,远
+world.directions,near,近
+world.directions,corner,拐角
+world.directions,intersection,十字路口
+world.directions,turn left,左转
+world.directions,turn right,右转
+world.directions,go straight,直走
+world.directions,opposite,对面的
+world.directions,beside,旁边的
+world.directions,middle,中间
+world.directions,where is,在哪里
+world.directions,distance,距离
+world.directions,address,家庭住址
+world.directions,road sign,路标
+world.directions,map reading,看地图
+world.directions,lost way,迷路
+world.directions,route,路线
+world.shapes_sizes,round,圆形
+world.shapes_sizes,square shape,方形
+world.shapes_sizes,triangle shape,三角形状
+world.shapes_sizes,oval,椭圆形
+world.shapes_sizes,star shape,星形
+world.shapes_sizes,straight line,直线
+world.shapes_sizes,curve,曲线
+world.shapes_sizes,big,大
+world.shapes_sizes,small,小
+world.shapes_sizes,huge,巨大
+world.shapes_sizes,tiny,微小
+world.shapes_sizes,wide,宽
+world.shapes_sizes,narrow,窄
+world.shapes_sizes,long,长
+world.shapes_sizes,thick,厚
+world.shapes_sizes,thin layer,薄
+world.shapes_sizes,flat,平坦
+world.shapes_sizes,deep hole,深坑
+world.shapes_sizes,pattern,图案
+world.shapes_sizes,striped,条纹的
+world.shapes_sizes,dotted,点状的
+world.shapes_sizes,size,物体尺寸
+world.shapes_sizes,shape,形状
+world.shapes_sizes,corner point,顶点
+world.materials,wood,木头
+world.materials,metal,金属
+world.materials,iron metal,铁
+world.materials,steel,钢
+world.materials,gold,金
+world.materials,silver,银
+world.materials,copper,铜
+world.materials,aluminum,铝
+world.materials,glass material,玻璃材料
+world.materials,plastic material,塑料材料
+world.materials,rubber,橡胶
+world.materials,leather,皮革
+world.materials,cotton fabric,棉布
+world.materials,wool,羊毛
+world.materials,silk,丝绸
+world.materials,paper material,纸张
+world.materials,cardboard,纸板
+world.materials,stone,石头
+world.materials,brick,砖
+world.materials,cement,水泥
+world.materials,clay,黏土
+world.materials,concrete,混凝土
+world.materials,marble,大理石
+world.materials,ceramic,陶瓷
+world.wild_animals,lion,狮子
+world.wild_animals,tiger,老虎
+world.wild_animals,elephant,大象
+world.wild_animals,bear,熊
+world.wild_animals,wolf,狼
+world.wild_animals,fox,狐狸
+world.wild_animals,deer,鹿
+world.wild_animals,monkey,猴子
+world.wild_animals,giraffe,长颈鹿
+world.wild_animals,zebra,斑马
+world.wild_animals,camel,骆驼
+world.wild_animals,leopard,豹
+world.wild_animals,rhinoceros,犀牛
+world.wild_animals,hippopotamus,河马
+world.wild_animals,crocodile,鳄鱼
+world.wild_animals,snake,蛇
+world.wild_animals,turtle,乌龟
+world.wild_animals,rabbit,兔子
+world.wild_animals,squirrel,松鼠
+world.wild_animals,jackal,豺
+world.wild_animals,kangaroo,袋鼠
+world.wild_animals,panda,熊猫
+world.wild_animals,gazelle,瞪羚
+world.farm_pets,cat,猫
+world.farm_pets,dog,狗
+world.farm_pets,horse,马
+world.farm_pets,donkey,驴
+world.farm_pets,cow farm,农场奶牛
+world.farm_pets,buffalo,水牛
+world.farm_pets,goat farm,农场山羊
+world.farm_pets,sheep farm,农场绵羊
+world.farm_pets,rooster,公鸡
+world.farm_pets,duck,鸭子
+world.farm_pets,goose,鹅
+world.farm_pets,pigeon,鸽子
+world.farm_pets,parrot,鹦鹉
+world.farm_pets,fish pet,观赏鱼
+world.farm_pets,hamster,仓鼠
+world.farm_pets,kitten,小猫
+world.farm_pets,puppy,小狗
+world.farm_pets,calf,小牛
+world.farm_pets,lamb animal,羔羊
+world.farm_pets,pet food,宠物食品
+world.farm_pets,pet,宠物
+world.farm_pets,cage,笼子
+world.farm_pets,leash,牵引绳
+world.birds_insects,bird,鸟
+world.birds_insects,eagle,鹰
+world.birds_insects,owl,猫头鹰
+world.birds_insects,sparrow,麻雀
+world.birds_insects,crow,乌鸦
+world.birds_insects,falcon,隼
+world.birds_insects,peacock,孔雀
+world.birds_insects,swan,天鹅
+world.birds_insects,ostrich,鸵鸟
+world.birds_insects,penguin,企鹅
+world.birds_insects,bee,蜜蜂
+world.birds_insects,butterfly,蝴蝶
+world.birds_insects,ant,蚂蚁
+world.birds_insects,fly,苍蝇
+world.birds_insects,mosquito,蚊子
+world.birds_insects,spider,蜘蛛
+world.birds_insects,beetle,甲虫
+world.birds_insects,grasshopper,蚱蜢
+world.birds_insects,dragonfly,蜻蜓
+world.birds_insects,ladybug,瓢虫
+world.birds_insects,wing,翅膀
+world.birds_insects,nest,鸟巢
+world.birds_insects,feather,羽毛
+world.birds_insects,beehive,蜂巢
+world.sea_life,fish,鱼类
+world.sea_life,whale,鲸
+world.sea_life,dolphin,海豚
+world.sea_life,shark,鲨鱼
+world.sea_life,octopus,章鱼
+world.sea_life,jellyfish,水母
+world.sea_life,starfish,海星
+world.sea_life,seahorse,海马
+world.sea_life,crab animal,海蟹
+world.sea_life,lobster,龙虾
+world.sea_life,seal,海豹
+world.sea_life,turtle sea,海龟
+world.sea_life,clam,蛤蜊
+world.sea_life,seaweed,海藻
+world.sea_life,fin,鱼鳍
+world.sea_life,scales,鱼鳞
+world.sea_life,gills,鱼鳃
+world.sea_life,school of fish,鱼群
+life.body_health,skin,皮肤
+life.body_health,lip,嘴唇
+life.body_health,forehead,额头
+life.body_health,eyebrow,眉毛
+life.body_health,eyelash,睫毛
+life.body_health,palm,手掌
+life.body_health,fist,拳头
+life.body_health,thumb,拇指
+life.body_health,nail,指甲
+life.body_health,wrist,手腕
+life.body_health,ankle,脚踝
+life.body_health,toe,脚趾
+life.body_health,waist,腰
+life.body_health,throat,喉咙
+life.body_health,lung,肺
+life.body_health,kidney,肾
+life.body_health,spine,脊柱
+life.body_health,vein,静脉
+life.body_health,tear,眼泪
+life.body_health,voice,嗓音
+life.relationships,man,男人
+life.relationships,woman,女人
+life.relationships,boy,男孩
+life.relationships,girl,女孩
+life.relationships,baby,婴儿
+life.relationships,child,孩子
+life.relationships,adult,成年人
+life.relationships,elder,老人
+life.relationships,people,人们
+life.relationships,person,人
+life.relationships,family,家庭
+life.relationships,parents,父母
+life.relationships,brother-in-law,姐夫
+life.relationships,orphan,孤儿
+life.relationships,widow,寡妇
+life.relationships,leader,领导
+life.relationships,member,成员
+life.relationships,group,小组
+life.relationships,crowd,人群
+life.relationships,pair of friends,一对朋友
+study.verbs_daily,give,给
+study.verbs_daily,take,拿
+study.verbs_daily,make,做
+study.verbs_daily,say,说
+study.verbs_daily,tell,讲述
+study.verbs_daily,sit,坐
+study.verbs_daily,stand,站
+study.verbs_daily,live,居住
+study.verbs_daily,find,找到
+study.verbs_daily,lose,丢失
+study.verbs_daily,keep,保留
+study.verbs_daily,bring,带来
+study.verbs_daily,show,展示
+study.verbs_daily,call,呼叫
+study.verbs_daily,try,尝试
+study.verbs_daily,use,使用
+study.verbs_daily,change,改变
+study.verbs_daily,build,建造
+study.verbs_daily,break,打破
+study.verbs_daily,fix,修复
+study.verbs_daily,cut,切
+study.verbs_daily,wash,洗
+study.verbs_daily,cook meal,做饭
+study.verbs_daily,eat,吃
+study.verbs_daily,drink,喝
+study.verbs_daily,sleep,睡觉
+study.verbs_daily,wake up,醒来
+study.verbs_daily,wear,穿
+study.verbs_daily,open,打开
+study.verbs_daily,close,关闭
+study.verbs_daily,buy,购买
+study.verbs_daily,pay for,付钱
+study.verbs_daily,meet,见面
+study.verbs_daily,visit,参观
+study.verbs_daily,invite,邀请
+study.verbs_daily,thank,感谢
+study.verbs_daily,love,爱
+study.verbs_daily,smile,微笑着
+study.verbs_daily,cry,哭
+study.verbs_daily,shout,喊叫
+study.verbs_daily,whisper,低语
+study.verbs_daily,teach,教
+study.verbs_daily,count,数数
+study.verbs_daily,draw,画图
+study.verbs_daily,sweep,扫地
+study.verbs_daily,pray,祈祷
+study.verbs_daily,rest,休息
+study.verbs_daily,born,出生的
+study.verbs_daily,grow up,长大
+study.verbs_daily,die,去世
+life.produce,grape,葡萄
+life.produce,apple,苹果
+life.produce,banana,香蕉
+life.produce,mango,芒果
+life.produce,watermelon,西瓜
+life.produce,melon,甜瓜
+life.produce,pear,梨
+life.produce,peach,桃子
+life.produce,plum,李子
+life.produce,fig,无花果
+life.produce,pomegranate,石榴
+life.produce,strawberry,草莓
+life.produce,guava,番石榴
+life.produce,papaya,木瓜
+life.produce,tomato,西红柿
+life.produce,potato,土豆
+life.produce,eggplant,茄子
+life.produce,cauliflower,花菜
+life.produce,cabbage,卷心菜
+life.produce,peas,豌豆
+life.produce,beans,豆子
+life.produce,okra,秋葵
+life.produce,radish,萝卜
+life.produce,beetroot,甜菜
+life.produce,pumpkin,南瓜
+life.produce,lettuce,生菜
+life.produce,coriander,香菜
+life.produce,parsley,欧芹
+life.produce,mint,薄荷
+life.produce,green chili,青辣椒
+life.spices_grains,oil,油
+life.spices_grains,salt,盐
+life.spices_grains,black pepper,黑胡椒
+life.spices_grains,cumin,孜然
+life.spices_grains,turmeric,姜黄
+life.spices_grains,cinnamon,肉桂
+life.spices_grains,cardamom,小豆蔻
+life.spices_grains,clove,丁香
+life.spices_grains,vinegar,醋
+life.spices_grains,lentils,小扁豆
+life.spices_grains,chickpeas,鹰嘴豆
+life.spices_grains,oats,燕麦
+life.spices_grains,semolina,粗粒小麦粉
+life.spices_grains,yeast,酵母
+life.spices_grains,baking powder,泡打粉
+life.spices_grains,sesame,芝麻
+life.spices_grains,saffron spice,藏红花
+life.spices_grains,ginger root,生姜
+life.spices_grains,garlic clove,蒜瓣
+life.spices_grains,cooking oil,食用油
+life.clothing,shirt,衬衫
+life.clothing,trousers,裤子
+life.clothing,dress,连衣裙
+life.clothing,skirt,裙子
+life.clothing,coat,外套
+life.clothing,sweater,毛衣
+life.clothing,belt,腰带
+life.clothing,socks,袜子
+life.clothing,shoes,鞋子
+life.clothing,sandals,凉鞋
+life.clothing,boots,靴子
+life.clothing,pocket,口袋
+life.clothing,button,纽扣
+life.clothing,zipper,拉链
+life.clothing,sleeve,袖子
+life.clothing,collar,衣领
+life.clothing,pajamas,睡衣
+life.clothing,traditional dress,传统服饰
+life.clothing,headscarf,头巾
+life.clothing,turban,缠头巾
+life.clothing,cap,鸭舌帽
+life.clothing,raincoat,雨衣
+life.clothing,gloves clothing,冬季手套
+life.clothing,umbrella,雨伞
+life.clothing,uniform clothing,工作服
+home.furniture,sofa bed,沙发床
+home.furniture,bunk bed,双层床
+home.furniture,dressing table,梳妆台
+home.furniture,wall shelf,壁架
+home.furniture,office chair,办公椅
+home.furniture,folding chair,折叠椅
+home.furniture,chest,箱子
+home.furniture,screen divider,屏风
+home.house_rooms,dining room,餐厅房间
+home.house_rooms,children's room,儿童房
+home.house_rooms,prayer room,祈祷室
+home.house_rooms,terrace,露台
+home.house_rooms,porch,门廊
+home.house_rooms,courtyard,天井
+home.house_rooms,pantry,食品储藏室
+home.house_rooms,stairs,台阶
+home.house_rooms,chimney,烟囱
+home.house_rooms,fence,围栏
+home.tools_repair,paint,油漆
+home.tools_repair,paint roller,滚筒刷
+home.tools_repair,wire,金属线
+home.tools_repair,pipe,管道
+home.tools_repair,tap,水龙头
+home.tools_repair,leak,漏水
+home.tools_repair,crack,裂缝
+home.tools_repair,hole,洞
+home.tools_repair,tool,工具
+home.tools_repair,measure,测量
+home.tools_repair,tighten,拧紧
+home.tools_repair,loosen,拧松
+home.tools_repair,paint wall,刷墙
+home.electronics,earphones,耳机
+home.electronics,microphone,麦克风
+home.electronics,webcam,网络摄像头
+home.electronics,hard drive,硬盘
+home.electronics,wifi,无线网络
+home.electronics,bluetooth,蓝牙
+home.electronics,touch screen,触摸屏
+home.electronics,fan,风扇
+home.electronics,air conditioner,空调
+home.electronics,heater,暖气
+home.electronics,refrigerator,冰箱
+home.electronics,microwave,微波炉
+home.electronics,vacuum cleaner,吸尘器
+home.electronics,water heater,热水器
+home.electronics,electric kettle,电水壶
+home.electronics,remote battery,遥控器电池
+home.electronics,power cut,停电
+home.electronics,turn on,打开电源
+home.electronics,turn off,关闭电源
+home.electronics,charge,充电
+home.electronics,plug in,插上
+life.drinks,cup of tea,一杯茶
+life.drinks,cup of water,一杯水
+life.drinks,glass,玻璃杯
+life.drinks,bottle,瓶子
+life.drinks,jug,水壶罐
+life.drinks,straw,吸管
+life.drinks,sugar in tea,茶里的糖
+life.drinks,black tea,红茶
+life.drinks,spiced tea,香料茶
+life.drinks,sweet drink,甜饮料
+life.drinks,sip,一小口
+life.drinks,quench thirst,解渴
+life.drinks,pour water,倒水
+life.drinks,boiled water,开水
+life.dairy_bakery,paneer,印度奶酪
+life.dairy_bakery,naan,馕
+life.dairy_bakery,roti,薄饼
+life.dairy_bakery,paratha,印度煎饼
+life.dairy_bakery,sandwich,三明治
+life.dairy_bakery,pizza,披萨
+life.dairy_bakery,cereal,麦片
+life.dairy_bakery,omelette,煎蛋卷
+life.dairy_bakery,boiled egg,水煮蛋
+life.dairy_bakery,fried egg,煎蛋
+life.dairy_bakery,whipped cream,打发奶油
+life.dairy_bakery,loaf,整条面包
+life.dairy_bakery,crumb,面包屑
+life.dairy_bakery,crust,面包皮
+life.meat_fish,rice and chicken,鸡肉饭
+life.meat_fish,fish curry,鱼咖喱
+life.meat_fish,chicken breast,鸡胸肉
+life.meat_fish,goat meat,山羊肉
+life.meat_fish,sausage,香肠
+life.meat_fish,fresh meat,新鲜肉
+life.meat_fish,fishing net,渔网
+life.meat_fish,fishbone,鱼刺
+life.meat_fish,egg,食材鸡蛋
+life.restaurant,waitress,女服务员
+life.restaurant,buffet,自助餐
+life.restaurant,fast food,快餐
+life.restaurant,café,咖啡馆
+life.restaurant,canteen,食堂
+life.restaurant,sweet dish,甜食
+life.restaurant,spicy food,辣的食物
+life.restaurant,not spicy,不辣
+life.restaurant,water please,请给我水
+life.restaurant,the bill please,请结账
+life.restaurant,enjoy your meal,请慢用
+life.restaurant,I am vegetarian,我吃素
+life.restaurant,salt shaker,盐瓶
+life.restaurant,tray,托盘
+life.personal_care,shaving,剃须
+life.personal_care,brushing teeth,刷牙
+life.personal_care,washing hair,洗头
+life.personal_care,trimming nails,剪指甲
+life.personal_care,combing hair,梳头
+life.personal_care,ablution,小净
+life.personal_care,bathroom mirror,浴室里的镜子
+life.personal_care,bath towel,浴巾
+life.personal_care,hair dryer,吹风机
+life.personal_care,cream,面霜
+life.personal_care,henna,指甲花
+life.personal_care,kohl,眼线粉
+life.personal_care,oil massage,油按摩
+life.medical,sick,生病
+life.medical,sore throat,喉咙痛
+life.medical,runny nose,流鼻涕
+life.medical,sneeze,打喷嚏
+life.medical,dizzy,头晕
+life.medical,vomit,呕吐
+life.medical,diarrhea,腹泻
+life.medical,rash,皮疹
+life.medical,swelling,肿胀
+life.medical,X-ray,射线检查
+life.medical,vaccination,疫苗接种
+life.medical,eye drops,滴眼液
+life.medical,cough syrup,止咳糖浆
+life.medical,painkiller,止痛药
+life.medical,ointment,药膏
+life.medical,wheelchair,轮椅
+life.medical,crutches,拐杖
+life.medical,health,健康
+life.medical,rest,休养
+life.shopping,bargain,讨价还价
+life.shopping,sale,大减价
+life.shopping,brand,品牌
+life.shopping,label,标签
+life.shopping,fresh,新鲜
+life.shopping,packet,包装
+life.shopping,weigh,称重
+life.shopping,scale shop,店铺秤
+life.shopping,try on,试穿
+life.shopping,fitting room,试衣间
+life.shopping,return,退回
+life.shopping,refund,退款
+life.shopping,online shopping,网购
+life.shopping,delivery,送货
+life.shopping,order online,在线下单
+life.shopping,shopping mall,购物中心
+life.shopping,grocery store,杂货店
+life.hobbies,reading books,读书
+life.hobbies,painting pictures,画画作品
+life.hobbies,taking photos,拍照
+life.hobbies,growing plants,种植植物
+life.hobbies,bird watching,观鸟
+life.hobbies,walking in the park,在公园散步
+life.hobbies,board game,桌游
+life.hobbies,carrom,卡罗姆棋
+life.hobbies,ludo,飞行棋
+life.hobbies,jigsaw,拼图游戏
+life.hobbies,embroidery,刺绣
+life.hobbies,pottery,陶艺
+life.hobbies,woodwork,木工
+life.hobbies,storytelling,讲故事
+life.hobbies,learning languages,学习语言
+life.hobbies,memorizing,背诵爱好
+life.hobbies,exploring,探索

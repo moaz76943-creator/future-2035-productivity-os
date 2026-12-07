@@ -1,0 +1,1812 @@
+branch,en,ml
+home.furniture,chair,കസേര
+home.furniture,table,മേശ
+home.furniture,sofa,സോഫ
+home.furniture,bed,കട്ടിൽ
+home.furniture,wardrobe,അലമാര
+home.furniture,bookshelf,പുസ്തക അലമാര
+home.furniture,desk,എഴുത്തുമേശ
+home.furniture,drawer,വലിപ്പ്
+home.furniture,stool,സ്റ്റൂൾ
+home.furniture,armchair,ചാരുകസേര
+home.furniture,cabinet,കബോർഡ്
+home.furniture,shelf,തട്ട്
+home.furniture,dining table,ഊണുമേശ
+home.furniture,coffee table,നടുമേശ
+home.furniture,mirror,കണ്ണാടി
+home.furniture,carpet,പരവതാനി
+home.furniture,curtain,തിരശ്ശീല
+home.furniture,cushion,തലയിണ
+home.furniture,bench,ബെഞ്ച്
+home.furniture,cupboard,അടുക്കള അലമാര
+home.furniture,crib,തൊട്ടിൽ
+home.furniture,hanger,തുണി തൂക്കുന്ന ഹാങ്ങർ
+home.furniture,shoe rack,ചെരിപ്പ് റാക്ക്
+home.furniture,nightstand,കട്ടിലിനരികിലെ മേശ
+home.house_rooms,living room,സ്വീകരണമുറി
+home.house_rooms,bedroom,കിടപ്പുമുറി
+home.house_rooms,kitchen,അടുക്കള
+home.house_rooms,bathroom,കുളിമുറി
+home.house_rooms,toilet,ശൗചാലയം
+home.house_rooms,hall,ഹാൾ
+home.house_rooms,balcony,ബാൽക്കണി
+home.house_rooms,garage,വാഹനശാല
+home.house_rooms,attic,തട്ടിൻപുറം
+home.house_rooms,basement,ഭൂഗർഭ അറ
+home.house_rooms,roof,മേൽക്കൂര
+home.house_rooms,corridor,ഇടനാഴി
+home.house_rooms,staircase,കോണിപ്പടി
+home.house_rooms,yard,മുറ്റം
+home.house_rooms,garden,പൂന്തോട്ടം
+home.house_rooms,guest room,അതിഥിമുറി
+home.house_rooms,study room,പഠനമുറി
+home.house_rooms,storeroom,സ്റ്റോർ മുറി
+home.house_rooms,laundry room,അലക്കുമുറി
+home.house_rooms,entrance,പ്രവേശന കവാടം
+home.house_rooms,ceiling,മച്ച്
+home.house_rooms,floor,തറ
+home.house_rooms,wall,ചുമർ
+home.house_rooms,window sill,ജനൽപ്പടി
+home.tools_repair,hammer,ചുറ്റിക
+home.tools_repair,screwdriver,സ്ക്രൂഡ്രൈവർ
+home.tools_repair,wrench,റെഞ്ച്
+home.tools_repair,pliers,പ്ലയർ
+home.tools_repair,saw,ഈർച്ചവാൾ
+home.tools_repair,drill,ഡ്രിൽ
+home.tools_repair,nail,ആണി
+home.tools_repair,screw,സ്ക്രൂ
+home.tools_repair,bolt,ബോൾട്ട്
+home.tools_repair,nut,നട്ട്
+home.tools_repair,ladder,ഏണി
+home.tools_repair,toolbox,ഉപകരണപ്പെട്ടി
+home.tools_repair,tape measure,അളവുനാട
+home.tools_repair,glue,പശ
+home.tools_repair,paintbrush,ചായബ്രഷ്
+home.tools_repair,sandpaper,ഉരക്കടലാസ്
+home.tools_repair,spirit level,നിരപ്പളക്കുന്ന ഉപകരണം
+home.tools_repair,flashlight,ടോർച്ച്
+home.tools_repair,extension cord,എക്സ്റ്റൻഷൻ കമ്പി
+home.tools_repair,spanner,സ്പാനർ ഉപകരണം
+home.tools_repair,chisel,ഉളി
+home.tools_repair,shovel,മൺവെട്ടി
+home.tools_repair,rope,കയർ
+home.tools_repair,repair,അറ്റകുറ്റപ്പണി
+home.electronics,television,ടെലിവിഷൻ
+home.electronics,remote control,റിമോട്ട്
+home.electronics,computer,കമ്പ്യൂട്ടർ
+home.electronics,laptop,ലാപ്ടോപ്പ്
+home.electronics,tablet,ടാബ്ലെറ്റ്
+home.electronics,mobile phone,മൊബൈൽ ഫോൺ
+home.electronics,charger,ചാർജർ
+home.electronics,battery,ബാറ്ററി
+home.electronics,headset,ഹെഡ്സെറ്റ്
+home.electronics,keyboard,കീബോർഡ്
+home.electronics,computer mouse,മൗസ്
+home.electronics,monitor,മോണിറ്റർ
+home.electronics,printer,പ്രിന്റർ
+home.electronics,camera,ക്യാമറ
+home.electronics,router,റൂട്ടർ
+home.electronics,cable,കേബിൾ
+home.electronics,plug,പ്ലഗ്
+home.electronics,socket,സോക്കറ്റ്
+home.electronics,switch,സ്വിച്ച്
+home.electronics,power bank,പവർ ബാങ്ക്
+home.electronics,speaker,സ്പീക്കർ
+home.electronics,display,ഡിസ്പ്ലേ
+home.electronics,flash drive,പെൻ ഡ്രൈവ്
+home.electronics,smart watch,സ്മാർട്ട് വാച്ച്
+home.bedding_laundry,pillow,തലയണ
+home.bedding_laundry,blanket,പുതപ്പ്
+home.bedding_laundry,bed sheet,കിടക്കവിരി
+home.bedding_laundry,mattress,മെത്ത
+home.bedding_laundry,quilt,രജായി
+home.bedding_laundry,pillowcase,തലയണ ഉറ
+home.bedding_laundry,duvet,നേർത്ത പുതപ്പ്
+home.bedding_laundry,detergent,അലക്കുപൊടി
+home.bedding_laundry,washing machine,അലക്ക് യന്ത്രം
+home.bedding_laundry,clothesline,തുണി ഉണക്കാനുള്ള അയ
+home.bedding_laundry,clothes peg,തുണി ക്ലിപ്പ്
+home.bedding_laundry,iron,തേപ്പുപെട്ടി
+home.bedding_laundry,ironing board,തേപ്പുമേശ
+home.bedding_laundry,laundry basket,അഴുക്കുതുണി കൊട്ട
+home.bedding_laundry,fabric softener,തുണി മൃദുവാക്കുന്ന ദ്രാവകം
+home.bedding_laundry,stain,കറ
+home.bedding_laundry,dryer,തുണി ഉണക്കുന്ന യന്ത്രം
+home.bedding_laundry,folded clothes,മടക്കിയ തുണികൾ
+home.bedding_laundry,bed cover,കിടക്ക മൂടി
+home.bedding_laundry,prayer mat,നമസ്കാര പായ
+home.cooking_tools,pot,പാത്രം
+home.cooking_tools,pan,ചീനച്ചട്ടി
+home.cooking_tools,frying pan,ദോശക്കല്ല്
+home.cooking_tools,kettle,കെറ്റിൽ
+home.cooking_tools,ladle,തവി
+home.cooking_tools,spatula,ചട്ടുകം
+home.cooking_tools,whisk,കടകോൽ
+home.cooking_tools,grater,ചിരവ
+home.cooking_tools,colander,അരിപ്പ
+home.cooking_tools,cutting board,അരിയാനുള്ള പലക
+home.cooking_tools,rolling pin,ചപ്പാത്തിക്കോൽ
+home.cooking_tools,measuring cup,അളവുപാത്രം
+home.cooking_tools,pressure cooker,പ്രഷർ കുക്കർ
+home.cooking_tools,teapot,ചായപ്പാത്രം
+home.cooking_tools,tongs,കൊടിൽ
+home.cooking_tools,peeler,തൊലി ചെത്തുന്ന ഉപകരണം
+home.cooking_tools,baking tray,ബേക്കിംഗ് ട്രേ
+home.cooking_tools,lid,അടപ്പ്
+home.cooking_tools,mortar and pestle,ഉരലും ഉലക്കയും
+home.cooking_tools,oven mitt,ഓവൻ കയ്യുറ
+home.cooking_tools,blender,മിക്സി
+home.cooking_tools,strainer,ചെറിയ അരിപ്പ
+home.cooking_tools,apron,അടുക്കള ഏപ്രൺ
+home.doors_windows,door,വാതിൽ
+home.doors_windows,window,ജനൽ
+home.doors_windows,handle,പിടി
+home.doors_windows,lock,പൂട്ട്
+home.doors_windows,key,താക്കോൽ
+home.doors_windows,doorbell,കോളിങ് ബെൽ
+home.doors_windows,hinge,വിജാഗിരി
+home.doors_windows,gate,ഗേറ്റ്
+home.doors_windows,glass,ചില്ല്
+home.doors_windows,curtain rod,തിരശ്ശീല കമ്പി
+home.doors_windows,shutter,ജനൽപ്പാളി
+home.doors_windows,doorway,കട്ടിള
+home.doors_windows,frame,ചട്ടക്കൂട്
+home.doors_windows,screen door,വല വാതിൽ
+home.doors_windows,blinds,ജനൽ മറ
+home.doors_windows,peephole,വാതിൽ ദ്വാരം
+home.doors_windows,latch,സാക്ഷ
+home.doors_windows,knock,വാതിലിൽ മുട്ടുക
+home.decor_light,lamp,വിളക്ക്
+home.decor_light,light bulb,ബൾബ്
+home.decor_light,chandelier,തൂക്കുവിളക്ക്
+home.decor_light,candle,മെഴുകുതിരി
+home.decor_light,vase,പൂപ്പാത്രം
+home.decor_light,picture frame,ചിത്രച്ചട്ടം
+home.decor_light,painting,ചിത്രം
+home.decor_light,wallpaper,ചുമർ കടലാസ്
+home.decor_light,clock,ചുമർ ഘടികാരം
+home.decor_light,rug,ചെറിയ പായ
+home.decor_light,flower pot,പൂച്ചട്ടി
+home.decor_light,night light,രാത്രി വിളക്ക്
+home.decor_light,lantern,റാന്തൽ
+home.decor_light,shade,വിളക്കുമൂടി
+home.decor_light,ornament,അലങ്കാര വസ്തു
+home.decor_light,sunlight,വെയിൽ
+home.decor_light,shadow,നിഴൽ
+home.decor_light,bright,പ്രകാശമുള്ള
+home.decor_light,dim,മങ്ങിയ
+life.drinks,water,വെള്ളം
+life.drinks,juice,ജ്യൂസ്
+life.drinks,tea,ചായ
+life.drinks,coffee,കാപ്പി
+life.drinks,milk,പാൽ
+life.drinks,lemonade,നാരങ്ങവെള്ളം
+life.drinks,orange juice,ഓറഞ്ച് ജ്യൂസ്
+life.drinks,apple juice,ആപ്പിൾ ജ്യൂസ്
+life.drinks,mineral water,മിനറൽ വാട്ടർ
+life.drinks,sparkling water,സോഡ
+life.drinks,soda,ശീതളപാനീയം
+life.drinks,smoothie,സ്മൂത്തി
+life.drinks,milkshake,മിൽക്ക് ഷേക്ക്
+life.drinks,green tea,ഗ്രീൻ ടീ
+life.drinks,mint tea,പുതിന ചായ
+life.drinks,hot chocolate,ചൂടുള്ള ചോക്ലേറ്റ്
+life.drinks,buttermilk,മോര്
+life.drinks,yogurt drink,തൈര് പാനീയം
+life.drinks,coconut water,ഇളനീർ
+life.drinks,pomegranate juice,മാതളനാരങ്ങ ജ്യൂസ്
+life.drinks,carrot juice,കാരറ്റ് ജ്യൂസ്
+life.drinks,ice,ഐസ്
+life.drinks,cold drink,തണുത്ത പാനീയം
+life.drinks,hot drink,ചൂടുള്ള പാനീയം
+life.drinks,thirsty,ദാഹം
+life.dairy_bakery,bread,റൊട്ടി
+life.dairy_bakery,butter,വെണ്ണ
+life.dairy_bakery,cheese,ചീസ്
+life.dairy_bakery,yogurt,തൈര്
+life.dairy_bakery,cream,പാൽപ്പാട
+life.dairy_bakery,cake,കേക്ക്
+life.dairy_bakery,biscuit,ബിസ്കറ്റ്
+life.dairy_bakery,toast,ടോസ്റ്റ്
+life.dairy_bakery,bun,ബൺ
+life.dairy_bakery,croissant,ക്രോസന്റ്
+life.dairy_bakery,flour,മാവ്
+life.dairy_bakery,dough,കുഴച്ച മാവ്
+life.dairy_bakery,bakery,ബേക്കറി
+life.dairy_bakery,pie,പൈ
+life.dairy_bakery,muffin,മഫിൻ
+life.dairy_bakery,baguette,ബാഗെറ്റ്
+life.dairy_bakery,flatbread,ചപ്പാത്തി
+life.dairy_bakery,fresh cheese,പുതിയ ചീസ്
+life.dairy_bakery,ghee,നെയ്യ്
+life.dairy_bakery,cream cheese,ക്രീം ചീസ്
+life.dairy_bakery,sliced bread,അരിഞ്ഞ ബ്രെഡ്
+life.dairy_bakery,whole wheat bread,ഗോതമ്പ് ബ്രെഡ്
+life.dairy_bakery,egg,മുട്ട
+life.dairy_bakery,baked,ചുട്ടെടുത്ത
+life.meat_fish,chicken,കോഴിയിറച്ചി
+life.meat_fish,beef,മാട്ടിറച്ചി
+life.meat_fish,lamb,ആട്ടിൻകുട്ടി ഇറച്ചി
+life.meat_fish,mutton,ആടിറച്ചി
+life.meat_fish,fish,മീൻ
+life.meat_fish,shrimp,ചെമ്മീൻ
+life.meat_fish,tuna,ചൂര
+life.meat_fish,salmon,സാൽമൺ
+life.meat_fish,minced meat,കൊത്തിയിറച്ചി
+life.meat_fish,meatball,ഇറച്ചി ഉരുള
+life.meat_fish,kebab,കബാബ്
+life.meat_fish,grilled chicken,ചുട്ട കോഴി
+life.meat_fish,roast,വറുത്ത ഇറച്ചി
+life.meat_fish,steak,സ്റ്റീക്ക്
+life.meat_fish,liver,കരൾ
+life.meat_fish,turkey,ടർക്കിക്കോഴി
+life.meat_fish,sardine,മത്തി
+life.meat_fish,crab,ഞണ്ട്
+life.meat_fish,fish fillet,മീൻ കഷണം
+life.meat_fish,bone broth,എല്ലുസൂപ്പ്
+life.meat_fish,halal meat,ഹലാൽ ഇറച്ചി
+life.meat_fish,fresh fish,പച്ചമീൻ
+life.meat_fish,frozen meat,മരവിപ്പിച്ച ഇറച്ചി
+life.meat_fish,butcher,ഇറച്ചിവെട്ടുകാരൻ
+life.sweets_snacks,chocolate,ചോക്ലേറ്റ്
+life.sweets_snacks,candy,മിഠായി
+life.sweets_snacks,ice cream,ഐസ്ക്രീം
+life.sweets_snacks,cookie,കുക്കി
+life.sweets_snacks,chips,ചിപ്സ്
+life.sweets_snacks,popcorn,പോപ്കോൺ
+life.sweets_snacks,nuts,പരിപ്പുകൾ
+life.sweets_snacks,almond,ബദാം
+life.sweets_snacks,peanut,നിലക്കടല
+life.sweets_snacks,cashew,കശുവണ്ടി
+life.sweets_snacks,raisin,ഉണക്കമുന്തിരി
+life.sweets_snacks,dates,ഈത്തപ്പഴം
+life.sweets_snacks,honey,തേൻ
+life.sweets_snacks,jam,ജാം
+life.sweets_snacks,pudding,പുഡ്ഡിംഗ്
+life.sweets_snacks,sweet,മധുരപലഹാരം
+life.sweets_snacks,baklava,ബക്ലാവ
+life.sweets_snacks,donut,ഡോനട്ട്
+life.sweets_snacks,dried fruit,ഉണക്കപ്പഴങ്ങൾ
+life.sweets_snacks,granola,ഗ്രാനോള
+life.sweets_snacks,pancake,പാൻകേക്ക്
+life.sweets_snacks,snack,ലഘുഭക്ഷണം
+life.sweets_snacks,sugar,പഞ്ചസാര
+life.sweets_snacks,sweetness,മധുരം
+life.sweets_snacks,dessert,ഡെസേർട്ട്
+life.cooking_methods,boil,തിളപ്പിക്കുക
+life.cooking_methods,fry,വറുക്കുക
+life.cooking_methods,bake,ചുടുക
+life.cooking_methods,grill,ചുട്ടെടുക്കുക
+life.cooking_methods,steam,ആവിയിൽ വേവിക്കുക
+life.cooking_methods,roast,വഴറ്റുക
+life.cooking_methods,stir,ഇളക്കുക
+life.cooking_methods,chop,അരിയുക
+life.cooking_methods,slice,കഷണങ്ങളാക്കുക
+life.cooking_methods,peel,തൊലി കളയുക
+life.cooking_methods,mix,കലർത്തുക
+life.cooking_methods,knead,കുഴയ്ക്കുക
+life.cooking_methods,pour,ഒഴിക്കുക
+life.cooking_methods,season,താളിക്കുക
+life.cooking_methods,wash vegetables,പച്ചക്കറി കഴുകുക
+life.cooking_methods,cook,പാചകം ചെയ്യുക
+life.cooking_methods,heat,ചൂടാക്കുക
+life.cooking_methods,cool down,തണുക്കുക
+life.cooking_methods,taste,രുചിച്ചുനോക്കുക
+life.cooking_methods,serve,വിളമ്പുക
+life.cooking_methods,stew,മെല്ലെ വേവിക്കുക
+life.cooking_methods,sprinkle,വിതറുക
+life.cooking_methods,cut into cubes,ചതുരക്കഷണങ്ങളാക്കുക
+life.cooking_methods,cooked,വേവിച്ച
+life.restaurant,restaurant,ഭക്ഷണശാല
+life.restaurant,menu,ഭക്ഷണ പട്ടിക
+life.restaurant,waiter,വിളമ്പുകാരൻ
+life.restaurant,bill,ബില്ല്
+life.restaurant,table for two,രണ്ടുപേർക്കുള്ള മേശ
+life.restaurant,order,ഓർഡർ
+life.restaurant,breakfast,പ്രഭാതഭക്ഷണം
+life.restaurant,lunch,ഉച്ചഭക്ഷണം
+life.restaurant,dinner,അത്താഴം
+life.restaurant,starter,ആദ്യ വിഭവം
+life.restaurant,main course,പ്രധാന വിഭവം
+life.restaurant,tip,ടിപ്പ്
+life.restaurant,napkin,നാപ്കിൻ
+life.restaurant,plate,തളിക
+life.restaurant,fork,മുള്ളുകരണ്ടി
+life.restaurant,spoon,സ്പൂൺ
+life.restaurant,knife,കത്തി
+life.restaurant,cup,കപ്പ്
+life.restaurant,bowl,കിണ്ണം
+life.restaurant,reservation,മുൻകൂർ ബുക്കിംഗ്
+life.restaurant,delicious,രുചികരമായ
+life.restaurant,hungry,വിശക്കുന്ന
+life.restaurant,full,വയറുനിറഞ്ഞ
+life.restaurant,takeaway,പാഴ്സൽ ഭക്ഷണം
+life.restaurant,chef,പാചകക്കാരൻ
+life.personal_care,soap,സോപ്പ്
+life.personal_care,shampoo,ഷാംപൂ
+life.personal_care,toothbrush,പല്ലുതേക്കുന്ന ബ്രഷ്
+life.personal_care,toothpaste,ടൂത്ത്പേസ്റ്റ്
+life.personal_care,towel,തോർത്ത്
+life.personal_care,comb,ചീപ്പ്
+life.personal_care,razor,ഷേവിങ് റേസർ
+life.personal_care,perfume,സുഗന്ധദ്രവ്യം
+life.personal_care,lotion,ലോഷൻ
+life.personal_care,sunscreen,സൺസ്ക്രീൻ
+life.personal_care,nail clipper,നഖംവെട്ടി
+life.personal_care,tissue,ടിഷ്യു
+life.personal_care,deodorant,വിയർപ്പ് ഗന്ധനാശിനി
+life.personal_care,hair oil,തലമുടി എണ്ണ
+life.personal_care,cotton,പഞ്ഞി
+life.personal_care,mouthwash,വായ കഴുകുന്ന ദ്രാവകം
+life.personal_care,miswak,മിസ്വാക്ക്
+life.personal_care,face wash,മുഖം കഴുകുന്ന ദ്രാവകം
+life.personal_care,hand wash,കൈ കഴുകുന്ന സോപ്പ്
+life.personal_care,bath,കുളി
+life.personal_care,haircut,മുടിവെട്ട്
+life.personal_care,beard,താടി
+life.personal_care,clean hands,വൃത്തിയുള്ള കൈകൾ
+life.personal_care,hygiene,ശുചിത്വം
+life.personal_care,mirror,കുളിമുറിയിലെ കണ്ണാടി
+life.medical,medicine,മരുന്ന്
+life.medical,tablet,ഗുളിക
+life.medical,syrup,മരുന്ന് സിറപ്പ്
+life.medical,injection,കുത്തിവയ്പ്പ്
+life.medical,bandage,കെട്ട്
+life.medical,thermometer,തെർമോമീറ്റർ
+life.medical,fever,പനി
+life.medical,cough,ചുമ
+life.medical,cold,ജലദോഷം
+life.medical,headache,തലവേദന
+life.medical,stomachache,വയറുവേദന
+life.medical,toothache,പല്ലുവേദന
+life.medical,pain,വേദന
+life.medical,wound,മുറിവ്
+life.medical,first aid,പ്രഥമശുശ്രൂഷ
+life.medical,ambulance,ആംബുലൻസ്
+life.medical,pharmacy,മരുന്നുകട
+life.medical,nurse,നഴ്സ്
+life.medical,dentist,ദന്തഡോക്ടർ
+life.medical,patient,രോഗി
+life.medical,prescription,മരുന്നുചീട്ട്
+life.medical,surgery,ശസ്ത്രക്രിയ
+life.medical,recovery,സുഖംപ്രാപിക്കൽ
+life.medical,healthy,ആരോഗ്യമുള്ള
+life.personality,kind,ദയയുള്ള
+life.personality,honest,സത്യസന്ധനായ
+life.personality,brave,ധൈര്യശാലിയായ
+life.personality,patient,ക്ഷമയുള്ള
+life.personality,polite,വിനയമുള്ള
+life.personality,generous,ഉദാരമതിയായ
+life.personality,funny,തമാശക്കാരനായ
+life.personality,smart,ബുദ്ധിമാനായ
+life.personality,shy,നാണംകുണുങ്ങിയായ
+life.personality,lazy,മടിയനായ
+life.personality,hardworking,കഠിനാധ്വാനിയായ
+life.personality,calm,ശാന്തനായ
+life.personality,curious,ജിജ്ഞാസയുള്ള
+life.personality,careful,ജാഗ്രതയുള്ള
+life.personality,creative,സർഗ്ഗാത്മകമായ
+life.personality,modest,എളിമയുള്ള
+life.personality,trustworthy,വിശ്വസ്തനായ
+life.personality,friendly,സൗഹൃദമുള്ള
+life.personality,determined,ദൃഢനിശ്ചയമുള്ള
+life.personality,grateful,നന്ദിയുള്ള
+life.personality,stubborn,വാശിക്കാരനായ
+life.personality,responsible,ഉത്തരവാദിത്വമുള്ള
+life.personality,selfish,സ്വാർത്ഥനായ
+life.personality,cheerful,സന്തോഷവാനായ
+life.relationships,friend,സുഹൃത്ത്
+life.relationships,neighbor,അയൽക്കാരൻ
+life.relationships,colleague,സഹപ്രവർത്തകൻ
+life.relationships,classmate,സഹപാഠി
+life.relationships,teacher,അധ്യാപകൻ
+life.relationships,guest,അതിഥി
+life.relationships,host,ആതിഥേയൻ
+life.relationships,relative,ബന്ധു
+life.relationships,cousin,ചിറ്റപ്പന്റെ മകൻ
+life.relationships,uncle,അമ്മാവൻ
+life.relationships,aunt,അമ്മായി
+life.relationships,grandfather,മുത്തച്ഛൻ
+life.relationships,grandmother,മുത്തശ്ശി
+life.relationships,nephew,അനന്തരവൻ
+life.relationships,niece,അനന്തരവൾ
+life.relationships,twin,ഇരട്ടകൾ
+life.relationships,husband,ഭർത്താവ്
+life.relationships,wife,ഭാര്യ
+life.relationships,in-laws,അമ്മായിയപ്പനും അമ്മായിയമ്മയും
+life.relationships,stranger,അപരിചിതൻ
+life.relationships,community,സമൂഹം
+life.relationships,trust,വിശ്വാസം
+life.relationships,help,സഹായം
+life.relationships,visit,സന്ദർശനം
+life.relationships,promise,വാഗ്ദാനം
+life.shopping,shop,കട
+life.shopping,market,ചന്ത
+life.shopping,supermarket,സൂപ്പർമാർക്കറ്റ്
+life.shopping,price,വില
+life.shopping,discount,വിലക്കിഴിവ്
+life.shopping,cash,പണം
+life.shopping,credit card,ക്രെഡിറ്റ് കാർഡ്
+life.shopping,receipt,രസീത്
+life.shopping,basket,കൊട്ട
+life.shopping,shopping cart,ഷോപ്പിംഗ് വണ്ടി
+life.shopping,cashier,കാഷ്യർ
+life.shopping,customer,ഉപഭോക്താവ്
+life.shopping,seller,വിൽപ്പനക്കാരൻ
+life.shopping,buy,വാങ്ങുക
+life.shopping,sell,വിൽക്കുക
+life.shopping,pay,പണം നൽകുക
+life.shopping,change,ബാക്കി തുക
+life.shopping,expensive,വിലകൂടിയ
+life.shopping,cheap,വിലകുറഞ്ഞ
+life.shopping,size,അളവ്
+life.shopping,fit,ചേരുക
+life.shopping,bag,സഞ്ചി
+life.shopping,shopping list,വാങ്ങൽ പട്ടിക
+life.shopping,open,തുറന്ന
+life.shopping,closed,അടച്ച
+life.hobbies,reading,വായന ശീലം
+life.hobbies,drawing,വര
+life.hobbies,painting,ചിത്രരചന
+life.hobbies,photography,ഫോട്ടോഗ്രാഫി
+life.hobbies,gardening,പൂന്തോട്ടപരിപാലനം
+life.hobbies,cooking,പാചക ഹോബി
+life.hobbies,fishing,മീൻപിടുത്തം
+life.hobbies,hiking,കാൽനടയാത്ര
+life.hobbies,cycling,സൈക്കിൾ സവാരി
+life.hobbies,swimming,നീന്തൽ
+life.hobbies,chess,ചതുരംഗം
+life.hobbies,puzzle,പസിൽ
+life.hobbies,collecting,ശേഖരണം
+life.hobbies,knitting,നെയ്ത്ത്
+life.hobbies,sewing,തയ്യൽ
+life.hobbies,writing,എഴുത്ത്
+life.hobbies,calligraphy,കൈയക്ഷര കല
+life.hobbies,travel,യാത്ര
+life.hobbies,camping,കൂടാരമടിച്ച് താമസിക്കൽ
+life.hobbies,football,ഫുട്ബോൾ
+life.hobbies,cricket,ക്രിക്കറ്റ്
+life.hobbies,badminton,ബാഡ്മിന്റൺ
+life.hobbies,volunteering,സന്നദ്ധസേവനം
+life.hobbies,learning,പഠനം
+life.kids_play,toy,കളിപ്പാട്ടം
+life.kids_play,ball,പന്ത്
+life.kids_play,doll,പാവ
+life.kids_play,puzzle piece,പസിൽ കഷണം
+life.kids_play,building blocks,കെട്ടിടം പണിയുന്ന കട്ടകൾ
+life.kids_play,slide,വഴുക്കുപലക
+life.kids_play,swing,ഊഞ്ഞാൽ
+life.kids_play,playground,കളിസ്ഥലം
+life.kids_play,kite,പട്ടം
+life.kids_play,balloon,ബലൂൺ
+life.kids_play,crayon,ക്രയോൺ
+life.kids_play,coloring book,നിറം കൊടുക്കുന്ന പുസ്തകം
+life.kids_play,story,കഥ
+life.kids_play,hide and seek,ഒളിച്ചുകളി
+life.kids_play,jump rope,കയർ ചാട്ടം
+life.kids_play,marbles,ഗോലി
+life.kids_play,toy car,കളിപ്പാട്ട കാർ
+life.kids_play,sandbox,മണൽപ്പെട്ടി
+life.kids_play,bicycle,സൈക്കിൾ
+life.kids_play,play,കളിക്കുക
+life.kids_play,laugh,ചിരിക്കുക
+life.kids_play,race,ഓട്ടമത്സരം
+life.kids_play,game,കളി
+life.kids_play,team,ടീം
+life.appearance,tall,ഉയരമുള്ള
+life.appearance,short,ഉയരം കുറഞ്ഞ
+life.appearance,thin,മെലിഞ്ഞ
+life.appearance,strong,ശക്തനായ
+life.appearance,young,യുവാവായ
+life.appearance,old,വൃദ്ധനായ
+life.appearance,beautiful,സുന്ദരമായ
+life.appearance,handsome,സുന്ദരനായ പുരുഷൻ
+life.appearance,neat,വൃത്തിയുള്ള
+life.appearance,black hair,കറുത്ത മുടി
+life.appearance,long hair,നീണ്ട മുടി
+life.appearance,curly hair,ചുരുണ്ട മുടി
+life.appearance,brown eyes,തവിട്ടുനിറമുള്ള കണ്ണുകൾ
+life.appearance,smile,പുഞ്ചിരി
+life.appearance,glasses,കണ്ണട
+life.appearance,hat,തൊപ്പി
+life.appearance,scarf,കഴുത്തിലെ ഷാൾ
+life.appearance,clean clothes,വൃത്തിയുള്ള വസ്ത്രം
+life.appearance,pale,വിളറിയ
+life.appearance,tanned,വെയിലേറ്റ് കറുത്ത
+life.appearance,wrinkle,ചുളിവ്
+life.appearance,face,മുഖം
+life.appearance,height,ഉയരം അളവ്
+life.appearance,weight,ഭാരം
+life.senses,sight,കാഴ്ച
+life.senses,hearing,കേൾവി
+life.senses,smell,ഘ്രാണശക്തി
+life.senses,taste,രുചിയറിയാനുള്ള ശക്തി
+life.senses,touch,സ്പർശനം
+life.senses,see,കാണുക
+life.senses,hear,കേൾക്കുക
+life.senses,feel,അനുഭവിക്കുക
+life.senses,loud noise,ഉച്ചത്തിലുള്ള ശബ്ദം
+life.senses,silence,നിശ്ശബ്ദത
+life.senses,sweet taste,മധുര രുചി
+life.senses,bitter,കയ്പ്പ്
+life.senses,salty,ഉപ്പുരസം
+life.senses,sour taste,പുളി രുചി
+life.senses,soft,മൃദുവായ
+life.senses,rough,പരുക്കനായ
+life.senses,smooth,മിനുസമുള്ള
+life.senses,hot,ചൂടുള്ള
+life.senses,cold,തണുത്ത
+life.senses,fragrant,സുഗന്ധമുള്ള
+life.senses,bright light,കണ്ണഞ്ചിപ്പിക്കുന്ന വെളിച്ചം
+life.senses,sound,ശബ്ദം
+life.senses,color,നിറം
+life.senses,blurry,മങ്ങിയ കാഴ്ച
+study.subjects,mathematics,ഗണിതം
+study.subjects,science,ശാസ്ത്രം
+study.subjects,physics,ഭൗതികശാസ്ത്രം
+study.subjects,chemistry,രസതന്ത്രം
+study.subjects,biology,ജീവശാസ്ത്രം
+study.subjects,history,ചരിത്രം
+study.subjects,geography,ഭൂമിശാസ്ത്രം
+study.subjects,language,ഭാഷ
+study.subjects,literature,സാഹിത്യം
+study.subjects,grammar,വ്യാകരണം
+study.subjects,art,കല
+study.subjects,physical education,ശാരീരിക വിദ്യാഭ്യാസം
+study.subjects,computer science,കമ്പ്യൂട്ടർ ശാസ്ത്രം
+study.subjects,economics,സാമ്പത്തികശാസ്ത്രം
+study.subjects,philosophy,തത്ത്വശാസ്ത്രം
+study.subjects,psychology,മനഃശാസ്ത്രം
+study.subjects,medicine,വൈദ്യശാസ്ത്രം
+study.subjects,engineering,എഞ്ചിനീയറിംഗ്
+study.subjects,law,നിയമം
+study.subjects,astronomy,ജ്യോതിശാസ്ത്രം
+study.subjects,handwriting,കൈയക്ഷരം
+study.subjects,reading,വായനാ ക്ലാസ്
+study.subjects,spelling,അക്ഷരപ്പിശക് പരിശോധന
+study.subjects,subject,വിഷയം
+study.math,number,സംഖ്യ
+study.math,addition,സങ്കലനം
+study.math,subtraction,വ്യവകലനം
+study.math,multiplication,ഗുണനം
+study.math,division,ഹരണം
+study.math,fraction,ഭിന്നസംഖ്യ
+study.math,decimal,ദശാംശം
+study.math,percentage,ശതമാനം
+study.math,equation,സമവാക്യം
+study.math,angle,കോൺ
+study.math,triangle,ത്രികോണം
+study.math,square,ചതുരം
+study.math,circle,വൃത്തം
+study.math,rectangle,ദീർഘചതുരം
+study.math,line,രേഖ
+study.math,area,വിസ്തീർണ്ണം
+study.math,perimeter,ചുറ്റളവ്
+study.math,volume,വ്യാപ്തം
+study.math,average,ശരാശരി
+study.math,zero,പൂജ്യം
+study.math,even number,ഇരട്ടസംഖ്യ
+study.math,odd number,ഒറ്റസംഖ്യ
+study.math,total,ആകെത്തുക
+study.math,calculate,കണക്കുകൂട്ടുക
+study.science_lab,experiment,പരീക്ഷണം
+study.science_lab,microscope,സൂക്ഷ്മദർശിനി
+study.science_lab,test tube,പരീക്ഷണനാളി
+study.science_lab,beaker,ബീക്കർ
+study.science_lab,magnet,കാന്തം
+study.science_lab,atom,ആറ്റം
+study.science_lab,molecule,തന്മാത്ര
+study.science_lab,energy,ഊർജ്ജം
+study.science_lab,force,ബലം
+study.science_lab,gravity,ഗുരുത്വാകർഷണം
+study.science_lab,electricity,വൈദ്യുതി
+study.science_lab,circuit,വൈദ്യുത സർക്യൂട്ട്
+study.science_lab,temperature,താപനില
+study.science_lab,measurement,അളക്കൽ
+study.science_lab,scale,ത്രാസ്
+study.science_lab,result,ഫലം
+study.science_lab,hypothesis,അനുമാനം
+study.science_lab,observation,നിരീക്ഷണം
+study.science_lab,liquid,ദ്രാവകം
+study.science_lab,solid,ഖരം
+study.science_lab,gas,വാതകം
+study.science_lab,oxygen,ഓക്സിജൻ
+study.science_lab,cell,കോശം
+study.science_lab,laboratory,പരീക്ഷണശാല
+study.computing,program,പ്രോഗ്രാം
+study.computing,software,സോഫ്റ്റ്‌വെയർ
+study.computing,hardware,ഹാർഡ്‌വെയർ
+study.computing,file,ഫയൽ
+study.computing,folder,ഫോൾഡർ
+study.computing,password,പാസ്‌വേഡ്
+study.computing,internet,ഇന്റർനെറ്റ്
+study.computing,website,വെബ്സൈറ്റ്
+study.computing,email,ഇമെയിൽ
+study.computing,download,ഡൗൺലോഡ്
+study.computing,upload,അപ്‌ലോഡ്
+study.computing,search,തിരച്ചിൽ
+study.computing,click,ക്ലിക്ക് ചെയ്യുക
+study.computing,data,ഡാറ്റ
+study.computing,code,കോഡ്
+study.computing,application,ആപ്പ്
+study.computing,network,നെറ്റ്‌വർക്ക്
+study.computing,virus,വൈറസ്
+study.computing,backup,ബാക്കപ്പ്
+study.computing,update,അപ്ഡേറ്റ്
+study.computing,account,അക്കൗണ്ട്
+study.computing,link,ലിങ്ക്
+study.computing,save,സൂക്ഷിക്കുക
+study.computing,delete,ഒഴിവാക്കുക
+study.phone_comm,phone call,ഫോൺ വിളി
+study.phone_comm,message,സന്ദേശം
+study.phone_comm,text message,ടെക്സ്റ്റ് സന്ദേശം
+study.phone_comm,contact,സമ്പർക്കം
+study.phone_comm,phone number,ഫോൺ നമ്പർ
+study.phone_comm,signal,സിഗ്നൽ
+study.phone_comm,voicemail,വോയ്സ്‌മെയിൽ
+study.phone_comm,video call,വീഡിയോ കോൾ
+study.phone_comm,ring,മണി മുഴങ്ങുക
+study.phone_comm,answer the phone,ഫോൺ എടുക്കുക
+study.phone_comm,hang up,ഫോൺ വെക്കുക
+study.phone_comm,busy line,തിരക്കിലായ ലൈൻ
+study.phone_comm,wrong number,തെറ്റായ നമ്പർ
+study.phone_comm,speak slowly,പതുക്കെ സംസാരിക്കൂ
+study.phone_comm,repeat please,ദയവായി ആവർത്തിക്കൂ
+study.phone_comm,call back,തിരികെ വിളിക്കുക
+study.phone_comm,leave a message,സന്ദേശം ഇടുക
+study.phone_comm,send,അയയ്ക്കുക
+study.phone_comm,receive,സ്വീകരിക്കുക
+study.phone_comm,attachment,അറ്റാച്ച്മെന്റ്
+study.phone_comm,reply,മറുപടി നൽകുക
+study.phone_comm,forward,മുന്നോട്ട് അയയ്ക്കുക
+study.phone_comm,notification,അറിയിപ്പ്
+study.phone_comm,online,ഓൺലൈൻ
+study.adverbs,always,എപ്പോഴും
+study.adverbs,never,ഒരിക്കലുമില്ല
+study.adverbs,sometimes,ചിലപ്പോൾ
+study.adverbs,often,പലപ്പോഴും
+study.adverbs,usually,സാധാരണയായി
+study.adverbs,rarely,അപൂർവ്വമായി
+study.adverbs,now,ഇപ്പോൾ
+study.adverbs,soon,താമസിയാതെ
+study.adverbs,already,ഇതിനകം
+study.adverbs,yet,ഇതുവരെ
+study.adverbs,again,വീണ്ടും
+study.adverbs,together,ഒരുമിച്ച്
+study.adverbs,quickly,വേഗത്തിൽ
+study.adverbs,slowly,പതുക്കെ
+study.adverbs,carefully,ശ്രദ്ധയോടെ
+study.adverbs,well,നന്നായി
+study.adverbs,very,വളരെ
+study.adverbs,too,അമിതമായി
+study.adverbs,almost,ഏകദേശം
+study.adverbs,only,മാത്രം
+study.adverbs,here,ഇവിടെ
+study.adverbs,there,അവിടെ
+study.adverbs,everywhere,എല്ലായിടത്തും
+study.adverbs,today,ഇന്ന്
+study.adverbs,tomorrow,നാളെ
+study.adverbs,yesterday,ഇന്നലെ
+study.prepositions,in,അകത്ത്
+study.prepositions,on,മുകളിൽ
+study.prepositions,under,താഴെ
+study.prepositions,above,മീതെ
+study.prepositions,between,ഇടയിൽ
+study.prepositions,behind,പിന്നിൽ
+study.prepositions,in front of,മുന്നിൽ
+study.prepositions,next to,അടുത്ത്
+study.prepositions,near,സമീപത്ത്
+study.prepositions,inside,ഉള്ളിൽ
+study.prepositions,outside,പുറത്ത്
+study.prepositions,with,കൂടെ
+study.prepositions,without,ഇല്ലാതെ
+study.prepositions,from,നിന്ന്
+study.prepositions,to,വരെ
+study.prepositions,for,വേണ്ടി
+study.prepositions,about,കുറിച്ച്
+study.prepositions,before,മുമ്പ്
+study.prepositions,after,ശേഷം
+study.prepositions,during,സമയത്ത്
+study.prepositions,until,വരെയും
+study.prepositions,across,കുറുകെ
+study.prepositions,through,വഴി
+study.prepositions,towards,നേരെ
+study.prepositions,around,ചുറ്റും
+study.verbs_motion,go,പോകുക
+study.verbs_motion,come,വരിക
+study.verbs_motion,walk,നടക്കുക
+study.verbs_motion,run,ഓടുക
+study.verbs_motion,jump,ചാടുക
+study.verbs_motion,climb,കയറുക
+study.verbs_motion,enter,പ്രവേശിക്കുക
+study.verbs_motion,leave,പുറപ്പെടുക
+study.verbs_motion,arrive,എത്തിച്ചേരുക
+study.verbs_motion,return,മടങ്ങുക
+study.verbs_motion,turn,തിരിയുക
+study.verbs_motion,stop,നിർത്തുക
+study.verbs_motion,follow,പിന്തുടരുക
+study.verbs_motion,go across,മുറിച്ചുകടക്കുക
+study.verbs_motion,fall,വീഴുക
+study.verbs_motion,rise,ഉയരുക
+study.verbs_motion,move,നീങ്ങുക
+study.verbs_motion,travel,യാത്ര ചെയ്യുക
+study.verbs_motion,fly,പറക്കുക
+study.verbs_motion,swim,നീന്തുക
+study.verbs_motion,ride,സവാരി ചെയ്യുക
+study.verbs_motion,drive,വണ്ടി ഓടിക്കുക
+study.verbs_motion,carry,ചുമക്കുക
+study.verbs_motion,push,തള്ളുക
+study.verbs_motion,pull,വലിക്കുക
+study.verbs_mind,think,ചിന്തിക്കുക
+study.verbs_mind,know,അറിയുക
+study.verbs_mind,understand,മനസ്സിലാക്കുക
+study.verbs_mind,remember,ഓർമ്മിക്കുക
+study.verbs_mind,forget,മറക്കുക
+study.verbs_mind,believe,വിശ്വസിക്കുക
+study.verbs_mind,decide,തീരുമാനിക്കുക
+study.verbs_mind,imagine,സങ്കൽപ്പിക്കുക
+study.verbs_mind,learn,പഠിക്കുക
+study.verbs_mind,wonder,അത്ഭുതപ്പെടുക
+study.verbs_mind,guess,ഊഹിക്കുക
+study.verbs_mind,doubt,സംശയിക്കുക
+study.verbs_mind,hope,പ്രതീക്ഷിക്കുക
+study.verbs_mind,want,ആഗ്രഹിക്കുക
+study.verbs_mind,need,ആവശ്യമുണ്ടാകുക
+study.verbs_mind,like,ഇഷ്ടപ്പെടുക
+study.verbs_mind,prefer,മുൻഗണന നൽകുക
+study.verbs_mind,choose,തിരഞ്ഞെടുക്കുക
+study.verbs_mind,agree,സമ്മതിക്കുക
+study.verbs_mind,disagree,വിയോജിക്കുക
+study.verbs_mind,focus,ശ്രദ്ധ കേന്ദ്രീകരിക്കുക
+study.verbs_mind,notice,ശ്രദ്ധിക്കുക
+study.verbs_mind,realize,തിരിച്ചറിയുക
+study.verbs_mind,consider,പരിഗണിക്കുക
+study.business,company,കമ്പനി
+study.business,manager,മാനേജർ
+study.business,employee,ജീവനക്കാരൻ
+study.business,salary,ശമ്പളം
+study.business,contract,കരാർ
+study.business,customer service,ഉപഭോക്തൃ സേവനം
+study.business,profit,ലാഭം
+study.business,price list,വില പട്ടിക
+study.business,invoice,ഇൻവോയ്സ്
+study.business,meeting room,യോഗമുറി
+study.business,project,പദ്ധതി
+study.business,deadline,അവസാന തീയതി
+study.business,budget,ബജറ്റ്
+study.business,client,ക്ലയന്റ്
+study.business,partner,പങ്കാളി
+study.business,market,വിപണി
+study.business,product,ഉൽപ്പന്നം
+study.business,service,സേവനം
+study.business,report,റിപ്പോർട്ട്
+study.business,goal,ലക്ഷ്യം
+study.business,team leader,ടീം ലീഡർ
+study.business,interview,അഭിമുഖം
+study.business,resume,ബയോഡാറ്റ
+study.business,trade,വ്യാപാരം
+study.documents,document,രേഖ
+study.documents,form,അപേക്ഷാ ഫോം
+study.documents,signature,ഒപ്പ്
+study.documents,passport,പാസ്‌പോർട്ട്
+study.documents,identity card,തിരിച്ചറിയൽ കാർഡ്
+study.documents,certificate,സർട്ടിഫിക്കറ്റ്
+study.documents,letter,കത്ത്
+study.documents,envelope,കവർ
+study.documents,stamp,തപാൽ സ്റ്റാമ്പ്
+study.documents,copy,പകർപ്പ്
+study.documents,original,യഥാർത്ഥ പകർപ്പ്
+study.documents,application form,അപേക്ഷ
+study.documents,address,വിലാസം
+study.documents,year of birth,ജനനവർഷം
+study.documents,name,പേര്
+study.documents,page,താൾ
+study.documents,folder,ഫയൽ ഉറ
+study.documents,paper,കടലാസ്
+study.documents,pen,പേന
+study.documents,print,അച്ചടിക്കുക
+study.documents,scan,സ്കാൻ ചെയ്യുക
+study.documents,fill in,പൂരിപ്പിക്കുക
+study.documents,sign,ഒപ്പിടുക
+study.documents,file,ഫയൽ പെട്ടി
+study.media_news,news,വാർത്ത
+study.media_news,newspaper,പത്രം
+study.media_news,magazine,മാസിക
+study.media_news,radio,റേഡിയോ
+study.media_news,television channel,ടിവി ചാനൽ
+study.media_news,headline,തലക്കെട്ട്
+study.media_news,article,ലേഖനം
+study.media_news,report,വാർത്താ റിപ്പോർട്ട്
+study.media_news,journalist,പത്രപ്രവർത്തകൻ
+study.media_news,interview,അഭിമുഖ സംഭാഷണം
+study.media_news,documentary,ഡോക്യുമെന്ററി
+study.media_news,weather forecast,കാലാവസ്ഥാ പ്രവചനം
+study.media_news,advertisement,പരസ്യം
+study.media_news,source,ഉറവിടം
+study.media_news,fact,വസ്തുത
+study.media_news,opinion,അഭിപ്രായം
+study.media_news,channel,ചാനൽ
+study.media_news,podcast,പോഡ്കാസ്റ്റ്
+study.media_news,video,വീഡിയോ
+study.media_news,photo,ഫോട്ടോ
+study.media_news,subscribe,വരിക്കാരനാകുക
+study.media_news,publish,പ്രസിദ്ധീകരിക്കുക
+study.media_news,read the news,വാർത്ത വായിക്കുക
+study.media_news,watch,വീക്ഷിക്കുക
+study.media_news,broadcast,സംപ്രേക്ഷണം
+study.language_learning,word,വാക്ക്
+study.language_learning,sentence,വാക്യം
+study.language_learning,letter,അക്ഷരം
+study.language_learning,alphabet,അക്ഷരമാല
+study.language_learning,pronunciation,ഉച്ചാരണം
+study.language_learning,meaning,അർത്ഥം
+study.language_learning,translation,വിവർത്തനം
+study.language_learning,dictionary,നിഘണ്ടു
+study.language_learning,vocabulary,പദസമ്പത്ത്
+study.language_learning,conversation,സംഭാഷണം
+study.language_learning,question,ചോദ്യം
+study.language_learning,answer,ഉത്തരം
+study.language_learning,example,ഉദാഹരണം
+study.language_learning,mistake,തെറ്റ്
+study.language_learning,correct,തിരുത്തുക
+study.language_learning,practice,പരിശീലനം
+study.language_learning,lesson,പാഠം
+study.language_learning,accent,ഉച്ചാരണശൈലി
+study.language_learning,native speaker,മാതൃഭാഷക്കാരൻ
+study.language_learning,fluent,അനായാസമായ
+study.language_learning,beginner,തുടക്കക്കാരൻ
+study.language_learning,advanced,ഉയർന്ന തലം
+study.language_learning,memorize,മനഃപാഠമാക്കുക
+study.language_learning,review,പുനരവലോകനം
+study.exams_study,exam,പരീക്ഷ
+study.exams_study,test,പരീക്ഷണ പരീക്ഷ
+study.exams_study,grade,ഗ്രേഡ്
+study.exams_study,pass,ജയിക്കുക
+study.exams_study,fail,തോൽക്കുക
+study.exams_study,homework,ഹോം വർക്ക്
+study.exams_study,notebook,നോട്ടുബുക്ക്
+study.exams_study,textbook,പാഠപുസ്തകം
+study.exams_study,timetable,സമയപ്പട്ടിക
+study.exams_study,schedule,പരിപാടി പട്ടിക
+study.exams_study,revision,ഉരുവിട്ട് പഠിക്കൽ
+study.exams_study,score,മാർക്ക്
+study.exams_study,diploma,ഡിപ്ലോമ
+study.exams_study,degree,ബിരുദം
+study.exams_study,scholarship,സ്കോളർഷിപ്പ്
+study.exams_study,semester,സെമസ്റ്റർ
+study.exams_study,lecture,പ്രഭാഷണം
+study.exams_study,library,ഗ്രന്ഥശാല
+study.exams_study,student,വിദ്യാർത്ഥി
+study.exams_study,university,സർവ്വകലാശാല
+study.exams_study,school,വിദ്യാലയം
+study.exams_study,research,ഗവേഷണം
+study.exams_study,knowledge,അറിവ്
+study.exams_study,concentrate,ഏകാഗ്രത
+study.quantities,a lot,ഒരുപാട്
+study.quantities,a little,അല്പം
+study.quantities,many,പലതും
+study.quantities,few,ചിലത്
+study.quantities,some,കുറച്ച്
+study.quantities,all,എല്ലാം
+study.quantities,none,ഒന്നുമില്ല
+study.quantities,half,പകുതി
+study.quantities,quarter,കാൽ ഭാഗം
+study.quantities,double,ഇരട്ടി
+study.quantities,pair,ജോടി
+study.quantities,dozen,ഡസൻ
+study.quantities,hundred,നൂറ്
+study.quantities,thousand,ആയിരം
+study.quantities,million,പത്ത് ലക്ഷം
+study.quantities,kilogram,കിലോഗ്രാം
+study.quantities,gram,ഗ്രാം
+study.quantities,liter,ലിറ്റർ
+study.quantities,meter,മീറ്റർ
+study.quantities,kilometer,കിലോമീറ്റർ
+study.quantities,centimeter,സെന്റിമീറ്റർ
+study.quantities,piece,കഷണം
+study.quantities,bunch,കുല
+study.quantities,enough,മതിയായ
+study.quantities,more,കൂടുതൽ
+study.quantities,less,കുറവ്
+study.calendar,day,ദിവസം
+study.calendar,week,ആഴ്ച
+study.calendar,month,മാസം
+study.calendar,year,വർഷം
+study.calendar,Monday,തിങ്കളാഴ്ച
+study.calendar,Tuesday,ചൊവ്വാഴ്ച
+study.calendar,Wednesday,ബുധനാഴ്ച
+study.calendar,Thursday,വ്യാഴാഴ്ച
+study.calendar,Friday,വെള്ളിയാഴ്ച
+study.calendar,Saturday,ശനിയാഴ്ച
+study.calendar,Sunday,ഞായറാഴ്ച
+study.calendar,weekend,വാരാന്ത്യം
+study.calendar,January,ജനുവരി
+study.calendar,February,ഫെബ്രുവരി
+study.calendar,March,മാർച്ച്
+study.calendar,April,ഏപ്രിൽ
+study.calendar,May,മേയ്
+study.calendar,June,ജൂൺ
+study.calendar,July,ജൂലൈ
+study.calendar,August,ഓഗസ്റ്റ്
+study.calendar,September,സെപ്റ്റംബർ
+study.calendar,October,ഒക്ടോബർ
+study.calendar,November,നവംബർ
+study.calendar,December,ഡിസംബർ
+study.calendar,season,കാലം ഋതു
+study.calendar,spring,വസന്തം
+study.calendar,summer,വേനൽ
+study.calendar,autumn,ശരത്കാലം
+study.calendar,winter,ശിശിരം
+study.calendar,hour,മണിക്കൂർ
+study.calendar,minute,മിനിറ്റ്
+study.calendar,second,സെക്കൻഡ്
+study.calendar,noon,ഉച്ച
+study.calendar,midnight,അർദ്ധരാത്രി
+study.calendar,calendar,കലണ്ടർ
+study.calendar,day of the month,മാസത്തിലെ തീയതി
+study.calendar,holiday,അവധി ദിവസം
+study.calendar,Ramadan,റമദാൻ
+study.calendar,Eid,പെരുന്നാൾ
+world.geography,mountain,പർവ്വതം
+world.geography,hill,കുന്ന്
+world.geography,valley,താഴ്‌വര
+world.geography,river,നദി
+world.geography,lake,തടാകം
+world.geography,sea,കടൽ
+world.geography,ocean,മഹാസമുദ്രം
+world.geography,island,ദ്വീപ്
+world.geography,desert,മരുഭൂമി
+world.geography,forest,കാട്
+world.geography,plain,സമതലം
+world.geography,plateau,പീഠഭൂമി
+world.geography,coast,തീരപ്രദേശം
+world.geography,beach,കടൽത്തീരം
+world.geography,waterfall,വെള്ളച്ചാട്ടം
+world.geography,volcano,അഗ്നിപർവ്വതം
+world.geography,cave,ഗുഹ
+world.geography,map,ഭൂപടം
+world.geography,continent,വൻകര
+world.geography,north,വടക്ക്
+world.geography,south,തെക്ക്
+world.geography,east,കിഴക്ക്
+world.geography,west,പടിഞ്ഞാറ്
+world.geography,globe,ഭൂഗോളം
+world.water_sea,wave,തിര
+world.water_sea,tide,വേലിയേറ്റം
+world.water_sea,salt water,ഉപ്പുവെള്ളം
+world.water_sea,fresh water,ശുദ്ധജലം
+world.water_sea,spring,നീരുറവ
+world.water_sea,well,കിണർ
+world.water_sea,pond,കുളം
+world.water_sea,stream,തോട്
+world.water_sea,rain,മഴ
+world.water_sea,flood,വെള്ളപ്പൊക്കം
+world.water_sea,dam,അണക്കെട്ട്
+world.water_sea,bay,ഉൾക്കടൽ
+world.water_sea,harbor,തുറമുഖം
+world.water_sea,boat,വള്ളം
+world.water_sea,ship,കപ്പൽ
+world.water_sea,sail,പായ്ക്കപ്പൽ ഓടിക്കുക
+world.water_sea,anchor,നങ്കൂരം
+world.water_sea,lighthouse,വിളക്കുമാടം
+world.water_sea,shell,ചിപ്പി
+world.water_sea,coral,പവിഴം
+world.water_sea,sand,മണൽ
+world.water_sea,deep,ആഴമുള്ള
+world.water_sea,shallow,ആഴം കുറഞ്ഞ
+world.water_sea,drop,തുള്ളി
+world.countries,country,രാജ്യം
+world.countries,capital,തലസ്ഥാനം
+world.countries,flag,പതാക
+world.countries,border,അതിർത്തി
+world.countries,citizen,പൗരൻ
+world.countries,nationality,ദേശീയത
+world.countries,Saudi Arabia,സൗദി അറേബ്യ
+world.countries,Egypt,ഈജിപ്ത്
+world.countries,Jordan,ജോർദാൻ
+world.countries,Syria,സിറിയ
+world.countries,Iraq,ഇറാഖ്
+world.countries,Turkey,തുർക്കി
+world.countries,Iran,ഇറാൻ
+world.countries,India,ഇന്ത്യ
+world.countries,Pakistan,പാകിസ്ഥാൻ
+world.countries,Bangladesh,ബംഗ്ലാദേശ്
+world.countries,China,ചൈന
+world.countries,Japan,ജപ്പാൻ
+world.countries,Indonesia,ഇന്തോനേഷ്യ
+world.countries,Malaysia,മലേഷ്യ
+world.countries,Russia,റഷ്യ
+world.countries,Germany,ജർമ്മനി
+world.countries,France,ഫ്രാൻസ്
+world.countries,Spain,സ്പെയിൻ
+world.countries,Italy,ഇറ്റലി
+world.countries,United Kingdom,യുണൈറ്റഡ് കിംഗ്ഡം
+world.countries,United States,അമേരിക്കൻ ഐക്യനാടുകൾ
+world.countries,Canada,കാനഡ
+world.countries,Brazil,ബ്രസീൽ
+world.countries,Nigeria,നൈജീരിയ
+world.countries,Morocco,മൊറോക്കോ
+world.countries,Australia,ഓസ്ട്രേലിയ
+world.plants_trees,tree,മരം
+world.plants_trees,flower,പൂവ്
+world.plants_trees,rose,റോസാപ്പൂ
+world.plants_trees,grass,പുല്ല്
+world.plants_trees,leaf,ഇല
+world.plants_trees,branch,ചില്ല
+world.plants_trees,root,വേര്
+world.plants_trees,seed,വിത്ത്
+world.plants_trees,trunk,തടി
+world.plants_trees,bush,കുറ്റിച്ചെടി
+world.plants_trees,palm tree,പന
+world.plants_trees,olive tree,ഒലിവ് മരം
+world.plants_trees,oak,ഓക്ക് മരം
+world.plants_trees,pine,പൈൻ മരം
+world.plants_trees,bamboo,മുള
+world.plants_trees,cactus,കള്ളിമുൾച്ചെടി
+world.plants_trees,moss,പായൽ
+world.plants_trees,petal,ഇതൾ
+world.plants_trees,fruit tree,ഫലവൃക്ഷം
+world.plants_trees,mango tree,മാവ്
+world.plants_trees,banana tree,വാഴ
+world.plants_trees,bloom,പൂക്കുക
+world.plants_trees,grow,വളരുക
+world.plants_trees,plant,ചെടി
+world.farm,farm,കൃഷിത്തോട്ടം
+world.farm,farmer,കർഷകൻ
+world.farm,field,വയൽ
+world.farm,crop,വിള
+world.farm,harvest,വിളവെടുപ്പ്
+world.farm,plow,ഉഴുക
+world.farm,tractor,ട്രാക്ടർ
+world.farm,barn,പത്തായം
+world.farm,irrigation,ജലസേചനം
+world.farm,wheat,ഗോതമ്പ്
+world.farm,rice,അരി
+world.farm,corn,ചോളം
+world.farm,barley,ബാർലി
+world.farm,orchard,പഴത്തോട്ടം
+world.farm,greenhouse,ഹരിതഗൃഹം
+world.farm,fertilizer,വളം
+world.farm,soil,മണ്ണ്
+world.farm,scarecrow,
+world.farm,well water,കിണറ്റുവെള്ളം
+world.farm,hay,വൈക്കോൽ
+world.farm,sheep,ചെമ്മരിയാട്
+world.farm,cow,പശു
+world.farm,goat,ആട്
+world.farm,chicken,കോഴി
+world.space,sun,സൂര്യൻ
+world.space,moon,ചന്ദ്രൻ
+world.space,star,നക്ഷത്രം
+world.space,planet,ഗ്രഹം
+world.space,earth,ഭൂമി
+world.space,Mars,ചൊവ്വ
+world.space,Jupiter,വ്യാഴം
+world.space,Saturn,ശനി
+world.space,galaxy,ക്ഷീരപഥം
+world.space,sky,ആകാശം
+world.space,cloud,മേഘം
+world.space,comet,ധൂമകേതു
+world.space,rocket,റോക്കറ്റ്
+world.space,astronaut,ബഹിരാകാശയാത്രികൻ
+world.space,telescope,ദൂരദർശിനി
+world.space,orbit,ഭ്രമണപഥം
+world.space,eclipse,ഗ്രഹണം
+world.space,universe,പ്രപഞ്ചം
+world.space,satellite,ഉപഗ്രഹം
+world.space,space,ബഹിരാകാശം
+world.space,light year,പ്രകാശവർഷം
+world.space,crescent moon,ചന്ദ്രക്കല
+world.space,full moon,പൂർണ്ണചന്ദ്രൻ
+world.space,night sky,രാത്രിയാകാശം
+world.environment,nature,പ്രകൃതി
+world.environment,environment,പരിസ്ഥിതി
+world.environment,pollution,മലിനീകരണം
+world.environment,recycling,പുനരുപയോഗം
+world.environment,waste,മാലിന്യം
+world.environment,climate,കാലാവസ്ഥ
+world.environment,energy saving,ഊർജ്ജ സംരക്ഷണം
+world.environment,solar energy,സൗരോർജ്ജം
+world.environment,wind energy,കാറ്റ് ഊർജ്ജം
+world.environment,clean air,ശുദ്ധവായു
+world.environment,drought,വരൾച്ച
+world.environment,earthquake,ഭൂകമ്പം
+world.environment,storm,കൊടുങ്കാറ്റ്
+world.environment,protect,സംരക്ഷിക്കുക
+world.environment,save water,വെള്ളം ലാഭിക്കുക
+world.environment,plastic,പ്ലാസ്റ്റിക്
+world.environment,trash can,ചവറ്റുകുട്ട
+world.environment,reuse,വീണ്ടും ഉപയോഗിക്കുക
+world.environment,green,പച്ചപ്പ്
+world.environment,wildlife,വന്യജീവി
+world.environment,natural resources,പ്രകൃതി വിഭവങ്ങൾ
+world.environment,planet earth,ഭൂഗ്രഹം
+world.environment,temperature rise,താപനില വർദ്ധന
+world.environment,garbage,ചവറ്
+world.buildings_places,house,വീട്
+world.buildings_places,apartment,ഫ്ലാറ്റ്
+world.buildings_places,building,കെട്ടിടം
+world.buildings_places,school,സ്കൂൾ കെട്ടിടം
+world.buildings_places,hospital,ആശുപത്രി
+world.buildings_places,mosque,പള്ളി
+world.buildings_places,library,വായനശാല
+world.buildings_places,bank,ബാങ്ക്
+world.buildings_places,post office,തപാൽ ഓഫീസ്
+world.buildings_places,police station,പോലീസ് സ്റ്റേഷൻ
+world.buildings_places,fire station,അഗ്നിശമന കേന്ദ്രം
+world.buildings_places,market place,ചന്തസ്ഥലം
+world.buildings_places,park,പാർക്ക്
+world.buildings_places,museum,മ്യൂസിയം
+world.buildings_places,stadium,സ്റ്റേഡിയം
+world.buildings_places,factory,ഫാക്ടറി
+world.buildings_places,bakery,റൊട്ടിക്കട
+world.buildings_places,pharmacy,ഫാർമസി
+world.buildings_places,university,സർവ്വകലാശാല കാമ്പസ്
+world.buildings_places,bridge,പാലം
+world.buildings_places,tower,ഗോപുരം
+world.buildings_places,castle,കോട്ട
+world.buildings_places,village,ഗ്രാമം
+world.buildings_places,city,നഗരം
+world.buildings_places,street,തെരുവ്
+world.vehicles,car,കാർ
+world.vehicles,bus,ബസ്
+world.vehicles,train,തീവണ്ടി
+world.vehicles,airplane,വിമാനം
+world.vehicles,bicycle,സൈക്കിൾ വാഹനം
+world.vehicles,motorcycle,മോട്ടോർസൈക്കിൾ
+world.vehicles,truck,ലോറി
+world.vehicles,taxi,ടാക്സി
+world.vehicles,tram,ട്രാം
+world.vehicles,metro,മെട്രോ
+world.vehicles,helicopter,ഹെലികോപ്റ്റർ
+world.vehicles,ambulance car,ആംബുലൻസ് വാഹനം
+world.vehicles,tractor,കാർഷിക ട്രാക്ടർ
+world.vehicles,scooter,സ്കൂട്ടർ
+world.vehicles,rickshaw,റിക്ഷ
+world.vehicles,wheel,ചക്രം
+world.vehicles,engine,എഞ്ചിൻ
+world.vehicles,fuel,ഇന്ധനം
+world.vehicles,tire,ടയർ
+world.vehicles,steering wheel,സ്റ്റിയറിംഗ്
+world.vehicles,seat belt,സീറ്റ് ബെൽറ്റ്
+world.vehicles,brake,ബ്രേക്ക്
+world.vehicles,horn,ഹോൺ
+world.vehicles,license plate,നമ്പർ പ്ലേറ്റ്
+world.airport,airport,വിമാനത്താവളം
+world.airport,flight,വിമാനയാത്ര
+world.airport,ticket,ടിക്കറ്റ്
+world.airport,boarding pass,ബോർഡിംഗ് പാസ്
+world.airport,luggage,ലഗേജ്
+world.airport,suitcase,സ്യൂട്ട്കേസ്
+world.airport,passport control,പാസ്‌പോർട്ട് പരിശോധന
+world.airport,customs,കസ്റ്റംസ്
+world.airport,gate,ഗേറ്റ്
+world.airport,runway,റൺവേ
+world.airport,pilot,പൈലറ്റ്
+world.airport,passenger,യാത്രക്കാരൻ
+world.airport,departure,പുറപ്പെടൽ
+world.airport,arrival,എത്തിച്ചേരൽ
+world.airport,delay,വൈകൽ
+world.airport,check-in,ചെക്ക്-ഇൻ
+world.airport,window seat,ജനലരികിലെ സീറ്റ്
+world.airport,security check,സുരക്ഷാ പരിശോധന
+world.airport,visa,വിസ
+world.airport,baggage claim,ലഗേജ് ശേഖരണ സ്ഥലം
+world.airport,take off,പറന്നുയരുക
+world.airport,land,ഇറങ്ങുക
+world.airport,round trip,പോക്കുവരവ് ടിക്കറ്റ്
+world.airport,terminal,ടെർമിനൽ
+world.hotel_tourism,hotel,ഹോട്ടൽ
+world.hotel_tourism,room,മുറി
+world.hotel_tourism,reception,സ്വീകരണ കൗണ്ടർ
+world.hotel_tourism,reservation,മുറി ബുക്കിംഗ്
+world.hotel_tourism,key card,കീ കാർഡ്
+world.hotel_tourism,breakfast included,പ്രഭാതഭക്ഷണം ഉൾപ്പെടെ
+world.hotel_tourism,tourist,വിനോദസഞ്ചാരി
+world.hotel_tourism,guide,വഴികാട്ടി
+world.hotel_tourism,tour,വിനോദയാത്ര
+world.hotel_tourism,souvenir,ഓർമ്മക്കാഴ്ച
+world.hotel_tourism,postcard,പോസ്റ്റ് കാർഡ്
+world.hotel_tourism,sightseeing,കാഴ്ച കാണൽ
+world.hotel_tourism,camera,ഫോട്ടോ ക്യാമറ
+world.hotel_tourism,map,നഗര ഭൂപടം
+world.hotel_tourism,vacation,അവധിക്കാല യാത്ര
+world.hotel_tourism,check out,മുറി ഒഴിയുക
+world.hotel_tourism,room for one,ഒരാൾക്കുള്ള മുറി
+world.hotel_tourism,double room,രണ്ടുപേർക്കുള്ള മുറി
+world.hotel_tourism,towel service,തോർത്ത് സേവനം
+world.hotel_tourism,elevator,ലിഫ്റ്റ്
+world.hotel_tourism,view,കാഴ്ച
+world.hotel_tourism,ancient site,പുരാതന സ്ഥലം
+world.hotel_tourism,travel bag,യാത്രാ ബാഗ്
+world.sports_fitness,exercise,വ്യായാമം
+world.sports_fitness,run,ഓട്ടം
+world.sports_fitness,walk,നടത്തം
+world.sports_fitness,stretch,ശരീരം വലിച്ചുനീട്ടൽ
+world.sports_fitness,push-up,പുഷ്-അപ്പ്
+world.sports_fitness,sit-up,സിറ്റ്-അപ്പ്
+world.sports_fitness,yoga,യോഗ
+world.sports_fitness,gym,ജിംനേഷ്യം
+world.sports_fitness,coach,പരിശീലകൻ
+world.sports_fitness,team sport,ടീം കായികം
+world.sports_fitness,match,മത്സരം
+world.sports_fitness,goal,ഗോൾ
+world.sports_fitness,referee,റഫറി
+world.sports_fitness,winner,വിജയി
+world.sports_fitness,loser,പരാജിതൻ
+world.sports_fitness,medal,മെഡൽ
+world.sports_fitness,tennis,ടെന്നീസ്
+world.sports_fitness,basketball,ബാസ്കറ്റ്ബോൾ
+world.sports_fitness,volleyball,വോളിബോൾ
+world.sports_fitness,wrestling,ഗുസ്തി
+world.sports_fitness,archery,അമ്പെയ്ത്ത്
+world.sports_fitness,jogging,മെല്ലെ ഓട്ടം
+world.sports_fitness,sweat,വിയർപ്പ്
+world.sports_fitness,warm up,ശരീരം ഒരുക്കൽ
+world.sports_fitness,fit,ശാരീരിക ക്ഷമത
+world.professions,doctor,ഡോക്ടർ
+world.professions,teacher,അധ്യാപക വൃത്തി
+world.professions,engineer,എഞ്ചിനീയർ
+world.professions,farmer,കൃഷിക്കാരൻ
+world.professions,driver,ഡ്രൈവർ
+world.professions,pilot,വിമാനചാലകൻ
+world.professions,nurse,നഴ്സ് തൊഴിൽ
+world.professions,lawyer,അഭിഭാഷകൻ
+world.professions,judge,ന്യായാധിപൻ
+world.professions,police officer,പോലീസുകാരൻ
+world.professions,firefighter,അഗ്നിശമന സേനാംഗം
+world.professions,baker,റൊട്ടി നിർമ്മാതാവ്
+world.professions,tailor,തയ്യൽക്കാരൻ
+world.professions,carpenter,ആശാരി
+world.professions,plumber,പ്ലംബർ
+world.professions,electrician,ഇലക്ട്രീഷ്യൻ
+world.professions,mechanic,മെക്കാനിക്ക്
+world.professions,cook,പാചകക്കാരൻ ജോലി
+world.professions,shopkeeper,കടക്കാരൻ
+world.professions,accountant,കണക്കപ്പിള്ള
+world.professions,programmer,പ്രോഗ്രാമർ
+world.professions,writer,എഴുത്തുകാരൻ
+world.professions,artist,കലാകാരൻ
+world.professions,scientist,ശാസ്ത്രജ്ഞൻ
+world.professions,pharmacist,ഫാർമസിസ്റ്റ്
+world.workplace_tools,computer desk,കമ്പ്യൂട്ടർ മേശ
+world.workplace_tools,stapler,സ്റ്റാപ്ലർ
+world.workplace_tools,scissors,കത്രിക
+world.workplace_tools,ruler,സ്കെയിൽ
+world.workplace_tools,pencil,പെൻസിൽ
+world.workplace_tools,eraser,റബ്ബർ
+world.workplace_tools,marker,മാർക്കർ
+world.workplace_tools,notepad,നോട്ട്പാഡ്
+world.workplace_tools,calculator,കാൽക്കുലേറ്റർ
+world.workplace_tools,whiteboard,വൈറ്റ്ബോർഡ്
+world.workplace_tools,projector,പ്രൊജക്ടർ
+world.workplace_tools,photocopier,ഫോട്ടോകോപ്പി യന്ത്രം
+world.workplace_tools,paper clip,പേപ്പർ ക്ലിപ്പ്
+world.workplace_tools,helmet,ഹെൽമെറ്റ്
+world.workplace_tools,gloves,കയ്യുറ
+world.workplace_tools,safety glasses,സുരക്ഷാ കണ്ണട
+world.workplace_tools,uniform,യൂണിഫോം
+world.workplace_tools,badge,ബാഡ്ജ്
+world.workplace_tools,forklift,ഫോർക്ക്‌ലിഫ്റ്റ്
+world.workplace_tools,crane,ക്രെയിൻ
+world.workplace_tools,bulldozer,ബുൾഡോസർ
+world.workplace_tools,wheelbarrow,ഉന്തുവണ്ടി
+world.workplace_tools,workbench,പണിമേശ
+world.safety,danger,അപകടം
+world.safety,safe,സുരക്ഷിതമായ
+world.safety,careful,ജാഗ്രത
+world.safety,fire,തീ
+world.safety,fire extinguisher,അഗ്നിശമന ഉപകരണം
+world.safety,emergency exit,അടിയന്തര വാതിൽ
+world.safety,help,സഹായിക്കൂ
+world.safety,police,പോലീസ്
+world.safety,warning,മുന്നറിയിപ്പ്
+world.safety,alarm,അപകടമണി
+world.safety,first aid kit,പ്രഥമശുശ്രൂഷ പെട്ടി
+world.safety,seat belt safety,സീറ്റ് ബെൽറ്റ് ധരിക്കുക
+world.safety,helmet safety,ഹെൽമെറ്റ് ധരിക്കുക
+world.safety,crosswalk,കാൽനടപ്പാത
+world.safety,traffic light,ട്രാഫിക് ലൈറ്റ്
+world.safety,red light,ചുവപ്പ് ലൈറ്റ്
+world.safety,green light,പച്ച ലൈറ്റ്
+world.safety,speed limit,വേഗപരിധി
+world.safety,accident,അപകടം സംഭവം
+world.safety,lost,വഴിതെറ്റിയ
+world.safety,slippery,വഴുക്കലുള്ള
+world.safety,do not touch,തൊടരുത്
+world.safety,no entry,പ്രവേശനമില്ല
+world.safety,careful driving,ശ്രദ്ധയോടെ ഓടിക്കുക
+world.directions,left,ഇടത്
+world.directions,right,വലത്
+world.directions,straight,നേരെ
+world.directions,up,മുകളിലേക്ക്
+world.directions,down,താഴേക്ക്
+world.directions,here,ഈ സ്ഥലം
+world.directions,there,ആ സ്ഥലം
+world.directions,far,ദൂരെ
+world.directions,near,അടുത്തുള്ള
+world.directions,corner,മൂല
+world.directions,intersection,കവല
+world.directions,turn left,ഇടത്തേക്ക് തിരിയുക
+world.directions,turn right,വലത്തേക്ക് തിരിയുക
+world.directions,go straight,നേരെ പോകുക
+world.directions,opposite,എതിർവശം
+world.directions,beside,അരികിൽ
+world.directions,middle,നടുവിൽ
+world.directions,where is,എവിടെയാണ്
+world.directions,distance,ദൂരം
+world.directions,address,സ്ഥാനം
+world.directions,road sign,റോഡ് അടയാളം
+world.directions,map reading,ഭൂപടം വായിക്കുക
+world.directions,lost way,വഴി തെറ്റുക
+world.directions,route,പാത
+world.shapes_sizes,round,വൃത്താകൃതി
+world.shapes_sizes,square shape,ചതുരാകൃതി
+world.shapes_sizes,triangle shape,ത്രികോണാകൃതി
+world.shapes_sizes,oval,അണ്ഡാകൃതി
+world.shapes_sizes,star shape,നക്ഷത്രാകൃതി
+world.shapes_sizes,straight line,നേർരേഖ
+world.shapes_sizes,curve,വളവ്
+world.shapes_sizes,big,വലിയ
+world.shapes_sizes,small,ചെറിയ
+world.shapes_sizes,huge,കൂറ്റൻ
+world.shapes_sizes,tiny,അതിസൂക്ഷ്മമായ
+world.shapes_sizes,wide,വീതിയുള്ള
+world.shapes_sizes,narrow,ഇടുങ്ങിയ
+world.shapes_sizes,long,നീളമുള്ള
+world.shapes_sizes,thick,കട്ടിയുള്ള
+world.shapes_sizes,thin layer,നേർത്ത പാളി
+world.shapes_sizes,flat,പരന്ന
+world.shapes_sizes,deep hole,ആഴമുള്ള കുഴി
+world.shapes_sizes,pattern,മാതൃക
+world.shapes_sizes,striped,വരകളുള്ള
+world.shapes_sizes,dotted,പുള്ളികളുള്ള
+world.shapes_sizes,size,വലിപ്പം
+world.shapes_sizes,shape,രൂപം
+world.shapes_sizes,corner point,കോണിന്റെ അഗ്രം
+world.materials,wood,മരത്തടി
+world.materials,metal,ലോഹം
+world.materials,iron metal,ഇരുമ്പ്
+world.materials,steel,ഉരുക്ക്
+world.materials,gold,സ്വർണ്ണം
+world.materials,silver,വെള്ളി
+world.materials,copper,ചെമ്പ്
+world.materials,aluminum,അലൂമിനിയം
+world.materials,glass material,ഗ്ലാസ് വസ്തു
+world.materials,plastic material,പ്ലാസ്റ്റിക് വസ്തു
+world.materials,rubber,റബ്ബർ വസ്തു
+world.materials,leather,തുകൽ
+world.materials,cotton fabric,പരുത്തി തുണി
+world.materials,wool,കമ്പിളി
+world.materials,silk,പട്ട്
+world.materials,paper material,കടലാസ് വസ്തു
+world.materials,cardboard,കാർഡ്ബോർഡ്
+world.materials,stone,കല്ല്
+world.materials,brick,ഇഷ്ടിക
+world.materials,cement,സിമന്റ്
+world.materials,clay,കളിമണ്ണ്
+world.materials,concrete,കോൺക്രീറ്റ്
+world.materials,marble,മാർബിൾ
+world.materials,ceramic,പോർസലൈൻ
+world.wild_animals,lion,സിംഹം
+world.wild_animals,tiger,കടുവ
+world.wild_animals,elephant,ആന
+world.wild_animals,bear,കരടി
+world.wild_animals,wolf,ചെന്നായ
+world.wild_animals,fox,കുറുക്കൻ
+world.wild_animals,deer,മാൻ
+world.wild_animals,monkey,കുരങ്ങ്
+world.wild_animals,giraffe,ജിറാഫ്
+world.wild_animals,zebra,സീബ്ര
+world.wild_animals,camel,ഒട്ടകം
+world.wild_animals,leopard,പുള്ളിപ്പുലി
+world.wild_animals,rhinoceros,കാണ്ടാമൃഗം
+world.wild_animals,hippopotamus,ഹിപ്പോപൊട്ടാമസ്
+world.wild_animals,crocodile,മുതല
+world.wild_animals,snake,പാമ്പ്
+world.wild_animals,turtle,ആമ
+world.wild_animals,rabbit,മുയൽ
+world.wild_animals,squirrel,അണ്ണാൻ
+world.wild_animals,jackal,കുറുനരി
+world.wild_animals,kangaroo,കംഗാരു
+world.wild_animals,panda,പാണ്ട
+world.wild_animals,gazelle,പുള്ളിമാൻ
+world.farm_pets,cat,പൂച്ച
+world.farm_pets,dog,നായ
+world.farm_pets,horse,കുതിര
+world.farm_pets,donkey,കഴുത
+world.farm_pets,cow farm,വളർത്തുപശു
+world.farm_pets,buffalo,എരുമ
+world.farm_pets,goat farm,വളർത്താട്
+world.farm_pets,sheep farm,വളർത്തുചെമ്മരിയാട്
+world.farm_pets,rooster,പൂവൻകോഴി
+world.farm_pets,duck,താറാവ്
+world.farm_pets,goose,അരയന്നം
+world.farm_pets,pigeon,പ്രാവ്
+world.farm_pets,parrot,തത്ത
+world.farm_pets,fish pet,വളർത്തുമീൻ
+world.farm_pets,hamster,ഹാംസ്റ്റർ
+world.farm_pets,kitten,പൂച്ചക്കുട്ടി
+world.farm_pets,puppy,നായക്കുട്ടി
+world.farm_pets,calf,കന്നുകുട്ടി
+world.farm_pets,lamb animal,ആട്ടിൻകുട്ടി
+world.farm_pets,pet food,വളർത്തുമൃഗ ഭക്ഷണം
+world.farm_pets,pet,വളർത്തുമൃഗം
+world.farm_pets,cage,കൂട്
+world.farm_pets,leash,ചങ്ങല
+world.birds_insects,bird,പക്ഷി
+world.birds_insects,eagle,കഴുകൻ
+world.birds_insects,owl,മൂങ്ങ
+world.birds_insects,sparrow,കുരുവി
+world.birds_insects,crow,കാക്ക
+world.birds_insects,falcon,പരുന്ത്
+world.birds_insects,peacock,മയിൽ
+world.birds_insects,swan,രാജഹംസം
+world.birds_insects,ostrich,ഒട്ടകപ്പക്ഷി
+world.birds_insects,penguin,പെൻഗ്വിൻ
+world.birds_insects,bee,തേനീച്ച
+world.birds_insects,butterfly,ചിത്രശലഭം
+world.birds_insects,ant,ഉറുമ്പ്
+world.birds_insects,fly,ഈച്ച
+world.birds_insects,mosquito,കൊതുക്
+world.birds_insects,spider,എട്ടുകാലി
+world.birds_insects,beetle,വണ്ട്
+world.birds_insects,grasshopper,വെട്ടുകിളി
+world.birds_insects,dragonfly,തുമ്പി
+world.birds_insects,ladybug,ലേഡിബഗ്
+world.birds_insects,wing,ചിറക്
+world.birds_insects,nest,കൂട്
+world.birds_insects,feather,തൂവൽ
+world.birds_insects,beehive,തേനീച്ചക്കൂട്
+world.sea_life,fish,മത്സ്യം
+world.sea_life,whale,തിമിംഗലം
+world.sea_life,dolphin,ഡോൾഫിൻ
+world.sea_life,shark,സ്രാവ്
+world.sea_life,octopus,നീരാളി
+world.sea_life,jellyfish,ജെല്ലിഫിഷ്
+world.sea_life,starfish,നക്ഷത്രമത്സ്യം
+world.sea_life,seahorse,കടൽക്കുതിര
+world.sea_life,crab animal,കടൽ ഞണ്ട്
+world.sea_life,lobster,വലിയ ചെമ്മീൻ
+world.sea_life,seal,നീർനായ
+world.sea_life,turtle sea,കടലാമ
+world.sea_life,clam,കക്ക
+world.sea_life,seaweed,കടൽപ്പായൽ
+world.sea_life,fin,മീനിന്റെ ചിറക്
+world.sea_life,scales,ചെതുമ്പൽ
+world.sea_life,gills,ചെകിള
+world.sea_life,school of fish,മീൻകൂട്ടം
+life.body_health,skin,ത്വക്ക്
+life.body_health,lip,ചുണ്ട്
+life.body_health,forehead,നെറ്റി
+life.body_health,eyebrow,പുരികം
+life.body_health,eyelash,കൺപീലി
+life.body_health,palm,ഉള്ളംകൈ
+life.body_health,fist,മുഷ്ടി
+life.body_health,thumb,തള്ളവിരൽ
+life.body_health,nail,നഖം
+life.body_health,wrist,കൈത്തണ്ട
+life.body_health,ankle,കണങ്കാൽ
+life.body_health,toe,കാൽവിരൽ
+life.body_health,waist,അരക്കെട്ട്
+life.body_health,throat,തൊണ്ട
+life.body_health,lung,ശ്വാസകോശം
+life.body_health,kidney,വൃക്ക
+life.body_health,spine,നട്ടെല്ല്
+life.body_health,vein,ഞരമ്പ്
+life.body_health,tear,കണ്ണുനീർ
+life.body_health,voice,ശബ്ദം
+life.relationships,man,പുരുഷൻ
+life.relationships,woman,സ്ത്രീ
+life.relationships,boy,ആൺകുട്ടി
+life.relationships,girl,പെൺകുട്ടി
+life.relationships,baby,കുഞ്ഞ്
+life.relationships,child,കുട്ടി
+life.relationships,adult,മുതിർന്നയാൾ
+life.relationships,elder,മുതിർന്നവർ
+life.relationships,people,ജനങ്ങൾ
+life.relationships,person,വ്യക്തി
+life.relationships,family,കുടുംബം
+life.relationships,parents,മാതാപിതാക്കൾ
+life.relationships,brother-in-law,അളിയൻ
+life.relationships,orphan,അനാഥൻ
+life.relationships,widow,വിധവ
+life.relationships,leader,നേതാവ്
+life.relationships,member,അംഗം
+life.relationships,group,സംഘം
+life.relationships,crowd,ജനക്കൂട്ടം
+life.relationships,pair of friends,കൂട്ടുകാരുടെ ജോടി
+study.verbs_daily,give,കൊടുക്കുക
+study.verbs_daily,take,എടുക്കുക
+study.verbs_daily,make,ഉണ്ടാക്കുക
+study.verbs_daily,say,പറയുക
+study.verbs_daily,tell,അറിയിക്കുക
+study.verbs_daily,sit,ഇരിക്കുക
+study.verbs_daily,stand,നിൽക്കുക
+study.verbs_daily,live,ജീവിക്കുക
+study.verbs_daily,find,കണ്ടെത്തുക
+study.verbs_daily,lose,നഷ്ടപ്പെടുത്തുക
+study.verbs_daily,keep,സൂക്ഷിച്ചുവെക്കുക
+study.verbs_daily,bring,കൊണ്ടുവരിക
+study.verbs_daily,show,കാണിക്കുക
+study.verbs_daily,call,വിളിക്കുക
+study.verbs_daily,try,ശ്രമിക്കുക
+study.verbs_daily,use,ഉപയോഗിക്കുക
+study.verbs_daily,change,മാറ്റുക
+study.verbs_daily,build,പണിയുക
+study.verbs_daily,break,പൊട്ടിക്കുക
+study.verbs_daily,fix,നന്നാക്കുക
+study.verbs_daily,cut,മുറിക്കുക
+study.verbs_daily,wash,കഴുകുക
+study.verbs_daily,cook meal,ഭക്ഷണം പാകം ചെയ്യുക
+study.verbs_daily,eat,തിന്നുക
+study.verbs_daily,drink,കുടിക്കുക
+study.verbs_daily,sleep,ഉറങ്ങുക
+study.verbs_daily,wake up,ഉണരുക
+study.verbs_daily,wear,ധരിക്കുക
+study.verbs_daily,open,തുറക്കുക
+study.verbs_daily,close,അടയ്ക്കുക
+study.verbs_daily,buy,വിലയ്ക്ക് വാങ്ങുക
+study.verbs_daily,pay for,പണം കൊടുക്കുക
+study.verbs_daily,meet,കണ്ടുമുട്ടുക
+study.verbs_daily,visit,സന്ദർശിക്കുക
+study.verbs_daily,invite,ക്ഷണിക്കുക
+study.verbs_daily,thank,നന്ദി പറയുക
+study.verbs_daily,love,സ്നേഹിക്കുക
+study.verbs_daily,smile,പുഞ്ചിരിക്കുക
+study.verbs_daily,cry,കരയുക
+study.verbs_daily,shout,അലറുക
+study.verbs_daily,whisper,മന്ത്രിക്കുക
+study.verbs_daily,teach,പഠിപ്പിക്കുക
+study.verbs_daily,count,എണ്ണുക
+study.verbs_daily,draw,ചിത്രം വരയ്ക്കുക
+study.verbs_daily,sweep,അടിച്ചുവാരുക
+study.verbs_daily,pray,പ്രാർത്ഥിക്കുക
+study.verbs_daily,rest,വിശ്രമിക്കുക
+study.verbs_daily,born,ജനിക്കുക
+study.verbs_daily,grow up,വളർന്നുവരിക
+study.verbs_daily,die,മരിക്കുക
+life.produce,grape,മുന്തിരി
+life.produce,apple,ആപ്പിൾ
+life.produce,banana,വാഴപ്പഴം
+life.produce,mango,മാമ്പഴം
+life.produce,watermelon,തണ്ണിമത്തൻ
+life.produce,melon,കസ്തൂരി തണ്ണിമത്തൻ
+life.produce,pear,പിയർ പഴം
+life.produce,peach,പീച്ച് പഴം
+life.produce,plum,പ്ലം പഴം
+life.produce,fig,അത്തിപ്പഴം
+life.produce,pomegranate,മാതളനാരങ്ങ
+life.produce,strawberry,സ്ട്രോബെറി
+life.produce,guava,പേരയ്ക്ക
+life.produce,papaya,പപ്പായ
+life.produce,tomato,തക്കാളി
+life.produce,potato,ഉരുളക്കിഴങ്ങ്
+life.produce,eggplant,വഴുതനങ്ങ
+life.produce,cauliflower,കോളിഫ്ലവർ
+life.produce,cabbage,കാബേജ്
+life.produce,peas,പട്ടാണിപ്പയർ
+life.produce,beans,പയർ
+life.produce,okra,വെണ്ടക്ക
+life.produce,radish,മുള്ളങ്കി
+life.produce,beetroot,ബീറ്റ്റൂട്ട്
+life.produce,pumpkin,മത്തങ്ങ
+life.produce,lettuce,ചീര
+life.produce,coriander,മല്ലിയില
+life.produce,parsley,പാഴ്സ്ലി
+life.produce,mint,പുതിനയില
+life.produce,green chili,പച്ചമുളക്
+life.spices_grains,oil,പാചക എണ്ണ
+life.spices_grains,salt,ഉപ്പ്
+life.spices_grains,black pepper,കുരുമുളക്
+life.spices_grains,cumin,ജീരകം
+life.spices_grains,turmeric,മഞ്ഞൾ
+life.spices_grains,cinnamon,കറുവപ്പട്ട
+life.spices_grains,cardamom,ഏലയ്ക്ക
+life.spices_grains,clove,ഗ്രാമ്പൂ
+life.spices_grains,vinegar,വിനാഗിരി
+life.spices_grains,lentils,പരിപ്പ് വർഗ്ഗങ്ങൾ
+life.spices_grains,chickpeas,കടല
+life.spices_grains,oats,ഓട്സ്
+life.spices_grains,semolina,റവ
+life.spices_grains,yeast,പുളിപ്പിക്കുന്ന മാവ്
+life.spices_grains,baking powder,ബേക്കിംഗ് പൗഡർ
+life.spices_grains,sesame,എള്ള്
+life.spices_grains,saffron spice,കുങ്കുമപ്പൂവ്
+life.spices_grains,ginger root,ഇഞ്ചി
+life.spices_grains,garlic clove,വെളുത്തുള്ളി അല്ലി
+life.spices_grains,cooking oil,ശുദ്ധീകരിച്ച എണ്ണ
+life.clothing,shirt,ഷർട്ട്
+life.clothing,trousers,പാന്റ്
+life.clothing,dress,ഉടുപ്പ്
+life.clothing,skirt,പാവാട
+life.clothing,coat,കോട്ട്
+life.clothing,sweater,സ്വെറ്റർ
+life.clothing,belt,ബെൽറ്റ്
+life.clothing,socks,സോക്സ്
+life.clothing,shoes,ഷൂസ്
+life.clothing,sandals,ചെരിപ്പ്
+life.clothing,boots,ബൂട്ട്സ്
+life.clothing,pocket,കീശ
+life.clothing,button,ബട്ടൺ
+life.clothing,zipper,സിപ്പ്
+life.clothing,sleeve,കൈ
+life.clothing,collar,കോളർ
+life.clothing,pajamas,ഉറക്ക വസ്ത്രം
+life.clothing,traditional dress,പരമ്പരാഗത വസ്ത്രം
+life.clothing,headscarf,തലമുണ്ട്
+life.clothing,turban,തലപ്പാവ്
+life.clothing,cap,ചെറിയ തൊപ്പി
+life.clothing,raincoat,മഴക്കോട്ട്
+life.clothing,gloves clothing,തണുപ്പ് കയ്യുറ
+life.clothing,umbrella,കുട
+life.clothing,uniform clothing,യൂണിഫോം വസ്ത്രം
+home.furniture,sofa bed,സോഫ ബെഡ്
+home.furniture,bunk bed,ഇരുനില കട്ടിൽ
+home.furniture,dressing table,ഡ്രസ്സിംഗ് ടേബിൾ
+home.furniture,wall shelf,ചുമർ തട്ട്
+home.furniture,office chair,ഓഫീസ് കസേര
+home.furniture,folding chair,മടക്കു കസേര
+home.furniture,chest,പെട്ടി
+home.furniture,screen divider,മറ
+home.house_rooms,dining room,ഊണുമുറി
+home.house_rooms,children's room,കുട്ടികളുടെ മുറി
+home.house_rooms,prayer room,പ്രാർത്ഥനാ മുറി
+home.house_rooms,terrace,തുറന്ന ടെറസ്
+home.house_rooms,porch,കോലായ
+home.house_rooms,courtyard,വീട്ടുമുറ്റം
+home.house_rooms,pantry,സാധനം വയ്ക്കുന്ന മുറി
+home.house_rooms,stairs,കോണിപ്പടികൾ
+home.house_rooms,chimney,പുകക്കുഴൽ
+home.house_rooms,fence,വേലി
+home.tools_repair,paint,പെയിന്റ്
+home.tools_repair,paint roller,പെയിന്റ് റോളർ
+home.tools_repair,wire,വൈദ്യുതക്കമ്പി
+home.tools_repair,pipe,കുഴൽ
+home.tools_repair,tap,പൈപ്പ്
+home.tools_repair,leak,ചോർച്ച
+home.tools_repair,crack,വിള്ളൽ
+home.tools_repair,hole,ദ്വാരം
+home.tools_repair,tool,ഉപകരണം
+home.tools_repair,measure,അളക്കുക
+home.tools_repair,tighten,മുറുക്കുക
+home.tools_repair,loosen,അയവു വരുത്തുക
+home.tools_repair,paint wall,ചുമരിൽ പെയിന്റ് അടിക്കുക
+home.electronics,earphones,ഇയർഫോൺ
+home.electronics,microphone,മൈക്രോഫോൺ
+home.electronics,webcam,വെബ്ക്യാം
+home.electronics,hard drive,ഹാർഡ് ഡിസ്ക്
+home.electronics,wifi,വൈഫൈ
+home.electronics,bluetooth,ബ്ലൂടൂത്ത്
+home.electronics,touch screen,ടച്ച് സ്ക്രീൻ
+home.electronics,fan,ഫാൻ
+home.electronics,air conditioner,എയർ കണ്ടീഷണർ
+home.electronics,heater,ഹീറ്റർ
+home.electronics,refrigerator,ഫ്രിഡ്ജ്
+home.electronics,microwave,മൈക്രോവേവ്
+home.electronics,vacuum cleaner,വാക്വം ക്ലീനർ
+home.electronics,water heater,ഗീസർ
+home.electronics,electric kettle,ഇലക്ട്രിക് കെറ്റിൽ
+home.electronics,remote battery,റിമോട്ട് ബാറ്ററി
+home.electronics,power cut,വൈദ്യുതി മുടക്കം
+home.electronics,turn on,ഓൺ ചെയ്യുക
+home.electronics,turn off,ഓഫ് ചെയ്യുക
+home.electronics,charge,ചാർജ് ചെയ്യുക
+home.electronics,plug in,പ്ലഗ് ഇടുക
+life.drinks,cup of tea,ഒരു കപ്പ് ചായ
+life.drinks,cup of water,ഒരു കപ്പ് വെള്ളം
+life.drinks,glass,ഗ്ലാസ്
+life.drinks,bottle,കുപ്പി
+life.drinks,jug,ജഗ്
+life.drinks,straw,സ്ട്രോ
+life.drinks,sugar in tea,ചായയിൽ പഞ്ചസാര
+life.drinks,black tea,കട്ടൻചായ
+life.drinks,spiced tea,മസാല ചായ
+life.drinks,sweet drink,മധുര പാനീയം
+life.drinks,sip,കവിൾ
+life.drinks,quench thirst,ദാഹം ശമിപ്പിക്കുക
+life.drinks,pour water,വെള്ളം ഒഴിക്കുക
+life.drinks,boiled water,തിളപ്പിച്ച വെള്ളം
+life.dairy_bakery,paneer,പനീർ
+life.dairy_bakery,naan,നാൻ
+life.dairy_bakery,roti,ചപ്പാത്തി
+life.dairy_bakery,paratha,പൊറോട്ട
+life.dairy_bakery,sandwich,സാൻഡ്‌വിച്ച്
+life.dairy_bakery,pizza,പിസ്സ
+life.dairy_bakery,cereal,ധാന്യ പ്രഭാതഭക്ഷണം
+life.dairy_bakery,omelette,ഓംലെറ്റ്
+life.dairy_bakery,boiled egg,പുഴുങ്ങിയ മുട്ട
+life.dairy_bakery,fried egg,പൊരിച്ച മുട്ട
+life.dairy_bakery,whipped cream,അടിച്ച ക്രീം
+life.dairy_bakery,loaf,റൊട്ടിക്കഷണം
+life.dairy_bakery,crumb,റൊട്ടിപ്പൊടി
+life.dairy_bakery,crust,റൊട്ടിയുടെ പുറംപാളി
+life.meat_fish,rice and chicken,ചോറും കോഴിയും
+life.meat_fish,fish curry,മീൻകറി
+life.meat_fish,chicken breast,കോഴിയുടെ നെഞ്ച്
+life.meat_fish,goat meat,ആടിറച്ചി കറി
+life.meat_fish,sausage,സോസേജ്
+life.meat_fish,fresh meat,പച്ച ഇറച്ചി
+life.meat_fish,fishing net,മീൻവല
+life.meat_fish,fishbone,മീൻമുള്ള്
+life.meat_fish,egg,കോഴിമുട്ട
+life.restaurant,waitress,വിളമ്പുകാരി
+life.restaurant,buffet,ബുഫേ
+life.restaurant,fast food,ഫാസ്റ്റ് ഫുഡ്
+life.restaurant,café,കഫേ
+life.restaurant,canteen,കാന്റീൻ
+life.restaurant,sweet dish,മധുര വിഭവം
+life.restaurant,spicy food,എരിവുള്ള ഭക്ഷണം
+life.restaurant,not spicy,എരിവില്ലാത്ത ഭക്ഷണം
+life.restaurant,water please,ദയവായി വെള്ളം തരൂ
+life.restaurant,the bill please,ദയവായി ബില്ല് തരൂ
+life.restaurant,enjoy your meal,ഭക്ഷണം ആസ്വദിക്കൂ
+life.restaurant,I am vegetarian,ഞാൻ സസ്യാഹാരിയാണ്
+life.restaurant,salt shaker,ഉപ്പുഭരണി
+life.restaurant,tray,തളിക ട്രേ
+life.personal_care,shaving,ക്ഷൗരം ചെയ്യൽ
+life.personal_care,brushing teeth,പല്ല് തേക്കൽ
+life.personal_care,washing hair,തല കഴുകൽ
+life.personal_care,trimming nails,നഖം വെട്ടൽ
+life.personal_care,combing hair,മുടി ചീകൽ
+life.personal_care,ablution,വുദു
+life.personal_care,bathroom mirror,കുളിമുറി ചെറിയ കണ്ണാടി
+life.personal_care,bath towel,കുളി തോർത്ത്
+life.personal_care,hair dryer,മുടി ഉണക്കുന്ന യന്ത്രം
+life.personal_care,cream,ക്രീം പുരട്ടൽ
+life.personal_care,henna,മൈലാഞ്ചി
+life.personal_care,kohl,കൺമഷി
+life.personal_care,oil massage,എണ്ണ തേച്ചുകുളി
+life.medical,sick,രോഗിയായ
+life.medical,sore throat,തൊണ്ടവേദന
+life.medical,runny nose,മൂക്കൊലിപ്പ്
+life.medical,sneeze,തുമ്മൽ
+life.medical,dizzy,തലകറക്കം
+life.medical,vomit,ഛർദ്ദി
+life.medical,diarrhea,വയറിളക്കം
+life.medical,rash,ചർമ്മത്തിലെ തടിപ്പ്
+life.medical,swelling,വീക്കം
+life.medical,X-ray,എക്സ്-റേ
+life.medical,vaccination,വാക്സിനേഷൻ
+life.medical,eye drops,കണ്ണിൽ ഒഴിക്കുന്ന മരുന്ന്
+life.medical,cough syrup,ചുമ മരുന്ന്
+life.medical,painkiller,വേദനസംഹാരി
+life.medical,ointment,തൈലം
+life.medical,wheelchair,ചക്രക്കസേര
+life.medical,crutches,ഊന്നുവടി
+life.medical,health,ആരോഗ്യം
+life.medical,rest,വിശ്രമം
+life.shopping,bargain,വിലപേശൽ
+life.shopping,sale,വിൽപ്പന കിഴിവ്
+life.shopping,brand,ബ്രാൻഡ്
+life.shopping,label,ലേബൽ
+life.shopping,fresh,പുതുപുത്തൻ
+life.shopping,packet,പൊതി
+life.shopping,weigh,തൂക്കി നോക്കുക
+life.shopping,scale shop,കടയിലെ ത്രാസ്
+life.shopping,try on,ധരിച്ചുനോക്കുക
+life.shopping,fitting room,വസ്ത്രം മാറുന്ന മുറി
+life.shopping,return,തിരികെ നൽകുക
+life.shopping,refund,പണം തിരികെ
+life.shopping,online shopping,ഓൺലൈൻ ഷോപ്പിംഗ്
+life.shopping,delivery,വീട്ടിലെത്തിക്കൽ
+life.shopping,order online,ഓൺലൈനായി ഓർഡർ ചെയ്യൽ
+life.shopping,shopping mall,ഷോപ്പിംഗ് മാൾ
+life.shopping,grocery store,പലചരക്ക് കട
+life.hobbies,reading books,പുസ്തകം വായിക്കൽ
+life.hobbies,painting pictures,ചിത്രം വരയ്ക്കൽ
+life.hobbies,taking photos,ഫോട്ടോ എടുക്കൽ
+life.hobbies,growing plants,ചെടി വളർത്തൽ
+life.hobbies,bird watching,പക്ഷിനിരീക്ഷണം
+life.hobbies,walking in the park,പാർക്കിൽ നടത്തം
+life.hobbies,board game,ബോർഡ് ഗെയിം
+life.hobbies,carrom,കാരംസ്
+life.hobbies,ludo,ലൂഡോ
+life.hobbies,jigsaw,ജിഗ്‌സോ പസിൽ
+life.hobbies,embroidery,തുന്നൽപ്പണി
+life.hobbies,pottery,മൺപാത്ര നിർമ്മാണം
+life.hobbies,woodwork,മരപ്പണി
+life.hobbies,storytelling,കഥ പറച്ചിൽ
+life.hobbies,learning languages,ഭാഷകൾ പഠിക്കൽ
+life.hobbies,memorizing,മനഃപാഠ പരിശീലനം
+life.hobbies,exploring,പര്യവേഷണം

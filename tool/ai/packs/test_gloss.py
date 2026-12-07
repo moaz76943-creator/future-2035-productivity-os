@@ -388,6 +388,30 @@ class HandTest(unittest.TestCase):
         self.assertEqual(pack['items']['a.b.have'], 'पुराना')   # existing words are never replaced
 
 
+class HandArabicTest(unittest.TestCase):
+    def test_arabic_pack_takes_the_concepts_own_arabic_word(self):
+        import tempfile
+        import hand
+        pack = {'lang': 'ar', 'names': {}, 'items': {'a.b.have': 'قديم'}}
+
+        class Fake:
+            src = tempfile.mkdtemp()
+            concepts = {'a.b': {'have': {'en': 'x', 'ar': 'جديد'}, 'one': {'en': 'one', 'ar': 'واحد'},
+                                'none': {'en': 'none', 'ar': ''}}}
+
+            def load_pack(self, code):
+                return pack
+
+            def save_pack(self, code, p):
+                pass
+
+            def log(self, m):
+                pass
+        self.assertEqual(hand.run(Fake(), {'code': 'ar', 'script': 'Arab'}), 1)
+        self.assertEqual(pack['items']['a.b.one'], 'واحد')
+        self.assertEqual(pack['items']['a.b.have'], 'قديم')
+
+
 class RouterThinkingTest(unittest.TestCase):
     def test_zero_thinking_budget_with_fallback(self):
         import io

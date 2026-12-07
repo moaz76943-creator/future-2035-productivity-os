@@ -1,0 +1,1812 @@
+branch,en,bn
+home.furniture,chair,চেয়ার
+home.furniture,table,টেবিল
+home.furniture,sofa,সোফা
+home.furniture,bed,খাট
+home.furniture,wardrobe,আলমারি
+home.furniture,bookshelf,বইয়ের তাক
+home.furniture,desk,পড়ার টেবিল
+home.furniture,drawer,ড্রয়ার
+home.furniture,stool,টুল
+home.furniture,armchair,হাতলওয়ালা চেয়ার
+home.furniture,cabinet,কাবার্ড
+home.furniture,shelf,তাক
+home.furniture,dining table,খাবার টেবিল
+home.furniture,coffee table,কফি টেবিল
+home.furniture,mirror,আয়না
+home.furniture,carpet,কার্পেট
+home.furniture,curtain,পর্দা
+home.furniture,cushion,কুশন
+home.furniture,bench,বেঞ্চ
+home.furniture,cupboard,রান্নাঘরের আলমারি
+home.furniture,crib,দোলনা
+home.furniture,hanger,কাপড়ের হ্যাঙ্গার
+home.furniture,shoe rack,জুতার তাক
+home.furniture,nightstand,বিছানার পাশের টেবিল
+home.house_rooms,living room,বসার ঘর
+home.house_rooms,bedroom,শোবার ঘর
+home.house_rooms,kitchen,রান্নাঘর
+home.house_rooms,bathroom,স্নানঘর
+home.house_rooms,toilet,শৌচাগার
+home.house_rooms,hall,হলঘর
+home.house_rooms,balcony,বারান্দা
+home.house_rooms,garage,গ্যারেজ
+home.house_rooms,attic,চিলেকোঠা
+home.house_rooms,basement,মাটির নিচের ঘর
+home.house_rooms,roof,ছাদ
+home.house_rooms,corridor,করিডর
+home.house_rooms,staircase,সিঁড়ি
+home.house_rooms,yard,উঠান
+home.house_rooms,garden,বাগান
+home.house_rooms,guest room,অতিথির ঘর
+home.house_rooms,study room,পড়ার ঘর
+home.house_rooms,storeroom,ভাঁড়ার ঘর
+home.house_rooms,laundry room,কাপড় ধোয়ার ঘর
+home.house_rooms,entrance,প্রবেশপথ
+home.house_rooms,ceiling,সিলিং
+home.house_rooms,floor,মেঝে
+home.house_rooms,wall,দেয়াল
+home.house_rooms,window sill,জানালার তাক
+home.tools_repair,hammer,হাতুড়ি
+home.tools_repair,screwdriver,স্ক্রু ড্রাইভার
+home.tools_repair,wrench,রেঞ্চ
+home.tools_repair,pliers,প্লায়ার্স
+home.tools_repair,saw,করাত
+home.tools_repair,drill,ড্রিল মেশিন
+home.tools_repair,nail,পেরেক
+home.tools_repair,screw,স্ক্রু
+home.tools_repair,bolt,বল্টু
+home.tools_repair,nut,নাট
+home.tools_repair,ladder,মই
+home.tools_repair,toolbox,যন্ত্রপাতির বাক্স
+home.tools_repair,tape measure,ফিতা
+home.tools_repair,glue,আঠা
+home.tools_repair,paintbrush,তুলি
+home.tools_repair,sandpaper,শিরিষ কাগজ
+home.tools_repair,spirit level,লেভেল
+home.tools_repair,flashlight,টর্চলাইট
+home.tools_repair,extension cord,এক্সটেনশন তার
+home.tools_repair,spanner,স্প্যানার
+home.tools_repair,chisel,ছেনি
+home.tools_repair,shovel,কোদাল
+home.tools_repair,rope,দড়ি
+home.tools_repair,repair,মেরামত
+home.electronics,television,টেলিভিশন
+home.electronics,remote control,রিমোট
+home.electronics,computer,কম্পিউটার
+home.electronics,laptop,ল্যাপটপ
+home.electronics,tablet,ট্যাবলেট
+home.electronics,mobile phone,মোবাইল ফোন
+home.electronics,charger,চার্জার
+home.electronics,battery,ব্যাটারি
+home.electronics,headset,হেডসেট
+home.electronics,keyboard,কিবোর্ড
+home.electronics,computer mouse,মাউস
+home.electronics,monitor,মনিটর
+home.electronics,printer,প্রিন্টার
+home.electronics,camera,ক্যামেরা
+home.electronics,router,রাউটার
+home.electronics,cable,তার
+home.electronics,plug,প্লাগ
+home.electronics,socket,সকেট
+home.electronics,switch,সুইচ
+home.electronics,power bank,পাওয়ার ব্যাংক
+home.electronics,speaker,স্পিকার
+home.electronics,display,ডিসপ্লে
+home.electronics,flash drive,পেন ড্রাইভ
+home.electronics,smart watch,স্মার্ট ঘড়ি
+home.bedding_laundry,pillow,বালিশ
+home.bedding_laundry,blanket,কম্বল
+home.bedding_laundry,bed sheet,চাদর
+home.bedding_laundry,mattress,তোশক
+home.bedding_laundry,quilt,লেপ
+home.bedding_laundry,pillowcase,বালিশের খোল
+home.bedding_laundry,duvet,ডুভেট
+home.bedding_laundry,detergent,কাপড় কাচার পাউডার
+home.bedding_laundry,washing machine,ওয়াশিং মেশিন
+home.bedding_laundry,clothesline,কাপড় শুকানোর দড়ি
+home.bedding_laundry,clothes peg,কাপড়ের ক্লিপ
+home.bedding_laundry,iron,ইস্ত্রি
+home.bedding_laundry,ironing board,ইস্ত্রির টেবিল
+home.bedding_laundry,laundry basket,কাপড়ের ঝুড়ি
+home.bedding_laundry,fabric softener,কাপড় নরম করার তরল
+home.bedding_laundry,stain,দাগ
+home.bedding_laundry,dryer,ড্রায়ার
+home.bedding_laundry,folded clothes,ভাঁজ করা কাপড়
+home.bedding_laundry,bed cover,বিছানার চাদর
+home.bedding_laundry,prayer mat,জায়নামাজ
+home.cooking_tools,pot,হাঁড়ি
+home.cooking_tools,pan,কড়াই
+home.cooking_tools,frying pan,ভাজার প্যান
+home.cooking_tools,kettle,কেটলি
+home.cooking_tools,ladle,হাতা
+home.cooking_tools,spatula,খুন্তি
+home.cooking_tools,whisk,ফেটানি
+home.cooking_tools,grater,ঝামা
+home.cooking_tools,colander,ঝাঁঝরি
+home.cooking_tools,cutting board,কাটার বোর্ড
+home.cooking_tools,rolling pin,বেলন
+home.cooking_tools,measuring cup,মাপার কাপ
+home.cooking_tools,pressure cooker,প্রেসার কুকার
+home.cooking_tools,teapot,চায়ের পাত্র
+home.cooking_tools,tongs,চিমটা
+home.cooking_tools,peeler,খোসা ছাড়ানোর যন্ত্র
+home.cooking_tools,baking tray,বেকিং ট্রে
+home.cooking_tools,lid,ঢাকনা
+home.cooking_tools,mortar and pestle,শিলনোড়া
+home.cooking_tools,oven mitt,ওভেনের দস্তানা
+home.cooking_tools,blender,ব্লেন্ডার
+home.cooking_tools,strainer,ছাঁকনি
+home.cooking_tools,apron,অ্যাপ্রন
+home.doors_windows,door,দরজা
+home.doors_windows,window,জানালা
+home.doors_windows,handle,হাতল
+home.doors_windows,lock,তালা
+home.doors_windows,key,চাবি
+home.doors_windows,doorbell,কলিংবেল
+home.doors_windows,hinge,কবজা
+home.doors_windows,gate,ফটক
+home.doors_windows,glass,কাচ
+home.doors_windows,curtain rod,পর্দার রড
+home.doors_windows,shutter,খড়খড়ি
+home.doors_windows,doorway,দরজার ফ্রেম
+home.doors_windows,frame,ফ্রেম
+home.doors_windows,screen door,জালের দরজা
+home.doors_windows,blinds,ব্লাইন্ডস
+home.doors_windows,peephole,দরজার ছিদ্র
+home.doors_windows,latch,খিল
+home.doors_windows,knock,কড়া নাড়া
+home.decor_light,lamp,বাতি
+home.decor_light,light bulb,বাল্ব
+home.decor_light,chandelier,ঝাড়বাতি
+home.decor_light,candle,মোমবাতি
+home.decor_light,vase,ফুলদানি
+home.decor_light,picture frame,ছবির ফ্রেম
+home.decor_light,painting,চিত্রকর্ম
+home.decor_light,wallpaper,ওয়ালপেপার
+home.decor_light,clock,দেয়াল ঘড়ি
+home.decor_light,rug,ছোট কার্পেট
+home.decor_light,flower pot,ফুলের টব
+home.decor_light,night light,রাতের বাতি
+home.decor_light,lantern,লণ্ঠন
+home.decor_light,shade,বাতির ঢাকনা
+home.decor_light,ornament,সাজসজ্জা
+home.decor_light,sunlight,সূর্যের আলো
+home.decor_light,shadow,ছায়া
+home.decor_light,bright,উজ্জ্বল
+home.decor_light,dim,আবছা
+life.drinks,water,পানি
+life.drinks,juice,ফলের রস
+life.drinks,tea,চা
+life.drinks,coffee,কফি
+life.drinks,milk,দুধ
+life.drinks,lemonade,লেবুর শরবত
+life.drinks,orange juice,কমলার রস
+life.drinks,apple juice,আপেলের রস
+life.drinks,mineral water,খনিজ পানি
+life.drinks,sparkling water,সোডা পানি
+life.drinks,soda,কোমল পানীয়
+life.drinks,smoothie,স্মুদি
+life.drinks,milkshake,মিল্কশেক
+life.drinks,green tea,সবুজ চা
+life.drinks,mint tea,পুদিনা চা
+life.drinks,hot chocolate,গরম চকলেট
+life.drinks,buttermilk,ঘোল
+life.drinks,yogurt drink,দই পানীয়
+life.drinks,coconut water,ডাবের পানি
+life.drinks,pomegranate juice,ডালিমের রস
+life.drinks,carrot juice,গাজরের রস
+life.drinks,ice,বরফ
+life.drinks,cold drink,ঠান্ডা পানীয়
+life.drinks,hot drink,গরম পানীয়
+life.drinks,thirsty,তৃষ্ণার্ত
+life.dairy_bakery,bread,রুটি
+life.dairy_bakery,butter,মাখন
+life.dairy_bakery,cheese,পনির
+life.dairy_bakery,yogurt,দই
+life.dairy_bakery,cream,ক্রিম
+life.dairy_bakery,cake,কেক
+life.dairy_bakery,biscuit,বিস্কুট
+life.dairy_bakery,toast,টোস্ট
+life.dairy_bakery,bun,বান
+life.dairy_bakery,croissant,ক্রোয়াসাঁ
+life.dairy_bakery,flour,ময়দা
+life.dairy_bakery,dough,খামির
+life.dairy_bakery,bakery,বেকারি
+life.dairy_bakery,pie,পাই
+life.dairy_bakery,muffin,মাফিন
+life.dairy_bakery,baguette,বাগেট
+life.dairy_bakery,flatbread,চ্যাপ্টা রুটি
+life.dairy_bakery,fresh cheese,তাজা পনির
+life.dairy_bakery,ghee,ঘি
+life.dairy_bakery,cream cheese,ক্রিম পনির
+life.dairy_bakery,sliced bread,কাটা পাউরুটি
+life.dairy_bakery,whole wheat bread,আটার পাউরুটি
+life.dairy_bakery,egg,ডিম
+life.dairy_bakery,baked,চুলায় সেঁকা
+life.meat_fish,chicken,মুরগি
+life.meat_fish,beef,গরুর মাংস
+life.meat_fish,lamb,ভেড়ার বাচ্চার মাংস
+life.meat_fish,mutton,খাসির মাংস
+life.meat_fish,fish,মাছ
+life.meat_fish,shrimp,চিংড়ি
+life.meat_fish,tuna,টুনা মাছ
+life.meat_fish,salmon,স্যামন মাছ
+life.meat_fish,minced meat,কিমা
+life.meat_fish,meatball,মাংসের বল
+life.meat_fish,kebab,কাবাব
+life.meat_fish,grilled chicken,গ্রিল করা মুরগি
+life.meat_fish,roast,রোস্ট
+life.meat_fish,steak,স্টেক
+life.meat_fish,liver,কলিজা
+life.meat_fish,turkey,টার্কি
+life.meat_fish,sardine,সার্ডিন মাছ
+life.meat_fish,crab,কাঁকড়া
+life.meat_fish,fish fillet,মাছের ফিলেট
+life.meat_fish,bone broth,হাড়ের ঝোল
+life.meat_fish,halal meat,হালাল মাংস
+life.meat_fish,fresh fish,তাজা মাছ
+life.meat_fish,frozen meat,হিমায়িত মাংস
+life.meat_fish,butcher,কসাই
+life.sweets_snacks,chocolate,চকলেট
+life.sweets_snacks,candy,লজেন্স
+life.sweets_snacks,ice cream,আইসক্রিম
+life.sweets_snacks,cookie,মিষ্টি বিস্কুট
+life.sweets_snacks,chips,চিপস
+life.sweets_snacks,popcorn,পপকর্ন
+life.sweets_snacks,nuts,বাদাম
+life.sweets_snacks,almond,কাঠবাদাম
+life.sweets_snacks,peanut,চিনাবাদাম
+life.sweets_snacks,cashew,কাজুবাদাম
+life.sweets_snacks,raisin,কিশমিশ
+life.sweets_snacks,dates,খেজুর
+life.sweets_snacks,honey,মধু
+life.sweets_snacks,jam,জ্যাম
+life.sweets_snacks,pudding,পুডিং
+life.sweets_snacks,sweet,মিষ্টি
+life.sweets_snacks,baklava,বাকলাভা
+life.sweets_snacks,donut,ডোনাট
+life.sweets_snacks,dried fruit,শুকনো ফল
+life.sweets_snacks,granola,গ্রানোলা
+life.sweets_snacks,pancake,প্যানকেক
+life.sweets_snacks,snack,নাস্তা
+life.sweets_snacks,sugar,চিনি
+life.sweets_snacks,sweetness,মিষ্টতা
+life.sweets_snacks,dessert,মিষ্টান্ন
+life.cooking_methods,boil,সেদ্ধ করা
+life.cooking_methods,fry,ভাজা
+life.cooking_methods,bake,সেঁকা
+life.cooking_methods,grill,গ্রিল করা
+life.cooking_methods,steam,ভাপে রান্না করা
+life.cooking_methods,roast,ভাজা শুকনো
+life.cooking_methods,stir,নাড়া
+life.cooking_methods,chop,কুচি করা
+life.cooking_methods,slice,টুকরো করা
+life.cooking_methods,peel,খোসা ছাড়ানো
+life.cooking_methods,mix,মেশানো
+life.cooking_methods,knead,মাখা
+life.cooking_methods,pour,ঢালা
+life.cooking_methods,season,মশলা দেওয়া
+life.cooking_methods,wash vegetables,সবজি ধোয়া
+life.cooking_methods,cook,রান্না করা
+life.cooking_methods,heat,গরম করা
+life.cooking_methods,cool down,ঠান্ডা হওয়া
+life.cooking_methods,taste,স্বাদ নেওয়া
+life.cooking_methods,serve,পরিবেশন করা
+life.cooking_methods,stew,ধীরে রান্না করা
+life.cooking_methods,sprinkle,ছিটানো
+life.cooking_methods,cut into cubes,চৌকো করে কাটা
+life.cooking_methods,cooked,রান্না করা খাবার
+life.restaurant,restaurant,রেস্তোরাঁ
+life.restaurant,menu,মেনু
+life.restaurant,waiter,ওয়েটার
+life.restaurant,bill,বিল
+life.restaurant,table for two,দুজনের টেবিল
+life.restaurant,order,অর্ডার
+life.restaurant,breakfast,সকালের নাস্তা
+life.restaurant,lunch,দুপুরের খাবার
+life.restaurant,dinner,রাতের খাবার
+life.restaurant,starter,শুরুর খাবার
+life.restaurant,main course,প্রধান খাবার
+life.restaurant,tip,বকশিশ
+life.restaurant,napkin,নাপকিন
+life.restaurant,plate,থালা
+life.restaurant,fork,কাঁটাচামচ
+life.restaurant,spoon,চামচ
+life.restaurant,knife,ছুরি
+life.restaurant,cup,কাপ
+life.restaurant,bowl,বাটি
+life.restaurant,reservation,সংরক্ষণ
+life.restaurant,delicious,সুস্বাদু
+life.restaurant,hungry,ক্ষুধার্ত
+life.restaurant,full,পরিতৃপ্ত
+life.restaurant,takeaway,নিয়ে যাওয়ার খাবার
+life.restaurant,chef,বাবুর্চি
+life.personal_care,soap,সাবান
+life.personal_care,shampoo,শ্যাম্পু
+life.personal_care,toothbrush,টুথব্রাশ
+life.personal_care,toothpaste,টুথপেস্ট
+life.personal_care,towel,তোয়ালে
+life.personal_care,comb,চিরুনি
+life.personal_care,razor,রেজার
+life.personal_care,perfume,সুগন্ধি
+life.personal_care,lotion,লোশন
+life.personal_care,sunscreen,সানস্ক্রিন
+life.personal_care,nail clipper,নখ কাটার যন্ত্র
+life.personal_care,tissue,টিস্যু
+life.personal_care,deodorant,ডিওডোরেন্ট
+life.personal_care,hair oil,চুলের তেল
+life.personal_care,cotton,তুলা
+life.personal_care,mouthwash,মাউথওয়াশ
+life.personal_care,miswak,মিসওয়াক
+life.personal_care,face wash,মুখ ধোয়ার ফেনা
+life.personal_care,hand wash,হ্যান্ডওয়াশ
+life.personal_care,bath,গোসল
+life.personal_care,haircut,চুল কাটা
+life.personal_care,beard,দাড়ি
+life.personal_care,clean hands,পরিষ্কার হাত
+life.personal_care,hygiene,পরিচ্ছন্নতা
+life.personal_care,mirror,স্নানঘরের আয়না
+life.medical,medicine,ওষুধ
+life.medical,tablet,বড়ি
+life.medical,syrup,সিরাপ
+life.medical,injection,ইনজেকশন
+life.medical,bandage,ব্যান্ডেজ
+life.medical,thermometer,থার্মোমিটার
+life.medical,fever,জ্বর
+life.medical,cough,কাশি
+life.medical,cold,সর্দি
+life.medical,headache,মাথাব্যথা
+life.medical,stomachache,পেটব্যথা
+life.medical,toothache,দাঁতব্যথা
+life.medical,pain,ব্যথা
+life.medical,wound,ক্ষত
+life.medical,first aid,প্রাথমিক চিকিৎসা
+life.medical,ambulance,অ্যাম্বুলেন্স
+life.medical,pharmacy,ওষুধের দোকান
+life.medical,nurse,নার্স
+life.medical,dentist,দন্তচিকিৎসক
+life.medical,patient,রোগী
+life.medical,prescription,প্রেসক্রিপশন
+life.medical,surgery,অস্ত্রোপচার
+life.medical,recovery,সুস্থতা
+life.medical,healthy,সুস্থ
+life.personality,kind,দয়ালু
+life.personality,honest,সৎ
+life.personality,brave,সাহসী
+life.personality,patient,ধৈর্যশীল
+life.personality,polite,ভদ্র
+life.personality,generous,উদার
+life.personality,funny,মজার
+life.personality,smart,বুদ্ধিমান
+life.personality,shy,লাজুক
+life.personality,lazy,অলস
+life.personality,hardworking,পরিশ্রমী
+life.personality,calm,শান্ত
+life.personality,curious,কৌতূহলী
+life.personality,careful,সতর্ক
+life.personality,creative,সৃজনশীল
+life.personality,modest,বিনয়ী
+life.personality,trustworthy,বিশ্বস্ত
+life.personality,friendly,বন্ধুত্বপূর্ণ
+life.personality,determined,দৃঢ়প্রতিজ্ঞ
+life.personality,grateful,কৃতজ্ঞ
+life.personality,stubborn,একগুঁয়ে
+life.personality,responsible,দায়িত্বশীল
+life.personality,selfish,স্বার্থপর
+life.personality,cheerful,প্রফুল্ল
+life.relationships,friend,বন্ধু
+life.relationships,neighbor,প্রতিবেশী
+life.relationships,colleague,সহকর্মী
+life.relationships,classmate,সহপাঠী
+life.relationships,teacher,শিক্ষক
+life.relationships,guest,অতিথি
+life.relationships,host,আয়োজক
+life.relationships,relative,আত্মীয়
+life.relationships,cousin,চাচাতো ভাই
+life.relationships,uncle,চাচা
+life.relationships,aunt,খালা
+life.relationships,grandfather,দাদা
+life.relationships,grandmother,দাদি
+life.relationships,nephew,ভাতিজা
+life.relationships,niece,ভাতিজি
+life.relationships,twin,যমজ
+life.relationships,husband,স্বামী
+life.relationships,wife,স্ত্রী
+life.relationships,in-laws,শ্বশুরবাড়ির লোক
+life.relationships,stranger,অপরিচিত
+life.relationships,community,সমাজ
+life.relationships,trust,বিশ্বাস
+life.relationships,help,সাহায্য
+life.relationships,visit,সাক্ষাৎ
+life.relationships,promise,প্রতিশ্রুতি
+life.shopping,shop,দোকান
+life.shopping,market,বাজার
+life.shopping,supermarket,সুপারমার্কেট
+life.shopping,price,দাম
+life.shopping,discount,ছাড়
+life.shopping,cash,নগদ টাকা
+life.shopping,credit card,ক্রেডিট কার্ড
+life.shopping,receipt,রসিদ
+life.shopping,basket,ঝুড়ি
+life.shopping,shopping cart,কেনাকাটার গাড়ি
+life.shopping,cashier,ক্যাশিয়ার
+life.shopping,customer,ক্রেতা
+life.shopping,seller,বিক্রেতা
+life.shopping,buy,কেনা
+life.shopping,sell,বেচা
+life.shopping,pay,টাকা দেওয়া
+life.shopping,change,খুচরা টাকা
+life.shopping,expensive,দামি
+life.shopping,cheap,সস্তা
+life.shopping,size,মাপ
+life.shopping,fit,ঠিক হওয়া
+life.shopping,bag,ব্যাগ
+life.shopping,shopping list,কেনাকাটার তালিকা
+life.shopping,open,খোলা
+life.shopping,closed,বন্ধ
+life.hobbies,reading,পড়া
+life.hobbies,drawing,আঁকা
+life.hobbies,painting,ছবি আঁকা
+life.hobbies,photography,আলোকচিত্র
+life.hobbies,gardening,বাগান করা
+life.hobbies,cooking,রান্নার শখ
+life.hobbies,fishing,মাছ ধরা
+life.hobbies,hiking,পদযাত্রা
+life.hobbies,cycling,সাইকেল চালানো
+life.hobbies,swimming,সাঁতার
+life.hobbies,chess,দাবা
+life.hobbies,puzzle,ধাঁধা
+life.hobbies,collecting,সংগ্রহ
+life.hobbies,knitting,বোনা
+life.hobbies,sewing,সেলাই
+life.hobbies,writing,লেখা
+life.hobbies,calligraphy,হস্তলিপি শিল্প
+life.hobbies,travel,ভ্রমণ
+life.hobbies,camping,তাঁবুতে থাকা
+life.hobbies,football,ফুটবল
+life.hobbies,cricket,ক্রিকেট
+life.hobbies,badminton,ব্যাডমিন্টন
+life.hobbies,volunteering,স্বেচ্ছাসেবা
+life.hobbies,learning,শেখা
+life.kids_play,toy,খেলনা
+life.kids_play,ball,বল
+life.kids_play,doll,পুতুল
+life.kids_play,puzzle piece,ধাঁধার টুকরো
+life.kids_play,building blocks,গড়ার ব্লক
+life.kids_play,slide,স্লাইড
+life.kids_play,swing,দোলনা খেলা
+life.kids_play,playground,খেলার মাঠ
+life.kids_play,kite,ঘুড়ি
+life.kids_play,balloon,বেলুন
+life.kids_play,crayon,মোমের রং
+life.kids_play,coloring book,রং করার বই
+life.kids_play,story,গল্প
+life.kids_play,hide and seek,লুকোচুরি
+life.kids_play,jump rope,লাফদড়ি
+life.kids_play,marbles,মার্বেল
+life.kids_play,toy car,খেলনা গাড়ি
+life.kids_play,sandbox,বালির বাক্স
+life.kids_play,bicycle,সাইকেল
+life.kids_play,play,খেলা
+life.kids_play,laugh,হাসা
+life.kids_play,race,দৌড় প্রতিযোগিতা
+life.kids_play,game,খেলাধুলা
+life.kids_play,team,দল
+life.appearance,tall,লম্বা
+life.appearance,short,খাটো
+life.appearance,thin,রোগা
+life.appearance,strong,শক্তিশালী
+life.appearance,young,তরুণ
+life.appearance,old,বৃদ্ধ
+life.appearance,beautiful,সুন্দর
+life.appearance,handsome,সুদর্শন
+life.appearance,neat,গোছানো
+life.appearance,black hair,কালো চুল
+life.appearance,long hair,লম্বা চুল
+life.appearance,curly hair,কোঁকড়া চুল
+life.appearance,brown eyes,বাদামি চোখ
+life.appearance,smile,হাসি
+life.appearance,glasses,চশমা
+life.appearance,hat,টুপি
+life.appearance,scarf,স্কার্ফ
+life.appearance,clean clothes,পরিষ্কার কাপড়
+life.appearance,pale,ফ্যাকাশে
+life.appearance,tanned,রোদে পোড়া
+life.appearance,wrinkle,বলিরেখা
+life.appearance,face,মুখ
+life.appearance,height,উচ্চতা
+life.appearance,weight,ওজন
+life.senses,sight,দৃষ্টিশক্তি
+life.senses,hearing,শ্রবণশক্তি
+life.senses,smell,ঘ্রাণশক্তি
+life.senses,taste,স্বাদশক্তি
+life.senses,touch,স্পর্শশক্তি
+life.senses,see,দেখা
+life.senses,hear,শোনা
+life.senses,feel,অনুভব করা
+life.senses,loud noise,জোরে শব্দ
+life.senses,silence,নীরবতা
+life.senses,sweet taste,মিষ্টি স্বাদ
+life.senses,bitter,তেতো
+life.senses,salty,নোনতা
+life.senses,sour taste,টক স্বাদ
+life.senses,soft,নরম
+life.senses,rough,খসখসে
+life.senses,smooth,মসৃণ
+life.senses,hot,গরম
+life.senses,cold,ঠান্ডা
+life.senses,fragrant,সুগন্ধি জিনিস
+life.senses,bright light,তীব্র আলো
+life.senses,sound,শব্দ
+life.senses,color,রং
+life.senses,blurry,ঝাপসা
+study.subjects,mathematics,গণিত
+study.subjects,science,বিজ্ঞান
+study.subjects,physics,পদার্থবিজ্ঞান
+study.subjects,chemistry,রসায়ন
+study.subjects,biology,জীববিজ্ঞান
+study.subjects,history,ইতিহাস
+study.subjects,geography,ভূগোল
+study.subjects,language,ভাষা
+study.subjects,literature,সাহিত্য
+study.subjects,grammar,ব্যাকরণ
+study.subjects,art,শিল্পকলা
+study.subjects,physical education,শারীরিক শিক্ষা
+study.subjects,computer science,কম্পিউটার বিজ্ঞান
+study.subjects,economics,অর্থনীতি
+study.subjects,philosophy,দর্শন
+study.subjects,psychology,মনোবিজ্ঞান
+study.subjects,medicine,চিকিৎসাবিজ্ঞান
+study.subjects,engineering,প্রকৌশল
+study.subjects,law,আইন
+study.subjects,astronomy,জ্যোতির্বিজ্ঞান
+study.subjects,handwriting,হাতের লেখা
+study.subjects,reading,পড়ার ক্লাস
+study.subjects,spelling,বানান
+study.subjects,subject,বিষয়
+study.math,number,সংখ্যা
+study.math,addition,যোগ
+study.math,subtraction,বিয়োগ
+study.math,multiplication,গুণ
+study.math,division,ভাগ
+study.math,fraction,ভগ্নাংশ
+study.math,decimal,দশমিক
+study.math,percentage,শতাংশ
+study.math,equation,সমীকরণ
+study.math,angle,কোণ
+study.math,triangle,ত্রিভুজ
+study.math,square,বর্গ
+study.math,circle,বৃত্ত
+study.math,rectangle,আয়তক্ষেত্র
+study.math,line,রেখা
+study.math,area,ক্ষেত্রফল
+study.math,perimeter,পরিসীমা
+study.math,volume,আয়তন
+study.math,average,গড়
+study.math,zero,শূন্য
+study.math,even number,জোড় সংখ্যা
+study.math,odd number,বিজোড় সংখ্যা
+study.math,total,যোগফল
+study.math,calculate,হিসাব করা
+study.science_lab,experiment,পরীক্ষা-নিরীক্ষা
+study.science_lab,microscope,অণুবীক্ষণ যন্ত্র
+study.science_lab,test tube,পরীক্ষানল
+study.science_lab,beaker,বিকার
+study.science_lab,magnet,চুম্বক
+study.science_lab,atom,পরমাণু
+study.science_lab,molecule,অণু
+study.science_lab,energy,শক্তি
+study.science_lab,force,বল প্রয়োগ
+study.science_lab,gravity,অভিকর্ষ
+study.science_lab,electricity,বিদ্যুৎ
+study.science_lab,circuit,বর্তনী
+study.science_lab,temperature,তাপমাত্রা
+study.science_lab,measurement,পরিমাপ
+study.science_lab,scale,দাঁড়িপাল্লা
+study.science_lab,result,ফলাফল
+study.science_lab,hypothesis,অনুমান
+study.science_lab,observation,পর্যবেক্ষণ
+study.science_lab,liquid,তরল
+study.science_lab,solid,কঠিন
+study.science_lab,gas,গ্যাস
+study.science_lab,oxygen,অক্সিজেন
+study.science_lab,cell,কোষ
+study.science_lab,laboratory,গবেষণাগার
+study.computing,program,প্রোগ্রাম
+study.computing,software,সফটওয়্যার
+study.computing,hardware,হার্ডওয়্যার
+study.computing,file,ফাইল
+study.computing,folder,ফোল্ডার
+study.computing,password,পাসওয়ার্ড
+study.computing,internet,ইন্টারনেট
+study.computing,website,ওয়েবসাইট
+study.computing,email,ইমেইল
+study.computing,download,ডাউনলোড করা
+study.computing,upload,আপলোড করা
+study.computing,search,অনুসন্ধান
+study.computing,click,ক্লিক করা
+study.computing,data,তথ্য
+study.computing,code,কোড
+study.computing,application,অ্যাপ
+study.computing,network,নেটওয়ার্ক
+study.computing,virus,কম্পিউটার ভাইরাস
+study.computing,backup,ব্যাকআপ
+study.computing,update,হালনাগাদ
+study.computing,account,অ্যাকাউন্ট
+study.computing,link,লিংক
+study.computing,save,সংরক্ষণ করা
+study.computing,delete,মুছে ফেলা
+study.phone_comm,phone call,ফোন কল
+study.phone_comm,message,বার্তা
+study.phone_comm,text message,খুদে বার্তা
+study.phone_comm,contact,যোগাযোগের নাম
+study.phone_comm,phone number,ফোন নম্বর
+study.phone_comm,signal,সংকেত
+study.phone_comm,voicemail,ভয়েস মেইল
+study.phone_comm,video call,ভিডিও কল
+study.phone_comm,ring,বেজে ওঠা
+study.phone_comm,answer the phone,ফোন ধরা
+study.phone_comm,hang up,ফোন রাখা
+study.phone_comm,busy line,ব্যস্ত লাইন
+study.phone_comm,wrong number,ভুল নম্বর
+study.phone_comm,speak slowly,আস্তে বলুন
+study.phone_comm,repeat please,আবার বলুন
+study.phone_comm,call back,ফিরতি ফোন করা
+study.phone_comm,leave a message,বার্তা রেখে যাওয়া
+study.phone_comm,send,পাঠানো
+study.phone_comm,receive,গ্রহণ করা
+study.phone_comm,attachment,সংযুক্তি
+study.phone_comm,reply,উত্তর
+study.phone_comm,forward,এগিয়ে দেওয়া
+study.phone_comm,notification,বিজ্ঞপ্তি
+study.phone_comm,online,অনলাইন
+study.adverbs,always,সবসময়
+study.adverbs,never,কখনো না
+study.adverbs,sometimes,কখনো কখনো
+study.adverbs,often,প্রায়ই
+study.adverbs,usually,সাধারণত
+study.adverbs,rarely,কদাচিৎ
+study.adverbs,now,এখন
+study.adverbs,soon,শীঘ্রই
+study.adverbs,already,ইতিমধ্যে
+study.adverbs,yet,এখনো
+study.adverbs,again,আবার
+study.adverbs,together,একসঙ্গে
+study.adverbs,quickly,দ্রুত
+study.adverbs,slowly,ধীরে
+study.adverbs,carefully,সাবধানে
+study.adverbs,well,ভালোভাবে
+study.adverbs,very,খুব
+study.adverbs,too,ও
+study.adverbs,almost,প্রায়
+study.adverbs,only,শুধু
+study.adverbs,here,এখানে
+study.adverbs,there,ওখানে
+study.adverbs,everywhere,সর্বত্র
+study.adverbs,today,আজ
+study.adverbs,tomorrow,আগামীকাল
+study.adverbs,yesterday,গতকাল
+study.prepositions,in,ভিতরে
+study.prepositions,on,উপরে
+study.prepositions,under,নিচে
+study.prepositions,above,ঊর্ধ্বে
+study.prepositions,between,মাঝখানে
+study.prepositions,behind,পিছনে
+study.prepositions,in front of,সামনে
+study.prepositions,next to,পাশে
+study.prepositions,near,কাছে
+study.prepositions,inside,অভ্যন্তরে
+study.prepositions,outside,বাইরে
+study.prepositions,with,সঙ্গে
+study.prepositions,without,ছাড়া
+study.prepositions,from,থেকে
+study.prepositions,to,প্রতি
+study.prepositions,for,জন্য
+study.prepositions,about,সম্পর্কে
+study.prepositions,before,আগে
+study.prepositions,after,পরে
+study.prepositions,during,চলাকালীন
+study.prepositions,until,পর্যন্ত
+study.prepositions,across,ওপারে
+study.prepositions,through,মধ্য দিয়ে
+study.prepositions,towards,অভিমুখে
+study.prepositions,around,চারপাশে
+study.verbs_motion,go,যাওয়া
+study.verbs_motion,come,আসা
+study.verbs_motion,walk,হাঁটা
+study.verbs_motion,run,দৌড়ানো
+study.verbs_motion,jump,লাফানো
+study.verbs_motion,climb,ওঠা
+study.verbs_motion,enter,প্রবেশ করা
+study.verbs_motion,leave,ত্যাগ করা
+study.verbs_motion,arrive,পৌঁছানো
+study.verbs_motion,return,ফিরে আসা
+study.verbs_motion,turn,মোড় নেওয়া
+study.verbs_motion,stop,থামা
+study.verbs_motion,follow,অনুসরণ করা
+study.verbs_motion,go across,পার হওয়া
+study.verbs_motion,fall,পড়ে যাওয়া
+study.verbs_motion,rise,উঠে যাওয়া
+study.verbs_motion,move,নড়া
+study.verbs_motion,travel,ভ্রমণ করা
+study.verbs_motion,fly,উড়া
+study.verbs_motion,swim,সাঁতার কাটা
+study.verbs_motion,ride,চড়া
+study.verbs_motion,drive,চালানো
+study.verbs_motion,carry,বহন করা
+study.verbs_motion,push,ঠেলা
+study.verbs_motion,pull,টানা
+study.verbs_mind,think,ভাবা
+study.verbs_mind,know,জানা
+study.verbs_mind,understand,বোঝা
+study.verbs_mind,remember,মনে রাখা
+study.verbs_mind,forget,ভুলে যাওয়া
+study.verbs_mind,believe,বিশ্বাস করা
+study.verbs_mind,decide,সিদ্ধান্ত নেওয়া
+study.verbs_mind,imagine,কল্পনা করা
+study.verbs_mind,learn,শেখা
+study.verbs_mind,wonder,ভেবে অবাক হওয়া
+study.verbs_mind,guess,অনুমান করা
+study.verbs_mind,doubt,সন্দেহ করা
+study.verbs_mind,hope,আশা করা
+study.verbs_mind,want,চাওয়া
+study.verbs_mind,need,প্রয়োজন হওয়া
+study.verbs_mind,like,পছন্দ করা
+study.verbs_mind,prefer,অগ্রাধিকার দেওয়া
+study.verbs_mind,choose,বেছে নেওয়া
+study.verbs_mind,agree,একমত হওয়া
+study.verbs_mind,disagree,দ্বিমত করা
+study.verbs_mind,focus,মনোযোগ দেওয়া
+study.verbs_mind,notice,লক্ষ করা
+study.verbs_mind,realize,উপলব্ধি করা
+study.verbs_mind,consider,বিবেচনা করা
+study.business,company,কোম্পানি
+study.business,manager,ব্যবস্থাপক
+study.business,employee,কর্মচারী
+study.business,salary,বেতন
+study.business,contract,চুক্তি
+study.business,customer service,গ্রাহকসেবা
+study.business,profit,লাভ
+study.business,price list,দামের তালিকা
+study.business,invoice,চালান
+study.business,meeting room,সভাকক্ষ
+study.business,project,প্রকল্প
+study.business,deadline,সময়সীমা
+study.business,budget,বাজেট
+study.business,client,ব্যবসায়িক ক্লায়েন্ট
+study.business,partner,অংশীদার
+study.business,market,ব্যবসার বাজার
+study.business,product,পণ্য
+study.business,service,সেবা
+study.business,report,প্রতিবেদন
+study.business,goal,লক্ষ্য
+study.business,team leader,দলনেতা
+study.business,interview,চাকরির সাক্ষাৎকার
+study.business,resume,জীবনবৃত্তান্ত
+study.business,trade,বাণিজ্য
+study.documents,document,নথি
+study.documents,form,ফরম
+study.documents,signature,স্বাক্ষর
+study.documents,passport,পাসপোর্ট
+study.documents,identity card,পরিচয়পত্র
+study.documents,certificate,সনদ
+study.documents,letter,চিঠি
+study.documents,envelope,খাম
+study.documents,stamp,সিলমোহর
+study.documents,copy,অনুলিপি
+study.documents,original,মূল কপি
+study.documents,application form,আবেদনপত্র
+study.documents,address,ঠিকানা
+study.documents,year of birth,জন্মসাল
+study.documents,name,নাম
+study.documents,page,পৃষ্ঠা
+study.documents,folder,নথির ফাইল
+study.documents,paper,কাগজ
+study.documents,pen,কলম
+study.documents,print,ছাপানো
+study.documents,scan,স্ক্যান করা
+study.documents,fill in,পূরণ করা
+study.documents,sign,স্বাক্ষর করা
+study.documents,file,নথিভুক্ত করা
+study.media_news,news,সংবাদ
+study.media_news,newspaper,সংবাদপত্র
+study.media_news,magazine,ম্যাগাজিন
+study.media_news,radio,রেডিও
+study.media_news,television channel,টেলিভিশন চ্যানেল
+study.media_news,headline,শিরোনাম
+study.media_news,article,নিবন্ধ
+study.media_news,report,সংবাদ প্রতিবেদন
+study.media_news,journalist,সাংবাদিক
+study.media_news,interview,সাক্ষাৎকার
+study.media_news,documentary,তথ্যচিত্র
+study.media_news,weather forecast,আবহাওয়ার পূর্বাভাস
+study.media_news,advertisement,বিজ্ঞাপন
+study.media_news,source,উৎস
+study.media_news,fact,তথ্যগত সত্য
+study.media_news,opinion,মতামত
+study.media_news,channel,চ্যানেল
+study.media_news,podcast,পডকাস্ট
+study.media_news,video,ভিডিও
+study.media_news,photo,ছবি
+study.media_news,subscribe,সাবস্ক্রাইব করা
+study.media_news,publish,প্রকাশ করা
+study.media_news,read the news,সংবাদ পড়া
+study.media_news,watch,দেখা
+study.media_news,broadcast,সম্প্রচার
+study.language_learning,word,শব্দ
+study.language_learning,sentence,বাক্য
+study.language_learning,letter,অক্ষর
+study.language_learning,alphabet,বর্ণমালা
+study.language_learning,pronunciation,উচ্চারণ
+study.language_learning,meaning,অর্থ
+study.language_learning,translation,অনুবাদ
+study.language_learning,dictionary,অভিধান
+study.language_learning,vocabulary,শব্দভান্ডার
+study.language_learning,conversation,কথোপকথন
+study.language_learning,question,প্রশ্ন
+study.language_learning,answer,প্রশ্নের উত্তর
+study.language_learning,example,উদাহরণ
+study.language_learning,mistake,ভুল
+study.language_learning,correct,সঠিক
+study.language_learning,practice,অনুশীলন
+study.language_learning,lesson,পাঠ
+study.language_learning,accent,উচ্চারণভঙ্গি
+study.language_learning,native speaker,মাতৃভাষী
+study.language_learning,fluent,সাবলীল
+study.language_learning,beginner,নবীন শিক্ষার্থী
+study.language_learning,advanced,উন্নত
+study.language_learning,memorize,মুখস্থ করা
+study.language_learning,review,পুনরাবৃত্তি করা
+study.exams_study,exam,পরীক্ষা
+study.exams_study,test,পরীক্ষণ
+study.exams_study,grade,নম্বর
+study.exams_study,pass,উত্তীর্ণ হওয়া
+study.exams_study,fail,অকৃতকার্য হওয়া
+study.exams_study,homework,বাড়ির কাজ
+study.exams_study,notebook,খাতা
+study.exams_study,textbook,পাঠ্যবই
+study.exams_study,timetable,ক্লাসের রুটিন
+study.exams_study,schedule,সময়সূচি
+study.exams_study,revision,পুনঃপাঠ
+study.exams_study,score,প্রাপ্ত নম্বর
+study.exams_study,diploma,ডিপ্লোমা
+study.exams_study,degree,ডিগ্রি
+study.exams_study,scholarship,বৃত্তি
+study.exams_study,semester,সেমিস্টার
+study.exams_study,lecture,বক্তৃতা
+study.exams_study,library,গ্রন্থাগার
+study.exams_study,student,ছাত্র
+study.exams_study,university,বিশ্ববিদ্যালয়
+study.exams_study,school,বিদ্যালয়
+study.exams_study,research,গবেষণা
+study.exams_study,knowledge,জ্ঞান
+study.exams_study,concentrate,মনোযোগ ধরে রাখা
+study.quantities,a lot,অনেক
+study.quantities,a little,অল্প
+study.quantities,many,বহু
+study.quantities,few,কয়েকটি
+study.quantities,some,কিছু
+study.quantities,all,সব
+study.quantities,none,একটিও না
+study.quantities,half,অর্ধেক
+study.quantities,quarter,এক-চতুর্থাংশ
+study.quantities,double,দ্বিগুণ
+study.quantities,pair,জোড়া
+study.quantities,dozen,ডজন
+study.quantities,hundred,একশ
+study.quantities,thousand,হাজার
+study.quantities,million,মিলিয়ন
+study.quantities,kilogram,কিলোগ্রাম
+study.quantities,gram,গ্রাম
+study.quantities,liter,লিটার
+study.quantities,meter,মিটার
+study.quantities,kilometer,কিলোমিটার
+study.quantities,centimeter,সেন্টিমিটার
+study.quantities,piece,টুকরা
+study.quantities,bunch,আঁটি
+study.quantities,enough,যথেষ্ট
+study.quantities,more,আরও
+study.quantities,less,কম
+study.calendar,day,দিন
+study.calendar,week,সপ্তাহ
+study.calendar,month,মাস
+study.calendar,year,বছর
+study.calendar,Monday,সোমবার
+study.calendar,Tuesday,মঙ্গলবার
+study.calendar,Wednesday,বুধবার
+study.calendar,Thursday,বৃহস্পতিবার
+study.calendar,Friday,শুক্রবার
+study.calendar,Saturday,শনিবার
+study.calendar,Sunday,রবিবার
+study.calendar,weekend,সপ্তাহান্ত
+study.calendar,January,জানুয়ারি
+study.calendar,February,ফেব্রুয়ারি
+study.calendar,March,মার্চ
+study.calendar,April,এপ্রিল
+study.calendar,May,মে
+study.calendar,June,জুন
+study.calendar,July,জুলাই
+study.calendar,August,আগস্ট
+study.calendar,September,সেপ্টেম্বর
+study.calendar,October,অক্টোবর
+study.calendar,November,নভেম্বর
+study.calendar,December,ডিসেম্বর
+study.calendar,season,ঋতু
+study.calendar,spring,বসন্ত
+study.calendar,summer,গ্রীষ্ম
+study.calendar,autumn,শরৎ
+study.calendar,winter,শীত
+study.calendar,hour,ঘণ্টা
+study.calendar,minute,মিনিট
+study.calendar,second,সেকেন্ড
+study.calendar,noon,দুপুর
+study.calendar,midnight,মধ্যরাত
+study.calendar,calendar,পঞ্জিকা
+study.calendar,day of the month,মাসের তারিখ
+study.calendar,holiday,ছুটি
+study.calendar,Ramadan,রমজান
+study.calendar,Eid,ঈদ
+world.geography,mountain,পাহাড়
+world.geography,hill,টিলা
+world.geography,valley,উপত্যকা
+world.geography,river,নদী
+world.geography,lake,হ্রদ
+world.geography,sea,সাগর
+world.geography,ocean,মহাসাগর
+world.geography,island,দ্বীপ
+world.geography,desert,মরুভূমি
+world.geography,forest,বন
+world.geography,plain,সমভূমি
+world.geography,plateau,মালভূমি
+world.geography,coast,উপকূল
+world.geography,beach,সৈকত
+world.geography,waterfall,জলপ্রপাত
+world.geography,volcano,আগ্নেয়গিরি
+world.geography,cave,গুহা
+world.geography,map,মানচিত্র
+world.geography,continent,মহাদেশ
+world.geography,north,উত্তর
+world.geography,south,দক্ষিণ
+world.geography,east,পূর্ব
+world.geography,west,পশ্চিম
+world.geography,globe,ভূগোলক
+world.water_sea,wave,ঢেউ
+world.water_sea,tide,জোয়ারভাটা
+world.water_sea,salt water,লবণাক্ত পানি
+world.water_sea,fresh water,মিঠা পানি
+world.water_sea,spring,ঝরনা
+world.water_sea,well,কুয়া
+world.water_sea,pond,পুকুর
+world.water_sea,stream,ছোট নদী
+world.water_sea,rain,বৃষ্টি
+world.water_sea,flood,বন্যা
+world.water_sea,dam,বাঁধ
+world.water_sea,bay,উপসাগর
+world.water_sea,harbor,বন্দর
+world.water_sea,boat,নৌকা
+world.water_sea,ship,জাহাজ
+world.water_sea,sail,পাল
+world.water_sea,anchor,নোঙর
+world.water_sea,lighthouse,বাতিঘর
+world.water_sea,shell,ঝিনুক
+world.water_sea,coral,প্রবাল
+world.water_sea,sand,বালু
+world.water_sea,deep,গভীর
+world.water_sea,shallow,অগভীর
+world.water_sea,drop,ফোঁটা
+world.countries,country,দেশ
+world.countries,capital,রাজধানী
+world.countries,flag,পতাকা
+world.countries,border,সীমান্ত
+world.countries,citizen,নাগরিক
+world.countries,nationality,জাতীয়তা
+world.countries,Saudi Arabia,সৌদি আরব
+world.countries,Egypt,মিশর
+world.countries,Jordan,জর্ডান
+world.countries,Syria,সিরিয়া
+world.countries,Iraq,ইরাক
+world.countries,Turkey,তুরস্ক
+world.countries,Iran,ইরান
+world.countries,India,ভারত
+world.countries,Pakistan,পাকিস্তান
+world.countries,Bangladesh,বাংলাদেশ
+world.countries,China,চীন
+world.countries,Japan,জাপান
+world.countries,Indonesia,ইন্দোনেশিয়া
+world.countries,Malaysia,মালয়েশিয়া
+world.countries,Russia,রাশিয়া
+world.countries,Germany,জার্মানি
+world.countries,France,ফ্রান্স
+world.countries,Spain,স্পেন
+world.countries,Italy,ইতালি
+world.countries,United Kingdom,যুক্তরাজ্য
+world.countries,United States,যুক্তরাষ্ট্র
+world.countries,Canada,কানাডা
+world.countries,Brazil,ব্রাজিল
+world.countries,Nigeria,নাইজেরিয়া
+world.countries,Morocco,মরক্কো
+world.countries,Australia,অস্ট্রেলিয়া
+world.plants_trees,tree,গাছ
+world.plants_trees,flower,ফুল
+world.plants_trees,rose,গোলাপ
+world.plants_trees,grass,ঘাস
+world.plants_trees,leaf,পাতা
+world.plants_trees,branch,ডাল
+world.plants_trees,root,শিকড়
+world.plants_trees,seed,বীজ
+world.plants_trees,trunk,কাণ্ড
+world.plants_trees,bush,ঝোপ
+world.plants_trees,palm tree,তালগাছ
+world.plants_trees,olive tree,জলপাই গাছ
+world.plants_trees,oak,ওক গাছ
+world.plants_trees,pine,পাইন গাছ
+world.plants_trees,bamboo,বাঁশ
+world.plants_trees,cactus,ক্যাকটাস
+world.plants_trees,moss,শ্যাওলা
+world.plants_trees,petal,পাপড়ি
+world.plants_trees,fruit tree,ফলের গাছ
+world.plants_trees,mango tree,আমগাছ
+world.plants_trees,banana tree,কলাগাছ
+world.plants_trees,bloom,ফোটা
+world.plants_trees,grow,বেড়ে ওঠা
+world.plants_trees,plant,রোপণ করা
+world.farm,farm,খামার
+world.farm,farmer,কৃষক
+world.farm,field,মাঠ
+world.farm,crop,ফসল
+world.farm,harvest,ফসল তোলা
+world.farm,plow,লাঙল
+world.farm,tractor,ট্রাক্টর
+world.farm,barn,গোলাঘর
+world.farm,irrigation,সেচ
+world.farm,wheat,গম
+world.farm,rice,ধান
+world.farm,corn,ভুট্টা
+world.farm,barley,যব
+world.farm,orchard,ফলের বাগান
+world.farm,greenhouse,গ্রিনহাউস
+world.farm,fertilizer,সার
+world.farm,soil,মাটি
+world.farm,scarecrow,কাকতাড়ুয়া
+world.farm,well water,কুয়ার পানি
+world.farm,hay,শুকনো খড়
+world.farm,sheep,ভেড়া
+world.farm,cow,গরু
+world.farm,goat,ছাগল
+world.farm,chicken,পোষা মুরগি
+world.space,sun,সূর্য
+world.space,moon,চাঁদ
+world.space,star,তারা
+world.space,planet,গ্রহ
+world.space,earth,পৃথিবী
+world.space,Mars,মঙ্গল গ্রহ
+world.space,Jupiter,বৃহস্পতি গ্রহ
+world.space,Saturn,শনি গ্রহ
+world.space,galaxy,ছায়াপথ
+world.space,sky,আকাশ
+world.space,cloud,মেঘ
+world.space,comet,ধূমকেতু
+world.space,rocket,রকেট
+world.space,astronaut,নভোচারী
+world.space,telescope,দূরবীক্ষণ যন্ত্র
+world.space,orbit,কক্ষপথ
+world.space,eclipse,গ্রহণ
+world.space,universe,মহাবিশ্ব
+world.space,satellite,উপগ্রহ
+world.space,space,মহাকাশ
+world.space,light year,আলোকবর্ষ
+world.space,crescent moon,বাঁকা চাঁদ
+world.space,full moon,পূর্ণিমার চাঁদ
+world.space,night sky,রাতের আকাশ
+world.environment,nature,প্রকৃতি
+world.environment,environment,পরিবেশ
+world.environment,pollution,দূষণ
+world.environment,recycling,পুনর্ব্যবহার
+world.environment,waste,বর্জ্য
+world.environment,climate,জলবায়ু
+world.environment,energy saving,জ্বালানি সাশ্রয়
+world.environment,solar energy,সৌরশক্তি
+world.environment,wind energy,বায়ুশক্তি
+world.environment,clean air,বিশুদ্ধ বাতাস
+world.environment,drought,খরা
+world.environment,earthquake,ভূমিকম্প
+world.environment,storm,ঝড়
+world.environment,protect,রক্ষা করা
+world.environment,save water,পানি সাশ্রয়
+world.environment,plastic,প্লাস্টিক
+world.environment,trash can,আবর্জনার ঝুড়ি
+world.environment,reuse,আবার ব্যবহার করা
+world.environment,green,পরিবেশবান্ধব
+world.environment,wildlife,বন্যপ্রাণী
+world.environment,natural resources,প্রাকৃতিক সম্পদ
+world.environment,planet earth,পৃথিবী গ্রহ
+world.environment,temperature rise,তাপমাত্রা বৃদ্ধি
+world.environment,garbage,আবর্জনা
+world.buildings_places,house,বাড়ি
+world.buildings_places,apartment,অ্যাপার্টমেন্ট
+world.buildings_places,building,ভবন
+world.buildings_places,school,প্রাথমিক বিদ্যালয়
+world.buildings_places,hospital,হাসপাতাল
+world.buildings_places,mosque,মসজিদ
+world.buildings_places,library,পাবলিক লাইব্রেরি
+world.buildings_places,bank,ব্যাংক
+world.buildings_places,post office,ডাকঘর
+world.buildings_places,police station,থানা
+world.buildings_places,fire station,দমকল কেন্দ্র
+world.buildings_places,market place,হাটবাজার
+world.buildings_places,park,উদ্যান
+world.buildings_places,museum,জাদুঘর
+world.buildings_places,stadium,স্টেডিয়াম
+world.buildings_places,factory,কারখানা
+world.buildings_places,bakery,মোড়ের বেকারি
+world.buildings_places,pharmacy,পাড়ার ওষুধের দোকান
+world.buildings_places,university,বিশ্ববিদ্যালয় ক্যাম্পাস
+world.buildings_places,bridge,সেতু
+world.buildings_places,tower,মিনার
+world.buildings_places,castle,দুর্গ
+world.buildings_places,village,গ্রাম
+world.buildings_places,city,শহর
+world.buildings_places,street,রাস্তা
+world.vehicles,car,গাড়ি
+world.vehicles,bus,বাস
+world.vehicles,train,ট্রেন
+world.vehicles,airplane,বিমান
+world.vehicles,bicycle,সাইকেল
+world.vehicles,motorcycle,মোটরসাইকেল
+world.vehicles,truck,ট্রাক
+world.vehicles,taxi,ট্যাক্সি
+world.vehicles,tram,ট্রাম
+world.vehicles,metro,মেট্রো
+world.vehicles,helicopter,হেলিকপ্টার
+world.vehicles,ambulance car,অ্যাম্বুলেন্স গাড়ি
+world.vehicles,tractor,কৃষি ট্রাক্টর
+world.vehicles,scooter,স্কুটার
+world.vehicles,rickshaw,রিকশা
+world.vehicles,wheel,চাকা
+world.vehicles,engine,ইঞ্জিন
+world.vehicles,fuel,জ্বালানি
+world.vehicles,tire,টায়ার
+world.vehicles,steering wheel,স্টিয়ারিং
+world.vehicles,seat belt,সিটবেল্ট
+world.vehicles,brake,ব্রেক
+world.vehicles,horn,হর্ন
+world.vehicles,license plate,নম্বর প্লেট
+world.airport,airport,বিমানবন্দর
+world.airport,flight,উড়ান
+world.airport,ticket,টিকিট
+world.airport,boarding pass,বোর্ডিং পাস
+world.airport,luggage,মালপত্র
+world.airport,suitcase,স্যুটকেস
+world.airport,passport control,পাসপোর্ট পরীক্ষা
+world.airport,customs,শুল্ক বিভাগ
+world.airport,gate,গেট
+world.airport,runway,রানওয়ে
+world.airport,pilot,বৈমানিক
+world.airport,passenger,যাত্রী
+world.airport,departure,প্রস্থান
+world.airport,arrival,আগমন
+world.airport,delay,বিলম্ব
+world.airport,check-in,চেক-ইন
+world.airport,window seat,জানালার পাশের আসন
+world.airport,security check,নিরাপত্তা তল্লাশি
+world.airport,visa,ভিসা
+world.airport,baggage claim,মালপত্র সংগ্রহ
+world.airport,take off,আকাশে ওঠা
+world.airport,land,অবতরণ করা
+world.airport,round trip,যাওয়া-আসা
+world.airport,terminal,টার্মিনাল
+world.hotel_tourism,hotel,হোটেল
+world.hotel_tourism,room,হোটেলের কক্ষ
+world.hotel_tourism,reception,অভ্যর্থনা
+world.hotel_tourism,reservation,কক্ষ সংরক্ষণ
+world.hotel_tourism,key card,চাবির কার্ড
+world.hotel_tourism,breakfast included,নাস্তাসহ
+world.hotel_tourism,tourist,পর্যটক
+world.hotel_tourism,guide,গাইড
+world.hotel_tourism,tour,ভ্রমণ দল
+world.hotel_tourism,souvenir,স্মারক
+world.hotel_tourism,postcard,পোস্টকার্ড
+world.hotel_tourism,sightseeing,দর্শনীয় স্থান
+world.hotel_tourism,camera,ভ্রমণের ক্যামেরা
+world.hotel_tourism,map,শহরের মানচিত্র
+world.hotel_tourism,vacation,ছুটির ভ্রমণ
+world.hotel_tourism,check out,হোটেল ছাড়া
+world.hotel_tourism,room for one,একজনের কক্ষ
+world.hotel_tourism,double room,দুজনের কক্ষ
+world.hotel_tourism,towel service,তোয়ালে সেবা
+world.hotel_tourism,elevator,লিফট
+world.hotel_tourism,view,দৃশ্য
+world.hotel_tourism,ancient site,প্রাচীন স্থান
+world.hotel_tourism,travel bag,ভ্রমণের ব্যাগ
+world.sports_fitness,exercise,ব্যায়াম
+world.sports_fitness,run,দৌড়ানো
+world.sports_fitness,walk,হাঁটা
+world.sports_fitness,stretch,শরীর টান করা
+world.sports_fitness,push-up,পুশ-আপ
+world.sports_fitness,sit-up,সিট-আপ
+world.sports_fitness,yoga,যোগব্যায়াম
+world.sports_fitness,gym,ব্যায়ামাগার
+world.sports_fitness,coach,প্রশিক্ষক
+world.sports_fitness,team sport,দলগত খেলা
+world.sports_fitness,match,ম্যাচ
+world.sports_fitness,goal,গোল
+world.sports_fitness,referee,রেফারি
+world.sports_fitness,winner,বিজয়ী
+world.sports_fitness,loser,পরাজিত
+world.sports_fitness,medal,পদক
+world.sports_fitness,tennis,টেনিস
+world.sports_fitness,basketball,বাস্কেটবল
+world.sports_fitness,volleyball,ভলিবল
+world.sports_fitness,wrestling,কুস্তি
+world.sports_fitness,archery,তীরন্দাজি
+world.sports_fitness,jogging,ধীর দৌড়
+world.sports_fitness,sweat,ঘাম
+world.sports_fitness,warm up,শরীর গরম করা
+world.sports_fitness,fit,সুঠাম
+world.professions,doctor,ডাক্তার
+world.professions,teacher,শিক্ষক
+world.professions,engineer,প্রকৌশলী
+world.professions,farmer,চাষি
+world.professions,driver,চালক
+world.professions,pilot,পাইলট
+world.professions,nurse,সেবিকা
+world.professions,lawyer,আইনজীবী
+world.professions,judge,বিচারক
+world.professions,police officer,পুলিশ
+world.professions,firefighter,দমকলকর্মী
+world.professions,baker,রুটিওয়ালা
+world.professions,tailor,দর্জি
+world.professions,carpenter,কাঠমিস্ত্রি
+world.professions,plumber,নলমিস্ত্রি
+world.professions,electrician,বিদ্যুৎমিস্ত্রি
+world.professions,mechanic,মেকানিক
+world.professions,cook,পাচক
+world.professions,shopkeeper,দোকানদার
+world.professions,accountant,হিসাবরক্ষক
+world.professions,programmer,প্রোগ্রামার
+world.professions,writer,লেখক
+world.professions,artist,শিল্পী
+world.professions,scientist,বিজ্ঞানী
+world.professions,pharmacist,ফার্মাসিস্ট
+world.workplace_tools,computer desk,কম্পিউটারের টেবিল
+world.workplace_tools,stapler,স্ট্যাপলার
+world.workplace_tools,scissors,কাঁচি
+world.workplace_tools,ruler,স্কেল
+world.workplace_tools,pencil,পেনসিল
+world.workplace_tools,eraser,রাবার
+world.workplace_tools,marker,মার্কার
+world.workplace_tools,notepad,নোটখাতা
+world.workplace_tools,calculator,ক্যালকুলেটর
+world.workplace_tools,whiteboard,সাদা বোর্ড
+world.workplace_tools,projector,প্রজেক্টর
+world.workplace_tools,photocopier,ফটোকপি মেশিন
+world.workplace_tools,paper clip,পেপার ক্লিপ
+world.workplace_tools,helmet,হেলমেট
+world.workplace_tools,gloves,দস্তানা
+world.workplace_tools,safety glasses,সুরক্ষা চশমা
+world.workplace_tools,uniform,পোশাক
+world.workplace_tools,badge,নামফলক
+world.workplace_tools,forklift,ফর্কলিফট
+world.workplace_tools,crane,ক্রেন
+world.workplace_tools,bulldozer,বুলডোজার
+world.workplace_tools,wheelbarrow,ঠেলাগাড়ি
+world.workplace_tools,workbench,কাজের টেবিল
+world.safety,danger,বিপদ
+world.safety,safe,নিরাপদ
+world.safety,careful,সতর্ক থাকা
+world.safety,fire,আগুন
+world.safety,fire extinguisher,অগ্নিনির্বাপক যন্ত্র
+world.safety,emergency exit,জরুরি বহির্গমন
+world.safety,help,জরুরি সাহায্য
+world.safety,police,পুলিশ বাহিনী
+world.safety,warning,সতর্কবার্তা
+world.safety,alarm,অ্যালার্ম
+world.safety,first aid kit,প্রাথমিক চিকিৎসার বাক্স
+world.safety,seat belt safety,গাড়ির সিটবেল্ট
+world.safety,helmet safety,নিরাপত্তা হেলমেট
+world.safety,crosswalk,জেব্রা ক্রসিং
+world.safety,traffic light,ট্রাফিক বাতি
+world.safety,red light,লাল বাতি
+world.safety,green light,সবুজ বাতি
+world.safety,speed limit,গতিসীমা
+world.safety,accident,দুর্ঘটনা
+world.safety,lost,হারিয়ে যাওয়া
+world.safety,slippery,পিচ্ছিল
+world.safety,do not touch,ছোঁবেন না
+world.safety,no entry,প্রবেশ নিষেধ
+world.safety,careful driving,সাবধানে গাড়ি চালানো
+world.directions,left,বাম
+world.directions,right,ডান
+world.directions,straight,সোজা
+world.directions,up,উপর
+world.directions,down,নিচ
+world.directions,here,এই জায়গা
+world.directions,there,ওই জায়গা
+world.directions,far,দূরে
+world.directions,near,নিকটে
+world.directions,corner,কোণ
+world.directions,intersection,চৌরাস্তা
+world.directions,turn left,বামে মোড় নেওয়া
+world.directions,turn right,ডানে মোড় নেওয়া
+world.directions,go straight,সোজা যাওয়া
+world.directions,opposite,বিপরীত দিক
+world.directions,beside,পাশাপাশি
+world.directions,middle,মাঝ
+world.directions,where is,কোথায়
+world.directions,distance,দূরত্ব
+world.directions,address,বাসার ঠিকানা
+world.directions,road sign,সড়কের চিহ্ন
+world.directions,map reading,মানচিত্র পড়া
+world.directions,lost way,পথ হারানো
+world.directions,route,পথ
+world.shapes_sizes,round,গোল
+world.shapes_sizes,square shape,চতুষ্কোণ আকার
+world.shapes_sizes,triangle shape,ত্রিকোণ আকার
+world.shapes_sizes,oval,ডিম্বাকার
+world.shapes_sizes,star shape,তারা আকৃতির
+world.shapes_sizes,straight line,সরল রেখা
+world.shapes_sizes,curve,বক্ররেখা
+world.shapes_sizes,big,বড়
+world.shapes_sizes,small,ছোট
+world.shapes_sizes,huge,বিশাল
+world.shapes_sizes,tiny,অতি ক্ষুদ্র
+world.shapes_sizes,wide,চওড়া
+world.shapes_sizes,narrow,সরু
+world.shapes_sizes,long,দীর্ঘ
+world.shapes_sizes,thick,মোটা
+world.shapes_sizes,thin layer,পাতলা
+world.shapes_sizes,flat,সমতল
+world.shapes_sizes,deep hole,গভীর গর্ত
+world.shapes_sizes,pattern,নকশা
+world.shapes_sizes,striped,ডোরাকাটা
+world.shapes_sizes,dotted,ফোঁটাযুক্ত
+world.shapes_sizes,size,জিনিসের মাপ
+world.shapes_sizes,shape,আকৃতি
+world.shapes_sizes,corner point,কোণবিন্দু
+world.materials,wood,কাঠ
+world.materials,metal,ধাতু
+world.materials,iron metal,লোহা
+world.materials,steel,ইস্পাত
+world.materials,gold,সোনা
+world.materials,silver,রুপা
+world.materials,copper,তামা
+world.materials,aluminum,অ্যালুমিনিয়াম
+world.materials,glass material,কাচ
+world.materials,plastic material,প্লাস্টিক
+world.materials,rubber,রাবার
+world.materials,leather,চামড়া
+world.materials,cotton fabric,সুতির কাপড়
+world.materials,wool,পশম
+world.materials,silk,রেশম
+world.materials,paper material,কাগজ
+world.materials,cardboard,পিচবোর্ড
+world.materials,stone,পাথর
+world.materials,brick,ইট
+world.materials,cement,সিমেন্ট
+world.materials,clay,কাদামাটি
+world.materials,concrete,কংক্রিট
+world.materials,marble,মার্বেল পাথর
+world.materials,ceramic,সিরামিক
+world.wild_animals,lion,সিংহ
+world.wild_animals,tiger,বাঘ
+world.wild_animals,elephant,হাতি
+world.wild_animals,bear,ভালুক
+world.wild_animals,wolf,নেকড়ে
+world.wild_animals,fox,শেয়াল
+world.wild_animals,deer,হরিণ
+world.wild_animals,monkey,বানর
+world.wild_animals,giraffe,জিরাফ
+world.wild_animals,zebra,জেব্রা
+world.wild_animals,camel,উট
+world.wild_animals,leopard,চিতাবাঘ
+world.wild_animals,rhinoceros,গণ্ডার
+world.wild_animals,hippopotamus,জলহস্তী
+world.wild_animals,crocodile,কুমির
+world.wild_animals,snake,সাপ
+world.wild_animals,turtle,কচ্ছপ
+world.wild_animals,rabbit,খরগোশ
+world.wild_animals,squirrel,কাঠবিড়ালি
+world.wild_animals,jackal,গিদর
+world.wild_animals,kangaroo,ক্যাঙ্গারু
+world.wild_animals,panda,পান্ডা
+world.wild_animals,gazelle,গ্যাজেল হরিণ
+world.farm_pets,cat,বিড়াল
+world.farm_pets,dog,কুকুর
+world.farm_pets,horse,ঘোড়া
+world.farm_pets,donkey,গাধা
+world.farm_pets,cow farm,খামারের গরু
+world.farm_pets,buffalo,মহিষ
+world.farm_pets,goat farm,খামারের ছাগল
+world.farm_pets,sheep farm,খামারের ভেড়া
+world.farm_pets,rooster,মোরগ
+world.farm_pets,duck,হাঁস
+world.farm_pets,goose,রাজহাঁস
+world.farm_pets,pigeon,কবুতর
+world.farm_pets,parrot,টিয়া
+world.farm_pets,fish pet,শখের মাছ
+world.farm_pets,hamster,হ্যামস্টার
+world.farm_pets,kitten,বিড়ালছানা
+world.farm_pets,puppy,কুকুরছানা
+world.farm_pets,calf,বাছুর
+world.farm_pets,lamb animal,মেষশাবক
+world.farm_pets,pet food,পোষা প্রাণীর খাবার
+world.farm_pets,pet,পোষা প্রাণী
+world.farm_pets,cage,খাঁচা
+world.farm_pets,leash,গলার বন্ধনী
+world.birds_insects,bird,পাখি
+world.birds_insects,eagle,ঈগল
+world.birds_insects,owl,পেঁচা
+world.birds_insects,sparrow,চড়ুই
+world.birds_insects,crow,কাক
+world.birds_insects,falcon,বাজপাখি
+world.birds_insects,peacock,ময়ূর
+world.birds_insects,swan,রাজহংস
+world.birds_insects,ostrich,উটপাখি
+world.birds_insects,penguin,পেঙ্গুইন
+world.birds_insects,bee,মৌমাছি
+world.birds_insects,butterfly,প্রজাপতি
+world.birds_insects,ant,পিঁপড়া
+world.birds_insects,fly,মাছি
+world.birds_insects,mosquito,মশা
+world.birds_insects,spider,মাকড়সা
+world.birds_insects,beetle,গোবরে পোকা
+world.birds_insects,grasshopper,ঘাসফড়িং
+world.birds_insects,dragonfly,ফড়িং
+world.birds_insects,ladybug,লেডিবাগ
+world.birds_insects,wing,ডানা
+world.birds_insects,nest,বাসা
+world.birds_insects,feather,পালক
+world.birds_insects,beehive,মৌচাক
+world.sea_life,fish,মাছ প্রাণী
+world.sea_life,whale,তিমি
+world.sea_life,dolphin,ডলফিন
+world.sea_life,shark,হাঙর
+world.sea_life,octopus,অক্টোপাস
+world.sea_life,jellyfish,জেলিফিশ
+world.sea_life,starfish,তারামাছ
+world.sea_life,seahorse,সামুদ্রিক ঘোড়া
+world.sea_life,crab animal,সামুদ্রিক কাঁকড়া
+world.sea_life,lobster,গলদা চিংড়ি
+world.sea_life,seal,সিলমাছ
+world.sea_life,turtle sea,সামুদ্রিক কচ্ছপ
+world.sea_life,clam,খাওয়ার ঝিনুক
+world.sea_life,seaweed,সামুদ্রিক শৈবাল
+world.sea_life,fin,পাখনা
+world.sea_life,scales,আঁশ
+world.sea_life,gills,কানকো
+world.sea_life,school of fish,মাছের ঝাঁক
+life.body_health,skin,ত্বক
+life.body_health,lip,ঠোঁট
+life.body_health,forehead,কপাল
+life.body_health,eyebrow,ভুরু
+life.body_health,eyelash,চোখের পাপড়ি
+life.body_health,palm,হাতের তালু
+life.body_health,fist,মুষ্টি
+life.body_health,thumb,বুড়ো আঙুল
+life.body_health,nail,হাতের নখ
+life.body_health,wrist,কবজি
+life.body_health,ankle,গোড়ালি
+life.body_health,toe,পায়ের আঙুল
+life.body_health,waist,কোমর
+life.body_health,throat,গলা
+life.body_health,lung,ফুসফুস
+life.body_health,kidney,বৃক্ক
+life.body_health,spine,মেরুদণ্ড
+life.body_health,vein,শিরা
+life.body_health,tear,চোখের জল
+life.body_health,voice,কণ্ঠস্বর
+life.relationships,man,পুরুষ
+life.relationships,woman,নারী
+life.relationships,boy,ছেলে
+life.relationships,girl,মেয়ে
+life.relationships,baby,শিশু
+life.relationships,child,বাচ্চা
+life.relationships,adult,প্রাপ্তবয়স্ক
+life.relationships,elder,প্রবীণ
+life.relationships,people,মানুষজন
+life.relationships,person,ব্যক্তি
+life.relationships,family,পরিবার
+life.relationships,parents,বাবা-মা
+life.relationships,brother-in-law,ভগ্নিপতি
+life.relationships,orphan,এতিম
+life.relationships,widow,বিধবা
+life.relationships,leader,নেতা
+life.relationships,member,সদস্য
+life.relationships,group,গোষ্ঠী
+life.relationships,crowd,ভিড়
+life.relationships,pair of friends,দুই বন্ধু
+study.verbs_daily,give,দেওয়া
+study.verbs_daily,take,নেওয়া
+study.verbs_daily,make,বানানো
+study.verbs_daily,say,বলা
+study.verbs_daily,tell,গল্প বলা
+study.verbs_daily,sit,বসা
+study.verbs_daily,stand,দাঁড়ানো
+study.verbs_daily,live,বাস করা
+study.verbs_daily,find,খুঁজে পাওয়া
+study.verbs_daily,lose,হারানো
+study.verbs_daily,keep,রেখে দেওয়া
+study.verbs_daily,bring,নিয়ে আসা
+study.verbs_daily,show,দেখানো
+study.verbs_daily,call,ডাকা
+study.verbs_daily,try,চেষ্টা করা
+study.verbs_daily,use,ব্যবহার করা
+study.verbs_daily,change,বদলানো
+study.verbs_daily,build,নির্মাণ করা
+study.verbs_daily,break,ভাঙা
+study.verbs_daily,fix,সারানো
+study.verbs_daily,cut,কাটা
+study.verbs_daily,wash,ধোয়া
+study.verbs_daily,cook meal,খাবার তৈরি করা
+study.verbs_daily,eat,খাওয়া
+study.verbs_daily,drink,পান করা
+study.verbs_daily,sleep,ঘুমানো
+study.verbs_daily,wake up,জেগে ওঠা
+study.verbs_daily,wear,পরা
+study.verbs_daily,open,খোলা
+study.verbs_daily,close,বন্ধ করা
+study.verbs_daily,buy,কেনাকাটা করা
+study.verbs_daily,pay for,মূল্য পরিশোধ করা
+study.verbs_daily,meet,সাক্ষাৎ করা
+study.verbs_daily,visit,দেখা করতে যাওয়া
+study.verbs_daily,invite,আমন্ত্রণ জানানো
+study.verbs_daily,thank,ধন্যবাদ জানানো
+study.verbs_daily,love,ভালোবাসা
+study.verbs_daily,smile,মৃদু হাসা
+study.verbs_daily,cry,কাঁদা
+study.verbs_daily,shout,চিৎকার করা
+study.verbs_daily,whisper,ফিসফিস করা
+study.verbs_daily,teach,শেখানো
+study.verbs_daily,count,গোনা
+study.verbs_daily,draw,নকশা আঁকা
+study.verbs_daily,sweep,ঝাড়ু দেওয়া
+study.verbs_daily,pray,নামাজ পড়া
+study.verbs_daily,rest,বিশ্রাম নেওয়া
+study.verbs_daily,born,জন্মেছে এমন
+study.verbs_daily,grow up,বড় হওয়া
+study.verbs_daily,die,মারা যাওয়া
+life.produce,grape,আঙুর
+life.produce,apple,আপেল
+life.produce,banana,কলা
+life.produce,mango,আম
+life.produce,watermelon,তরমুজ
+life.produce,melon,খরমুজ
+life.produce,pear,নাশপাতি
+life.produce,peach,পীচ
+life.produce,plum,আলুবোখারা
+life.produce,fig,ডুমুর
+life.produce,pomegranate,ডালিম
+life.produce,strawberry,স্ট্রবেরি
+life.produce,guava,পেয়ারা
+life.produce,papaya,পেঁপে
+life.produce,tomato,টমেটো
+life.produce,potato,আলু
+life.produce,eggplant,বেগুন
+life.produce,cauliflower,ফুলকপি
+life.produce,cabbage,বাঁধাকপি
+life.produce,peas,মটরশুঁটি
+life.produce,beans,শিম
+life.produce,okra,ঢেঁড়স
+life.produce,radish,মুলা
+life.produce,beetroot,বিট
+life.produce,pumpkin,কুমড়া
+life.produce,lettuce,লেটুস
+life.produce,coriander,ধনেপাতা
+life.produce,parsley,পার্সলে
+life.produce,mint,পুদিনা
+life.produce,green chili,কাঁচা মরিচ
+life.spices_grains,oil,তেল
+life.spices_grains,salt,লবণ
+life.spices_grains,black pepper,গোলমরিচ
+life.spices_grains,cumin,জিরা
+life.spices_grains,turmeric,হলুদ
+life.spices_grains,cinnamon,দারুচিনি
+life.spices_grains,cardamom,এলাচ
+life.spices_grains,clove,লবঙ্গ
+life.spices_grains,vinegar,সিরকা
+life.spices_grains,lentils,মসুর ডাল
+life.spices_grains,chickpeas,ছোলা
+life.spices_grains,oats,ওটস
+life.spices_grains,semolina,সুজি
+life.spices_grains,yeast,ইস্ট
+life.spices_grains,baking powder,বেকিং পাউডার
+life.spices_grains,sesame,তিল
+life.spices_grains,saffron spice,জাফরান
+life.spices_grains,ginger root,আদা
+life.spices_grains,garlic clove,রসুনের কোয়া
+life.spices_grains,cooking oil,রান্নার তেল
+life.clothing,shirt,শার্ট
+life.clothing,trousers,প্যান্ট
+life.clothing,dress,জামা
+life.clothing,skirt,স্কার্ট
+life.clothing,coat,কোট
+life.clothing,sweater,সোয়েটার
+life.clothing,belt,বেল্ট
+life.clothing,socks,মোজা
+life.clothing,shoes,জুতা
+life.clothing,sandals,স্যান্ডেল
+life.clothing,boots,বুট
+life.clothing,pocket,পকেট
+life.clothing,button,বোতাম
+life.clothing,zipper,চেইন
+life.clothing,sleeve,জামার হাতা
+life.clothing,collar,কলার
+life.clothing,pajamas,পাজামা
+life.clothing,traditional dress,ঐতিহ্যবাহী পোশাক
+life.clothing,headscarf,ওড়না
+life.clothing,turban,পাগড়ি
+life.clothing,cap,ক্যাপ
+life.clothing,raincoat,বর্ষাতি
+life.clothing,gloves clothing,শীতের দস্তানা
+life.clothing,umbrella,ছাতা
+life.clothing,uniform clothing,কাজের পোশাক
+home.furniture,sofa bed,সোফা বিছানা
+home.furniture,bunk bed,দোতলা খাট
+home.furniture,dressing table,প্রসাধনী টেবিল
+home.furniture,wall shelf,দেয়ালের তাক
+home.furniture,office chair,অফিসের চেয়ার
+home.furniture,folding chair,ভাঁজ করা চেয়ার
+home.furniture,chest,সিন্দুক
+home.furniture,screen divider,ঘর বিভাজক
+home.house_rooms,dining room,খাবার ঘর
+home.house_rooms,children's room,শিশুদের ঘর
+home.house_rooms,prayer room,নামাজের ঘর
+home.house_rooms,terrace,খোলা ছাদ
+home.house_rooms,porch,সামনের বারান্দা
+home.house_rooms,courtyard,ভিতরের উঠান
+home.house_rooms,pantry,খাবারের ভাঁড়ার
+home.house_rooms,stairs,সিঁড়ির ধাপ
+home.house_rooms,chimney,চিমনি
+home.house_rooms,fence,বেড়া
+home.tools_repair,paint,রং
+home.tools_repair,paint roller,রং করার রোলার
+home.tools_repair,wire,ধাতব তার
+home.tools_repair,pipe,নল
+home.tools_repair,tap,কল
+home.tools_repair,leak,চুইয়ে পড়া
+home.tools_repair,crack,ফাটল
+home.tools_repair,hole,গর্ত
+home.tools_repair,tool,যন্ত্র
+home.tools_repair,measure,মাপা
+home.tools_repair,tighten,শক্ত করা
+home.tools_repair,loosen,ঢিলা করা
+home.tools_repair,paint wall,দেয়ালে রং করা
+home.electronics,earphones,ইয়ারফোন
+home.electronics,microphone,মাইক্রোফোন
+home.electronics,webcam,ওয়েবক্যাম
+home.electronics,hard drive,হার্ড ড্রাইভ
+home.electronics,wifi,ওয়াইফাই
+home.electronics,bluetooth,ব্লুটুথ
+home.electronics,touch screen,টাচ স্ক্রিন
+home.electronics,fan,পাখা
+home.electronics,air conditioner,এয়ার কন্ডিশনার
+home.electronics,heater,হিটার
+home.electronics,refrigerator,ফ্রিজ
+home.electronics,microwave,মাইক্রোওয়েভ
+home.electronics,vacuum cleaner,ভ্যাকুয়াম ক্লিনার
+home.electronics,water heater,গিজার
+home.electronics,electric kettle,বৈদ্যুতিক কেটলি
+home.electronics,remote battery,রিমোটের ব্যাটারি
+home.electronics,power cut,বিদ্যুৎ চলে যাওয়া
+home.electronics,turn on,চালু করা
+home.electronics,turn off,নিভিয়ে দেওয়া
+home.electronics,charge,চার্জ দেওয়া
+home.electronics,plug in,প্লাগ লাগানো
+life.drinks,cup of tea,এক কাপ চা
+life.drinks,cup of water,এক গ্লাস পানি
+life.drinks,glass,গ্লাস
+life.drinks,bottle,বোতল
+life.drinks,jug,জগ
+life.drinks,straw,স্ট্র
+life.drinks,sugar in tea,চায়ে চিনি
+life.drinks,black tea,কালো চা
+life.drinks,spiced tea,মশলা চা
+life.drinks,sweet drink,মিষ্টি পানীয়
+life.drinks,sip,চুমুক
+life.drinks,quench thirst,তৃষ্ণা মেটানো
+life.drinks,pour water,পানি ঢালা
+life.drinks,boiled water,ফোটানো পানি
+life.dairy_bakery,paneer,প্যানির
+life.dairy_bakery,naan,নান রুটি
+life.dairy_bakery,roti,চাপাটি
+life.dairy_bakery,paratha,পরোটা
+life.dairy_bakery,sandwich,স্যান্ডউইচ
+life.dairy_bakery,pizza,পিৎজা
+life.dairy_bakery,cereal,সিরিয়াল
+life.dairy_bakery,omelette,অমলেট
+life.dairy_bakery,boiled egg,সেদ্ধ ডিম
+life.dairy_bakery,fried egg,ভাজা ডিম
+life.dairy_bakery,whipped cream,ফেটানো ক্রিম
+life.dairy_bakery,loaf,আস্ত রুটি
+life.dairy_bakery,crumb,রুটির গুঁড়া
+life.dairy_bakery,crust,রুটির খোসা
+life.meat_fish,rice and chicken,মুরগির পোলাও
+life.meat_fish,fish curry,মাছের ঝোল
+life.meat_fish,chicken breast,মুরগির বুকের মাংস
+life.meat_fish,goat meat,ছাগলের মাংস
+life.meat_fish,sausage,সসেজ
+life.meat_fish,fresh meat,তাজা মাংস
+life.meat_fish,fishing net,মাছ ধরার জাল
+life.meat_fish,fishbone,মাছের কাঁটা
+life.meat_fish,egg,ডিম
+life.restaurant,waitress,নারী ওয়েটার
+life.restaurant,buffet,বুফে
+life.restaurant,fast food,ফাস্ট ফুড
+life.restaurant,café,ক্যাফে
+life.restaurant,canteen,ক্যান্টিন
+life.restaurant,sweet dish,মিষ্টি খাবার
+life.restaurant,spicy food,ঝাল খাবার
+life.restaurant,not spicy,ঝাল ছাড়া
+life.restaurant,water please,পানি দিন
+life.restaurant,the bill please,বিলটা দিন
+life.restaurant,enjoy your meal,ভালোভাবে খান
+life.restaurant,I am vegetarian,আমি নিরামিষভোজী
+life.restaurant,salt shaker,লবণদানি
+life.restaurant,tray,ট্রে
+life.personal_care,shaving,দাড়ি কামানো
+life.personal_care,brushing teeth,দাঁত মাজা
+life.personal_care,washing hair,চুল ধোয়া
+life.personal_care,trimming nails,নখ কাটা
+life.personal_care,combing hair,চুল আঁচড়ানো
+life.personal_care,ablution,অজু
+life.personal_care,bathroom mirror,বাথরুমের আয়না
+life.personal_care,bath towel,গোসলের তোয়ালে
+life.personal_care,hair dryer,হেয়ার ড্রায়ার
+life.personal_care,cream,ক্রিম
+life.personal_care,henna,মেহেদি
+life.personal_care,kohl,কাজল
+life.personal_care,oil massage,তেল মালিশ
+life.medical,sick,অসুস্থ
+life.medical,sore throat,গলাব্যথা
+life.medical,runny nose,নাক দিয়ে পানি পড়া
+life.medical,sneeze,হাঁচি দেওয়া
+life.medical,dizzy,মাথা ঘোরা
+life.medical,vomit,বমি করা
+life.medical,diarrhea,ডায়রিয়া
+life.medical,rash,ফুসকুড়ি
+life.medical,swelling,ফোলা
+life.medical,X-ray,এক্স-রে
+life.medical,vaccination,টিকা
+life.medical,eye drops,চোখের ড্রপ
+life.medical,cough syrup,কাশির সিরাপ
+life.medical,painkiller,ব্যথানাশক
+life.medical,ointment,মলম
+life.medical,wheelchair,হুইলচেয়ার
+life.medical,crutches,ক্রাচ
+life.medical,health,স্বাস্থ্য
+life.medical,rest,শরীরের বিশ্রাম
+life.shopping,bargain,দরদাম করা
+life.shopping,sale,বিশেষ ছাড়
+life.shopping,brand,ব্র্যান্ড
+life.shopping,label,লেবেল
+life.shopping,fresh,টাটকা
+life.shopping,packet,প্যাকেট
+life.shopping,weigh,ওজন করা
+life.shopping,scale shop,দোকানের দাঁড়িপাল্লা
+life.shopping,try on,গায়ে দিয়ে দেখা
+life.shopping,fitting room,পোশাক বদলের কক্ষ
+life.shopping,return,ফেরত দেওয়া
+life.shopping,refund,টাকা ফেরত
+life.shopping,online shopping,অনলাইনে কেনাকাটা
+life.shopping,delivery,সরবরাহ
+life.shopping,order online,অনলাইনে অর্ডার করা
+life.shopping,shopping mall,শপিং মল
+life.shopping,grocery store,মুদি দোকান
+life.hobbies,reading books,বই পড়া
+life.hobbies,painting pictures,ছবি আঁকার কাজ
+life.hobbies,taking photos,ছবি তোলা
+life.hobbies,growing plants,গাছ লাগানো
+life.hobbies,bird watching,পাখি দেখা
+life.hobbies,walking in the park,পার্কে হাঁটা
+life.hobbies,board game,বোর্ড গেম
+life.hobbies,carrom,ক্যারম
+life.hobbies,ludo,লুডু
+life.hobbies,jigsaw,ছবির ধাঁধা
+life.hobbies,embroidery,সূচিকর্ম
+life.hobbies,pottery,মৃৎশিল্প
+life.hobbies,woodwork,কাঠের কাজ
+life.hobbies,storytelling,গল্প বলার শখ
+life.hobbies,learning languages,ভাষা শেখা
+life.hobbies,memorizing,মুখস্থকরণ
+life.hobbies,exploring,অন্বেষণ
