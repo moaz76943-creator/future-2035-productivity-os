@@ -25,6 +25,7 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.dirname(HERE))
+import concepts  # noqa: E402
 import gloss  # noqa: E402
 import levels  # noqa: E402
 import promote  # noqa: E402
@@ -34,10 +35,7 @@ import stats  # noqa: E402
 from router import NoModelAvailable, Router  # noqa: E402
 
 FORBIDDEN = {'he', 'iw', 'syr'}
-RULES = ('Family-friendly app for children and adults that follows Islamic guidelines: no alcohol, pork, '
-         'gambling, music or instruments, romance or dating, rude or vulgar words, words with a bad second '
-         'meaning, violence or weapons, religious symbols of any faith, magic, horoscopes or revealing '
-         'clothes. If in any doubt, leave it out.')
+RULES = rules.POLICY
 
 
 def load(path, default):
@@ -45,8 +43,6 @@ def load(path, default):
         return json.load(open(path, encoding='utf-8'))
     except (OSError, ValueError):
         return default
-
-TARGET = levels.max_per_branch()
 
 
 _BY_AR = {}
@@ -103,31 +99,6 @@ class Agent:
                         seeds.setdefault(lang, {})[(key, ar)] = (word, (row.get('pron') or '').strip())
         return seeds
 
-    def import_seed_concepts(self):
-        """English seed rows become concepts (shard 0); each keeps its Arabic meaning."""
-        added = 0
-        for (key, ar), (word, _) in sorted(self.seeds.get('en', {}).items()):
-            cat, _, sub = key.partition('.')
-            if sub not in self.catalog.get(cat, {}).get('subs', {}):
-                continue
-            have = self.concepts.setdefault(key, {})
-            if any(c.get('ar') == ar or c['en'].lower() == word.lower() for c in have.values()):
-                continue
-            cid = re.sub(r'[^a-z0-9]+', '_', word.lower()).strip('_')[:30] or 'w'
-            if not cid[0].isalpha() or len(cid) < 2:
-                cid = 'w_' + cid
-            while cid in have:
-                cid += '_'
-            item = {'en': word, 'note': '', 'emoji': '', 'ar': ar}
-            if rules.concept_problem(cid, item):
-                self.log(f'- seed {key} {word}: refused by rules')
-                continue
-            have[cid] = item
-            added += 1
-        if added:
-            save(self.concepts_path, self.concepts)
-            self.log(f'- imported {added} words from the user\'s lists')
-
     def in_tree(self, key):
         cat, _, sub = key.partition('.')
         return sub in self.catalog.get(cat, {}).get('subs', {})
@@ -160,45 +131,6 @@ class Agent:
         text, label = self.router.ask(system, prompt, lambda t: None if as_json(t) is not None else 'not JSON',
                                       avoid=avoid)
         return as_json(text), label
-
-    # ---- 1. English concepts (shard 0) ----------------------------------------------
-    def fill_concepts(self, max_branches=40):
-        done = 0
-        for cat, c, sub, title, key in levels.ordered_branches(self.catalog):
-            have = self.concepts.setdefault(key, {})
-            if len(have) >= TARGET or done >= max_branches or time.time() > self.concept_until:
-                continue
-            done += 1
-            band = levels.band_hint(len(have), TARGET)
-            prompt = (f'Topic: {c["en"]} > {title} (level: {band})\nAlready listed (do not repeat): '
-                      f'{", ".join(v["en"] for v in have.values()) or "none"}\n'
-                          f'Give {min(30, TARGET - len(have))} more common words for this topic.')
-            system = ('You build vocabulary lists for a language-learning app. ' + RULES +
-                      ' Each item: plain English word (no article), a short note that fixes the sense, '
-                      'and one emoji only for objects, food, plants, weather or places ("" for anything '
-                      'showing a person, body part or animal). Answer JSON '
-                      '{"items":[{"id":"snake_case","en":"...","note":"...","emoji":""}]}')
-            out, label = self.ask(system, prompt)
-            new = {}
-            for it in (out or {}).get('items', [])[:TARGET]:
-                cid = str(it.get('id', '')).strip()
-                item = {'en': str(it.get('en', '')).strip(), 'note': str(it.get('note', '')).strip()[:60],
-                        'emoji': str(it.get('emoji', '')).strip()}
-                if cid in have or any(v['en'].lower() == item['en'].lower() for v in have.values()):
-                    continue
-                if not rules.concept_problem(cid, item):
-                    new[cid] = item
-            bad = self.critic(f'English vocabulary for "{c["en"]} > {title}". {RULES} Flag ids that '
-                              'break a rule, are not common words for this topic, or whose emoji does not '
-                              'match or shows a person, body part or animal.', new, label)
-            if bad is None:
-                self.log(f'- concepts {key}: no independent critic, kept for later')
-                continue
-            for cid in new:
-                if cid not in bad:
-                    have[cid] = new[cid]
-            save(self.concepts_path, self.concepts)
-            self.log(f'- concepts {key}: +{len(new) - len(bad & set(new))} (critic dropped {len(bad & set(new))})')
 
     def critic(self, task, items, drafted_by):
         """Returns the set of flagged ids, or None when no other provider answered."""
@@ -375,8 +307,8 @@ class Agent:
         self.log(f'  shard {self.shard}/{self.shards} start, {len(self.router.providers)} providers')
         try:
             if self.shard == 0:
-                self.import_seed_concepts()
-                self.fill_concepts()
+                concepts.import_seed(self)
+                concepts.fill(self)
                 if time.time() < self.concept_until:
                     promote.run(self)
                 self.english()
