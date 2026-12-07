@@ -2043,6 +2043,11 @@
    "en": "active",
    "note": ""
   },
+  "ambitious": {
+   "emoji": "",
+   "en": "ambitious",
+   "note": "eager to achieve worthwhile and lawful goals"
+  },
   "aunt": {
    "ar": "عمة أو خالة",
    "emoji": "",
@@ -2079,6 +2084,31 @@
    "en": "child",
    "note": ""
   },
+  "compassionate": {
+   "emoji": "",
+   "en": "compassionate",
+   "note": "moved by others' hardship and eager to help"
+  },
+  "considerate": {
+   "emoji": "",
+   "en": "considerate",
+   "note": "thoughtful of others' needs and feelings"
+  },
+  "content": {
+   "emoji": "",
+   "en": "content",
+   "note": "satisfied with what one has"
+  },
+  "cooperative": {
+   "emoji": "",
+   "en": "cooperative",
+   "note": "working willingly with others toward a common goal"
+  },
+  "courteous": {
+   "emoji": "",
+   "en": "courteous",
+   "note": "polite and respectful in behavior"
+  },
   "cousin": {
    "ar": "ابن العم",
    "emoji": "",
@@ -2103,6 +2133,26 @@
    "en": "daughter",
    "note": ""
   },
+  "devoted": {
+   "emoji": "",
+   "en": "devoted",
+   "note": "deeply committed to loved ones"
+  },
+  "disciplined": {
+   "emoji": "",
+   "en": "disciplined",
+   "note": "able to control oneself and follow routines"
+  },
+  "dutiful": {
+   "emoji": "",
+   "en": "dutiful",
+   "note": "careful to fulfill family and moral duties"
+  },
+  "empathetic": {
+   "emoji": "",
+   "en": "empathetic",
+   "note": "able to understand and share another's feelings"
+  },
   "family": {
    "ar": "عائلة",
    "emoji": "",
@@ -2115,6 +2165,11 @@
    "en": "father",
    "note": ""
   },
+  "forgiving": {
+   "emoji": "",
+   "en": "forgiving",
+   "note": "willing to pardon mistakes and let go of anger"
+  },
   "friend": {
    "ar": "صديق",
    "emoji": "",
@@ -2126,6 +2181,11 @@
    "emoji": "",
    "en": "generous",
    "note": ""
+  },
+  "gentle": {
+   "emoji": "",
+   "en": "gentle",
+   "note": "mild and kind in manner and speech"
   },
   "grandfather": {
    "ar": "جد",
@@ -2151,6 +2211,11 @@
    "en": "happy",
    "note": ""
   },
+  "hardworking": {
+   "emoji": "",
+   "en": "hardworking",
+   "note": "diligent and persistent in effort"
+  },
   "helpful": {
    "ar": "متعاون",
    "emoji": "",
@@ -2175,6 +2240,21 @@
    "en": "kind",
    "note": ""
   },
+  "loyal": {
+   "emoji": "",
+   "en": "loyal",
+   "note": "faithful and steadfast in relationships"
+  },
+  "mature": {
+   "emoji": "",
+   "en": "mature",
+   "note": "showing emotional wisdom and sound judgment"
+  },
+  "modest": {
+   "emoji": "",
+   "en": "modest",
+   "note": "humble about one's own achievements"
+  },
   "mother": {
    "ar": "أم",
    "emoji": "",
@@ -2186,6 +2266,16 @@
    "emoji": "",
    "en": "neighbor",
    "note": ""
+  },
+  "obedient": {
+   "emoji": "",
+   "en": "obedient",
+   "note": "willing to follow guidance from parents or elders"
+  },
+  "optimistic": {
+   "emoji": "",
+   "en": "optimistic",
+   "note": "hopeful and confident about the future"
   },
   "patient": {
    "ar": "صبور",
@@ -2199,11 +2289,51 @@
    "en": "polite",
    "note": ""
   },
+  "principled": {
+   "emoji": "",
+   "en": "principled",
+   "note": "acting according to clear moral standards"
+  },
+  "punctual": {
+   "emoji": "",
+   "en": "punctual",
+   "note": "arriving or acting at the agreed time"
+  },
+  "reliable": {
+   "emoji": "",
+   "en": "reliable",
+   "note": "consistently dependable in actions and words"
+  },
+  "resilient": {
+   "emoji": "",
+   "en": "resilient",
+   "note": "able to recover quickly from difficulties"
+  },
+  "respectful": {
+   "emoji": "",
+   "en": "respectful",
+   "note": "showing proper regard for elders and others"
+  },
   "responsible": {
    "ar": "مسؤول",
    "emoji": "",
    "en": "responsible",
    "note": ""
+  },
+  "selfless": {
+   "emoji": "",
+   "en": "selfless",
+   "note": "putting others' interests before one's own"
+  },
+  "sensible": {
+   "emoji": "",
+   "en": "sensible",
+   "note": "having or showing good practical sense"
+  },
+  "sincere": {
+   "emoji": "",
+   "en": "sincere",
+   "note": "genuine and free from pretense"
   },
   "sister": {
    "ar": "أخت",
@@ -2228,6 +2358,26 @@
    "emoji": "",
    "en": "strong",
    "note": ""
+  },
+  "supportive": {
+   "emoji": "",
+   "en": "supportive",
+   "note": "giving encouragement and practical help"
+  },
+  "thoughtful": {
+   "emoji": "",
+   "en": "thoughtful",
+   "note": "showing careful attention to others' comfort"
+  },
+  "tolerant": {
+   "emoji": "",
+   "en": "tolerant",
+   "note": "accepting differences without judgment"
+  },
+  "trustworthy": {
+   "emoji": "",
+   "en": "trustworthy",
+   "note": "deserving confidence and trust"
   },
   "uncle": {
    "ar": "عم أو خال",
@@ -2372,6 +2522,11 @@
    "emoji": "",
    "en": "coffee",
    "note": ""
+  },
+  "confection": {
+   "emoji": "🍬",
+   "en": "confection",
+   "note": "a sweet food item, often decorated"
   },
   "cucumber": {
    "emoji": "🥒",
@@ -4478,6 +4633,11 @@
    "en": "Best regards",
    "note": "Professional closing"
   },
+  "best_wishes": {
+   "emoji": "",
+   "en": "Best wishes",
+   "note": "Warm closing"
+  },
   "certainly": {
    "emoji": "",
    "en": "certainly",
@@ -4557,21 +4717,46 @@
    "en": "I am at your disposal",
    "note": "Offering further help"
   },
+  "i_am_at_your_service": {
+   "emoji": "",
+   "en": "I am at your service",
+   "note": "Offering help willingly"
+  },
+  "i_am_delighted_to_assist": {
+   "emoji": "",
+   "en": "I am delighted to assist",
+   "note": "Happy to help"
+  },
   "i_am_fine": {
    "ar": "أنا بخير",
    "emoji": "",
    "en": "I am fine",
    "note": ""
   },
+  "i_am_grateful_for_your_support": {
+   "emoji": "",
+   "en": "I am grateful for your support",
+   "note": "Thanking for backing"
+  },
   "i_am_happy_to_assist": {
    "emoji": "",
    "en": "I am happy to assist",
    "note": "Willingness to help"
   },
+  "i_am_happy_to_help_further": {
+   "emoji": "",
+   "en": "I am happy to help further",
+   "note": "Offering continued support"
+  },
   "i_am_honored": {
    "emoji": "",
    "en": "I am honored",
    "note": "Expressing deep respect"
+  },
+  "i_am_obliged": {
+   "emoji": "",
+   "en": "I am obliged",
+   "note": "Formal expression of gratitude"
   },
   "i_am_sorry": {
    "ar": "أنا آسف",
@@ -4588,6 +4773,11 @@
    "emoji": "",
    "en": "I appreciate it",
    "note": "Conveys gratitude for help or effort"
+  },
+  "i_appreciate_your_consideration": {
+   "emoji": "",
+   "en": "I appreciate your consideration",
+   "note": "Thanking for thoughtful review"
   },
   "i_appreciate_your_help": {
    "ar": "أقدر مساعدتك",
@@ -4631,6 +4821,11 @@
    "en": "I would appreciate it if you could",
    "note": "Polite request for action"
   },
+  "i_would_be_honored_to": {
+   "emoji": "",
+   "en": "I would be honored to",
+   "note": "Expressing high willingness"
+  },
   "i_would_like_to": {
    "emoji": "",
    "en": "I would like to",
@@ -4640,6 +4835,16 @@
    "emoji": "",
    "en": "I would like to propose",
    "note": "Introducing an idea formally"
+  },
+  "i_would_like_to_thank_you": {
+   "emoji": "",
+   "en": "I would like to thank you",
+   "note": "Expressing gratitude"
+  },
+  "i_would_welcome_the_opportunity": {
+   "emoji": "",
+   "en": "I would welcome the opportunity",
+   "note": "Expressing eagerness for a chance"
   },
   "if_you_dont_mind": {
    "emoji": "",
@@ -4656,6 +4861,16 @@
    "en": "It would be my pleasure",
    "note": "Polite acceptance of a task"
   },
+  "kind_regards": {
+   "emoji": "",
+   "en": "Kind regards",
+   "note": "Friendly formal closing"
+  },
+  "kindly_let_me_know": {
+   "emoji": "",
+   "en": "Kindly let me know",
+   "note": "Gentle request for information"
+  },
   "let_me_know": {
    "emoji": "",
    "en": "let me know",
@@ -4670,6 +4885,11 @@
    "emoji": "",
    "en": "may I have a moment",
    "note": "Asks for a brief period of someone's time"
+  },
+  "may_i_offer_my_assistance": {
+   "emoji": "",
+   "en": "May I offer my assistance",
+   "note": "Polite offer to help"
   },
   "may_i_suggest": {
    "emoji": "",
@@ -4721,6 +4941,11 @@
    "en": "Please accept my apologies",
    "note": "Requesting forgiveness formally"
   },
+  "please_accept_my_gratitude": {
+   "emoji": "",
+   "en": "Please accept my gratitude",
+   "note": "Formal thank you"
+  },
   "please_advise": {
    "emoji": "",
    "en": "Please advise",
@@ -4731,10 +4956,25 @@
    "en": "Please allow me to",
    "note": "Seeking permission courteously"
   },
+  "please_allow_me_to_clarify": {
+   "emoji": "",
+   "en": "Please allow me to clarify",
+   "note": "Asking permission to explain"
+  },
+  "please_feel_free_to_reach_out": {
+   "emoji": "",
+   "en": "Please feel free to reach out",
+   "note": "Encouraging contact"
+  },
   "please_find_attached": {
    "emoji": "",
    "en": "Please find attached",
    "note": "Indicating an attachment"
+  },
+  "please_find_enclosed": {
+   "emoji": "",
+   "en": "Please find enclosed",
+   "note": "Indicating attached documents"
   },
   "please_go_ahead": {
    "emoji": "",
@@ -4751,6 +4991,11 @@
    "en": "Respectfully",
    "note": "Deferential closing"
   },
+  "respectfully_yours": {
+   "emoji": "",
+   "en": "Respectfully yours",
+   "note": "Respectful closing"
+  },
   "see_you_later": {
    "ar": "أراك لاحقاً",
    "emoji": "",
@@ -4761,6 +5006,11 @@
    "emoji": "",
    "en": "Should you need anything",
    "note": "Open invitation for further requests"
+  },
+  "sincerely": {
+   "emoji": "",
+   "en": "Sincerely",
+   "note": "Formal sign‑off"
   },
   "sorry_for_the_inconvenience": {
    "emoji": "",
@@ -4810,11 +5060,21 @@
    "en": "that sounds good",
    "note": "Agrees positively to a suggestion"
   },
+  "warm_regards": {
+   "emoji": "",
+   "en": "Warm regards",
+   "note": "Cordial closing"
+  },
   "well_done": {
    "ar": "عمل رائع",
    "emoji": "",
    "en": "well done",
    "note": ""
+  },
+  "with_appreciation": {
+   "emoji": "",
+   "en": "With appreciation",
+   "note": "Closing with thanks"
   },
   "with_kind_regards": {
    "emoji": "",
