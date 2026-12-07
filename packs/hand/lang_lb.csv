@@ -1,0 +1,1812 @@
+branch,en,lb
+home.furniture,chair,Stull
+home.furniture,table,Dësch
+home.furniture,sofa,Sofa
+home.furniture,bed,Bett
+home.furniture,wardrobe,Kleederschaf
+home.furniture,bookshelf,Bichergestell
+home.furniture,desk,Schreifdësch
+home.furniture,drawer,
+home.furniture,stool,
+home.furniture,armchair,
+home.furniture,cabinet,
+home.furniture,shelf,Regal
+home.furniture,dining table,
+home.furniture,coffee table,
+home.furniture,mirror,Spigel
+home.furniture,carpet,Teppech
+home.furniture,curtain,Gardinn
+home.furniture,cushion,Këssen
+home.furniture,bench,Bänk
+home.furniture,cupboard,Schaf
+home.furniture,crib,Wiege
+home.furniture,hanger,
+home.furniture,shoe rack,
+home.furniture,nightstand,
+home.house_rooms,living room,Wunnzëmmer
+home.house_rooms,bedroom,Schlofzëmmer
+home.house_rooms,kitchen,Kichen
+home.house_rooms,bathroom,Buedzëmmer
+home.house_rooms,toilet,Toilette
+home.house_rooms,hall,Sall
+home.house_rooms,balcony,Balkon
+home.house_rooms,garage,Garage
+home.house_rooms,attic,Späicher
+home.house_rooms,basement,Keller
+home.house_rooms,roof,Daach
+home.house_rooms,corridor,Gank
+home.house_rooms,staircase,Trap
+home.house_rooms,yard,Haff
+home.house_rooms,garden,Gaart
+home.house_rooms,guest room,Gästezëmmer
+home.house_rooms,study room,Aarbechtszëmmer
+home.house_rooms,storeroom,
+home.house_rooms,laundry room,Wäschkichen
+home.house_rooms,entrance,Entrée
+home.house_rooms,ceiling,Plafong
+home.house_rooms,floor,Buedem
+home.house_rooms,wall,Mauer
+home.house_rooms,window sill,
+home.tools_repair,hammer,Hummer
+home.tools_repair,screwdriver,Schrauwenzieher
+home.tools_repair,wrench,Schrauweschlëssel
+home.tools_repair,pliers,Zang
+home.tools_repair,saw,Seeg
+home.tools_repair,drill,Bohrmaschinn
+home.tools_repair,nail,Nol
+home.tools_repair,screw,Schrauw
+home.tools_repair,bolt,Bolzen
+home.tools_repair,nut,Mutter
+home.tools_repair,ladder,Leeder
+home.tools_repair,toolbox,Werkzeugkëscht
+home.tools_repair,tape measure,Metermooss
+home.tools_repair,glue,Kleeber
+home.tools_repair,paintbrush,Pensel
+home.tools_repair,sandpaper,
+home.tools_repair,spirit level,
+home.tools_repair,flashlight,Täschelamp
+home.tools_repair,extension cord,
+home.tools_repair,spanner,
+home.tools_repair,chisel,Meisel
+home.tools_repair,shovel,Schëpp
+home.tools_repair,rope,Seel
+home.tools_repair,repair,Reparatioun
+home.electronics,television,Fernseh
+home.electronics,remote control,Fernbedienung
+home.electronics,computer,Computer
+home.electronics,laptop,Laptop
+home.electronics,tablet,Tablet
+home.electronics,mobile phone,Handy
+home.electronics,charger,Luedeger
+home.electronics,battery,Batterie
+home.electronics,headset,Headset
+home.electronics,keyboard,Tastatur
+home.electronics,computer mouse,Maus
+home.electronics,monitor,Bildschierm
+home.electronics,printer,Drécker
+home.electronics,camera,Kamera
+home.electronics,router,Router
+home.electronics,cable,Kabel
+home.electronics,plug,Stecker
+home.electronics,socket,Steckdous
+home.electronics,switch,Schalter
+home.electronics,power bank,
+home.electronics,speaker,Lautsprecher
+home.electronics,display,Display
+home.electronics,flash drive,
+home.electronics,smart watch,Smartwatch
+home.bedding_laundry,pillow,Këssen
+home.bedding_laundry,blanket,Decken
+home.bedding_laundry,bed sheet,Bettlaken
+home.bedding_laundry,mattress,Matratz
+home.bedding_laundry,quilt,Deckbett
+home.bedding_laundry,pillowcase,Këssenbezuch
+home.bedding_laundry,duvet,
+home.bedding_laundry,detergent,Wäschpulver
+home.bedding_laundry,washing machine,Wäschmaschinn
+home.bedding_laundry,clothesline,Wäschlinn
+home.bedding_laundry,clothes peg,
+home.bedding_laundry,iron,Bügeleisen
+home.bedding_laundry,ironing board,Bügelbrett
+home.bedding_laundry,laundry basket,Wäschkuerf
+home.bedding_laundry,fabric softener,
+home.bedding_laundry,stain,Fleck
+home.bedding_laundry,dryer,Dréchner
+home.bedding_laundry,folded clothes,
+home.bedding_laundry,bed cover,
+home.bedding_laundry,prayer mat,Gebiedsteppech
+home.cooking_tools,pot,Dëppen
+home.cooking_tools,pan,Pan
+home.cooking_tools,frying pan,Brotpan
+home.cooking_tools,kettle,Waasserkessel
+home.cooking_tools,ladle,
+home.cooking_tools,spatula,
+home.cooking_tools,whisk,
+home.cooking_tools,grater,
+home.cooking_tools,colander,Sief
+home.cooking_tools,cutting board,Schneidbrett
+home.cooking_tools,rolling pin,Wallholz
+home.cooking_tools,measuring cup,
+home.cooking_tools,pressure cooker,
+home.cooking_tools,teapot,Teekan
+home.cooking_tools,tongs,
+home.cooking_tools,peeler,
+home.cooking_tools,baking tray,Backblech
+home.cooking_tools,lid,Deckel
+home.cooking_tools,mortar and pestle,
+home.cooking_tools,oven mitt,
+home.cooking_tools,blender,Mixer
+home.cooking_tools,strainer,
+home.cooking_tools,apron,Schäerz
+home.doors_windows,door,Dier
+home.doors_windows,window,Fënster
+home.doors_windows,handle,Grëff
+home.doors_windows,lock,Schlass
+home.doors_windows,key,Schlëssel
+home.doors_windows,doorbell,Dierklack
+home.doors_windows,hinge,Scharnier
+home.doors_windows,gate,Paart
+home.doors_windows,glass,Glas
+home.doors_windows,curtain rod,
+home.doors_windows,shutter,Rolllueden
+home.doors_windows,doorway,
+home.doors_windows,frame,Rummen
+home.doors_windows,screen door,
+home.doors_windows,blinds,Jalousie
+home.doors_windows,peephole,
+home.doors_windows,latch,Riegel
+home.doors_windows,knock,
+home.decor_light,lamp,Lamp
+home.decor_light,light bulb,Glühbir
+home.decor_light,chandelier,Luster
+home.decor_light,candle,Käerz
+home.decor_light,vase,Vas
+home.decor_light,picture frame,Bilderrummen
+home.decor_light,painting,Bild
+home.decor_light,wallpaper,
+home.decor_light,clock,Auer
+home.decor_light,rug,Teppech
+home.decor_light,flower pot,Blummepott
+home.decor_light,night light,
+home.decor_light,lantern,Laterne
+home.decor_light,shade,
+home.decor_light,ornament,
+home.decor_light,sunlight,Sonneliicht
+home.decor_light,shadow,Schiet
+home.decor_light,bright,hell
+home.decor_light,dim,
+life.drinks,water,Waasser
+life.drinks,juice,Jus
+life.drinks,tea,Téi
+life.drinks,coffee,Kaffi
+life.drinks,milk,Mëllech
+life.drinks,lemonade,Limonad
+life.drinks,orange juice,Orangejus
+life.drinks,apple juice,Äppeljus
+life.drinks,mineral water,Mineralwaasser
+life.drinks,sparkling water,
+life.drinks,soda,
+life.drinks,smoothie,Smoothie
+life.drinks,milkshake,Milchshake
+life.drinks,green tea,Gréngen Téi
+life.drinks,mint tea,
+life.drinks,hot chocolate,
+life.drinks,buttermilk,Bottermëllech
+life.drinks,yogurt drink,
+life.drinks,coconut water,
+life.drinks,pomegranate juice,
+life.drinks,carrot juice,
+life.drinks,ice,Äis
+life.drinks,cold drink,kaalt Gedrénks
+life.drinks,hot drink,waarmt Gedrénks
+life.drinks,thirsty,duuschtereg
+life.dairy_bakery,bread,Brout
+life.dairy_bakery,butter,Botter
+life.dairy_bakery,cheese,Kéis
+life.dairy_bakery,yogurt,Joghurt
+life.dairy_bakery,cream,Rahm
+life.dairy_bakery,cake,Kuch
+life.dairy_bakery,biscuit,Keks
+life.dairy_bakery,toast,Toast
+life.dairy_bakery,bun,Bréitchen
+life.dairy_bakery,croissant,Croissant
+life.dairy_bakery,flour,Miel
+life.dairy_bakery,dough,Deeg
+life.dairy_bakery,bakery,Bäckerei
+life.dairy_bakery,pie,Tart
+life.dairy_bakery,muffin,Muffin
+life.dairy_bakery,baguette,Baguette
+life.dairy_bakery,flatbread,
+life.dairy_bakery,fresh cheese,
+life.dairy_bakery,ghee,
+life.dairy_bakery,cream cheese,
+life.dairy_bakery,sliced bread,
+life.dairy_bakery,whole wheat bread,
+life.dairy_bakery,egg,Ee
+life.dairy_bakery,baked,
+life.meat_fish,chicken,Poulet
+life.meat_fish,beef,Rëndfleesch
+life.meat_fish,lamb,Lammfleesch
+life.meat_fish,mutton,
+life.meat_fish,fish,Fësch
+life.meat_fish,shrimp,Garnel
+life.meat_fish,tuna,Thon
+life.meat_fish,salmon,Lachs
+life.meat_fish,minced meat,Haacht
+life.meat_fish,meatball,Fleeschball
+life.meat_fish,kebab,Kebab
+life.meat_fish,grilled chicken,
+life.meat_fish,roast,Braten
+life.meat_fish,steak,Steak
+life.meat_fish,liver,Liewer
+life.meat_fish,turkey,
+life.meat_fish,sardine,Sardin
+life.meat_fish,crab,Krabb
+life.meat_fish,fish fillet,Fëschfilet
+life.meat_fish,bone broth,
+life.meat_fish,halal meat,
+life.meat_fish,fresh fish,frëschen Fësch
+life.meat_fish,frozen meat,gefruerent Fleesch
+life.meat_fish,butcher,Metzler
+life.sweets_snacks,chocolate,Schockelaad
+life.sweets_snacks,candy,Bonbon
+life.sweets_snacks,ice cream,Glace
+life.sweets_snacks,cookie,Plätzchen
+life.sweets_snacks,chips,Chips
+life.sweets_snacks,popcorn,Popcorn
+life.sweets_snacks,nuts,Nëss
+life.sweets_snacks,almond,Mandel
+life.sweets_snacks,peanut,Äerdnoss
+life.sweets_snacks,cashew,Cashewnoss
+life.sweets_snacks,raisin,Rosinn
+life.sweets_snacks,dates,Datelen
+life.sweets_snacks,honey,Hunneg
+life.sweets_snacks,jam,Konfitür
+life.sweets_snacks,pudding,Pudding
+life.sweets_snacks,sweet,séiss
+life.sweets_snacks,baklava,
+life.sweets_snacks,donut,Donut
+life.sweets_snacks,dried fruit,gedréchent Uebst
+life.sweets_snacks,granola,
+life.sweets_snacks,pancake,Crêpe
+life.sweets_snacks,snack,Snack
+life.sweets_snacks,sugar,Zocker
+life.sweets_snacks,sweetness,Séissegkeet
+life.sweets_snacks,dessert,Dessert
+life.cooking_methods,boil,sëdden
+life.cooking_methods,fry,braden
+life.cooking_methods,bake,backen
+life.cooking_methods,grill,grillen
+life.cooking_methods,steam,dämpen
+life.cooking_methods,roast,
+life.cooking_methods,stir,réieren
+life.cooking_methods,chop,haken
+life.cooking_methods,slice,schneiden
+life.cooking_methods,peel,schielen
+life.cooking_methods,mix,mëschen
+life.cooking_methods,knead,kneeden
+life.cooking_methods,pour,schëtten
+life.cooking_methods,season,gewierzen
+life.cooking_methods,wash vegetables,
+life.cooking_methods,cook,kachen
+life.cooking_methods,heat,erhëtzen
+life.cooking_methods,cool down,ofkillen
+life.cooking_methods,taste,schmaachen
+life.cooking_methods,serve,servéieren
+life.cooking_methods,stew,
+life.cooking_methods,sprinkle,bestreeën
+life.cooking_methods,cut into cubes,
+life.cooking_methods,cooked,gekacht
+life.restaurant,restaurant,Restaurant
+life.restaurant,menu,Menü
+life.restaurant,waiter,Kellner
+life.restaurant,bill,Rechnung
+life.restaurant,table for two,
+life.restaurant,order,Bestellung
+life.restaurant,breakfast,Frühstéck
+life.restaurant,lunch,Mëttegiessen
+life.restaurant,dinner,Owesiessen
+life.restaurant,starter,Virspeis
+life.restaurant,main course,Haaptplat
+life.restaurant,tip,Drénkgeld
+life.restaurant,napkin,Serviett
+life.restaurant,plate,Teller
+life.restaurant,fork,Gaffel
+life.restaurant,spoon,Läffel
+life.restaurant,knife,Messer
+life.restaurant,cup,Taass
+life.restaurant,bowl,Schossel
+life.restaurant,reservation,Reservatioun
+life.restaurant,delicious,lecker
+life.restaurant,hungry,hongereg
+life.restaurant,full,satt
+life.restaurant,takeaway,
+life.restaurant,chef,Kach
+life.personal_care,soap,Seef
+life.personal_care,shampoo,Shampoo
+life.personal_care,toothbrush,Zännbürscht
+life.personal_care,toothpaste,Zännpasta
+life.personal_care,towel,Handduch
+life.personal_care,comb,Kamm
+life.personal_care,razor,Rasierer
+life.personal_care,perfume,Parfum
+life.personal_care,lotion,Lotioun
+life.personal_care,sunscreen,Sonnecrème
+life.personal_care,nail clipper,Nagelschéier
+life.personal_care,tissue,Taschentuch
+life.personal_care,deodorant,Deo
+life.personal_care,hair oil,
+life.personal_care,cotton,Watt
+life.personal_care,mouthwash,Mondwaasser
+life.personal_care,miswak,
+life.personal_care,face wash,
+life.personal_care,hand wash,
+life.personal_care,bath,Bad
+life.personal_care,haircut,Hoerschnëtt
+life.personal_care,beard,Baart
+life.personal_care,clean hands,
+life.personal_care,hygiene,Hygiene
+life.personal_care,mirror,Spigel
+life.medical,medicine,Medikament
+life.medical,tablet,Tablett
+life.medical,syrup,Sirop
+life.medical,injection,Spretz
+life.medical,bandage,Verband
+life.medical,thermometer,Thermometer
+life.medical,fever,Féiwer
+life.medical,cough,Houscht
+life.medical,cold,Erkältung
+life.medical,headache,Kappwéi
+life.medical,stomachache,Bauchwéi
+life.medical,toothache,Zännwéi
+life.medical,pain,Schmäerz
+life.medical,wound,Wonn
+life.medical,first aid,Éischt Hëllef
+life.medical,ambulance,Krankewon
+life.medical,pharmacy,Apdikt
+life.medical,nurse,Infirmière
+life.medical,dentist,Zänndokter
+life.medical,patient,Patient
+life.medical,prescription,Rezept
+life.medical,surgery,Operatioun
+life.medical,recovery,Genesung
+life.medical,healthy,gesond
+life.personality,kind,léif
+life.personality,honest,éierlech
+life.personality,brave,mutteg
+life.personality,patient,gedëlleg
+life.personality,polite,héiflech
+life.personality,generous,grouszügeg
+life.personality,funny,witzeg
+life.personality,smart,intelligent
+life.personality,shy,schei
+life.personality,lazy,faul
+life.personality,hardworking,fläisseg
+life.personality,calm,roueg
+life.personality,curious,virwëtzeg
+life.personality,careful,virsiichteg
+life.personality,creative,kreativ
+life.personality,modest,bescheiden
+life.personality,trustworthy,zouverlässeg
+life.personality,friendly,frëndlech
+life.personality,determined,entschloss
+life.personality,grateful,dankbar
+life.personality,stubborn,sturm
+life.personality,responsible,verantwortlech
+life.personality,selfish,egoistesch
+life.personality,cheerful,frou
+life.relationships,friend,Frënd
+life.relationships,neighbor,Noper
+life.relationships,colleague,Kolleg
+life.relationships,classmate,Klassekomerod
+life.relationships,teacher,Enseignant
+life.relationships,guest,Gaascht
+life.relationships,host,Gastgeber
+life.relationships,relative,Familljemember
+life.relationships,cousin,Cousin
+life.relationships,uncle,Monni
+life.relationships,aunt,Tatta
+life.relationships,grandfather,Grousspapp
+life.relationships,grandmother,Groussmamm
+life.relationships,nephew,Neveu
+life.relationships,niece,
+life.relationships,twin,Zwilling
+life.relationships,husband,Ehemann
+life.relationships,wife,Ehefra
+life.relationships,in-laws,Schwiegerelteren
+life.relationships,stranger,Friemen
+life.relationships,community,Gemeinschaft
+life.relationships,trust,Vertrauen
+life.relationships,help,Hëllef
+life.relationships,visit,Besuch
+life.relationships,promise,Verspriechen
+life.shopping,shop,Geschäft
+life.shopping,market,Maart
+life.shopping,supermarket,Supermarché
+life.shopping,price,Präis
+life.shopping,discount,Rabatt
+life.shopping,cash,Bargeld
+life.shopping,credit card,Kreditkaart
+life.shopping,receipt,Quittung
+life.shopping,basket,Kuerf
+life.shopping,shopping cart,Akafswon
+life.shopping,cashier,
+life.shopping,customer,Client
+life.shopping,seller,Verkeefer
+life.shopping,buy,kafen
+life.shopping,sell,verkafen
+life.shopping,pay,bezuelen
+life.shopping,change,Wiesselgeld
+life.shopping,expensive,deier
+life.shopping,cheap,bëlleg
+life.shopping,size,Gréisst
+life.shopping,fit,passen
+life.shopping,bag,Täsch
+life.shopping,shopping list,Akafslëscht
+life.shopping,open,op
+life.shopping,closed,zou
+life.hobbies,reading,Liesen
+life.hobbies,drawing,Zeechnen
+life.hobbies,painting,Molen
+life.hobbies,photography,Fotografie
+life.hobbies,gardening,Gaardenaarbecht
+life.hobbies,cooking,Kachen
+life.hobbies,fishing,Fëschen
+life.hobbies,hiking,Wanderen
+life.hobbies,cycling,
+life.hobbies,swimming,Schwammen
+life.hobbies,chess,Schach
+life.hobbies,puzzle,Puzzle
+life.hobbies,collecting,Sammelen
+life.hobbies,knitting,Strécken
+life.hobbies,sewing,Nähen
+life.hobbies,writing,Schreiwen
+life.hobbies,calligraphy,Kalligrafie
+life.hobbies,travel,Reesen
+life.hobbies,camping,Camping
+life.hobbies,football,Fussball
+life.hobbies,cricket,Cricket
+life.hobbies,badminton,Badminton
+life.hobbies,volunteering,Benevolat
+life.hobbies,learning,Léieren
+life.kids_play,toy,Spillsaach
+life.kids_play,ball,Ball
+life.kids_play,doll,Popp
+life.kids_play,puzzle piece,Puzzlestéck
+life.kids_play,building blocks,Bauklötz
+life.kids_play,slide,Rutsch
+life.kids_play,swing,Schaukel
+life.kids_play,playground,Spillplaz
+life.kids_play,kite,Drachen
+life.kids_play,balloon,Ballon
+life.kids_play,crayon,Wuessmolstëft
+life.kids_play,coloring book,Mulbuch
+life.kids_play,story,Geschicht
+life.kids_play,hide and seek,Verstoppelches
+life.kids_play,jump rope,Sprangseel
+life.kids_play,marbles,Marbelen
+life.kids_play,toy car,Spillauto
+life.kids_play,sandbox,Sandkaul
+life.kids_play,bicycle,Vëlo
+life.kids_play,play,spillen
+life.kids_play,laugh,laachen
+life.kids_play,race,Course
+life.kids_play,game,Spill
+life.kids_play,team,Equipe
+life.appearance,tall,grouss
+life.appearance,short,kleng
+life.appearance,thin,dënn
+life.appearance,strong,staark
+life.appearance,young,jonk
+life.appearance,old,al
+life.appearance,beautiful,schéin
+life.appearance,handsome,flott
+life.appearance,neat,gepflegt
+life.appearance,black hair,
+life.appearance,long hair,
+life.appearance,curly hair,
+life.appearance,brown eyes,
+life.appearance,smile,Laachen
+life.appearance,glasses,Brëll
+life.appearance,hat,Hutt
+life.appearance,scarf,Schal
+life.appearance,clean clothes,
+life.appearance,pale,bleich
+life.appearance,tanned,gebraunt
+life.appearance,wrinkle,Falt
+life.appearance,face,Gesiicht
+life.appearance,height,Gréisst
+life.appearance,weight,Gewiicht
+life.senses,sight,
+life.senses,hearing,Gehéier
+life.senses,smell,Geroch
+life.senses,taste,Geschmaach
+life.senses,touch,
+life.senses,see,gesinn
+life.senses,hear,héieren
+life.senses,feel,fillen
+life.senses,loud noise,
+life.senses,silence,Rou
+life.senses,sweet taste,séiss
+life.senses,bitter,batter
+life.senses,salty,gesalzen
+life.senses,sour taste,sauer
+life.senses,soft,mëll
+life.senses,rough,rau
+life.senses,smooth,glat
+life.senses,hot,waarm
+life.senses,cold,kal
+life.senses,fragrant,
+life.senses,bright light,
+life.senses,sound,Toun
+life.senses,color,Faarf
+life.senses,blurry,onkloer
+study.subjects,mathematics,Mathematik
+study.subjects,science,Wëssenschaft
+study.subjects,physics,Physik
+study.subjects,chemistry,Chimie
+study.subjects,biology,Biologie
+study.subjects,history,Geschicht
+study.subjects,geography,Geographie
+study.subjects,language,Sprooch
+study.subjects,literature,Literatur
+study.subjects,grammar,Grammatik
+study.subjects,art,Konscht
+study.subjects,physical education,Sport
+study.subjects,computer science,Informatik
+study.subjects,economics,Wirtschaft
+study.subjects,philosophy,Philosophie
+study.subjects,psychology,Psychologie
+study.subjects,medicine,Medizin
+study.subjects,engineering,Ingenieurwiesen
+study.subjects,law,Recht
+study.subjects,astronomy,Astronomie
+study.subjects,handwriting,Handschrëft
+study.subjects,reading,Liesen
+study.subjects,spelling,Rechtschreiwung
+study.subjects,subject,Fach
+study.math,number,Zuel
+study.math,addition,Additioun
+study.math,subtraction,Subtraktioun
+study.math,multiplication,Multiplikatioun
+study.math,division,Divisioun
+study.math,fraction,Bréch
+study.math,decimal,
+study.math,percentage,Prozent
+study.math,equation,Gläichung
+study.math,angle,Wénkel
+study.math,triangle,Dräieck
+study.math,square,Quadrat
+study.math,circle,Krees
+study.math,rectangle,Rechteck
+study.math,line,Linn
+study.math,area,Fläch
+study.math,perimeter,Ëmfang
+study.math,volume,Volumen
+study.math,average,Moyenne
+study.math,zero,Null
+study.math,even number,gerued Zuel
+study.math,odd number,ongerued Zuel
+study.math,total,Total
+study.math,calculate,rechnen
+study.science_lab,experiment,Experiment
+study.science_lab,microscope,Mikroskop
+study.science_lab,test tube,Reagenzglas
+study.science_lab,beaker,Becherglas
+study.science_lab,magnet,Magnéit
+study.science_lab,atom,Atom
+study.science_lab,molecule,Molekül
+study.science_lab,energy,Energie
+study.science_lab,force,Kraaft
+study.science_lab,gravity,Schwéierkraaft
+study.science_lab,electricity,Stroum
+study.science_lab,circuit,Stroumkrees
+study.science_lab,temperature,Temperatur
+study.science_lab,measurement,Messung
+study.science_lab,scale,Waag
+study.science_lab,result,Resultat
+study.science_lab,hypothesis,Hypothes
+study.science_lab,observation,Observatioun
+study.science_lab,liquid,Flëssegkeet
+study.science_lab,solid,fest
+study.science_lab,gas,Gas
+study.science_lab,oxygen,Sauerstoff
+study.science_lab,cell,Zell
+study.science_lab,laboratory,Labo
+study.computing,program,Programm
+study.computing,software,Software
+study.computing,hardware,Hardware
+study.computing,file,Datei
+study.computing,folder,Dossier
+study.computing,password,Passwuert
+study.computing,internet,Internet
+study.computing,website,Websäit
+study.computing,email,E-Mail
+study.computing,download,eroflueden
+study.computing,upload,eropluede
+study.computing,search,sichen
+study.computing,click,klicken
+study.computing,data,Daten
+study.computing,code,Code
+study.computing,application,Applikatioun
+study.computing,network,Netzwierk
+study.computing,virus,Virus
+study.computing,backup,Backup
+study.computing,update,Update
+study.computing,account,Kont
+study.computing,link,Link
+study.computing,save,späicheren
+study.computing,delete,läschen
+study.phone_comm,phone call,Telefonsuruff
+study.phone_comm,message,Message
+study.phone_comm,text message,
+study.phone_comm,contact,Kontakt
+study.phone_comm,phone number,Telefonsnummer
+study.phone_comm,signal,Signal
+study.phone_comm,voicemail,
+study.phone_comm,video call,Videoruff
+study.phone_comm,ring,läuden
+study.phone_comm,answer the phone,
+study.phone_comm,hang up,opleeën
+study.phone_comm,busy line,besat
+study.phone_comm,wrong number,
+study.phone_comm,speak slowly,
+study.phone_comm,repeat please,
+study.phone_comm,call back,zréckruffen
+study.phone_comm,leave a message,
+study.phone_comm,send,schécken
+study.phone_comm,receive,kréien
+study.phone_comm,attachment,Unhang
+study.phone_comm,reply,äntwerten
+study.phone_comm,forward,weiderleeden
+study.phone_comm,notification,Notifikatioun
+study.phone_comm,online,online
+study.adverbs,always,émmer
+study.adverbs,never,ni
+study.adverbs,sometimes,heiansdo
+study.adverbs,often,dacks
+study.adverbs,usually,normalerweis
+study.adverbs,rarely,selten
+study.adverbs,now,elo
+study.adverbs,soon,geschwënn
+study.adverbs,already,schonn
+study.adverbs,yet,nach
+study.adverbs,again,erëm
+study.adverbs,together,zesummen
+study.adverbs,quickly,séier
+study.adverbs,slowly,lues
+study.adverbs,carefully,virsiichteg
+study.adverbs,well,gutt
+study.adverbs,very,ganz
+study.adverbs,too,ze
+study.adverbs,almost,bal
+study.adverbs,only,nëmmen
+study.adverbs,here,hei
+study.adverbs,there,do
+study.adverbs,everywhere,iwwerall
+study.adverbs,today,haut
+study.adverbs,tomorrow,muer
+study.adverbs,yesterday,gëschter
+study.prepositions,in,an
+study.prepositions,on,op
+study.prepositions,under,ënner
+study.prepositions,above,iwwer
+study.prepositions,between,tëscht
+study.prepositions,behind,hannert
+study.prepositions,in front of,virun
+study.prepositions,next to,niewent
+study.prepositions,near,no bei
+study.prepositions,inside,bannen
+study.prepositions,outside,baussen
+study.prepositions,with,mat
+study.prepositions,without,ouni
+study.prepositions,from,vun
+study.prepositions,to,zu
+study.prepositions,for,fir
+study.prepositions,about,
+study.prepositions,before,viru
+study.prepositions,after,no
+study.prepositions,during,während
+study.prepositions,until,bis
+study.prepositions,across,
+study.prepositions,through,duerch
+study.prepositions,towards,a Richtung
+study.prepositions,around,ronderëm
+study.verbs_motion,go,goen
+study.verbs_motion,come,kommen
+study.verbs_motion,walk,lafen
+study.verbs_motion,run,rennen
+study.verbs_motion,jump,sprangen
+study.verbs_motion,climb,klammen
+study.verbs_motion,enter,erakommen
+study.verbs_motion,leave,fortgoen
+study.verbs_motion,arrive,ukommen
+study.verbs_motion,return,zréckginn
+study.verbs_motion,turn,dréinen
+study.verbs_motion,stop,stoppen
+study.verbs_motion,follow,nogoen
+study.verbs_motion,go across,
+study.verbs_motion,fall,falen
+study.verbs_motion,rise,opstoen
+study.verbs_motion,move,beweegen
+study.verbs_motion,travel,reesen
+study.verbs_motion,fly,fléien
+study.verbs_motion,swim,schwammen
+study.verbs_motion,ride,reiden
+study.verbs_motion,drive,fueren
+study.verbs_motion,carry,droen
+study.verbs_motion,push,drécken
+study.verbs_motion,pull,zéien
+study.verbs_mind,think,denken
+study.verbs_mind,know,wëssen
+study.verbs_mind,understand,verstoen
+study.verbs_mind,remember,erënneren
+study.verbs_mind,forget,vergiessen
+study.verbs_mind,believe,gleewen
+study.verbs_mind,decide,entscheeden
+study.verbs_mind,imagine,virstellen
+study.verbs_mind,learn,léieren
+study.verbs_mind,wonder,sech froen
+study.verbs_mind,guess,roden
+study.verbs_mind,doubt,zweifelen
+study.verbs_mind,hope,hoffen
+study.verbs_mind,want,wëllen
+study.verbs_mind,need,brauchen
+study.verbs_mind,like,gär hunn
+study.verbs_mind,prefer,léiwer hunn
+study.verbs_mind,choose,wielen
+study.verbs_mind,agree,averstane sinn
+study.verbs_mind,disagree,
+study.verbs_mind,focus,konzentréieren
+study.verbs_mind,notice,bemierken
+study.verbs_mind,realize,erkennen
+study.verbs_mind,consider,
+study.business,company,Firma
+study.business,manager,Direkter
+study.business,employee,Employé
+study.business,salary,Léin
+study.business,contract,Kontrakt
+study.business,customer service,
+study.business,profit,Gewënn
+study.business,price list,Präislëscht
+study.business,invoice,Faktur
+study.business,meeting room,
+study.business,project,Projet
+study.business,deadline,Delai
+study.business,budget,Budget
+study.business,client,Client
+study.business,partner,Partner
+study.business,market,
+study.business,product,Produit
+study.business,service,Service
+study.business,report,Rapport
+study.business,goal,Zil
+study.business,team leader,Equipechef
+study.business,interview,Interview
+study.business,resume,Lieweslaf
+study.business,trade,Handel
+study.documents,document,Dokument
+study.documents,form,Formulaire
+study.documents,signature,Ennerschrëft
+study.documents,passport,Pass
+study.documents,identity card,Identitéitskaart
+study.documents,certificate,Zertifikat
+study.documents,letter,Bréif
+study.documents,envelope,Enveloppe
+study.documents,stamp,Timber
+study.documents,copy,Kopie
+study.documents,original,Original
+study.documents,application form,Demande
+study.documents,address,Adress
+study.documents,year of birth,Gebuertsjoer
+study.documents,name,Numm
+study.documents,page,Säit
+study.documents,folder,
+study.documents,paper,Pabeier
+study.documents,pen,Stëft
+study.documents,print,drécken
+study.documents,scan,scannen
+study.documents,fill in,ausfëllen
+study.documents,sign,ennerschreiwen
+study.documents,file,Akt
+study.media_news,news,Neiegkeeten
+study.media_news,newspaper,Zeitung
+study.media_news,magazine,Magazin
+study.media_news,radio,Radio
+study.media_news,television channel,Fernsehsender
+study.media_news,headline,Schlagzeil
+study.media_news,article,Artikel
+study.media_news,report,Reportage
+study.media_news,journalist,Journalist
+study.media_news,interview,
+study.media_news,documentary,Dokumentarfilm
+study.media_news,weather forecast,Wiederbericht
+study.media_news,advertisement,Reklamm
+study.media_news,source,Quell
+study.media_news,fact,Fakt
+study.media_news,opinion,Meenung
+study.media_news,channel,Kanal
+study.media_news,podcast,Podcast
+study.media_news,video,Video
+study.media_news,photo,Foto
+study.media_news,subscribe,abonnéieren
+study.media_news,publish,verëffentlechen
+study.media_news,read the news,
+study.media_news,watch,kucken
+study.media_news,broadcast,Sendung
+study.language_learning,word,Wuert
+study.language_learning,sentence,Saz
+study.language_learning,letter,Buschtaf
+study.language_learning,alphabet,Alphabet
+study.language_learning,pronunciation,Aussprooch
+study.language_learning,meaning,Bedeitung
+study.language_learning,translation,Iwwersetzung
+study.language_learning,dictionary,Wierderbuch
+study.language_learning,vocabulary,Vokabulär
+study.language_learning,conversation,Gespréich
+study.language_learning,question,Fro
+study.language_learning,answer,Äntwert
+study.language_learning,example,Beispill
+study.language_learning,mistake,Feeler
+study.language_learning,correct,richteg
+study.language_learning,practice,üben
+study.language_learning,lesson,Lektioun
+study.language_learning,accent,Akzent
+study.language_learning,native speaker,
+study.language_learning,fluent,flëssegt
+study.language_learning,beginner,Ufänger
+study.language_learning,advanced,Fortgeschratten
+study.language_learning,memorize,auswenneg léieren
+study.language_learning,review,widderhuelen
+study.exams_study,exam,Examen
+study.exams_study,test,Test
+study.exams_study,grade,Note
+study.exams_study,pass,bestoen
+study.exams_study,fail,duerchfalen
+study.exams_study,homework,Hausaufgab
+study.exams_study,notebook,Heft
+study.exams_study,textbook,Léierbuch
+study.exams_study,timetable,Stonnenplang
+study.exams_study,schedule,Zäitplang
+study.exams_study,revision,
+study.exams_study,score,Punkten
+study.exams_study,diploma,Diplom
+study.exams_study,degree,Grad
+study.exams_study,scholarship,Stipendium
+study.exams_study,semester,Semester
+study.exams_study,lecture,Virliesung
+study.exams_study,library,Bibliothéik
+study.exams_study,student,Student
+study.exams_study,university,Universitéit
+study.exams_study,school,Schoul
+study.exams_study,research,Fuerschung
+study.exams_study,knowledge,Wëssen
+study.exams_study,concentrate,konzentréieren
+study.quantities,a lot,vill
+study.quantities,a little,e bëssen
+study.quantities,many,
+study.quantities,few,wéineg
+study.quantities,some,e puer
+study.quantities,all,all
+study.quantities,none,keen
+study.quantities,half,hallef
+study.quantities,quarter,Véirel
+study.quantities,double,duebel
+study.quantities,pair,Puer
+study.quantities,dozen,Dosen
+study.quantities,hundred,honnert
+study.quantities,thousand,dausend
+study.quantities,million,Millioun
+study.quantities,kilogram,Kilogramm
+study.quantities,gram,Gramm
+study.quantities,liter,Liter
+study.quantities,meter,Meter
+study.quantities,kilometer,Kilometer
+study.quantities,centimeter,Zentimeter
+study.quantities,piece,Stéck
+study.quantities,bunch,Strauss
+study.quantities,enough,genuch
+study.quantities,more,méi
+study.quantities,less,manner
+study.calendar,day,Dag
+study.calendar,week,Woch
+study.calendar,month,Mount
+study.calendar,year,Joer
+study.calendar,Monday,Méindeg
+study.calendar,Tuesday,Dënschdeg
+study.calendar,Wednesday,Mëttwoch
+study.calendar,Thursday,Donneschdeg
+study.calendar,Friday,Freideg
+study.calendar,Saturday,Samschdeg
+study.calendar,Sunday,Sonndeg
+study.calendar,weekend,Weekend
+study.calendar,January,Januar
+study.calendar,February,Februar
+study.calendar,March,Mäerz
+study.calendar,April,Abrëll
+study.calendar,May,Mee
+study.calendar,June,Juni
+study.calendar,July,Juli
+study.calendar,August,August
+study.calendar,September,September
+study.calendar,October,Oktober
+study.calendar,November,November
+study.calendar,December,Dezember
+study.calendar,season,Joreszäit
+study.calendar,spring,Fréijoer
+study.calendar,summer,Summer
+study.calendar,autumn,Hierscht
+study.calendar,winter,Wanter
+study.calendar,hour,Stonn
+study.calendar,minute,Minutt
+study.calendar,second,Sekonn
+study.calendar,noon,Mëtteg
+study.calendar,midnight,Mëtternuecht
+study.calendar,calendar,Kalenner
+study.calendar,day of the month,Datum
+study.calendar,holiday,Vakanz
+study.calendar,Ramadan,Ramadan
+study.calendar,Eid,Eid
+world.geography,mountain,Bierg
+world.geography,hill,Hiwwel
+world.geography,valley,Dall
+world.geography,river,Floss
+world.geography,lake,Séi
+world.geography,sea,Mier
+world.geography,ocean,Ozean
+world.geography,island,Insel
+world.geography,desert,Wüst
+world.geography,forest,Bësch
+world.geography,plain,Ebene
+world.geography,plateau,Plateau
+world.geography,coast,Küst
+world.geography,beach,Strand
+world.geography,waterfall,Waasserfall
+world.geography,volcano,Vulkan
+world.geography,cave,Höhl
+world.geography,map,Kaart
+world.geography,continent,Kontinent
+world.geography,north,Norden
+world.geography,south,Süden
+world.geography,east,Osten
+world.geography,west,Westen
+world.geography,globe,Globus
+world.water_sea,wave,Well
+world.water_sea,tide,Gezäiten
+world.water_sea,salt water,Salzwaasser
+world.water_sea,fresh water,Séisswaasser
+world.water_sea,spring,Quell
+world.water_sea,well,Brunnen
+world.water_sea,pond,Weier
+world.water_sea,stream,Baach
+world.water_sea,rain,Reen
+world.water_sea,flood,Iwwerschwemmung
+world.water_sea,dam,Staudamm
+world.water_sea,bay,Bucht
+world.water_sea,harbor,Hafen
+world.water_sea,boat,Boot
+world.water_sea,ship,Schëff
+world.water_sea,sail,Segel
+world.water_sea,anchor,Anker
+world.water_sea,lighthouse,Liichttuerm
+world.water_sea,shell,Muschel
+world.water_sea,coral,Koral
+world.water_sea,sand,Sand
+world.water_sea,deep,déif
+world.water_sea,shallow,flaach
+world.water_sea,drop,Drëps
+world.countries,country,Land
+world.countries,capital,Haaptstad
+world.countries,flag,Fändel
+world.countries,border,Grenz
+world.countries,citizen,Bierger
+world.countries,nationality,Nationalitéit
+world.countries,Saudi Arabia,Saudi-Arabien
+world.countries,Egypt,Egypten
+world.countries,Jordan,Jordanien
+world.countries,Syria,Syrien
+world.countries,Iraq,Irak
+world.countries,Turkey,Tierkei
+world.countries,Iran,Iran
+world.countries,India,Indien
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Bangladesch
+world.countries,China,China
+world.countries,Japan,Japan
+world.countries,Indonesia,Indonesien
+world.countries,Malaysia,Malaysia
+world.countries,Russia,Russland
+world.countries,Germany,Däitschland
+world.countries,France,Frankräich
+world.countries,Spain,Spuenien
+world.countries,Italy,Italien
+world.countries,United Kingdom,Groussbritannien
+world.countries,United States,Vereenegt Staaten
+world.countries,Canada,Kanada
+world.countries,Brazil,Brasilien
+world.countries,Nigeria,Nigeria
+world.countries,Morocco,Marokko
+world.countries,Australia,Australien
+world.plants_trees,tree,Bam
+world.plants_trees,flower,Blumm
+world.plants_trees,rose,Ros
+world.plants_trees,grass,Gras
+world.plants_trees,leaf,Blat
+world.plants_trees,branch,Ascht
+world.plants_trees,root,Wuerzel
+world.plants_trees,seed,Som
+world.plants_trees,trunk,Stamm
+world.plants_trees,bush,Strauch
+world.plants_trees,palm tree,Palm
+world.plants_trees,olive tree,Olivebam
+world.plants_trees,oak,Eech
+world.plants_trees,pine,Kiefer
+world.plants_trees,bamboo,Bambus
+world.plants_trees,cactus,Kaktus
+world.plants_trees,moss,Moos
+world.plants_trees,petal,Bluttblat
+world.plants_trees,fruit tree,Uebstbam
+world.plants_trees,mango tree,Mangobam
+world.plants_trees,banana tree,Bananebam
+world.plants_trees,bloom,bléien
+world.plants_trees,grow,wuessen
+world.plants_trees,plant,Planz
+world.farm,farm,Bauerenhaff
+world.farm,farmer,Bauer
+world.farm,field,Feld
+world.farm,crop,
+world.farm,harvest,Ernt
+world.farm,plow,pflügen
+world.farm,tractor,Traktor
+world.farm,barn,Scheier
+world.farm,irrigation,Bewässerung
+world.farm,wheat,Weess
+world.farm,rice,Räis
+world.farm,corn,Mais
+world.farm,barley,Gerscht
+world.farm,orchard,Uebstgaart
+world.farm,greenhouse,Gewächshaus
+world.farm,fertilizer,Dünger
+world.farm,soil,Äerd
+world.farm,scarecrow,
+world.farm,well water,
+world.farm,hay,Heu
+world.farm,sheep,Schof
+world.farm,cow,Kou
+world.farm,goat,Geess
+world.farm,chicken,Hong
+world.space,sun,Sonn
+world.space,moon,Mound
+world.space,star,Stär
+world.space,planet,Planéit
+world.space,earth,Äerd
+world.space,Mars,Mars
+world.space,Jupiter,Jupiter
+world.space,Saturn,Saturn
+world.space,galaxy,Galaxis
+world.space,sky,Himmel
+world.space,cloud,Wollek
+world.space,comet,Komet
+world.space,rocket,Rakéit
+world.space,astronaut,Astronaut
+world.space,telescope,Teleskop
+world.space,orbit,Ëmlafbunn
+world.space,eclipse,Eklips
+world.space,universe,Universum
+world.space,satellite,Satellit
+world.space,space,Weltraum
+world.space,light year,Liichtjoer
+world.space,crescent moon,Halbmound
+world.space,full moon,Vollmound
+world.space,night sky,Nuetshimmel
+world.environment,nature,Natur
+world.environment,environment,Ëmwelt
+world.environment,pollution,Verschmotzung
+world.environment,recycling,Recycling
+world.environment,waste,Offall
+world.environment,climate,Klima
+world.environment,energy saving,Energiespueren
+world.environment,solar energy,Sonneenergie
+world.environment,wind energy,Wandenergie
+world.environment,clean air,propper Loft
+world.environment,drought,Dréchent
+world.environment,earthquake,Äerdbiewen
+world.environment,storm,Stuerm
+world.environment,protect,schützen
+world.environment,save water,Waasser spueren
+world.environment,plastic,Plastik
+world.environment,trash can,Offallkëscht
+world.environment,reuse,weiderbenotzen
+world.environment,green,gréng
+world.environment,wildlife,Wëlddéieren
+world.environment,natural resources,Naturressourcen
+world.environment,planet earth,
+world.environment,temperature rise,
+world.environment,garbage,Müll
+world.buildings_places,house,Haus
+world.buildings_places,apartment,Appartement
+world.buildings_places,building,Gebai
+world.buildings_places,school,Schoul
+world.buildings_places,hospital,Spidol
+world.buildings_places,mosque,Moschee
+world.buildings_places,library,Bibliothéik
+world.buildings_places,bank,Bank
+world.buildings_places,post office,Post
+world.buildings_places,police station,Polizeikommissariat
+world.buildings_places,fire station,Pompjeeskasär
+world.buildings_places,market place,Maartplaz
+world.buildings_places,park,Park
+world.buildings_places,museum,Musée
+world.buildings_places,stadium,Stadion
+world.buildings_places,factory,Fabrik
+world.buildings_places,bakery,
+world.buildings_places,pharmacy,Apdikt
+world.buildings_places,university,Universitéit
+world.buildings_places,bridge,Bréck
+world.buildings_places,tower,Tuerm
+world.buildings_places,castle,Schlass
+world.buildings_places,village,Duerf
+world.buildings_places,city,Stad
+world.buildings_places,street,Strooss
+world.vehicles,car,Auto
+world.vehicles,bus,Bus
+world.vehicles,train,Zuch
+world.vehicles,airplane,Fliger
+world.vehicles,bicycle,
+world.vehicles,motorcycle,Moto
+world.vehicles,truck,Camion
+world.vehicles,taxi,Taxi
+world.vehicles,tram,Tram
+world.vehicles,metro,Metro
+world.vehicles,helicopter,Helikopter
+world.vehicles,ambulance car,
+world.vehicles,tractor,
+world.vehicles,scooter,Roller
+world.vehicles,rickshaw,
+world.vehicles,wheel,Rad
+world.vehicles,engine,Motor
+world.vehicles,fuel,Sprit
+world.vehicles,tire,Pneu
+world.vehicles,steering wheel,Steier
+world.vehicles,seat belt,Sécherheetsgurt
+world.vehicles,brake,Brems
+world.vehicles,horn,Hupp
+world.vehicles,license plate,Nummerschëld
+world.airport,airport,Fluchhafen
+world.airport,flight,Fluch
+world.airport,ticket,Ticket
+world.airport,boarding pass,Boardingkaart
+world.airport,luggage,Gepäck
+world.airport,suitcase,Koffer
+world.airport,passport control,Passkontroll
+world.airport,customs,Zoll
+world.airport,gate,Gate
+world.airport,runway,Pist
+world.airport,pilot,Pilot
+world.airport,passenger,Passagéier
+world.airport,departure,Offlug
+world.airport,arrival,Ukunft
+world.airport,delay,Verspéidung
+world.airport,check-in,Check-in
+world.airport,window seat,Fënsterplaz
+world.airport,security check,Sécherheetskontroll
+world.airport,visa,Visa
+world.airport,baggage claim,Gepäckausgab
+world.airport,take off,ofhiewen
+world.airport,land,landen
+world.airport,round trip,
+world.airport,terminal,Terminal
+world.hotel_tourism,hotel,Hotel
+world.hotel_tourism,room,Zëmmer
+world.hotel_tourism,reception,Empfang
+world.hotel_tourism,reservation,Reservatioun
+world.hotel_tourism,key card,Schlësselkaart
+world.hotel_tourism,breakfast included,
+world.hotel_tourism,tourist,Tourist
+world.hotel_tourism,guide,Guide
+world.hotel_tourism,tour,Tour
+world.hotel_tourism,souvenir,Souvenir
+world.hotel_tourism,postcard,Postkaart
+world.hotel_tourism,sightseeing,
+world.hotel_tourism,camera,Kamera
+world.hotel_tourism,map,Kaart
+world.hotel_tourism,vacation,Vakanz
+world.hotel_tourism,check out,auschecken
+world.hotel_tourism,room for one,Eenzelzëmmer
+world.hotel_tourism,double room,Duebelzëmmer
+world.hotel_tourism,towel service,
+world.hotel_tourism,elevator,Lift
+world.hotel_tourism,view,Vue
+world.hotel_tourism,ancient site,
+world.hotel_tourism,travel bag,Reesetäsch
+world.sports_fitness,exercise,Übung
+world.sports_fitness,run,lafen
+world.sports_fitness,walk,spazéieren
+world.sports_fitness,stretch,strecken
+world.sports_fitness,push-up,Liegestütz
+world.sports_fitness,sit-up,
+world.sports_fitness,yoga,Yoga
+world.sports_fitness,gym,Fitness
+world.sports_fitness,coach,Trainer
+world.sports_fitness,team sport,
+world.sports_fitness,match,Match
+world.sports_fitness,goal,Gol
+world.sports_fitness,referee,Schiedsriichter
+world.sports_fitness,winner,Gewënner
+world.sports_fitness,loser,Verléierer
+world.sports_fitness,medal,Medaille
+world.sports_fitness,tennis,Tennis
+world.sports_fitness,basketball,Basketball
+world.sports_fitness,volleyball,Volleyball
+world.sports_fitness,wrestling,Ringen
+world.sports_fitness,archery,Béischéissen
+world.sports_fitness,jogging,Jogging
+world.sports_fitness,sweat,Schweess
+world.sports_fitness,warm up,opwiermen
+world.sports_fitness,fit,
+world.professions,doctor,Dokter
+world.professions,teacher,Enseignant
+world.professions,engineer,Ingenieur
+world.professions,farmer,Bauer
+world.professions,driver,Chauffeur
+world.professions,pilot,Pilot
+world.professions,nurse,Infirmière
+world.professions,lawyer,Affekot
+world.professions,judge,Riichter
+world.professions,police officer,Polizist
+world.professions,firefighter,Pompjee
+world.professions,baker,Bäcker
+world.professions,tailor,Schneider
+world.professions,carpenter,Schräiner
+world.professions,plumber,Klempner
+world.professions,electrician,Elektriker
+world.professions,mechanic,Mechaniker
+world.professions,cook,Kach
+world.professions,shopkeeper,Geschäftsmann
+world.professions,accountant,Comptabel
+world.professions,programmer,Programméierer
+world.professions,writer,Schrëftsteller
+world.professions,artist,Kënschtler
+world.professions,scientist,Wëssenschaftler
+world.professions,pharmacist,Apdikter
+world.workplace_tools,computer desk,
+world.workplace_tools,stapler,Heftmaschinn
+world.workplace_tools,scissors,Schéier
+world.workplace_tools,ruler,Lineal
+world.workplace_tools,pencil,Bläistëft
+world.workplace_tools,eraser,Radéierer
+world.workplace_tools,marker,Marker
+world.workplace_tools,notepad,Notizblock
+world.workplace_tools,calculator,Taschenrechner
+world.workplace_tools,whiteboard,Whiteboard
+world.workplace_tools,projector,Projekter
+world.workplace_tools,photocopier,Kopéierer
+world.workplace_tools,paper clip,Büroklammer
+world.workplace_tools,helmet,Helm
+world.workplace_tools,gloves,Handschung
+world.workplace_tools,safety glasses,Schutzbrëll
+world.workplace_tools,uniform,Uniform
+world.workplace_tools,badge,Badge
+world.workplace_tools,forklift,Gabelstapler
+world.workplace_tools,crane,Kran
+world.workplace_tools,bulldozer,Bulldozer
+world.workplace_tools,wheelbarrow,Schubkar
+world.workplace_tools,workbench,Werkbank
+world.safety,danger,Gefor
+world.safety,safe,sécher
+world.safety,careful,
+world.safety,fire,Feier
+world.safety,fire extinguisher,Feierläscher
+world.safety,emergency exit,Noutausgank
+world.safety,help,
+world.safety,police,Polizei
+world.safety,warning,Warnung
+world.safety,alarm,Alarm
+world.safety,first aid kit,
+world.safety,seat belt safety,
+world.safety,helmet safety,
+world.safety,crosswalk,Zebrastreif
+world.safety,traffic light,Ampel
+world.safety,red light,roud Liicht
+world.safety,green light,gréng Liicht
+world.safety,speed limit,Geschwindegkeetsbegrenzung
+world.safety,accident,Accident
+world.safety,lost,verluer
+world.safety,slippery,glat
+world.safety,do not touch,
+world.safety,no entry,Zougang verbueden
+world.safety,careful driving,
+world.directions,left,lénks
+world.directions,right,riets
+world.directions,straight,riicht
+world.directions,up,erop
+world.directions,down,erof
+world.directions,here,
+world.directions,there,
+world.directions,far,wäit
+world.directions,near,
+world.directions,corner,Eck
+world.directions,intersection,Kräizung
+world.directions,turn left,lénks dréinen
+world.directions,turn right,riets dréinen
+world.directions,go straight,riicht aus
+world.directions,opposite,géigeniwwer
+world.directions,beside,niewent
+world.directions,middle,Mëtt
+world.directions,where is,wou ass
+world.directions,distance,Distanz
+world.directions,address,
+world.directions,road sign,Verkéiersschëld
+world.directions,map reading,
+world.directions,lost way,
+world.directions,route,Route
+world.shapes_sizes,round,rond
+world.shapes_sizes,square shape,
+world.shapes_sizes,triangle shape,
+world.shapes_sizes,oval,oval
+world.shapes_sizes,star shape,
+world.shapes_sizes,straight line,
+world.shapes_sizes,curve,Kurv
+world.shapes_sizes,big,grouss
+world.shapes_sizes,small,kleng
+world.shapes_sizes,huge,risege
+world.shapes_sizes,tiny,winzeg
+world.shapes_sizes,wide,breet
+world.shapes_sizes,narrow,schmuel
+world.shapes_sizes,long,laang
+world.shapes_sizes,thick,déck
+world.shapes_sizes,thin layer,dënn Schicht
+world.shapes_sizes,flat,flaach
+world.shapes_sizes,deep hole,
+world.shapes_sizes,pattern,Muster
+world.shapes_sizes,striped,gestreift
+world.shapes_sizes,dotted,gepunktéiert
+world.shapes_sizes,size,Gréisst
+world.shapes_sizes,shape,Form
+world.shapes_sizes,corner point,
+world.materials,wood,Holz
+world.materials,metal,Metall
+world.materials,iron metal,Eisen
+world.materials,steel,Stol
+world.materials,gold,Gold
+world.materials,silver,Sëlwer
+world.materials,copper,Kuffer
+world.materials,aluminum,Aluminium
+world.materials,glass material,Glas
+world.materials,plastic material,Plastik
+world.materials,rubber,Gummi
+world.materials,leather,Leder
+world.materials,cotton fabric,Kotteng
+world.materials,wool,Woll
+world.materials,silk,Seid
+world.materials,paper material,Pabeier
+world.materials,cardboard,Karton
+world.materials,stone,Steen
+world.materials,brick,Ziegel
+world.materials,cement,Zement
+world.materials,clay,Lehm
+world.materials,concrete,Beton
+world.materials,marble,Marmer
+world.materials,ceramic,Keramik
+world.wild_animals,lion,Léiw
+world.wild_animals,tiger,Tiger
+world.wild_animals,elephant,Elefant
+world.wild_animals,bear,Bier
+world.wild_animals,wolf,Wollef
+world.wild_animals,fox,Fuuss
+world.wild_animals,deer,Hirsch
+world.wild_animals,monkey,Af
+world.wild_animals,giraffe,Giraff
+world.wild_animals,zebra,Zebra
+world.wild_animals,camel,Kamell
+world.wild_animals,leopard,Leopard
+world.wild_animals,rhinoceros,Noshuer
+world.wild_animals,hippopotamus,Nilpäerd
+world.wild_animals,crocodile,Krokodil
+world.wild_animals,snake,Schlaang
+world.wild_animals,turtle,Schildkröt
+world.wild_animals,rabbit,Kanéngchen
+world.wild_animals,squirrel,Eechhäerchen
+world.wild_animals,jackal,Schakal
+world.wild_animals,kangaroo,Känguru
+world.wild_animals,panda,Panda
+world.wild_animals,gazelle,Gazell
+world.farm_pets,cat,Kaz
+world.farm_pets,dog,Hond
+world.farm_pets,horse,Päerd
+world.farm_pets,donkey,Iesel
+world.farm_pets,cow farm,
+world.farm_pets,buffalo,Büffel
+world.farm_pets,goat farm,Geess
+world.farm_pets,sheep farm,
+world.farm_pets,rooster,Hunn
+world.farm_pets,duck,Ent
+world.farm_pets,goose,Gaas
+world.farm_pets,pigeon,Dauf
+world.farm_pets,parrot,Papagei
+world.farm_pets,fish pet,
+world.farm_pets,hamster,Hamster
+world.farm_pets,kitten,Kätzchen
+world.farm_pets,puppy,Hënnchen
+world.farm_pets,calf,Kaalef
+world.farm_pets,lamb animal,Lämmchen
+world.farm_pets,pet food,Déierenfudder
+world.farm_pets,pet,Haustéier
+world.farm_pets,cage,Käfeg
+world.farm_pets,leash,Leng
+world.birds_insects,bird,Vull
+world.birds_insects,eagle,Adler
+world.birds_insects,owl,Eil
+world.birds_insects,sparrow,Spatz
+world.birds_insects,crow,Kro
+world.birds_insects,falcon,Falk
+world.birds_insects,peacock,Pau
+world.birds_insects,swan,Schwan
+world.birds_insects,ostrich,Strauss
+world.birds_insects,penguin,Pinguin
+world.birds_insects,bee,Bei
+world.birds_insects,butterfly,Päiperlek
+world.birds_insects,ant,Ameis
+world.birds_insects,fly,Mouch
+world.birds_insects,mosquito,Moustique
+world.birds_insects,spider,Spann
+world.birds_insects,beetle,Kéifer
+world.birds_insects,grasshopper,
+world.birds_insects,dragonfly,Libell
+world.birds_insects,ladybug,Mariekäfer
+world.birds_insects,wing,Flillek
+world.birds_insects,nest,Nascht
+world.birds_insects,feather,Fieder
+world.birds_insects,beehive,Beiestack
+world.sea_life,fish,Fësch
+world.sea_life,whale,Wal
+world.sea_life,dolphin,Delfin
+world.sea_life,shark,Hai
+world.sea_life,octopus,Krake
+world.sea_life,jellyfish,Quall
+world.sea_life,starfish,Seestär
+world.sea_life,seahorse,Seepäerd
+world.sea_life,crab animal,Krabb
+world.sea_life,lobster,Hummer
+world.sea_life,seal,Seehond
+world.sea_life,turtle sea,Seeschildkröt
+world.sea_life,clam,Muschel
+world.sea_life,seaweed,Alg
+world.sea_life,fin,Fënn
+world.sea_life,scales,Schuppen
+world.sea_life,gills,Kiemen
+world.sea_life,school of fish,Fëschschwarm
+life.body_health,skin,Haut
+life.body_health,lip,Lëps
+life.body_health,forehead,Stir
+life.body_health,eyebrow,Aebran
+life.body_health,eyelash,Wimper
+life.body_health,palm,Handfläch
+life.body_health,fist,Fauscht
+life.body_health,thumb,Daum
+life.body_health,nail,Nagel
+life.body_health,wrist,Handgelenk
+life.body_health,ankle,Knöchel
+life.body_health,toe,Zéi
+life.body_health,waist,Taille
+life.body_health,throat,Hals
+life.body_health,lung,Lunge
+life.body_health,kidney,Nier
+life.body_health,spine,Wirbelsail
+life.body_health,vein,Ader
+life.body_health,tear,Trän
+life.body_health,voice,Stëmm
+life.relationships,man,Mann
+life.relationships,woman,Fra
+life.relationships,boy,Jong
+life.relationships,girl,Meedchen
+life.relationships,baby,Puppelchen
+life.relationships,child,Kand
+life.relationships,adult,Erwuessenen
+life.relationships,elder,
+life.relationships,people,Leit
+life.relationships,person,Persoun
+life.relationships,family,Famill
+life.relationships,parents,Elteren
+life.relationships,brother-in-law,Schwoger
+life.relationships,orphan,Waise
+life.relationships,widow,Witfra
+life.relationships,leader,
+life.relationships,member,Member
+life.relationships,group,Grupp
+life.relationships,crowd,Menschemass
+life.relationships,pair of friends,
+study.verbs_daily,give,ginn
+study.verbs_daily,take,huelen
+study.verbs_daily,make,maachen
+study.verbs_daily,say,soen
+study.verbs_daily,tell,erzielen
+study.verbs_daily,sit,sëtzen
+study.verbs_daily,stand,stoen
+study.verbs_daily,live,liewen
+study.verbs_daily,find,fannen
+study.verbs_daily,lose,verléieren
+study.verbs_daily,keep,halen
+study.verbs_daily,bring,matbréngen
+study.verbs_daily,show,weisen
+study.verbs_daily,call,ruffen
+study.verbs_daily,try,probéieren
+study.verbs_daily,use,benotzen
+study.verbs_daily,change,änneren
+study.verbs_daily,build,bauen
+study.verbs_daily,break,briechen
+study.verbs_daily,fix,reparéieren
+study.verbs_daily,cut,schneiden
+study.verbs_daily,wash,wäschen
+study.verbs_daily,cook meal,Iessen kachen
+study.verbs_daily,eat,iessen
+study.verbs_daily,drink,drénken
+study.verbs_daily,sleep,schlofen
+study.verbs_daily,wake up,erwächen
+study.verbs_daily,wear,undoen
+study.verbs_daily,open,opmaachen
+study.verbs_daily,close,zoumaachen
+study.verbs_daily,buy,kafen
+study.verbs_daily,pay for,
+study.verbs_daily,meet,treffen
+study.verbs_daily,visit,besichen
+study.verbs_daily,invite,invitéieren
+study.verbs_daily,thank,bedanken
+study.verbs_daily,love,gär hunn
+study.verbs_daily,smile,
+study.verbs_daily,cry,kräischen
+study.verbs_daily,shout,schreien
+study.verbs_daily,whisper,flüstere
+study.verbs_daily,teach,ënnerriichten
+study.verbs_daily,count,zielen
+study.verbs_daily,draw,zeechnen
+study.verbs_daily,sweep,kierten
+study.verbs_daily,pray,bieden
+study.verbs_daily,rest,Rou
+study.verbs_daily,born,gebuer
+study.verbs_daily,grow up,grouss ginn
+study.verbs_daily,die,stierwen
+life.produce,grape,Drauf
+life.produce,apple,Apel
+life.produce,banana,Banann
+life.produce,mango,Mango
+life.produce,watermelon,Wassermeloun
+life.produce,melon,Meloun
+life.produce,pear,Bir
+life.produce,peach,Piesch
+life.produce,plum,Prumm
+life.produce,fig,Fei
+life.produce,pomegranate,Granatapel
+life.produce,strawberry,Äerdbier
+life.produce,guava,Guave
+life.produce,papaya,Papaya
+life.produce,tomato,Tomat
+life.produce,potato,Gromper
+life.produce,eggplant,Aubergine
+life.produce,cauliflower,Blumekéis
+life.produce,cabbage,Kabes
+life.produce,peas,Äerbsen
+life.produce,beans,Bounen
+life.produce,okra,Okra
+life.produce,radish,Radiesercher
+life.produce,beetroot,Rouerten
+life.produce,pumpkin,Kürbis
+life.produce,lettuce,Zalot
+life.produce,coriander,Koriander
+life.produce,parsley,Péiterséilchen
+life.produce,mint,Minz
+life.produce,green chili,gréngen Peffer
+life.spices_grains,oil,Ueleg
+life.spices_grains,salt,Salz
+life.spices_grains,black pepper,schwaarze Peffer
+life.spices_grains,cumin,Kümmel
+life.spices_grains,turmeric,Kurkuma
+life.spices_grains,cinnamon,Zimmt
+life.spices_grains,cardamom,Kardamom
+life.spices_grains,clove,Nelk
+life.spices_grains,vinegar,Esseg
+life.spices_grains,lentils,Lënsen
+life.spices_grains,chickpeas,Kichererbsen
+life.spices_grains,oats,Haferflocken
+life.spices_grains,semolina,Gréiss
+life.spices_grains,yeast,Hef
+life.spices_grains,baking powder,Backpulver
+life.spices_grains,sesame,Sesam
+life.spices_grains,saffron spice,Safran
+life.spices_grains,ginger root,Ingwer
+life.spices_grains,garlic clove,Knuewelech
+life.spices_grains,cooking oil,Kachueleg
+life.clothing,shirt,Hiem
+life.clothing,trousers,Box
+life.clothing,dress,Kleed
+life.clothing,skirt,Rock
+life.clothing,coat,Mantel
+life.clothing,sweater,Pullover
+life.clothing,belt,Gürtel
+life.clothing,socks,Strëmp
+life.clothing,shoes,Schong
+life.clothing,sandals,Sandalen
+life.clothing,boots,Stiwwelen
+life.clothing,pocket,Täsch
+life.clothing,button,Knäppchen
+life.clothing,zipper,Reissverschluss
+life.clothing,sleeve,Ärmel
+life.clothing,collar,Kroon
+life.clothing,pajamas,Pyjama
+life.clothing,traditional dress,
+life.clothing,headscarf,Kopftuch
+life.clothing,turban,Turban
+life.clothing,cap,Kapp
+life.clothing,raincoat,Reenmantel
+life.clothing,gloves clothing,Handschung
+life.clothing,umbrella,Reeschierm
+life.clothing,uniform clothing,Uniform
+home.furniture,sofa bed,
+home.furniture,bunk bed,
+home.furniture,dressing table,
+home.furniture,wall shelf,
+home.furniture,office chair,
+home.furniture,folding chair,
+home.furniture,chest,
+home.furniture,screen divider,
+home.house_rooms,dining room,
+home.house_rooms,children's room,
+home.house_rooms,prayer room,
+home.house_rooms,terrace,
+home.house_rooms,porch,
+home.house_rooms,courtyard,
+home.house_rooms,pantry,
+home.house_rooms,stairs,
+home.house_rooms,chimney,
+home.house_rooms,fence,
+home.tools_repair,paint,
+home.tools_repair,paint roller,
+home.tools_repair,wire,
+home.tools_repair,pipe,
+home.tools_repair,tap,
+home.tools_repair,leak,
+home.tools_repair,crack,
+home.tools_repair,hole,
+home.tools_repair,tool,
+home.tools_repair,measure,
+home.tools_repair,tighten,
+home.tools_repair,loosen,
+home.tools_repair,paint wall,
+home.electronics,earphones,
+home.electronics,microphone,
+home.electronics,webcam,
+home.electronics,hard drive,
+home.electronics,wifi,
+home.electronics,bluetooth,
+home.electronics,touch screen,
+home.electronics,fan,
+home.electronics,air conditioner,
+home.electronics,heater,
+home.electronics,refrigerator,
+home.electronics,microwave,
+home.electronics,vacuum cleaner,
+home.electronics,water heater,
+home.electronics,electric kettle,
+home.electronics,remote battery,
+home.electronics,power cut,
+home.electronics,turn on,
+home.electronics,turn off,
+home.electronics,charge,
+home.electronics,plug in,
+life.drinks,cup of tea,
+life.drinks,cup of water,
+life.drinks,glass,Glas
+life.drinks,bottle,Fläsch
+life.drinks,jug,Kan
+life.drinks,straw,
+life.drinks,sugar in tea,
+life.drinks,black tea,
+life.drinks,spiced tea,
+life.drinks,sweet drink,
+life.drinks,sip,
+life.drinks,quench thirst,
+life.drinks,pour water,
+life.drinks,boiled water,
+life.dairy_bakery,paneer,
+life.dairy_bakery,naan,
+life.dairy_bakery,roti,
+life.dairy_bakery,paratha,
+life.dairy_bakery,sandwich,Sandwich
+life.dairy_bakery,pizza,Pizza
+life.dairy_bakery,cereal,
+life.dairy_bakery,omelette,Omelett
+life.dairy_bakery,boiled egg,gekachent Ee
+life.dairy_bakery,fried egg,Spigelee
+life.dairy_bakery,whipped cream,
+life.dairy_bakery,loaf,
+life.dairy_bakery,crumb,
+life.dairy_bakery,crust,
+life.meat_fish,rice and chicken,
+life.meat_fish,fish curry,
+life.meat_fish,chicken breast,
+life.meat_fish,goat meat,
+life.meat_fish,sausage,Wurscht
+life.meat_fish,fresh meat,
+life.meat_fish,fishing net,
+life.meat_fish,fishbone,
+life.meat_fish,egg,
+life.restaurant,waitress,
+life.restaurant,buffet,
+life.restaurant,fast food,
+life.restaurant,café,
+life.restaurant,canteen,
+life.restaurant,sweet dish,
+life.restaurant,spicy food,
+life.restaurant,not spicy,
+life.restaurant,water please,
+life.restaurant,the bill please,
+life.restaurant,enjoy your meal,
+life.restaurant,I am vegetarian,
+life.restaurant,salt shaker,
+life.restaurant,tray,
+life.personal_care,shaving,Rasuer
+life.personal_care,brushing teeth,Zänn botzen
+life.personal_care,washing hair,
+life.personal_care,trimming nails,
+life.personal_care,combing hair,
+life.personal_care,ablution,
+life.personal_care,bathroom mirror,
+life.personal_care,bath towel,
+life.personal_care,hair dryer,
+life.personal_care,cream,Crème
+life.personal_care,henna,Henna
+life.personal_care,kohl,
+life.personal_care,oil massage,
+life.medical,sick,krank
+life.medical,sore throat,Halswéi
+life.medical,runny nose,
+life.medical,sneeze,niesen
+life.medical,dizzy,schwindeleg
+life.medical,vomit,erbriechen
+life.medical,diarrhea,Duerchfall
+life.medical,rash,Ausschlag
+life.medical,swelling,Schwellung
+life.medical,X-ray,Röntgen
+life.medical,vaccination,Impfung
+life.medical,eye drops,Augentropfen
+life.medical,cough syrup,Houschtensirop
+life.medical,painkiller,Schmäerzmëttel
+life.medical,ointment,Salf
+life.medical,wheelchair,Rollstull
+life.medical,crutches,Krécken
+life.medical,health,Gesondheet
+life.medical,rest,raschten
+life.shopping,bargain,Schnäppchen
+life.shopping,sale,Ausverkaf
+life.shopping,brand,Mark
+life.shopping,label,Etikett
+life.shopping,fresh,frësch
+life.shopping,packet,Pak
+life.shopping,weigh,wéien
+life.shopping,scale shop,
+life.shopping,try on,unprobéieren
+life.shopping,fitting room,Ëmkleedekabin
+life.shopping,return,zréckkommen
+life.shopping,refund,Réckerstattung
+life.shopping,online shopping,
+life.shopping,delivery,Liwwerung
+life.shopping,order online,
+life.shopping,shopping mall,Akafszentrum
+life.shopping,grocery store,Epicerie
+life.hobbies,reading books,
+life.hobbies,painting pictures,
+life.hobbies,taking photos,
+life.hobbies,growing plants,
+life.hobbies,bird watching,
+life.hobbies,walking in the park,
+life.hobbies,board game,Brietspill
+life.hobbies,carrom,
+life.hobbies,ludo,
+life.hobbies,jigsaw,
+life.hobbies,embroidery,Stickerei
+life.hobbies,pottery,
+life.hobbies,woodwork,Holzaarbecht
+life.hobbies,storytelling,
+life.hobbies,learning languages,
+life.hobbies,memorizing,
+life.hobbies,exploring,entdecken

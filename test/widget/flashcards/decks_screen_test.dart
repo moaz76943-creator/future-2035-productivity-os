@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/core/widgets/glass_kit/glass_kit.dart';
+import 'package:future_os/features/flashcards/application/deck_order.dart';
 import 'package:future_os/features/flashcards/data/flashcards_repository.dart';
 import 'package:future_os/features/flashcards/domain/srs_scheduler.dart';
 import 'package:future_os/features/flashcards/presentation/decks_screen.dart';
@@ -258,5 +259,48 @@ void main() {
     final firstAfter = y('أول') < y('ثانٍ') ? 'أول' : 'ثانٍ';
     expect(firstAfter, isNot(firstBefore), reason: 'the dragged order is kept');
     await closeEnv(tester, env);
+  });
+
+  for (final tag in ['en', 'ar']) {
+    testWidgets('each deck has a handle beside it: touch-drag reorders at once ($tag)', (
+      tester,
+    ) async {
+      final env = TestEnv();
+      final repo = FlashcardsRepository(env.db, env.clock);
+      final a = (await tester.runAsync(() => repo.createDeck('أول', color: 0xFF2EC4B6)))!;
+      final b = (await tester.runAsync(() => repo.createDeck('ثانٍ', color: 0xFF6C5CE7)))!;
+      await pumpScreen(tester, const DecksScreen(), localeTag: tag, env: env);
+      await settle(tester);
+      double y(String name) => tester.getTopLeft(find.text(name).first).dy;
+      final firstBefore = y('أول') < y('ثانٍ') ? 'أول' : 'ثانٍ';
+      final handle = find.byKey(Key('deckHandle_${firstBefore == 'أول' ? a : b}'));
+      expect(handle, findsOneWidget, reason: 'a handle sits beside every deck');
+
+      // The handle sits at the end of the row: right in LTR, left in RTL.
+      final screen = tester.getRect(find.byType(DecksScreen));
+      final center = tester.getCenter(handle);
+      expect(tag == 'ar' ? center.dx < screen.center.dx : center.dx > screen.center.dx, isTrue);
+
+      // No long press: touch the handle and move.
+      final drag = await tester.startGesture(center);
+      await tester.pump(const Duration(milliseconds: 50));
+      await drag.moveBy(const Offset(0, 160));
+      await tester.pump();
+      await drag.up();
+      for (var i = 0; i < 3; i++) {
+        await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+        await settle(tester);
+      }
+      final firstAfter = y('أول') < y('ثانٍ') ? 'أول' : 'ثانٍ';
+      expect(firstAfter, isNot(firstBefore), reason: 'the dragged order is kept');
+      await closeEnv(tester, env);
+    });
+  }
+
+  test('moveDeckInOrder only trades the places of the dragged group', () {
+    final all = ['a', 'x', 'b', 'y', 'c'];
+    expect(moveDeckInOrder(all, ['a', 'b', 'c'], 0, 2), ['b', 'x', 'c', 'y', 'a']);
+    expect(moveDeckInOrder(all, ['a', 'b', 'c'], 2, 0), ['c', 'x', 'a', 'y', 'b']);
+    expect(moveDeckInOrder(all, ['x', 'y'], 1, 0), ['a', 'y', 'b', 'x', 'c']);
   });
 }

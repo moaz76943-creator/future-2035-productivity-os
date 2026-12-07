@@ -106,18 +106,24 @@ class _DailyRoundCard extends StatelessWidget {
 
 /// One language: its compact title pill, then its decks
 /// (one column, or two side by side on wide screens).
-class _LanguageSection extends StatelessWidget {
-  const _LanguageSection({required this.code, required this.decks});
+class _LanguageSection extends ConsumerWidget {
+  const _LanguageSection({required this.code, required this.decks, required this.allIds});
 
   final String code;
   final List<DeckRow> decks;
 
+  /// Every deck id in the saved order: a drag inside this section rewrites only its own places.
+  final List<String> allIds;
+
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final l10n = context.l10n;
     final fmt = context.fmt;
     final columns = GlassPageScaffold.isWide(context) ? 2 : 1;
     final rows = (decks.length / columns).ceil();
+    // One column: every deck has a handle and can be dragged at once (no long press). The wide
+    // grid keeps the "Arrange decks" sheet, because a grid has no single line to drag along.
+    final reorderable = columns == 1 && decks.length > 1;
     return SliverMainAxisGroup(
       slivers: [
         SliverToBoxAdapter(
@@ -137,11 +143,64 @@ class _LanguageSection extends StatelessWidget {
         ),
         SliverPadding(
           padding: const EdgeInsets.only(bottom: Space.sm),
-          sliver: SliverList.separated(
-            itemCount: rows,
-            separatorBuilder: (_, _) => const SizedBox(height: Space.sm),
-            itemBuilder: (_, row) =>
-                _DeckRow(decks: decks.skip(row * columns).take(columns).toList(), columns: columns),
+          sliver: reorderable
+              ? SliverReorderableList(
+                  key: Key('deckReorder_$code'),
+                  itemCount: decks.length,
+                  onReorderItem: (from, to) => unawaited(
+                    ref
+                        .read(deckOrderProvider.notifier)
+                        .save(moveDeckInOrder(allIds, [for (final d in decks) d.id], from, to)),
+                  ),
+                  // No elevation shadow while dragging: the page stays light.
+                  proxyDecorator: (child, _, _) =>
+                      Material(type: MaterialType.transparency, child: child),
+                  itemBuilder: (_, i) => Padding(
+                    key: ValueKey(decks[i].id),
+                    padding: EdgeInsetsDirectional.only(
+                      bottom: i == decks.length - 1 ? 0 : Space.sm,
+                    ),
+                    child: _DraggableDeck(deck: decks[i], index: i),
+                  ),
+                )
+              : SliverList.separated(
+                  itemCount: rows,
+                  separatorBuilder: (_, _) => const SizedBox(height: Space.sm),
+                  itemBuilder: (_, row) => _DeckRow(
+                    decks: decks.skip(row * columns).take(columns).toList(),
+                    columns: columns,
+                  ),
+                ),
+        ),
+      ],
+    );
+  }
+}
+
+/// A deck tile with its drag handle at the end of the row (the end follows the reading direction).
+class _DraggableDeck extends StatelessWidget {
+  const _DraggableDeck({required this.deck, required this.index});
+
+  final DeckRow deck;
+  final int index;
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      children: [
+        Expanded(child: _DeckTile(deck: deck)),
+        ReorderableDragStartListener(
+          index: index,
+          child: Semantics(
+            label: context.l10n.flashDragHandle,
+            child: Padding(
+              key: Key('deckHandle_${deck.id}'),
+              padding: const EdgeInsets.symmetric(
+                horizontal: Space.xs,
+                vertical: Space.sm,
+              ),
+              child: const Icon(Icons.drag_indicator_rounded, color: DeepFocusVisuals.textMuted),
+            ),
           ),
         ),
       ],
