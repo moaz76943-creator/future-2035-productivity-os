@@ -1695,6 +1695,11 @@
    "en": "arm",
    "note": ""
   },
+  "arthritis": {
+   "emoji": "",
+   "en": "arthritis",
+   "note": "Joint inflammation causing pain and stiffness"
+  },
   "asthma": {
    "emoji": "",
    "en": "asthma",
@@ -1731,6 +1736,11 @@
    "emoji": "",
    "en": "breath",
    "note": "air taken into lungs"
+  },
+  "bronchitis": {
+   "emoji": "",
+   "en": "bronchitis",
+   "note": "Inflammation of the bronchial tubes causing cough"
   },
   "bruise": {
    "emoji": "",
@@ -1788,6 +1798,16 @@
    "en": "cough",
    "note": ""
   },
+  "dehydration": {
+   "emoji": "",
+   "en": "dehydration",
+   "note": "Excessive loss of body fluids"
+  },
+  "dermatitis": {
+   "emoji": "",
+   "en": "dermatitis",
+   "note": "Skin inflammation with redness and itching"
+  },
   "diagnosis": {
    "emoji": "",
    "en": "diagnosis",
@@ -1823,6 +1843,11 @@
    "emoji": "",
    "en": "ear",
    "note": ""
+  },
+  "eczema": {
+   "emoji": "",
+   "en": "eczema",
+   "note": "Chronic itchy, inflamed skin condition"
   },
   "elbow": {
    "ar": "كوع",
@@ -1983,6 +2008,11 @@
    "en": "inflammation",
    "note": "immune response causing redness, heat, swelling"
   },
+  "insomnia": {
+   "emoji": "",
+   "en": "insomnia",
+   "note": "Persistent difficulty falling or staying asleep"
+  },
   "intestine": {
    "emoji": "",
    "en": "intestine",
@@ -2010,6 +2040,11 @@
    "en": "lymph",
    "note": "clear fluid transporting immune cells through lymphatic syst"
   },
+  "malnutrition": {
+   "emoji": "",
+   "en": "malnutrition",
+   "note": "Insufficient nutrient intake for health"
+  },
   "medicine": {
    "ar": "دواء",
    "emoji": "",
@@ -2020,6 +2055,11 @@
    "emoji": "",
    "en": "metabolism",
    "note": "chemical processes sustaining life and energy use"
+  },
+  "migraine": {
+   "emoji": "",
+   "en": "migraine",
+   "note": "Severe recurring headache often with nausea"
   },
   "mouth": {
    "ar": "فم",
@@ -2049,10 +2089,25 @@
    "en": "nose",
    "note": ""
   },
+  "osteoporosis": {
+   "emoji": "",
+   "en": "osteoporosis",
+   "note": "Bone density loss leading to fragile bones"
+  },
   "pancreas": {
    "emoji": "",
    "en": "pancreas",
    "note": "gland producing digestive enzymes and insulin"
+  },
+  "pneumonia": {
+   "emoji": "",
+   "en": "pneumonia",
+   "note": "Lung infection causing fever and difficulty breathing"
+  },
+  "psoriasis": {
+   "emoji": "",
+   "en": "psoriasis",
+   "note": "Autoimmune skin disease with scaly patches"
   },
   "pulse": {
    "emoji": "",
@@ -3452,7 +3507,123 @@
    "note": "thin outer peel of citrus fruit used to add flavor"
   }
  },
- "life.greetings_manners": {},
+ "life.greetings_manners": {
+  "afternoon": {
+   "emoji": "",
+   "en": "afternoon",
+   "note": "short for good afternoon"
+  },
+  "bye": {
+   "emoji": "",
+   "en": "bye",
+   "note": "casual farewell"
+  },
+  "evening": {
+   "emoji": "",
+   "en": "evening",
+   "note": "short for good evening"
+  },
+  "farewell": {
+   "emoji": "",
+   "en": "farewell",
+   "note": "formal goodbye"
+  },
+  "fine": {
+   "emoji": "",
+   "en": "fine",
+   "note": "response meaning well"
+  },
+  "good": {
+   "emoji": "",
+   "en": "good",
+   "note": "positive response"
+  },
+  "goodbye": {
+   "emoji": "",
+   "en": "goodbye",
+   "note": "formal farewell"
+  },
+  "greetings": {
+   "emoji": "",
+   "en": "greetings",
+   "note": "formal hello"
+  },
+  "hello": {
+   "emoji": "",
+   "en": "hello",
+   "note": "standard greeting"
+  },
+  "hi": {
+   "emoji": "",
+   "en": "hi",
+   "note": "informal greeting"
+  },
+  "kindly": {
+   "emoji": "",
+   "en": "kindly",
+   "note": "polite request adverb"
+  },
+  "later": {
+   "emoji": "",
+   "en": "later",
+   "note": "short for see you later"
+  },
+  "morning": {
+   "emoji": "",
+   "en": "morning",
+   "note": "short for good morning"
+  },
+  "night": {
+   "emoji": "",
+   "en": "night",
+   "note": "short for good night"
+  },
+  "okay": {
+   "emoji": "",
+   "en": "okay",
+   "note": "agreement or acceptance"
+  },
+  "pardon": {
+   "emoji": "",
+   "en": "pardon",
+   "note": "request to repeat or apology"
+  },
+  "please": {
+   "emoji": "",
+   "en": "please",
+   "note": "polite request marker"
+  },
+  "polite": {
+   "emoji": "",
+   "en": "polite",
+   "note": "showing good manners"
+  },
+  "regards": {
+   "emoji": "",
+   "en": "regards",
+   "note": "closing in messages"
+  },
+  "respect": {
+   "emoji": "",
+   "en": "respect",
+   "note": "showing consideration"
+  },
+  "sorry": {
+   "emoji": "",
+   "en": "sorry",
+   "note": "apology"
+  },
+  "thanks": {
+   "emoji": "",
+   "en": "thanks",
+   "note": "informal thank you"
+  },
+  "welcome": {
+   "emoji": "",
+   "en": "welcome",
+   "note": "greeting or response to thanks"
+  }
+ },
  "life.produce": {
   "apple": {
    "ar": "تفاحة",
@@ -4331,11 +4502,26 @@
   }
  },
  "study.grammar_links": {
+  "accordingly": {
+   "emoji": "",
+   "en": "accordingly",
+   "note": "indicates an action follows logically from the facts"
+  },
+  "additionally": {
+   "emoji": "",
+   "en": "additionally",
+   "note": "adds extra information to the previous point"
+  },
   "after": {
    "ar": "بعد",
    "emoji": "",
    "en": "after",
    "note": ""
+  },
+  "alternatively": {
+   "emoji": "",
+   "en": "alternatively",
+   "note": "presents another option or possibility"
   },
   "always": {
    "ar": "دائماً",
@@ -4373,17 +4559,72 @@
    "en": "but",
    "note": ""
   },
+  "comparatively": {
+   "emoji": "",
+   "en": "comparatively",
+   "note": "measured or judged by comparison"
+  },
+  "consequently": {
+   "emoji": "",
+   "en": "consequently",
+   "note": "shows a direct result of the previous statement"
+  },
+  "conversely": {
+   "emoji": "",
+   "en": "conversely",
+   "note": "introduces the opposite or reverse situation"
+  },
+  "correspondingly": {
+   "emoji": "",
+   "en": "correspondingly",
+   "note": "in a way that matches or relates to something"
+  },
   "during": {
    "ar": "خلال",
    "emoji": "",
    "en": "during",
    "note": ""
   },
+  "equally": {
+   "emoji": "",
+   "en": "equally",
+   "note": "to the same degree or in the same way"
+  },
+  "eventually": {
+   "emoji": "",
+   "en": "eventually",
+   "note": "in the end after a long time or delay"
+  },
+  "evidently": {
+   "emoji": "",
+   "en": "evidently",
+   "note": "clearly or obviously based on evidence"
+  },
+  "explicitly": {
+   "emoji": "",
+   "en": "explicitly",
+   "note": "stated clearly and in detail, leaving no doubt"
+  },
+  "formerly": {
+   "emoji": "",
+   "en": "formerly",
+   "note": "in the past or at an earlier time"
+  },
+  "furthermore": {
+   "emoji": "",
+   "en": "furthermore",
+   "note": "adds a stronger point to what was said"
+  },
   "he": {
    "ar": "هو",
    "emoji": "",
    "en": "he",
    "note": ""
+  },
+  "hence": {
+   "emoji": "",
+   "en": "hence",
+   "note": "means for this reason or from this time"
   },
   "here": {
    "ar": "هنا",
@@ -4403,17 +4644,52 @@
    "en": "in",
    "note": ""
   },
+  "incidentally": {
+   "emoji": "",
+   "en": "incidentally",
+   "note": "adds a minor point or digression"
+  },
+  "likewise": {
+   "emoji": "",
+   "en": "likewise",
+   "note": "shows the same applies to another subject"
+  },
   "meanwhile": {
    "ar": "بينما",
    "emoji": "",
    "en": "meanwhile",
    "note": ""
   },
+  "moreover": {
+   "emoji": "",
+   "en": "moreover",
+   "note": "introduces an additional and important reason"
+  },
+  "namely": {
+   "emoji": "",
+   "en": "namely",
+   "note": "introduces specific details or examples"
+  },
   "never": {
    "ar": "أبداً",
    "emoji": "",
    "en": "never",
    "note": ""
+  },
+  "nevertheless": {
+   "emoji": "",
+   "en": "nevertheless",
+   "note": "contrasts a point despite what was just said"
+  },
+  "nonetheless": {
+   "emoji": "",
+   "en": "nonetheless",
+   "note": "means despite that fact or concession"
+  },
+  "notably": {
+   "emoji": "",
+   "en": "notably",
+   "note": "highlights something worthy of attention"
   },
   "now": {
    "ar": "الآن",
@@ -4439,17 +4715,37 @@
    "en": "or",
    "note": ""
   },
+  "precisely": {
+   "emoji": "",
+   "en": "precisely",
+   "note": "exactly or with sharp accuracy"
+  },
+  "previously": {
+   "emoji": "",
+   "en": "previously",
+   "note": "at an earlier time or before the present"
+  },
   "quickly": {
    "ar": "سريعاً",
    "emoji": "",
    "en": "quickly",
    "note": ""
   },
+  "rather": {
+   "emoji": "",
+   "en": "rather",
+   "note": "indicates a preference or correction of focus"
+  },
   "she": {
    "ar": "هي",
    "emoji": "",
    "en": "she",
    "note": ""
+  },
+  "similarly": {
+   "emoji": "",
+   "en": "similarly",
+   "note": "compares two things sharing a characteristic"
   },
   "slowly": {
    "ar": "ببطء",
@@ -4462,6 +4758,16 @@
    "emoji": "",
    "en": "sometimes",
    "note": ""
+  },
+  "specifically": {
+   "emoji": "",
+   "en": "specifically",
+   "note": "refers to a precise detail or particular case"
+  },
+  "subsequently": {
+   "emoji": "",
+   "en": "subsequently",
+   "note": "happens later in time or order"
   },
   "there": {
    "ar": "هناك",
@@ -4480,6 +4786,11 @@
    "emoji": "",
    "en": "they",
    "note": ""
+  },
+  "thus": {
+   "emoji": "",
+   "en": "thus",
+   "note": "shows the conclusion or result of an argument"
   },
   "together": {
    "ar": "معاً",
@@ -4504,6 +4815,11 @@
    "emoji": "",
    "en": "we",
    "note": ""
+  },
+  "whereas": {
+   "emoji": "",
+   "en": "whereas",
+   "note": "contrasts two facts or situations directly"
   },
   "you": {
    "ar": "أنت",
@@ -5232,6 +5548,11 @@
    "en": "after you",
    "note": "Polite gesture letting someone go first"
   },
+  "at_your_earliest_convenience": {
+   "emoji": "",
+   "en": "at your earliest convenience",
+   "note": "Formal request for action when the other person has time"
+  },
   "best_regards": {
    "emoji": "",
    "en": "Best regards",
@@ -5594,6 +5915,11 @@
    "emoji": "",
    "en": "Please allow me to clarify",
    "note": "Asking permission to explain"
+  },
+  "please_dont_hesitate_to": {
+   "emoji": "",
+   "en": "please don't hesitate to",
+   "note": "Encourages someone to act freely without worry"
   },
   "please_feel_free_to_reach_out": {
    "emoji": "",
