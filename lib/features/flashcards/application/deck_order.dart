@@ -37,3 +37,15 @@ List<DeckRow> orderDecks(List<DeckRow> decks, List<String> order) {
   sorted.sort((a, b) => (pos[a.id] ?? 1 << 30).compareTo(pos[b.id] ?? 1 << 30));
   return sorted;
 }
+
+/// The whole saved order after moving one deck inside a group of the list (for example one language
+/// section): [groupIds] are the decks of that group in the order shown, [from] and [to] are the
+/// indices of the drag (to = the place after the removal). Decks of other groups keep their places;
+/// the group's decks only trade the places they already held.
+List<String> moveDeckInOrder(List<String> allIds, List<String> groupIds, int from, int to) {
+  final moved = [...groupIds];
+  moved.insert(to, moved.removeAt(from));
+  final inGroup = groupIds.toSet();
+  var next = 0;
+  return [for (final id in allIds) inGroup.contains(id) ? moved[next++] : id];
+}
