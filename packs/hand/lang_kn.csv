@@ -1,0 +1,1812 @@
+branch,en,kn
+home.furniture,chair,ಕುರ್ಚಿ
+home.furniture,table,ಮೇಜು
+home.furniture,sofa,ಸೋಫಾ
+home.furniture,bed,ಮಂಚ
+home.furniture,wardrobe,ಬೀರು
+home.furniture,bookshelf,ಪುಸ್ತಕದ ಕಪಾಟು
+home.furniture,desk,ಬರೆಯುವ ಮೇಜು
+home.furniture,drawer,ಡ್ರಾಯರ್
+home.furniture,stool,ಪೀಠ
+home.furniture,armchair,ತೋಳುಕುರ್ಚಿ
+home.furniture,cabinet,ಅಲ್ಮೆರಾ
+home.furniture,shelf,ಕಪಾಟು
+home.furniture,dining table,ಊಟದ ಮೇಜು
+home.furniture,coffee table,ಮಧ್ಯದ ಮೇಜು
+home.furniture,mirror,ಕನ್ನಡಿ
+home.furniture,carpet,ರತ್ನಗಂಬಳಿ
+home.furniture,curtain,ಪರದೆ
+home.furniture,cushion,ದಿಂಬು
+home.furniture,bench,ಉದ್ದನೆಯ ಆಸನ
+home.furniture,cupboard,ಅಡುಗೆ ಮನೆಯ ಕಪಾಟು
+home.furniture,crib,ತೊಟ್ಟಿಲು
+home.furniture,hanger,ಬಟ್ಟೆ ನೇತು ಹಾಕುವ ಹ್ಯಾಂಗರ್
+home.furniture,shoe rack,ಚಪ್ಪಲಿ ಇಡುವ ಸ್ಟ್ಯಾಂಡ್
+home.furniture,nightstand,ಹಾಸಿಗೆ ಪಕ್ಕದ ಮೇಜು
+home.house_rooms,living room,ಕೂರುವ ಕೋಣೆ
+home.house_rooms,bedroom,ಮಲಗುವ ಕೋಣೆ
+home.house_rooms,kitchen,ಅಡುಗೆ ಮನೆ
+home.house_rooms,bathroom,ಸ್ನಾನದ ಕೋಣೆ
+home.house_rooms,toilet,ಶೌಚಾಲಯ
+home.house_rooms,hall,ಸಭಾಂಗಣ
+home.house_rooms,balcony,ಬಾಲ್ಕನಿ
+home.house_rooms,garage,ವಾಹನ ಶೆಡ್
+home.house_rooms,attic,ಮಾಳಿಗೆ ಕೋಣೆ
+home.house_rooms,basement,ನೆಲಮಾಳಿಗೆ
+home.house_rooms,roof,ಮೇಲ್ಛಾವಣಿ
+home.house_rooms,corridor,ಕಾರಿಡಾರ್
+home.house_rooms,staircase,ಮೆಟ್ಟಿಲುಗಳು
+home.house_rooms,yard,ಅಂಗಳ
+home.house_rooms,garden,ತೋಟ
+home.house_rooms,guest room,ಅತಿಥಿಗಳ ಕೋಣೆ
+home.house_rooms,study room,ಓದುವ ಕೋಣೆ
+home.house_rooms,storeroom,ಉಗ್ರಾಣ
+home.house_rooms,laundry room,ಬಟ್ಟೆ ಒಗೆಯುವ ಕೋಣೆ
+home.house_rooms,entrance,ಪ್ರವೇಶದ್ವಾರ
+home.house_rooms,ceiling,ಒಳ ಛಾವಣಿ
+home.house_rooms,floor,ನೆಲ
+home.house_rooms,wall,ಗೋಡೆ
+home.house_rooms,window sill,ಕಿಟಕಿಯ ಅಂಚು
+home.tools_repair,hammer,ಸುತ್ತಿಗೆ
+home.tools_repair,screwdriver,ಸ್ಕ್ರೂಡ್ರೈವರ್
+home.tools_repair,wrench,ರೆಂಚ್
+home.tools_repair,pliers,ಇಕ್ಕಳ
+home.tools_repair,saw,ಗರಗಸ
+home.tools_repair,drill,ಡ್ರಿಲ್
+home.tools_repair,nail,ಮೊಳೆ
+home.tools_repair,screw,ತಿರುಪು
+home.tools_repair,bolt,ಬೋಲ್ಟ್
+home.tools_repair,nut,ನಟ್ಟು
+home.tools_repair,ladder,ಏಣಿ
+home.tools_repair,toolbox,ಉಪಕರಣ ಪೆಟ್ಟಿಗೆ
+home.tools_repair,tape measure,ಅಳತೆ ಪಟ್ಟಿ
+home.tools_repair,glue,ಅಂಟು
+home.tools_repair,paintbrush,ಬಣ್ಣದ ಕುಂಚ
+home.tools_repair,sandpaper,ಮರಳು ಕಾಗದ
+home.tools_repair,spirit level,ಮಟ್ಟ ನೋಡುವ ಸಾಧನ
+home.tools_repair,flashlight,ಟಾರ್ಚ್
+home.tools_repair,extension cord,ವಿಸ್ತರಣಾ ತಂತಿ
+home.tools_repair,spanner,ಸ್ಪ್ಯಾನರ್
+home.tools_repair,chisel,ಉಳಿ
+home.tools_repair,shovel,ಸಲಿಕೆ
+home.tools_repair,rope,ಹಗ್ಗ
+home.tools_repair,repair,ದುರಸ್ತಿ
+home.electronics,television,ದೂರದರ್ಶನ
+home.electronics,remote control,ರಿಮೋಟ್
+home.electronics,computer,ಗಣಕಯಂತ್ರ
+home.electronics,laptop,ಲ್ಯಾಪ್‌ಟಾಪ್
+home.electronics,tablet,ಟ್ಯಾಬ್ಲೆಟ್
+home.electronics,mobile phone,ಮೊಬೈಲ್ ಫೋನ್
+home.electronics,charger,ಚಾರ್ಜರ್
+home.electronics,battery,ಬ್ಯಾಟರಿ
+home.electronics,headset,ಹೆಡ್‌ಸೆಟ್
+home.electronics,keyboard,ಕೀಬೋರ್ಡ್
+home.electronics,computer mouse,ಮೌಸ್
+home.electronics,monitor,ಮಾನಿಟರ್
+home.electronics,printer,ಪ್ರಿಂಟರ್
+home.electronics,camera,ಕ್ಯಾಮೆರಾ
+home.electronics,router,ರೂಟರ್
+home.electronics,cable,ಕೇಬಲ್
+home.electronics,plug,ಪ್ಲಗ್
+home.electronics,socket,ಸಾಕೆಟ್
+home.electronics,switch,ಸ್ವಿಚ್
+home.electronics,power bank,ಪವರ್ ಬ್ಯಾಂಕ್
+home.electronics,speaker,ಧ್ವನಿವರ್ಧಕ
+home.electronics,display,ಪರದೆ ಪ್ರದರ್ಶಕ
+home.electronics,flash drive,ಪೆನ್ ಡ್ರೈವ್
+home.electronics,smart watch,ಸ್ಮಾರ್ಟ್ ಗಡಿಯಾರ
+home.bedding_laundry,pillow,ತಲೆದಿಂಬು
+home.bedding_laundry,blanket,ಕಂಬಳಿ
+home.bedding_laundry,bed sheet,ಹಾಸಿಗೆ ಹೊದಿಕೆ
+home.bedding_laundry,mattress,ಹಾಸಿಗೆ
+home.bedding_laundry,quilt,ರಜಾಯಿ
+home.bedding_laundry,pillowcase,ದಿಂಬಿನ ಕವರ್
+home.bedding_laundry,duvet,ತೆಳುವಾದ ರಜಾಯಿ
+home.bedding_laundry,detergent,ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ
+home.bedding_laundry,washing machine,ಬಟ್ಟೆ ಒಗೆಯುವ ಯಂತ್ರ
+home.bedding_laundry,clothesline,ಬಟ್ಟೆ ಒಣಗಿಸುವ ಹಗ್ಗ
+home.bedding_laundry,clothes peg,ಬಟ್ಟೆ ಕ್ಲಿಪ್
+home.bedding_laundry,iron,ಇಸ್ತ್ರಿ ಪೆಟ್ಟಿಗೆ
+home.bedding_laundry,ironing board,ಇಸ್ತ್ರಿ ಮೇಜು
+home.bedding_laundry,laundry basket,ಕೊಳೆ ಬಟ್ಟೆ ಬುಟ್ಟಿ
+home.bedding_laundry,fabric softener,ಬಟ್ಟೆ ಮೃದುಗೊಳಿಸುವ ದ್ರವ
+home.bedding_laundry,stain,ಕಲೆ
+home.bedding_laundry,dryer,ಬಟ್ಟೆ ಒಣಗಿಸುವ ಯಂತ್ರ
+home.bedding_laundry,folded clothes,ಮಡಿಚಿದ ಬಟ್ಟೆಗಳು
+home.bedding_laundry,bed cover,ಹಾಸಿಗೆ ಮುಚ್ಚಳ
+home.bedding_laundry,prayer mat,ನಮಾಜ್ ಚಾಪೆ
+home.cooking_tools,pot,ಪಾತ್ರೆ
+home.cooking_tools,pan,ಬಾಣಲೆ
+home.cooking_tools,frying pan,ಹೆಂಚು
+home.cooking_tools,kettle,ಕೆಟಲ್
+home.cooking_tools,ladle,ಸೌಟು
+home.cooking_tools,spatula,ಕಾವಲಿ ಸೌಟು
+home.cooking_tools,whisk,ಕಡೆಗೋಲು
+home.cooking_tools,grater,ತುರಿಮಣೆ
+home.cooking_tools,colander,ಜರಡಿ
+home.cooking_tools,cutting board,ತರಕಾರಿ ಕತ್ತರಿಸುವ ಹಲಗೆ
+home.cooking_tools,rolling pin,ಚಪಾತಿ ಲಟ್ಟಣಿಗೆ
+home.cooking_tools,measuring cup,ಅಳತೆ ಕಪ್
+home.cooking_tools,pressure cooker,ಪ್ರೆಷರ್ ಕುಕ್ಕರ್
+home.cooking_tools,teapot,ಚಹಾ ಪಾತ್ರೆ
+home.cooking_tools,tongs,ಇಕ್ಕುಳ
+home.cooking_tools,peeler,ಸಿಪ್ಪೆ ತೆಗೆಯುವ ಸಾಧನ
+home.cooking_tools,baking tray,ಬೇಕಿಂಗ್ ಟ್ರೇ
+home.cooking_tools,lid,ಮುಚ್ಚಳ
+home.cooking_tools,mortar and pestle,ಒರಳು ಮತ್ತು ಒನಕೆ
+home.cooking_tools,oven mitt,ಓವನ್ ಕೈಗವಸು
+home.cooking_tools,blender,ಮಿಕ್ಸರ್
+home.cooking_tools,strainer,ಸಣ್ಣ ಜರಡಿ
+home.cooking_tools,apron,ಅಡುಗೆ ಏಪ್ರನ್
+home.doors_windows,door,ಬಾಗಿಲು
+home.doors_windows,window,ಕಿಟಕಿ
+home.doors_windows,handle,ಹಿಡಿಕೆ
+home.doors_windows,lock,ಬೀಗ
+home.doors_windows,key,ಬೀಗದ ಕೈ
+home.doors_windows,doorbell,ಬಾಗಿಲ ಗಂಟೆ
+home.doors_windows,hinge,ಕೀಲು
+home.doors_windows,gate,ಮುಖ್ಯ ಗೇಟು
+home.doors_windows,glass,ಗಾಜು
+home.doors_windows,curtain rod,ಪರದೆ ಕೋಲು
+home.doors_windows,shutter,ಕಿಟಕಿ ರೆಕ್ಕೆ
+home.doors_windows,doorway,ಹೊಸ್ತಿಲು
+home.doors_windows,frame,ಚೌಕಟ್ಟು
+home.doors_windows,screen door,ಜಾಲರಿ ಬಾಗಿಲು
+home.doors_windows,blinds,ಕಿಟಕಿ ಪರದೆ
+home.doors_windows,peephole,ಬಾಗಿಲ ರಂಧ್ರ
+home.doors_windows,latch,ಚಿಲಕ
+home.doors_windows,knock,ಬಾಗಿಲು ತಟ್ಟುವುದು
+home.decor_light,lamp,ದೀಪ
+home.decor_light,light bulb,ವಿದ್ಯುತ್ ಬಲ್ಬ್
+home.decor_light,chandelier,ತೂಗು ದೀಪ
+home.decor_light,candle,ಮೇಣದ ಬತ್ತಿ
+home.decor_light,vase,ಹೂದಾನಿ
+home.decor_light,picture frame,ಚಿತ್ರದ ಚೌಕಟ್ಟು
+home.decor_light,painting,ವರ್ಣಚಿತ್ರ
+home.decor_light,wallpaper,ಗೋಡೆ ಕಾಗದ
+home.decor_light,clock,ಗೋಡೆ ಗಡಿಯಾರ
+home.decor_light,rug,ಚಿಕ್ಕ ರತ್ನಗಂಬಳಿ
+home.decor_light,flower pot,ಹೂವಿನ ಕುಂಡ
+home.decor_light,night light,ರಾತ್ರಿ ದೀಪ
+home.decor_light,lantern,ಲಾಂದ್ರ
+home.decor_light,shade,ದೀಪದ ಹೊದಿಕೆ
+home.decor_light,ornament,ಅಲಂಕಾರ ವಸ್ತು
+home.decor_light,sunlight,ಬಿಸಿಲು
+home.decor_light,shadow,ನೆರಳು
+home.decor_light,bright,ಪ್ರಕಾಶಮಾನವಾದ
+home.decor_light,dim,ಮಂದವಾದ
+life.drinks,water,ನೀರು
+life.drinks,juice,ರಸ
+life.drinks,tea,ಚಹಾ
+life.drinks,coffee,ಕಾಫಿ
+life.drinks,milk,ಹಾಲು
+life.drinks,lemonade,ನಿಂಬೆ ಪಾನಕ
+life.drinks,orange juice,ಕಿತ್ತಳೆ ರಸ
+life.drinks,apple juice,ಸೇಬು ರಸ
+life.drinks,mineral water,ಖನಿಜ ನೀರು
+life.drinks,sparkling water,ಸೋಡಾ
+life.drinks,soda,ತಂಪು ಪಾನೀಯ
+life.drinks,smoothie,ಸ್ಮೂದಿ
+life.drinks,milkshake,ಮಿಲ್ಕ್ ಶೇಕ್
+life.drinks,green tea,ಹಸಿರು ಚಹಾ
+life.drinks,mint tea,ಪುದೀನಾ ಚಹಾ
+life.drinks,hot chocolate,ಬಿಸಿ ಚಾಕೊಲೇಟ್
+life.drinks,buttermilk,ಮಜ್ಜಿಗೆ
+life.drinks,yogurt drink,ಮೊಸರಿನ ಪಾನೀಯ
+life.drinks,coconut water,ಎಳನೀರು
+life.drinks,pomegranate juice,ದಾಳಿಂಬೆ ರಸ
+life.drinks,carrot juice,ಕ್ಯಾರೆಟ್ ರಸ
+life.drinks,ice,ಮಂಜುಗಡ್ಡೆ
+life.drinks,cold drink,ತಣ್ಣನೆಯ ಪಾನೀಯ
+life.drinks,hot drink,ಬಿಸಿ ಪಾನೀಯ
+life.drinks,thirsty,ಬಾಯಾರಿಕೆ
+life.dairy_bakery,bread,ರೊಟ್ಟಿ
+life.dairy_bakery,butter,ಬೆಣ್ಣೆ
+life.dairy_bakery,cheese,ಗಿಣ್ಣು
+life.dairy_bakery,yogurt,ಮೊಸರು
+life.dairy_bakery,cream,ಕೆನೆ
+life.dairy_bakery,cake,ಕೇಕ್
+life.dairy_bakery,biscuit,ಬಿಸ್ಕತ್ತು
+life.dairy_bakery,toast,ಸುಟ್ಟ ಬ್ರೆಡ್
+life.dairy_bakery,bun,ಬನ್
+life.dairy_bakery,croissant,ಕ್ರೋಸಾಂ
+life.dairy_bakery,flour,ಹಿಟ್ಟು
+life.dairy_bakery,dough,ನಾದಿದ ಹಿಟ್ಟು
+life.dairy_bakery,bakery,ಬೇಕರಿ
+life.dairy_bakery,pie,ಪೈ
+life.dairy_bakery,muffin,ಮಫಿನ್
+life.dairy_bakery,baguette,ಬ್ಯಾಗೆಟ್
+life.dairy_bakery,flatbread,ಚಪಾತಿ
+life.dairy_bakery,fresh cheese,ತಾಜಾ ಗಿಣ್ಣು
+life.dairy_bakery,ghee,ತುಪ್ಪ
+life.dairy_bakery,cream cheese,ಕ್ರೀಮ್ ಚೀಸ್
+life.dairy_bakery,sliced bread,ಹೋಳು ಮಾಡಿದ ಬ್ರೆಡ್
+life.dairy_bakery,whole wheat bread,ಗೋಧಿ ಬ್ರೆಡ್
+life.dairy_bakery,egg,ಮೊಟ್ಟೆ
+life.dairy_bakery,baked,ಬೇಯಿಸಿದ
+life.meat_fish,chicken,ಕೋಳಿ ಮಾಂಸ
+life.meat_fish,beef,ದನದ ಮಾಂಸ
+life.meat_fish,lamb,ಕುರಿಮರಿ ಮಾಂಸ
+life.meat_fish,mutton,ಮೇಕೆ ಮಾಂಸ
+life.meat_fish,fish,ಮೀನು
+life.meat_fish,shrimp,ಸೀಗಡಿ
+life.meat_fish,tuna,ಟ್ಯೂನಾ
+life.meat_fish,salmon,ಸಾಲ್ಮನ್
+life.meat_fish,minced meat,ಕೊಚ್ಚಿದ ಮಾಂಸ
+life.meat_fish,meatball,ಮಾಂಸದ ಉಂಡೆ
+life.meat_fish,kebab,ಕಬಾಬ್
+life.meat_fish,grilled chicken,ಸುಟ್ಟ ಕೋಳಿ
+life.meat_fish,roast,ಹುರಿದ ಮಾಂಸ
+life.meat_fish,steak,ಸ್ಟೀಕ್
+life.meat_fish,liver,ಯಕೃತ್ತು
+life.meat_fish,turkey,ಟರ್ಕಿ ಕೋಳಿ
+life.meat_fish,sardine,ಸಾರ್ಡಿನ್ ಮೀನು
+life.meat_fish,crab,ಏಡಿ
+life.meat_fish,fish fillet,ಮೀನಿನ ತುಂಡು
+life.meat_fish,bone broth,ಮೂಳೆ ಸಾರು
+life.meat_fish,halal meat,ಹಲಾಲ್ ಮಾಂಸ
+life.meat_fish,fresh fish,ತಾಜಾ ಮೀನು
+life.meat_fish,frozen meat,ಹೆಪ್ಪುಗಟ್ಟಿದ ಮಾಂಸ
+life.meat_fish,butcher,ಕಟುಕ
+life.sweets_snacks,chocolate,ಚಾಕೊಲೇಟ್
+life.sweets_snacks,candy,ಮಿಠಾಯಿ
+life.sweets_snacks,ice cream,ಐಸ್ ಕ್ರೀಮ್
+life.sweets_snacks,cookie,ಕುಕೀ
+life.sweets_snacks,chips,ಚಿಪ್ಸ್
+life.sweets_snacks,popcorn,ಪಾಪ್‌ಕಾರ್ನ್
+life.sweets_snacks,nuts,ಬೀಜಗಳು
+life.sweets_snacks,almond,ಬಾದಾಮಿ
+life.sweets_snacks,peanut,ಕಡಲೆಕಾಯಿ
+life.sweets_snacks,cashew,ಗೋಡಂಬಿ
+life.sweets_snacks,raisin,ಒಣ ದ್ರಾಕ್ಷಿ
+life.sweets_snacks,dates,ಖರ್ಜೂರ
+life.sweets_snacks,honey,ಜೇನುತುಪ್ಪ
+life.sweets_snacks,jam,ಜಾಮ್
+life.sweets_snacks,pudding,ಪುಡ್ಡಿಂಗ್
+life.sweets_snacks,sweet,ಸಿಹಿ ತಿನಿಸು
+life.sweets_snacks,baklava,ಬಕ್ಲಾವಾ
+life.sweets_snacks,donut,ಡೋನಟ್
+life.sweets_snacks,dried fruit,ಒಣ ಹಣ್ಣುಗಳು
+life.sweets_snacks,granola,ಗ್ರಾನೋಲಾ
+life.sweets_snacks,pancake,ಪ್ಯಾನ್‌ಕೇಕ್
+life.sweets_snacks,snack,ತಿಂಡಿ
+life.sweets_snacks,sugar,ಸಕ್ಕರೆ
+life.sweets_snacks,sweetness,ಸಿಹಿ ರುಚಿ
+life.sweets_snacks,dessert,ಸಿಹಿ ಭಕ್ಷ್ಯ
+life.cooking_methods,boil,ಕುದಿಸುವುದು
+life.cooking_methods,fry,ಕರಿಯುವುದು
+life.cooking_methods,bake,ಬೇಯಿಸುವುದು
+life.cooking_methods,grill,ಸುಡುವುದು
+life.cooking_methods,steam,ಹಬೆಯಲ್ಲಿ ಬೇಯಿಸುವುದು
+life.cooking_methods,roast,ಹುರಿಯುವುದು
+life.cooking_methods,stir,ಕಲಕುವುದು
+life.cooking_methods,chop,ಕತ್ತರಿಸುವುದು
+life.cooking_methods,slice,ಹೋಳು ಮಾಡುವುದು
+life.cooking_methods,peel,ಸಿಪ್ಪೆ ಸುಲಿಯುವುದು
+life.cooking_methods,mix,ಮಿಶ್ರಣ ಮಾಡುವುದು
+life.cooking_methods,knead,ನಾದುವುದು
+life.cooking_methods,pour,ಸುರಿಯುವುದು
+life.cooking_methods,season,ಒಗ್ಗರಣೆ ಹಾಕುವುದು
+life.cooking_methods,wash vegetables,ತರಕಾರಿ ತೊಳೆಯುವುದು
+life.cooking_methods,cook,ಅಡುಗೆ ಮಾಡುವುದು
+life.cooking_methods,heat,ಬಿಸಿ ಮಾಡುವುದು
+life.cooking_methods,cool down,ತಣ್ಣಗಾಗುವುದು
+life.cooking_methods,taste,ರುಚಿ ನೋಡುವುದು
+life.cooking_methods,serve,ಬಡಿಸುವುದು
+life.cooking_methods,stew,ನಿಧಾನವಾಗಿ ಬೇಯಿಸುವುದು
+life.cooking_methods,sprinkle,ಚಿಮುಕಿಸುವುದು
+life.cooking_methods,cut into cubes,ಚೌಕಾಕಾರವಾಗಿ ಕತ್ತರಿಸುವುದು
+life.cooking_methods,cooked,ಬೇಯಿಸಿದ ಆಹಾರ
+life.restaurant,restaurant,ಉಪಾಹಾರ ಗೃಹ
+life.restaurant,menu,ಆಹಾರ ಪಟ್ಟಿ
+life.restaurant,waiter,ಬಡಿಸುವವನು
+life.restaurant,bill,ಬಿಲ್ಲು
+life.restaurant,table for two,ಇಬ್ಬರ ಮೇಜು
+life.restaurant,order,ಆರ್ಡರ್
+life.restaurant,breakfast,ಬೆಳಗಿನ ಉಪಾಹಾರ
+life.restaurant,lunch,ಮಧ್ಯಾಹ್ನದ ಊಟ
+life.restaurant,dinner,ರಾತ್ರಿಯ ಊಟ
+life.restaurant,starter,ಆರಂಭಿಕ ಖಾದ್ಯ
+life.restaurant,main course,ಮುಖ್ಯ ಖಾದ್ಯ
+life.restaurant,tip,ಬಹುಮಾನದ ಹಣ
+life.restaurant,napkin,ನ್ಯಾಪ್ಕಿನ್
+life.restaurant,plate,ತಟ್ಟೆ
+life.restaurant,fork,ಮುಳ್ಳು ಚಮಚ
+life.restaurant,spoon,ಚಮಚ
+life.restaurant,knife,ಚಾಕು
+life.restaurant,cup,ಲೋಟ
+life.restaurant,bowl,ಬಟ್ಟಲು
+life.restaurant,reservation,ಮುಂಗಡ ಕಾದಿರಿಸುವಿಕೆ
+life.restaurant,delicious,ರುಚಿಕರವಾದ
+life.restaurant,hungry,ಹಸಿದ
+life.restaurant,full,ಹೊಟ್ಟೆ ತುಂಬಿದ
+life.restaurant,takeaway,ಪಾರ್ಸೆಲ್ ಊಟ
+life.restaurant,chef,ಅಡುಗೆಯವನು
+life.personal_care,soap,ಸೋಪು
+life.personal_care,shampoo,ಶಾಂಪೂ
+life.personal_care,toothbrush,ಹಲ್ಲುಜ್ಜುವ ಬ್ರಷ್
+life.personal_care,toothpaste,ಟೂತ್‌ಪೇಸ್ಟ್
+life.personal_care,towel,ಟವೆಲ್
+life.personal_care,comb,ಬಾಚಣಿಗೆ
+life.personal_care,razor,ಕ್ಷೌರದ ಕತ್ತಿ
+life.personal_care,perfume,ಸುಗಂಧ ದ್ರವ್ಯ
+life.personal_care,lotion,ಲೋಷನ್
+life.personal_care,sunscreen,ಸನ್‌ಸ್ಕ್ರೀನ್
+life.personal_care,nail clipper,ಉಗುರು ಕತ್ತರಿ
+life.personal_care,tissue,ಟಿಶ್ಯೂ
+life.personal_care,deodorant,ಬೆವರು ವಾಸನೆ ನಿವಾರಕ
+life.personal_care,hair oil,ಕೂದಲೆಣ್ಣೆ
+life.personal_care,cotton,ಹತ್ತಿ
+life.personal_care,mouthwash,ಬಾಯಿ ಮುಕ್ಕಳಿಸುವ ದ್ರವ
+life.personal_care,miswak,ಮಿಸ್ವಾಕ್
+life.personal_care,face wash,ಮುಖ ತೊಳೆಯುವ ದ್ರವ
+life.personal_care,hand wash,ಕೈ ತೊಳೆಯುವ ಸೋಪು
+life.personal_care,bath,ಸ್ನಾನ
+life.personal_care,haircut,ಕೂದಲು ಕತ್ತರಿಸುವುದು
+life.personal_care,beard,ಗಡ್ಡ
+life.personal_care,clean hands,ಸ್ವಚ್ಛ ಕೈಗಳು
+life.personal_care,hygiene,ನೈರ್ಮಲ್ಯ
+life.personal_care,mirror,ಸ್ನಾನದ ಕೋಣೆಯ ಕನ್ನಡಿ
+life.medical,medicine,ಔಷಧ
+life.medical,tablet,ಮಾತ್ರೆ
+life.medical,syrup,ಔಷಧ ಸಿರಪ್
+life.medical,injection,ಚುಚ್ಚುಮದ್ದು
+life.medical,bandage,ಬ್ಯಾಂಡೇಜ್
+life.medical,thermometer,ಥರ್ಮಾಮೀಟರ್
+life.medical,fever,ಜ್ವರ
+life.medical,cough,ಕೆಮ್ಮು
+life.medical,cold,ಶೀತ
+life.medical,headache,ತಲೆನೋವು
+life.medical,stomachache,ಹೊಟ್ಟೆನೋವು
+life.medical,toothache,ಹಲ್ಲುನೋವು
+life.medical,pain,ನೋವು
+life.medical,wound,ಗಾಯ
+life.medical,first aid,ಪ್ರಥಮ ಚಿಕಿತ್ಸೆ
+life.medical,ambulance,ಆಂಬುಲೆನ್ಸ್
+life.medical,pharmacy,ಔಷಧಿ ಅಂಗಡಿ
+life.medical,nurse,ದಾದಿ
+life.medical,dentist,ದಂತ ವೈದ್ಯ
+life.medical,patient,ರೋಗಿ
+life.medical,prescription,ಔಷಧ ಚೀಟಿ
+life.medical,surgery,ಶಸ್ತ್ರಚಿಕಿತ್ಸೆ
+life.medical,recovery,ಚೇತರಿಕೆ
+life.medical,healthy,ಆರೋಗ್ಯವಂತ
+life.personality,kind,ದಯಾಳು
+life.personality,honest,ಪ್ರಾಮಾಣಿಕ
+life.personality,brave,ಧೈರ್ಯಶಾಲಿ
+life.personality,patient,ತಾಳ್ಮೆಯುಳ್ಳ
+life.personality,polite,ವಿನಯಶೀಲ
+life.personality,generous,ಉದಾರಿ
+life.personality,funny,ಹಾಸ್ಯಪ್ರಿಯ
+life.personality,smart,ಬುದ್ಧಿವಂತ
+life.personality,shy,ನಾಚಿಕೆ ಸ್ವಭಾವದ
+life.personality,lazy,ಸೋಮಾರಿ
+life.personality,hardworking,ಶ್ರಮಜೀವಿ
+life.personality,calm,ಶಾಂತ
+life.personality,curious,ಕುತೂಹಲಿ
+life.personality,careful,ಎಚ್ಚರಿಕೆಯುಳ್ಳ
+life.personality,creative,ಸೃಜನಶೀಲ
+life.personality,modest,ಸರಳ ಸ್ವಭಾವದ
+life.personality,trustworthy,ನಂಬಿಕಸ್ಥ
+life.personality,friendly,ಸ್ನೇಹಪರ
+life.personality,determined,ದೃಢ ನಿರ್ಧಾರದ
+life.personality,grateful,ಕೃತಜ್ಞ
+life.personality,stubborn,ಹಠಮಾರಿ
+life.personality,responsible,ಜವಾಬ್ದಾರಿಯುತ
+life.personality,selfish,ಸ್ವಾರ್ಥಿ
+life.personality,cheerful,ಉಲ್ಲಾಸಿ
+life.relationships,friend,ಸ್ನೇಹಿತ
+life.relationships,neighbor,ನೆರೆಹೊರೆಯವನು
+life.relationships,colleague,ಸಹೋದ್ಯೋಗಿ
+life.relationships,classmate,ಸಹಪಾಠಿ
+life.relationships,teacher,ಶಿಕ್ಷಕ
+life.relationships,guest,ಅತಿಥಿ
+life.relationships,host,ಆತಿಥ್ಯ ನೀಡುವವನು
+life.relationships,relative,ಸಂಬಂಧಿ
+life.relationships,cousin,ಚಿಕ್ಕಪ್ಪನ ಮಗ
+life.relationships,uncle,ಮಾವ
+life.relationships,aunt,ಚಿಕ್ಕಮ್ಮ
+life.relationships,grandfather,ತಾತ
+life.relationships,grandmother,ಅಜ್ಜಿ
+life.relationships,nephew,ಸೋದರಳಿಯ
+life.relationships,niece,ಸೋದರ ಸೊಸೆ
+life.relationships,twin,ಅವಳಿ ಮಕ್ಕಳು
+life.relationships,husband,ಗಂಡ
+life.relationships,wife,ಹೆಂಡತಿ
+life.relationships,in-laws,ಅತ್ತೆ ಮಾವಂದಿರು
+life.relationships,stranger,ಅಪರಿಚಿತ
+life.relationships,community,ಸಮುದಾಯ
+life.relationships,trust,ನಂಬಿಕೆ
+life.relationships,help,ಸಹಾಯ
+life.relationships,visit,ಭೇಟಿ
+life.relationships,promise,ಭರವಸೆ
+life.shopping,shop,ಅಂಗಡಿ
+life.shopping,market,ಸಂತೆ
+life.shopping,supermarket,ಸೂಪರ್ ಮಾರ್ಕೆಟ್
+life.shopping,price,ಬೆಲೆ
+life.shopping,discount,ರಿಯಾಯಿತಿ
+life.shopping,cash,ನಗದು
+life.shopping,credit card,ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್
+life.shopping,receipt,ರಸೀದಿ
+life.shopping,basket,ಬುಟ್ಟಿ
+life.shopping,shopping cart,ಖರೀದಿ ಗಾಡಿ
+life.shopping,cashier,ಕ್ಯಾಷಿಯರ್
+life.shopping,customer,ಗ್ರಾಹಕ
+life.shopping,seller,ಮಾರಾಟಗಾರ
+life.shopping,buy,ಖರೀದಿಸುವುದು
+life.shopping,sell,ಮಾರುವುದು
+life.shopping,pay,ಹಣ ಪಾವತಿಸುವುದು
+life.shopping,change,ಉಳಿದ ಚಿಲ್ಲರೆ
+life.shopping,expensive,ದುಬಾರಿ
+life.shopping,cheap,ಅಗ್ಗದ
+life.shopping,size,ಅಳತೆ
+life.shopping,fit,ಸರಿಹೊಂದುವುದು
+life.shopping,bag,ಚೀಲ
+life.shopping,shopping list,ಖರೀದಿ ಪಟ್ಟಿ
+life.shopping,open,ತೆರೆದಿದೆ
+life.shopping,closed,ಮುಚ್ಚಿದೆ
+life.hobbies,reading,ಓದುವ ಹವ್ಯಾಸ
+life.hobbies,drawing,ರೇಖಾಚಿತ್ರ
+life.hobbies,painting,ಚಿತ್ರಕಲೆ
+life.hobbies,photography,ಛಾಯಾಗ್ರಹಣ
+life.hobbies,gardening,ತೋಟಗಾರಿಕೆ
+life.hobbies,cooking,ಅಡುಗೆ ಹವ್ಯಾಸ
+life.hobbies,fishing,ಮೀನು ಹಿಡಿಯುವುದು
+life.hobbies,hiking,ಕಾಲ್ನಡಿಗೆ ಪ್ರಯಾಣ
+life.hobbies,cycling,ಸೈಕಲ್ ಸವಾರಿ
+life.hobbies,swimming,ಈಜು
+life.hobbies,chess,ಚದುರಂಗ
+life.hobbies,puzzle,ಒಗಟು
+life.hobbies,collecting,ಸಂಗ್ರಹ
+life.hobbies,knitting,ಹೆಣಿಗೆ
+life.hobbies,sewing,ಹೊಲಿಗೆ
+life.hobbies,writing,ಬರವಣಿಗೆ
+life.hobbies,calligraphy,ಸುಂದರ ಕೈಬರಹ
+life.hobbies,travel,ಪ್ರವಾಸ
+life.hobbies,camping,ಡೇರೆ ಹಾಕಿ ತಂಗುವುದು
+life.hobbies,football,ಫುಟ್ಬಾಲ್
+life.hobbies,cricket,ಕ್ರಿಕೆಟ್
+life.hobbies,badminton,ಬ್ಯಾಡ್ಮಿಂಟನ್
+life.hobbies,volunteering,ಸ್ವಯಂಸೇವೆ
+life.hobbies,learning,ಕಲಿಕೆ
+life.kids_play,toy,ಆಟಿಕೆ
+life.kids_play,ball,ಚೆಂಡು
+life.kids_play,doll,ಗೊಂಬೆ
+life.kids_play,puzzle piece,ಒಗಟಿನ ತುಣುಕು
+life.kids_play,building blocks,ಜೋಡಿಸುವ ಬ್ಲಾಕ್‌ಗಳು
+life.kids_play,slide,ಜಾರುಬಂಡಿ
+life.kids_play,swing,ಉಯ್ಯಾಲೆ
+life.kids_play,playground,ಆಟದ ಮೈದಾನ
+life.kids_play,kite,ಗಾಳಿಪಟ
+life.kids_play,balloon,ಬಲೂನ್
+life.kids_play,crayon,ಬಣ್ಣದ ಕಡ್ಡಿ
+life.kids_play,coloring book,ಬಣ್ಣ ತುಂಬುವ ಪುಸ್ತಕ
+life.kids_play,story,ಕಥೆ
+life.kids_play,hide and seek,ಕಣ್ಣಾಮುಚ್ಚಾಲೆ
+life.kids_play,jump rope,ಹಗ್ಗ ಜಿಗಿತ
+life.kids_play,marbles,ಗೋಲಿ
+life.kids_play,toy car,ಆಟಿಕೆ ಕಾರು
+life.kids_play,sandbox,ಮರಳಿನ ಪೆಟ್ಟಿಗೆ
+life.kids_play,bicycle,ಸೈಕಲ್
+life.kids_play,play,ಆಡುವುದು
+life.kids_play,laugh,ನಗುವುದು
+life.kids_play,race,ಓಟದ ಸ್ಪರ್ಧೆ
+life.kids_play,game,ಆಟ
+life.kids_play,team,ತಂಡ
+life.appearance,tall,ಎತ್ತರದ
+life.appearance,short,ಕುಳ್ಳ
+life.appearance,thin,ತೆಳ್ಳಗಿನ
+life.appearance,strong,ಬಲಿಷ್ಠ
+life.appearance,young,ಯುವಕ
+life.appearance,old,ವೃದ್ಧ
+life.appearance,beautiful,ಸುಂದರ
+life.appearance,handsome,ಸುರಸುಂದರ ಪುರುಷ
+life.appearance,neat,ಚೊಕ್ಕ ಸ್ವರೂಪದ
+life.appearance,black hair,ಕಪ್ಪು ಕೂದಲು
+life.appearance,long hair,ಉದ್ದ ಕೂದಲು
+life.appearance,curly hair,ಗುಂಗುರು ಕೂದಲು
+life.appearance,brown eyes,ಕಂದು ಕಣ್ಣುಗಳು
+life.appearance,smile,ನಗೆ
+life.appearance,glasses,ಕನ್ನಡಕ
+life.appearance,hat,ಟೋಪಿ
+life.appearance,scarf,ಕತ್ತಿನ ಶಾಲು
+life.appearance,clean clothes,ಶುಭ್ರ ಬಟ್ಟೆ
+life.appearance,pale,ಬಿಳಿಚಿಕೊಂಡ
+life.appearance,tanned,ಬಿಸಿಲಿಗೆ ಕಪ್ಪಾದ
+life.appearance,wrinkle,ಸುಕ್ಕು
+life.appearance,face,ಮುಖ
+life.appearance,height,ಎತ್ತರ
+life.appearance,weight,ತೂಕ
+life.senses,sight,ದೃಷ್ಟಿ
+life.senses,hearing,ಶ್ರವಣ ಶಕ್ತಿ
+life.senses,smell,ಘ್ರಾಣ ಶಕ್ತಿ
+life.senses,taste,ರುಚಿ ಗ್ರಹಣ
+life.senses,touch,ಸ್ಪರ್ಶ
+life.senses,see,ನೋಡುವುದು
+life.senses,hear,ಕೇಳುವುದು
+life.senses,feel,ಅನುಭವಿಸುವುದು
+life.senses,loud noise,ಜೋರಾದ ಶಬ್ದ
+life.senses,silence,ಮೌನ
+life.senses,sweet taste,ಸಿಹಿ ರುಚಿಯ
+life.senses,bitter,ಕಹಿ
+life.senses,salty,ಉಪ್ಪು ರುಚಿ
+life.senses,sour taste,ಹುಳಿ ರುಚಿ
+life.senses,soft,ಮೃದುವಾದ
+life.senses,rough,ಒರಟಾದ
+life.senses,smooth,ನಯವಾದ
+life.senses,hot,ಬಿಸಿ
+life.senses,cold,ತಂಪು
+life.senses,fragrant,ಸುವಾಸನೆಯ
+life.senses,bright light,ಕಣ್ಣು ಕುಕ್ಕುವ ಬೆಳಕು
+life.senses,sound,ಧ್ವನಿ
+life.senses,color,ಬಣ್ಣ
+life.senses,blurry,ಮಸುಕಾದ ದೃಷ್ಟಿ
+study.subjects,mathematics,ಗಣಿತ
+study.subjects,science,ವಿಜ್ಞಾನ
+study.subjects,physics,ಭೌತಶಾಸ್ತ್ರ
+study.subjects,chemistry,ರಸಾಯನಶಾಸ್ತ್ರ
+study.subjects,biology,ಜೀವಶಾಸ್ತ್ರ
+study.subjects,history,ಇತಿಹಾಸ
+study.subjects,geography,ಭೂಗೋಳಶಾಸ್ತ್ರ
+study.subjects,language,ಭಾಷೆ
+study.subjects,literature,ಸಾಹಿತ್ಯ
+study.subjects,grammar,ವ್ಯಾಕರಣ
+study.subjects,art,ಕಲೆ
+study.subjects,physical education,ದೈಹಿಕ ಶಿಕ್ಷಣ
+study.subjects,computer science,ಗಣಕ ವಿಜ್ಞಾನ
+study.subjects,economics,ಅರ್ಥಶಾಸ್ತ್ರ
+study.subjects,philosophy,ತತ್ತ್ವಶಾಸ್ತ್ರ
+study.subjects,psychology,ಮನಶ್ಶಾಸ್ತ್ರ
+study.subjects,medicine,ವೈದ್ಯಕೀಯ
+study.subjects,engineering,ಎಂಜಿನಿಯರಿಂಗ್
+study.subjects,law,ಕಾನೂನು
+study.subjects,astronomy,ಖಗೋಳಶಾಸ್ತ್ರ
+study.subjects,handwriting,ಕೈಬರಹ ಅಭ್ಯಾಸ
+study.subjects,reading,ಓದುವ ತರಗತಿ
+study.subjects,spelling,ಕಾಗುಣಿತ
+study.subjects,subject,ವಿಷಯ
+study.math,number,ಸಂಖ್ಯೆ
+study.math,addition,ಕೂಡುವಿಕೆ
+study.math,subtraction,ಕಳೆಯುವಿಕೆ
+study.math,multiplication,ಗುಣಾಕಾರ
+study.math,division,ಭಾಗಾಕಾರ
+study.math,fraction,ಭಿನ್ನರಾಶಿ
+study.math,decimal,ದಶಮಾಂಶ
+study.math,percentage,ಶೇಕಡಾ
+study.math,equation,ಸಮೀಕರಣ
+study.math,angle,ಕೋನ
+study.math,triangle,ತ್ರಿಭುಜ
+study.math,square,ಚೌಕ
+study.math,circle,ವೃತ್ತ
+study.math,rectangle,ಆಯತ
+study.math,line,ರೇಖೆ
+study.math,area,ವಿಸ್ತೀರ್ಣ
+study.math,perimeter,ಸುತ್ತಳತೆ
+study.math,volume,ಘನಫಲ
+study.math,average,ಸರಾಸರಿ
+study.math,zero,ಸೊನ್ನೆ
+study.math,even number,ಸಮ ಸಂಖ್ಯೆ
+study.math,odd number,ಬೆಸ ಸಂಖ್ಯೆ
+study.math,total,ಒಟ್ಟು ಮೊತ್ತ
+study.math,calculate,ಲೆಕ್ಕ ಹಾಕುವುದು
+study.science_lab,experiment,ಪ್ರಯೋಗ
+study.science_lab,microscope,ಸೂಕ್ಷ್ಮದರ್ಶಕ
+study.science_lab,test tube,ಪರೀಕ್ಷಾ ನಳಿಕೆ
+study.science_lab,beaker,ಬೀಕರ್
+study.science_lab,magnet,ಅಯಸ್ಕಾಂತ
+study.science_lab,atom,ಪರಮಾಣು
+study.science_lab,molecule,ಅಣು
+study.science_lab,energy,ಶಕ್ತಿ
+study.science_lab,force,ಬಲ
+study.science_lab,gravity,ಗುರುತ್ವಾಕರ್ಷಣೆ
+study.science_lab,electricity,ವಿದ್ಯುತ್
+study.science_lab,circuit,ವಿದ್ಯುತ್ ಮಂಡಲ
+study.science_lab,temperature,ತಾಪಮಾನ
+study.science_lab,measurement,ಮಾಪನ
+study.science_lab,scale,ತಕ್ಕಡಿ
+study.science_lab,result,ಫಲಿತಾಂಶ
+study.science_lab,hypothesis,ಊಹಾತ್ಮಕ ಸಿದ್ಧಾಂತ
+study.science_lab,observation,ವೀಕ್ಷಣೆ
+study.science_lab,liquid,ದ್ರವ
+study.science_lab,solid,ಘನ
+study.science_lab,gas,ಅನಿಲ
+study.science_lab,oxygen,ಆಮ್ಲಜನಕ
+study.science_lab,cell,ಜೀವಕೋಶ
+study.science_lab,laboratory,ಪ್ರಯೋಗಾಲಯ
+study.computing,program,ಕಾರ್ಯಕ್ರಮ
+study.computing,software,ತಂತ್ರಾಂಶ
+study.computing,hardware,ಯಂತ್ರಾಂಶ
+study.computing,file,ಕಡತ
+study.computing,folder,ಕಡತ ಸಂಚಯ
+study.computing,password,ಗುಪ್ತಪದ
+study.computing,internet,ಅಂತರ್ಜಾಲ
+study.computing,website,ಜಾಲತಾಣ
+study.computing,email,ಇಮೇಲ್
+study.computing,download,ಡೌನ್‌ಲೋಡ್
+study.computing,upload,ಅಪ್‌ಲೋಡ್
+study.computing,search,ಹುಡುಕಾಟ
+study.computing,click,ಕ್ಲಿಕ್ ಮಾಡುವುದು
+study.computing,data,ದತ್ತಾಂಶ
+study.computing,code,ಕೋಡ್
+study.computing,application,ಅಪ್ಲಿಕೇಶನ್
+study.computing,network,ಜಾಲಬಂಧ
+study.computing,virus,ವೈರಸ್
+study.computing,backup,ಬ್ಯಾಕಪ್
+study.computing,update,ನವೀಕರಣ
+study.computing,account,ಖಾತೆ
+study.computing,link,ಕೊಂಡಿ
+study.computing,save,ಉಳಿಸುವುದು
+study.computing,delete,ಅಳಿಸುವುದು
+study.phone_comm,phone call,ಫೋನ್ ಕರೆ
+study.phone_comm,message,ಸಂದೇಶ
+study.phone_comm,text message,ಪಠ್ಯ ಸಂದೇಶ
+study.phone_comm,contact,ಸಂಪರ್ಕ
+study.phone_comm,phone number,ಫೋನ್ ಸಂಖ್ಯೆ
+study.phone_comm,signal,ಸಂಕೇತ
+study.phone_comm,voicemail,ವಾಯ್ಸ್ ಮೇಲ್
+study.phone_comm,video call,ವೀಡಿಯೊ ಕರೆ
+study.phone_comm,ring,ಗಂಟೆ ಬಾರಿಸುವುದು
+study.phone_comm,answer the phone,ಕರೆ ಸ್ವೀಕರಿಸುವುದು
+study.phone_comm,hang up,ಕರೆ ಕಡಿತಗೊಳಿಸುವುದು
+study.phone_comm,busy line,ಬ್ಯುಸಿ ಲೈನ್
+study.phone_comm,wrong number,ತಪ್ಪು ಸಂಖ್ಯೆ
+study.phone_comm,speak slowly,ನಿಧಾನವಾಗಿ ಮಾತನಾಡಿ
+study.phone_comm,repeat please,ದಯವಿಟ್ಟು ಪುನಃ ಹೇಳಿ
+study.phone_comm,call back,ಮರುಕರೆ ಮಾಡುವುದು
+study.phone_comm,leave a message,ಸಂದೇಶ ಬಿಟ್ಟು ಹೋಗುವುದು
+study.phone_comm,send,ಕಳುಹಿಸುವುದು
+study.phone_comm,receive,ಸ್ವೀಕರಿಸುವುದು
+study.phone_comm,attachment,ಲಗತ್ತು ಕಡತ
+study.phone_comm,reply,ಉತ್ತರಿಸುವುದು
+study.phone_comm,forward,ಮುಂದೆ ಕಳುಹಿಸುವುದು
+study.phone_comm,notification,ಅಧಿಸೂಚನೆ
+study.phone_comm,online,ಆನ್‌ಲೈನ್
+study.adverbs,always,ಯಾವಾಗಲೂ
+study.adverbs,never,ಎಂದಿಗೂ ಇಲ್ಲ
+study.adverbs,sometimes,ಕೆಲವೊಮ್ಮೆ
+study.adverbs,often,ಆಗಾಗ
+study.adverbs,usually,ಸಾಮಾನ್ಯವಾಗಿ
+study.adverbs,rarely,ವಿರಳವಾಗಿ
+study.adverbs,now,ಈಗ
+study.adverbs,soon,ಶೀಘ್ರದಲ್ಲಿ
+study.adverbs,already,ಈಗಾಗಲೇ
+study.adverbs,yet,ಇನ್ನೂ
+study.adverbs,again,ಮತ್ತೆ
+study.adverbs,together,ಒಟ್ಟಿಗೆ
+study.adverbs,quickly,ವೇಗವಾಗಿ
+study.adverbs,slowly,ನಿಧಾನವಾಗಿ
+study.adverbs,carefully,ಎಚ್ಚರಿಕೆಯಿಂದ
+study.adverbs,well,ಚೆನ್ನಾಗಿ
+study.adverbs,very,ತುಂಬಾ
+study.adverbs,too,ಅತಿಯಾಗಿ
+study.adverbs,almost,ಸುಮಾರು
+study.adverbs,only,ಮಾತ್ರ
+study.adverbs,here,ಇಲ್ಲಿ
+study.adverbs,there,ಅಲ್ಲಿ
+study.adverbs,everywhere,ಎಲ್ಲೆಡೆ
+study.adverbs,today,ಇಂದು
+study.adverbs,tomorrow,ನಾಳೆ
+study.adverbs,yesterday,ನಿನ್ನೆ
+study.prepositions,in,ಒಳಗೆ
+study.prepositions,on,ಮೇಲೆ
+study.prepositions,under,ಕೆಳಗೆ
+study.prepositions,above,ಮೇಲ್ಭಾಗದಲ್ಲಿ
+study.prepositions,between,ನಡುವೆ
+study.prepositions,behind,ಹಿಂದೆ
+study.prepositions,in front of,ಮುಂದೆ
+study.prepositions,next to,ಪಕ್ಕದಲ್ಲಿ
+study.prepositions,near,ಹತ್ತಿರ
+study.prepositions,inside,ಒಳಭಾಗ
+study.prepositions,outside,ಹೊರಗೆ
+study.prepositions,with,ಜೊತೆಗೆ
+study.prepositions,without,ಇಲ್ಲದೆ
+study.prepositions,from,ಇಂದ
+study.prepositions,to,ವರೆಗೆ
+study.prepositions,for,ಗೋಸ್ಕರ
+study.prepositions,about,ಬಗ್ಗೆ
+study.prepositions,before,ಮೊದಲು
+study.prepositions,after,ನಂತರ
+study.prepositions,during,ಸಮಯದಲ್ಲಿ
+study.prepositions,until,ತನಕ
+study.prepositions,across,ಅಡ್ಡಲಾಗಿ
+study.prepositions,through,ಮೂಲಕ
+study.prepositions,towards,ಕಡೆಗೆ
+study.prepositions,around,ಸುತ್ತಲೂ
+study.verbs_motion,go,ಹೋಗುವುದು
+study.verbs_motion,come,ಬರುವುದು
+study.verbs_motion,walk,ನಡೆಯುವುದು
+study.verbs_motion,run,ಓಡುವುದು
+study.verbs_motion,jump,ಜಿಗಿಯುವುದು
+study.verbs_motion,climb,ಹತ್ತುವುದು
+study.verbs_motion,enter,ಪ್ರವೇಶಿಸುವುದು
+study.verbs_motion,leave,ಹೊರಡುವುದು
+study.verbs_motion,arrive,ತಲುಪುವುದು
+study.verbs_motion,return,ಹಿಂತಿರುಗುವುದು
+study.verbs_motion,turn,ತಿರುಗುವುದು
+study.verbs_motion,stop,ನಿಲ್ಲುವುದು
+study.verbs_motion,follow,ಹಿಂಬಾಲಿಸುವುದು
+study.verbs_motion,go across,ದಾಟಿ ಹೋಗುವುದು
+study.verbs_motion,fall,ಬೀಳುವುದು
+study.verbs_motion,rise,ಮೇಲೇಳುವುದು
+study.verbs_motion,move,ಚಲಿಸುವುದು
+study.verbs_motion,travel,ಪ್ರಯಾಣಿಸುವುದು
+study.verbs_motion,fly,ಹಾರುವುದು
+study.verbs_motion,swim,ಈಜುವುದು
+study.verbs_motion,ride,ಸವಾರಿ ಮಾಡುವುದು
+study.verbs_motion,drive,ವಾಹನ ಚಲಾಯಿಸುವುದು
+study.verbs_motion,carry,ಹೊರುವುದು
+study.verbs_motion,push,ತಳ್ಳುವುದು
+study.verbs_motion,pull,ಎಳೆಯುವುದು
+study.verbs_mind,think,ಯೋಚಿಸುವುದು
+study.verbs_mind,know,ತಿಳಿದಿರುವುದು
+study.verbs_mind,understand,ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು
+study.verbs_mind,remember,ನೆನಪಿಡುವುದು
+study.verbs_mind,forget,ಮರೆಯುವುದು
+study.verbs_mind,believe,ನಂಬುವುದು
+study.verbs_mind,decide,ನಿರ್ಧರಿಸುವುದು
+study.verbs_mind,imagine,ಕಲ್ಪಿಸಿಕೊಳ್ಳುವುದು
+study.verbs_mind,learn,ಅಭ್ಯಾಸ ಮಾಡುವುದು
+study.verbs_mind,wonder,ಆಶ್ಚರ್ಯಪಡುವುದು
+study.verbs_mind,guess,ಊಹಿಸುವುದು
+study.verbs_mind,doubt,ಸಂಶಯಿಸುವುದು
+study.verbs_mind,hope,ನಿರೀಕ್ಷಿಸುವುದು
+study.verbs_mind,want,ಬಯಸುವುದು
+study.verbs_mind,need,ಅಗತ್ಯವಿರುವುದು
+study.verbs_mind,like,ಇಷ್ಟಪಡುವುದು
+study.verbs_mind,prefer,ಆದ್ಯತೆ ನೀಡುವುದು
+study.verbs_mind,choose,ಆಯ್ಕೆ ಮಾಡುವುದು
+study.verbs_mind,agree,ಒಪ್ಪುವುದು
+study.verbs_mind,disagree,ಒಪ್ಪದಿರುವುದು
+study.verbs_mind,focus,ಗಮನ ಕೇಂದ್ರೀಕರಿಸುವುದು
+study.verbs_mind,notice,ಗಮನಿಸುವುದು
+study.verbs_mind,realize,ಅರಿವಾಗುವುದು
+study.verbs_mind,consider,ಪರಿಗಣಿಸುವುದು
+study.business,company,ಕಂಪನಿ
+study.business,manager,ವ್ಯವಸ್ಥಾಪಕ
+study.business,employee,ಉದ್ಯೋಗಿ
+study.business,salary,ಸಂಬಳ
+study.business,contract,ಒಪ್ಪಂದ
+study.business,customer service,ಗ್ರಾಹಕ ಸೇವೆ
+study.business,profit,ಲಾಭ
+study.business,price list,ಬೆಲೆ ಪಟ್ಟಿ
+study.business,invoice,ಇನ್‌ವಾಯ್ಸ್
+study.business,meeting room,ಸಭಾ ಕೊಠಡಿ
+study.business,project,ಯೋಜನೆ
+study.business,deadline,ಅಂತಿಮ ದಿನಾಂಕ
+study.business,budget,ಆಯವ್ಯಯ
+study.business,client,ಕಕ್ಷಿದಾರ
+study.business,partner,ಪಾಲುದಾರ
+study.business,market,ಮಾರುಕಟ್ಟೆ
+study.business,product,ಉತ್ಪನ್ನ
+study.business,service,ಸೇವೆ
+study.business,report,ವರದಿ
+study.business,goal,ಗುರಿ
+study.business,team leader,ತಂಡದ ನಾಯಕ
+study.business,interview,ಸಂದರ್ಶನ
+study.business,resume,ಬಯೋಡೇಟಾ
+study.business,trade,ವ್ಯಾಪಾರ
+study.documents,document,ದಾಖಲೆ
+study.documents,form,ಅರ್ಜಿ ನಮೂನೆ
+study.documents,signature,ಸಹಿ
+study.documents,passport,ಪಾಸ್‌ಪೋರ್ಟ್
+study.documents,identity card,ಗುರುತಿನ ಚೀಟಿ
+study.documents,certificate,ಪ್ರಮಾಣಪತ್ರ
+study.documents,letter,ಪತ್ರ
+study.documents,envelope,ಲಕೋಟೆ
+study.documents,stamp,ಅಂಚೆ ಚೀಟಿ
+study.documents,copy,ಪ್ರತಿ
+study.documents,original,ಮೂಲ ಪ್ರತಿ
+study.documents,application form,ಅರ್ಜಿ ಪತ್ರ
+study.documents,address,ವಿಳಾಸ
+study.documents,year of birth,ಹುಟ್ಟಿದ ವರ್ಷ
+study.documents,name,ಹೆಸರು
+study.documents,page,ಪುಟ
+study.documents,folder,ಕಡತದ ಹೊದಿಕೆ
+study.documents,paper,ಕಾಗದ
+study.documents,pen,ಪೆನ್ನು
+study.documents,print,ಮುದ್ರಿಸುವುದು
+study.documents,scan,ಸ್ಕ್ಯಾನ್ ಮಾಡುವುದು
+study.documents,fill in,ತುಂಬುವುದು
+study.documents,sign,ಸಹಿ ಹಾಕುವುದು
+study.documents,file,ಕಡತ ಸಂಗ್ರಹ
+study.media_news,news,ಸುದ್ದಿ
+study.media_news,newspaper,ದಿನಪತ್ರಿಕೆ
+study.media_news,magazine,ನಿಯತಕಾಲಿಕೆ
+study.media_news,radio,ಆಕಾಶವಾಣಿ
+study.media_news,television channel,ದೂರದರ್ಶನ ವಾಹಿನಿ
+study.media_news,headline,ಮುಖ್ಯ ಸುದ್ದಿ
+study.media_news,article,ಲೇಖನ
+study.media_news,report,ಸುದ್ದಿ ವರದಿ
+study.media_news,journalist,ಪತ್ರಕರ್ತ
+study.media_news,interview,ಸಂದರ್ಶನ ಮಾತುಕತೆ
+study.media_news,documentary,ಸಾಕ್ಷ್ಯಚಿತ್ರ
+study.media_news,weather forecast,ಹವಾಮಾನ ಮುನ್ಸೂಚನೆ
+study.media_news,advertisement,ಜಾಹೀರಾತು
+study.media_news,source,ಮೂಲ
+study.media_news,fact,ವಾಸ್ತವಾಂಶ
+study.media_news,opinion,ಅಭಿಪ್ರಾಯ
+study.media_news,channel,ವಾಹಿನಿ
+study.media_news,podcast,ಪಾಡ್‌ಕಾಸ್ಟ್
+study.media_news,video,ವೀಡಿಯೊ
+study.media_news,photo,ಛಾಯಾಚಿತ್ರ
+study.media_news,subscribe,ಚಂದಾದಾರರಾಗುವುದು
+study.media_news,publish,ಪ್ರಕಟಿಸುವುದು
+study.media_news,read the news,ಸುದ್ದಿ ಓದುವುದು
+study.media_news,watch,ವೀಕ್ಷಿಸುವುದು
+study.media_news,broadcast,ಪ್ರಸಾರ
+study.language_learning,word,ಪದ
+study.language_learning,sentence,ವಾಕ್ಯ
+study.language_learning,letter,ಅಕ್ಷರ
+study.language_learning,alphabet,ವರ್ಣಮಾಲೆ
+study.language_learning,pronunciation,ಉಚ್ಚಾರಣೆ
+study.language_learning,meaning,ಅರ್ಥ
+study.language_learning,translation,ಅನುವಾದ
+study.language_learning,dictionary,ನಿಘಂಟು
+study.language_learning,vocabulary,ಶಬ್ದಕೋಶ
+study.language_learning,conversation,ಸಂಭಾಷಣೆ
+study.language_learning,question,ಪ್ರಶ್ನೆ
+study.language_learning,answer,ಉತ್ತರ
+study.language_learning,example,ಉದಾಹರಣೆ
+study.language_learning,mistake,ತಪ್ಪು
+study.language_learning,correct,ಸರಿಪಡಿಸುವುದು
+study.language_learning,practice,ಅಭ್ಯಾಸ ಕಾರ್ಯ
+study.language_learning,lesson,ಪಾಠ
+study.language_learning,accent,ಉಚ್ಚಾರಣಾ ಶೈಲಿ
+study.language_learning,native speaker,ಮಾತೃಭಾಷಿಕ
+study.language_learning,fluent,ನಿರರ್ಗಳ
+study.language_learning,beginner,ಆರಂಭಿಕ ಹಂತ
+study.language_learning,advanced,ಉನ್ನತ ಹಂತ
+study.language_learning,memorize,ಕಂಠಪಾಠ ಮಾಡುವುದು
+study.language_learning,review,ಪುನರಾವರ್ತನೆ
+study.exams_study,exam,ಪರೀಕ್ಷೆ
+study.exams_study,test,ಪರೀಕ್ಷಾ ಪತ್ರಿಕೆ
+study.exams_study,grade,ದರ್ಜೆ
+study.exams_study,pass,ಉತ್ತೀರ್ಣರಾಗುವುದು
+study.exams_study,fail,ಅನುತ್ತೀರ್ಣರಾಗುವುದು
+study.exams_study,homework,ಮನೆಕೆಲಸ
+study.exams_study,notebook,ಟಿಪ್ಪಣಿ ಪುಸ್ತಕ
+study.exams_study,textbook,ಪಠ್ಯಪುಸ್ತಕ
+study.exams_study,timetable,ವೇಳಾಪಟ್ಟಿ
+study.exams_study,schedule,ಕಾರ್ಯಕ್ರಮ ಪಟ್ಟಿ
+study.exams_study,revision,ಪುನರ್ ಪರಿಶೀಲನೆ
+study.exams_study,score,ಅಂಕ
+study.exams_study,diploma,ಡಿಪ್ಲೊಮಾ
+study.exams_study,degree,ಪದವಿ
+study.exams_study,scholarship,ವಿದ್ಯಾರ್ಥಿ ವೇತನ
+study.exams_study,semester,ಸೆಮಿಸ್ಟರ್
+study.exams_study,lecture,ಉಪನ್ಯಾಸ
+study.exams_study,library,ಗ್ರಂಥಾಲಯ
+study.exams_study,student,ವಿದ್ಯಾರ್ಥಿ
+study.exams_study,university,ವಿಶ್ವವಿದ್ಯಾನಿಲಯ
+study.exams_study,school,ಶಾಲೆ
+study.exams_study,research,ಸಂಶೋಧನೆ
+study.exams_study,knowledge,ಜ್ಞಾನ
+study.exams_study,concentrate,ಏಕಾಗ್ರತೆ
+study.quantities,a lot,ತುಂಬಾ ಹೆಚ್ಚು
+study.quantities,a little,ಸ್ವಲ್ಪ
+study.quantities,many,ಅನೇಕ
+study.quantities,few,ಕೆಲವೇ
+study.quantities,some,ಕೆಲವು
+study.quantities,all,ಎಲ್ಲಾ
+study.quantities,none,ಯಾವುದೂ ಇಲ್ಲ
+study.quantities,half,ಅರ್ಧ
+study.quantities,quarter,ಕಾಲು ಭಾಗ
+study.quantities,double,ದುಪ್ಪಟ್ಟು
+study.quantities,pair,ಜೋಡಿ
+study.quantities,dozen,ಡಜನ್
+study.quantities,hundred,ನೂರು
+study.quantities,thousand,ಸಾವಿರ
+study.quantities,million,ಹತ್ತು ಲಕ್ಷ
+study.quantities,kilogram,ಕಿಲೋಗ್ರಾಂ
+study.quantities,gram,ಗ್ರಾಂ
+study.quantities,liter,ಲೀಟರ್
+study.quantities,meter,ಮೀಟರ್
+study.quantities,kilometer,ಕಿಲೋಮೀಟರ್
+study.quantities,centimeter,ಸೆಂಟಿಮೀಟರ್
+study.quantities,piece,ತುಂಡು
+study.quantities,bunch,ಗೊಂಚಲು
+study.quantities,enough,ಸಾಕಷ್ಟು
+study.quantities,more,ಹೆಚ್ಚು
+study.quantities,less,ಕಡಿಮೆ
+study.calendar,day,ದಿನ
+study.calendar,week,ವಾರ
+study.calendar,month,ತಿಂಗಳು
+study.calendar,year,ವರ್ಷ
+study.calendar,Monday,ಸೋಮವಾರ
+study.calendar,Tuesday,ಮಂಗಳವಾರ
+study.calendar,Wednesday,ಬುಧವಾರ
+study.calendar,Thursday,ಗುರುವಾರ
+study.calendar,Friday,ಶುಕ್ರವಾರ
+study.calendar,Saturday,ಶನಿವಾರ
+study.calendar,Sunday,ಭಾನುವಾರ
+study.calendar,weekend,ವಾರಾಂತ್ಯ
+study.calendar,January,ಜನವರಿ
+study.calendar,February,ಫೆಬ್ರವರಿ
+study.calendar,March,ಮಾರ್ಚ್
+study.calendar,April,ಏಪ್ರಿಲ್
+study.calendar,May,ಮೇ ತಿಂಗಳು
+study.calendar,June,ಜೂನ್
+study.calendar,July,ಜುಲೈ
+study.calendar,August,ಆಗಸ್ಟ್
+study.calendar,September,ಸೆಪ್ಟೆಂಬರ್
+study.calendar,October,ಅಕ್ಟೋಬರ್
+study.calendar,November,ನವೆಂಬರ್
+study.calendar,December,ಡಿಸೆಂಬರ್
+study.calendar,season,ಋತು
+study.calendar,spring,ವಸಂತ ಋತು
+study.calendar,summer,ಬೇಸಿಗೆ
+study.calendar,autumn,ಶರದೃತು
+study.calendar,winter,ಚಳಿಗಾಲ
+study.calendar,hour,ಗಂಟೆ
+study.calendar,minute,ನಿಮಿಷ
+study.calendar,second,ಸೆಕೆಂಡು
+study.calendar,noon,ಮಧ್ಯಾಹ್ನ
+study.calendar,midnight,ಮಧ್ಯರಾತ್ರಿ
+study.calendar,calendar,ಕ್ಯಾಲೆಂಡರ್
+study.calendar,day of the month,ತಿಂಗಳ ದಿನಾಂಕ
+study.calendar,holiday,ರಜಾದಿನ
+study.calendar,Ramadan,ರಂಜಾನ್
+study.calendar,Eid,ಈದ್
+world.geography,mountain,ಪರ್ವತ
+world.geography,hill,ಬೆಟ್ಟ
+world.geography,valley,ಕಣಿವೆ
+world.geography,river,ನದಿ
+world.geography,lake,ಸರೋವರ
+world.geography,sea,ಸಮುದ್ರ
+world.geography,ocean,ಮಹಾಸಾಗರ
+world.geography,island,ದ್ವೀಪ
+world.geography,desert,ಮರುಭೂಮಿ
+world.geography,forest,ಕಾಡು
+world.geography,plain,ಬಯಲು ಪ್ರದೇಶ
+world.geography,plateau,ಪ್ರಸ್ಥಭೂಮಿ
+world.geography,coast,ಕರಾವಳಿ
+world.geography,beach,ಸಮುದ್ರ ತೀರ
+world.geography,waterfall,ಜಲಪಾತ
+world.geography,volcano,ಜ್ವಾಲಾಮುಖಿ
+world.geography,cave,ಗುಹೆ
+world.geography,map,ನಕ್ಷೆ
+world.geography,continent,ಖಂಡ
+world.geography,north,ಉತ್ತರ ದಿಕ್ಕು
+world.geography,south,ದಕ್ಷಿಣ ದಿಕ್ಕು
+world.geography,east,ಪೂರ್ವ ದಿಕ್ಕು
+world.geography,west,ಪಶ್ಚಿಮ ದಿಕ್ಕು
+world.geography,globe,ಭೂಗೋಳ
+world.water_sea,wave,ಅಲೆ
+world.water_sea,tide,ಉಬ್ಬರವಿಳಿತ
+world.water_sea,salt water,ಉಪ್ಪು ನೀರು
+world.water_sea,fresh water,ಸಿಹಿ ನೀರು
+world.water_sea,spring,ಬುಗ್ಗೆ
+world.water_sea,well,ಬಾವಿ
+world.water_sea,pond,ಕೊಳ
+world.water_sea,stream,ಹಳ್ಳ
+world.water_sea,rain,ಮಳೆ
+world.water_sea,flood,ಪ್ರವಾಹ
+world.water_sea,dam,ಅಣೆಕಟ್ಟು
+world.water_sea,bay,ಕೊಲ್ಲಿ
+world.water_sea,harbor,ಬಂದರು
+world.water_sea,boat,ದೋಣಿ
+world.water_sea,ship,ಹಡಗು
+world.water_sea,sail,ಹಾಯಿ ಹಡಗು ನಡೆಸುವುದು
+world.water_sea,anchor,ಲಂಗರು
+world.water_sea,lighthouse,ದೀಪಸ್ತಂಭ
+world.water_sea,shell,ಚಿಪ್ಪು
+world.water_sea,coral,ಹವಳ
+world.water_sea,sand,ಮರಳು
+world.water_sea,deep,ಆಳವಾದ
+world.water_sea,shallow,ಕಡಿಮೆ ಆಳದ
+world.water_sea,drop,ಹನಿ
+world.countries,country,ದೇಶ
+world.countries,capital,ರಾಜಧಾನಿ
+world.countries,flag,ಧ್ವಜ
+world.countries,border,ಗಡಿ
+world.countries,citizen,ನಾಗರಿಕ
+world.countries,nationality,ರಾಷ್ಟ್ರೀಯತೆ
+world.countries,Saudi Arabia,ಸೌದಿ ಅರೇಬಿಯಾ
+world.countries,Egypt,ಈಜಿಪ್ಟ್
+world.countries,Jordan,ಜೋರ್ಡನ್
+world.countries,Syria,ಸಿರಿಯಾ
+world.countries,Iraq,ಇರಾಕ್
+world.countries,Turkey,ಟರ್ಕಿ ದೇಶ
+world.countries,Iran,ಇರಾನ್
+world.countries,India,ಭಾರತ
+world.countries,Pakistan,ಪಾಕಿಸ್ತಾನ
+world.countries,Bangladesh,ಬಾಂಗ್ಲಾದೇಶ
+world.countries,China,ಚೀನಾ
+world.countries,Japan,ಜಪಾನ್
+world.countries,Indonesia,ಇಂಡೋನೇಷ್ಯಾ
+world.countries,Malaysia,ಮಲೇಷ್ಯಾ
+world.countries,Russia,ರಷ್ಯಾ
+world.countries,Germany,ಜರ್ಮನಿ
+world.countries,France,ಫ್ರಾನ್ಸ್
+world.countries,Spain,ಸ್ಪೇನ್
+world.countries,Italy,ಇಟಲಿ
+world.countries,United Kingdom,ಯುನೈಟೆಡ್ ಕಿಂಗ್‌ಡಮ್
+world.countries,United States,ಅಮೆರಿಕ ಸಂಯುಕ್ತ ಸಂಸ್ಥಾನ
+world.countries,Canada,ಕೆನಡಾ
+world.countries,Brazil,ಬ್ರೆಜಿಲ್
+world.countries,Nigeria,ನೈಜೀರಿಯಾ
+world.countries,Morocco,ಮೊರಾಕೊ
+world.countries,Australia,ಆಸ್ಟ್ರೇಲಿಯಾ
+world.plants_trees,tree,ಮರ
+world.plants_trees,flower,ಹೂವು
+world.plants_trees,rose,ಗುಲಾಬಿ
+world.plants_trees,grass,ಹುಲ್ಲು
+world.plants_trees,leaf,ಎಲೆ
+world.plants_trees,branch,ಕೊಂಬೆ
+world.plants_trees,root,ಬೇರು
+world.plants_trees,seed,ಬೀಜ
+world.plants_trees,trunk,ಕಾಂಡ
+world.plants_trees,bush,ಪೊದೆ
+world.plants_trees,palm tree,ತಾಳೆ ಮರ
+world.plants_trees,olive tree,ಆಲಿವ್ ಮರ
+world.plants_trees,oak,ಓಕ್ ಮರ
+world.plants_trees,pine,ಪೈನ್ ಮರ
+world.plants_trees,bamboo,ಬಿದಿರು
+world.plants_trees,cactus,ಪಾಪಾಸುಕಳ್ಳಿ
+world.plants_trees,moss,ಪಾಚಿ
+world.plants_trees,petal,ದಳ
+world.plants_trees,fruit tree,ಹಣ್ಣಿನ ಮರ
+world.plants_trees,mango tree,ಮಾವಿನ ಮರ
+world.plants_trees,banana tree,ಬಾಳೆ ಗಿಡ
+world.plants_trees,bloom,ಅರಳುವುದು
+world.plants_trees,grow,ಬೆಳೆಯುವುದು
+world.plants_trees,plant,ಗಿಡ
+world.farm,farm,ಕೃಷಿ ಕ್ಷೇತ್ರ
+world.farm,farmer,ರೈತ
+world.farm,field,ಹೊಲ
+world.farm,crop,ಬೆಳೆ
+world.farm,harvest,ಕೊಯ್ಲು
+world.farm,plow,ಉಳುಮೆ
+world.farm,tractor,ಟ್ರ್ಯಾಕ್ಟರ್
+world.farm,barn,ಕಣಜ
+world.farm,irrigation,ನೀರಾವರಿ
+world.farm,wheat,ಗೋಧಿ
+world.farm,rice,ಅಕ್ಕಿ
+world.farm,corn,ಮೆಕ್ಕೆಜೋಳ
+world.farm,barley,ಬಾರ್ಲಿ
+world.farm,orchard,ಹಣ್ಣಿನ ತೋಟ
+world.farm,greenhouse,ಹಸಿರುಮನೆ
+world.farm,fertilizer,ಗೊಬ್ಬರ
+world.farm,soil,ಮಣ್ಣು
+world.farm,scarecrow,ಬೆದರುಗೊಂಬೆ
+world.farm,well water,ಬಾವಿ ನೀರು
+world.farm,hay,ಒಣ ಹುಲ್ಲು
+world.farm,sheep,ಕುರಿ
+world.farm,cow,ಹಸು
+world.farm,goat,ಮೇಕೆ
+world.farm,chicken,ಕೋಳಿ
+world.space,sun,ಸೂರ್ಯ
+world.space,moon,ಚಂದ್ರ
+world.space,star,ನಕ್ಷತ್ರ
+world.space,planet,ಗ್ರಹ
+world.space,earth,ಭೂಮಿ
+world.space,Mars,ಮಂಗಳ ಗ್ರಹ
+world.space,Jupiter,ಗುರು ಗ್ರಹ
+world.space,Saturn,ಶನಿ ಗ್ರಹ
+world.space,galaxy,ಕ್ಷೀರಪಥ
+world.space,sky,ಆಕಾಶ
+world.space,cloud,ಮೋಡ
+world.space,comet,ಧೂಮಕೇತು
+world.space,rocket,ರಾಕೆಟ್
+world.space,astronaut,ಗಗನಯಾತ್ರಿ
+world.space,telescope,ದೂರದರ್ಶಕ
+world.space,orbit,ಕಕ್ಷೆ
+world.space,eclipse,ಗ್ರಹಣ
+world.space,universe,ವಿಶ್ವ
+world.space,satellite,ಉಪಗ್ರಹ
+world.space,space,ಬಾಹ್ಯಾಕಾಶ
+world.space,light year,ಬೆಳಕಿನ ವರ್ಷ
+world.space,crescent moon,ಚಂದ್ರರೇಖೆ
+world.space,full moon,ಹುಣ್ಣಿಮೆ ಚಂದ್ರ
+world.space,night sky,ರಾತ್ರಿ ಆಕಾಶ
+world.environment,nature,ಪ್ರಕೃತಿ
+world.environment,environment,ಪರಿಸರ
+world.environment,pollution,ಮಾಲಿನ್ಯ
+world.environment,recycling,ಮರುಬಳಕೆ ಚಕ್ರ
+world.environment,waste,ತ್ಯಾಜ್ಯ
+world.environment,climate,ಹವಾಮಾನ ಪರಿಸ್ಥಿತಿ
+world.environment,energy saving,ಶಕ್ತಿ ಉಳಿತಾಯ
+world.environment,solar energy,ಸೌರಶಕ್ತಿ
+world.environment,wind energy,ಪವನ ಶಕ್ತಿ
+world.environment,clean air,ಶುದ್ಧ ಗಾಳಿ
+world.environment,drought,ಬರಗಾಲ
+world.environment,earthquake,ಭೂಕಂಪ
+world.environment,storm,ಬಿರುಗಾಳಿ
+world.environment,protect,ರಕ್ಷಿಸುವುದು
+world.environment,save water,ನೀರು ಉಳಿಸುವುದು
+world.environment,plastic,ಪ್ಲಾಸ್ಟಿಕ್
+world.environment,trash can,ಕಸದ ಬುಟ್ಟಿ
+world.environment,reuse,ಮರುಬಳಕೆ ಮಾಡುವುದು
+world.environment,green,ಹಸಿರು
+world.environment,wildlife,ವನ್ಯಜೀವಿ
+world.environment,natural resources,ನೈಸರ್ಗಿಕ ಸಂಪನ್ಮೂಲಗಳು
+world.environment,planet earth,ಭೂಗ್ರಹ
+world.environment,temperature rise,ತಾಪಮಾನ ಏರಿಕೆ
+world.environment,garbage,ಕಸ
+world.buildings_places,house,ಮನೆ
+world.buildings_places,apartment,ಅಪಾರ್ಟ್‌ಮೆಂಟ್
+world.buildings_places,building,ಕಟ್ಟಡ
+world.buildings_places,school,ಶಾಲಾ ಕಟ್ಟಡ
+world.buildings_places,hospital,ಆಸ್ಪತ್ರೆ
+world.buildings_places,mosque,ಮಸೀದಿ
+world.buildings_places,library,ಗ್ರಂಥಾಲಯ ಕಟ್ಟಡ
+world.buildings_places,bank,ಬ್ಯಾಂಕ್
+world.buildings_places,post office,ಅಂಚೆ ಕಚೇರಿ
+world.buildings_places,police station,ಪೊಲೀಸ್ ಠಾಣೆ
+world.buildings_places,fire station,ಅಗ್ನಿಶಾಮಕ ಠಾಣೆ
+world.buildings_places,market place,ಸಂತೆ ಸ್ಥಳ
+world.buildings_places,park,ಉದ್ಯಾನವನ
+world.buildings_places,museum,ವಸ್ತುಸಂಗ್ರಹಾಲಯ
+world.buildings_places,stadium,ಕ್ರೀಡಾಂಗಣ
+world.buildings_places,factory,ಕಾರ್ಖಾನೆ
+world.buildings_places,bakery,ರೊಟ್ಟಿ ಅಂಗಡಿ
+world.buildings_places,pharmacy,ಔಷಧಾಲಯ
+world.buildings_places,university,ವಿಶ್ವವಿದ್ಯಾನಿಲಯ ಆವರಣ
+world.buildings_places,bridge,ಸೇತುವೆ
+world.buildings_places,tower,ಗೋಪುರ
+world.buildings_places,castle,ಕೋಟೆ
+world.buildings_places,village,ಹಳ್ಳಿ
+world.buildings_places,city,ನಗರ
+world.buildings_places,street,ಬೀದಿ
+world.vehicles,car,ಕಾರು
+world.vehicles,bus,ಬಸ್ಸು
+world.vehicles,train,ರೈಲು
+world.vehicles,airplane,ವಿಮಾನ
+world.vehicles,bicycle,ಸೈಕಲ್
+world.vehicles,motorcycle,ಮೋಟಾರ್ ಸೈಕಲ್
+world.vehicles,truck,ಲಾರಿ
+world.vehicles,taxi,ಟ್ಯಾಕ್ಸಿ
+world.vehicles,tram,ಟ್ರಾಮ್
+world.vehicles,metro,ಮೆಟ್ರೋ
+world.vehicles,helicopter,ಹೆಲಿಕಾಪ್ಟರ್
+world.vehicles,ambulance car,ಆಂಬುಲೆನ್ಸ್ ವಾಹನ
+world.vehicles,tractor,ಕೃಷಿ ಟ್ರ್ಯಾಕ್ಟರ್
+world.vehicles,scooter,ಸ್ಕೂಟರ್
+world.vehicles,rickshaw,ರಿಕ್ಷಾ
+world.vehicles,wheel,ಚಕ್ರ
+world.vehicles,engine,ಎಂಜಿನ್
+world.vehicles,fuel,ಇಂಧನ
+world.vehicles,tire,ಟೈರ್
+world.vehicles,steering wheel,ಸ್ಟೀರಿಂಗ್
+world.vehicles,seat belt,ಸೀಟ್ ಬೆಲ್ಟ್
+world.vehicles,brake,ಬ್ರೇಕ್
+world.vehicles,horn,ಹಾರ್ನ್
+world.vehicles,license plate,ನಂಬರ್ ಪ್ಲೇಟ್
+world.airport,airport,ವಿಮಾನ ನಿಲ್ದಾಣ
+world.airport,flight,ವಿಮಾನ ಪ್ರಯಾಣ
+world.airport,ticket,ಟಿಕೆಟ್
+world.airport,boarding pass,ಬೋರ್ಡಿಂಗ್ ಪಾಸ್
+world.airport,luggage,ಲಗೇಜ್
+world.airport,suitcase,ಸೂಟ್‌ಕೇಸ್
+world.airport,passport control,ಪಾಸ್‌ಪೋರ್ಟ್ ತಪಾಸಣೆ
+world.airport,customs,ಕಸ್ಟಮ್ಸ್
+world.airport,gate,ಗೇಟ್
+world.airport,runway,ರನ್‌ವೇ
+world.airport,pilot,ಪೈಲಟ್
+world.airport,passenger,ಪ್ರಯಾಣಿಕ
+world.airport,departure,ನಿರ್ಗಮನ
+world.airport,arrival,ಆಗಮನ
+world.airport,delay,ವಿಳಂಬ
+world.airport,check-in,ಚೆಕ್-ಇನ್
+world.airport,window seat,ಕಿಟಕಿ ಪಕ್ಕದ ಸೀಟು
+world.airport,security check,ಭದ್ರತಾ ತಪಾಸಣೆ
+world.airport,visa,ವೀಸಾ
+world.airport,baggage claim,ಲಗೇಜ್ ಪಡೆಯುವ ಸ್ಥಳ
+world.airport,take off,ಟೇಕ್ ಆಫ್
+world.airport,land,ಇಳಿಯುವುದು
+world.airport,round trip,ಹೋಗಿ ಬರುವ ಟಿಕೆಟ್
+world.airport,terminal,ಟರ್ಮಿನಲ್
+world.hotel_tourism,hotel,ಹೋಟೆಲ್
+world.hotel_tourism,room,ಕೊಠಡಿ
+world.hotel_tourism,reception,ಸ್ವಾಗತ ಕೇಂದ್ರ
+world.hotel_tourism,reservation,ಮುಂಗಡ ಕೊಠಡಿ ಕಾದಿರಿಸುವಿಕೆ
+world.hotel_tourism,key card,ಕೀ ಕಾರ್ಡ್
+world.hotel_tourism,breakfast included,ಉಪಾಹಾರ ಸಹಿತ
+world.hotel_tourism,tourist,ಪ್ರವಾಸಿ
+world.hotel_tourism,guide,ಮಾರ್ಗದರ್ಶಿ
+world.hotel_tourism,tour,ಪ್ರವಾಸ ಯಾತ್ರೆ
+world.hotel_tourism,souvenir,ನೆನಪಿನ ಕಾಣಿಕೆ
+world.hotel_tourism,postcard,ಅಂಚೆ ಕಾರ್ಡ್
+world.hotel_tourism,sightseeing,ದರ್ಶನೀಯ ಸ್ಥಳ ವೀಕ್ಷಣೆ
+world.hotel_tourism,camera,ಛಾಯಾಚಿತ್ರ ಕ್ಯಾಮೆರಾ
+world.hotel_tourism,map,ನಗರದ ನಕ್ಷೆ
+world.hotel_tourism,vacation,ರಜೆಯ ಪ್ರವಾಸ
+world.hotel_tourism,check out,ಕೊಠಡಿ ಖಾಲಿ ಮಾಡುವುದು
+world.hotel_tourism,room for one,ಒಬ್ಬರ ಕೊಠಡಿ
+world.hotel_tourism,double room,ಇಬ್ಬರ ಕೊಠಡಿ
+world.hotel_tourism,towel service,ಟವೆಲ್ ಸೇವೆ
+world.hotel_tourism,elevator,ಲಿಫ್ಟ್
+world.hotel_tourism,view,ನೋಟ
+world.hotel_tourism,ancient site,ಪ್ರಾಚೀನ ಸ್ಥಳ
+world.hotel_tourism,travel bag,ಪ್ರಯಾಣದ ಚೀಲ
+world.sports_fitness,exercise,ವ್ಯಾಯಾಮ
+world.sports_fitness,run,ಓಟ
+world.sports_fitness,walk,ನಡಿಗೆ
+world.sports_fitness,stretch,ದೇಹ ಹಿಗ್ಗಿಸುವುದು
+world.sports_fitness,push-up,ಪುಷ್-ಅಪ್
+world.sports_fitness,sit-up,ಸಿಟ್-ಅಪ್
+world.sports_fitness,yoga,ಯೋಗ
+world.sports_fitness,gym,ವ್ಯಾಯಾಮ ಶಾಲೆ
+world.sports_fitness,coach,ತರಬೇತುದಾರ
+world.sports_fitness,team sport,ತಂಡ ಕ್ರೀಡೆ
+world.sports_fitness,match,ಪಂದ್ಯ
+world.sports_fitness,goal,ಗೋಲು
+world.sports_fitness,referee,ರೆಫರಿ
+world.sports_fitness,winner,ವಿಜೇತ
+world.sports_fitness,loser,ಸೋತವನು
+world.sports_fitness,medal,ಪದಕ
+world.sports_fitness,tennis,ಟೆನಿಸ್
+world.sports_fitness,basketball,ಬಾಸ್ಕೆಟ್‌ಬಾಲ್
+world.sports_fitness,volleyball,ವಾಲಿಬಾಲ್
+world.sports_fitness,wrestling,ಕುಸ್ತಿ
+world.sports_fitness,archery,ಬಿಲ್ಲುಗಾರಿಕೆ
+world.sports_fitness,jogging,ಮೆಲುಓಟ
+world.sports_fitness,sweat,ಬೆವರು
+world.sports_fitness,warm up,ದೇಹ ಸಿದ್ಧಗೊಳಿಸುವಿಕೆ
+world.sports_fitness,fit,ಸದೃಢ
+world.professions,doctor,ವೈದ್ಯ
+world.professions,teacher,ಶಿಕ್ಷಕ ವೃತ್ತಿ
+world.professions,engineer,ಎಂಜಿನಿಯರ್
+world.professions,farmer,ಕೃಷಿಕ
+world.professions,driver,ಚಾಲಕ
+world.professions,pilot,ವಿಮಾನ ಚಾಲಕ
+world.professions,nurse,ದಾದಿ ವೃತ್ತಿ
+world.professions,lawyer,ವಕೀಲ
+world.professions,judge,ನ್ಯಾಯಾಧೀಶ
+world.professions,police officer,ಪೊಲೀಸ್ ಅಧಿಕಾರಿ
+world.professions,firefighter,ಅಗ್ನಿಶಾಮಕ
+world.professions,baker,ರೊಟ್ಟಿ ತಯಾರಕ
+world.professions,tailor,ದರ್ಜಿ
+world.professions,carpenter,ಬಡಗಿ
+world.professions,plumber,ಕೊಳವೆ ಮೆಕ್ಯಾನಿಕ್
+world.professions,electrician,ವಿದ್ಯುತ್ ಕೆಲಸಗಾರ
+world.professions,mechanic,ಮೆಕ್ಯಾನಿಕ್
+world.professions,cook,ಅಡುಗೆ ಭಟ್ಟ
+world.professions,shopkeeper,ಅಂಗಡಿಯವ
+world.professions,accountant,ಲೆಕ್ಕಿಗ
+world.professions,programmer,ಪ್ರೋಗ್ರಾಮರ್
+world.professions,writer,ಲೇಖಕ
+world.professions,artist,ಕಲಾವಿದ
+world.professions,scientist,ವಿಜ್ಞಾನಿ
+world.professions,pharmacist,ಔಷಧ ಮಾರಾಟಗಾರ
+world.workplace_tools,computer desk,ಗಣಕ ಮೇಜು
+world.workplace_tools,stapler,ಸ್ಟೇಪ್ಲರ್
+world.workplace_tools,scissors,ಕತ್ತರಿ
+world.workplace_tools,ruler,ಅಳತೆಗೋಲು
+world.workplace_tools,pencil,ಪೆನ್ಸಿಲ್
+world.workplace_tools,eraser,ರಬ್ಬರ್
+world.workplace_tools,marker,ಮಾರ್ಕರ್
+world.workplace_tools,notepad,ನೋಟ್‌ಪ್ಯಾಡ್
+world.workplace_tools,calculator,ಕ್ಯಾಲ್ಕುಲೇಟರ್
+world.workplace_tools,whiteboard,ಬಿಳಿ ಹಲಗೆ
+world.workplace_tools,projector,ಪ್ರೊಜೆಕ್ಟರ್
+world.workplace_tools,photocopier,ಫೋಟೊಕಾಪಿ ಯಂತ್ರ
+world.workplace_tools,paper clip,ಕಾಗದ ಕ್ಲಿಪ್
+world.workplace_tools,helmet,ಶಿರಸ್ತ್ರಾಣ
+world.workplace_tools,gloves,ಕೈಗವಸು
+world.workplace_tools,safety glasses,ರಕ್ಷಣಾ ಕನ್ನಡಕ
+world.workplace_tools,uniform,ಸಮವಸ್ತ್ರ
+world.workplace_tools,badge,ಬ್ಯಾಡ್ಜ್
+world.workplace_tools,forklift,ಫೋರ್ಕ್‌ಲಿಫ್ಟ್
+world.workplace_tools,crane,ಕ್ರೇನ್
+world.workplace_tools,bulldozer,ಬುಲ್ಡೋಜರ್
+world.workplace_tools,wheelbarrow,ತಳ್ಳುಗಾಡಿ
+world.workplace_tools,workbench,ಕೆಲಸದ ಮೇಜು
+world.safety,danger,ಅಪಾಯ
+world.safety,safe,ಸುರಕ್ಷಿತ
+world.safety,careful,ಜಾಗರೂಕತೆ
+world.safety,fire,ಬೆಂಕಿ
+world.safety,fire extinguisher,ಅಗ್ನಿ ನಂದಕ
+world.safety,emergency exit,ತುರ್ತು ನಿರ್ಗಮನ
+world.safety,help,ಸಹಾಯ ಮಾಡಿ
+world.safety,police,ಪೊಲೀಸರು
+world.safety,warning,ಎಚ್ಚರಿಕೆ ಸೂಚನೆ
+world.safety,alarm,ಅಪಾಯದ ಗಂಟೆ
+world.safety,first aid kit,ಪ್ರಥಮ ಚಿಕಿತ್ಸಾ ಪೆಟ್ಟಿಗೆ
+world.safety,seat belt safety,ಸೀಟ್ ಬೆಲ್ಟ್ ಧರಿಸಿ
+world.safety,helmet safety,ಶಿರಸ್ತ್ರಾಣ ಧರಿಸಿ
+world.safety,crosswalk,ಪಾದಚಾರಿ ದಾಟುವ ಸ್ಥಳ
+world.safety,traffic light,ಸಂಚಾರ ದೀಪ
+world.safety,red light,ಕೆಂಪು ದೀಪ
+world.safety,green light,ಹಸಿರು ದೀಪ
+world.safety,speed limit,ವೇಗ ಮಿತಿ
+world.safety,accident,ಅಪಘಾತ
+world.safety,lost,ದಾರಿ ತಪ್ಪಿದ
+world.safety,slippery,ಜಾರುವ
+world.safety,do not touch,ಮುಟ್ಟಬೇಡಿ
+world.safety,no entry,ಪ್ರವೇಶ ನಿಷೇಧ
+world.safety,careful driving,ಎಚ್ಚರಿಕೆಯಿಂದ ಚಲಾಯಿಸಿ
+world.directions,left,ಎಡ
+world.directions,right,ಬಲ
+world.directions,straight,ನೇರ
+world.directions,up,ಮೇಲ್ಮುಖ
+world.directions,down,ಕೆಳಮುಖ
+world.directions,here,ಈ ಸ್ಥಳ
+world.directions,there,ಆ ಸ್ಥಳ
+world.directions,far,ದೂರ
+world.directions,near,ಸಮೀಪ
+world.directions,corner,ಮೂಲೆ
+world.directions,intersection,ಚೌಕ ರಸ್ತೆ ಸಂಗಮ
+world.directions,turn left,ಎಡಕ್ಕೆ ತಿರುಗಿ
+world.directions,turn right,ಬಲಕ್ಕೆ ತಿರುಗಿ
+world.directions,go straight,ನೇರವಾಗಿ ಹೋಗಿ
+world.directions,opposite,ಎದುರು
+world.directions,beside,ಪಕ್ಕ
+world.directions,middle,ಮಧ್ಯ
+world.directions,where is,ಎಲ್ಲಿದೆ
+world.directions,distance,ಅಂತರ
+world.directions,address,ನೆಲೆ
+world.directions,road sign,ರಸ್ತೆ ಸೂಚಕ
+world.directions,map reading,ನಕ್ಷೆ ಓದುವುದು
+world.directions,lost way,ದಾರಿ ತಪ್ಪುವುದು
+world.directions,route,ಮಾರ್ಗ
+world.shapes_sizes,round,ದುಂಡನೆಯ
+world.shapes_sizes,square shape,ಚೌಕಾಕಾರ
+world.shapes_sizes,triangle shape,ತ್ರಿಕೋನಾಕಾರ
+world.shapes_sizes,oval,ಅಂಡಾಕಾರ
+world.shapes_sizes,star shape,ನಕ್ಷತ್ರಾಕಾರ
+world.shapes_sizes,straight line,ನೇರ ರೇಖೆ
+world.shapes_sizes,curve,ವಕ್ರರೇಖೆ
+world.shapes_sizes,big,ದೊಡ್ಡ
+world.shapes_sizes,small,ಚಿಕ್ಕ
+world.shapes_sizes,huge,ಬೃಹತ್
+world.shapes_sizes,tiny,ಅತಿ ಸಣ್ಣ
+world.shapes_sizes,wide,ಅಗಲವಾದ
+world.shapes_sizes,narrow,ಕಿರಿದಾದ
+world.shapes_sizes,long,ಉದ್ದನೆಯ
+world.shapes_sizes,thick,ದಪ್ಪನೆಯ
+world.shapes_sizes,thin layer,ತೆಳು ಪದರ
+world.shapes_sizes,flat,ಸಮತಟ್ಟಾದ
+world.shapes_sizes,deep hole,ಆಳವಾದ ಗುಂಡಿ
+world.shapes_sizes,pattern,ವಿನ್ಯಾಸ
+world.shapes_sizes,striped,ಪಟ್ಟೆಯುಳ್ಳ
+world.shapes_sizes,dotted,ಚುಕ್ಕೆಯುಳ್ಳ
+world.shapes_sizes,size,ಗಾತ್ರ
+world.shapes_sizes,shape,ಆಕಾರ
+world.shapes_sizes,corner point,ತುದಿ
+world.materials,wood,ಮರದ ಸಾಮಗ್ರಿ
+world.materials,metal,ಲೋಹ
+world.materials,iron metal,ಕಬ್ಬಿಣ
+world.materials,steel,ಉಕ್ಕು
+world.materials,gold,ಚಿನ್ನ
+world.materials,silver,ಬೆಳ್ಳಿ
+world.materials,copper,ತಾಮ್ರ
+world.materials,aluminum,ಅಲ್ಯೂಮಿನಿಯಂ
+world.materials,glass material,ಗಾಜಿನ ವಸ್ತು
+world.materials,plastic material,ಪ್ಲಾಸ್ಟಿಕ್ ವಸ್ತು
+world.materials,rubber,ರಬ್ಬರ್ ವಸ್ತು
+world.materials,leather,ಚರ್ಮ
+world.materials,cotton fabric,ಹತ್ತಿ ಬಟ್ಟೆ
+world.materials,wool,ಉಣ್ಣೆ
+world.materials,silk,ರೇಷ್ಮೆ
+world.materials,paper material,ಕಾಗದದ ವಸ್ತು
+world.materials,cardboard,ರಟ್ಟು
+world.materials,stone,ಕಲ್ಲು
+world.materials,brick,ಇಟ್ಟಿಗೆ
+world.materials,cement,ಸಿಮೆಂಟ್
+world.materials,clay,ಜೇಡಿಮಣ್ಣು
+world.materials,concrete,ಕಾಂಕ್ರೀಟ್
+world.materials,marble,ಅಮೃತಶಿಲೆ
+world.materials,ceramic,ಪಿಂಗಾಣಿ
+world.wild_animals,lion,ಸಿಂಹ
+world.wild_animals,tiger,ಹುಲಿ
+world.wild_animals,elephant,ಆನೆ
+world.wild_animals,bear,ಕರಡಿ
+world.wild_animals,wolf,ತೋಳ
+world.wild_animals,fox,ನರಿ
+world.wild_animals,deer,ಜಿಂಕೆ
+world.wild_animals,monkey,ಕೋತಿ
+world.wild_animals,giraffe,ಜಿರಾಫೆ
+world.wild_animals,zebra,ಜೀಬ್ರಾ
+world.wild_animals,camel,ಒಂಟೆ
+world.wild_animals,leopard,ಚಿರತೆ
+world.wild_animals,rhinoceros,ಖಡ್ಗಮೃಗ
+world.wild_animals,hippopotamus,ನೀರಾನೆ
+world.wild_animals,crocodile,ಮೊಸಳೆ
+world.wild_animals,snake,ಹಾವು
+world.wild_animals,turtle,ಆಮೆ
+world.wild_animals,rabbit,ಮೊಲ
+world.wild_animals,squirrel,ಅಳಿಲು
+world.wild_animals,jackal,ಕೆನ್ನಾಯಿ
+world.wild_animals,kangaroo,ಕಾಂಗರೂ
+world.wild_animals,panda,ಪಾಂಡಾ
+world.wild_animals,gazelle,ಕೃಷ್ಣಮೃಗ
+world.farm_pets,cat,ಬೆಕ್ಕು
+world.farm_pets,dog,ನಾಯಿ
+world.farm_pets,horse,ಕುದುರೆ
+world.farm_pets,donkey,ಕತ್ತೆ
+world.farm_pets,cow farm,ಸಾಕು ಹಸು
+world.farm_pets,buffalo,ಎಮ್ಮೆ
+world.farm_pets,goat farm,ಸಾಕು ಮೇಕೆ
+world.farm_pets,sheep farm,ಸಾಕು ಕುರಿ
+world.farm_pets,rooster,ಹುಂಜ
+world.farm_pets,duck,ಬಾತುಕೋಳಿ
+world.farm_pets,goose,ಹಂಸ
+world.farm_pets,pigeon,ಪಾರಿವಾಳ
+world.farm_pets,parrot,ಗಿಳಿ
+world.farm_pets,fish pet,ಸಾಕು ಮೀನು
+world.farm_pets,hamster,ಹ್ಯಾಮ್ಸ್ಟರ್
+world.farm_pets,kitten,ಬೆಕ್ಕಿನ ಮರಿ
+world.farm_pets,puppy,ನಾಯಿ ಮರಿ
+world.farm_pets,calf,ಕರು
+world.farm_pets,lamb animal,ಕುರಿಮರಿ
+world.farm_pets,pet food,ಸಾಕುಪ್ರಾಣಿ ಆಹಾರ
+world.farm_pets,pet,ಸಾಕುಪ್ರಾಣಿ
+world.farm_pets,cage,ಪಂಜರ
+world.farm_pets,leash,ಪಟ್ಟಿ
+world.birds_insects,bird,ಹಕ್ಕಿ
+world.birds_insects,eagle,ಹದ್ದು
+world.birds_insects,owl,ಗೂಬೆ
+world.birds_insects,sparrow,ಗುಬ್ಬಚ್ಚಿ
+world.birds_insects,crow,ಕಾಗೆ
+world.birds_insects,falcon,ಗಿಡುಗ
+world.birds_insects,peacock,ನವಿಲು
+world.birds_insects,swan,ರಾಜಹಂಸ
+world.birds_insects,ostrich,ಆಸ್ಟ್ರಿಚ್
+world.birds_insects,penguin,ಪೆಂಗ್ವಿನ್
+world.birds_insects,bee,ಜೇನುನೊಣ
+world.birds_insects,butterfly,ಚಿಟ್ಟೆ
+world.birds_insects,ant,ಇರುವೆ
+world.birds_insects,fly,ನೊಣ
+world.birds_insects,mosquito,ಸೊಳ್ಳೆ
+world.birds_insects,spider,ಜೇಡ
+world.birds_insects,beetle,ದುಂಬಿ
+world.birds_insects,grasshopper,ಮಿಡತೆ
+world.birds_insects,dragonfly,ಅಟ್ಟೆ ಚಿಟ್ಟೆ
+world.birds_insects,ladybug,ಲೇಡಿಬಗ್
+world.birds_insects,wing,ರೆಕ್ಕೆ
+world.birds_insects,nest,ಗೂಡು
+world.birds_insects,feather,ಪುಕ್ಕ
+world.birds_insects,beehive,ಜೇನುಗೂಡು
+world.sea_life,fish,ಮೀನಿನ ಜಾತಿ
+world.sea_life,whale,ತಿಮಿಂಗಿಲ
+world.sea_life,dolphin,ಡಾಲ್ಫಿನ್
+world.sea_life,shark,ಶಾರ್ಕ್
+world.sea_life,octopus,ಆಕ್ಟೋಪಸ್
+world.sea_life,jellyfish,ಜೆಲ್ಲಿ ಮೀನು
+world.sea_life,starfish,ನಕ್ಷತ್ರ ಮೀನು
+world.sea_life,seahorse,ಕಡಲ ಕುದುರೆ
+world.sea_life,crab animal,ಸಮುದ್ರ ಏಡಿ
+world.sea_life,lobster,ದೊಡ್ಡ ಸೀಗಡಿ
+world.sea_life,seal,ಸೀಲ್
+world.sea_life,turtle sea,ಸಮುದ್ರ ಆಮೆ
+world.sea_life,clam,ಕ್ಲ್ಯಾಮ್
+world.sea_life,seaweed,ಕಡಲ ಕಳೆ
+world.sea_life,fin,ಈಜುರೆಕ್ಕೆ
+world.sea_life,scales,ಪೊರೆ
+world.sea_life,gills,ಕಿವಿರು
+world.sea_life,school of fish,ಮೀನಿನ ಗುಂಪು
+life.body_health,skin,ಚರ್ಮದ ಪದರ
+life.body_health,lip,ತುಟಿ
+life.body_health,forehead,ಹಣೆ
+life.body_health,eyebrow,ಹುಬ್ಬು
+life.body_health,eyelash,ರೆಪ್ಪೆಗೂದಲು
+life.body_health,palm,ಅಂಗೈ
+life.body_health,fist,ಮುಷ್ಟಿ
+life.body_health,thumb,ಹೆಬ್ಬೆರಳು
+life.body_health,nail,ಉಗುರು
+life.body_health,wrist,ಮಣಿಕಟ್ಟು
+life.body_health,ankle,ಕಣಕಾಲು
+life.body_health,toe,ಕಾಲ್ಬೆರಳು
+life.body_health,waist,ಸೊಂಟ
+life.body_health,throat,ಗಂಟಲು
+life.body_health,lung,ಶ್ವಾಸಕೋಶ
+life.body_health,kidney,ಮೂತ್ರಪಿಂಡ
+life.body_health,spine,ಬೆನ್ನುಹುರಿ
+life.body_health,vein,ನರ
+life.body_health,tear,ಕಣ್ಣೀರು
+life.body_health,voice,ಸ್ವರ
+life.relationships,man,ಪುರುಷ
+life.relationships,woman,ಮಹಿಳೆ
+life.relationships,boy,ಹುಡುಗ
+life.relationships,girl,ಹುಡುಗಿ
+life.relationships,baby,ಹಸುಗೂಸು
+life.relationships,child,ಮಗು
+life.relationships,adult,ವಯಸ್ಕ
+life.relationships,elder,ಹಿರಿಯ
+life.relationships,people,ಜನರು
+life.relationships,person,ವ್ಯಕ್ತಿ
+life.relationships,family,ಕುಟುಂಬ
+life.relationships,parents,ಪೋಷಕರು
+life.relationships,brother-in-law,ಭಾವ
+life.relationships,orphan,ಅನಾಥ
+life.relationships,widow,ವಿಧವೆ
+life.relationships,leader,ನಾಯಕ
+life.relationships,member,ಸದಸ್ಯ
+life.relationships,group,ಗುಂಪು
+life.relationships,crowd,ಜನಸಮೂಹ
+life.relationships,pair of friends,ಸ್ನೇಹಿತರ ಜೋಡಿ
+study.verbs_daily,give,ಕೊಡುವುದು
+study.verbs_daily,take,ತೆಗೆದುಕೊಳ್ಳುವುದು
+study.verbs_daily,make,ಮಾಡುವುದು
+study.verbs_daily,say,ಹೇಳುವುದು
+study.verbs_daily,tell,ತಿಳಿಸುವುದು
+study.verbs_daily,sit,ಕೂರುವುದು
+study.verbs_daily,stand,ನಿಲ್ಲುವುದು
+study.verbs_daily,live,ಬದುಕುವುದು
+study.verbs_daily,find,ಕಂಡುಹಿಡಿಯುವುದು
+study.verbs_daily,lose,ಕಳೆದುಕೊಳ್ಳುವುದು
+study.verbs_daily,keep,ಇಟ್ಟುಕೊಳ್ಳುವುದು
+study.verbs_daily,bring,ತರುವುದು
+study.verbs_daily,show,ತೋರಿಸುವುದು
+study.verbs_daily,call,ಕರೆಯುವುದು
+study.verbs_daily,try,ಪ್ರಯತ್ನಿಸುವುದು
+study.verbs_daily,use,ಬಳಸುವುದು
+study.verbs_daily,change,ಬದಲಾಯಿಸುವುದು
+study.verbs_daily,build,ಕಟ್ಟುವುದು
+study.verbs_daily,break,ಮುರಿಯುವುದು
+study.verbs_daily,fix,ದುರಸ್ತಿ ಮಾಡುವುದು
+study.verbs_daily,cut,ಕತ್ತರಿಸಿ ತುಂಡು ಮಾಡುವುದು
+study.verbs_daily,wash,ತೊಳೆಯುವುದು
+study.verbs_daily,cook meal,ಊಟ ತಯಾರಿಸುವುದು
+study.verbs_daily,eat,ತಿನ್ನುವುದು
+study.verbs_daily,drink,ಕುಡಿಯುವುದು
+study.verbs_daily,sleep,ನಿದ್ರಿಸುವುದು
+study.verbs_daily,wake up,ಎಚ್ಚರಗೊಳ್ಳುವುದು
+study.verbs_daily,wear,ಧರಿಸುವುದು
+study.verbs_daily,open,ತೆರೆಯುವುದು
+study.verbs_daily,close,ಮುಚ್ಚುವುದು
+study.verbs_daily,buy,ಕೊಂಡುಕೊಳ್ಳುವುದು
+study.verbs_daily,pay for,ಹಣ ಕೊಡುವುದು
+study.verbs_daily,meet,ಭೇಟಿಯಾಗುವುದು
+study.verbs_daily,visit,ಭೇಟಿ ನೀಡುವುದು
+study.verbs_daily,invite,ಆಹ್ವಾನಿಸುವುದು
+study.verbs_daily,thank,ಧನ್ಯವಾದ ಹೇಳುವುದು
+study.verbs_daily,love,ಪ್ರೀತಿಸುವುದು
+study.verbs_daily,smile,ಮುಗುಳ್ನಗುವುದು
+study.verbs_daily,cry,ಅಳುವುದು
+study.verbs_daily,shout,ಕೂಗುವುದು
+study.verbs_daily,whisper,ಪಿಸುಗುಟ್ಟುವುದು
+study.verbs_daily,teach,ಕಲಿಸುವುದು
+study.verbs_daily,count,ಎಣಿಸುವುದು
+study.verbs_daily,draw,ಚಿತ್ರ ಬರೆಯುವುದು
+study.verbs_daily,sweep,ಗುಡಿಸುವುದು
+study.verbs_daily,pray,ಪ್ರಾರ್ಥಿಸುವುದು
+study.verbs_daily,rest,ವಿಶ್ರಾಂತಿ ಪಡೆಯುವುದು
+study.verbs_daily,born,ಜನಿಸುವುದು
+study.verbs_daily,grow up,ದೊಡ್ಡವರಾಗುವುದು
+study.verbs_daily,die,ಸಾಯುವುದು
+life.produce,grape,ದ್ರಾಕ್ಷಿ
+life.produce,apple,ಸೇಬು
+life.produce,banana,ಬಾಳೆಹಣ್ಣು
+life.produce,mango,ಮಾವಿನಹಣ್ಣು
+life.produce,watermelon,ಕಲ್ಲಂಗಡಿ
+life.produce,melon,ಕರಬೂಜ
+life.produce,pear,ಪೇರ್ ಹಣ್ಣು
+life.produce,peach,ಪೀಚ್ ಹಣ್ಣು
+life.produce,plum,ಪ್ಲಮ್ ಹಣ್ಣು
+life.produce,fig,ಅಂಜೂರ
+life.produce,pomegranate,ದಾಳಿಂಬೆ
+life.produce,strawberry,ಸ್ಟ್ರಾಬೆರಿ
+life.produce,guava,ಸೀಬೆಹಣ್ಣು
+life.produce,papaya,ಪಪ್ಪಾಯಿ
+life.produce,tomato,ಟೊಮೆಟೊ
+life.produce,potato,ಆಲೂಗಡ್ಡೆ
+life.produce,eggplant,ಬದನೆಕಾಯಿ
+life.produce,cauliflower,ಹೂಕೋಸು
+life.produce,cabbage,ಎಲೆಕೋಸು
+life.produce,peas,ಬಟಾಣಿ
+life.produce,beans,ಬೀನ್ಸ್
+life.produce,okra,ಬೆಂಡೆಕಾಯಿ
+life.produce,radish,ಮೂಲಂಗಿ
+life.produce,beetroot,ಬೀಟ್‌ರೂಟ್
+life.produce,pumpkin,ಕುಂಬಳಕಾಯಿ
+life.produce,lettuce,ಸೊಪ್ಪು
+life.produce,coriander,ಕೊತ್ತಂಬರಿ
+life.produce,parsley,ಪಾರ್ಸ್ಲಿ
+life.produce,mint,ಪುದೀನ
+life.produce,green chili,ಹಸಿರು ಮೆಣಸಿನಕಾಯಿ
+life.spices_grains,oil,ಅಡುಗೆ ಎಣ್ಣೆ
+life.spices_grains,salt,ಉಪ್ಪು
+life.spices_grains,black pepper,ಕರಿಮೆಣಸು
+life.spices_grains,cumin,ಜೀರಿಗೆ
+life.spices_grains,turmeric,ಅರಿಶಿನ
+life.spices_grains,cinnamon,ದಾಲ್ಚಿನ್ನಿ
+life.spices_grains,cardamom,ಏಲಕ್ಕಿ
+life.spices_grains,clove,ಲವಂಗ
+life.spices_grains,vinegar,ವಿನೆಗರ್
+life.spices_grains,lentils,ಬೇಳೆಕಾಳುಗಳು
+life.spices_grains,chickpeas,ಕಡಲೆ
+life.spices_grains,oats,ಓಟ್ಸ್
+life.spices_grains,semolina,ರವೆ
+life.spices_grains,yeast,ಹುದುಗು ಪದಾರ್ಥ
+life.spices_grains,baking powder,ಬೇಕಿಂಗ್ ಪೌಡರ್
+life.spices_grains,sesame,ಎಳ್ಳು
+life.spices_grains,saffron spice,ಕೇಸರಿ
+life.spices_grains,ginger root,ಶುಂಠಿ
+life.spices_grains,garlic clove,ಬೆಳ್ಳುಳ್ಳಿ ಎಸಳು
+life.spices_grains,cooking oil,ಸಂಸ್ಕರಿಸಿದ ಎಣ್ಣೆ
+life.clothing,shirt,ಅಂಗಿ
+life.clothing,trousers,ಪ್ಯಾಂಟ್
+life.clothing,dress,ಉಡುಗೆ
+life.clothing,skirt,ಲಂಗ
+life.clothing,coat,ಕೋಟು
+life.clothing,sweater,ಸ್ವೆಟರ್
+life.clothing,belt,ಸೊಂಟಪಟ್ಟಿ
+life.clothing,socks,ಕಾಲುಚೀಲ
+life.clothing,shoes,ಶೂ
+life.clothing,sandals,ಚಪ್ಪಲಿ
+life.clothing,boots,ಉದ್ದ ಬೂಟು
+life.clothing,pocket,ಜೇಬು
+life.clothing,button,ಗುಂಡಿ
+life.clothing,zipper,ಜಿಪ್
+life.clothing,sleeve,ತೋಳು
+life.clothing,collar,ಕಾಲರ್
+life.clothing,pajamas,ಮಲಗುವ ಉಡುಪು
+life.clothing,traditional dress,ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಪು
+life.clothing,headscarf,ತಲೆವಸ್ತ್ರ
+life.clothing,turban,ರುಮಾಲು
+life.clothing,cap,ಕ್ಯಾಪ್
+life.clothing,raincoat,ಮಳೆ ಕೋಟು
+life.clothing,gloves clothing,ಚಳಿ ಕೈಗವಸು
+life.clothing,umbrella,ಛತ್ರಿ
+life.clothing,uniform clothing,ಸಮವಸ್ತ್ರ ಉಡುಗೆ
+home.furniture,sofa bed,ಸೋಫಾ ಹಾಸಿಗೆ
+home.furniture,bunk bed,ಎರಡಂತಸ್ತಿನ ಮಂಚ
+home.furniture,dressing table,ಅಲಂಕಾರ ಮೇಜು
+home.furniture,wall shelf,ಗೋಡೆ ಕಪಾಟು
+home.furniture,office chair,ಕಚೇರಿ ಕುರ್ಚಿ
+home.furniture,folding chair,ಮಡಚುವ ಕುರ್ಚಿ
+home.furniture,chest,ಪೆಟ್ಟಿಗೆ
+home.furniture,screen divider,ಅಡ್ಡ ಪರದೆ
+home.house_rooms,dining room,ಊಟದ ಕೋಣೆ
+home.house_rooms,children's room,ಮಕ್ಕಳ ಕೋಣೆ
+home.house_rooms,prayer room,ಪ್ರಾರ್ಥನಾ ಕೋಣೆ
+home.house_rooms,terrace,ತೆರೆದ ಮಹಡಿ
+home.house_rooms,porch,ಜಗುಲಿ
+home.house_rooms,courtyard,ಮನೆಯ ಅಂಗಳ
+home.house_rooms,pantry,ದಿನಸಿ ಕೋಣೆ
+home.house_rooms,stairs,ಮೆಟ್ಟಿಲು ಸಾಲು
+home.house_rooms,chimney,ಹೊಗೆ ಕೊಳವೆ
+home.house_rooms,fence,ಬೇಲಿ
+home.tools_repair,paint,ಬಣ್ಣ ಹಚ್ಚುವಿಕೆ
+home.tools_repair,paint roller,ಬಣ್ಣದ ರೋಲರ್
+home.tools_repair,wire,ವಿದ್ಯುತ್ ತಂತಿ
+home.tools_repair,pipe,ಕೊಳವೆ
+home.tools_repair,tap,ನಲ್ಲಿ
+home.tools_repair,leak,ಸೋರಿಕೆ
+home.tools_repair,crack,ಬಿರುಕು
+home.tools_repair,hole,ರಂಧ್ರ
+home.tools_repair,tool,ಸಾಧನ
+home.tools_repair,measure,ಅಳೆಯುವುದು
+home.tools_repair,tighten,ಬಿಗಿಗೊಳಿಸುವುದು
+home.tools_repair,loosen,ಸಡಿಲಗೊಳಿಸುವುದು
+home.tools_repair,paint wall,ಗೋಡೆಗೆ ಬಣ್ಣ ಹಚ್ಚುವುದು
+home.electronics,earphones,ಇಯರ್‌ಫೋನ್
+home.electronics,microphone,ಮೈಕ್ರೋಫೋನ್
+home.electronics,webcam,ವೆಬ್‌ಕ್ಯಾಮ್
+home.electronics,hard drive,ಹಾರ್ಡ್ ಡಿಸ್ಕ್
+home.electronics,wifi,ವೈ-ಫೈ
+home.electronics,bluetooth,ಬ್ಲೂಟೂತ್
+home.electronics,touch screen,ಸ್ಪರ್ಶ ಪರದೆ
+home.electronics,fan,ಫ್ಯಾನ್
+home.electronics,air conditioner,ಹವಾನಿಯಂತ್ರಕ
+home.electronics,heater,ಹೀಟರ್
+home.electronics,refrigerator,ಫ್ರಿಜ್
+home.electronics,microwave,ಮೈಕ್ರೋವೇವ್
+home.electronics,vacuum cleaner,ವ್ಯಾಕ್ಯೂಮ್ ಕ್ಲೀನರ್
+home.electronics,water heater,ಗೀಸರ್
+home.electronics,electric kettle,ವಿದ್ಯುತ್ ಕೆಟಲ್
+home.electronics,remote battery,ರಿಮೋಟ್ ಬ್ಯಾಟರಿ
+home.electronics,power cut,ವಿದ್ಯುತ್ ಕಡಿತ
+home.electronics,turn on,ಚಾಲನೆ ಮಾಡುವುದು
+home.electronics,turn off,ಆರಿಸುವುದು
+home.electronics,charge,ಚಾರ್ಜ್ ಮಾಡುವುದು
+home.electronics,plug in,ಪ್ಲಗ್ ಸಿಕ್ಕಿಸುವುದು
+life.drinks,cup of tea,ಒಂದು ಲೋಟ ಚಹಾ
+life.drinks,cup of water,ಒಂದು ಲೋಟ ನೀರು
+life.drinks,glass,ಗ್ಲಾಸ್
+life.drinks,bottle,ಬಾಟಲಿ
+life.drinks,jug,ಜಗ್
+life.drinks,straw,ಸ್ಟ್ರಾ ಕೊಳವೆ
+life.drinks,sugar in tea,ಚಹಾದಲ್ಲಿ ಸಕ್ಕರೆ
+life.drinks,black tea,ಕಪ್ಪು ಚಹಾ
+life.drinks,spiced tea,ಮಸಾಲೆ ಚಹಾ
+life.drinks,sweet drink,ಸಿಹಿ ಪಾನೀಯ
+life.drinks,sip,ಗುಟುಕು
+life.drinks,quench thirst,ಬಾಯಾರಿಕೆ ನೀಗಿಸುವುದು
+life.drinks,pour water,ನೀರು ಹಾಕುವುದು
+life.drinks,boiled water,ಕುದಿಸಿದ ನೀರು
+life.dairy_bakery,paneer,ಪನೀರ್
+life.dairy_bakery,naan,ನಾನ್
+life.dairy_bakery,roti,ರೋಟಿ
+life.dairy_bakery,paratha,ಪರೋಟಾ
+life.dairy_bakery,sandwich,ಸ್ಯಾಂಡ್‌ವಿಚ್
+life.dairy_bakery,pizza,ಪಿಜ್ಜಾ
+life.dairy_bakery,cereal,ಧಾನ್ಯ ಉಪಾಹಾರ
+life.dairy_bakery,omelette,ಆಮ್ಲೆಟ್
+life.dairy_bakery,boiled egg,ಬೇಯಿಸಿದ ಮೊಟ್ಟೆ
+life.dairy_bakery,fried egg,ಕರಿದ ಮೊಟ್ಟೆ
+life.dairy_bakery,whipped cream,ಗಿಂಜಿದ ಕೆನೆ
+life.dairy_bakery,loaf,ರೊಟ್ಟಿ ಹೋಳು
+life.dairy_bakery,crumb,ರೊಟ್ಟಿ ಚೂರು
+life.dairy_bakery,crust,ರೊಟ್ಟಿಯ ಹೊರಪದರ
+life.meat_fish,rice and chicken,ಅನ್ನ ಮತ್ತು ಕೋಳಿ
+life.meat_fish,fish curry,ಮೀನು ಸಾರು
+life.meat_fish,chicken breast,ಕೋಳಿ ಎದೆ ಭಾಗ
+life.meat_fish,goat meat,ಮೇಕೆ ಮಾಂಸದ ಖಾದ್ಯ
+life.meat_fish,sausage,ಸಾಸೇಜ್
+life.meat_fish,fresh meat,ತಾಜಾ ಮಾಂಸ
+life.meat_fish,fishing net,ಮೀನು ಬಲೆ
+life.meat_fish,fishbone,ಮೀನಿನ ಮುಳ್ಳು
+life.meat_fish,egg,ಕೋಳಿ ಮೊಟ್ಟೆ
+life.restaurant,waitress,ಬಡಿಸುವ ಮಹಿಳೆ
+life.restaurant,buffet,ಬಫೆ
+life.restaurant,fast food,ತ್ವರಿತ ಆಹಾರ
+life.restaurant,café,ಕೆಫೆ
+life.restaurant,canteen,ಕ್ಯಾಂಟೀನ್
+life.restaurant,sweet dish,ಸಿಹಿ ಖಾದ್ಯ
+life.restaurant,spicy food,ಖಾರದ ಆಹಾರ
+life.restaurant,not spicy,ಖಾರವಿಲ್ಲದ ಆಹಾರ
+life.restaurant,water please,ದಯವಿಟ್ಟು ನೀರು ಕೊಡಿ
+life.restaurant,the bill please,ದಯವಿಟ್ಟು ಬಿಲ್ ಕೊಡಿ
+life.restaurant,enjoy your meal,ಊಟ ಸವಿಯಿರಿ
+life.restaurant,I am vegetarian,ನಾನು ಸಸ್ಯಾಹಾರಿ
+life.restaurant,salt shaker,ಉಪ್ಪಿನ ಡಬ್ಬ
+life.restaurant,tray,ತಟ್ಟೆ ಟ್ರೇ
+life.personal_care,shaving,ಕ್ಷೌರ ಮಾಡಿಕೊಳ್ಳುವುದು
+life.personal_care,brushing teeth,ಹಲ್ಲುಜ್ಜುವುದು
+life.personal_care,washing hair,ತಲೆ ತೊಳೆಯುವುದು
+life.personal_care,trimming nails,ಉಗುರು ಕತ್ತರಿಸುವುದು
+life.personal_care,combing hair,ಕೂದಲು ಬಾಚುವುದು
+life.personal_care,ablution,ವುಜೂ
+life.personal_care,bathroom mirror,ಸ್ನಾನಗೃಹದ ಚಿಕ್ಕ ಕನ್ನಡಿ
+life.personal_care,bath towel,ಸ್ನಾನದ ಟವೆಲ್
+life.personal_care,hair dryer,ಕೂದಲು ಒಣಗಿಸುವ ಯಂತ್ರ
+life.personal_care,cream,ಕ್ರೀಮ್ ಲೇಪನ
+life.personal_care,henna,ಮದರಂಗಿ
+life.personal_care,kohl,ಕಾಡಿಗೆ
+life.personal_care,oil massage,ಎಣ್ಣೆ ಮಸಾಜ್
+life.medical,sick,ಅಸ್ವಸ್ಥ
+life.medical,sore throat,ಗಂಟಲು ನೋವು
+life.medical,runny nose,ಮೂಗು ಸೋರುವುದು
+life.medical,sneeze,ಸೀನು
+life.medical,dizzy,ತಲೆತಿರುಗುವಿಕೆ
+life.medical,vomit,ವಾಂತಿ
+life.medical,diarrhea,ಅತಿಸಾರ
+life.medical,rash,ಚರ್ಮದ ದದ್ದು
+life.medical,swelling,ಊತ
+life.medical,X-ray,ಎಕ್ಸ್-ರೇ
+life.medical,vaccination,ಲಸಿಕೆ
+life.medical,eye drops,ಕಣ್ಣಿನ ಹನಿ
+life.medical,cough syrup,ಕೆಮ್ಮಿನ ಔಷಧ
+life.medical,painkiller,ನೋವು ನಿವಾರಕ
+life.medical,ointment,ಮುಲಾಮು
+life.medical,wheelchair,ಗಾಲಿಕುರ್ಚಿ
+life.medical,crutches,ಊರುಗೋಲು
+life.medical,health,ಆರೋಗ್ಯ
+life.medical,rest,ವಿರಾಮ
+life.shopping,bargain,ಚೌಕಾಸಿ ಮಾಡುವುದು
+life.shopping,sale,ಮಾರಾಟ ರಿಯಾಯಿತಿ
+life.shopping,brand,ಬ್ರಾಂಡ್
+life.shopping,label,ಲೇಬಲ್
+life.shopping,fresh,ಹೊಚ್ಚ ಹೊಸ
+life.shopping,packet,ಪೊಟ್ಟಣ
+life.shopping,weigh,ತೂಕ ಮಾಡುವುದು
+life.shopping,scale shop,ಅಂಗಡಿಯ ತಕ್ಕಡಿ
+life.shopping,try on,ಧರಿಸಿ ನೋಡುವುದು
+life.shopping,fitting room,ಉಡುಗೆ ಬದಲಾಯಿಸುವ ಕೋಣೆ
+life.shopping,return,ಹಿಂತಿರುಗಿಸುವುದು
+life.shopping,refund,ಹಣ ಮರುಪಾವತಿ
+life.shopping,online shopping,ಆನ್‌ಲೈನ್ ಖರೀದಿ
+life.shopping,delivery,ಮನೆ ಬಾಗಿಲಿಗೆ ವಿತರಣೆ
+life.shopping,order online,ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಆರ್ಡರ್ ಮಾಡುವುದು
+life.shopping,shopping mall,ಶಾಪಿಂಗ್ ಮಾಲ್
+life.shopping,grocery store,ದಿನಸಿ ಅಂಗಡಿ
+life.hobbies,reading books,ಪುಸ್ತಕ ಓದುವುದು
+life.hobbies,painting pictures,ಚಿತ್ರ ಬಿಡಿಸುವುದು
+life.hobbies,taking photos,ಫೋಟೋ ತೆಗೆಯುವುದು
+life.hobbies,growing plants,ಗಿಡ ಬೆಳೆಸುವುದು
+life.hobbies,bird watching,ಹಕ್ಕಿ ವೀಕ್ಷಣೆ
+life.hobbies,walking in the park,ಉದ್ಯಾನದಲ್ಲಿ ನಡಿಗೆ
+life.hobbies,board game,ಬೋರ್ಡ್ ಆಟ
+life.hobbies,carrom,ಕೇರಂ
+life.hobbies,ludo,ಲೂಡೋ
+life.hobbies,jigsaw,ಜಿಗ್ಸಾ ಒಗಟು
+life.hobbies,embroidery,ಕಸೂತಿ
+life.hobbies,pottery,ಮಡಿಕೆ ತಯಾರಿಕೆ
+life.hobbies,woodwork,ಮರದ ಕೆಲಸ
+life.hobbies,storytelling,ಕಥೆ ಹೇಳುವುದು
+life.hobbies,learning languages,ಭಾಷೆಗಳನ್ನು ಕಲಿಯುವುದು
+life.hobbies,memorizing,ಕಂಠಪಾಠ ಅಭ್ಯಾಸ
+life.hobbies,exploring,ಅನ್ವೇಷಣೆ
