@@ -1,1 +1,2 @@
 - 12-07 08:40 task lib/core/design_system/components/charts.dart: critic rejected: no independent critic available; Grid lines in GlowBarChart use solid hairline at full opacity which can feel harsh in a calm UI
+- 12-07 08:48 task lib/core/design_system/components/charts.dart: patch did not apply: error: patch failed: lib/core/design_sy; Grid lines in GlowBarChart use solid hairline at full opacity (lux.hairline) which feels harsh in a calm UI — critic explicitly flagged this.
