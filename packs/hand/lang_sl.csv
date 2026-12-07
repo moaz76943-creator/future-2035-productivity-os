@@ -1,0 +1,1812 @@
+branch,en,sl
+home.furniture,chair,stol
+home.furniture,table,miza
+home.furniture,sofa,kavč
+home.furniture,bed,postelja
+home.furniture,wardrobe,omara za oblačila
+home.furniture,bookshelf,knjižna polica
+home.furniture,desk,pisalna miza
+home.furniture,drawer,predal
+home.furniture,stool,stolček
+home.furniture,armchair,fotelj
+home.furniture,cabinet,omara
+home.furniture,shelf,polica
+home.furniture,dining table,jedilna miza
+home.furniture,coffee table,klubska mizica
+home.furniture,mirror,ogledalo
+home.furniture,carpet,preproga
+home.furniture,curtain,zavesa
+home.furniture,cushion,blazina za sedenje
+home.furniture,bench,klop
+home.furniture,cupboard,kuhinjska omarica
+home.furniture,crib,otroška posteljica
+home.furniture,hanger,obešalnik
+home.furniture,shoe rack,stojalo za čevlje
+home.furniture,nightstand,nočna omarica
+home.house_rooms,living room,dnevna soba
+home.house_rooms,bedroom,spalnica
+home.house_rooms,kitchen,kuhinja
+home.house_rooms,bathroom,kopalnica
+home.house_rooms,toilet,stranišče
+home.house_rooms,hall,veža
+home.house_rooms,balcony,balkon
+home.house_rooms,garage,garaža
+home.house_rooms,attic,podstrešje
+home.house_rooms,basement,klet
+home.house_rooms,roof,streha
+home.house_rooms,corridor,hodnik
+home.house_rooms,staircase,stopnišče
+home.house_rooms,yard,dvorišče
+home.house_rooms,garden,vrt
+home.house_rooms,guest room,gostinska soba
+home.house_rooms,study room,delovna soba
+home.house_rooms,storeroom,shramba
+home.house_rooms,laundry room,pralnica
+home.house_rooms,entrance,vhod
+home.house_rooms,ceiling,strop
+home.house_rooms,floor,tla
+home.house_rooms,wall,stena
+home.house_rooms,window sill,okenska polica
+home.tools_repair,hammer,kladivo
+home.tools_repair,screwdriver,izvijač
+home.tools_repair,wrench,ključ
+home.tools_repair,pliers,klešče
+home.tools_repair,saw,žaga
+home.tools_repair,drill,vrtalnik
+home.tools_repair,nail,žebelj
+home.tools_repair,screw,vijak
+home.tools_repair,bolt,
+home.tools_repair,nut,matica
+home.tools_repair,ladder,lestev
+home.tools_repair,toolbox,škatla z orodjem
+home.tools_repair,tape measure,merilni trak
+home.tools_repair,glue,lepilo
+home.tools_repair,paintbrush,čopič
+home.tools_repair,sandpaper,brusni papir
+home.tools_repair,spirit level,libela
+home.tools_repair,flashlight,svetilka
+home.tools_repair,extension cord,podaljšek
+home.tools_repair,spanner,viličasti ključ
+home.tools_repair,chisel,dleto
+home.tools_repair,shovel,lopata
+home.tools_repair,rope,vrv
+home.tools_repair,repair,popravilo
+home.electronics,television,televizija
+home.electronics,remote control,daljinski upravljalnik
+home.electronics,computer,računalnik
+home.electronics,laptop,prenosnik
+home.electronics,tablet,tablični računalnik
+home.electronics,mobile phone,mobilni telefon
+home.electronics,charger,polnilnik
+home.electronics,battery,baterija
+home.electronics,headset,slušalke z mikrofonom
+home.electronics,keyboard,tipkovnica
+home.electronics,computer mouse,miška
+home.electronics,monitor,monitor
+home.electronics,printer,tiskalnik
+home.electronics,camera,fotoaparat
+home.electronics,router,usmerjevalnik
+home.electronics,cable,kabel
+home.electronics,plug,vtikač
+home.electronics,socket,vtičnica
+home.electronics,switch,stikalo
+home.electronics,power bank,zunanja baterija
+home.electronics,speaker,zvočnik
+home.electronics,display,zaslon
+home.electronics,flash drive,ključek USB
+home.electronics,smart watch,pametna ura
+home.bedding_laundry,pillow,vzglavnik
+home.bedding_laundry,blanket,odeja
+home.bedding_laundry,bed sheet,rjuha
+home.bedding_laundry,mattress,vzmetnica
+home.bedding_laundry,quilt,prešita odeja
+home.bedding_laundry,pillowcase,prevleka za vzglavnik
+home.bedding_laundry,duvet,puhovka
+home.bedding_laundry,detergent,pralno sredstvo
+home.bedding_laundry,washing machine,pralni stroj
+home.bedding_laundry,clothesline,vrv za perilo
+home.bedding_laundry,clothes peg,ščipalka
+home.bedding_laundry,iron,likalnik
+home.bedding_laundry,ironing board,likalna deska
+home.bedding_laundry,laundry basket,košara za perilo
+home.bedding_laundry,fabric softener,mehčalec
+home.bedding_laundry,stain,madež
+home.bedding_laundry,dryer,sušilni stroj
+home.bedding_laundry,folded clothes,zloženo perilo
+home.bedding_laundry,bed cover,posteljno pregrinjalo
+home.bedding_laundry,prayer mat,molilna preproga
+home.cooking_tools,pot,lonec
+home.cooking_tools,pan,ponev
+home.cooking_tools,frying pan,ponev za cvrtje
+home.cooking_tools,kettle,kuhalnik za vodo
+home.cooking_tools,ladle,zajemalka
+home.cooking_tools,spatula,obračalka
+home.cooking_tools,whisk,stepalnik
+home.cooking_tools,grater,strgalnik
+home.cooking_tools,colander,cedilo
+home.cooking_tools,cutting board,deska za rezanje
+home.cooking_tools,rolling pin,valjar
+home.cooking_tools,measuring cup,merilna skodelica
+home.cooking_tools,pressure cooker,ekspres lonec
+home.cooking_tools,teapot,čajnik
+home.cooking_tools,tongs,prijemalka
+home.cooking_tools,peeler,lupilec
+home.cooking_tools,baking tray,pekač
+home.cooking_tools,lid,pokrov
+home.cooking_tools,mortar and pestle,možnar
+home.cooking_tools,oven mitt,kuhinjska rokavica
+home.cooking_tools,blender,mešalnik
+home.cooking_tools,strainer,sito
+home.cooking_tools,apron,predpasnik
+home.doors_windows,door,vrata
+home.doors_windows,window,okno
+home.doors_windows,handle,kljuka
+home.doors_windows,lock,ključavnica
+home.doors_windows,key,ključ
+home.doors_windows,doorbell,zvonec
+home.doors_windows,hinge,tečaj
+home.doors_windows,gate,vrata na dvorišče
+home.doors_windows,glass,steklo
+home.doors_windows,curtain rod,karnisa
+home.doors_windows,shutter,polkna
+home.doors_windows,doorway,vratni okvir
+home.doors_windows,frame,okvir
+home.doors_windows,screen door,mrežna vrata
+home.doors_windows,blinds,žaluzije
+home.doors_windows,peephole,kukalo
+home.doors_windows,latch,zapah
+home.doors_windows,knock,trkanje
+home.decor_light,lamp,svetilka
+home.decor_light,light bulb,žarnica
+home.decor_light,chandelier,lestenec
+home.decor_light,candle,sveča
+home.decor_light,vase,vaza
+home.decor_light,picture frame,okvir za slike
+home.decor_light,painting,slika
+home.decor_light,wallpaper,tapeta
+home.decor_light,clock,ura
+home.decor_light,rug,majhna preproga
+home.decor_light,flower pot,cvetlični lonec
+home.decor_light,night light,nočna lučka
+home.decor_light,lantern,svetilnik
+home.decor_light,shade,senčnik
+home.decor_light,ornament,okrasek
+home.decor_light,sunlight,sončna svetloba
+home.decor_light,shadow,senca
+home.decor_light,bright,svetel
+home.decor_light,dim,medel
+life.drinks,water,voda
+life.drinks,juice,sok
+life.drinks,tea,čaj
+life.drinks,coffee,kava
+life.drinks,milk,mleko
+life.drinks,lemonade,limonada
+life.drinks,orange juice,pomarančni sok
+life.drinks,apple juice,jabolčni sok
+life.drinks,mineral water,mineralna voda
+life.drinks,sparkling water,gazirana voda
+life.drinks,soda,gazirana pijača
+life.drinks,smoothie,smuti
+life.drinks,milkshake,mlečni napitek
+life.drinks,green tea,zeleni čaj
+life.drinks,mint tea,metin čaj
+life.drinks,hot chocolate,topla čokolada
+life.drinks,buttermilk,pinjenec
+life.drinks,yogurt drink,jogurtov napitek
+life.drinks,coconut water,kokosova voda
+life.drinks,pomegranate juice,granatni sok
+life.drinks,carrot juice,korenčkov sok
+life.drinks,ice,led
+life.drinks,cold drink,hladna pijača
+life.drinks,hot drink,topla pijača
+life.drinks,thirsty,žejen
+life.dairy_bakery,bread,kruh
+life.dairy_bakery,butter,maslo
+life.dairy_bakery,cheese,sir
+life.dairy_bakery,yogurt,jogurt
+life.dairy_bakery,cream,smetana
+life.dairy_bakery,cake,torta
+life.dairy_bakery,biscuit,keks
+life.dairy_bakery,toast,opečenec
+life.dairy_bakery,bun,žemlja
+life.dairy_bakery,croissant,rogljiček
+life.dairy_bakery,flour,moka
+life.dairy_bakery,dough,testo
+life.dairy_bakery,bakery,pekarna
+life.dairy_bakery,pie,pita
+life.dairy_bakery,muffin,mafin
+life.dairy_bakery,baguette,bageta
+life.dairy_bakery,flatbread,ploščat kruh
+life.dairy_bakery,fresh cheese,sveži sir
+life.dairy_bakery,ghee,ghi
+life.dairy_bakery,cream cheese,smetanov sir
+life.dairy_bakery,sliced bread,narezan kruh
+life.dairy_bakery,whole wheat bread,polnozrnat kruh
+life.dairy_bakery,egg,jajce
+life.dairy_bakery,baked,pečeno
+life.meat_fish,chicken,piščanec
+life.meat_fish,beef,govedina
+life.meat_fish,lamb,jagnjetina
+life.meat_fish,mutton,ovčje meso
+life.meat_fish,fish,riba
+life.meat_fish,shrimp,kozice
+life.meat_fish,tuna,tuna
+life.meat_fish,salmon,losos
+life.meat_fish,minced meat,mleto meso
+life.meat_fish,meatball,mesna kroglica
+life.meat_fish,kebab,ćevapčić
+life.meat_fish,grilled chicken,piščanec z žara
+life.meat_fish,roast,pečenka
+life.meat_fish,steak,zrezek
+life.meat_fish,liver,jetra
+life.meat_fish,turkey,puran
+life.meat_fish,sardine,sardela
+life.meat_fish,crab,rak
+life.meat_fish,fish fillet,ribji file
+life.meat_fish,bone broth,goveja juha
+life.meat_fish,halal meat,halal meso
+life.meat_fish,fresh fish,sveža riba
+life.meat_fish,frozen meat,zamrznjeno meso
+life.meat_fish,butcher,mesar
+life.sweets_snacks,chocolate,čokolada
+life.sweets_snacks,candy,bonbon
+life.sweets_snacks,ice cream,sladoled
+life.sweets_snacks,cookie,piškot
+life.sweets_snacks,chips,čips
+life.sweets_snacks,popcorn,pokovka
+life.sweets_snacks,nuts,oreščki
+life.sweets_snacks,almond,mandelj
+life.sweets_snacks,peanut,arašid
+life.sweets_snacks,cashew,indijski oreščki
+life.sweets_snacks,raisin,rozine
+life.sweets_snacks,dates,datlji
+life.sweets_snacks,honey,med
+life.sweets_snacks,jam,marmelada
+life.sweets_snacks,pudding,puding
+life.sweets_snacks,sweet,sladica
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,krof
+life.sweets_snacks,dried fruit,suho sadje
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,palačinka
+life.sweets_snacks,snack,prigrizek
+life.sweets_snacks,sugar,sladkor
+life.sweets_snacks,sweetness,sladkost
+life.sweets_snacks,dessert,desert
+life.cooking_methods,boil,kuhati
+life.cooking_methods,fry,cvreti
+life.cooking_methods,bake,peči
+life.cooking_methods,grill,peči na žaru
+life.cooking_methods,steam,kuhati v pari
+life.cooking_methods,roast,
+life.cooking_methods,stir,mešati
+life.cooking_methods,chop,sesekljati
+life.cooking_methods,slice,rezati na rezine
+life.cooking_methods,peel,lupiti
+life.cooking_methods,mix,zmešati
+life.cooking_methods,knead,gnesti
+life.cooking_methods,pour,zliti
+life.cooking_methods,season,začiniti
+life.cooking_methods,wash vegetables,oprati zelenjavo
+life.cooking_methods,cook,skuhati
+life.cooking_methods,heat,segreti
+life.cooking_methods,cool down,ohladiti
+life.cooking_methods,taste,poskusiti
+life.cooking_methods,serve,postreči
+life.cooking_methods,stew,golaž
+life.cooking_methods,sprinkle,posuti
+life.cooking_methods,cut into cubes,narezati na kocke
+life.cooking_methods,cooked,kuhano
+life.restaurant,restaurant,restavracija
+life.restaurant,menu,jedilnik
+life.restaurant,waiter,natakar
+life.restaurant,bill,račun
+life.restaurant,table for two,miza za dva
+life.restaurant,order,naročilo
+life.restaurant,breakfast,zajtrk
+life.restaurant,lunch,kosilo
+life.restaurant,dinner,večerja
+life.restaurant,starter,predjed
+life.restaurant,main course,glavna jed
+life.restaurant,tip,napitnina
+life.restaurant,napkin,prtiček
+life.restaurant,plate,krožnik
+life.restaurant,fork,vilice
+life.restaurant,spoon,žlica
+life.restaurant,knife,nož
+life.restaurant,cup,skodelica
+life.restaurant,bowl,skleda
+life.restaurant,reservation,rezervacija
+life.restaurant,delicious,okusno
+life.restaurant,hungry,lačen
+life.restaurant,full,sit
+life.restaurant,takeaway,hrana za s sabo
+life.restaurant,chef,kuhar
+life.personal_care,soap,milo
+life.personal_care,shampoo,šampon
+life.personal_care,toothbrush,zobna ščetka
+life.personal_care,toothpaste,zobna pasta
+life.personal_care,towel,brisača
+life.personal_care,comb,glavnik
+life.personal_care,razor,britvica
+life.personal_care,perfume,parfum
+life.personal_care,lotion,losjon
+life.personal_care,sunscreen,krema za sončenje
+life.personal_care,nail clipper,škarjice za nohte
+life.personal_care,tissue,papirnati robček
+life.personal_care,deodorant,deodorant
+life.personal_care,hair oil,olje za lase
+life.personal_care,cotton,vata
+life.personal_care,mouthwash,ustna voda
+life.personal_care,miswak,
+life.personal_care,face wash,čistilo za obraz
+life.personal_care,hand wash,milo za roke
+life.personal_care,bath,kopanje
+life.personal_care,haircut,striženje
+life.personal_care,beard,brada
+life.personal_care,clean hands,čiste roke
+life.personal_care,hygiene,higiena
+life.personal_care,mirror,ogledalo
+life.medical,medicine,zdravilo
+life.medical,tablet,tableta
+life.medical,syrup,sirup
+life.medical,injection,injekcija
+life.medical,bandage,povoj
+life.medical,thermometer,termometer
+life.medical,fever,vročina
+life.medical,cough,kašelj
+life.medical,cold,prehlad
+life.medical,headache,glavobol
+life.medical,stomachache,bolečine v trebuhu
+life.medical,toothache,zobobol
+life.medical,pain,bolečina
+life.medical,wound,rana
+life.medical,first aid,prva pomoč
+life.medical,ambulance,rešilec
+life.medical,pharmacy,lekarna
+life.medical,nurse,medicinska sestra
+life.medical,dentist,zobozdravnik
+life.medical,patient,pacient
+life.medical,prescription,recept
+life.medical,surgery,operacija
+life.medical,recovery,okrevanje
+life.medical,healthy,zdrav
+life.personality,kind,prijazen
+life.personality,honest,iskren
+life.personality,brave,pogumen
+life.personality,patient,potrpežljiv
+life.personality,polite,vljuden
+life.personality,generous,radodaren
+life.personality,funny,zabaven
+life.personality,smart,pameten
+life.personality,shy,sramežljiv
+life.personality,lazy,len
+life.personality,hardworking,priden
+life.personality,calm,miren
+life.personality,curious,radoveden
+life.personality,careful,previden
+life.personality,creative,ustvarjalen
+life.personality,modest,skromen
+life.personality,trustworthy,zanesljiv
+life.personality,friendly,prijateljski
+life.personality,determined,odločen
+life.personality,grateful,hvaležen
+life.personality,stubborn,trmast
+life.personality,responsible,odgovoren
+life.personality,selfish,sebičen
+life.personality,cheerful,vesel
+life.relationships,friend,prijatelj
+life.relationships,neighbor,sosed
+life.relationships,colleague,sodelavec
+life.relationships,classmate,součenec
+life.relationships,teacher,učitelj
+life.relationships,guest,gost
+life.relationships,host,gostitelj
+life.relationships,relative,sorodnik
+life.relationships,cousin,bratranec
+life.relationships,uncle,stric
+life.relationships,aunt,teta
+life.relationships,grandfather,dedek
+life.relationships,grandmother,babica
+life.relationships,nephew,nečak
+life.relationships,niece,nečakinja
+life.relationships,twin,dvojček
+life.relationships,husband,mož
+life.relationships,wife,žena
+life.relationships,in-laws,tast in tašča
+life.relationships,stranger,tujec
+life.relationships,community,skupnost
+life.relationships,trust,zaupanje
+life.relationships,help,pomoč
+life.relationships,visit,obisk
+life.relationships,promise,obljuba
+life.shopping,shop,trgovina
+life.shopping,market,trg
+life.shopping,supermarket,supermarket
+life.shopping,price,cena
+life.shopping,discount,popust
+life.shopping,cash,gotovina
+life.shopping,credit card,kreditna kartica
+life.shopping,receipt,račun za nakup
+life.shopping,basket,košarica
+life.shopping,shopping cart,nakupovalni voziček
+life.shopping,cashier,blagajnik
+life.shopping,customer,kupec
+life.shopping,seller,prodajalec
+life.shopping,buy,kupiti
+life.shopping,sell,prodati
+life.shopping,pay,plačati
+life.shopping,change,drobiž
+life.shopping,expensive,drag
+life.shopping,cheap,poceni
+life.shopping,size,velikost
+life.shopping,fit,ustrezati
+life.shopping,bag,torba
+life.shopping,shopping list,nakupovalni seznam
+life.shopping,open,odprto
+life.shopping,closed,zaprto
+life.hobbies,reading,branje
+life.hobbies,drawing,risanje
+life.hobbies,painting,slikanje
+life.hobbies,photography,fotografiranje
+life.hobbies,gardening,vrtnarjenje
+life.hobbies,cooking,kuhanje
+life.hobbies,fishing,ribolov
+life.hobbies,hiking,pohodništvo
+life.hobbies,cycling,kolesarjenje
+life.hobbies,swimming,plavanje
+life.hobbies,chess,šah
+life.hobbies,puzzle,sestavljanka
+life.hobbies,collecting,zbiranje
+life.hobbies,knitting,pletenje
+life.hobbies,sewing,šivanje
+life.hobbies,writing,pisanje
+life.hobbies,calligraphy,kaligrafija
+life.hobbies,travel,potovanje
+life.hobbies,camping,kampiranje
+life.hobbies,football,nogomet
+life.hobbies,cricket,kriket
+life.hobbies,badminton,badminton
+life.hobbies,volunteering,prostovoljstvo
+life.hobbies,learning,učenje
+life.kids_play,toy,igrača
+life.kids_play,ball,žoga
+life.kids_play,doll,punčka
+life.kids_play,puzzle piece,del sestavljanke
+life.kids_play,building blocks,kocke
+life.kids_play,slide,tobogan
+life.kids_play,swing,gugalnica
+life.kids_play,playground,igrišče
+life.kids_play,kite,zmaj
+life.kids_play,balloon,balon
+life.kids_play,crayon,barvice
+life.kids_play,coloring book,barvanka
+life.kids_play,story,zgodba
+life.kids_play,hide and seek,skrivalnice
+life.kids_play,jump rope,skakalna vrv
+life.kids_play,marbles,frnikole
+life.kids_play,toy car,avtomobilček
+life.kids_play,sandbox,peskovnik
+life.kids_play,bicycle,kolo
+life.kids_play,play,igrati se
+life.kids_play,laugh,smejati se
+life.kids_play,race,dirka
+life.kids_play,game,igra
+life.kids_play,team,ekipa
+life.appearance,tall,visok
+life.appearance,short,nizek
+life.appearance,thin,suh
+life.appearance,strong,močan
+life.appearance,young,mlad
+life.appearance,old,star
+life.appearance,beautiful,lep
+life.appearance,handsome,čeden
+life.appearance,neat,urejen
+life.appearance,black hair,črni lasje
+life.appearance,long hair,dolgi lasje
+life.appearance,curly hair,kodrasti lasje
+life.appearance,brown eyes,rjave oči
+life.appearance,smile,nasmeh
+life.appearance,glasses,očala
+life.appearance,hat,klobuk
+life.appearance,scarf,šal
+life.appearance,clean clothes,čista oblačila
+life.appearance,pale,bled
+life.appearance,tanned,ožgan od sonca
+life.appearance,wrinkle,guba
+life.appearance,face,obraz
+life.appearance,height,višina
+life.appearance,weight,teža
+life.senses,sight,vid
+life.senses,hearing,sluh
+life.senses,smell,vonj
+life.senses,taste,okus
+life.senses,touch,tip
+life.senses,see,videti
+life.senses,hear,slišati
+life.senses,feel,čutiti
+life.senses,loud noise,glasen hrup
+life.senses,silence,tišina
+life.senses,sweet taste,sladek okus
+life.senses,bitter,grenak
+life.senses,salty,slan
+life.senses,sour taste,kisel okus
+life.senses,soft,mehek
+life.senses,rough,grob
+life.senses,smooth,gladek
+life.senses,hot,vroč
+life.senses,cold,hladen
+life.senses,fragrant,dišeč
+life.senses,bright light,močna svetloba
+life.senses,sound,zvok
+life.senses,color,barva
+life.senses,blurry,zamegljen
+study.subjects,mathematics,matematika
+study.subjects,science,naravoslovje
+study.subjects,physics,fizika
+study.subjects,chemistry,kemija
+study.subjects,biology,biologija
+study.subjects,history,zgodovina
+study.subjects,geography,geografija
+study.subjects,language,jezik
+study.subjects,literature,književnost
+study.subjects,grammar,slovnica
+study.subjects,art,umetnost
+study.subjects,physical education,športna vzgoja
+study.subjects,computer science,računalništvo
+study.subjects,economics,ekonomija
+study.subjects,philosophy,filozofija
+study.subjects,psychology,psihologija
+study.subjects,medicine,medicina
+study.subjects,engineering,inženirstvo
+study.subjects,law,pravo
+study.subjects,astronomy,astronomija
+study.subjects,handwriting,rokopis
+study.subjects,reading,glasno branje
+study.subjects,spelling,črkovanje
+study.subjects,subject,predmet
+study.math,number,število
+study.math,addition,seštevanje
+study.math,subtraction,odštevanje
+study.math,multiplication,množenje
+study.math,division,deljenje
+study.math,fraction,ulomek
+study.math,decimal,decimalno število
+study.math,percentage,odstotek
+study.math,equation,enačba
+study.math,angle,kot
+study.math,triangle,trikotnik
+study.math,square,kvadrat
+study.math,circle,krog
+study.math,rectangle,pravokotnik
+study.math,line,črta
+study.math,area,ploščina
+study.math,perimeter,obseg
+study.math,volume,prostornina
+study.math,average,povprečje
+study.math,zero,nič
+study.math,even number,sodo število
+study.math,odd number,liho število
+study.math,total,vsota
+study.math,calculate,izračunati
+study.science_lab,experiment,poskus
+study.science_lab,microscope,mikroskop
+study.science_lab,test tube,epruveta
+study.science_lab,beaker,čaša
+study.science_lab,magnet,magnet
+study.science_lab,atom,atom
+study.science_lab,molecule,molekula
+study.science_lab,energy,energija
+study.science_lab,force,sila
+study.science_lab,gravity,gravitacija
+study.science_lab,electricity,elektrika
+study.science_lab,circuit,električni krog
+study.science_lab,temperature,temperatura
+study.science_lab,measurement,merjenje
+study.science_lab,scale,lestvica
+study.science_lab,result,rezultat
+study.science_lab,hypothesis,hipoteza
+study.science_lab,observation,opazovanje
+study.science_lab,liquid,tekočina
+study.science_lab,solid,trdna snov
+study.science_lab,gas,plin
+study.science_lab,oxygen,kisik
+study.science_lab,cell,celica
+study.science_lab,laboratory,laboratorij
+study.computing,program,program
+study.computing,software,programska oprema
+study.computing,hardware,strojna oprema
+study.computing,file,datoteka
+study.computing,folder,mapa
+study.computing,password,geslo
+study.computing,internet,internet
+study.computing,website,spletna stran
+study.computing,email,e-pošta
+study.computing,download,prenos
+study.computing,upload,nalaganje
+study.computing,search,iskanje
+study.computing,click,klik
+study.computing,data,podatki
+study.computing,code,koda
+study.computing,application,aplikacija
+study.computing,network,omrežje
+study.computing,virus,virus
+study.computing,backup,varnostna kopija
+study.computing,update,posodobitev
+study.computing,account,račun
+study.computing,link,povezava
+study.computing,save,shraniti
+study.computing,delete,izbrisati
+study.phone_comm,phone call,telefonski klic
+study.phone_comm,message,sporočilo
+study.phone_comm,text message,SMS
+study.phone_comm,contact,stik
+study.phone_comm,phone number,telefonska številka
+study.phone_comm,signal,signal
+study.phone_comm,voicemail,glasovna pošta
+study.phone_comm,video call,videoklic
+study.phone_comm,ring,zvoniti
+study.phone_comm,answer the phone,dvigniti telefon
+study.phone_comm,hang up,prekiniti klic
+study.phone_comm,busy line,zasedeno
+study.phone_comm,wrong number,napačna številka
+study.phone_comm,speak slowly,govorite počasi
+study.phone_comm,repeat please,"ponovite, prosim"
+study.phone_comm,call back,poklicati nazaj
+study.phone_comm,leave a message,pustiti sporočilo
+study.phone_comm,send,poslati
+study.phone_comm,receive,prejeti
+study.phone_comm,attachment,priponka
+study.phone_comm,reply,odgovor
+study.phone_comm,forward,posredovati
+study.phone_comm,notification,obvestilo
+study.phone_comm,online,na spletu
+study.adverbs,always,vedno
+study.adverbs,never,nikoli
+study.adverbs,sometimes,včasih
+study.adverbs,often,pogosto
+study.adverbs,usually,običajno
+study.adverbs,rarely,redko
+study.adverbs,now,zdaj
+study.adverbs,soon,kmalu
+study.adverbs,already,že
+study.adverbs,yet,še
+study.adverbs,again,spet
+study.adverbs,together,skupaj
+study.adverbs,quickly,hitro
+study.adverbs,slowly,počasi
+study.adverbs,carefully,previdno
+study.adverbs,well,dobro
+study.adverbs,very,zelo
+study.adverbs,too,preveč
+study.adverbs,almost,skoraj
+study.adverbs,only,samo
+study.adverbs,here,tukaj
+study.adverbs,there,tam
+study.adverbs,everywhere,povsod
+study.adverbs,today,danes
+study.adverbs,tomorrow,jutri
+study.adverbs,yesterday,včeraj
+study.prepositions,in,v
+study.prepositions,on,na
+study.prepositions,under,pod
+study.prepositions,above,nad
+study.prepositions,between,med
+study.prepositions,behind,za
+study.prepositions,in front of,pred
+study.prepositions,next to,poleg
+study.prepositions,near,blizu
+study.prepositions,inside,znotraj
+study.prepositions,outside,zunaj
+study.prepositions,with,z
+study.prepositions,without,brez
+study.prepositions,from,iz
+study.prepositions,to,do
+study.prepositions,for,za
+study.prepositions,about,o
+study.prepositions,before,prej
+study.prepositions,after,potem
+study.prepositions,during,med
+study.prepositions,until,dokler
+study.prepositions,across,čez
+study.prepositions,through,skozi
+study.prepositions,towards,proti
+study.prepositions,around,okoli
+study.verbs_motion,go,iti
+study.verbs_motion,come,priti
+study.verbs_motion,walk,hoditi
+study.verbs_motion,run,teči
+study.verbs_motion,jump,skočiti
+study.verbs_motion,climb,plezati
+study.verbs_motion,enter,vstopiti
+study.verbs_motion,leave,oditi
+study.verbs_motion,arrive,prispeti
+study.verbs_motion,return,vrniti se
+study.verbs_motion,turn,zaviti
+study.verbs_motion,stop,ustaviti se
+study.verbs_motion,follow,slediti
+study.verbs_motion,go across,prečkati
+study.verbs_motion,fall,pasti
+study.verbs_motion,rise,dvigniti se
+study.verbs_motion,move,premikati se
+study.verbs_motion,travel,potovati
+study.verbs_motion,fly,leteti
+study.verbs_motion,swim,plavati
+study.verbs_motion,ride,jahati
+study.verbs_motion,drive,voziti
+study.verbs_motion,carry,nositi
+study.verbs_motion,push,potisniti
+study.verbs_motion,pull,vleči
+study.verbs_mind,think,misliti
+study.verbs_mind,know,vedeti
+study.verbs_mind,understand,razumeti
+study.verbs_mind,remember,spomniti se
+study.verbs_mind,forget,pozabiti
+study.verbs_mind,believe,verjeti
+study.verbs_mind,decide,odločiti se
+study.verbs_mind,imagine,predstavljati si
+study.verbs_mind,learn,učiti se
+study.verbs_mind,wonder,spraševati se
+study.verbs_mind,guess,ugibati
+study.verbs_mind,doubt,dvomiti
+study.verbs_mind,hope,upati
+study.verbs_mind,want,želeti
+study.verbs_mind,need,potrebovati
+study.verbs_mind,like,imeti rad
+study.verbs_mind,prefer,dati prednost
+study.verbs_mind,choose,izbrati
+study.verbs_mind,agree,strinjati se
+study.verbs_mind,disagree,ne strinjati se
+study.verbs_mind,focus,osredotočiti se
+study.verbs_mind,notice,opaziti
+study.verbs_mind,realize,ugotoviti
+study.verbs_mind,consider,razmisliti
+study.business,company,podjetje
+study.business,manager,vodja
+study.business,employee,zaposleni
+study.business,salary,plača
+study.business,contract,pogodba
+study.business,customer service,podpora strankam
+study.business,profit,dobiček
+study.business,price list,cenik
+study.business,invoice,račun za storitve
+study.business,meeting room,sejna soba
+study.business,project,projekt
+study.business,deadline,rok
+study.business,budget,proračun
+study.business,client,stranka
+study.business,partner,partner
+study.business,market,trg
+study.business,product,izdelek
+study.business,service,storitev
+study.business,report,poročilo
+study.business,goal,cilj
+study.business,team leader,vodja ekipe
+study.business,interview,razgovor za službo
+study.business,resume,življenjepis
+study.business,trade,trgovina
+study.documents,document,dokument
+study.documents,form,obrazec
+study.documents,signature,podpis
+study.documents,passport,potni list
+study.documents,identity card,osebna izkaznica
+study.documents,certificate,potrdilo
+study.documents,letter,pismo
+study.documents,envelope,ovojnica
+study.documents,stamp,znamka
+study.documents,copy,kopija
+study.documents,original,izvirnik
+study.documents,application form,prijavnica
+study.documents,address,naslov
+study.documents,year of birth,leto rojstva
+study.documents,name,ime
+study.documents,page,stran
+study.documents,folder,mapa
+study.documents,paper,papir
+study.documents,pen,pisalo
+study.documents,print,natisniti
+study.documents,scan,skenirati
+study.documents,fill in,izpolniti
+study.documents,sign,podpisati
+study.documents,file,datoteka
+study.media_news,news,novice
+study.media_news,newspaper,časopis
+study.media_news,magazine,revija
+study.media_news,radio,radio
+study.media_news,television channel,televizijski kanal
+study.media_news,headline,naslov članka
+study.media_news,article,članek
+study.media_news,report,reportaža
+study.media_news,journalist,novinar
+study.media_news,interview,intervju
+study.media_news,documentary,dokumentarec
+study.media_news,weather forecast,vremenska napoved
+study.media_news,advertisement,oglas
+study.media_news,source,vir
+study.media_news,fact,dejstvo
+study.media_news,opinion,mnenje
+study.media_news,channel,kanal
+study.media_news,podcast,podkast
+study.media_news,video,video
+study.media_news,photo,fotografija
+study.media_news,subscribe,naročiti se
+study.media_news,publish,objaviti
+study.media_news,read the news,brati novice
+study.media_news,watch,gledati
+study.media_news,broadcast,oddajati
+study.language_learning,word,beseda
+study.language_learning,sentence,poved
+study.language_learning,letter,črka
+study.language_learning,alphabet,abeceda
+study.language_learning,pronunciation,izgovorjava
+study.language_learning,meaning,pomen
+study.language_learning,translation,prevod
+study.language_learning,dictionary,slovar
+study.language_learning,vocabulary,besedišče
+study.language_learning,conversation,pogovor
+study.language_learning,question,vprašanje
+study.language_learning,answer,odgovor
+study.language_learning,example,primer
+study.language_learning,mistake,napaka
+study.language_learning,correct,popraviti
+study.language_learning,practice,vaja
+study.language_learning,lesson,lekcija
+study.language_learning,accent,naglas
+study.language_learning,native speaker,naravni govorec
+study.language_learning,fluent,tekoč
+study.language_learning,beginner,začetnik
+study.language_learning,advanced,napredni
+study.language_learning,memorize,naučiti se na pamet
+study.language_learning,review,ponoviti
+study.exams_study,exam,izpit
+study.exams_study,test,test
+study.exams_study,grade,ocena
+study.exams_study,pass,opraviti
+study.exams_study,fail,pasti
+study.exams_study,homework,domača naloga
+study.exams_study,notebook,zvezek
+study.exams_study,textbook,učbenik
+study.exams_study,timetable,urnik
+study.exams_study,schedule,razpored
+study.exams_study,revision,ponavljanje
+study.exams_study,score,rezultat točk
+study.exams_study,diploma,diploma
+study.exams_study,degree,stopnja izobrazbe
+study.exams_study,scholarship,štipendija
+study.exams_study,semester,semester
+study.exams_study,lecture,predavanje
+study.exams_study,library,knjižnica
+study.exams_study,student,študent
+study.exams_study,university,univerza
+study.exams_study,school,šola
+study.exams_study,research,raziskovanje
+study.exams_study,knowledge,znanje
+study.exams_study,concentrate,koncentrirati se
+study.quantities,a lot,veliko
+study.quantities,a little,malo
+study.quantities,many,mnogo
+study.quantities,few,malo
+study.quantities,some,nekaj
+study.quantities,all,vsi
+study.quantities,none,nobeden
+study.quantities,half,pol
+study.quantities,quarter,četrtina
+study.quantities,double,dvojno
+study.quantities,pair,par
+study.quantities,dozen,ducat
+study.quantities,hundred,sto
+study.quantities,thousand,tisoč
+study.quantities,million,milijon
+study.quantities,kilogram,kilogram
+study.quantities,gram,gram
+study.quantities,liter,liter
+study.quantities,meter,meter
+study.quantities,kilometer,kilometer
+study.quantities,centimeter,centimeter
+study.quantities,piece,kos
+study.quantities,bunch,šop
+study.quantities,enough,dovolj
+study.quantities,more,več
+study.quantities,less,manj
+study.calendar,day,dan
+study.calendar,week,teden
+study.calendar,month,mesec
+study.calendar,year,leto
+study.calendar,Monday,ponedeljek
+study.calendar,Tuesday,torek
+study.calendar,Wednesday,sreda
+study.calendar,Thursday,četrtek
+study.calendar,Friday,petek
+study.calendar,Saturday,sobota
+study.calendar,Sunday,nedelja
+study.calendar,weekend,vikend
+study.calendar,January,januar
+study.calendar,February,februar
+study.calendar,March,marec
+study.calendar,April,april
+study.calendar,May,maj
+study.calendar,June,junij
+study.calendar,July,julij
+study.calendar,August,avgust
+study.calendar,September,september
+study.calendar,October,oktober
+study.calendar,November,november
+study.calendar,December,december
+study.calendar,season,letni čas
+study.calendar,spring,pomlad
+study.calendar,summer,poletje
+study.calendar,autumn,jesen
+study.calendar,winter,zima
+study.calendar,hour,ura
+study.calendar,minute,minuta
+study.calendar,second,sekunda
+study.calendar,noon,poldne
+study.calendar,midnight,polnoč
+study.calendar,calendar,koledar
+study.calendar,day of the month,datum
+study.calendar,holiday,praznik
+study.calendar,Ramadan,ramadan
+study.calendar,Eid,bajram
+world.geography,mountain,gora
+world.geography,hill,hrib
+world.geography,valley,dolina
+world.geography,river,reka
+world.geography,lake,jezero
+world.geography,sea,morje
+world.geography,ocean,ocean
+world.geography,island,otok
+world.geography,desert,puščava
+world.geography,forest,gozd
+world.geography,plain,nižina
+world.geography,plateau,planota
+world.geography,coast,obala
+world.geography,beach,plaža
+world.geography,waterfall,slap
+world.geography,volcano,vulkan
+world.geography,cave,jama
+world.geography,map,zemljevid
+world.geography,continent,celina
+world.geography,north,sever
+world.geography,south,jug
+world.geography,east,vzhod
+world.geography,west,zahod
+world.geography,globe,globus
+world.water_sea,wave,val
+world.water_sea,tide,plima
+world.water_sea,salt water,slana voda
+world.water_sea,fresh water,sladka voda
+world.water_sea,spring,izvir
+world.water_sea,well,vodnjak
+world.water_sea,pond,ribnik
+world.water_sea,stream,potok
+world.water_sea,rain,dež
+world.water_sea,flood,poplava
+world.water_sea,dam,jez
+world.water_sea,bay,zaliv
+world.water_sea,harbor,pristanišče
+world.water_sea,boat,čoln
+world.water_sea,ship,ladja
+world.water_sea,sail,jadro
+world.water_sea,anchor,sidro
+world.water_sea,lighthouse,svetilnik
+world.water_sea,shell,školjka
+world.water_sea,coral,koral
+world.water_sea,sand,pesek
+world.water_sea,deep,globok
+world.water_sea,shallow,plitev
+world.water_sea,drop,kapljica
+world.countries,country,država
+world.countries,capital,glavno mesto
+world.countries,flag,zastava
+world.countries,border,meja
+world.countries,citizen,državljan
+world.countries,nationality,narodnost
+world.countries,Saudi Arabia,Saudova Arabija
+world.countries,Egypt,Egipt
+world.countries,Jordan,Jordanija
+world.countries,Syria,Sirija
+world.countries,Iraq,Irak
+world.countries,Turkey,Turčija
+world.countries,Iran,Iran
+world.countries,India,Indija
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Bangladeš
+world.countries,China,Kitajska
+world.countries,Japan,Japonska
+world.countries,Indonesia,Indonezija
+world.countries,Malaysia,Malezija
+world.countries,Russia,Rusija
+world.countries,Germany,Nemčija
+world.countries,France,Francija
+world.countries,Spain,Španija
+world.countries,Italy,Italija
+world.countries,United Kingdom,Združeno kraljestvo
+world.countries,United States,Združene države
+world.countries,Canada,Kanada
+world.countries,Brazil,Brazilija
+world.countries,Nigeria,Nigerija
+world.countries,Morocco,Maroko
+world.countries,Australia,Avstralija
+world.plants_trees,tree,drevo
+world.plants_trees,flower,cvet
+world.plants_trees,rose,vrtnica
+world.plants_trees,grass,trava
+world.plants_trees,leaf,list
+world.plants_trees,branch,veja
+world.plants_trees,root,korenina
+world.plants_trees,seed,seme
+world.plants_trees,trunk,deblo
+world.plants_trees,bush,grm
+world.plants_trees,palm tree,palma
+world.plants_trees,olive tree,oljka
+world.plants_trees,oak,hrast
+world.plants_trees,pine,bor
+world.plants_trees,bamboo,bambus
+world.plants_trees,cactus,kaktus
+world.plants_trees,moss,mah
+world.plants_trees,petal,cvetni list
+world.plants_trees,fruit tree,sadno drevo
+world.plants_trees,mango tree,mangovec
+world.plants_trees,banana tree,bananovec
+world.plants_trees,bloom,cveteti
+world.plants_trees,grow,rasti
+world.plants_trees,plant,rastlina
+world.farm,farm,kmetija
+world.farm,farmer,kmet
+world.farm,field,polje
+world.farm,crop,pridelek
+world.farm,harvest,žetev
+world.farm,plow,orati
+world.farm,tractor,traktor
+world.farm,barn,skedenj
+world.farm,irrigation,namakanje
+world.farm,wheat,pšenica
+world.farm,rice,riž
+world.farm,corn,koruza
+world.farm,barley,ječmen
+world.farm,orchard,sadovnjak
+world.farm,greenhouse,rastlinjak
+world.farm,fertilizer,gnojilo
+world.farm,soil,zemlja
+world.farm,scarecrow,strašilo
+world.farm,well water,voda iz vodnjaka
+world.farm,hay,seno
+world.farm,sheep,ovca
+world.farm,cow,krava
+world.farm,goat,koza
+world.farm,chicken,kokoš
+world.space,sun,sonce
+world.space,moon,luna
+world.space,star,zvezda
+world.space,planet,planet
+world.space,earth,Zemlja
+world.space,Mars,Mars
+world.space,Jupiter,Jupiter
+world.space,Saturn,Saturn
+world.space,galaxy,galaksija
+world.space,sky,nebo
+world.space,cloud,oblak
+world.space,comet,komet
+world.space,rocket,raketa
+world.space,astronaut,astronavt
+world.space,telescope,teleskop
+world.space,orbit,tirnica
+world.space,eclipse,mrk
+world.space,universe,vesolje
+world.space,satellite,satelit
+world.space,space,vesoljski prostor
+world.space,light year,svetlobno leto
+world.space,crescent moon,mlaj
+world.space,full moon,polna luna
+world.space,night sky,nočno nebo
+world.environment,nature,narava
+world.environment,environment,okolje
+world.environment,pollution,onesnaženje
+world.environment,recycling,recikliranje
+world.environment,waste,odpadki
+world.environment,climate,podnebje
+world.environment,energy saving,varčevanje z energijo
+world.environment,solar energy,sončna energija
+world.environment,wind energy,vetrna energija
+world.environment,clean air,čist zrak
+world.environment,drought,suša
+world.environment,earthquake,potres
+world.environment,storm,nevihta
+world.environment,protect,varovati
+world.environment,save water,varčevati z vodo
+world.environment,plastic,plastika
+world.environment,trash can,koš za smeti
+world.environment,reuse,ponovno uporabiti
+world.environment,green,zelen
+world.environment,wildlife,divje živali
+world.environment,natural resources,naravni viri
+world.environment,planet earth,planet Zemlja
+world.environment,temperature rise,dvig temperature
+world.environment,garbage,smeti
+world.buildings_places,house,hiša
+world.buildings_places,apartment,stanovanje
+world.buildings_places,building,stavba
+world.buildings_places,school,šola
+world.buildings_places,hospital,bolnišnica
+world.buildings_places,mosque,mošeja
+world.buildings_places,library,knjižnica
+world.buildings_places,bank,banka
+world.buildings_places,post office,pošta
+world.buildings_places,police station,policijska postaja
+world.buildings_places,fire station,gasilska postaja
+world.buildings_places,market place,tržnica
+world.buildings_places,park,park
+world.buildings_places,museum,muzej
+world.buildings_places,stadium,stadion
+world.buildings_places,factory,tovarna
+world.buildings_places,bakery,pekarna
+world.buildings_places,pharmacy,lekarna
+world.buildings_places,university,univerza
+world.buildings_places,bridge,most
+world.buildings_places,tower,stolp
+world.buildings_places,castle,grad
+world.buildings_places,village,vas
+world.buildings_places,city,mesto
+world.buildings_places,street,ulica
+world.vehicles,car,avto
+world.vehicles,bus,avtobus
+world.vehicles,train,vlak
+world.vehicles,airplane,letalo
+world.vehicles,bicycle,kolo
+world.vehicles,motorcycle,motorno kolo
+world.vehicles,truck,tovornjak
+world.vehicles,taxi,taksi
+world.vehicles,tram,tramvaj
+world.vehicles,metro,podzemna železnica
+world.vehicles,helicopter,helikopter
+world.vehicles,ambulance car,reševalno vozilo
+world.vehicles,tractor,traktor
+world.vehicles,scooter,skiro
+world.vehicles,rickshaw,rikša
+world.vehicles,wheel,
+world.vehicles,engine,motor
+world.vehicles,fuel,gorivo
+world.vehicles,tire,pnevmatika
+world.vehicles,steering wheel,volan
+world.vehicles,seat belt,varnostni pas
+world.vehicles,brake,zavora
+world.vehicles,horn,hupa
+world.vehicles,license plate,registrska tablica
+world.airport,airport,letališče
+world.airport,flight,let
+world.airport,ticket,vozovnica
+world.airport,boarding pass,vstopnica za let
+world.airport,luggage,prtljaga
+world.airport,suitcase,kovček
+world.airport,passport control,nadzor potnih listov
+world.airport,customs,carina
+world.airport,gate,izhod
+world.airport,runway,vzletno-pristajalna steza
+world.airport,pilot,pilot
+world.airport,passenger,potnik
+world.airport,departure,odhod
+world.airport,arrival,prihod
+world.airport,delay,zamuda
+world.airport,check-in,prijava na let
+world.airport,window seat,sedež ob oknu
+world.airport,security check,varnostna kontrola
+world.airport,visa,viza
+world.airport,baggage claim,prevzem prtljage
+world.airport,take off,vzleteti
+world.airport,land,pristati
+world.airport,round trip,povratno potovanje
+world.airport,terminal,terminal
+world.hotel_tourism,hotel,hotel
+world.hotel_tourism,room,soba
+world.hotel_tourism,reception,recepcija
+world.hotel_tourism,reservation,rezervacija
+world.hotel_tourism,key card,ključna kartica
+world.hotel_tourism,breakfast included,zajtrk vključen
+world.hotel_tourism,tourist,turist
+world.hotel_tourism,guide,vodnik
+world.hotel_tourism,tour,izlet
+world.hotel_tourism,souvenir,spominek
+world.hotel_tourism,postcard,razglednica
+world.hotel_tourism,sightseeing,ogled znamenitosti
+world.hotel_tourism,camera,fotoaparat
+world.hotel_tourism,map,zemljevid
+world.hotel_tourism,vacation,počitnice
+world.hotel_tourism,check out,odjaviti se
+world.hotel_tourism,room for one,enoposteljna soba
+world.hotel_tourism,double room,dvoposteljna soba
+world.hotel_tourism,towel service,storitev brisač
+world.hotel_tourism,elevator,dvigalo
+world.hotel_tourism,view,razgled
+world.hotel_tourism,ancient site,starodavno najdišče
+world.hotel_tourism,travel bag,potovalna torba
+world.sports_fitness,exercise,telovadba
+world.sports_fitness,run,tek
+world.sports_fitness,walk,sprehod
+world.sports_fitness,stretch,raztezanje
+world.sports_fitness,push-up,sklece
+world.sports_fitness,sit-up,trebušnjaki
+world.sports_fitness,yoga,joga
+world.sports_fitness,gym,telovadnica
+world.sports_fitness,coach,trener
+world.sports_fitness,team sport,ekipni šport
+world.sports_fitness,match,tekma
+world.sports_fitness,goal,gol
+world.sports_fitness,referee,sodnik
+world.sports_fitness,winner,zmagovalec
+world.sports_fitness,loser,poraženec
+world.sports_fitness,medal,medalja
+world.sports_fitness,tennis,tenis
+world.sports_fitness,basketball,košarka
+world.sports_fitness,volleyball,odbojka
+world.sports_fitness,wrestling,rokoborba
+world.sports_fitness,archery,lokostrelstvo
+world.sports_fitness,jogging,tek za rekreacijo
+world.sports_fitness,sweat,znoj
+world.sports_fitness,warm up,ogrevanje
+world.sports_fitness,fit,v formi
+world.professions,doctor,zdravnik
+world.professions,teacher,učitelj
+world.professions,engineer,inženir
+world.professions,farmer,kmet
+world.professions,driver,voznik
+world.professions,pilot,pilot
+world.professions,nurse,medicinska sestra
+world.professions,lawyer,odvetnik
+world.professions,judge,sodnik
+world.professions,police officer,policist
+world.professions,firefighter,gasilec
+world.professions,baker,pek
+world.professions,tailor,krojač
+world.professions,carpenter,mizar
+world.professions,plumber,vodovodar
+world.professions,electrician,električar
+world.professions,mechanic,avtomehanik
+world.professions,cook,kuhar
+world.professions,shopkeeper,trgovec
+world.professions,accountant,računovodja
+world.professions,programmer,programer
+world.professions,writer,pisatelj
+world.professions,artist,umetnik
+world.professions,scientist,znanstvenik
+world.professions,pharmacist,farmacevt
+world.workplace_tools,computer desk,računalniška miza
+world.workplace_tools,stapler,spenjač
+world.workplace_tools,scissors,škarje
+world.workplace_tools,ruler,ravnilo
+world.workplace_tools,pencil,svinčnik
+world.workplace_tools,eraser,radirka
+world.workplace_tools,marker,flomaster
+world.workplace_tools,notepad,bloček
+world.workplace_tools,calculator,kalkulator
+world.workplace_tools,whiteboard,tabla
+world.workplace_tools,projector,projektor
+world.workplace_tools,photocopier,fotokopirni stroj
+world.workplace_tools,paper clip,sponka
+world.workplace_tools,helmet,čelada
+world.workplace_tools,gloves,rokavice
+world.workplace_tools,safety glasses,zaščitna očala
+world.workplace_tools,uniform,uniforma
+world.workplace_tools,badge,značka
+world.workplace_tools,forklift,viličar
+world.workplace_tools,crane,žerjav
+world.workplace_tools,bulldozer,buldožer
+world.workplace_tools,wheelbarrow,samokolnica
+world.workplace_tools,workbench,delovna miza
+world.safety,danger,nevarnost
+world.safety,safe,varen
+world.safety,careful,previden
+world.safety,fire,ogenj
+world.safety,fire extinguisher,gasilni aparat
+world.safety,emergency exit,zasilni izhod
+world.safety,help,pomoč
+world.safety,police,policija
+world.safety,warning,opozorilo
+world.safety,alarm,alarm
+world.safety,first aid kit,komplet prve pomoči
+world.safety,seat belt safety,pripnite varnostni pas
+world.safety,helmet safety,nadenite si čelado
+world.safety,crosswalk,prehod za pešce
+world.safety,traffic light,semafor
+world.safety,red light,rdeča luč
+world.safety,green light,zelena luč
+world.safety,speed limit,omejitev hitrosti
+world.safety,accident,nesreča
+world.safety,lost,izgubljen
+world.safety,slippery,spolzko
+world.safety,do not touch,ne dotikaj se
+world.safety,no entry,vstop prepovedan
+world.safety,careful driving,vozite previdno
+world.directions,left,levo
+world.directions,right,desno
+world.directions,straight,naravnost
+world.directions,up,gor
+world.directions,down,dol
+world.directions,here,tukaj
+world.directions,there,tam
+world.directions,far,daleč
+world.directions,near,blizu
+world.directions,corner,vogal
+world.directions,intersection,križišče
+world.directions,turn left,zaviti levo
+world.directions,turn right,zaviti desno
+world.directions,go straight,iti naravnost
+world.directions,opposite,nasproti
+world.directions,beside,poleg
+world.directions,middle,sredina
+world.directions,where is,kje je
+world.directions,distance,razdalja
+world.directions,address,naslov
+world.directions,road sign,prometni znak
+world.directions,map reading,branje zemljevida
+world.directions,lost way,zgubiti se
+world.directions,route,pot
+world.shapes_sizes,round,okrogel
+world.shapes_sizes,square shape,kvadraten
+world.shapes_sizes,triangle shape,trikoten
+world.shapes_sizes,oval,ovalen
+world.shapes_sizes,star shape,zvezdast
+world.shapes_sizes,straight line,ravna črta
+world.shapes_sizes,curve,krivulja
+world.shapes_sizes,big,velik
+world.shapes_sizes,small,majhen
+world.shapes_sizes,huge,ogromen
+world.shapes_sizes,tiny,drobcen
+world.shapes_sizes,wide,širok
+world.shapes_sizes,narrow,ozek
+world.shapes_sizes,long,dolg
+world.shapes_sizes,thick,debel
+world.shapes_sizes,thin layer,tanka plast
+world.shapes_sizes,flat,raven
+world.shapes_sizes,deep hole,globoka jama
+world.shapes_sizes,pattern,vzorec
+world.shapes_sizes,striped,progast
+world.shapes_sizes,dotted,pikast
+world.shapes_sizes,size,velikost
+world.shapes_sizes,shape,oblika
+world.shapes_sizes,corner point,vrh kota
+world.materials,wood,les
+world.materials,metal,kovina
+world.materials,iron metal,železo
+world.materials,steel,jeklo
+world.materials,gold,zlato
+world.materials,silver,srebro
+world.materials,copper,baker
+world.materials,aluminum,aluminij
+world.materials,glass material,steklo
+world.materials,plastic material,plastika
+world.materials,rubber,guma
+world.materials,leather,usnje
+world.materials,cotton fabric,bombaž
+world.materials,wool,volna
+world.materials,silk,svila
+world.materials,paper material,papir
+world.materials,cardboard,karton
+world.materials,stone,kamen
+world.materials,brick,opeka
+world.materials,cement,cement
+world.materials,clay,glina
+world.materials,concrete,beton
+world.materials,marble,marmor
+world.materials,ceramic,keramika
+world.wild_animals,lion,lev
+world.wild_animals,tiger,tiger
+world.wild_animals,elephant,slon
+world.wild_animals,bear,medved
+world.wild_animals,wolf,volk
+world.wild_animals,fox,lisica
+world.wild_animals,deer,jelen
+world.wild_animals,monkey,opica
+world.wild_animals,giraffe,žirafa
+world.wild_animals,zebra,zebra
+world.wild_animals,camel,kamela
+world.wild_animals,leopard,leopard
+world.wild_animals,rhinoceros,nosorog
+world.wild_animals,hippopotamus,povodni konj
+world.wild_animals,crocodile,krokodil
+world.wild_animals,snake,kača
+world.wild_animals,turtle,želva
+world.wild_animals,rabbit,zajec
+world.wild_animals,squirrel,veverica
+world.wild_animals,jackal,šakal
+world.wild_animals,kangaroo,kenguru
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,gazela
+world.farm_pets,cat,mačka
+world.farm_pets,dog,pes
+world.farm_pets,horse,konj
+world.farm_pets,donkey,osel
+world.farm_pets,cow farm,govedo
+world.farm_pets,buffalo,bivol
+world.farm_pets,goat farm,domača koza
+world.farm_pets,sheep farm,domača ovca
+world.farm_pets,rooster,petelin
+world.farm_pets,duck,raca
+world.farm_pets,goose,gos
+world.farm_pets,pigeon,golob
+world.farm_pets,parrot,papiga
+world.farm_pets,fish pet,akvarijska riba
+world.farm_pets,hamster,hrček
+world.farm_pets,kitten,mucek
+world.farm_pets,puppy,kužek
+world.farm_pets,calf,tele
+world.farm_pets,lamb animal,jagnje
+world.farm_pets,pet food,hrana za hišne ljubljenčke
+world.farm_pets,pet,hišni ljubljenček
+world.farm_pets,cage,kletka
+world.farm_pets,leash,povodec
+world.birds_insects,bird,ptica
+world.birds_insects,eagle,orel
+world.birds_insects,owl,sova
+world.birds_insects,sparrow,vrabec
+world.birds_insects,crow,vrana
+world.birds_insects,falcon,sokol
+world.birds_insects,peacock,pav
+world.birds_insects,swan,labod
+world.birds_insects,ostrich,noj
+world.birds_insects,penguin,pingvin
+world.birds_insects,bee,čebela
+world.birds_insects,butterfly,metulj
+world.birds_insects,ant,mravlja
+world.birds_insects,fly,muha
+world.birds_insects,mosquito,komar
+world.birds_insects,spider,pajek
+world.birds_insects,beetle,hrošč
+world.birds_insects,grasshopper,kobilica
+world.birds_insects,dragonfly,kačji pastir
+world.birds_insects,ladybug,pikapolonica
+world.birds_insects,wing,krilo
+world.birds_insects,nest,gnezdo
+world.birds_insects,feather,pero
+world.birds_insects,beehive,panj
+world.sea_life,fish,vrsta ribe
+world.sea_life,whale,kit
+world.sea_life,dolphin,delfin
+world.sea_life,shark,morski pes
+world.sea_life,octopus,hobotnica
+world.sea_life,jellyfish,meduza
+world.sea_life,starfish,morska zvezda
+world.sea_life,seahorse,morski konjiček
+world.sea_life,crab animal,rak
+world.sea_life,lobster,jastog
+world.sea_life,seal,tjulenj
+world.sea_life,turtle sea,morska želva
+world.sea_life,clam,školjka
+world.sea_life,seaweed,alga
+world.sea_life,fin,plavut
+world.sea_life,scales,luske
+world.sea_life,gills,škrge
+world.sea_life,school of fish,jata rib
+life.body_health,skin,koža
+life.body_health,lip,ustnica
+life.body_health,forehead,čelo
+life.body_health,eyebrow,obrv
+life.body_health,eyelash,trepalnica
+life.body_health,palm,dlan
+life.body_health,fist,pest
+life.body_health,thumb,palec
+life.body_health,nail,noht
+life.body_health,wrist,zapestje
+life.body_health,ankle,gleženj
+life.body_health,toe,prst na nogi
+life.body_health,waist,pas
+life.body_health,throat,grlo
+life.body_health,lung,pljuča
+life.body_health,kidney,ledvica
+life.body_health,spine,hrbtenica
+life.body_health,vein,žila
+life.body_health,tear,solza
+life.body_health,voice,glas
+life.relationships,man,moški
+life.relationships,woman,ženska
+life.relationships,boy,deček
+life.relationships,girl,deklica
+life.relationships,baby,dojenček
+life.relationships,child,otrok
+life.relationships,adult,odrasla oseba
+life.relationships,elder,starejši
+life.relationships,people,ljudje
+life.relationships,person,oseba
+life.relationships,family,družina
+life.relationships,parents,starši
+life.relationships,brother-in-law,svak
+life.relationships,orphan,sirota
+life.relationships,widow,vdova
+life.relationships,leader,vodja
+life.relationships,member,član
+life.relationships,group,skupina
+life.relationships,crowd,množica
+life.relationships,pair of friends,prijatelji
+study.verbs_daily,give,dati
+study.verbs_daily,take,vzeti
+study.verbs_daily,make,narediti
+study.verbs_daily,say,reči
+study.verbs_daily,tell,pripovedovati
+study.verbs_daily,sit,sedeti
+study.verbs_daily,stand,stati
+study.verbs_daily,live,živeti
+study.verbs_daily,find,najti
+study.verbs_daily,lose,izgubiti
+study.verbs_daily,keep,obdržati
+study.verbs_daily,bring,prinesti
+study.verbs_daily,show,pokazati
+study.verbs_daily,call,klicati
+study.verbs_daily,try,poskusiti
+study.verbs_daily,use,uporabiti
+study.verbs_daily,change,spremeniti
+study.verbs_daily,build,graditi
+study.verbs_daily,break,razbiti
+study.verbs_daily,fix,popraviti
+study.verbs_daily,cut,rezati
+study.verbs_daily,wash,umivati
+study.verbs_daily,cook meal,pripraviti obrok
+study.verbs_daily,eat,jesti
+study.verbs_daily,drink,piti
+study.verbs_daily,sleep,spati
+study.verbs_daily,wake up,zbuditi se
+study.verbs_daily,wear,nositi
+study.verbs_daily,open,odpreti
+study.verbs_daily,close,zapreti
+study.verbs_daily,buy,kupiti
+study.verbs_daily,pay for,plačati
+study.verbs_daily,meet,srečati
+study.verbs_daily,visit,obiskati
+study.verbs_daily,invite,povabiti
+study.verbs_daily,thank,zahvaliti se
+study.verbs_daily,love,ljubiti
+study.verbs_daily,smile,nasmehniti se
+study.verbs_daily,cry,jokati
+study.verbs_daily,shout,kričati
+study.verbs_daily,whisper,šepetati
+study.verbs_daily,teach,poučevati
+study.verbs_daily,count,šteti
+study.verbs_daily,draw,risati
+study.verbs_daily,sweep,pometati
+study.verbs_daily,pray,moliti
+study.verbs_daily,rest,počivati
+study.verbs_daily,born,roditi se
+study.verbs_daily,grow up,odrasti
+study.verbs_daily,die,umreti
+life.produce,grape,grozdje
+life.produce,apple,jabolko
+life.produce,banana,banana
+life.produce,mango,mango
+life.produce,watermelon,lubenica
+life.produce,melon,melona
+life.produce,pear,hruška
+life.produce,peach,breskev
+life.produce,plum,sliva
+life.produce,fig,figa
+life.produce,pomegranate,granatno jabolko
+life.produce,strawberry,jagoda
+life.produce,guava,gvajava
+life.produce,papaya,papaja
+life.produce,tomato,paradižnik
+life.produce,potato,krompir
+life.produce,eggplant,jajčevec
+life.produce,cauliflower,cvetača
+life.produce,cabbage,zelje
+life.produce,peas,grah
+life.produce,beans,fižol
+life.produce,okra,okra
+life.produce,radish,redkvica
+life.produce,beetroot,rdeča pesa
+life.produce,pumpkin,buča
+life.produce,lettuce,solata
+life.produce,coriander,koriander
+life.produce,parsley,peteršilj
+life.produce,mint,meta
+life.produce,green chili,zelena čili paprika
+life.spices_grains,oil,olje
+life.spices_grains,salt,sol
+life.spices_grains,black pepper,črni poper
+life.spices_grains,cumin,kumina
+life.spices_grains,turmeric,kurkuma
+life.spices_grains,cinnamon,cimet
+life.spices_grains,cardamom,kardamom
+life.spices_grains,clove,nageljnova žbica
+life.spices_grains,vinegar,kis
+life.spices_grains,lentils,leča
+life.spices_grains,chickpeas,čičerika
+life.spices_grains,oats,ovseni kosmiči
+life.spices_grains,semolina,zdrob
+life.spices_grains,yeast,kvas
+life.spices_grains,baking powder,pecilni prašek
+life.spices_grains,sesame,sezam
+life.spices_grains,saffron spice,žafran
+life.spices_grains,ginger root,ingver
+life.spices_grains,garlic clove,česnov režnjič
+life.spices_grains,cooking oil,jedilno olje
+life.clothing,shirt,srajca
+life.clothing,trousers,hlače
+life.clothing,dress,obleka
+life.clothing,skirt,krilo
+life.clothing,coat,plašč
+life.clothing,sweater,pulover
+life.clothing,belt,pas
+life.clothing,socks,nogavice
+life.clothing,shoes,čevlji
+life.clothing,sandals,sandali
+life.clothing,boots,škornji
+life.clothing,pocket,žep
+life.clothing,button,gumb
+life.clothing,zipper,zadrga
+life.clothing,sleeve,rokav
+life.clothing,collar,ovratnik
+life.clothing,pajamas,pižama
+life.clothing,traditional dress,tradicionalna noša
+life.clothing,headscarf,ruta
+life.clothing,turban,turban
+life.clothing,cap,kapa
+life.clothing,raincoat,dežni plašč
+life.clothing,gloves clothing,zimske rokavice
+life.clothing,umbrella,dežnik
+life.clothing,uniform clothing,delovna oblačila
+home.furniture,sofa bed,raztegljiv kavč
+home.furniture,bunk bed,pograd
+home.furniture,dressing table,toaletna mizica
+home.furniture,wall shelf,stenska polica
+home.furniture,office chair,pisarniški stol
+home.furniture,folding chair,zložljiv stol
+home.furniture,chest,skrinja
+home.furniture,screen divider,paravan
+home.house_rooms,dining room,jedilnica
+home.house_rooms,children's room,otroška soba
+home.house_rooms,prayer room,molitvena soba
+home.house_rooms,terrace,terasa
+home.house_rooms,porch,veranda
+home.house_rooms,courtyard,notranje dvorišče
+home.house_rooms,pantry,shramba za hrano
+home.house_rooms,stairs,stopnice
+home.house_rooms,chimney,dimnik
+home.house_rooms,fence,ograja
+home.tools_repair,paint,barva
+home.tools_repair,paint roller,valjček za barvanje
+home.tools_repair,wire,žica
+home.tools_repair,pipe,cev
+home.tools_repair,tap,pipa
+home.tools_repair,leak,puščanje
+home.tools_repair,crack,razpoka
+home.tools_repair,hole,luknja
+home.tools_repair,tool,orodje
+home.tools_repair,measure,meriti
+home.tools_repair,tighten,zategniti
+home.tools_repair,loosen,odviti
+home.tools_repair,paint wall,pobarvati steno
+home.electronics,earphones,slušalke
+home.electronics,microphone,mikrofon
+home.electronics,webcam,spletna kamera
+home.electronics,hard drive,trdi disk
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,zaslon na dotik
+home.electronics,fan,ventilator
+home.electronics,air conditioner,klimatska naprava
+home.electronics,heater,grelnik
+home.electronics,refrigerator,hladilnik
+home.electronics,microwave,mikrovalovna pečica
+home.electronics,vacuum cleaner,sesalnik
+home.electronics,water heater,grelnik vode
+home.electronics,electric kettle,električni kuhalnik vode
+home.electronics,remote battery,baterija za daljinca
+home.electronics,power cut,izpad elektrike
+home.electronics,turn on,vklopiti
+home.electronics,turn off,izklopiti
+home.electronics,charge,polniti
+home.electronics,plug in,priključiti
+life.drinks,cup of tea,skodelica čaja
+life.drinks,cup of water,kozarec vode
+life.drinks,glass,kozarec
+life.drinks,bottle,steklenica
+life.drinks,jug,vrč
+life.drinks,straw,slamica
+life.drinks,sugar in tea,sladkor v čaju
+life.drinks,black tea,črni čaj
+life.drinks,spiced tea,začinjen čaj
+life.drinks,sweet drink,sladka pijača
+life.drinks,sip,srkati
+life.drinks,quench thirst,pogasiti žejo
+life.drinks,pour water,naliti vodo
+life.drinks,boiled water,prekuhana voda
+life.dairy_bakery,paneer,paneer
+life.dairy_bakery,naan,naan
+life.dairy_bakery,roti,roti
+life.dairy_bakery,paratha,paratha
+life.dairy_bakery,sandwich,sendvič
+life.dairy_bakery,pizza,pica
+life.dairy_bakery,cereal,žitni kosmiči
+life.dairy_bakery,omelette,omleta
+life.dairy_bakery,boiled egg,kuhano jajce
+life.dairy_bakery,fried egg,jajce na oko
+life.dairy_bakery,whipped cream,stepena smetana
+life.dairy_bakery,loaf,štručka
+life.dairy_bakery,crumb,drobtina
+life.dairy_bakery,crust,skorja
+life.meat_fish,rice and chicken,riž s piščancem
+life.meat_fish,fish curry,ribji curry
+life.meat_fish,chicken breast,piščančje prsi
+life.meat_fish,goat meat,kozje meso
+life.meat_fish,sausage,klobasa
+life.meat_fish,fresh meat,sveže meso
+life.meat_fish,fishing net,ribiška mreža
+life.meat_fish,fishbone,ribja kost
+life.meat_fish,egg,kokošje jajce
+life.restaurant,waitress,natakarica
+life.restaurant,buffet,samopostrežni bife
+life.restaurant,fast food,hitra hrana
+life.restaurant,café,kavarna
+life.restaurant,canteen,menza
+life.restaurant,sweet dish,sladka jed
+life.restaurant,spicy food,pekoča hrana
+life.restaurant,not spicy,ni pekoče
+life.restaurant,water please,"vodo, prosim"
+life.restaurant,the bill please,"račun, prosim"
+life.restaurant,enjoy your meal,dober tek
+life.restaurant,I am vegetarian,sem vegetarijanec
+life.restaurant,salt shaker,slanik
+life.restaurant,tray,pladenj
+life.personal_care,shaving,britje
+life.personal_care,brushing teeth,umivanje zob
+life.personal_care,washing hair,pranje las
+life.personal_care,trimming nails,striženje nohtov
+life.personal_care,combing hair,česanje
+life.personal_care,ablution,obredno umivanje
+life.personal_care,bathroom mirror,kopalniško ogledalo
+life.personal_care,bath towel,kopalna brisača
+life.personal_care,hair dryer,sušilnik za lase
+life.personal_care,cream,krema za kožo
+life.personal_care,henna,kana
+life.personal_care,kohl,kohl
+life.personal_care,oil massage,masaža z oljem
+life.medical,sick,bolan
+life.medical,sore throat,vneto grlo
+life.medical,runny nose,tekoč nos
+life.medical,sneeze,kihanje
+life.medical,dizzy,vrtoglavica
+life.medical,vomit,bruhanje
+life.medical,diarrhea,driska
+life.medical,rash,izpuščaj
+life.medical,swelling,oteklina
+life.medical,X-ray,rentgen
+life.medical,vaccination,cepljenje
+life.medical,eye drops,kapljice za oči
+life.medical,cough syrup,sirup proti kašlju
+life.medical,painkiller,protibolečinsko zdravilo
+life.medical,ointment,mazilo
+life.medical,wheelchair,invalidski voziček
+life.medical,crutches,bergle
+life.medical,health,zdravje
+life.medical,rest,počitek
+life.shopping,bargain,barantati
+life.shopping,sale,razprodaja
+life.shopping,brand,znamka izdelka
+life.shopping,label,etiketa
+life.shopping,fresh,svež
+life.shopping,packet,paket
+life.shopping,weigh,tehtati
+life.shopping,scale shop,trgovska tehtnica
+life.shopping,try on,pomeriti
+life.shopping,fitting room,kabina za pomerjanje
+life.shopping,return,vrniti
+life.shopping,refund,povračilo denarja
+life.shopping,online shopping,spletno nakupovanje
+life.shopping,delivery,dostava
+life.shopping,order online,naročiti na spletu
+life.shopping,shopping mall,nakupovalno središče
+life.shopping,grocery store,trgovina z živili
+life.hobbies,reading books,branje knjig
+life.hobbies,painting pictures,slikanje podob
+life.hobbies,taking photos,fotografiranje
+life.hobbies,growing plants,gojenje rastlin
+life.hobbies,bird watching,opazovanje ptic
+life.hobbies,walking in the park,sprehod po parku
+life.hobbies,board game,družabna igra
+life.hobbies,carrom,karom
+life.hobbies,ludo,ludo
+life.hobbies,jigsaw,sestavljanka
+life.hobbies,embroidery,vezenje
+life.hobbies,pottery,lončarstvo
+life.hobbies,woodwork,mizarstvo
+life.hobbies,storytelling,pripovedovanje zgodb
+life.hobbies,learning languages,učenje jezikov
+life.hobbies,memorizing,pomnjenje
+life.hobbies,exploring,raziskovanje
