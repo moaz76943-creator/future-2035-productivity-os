@@ -1673,6 +1673,16 @@
   }
  },
  "life.body_health": {
+  "abdomen": {
+   "emoji": "",
+   "en": "abdomen",
+   "note": "lower part of the torso"
+  },
+  "allergy": {
+   "emoji": "",
+   "en": "allergy",
+   "note": "immune reaction to a substance"
+  },
   "ankle": {
    "ar": "كاحل",
    "emoji": "",
@@ -1684,6 +1694,11 @@
    "emoji": "",
    "en": "arm",
    "note": ""
+  },
+  "asthma": {
+   "emoji": "",
+   "en": "asthma",
+   "note": "chronic breathing condition"
   },
   "back": {
    "ar": "ظهر",
@@ -1697,11 +1712,91 @@
    "en": "bandage",
    "note": ""
   },
+  "bladder": {
+   "emoji": "",
+   "en": "bladder",
+   "note": "organ storing urine"
+  },
+  "bone": {
+   "emoji": "",
+   "en": "bone",
+   "note": "hard skeletal structure"
+  },
+  "brain": {
+   "emoji": "",
+   "en": "brain",
+   "note": "organ controlling thought and movement"
+  },
+  "breath": {
+   "emoji": "",
+   "en": "breath",
+   "note": "air taken into lungs"
+  },
+  "bruise": {
+   "emoji": "",
+   "en": "bruise",
+   "note": "skin discoloration from impact"
+  },
+  "calf": {
+   "emoji": "",
+   "en": "calf",
+   "note": "back lower leg muscle"
+  },
+  "cheek": {
+   "emoji": "",
+   "en": "cheek",
+   "note": "side of the face"
+  },
+  "chest": {
+   "emoji": "",
+   "en": "chest",
+   "note": "front upper torso"
+  },
+  "chin": {
+   "emoji": "",
+   "en": "chin",
+   "note": "lower jaw prominence"
+  },
+  "clinic": {
+   "emoji": "🏥",
+   "en": "clinic",
+   "note": "outpatient medical facility"
+  },
   "cough": {
    "ar": "سعال",
    "emoji": "",
    "en": "cough",
    "note": ""
+  },
+  "diagnosis": {
+   "emoji": "",
+   "en": "diagnosis",
+   "note": "identification of an illness"
+  },
+  "diet": {
+   "emoji": "",
+   "en": "diet",
+   "note": "habitual food intake"
+  },
+  "digestion": {
+   "emoji": "",
+   "en": "digestion",
+   "note": "breakdown of food"
+  },
+  "disease": {
+   "emoji": "",
+   "en": "disease",
+   "note": "disorder of structure or function"
+  },
+  "doctor": {
+   "emoji": "",
+   "en": "doctor",
+   "note": "licensed medical practitioner"
+  },
+  "dose": {
+   "emoji": "",
+   "en": "dose",
+   "note": "measured quantity of medicine"
   },
   "ear": {
    "ar": "أذن",
@@ -1715,6 +1810,11 @@
    "en": "elbow",
    "note": ""
   },
+  "exercise": {
+   "emoji": "",
+   "en": "exercise",
+   "note": "physical activity for fitness"
+  },
   "eye": {
    "ar": "عين",
    "emoji": "",
@@ -1726,6 +1826,11 @@
    "emoji": "",
    "en": "face",
    "note": ""
+  },
+  "fatigue": {
+   "emoji": "",
+   "en": "fatigue",
+   "note": "extreme tiredness"
   },
   "fever": {
    "ar": "حمى",
@@ -1739,6 +1844,11 @@
    "en": "finger",
    "note": ""
   },
+  "flu": {
+   "emoji": "",
+   "en": "flu",
+   "note": "viral respiratory illness"
+  },
   "foot": {
    "ar": "قدم",
    "emoji": "",
@@ -1750,6 +1860,11 @@
    "emoji": "",
    "en": "forehead",
    "note": ""
+  },
+  "gland": {
+   "emoji": "",
+   "en": "gland",
+   "note": "organ secreting substances"
   },
   "hair": {
    "ar": "شعر",
@@ -1787,11 +1902,36 @@
    "en": "heart",
    "note": ""
   },
+  "heel": {
+   "emoji": "",
+   "en": "heel",
+   "note": "back of the foot"
+  },
+  "hip": {
+   "emoji": "",
+   "en": "hip",
+   "note": "joint connecting leg to pelvis"
+  },
+  "hormone": {
+   "emoji": "",
+   "en": "hormone",
+   "note": "chemical messenger in the body"
+  },
+  "hospital": {
+   "emoji": "🏥",
+   "en": "hospital",
+   "note": "inpatient medical institution"
+  },
   "immunity": {
    "ar": "مناعة",
    "emoji": "",
    "en": "immunity",
    "note": ""
+  },
+  "infection": {
+   "emoji": "",
+   "en": "infection",
+   "note": "invasion by pathogens"
   },
   "knee": {
    "ar": "ركبة",
@@ -2034,6 +2174,123 @@
    "emoji": "",
    "en": "zipper",
    "note": ""
+  }
+ },
+ "life.daily_routine": {
+  "alarm": {
+   "emoji": "⏰",
+   "en": "alarm",
+   "note": "device that rings"
+  },
+  "bedtime": {
+   "emoji": "🛏️",
+   "en": "bedtime",
+   "note": "time to go to bed"
+  },
+  "bus": {
+   "emoji": "🚌",
+   "en": "bus",
+   "note": "public road vehicle"
+  },
+  "clean": {
+   "emoji": "",
+   "en": "clean",
+   "note": "to make tidy"
+  },
+  "dress": {
+   "emoji": "",
+   "en": "dress",
+   "note": "to put on clothes"
+  },
+  "drink_water": {
+   "emoji": "💧",
+   "en": "drink",
+   "note": "to take liquid"
+  },
+  "evening": {
+   "emoji": "🌆",
+   "en": "evening",
+   "note": "later part of day"
+  },
+  "exercise": {
+   "emoji": "",
+   "en": "exercise",
+   "note": "to move for health"
+  },
+  "morning": {
+   "emoji": "🌅",
+   "en": "morning",
+   "note": "early part of day"
+  },
+  "nap": {
+   "emoji": "",
+   "en": "nap",
+   "note": "short sleep"
+  },
+  "play": {
+   "emoji": "",
+   "en": "play",
+   "note": "to have fun"
+  },
+  "read_book": {
+   "emoji": "📖",
+   "en": "read",
+   "note": "to look at words"
+  },
+  "rise": {
+   "emoji": "",
+   "en": "rise",
+   "note": "to get out of bed"
+  },
+  "routine": {
+   "emoji": "",
+   "en": "routine",
+   "note": "regular order of tasks"
+  },
+  "schedule": {
+   "emoji": "📅",
+   "en": "schedule",
+   "note": "plan of activities"
+  },
+  "shower": {
+   "emoji": "🚿",
+   "en": "shower",
+   "note": "to bathe under water"
+  },
+  "sleep": {
+   "emoji": "",
+   "en": "sleep",
+   "note": "to rest at night"
+  },
+  "study": {
+   "emoji": "",
+   "en": "study",
+   "note": "to learn"
+  },
+  "tidy": {
+   "emoji": "",
+   "en": "tidy",
+   "note": "to arrange neatly"
+  },
+  "wake_up": {
+   "emoji": "",
+   "en": "wake",
+   "note": "to stop sleeping"
+  },
+  "walk": {
+   "emoji": "",
+   "en": "walk",
+   "note": "to move on foot"
+  },
+  "wash_face": {
+   "emoji": "💧",
+   "en": "wash",
+   "note": "to clean face or hands"
+  },
+  "write": {
+   "emoji": "✏️",
+   "en": "write",
+   "note": "to make letters"
   }
  },
  "life.family_traits": {
@@ -2392,6 +2649,7 @@
    "note": ""
   }
  },
+ "life.feelings": {},
  "life.food_drink": {
   "appetite": {
    "emoji": "",
@@ -2849,6 +3107,7 @@
    "note": "thin outer peel of citrus fruit used to add flavor"
   }
  },
+ "life.greetings_manners": {},
  "life.produce": {
   "apple": {
    "ar": "تفاحة",
