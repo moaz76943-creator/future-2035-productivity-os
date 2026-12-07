@@ -1,8 +1,8 @@
 # Word packs status
 
-Updated 2026-12-07 18:34 UTC (written by the pack agent).
+Updated 2026-12-07 18:47 UTC (written by the pack agent).
 
-- shared concepts (English): **5045**
+- shared concepts (English): **5046**
 - languages: **127**
 - words in all packs: **270049**
 
