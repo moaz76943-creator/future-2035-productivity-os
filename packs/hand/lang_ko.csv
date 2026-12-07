@@ -1,0 +1,1812 @@
+branch,en,ko
+home.furniture,chair,의자
+home.furniture,table,탁자
+home.furniture,sofa,소파
+home.furniture,bed,침대
+home.furniture,wardrobe,옷장
+home.furniture,bookshelf,책장
+home.furniture,desk,책상
+home.furniture,drawer,서랍
+home.furniture,stool,등받이 없는 의자
+home.furniture,armchair,안락의자
+home.furniture,cabinet,수납장
+home.furniture,shelf,선반
+home.furniture,dining table,식탁
+home.furniture,coffee table,거실 탁자
+home.furniture,mirror,거울
+home.furniture,carpet,카펫
+home.furniture,curtain,커튼
+home.furniture,cushion,쿠션
+home.furniture,bench,벤치
+home.furniture,cupboard,부엌 찬장
+home.furniture,crib,아기 침대
+home.furniture,hanger,옷걸이
+home.furniture,shoe rack,신발장
+home.furniture,nightstand,협탁
+home.house_rooms,living room,거실
+home.house_rooms,bedroom,침실
+home.house_rooms,kitchen,부엌
+home.house_rooms,bathroom,욕실
+home.house_rooms,toilet,화장실
+home.house_rooms,hall,홀
+home.house_rooms,balcony,발코니
+home.house_rooms,garage,차고
+home.house_rooms,attic,다락방
+home.house_rooms,basement,지하실
+home.house_rooms,roof,지붕
+home.house_rooms,corridor,복도
+home.house_rooms,staircase,계단
+home.house_rooms,yard,마당
+home.house_rooms,garden,정원
+home.house_rooms,guest room,손님방
+home.house_rooms,study room,서재
+home.house_rooms,storeroom,창고
+home.house_rooms,laundry room,세탁실
+home.house_rooms,entrance,현관
+home.house_rooms,ceiling,천장
+home.house_rooms,floor,바닥
+home.house_rooms,wall,벽
+home.house_rooms,window sill,창턱
+home.tools_repair,hammer,망치
+home.tools_repair,screwdriver,드라이버
+home.tools_repair,wrench,렌치
+home.tools_repair,pliers,펜치
+home.tools_repair,saw,톱
+home.tools_repair,drill,전동 드릴
+home.tools_repair,nail,못
+home.tools_repair,screw,나사
+home.tools_repair,bolt,볼트
+home.tools_repair,nut,너트
+home.tools_repair,ladder,사다리
+home.tools_repair,toolbox,공구함
+home.tools_repair,tape measure,줄자
+home.tools_repair,glue,풀
+home.tools_repair,paintbrush,붓
+home.tools_repair,sandpaper,사포
+home.tools_repair,spirit level,수평기
+home.tools_repair,flashlight,손전등
+home.tools_repair,extension cord,연장선
+home.tools_repair,spanner,스패너
+home.tools_repair,chisel,끌
+home.tools_repair,shovel,삽
+home.tools_repair,rope,밧줄
+home.tools_repair,repair,수리
+home.electronics,television,텔레비전
+home.electronics,remote control,리모컨
+home.electronics,computer,컴퓨터
+home.electronics,laptop,노트북
+home.electronics,tablet,태블릿
+home.electronics,mobile phone,휴대전화
+home.electronics,charger,충전기
+home.electronics,battery,건전지
+home.electronics,headset,헤드셋
+home.electronics,keyboard,키보드
+home.electronics,computer mouse,마우스
+home.electronics,monitor,모니터
+home.electronics,printer,프린터
+home.electronics,camera,카메라
+home.electronics,router,공유기
+home.electronics,cable,케이블
+home.electronics,plug,플러그
+home.electronics,socket,콘센트
+home.electronics,switch,스위치
+home.electronics,power bank,보조 배터리
+home.electronics,speaker,스피커
+home.electronics,display,화면
+home.electronics,flash drive,플래시 메모리
+home.electronics,smart watch,스마트워치
+home.bedding_laundry,pillow,베개
+home.bedding_laundry,blanket,담요
+home.bedding_laundry,bed sheet,침대 시트
+home.bedding_laundry,mattress,매트리스
+home.bedding_laundry,quilt,이불
+home.bedding_laundry,pillowcase,베갯잇
+home.bedding_laundry,duvet,오리털 이불
+home.bedding_laundry,detergent,세탁 세제
+home.bedding_laundry,washing machine,세탁기
+home.bedding_laundry,clothesline,빨랫줄
+home.bedding_laundry,clothes peg,빨래집게
+home.bedding_laundry,iron,다리미
+home.bedding_laundry,ironing board,다리미판
+home.bedding_laundry,laundry basket,빨래 바구니
+home.bedding_laundry,fabric softener,섬유 유연제
+home.bedding_laundry,stain,얼룩
+home.bedding_laundry,dryer,건조기
+home.bedding_laundry,folded clothes,갠 옷
+home.bedding_laundry,bed cover,침대 덮개
+home.bedding_laundry,prayer mat,기도용 깔개
+home.cooking_tools,pot,냄비
+home.cooking_tools,pan,프라이팬
+home.cooking_tools,frying pan,볶음 팬
+home.cooking_tools,kettle,주전자
+home.cooking_tools,ladle,국자
+home.cooking_tools,spatula,뒤집개
+home.cooking_tools,whisk,거품기
+home.cooking_tools,grater,강판
+home.cooking_tools,colander,체
+home.cooking_tools,cutting board,도마
+home.cooking_tools,rolling pin,밀방망이
+home.cooking_tools,measuring cup,계량컵
+home.cooking_tools,pressure cooker,압력솥
+home.cooking_tools,teapot,찻주전자
+home.cooking_tools,tongs,집게
+home.cooking_tools,peeler,필러
+home.cooking_tools,baking tray,오븐 팬
+home.cooking_tools,lid,뚜껑
+home.cooking_tools,mortar and pestle,절구
+home.cooking_tools,oven mitt,오븐 장갑
+home.cooking_tools,blender,믹서
+home.cooking_tools,strainer,작은 체
+home.cooking_tools,apron,앞치마
+home.doors_windows,door,문
+home.doors_windows,window,창문
+home.doors_windows,handle,손잡이
+home.doors_windows,lock,자물쇠
+home.doors_windows,key,열쇠
+home.doors_windows,doorbell,초인종
+home.doors_windows,hinge,경첩
+home.doors_windows,gate,대문
+home.doors_windows,glass,유리
+home.doors_windows,curtain rod,커튼봉
+home.doors_windows,shutter,덧문
+home.doors_windows,doorway,문간
+home.doors_windows,frame,틀
+home.doors_windows,screen door,방충문
+home.doors_windows,blinds,블라인드
+home.doors_windows,peephole,문구멍
+home.doors_windows,latch,빗장
+home.doors_windows,knock,노크
+home.decor_light,lamp,램프
+home.decor_light,light bulb,전구
+home.decor_light,chandelier,샹들리에
+home.decor_light,candle,양초
+home.decor_light,vase,꽃병
+home.decor_light,picture frame,액자
+home.decor_light,painting,그림
+home.decor_light,wallpaper,벽지
+home.decor_light,clock,벽시계
+home.decor_light,rug,작은 깔개
+home.decor_light,flower pot,화분
+home.decor_light,night light,수면등
+home.decor_light,lantern,등불
+home.decor_light,shade,전등갓
+home.decor_light,ornament,장식품
+home.decor_light,sunlight,햇빛
+home.decor_light,shadow,그림자
+home.decor_light,bright,밝은
+home.decor_light,dim,어둑한
+life.drinks,water,물
+life.drinks,juice,주스
+life.drinks,tea,차
+life.drinks,coffee,커피
+life.drinks,milk,우유
+life.drinks,lemonade,레모네이드
+life.drinks,orange juice,오렌지 주스
+life.drinks,apple juice,사과 주스
+life.drinks,mineral water,생수
+life.drinks,sparkling water,탄산수
+life.drinks,soda,청량음료
+life.drinks,smoothie,스무디
+life.drinks,milkshake,밀크셰이크
+life.drinks,green tea,녹차
+life.drinks,mint tea,박하차
+life.drinks,hot chocolate,핫초코
+life.drinks,buttermilk,버터밀크
+life.drinks,yogurt drink,요거트 음료
+life.drinks,coconut water,코코넛 워터
+life.drinks,pomegranate juice,석류 주스
+life.drinks,carrot juice,당근 주스
+life.drinks,ice,얼음
+life.drinks,cold drink,찬 음료
+life.drinks,hot drink,뜨거운 음료
+life.drinks,thirsty,목마른
+life.dairy_bakery,bread,빵
+life.dairy_bakery,butter,버터
+life.dairy_bakery,cheese,치즈
+life.dairy_bakery,yogurt,요거트
+life.dairy_bakery,cream,크림
+life.dairy_bakery,cake,케이크
+life.dairy_bakery,biscuit,비스킷
+life.dairy_bakery,toast,토스트
+life.dairy_bakery,bun,롤빵
+life.dairy_bakery,croissant,크루아상
+life.dairy_bakery,flour,밀가루
+life.dairy_bakery,dough,반죽
+life.dairy_bakery,bakery,빵집
+life.dairy_bakery,pie,파이
+life.dairy_bakery,muffin,머핀
+life.dairy_bakery,baguette,바게트
+life.dairy_bakery,flatbread,납작한 빵
+life.dairy_bakery,fresh cheese,신선한 치즈
+life.dairy_bakery,ghee,정제 버터
+life.dairy_bakery,cream cheese,크림치즈
+life.dairy_bakery,sliced bread,식빵
+life.dairy_bakery,whole wheat bread,통밀빵
+life.dairy_bakery,egg,달걀
+life.dairy_bakery,baked,구운
+life.meat_fish,chicken,닭고기
+life.meat_fish,beef,소고기
+life.meat_fish,lamb,어린 양고기
+life.meat_fish,mutton,양고기
+life.meat_fish,fish,생선
+life.meat_fish,shrimp,새우
+life.meat_fish,tuna,참치
+life.meat_fish,salmon,연어
+life.meat_fish,minced meat,다진 고기
+life.meat_fish,meatball,완자
+life.meat_fish,kebab,케밥
+life.meat_fish,grilled chicken,구운 닭고기
+life.meat_fish,roast,구이
+life.meat_fish,steak,스테이크
+life.meat_fish,liver,간
+life.meat_fish,turkey,칠면조
+life.meat_fish,sardine,정어리
+life.meat_fish,crab,게
+life.meat_fish,fish fillet,생선 살
+life.meat_fish,bone broth,사골 국물
+life.meat_fish,halal meat,할랄 고기
+life.meat_fish,fresh fish,신선한 생선
+life.meat_fish,frozen meat,냉동 고기
+life.meat_fish,butcher,정육점 주인
+life.sweets_snacks,chocolate,초콜릿
+life.sweets_snacks,candy,사탕
+life.sweets_snacks,ice cream,아이스크림
+life.sweets_snacks,cookie,쿠키
+life.sweets_snacks,chips,감자칩
+life.sweets_snacks,popcorn,팝콘
+life.sweets_snacks,nuts,견과류
+life.sweets_snacks,almond,아몬드
+life.sweets_snacks,peanut,땅콩
+life.sweets_snacks,cashew,캐슈넛
+life.sweets_snacks,raisin,건포도
+life.sweets_snacks,dates,대추야자
+life.sweets_snacks,honey,꿀
+life.sweets_snacks,jam,잼
+life.sweets_snacks,pudding,푸딩
+life.sweets_snacks,sweet,단 과자
+life.sweets_snacks,baklava,바클라바
+life.sweets_snacks,donut,도넛
+life.sweets_snacks,dried fruit,말린 과일
+life.sweets_snacks,granola,그라놀라
+life.sweets_snacks,pancake,팬케이크
+life.sweets_snacks,snack,간식
+life.sweets_snacks,sugar,설탕
+life.sweets_snacks,sweetness,단맛
+life.sweets_snacks,dessert,후식
+life.cooking_methods,boil,삶다
+life.cooking_methods,fry,튀기다
+life.cooking_methods,bake,굽다
+life.cooking_methods,grill,석쇠에 굽다
+life.cooking_methods,steam,찌다
+life.cooking_methods,roast,볶다
+life.cooking_methods,stir,젓다
+life.cooking_methods,chop,다지다
+life.cooking_methods,slice,얇게 썰다
+life.cooking_methods,peel,껍질을 벗기다
+life.cooking_methods,mix,섞다
+life.cooking_methods,knead,반죽하다
+life.cooking_methods,pour,붓다
+life.cooking_methods,season,양념하다
+life.cooking_methods,wash vegetables,채소를 씻다
+life.cooking_methods,cook,요리하다
+life.cooking_methods,heat,데우다
+life.cooking_methods,cool down,식다
+life.cooking_methods,taste,맛보다
+life.cooking_methods,serve,내놓다
+life.cooking_methods,stew,조리다
+life.cooking_methods,sprinkle,뿌리다
+life.cooking_methods,cut into cubes,깍둑썰기하다
+life.cooking_methods,cooked,익힌
+life.restaurant,restaurant,식당
+life.restaurant,menu,메뉴
+life.restaurant,waiter,종업원
+life.restaurant,bill,계산서
+life.restaurant,table for two,두 사람 자리
+life.restaurant,order,주문
+life.restaurant,breakfast,아침 식사
+life.restaurant,lunch,점심 식사
+life.restaurant,dinner,저녁 식사
+life.restaurant,starter,전채
+life.restaurant,main course,주요리
+life.restaurant,tip,팁
+life.restaurant,napkin,냅킨
+life.restaurant,plate,접시
+life.restaurant,fork,포크
+life.restaurant,spoon,숟가락
+life.restaurant,knife,칼
+life.restaurant,cup,컵
+life.restaurant,bowl,그릇
+life.restaurant,reservation,예약
+life.restaurant,delicious,맛있는
+life.restaurant,hungry,배고픈
+life.restaurant,full,배부른
+life.restaurant,takeaway,포장 음식
+life.restaurant,chef,주방장
+life.personal_care,soap,비누
+life.personal_care,shampoo,샴푸
+life.personal_care,toothbrush,칫솔
+life.personal_care,toothpaste,치약
+life.personal_care,towel,수건
+life.personal_care,comb,빗
+life.personal_care,razor,면도기
+life.personal_care,perfume,향수
+life.personal_care,lotion,로션
+life.personal_care,sunscreen,자외선 차단제
+life.personal_care,nail clipper,손톱깎이
+life.personal_care,tissue,휴지
+life.personal_care,deodorant,탈취제
+life.personal_care,hair oil,헤어 오일
+life.personal_care,cotton,탈지면
+life.personal_care,mouthwash,구강 청결제
+life.personal_care,miswak,미스왁
+life.personal_care,face wash,세안제
+life.personal_care,hand wash,손 세정제
+life.personal_care,bath,목욕
+life.personal_care,haircut,이발
+life.personal_care,beard,수염
+life.personal_care,clean hands,깨끗한 손
+life.personal_care,hygiene,위생
+life.personal_care,mirror,욕실 거울
+life.medical,medicine,약
+life.medical,tablet,알약
+life.medical,syrup,시럽
+life.medical,injection,주사
+life.medical,bandage,붕대
+life.medical,thermometer,체온계
+life.medical,fever,열
+life.medical,cough,기침
+life.medical,cold,감기
+life.medical,headache,두통
+life.medical,stomachache,복통
+life.medical,toothache,치통
+life.medical,pain,통증
+life.medical,wound,상처
+life.medical,first aid,응급 처치
+life.medical,ambulance,구급차
+life.medical,pharmacy,약국
+life.medical,nurse,간호사
+life.medical,dentist,치과 의사
+life.medical,patient,환자
+life.medical,prescription,처방전
+life.medical,surgery,수술
+life.medical,recovery,회복
+life.medical,healthy,건강한
+life.personality,kind,친절한
+life.personality,honest,정직한
+life.personality,brave,용감한
+life.personality,patient,인내심 있는
+life.personality,polite,예의 바른
+life.personality,generous,후한
+life.personality,funny,재미있는
+life.personality,smart,똑똑한
+life.personality,shy,수줍은
+life.personality,lazy,게으른
+life.personality,hardworking,부지런한
+life.personality,calm,차분한
+life.personality,curious,호기심 많은
+life.personality,careful,신중한
+life.personality,creative,창의적인
+life.personality,modest,겸손한
+life.personality,trustworthy,믿을 수 있는
+life.personality,friendly,상냥한
+life.personality,determined,단호한
+life.personality,grateful,감사하는
+life.personality,stubborn,고집 센
+life.personality,responsible,책임감 있는
+life.personality,selfish,이기적인
+life.personality,cheerful,쾌활한
+life.relationships,friend,친구
+life.relationships,neighbor,이웃
+life.relationships,colleague,동료
+life.relationships,classmate,반 친구
+life.relationships,teacher,선생님
+life.relationships,guest,손님
+life.relationships,host,주최자
+life.relationships,relative,친척
+life.relationships,cousin,사촌
+life.relationships,uncle,삼촌
+life.relationships,aunt,이모
+life.relationships,grandfather,할아버지
+life.relationships,grandmother,할머니
+life.relationships,nephew,남자 조카
+life.relationships,niece,여자 조카
+life.relationships,twin,쌍둥이
+life.relationships,husband,남편
+life.relationships,wife,아내
+life.relationships,in-laws,사돈
+life.relationships,stranger,낯선 사람
+life.relationships,community,공동체
+life.relationships,trust,신뢰
+life.relationships,help,도움
+life.relationships,visit,방문
+life.relationships,promise,약속
+life.shopping,shop,가게
+life.shopping,market,시장
+life.shopping,supermarket,슈퍼마켓
+life.shopping,price,가격
+life.shopping,discount,할인
+life.shopping,cash,현금
+life.shopping,credit card,신용카드
+life.shopping,receipt,영수증
+life.shopping,basket,바구니
+life.shopping,shopping cart,쇼핑 카트
+life.shopping,cashier,계산원
+life.shopping,customer,고객
+life.shopping,seller,판매자
+life.shopping,buy,사다
+life.shopping,sell,팔다
+life.shopping,pay,지불하다
+life.shopping,change,거스름돈
+life.shopping,expensive,비싼
+life.shopping,cheap,싼
+life.shopping,size,치수
+life.shopping,fit,맞다
+life.shopping,bag,가방
+life.shopping,shopping list,장보기 목록
+life.shopping,open,영업 중
+life.shopping,closed,닫힘
+life.hobbies,reading,독서
+life.hobbies,drawing,스케치
+life.hobbies,painting,그림 그리기
+life.hobbies,photography,사진 촬영
+life.hobbies,gardening,원예
+life.hobbies,cooking,요리 취미
+life.hobbies,fishing,낚시
+life.hobbies,hiking,도보 여행
+life.hobbies,cycling,자전거 타기
+life.hobbies,swimming,수영
+life.hobbies,chess,체스
+life.hobbies,puzzle,퍼즐
+life.hobbies,collecting,수집
+life.hobbies,knitting,뜨개질
+life.hobbies,sewing,바느질
+life.hobbies,writing,글쓰기
+life.hobbies,calligraphy,서예
+life.hobbies,travel,여행
+life.hobbies,camping,캠핑
+life.hobbies,football,축구
+life.hobbies,cricket,크리켓
+life.hobbies,badminton,배드민턴
+life.hobbies,volunteering,자원봉사
+life.hobbies,learning,배우기
+life.kids_play,toy,장난감
+life.kids_play,ball,공
+life.kids_play,doll,인형
+life.kids_play,puzzle piece,퍼즐 조각
+life.kids_play,building blocks,쌓기 블록
+life.kids_play,slide,미끄럼틀
+life.kids_play,swing,그네
+life.kids_play,playground,놀이터
+life.kids_play,kite,연
+life.kids_play,balloon,풍선
+life.kids_play,crayon,크레용
+life.kids_play,coloring book,색칠 공부 책
+life.kids_play,story,이야기
+life.kids_play,hide and seek,숨바꼭질
+life.kids_play,jump rope,줄넘기
+life.kids_play,marbles,구슬
+life.kids_play,toy car,장난감 자동차
+life.kids_play,sandbox,모래밭
+life.kids_play,bicycle,자전거
+life.kids_play,play,놀다
+life.kids_play,laugh,웃다
+life.kids_play,race,달리기 경주
+life.kids_play,game,게임
+life.kids_play,team,팀
+life.appearance,tall,키가 큰
+life.appearance,short,키가 작은
+life.appearance,thin,마른
+life.appearance,strong,힘센
+life.appearance,young,젊은
+life.appearance,old,늙은
+life.appearance,beautiful,아름다운
+life.appearance,handsome,잘생긴
+life.appearance,neat,단정한
+life.appearance,black hair,검은 머리
+life.appearance,long hair,긴 머리
+life.appearance,curly hair,곱슬머리
+life.appearance,brown eyes,갈색 눈
+life.appearance,smile,미소
+life.appearance,glasses,안경
+life.appearance,hat,모자
+life.appearance,scarf,목도리
+life.appearance,clean clothes,깨끗한 옷
+life.appearance,pale,창백한
+life.appearance,tanned,햇볕에 그을린
+life.appearance,wrinkle,주름
+life.appearance,face,얼굴
+life.appearance,height,키
+life.appearance,weight,몸무게
+life.senses,sight,시각
+life.senses,hearing,청각
+life.senses,smell,후각
+life.senses,taste,미각
+life.senses,touch,촉각
+life.senses,see,보다
+life.senses,hear,듣다
+life.senses,feel,느끼다
+life.senses,loud noise,큰 소음
+life.senses,silence,고요
+life.senses,sweet taste,단맛 나는
+life.senses,bitter,쓴
+life.senses,salty,짠
+life.senses,sour taste,신맛 나는
+life.senses,soft,부드러운
+life.senses,rough,거친
+life.senses,smooth,매끄러운
+life.senses,hot,뜨거운
+life.senses,cold,차가운
+life.senses,fragrant,향기로운
+life.senses,bright light,강한 빛
+life.senses,sound,소리
+life.senses,color,색깔
+life.senses,blurry,흐릿한
+study.subjects,mathematics,수학
+study.subjects,science,과학
+study.subjects,physics,물리학
+study.subjects,chemistry,화학
+study.subjects,biology,생물학
+study.subjects,history,역사
+study.subjects,geography,지리
+study.subjects,language,언어
+study.subjects,literature,문학
+study.subjects,grammar,문법
+study.subjects,art,미술
+study.subjects,physical education,체육
+study.subjects,computer science,컴퓨터 과학
+study.subjects,economics,경제학
+study.subjects,philosophy,철학
+study.subjects,psychology,심리학
+study.subjects,medicine,의학
+study.subjects,engineering,공학
+study.subjects,law,법학
+study.subjects,astronomy,천문학
+study.subjects,handwriting,손글씨
+study.subjects,reading,읽기 수업
+study.subjects,spelling,맞춤법
+study.subjects,subject,과목
+study.math,number,숫자
+study.math,addition,덧셈
+study.math,subtraction,뺄셈
+study.math,multiplication,곱셈
+study.math,division,나눗셈
+study.math,fraction,분수
+study.math,decimal,소수
+study.math,percentage,백분율
+study.math,equation,방정식
+study.math,angle,각도
+study.math,triangle,삼각형
+study.math,square,정사각형
+study.math,circle,원
+study.math,rectangle,직사각형
+study.math,line,선
+study.math,area,넓이
+study.math,perimeter,둘레
+study.math,volume,부피
+study.math,average,평균
+study.math,zero,영
+study.math,even number,짝수
+study.math,odd number,홀수
+study.math,total,합계
+study.math,calculate,계산하다
+study.science_lab,experiment,실험
+study.science_lab,microscope,현미경
+study.science_lab,test tube,시험관
+study.science_lab,beaker,비커
+study.science_lab,magnet,자석
+study.science_lab,atom,원자
+study.science_lab,molecule,분자
+study.science_lab,energy,에너지
+study.science_lab,force,힘
+study.science_lab,gravity,중력
+study.science_lab,electricity,전기
+study.science_lab,circuit,회로
+study.science_lab,temperature,온도
+study.science_lab,measurement,측정
+study.science_lab,scale,저울
+study.science_lab,result,결과
+study.science_lab,hypothesis,가설
+study.science_lab,observation,관찰
+study.science_lab,liquid,액체
+study.science_lab,solid,고체
+study.science_lab,gas,기체
+study.science_lab,oxygen,산소
+study.science_lab,cell,세포
+study.science_lab,laboratory,실험실
+study.computing,program,프로그램
+study.computing,software,소프트웨어
+study.computing,hardware,하드웨어
+study.computing,file,파일
+study.computing,folder,폴더
+study.computing,password,비밀번호
+study.computing,internet,인터넷
+study.computing,website,웹사이트
+study.computing,email,이메일
+study.computing,download,내려받다
+study.computing,upload,올리다
+study.computing,search,검색
+study.computing,click,누르다
+study.computing,data,데이터
+study.computing,code,코드
+study.computing,application,애플리케이션
+study.computing,network,네트워크
+study.computing,virus,컴퓨터 바이러스
+study.computing,backup,백업
+study.computing,update,업데이트
+study.computing,account,계정
+study.computing,link,링크
+study.computing,save,저장하다
+study.computing,delete,삭제하다
+study.phone_comm,phone call,전화
+study.phone_comm,message,메시지
+study.phone_comm,text message,문자 메시지
+study.phone_comm,contact,연락처
+study.phone_comm,phone number,전화번호
+study.phone_comm,signal,신호
+study.phone_comm,voicemail,음성 사서함
+study.phone_comm,video call,영상 통화
+study.phone_comm,ring,울리다
+study.phone_comm,answer the phone,전화를 받다
+study.phone_comm,hang up,전화를 끊다
+study.phone_comm,busy line,통화 중
+study.phone_comm,wrong number,잘못 건 전화
+study.phone_comm,speak slowly,천천히 말해 주세요
+study.phone_comm,repeat please,다시 말씀해 주세요
+study.phone_comm,call back,다시 전화하다
+study.phone_comm,leave a message,메시지를 남기다
+study.phone_comm,send,보내다
+study.phone_comm,receive,받다
+study.phone_comm,attachment,첨부 파일
+study.phone_comm,reply,답장
+study.phone_comm,forward,전달하다
+study.phone_comm,notification,알림
+study.phone_comm,online,온라인
+study.adverbs,always,항상
+study.adverbs,never,결코
+study.adverbs,sometimes,가끔
+study.adverbs,often,자주
+study.adverbs,usually,보통
+study.adverbs,rarely,드물게
+study.adverbs,now,지금
+study.adverbs,soon,곧
+study.adverbs,already,이미
+study.adverbs,yet,아직
+study.adverbs,again,다시
+study.adverbs,together,함께
+study.adverbs,quickly,빨리
+study.adverbs,slowly,천천히
+study.adverbs,carefully,조심스럽게
+study.adverbs,well,잘
+study.adverbs,very,매우
+study.adverbs,too,또한
+study.adverbs,almost,거의
+study.adverbs,only,오직
+study.adverbs,here,여기
+study.adverbs,there,저기
+study.adverbs,everywhere,어디에나
+study.adverbs,today,오늘
+study.adverbs,tomorrow,내일
+study.adverbs,yesterday,어제
+study.prepositions,in,안에
+study.prepositions,on,위에
+study.prepositions,under,아래에
+study.prepositions,above,위쪽에
+study.prepositions,between,사이에
+study.prepositions,behind,뒤에
+study.prepositions,in front of,앞에
+study.prepositions,next to,옆에
+study.prepositions,near,가까이
+study.prepositions,inside,실내
+study.prepositions,outside,실외
+study.prepositions,with,함께하여
+study.prepositions,without,없이
+study.prepositions,from,에서
+study.prepositions,to,으로
+study.prepositions,for,위하여
+study.prepositions,about,에 대하여
+study.prepositions,before,전에
+study.prepositions,after,후에
+study.prepositions,during,동안
+study.prepositions,until,까지
+study.prepositions,across,건너편에
+study.prepositions,through,통하여
+study.prepositions,towards,향하여
+study.prepositions,around,주위에
+study.verbs_motion,go,가다
+study.verbs_motion,come,오다
+study.verbs_motion,walk,걷다
+study.verbs_motion,run,달리다
+study.verbs_motion,jump,뛰다
+study.verbs_motion,climb,오르다
+study.verbs_motion,enter,들어가다
+study.verbs_motion,leave,떠나다
+study.verbs_motion,arrive,도착하다
+study.verbs_motion,return,돌아오다
+study.verbs_motion,turn,돌다
+study.verbs_motion,stop,멈추다
+study.verbs_motion,follow,따라가다
+study.verbs_motion,go across,건너다
+study.verbs_motion,fall,떨어지다
+study.verbs_motion,rise,올라가다
+study.verbs_motion,move,움직이다
+study.verbs_motion,travel,여행하다
+study.verbs_motion,fly,날다
+study.verbs_motion,swim,헤엄치다
+study.verbs_motion,ride,타다
+study.verbs_motion,drive,운전하다
+study.verbs_motion,carry,나르다
+study.verbs_motion,push,밀다
+study.verbs_motion,pull,당기다
+study.verbs_mind,think,생각하다
+study.verbs_mind,know,알다
+study.verbs_mind,understand,이해하다
+study.verbs_mind,remember,기억하다
+study.verbs_mind,forget,잊다
+study.verbs_mind,believe,믿다
+study.verbs_mind,decide,결정하다
+study.verbs_mind,imagine,상상하다
+study.verbs_mind,learn,배우다
+study.verbs_mind,wonder,궁금해하다
+study.verbs_mind,guess,짐작하다
+study.verbs_mind,doubt,의심하다
+study.verbs_mind,hope,바라다
+study.verbs_mind,want,원하다
+study.verbs_mind,need,필요하다
+study.verbs_mind,like,좋아하다
+study.verbs_mind,prefer,선호하다
+study.verbs_mind,choose,고르다
+study.verbs_mind,agree,동의하다
+study.verbs_mind,disagree,반대하다
+study.verbs_mind,focus,집중하다
+study.verbs_mind,notice,알아차리다
+study.verbs_mind,realize,깨닫다
+study.verbs_mind,consider,고려하다
+study.business,company,회사
+study.business,manager,관리자
+study.business,employee,직원
+study.business,salary,월급
+study.business,contract,계약서
+study.business,customer service,고객 서비스
+study.business,profit,이익
+study.business,price list,가격표
+study.business,invoice,청구서
+study.business,meeting room,회의실
+study.business,project,프로젝트
+study.business,deadline,마감일
+study.business,budget,예산
+study.business,client,거래처
+study.business,partner,동업자
+study.business,market,거래 시장
+study.business,product,제품
+study.business,service,서비스업
+study.business,report,보고서
+study.business,goal,목표
+study.business,team leader,팀장
+study.business,interview,면접
+study.business,resume,이력서
+study.business,trade,무역
+study.documents,document,문서
+study.documents,form,양식
+study.documents,signature,서명
+study.documents,passport,여권
+study.documents,identity card,신분증
+study.documents,certificate,증명서
+study.documents,letter,편지
+study.documents,envelope,봉투
+study.documents,stamp,도장
+study.documents,copy,사본
+study.documents,original,원본
+study.documents,application form,신청서
+study.documents,address,주소
+study.documents,year of birth,출생 연도
+study.documents,name,이름
+study.documents,page,쪽
+study.documents,folder,서류철
+study.documents,paper,종이
+study.documents,pen,펜
+study.documents,print,인쇄하다
+study.documents,scan,스캔하다
+study.documents,fill in,작성하다
+study.documents,sign,서명하다
+study.documents,file,철하다
+study.media_news,news,뉴스
+study.media_news,newspaper,신문
+study.media_news,magazine,잡지
+study.media_news,radio,라디오
+study.media_news,television channel,텔레비전 채널
+study.media_news,headline,표제
+study.media_news,article,기사
+study.media_news,report,보도
+study.media_news,journalist,기자
+study.media_news,interview,인터뷰
+study.media_news,documentary,다큐멘터리
+study.media_news,weather forecast,일기 예보
+study.media_news,advertisement,광고
+study.media_news,source,출처
+study.media_news,fact,사실
+study.media_news,opinion,의견
+study.media_news,channel,채널
+study.media_news,podcast,팟캐스트
+study.media_news,video,동영상
+study.media_news,photo,사진
+study.media_news,subscribe,구독하다
+study.media_news,publish,게시하다
+study.media_news,read the news,뉴스를 읽다
+study.media_news,watch,시청하다
+study.media_news,broadcast,방송
+study.language_learning,word,단어
+study.language_learning,sentence,문장
+study.language_learning,letter,글자
+study.language_learning,alphabet,알파벳
+study.language_learning,pronunciation,발음
+study.language_learning,meaning,뜻
+study.language_learning,translation,번역
+study.language_learning,dictionary,사전
+study.language_learning,vocabulary,어휘
+study.language_learning,conversation,대화
+study.language_learning,question,질문
+study.language_learning,answer,대답
+study.language_learning,example,예시
+study.language_learning,mistake,실수
+study.language_learning,correct,옳은
+study.language_learning,practice,연습
+study.language_learning,lesson,수업
+study.language_learning,accent,억양
+study.language_learning,native speaker,원어민
+study.language_learning,fluent,유창한
+study.language_learning,beginner,초보자
+study.language_learning,advanced,고급의
+study.language_learning,memorize,외우다
+study.language_learning,review,복습하다
+study.exams_study,exam,시험
+study.exams_study,test,테스트
+study.exams_study,grade,성적
+study.exams_study,pass,합격하다
+study.exams_study,fail,불합격하다
+study.exams_study,homework,숙제
+study.exams_study,notebook,공책
+study.exams_study,textbook,교과서
+study.exams_study,timetable,시간표
+study.exams_study,schedule,일정
+study.exams_study,revision,복습
+study.exams_study,score,점수
+study.exams_study,diploma,졸업장
+study.exams_study,degree,학위
+study.exams_study,scholarship,장학금
+study.exams_study,semester,학기
+study.exams_study,lecture,강의
+study.exams_study,library,도서관
+study.exams_study,student,학생
+study.exams_study,university,대학교
+study.exams_study,school,학교
+study.exams_study,research,연구
+study.exams_study,knowledge,지식
+study.exams_study,concentrate,집중력
+study.quantities,a lot,많이
+study.quantities,a little,조금
+study.quantities,many,많은
+study.quantities,few,적은
+study.quantities,some,몇몇
+study.quantities,all,모두
+study.quantities,none,아무도
+study.quantities,half,절반
+study.quantities,quarter,사분의 일
+study.quantities,double,두 배
+study.quantities,pair,한 쌍
+study.quantities,dozen,열두 개
+study.quantities,hundred,백
+study.quantities,thousand,천
+study.quantities,million,백만
+study.quantities,kilogram,킬로그램
+study.quantities,gram,그램
+study.quantities,liter,리터
+study.quantities,meter,미터
+study.quantities,kilometer,킬로미터
+study.quantities,centimeter,센티미터
+study.quantities,piece,조각
+study.quantities,bunch,묶음
+study.quantities,enough,충분한
+study.quantities,more,더 많이
+study.quantities,less,더 적게
+study.calendar,day,날
+study.calendar,week,주
+study.calendar,month,달
+study.calendar,year,해
+study.calendar,Monday,월요일
+study.calendar,Tuesday,화요일
+study.calendar,Wednesday,수요일
+study.calendar,Thursday,목요일
+study.calendar,Friday,금요일
+study.calendar,Saturday,토요일
+study.calendar,Sunday,일요일
+study.calendar,weekend,주말
+study.calendar,January,일월
+study.calendar,February,이월
+study.calendar,March,삼월
+study.calendar,April,사월
+study.calendar,May,오월
+study.calendar,June,유월
+study.calendar,July,칠월
+study.calendar,August,팔월
+study.calendar,September,구월
+study.calendar,October,시월
+study.calendar,November,십일월
+study.calendar,December,십이월
+study.calendar,season,계절
+study.calendar,spring,봄
+study.calendar,summer,여름
+study.calendar,autumn,가을
+study.calendar,winter,겨울
+study.calendar,hour,시간
+study.calendar,minute,분
+study.calendar,second,초
+study.calendar,noon,정오
+study.calendar,midnight,자정
+study.calendar,calendar,달력
+study.calendar,day of the month,날짜
+study.calendar,holiday,휴일
+study.calendar,Ramadan,라마단
+study.calendar,Eid,이드
+world.geography,mountain,산
+world.geography,hill,언덕
+world.geography,valley,골짜기
+world.geography,river,강
+world.geography,lake,호수
+world.geography,sea,바다
+world.geography,ocean,대양
+world.geography,island,섬
+world.geography,desert,사막
+world.geography,forest,숲
+world.geography,plain,평원
+world.geography,plateau,고원
+world.geography,coast,해안
+world.geography,beach,해변
+world.geography,waterfall,폭포
+world.geography,volcano,화산
+world.geography,cave,동굴
+world.geography,map,지도
+world.geography,continent,대륙
+world.geography,north,북쪽
+world.geography,south,남쪽
+world.geography,east,동쪽
+world.geography,west,서쪽
+world.geography,globe,지구본
+world.water_sea,wave,파도
+world.water_sea,tide,조수
+world.water_sea,salt water,소금물
+world.water_sea,fresh water,민물
+world.water_sea,spring,샘
+world.water_sea,well,우물
+world.water_sea,pond,연못
+world.water_sea,stream,시내
+world.water_sea,rain,비
+world.water_sea,flood,홍수
+world.water_sea,dam,댐
+world.water_sea,bay,만
+world.water_sea,harbor,항구
+world.water_sea,boat,보트
+world.water_sea,ship,배
+world.water_sea,sail,돛
+world.water_sea,anchor,닻
+world.water_sea,lighthouse,등대
+world.water_sea,shell,조개껍데기
+world.water_sea,coral,산호
+world.water_sea,sand,모래
+world.water_sea,deep,깊은
+world.water_sea,shallow,얕은
+world.water_sea,drop,방울
+world.countries,country,나라
+world.countries,capital,수도
+world.countries,flag,국기
+world.countries,border,국경
+world.countries,citizen,시민
+world.countries,nationality,국적
+world.countries,Saudi Arabia,사우디아라비아
+world.countries,Egypt,이집트
+world.countries,Jordan,요르단
+world.countries,Syria,시리아
+world.countries,Iraq,이라크
+world.countries,Turkey,튀르키예
+world.countries,Iran,이란
+world.countries,India,인도
+world.countries,Pakistan,파키스탄
+world.countries,Bangladesh,방글라데시
+world.countries,China,중국
+world.countries,Japan,일본
+world.countries,Indonesia,인도네시아
+world.countries,Malaysia,말레이시아
+world.countries,Russia,러시아
+world.countries,Germany,독일
+world.countries,France,프랑스
+world.countries,Spain,스페인
+world.countries,Italy,이탈리아
+world.countries,United Kingdom,영국
+world.countries,United States,미국
+world.countries,Canada,캐나다
+world.countries,Brazil,브라질
+world.countries,Nigeria,나이지리아
+world.countries,Morocco,모로코
+world.countries,Australia,호주
+world.plants_trees,tree,나무
+world.plants_trees,flower,꽃
+world.plants_trees,rose,장미
+world.plants_trees,grass,풀
+world.plants_trees,leaf,잎
+world.plants_trees,branch,가지
+world.plants_trees,root,뿌리
+world.plants_trees,seed,씨앗
+world.plants_trees,trunk,줄기
+world.plants_trees,bush,관목
+world.plants_trees,palm tree,야자나무
+world.plants_trees,olive tree,올리브나무
+world.plants_trees,oak,참나무
+world.plants_trees,pine,소나무
+world.plants_trees,bamboo,대나무
+world.plants_trees,cactus,선인장
+world.plants_trees,moss,이끼
+world.plants_trees,petal,꽃잎
+world.plants_trees,fruit tree,과일나무
+world.plants_trees,mango tree,망고나무
+world.plants_trees,banana tree,바나나나무
+world.plants_trees,bloom,꽃피다
+world.plants_trees,grow,자라다
+world.plants_trees,plant,심다
+world.farm,farm,농장
+world.farm,farmer,농부
+world.farm,field,밭
+world.farm,crop,농작물
+world.farm,harvest,수확
+world.farm,plow,쟁기
+world.farm,tractor,트랙터
+world.farm,barn,곳간
+world.farm,irrigation,관개
+world.farm,wheat,밀
+world.farm,rice,쌀
+world.farm,corn,옥수수
+world.farm,barley,보리
+world.farm,orchard,과수원
+world.farm,greenhouse,온실
+world.farm,fertilizer,비료
+world.farm,soil,흙
+world.farm,scarecrow,허수아비
+world.farm,well water,우물물
+world.farm,hay,건초
+world.farm,sheep,양
+world.farm,cow,소
+world.farm,goat,염소
+world.farm,chicken,닭
+world.space,sun,태양
+world.space,moon,달
+world.space,star,별
+world.space,planet,행성
+world.space,earth,지구
+world.space,Mars,화성
+world.space,Jupiter,목성
+world.space,Saturn,토성
+world.space,galaxy,은하
+world.space,sky,하늘
+world.space,cloud,구름
+world.space,comet,혜성
+world.space,rocket,로켓
+world.space,astronaut,우주비행사
+world.space,telescope,망원경
+world.space,orbit,궤도
+world.space,eclipse,일식
+world.space,universe,우주
+world.space,satellite,인공위성
+world.space,space,우주 공간
+world.space,light year,광년
+world.space,crescent moon,초승달
+world.space,full moon,보름달
+world.space,night sky,밤하늘
+world.environment,nature,자연
+world.environment,environment,환경
+world.environment,pollution,오염
+world.environment,recycling,재활용
+world.environment,waste,폐기물
+world.environment,climate,기후
+world.environment,energy saving,에너지 절약
+world.environment,solar energy,태양 에너지
+world.environment,wind energy,풍력 에너지
+world.environment,clean air,맑은 공기
+world.environment,drought,가뭄
+world.environment,earthquake,지진
+world.environment,storm,폭풍
+world.environment,protect,보호하다
+world.environment,save water,물 절약
+world.environment,plastic,플라스틱
+world.environment,trash can,쓰레기통
+world.environment,reuse,재사용하다
+world.environment,green,친환경적인
+world.environment,wildlife,야생 동물
+world.environment,natural resources,천연자원
+world.environment,planet earth,행성 지구
+world.environment,temperature rise,기온 상승
+world.environment,garbage,쓰레기
+world.buildings_places,house,집
+world.buildings_places,apartment,아파트
+world.buildings_places,building,건물
+world.buildings_places,school,초등학교
+world.buildings_places,hospital,병원
+world.buildings_places,mosque,모스크
+world.buildings_places,library,공공 도서관
+world.buildings_places,bank,은행
+world.buildings_places,post office,우체국
+world.buildings_places,police station,경찰서
+world.buildings_places,fire station,소방서
+world.buildings_places,market place,장터
+world.buildings_places,park,공원
+world.buildings_places,museum,박물관
+world.buildings_places,stadium,경기장
+world.buildings_places,factory,공장
+world.buildings_places,bakery,모퉁이 빵집
+world.buildings_places,pharmacy,동네 약국
+world.buildings_places,university,대학 캠퍼스
+world.buildings_places,bridge,다리
+world.buildings_places,tower,탑
+world.buildings_places,castle,성
+world.buildings_places,village,마을
+world.buildings_places,city,도시
+world.buildings_places,street,거리
+world.vehicles,car,자동차
+world.vehicles,bus,버스
+world.vehicles,train,기차
+world.vehicles,airplane,비행기
+world.vehicles,bicycle,두발자전거
+world.vehicles,motorcycle,오토바이
+world.vehicles,truck,트럭
+world.vehicles,taxi,택시
+world.vehicles,tram,전차
+world.vehicles,metro,지하철
+world.vehicles,helicopter,헬리콥터
+world.vehicles,ambulance car,구급 차량
+world.vehicles,tractor,농업용 트랙터
+world.vehicles,scooter,스쿠터
+world.vehicles,rickshaw,인력거
+world.vehicles,wheel,바퀴
+world.vehicles,engine,엔진
+world.vehicles,fuel,연료
+world.vehicles,tire,타이어
+world.vehicles,steering wheel,핸들
+world.vehicles,seat belt,안전벨트
+world.vehicles,brake,브레이크
+world.vehicles,horn,경적
+world.vehicles,license plate,번호판
+world.airport,airport,공항
+world.airport,flight,항공편
+world.airport,ticket,표
+world.airport,boarding pass,탑승권
+world.airport,luggage,짐
+world.airport,suitcase,여행 가방
+world.airport,passport control,출입국 심사
+world.airport,customs,세관
+world.airport,gate,탑승구
+world.airport,runway,활주로
+world.airport,pilot,조종사
+world.airport,passenger,승객
+world.airport,departure,출발
+world.airport,arrival,도착 시각
+world.airport,delay,지연
+world.airport,check-in,탑승 수속
+world.airport,window seat,창가 좌석
+world.airport,security check,보안 검색
+world.airport,visa,비자
+world.airport,baggage claim,수하물 찾는 곳
+world.airport,take off,이륙하다
+world.airport,land,착륙하다
+world.airport,round trip,왕복
+world.airport,terminal,터미널
+world.hotel_tourism,hotel,호텔
+world.hotel_tourism,room,객실
+world.hotel_tourism,reception,접수처
+world.hotel_tourism,reservation,객실 예약
+world.hotel_tourism,key card,카드 키
+world.hotel_tourism,breakfast included,조식 포함
+world.hotel_tourism,tourist,관광객
+world.hotel_tourism,guide,안내인
+world.hotel_tourism,tour,관광 여행
+world.hotel_tourism,souvenir,기념품
+world.hotel_tourism,postcard,엽서
+world.hotel_tourism,sightseeing,관광 명소
+world.hotel_tourism,camera,여행용 카메라
+world.hotel_tourism,map,시내 지도
+world.hotel_tourism,vacation,휴가
+world.hotel_tourism,check out,퇴실하다
+world.hotel_tourism,room for one,일인실
+world.hotel_tourism,double room,이인실
+world.hotel_tourism,towel service,수건 서비스
+world.hotel_tourism,elevator,승강기
+world.hotel_tourism,view,전망
+world.hotel_tourism,ancient site,고대 유적지
+world.hotel_tourism,travel bag,여행용 가방
+world.sports_fitness,exercise,운동
+world.sports_fitness,run,달리기
+world.sports_fitness,walk,산책
+world.sports_fitness,stretch,스트레칭
+world.sports_fitness,push-up,팔굽혀펴기
+world.sports_fitness,sit-up,윗몸 일으키기
+world.sports_fitness,yoga,요가
+world.sports_fitness,gym,헬스장
+world.sports_fitness,coach,코치
+world.sports_fitness,team sport,단체 운동
+world.sports_fitness,match,경기
+world.sports_fitness,goal,골
+world.sports_fitness,referee,심판
+world.sports_fitness,winner,승자
+world.sports_fitness,loser,패자
+world.sports_fitness,medal,메달
+world.sports_fitness,tennis,테니스
+world.sports_fitness,basketball,농구
+world.sports_fitness,volleyball,배구
+world.sports_fitness,wrestling,레슬링
+world.sports_fitness,archery,양궁
+world.sports_fitness,jogging,조깅
+world.sports_fitness,sweat,땀
+world.sports_fitness,warm up,준비 운동하다
+world.sports_fitness,fit,건강한 체력
+world.professions,doctor,의사
+world.professions,teacher,교사
+world.professions,engineer,기술자
+world.professions,farmer,농부
+world.professions,driver,운전기사
+world.professions,pilot,비행사
+world.professions,nurse,간호원
+world.professions,lawyer,변호사
+world.professions,judge,판사
+world.professions,police officer,경찰관
+world.professions,firefighter,소방관
+world.professions,baker,제빵사
+world.professions,tailor,재단사
+world.professions,carpenter,목수
+world.professions,plumber,배관공
+world.professions,electrician,전기 기사
+world.professions,mechanic,정비사
+world.professions,cook,요리사
+world.professions,shopkeeper,가게 주인
+world.professions,accountant,회계사
+world.professions,programmer,프로그래머
+world.professions,writer,작가
+world.professions,artist,예술가
+world.professions,scientist,과학자
+world.professions,pharmacist,약사
+world.workplace_tools,computer desk,컴퓨터 책상
+world.workplace_tools,stapler,스테이플러
+world.workplace_tools,scissors,가위
+world.workplace_tools,ruler,자
+world.workplace_tools,pencil,연필
+world.workplace_tools,eraser,지우개
+world.workplace_tools,marker,마커
+world.workplace_tools,notepad,메모장
+world.workplace_tools,calculator,계산기
+world.workplace_tools,whiteboard,화이트보드
+world.workplace_tools,projector,프로젝터
+world.workplace_tools,photocopier,복사기
+world.workplace_tools,paper clip,클립
+world.workplace_tools,helmet,헬멧
+world.workplace_tools,gloves,장갑
+world.workplace_tools,safety glasses,보호 안경
+world.workplace_tools,uniform,제복
+world.workplace_tools,badge,이름표
+world.workplace_tools,forklift,지게차
+world.workplace_tools,crane,기중기
+world.workplace_tools,bulldozer,불도저
+world.workplace_tools,wheelbarrow,손수레
+world.workplace_tools,workbench,작업대
+world.safety,danger,위험
+world.safety,safe,안전한
+world.safety,careful,조심하다
+world.safety,fire,불
+world.safety,fire extinguisher,소화기
+world.safety,emergency exit,비상구
+world.safety,help,긴급 도움
+world.safety,police,경찰
+world.safety,warning,경고
+world.safety,alarm,경보
+world.safety,first aid kit,구급상자
+world.safety,seat belt safety,자동차 안전벨트
+world.safety,helmet safety,안전모
+world.safety,crosswalk,횡단보도
+world.safety,traffic light,신호등
+world.safety,red light,빨간불
+world.safety,green light,초록불
+world.safety,speed limit,제한 속도
+world.safety,accident,사고
+world.safety,lost,길을 잃은
+world.safety,slippery,미끄러운
+world.safety,do not touch,만지지 마시오
+world.safety,no entry,출입 금지
+world.safety,careful driving,안전 운전
+world.directions,left,왼쪽
+world.directions,right,오른쪽
+world.directions,straight,곧장
+world.directions,up,위쪽
+world.directions,down,아래쪽
+world.directions,here,이곳
+world.directions,there,저곳
+world.directions,far,먼
+world.directions,near,가까운
+world.directions,corner,모퉁이
+world.directions,intersection,교차로
+world.directions,turn left,좌회전하다
+world.directions,turn right,우회전하다
+world.directions,go straight,직진하다
+world.directions,opposite,맞은편
+world.directions,beside,곁
+world.directions,middle,가운데
+world.directions,where is,어디에 있어요
+world.directions,distance,거리감
+world.directions,address,집 주소
+world.directions,road sign,도로 표지판
+world.directions,map reading,지도 보기
+world.directions,lost way,길을 잃다
+world.directions,route,경로
+world.shapes_sizes,round,둥근
+world.shapes_sizes,square shape,네모난 모양
+world.shapes_sizes,triangle shape,세모난 모양
+world.shapes_sizes,oval,타원형
+world.shapes_sizes,star shape,별 모양
+world.shapes_sizes,straight line,직선
+world.shapes_sizes,curve,곡선
+world.shapes_sizes,big,큰
+world.shapes_sizes,small,작은
+world.shapes_sizes,huge,거대한
+world.shapes_sizes,tiny,아주 작은
+world.shapes_sizes,wide,넓은
+world.shapes_sizes,narrow,좁은
+world.shapes_sizes,long,긴
+world.shapes_sizes,thick,두꺼운
+world.shapes_sizes,thin layer,얇은
+world.shapes_sizes,flat,평평한
+world.shapes_sizes,deep hole,깊은 구덩이
+world.shapes_sizes,pattern,무늬
+world.shapes_sizes,striped,줄무늬의
+world.shapes_sizes,dotted,점무늬의
+world.shapes_sizes,size,물건의 크기
+world.shapes_sizes,shape,모양
+world.shapes_sizes,corner point,꼭짓점
+world.materials,wood,나무 재료
+world.materials,metal,금속
+world.materials,iron metal,철
+world.materials,steel,강철
+world.materials,gold,금
+world.materials,silver,은
+world.materials,copper,구리
+world.materials,aluminum,알루미늄
+world.materials,glass material,유리 재료
+world.materials,plastic material,플라스틱 재료
+world.materials,rubber,고무
+world.materials,leather,가죽
+world.materials,cotton fabric,면직물
+world.materials,wool,양모
+world.materials,silk,비단
+world.materials,paper material,종이 재료
+world.materials,cardboard,판지
+world.materials,stone,돌
+world.materials,brick,벽돌
+world.materials,cement,시멘트
+world.materials,clay,점토
+world.materials,concrete,콘크리트
+world.materials,marble,대리석
+world.materials,ceramic,도자기
+world.wild_animals,lion,사자
+world.wild_animals,tiger,호랑이
+world.wild_animals,elephant,코끼리
+world.wild_animals,bear,곰
+world.wild_animals,wolf,늑대
+world.wild_animals,fox,여우
+world.wild_animals,deer,사슴
+world.wild_animals,monkey,원숭이
+world.wild_animals,giraffe,기린
+world.wild_animals,zebra,얼룩말
+world.wild_animals,camel,낙타
+world.wild_animals,leopard,표범
+world.wild_animals,rhinoceros,코뿔소
+world.wild_animals,hippopotamus,하마
+world.wild_animals,crocodile,악어
+world.wild_animals,snake,뱀
+world.wild_animals,turtle,거북이
+world.wild_animals,rabbit,토끼
+world.wild_animals,squirrel,다람쥐
+world.wild_animals,jackal,자칼
+world.wild_animals,kangaroo,캥거루
+world.wild_animals,panda,판다
+world.wild_animals,gazelle,가젤
+world.farm_pets,cat,고양이
+world.farm_pets,dog,개
+world.farm_pets,horse,말
+world.farm_pets,donkey,당나귀
+world.farm_pets,cow farm,농장의 소
+world.farm_pets,buffalo,물소
+world.farm_pets,goat farm,농장의 염소
+world.farm_pets,sheep farm,농장의 양
+world.farm_pets,rooster,수탉
+world.farm_pets,duck,오리
+world.farm_pets,goose,거위
+world.farm_pets,pigeon,비둘기
+world.farm_pets,parrot,앵무새
+world.farm_pets,fish pet,관상어
+world.farm_pets,hamster,햄스터
+world.farm_pets,kitten,새끼 고양이
+world.farm_pets,puppy,강아지
+world.farm_pets,calf,송아지
+world.farm_pets,lamb animal,새끼 양
+world.farm_pets,pet food,반려동물 사료
+world.farm_pets,pet,반려동물
+world.farm_pets,cage,우리
+world.farm_pets,leash,목줄
+world.birds_insects,bird,새
+world.birds_insects,eagle,독수리
+world.birds_insects,owl,올빼미
+world.birds_insects,sparrow,참새
+world.birds_insects,crow,까마귀
+world.birds_insects,falcon,매
+world.birds_insects,peacock,공작
+world.birds_insects,swan,백조
+world.birds_insects,ostrich,타조
+world.birds_insects,penguin,펭귄
+world.birds_insects,bee,꿀벌
+world.birds_insects,butterfly,나비
+world.birds_insects,ant,개미
+world.birds_insects,fly,파리
+world.birds_insects,mosquito,모기
+world.birds_insects,spider,거미
+world.birds_insects,beetle,딱정벌레
+world.birds_insects,grasshopper,메뚜기
+world.birds_insects,dragonfly,잠자리
+world.birds_insects,ladybug,무당벌레
+world.birds_insects,wing,날개
+world.birds_insects,nest,둥지
+world.birds_insects,feather,깃털
+world.birds_insects,beehive,벌집
+world.sea_life,fish,물고기
+world.sea_life,whale,고래
+world.sea_life,dolphin,돌고래
+world.sea_life,shark,상어
+world.sea_life,octopus,문어
+world.sea_life,jellyfish,해파리
+world.sea_life,starfish,불가사리
+world.sea_life,seahorse,해마
+world.sea_life,crab animal,바닷게
+world.sea_life,lobster,바닷가재
+world.sea_life,seal,물범
+world.sea_life,turtle sea,바다거북
+world.sea_life,clam,조개
+world.sea_life,seaweed,해초
+world.sea_life,fin,지느러미
+world.sea_life,scales,비늘
+world.sea_life,gills,아가미
+world.sea_life,school of fish,물고기 떼
+life.body_health,skin,피부
+life.body_health,lip,입술
+life.body_health,forehead,이마
+life.body_health,eyebrow,눈썹
+life.body_health,eyelash,속눈썹
+life.body_health,palm,손바닥
+life.body_health,fist,주먹
+life.body_health,thumb,엄지
+life.body_health,nail,손톱
+life.body_health,wrist,손목
+life.body_health,ankle,발목
+life.body_health,toe,발가락
+life.body_health,waist,허리
+life.body_health,throat,목구멍
+life.body_health,lung,폐
+life.body_health,kidney,콩팥
+life.body_health,spine,척추
+life.body_health,vein,정맥
+life.body_health,tear,눈물
+life.body_health,voice,목소리
+life.relationships,man,남자
+life.relationships,woman,여자
+life.relationships,boy,소년
+life.relationships,girl,소녀
+life.relationships,baby,아기
+life.relationships,child,아이
+life.relationships,adult,어른
+life.relationships,elder,노인
+life.relationships,people,사람들
+life.relationships,person,사람
+life.relationships,family,가족
+life.relationships,parents,부모
+life.relationships,brother-in-law,매형
+life.relationships,orphan,고아
+life.relationships,widow,과부
+life.relationships,leader,지도자
+life.relationships,member,구성원
+life.relationships,group,모임
+life.relationships,crowd,군중
+life.relationships,pair of friends,친구 한 쌍
+study.verbs_daily,give,주다
+study.verbs_daily,take,가지다
+study.verbs_daily,make,만들다
+study.verbs_daily,say,말하다
+study.verbs_daily,tell,이야기하다
+study.verbs_daily,sit,앉다
+study.verbs_daily,stand,서다
+study.verbs_daily,live,살다
+study.verbs_daily,find,찾다
+study.verbs_daily,lose,잃다
+study.verbs_daily,keep,간직하다
+study.verbs_daily,bring,가져오다
+study.verbs_daily,show,보여 주다
+study.verbs_daily,call,부르다
+study.verbs_daily,try,시도하다
+study.verbs_daily,use,사용하다
+study.verbs_daily,change,바꾸다
+study.verbs_daily,build,짓다
+study.verbs_daily,break,부수다
+study.verbs_daily,fix,고치다
+study.verbs_daily,cut,자르다
+study.verbs_daily,wash,씻다
+study.verbs_daily,cook meal,식사를 준비하다
+study.verbs_daily,eat,먹다
+study.verbs_daily,drink,마시다
+study.verbs_daily,sleep,자다
+study.verbs_daily,wake up,일어나다
+study.verbs_daily,wear,입다
+study.verbs_daily,open,열다
+study.verbs_daily,close,닫다
+study.verbs_daily,buy,쇼핑하다
+study.verbs_daily,pay for,값을 치르다
+study.verbs_daily,meet,만나다
+study.verbs_daily,visit,방문하다
+study.verbs_daily,invite,초대하다
+study.verbs_daily,thank,감사하다
+study.verbs_daily,love,사랑하다
+study.verbs_daily,smile,미소 짓다
+study.verbs_daily,cry,울다
+study.verbs_daily,shout,소리치다
+study.verbs_daily,whisper,속삭이다
+study.verbs_daily,teach,가르치다
+study.verbs_daily,count,세다
+study.verbs_daily,draw,그림을 그리다
+study.verbs_daily,sweep,쓸다
+study.verbs_daily,pray,예배하다
+study.verbs_daily,rest,쉬다
+study.verbs_daily,born,태어난
+study.verbs_daily,grow up,자라나다
+study.verbs_daily,die,돌아가시다
+life.produce,grape,포도
+life.produce,apple,사과
+life.produce,banana,바나나
+life.produce,mango,망고
+life.produce,watermelon,수박
+life.produce,melon,멜론
+life.produce,pear,배
+life.produce,peach,복숭아
+life.produce,plum,자두
+life.produce,fig,무화과
+life.produce,pomegranate,석류
+life.produce,strawberry,딸기
+life.produce,guava,구아바
+life.produce,papaya,파파야
+life.produce,tomato,토마토
+life.produce,potato,감자
+life.produce,eggplant,가지
+life.produce,cauliflower,콜리플라워
+life.produce,cabbage,양배추
+life.produce,peas,완두콩
+life.produce,beans,콩
+life.produce,okra,오크라
+life.produce,radish,무
+life.produce,beetroot,비트
+life.produce,pumpkin,호박
+life.produce,lettuce,상추
+life.produce,coriander,고수
+life.produce,parsley,파슬리
+life.produce,mint,박하
+life.produce,green chili,청고추
+life.spices_grains,oil,기름
+life.spices_grains,salt,소금
+life.spices_grains,black pepper,후추
+life.spices_grains,cumin,쿠민
+life.spices_grains,turmeric,강황
+life.spices_grains,cinnamon,계피
+life.spices_grains,cardamom,카르다몸
+life.spices_grains,clove,정향
+life.spices_grains,vinegar,식초
+life.spices_grains,lentils,렌틸콩
+life.spices_grains,chickpeas,병아리콩
+life.spices_grains,oats,귀리
+life.spices_grains,semolina,세몰리나
+life.spices_grains,yeast,효모
+life.spices_grains,baking powder,베이킹파우더
+life.spices_grains,sesame,참깨
+life.spices_grains,saffron spice,사프란
+life.spices_grains,ginger root,생강
+life.spices_grains,garlic clove,마늘 쪽
+life.spices_grains,cooking oil,식용유
+life.clothing,shirt,셔츠
+life.clothing,trousers,바지
+life.clothing,dress,원피스
+life.clothing,skirt,치마
+life.clothing,coat,외투
+life.clothing,sweater,스웨터
+life.clothing,belt,허리띠
+life.clothing,socks,양말
+life.clothing,shoes,신발
+life.clothing,sandals,샌들
+life.clothing,boots,장화
+life.clothing,pocket,주머니
+life.clothing,button,단추
+life.clothing,zipper,지퍼
+life.clothing,sleeve,소매
+life.clothing,collar,옷깃
+life.clothing,pajamas,잠옷
+life.clothing,traditional dress,전통 의상
+life.clothing,headscarf,머리 스카프
+life.clothing,turban,터번
+life.clothing,cap,야구 모자
+life.clothing,raincoat,비옷
+life.clothing,gloves clothing,겨울 장갑
+life.clothing,umbrella,우산
+life.clothing,uniform clothing,작업복
+home.furniture,sofa bed,소파 침대
+home.furniture,bunk bed,이층 침대
+home.furniture,dressing table,화장대
+home.furniture,wall shelf,벽 선반
+home.furniture,office chair,사무용 의자
+home.furniture,folding chair,접이식 의자
+home.furniture,chest,궤
+home.furniture,screen divider,칸막이
+home.house_rooms,dining room,식당방
+home.house_rooms,children's room,아이 방
+home.house_rooms,prayer room,기도실
+home.house_rooms,terrace,테라스 공간
+home.house_rooms,porch,현관 앞
+home.house_rooms,courtyard,안뜰
+home.house_rooms,pantry,식품 저장실
+home.house_rooms,stairs,계단 턱
+home.house_rooms,chimney,굴뚝
+home.house_rooms,fence,울타리
+home.tools_repair,paint,페인트
+home.tools_repair,paint roller,페인트 롤러
+home.tools_repair,wire,철사
+home.tools_repair,pipe,관
+home.tools_repair,tap,수도꼭지
+home.tools_repair,leak,누수
+home.tools_repair,crack,갈라진 틈
+home.tools_repair,hole,구멍
+home.tools_repair,tool,도구
+home.tools_repair,measure,재다
+home.tools_repair,tighten,조이다
+home.tools_repair,loosen,풀다
+home.tools_repair,paint wall,벽을 칠하다
+home.electronics,earphones,이어폰
+home.electronics,microphone,마이크
+home.electronics,webcam,웹캠
+home.electronics,hard drive,하드 디스크
+home.electronics,wifi,와이파이
+home.electronics,bluetooth,블루투스
+home.electronics,touch screen,터치스크린
+home.electronics,fan,선풍기
+home.electronics,air conditioner,에어컨
+home.electronics,heater,난방기
+home.electronics,refrigerator,냉장고
+home.electronics,microwave,전자레인지
+home.electronics,vacuum cleaner,청소기
+home.electronics,water heater,온수기
+home.electronics,electric kettle,전기 주전자
+home.electronics,remote battery,리모컨 건전지
+home.electronics,power cut,정전
+home.electronics,turn on,전원을 켜다
+home.electronics,turn off,전원을 끄다
+home.electronics,charge,충전하다
+home.electronics,plug in,플러그를 꽂다
+life.drinks,cup of tea,차 한 잔
+life.drinks,cup of water,물 한 잔
+life.drinks,glass,유리컵
+life.drinks,bottle,병
+life.drinks,jug,물주전자
+life.drinks,straw,빨대
+life.drinks,sugar in tea,차에 넣는 설탕
+life.drinks,black tea,홍차
+life.drinks,spiced tea,향신료 차
+life.drinks,sweet drink,단 음료
+life.drinks,sip,한 모금
+life.drinks,quench thirst,갈증을 풀다
+life.drinks,pour water,물을 따르다
+life.drinks,boiled water,끓인 물
+life.dairy_bakery,paneer,파니르
+life.dairy_bakery,naan,난
+life.dairy_bakery,roti,로티
+life.dairy_bakery,paratha,파라타
+life.dairy_bakery,sandwich,샌드위치
+life.dairy_bakery,pizza,피자
+life.dairy_bakery,cereal,시리얼
+life.dairy_bakery,omelette,오믈렛
+life.dairy_bakery,boiled egg,삶은 달걀
+life.dairy_bakery,fried egg,달걀 프라이
+life.dairy_bakery,whipped cream,휘핑크림
+life.dairy_bakery,loaf,빵 한 덩이
+life.dairy_bakery,crumb,빵 부스러기
+life.dairy_bakery,crust,빵 껍질
+life.meat_fish,rice and chicken,닭고기 밥
+life.meat_fish,fish curry,생선 카레
+life.meat_fish,chicken breast,닭 가슴살
+life.meat_fish,goat meat,염소 고기
+life.meat_fish,sausage,소시지
+life.meat_fish,fresh meat,생고기
+life.meat_fish,fishing net,어망
+life.meat_fish,fishbone,생선 가시
+life.meat_fish,egg,재료로 쓰는 달걀
+life.restaurant,waitress,여종업원
+life.restaurant,buffet,뷔페
+life.restaurant,fast food,패스트푸드
+life.restaurant,café,카페
+life.restaurant,canteen,구내식당
+life.restaurant,sweet dish,단 음식
+life.restaurant,spicy food,매운 음식
+life.restaurant,not spicy,맵지 않은
+life.restaurant,water please,물 주세요
+life.restaurant,the bill please,계산해 주세요
+life.restaurant,enjoy your meal,맛있게 드세요
+life.restaurant,I am vegetarian,저는 채식주의자예요
+life.restaurant,salt shaker,소금통
+life.restaurant,tray,쟁반
+life.personal_care,shaving,면도
+life.personal_care,brushing teeth,양치질
+life.personal_care,washing hair,머리 감기
+life.personal_care,trimming nails,손톱 깎기
+life.personal_care,combing hair,머리 빗기
+life.personal_care,ablution,예배 전 씻기
+life.personal_care,bathroom mirror,화장실 거울
+life.personal_care,bath towel,목욕 수건
+life.personal_care,hair dryer,헤어드라이어
+life.personal_care,cream,크림 화장품
+life.personal_care,henna,헤나 염료
+life.personal_care,kohl,콜 아이라인
+life.personal_care,oil massage,오일 마사지
+life.medical,sick,아픈
+life.medical,sore throat,인후통
+life.medical,runny nose,콧물
+life.medical,sneeze,재채기하다
+life.medical,dizzy,어지러운
+life.medical,vomit,토하다
+life.medical,diarrhea,설사
+life.medical,rash,발진
+life.medical,swelling,부기
+life.medical,X-ray,엑스레이
+life.medical,vaccination,예방 접종
+life.medical,eye drops,안약
+life.medical,cough syrup,기침 시럽
+life.medical,painkiller,진통제
+life.medical,ointment,연고
+life.medical,wheelchair,휠체어
+life.medical,crutches,목발
+life.medical,health,건강
+life.medical,rest,휴식
+life.shopping,bargain,흥정하다
+life.shopping,sale,할인 판매
+life.shopping,brand,상표
+life.shopping,label,상표 라벨
+life.shopping,fresh,신선한
+life.shopping,packet,포장 꾸러미
+life.shopping,weigh,무게를 달다
+life.shopping,scale shop,가게 저울
+life.shopping,try on,입어 보다
+life.shopping,fitting room,탈의실
+life.shopping,return,반품하다
+life.shopping,refund,환불
+life.shopping,online shopping,온라인 쇼핑
+life.shopping,delivery,배달
+life.shopping,order online,온라인으로 주문하다
+life.shopping,shopping mall,쇼핑몰
+life.shopping,grocery store,식료품점
+life.hobbies,reading books,책 읽기
+life.hobbies,painting pictures,그림 그리기 활동
+life.hobbies,taking photos,사진 찍기
+life.hobbies,growing plants,식물 기르기
+life.hobbies,bird watching,새 관찰
+life.hobbies,walking in the park,공원 산책
+life.hobbies,board game,보드게임
+life.hobbies,carrom,캐롬
+life.hobbies,ludo,루도
+life.hobbies,jigsaw,조각 퍼즐
+life.hobbies,embroidery,자수
+life.hobbies,pottery,도예
+life.hobbies,woodwork,목공예
+life.hobbies,storytelling,이야기 들려주기
+life.hobbies,learning languages,언어 배우기
+life.hobbies,memorizing,암기하기
+life.hobbies,exploring,탐험
