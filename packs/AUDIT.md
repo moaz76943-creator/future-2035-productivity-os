@@ -115,7 +115,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | is | 2490 | 0 | 3 | life.family_traits.uncle: duplicate of life.family_traits.cousin |
 | tr | 4162 | 0 | 3 | study.prepositions.from: punctuation at the edge |
 | da | 2487 | 0 | 2 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
-| en | 4998 | 0 | 2 | v_en_00867: punctuation at the edge |
+| en | 5005 | 0 | 2 | v_en_00867: punctuation at the edge |
 | kn | 2436 | 0 | 2 | life.family_traits.polite: duplicate of life.family_traits.humble |
 | ne | 2484 | 0 | 2 | study.polite_phrases.could_you_help_me: punctuation at the edge |
 | pl | 6828 | 0 | 2 | v_pl_04300: longer than 48 characters |
