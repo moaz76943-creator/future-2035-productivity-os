@@ -95,6 +95,10 @@ def normalize(text, code, script='Latn'):
     return re.sub(r'\s+', ' ', t).strip()
 
 
+REDUPLICATING = {'vi', 'id', 'ms', 'fil', 'tl', 'sw', 'th', 'km', 'my', 'lo', 'jv', 'su', 'ceb', 'hi', 'ur', 'bn',
+                 'pa', 'gu', 'mr', 'ne', 'ta', 'te', 'kn', 'ml', 'si', 'fa', 'tr', 'ja', 'ko', 'zh', 'zh_Hant'}
+
+
 def word_problems(word, code, script, trusted=False):
     """(errors, warnings) for one word. Errors are certain defects (the word is quarantined and
     redone); warnings are only reported. `trusted` = the user's own list word (long phrases and
@@ -106,7 +110,11 @@ def word_problems(word, code, script, trusted=False):
     if not w.strip():
         errors.append('empty')
     tokens = w.lower().split()
-    if any(a == b and len(a) > 1 for a, b in zip(tokens, tokens[1:])) or any(tokens.count(t) >= 3 for t in set(tokens)):
+    # reduplication is a normal word-building device in many languages (vi chuồn chuồn, id laba-laba as
+    # 'laba laba', hi धीरे धीरे, ...): exactly two identical tokens pass there; anything longer is degenerate
+    redup_ok = code in REDUPLICATING and len(tokens) == 2 and tokens[0] == tokens[1]
+    if not redup_ok and any(a == b and len(a) > 1 for a, b in zip(tokens, tokens[1:])) \
+            or any(tokens.count(t) >= 3 for t in set(tokens)):
         errors.append('repeated word (degenerate text)')
     if len(w) > 48:
         (warns if trusted else errors).append('longer than 48 characters')

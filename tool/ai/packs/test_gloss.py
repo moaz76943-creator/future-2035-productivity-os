@@ -213,6 +213,12 @@ class AuditTests(unittest.TestCase):
         self.assertEqual(quality.normalize('a\u200cb', 'de', 'Latn'), 'ab')
         self.assertEqual(quality.normalize('كتاب', 'ar', 'Arab'), 'كتاب')                       # Arabic keeps its letters
 
+    def test_reduplication_is_allowed_only_in_reduplicating_languages(self):
+        self.assertEqual(quality.word_problems('chuồn chuồn', 'vi', 'Latn')[0], [])
+        self.assertEqual(quality.word_problems('luôn luôn', 'vi', 'Latn')[0], [])
+        self.assertIn('repeated word (degenerate text)', quality.word_problems('chuồn chuồn chuồn', 'vi', 'Latn')[0])
+        self.assertIn('repeated word (degenerate text)', quality.word_problems('новый новый', 'ru', 'Cyrl')[0])
+
     def test_word_problems(self):
         e, _ = quality.word_problems('новый новый новый', 'ru', 'Cyrl')
         self.assertIn('repeated word (degenerate text)', e)
