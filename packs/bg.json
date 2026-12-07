@@ -225,10 +225,12 @@
   "home.garden_clean.bg_0756_a1": "سلة مهملات صغيرة",
   "home.garden_clean.bg_0788_a2": "قماش تنظيف جاف",
   "home.garden_clean.bg_0789_a2": "مسحوق غسيل",
+  "home.garden_clean.bg_0790_a2": "إناء طيني",
   "home.garden_clean.bg_0792_a2": "نظيف تماما",
   "home.garden_clean.bg_0823_b1": "مجرفة قمامة",
   "home.garden_clean.bg_0824_b1": "كيس قمامة كبير",
   "home.garden_clean.bg_0825_b1": "إسفنجة تنظيف",
+  "home.garden_clean.bg_0826_b1": "علبة الري",
   "home.garden_clean.bg_0827_b1": "مجرفة حديقة",
   "home.garden_clean.bg_1450_a1": "شجرة فاكهة",
   "home.garden_clean.bg_1522_a2": "مجرفة يد صغيرة",
@@ -236,6 +238,7 @@
   "home.garden_clean.bg_1524_a2": "سياج حديقة خشبي",
   "home.garden_clean.bg_1525_a2": "قفازات مطاطية واقية",
   "home.garden_clean.bg_1526_a2": "عشب أخضر مقصوص",
+  "home.garden_clean.bg_1527_a2": "نبات زينة",
   "home.garden_clean.broom": "مكنسة يدوية",
   "home.garden_clean.bucket": "دلو",
   "home.garden_clean.compost": "سماد طبيعي",
@@ -260,6 +263,7 @@
   "home.kitchen.bg_0728_a1": "زاوية المطبخ",
   "home.kitchen.bg_0729_a1": "طبق عميق",
   "home.kitchen.bg_0730_a1": "كوب زجاجي",
+  "home.kitchen.bg_0731_a1": "ملعقة صغيرة",
   "home.kitchen.bg_0732_a1": "ملعقة كبيرة",
   "home.kitchen.bg_0763_a2": "سكين خبز",
   "home.kitchen.bg_0764_a2": "قدر طهي",
@@ -275,6 +279,7 @@
   "home.kitchen.bg_1467_a2": "مبشرة جبن",
   "home.kitchen.bg_1468_a2": "مغرفة حساء",
   "home.kitchen.bg_1469_a2": "مفرش طاولة كتاني",
+  "home.kitchen.bg_1470_a2": "حاوية طعام",
   "home.kitchen.bg_1471_a2": "سلة فواكه منسوجة",
   "home.kitchen.bg_1472_a2": "قالب كيك معدني",
   "home.kitchen.bowl": "وعاء عميق",
@@ -328,6 +333,8 @@
   "home.living.bg_1501_a2": "غرفة بسقف عالٍ",
   "home.living.bg_1502_a2": "أرضية خشبية دافئة",
   "home.living.bg_1503_a2": "أثاث منفصل",
+  "home.living.bg_1504_a2": "وسادة أريكة زخرفية",
+  "home.living.bg_1505_a2": "ستارة القاعة",
   "home.living.carpet": "سجادة",
   "home.living.chair": "كرسي",
   "home.living.door": "باب",
@@ -347,6 +354,7 @@
   "life.body_health.bg_0881_a1": "عين اليمنى",
   "life.body_health.bg_0882_a1": "أذن اليسرى",
   "life.body_health.bg_0883_a1": "طرف الأنف",
+  "life.body_health.bg_0884_a1": "تجويف الفم",
   "life.body_health.bg_0885_a1": "راحة اليد",
   "life.body_health.bg_0887_a1": "نبض",
   "life.body_health.bg_0888_a1": "سن أمامي",
@@ -356,6 +364,8 @@
   "life.body_health.bg_0955_a2": "عضلة الرقبة",
   "life.body_health.bg_0956_a2": "لوح الكتف",
   "life.body_health.bg_0957_a2": "إصبع السبابة",
+  "life.body_health.bg_0959_a2": "مفصل الركبة",
+  "life.body_health.bg_0960_a2": "أسفل الظهر",
   "life.body_health.bg_0961_a2": "جهاز هضمي",
   "life.body_health.bg_0962_a2": "حبة دواء",
   "life.body_health.bg_0963_a2": "طبيب عام",
@@ -377,6 +387,7 @@
   "life.body_health.bg_6043_a2": "عضلة الرقبة",
   "life.body_health.bg_6044_a2": "لوح الكتف",
   "life.body_health.bg_6045_a2": "إصبع السبابة",
+  "life.body_health.bg_6047_a2": "مفصل الركبة",
   "life.body_health.bg_6049_a2": "جهاز هضمي",
   "life.body_health.bg_6050_a2": "حبة دواء",
   "life.body_health.bg_6051_a2": "طبيب عام",
@@ -435,6 +446,7 @@
   "life.clothing.bg_0946_a2": "حقيبة كتف",
   "life.clothing.bg_0947_a2": "نظارة شمسية",
   "life.clothing.bg_0948_a2": "نعل قطني",
+  "life.clothing.bg_0949_a2": "حذاء طويل",
   "life.clothing.bg_0950_a2": "بيجامة مريحة",
   "life.clothing.bg_0951_a2": "ربطة عنق حرير",
   "life.clothing.bg_1641_a1": "سترة دافئة ناعمة",
@@ -448,14 +460,22 @@
   "life.clothing.bg_5960_a1": "جاكيت انتقالي خفيف",
   "life.clothing.bg_5961_a1": "قبعة صوفية دافئة",
   "life.clothing.bg_5962_a1": "فستان صيفي خفيف",
+  "life.clothing.bg_5964_a1": "قميص رياضي",
+  "life.clothing.bg_5965_a1": "ملابس يومية",
   "life.clothing.bg_5966_a1": "سترة دافئة ناعمة",
   "life.clothing.bg_5967_a1": "قميص فضفاض خفيف",
   "life.clothing.bg_6030_a2": "سترة صوف سميكة",
   "life.clothing.bg_6031_a2": "وشاح صوف ناعم",
   "life.clothing.bg_6032_a2": "قفازات شتوية دافئة",
+  "life.clothing.bg_6033_a2": "حزام جلدي",
+  "life.clothing.bg_6034_a2": "حقيبة كتف",
+  "life.clothing.bg_6035_a2": "نظارات شمسية",
   "life.clothing.bg_6036_a2": "نعال قطنية منزلية",
+  "life.clothing.bg_6037_a2": "أحذية شتوية",
   "life.clothing.bg_6038_a2": "بيجامة منزلية فضفاضة",
+  "life.clothing.bg_6039_a2": "ربطة عنق",
   "life.clothing.bg_6040_a2": "أحذية جري خفيفة",
+  "life.clothing.bg_6041_a2": "سترة جلدية",
   "life.clothing.boots": "حذاء طويل",
   "life.clothing.coat": "معطف",
   "life.clothing.collar": "ياقة",
@@ -490,6 +510,8 @@
   "life.family_traits.bg_0901_a1": "جدة عزيزة",
   "life.family_traits.bg_0902_a1": "طفل صغير",
   "life.family_traits.bg_0903_a1": "صديق مقرب",
+  "life.family_traits.bg_0966_a2": "خال",
+  "life.family_traits.bg_0968_a2": "ابن العم",
   "life.family_traits.bg_0969_a2": "جار قريب",
   "life.family_traits.bg_0970_a2": "سعيد جدا",
   "life.family_traits.bg_0971_a2": "شخص لطيف",
@@ -501,6 +523,27 @@
   "life.family_traits.bg_1668_a1": "صديقة جيدة مخلصة",
   "life.family_traits.bg_1739_a2": "حفيدة صغيرة محبوبة",
   "life.family_traits.bg_1740_a2": "جارة جيدة لطيفة",
+  "life.family_traits.bg_5981_a1": "عائلة صغيرة",
+  "life.family_traits.bg_5982_a1": "أم محبة",
+  "life.family_traits.bg_5983_a1": "أب حكيم",
+  "life.family_traits.bg_5984_a1": "الأخ الأكبر",
+  "life.family_traits.bg_5985_a1": "الأخت الصغرى",
+  "life.family_traits.bg_5986_a1": "الابن الوحيد",
+  "life.family_traits.bg_5987_a1": "الابنة الصغيرة",
+  "life.family_traits.bg_5988_a1": "جد لطيف",
+  "life.family_traits.bg_5989_a1": "جدة",
+  "life.family_traits.bg_5991_a1": "صديق",
+  "life.family_traits.bg_5992_a1": "عائلة",
+  "life.family_traits.bg_5993_a1": "صديقة",
+  "life.family_traits.bg_6057_a2": "جار",
+  "life.family_traits.bg_6058_a2": "سعيد",
+  "life.family_traits.bg_6059_a2": "مهذب",
+  "life.family_traits.bg_6060_a2": "طالب",
+  "life.family_traits.bg_6061_a2": "مجتهد",
+  "life.family_traits.bg_6062_a2": "حفيد",
+  "life.family_traits.bg_6063_a2": "لطيف",
+  "life.family_traits.bg_6064_a2": "حفيدة",
+  "life.family_traits.bg_6065_a2": "جارة",
   "life.family_traits.brave": "شجاع",
   "life.family_traits.brother": "أخ",
   "life.family_traits.calm": "هادئ",
@@ -536,6 +579,49 @@
   "life.food_drink.bg_0326": "لذيذ",
   "life.food_drink.bg_0841_a1": "ماء معدني",
   "life.food_drink.bg_0842_a1": "خبز طازج",
+  "life.food_drink.bg_0843_a1": "حليب",
+  "life.food_drink.bg_0844_a1": "جبن",
+  "life.food_drink.bg_0845_a1": "بيضة",
+  "life.food_drink.bg_0846_a1": "شاي",
+  "life.food_drink.bg_0847_a1": "قهوة",
+  "life.food_drink.bg_0848_a1": "لحم",
+  "life.food_drink.bg_0849_a1": "دجاج",
+  "life.food_drink.bg_0850_a1": "سمك",
+  "life.food_drink.bg_0851_a1": "شوربة",
+  "life.food_drink.bg_0918_a2": "زبدة",
+  "life.food_drink.bg_0919_a2": "زبادي",
+  "life.food_drink.bg_0920_a2": "عسل",
+  "life.food_drink.bg_0921_a2": "مربى",
+  "life.food_drink.bg_0922_a2": "زيتون",
+  "life.food_drink.bg_0923_a2": "سلطة",
+  "life.food_drink.bg_0924_a2": "معكرونة",
+  "life.food_drink.bg_0925_a2": "عصير",
+  "life.food_drink.bg_0926_a2": "إفطار",
+  "life.food_drink.bg_0927_a2": "عشاء",
+  "life.food_drink.bg_0989_b1": "غداء",
+  "life.food_drink.bg_0990_b1": "شوفان",
+  "life.food_drink.bg_1615_a1": "ماء",
+  "life.food_drink.bg_1616_a1": "خبز",
+  "life.food_drink.bg_1691_a2": "حليب",
+  "life.food_drink.bg_1692_a2": "جبن",
+  "life.food_drink.bg_5929_a1": "ماء",
+  "life.food_drink.bg_5930_a1": "خبز",
+  "life.food_drink.bg_5931_a1": "حليب",
+  "life.food_drink.bg_5932_a1": "جبن",
+  "life.food_drink.bg_5933_a1": "بيضة",
+  "life.food_drink.bg_5934_a1": "شاي",
+  "life.food_drink.bg_5935_a1": "قهوة",
+  "life.food_drink.bg_5937_a1": "دجاج",
+  "life.food_drink.bg_5939_a1": "شوربة",
+  "life.food_drink.bg_5940_a1": "ماء",
+  "life.food_drink.bg_5941_a1": "خبز",
+  "life.food_drink.bg_6006_a2": "زبدة",
+  "life.food_drink.bg_6007_a2": "زبادي",
+  "life.food_drink.bg_6008_a2": "عسل",
+  "life.food_drink.bg_6010_a2": "زيتون",
+  "life.food_drink.bg_6011_a2": "سلطة",
+  "life.food_drink.bg_6012_a2": "معكرونة",
+  "life.food_drink.bg_6013_a2": "عصير",
   "life.food_drink.biscuit": "بسكويت",
   "life.food_drink.bread": "خبز",
   "life.food_drink.breakfast": "فطور",
@@ -1764,6 +1850,11 @@
    "en": "dish sponge",
    "hi": "बर्तन का स्पंज"
   },
+  "home.garden_clean.bg_0128": {
+   "ar": "علبة الري",
+   "en": "watering can",
+   "hi": "पानी का बर्तन"
+  },
   "home.garden_clean.bg_0129": {
    "ar": "مجرفة",
    "en": "shovel",
@@ -1839,6 +1930,11 @@
    "en": "laundry detergent",
    "hi": "कपड़े धोने पाउडर"
   },
+  "home.garden_clean.bg_0790_a2": {
+   "ar": "إناء طيني",
+   "en": "clay pot",
+   "hi": "मिट्टी का घड़ा"
+  },
   "home.garden_clean.bg_0792_a2": {
    "ar": "نظيف تماما",
    "en": "completely clean",
@@ -1858,6 +1954,11 @@
    "ar": "إسفنجة تنظيف",
    "en": "cleaning sponge",
    "hi": "सफाई का स्पंज"
+  },
+  "home.garden_clean.bg_0826_b1": {
+   "ar": "علبة الري",
+   "en": "watering can",
+   "hi": "पानी का बर्तन"
   },
   "home.garden_clean.bg_0827_b1": {
    "ar": "مجرفة حديقة",
@@ -1893,6 +1994,11 @@
    "ar": "عشب أخضر مقصوص",
    "en": "mowed green grass",
    "hi": "कटी हरी घास"
+  },
+  "home.garden_clean.bg_1527_a2": {
+   "ar": "نبات زينة",
+   "en": "potted plant",
+   "hi": "गमले का पौधा"
   },
   "home.kitchen.bg_0016": {
    "ar": "سكين",
@@ -1969,6 +2075,11 @@
    "en": "glass cup",
    "hi": "कांच गिलास"
   },
+  "home.kitchen.bg_0731_a1": {
+   "ar": "ملعقة صغيرة",
+   "en": "teaspoon",
+   "hi": "छोटा चम्मच"
+  },
   "home.kitchen.bg_0732_a1": {
    "ar": "ملعقة كبيرة",
    "en": "tablespoon",
@@ -2044,6 +2155,11 @@
    "en": "linen tablecloth",
    "hi": "लिनन मेज़पोश"
   },
+  "home.kitchen.bg_1470_a2": {
+   "ar": "حاوية طعام",
+   "en": "food container",
+   "hi": "खाने का डिब्बा"
+  },
   "home.kitchen.bg_1471_a2": {
    "ar": "سلة فواكه منسوجة",
    "en": "woven fruit basket",
@@ -2078,6 +2194,11 @@
    "ar": "طاولة كونسول",
    "en": "console table",
    "hi": "कॉन्सोल टेबल"
+  },
+  "home.living.bg_0108": {
+   "ar": "مكتبة",
+   "en": "library",
+   "hi": "पुस्तकालय"
   },
   "home.living.bg_0109": {
    "ar": "رف حائط",
@@ -2128,6 +2249,11 @@
    "ar": "كاشط أحذية",
    "en": "shoe scraper",
    "hi": "जूता खुरचनी"
+  },
+  "home.living.bg_0168": {
+   "ar": "أهلاً في المنزل",
+   "en": "welcome home",
+   "hi": "घर में स्वागत"
   },
   "home.living.bg_0743_a1": {
    "ar": "غرفة معيشة",
@@ -2229,6 +2355,16 @@
    "en": "separate furniture",
    "hi": "अलग फर्नीचर"
   },
+  "home.living.bg_1504_a2": {
+   "ar": "وسادة أريكة زخرفية",
+   "en": "sofa back cushion",
+   "hi": "सजावटी पीठ तकिया"
+  },
+  "home.living.bg_1505_a2": {
+   "ar": "ستارة القاعة",
+   "en": "hall curtain",
+   "hi": "कक्ष का पर्दा"
+  },
   "life.body_health.bg_0298": {
    "ar": "طبيب",
    "en": "doctor",
@@ -2279,6 +2415,11 @@
    "en": "nose tip",
    "hi": "नाक की नोक"
   },
+  "life.body_health.bg_0884_a1": {
+   "ar": "تجويف الفم",
+   "en": "oral cavity",
+   "hi": "मुंह की गुहा"
+  },
   "life.body_health.bg_0885_a1": {
    "ar": "راحة اليد",
    "en": "palm",
@@ -2323,6 +2464,16 @@
    "ar": "إصبع السبابة",
    "en": "index finger",
    "hi": "तर्जनी"
+  },
+  "life.body_health.bg_0959_a2": {
+   "ar": "مفصل الركبة",
+   "en": "knee joint",
+   "hi": "घुटने का जोड़"
+  },
+  "life.body_health.bg_0960_a2": {
+   "ar": "أسفل الظهر",
+   "en": "lower back",
+   "hi": "निचली पीठ"
   },
   "life.body_health.bg_0961_a2": {
    "ar": "جهاز هضمي",
@@ -2429,6 +2580,11 @@
    "en": "index finger",
    "hi": "तर्जनी"
   },
+  "life.body_health.bg_6047_a2": {
+   "ar": "مفصل الركبة",
+   "en": "knee joint",
+   "hi": "घुटने का जोड़"
+  },
   "life.body_health.bg_6049_a2": {
    "ar": "جهاز هضمي",
    "en": "digestive system",
@@ -2503,6 +2659,11 @@
    "ar": "مقاس الملابس",
    "en": "clothing size",
    "hi": "कपड़े का आकार"
+  },
+  "life.clothing.bg_0344": {
+   "ar": "ارتداء الملابس",
+   "en": "get dressed",
+   "hi": "कपड़े पहनना"
   },
   "life.clothing.bg_0867_a1": {
    "ar": "قميص رسمي",
@@ -2594,6 +2755,11 @@
    "en": "cotton slipper",
    "hi": "सूती चप्पल"
   },
+  "life.clothing.bg_0949_a2": {
+   "ar": "حذاء طويل",
+   "en": "tall boot",
+   "hi": "लंबा जूता"
+  },
   "life.clothing.bg_0950_a2": {
    "ar": "بيجامة مريحة",
    "en": "comfortable pajamas",
@@ -2658,6 +2824,16 @@
    "en": "light summer dress",
    "hi": "हल्की ग्रीष्मकालीन पोशाक"
   },
+  "life.clothing.bg_5964_a1": {
+   "ar": "قميص رياضي",
+   "en": "sports shirt",
+   "hi": "खेल का कपड़ा"
+  },
+  "life.clothing.bg_5965_a1": {
+   "ar": "ملابس يومية",
+   "en": "daily clothes",
+   "hi": "रोजाना के कपड़े"
+  },
   "life.clothing.bg_5966_a1": {
    "ar": "سترة دافئة ناعمة",
    "en": "warm soft sweater",
@@ -2683,20 +2859,50 @@
    "en": "warm winter gloves",
    "hi": "गर्म शीतकालीन दस्ताने"
   },
+  "life.clothing.bg_6033_a2": {
+   "ar": "حزام جلدي",
+   "en": "leather belt",
+   "hi": "चमड़े की पट्टी"
+  },
+  "life.clothing.bg_6034_a2": {
+   "ar": "حقيبة كتف",
+   "en": "shoulder bag",
+   "hi": "कंधे का थैला"
+  },
+  "life.clothing.bg_6035_a2": {
+   "ar": "نظارات شمسية",
+   "en": "sunglasses",
+   "hi": "धूप का चश्मा"
+  },
   "life.clothing.bg_6036_a2": {
    "ar": "نعال قطنية منزلية",
    "en": "home cotton slippers",
    "hi": "घरेलू सूती चप्पलें"
+  },
+  "life.clothing.bg_6037_a2": {
+   "ar": "أحذية شتوية",
+   "en": "winter boots",
+   "hi": "सर्दी के जूते"
   },
   "life.clothing.bg_6038_a2": {
    "ar": "بيجامة منزلية فضفاضة",
    "en": "loose home pajamas",
    "hi": "ढीले घरेलू पजामा"
   },
+  "life.clothing.bg_6039_a2": {
+   "ar": "ربطة عنق",
+   "en": "necktie",
+   "hi": "गले का फीता"
+  },
   "life.clothing.bg_6040_a2": {
    "ar": "أحذية جري خفيفة",
    "en": "light running shoes",
    "hi": "हल्के रनिंग जूते"
+  },
+  "life.clothing.bg_6041_a2": {
+   "ar": "سترة جلدية",
+   "en": "leather jacket",
+   "hi": "चमड़े का परिधान"
   },
   "life.family_traits.bg_0301": {
    "ar": "ابن العم",
@@ -2778,6 +2984,16 @@
    "en": "close friend",
    "hi": "करीबी दोस्त"
   },
+  "life.family_traits.bg_0966_a2": {
+   "ar": "خال",
+   "en": "maternal uncle",
+   "hi": "मामा"
+  },
+  "life.family_traits.bg_0968_a2": {
+   "ar": "ابن العم",
+   "en": "male cousin",
+   "hi": "चचेरा भाई"
+  },
   "life.family_traits.bg_0969_a2": {
    "ar": "جار قريب",
    "en": "close neighbor",
@@ -2833,6 +3049,111 @@
    "en": "good kind neighbor",
    "hi": "अच्छी दयालु पड़ोसन"
   },
+  "life.family_traits.bg_5981_a1": {
+   "ar": "عائلة صغيرة",
+   "en": "small family",
+   "hi": "छोटा परिवार"
+  },
+  "life.family_traits.bg_5982_a1": {
+   "ar": "أم محبة",
+   "en": "loving mother",
+   "hi": "प्यारी माँ"
+  },
+  "life.family_traits.bg_5983_a1": {
+   "ar": "أب حكيم",
+   "en": "wise father",
+   "hi": "बुद्धिमान पिता"
+  },
+  "life.family_traits.bg_5984_a1": {
+   "ar": "الأخ الأكبر",
+   "en": "older brother",
+   "hi": "बड़ा भाई"
+  },
+  "life.family_traits.bg_5985_a1": {
+   "ar": "الأخت الصغرى",
+   "en": "younger sister",
+   "hi": "छोटी बहन"
+  },
+  "life.family_traits.bg_5986_a1": {
+   "ar": "الابن الوحيد",
+   "en": "only son",
+   "hi": "इकलौता बेटा"
+  },
+  "life.family_traits.bg_5987_a1": {
+   "ar": "الابنة الصغيرة",
+   "en": "young daughter",
+   "hi": "छोटी बेटी"
+  },
+  "life.family_traits.bg_5988_a1": {
+   "ar": "جد لطيف",
+   "en": "gentle grandfather",
+   "hi": "दयालु दादा"
+  },
+  "life.family_traits.bg_5989_a1": {
+   "ar": "جدة",
+   "en": "grandmother",
+   "hi": "दादी"
+  },
+  "life.family_traits.bg_5991_a1": {
+   "ar": "صديق",
+   "en": "friend",
+   "hi": "दोस्त"
+  },
+  "life.family_traits.bg_5992_a1": {
+   "ar": "عائلة",
+   "en": "family",
+   "hi": "परिवार"
+  },
+  "life.family_traits.bg_5993_a1": {
+   "ar": "صديقة",
+   "en": "friend",
+   "hi": "दोस्त"
+  },
+  "life.family_traits.bg_6057_a2": {
+   "ar": "جار",
+   "en": "neighbor",
+   "hi": "पड़ोसी"
+  },
+  "life.family_traits.bg_6058_a2": {
+   "ar": "سعيد",
+   "en": "happy",
+   "hi": "खुश"
+  },
+  "life.family_traits.bg_6059_a2": {
+   "ar": "مهذب",
+   "en": "polite",
+   "hi": "विनम्र"
+  },
+  "life.family_traits.bg_6060_a2": {
+   "ar": "طالب",
+   "en": "student",
+   "hi": "छात्र"
+  },
+  "life.family_traits.bg_6061_a2": {
+   "ar": "مجتهد",
+   "en": "hardworking",
+   "hi": "मेहनती"
+  },
+  "life.family_traits.bg_6062_a2": {
+   "ar": "حفيد",
+   "en": "grandson",
+   "hi": "पोता"
+  },
+  "life.family_traits.bg_6063_a2": {
+   "ar": "لطيف",
+   "en": "kind",
+   "hi": "दयालु"
+  },
+  "life.family_traits.bg_6064_a2": {
+   "ar": "حفيدة",
+   "en": "granddaughter",
+   "hi": "पोती"
+  },
+  "life.family_traits.bg_6065_a2": {
+   "ar": "جارة",
+   "en": "neighbor",
+   "hi": "पड़ोसन"
+  },
   "life.food_drink.bg_0198": {
    "ar": "بيضة",
    "en": "egg",
@@ -2887,6 +3208,221 @@
    "ar": "خبز طازج",
    "en": "fresh bread",
    "hi": "ताजा रोटी"
+  },
+  "life.food_drink.bg_0843_a1": {
+   "ar": "حليب",
+   "en": "milk",
+   "hi": "दूध"
+  },
+  "life.food_drink.bg_0844_a1": {
+   "ar": "جبن",
+   "en": "cheese",
+   "hi": "पनीर"
+  },
+  "life.food_drink.bg_0845_a1": {
+   "ar": "بيضة",
+   "en": "egg",
+   "hi": "अंडा"
+  },
+  "life.food_drink.bg_0846_a1": {
+   "ar": "شاي",
+   "en": "tea",
+   "hi": "चाय"
+  },
+  "life.food_drink.bg_0847_a1": {
+   "ar": "قهوة",
+   "en": "coffee",
+   "hi": "कॉफी"
+  },
+  "life.food_drink.bg_0848_a1": {
+   "ar": "لحم",
+   "en": "meat",
+   "hi": "मांस"
+  },
+  "life.food_drink.bg_0849_a1": {
+   "ar": "دجاج",
+   "en": "chicken",
+   "hi": "चिकन"
+  },
+  "life.food_drink.bg_0850_a1": {
+   "ar": "سمك",
+   "en": "fish",
+   "hi": "मछली"
+  },
+  "life.food_drink.bg_0851_a1": {
+   "ar": "شوربة",
+   "en": "soup",
+   "hi": "सूप"
+  },
+  "life.food_drink.bg_0918_a2": {
+   "ar": "زبدة",
+   "en": "butter",
+   "hi": "मक्खन"
+  },
+  "life.food_drink.bg_0919_a2": {
+   "ar": "زبادي",
+   "en": "yogurt",
+   "hi": "दही"
+  },
+  "life.food_drink.bg_0920_a2": {
+   "ar": "عسل",
+   "en": "honey",
+   "hi": "शहद"
+  },
+  "life.food_drink.bg_0921_a2": {
+   "ar": "مربى",
+   "en": "jam",
+   "hi": "जैम"
+  },
+  "life.food_drink.bg_0922_a2": {
+   "ar": "زيتون",
+   "en": "olives",
+   "hi": "जैतून"
+  },
+  "life.food_drink.bg_0923_a2": {
+   "ar": "سلطة",
+   "en": "salad",
+   "hi": "सलाद"
+  },
+  "life.food_drink.bg_0924_a2": {
+   "ar": "معكرونة",
+   "en": "pasta",
+   "hi": "पास्ता"
+  },
+  "life.food_drink.bg_0925_a2": {
+   "ar": "عصير",
+   "en": "juice",
+   "hi": "जूस"
+  },
+  "life.food_drink.bg_0926_a2": {
+   "ar": "إفطار",
+   "en": "breakfast",
+   "hi": "नाश्ता"
+  },
+  "life.food_drink.bg_0927_a2": {
+   "ar": "عشاء",
+   "en": "dinner",
+   "hi": "रात का खाना"
+  },
+  "life.food_drink.bg_0989_b1": {
+   "ar": "غداء",
+   "en": "lunch",
+   "hi": "दोपहर का खाना"
+  },
+  "life.food_drink.bg_0990_b1": {
+   "ar": "شوفان",
+   "en": "oatmeal",
+   "hi": "दलिया"
+  },
+  "life.food_drink.bg_1615_a1": {
+   "ar": "ماء",
+   "en": "water",
+   "hi": "पानी"
+  },
+  "life.food_drink.bg_1616_a1": {
+   "ar": "خبز",
+   "en": "bread",
+   "hi": "रोटी"
+  },
+  "life.food_drink.bg_1691_a2": {
+   "ar": "حليب",
+   "en": "milk",
+   "hi": "दूध"
+  },
+  "life.food_drink.bg_1692_a2": {
+   "ar": "جبن",
+   "en": "cheese",
+   "hi": "पनीर"
+  },
+  "life.food_drink.bg_5929_a1": {
+   "ar": "ماء",
+   "en": "water",
+   "hi": "पानी"
+  },
+  "life.food_drink.bg_5930_a1": {
+   "ar": "خبز",
+   "en": "bread",
+   "hi": "रोटी"
+  },
+  "life.food_drink.bg_5931_a1": {
+   "ar": "حليب",
+   "en": "milk",
+   "hi": "दूध"
+  },
+  "life.food_drink.bg_5932_a1": {
+   "ar": "جبن",
+   "en": "cheese",
+   "hi": "पनीर"
+  },
+  "life.food_drink.bg_5933_a1": {
+   "ar": "بيضة",
+   "en": "egg",
+   "hi": "अंडा"
+  },
+  "life.food_drink.bg_5934_a1": {
+   "ar": "شاي",
+   "en": "tea",
+   "hi": "चाय"
+  },
+  "life.food_drink.bg_5935_a1": {
+   "ar": "قهوة",
+   "en": "coffee",
+   "hi": "कॉफी"
+  },
+  "life.food_drink.bg_5937_a1": {
+   "ar": "دجاج",
+   "en": "chicken",
+   "hi": "चिकन"
+  },
+  "life.food_drink.bg_5939_a1": {
+   "ar": "شوربة",
+   "en": "soup",
+   "hi": "सूप"
+  },
+  "life.food_drink.bg_5940_a1": {
+   "ar": "ماء",
+   "en": "water",
+   "hi": "पानी"
+  },
+  "life.food_drink.bg_5941_a1": {
+   "ar": "خبز",
+   "en": "bread",
+   "hi": "रोटी"
+  },
+  "life.food_drink.bg_6006_a2": {
+   "ar": "زبدة",
+   "en": "butter",
+   "hi": "मक्खन"
+  },
+  "life.food_drink.bg_6007_a2": {
+   "ar": "زبادي",
+   "en": "yogurt",
+   "hi": "दही"
+  },
+  "life.food_drink.bg_6008_a2": {
+   "ar": "عسل",
+   "en": "honey",
+   "hi": "शहद"
+  },
+  "life.food_drink.bg_6010_a2": {
+   "ar": "زيتون",
+   "en": "olives",
+   "hi": "जैतून"
+  },
+  "life.food_drink.bg_6011_a2": {
+   "ar": "سلطة",
+   "en": "salad",
+   "hi": "सलाद"
+  },
+  "life.food_drink.bg_6012_a2": {
+   "ar": "معكرونة",
+   "en": "pasta",
+   "hi": "पास्ता"
+  },
+  "life.food_drink.bg_6013_a2": {
+   "ar": "عصير",
+   "en": "juice",
+   "hi": "जूस"
   }
  },
  "items": {
