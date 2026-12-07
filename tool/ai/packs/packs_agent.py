@@ -18,14 +18,19 @@ import json
 import os
 import random
 import re
+import signal
 import sys
 import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.dirname(HERE))
+import gloss  # noqa: E402
 import levels  # noqa: E402
+import promote  # noqa: E402
+import quality  # noqa: E402
 import rules  # noqa: E402
+import stats  # noqa: E402
 from router import NoModelAvailable, Router  # noqa: E402
 
 FORBIDDEN = {'he', 'iw', 'syr'}
@@ -69,14 +74,17 @@ def as_json(text):
 
 
 class Agent:
-    def __init__(self, root, src, shard, shards, minutes):
+    def __init__(self, root, src, shard, shards, minutes, only=()):
         self.root, self.src, self.shard, self.shards = root, src, shard, shards
+        self.only = [c for c in only if c]
         self.stop_at = time.time() + minutes * 60
+        self.concept_until = time.time() + minutes * 60 * 0.45  # concepts never use more than 45%
         self.catalog = {k: v for k, v in load(os.path.join(HERE, 'catalog.json'), {}).items() if k[0] != '_'}
         self.concepts_path = os.path.join(root, 'packs', 'concepts.json')
         self.concepts = load(self.concepts_path, {})
         _BY_AR.clear()
         _BY_AR.update(levels.concept_index(load(os.path.join(root, 'packs', 'ar.json'), {}).get('items')))
+        self.shared = gloss.concept_keys(self.concepts, load(os.path.join(root, 'packs', 'en.json'), {}).get('items'))
         self.router = Router(log=self.log)
         self.lines = []
         self.seeds = self.load_seeds()
@@ -125,30 +133,46 @@ class Agent:
         return sub in self.catalog.get(cat, {}).get('subs', {})
 
     def log(self, msg):
-        print(msg)
-        if msg.startswith('-'):  # the log file keeps results only (cheap to review)
-            self.lines.append(msg)
+        print(msg, flush=True)
+        # The log file keeps results ('-') and the first model failures ('  ...'), so a run
+        # that produced nothing says why (cheap to review, capped).
+        if msg.startswith('-') or (msg.startswith('  ') and len(self.lines) < 60):
+            self.lines.append(msg.rstrip())
+
+    def save_concepts(self):
+        save(self.concepts_path, self.concepts)
+
+    def pack_path(self, code):
+        return os.path.join(self.root, 'packs', f'{code}.json')
+
+    def load_pack(self, code):
+        return norm_pack(load(self.pack_path(code), {'lang': code, 'names': {}, 'items': {}}), code)
+
+    def save_pack(self, code, pack):
+        save(self.pack_path(code), pack)
 
     def time_left(self):
         return time.time() < self.stop_at
 
     def ask(self, system, prompt, avoid=None):
+        if not self.time_left():
+            raise NoModelAvailable('out of time for this run')
         text, label = self.router.ask(system, prompt, lambda t: None if as_json(t) is not None else 'not JSON',
                                       avoid=avoid)
         return as_json(text), label
 
     # ---- 1. English concepts (shard 0) ----------------------------------------------
-    def fill_concepts(self, max_branches=15):
+    def fill_concepts(self, max_branches=40):
         done = 0
         for cat, c, sub, title, key in levels.ordered_branches(self.catalog):
             have = self.concepts.setdefault(key, {})
-            if len(have) >= TARGET or done >= max_branches or not self.time_left():
+            if len(have) >= TARGET or done >= max_branches or time.time() > self.concept_until:
                 continue
             done += 1
             band = levels.band_hint(len(have), TARGET)
             prompt = (f'Topic: {c["en"]} > {title} (level: {band})\nAlready listed (do not repeat): '
                       f'{", ".join(v["en"] for v in have.values()) or "none"}\n'
-                          f'Give {min(25, TARGET - len(have))} more common words for this topic.')
+                          f'Give {min(30, TARGET - len(have))} more common words for this topic.')
             system = ('You build vocabulary lists for a language-learning app. ' + RULES +
                       ' Each item: plain English word (no article), a short note that fixes the sense, '
                       'and one emoji only for objects, food, plants, weather or places ("" for anything '
@@ -201,10 +225,22 @@ class Agent:
     def languages(self):
         langs = [x for x in load(os.path.join(self.src, 'lib', 'l10n', 'languages.json'), [])
                  if not x.get('base') and x['code'] != 'en' and x['code'].lower().split('-')[0] not in FORBIDDEN]
-        mine = [x for i, x in enumerate(langs) if i % self.shards == self.shard]
-        t1 = [x for x in mine if levels.lang_tier(x['code']) == 1 and len(norm_pack(load(os.path.join(self.root, 'packs', f"{x['code']}.json"), {}), x['code'])['items']) < levels.lang_cap(x['code'])['max_items']]
-        pool = t1 or mine
-        return sorted(pool, key=lambda x: (levels.lang_tier(x['code']), x['code'] not in self.seeds and x['code'] != 'ar', random.random()))
+        if self.only:  # explicit list: language k of the list goes to shard k % shards (never two writers)
+            mine = [x for x in langs if x['code'] in self.only and self.only.index(x['code']) % self.shards == self.shard]
+        else:
+            mine = [x for i, x in enumerate(langs) if i % self.shards == self.shard]
+
+        backlog = {}
+
+        def todo(x):  # still below its cap, or list words still without meaning bridges
+            pack = self.load_pack(x['code'])
+            backlog[x['code']] = len(gloss.targets(pack, self.shared))
+            return len(pack['items']) < levels.lang_cap(x['code'])['max_items'] or backlog[x['code']] > 0
+        pool = self.only and mine or [x for x in mine if todo(x)] or mine
+        prio = levels.priority_langs()  # hub language (Hindi) is always handled first
+        # hub first, then the languages with the most list words nobody can read yet (per 500)
+        return sorted(pool, key=lambda x: (x['code'] not in prio, -(backlog.get(x['code'], 0) // 500), levels.lang_tier(x['code']),
+                                          x['code'] not in self.seeds and x['code'] != 'ar', random.random()))
 
     def translate(self, lang, max_branches=16):
         code, name, script = lang['code'], lang['english'], lang.get('script', 'Latn')
@@ -219,7 +255,9 @@ class Agent:
                   'Follow the conventions of this language (gender, articles, formality, regional '
                   'standard) rather than English ones. Never include written pronunciation '
                   'or romanization. '
-                  'Answer JSON {"id": {"word": "..."}, ...}.')
+                  'Answer JSON {"id": {"word": "..."}, ...}.' +
+                  (f' Project rules for {name} (written in Arabic, follow them): {levels.lang_rules(code)}'
+                   if levels.lang_rules(code) else ''))
         review = (f'You are a native {name} reviewer. Flag ids whose {name} word is wrong, unnatural, a '
                   f'literal calque, a different sense than the note, misspelled, not in {script} script, '
                   f'or rude or inappropriate in any common meaning. {RULES}')
@@ -278,6 +316,14 @@ class Agent:
                 continue
             target = pack['names'] if key == 'names' else pack['items']
             kept = {k: v for k, v in draft.items() if k not in bad}
+            if key != 'names':
+                kept = quality.dedupe(kept, [w for k, w in pack['items'].items() if k.startswith(f'{key}.')])
+                fresh = {k: {'en': todo[k]['en'], 'note': todo[k]['note'], 'word': v} for k, v in kept.items()
+                         if not (todo[k].get('seed') and todo[k]['seed'][0] == v)}  # the user's own lists stay
+                kept = {k: v for k, v in kept.items() if k not in quality.backcheck(self, name, fresh, label)}
+            if quality.too_many_dropped(len(draft), len(kept)):
+                self.log(f'- {code} {key}: batch not trusted ({len(draft) - len(kept)} of {len(draft)} dropped), redone later')
+                continue
             target.update(kept)
             levels.tag_pack(pack, code)
             save(path, pack)
@@ -323,25 +369,35 @@ class Agent:
         save(os.path.join(self.root, 'packs', 'en.json'), en_pack)
 
     def run(self):
+        # `timeout` ends a run with SIGTERM: leave through `finally` so the log and the models'
+        # health are saved (before, a killed run left no trace at all).
+        signal.signal(signal.SIGTERM, lambda *_: sys.exit(0))
+        self.log(f'  shard {self.shard}/{self.shards} start, {len(self.router.providers)} providers')
         try:
             if self.shard == 0:
                 self.import_seed_concepts()
                 self.fill_concepts()
+                if time.time() < self.concept_until:
+                    promote.run(self)
                 self.english()
             langs = self.languages()
             for lang in langs:
                 if not self.time_left():
                     break
                 self.translate(lang)
+                if self.time_left():
+                    gloss.run(self, lang, self.shared)
         except NoModelAvailable:
             self.log('- every model is resting; progress so far is saved')
         finally:
+            if self.shard == 0:
+                stats.write(self.root)
             self.router.save()
             day = datetime.date.today().isoformat()
             log = os.path.join(self.root, 'packs', 'log', f'{day}-s{self.shard}.md')
             os.makedirs(os.path.dirname(log), exist_ok=True)
             with open(log, 'a', encoding='utf-8') as f:
-                f.write(f'## {datetime.datetime.utcnow():%H:%M} shard {self.shard}\n' + '\n'.join(self.lines) + '\n\n')
+                f.write(f'## {datetime.datetime.now(datetime.timezone.utc):%H:%M} shard {self.shard}\n' + '\n'.join(self.lines) + '\n\n')
 
 
 def arg(name, default):
@@ -350,4 +406,4 @@ def arg(name, default):
 
 if __name__ == '__main__':
     Agent(arg('--root', '.'), arg('--src', '.'), int(arg('--shard', '0')), int(arg('--shards', '1')),
-          float(arg('--minutes', '30'))).run()
+          float(arg('--minutes', '30')), arg('--langs', '').replace(',', ' ').split()).run()

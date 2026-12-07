@@ -30,8 +30,38 @@ def lang_tier(code):
 def lang_cap(code):
     t = str(lang_tier(code))
     d = cfg().get('tiers', {}).get(t, {'per_branch': 25, 'max_items': 625, 'max_level': 2})
+    ov = cfg().get('lang_overrides', {})
+    ov = ov.get(code) or ov.get(code.split('-')[0]) or {}
+    d = {**d, **ov}
     pb = int(os.environ.get('DF_WORDS_PER_BRANCH') or d.get('per_branch', 25))
     return {'tier': int(t), 'per_branch': max(20, pb), 'max_items': int(d.get('max_items', pb * 25)), 'max_level': int(d.get('max_level', 2))}
+
+
+_RULES = None
+
+
+def lang_rules(code, limit=1500):
+    """The project's language-specific rules (packs/language_rules.json) as one prompt line."""
+    global _RULES
+    if _RULES is None:
+        try:
+            with open(os.path.join(os.path.dirname(CFG_PATH), 'language_rules.json'), encoding='utf-8') as f:
+                _RULES = json.load(f).get('languages', {})
+        except (OSError, ValueError):
+            _RULES = {}
+    e = _RULES.get(code) or _RULES.get(code.split('-')[0]) or {}
+    text = ' '.join(str(r) for r in e.get('rules', []))
+    return text[:limit]
+
+
+def priority_langs():
+    """Languages processed first in every round (Hindi is the hub language)."""
+    return list(cfg().get('priority_langs', []))
+
+
+def pivot_langs():
+    """Languages used as meaning bridges for list words (gloss.<code>)."""
+    return list(cfg().get('pivot_langs', ['ar']))
 
 
 def max_per_branch():

@@ -26,6 +26,34 @@ class _Packs implements WordPackSource {
   }
 }
 
+/// German list pack: [withMeaning] words match the English pack's ids; the other [arabicOnly]
+/// words have their own ids and only an Arabic meaning.
+class _MixedPacks implements WordPackSource {
+  _MixedPacks({required this.withMeaning, required this.arabicOnly});
+  final int withMeaning;
+  final int arabicOnly;
+
+  @override
+  Future<WordPack> load(String code) async {
+    if (code == 'en') {
+      return WordPack(
+        names: const {},
+        items: {for (var i = 0; i < withMeaning; i++) 'home.living.w$i': 'word $i'},
+      );
+    }
+    if (code != 'de') return const WordPack(names: {}, items: {});
+    return WordPack(
+      names: const {},
+      items: {
+        for (var i = 0; i < withMeaning; i++) 'home.living.w$i': 'Wort $i',
+        for (var i = 0; i < arabicOnly; i++) 'home.living.d$i': 'Topf $i',
+      },
+      fallbackMeanings: {for (var i = 0; i < arabicOnly; i++) 'home.living.d$i': 'قدر $i'},
+      branchOrder: const ['home.living'],
+    );
+  }
+}
+
 void main() {
   test('pack file parses; bad values are ignored; codes map from tags', () {
     final p = WordPack.parse('{"names":{"a":"A","a.b":"B"},"items":{"a.b.x":"x","a.b.y":3}}');
@@ -78,6 +106,84 @@ void main() {
     );
     expect(cards!.length, 5);
     expect(cards.every((c) => c.tags == 'Home'), isTrue);
+    await closeEnv(tester, env);
+  });
+
+  Future<void> pickGerman(WidgetTester tester, TestEnv env, WordPackSource packs) async {
+    await pumpScreen(
+      tester,
+      const Scaffold(body: WordPacksSheet()),
+      env: env,
+      overrides: [wordPackSourceProvider.overrideWithValue(packs)],
+    );
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('wordPacksLanguage')));
+    await settle(tester);
+    await tester.tap(find.text('Deutsch').last);
+    await settle(tester);
+  }
+
+  testWidgets('words with only an Arabic meaning are not offered to a non-Arabic app', (
+    tester,
+  ) async {
+    final env = TestEnv();
+    await pickGerman(tester, env, _MixedPacks(withMeaning: 0, arabicOnly: 8));
+    // Nothing in the app language: a clear message, no add button, no Arabic cards.
+    expect(find.text('Words for this language are still being prepared.'), findsOneWidget);
+    expect(find.byKey(const Key('wordPacksAddAll')), findsNothing);
+    await closeEnv(tester, env);
+  });
+
+  testWidgets('only words with a meaning in the app language are added', (tester) async {
+    final env = TestEnv();
+    await pickGerman(tester, env, _MixedPacks(withMeaning: 6, arabicOnly: 9));
+    await tester.tap(find.byKey(const Key('wordPacksAddAll')));
+    await settle(tester);
+    final repo = FlashcardsRepository(env.db, env.clock);
+    final decks = await tester.runAsync(() => repo.watchDecks().first);
+    final cards = await tester.runAsync(() => repo.practiceCards(decks!.single.id));
+    expect(cards!.length, 6);
+    expect(cards.every((c) => c.back.startsWith('word ')), isTrue);
+    expect(cards.any((c) => RegExp('[\\u0600-\\u06FF]').hasMatch(c.back)), isFalse);
+    await closeEnv(tester, env);
+  });
+
+  testWidgets('the meaning (back) language can be chosen, not only the app language', (
+    tester,
+  ) async {
+    final env = TestEnv();
+    await pumpScreen(
+      tester,
+      const Scaffold(body: WordPacksSheet()),
+      env: env,
+      overrides: [wordPackSourceProvider.overrideWithValue(_Packs())],
+    );
+    await settle(tester);
+    // The app is English: its meaning language is English (shown once, on the back tile) and
+    // English is not offered as a language to learn.
+    expect(find.byKey(const Key('wordPacksBack')), findsOneWidget);
+    expect(find.text('English'), findsOneWidget);
+    await tester.tap(find.byKey(const Key('wordPacksBack')));
+    await settle(tester);
+    // While choosing, the current meaning language stays in the list, ticked.
+    expect(find.byIcon(Icons.check_circle_rounded), findsOneWidget);
+    await tester.enterText(find.byKey(const Key('wordPacksLanguage')), 'Deutsch');
+    await settle(tester);
+    await tester.tap(find.text('Deutsch').last);
+    await settle(tester);
+    // Now German is the meaning language and English can be learned.
+    await tester.enterText(find.byKey(const Key('wordPacksLanguage')), 'English');
+    await settle(tester);
+    await tester.tap(find.text('English').last);
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('wordPacksAddAll')));
+    await settle(tester);
+    final repo = FlashcardsRepository(env.db, env.clock);
+    final decks = await tester.runAsync(() => repo.watchDecks().first);
+    final cards = await tester.runAsync(() => repo.practiceCards(decks!.single.id));
+    expect(cards!.map((c) => c.front), containsAll(['sofa', 'lamp']));
+    expect(cards.any((c) => c.back.contains('das Sofa')), isTrue);
+    expect(cards.any((c) => c.back.contains('sofa')), isFalse);
     await closeEnv(tester, env);
   });
 }

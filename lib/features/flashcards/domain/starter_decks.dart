@@ -11,8 +11,11 @@ class StarterDeck {
 }
 
 /// The decks offered for the app language ([arabic] = Arabic names).
+///
+/// The everyday-words deck has Arabic meanings only, so it is offered to an Arabic app only;
+/// other languages get their meanings from the word packs ("Learn languages").
 List<StarterDeck> starterDecks({required bool arabic}) => [
-  const StarterDeck('words', 'en', 'ar', _words),
+  if (arabic) const StarterDeck('words', 'en', 'ar', _words),
   StarterDeck(
     'capitals',
     arabic ? 'ar' : 'en',

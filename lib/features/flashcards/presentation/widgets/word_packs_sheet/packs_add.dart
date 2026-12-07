@@ -19,11 +19,11 @@ extension _PacksAdd on _WordPacksSheetState {
       final cards = <ImportedCard>[];
       for (final b in plan.branches) {
         if (!mounted) return;
-        cards.addAll(_cardsFor(b, plan.packs, level: plan.level));
+        cards.addAll(_cardsFor(b, plan));
         _update(() => _doneCount++);
       }
       final repo = ref.read(flashcardsRepositoryProvider);
-      final myTag = context.language.tag;
+      final myTag = _backTag;
       if (cards.isNotEmpty) {
         final id = await repo.createDeck(
           title,
@@ -44,28 +44,20 @@ extension _PacksAdd on _WordPacksSheetState {
     }
   }
 
-  /// The cards of one branch, explained in the app language where possible.
-  List<ImportedCard> _cardsFor(String key, LoadedPacks packs, {String? level}) {
-    final (learn, mine, en) = packs;
-    final myTag = context.language.tag;
+  /// The cards of one branch, explained in the app language. A word without a meaning in
+  /// the app language is left out (see [packMeaning]), never shown in Arabic instead.
+  List<ImportedCard> _cardsFor(String key, _PackPlan plan) {
+    final (learn, mine, en) = plan.packs;
     // Topic as one tag word (tags split on spaces and commas).
-    final topic = packTopicName(context.l10n, key.split('.').first, mine, en)
-        .trim()
-        .replaceAll(RegExp(r'[,;\s]+'), '_');
-    // List packs use their own ids but share Arabic meanings: match through them.
-    final mineByAr = mine.byArabic();
-    final enByAr = en.byArabic();
-    // Arabic meanings ship inside list packs: an Arabic app uses them directly.
-    final arabicApp = packCode(myTag) == 'ar';
+    final topic = packTopicName(
+      context.l10n,
+      key.split('.').first,
+      mine,
+      en,
+    ).trim().replaceAll(RegExp(r'[,;\s]+'), '_');
     final cards = <ImportedCard>[];
-    for (final e in learn.branch(key, level: level).entries) {
-      final ar = learn.fallbackMeanings[e.key];
-      final meaning = mine.items[e.key] ??
-          mineByAr[ar] ??
-          (arabicApp ? ar : null) ??
-          en.items[e.key] ??
-          enByAr[ar] ??
-          ar;
+    for (final e in learn.branch(key, level: plan.level).entries) {
+      final meaning = plan.meaningOf(e.key);
       if (meaning == null) continue;
       final icon = en.emoji[e.key];
       final back = icon == null ? meaning : '$icon $meaning';
