@@ -1,0 +1,1812 @@
+branch,en,sw
+home.furniture,chair,kiti
+home.furniture,table,meza
+home.furniture,sofa,kochi
+home.furniture,bed,kitanda
+home.furniture,wardrobe,kabati la nguo
+home.furniture,bookshelf,rafu ya vitabu
+home.furniture,desk,dawati
+home.furniture,drawer,droo
+home.furniture,stool,stuli
+home.furniture,armchair,kiti cha mkono
+home.furniture,cabinet,kabati
+home.furniture,shelf,rafu
+home.furniture,dining table,meza ya chakula
+home.furniture,coffee table,meza ya kati
+home.furniture,mirror,kioo
+home.furniture,carpet,zulia
+home.furniture,curtain,pazia
+home.furniture,cushion,mto wa kochi
+home.furniture,bench,benchi
+home.furniture,cupboard,kabati la vyombo
+home.furniture,crib,kitanda cha mtoto
+home.furniture,hanger,mtundikio wa nguo
+home.furniture,shoe rack,rafu ya viatu
+home.furniture,nightstand,meza ya kando ya kitanda
+home.house_rooms,living room,sebule
+home.house_rooms,bedroom,chumba cha kulala
+home.house_rooms,kitchen,jiko
+home.house_rooms,bathroom,bafu
+home.house_rooms,toilet,choo
+home.house_rooms,hall,ukumbi
+home.house_rooms,balcony,roshani
+home.house_rooms,garage,gereji
+home.house_rooms,attic,chumba cha darini
+home.house_rooms,basement,chumba cha chini
+home.house_rooms,roof,paa
+home.house_rooms,corridor,ukanda
+home.house_rooms,staircase,ngazi
+home.house_rooms,yard,ua
+home.house_rooms,garden,bustani
+home.house_rooms,guest room,chumba cha wageni
+home.house_rooms,study room,chumba cha kusomea
+home.house_rooms,storeroom,stoo
+home.house_rooms,laundry room,chumba cha kufulia
+home.house_rooms,entrance,mlango wa kuingilia
+home.house_rooms,ceiling,dari
+home.house_rooms,floor,sakafu
+home.house_rooms,wall,ukuta
+home.house_rooms,window sill,kingo ya dirisha
+home.tools_repair,hammer,nyundo
+home.tools_repair,screwdriver,bisibisi
+home.tools_repair,wrench,spana
+home.tools_repair,pliers,koleo
+home.tools_repair,saw,msumeno
+home.tools_repair,drill,kitoboo
+home.tools_repair,nail,msumari
+home.tools_repair,screw,skrubu
+home.tools_repair,bolt,boliti
+home.tools_repair,nut,nati
+home.tools_repair,ladder,ngazi ya kupandia
+home.tools_repair,toolbox,sanduku la zana
+home.tools_repair,tape measure,mkanda wa kupimia
+home.tools_repair,glue,gundi
+home.tools_repair,paintbrush,brashi ya rangi
+home.tools_repair,sandpaper,karatasi ya msasa
+home.tools_repair,spirit level,kipimo cha usawa
+home.tools_repair,flashlight,tochi
+home.tools_repair,extension cord,kiendelezi cha umeme
+home.tools_repair,spanner,
+home.tools_repair,chisel,patasi
+home.tools_repair,shovel,beleshi
+home.tools_repair,rope,kamba
+home.tools_repair,repair,kutengeneza
+home.electronics,television,televisheni
+home.electronics,remote control,rimoti
+home.electronics,computer,kompyuta
+home.electronics,laptop,kompyuta mpakato
+home.electronics,tablet,kompyuta kibao
+home.electronics,mobile phone,simu ya mkononi
+home.electronics,charger,chaja
+home.electronics,battery,betri
+home.electronics,headset,vipokea sauti
+home.electronics,keyboard,kibodi
+home.electronics,computer mouse,kipanya
+home.electronics,monitor,skrini
+home.electronics,printer,kichapishi
+home.electronics,camera,kamera
+home.electronics,router,ruta
+home.electronics,cable,kebo
+home.electronics,plug,plagi
+home.electronics,socket,soketi
+home.electronics,switch,swichi
+home.electronics,power bank,benki ya nishati
+home.electronics,speaker,spika
+home.electronics,display,onyesho
+home.electronics,flash drive,kifimbo cha kumbukumbu
+home.electronics,smart watch,saa janja
+home.bedding_laundry,pillow,mto
+home.bedding_laundry,blanket,blanketi
+home.bedding_laundry,bed sheet,shuka
+home.bedding_laundry,mattress,godoro
+home.bedding_laundry,quilt,
+home.bedding_laundry,pillowcase,foronya
+home.bedding_laundry,duvet,duveti
+home.bedding_laundry,detergent,sabuni ya kufulia
+home.bedding_laundry,washing machine,mashine ya kufulia
+home.bedding_laundry,clothesline,kamba ya kuanikia nguo
+home.bedding_laundry,clothes peg,kigingi cha nguo
+home.bedding_laundry,iron,pasi
+home.bedding_laundry,ironing board,meza ya kupigia pasi
+home.bedding_laundry,laundry basket,kikapu cha nguo chafu
+home.bedding_laundry,fabric softener,kilainishi cha nguo
+home.bedding_laundry,stain,doa
+home.bedding_laundry,dryer,mashine ya kukaushia
+home.bedding_laundry,folded clothes,nguo zilizokunjwa
+home.bedding_laundry,bed cover,kifuniko cha kitanda
+home.bedding_laundry,prayer mat,mkeka wa kusalia
+home.cooking_tools,pot,sufuria
+home.cooking_tools,pan,
+home.cooking_tools,frying pan,kikaango
+home.cooking_tools,kettle,birika
+home.cooking_tools,ladle,upawa
+home.cooking_tools,spatula,mwiko
+home.cooking_tools,whisk,kipigo cha mayai
+home.cooking_tools,grater,kikuna
+home.cooking_tools,colander,chujio
+home.cooking_tools,cutting board,kibao cha kukatia
+home.cooking_tools,rolling pin,kijiti cha kukandia
+home.cooking_tools,measuring cup,kikombe cha kupimia
+home.cooking_tools,pressure cooker,sufuria ya shinikizo
+home.cooking_tools,teapot,buli la chai
+home.cooking_tools,tongs,koleo la jikoni
+home.cooking_tools,peeler,kimenya
+home.cooking_tools,baking tray,trei ya kuokea
+home.cooking_tools,lid,mfuniko
+home.cooking_tools,mortar and pestle,kinu na mchi
+home.cooking_tools,oven mitt,glavu ya jikoni
+home.cooking_tools,blender,blenda
+home.cooking_tools,strainer,kichujio
+home.cooking_tools,apron,aproni
+home.doors_windows,door,mlango
+home.doors_windows,window,dirisha
+home.doors_windows,handle,kishikio
+home.doors_windows,lock,kufuli
+home.doors_windows,key,ufunguo
+home.doors_windows,doorbell,kengele ya mlango
+home.doors_windows,hinge,bawaba
+home.doors_windows,gate,lango
+home.doors_windows,glass,kioo
+home.doors_windows,curtain rod,fimbo ya pazia
+home.doors_windows,shutter,
+home.doors_windows,doorway,njia ya mlango
+home.doors_windows,frame,fremu
+home.doors_windows,screen door,mlango wa wavu
+home.doors_windows,blinds,vipofu
+home.doors_windows,peephole,tundu la kuchungulia
+home.doors_windows,latch,komeo
+home.doors_windows,knock,kubisha hodi
+home.decor_light,lamp,taa
+home.decor_light,light bulb,balbu
+home.decor_light,chandelier,taa ya kinara
+home.decor_light,candle,mshumaa
+home.decor_light,vase,vazi
+home.decor_light,picture frame,fremu ya picha
+home.decor_light,painting,mchoro
+home.decor_light,wallpaper,karatasi ya ukutani
+home.decor_light,clock,saa
+home.decor_light,rug,zulia dogo
+home.decor_light,flower pot,chungu cha maua
+home.decor_light,night light,taa ya usiku
+home.decor_light,lantern,kandili
+home.decor_light,shade,kivuli cha taa
+home.decor_light,ornament,pambo
+home.decor_light,sunlight,mwanga wa jua
+home.decor_light,shadow,kivuli
+home.decor_light,bright,angavu
+home.decor_light,dim,hafifu
+life.drinks,water,maji
+life.drinks,juice,juisi
+life.drinks,tea,chai
+life.drinks,coffee,kahawa
+life.drinks,milk,maziwa
+life.drinks,lemonade,juisi ya limau
+life.drinks,orange juice,juisi ya chungwa
+life.drinks,apple juice,juisi ya tofaa
+life.drinks,mineral water,maji ya madini
+life.drinks,sparkling water,maji yenye gesi
+life.drinks,soda,soda
+life.drinks,smoothie,smuthi
+life.drinks,milkshake,maziwa ya kutikiswa
+life.drinks,green tea,chai ya kijani
+life.drinks,mint tea,chai ya mnanaa
+life.drinks,hot chocolate,chokoleti moto
+life.drinks,buttermilk,
+life.drinks,yogurt drink,kinywaji cha mtindi
+life.drinks,coconut water,maji ya dafu
+life.drinks,pomegranate juice,juisi ya komamanga
+life.drinks,carrot juice,juisi ya karoti
+life.drinks,ice,barafu
+life.drinks,cold drink,kinywaji baridi
+life.drinks,hot drink,kinywaji moto
+life.drinks,thirsty,kiu
+life.dairy_bakery,bread,mkate
+life.dairy_bakery,butter,siagi
+life.dairy_bakery,cheese,jibini
+life.dairy_bakery,yogurt,mtindi
+life.dairy_bakery,cream,krimu
+life.dairy_bakery,cake,keki
+life.dairy_bakery,biscuit,biskuti
+life.dairy_bakery,toast,mkate uliochomwa
+life.dairy_bakery,bun,mkate wa duara
+life.dairy_bakery,croissant,kroasanti
+life.dairy_bakery,flour,unga
+life.dairy_bakery,dough,unga uliokandwa
+life.dairy_bakery,bakery,duka la mikate
+life.dairy_bakery,pie,pai
+life.dairy_bakery,muffin,mafini
+life.dairy_bakery,baguette,bagueti
+life.dairy_bakery,flatbread,mkate bapa
+life.dairy_bakery,fresh cheese,jibini mbichi
+life.dairy_bakery,ghee,samli
+life.dairy_bakery,cream cheese,jibini la krimu
+life.dairy_bakery,sliced bread,mkate uliokatwa
+life.dairy_bakery,whole wheat bread,mkate wa ngano nzima
+life.dairy_bakery,egg,yai
+life.dairy_bakery,baked,iliyookwa
+life.meat_fish,chicken,kuku
+life.meat_fish,beef,nyama ya ng'ombe
+life.meat_fish,lamb,nyama ya mwanakondoo
+life.meat_fish,mutton,nyama ya kondoo
+life.meat_fish,fish,samaki
+life.meat_fish,shrimp,kamba
+life.meat_fish,tuna,jodari
+life.meat_fish,salmon,salmoni
+life.meat_fish,minced meat,nyama ya kusaga
+life.meat_fish,meatball,mpira wa nyama
+life.meat_fish,kebab,kebabu
+life.meat_fish,grilled chicken,kuku wa kuchoma
+life.meat_fish,roast,nyama ya kuoka
+life.meat_fish,steak,steki
+life.meat_fish,liver,maini
+life.meat_fish,turkey,bata mzinga
+life.meat_fish,sardine,dagaa
+life.meat_fish,crab,kaa
+life.meat_fish,fish fillet,minofu ya samaki
+life.meat_fish,bone broth,supu ya mifupa
+life.meat_fish,halal meat,nyama ya halali
+life.meat_fish,fresh fish,samaki mbichi
+life.meat_fish,frozen meat,nyama iliyogandishwa
+life.meat_fish,butcher,mchinjaji
+life.sweets_snacks,chocolate,chokoleti
+life.sweets_snacks,candy,pipi
+life.sweets_snacks,ice cream,aiskrimu
+life.sweets_snacks,cookie,kuki
+life.sweets_snacks,chips,chipsi
+life.sweets_snacks,popcorn,bisi
+life.sweets_snacks,nuts,kokwa
+life.sweets_snacks,almond,lozi
+life.sweets_snacks,peanut,karanga
+life.sweets_snacks,cashew,korosho
+life.sweets_snacks,raisin,zabibu kavu
+life.sweets_snacks,dates,tende
+life.sweets_snacks,honey,asali
+life.sweets_snacks,jam,jemu
+life.sweets_snacks,pudding,pudini
+life.sweets_snacks,sweet,tamu
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,donati
+life.sweets_snacks,dried fruit,matunda yaliyokaushwa
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,pankeki
+life.sweets_snacks,snack,kitafunio
+life.sweets_snacks,sugar,sukari
+life.sweets_snacks,sweetness,utamu
+life.sweets_snacks,dessert,kitindamlo
+life.cooking_methods,boil,chemsha
+life.cooking_methods,fry,kaanga
+life.cooking_methods,bake,oka
+life.cooking_methods,grill,choma
+life.cooking_methods,steam,pika kwa mvuke
+life.cooking_methods,roast,
+life.cooking_methods,stir,koroga
+life.cooking_methods,chop,katakata
+life.cooking_methods,slice,kata vipande
+life.cooking_methods,peel,menya
+life.cooking_methods,mix,changanya
+life.cooking_methods,knead,kanda
+life.cooking_methods,pour,mimina
+life.cooking_methods,season,kolea
+life.cooking_methods,wash vegetables,osha mboga
+life.cooking_methods,cook,pika
+life.cooking_methods,heat,pasha moto
+life.cooking_methods,cool down,poa
+life.cooking_methods,taste,onja
+life.cooking_methods,serve,hudumia
+life.cooking_methods,stew,kitoweo
+life.cooking_methods,sprinkle,nyunyizia
+life.cooking_methods,cut into cubes,kata vipande vya mraba
+life.cooking_methods,cooked,iliyopikwa
+life.restaurant,restaurant,mkahawa
+life.restaurant,menu,menyu
+life.restaurant,waiter,mhudumu
+life.restaurant,bill,bili
+life.restaurant,table for two,meza ya watu wawili
+life.restaurant,order,agizo
+life.restaurant,breakfast,kifungua kinywa
+life.restaurant,lunch,chakula cha mchana
+life.restaurant,dinner,chakula cha jioni
+life.restaurant,starter,chakula cha kuanzia
+life.restaurant,main course,chakula kikuu
+life.restaurant,tip,bakshishi
+life.restaurant,napkin,kitambaa cha mezani
+life.restaurant,plate,sahani
+life.restaurant,fork,uma
+life.restaurant,spoon,kijiko
+life.restaurant,knife,kisu
+life.restaurant,cup,kikombe
+life.restaurant,bowl,bakuli
+life.restaurant,reservation,kuhifadhi nafasi
+life.restaurant,delicious,kitamu
+life.restaurant,hungry,njaa
+life.restaurant,full,shiba
+life.restaurant,takeaway,chakula cha kwenda nacho
+life.restaurant,chef,mpishi
+life.personal_care,soap,sabuni
+life.personal_care,shampoo,shampuu
+life.personal_care,toothbrush,mswaki
+life.personal_care,toothpaste,dawa ya meno
+life.personal_care,towel,taulo
+life.personal_care,comb,kitana
+life.personal_care,razor,wembe
+life.personal_care,perfume,manukato
+life.personal_care,lotion,losheni
+life.personal_care,sunscreen,kinga ya jua
+life.personal_care,nail clipper,kikata kucha
+life.personal_care,tissue,tishu
+life.personal_care,deodorant,dezodoranti
+life.personal_care,hair oil,mafuta ya nywele
+life.personal_care,cotton,pamba
+life.personal_care,mouthwash,dawa ya kusukutua
+life.personal_care,miswak,
+life.personal_care,face wash,sabuni ya uso
+life.personal_care,hand wash,sabuni ya mikono
+life.personal_care,bath,kuoga
+life.personal_care,haircut,kukata nywele
+life.personal_care,beard,ndevu
+life.personal_care,clean hands,mikono safi
+life.personal_care,hygiene,usafi
+life.personal_care,mirror,kioo
+life.medical,medicine,dawa
+life.medical,tablet,kidonge
+life.medical,syrup,sirapu
+life.medical,injection,sindano
+life.medical,bandage,bandeji
+life.medical,thermometer,kipima joto
+life.medical,fever,homa
+life.medical,cough,kikohozi
+life.medical,cold,mafua
+life.medical,headache,maumivu ya kichwa
+life.medical,stomachache,maumivu ya tumbo
+life.medical,toothache,maumivu ya jino
+life.medical,pain,maumivu
+life.medical,wound,jeraha
+life.medical,first aid,huduma ya kwanza
+life.medical,ambulance,gari la wagonjwa
+life.medical,pharmacy,duka la dawa
+life.medical,nurse,muuguzi
+life.medical,dentist,daktari wa meno
+life.medical,patient,mgonjwa
+life.medical,prescription,agizo la daktari
+life.medical,surgery,upasuaji
+life.medical,recovery,kupona
+life.medical,healthy,mwenye afya
+life.personality,kind,mwema
+life.personality,honest,mwaminifu
+life.personality,brave,jasiri
+life.personality,patient,mvumilivu
+life.personality,polite,mstaarabu
+life.personality,generous,mkarimu
+life.personality,funny,mcheshi
+life.personality,smart,mwerevu
+life.personality,shy,mwenye aibu
+life.personality,lazy,mvivu
+life.personality,hardworking,mchapakazi
+life.personality,calm,mtulivu
+life.personality,curious,mdadisi
+life.personality,careful,makini
+life.personality,creative,mbunifu
+life.personality,modest,mnyenyekevu
+life.personality,trustworthy,anayeaminika
+life.personality,friendly,mwenye urafiki
+life.personality,determined,mwenye azma
+life.personality,grateful,mwenye shukrani
+life.personality,stubborn,mkaidi
+life.personality,responsible,mwajibikaji
+life.personality,selfish,mchoyo
+life.personality,cheerful,mchangamfu
+life.relationships,friend,rafiki
+life.relationships,neighbor,jirani
+life.relationships,colleague,mwenzi kazini
+life.relationships,classmate,mwanafunzi mwenzako
+life.relationships,teacher,mwalimu
+life.relationships,guest,mgeni
+life.relationships,host,mwenyeji
+life.relationships,relative,ndugu
+life.relationships,cousin,binamu
+life.relationships,uncle,mjomba
+life.relationships,aunt,shangazi
+life.relationships,grandfather,babu
+life.relationships,grandmother,bibi
+life.relationships,nephew,mpwa
+life.relationships,niece,
+life.relationships,twin,pacha
+life.relationships,husband,mume
+life.relationships,wife,mke
+life.relationships,in-laws,wakwe
+life.relationships,stranger,mtu asiyejulikana
+life.relationships,community,jamii
+life.relationships,trust,kuaminiana
+life.relationships,help,msaada
+life.relationships,visit,tembelea
+life.relationships,promise,ahadi
+life.shopping,shop,duka
+life.shopping,market,soko
+life.shopping,supermarket,duka kuu
+life.shopping,price,bei
+life.shopping,discount,punguzo
+life.shopping,cash,pesa taslimu
+life.shopping,credit card,kadi ya benki
+life.shopping,receipt,risiti
+life.shopping,basket,kikapu
+life.shopping,shopping cart,kigari cha ununuzi
+life.shopping,cashier,keshia
+life.shopping,customer,mteja
+life.shopping,seller,muuzaji
+life.shopping,buy,nunua
+life.shopping,sell,uza
+life.shopping,pay,lipa
+life.shopping,change,chenji
+life.shopping,expensive,ghali
+life.shopping,cheap,nafuu
+life.shopping,size,ukubwa
+life.shopping,fit,kutosha
+life.shopping,bag,mfuko
+life.shopping,shopping list,orodha ya manunuzi
+life.shopping,open,wazi
+life.shopping,closed,imefungwa
+life.hobbies,reading,kusoma
+life.hobbies,drawing,kuchora
+life.hobbies,painting,uchoraji
+life.hobbies,photography,upigaji picha
+life.hobbies,gardening,kilimo cha bustani
+life.hobbies,cooking,kupika
+life.hobbies,fishing,uvuvi
+life.hobbies,hiking,kutembea milimani
+life.hobbies,cycling,kuendesha baiskeli
+life.hobbies,swimming,kuogelea
+life.hobbies,chess,chesi
+life.hobbies,puzzle,fumbo
+life.hobbies,collecting,kukusanya
+life.hobbies,knitting,kusuka
+life.hobbies,sewing,kushona
+life.hobbies,writing,kuandika
+life.hobbies,calligraphy,sanaa ya hati
+life.hobbies,travel,kusafiri
+life.hobbies,camping,kupiga kambi
+life.hobbies,football,mpira wa miguu
+life.hobbies,cricket,kriketi
+life.hobbies,badminton,badminton
+life.hobbies,volunteering,kujitolea
+life.hobbies,learning,kujifunza
+life.kids_play,toy,kichezeo
+life.kids_play,ball,mpira
+life.kids_play,doll,mwanasesere
+life.kids_play,puzzle piece,kipande cha fumbo
+life.kids_play,building blocks,vitalu vya kujengea
+life.kids_play,slide,slaidi
+life.kids_play,swing,bembea
+life.kids_play,playground,uwanja wa michezo
+life.kids_play,kite,tiara
+life.kids_play,balloon,puto
+life.kids_play,crayon,kalamu ya rangi
+life.kids_play,coloring book,kitabu cha kupaka rangi
+life.kids_play,story,hadithi
+life.kids_play,hide and seek,kombolela
+life.kids_play,jump rope,kamba ya kuruka
+life.kids_play,marbles,gololi
+life.kids_play,toy car,gari la kuchezea
+life.kids_play,sandbox,sanduku la mchanga
+life.kids_play,bicycle,baiskeli
+life.kids_play,play,cheza
+life.kids_play,laugh,cheka
+life.kids_play,race,mbio
+life.kids_play,game,mchezo
+life.kids_play,team,timu
+life.appearance,tall,mrefu
+life.appearance,short,mfupi
+life.appearance,thin,mwembamba
+life.appearance,strong,mwenye nguvu
+life.appearance,young,kijana
+life.appearance,old,mzee
+life.appearance,beautiful,mrembo
+life.appearance,handsome,mwenye sura nzuri
+life.appearance,neat,nadhifu
+life.appearance,black hair,nywele nyeusi
+life.appearance,long hair,nywele ndefu
+life.appearance,curly hair,nywele zilizopindapinda
+life.appearance,brown eyes,macho ya kahawia
+life.appearance,smile,tabasamu
+life.appearance,glasses,miwani
+life.appearance,hat,kofia
+life.appearance,scarf,skafu
+life.appearance,clean clothes,nguo safi
+life.appearance,pale,rangi iliyofifia
+life.appearance,tanned,ngozi iliyochomwa na jua
+life.appearance,wrinkle,mkunjo
+life.appearance,face,uso
+life.appearance,height,urefu
+life.appearance,weight,uzito
+life.senses,sight,kuona
+life.senses,hearing,kusikia
+life.senses,smell,kunusa
+life.senses,taste,kuonja
+life.senses,touch,kugusa
+life.senses,see,ona
+life.senses,hear,sikia
+life.senses,feel,hisi
+life.senses,loud noise,kelele
+life.senses,silence,kimya
+life.senses,sweet taste,ladha tamu
+life.senses,bitter,chungu
+life.senses,salty,chumvi
+life.senses,sour taste,ladha chachu
+life.senses,soft,laini
+life.senses,rough,kukwaruza
+life.senses,smooth,
+life.senses,hot,moto
+life.senses,cold,baridi
+life.senses,fragrant,yenye harufu nzuri
+life.senses,bright light,mwanga mkali
+life.senses,sound,sauti
+life.senses,color,rangi
+life.senses,blurry,isiyo wazi
+study.subjects,mathematics,hisabati
+study.subjects,science,sayansi
+study.subjects,physics,fizikia
+study.subjects,chemistry,kemia
+study.subjects,biology,baiolojia
+study.subjects,history,historia
+study.subjects,geography,jiografia
+study.subjects,language,lugha
+study.subjects,literature,fasihi
+study.subjects,grammar,sarufi
+study.subjects,art,sanaa
+study.subjects,physical education,elimu ya viungo
+study.subjects,computer science,sayansi ya kompyuta
+study.subjects,economics,uchumi
+study.subjects,philosophy,falsafa
+study.subjects,psychology,saikolojia
+study.subjects,medicine,tiba
+study.subjects,engineering,uhandisi
+study.subjects,law,sheria
+study.subjects,astronomy,astronomia
+study.subjects,handwriting,mwandiko
+study.subjects,reading,kusoma
+study.subjects,spelling,tahajia
+study.subjects,subject,somo
+study.math,number,namba
+study.math,addition,kujumlisha
+study.math,subtraction,kutoa
+study.math,multiplication,kuzidisha
+study.math,division,kugawanya
+study.math,fraction,kigawe
+study.math,decimal,desimali
+study.math,percentage,asilimia
+study.math,equation,mlinganyo
+study.math,angle,pembe
+study.math,triangle,pembetatu
+study.math,square,mraba
+study.math,circle,duara
+study.math,rectangle,mstatili
+study.math,line,mstari
+study.math,area,eneo
+study.math,perimeter,mzingo
+study.math,volume,ujazo
+study.math,average,wastani
+study.math,zero,sifuri
+study.math,even number,namba shufwa
+study.math,odd number,namba witiri
+study.math,total,jumla
+study.math,calculate,hesabu
+study.science_lab,experiment,jaribio
+study.science_lab,microscope,darubini
+study.science_lab,test tube,mrija wa majaribio
+study.science_lab,beaker,bikari
+study.science_lab,magnet,sumaku
+study.science_lab,atom,atomi
+study.science_lab,molecule,molekuli
+study.science_lab,energy,nishati
+study.science_lab,force,nguvu
+study.science_lab,gravity,uvutano
+study.science_lab,electricity,umeme
+study.science_lab,circuit,saketi
+study.science_lab,temperature,halijoto
+study.science_lab,measurement,kipimo
+study.science_lab,scale,mizani
+study.science_lab,result,matokeo
+study.science_lab,hypothesis,dhana tete
+study.science_lab,observation,uchunguzi
+study.science_lab,liquid,kimiminika
+study.science_lab,solid,kigumu
+study.science_lab,gas,gesi
+study.science_lab,oxygen,oksijeni
+study.science_lab,cell,seli
+study.science_lab,laboratory,maabara
+study.computing,program,programu
+study.computing,software,programu ya kompyuta
+study.computing,hardware,vifaa vya kompyuta
+study.computing,file,faili
+study.computing,folder,folda
+study.computing,password,nenosiri
+study.computing,internet,mtandao
+study.computing,website,tovuti
+study.computing,email,barua pepe
+study.computing,download,pakua
+study.computing,upload,pakia
+study.computing,search,tafuta
+study.computing,click,bofya
+study.computing,data,data
+study.computing,code,msimbo
+study.computing,application,programu tumizi
+study.computing,network,mtandao wa kompyuta
+study.computing,virus,virusi
+study.computing,backup,nakala rudufu
+study.computing,update,sasisho
+study.computing,account,akaunti
+study.computing,link,kiungo
+study.computing,save,hifadhi
+study.computing,delete,futa
+study.phone_comm,phone call,simu
+study.phone_comm,message,ujumbe
+study.phone_comm,text message,ujumbe mfupi
+study.phone_comm,contact,mwasiliani
+study.phone_comm,phone number,namba ya simu
+study.phone_comm,signal,mawimbi
+study.phone_comm,voicemail,ujumbe wa sauti
+study.phone_comm,video call,simu ya video
+study.phone_comm,ring,mlio
+study.phone_comm,answer the phone,pokea simu
+study.phone_comm,hang up,kata simu
+study.phone_comm,busy line,laini ina shughuli
+study.phone_comm,wrong number,namba isiyo sahihi
+study.phone_comm,speak slowly,ongea polepole
+study.phone_comm,repeat please,rudia tafadhali
+study.phone_comm,call back,piga tena
+study.phone_comm,leave a message,acha ujumbe
+study.phone_comm,send,tuma
+study.phone_comm,receive,pokea
+study.phone_comm,attachment,kiambatisho
+study.phone_comm,reply,jibu
+study.phone_comm,forward,sambaza
+study.phone_comm,notification,arifa
+study.phone_comm,online,mtandaoni
+study.adverbs,always,daima
+study.adverbs,never,kamwe
+study.adverbs,sometimes,wakati mwingine
+study.adverbs,often,mara nyingi
+study.adverbs,usually,kwa kawaida
+study.adverbs,rarely,mara chache
+study.adverbs,now,sasa
+study.adverbs,soon,hivi karibuni
+study.adverbs,already,tayari
+study.adverbs,yet,bado
+study.adverbs,again,tena
+study.adverbs,together,pamoja
+study.adverbs,quickly,haraka
+study.adverbs,slowly,polepole
+study.adverbs,carefully,kwa uangalifu
+study.adverbs,well,vizuri
+study.adverbs,very,sana
+study.adverbs,too,mno
+study.adverbs,almost,karibu
+study.adverbs,only,tu
+study.adverbs,here,hapa
+study.adverbs,there,pale
+study.adverbs,everywhere,kila mahali
+study.adverbs,today,leo
+study.adverbs,tomorrow,kesho
+study.adverbs,yesterday,jana
+study.prepositions,in,ndani ya
+study.prepositions,on,juu ya
+study.prepositions,under,chini ya
+study.prepositions,above,juu
+study.prepositions,between,kati ya
+study.prepositions,behind,nyuma ya
+study.prepositions,in front of,mbele ya
+study.prepositions,next to,kando ya
+study.prepositions,near,karibu na
+study.prepositions,inside,ndani
+study.prepositions,outside,nje
+study.prepositions,with,pamoja na
+study.prepositions,without,bila
+study.prepositions,from,kutoka
+study.prepositions,to,hadi
+study.prepositions,for,kwa
+study.prepositions,about,kuhusu
+study.prepositions,before,kabla
+study.prepositions,after,baada
+study.prepositions,during,wakati wa
+study.prepositions,until,mpaka
+study.prepositions,across,upande wa pili wa
+study.prepositions,through,kupitia
+study.prepositions,towards,kuelekea
+study.prepositions,around,kuzunguka
+study.verbs_motion,go,enda
+study.verbs_motion,come,njoo
+study.verbs_motion,walk,tembea
+study.verbs_motion,run,kimbia
+study.verbs_motion,jump,ruka
+study.verbs_motion,climb,panda
+study.verbs_motion,enter,ingia
+study.verbs_motion,leave,ondoka
+study.verbs_motion,arrive,fika
+study.verbs_motion,return,rudi
+study.verbs_motion,turn,geuka
+study.verbs_motion,stop,simama
+study.verbs_motion,follow,fuata
+study.verbs_motion,go across,vuka
+study.verbs_motion,fall,anguka
+study.verbs_motion,rise,inuka
+study.verbs_motion,move,sogea
+study.verbs_motion,travel,safiri
+study.verbs_motion,fly,paa
+study.verbs_motion,swim,ogelea
+study.verbs_motion,ride,
+study.verbs_motion,drive,endesha
+study.verbs_motion,carry,beba
+study.verbs_motion,push,sukuma
+study.verbs_motion,pull,vuta
+study.verbs_mind,think,fikiri
+study.verbs_mind,know,jua
+study.verbs_mind,understand,elewa
+study.verbs_mind,remember,kumbuka
+study.verbs_mind,forget,sahau
+study.verbs_mind,believe,amini
+study.verbs_mind,decide,amua
+study.verbs_mind,imagine,wazia
+study.verbs_mind,learn,jifunza
+study.verbs_mind,wonder,jiuliza
+study.verbs_mind,guess,kisia
+study.verbs_mind,doubt,shaka
+study.verbs_mind,hope,tumaini
+study.verbs_mind,want,taka
+study.verbs_mind,need,hitaji
+study.verbs_mind,like,penda
+study.verbs_mind,prefer,pendelea
+study.verbs_mind,choose,chagua
+study.verbs_mind,agree,kubali
+study.verbs_mind,disagree,pinga
+study.verbs_mind,focus,zingatia
+study.verbs_mind,notice,
+study.verbs_mind,realize,tambua
+study.verbs_mind,consider,tafakari
+study.business,company,kampuni
+study.business,manager,meneja
+study.business,employee,mfanyakazi
+study.business,salary,mshahara
+study.business,contract,mkataba
+study.business,customer service,huduma kwa wateja
+study.business,profit,faida
+study.business,price list,orodha ya bei
+study.business,invoice,ankara
+study.business,meeting room,chumba cha mikutano
+study.business,project,mradi
+study.business,deadline,tarehe ya mwisho
+study.business,budget,bajeti
+study.business,client,mteja
+study.business,partner,mshirika
+study.business,market,soko
+study.business,product,bidhaa
+study.business,service,huduma
+study.business,report,ripoti
+study.business,goal,lengo
+study.business,team leader,kiongozi wa timu
+study.business,interview,usaili
+study.business,resume,wasifu
+study.business,trade,biashara
+study.documents,document,hati
+study.documents,form,fomu
+study.documents,signature,saini
+study.documents,passport,pasipoti
+study.documents,identity card,kitambulisho
+study.documents,certificate,cheti
+study.documents,letter,barua
+study.documents,envelope,bahasha
+study.documents,stamp,stempu
+study.documents,copy,nakala
+study.documents,original,asili
+study.documents,application form,fomu ya maombi
+study.documents,address,anwani
+study.documents,year of birth,mwaka wa kuzaliwa
+study.documents,name,jina
+study.documents,page,ukurasa
+study.documents,folder,folda
+study.documents,paper,karatasi
+study.documents,pen,kalamu
+study.documents,print,chapisha
+study.documents,scan,skani
+study.documents,fill in,jaza
+study.documents,sign,weka saini
+study.documents,file,faili
+study.media_news,news,habari
+study.media_news,newspaper,gazeti
+study.media_news,magazine,jarida
+study.media_news,radio,redio
+study.media_news,television channel,kituo cha televisheni
+study.media_news,headline,kichwa cha habari
+study.media_news,article,makala
+study.media_news,report,taarifa
+study.media_news,journalist,mwandishi wa habari
+study.media_news,interview,mahojiano
+study.media_news,documentary,filamu ya makala
+study.media_news,weather forecast,utabiri wa hali ya hewa
+study.media_news,advertisement,tangazo
+study.media_news,source,chanzo
+study.media_news,fact,ukweli
+study.media_news,opinion,maoni
+study.media_news,channel,kituo
+study.media_news,podcast,podikasti
+study.media_news,video,video
+study.media_news,photo,picha
+study.media_news,subscribe,jiandikishe
+study.media_news,publish,toa
+study.media_news,read the news,soma habari
+study.media_news,watch,tazama
+study.media_news,broadcast,rusha hewani
+study.language_learning,word,neno
+study.language_learning,sentence,sentensi
+study.language_learning,letter,herufi
+study.language_learning,alphabet,alfabeti
+study.language_learning,pronunciation,matamshi
+study.language_learning,meaning,maana
+study.language_learning,translation,tafsiri
+study.language_learning,dictionary,kamusi
+study.language_learning,vocabulary,msamiati
+study.language_learning,conversation,mazungumzo
+study.language_learning,question,swali
+study.language_learning,answer,jibu
+study.language_learning,example,mfano
+study.language_learning,mistake,kosa
+study.language_learning,correct,sahihisha
+study.language_learning,practice,mazoezi
+study.language_learning,lesson,somo
+study.language_learning,accent,lafudhi
+study.language_learning,native speaker,mzungumzaji asilia
+study.language_learning,fluent,fasaha
+study.language_learning,beginner,anayeanza
+study.language_learning,advanced,wa kiwango cha juu
+study.language_learning,memorize,kariri
+study.language_learning,review,pitia
+study.exams_study,exam,mtihani
+study.exams_study,test,jaribio
+study.exams_study,grade,daraja
+study.exams_study,pass,faulu
+study.exams_study,fail,feli
+study.exams_study,homework,kazi ya nyumbani
+study.exams_study,notebook,daftari
+study.exams_study,textbook,kitabu cha kiada
+study.exams_study,timetable,ratiba ya masomo
+study.exams_study,schedule,ratiba
+study.exams_study,revision,marudio
+study.exams_study,score,alama
+study.exams_study,diploma,stashahada
+study.exams_study,degree,shahada
+study.exams_study,scholarship,ufadhili wa masomo
+study.exams_study,semester,muhula
+study.exams_study,lecture,mhadhara
+study.exams_study,library,maktaba
+study.exams_study,student,mwanafunzi
+study.exams_study,university,chuo kikuu
+study.exams_study,school,shule
+study.exams_study,research,utafiti
+study.exams_study,knowledge,maarifa
+study.exams_study,concentrate,kuweka umakini
+study.quantities,a lot,kwa wingi
+study.quantities,a little,kidogo
+study.quantities,many,wengi
+study.quantities,few,wachache
+study.quantities,some,baadhi
+study.quantities,all,yote
+study.quantities,none,hakuna
+study.quantities,half,nusu
+study.quantities,quarter,robo
+study.quantities,double,maradufu
+study.quantities,pair,jozi
+study.quantities,dozen,dazani
+study.quantities,hundred,mia
+study.quantities,thousand,elfu
+study.quantities,million,milioni
+study.quantities,kilogram,kilo
+study.quantities,gram,gramu
+study.quantities,liter,lita
+study.quantities,meter,mita
+study.quantities,kilometer,kilomita
+study.quantities,centimeter,sentimita
+study.quantities,piece,kipande
+study.quantities,bunch,kifungu
+study.quantities,enough,tosha
+study.quantities,more,zaidi
+study.quantities,less,pungufu
+study.calendar,day,siku
+study.calendar,week,wiki
+study.calendar,month,mwezi
+study.calendar,year,mwaka
+study.calendar,Monday,Jumatatu
+study.calendar,Tuesday,Jumanne
+study.calendar,Wednesday,Jumatano
+study.calendar,Thursday,Alhamisi
+study.calendar,Friday,Ijumaa
+study.calendar,Saturday,Jumamosi
+study.calendar,Sunday,Jumapili
+study.calendar,weekend,wikendi
+study.calendar,January,Januari
+study.calendar,February,Februari
+study.calendar,March,Machi
+study.calendar,April,Aprili
+study.calendar,May,Mei
+study.calendar,June,Juni
+study.calendar,July,Julai
+study.calendar,August,Agosti
+study.calendar,September,Septemba
+study.calendar,October,Oktoba
+study.calendar,November,Novemba
+study.calendar,December,Desemba
+study.calendar,season,msimu
+study.calendar,spring,masika
+study.calendar,summer,kiangazi
+study.calendar,autumn,vuli
+study.calendar,winter,majira ya baridi
+study.calendar,hour,saa
+study.calendar,minute,dakika
+study.calendar,second,sekunde
+study.calendar,noon,adhuhuri
+study.calendar,midnight,usiku wa manane
+study.calendar,calendar,kalenda
+study.calendar,day of the month,tarehe
+study.calendar,holiday,sikukuu
+study.calendar,Ramadan,Ramadhani
+study.calendar,Eid,Idi
+world.geography,mountain,mlima
+world.geography,hill,kilima
+world.geography,valley,bonde
+world.geography,river,mto
+world.geography,lake,ziwa
+world.geography,sea,bahari
+world.geography,ocean,bahari kuu
+world.geography,island,kisiwa
+world.geography,desert,jangwa
+world.geography,forest,msitu
+world.geography,plain,tambarare
+world.geography,plateau,uwanda wa juu
+world.geography,coast,pwani
+world.geography,beach,ufuo
+world.geography,waterfall,maporomoko ya maji
+world.geography,volcano,volkeno
+world.geography,cave,pango
+world.geography,map,ramani
+world.geography,continent,bara
+world.geography,north,kaskazini
+world.geography,south,kusini
+world.geography,east,mashariki
+world.geography,west,magharibi
+world.geography,globe,globu
+world.water_sea,wave,wimbi
+world.water_sea,tide,kujaa na kupwa
+world.water_sea,salt water,maji ya chumvi
+world.water_sea,fresh water,maji matamu
+world.water_sea,spring,chemchemi
+world.water_sea,well,kisima
+world.water_sea,pond,bwawa
+world.water_sea,stream,kijito
+world.water_sea,rain,mvua
+world.water_sea,flood,mafuriko
+world.water_sea,dam,
+world.water_sea,bay,ghuba
+world.water_sea,harbor,bandari
+world.water_sea,boat,mashua
+world.water_sea,ship,meli
+world.water_sea,sail,tanga
+world.water_sea,anchor,nanga
+world.water_sea,lighthouse,mnara wa taa
+world.water_sea,shell,kombe la baharini
+world.water_sea,coral,matumbawe
+world.water_sea,sand,mchanga
+world.water_sea,deep,kina kirefu
+world.water_sea,shallow,kina kifupi
+world.water_sea,drop,tone
+world.countries,country,nchi
+world.countries,capital,mji mkuu
+world.countries,flag,bendera
+world.countries,border,mpaka
+world.countries,citizen,raia
+world.countries,nationality,uraia
+world.countries,Saudi Arabia,Saudi Arabia
+world.countries,Egypt,Misri
+world.countries,Jordan,Yordani
+world.countries,Syria,Syria
+world.countries,Iraq,Iraki
+world.countries,Turkey,Uturuki
+world.countries,Iran,Iran
+world.countries,India,India
+world.countries,Pakistan,Pakistani
+world.countries,Bangladesh,Bangladeshi
+world.countries,China,China
+world.countries,Japan,Japani
+world.countries,Indonesia,Indonesia
+world.countries,Malaysia,Malaysia
+world.countries,Russia,Urusi
+world.countries,Germany,Ujerumani
+world.countries,France,Ufaransa
+world.countries,Spain,Uhispania
+world.countries,Italy,Italia
+world.countries,United Kingdom,Uingereza
+world.countries,United States,Marekani
+world.countries,Canada,Kanada
+world.countries,Brazil,Brazili
+world.countries,Nigeria,Nigeria
+world.countries,Morocco,Moroko
+world.countries,Australia,Australia
+world.plants_trees,tree,mti
+world.plants_trees,flower,ua
+world.plants_trees,rose,waridi
+world.plants_trees,grass,nyasi
+world.plants_trees,leaf,jani
+world.plants_trees,branch,tawi
+world.plants_trees,root,mzizi
+world.plants_trees,seed,mbegu
+world.plants_trees,trunk,shina
+world.plants_trees,bush,kichaka
+world.plants_trees,palm tree,mtende
+world.plants_trees,olive tree,mzeituni
+world.plants_trees,oak,mwaloni
+world.plants_trees,pine,msonobari
+world.plants_trees,bamboo,mianzi
+world.plants_trees,cactus,kakti
+world.plants_trees,moss,
+world.plants_trees,petal,petali
+world.plants_trees,fruit tree,mti wa matunda
+world.plants_trees,mango tree,mwembe
+world.plants_trees,banana tree,mgomba
+world.plants_trees,bloom,chanua
+world.plants_trees,grow,kua
+world.plants_trees,plant,mmea
+world.farm,farm,shamba
+world.farm,farmer,mkulima
+world.farm,field,mashamba
+world.farm,crop,mazao
+world.farm,harvest,mavuno
+world.farm,plow,lima
+world.farm,tractor,trekta
+world.farm,barn,ghala
+world.farm,irrigation,umwagiliaji
+world.farm,wheat,ngano
+world.farm,rice,mchele
+world.farm,corn,mahindi
+world.farm,barley,shayiri
+world.farm,orchard,bustani ya matunda
+world.farm,greenhouse,chafu
+world.farm,fertilizer,mbolea
+world.farm,soil,udongo
+world.farm,scarecrow,
+world.farm,well water,maji ya kisima
+world.farm,hay,nyasi kavu
+world.farm,sheep,kondoo
+world.farm,cow,ng'ombe
+world.farm,goat,mbuzi
+world.farm,chicken,kuku
+world.space,sun,jua
+world.space,moon,mwezi
+world.space,star,nyota
+world.space,planet,sayari
+world.space,earth,dunia
+world.space,Mars,Mirihi
+world.space,Jupiter,Mshtarii
+world.space,Saturn,Zohali
+world.space,galaxy,galaksi
+world.space,sky,anga
+world.space,cloud,wingu
+world.space,comet,kometi
+world.space,rocket,roketi
+world.space,astronaut,mwanaanga
+world.space,telescope,darubini
+world.space,orbit,obiti
+world.space,eclipse,kupatwa
+world.space,universe,ulimwengu
+world.space,satellite,setilaiti
+world.space,space,anga za juu
+world.space,light year,mwaka wa nuru
+world.space,crescent moon,mwezi mchanga
+world.space,full moon,mwezi mpevu
+world.space,night sky,anga la usiku
+world.environment,nature,asili
+world.environment,environment,mazingira
+world.environment,pollution,uchafuzi
+world.environment,recycling,kuchakata taka
+world.environment,waste,taka
+world.environment,climate,hali ya hewa
+world.environment,energy saving,kuokoa nishati
+world.environment,solar energy,nishati ya jua
+world.environment,wind energy,nishati ya upepo
+world.environment,clean air,hewa safi
+world.environment,drought,ukame
+world.environment,earthquake,tetemeko la ardhi
+world.environment,storm,dhoruba
+world.environment,protect,linda
+world.environment,save water,okoa maji
+world.environment,plastic,plastiki
+world.environment,trash can,pipa la taka
+world.environment,reuse,tumia tena
+world.environment,green,kijani
+world.environment,wildlife,wanyamapori
+world.environment,natural resources,maliasili
+world.environment,planet earth,sayari dunia
+world.environment,temperature rise,ongezeko la joto
+world.environment,garbage,uchafu
+world.buildings_places,house,nyumba
+world.buildings_places,apartment,ghorofa
+world.buildings_places,building,jengo
+world.buildings_places,school,shule
+world.buildings_places,hospital,hospitali
+world.buildings_places,mosque,msikiti
+world.buildings_places,library,maktaba
+world.buildings_places,bank,benki
+world.buildings_places,post office,posta
+world.buildings_places,police station,kituo cha polisi
+world.buildings_places,fire station,kituo cha zimamoto
+world.buildings_places,market place,uwanja wa soko
+world.buildings_places,park,bustani ya umma
+world.buildings_places,museum,jumba la makumbusho
+world.buildings_places,stadium,uwanja
+world.buildings_places,factory,kiwanda
+world.buildings_places,bakery,duka la mikate
+world.buildings_places,pharmacy,duka la dawa
+world.buildings_places,university,chuo kikuu
+world.buildings_places,bridge,daraja
+world.buildings_places,tower,mnara
+world.buildings_places,castle,ngome
+world.buildings_places,village,kijiji
+world.buildings_places,city,jiji
+world.buildings_places,street,barabara
+world.vehicles,car,gari
+world.vehicles,bus,basi
+world.vehicles,train,treni
+world.vehicles,airplane,ndege
+world.vehicles,bicycle,baiskeli
+world.vehicles,motorcycle,pikipiki
+world.vehicles,truck,lori
+world.vehicles,taxi,teksi
+world.vehicles,tram,tramu
+world.vehicles,metro,metro
+world.vehicles,helicopter,helikopta
+world.vehicles,ambulance car,gari la wagonjwa
+world.vehicles,tractor,trekta
+world.vehicles,scooter,skuta
+world.vehicles,rickshaw,riksho
+world.vehicles,wheel,gurudumu
+world.vehicles,engine,injini
+world.vehicles,fuel,mafuta
+world.vehicles,tire,tairi
+world.vehicles,steering wheel,usukani
+world.vehicles,seat belt,mkanda wa usalama
+world.vehicles,brake,breki
+world.vehicles,horn,honi
+world.vehicles,license plate,namba ya gari
+world.airport,airport,uwanja wa ndege
+world.airport,flight,safari ya ndege
+world.airport,ticket,tiketi
+world.airport,boarding pass,pasi ya kupanda ndege
+world.airport,luggage,mizigo
+world.airport,suitcase,sanduku
+world.airport,passport control,ukaguzi wa pasipoti
+world.airport,customs,forodha
+world.airport,gate,lango
+world.airport,runway,njia ya kurukia ndege
+world.airport,pilot,rubani
+world.airport,passenger,abiria
+world.airport,departure,kuondoka
+world.airport,arrival,kuwasili
+world.airport,delay,ucheleweshaji
+world.airport,check-in,kujiandikisha
+world.airport,window seat,kiti cha dirishani
+world.airport,security check,ukaguzi wa usalama
+world.airport,visa,viza
+world.airport,baggage claim,kuchukua mizigo
+world.airport,take off,kupaa
+world.airport,land,tua
+world.airport,round trip,safari ya kwenda na kurudi
+world.airport,terminal,jengo la abiria
+world.hotel_tourism,hotel,hoteli
+world.hotel_tourism,room,chumba
+world.hotel_tourism,reception,mapokezi
+world.hotel_tourism,reservation,uhifadhi
+world.hotel_tourism,key card,kadi ya ufunguo
+world.hotel_tourism,breakfast included,kifungua kinywa kimejumuishwa
+world.hotel_tourism,tourist,mtalii
+world.hotel_tourism,guide,kiongozi wa watalii
+world.hotel_tourism,tour,ziara
+world.hotel_tourism,souvenir,zawadi ya kumbukumbu
+world.hotel_tourism,postcard,kadi ya posta
+world.hotel_tourism,sightseeing,kutalii
+world.hotel_tourism,camera,kamera
+world.hotel_tourism,map,ramani
+world.hotel_tourism,vacation,likizo
+world.hotel_tourism,check out,ondoka hotelini
+world.hotel_tourism,room for one,chumba cha mtu mmoja
+world.hotel_tourism,double room,chumba cha watu wawili
+world.hotel_tourism,towel service,huduma ya taulo
+world.hotel_tourism,elevator,lifti
+world.hotel_tourism,view,mandhari
+world.hotel_tourism,ancient site,eneo la kale
+world.hotel_tourism,travel bag,mfuko wa safari
+world.sports_fitness,exercise,mazoezi
+world.sports_fitness,run,kukimbia
+world.sports_fitness,walk,kutembea
+world.sports_fitness,stretch,kunyoosha mwili
+world.sports_fitness,push-up,pushi-ap
+world.sports_fitness,sit-up,sit-ap
+world.sports_fitness,yoga,yoga
+world.sports_fitness,gym,jimu
+world.sports_fitness,coach,kocha
+world.sports_fitness,team sport,mchezo wa timu
+world.sports_fitness,match,mechi
+world.sports_fitness,goal,bao
+world.sports_fitness,referee,mwamuzi
+world.sports_fitness,winner,mshindi
+world.sports_fitness,loser,mshindwa
+world.sports_fitness,medal,medali
+world.sports_fitness,tennis,tenisi
+world.sports_fitness,basketball,mpira wa kikapu
+world.sports_fitness,volleyball,mpira wa wavu
+world.sports_fitness,wrestling,mieleka
+world.sports_fitness,archery,kurusha mishale
+world.sports_fitness,jogging,kukimbia polepole
+world.sports_fitness,sweat,jasho
+world.sports_fitness,warm up,kupasha mwili joto
+world.sports_fitness,fit,fiti
+world.professions,doctor,daktari
+world.professions,teacher,mwalimu
+world.professions,engineer,mhandisi
+world.professions,farmer,mkulima
+world.professions,driver,dereva
+world.professions,pilot,rubani
+world.professions,nurse,muuguzi
+world.professions,lawyer,wakili
+world.professions,judge,hakimu
+world.professions,police officer,askari polisi
+world.professions,firefighter,mzimamoto
+world.professions,baker,mwokaji mikate
+world.professions,tailor,mshonaji
+world.professions,carpenter,seremala
+world.professions,plumber,fundi bomba
+world.professions,electrician,fundi umeme
+world.professions,mechanic,fundi mekanika
+world.professions,cook,mpishi
+world.professions,shopkeeper,mwenye duka
+world.professions,accountant,mhasibu
+world.professions,programmer,mwandishi wa programu
+world.professions,writer,mwandishi
+world.professions,artist,msanii
+world.professions,scientist,mwanasayansi
+world.professions,pharmacist,mfamasia
+world.workplace_tools,computer desk,meza ya kompyuta
+world.workplace_tools,stapler,stepla
+world.workplace_tools,scissors,mkasi
+world.workplace_tools,ruler,rula
+world.workplace_tools,pencil,penseli
+world.workplace_tools,eraser,kifutio
+world.workplace_tools,marker,kalamu ya alama
+world.workplace_tools,notepad,daftari dogo
+world.workplace_tools,calculator,kikokotoo
+world.workplace_tools,whiteboard,ubao mweupe
+world.workplace_tools,projector,projekta
+world.workplace_tools,photocopier,mashine ya kunakili
+world.workplace_tools,paper clip,klipu ya karatasi
+world.workplace_tools,helmet,helmeti
+world.workplace_tools,gloves,glavu
+world.workplace_tools,safety glasses,miwani ya usalama
+world.workplace_tools,uniform,sare
+world.workplace_tools,badge,beji
+world.workplace_tools,forklift,foklifti
+world.workplace_tools,crane,kreni
+world.workplace_tools,bulldozer,tingatinga
+world.workplace_tools,wheelbarrow,toroli
+world.workplace_tools,workbench,meza ya kazi
+world.safety,danger,hatari
+world.safety,safe,salama
+world.safety,careful,kuwa makini
+world.safety,fire,moto
+world.safety,fire extinguisher,kizima moto
+world.safety,emergency exit,mlango wa dharura
+world.safety,help,saidia
+world.safety,police,polisi
+world.safety,warning,onyo
+world.safety,alarm,kengele ya hatari
+world.safety,first aid kit,sanduku la huduma ya kwanza
+world.safety,seat belt safety,funga mkanda wa usalama
+world.safety,helmet safety,vaa helmeti
+world.safety,crosswalk,kivuko cha waenda kwa miguu
+world.safety,traffic light,taa za barabarani
+world.safety,red light,taa nyekundu
+world.safety,green light,taa ya kijani
+world.safety,speed limit,kikomo cha mwendo
+world.safety,accident,ajali
+world.safety,lost,kupotea
+world.safety,slippery,inayoteleza
+world.safety,do not touch,usiguse
+world.safety,no entry,hakuna kuingia
+world.safety,careful driving,endesha kwa uangalifu
+world.directions,left,kushoto
+world.directions,right,kulia
+world.directions,straight,moja kwa moja
+world.directions,up,juu
+world.directions,down,chini
+world.directions,here,hapa
+world.directions,there,pale
+world.directions,far,mbali
+world.directions,near,karibu
+world.directions,corner,kona
+world.directions,intersection,njia panda
+world.directions,turn left,geuka kushoto
+world.directions,turn right,geuka kulia
+world.directions,go straight,nenda moja kwa moja
+world.directions,opposite,kinyume
+world.directions,beside,kando
+world.directions,middle,katikati
+world.directions,where is,wapi
+world.directions,distance,umbali
+world.directions,address,anwani
+world.directions,road sign,alama ya barabarani
+world.directions,map reading,kusoma ramani
+world.directions,lost way,kupotea njia
+world.directions,route,njia
+world.shapes_sizes,round,mviringo
+world.shapes_sizes,square shape,umbo la mraba
+world.shapes_sizes,triangle shape,umbo la pembetatu
+world.shapes_sizes,oval,umbo la yai
+world.shapes_sizes,star shape,umbo la nyota
+world.shapes_sizes,straight line,mstari ulionyooka
+world.shapes_sizes,curve,mpindo
+world.shapes_sizes,big,kubwa
+world.shapes_sizes,small,ndogo
+world.shapes_sizes,huge,kubwa sana
+world.shapes_sizes,tiny,ndogo sana
+world.shapes_sizes,wide,pana
+world.shapes_sizes,narrow,finyu
+world.shapes_sizes,long,ndefu
+world.shapes_sizes,thick,nene
+world.shapes_sizes,thin layer,safu nyembamba
+world.shapes_sizes,flat,tambarare
+world.shapes_sizes,deep hole,shimo lenye kina
+world.shapes_sizes,pattern,ruwaza
+world.shapes_sizes,striped,yenye milia
+world.shapes_sizes,dotted,yenye madoadoa
+world.shapes_sizes,size,ukubwa
+world.shapes_sizes,shape,umbo
+world.shapes_sizes,corner point,ncha ya pembe
+world.materials,wood,mbao
+world.materials,metal,madini
+world.materials,iron metal,chuma
+world.materials,steel,chuma cha pua
+world.materials,gold,dhahabu
+world.materials,silver,fedha
+world.materials,copper,shaba
+world.materials,aluminum,alumini
+world.materials,glass material,kioo
+world.materials,plastic material,plastiki
+world.materials,rubber,mpira
+world.materials,leather,ngozi
+world.materials,cotton fabric,kitambaa cha pamba
+world.materials,wool,sufu
+world.materials,silk,hariri
+world.materials,paper material,karatasi
+world.materials,cardboard,kadibodi
+world.materials,stone,jiwe
+world.materials,brick,tofali
+world.materials,cement,saruji
+world.materials,clay,udongo wa mfinyanzi
+world.materials,concrete,zege
+world.materials,marble,marumaru
+world.materials,ceramic,kauri
+world.wild_animals,lion,simba
+world.wild_animals,tiger,simbamarara
+world.wild_animals,elephant,tembo
+world.wild_animals,bear,dubu
+world.wild_animals,wolf,mbwa mwitu
+world.wild_animals,fox,mbweha
+world.wild_animals,deer,kulungu
+world.wild_animals,monkey,tumbili
+world.wild_animals,giraffe,twiga
+world.wild_animals,zebra,pundamilia
+world.wild_animals,camel,ngamia
+world.wild_animals,leopard,chui
+world.wild_animals,rhinoceros,kifaru
+world.wild_animals,hippopotamus,kiboko
+world.wild_animals,crocodile,mamba
+world.wild_animals,snake,nyoka
+world.wild_animals,turtle,kobe
+world.wild_animals,rabbit,sungura
+world.wild_animals,squirrel,kindi
+world.wild_animals,jackal,
+world.wild_animals,kangaroo,kangaruu
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,swala
+world.farm_pets,cat,paka
+world.farm_pets,dog,mbwa
+world.farm_pets,horse,farasi
+world.farm_pets,donkey,punda
+world.farm_pets,cow farm,ng'ombe
+world.farm_pets,buffalo,nyati
+world.farm_pets,goat farm,mbuzi
+world.farm_pets,sheep farm,kondoo
+world.farm_pets,rooster,jogoo
+world.farm_pets,duck,bata
+world.farm_pets,goose,bata bukini
+world.farm_pets,pigeon,njiwa
+world.farm_pets,parrot,kasuku
+world.farm_pets,fish pet,samaki wa kufuga
+world.farm_pets,hamster,hamsta
+world.farm_pets,kitten,paka mdogo
+world.farm_pets,puppy,mbwa mdogo
+world.farm_pets,calf,ndama
+world.farm_pets,lamb animal,mwanakondoo
+world.farm_pets,pet food,chakula cha wanyama kipenzi
+world.farm_pets,pet,mnyama kipenzi
+world.farm_pets,cage,ngome
+world.farm_pets,leash,kamba ya mbwa
+world.birds_insects,bird,ndege
+world.birds_insects,eagle,tai
+world.birds_insects,owl,bundi
+world.birds_insects,sparrow,shomoro
+world.birds_insects,crow,kunguru
+world.birds_insects,falcon,
+world.birds_insects,peacock,tausi
+world.birds_insects,swan,swani
+world.birds_insects,ostrich,mbuni
+world.birds_insects,penguin,pengwini
+world.birds_insects,bee,nyuki
+world.birds_insects,butterfly,kipepeo
+world.birds_insects,ant,chungu
+world.birds_insects,fly,nzi
+world.birds_insects,mosquito,mbu
+world.birds_insects,spider,buibui
+world.birds_insects,beetle,mbawakawa
+world.birds_insects,grasshopper,panzi
+world.birds_insects,dragonfly,kereng'ende
+world.birds_insects,ladybug,
+world.birds_insects,wing,bawa
+world.birds_insects,nest,kiota
+world.birds_insects,feather,unyoya
+world.birds_insects,beehive,mzinga wa nyuki
+world.sea_life,fish,samaki
+world.sea_life,whale,nyangumi
+world.sea_life,dolphin,pomboo
+world.sea_life,shark,papa
+world.sea_life,octopus,pweza
+world.sea_life,jellyfish,
+world.sea_life,starfish,nyota bahari
+world.sea_life,seahorse,farasi wa baharini
+world.sea_life,crab animal,kaa
+world.sea_life,lobster,kamba kochi
+world.sea_life,seal,sili
+world.sea_life,turtle sea,kasa
+world.sea_life,clam,kome
+world.sea_life,seaweed,mwani
+world.sea_life,fin,pezi
+world.sea_life,scales,magamba
+world.sea_life,gills,matamvua
+world.sea_life,school of fish,kundi la samaki
+life.body_health,skin,ngozi
+life.body_health,lip,mdomo
+life.body_health,forehead,paji la uso
+life.body_health,eyebrow,nyusi
+life.body_health,eyelash,kope
+life.body_health,palm,kiganja
+life.body_health,fist,ngumi
+life.body_health,thumb,kidole gumba
+life.body_health,nail,ukucha
+life.body_health,wrist,kifundo cha mkono
+life.body_health,ankle,kifundo cha mguu
+life.body_health,toe,kidole cha mguu
+life.body_health,waist,kiuno
+life.body_health,throat,koo
+life.body_health,lung,pafu
+life.body_health,kidney,figo
+life.body_health,spine,uti wa mgongo
+life.body_health,vein,mshipa
+life.body_health,tear,chozi
+life.body_health,voice,sauti
+life.relationships,man,mwanamume
+life.relationships,woman,mwanamke
+life.relationships,boy,mvulana
+life.relationships,girl,msichana
+life.relationships,baby,mtoto mchanga
+life.relationships,child,mtoto
+life.relationships,adult,mtu mzima
+life.relationships,elder,mzee
+life.relationships,people,watu
+life.relationships,person,mtu
+life.relationships,family,familia
+life.relationships,parents,wazazi
+life.relationships,brother-in-law,shemeji
+life.relationships,orphan,yatima
+life.relationships,widow,mjane
+life.relationships,leader,kiongozi
+life.relationships,member,mwanachama
+life.relationships,group,kikundi
+life.relationships,crowd,umati
+life.relationships,pair of friends,marafiki wawili
+study.verbs_daily,give,pa
+study.verbs_daily,take,chukua
+study.verbs_daily,make,tengeneza
+study.verbs_daily,say,sema
+study.verbs_daily,tell,simulia
+study.verbs_daily,sit,kaa
+study.verbs_daily,stand,simama
+study.verbs_daily,live,ishi
+study.verbs_daily,find,pata
+study.verbs_daily,lose,poteza
+study.verbs_daily,keep,weka
+study.verbs_daily,bring,leta
+study.verbs_daily,show,onyesha
+study.verbs_daily,call,ita
+study.verbs_daily,try,jaribu
+study.verbs_daily,use,tumia
+study.verbs_daily,change,badilisha
+study.verbs_daily,build,jenga
+study.verbs_daily,break,vunja
+study.verbs_daily,fix,rekebisha
+study.verbs_daily,cut,kata
+study.verbs_daily,wash,osha
+study.verbs_daily,cook meal,andaa chakula
+study.verbs_daily,eat,kula
+study.verbs_daily,drink,kunywa
+study.verbs_daily,sleep,lala
+study.verbs_daily,wake up,amka
+study.verbs_daily,wear,vaa
+study.verbs_daily,open,fungua
+study.verbs_daily,close,funga
+study.verbs_daily,buy,nunua
+study.verbs_daily,pay for,lipia
+study.verbs_daily,meet,kutana
+study.verbs_daily,visit,tembelea
+study.verbs_daily,invite,alika
+study.verbs_daily,thank,shukuru
+study.verbs_daily,love,penda
+study.verbs_daily,smile,tabasamu
+study.verbs_daily,cry,lia
+study.verbs_daily,shout,piga kelele
+study.verbs_daily,whisper,nong'ona
+study.verbs_daily,teach,fundisha
+study.verbs_daily,count,hesabu
+study.verbs_daily,draw,chora
+study.verbs_daily,sweep,fagia
+study.verbs_daily,pray,sali
+study.verbs_daily,rest,pumzika
+study.verbs_daily,born,zaliwa
+study.verbs_daily,grow up,kua
+study.verbs_daily,die,fa
+life.produce,grape,zabibu
+life.produce,apple,tofaa
+life.produce,banana,ndizi
+life.produce,mango,embe
+life.produce,watermelon,tikiti maji
+life.produce,melon,tikiti
+life.produce,pear,pea
+life.produce,peach,pichi
+life.produce,plum,plamu
+life.produce,fig,tini
+life.produce,pomegranate,komamanga
+life.produce,strawberry,stroberi
+life.produce,guava,pera
+life.produce,papaya,papai
+life.produce,tomato,nyanya
+life.produce,potato,kiazi
+life.produce,eggplant,biringanya
+life.produce,cauliflower,kolifulawa
+life.produce,cabbage,kabichi
+life.produce,peas,njegere
+life.produce,beans,maharagwe
+life.produce,okra,bamia
+life.produce,radish,figili
+life.produce,beetroot,beetiruti
+life.produce,pumpkin,boga
+life.produce,lettuce,saladi
+life.produce,coriander,kotimiri
+life.produce,parsley,pasili
+life.produce,mint,mnanaa
+life.produce,green chili,pilipili kijani
+life.spices_grains,oil,mafuta
+life.spices_grains,salt,chumvi
+life.spices_grains,black pepper,pilipili manga
+life.spices_grains,cumin,jira
+life.spices_grains,turmeric,manjano
+life.spices_grains,cinnamon,mdalasini
+life.spices_grains,cardamom,iliki
+life.spices_grains,clove,karafuu
+life.spices_grains,vinegar,siki
+life.spices_grains,lentils,dengu
+life.spices_grains,chickpeas,chana
+life.spices_grains,oats,shayiri
+life.spices_grains,semolina,
+life.spices_grains,yeast,hamira
+life.spices_grains,baking powder,
+life.spices_grains,sesame,ufuta
+life.spices_grains,saffron spice,zafarani
+life.spices_grains,ginger root,tangawizi
+life.spices_grains,garlic clove,kitunguu saumu
+life.spices_grains,cooking oil,mafuta ya kupikia
+life.clothing,shirt,shati
+life.clothing,trousers,suruali
+life.clothing,dress,gauni
+life.clothing,skirt,sketi
+life.clothing,coat,koti
+life.clothing,sweater,sweta
+life.clothing,belt,mkanda
+life.clothing,socks,soksi
+life.clothing,shoes,viatu
+life.clothing,sandals,sandali
+life.clothing,boots,buti
+life.clothing,pocket,mfuko
+life.clothing,button,kifungo
+life.clothing,zipper,zipu
+life.clothing,sleeve,mkono wa shati
+life.clothing,collar,kola
+life.clothing,pajamas,pajama
+life.clothing,traditional dress,vazi la kitamaduni
+life.clothing,headscarf,hijabu
+life.clothing,turban,kilemba
+life.clothing,cap,kofia
+life.clothing,raincoat,koti la mvua
+life.clothing,gloves clothing,glavu za baridi
+life.clothing,umbrella,mwavuli
+life.clothing,uniform clothing,sare ya kazi
+home.furniture,sofa bed,kochi kitanda
+home.furniture,bunk bed,kitanda cha ghorofa
+home.furniture,dressing table,meza ya kujipodoa
+home.furniture,wall shelf,rafu ya ukutani
+home.furniture,office chair,kiti cha ofisini
+home.furniture,folding chair,kiti kinachokunjwa
+home.furniture,chest,kasha
+home.furniture,screen divider,kigawanyishi
+home.house_rooms,dining room,chumba cha kulia chakula
+home.house_rooms,children's room,chumba cha watoto
+home.house_rooms,prayer room,chumba cha sala
+home.house_rooms,terrace,kibaraza cha juu
+home.house_rooms,porch,kibaraza
+home.house_rooms,courtyard,uga
+home.house_rooms,pantry,stoo ya chakula
+home.house_rooms,stairs,ngazi
+home.house_rooms,chimney,bomba la moshi
+home.house_rooms,fence,uzio
+home.tools_repair,paint,rangi
+home.tools_repair,paint roller,roli ya rangi
+home.tools_repair,wire,waya
+home.tools_repair,pipe,bomba
+home.tools_repair,tap,koki
+home.tools_repair,leak,uvujaji
+home.tools_repair,crack,ufa
+home.tools_repair,hole,tundu
+home.tools_repair,tool,zana
+home.tools_repair,measure,pima
+home.tools_repair,tighten,kaza
+home.tools_repair,loosen,legeza
+home.tools_repair,paint wall,piga rangi ukuta
+home.electronics,earphones,vipokea sauti vya masikioni
+home.electronics,microphone,maikrofoni
+home.electronics,webcam,kamera ya wavuti
+home.electronics,hard drive,diski kuu
+home.electronics,wifi,wai-fai
+home.electronics,bluetooth,blututhi
+home.electronics,touch screen,skrini ya kugusa
+home.electronics,fan,feni
+home.electronics,air conditioner,kiyoyozi
+home.electronics,heater,hita
+home.electronics,refrigerator,jokofu
+home.electronics,microwave,maikrowevu
+home.electronics,vacuum cleaner,kisafisha utupu
+home.electronics,water heater,hita ya maji
+home.electronics,electric kettle,birika la umeme
+home.electronics,remote battery,betri ya rimoti
+home.electronics,power cut,kukatika kwa umeme
+home.electronics,turn on,washa
+home.electronics,turn off,zima
+home.electronics,charge,chaji
+home.electronics,plug in,chomeka
+life.drinks,cup of tea,kikombe cha chai
+life.drinks,cup of water,kikombe cha maji
+life.drinks,glass,glasi
+life.drinks,bottle,chupa
+life.drinks,jug,jagi
+life.drinks,straw,mrija
+life.drinks,sugar in tea,sukari kwenye chai
+life.drinks,black tea,chai ya rangi
+life.drinks,spiced tea,chai ya viungo
+life.drinks,sweet drink,kinywaji kitamu
+life.drinks,sip,kunywa kidogo
+life.drinks,quench thirst,kata kiu
+life.drinks,pour water,mimina maji
+life.drinks,boiled water,maji ya kuchemshwa
+life.dairy_bakery,paneer,paneer
+life.dairy_bakery,naan,naan
+life.dairy_bakery,roti,roti
+life.dairy_bakery,paratha,parata
+life.dairy_bakery,sandwich,sandwichi
+life.dairy_bakery,pizza,piza
+life.dairy_bakery,cereal,nafaka ya kifungua kinywa
+life.dairy_bakery,omelette,omeleti
+life.dairy_bakery,boiled egg,yai la kuchemsha
+life.dairy_bakery,fried egg,yai la kukaanga
+life.dairy_bakery,whipped cream,krimu iliyochapwa
+life.dairy_bakery,loaf,mkate mzima
+life.dairy_bakery,crumb,chembe ya mkate
+life.dairy_bakery,crust,ganda la mkate
+life.meat_fish,rice and chicken,wali na kuku
+life.meat_fish,fish curry,mchuzi wa samaki
+life.meat_fish,chicken breast,kifua cha kuku
+life.meat_fish,goat meat,nyama ya mbuzi
+life.meat_fish,sausage,soseji
+life.meat_fish,fresh meat,nyama mbichi
+life.meat_fish,fishing net,wavu wa kuvulia
+life.meat_fish,fishbone,mwiba wa samaki
+life.meat_fish,egg,yai
+life.restaurant,waitress,mhudumu wa kike
+life.restaurant,buffet,bufee
+life.restaurant,fast food,chakula cha haraka
+life.restaurant,café,kafe
+life.restaurant,canteen,kantini
+life.restaurant,sweet dish,chakula kitamu
+life.restaurant,spicy food,chakula chenye pilipili
+life.restaurant,not spicy,chakula kisicho na pilipili
+life.restaurant,water please,naomba maji
+life.restaurant,the bill please,naomba bili
+life.restaurant,enjoy your meal,furahia mlo wako
+life.restaurant,I am vegetarian,mimi ni mlaji wa mboga tu
+life.restaurant,salt shaker,chombo cha chumvi
+life.restaurant,tray,trei
+life.personal_care,shaving,kunyoa
+life.personal_care,brushing teeth,kupiga mswaki
+life.personal_care,washing hair,kuosha nywele
+life.personal_care,trimming nails,kukata kucha
+life.personal_care,combing hair,kuchana nywele
+life.personal_care,ablution,udhu
+life.personal_care,bathroom mirror,kioo cha bafuni
+life.personal_care,bath towel,taulo ya kuogea
+life.personal_care,hair dryer,kaushio la nywele
+life.personal_care,cream,krimu ya ngozi
+life.personal_care,henna,kina
+life.personal_care,kohl,wanja
+life.personal_care,oil massage,masaji ya mafuta
+life.medical,sick,anayeumwa
+life.medical,sore throat,koo linauma
+life.medical,runny nose,mafua ya pua
+life.medical,sneeze,kupiga chafya
+life.medical,dizzy,kizunguzungu
+life.medical,vomit,kutapika
+life.medical,diarrhea,kuhara
+life.medical,rash,vipele
+life.medical,swelling,uvimbe
+life.medical,X-ray,eksirei
+life.medical,vaccination,chanjo
+life.medical,eye drops,matone ya macho
+life.medical,cough syrup,sirapu ya kikohozi
+life.medical,painkiller,dawa ya kutuliza maumivu
+life.medical,ointment,marhamu
+life.medical,wheelchair,kiti cha magurudumu
+life.medical,crutches,mikongojo
+life.medical,health,afya
+life.medical,rest,mapumziko
+life.shopping,bargain,kuomba punguzo
+life.shopping,sale,mauzo
+life.shopping,brand,chapa
+life.shopping,label,lebo
+life.shopping,fresh,safi
+life.shopping,packet,pakiti
+life.shopping,weigh,pima uzito
+life.shopping,scale shop,mizani ya dukani
+life.shopping,try on,jaribu nguo
+life.shopping,fitting room,chumba cha kujaribia nguo
+life.shopping,return,rudisha
+life.shopping,refund,kurejeshewa pesa
+life.shopping,online shopping,ununuzi mtandaoni
+life.shopping,delivery,uwasilishaji
+life.shopping,order online,agiza mtandaoni
+life.shopping,shopping mall,jengo la maduka
+life.shopping,grocery store,duka la vyakula
+life.hobbies,reading books,kusoma vitabu
+life.hobbies,painting pictures,kuchora picha
+life.hobbies,taking photos,kupiga picha
+life.hobbies,growing plants,kupanda mimea
+life.hobbies,bird watching,kuangalia ndege
+life.hobbies,walking in the park,kutembea bustanini
+life.hobbies,board game,mchezo wa ubaoni
+life.hobbies,carrom,karomu
+life.hobbies,ludo,ludo
+life.hobbies,jigsaw,fumbo la picha
+life.hobbies,embroidery,darizi
+life.hobbies,pottery,ufinyanzi
+life.hobbies,woodwork,useremala
+life.hobbies,storytelling,kusimulia hadithi
+life.hobbies,learning languages,kujifunza lugha
+life.hobbies,memorizing,kukariri
+life.hobbies,exploring,kuchunguza
