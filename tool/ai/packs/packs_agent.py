@@ -296,6 +296,9 @@ class Agent:
                 for k, ws in self.concepts.items() if self.in_tree(k) for cid, w in ws.items()}
         emoji = {f'{cat}': c.get('emoji', '') for cat, c in self.catalog.items()}
         emoji.update({f'{k}.{cid}': w['emoji'] for k, ws in self.concepts.items() for cid, w in ws.items() if w.get('emoji')})
+        # English words that came from the user's own lists (v_en_..., not concepts) stay.
+        kept = load(os.path.join(self.root, 'packs', 'en.json'), {}).get('items', {})
+        items = {**{k: v for k, v in kept.items() if k not in items and isinstance(v, str)}, **items}
         en_pack = {'lang': 'en', 'names': names, 'items': items, 'emoji': emoji}
         levels.tag_pack(en_pack, 'en')
         save(os.path.join(self.root, 'packs', 'en.json'), en_pack)
