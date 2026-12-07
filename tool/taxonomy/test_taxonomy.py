@@ -47,6 +47,22 @@ class TaxonomyTest(unittest.TestCase):
             used |= set(m.values())
         self.assertEqual(used, set(leaves()))
 
+    def test_name_files_use_known_titles(self):
+        import glob
+        titles = {g['en'] for g in TREE['groups']}
+        titles |= {s['en'] for g in TREE['groups'] for s in g['sections']}
+        titles |= {l['en'] for g in TREE['groups'] for s in g['sections'] for l in s['leaves']}
+        for path in glob.glob(f'{HERE}/../../assets/taxonomy/names/*.json'):
+            names = json.load(open(path, encoding='utf-8'))
+            self.assertLessEqual(set(names), titles, path)
+            self.assertTrue(all(v.strip() for v in names.values()), path)
+
+    def test_assets_match_tool_output(self):
+        for f in ('sections.json', 'alias.json'):
+            a = open(f'{HERE}/{f}', encoding='utf-8').read()
+            b = open(f'{HERE}/../../assets/taxonomy/{f}', encoding='utf-8').read()
+            self.assertEqual(a, b, f'copy tool/taxonomy/{f} to assets/taxonomy/')
+
     def test_remap(self):
         self.assertEqual(remap('home.kitchen.bowl'), 'home.kitchen_dishes.bowl')
         self.assertEqual(remap('life.body_health.heart'), 'body.body_organs.heart')
