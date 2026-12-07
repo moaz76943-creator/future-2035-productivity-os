@@ -357,5 +357,36 @@ class ListsTest(unittest.TestCase):
         self.assertFalse(mc.leak('ro', 'măr roșu'))
 
 
+class HandTest(unittest.TestCase):
+    def test_hand_words_are_checked_and_merged(self):
+        import os
+        import tempfile
+        import hand
+        import json
+        src = tempfile.mkdtemp()
+        os.makedirs(os.path.join(src, 'packs', 'hand'))
+        with open(os.path.join(src, 'packs', 'hand', 'hi.json'), 'w', encoding='utf-8') as f:
+            json.dump({'a.b.one': 'एक', 'a.b.two': 'दो', 'a.b.dup': 'दो', 'a.b.latin': 'two', 'a.b.have': 'नया'}, f, ensure_ascii=False)
+        pack = {'lang': 'hi', 'names': {}, 'items': {'a.b.have': 'पुराना'}}
+
+        class Fake:
+            lines = []
+
+            def load_pack(self, code):
+                return pack
+
+            def save_pack(self, code, p):
+                pass
+
+            def log(self, m):
+                self.lines.append(m)
+        Fake.src = src
+        n = hand.run(Fake(), {'code': 'hi', 'script': 'Deva'})
+        self.assertEqual(n, 2)
+        self.assertEqual(list(pack['items'].values()).count('दो'), 1)   # the duplicate text was skipped
+        self.assertNotIn('a.b.latin', pack['items'])               # Latin letters in a Devanagari pack
+        self.assertEqual(pack['items']['a.b.have'], 'पुराना')   # existing words are never replaced
+
+
 if __name__ == '__main__':
     unittest.main()
