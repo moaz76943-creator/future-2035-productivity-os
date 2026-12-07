@@ -14,7 +14,7 @@ import rules
 
 # gloss field -> (script used for validation, max words)
 FIELDS = {'en': ('Latn', 3), 'hi': ('Deva', 3), 'ar': ('Arab', 3)}
-BATCH = 40
+BATCH = 60
 _LATIN_IN_NON_LATIN = re.compile(r'[A-Za-z]')
 
 
@@ -91,7 +91,7 @@ def review_prompt(name):
             'inappropriate in any common meaning.')
 
 
-def run(agent, lang, shared, max_batches=4):
+def run(agent, lang, shared, max_batches=12):
     """Adds glosses to one language's pack. Returns how many words were glossed."""
     code, name, script = lang['code'], lang['english'], lang.get('script', 'Latn')
     path, pack = agent.pack_path(code), agent.load_pack(code)

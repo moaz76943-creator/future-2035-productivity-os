@@ -41,7 +41,7 @@ extension _PacksBody on _WordPacksSheetState {
     // List packs use their own ids but share Arabic meanings: match through them.
     final mineByAr = mine.byArabic();
     final enByAr = en.byArabic();
-    final appCode = packCode(context.language.tag);
+    final appCode = packCode(_backTag);
     final enKeys = en.keyByWord();
     String? meaningOf(String key) => packMeaning(
       key,
@@ -105,6 +105,7 @@ extension _PacksBody on _WordPacksSheetState {
             onTap: _backToLanguages,
           ),
         ),
+      if (chosen != null) _backTile(l10n),
       if (_failed)
         Column(
           key: const Key('wordPacksError'),

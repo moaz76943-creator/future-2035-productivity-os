@@ -58,7 +58,7 @@ jobs:
     - name: Build words
       if: env.SKIP != '1'
       run: "timeout 25m python3 src/tool/ai/packs/packs_agent.py --root content --src\
-        \ src \\\n  --shard ${{ matrix.shard }} --shards 6 --minutes 22 --langs \"$DF_LANGS\" || echo \"\
+        \ src \\\n  --shard ${{ matrix.shard }} --shards 8 --minutes 24 --langs \"$DF_LANGS\" || echo \"\
         agent stopped; saved work is kept\"\n"
     - name: Validate and push
       if: env.SKIP != '1'

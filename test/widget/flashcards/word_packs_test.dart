@@ -147,4 +147,37 @@ void main() {
     expect(cards.any((c) => RegExp('[\\u0600-\\u06FF]').hasMatch(c.back)), isFalse);
     await closeEnv(tester, env);
   });
+
+  testWidgets('the meaning (back) language can be chosen, not only the app language', (
+    tester,
+  ) async {
+    final env = TestEnv();
+    await pumpScreen(
+      tester,
+      const Scaffold(body: WordPacksSheet()),
+      env: env,
+      overrides: [wordPackSourceProvider.overrideWithValue(_Packs())],
+    );
+    await settle(tester);
+    // The app is English: its meaning language is English (shown once, on the back tile) and
+    // English is not offered as a language to learn.
+    expect(find.byKey(const Key('wordPacksBack')), findsOneWidget);
+    expect(find.text('English'), findsOneWidget);
+    await tester.tap(find.byKey(const Key('wordPacksBack')));
+    await settle(tester);
+    await tester.tap(find.text('Deutsch').last);
+    await settle(tester);
+    // Now German is the meaning language and English can be learned.
+    await tester.tap(find.text('English').last);
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('wordPacksAddAll')));
+    await settle(tester);
+    final repo = FlashcardsRepository(env.db, env.clock);
+    final decks = await tester.runAsync(() => repo.watchDecks().first);
+    final cards = await tester.runAsync(() => repo.practiceCards(decks!.single.id));
+    expect(cards!.map((c) => c.front), containsAll(['sofa', 'lamp']));
+    expect(cards.any((c) => c.back.contains('das Sofa')), isTrue);
+    expect(cards.any((c) => c.back.contains('sofa')), isFalse);
+    await closeEnv(tester, env);
+  });
 }

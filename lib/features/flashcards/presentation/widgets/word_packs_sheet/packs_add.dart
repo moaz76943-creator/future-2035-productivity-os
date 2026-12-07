@@ -23,7 +23,7 @@ extension _PacksAdd on _WordPacksSheetState {
         _update(() => _doneCount++);
       }
       final repo = ref.read(flashcardsRepositoryProvider);
-      final myTag = context.language.tag;
+      final myTag = _backTag;
       if (cards.isNotEmpty) {
         final id = await repo.createDeck(
           title,
