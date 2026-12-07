@@ -43,7 +43,7 @@
       "paid_models": [
         "google/gemini-4-neon"
       ],
-      "timeout": 120
+      "timeout": 75
     },
     {
       "name": "groq",
@@ -73,7 +73,7 @@
         "moonshotai/kimi-k3.1-pro",
         "z-ai/glm-5.3-flash"
       ],
-      "timeout": 120
+      "timeout": 75
     }
   ],
   "scores": {

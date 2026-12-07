@@ -47,7 +47,7 @@ def fill(agent, max_branches=40):
         band = levels.band_hint(len(have), TARGET)
         prompt = (f'Topic: {c["en"]} > {title} (level: {band})\nAlready listed (do not repeat): '
                   f'{", ".join(v["en"] for v in have.values()) or "none"}\n'
-                      f'Give {min(30, TARGET - len(have))} more common words for this topic.')
+                      f'Give {min(40, TARGET - len(have))} more common words for this topic.')
         system = ('You build vocabulary lists for a language-learning app. ' + rules.POLICY +
                   ' Each item: plain English word (no article), a short note that fixes the sense, '
                   'and one emoji only for objects, food, plants, weather or places ("" for anything '
