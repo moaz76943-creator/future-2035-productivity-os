@@ -630,15 +630,35 @@
   }
  },
  "home.colors": {
+  "alabaster": {
+   "emoji": "",
+   "en": "alabaster",
+   "note": "a pale, translucent white"
+  },
   "amber": {
    "emoji": "",
    "en": "amber",
    "note": "warm orange‑brown hue"
   },
+  "amethyst": {
+   "emoji": "",
+   "en": "amethyst",
+   "note": "a deep purple gemstone hue"
+  },
+  "apricot": {
+   "emoji": "",
+   "en": "apricot",
+   "note": "a soft orange‑pink like the fruit"
+  },
   "aquamarine": {
    "emoji": "",
    "en": "aquamarine",
    "note": "clear blue-green like sea water"
+  },
+  "auburn": {
+   "emoji": "",
+   "en": "auburn",
+   "note": "a reddish‑brown hair color"
   },
   "azure": {
    "emoji": "",
@@ -650,6 +670,11 @@
    "emoji": "",
    "en": "beige",
    "note": ""
+  },
+  "bisque": {
+   "emoji": "",
+   "en": "bisque",
+   "note": "a pale, slightly pinkish beige"
   },
   "black": {
    "ar": "أسود",
@@ -674,6 +699,16 @@
    "en": "brown",
    "note": ""
   },
+  "carmine": {
+   "emoji": "",
+   "en": "carmine",
+   "note": "a vivid red pigment"
+  },
+  "celadon": {
+   "emoji": "",
+   "en": "celadon",
+   "note": "a pale greenish‑blue ceramic glaze"
+  },
   "cerulean": {
    "emoji": "",
    "en": "cerulean",
@@ -689,6 +724,21 @@
    "en": "chartreuse",
    "note": "vivid yellow‑green"
   },
+  "chestnut": {
+   "emoji": "",
+   "en": "chestnut",
+   "note": "a rich brown like the nut"
+  },
+  "cinnamon": {
+   "emoji": "",
+   "en": "cinnamon",
+   "note": "a warm brownish‑orange spice tone"
+  },
+  "citrine": {
+   "emoji": "",
+   "en": "citrine",
+   "note": "a transparent yellow‑green gemstone shade"
+  },
   "cobalt": {
    "emoji": "",
    "en": "cobalt",
@@ -703,6 +753,11 @@
    "emoji": "",
    "en": "coral",
    "note": "soft pinkish‑orange"
+  },
+  "cornflower": {
+   "emoji": "",
+   "en": "cornflower",
+   "note": "a light blue‑violet like the flower"
   },
   "cream": {
    "emoji": "",
@@ -726,22 +781,52 @@
    "en": "dark",
    "note": ""
   },
+  "drab": {
+   "emoji": "",
+   "en": "drab",
+   "note": "a dull, muted brownish‑gray"
+  },
+  "ecru": {
+   "emoji": "",
+   "en": "ecru",
+   "note": "a light grayish‑yellow beige"
+  },
   "emerald": {
    "ar": "زمردي",
    "emoji": "",
    "en": "emerald",
    "note": ""
   },
+  "fawn": {
+   "emoji": "",
+   "en": "fawn",
+   "note": "a light yellowish‑brown like a young deer"
+  },
+  "flax": {
+   "emoji": "",
+   "en": "flax",
+   "note": "a pale, grayish‑green like the fiber"
+  },
   "fuchsia": {
    "emoji": "",
    "en": "fuchsia",
    "note": "vivid purplish‑red"
+  },
+  "garnet": {
+   "emoji": "",
+   "en": "garnet",
+   "note": "a deep red gemstone color"
   },
   "gold": {
    "ar": "ذهبي",
    "emoji": "",
    "en": "gold",
    "note": ""
+  },
+  "goldenrod": {
+   "emoji": "",
+   "en": "goldenrod",
+   "note": "a bright yellow‑green like the plant"
   },
   "gray": {
    "ar": "رمادي",
@@ -754,6 +839,11 @@
    "emoji": "",
    "en": "green",
    "note": ""
+  },
+  "heliotrope": {
+   "emoji": "",
+   "en": "heliotrope",
+   "note": "a vivid purple‑pink like the flower"
   },
   "indigo": {
    "ar": "نيلي",
@@ -777,10 +867,20 @@
    "en": "jade",
    "note": "pale to deep green gemstone tone"
   },
+  "khaki": {
+   "emoji": "",
+   "en": "khaki",
+   "note": "a dusty yellow‑brown military fabric tone"
+  },
   "lavender": {
    "emoji": "",
    "en": "lavender",
    "note": "light purple"
+  },
+  "lemon": {
+   "emoji": "",
+   "en": "lemon",
+   "note": "a bright, acidic yellow like the citrus fruit"
   },
   "light": {
    "ar": "فاتح",
@@ -2138,6 +2238,11 @@
   }
  },
  "life.food_drink": {
+  "appetite": {
+   "emoji": "",
+   "en": "appetite",
+   "note": "natural desire to eat food"
+  },
   "avocado": {
    "emoji": "🥑",
    "en": "avocado",
@@ -2149,11 +2254,21 @@
    "en": "beef",
    "note": ""
   },
+  "beverage": {
+   "emoji": "🥤",
+   "en": "beverage",
+   "note": "hot or cold drink such as tea or juice"
+  },
   "biscuit": {
    "ar": "بسكويت",
    "emoji": "",
    "en": "biscuit",
    "note": ""
+  },
+  "blend": {
+   "emoji": "",
+   "en": "blend",
+   "note": "mix ingredients together until smooth"
   },
   "bread": {
    "ar": "خبز",
@@ -2166,6 +2281,11 @@
    "emoji": "",
    "en": "breakfast",
    "note": ""
+  },
+  "brine": {
+   "emoji": "",
+   "en": "brine",
+   "note": "water heavily salted for preserving or flavoring food"
   },
   "broth": {
    "ar": "حساء مرق",
@@ -2189,6 +2309,11 @@
    "emoji": "🥫",
    "en": "canned",
    "note": "sealed and preserved in a metal container"
+  },
+  "caramelize": {
+   "emoji": "",
+   "en": "caramelize",
+   "note": "heat sugar slowly until it turns brown and sweet"
   },
   "carrot": {
    "emoji": "🥕",
@@ -2222,6 +2347,21 @@
    "emoji": "🥒",
    "en": "cucumber",
    "note": "a long, green, watery vegetable eaten raw"
+  },
+  "cuisine": {
+   "emoji": "",
+   "en": "cuisine",
+   "note": "style of cooking associated with a country or region"
+  },
+  "delicacy": {
+   "emoji": "",
+   "en": "delicacy",
+   "note": "rare or expensive food considered especially tasty"
+  },
+  "digest": {
+   "emoji": "",
+   "en": "digest",
+   "note": "break down food in the stomach so the body can use it"
   },
   "dinner": {
    "ar": "عشاء",
@@ -2289,6 +2429,11 @@
    "en": "ice cream",
    "note": ""
   },
+  "ingredient": {
+   "emoji": "",
+   "en": "ingredient",
+   "note": "one of the foods used to make a dish"
+  },
   "jam": {
    "ar": "مربى",
    "emoji": "",
@@ -2318,11 +2463,31 @@
    "en": "lunch",
    "note": ""
   },
+  "marinate": {
+   "emoji": "",
+   "en": "marinate",
+   "note": "soak food in seasoned liquid before cooking"
+  },
   "milk": {
    "ar": "حليب",
    "emoji": "",
    "en": "milk",
    "note": ""
+  },
+  "nourishment": {
+   "emoji": "",
+   "en": "nourishment",
+   "note": "food needed for health, growth, and strength"
+  },
+  "nutrient": {
+   "emoji": "",
+   "en": "nutrient",
+   "note": "substance in food that helps the body grow and stay healthy"
+  },
+  "nutrition": {
+   "emoji": "",
+   "en": "nutrition",
+   "note": "process of getting the food needed for health and growth"
   },
   "olive": {
    "emoji": "🫒",
@@ -2345,6 +2510,11 @@
    "en": "pasta",
    "note": ""
   },
+  "pepper": {
+   "emoji": "🫑",
+   "en": "pepper",
+   "note": "hollow vegetable with seeds, eaten raw or cooked"
+  },
   "pie": {
    "ar": "فطيرة",
    "emoji": "",
@@ -2355,6 +2525,16 @@
    "emoji": "🍍",
    "en": "pineapple",
    "note": "a tropical fruit with rough skin and sweet yellow flesh"
+  },
+  "preserve": {
+   "emoji": "",
+   "en": "preserve",
+   "note": "prepare food so it stays good to eat for a long time"
+  },
+  "protein": {
+   "emoji": "",
+   "en": "protein",
+   "note": "nutrient found in beans, dairy, eggs, and meat"
   },
   "recipe": {
    "emoji": "📖",
@@ -2372,6 +2552,11 @@
    "emoji": "",
    "en": "sandwich",
    "note": ""
+  },
+  "savory": {
+   "emoji": "",
+   "en": "savory",
+   "note": "tasting of salt or spices rather than sugar"
   },
   "seasoning": {
    "emoji": "🧂",
@@ -2405,11 +2590,36 @@
    "en": "spinach",
    "note": "a dark green leafy vegetable eaten cooked or raw"
   },
+  "spread": {
+   "emoji": "",
+   "en": "spread",
+   "note": "soft food such as cheese or jam put on bread"
+  },
+  "staple": {
+   "emoji": "",
+   "en": "staple",
+   "note": "basic food eaten regularly and in large amounts"
+  },
   "tea": {
    "ar": "شاي",
    "emoji": "",
    "en": "tea",
    "note": ""
+  },
+  "texture": {
+   "emoji": "",
+   "en": "texture",
+   "note": "how food feels in the mouth, such as crunchy or smooth"
+  },
+  "vegetarian": {
+   "emoji": "",
+   "en": "vegetarian",
+   "note": "person who does not eat meat or fish"
+  },
+  "vitamin": {
+   "emoji": "",
+   "en": "vitamin",
+   "note": "natural substance in food needed in small amounts for health"
   },
   "water": {
    "ar": "ماء",
@@ -2422,6 +2632,11 @@
    "emoji": "",
    "en": "yogurt",
    "note": ""
+  },
+  "zest": {
+   "emoji": "",
+   "en": "zest",
+   "note": "thin outer peel of citrus fruit used to add flavor"
   }
  },
  "life.produce": {
