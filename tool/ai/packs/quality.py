@@ -23,6 +23,13 @@ def too_many_dropped(drafted, kept):
     return drafted >= MIN_BATCH and (drafted - kept) > DROP_LIMIT * drafted
 
 
+def same_word_in_branch(items, key, word):
+    """True if another word of the same topic already has this exact text (compared without case)."""
+    branch = key.rsplit('.', 1)[0] + '.'
+    low = word.lower()
+    return any(k.startswith(branch) and isinstance(w, str) and w.lower() == low for k, w in items.items())
+
+
 def dedupe(kept, branch_words):
     """Drops words repeated inside one branch (existing words win). Returns the cleaned dict."""
     seen = {w.strip().lower() for w in branch_words}

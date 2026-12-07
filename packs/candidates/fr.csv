@@ -1,0 +1,527 @@
+lang,id,lvl,pos,main,sub,ar,target
+fr,fr_0181,1,n,life,produce,تفاحة,la pomme
+fr,fr_0214,1,n,life,food_drink,خبز,le pain
+fr,fr_0215,1,n,life,food_drink,حليب,le lait
+fr,fr_0220,1,n,life,food_drink,شاي,le thé
+fr,fr_0221,1,n,life,food_drink,قهوة,le café
+fr,fr_0238,2,n,life,food_drink,غداء,le déjeuner
+fr,fr_0239,2,n,life,food_drink,عشاء,le dîner
+fr,fr_0243,1,n,life,spices_grains,أرز,le riz
+fr,fr_0452,1,v,study,core_verbs,يحاول,essaie
+fr,fr_0453,1,v,study,core_verbs,يبدأ,commence
+fr,fr_0454,1,v,study,core_verbs,ينهي,termine
+fr,fr_0455,1,v,study,core_verbs,يبني,construis
+fr,fr_0456,1,v,study,core_verbs,يختار,choisis
+fr,fr_0457,1,v,study,core_verbs,يبحث,cherche
+fr,fr_0458,1,v,study,core_verbs,يجد,trouve
+fr,fr_0459,1,v,study,core_verbs,يشتري,achète
+fr,fr_0460,1,v,study,core_verbs,يطبخ,prépare à manger
+fr,fr_0461,1,v,study,core_verbs,ينظف,nettoie
+fr,fr_0462,1,v,study,core_verbs,يحلل,analyse
+fr,fr_0463,1,v,study,core_verbs,يقارن,compare
+fr,fr_0464,1,v,study,core_verbs,ينظم,organise
+fr,fr_0465,1,v,study,core_verbs,يحسن,améliore
+fr,fr_0466,1,v,study,core_verbs,يكتشف,découvre
+fr,fr_0467,1,v,study,core_verbs,يلخص,résume
+fr,fr_0468,1,v,study,core_verbs,يطور,développe
+fr,fr_0469,1,v,study,core_verbs,يشارك,partage
+fr,fr_0471,2,v,study,core_verbs,يخطط,planifie
+fr,fr_0472,3,v,study,verbs_daily,يتدرب,pratique
+fr,fr_0517,1,phr,study,polite_phrases,صباح الخير,bon matin
+fr,fr_0647,2,n,world,city_directions,صيدلية,la pharmacie
+fr,fr_0661,1,n,world,jobs_sports,طبيب,le médecin
+fr,fr_0721,1,adj,home,colors,أحمر فاتح,rouge clair
+fr,fr_0722,1,adj,home,colors,أزرق فاتح,bleu clair
+fr,fr_0723,1,adj,home,colors,أخضر فاتح,vert clair
+fr,fr_0724,1,adj,home,colors,أصفر فاتح,jaune clair
+fr,fr_0725,1,adj,home,colors,أزرق داكن,bleu foncé
+fr,fr_0726,1,adj,home,colors,أخضر داكن,vert foncé
+fr,fr_0727,2,adj,home,colors,برتقالي فاتح,orange clair
+fr,fr_0728,2,adj,home,colors,وردي فاتح,rose clair
+fr,fr_0729,2,adj,home,colors,بنفسجي داكن,violet foncé
+fr,fr_0730,2,adj,home,colors,بني فاتح,marron clair
+fr,fr_0731,3,adj,home,colors,لون محايد,couleur neutre
+fr,fr_0732,3,adj,home,colors,لون دافئ,couleur chaude
+fr,fr_0733,1,n,home,kitchen,ملعقة صغيرة,une petite cuillère
+fr,fr_0735,1,n,home,kitchen,وعاء طعام,un bol de nourriture
+fr,fr_0736,1,n,home,kitchen,كوب ماء,un verre d eau
+fr,fr_0737,2,n,home,kitchen,إناء طبخ,un faitout
+fr,fr_0738,2,n,home,kitchen,طقم أطباق,un service d assiettes
+fr,fr_0739,2,n,home,kitchen,حامل أواني,une manique
+fr,fr_0740,2,n,home,kitchen,برطمان زجاجي,un bocal en verre
+fr,fr_0741,3,n,home,kitchen,مقياس المطبخ,une balance de cuisine
+fr,fr_0742,3,n,home,kitchen,مؤقت الطبخ,un minuteur de cuisine
+fr,fr_0743,3,n,home,kitchen,وعاء خلط,un saladier
+fr,fr_0744,3,n,home,kitchen,رف التوابل,une étagère à épices
+fr,fr_0745,1,n,home,bathroom,منشفة صغيرة,une petite serviette
+fr,fr_0747,1,n,home,bathroom,صابون يدين,un savon pour les mains
+fr,fr_0748,2,n,home,bathroom,حوض الاستحمام,une baignoire
+fr,fr_0749,2,n,home,bathroom,رف الحمام,une étagère de salle de bain
+fr,fr_0750,2,n,home,bathroom,حامل فرشاة الأسنان,un porte brosse à dents
+fr,fr_0751,2,n,home,bathroom,موزع الصابون,un distributeur de savon
+fr,fr_0752,2,n,home,bathroom,منشفة قطنية,une serviette en coton
+fr,fr_0753,3,n,home,bathroom,خزانة الأدوية,une armoire à pharmacie
+fr,fr_0754,3,n,home,bathroom,تهوية الحمام,une aération de salle de bain
+fr,fr_0755,3,n,home,bathroom,ممسحة الحمام,une raclette de bain
+fr,fr_0756,3,n,home,bathroom,حوض غسيل الوجه,une cuvette de toilette
+fr,fr_0757,1,n,home,bedroom,وسادة ناعمة,un oreiller doux
+fr,fr_0758,1,n,home,bedroom,بطانية دافئة,une couverture chaude
+fr,fr_0759,1,n,home,bedroom,سرير مفرد,un lit simple
+fr,fr_0760,2,n,home,bedroom,سرير مزدوج,un lit double
+fr,fr_0761,2,n,home,bedroom,خزانة الثياب,une penderie
+fr,fr_0762,2,n,home,bedroom,مصباح السرير,une lampe de chevet
+fr,fr_0763,2,n,home,bedroom,ملاءة نظيفة,un drap propre
+fr,fr_0764,2,n,home,bedroom,بطانية قطنية,une couverture en coton
+fr,fr_0765,3,n,home,bedroom,غرفة هادئة,une chambre calme
+fr,fr_0766,3,n,home,bedroom,مسند الظهر,un dossier de soutien
+fr,fr_0767,3,n,home,bedroom,مقعد صغير,un petit tabouret
+fr,fr_0768,3,n,home,bedroom,غطاء المرتبة,une housse de matelas
+fr,fr_0769,1,n,home,living,طاولة خشبية,une table en bois
+fr,fr_0770,1,n,home,living,كرسي خشبي,une chaise en bois
+fr,fr_0771,1,n,home,appliances,ثلاجة منزلية,un réfrigérateur
+fr,fr_0773,2,n,home,living,مصباح أرضي,un lampadaire
+fr,fr_0776,2,n,home,garden_clean,بذور الزهور,des graines de fleurs
+fr,fr_0777,3,n,home,living,إضاءة طبيعية,une lumière naturelle
+fr,fr_0778,3,n,home,appliances,كفاءة الطاقة,l efficacité énergétique
+fr,fr_0779,3,n,home,garden_clean,أدوات البستنة,des outils de jardinage
+fr,fr_0780,3,n,home,garden_clean,سقي النباتات,arroser les plantes
+fr,fr_0781,1,n,life,produce,تفاحة خضراء,une pomme verte
+fr,fr_0782,1,n,life,produce,موز طازج,une banane fraîche
+fr,fr_0783,1,n,life,produce,بطاطس مسلوقة,une pomme de terre bouillie
+fr,fr_0784,2,n,life,produce,فواكه طازجة,des fruits frais
+fr,fr_0785,2,n,life,produce,خضروات طازجة,des légumes frais
+fr,fr_0786,2,n,life,produce,عصير طازج,un jus frais
+fr,fr_0787,2,n,life,produce,شريحة ليمون,une tranche de citron
+fr,fr_0788,3,n,life,produce,حصاد الموسم,la récolte de saison
+fr,fr_0789,3,n,life,produce,منتجات عضوية,des produits biologiques
+fr,fr_0790,3,n,life,produce,قيمة غذائية,la valeur nutritive
+fr,fr_0791,1,n,life,food_drink,كوب حليب,un verre de lait
+fr,fr_0792,1,n,life,food_drink,قطعة خبز,un morceau de pain
+fr,fr_0793,1,n,life,food_drink,ماء بارد,de l eau froide
+fr,fr_0794,2,n,life,food_drink,حساء ساخن,une soupe chaude
+fr,fr_0795,2,n,life,food_drink,شاي دافئ,un thé tiède
+fr,fr_0796,2,n,life,food_drink,وجبة متوازنة,un repas équilibré
+fr,fr_0797,2,n,life,food_drink,سمك مشوي,un poisson grillé
+fr,fr_0798,3,n,life,food_drink,نظام غذائي صحي,une alimentation saine
+fr,fr_0799,3,n,life,food_drink,طعام منزلي,un plat fait maison
+fr,fr_0800,3,n,life,food_drink,شرب الماء,boire de l eau
+fr,fr_0801,1,n,life,spices_grains,أرز أبيض,du riz blanc
+fr,fr_0802,1,n,life,spices_grains,ملح الطعام,du sel de table
+fr,fr_0803,2,n,life,spices_grains,حبوب كاملة,des céréales complètes
+fr,fr_0804,2,n,life,spices_grains,أرز بني,du riz complet
+fr,fr_0805,2,n,life,spices_grains,تتبيلة طبيعية,un assaisonnement naturel
+fr,fr_0806,2,n,life,spices_grains,عشبة عطرية,une herbe aromatique
+fr,fr_0807,3,n,life,spices_grains,بذور صحية,des graines saines
+fr,fr_0808,3,n,life,spices_grains,دقيق القمح,de la farine de blé
+fr,fr_0809,3,n,life,spices_grains,مكسرات طبيعية,des noix naturelles
+fr,fr_0810,3,n,life,spices_grains,توابل خفيفة,des épices douces
+fr,fr_0811,1,n,life,clothing,قميص أبيض,une chemise blanche
+fr,fr_0812,1,n,life,clothing,بنطال أزرق,un pantalon bleu
+fr,fr_0813,2,n,life,clothing,معطف شتوي,un manteau d hiver
+fr,fr_0814,2,n,life,clothing,حذاء مريح,une chaussure confortable
+fr,fr_0815,2,n,life,clothing,ملابس قطنية,des vêtements en coton
+fr,fr_0816,2,n,life,clothing,قبعة شمسية,un chapeau de soleil
+fr,fr_0817,3,n,life,clothing,ملابس يومية,des vêtements quotidiens
+fr,fr_0818,3,n,life,clothing,قماش ناعم,un tissu doux
+fr,fr_0819,3,n,life,clothing,مقاس مناسب,une taille adaptée
+fr,fr_0820,3,n,life,clothing,حقيبة مدرسية,un cartable scolaire
+fr,fr_0821,1,n,life,body_health,يد يمنى,la main droite
+fr,fr_0822,1,n,life,body_health,يد يسرى,la main gauche
+fr,fr_0823,2,n,life,body_health,جسم سليم,un corps sain
+fr,fr_0824,2,n,life,body_health,تنفس عميق,une respiration profonde
+fr,fr_0825,2,n,life,body_health,نوم كافٍ,un sommeil suffisant
+fr,fr_0826,2,n,life,body_health,نشاط بدني,une activité physique
+fr,fr_0827,3,n,life,body_health,عادات صحية,des habitudes saines
+fr,fr_0828,3,n,life,body_health,رعاية صحية,les soins de santé
+fr,fr_0829,3,n,life,body_health,تركيز ذهني,la concentration mentale
+fr,fr_0830,3,n,life,body_health,تعافٍ سريع,un rétablissement rapide
+fr,fr_0831,1,n,life,family_traits,فرد العائلة,un membre de la famille
+fr,fr_0832,1,adj,life,family_traits,طيب القلب,bon cœur
+fr,fr_0833,2,n,life,family_traits,صديق مخلص,un ami fidèle
+fr,fr_0834,2,adj,life,family_traits,متعاون جداً,très coopératif
+fr,fr_0835,2,adj,life,family_traits,منضبط,discipliné
+fr,fr_0836,2,adj,life,family_traits,محترم,respectueux
+fr,fr_0837,3,n,life,family_traits,روح التعاون,l esprit d équipe
+fr,fr_0838,3,adj,life,family_traits,واثق بنفسه,confiant en soi
+fr,fr_0839,3,adj,life,family_traits,حريص على التعلم,désireux d apprendre
+fr,fr_0840,3,adj,life,family_traits,متزن,équilibré
+fr,fr_0841,3,v,study,verbs_daily,يقرأ الآن,il lit maintenant
+fr,fr_0842,3,v,study,verbs_daily,قرأ أمس,il a lu hier
+fr,fr_0843,3,v,study,verbs_daily,سيقرأ غداً,il lira demain
+fr,fr_0844,3,v,study,verbs_daily,يكتب الآن,il écrit maintenant
+fr,fr_0845,3,v,study,verbs_daily,كتب رسالة,il a écrit une note
+fr,fr_0846,3,v,study,verbs_daily,يتعلم بجد,il apprend vite
+fr,fr_0847,3,v,study,verbs_daily,تعلم درساً,il a appris une leçon
+fr,fr_0848,3,v,study,verbs_daily,يدرس يومياً,il étudie chaque jour
+fr,fr_0849,3,v,study,verbs_daily,درس بتركيز,il a étudié attentivement
+fr,fr_0850,3,v,study,verbs_daily,يستمع جيداً,il écoute attentivement
+fr,fr_0851,3,v,study,verbs_daily,يتحدث بوضوح,il parle clairement
+fr,fr_0852,3,v,study,verbs_daily,يذهب مبكراً,il part tôt
+fr,fr_0853,3,v,study,verbs_daily,ذهب إلى المدرسة,il est allé à l école
+fr,fr_0854,3,v,study,verbs_daily,يأكل ببطء,il mange lentement
+fr,fr_0855,3,v,study,verbs_daily,يشرب الماء,il boit de l eau
+fr,fr_0856,3,v,study,verbs_daily,ينام مبكراً,il dort tôt
+fr,fr_0857,3,v,study,verbs_daily,يعمل بجدية,il travaille sérieusement
+fr,fr_0858,3,v,study,verbs_daily,يلعب خارجاً,il joue dehors
+fr,fr_0859,3,v,study,verbs_daily,يساعد الآخرين,il aide les autres
+fr,fr_0860,3,v,study,verbs_daily,يفهم القاعدة,il comprend la règle
+fr,fr_0861,3,v,study,verbs_daily,يتذكر بوضوح,il se souvient clairement
+fr,fr_0862,3,v,study,verbs_daily,يشرح الفكرة,il explique l idée
+fr,fr_0863,3,v,study,verbs_daily,يبدأ المشروع,il commence aujourd hui
+fr,fr_0864,3,v,study,verbs_daily,ينهي المهمة,il termine tôt
+fr,fr_0865,3,v,study,verbs_daily,ينظم الوقت,il organise son temps
+fr,fr_0866,1,n,study,school,قلم أزرق,un stylo bleu
+fr,fr_0867,1,n,study,school,ورقة بيضاء,une feuille blanche
+fr,fr_0868,1,n,study,numbers_time,اثنان,deux
+fr,fr_0869,1,n,study,numbers_time,ثلاثة,trois
+fr,fr_0870,1,n,study,numbers_time,أربعة,quatre
+fr,fr_0871,1,n,study,numbers_time,خمسة,cinq
+fr,fr_0872,1,n,study,numbers_time,ستة,six
+fr,fr_0873,1,n,study,numbers_time,سبعة,sept
+fr,fr_0874,1,n,study,numbers_time,ثمانية,huit
+fr,fr_0875,1,n,study,numbers_time,تسعة,neuf
+fr,fr_0876,1,adv,study,grammar_links,الآن فوراً,tout de suite
+fr,fr_0877,1,phr,study,polite_phrases,أهلاً وسهلاً,bienvenue ici
+fr,fr_0878,2,n,study,school,ملاحظة مهمة,une note importante
+fr,fr_0879,2,n,study,school,خطة دراسية,un plan d étude
+fr,fr_0880,2,n,study,office_tech,شاشة لمس,un écran tactile
+fr,fr_0881,2,n,study,office_tech,اتصال سريع,une connexion rapide
+fr,fr_0882,2,n,study,numbers_time,ربع ساعة,un quart d heure
+fr,fr_0883,2,n,study,numbers_time,يوم دراسي,une journée d école
+fr,fr_0884,2,adv,study,grammar_links,في كل مكان,partout
+fr,fr_0885,2,adv,study,grammar_links,بهدوء,calmement
+fr,fr_0886,2,phr,study,polite_phrases,شكراً على المساعدة,merci pour l aide
+fr,fr_0887,2,phr,study,polite_phrases,أراك غداً,à demain
+fr,fr_0888,3,n,study,school,مهارة القراءة,la compétence de lecture
+fr,fr_0889,3,n,study,school,مهارة الكتابة,la compétence d écriture
+fr,fr_0890,3,n,study,school,فهم المقروء,la compréhension écrite
+fr,fr_0891,3,n,study,office_tech,أداة ذكية,un outil intelligent
+fr,fr_0892,3,n,study,office_tech,تنظيم الملفات,l organisation des fichiers
+fr,fr_0893,3,n,study,numbers_time,جدول يومي,un emploi du temps quotidien
+fr,fr_0894,3,n,study,numbers_time,فترة تركيز,une session de concentration
+fr,fr_0895,3,adv,study,grammar_links,بشكل منظم,de manière organisée
+fr,fr_0896,3,adv,study,grammar_links,خطوة بخطوة,étape par étape
+fr,fr_0897,3,adv,study,grammar_links,في الوقت المحدد,à l heure prévue
+fr,fr_0898,3,phr,study,polite_phrases,أتمنى لك يوماً جميلاً,passe une bonne journée
+fr,fr_0899,3,phr,study,polite_phrases,يسعدني مساعدتك,je suis ravi de t aider
+fr,fr_0900,3,phr,study,polite_phrases,بداية موفقة,un bon début
+fr,fr_0901,1,n,world,nature_weather,شمس مشرقة,un soleil brillant
+fr,fr_0902,1,n,world,nature_weather,سماء زرقاء,un ciel bleu
+fr,fr_0903,1,n,world,animals_plants,طائر صغير,un petit oiseau
+fr,fr_0904,1,n,world,animals_plants,كلب ودود,un chien amical
+fr,fr_0905,1,n,world,transport_travel,سيارة جديدة,une voiture neuve
+fr,fr_0906,1,n,world,transport_travel,قطار سريع,un train rapide
+fr,fr_0907,1,n,world,city_directions,شارع نظيف,une rue propre
+fr,fr_0909,1,n,world,jobs_sports,طبيب ماهر,un médecin compétent
+fr,fr_0910,1,n,world,materials_shop,صندوق صغير,une petite boîte
+fr,fr_0911,2,n,world,nature_weather,نسيم الصباح,une brise matinale
+fr,fr_0912,2,n,world,nature_weather,طقس معتدل,un climat doux
+fr,fr_0913,2,n,world,nature_weather,بحر هادئ,une mer calme
+fr,fr_0914,2,n,world,nature_weather,جبل عالٍ,une haute montagne
+fr,fr_0915,2,n,world,animals_plants,غابة خضراء,une forêt verte
+fr,fr_0916,2,n,world,animals_plants,نبات منزلي,une plante d intérieur
+fr,fr_0917,2,n,world,animals_plants,حياة بحرية,la vie marine
+fr,fr_0918,2,n,world,animals_plants,زهرة برية,une fleur sauvage
+fr,fr_0919,2,n,world,transport_travel,حقيبة خفيفة,un sac léger
+fr,fr_0920,2,n,world,transport_travel,رحلة قصيرة,un court trajet
+fr,fr_0921,2,n,world,transport_travel,محطة القطار,la gare ferroviaire
+fr,fr_0922,2,n,world,transport_travel,مقعد المسافر,le siège du passager
+fr,fr_0923,2,n,world,city_directions,حديقة المدينة,un parc municipal
+fr,fr_0924,2,n,world,city_directions,طريق مستقيم,une route droite
+fr,fr_0925,2,n,world,city_directions,اتجاه الشمال,la direction nord
+fr,fr_0926,2,n,world,city_directions,محطة الحافلات,un arrêt de bus
+fr,fr_0927,2,n,world,jobs_sports,عمل جماعي,le travail d équipe
+fr,fr_0928,2,n,world,jobs_sports,تدريب رياضي,un entraînement sportif
+fr,fr_0929,2,n,world,jobs_sports,سباق الجري,une course à pied
+fr,fr_0930,2,n,world,materials_shop,مادة خام,une matière première
+fr,fr_0931,2,n,world,materials_shop,سعر مناسب,un prix juste
+fr,fr_0932,2,n,world,materials_shop,مقياس الوزن,un pèse personne
+fr,fr_0933,2,n,world,materials_shop,تغليف آمن,un emballage sûr
+fr,fr_0934,3,n,world,nature_weather,تغير الفصول,le changement de saisons
+fr,fr_0935,3,n,world,nature_weather,حماية البيئة,la protection de l environnement
+fr,fr_0936,3,n,world,nature_weather,ضوء النهار,la lumière du jour
+fr,fr_0937,3,n,world,nature_weather,ساحل رملي,une côte sablonneuse
+fr,fr_0938,3,n,world,animals_plants,توازن بيئي,l équilibre écologique
+fr,fr_0939,3,n,world,animals_plants,موطن طبيعي,un habitat naturel
+fr,fr_0940,3,n,world,animals_plants,أشجار الظل,des arbres d ombre
+fr,fr_0941,3,n,world,animals_plants,نباتات موسمية,des plantes saisonnières
+fr,fr_0942,3,n,world,transport_travel,وسيلة نقل,un moyen de transport
+fr,fr_0943,3,n,world,transport_travel,تخطيط الرحلة,la planification du voyage
+fr,fr_0944,3,n,world,transport_travel,سلامة السفر,la sécurité du voyage
+fr,fr_0945,3,n,world,transport_travel,مسار مباشر,un itinéraire direct
+fr,fr_0946,3,n,world,city_directions,تخطيط المدينة,l aménagement urbain
+fr,fr_0947,3,n,world,city_directions,إشارات واضحة,des panneaux clairs
+fr,fr_0948,3,n,world,city_directions,منطقة سكنية,un quartier résidentiel
+fr,fr_0949,3,n,world,city_directions,ممر آمن,un passage sûr
+fr,fr_0950,3,n,world,jobs_sports,تطوير المهارات,le développement des compétences
+fr,fr_0951,3,n,world,jobs_sports,لياقة بدنية,la forme physique
+fr,fr_0952,3,n,world,jobs_sports,روح رياضية,l esprit sportif
+fr,fr_0953,3,n,world,jobs_sports,مهنة علمية,une carrière scientifique
+fr,fr_0954,3,n,world,materials_shop,معيار الجودة,une norme de qualité
+fr,fr_0955,3,n,world,materials_shop,تقدير الكمية,l estimation de quantité
+fr,fr_0956,3,n,world,materials_shop,وحدة قياس,une unité de mesure
+fr,fr_0957,3,n,world,materials_shop,حفظ المنتجات,la conservation des produits
+fr,fr_0958,3,n,world,materials_shop,دقة القياس,la précision de mesure
+fr,fr_0959,3,n,world,materials_shop,مواد متينة,des matériaux durables
+fr,fr_0960,2,n,home,living,مقعد مريح,un siège confortable
+fr,fr_0001,1,noun,home,colors,أحمر,couleur rouge
+fr,fr_0002,1,noun,home,colors,أزرق,couleur bleue
+fr,fr_0003,1,noun,home,colors,أخضر,couleur verte
+fr,fr_0004,1,noun,home,colors,أصفر,couleur jaune
+fr,fr_0005,1,noun,home,colors,أبيض,couleur blanche
+fr,fr_0006,1,noun,home,colors,أسود,couleur noire
+fr,fr_0007,1,noun,home,colors,برتقالي,couleur orange
+fr,fr_0008,1,noun,home,colors,بنفسجي,couleur violette
+fr,fr_0009,1,noun,home,colors,رمادي,couleur grise
+fr,fr_0011,1,noun,home,kitchen,كوب,gobelet
+fr,fr_0013,1,noun,home,kitchen,وعاء,grand bol
+fr,fr_0016,1,noun,home,kitchen,سكين مطبخ,couteau de cuisine
+fr,fr_0017,1,noun,home,kitchen,قدر,marmite
+fr,fr_0019,1,noun,home,bathroom,حمام,salle de bain
+fr,fr_0020,1,noun,home,bathroom,صابون,savon doux
+fr,fr_0024,1,noun,home,bathroom,مرآة,miroir mural
+fr,fr_0025,1,noun,home,bathroom,شامبو,shampoing
+fr,fr_0028,1,noun,home,bedroom,غرفة نوم,chambre à coucher
+fr,fr_0029,1,noun,home,bedroom,سرير,lit en bois
+fr,fr_0034,1,noun,home,bedroom,مصباح طاولة,lampe de chevet
+fr,fr_0035,1,noun,home,bedroom,منبه,réveil matin
+fr,fr_0039,1,noun,home,living,طاولة,table en bois
+fr,fr_0041,1,noun,home,living,باب,porte principale
+fr,fr_0042,1,noun,home,living,سجادة,tapis de salon
+fr,fr_0045,1,noun,home,living,رف كتب,étagère à livres
+fr,fr_0047,1,noun,home,appliances,غسالة ملابس,machine à laver
+fr,fr_0049,1,noun,home,appliances,تلفاز,téléviseur
+fr,fr_0051,1,noun,home,appliances,ميكروويف,four à micro ondes
+fr,fr_0052,1,noun,home,appliances,فرن,four électrique
+fr,fr_0058,1,noun,home,garden_clean,دلو,seau en plastique
+fr,fr_0059,1,noun,home,garden_clean,مسحوق غسيل,lessive en poudre
+fr,fr_0062,1,noun,home,garden_clean,تربة,terreau
+fr,fr_0064,2,noun,home,colors,بني,couleur marron
+fr,fr_0065,2,noun,home,colors,وردي,couleur rose
+fr,fr_0066,2,noun,home,colors,ذهبي,couleur dorée
+fr,fr_0067,2,noun,home,colors,فضي,couleur argentée
+fr,fr_0068,2,noun,home,colors,بيج,couleur beige
+fr,fr_0071,2,noun,home,colors,لون فاتح,teinte claire
+fr,fr_0072,2,noun,home,colors,لون داكن,teinte foncée
+fr,fr_0074,2,noun,home,kitchen,مقلاة,poêle à frire
+fr,fr_0075,2,noun,home,kitchen,عيدان طعام,baguettes
+fr,fr_0076,2,noun,home,kitchen,حوض المطبخ,évier de cuisine
+fr,fr_0077,2,noun,home,kitchen,خزانة المطبخ,placard de cuisine
+fr,fr_0084,2,noun,home,bathroom,دش استحمام,cabine de douche
+fr,fr_0085,2,noun,home,bathroom,منشفة استحمام,drap de bain
+fr,fr_0086,2,noun,home,bathroom,غسول اليدين,savon liquide
+fr,fr_0087,2,noun,home,bathroom,ورق حمام,papier toilette
+fr,fr_0088,2,noun,home,bathroom,غسول جسم,gel douche
+fr,fr_0089,2,noun,home,bathroom,مقص أظافر,coupe ongles
+fr,fr_0092,2,noun,home,bedroom,ملاءة سرير,drap de lit
+fr,fr_0093,2,noun,home,bedroom,غطاء وسادة,taie d oreiller
+fr,fr_0094,2,noun,home,bedroom,طاولة بجانب السرير,table de nuit
+fr,fr_0097,2,noun,home,bedroom,طاولة دراسة,bureau d étude
+fr,fr_0098,2,noun,home,bedroom,ستارة معتمة,rideau occultant
+fr,fr_0099,2,noun,home,bedroom,ناموسية,moustiquaire
+fr,fr_0102,2,noun,home,living,جدار,mur intérieur
+fr,fr_0103,2,noun,home,living,أرضية,plancher
+fr,fr_0105,2,noun,home,living,مدخل المنزل,entrée
+fr,fr_0106,2,noun,home,living,خزانة أحذية,meuble à chaussures
+fr,fr_0108,2,noun,home,living,مصباح سقف,plafonnier
+fr,fr_0109,2,noun,home,appliances,قدر طبخ الأرز,cuiseur à riz
+fr,fr_0112,2,noun,home,appliances,مجفف شعر,sèche cheveux
+fr,fr_0113,2,noun,home,appliances,سخان مياه,chauffe eau
+fr,fr_0114,2,noun,home,appliances,غسالة صحون,lave vaisselle
+fr,fr_0115,2,noun,home,appliances,محمصة خبز,grille pain
+fr,fr_0117,2,noun,home,appliances,جهاز تحكم عن بعد,télécommande
+fr,fr_0119,2,noun,home,garden_clean,سائل غسيل الصحون,liquide vaisselle
+fr,fr_0120,2,noun,home,garden_clean,سائل غسيل الملابس,lessive liquide
+fr,fr_0123,2,noun,home,garden_clean,خرطوم ماء,tuyau d arrosage
+fr,fr_0125,2,noun,home,garden_clean,مجرفة حديقة,truelle de jardin
+fr,fr_0126,2,noun,home,garden_clean,كيس قمامة,sac poubelle
+fr,fr_0127,3,noun,home,colors,فيروزي,bleu turquoise
+fr,fr_0129,3,adj,home,colors,شفاف,transparent
+fr,fr_0130,3,adj,home,colors,زاهي اللون,vif et lumineux
+fr,fr_0131,3,verb,home,colors,يبهت لونه,se décolorer
+fr,fr_0132,3,phrase,home,colors,ألوان متناسقة,couleurs harmonieuses
+fr,fr_0133,3,phrase,home,colors,هذا اللون مريح للعين,cette couleur repose les yeux
+fr,fr_0135,3,noun,home,kitchen,صينية تقديم,plateau de service
+fr,fr_0136,3,noun,home,kitchen,برطمان محكم الإغلاق,bocal hermétique
+fr,fr_0137,3,noun,home,kitchen,فوطة مطبخ,torchon
+fr,fr_0138,3,noun,home,kitchen,غلاف حفظ الطعام,film alimentaire
+fr,fr_0139,3,verb,home,kitchen,يطبخ الطعام,préparer le repas
+fr,fr_0140,3,verb,home,kitchen,يغسل الأطباق,faire la vaisselle
+fr,fr_0143,3,noun,home,bathroom,سجادة مانعة للانزلاق,tapis antidérapant
+fr,fr_0144,3,noun,home,bathroom,حامل مناشف,porte serviettes
+fr,fr_0147,3,verb,home,bathroom,يغسل يديه,se laver les mains
+fr,fr_0148,3,verb,home,bathroom,ينظف أسنانه,se brosser les dents
+fr,fr_0149,3,phrase,home,bathroom,أغلق الصنبور جيداً بعد الاستخدام,ferme bien le robinet après usage
+fr,fr_0150,3,phrase,home,bathroom,الأرضية مبللة فاحذر الانزلاق,le sol est mouillé fais attention
+fr,fr_0152,3,noun,home,bedroom,غطاء لحاف,housse de couette
+fr,fr_0153,3,noun,home,bedroom,صندوق تخزين,boîte de rangement
+fr,fr_0155,3,verb,home,bedroom,يرتب السرير,faire son lit
+fr,fr_0156,3,verb,home,bedroom,يفتح النافذة للتهوية,ouvrir la fenêtre pour aérer
+fr,fr_0157,3,phrase,home,bedroom,أطفئ المصباح قبل النوم,éteins la lampe avant de dormir
+fr,fr_0159,3,noun,home,living,مزهرية,vase à fleurs
+fr,fr_0160,3,noun,home,living,إطار صورة,cadre photo
+fr,fr_0161,3,noun,home,living,مقعد صغير,tabouret
+fr,fr_0162,3,noun,home,living,مفتاح المنزل,clé de la maison
+fr,fr_0164,3,phrase,home,living,تفضل بالجلوس في غرفة المعيشة,installe toi dans le salon
+fr,fr_0167,3,noun,home,appliances,منقي هواء,purificateur d air
+fr,fr_0169,3,noun,home,appliances,مجفف ملابس,sèche linge
+fr,fr_0170,3,noun,home,appliances,شفاط مطبخ,hotte aspirante
+fr,fr_0174,3,phrase,home,appliances,تأكد من إطفاء الأجهزة قبل الخروج,éteins les appareils avant de sortir
+fr,fr_0175,3,noun,home,garden_clean,منظف الزجاج,nettoyant vitres
+fr,fr_0176,3,noun,home,garden_clean,قفازات تنظيف,gants de ménage
+fr,fr_0177,3,noun,home,garden_clean,سماد عضوي,compost organique
+fr,fr_0178,3,noun,home,garden_clean,فرز النفايات,tri sélectif
+fr,fr_0179,3,verb,home,garden_clean,يكنس الأرضية,balayer le sol
+fr,fr_0180,3,verb,home,garden_clean,يمسح الأرضية,laver le sol
+fr,fr_0183,1,noun,life,produce,تفاح,pomme rouge
+fr,fr_0184,1,noun,life,produce,موز,banane jaune
+fr,fr_0185,1,noun,life,produce,برتقال,orange douce
+fr,fr_0186,1,noun,life,produce,عنب,raisin vert
+fr,fr_0187,1,noun,life,produce,بطيخ,pastèque fraîche
+fr,fr_0188,1,noun,life,produce,طماطم,tomate mûre
+fr,fr_0189,1,noun,life,produce,خيار,concombre frais
+fr,fr_0191,1,noun,life,produce,جزر,carotte croquante
+fr,fr_0192,1,noun,life,produce,بصل,oignon blanc
+fr,fr_0193,1,noun,life,food_drink,ماء,eau claire
+fr,fr_0196,1,noun,life,food_drink,عصير,jus de fruits
+fr,fr_0198,1,noun,life,food_drink,أرز مطبوخ,riz cuit
+fr,fr_0199,1,noun,life,food_drink,معكرونة,pâtes chaudes
+fr,fr_0200,1,noun,life,food_drink,بيض,œuf dur
+fr,fr_0201,1,noun,life,food_drink,لحم دجاج,viande de poulet
+fr,fr_0202,1,noun,life,food_drink,سمك,poisson frais
+fr,fr_0203,1,noun,life,spices_grains,ملح,sel fin
+fr,fr_0204,1,noun,life,spices_grains,سكر,sucre blanc
+fr,fr_0205,1,noun,life,spices_grains,زيت طبخ,huile de cuisson
+fr,fr_0206,1,noun,life,spices_grains,خل,vinaigre doux
+fr,fr_0207,1,noun,life,spices_grains,ثوم,ail frais
+fr,fr_0208,1,noun,life,spices_grains,زنجبيل,gingembre frais
+fr,fr_0209,1,noun,life,spices_grains,أرز غير مطبوخ,riz cru
+fr,fr_0210,1,noun,life,spices_grains,دقيق قمح,farine de blé
+fr,fr_0211,1,noun,life,spices_grains,فول صويا,graine de soja
+fr,fr_0212,1,noun,life,spices_grains,ذرة,maïs doux
+fr,fr_0213,1,noun,life,clothing,ملابس,vêtements quotidiens
+fr,fr_0214,1,noun,life,clothing,قميص,chemise propre
+fr,fr_0215,1,noun,life,clothing,بنطال,pantalon long
+fr,fr_0216,1,noun,life,clothing,معطف,manteau chaud
+fr,fr_0217,1,noun,life,clothing,فستان,jolie robe
+fr,fr_0218,1,noun,life,clothing,حذاء,chaussure confortable
+fr,fr_0219,1,noun,life,clothing,جوارب,chaussettes chaudes
+fr,fr_0220,1,noun,life,clothing,قبعة,bonnet rond
+fr,fr_0221,1,noun,life,clothing,وشاح,écharpe douce
+fr,fr_0222,1,noun,life,clothing,نظارة,lunettes de lecture
+fr,fr_0223,1,noun,life,body_health,رأس,tête humaine
+fr,fr_0224,1,noun,life,body_health,عين,yeux clairs
+fr,fr_0225,1,noun,life,body_health,أذن,oreille droite
+fr,fr_0226,1,noun,life,body_health,أنف,petit nez
+fr,fr_0227,1,noun,life,body_health,فم,bouche souriante
+fr,fr_0228,1,noun,life,body_health,يد,main gauche
+fr,fr_0229,1,noun,life,body_health,قدم,pied droit
+fr,fr_0230,1,noun,life,body_health,قلب,cœur fort
+fr,fr_0231,1,noun,life,body_health,صحة,bonne santé
+fr,fr_0232,1,noun,life,body_health,دواء,médicament efficace
+fr,fr_0233,1,noun,life,family_traits,أب,cher père
+fr,fr_0234,1,noun,life,family_traits,أم,chère mère
+fr,fr_0235,1,noun,life,family_traits,أخ أكبر,frère aîné
+fr,fr_0236,1,noun,life,family_traits,أخ أصغر,frère cadet
+fr,fr_0237,1,noun,life,family_traits,أخت كبرى,sœur aînée
+fr,fr_0238,1,noun,life,family_traits,أخت صغرى,sœur cadette
+fr,fr_0239,1,noun,life,family_traits,جد,grand père
+fr,fr_0240,1,noun,life,family_traits,جدة,grand mère
+fr,fr_0241,1,noun,life,family_traits,عائلة,famille unie
+fr,fr_0242,1,noun,life,family_traits,صديق,ami fidèle
+fr,fr_0243,2,noun,life,produce,فراولة,fraise sucrée
+fr,fr_0244,2,noun,life,produce,خوخ,pêche juteuse
+fr,fr_0245,2,noun,life,produce,كمثرى,poire verte
+fr,fr_0246,2,noun,life,produce,مانجو,mangue parfumée
+fr,fr_0247,2,noun,life,produce,رمان,grenade rouge
+fr,fr_0248,2,noun,life,produce,باذنجان,aubergine violette
+fr,fr_0249,2,noun,life,produce,سبانخ,épinard vert
+fr,fr_0250,2,noun,life,produce,ملفوف,chou blanc
+fr,fr_0251,2,noun,life,produce,فلفل أخضر,poivron vert
+fr,fr_0252,2,noun,life,produce,فطر,champignon blanc
+fr,fr_0254,2,noun,life,food_drink,زبادي,yaourt nature
+fr,fr_0255,2,noun,life,food_drink,جبن,fromage doux
+fr,fr_0256,2,noun,life,food_drink,عسل,miel pur
+fr,fr_0257,2,noun,life,food_drink,لحم بقر,viande de bœuf
+fr,fr_0258,2,noun,life,food_drink,لحم غنم,viande d agneau
+fr,fr_0259,2,noun,life,food_drink,حساء,soupe chaude
+fr,fr_0260,2,noun,life,food_drink,سلطة خضار,salade de légumes
+fr,fr_0261,2,noun,life,food_drink,فطور,petit déjeuner
+fr,fr_0264,2,noun,life,spices_grains,قرفة,cannelle parfumée
+fr,fr_0265,2,noun,life,spices_grains,كمون,cumin moulu
+fr,fr_0266,2,noun,life,spices_grains,كركم,curcuma doré
+fr,fr_0267,2,noun,life,spices_grains,صلصة صويا,sauce soja
+fr,fr_0268,2,noun,life,spices_grains,زيت زيتون,huile d olive
+fr,fr_0269,2,noun,life,spices_grains,شوفان,flocons d avoine
+fr,fr_0270,2,noun,life,spices_grains,عدس,lentilles rouges
+fr,fr_0272,2,noun,life,spices_grains,سمسم,graines de sésame
+fr,fr_0273,2,noun,life,clothing,سترة صوفية,pull en laine
+fr,fr_0274,2,noun,life,clothing,تيشيرت,haut léger
+fr,fr_0275,2,noun,life,clothing,بنطال جينز,jean bleu
+fr,fr_0276,2,noun,life,clothing,ملابس رياضية,tenue de sport
+fr,fr_0277,2,noun,life,clothing,حذاء رياضي,basket confortable
+fr,fr_0278,2,noun,life,clothing,معطف مطر,imperméable
+fr,fr_0279,2,noun,life,clothing,قفازات شتوية,gants d hiver
+fr,fr_0280,2,noun,life,clothing,حزام,ceinture fine
+fr,fr_0281,2,noun,life,clothing,جيب الملابس,poche de veste
+fr,fr_0282,2,noun,life,clothing,زر قميص,bouton de chemise
+fr,fr_0283,2,noun,life,body_health,شعر,cheveux soignés
+fr,fr_0284,2,noun,life,body_health,أسنان,dents saines
+fr,fr_0285,2,noun,life,body_health,رقبة,cou souple
+fr,fr_0286,2,noun,life,body_health,كتف,épaule large
+fr,fr_0287,2,noun,life,body_health,معدة,estomac sensible
+fr,fr_0288,2,noun,life,body_health,ركبة,genou solide
+fr,fr_0289,2,noun,life,body_health,حمى,légère fièvre
+fr,fr_0290,2,noun,life,body_health,زكام,rhume passager
+fr,fr_0292,2,noun,life,body_health,مستشفى,hôpital moderne
+fr,fr_0293,2,noun,life,family_traits,ابن,cher fils
+fr,fr_0294,2,noun,life,family_traits,ابنة,chère fille
+fr,fr_0295,2,noun,life,family_traits,عم,oncle serviable
+fr,fr_0296,2,noun,life,family_traits,خالة,tante chaleureuse
+fr,fr_0297,2,noun,life,family_traits,جار,voisin aimable
+fr,fr_0299,2,adj,life,family_traits,صادق,honnête et franc
+fr,fr_0300,2,adj,life,family_traits,صبور,calme et patient
+fr,fr_0301,2,adj,life,family_traits,مجتهد,travailleur
+fr,fr_0302,2,adj,life,family_traits,مهذب,poli et respectueux
+fr,fr_0303,3,noun,life,produce,كيوي,kiwi vert
+fr,fr_0304,3,noun,life,produce,تين,figue mûre
+fr,fr_0305,3,noun,life,produce,قرنبيط أخضر,brocoli frais
+fr,fr_0306,3,noun,life,produce,يقطين,citrouille douce
+fr,fr_0307,3,adj,life,produce,طازج,tout frais
+fr,fr_0308,3,adj,life,produce,ناضج,bien mûr
+fr,fr_0309,3,verb,life,produce,يقشر الفاكهة,éplucher les fruits
+fr,fr_0310,3,verb,life,produce,يغسل الخضار,laver les légumes
+fr,fr_0314,3,noun,life,food_drink,وجبة خفيفة,collation légère
+fr,fr_0315,3,noun,life,food_drink,طعام حلال,repas halal
+fr,fr_0316,3,noun,life,food_drink,قائمة الطعام,menu du jour
+fr,fr_0317,3,adj,life,food_drink,لذيذ,délicieux
+fr,fr_0318,3,adj,life,food_drink,متوازن غذائياً,bien équilibré
+fr,fr_0319,3,verb,life,food_drink,يشرب ماء دافئاً,boire de l eau tiède
+fr,fr_0320,3,verb,life,food_drink,يطلب الطعام,commander un repas
+fr,fr_0323,3,noun,life,spices_grains,نعناع,menthe fraîche
+fr,fr_0324,3,noun,life,spices_grains,كزبرة,coriandre verte
+fr,fr_0325,3,noun,life,spices_grains,هيل,cardamome fine
+fr,fr_0326,3,noun,life,spices_grains,شعير,orge saine
+fr,fr_0328,3,adj,life,spices_grains,عطري الرائحة,aromatique
+fr,fr_0329,3,verb,life,spices_grains,يتبل الطعام,assaisonner le plat
+fr,fr_0330,3,verb,life,spices_grains,ينقع الحبوب في الماء,tremper les grains dans l eau
+fr,fr_0333,3,noun,life,clothing,مقاس الملابس,taille de vêtement
+fr,fr_0334,3,noun,life,clothing,قماش قطني,tissu en coton
+fr,fr_0335,3,noun,life,clothing,سحاب الملابس,fermeture éclair
+fr,fr_0337,3,adj,life,clothing,مريح في اللبس,agréable à porter
+fr,fr_0338,3,adj,life,clothing,دافئ,bien chaud
+fr,fr_0339,3,verb,life,clothing,يقيس الملابس,essayer un vêtement
+fr,fr_0340,3,verb,life,clothing,يطوي الملابس,plier le linge
+fr,fr_0343,3,noun,life,body_health,جهاز المناعة,système immunitaire
+fr,fr_0344,3,noun,life,body_health,فحص طبي,examen médical
+fr,fr_0345,3,noun,life,body_health,وصفة طبية,ordonnance médicale
+fr,fr_0346,3,noun,life,body_health,إسعافات أولية,premiers secours
+fr,fr_0347,3,verb,life,body_health,يتنفس بعمق,respirer profondément
+fr,fr_0348,3,verb,life,body_health,يمارس الرياضة,faire du sport régulièrement
+fr,fr_0349,3,verb,life,body_health,يرتاح جيداً,bien se reposer
+fr,fr_0350,3,verb,life,body_health,يتعافى بسرعة,se rétablir vite
+fr,fr_0353,3,noun,life,family_traits,صلة الرحم,liens familiaux
+fr,fr_0354,3,noun,life,family_traits,الاحترام المتبادل,respect mutuel
+fr,fr_0356,3,adj,life,family_traits,متواضع,modeste et simple
+fr,fr_0359,3,verb,life,family_traits,يساعد والديه,aider ses parents
+fr,fr_0360,3,verb,life,family_traits,يحترم الكبار,respecter les aînés

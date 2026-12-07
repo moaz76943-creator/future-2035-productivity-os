@@ -1,0 +1,655 @@
+lang,id,lvl,pos,main,sub,ar,target
+pt,pt_0015,2,adj,home,colors,كحلي,azul marinho
+pt,pt_0017,2,adj,home,colors,زيتوني,verde oliva
+pt,pt_0018,2,adj,home,colors,أحمر داكن,vermelho escuro
+pt,pt_0019,2,adj,home,colors,سماوي,azul celeste
+pt,pt_0022,2,adj,home,colors,أرجواني,purpúreo
+pt,pt_0023,2,adj,home,colors,خردلي,mostarda
+pt,pt_0025,2,adj,home,colors,فيروزي,água marinha
+pt,pt_0026,3,adj,home,colors,قرمزي,carmim
+pt,pt_0029,3,adj,home,colors,نيلي,anil
+pt,pt_0030,3,adj,home,colors,برونزي,bronzeado
+pt,pt_0032,3,adj,home,colors,رمادي فاتح,cinza claro
+pt,pt_0033,3,adj,home,colors,أخضر داكن,verde escuro
+pt,pt_0034,3,adj,home,colors,لون مشرق,brilhante
+pt,pt_0035,3,adj,home,colors,لون هادئ,suave
+pt,pt_0042,1,n,home,kitchen,سكين طعام,a faca de mesa
+pt,pt_0043,1,n,home,kitchen,وعاء عميق,a tigela
+pt,pt_0046,1,n,home,kitchen,إبريق شاي,o bule de chá
+pt,pt_0048,1,n,home,kitchen,صينية,a bandeja
+pt,pt_0049,1,n,home,kitchen,حوض المطبخ,a pia da cozinha
+pt,pt_0051,2,n,home,kitchen,لوح تقطيع,a tábua de corte
+pt,pt_0052,2,n,home,kitchen,مصفاة,a peneira
+pt,pt_0053,2,n,home,kitchen,مبشرة,o ralador
+pt,pt_0054,2,n,home,kitchen,مغرفة,a concha
+pt,pt_0055,2,n,home,kitchen,ملعقة تقليب,a espátula
+pt,pt_0056,2,n,home,kitchen,مقشرة,o descascador
+pt,pt_0058,2,n,home,kitchen,منديل طعام,o guardanapo
+pt,pt_0059,2,n,home,kitchen,إبريق ماء,a jarra
+pt,pt_0060,2,n,home,kitchen,غطاء القدر,a tampa da panela
+pt,pt_0061,2,n,home,kitchen,خزانة مطبخ,o armário de cozinha
+pt,pt_0063,2,n,home,kitchen,طاولة مطبخ,a mesa de cozinha
+pt,pt_0064,3,n,home,kitchen,خفاقة يدوية,o batedor
+pt,pt_0065,3,n,home,kitchen,شوبك عجين,o rolo de massa
+pt,pt_0066,3,n,home,kitchen,مصفاة معكرونة,o escorredor
+pt,pt_0067,3,n,home,kitchen,ملاقط طعام,o pegador de alimentos
+pt,pt_0068,3,n,home,kitchen,فتاحة علب,o abridor de latas
+pt,pt_0069,3,n,home,kitchen,مخزن المؤن,a despensa
+pt,pt_0070,3,n,home,kitchen,مفرمة لحم,o moedor de carne
+pt,pt_0074,1,n,home,bathroom,فرشاة أسنان,a escova de dentes
+pt,pt_0076,1,n,home,bathroom,شامبو,o xampu
+pt,pt_0083,2,n,home,bathroom,مناديل ورقية,o lenço de papel
+pt,pt_0084,2,n,home,bathroom,بلسم شعر,o condicionador
+pt,pt_0085,2,n,home,bathroom,رداء استحمام,o roupão
+pt,pt_0086,2,n,home,bathroom,سجادة حمام,o tapete de banheiro
+pt,pt_0087,2,n,home,bathroom,رف مناشف,o toalheiro
+pt,pt_0088,2,n,home,bathroom,ستارة الدش,a cortina do box
+pt,pt_0089,2,n,home,bathroom,صابون سائل,o sabonete líquido
+pt,pt_0090,2,n,home,bathroom,مغسلة يدين,a pia do banheiro
+pt,pt_0091,2,n,home,bathroom,علبة صابون,a saboneteira
+pt,pt_0092,2,n,home,bathroom,منشفة وجه,a toalha de rosto
+pt,pt_0094,3,n,home,bathroom,غسول فم,o enxaguante bucal
+pt,pt_0095,3,n,home,bathroom,مجرى ماء,o ralo
+pt,pt_0096,3,n,home,bathroom,بخار ماء,o vapor
+pt,pt_0097,3,n,home,bathroom,مقياس حرارة الحمام,o termômetro
+pt,pt_0098,3,n,home,bathroom,خزانة حمام,o armário do banheiro
+pt,pt_0099,3,n,home,bathroom,رأس الدش,a ducha
+pt,pt_0100,3,n,home,bathroom,سلة حمام,a cesta do banheiro
+pt,pt_0101,3,n,home,bathroom,منشفة قطنية,a toalha de algodão
+pt,pt_0102,3,n,home,bathroom,مرآة حمام,o espelho do banheiro
+pt,pt_0106,1,n,home,bedroom,بطانية,o cobertor
+pt,pt_0107,1,n,home,bedroom,ملاءة سرير,o lençol
+pt,pt_0108,1,n,home,bedroom,خزانة ملابس,o guarda roupa
+pt,pt_0109,1,n,home,bedroom,منبه,o despertador
+pt,pt_0110,1,n,home,bedroom,مصباح طاولة,o abajur
+pt,pt_0111,1,n,home,bedroom,علاقة ملابس,o cabide
+pt,pt_0112,2,n,home,bedroom,مرتبة سرير,o colchão
+pt,pt_0114,2,n,home,bedroom,غطاء وسادة,a fronha
+pt,pt_0115,2,n,home,bedroom,طاولة جانبية,o criado mudo
+pt,pt_0116,2,n,home,bedroom,خزانة أدراج,a cômoda
+pt,pt_0118,2,n,home,bedroom,سرير بطابقين,o beliche
+pt,pt_0119,2,n,home,bedroom,مهد طفل,o berço
+pt,pt_0120,2,n,home,bedroom,مصباح ليلي,a luz noturna
+pt,pt_0121,2,n,home,bedroom,مرآة طويلة,o espelho grande
+pt,pt_0122,2,n,home,bedroom,بطانية صوف,o cobertor de lã
+pt,pt_0123,2,n,home,bedroom,مقعد غرفة النوم,o assento do quarto
+pt,pt_0124,2,n,home,bedroom,رف كتب جانبي,a prateleira do quarto
+pt,pt_0125,3,n,home,bedroom,لحاف خفيف,a colcha
+pt,pt_0126,3,n,home,bedroom,مفرش سرير,a cobre leito
+pt,pt_0127,3,n,home,bedroom,لوح رأس السرير,a cabeceira da cama
+pt,pt_0128,3,n,home,bedroom,طاولة زينة,a penteadeira
+pt,pt_0129,3,n,home,bedroom,ستائر معتمة,as cortinas escuras
+pt,pt_0130,3,n,home,bedroom,وسادة مريحة,a almofada
+pt,pt_0131,3,n,home,bedroom,ملاءة قطنية,o lençol de algodão
+pt,pt_0132,3,n,home,bedroom,صندوق تخزين,o baú
+pt,pt_0133,3,n,home,bedroom,سجادة بجانب السرير,o tapete do quarto
+pt,pt_0134,3,n,home,bedroom,إضاءة الغرفة,a iluminação
+pt,pt_0135,1,n,home,living,غرفة معيشة,a sala de estar
+pt,pt_0149,2,n,home,living,كرسي بذراعين,a poltrona
+pt,pt_0150,2,n,home,living,طاولة قهوة,a mesa de centro
+pt,pt_0151,2,n,home,living,مكتبة كتب,a estante de livros
+pt,pt_0152,2,n,home,living,بساط صغير,o tapetinho
+pt,pt_0153,2,n,home,living,وسادة أريكة,a almofada do sofá
+pt,pt_0154,2,n,home,living,ممر,o corredor
+pt,pt_0156,2,n,home,living,شرفة,a varanda
+pt,pt_0157,2,n,home,living,مقبض الباب,a maçaneta
+pt,pt_0159,2,n,home,living,مدخل المنزل,a entrada
+pt,pt_0160,2,n,home,living,حائط داخلي,o muro interno
+pt,pt_0161,3,n,home,living,ثريا,o lustre
+pt,pt_0162,3,n,home,living,مسند قدمين,o apoio para os pés
+pt,pt_0163,3,n,home,living,ستائر شرائح,a persiana
+pt,pt_0164,3,n,home,living,مقعد مريح,a poltrona confortável
+pt,pt_0166,3,n,home,living,مزهرية,o vaso de flores
+pt,pt_0167,3,n,home,living,عتبة الباب,a soleira
+pt,pt_0168,3,n,home,living,جرس الباب,a campainha
+pt,pt_0169,3,n,home,living,إطار النافذة,a moldura da janela
+pt,pt_0174,1,n,home,appliances,مروحة,o ventilador
+pt,pt_0175,1,n,home,appliances,مكيف هواء,o ar condicionado
+pt,pt_0176,1,n,home,appliances,مكواة,o ferro de passar
+pt,pt_0178,1,n,home,appliances,تلفاز,a televisão
+pt,pt_0180,2,n,home,appliances,ميكروويف,o micro ondas
+pt,pt_0181,2,n,home,appliances,خلاط,o liquidificador
+pt,pt_0182,2,n,home,appliances,محمصة خبز,a torradeira
+pt,pt_0184,2,n,home,appliances,غسالة أطباق,a lava louças
+pt,pt_0185,2,n,home,appliances,مجمد,o freezer
+pt,pt_0186,2,n,home,appliances,مدفأة,o aquecedor
+pt,pt_0187,2,n,home,appliances,مجفف شعر,o secador de cabelo
+pt,pt_0191,2,n,home,appliances,جهاز تحكم,o controle remoto
+pt,pt_0192,2,n,home,appliances,غسالة ثياب,a lavadora
+pt,pt_0193,2,n,home,appliances,مصباح مكتب,a luminária de mesa
+pt,pt_0195,3,n,home,appliances,محضر طعام,o processador de alimentos
+pt,pt_0196,3,n,home,appliances,منقي هواء,o purificador de ar
+pt,pt_0197,3,n,home,appliances,مرطب هواء,o umidificador
+pt,pt_0198,3,n,home,appliances,منظم حرارة,o termostato
+pt,pt_0199,3,n,home,appliances,ماكينة قهوة,a cafeteira
+pt,pt_0200,3,n,home,appliances,مبرد ماء,o bebedouro
+pt,pt_0201,3,n,home,appliances,مقبس حائط,a tomada de parede
+pt,pt_0203,3,n,home,appliances,جهاز إنذار منزلي,o alarme residencial
+pt,pt_0204,3,n,home,appliances,شاشة ذكية,a tela inteligente
+pt,pt_0209,1,n,home,garden_clean,عشب,o capim
+pt,pt_0212,1,n,home,garden_clean,سياج,a cerca
+pt,pt_0213,1,n,home,garden_clean,بوابة,o portão
+pt,pt_0214,1,n,home,garden_clean,تربة,a terra
+pt,pt_0215,2,n,home,garden_clean,ممسحة أرضية,o esfregão
+pt,pt_0216,2,n,home,garden_clean,مجرود غبار,a pá de lixo
+pt,pt_0217,2,n,home,garden_clean,منظف غسيل,o sabão em pó
+pt,pt_0218,2,n,home,garden_clean,خرطوم ماء,a mangueira
+pt,pt_0219,2,n,home,garden_clean,مرشة ماء,o regador
+pt,pt_0220,2,n,home,garden_clean,أصيص نبات,o vaso de planta
+pt,pt_0221,2,n,home,garden_clean,مجرفة,a pá de jardim
+pt,pt_0222,2,n,home,garden_clean,مقعد حديقة,o assento de jardim
+pt,pt_0223,2,n,home,garden_clean,منفضة غبار,o espanador
+pt,pt_0224,2,n,home,garden_clean,سلة غسيل,o cesto de roupa
+pt,pt_0225,2,n,home,garden_clean,مشبك غسيل,o pregador de roupa
+pt,pt_0226,2,n,home,garden_clean,إسفنجة تنظيف,a esponja de limpeza
+pt,pt_0227,2,n,home,garden_clean,حبل غسيل,o varal
+pt,pt_0228,2,n,home,garden_clean,كيس قمامة,o saco de lixo
+pt,pt_0229,3,n,home,garden_clean,جزازة عشب,o cortador de grama
+pt,pt_0230,3,n,home,garden_clean,مشط حديقة,o ancinho
+pt,pt_0231,3,n,home,garden_clean,عربة يدوية,o carrinho de mão
+pt,pt_0232,3,n,home,garden_clean,سماد طبيعي,o adubo orgânico
+pt,pt_0233,3,n,home,garden_clean,مقص تقليم,a tesoura de poda
+pt,pt_0234,3,n,home,garden_clean,ممر حديقة,o caminho do jardim
+pt,pt_0235,3,n,home,garden_clean,حوض زهور,o canteiro de flores
+pt,pt_0236,3,n,home,garden_clean,شجيرة حديقة,o arbusto
+pt,pt_0237,3,n,home,garden_clean,فناء خلفي,o quintal
+pt,pt_0238,3,n,home,garden_clean,غسيل الملابس,a lavagem de roupa
+pt,pt_0239,3,n,home,garden_clean,تنظيف المنزل,a limpeza da casa
+pt,pt_0240,3,n,home,garden_clean,زراعة النباتات,a jardinagem
+pt,pt_0243,1,n,life,produce,عنب,a uva
+pt,pt_0244,1,n,life,produce,بطيخ,a melancia
+pt,pt_0245,1,n,life,produce,فراولة,o morango
+pt,pt_0246,1,n,life,produce,ليمون,o limão
+pt,pt_0249,1,n,life,produce,جزر,a cenoura
+pt,pt_0251,1,n,life,produce,خيار,o pepino
+pt,pt_0253,1,n,life,produce,خس,a alface
+pt,pt_0254,1,n,life,produce,ذرة,o milho
+pt,pt_0255,1,n,life,produce,كمثرى,a pera
+pt,pt_0256,1,n,life,produce,خوخ,o pêssego
+pt,pt_0258,2,n,life,produce,مانجو,a manga
+pt,pt_0259,2,n,life,produce,أناناس,o abacaxi
+pt,pt_0260,2,n,life,produce,كرز,a cereja
+pt,pt_0261,2,n,life,produce,مشمش,o damasco
+pt,pt_0262,2,n,life,produce,تين,o figo
+pt,pt_0263,2,n,life,produce,رمان,a romã
+pt,pt_0264,2,n,life,produce,يوسفي,a tangerina
+pt,pt_0265,2,n,life,produce,فلفل حلو,o pimentão
+pt,pt_0266,2,n,life,produce,سبانخ,o espinafre
+pt,pt_0267,2,n,life,produce,ملفوف,o repolho
+pt,pt_0268,2,n,life,produce,باذنجان,a berinjela
+pt,pt_0269,2,n,life,produce,كوسا,a abobrinha
+pt,pt_0270,2,n,life,produce,ليمون أخضر,o limão verde
+pt,pt_0271,3,n,life,produce,بروكلي,o brócolis
+pt,pt_0272,3,n,life,produce,قرنبيط,a couve flor
+pt,pt_0273,3,n,life,produce,فجل,o rabanete
+pt,pt_0274,3,n,life,produce,كرفس,o aipo
+pt,pt_0275,3,n,life,produce,شمام,o melão
+pt,pt_0276,3,n,life,produce,كيوي,o kiwi
+pt,pt_0277,3,n,life,produce,توت أزرق,o mirtilo
+pt,pt_0278,3,n,life,produce,توت العليق,a framboesa
+pt,pt_0279,3,n,life,produce,يقطين,a abóbora
+pt,pt_0280,3,n,life,produce,أفوكادو,o abacate
+pt,pt_0287,1,n,life,food_drink,عسل,o mel
+pt,pt_0293,1,n,life,food_drink,لحم بقر,a carne bovina
+pt,pt_0297,2,n,life,food_drink,زبادي,o iogurte
+pt,pt_0298,2,n,life,food_drink,مربى,a geleia
+pt,pt_0299,2,n,life,food_drink,معكرونة,o macarrão
+pt,pt_0300,2,n,life,food_drink,شطيرة,o sanduíche
+pt,pt_0301,2,n,life,food_drink,بسكويت,o biscoito
+pt,pt_0302,2,n,life,food_drink,مثلجات,o sorvete
+pt,pt_0303,2,n,life,food_drink,لحم ضأن,a carne de cordeiro
+pt,pt_0304,2,n,life,food_drink,فطيرة,a torta salgada
+pt,pt_0306,2,n,life,food_drink,غداء,o almoço
+pt,pt_0308,2,n,life,food_drink,عصير برتقال,o suco de laranja
+pt,pt_0309,2,n,life,food_drink,عصير تفاح,o suco de maçã
+pt,pt_0310,2,n,life,food_drink,خبز محمص,a torrada
+pt,pt_0311,3,n,life,food_drink,وجبة خفيفة,o lanche
+pt,pt_0312,3,n,life,food_drink,حساء مرق,o caldo
+pt,pt_0313,3,n,life,food_drink,عجينة,a massa
+pt,pt_0314,3,n,life,food_drink,شاي أعشاب,o chá de ervas
+pt,pt_0315,3,n,life,food_drink,لحم ديك رومي,a carne de peru
+pt,pt_0316,3,n,life,food_drink,شوكولاتة ساخنة,o chocolate quente
+pt,pt_0317,3,n,life,food_drink,كعكة صغيرة,o bolinho
+pt,pt_0318,3,n,life,food_drink,فطيرة حلوة,a torta doce
+pt,pt_0319,3,n,life,food_drink,شراب فاكهة,a bebida de fruta
+pt,pt_0320,3,n,life,food_drink,وجبة يومية,a refeição
+pt,pt_0324,1,n,life,spices_grains,دقيق,a farinha
+pt,pt_0325,1,n,life,spices_grains,فلفل أسود,a pimenta do reino
+pt,pt_0326,1,n,life,spices_grains,قمح,o trigo
+pt,pt_0327,1,n,life,spices_grains,فاصوليا,o feijão
+pt,pt_0328,2,n,life,spices_grains,عدس,a lentilha
+pt,pt_0329,2,n,life,spices_grains,حمص,o grão de bico
+pt,pt_0330,2,n,life,spices_grains,شوفان,a aveia
+pt,pt_0331,2,n,life,spices_grains,شعير,a cevada
+pt,pt_0332,2,n,life,spices_grains,قرفة,a canela
+pt,pt_0333,2,n,life,spices_grains,كمون,o cominho
+pt,pt_0334,2,n,life,spices_grains,نعناع,a hortelã
+pt,pt_0335,2,n,life,spices_grains,زعتر,o tomilho
+pt,pt_0336,2,n,life,spices_grains,زنجبيل,o gengibre
+pt,pt_0337,2,n,life,spices_grains,سمسم,o gergelim
+pt,pt_0338,2,n,life,spices_grains,لوز,a amêndoa
+pt,pt_0339,2,n,life,spices_grains,جوز,a noz
+pt,pt_0340,2,n,life,spices_grains,زيت نباتي,o óleo vegetal
+pt,pt_0341,2,n,life,spices_grains,زيت زيتون,o azeite de oliva
+pt,pt_0342,2,n,life,spices_grains,خل طبيعي,o vinagre
+pt,pt_0343,2,n,life,spices_grains,بندق,a avelã
+pt,pt_0344,2,n,life,spices_grains,فستق,o pistache
+pt,pt_0345,3,n,life,spices_grains,كركم,a cúrcuma
+pt,pt_0346,3,n,life,spices_grains,هيل,o cardamomo
+pt,pt_0347,3,n,life,spices_grains,قرنفل,o cravo da índia
+pt,pt_0348,3,n,life,spices_grains,كزبرة,o coentro
+pt,pt_0349,3,n,life,spices_grains,بقدونس,a salsinha
+pt,pt_0350,3,n,life,spices_grains,ريحان,o manjericão
+pt,pt_0351,3,n,life,spices_grains,إكليل الجبل,o alecrim
+pt,pt_0352,3,n,life,spices_grains,كمون أسود,o cominho preto
+pt,pt_0353,3,n,life,spices_grains,بذور عباد الشمس,as sementes de girassol
+pt,pt_0354,3,n,life,spices_grains,بذور الكتان,a linhaça
+pt,pt_0355,3,n,life,spices_grains,نشاء,o amido
+pt,pt_0356,3,n,life,spices_grains,خميرة,o fermento
+pt,pt_0358,1,n,life,clothing,بنطال,a calça
+pt,pt_0360,1,n,life,clothing,جورب,a meia
+pt,pt_0362,1,n,life,clothing,سترة,a jaqueta
+pt,pt_0363,1,n,life,clothing,قبعة,o chapéu
+pt,pt_0364,1,n,life,clothing,فستان,o vestido
+pt,pt_0365,1,n,life,clothing,تنورة,a saia
+pt,pt_0366,1,n,life,clothing,حزام,o cinto
+pt,pt_0367,1,n,life,clothing,حقيبة,a bolsa
+pt,pt_0368,1,n,life,clothing,نظارات,os óculos
+pt,pt_0369,2,n,life,clothing,كنزة صوفية,o suéter
+pt,pt_0370,2,n,life,clothing,وشاح,o cachecol
+pt,pt_0371,2,n,life,clothing,قفازات,as luvas
+pt,pt_0372,2,n,life,clothing,حذاء رياضي,o tênis
+pt,pt_0373,2,n,life,clothing,حذاء طويل,a bota
+pt,pt_0374,2,n,life,clothing,صندل,a sandália
+pt,pt_0375,2,n,life,clothing,خف منزلي,o chinelo
+pt,pt_0376,2,n,life,clothing,بدلة رسمية,o terno
+pt,pt_0377,2,n,life,clothing,ربطة عنق,a gravata
+pt,pt_0378,2,n,life,clothing,ملابس نوم,o pijama
+pt,pt_0379,2,n,life,clothing,جيب,o bolso
+pt,pt_0380,2,n,life,clothing,زر,o botão
+pt,pt_0381,2,n,life,clothing,قميص قطني,a camiseta
+pt,pt_0382,2,n,life,clothing,سترة رياضية,o agasalho
+pt,pt_0383,2,n,life,clothing,قبعة صوفية,o gorro
+pt,pt_0384,2,n,life,clothing,جوارب طويلة,as meias longas
+pt,pt_0385,3,n,life,clothing,سحاب,o zíper
+pt,pt_0386,3,n,life,clothing,ياقة,a gola
+pt,pt_0387,3,n,life,clothing,كم القميص,a manga da camisa
+pt,pt_0388,3,n,life,clothing,مظلة مطر,o guarda chuva
+pt,pt_0389,3,n,life,clothing,معطف مطر,a capa de chuva
+pt,pt_0390,3,n,life,clothing,سترة صوفية مفتوحة,o cardigã
+pt,pt_0391,3,n,life,clothing,حقيبة يد,a bolsinha
+pt,pt_0392,3,n,life,clothing,حقيبة كتف,a bolsa de ombro
+pt,pt_0393,3,n,life,clothing,نظارة شمسية,os óculos de sol
+pt,pt_0394,3,n,life,clothing,بطانة معطف,o forro
+pt,pt_0395,3,n,life,clothing,خياطة,a costura
+pt,pt_0396,3,n,life,clothing,قماش,o tecido
+pt,pt_0398,1,n,life,body_health,وجه,o rosto
+pt,pt_0411,1,n,life,body_health,صحة,a saúde
+pt,pt_0413,2,n,life,body_health,رقبة,o pescoço
+pt,pt_0415,2,n,life,body_health,ظهر,as costas
+pt,pt_0419,2,n,life,body_health,جبين,a testa
+pt,pt_0421,2,n,life,body_health,معصم,o pulso
+pt,pt_0425,2,n,life,body_health,صداع,a dor de cabeça
+pt,pt_0426,2,n,life,body_health,إصبع القدم,o dedo do pé
+pt,pt_0427,3,n,life,body_health,ضمادة,o curativo
+pt,pt_0428,3,n,life,body_health,فيتامين,a vitamina
+pt,pt_0429,3,n,life,body_health,مناعة,a imunidade
+pt,pt_0430,3,n,life,body_health,نوم هانئ,o sono
+pt,pt_0431,3,n,life,body_health,راحة,o descanso
+pt,pt_0432,3,n,life,body_health,تنفس,a respiração
+pt,pt_0433,3,n,life,body_health,شفاء,a recuperação
+pt,pt_0434,3,n,life,body_health,فحص طبي,o exame médico
+pt,pt_0435,3,n,life,body_health,حاسة البصر,a visão
+pt,pt_0436,3,n,life,body_health,حاسة السمع,a audição
+pt,pt_0437,1,n,life,family_traits,عائلة,a família
+pt,pt_0438,1,n,life,family_traits,أب,o pai
+pt,pt_0439,1,n,life,family_traits,أم,a mãe
+pt,pt_0440,1,n,life,family_traits,أخ,o irmão
+pt,pt_0441,1,n,life,family_traits,أخت,a irmã
+pt,pt_0442,1,n,life,family_traits,ابن,o filho
+pt,pt_0443,1,n,life,family_traits,ابنة,a filha
+pt,pt_0444,1,n,life,family_traits,جد,o avô
+pt,pt_0445,1,n,life,family_traits,جدة,a avó
+pt,pt_0446,1,n,life,family_traits,صديق,o amigo
+pt,pt_0447,1,n,life,family_traits,طفل,a criança
+pt,pt_0453,2,n,life,family_traits,عم أو خال,o tio
+pt,pt_0454,2,n,life,family_traits,عمة أو خالة,a tia
+pt,pt_0455,2,n,life,family_traits,ابن العم,o primo
+pt,pt_0456,2,n,life,family_traits,جار,o vizinho
+pt,pt_0458,2,adj,life,family_traits,شجاع,corajoso
+pt,pt_0462,2,adj,life,family_traits,متعاون,colaborativo
+pt,pt_0464,2,adj,life,family_traits,متفائل,otimista
+pt,pt_0465,2,adj,life,family_traits,مجتهد,esforçado
+pt,pt_0466,2,adj,life,family_traits,ودود,amigável
+pt,pt_0473,3,adj,life,family_traits,متفهم,compreensivo
+pt,pt_0474,3,adj,life,family_traits,عادل,justo
+pt,pt_0476,3,adj,life,family_traits,مثابر,persistente
+pt,pt_0482,1,n,study,school,ممحاة,a borracha
+pt,pt_0483,1,n,study,school,مسطرة,a régua
+pt,pt_0485,1,n,study,school,فصل دراسي,a sala de aula
+pt,pt_0489,1,n,study,school,واجب منزلي,a lição de casa
+pt,pt_0493,2,n,study,school,سبورة,o quadro branco
+pt,pt_0494,2,n,study,school,مبراة,o apontador
+pt,pt_0495,2,n,study,school,مقص ورق,a tesoura
+pt,pt_0496,2,n,study,school,صمغ,a cola
+pt,pt_0497,2,n,study,school,قاموس,o dicionário
+pt,pt_0498,2,n,study,school,صفحة,a página
+pt,pt_0499,2,n,study,school,مادة دراسية,a disciplina
+pt,pt_0501,2,n,study,school,شهادة,o certificado
+pt,pt_0502,2,n,study,school,مختبر,o laboratório
+pt,pt_0503,2,n,study,school,مقعد دراسي,a carteira escolar
+pt,pt_0504,2,n,study,school,طباشير,o giz
+pt,pt_0505,3,n,study,school,منهج دراسي,o currículo
+pt,pt_0506,3,n,study,school,محاضرة,a palestra
+pt,pt_0507,3,n,study,school,بحث علمي,a pesquisa
+pt,pt_0508,3,n,study,school,تخرج,a formatura
+pt,pt_0509,3,n,study,school,حصة دراسية,o período de aula
+pt,pt_0510,3,n,study,school,استراحة مدرسية,o recreio
+pt,pt_0511,3,n,study,school,فصل أكاديمي,o semestre
+pt,pt_0512,3,n,study,school,مقالة علمية,a redação
+pt,pt_0513,3,n,study,school,تمرين تطبيقي,o exercício
+pt,pt_0514,3,n,study,school,قاعة دراسية,o auditório
+pt,pt_0515,3,n,study,school,تعلم ذاتي,o estudo autônomo
+pt,pt_0516,3,n,study,school,مراجعة الدرس,a revisão
+pt,pt_0519,1,n,study,office_tech,شاشة,a tela
+pt,pt_0520,1,n,study,office_tech,لوحة مفاتيح,o teclado
+pt,pt_0521,1,n,study,office_tech,فأرة حاسوب,o mouse
+pt,pt_0522,1,n,study,office_tech,إنترنت,a internet
+pt,pt_0523,1,n,study,office_tech,مكتب,a escrivaninha
+pt,pt_0524,1,n,study,office_tech,ورقة,a folha de papel
+pt,pt_0525,1,n,study,office_tech,ملف,o arquivo
+pt,pt_0526,1,n,study,office_tech,رسالة,a mensagem
+pt,pt_0527,1,n,study,office_tech,بريد إلكتروني,o email
+pt,pt_0528,1,n,study,office_tech,بطارية,a bateria
+pt,pt_0529,1,n,study,office_tech,شاحن,o carregador
+pt,pt_0530,2,n,study,office_tech,حاسوب محمول,o notebook
+pt,pt_0531,2,n,study,office_tech,جهاز لوحي,o tablet
+pt,pt_0532,2,n,study,office_tech,طابعة,a impressora
+pt,pt_0534,2,n,study,office_tech,كلمة مرور,a senha
+pt,pt_0535,2,n,study,office_tech,موقع إلكتروني,o site
+pt,pt_0536,2,n,study,office_tech,تطبيق,o aplicativo
+pt,pt_0537,2,n,study,office_tech,سماعات رأس,os fones de ouvido
+pt,pt_0538,2,n,study,office_tech,مكبر صوت,a caixa de som
+pt,pt_0540,2,n,study,office_tech,دباسة,o grampeador
+pt,pt_0541,2,n,study,office_tech,مشبك ورق,o clipe
+pt,pt_0543,2,n,study,office_tech,ذاكرة تخزين,a memória
+pt,pt_0544,2,n,study,office_tech,شبكة اتصال,a rede
+pt,pt_0545,3,n,study,office_tech,برمجيات,o software
+pt,pt_0546,3,n,study,office_tech,عتاد حاسوب,o hardware
+pt,pt_0547,3,n,study,office_tech,قاعدة بيانات,a base de dados
+pt,pt_0548,3,n,study,office_tech,نسخة احتياطية,o backup
+pt,pt_0549,3,n,study,office_tech,تحديث,a atualização
+pt,pt_0550,3,n,study,office_tech,إعدادات,as configurações
+pt,pt_0551,3,n,study,office_tech,مستند,o documento
+pt,pt_0552,3,n,study,office_tech,جدول بيانات,a planilha
+pt,pt_0553,3,n,study,office_tech,ميكروفون,o microfone
+pt,pt_0554,3,n,study,office_tech,كابل بيانات,o cabo de dados
+pt,pt_0555,3,n,study,office_tech,ماسح ضوئي,o scanner
+pt,pt_0556,3,n,study,office_tech,واجهة مستخدم,a interface
+pt,pt_0562,1,n,study,numbers_time,وقت,o tempo
+pt,pt_0563,1,n,study,numbers_time,ثانية,o segundo
+pt,pt_0564,1,n,study,numbers_time,دقيقة,o minuto
+pt,pt_0565,1,n,study,numbers_time,ساعة زمنية,a hora
+pt,pt_0566,1,n,study,numbers_time,يوم,o dia
+pt,pt_0567,1,n,study,numbers_time,أسبوع,a semana
+pt,pt_0568,1,n,study,numbers_time,شهر,o mês
+pt,pt_0569,1,n,study,numbers_time,سنة,o ano
+pt,pt_0570,1,n,study,numbers_time,صباح,a manhã
+pt,pt_0571,1,n,study,numbers_time,مساء,a noite
+pt,pt_0572,1,n,study,numbers_time,ليل,a madrugada
+pt,pt_0576,2,n,study,numbers_time,ظهيرة,o meio dia
+pt,pt_0577,2,n,study,numbers_time,منتصف الليل,a meia noite
+pt,pt_0578,2,n,study,numbers_time,تقويم,o calendário
+pt,pt_0579,2,n,study,numbers_time,جدول مواعيد,a agenda
+pt,pt_0580,2,n,study,numbers_time,فصل الربيع,a primavera
+pt,pt_0581,2,n,study,numbers_time,فصل الصيف,o verão
+pt,pt_0582,2,n,study,numbers_time,فصل الخريف,o outono
+pt,pt_0583,2,n,study,numbers_time,فصل الشتاء,o inverno
+pt,pt_0584,2,n,study,numbers_time,ساعة يدوية,o relógio de pulso
+pt,pt_0585,2,n,study,numbers_time,تاريخ,a data
+pt,pt_0586,2,n,study,numbers_time,عطلة نهاية الأسبوع,o fim de semana
+pt,pt_0587,3,n,study,numbers_time,عقد زمني,a década
+pt,pt_0588,3,n,study,numbers_time,قرن زمني,o século
+pt,pt_0589,3,n,study,numbers_time,موعد نهائي,o prazo
+pt,pt_0590,3,n,study,numbers_time,فترة زمنية,o período
+pt,pt_0591,3,n,study,numbers_time,بداية,o início
+pt,pt_0592,3,n,study,numbers_time,نهاية,o fim
+pt,pt_0593,3,n,study,numbers_time,مدة زمنية,a duração
+pt,pt_0594,3,n,study,numbers_time,لحظة,o momento
+pt,pt_0595,3,n,study,numbers_time,مليون,um milhão
+pt,pt_0596,3,n,study,numbers_time,نصف ساعة,meia hora
+pt,pt_0627,3,v,study,verbs_daily,يبحث,buscar
+pt,pt_0637,3,v,study,verbs_daily,يلخص,resumir
+pt,pt_0638,3,v,study,verbs_daily,يطور,desenvolver
+pt,pt_0639,3,v,study,verbs_daily,يشارك,compartilhar
+pt,pt_0640,3,v,study,verbs_daily,يحفظ,salvar
+pt,pt_0641,3,v,study,verbs_daily,يخطط,planejar
+pt,pt_0643,1,n,study,grammar_links,أنت,você
+pt,pt_0648,1,adv,study,grammar_links,هناك,ali
+pt,pt_0659,1,adv,study,grammar_links,تحت,embaixo
+pt,pt_0668,2,adv,study,grammar_links,فقط,apenas
+pt,pt_0669,2,adv,study,grammar_links,أيضاً,também
+pt,pt_0670,2,adv,study,grammar_links,جداً,muito
+pt,pt_0671,2,adv,study,grammar_links,مع,com
+pt,pt_0675,3,adv,study,grammar_links,بسبب,por causa de
+pt,pt_0676,3,adv,study,grammar_links,رغم ذلك,apesar disso
+pt,pt_0677,3,adv,study,grammar_links,تقريباً,quase
+pt,pt_0678,3,adv,study,grammar_links,مباشرة,diretamente
+pt,pt_0679,3,adv,study,grammar_links,بوضوح,claramente
+pt,pt_0680,3,adv,study,grammar_links,غالباً جداً,bastante
+pt,pt_0681,3,adv,study,grammar_links,في الخارج,fora
+pt,pt_0685,1,phr,study,polite_phrases,تصبح على خير,tenha uma boa noite
+pt,pt_0691,1,phr,study,polite_phrases,إلى اللقاء,tchau
+pt,pt_0694,2,phr,study,polite_phrases,كيف حالك,como você está
+pt,pt_0696,2,phr,study,polite_phrases,تشرفت بلقائك,muito prazer
+pt,pt_0697,2,phr,study,polite_phrases,أراك لاحقاً,até mais
+pt,pt_0698,2,phr,study,polite_phrases,اعتن بنفسك,cuide se
+pt,pt_0700,2,phr,study,polite_phrases,بالتأكيد,com certeza
+pt,pt_0701,2,phr,study,polite_phrases,عمل رائع,bom trabalho
+pt,pt_0702,2,phr,study,polite_phrases,مرحباً بك,seja bem vindo
+pt,pt_0703,2,phr,study,polite_phrases,إلى الغد,até amanhã
+pt,pt_0704,2,phr,study,polite_phrases,بكل سرور,com prazer
+pt,pt_0705,2,phr,study,polite_phrases,حظاً سعيداً,boa sorte
+pt,pt_0707,3,phr,study,polite_phrases,هل يمكنك المساعدة,você pode me ajudar
+pt,pt_0709,3,phr,study,polite_phrases,أتمنى لك التوفيق,desejo sucesso
+pt,pt_0711,3,phr,study,polite_phrases,شكراً على وقتك,obrigado pelo tempo
+pt,pt_0712,3,phr,study,polite_phrases,رحلة موفقة,boa viagem
+pt,pt_0713,3,phr,study,polite_phrases,هل تفهم ذلك,você entende
+pt,pt_0714,3,phr,study,polite_phrases,أعد ذلك لو سمحت,repita por favor
+pt,pt_0715,3,phr,study,polite_phrases,تفضل بالدخول,pode entrar
+pt,pt_0716,3,phr,study,polite_phrases,أنت محق,você tem razão
+pt,pt_0718,1,n,world,nature_weather,قمر,a lua
+pt,pt_0719,1,n,world,nature_weather,نجم,a estrela
+pt,pt_0728,1,n,world,nature_weather,غابة,a floresta
+pt,pt_0729,1,n,world,nature_weather,صحراء,o deserto
+pt,pt_0730,1,n,world,nature_weather,جزيرة,a ilha
+pt,pt_0731,1,n,world,nature_weather,طقس,o tempo meteorológico
+pt,pt_0732,2,n,world,nature_weather,محيط,o oceano
+pt,pt_0733,2,n,world,nature_weather,بحيرة,o lago
+pt,pt_0734,2,n,world,nature_weather,وادي,o vale
+pt,pt_0735,2,n,world,nature_weather,شاطئ,a praia
+pt,pt_0736,2,n,world,nature_weather,عاصفة,a tempestade
+pt,pt_0737,2,n,world,nature_weather,ضباب,o nevoeiro
+pt,pt_0738,2,n,world,nature_weather,رعد,o trovão
+pt,pt_0739,2,n,world,nature_weather,برق,o relâmpago
+pt,pt_0740,2,n,world,nature_weather,قوس قزح,o arco íris
+pt,pt_0741,2,n,world,nature_weather,شلال,a cachoeira
+pt,pt_0742,2,n,world,nature_weather,كوكب,o planeta
+pt,pt_0743,2,n,world,nature_weather,تلة,a colina
+pt,pt_0744,2,n,world,nature_weather,ساحل,o litoral
+pt,pt_0745,3,n,world,nature_weather,مناخ,o clima
+pt,pt_0746,3,n,world,nature_weather,رطوبة,a umidade
+pt,pt_0747,3,n,world,nature_weather,أفق,o horizonte
+pt,pt_0748,3,n,world,nature_weather,نسيم عليل,a brisa
+pt,pt_0749,3,n,world,nature_weather,شروق الشمس,o nascer do sol
+pt,pt_0750,3,n,world,nature_weather,غروب الشمس,o pôr do sol
+pt,pt_0751,3,n,world,nature_weather,جليد,o gelo
+pt,pt_0752,3,n,world,nature_weather,صقيع,a geada
+pt,pt_0753,3,n,world,nature_weather,موجة حر,a onda de calor
+pt,pt_0754,3,n,world,nature_weather,ضغط جوي,a pressão atmosférica
+pt,pt_0755,3,n,world,nature_weather,مجرى مائي,o curso d água
+pt,pt_0756,3,n,world,nature_weather,منظر طبيعي,a paisagem
+pt,pt_0757,1,n,world,animals_plants,قطة,o gato
+pt,pt_0758,1,n,world,animals_plants,كلب,o cachorro
+pt,pt_0759,1,n,world,animals_plants,طائر,o pássaro
+pt,pt_0760,1,n,world,animals_plants,حصان,o cavalo
+pt,pt_0761,1,n,world,animals_plants,بقرة,a vaca
+pt,pt_0762,1,n,world,animals_plants,خروف,a ovelha
+pt,pt_0763,1,n,world,animals_plants,جمل,o camelo
+pt,pt_0764,1,n,world,animals_plants,أسد,o leão
+pt,pt_0765,1,n,world,animals_plants,فيل,o elefante
+pt,pt_0766,1,n,world,animals_plants,أرنب,o coelho
+pt,pt_0767,1,n,world,animals_plants,بطة,o pato
+pt,pt_0768,1,n,world,animals_plants,نحلة,a abelha
+pt,pt_0769,1,n,world,animals_plants,فراشة,a borboleta
+pt,pt_0770,1,n,world,animals_plants,نبات,a planta
+pt,pt_0771,1,n,world,animals_plants,ورقة شجر,a folha
+pt,pt_0772,2,n,world,animals_plants,زرافة,a girafa
+pt,pt_0773,2,n,world,animals_plants,غزال,o veado
+pt,pt_0774,2,n,world,animals_plants,سلحفاة,a tartaruga
+pt,pt_0775,2,n,world,animals_plants,دلفين,o golfinho
+pt,pt_0776,2,n,world,animals_plants,حوت,a baleia
+pt,pt_0777,2,n,world,animals_plants,نسر,a águia
+pt,pt_0778,2,n,world,animals_plants,حمامة,o pombo
+pt,pt_0779,2,n,world,animals_plants,نملة,a formiga
+pt,pt_0780,2,n,world,animals_plants,بذرة,a semente
+pt,pt_0781,2,n,world,animals_plants,جذر,a raiz
+pt,pt_0782,2,n,world,animals_plants,غصن,o galho
+pt,pt_0783,2,n,world,animals_plants,سنجاب,o esquilo
+pt,pt_0784,2,n,world,animals_plants,بومة,a coruja
+pt,pt_0785,3,n,world,animals_plants,بطريق,o pinguim
+pt,pt_0786,3,n,world,animals_plants,صقر,o falcão
+pt,pt_0787,3,n,world,animals_plants,نخلة,a palmeira
+pt,pt_0788,3,n,world,animals_plants,مرجان,o coral marinho
+pt,pt_0789,3,n,world,animals_plants,شجيرة,o arbusto pequeno
+pt,pt_0790,3,n,world,animals_plants,طحلب,o musgo
+pt,pt_0791,3,n,world,animals_plants,قنفذ,o ouriço
+pt,pt_0792,3,n,world,animals_plants,طاووس,o pavão
+pt,pt_0793,3,n,world,animals_plants,نورس,a gaivota
+pt,pt_0794,3,n,world,animals_plants,سحلية,o lagarto
+pt,pt_0795,3,n,world,animals_plants,غزالة صغيرة,a gazela
+pt,pt_0796,3,n,world,animals_plants,عش الطائر,o ninho
+pt,pt_0802,1,n,world,transport_travel,سفينة,o navio
+pt,pt_0806,1,n,world,transport_travel,تذكرة,a passagem
+pt,pt_0812,2,n,world,transport_travel,شاحنة,o caminhão
+pt,pt_0816,2,n,world,transport_travel,رحلة قصيرة,o passeio
+pt,pt_0818,2,n,world,transport_travel,راكب,o passageiro
+pt,pt_0819,2,n,world,transport_travel,عجلة,a roda
+pt,pt_0820,2,n,world,transport_travel,وقود,o combustível
+pt,pt_0821,2,n,world,transport_travel,حركة المرور,o trânsito
+pt,pt_0823,2,n,world,transport_travel,ترام,o bonde
+pt,pt_0824,2,n,world,transport_travel,مسار سفر,a rota
+pt,pt_0825,3,n,world,transport_travel,وجهة سفر,o destino
+pt,pt_0826,3,n,world,transport_travel,مغادرة,a partida
+pt,pt_0827,3,n,world,transport_travel,وصول,a chegada
+pt,pt_0828,3,n,world,transport_travel,بوصلة,a bússola
+pt,pt_0830,3,n,world,transport_travel,محطة حافلات,o ponto de ônibus
+pt,pt_0831,3,n,world,transport_travel,ممر جبلي,a passagem na montanha
+pt,pt_0832,3,n,world,transport_travel,رصيف القطار,a plataforma
+pt,pt_0833,3,n,world,transport_travel,رحلة بحرية,o cruzeiro
+pt,pt_0835,3,n,world,transport_travel,مسافة سفر,a distância
+pt,pt_0836,3,n,world,transport_travel,ملاح جوي,o navegador
+pt,pt_0838,1,n,world,city_directions,قرية,o vilarejo
+pt,pt_0846,1,n,world,city_directions,جسر,a ponte
+pt,pt_0849,1,n,world,city_directions,شمال,o norte
+pt,pt_0850,1,n,world,city_directions,جنوب,o sul
+pt,pt_0851,1,n,world,city_directions,شرق,o leste
+pt,pt_0852,1,n,world,city_directions,غرب,o oeste
+pt,pt_0857,2,n,world,city_directions,مكتب بريد,os correios
+pt,pt_0858,2,n,world,city_directions,رصيف مشاة,a calçada
+pt,pt_0859,2,n,world,city_directions,تقاطع طرق,o cruzamento
+pt,pt_0860,2,n,world,city_directions,إشارة مرور,o semáforo
+pt,pt_0861,2,n,world,city_directions,وسط المدينة,o centro
+pt,pt_0863,2,n,world,city_directions,موقف سيارات,o estacionamento
+pt,pt_0864,2,n,world,city_directions,حي سكني,o bairro
+pt,pt_0865,3,n,world,city_directions,نفق,o túnel
+pt,pt_0866,3,n,world,city_directions,ممر مشاة,a faixa de pedestres
+pt,pt_0867,3,n,world,city_directions,دوار مروري,a rotatória
+pt,pt_0868,3,n,world,city_directions,لافتة إرشادية,a placa
+pt,pt_0869,3,n,world,city_directions,مكتبة عامة,a biblioteca pública
+pt,pt_0870,3,n,world,city_directions,بلدية,a prefeitura
+pt,pt_0871,3,n,world,city_directions,ممشى,o calçadão
+pt,pt_0872,3,n,world,city_directions,ضاحية,o subúrbio
+pt,pt_0873,3,n,world,city_directions,ممر دراجات,a ciclovia
+pt,pt_0874,3,n,world,city_directions,مخرج طريق,a saída
+pt,pt_0875,3,n,world,city_directions,مدخل طريق,a entrada da via
+pt,pt_0876,3,n,world,city_directions,عنوان سكن,o endereço
+pt,pt_0878,1,n,world,jobs_sports,مهندس,o engenheiro
+pt,pt_0879,1,n,world,jobs_sports,ممرض,o enfermeiro
+pt,pt_0880,1,n,world,jobs_sports,مزارع,o agricultor
+pt,pt_0881,1,n,world,jobs_sports,طباخ,o cozinheiro
+pt,pt_0882,1,n,world,jobs_sports,طيار,o piloto
+pt,pt_0883,1,n,world,jobs_sports,نجار,o carpinteiro
+pt,pt_0884,1,n,world,jobs_sports,خياط,o alfaiate
+pt,pt_0885,1,n,world,jobs_sports,رياضة,o esporte
+pt,pt_0886,1,n,world,jobs_sports,كرة قدم,o futebol
+pt,pt_0887,1,n,world,jobs_sports,سباحة,a natação
+pt,pt_0888,1,n,world,jobs_sports,جري,a corrida
+pt,pt_0889,1,n,world,jobs_sports,كرة سلة,o basquete
+pt,pt_0890,1,n,world,jobs_sports,فريق,o time
+pt,pt_0891,1,n,world,jobs_sports,ملعب,o estádio
+pt,pt_0892,2,n,world,jobs_sports,مبرمج,o programador
+pt,pt_0893,2,n,world,jobs_sports,عالم,o cientista
+pt,pt_0894,2,n,world,jobs_sports,معماري,o arquiteto
+pt,pt_0895,2,n,world,jobs_sports,طبيب أسنان,o dentista
+pt,pt_0897,2,n,world,jobs_sports,سباك,o encanador
+pt,pt_0898,2,n,world,jobs_sports,مدرب رياضي,o técnico
+pt,pt_0899,2,n,world,jobs_sports,كرة طائرة,o vôlei
+pt,pt_0900,2,n,world,jobs_sports,تنس,o tênis de quadra
+pt,pt_0901,2,n,world,jobs_sports,ركوب الدراجات,o ciclismo
+pt,pt_0902,2,n,world,jobs_sports,تسلق الجبال,a caminhada
+pt,pt_0903,2,n,world,jobs_sports,مهنة,a profissão
+pt,pt_0904,2,n,world,jobs_sports,منافسة رياضية,a competição
+pt,pt_0905,3,n,world,jobs_sports,صيدلي,o farmacêutico
+pt,pt_0906,3,n,world,jobs_sports,مترجم,o tradutor
+pt,pt_0907,3,n,world,jobs_sports,رماية بالقوس,o arco e flecha
+pt,pt_0908,3,n,world,jobs_sports,ميدالية,a medalha
+pt,pt_0909,3,n,world,jobs_sports,بطولة رياضية,o campeonato
+pt,pt_0910,3,n,world,jobs_sports,تدريب بدني,o treinamento
+pt,pt_0911,3,n,world,jobs_sports,مضمار جري,a pista de corrida
+pt,pt_0912,3,n,world,jobs_sports,مسبح,a piscina
+pt,pt_0913,3,n,world,jobs_sports,مصور فوتوغرافي,o fotógrafo
+pt,pt_0914,3,n,world,jobs_sports,محاسب,o contador
+pt,pt_0915,3,n,world,jobs_sports,ساعي بريد,o carteiro
+pt,pt_0916,3,n,world,jobs_sports,حكم رياضي,o árbitro
+pt,pt_0917,1,n,world,materials_shop,خشب,a madeira
+pt,pt_0918,1,n,world,materials_shop,معدن,o metal
+pt,pt_0919,1,n,world,materials_shop,بلاستيك,o plástico
+pt,pt_0920,1,n,world,materials_shop,حجر,a pedra
+pt,pt_0921,1,n,world,materials_shop,قطن,o algodão
+pt,pt_0922,1,n,world,materials_shop,صوف,a lã
+pt,pt_0923,1,n,world,materials_shop,جلد طبيعي,o couro
+pt,pt_0924,1,n,world,materials_shop,سعر,o preço
+pt,pt_0926,1,n,world,materials_shop,صندوق,a caixa
+pt,pt_0927,1,n,world,materials_shop,وزن,o peso
+pt,pt_0928,1,n,world,materials_shop,حجم,o tamanho
+pt,pt_0929,1,n,world,materials_shop,طول,o comprimento
+pt,pt_0930,1,n,world,materials_shop,متر,o metro
+pt,pt_0932,2,n,world,materials_shop,حرير,a seda
+pt,pt_0933,2,n,world,materials_shop,مطاط,a borracha natural
+pt,pt_0934,2,n,world,materials_shop,فولاذ,o aço
+pt,pt_0935,2,n,world,materials_shop,نحاس,o cobre
+pt,pt_0936,2,n,world,materials_shop,طين,a argila
+pt,pt_0937,2,n,world,materials_shop,رمل,a areia
+pt,pt_0938,2,n,world,materials_shop,إيصال شراء,o recibo
+pt,pt_0939,2,n,world,materials_shop,خصم سعر,o desconto
+pt,pt_0940,2,n,world,materials_shop,زبون,o cliente
+pt,pt_0941,2,n,world,materials_shop,بائع,o vendedor
+pt,pt_0942,2,n,world,materials_shop,جودة,a qualidade
+pt,pt_0943,2,n,world,materials_shop,عرض,a largura
+pt,pt_0944,2,n,world,materials_shop,ارتفاع,a altura
+pt,pt_0945,3,n,world,materials_shop,ألمنيوم,o alumínio
+pt,pt_0946,3,n,world,materials_shop,رخام,o mármore
+pt,pt_0947,3,n,world,materials_shop,ضمان منتج,a garantia
+pt,pt_0948,3,n,world,materials_shop,فاتورة,a fatura
+pt,pt_0949,3,n,world,materials_shop,خزف,a cerâmica
+pt,pt_0950,3,n,world,materials_shop,قصدير,o estanho
+pt,pt_0951,3,n,world,materials_shop,شريط قياس,a fita métrica
+pt,pt_0952,3,n,world,materials_shop,مقياس حرارة,o termômetro ambiental
+pt,pt_0953,3,n,world,materials_shop,عبوة,a embalagem
+pt,pt_0954,3,n,world,materials_shop,مخزون,o estoque
+pt,pt_0956,3,n,world,materials_shop,سنتيمتر,o centímetro
+pt,pt_0957,2,n,life,food_drink,وجبة غداء صحية,um almoço saudável
+pt,pt_0958,2,n,life,food_drink,كوب ماء نقي,um copo de água limpa
+pt,pt_0959,3,v,study,verbs_daily,أقرأ بانتظام,eu leio com frequência
+pt,pt_0960,3,v,study,verbs_daily,أكتب بوضوح,eu escrevo com clareza

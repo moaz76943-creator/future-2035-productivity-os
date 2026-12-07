@@ -48,7 +48,17 @@ def fill(agent, max_branches=40):
         prompt = (f'Topic: {c["en"]} > {title} (level: {band})\nAlready listed (do not repeat): '
                   f'{", ".join(v["en"] for v in have.values()) or "none"}\n'
                       f'Give {min(40, TARGET - len(have))} more common words for this topic.')
-        system = ('You build vocabulary lists for a language-learning app. ' + rules.POLICY +
+        if cat == 'verbs':
+            prompt = (f'Section: verb conjugation, {title}. Already listed (do not repeat): '
+                      f'{", ".join(v["en"] for v in have.values()) or "none"}\n'
+                      f'Give {min(36, TARGET - len(have))} more items: a very common everyday verb in this tense with '
+                      'its pronoun (I, you, he, she, we, they), a few persons per verb, then the next verb.')
+            hint = (' Each item is one conjugated form as a short English phrase with its pronoun '
+                    '("I write", "she wrote", "we will go", "you open!"); id = verb_pronoun (e.g. write_i, go_we); '
+                    'note = "<tense> of to <verb>" so a translator can conjugate it in any language; emoji "".')
+        else:
+            hint = ''
+        system = ('You build vocabulary lists for a language-learning app. ' + hint + rules.POLICY +
                   ' Each item: plain English word (no article), a short note that fixes the sense, '
                   'and one emoji only for objects, food, plants, weather or places ("" for anything '
                   'showing a person, body part or animal). Answer JSON '

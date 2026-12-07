@@ -17,3 +17,13 @@
 - لا تلصق قوائم من مصادر مجهولة في `packs/seed/`؛ أكد أن المالك هو مصدرها.
 - مخرجات النماذج: التزم بشروط مزوّد كل نموذج (مفاتيح المالك فقط)، ولا تضع أسرار أو بيانات مستخدمين في الموجهات.
 - هذه سياسة هندسية وليست استشارة قانونية؛ أي شك قانوني يُرفع للمالك.
+
+## Owner's uploaded lists (2026-12-07)
+
+The owner uploaded three word-list packs (`vocab_bridge_files`, `deep_focus_all_previous_schedules`,
+`all_master_g3_schedules`), made earlier by the owner's own agents. They are the owner's material, but
+their quality is uneven (the big `master_g3` list pads phrases with filler words, repeats words and
+leaks other languages), so they are **candidates**, not packs: `tool/ai/packs/make_candidates.py`
+filters them deterministically into `packs/candidates/<lang>.csv` (no pronunciation column), and a
+reviewer from another provider approves every word before it enters a pack (`tool/ai/packs/lists.py`).
+Rejected rows are listed in `packs/quarantine/`. No dictionary or external dataset is involved.
