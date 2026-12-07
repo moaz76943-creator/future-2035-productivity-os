@@ -13,7 +13,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | ko | 1576 | 0 | 492 | home.appliances.light_bulb: duplicate of home.appliances.ko_0138 |
 | sw | 1891 | 0 | 478 | home.appliances.sw_0170_a1: duplicate of home.appliances.freezer |
 | fa | 2996 | 0 | 399 | home.appliances.fa_0059: duplicate of home.appliances.air_conditioner |
-| ro | 5840 | 0 | 359 | home.appliances.ro_0053: duplicate of home.appliances.dishwasher |
+| ro | 5822 | 0 | 359 | home.appliances.ro_0053: duplicate of home.appliances.dishwasher |
 | vi | 1945 | 0 | 188 | home.appliances.vi_0046_a1: duplicate of home.appliances.refrigerator |
 | rw | 784 | 1 | 35 | pron: written pronunciation is not allowed |
 | sm | 782 | 1 | 30 | pron: written pronunciation is not allowed |
@@ -62,7 +62,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | haw | 793 | 0 | 20 | home.appliances.stove: duplicate of home.appliances.oven |
 | af | 738 | 0 | 19 | advanced_topics.society_and_tech.af_1: longer than 48 characters |
 | mi | 792 | 0 | 18 | home.appliances.stove: duplicate of home.appliances.oven |
-| hi | 3753 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
+| hi | 3916 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
 | zu | 802 | 0 | 17 | home.bedroom.bedspread: duplicate of home.bedroom.bed |
 | be | 735 | 0 | 16 | advanced_topics.society_and_tech.be_1: punctuation at the edge |
 | bs | 739 | 0 | 15 | advanced_topics.society_and_tech.bs_1: punctuation at the edge |
