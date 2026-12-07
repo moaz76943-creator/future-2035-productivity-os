@@ -5698,6 +5698,11 @@
    "en": "bereft",
    "note": "deeply saddened by loss"
   },
+  "bewildered": {
+   "emoji": "",
+   "en": "bewildered",
+   "note": "completely confused and unable to understand what is happeni"
+  },
   "blissful": {
    "emoji": "",
    "en": "blissful",
@@ -5733,6 +5738,11 @@
    "en": "content",
    "note": "feeling satisfied"
   },
+  "crestfallen": {
+   "emoji": "",
+   "en": "crestfallen",
+   "note": "sad and disappointed after a failure or setback"
+  },
   "curious": {
    "emoji": "",
    "en": "curious",
@@ -5742,6 +5752,11 @@
    "emoji": "",
    "en": "cynical",
    "note": "distrustful of motives"
+  },
+  "dejected": {
+   "emoji": "",
+   "en": "dejected",
+   "note": "low in spirits because things have gone badly"
   },
   "despondent": {
    "emoji": "",
@@ -5763,10 +5778,25 @@
    "en": "disillusioned",
    "note": "disappointed by reality"
   },
+  "distraught": {
+   "emoji": "",
+   "en": "distraught",
+   "note": "extremely upset and unable to think calmly"
+  },
+  "dumbfounded": {
+   "emoji": "",
+   "en": "dumbfounded",
+   "note": "so surprised that you cannot speak for a moment"
+  },
   "ebullient": {
    "emoji": "",
    "en": "ebullient",
    "note": "cheerfully energetic"
+  },
+  "ecstatic": {
+   "emoji": "",
+   "en": "ecstatic",
+   "note": "feeling or showing extreme happiness"
   },
   "elated": {
    "emoji": "",
@@ -5778,15 +5808,35 @@
    "en": "embarrassed",
    "note": "feeling self‑conscious"
   },
+  "envious": {
+   "emoji": "",
+   "en": "envious",
+   "note": "wanting something that another person has"
+  },
   "euphoric": {
    "emoji": "",
    "en": "euphoric",
    "note": "intense feeling of well‑being and happiness"
   },
+  "exasperated": {
+   "emoji": "",
+   "en": "exasperated",
+   "note": "very annoyed because something keeps going wrong"
+  },
   "excited": {
    "emoji": "",
    "en": "excited",
    "note": "feeling eager and enthusiastic"
+  },
+  "exhilarated": {
+   "emoji": "",
+   "en": "exhilarated",
+   "note": "filled with excitement and fresh energy"
+  },
+  "flustered": {
+   "emoji": "",
+   "en": "flustered",
+   "note": "nervous and confused when under pressure"
   },
   "forlorn": {
    "emoji": "",
@@ -5798,10 +5848,25 @@
    "en": "frustrated",
    "note": "feeling blocked or annoyed"
   },
+  "gleeful": {
+   "emoji": "",
+   "en": "gleeful",
+   "note": "cheerfully excited and delighted"
+  },
+  "gloomy": {
+   "emoji": "",
+   "en": "gloomy",
+   "note": "sad and without hope"
+  },
   "grateful": {
    "emoji": "",
    "en": "grateful",
    "note": "feeling thankful"
+  },
+  "gratified": {
+   "emoji": "",
+   "en": "gratified",
+   "note": "pleased because something you worked for went well"
   },
   "guarded": {
    "emoji": "",
@@ -5818,10 +5883,20 @@
    "en": "happy",
    "note": "feeling pleasure or joy"
   },
+  "heartbroken": {
+   "emoji": "",
+   "en": "heartbroken",
+   "note": "overwhelmed by sadness after a loss"
+  },
   "hollow": {
    "emoji": "",
    "en": "hollow",
    "note": "feeling empty inside"
+  },
+  "homesick": {
+   "emoji": "",
+   "en": "homesick",
+   "note": "sad because you miss your home or family"
   },
   "hopeful": {
    "emoji": "",
@@ -5833,10 +5908,20 @@
    "en": "impassive",
    "note": "showing no emotion"
   },
+  "incredulous": {
+   "emoji": "",
+   "en": "incredulous",
+   "note": "unable or unwilling to believe something"
+  },
   "indifferent": {
    "emoji": "",
    "en": "indifferent",
    "note": "lack of interest, concern, or preference"
+  },
+  "indignant": {
+   "emoji": "",
+   "en": "indignant",
+   "note": "angry because something seems unfair or wrong"
   },
   "insecure": {
    "emoji": "",
@@ -5878,6 +5963,11 @@
    "en": "listless",
    "note": "lacking energy or interest"
   },
+  "livid": {
+   "emoji": "",
+   "en": "livid",
+   "note": "extremely angry"
+  },
   "lonely": {
    "emoji": "",
    "en": "lonely",
@@ -5913,6 +6003,11 @@
    "en": "optimistic",
    "note": "feeling positive about future"
   },
+  "overjoyed": {
+   "emoji": "",
+   "en": "overjoyed",
+   "note": "extremely happy about good news"
+  },
   "overwhelmed": {
    "emoji": "",
    "en": "overwhelmed",
@@ -5933,6 +6028,11 @@
    "en": "pessimistic",
    "note": "feeling negative about future"
   },
+  "petrified": {
+   "emoji": "",
+   "en": "petrified",
+   "note": "so frightened that you cannot move or think"
+  },
   "placid": {
    "emoji": "",
    "en": "placid",
@@ -5947,6 +6047,11 @@
    "emoji": "",
    "en": "relieved",
    "note": "feeling reassurance after stress"
+  },
+  "remorseful": {
+   "emoji": "",
+   "en": "remorseful",
+   "note": "feeling deep regret for something wrong you did"
   },
   "resentful": {
    "emoji": "",
@@ -6018,10 +6123,20 @@
    "en": "tranquil",
    "note": "free from disturbance; calm"
   },
+  "triumphant": {
+   "emoji": "",
+   "en": "triumphant",
+   "note": "joyful and proud after a success"
+  },
   "uneasy": {
    "emoji": "",
    "en": "uneasy",
    "note": "feeling discomfort"
+  },
+  "unnerved": {
+   "emoji": "",
+   "en": "unnerved",
+   "note": "shaken so that you lose your confidence"
   },
   "vexed": {
    "emoji": "",
