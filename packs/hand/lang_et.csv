@@ -1,0 +1,1812 @@
+branch,en,et
+home.furniture,chair,tool
+home.furniture,table,laud
+home.furniture,sofa,diivan
+home.furniture,bed,voodi
+home.furniture,wardrobe,riidekapp
+home.furniture,bookshelf,raamaturiiul
+home.furniture,desk,kirjutuslaud
+home.furniture,drawer,sahtel
+home.furniture,stool,taburet
+home.furniture,armchair,tugitool
+home.furniture,cabinet,kapp
+home.furniture,shelf,riiul
+home.furniture,dining table,söögilaud
+home.furniture,coffee table,diivanilaud
+home.furniture,mirror,peegel
+home.furniture,carpet,vaip
+home.furniture,curtain,kardin
+home.furniture,cushion,diivanipadi
+home.furniture,bench,pink
+home.furniture,cupboard,nõudekapp
+home.furniture,crib,beebivoodi
+home.furniture,hanger,riidepuu
+home.furniture,shoe rack,kingariiul
+home.furniture,nightstand,öökapp
+home.house_rooms,living room,elutuba
+home.house_rooms,bedroom,magamistuba
+home.house_rooms,kitchen,köök
+home.house_rooms,bathroom,vannituba
+home.house_rooms,toilet,tualett
+home.house_rooms,hall,esik
+home.house_rooms,balcony,rõdu
+home.house_rooms,garage,garaaž
+home.house_rooms,attic,pööning
+home.house_rooms,basement,kelder
+home.house_rooms,roof,katus
+home.house_rooms,corridor,koridor
+home.house_rooms,staircase,trepp
+home.house_rooms,yard,hoov
+home.house_rooms,garden,aed
+home.house_rooms,guest room,külalistetuba
+home.house_rooms,study room,töötuba
+home.house_rooms,storeroom,panipaik
+home.house_rooms,laundry room,pesuruum
+home.house_rooms,entrance,sissepääs
+home.house_rooms,ceiling,lagi
+home.house_rooms,floor,põrand
+home.house_rooms,wall,sein
+home.house_rooms,window sill,aknalaud
+home.tools_repair,hammer,haamer
+home.tools_repair,screwdriver,kruvikeeraja
+home.tools_repair,wrench,mutrivõti
+home.tools_repair,pliers,tangid
+home.tools_repair,saw,saag
+home.tools_repair,drill,puurmasin
+home.tools_repair,nail,nael
+home.tools_repair,screw,kruvi
+home.tools_repair,bolt,
+home.tools_repair,nut,mutter
+home.tools_repair,ladder,redel
+home.tools_repair,toolbox,tööriistakast
+home.tools_repair,tape measure,mõõdulint
+home.tools_repair,glue,liim
+home.tools_repair,paintbrush,pintsel
+home.tools_repair,sandpaper,liivapaber
+home.tools_repair,spirit level,vesilood
+home.tools_repair,flashlight,taskulamp
+home.tools_repair,extension cord,pikendusjuhe
+home.tools_repair,spanner,lahtine mutrivõti
+home.tools_repair,chisel,peitel
+home.tools_repair,shovel,labidas
+home.tools_repair,rope,köis
+home.tools_repair,repair,remont
+home.electronics,television,teler
+home.electronics,remote control,kaugjuhtimispult
+home.electronics,computer,arvuti
+home.electronics,laptop,sülearvuti
+home.electronics,tablet,tahvelarvuti
+home.electronics,mobile phone,mobiiltelefon
+home.electronics,charger,laadija
+home.electronics,battery,aku
+home.electronics,headset,peakomplekt
+home.electronics,keyboard,klaviatuur
+home.electronics,computer mouse,hiir
+home.electronics,monitor,monitor
+home.electronics,printer,printer
+home.electronics,camera,kaamera
+home.electronics,router,ruuter
+home.electronics,cable,kaabel
+home.electronics,plug,pistik
+home.electronics,socket,pistikupesa
+home.electronics,switch,lüliti
+home.electronics,power bank,akupank
+home.electronics,speaker,kõlar
+home.electronics,display,ekraan
+home.electronics,flash drive,mälupulk
+home.electronics,smart watch,nutikell
+home.bedding_laundry,pillow,padi
+home.bedding_laundry,blanket,tekk
+home.bedding_laundry,bed sheet,voodilina
+home.bedding_laundry,mattress,madrats
+home.bedding_laundry,quilt,tepitud tekk
+home.bedding_laundry,pillowcase,padjapüür
+home.bedding_laundry,duvet,sulgtekk
+home.bedding_laundry,detergent,pesupulber
+home.bedding_laundry,washing machine,pesumasin
+home.bedding_laundry,clothesline,pesunöör
+home.bedding_laundry,clothes peg,pesulõks
+home.bedding_laundry,iron,triikraud
+home.bedding_laundry,ironing board,triikimislaud
+home.bedding_laundry,laundry basket,pesukorv
+home.bedding_laundry,fabric softener,loputusvahend
+home.bedding_laundry,stain,plekk
+home.bedding_laundry,dryer,kuivati
+home.bedding_laundry,folded clothes,kokkuvolditud riided
+home.bedding_laundry,bed cover,voodikate
+home.bedding_laundry,prayer mat,palvematt
+home.cooking_tools,pot,pott
+home.cooking_tools,pan,pann
+home.cooking_tools,frying pan,praepann
+home.cooking_tools,kettle,veekeetja
+home.cooking_tools,ladle,kulp
+home.cooking_tools,spatula,spaatel
+home.cooking_tools,whisk,vispel
+home.cooking_tools,grater,riiv
+home.cooking_tools,colander,kurn
+home.cooking_tools,cutting board,lõikelaud
+home.cooking_tools,rolling pin,taignarull
+home.cooking_tools,measuring cup,mõõtetops
+home.cooking_tools,pressure cooker,survepott
+home.cooking_tools,teapot,teekann
+home.cooking_tools,tongs,köögitangid
+home.cooking_tools,peeler,koorija
+home.cooking_tools,baking tray,ahjuplaat
+home.cooking_tools,lid,kaas
+home.cooking_tools,mortar and pestle,uhmer
+home.cooking_tools,oven mitt,pajakinnas
+home.cooking_tools,blender,blender
+home.cooking_tools,strainer,sõel
+home.cooking_tools,apron,põll
+home.doors_windows,door,uks
+home.doors_windows,window,aken
+home.doors_windows,handle,käepide
+home.doors_windows,lock,lukk
+home.doors_windows,key,võti
+home.doors_windows,doorbell,uksekell
+home.doors_windows,hinge,hing
+home.doors_windows,gate,värav
+home.doors_windows,glass,klaas
+home.doors_windows,curtain rod,kardinapuu
+home.doors_windows,shutter,aknaluuk
+home.doors_windows,doorway,ukseava
+home.doors_windows,frame,raam
+home.doors_windows,screen door,sääsevõrguga uks
+home.doors_windows,blinds,ribikardin
+home.doors_windows,peephole,uksesilm
+home.doors_windows,latch,haak
+home.doors_windows,knock,koputus
+home.decor_light,lamp,lamp
+home.decor_light,light bulb,lambipirn
+home.decor_light,chandelier,lühter
+home.decor_light,candle,küünal
+home.decor_light,vase,vaas
+home.decor_light,picture frame,pildiraam
+home.decor_light,painting,maal
+home.decor_light,wallpaper,tapeet
+home.decor_light,clock,kell
+home.decor_light,rug,väike vaip
+home.decor_light,flower pot,lillepott
+home.decor_light,night light,öölamp
+home.decor_light,lantern,laterna
+home.decor_light,shade,lambivari
+home.decor_light,ornament,kaunistus
+home.decor_light,sunlight,päikesevalgus
+home.decor_light,shadow,vari
+home.decor_light,bright,hele
+home.decor_light,dim,hämar
+life.drinks,water,vesi
+life.drinks,juice,mahl
+life.drinks,tea,tee
+life.drinks,coffee,kohv
+life.drinks,milk,piim
+life.drinks,lemonade,limonaad
+life.drinks,orange juice,apelsinimahl
+life.drinks,apple juice,õunamahl
+life.drinks,mineral water,mineraalvesi
+life.drinks,sparkling water,gaseeritud vesi
+life.drinks,soda,karastusjook
+life.drinks,smoothie,smuuti
+life.drinks,milkshake,piimakokteil
+life.drinks,green tea,roheline tee
+life.drinks,mint tea,piparmünditee
+life.drinks,hot chocolate,kuum šokolaad
+life.drinks,buttermilk,pett
+life.drinks,yogurt drink,jogurtijook
+life.drinks,coconut water,kookosvesi
+life.drinks,pomegranate juice,granaatõunamahl
+life.drinks,carrot juice,porgandimahl
+life.drinks,ice,jää
+life.drinks,cold drink,külm jook
+life.drinks,hot drink,kuum jook
+life.drinks,thirsty,janune
+life.dairy_bakery,bread,leib
+life.dairy_bakery,butter,või
+life.dairy_bakery,cheese,juust
+life.dairy_bakery,yogurt,jogurt
+life.dairy_bakery,cream,koor
+life.dairy_bakery,cake,kook
+life.dairy_bakery,biscuit,küpsis
+life.dairy_bakery,toast,röstsai
+life.dairy_bakery,bun,sai
+life.dairy_bakery,croissant,kruassant
+life.dairy_bakery,flour,jahu
+life.dairy_bakery,dough,tainas
+life.dairy_bakery,bakery,pagaritöökoda
+life.dairy_bakery,pie,pirukas
+life.dairy_bakery,muffin,muffin
+life.dairy_bakery,baguette,bageti
+life.dairy_bakery,flatbread,lame leib
+life.dairy_bakery,fresh cheese,värske juust
+life.dairy_bakery,ghee,ghee
+life.dairy_bakery,cream cheese,toorjuust
+life.dairy_bakery,sliced bread,viilutatud leib
+life.dairy_bakery,whole wheat bread,täisteraleib
+life.dairy_bakery,egg,muna
+life.dairy_bakery,baked,ahjus küpsetatud
+life.meat_fish,chicken,kana
+life.meat_fish,beef,veiseliha
+life.meat_fish,lamb,lambaliha
+life.meat_fish,mutton,
+life.meat_fish,fish,kala
+life.meat_fish,shrimp,krevett
+life.meat_fish,tuna,tuunikala
+life.meat_fish,salmon,lõhe
+life.meat_fish,minced meat,hakkliha
+life.meat_fish,meatball,lihapall
+life.meat_fish,kebab,kebab
+life.meat_fish,grilled chicken,grillkana
+life.meat_fish,roast,praad
+life.meat_fish,steak,steik
+life.meat_fish,liver,maks
+life.meat_fish,turkey,kalkun
+life.meat_fish,sardine,sardiin
+life.meat_fish,crab,krabi
+life.meat_fish,fish fillet,kalafilee
+life.meat_fish,bone broth,luupuljong
+life.meat_fish,halal meat,halal-liha
+life.meat_fish,fresh fish,värske kala
+life.meat_fish,frozen meat,külmutatud liha
+life.meat_fish,butcher,lihunik
+life.sweets_snacks,chocolate,šokolaad
+life.sweets_snacks,candy,kommi
+life.sweets_snacks,ice cream,jäätis
+life.sweets_snacks,cookie,väike küpsis
+life.sweets_snacks,chips,krõpsud
+life.sweets_snacks,popcorn,popkorn
+life.sweets_snacks,nuts,pähklid
+life.sweets_snacks,almond,mandel
+life.sweets_snacks,peanut,maapähkel
+life.sweets_snacks,cashew,india pähkel
+life.sweets_snacks,raisin,rosinad
+life.sweets_snacks,dates,datlid
+life.sweets_snacks,honey,mesi
+life.sweets_snacks,jam,moos
+life.sweets_snacks,pudding,puding
+life.sweets_snacks,sweet,maius
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,sõõrik
+life.sweets_snacks,dried fruit,kuivatatud puuvili
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,pannkook
+life.sweets_snacks,snack,vahepala
+life.sweets_snacks,sugar,suhkur
+life.sweets_snacks,sweetness,magusus
+life.sweets_snacks,dessert,magustoit
+life.cooking_methods,boil,keetma
+life.cooking_methods,fry,praadima
+life.cooking_methods,bake,küpsetama
+life.cooking_methods,grill,grillima
+life.cooking_methods,steam,aurutama
+life.cooking_methods,roast,
+life.cooking_methods,stir,segama
+life.cooking_methods,chop,hakkima
+life.cooking_methods,slice,viilutama
+life.cooking_methods,peel,koorima
+life.cooking_methods,mix,kokku segama
+life.cooking_methods,knead,sõtkuma
+life.cooking_methods,pour,valama
+life.cooking_methods,season,maitsestama
+life.cooking_methods,wash vegetables,köögivilju pesema
+life.cooking_methods,cook,toitu valmistama
+life.cooking_methods,heat,kuumutama
+life.cooking_methods,cool down,jahutama
+life.cooking_methods,taste,maitsma
+life.cooking_methods,serve,serveerima
+life.cooking_methods,stew,hautis
+life.cooking_methods,sprinkle,puistama
+life.cooking_methods,cut into cubes,kuubikuteks lõikama
+life.cooking_methods,cooked,keedetud
+life.restaurant,restaurant,restoran
+life.restaurant,menu,menüü
+life.restaurant,waiter,ettekandja
+life.restaurant,bill,arve
+life.restaurant,table for two,laud kahele
+life.restaurant,order,tellimus
+life.restaurant,breakfast,hommikusöök
+life.restaurant,lunch,lõunasöök
+life.restaurant,dinner,õhtusöök
+life.restaurant,starter,eelroog
+life.restaurant,main course,pearoog
+life.restaurant,tip,jootraha
+life.restaurant,napkin,salvrätik
+life.restaurant,plate,taldrik
+life.restaurant,fork,kahvel
+life.restaurant,spoon,lusikas
+life.restaurant,knife,nuga
+life.restaurant,cup,tass
+life.restaurant,bowl,kauss
+life.restaurant,reservation,broneering
+life.restaurant,delicious,maitsev
+life.restaurant,hungry,näljane
+life.restaurant,full,kõht täis
+life.restaurant,takeaway,kaasa võtmiseks
+life.restaurant,chef,kokk
+life.personal_care,soap,seep
+life.personal_care,shampoo,šampoon
+life.personal_care,toothbrush,hambahari
+life.personal_care,toothpaste,hambapasta
+life.personal_care,towel,rätik
+life.personal_care,comb,kamm
+life.personal_care,razor,habemenuga
+life.personal_care,perfume,parfüüm
+life.personal_care,lotion,kehakreem
+life.personal_care,sunscreen,päikesekreem
+life.personal_care,nail clipper,küünetangid
+life.personal_care,tissue,pabersalvrätik
+life.personal_care,deodorant,deodorant
+life.personal_care,hair oil,juukseõli
+life.personal_care,cotton,vatt
+life.personal_care,mouthwash,suuloputusvahend
+life.personal_care,miswak,
+life.personal_care,face wash,näopesuvahend
+life.personal_care,hand wash,käteseep
+life.personal_care,bath,vann
+life.personal_care,haircut,juukselõikus
+life.personal_care,beard,habe
+life.personal_care,clean hands,puhtad käed
+life.personal_care,hygiene,hügieen
+life.personal_care,mirror,peegel
+life.medical,medicine,ravim
+life.medical,tablet,tablett
+life.medical,syrup,siirup
+life.medical,injection,süst
+life.medical,bandage,side
+life.medical,thermometer,termomeeter
+life.medical,fever,palavik
+life.medical,cough,köha
+life.medical,cold,külmetus
+life.medical,headache,peavalu
+life.medical,stomachache,kõhuvalu
+life.medical,toothache,hambavalu
+life.medical,pain,valu
+life.medical,wound,haav
+life.medical,first aid,esmaabi
+life.medical,ambulance,kiirabi
+life.medical,pharmacy,apteek
+life.medical,nurse,meditsiiniõde
+life.medical,dentist,hambaarst
+life.medical,patient,patsient
+life.medical,prescription,retsept
+life.medical,surgery,operatsioon
+life.medical,recovery,paranemine
+life.medical,healthy,terve
+life.personality,kind,lahke
+life.personality,honest,aus
+life.personality,brave,vapper
+life.personality,patient,kannatlik
+life.personality,polite,viisakas
+life.personality,generous,helde
+life.personality,funny,naljakas
+life.personality,smart,tark
+life.personality,shy,häbelik
+life.personality,lazy,laisk
+life.personality,hardworking,töökas
+life.personality,calm,rahulik
+life.personality,curious,uudishimulik
+life.personality,careful,ettevaatlik
+life.personality,creative,loov
+life.personality,modest,tagasihoidlik
+life.personality,trustworthy,usaldusväärne
+life.personality,friendly,sõbralik
+life.personality,determined,sihikindel
+life.personality,grateful,tänulik
+life.personality,stubborn,jäärapäine
+life.personality,responsible,vastutustundlik
+life.personality,selfish,isekas
+life.personality,cheerful,rõõmsameelne
+life.relationships,friend,sõber
+life.relationships,neighbor,naaber
+life.relationships,colleague,kolleeg
+life.relationships,classmate,klassikaaslane
+life.relationships,teacher,õpetaja
+life.relationships,guest,külaline
+life.relationships,host,võõrustaja
+life.relationships,relative,sugulane
+life.relationships,cousin,nõbu
+life.relationships,uncle,onu
+life.relationships,aunt,tädi
+life.relationships,grandfather,vanaisa
+life.relationships,grandmother,vanaema
+life.relationships,nephew,vennapoeg
+life.relationships,niece,vennatütar
+life.relationships,twin,kaksik
+life.relationships,husband,mees
+life.relationships,wife,abikaasa
+life.relationships,in-laws,ämm ja äi
+life.relationships,stranger,võõras
+life.relationships,community,kogukond
+life.relationships,trust,usaldus
+life.relationships,help,abi
+life.relationships,visit,külaskäik
+life.relationships,promise,lubadus
+life.shopping,shop,pood
+life.shopping,market,turg
+life.shopping,supermarket,supermarket
+life.shopping,price,hind
+life.shopping,discount,allahindlus
+life.shopping,cash,sularaha
+life.shopping,credit card,krediitkaart
+life.shopping,receipt,tšekk
+life.shopping,basket,korv
+life.shopping,shopping cart,ostukäru
+life.shopping,cashier,kassapidaja
+life.shopping,customer,klient
+life.shopping,seller,müüja
+life.shopping,buy,ostma
+life.shopping,sell,müüma
+life.shopping,pay,maksma
+life.shopping,change,tagasiraha
+life.shopping,expensive,kallis
+life.shopping,cheap,odav
+life.shopping,size,suurus
+life.shopping,fit,sobima
+life.shopping,bag,kott
+life.shopping,shopping list,ostunimekiri
+life.shopping,open,avatud
+life.shopping,closed,suletud
+life.hobbies,reading,lugemine
+life.hobbies,drawing,joonistamine
+life.hobbies,painting,maalimine
+life.hobbies,photography,fotograafia
+life.hobbies,gardening,aiandus
+life.hobbies,cooking,toiduvalmistamine
+life.hobbies,fishing,kalapüük
+life.hobbies,hiking,matkamine
+life.hobbies,cycling,jalgrattasõit
+life.hobbies,swimming,ujumine
+life.hobbies,chess,male
+life.hobbies,puzzle,pusle
+life.hobbies,collecting,kogumine
+life.hobbies,knitting,kudumine
+life.hobbies,sewing,õmblemine
+life.hobbies,writing,kirjutamine
+life.hobbies,calligraphy,kalligraafia
+life.hobbies,travel,reisimine
+life.hobbies,camping,telkimine
+life.hobbies,football,jalgpall
+life.hobbies,cricket,kriket
+life.hobbies,badminton,sulgpall
+life.hobbies,volunteering,vabatahtlik töö
+life.hobbies,learning,õppimine
+life.kids_play,toy,mänguasi
+life.kids_play,ball,pall
+life.kids_play,doll,nukk
+life.kids_play,puzzle piece,pusletükk
+life.kids_play,building blocks,ehituskloss
+life.kids_play,slide,liumägi
+life.kids_play,swing,kiik
+life.kids_play,playground,mänguväljak
+life.kids_play,kite,tuulelohe
+life.kids_play,balloon,õhupall
+life.kids_play,crayon,värvipliiats
+life.kids_play,coloring book,värviraamat
+life.kids_play,story,lugu
+life.kids_play,hide and seek,peitusemäng
+life.kids_play,jump rope,hüppenöör
+life.kids_play,marbles,klaaskuulid
+life.kids_play,toy car,mänguauto
+life.kids_play,sandbox,liivakast
+life.kids_play,bicycle,jalgratas
+life.kids_play,play,mängima
+life.kids_play,laugh,naerma
+life.kids_play,race,võidujooks
+life.kids_play,game,mäng
+life.kids_play,team,meeskond
+life.appearance,tall,pikk
+life.appearance,short,lühike
+life.appearance,thin,kõhn
+life.appearance,strong,tugev
+life.appearance,young,noor
+life.appearance,old,vana
+life.appearance,beautiful,ilus
+life.appearance,handsome,nägus
+life.appearance,neat,korralik
+life.appearance,black hair,mustad juuksed
+life.appearance,long hair,pikad juuksed
+life.appearance,curly hair,lokkis juuksed
+life.appearance,brown eyes,pruunid silmad
+life.appearance,smile,naeratus
+life.appearance,glasses,prillid
+life.appearance,hat,müts
+life.appearance,scarf,sall
+life.appearance,clean clothes,puhtad riided
+life.appearance,pale,kahvatu
+life.appearance,tanned,päevitunud
+life.appearance,wrinkle,kortsud
+life.appearance,face,nägu
+life.appearance,height,pikkus
+life.appearance,weight,kaal
+life.senses,sight,nägemine
+life.senses,hearing,kuulmine
+life.senses,smell,haistmine
+life.senses,taste,maitsmine
+life.senses,touch,kompimine
+life.senses,see,nägema
+life.senses,hear,kuulma
+life.senses,feel,tundma
+life.senses,loud noise,vali müra
+life.senses,silence,vaikus
+life.senses,sweet taste,magus maitse
+life.senses,bitter,kibe
+life.senses,salty,soolane
+life.senses,sour taste,hapu maitse
+life.senses,soft,pehme
+life.senses,rough,kare
+life.senses,smooth,sile
+life.senses,hot,kuum
+life.senses,cold,külm
+life.senses,fragrant,lõhnav
+life.senses,bright light,ere valgus
+life.senses,sound,heli
+life.senses,color,värv
+life.senses,blurry,hägune
+study.subjects,mathematics,matemaatika
+study.subjects,science,loodusteadus
+study.subjects,physics,füüsika
+study.subjects,chemistry,keemia
+study.subjects,biology,bioloogia
+study.subjects,history,ajalugu
+study.subjects,geography,geograafia
+study.subjects,language,keel
+study.subjects,literature,kirjandus
+study.subjects,grammar,grammatika
+study.subjects,art,kunst
+study.subjects,physical education,kehaline kasvatus
+study.subjects,computer science,informaatika
+study.subjects,economics,majandus
+study.subjects,philosophy,filosoofia
+study.subjects,psychology,psühholoogia
+study.subjects,medicine,meditsiin
+study.subjects,engineering,inseneritöö
+study.subjects,law,õigus
+study.subjects,astronomy,astronoomia
+study.subjects,handwriting,käekiri
+study.subjects,reading,valjusti lugemine
+study.subjects,spelling,õigekiri
+study.subjects,subject,õppeaine
+study.math,number,arv
+study.math,addition,liitmine
+study.math,subtraction,lahutamine
+study.math,multiplication,korrutamine
+study.math,division,jagamine
+study.math,fraction,murd
+study.math,decimal,kümnendmurd
+study.math,percentage,protsent
+study.math,equation,võrrand
+study.math,angle,nurk
+study.math,triangle,kolmnurk
+study.math,square,ruut
+study.math,circle,ring
+study.math,rectangle,ristkülik
+study.math,line,joon
+study.math,area,pindala
+study.math,perimeter,ümbermõõt
+study.math,volume,ruumala
+study.math,average,keskmine
+study.math,zero,null
+study.math,even number,paarisarv
+study.math,odd number,paaritu arv
+study.math,total,summa
+study.math,calculate,arvutama
+study.science_lab,experiment,katse
+study.science_lab,microscope,mikroskoop
+study.science_lab,test tube,katseklaas
+study.science_lab,beaker,keeduklaas
+study.science_lab,magnet,magnet
+study.science_lab,atom,aatom
+study.science_lab,molecule,molekul
+study.science_lab,energy,energia
+study.science_lab,force,jõud
+study.science_lab,gravity,gravitatsioon
+study.science_lab,electricity,elekter
+study.science_lab,circuit,vooluring
+study.science_lab,temperature,temperatuur
+study.science_lab,measurement,mõõtmine
+study.science_lab,scale,skaala
+study.science_lab,result,tulemus
+study.science_lab,hypothesis,hüpotees
+study.science_lab,observation,vaatlus
+study.science_lab,liquid,vedelik
+study.science_lab,solid,tahke aine
+study.science_lab,gas,gaas
+study.science_lab,oxygen,hapnik
+study.science_lab,cell,rakk
+study.science_lab,laboratory,laboratoorium
+study.computing,program,programm
+study.computing,software,tarkvara
+study.computing,hardware,riistvara
+study.computing,file,fail
+study.computing,folder,kaust
+study.computing,password,parool
+study.computing,internet,internet
+study.computing,website,veebisait
+study.computing,email,e-post
+study.computing,download,allalaadimine
+study.computing,upload,üleslaadimine
+study.computing,search,otsing
+study.computing,click,klõps
+study.computing,data,andmed
+study.computing,code,kood
+study.computing,application,rakendus
+study.computing,network,võrk
+study.computing,virus,viirus
+study.computing,backup,varukoopia
+study.computing,update,uuendus
+study.computing,account,konto
+study.computing,link,link
+study.computing,save,salvestama
+study.computing,delete,kustutama
+study.phone_comm,phone call,telefonikõne
+study.phone_comm,message,sõnum
+study.phone_comm,text message,tekstisõnum
+study.phone_comm,contact,kontakt
+study.phone_comm,phone number,telefoninumber
+study.phone_comm,signal,signaal
+study.phone_comm,voicemail,kõnepost
+study.phone_comm,video call,videokõne
+study.phone_comm,ring,helisema
+study.phone_comm,answer the phone,telefoni vastu võtma
+study.phone_comm,hang up,toru ära panema
+study.phone_comm,busy line,liin on kinni
+study.phone_comm,wrong number,vale number
+study.phone_comm,speak slowly,räägi aeglaselt
+study.phone_comm,repeat please,palun korda
+study.phone_comm,call back,tagasi helistama
+study.phone_comm,leave a message,sõnumit jätma
+study.phone_comm,send,saatma
+study.phone_comm,receive,saama
+study.phone_comm,attachment,manus
+study.phone_comm,reply,vastus
+study.phone_comm,forward,edasi saatma
+study.phone_comm,notification,teavitus
+study.phone_comm,online,võrgus
+study.adverbs,always,alati
+study.adverbs,never,mitte kunagi
+study.adverbs,sometimes,mõnikord
+study.adverbs,often,sageli
+study.adverbs,usually,tavaliselt
+study.adverbs,rarely,harva
+study.adverbs,now,praegu
+study.adverbs,soon,varsti
+study.adverbs,already,juba
+study.adverbs,yet,veel
+study.adverbs,again,jälle
+study.adverbs,together,koos
+study.adverbs,quickly,kiiresti
+study.adverbs,slowly,aeglaselt
+study.adverbs,carefully,ettevaatlikult
+study.adverbs,well,hästi
+study.adverbs,very,väga
+study.adverbs,too,liiga
+study.adverbs,almost,peaaegu
+study.adverbs,only,ainult
+study.adverbs,here,siin
+study.adverbs,there,seal
+study.adverbs,everywhere,kõikjal
+study.adverbs,today,täna
+study.adverbs,tomorrow,homme
+study.adverbs,yesterday,eile
+study.prepositions,in,sees
+study.prepositions,on,peal
+study.prepositions,under,all
+study.prepositions,above,kohal
+study.prepositions,between,vahel
+study.prepositions,behind,taga
+study.prepositions,in front of,ees
+study.prepositions,next to,kõrval
+study.prepositions,near,lähedal
+study.prepositions,inside,seespool
+study.prepositions,outside,väljas
+study.prepositions,with,-ga
+study.prepositions,without,ilma
+study.prepositions,from,alates
+study.prepositions,to,
+study.prepositions,for,jaoks
+study.prepositions,about,kohta
+study.prepositions,before,enne
+study.prepositions,after,pärast
+study.prepositions,during,jooksul
+study.prepositions,until,kuni
+study.prepositions,across,üle
+study.prepositions,through,läbi
+study.prepositions,towards,poole
+study.prepositions,around,ümber
+study.verbs_motion,go,minema
+study.verbs_motion,come,tulema
+study.verbs_motion,walk,kõndima
+study.verbs_motion,run,jooksma
+study.verbs_motion,jump,hüppama
+study.verbs_motion,climb,ronima
+study.verbs_motion,enter,sisenema
+study.verbs_motion,leave,lahkuma
+study.verbs_motion,arrive,saabuma
+study.verbs_motion,return,tagasi tulema
+study.verbs_motion,turn,pöörama
+study.verbs_motion,stop,peatuma
+study.verbs_motion,follow,järgima
+study.verbs_motion,go across,ületama
+study.verbs_motion,fall,kukkuma
+study.verbs_motion,rise,tõusma
+study.verbs_motion,move,liikuma
+study.verbs_motion,travel,reisima
+study.verbs_motion,fly,lendama
+study.verbs_motion,swim,ujuma
+study.verbs_motion,ride,ratsutama
+study.verbs_motion,drive,juhtima
+study.verbs_motion,carry,kandma
+study.verbs_motion,push,lükkama
+study.verbs_motion,pull,tõmbama
+study.verbs_mind,think,mõtlema
+study.verbs_mind,know,teadma
+study.verbs_mind,understand,mõistma
+study.verbs_mind,remember,meenutama
+study.verbs_mind,forget,unustama
+study.verbs_mind,believe,uskuma
+study.verbs_mind,decide,otsustama
+study.verbs_mind,imagine,ette kujutama
+study.verbs_mind,learn,õppima
+study.verbs_mind,wonder,imestama
+study.verbs_mind,guess,oletama
+study.verbs_mind,doubt,kahtlema
+study.verbs_mind,hope,lootma
+study.verbs_mind,want,tahtma
+study.verbs_mind,need,vajama
+study.verbs_mind,like,meeldima
+study.verbs_mind,prefer,eelistama
+study.verbs_mind,choose,valima
+study.verbs_mind,agree,nõustuma
+study.verbs_mind,disagree,mitte nõustuma
+study.verbs_mind,focus,keskenduma
+study.verbs_mind,notice,märkama
+study.verbs_mind,realize,taipama
+study.verbs_mind,consider,kaaluma
+study.business,company,ettevõte
+study.business,manager,juht
+study.business,employee,töötaja
+study.business,salary,palk
+study.business,contract,leping
+study.business,customer service,klienditugi
+study.business,profit,kasum
+study.business,price list,hinnakiri
+study.business,invoice,müügiarve
+study.business,meeting room,koosolekuruum
+study.business,project,projekt
+study.business,deadline,tähtaeg
+study.business,budget,eelarve
+study.business,client,klient
+study.business,partner,partner
+study.business,market,turg
+study.business,product,toode
+study.business,service,teenus
+study.business,report,aruanne
+study.business,goal,eesmärk
+study.business,team leader,meeskonnajuht
+study.business,interview,tööintervjuu
+study.business,resume,elulookirjeldus
+study.business,trade,kaubandus
+study.documents,document,dokument
+study.documents,form,vorm
+study.documents,signature,allkiri
+study.documents,passport,pass
+study.documents,identity card,isikutunnistus
+study.documents,certificate,tunnistus
+study.documents,letter,kiri
+study.documents,envelope,ümbrik
+study.documents,stamp,postmark
+study.documents,copy,koopia
+study.documents,original,originaal
+study.documents,application form,taotlusvorm
+study.documents,address,aadress
+study.documents,year of birth,sünniaasta
+study.documents,name,nimi
+study.documents,page,lehekülg
+study.documents,folder,kaust
+study.documents,paper,paber
+study.documents,pen,pastapliiats
+study.documents,print,printima
+study.documents,scan,skannima
+study.documents,fill in,täitma
+study.documents,sign,allkirjastama
+study.documents,file,fail
+study.media_news,news,uudised
+study.media_news,newspaper,ajaleht
+study.media_news,magazine,ajakiri
+study.media_news,radio,raadio
+study.media_news,television channel,telekanal
+study.media_news,headline,pealkiri
+study.media_news,article,artikkel
+study.media_news,report,reportaaž
+study.media_news,journalist,ajakirjanik
+study.media_news,interview,intervjuu
+study.media_news,documentary,dokumentaalfilm
+study.media_news,weather forecast,ilmateade
+study.media_news,advertisement,reklaam
+study.media_news,source,allikas
+study.media_news,fact,fakt
+study.media_news,opinion,arvamus
+study.media_news,channel,kanal
+study.media_news,podcast,podcast
+study.media_news,video,video
+study.media_news,photo,foto
+study.media_news,subscribe,tellima
+study.media_news,publish,avaldama
+study.media_news,read the news,uudiseid lugema
+study.media_news,watch,vaatama
+study.media_news,broadcast,edastama
+study.language_learning,word,sõna
+study.language_learning,sentence,lause
+study.language_learning,letter,täht
+study.language_learning,alphabet,tähestik
+study.language_learning,pronunciation,hääldus
+study.language_learning,meaning,tähendus
+study.language_learning,translation,tõlge
+study.language_learning,dictionary,sõnaraamat
+study.language_learning,vocabulary,sõnavara
+study.language_learning,conversation,vestlus
+study.language_learning,question,küsimus
+study.language_learning,answer,vastus
+study.language_learning,example,näide
+study.language_learning,mistake,viga
+study.language_learning,correct,parandama
+study.language_learning,practice,harjutus
+study.language_learning,lesson,õppetund
+study.language_learning,accent,aktsent
+study.language_learning,native speaker,emakeelne kõneleja
+study.language_learning,fluent,ladus
+study.language_learning,beginner,algaja
+study.language_learning,advanced,edasijõudnu
+study.language_learning,memorize,pähe õppima
+study.language_learning,review,kordama
+study.exams_study,exam,eksam
+study.exams_study,test,test
+study.exams_study,grade,hinne
+study.exams_study,pass,sooritama
+study.exams_study,fail,läbi kukkuma
+study.exams_study,homework,kodutöö
+study.exams_study,notebook,vihik
+study.exams_study,textbook,õpik
+study.exams_study,timetable,tunniplaan
+study.exams_study,schedule,ajakava
+study.exams_study,revision,kordamine
+study.exams_study,score,punktid
+study.exams_study,diploma,diplom
+study.exams_study,degree,kraad
+study.exams_study,scholarship,stipendium
+study.exams_study,semester,semester
+study.exams_study,lecture,loeng
+study.exams_study,library,raamatukogu
+study.exams_study,student,üliõpilane
+study.exams_study,university,ülikool
+study.exams_study,school,kool
+study.exams_study,research,uurimistöö
+study.exams_study,knowledge,teadmised
+study.exams_study,concentrate,
+study.quantities,a lot,palju
+study.quantities,a little,natuke
+study.quantities,many,paljud
+study.quantities,few,vähesed
+study.quantities,some,mõned
+study.quantities,all,kõik
+study.quantities,none,mitte ükski
+study.quantities,half,pool
+study.quantities,quarter,veerand
+study.quantities,double,kahekordne
+study.quantities,pair,paar
+study.quantities,dozen,tosin
+study.quantities,hundred,sada
+study.quantities,thousand,tuhat
+study.quantities,million,miljon
+study.quantities,kilogram,kilogramm
+study.quantities,gram,gramm
+study.quantities,liter,liiter
+study.quantities,meter,meeter
+study.quantities,kilometer,kilomeeter
+study.quantities,centimeter,sentimeeter
+study.quantities,piece,tükk
+study.quantities,bunch,kimp
+study.quantities,enough,piisavalt
+study.quantities,more,rohkem
+study.quantities,less,vähem
+study.calendar,day,päev
+study.calendar,week,nädal
+study.calendar,month,kuu
+study.calendar,year,aasta
+study.calendar,Monday,esmaspäev
+study.calendar,Tuesday,teisipäev
+study.calendar,Wednesday,kolmapäev
+study.calendar,Thursday,neljapäev
+study.calendar,Friday,reede
+study.calendar,Saturday,laupäev
+study.calendar,Sunday,pühapäev
+study.calendar,weekend,nädalavahetus
+study.calendar,January,jaanuar
+study.calendar,February,veebruar
+study.calendar,March,märts
+study.calendar,April,aprill
+study.calendar,May,mai
+study.calendar,June,juuni
+study.calendar,July,juuli
+study.calendar,August,august
+study.calendar,September,september
+study.calendar,October,oktoober
+study.calendar,November,november
+study.calendar,December,detsember
+study.calendar,season,aastaaeg
+study.calendar,spring,kevad
+study.calendar,summer,suvi
+study.calendar,autumn,sügis
+study.calendar,winter,talv
+study.calendar,hour,tund
+study.calendar,minute,minut
+study.calendar,second,sekund
+study.calendar,noon,keskpäev
+study.calendar,midnight,südaöö
+study.calendar,calendar,kalender
+study.calendar,day of the month,kuupäev
+study.calendar,holiday,püha
+study.calendar,Ramadan,ramadaan
+study.calendar,Eid,iid
+world.geography,mountain,mägi
+world.geography,hill,küngas
+world.geography,valley,org
+world.geography,river,jõgi
+world.geography,lake,järv
+world.geography,sea,meri
+world.geography,ocean,ookean
+world.geography,island,saar
+world.geography,desert,kõrb
+world.geography,forest,mets
+world.geography,plain,tasandik
+world.geography,plateau,platoo
+world.geography,coast,rannik
+world.geography,beach,rand
+world.geography,waterfall,juga
+world.geography,volcano,vulkaan
+world.geography,cave,koobas
+world.geography,map,kaart
+world.geography,continent,manner
+world.geography,north,põhi
+world.geography,south,lõuna
+world.geography,east,ida
+world.geography,west,lääs
+world.geography,globe,gloobus
+world.water_sea,wave,laine
+world.water_sea,tide,tõus ja mõõn
+world.water_sea,salt water,soolane vesi
+world.water_sea,fresh water,mage vesi
+world.water_sea,spring,allikas
+world.water_sea,well,kaev
+world.water_sea,pond,tiik
+world.water_sea,stream,oja
+world.water_sea,rain,vihm
+world.water_sea,flood,üleujutus
+world.water_sea,dam,pais
+world.water_sea,bay,laht
+world.water_sea,harbor,sadam
+world.water_sea,boat,paat
+world.water_sea,ship,laev
+world.water_sea,sail,puri
+world.water_sea,anchor,ankur
+world.water_sea,lighthouse,tuletorn
+world.water_sea,shell,karp
+world.water_sea,coral,korall
+world.water_sea,sand,liiv
+world.water_sea,deep,sügav
+world.water_sea,shallow,madal
+world.water_sea,drop,tilk
+world.countries,country,riik
+world.countries,capital,pealinn
+world.countries,flag,lipp
+world.countries,border,piir
+world.countries,citizen,kodanik
+world.countries,nationality,rahvus
+world.countries,Saudi Arabia,Saudi Araabia
+world.countries,Egypt,Egiptus
+world.countries,Jordan,Jordaania
+world.countries,Syria,Süüria
+world.countries,Iraq,Iraak
+world.countries,Turkey,Türgi
+world.countries,Iran,Iraan
+world.countries,India,India
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Bangladesh
+world.countries,China,Hiina
+world.countries,Japan,Jaapan
+world.countries,Indonesia,Indoneesia
+world.countries,Malaysia,Malaisia
+world.countries,Russia,Venemaa
+world.countries,Germany,Saksamaa
+world.countries,France,Prantsusmaa
+world.countries,Spain,Hispaania
+world.countries,Italy,Itaalia
+world.countries,United Kingdom,Ühendkuningriik
+world.countries,United States,Ameerika Ühendriigid
+world.countries,Canada,Kanada
+world.countries,Brazil,Brasiilia
+world.countries,Nigeria,Nigeeria
+world.countries,Morocco,Maroko
+world.countries,Australia,Austraalia
+world.plants_trees,tree,puu
+world.plants_trees,flower,lill
+world.plants_trees,rose,roos
+world.plants_trees,grass,rohi
+world.plants_trees,leaf,leht
+world.plants_trees,branch,oks
+world.plants_trees,root,juur
+world.plants_trees,seed,seeme
+world.plants_trees,trunk,tüvi
+world.plants_trees,bush,põõsas
+world.plants_trees,palm tree,palm
+world.plants_trees,olive tree,oliivipuu
+world.plants_trees,oak,tamm
+world.plants_trees,pine,mänd
+world.plants_trees,bamboo,bambus
+world.plants_trees,cactus,kaktus
+world.plants_trees,moss,sammal
+world.plants_trees,petal,kroonleht
+world.plants_trees,fruit tree,viljapuu
+world.plants_trees,mango tree,mangopuu
+world.plants_trees,banana tree,banaanipuu
+world.plants_trees,bloom,õitsema
+world.plants_trees,grow,kasvama
+world.plants_trees,plant,taim
+world.farm,farm,talu
+world.farm,farmer,põllumees
+world.farm,field,põld
+world.farm,crop,saak
+world.farm,harvest,lõikus
+world.farm,plow,kündma
+world.farm,tractor,traktor
+world.farm,barn,küün
+world.farm,irrigation,niisutus
+world.farm,wheat,nisu
+world.farm,rice,riis
+world.farm,corn,mais
+world.farm,barley,oder
+world.farm,orchard,viljapuuaed
+world.farm,greenhouse,kasvuhoone
+world.farm,fertilizer,väetis
+world.farm,soil,muld
+world.farm,scarecrow,hirmutis
+world.farm,well water,kaevuvesi
+world.farm,hay,hein
+world.farm,sheep,lammas
+world.farm,cow,lehm
+world.farm,goat,kits
+world.farm,chicken,kana
+world.space,sun,päike
+world.space,moon,kuu
+world.space,star,täht
+world.space,planet,planeet
+world.space,earth,Maa
+world.space,Mars,Marss
+world.space,Jupiter,Jupiter
+world.space,Saturn,Saturn
+world.space,galaxy,galaktika
+world.space,sky,taevas
+world.space,cloud,pilv
+world.space,comet,komeet
+world.space,rocket,rakett
+world.space,astronaut,astronaut
+world.space,telescope,teleskoop
+world.space,orbit,orbiit
+world.space,eclipse,varjutus
+world.space,universe,universum
+world.space,satellite,satelliit
+world.space,space,kosmos
+world.space,light year,valgusaasta
+world.space,crescent moon,noorkuu
+world.space,full moon,täiskuu
+world.space,night sky,öötaevas
+world.environment,nature,loodus
+world.environment,environment,keskkond
+world.environment,pollution,reostus
+world.environment,recycling,ringlussevõtt
+world.environment,waste,jäätmed
+world.environment,climate,kliima
+world.environment,energy saving,energia säästmine
+world.environment,solar energy,päikeseenergia
+world.environment,wind energy,tuuleenergia
+world.environment,clean air,puhas õhk
+world.environment,drought,põud
+world.environment,earthquake,maavärin
+world.environment,storm,torm
+world.environment,protect,kaitsma
+world.environment,save water,vett säästma
+world.environment,plastic,plast
+world.environment,trash can,prügikast
+world.environment,reuse,taaskasutama
+world.environment,green,roheline
+world.environment,wildlife,metsloomad
+world.environment,natural resources,loodusvarad
+world.environment,planet earth,planeet Maa
+world.environment,temperature rise,temperatuuri tõus
+world.environment,garbage,prügi
+world.buildings_places,house,maja
+world.buildings_places,apartment,korter
+world.buildings_places,building,hoone
+world.buildings_places,school,kool
+world.buildings_places,hospital,haigla
+world.buildings_places,mosque,mošee
+world.buildings_places,library,raamatukogu
+world.buildings_places,bank,pank
+world.buildings_places,post office,postkontor
+world.buildings_places,police station,politseijaoskond
+world.buildings_places,fire station,päästekomando
+world.buildings_places,market place,turuplats
+world.buildings_places,park,park
+world.buildings_places,museum,muuseum
+world.buildings_places,stadium,staadion
+world.buildings_places,factory,tehas
+world.buildings_places,bakery,pagariäri
+world.buildings_places,pharmacy,apteek
+world.buildings_places,university,ülikool
+world.buildings_places,bridge,sild
+world.buildings_places,tower,torn
+world.buildings_places,castle,loss
+world.buildings_places,village,küla
+world.buildings_places,city,linn
+world.buildings_places,street,tänav
+world.vehicles,car,auto
+world.vehicles,bus,buss
+world.vehicles,train,rong
+world.vehicles,airplane,lennuk
+world.vehicles,bicycle,jalgratas
+world.vehicles,motorcycle,mootorratas
+world.vehicles,truck,veoauto
+world.vehicles,taxi,takso
+world.vehicles,tram,tramm
+world.vehicles,metro,metroo
+world.vehicles,helicopter,helikopter
+world.vehicles,ambulance car,kiirabiauto
+world.vehicles,tractor,traktor
+world.vehicles,scooter,tõukeratas
+world.vehicles,rickshaw,rikša
+world.vehicles,wheel,ratas
+world.vehicles,engine,mootor
+world.vehicles,fuel,kütus
+world.vehicles,tire,rehv
+world.vehicles,steering wheel,rool
+world.vehicles,seat belt,turvavöö
+world.vehicles,brake,pidur
+world.vehicles,horn,helisignaal
+world.vehicles,license plate,numbrimärk
+world.airport,airport,lennujaam
+world.airport,flight,lend
+world.airport,ticket,pilet
+world.airport,boarding pass,pardakaart
+world.airport,luggage,pagas
+world.airport,suitcase,kohver
+world.airport,passport control,passikontroll
+world.airport,customs,toll
+world.airport,gate,väljumisvärav
+world.airport,runway,maandumisrada
+world.airport,pilot,piloot
+world.airport,passenger,reisija
+world.airport,departure,väljumine
+world.airport,arrival,saabumine
+world.airport,delay,hilinemine
+world.airport,check-in,registreerimine
+world.airport,window seat,aknakoht
+world.airport,security check,turvakontroll
+world.airport,visa,viisa
+world.airport,baggage claim,pagasi kättesaamine
+world.airport,take off,õhku tõusma
+world.airport,land,maanduma
+world.airport,round trip,edasi-tagasi reis
+world.airport,terminal,terminal
+world.hotel_tourism,hotel,hotell
+world.hotel_tourism,room,tuba
+world.hotel_tourism,reception,vastuvõtt
+world.hotel_tourism,reservation,broneering
+world.hotel_tourism,key card,võtmekaart
+world.hotel_tourism,breakfast included,hommikusöök sisaldub
+world.hotel_tourism,tourist,turist
+world.hotel_tourism,guide,giid
+world.hotel_tourism,tour,ekskursioon
+world.hotel_tourism,souvenir,suveniir
+world.hotel_tourism,postcard,postkaart
+world.hotel_tourism,sightseeing,vaatamisväärsuste külastamine
+world.hotel_tourism,camera,kaamera
+world.hotel_tourism,map,kaart
+world.hotel_tourism,vacation,puhkus
+world.hotel_tourism,check out,välja registreerima
+world.hotel_tourism,room for one,ühekohaline tuba
+world.hotel_tourism,double room,kahekohaline tuba
+world.hotel_tourism,towel service,rätikuteenus
+world.hotel_tourism,elevator,lift
+world.hotel_tourism,view,vaade
+world.hotel_tourism,ancient site,muistne paik
+world.hotel_tourism,travel bag,reisikott
+world.sports_fitness,exercise,treening
+world.sports_fitness,run,jooksmine
+world.sports_fitness,walk,jalutuskäik
+world.sports_fitness,stretch,venitamine
+world.sports_fitness,push-up,kätekõverdus
+world.sports_fitness,sit-up,kõhulihaste harjutus
+world.sports_fitness,yoga,jooga
+world.sports_fitness,gym,jõusaal
+world.sports_fitness,coach,treener
+world.sports_fitness,team sport,meeskonnaspordiala
+world.sports_fitness,match,võistlus
+world.sports_fitness,goal,värav
+world.sports_fitness,referee,kohtunik
+world.sports_fitness,winner,võitja
+world.sports_fitness,loser,kaotaja
+world.sports_fitness,medal,medal
+world.sports_fitness,tennis,tennis
+world.sports_fitness,basketball,korvpall
+world.sports_fitness,volleyball,võrkpall
+world.sports_fitness,wrestling,maadlus
+world.sports_fitness,archery,vibulaskmine
+world.sports_fitness,jogging,sörkjooks
+world.sports_fitness,sweat,higi
+world.sports_fitness,warm up,soojendus
+world.sports_fitness,fit,heas vormis
+world.professions,doctor,arst
+world.professions,teacher,õpetaja
+world.professions,engineer,insener
+world.professions,farmer,põllumees
+world.professions,driver,autojuht
+world.professions,pilot,piloot
+world.professions,nurse,õde
+world.professions,lawyer,advokaat
+world.professions,judge,kohtunik
+world.professions,police officer,politseinik
+world.professions,firefighter,tuletõrjuja
+world.professions,baker,pagar
+world.professions,tailor,rätsep
+world.professions,carpenter,puusepp
+world.professions,plumber,torulukksepp
+world.professions,electrician,elektrik
+world.professions,mechanic,mehaanik
+world.professions,cook,kokk
+world.professions,shopkeeper,poeomanik
+world.professions,accountant,raamatupidaja
+world.professions,programmer,programmeerija
+world.professions,writer,kirjanik
+world.professions,artist,kunstnik
+world.professions,scientist,teadlane
+world.professions,pharmacist,proviisor
+world.workplace_tools,computer desk,arvutilaud
+world.workplace_tools,stapler,klammerdaja
+world.workplace_tools,scissors,käärid
+world.workplace_tools,ruler,joonlaud
+world.workplace_tools,pencil,pliiats
+world.workplace_tools,eraser,kustukumm
+world.workplace_tools,marker,marker
+world.workplace_tools,notepad,märkmik
+world.workplace_tools,calculator,kalkulaator
+world.workplace_tools,whiteboard,tahvel
+world.workplace_tools,projector,projektor
+world.workplace_tools,photocopier,koopiamasin
+world.workplace_tools,paper clip,kirjaklamber
+world.workplace_tools,helmet,kiiver
+world.workplace_tools,gloves,kindad
+world.workplace_tools,safety glasses,kaitseprillid
+world.workplace_tools,uniform,vormiriietus
+world.workplace_tools,badge,märk
+world.workplace_tools,forklift,kahveltõstuk
+world.workplace_tools,crane,kraana
+world.workplace_tools,bulldozer,buldooser
+world.workplace_tools,wheelbarrow,käru
+world.workplace_tools,workbench,töölaud
+world.safety,danger,oht
+world.safety,safe,turvaline
+world.safety,careful,ettevaatlik
+world.safety,fire,tuli
+world.safety,fire extinguisher,tulekustuti
+world.safety,emergency exit,hädaväljapääs
+world.safety,help,appi
+world.safety,police,politsei
+world.safety,warning,hoiatus
+world.safety,alarm,häire
+world.safety,first aid kit,esmaabikarp
+world.safety,seat belt safety,pange turvavöö kinni
+world.safety,helmet safety,pange kiiver pähe
+world.safety,crosswalk,ülekäigurada
+world.safety,traffic light,foor
+world.safety,red light,punane tuli
+world.safety,green light,roheline tuli
+world.safety,speed limit,kiiruspiirang
+world.safety,accident,õnnetus
+world.safety,lost,eksinud
+world.safety,slippery,libe
+world.safety,do not touch,mitte puutuda
+world.safety,no entry,sissesõit keelatud
+world.safety,careful driving,sõitke ettevaatlikult
+world.directions,left,vasak
+world.directions,right,parem
+world.directions,straight,otse
+world.directions,up,üles
+world.directions,down,alla
+world.directions,here,siin
+world.directions,there,seal
+world.directions,far,kaugel
+world.directions,near,lähedal
+world.directions,corner,nurk
+world.directions,intersection,ristmik
+world.directions,turn left,keerake vasakule
+world.directions,turn right,keerake paremale
+world.directions,go straight,minge otse
+world.directions,opposite,vastas
+world.directions,beside,kõrval
+world.directions,middle,keskel
+world.directions,where is,kus on
+world.directions,distance,vahemaa
+world.directions,address,aadress
+world.directions,road sign,liiklusmärk
+world.directions,map reading,kaardi lugemine
+world.directions,lost way,eksimine
+world.directions,route,marsruut
+world.shapes_sizes,round,ümar
+world.shapes_sizes,square shape,ruudukujuline
+world.shapes_sizes,triangle shape,kolmnurkne
+world.shapes_sizes,oval,ovaalne
+world.shapes_sizes,star shape,tähekujuline
+world.shapes_sizes,straight line,sirge joon
+world.shapes_sizes,curve,kõver
+world.shapes_sizes,big,suur
+world.shapes_sizes,small,väike
+world.shapes_sizes,huge,hiiglaslik
+world.shapes_sizes,tiny,pisike
+world.shapes_sizes,wide,lai
+world.shapes_sizes,narrow,kitsas
+world.shapes_sizes,long,pikk
+world.shapes_sizes,thick,paks
+world.shapes_sizes,thin layer,õhuke kiht
+world.shapes_sizes,flat,lame
+world.shapes_sizes,deep hole,sügav auk
+world.shapes_sizes,pattern,muster
+world.shapes_sizes,striped,triibuline
+world.shapes_sizes,dotted,täpiline
+world.shapes_sizes,size,suurus
+world.shapes_sizes,shape,kuju
+world.shapes_sizes,corner point,nurgatipp
+world.materials,wood,puit
+world.materials,metal,metall
+world.materials,iron metal,raud
+world.materials,steel,teras
+world.materials,gold,kuld
+world.materials,silver,hõbe
+world.materials,copper,vask
+world.materials,aluminum,alumiinium
+world.materials,glass material,klaas
+world.materials,plastic material,plast
+world.materials,rubber,kumm
+world.materials,leather,nahk
+world.materials,cotton fabric,puuvill
+world.materials,wool,vill
+world.materials,silk,siid
+world.materials,paper material,paber
+world.materials,cardboard,papp
+world.materials,stone,kivi
+world.materials,brick,telliskivi
+world.materials,cement,tsement
+world.materials,clay,savi
+world.materials,concrete,betoon
+world.materials,marble,marmor
+world.materials,ceramic,keraamika
+world.wild_animals,lion,lõvi
+world.wild_animals,tiger,tiiger
+world.wild_animals,elephant,elevant
+world.wild_animals,bear,karu
+world.wild_animals,wolf,hunt
+world.wild_animals,fox,rebane
+world.wild_animals,deer,hirv
+world.wild_animals,monkey,ahv
+world.wild_animals,giraffe,kaelkirjak
+world.wild_animals,zebra,sebra
+world.wild_animals,camel,kaamel
+world.wild_animals,leopard,leopard
+world.wild_animals,rhinoceros,ninasarvik
+world.wild_animals,hippopotamus,jõehobu
+world.wild_animals,crocodile,krokodill
+world.wild_animals,snake,madu
+world.wild_animals,turtle,kilpkonn
+world.wild_animals,rabbit,jänes
+world.wild_animals,squirrel,orav
+world.wild_animals,jackal,šaakal
+world.wild_animals,kangaroo,känguru
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,gasell
+world.farm_pets,cat,kass
+world.farm_pets,dog,koer
+world.farm_pets,horse,hobune
+world.farm_pets,donkey,eesel
+world.farm_pets,cow farm,veis
+world.farm_pets,buffalo,puhvel
+world.farm_pets,goat farm,kodukits
+world.farm_pets,sheep farm,kodulammas
+world.farm_pets,rooster,kukk
+world.farm_pets,duck,part
+world.farm_pets,goose,hani
+world.farm_pets,pigeon,tuvi
+world.farm_pets,parrot,papagoi
+world.farm_pets,fish pet,akvaariumikala
+world.farm_pets,hamster,hamster
+world.farm_pets,kitten,kassipoeg
+world.farm_pets,puppy,kutsikas
+world.farm_pets,calf,vasikas
+world.farm_pets,lamb animal,talleke
+world.farm_pets,pet food,lemmikloomatoit
+world.farm_pets,pet,lemmikloom
+world.farm_pets,cage,puur
+world.farm_pets,leash,rihm
+world.birds_insects,bird,lind
+world.birds_insects,eagle,kotkas
+world.birds_insects,owl,öökull
+world.birds_insects,sparrow,varblane
+world.birds_insects,crow,vares
+world.birds_insects,falcon,pistrik
+world.birds_insects,peacock,paabulind
+world.birds_insects,swan,luik
+world.birds_insects,ostrich,jaanalind
+world.birds_insects,penguin,pingviin
+world.birds_insects,bee,mesilane
+world.birds_insects,butterfly,liblikas
+world.birds_insects,ant,sipelgas
+world.birds_insects,fly,kärbes
+world.birds_insects,mosquito,sääsk
+world.birds_insects,spider,ämblik
+world.birds_insects,beetle,mardikas
+world.birds_insects,grasshopper,rohutirts
+world.birds_insects,dragonfly,kiil
+world.birds_insects,ladybug,lepatriinu
+world.birds_insects,wing,tiib
+world.birds_insects,nest,pesa
+world.birds_insects,feather,sulg
+world.birds_insects,beehive,mesilastaru
+world.sea_life,fish,kalaliik
+world.sea_life,whale,vaal
+world.sea_life,dolphin,delfiin
+world.sea_life,shark,hai
+world.sea_life,octopus,kaheksajalg
+world.sea_life,jellyfish,meduus
+world.sea_life,starfish,meritäht
+world.sea_life,seahorse,merihobu
+world.sea_life,crab animal,merekrabi
+world.sea_life,lobster,homaar
+world.sea_life,seal,hüljes
+world.sea_life,turtle sea,merikilpkonn
+world.sea_life,clam,rannakarp
+world.sea_life,seaweed,vetikas
+world.sea_life,fin,uim
+world.sea_life,scales,soomused
+world.sea_life,gills,lõpused
+world.sea_life,school of fish,kalaparv
+life.body_health,skin,nahk
+life.body_health,lip,huul
+life.body_health,forehead,laup
+life.body_health,eyebrow,kulm
+life.body_health,eyelash,ripse
+life.body_health,palm,pihk
+life.body_health,fist,rusikas
+life.body_health,thumb,pöial
+life.body_health,nail,küüs
+life.body_health,wrist,randme
+life.body_health,ankle,pahkluu
+life.body_health,toe,varvas
+life.body_health,waist,piht
+life.body_health,throat,kurk
+life.body_health,lung,kopsud
+life.body_health,kidney,neer
+life.body_health,spine,selgroog
+life.body_health,vein,veen
+life.body_health,tear,pisar
+life.body_health,voice,hääl
+life.relationships,man,meesterahvas
+life.relationships,woman,naine
+life.relationships,boy,poiss
+life.relationships,girl,tüdruk
+life.relationships,baby,beebi
+life.relationships,child,laps
+life.relationships,adult,täiskasvanu
+life.relationships,elder,eakas
+life.relationships,people,inimesed
+life.relationships,person,isik
+life.relationships,family,perekond
+life.relationships,parents,vanemad
+life.relationships,brother-in-law,õemees
+life.relationships,orphan,vaeslaps
+life.relationships,widow,lesk
+life.relationships,leader,juht
+life.relationships,member,liige
+life.relationships,group,rühm
+life.relationships,crowd,rahvahulk
+life.relationships,pair of friends,sõbrad
+study.verbs_daily,give,andma
+study.verbs_daily,take,võtma
+study.verbs_daily,make,tegema
+study.verbs_daily,say,ütlema
+study.verbs_daily,tell,jutustama
+study.verbs_daily,sit,istuma
+study.verbs_daily,stand,seisma
+study.verbs_daily,live,elama
+study.verbs_daily,find,leidma
+study.verbs_daily,lose,kaotama
+study.verbs_daily,keep,hoidma
+study.verbs_daily,bring,tooma
+study.verbs_daily,show,näitama
+study.verbs_daily,call,kutsuma
+study.verbs_daily,try,proovima
+study.verbs_daily,use,kasutama
+study.verbs_daily,change,muutma
+study.verbs_daily,build,ehitama
+study.verbs_daily,break,lõhkuma
+study.verbs_daily,fix,parandama
+study.verbs_daily,cut,lõikama
+study.verbs_daily,wash,pesema
+study.verbs_daily,cook meal,sööki valmistama
+study.verbs_daily,eat,sööma
+study.verbs_daily,drink,jooma
+study.verbs_daily,sleep,magama
+study.verbs_daily,wake up,ärkama
+study.verbs_daily,wear,selga panema
+study.verbs_daily,open,avama
+study.verbs_daily,close,sulgema
+study.verbs_daily,buy,ostma
+study.verbs_daily,pay for,eest maksma
+study.verbs_daily,meet,kohtuma
+study.verbs_daily,visit,külastama
+study.verbs_daily,invite,kutsuma külla
+study.verbs_daily,thank,tänama
+study.verbs_daily,love,armastama
+study.verbs_daily,smile,naeratama
+study.verbs_daily,cry,nutma
+study.verbs_daily,shout,hüüdma
+study.verbs_daily,whisper,sosistama
+study.verbs_daily,teach,õpetama
+study.verbs_daily,count,loendama
+study.verbs_daily,draw,joonistama
+study.verbs_daily,sweep,pühkima
+study.verbs_daily,pray,palvetama
+study.verbs_daily,rest,puhkama
+study.verbs_daily,born,sündima
+study.verbs_daily,grow up,suureks kasvama
+study.verbs_daily,die,surema
+life.produce,grape,viinamarjad
+life.produce,apple,õun
+life.produce,banana,banaan
+life.produce,mango,mango
+life.produce,watermelon,arbuus
+life.produce,melon,melon
+life.produce,pear,pirn
+life.produce,peach,virsik
+life.produce,plum,ploom
+life.produce,fig,viigimari
+life.produce,pomegranate,granaatõun
+life.produce,strawberry,maasikas
+life.produce,guava,guajaav
+life.produce,papaya,papaia
+life.produce,tomato,tomat
+life.produce,potato,kartul
+life.produce,eggplant,baklažaan
+life.produce,cauliflower,lillkapsas
+life.produce,cabbage,kapsas
+life.produce,peas,herned
+life.produce,beans,oad
+life.produce,okra,okra
+life.produce,radish,redis
+life.produce,beetroot,peet
+life.produce,pumpkin,kõrvits
+life.produce,lettuce,salat
+life.produce,coriander,koriander
+life.produce,parsley,petersell
+life.produce,mint,münt
+life.produce,green chili,roheline tšilli
+life.spices_grains,oil,õli
+life.spices_grains,salt,sool
+life.spices_grains,black pepper,must pipar
+life.spices_grains,cumin,köömen
+life.spices_grains,turmeric,kurkum
+life.spices_grains,cinnamon,kaneel
+life.spices_grains,cardamom,kardemon
+life.spices_grains,clove,nelk
+life.spices_grains,vinegar,äädikas
+life.spices_grains,lentils,läätsed
+life.spices_grains,chickpeas,kikerherned
+life.spices_grains,oats,kaerahelbed
+life.spices_grains,semolina,manna
+life.spices_grains,yeast,pärm
+life.spices_grains,baking powder,küpsetuspulber
+life.spices_grains,sesame,seesam
+life.spices_grains,saffron spice,safran
+life.spices_grains,ginger root,ingver
+life.spices_grains,garlic clove,küüslaugu küüs
+life.spices_grains,cooking oil,toiduõli
+life.clothing,shirt,särk
+life.clothing,trousers,püksid
+life.clothing,dress,kleit
+life.clothing,skirt,seelik
+life.clothing,coat,mantel
+life.clothing,sweater,kampsun
+life.clothing,belt,vöö
+life.clothing,socks,sokid
+life.clothing,shoes,kingad
+life.clothing,sandals,sandaalid
+life.clothing,boots,saapad
+life.clothing,pocket,tasku
+life.clothing,button,nööp
+life.clothing,zipper,tõmblukk
+life.clothing,sleeve,varrukas
+life.clothing,collar,krae
+life.clothing,pajamas,pidžaama
+life.clothing,traditional dress,rahvarõivas
+life.clothing,headscarf,pearätik
+life.clothing,turban,turban
+life.clothing,cap,nokkmüts
+life.clothing,raincoat,vihmamantel
+life.clothing,gloves clothing,talvekindad
+life.clothing,umbrella,vihmavari
+life.clothing,uniform clothing,töörõivad
+home.furniture,sofa bed,diivanvoodi
+home.furniture,bunk bed,narivoodi
+home.furniture,dressing table,meigilaud
+home.furniture,wall shelf,seinariiul
+home.furniture,office chair,kontoritool
+home.furniture,folding chair,kokkupandav tool
+home.furniture,chest,kirst
+home.furniture,screen divider,vahesein
+home.house_rooms,dining room,sööginurk
+home.house_rooms,children's room,lastetuba
+home.house_rooms,prayer room,palveruum
+home.house_rooms,terrace,terrass
+home.house_rooms,porch,veranda
+home.house_rooms,courtyard,siseõu
+home.house_rooms,pantry,sahver
+home.house_rooms,stairs,trepiastmed
+home.house_rooms,chimney,korsten
+home.house_rooms,fence,tara
+home.tools_repair,paint,värv
+home.tools_repair,paint roller,värvirull
+home.tools_repair,wire,juhe
+home.tools_repair,pipe,toru
+home.tools_repair,tap,kraan
+home.tools_repair,leak,leke
+home.tools_repair,crack,pragu
+home.tools_repair,hole,auk
+home.tools_repair,tool,tööriist
+home.tools_repair,measure,mõõtma
+home.tools_repair,tighten,pingutama
+home.tools_repair,loosen,lõdvendama
+home.tools_repair,paint wall,seina värvima
+home.electronics,earphones,kõrvaklapid
+home.electronics,microphone,mikrofon
+home.electronics,webcam,veebikaamera
+home.electronics,hard drive,kõvaketas
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,puuteekraan
+home.electronics,fan,ventilaator
+home.electronics,air conditioner,kliimaseade
+home.electronics,heater,küttekeha
+home.electronics,refrigerator,külmkapp
+home.electronics,microwave,mikrolaineahi
+home.electronics,vacuum cleaner,tolmuimeja
+home.electronics,water heater,boiler
+home.electronics,electric kettle,elektriline veekeetja
+home.electronics,remote battery,puldi patarei
+home.electronics,power cut,elektrikatkestus
+home.electronics,turn on,sisse lülitama
+home.electronics,turn off,välja lülitama
+home.electronics,charge,laadima
+home.electronics,plug in,ühendama
+life.drinks,cup of tea,tass teed
+life.drinks,cup of water,klaas vett
+life.drinks,glass,joogiklaas
+life.drinks,bottle,pudel
+life.drinks,jug,kann
+life.drinks,straw,kõrs
+life.drinks,sugar in tea,suhkur teega
+life.drinks,black tea,must tee
+life.drinks,spiced tea,vürtsitee
+life.drinks,sweet drink,magus jook
+life.drinks,sip,rüüpama
+life.drinks,quench thirst,janu kustutama
+life.drinks,pour water,vett valama
+life.drinks,boiled water,keedetud vesi
+life.dairy_bakery,paneer,paneer
+life.dairy_bakery,naan,naan
+life.dairy_bakery,roti,roti
+life.dairy_bakery,paratha,paratha
+life.dairy_bakery,sandwich,võileib
+life.dairy_bakery,pizza,pitsa
+life.dairy_bakery,cereal,hommikusöögihelbed
+life.dairy_bakery,omelette,omlett
+life.dairy_bakery,boiled egg,keedumuna
+life.dairy_bakery,fried egg,praemuna
+life.dairy_bakery,whipped cream,vahukoor
+life.dairy_bakery,loaf,leivapäts
+life.dairy_bakery,crumb,raasuke
+life.dairy_bakery,crust,koorik
+life.meat_fish,rice and chicken,riis kanaga
+life.meat_fish,fish curry,kalakarri
+life.meat_fish,chicken breast,kanarind
+life.meat_fish,goat meat,kitseliha
+life.meat_fish,sausage,vorst
+life.meat_fish,fresh meat,värske liha
+life.meat_fish,fishing net,kalavõrk
+life.meat_fish,fishbone,kalaluu
+life.meat_fish,egg,kanamuna
+life.restaurant,waitress,ettekandjanna
+life.restaurant,buffet,rootsi laud
+life.restaurant,fast food,kiirtoit
+life.restaurant,café,kohvik
+life.restaurant,canteen,sööklas
+life.restaurant,sweet dish,magus roog
+life.restaurant,spicy food,vürtsikas toit
+life.restaurant,not spicy,mitte vürtsikas
+life.restaurant,water please,palun vett
+life.restaurant,the bill please,palun arve
+life.restaurant,enjoy your meal,head isu
+life.restaurant,I am vegetarian,olen taimetoitlane
+life.restaurant,salt shaker,soolatoos
+life.restaurant,tray,kandik
+life.personal_care,shaving,habemeajamine
+life.personal_care,brushing teeth,hammaste pesemine
+life.personal_care,washing hair,juuste pesemine
+life.personal_care,trimming nails,küünte lõikamine
+life.personal_care,combing hair,juuste kammimine
+life.personal_care,ablution,rituaalne pesemine
+life.personal_care,bathroom mirror,vannitoa peegel
+life.personal_care,bath towel,vannirätik
+life.personal_care,hair dryer,föön
+life.personal_care,cream,nahakreem
+life.personal_care,henna,henna
+life.personal_care,kohl,kohl
+life.personal_care,oil massage,õlimassaaž
+life.medical,sick,haige
+life.medical,sore throat,kurguvalu
+life.medical,runny nose,nohu
+life.medical,sneeze,aevastamine
+life.medical,dizzy,pearinglus
+life.medical,vomit,oksendamine
+life.medical,diarrhea,kõhulahtisus
+life.medical,rash,lööve
+life.medical,swelling,turse
+life.medical,X-ray,röntgen
+life.medical,vaccination,vaktsineerimine
+life.medical,eye drops,silmatilgad
+life.medical,cough syrup,köhasiirup
+life.medical,painkiller,valuvaigisti
+life.medical,ointment,salv
+life.medical,wheelchair,ratastool
+life.medical,crutches,karkud
+life.medical,health,tervis
+life.medical,rest,puhkepaus
+life.shopping,bargain,kaubelda
+life.shopping,sale,väljamüük
+life.shopping,brand,kaubamärk
+life.shopping,label,silt
+life.shopping,fresh,värske
+life.shopping,packet,pakk
+life.shopping,weigh,kaaluma
+life.shopping,scale shop,poekaal
+life.shopping,try on,selga proovima
+life.shopping,fitting room,proovikabiin
+life.shopping,return,tagastama
+life.shopping,refund,raha tagasimaksmine
+life.shopping,online shopping,veebipoes ostlemine
+life.shopping,delivery,kohaletoimetamine
+life.shopping,order online,veebis tellima
+life.shopping,shopping mall,kaubanduskeskus
+life.shopping,grocery store,toidupood
+life.hobbies,reading books,raamatute lugemine
+life.hobbies,painting pictures,piltide maalimine
+life.hobbies,taking photos,pildistamine
+life.hobbies,growing plants,taimede kasvatamine
+life.hobbies,bird watching,linnuvaatlus
+life.hobbies,walking in the park,pargis jalutamine
+life.hobbies,board game,lauamäng
+life.hobbies,carrom,karrom
+life.hobbies,ludo,ludo
+life.hobbies,jigsaw,piltpusle
+life.hobbies,embroidery,tikkimine
+life.hobbies,pottery,keraamika
+life.hobbies,woodwork,puutööd
+life.hobbies,storytelling,jutuvestmine
+life.hobbies,learning languages,keeleõpe
+life.hobbies,memorizing,meeldejätmine
+life.hobbies,exploring,avastamine
