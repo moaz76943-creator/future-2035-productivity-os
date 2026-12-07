@@ -1,0 +1,1812 @@
+branch,en,la
+home.furniture,chair,sella
+home.furniture,table,mensa
+home.furniture,sofa,
+home.furniture,bed,lectus
+home.furniture,wardrobe,armarium
+home.furniture,bookshelf,
+home.furniture,desk,
+home.furniture,drawer,
+home.furniture,stool,
+home.furniture,armchair,
+home.furniture,cabinet,
+home.furniture,shelf,
+home.furniture,dining table,
+home.furniture,coffee table,
+home.furniture,mirror,speculum
+home.furniture,carpet,tapete
+home.furniture,curtain,velum
+home.furniture,cushion,
+home.furniture,bench,scamnum
+home.furniture,cupboard,
+home.furniture,crib,cunae
+home.furniture,hanger,
+home.furniture,shoe rack,
+home.furniture,nightstand,
+home.house_rooms,living room,
+home.house_rooms,bedroom,cubiculum
+home.house_rooms,kitchen,culina
+home.house_rooms,bathroom,balneum
+home.house_rooms,toilet,
+home.house_rooms,hall,atrium
+home.house_rooms,balcony,
+home.house_rooms,garage,raeda
+home.house_rooms,attic,cenaculum
+home.house_rooms,basement,hypogeum
+home.house_rooms,roof,tectum
+home.house_rooms,corridor,andron
+home.house_rooms,staircase,scalae
+home.house_rooms,yard,area
+home.house_rooms,garden,hortus
+home.house_rooms,guest room,
+home.house_rooms,study room,
+home.house_rooms,storeroom,
+home.house_rooms,laundry room,
+home.house_rooms,entrance,aditus
+home.house_rooms,ceiling,laquear
+home.house_rooms,floor,pavimentum
+home.house_rooms,wall,murus
+home.house_rooms,window sill,
+home.tools_repair,hammer,malleus
+home.tools_repair,screwdriver,
+home.tools_repair,wrench,
+home.tools_repair,pliers,
+home.tools_repair,saw,serra
+home.tools_repair,drill,
+home.tools_repair,nail,clavus
+home.tools_repair,screw,
+home.tools_repair,bolt,
+home.tools_repair,nut,
+home.tools_repair,ladder,scala
+home.tools_repair,toolbox,
+home.tools_repair,tape measure,
+home.tools_repair,glue,gluten
+home.tools_repair,paintbrush,
+home.tools_repair,sandpaper,
+home.tools_repair,spirit level,
+home.tools_repair,flashlight,
+home.tools_repair,extension cord,
+home.tools_repair,spanner,
+home.tools_repair,chisel,
+home.tools_repair,shovel,
+home.tools_repair,rope,funis
+home.tools_repair,repair,reparatio
+home.electronics,television,
+home.electronics,remote control,
+home.electronics,computer,
+home.electronics,laptop,
+home.electronics,tablet,
+home.electronics,mobile phone,
+home.electronics,charger,
+home.electronics,battery,pila
+home.electronics,headset,
+home.electronics,keyboard,
+home.electronics,computer mouse,
+home.electronics,monitor,
+home.electronics,printer,
+home.electronics,camera,
+home.electronics,router,
+home.electronics,cable,
+home.electronics,plug,
+home.electronics,socket,
+home.electronics,switch,
+home.electronics,power bank,
+home.electronics,speaker,
+home.electronics,display,
+home.electronics,flash drive,
+home.electronics,smart watch,
+home.bedding_laundry,pillow,
+home.bedding_laundry,blanket,
+home.bedding_laundry,bed sheet,
+home.bedding_laundry,mattress,
+home.bedding_laundry,quilt,
+home.bedding_laundry,pillowcase,
+home.bedding_laundry,duvet,
+home.bedding_laundry,detergent,
+home.bedding_laundry,washing machine,
+home.bedding_laundry,clothesline,
+home.bedding_laundry,clothes peg,
+home.bedding_laundry,iron,
+home.bedding_laundry,ironing board,
+home.bedding_laundry,laundry basket,
+home.bedding_laundry,fabric softener,
+home.bedding_laundry,stain,
+home.bedding_laundry,dryer,
+home.bedding_laundry,folded clothes,
+home.bedding_laundry,bed cover,
+home.bedding_laundry,prayer mat,
+home.cooking_tools,pot,
+home.cooking_tools,pan,
+home.cooking_tools,frying pan,
+home.cooking_tools,kettle,
+home.cooking_tools,ladle,
+home.cooking_tools,spatula,
+home.cooking_tools,whisk,
+home.cooking_tools,grater,
+home.cooking_tools,colander,
+home.cooking_tools,cutting board,
+home.cooking_tools,rolling pin,
+home.cooking_tools,measuring cup,
+home.cooking_tools,pressure cooker,
+home.cooking_tools,teapot,
+home.cooking_tools,tongs,
+home.cooking_tools,peeler,
+home.cooking_tools,baking tray,
+home.cooking_tools,lid,
+home.cooking_tools,mortar and pestle,
+home.cooking_tools,oven mitt,
+home.cooking_tools,blender,
+home.cooking_tools,strainer,
+home.cooking_tools,apron,
+home.doors_windows,door,ianua
+home.doors_windows,window,fenestra
+home.doors_windows,handle,ansa
+home.doors_windows,lock,sera
+home.doors_windows,key,clavis
+home.doors_windows,doorbell,
+home.doors_windows,hinge,cardo
+home.doors_windows,gate,porta
+home.doors_windows,glass,vitrum
+home.doors_windows,curtain rod,
+home.doors_windows,shutter,
+home.doors_windows,doorway,limen
+home.doors_windows,frame,forma
+home.doors_windows,screen door,
+home.doors_windows,blinds,
+home.doors_windows,peephole,
+home.doors_windows,latch,
+home.doors_windows,knock,pulsatio
+home.decor_light,lamp,lucerna
+home.decor_light,light bulb,
+home.decor_light,chandelier,
+home.decor_light,candle,candela
+home.decor_light,vase,vas
+home.decor_light,picture frame,
+home.decor_light,painting,pictura
+home.decor_light,wallpaper,
+home.decor_light,clock,horologium
+home.decor_light,rug,
+home.decor_light,flower pot,
+home.decor_light,night light,
+home.decor_light,lantern,laterna
+home.decor_light,shade,
+home.decor_light,ornament,
+home.decor_light,sunlight,lux solis
+home.decor_light,shadow,umbra
+home.decor_light,bright,lucidus
+home.decor_light,dim,
+life.drinks,water,aqua
+life.drinks,juice,sucus
+life.drinks,tea,
+life.drinks,coffee,
+life.drinks,milk,lac
+life.drinks,lemonade,
+life.drinks,orange juice,
+life.drinks,apple juice,
+life.drinks,mineral water,
+life.drinks,sparkling water,
+life.drinks,soda,
+life.drinks,smoothie,
+life.drinks,milkshake,
+life.drinks,green tea,
+life.drinks,mint tea,
+life.drinks,hot chocolate,
+life.drinks,buttermilk,
+life.drinks,yogurt drink,
+life.drinks,coconut water,
+life.drinks,pomegranate juice,
+life.drinks,carrot juice,
+life.drinks,ice,glacies
+life.drinks,cold drink,
+life.drinks,hot drink,
+life.drinks,thirsty,
+life.dairy_bakery,bread,panis
+life.dairy_bakery,butter,butyrum
+life.dairy_bakery,cheese,caseus
+life.dairy_bakery,yogurt,
+life.dairy_bakery,cream,cremor
+life.dairy_bakery,cake,placenta
+life.dairy_bakery,biscuit,
+life.dairy_bakery,toast,
+life.dairy_bakery,bun,
+life.dairy_bakery,croissant,
+life.dairy_bakery,flour,farina
+life.dairy_bakery,dough,massa
+life.dairy_bakery,bakery,pistrinum
+life.dairy_bakery,pie,
+life.dairy_bakery,muffin,
+life.dairy_bakery,baguette,
+life.dairy_bakery,flatbread,
+life.dairy_bakery,fresh cheese,
+life.dairy_bakery,ghee,
+life.dairy_bakery,cream cheese,
+life.dairy_bakery,sliced bread,
+life.dairy_bakery,whole wheat bread,
+life.dairy_bakery,egg,ovum
+life.dairy_bakery,baked,
+life.meat_fish,chicken,gallina
+life.meat_fish,beef,caro bubula
+life.meat_fish,lamb,
+life.meat_fish,mutton,
+life.meat_fish,fish,piscis
+life.meat_fish,shrimp,cammarus
+life.meat_fish,tuna,
+life.meat_fish,salmon,
+life.meat_fish,minced meat,
+life.meat_fish,meatball,
+life.meat_fish,kebab,
+life.meat_fish,grilled chicken,
+life.meat_fish,roast,
+life.meat_fish,steak,
+life.meat_fish,liver,iecur
+life.meat_fish,turkey,
+life.meat_fish,sardine,
+life.meat_fish,crab,cancer
+life.meat_fish,fish fillet,
+life.meat_fish,bone broth,
+life.meat_fish,halal meat,
+life.meat_fish,fresh fish,
+life.meat_fish,frozen meat,
+life.meat_fish,butcher,lanius
+life.sweets_snacks,chocolate,
+life.sweets_snacks,candy,
+life.sweets_snacks,ice cream,
+life.sweets_snacks,cookie,
+life.sweets_snacks,chips,
+life.sweets_snacks,popcorn,
+life.sweets_snacks,nuts,nuces
+life.sweets_snacks,almond,amygdala
+life.sweets_snacks,peanut,
+life.sweets_snacks,cashew,
+life.sweets_snacks,raisin,
+life.sweets_snacks,dates,
+life.sweets_snacks,honey,mel
+life.sweets_snacks,jam,
+life.sweets_snacks,pudding,
+life.sweets_snacks,sweet,
+life.sweets_snacks,baklava,
+life.sweets_snacks,donut,
+life.sweets_snacks,dried fruit,
+life.sweets_snacks,granola,
+life.sweets_snacks,pancake,
+life.sweets_snacks,snack,
+life.sweets_snacks,sugar,saccharum
+life.sweets_snacks,sweetness,
+life.sweets_snacks,dessert,bellaria
+life.cooking_methods,boil,coquere
+life.cooking_methods,fry,frigere
+life.cooking_methods,bake,coquere in furno
+life.cooking_methods,grill,
+life.cooking_methods,steam,
+life.cooking_methods,roast,
+life.cooking_methods,stir,miscere
+life.cooking_methods,chop,concidere
+life.cooking_methods,slice,secare
+life.cooking_methods,peel,decorticare
+life.cooking_methods,mix,miscere
+life.cooking_methods,knead,
+life.cooking_methods,pour,fundere
+life.cooking_methods,season,tempus anni
+life.cooking_methods,wash vegetables,
+life.cooking_methods,cook,coquus
+life.cooking_methods,heat,calefacere
+life.cooking_methods,cool down,
+life.cooking_methods,taste,gustatus
+life.cooking_methods,serve,ministrare
+life.cooking_methods,stew,
+life.cooking_methods,sprinkle,
+life.cooking_methods,cut into cubes,
+life.cooking_methods,cooked,coctus
+life.restaurant,restaurant,popina
+life.restaurant,menu,
+life.restaurant,waiter,
+life.restaurant,bill,
+life.restaurant,table for two,
+life.restaurant,order,
+life.restaurant,breakfast,ientaculum
+life.restaurant,lunch,prandium
+life.restaurant,dinner,cena
+life.restaurant,starter,
+life.restaurant,main course,
+life.restaurant,tip,
+life.restaurant,napkin,mantele
+life.restaurant,plate,patina
+life.restaurant,fork,
+life.restaurant,spoon,cochlear
+life.restaurant,knife,culter
+life.restaurant,cup,poculum
+life.restaurant,bowl,scutella
+life.restaurant,reservation,
+life.restaurant,delicious,suavis
+life.restaurant,hungry,esuriens
+life.restaurant,full,
+life.restaurant,takeaway,
+life.restaurant,chef,
+life.personal_care,soap,sapo
+life.personal_care,shampoo,
+life.personal_care,toothbrush,
+life.personal_care,toothpaste,
+life.personal_care,towel,linteum
+life.personal_care,comb,pecten
+life.personal_care,razor,novacula
+life.personal_care,perfume,unguentum
+life.personal_care,lotion,
+life.personal_care,sunscreen,
+life.personal_care,nail clipper,
+life.personal_care,tissue,
+life.personal_care,deodorant,
+life.personal_care,hair oil,
+life.personal_care,cotton,
+life.personal_care,mouthwash,
+life.personal_care,miswak,
+life.personal_care,face wash,
+life.personal_care,hand wash,
+life.personal_care,bath,balneum
+life.personal_care,haircut,tonsura
+life.personal_care,beard,barba
+life.personal_care,clean hands,
+life.personal_care,hygiene,
+life.personal_care,mirror,
+life.medical,medicine,medicina
+life.medical,tablet,
+life.medical,syrup,sirupus
+life.medical,injection,iniectio
+life.medical,bandage,fascia
+life.medical,thermometer,
+life.medical,fever,febris
+life.medical,cough,tussis
+life.medical,cold,
+life.medical,headache,dolor capitis
+life.medical,stomachache,
+life.medical,toothache,dolor dentis
+life.medical,pain,dolor
+life.medical,wound,vulnus
+life.medical,first aid,auxilium primum
+life.medical,ambulance,
+life.medical,pharmacy,
+life.medical,nurse,nutrix
+life.medical,dentist,medicus dentium
+life.medical,patient,aeger
+life.medical,prescription,
+life.medical,surgery,chirurgia
+life.medical,recovery,recuperatio
+life.medical,healthy,sanus
+life.personality,kind,benignus
+life.personality,honest,honestus
+life.personality,brave,fortis
+life.personality,patient,
+life.personality,polite,urbanus
+life.personality,generous,liberalis
+life.personality,funny,ridiculus
+life.personality,smart,sagax
+life.personality,shy,verecundus
+life.personality,lazy,piger
+life.personality,hardworking,industrius
+life.personality,calm,tranquillus
+life.personality,curious,curiosus
+life.personality,careful,cautus
+life.personality,creative,ingeniosus
+life.personality,modest,modestus
+life.personality,trustworthy,fidus
+life.personality,friendly,amicus
+life.personality,determined,
+life.personality,grateful,gratus
+life.personality,stubborn,pertinax
+life.personality,responsible,fidus
+life.personality,selfish,sibi consulens
+life.personality,cheerful,hilaris
+life.relationships,friend,amicus
+life.relationships,neighbor,vicinus
+life.relationships,colleague,collega
+life.relationships,classmate,condiscipulus
+life.relationships,teacher,magister
+life.relationships,guest,hospes
+life.relationships,host,hospes
+life.relationships,relative,cognatus
+life.relationships,cousin,consobrinus
+life.relationships,uncle,avunculus
+life.relationships,aunt,amita
+life.relationships,grandfather,avus
+life.relationships,grandmother,avia
+life.relationships,nephew,nepos
+life.relationships,niece,neptis
+life.relationships,twin,geminus
+life.relationships,husband,maritus
+life.relationships,wife,uxor
+life.relationships,in-laws,
+life.relationships,stranger,peregrinus
+life.relationships,community,communitas
+life.relationships,trust,fides
+life.relationships,help,auxilium
+life.relationships,visit,salutatio
+life.relationships,promise,promissum
+life.shopping,shop,taberna
+life.shopping,market,forum
+life.shopping,supermarket,
+life.shopping,price,pretium
+life.shopping,discount,remissio
+life.shopping,cash,pecunia numerata
+life.shopping,credit card,
+life.shopping,receipt,
+life.shopping,basket,corbis
+life.shopping,shopping cart,
+life.shopping,cashier,
+life.shopping,customer,emptor
+life.shopping,seller,venditor
+life.shopping,buy,emere
+life.shopping,sell,vendere
+life.shopping,pay,solvere
+life.shopping,change,
+life.shopping,expensive,carus
+life.shopping,cheap,vilis
+life.shopping,size,magnitudo
+life.shopping,fit,
+life.shopping,bag,saccus
+life.shopping,shopping list,
+life.shopping,open,apertus
+life.shopping,closed,clausus
+life.hobbies,reading,lectio
+life.hobbies,drawing,delineatio
+life.hobbies,painting,pictura
+life.hobbies,photography,
+life.hobbies,gardening,
+life.hobbies,cooking,
+life.hobbies,fishing,piscatio
+life.hobbies,hiking,
+life.hobbies,cycling,
+life.hobbies,swimming,natatio
+life.hobbies,chess,latrunculi
+life.hobbies,puzzle,aenigma
+life.hobbies,collecting,collectio
+life.hobbies,knitting,
+life.hobbies,sewing,sutura
+life.hobbies,writing,scriptio
+life.hobbies,calligraphy,calligraphia
+life.hobbies,travel,iter
+life.hobbies,camping,castra
+life.hobbies,football,pila pedalis
+life.hobbies,cricket,
+life.hobbies,badminton,
+life.hobbies,volunteering,
+life.hobbies,learning,discere
+life.kids_play,toy,iocus
+life.kids_play,ball,pila
+life.kids_play,doll,pupa
+life.kids_play,puzzle piece,
+life.kids_play,building blocks,
+life.kids_play,slide,lapsus
+life.kids_play,swing,oscillum
+life.kids_play,playground,
+life.kids_play,kite,milvus
+life.kids_play,balloon,vesica
+life.kids_play,crayon,
+life.kids_play,coloring book,
+life.kids_play,story,fabula
+life.kids_play,hide and seek,latebrae
+life.kids_play,jump rope,
+life.kids_play,marbles,
+life.kids_play,toy car,
+life.kids_play,sandbox,
+life.kids_play,bicycle,birota
+life.kids_play,play,
+life.kids_play,laugh,
+life.kids_play,race,cursus
+life.kids_play,game,ludus
+life.kids_play,team,manus
+life.appearance,tall,altus
+life.appearance,short,brevis
+life.appearance,thin,macer
+life.appearance,strong,validus
+life.appearance,young,iuvenis
+life.appearance,old,senex
+life.appearance,beautiful,pulcher
+life.appearance,handsome,formosus
+life.appearance,neat,mundus
+life.appearance,black hair,capilli nigri
+life.appearance,long hair,capilli longi
+life.appearance,curly hair,capilli crispi
+life.appearance,brown eyes,oculi fusci
+life.appearance,smile,risus
+life.appearance,glasses,specilla
+life.appearance,hat,pileus
+life.appearance,scarf,focale
+life.appearance,clean clothes,
+life.appearance,pale,pallidus
+life.appearance,tanned,
+life.appearance,wrinkle,ruga
+life.appearance,face,facies
+life.appearance,height,altitudo
+life.appearance,weight,pondus
+life.senses,sight,visus
+life.senses,hearing,auditus
+life.senses,smell,odoratus
+life.senses,taste,
+life.senses,touch,tactus
+life.senses,see,videre
+life.senses,hear,audire
+life.senses,feel,sentire
+life.senses,loud noise,
+life.senses,silence,silentium
+life.senses,sweet taste,
+life.senses,bitter,amarus
+life.senses,salty,salsus
+life.senses,sour taste,
+life.senses,soft,mollis
+life.senses,rough,asper
+life.senses,smooth,levis
+life.senses,hot,calidus
+life.senses,cold,frigidus
+life.senses,fragrant,odorus
+life.senses,bright light,
+life.senses,sound,sonus
+life.senses,color,color
+life.senses,blurry,obscurus
+study.subjects,mathematics,mathematica
+study.subjects,science,scientia
+study.subjects,physics,physica
+study.subjects,chemistry,chymia
+study.subjects,biology,biologia
+study.subjects,history,historia
+study.subjects,geography,geographia
+study.subjects,language,lingua
+study.subjects,literature,litterae
+study.subjects,grammar,grammatica
+study.subjects,art,ars
+study.subjects,physical education,
+study.subjects,computer science,
+study.subjects,economics,
+study.subjects,philosophy,philosophia
+study.subjects,psychology,psychologia
+study.subjects,medicine,
+study.subjects,engineering,architectura
+study.subjects,law,ius
+study.subjects,astronomy,astronomia
+study.subjects,handwriting,
+study.subjects,reading,
+study.subjects,spelling,orthographia
+study.subjects,subject,disciplina
+study.math,number,numerus
+study.math,addition,additio
+study.math,subtraction,subtractio
+study.math,multiplication,multiplicatio
+study.math,division,divisio
+study.math,fraction,fractio
+study.math,decimal,
+study.math,percentage,centesima
+study.math,equation,aequatio
+study.math,angle,angulus
+study.math,triangle,triangulum
+study.math,square,quadratum
+study.math,circle,circulus
+study.math,rectangle,rectangulum
+study.math,line,linea
+study.math,area,area
+study.math,perimeter,ambitus
+study.math,volume,capacitas
+study.math,average,medium
+study.math,zero,nihil
+study.math,even number,numerus par
+study.math,odd number,numerus impar
+study.math,total,summa
+study.math,calculate,computare
+study.science_lab,experiment,experimentum
+study.science_lab,microscope,microscopium
+study.science_lab,test tube,
+study.science_lab,beaker,
+study.science_lab,magnet,magnes
+study.science_lab,atom,atomus
+study.science_lab,molecule,molecula
+study.science_lab,energy,energia
+study.science_lab,force,vis
+study.science_lab,gravity,gravitas
+study.science_lab,electricity,electricitas
+study.science_lab,circuit,
+study.science_lab,temperature,temperatura
+study.science_lab,measurement,mensura
+study.science_lab,scale,libra
+study.science_lab,result,eventus
+study.science_lab,hypothesis,hypothesis
+study.science_lab,observation,observatio
+study.science_lab,liquid,liquidum
+study.science_lab,solid,solidum
+study.science_lab,gas,gas
+study.science_lab,oxygen,oxygenium
+study.science_lab,cell,cellula
+study.science_lab,laboratory,officina
+study.computing,program,programma
+study.computing,software,
+study.computing,hardware,
+study.computing,file,
+study.computing,folder,
+study.computing,password,
+study.computing,internet,
+study.computing,website,
+study.computing,email,
+study.computing,download,
+study.computing,upload,
+study.computing,search,
+study.computing,click,
+study.computing,data,data
+study.computing,code,codex
+study.computing,application,
+study.computing,network,rete
+study.computing,virus,virus
+study.computing,backup,
+study.computing,update,
+study.computing,account,
+study.computing,link,
+study.computing,save,
+study.computing,delete,
+study.phone_comm,phone call,
+study.phone_comm,message,nuntius
+study.phone_comm,text message,
+study.phone_comm,contact,
+study.phone_comm,phone number,
+study.phone_comm,signal,signum
+study.phone_comm,voicemail,
+study.phone_comm,video call,
+study.phone_comm,ring,
+study.phone_comm,answer the phone,
+study.phone_comm,hang up,
+study.phone_comm,busy line,
+study.phone_comm,wrong number,
+study.phone_comm,speak slowly,
+study.phone_comm,repeat please,
+study.phone_comm,call back,
+study.phone_comm,leave a message,
+study.phone_comm,send,
+study.phone_comm,receive,
+study.phone_comm,attachment,
+study.phone_comm,reply,
+study.phone_comm,forward,
+study.phone_comm,notification,
+study.phone_comm,online,
+study.adverbs,always,semper
+study.adverbs,never,numquam
+study.adverbs,sometimes,interdum
+study.adverbs,often,saepe
+study.adverbs,usually,plerumque
+study.adverbs,rarely,raro
+study.adverbs,now,nunc
+study.adverbs,soon,mox
+study.adverbs,already,iam
+study.adverbs,yet,
+study.adverbs,again,iterum
+study.adverbs,together,una
+study.adverbs,quickly,celeriter
+study.adverbs,slowly,lente
+study.adverbs,carefully,diligenter
+study.adverbs,well,puteus
+study.adverbs,very,valde
+study.adverbs,too,quoque
+study.adverbs,almost,paene
+study.adverbs,only,tantum
+study.adverbs,here,hic
+study.adverbs,there,ibi
+study.adverbs,everywhere,ubique
+study.adverbs,today,hodie
+study.adverbs,tomorrow,cras
+study.adverbs,yesterday,heri
+study.prepositions,in,in
+study.prepositions,on,super
+study.prepositions,under,sub
+study.prepositions,above,supra
+study.prepositions,between,inter
+study.prepositions,behind,post
+study.prepositions,in front of,ante
+study.prepositions,next to,iuxta
+study.prepositions,near,prope
+study.prepositions,inside,intus
+study.prepositions,outside,extra
+study.prepositions,with,cum
+study.prepositions,without,sine
+study.prepositions,from,ab
+study.prepositions,to,ad
+study.prepositions,for,pro
+study.prepositions,about,de
+study.prepositions,before,ante
+study.prepositions,after,post
+study.prepositions,during,per
+study.prepositions,until,usque
+study.prepositions,across,trans
+study.prepositions,through,per
+study.prepositions,towards,versus
+study.prepositions,around,circum
+study.verbs_motion,go,ire
+study.verbs_motion,come,venire
+study.verbs_motion,walk,ambulare
+study.verbs_motion,run,currere
+study.verbs_motion,jump,salire
+study.verbs_motion,climb,scandere
+study.verbs_motion,enter,intrare
+study.verbs_motion,leave,discedere
+study.verbs_motion,arrive,advenire
+study.verbs_motion,return,redire
+study.verbs_motion,turn,vertere
+study.verbs_motion,stop,sistere
+study.verbs_motion,follow,sequi
+study.verbs_motion,go across,
+study.verbs_motion,fall,cadere
+study.verbs_motion,rise,surgere
+study.verbs_motion,move,movere
+study.verbs_motion,travel,iter facere
+study.verbs_motion,fly,volare
+study.verbs_motion,swim,natare
+study.verbs_motion,ride,equitare
+study.verbs_motion,drive,agere
+study.verbs_motion,carry,portare
+study.verbs_motion,push,pellere
+study.verbs_motion,pull,trahere
+study.verbs_mind,think,cogitare
+study.verbs_mind,know,scire
+study.verbs_mind,understand,intellegere
+study.verbs_mind,remember,meminisse
+study.verbs_mind,forget,oblivisci
+study.verbs_mind,believe,credere
+study.verbs_mind,decide,decernere
+study.verbs_mind,imagine,fingere
+study.verbs_mind,learn,discere
+study.verbs_mind,wonder,mirari
+study.verbs_mind,guess,coniectare
+study.verbs_mind,doubt,dubitare
+study.verbs_mind,hope,sperare
+study.verbs_mind,want,velle
+study.verbs_mind,need,egere
+study.verbs_mind,like,amare
+study.verbs_mind,prefer,praeferre
+study.verbs_mind,choose,eligere
+study.verbs_mind,agree,consentire
+study.verbs_mind,disagree,dissentire
+study.verbs_mind,focus,
+study.verbs_mind,notice,animadvertere
+study.verbs_mind,realize,
+study.verbs_mind,consider,considerare
+study.business,company,societas
+study.business,manager,praefectus
+study.business,employee,
+study.business,salary,merces
+study.business,contract,pactum
+study.business,customer service,
+study.business,profit,lucrum
+study.business,price list,
+study.business,invoice,
+study.business,meeting room,
+study.business,project,propositum
+study.business,deadline,
+study.business,budget,
+study.business,client,
+study.business,partner,
+study.business,market,
+study.business,product,
+study.business,service,
+study.business,report,
+study.business,goal,finis
+study.business,team leader,
+study.business,interview,colloquium
+study.business,resume,
+study.business,trade,commercium
+study.documents,document,documentum
+study.documents,form,
+study.documents,signature,subscriptio
+study.documents,passport,diploma
+study.documents,identity card,
+study.documents,certificate,testimonium
+study.documents,letter,epistula
+study.documents,envelope,involucrum
+study.documents,stamp,sigillum
+study.documents,copy,exemplar
+study.documents,original,exemplar prototypum
+study.documents,application form,
+study.documents,address,inscriptio
+study.documents,year of birth,
+study.documents,name,nomen
+study.documents,page,pagina
+study.documents,folder,
+study.documents,paper,charta
+study.documents,pen,stilus
+study.documents,print,imprimere
+study.documents,scan,
+study.documents,fill in,
+study.documents,sign,subscribere
+study.documents,file,
+study.media_news,news,nuntii
+study.media_news,newspaper,acta diurna
+study.media_news,magazine,ephemeris
+study.media_news,radio,radiophonum
+study.media_news,television channel,
+study.media_news,headline,
+study.media_news,article,commentarius
+study.media_news,report,
+study.media_news,journalist,diurnarius
+study.media_news,interview,
+study.media_news,documentary,
+study.media_news,weather forecast,
+study.media_news,advertisement,
+study.media_news,source,fons
+study.media_news,fact,factum
+study.media_news,opinion,sententia
+study.media_news,channel,
+study.media_news,podcast,
+study.media_news,video,pellicula
+study.media_news,photo,photographia
+study.media_news,subscribe,
+study.media_news,publish,edere
+study.media_news,read the news,
+study.media_news,watch,spectare
+study.media_news,broadcast,
+study.language_learning,word,verbum
+study.language_learning,sentence,sententia
+study.language_learning,letter,littera
+study.language_learning,alphabet,alphabetum
+study.language_learning,pronunciation,pronuntiatio
+study.language_learning,meaning,significatio
+study.language_learning,translation,translatio
+study.language_learning,dictionary,lexicon
+study.language_learning,vocabulary,vocabularium
+study.language_learning,conversation,colloquium
+study.language_learning,question,quaestio
+study.language_learning,answer,responsum
+study.language_learning,example,exemplum
+study.language_learning,mistake,error
+study.language_learning,correct,rectus
+study.language_learning,practice,exercitatio
+study.language_learning,lesson,lectio
+study.language_learning,accent,accentus
+study.language_learning,native speaker,
+study.language_learning,fluent,fluens
+study.language_learning,beginner,tiro
+study.language_learning,advanced,provectus
+study.language_learning,memorize,memoriae mandare
+study.language_learning,review,recensere
+study.exams_study,exam,examen
+study.exams_study,test,probatio
+study.exams_study,grade,gradus
+study.exams_study,pass,transire
+study.exams_study,fail,deficere
+study.exams_study,homework,pensum
+study.exams_study,notebook,codicillus
+study.exams_study,textbook,liber scholaris
+study.exams_study,timetable,
+study.exams_study,schedule,ordo
+study.exams_study,revision,
+study.exams_study,score,numerus
+study.exams_study,diploma,diploma
+study.exams_study,degree,gradus academicus
+study.exams_study,scholarship,stipendium
+study.exams_study,semester,
+study.exams_study,lecture,praelectio
+study.exams_study,library,bibliotheca
+study.exams_study,student,discipulus
+study.exams_study,university,universitas
+study.exams_study,school,schola
+study.exams_study,research,investigatio
+study.exams_study,knowledge,scientia
+study.exams_study,concentrate,attendere
+study.quantities,a lot,multum
+study.quantities,a little,paulum
+study.quantities,many,multi
+study.quantities,few,pauci
+study.quantities,some,aliqui
+study.quantities,all,omnes
+study.quantities,none,nullus
+study.quantities,half,dimidium
+study.quantities,quarter,quadrans
+study.quantities,double,duplex
+study.quantities,pair,par
+study.quantities,dozen,duodecim
+study.quantities,hundred,centum
+study.quantities,thousand,mille
+study.quantities,million,decies centena milia
+study.quantities,kilogram,chiliogramma
+study.quantities,gram,
+study.quantities,liter,litra
+study.quantities,meter,metrum
+study.quantities,kilometer,
+study.quantities,centimeter,
+study.quantities,piece,pars
+study.quantities,bunch,fasciculus
+study.quantities,enough,satis
+study.quantities,more,plus
+study.quantities,less,minus
+study.calendar,day,dies
+study.calendar,week,hebdomada
+study.calendar,month,mensis
+study.calendar,year,annus
+study.calendar,Monday,dies Lunae
+study.calendar,Tuesday,dies Martis
+study.calendar,Wednesday,dies Mercurii
+study.calendar,Thursday,dies Iovis
+study.calendar,Friday,dies Veneris
+study.calendar,Saturday,dies Saturni
+study.calendar,Sunday,dies Solis
+study.calendar,weekend,
+study.calendar,January,Ianuarius
+study.calendar,February,Februarius
+study.calendar,March,Martius
+study.calendar,April,Aprilis
+study.calendar,May,Maius
+study.calendar,June,Iunius
+study.calendar,July,Iulius
+study.calendar,August,Augustus
+study.calendar,September,September
+study.calendar,October,October
+study.calendar,November,November
+study.calendar,December,December
+study.calendar,season,
+study.calendar,spring,ver
+study.calendar,summer,aestas
+study.calendar,autumn,autumnus
+study.calendar,winter,hiems
+study.calendar,hour,hora
+study.calendar,minute,minutum
+study.calendar,second,secundum
+study.calendar,noon,meridies
+study.calendar,midnight,media nox
+study.calendar,calendar,calendarium
+study.calendar,day of the month,
+study.calendar,holiday,feriae
+study.calendar,Ramadan,
+study.calendar,Eid,
+world.geography,mountain,mons
+world.geography,hill,collis
+world.geography,valley,vallis
+world.geography,river,flumen
+world.geography,lake,lacus
+world.geography,sea,mare
+world.geography,ocean,oceanus
+world.geography,island,insula
+world.geography,desert,desertum
+world.geography,forest,silva
+world.geography,plain,planities
+world.geography,plateau,planities alta
+world.geography,coast,ora maritima
+world.geography,beach,litus
+world.geography,waterfall,cataracta
+world.geography,volcano,mons ignivomus
+world.geography,cave,spelunca
+world.geography,map,tabula geographica
+world.geography,continent,continens
+world.geography,north,septentrio
+world.geography,south,meridies
+world.geography,east,oriens
+world.geography,west,occidens
+world.geography,globe,globus
+world.water_sea,wave,unda
+world.water_sea,tide,aestus
+world.water_sea,salt water,aqua salsa
+world.water_sea,fresh water,aqua dulcis
+world.water_sea,spring,fons
+world.water_sea,well,
+world.water_sea,pond,stagnum
+world.water_sea,stream,rivus
+world.water_sea,rain,pluvia
+world.water_sea,flood,inundatio
+world.water_sea,dam,agger
+world.water_sea,bay,sinus
+world.water_sea,harbor,portus
+world.water_sea,boat,navicula
+world.water_sea,ship,navis
+world.water_sea,sail,velum
+world.water_sea,anchor,ancora
+world.water_sea,lighthouse,pharus
+world.water_sea,shell,concha
+world.water_sea,coral,corallium
+world.water_sea,sand,harena
+world.water_sea,deep,profundus
+world.water_sea,shallow,vadosus
+world.water_sea,drop,gutta
+world.countries,country,patria
+world.countries,capital,caput
+world.countries,flag,vexillum
+world.countries,border,finis
+world.countries,citizen,civis
+world.countries,nationality,civitas
+world.countries,Saudi Arabia,
+world.countries,Egypt,Aegyptus
+world.countries,Jordan,
+world.countries,Syria,Syria
+world.countries,Iraq,Iraquia
+world.countries,Turkey,Turcia
+world.countries,Iran,Persia
+world.countries,India,India
+world.countries,Pakistan,
+world.countries,Bangladesh,
+world.countries,China,Sinae
+world.countries,Japan,Iaponia
+world.countries,Indonesia,
+world.countries,Malaysia,
+world.countries,Russia,Russia
+world.countries,Germany,Germania
+world.countries,France,Gallia
+world.countries,Spain,Hispania
+world.countries,Italy,Italia
+world.countries,United Kingdom,Britannia
+world.countries,United States,Civitates Foederatae
+world.countries,Canada,Canada
+world.countries,Brazil,Brasilia
+world.countries,Nigeria,
+world.countries,Morocco,Mauretania
+world.countries,Australia,Australia
+world.plants_trees,tree,arbor
+world.plants_trees,flower,flos
+world.plants_trees,rose,rosa
+world.plants_trees,grass,herba
+world.plants_trees,leaf,folium
+world.plants_trees,branch,ramus
+world.plants_trees,root,radix
+world.plants_trees,seed,semen
+world.plants_trees,trunk,truncus
+world.plants_trees,bush,frutex
+world.plants_trees,palm tree,palma
+world.plants_trees,olive tree,olea
+world.plants_trees,oak,quercus
+world.plants_trees,pine,pinus
+world.plants_trees,bamboo,bambusa
+world.plants_trees,cactus,cactus
+world.plants_trees,moss,muscus
+world.plants_trees,petal,petalum
+world.plants_trees,fruit tree,arbor fructifera
+world.plants_trees,mango tree,
+world.plants_trees,banana tree,
+world.plants_trees,bloom,florere
+world.plants_trees,grow,crescere
+world.plants_trees,plant,serere
+world.farm,farm,villa
+world.farm,farmer,agricola
+world.farm,field,ager
+world.farm,crop,seges
+world.farm,harvest,messis
+world.farm,plow,aratrum
+world.farm,tractor,
+world.farm,barn,horreum
+world.farm,irrigation,inrigatio
+world.farm,wheat,triticum
+world.farm,rice,oryza
+world.farm,corn,frumentum
+world.farm,barley,hordeum
+world.farm,orchard,pomarium
+world.farm,greenhouse,vivarium
+world.farm,fertilizer,
+world.farm,soil,terra
+world.farm,scarecrow,terriculum
+world.farm,well water,
+world.farm,hay,faenum
+world.farm,sheep,ovis
+world.farm,cow,vacca
+world.farm,goat,capra
+world.farm,chicken,
+world.space,sun,sol
+world.space,moon,luna
+world.space,star,stella
+world.space,planet,planeta
+world.space,earth,terra
+world.space,Mars,Mars
+world.space,Jupiter,Iuppiter
+world.space,Saturn,Saturnus
+world.space,galaxy,galaxias
+world.space,sky,caelum
+world.space,cloud,nubes
+world.space,comet,cometes
+world.space,rocket,missile
+world.space,astronaut,astronauta
+world.space,telescope,telescopium
+world.space,orbit,orbita
+world.space,eclipse,defectus
+world.space,universe,universum
+world.space,satellite,satelles
+world.space,space,spatium
+world.space,light year,
+world.space,crescent moon,
+world.space,full moon,luna plena
+world.space,night sky,caelum nocturnum
+world.environment,nature,natura
+world.environment,environment,ambitus
+world.environment,pollution,contaminatio
+world.environment,recycling,recyclatio
+world.environment,waste,sordes
+world.environment,climate,caelum
+world.environment,energy saving,
+world.environment,solar energy,energia solaris
+world.environment,wind energy,energia venti
+world.environment,clean air,aer purus
+world.environment,drought,siccitas
+world.environment,earthquake,terrae motus
+world.environment,storm,tempestas
+world.environment,protect,protegere
+world.environment,save water,
+world.environment,plastic,plasticum
+world.environment,trash can,
+world.environment,reuse,
+world.environment,green,
+world.environment,wildlife,
+world.environment,natural resources,
+world.environment,planet earth,
+world.environment,temperature rise,
+world.environment,garbage,quisquiliae
+world.buildings_places,house,domus
+world.buildings_places,apartment,conclave
+world.buildings_places,building,aedificium
+world.buildings_places,school,
+world.buildings_places,hospital,valetudinarium
+world.buildings_places,mosque,mosquea
+world.buildings_places,library,
+world.buildings_places,bank,argentaria
+world.buildings_places,post office,tabellaria
+world.buildings_places,police station,
+world.buildings_places,fire station,
+world.buildings_places,market place,
+world.buildings_places,park,
+world.buildings_places,museum,museum
+world.buildings_places,stadium,stadium
+world.buildings_places,factory,officina
+world.buildings_places,bakery,
+world.buildings_places,pharmacy,
+world.buildings_places,university,
+world.buildings_places,bridge,pons
+world.buildings_places,tower,turris
+world.buildings_places,castle,castellum
+world.buildings_places,village,vicus
+world.buildings_places,city,urbs
+world.buildings_places,street,via
+world.vehicles,car,autoraeda
+world.vehicles,bus,autobus
+world.vehicles,train,tramen
+world.vehicles,airplane,aeroplanum
+world.vehicles,bicycle,
+world.vehicles,motorcycle,motocyclus
+world.vehicles,truck,plaustrum
+world.vehicles,taxi,taxiraeda
+world.vehicles,tram,
+world.vehicles,metro,
+world.vehicles,helicopter,helicopterum
+world.vehicles,ambulance car,
+world.vehicles,tractor,
+world.vehicles,scooter,
+world.vehicles,rickshaw,
+world.vehicles,wheel,rota
+world.vehicles,engine,machina
+world.vehicles,fuel,fomes
+world.vehicles,tire,pneumaticum
+world.vehicles,steering wheel,
+world.vehicles,seat belt,
+world.vehicles,brake,sufflamen
+world.vehicles,horn,
+world.vehicles,license plate,
+world.airport,airport,aeroportus
+world.airport,flight,volatus
+world.airport,ticket,tessera
+world.airport,boarding pass,
+world.airport,luggage,sarcinae
+world.airport,suitcase,capsa
+world.airport,passport control,
+world.airport,customs,portorium
+world.airport,gate,
+world.airport,runway,
+world.airport,pilot,gubernator
+world.airport,passenger,vector
+world.airport,departure,
+world.airport,arrival,
+world.airport,delay,
+world.airport,check-in,
+world.airport,window seat,
+world.airport,security check,
+world.airport,visa,visum
+world.airport,baggage claim,
+world.airport,take off,
+world.airport,land,
+world.airport,round trip,
+world.airport,terminal,
+world.hotel_tourism,hotel,deversorium
+world.hotel_tourism,room,
+world.hotel_tourism,reception,
+world.hotel_tourism,reservation,
+world.hotel_tourism,key card,
+world.hotel_tourism,breakfast included,
+world.hotel_tourism,tourist,viator
+world.hotel_tourism,guide,dux
+world.hotel_tourism,tour,circuitus
+world.hotel_tourism,souvenir,monumentum
+world.hotel_tourism,postcard,charta epistularis
+world.hotel_tourism,sightseeing,
+world.hotel_tourism,camera,
+world.hotel_tourism,map,
+world.hotel_tourism,vacation,feriae
+world.hotel_tourism,check out,
+world.hotel_tourism,room for one,
+world.hotel_tourism,double room,
+world.hotel_tourism,towel service,
+world.hotel_tourism,elevator,ascensorium
+world.hotel_tourism,view,prospectus
+world.hotel_tourism,ancient site,
+world.hotel_tourism,travel bag,
+world.sports_fitness,exercise,exercitatio
+world.sports_fitness,run,
+world.sports_fitness,walk,
+world.sports_fitness,stretch,
+world.sports_fitness,push-up,
+world.sports_fitness,sit-up,
+world.sports_fitness,yoga,yoga
+world.sports_fitness,gym,gymnasium
+world.sports_fitness,coach,exercitator
+world.sports_fitness,team sport,
+world.sports_fitness,match,certamen
+world.sports_fitness,goal,
+world.sports_fitness,referee,arbiter
+world.sports_fitness,winner,victor
+world.sports_fitness,loser,victus
+world.sports_fitness,medal,nomisma
+world.sports_fitness,tennis,tenisia
+world.sports_fitness,basketball,
+world.sports_fitness,volleyball,
+world.sports_fitness,wrestling,lucta
+world.sports_fitness,archery,sagittatio
+world.sports_fitness,jogging,
+world.sports_fitness,sweat,sudor
+world.sports_fitness,warm up,
+world.sports_fitness,fit,
+world.professions,doctor,medicus
+world.professions,teacher,
+world.professions,engineer,machinator
+world.professions,farmer,
+world.professions,driver,auriga
+world.professions,pilot,
+world.professions,nurse,
+world.professions,lawyer,advocatus
+world.professions,judge,iudex
+world.professions,police officer,vigil
+world.professions,firefighter,vigil ignis
+world.professions,baker,pistor
+world.professions,tailor,sartor
+world.professions,carpenter,faber lignarius
+world.professions,plumber,plumbarius
+world.professions,electrician,electricus
+world.professions,mechanic,mechanicus
+world.professions,cook,
+world.professions,shopkeeper,tabernarius
+world.professions,accountant,ratiocinator
+world.professions,programmer,
+world.professions,writer,scriptor
+world.professions,artist,artifex
+world.professions,scientist,scientiarum peritus
+world.professions,pharmacist,pharmacopola
+world.workplace_tools,computer desk,
+world.workplace_tools,stapler,
+world.workplace_tools,scissors,forfex
+world.workplace_tools,ruler,regula
+world.workplace_tools,pencil,stilus
+world.workplace_tools,eraser,
+world.workplace_tools,marker,
+world.workplace_tools,notepad,
+world.workplace_tools,calculator,calculator
+world.workplace_tools,whiteboard,
+world.workplace_tools,projector,
+world.workplace_tools,photocopier,
+world.workplace_tools,paper clip,
+world.workplace_tools,helmet,galea
+world.workplace_tools,gloves,chirothecae
+world.workplace_tools,safety glasses,
+world.workplace_tools,uniform,uniformis
+world.workplace_tools,badge,
+world.workplace_tools,forklift,
+world.workplace_tools,crane,grus
+world.workplace_tools,bulldozer,
+world.workplace_tools,wheelbarrow,
+world.workplace_tools,workbench,
+world.safety,danger,periculum
+world.safety,safe,tutus
+world.safety,careful,
+world.safety,fire,ignis
+world.safety,fire extinguisher,
+world.safety,emergency exit,
+world.safety,help,
+world.safety,police,
+world.safety,warning,monitio
+world.safety,alarm,alarma
+world.safety,first aid kit,
+world.safety,seat belt safety,
+world.safety,helmet safety,
+world.safety,crosswalk,
+world.safety,traffic light,
+world.safety,red light,
+world.safety,green light,
+world.safety,speed limit,
+world.safety,accident,casus
+world.safety,lost,
+world.safety,slippery,lubricus
+world.safety,do not touch,
+world.safety,no entry,
+world.safety,careful driving,
+world.directions,left,sinister
+world.directions,right,dexter
+world.directions,straight,rectus
+world.directions,up,sursum
+world.directions,down,deorsum
+world.directions,here,
+world.directions,there,
+world.directions,far,longe
+world.directions,near,
+world.directions,corner,angulus
+world.directions,intersection,quadrivium
+world.directions,turn left,
+world.directions,turn right,
+world.directions,go straight,
+world.directions,opposite,
+world.directions,beside,
+world.directions,middle,medium
+world.directions,where is,
+world.directions,distance,intervallum
+world.directions,address,inscriptio
+world.directions,road sign,
+world.directions,map reading,
+world.directions,lost way,
+world.directions,route,via
+world.shapes_sizes,round,rotundus
+world.shapes_sizes,square shape,
+world.shapes_sizes,triangle shape,
+world.shapes_sizes,oval,ovalis
+world.shapes_sizes,star shape,
+world.shapes_sizes,straight line,
+world.shapes_sizes,curve,curva
+world.shapes_sizes,big,magnus
+world.shapes_sizes,small,parvus
+world.shapes_sizes,huge,ingens
+world.shapes_sizes,tiny,minimus
+world.shapes_sizes,wide,latus
+world.shapes_sizes,narrow,angustus
+world.shapes_sizes,long,longus
+world.shapes_sizes,thick,crassus
+world.shapes_sizes,thin layer,
+world.shapes_sizes,flat,planus
+world.shapes_sizes,deep hole,
+world.shapes_sizes,pattern,
+world.shapes_sizes,striped,virgatus
+world.shapes_sizes,dotted,
+world.shapes_sizes,size,
+world.shapes_sizes,shape,forma
+world.shapes_sizes,corner point,
+world.materials,wood,lignum
+world.materials,metal,metallum
+world.materials,iron metal,
+world.materials,steel,chalybs
+world.materials,gold,aurum
+world.materials,silver,argentum
+world.materials,copper,cuprum
+world.materials,aluminum,aluminium
+world.materials,glass material,
+world.materials,plastic material,
+world.materials,rubber,resina elastica
+world.materials,leather,corium
+world.materials,cotton fabric,
+world.materials,wool,lana
+world.materials,silk,sericum
+world.materials,paper material,
+world.materials,cardboard,carta crassa
+world.materials,stone,lapis
+world.materials,brick,later
+world.materials,cement,caementum
+world.materials,clay,argilla
+world.materials,concrete,concretum
+world.materials,marble,marmor
+world.materials,ceramic,ceramica
+world.wild_animals,lion,leo
+world.wild_animals,tiger,tigris
+world.wild_animals,elephant,elephantus
+world.wild_animals,bear,ursus
+world.wild_animals,wolf,lupus
+world.wild_animals,fox,vulpes
+world.wild_animals,deer,cervus
+world.wild_animals,monkey,simia
+world.wild_animals,giraffe,camelopardalis
+world.wild_animals,zebra,zebra
+world.wild_animals,camel,camelus
+world.wild_animals,leopard,pardus
+world.wild_animals,rhinoceros,rhinoceros
+world.wild_animals,hippopotamus,hippopotamus
+world.wild_animals,crocodile,crocodilus
+world.wild_animals,snake,serpens
+world.wild_animals,turtle,testudo
+world.wild_animals,rabbit,cuniculus
+world.wild_animals,squirrel,sciurus
+world.wild_animals,jackal,aureus
+world.wild_animals,kangaroo,macropus
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,dorcas
+world.farm_pets,cat,feles
+world.farm_pets,dog,canis
+world.farm_pets,horse,equus
+world.farm_pets,donkey,asinus
+world.farm_pets,cow farm,
+world.farm_pets,buffalo,bubalus
+world.farm_pets,goat farm,
+world.farm_pets,sheep farm,
+world.farm_pets,rooster,gallus
+world.farm_pets,duck,anas
+world.farm_pets,goose,anser
+world.farm_pets,pigeon,columba
+world.farm_pets,parrot,psittacus
+world.farm_pets,fish pet,
+world.farm_pets,hamster,
+world.farm_pets,kitten,
+world.farm_pets,puppy,
+world.farm_pets,calf,
+world.farm_pets,lamb animal,
+world.farm_pets,pet food,
+world.farm_pets,pet,animal domesticum
+world.farm_pets,cage,cavea
+world.farm_pets,leash,lorum
+world.birds_insects,bird,avis
+world.birds_insects,eagle,aquila
+world.birds_insects,owl,strix
+world.birds_insects,sparrow,passer
+world.birds_insects,crow,cornix
+world.birds_insects,falcon,falco
+world.birds_insects,peacock,pavo
+world.birds_insects,swan,cygnus
+world.birds_insects,ostrich,struthio
+world.birds_insects,penguin,spheniscus
+world.birds_insects,bee,apis
+world.birds_insects,butterfly,papilio
+world.birds_insects,ant,formica
+world.birds_insects,fly,musca
+world.birds_insects,mosquito,culex
+world.birds_insects,spider,aranea
+world.birds_insects,beetle,scarabaeus
+world.birds_insects,grasshopper,locusta
+world.birds_insects,dragonfly,libellula
+world.birds_insects,ladybug,
+world.birds_insects,wing,ala
+world.birds_insects,nest,nidus
+world.birds_insects,feather,pluma
+world.birds_insects,beehive,alveare
+world.sea_life,fish,
+world.sea_life,whale,cetus
+world.sea_life,dolphin,delphinus
+world.sea_life,shark,squalus
+world.sea_life,octopus,polypus
+world.sea_life,jellyfish,medusa
+world.sea_life,starfish,stella marina
+world.sea_life,seahorse,hippocampus
+world.sea_life,crab animal,
+world.sea_life,lobster,astacus
+world.sea_life,seal,phoca
+world.sea_life,turtle sea,
+world.sea_life,clam,bivalvia
+world.sea_life,seaweed,alga
+world.sea_life,fin,pinna
+world.sea_life,scales,squamae
+world.sea_life,gills,branchiae
+world.sea_life,school of fish,
+life.body_health,skin,cutis
+life.body_health,lip,labrum
+life.body_health,forehead,frons
+life.body_health,eyebrow,supercilium
+life.body_health,eyelash,cilium
+life.body_health,palm,palma
+life.body_health,fist,pugnus
+life.body_health,thumb,pollex
+life.body_health,nail,unguis
+life.body_health,wrist,carpus
+life.body_health,ankle,talus
+life.body_health,toe,digitus pedis
+life.body_health,waist,cingulum
+life.body_health,throat,guttur
+life.body_health,lung,pulmo
+life.body_health,kidney,ren
+life.body_health,spine,spina
+life.body_health,vein,vena
+life.body_health,tear,lacrima
+life.body_health,voice,vox
+life.relationships,man,vir
+life.relationships,woman,femina
+life.relationships,boy,puer
+life.relationships,girl,puella
+life.relationships,baby,infans
+life.relationships,child,puer
+life.relationships,adult,adultus
+life.relationships,elder,senex
+life.relationships,people,populus
+life.relationships,person,homo
+life.relationships,family,familia
+life.relationships,parents,parentes
+life.relationships,brother-in-law,adfinis
+life.relationships,orphan,orbus
+life.relationships,widow,vidua
+life.relationships,leader,dux
+life.relationships,member,socius
+life.relationships,group,coetus
+life.relationships,crowd,turba
+life.relationships,pair of friends,
+study.verbs_daily,give,dare
+study.verbs_daily,take,capere
+study.verbs_daily,make,facere
+study.verbs_daily,say,dicere
+study.verbs_daily,tell,narrare
+study.verbs_daily,sit,sedere
+study.verbs_daily,stand,stare
+study.verbs_daily,live,vivere
+study.verbs_daily,find,invenire
+study.verbs_daily,lose,perdere
+study.verbs_daily,keep,servare
+study.verbs_daily,bring,ferre
+study.verbs_daily,show,ostendere
+study.verbs_daily,call,vocare
+study.verbs_daily,try,temptare
+study.verbs_daily,use,uti
+study.verbs_daily,change,
+study.verbs_daily,build,aedificare
+study.verbs_daily,break,frangere
+study.verbs_daily,fix,reficere
+study.verbs_daily,cut,secare
+study.verbs_daily,wash,lavare
+study.verbs_daily,cook meal,
+study.verbs_daily,eat,edere
+study.verbs_daily,drink,bibere
+study.verbs_daily,sleep,dormire
+study.verbs_daily,wake up,expergisci
+study.verbs_daily,wear,gerere
+study.verbs_daily,open,
+study.verbs_daily,close,claudere
+study.verbs_daily,buy,emere
+study.verbs_daily,pay for,
+study.verbs_daily,meet,convenire
+study.verbs_daily,visit,
+study.verbs_daily,invite,invitare
+study.verbs_daily,thank,gratias agere
+study.verbs_daily,love,amare
+study.verbs_daily,smile,
+study.verbs_daily,cry,flere
+study.verbs_daily,shout,clamare
+study.verbs_daily,whisper,susurrare
+study.verbs_daily,teach,docere
+study.verbs_daily,count,numerare
+study.verbs_daily,draw,delineare
+study.verbs_daily,sweep,verrere
+study.verbs_daily,pray,orare
+study.verbs_daily,rest,quiescere
+study.verbs_daily,born,natus
+study.verbs_daily,grow up,
+study.verbs_daily,die,mori
+life.produce,grape,uva
+life.produce,apple,malum
+life.produce,banana,musa
+life.produce,mango,
+life.produce,watermelon,
+life.produce,melon,melo
+life.produce,pear,pirum
+life.produce,peach,persicum
+life.produce,plum,prunum
+life.produce,fig,ficus
+life.produce,pomegranate,malum granatum
+life.produce,strawberry,fragum
+life.produce,guava,
+life.produce,papaya,
+life.produce,tomato,lycopersicum
+life.produce,potato,solanum tuberosum
+life.produce,eggplant,
+life.produce,cauliflower,
+life.produce,cabbage,brassica
+life.produce,peas,pisa
+life.produce,beans,faba
+life.produce,okra,
+life.produce,radish,raphanus
+life.produce,beetroot,
+life.produce,pumpkin,cucurbita
+life.produce,lettuce,lactuca
+life.produce,coriander,coriandrum
+life.produce,parsley,petroselinum
+life.produce,mint,menta
+life.produce,green chili,
+life.spices_grains,oil,oleum
+life.spices_grains,salt,sal
+life.spices_grains,black pepper,piper
+life.spices_grains,cumin,cuminum
+life.spices_grains,turmeric,
+life.spices_grains,cinnamon,cinnamomum
+life.spices_grains,cardamom,
+life.spices_grains,clove,caryophyllus
+life.spices_grains,vinegar,acetum
+life.spices_grains,lentils,lens
+life.spices_grains,chickpeas,cicer
+life.spices_grains,oats,avena
+life.spices_grains,semolina,
+life.spices_grains,yeast,fermentum
+life.spices_grains,baking powder,
+life.spices_grains,sesame,sesamum
+life.spices_grains,saffron spice,crocus
+life.spices_grains,ginger root,zingiber
+life.spices_grains,garlic clove,alium
+life.spices_grains,cooking oil,
+life.clothing,shirt,camisia
+life.clothing,trousers,bracae
+life.clothing,dress,vestis
+life.clothing,skirt,gonnella
+life.clothing,coat,pallium
+life.clothing,sweater,
+life.clothing,belt,cingulum
+life.clothing,socks,udones
+life.clothing,shoes,calcei
+life.clothing,sandals,soleae
+life.clothing,boots,caligae
+life.clothing,pocket,sacculus
+life.clothing,button,fibula
+life.clothing,zipper,
+life.clothing,sleeve,manica
+life.clothing,collar,collare
+life.clothing,pajamas,
+life.clothing,traditional dress,
+life.clothing,headscarf,
+life.clothing,turban,mitra
+life.clothing,cap,pileus
+life.clothing,raincoat,
+life.clothing,gloves clothing,
+life.clothing,umbrella,umbraculum
+life.clothing,uniform clothing,
+home.furniture,sofa bed,
+home.furniture,bunk bed,
+home.furniture,dressing table,
+home.furniture,wall shelf,
+home.furniture,office chair,
+home.furniture,folding chair,
+home.furniture,chest,
+home.furniture,screen divider,
+home.house_rooms,dining room,
+home.house_rooms,children's room,
+home.house_rooms,prayer room,
+home.house_rooms,terrace,
+home.house_rooms,porch,
+home.house_rooms,courtyard,
+home.house_rooms,pantry,
+home.house_rooms,stairs,
+home.house_rooms,chimney,
+home.house_rooms,fence,
+home.tools_repair,paint,
+home.tools_repair,paint roller,
+home.tools_repair,wire,
+home.tools_repair,pipe,
+home.tools_repair,tap,
+home.tools_repair,leak,
+home.tools_repair,crack,
+home.tools_repair,hole,
+home.tools_repair,tool,
+home.tools_repair,measure,
+home.tools_repair,tighten,
+home.tools_repair,loosen,
+home.tools_repair,paint wall,
+home.electronics,earphones,
+home.electronics,microphone,
+home.electronics,webcam,
+home.electronics,hard drive,
+home.electronics,wifi,
+home.electronics,bluetooth,
+home.electronics,touch screen,
+home.electronics,fan,
+home.electronics,air conditioner,
+home.electronics,heater,
+home.electronics,refrigerator,
+home.electronics,microwave,
+home.electronics,vacuum cleaner,
+home.electronics,water heater,
+home.electronics,electric kettle,
+home.electronics,remote battery,
+home.electronics,power cut,
+home.electronics,turn on,
+home.electronics,turn off,
+home.electronics,charge,
+home.electronics,plug in,
+life.drinks,cup of tea,
+life.drinks,cup of water,
+life.drinks,glass,
+life.drinks,bottle,
+life.drinks,jug,
+life.drinks,straw,
+life.drinks,sugar in tea,
+life.drinks,black tea,
+life.drinks,spiced tea,
+life.drinks,sweet drink,
+life.drinks,sip,
+life.drinks,quench thirst,
+life.drinks,pour water,
+life.drinks,boiled water,
+life.dairy_bakery,paneer,
+life.dairy_bakery,naan,
+life.dairy_bakery,roti,
+life.dairy_bakery,paratha,
+life.dairy_bakery,sandwich,
+life.dairy_bakery,pizza,
+life.dairy_bakery,cereal,
+life.dairy_bakery,omelette,
+life.dairy_bakery,boiled egg,
+life.dairy_bakery,fried egg,
+life.dairy_bakery,whipped cream,
+life.dairy_bakery,loaf,
+life.dairy_bakery,crumb,
+life.dairy_bakery,crust,
+life.meat_fish,rice and chicken,
+life.meat_fish,fish curry,
+life.meat_fish,chicken breast,
+life.meat_fish,goat meat,
+life.meat_fish,sausage,
+life.meat_fish,fresh meat,
+life.meat_fish,fishing net,
+life.meat_fish,fishbone,
+life.meat_fish,egg,
+life.restaurant,waitress,
+life.restaurant,buffet,
+life.restaurant,fast food,
+life.restaurant,café,
+life.restaurant,canteen,
+life.restaurant,sweet dish,
+life.restaurant,spicy food,
+life.restaurant,not spicy,
+life.restaurant,water please,
+life.restaurant,the bill please,
+life.restaurant,enjoy your meal,
+life.restaurant,I am vegetarian,
+life.restaurant,salt shaker,
+life.restaurant,tray,
+life.personal_care,shaving,
+life.personal_care,brushing teeth,
+life.personal_care,washing hair,
+life.personal_care,trimming nails,
+life.personal_care,combing hair,
+life.personal_care,ablution,
+life.personal_care,bathroom mirror,
+life.personal_care,bath towel,
+life.personal_care,hair dryer,
+life.personal_care,cream,
+life.personal_care,henna,
+life.personal_care,kohl,
+life.personal_care,oil massage,
+life.medical,sick,
+life.medical,sore throat,
+life.medical,runny nose,
+life.medical,sneeze,
+life.medical,dizzy,
+life.medical,vomit,
+life.medical,diarrhea,
+life.medical,rash,
+life.medical,swelling,
+life.medical,X-ray,
+life.medical,vaccination,
+life.medical,eye drops,
+life.medical,cough syrup,
+life.medical,painkiller,
+life.medical,ointment,
+life.medical,wheelchair,
+life.medical,crutches,
+life.medical,health,
+life.medical,rest,
+life.shopping,bargain,
+life.shopping,sale,
+life.shopping,brand,
+life.shopping,label,
+life.shopping,fresh,
+life.shopping,packet,
+life.shopping,weigh,
+life.shopping,scale shop,
+life.shopping,try on,
+life.shopping,fitting room,
+life.shopping,return,
+life.shopping,refund,
+life.shopping,online shopping,
+life.shopping,delivery,
+life.shopping,order online,
+life.shopping,shopping mall,
+life.shopping,grocery store,
+life.hobbies,reading books,
+life.hobbies,painting pictures,
+life.hobbies,taking photos,
+life.hobbies,growing plants,
+life.hobbies,bird watching,
+life.hobbies,walking in the park,
+life.hobbies,board game,
+life.hobbies,carrom,
+life.hobbies,ludo,
+life.hobbies,jigsaw,
+life.hobbies,embroidery,
+life.hobbies,pottery,
+life.hobbies,woodwork,
+life.hobbies,storytelling,
+life.hobbies,learning languages,
+life.hobbies,memorizing,
+life.hobbies,exploring,
