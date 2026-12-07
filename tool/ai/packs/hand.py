@@ -61,6 +61,11 @@ def run(agent, lang):
     for r in rows(agent):   # a language column in the concept rows is that language's word
         if (r.get(code) or '').strip():
             hand.setdefault(f"{r['branch']}.{concept_id(r['en'])}", r[code].strip())
+    if code == 'ar':   # the shared concepts carry an Arabic word each: the Arabic pack gets them as-is
+        for branch, cs in agent.concepts.items():
+            for cid, c in cs.items():
+                if (c.get('ar') or '').strip() and not rules.BANNED_AR.search(c['ar']):
+                    hand.setdefault(f'{branch}.{cid}', c['ar'].strip())
     pack = agent.load_pack(code)
     items, added = pack['items'], {}
     judged = set(items)
