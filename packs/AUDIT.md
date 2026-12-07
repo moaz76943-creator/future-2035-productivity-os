@@ -9,7 +9,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | bn | 2075 | 0 | 663 | advanced_topics.society_and_tech.bn_4: longer than 48 characters |
 | kk | 1375 | 0 | 662 | home.appliances.light_bulb: duplicate of home.appliances.kk_0138 |
 | mn | 1379 | 0 | 658 | home.appliances.mn_0005: duplicate of home.appliances.fan |
-| es | 1595 | 0 | 570 | basics.numbers_and_time.general.es_0807: punctuation at the edge |
+| es | 3361 | 0 | 570 | basics.numbers_and_time.general.es_0807: punctuation at the edge |
 | ko | 1576 | 0 | 492 | home.appliances.light_bulb: duplicate of home.appliances.ko_0138 |
 | sw | 1891 | 0 | 478 | home.appliances.sw_0170_a1: duplicate of home.appliances.freezer |
 | fa | 2996 | 0 | 399 | home.appliances.fa_0059: duplicate of home.appliances.air_conditioner |
@@ -68,16 +68,16 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | bs | 739 | 0 | 15 | advanced_topics.society_and_tech.bs_1: punctuation at the edge |
 | hmn | 736 | 0 | 15 | advanced_topics.society_and_tech.63: longer than 48 characters |
 | az | 740 | 0 | 14 | advanced_topics.society_and_tech.az_1: punctuation at the edge |
-| id | 1110 | 0 | 14 | home.kitchen.teapot: duplicate of home.kitchen.pitcher |
+| id | 2866 | 0 | 14 | home.kitchen.teapot: duplicate of home.kitchen.pitcher |
 | ta | 711 | 0 | 13 | home.bedroom.bedspread: duplicate of home.bedroom.bedsheet |
 | tn | 818 | 0 | 13 | home.appliances.oven: duplicate of home.appliances.iron |
 | bo | 744 | 0 | 12 | advanced_topics.society_and_tech.bo_1: longer than 48 characters |
 | om | 1062 | 0 | 12 | home.bedroom.bedspread: duplicate of home.bedroom.bedsheet |
-| bg | 4417 | 0 | 11 | advanced_topics.society_and_tech.bg_1: longer than 48 characters |
+| bg | 4425 | 0 | 11 | advanced_topics.society_and_tech.bg_1: longer than 48 characters |
 | ky | 729 | 0 | 11 | home.appliances.food_processor: duplicate of home.appliances.blender |
 | ru | 5635 | 0 | 11 | v_ru_02678: longer than 48 characters |
 | uk | 810 | 0 | 11 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
-| de | 1835 | 0 | 9 | advanced_topics.society_and_tech.de_b2_002: longer than 48 characters |
+| de | 3589 | 0 | 9 | advanced_topics.society_and_tech.de_b2_002: longer than 48 characters |
 | fil | 744 | 0 | 9 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | pa | 631 | 0 | 9 | home.colors.navy: duplicate of home.colors.indigo |
 | as | 749 | 0 | 8 | advanced_topics.society_and_tech.as_2: longer than 48 characters |
@@ -86,7 +86,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | lt | 731 | 0 | 8 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | or | 1591 | 0 | 8 | home.colors.navy: duplicate of home.colors.indigo |
 | el | 5642 | 0 | 7 | advanced_topics.society_and_tech.el_b2_002: longer than 48 characters |
-| fr | 1426 | 0 | 7 | basics.numbers_and_time.general.fr_0808: punctuation at the edge |
+| fr | 3188 | 0 | 7 | basics.numbers_and_time.general.fr_0808: punctuation at the edge |
 | gl | 741 | 0 | 7 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ln | 735 | 0 | 7 | life.body_health.hand: duplicate of life.body_health.arm |
 | te | 1143 | 0 | 7 | home.bedroom.duvet: duplicate of home.bedroom.blanket |
@@ -111,8 +111,9 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | ml | 727 | 0 | 4 | life.food_drink.soup: duplicate of life.food_drink.broth |
 | nb | 732 | 0 | 4 | home.appliances.oven: duplicate of home.appliances.heater |
 | nl | 1650 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
-| pt | 1182 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
+| pt | 2947 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | is | 730 | 0 | 3 | life.family_traits.uncle: duplicate of life.family_traits.cousin |
+| tr | 4162 | 0 | 3 | study.prepositions.from: punctuation at the edge |
 | da | 733 | 0 | 2 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | en | 1789 | 0 | 2 | v_en_00867: punctuation at the edge |
 | kn | 676 | 0 | 2 | life.family_traits.polite: duplicate of life.family_traits.humble |
