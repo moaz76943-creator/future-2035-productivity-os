@@ -232,6 +232,7 @@
   "home.garden_clean.ro_0757_a1": "ممسحة مبللة",
   "home.garden_clean.ro_0788_a2": "قماش مسح جاف",
   "home.garden_clean.ro_0790_a2": "قدر طيني",
+  "home.garden_clean.ro_0791_a2": "خرطوم حديقة",
   "home.garden_clean.ro_0792_a2": "نظيف تماما",
   "home.garden_clean.ro_0829_b1": "سلة مهملات",
   "home.garden_clean.ro_0830_b1": "كيس قمامة",
@@ -411,6 +412,7 @@
   "life.body_health.ro_6162_a2": "صحة بدنية جيدة",
   "life.clothing.ro_0216_a1": "قميص",
   "life.clothing.ro_0217_a1": "بنطال",
+  "life.clothing.ro_0218_a1": "حذاء",
   "life.clothing.ro_0219_a1": "جورب",
   "life.clothing.ro_0220_a1": "معطف",
   "life.clothing.ro_0221_a1": "سترة",
@@ -465,6 +467,7 @@
   "life.clothing.ro_1021_b1": "سحاب معدني",
   "life.clothing.ro_1022_b1": "جيب جانبي",
   "life.clothing.ro_1023_b1": "ياقة قميص",
+  "life.clothing.ro_1024_b1": "غطاء رأس",
   "life.clothing.ro_1025_b1": "مقاس الحذاء",
   "life.clothing.ro_1026_b1": "يلبس معطف سميك",
   "life.clothing.ro_1750_a1": "سترة دافئة ناعمة",
@@ -486,6 +489,7 @@
   "life.family_traits.ro_0248_a1": "صديق",
   "life.family_traits.ro_0299_a2": "عم",
   "life.family_traits.ro_0300_a2": "عمة",
+  "life.family_traits.ro_0301_a2": "ابن العم",
   "life.family_traits.ro_0302_a2": "جار",
   "life.family_traits.ro_0303_a2": "سعيد",
   "life.family_traits.ro_0304_a2": "لطيف",
@@ -527,6 +531,7 @@
   "life.family_traits.ro_1042_b1": "جداً مجتهد",
   "life.family_traits.ro_1043_b1": "جداً متواضع",
   "life.family_traits.ro_1044_b1": "جداً شجاع",
+  "life.family_traits.ro_1045_b1": "هادئ تماما",
   "life.family_traits.ro_1046_b1": "جداً ودود",
   "life.family_traits.ro_1047_b1": "جداً مسؤول",
   "life.family_traits.ro_1048_b1": "جداً متعاون",
@@ -583,6 +588,52 @@
   "life.food_drink.ro_0931_a2": "معكرونة مسلوقة",
   "life.food_drink.ro_0932_a2": "عصير برتقال",
   "life.food_drink.ro_0933_a2": "فطور صباحي",
+  "life.food_drink.ro_0934_a2": "عشاء مسائي",
+  "life.food_drink.ro_0996_b1": "غداء الظهيرة",
+  "life.food_drink.ro_0998_b1": "شطيرة جبن",
+  "life.food_drink.ro_0999_b1": "كعكة فواكه",
+  "life.food_drink.ro_1000_b1": "بسكويت مقرمش",
+  "life.food_drink.ro_1001_b1": "مثلجات بالفانيليا",
+  "life.food_drink.ro_1002_b1": "شوكولاتة داكنة",
+  "life.food_drink.ro_1004_b1": "لذيذ جدا",
+  "life.food_drink.ro_1724_a1": "ماء شرب بارد",
+  "life.food_drink.ro_1800_a2": "حليب بارد طازج",
+  "life.food_drink.ro_1801_a2": "جبن محلي طازج",
+  "life.produce.ro_0183_a1": "تفاحة",
+  "life.produce.ro_0184_a1": "موزة",
+  "life.produce.ro_0185_a1": "برتقالة",
+  "life.produce.ro_0186_a1": "عنب",
+  "life.produce.ro_0187_a1": "فراولة",
+  "life.produce.ro_0188_a1": "بطيخ",
+  "life.produce.ro_0189_a1": "طماطم",
+  "life.produce.ro_0190_a1": "خيار",
+  "life.produce.ro_0191_a1": "بطاطس",
+  "life.produce.ro_0192_a1": "بصل",
+  "life.produce.ro_0193_a1": "جزر",
+  "life.produce.ro_0249_a2": "كمثرى",
+  "life.produce.ro_0250_a2": "خوخ",
+  "life.produce.ro_0251_a2": "كرز",
+  "life.produce.ro_0252_a2": "رمان",
+  "life.produce.ro_0253_a2": "ليمون",
+  "life.produce.ro_0254_a2": "ثوم",
+  "life.produce.ro_0255_a2": "فلفل حلو",
+  "life.produce.ro_0256_a2": "باذنجان",
+  "life.produce.ro_0257_a2": "كوسا",
+  "life.produce.ro_0258_a2": "خس",
+  "life.produce.ro_0309_b1": "تين",
+  "life.produce.ro_0310_b1": "مشمش",
+  "life.produce.ro_0311_b1": "برقوق",
+  "life.produce.ro_0312_b1": "سبانخ",
+  "life.produce.ro_0313_b1": "ملفوف",
+  "life.produce.ro_0314_b1": "قرنبيط",
+  "life.produce.ro_0315_b1": "بروكلي",
+  "life.produce.ro_0316_b1": "فجل",
+  "life.produce.ro_0317_b1": "بقدونس",
+  "life.produce.ro_0835_a1": "تفاحة حمراء",
+  "life.produce.ro_0836_a1": "موزة صفراء",
+  "life.produce.ro_0837_a1": "برتقالة طازجة",
+  "life.produce.ro_0838_a1": "عنقود عنب",
+  "life.produce.ro_0839_a1": "فراولة حلوة",
   "study_and_work.career_and_travel.ro_businesstrip_01": "رحلة عمل",
   "study_and_work.career_and_travel.ro_contract_01": "عقد عمل",
   "study_and_work.career_and_travel.ro_interview_01": "مقابلة عمل",
@@ -1422,6 +1473,11 @@
    "en": "garden shears",
    "hi": "बगीचे की कैंची"
   },
+  "home.garden_clean.ro_0178": {
+   "ar": "عربة يد",
+   "en": "wheelbarrow",
+   "hi": "हाथ ठेला"
+  },
   "home.garden_clean.ro_0180": {
    "ar": "منظف نوافذ",
    "en": "window cleaner",
@@ -1471,6 +1527,11 @@
    "ar": "قدر طيني",
    "en": "clay pot",
    "hi": "मिट्टी बर्तन"
+  },
+  "home.garden_clean.ro_0791_a2": {
+   "ar": "خرطوم حديقة",
+   "en": "garden hose",
+   "hi": "बगीचे की नली"
   },
   "home.garden_clean.ro_0792_a2": {
    "ar": "نظيف تماما",
@@ -2267,6 +2328,11 @@
    "en": "pants",
    "hi": "पैंट"
   },
+  "life.clothing.ro_0218_a1": {
+   "ar": "حذاء",
+   "en": "shoe",
+   "hi": "जूता"
+  },
   "life.clothing.ro_0219_a1": {
    "ar": "جورب",
    "en": "sock",
@@ -2537,6 +2603,11 @@
    "en": "shirt collar",
    "hi": "शर्ट का कॉलर"
   },
+  "life.clothing.ro_1024_b1": {
+   "ar": "غطاء رأس",
+   "en": "headscarf",
+   "hi": "सिर का दुपट्टा"
+  },
   "life.clothing.ro_1025_b1": {
    "ar": "مقاس الحذاء",
    "en": "shoe size",
@@ -2639,6 +2710,11 @@
    "ar": "عمة",
    "en": "aunt",
    "hi": "चाची"
+  },
+  "life.family_traits.ro_0301_a2": {
+   "ar": "ابن العم",
+   "en": "cousin",
+   "hi": "चचेरा भाई"
   },
   "life.family_traits.ro_0302_a2": {
    "ar": "جار",
@@ -2844,6 +2920,11 @@
    "ar": "جداً شجاع",
    "en": "very brave",
    "hi": "बहुत बहादुर"
+  },
+  "life.family_traits.ro_1045_b1": {
+   "ar": "هادئ تماما",
+   "en": "completely calm",
+   "hi": "पूरी तरह शांत"
   },
   "life.family_traits.ro_1046_b1": {
    "ar": "جداً ودود",
@@ -3124,6 +3205,236 @@
    "ar": "فطور صباحي",
    "en": "morning breakfast",
    "hi": "सुबह का नाश्ता"
+  },
+  "life.food_drink.ro_0934_a2": {
+   "ar": "عشاء مسائي",
+   "en": "evening dinner",
+   "hi": "शाम का खाना"
+  },
+  "life.food_drink.ro_0996_b1": {
+   "ar": "غداء الظهيرة",
+   "en": "midday lunch",
+   "hi": "दोपहर का खाना"
+  },
+  "life.food_drink.ro_0998_b1": {
+   "ar": "شطيرة جبن",
+   "en": "cheese sandwich",
+   "hi": "पनीर सैंडविच"
+  },
+  "life.food_drink.ro_0999_b1": {
+   "ar": "كعكة فواكه",
+   "en": "fruit cake",
+   "hi": "फलों का केक"
+  },
+  "life.food_drink.ro_1000_b1": {
+   "ar": "بسكويت مقرمش",
+   "en": "crunchy biscuit",
+   "hi": "कुरकुरा बिस्कुट"
+  },
+  "life.food_drink.ro_1001_b1": {
+   "ar": "مثلجات بالفانيليا",
+   "en": "vanilla ice cream",
+   "hi": "वेनिला आइसक्रीम"
+  },
+  "life.food_drink.ro_1002_b1": {
+   "ar": "شوكولاتة داكنة",
+   "en": "dark chocolate",
+   "hi": "डार्क चॉकलेट"
+  },
+  "life.food_drink.ro_1004_b1": {
+   "ar": "لذيذ جدا",
+   "en": "very tasty",
+   "hi": "बहुत स्वादिष्ट"
+  },
+  "life.food_drink.ro_1724_a1": {
+   "ar": "ماء شرب بارد",
+   "en": "cold drinking water",
+   "hi": "ठंडा पेय जल"
+  },
+  "life.food_drink.ro_1800_a2": {
+   "ar": "حليب بارد طازج",
+   "en": "fresh cold milk",
+   "hi": "ताज़ा ठंडा दूध"
+  },
+  "life.food_drink.ro_1801_a2": {
+   "ar": "جبن محلي طازج",
+   "en": "fresh local cheese",
+   "hi": "ताज़ा देसी पनीर"
+  },
+  "life.produce.ro_0183_a1": {
+   "ar": "تفاحة",
+   "en": "apple",
+   "hi": "सेब"
+  },
+  "life.produce.ro_0184_a1": {
+   "ar": "موزة",
+   "en": "banana",
+   "hi": "केला"
+  },
+  "life.produce.ro_0185_a1": {
+   "ar": "برتقالة",
+   "en": "orange",
+   "hi": "संतरा"
+  },
+  "life.produce.ro_0186_a1": {
+   "ar": "عنب",
+   "en": "grape",
+   "hi": "अंगूर"
+  },
+  "life.produce.ro_0187_a1": {
+   "ar": "فراولة",
+   "en": "strawberry",
+   "hi": "स्ट्रॉबेरी"
+  },
+  "life.produce.ro_0188_a1": {
+   "ar": "بطيخ",
+   "en": "watermelon",
+   "hi": "तरबूज"
+  },
+  "life.produce.ro_0189_a1": {
+   "ar": "طماطم",
+   "en": "tomato",
+   "hi": "टमाटर"
+  },
+  "life.produce.ro_0190_a1": {
+   "ar": "خيار",
+   "en": "cucumber",
+   "hi": "खीरा"
+  },
+  "life.produce.ro_0191_a1": {
+   "ar": "بطاطس",
+   "en": "potato",
+   "hi": "आलू"
+  },
+  "life.produce.ro_0192_a1": {
+   "ar": "بصل",
+   "en": "onion",
+   "hi": "प्याज़"
+  },
+  "life.produce.ro_0193_a1": {
+   "ar": "جزر",
+   "en": "carrot",
+   "hi": "गाजर"
+  },
+  "life.produce.ro_0249_a2": {
+   "ar": "كمثرى",
+   "en": "pear",
+   "hi": "नाशपाती"
+  },
+  "life.produce.ro_0250_a2": {
+   "ar": "خوخ",
+   "en": "peach",
+   "hi": "आड़ू"
+  },
+  "life.produce.ro_0251_a2": {
+   "ar": "كرز",
+   "en": "cherry",
+   "hi": "चेरी"
+  },
+  "life.produce.ro_0252_a2": {
+   "ar": "رمان",
+   "en": "pomegranate",
+   "hi": "अनार"
+  },
+  "life.produce.ro_0253_a2": {
+   "ar": "ليمون",
+   "en": "lemon",
+   "hi": "नींबू"
+  },
+  "life.produce.ro_0254_a2": {
+   "ar": "ثوم",
+   "en": "garlic",
+   "hi": "लहसुन"
+  },
+  "life.produce.ro_0255_a2": {
+   "ar": "فلفل حلو",
+   "en": "bell pepper",
+   "hi": "शिमला मिर्च"
+  },
+  "life.produce.ro_0256_a2": {
+   "ar": "باذنجان",
+   "en": "eggplant",
+   "hi": "बैंगन"
+  },
+  "life.produce.ro_0257_a2": {
+   "ar": "كوسا",
+   "en": "zucchini",
+   "hi": "ज़ुकीनी"
+  },
+  "life.produce.ro_0258_a2": {
+   "ar": "خس",
+   "en": "lettuce",
+   "hi": "सलाद पत्ता"
+  },
+  "life.produce.ro_0309_b1": {
+   "ar": "تين",
+   "en": "fig",
+   "hi": "अंजीर"
+  },
+  "life.produce.ro_0310_b1": {
+   "ar": "مشمش",
+   "en": "apricot",
+   "hi": "खुबानी"
+  },
+  "life.produce.ro_0311_b1": {
+   "ar": "برقوق",
+   "en": "plum",
+   "hi": "आलूबुखारा"
+  },
+  "life.produce.ro_0312_b1": {
+   "ar": "سبانخ",
+   "en": "spinach",
+   "hi": "पालक"
+  },
+  "life.produce.ro_0313_b1": {
+   "ar": "ملفوف",
+   "en": "cabbage",
+   "hi": "पत्तागोभी"
+  },
+  "life.produce.ro_0314_b1": {
+   "ar": "قرنبيط",
+   "en": "cauliflower",
+   "hi": "फूलगोभी"
+  },
+  "life.produce.ro_0315_b1": {
+   "ar": "بروكلي",
+   "en": "broccoli",
+   "hi": "ब्रोकली"
+  },
+  "life.produce.ro_0316_b1": {
+   "ar": "فجل",
+   "en": "radish",
+   "hi": "मूली"
+  },
+  "life.produce.ro_0317_b1": {
+   "ar": "بقدونس",
+   "en": "parsley",
+   "hi": "अजमोद"
+  },
+  "life.produce.ro_0835_a1": {
+   "ar": "تفاحة حمراء",
+   "en": "red apple",
+   "hi": "लाल सेब"
+  },
+  "life.produce.ro_0836_a1": {
+   "ar": "موزة صفراء",
+   "en": "yellow banana",
+   "hi": "पीला केला"
+  },
+  "life.produce.ro_0837_a1": {
+   "ar": "برتقالة طازجة",
+   "en": "fresh orange",
+   "hi": "ताज़ा संतरा"
+  },
+  "life.produce.ro_0838_a1": {
+   "ar": "عنقود عنب",
+   "en": "bunch of grapes",
+   "hi": "अंगूर का गुच्छा"
+  },
+  "life.produce.ro_0839_a1": {
+   "ar": "فراولة حلوة",
+   "en": "sweet strawberry",
+   "hi": "मीठी स्ट्रॉबेरी"
   }
  },
  "items": {
