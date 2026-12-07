@@ -16,9 +16,9 @@ class ArabicRules implements ConjugationRules {
     switch (tense) {
       case 'past':
         // I, you (m.), he, we, you (pl.), they
-        return ['${lemma}ت', '${lemma}ت', lemma, '${lemma}نا', '${lemma}تم', '${lemma}وا'];
+        return ['$lemmaت', '$lemmaت', lemma, '$lemmaنا', '$lemmaتم', '$lemmaوا'];
       case 'present':
-        return ['أ$lemma', 'ت$lemma', 'ي$lemma', 'ن$lemma', 'ت${lemma}ون', 'ي${lemma}ون'];
+        return ['أ$lemma', 'ت$lemma', 'ي$lemma', 'ن$lemma', 'ت$lemmaون', 'ي$lemmaون'];
     }
     return null;
   }
