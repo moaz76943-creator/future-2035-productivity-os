@@ -55,7 +55,10 @@ git commit -q -m "$NM: hand-written words for all shared concepts
 
 ${COMMIT_TRAILER}"
 B=$(git branch --show-current)
-git push -q -u ${HEAD_BRANCH:+--force-with-lease} origin $B 2>&1 | grep -v remote || true
+git remote prune origin >/dev/null 2>&1 || true
+SHA=$(git ls-remote origin refs/heads/$B | cut -f1)
+if [ -n "$SHA" ]; then git fetch -q origin $B; git push -q -u --force-with-lease=$B:$SHA origin $B 2>&1 | grep -v remote || true
+else git push -q -u origin $B 2>&1 | grep -v remote || true; fi
 T=$(mktemp -d)
 NM="$NM" B=$B T=$T C=$C python3 - <<'PY'
 import json,os
