@@ -389,7 +389,9 @@
   "life.body_health.ro_0962_a2": "عضلة الرقبة",
   "life.body_health.ro_0963_a2": "عظمة الكتف",
   "life.body_health.ro_0964_a2": "الإصبع السبابة",
+  "life.body_health.ro_0965_a2": "عضلة الساق",
   "life.body_health.ro_0966_a2": "مفصل الركبة",
+  "life.body_health.ro_0967_a2": "أسفل الظهر",
   "life.body_health.ro_0968_a2": "الجهاز الهضمي",
   "life.body_health.ro_0969_a2": "قرص دوائي",
   "life.body_health.ro_0970_a2": "طبيب العائلة",
@@ -397,6 +399,7 @@
   "life.body_health.ro_1031_b1": "سعال جاف",
   "life.body_health.ro_1032_b1": "أنف مسدود",
   "life.body_health.ro_1033_b1": "قسم المستشفى",
+  "life.body_health.ro_1034_b1": "صيدلي",
   "life.body_health.ro_1035_b1": "تعليمات الدواء",
   "life.body_health.ro_1036_b1": "مفصل المرفق",
   "life.body_health.ro_1037_b1": "بصحة تامة",
@@ -404,6 +407,8 @@
   "life.body_health.ro_1764_a1": "نبض هادئ طبيعي",
   "life.body_health.ro_1836_a2": "نوم عميق مريح",
   "life.body_health.ro_1837_a2": "صحة بدنية جيدة",
+  "life.body_health.ro_6088_a1": "يد قوية صحية",
+  "life.body_health.ro_6162_a2": "صحة بدنية جيدة",
   "life.clothing.ro_0216_a1": "قميص",
   "life.clothing.ro_0217_a1": "بنطال",
   "life.clothing.ro_0219_a1": "جورب",
@@ -475,6 +480,109 @@
   "life.family_traits.ro_0242_a1": "أخت",
   "life.family_traits.ro_0243_a1": "ابن",
   "life.family_traits.ro_0244_a1": "ابنة",
+  "life.family_traits.ro_0245_a1": "جد",
+  "life.family_traits.ro_0246_a1": "جدة",
+  "life.family_traits.ro_0247_a1": "طفل",
+  "life.family_traits.ro_0248_a1": "صديق",
+  "life.family_traits.ro_0299_a2": "عم",
+  "life.family_traits.ro_0300_a2": "عمة",
+  "life.family_traits.ro_0302_a2": "جار",
+  "life.family_traits.ro_0303_a2": "سعيد",
+  "life.family_traits.ro_0304_a2": "لطيف",
+  "life.family_traits.ro_0305_a2": "ذكي",
+  "life.family_traits.ro_0306_a2": "مجتهد",
+  "life.family_traits.ro_0307_a2": "حفيد",
+  "life.family_traits.ro_0308_a2": "طيب القلب",
+  "life.family_traits.ro_0354_b1": "صادق",
+  "life.family_traits.ro_0355_b1": "صبور",
+  "life.family_traits.ro_0356_b1": "كريم",
+  "life.family_traits.ro_0357_b1": "متواضع",
+  "life.family_traits.ro_0358_b1": "شجاع",
+  "life.family_traits.ro_0359_b1": "هادئ",
+  "life.family_traits.ro_0360_b1": "ودود",
+  "life.family_traits.ro_0361_b1": "مسؤول",
+  "life.family_traits.ro_0362_b1": "مفيد",
+  "life.family_traits.ro_0900_a1": "عائلة صغيرة",
+  "life.family_traits.ro_0901_a1": "أم لطيفة",
+  "life.family_traits.ro_0902_a1": "أب كريم",
+  "life.family_traits.ro_0903_a1": "أخ أكبر",
+  "life.family_traits.ro_0904_a1": "أخت صغرى",
+  "life.family_traits.ro_0905_a1": "ابن وحيد",
+  "life.family_traits.ro_0906_a1": "ابنة صغيرة",
+  "life.family_traits.ro_0907_a1": "جد جيد",
+  "life.family_traits.ro_0908_a1": "جدة لطيفة",
+  "life.family_traits.ro_0909_a1": "طفل صغير",
+  "life.family_traits.ro_0910_a1": "صديق قريب",
+  "life.family_traits.ro_0973_a2": "عم في العائلة",
+  "life.family_traits.ro_0974_a2": "عمة في العائلة",
+  "life.family_traits.ro_0976_a2": "جار قريب",
+  "life.family_traits.ro_0977_a2": "سعيد جدا",
+  "life.family_traits.ro_0978_a2": "رجل طيب",
+  "life.family_traits.ro_0979_a2": "ذكي جدا",
+  "life.family_traits.ro_0980_a2": "مجتهد جدا",
+  "life.family_traits.ro_0981_a2": "حفيد صغير",
+  "life.family_traits.ro_0982_a2": "محسن",
+  "life.family_traits.ro_1040_b1": "صادق تماما",
+  "life.family_traits.ro_1041_b1": "صبور جدا",
+  "life.family_traits.ro_1042_b1": "جداً مجتهد",
+  "life.family_traits.ro_1043_b1": "جداً متواضع",
+  "life.family_traits.ro_1044_b1": "جداً شجاع",
+  "life.family_traits.ro_1046_b1": "جداً ودود",
+  "life.family_traits.ro_1047_b1": "جداً مسؤول",
+  "life.family_traits.ro_1048_b1": "جداً متعاون",
+  "life.family_traits.ro_1776_a1": "عائلة كبيرة سعيدة",
+  "life.family_traits.ro_1777_a1": "صديق جيد مخلص",
+  "life.family_traits.ro_1849_a2": "جار جيد لطيف",
+  "life.food_drink.ro_0194_a1": "ماء",
+  "life.food_drink.ro_0195_a1": "خبز",
+  "life.food_drink.ro_0196_a1": "حليب",
+  "life.food_drink.ro_0197_a1": "جبن",
+  "life.food_drink.ro_0198_a1": "بيضة",
+  "life.food_drink.ro_0199_a1": "شاي",
+  "life.food_drink.ro_0200_a1": "قهوة",
+  "life.food_drink.ro_0201_a1": "لحم",
+  "life.food_drink.ro_0202_a1": "دجاج",
+  "life.food_drink.ro_0203_a1": "سمك",
+  "life.food_drink.ro_0204_a1": "حساء",
+  "life.food_drink.ro_0259_a2": "زبدة",
+  "life.food_drink.ro_0260_a2": "زبادي",
+  "life.food_drink.ro_0261_a2": "عسل",
+  "life.food_drink.ro_0262_a2": "مربى",
+  "life.food_drink.ro_0263_a2": "زيتون",
+  "life.food_drink.ro_0264_a2": "سلطة",
+  "life.food_drink.ro_0265_a2": "معكرونة",
+  "life.food_drink.ro_0266_a2": "عصير فواكه",
+  "life.food_drink.ro_0267_a2": "فطور",
+  "life.food_drink.ro_0268_a2": "عشاء",
+  "life.food_drink.ro_0318_b1": "غداء",
+  "life.food_drink.ro_0319_b1": "رقائق شوفان",
+  "life.food_drink.ro_0320_b1": "ساندويتش",
+  "life.food_drink.ro_0321_b1": "كيك",
+  "life.food_drink.ro_0322_b1": "بسكويت",
+  "life.food_drink.ro_0323_b1": "آيس كريم",
+  "life.food_drink.ro_0324_b1": "شوكولاتة",
+  "life.food_drink.ro_0325_b1": "زيت زيتون",
+  "life.food_drink.ro_0326_b1": "لذيذ",
+  "life.food_drink.ro_0848_a1": "ماء معدني",
+  "life.food_drink.ro_0849_a1": "خبز طازج",
+  "life.food_drink.ro_0850_a1": "حليب كامل",
+  "life.food_drink.ro_0851_a1": "جبن طري",
+  "life.food_drink.ro_0852_a1": "بيضة مسلوقة",
+  "life.food_drink.ro_0853_a1": "شاي ساخن",
+  "life.food_drink.ro_0854_a1": "قهوة سوداء",
+  "life.food_drink.ro_0855_a1": "لحم مشوي",
+  "life.food_drink.ro_0856_a1": "صدر دجاج",
+  "life.food_drink.ro_0857_a1": "سمك طازج",
+  "life.food_drink.ro_0858_a1": "حساء ساخن",
+  "life.food_drink.ro_0925_a2": "زبدة طبيعية",
+  "life.food_drink.ro_0926_a2": "زبادي طبيعي",
+  "life.food_drink.ro_0927_a2": "عسل زهور",
+  "life.food_drink.ro_0928_a2": "مربى فواكه",
+  "life.food_drink.ro_0929_a2": "زيتون أسود",
+  "life.food_drink.ro_0930_a2": "سلطة خضار",
+  "life.food_drink.ro_0931_a2": "معكرونة مسلوقة",
+  "life.food_drink.ro_0932_a2": "عصير برتقال",
+  "life.food_drink.ro_0933_a2": "فطور صباحي",
   "study_and_work.career_and_travel.ro_businesstrip_01": "رحلة عمل",
   "study_and_work.career_and_travel.ro_contract_01": "عقد عمل",
   "study_and_work.career_and_travel.ro_interview_01": "مقابلة عمل",
@@ -2049,10 +2157,20 @@
    "en": "index finger",
    "hi": "तर्जनी"
   },
+  "life.body_health.ro_0965_a2": {
+   "ar": "عضلة الساق",
+   "en": "calf muscle",
+   "hi": "पिंडली मांसपेशी"
+  },
   "life.body_health.ro_0966_a2": {
    "ar": "مفصل الركبة",
    "en": "knee joint",
    "hi": "घुटने का जोड़"
+  },
+  "life.body_health.ro_0967_a2": {
+   "ar": "أسفل الظهر",
+   "en": "lower back",
+   "hi": "निचली पीठ"
   },
   "life.body_health.ro_0968_a2": {
    "ar": "الجهاز الهضمي",
@@ -2089,6 +2207,11 @@
    "en": "hospital ward",
    "hi": "अस्पताल वार्ड"
   },
+  "life.body_health.ro_1034_b1": {
+   "ar": "صيدلي",
+   "en": "pharmacist",
+   "hi": "फार्मासिस्ट"
+  },
   "life.body_health.ro_1035_b1": {
    "ar": "تعليمات الدواء",
    "en": "medication instructions",
@@ -2120,6 +2243,16 @@
    "hi": "गहरी आरामदायक नींद"
   },
   "life.body_health.ro_1837_a2": {
+   "ar": "صحة بدنية جيدة",
+   "en": "good physical health",
+   "hi": "अच्छा शारीरिक स्वास्थ्य"
+  },
+  "life.body_health.ro_6088_a1": {
+   "ar": "يد قوية صحية",
+   "en": "strong healthy hand",
+   "hi": "मजबूत स्वस्थ हाथ"
+  },
+  "life.body_health.ro_6162_a2": {
    "ar": "صحة بدنية جيدة",
    "en": "good physical health",
    "hi": "अच्छा शारीरिक स्वास्थ्य"
@@ -2476,6 +2609,521 @@
    "ar": "ابنة",
    "en": "daughter",
    "hi": "बेटी"
+  },
+  "life.family_traits.ro_0245_a1": {
+   "ar": "جد",
+   "en": "grandfather",
+   "hi": "दादा"
+  },
+  "life.family_traits.ro_0246_a1": {
+   "ar": "جدة",
+   "en": "grandmother",
+   "hi": "दादी"
+  },
+  "life.family_traits.ro_0247_a1": {
+   "ar": "طفل",
+   "en": "child",
+   "hi": "बच्चा"
+  },
+  "life.family_traits.ro_0248_a1": {
+   "ar": "صديق",
+   "en": "friend",
+   "hi": "दोस्त"
+  },
+  "life.family_traits.ro_0299_a2": {
+   "ar": "عم",
+   "en": "uncle",
+   "hi": "चाचा"
+  },
+  "life.family_traits.ro_0300_a2": {
+   "ar": "عمة",
+   "en": "aunt",
+   "hi": "चाची"
+  },
+  "life.family_traits.ro_0302_a2": {
+   "ar": "جار",
+   "en": "neighbor",
+   "hi": "पड़ोसी"
+  },
+  "life.family_traits.ro_0303_a2": {
+   "ar": "سعيد",
+   "en": "happy",
+   "hi": "खुश"
+  },
+  "life.family_traits.ro_0304_a2": {
+   "ar": "لطيف",
+   "en": "cute",
+   "hi": "प्यारा"
+  },
+  "life.family_traits.ro_0305_a2": {
+   "ar": "ذكي",
+   "en": "intelligent",
+   "hi": "बुद्धिमान"
+  },
+  "life.family_traits.ro_0306_a2": {
+   "ar": "مجتهد",
+   "en": "diligent",
+   "hi": "मेहनती"
+  },
+  "life.family_traits.ro_0307_a2": {
+   "ar": "حفيد",
+   "en": "grandson",
+   "hi": "पोता"
+  },
+  "life.family_traits.ro_0308_a2": {
+   "ar": "طيب القلب",
+   "en": "kind hearted",
+   "hi": "दयालु"
+  },
+  "life.family_traits.ro_0354_b1": {
+   "ar": "صادق",
+   "en": "sincere",
+   "hi": "ईमानदार"
+  },
+  "life.family_traits.ro_0355_b1": {
+   "ar": "صبور",
+   "en": "patient",
+   "hi": "धैर्यवान"
+  },
+  "life.family_traits.ro_0356_b1": {
+   "ar": "كريم",
+   "en": "generous",
+   "hi": "उदार"
+  },
+  "life.family_traits.ro_0357_b1": {
+   "ar": "متواضع",
+   "en": "modest",
+   "hi": "विनम्र"
+  },
+  "life.family_traits.ro_0358_b1": {
+   "ar": "شجاع",
+   "en": "brave",
+   "hi": "बहादुर"
+  },
+  "life.family_traits.ro_0359_b1": {
+   "ar": "هادئ",
+   "en": "calm",
+   "hi": "शांत"
+  },
+  "life.family_traits.ro_0360_b1": {
+   "ar": "ودود",
+   "en": "friendly",
+   "hi": "मिलनसार"
+  },
+  "life.family_traits.ro_0361_b1": {
+   "ar": "مسؤول",
+   "en": "responsible",
+   "hi": "जिम्मेदार"
+  },
+  "life.family_traits.ro_0362_b1": {
+   "ar": "مفيد",
+   "en": "helpful",
+   "hi": "सहायक"
+  },
+  "life.family_traits.ro_0900_a1": {
+   "ar": "عائلة صغيرة",
+   "en": "small family",
+   "hi": "छोटा परिवार"
+  },
+  "life.family_traits.ro_0901_a1": {
+   "ar": "أم لطيفة",
+   "en": "gentle mother",
+   "hi": "कोमल माँ"
+  },
+  "life.family_traits.ro_0902_a1": {
+   "ar": "أب كريم",
+   "en": "generous father",
+   "hi": "उदार पिता"
+  },
+  "life.family_traits.ro_0903_a1": {
+   "ar": "أخ أكبر",
+   "en": "older brother",
+   "hi": "बड़ा भाई"
+  },
+  "life.family_traits.ro_0904_a1": {
+   "ar": "أخت صغرى",
+   "en": "younger sister",
+   "hi": "छोटी बहन"
+  },
+  "life.family_traits.ro_0905_a1": {
+   "ar": "ابن وحيد",
+   "en": "only son",
+   "hi": "इकलौता बेटा"
+  },
+  "life.family_traits.ro_0906_a1": {
+   "ar": "ابنة صغيرة",
+   "en": "little daughter",
+   "hi": "छोटी बेटी"
+  },
+  "life.family_traits.ro_0907_a1": {
+   "ar": "جد جيد",
+   "en": "good grandfather",
+   "hi": "अच्छा दादा"
+  },
+  "life.family_traits.ro_0908_a1": {
+   "ar": "جدة لطيفة",
+   "en": "cute grandmother",
+   "hi": "प्यारी दादी"
+  },
+  "life.family_traits.ro_0909_a1": {
+   "ar": "طفل صغير",
+   "en": "small child",
+   "hi": "छोटा बच्चा"
+  },
+  "life.family_traits.ro_0910_a1": {
+   "ar": "صديق قريب",
+   "en": "close friend",
+   "hi": "करीबी दोस्त"
+  },
+  "life.family_traits.ro_0973_a2": {
+   "ar": "عم في العائلة",
+   "en": "uncle in family",
+   "hi": "परिवार में चाचा"
+  },
+  "life.family_traits.ro_0974_a2": {
+   "ar": "عمة في العائلة",
+   "en": "aunt in family",
+   "hi": "परिवार में चाची"
+  },
+  "life.family_traits.ro_0976_a2": {
+   "ar": "جار قريب",
+   "en": "close neighbor",
+   "hi": "करीबी पड़ोसी"
+  },
+  "life.family_traits.ro_0977_a2": {
+   "ar": "سعيد جدا",
+   "en": "very happy",
+   "hi": "बहुत खुश"
+  },
+  "life.family_traits.ro_0978_a2": {
+   "ar": "رجل طيب",
+   "en": "kind man",
+   "hi": "दयालु आदमी"
+  },
+  "life.family_traits.ro_0979_a2": {
+   "ar": "ذكي جدا",
+   "en": "very intelligent",
+   "hi": "बहुत बुद्धिमान"
+  },
+  "life.family_traits.ro_0980_a2": {
+   "ar": "مجتهد جدا",
+   "en": "very diligent",
+   "hi": "बहुत मेहनती"
+  },
+  "life.family_traits.ro_0981_a2": {
+   "ar": "حفيد صغير",
+   "en": "little grandson",
+   "hi": "छोटा पोता"
+  },
+  "life.family_traits.ro_0982_a2": {
+   "ar": "محسن",
+   "en": "benefactor",
+   "hi": "उपकारक"
+  },
+  "life.family_traits.ro_1040_b1": {
+   "ar": "صادق تماما",
+   "en": "fully honest",
+   "hi": "पूरी तरह ईमानदार"
+  },
+  "life.family_traits.ro_1041_b1": {
+   "ar": "صبور جدا",
+   "en": "very patient",
+   "hi": "बहुत धैर्यवान"
+  },
+  "life.family_traits.ro_1042_b1": {
+   "ar": "جداً مجتهد",
+   "en": "very diligent",
+   "hi": "बहुत मेहनती"
+  },
+  "life.family_traits.ro_1043_b1": {
+   "ar": "جداً متواضع",
+   "en": "very modest",
+   "hi": "बहुत विनम्र"
+  },
+  "life.family_traits.ro_1044_b1": {
+   "ar": "جداً شجاع",
+   "en": "very brave",
+   "hi": "बहुत बहादुर"
+  },
+  "life.family_traits.ro_1046_b1": {
+   "ar": "جداً ودود",
+   "en": "very friendly",
+   "hi": "बहुत दोस्ताना"
+  },
+  "life.family_traits.ro_1047_b1": {
+   "ar": "جداً مسؤول",
+   "en": "very responsible",
+   "hi": "बहुत जिम्मेदार"
+  },
+  "life.family_traits.ro_1048_b1": {
+   "ar": "جداً متعاون",
+   "en": "very cooperative",
+   "hi": "बहुत सहयोगी"
+  },
+  "life.family_traits.ro_1776_a1": {
+   "ar": "عائلة كبيرة سعيدة",
+   "en": "big happy family",
+   "hi": "बड़ा खुश परिवार"
+  },
+  "life.family_traits.ro_1777_a1": {
+   "ar": "صديق جيد مخلص",
+   "en": "good loyal friend",
+   "hi": "अच्छा वफादार दोस्त"
+  },
+  "life.family_traits.ro_1849_a2": {
+   "ar": "جار جيد لطيف",
+   "en": "good kind neighbor",
+   "hi": "अच्छा दयालु पड़ोसी"
+  },
+  "life.food_drink.ro_0194_a1": {
+   "ar": "ماء",
+   "en": "water",
+   "hi": "पानी"
+  },
+  "life.food_drink.ro_0195_a1": {
+   "ar": "خبز",
+   "en": "bread",
+   "hi": "रोटी"
+  },
+  "life.food_drink.ro_0196_a1": {
+   "ar": "حليب",
+   "en": "milk",
+   "hi": "दूध"
+  },
+  "life.food_drink.ro_0197_a1": {
+   "ar": "جبن",
+   "en": "cheese",
+   "hi": "पनीर"
+  },
+  "life.food_drink.ro_0198_a1": {
+   "ar": "بيضة",
+   "en": "egg",
+   "hi": "अंडा"
+  },
+  "life.food_drink.ro_0199_a1": {
+   "ar": "شاي",
+   "en": "tea",
+   "hi": "चाय"
+  },
+  "life.food_drink.ro_0200_a1": {
+   "ar": "قهوة",
+   "en": "coffee",
+   "hi": "कॉफी"
+  },
+  "life.food_drink.ro_0201_a1": {
+   "ar": "لحم",
+   "en": "meat",
+   "hi": "मांस"
+  },
+  "life.food_drink.ro_0202_a1": {
+   "ar": "دجاج",
+   "en": "chicken",
+   "hi": "मुर्गी"
+  },
+  "life.food_drink.ro_0203_a1": {
+   "ar": "سمك",
+   "en": "fish",
+   "hi": "मछली"
+  },
+  "life.food_drink.ro_0204_a1": {
+   "ar": "حساء",
+   "en": "soup",
+   "hi": "सूप"
+  },
+  "life.food_drink.ro_0259_a2": {
+   "ar": "زبدة",
+   "en": "butter",
+   "hi": "मक्खन"
+  },
+  "life.food_drink.ro_0260_a2": {
+   "ar": "زبادي",
+   "en": "yogurt",
+   "hi": "दही"
+  },
+  "life.food_drink.ro_0261_a2": {
+   "ar": "عسل",
+   "en": "honey",
+   "hi": "शहद"
+  },
+  "life.food_drink.ro_0262_a2": {
+   "ar": "مربى",
+   "en": "jam",
+   "hi": "जैम"
+  },
+  "life.food_drink.ro_0263_a2": {
+   "ar": "زيتون",
+   "en": "olive",
+   "hi": "जैतून"
+  },
+  "life.food_drink.ro_0264_a2": {
+   "ar": "سلطة",
+   "en": "salad",
+   "hi": "सलाद"
+  },
+  "life.food_drink.ro_0265_a2": {
+   "ar": "معكرونة",
+   "en": "pasta",
+   "hi": "पास्ता"
+  },
+  "life.food_drink.ro_0266_a2": {
+   "ar": "عصير فواكه",
+   "en": "fruit juice",
+   "hi": "फल का रस"
+  },
+  "life.food_drink.ro_0267_a2": {
+   "ar": "فطور",
+   "en": "breakfast",
+   "hi": "नाश्ता"
+  },
+  "life.food_drink.ro_0268_a2": {
+   "ar": "عشاء",
+   "en": "dinner",
+   "hi": "रात का खाना"
+  },
+  "life.food_drink.ro_0318_b1": {
+   "ar": "غداء",
+   "en": "lunch",
+   "hi": "दोपहर का खाना"
+  },
+  "life.food_drink.ro_0319_b1": {
+   "ar": "رقائق شوفان",
+   "en": "oat flakes",
+   "hi": "जई के फ्लेक्स"
+  },
+  "life.food_drink.ro_0320_b1": {
+   "ar": "ساندويتش",
+   "en": "sandwich",
+   "hi": "सैंडविच"
+  },
+  "life.food_drink.ro_0321_b1": {
+   "ar": "كيك",
+   "en": "cake",
+   "hi": "केक"
+  },
+  "life.food_drink.ro_0322_b1": {
+   "ar": "بسكويت",
+   "en": "biscuit",
+   "hi": "बिस्कुट"
+  },
+  "life.food_drink.ro_0323_b1": {
+   "ar": "آيس كريم",
+   "en": "ice cream",
+   "hi": "आइसक्रीम"
+  },
+  "life.food_drink.ro_0324_b1": {
+   "ar": "شوكولاتة",
+   "en": "chocolate",
+   "hi": "चॉकलेट"
+  },
+  "life.food_drink.ro_0325_b1": {
+   "ar": "زيت زيتون",
+   "en": "olive oil",
+   "hi": "जैतून का तेल"
+  },
+  "life.food_drink.ro_0326_b1": {
+   "ar": "لذيذ",
+   "en": "tasty",
+   "hi": "स्वादिष्ट"
+  },
+  "life.food_drink.ro_0848_a1": {
+   "ar": "ماء معدني",
+   "en": "mineral water",
+   "hi": "खनिज पानी"
+  },
+  "life.food_drink.ro_0849_a1": {
+   "ar": "خبز طازج",
+   "en": "fresh bread",
+   "hi": "ताज़ी रोटी"
+  },
+  "life.food_drink.ro_0850_a1": {
+   "ar": "حليب كامل",
+   "en": "whole milk",
+   "hi": "पूरा दूध"
+  },
+  "life.food_drink.ro_0851_a1": {
+   "ar": "جبن طري",
+   "en": "soft cheese",
+   "hi": "नरम पनीर"
+  },
+  "life.food_drink.ro_0852_a1": {
+   "ar": "بيضة مسلوقة",
+   "en": "boiled egg",
+   "hi": "उबला अंडा"
+  },
+  "life.food_drink.ro_0853_a1": {
+   "ar": "شاي ساخن",
+   "en": "hot tea",
+   "hi": "गरम चाय"
+  },
+  "life.food_drink.ro_0854_a1": {
+   "ar": "قهوة سوداء",
+   "en": "black coffee",
+   "hi": "काली कॉफी"
+  },
+  "life.food_drink.ro_0855_a1": {
+   "ar": "لحم مشوي",
+   "en": "grilled meat",
+   "hi": "ग्रिल किया मांस"
+  },
+  "life.food_drink.ro_0856_a1": {
+   "ar": "صدر دجاج",
+   "en": "chicken breast",
+   "hi": "मुर्गी का सीना"
+  },
+  "life.food_drink.ro_0857_a1": {
+   "ar": "سمك طازج",
+   "en": "fresh fish",
+   "hi": "ताज़ी मछली"
+  },
+  "life.food_drink.ro_0858_a1": {
+   "ar": "حساء ساخن",
+   "en": "hot soup",
+   "hi": "गरम सूप"
+  },
+  "life.food_drink.ro_0925_a2": {
+   "ar": "زبدة طبيعية",
+   "en": "natural butter",
+   "hi": "प्राकृतिक मक्खन"
+  },
+  "life.food_drink.ro_0926_a2": {
+   "ar": "زبادي طبيعي",
+   "en": "natural yogurt",
+   "hi": "प्राकृतिक दही"
+  },
+  "life.food_drink.ro_0927_a2": {
+   "ar": "عسل زهور",
+   "en": "flower honey",
+   "hi": "फूलों का शहद"
+  },
+  "life.food_drink.ro_0928_a2": {
+   "ar": "مربى فواكه",
+   "en": "fruit jam",
+   "hi": "फलों का जैम"
+  },
+  "life.food_drink.ro_0929_a2": {
+   "ar": "زيتون أسود",
+   "en": "black olives",
+   "hi": "काले जैतून"
+  },
+  "life.food_drink.ro_0930_a2": {
+   "ar": "سلطة خضار",
+   "en": "vegetable salad",
+   "hi": "सब्जी सलाद"
+  },
+  "life.food_drink.ro_0931_a2": {
+   "ar": "معكرونة مسلوقة",
+   "en": "boiled pasta",
+   "hi": "उबली पास्ता"
+  },
+  "life.food_drink.ro_0932_a2": {
+   "ar": "عصير برتقال",
+   "en": "orange juice",
+   "hi": "संतरे का रस"
+  },
+  "life.food_drink.ro_0933_a2": {
+   "ar": "فطور صباحي",
+   "en": "morning breakfast",
+   "hi": "सुबह का नाश्ता"
   }
  },
  "items": {
