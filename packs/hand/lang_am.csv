@@ -1,0 +1,1812 @@
+branch,en,am
+home.furniture,chair,ወንበር
+home.furniture,table,ጠረጴዛ
+home.furniture,sofa,ሶፋ
+home.furniture,bed,አልጋ
+home.furniture,wardrobe,ቁምሳጥን
+home.furniture,bookshelf,የመጻሕፍት መደርደሪያ
+home.furniture,desk,የጽሕፈት ጠረጴዛ
+home.furniture,drawer,መሳቢያ
+home.furniture,stool,ትንሽ ወንበር
+home.furniture,armchair,የእጅ መደገፊያ ወንበር
+home.furniture,cabinet,ካቢኔ
+home.furniture,shelf,መደርደሪያ
+home.furniture,dining table,የምግብ ጠረጴዛ
+home.furniture,coffee table,የቡና ጠረጴዛ
+home.furniture,mirror,መስተዋት
+home.furniture,carpet,ምንጣፍ
+home.furniture,curtain,መጋረጃ
+home.furniture,cushion,የወንበር ትራስ
+home.furniture,bench,አግዳሚ ወንበር
+home.furniture,cupboard,የወጥ ቤት ቁምሳጥን
+home.furniture,crib,የሕፃን አልጋ
+home.furniture,hanger,ማንጠልጠያ
+home.furniture,shoe rack,የጫማ መደርደሪያ
+home.furniture,nightstand,የአልጋ ጎን ጠረጴዛ
+home.house_rooms,living room,ሳሎን
+home.house_rooms,bedroom,መኝታ ቤት
+home.house_rooms,kitchen,ወጥ ቤት
+home.house_rooms,bathroom,መታጠቢያ ቤት
+home.house_rooms,toilet,መጸዳጃ ቤት
+home.house_rooms,hall,አዳራሽ
+home.house_rooms,balcony,በረንዳ
+home.house_rooms,garage,ጋራዥ
+home.house_rooms,attic,ሰገነት
+home.house_rooms,basement,ምድር ቤት
+home.house_rooms,roof,ጣሪያ
+home.house_rooms,corridor,ኮሪደር
+home.house_rooms,staircase,ደረጃ
+home.house_rooms,yard,ግቢ
+home.house_rooms,garden,የአትክልት ቦታ
+home.house_rooms,guest room,የእንግዳ ክፍል
+home.house_rooms,study room,የጥናት ክፍል
+home.house_rooms,storeroom,ማከማቻ
+home.house_rooms,laundry room,የልብስ ማጠቢያ ክፍል
+home.house_rooms,entrance,መግቢያ
+home.house_rooms,ceiling,የክፍል ጣሪያ
+home.house_rooms,floor,ወለል
+home.house_rooms,wall,ግድግዳ
+home.house_rooms,window sill,የመስኮት ጠርዝ
+home.tools_repair,hammer,መዶሻ
+home.tools_repair,screwdriver,ዊንዳይቨር
+home.tools_repair,wrench,የጥምዝ ቁልፍ
+home.tools_repair,pliers,መቆንጠጫ
+home.tools_repair,saw,መጋዝ
+home.tools_repair,drill,መሰርሰሪያ
+home.tools_repair,nail,ሚስማር
+home.tools_repair,screw,ብሎን
+home.tools_repair,bolt,ቦልት
+home.tools_repair,nut,ኖት
+home.tools_repair,ladder,መሰላል
+home.tools_repair,toolbox,የመሣሪያ ሳጥን
+home.tools_repair,tape measure,የመለኪያ ቴፕ
+home.tools_repair,glue,ሙጫ
+home.tools_repair,paintbrush,የቀለም ብሩሽ
+home.tools_repair,sandpaper,የአሸዋ ወረቀት
+home.tools_repair,spirit level,
+home.tools_repair,flashlight,የባትሪ መብራት
+home.tools_repair,extension cord,ማራዘሚያ ገመድ
+home.tools_repair,spanner,
+home.tools_repair,chisel,
+home.tools_repair,shovel,አካፋ
+home.tools_repair,rope,ገመድ
+home.tools_repair,repair,ጥገና
+home.electronics,television,ቴሌቪዥን
+home.electronics,remote control,የርቀት መቆጣጠሪያ
+home.electronics,computer,ኮምፒውተር
+home.electronics,laptop,ላፕቶፕ
+home.electronics,tablet,ታብሌት
+home.electronics,mobile phone,ሞባይል ስልክ
+home.electronics,charger,ቻርጀር
+home.electronics,battery,ባትሪ
+home.electronics,headset,የጆሮ ማዳመጫ
+home.electronics,keyboard,ኪቦርድ
+home.electronics,computer mouse,ማውስ
+home.electronics,monitor,ሞኒተር
+home.electronics,printer,አታሚ
+home.electronics,camera,ካሜራ
+home.electronics,router,ራውተር
+home.electronics,cable,ኬብል
+home.electronics,plug,መሰኪያ
+home.electronics,socket,ሶኬት
+home.electronics,switch,ማብሪያ
+home.electronics,power bank,ፓወር ባንክ
+home.electronics,speaker,ድምጽ ማጉያ
+home.electronics,display,ማሳያ
+home.electronics,flash drive,ፍላሽ ዲስክ
+home.electronics,smart watch,ዘመናዊ ሰዓት
+home.bedding_laundry,pillow,ትራስ
+home.bedding_laundry,blanket,ብርድ ልብስ
+home.bedding_laundry,bed sheet,የአልጋ ልብስ
+home.bedding_laundry,mattress,ፍራሽ
+home.bedding_laundry,quilt,
+home.bedding_laundry,pillowcase,የትራስ ልብስ
+home.bedding_laundry,duvet,
+home.bedding_laundry,detergent,የልብስ ሳሙና
+home.bedding_laundry,washing machine,የልብስ ማጠቢያ ማሽን
+home.bedding_laundry,clothesline,የልብስ ማስጫ ገመድ
+home.bedding_laundry,clothes peg,የልብስ መቆንጠጫ
+home.bedding_laundry,iron,ብረት
+home.bedding_laundry,ironing board,የብረት ማድረጊያ ጠረጴዛ
+home.bedding_laundry,laundry basket,የልብስ ቅርጫት
+home.bedding_laundry,fabric softener,
+home.bedding_laundry,stain,ነጠብጣብ
+home.bedding_laundry,dryer,ማድረቂያ
+home.bedding_laundry,folded clothes,የታጠፈ ልብስ
+home.bedding_laundry,bed cover,የአልጋ ሽፋን
+home.bedding_laundry,prayer mat,የጸሎት ምንጣፍ
+home.cooking_tools,pot,ድስት
+home.cooking_tools,pan,መጋገሪያ ድስት
+home.cooking_tools,frying pan,መጥበሻ
+home.cooking_tools,kettle,ማንቆርቆሪያ
+home.cooking_tools,ladle,ጭልፋ
+home.cooking_tools,spatula,ማገላበጫ
+home.cooking_tools,whisk,መምቻ
+home.cooking_tools,grater,መፈጫ
+home.cooking_tools,colander,ማጣሪያ
+home.cooking_tools,cutting board,መቁረጫ ሳንቃ
+home.cooking_tools,rolling pin,የሊጥ መዳመቂያ
+home.cooking_tools,measuring cup,የመለኪያ ኩባያ
+home.cooking_tools,pressure cooker,ፕሬሸር ኩከር
+home.cooking_tools,teapot,የሻይ ማንቆርቆሪያ
+home.cooking_tools,tongs,መቆንጠጫ
+home.cooking_tools,peeler,መላጫ
+home.cooking_tools,baking tray,መጋገሪያ ሳህን
+home.cooking_tools,lid,ክዳን
+home.cooking_tools,mortar and pestle,ሙቀጫ
+home.cooking_tools,oven mitt,
+home.cooking_tools,blender,ብሌንደር
+home.cooking_tools,strainer,
+home.cooking_tools,apron,ሽርጥ
+home.doors_windows,door,በር
+home.doors_windows,window,መስኮት
+home.doors_windows,handle,እጀታ
+home.doors_windows,lock,መቆለፊያ
+home.doors_windows,key,ቁልፍ
+home.doors_windows,doorbell,የበር ደወል
+home.doors_windows,hinge,ማጠፊያ
+home.doors_windows,gate,የግቢ በር
+home.doors_windows,glass,ብርጭቆ
+home.doors_windows,curtain rod,የመጋረጃ ዘንግ
+home.doors_windows,shutter,የመስኮት መዝጊያ
+home.doors_windows,doorway,የበር መግቢያ
+home.doors_windows,frame,ፍሬም
+home.doors_windows,screen door,
+home.doors_windows,blinds,
+home.doors_windows,peephole,የበር ቀዳዳ
+home.doors_windows,latch,መቀርቀሪያ
+home.doors_windows,knock,ማንኳኳት
+home.decor_light,lamp,የጠረጴዛ መብራት
+home.decor_light,light bulb,አምፑል
+home.decor_light,chandelier,ሻንዲሊየር
+home.decor_light,candle,ሻማ
+home.decor_light,vase,የአበባ ማስቀመጫ
+home.decor_light,picture frame,የፎቶ ፍሬም
+home.decor_light,painting,ሥዕል
+home.decor_light,wallpaper,የግድግዳ ወረቀት
+home.decor_light,clock,የግድግዳ ሰዓት
+home.decor_light,rug,ትንሽ ምንጣፍ
+home.decor_light,flower pot,የአበባ ማሰሮ
+home.decor_light,night light,የሌሊት መብራት
+home.decor_light,lantern,ፋኖስ
+home.decor_light,shade,የመብራት ሽፋን
+home.decor_light,ornament,ጌጥ
+home.decor_light,sunlight,የፀሐይ ብርሃን
+home.decor_light,shadow,ጥላ
+home.decor_light,bright,ብሩህ
+home.decor_light,dim,ደብዛዛ
+life.drinks,water,ውሃ
+life.drinks,juice,ጭማቂ
+life.drinks,tea,ሻይ
+life.drinks,coffee,ቡና
+life.drinks,milk,ወተት
+life.drinks,lemonade,የሎሚ ጭማቂ
+life.drinks,orange juice,የብርቱካን ጭማቂ
+life.drinks,apple juice,የፖም ጭማቂ
+life.drinks,mineral water,የማዕድን ውሃ
+life.drinks,sparkling water,የጋዝ ውሃ
+life.drinks,soda,ለስላሳ መጠጥ
+life.drinks,smoothie,
+life.drinks,milkshake,ሚልክሼክ
+life.drinks,green tea,አረንጓዴ ሻይ
+life.drinks,mint tea,የናና ሻይ
+life.drinks,hot chocolate,ትኩስ ቸኮሌት
+life.drinks,buttermilk,
+life.drinks,yogurt drink,
+life.drinks,coconut water,የኮኮናት ውሃ
+life.drinks,pomegranate juice,የሮማን ጭማቂ
+life.drinks,carrot juice,የካሮት ጭማቂ
+life.drinks,ice,በረዶ
+life.drinks,cold drink,ቀዝቃዛ መጠጥ
+life.drinks,hot drink,ትኩስ መጠጥ
+life.drinks,thirsty,የተጠማ
+life.dairy_bakery,bread,ዳቦ
+life.dairy_bakery,butter,ቅቤ
+life.dairy_bakery,cheese,አይብ
+life.dairy_bakery,yogurt,እርጎ
+life.dairy_bakery,cream,ክሬም
+life.dairy_bakery,cake,ኬክ
+life.dairy_bakery,biscuit,ብስኩት
+life.dairy_bakery,toast,ቶስት
+life.dairy_bakery,bun,ቡን
+life.dairy_bakery,croissant,ክሩዋሰን
+life.dairy_bakery,flour,ዱቄት
+life.dairy_bakery,dough,ሊጥ
+life.dairy_bakery,bakery,ዳቦ ቤት
+life.dairy_bakery,pie,ፓይ
+life.dairy_bakery,muffin,ማፊን
+life.dairy_bakery,baguette,ባጉዌት
+life.dairy_bakery,flatbread,እንጀራ
+life.dairy_bakery,fresh cheese,ትኩስ አይብ
+life.dairy_bakery,ghee,ንጹሕ ቅቤ
+life.dairy_bakery,cream cheese,ክሬም አይብ
+life.dairy_bakery,sliced bread,የተቆራረጠ ዳቦ
+life.dairy_bakery,whole wheat bread,የሙሉ ስንዴ ዳቦ
+life.dairy_bakery,egg,እንቁላል
+life.dairy_bakery,baked,የተጋገረ
+life.meat_fish,chicken,ዶሮ
+life.meat_fish,beef,የበሬ ሥጋ
+life.meat_fish,lamb,የበግ ጠቦት ሥጋ
+life.meat_fish,mutton,የበግ ሥጋ
+life.meat_fish,fish,ዓሣ
+life.meat_fish,shrimp,ሽሪምፕ
+life.meat_fish,tuna,ቱና
+life.meat_fish,salmon,ሳልሞን
+life.meat_fish,minced meat,የተፈጨ ሥጋ
+life.meat_fish,meatball,
+life.meat_fish,kebab,ኬባብ
+life.meat_fish,grilled chicken,የተጠበሰ ዶሮ
+life.meat_fish,roast,ጥብስ
+life.meat_fish,steak,ስቴክ
+life.meat_fish,liver,ጉበት
+life.meat_fish,turkey,ቱርክ ዶሮ
+life.meat_fish,sardine,ሰርዲን
+life.meat_fish,crab,ሸርጣን
+life.meat_fish,fish fillet,የዓሣ ሥጋ
+life.meat_fish,bone broth,የአጥንት ሾርባ
+life.meat_fish,halal meat,ሐላል ሥጋ
+life.meat_fish,fresh fish,ትኩስ ዓሣ
+life.meat_fish,frozen meat,የበረደ ሥጋ
+life.meat_fish,butcher,ሥጋ ሻጭ
+life.sweets_snacks,chocolate,ቸኮሌት
+life.sweets_snacks,candy,ከረሜላ
+life.sweets_snacks,ice cream,አይስክሬም
+life.sweets_snacks,cookie,ኩኪስ
+life.sweets_snacks,chips,ቺፕስ
+life.sweets_snacks,popcorn,ፈንዲሻ
+life.sweets_snacks,nuts,ፍሬዎች
+life.sweets_snacks,almond,ሎዝ
+life.sweets_snacks,peanut,ኦቾሎኒ
+life.sweets_snacks,cashew,ካሹ
+life.sweets_snacks,raisin,ዘቢብ
+life.sweets_snacks,dates,ተምር
+life.sweets_snacks,honey,ማር
+life.sweets_snacks,jam,ጃም
+life.sweets_snacks,pudding,ፑዲንግ
+life.sweets_snacks,sweet,ጣፋጭ ነገር
+life.sweets_snacks,baklava,ባቅላቫ
+life.sweets_snacks,donut,ዶናት
+life.sweets_snacks,dried fruit,የደረቀ ፍራፍሬ
+life.sweets_snacks,granola,
+life.sweets_snacks,pancake,ፓንኬክ
+life.sweets_snacks,snack,መክሰስ
+life.sweets_snacks,sugar,ስኳር
+life.sweets_snacks,sweetness,ጣፋጭነት
+life.sweets_snacks,dessert,ጣፋጭ ምግብ
+life.cooking_methods,boil,ማፍላት
+life.cooking_methods,fry,መጥበስ
+life.cooking_methods,bake,መጋገር
+life.cooking_methods,grill,በከሰል መጥበስ
+life.cooking_methods,steam,በእንፋሎት ማብሰል
+life.cooking_methods,roast,መቁላት
+life.cooking_methods,stir,ማማሰል
+life.cooking_methods,chop,መክተፍ
+life.cooking_methods,slice,መሸንሸን
+life.cooking_methods,peel,መላጥ
+life.cooking_methods,mix,መቀላቀል
+life.cooking_methods,knead,መቦካከር
+life.cooking_methods,pour,ማፍሰስ
+life.cooking_methods,season,ማጣፈጥ
+life.cooking_methods,wash vegetables,አትክልት ማጠብ
+life.cooking_methods,cook,ማብሰል
+life.cooking_methods,heat,ማሞቅ
+life.cooking_methods,cool down,ማቀዝቀዝ
+life.cooking_methods,taste,መቅመስ
+life.cooking_methods,serve,ማቅረብ
+life.cooking_methods,stew,ወጥ መሥራት
+life.cooking_methods,sprinkle,መርጨት
+life.cooking_methods,cut into cubes,በኩብ መቁረጥ
+life.cooking_methods,cooked,የበሰለ
+life.restaurant,restaurant,ምግብ ቤት
+life.restaurant,menu,የምግብ ዝርዝር
+life.restaurant,waiter,አስተናጋጅ
+life.restaurant,bill,ሒሳብ
+life.restaurant,table for two,ለሁለት ጠረጴዛ
+life.restaurant,order,ትዕዛዝ
+life.restaurant,breakfast,ቁርስ
+life.restaurant,lunch,ምሳ
+life.restaurant,dinner,እራት
+life.restaurant,starter,ማስጀመሪያ ምግብ
+life.restaurant,main course,ዋና ምግብ
+life.restaurant,tip,ጉርሻ
+life.restaurant,napkin,ናፕኪን
+life.restaurant,plate,ሳህን
+life.restaurant,fork,ሹካ
+life.restaurant,spoon,ማንኪያ
+life.restaurant,knife,ቢላዋ
+life.restaurant,cup,ኩባያ
+life.restaurant,bowl,ጎድጓዳ ሳህን
+life.restaurant,reservation,ቦታ ማስያዝ
+life.restaurant,delicious,የሚጣፍጥ
+life.restaurant,hungry,የተራበ
+life.restaurant,full,የጠገበ
+life.restaurant,takeaway,ይዞ መሄጃ
+life.restaurant,chef,ሼፍ
+life.personal_care,soap,ሳሙና
+life.personal_care,shampoo,ሻምፑ
+life.personal_care,toothbrush,የጥርስ ብሩሽ
+life.personal_care,toothpaste,የጥርስ ሳሙና
+life.personal_care,towel,ፎጣ
+life.personal_care,comb,ማበጠሪያ
+life.personal_care,razor,ምላጭ
+life.personal_care,perfume,ሽቶ
+life.personal_care,lotion,ሎሽን
+life.personal_care,sunscreen,የፀሐይ መከላከያ
+life.personal_care,nail clipper,የጥፍር መቁረጫ
+life.personal_care,tissue,ሶፍት
+life.personal_care,deodorant,ዲኦድራንት
+life.personal_care,hair oil,የፀጉር ዘይት
+life.personal_care,cotton,ጥጥ
+life.personal_care,mouthwash,የአፍ መጉመጥመጫ
+life.personal_care,miswak,
+life.personal_care,face wash,የፊት መታጠቢያ
+life.personal_care,hand wash,የእጅ መታጠቢያ
+life.personal_care,bath,መታጠብ
+life.personal_care,haircut,ፀጉር መቁረጥ
+life.personal_care,beard,ጢም
+life.personal_care,clean hands,ንጹሕ እጆች
+life.personal_care,hygiene,ንጽህና
+life.personal_care,mirror,መስተዋት
+life.medical,medicine,መድኃኒት
+life.medical,tablet,ኪኒን
+life.medical,syrup,ሽሮፕ
+life.medical,injection,መርፌ
+life.medical,bandage,ማሰሪያ
+life.medical,thermometer,ቴርሞሜትር
+life.medical,fever,ትኩሳት
+life.medical,cough,ሳል
+life.medical,cold,ጉንፋን
+life.medical,headache,ራስ ምታት
+life.medical,stomachache,የሆድ ሕመም
+life.medical,toothache,የጥርስ ሕመም
+life.medical,pain,ሕመም
+life.medical,wound,ቁስል
+life.medical,first aid,የመጀመሪያ እርዳታ
+life.medical,ambulance,አምቡላንስ
+life.medical,pharmacy,ፋርማሲ
+life.medical,nurse,ነርስ
+life.medical,dentist,የጥርስ ሐኪም
+life.medical,patient,ታካሚ
+life.medical,prescription,ማዘዣ
+life.medical,surgery,ቀዶ ጥገና
+life.medical,recovery,ማገገም
+life.medical,healthy,ጤነኛ
+life.personality,kind,ደግ
+life.personality,honest,ሐቀኛ
+life.personality,brave,ጀግና
+life.personality,patient,ታጋሽ
+life.personality,polite,ጨዋ
+life.personality,generous,ቸር
+life.personality,funny,አስቂኝ
+life.personality,smart,ብልህ
+life.personality,shy,ዓይን አፋር
+life.personality,lazy,ሰነፍ
+life.personality,hardworking,ታታሪ
+life.personality,calm,ረጋ ያለ
+life.personality,curious,ጉጉ
+life.personality,careful,ጠንቃቃ
+life.personality,creative,ፈጠራ ያለው
+life.personality,modest,ትሑት
+life.personality,trustworthy,ታማኝ
+life.personality,friendly,ተግባቢ
+life.personality,determined,ቆራጥ
+life.personality,grateful,አመስጋኝ
+life.personality,stubborn,ግትር
+life.personality,responsible,ኃላፊነት የሚሰማው
+life.personality,selfish,ራስ ወዳድ
+life.personality,cheerful,ደስተኛ
+life.relationships,friend,ጓደኛ
+life.relationships,neighbor,ጎረቤት
+life.relationships,colleague,የሥራ ባልደረባ
+life.relationships,classmate,የክፍል ጓደኛ
+life.relationships,teacher,መምህር
+life.relationships,guest,እንግዳ
+life.relationships,host,ባለቤት
+life.relationships,relative,ዘመድ
+life.relationships,cousin,የአጎት ልጅ
+life.relationships,uncle,አጎት
+life.relationships,aunt,አክስት
+life.relationships,grandfather,አያት
+life.relationships,grandmother,ሴት አያት
+life.relationships,nephew,የወንድም ልጅ
+life.relationships,niece,የእህት ልጅ
+life.relationships,twin,መንታ
+life.relationships,husband,ባል
+life.relationships,wife,ሚስት
+life.relationships,in-laws,አማቾች
+life.relationships,stranger,ያልታወቀ ሰው
+life.relationships,community,ማኅበረሰብ
+life.relationships,trust,እምነት
+life.relationships,help,እርዳታ
+life.relationships,visit,ጉብኝት
+life.relationships,promise,ቃል ኪዳን
+life.shopping,shop,ሱቅ
+life.shopping,market,ገበያ
+life.shopping,supermarket,ሱፐርማርኬት
+life.shopping,price,ዋጋ
+life.shopping,discount,ቅናሽ
+life.shopping,cash,ጥሬ ገንዘብ
+life.shopping,credit card,የብድር ካርድ
+life.shopping,receipt,ደረሰኝ
+life.shopping,basket,ቅርጫት
+life.shopping,shopping cart,የገበያ ጋሪ
+life.shopping,cashier,ገንዘብ ተቀባይ
+life.shopping,customer,ደንበኛ
+life.shopping,seller,ሻጭ
+life.shopping,buy,መግዛት
+life.shopping,sell,መሸጥ
+life.shopping,pay,መክፈል
+life.shopping,change,ልዋጭ ገንዘብ
+life.shopping,expensive,ውድ
+life.shopping,cheap,ርካሽ
+life.shopping,size,መጠን
+life.shopping,fit,መመጠን
+life.shopping,bag,ቦርሳ
+life.shopping,shopping list,የግዢ ዝርዝር
+life.shopping,open,ክፍት
+life.shopping,closed,የተዘጋ
+life.hobbies,reading,ንባብ
+life.hobbies,drawing,ሥዕል መሳል
+life.hobbies,painting,ቀለም መቀባት
+life.hobbies,photography,ፎቶግራፍ
+life.hobbies,gardening,አትክልት ሥራ
+life.hobbies,cooking,ምግብ ማብሰል
+life.hobbies,fishing,ዓሣ ማጥመድ
+life.hobbies,hiking,የእግር ጉዞ
+life.hobbies,cycling,ብስክሌት መንዳት
+life.hobbies,swimming,መዋኘት
+life.hobbies,chess,ቼስ
+life.hobbies,puzzle,እንቆቅልሽ
+life.hobbies,collecting,መሰብሰብ
+life.hobbies,knitting,ሹራብ መሸመን
+life.hobbies,sewing,መስፋት
+life.hobbies,writing,መጻፍ
+life.hobbies,calligraphy,ጥሩ ጽሕፈት
+life.hobbies,travel,ጉዞ
+life.hobbies,camping,ካምፕ
+life.hobbies,football,እግር ኳስ
+life.hobbies,cricket,ክሪኬት
+life.hobbies,badminton,ባድሚንተን
+life.hobbies,volunteering,በጎ ፈቃደኝነት
+life.hobbies,learning,መማር
+life.kids_play,toy,መጫወቻ
+life.kids_play,ball,ኳስ
+life.kids_play,doll,አሻንጉሊት
+life.kids_play,puzzle piece,የእንቆቅልሽ ቁራጭ
+life.kids_play,building blocks,መገጣጠሚያ ብሎኮች
+life.kids_play,slide,ተንሸራታች
+life.kids_play,swing,ዥዋዥዌ
+life.kids_play,playground,የመጫወቻ ሜዳ
+life.kids_play,kite,ካይት
+life.kids_play,balloon,ፊኛ
+life.kids_play,crayon,የቀለም እርሳስ
+life.kids_play,coloring book,የቀለም መጽሐፍ
+life.kids_play,story,ታሪክ
+life.kids_play,hide and seek,ድብብቆሽ
+life.kids_play,jump rope,ገመድ ዝላይ
+life.kids_play,marbles,
+life.kids_play,toy car,የመጫወቻ መኪና
+life.kids_play,sandbox,የአሸዋ ሳጥን
+life.kids_play,bicycle,ብስክሌት
+life.kids_play,play,መጫወት
+life.kids_play,laugh,መሳቅ
+life.kids_play,race,ውድድር
+life.kids_play,game,ጨዋታ
+life.kids_play,team,ቡድን
+life.appearance,tall,ረጅም
+life.appearance,short,አጭር
+life.appearance,thin,ቀጭን
+life.appearance,strong,ጠንካራ
+life.appearance,young,ወጣት
+life.appearance,old,አረጋዊ
+life.appearance,beautiful,ቆንጆ
+life.appearance,handsome,መልከ መልካም
+life.appearance,neat,ሥርዓታማ
+life.appearance,black hair,ጥቁር ፀጉር
+life.appearance,long hair,ረጅም ፀጉር
+life.appearance,curly hair,ጥምዝ ፀጉር
+life.appearance,brown eyes,ቡናማ ዓይኖች
+life.appearance,smile,ፈገግታ
+life.appearance,glasses,መነጽር
+life.appearance,hat,ባርኔጣ
+life.appearance,scarf,ሻርፕ
+life.appearance,clean clothes,ንጹሕ ልብስ
+life.appearance,pale,የገረጣ
+life.appearance,tanned,የጠቆረ
+life.appearance,wrinkle,የፊት ጨማዳ
+life.appearance,face,ፊት
+life.appearance,height,ቁመት
+life.appearance,weight,ክብደት
+life.senses,sight,የማየት ስሜት
+life.senses,hearing,የመስማት ስሜት
+life.senses,smell,የማሽተት ስሜት
+life.senses,taste,የመቅመስ ስሜት
+life.senses,touch,የመዳሰስ ስሜት
+life.senses,see,ማየት
+life.senses,hear,መስማት
+life.senses,feel,መሰማት
+life.senses,loud noise,ከፍተኛ ድምፅ
+life.senses,silence,ዝምታ
+life.senses,sweet taste,ጣፋጭ ጣዕም
+life.senses,bitter,መራራ
+life.senses,salty,ጨዋማ
+life.senses,sour taste,ኮምጣጣ ጣዕም
+life.senses,soft,ለስላሳ
+life.senses,rough,ሻካራ
+life.senses,smooth,ልስልስ
+life.senses,hot,ሞቃት
+life.senses,cold,ቀዝቃዛ
+life.senses,fragrant,መዓዛ ያለው
+life.senses,bright light,ደማቅ ብርሃን
+life.senses,sound,ድምፅ
+life.senses,color,ቀለም
+life.senses,blurry,ደብዛዛ
+study.subjects,mathematics,ሒሳብ
+study.subjects,science,ሳይንስ
+study.subjects,physics,ፊዚክስ
+study.subjects,chemistry,ኬሚስትሪ
+study.subjects,biology,ባዮሎጂ
+study.subjects,history,ታሪክ
+study.subjects,geography,ጂኦግራፊ
+study.subjects,language,ቋንቋ
+study.subjects,literature,ሥነ ጽሑፍ
+study.subjects,grammar,ሰዋስው
+study.subjects,art,ሥነ ጥበብ
+study.subjects,physical education,የአካል ብቃት ትምህርት
+study.subjects,computer science,የኮምፒውተር ሳይንስ
+study.subjects,economics,ኢኮኖሚክስ
+study.subjects,philosophy,ፍልስፍና
+study.subjects,psychology,ሥነ ልቦና
+study.subjects,medicine,ሕክምና
+study.subjects,engineering,ምህንድስና
+study.subjects,law,ሕግ
+study.subjects,astronomy,የሥነ ፈለክ ጥናት
+study.subjects,handwriting,የእጅ ጽሕፈት
+study.subjects,reading,የንባብ ትምህርት
+study.subjects,spelling,ሆሄያት
+study.subjects,subject,የትምህርት ዓይነት
+study.math,number,ቁጥር
+study.math,addition,ማከል
+study.math,subtraction,መቀነስ
+study.math,multiplication,ማባዛት
+study.math,division,ማካፈል
+study.math,fraction,ክፍልፋይ
+study.math,decimal,አስርዮሽ
+study.math,percentage,መቶኛ
+study.math,equation,እኩልታ
+study.math,angle,አንግል
+study.math,triangle,ሦስት ማዕዘን
+study.math,square,ካሬ
+study.math,circle,ክብ
+study.math,rectangle,አራት ማዕዘን
+study.math,line,መስመር
+study.math,area,ስፋት
+study.math,perimeter,ዙሪያ
+study.math,volume,የይዘት መጠን
+study.math,average,አማካይ
+study.math,zero,ዜሮ
+study.math,even number,ጥንድ ቁጥር
+study.math,odd number,ነጠላ ቁጥር
+study.math,total,ድምር
+study.math,calculate,ማስላት
+study.science_lab,experiment,ሙከራ
+study.science_lab,microscope,ማይክሮስኮፕ
+study.science_lab,test tube,የሙከራ ቱቦ
+study.science_lab,beaker,ቢከር
+study.science_lab,magnet,ማግኔት
+study.science_lab,atom,አቶም
+study.science_lab,molecule,ሞለኪውል
+study.science_lab,energy,ኃይል
+study.science_lab,force,ጉልበት
+study.science_lab,gravity,ስበት
+study.science_lab,electricity,ኤሌክትሪክ
+study.science_lab,circuit,ሰርኩይት
+study.science_lab,temperature,የሙቀት መጠን
+study.science_lab,measurement,መለኪያ
+study.science_lab,scale,ሚዛን
+study.science_lab,result,ውጤት
+study.science_lab,hypothesis,መላምት
+study.science_lab,observation,ምልከታ
+study.science_lab,liquid,ፈሳሽ
+study.science_lab,solid,ጠጣር
+study.science_lab,gas,ጋዝ
+study.science_lab,oxygen,ኦክስጅን
+study.science_lab,cell,ሕዋስ
+study.science_lab,laboratory,ላቦራቶሪ
+study.computing,program,ፕሮግራም
+study.computing,software,ሶፍትዌር
+study.computing,hardware,ሃርድዌር
+study.computing,file,ፋይል
+study.computing,folder,አቃፊ
+study.computing,password,የይለፍ ቃል
+study.computing,internet,ኢንተርኔት
+study.computing,website,ድር ጣቢያ
+study.computing,email,ኢሜይል
+study.computing,download,ማውረድ
+study.computing,upload,መስቀል
+study.computing,search,መፈለግ
+study.computing,click,ጠቅ ማድረግ
+study.computing,data,መረጃ
+study.computing,code,ኮድ
+study.computing,application,መተግበሪያ
+study.computing,network,መረብ
+study.computing,virus,ቫይረስ
+study.computing,backup,ምትኬ
+study.computing,update,ማዘመን
+study.computing,account,መለያ
+study.computing,link,አገናኝ
+study.computing,save,ማስቀመጥ
+study.computing,delete,መሰረዝ
+study.phone_comm,phone call,የስልክ ጥሪ
+study.phone_comm,message,መልእክት
+study.phone_comm,text message,የጽሑፍ መልእክት
+study.phone_comm,contact,እውቂያ
+study.phone_comm,phone number,የስልክ ቁጥር
+study.phone_comm,signal,ምልክት
+study.phone_comm,voicemail,የድምፅ መልእክት
+study.phone_comm,video call,የቪዲዮ ጥሪ
+study.phone_comm,ring,መደወል
+study.phone_comm,answer the phone,ስልክ ማንሳት
+study.phone_comm,hang up,ስልክ መዝጋት
+study.phone_comm,busy line,ስልክ ተይዟል
+study.phone_comm,wrong number,የተሳሳተ ቁጥር
+study.phone_comm,speak slowly,ቀስ ብለው ይናገሩ
+study.phone_comm,repeat please,እባክዎ ይድገሙት
+study.phone_comm,call back,መልሶ መደወል
+study.phone_comm,leave a message,መልእክት መተው
+study.phone_comm,send,መላክ
+study.phone_comm,receive,መቀበል
+study.phone_comm,attachment,አባሪ
+study.phone_comm,reply,መልስ
+study.phone_comm,forward,ማስተላለፍ
+study.phone_comm,notification,ማሳወቂያ
+study.phone_comm,online,በመስመር ላይ
+study.adverbs,always,ሁልጊዜ
+study.adverbs,never,በፍጹም
+study.adverbs,sometimes,አንዳንድ ጊዜ
+study.adverbs,often,ብዙ ጊዜ
+study.adverbs,usually,አብዛኛውን ጊዜ
+study.adverbs,rarely,ጥቂት ጊዜ
+study.adverbs,now,አሁን
+study.adverbs,soon,በቅርቡ
+study.adverbs,already,ቀድሞ
+study.adverbs,yet,ገና
+study.adverbs,again,እንደገና
+study.adverbs,together,አብረው
+study.adverbs,quickly,በፍጥነት
+study.adverbs,slowly,ቀስ ብሎ
+study.adverbs,carefully,በጥንቃቄ
+study.adverbs,well,በደንብ
+study.adverbs,very,በጣም
+study.adverbs,too,ደግሞ
+study.adverbs,almost,ማለት ይቻላል
+study.adverbs,only,ብቻ
+study.adverbs,here,እዚህ
+study.adverbs,there,እዚያ
+study.adverbs,everywhere,በሁሉም ቦታ
+study.adverbs,today,ዛሬ
+study.adverbs,tomorrow,ነገ
+study.adverbs,yesterday,ትናንት
+study.prepositions,in,ውስጥ
+study.prepositions,on,ላይ
+study.prepositions,under,ስር
+study.prepositions,above,በላይ
+study.prepositions,between,መካከል
+study.prepositions,behind,ከኋላ
+study.prepositions,in front of,ፊት ለፊት
+study.prepositions,next to,ጎን
+study.prepositions,near,አቅራቢያ
+study.prepositions,inside,በውስጥ
+study.prepositions,outside,ውጭ
+study.prepositions,with,ጋር
+study.prepositions,without,ያለ
+study.prepositions,from,ከ
+study.prepositions,to,ወደ
+study.prepositions,for,ለ
+study.prepositions,about,ስለ
+study.prepositions,before,በፊት
+study.prepositions,after,በኋላ
+study.prepositions,during,ወቅት
+study.prepositions,until,እስከ
+study.prepositions,across,ማዶ
+study.prepositions,through,በኩል
+study.prepositions,towards,አቅጣጫ
+study.prepositions,around,ዙሪያ
+study.verbs_motion,go,መሄድ
+study.verbs_motion,come,መምጣት
+study.verbs_motion,walk,መራመድ
+study.verbs_motion,run,መሮጥ
+study.verbs_motion,jump,መዝለል
+study.verbs_motion,climb,መውጣት
+study.verbs_motion,enter,መግባት
+study.verbs_motion,leave,መልቀቅ
+study.verbs_motion,arrive,መድረስ
+study.verbs_motion,return,መመለስ
+study.verbs_motion,turn,መታጠፍ
+study.verbs_motion,stop,ማቆም
+study.verbs_motion,follow,መከተል
+study.verbs_motion,go across,መሻገር
+study.verbs_motion,fall,መውደቅ
+study.verbs_motion,rise,መነሳት
+study.verbs_motion,move,መንቀሳቀስ
+study.verbs_motion,travel,መጓዝ
+study.verbs_motion,fly,መብረር
+study.verbs_motion,swim,መዋኘት
+study.verbs_motion,ride,መጋለብ
+study.verbs_motion,drive,መንዳት
+study.verbs_motion,carry,መሸከም
+study.verbs_motion,push,መግፋት
+study.verbs_motion,pull,መሳብ
+study.verbs_mind,think,ማሰብ
+study.verbs_mind,know,ማወቅ
+study.verbs_mind,understand,መረዳት
+study.verbs_mind,remember,ማስታወስ
+study.verbs_mind,forget,መርሳት
+study.verbs_mind,believe,ማመን
+study.verbs_mind,decide,መወሰን
+study.verbs_mind,imagine,በአእምሮ መሳል
+study.verbs_mind,learn,መማር
+study.verbs_mind,wonder,መገረም
+study.verbs_mind,guess,መገመት
+study.verbs_mind,doubt,መጠራጠር
+study.verbs_mind,hope,ተስፋ ማድረግ
+study.verbs_mind,want,መፈለግ
+study.verbs_mind,need,መሻት
+study.verbs_mind,like,መውደድ
+study.verbs_mind,prefer,ማስቀደም
+study.verbs_mind,choose,መምረጥ
+study.verbs_mind,agree,መስማማት
+study.verbs_mind,disagree,አለመስማማት
+study.verbs_mind,focus,ማተኮር
+study.verbs_mind,notice,ማስተዋል
+study.verbs_mind,realize,መገንዘብ
+study.verbs_mind,consider,ማገናዘብ
+study.business,company,ኩባንያ
+study.business,manager,ሥራ አስኪያጅ
+study.business,employee,ሠራተኛ
+study.business,salary,ደመወዝ
+study.business,contract,ውል
+study.business,customer service,የደንበኞች አገልግሎት
+study.business,profit,ትርፍ
+study.business,price list,የዋጋ ዝርዝር
+study.business,invoice,ደረሰኝ
+study.business,meeting room,የስብሰባ ክፍል
+study.business,project,ፕሮጀክት
+study.business,deadline,የጊዜ ገደብ
+study.business,budget,በጀት
+study.business,client,ደንበኛ
+study.business,partner,አጋር
+study.business,market,ገበያ
+study.business,product,ምርት
+study.business,service,አገልግሎት
+study.business,report,ሪፖርት
+study.business,goal,ግብ
+study.business,team leader,የቡድን መሪ
+study.business,interview,ቃለ መጠይቅ
+study.business,resume,የሥራ ልምድ ማጠቃለያ
+study.business,trade,ንግድ
+study.documents,document,ሰነድ
+study.documents,form,ቅጽ
+study.documents,signature,ፊርማ
+study.documents,passport,ፓስፖርት
+study.documents,identity card,መታወቂያ
+study.documents,certificate,የምስክር ወረቀት
+study.documents,letter,ደብዳቤ
+study.documents,envelope,ፖስታ
+study.documents,stamp,ማኅተም
+study.documents,copy,ቅጂ
+study.documents,original,ኦሪጅናል
+study.documents,application form,የማመልከቻ ቅጽ
+study.documents,address,አድራሻ
+study.documents,year of birth,የትውልድ ዓመት
+study.documents,name,ስም
+study.documents,page,ገጽ
+study.documents,folder,ማህደር
+study.documents,paper,ወረቀት
+study.documents,pen,እስክሪብቶ
+study.documents,print,ማተም
+study.documents,scan,ስካን ማድረግ
+study.documents,fill in,መሙላት
+study.documents,sign,መፈረም
+study.documents,file,በፋይል ማስቀመጥ
+study.media_news,news,ዜና
+study.media_news,newspaper,ጋዜጣ
+study.media_news,magazine,መጽሔት
+study.media_news,radio,ሬዲዮ
+study.media_news,television channel,የቴሌቪዥን ጣቢያ
+study.media_news,headline,ርዕስ ዜና
+study.media_news,article,ጽሑፍ
+study.media_news,report,ዘገባ
+study.media_news,journalist,ጋዜጠኛ
+study.media_news,interview,ቃለ ምልልስ
+study.media_news,documentary,ዘጋቢ ፊልም
+study.media_news,weather forecast,የአየር ሁኔታ ትንበያ
+study.media_news,advertisement,ማስታወቂያ
+study.media_news,source,ምንጭ
+study.media_news,fact,እውነታ
+study.media_news,opinion,አስተያየት
+study.media_news,channel,ጣቢያ
+study.media_news,podcast,ፖድካስት
+study.media_news,video,ቪዲዮ
+study.media_news,photo,ፎቶ
+study.media_news,subscribe,መመዝገብ
+study.media_news,publish,ማሳተም
+study.media_news,read the news,ዜና ማንበብ
+study.media_news,watch,መመልከት
+study.media_news,broadcast,ስርጭት
+study.language_learning,word,ቃል
+study.language_learning,sentence,ዓረፍተ ነገር
+study.language_learning,letter,ፊደል
+study.language_learning,alphabet,ፊደላት
+study.language_learning,pronunciation,አጠራር
+study.language_learning,meaning,ትርጉም
+study.language_learning,translation,ትርጓሜ
+study.language_learning,dictionary,መዝገበ ቃላት
+study.language_learning,vocabulary,የቃላት ስብስብ
+study.language_learning,conversation,ውይይት
+study.language_learning,question,ጥያቄ
+study.language_learning,answer,መልስ
+study.language_learning,example,ምሳሌ
+study.language_learning,mistake,ስህተት
+study.language_learning,correct,ትክክል
+study.language_learning,practice,ልምምድ
+study.language_learning,lesson,ትምህርት
+study.language_learning,accent,ቅላጼ
+study.language_learning,native speaker,የቋንቋው ባለቤት
+study.language_learning,fluent,አቀላጣፊ
+study.language_learning,beginner,ጀማሪ
+study.language_learning,advanced,የላቀ
+study.language_learning,memorize,በቃል መያዝ
+study.language_learning,review,መከለስ
+study.exams_study,exam,ፈተና
+study.exams_study,test,ምዘና
+study.exams_study,grade,ውጤት
+study.exams_study,pass,ማለፍ
+study.exams_study,fail,መውደቅ
+study.exams_study,homework,የቤት ሥራ
+study.exams_study,notebook,ደብተር
+study.exams_study,textbook,የመማሪያ መጽሐፍ
+study.exams_study,timetable,የክፍል መርሐ ግብር
+study.exams_study,schedule,መርሐ ግብር
+study.exams_study,revision,ክለሳ
+study.exams_study,score,ነጥብ
+study.exams_study,diploma,ዲፕሎማ
+study.exams_study,degree,ዲግሪ
+study.exams_study,scholarship,ስኮላርሺፕ
+study.exams_study,semester,ሴሚስተር
+study.exams_study,lecture,ንግግር
+study.exams_study,library,ቤተ መጻሕፍት
+study.exams_study,student,ተማሪ
+study.exams_study,university,ዩኒቨርሲቲ
+study.exams_study,school,ትምህርት ቤት
+study.exams_study,research,ምርምር
+study.exams_study,knowledge,እውቀት
+study.exams_study,concentrate,ትኩረት መስጠት
+study.quantities,a lot,ብዙ
+study.quantities,a little,ትንሽ
+study.quantities,many,በርካታ
+study.quantities,few,ጥቂት
+study.quantities,some,አንዳንድ
+study.quantities,all,ሁሉም
+study.quantities,none,ምንም
+study.quantities,half,ግማሽ
+study.quantities,quarter,ሩብ
+study.quantities,double,እጥፍ
+study.quantities,pair,ጥንድ
+study.quantities,dozen,ደርዘን
+study.quantities,hundred,መቶ
+study.quantities,thousand,ሺህ
+study.quantities,million,ሚሊዮን
+study.quantities,kilogram,ኪሎግራም
+study.quantities,gram,ግራም
+study.quantities,liter,ሊትር
+study.quantities,meter,ሜትር
+study.quantities,kilometer,ኪሎሜትር
+study.quantities,centimeter,ሴንቲሜትር
+study.quantities,piece,ቁራጭ
+study.quantities,bunch,ዘለላ
+study.quantities,enough,በቂ
+study.quantities,more,የበለጠ
+study.quantities,less,ያነሰ
+study.calendar,day,ቀን
+study.calendar,week,ሳምንት
+study.calendar,month,ወር
+study.calendar,year,ዓመት
+study.calendar,Monday,ሰኞ
+study.calendar,Tuesday,ማክሰኞ
+study.calendar,Wednesday,ረቡዕ
+study.calendar,Thursday,ሐሙስ
+study.calendar,Friday,ዓርብ
+study.calendar,Saturday,ቅዳሜ
+study.calendar,Sunday,እሑድ
+study.calendar,weekend,ቅዳሜና እሑድ
+study.calendar,January,ጥር
+study.calendar,February,የካቲት
+study.calendar,March,መጋቢት
+study.calendar,April,ሚያዝያ
+study.calendar,May,ግንቦት
+study.calendar,June,ሰኔ
+study.calendar,July,ሐምሌ
+study.calendar,August,ነሐሴ
+study.calendar,September,መስከረም
+study.calendar,October,ጥቅምት
+study.calendar,November,ኅዳር
+study.calendar,December,ታኅሣሥ
+study.calendar,season,ወቅት
+study.calendar,spring,ጸደይ
+study.calendar,summer,በጋ
+study.calendar,autumn,መከር
+study.calendar,winter,ክረምት
+study.calendar,hour,ሰዓት
+study.calendar,minute,ደቂቃ
+study.calendar,second,ሰከንድ
+study.calendar,noon,ቀትር
+study.calendar,midnight,እኩለ ሌሊት
+study.calendar,calendar,የቀን መቁጠሪያ
+study.calendar,day of the month,የወሩ ቀን
+study.calendar,holiday,በዓል
+study.calendar,Ramadan,ረመዳን
+study.calendar,Eid,ኢድ
+world.geography,mountain,ተራራ
+world.geography,hill,ኮረብታ
+world.geography,valley,ሸለቆ
+world.geography,river,ወንዝ
+world.geography,lake,ሐይቅ
+world.geography,sea,ባሕር
+world.geography,ocean,ውቅያኖስ
+world.geography,island,ደሴት
+world.geography,desert,በረሃ
+world.geography,forest,ጫካ
+world.geography,plain,ሜዳ
+world.geography,plateau,አምባ
+world.geography,coast,የባሕር ዳርቻ
+world.geography,beach,የባሕር ዳር
+world.geography,waterfall,ፏፏቴ
+world.geography,volcano,እሳተ ገሞራ
+world.geography,cave,ዋሻ
+world.geography,map,ካርታ
+world.geography,continent,አህጉር
+world.geography,north,ሰሜን
+world.geography,south,ደቡብ
+world.geography,east,ምሥራቅ
+world.geography,west,ምዕራብ
+world.geography,globe,ሉል
+world.water_sea,wave,ሞገድ
+world.water_sea,tide,ማዕበል
+world.water_sea,salt water,ጨዋማ ውሃ
+world.water_sea,fresh water,ጣፋጭ ውሃ
+world.water_sea,spring,ምንጭ
+world.water_sea,well,ጉድጓድ
+world.water_sea,pond,ኩሬ
+world.water_sea,stream,ጅረት
+world.water_sea,rain,ዝናብ
+world.water_sea,flood,ጎርፍ
+world.water_sea,dam,ግድብ
+world.water_sea,bay,የባሕር ወሽመጥ
+world.water_sea,harbor,ወደብ
+world.water_sea,boat,ጀልባ
+world.water_sea,ship,መርከብ
+world.water_sea,sail,ሸራ
+world.water_sea,anchor,መልሕቅ
+world.water_sea,lighthouse,የመብራት ማማ
+world.water_sea,shell,ቅርፊት
+world.water_sea,coral,ኮራል
+world.water_sea,sand,አሸዋ
+world.water_sea,deep,ጥልቅ
+world.water_sea,shallow,ጥልቀት የሌለው
+world.water_sea,drop,ጠብታ
+world.countries,country,አገር
+world.countries,capital,ዋና ከተማ
+world.countries,flag,ባንዲራ
+world.countries,border,ድንበር
+world.countries,citizen,ዜጋ
+world.countries,nationality,ዜግነት
+world.countries,Saudi Arabia,ሳዑዲ አረቢያ
+world.countries,Egypt,ግብፅ
+world.countries,Jordan,ዮርዳኖስ
+world.countries,Syria,ሶሪያ
+world.countries,Iraq,ኢራቅ
+world.countries,Turkey,ቱርክ
+world.countries,Iran,ኢራን
+world.countries,India,ሕንድ
+world.countries,Pakistan,ፓኪስታን
+world.countries,Bangladesh,ባንግላዴሽ
+world.countries,China,ቻይና
+world.countries,Japan,ጃፓን
+world.countries,Indonesia,ኢንዶኔዥያ
+world.countries,Malaysia,ማሌዥያ
+world.countries,Russia,ሩሲያ
+world.countries,Germany,ጀርመን
+world.countries,France,ፈረንሳይ
+world.countries,Spain,ስፔን
+world.countries,Italy,ጣሊያን
+world.countries,United Kingdom,ዩናይትድ ኪንግደም
+world.countries,United States,አሜሪካ
+world.countries,Canada,ካናዳ
+world.countries,Brazil,ብራዚል
+world.countries,Nigeria,ናይጄሪያ
+world.countries,Morocco,ሞሮኮ
+world.countries,Australia,አውስትራሊያ
+world.plants_trees,tree,ዛፍ
+world.plants_trees,flower,አበባ
+world.plants_trees,rose,ጽጌረዳ
+world.plants_trees,grass,ሣር
+world.plants_trees,leaf,ቅጠል
+world.plants_trees,branch,ቅርንጫፍ
+world.plants_trees,root,ሥር
+world.plants_trees,seed,ዘር
+world.plants_trees,trunk,ግንድ
+world.plants_trees,bush,ቁጥቋጥ
+world.plants_trees,palm tree,የዘንባባ ዛፍ
+world.plants_trees,olive tree,የወይራ ዛፍ
+world.plants_trees,oak,
+world.plants_trees,pine,ጥድ
+world.plants_trees,bamboo,ቀርከሃ
+world.plants_trees,cactus,ቁልቋል
+world.plants_trees,moss,
+world.plants_trees,petal,የአበባ ቅጠል
+world.plants_trees,fruit tree,የፍራፍሬ ዛፍ
+world.plants_trees,mango tree,የማንጎ ዛፍ
+world.plants_trees,banana tree,የሙዝ ዛፍ
+world.plants_trees,bloom,ማበብ
+world.plants_trees,grow,ማደግ
+world.plants_trees,plant,መትከል
+world.farm,farm,እርሻ
+world.farm,farmer,ገበሬ
+world.farm,field,መስክ
+world.farm,crop,ሰብል
+world.farm,harvest,ምርት መሰብሰብ
+world.farm,plow,ማረሻ
+world.farm,tractor,ትራክተር
+world.farm,barn,ጎተራ
+world.farm,irrigation,መስኖ
+world.farm,wheat,ስንዴ
+world.farm,rice,ሩዝ
+world.farm,corn,በቆሎ
+world.farm,barley,ገብስ
+world.farm,orchard,የፍራፍሬ ተክል ቦታ
+world.farm,greenhouse,ግሪንሃውስ
+world.farm,fertilizer,ማዳበሪያ
+world.farm,soil,አፈር
+world.farm,scarecrow,ማስፈራሪያ
+world.farm,well water,የጉድጓድ ውሃ
+world.farm,hay,ድርቆሽ
+world.farm,sheep,በግ
+world.farm,cow,ላም
+world.farm,goat,ፍየል
+world.farm,chicken,ዶሮ
+world.space,sun,ፀሐይ
+world.space,moon,ጨረቃ
+world.space,star,ኮከብ
+world.space,planet,ፕላኔት
+world.space,earth,ምድር
+world.space,Mars,ማርስ
+world.space,Jupiter,ጁፒተር
+world.space,Saturn,ሳተርን
+world.space,galaxy,ጋላክሲ
+world.space,sky,ሰማይ
+world.space,cloud,ደመና
+world.space,comet,ኮሜት
+world.space,rocket,ሮኬት
+world.space,astronaut,ጠፈርተኛ
+world.space,telescope,ቴሌስኮፕ
+world.space,orbit,ምህዋር
+world.space,eclipse,ግርዶሽ
+world.space,universe,ዩኒቨርስ
+world.space,satellite,ሳተላይት
+world.space,space,ጠፈር
+world.space,light year,የብርሃን ዓመት
+world.space,crescent moon,
+world.space,full moon,ሙሉ ጨረቃ
+world.space,night sky,የሌሊት ሰማይ
+world.environment,nature,ተፈጥሮ
+world.environment,environment,አካባቢ
+world.environment,pollution,ብክለት
+world.environment,recycling,ዳግም ማምረት
+world.environment,waste,ቆሻሻ
+world.environment,climate,የአየር ንብረት
+world.environment,energy saving,ኃይል መቆጠብ
+world.environment,solar energy,የፀሐይ ኃይል
+world.environment,wind energy,የነፋስ ኃይል
+world.environment,clean air,ንጹሕ አየር
+world.environment,drought,ድርቅ
+world.environment,earthquake,የመሬት መንቀጥቀጥ
+world.environment,storm,ዐውሎ ነፋስ
+world.environment,protect,መጠበቅ
+world.environment,save water,ውሃ መቆጠብ
+world.environment,plastic,ፕላስቲክ
+world.environment,trash can,የቆሻሻ መጣያ
+world.environment,reuse,መልሶ መጠቀም
+world.environment,green,አረንጓዴ
+world.environment,wildlife,የዱር እንስሳት
+world.environment,natural resources,የተፈጥሮ ሀብት
+world.environment,planet earth,ፕላኔት ምድር
+world.environment,temperature rise,የሙቀት መጨመር
+world.environment,garbage,ጥራጊ
+world.buildings_places,house,ቤት
+world.buildings_places,apartment,አፓርታማ
+world.buildings_places,building,ሕንፃ
+world.buildings_places,school,ትምህርት ቤት
+world.buildings_places,hospital,ሆስፒታል
+world.buildings_places,mosque,መስጊድ
+world.buildings_places,library,ቤተ መጻሕፍት
+world.buildings_places,bank,ባንክ
+world.buildings_places,post office,ፖስታ ቤት
+world.buildings_places,police station,ፖሊስ ጣቢያ
+world.buildings_places,fire station,የእሳት አደጋ ጣቢያ
+world.buildings_places,market place,የገበያ ቦታ
+world.buildings_places,park,መናፈሻ
+world.buildings_places,museum,ቤተ መዘክር
+world.buildings_places,stadium,ስታዲየም
+world.buildings_places,factory,ፋብሪካ
+world.buildings_places,bakery,ዳቦ ቤት
+world.buildings_places,pharmacy,ፋርማሲ
+world.buildings_places,university,ዩኒቨርሲቲ
+world.buildings_places,bridge,ድልድይ
+world.buildings_places,tower,ማማ
+world.buildings_places,castle,ግንብ
+world.buildings_places,village,መንደር
+world.buildings_places,city,ከተማ
+world.buildings_places,street,ጎዳና
+world.vehicles,car,መኪና
+world.vehicles,bus,አውቶቡስ
+world.vehicles,train,ባቡር
+world.vehicles,airplane,አውሮፕላን
+world.vehicles,bicycle,ብስክሌት
+world.vehicles,motorcycle,ሞተር ሳይክል
+world.vehicles,truck,የጭነት መኪና
+world.vehicles,taxi,ታክሲ
+world.vehicles,tram,ትራም
+world.vehicles,metro,ሜትሮ
+world.vehicles,helicopter,ሄሊኮፕተር
+world.vehicles,ambulance car,አምቡላንስ
+world.vehicles,tractor,ትራክተር
+world.vehicles,scooter,ስኩተር
+world.vehicles,rickshaw,ሪክሾ
+world.vehicles,wheel,መንኮራኩር
+world.vehicles,engine,ሞተር
+world.vehicles,fuel,ነዳጅ
+world.vehicles,tire,ጎማ
+world.vehicles,steering wheel,መሪ
+world.vehicles,seat belt,የደህንነት ቀበቶ
+world.vehicles,brake,ፍሬን
+world.vehicles,horn,ክላክስ
+world.vehicles,license plate,ታርጋ
+world.airport,airport,አየር ማረፊያ
+world.airport,flight,በረራ
+world.airport,ticket,ትኬት
+world.airport,boarding pass,የመሳፈሪያ ካርድ
+world.airport,luggage,ሻንጣ
+world.airport,suitcase,የጉዞ ሳጥን
+world.airport,passport control,የፓስፖርት ቁጥጥር
+world.airport,customs,ጉምሩክ
+world.airport,gate,የመሳፈሪያ በር
+world.airport,runway,ማኮብኮቢያ
+world.airport,pilot,አብራሪ
+world.airport,passenger,ተሳፋሪ
+world.airport,departure,መነሻ
+world.airport,arrival,መድረሻ
+world.airport,delay,መዘግየት
+world.airport,check-in,ተመዝግቦ መግባት
+world.airport,window seat,የመስኮት መቀመጫ
+world.airport,security check,የደህንነት ፍተሻ
+world.airport,visa,ቪዛ
+world.airport,baggage claim,ሻንጣ መቀበያ
+world.airport,take off,ከመሬት መነሳት
+world.airport,land,ማረፍ
+world.airport,round trip,ሄዶ መምጣት
+world.airport,terminal,ተርሚናል
+world.hotel_tourism,hotel,ሆቴል
+world.hotel_tourism,room,ክፍል
+world.hotel_tourism,reception,መቀበያ
+world.hotel_tourism,reservation,ቦታ ማስያዝ
+world.hotel_tourism,key card,የቁልፍ ካርድ
+world.hotel_tourism,breakfast included,ቁርስ ተካቷል
+world.hotel_tourism,tourist,ቱሪስት
+world.hotel_tourism,guide,አስጎብኚ
+world.hotel_tourism,tour,ጉብኝት
+world.hotel_tourism,souvenir,የመታሰቢያ ዕቃ
+world.hotel_tourism,postcard,ፖስት ካርድ
+world.hotel_tourism,sightseeing,የቦታ ጉብኝት
+world.hotel_tourism,camera,ካሜራ
+world.hotel_tourism,map,ካርታ
+world.hotel_tourism,vacation,የዕረፍት ጊዜ
+world.hotel_tourism,check out,መውጣት
+world.hotel_tourism,room for one,ባለ አንድ አልጋ ክፍል
+world.hotel_tourism,double room,ባለ ሁለት አልጋ ክፍል
+world.hotel_tourism,towel service,የፎጣ አገልግሎት
+world.hotel_tourism,elevator,አሳንሰር
+world.hotel_tourism,view,እይታ
+world.hotel_tourism,ancient site,ጥንታዊ ቦታ
+world.hotel_tourism,travel bag,የጉዞ ቦርሳ
+world.sports_fitness,exercise,የአካል እንቅስቃሴ
+world.sports_fitness,run,መሮጥ
+world.sports_fitness,walk,መራመድ
+world.sports_fitness,stretch,መለጠጥ
+world.sports_fitness,push-up,ፑሽ አፕ
+world.sports_fitness,sit-up,ሲት አፕ
+world.sports_fitness,yoga,ዮጋ
+world.sports_fitness,gym,ጂምናዚየም
+world.sports_fitness,coach,አሰልጣኝ
+world.sports_fitness,team sport,የቡድን ስፖርት
+world.sports_fitness,match,ግጥሚያ
+world.sports_fitness,goal,ጎል
+world.sports_fitness,referee,ዳኛ
+world.sports_fitness,winner,አሸናፊ
+world.sports_fitness,loser,ተሸናፊ
+world.sports_fitness,medal,ሜዳሊያ
+world.sports_fitness,tennis,ቴኒስ
+world.sports_fitness,basketball,ቅርጫት ኳስ
+world.sports_fitness,volleyball,መረብ ኳስ
+world.sports_fitness,wrestling,ትግል
+world.sports_fitness,archery,ቀስት ውርወራ
+world.sports_fitness,jogging,ሩጫ
+world.sports_fitness,sweat,ላብ
+world.sports_fitness,warm up,ማሟሟቅ
+world.sports_fitness,fit,ጤናማ አካል
+world.professions,doctor,ሐኪም
+world.professions,teacher,መምህር
+world.professions,engineer,መሐንዲስ
+world.professions,farmer,ገበሬ
+world.professions,driver,አሽከርካሪ
+world.professions,pilot,አብራሪ
+world.professions,nurse,ነርስ
+world.professions,lawyer,ጠበቃ
+world.professions,judge,ዳኛ
+world.professions,police officer,ፖሊስ
+world.professions,firefighter,የእሳት አደጋ ሠራተኛ
+world.professions,baker,ዳቦ ጋጋሪ
+world.professions,tailor,ልብስ ሰፊ
+world.professions,carpenter,አናጺ
+world.professions,plumber,የቧንቧ ሠራተኛ
+world.professions,electrician,ኤሌክትሪሻን
+world.professions,mechanic,መካኒክ
+world.professions,cook,ምግብ አብሳይ
+world.professions,shopkeeper,ሱቅ ነጋዴ
+world.professions,accountant,የሒሳብ ባለሙያ
+world.professions,programmer,ፕሮግራመር
+world.professions,writer,ጸሐፊ
+world.professions,artist,ሰዓሊ
+world.professions,scientist,ሳይንቲስት
+world.professions,pharmacist,የመድኃኒት ባለሙያ
+world.workplace_tools,computer desk,የኮምፒውተር ጠረጴዛ
+world.workplace_tools,stapler,ስቴፕለር
+world.workplace_tools,scissors,መቀስ
+world.workplace_tools,ruler,ማስመሪያ
+world.workplace_tools,pencil,እርሳስ
+world.workplace_tools,eraser,ላጲስ
+world.workplace_tools,marker,ማርከር
+world.workplace_tools,notepad,ማስታወሻ ደብተር
+world.workplace_tools,calculator,ካልኩሌተር
+world.workplace_tools,whiteboard,ነጭ ሰሌዳ
+world.workplace_tools,projector,ፕሮጀክተር
+world.workplace_tools,photocopier,ፎቶ ኮፒ ማሽን
+world.workplace_tools,paper clip,የወረቀት ክሊፕ
+world.workplace_tools,helmet,የራስ ቁር
+world.workplace_tools,gloves,ጓንት
+world.workplace_tools,safety glasses,የደህንነት መነጽር
+world.workplace_tools,uniform,ዩኒፎርም
+world.workplace_tools,badge,ባጅ
+world.workplace_tools,forklift,ፎርክሊፍት
+world.workplace_tools,crane,ክሬን
+world.workplace_tools,bulldozer,ቡልዶዘር
+world.workplace_tools,wheelbarrow,የእጅ ጋሪ
+world.workplace_tools,workbench,የሥራ ጠረጴዛ
+world.safety,danger,አደጋ
+world.safety,safe,ደህንነቱ የተጠበቀ
+world.safety,careful,ተጠንቀቅ
+world.safety,fire,እሳት
+world.safety,fire extinguisher,የእሳት ማጥፊያ
+world.safety,emergency exit,የአደጋ ጊዜ መውጫ
+world.safety,help,እርዱኝ
+world.safety,police,ፖሊስ
+world.safety,warning,ማስጠንቀቂያ
+world.safety,alarm,ማንቂያ
+world.safety,first aid kit,የመጀመሪያ እርዳታ ሳጥን
+world.safety,seat belt safety,የመኪና ቀበቶ
+world.safety,helmet safety,የደህንነት የራስ ቁር
+world.safety,crosswalk,የእግረኛ መሻገሪያ
+world.safety,traffic light,የትራፊክ መብራት
+world.safety,red light,ቀይ መብራት
+world.safety,green light,አረንጓዴ መብራት
+world.safety,speed limit,የፍጥነት ገደብ
+world.safety,accident,የመኪና አደጋ
+world.safety,lost,የጠፋ
+world.safety,slippery,የሚያንሸራትት
+world.safety,do not touch,አትንኩ
+world.safety,no entry,መግባት ክልክል ነው
+world.safety,careful driving,በጥንቃቄ ይንዱ
+world.directions,left,ግራ
+world.directions,right,ቀኝ
+world.directions,straight,ቀጥታ
+world.directions,up,ላይ
+world.directions,down,ታች
+world.directions,here,እዚህ
+world.directions,there,እዚያ
+world.directions,far,ሩቅ
+world.directions,near,ቅርብ
+world.directions,corner,ማዕዘን
+world.directions,intersection,መገናኛ
+world.directions,turn left,ወደ ግራ መታጠፍ
+world.directions,turn right,ወደ ቀኝ መታጠፍ
+world.directions,go straight,ቀጥ ብሎ መሄድ
+world.directions,opposite,ተቃራኒ
+world.directions,beside,ከጎን
+world.directions,middle,መሀል
+world.directions,where is,የት ነው
+world.directions,distance,ርቀት
+world.directions,address,አድራሻ
+world.directions,road sign,የመንገድ ምልክት
+world.directions,map reading,ካርታ ማንበብ
+world.directions,lost way,መንገድ መሳት
+world.directions,route,የጉዞ መስመር
+world.shapes_sizes,round,ክብ ቅርጽ
+world.shapes_sizes,square shape,ካሬ ቅርጽ
+world.shapes_sizes,triangle shape,ሦስት ማዕዘን ቅርጽ
+world.shapes_sizes,oval,ሞላላ
+world.shapes_sizes,star shape,የኮከብ ቅርጽ
+world.shapes_sizes,straight line,ቀጥተኛ መስመር
+world.shapes_sizes,curve,ጥምዝ
+world.shapes_sizes,big,ትልቅ
+world.shapes_sizes,small,ትንሽ
+world.shapes_sizes,huge,ግዙፍ
+world.shapes_sizes,tiny,ደቃቅ
+world.shapes_sizes,wide,ሰፊ
+world.shapes_sizes,narrow,ጠባብ
+world.shapes_sizes,long,ረጅም
+world.shapes_sizes,thick,ወፍራም
+world.shapes_sizes,thin layer,ስስ
+world.shapes_sizes,flat,ጠፍጣፋ
+world.shapes_sizes,deep hole,ጥልቅ ጉድጓድ
+world.shapes_sizes,pattern,ንድፍ
+world.shapes_sizes,striped,ባለ መስመር
+world.shapes_sizes,dotted,ባለ ነጥብ
+world.shapes_sizes,size,የዕቃ መጠን
+world.shapes_sizes,shape,ቅርጽ
+world.shapes_sizes,corner point,ጫፍ
+world.materials,wood,እንጨት
+world.materials,metal,ብረታ ብረት
+world.materials,iron metal,ብረት
+world.materials,steel,ስቲል
+world.materials,gold,ወርቅ
+world.materials,silver,ብር
+world.materials,copper,መዳብ
+world.materials,aluminum,አልሙኒየም
+world.materials,glass material,መስታወት
+world.materials,plastic material,ፕላስቲክ
+world.materials,rubber,ላስቲክ
+world.materials,leather,ቆዳ
+world.materials,cotton fabric,የጥጥ ጨርቅ
+world.materials,wool,የበግ ጸጉር
+world.materials,silk,ሐር
+world.materials,paper material,ወረቀት
+world.materials,cardboard,ካርቶን
+world.materials,stone,ድንጋይ
+world.materials,brick,ጡብ
+world.materials,cement,ሲሚንቶ
+world.materials,clay,ሸክላ
+world.materials,concrete,ኮንክሪት
+world.materials,marble,እብነ በረድ
+world.materials,ceramic,ሴራሚክ
+world.wild_animals,lion,አንበሳ
+world.wild_animals,tiger,
+world.wild_animals,elephant,ዝሆን
+world.wild_animals,bear,ድብ
+world.wild_animals,wolf,ተኩላ
+world.wild_animals,fox,ቀበሮ
+world.wild_animals,deer,አጋዘን
+world.wild_animals,monkey,ጦጣ
+world.wild_animals,giraffe,ቀጭኔ
+world.wild_animals,zebra,የሜዳ አህያ
+world.wild_animals,camel,ግመል
+world.wild_animals,leopard,ነብር
+world.wild_animals,rhinoceros,አውራሪስ
+world.wild_animals,hippopotamus,ጉማሬ
+world.wild_animals,crocodile,አዞ
+world.wild_animals,snake,እባብ
+world.wild_animals,turtle,ኤሊ
+world.wild_animals,rabbit,ጥንቸል
+world.wild_animals,squirrel,ሽኮኮ
+world.wild_animals,jackal,
+world.wild_animals,kangaroo,ካንጋሮ
+world.wild_animals,panda,ፓንዳ
+world.wild_animals,gazelle,ድኩላ
+world.farm_pets,cat,ድመት
+world.farm_pets,dog,ውሻ
+world.farm_pets,horse,ፈረስ
+world.farm_pets,donkey,አህያ
+world.farm_pets,cow farm,ላም
+world.farm_pets,buffalo,ጎሽ
+world.farm_pets,goat farm,ፍየል
+world.farm_pets,sheep farm,በግ
+world.farm_pets,rooster,አውራ ዶሮ
+world.farm_pets,duck,ዳክዬ
+world.farm_pets,goose,ዝይ
+world.farm_pets,pigeon,ርግብ
+world.farm_pets,parrot,በቀቀን
+world.farm_pets,fish pet,የጌጥ ዓሣ
+world.farm_pets,hamster,ሃምስተር
+world.farm_pets,kitten,የድመት ግልገል
+world.farm_pets,puppy,የውሻ ቡችላ
+world.farm_pets,calf,ጥጃ
+world.farm_pets,lamb animal,የበግ ግልገል
+world.farm_pets,pet food,የቤት እንስሳ ምግብ
+world.farm_pets,pet,የቤት እንስሳ
+world.farm_pets,cage,የእንስሳ ቤት
+world.farm_pets,leash,ማሰሪያ ገመድ
+world.birds_insects,bird,ወፍ
+world.birds_insects,eagle,ንስር
+world.birds_insects,owl,ጉጉት
+world.birds_insects,sparrow,ድንቢጥ
+world.birds_insects,crow,ቁራ
+world.birds_insects,falcon,ጭልፊት
+world.birds_insects,peacock,ጣዎስ
+world.birds_insects,swan,ስዋን
+world.birds_insects,ostrich,ሰጎን
+world.birds_insects,penguin,ፔንግዊን
+world.birds_insects,bee,ንብ
+world.birds_insects,butterfly,ቢራቢሮ
+world.birds_insects,ant,ጉንዳን
+world.birds_insects,fly,ዝንብ
+world.birds_insects,mosquito,ትንኝ
+world.birds_insects,spider,ሸረሪት
+world.birds_insects,beetle,ጥንዚዛ
+world.birds_insects,grasshopper,አንበጣ
+world.birds_insects,dragonfly,የውኃ ተርብ
+world.birds_insects,ladybug,
+world.birds_insects,wing,ክንፍ
+world.birds_insects,nest,ጎጆ
+world.birds_insects,feather,ላባ
+world.birds_insects,beehive,የንብ ቀፎ
+world.sea_life,fish,ዓሣ
+world.sea_life,whale,ዓሣ ነባሪ
+world.sea_life,dolphin,ዶልፊን
+world.sea_life,shark,ሻርክ
+world.sea_life,octopus,ኦክቶፐስ
+world.sea_life,jellyfish,ጄሊ ፊሽ
+world.sea_life,starfish,
+world.sea_life,seahorse,
+world.sea_life,crab animal,ሸርጣን
+world.sea_life,lobster,ሎብስተር
+world.sea_life,seal,
+world.sea_life,turtle sea,
+world.sea_life,clam,
+world.sea_life,seaweed,የባሕር አረም
+world.sea_life,fin,የዓሣ ክንፍ
+world.sea_life,scales,ቅርፊት
+world.sea_life,gills,
+world.sea_life,school of fish,
+life.body_health,skin,ቆዳ
+life.body_health,lip,ከንፈር
+life.body_health,forehead,ግንባር
+life.body_health,eyebrow,ቅንድብ
+life.body_health,eyelash,ሽፋሽፍት
+life.body_health,palm,መዳፍ
+life.body_health,fist,ቡጢ
+life.body_health,thumb,አውራ ጣት
+life.body_health,nail,ጥፍር
+life.body_health,wrist,የእጅ አንጓ
+life.body_health,ankle,ቁርጭምጭሚት
+life.body_health,toe,የእግር ጣት
+life.body_health,waist,ወገብ
+life.body_health,throat,ጉሮሮ
+life.body_health,lung,ሳንባ
+life.body_health,kidney,ኩላሊት
+life.body_health,spine,የጀርባ አጥንት
+life.body_health,vein,የደም ሥር
+life.body_health,tear,እንባ
+life.body_health,voice,የሰው ድምፅ
+life.relationships,man,ወንድ
+life.relationships,woman,ሴት
+life.relationships,boy,ወንድ ልጅ
+life.relationships,girl,ሴት ልጅ
+life.relationships,baby,ሕፃን
+life.relationships,child,ልጅ
+life.relationships,adult,ጎልማሳ
+life.relationships,elder,ሽማግሌ
+life.relationships,people,ሰዎች
+life.relationships,person,ሰው
+life.relationships,family,ቤተሰብ
+life.relationships,parents,ወላጆች
+life.relationships,brother-in-law,የእህት ባል
+life.relationships,orphan,ወላጅ አልባ
+life.relationships,widow,መበለት
+life.relationships,leader,መሪ
+life.relationships,member,አባል
+life.relationships,group,ቡድን
+life.relationships,crowd,ሕዝብ
+life.relationships,pair of friends,ሁለት ጓደኛሞች
+study.verbs_daily,give,መስጠት
+study.verbs_daily,take,መውሰድ
+study.verbs_daily,make,መሥራት
+study.verbs_daily,say,መናገር
+study.verbs_daily,tell,መንገር
+study.verbs_daily,sit,መቀመጥ
+study.verbs_daily,stand,መቆም
+study.verbs_daily,live,መኖር
+study.verbs_daily,find,ማግኘት
+study.verbs_daily,lose,ማጣት
+study.verbs_daily,keep,ማቆየት
+study.verbs_daily,bring,ማምጣት
+study.verbs_daily,show,ማሳየት
+study.verbs_daily,call,መጥራት
+study.verbs_daily,try,መሞከር
+study.verbs_daily,use,መጠቀም
+study.verbs_daily,change,መቀየር
+study.verbs_daily,build,መገንባት
+study.verbs_daily,break,መስበር
+study.verbs_daily,fix,መጠገን
+study.verbs_daily,cut,መቁረጥ
+study.verbs_daily,wash,ማጠብ
+study.verbs_daily,cook meal,ምግብ ማብሰል
+study.verbs_daily,eat,መብላት
+study.verbs_daily,drink,መጠጣት
+study.verbs_daily,sleep,መተኛት
+study.verbs_daily,wake up,መንቃት
+study.verbs_daily,wear,መልበስ
+study.verbs_daily,open,መክፈት
+study.verbs_daily,close,መዝጋት
+study.verbs_daily,buy,መግዛት
+study.verbs_daily,pay for,መክፈል
+study.verbs_daily,meet,መገናኘት
+study.verbs_daily,visit,መጎብኘት
+study.verbs_daily,invite,መጋበዝ
+study.verbs_daily,thank,ማመስገን
+study.verbs_daily,love,መፈቀር
+study.verbs_daily,smile,ፈገግ ማለት
+study.verbs_daily,cry,ማልቀስ
+study.verbs_daily,shout,መጮኽ
+study.verbs_daily,whisper,ማንሾካሾክ
+study.verbs_daily,teach,ማስተማር
+study.verbs_daily,count,መቁጠር
+study.verbs_daily,draw,መሳል
+study.verbs_daily,sweep,መጥረግ
+study.verbs_daily,pray,መጸለይ
+study.verbs_daily,rest,ማረፍ
+study.verbs_daily,born,የተወለደ
+study.verbs_daily,grow up,ማደግ
+study.verbs_daily,die,መሞት
+life.produce,grape,ወይን
+life.produce,apple,ፖም
+life.produce,banana,ሙዝ
+life.produce,mango,ማንጎ
+life.produce,watermelon,ሐብሐብ
+life.produce,melon,ሜሎን
+life.produce,pear,ፒር
+life.produce,peach,ኮክ
+life.produce,plum,ፕለም
+life.produce,fig,በለስ
+life.produce,pomegranate,ሮማን
+life.produce,strawberry,እንጆሪ
+life.produce,guava,ጉዋቫ
+life.produce,papaya,ፓፓያ
+life.produce,tomato,ቲማቲም
+life.produce,potato,ድንች
+life.produce,eggplant,ኤግፕላንት
+life.produce,cauliflower,አበባ ጎመን
+life.produce,cabbage,ጎመን
+life.produce,peas,አተር
+life.produce,beans,ባቄላ
+life.produce,okra,ባሚያ
+life.produce,radish,ራዲሽ
+life.produce,beetroot,ቀይ ሥር
+life.produce,pumpkin,ዱባ
+life.produce,lettuce,ሰላጣ
+life.produce,coriander,ድንብላል
+life.produce,parsley,ፓርስሌ
+life.produce,mint,ናና
+life.produce,green chili,ቃሪያ
+life.spices_grains,oil,ዘይት
+life.spices_grains,salt,ጨው
+life.spices_grains,black pepper,ጥቁር በርበሬ
+life.spices_grains,cumin,ከሙን
+life.spices_grains,turmeric,እርድ
+life.spices_grains,cinnamon,ቀረፋ
+life.spices_grains,cardamom,ኮረሪማ
+life.spices_grains,clove,ቅርንፉድ
+life.spices_grains,vinegar,ኮምጣጤ
+life.spices_grains,lentils,ምስር
+life.spices_grains,chickpeas,ሽምብራ
+life.spices_grains,oats,አጃ
+life.spices_grains,semolina,ሰሞሊና
+life.spices_grains,yeast,እርሾ
+life.spices_grains,baking powder,ቤኪንግ ፓውደር
+life.spices_grains,sesame,ሰሊጥ
+life.spices_grains,saffron spice,ሳፍሮን
+life.spices_grains,ginger root,ዝንጅብል
+life.spices_grains,garlic clove,የነጭ ሽንኩርት ፍሬ
+life.spices_grains,cooking oil,የምግብ ዘይት
+life.clothing,shirt,ሸሚዝ
+life.clothing,trousers,ሱሪ
+life.clothing,dress,ቀሚስ
+life.clothing,skirt,ሚኒ ቀሚስ
+life.clothing,coat,ካፖርት
+life.clothing,sweater,ሹራብ
+life.clothing,belt,ቀበቶ
+life.clothing,socks,ካልሲ
+life.clothing,shoes,ጫማ
+life.clothing,sandals,ነጠላ ጫማ
+life.clothing,boots,ቦት ጫማ
+life.clothing,pocket,ኪስ
+life.clothing,button,ቁልፍ
+life.clothing,zipper,ዚፕ
+life.clothing,sleeve,እጅጌ
+life.clothing,collar,ኮሌታ
+life.clothing,pajamas,ፒጃማ
+life.clothing,traditional dress,ባሕላዊ ልብስ
+life.clothing,headscarf,የራስ ሻርፕ
+life.clothing,turban,ጥምጥም
+life.clothing,cap,ቆብ
+life.clothing,raincoat,የዝናብ ልብስ
+life.clothing,gloves clothing,የክረምት ጓንት
+life.clothing,umbrella,ጃንጥላ
+life.clothing,uniform clothing,የሥራ ልብስ
+home.furniture,sofa bed,ተጣጣፊ ሶፋ
+home.furniture,bunk bed,ባለ ሁለት ደረጃ አልጋ
+home.furniture,dressing table,የመዋቢያ ጠረጴዛ
+home.furniture,wall shelf,የግድግዳ መደርደሪያ
+home.furniture,office chair,የቢሮ ወንበር
+home.furniture,folding chair,ተጣጣፊ ወንበር
+home.furniture,chest,ሣጥን
+home.furniture,screen divider,ክፍል መከፋፈያ
+home.house_rooms,dining room,መመገቢያ ክፍል
+home.house_rooms,children's room,የልጆች ክፍል
+home.house_rooms,prayer room,የጸሎት ክፍል
+home.house_rooms,terrace,
+home.house_rooms,porch,መተላለፊያ
+home.house_rooms,courtyard,የውስጥ ግቢ
+home.house_rooms,pantry,የምግብ ማከማቻ
+home.house_rooms,stairs,ደረጃዎች
+home.house_rooms,chimney,ጭስ ማውጫ
+home.house_rooms,fence,አጥር
+home.tools_repair,paint,ቀለም
+home.tools_repair,paint roller,
+home.tools_repair,wire,ሽቦ
+home.tools_repair,pipe,ቱቦ
+home.tools_repair,tap,የውሃ ቧንቧ
+home.tools_repair,leak,መፍሰስ
+home.tools_repair,crack,ስንጥቅ
+home.tools_repair,hole,ቀዳዳ
+home.tools_repair,tool,መሣሪያ
+home.tools_repair,measure,መለካት
+home.tools_repair,tighten,ማጥበቅ
+home.tools_repair,loosen,ማላላት
+home.tools_repair,paint wall,ግድግዳ መቀባት
+home.electronics,earphones,ኢርፎን
+home.electronics,microphone,ማይክሮፎን
+home.electronics,webcam,ዌብካም
+home.electronics,hard drive,ሃርድ ዲስክ
+home.electronics,wifi,ዋይፋይ
+home.electronics,bluetooth,ብሉቱዝ
+home.electronics,touch screen,የንክኪ ማያ
+home.electronics,fan,ማራገቢያ
+home.electronics,air conditioner,አየር ማቀዝቀዣ
+home.electronics,heater,ማሞቂያ
+home.electronics,refrigerator,ማቀዝቀዣ
+home.electronics,microwave,ማይክሮዌቭ
+home.electronics,vacuum cleaner,ቫኩም ክሊነር
+home.electronics,water heater,የውሃ ማሞቂያ
+home.electronics,electric kettle,ኤሌክትሪክ ማንቆርቆሪያ
+home.electronics,remote battery,የሪሞት ባትሪ
+home.electronics,power cut,የኤሌክትሪክ መቋረጥ
+home.electronics,turn on,ማብራት
+home.electronics,turn off,ማጥፋት
+home.electronics,charge,ቻርጅ ማድረግ
+home.electronics,plug in,መሰካት
+life.drinks,cup of tea,አንድ ሲኒ ሻይ
+life.drinks,cup of water,አንድ ኩባያ ውሃ
+life.drinks,glass,ብርጭቆ
+life.drinks,bottle,ጠርሙስ
+life.drinks,jug,ማሰሮ
+life.drinks,straw,ገለባ
+life.drinks,sugar in tea,ሻይ ውስጥ ስኳር
+life.drinks,black tea,ጥቁር ሻይ
+life.drinks,spiced tea,ቅመም ሻይ
+life.drinks,sweet drink,ጣፋጭ መጠጥ
+life.drinks,sip,ትንሽ መጠጥ
+life.drinks,quench thirst,ጥም መቁረጥ
+life.drinks,pour water,ውሃ ማፍሰስ
+life.drinks,boiled water,የፈላ ውሃ
+life.dairy_bakery,paneer,
+life.dairy_bakery,naan,
+life.dairy_bakery,roti,
+life.dairy_bakery,paratha,
+life.dairy_bakery,sandwich,ሳንድዊች
+life.dairy_bakery,pizza,ፒዛ
+life.dairy_bakery,cereal,የእህል ቁርስ
+life.dairy_bakery,omelette,ኦምሌት
+life.dairy_bakery,boiled egg,የተቀቀለ እንቁላል
+life.dairy_bakery,fried egg,የተጠበሰ እንቁላል
+life.dairy_bakery,whipped cream,የተገረፈ ክሬም
+life.dairy_bakery,loaf,አንድ ዳቦ
+life.dairy_bakery,crumb,ፍርፋሪ
+life.dairy_bakery,crust,የዳቦ ቅርፊት
+life.meat_fish,rice and chicken,ሩዝ በዶሮ
+life.meat_fish,fish curry,የዓሣ ወጥ
+life.meat_fish,chicken breast,የዶሮ ደረት
+life.meat_fish,goat meat,የፍየል ሥጋ
+life.meat_fish,sausage,ቋሊማ
+life.meat_fish,fresh meat,ትኩስ ሥጋ
+life.meat_fish,fishing net,የዓሣ ማጥመጃ መረብ
+life.meat_fish,fishbone,የዓሣ አጥንት
+life.meat_fish,egg,
+life.restaurant,waitress,ሴት አስተናጋጅ
+life.restaurant,buffet,ቡፌ
+life.restaurant,fast food,ፈጣን ምግብ
+life.restaurant,café,ካፌ
+life.restaurant,canteen,ካንቲን
+life.restaurant,sweet dish,ጣፋጭ ምግብ
+life.restaurant,spicy food,ቅመም ያለው ምግብ
+life.restaurant,not spicy,ቅመም የሌለው
+life.restaurant,water please,ውሃ እባክዎ
+life.restaurant,the bill please,ሒሳቡን እባክዎ
+life.restaurant,enjoy your meal,መልካም ምግብ
+life.restaurant,I am vegetarian,ቬጀቴሪያን ነኝ
+life.restaurant,salt shaker,የጨው ማስቀመጫ
+life.restaurant,tray,ትሪ
+life.personal_care,shaving,መላጨት
+life.personal_care,brushing teeth,ጥርስ መቦረሽ
+life.personal_care,washing hair,ፀጉር መታጠብ
+life.personal_care,trimming nails,ጥፍር መቁረጥ
+life.personal_care,combing hair,ፀጉር ማበጠር
+life.personal_care,ablution,ውዱእ
+life.personal_care,bathroom mirror,የመታጠቢያ ቤት መስተዋት
+life.personal_care,bath towel,የገላ ፎጣ
+life.personal_care,hair dryer,የፀጉር ማድረቂያ
+life.personal_care,cream,ክሬም
+life.personal_care,henna,ሔና
+life.personal_care,kohl,ኩል
+life.personal_care,oil massage,የዘይት ማሸት
+life.medical,sick,የታመመ
+life.medical,sore throat,የጉሮሮ ሕመም
+life.medical,runny nose,የአፍንጫ ንፍጥ
+life.medical,sneeze,ማስነጠስ
+life.medical,dizzy,የማዞር ስሜት
+life.medical,vomit,ማስመለስ
+life.medical,diarrhea,ተቅማጥ
+life.medical,rash,ሽፍታ
+life.medical,swelling,እብጠት
+life.medical,X-ray,ራጅ
+life.medical,vaccination,ክትባት
+life.medical,eye drops,የዓይን ጠብታ
+life.medical,cough syrup,የሳል ሽሮፕ
+life.medical,painkiller,ሕመም ማስታገሻ
+life.medical,ointment,ቅባት
+life.medical,wheelchair,ተሽከርካሪ ወንበር
+life.medical,crutches,ክራንች
+life.medical,health,ጤና
+life.medical,rest,ዕረፍት
+life.shopping,bargain,መደራደር
+life.shopping,sale,ሽያጭ
+life.shopping,brand,የንግድ ምልክት
+life.shopping,label,መለያ
+life.shopping,fresh,ትኩስ
+life.shopping,packet,ፓኬት
+life.shopping,weigh,መመዘን
+life.shopping,scale shop,ሚዛን
+life.shopping,try on,መሞከር
+life.shopping,fitting room,መልበሻ ክፍል
+life.shopping,return,መመለስ
+life.shopping,refund,ገንዘብ ተመላሽ
+life.shopping,online shopping,የመስመር ላይ ግብይት
+life.shopping,delivery,ርክክብ
+life.shopping,order online,በመስመር ላይ ማዘዝ
+life.shopping,shopping mall,የገበያ ማዕከል
+life.shopping,grocery store,የምግብ ሸቀጥ ሱቅ
+life.hobbies,reading books,መጻሕፍት ማንበብ
+life.hobbies,painting pictures,ሥዕል መሥራት
+life.hobbies,taking photos,ፎቶ ማንሳት
+life.hobbies,growing plants,ተክል ማብቀል
+life.hobbies,bird watching,ወፍ መመልከት
+life.hobbies,walking in the park,በመናፈሻ መራመድ
+life.hobbies,board game,የቦርድ ጨዋታ
+life.hobbies,carrom,
+life.hobbies,ludo,ሉዶ
+life.hobbies,jigsaw,ጂግሶ
+life.hobbies,embroidery,ጥልፍ
+life.hobbies,pottery,ሸክላ ሥራ
+life.hobbies,woodwork,የእንጨት ሥራ
+life.hobbies,storytelling,ተረት መተረክ
+life.hobbies,learning languages,ቋንቋ መማር
+life.hobbies,memorizing,በቃል መያዝ
+life.hobbies,exploring,ማሰስ
