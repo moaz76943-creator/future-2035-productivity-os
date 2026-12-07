@@ -6,13 +6,13 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 |---|---:|---:|---:|---|
 | fi | 1455 | 0 | 688 | home.appliances.food_processor: duplicate of home.appliances.fi_0151 |
 | it | 2302 | 0 | 673 | home.appliances.it_0133: duplicate of home.appliances.fan |
-| bn | 2075 | 0 | 663 | advanced_topics.society_and_tech.bn_4: longer than 48 characters |
+| bn | 3835 | 0 | 663 | advanced_topics.society_and_tech.bn_4: longer than 48 characters |
 | kk | 1375 | 0 | 662 | home.appliances.light_bulb: duplicate of home.appliances.kk_0138 |
 | mn | 1379 | 0 | 658 | home.appliances.mn_0005: duplicate of home.appliances.fan |
 | es | 3361 | 0 | 570 | basics.numbers_and_time.general.es_0807: punctuation at the edge |
-| ko | 1576 | 0 | 492 | home.appliances.light_bulb: duplicate of home.appliances.ko_0138 |
+| ko | 3334 | 0 | 492 | home.appliances.light_bulb: duplicate of home.appliances.ko_0138 |
 | sw | 1891 | 0 | 478 | home.appliances.sw_0170_a1: duplicate of home.appliances.freezer |
-| fa | 2996 | 0 | 399 | home.appliances.fa_0059: duplicate of home.appliances.air_conditioner |
+| fa | 4755 | 0 | 399 | home.appliances.fa_0059: duplicate of home.appliances.air_conditioner |
 | ro | 5822 | 0 | 359 | home.appliances.ro_0053: duplicate of home.appliances.dishwasher |
 | vi | 1945 | 0 | 188 | home.appliances.vi_0046_a1: duplicate of home.appliances.refrigerator |
 | rw | 784 | 1 | 35 | pron: written pronunciation is not allowed |
@@ -95,7 +95,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | hu | 735 | 0 | 6 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ka | 733 | 0 | 6 | home.bedroom.duvet: duplicate of home.bedroom.blanket |
 | ku | 732 | 0 | 6 | study.core_verbs.study: duplicate of study.core_verbs.read |
-| mr | 1008 | 0 | 6 | life.clothing.shoes: duplicate of life.clothing.boots |
+| mr | 2768 | 0 | 6 | life.clothing.shoes: duplicate of life.clothing.boots |
 | si | 615 | 0 | 6 | home.appliances.refrigerator: duplicate of home.appliances.freezer |
 | sl | 720 | 0 | 6 | home.kitchen.pitcher: duplicate of home.kitchen.mug |
 | uz | 670 | 0 | 6 | home.appliances.refrigerator: duplicate of home.appliances.freezer |
