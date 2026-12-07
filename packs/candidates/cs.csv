@@ -73,6 +73,7 @@ cs,cs_3015,1,noun,world,animals_plants,شجرة عالية وارفة في ال�
 cs,cs_3017,1,noun,world,city_directions,شارع واسع منظم في المدينة,široká městská ulice v centru
 cs,cs_3018,1,verb,verbs,present,يستنشق الهواء الطازج في الصباح,ráno dýcháme čerstvý vzduch
 cs,cs_3019,1,verb,verbs,present,يمشي على الممر بحذر وانتباه,opatrně jdeme po chodníku
+cs,cs_3020,1,noun,world,jobs_sports,مهندس كهرباء ماهر في العمل,zkušený elektrotechnik v práci
 cs,cs_3021,1,noun,world,materials_shop,خشب طبيعي خام في الورشة,přírodní surové dřevo v dílně
 cs,cs_3022,1,noun,world,nature_weather,أشعة الشمس المشرقة في النهار,jasné sluneční paprsky ve dne
 cs,cs_3023,1,noun,world,nature_weather,سماء صافية زرقاء في الصباح,modré nebe ráno
@@ -101,6 +102,7 @@ cs,cs_3047,2,noun,life,body_health,نوم عميق مريح في الليل,hlub
 cs,cs_3048,2,noun,life,clothing,كنزة صوفية سميكة دافئة في الشتاء,silný vlněný svetr v zimě
 cs,cs_3049,2,noun,life,clothing,حزام جلد أنيق حول الخصر,kožený opasek kolem pasu
 cs,cs_3050,2,verb,verbs,past,أعطى صديقه هدية تذكارية بسيط,dal jsem příteli pamětní dárek
+cs,cs_3051,2,verb,verbs,present,نساعد صديقاً مقرباً بإخلاص,upřímně pomáháme blízkému příteli
 cs,cs_3052,2,verb,verbs,past,أعدّ وجبة الغداء الطازجة,připravil jsem čerstvý oběd
 cs,cs_3053,2,verb,verbs,past,استقبل الضيوف بترحاب وترحيب,srdečně jsem přivítal hosty
 cs,cs_3054,2,verb,verbs,past,شرب ماءً دافئاً في الصباح,ráno jsem vypil teplou vodu
@@ -232,6 +234,7 @@ cs,cs_3192,1,noun,home,kitchen,سكين حاد عملي في المطبخ,ostrý
 cs,cs_3193,1,noun,home,living,نافذة نظيفة مشرقة في الغرفة,čisté okno v pokoji obecně
 cs,cs_3194,1,noun,home,living,باب متين واضح في المنزل,pevné dveře v domě obecně
 cs,cs_3195,1,noun,life,body_health,يد سليمة قوية في العمل,zdravá ruka do práce
+cs,cs_3196,1,noun,life,body_health,قدم سليمة قوية في المشي,zdravá noha na chůzi
 cs,cs_3197,1,noun,life,clothing,بنطال مريح طويل للعمل والسفر,dlouhé kalhoty na cestu
 cs,cs_3198,1,noun,life,clothing,جوارب ناعمة مريحة في الشتاء,měkké ponožky na zimu
 cs,cs_3199,1,verb,verbs,present,يعمل في المنزل بسرور ونشاط,s radostí dělám domácí práci
@@ -477,6 +480,7 @@ cs,cs_3498,2,verb,verbs,present,تتبنى عادة جديدة بانتظام,pr
 cs,cs_3499,2,verb,verbs,past,قدّم فاكهة طازجة للوالدين,dal jsem rodičům čerstvé ovoce
 cs,cs_3500,2,verb,verbs,present,نشارك في نظافة الحي معاً,společně udržujeme čistotu ve čtvrti
 cs,cs_3501,2,verb,verbs,present,تتعامل مع الجار بلطف وحسن خلق,jedná se sousedem laskavě a slušně
+cs,cs_3502,2,verb,verbs,present,تقدم المشورة النافعة عند الحاجة,při potřebě dává užitečnou radu
 cs,cs_3503,2,verb,verbs,past,اعتمد عادة صحية مفيدة,osvojili jsme si užitečný zdravý zvyk
 cs,cs_3504,2,verb,verbs,past,أهدى الصديق دعوة طيبة صادقة,poslal jsem příteli upřímné přání
 cs,cs_3507,2,noun,life,family_traits,أصدقاء أوفياء في الحياة,věrní přátelé v životě
@@ -509,6 +513,7 @@ cs,cs_3535,2,verb,verbs,past,سار في ممر الحديقة بهدوء,kráč
 cs,cs_3536,2,verb,verbs,present,يلتزم بالوقت المحدد بدقة,přesně dodržuje stanovený čas
 cs,cs_3537,2,verb,verbs,past,راجع الوقت المناسب قبل السفر,před odjezdem jsem ověřil čas
 cs,cs_3538,2,verb,verbs,present,يزور أجزاء جديدة في المدينة,navštěvujeme nové části města
+cs,cs_3539,2,verb,verbs,past,تقدم في المسار الجديد بثبات,vykročil jsem pevně na novou cestu
 cs,cs_3540,2,verb,verbs,present,يمشي تحت ضوء الصباح الهادئ,kráčí v klidném ranním světle
 cs,cs_3541,2,noun,world,jobs_sports,مهندس معماري بارع في البناء,zručný architekt při stavbě
 cs,cs_3542,2,noun,world,jobs_sports,ملعب رياضي منظم قرب المدرسة,uspořádané hřiště blízko školy

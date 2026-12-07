@@ -1,0 +1,170 @@
+branch,en,ar,hi
+home.furniture,sofa bed,سرير أريكة,सोफ़ा-बिस्तर
+home.furniture,bunk bed,سرير بطابقين,दो मंज़िला पलंग
+home.furniture,dressing table,منضدة زينة,श्रृंगार मेज़
+home.furniture,wall shelf,رف جداري,दीवार की शेल्फ़
+home.furniture,office chair,كرسي مكتب,दफ़्तर की कुर्सी
+home.furniture,folding chair,كرسي قابل للطي,तह होने वाली कुर्सी
+home.furniture,chest,صندوق,संदूक
+home.furniture,screen divider,حاجز,पार्टीशन
+home.house_rooms,dining room,غرفة طعام,भोजन कक्ष
+home.house_rooms,children's room,غرفة أطفال,बच्चों का कमरा
+home.house_rooms,prayer room,مصلى,नमाज़ का कमरा
+home.house_rooms,terrace,تراس,खुली छत
+home.house_rooms,porch,رواق,बरामदा
+home.house_rooms,courtyard,فناء داخلي,आँगन
+home.house_rooms,pantry,مخزن طعام,रसोई का भंडार
+home.house_rooms,stairs,درجات,सीढ़ियाँ
+home.house_rooms,chimney,مدخنة,चिमनी
+home.house_rooms,fence,سياج,बाड़
+home.tools_repair,paint,دهان,रंग
+home.tools_repair,paint roller,بكرة دهان,पेंट रोलर
+home.tools_repair,wire,سلك,तार
+home.tools_repair,pipe,أنبوب,पाइप
+home.tools_repair,tap,صنبور,नल
+home.tools_repair,leak,تسريب,रिसाव
+home.tools_repair,crack,شق,दरार
+home.tools_repair,hole,ثقب,छेद
+home.tools_repair,tool,أداة,औज़ार
+home.tools_repair,measure,يقيس,नापना
+home.tools_repair,tighten,يشد,कसना
+home.tools_repair,loosen,يرخي,ढीला करना
+home.tools_repair,paint wall,يدهن الجدار,दीवार रंगना
+home.electronics,earphones,سماعات أذن,इयरफ़ोन
+home.electronics,microphone,ميكروفون,माइक्रोफ़ोन
+home.electronics,webcam,كاميرا ويب,वेबकैम
+home.electronics,hard drive,قرص صلب,हार्ड ड्राइव
+home.electronics,wifi,واي فاي,वाई-फ़ाई
+home.electronics,bluetooth,بلوتوث,ब्लूटूथ
+home.electronics,touch screen,شاشة لمس,टच स्क्रीन
+home.electronics,fan,مروحة,पंखा
+home.electronics,air conditioner,مكيف,एयर कंडीशनर
+home.electronics,heater,مدفأة,हीटर
+home.electronics,refrigerator,ثلاجة,फ़्रिज
+home.electronics,microwave,ميكروويف,माइक्रोवेव
+home.electronics,vacuum cleaner,مكنسة كهربائية,वैक्यूम क्लीनर
+home.electronics,water heater,سخان ماء,गीज़र
+home.electronics,electric kettle,غلاية كهربائية,बिजली की केतली
+home.electronics,remote battery,بطارية الريموت,रिमोट की बैटरी
+home.electronics,power cut,انقطاع الكهرباء,बिजली जाना
+home.electronics,turn on,يشغل,चालू करना
+home.electronics,turn off,يطفئ,बंद करना
+home.electronics,charge,يشحن,चार्ज करना
+home.electronics,plug in,يوصل,प्लग लगाना
+life.drinks,cup of tea,كوب شاي,एक प्याली चाय
+life.drinks,cup of water,كوب ماء,एक गिलास पानी
+life.drinks,glass,كأس,गिलास
+life.drinks,bottle,زجاجة,बोतल
+life.drinks,jug,إبريق,जग
+life.drinks,straw,ماصة,स्ट्रॉ
+life.drinks,sugar in tea,سكر في الشاي,चाय में चीनी
+life.drinks,black tea,شاي أسود,काली चाय
+life.drinks,spiced tea,شاي بالتوابل,मसाला चाय
+life.drinks,sweet drink,مشروب حلو,मीठा पेय
+life.drinks,sip,يرتشف,चुस्की लेना
+life.drinks,quench thirst,يروي العطش,प्यास बुझाना
+life.drinks,pour water,يصب الماء,पानी डालना
+life.drinks,boiled water,ماء مغلي,उबला पानी
+life.dairy_bakery,paneer,جبن هندي,पनीर
+life.dairy_bakery,naan,خبز نان,नान
+life.dairy_bakery,roti,خبز رقاق,रोटी
+life.dairy_bakery,paratha,فطيرة محشوة,पराठा
+life.dairy_bakery,sandwich,ساندويتش,सैंडविच
+life.dairy_bakery,pizza,بيتزا,पिज़्ज़ा
+life.dairy_bakery,cereal,حبوب الإفطار,अनाज का नाश्ता
+life.dairy_bakery,omelette,عجة,ऑमलेट
+life.dairy_bakery,boiled egg,بيض مسلوق,उबला अंडा
+life.dairy_bakery,fried egg,بيض مقلي,तला अंडा
+life.dairy_bakery,whipped cream,كريمة مخفوقة,फेंटी हुई मलाई
+life.dairy_bakery,loaf,رغيف,डबलरोटी
+life.dairy_bakery,crumb,فتات,चूरा
+life.dairy_bakery,crust,قشرة الخبز,पपड़ी
+life.meat_fish,rice and chicken,أرز مع دجاج,चावल और मुर्गी
+life.meat_fish,fish curry,سمك بالصلصة,मछली की करी
+life.meat_fish,chicken breast,صدر دجاج,मुर्गी का सीना
+life.meat_fish,goat meat,لحم ماعز,बकरे का मांस
+life.meat_fish,sausage,نقانق,सॉसेज
+life.meat_fish,fresh meat,لحم طازج,ताज़ा मांस
+life.meat_fish,fishing net,شبكة صيد,मछली पकड़ने का जाल
+life.meat_fish,fishbone,شوكة سمك,मछली का काँटा
+life.meat_fish,egg,بيض,अंडे
+life.restaurant,waitress,نادلة,बैरी
+life.restaurant,buffet,بوفيه,बुफ़े
+life.restaurant,fast food,وجبات سريعة,फ़ास्ट फ़ूड
+life.restaurant,café,مقهى,कैफ़े
+life.restaurant,canteen,كافتيريا,कैंटीन
+life.restaurant,sweet dish,طبق حلو,मीठा व्यंजन
+life.restaurant,spicy food,طعام حار,तीखा खाना
+life.restaurant,not spicy,غير حار,कम मिर्च वाला
+life.restaurant,water please,ماء من فضلك,कृपया पानी
+life.restaurant,the bill please,الحساب من فضلك,कृपया बिल दीजिए
+life.restaurant,enjoy your meal,بالهناء والشفاء,आपका भोजन स्वादिष्ट हो
+life.restaurant,I am vegetarian,أنا نباتي,मैं शाकाहारी हूँ
+life.restaurant,salt shaker,مملحة,नमकदानी
+life.restaurant,tray,صينية,थाली
+life.personal_care,shaving,حلاقة,दाढ़ी बनाना
+life.personal_care,brushing teeth,تنظيف الأسنان,दाँत साफ़ करना
+life.personal_care,washing hair,غسل الشعر,बाल धोना
+life.personal_care,trimming nails,قص الأظافر,नाखून काटना
+life.personal_care,combing hair,تمشيط الشعر,कंघी करना
+life.personal_care,ablution,وضوء,वुज़ू
+life.personal_care,bathroom mirror,مرآة الحمام,स्नानघर का शीशा
+life.personal_care,bath towel,منشفة استحمام,नहाने का तौलिया
+life.personal_care,hair dryer,مجفف شعر,हेयर ड्रायर
+life.personal_care,cream,كريم,क्रीम
+life.personal_care,henna,حناء,मेंहदी
+life.personal_care,kohl,كحل,काजल
+life.personal_care,oil massage,تدليك بالزيت,तेल की मालिश
+life.medical,sick,مريض,बीमार
+life.medical,sore throat,التهاب حلق,गले में ख़राश
+life.medical,runny nose,سيلان الأنف,बहती नाक
+life.medical,sneeze,يعطس,छींकना
+life.medical,dizzy,دوار,चक्कर आना
+life.medical,vomit,يتقيأ,उल्टी करना
+life.medical,diarrhea,إسهال,दस्त
+life.medical,rash,طفح جلدي,दाने
+life.medical,swelling,تورم,सूजन
+life.medical,X-ray,أشعة سينية,एक्स-रे
+life.medical,vaccination,تطعيم,टीकाकरण
+life.medical,eye drops,قطرة عين,आँखों की बूँदें
+life.medical,cough syrup,شراب سعال,खाँसी का सिरप
+life.medical,painkiller,مسكن,दर्द की दवा
+life.medical,ointment,مرهم,मरहम
+life.medical,wheelchair,كرسي متحرك,पहिएदार कुर्सी
+life.medical,crutches,عكازات,बैसाखियाँ
+life.medical,health,صحة,सेहत
+life.medical,rest,راحة,आराम
+life.shopping,bargain,مساومة,मोल-भाव
+life.shopping,sale,تخفيضات,सेल
+life.shopping,brand,ماركة,ब्रांड
+life.shopping,label,بطاقة سعر,लेबल
+life.shopping,fresh,طازج,ताज़ा
+life.shopping,packet,علبة,पैकेट
+life.shopping,weigh,يزن,तौलना
+life.shopping,scale shop,ميزان المحل,तराज़ू
+life.shopping,try on,يجرب,पहनकर देखना
+life.shopping,fitting room,غرفة قياس,ट्रायल रूम
+life.shopping,return,يرجع,वापस करना
+life.shopping,refund,استرداد,पैसे वापसी
+life.shopping,online shopping,تسوق إلكتروني,ऑनलाइन ख़रीदारी
+life.shopping,delivery,توصيل,डिलीवरी
+life.shopping,order online,يطلب عبر الإنترنت,ऑनलाइन ऑर्डर करना
+life.shopping,shopping mall,مركز تسوق,शॉपिंग मॉल
+life.shopping,grocery store,بقالة,किराने की दुकान
+life.hobbies,reading books,قراءة الكتب,किताबें पढ़ना
+life.hobbies,painting pictures,رسم لوحات,तस्वीरें बनाना
+life.hobbies,taking photos,التقاط الصور,तस्वीरें खींचना
+life.hobbies,growing plants,زراعة النباتات,पौधे उगाना
+life.hobbies,bird watching,مراقبة الطيور,पक्षी निहारना
+life.hobbies,walking in the park,المشي في الحديقة,बगीचे में टहलना
+life.hobbies,board game,لعبة لوحية,बोर्ड गेम
+life.hobbies,carrom,كاروم,कैरम
+life.hobbies,ludo,لودو,लूडो
+life.hobbies,jigsaw,أحجية قطع,जिगसॉ
+life.hobbies,embroidery,تطريز,कढ़ाई
+life.hobbies,pottery,فخار,मिट्टी के बर्तन बनाना
+life.hobbies,woodwork,نجارة,लकड़ी का काम
+life.hobbies,storytelling,رواية القصص,कहानी सुनाना
+life.hobbies,learning languages,تعلم اللغات,भाषाएँ सीखना
+life.hobbies,memorizing,الحفظ,याद करना
+life.hobbies,exploring,استكشاف,खोजबीन करना
