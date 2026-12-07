@@ -1,0 +1,1812 @@
+branch,en,sq
+home.furniture,chair,karrige
+home.furniture,table,tavolinë
+home.furniture,sofa,divan
+home.furniture,bed,shtrat
+home.furniture,wardrobe,dollap
+home.furniture,bookshelf,raft librash
+home.furniture,desk,tavolinë pune
+home.furniture,drawer,sirtar
+home.furniture,stool,tabure
+home.furniture,armchair,kolltuk
+home.furniture,cabinet,kabinet
+home.furniture,shelf,raft
+home.furniture,dining table,tavolinë ngrënieje
+home.furniture,coffee table,tavolinë kafeje
+home.furniture,mirror,pasqyrë
+home.furniture,carpet,qilim
+home.furniture,curtain,perde
+home.furniture,cushion,jastëk dekorativ
+home.furniture,bench,stol
+home.furniture,cupboard,bufe
+home.furniture,crib,djep
+home.furniture,hanger,varëse
+home.furniture,shoe rack,raft këpucësh
+home.furniture,nightstand,komodinë
+home.house_rooms,living room,dhomë ndenjjeje
+home.house_rooms,bedroom,dhomë gjumi
+home.house_rooms,kitchen,kuzhinë
+home.house_rooms,bathroom,banjë
+home.house_rooms,toilet,tualet
+home.house_rooms,hall,sallë
+home.house_rooms,balcony,ballkon
+home.house_rooms,garage,garazh
+home.house_rooms,attic,papafingo
+home.house_rooms,basement,bodrum
+home.house_rooms,roof,çati
+home.house_rooms,corridor,korridor
+home.house_rooms,staircase,shkallare
+home.house_rooms,yard,oborr
+home.house_rooms,garden,kopsht
+home.house_rooms,guest room,dhomë e mysafirëve
+home.house_rooms,study room,dhomë studimi
+home.house_rooms,storeroom,depo
+home.house_rooms,laundry room,dhomë larjeje
+home.house_rooms,entrance,hyrje
+home.house_rooms,ceiling,tavan
+home.house_rooms,floor,dysheme
+home.house_rooms,wall,mur
+home.house_rooms,window sill,prag dritareje
+home.tools_repair,hammer,çekiç
+home.tools_repair,screwdriver,kaçavidë
+home.tools_repair,wrench,çelës anglez
+home.tools_repair,pliers,pinca
+home.tools_repair,saw,sharrë
+home.tools_repair,drill,trapan
+home.tools_repair,nail,gozhdë
+home.tools_repair,screw,vidë
+home.tools_repair,bolt,bulon
+home.tools_repair,nut,dado
+home.tools_repair,ladder,shkallë dore
+home.tools_repair,toolbox,kuti veglash
+home.tools_repair,tape measure,metër shiriti
+home.tools_repair,glue,ngjitës
+home.tools_repair,paintbrush,furçë boje
+home.tools_repair,sandpaper,letër zmeril
+home.tools_repair,spirit level,nivelues
+home.tools_repair,flashlight,elektrik dore
+home.tools_repair,extension cord,zgjatues
+home.tools_repair,spanner,çelës fiks
+home.tools_repair,chisel,daltë
+home.tools_repair,shovel,lopatë
+home.tools_repair,rope,litar
+home.tools_repair,repair,riparim
+home.electronics,television,televizor
+home.electronics,remote control,telekomandë
+home.electronics,computer,kompjuter
+home.electronics,laptop,laptop
+home.electronics,tablet,tablet
+home.electronics,mobile phone,telefon celular
+home.electronics,charger,karikues
+home.electronics,battery,bateri
+home.electronics,headset,kufje me mikrofon
+home.electronics,keyboard,tastierë
+home.electronics,computer mouse,maus
+home.electronics,monitor,monitor
+home.electronics,printer,printer
+home.electronics,camera,kamerë
+home.electronics,router,router
+home.electronics,cable,kabllo
+home.electronics,plug,spinë
+home.electronics,socket,prizë
+home.electronics,switch,çelës drite
+home.electronics,power bank,powerbank
+home.electronics,speaker,altoparlant
+home.electronics,display,ekran
+home.electronics,flash drive,USB
+home.electronics,smart watch,orë inteligjente
+home.bedding_laundry,pillow,jastëk
+home.bedding_laundry,blanket,batanije
+home.bedding_laundry,bed sheet,çarçaf
+home.bedding_laundry,mattress,dyshek
+home.bedding_laundry,quilt,jorgan
+home.bedding_laundry,pillowcase,këllëf jastëku
+home.bedding_laundry,duvet,mbulesë pupli
+home.bedding_laundry,detergent,detergjent
+home.bedding_laundry,washing machine,lavatriçe
+home.bedding_laundry,clothesline,litar rrobash
+home.bedding_laundry,clothes peg,kapëse rrobash
+home.bedding_laundry,iron,hekur
+home.bedding_laundry,ironing board,tavolinë hekurosjeje
+home.bedding_laundry,laundry basket,shportë rrobash
+home.bedding_laundry,fabric softener,zbutës rrobash
+home.bedding_laundry,stain,njollë
+home.bedding_laundry,dryer,tharëse
+home.bedding_laundry,folded clothes,rroba të palosura
+home.bedding_laundry,bed cover,mbulesë shtrati
+home.bedding_laundry,prayer mat,sixhade namazi
+home.cooking_tools,pot,tenxhere
+home.cooking_tools,pan,tigan
+home.cooking_tools,frying pan,tigan për skuqje
+home.cooking_tools,kettle,çajnik uji
+home.cooking_tools,ladle,garuzhdë
+home.cooking_tools,spatula,shpatull
+home.cooking_tools,whisk,rrahëse
+home.cooking_tools,grater,rende
+home.cooking_tools,colander,kullesë
+home.cooking_tools,cutting board,dërrasë prerëse
+home.cooking_tools,rolling pin,shufër brumi
+home.cooking_tools,measuring cup,filxhan matës
+home.cooking_tools,pressure cooker,tenxhere me presion
+home.cooking_tools,teapot,çajnik çaji
+home.cooking_tools,tongs,darë
+home.cooking_tools,peeler,qërues
+home.cooking_tools,baking tray,tavë furre
+home.cooking_tools,lid,kapak
+home.cooking_tools,mortar and pestle,havan
+home.cooking_tools,oven mitt,dorashka furre
+home.cooking_tools,blender,blender
+home.cooking_tools,strainer,sitë
+home.cooking_tools,apron,përparëse
+home.doors_windows,door,derë
+home.doors_windows,window,dritare
+home.doors_windows,handle,dorezë
+home.doors_windows,lock,bravë
+home.doors_windows,key,çelës
+home.doors_windows,doorbell,zile
+home.doors_windows,hinge,menteshë
+home.doors_windows,gate,portë
+home.doors_windows,glass,xhami
+home.doors_windows,curtain rod,shufër perdesh
+home.doors_windows,shutter,kapak dritareje
+home.doors_windows,doorway,prag
+home.doors_windows,frame,kornizë
+home.doors_windows,screen door,derë me rrjetë
+home.doors_windows,blinds,persiane
+home.doors_windows,peephole,vrimë spiunimi
+home.doors_windows,latch,shul
+home.doors_windows,knock,trokitje
+home.decor_light,lamp,llambë
+home.decor_light,light bulb,ampull
+home.decor_light,chandelier,llambadar
+home.decor_light,candle,qiri
+home.decor_light,vase,vazo
+home.decor_light,picture frame,kornizë fotosh
+home.decor_light,painting,pikturë
+home.decor_light,wallpaper,tapet muri
+home.decor_light,clock,orë
+home.decor_light,rug,qilim i vogël
+home.decor_light,flower pot,vazo lulesh
+home.decor_light,night light,dritë nate
+home.decor_light,lantern,fener
+home.decor_light,shade,abazhur
+home.decor_light,ornament,stoli
+home.decor_light,sunlight,dritë dielli
+home.decor_light,shadow,hije
+home.decor_light,bright,i ndritshëm
+home.decor_light,dim,i zbehtë
+life.drinks,water,ujë
+life.drinks,juice,lëng
+life.drinks,tea,çaj
+life.drinks,coffee,kafe
+life.drinks,milk,qumësht
+life.drinks,lemonade,limonadë
+life.drinks,orange juice,lëng portokalli
+life.drinks,apple juice,lëng molle
+life.drinks,mineral water,ujë mineral
+life.drinks,sparkling water,ujë i gazuar
+life.drinks,soda,pije e gazuar
+life.drinks,smoothie,smoothie
+life.drinks,milkshake,milkshake
+life.drinks,green tea,çaj jeshil
+life.drinks,mint tea,çaj nenexhiku
+life.drinks,hot chocolate,çokollatë e nxehtë
+life.drinks,buttermilk,dhallë
+life.drinks,yogurt drink,pije kosi
+life.drinks,coconut water,ujë kokosi
+life.drinks,pomegranate juice,lëng shege
+life.drinks,carrot juice,lëng karote
+life.drinks,ice,akull
+life.drinks,cold drink,pije e ftohtë
+life.drinks,hot drink,pije e nxehtë
+life.drinks,thirsty,i etur
+life.dairy_bakery,bread,bukë
+life.dairy_bakery,butter,gjalpë
+life.dairy_bakery,cheese,djathë
+life.dairy_bakery,yogurt,kos
+life.dairy_bakery,cream,ajkë
+life.dairy_bakery,cake,tortë
+life.dairy_bakery,biscuit,biskotë
+life.dairy_bakery,toast,tost
+life.dairy_bakery,bun,bukë e vogël
+life.dairy_bakery,croissant,kruasant
+life.dairy_bakery,flour,miell
+life.dairy_bakery,dough,brumë
+life.dairy_bakery,bakery,furrë buke
+life.dairy_bakery,pie,byrek
+life.dairy_bakery,muffin,muffin
+life.dairy_bakery,baguette,bagetë
+life.dairy_bakery,flatbread,bukë e sheshtë
+life.dairy_bakery,fresh cheese,gjizë
+life.dairy_bakery,ghee,gjalpë i shkrirë
+life.dairy_bakery,cream cheese,djathë krem
+life.dairy_bakery,sliced bread,bukë e prerë
+life.dairy_bakery,whole wheat bread,bukë integrale
+life.dairy_bakery,egg,vezë
+life.dairy_bakery,baked,e pjekur
+life.meat_fish,chicken,pulë
+life.meat_fish,beef,mish viçi
+life.meat_fish,lamb,mish qengji
+life.meat_fish,mutton,mish dashi
+life.meat_fish,fish,peshk
+life.meat_fish,shrimp,karkalec
+life.meat_fish,tuna,ton
+life.meat_fish,salmon,salmon
+life.meat_fish,minced meat,mish i grirë
+life.meat_fish,meatball,qofte
+life.meat_fish,kebab,kebab
+life.meat_fish,grilled chicken,pulë e pjekur në skarë
+life.meat_fish,roast,mish i pjekur në furrë
+life.meat_fish,steak,biftek
+life.meat_fish,liver,mëlçi
+life.meat_fish,turkey,gjel deti
+life.meat_fish,sardine,sardele
+life.meat_fish,crab,gaforre
+life.meat_fish,fish fillet,fileto peshku
+life.meat_fish,bone broth,supë kockash
+life.meat_fish,halal meat,mish hallall
+life.meat_fish,fresh fish,peshk i freskët
+life.meat_fish,frozen meat,mish i ngrirë
+life.meat_fish,butcher,kasap
+life.sweets_snacks,chocolate,çokollatë
+life.sweets_snacks,candy,karamele
+life.sweets_snacks,ice cream,akullore
+life.sweets_snacks,cookie,kuki
+life.sweets_snacks,chips,patatina
+life.sweets_snacks,popcorn,kokoshka
+life.sweets_snacks,nuts,arra
+life.sweets_snacks,almond,bajame
+life.sweets_snacks,peanut,kikirik
+life.sweets_snacks,cashew,kaju
+life.sweets_snacks,raisin,stafida
+life.sweets_snacks,dates,hurma
+life.sweets_snacks,honey,mjaltë
+life.sweets_snacks,jam,reçel
+life.sweets_snacks,pudding,puding
+life.sweets_snacks,sweet,ëmbëlsirë
+life.sweets_snacks,baklava,bakllava
+life.sweets_snacks,donut,donat
+life.sweets_snacks,dried fruit,fruta të thata
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,petull
+life.sweets_snacks,snack,meze
+life.sweets_snacks,sugar,sheqer
+life.sweets_snacks,sweetness,ëmbëlsi
+life.sweets_snacks,dessert,desert
+life.cooking_methods,boil,zjej
+life.cooking_methods,fry,skuq
+life.cooking_methods,bake,piq në furrë
+life.cooking_methods,grill,pjek në skarë
+life.cooking_methods,steam,gatuaj me avull
+life.cooking_methods,roast,pjek
+life.cooking_methods,stir,trazoj
+life.cooking_methods,chop,copëtoj
+life.cooking_methods,slice,pres feta
+life.cooking_methods,peel,qëroj
+life.cooking_methods,mix,përziej
+life.cooking_methods,knead,gatuaj brumin
+life.cooking_methods,pour,hedh
+life.cooking_methods,season,erëzoj
+life.cooking_methods,wash vegetables,laj perimet
+life.cooking_methods,cook,gatuaj
+life.cooking_methods,heat,ngroh
+life.cooking_methods,cool down,ftoh
+life.cooking_methods,taste,provoj
+life.cooking_methods,serve,shërbej
+life.cooking_methods,stew,gatuaj ngadalë
+life.cooking_methods,sprinkle,spërkas
+life.cooking_methods,cut into cubes,pres në kubikë
+life.cooking_methods,cooked,i gatuar
+life.restaurant,restaurant,restorant
+life.restaurant,menu,menu
+life.restaurant,waiter,kamarier
+life.restaurant,bill,llogari
+life.restaurant,table for two,tavolinë për dy
+life.restaurant,order,porosit
+life.restaurant,breakfast,mëngjes
+life.restaurant,lunch,drekë
+life.restaurant,dinner,darkë
+life.restaurant,starter,antipastë
+life.restaurant,main course,pjata kryesore
+life.restaurant,tip,bakshish
+life.restaurant,napkin,pecetë
+life.restaurant,plate,pjatë
+life.restaurant,fork,pirun
+life.restaurant,spoon,lugë
+life.restaurant,knife,thikë
+life.restaurant,cup,filxhan
+life.restaurant,bowl,tas
+life.restaurant,reservation,rezervim
+life.restaurant,delicious,i shijshëm
+life.restaurant,hungry,i uritur
+life.restaurant,full,i ngopur
+life.restaurant,takeaway,për të marrë me vete
+life.restaurant,chef,kuzhinier
+life.personal_care,soap,sapun
+life.personal_care,shampoo,shampo
+life.personal_care,toothbrush,furçë dhëmbësh
+life.personal_care,toothpaste,pastë dhëmbësh
+life.personal_care,towel,peshqir
+life.personal_care,comb,krehër
+life.personal_care,razor,brisk
+life.personal_care,perfume,parfum
+life.personal_care,lotion,locion
+life.personal_care,sunscreen,krem kundër diellit
+life.personal_care,nail clipper,prerëse thonjsh
+life.personal_care,tissue,shami letre
+life.personal_care,deodorant,deodorant
+life.personal_care,hair oil,vaj flokësh
+life.personal_care,cotton,pambuk
+life.personal_care,mouthwash,shpëlarës goje
+life.personal_care,miswak,misvak
+life.personal_care,face wash,pastrues fytyre
+life.personal_care,hand wash,sapun duarsh
+life.personal_care,bath,banjë
+life.personal_care,haircut,prerje flokësh
+life.personal_care,beard,mjekër
+life.personal_care,clean hands,larje duarsh
+life.personal_care,hygiene,higjienë
+life.personal_care,mirror,pasqyrë
+life.medical,medicine,ilaç
+life.medical,tablet,tabletë
+life.medical,syrup,shurup
+life.medical,injection,injeksion
+life.medical,bandage,fashë
+life.medical,thermometer,termometër
+life.medical,fever,ethe
+life.medical,cough,kollë
+life.medical,cold,ftohje
+life.medical,headache,dhimbje koke
+life.medical,stomachache,dhimbje stomaku
+life.medical,toothache,dhimbje dhëmbi
+life.medical,pain,dhimbje
+life.medical,wound,plagë
+life.medical,first aid,ndihma e parë
+life.medical,ambulance,ambulancë
+life.medical,pharmacy,farmaci
+life.medical,nurse,infermiere
+life.medical,dentist,dentist
+life.medical,patient,pacient
+life.medical,prescription,recetë
+life.medical,surgery,operacion
+life.medical,recovery,shërim
+life.medical,healthy,i shëndetshëm
+life.personality,kind,zemërmirë
+life.personality,honest,i ndershëm
+life.personality,brave,trim
+life.personality,patient,i durueshëm
+life.personality,polite,i sjellshëm
+life.personality,generous,bujar
+life.personality,funny,qesharak
+life.personality,smart,i zgjuar
+life.personality,shy,i turpshëm
+life.personality,lazy,dembel
+life.personality,hardworking,punëtor
+life.personality,calm,i qetë
+life.personality,curious,kureshtar
+life.personality,careful,i kujdesshëm
+life.personality,creative,kreativ
+life.personality,modest,modest
+life.personality,trustworthy,i besueshëm
+life.personality,friendly,miqësor
+life.personality,determined,i vendosur
+life.personality,grateful,mirënjohës
+life.personality,stubborn,kokëfortë
+life.personality,responsible,i përgjegjshëm
+life.personality,selfish,egoist
+life.personality,cheerful,i gëzuar
+life.relationships,friend,mik
+life.relationships,neighbor,fqinj
+life.relationships,colleague,koleg
+life.relationships,classmate,shok klase
+life.relationships,teacher,mësues
+life.relationships,guest,mysafir
+life.relationships,host,pritës
+life.relationships,relative,i afërm
+life.relationships,cousin,kushëri
+life.relationships,uncle,xhaxha
+life.relationships,aunt,hallë
+life.relationships,grandfather,gjysh
+life.relationships,grandmother,gjyshe
+life.relationships,nephew,nip
+life.relationships,niece,mbesë
+life.relationships,twin,binjak
+life.relationships,husband,burrë
+life.relationships,wife,grua
+life.relationships,in-laws,krushq
+life.relationships,stranger,i huaj
+life.relationships,community,komunitet
+life.relationships,trust,besim
+life.relationships,help,ndihmë
+life.relationships,visit,vizitë
+life.relationships,promise,premtim
+life.shopping,shop,dyqan
+life.shopping,market,treg
+life.shopping,supermarket,supermarket
+life.shopping,price,çmim
+life.shopping,discount,zbritje
+life.shopping,cash,para në dorë
+life.shopping,credit card,kartë krediti
+life.shopping,receipt,faturë
+life.shopping,basket,shportë
+life.shopping,shopping cart,karrocë blerjesh
+life.shopping,cashier,arkëtar
+life.shopping,customer,klient
+life.shopping,seller,shitës
+life.shopping,buy,blej
+life.shopping,sell,shes
+life.shopping,pay,paguaj
+life.shopping,change,kusur
+life.shopping,expensive,i shtrenjtë
+life.shopping,cheap,i lirë
+life.shopping,size,masë
+life.shopping,fit,më bën
+life.shopping,bag,çantë
+life.shopping,shopping list,lista e blerjeve
+life.shopping,open,hapur
+life.shopping,closed,mbyllur
+life.hobbies,reading,lexim
+life.hobbies,drawing,vizatim
+life.hobbies,painting,pikturë
+life.hobbies,photography,fotografi
+life.hobbies,gardening,kopshtari
+life.hobbies,cooking,gatim
+life.hobbies,fishing,peshkim
+life.hobbies,hiking,ecje malore
+life.hobbies,cycling,çiklizëm
+life.hobbies,swimming,not
+life.hobbies,chess,shah
+life.hobbies,puzzle,enigmë
+life.hobbies,collecting,koleksionim
+life.hobbies,knitting,thurje
+life.hobbies,sewing,qepje
+life.hobbies,writing,shkrim
+life.hobbies,calligraphy,kaligrafi
+life.hobbies,travel,udhëtim
+life.hobbies,camping,kampim
+life.hobbies,football,futboll
+life.hobbies,cricket,kriket
+life.hobbies,badminton,badminton
+life.hobbies,volunteering,vullnetarizëm
+life.hobbies,learning,të mësuarit
+life.kids_play,toy,lodër
+life.kids_play,ball,top
+life.kids_play,doll,kukull
+life.kids_play,puzzle piece,pjesë enigme
+life.kids_play,building blocks,kuba ndërtimi
+life.kids_play,slide,rrëshqitëse
+life.kids_play,swing,lëkundëse
+life.kids_play,playground,lojtore
+life.kids_play,kite,balonë fluturuese
+life.kids_play,balloon,tullumbace
+life.kids_play,crayon,laps me dyll
+life.kids_play,coloring book,libër për ngjyrosje
+life.kids_play,story,përrallë
+life.kids_play,hide and seek,fshehurazi
+life.kids_play,jump rope,litar kërcimi
+life.kids_play,marbles,gurë loje
+life.kids_play,toy car,makinë lodër
+life.kids_play,sandbox,kuti me rërë
+life.kids_play,bicycle,biçikletë
+life.kids_play,play,luaj
+life.kids_play,laugh,qesh
+life.kids_play,race,garë
+life.kids_play,game,lojë
+life.kids_play,team,ekip
+life.appearance,tall,i gjatë
+life.appearance,short,i shkurtër
+life.appearance,thin,i hollë
+life.appearance,strong,i fortë
+life.appearance,young,i ri
+life.appearance,old,i vjetër
+life.appearance,beautiful,i bukur
+life.appearance,handsome,i pashëm
+life.appearance,neat,i rregullt
+life.appearance,black hair,flokë të zinj
+life.appearance,long hair,flokë të gjatë
+life.appearance,curly hair,flokë kaçurrela
+life.appearance,brown eyes,sy kafe
+life.appearance,smile,buzëqeshje
+life.appearance,glasses,syze
+life.appearance,hat,kapelë
+life.appearance,scarf,shall
+life.appearance,clean clothes,rroba të pastra
+life.appearance,pale,i zbehtë
+life.appearance,tanned,i nxirë
+life.appearance,wrinkle,rrudhë
+life.appearance,face,fytyrë
+life.appearance,height,gjatësi
+life.appearance,weight,peshë
+life.senses,sight,shikim
+life.senses,hearing,dëgjim
+life.senses,smell,nuhatje
+life.senses,taste,shije
+life.senses,touch,prekje
+life.senses,see,shoh
+life.senses,hear,dëgjoj
+life.senses,feel,ndiej
+life.senses,loud noise,zhurmë e madhe
+life.senses,silence,heshtje
+life.senses,sweet taste,shije e ëmbël
+life.senses,bitter,e hidhur
+life.senses,salty,e kripur
+life.senses,sour taste,shije e thartë
+life.senses,soft,e butë
+life.senses,rough,e ashpër
+life.senses,smooth,e lëmuar
+life.senses,hot,e nxehtë
+life.senses,cold,e ftohtë
+life.senses,fragrant,aromatik
+life.senses,bright light,dritë e fortë
+life.senses,sound,tingull
+life.senses,color,ngjyrë
+life.senses,blurry,i turbullt
+study.subjects,mathematics,matematikë
+study.subjects,science,shkencë
+study.subjects,physics,fizikë
+study.subjects,chemistry,kimi
+study.subjects,biology,biologji
+study.subjects,history,histori
+study.subjects,geography,gjeografi
+study.subjects,language,gjuhë
+study.subjects,literature,letërsi
+study.subjects,grammar,gramatikë
+study.subjects,art,art
+study.subjects,physical education,edukim fizik
+study.subjects,computer science,informatikë
+study.subjects,economics,ekonomi
+study.subjects,philosophy,filozofi
+study.subjects,psychology,psikologji
+study.subjects,medicine,mjekësi
+study.subjects,engineering,inxhinieri
+study.subjects,law,drejtësi
+study.subjects,astronomy,astronomi
+study.subjects,handwriting,shkrim dore
+study.subjects,reading,leximi
+study.subjects,spelling,drejtshkrim
+study.subjects,subject,lëndë
+study.math,number,numër
+study.math,addition,mbledhje
+study.math,subtraction,zbritje
+study.math,multiplication,shumëzim
+study.math,division,pjesëtim
+study.math,fraction,thyesë
+study.math,decimal,numër dhjetor
+study.math,percentage,përqindje
+study.math,equation,ekuacion
+study.math,angle,kënd
+study.math,triangle,trekëndësh
+study.math,square,katror
+study.math,circle,rreth
+study.math,rectangle,drejtkëndësh
+study.math,line,vijë
+study.math,area,sipërfaqe
+study.math,perimeter,perimetër
+study.math,volume,vëllim
+study.math,average,mesatare
+study.math,zero,zero
+study.math,even number,numër çift
+study.math,odd number,numër tek
+study.math,total,total
+study.math,calculate,llogaris
+study.science_lab,experiment,eksperiment
+study.science_lab,microscope,mikroskop
+study.science_lab,test tube,epruvetë
+study.science_lab,beaker,gotë laboratori
+study.science_lab,magnet,magnet
+study.science_lab,atom,atom
+study.science_lab,molecule,molekulë
+study.science_lab,energy,energji
+study.science_lab,force,forcë
+study.science_lab,gravity,gravitet
+study.science_lab,electricity,elektricitet
+study.science_lab,circuit,qark elektrik
+study.science_lab,temperature,temperaturë
+study.science_lab,measurement,matje
+study.science_lab,scale,shkallë matëse
+study.science_lab,result,rezultat
+study.science_lab,hypothesis,hipotezë
+study.science_lab,observation,vëzhgim
+study.science_lab,liquid,lëng
+study.science_lab,solid,e ngurtë
+study.science_lab,gas,gaz
+study.science_lab,oxygen,oksigjen
+study.science_lab,cell,qelizë
+study.science_lab,laboratory,laborator
+study.computing,program,program
+study.computing,software,softuer
+study.computing,hardware,harduer
+study.computing,file,skedar
+study.computing,folder,dosje
+study.computing,password,fjalëkalim
+study.computing,internet,internet
+study.computing,website,faqe interneti
+study.computing,email,email
+study.computing,download,shkarkoj
+study.computing,upload,ngarkoj
+study.computing,search,kërkim
+study.computing,click,klikim
+study.computing,data,të dhëna
+study.computing,code,kod
+study.computing,application,aplikacion
+study.computing,network,rrjet
+study.computing,virus,virus
+study.computing,backup,kopje rezervë
+study.computing,update,përditësim
+study.computing,account,llogari
+study.computing,link,lidhje
+study.computing,save,ruaj
+study.computing,delete,fshij
+study.phone_comm,phone call,telefonatë
+study.phone_comm,message,mesazh
+study.phone_comm,text message,SMS
+study.phone_comm,contact,kontakt
+study.phone_comm,phone number,numër telefoni
+study.phone_comm,signal,sinjal
+study.phone_comm,voicemail,postë zanore
+study.phone_comm,video call,video thirrje
+study.phone_comm,ring,bie zilja
+study.phone_comm,answer the phone,iu përgjigjem telefonit
+study.phone_comm,hang up,mbyll telefonin
+study.phone_comm,busy line,linjë e zënë
+study.phone_comm,wrong number,numër i gabuar
+study.phone_comm,speak slowly,flisni ngadalë
+study.phone_comm,repeat please,përsëritni ju lutem
+study.phone_comm,call back,telefono prapë
+study.phone_comm,leave a message,lë mesazh
+study.phone_comm,send,dërgoj
+study.phone_comm,receive,marr
+study.phone_comm,attachment,bashkëngjitje
+study.phone_comm,reply,përgjigjem
+study.phone_comm,forward,përcjell
+study.phone_comm,notification,njoftim
+study.phone_comm,online,në linjë
+study.adverbs,always,gjithmonë
+study.adverbs,never,kurrë
+study.adverbs,sometimes,ndonjëherë
+study.adverbs,often,shpesh
+study.adverbs,usually,zakonisht
+study.adverbs,rarely,rrallë
+study.adverbs,now,tani
+study.adverbs,soon,së shpejti
+study.adverbs,already,tashmë
+study.adverbs,yet,ende
+study.adverbs,again,përsëri
+study.adverbs,together,së bashku
+study.adverbs,quickly,shpejt
+study.adverbs,slowly,ngadalë
+study.adverbs,carefully,me kujdes
+study.adverbs,well,mirë
+study.adverbs,very,shumë
+study.adverbs,too,tepër
+study.adverbs,almost,pothuajse
+study.adverbs,only,vetëm
+study.adverbs,here,këtu
+study.adverbs,there,atje
+study.adverbs,everywhere,kudo
+study.adverbs,today,sot
+study.adverbs,tomorrow,nesër
+study.adverbs,yesterday,dje
+study.prepositions,in,në
+study.prepositions,on,mbi
+study.prepositions,under,nën
+study.prepositions,above,sipër
+study.prepositions,between,mes
+study.prepositions,behind,prapa
+study.prepositions,in front of,përpara
+study.prepositions,next to,pranë
+study.prepositions,near,afër
+study.prepositions,inside,brenda
+study.prepositions,outside,jashtë
+study.prepositions,with,me
+study.prepositions,without,pa
+study.prepositions,from,nga
+study.prepositions,to,te
+study.prepositions,for,për
+study.prepositions,about,rreth
+study.prepositions,before,para
+study.prepositions,after,pas
+study.prepositions,during,gjatë
+study.prepositions,until,deri
+study.prepositions,across,përtej
+study.prepositions,through,përmes
+study.prepositions,towards,drejt
+study.prepositions,around,përreth
+study.verbs_motion,go,shkoj
+study.verbs_motion,come,vij
+study.verbs_motion,walk,eci
+study.verbs_motion,run,vrapoj
+study.verbs_motion,jump,kërcej
+study.verbs_motion,climb,ngjitem
+study.verbs_motion,enter,hyj
+study.verbs_motion,leave,largohem
+study.verbs_motion,arrive,arrij
+study.verbs_motion,return,kthehem
+study.verbs_motion,turn,bëj kthesë
+study.verbs_motion,stop,ndalem
+study.verbs_motion,follow,ndjek
+study.verbs_motion,go across,kaloj
+study.verbs_motion,fall,bie
+study.verbs_motion,rise,ngrihem
+study.verbs_motion,move,lëviz
+study.verbs_motion,travel,udhëtoj
+study.verbs_motion,fly,fluturoj
+study.verbs_motion,swim,notoj
+study.verbs_motion,ride,hip
+study.verbs_motion,drive,ngas
+study.verbs_motion,carry,mbaj
+study.verbs_motion,push,shtyj
+study.verbs_motion,pull,tërheq
+study.verbs_mind,think,mendoj
+study.verbs_mind,know,di
+study.verbs_mind,understand,kuptoj
+study.verbs_mind,remember,mbaj mend
+study.verbs_mind,forget,harroj
+study.verbs_mind,believe,besoj
+study.verbs_mind,decide,vendos
+study.verbs_mind,imagine,imagjinoj
+study.verbs_mind,learn,mësoj
+study.verbs_mind,wonder,pyes veten
+study.verbs_mind,guess,hamendësoj
+study.verbs_mind,doubt,dyshoj
+study.verbs_mind,hope,shpresoj
+study.verbs_mind,want,dua
+study.verbs_mind,need,kam nevojë
+study.verbs_mind,like,pëlqej
+study.verbs_mind,prefer,preferoj
+study.verbs_mind,choose,zgjedh
+study.verbs_mind,agree,pajtohem
+study.verbs_mind,disagree,nuk pajtohem
+study.verbs_mind,focus,përqendrohem
+study.verbs_mind,notice,vërej
+study.verbs_mind,realize,vetëdijësohem
+study.verbs_mind,consider,marr parasysh
+study.business,company,kompani
+study.business,manager,menaxher
+study.business,employee,punonjës
+study.business,salary,rrogë
+study.business,contract,kontratë
+study.business,customer service,shërbim ndaj klientit
+study.business,profit,fitim
+study.business,price list,listë çmimesh
+study.business,invoice,faturë
+study.business,meeting room,sallë mbledhjesh
+study.business,project,projekt
+study.business,deadline,afat
+study.business,budget,buxhet
+study.business,client,klient
+study.business,partner,partner
+study.business,market,treg
+study.business,product,produkt
+study.business,service,shërbim
+study.business,report,raport
+study.business,goal,synim
+study.business,team leader,udhëheqës ekipi
+study.business,interview,intervistë
+study.business,resume,CV
+study.business,trade,tregti
+study.documents,document,dokument
+study.documents,form,formular
+study.documents,signature,nënshkrim
+study.documents,passport,pasaportë
+study.documents,identity card,kartë identiteti
+study.documents,certificate,certifikatë
+study.documents,letter,letër
+study.documents,envelope,zarf
+study.documents,stamp,pullë postare
+study.documents,copy,kopje
+study.documents,original,origjinal
+study.documents,application form,formular aplikimi
+study.documents,address,adresë
+study.documents,year of birth,viti i lindjes
+study.documents,name,emër
+study.documents,page,faqe
+study.documents,folder,dosje
+study.documents,paper,fletë
+study.documents,pen,stilolaps
+study.documents,print,printoj
+study.documents,scan,skanoj
+study.documents,fill in,plotësoj
+study.documents,sign,nënshkruaj
+study.documents,file,skedar
+study.media_news,news,lajme
+study.media_news,newspaper,gazetë
+study.media_news,magazine,revistë
+study.media_news,radio,radio
+study.media_news,television channel,kanal televiziv
+study.media_news,headline,titull
+study.media_news,article,artikull
+study.media_news,report,reportazh
+study.media_news,journalist,gazetar
+study.media_news,interview,intervistë
+study.media_news,documentary,dokumentar
+study.media_news,weather forecast,parashikim moti
+study.media_news,advertisement,reklamë
+study.media_news,source,burim
+study.media_news,fact,fakt
+study.media_news,opinion,opinion
+study.media_news,channel,kanal
+study.media_news,podcast,podkast
+study.media_news,video,video
+study.media_news,photo,foto
+study.media_news,subscribe,abonohem
+study.media_news,publish,publikoj
+study.media_news,read the news,lexoj lajmet
+study.media_news,watch,shikoj
+study.media_news,broadcast,transmetoj
+study.language_learning,word,fjalë
+study.language_learning,sentence,fjali
+study.language_learning,letter,shkronjë
+study.language_learning,alphabet,alfabet
+study.language_learning,pronunciation,shqiptim
+study.language_learning,meaning,kuptim
+study.language_learning,translation,përkthim
+study.language_learning,dictionary,fjalor
+study.language_learning,vocabulary,leksik
+study.language_learning,conversation,bisedë
+study.language_learning,question,pyetje
+study.language_learning,answer,përgjigje
+study.language_learning,example,shembull
+study.language_learning,mistake,gabim
+study.language_learning,correct,korrigjoj
+study.language_learning,practice,praktikë
+study.language_learning,lesson,mësim
+study.language_learning,accent,theks
+study.language_learning,native speaker,folës amtar
+study.language_learning,fluent,rrjedhshëm
+study.language_learning,beginner,fillestar
+study.language_learning,advanced,i avancuar
+study.language_learning,memorize,mësoj përmendësh
+study.language_learning,review,përsëris
+study.exams_study,exam,provim
+study.exams_study,test,test
+study.exams_study,grade,notë
+study.exams_study,pass,kaloj
+study.exams_study,fail,dështoj
+study.exams_study,homework,detyrë shtëpie
+study.exams_study,notebook,fletore
+study.exams_study,textbook,libër shkollor
+study.exams_study,timetable,orar mësimi
+study.exams_study,schedule,orar
+study.exams_study,revision,përsëritje
+study.exams_study,score,pikë
+study.exams_study,diploma,diplomë
+study.exams_study,degree,gradë
+study.exams_study,scholarship,bursë
+study.exams_study,semester,semestër
+study.exams_study,lecture,leksion
+study.exams_study,library,bibliotekë
+study.exams_study,student,student
+study.exams_study,university,universitet
+study.exams_study,school,shkollë
+study.exams_study,research,kërkim shkencor
+study.exams_study,knowledge,dije
+study.exams_study,concentrate,përqendrohem
+study.quantities,a lot,shumë
+study.quantities,a little,paksa
+study.quantities,many,të shumtë
+study.quantities,few,të paktë
+study.quantities,some,disa
+study.quantities,all,të gjithë
+study.quantities,none,asnjë
+study.quantities,half,gjysmë
+study.quantities,quarter,çerek
+study.quantities,double,dyfish
+study.quantities,pair,çift
+study.quantities,dozen,duzinë
+study.quantities,hundred,njëqind
+study.quantities,thousand,mijë
+study.quantities,million,milion
+study.quantities,kilogram,kilogram
+study.quantities,gram,gram
+study.quantities,liter,litër
+study.quantities,meter,metër
+study.quantities,kilometer,kilometër
+study.quantities,centimeter,centimetër
+study.quantities,piece,copë
+study.quantities,bunch,tufë
+study.quantities,enough,mjaftueshëm
+study.quantities,more,më shumë
+study.quantities,less,më pak
+study.calendar,day,ditë
+study.calendar,week,javë
+study.calendar,month,muaj
+study.calendar,year,vit
+study.calendar,Monday,e hënë
+study.calendar,Tuesday,e martë
+study.calendar,Wednesday,e mërkurë
+study.calendar,Thursday,e enjte
+study.calendar,Friday,e premte
+study.calendar,Saturday,e shtunë
+study.calendar,Sunday,e diel
+study.calendar,weekend,fundjavë
+study.calendar,January,janar
+study.calendar,February,shkurt
+study.calendar,March,mars
+study.calendar,April,prill
+study.calendar,May,maj
+study.calendar,June,qershor
+study.calendar,July,korrik
+study.calendar,August,gusht
+study.calendar,September,shtator
+study.calendar,October,tetor
+study.calendar,November,nëntor
+study.calendar,December,dhjetor
+study.calendar,season,stinë
+study.calendar,spring,pranverë
+study.calendar,summer,verë
+study.calendar,autumn,vjeshtë
+study.calendar,winter,dimër
+study.calendar,hour,orë
+study.calendar,minute,minutë
+study.calendar,second,sekondë
+study.calendar,noon,mesditë
+study.calendar,midnight,mesnatë
+study.calendar,calendar,kalendar
+study.calendar,day of the month,dita e muajit
+study.calendar,holiday,festë
+study.calendar,Ramadan,Ramazan
+study.calendar,Eid,Bajram
+world.geography,mountain,mal
+world.geography,hill,kodër
+world.geography,valley,luginë
+world.geography,river,lumë
+world.geography,lake,liqen
+world.geography,sea,det
+world.geography,ocean,oqean
+world.geography,island,ishull
+world.geography,desert,shkretëtirë
+world.geography,forest,pyll
+world.geography,plain,fushë
+world.geography,plateau,rrafshnaltë
+world.geography,coast,bregdet
+world.geography,beach,plazh
+world.geography,waterfall,ujëvarë
+world.geography,volcano,vullkan
+world.geography,cave,shpellë
+world.geography,map,hartë
+world.geography,continent,kontinent
+world.geography,north,veri
+world.geography,south,jug
+world.geography,east,lindje
+world.geography,west,perëndim
+world.geography,globe,glob
+world.water_sea,wave,dallgë
+world.water_sea,tide,baticë
+world.water_sea,salt water,ujë i kripur
+world.water_sea,fresh water,ujë i ëmbël
+world.water_sea,spring,burim
+world.water_sea,well,pus
+world.water_sea,pond,pellg
+world.water_sea,stream,përrua
+world.water_sea,rain,shi
+world.water_sea,flood,vërshim
+world.water_sea,dam,digë
+world.water_sea,bay,gji
+world.water_sea,harbor,port
+world.water_sea,boat,varkë
+world.water_sea,ship,anije
+world.water_sea,sail,vela
+world.water_sea,anchor,spirancë
+world.water_sea,lighthouse,far
+world.water_sea,shell,guaskë
+world.water_sea,coral,koral
+world.water_sea,sand,rërë
+world.water_sea,deep,i thellë
+world.water_sea,shallow,i cekët
+world.water_sea,drop,pikë
+world.countries,country,vend
+world.countries,capital,kryeqytet
+world.countries,flag,flamur
+world.countries,border,kufi
+world.countries,citizen,shtetas
+world.countries,nationality,kombësi
+world.countries,Saudi Arabia,Arabia Saudite
+world.countries,Egypt,Egjipt
+world.countries,Jordan,Jordani
+world.countries,Syria,Siri
+world.countries,Iraq,Irak
+world.countries,Turkey,Turqi
+world.countries,Iran,Iran
+world.countries,India,Indi
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Bangladesh
+world.countries,China,Kinë
+world.countries,Japan,Japoni
+world.countries,Indonesia,Indonezi
+world.countries,Malaysia,Malajzi
+world.countries,Russia,Rusi
+world.countries,Germany,Gjermani
+world.countries,France,Francë
+world.countries,Spain,Spanjë
+world.countries,Italy,Itali
+world.countries,United Kingdom,Mbretëria e Bashkuar
+world.countries,United States,Shtetet e Bashkuara
+world.countries,Canada,Kanada
+world.countries,Brazil,Brazil
+world.countries,Nigeria,Nigeri
+world.countries,Morocco,Maroko
+world.countries,Australia,Australi
+world.plants_trees,tree,pemë
+world.plants_trees,flower,lule
+world.plants_trees,rose,trëndafil
+world.plants_trees,grass,bar
+world.plants_trees,leaf,gjethe
+world.plants_trees,branch,degë
+world.plants_trees,root,rrënjë
+world.plants_trees,seed,farë
+world.plants_trees,trunk,trung
+world.plants_trees,bush,shkurre
+world.plants_trees,palm tree,palmë
+world.plants_trees,olive tree,ullar
+world.plants_trees,oak,lis
+world.plants_trees,pine,pishë
+world.plants_trees,bamboo,bambu
+world.plants_trees,cactus,kaktus
+world.plants_trees,moss,myshk
+world.plants_trees,petal,petal
+world.plants_trees,fruit tree,pemë frutore
+world.plants_trees,mango tree,pemë mango
+world.plants_trees,banana tree,pemë banane
+world.plants_trees,bloom,çel
+world.plants_trees,grow,rritem
+world.plants_trees,plant,mbjell
+world.farm,farm,fermë
+world.farm,farmer,fermer
+world.farm,field,arë
+world.farm,crop,kulturë bujqësore
+world.farm,harvest,vjelje
+world.farm,plow,plug
+world.farm,tractor,traktor
+world.farm,barn,hambar
+world.farm,irrigation,ujitje
+world.farm,wheat,grurë
+world.farm,rice,oriz
+world.farm,corn,misër
+world.farm,barley,elb
+world.farm,orchard,pemishte
+world.farm,greenhouse,serë
+world.farm,fertilizer,pleh
+world.farm,soil,dhe
+world.farm,scarecrow,trembës
+world.farm,well water,ujë pusi
+world.farm,hay,sanë
+world.farm,sheep,dele
+world.farm,cow,lopë
+world.farm,goat,dhi
+world.farm,chicken,pulë
+world.space,sun,diell
+world.space,moon,hënë
+world.space,star,yll
+world.space,planet,planet
+world.space,earth,Toka
+world.space,Mars,Marsi
+world.space,Jupiter,Jupiteri
+world.space,Saturn,Saturni
+world.space,galaxy,galaktikë
+world.space,sky,qiell
+world.space,cloud,re
+world.space,comet,kometë
+world.space,rocket,raketë
+world.space,astronaut,astronaut
+world.space,telescope,teleskop
+world.space,orbit,orbitë
+world.space,eclipse,eklips
+world.space,universe,gjithësi
+world.space,satellite,satelit
+world.space,space,hapësirë
+world.space,light year,vit dritë
+world.space,crescent moon,gjysmëhënë
+world.space,full moon,hënë e plotë
+world.space,night sky,qielli i natës
+world.environment,nature,natyrë
+world.environment,environment,mjedis
+world.environment,pollution,ndotje
+world.environment,recycling,riciklim
+world.environment,waste,mbetje
+world.environment,climate,klimë
+world.environment,energy saving,kursim energjie
+world.environment,solar energy,energji diellore
+world.environment,wind energy,energji e erës
+world.environment,clean air,ajër i pastër
+world.environment,drought,thatësirë
+world.environment,earthquake,tërmet
+world.environment,storm,stuhi
+world.environment,protect,mbroj
+world.environment,save water,kursim uji
+world.environment,plastic,plastikë
+world.environment,trash can,kosh mbeturinash
+world.environment,reuse,ripërdorim
+world.environment,green,jeshile
+world.environment,wildlife,jeta e egër
+world.environment,natural resources,burime natyrore
+world.environment,planet earth,planeti Tokë
+world.environment,temperature rise,rritja e temperaturës
+world.environment,garbage,plehra
+world.buildings_places,house,shtëpi
+world.buildings_places,apartment,apartament
+world.buildings_places,building,ndërtesë
+world.buildings_places,school,shkollë
+world.buildings_places,hospital,spital
+world.buildings_places,mosque,xhami
+world.buildings_places,library,bibliotekë
+world.buildings_places,bank,bankë
+world.buildings_places,post office,postë
+world.buildings_places,police station,stacion policie
+world.buildings_places,fire station,stacion zjarrfikësish
+world.buildings_places,market place,pazar
+world.buildings_places,park,park
+world.buildings_places,museum,muze
+world.buildings_places,stadium,stadium
+world.buildings_places,factory,fabrikë
+world.buildings_places,bakery,furrë buke
+world.buildings_places,pharmacy,farmaci
+world.buildings_places,university,universitet
+world.buildings_places,bridge,urë
+world.buildings_places,tower,kullë
+world.buildings_places,castle,kështjellë
+world.buildings_places,village,fshat
+world.buildings_places,city,qytet
+world.buildings_places,street,rrugë
+world.vehicles,car,makinë
+world.vehicles,bus,autobus
+world.vehicles,train,tren
+world.vehicles,airplane,aeroplan
+world.vehicles,bicycle,biçikletë
+world.vehicles,motorcycle,motoçikletë
+world.vehicles,truck,kamion
+world.vehicles,taxi,taksi
+world.vehicles,tram,tramvaj
+world.vehicles,metro,metro
+world.vehicles,helicopter,helikopter
+world.vehicles,ambulance car,ambulancë
+world.vehicles,tractor,traktor
+world.vehicles,scooter,skuter
+world.vehicles,rickshaw,rikshë
+world.vehicles,wheel,rrotë
+world.vehicles,engine,motor
+world.vehicles,fuel,karburant
+world.vehicles,tire,gomë
+world.vehicles,steering wheel,timon
+world.vehicles,seat belt,rrip sigurie
+world.vehicles,brake,frenë
+world.vehicles,horn,bori
+world.vehicles,license plate,targë
+world.airport,airport,aeroport
+world.airport,flight,fluturim
+world.airport,ticket,biletë
+world.airport,boarding pass,kartë imbarkimi
+world.airport,luggage,bagazh
+world.airport,suitcase,valixhe
+world.airport,passport control,kontroll pasaportash
+world.airport,customs,doganë
+world.airport,gate,dalje
+world.airport,runway,pistë
+world.airport,pilot,pilot
+world.airport,passenger,pasagjer
+world.airport,departure,nisje
+world.airport,arrival,mbërritje
+world.airport,delay,vonesë
+world.airport,check-in,regjistrim
+world.airport,window seat,ulëse në dritare
+world.airport,security check,kontroll sigurie
+world.airport,visa,vizë
+world.airport,baggage claim,marrja e bagazheve
+world.airport,take off,ngrihem në ajër
+world.airport,land,ulem
+world.airport,round trip,vajtje-ardhje
+world.airport,terminal,terminal
+world.hotel_tourism,hotel,hotel
+world.hotel_tourism,room,dhomë
+world.hotel_tourism,reception,pritje
+world.hotel_tourism,reservation,rezervim
+world.hotel_tourism,key card,kartë dhome
+world.hotel_tourism,breakfast included,mëngjesi përfshihet
+world.hotel_tourism,tourist,turist
+world.hotel_tourism,guide,guidë
+world.hotel_tourism,tour,turne
+world.hotel_tourism,souvenir,suvenir
+world.hotel_tourism,postcard,kartolinë
+world.hotel_tourism,sightseeing,vizitë turistike
+world.hotel_tourism,camera,aparat fotografik
+world.hotel_tourism,map,hartë
+world.hotel_tourism,vacation,pushime
+world.hotel_tourism,check out,lirimi i dhomës
+world.hotel_tourism,room for one,dhomë teke
+world.hotel_tourism,double room,dhomë dyshe
+world.hotel_tourism,towel service,shërbim peshqirësh
+world.hotel_tourism,elevator,ashensor
+world.hotel_tourism,view,pamje
+world.hotel_tourism,ancient site,vend antik
+world.hotel_tourism,travel bag,çantë udhëtimi
+world.sports_fitness,exercise,stërvitje
+world.sports_fitness,run,vrapim
+world.sports_fitness,walk,ecje
+world.sports_fitness,stretch,shtrirje
+world.sports_fitness,push-up,pompa
+world.sports_fitness,sit-up,shtrirje barku
+world.sports_fitness,yoga,joga
+world.sports_fitness,gym,palestër
+world.sports_fitness,coach,trajner
+world.sports_fitness,team sport,sport ekipor
+world.sports_fitness,match,ndeshje
+world.sports_fitness,goal,gol
+world.sports_fitness,referee,arbitër
+world.sports_fitness,winner,fitues
+world.sports_fitness,loser,humbës
+world.sports_fitness,medal,medalje
+world.sports_fitness,tennis,tenis
+world.sports_fitness,basketball,basketboll
+world.sports_fitness,volleyball,volejboll
+world.sports_fitness,wrestling,mundje
+world.sports_fitness,archery,gjuajtje me hark
+world.sports_fitness,jogging,vrapim i lehtë
+world.sports_fitness,sweat,djersë
+world.sports_fitness,warm up,ngrohje
+world.sports_fitness,fit,në formë
+world.professions,doctor,mjek
+world.professions,teacher,mësues
+world.professions,engineer,inxhinier
+world.professions,farmer,bujk
+world.professions,driver,shofer
+world.professions,pilot,pilot
+world.professions,nurse,infermier
+world.professions,lawyer,avokat
+world.professions,judge,gjykatës
+world.professions,police officer,polic
+world.professions,firefighter,zjarrfikës
+world.professions,baker,furrtar
+world.professions,tailor,rrobaqepës
+world.professions,carpenter,marangoz
+world.professions,plumber,hidraulik
+world.professions,electrician,elektricist
+world.professions,mechanic,mekanik
+world.professions,cook,kuzhinier
+world.professions,shopkeeper,dyqanxhi
+world.professions,accountant,kontabilist
+world.professions,programmer,programues
+world.professions,writer,shkrimtar
+world.professions,artist,artist
+world.professions,scientist,shkencëtar
+world.professions,pharmacist,farmacist
+world.workplace_tools,computer desk,tavolinë kompjuteri
+world.workplace_tools,stapler,kapëse zyre
+world.workplace_tools,scissors,gërshërë
+world.workplace_tools,ruler,vizore
+world.workplace_tools,pencil,laps
+world.workplace_tools,eraser,gomë
+world.workplace_tools,marker,marker
+world.workplace_tools,notepad,bllok shënimesh
+world.workplace_tools,calculator,makinë llogaritëse
+world.workplace_tools,whiteboard,tabelë e bardhë
+world.workplace_tools,projector,projektor
+world.workplace_tools,photocopier,fotokopjues
+world.workplace_tools,paper clip,kapëse letrash
+world.workplace_tools,helmet,kaskë
+world.workplace_tools,gloves,doreza
+world.workplace_tools,safety glasses,syze mbrojtëse
+world.workplace_tools,uniform,uniformë
+world.workplace_tools,badge,distinktiv
+world.workplace_tools,forklift,ngritës me pirun
+world.workplace_tools,crane,vinç
+world.workplace_tools,bulldozer,buldozer
+world.workplace_tools,wheelbarrow,karrocë dore
+world.workplace_tools,workbench,banak pune
+world.safety,danger,rrezik
+world.safety,safe,i sigurt
+world.safety,careful,kujdes
+world.safety,fire,zjarr
+world.safety,fire extinguisher,fikëse zjarri
+world.safety,emergency exit,dalje emergjente
+world.safety,help,ndihmë
+world.safety,police,polici
+world.safety,warning,paralajmërim
+world.safety,alarm,alarm
+world.safety,first aid kit,kuti e ndihmës së parë
+world.safety,seat belt safety,rrip sigurie
+world.safety,helmet safety,kaskë mbrojtëse
+world.safety,crosswalk,kalim këmbësorësh
+world.safety,traffic light,semafor
+world.safety,red light,dritë e kuqe
+world.safety,green light,dritë jeshile
+world.safety,speed limit,kufizim shpejtësie
+world.safety,accident,aksident
+world.safety,lost,i humbur
+world.safety,slippery,rrëshqitës
+world.safety,do not touch,mos prek
+world.safety,no entry,ndalohet hyrja
+world.safety,careful driving,drejtim i kujdesshëm
+world.directions,left,majtas
+world.directions,right,djathtas
+world.directions,straight,drejt
+world.directions,up,lart
+world.directions,down,poshtë
+world.directions,here,pikërisht këtu
+world.directions,there,pikërisht atje
+world.directions,far,larg
+world.directions,near,afër
+world.directions,corner,cep
+world.directions,intersection,kryqëzim
+world.directions,turn left,kthehu majtas
+world.directions,turn right,kthehu djathtas
+world.directions,go straight,shko drejt
+world.directions,opposite,përballë
+world.directions,beside,pranë
+world.directions,middle,në mes
+world.directions,where is,ku është
+world.directions,distance,distancë
+world.directions,address,adresë
+world.directions,road sign,shenjë rruge
+world.directions,map reading,leximi i hartës
+world.directions,lost way,humbje rruge
+world.directions,route,itinerar
+world.shapes_sizes,round,rrumbullak
+world.shapes_sizes,square shape,katror
+world.shapes_sizes,triangle shape,trekëndësh
+world.shapes_sizes,oval,ovale
+world.shapes_sizes,star shape,formë ylli
+world.shapes_sizes,straight line,vijë e drejtë
+world.shapes_sizes,curve,kurbë
+world.shapes_sizes,big,i madh
+world.shapes_sizes,small,i vogël
+world.shapes_sizes,huge,gjigant
+world.shapes_sizes,tiny,i vockël
+world.shapes_sizes,wide,i gjerë
+world.shapes_sizes,narrow,i ngushtë
+world.shapes_sizes,long,i gjatë
+world.shapes_sizes,thick,i trashë
+world.shapes_sizes,thin layer,shtresë e hollë
+world.shapes_sizes,flat,i sheshtë
+world.shapes_sizes,deep hole,gropë e thellë
+world.shapes_sizes,pattern,model
+world.shapes_sizes,striped,me vija
+world.shapes_sizes,dotted,me pika
+world.shapes_sizes,size,madhësi
+world.shapes_sizes,shape,formë
+world.shapes_sizes,corner point,pikë këndore
+world.materials,wood,dru
+world.materials,metal,metal
+world.materials,iron metal,hekur
+world.materials,steel,çelik
+world.materials,gold,ar
+world.materials,silver,argjend
+world.materials,copper,bakër
+world.materials,aluminum,alumin
+world.materials,glass material,xham
+world.materials,plastic material,plastikë
+world.materials,rubber,gomë
+world.materials,leather,lëkurë
+world.materials,cotton fabric,pambuk
+world.materials,wool,lesh
+world.materials,silk,mëndafsh
+world.materials,paper material,letër
+world.materials,cardboard,karton
+world.materials,stone,gur
+world.materials,brick,tullë
+world.materials,cement,çimento
+world.materials,clay,argjilë
+world.materials,concrete,beton
+world.materials,marble,mermer
+world.materials,ceramic,qeramikë
+world.wild_animals,lion,luan
+world.wild_animals,tiger,tigër
+world.wild_animals,elephant,elefant
+world.wild_animals,bear,ariu
+world.wild_animals,wolf,ujk
+world.wild_animals,fox,dhelpër
+world.wild_animals,deer,dre
+world.wild_animals,monkey,majmun
+world.wild_animals,giraffe,zhirafë
+world.wild_animals,zebra,zebër
+world.wild_animals,camel,deve
+world.wild_animals,leopard,leopard
+world.wild_animals,rhinoceros,rinoceront
+world.wild_animals,hippopotamus,hipopotam
+world.wild_animals,crocodile,krokodil
+world.wild_animals,snake,gjarpër
+world.wild_animals,turtle,breshkë
+world.wild_animals,rabbit,lepur
+world.wild_animals,squirrel,ketër
+world.wild_animals,jackal,çakall
+world.wild_animals,kangaroo,kangur
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,gazelë
+world.farm_pets,cat,mace
+world.farm_pets,dog,qen
+world.farm_pets,horse,kalë
+world.farm_pets,donkey,gomar
+world.farm_pets,cow farm,lopë
+world.farm_pets,buffalo,buall
+world.farm_pets,goat farm,dhi
+world.farm_pets,sheep farm,dele
+world.farm_pets,rooster,gjel
+world.farm_pets,duck,rosë
+world.farm_pets,goose,patë
+world.farm_pets,pigeon,pëllumb
+world.farm_pets,parrot,papagall
+world.farm_pets,fish pet,peshk dekorativ
+world.farm_pets,hamster,hamster
+world.farm_pets,kitten,kotele
+world.farm_pets,puppy,këlysh
+world.farm_pets,calf,viç
+world.farm_pets,lamb animal,qengj
+world.farm_pets,pet food,ushqim për kafshë
+world.farm_pets,pet,kafshë shtëpiake
+world.farm_pets,cage,kafaz
+world.farm_pets,leash,rrip qeni
+world.birds_insects,bird,zog
+world.birds_insects,eagle,shqiponjë
+world.birds_insects,owl,buf
+world.birds_insects,sparrow,harabel
+world.birds_insects,crow,sorrë
+world.birds_insects,falcon,skifter
+world.birds_insects,peacock,pallua
+world.birds_insects,swan,mjellmë
+world.birds_insects,ostrich,struc
+world.birds_insects,penguin,pinguin
+world.birds_insects,bee,bletë
+world.birds_insects,butterfly,flutur
+world.birds_insects,ant,milingonë
+world.birds_insects,fly,mizë
+world.birds_insects,mosquito,mushkonjë
+world.birds_insects,spider,merimangë
+world.birds_insects,beetle,brumbull
+world.birds_insects,grasshopper,karkalec bari
+world.birds_insects,dragonfly,pilivesa
+world.birds_insects,ladybug,mollëkuqe
+world.birds_insects,wing,krah
+world.birds_insects,nest,fole
+world.birds_insects,feather,pendë
+world.birds_insects,beehive,koshere
+world.sea_life,fish,peshk
+world.sea_life,whale,balenë
+world.sea_life,dolphin,delfin
+world.sea_life,shark,peshkaqen
+world.sea_life,octopus,oktapod
+world.sea_life,jellyfish,kandil deti
+world.sea_life,starfish,yll deti
+world.sea_life,seahorse,kalë deti
+world.sea_life,crab animal,gaforre
+world.sea_life,lobster,karavidhe
+world.sea_life,seal,fokë
+world.sea_life,turtle sea,breshkë deti
+world.sea_life,clam,molusk
+world.sea_life,seaweed,alga
+world.sea_life,fin,pendë peshku
+world.sea_life,scales,luspa
+world.sea_life,gills,verza
+world.sea_life,school of fish,tufë peshqish
+life.body_health,skin,lëkurë
+life.body_health,lip,buzë
+life.body_health,forehead,ballë
+life.body_health,eyebrow,vetull
+life.body_health,eyelash,qerpik
+life.body_health,palm,pëllëmbë
+life.body_health,fist,grusht
+life.body_health,thumb,gisht i madh
+life.body_health,nail,thua
+life.body_health,wrist,kyç dore
+life.body_health,ankle,kyç këmbe
+life.body_health,toe,gisht i këmbës
+life.body_health,waist,bel
+life.body_health,throat,fyt
+life.body_health,lung,mushkëri
+life.body_health,kidney,veshka
+life.body_health,spine,shtyllë kurrizore
+life.body_health,vein,venë
+life.body_health,tear,lot
+life.body_health,voice,zë
+life.relationships,man,mashkull
+life.relationships,woman,femër
+life.relationships,boy,djalë
+life.relationships,girl,vajzë
+life.relationships,baby,foshnjë
+life.relationships,child,fëmijë
+life.relationships,adult,i rritur
+life.relationships,elder,i moshuar
+life.relationships,people,njerëz
+life.relationships,person,person
+life.relationships,family,familje
+life.relationships,parents,prindër
+life.relationships,brother-in-law,kunat
+life.relationships,orphan,jetim
+life.relationships,widow,e ve
+life.relationships,leader,udhëheqës
+life.relationships,member,anëtar
+life.relationships,group,grup
+life.relationships,crowd,turmë
+life.relationships,pair of friends,dy miq
+study.verbs_daily,give,jap
+study.verbs_daily,take,marr
+study.verbs_daily,make,krijoj
+study.verbs_daily,say,them
+study.verbs_daily,tell,rrëfej
+study.verbs_daily,sit,ulem
+study.verbs_daily,stand,qëndroj
+study.verbs_daily,live,jetoj
+study.verbs_daily,find,gjej
+study.verbs_daily,lose,humbas
+study.verbs_daily,keep,mbaj
+study.verbs_daily,bring,sjell
+study.verbs_daily,show,tregoj
+study.verbs_daily,call,thërras
+study.verbs_daily,try,provoj
+study.verbs_daily,use,përdor
+study.verbs_daily,change,ndryshoj
+study.verbs_daily,build,ndërtoj
+study.verbs_daily,break,thyej
+study.verbs_daily,fix,riparoj
+study.verbs_daily,cut,pres
+study.verbs_daily,wash,laj
+study.verbs_daily,cook meal,gatuaj ushqim
+study.verbs_daily,eat,ha
+study.verbs_daily,drink,pi
+study.verbs_daily,sleep,fle
+study.verbs_daily,wake up,zgjohem
+study.verbs_daily,wear,vesh
+study.verbs_daily,open,hap
+study.verbs_daily,close,mbyll
+study.verbs_daily,buy,blej
+study.verbs_daily,pay for,paguaj për
+study.verbs_daily,meet,takohem
+study.verbs_daily,visit,vizitoj
+study.verbs_daily,invite,ftoj
+study.verbs_daily,thank,falënderoj
+study.verbs_daily,love,dashuroj
+study.verbs_daily,smile,buzëqesh
+study.verbs_daily,cry,qaj
+study.verbs_daily,shout,bërtas
+study.verbs_daily,whisper,pëshpëris
+study.verbs_daily,teach,jap mësim
+study.verbs_daily,count,numëroj
+study.verbs_daily,draw,vizatoj
+study.verbs_daily,sweep,fshij
+study.verbs_daily,pray,falem
+study.verbs_daily,rest,pushoj
+study.verbs_daily,born,lind
+study.verbs_daily,grow up,rritem
+study.verbs_daily,die,vdes
+life.produce,grape,rrush
+life.produce,apple,mollë
+life.produce,banana,banane
+life.produce,mango,mango
+life.produce,watermelon,shalqi
+life.produce,melon,pjepër
+life.produce,pear,dardhë
+life.produce,peach,pjeshkë
+life.produce,plum,kumbull
+life.produce,fig,fik
+life.produce,pomegranate,shegë
+life.produce,strawberry,luleshtrydhe
+life.produce,guava,guavë
+life.produce,papaya,papaja
+life.produce,tomato,domate
+life.produce,potato,patate
+life.produce,eggplant,patëllxhan
+life.produce,cauliflower,lulelakër
+life.produce,cabbage,lakër
+life.produce,peas,bizele
+life.produce,beans,fasule
+life.produce,okra,bamje
+life.produce,radish,rrepë
+life.produce,beetroot,panxhar
+life.produce,pumpkin,kungull
+life.produce,lettuce,marule
+life.produce,coriander,koriandër
+life.produce,parsley,majdanoz
+life.produce,mint,nenexhik
+life.produce,green chili,spec djegës jeshil
+life.spices_grains,oil,vaj
+life.spices_grains,salt,kripë
+life.spices_grains,black pepper,piper i zi
+life.spices_grains,cumin,qimnon
+life.spices_grains,turmeric,shafran i Indisë
+life.spices_grains,cinnamon,kanellë
+life.spices_grains,cardamom,kardamom
+life.spices_grains,clove,karafil
+life.spices_grains,vinegar,uthull
+life.spices_grains,lentils,thjerrëza
+life.spices_grains,chickpeas,qiqra
+life.spices_grains,oats,tërshërë
+life.spices_grains,semolina,smolinë
+life.spices_grains,yeast,maja
+life.spices_grains,baking powder,pluhur pjekjeje
+life.spices_grains,sesame,susam
+life.spices_grains,saffron spice,shafran
+life.spices_grains,ginger root,xhenxhefil
+life.spices_grains,garlic clove,thelpi hudhre
+life.spices_grains,cooking oil,vaj gatimi
+life.clothing,shirt,këmishë
+life.clothing,trousers,pantallona
+life.clothing,dress,fustan
+life.clothing,skirt,fund
+life.clothing,coat,pallto
+life.clothing,sweater,triko
+life.clothing,belt,rrip
+life.clothing,socks,çorape
+life.clothing,shoes,këpucë
+life.clothing,sandals,sandale
+life.clothing,boots,çizme
+life.clothing,pocket,xhep
+life.clothing,button,kopsë
+life.clothing,zipper,zinxhir
+life.clothing,sleeve,mëngë
+life.clothing,collar,jakë
+life.clothing,pajamas,pizhama
+life.clothing,traditional dress,veshje tradicionale
+life.clothing,headscarf,shami koke
+life.clothing,turban,çallmë
+life.clothing,cap,kasketë
+life.clothing,raincoat,pelerinë shiu
+life.clothing,gloves clothing,doreza
+life.clothing,umbrella,çadër
+life.clothing,uniform clothing,uniformë shkollore
+home.furniture,sofa bed,divan shtrat
+home.furniture,bunk bed,shtrat kateri
+home.furniture,dressing table,tavolinë tualeti
+home.furniture,wall shelf,raft muri
+home.furniture,office chair,karrige zyre
+home.furniture,folding chair,karrige e palosshme
+home.furniture,chest,arkë
+home.furniture,screen divider,ndarës dhome
+home.house_rooms,dining room,dhomë ngrënieje
+home.house_rooms,children's room,dhomë fëmijësh
+home.house_rooms,prayer room,dhomë namazi
+home.house_rooms,terrace,tarracë
+home.house_rooms,porch,hajat
+home.house_rooms,courtyard,oborr i brendshëm
+home.house_rooms,pantry,qilar
+home.house_rooms,stairs,shkallët
+home.house_rooms,chimney,oxhak
+home.house_rooms,fence,gardh
+home.tools_repair,paint,bojë
+home.tools_repair,paint roller,rul boje
+home.tools_repair,wire,tel
+home.tools_repair,pipe,tub
+home.tools_repair,tap,rubinet
+home.tools_repair,leak,rrjedhje
+home.tools_repair,crack,çarje
+home.tools_repair,hole,vrimë
+home.tools_repair,tool,vegël
+home.tools_repair,measure,mat
+home.tools_repair,tighten,shtrëngoj
+home.tools_repair,loosen,liroj
+home.tools_repair,paint wall,lyej murin
+home.electronics,earphones,kufje
+home.electronics,microphone,mikrofon
+home.electronics,webcam,kamerë interneti
+home.electronics,hard drive,disk i ngurtë
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,ekran me prekje
+home.electronics,fan,ventilator
+home.electronics,air conditioner,kondicioner
+home.electronics,heater,ngrohës
+home.electronics,refrigerator,frigorifer
+home.electronics,microwave,mikrovalë
+home.electronics,vacuum cleaner,fshesë me korrent
+home.electronics,water heater,ngrohës uji
+home.electronics,electric kettle,çajnik elektrik
+home.electronics,remote battery,bateri telekomande
+home.electronics,power cut,ndërprerje energjie
+home.electronics,turn on,ndez
+home.electronics,turn off,fik
+home.electronics,charge,karikoj
+home.electronics,plug in,fus në prizë
+life.drinks,cup of tea,një filxhan çaj
+life.drinks,cup of water,një gotë ujë
+life.drinks,glass,gotë
+life.drinks,bottle,shishe
+life.drinks,jug,brokë
+life.drinks,straw,kallam
+life.drinks,sugar in tea,sheqer në çaj
+life.drinks,black tea,çaj i zi
+life.drinks,spiced tea,çaj me erëza
+life.drinks,sweet drink,pije e ëmbël
+life.drinks,sip,pi gllënjkë
+life.drinks,quench thirst,shuaj etjen
+life.drinks,pour water,hedh ujë
+life.drinks,boiled water,ujë i zier
+life.dairy_bakery,paneer,djathë i bardhë
+life.dairy_bakery,naan,bukë naan
+life.dairy_bakery,roti,bukë e hollë
+life.dairy_bakery,paratha,bukë e shtresuar
+life.dairy_bakery,sandwich,sandviç
+life.dairy_bakery,pizza,pica
+life.dairy_bakery,cereal,drithëra
+life.dairy_bakery,omelette,omëletë
+life.dairy_bakery,boiled egg,vezë e zier
+life.dairy_bakery,fried egg,vezë syri
+life.dairy_bakery,whipped cream,krem i rrahur
+life.dairy_bakery,loaf,copë buke
+life.dairy_bakery,crumb,thërrime
+life.dairy_bakery,crust,kore buke
+life.meat_fish,rice and chicken,oriz me pulë
+life.meat_fish,fish curry,peshk me salcë
+life.meat_fish,chicken breast,gjoks pule
+life.meat_fish,goat meat,mish dhie
+life.meat_fish,sausage,sallam
+life.meat_fish,fresh meat,mish i freskët
+life.meat_fish,fishing net,rrjetë peshkimi
+life.meat_fish,fishbone,kockë peshku
+life.meat_fish,egg,vezë
+life.restaurant,waitress,kameriere
+life.restaurant,buffet,bufe
+life.restaurant,fast food,ushqim i shpejtë
+life.restaurant,café,kafene
+life.restaurant,canteen,kantinë
+life.restaurant,sweet dish,pjatë e ëmbël
+life.restaurant,spicy food,ushqim pikant
+life.restaurant,not spicy,jo pikant
+life.restaurant,water please,ujë ju lutem
+life.restaurant,the bill please,llogarinë ju lutem
+life.restaurant,enjoy your meal,ju bëftë mirë
+life.restaurant,I am vegetarian,jam vegjetarian
+life.restaurant,salt shaker,kripore
+life.restaurant,tray,tabaka
+life.personal_care,shaving,rruajtje
+life.personal_care,brushing teeth,larje e dhëmbëve
+life.personal_care,washing hair,larje e flokëve
+life.personal_care,trimming nails,prerje e thonjve
+life.personal_care,combing hair,krehje
+life.personal_care,ablution,abdest
+life.personal_care,bathroom mirror,pasqyra e banjës
+life.personal_care,bath towel,peshqir banje
+life.personal_care,hair dryer,tharëse flokësh
+life.personal_care,cream,krem
+life.personal_care,henna,kna
+life.personal_care,kohl,surme
+life.personal_care,oil massage,masazh me vaj
+life.medical,sick,i sëmurë
+life.medical,sore throat,dhimbje fyti
+life.medical,runny nose,rrjedhje hundësh
+life.medical,sneeze,teshtij
+life.medical,dizzy,marramendje
+life.medical,vomit,vjell
+life.medical,diarrhea,diarre
+life.medical,rash,skuqje
+life.medical,swelling,ënjtje
+life.medical,X-ray,rreze X
+life.medical,vaccination,vaksinim
+life.medical,eye drops,pika për sy
+life.medical,cough syrup,shurup për kollë
+life.medical,painkiller,qetësues dhimbjesh
+life.medical,ointment,vajosje
+life.medical,wheelchair,karrocë invalidi
+life.medical,crutches,paterica
+life.medical,health,shëndet
+life.medical,rest,pushim
+life.shopping,bargain,pazarllëk
+life.shopping,sale,ofertë
+life.shopping,brand,markë
+life.shopping,label,etiketë
+life.shopping,fresh,i freskët
+life.shopping,packet,paketë
+life.shopping,weigh,peshoj
+life.shopping,scale shop,peshore dyqani
+life.shopping,try on,provoj rrobat
+life.shopping,fitting room,dhomë prove
+life.shopping,return,kthim
+life.shopping,refund,rimbursim
+life.shopping,online shopping,blerje online
+life.shopping,delivery,dorëzim
+life.shopping,order online,porosit online
+life.shopping,shopping mall,qendër tregtare
+life.shopping,grocery store,dyqan ushqimor
+life.hobbies,reading books,lexim librash
+life.hobbies,painting pictures,pikturim
+life.hobbies,taking photos,bërje fotosh
+life.hobbies,growing plants,rritje bimësh
+life.hobbies,bird watching,vëzhgim zogjsh
+life.hobbies,walking in the park,shëtitje në park
+life.hobbies,board game,lojë tavoline
+life.hobbies,carrom,karrom
+life.hobbies,ludo,ludo
+life.hobbies,jigsaw,enigmë copash
+life.hobbies,embroidery,qëndisje
+life.hobbies,pottery,qeramikë
+life.hobbies,woodwork,punim druri
+life.hobbies,storytelling,tregim historish
+life.hobbies,learning languages,mësim gjuhësh
+life.hobbies,memorizing,mësim përmendësh
+life.hobbies,exploring,eksplorim

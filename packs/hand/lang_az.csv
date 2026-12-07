@@ -1,0 +1,1812 @@
+branch,en,az
+home.furniture,chair,stul
+home.furniture,table,stol
+home.furniture,sofa,divan
+home.furniture,bed,çarpayı
+home.furniture,wardrobe,şkaf
+home.furniture,bookshelf,kitab rəfi
+home.furniture,desk,yazı masası
+home.furniture,drawer,siyirmə
+home.furniture,stool,tabure
+home.furniture,armchair,kreslo
+home.furniture,cabinet,dolab
+home.furniture,shelf,rəf
+home.furniture,dining table,yemək masası
+home.furniture,coffee table,jurnal masası
+home.furniture,mirror,güzgü
+home.furniture,carpet,xalça
+home.furniture,curtain,pərdə
+home.furniture,cushion,balışça
+home.furniture,bench,skamya
+home.furniture,cupboard,qab-qacaq şkafı
+home.furniture,crib,beşik
+home.furniture,hanger,asılqan
+home.furniture,shoe rack,ayaqqabı rəfi
+home.furniture,nightstand,tumba
+home.house_rooms,living room,oturma otağı
+home.house_rooms,bedroom,yataq otağı
+home.house_rooms,kitchen,mətbəx
+home.house_rooms,bathroom,vannaxana
+home.house_rooms,toilet,tualet
+home.house_rooms,hall,zal
+home.house_rooms,balcony,balkon
+home.house_rooms,garage,qaraj
+home.house_rooms,attic,çardaq
+home.house_rooms,basement,zirzəmi
+home.house_rooms,roof,dam
+home.house_rooms,corridor,dəhliz
+home.house_rooms,staircase,pilləkən
+home.house_rooms,yard,həyət
+home.house_rooms,garden,bağ
+home.house_rooms,guest room,qonaq otağı
+home.house_rooms,study room,iş otağı
+home.house_rooms,storeroom,anbar
+home.house_rooms,laundry room,camaşırxana
+home.house_rooms,entrance,giriş
+home.house_rooms,ceiling,tavan
+home.house_rooms,floor,döşəmə
+home.house_rooms,wall,divar
+home.house_rooms,window sill,pəncərə altlığı
+home.tools_repair,hammer,çəkic
+home.tools_repair,screwdriver,vintburan
+home.tools_repair,wrench,qayka açarı
+home.tools_repair,pliers,kəlbətin
+home.tools_repair,saw,mişar
+home.tools_repair,drill,burğu
+home.tools_repair,nail,mıx
+home.tools_repair,screw,vint
+home.tools_repair,bolt,bolt
+home.tools_repair,nut,qayka
+home.tools_repair,ladder,nərdivan
+home.tools_repair,toolbox,alət qutusu
+home.tools_repair,tape measure,ruletka
+home.tools_repair,glue,yapışqan
+home.tools_repair,paintbrush,fırça
+home.tools_repair,sandpaper,zımpara
+home.tools_repair,spirit level,su tərəzisi
+home.tools_repair,flashlight,əl fənəri
+home.tools_repair,extension cord,uzadıcı
+home.tools_repair,spanner,açar
+home.tools_repair,chisel,iskənə
+home.tools_repair,shovel,bel
+home.tools_repair,rope,ip
+home.tools_repair,repair,təmir
+home.electronics,television,televizor
+home.electronics,remote control,pult
+home.electronics,computer,kompüter
+home.electronics,laptop,noutbuk
+home.electronics,tablet,planşet
+home.electronics,mobile phone,mobil telefon
+home.electronics,charger,şarj cihazı
+home.electronics,battery,batareya
+home.electronics,headset,qulaqlıq
+home.electronics,keyboard,klaviatura
+home.electronics,computer mouse,siçan
+home.electronics,monitor,monitor
+home.electronics,printer,printer
+home.electronics,camera,fotoaparat
+home.electronics,router,router
+home.electronics,cable,kabel
+home.electronics,plug,ştepsel
+home.electronics,socket,rozetka
+home.electronics,switch,elektrik açarı
+home.electronics,power bank,xarici batareya
+home.electronics,speaker,dinamik
+home.electronics,display,ekran
+home.electronics,flash drive,fləş kart
+home.electronics,smart watch,ağıllı saat
+home.bedding_laundry,pillow,yastıq
+home.bedding_laundry,blanket,ədyal
+home.bedding_laundry,bed sheet,döşəkağı
+home.bedding_laundry,mattress,döşək
+home.bedding_laundry,quilt,yorğan
+home.bedding_laundry,pillowcase,yastıq üzü
+home.bedding_laundry,duvet,qalın yorğan
+home.bedding_laundry,detergent,yuyucu toz
+home.bedding_laundry,washing machine,paltaryuyan maşın
+home.bedding_laundry,clothesline,paltar ipi
+home.bedding_laundry,clothes peg,paltar sancağı
+home.bedding_laundry,iron,ütü
+home.bedding_laundry,ironing board,ütü taxtası
+home.bedding_laundry,laundry basket,kir səbəti
+home.bedding_laundry,fabric softener,yumşaldıcı
+home.bedding_laundry,stain,ləkə
+home.bedding_laundry,dryer,qurutma maşını
+home.bedding_laundry,folded clothes,qatlanmış paltar
+home.bedding_laundry,bed cover,çarpayı örtüyü
+home.bedding_laundry,prayer mat,namaz səccadəsi
+home.cooking_tools,pot,qazan
+home.cooking_tools,pan,tava
+home.cooking_tools,frying pan,qızartma tavası
+home.cooking_tools,kettle,çaydan
+home.cooking_tools,ladle,çömçə
+home.cooking_tools,spatula,mətbəx kürəyi
+home.cooking_tools,whisk,çalğı
+home.cooking_tools,grater,sürtgəc
+home.cooking_tools,colander,süzgəc
+home.cooking_tools,cutting board,doğrama taxtası
+home.cooking_tools,rolling pin,oklava
+home.cooking_tools,measuring cup,ölçü stəkanı
+home.cooking_tools,pressure cooker,təzyiq qazanı
+home.cooking_tools,teapot,dəm çaydanı
+home.cooking_tools,tongs,maşa
+home.cooking_tools,peeler,soyucu
+home.cooking_tools,baking tray,bişirmə nimçəsi
+home.cooking_tools,lid,qapaq
+home.cooking_tools,mortar and pestle,həvəngdəstə
+home.cooking_tools,oven mitt,bişirici əlcək
+home.cooking_tools,blender,blender
+home.cooking_tools,strainer,ələk
+home.cooking_tools,apron,önlük
+home.doors_windows,door,qapı
+home.doors_windows,window,pəncərə
+home.doors_windows,handle,dəstək
+home.doors_windows,lock,qıfıl
+home.doors_windows,key,açar
+home.doors_windows,doorbell,qapı zəngi
+home.doors_windows,hinge,menteşə
+home.doors_windows,gate,darvaza
+home.doors_windows,glass,şüşə
+home.doors_windows,curtain rod,pərdə çubuğu
+home.doors_windows,shutter,pəncərə qapağı
+home.doors_windows,doorway,qapı aralığı
+home.doors_windows,frame,çərçivə
+home.doors_windows,screen door,torlu qapı
+home.doors_windows,blinds,jalüz
+home.doors_windows,peephole,qapı gözü
+home.doors_windows,latch,sürgü
+home.doors_windows,knock,döymək
+home.decor_light,lamp,lampa
+home.decor_light,light bulb,ampul
+home.decor_light,chandelier,çilçıraq
+home.decor_light,candle,şam
+home.decor_light,vase,güldan
+home.decor_light,picture frame,şəkil çərçivəsi
+home.decor_light,painting,rəsm əsəri
+home.decor_light,wallpaper,divar kağızı
+home.decor_light,clock,saat
+home.decor_light,rug,palaz
+home.decor_light,flower pot,gül qabı
+home.decor_light,night light,gecə lampası
+home.decor_light,lantern,fənər
+home.decor_light,shade,abajur
+home.decor_light,ornament,bəzək
+home.decor_light,sunlight,günəş işığı
+home.decor_light,shadow,kölgə
+home.decor_light,bright,parlaq
+home.decor_light,dim,solğun
+life.drinks,water,su
+life.drinks,juice,şirə
+life.drinks,tea,çay
+life.drinks,coffee,qəhvə
+life.drinks,milk,süd
+life.drinks,lemonade,limonad
+life.drinks,orange juice,portağal şirəsi
+life.drinks,apple juice,alma şirəsi
+life.drinks,mineral water,mineral su
+life.drinks,sparkling water,qazlı su
+life.drinks,soda,qazlı içki
+life.drinks,smoothie,smuzi
+life.drinks,milkshake,milkşeyk
+life.drinks,green tea,yaşıl çay
+life.drinks,mint tea,nanəli çay
+life.drinks,hot chocolate,isti şokolad
+life.drinks,buttermilk,ayran
+life.drinks,yogurt drink,qatıq içkisi
+life.drinks,coconut water,kokos suyu
+life.drinks,pomegranate juice,nar şirəsi
+life.drinks,carrot juice,yerkökü şirəsi
+life.drinks,ice,buz
+life.drinks,cold drink,soyuq içki
+life.drinks,hot drink,isti içki
+life.drinks,thirsty,susuz
+life.dairy_bakery,bread,çörək
+life.dairy_bakery,butter,kərə yağı
+life.dairy_bakery,cheese,pendir
+life.dairy_bakery,yogurt,qatıq
+life.dairy_bakery,cream,qaymaq
+life.dairy_bakery,cake,tort
+life.dairy_bakery,biscuit,biskvit
+life.dairy_bakery,toast,tost
+life.dairy_bakery,bun,bulka
+life.dairy_bakery,croissant,kruassan
+life.dairy_bakery,flour,un
+life.dairy_bakery,dough,xəmir
+life.dairy_bakery,bakery,çörəkxana
+life.dairy_bakery,pie,piroq
+life.dairy_bakery,muffin,keks
+life.dairy_bakery,baguette,baget
+life.dairy_bakery,flatbread,lavaş
+life.dairy_bakery,fresh cheese,təzə pendir
+life.dairy_bakery,ghee,əridilmiş yağ
+life.dairy_bakery,cream cheese,kremli pendir
+life.dairy_bakery,sliced bread,doğranmış çörək
+life.dairy_bakery,whole wheat bread,bütövdənli çörək
+life.dairy_bakery,egg,yumurta
+life.dairy_bakery,baked,bişmiş
+life.meat_fish,chicken,toyuq
+life.meat_fish,beef,mal əti
+life.meat_fish,lamb,quzu əti
+life.meat_fish,mutton,qoyun əti
+life.meat_fish,fish,balıq
+life.meat_fish,shrimp,krevet
+life.meat_fish,tuna,tuna balığı
+life.meat_fish,salmon,qızılbalıq
+life.meat_fish,minced meat,qiymə
+life.meat_fish,meatball,küftə
+life.meat_fish,kebab,kabab
+life.meat_fish,grilled chicken,qrildə toyuq
+life.meat_fish,roast,sobada bişmiş
+life.meat_fish,steak,bifşteks
+life.meat_fish,liver,qaraciyər
+life.meat_fish,turkey,hind toyuğu
+life.meat_fish,sardine,sardina
+life.meat_fish,crab,krab
+life.meat_fish,fish fillet,balıq filesi
+life.meat_fish,bone broth,sümük bulyonu
+life.meat_fish,halal meat,halal ət
+life.meat_fish,fresh fish,təzə balıq
+life.meat_fish,frozen meat,dondurulmuş ət
+life.meat_fish,butcher,qəssab
+life.sweets_snacks,chocolate,şokolad
+life.sweets_snacks,candy,konfet
+life.sweets_snacks,ice cream,dondurma
+life.sweets_snacks,cookie,peçenye
+life.sweets_snacks,chips,çips
+life.sweets_snacks,popcorn,popkorn
+life.sweets_snacks,nuts,qoz-fındıq
+life.sweets_snacks,almond,badam
+life.sweets_snacks,peanut,yerfındığı
+life.sweets_snacks,cashew,kaşu
+life.sweets_snacks,raisin,kişmiş
+life.sweets_snacks,dates,xurma
+life.sweets_snacks,honey,bal
+life.sweets_snacks,jam,mürəbbə
+life.sweets_snacks,pudding,pudinq
+life.sweets_snacks,sweet,şirin
+life.sweets_snacks,baklava,paxlava
+life.sweets_snacks,donut,ponçik
+life.sweets_snacks,dried fruit,quru meyvə
+life.sweets_snacks,granola,qranola
+life.sweets_snacks,pancake,blin
+life.sweets_snacks,snack,qəlyanaltı
+life.sweets_snacks,sugar,şəkər
+life.sweets_snacks,sweetness,şirinlik
+life.sweets_snacks,dessert,desert
+life.cooking_methods,boil,qaynatmaq
+life.cooking_methods,fry,qızartmaq
+life.cooking_methods,bake,bişirmək
+life.cooking_methods,grill,közdə bişirmək
+life.cooking_methods,steam,buxarda bişirmək
+life.cooking_methods,roast,qovurmaq
+life.cooking_methods,stir,qarışdırmaq
+life.cooking_methods,chop,doğramaq
+life.cooking_methods,slice,dilimləmək
+life.cooking_methods,peel,soymaq
+life.cooking_methods,mix,qatmaq
+life.cooking_methods,knead,yoğurmaq
+life.cooking_methods,pour,tökmək
+life.cooking_methods,season,ədviyyat qatmaq
+life.cooking_methods,wash vegetables,tərəvəzi yumaq
+life.cooking_methods,cook,yemək hazırlamaq
+life.cooking_methods,heat,qızdırmaq
+life.cooking_methods,cool down,soyutmaq
+life.cooking_methods,taste,dadmaq
+life.cooking_methods,serve,süfrəyə vermək
+life.cooking_methods,stew,yavaş-yavaş bişirmək
+life.cooking_methods,sprinkle,səpmək
+life.cooking_methods,cut into cubes,kub şəklində doğramaq
+life.cooking_methods,cooked,bişirilmiş
+life.restaurant,restaurant,restoran
+life.restaurant,menu,menyu
+life.restaurant,waiter,ofisiant
+life.restaurant,bill,hesab
+life.restaurant,table for two,iki nəfərlik masa
+life.restaurant,order,sifariş
+life.restaurant,breakfast,səhər yeməyi
+life.restaurant,lunch,nahar
+life.restaurant,dinner,şam yeməyi
+life.restaurant,starter,ilkin yemək
+life.restaurant,main course,əsas yemək
+life.restaurant,tip,çay pulu
+life.restaurant,napkin,salfet
+life.restaurant,plate,boşqab
+life.restaurant,fork,çəngəl
+life.restaurant,spoon,qaşıq
+life.restaurant,knife,bıçaq
+life.restaurant,cup,fincan
+life.restaurant,bowl,kasa
+life.restaurant,reservation,rezervasiya
+life.restaurant,delicious,dadlı
+life.restaurant,hungry,ac
+life.restaurant,full,tox
+life.restaurant,takeaway,özü ilə aparmaq
+life.restaurant,chef,aşpaz
+life.personal_care,soap,sabun
+life.personal_care,shampoo,şampun
+life.personal_care,toothbrush,diş fırçası
+life.personal_care,toothpaste,diş pastası
+life.personal_care,towel,dəsmal
+life.personal_care,comb,daraq
+life.personal_care,razor,ülgüc
+life.personal_care,perfume,ətir
+life.personal_care,lotion,losyon
+life.personal_care,sunscreen,günəşdən qoruyucu krem
+life.personal_care,nail clipper,dırnaq qayçısı
+life.personal_care,tissue,kağız dəsmal
+life.personal_care,deodorant,dezodorant
+life.personal_care,hair oil,saç yağı
+life.personal_care,cotton,pambıq
+life.personal_care,mouthwash,ağız çalayıcı
+life.personal_care,miswak,misvak
+life.personal_care,face wash,üz yuyucu
+life.personal_care,hand wash,əl sabunu
+life.personal_care,bath,hamam
+life.personal_care,haircut,saç kəsimi
+life.personal_care,beard,saqqal
+life.personal_care,clean hands,təmiz əllər
+life.personal_care,hygiene,gigiyena
+life.personal_care,mirror,güzgü
+life.medical,medicine,dərman
+life.medical,tablet,həb
+life.medical,syrup,sirop
+life.medical,injection,iynə
+life.medical,bandage,bint
+life.medical,thermometer,termometr
+life.medical,fever,hərarət
+life.medical,cough,öskürək
+life.medical,cold,soyuqdəymə
+life.medical,headache,baş ağrısı
+life.medical,stomachache,qarın ağrısı
+life.medical,toothache,diş ağrısı
+life.medical,pain,ağrı
+life.medical,wound,yara
+life.medical,first aid,ilk yardım
+life.medical,ambulance,təcili yardım
+life.medical,pharmacy,aptek
+life.medical,nurse,tibb bacısı
+life.medical,dentist,diş həkimi
+life.medical,patient,xəstə
+life.medical,prescription,resept
+life.medical,surgery,əməliyyat
+life.medical,recovery,sağalma
+life.medical,healthy,sağlam
+life.personality,kind,mehriban
+life.personality,honest,dürüst
+life.personality,brave,cəsur
+life.personality,patient,səbirli
+life.personality,polite,nəzakətli
+life.personality,generous,səxavətli
+life.personality,funny,gülməli
+life.personality,smart,ağıllı
+life.personality,shy,utancaq
+life.personality,lazy,tənbəl
+life.personality,hardworking,zəhmətkeş
+life.personality,calm,sakit
+life.personality,curious,maraqlı
+life.personality,careful,diqqətli
+life.personality,creative,yaradıcı
+life.personality,modest,təvazökar
+life.personality,trustworthy,etibarlı
+life.personality,friendly,səmimi
+life.personality,determined,qətiyyətli
+life.personality,grateful,minnətdar
+life.personality,stubborn,inadkar
+life.personality,responsible,məsuliyyətli
+life.personality,selfish,eqoist
+life.personality,cheerful,şən
+life.relationships,friend,dost
+life.relationships,neighbor,qonşu
+life.relationships,colleague,həmkar
+life.relationships,classmate,sinif yoldaşı
+life.relationships,teacher,müəllim
+life.relationships,guest,qonaq
+life.relationships,host,ev sahibi
+life.relationships,relative,qohum
+life.relationships,cousin,əmi uşağı
+life.relationships,uncle,əmi
+life.relationships,aunt,xala
+life.relationships,grandfather,baba
+life.relationships,grandmother,nənə
+life.relationships,nephew,qardaş oğlu
+life.relationships,niece,qardaş qızı
+life.relationships,twin,əkiz
+life.relationships,husband,ər
+life.relationships,wife,arvad
+life.relationships,in-laws,qayınata-qayınana
+life.relationships,stranger,yad adam
+life.relationships,community,icma
+life.relationships,trust,etibar
+life.relationships,help,kömək
+life.relationships,visit,ziyarət
+life.relationships,promise,söz
+life.shopping,shop,mağaza
+life.shopping,market,bazar
+life.shopping,supermarket,supermarket
+life.shopping,price,qiymət
+life.shopping,discount,endirim
+life.shopping,cash,nağd pul
+life.shopping,credit card,kredit kartı
+life.shopping,receipt,çek
+life.shopping,basket,səbət
+life.shopping,shopping cart,alış-veriş arabası
+life.shopping,cashier,kassir
+life.shopping,customer,müştəri
+life.shopping,seller,satıcı
+life.shopping,buy,almaq
+life.shopping,sell,satmaq
+life.shopping,pay,ödəmək
+life.shopping,change,xırda pul
+life.shopping,expensive,bahalı
+life.shopping,cheap,ucuz
+life.shopping,size,ölçü
+life.shopping,fit,yaraşmaq
+life.shopping,bag,çanta
+life.shopping,shopping list,alış siyahısı
+life.shopping,open,açıq
+life.shopping,closed,bağlı
+life.hobbies,reading,oxu
+life.hobbies,drawing,rəsm çəkmək
+life.hobbies,painting,boyakarlıq
+life.hobbies,photography,fotoqrafiya
+life.hobbies,gardening,bağçılıq
+life.hobbies,cooking,yemək bişirmə
+life.hobbies,fishing,balıq tutma
+life.hobbies,hiking,piyada gəzinti
+life.hobbies,cycling,velosiped sürmə
+life.hobbies,swimming,üzgüçülük
+life.hobbies,chess,şahmat
+life.hobbies,puzzle,tapmaca
+life.hobbies,collecting,kolleksiya yığmaq
+life.hobbies,knitting,toxuma
+life.hobbies,sewing,tikiş
+life.hobbies,writing,yazı
+life.hobbies,calligraphy,xəttatlıq
+life.hobbies,travel,səyahət
+life.hobbies,camping,düşərgə
+life.hobbies,football,futbol
+life.hobbies,cricket,kriket
+life.hobbies,badminton,badminton
+life.hobbies,volunteering,könüllülük
+life.hobbies,learning,öyrənmə
+life.kids_play,toy,oyuncaq
+life.kids_play,ball,top
+life.kids_play,doll,kukla
+life.kids_play,puzzle piece,tapmaca parçası
+life.kids_play,building blocks,konstruktor
+life.kids_play,slide,sürüşkən
+life.kids_play,swing,yellənçək
+life.kids_play,playground,oyun meydançası
+life.kids_play,kite,uçurtma
+life.kids_play,balloon,şar
+life.kids_play,crayon,rəngli karandaş
+life.kids_play,coloring book,boyama kitabı
+life.kids_play,story,nağıl
+life.kids_play,hide and seek,gizlənpaç
+life.kids_play,jump rope,ip tullanmaq
+life.kids_play,marbles,şüşə şarlar
+life.kids_play,toy car,oyuncaq maşın
+life.kids_play,sandbox,qum qutusu
+life.kids_play,bicycle,velosiped
+life.kids_play,play,oynamaq
+life.kids_play,laugh,gülmək
+life.kids_play,race,yarış
+life.kids_play,game,oyun
+life.kids_play,team,komanda
+life.appearance,tall,hündür
+life.appearance,short,alçaq
+life.appearance,thin,arıq
+life.appearance,strong,güclü
+life.appearance,young,gənc
+life.appearance,old,yaşlı
+life.appearance,beautiful,gözəl
+life.appearance,handsome,yaraşıqlı
+life.appearance,neat,səliqəli
+life.appearance,black hair,qara saç
+life.appearance,long hair,uzun saç
+life.appearance,curly hair,qıvrım saç
+life.appearance,brown eyes,qəhvəyi gözlər
+life.appearance,smile,təbəssüm
+life.appearance,glasses,eynək
+life.appearance,hat,papaq
+life.appearance,scarf,şərf
+life.appearance,clean clothes,təmiz paltar
+life.appearance,pale,solğun
+life.appearance,tanned,qaralmış
+life.appearance,wrinkle,qırış
+life.appearance,face,üz
+life.appearance,height,boy
+life.appearance,weight,çəki
+life.senses,sight,görmə
+life.senses,hearing,eşitmə
+life.senses,smell,qoxu
+life.senses,taste,dad
+life.senses,touch,toxunma
+life.senses,see,görmək
+life.senses,hear,eşitmək
+life.senses,feel,hiss etmək
+life.senses,loud noise,yüksək səs-küy
+life.senses,silence,sükut
+life.senses,sweet taste,şirin dad
+life.senses,bitter,acı
+life.senses,salty,şor
+life.senses,sour taste,turş dad
+life.senses,soft,yumşaq
+life.senses,rough,kələ-kötür
+life.senses,smooth,hamar
+life.senses,hot,isti
+life.senses,cold,soyuq
+life.senses,fragrant,ətirli
+life.senses,bright light,parlaq işıq
+life.senses,sound,səs
+life.senses,color,rəng
+life.senses,blurry,bulanıq
+study.subjects,mathematics,riyaziyyat
+study.subjects,science,elm
+study.subjects,physics,fizika
+study.subjects,chemistry,kimya
+study.subjects,biology,biologiya
+study.subjects,history,tarix
+study.subjects,geography,coğrafiya
+study.subjects,language,dil
+study.subjects,literature,ədəbiyyat
+study.subjects,grammar,qrammatika
+study.subjects,art,incəsənət
+study.subjects,physical education,bədən tərbiyəsi
+study.subjects,computer science,informatika
+study.subjects,economics,iqtisadiyyat
+study.subjects,philosophy,fəlsəfə
+study.subjects,psychology,psixologiya
+study.subjects,medicine,tibb
+study.subjects,engineering,mühəndislik
+study.subjects,law,hüquq
+study.subjects,astronomy,astronomiya
+study.subjects,handwriting,əl yazısı
+study.subjects,reading,oxumaq
+study.subjects,spelling,orfoqrafiya
+study.subjects,subject,fənn
+study.math,number,say
+study.math,addition,toplama
+study.math,subtraction,çıxma
+study.math,multiplication,vurma
+study.math,division,bölmə
+study.math,fraction,kəsr
+study.math,decimal,onluq kəsr
+study.math,percentage,faiz
+study.math,equation,tənlik
+study.math,angle,bucaq
+study.math,triangle,üçbucaq
+study.math,square,kvadrat
+study.math,circle,dairə
+study.math,rectangle,düzbucaqlı
+study.math,line,xətt
+study.math,area,sahə
+study.math,perimeter,perimetr
+study.math,volume,həcm
+study.math,average,orta
+study.math,zero,sıfır
+study.math,even number,cüt ədəd
+study.math,odd number,tək ədəd
+study.math,total,cəm
+study.math,calculate,hesablamaq
+study.science_lab,experiment,təcrübə
+study.science_lab,microscope,mikroskop
+study.science_lab,test tube,sınaq şüşəsi
+study.science_lab,beaker,kimya stəkanı
+study.science_lab,magnet,maqnit
+study.science_lab,atom,atom
+study.science_lab,molecule,molekul
+study.science_lab,energy,enerji
+study.science_lab,force,qüvvə
+study.science_lab,gravity,cazibə qüvvəsi
+study.science_lab,electricity,elektrik
+study.science_lab,circuit,elektrik dövrəsi
+study.science_lab,temperature,temperatur
+study.science_lab,measurement,ölçmə
+study.science_lab,scale,tərəzi
+study.science_lab,result,nəticə
+study.science_lab,hypothesis,fərziyyə
+study.science_lab,observation,müşahidə
+study.science_lab,liquid,maye
+study.science_lab,solid,bərk cisim
+study.science_lab,gas,qaz
+study.science_lab,oxygen,oksigen
+study.science_lab,cell,hüceyrə
+study.science_lab,laboratory,laboratoriya
+study.computing,program,proqram
+study.computing,software,proqram təminatı
+study.computing,hardware,aparat təminatı
+study.computing,file,fayl
+study.computing,folder,qovluq
+study.computing,password,parol
+study.computing,internet,internet
+study.computing,website,veb-sayt
+study.computing,email,e-poçt
+study.computing,download,endirmək
+study.computing,upload,yükləmək
+study.computing,search,axtarış
+study.computing,click,klik
+study.computing,data,məlumat
+study.computing,code,kod
+study.computing,application,tətbiq
+study.computing,network,şəbəkə
+study.computing,virus,virus
+study.computing,backup,ehtiyat nüsxə
+study.computing,update,yeniləmə
+study.computing,account,hesab
+study.computing,link,keçid
+study.computing,save,yadda saxlamaq
+study.computing,delete,silmək
+study.phone_comm,phone call,telefon zəngi
+study.phone_comm,message,mesaj
+study.phone_comm,text message,SMS
+study.phone_comm,contact,kontakt
+study.phone_comm,phone number,telefon nömrəsi
+study.phone_comm,signal,siqnal
+study.phone_comm,voicemail,səsli poçt
+study.phone_comm,video call,video zəng
+study.phone_comm,ring,zəng çalmaq
+study.phone_comm,answer the phone,telefona cavab vermək
+study.phone_comm,hang up,dəstəyi asmaq
+study.phone_comm,busy line,məşğul xətt
+study.phone_comm,wrong number,səhv nömrə
+study.phone_comm,speak slowly,yavaş danışmaq
+study.phone_comm,repeat please,təkrar edin
+study.phone_comm,call back,geri zəng etmək
+study.phone_comm,leave a message,mesaj qoymaq
+study.phone_comm,send,göndərmək
+study.phone_comm,receive,qəbul etmək
+study.phone_comm,attachment,əlavə
+study.phone_comm,reply,cavab vermək
+study.phone_comm,forward,yönləndirmək
+study.phone_comm,notification,bildiriş
+study.phone_comm,online,onlayn
+study.adverbs,always,həmişə
+study.adverbs,never,heç vaxt
+study.adverbs,sometimes,bəzən
+study.adverbs,often,tez-tez
+study.adverbs,usually,adətən
+study.adverbs,rarely,nadir hallarda
+study.adverbs,now,indi
+study.adverbs,soon,tezliklə
+study.adverbs,already,artıq
+study.adverbs,yet,hələ
+study.adverbs,again,yenidən
+study.adverbs,together,birlikdə
+study.adverbs,quickly,tez
+study.adverbs,slowly,yavaş
+study.adverbs,carefully,diqqətlə
+study.adverbs,well,yaxşı
+study.adverbs,very,çox
+study.adverbs,too,həddindən artıq
+study.adverbs,almost,demək olar ki
+study.adverbs,only,yalnız
+study.adverbs,here,burada
+study.adverbs,there,orada
+study.adverbs,everywhere,hər yerdə
+study.adverbs,today,bu gün
+study.adverbs,tomorrow,sabah
+study.adverbs,yesterday,dünən
+study.prepositions,in,içində
+study.prepositions,on,üstündə
+study.prepositions,under,altında
+study.prepositions,above,yuxarıda
+study.prepositions,between,arasında
+study.prepositions,behind,arxasında
+study.prepositions,in front of,qarşısında
+study.prepositions,next to,yanında
+study.prepositions,near,yaxınlığında
+study.prepositions,inside,daxildə
+study.prepositions,outside,xaricdə
+study.prepositions,with,ilə
+study.prepositions,without,olmadan
+study.prepositions,from,-dən
+study.prepositions,to,-ə
+study.prepositions,for,üçün
+study.prepositions,about,haqqında
+study.prepositions,before,əvvəl
+study.prepositions,after,sonra
+study.prepositions,during,ərzində
+study.prepositions,until,qədər
+study.prepositions,across,o tərəfə
+study.prepositions,through,içindən
+study.prepositions,towards,tərəfə
+study.prepositions,around,ətrafında
+study.verbs_motion,go,getmək
+study.verbs_motion,come,gəlmək
+study.verbs_motion,walk,piyada getmək
+study.verbs_motion,run,qaçmaq
+study.verbs_motion,jump,tullanmaq
+study.verbs_motion,climb,dırmanmaq
+study.verbs_motion,enter,daxil olmaq
+study.verbs_motion,leave,tərk etmək
+study.verbs_motion,arrive,çatmaq
+study.verbs_motion,return,qayıtmaq
+study.verbs_motion,turn,dönmək
+study.verbs_motion,stop,dayanmaq
+study.verbs_motion,follow,izləmək
+study.verbs_motion,go across,keçmək
+study.verbs_motion,fall,düşmək
+study.verbs_motion,rise,qalxmaq
+study.verbs_motion,move,hərəkət etmək
+study.verbs_motion,travel,səyahət etmək
+study.verbs_motion,fly,uçmaq
+study.verbs_motion,swim,üzmək
+study.verbs_motion,ride,minmək
+study.verbs_motion,drive,sürmək
+study.verbs_motion,carry,daşımaq
+study.verbs_motion,push,itələmək
+study.verbs_motion,pull,dartmaq
+study.verbs_mind,think,düşünmək
+study.verbs_mind,know,bilmək
+study.verbs_mind,understand,anlamaq
+study.verbs_mind,remember,xatırlamaq
+study.verbs_mind,forget,unutmaq
+study.verbs_mind,believe,inanmaq
+study.verbs_mind,decide,qərar vermək
+study.verbs_mind,imagine,təsəvvür etmək
+study.verbs_mind,learn,öyrənmək
+study.verbs_mind,wonder,maraqlanmaq
+study.verbs_mind,guess,təxmin etmək
+study.verbs_mind,doubt,şübhə etmək
+study.verbs_mind,hope,ümid etmək
+study.verbs_mind,want,istəmək
+study.verbs_mind,need,ehtiyacı olmaq
+study.verbs_mind,like,xoşlamaq
+study.verbs_mind,prefer,üstün tutmaq
+study.verbs_mind,choose,seçmək
+study.verbs_mind,agree,razılaşmaq
+study.verbs_mind,disagree,razı olmamaq
+study.verbs_mind,focus,diqqət yetirmək
+study.verbs_mind,notice,fərq etmək
+study.verbs_mind,realize,dərk etmək
+study.verbs_mind,consider,nəzərə almaq
+study.business,company,şirkət
+study.business,manager,müdir
+study.business,employee,işçi
+study.business,salary,maaş
+study.business,contract,müqavilə
+study.business,customer service,müştəri xidməti
+study.business,profit,mənfəət
+study.business,price list,qiymət siyahısı
+study.business,invoice,faktura
+study.business,meeting room,iclas otağı
+study.business,project,layihə
+study.business,deadline,son tarix
+study.business,budget,büdcə
+study.business,client,müştəri
+study.business,partner,tərəfdaş
+study.business,market,bazar
+study.business,product,məhsul
+study.business,service,xidmət
+study.business,report,hesabat
+study.business,goal,məqsəd
+study.business,team leader,komanda lideri
+study.business,interview,müsahibə
+study.business,resume,rezyume
+study.business,trade,ticarət
+study.documents,document,sənəd
+study.documents,form,blank
+study.documents,signature,imza
+study.documents,passport,pasport
+study.documents,identity card,şəxsiyyət vəsiqəsi
+study.documents,certificate,sertifikat
+study.documents,letter,məktub
+study.documents,envelope,zərf
+study.documents,stamp,marka
+study.documents,copy,surət
+study.documents,original,orijinal
+study.documents,application form,ərizə forması
+study.documents,address,ünvan
+study.documents,year of birth,doğum ili
+study.documents,name,ad
+study.documents,page,səhifə
+study.documents,folder,qovluq
+study.documents,paper,kağız
+study.documents,pen,qələm
+study.documents,print,çap etmək
+study.documents,scan,skan etmək
+study.documents,fill in,doldurmaq
+study.documents,sign,imzalamaq
+study.documents,file,fayl
+study.media_news,news,xəbərlər
+study.media_news,newspaper,qəzet
+study.media_news,magazine,jurnal
+study.media_news,radio,radio
+study.media_news,television channel,televiziya kanalı
+study.media_news,headline,başlıq
+study.media_news,article,məqalə
+study.media_news,report,reportaj
+study.media_news,journalist,jurnalist
+study.media_news,interview,müsahibə
+study.media_news,documentary,sənədli film
+study.media_news,weather forecast,hava proqnozu
+study.media_news,advertisement,reklam
+study.media_news,source,mənbə
+study.media_news,fact,fakt
+study.media_news,opinion,rəy
+study.media_news,channel,kanal
+study.media_news,podcast,podkast
+study.media_news,video,video
+study.media_news,photo,foto
+study.media_news,subscribe,abunə olmaq
+study.media_news,publish,dərc etmək
+study.media_news,read the news,xəbərləri oxumaq
+study.media_news,watch,izləmək
+study.media_news,broadcast,yayımlamaq
+study.language_learning,word,söz
+study.language_learning,sentence,cümlə
+study.language_learning,letter,hərf
+study.language_learning,alphabet,əlifba
+study.language_learning,pronunciation,tələffüz
+study.language_learning,meaning,məna
+study.language_learning,translation,tərcümə
+study.language_learning,dictionary,lüğət
+study.language_learning,vocabulary,söz ehtiyatı
+study.language_learning,conversation,söhbət
+study.language_learning,question,sual
+study.language_learning,answer,cavab
+study.language_learning,example,nümunə
+study.language_learning,mistake,səhv
+study.language_learning,correct,düzəltmək
+study.language_learning,practice,məşq
+study.language_learning,lesson,dərs
+study.language_learning,accent,vurğu
+study.language_learning,native speaker,ana dilli danışan
+study.language_learning,fluent,səlis
+study.language_learning,beginner,başlanğıc səviyyə
+study.language_learning,advanced,irəli səviyyə
+study.language_learning,memorize,əzbərləmək
+study.language_learning,review,təkrar etmək
+study.exams_study,exam,imtahan
+study.exams_study,test,sınaq
+study.exams_study,grade,qiymət
+study.exams_study,pass,keçmək
+study.exams_study,fail,kəsilmək
+study.exams_study,homework,ev tapşırığı
+study.exams_study,notebook,dəftər
+study.exams_study,textbook,dərslik
+study.exams_study,timetable,dərs cədvəli
+study.exams_study,schedule,cədvəl
+study.exams_study,revision,təkrar
+study.exams_study,score,bal
+study.exams_study,diploma,diplom
+study.exams_study,degree,dərəcə
+study.exams_study,scholarship,təqaüd
+study.exams_study,semester,semestr
+study.exams_study,lecture,mühazirə
+study.exams_study,library,kitabxana
+study.exams_study,student,tələbə
+study.exams_study,university,universitet
+study.exams_study,school,məktəb
+study.exams_study,research,tədqiqat
+study.exams_study,knowledge,bilik
+study.exams_study,concentrate,diqqətini cəmləmək
+study.quantities,a lot,xeyli
+study.quantities,a little,bir az
+study.quantities,many,çoxlu
+study.quantities,few,az
+study.quantities,some,bəzi
+study.quantities,all,hamısı
+study.quantities,none,heç biri
+study.quantities,half,yarım
+study.quantities,quarter,dörddə bir
+study.quantities,double,ikiqat
+study.quantities,pair,cüt
+study.quantities,dozen,düjün
+study.quantities,hundred,yüz
+study.quantities,thousand,min
+study.quantities,million,milyon
+study.quantities,kilogram,kiloqram
+study.quantities,gram,qram
+study.quantities,liter,litr
+study.quantities,meter,metr
+study.quantities,kilometer,kilometr
+study.quantities,centimeter,santimetr
+study.quantities,piece,ədəd
+study.quantities,bunch,dəstə
+study.quantities,enough,kifayət qədər
+study.quantities,more,daha çox
+study.quantities,less,daha az
+study.calendar,day,gün
+study.calendar,week,həftə
+study.calendar,month,ay
+study.calendar,year,il
+study.calendar,Monday,bazar ertəsi
+study.calendar,Tuesday,çərşənbə axşamı
+study.calendar,Wednesday,çərşənbə
+study.calendar,Thursday,cümə axşamı
+study.calendar,Friday,cümə
+study.calendar,Saturday,şənbə
+study.calendar,Sunday,bazar
+study.calendar,weekend,həftəsonu
+study.calendar,January,yanvar
+study.calendar,February,fevral
+study.calendar,March,mart
+study.calendar,April,aprel
+study.calendar,May,may
+study.calendar,June,iyun
+study.calendar,July,iyul
+study.calendar,August,avqust
+study.calendar,September,sentyabr
+study.calendar,October,oktyabr
+study.calendar,November,noyabr
+study.calendar,December,dekabr
+study.calendar,season,fəsil
+study.calendar,spring,yaz
+study.calendar,summer,yay
+study.calendar,autumn,payız
+study.calendar,winter,qış
+study.calendar,hour,saat
+study.calendar,minute,dəqiqə
+study.calendar,second,saniyə
+study.calendar,noon,günorta
+study.calendar,midnight,gecə yarısı
+study.calendar,calendar,təqvim
+study.calendar,day of the month,ayın günü
+study.calendar,holiday,tətil günü
+study.calendar,Ramadan,Ramazan
+study.calendar,Eid,bayram
+world.geography,mountain,dağ
+world.geography,hill,təpə
+world.geography,valley,vadi
+world.geography,river,çay
+world.geography,lake,göl
+world.geography,sea,dəniz
+world.geography,ocean,okean
+world.geography,island,ada
+world.geography,desert,səhra
+world.geography,forest,meşə
+world.geography,plain,düzənlik
+world.geography,plateau,plato
+world.geography,coast,sahil
+world.geography,beach,çimərlik
+world.geography,waterfall,şəlalə
+world.geography,volcano,vulkan
+world.geography,cave,mağara
+world.geography,map,xəritə
+world.geography,continent,qitə
+world.geography,north,şimal
+world.geography,south,cənub
+world.geography,east,şərq
+world.geography,west,qərb
+world.geography,globe,qlobus
+world.water_sea,wave,dalğa
+world.water_sea,tide,qabarma
+world.water_sea,salt water,duzlu su
+world.water_sea,fresh water,şirin su
+world.water_sea,spring,bulaq
+world.water_sea,well,quyu
+world.water_sea,pond,gölməçə
+world.water_sea,stream,çaycıq
+world.water_sea,rain,yağış
+world.water_sea,flood,sel
+world.water_sea,dam,bənd
+world.water_sea,bay,körfəz
+world.water_sea,harbor,liman
+world.water_sea,boat,qayıq
+world.water_sea,ship,gəmi
+world.water_sea,sail,yelkən
+world.water_sea,anchor,lövbər
+world.water_sea,lighthouse,dəniz fənəri
+world.water_sea,shell,balıqqulağı
+world.water_sea,coral,mərcan
+world.water_sea,sand,qum
+world.water_sea,deep,dərin
+world.water_sea,shallow,dayaz
+world.water_sea,drop,damla
+world.countries,country,ölkə
+world.countries,capital,paytaxt
+world.countries,flag,bayraq
+world.countries,border,sərhəd
+world.countries,citizen,vətəndaş
+world.countries,nationality,milliyyət
+world.countries,Saudi Arabia,Səudiyyə Ərəbistanı
+world.countries,Egypt,Misir
+world.countries,Jordan,İordaniya
+world.countries,Syria,Suriya
+world.countries,Iraq,İraq
+world.countries,Turkey,Türkiyə
+world.countries,Iran,İran
+world.countries,India,Hindistan
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Banqladeş
+world.countries,China,Çin
+world.countries,Japan,Yaponiya
+world.countries,Indonesia,İndoneziya
+world.countries,Malaysia,Malayziya
+world.countries,Russia,Rusiya
+world.countries,Germany,Almaniya
+world.countries,France,Fransa
+world.countries,Spain,İspaniya
+world.countries,Italy,İtaliya
+world.countries,United Kingdom,Birləşmiş Krallıq
+world.countries,United States,Amerika Birləşmiş Ştatları
+world.countries,Canada,Kanada
+world.countries,Brazil,Braziliya
+world.countries,Nigeria,Nigeriya
+world.countries,Morocco,Mərakeş
+world.countries,Australia,Avstraliya
+world.plants_trees,tree,ağac
+world.plants_trees,flower,çiçək
+world.plants_trees,rose,gül
+world.plants_trees,grass,ot
+world.plants_trees,leaf,yarpaq
+world.plants_trees,branch,budaq
+world.plants_trees,root,kök
+world.plants_trees,seed,toxum
+world.plants_trees,trunk,gövdə
+world.plants_trees,bush,kol
+world.plants_trees,palm tree,xurma ağacı
+world.plants_trees,olive tree,zeytun ağacı
+world.plants_trees,oak,palıd
+world.plants_trees,pine,şam
+world.plants_trees,bamboo,bambuk
+world.plants_trees,cactus,kaktus
+world.plants_trees,moss,mamır
+world.plants_trees,petal,ləçək
+world.plants_trees,fruit tree,meyvə ağacı
+world.plants_trees,mango tree,manqo ağacı
+world.plants_trees,banana tree,banan ağacı
+world.plants_trees,bloom,çiçək açmaq
+world.plants_trees,grow,böyümək
+world.plants_trees,plant,əkmək
+world.farm,farm,ferma
+world.farm,farmer,fermer
+world.farm,field,tarla
+world.farm,crop,əkin
+world.farm,harvest,məhsul yığımı
+world.farm,plow,kotan
+world.farm,tractor,traktor
+world.farm,barn,tövlə
+world.farm,irrigation,suvarma
+world.farm,wheat,buğda
+world.farm,rice,düyü
+world.farm,corn,qarğıdalı
+world.farm,barley,arpa
+world.farm,orchard,meyvə bağı
+world.farm,greenhouse,istixana
+world.farm,fertilizer,gübrə
+world.farm,soil,torpaq
+world.farm,scarecrow,qorxuluq
+world.farm,well water,quyu suyu
+world.farm,hay,quru ot
+world.farm,sheep,qoyun
+world.farm,cow,inək
+world.farm,goat,keçi
+world.farm,chicken,toyuq
+world.space,sun,günəş
+world.space,moon,ay
+world.space,star,ulduz
+world.space,planet,planet
+world.space,earth,Yer
+world.space,Mars,Mars
+world.space,Jupiter,Yupiter
+world.space,Saturn,Saturn
+world.space,galaxy,qalaktika
+world.space,sky,səma
+world.space,cloud,bulud
+world.space,comet,kometa
+world.space,rocket,raket
+world.space,astronaut,astronavt
+world.space,telescope,teleskop
+world.space,orbit,orbit
+world.space,eclipse,tutulma
+world.space,universe,kainat
+world.space,satellite,peyk
+world.space,space,kosmos
+world.space,light year,işıq ili
+world.space,crescent moon,hilal
+world.space,full moon,tam ay
+world.space,night sky,gecə səması
+world.environment,nature,təbiət
+world.environment,environment,ətraf mühit
+world.environment,pollution,çirklənmə
+world.environment,recycling,təkrar emal
+world.environment,waste,tullantı
+world.environment,climate,iqlim
+world.environment,energy saving,enerjiyə qənaət
+world.environment,solar energy,günəş enerjisi
+world.environment,wind energy,külək enerjisi
+world.environment,clean air,təmiz hava
+world.environment,drought,quraqlıq
+world.environment,earthquake,zəlzələ
+world.environment,storm,fırtına
+world.environment,protect,qorumaq
+world.environment,save water,suya qənaət
+world.environment,plastic,plastik
+world.environment,trash can,zibil qutusu
+world.environment,reuse,təkrar istifadə
+world.environment,green,yaşıl
+world.environment,wildlife,vəhşi təbiət
+world.environment,natural resources,təbii sərvətlər
+world.environment,planet earth,Yer kürəsi
+world.environment,temperature rise,temperaturun artması
+world.environment,garbage,zibil
+world.buildings_places,house,ev
+world.buildings_places,apartment,mənzil
+world.buildings_places,building,bina
+world.buildings_places,school,məktəb
+world.buildings_places,hospital,xəstəxana
+world.buildings_places,mosque,məscid
+world.buildings_places,library,kitabxana
+world.buildings_places,bank,bank
+world.buildings_places,post office,poçt şöbəsi
+world.buildings_places,police station,polis şöbəsi
+world.buildings_places,fire station,yanğınsöndürmə məntəqəsi
+world.buildings_places,market place,bazar
+world.buildings_places,park,park
+world.buildings_places,museum,muzey
+world.buildings_places,stadium,stadion
+world.buildings_places,factory,fabrik
+world.buildings_places,bakery,çörəkxana
+world.buildings_places,pharmacy,aptek
+world.buildings_places,university,universitet
+world.buildings_places,bridge,körpü
+world.buildings_places,tower,qüllə
+world.buildings_places,castle,qala
+world.buildings_places,village,kənd
+world.buildings_places,city,şəhər
+world.buildings_places,street,küçə
+world.vehicles,car,avtomobil
+world.vehicles,bus,avtobus
+world.vehicles,train,qatar
+world.vehicles,airplane,təyyarə
+world.vehicles,bicycle,velosiped
+world.vehicles,motorcycle,motosiklet
+world.vehicles,truck,yük maşını
+world.vehicles,taxi,taksi
+world.vehicles,tram,tramvay
+world.vehicles,metro,metro
+world.vehicles,helicopter,helikopter
+world.vehicles,ambulance car,təcili yardım maşını
+world.vehicles,tractor,traktor
+world.vehicles,scooter,skuter
+world.vehicles,rickshaw,rikşa
+world.vehicles,wheel,çarx
+world.vehicles,engine,mühərrik
+world.vehicles,fuel,yanacaq
+world.vehicles,tire,təkər
+world.vehicles,steering wheel,sükan
+world.vehicles,seat belt,təhlükəsizlik kəməri
+world.vehicles,brake,əyləc
+world.vehicles,horn,siqnal
+world.vehicles,license plate,dövlət nömrə nişanı
+world.airport,airport,hava limanı
+world.airport,flight,reys
+world.airport,ticket,bilet
+world.airport,boarding pass,minik talonu
+world.airport,luggage,baqaj
+world.airport,suitcase,çamadan
+world.airport,passport control,pasport nəzarəti
+world.airport,customs,gömrük
+world.airport,gate,çıxış qapısı
+world.airport,runway,uçuş zolağı
+world.airport,pilot,pilot
+world.airport,passenger,sərnişin
+world.airport,departure,yola düşmə
+world.airport,arrival,gəliş
+world.airport,delay,gecikmə
+world.airport,check-in,qeydiyyat
+world.airport,window seat,pəncərə yanı yer
+world.airport,security check,təhlükəsizlik yoxlaması
+world.airport,visa,viza
+world.airport,baggage claim,baqajın təhvili
+world.airport,take off,havaya qalxmaq
+world.airport,land,yerə enmək
+world.airport,round trip,gediş-gəliş
+world.airport,terminal,terminal
+world.hotel_tourism,hotel,otel
+world.hotel_tourism,room,otaq
+world.hotel_tourism,reception,qəbul şöbəsi
+world.hotel_tourism,reservation,rezervasiya
+world.hotel_tourism,key card,açar kartı
+world.hotel_tourism,breakfast included,səhər yeməyi daxildir
+world.hotel_tourism,tourist,turist
+world.hotel_tourism,guide,bələdçi
+world.hotel_tourism,tour,tur
+world.hotel_tourism,souvenir,suvenir
+world.hotel_tourism,postcard,açıqca
+world.hotel_tourism,sightseeing,görməli yerlərə baxış
+world.hotel_tourism,camera,fotoaparat
+world.hotel_tourism,map,xəritə
+world.hotel_tourism,vacation,tətil
+world.hotel_tourism,check out,otaqdan çıxmaq
+world.hotel_tourism,room for one,birnəfərlik otaq
+world.hotel_tourism,double room,ikinəfərlik otaq
+world.hotel_tourism,towel service,dəsmal xidməti
+world.hotel_tourism,elevator,lift
+world.hotel_tourism,view,mənzərə
+world.hotel_tourism,ancient site,qədim yer
+world.hotel_tourism,travel bag,səyahət çantası
+world.sports_fitness,exercise,məşq
+world.sports_fitness,run,qaçış
+world.sports_fitness,walk,gəzinti
+world.sports_fitness,stretch,gərilmə hərəkəti
+world.sports_fitness,push-up,sıxılma
+world.sports_fitness,sit-up,qarın məşqi
+world.sports_fitness,yoga,yoqa
+world.sports_fitness,gym,idman zalı
+world.sports_fitness,coach,məşqçi
+world.sports_fitness,team sport,komanda idmanı
+world.sports_fitness,match,oyun
+world.sports_fitness,goal,qol
+world.sports_fitness,referee,hakim
+world.sports_fitness,winner,qalib
+world.sports_fitness,loser,məğlub
+world.sports_fitness,medal,medal
+world.sports_fitness,tennis,tennis
+world.sports_fitness,basketball,basketbol
+world.sports_fitness,volleyball,voleybol
+world.sports_fitness,wrestling,güləş
+world.sports_fitness,archery,oxatma
+world.sports_fitness,jogging,yüngül qaçış
+world.sports_fitness,sweat,tər
+world.sports_fitness,warm up,isinmə
+world.sports_fitness,fit,formada
+world.professions,doctor,həkim
+world.professions,teacher,müəllim
+world.professions,engineer,mühəndis
+world.professions,farmer,əkinçi
+world.professions,driver,sürücü
+world.professions,pilot,pilot
+world.professions,nurse,tibb bacısı
+world.professions,lawyer,vəkil
+world.professions,judge,məhkəmə hakimi
+world.professions,police officer,polis əməkdaşı
+world.professions,firefighter,yanğınsöndürən
+world.professions,baker,çörəkçi
+world.professions,tailor,dərzi
+world.professions,carpenter,dülgər
+world.professions,plumber,santexnik
+world.professions,electrician,elektrikçi
+world.professions,mechanic,mexanik
+world.professions,cook,aşpaz
+world.professions,shopkeeper,dükançı
+world.professions,accountant,mühasib
+world.professions,programmer,proqramçı
+world.professions,writer,yazıçı
+world.professions,artist,rəssam
+world.professions,scientist,alim
+world.professions,pharmacist,əczaçı
+world.workplace_tools,computer desk,kompüter masası
+world.workplace_tools,stapler,stepler
+world.workplace_tools,scissors,qayçı
+world.workplace_tools,ruler,xətkeş
+world.workplace_tools,pencil,karandaş
+world.workplace_tools,eraser,pozan
+world.workplace_tools,marker,marker
+world.workplace_tools,notepad,bloknot
+world.workplace_tools,calculator,kalkulyator
+world.workplace_tools,whiteboard,ağ lövhə
+world.workplace_tools,projector,proyektor
+world.workplace_tools,photocopier,fotokopi aparatı
+world.workplace_tools,paper clip,skrepka
+world.workplace_tools,helmet,dəbilqə
+world.workplace_tools,gloves,əlcək
+world.workplace_tools,safety glasses,qoruyucu eynək
+world.workplace_tools,uniform,forma
+world.workplace_tools,badge,yaka kartı
+world.workplace_tools,forklift,yükqaldırıcı
+world.workplace_tools,crane,kran
+world.workplace_tools,bulldozer,buldozer
+world.workplace_tools,wheelbarrow,əl arabası
+world.workplace_tools,workbench,emalatxana masası
+world.safety,danger,təhlükə
+world.safety,safe,təhlükəsiz
+world.safety,careful,ehtiyatlı olun
+world.safety,fire,yanğın
+world.safety,fire extinguisher,yanğınsöndürən aparat
+world.safety,emergency exit,təcili çıxış
+world.safety,help,kömək
+world.safety,police,polis
+world.safety,warning,xəbərdarlıq
+world.safety,alarm,həyəcan siqnalı
+world.safety,first aid kit,ilk yardım çantası
+world.safety,seat belt safety,təhlükəsizlik kəməri
+world.safety,helmet safety,təhlükəsizlik dəbilqəsi
+world.safety,crosswalk,piyada keçidi
+world.safety,traffic light,svetofor
+world.safety,red light,qırmızı işıq
+world.safety,green light,yaşıl işıq
+world.safety,speed limit,sürət həddi
+world.safety,accident,qəza
+world.safety,lost,itmiş
+world.safety,slippery,sürüşkən
+world.safety,do not touch,toxunmayın
+world.safety,no entry,giriş qadağandır
+world.safety,careful driving,ehtiyatla sürün
+world.directions,left,sol
+world.directions,right,sağ
+world.directions,straight,düz
+world.directions,up,yuxarı
+world.directions,down,aşağı
+world.directions,here,məhz burada
+world.directions,there,məhz orada
+world.directions,far,uzaq
+world.directions,near,yaxın
+world.directions,corner,künc
+world.directions,intersection,kəsişmə
+world.directions,turn left,sola dönmək
+world.directions,turn right,sağa dönmək
+world.directions,go straight,düz getmək
+world.directions,opposite,qarşı
+world.directions,beside,yanında
+world.directions,middle,ortada
+world.directions,where is,haradadır
+world.directions,distance,məsafə
+world.directions,address,ünvan
+world.directions,road sign,yol nişanı
+world.directions,map reading,xəritə oxumaq
+world.directions,lost way,yolu azmaq
+world.directions,route,marşrut
+world.shapes_sizes,round,dairəvi
+world.shapes_sizes,square shape,kvadrat
+world.shapes_sizes,triangle shape,üçbucaq
+world.shapes_sizes,oval,oval
+world.shapes_sizes,star shape,ulduz forması
+world.shapes_sizes,straight line,düz xətt
+world.shapes_sizes,curve,əyri
+world.shapes_sizes,big,böyük
+world.shapes_sizes,small,kiçik
+world.shapes_sizes,huge,nəhəng
+world.shapes_sizes,tiny,xırda
+world.shapes_sizes,wide,geniş
+world.shapes_sizes,narrow,dar
+world.shapes_sizes,long,uzun
+world.shapes_sizes,thick,qalın
+world.shapes_sizes,thin layer,nazik təbəqə
+world.shapes_sizes,flat,yastı
+world.shapes_sizes,deep hole,dərin çuxur
+world.shapes_sizes,pattern,naxış
+world.shapes_sizes,striped,zolaqlı
+world.shapes_sizes,dotted,xallı
+world.shapes_sizes,size,ölçü
+world.shapes_sizes,shape,forma
+world.shapes_sizes,corner point,bucaq
+world.materials,wood,ağac
+world.materials,metal,metal
+world.materials,iron metal,dəmir
+world.materials,steel,polad
+world.materials,gold,qızıl
+world.materials,silver,gümüş
+world.materials,copper,mis
+world.materials,aluminum,alüminium
+world.materials,glass material,şüşə
+world.materials,plastic material,plastmas
+world.materials,rubber,rezin
+world.materials,leather,dəri
+world.materials,cotton fabric,pambıq parça
+world.materials,wool,yun
+world.materials,silk,ipək
+world.materials,paper material,kağız
+world.materials,cardboard,karton
+world.materials,stone,daş
+world.materials,brick,kərpic
+world.materials,cement,sement
+world.materials,clay,gil
+world.materials,concrete,beton
+world.materials,marble,mərmər
+world.materials,ceramic,keramika
+world.wild_animals,lion,aslan
+world.wild_animals,tiger,pələng
+world.wild_animals,elephant,fil
+world.wild_animals,bear,ayı
+world.wild_animals,wolf,canavar
+world.wild_animals,fox,tülkü
+world.wild_animals,deer,maral
+world.wild_animals,monkey,meymun
+world.wild_animals,giraffe,zürafə
+world.wild_animals,zebra,zebr
+world.wild_animals,camel,dəvə
+world.wild_animals,leopard,bəbir
+world.wild_animals,rhinoceros,kərgədan
+world.wild_animals,hippopotamus,begemot
+world.wild_animals,crocodile,timsah
+world.wild_animals,snake,ilan
+world.wild_animals,turtle,tısbağa
+world.wild_animals,rabbit,dovşan
+world.wild_animals,squirrel,dələ
+world.wild_animals,jackal,çaqqal
+world.wild_animals,kangaroo,kenquru
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,ceyran
+world.farm_pets,cat,pişik
+world.farm_pets,dog,it
+world.farm_pets,horse,at
+world.farm_pets,donkey,eşşək
+world.farm_pets,cow farm,inək
+world.farm_pets,buffalo,camış
+world.farm_pets,goat farm,keçi
+world.farm_pets,sheep farm,qoyun
+world.farm_pets,rooster,xoruz
+world.farm_pets,duck,ördək
+world.farm_pets,goose,qaz
+world.farm_pets,pigeon,göyərçin
+world.farm_pets,parrot,tutuquşu
+world.farm_pets,fish pet,bəzək balığı
+world.farm_pets,hamster,hamster
+world.farm_pets,kitten,pişik balası
+world.farm_pets,puppy,it balası
+world.farm_pets,calf,buzov
+world.farm_pets,lamb animal,quzu
+world.farm_pets,pet food,heyvan yemi
+world.farm_pets,pet,ev heyvanı
+world.farm_pets,cage,qəfəs
+world.farm_pets,leash,qayış
+world.birds_insects,bird,quş
+world.birds_insects,eagle,qartal
+world.birds_insects,owl,bayquş
+world.birds_insects,sparrow,sərçə
+world.birds_insects,crow,qarğa
+world.birds_insects,falcon,şahin
+world.birds_insects,peacock,tovuz quşu
+world.birds_insects,swan,qu quşu
+world.birds_insects,ostrich,dəvəquşu
+world.birds_insects,penguin,pinqvin
+world.birds_insects,bee,arı
+world.birds_insects,butterfly,kəpənək
+world.birds_insects,ant,qarışqa
+world.birds_insects,fly,milçək
+world.birds_insects,mosquito,ağcaqanad
+world.birds_insects,spider,hörümçək
+world.birds_insects,beetle,böcək
+world.birds_insects,grasshopper,çəyirtkə
+world.birds_insects,dragonfly,iynəcə
+world.birds_insects,ladybug,uğur böcəyi
+world.birds_insects,wing,qanad
+world.birds_insects,nest,yuva
+world.birds_insects,feather,lələk
+world.birds_insects,beehive,arı pətəyi
+world.sea_life,fish,balıq
+world.sea_life,whale,balina
+world.sea_life,dolphin,delfin
+world.sea_life,shark,köpəkbalığı
+world.sea_life,octopus,səkkizayaq
+world.sea_life,jellyfish,meduza
+world.sea_life,starfish,dəniz ulduzu
+world.sea_life,seahorse,dəniz atı
+world.sea_life,crab animal,xərçəng
+world.sea_life,lobster,omar
+world.sea_life,seal,suiti
+world.sea_life,turtle sea,dəniz tısbağası
+world.sea_life,clam,midyə
+world.sea_life,seaweed,yosun
+world.sea_life,fin,üzgəc
+world.sea_life,scales,pulcuq
+world.sea_life,gills,qəlsəmə
+world.sea_life,school of fish,balıq sürüsü
+life.body_health,skin,dəri
+life.body_health,lip,dodaq
+life.body_health,forehead,alın
+life.body_health,eyebrow,qaş
+life.body_health,eyelash,kirpik
+life.body_health,palm,ovuc
+life.body_health,fist,yumruq
+life.body_health,thumb,baş barmaq
+life.body_health,nail,dırnaq
+life.body_health,wrist,bilək
+life.body_health,ankle,topuq
+life.body_health,toe,ayaq barmağı
+life.body_health,waist,bel
+life.body_health,throat,boğaz
+life.body_health,lung,ağciyər
+life.body_health,kidney,böyrək
+life.body_health,spine,onurğa
+life.body_health,vein,damar
+life.body_health,tear,göz yaşı
+life.body_health,voice,səs
+life.relationships,man,kişi
+life.relationships,woman,qadın
+life.relationships,boy,oğlan
+life.relationships,girl,qız
+life.relationships,baby,körpə
+life.relationships,child,uşaq
+life.relationships,adult,yetkin
+life.relationships,elder,yaşlı
+life.relationships,people,insanlar
+life.relationships,person,şəxs
+life.relationships,family,ailə
+life.relationships,parents,valideynlər
+life.relationships,brother-in-law,qayın
+life.relationships,orphan,yetim
+life.relationships,widow,dul qadın
+life.relationships,leader,lider
+life.relationships,member,üzv
+life.relationships,group,qrup
+life.relationships,crowd,izdiham
+life.relationships,pair of friends,iki dost
+study.verbs_daily,give,vermək
+study.verbs_daily,take,götürmək
+study.verbs_daily,make,düzəltmək
+study.verbs_daily,say,demək
+study.verbs_daily,tell,söyləmək
+study.verbs_daily,sit,oturmaq
+study.verbs_daily,stand,durmaq
+study.verbs_daily,live,yaşamaq
+study.verbs_daily,find,tapmaq
+study.verbs_daily,lose,itirmək
+study.verbs_daily,keep,saxlamaq
+study.verbs_daily,bring,gətirmək
+study.verbs_daily,show,göstərmək
+study.verbs_daily,call,çağırmaq
+study.verbs_daily,try,cəhd etmək
+study.verbs_daily,use,istifadə etmək
+study.verbs_daily,change,dəyişmək
+study.verbs_daily,build,tikmək
+study.verbs_daily,break,sındırmaq
+study.verbs_daily,fix,təmir etmək
+study.verbs_daily,cut,kəsmək
+study.verbs_daily,wash,yumaq
+study.verbs_daily,cook meal,yemək bişirmək
+study.verbs_daily,eat,yemək
+study.verbs_daily,drink,içmək
+study.verbs_daily,sleep,yatmaq
+study.verbs_daily,wake up,oyanmaq
+study.verbs_daily,wear,geyinmək
+study.verbs_daily,open,açmaq
+study.verbs_daily,close,bağlamaq
+study.verbs_daily,buy,satın almaq
+study.verbs_daily,pay for,ödəmək
+study.verbs_daily,meet,görüşmək
+study.verbs_daily,visit,ziyarət etmək
+study.verbs_daily,invite,dəvət etmək
+study.verbs_daily,thank,təşəkkür etmək
+study.verbs_daily,love,sevmək
+study.verbs_daily,smile,gülümsəmək
+study.verbs_daily,cry,ağlamaq
+study.verbs_daily,shout,qışqırmaq
+study.verbs_daily,whisper,pıçıldamaq
+study.verbs_daily,teach,öyrətmək
+study.verbs_daily,count,saymaq
+study.verbs_daily,draw,rəsm çəkmək
+study.verbs_daily,sweep,süpürmək
+study.verbs_daily,pray,namaz qılmaq
+study.verbs_daily,rest,dincəlmək
+study.verbs_daily,born,doğulmaq
+study.verbs_daily,grow up,böyümək
+study.verbs_daily,die,ölmək
+life.produce,grape,üzüm
+life.produce,apple,alma
+life.produce,banana,banan
+life.produce,mango,manqo
+life.produce,watermelon,qarpız
+life.produce,melon,yemiş
+life.produce,pear,armud
+life.produce,peach,şaftalı
+life.produce,plum,gavalı
+life.produce,fig,əncir
+life.produce,pomegranate,nar
+life.produce,strawberry,çiyələk
+life.produce,guava,quava
+life.produce,papaya,papayya
+life.produce,tomato,pomidor
+life.produce,potato,kartof
+life.produce,eggplant,badımcan
+life.produce,cauliflower,gül kələm
+life.produce,cabbage,kələm
+life.produce,peas,göy noxud
+life.produce,beans,lobya
+life.produce,okra,bamya
+life.produce,radish,turp
+life.produce,beetroot,çuğundur
+life.produce,pumpkin,balqabaq
+life.produce,lettuce,kahı
+life.produce,coriander,keşniş
+life.produce,parsley,cəfəri
+life.produce,mint,nanə
+life.produce,green chili,yaşıl acı bibər
+life.spices_grains,oil,yağ
+life.spices_grains,salt,duz
+life.spices_grains,black pepper,qara istiot
+life.spices_grains,cumin,zirə
+life.spices_grains,turmeric,zerdeçal
+life.spices_grains,cinnamon,darçın
+life.spices_grains,cardamom,hil
+life.spices_grains,clove,mixək
+life.spices_grains,vinegar,sirkə
+life.spices_grains,lentils,mərcimək
+life.spices_grains,chickpeas,noxud
+life.spices_grains,oats,yulaf
+life.spices_grains,semolina,manna yarması
+life.spices_grains,yeast,maya
+life.spices_grains,baking powder,qabartma tozu
+life.spices_grains,sesame,küncüt
+life.spices_grains,saffron spice,zəfəran
+life.spices_grains,ginger root,zəncəfil
+life.spices_grains,garlic clove,sarımsaq dişi
+life.spices_grains,cooking oil,yemək yağı
+life.clothing,shirt,köynək
+life.clothing,trousers,şalvar
+life.clothing,dress,paltar
+life.clothing,skirt,ətək
+life.clothing,coat,palto
+life.clothing,sweater,cemper
+life.clothing,belt,kəmər
+life.clothing,socks,corab
+life.clothing,shoes,ayaqqabı
+life.clothing,sandals,səndəl
+life.clothing,boots,çəkmə
+life.clothing,pocket,cib
+life.clothing,button,düymə
+life.clothing,zipper,fermuar
+life.clothing,sleeve,qol
+life.clothing,collar,yaxalıq
+life.clothing,pajamas,pijama
+life.clothing,traditional dress,milli geyim
+life.clothing,headscarf,baş örtüyü
+life.clothing,turban,çalma
+life.clothing,cap,kepka
+life.clothing,raincoat,yağışlıq
+life.clothing,gloves clothing,əlcək
+life.clothing,umbrella,çətir
+life.clothing,uniform clothing,məktəb forması
+home.furniture,sofa bed,açılan divan
+home.furniture,bunk bed,ikimərtəbəli çarpayı
+home.furniture,dressing table,güzgülü masa
+home.furniture,wall shelf,divar rəfi
+home.furniture,office chair,ofis stulu
+home.furniture,folding chair,qatlanan stul
+home.furniture,chest,sandıq
+home.furniture,screen divider,paravan
+home.house_rooms,dining room,yemək otağı
+home.house_rooms,children's room,uşaq otağı
+home.house_rooms,prayer room,namaz otağı
+home.house_rooms,terrace,terras
+home.house_rooms,porch,eyvan
+home.house_rooms,courtyard,iç həyət
+home.house_rooms,pantry,kilər
+home.house_rooms,stairs,pillə
+home.house_rooms,chimney,baca
+home.house_rooms,fence,hasar
+home.tools_repair,paint,boya
+home.tools_repair,paint roller,boya valiki
+home.tools_repair,wire,məftil
+home.tools_repair,pipe,boru
+home.tools_repair,tap,kran
+home.tools_repair,leak,sızma
+home.tools_repair,crack,çat
+home.tools_repair,hole,dəlik
+home.tools_repair,tool,alət
+home.tools_repair,measure,ölçmək
+home.tools_repair,tighten,bərkitmək
+home.tools_repair,loosen,boşlamaq
+home.tools_repair,paint wall,divarı boyamaq
+home.electronics,earphones,qulaqcıq
+home.electronics,microphone,mikrofon
+home.electronics,webcam,veb-kamera
+home.electronics,hard drive,sərt disk
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,sensorlu ekran
+home.electronics,fan,ventilyator
+home.electronics,air conditioner,kondisioner
+home.electronics,heater,qızdırıcı
+home.electronics,refrigerator,soyuducu
+home.electronics,microwave,mikrodalğalı soba
+home.electronics,vacuum cleaner,tozsoran
+home.electronics,water heater,su qızdırıcısı
+home.electronics,electric kettle,elektrik çaynik
+home.electronics,remote battery,pult batareyası
+home.electronics,power cut,elektrik kəsilməsi
+home.electronics,turn on,yandırmaq
+home.electronics,turn off,söndürmək
+home.electronics,charge,şarj etmək
+home.electronics,plug in,qoşmaq
+life.drinks,cup of tea,bir fincan çay
+life.drinks,cup of water,bir stəkan su
+life.drinks,glass,stəkan
+life.drinks,bottle,butulka
+life.drinks,jug,dolça
+life.drinks,straw,kokteyl borusu
+life.drinks,sugar in tea,çayda şəkər
+life.drinks,black tea,qara çay
+life.drinks,spiced tea,ədviyyatlı çay
+life.drinks,sweet drink,şirin içki
+life.drinks,sip,qurtumlamaq
+life.drinks,quench thirst,susuzluğu yatırmaq
+life.drinks,pour water,su tökmək
+life.drinks,boiled water,qaynadılmış su
+life.dairy_bakery,paneer,yumşaq pendir
+life.dairy_bakery,naan,naan
+life.dairy_bakery,roti,yastı çörək
+life.dairy_bakery,paratha,qatlı çörək
+life.dairy_bakery,sandwich,sendviç
+life.dairy_bakery,pizza,pizza
+life.dairy_bakery,cereal,yarma yeməyi
+life.dairy_bakery,omelette,omlet
+life.dairy_bakery,boiled egg,bişmiş yumurta
+life.dairy_bakery,fried egg,qayğanaq
+life.dairy_bakery,whipped cream,çalınmış qaymaq
+life.dairy_bakery,loaf,bütöv çörək
+life.dairy_bakery,crumb,qırıntı
+life.dairy_bakery,crust,çörək qabığı
+life.meat_fish,rice and chicken,toyuqlu plov
+life.meat_fish,fish curry,balıq xörəyi
+life.meat_fish,chicken breast,toyuq döşü
+life.meat_fish,goat meat,keçi əti
+life.meat_fish,sausage,kolbasa
+life.meat_fish,fresh meat,təzə ət
+life.meat_fish,fishing net,balıq tutan tor
+life.meat_fish,fishbone,balıq sümüyü
+life.meat_fish,egg,yumurta
+life.restaurant,waitress,ofisiant qadın
+life.restaurant,buffet,bufet
+life.restaurant,fast food,fast-fud
+life.restaurant,café,kafe
+life.restaurant,canteen,nahar zalı
+life.restaurant,sweet dish,şirin yemək
+life.restaurant,spicy food,acılı yemək
+life.restaurant,not spicy,acı olmayan
+life.restaurant,water please,"zəhmət olmasa, su"
+life.restaurant,the bill please,"zəhmət olmasa, hesab"
+life.restaurant,enjoy your meal,nuş olsun
+life.restaurant,I am vegetarian,mən vegetarianam
+life.restaurant,salt shaker,duz qabı
+life.restaurant,tray,sini
+life.personal_care,shaving,üzqırxma
+life.personal_care,brushing teeth,diş fırçalama
+life.personal_care,washing hair,saçı yumaq
+life.personal_care,trimming nails,dırnaq kəsmək
+life.personal_care,combing hair,saçı daramaq
+life.personal_care,ablution,dəstəmaz
+life.personal_care,bathroom mirror,vanna güzgüsü
+life.personal_care,bath towel,vanna dəsmalı
+life.personal_care,hair dryer,saç qurudan
+life.personal_care,cream,krem
+life.personal_care,henna,kna
+life.personal_care,kohl,sürmə
+life.personal_care,oil massage,yağla masaj
+life.medical,sick,naxoş
+life.medical,sore throat,boğaz ağrısı
+life.medical,runny nose,burun axması
+life.medical,sneeze,asqırmaq
+life.medical,dizzy,başgicəllənmə
+life.medical,vomit,qusmaq
+life.medical,diarrhea,ishal
+life.medical,rash,səpgi
+life.medical,swelling,şişkinlik
+life.medical,X-ray,rentgen
+life.medical,vaccination,peyvənd
+life.medical,eye drops,göz damcısı
+life.medical,cough syrup,öskürək şirəsi
+life.medical,painkiller,ağrıkəsici
+life.medical,ointment,məlhəm
+life.medical,wheelchair,əlil arabası
+life.medical,crutches,qoltuqağacı
+life.medical,health,sağlamlıq
+life.medical,rest,istirahət
+life.shopping,bargain,pazarlıq
+life.shopping,sale,satış
+life.shopping,brand,brend
+life.shopping,label,etiket
+life.shopping,fresh,təzə
+life.shopping,packet,qutu
+life.shopping,weigh,çəkmək
+life.shopping,scale shop,mağaza tərəzisi
+life.shopping,try on,geyinib baxmaq
+life.shopping,fitting room,soyunub-geyinmə otağı
+life.shopping,return,geri qaytarmaq
+life.shopping,refund,pulun qaytarılması
+life.shopping,online shopping,onlayn alış-veriş
+life.shopping,delivery,çatdırılma
+life.shopping,order online,onlayn sifariş vermək
+life.shopping,shopping mall,ticarət mərkəzi
+life.shopping,grocery store,baqqal dükanı
+life.hobbies,reading books,kitab oxumaq
+life.hobbies,painting pictures,rəssamlıq
+life.hobbies,taking photos,şəkil çəkmək
+life.hobbies,growing plants,bitki becərmək
+life.hobbies,bird watching,quşlara baxmaq
+life.hobbies,walking in the park,parkda gəzmək
+life.hobbies,board game,stolüstü oyun
+life.hobbies,carrom,karrom
+life.hobbies,ludo,lüdo
+life.hobbies,jigsaw,pazl
+life.hobbies,embroidery,tikmə
+life.hobbies,pottery,dulusçuluq
+life.hobbies,woodwork,ağac işləmə
+life.hobbies,storytelling,hekayə danışmaq
+life.hobbies,learning languages,dil öyrənmək
+life.hobbies,memorizing,əzbərləmək
+life.hobbies,exploring,kəşf etmək

@@ -1,0 +1,1812 @@
+branch,en,mn
+home.furniture,chair,сандал
+home.furniture,table,ширээ
+home.furniture,sofa,буйдан
+home.furniture,bed,ор
+home.furniture,wardrobe,хувцасны шүүгээ
+home.furniture,bookshelf,номын тавиур
+home.furniture,desk,бичгийн ширээ
+home.furniture,drawer,шургуулга
+home.furniture,stool,жижиг сандал
+home.furniture,armchair,түшлэгтэй сандал
+home.furniture,cabinet,шүүгээ
+home.furniture,shelf,тавиур
+home.furniture,dining table,хоолны ширээ
+home.furniture,coffee table,жижиг ширээ
+home.furniture,mirror,толь
+home.furniture,carpet,хивс
+home.furniture,curtain,хөшиг
+home.furniture,cushion,түшлэгийн дэр
+home.furniture,bench,вандан сандал
+home.furniture,cupboard,ханын шүүгээ
+home.furniture,crib,хүүхдийн ор
+home.furniture,hanger,өлгүүр
+home.furniture,shoe rack,гутлын тавиур
+home.furniture,nightstand,орны шүүгээ
+home.house_rooms,living room,хүлээн авах өрөө
+home.house_rooms,bedroom,унтлагын өрөө
+home.house_rooms,kitchen,гал тогоо
+home.house_rooms,bathroom,угаалгын өрөө
+home.house_rooms,toilet,бие засах газар
+home.house_rooms,hall,танхим
+home.house_rooms,balcony,тагт
+home.house_rooms,garage,гараж
+home.house_rooms,attic,дээврийн өрөө
+home.house_rooms,basement,подвал
+home.house_rooms,roof,дээвэр
+home.house_rooms,corridor,коридор
+home.house_rooms,staircase,шат
+home.house_rooms,yard,хашаа
+home.house_rooms,garden,цэцэрлэг
+home.house_rooms,guest room,зочны өрөө
+home.house_rooms,study room,хичээлийн өрөө
+home.house_rooms,storeroom,агуулах
+home.house_rooms,laundry room,хувцас угаах өрөө
+home.house_rooms,entrance,үүд
+home.house_rooms,ceiling,тааз
+home.house_rooms,floor,шал
+home.house_rooms,wall,хана
+home.house_rooms,window sill,цонхны тавцан
+home.tools_repair,hammer,алх
+home.tools_repair,screwdriver,эрэг эргүүлэгч
+home.tools_repair,wrench,эрэг чангалагч
+home.tools_repair,pliers,хавчаар
+home.tools_repair,saw,хөрөө
+home.tools_repair,drill,өрмийн машин
+home.tools_repair,nail,хадаас
+home.tools_repair,screw,шураг
+home.tools_repair,bolt,болт
+home.tools_repair,nut,гайка
+home.tools_repair,ladder,авирах шат
+home.tools_repair,toolbox,багажны хайрцаг
+home.tools_repair,tape measure,рулетка
+home.tools_repair,glue,цавуу
+home.tools_repair,paintbrush,будгийн сойз
+home.tools_repair,sandpaper,зүлгүүр
+home.tools_repair,spirit level,тэнцүүлэгч
+home.tools_repair,flashlight,гар чийдэн
+home.tools_repair,extension cord,сунгах утас
+home.tools_repair,spanner,боолтны түлхүүр
+home.tools_repair,chisel,цүүц
+home.tools_repair,shovel,хүрз
+home.tools_repair,rope,олс
+home.tools_repair,repair,засвар
+home.electronics,television,зурагт
+home.electronics,remote control,хяналтын пульт
+home.electronics,computer,компьютер
+home.electronics,laptop,зөөврийн компьютер
+home.electronics,tablet,таблет
+home.electronics,mobile phone,гар утас
+home.electronics,charger,цэнэглэгч
+home.electronics,battery,батарей
+home.electronics,headset,микрофонтой чихэвч
+home.electronics,keyboard,товчлуурт самбар
+home.electronics,computer mouse,хулгана
+home.electronics,monitor,монитор
+home.electronics,printer,принтер
+home.electronics,camera,камер
+home.electronics,router,чиглүүлэгч
+home.electronics,cable,кабель
+home.electronics,plug,штепсель
+home.electronics,socket,розетка
+home.electronics,switch,унтраалга
+home.electronics,power bank,зөөврийн цэнэглэгч
+home.electronics,speaker,чанга яригч
+home.electronics,display,дэлгэц
+home.electronics,flash drive,флаш диск
+home.electronics,smart watch,ухаалаг цаг
+home.bedding_laundry,pillow,дэр
+home.bedding_laundry,blanket,хөнжил
+home.bedding_laundry,bed sheet,орны даавуу
+home.bedding_laundry,mattress,матрас
+home.bedding_laundry,quilt,ширмэл хөнжил
+home.bedding_laundry,pillowcase,дэрний уут
+home.bedding_laundry,duvet,дулаан хөнжил
+home.bedding_laundry,detergent,угаалгын нунтаг
+home.bedding_laundry,washing machine,угаалгын машин
+home.bedding_laundry,clothesline,хувцас хатаах олс
+home.bedding_laundry,clothes peg,хувцасны хавчаар
+home.bedding_laundry,iron,индүү
+home.bedding_laundry,ironing board,индүүдэх тавиур
+home.bedding_laundry,laundry basket,бохир хувцасны сагс
+home.bedding_laundry,fabric softener,зөөлрүүлэгч
+home.bedding_laundry,stain,толбо
+home.bedding_laundry,dryer,хатаагч
+home.bedding_laundry,folded clothes,нугалсан хувцас
+home.bedding_laundry,bed cover,орны бүрээс
+home.bedding_laundry,prayer mat,залбирлын хивс
+home.cooking_tools,pot,тогоо
+home.cooking_tools,pan,жижиг тогоо
+home.cooking_tools,frying pan,шарах тогоо
+home.cooking_tools,kettle,данх
+home.cooking_tools,ladle,шанага
+home.cooking_tools,spatula,хутгуур
+home.cooking_tools,whisk,цохигч
+home.cooking_tools,grater,үрэгч
+home.cooking_tools,colander,шүүгч
+home.cooking_tools,cutting board,зүсэх дэвсгэр
+home.cooking_tools,rolling pin,зуурмаг дэлгэгч
+home.cooking_tools,measuring cup,хэмжих аяга
+home.cooking_tools,pressure cooker,даралтат тогоо
+home.cooking_tools,teapot,цайны данх
+home.cooking_tools,tongs,хавчуур
+home.cooking_tools,peeler,хальслагч
+home.cooking_tools,baking tray,жигнэх тавиур
+home.cooking_tools,lid,таг
+home.cooking_tools,mortar and pestle,бутлуур
+home.cooking_tools,oven mitt,халуун барих бээлий
+home.cooking_tools,blender,холигч
+home.cooking_tools,strainer,шигшүүр
+home.cooking_tools,apron,хормогч
+home.doors_windows,door,хаалга
+home.doors_windows,window,цонх
+home.doors_windows,handle,бариул
+home.doors_windows,lock,цоож
+home.doors_windows,key,түлхүүр
+home.doors_windows,doorbell,хаалганы хонх
+home.doors_windows,hinge,нугас
+home.doors_windows,gate,гол хаалга
+home.doors_windows,glass,шил
+home.doors_windows,curtain rod,хөшгийн мод
+home.doors_windows,shutter,цонхны хаалт
+home.doors_windows,doorway,үүдний ам
+home.doors_windows,frame,хүрээ
+home.doors_windows,screen door,тортой хаалга
+home.doors_windows,blinds,жалюз
+home.doors_windows,peephole,харах нүх
+home.doors_windows,latch,хаалтын тээглүүр
+home.doors_windows,knock,тогших
+home.decor_light,lamp,дэнлүү
+home.decor_light,light bulb,чийдэн
+home.decor_light,chandelier,люстр
+home.decor_light,candle,лаа
+home.decor_light,vase,ваар
+home.decor_light,picture frame,зургийн хүрээ
+home.decor_light,painting,зураг
+home.decor_light,wallpaper,ханын цаас
+home.decor_light,clock,цаг
+home.decor_light,rug,дэвсгэр
+home.decor_light,flower pot,цэцгийн сав
+home.decor_light,night light,шөнийн гэрэл
+home.decor_light,lantern,фонарь
+home.decor_light,shade,гэрлийн бүрхүүл
+home.decor_light,ornament,чимэглэл
+home.decor_light,sunlight,нарны гэрэл
+home.decor_light,shadow,сүүдэр
+home.decor_light,bright,гэрэлтэй
+home.decor_light,dim,бүүдгэр
+life.drinks,water,ус
+life.drinks,juice,жүүс
+life.drinks,tea,цай
+life.drinks,coffee,кофе
+life.drinks,milk,сүү
+life.drinks,lemonade,нимбэгний ундаа
+life.drinks,orange juice,жүржийн жүүс
+life.drinks,apple juice,алимны жүүс
+life.drinks,mineral water,рашаан
+life.drinks,sparkling water,хийтэй ус
+life.drinks,soda,хийжүүлсэн ундаа
+life.drinks,smoothie,смүүти
+life.drinks,milkshake,сүүн коктейль
+life.drinks,green tea,ногоон цай
+life.drinks,mint tea,гаа цай
+life.drinks,hot chocolate,халуун шоколад
+life.drinks,buttermilk,тарагны ус
+life.drinks,yogurt drink,тарагтай ундаа
+life.drinks,coconut water,кокосын ус
+life.drinks,pomegranate juice,анарын жүүс
+life.drinks,carrot juice,лууванны жүүс
+life.drinks,ice,мөс
+life.drinks,cold drink,хүйтэн ундаа
+life.drinks,hot drink,халуун ундаа
+life.drinks,thirsty,цангасан
+life.dairy_bakery,bread,талх
+life.dairy_bakery,butter,цөцгийн тос
+life.dairy_bakery,cheese,бяслаг
+life.dairy_bakery,yogurt,тараг
+life.dairy_bakery,cream,цөцгий
+life.dairy_bakery,cake,бялуу
+life.dairy_bakery,biscuit,жигнэмэг
+life.dairy_bakery,toast,шарсан талх
+life.dairy_bakery,bun,боов
+life.dairy_bakery,croissant,круассан
+life.dairy_bakery,flour,гурил
+life.dairy_bakery,dough,зуурмаг
+life.dairy_bakery,bakery,талхны газар
+life.dairy_bakery,pie,пирог
+life.dairy_bakery,muffin,маффин
+life.dairy_bakery,baguette,багет
+life.dairy_bakery,flatbread,хавтгай талх
+life.dairy_bakery,fresh cheese,шинэ бяслаг
+life.dairy_bakery,ghee,шар тос
+life.dairy_bakery,cream cheese,зөөлөн бяслаг
+life.dairy_bakery,sliced bread,зүссэн талх
+life.dairy_bakery,whole wheat bread,бүтэн үр тарианы талх
+life.dairy_bakery,egg,өндөг
+life.dairy_bakery,baked,жигнэсэн
+life.meat_fish,chicken,тахиа
+life.meat_fish,beef,үхрийн мах
+life.meat_fish,lamb,хурганы мах
+life.meat_fish,mutton,хонины мах
+life.meat_fish,fish,загас
+life.meat_fish,shrimp,сам хорхой
+life.meat_fish,tuna,тунец
+life.meat_fish,salmon,хулд
+life.meat_fish,minced meat,татсан мах
+life.meat_fish,meatball,махан бөмбөлөг
+life.meat_fish,kebab,шашлык
+life.meat_fish,grilled chicken,шарсан тахиа
+life.meat_fish,roast,бүхэлд нь шарсан мах
+life.meat_fish,steak,стейк
+life.meat_fish,liver,элэг
+life.meat_fish,turkey,цацагт хяруул
+life.meat_fish,sardine,сардин
+life.meat_fish,crab,хавч
+life.meat_fish,fish fillet,загасны филе
+life.meat_fish,bone broth,ястай шөл
+life.meat_fish,halal meat,халал мах
+life.meat_fish,fresh fish,шинэ загас
+life.meat_fish,frozen meat,хөлдөөсөн мах
+life.meat_fish,butcher,мах худалдагч
+life.sweets_snacks,chocolate,шоколад
+life.sweets_snacks,candy,чихэр
+life.sweets_snacks,ice cream,зайрмаг
+life.sweets_snacks,cookie,жижиг жигнэмэг
+life.sweets_snacks,chips,чипс
+life.sweets_snacks,popcorn,попкорн
+life.sweets_snacks,nuts,самар
+life.sweets_snacks,almond,бадам
+life.sweets_snacks,peanut,газрын самар
+life.sweets_snacks,cashew,кашью
+life.sweets_snacks,raisin,хатаасан усан үзэм
+life.sweets_snacks,dates,хурма
+life.sweets_snacks,honey,зөгийн бал
+life.sweets_snacks,jam,чанамал
+life.sweets_snacks,pudding,пудинг
+life.sweets_snacks,sweet,чихэрлэг
+life.sweets_snacks,baklava,пахлава
+life.sweets_snacks,donut,пончик
+life.sweets_snacks,dried fruit,хатаасан жимс
+life.sweets_snacks,granola,гранола
+life.sweets_snacks,pancake,блин
+life.sweets_snacks,snack,хөнгөн зууш
+life.sweets_snacks,sugar,элсэн чихэр
+life.sweets_snacks,sweetness,амтлаг
+life.sweets_snacks,dessert,амттан
+life.cooking_methods,boil,буцалгах
+life.cooking_methods,fry,хайрах
+life.cooking_methods,bake,жигнэх
+life.cooking_methods,grill,шарах
+life.cooking_methods,steam,уураар жигнэх
+life.cooking_methods,roast,шарж болгох
+life.cooking_methods,stir,хутгах
+life.cooking_methods,chop,зүсэх
+life.cooking_methods,slice,хэрчих
+life.cooking_methods,peel,хальслах
+life.cooking_methods,mix,холих
+life.cooking_methods,knead,зуурах
+life.cooking_methods,pour,цутгах
+life.cooking_methods,season,амтлах
+life.cooking_methods,wash vegetables,хүнсний ногоо угаах
+life.cooking_methods,cook,хоол хийх
+life.cooking_methods,heat,халаах
+life.cooking_methods,cool down,хөргөх
+life.cooking_methods,taste,амсах
+life.cooking_methods,serve,хүргэх
+life.cooking_methods,stew,чанаж болгох
+life.cooking_methods,sprinkle,цацах
+life.cooking_methods,cut into cubes,шоо болгон хэрчих
+life.cooking_methods,cooked,болсон
+life.restaurant,restaurant,ресторан
+life.restaurant,menu,цэс
+life.restaurant,waiter,зөөгч
+life.restaurant,bill,тооцоо
+life.restaurant,table for two,хоёр хүний ширээ
+life.restaurant,order,захиалах
+life.restaurant,breakfast,өглөөний цай
+life.restaurant,lunch,өдрийн хоол
+life.restaurant,dinner,оройн хоол
+life.restaurant,starter,эхний хоол
+life.restaurant,main course,үндсэн хоол
+life.restaurant,tip,цайны мөнгө
+life.restaurant,napkin,салфетка
+life.restaurant,plate,таваг
+life.restaurant,fork,сэрээ
+life.restaurant,spoon,халбага
+life.restaurant,knife,хутга
+life.restaurant,cup,цайны аяга
+life.restaurant,bowl,аяга
+life.restaurant,reservation,урьдчилсан захиалга
+life.restaurant,delicious,амттай
+life.restaurant,hungry,өлссөн
+life.restaurant,full,цатсан
+life.restaurant,takeaway,авч явах
+life.restaurant,chef,тогооч
+life.personal_care,soap,саван
+life.personal_care,shampoo,шампунь
+life.personal_care,toothbrush,шүдний сойз
+life.personal_care,toothpaste,шүдний оо
+life.personal_care,towel,алчуур
+life.personal_care,comb,самнуур
+life.personal_care,razor,сахлын хутга
+life.personal_care,perfume,үнэртэн
+life.personal_care,lotion,лосьон
+life.personal_care,sunscreen,нарнаас хамгаалах тос
+life.personal_care,nail clipper,хумсны хайч
+life.personal_care,tissue,цаасан алчуур
+life.personal_care,deodorant,дезодорант
+life.personal_care,hair oil,үсний тос
+life.personal_care,cotton,хөвөн
+life.personal_care,mouthwash,амаа зайлах уусмал
+life.personal_care,miswak,
+life.personal_care,face wash,нүүр угаагч
+life.personal_care,hand wash,гар угаагч
+life.personal_care,bath,ванн
+life.personal_care,haircut,үс засах
+life.personal_care,beard,сахал
+life.personal_care,clean hands,цэвэр гар
+life.personal_care,hygiene,эрүүл ахуй
+life.personal_care,mirror,толь
+life.medical,medicine,эм
+life.medical,tablet,шахмал эм
+life.medical,syrup,сироп
+life.medical,injection,тарилга
+life.medical,bandage,боолт
+life.medical,thermometer,халуун хэмжигч
+life.medical,fever,халуурах
+life.medical,cough,ханиалга
+life.medical,cold,ханиад
+life.medical,headache,толгой өвдөх
+life.medical,stomachache,гэдэс өвдөх
+life.medical,toothache,шүд өвдөх
+life.medical,pain,өвдөлт
+life.medical,wound,шарх
+life.medical,first aid,анхны тусламж
+life.medical,ambulance,түргэн тусламж
+life.medical,pharmacy,эмийн сан
+life.medical,nurse,сувилагч
+life.medical,dentist,шүдний эмч
+life.medical,patient,өвчтөн
+life.medical,prescription,эмийн жор
+life.medical,surgery,мэс засал
+life.medical,recovery,эдгэрэлт
+life.medical,healthy,эрүүл
+life.personality,kind,сайхан сэтгэлтэй
+life.personality,honest,шударга
+life.personality,brave,зоригтой
+life.personality,patient,тэвчээртэй
+life.personality,polite,эелдэг
+life.personality,generous,өгөөмөр
+life.personality,funny,хөгжилтэй
+life.personality,smart,ухаалаг
+life.personality,shy,ичимтгий
+life.personality,lazy,залхуу
+life.personality,hardworking,хөдөлмөрч
+life.personality,calm,тайван
+life.personality,curious,сониуч
+life.personality,careful,болгоомжтой
+life.personality,creative,бүтээлч
+life.personality,modest,даруу
+life.personality,trustworthy,найдвартай
+life.personality,friendly,найрсаг
+life.personality,determined,шийдэмгий
+life.personality,grateful,талархсан
+life.personality,stubborn,зөрүүд
+life.personality,responsible,хариуцлагатай
+life.personality,selfish,хувиа хичээсэн
+life.personality,cheerful,баяр хөөртэй
+life.relationships,friend,найз
+life.relationships,neighbor,хөрш
+life.relationships,colleague,хамтран ажиллагч
+life.relationships,classmate,ангийн нөхөр
+life.relationships,teacher,багш
+life.relationships,guest,зочин
+life.relationships,host,эзэн
+life.relationships,relative,төрөл төрөгсөд
+life.relationships,cousin,үеэл
+life.relationships,uncle,авга ах
+life.relationships,aunt,нагац эгч
+life.relationships,grandfather,өвөө
+life.relationships,grandmother,эмээ
+life.relationships,nephew,дүүгийн хүү
+life.relationships,niece,дүүгийн охин
+life.relationships,twin,ихэр
+life.relationships,husband,нөхөр
+life.relationships,wife,эхнэр
+life.relationships,in-laws,хадам
+life.relationships,stranger,танихгүй хүн
+life.relationships,community,нийгэмлэг
+life.relationships,trust,итгэл
+life.relationships,help,тусламж
+life.relationships,visit,айлчлах
+life.relationships,promise,амлалт
+life.shopping,shop,дэлгүүр
+life.shopping,market,зах
+life.shopping,supermarket,супермаркет
+life.shopping,price,үнэ
+life.shopping,discount,хямдрал
+life.shopping,cash,бэлэн мөнгө
+life.shopping,credit card,кредит карт
+life.shopping,receipt,баримт
+life.shopping,basket,сагс
+life.shopping,shopping cart,дэлгүүрийн тэрэг
+life.shopping,cashier,кассчин
+life.shopping,customer,худалдан авагч
+life.shopping,seller,худалдагч
+life.shopping,buy,худалдан авах
+life.shopping,sell,зарах
+life.shopping,pay,төлөх
+life.shopping,change,хариу мөнгө
+life.shopping,expensive,үнэтэй
+life.shopping,cheap,хямд
+life.shopping,size,хэмжээ
+life.shopping,fit,таарах
+life.shopping,bag,цүнх
+life.shopping,shopping list,худалдан авах жагсаалт
+life.shopping,open,нээлттэй
+life.shopping,closed,хаалттай
+life.hobbies,reading,ном унших
+life.hobbies,drawing,зураг зурах
+life.hobbies,painting,уран зураг
+life.hobbies,photography,гэрэл зураг
+life.hobbies,gardening,цэцэрлэгжүүлэлт
+life.hobbies,cooking,хоол бэлтгэх
+life.hobbies,fishing,загасчлах
+life.hobbies,hiking,явган аялал
+life.hobbies,cycling,дугуй унах
+life.hobbies,swimming,сэлэх
+life.hobbies,chess,шатар
+life.hobbies,puzzle,оньсого
+life.hobbies,collecting,цуглуулах
+life.hobbies,knitting,нэхэх
+life.hobbies,sewing,оёх
+life.hobbies,writing,бичих
+life.hobbies,calligraphy,үсэг бичих урлаг
+life.hobbies,travel,аялал
+life.hobbies,camping,майхан тавин амрах
+life.hobbies,football,хөл бөмбөг
+life.hobbies,cricket,крикет
+life.hobbies,badminton,бадминтон
+life.hobbies,volunteering,сайн дурын ажил
+life.hobbies,learning,суралцах
+life.kids_play,toy,тоглоом
+life.kids_play,ball,бөмбөг
+life.kids_play,doll,хүүхэлдэй
+life.kids_play,puzzle piece,оньсогын хэсэг
+life.kids_play,building blocks,барилгын блок
+life.kids_play,slide,гулсуур
+life.kids_play,swing,савлуур
+life.kids_play,playground,тоглоомын талбай
+life.kids_play,kite,цаасан шувуу
+life.kids_play,balloon,бөмбөлөг
+life.kids_play,crayon,тосон харандаа
+life.kids_play,coloring book,будах ном
+life.kids_play,story,үлгэр
+life.kids_play,hide and seek,нуугдаж тоглох
+life.kids_play,jump rope,үсрэх олс
+life.kids_play,marbles,шилэн бөмбөлөг
+life.kids_play,toy car,тоглоомон машин
+life.kids_play,sandbox,элсэн хайрцаг
+life.kids_play,bicycle,дугуй
+life.kids_play,play,тоглох
+life.kids_play,laugh,инээх
+life.kids_play,race,уралдаан
+life.kids_play,game,тоглолт
+life.kids_play,team,баг
+life.appearance,tall,өндөр биетэй
+life.appearance,short,намхан
+life.appearance,thin,туранхай
+life.appearance,strong,хүчтэй
+life.appearance,young,залуу
+life.appearance,old,хөгшин
+life.appearance,beautiful,үзэсгэлэнтэй
+life.appearance,handsome,царайлаг
+life.appearance,neat,цэвэрхэн
+life.appearance,black hair,хар үс
+life.appearance,long hair,урт үс
+life.appearance,curly hair,буржгар үс
+life.appearance,brown eyes,бор нүд
+life.appearance,smile,инээмсэглэх
+life.appearance,glasses,нүдний шил
+life.appearance,hat,малгай
+life.appearance,scarf,ороолт
+life.appearance,clean clothes,цэвэр хувцас
+life.appearance,pale,цайвар
+life.appearance,tanned,нарлаж борлосон
+life.appearance,wrinkle,үрчлээ
+life.appearance,face,нүүр
+life.appearance,height,өндөр
+life.appearance,weight,жин
+life.senses,sight,хараа
+life.senses,hearing,сонсгол
+life.senses,smell,үнэр мэдрэх
+life.senses,taste,амт мэдрэх
+life.senses,touch,хүрэлцэх мэдрэмж
+life.senses,see,харах
+life.senses,hear,сонсох
+life.senses,feel,мэдрэх
+life.senses,loud noise,чанга чимээ
+life.senses,silence,чимээгүй байдал
+life.senses,sweet taste,чихэрлэг амт
+life.senses,bitter,гашуун
+life.senses,salty,давстай
+life.senses,sour taste,исгэлэн амт
+life.senses,soft,зөөлөн
+life.senses,rough,барзгар
+life.senses,smooth,гөлгөр
+life.senses,hot,халуун
+life.senses,cold,хүйтэн
+life.senses,fragrant,сайхан үнэртэй
+life.senses,bright light,тод гэрэл
+life.senses,sound,дуу чимээ
+life.senses,color,өнгө
+life.senses,blurry,бүдэг
+study.subjects,mathematics,математик
+study.subjects,science,шинжлэх ухаан
+study.subjects,physics,физик
+study.subjects,chemistry,хими
+study.subjects,biology,биологи
+study.subjects,history,түүх
+study.subjects,geography,газар зүй
+study.subjects,language,хэл
+study.subjects,literature,уран зохиол
+study.subjects,grammar,хэл зүй
+study.subjects,art,урлаг
+study.subjects,physical education,биеийн тамир
+study.subjects,computer science,мэдээллийн технологи
+study.subjects,economics,эдийн засаг
+study.subjects,philosophy,гүн ухаан
+study.subjects,psychology,сэтгэл судлал
+study.subjects,medicine,анагаах ухаан
+study.subjects,engineering,инженерчлэл
+study.subjects,law,хууль
+study.subjects,astronomy,одон орон судлал
+study.subjects,handwriting,гар бичмэл
+study.subjects,reading,унших
+study.subjects,spelling,зөв бичих дүрэм
+study.subjects,subject,хичээл
+study.math,number,тоо
+study.math,addition,нэмэх
+study.math,subtraction,хасах
+study.math,multiplication,үржүүлэх
+study.math,division,хуваах
+study.math,fraction,бутархай
+study.math,decimal,аравтын бутархай
+study.math,percentage,хувь
+study.math,equation,тэгшитгэл
+study.math,angle,өнцөг
+study.math,triangle,гурвалжин
+study.math,square,дөрвөлжин
+study.math,circle,тойрог
+study.math,rectangle,тэгш өнцөгт
+study.math,line,шугам
+study.math,area,талбай
+study.math,perimeter,периметр
+study.math,volume,эзлэхүүн
+study.math,average,дундаж
+study.math,zero,тэг
+study.math,even number,тэгш тоо
+study.math,odd number,сондгой тоо
+study.math,total,нийт
+study.math,calculate,тооцох
+study.science_lab,experiment,туршилт
+study.science_lab,microscope,микроскоп
+study.science_lab,test tube,сорилтын хоолой
+study.science_lab,beaker,стакан
+study.science_lab,magnet,соронз
+study.science_lab,atom,атом
+study.science_lab,molecule,молекул
+study.science_lab,energy,энерги
+study.science_lab,force,хүч
+study.science_lab,gravity,таталцал
+study.science_lab,electricity,цахилгаан
+study.science_lab,circuit,гүйдлийн хэлхээ
+study.science_lab,temperature,температур
+study.science_lab,measurement,хэмжилт
+study.science_lab,scale,хэмжүүр
+study.science_lab,result,үр дүн
+study.science_lab,hypothesis,таамаглал
+study.science_lab,observation,ажиглалт
+study.science_lab,liquid,шингэн
+study.science_lab,solid,хатуу бодис
+study.science_lab,gas,хий
+study.science_lab,oxygen,хүчилтөрөгч
+study.science_lab,cell,эс
+study.science_lab,laboratory,лаборатори
+study.computing,program,програм
+study.computing,software,програм хангамж
+study.computing,hardware,техник хангамж
+study.computing,file,файл
+study.computing,folder,хавтас
+study.computing,password,нууц үг
+study.computing,internet,интернет
+study.computing,website,вэбсайт
+study.computing,email,имэйл
+study.computing,download,татах
+study.computing,upload,байршуулах
+study.computing,search,хайх
+study.computing,click,товших
+study.computing,data,өгөгдөл
+study.computing,code,код
+study.computing,application,аппликейшн
+study.computing,network,сүлжээ
+study.computing,virus,вирус
+study.computing,backup,нөөц хуулбар
+study.computing,update,шинэчлэх
+study.computing,account,бүртгэл
+study.computing,link,холбоос
+study.computing,save,хадгалах
+study.computing,delete,устгах
+study.phone_comm,phone call,утасны дуудлага
+study.phone_comm,message,зурвас
+study.phone_comm,text message,мессеж
+study.phone_comm,contact,холбоо барих хаяг
+study.phone_comm,phone number,утасны дугаар
+study.phone_comm,signal,дохио
+study.phone_comm,voicemail,дуут шуудан
+study.phone_comm,video call,видео дуудлага
+study.phone_comm,ring,хонх дуугарах
+study.phone_comm,answer the phone,утсаа авах
+study.phone_comm,hang up,утсаа тасалах
+study.phone_comm,busy line,шугам завгүй
+study.phone_comm,wrong number,буруу дугаар
+study.phone_comm,speak slowly,удаан ярина уу
+study.phone_comm,repeat please,давтана уу
+study.phone_comm,call back,эргэж залгах
+study.phone_comm,leave a message,зурвас үлдээх
+study.phone_comm,send,илгээх
+study.phone_comm,receive,хүлээн авах
+study.phone_comm,attachment,хавсралт
+study.phone_comm,reply,хариулах
+study.phone_comm,forward,дамжуулах
+study.phone_comm,notification,мэдэгдэл
+study.phone_comm,online,онлайн
+study.adverbs,always,үргэлж
+study.adverbs,never,хэзээ ч үгүй
+study.adverbs,sometimes,заримдаа
+study.adverbs,often,байнга
+study.adverbs,usually,ихэвчлэн
+study.adverbs,rarely,ховорхон
+study.adverbs,now,одоо
+study.adverbs,soon,удахгүй
+study.adverbs,already,аль хэдийн
+study.adverbs,yet,хараахан
+study.adverbs,again,дахин
+study.adverbs,together,хамт
+study.adverbs,quickly,хурдан
+study.adverbs,slowly,удаан
+study.adverbs,carefully,анхааралтай
+study.adverbs,well,сайн
+study.adverbs,very,маш
+study.adverbs,too,хэт
+study.adverbs,almost,бараг
+study.adverbs,only,зөвхөн
+study.adverbs,here,энд
+study.adverbs,there,тэнд
+study.adverbs,everywhere,хаа сайгүй
+study.adverbs,today,өнөөдөр
+study.adverbs,tomorrow,маргааш
+study.adverbs,yesterday,өчигдөр
+study.prepositions,in,дотор
+study.prepositions,on,дээр
+study.prepositions,under,доор
+study.prepositions,above,дээд талд
+study.prepositions,between,хооронд
+study.prepositions,behind,ард
+study.prepositions,in front of,өмнө
+study.prepositions,next to,хажууд
+study.prepositions,near,ойр
+study.prepositions,inside,дотоод талд
+study.prepositions,outside,гадна
+study.prepositions,with,хамтаар
+study.prepositions,without,гүйгээр
+study.prepositions,from,аас
+study.prepositions,to,руу
+study.prepositions,for,төлөө
+study.prepositions,about,тухай
+study.prepositions,before,урьд
+study.prepositions,after,дараа
+study.prepositions,during,үед
+study.prepositions,until,хүртэл
+study.prepositions,across,огтлон
+study.prepositions,through,дамжин
+study.prepositions,towards,зүг
+study.prepositions,around,эргэн тойронд
+study.verbs_motion,go,явах
+study.verbs_motion,come,ирэх
+study.verbs_motion,walk,алхах
+study.verbs_motion,run,гүйх
+study.verbs_motion,jump,үсрэх
+study.verbs_motion,climb,авирах
+study.verbs_motion,enter,орох
+study.verbs_motion,leave,гарах
+study.verbs_motion,arrive,хүрэлцэн ирэх
+study.verbs_motion,return,буцах
+study.verbs_motion,turn,эргэх
+study.verbs_motion,stop,зогсох
+study.verbs_motion,follow,дагах
+study.verbs_motion,go across,гатлах
+study.verbs_motion,fall,унах
+study.verbs_motion,rise,босох
+study.verbs_motion,move,хөдлөх
+study.verbs_motion,travel,аялах
+study.verbs_motion,fly,нисэх
+study.verbs_motion,swim,сэлэх
+study.verbs_motion,ride,унаж явах
+study.verbs_motion,drive,жолоодох
+study.verbs_motion,carry,зөөх
+study.verbs_motion,push,түлхэх
+study.verbs_motion,pull,татах
+study.verbs_mind,think,бодох
+study.verbs_mind,know,мэдэх
+study.verbs_mind,understand,ойлгох
+study.verbs_mind,remember,санах
+study.verbs_mind,forget,март
+study.verbs_mind,believe,итгэх
+study.verbs_mind,decide,шийдэх
+study.verbs_mind,imagine,төсөөлөх
+study.verbs_mind,learn,сурах
+study.verbs_mind,wonder,гайхах
+study.verbs_mind,guess,таах
+study.verbs_mind,doubt,эргэлзэх
+study.verbs_mind,hope,найдах
+study.verbs_mind,want,хүсэх
+study.verbs_mind,need,хэрэгтэй байх
+study.verbs_mind,like,таалагдах
+study.verbs_mind,prefer,илүүд үзэх
+study.verbs_mind,choose,сонгох
+study.verbs_mind,agree,зөвшөөрөх
+study.verbs_mind,disagree,үл зөвшөөрөх
+study.verbs_mind,focus,анхаарлаа төвлөрүүлэх
+study.verbs_mind,notice,анзаарах
+study.verbs_mind,realize,ухаарах
+study.verbs_mind,consider,авч үзэх
+study.business,company,компани
+study.business,manager,менежер
+study.business,employee,ажилтан
+study.business,salary,цалин
+study.business,contract,гэрээ
+study.business,customer service,үйлчлүүлэгчийн үйлчилгээ
+study.business,profit,ашиг
+study.business,price list,үнийн жагсаалт
+study.business,invoice,нэхэмжлэх
+study.business,meeting room,хурлын өрөө
+study.business,project,төсөл
+study.business,deadline,эцсийн хугацаа
+study.business,budget,төсөв
+study.business,client,үйлчлүүлэгч
+study.business,partner,түнш
+study.business,market,зах зээл
+study.business,product,бүтээгдэхүүн
+study.business,service,үйлчилгээ
+study.business,report,тайлан
+study.business,goal,зорилго
+study.business,team leader,багийн ахлагч
+study.business,interview,ярилцлага
+study.business,resume,намтар
+study.business,trade,худалдаа
+study.documents,document,баримт бичиг
+study.documents,form,маягт
+study.documents,signature,гарын үсэг
+study.documents,passport,паспорт
+study.documents,identity card,иргэний үнэмлэх
+study.documents,certificate,гэрчилгээ
+study.documents,letter,захидал
+study.documents,envelope,дугтуй
+study.documents,stamp,тамга
+study.documents,copy,хуулбар
+study.documents,original,эх хувь
+study.documents,application form,өргөдлийн маягт
+study.documents,address,хаяг
+study.documents,year of birth,төрсөн он
+study.documents,name,нэр
+study.documents,page,хуудас
+study.documents,folder,бичиг хавтас
+study.documents,paper,цаас
+study.documents,pen,үзэг
+study.documents,print,хэвлэх
+study.documents,scan,сканнердах
+study.documents,fill in,бөглөх
+study.documents,sign,гарын үсэг зурах
+study.documents,file,файл
+study.media_news,news,мэдээ
+study.media_news,newspaper,сонин
+study.media_news,magazine,сэтгүүл
+study.media_news,radio,радио
+study.media_news,television channel,телевизийн суваг
+study.media_news,headline,гарчиг
+study.media_news,article,нийтлэл
+study.media_news,report,сурвалжлага
+study.media_news,journalist,сэтгүүлч
+study.media_news,interview,ярилцлага өгөх
+study.media_news,documentary,баримтат кино
+study.media_news,weather forecast,цаг агаарын мэдээ
+study.media_news,advertisement,сурталчилгаа
+study.media_news,source,эх сурвалж
+study.media_news,fact,баримт
+study.media_news,opinion,санал бодол
+study.media_news,channel,суваг
+study.media_news,podcast,подкаст
+study.media_news,video,видео
+study.media_news,photo,фото
+study.media_news,subscribe,захиалга өгөх
+study.media_news,publish,нийтлэх
+study.media_news,read the news,мэдээ унших
+study.media_news,watch,үзэх
+study.media_news,broadcast,нэвтрүүлэг
+study.language_learning,word,үг
+study.language_learning,sentence,өгүүлбэр
+study.language_learning,letter,үсэг
+study.language_learning,alphabet,цагаан толгой
+study.language_learning,pronunciation,дуудлага
+study.language_learning,meaning,утга
+study.language_learning,translation,орчуулга
+study.language_learning,dictionary,толь бичиг
+study.language_learning,vocabulary,үгийн сан
+study.language_learning,conversation,яриа
+study.language_learning,question,асуулт
+study.language_learning,answer,хариулт
+study.language_learning,example,жишээ
+study.language_learning,mistake,алдаа
+study.language_learning,correct,зөв
+study.language_learning,practice,дадлага
+study.language_learning,lesson,хичээл
+study.language_learning,accent,аялга
+study.language_learning,native speaker,төрөлх хэлээр ярьдаг хүн
+study.language_learning,fluent,чөлөөтэй
+study.language_learning,beginner,эхлэгч
+study.language_learning,advanced,ахисан түвшин
+study.language_learning,memorize,цээжлэх
+study.language_learning,review,давтлага
+study.exams_study,exam,шалгалт
+study.exams_study,test,тест
+study.exams_study,grade,дүн
+study.exams_study,pass,тэнцэх
+study.exams_study,fail,тэнцэхгүй байх
+study.exams_study,homework,гэрийн даалгавар
+study.exams_study,notebook,дэвтэр
+study.exams_study,textbook,сурах бичиг
+study.exams_study,timetable,хичээлийн хуваарь
+study.exams_study,schedule,хуваарь
+study.exams_study,revision,дахин хянах
+study.exams_study,score,оноо
+study.exams_study,diploma,диплом
+study.exams_study,degree,зэрэг
+study.exams_study,scholarship,тэтгэлэг
+study.exams_study,semester,улирал
+study.exams_study,lecture,лекц
+study.exams_study,library,номын сан
+study.exams_study,student,оюутан
+study.exams_study,university,их сургууль
+study.exams_study,school,сургууль
+study.exams_study,research,судалгаа
+study.exams_study,knowledge,мэдлэг
+study.exams_study,concentrate,төвлөрөх
+study.quantities,a lot,их
+study.quantities,a little,бага зэрэг
+study.quantities,many,олон
+study.quantities,few,цөөн
+study.quantities,some,зарим
+study.quantities,all,бүгд
+study.quantities,none,хэн ч үгүй
+study.quantities,half,хагас
+study.quantities,quarter,дөрөвний нэг
+study.quantities,double,хоёр дахин
+study.quantities,pair,хос
+study.quantities,dozen,арван хоёр ширхэг
+study.quantities,hundred,зуу
+study.quantities,thousand,мянга
+study.quantities,million,сая
+study.quantities,kilogram,килограмм
+study.quantities,gram,грамм
+study.quantities,liter,литр
+study.quantities,meter,метр
+study.quantities,kilometer,километр
+study.quantities,centimeter,сантиметр
+study.quantities,piece,ширхэг
+study.quantities,bunch,боодол
+study.quantities,enough,хангалттай
+study.quantities,more,илүү
+study.quantities,less,бага
+study.calendar,day,өдөр
+study.calendar,week,долоо хоног
+study.calendar,month,сар
+study.calendar,year,жил
+study.calendar,Monday,даваа
+study.calendar,Tuesday,мягмар
+study.calendar,Wednesday,лхагва
+study.calendar,Thursday,пүрэв
+study.calendar,Friday,баасан
+study.calendar,Saturday,бямба
+study.calendar,Sunday,ням
+study.calendar,weekend,амралтын өдрүүд
+study.calendar,January,нэгдүгээр сар
+study.calendar,February,хоёрдугаар сар
+study.calendar,March,гуравдугаар сар
+study.calendar,April,дөрөвдүгээр сар
+study.calendar,May,тавдугаар сар
+study.calendar,June,зургадугаар сар
+study.calendar,July,долдугаар сар
+study.calendar,August,наймдугаар сар
+study.calendar,September,есдүгээр сар
+study.calendar,October,аравдугаар сар
+study.calendar,November,арван нэгдүгээр сар
+study.calendar,December,арван хоёрдугаар сар
+study.calendar,season,улирал
+study.calendar,spring,хавар
+study.calendar,summer,зун
+study.calendar,autumn,намар
+study.calendar,winter,өвөл
+study.calendar,hour,цаг
+study.calendar,minute,минут
+study.calendar,second,секунд
+study.calendar,noon,үд дунд
+study.calendar,midnight,шөнө дунд
+study.calendar,calendar,хуанли
+study.calendar,day of the month,сарын өдөр
+study.calendar,holiday,баяр
+study.calendar,Ramadan,Рамадан
+study.calendar,Eid,Ид
+world.geography,mountain,уул
+world.geography,hill,толгод
+world.geography,valley,хөндий
+world.geography,river,гол
+world.geography,lake,нуур
+world.geography,sea,тэнгис
+world.geography,ocean,далай
+world.geography,island,арал
+world.geography,desert,цөл
+world.geography,forest,ой
+world.geography,plain,тал
+world.geography,plateau,өндөр тал
+world.geography,coast,эрэг
+world.geography,beach,наран шарлагын газар
+world.geography,waterfall,хүрхрээ
+world.geography,volcano,галт уул
+world.geography,cave,агуй
+world.geography,map,газрын зураг
+world.geography,continent,тив
+world.geography,north,хойд
+world.geography,south,өмнөд
+world.geography,east,дорнод
+world.geography,west,баруун
+world.geography,globe,бөмбөрцөг
+world.water_sea,wave,давалгаа
+world.water_sea,tide,түрлэг
+world.water_sea,salt water,давстай ус
+world.water_sea,fresh water,цэнгэг ус
+world.water_sea,spring,булаг
+world.water_sea,well,худаг
+world.water_sea,pond,цөөрөм
+world.water_sea,stream,горхи
+world.water_sea,rain,бороо
+world.water_sea,flood,үер
+world.water_sea,dam,далан
+world.water_sea,bay,булан
+world.water_sea,harbor,боомт
+world.water_sea,boat,завь
+world.water_sea,ship,хөлөг онгоц
+world.water_sea,sail,далбаа
+world.water_sea,anchor,зангуу
+world.water_sea,lighthouse,гэрэлт цамхаг
+world.water_sea,shell,хясаа
+world.water_sea,coral,шүр
+world.water_sea,sand,элс
+world.water_sea,deep,гүн
+world.water_sea,shallow,гүехэн
+world.water_sea,drop,дусал
+world.countries,country,улс
+world.countries,capital,нийслэл
+world.countries,flag,туг
+world.countries,border,хил
+world.countries,citizen,иргэн
+world.countries,nationality,харъяалал
+world.countries,Saudi Arabia,Саудын Араб
+world.countries,Egypt,Египет
+world.countries,Jordan,Иордан
+world.countries,Syria,Сири
+world.countries,Iraq,Ирак
+world.countries,Turkey,Турк
+world.countries,Iran,Иран
+world.countries,India,Энэтхэг
+world.countries,Pakistan,Пакистан
+world.countries,Bangladesh,Бангладеш
+world.countries,China,Хятад
+world.countries,Japan,Япон
+world.countries,Indonesia,Индонез
+world.countries,Malaysia,Малайз
+world.countries,Russia,Орос
+world.countries,Germany,Герман
+world.countries,France,Франц
+world.countries,Spain,Испани
+world.countries,Italy,Итали
+world.countries,United Kingdom,Их Британи
+world.countries,United States,Америкийн Нэгдсэн Улс
+world.countries,Canada,Канад
+world.countries,Brazil,Бразил
+world.countries,Nigeria,Нигери
+world.countries,Morocco,Морокко
+world.countries,Australia,Австрали
+world.plants_trees,tree,мод
+world.plants_trees,flower,цэцэг
+world.plants_trees,rose,сарнай
+world.plants_trees,grass,өвс
+world.plants_trees,leaf,навч
+world.plants_trees,branch,мөчир
+world.plants_trees,root,үндэс
+world.plants_trees,seed,үр
+world.plants_trees,trunk,их бие
+world.plants_trees,bush,бут
+world.plants_trees,palm tree,далдуу мод
+world.plants_trees,olive tree,чидун мод
+world.plants_trees,oak,царс
+world.plants_trees,pine,нарс
+world.plants_trees,bamboo,хулс
+world.plants_trees,cactus,кактус
+world.plants_trees,moss,хөвд
+world.plants_trees,petal,дэлбээ
+world.plants_trees,fruit tree,жимсний мод
+world.plants_trees,mango tree,манго мод
+world.plants_trees,banana tree,банан мод
+world.plants_trees,bloom,цэцэглэх
+world.plants_trees,grow,ургах
+world.plants_trees,plant,ургамал
+world.farm,farm,ферм
+world.farm,farmer,тариаланч
+world.farm,field,тариалангийн талбай
+world.farm,crop,ургац
+world.farm,harvest,ургац хураах
+world.farm,plow,хагалах
+world.farm,tractor,трактор
+world.farm,barn,амбаар
+world.farm,irrigation,услалт
+world.farm,wheat,улаан буудай
+world.farm,rice,будаа
+world.farm,corn,эрдэнэ шиш
+world.farm,barley,арвай
+world.farm,orchard,жимсний цэцэрлэг
+world.farm,greenhouse,хүлэмж
+world.farm,fertilizer,бордоо
+world.farm,soil,хөрс
+world.farm,scarecrow,шувуу үргээгч
+world.farm,well water,худгийн ус
+world.farm,hay,хадлан
+world.farm,sheep,хонь
+world.farm,cow,үнээ
+world.farm,goat,ямаа
+world.farm,chicken,тахиа
+world.space,sun,нар
+world.space,moon,сар
+world.space,star,од
+world.space,planet,гараг
+world.space,earth,дэлхий
+world.space,Mars,Ангараг
+world.space,Jupiter,Бархасбадь
+world.space,Saturn,Санчир
+world.space,galaxy,галактик
+world.space,sky,тэнгэр
+world.space,cloud,үүл
+world.space,comet,сүүлт од
+world.space,rocket,пуужин
+world.space,astronaut,сансрын нисгэгч
+world.space,telescope,телескоп
+world.space,orbit,тойрог зам
+world.space,eclipse,хиртэлт
+world.space,universe,орчлон ертөнц
+world.space,satellite,хиймэл дагуул
+world.space,space,сансар
+world.space,light year,гэрлийн жил
+world.space,crescent moon,хавирган сар
+world.space,full moon,тэргэл сар
+world.space,night sky,шөнийн тэнгэр
+world.environment,nature,байгаль
+world.environment,environment,хүрээлэн буй орчин
+world.environment,pollution,бохирдол
+world.environment,recycling,дахин боловсруулалт
+world.environment,waste,хаягдал
+world.environment,climate,уур амьсгал
+world.environment,energy saving,эрчим хүч хэмнэх
+world.environment,solar energy,нарны энерги
+world.environment,wind energy,салхины энерги
+world.environment,clean air,цэвэр агаар
+world.environment,drought,ган
+world.environment,earthquake,газар хөдлөлт
+world.environment,storm,шуурга
+world.environment,protect,хамгаалах
+world.environment,save water,ус хэмнэх
+world.environment,plastic,хуванцар
+world.environment,trash can,хогийн сав
+world.environment,reuse,дахин ашиглах
+world.environment,green,ногоон
+world.environment,wildlife,зэрлэг амьтан
+world.environment,natural resources,байгалийн баялаг
+world.environment,planet earth,дэлхий гараг
+world.environment,temperature rise,дулаарал
+world.environment,garbage,хог
+world.buildings_places,house,байшин
+world.buildings_places,apartment,орон сууц
+world.buildings_places,building,барилга
+world.buildings_places,school,сургууль
+world.buildings_places,hospital,эмнэлэг
+world.buildings_places,mosque,мэчид
+world.buildings_places,library,номын сан
+world.buildings_places,bank,банк
+world.buildings_places,post office,шуудан
+world.buildings_places,police station,цагдаагийн хэлтэс
+world.buildings_places,fire station,гал түймэр унтраах анги
+world.buildings_places,market place,захын талбай
+world.buildings_places,park,цэцэрлэгт хүрээлэн
+world.buildings_places,museum,музей
+world.buildings_places,stadium,цэнгэлдэх хүрээлэн
+world.buildings_places,factory,үйлдвэр
+world.buildings_places,bakery,талхны газар
+world.buildings_places,pharmacy,эмийн сан
+world.buildings_places,university,их сургууль
+world.buildings_places,bridge,гүүр
+world.buildings_places,tower,цамхаг
+world.buildings_places,castle,цайз
+world.buildings_places,village,тосгон
+world.buildings_places,city,хот
+world.buildings_places,street,гудамж
+world.vehicles,car,машин
+world.vehicles,bus,автобус
+world.vehicles,train,галт тэрэг
+world.vehicles,airplane,нисэх онгоц
+world.vehicles,bicycle,унадаг дугуй
+world.vehicles,motorcycle,мотоцикл
+world.vehicles,truck,ачааны машин
+world.vehicles,taxi,такси
+world.vehicles,tram,трамвай
+world.vehicles,metro,метро
+world.vehicles,helicopter,нисдэг тэрэг
+world.vehicles,ambulance car,түргэн тусламжийн машин
+world.vehicles,tractor,трактор
+world.vehicles,scooter,скутер
+world.vehicles,rickshaw,рикша
+world.vehicles,wheel,дугуй
+world.vehicles,engine,хөдөлгүүр
+world.vehicles,fuel,түлш
+world.vehicles,tire,дугуйны резин
+world.vehicles,steering wheel,жолооны хүрд
+world.vehicles,seat belt,суудлын бүс
+world.vehicles,brake,тоормос
+world.vehicles,horn,дуут дохио
+world.vehicles,license plate,улсын дугаар
+world.airport,airport,нисэх буудал
+world.airport,flight,нислэг
+world.airport,ticket,тасалбар
+world.airport,boarding pass,онгоцонд суух тасалбар
+world.airport,luggage,ачаа
+world.airport,suitcase,чемодан
+world.airport,passport control,паспортын хяналт
+world.airport,customs,гааль
+world.airport,gate,гарц
+world.airport,runway,хөөрөх зурвас
+world.airport,pilot,нисгэгч
+world.airport,passenger,зорчигч
+world.airport,departure,явалт
+world.airport,arrival,ирэлт
+world.airport,delay,хойшлогдох
+world.airport,check-in,бүртгүүлэх
+world.airport,window seat,цонхны хажуу суудал
+world.airport,security check,аюулгүй байдлын шалгалт
+world.airport,visa,виз
+world.airport,baggage claim,ачаа авах
+world.airport,take off,хөөрөх
+world.airport,land,газардах
+world.airport,round trip,хоёр талын аялал
+world.airport,terminal,терминал
+world.hotel_tourism,hotel,зочид буудал
+world.hotel_tourism,room,өрөө
+world.hotel_tourism,reception,хүлээн авах газар
+world.hotel_tourism,reservation,захиалга
+world.hotel_tourism,key card,түлхүүр карт
+world.hotel_tourism,breakfast included,өглөөний цай багтсан
+world.hotel_tourism,tourist,жуулчин
+world.hotel_tourism,guide,хөтөч
+world.hotel_tourism,tour,аялал жуулчлал
+world.hotel_tourism,souvenir,дурсгалын зүйл
+world.hotel_tourism,postcard,ил захидал
+world.hotel_tourism,sightseeing,үзэсгэлэнт газар үзэх
+world.hotel_tourism,camera,гэрэл зургийн аппарат
+world.hotel_tourism,map,аяллын газрын зураг
+world.hotel_tourism,vacation,амралт
+world.hotel_tourism,check out,зочид буудлаас гарах
+world.hotel_tourism,room for one,нэг хүний өрөө
+world.hotel_tourism,double room,хоёр хүний өрөө
+world.hotel_tourism,towel service,алчуурын үйлчилгээ
+world.hotel_tourism,elevator,цахилгаан шат
+world.hotel_tourism,view,үзэмж
+world.hotel_tourism,ancient site,эртний дурсгал
+world.hotel_tourism,travel bag,аяллын цүнх
+world.sports_fitness,exercise,дасгал
+world.sports_fitness,run,гүйлт
+world.sports_fitness,walk,зугаалга
+world.sports_fitness,stretch,сунгах
+world.sports_fitness,push-up,суниах
+world.sports_fitness,sit-up,суугаад босох
+world.sports_fitness,yoga,йог
+world.sports_fitness,gym,биеийн тамирын зал
+world.sports_fitness,coach,дасгалжуулагч
+world.sports_fitness,team sport,багийн спорт
+world.sports_fitness,match,матч
+world.sports_fitness,goal,гол
+world.sports_fitness,referee,рефери
+world.sports_fitness,winner,ялагч
+world.sports_fitness,loser,ялагдагч
+world.sports_fitness,medal,медаль
+world.sports_fitness,tennis,теннис
+world.sports_fitness,basketball,сагсан бөмбөг
+world.sports_fitness,volleyball,волейбол
+world.sports_fitness,wrestling,бөх
+world.sports_fitness,archery,сур харваа
+world.sports_fitness,jogging,хөнгөн гүйлт
+world.sports_fitness,sweat,хөлс
+world.sports_fitness,warm up,биеэ халаах
+world.sports_fitness,fit,чийрэг
+world.professions,doctor,эмч
+world.professions,teacher,багш
+world.professions,engineer,инженер
+world.professions,farmer,фермер
+world.professions,driver,жолооч
+world.professions,pilot,нисгэгч
+world.professions,nurse,сувилагч
+world.professions,lawyer,хуульч
+world.professions,judge,шүүгч
+world.professions,police officer,цагдаагийн ажилтан
+world.professions,firefighter,гал сөнөөгч
+world.professions,baker,талхчин
+world.professions,tailor,оёдолчин
+world.professions,carpenter,мужаан
+world.professions,plumber,сантехникч
+world.professions,electrician,цахилгаанчин
+world.professions,mechanic,механик
+world.professions,cook,тогооч
+world.professions,shopkeeper,дэлгүүрийн эзэн
+world.professions,accountant,нягтлан бодогч
+world.professions,programmer,программист
+world.professions,writer,зохиолч
+world.professions,artist,зураач
+world.professions,scientist,эрдэмтэн
+world.professions,pharmacist,эм зүйч
+world.workplace_tools,computer desk,компьютерийн ширээ
+world.workplace_tools,stapler,степлер
+world.workplace_tools,scissors,хайч
+world.workplace_tools,ruler,захирагч
+world.workplace_tools,pencil,харандаа
+world.workplace_tools,eraser,баллуур
+world.workplace_tools,marker,маркер
+world.workplace_tools,notepad,тэмдэглэлийн дэвтэр
+world.workplace_tools,calculator,тооны машин
+world.workplace_tools,whiteboard,цагаан самбар
+world.workplace_tools,projector,проектор
+world.workplace_tools,photocopier,хувилагч
+world.workplace_tools,paper clip,цаасны хавчаар
+world.workplace_tools,helmet,каск
+world.workplace_tools,gloves,бээлий
+world.workplace_tools,safety glasses,хамгаалалтын шил
+world.workplace_tools,uniform,дүрэмт хувцас
+world.workplace_tools,badge,тэмдэг
+world.workplace_tools,forklift,ачигч
+world.workplace_tools,crane,кран
+world.workplace_tools,bulldozer,бульдозер
+world.workplace_tools,wheelbarrow,ачааны тэрэг
+world.workplace_tools,workbench,ажлын ширээ
+world.safety,danger,аюул
+world.safety,safe,аюулгүй
+world.safety,careful,сэрэмжтэй
+world.safety,fire,гал
+world.safety,fire extinguisher,гал унтраагуур
+world.safety,emergency exit,гэтэлгэх гарц
+world.safety,help,туслаарай
+world.safety,police,цагдаа
+world.safety,warning,анхааруулга
+world.safety,alarm,сэрүүлэг
+world.safety,first aid kit,анхны тусламжийн хайрцаг
+world.safety,seat belt safety,бүсээ бүслэх
+world.safety,helmet safety,каск өмсөх
+world.safety,crosswalk,явган хүний гарц
+world.safety,traffic light,гэрлэн дохио
+world.safety,red light,улаан гэрэл
+world.safety,green light,ногоон гэрэл
+world.safety,speed limit,хурдны хязгаар
+world.safety,accident,осол
+world.safety,lost,төөрсөн
+world.safety,slippery,гулгамтгай
+world.safety,do not touch,хүрч болохгүй
+world.safety,no entry,орохыг хориглоно
+world.safety,careful driving,болгоомжтой жолоодох
+world.directions,left,зүүн
+world.directions,right,баруун
+world.directions,straight,шулуун
+world.directions,up,дээш
+world.directions,down,доош
+world.directions,here,энд
+world.directions,there,тэнд
+world.directions,far,хол
+world.directions,near,ойрхон
+world.directions,corner,булан
+world.directions,intersection,уулзвар
+world.directions,turn left,зүүн тийш эргэх
+world.directions,turn right,баруун тийш эргэх
+world.directions,go straight,шулуун яв
+world.directions,opposite,эсрэг талд
+world.directions,beside,дэргэд
+world.directions,middle,дунд
+world.directions,where is,хаана байна
+world.directions,distance,зай
+world.directions,address,хаяг
+world.directions,road sign,замын тэмдэг
+world.directions,map reading,газрын зураг уншихуй
+world.directions,lost way,замаа төөрөх
+world.directions,route,чиглэл
+world.shapes_sizes,round,дугуй
+world.shapes_sizes,square shape,дөрвөлжин хэлбэр
+world.shapes_sizes,triangle shape,гурвалжин хэлбэр
+world.shapes_sizes,oval,зууван
+world.shapes_sizes,star shape,одны хэлбэр
+world.shapes_sizes,straight line,шулуун шугам
+world.shapes_sizes,curve,муруй
+world.shapes_sizes,big,том
+world.shapes_sizes,small,жижиг
+world.shapes_sizes,huge,асар том
+world.shapes_sizes,tiny,бяцхан
+world.shapes_sizes,wide,өргөн
+world.shapes_sizes,narrow,нарийн
+world.shapes_sizes,long,урт
+world.shapes_sizes,thick,зузаан
+world.shapes_sizes,thin layer,нимгэн давхарга
+world.shapes_sizes,flat,хавтгай
+world.shapes_sizes,deep hole,гүн нүх
+world.shapes_sizes,pattern,хээ
+world.shapes_sizes,striped,судалтай
+world.shapes_sizes,dotted,цэгтэй
+world.shapes_sizes,size,хэмжээ
+world.shapes_sizes,shape,хэлбэр
+world.shapes_sizes,corner point,оройн цэг
+world.materials,wood,мод
+world.materials,metal,металл
+world.materials,iron metal,төмөр
+world.materials,steel,ган
+world.materials,gold,алт
+world.materials,silver,мөнгө
+world.materials,copper,зэс
+world.materials,aluminum,хөнгөн цагаан
+world.materials,glass material,шил
+world.materials,plastic material,хуванцар
+world.materials,rubber,резин
+world.materials,leather,арьс
+world.materials,cotton fabric,хөвөн даавуу
+world.materials,wool,ноос
+world.materials,silk,торго
+world.materials,paper material,цаас
+world.materials,cardboard,картон
+world.materials,stone,чулуу
+world.materials,brick,тоосго
+world.materials,cement,цемент
+world.materials,clay,шавар
+world.materials,concrete,бетон
+world.materials,marble,гантиг
+world.materials,ceramic,керамик
+world.wild_animals,lion,арслан
+world.wild_animals,tiger,бар
+world.wild_animals,elephant,заан
+world.wild_animals,bear,баавгай
+world.wild_animals,wolf,чоно
+world.wild_animals,fox,үнэг
+world.wild_animals,deer,буга
+world.wild_animals,monkey,сармагчин
+world.wild_animals,giraffe,анааш
+world.wild_animals,zebra,зебр
+world.wild_animals,camel,тэмээ
+world.wild_animals,leopard,ирвэс
+world.wild_animals,rhinoceros,хирс
+world.wild_animals,hippopotamus,бегемот
+world.wild_animals,crocodile,матар
+world.wild_animals,snake,могой
+world.wild_animals,turtle,яст мэлхий
+world.wild_animals,rabbit,туулай
+world.wild_animals,squirrel,хэрэм
+world.wild_animals,jackal,шакал
+world.wild_animals,kangaroo,кенгуру
+world.wild_animals,panda,панда
+world.wild_animals,gazelle,цагаан зээр
+world.farm_pets,cat,муур
+world.farm_pets,dog,нохой
+world.farm_pets,horse,морь
+world.farm_pets,donkey,илжиг
+world.farm_pets,cow farm,үхэр
+world.farm_pets,buffalo,одос
+world.farm_pets,goat farm,ямаа
+world.farm_pets,sheep farm,хонь
+world.farm_pets,rooster,азарган тахиа
+world.farm_pets,duck,нугас
+world.farm_pets,goose,галуу
+world.farm_pets,pigeon,тагтаа
+world.farm_pets,parrot,тоть
+world.farm_pets,fish pet,чимэглэлийн загас
+world.farm_pets,hamster,хомяк
+world.farm_pets,kitten,зулзага
+world.farm_pets,puppy,гөлөг
+world.farm_pets,calf,тугал
+world.farm_pets,lamb animal,хурга
+world.farm_pets,pet food,тэжээвэр амьтны хоол
+world.farm_pets,pet,тэжээвэр амьтан
+world.farm_pets,cage,тор
+world.farm_pets,leash,оосор
+world.birds_insects,bird,шувуу
+world.birds_insects,eagle,бүргэд
+world.birds_insects,owl,шар шувуу
+world.birds_insects,sparrow,бор шувуу
+world.birds_insects,crow,хэрээ
+world.birds_insects,falcon,шонхор
+world.birds_insects,peacock,тогос
+world.birds_insects,swan,хун
+world.birds_insects,ostrich,тэмээн хяруул
+world.birds_insects,penguin,пингвин
+world.birds_insects,bee,зөгий
+world.birds_insects,butterfly,эрвээхэй
+world.birds_insects,ant,шоргоолж
+world.birds_insects,fly,ялаа
+world.birds_insects,mosquito,шумуул
+world.birds_insects,spider,аалз
+world.birds_insects,beetle,цох
+world.birds_insects,grasshopper,царцаа
+world.birds_insects,dragonfly,соно
+world.birds_insects,ladybug,алаг цох
+world.birds_insects,wing,далавч
+world.birds_insects,nest,үүр
+world.birds_insects,feather,өд
+world.birds_insects,beehive,зөгийн үүр
+world.sea_life,fish,загас
+world.sea_life,whale,халим
+world.sea_life,dolphin,далайн гахай
+world.sea_life,shark,акул
+world.sea_life,octopus,наймаалж
+world.sea_life,jellyfish,медуз
+world.sea_life,starfish,одон загас
+world.sea_life,seahorse,далайн морь
+world.sea_life,crab animal,хавч
+world.sea_life,lobster,омар
+world.sea_life,seal,далайн нохой
+world.sea_life,turtle sea,далайн яст мэлхий
+world.sea_life,clam,хясаа
+world.sea_life,seaweed,замаг
+world.sea_life,fin,сэрвээ
+world.sea_life,scales,хайрс
+world.sea_life,gills,заламгай
+world.sea_life,school of fish,загасны сүрэг
+life.body_health,skin,арьс
+life.body_health,lip,уруул
+life.body_health,forehead,духан
+life.body_health,eyebrow,хөмсөг
+life.body_health,eyelash,сормуус
+life.body_health,palm,алга
+life.body_health,fist,нударга
+life.body_health,thumb,эрхий хуруу
+life.body_health,nail,хумс
+life.body_health,wrist,бугуй
+life.body_health,ankle,шагай
+life.body_health,toe,хөлийн хуруу
+life.body_health,waist,бэлхүүс
+life.body_health,throat,хоолой
+life.body_health,lung,уушиг
+life.body_health,kidney,бөөр
+life.body_health,spine,нуруу
+life.body_health,vein,судас
+life.body_health,tear,нулимс
+life.body_health,voice,дуу хоолой
+life.relationships,man,эр хүн
+life.relationships,woman,эмэгтэй хүн
+life.relationships,boy,хүү
+life.relationships,girl,охин
+life.relationships,baby,нялх хүүхэд
+life.relationships,child,хүүхэд
+life.relationships,adult,насанд хүрэгч
+life.relationships,elder,өвгөн
+life.relationships,people,хүмүүс
+life.relationships,person,хүн
+life.relationships,family,гэр бүл
+life.relationships,parents,эцэг эх
+life.relationships,brother-in-law,хүргэн ах
+life.relationships,orphan,өнчин
+life.relationships,widow,бэлэвсэн эмэгтэй
+life.relationships,leader,удирдагч
+life.relationships,member,гишүүн
+life.relationships,group,бүлэг
+life.relationships,crowd,олон хүн
+life.relationships,pair of friends,хоёр найз
+study.verbs_daily,give,өгөх
+study.verbs_daily,take,авах
+study.verbs_daily,make,хийх
+study.verbs_daily,say,хэлэх
+study.verbs_daily,tell,ярих
+study.verbs_daily,sit,суух
+study.verbs_daily,stand,зогсох
+study.verbs_daily,live,амьдрах
+study.verbs_daily,find,олох
+study.verbs_daily,lose,алдах
+study.verbs_daily,keep,хадгалан үлдээх
+study.verbs_daily,bring,авчрах
+study.verbs_daily,show,үзүүлэх
+study.verbs_daily,call,дуудах
+study.verbs_daily,try,оролдох
+study.verbs_daily,use,ашиглах
+study.verbs_daily,change,өөрчлөх
+study.verbs_daily,build,барих
+study.verbs_daily,break,эвдэх
+study.verbs_daily,fix,засах
+study.verbs_daily,cut,огтлох
+study.verbs_daily,wash,угаах
+study.verbs_daily,cook meal,хоол хийх
+study.verbs_daily,eat,идэх
+study.verbs_daily,drink,уух
+study.verbs_daily,sleep,унтах
+study.verbs_daily,wake up,сэрэх
+study.verbs_daily,wear,өмсөх
+study.verbs_daily,open,нээх
+study.verbs_daily,close,хаах
+study.verbs_daily,buy,худалдаж авах
+study.verbs_daily,pay for,төлбөр төлөх
+study.verbs_daily,meet,уулзах
+study.verbs_daily,visit,зочлох
+study.verbs_daily,invite,урих
+study.verbs_daily,thank,талархах
+study.verbs_daily,love,хайрлах
+study.verbs_daily,smile,инээмсэглэх
+study.verbs_daily,cry,уйлах
+study.verbs_daily,shout,хашгирах
+study.verbs_daily,whisper,шивнэх
+study.verbs_daily,teach,заах
+study.verbs_daily,count,тоолох
+study.verbs_daily,draw,зурах
+study.verbs_daily,sweep,шүүрдэх
+study.verbs_daily,pray,залбирах
+study.verbs_daily,rest,амрах
+study.verbs_daily,born,төрөх
+study.verbs_daily,grow up,өсөх
+study.verbs_daily,die,нас барах
+life.produce,grape,усан үзэм
+life.produce,apple,алим
+life.produce,banana,банана
+life.produce,mango,манго
+life.produce,watermelon,тарвас
+life.produce,melon,амтат гуа
+life.produce,pear,лийр
+life.produce,peach,тоор
+life.produce,plum,чавга
+life.produce,fig,инжир
+life.produce,pomegranate,анар
+life.produce,strawberry,гүзээлзгэнэ
+life.produce,guava,гуава
+life.produce,papaya,папайя
+life.produce,tomato,улаан лооль
+life.produce,potato,төмс
+life.produce,eggplant,баклажан
+life.produce,cauliflower,цэцэгт байцаа
+life.produce,cabbage,байцаа
+life.produce,peas,вандуй
+life.produce,beans,шош
+life.produce,okra,бамия
+life.produce,radish,редис
+life.produce,beetroot,манжин
+life.produce,pumpkin,хулуу
+life.produce,lettuce,салат
+life.produce,coriander,кориандр
+life.produce,parsley,яншуй
+life.produce,mint,гаа
+life.produce,green chili,ногоон чинжүү
+life.spices_grains,oil,ургамлын тос
+life.spices_grains,salt,давс
+life.spices_grains,black pepper,хар перец
+life.spices_grains,cumin,зира
+life.spices_grains,turmeric,куркум
+life.spices_grains,cinnamon,шанцай
+life.spices_grains,cardamom,кардамон
+life.spices_grains,clove,гвоздика
+life.spices_grains,vinegar,цуу
+life.spices_grains,lentils,чечевиц
+life.spices_grains,chickpeas,нут
+life.spices_grains,oats,овъёос
+life.spices_grains,semolina,манна
+life.spices_grains,yeast,мөөгөнцөр
+life.spices_grains,baking powder,жигнэмэгийн нунтаг
+life.spices_grains,sesame,кунжид
+life.spices_grains,saffron spice,гүргэм
+life.spices_grains,ginger root,цагаан гаа
+life.spices_grains,garlic clove,сармис
+life.spices_grains,cooking oil,хоолны тос
+life.clothing,shirt,цамц
+life.clothing,trousers,өмд
+life.clothing,dress,даашинз
+life.clothing,skirt,юбка
+life.clothing,coat,пальто
+life.clothing,sweater,ноосон цамц
+life.clothing,belt,бүс
+life.clothing,socks,оймс
+life.clothing,shoes,гутал
+life.clothing,sandals,сандал
+life.clothing,boots,өндөр гутал
+life.clothing,pocket,халаас
+life.clothing,button,товч
+life.clothing,zipper,цахилгаан товч
+life.clothing,sleeve,ханцуй
+life.clothing,collar,захь
+life.clothing,pajamas,пижама
+life.clothing,traditional dress,дээл
+life.clothing,headscarf,толгойн ороолт
+life.clothing,turban,чалма
+life.clothing,cap,бейсболк
+life.clothing,raincoat,борооны цув
+life.clothing,gloves clothing,бээлий
+life.clothing,umbrella,шүхэр
+life.clothing,uniform clothing,албан хувцас
+home.furniture,sofa bed,задардаг буйдан
+home.furniture,bunk bed,хоёр давхар ор
+home.furniture,dressing table,нүүр будах ширээ
+home.furniture,wall shelf,ханын тавиур
+home.furniture,office chair,оффисын сандал
+home.furniture,folding chair,эвхдэг сандал
+home.furniture,chest,авдар
+home.furniture,screen divider,хаалт
+home.house_rooms,dining room,хоолны өрөө
+home.house_rooms,children's room,хүүхдийн өрөө
+home.house_rooms,prayer room,залбирлын өрөө
+home.house_rooms,terrace,дэнж
+home.house_rooms,porch,үүдний талбай
+home.house_rooms,courtyard,дотор хашаа
+home.house_rooms,pantry,хүнсний агуулах
+home.house_rooms,stairs,шатан
+home.house_rooms,chimney,яндан
+home.house_rooms,fence,хашлага
+home.tools_repair,paint,будаг
+home.tools_repair,paint roller,будгийн гол
+home.tools_repair,wire,утас
+home.tools_repair,pipe,хоолой
+home.tools_repair,tap,цорго
+home.tools_repair,leak,гоожих
+home.tools_repair,crack,хагарал
+home.tools_repair,hole,нүх
+home.tools_repair,tool,багаж
+home.tools_repair,measure,хэмжих
+home.tools_repair,tighten,чангалах
+home.tools_repair,loosen,сулруулах
+home.tools_repair,paint wall,хана будах
+home.electronics,earphones,чихэвч
+home.electronics,microphone,микрофон
+home.electronics,webcam,вэб камер
+home.electronics,hard drive,хатуу диск
+home.electronics,wifi,утасгүй сүлжээ
+home.electronics,bluetooth,блютүүт
+home.electronics,touch screen,мэдрэгч дэлгэц
+home.electronics,fan,сэнс
+home.electronics,air conditioner,агааржуулагч
+home.electronics,heater,халаагуур
+home.electronics,refrigerator,хөргөгч
+home.electronics,microwave,богино долгионы зуух
+home.electronics,vacuum cleaner,тоос сорогч
+home.electronics,water heater,усны халаагуур
+home.electronics,electric kettle,цахилгаан данх
+home.electronics,remote battery,пультийн батарей
+home.electronics,power cut,цахилгаан тасрах
+home.electronics,turn on,асаах
+home.electronics,turn off,унтраах
+home.electronics,charge,цэнэглэх
+home.electronics,plug in,залгах
+life.drinks,cup of tea,аяга цай
+life.drinks,cup of water,аяга ус
+life.drinks,glass,шилэн аяга
+life.drinks,bottle,лонх
+life.drinks,jug,кувшин
+life.drinks,straw,сорогч
+life.drinks,sugar in tea,цайнд элсэн чихэр
+life.drinks,black tea,хар цай
+life.drinks,spiced tea,амтлагчтай цай
+life.drinks,sweet drink,чихэрлэг ундаа
+life.drinks,sip,балгах
+life.drinks,quench thirst,цангаа тайлах
+life.drinks,pour water,ус цутгах
+life.drinks,boiled water,буцалгасан ус
+life.dairy_bakery,paneer,цагаан бяслаг
+life.dairy_bakery,naan,нан
+life.dairy_bakery,roti,нимгэн талх
+life.dairy_bakery,paratha,давхарласан талх
+life.dairy_bakery,sandwich,сэндвич
+life.dairy_bakery,pizza,пицца
+life.dairy_bakery,cereal,үр тарианы будаа
+life.dairy_bakery,omelette,омлет
+life.dairy_bakery,boiled egg,чанасан өндөг
+life.dairy_bakery,fried egg,шарсан өндөг
+life.dairy_bakery,whipped cream,цохисон цөцгий
+life.dairy_bakery,loaf,талхны ширхэг
+life.dairy_bakery,crumb,үйрмэг
+life.dairy_bakery,crust,хальс
+life.meat_fish,rice and chicken,тахиатай будаа
+life.meat_fish,fish curry,амтлагчтай загас
+life.meat_fish,chicken breast,тахианы цээж
+life.meat_fish,goat meat,ямааны мах
+life.meat_fish,sausage,хиам
+life.meat_fish,fresh meat,шинэ мах
+life.meat_fish,fishing net,загас барих тор
+life.meat_fish,fishbone,загасны яс
+life.meat_fish,egg,өндөг
+life.restaurant,waitress,зөөгч эмэгтэй
+life.restaurant,buffet,шведийн ширээ
+life.restaurant,fast food,түргэн хоол
+life.restaurant,café,кафе
+life.restaurant,canteen,хоолны газар
+life.restaurant,sweet dish,чихэрлэг хоол
+life.restaurant,spicy food,халуун ногоотой хоол
+life.restaurant,not spicy,халуун ногоогүй
+life.restaurant,water please,ус өгнө үү
+life.restaurant,the bill please,тооцоогоо хийнэ үү
+life.restaurant,enjoy your meal,сайхан хооллоорой
+life.restaurant,I am vegetarian,би цагаан хоолтон
+life.restaurant,salt shaker,давсны сав
+life.restaurant,tray,тавиур
+life.personal_care,shaving,сахлаа хусах
+life.personal_care,brushing teeth,шүдээ угаах
+life.personal_care,washing hair,үсээ угаах
+life.personal_care,trimming nails,хумс авах
+life.personal_care,combing hair,үсээ самнах
+life.personal_care,ablution,ариусгал
+life.personal_care,bathroom mirror,угаалгын өрөөний толь
+life.personal_care,bath towel,ваннын алчуур
+life.personal_care,hair dryer,үс хатаагч
+life.personal_care,cream,крем
+life.personal_care,henna,хна
+life.personal_care,kohl,нүдний хар будаг
+life.personal_care,oil massage,тосоор үрэх
+life.medical,sick,өвчтэй
+life.medical,sore throat,хоолой өвдөх
+life.medical,runny nose,хамар гоожих
+life.medical,sneeze,найтаах
+life.medical,dizzy,толгой эргэх
+life.medical,vomit,бөөлжих
+life.medical,diarrhea,суулгах
+life.medical,rash,тууралт
+life.medical,swelling,хаван
+life.medical,X-ray,рентген
+life.medical,vaccination,вакцин
+life.medical,eye drops,нүдний дусаалга
+life.medical,cough syrup,ханиалгын сироп
+life.medical,painkiller,өвдөлт намдаагч
+life.medical,ointment,түрхлэг
+life.medical,wheelchair,тэргэнцэр
+life.medical,crutches,таяг
+life.medical,health,эрүүл мэнд
+life.medical,rest,тайван амралт
+life.shopping,bargain,наймаалцах
+life.shopping,sale,хямдралтай худалдаа
+life.shopping,brand,брэнд
+life.shopping,label,шошго
+life.shopping,fresh,шинэхэн
+life.shopping,packet,уут
+life.shopping,weigh,жин тооцох
+life.shopping,scale shop,жин
+life.shopping,try on,өмсөж үзэх
+life.shopping,fitting room,хувцас солих өрөө
+life.shopping,return,буцаах
+life.shopping,refund,мөнгө буцаалт
+life.shopping,online shopping,онлайн худалдаа
+life.shopping,delivery,хүргэлт
+life.shopping,order online,онлайнаар захиалах
+life.shopping,shopping mall,худалдааны төв
+life.shopping,grocery store,хүнсний дэлгүүр
+life.hobbies,reading books,ном уншилт
+life.hobbies,painting pictures,зургаар зугаацах
+life.hobbies,taking photos,зураг авах
+life.hobbies,growing plants,ургамал ургуулах
+life.hobbies,bird watching,шувуу ажиглах
+life.hobbies,walking in the park,цэцэрлэгт хүрээлэнд зугаалах
+life.hobbies,board game,ширээний тоглоом
+life.hobbies,carrom,
+life.hobbies,ludo,лудо
+life.hobbies,jigsaw,пазл
+life.hobbies,embroidery,хатгамал
+life.hobbies,pottery,вааран эдлэл
+life.hobbies,woodwork,мод ажил
+life.hobbies,storytelling,үлгэр ярих
+life.hobbies,learning languages,хэл сурах
+life.hobbies,memorizing,цээжлэх
+life.hobbies,exploring,судлах

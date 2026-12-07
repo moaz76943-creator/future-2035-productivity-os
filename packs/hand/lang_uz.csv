@@ -1,0 +1,1812 @@
+branch,en,uz
+home.furniture,chair,stul
+home.furniture,table,stol
+home.furniture,sofa,divan
+home.furniture,bed,karavot
+home.furniture,wardrobe,shkaf
+home.furniture,bookshelf,kitob javoni
+home.furniture,desk,ish stoli
+home.furniture,drawer,tortma
+home.furniture,stool,tabure
+home.furniture,armchair,kreslo
+home.furniture,cabinet,javon
+home.furniture,shelf,tokcha
+home.furniture,dining table,ovqat stoli
+home.furniture,coffee table,jurnal stoli
+home.furniture,mirror,oyna
+home.furniture,carpet,gilam
+home.furniture,curtain,parda
+home.furniture,cushion,yostiqcha
+home.furniture,bench,skameyka
+home.furniture,cupboard,idish-tovoq javoni
+home.furniture,crib,beshik
+home.furniture,hanger,ilgich
+home.furniture,shoe rack,poyabzal javoni
+home.furniture,nightstand,tumba
+home.house_rooms,living room,yashash xonasi
+home.house_rooms,bedroom,yotoqxona
+home.house_rooms,kitchen,oshxona
+home.house_rooms,bathroom,hammom
+home.house_rooms,toilet,hojatxona
+home.house_rooms,hall,zal
+home.house_rooms,balcony,balkon
+home.house_rooms,garage,garaj
+home.house_rooms,attic,cherdak
+home.house_rooms,basement,yerto'la
+home.house_rooms,roof,tom
+home.house_rooms,corridor,yo'lak
+home.house_rooms,staircase,zina
+home.house_rooms,yard,hovli
+home.house_rooms,garden,bog'
+home.house_rooms,guest room,mehmon xonasi
+home.house_rooms,study room,kabinet
+home.house_rooms,storeroom,omborxona
+home.house_rooms,laundry room,kir yuvish xonasi
+home.house_rooms,entrance,kirish joyi
+home.house_rooms,ceiling,shift
+home.house_rooms,floor,pol
+home.house_rooms,wall,devor
+home.house_rooms,window sill,deraza tokchasi
+home.tools_repair,hammer,bo'lg'a
+home.tools_repair,screwdriver,otvyortka
+home.tools_repair,wrench,gayka kaliti
+home.tools_repair,pliers,passatij
+home.tools_repair,saw,arra
+home.tools_repair,drill,parma
+home.tools_repair,nail,mix
+home.tools_repair,screw,vint
+home.tools_repair,bolt,bolt
+home.tools_repair,nut,gayka
+home.tools_repair,ladder,narvon
+home.tools_repair,toolbox,asboblar qutisi
+home.tools_repair,tape measure,o'lchov lentasi
+home.tools_repair,glue,yelim
+home.tools_repair,paintbrush,bo'yoq cho'tkasi
+home.tools_repair,sandpaper,jilvir qog'oz
+home.tools_repair,spirit level,suv sathi
+home.tools_repair,flashlight,fonar
+home.tools_repair,extension cord,uzaytirgich
+home.tools_repair,spanner,kalit
+home.tools_repair,chisel,iskana
+home.tools_repair,shovel,belkurak
+home.tools_repair,rope,arqon
+home.tools_repair,repair,ta'mirlash
+home.electronics,television,televizor
+home.electronics,remote control,pult
+home.electronics,computer,kompyuter
+home.electronics,laptop,noutbuk
+home.electronics,tablet,planshet
+home.electronics,mobile phone,mobil telefon
+home.electronics,charger,zaryadlovchi
+home.electronics,battery,batareya
+home.electronics,headset,garnitura
+home.electronics,keyboard,klaviatura
+home.electronics,computer mouse,sichqoncha
+home.electronics,monitor,monitor
+home.electronics,printer,printer
+home.electronics,camera,kamera
+home.electronics,router,router
+home.electronics,cable,kabel
+home.electronics,plug,vilka
+home.electronics,socket,rozetka
+home.electronics,switch,o'chirgich
+home.electronics,power bank,tashqi akkumulyator
+home.electronics,speaker,karnay
+home.electronics,display,displey
+home.electronics,flash drive,fleshka
+home.electronics,smart watch,aqlli soat
+home.bedding_laundry,pillow,yostiq
+home.bedding_laundry,blanket,adyol
+home.bedding_laundry,bed sheet,choyshab
+home.bedding_laundry,mattress,matras
+home.bedding_laundry,quilt,ko'rpa
+home.bedding_laundry,pillowcase,yostiq jildi
+home.bedding_laundry,duvet,yungli ko'rpa
+home.bedding_laundry,detergent,kir yuvish vositasi
+home.bedding_laundry,washing machine,kir yuvish mashinasi
+home.bedding_laundry,clothesline,kir arqoni
+home.bedding_laundry,clothes peg,qisqich
+home.bedding_laundry,iron,dazmol
+home.bedding_laundry,ironing board,dazmol taxtasi
+home.bedding_laundry,laundry basket,kir savati
+home.bedding_laundry,fabric softener,yumshatuvchi vosita
+home.bedding_laundry,stain,dog'
+home.bedding_laundry,dryer,quritgich
+home.bedding_laundry,folded clothes,buklangan kiyim
+home.bedding_laundry,bed cover,to'shak yopqichi
+home.bedding_laundry,prayer mat,joynamoz
+home.cooking_tools,pot,qozon
+home.cooking_tools,pan,tova
+home.cooking_tools,frying pan,qovurish tovasi
+home.cooking_tools,kettle,choynak
+home.cooking_tools,ladle,cho'mich
+home.cooking_tools,spatula,kurakcha
+home.cooking_tools,whisk,ko'pirtirgich
+home.cooking_tools,grater,qirg'ich
+home.cooking_tools,colander,suzgich
+home.cooking_tools,cutting board,kesish taxtasi
+home.cooking_tools,rolling pin,o'qlov
+home.cooking_tools,measuring cup,o'lchov stakani
+home.cooking_tools,pressure cooker,bosimli qozon
+home.cooking_tools,teapot,damlama choynak
+home.cooking_tools,tongs,qisqich
+home.cooking_tools,peeler,archgich
+home.cooking_tools,baking tray,pishirish listi
+home.cooking_tools,lid,qopqoq
+home.cooking_tools,mortar and pestle,hovoncha
+home.cooking_tools,oven mitt,issiq qo'lqop
+home.cooking_tools,blender,blender
+home.cooking_tools,strainer,elak
+home.cooking_tools,apron,fartuk
+home.doors_windows,door,eshik
+home.doors_windows,window,deraza
+home.doors_windows,handle,tutqich
+home.doors_windows,lock,qulf
+home.doors_windows,key,kalit
+home.doors_windows,doorbell,qo'ng'iroq
+home.doors_windows,hinge,ilmoq
+home.doors_windows,gate,darvoza
+home.doors_windows,glass,shisha
+home.doors_windows,curtain rod,parda tayog'i
+home.doors_windows,shutter,yopqich
+home.doors_windows,doorway,ostona
+home.doors_windows,frame,ramka
+home.doors_windows,screen door,to'rli eshik
+home.doors_windows,blinds,jalyuz
+home.doors_windows,peephole,ko'zcha
+home.doors_windows,latch,zulf
+home.doors_windows,knock,taqillatmoq
+home.decor_light,lamp,chiroq
+home.decor_light,light bulb,lampochka
+home.decor_light,chandelier,qandil
+home.decor_light,candle,sham
+home.decor_light,vase,guldon
+home.decor_light,picture frame,rasm ramkasi
+home.decor_light,painting,surat
+home.decor_light,wallpaper,devor qog'ozi
+home.decor_light,clock,soat
+home.decor_light,rug,gilamcha
+home.decor_light,flower pot,gul tuvagi
+home.decor_light,night light,tungi chiroq
+home.decor_light,lantern,fonus
+home.decor_light,shade,abajur
+home.decor_light,ornament,bezak
+home.decor_light,sunlight,quyosh nuri
+home.decor_light,shadow,soya
+home.decor_light,bright,yorqin
+home.decor_light,dim,xira
+life.drinks,water,suv
+life.drinks,juice,sharbat
+life.drinks,tea,choy
+life.drinks,coffee,qahva
+life.drinks,milk,sut
+life.drinks,lemonade,limonad
+life.drinks,orange juice,apelsin sharbati
+life.drinks,apple juice,olma sharbati
+life.drinks,mineral water,mineral suv
+life.drinks,sparkling water,gazli suv
+life.drinks,soda,gazlangan ichimlik
+life.drinks,smoothie,smuzi
+life.drinks,milkshake,sutli kokteyl
+life.drinks,green tea,ko'k choy
+life.drinks,mint tea,yalpiz choyi
+life.drinks,hot chocolate,issiq shokolad
+life.drinks,buttermilk,qaymoqsiz sut
+life.drinks,yogurt drink,ayron
+life.drinks,coconut water,kokos suvi
+life.drinks,pomegranate juice,anor sharbati
+life.drinks,carrot juice,sabzi sharbati
+life.drinks,ice,muz
+life.drinks,cold drink,sovuq ichimlik
+life.drinks,hot drink,issiq ichimlik
+life.drinks,thirsty,chanqagan
+life.dairy_bakery,bread,non
+life.dairy_bakery,butter,saryog'
+life.dairy_bakery,cheese,pishloq
+life.dairy_bakery,yogurt,yogurt
+life.dairy_bakery,cream,qaymoq
+life.dairy_bakery,cake,tort
+life.dairy_bakery,biscuit,pechenye
+life.dairy_bakery,toast,tost
+life.dairy_bakery,bun,bulochka
+life.dairy_bakery,croissant,kruassan
+life.dairy_bakery,flour,un
+life.dairy_bakery,dough,xamir
+life.dairy_bakery,bakery,nonvoyxona
+life.dairy_bakery,pie,pirog
+life.dairy_bakery,muffin,keks
+life.dairy_bakery,baguette,baget
+life.dairy_bakery,flatbread,yassi non
+life.dairy_bakery,fresh cheese,suzma
+life.dairy_bakery,ghee,erigan yog'
+life.dairy_bakery,cream cheese,qaymoqli pishloq
+life.dairy_bakery,sliced bread,kesilgan non
+life.dairy_bakery,whole wheat bread,to'liq donli non
+life.dairy_bakery,egg,tuxum
+life.dairy_bakery,baked,pishirilgan
+life.meat_fish,chicken,tovuq
+life.meat_fish,beef,mol go'shti
+life.meat_fish,lamb,qo'zi go'shti
+life.meat_fish,mutton,qo'y go'shti
+life.meat_fish,fish,baliq
+life.meat_fish,shrimp,krevetka
+life.meat_fish,tuna,tunets
+life.meat_fish,salmon,losos
+life.meat_fish,minced meat,qiyma
+life.meat_fish,meatball,go'shtli sharcha
+life.meat_fish,kebab,kabob
+life.meat_fish,grilled chicken,grilda tovuq
+life.meat_fish,roast,pechda pishirilgan go'sht
+life.meat_fish,steak,bifshteks
+life.meat_fish,liver,jigar
+life.meat_fish,turkey,kurka
+life.meat_fish,sardine,sardina
+life.meat_fish,crab,qisqichbaqa
+life.meat_fish,fish fillet,baliq filesi
+life.meat_fish,bone broth,suyak sho'rvasi
+life.meat_fish,halal meat,halol go'sht
+life.meat_fish,fresh fish,yangi baliq
+life.meat_fish,frozen meat,muzlatilgan go'sht
+life.meat_fish,butcher,qassob
+life.sweets_snacks,chocolate,shokolad
+life.sweets_snacks,candy,konfet
+life.sweets_snacks,ice cream,muzqaymoq
+life.sweets_snacks,cookie,pechenye
+life.sweets_snacks,chips,chips
+life.sweets_snacks,popcorn,popkorn
+life.sweets_snacks,nuts,yong'oq
+life.sweets_snacks,almond,bodom
+life.sweets_snacks,peanut,yeryong'oq
+life.sweets_snacks,cashew,kaju
+life.sweets_snacks,raisin,mayiz
+life.sweets_snacks,dates,xurmo
+life.sweets_snacks,honey,asal
+life.sweets_snacks,jam,murabbo
+life.sweets_snacks,pudding,pudding
+life.sweets_snacks,sweet,shirinlik
+life.sweets_snacks,baklava,paxlava
+life.sweets_snacks,donut,ponchik
+life.sweets_snacks,dried fruit,quritilgan meva
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,blin
+life.sweets_snacks,snack,yengil taom
+life.sweets_snacks,sugar,shakar
+life.sweets_snacks,sweetness,shirin ta'm
+life.sweets_snacks,dessert,desert
+life.cooking_methods,boil,qaynatmoq
+life.cooking_methods,fry,yog'da qovurmoq
+life.cooking_methods,bake,pechda pishirmoq
+life.cooking_methods,grill,grilda pishirmoq
+life.cooking_methods,steam,bug'da pishirmoq
+life.cooking_methods,roast,qovurmoq
+life.cooking_methods,stir,aralashtirmoq
+life.cooking_methods,chop,maydalamoq
+life.cooking_methods,slice,kesmoq
+life.cooking_methods,peel,po'stini archmoq
+life.cooking_methods,mix,qorishtirmoq
+life.cooking_methods,knead,xamir qormoq
+life.cooking_methods,pour,quymoq
+life.cooking_methods,season,ziravor solmoq
+life.cooking_methods,wash vegetables,sabzavotlarni yuvmoq
+life.cooking_methods,cook,taom tayyorlamoq
+life.cooking_methods,heat,isitmoq
+life.cooking_methods,cool down,sovutmoq
+life.cooking_methods,taste,tatib ko'rmoq
+life.cooking_methods,serve,dasturxonga tortmoq
+life.cooking_methods,stew,dimlamoq
+life.cooking_methods,sprinkle,sepmoq
+life.cooking_methods,cut into cubes,kubik qilib kesmoq
+life.cooking_methods,cooked,pishgan
+life.restaurant,restaurant,restoran
+life.restaurant,menu,menyu
+life.restaurant,waiter,ofitsiant
+life.restaurant,bill,hisob
+life.restaurant,table for two,ikki kishilik stol
+life.restaurant,order,buyurtma bermoq
+life.restaurant,breakfast,nonushta
+life.restaurant,lunch,tushlik
+life.restaurant,dinner,kechki ovqat
+life.restaurant,starter,gazak
+life.restaurant,main course,asosiy taom
+life.restaurant,tip,choychaqa
+life.restaurant,napkin,salfetka
+life.restaurant,plate,likopcha
+life.restaurant,fork,vilka
+life.restaurant,spoon,qoshiq
+life.restaurant,knife,pichoq
+life.restaurant,cup,piyola
+life.restaurant,bowl,kosa
+life.restaurant,reservation,band qilish
+life.restaurant,delicious,mazali
+life.restaurant,hungry,och
+life.restaurant,full,to'q
+life.restaurant,takeaway,olib ketish
+life.restaurant,chef,oshpaz
+life.personal_care,soap,sovun
+life.personal_care,shampoo,shampun
+life.personal_care,toothbrush,tish cho'tkasi
+life.personal_care,toothpaste,tish pastasi
+life.personal_care,towel,sochiq
+life.personal_care,comb,taroq
+life.personal_care,razor,ustara
+life.personal_care,perfume,atir
+life.personal_care,lotion,losyon
+life.personal_care,sunscreen,quyoshdan himoya kremi
+life.personal_care,nail clipper,tirnoq qisqichi
+life.personal_care,tissue,qog'oz ro'molcha
+life.personal_care,deodorant,dezodorant
+life.personal_care,hair oil,soch moyi
+life.personal_care,cotton,paxta
+life.personal_care,mouthwash,og'iz chayqov suyuqligi
+life.personal_care,miswak,misvok
+life.personal_care,face wash,yuz yuvish vositasi
+life.personal_care,hand wash,qo'l yuvish vositasi
+life.personal_care,bath,vanna
+life.personal_care,haircut,soch oldirish
+life.personal_care,beard,soqol
+life.personal_care,clean hands,qo'llarni yuvish
+life.personal_care,hygiene,gigiena
+life.personal_care,mirror,ko'zgu
+life.medical,medicine,dori
+life.medical,tablet,tabletka
+life.medical,syrup,sirop
+life.medical,injection,ukol
+life.medical,bandage,bint
+life.medical,thermometer,termometr
+life.medical,fever,isitma
+life.medical,cough,yo'tal
+life.medical,cold,shamollash
+life.medical,headache,bosh og'rig'i
+life.medical,stomachache,qorin og'rig'i
+life.medical,toothache,tish og'rig'i
+life.medical,pain,og'riq
+life.medical,wound,jarohat
+life.medical,first aid,birinchi yordam
+life.medical,ambulance,tez yordam
+life.medical,pharmacy,dorixona
+life.medical,nurse,hamshira
+life.medical,dentist,tish shifokori
+life.medical,patient,bemor
+life.medical,prescription,retsept
+life.medical,surgery,operatsiya
+life.medical,recovery,tuzalish
+life.medical,healthy,sog'lom
+life.personality,kind,mehribon
+life.personality,honest,halol
+life.personality,brave,jasur
+life.personality,patient,sabrli
+life.personality,polite,xushmuomala
+life.personality,generous,saxiy
+life.personality,funny,kulgili
+life.personality,smart,aqlli
+life.personality,shy,uyatchan
+life.personality,lazy,dangasa
+life.personality,hardworking,mehnatsevar
+life.personality,calm,xotirjam
+life.personality,curious,qiziquvchan
+life.personality,careful,ehtiyotkor
+life.personality,creative,ijodkor
+life.personality,modest,kamtar
+life.personality,trustworthy,ishonchli
+life.personality,friendly,do'stona
+life.personality,determined,qat'iyatli
+life.personality,grateful,minnatdor
+life.personality,stubborn,o'jar
+life.personality,responsible,mas'uliyatli
+life.personality,selfish,xudbin
+life.personality,cheerful,quvnoq
+life.relationships,friend,do'st
+life.relationships,neighbor,qo'shni
+life.relationships,colleague,hamkasb
+life.relationships,classmate,sinfdosh
+life.relationships,teacher,o'qituvchi
+life.relationships,guest,mehmon
+life.relationships,host,mezbon
+life.relationships,relative,qarindosh
+life.relationships,cousin,amakivachcha
+life.relationships,uncle,amaki
+life.relationships,aunt,xola
+life.relationships,grandfather,bobo
+life.relationships,grandmother,buvi
+life.relationships,nephew,jiyan
+life.relationships,niece,jiyan qiz
+life.relationships,twin,egizak
+life.relationships,husband,er
+life.relationships,wife,xotin
+life.relationships,in-laws,qayinlar
+life.relationships,stranger,begona
+life.relationships,community,jamoa
+life.relationships,trust,ishonch
+life.relationships,help,yordam
+life.relationships,visit,mehmonga bormoq
+life.relationships,promise,va'da
+life.shopping,shop,do'kon
+life.shopping,market,bozor
+life.shopping,supermarket,supermarket
+life.shopping,price,narx
+life.shopping,discount,chegirma
+life.shopping,cash,naqd pul
+life.shopping,credit card,kredit karta
+life.shopping,receipt,chek
+life.shopping,basket,savat
+life.shopping,shopping cart,xarid aravachasi
+life.shopping,cashier,kassir
+life.shopping,customer,xaridor
+life.shopping,seller,sotuvchi
+life.shopping,buy,sotib olmoq
+life.shopping,sell,sotmoq
+life.shopping,pay,to'lamoq
+life.shopping,change,qaytim
+life.shopping,expensive,qimmat
+life.shopping,cheap,arzon
+life.shopping,size,o'lcham
+life.shopping,fit,to'g'ri kelmoq
+life.shopping,bag,sumka
+life.shopping,shopping list,xaridlar ro'yxati
+life.shopping,open,ochiq
+life.shopping,closed,yopiq
+life.hobbies,reading,kitob o'qish
+life.hobbies,drawing,rasm chizish
+life.hobbies,painting,rangtasvir
+life.hobbies,photography,fotografiya
+life.hobbies,gardening,bog'dorchilik
+life.hobbies,cooking,pazandalik
+life.hobbies,fishing,baliq ovlash
+life.hobbies,hiking,piyoda sayohat
+life.hobbies,cycling,velosiped haydash
+life.hobbies,swimming,suzish
+life.hobbies,chess,shaxmat
+life.hobbies,puzzle,boshqotirma
+life.hobbies,collecting,kolleksiya yig'ish
+life.hobbies,knitting,to'qish
+life.hobbies,sewing,tikuvchilik
+life.hobbies,writing,yozish
+life.hobbies,calligraphy,xattotlik
+life.hobbies,travel,sayohat
+life.hobbies,camping,chodir tikish
+life.hobbies,football,futbol
+life.hobbies,cricket,kriket
+life.hobbies,badminton,badminton
+life.hobbies,volunteering,ko'ngillilik
+life.hobbies,learning,o'rganish
+life.kids_play,toy,o'yinchoq
+life.kids_play,ball,to'p
+life.kids_play,doll,qo'g'irchoq
+life.kids_play,puzzle piece,jumboq bo'lagi
+life.kids_play,building blocks,qurilish kublari
+life.kids_play,slide,sirpanchiq
+life.kids_play,swing,arg'imchoq
+life.kids_play,playground,o'yin maydonchasi
+life.kids_play,kite,varrak
+life.kids_play,balloon,shar
+life.kids_play,crayon,mum bo'yoq
+life.kids_play,coloring book,bo'yash kitobi
+life.kids_play,story,ertak
+life.kids_play,hide and seek,berkinmachoq
+life.kids_play,jump rope,sakrash arqoni
+life.kids_play,marbles,billur sharchalar
+life.kids_play,toy car,o'yinchoq mashina
+life.kids_play,sandbox,qum solingan quti
+life.kids_play,bicycle,velosiped
+life.kids_play,play,o'ynamoq
+life.kids_play,laugh,kulmoq
+life.kids_play,race,poyga
+life.kids_play,game,o'yin
+life.kids_play,team,jamoa
+life.appearance,tall,bo'yi baland
+life.appearance,short,past bo'yli
+life.appearance,thin,ozg'in
+life.appearance,strong,kuchli
+life.appearance,young,yosh
+life.appearance,old,keksa
+life.appearance,beautiful,go'zal
+life.appearance,handsome,kelishgan
+life.appearance,neat,ozoda
+life.appearance,black hair,qora soch
+life.appearance,long hair,uzun soch
+life.appearance,curly hair,jingalak soch
+life.appearance,brown eyes,jigarrang ko'z
+life.appearance,smile,tabassum
+life.appearance,glasses,ko'zoynak
+life.appearance,hat,shlyapa
+life.appearance,scarf,sharf
+life.appearance,clean clothes,toza kiyim
+life.appearance,pale,rangi oqargan
+life.appearance,tanned,qoraygan
+life.appearance,wrinkle,ajin
+life.appearance,face,yuz
+life.appearance,height,bo'y
+life.appearance,weight,vazn
+life.senses,sight,ko'rish
+life.senses,hearing,eshitish
+life.senses,smell,hid bilish
+life.senses,taste,ta'm bilish
+life.senses,touch,teginish
+life.senses,see,ko'rmoq
+life.senses,hear,eshitmoq
+life.senses,feel,his qilmoq
+life.senses,loud noise,baland shovqin
+life.senses,silence,sukunat
+life.senses,sweet taste,shirin ta'm
+life.senses,bitter,taxir
+life.senses,salty,sho'r
+life.senses,sour taste,nordon
+life.senses,soft,yumshoq
+life.senses,rough,qo'pol
+life.senses,smooth,silliq
+life.senses,hot,issiq
+life.senses,cold,sovuq
+life.senses,fragrant,xushbo'y
+life.senses,bright light,yorqin nur
+life.senses,sound,tovush
+life.senses,color,rang
+life.senses,blurry,tiniq emas
+study.subjects,mathematics,matematika
+study.subjects,science,tabiiy fanlar
+study.subjects,physics,fizika
+study.subjects,chemistry,kimyo
+study.subjects,biology,biologiya
+study.subjects,history,tarix
+study.subjects,geography,geografiya
+study.subjects,language,til
+study.subjects,literature,adabiyot
+study.subjects,grammar,grammatika
+study.subjects,art,san'at
+study.subjects,physical education,jismoniy tarbiya
+study.subjects,computer science,informatika
+study.subjects,economics,iqtisodiyot
+study.subjects,philosophy,falsafa
+study.subjects,psychology,psixologiya
+study.subjects,medicine,tibbiyot
+study.subjects,engineering,muhandislik
+study.subjects,law,huquq
+study.subjects,astronomy,astronomiya
+study.subjects,handwriting,husnixat
+study.subjects,reading,o'qish
+study.subjects,spelling,imlo
+study.subjects,subject,predmet
+study.math,number,son
+study.math,addition,qo'shish
+study.math,subtraction,ayirish
+study.math,multiplication,ko'paytirish
+study.math,division,bo'lish
+study.math,fraction,kasr
+study.math,decimal,o'nli kasr
+study.math,percentage,foiz
+study.math,equation,tenglama
+study.math,angle,burchak
+study.math,triangle,uchburchak
+study.math,square,kvadrat
+study.math,circle,doira
+study.math,rectangle,to'rtburchak
+study.math,line,chiziq
+study.math,area,yuza
+study.math,perimeter,perimetr
+study.math,volume,hajm
+study.math,average,o'rtacha
+study.math,zero,nol
+study.math,even number,juft son
+study.math,odd number,toq son
+study.math,total,jami
+study.math,calculate,hisoblamoq
+study.science_lab,experiment,tajriba
+study.science_lab,microscope,mikroskop
+study.science_lab,test tube,probirka
+study.science_lab,beaker,kimyoviy stakan
+study.science_lab,magnet,magnit
+study.science_lab,atom,atom
+study.science_lab,molecule,molekula
+study.science_lab,energy,energiya
+study.science_lab,force,kuch
+study.science_lab,gravity,tortishish
+study.science_lab,electricity,elektr
+study.science_lab,circuit,elektr zanjiri
+study.science_lab,temperature,harorat
+study.science_lab,measurement,o'lchash
+study.science_lab,scale,shkala
+study.science_lab,result,natija
+study.science_lab,hypothesis,gipoteza
+study.science_lab,observation,kuzatish
+study.science_lab,liquid,suyuqlik
+study.science_lab,solid,qattiq jism
+study.science_lab,gas,gaz
+study.science_lab,oxygen,kislorod
+study.science_lab,cell,hujayra
+study.science_lab,laboratory,laboratoriya
+study.computing,program,dastur
+study.computing,software,dasturiy ta'minot
+study.computing,hardware,apparat ta'minoti
+study.computing,file,fayl
+study.computing,folder,papka
+study.computing,password,parol
+study.computing,internet,internet
+study.computing,website,veb-sayt
+study.computing,email,elektron pochta
+study.computing,download,yuklab olmoq
+study.computing,upload,yuklamoq
+study.computing,search,qidiruv
+study.computing,click,bosish
+study.computing,data,ma'lumotlar
+study.computing,code,kod
+study.computing,application,ilova
+study.computing,network,tarmoq
+study.computing,virus,virus
+study.computing,backup,zaxira nusxa
+study.computing,update,yangilanish
+study.computing,account,hisob
+study.computing,link,havola
+study.computing,save,saqlamoq
+study.computing,delete,o'chirmoq
+study.phone_comm,phone call,telefon qo'ng'irog'i
+study.phone_comm,message,xabar
+study.phone_comm,text message,SMS
+study.phone_comm,contact,kontakt
+study.phone_comm,phone number,telefon raqami
+study.phone_comm,signal,signal
+study.phone_comm,voicemail,ovozli pochta
+study.phone_comm,video call,video qo'ng'iroq
+study.phone_comm,ring,jiringlamoq
+study.phone_comm,answer the phone,telefonga javob bermoq
+study.phone_comm,hang up,go'shakni qo'ymoq
+study.phone_comm,busy line,band liniya
+study.phone_comm,wrong number,noto'g'ri raqam
+study.phone_comm,speak slowly,sekin gapiring
+study.phone_comm,repeat please,takrorlang
+study.phone_comm,call back,qayta qo'ng'iroq qilmoq
+study.phone_comm,leave a message,xabar qoldirmoq
+study.phone_comm,send,yubormoq
+study.phone_comm,receive,qabul qilmoq
+study.phone_comm,attachment,ilova fayl
+study.phone_comm,reply,javob bermoq
+study.phone_comm,forward,yo'naltirmoq
+study.phone_comm,notification,bildirishnoma
+study.phone_comm,online,onlayn
+study.adverbs,always,doim
+study.adverbs,never,hech qachon
+study.adverbs,sometimes,ba'zan
+study.adverbs,often,tez-tez
+study.adverbs,usually,odatda
+study.adverbs,rarely,kamdan-kam
+study.adverbs,now,hozir
+study.adverbs,soon,tez orada
+study.adverbs,already,allaqachon
+study.adverbs,yet,hali
+study.adverbs,again,yana
+study.adverbs,together,birga
+study.adverbs,quickly,tez
+study.adverbs,slowly,sekin
+study.adverbs,carefully,ehtiyotkorlik bilan
+study.adverbs,well,yaxshi
+study.adverbs,very,juda
+study.adverbs,too,haddan tashqari
+study.adverbs,almost,deyarli
+study.adverbs,only,faqat
+study.adverbs,here,bu yerda
+study.adverbs,there,u yerda
+study.adverbs,everywhere,hamma joyda
+study.adverbs,today,bugun
+study.adverbs,tomorrow,ertaga
+study.adverbs,yesterday,kecha
+study.prepositions,in,ichida
+study.prepositions,on,ustida
+study.prepositions,under,ostida
+study.prepositions,above,yuqorida
+study.prepositions,between,orasida
+study.prepositions,behind,orqasida
+study.prepositions,in front of,oldida
+study.prepositions,next to,yonida
+study.prepositions,near,yaqinida
+study.prepositions,inside,ichkarida
+study.prepositions,outside,tashqarida
+study.prepositions,with,bilan
+study.prepositions,without,-siz
+study.prepositions,from,-dan
+study.prepositions,to,-ga
+study.prepositions,for,uchun
+study.prepositions,about,haqida
+study.prepositions,before,oldin
+study.prepositions,after,keyin
+study.prepositions,during,davomida
+study.prepositions,until,-gacha
+study.prepositions,across,narigi tomonga
+study.prepositions,through,orqali
+study.prepositions,towards,tomon
+study.prepositions,around,atrofida
+study.verbs_motion,go,bormoq
+study.verbs_motion,come,kelmoq
+study.verbs_motion,walk,yurmoq
+study.verbs_motion,run,yugurmoq
+study.verbs_motion,jump,sakramoq
+study.verbs_motion,climb,tirmashib chiqmoq
+study.verbs_motion,enter,kirmoq
+study.verbs_motion,leave,tark etmoq
+study.verbs_motion,arrive,yetib kelmoq
+study.verbs_motion,return,qaytmoq
+study.verbs_motion,turn,burilmoq
+study.verbs_motion,stop,to'xtamoq
+study.verbs_motion,follow,ergashmoq
+study.verbs_motion,go across,kesib o'tmoq
+study.verbs_motion,fall,yiqilmoq
+study.verbs_motion,rise,ko'tarilmoq
+study.verbs_motion,move,harakatlanmoq
+study.verbs_motion,travel,sayohat qilmoq
+study.verbs_motion,fly,uchmoq
+study.verbs_motion,swim,suzmoq
+study.verbs_motion,ride,minmoq
+study.verbs_motion,drive,haydamoq
+study.verbs_motion,carry,olib yurmoq
+study.verbs_motion,push,itarmoq
+study.verbs_motion,pull,tortmoq
+study.verbs_mind,think,oylamoq
+study.verbs_mind,know,bilmoq
+study.verbs_mind,understand,tushunmoq
+study.verbs_mind,remember,eslamoq
+study.verbs_mind,forget,unutmoq
+study.verbs_mind,believe,ishonmoq
+study.verbs_mind,decide,qaror qilmoq
+study.verbs_mind,imagine,tasavvur qilmoq
+study.verbs_mind,learn,o'rganmoq
+study.verbs_mind,wonder,hayron bo'lmoq
+study.verbs_mind,guess,taxmin qilmoq
+study.verbs_mind,doubt,shubhalanmoq
+study.verbs_mind,hope,umid qilmoq
+study.verbs_mind,want,xohlamoq
+study.verbs_mind,need,kerak bo'lmoq
+study.verbs_mind,like,yoqtirmoq
+study.verbs_mind,prefer,afzal ko'rmoq
+study.verbs_mind,choose,tanlamoq
+study.verbs_mind,agree,rozi bo'lmoq
+study.verbs_mind,disagree,rozi bo'lmaslik
+study.verbs_mind,focus,e'tibor qaratmoq
+study.verbs_mind,notice,sezmoq
+study.verbs_mind,realize,anglab yetmoq
+study.verbs_mind,consider,hisobga olmoq
+study.business,company,kompaniya
+study.business,manager,menejer
+study.business,employee,xodim
+study.business,salary,oylik
+study.business,contract,shartnoma
+study.business,customer service,mijozlarga xizmat
+study.business,profit,foyda
+study.business,price list,narxnoma
+study.business,invoice,hisob-faktura
+study.business,meeting room,yig'ilish xonasi
+study.business,project,loyiha
+study.business,deadline,muddat
+study.business,budget,byudjet
+study.business,client,mijoz
+study.business,partner,hamkor
+study.business,market,bozor
+study.business,product,mahsulot
+study.business,service,xizmat
+study.business,report,hisobot
+study.business,goal,maqsad
+study.business,team leader,guruh rahbari
+study.business,interview,intervyu
+study.business,resume,rezyume
+study.business,trade,savdo
+study.documents,document,hujjat
+study.documents,form,blank
+study.documents,signature,imzo
+study.documents,passport,pasport
+study.documents,identity card,shaxsiy guvohnoma
+study.documents,certificate,sertifikat
+study.documents,letter,xat
+study.documents,envelope,konvert
+study.documents,stamp,pochta markasi
+study.documents,copy,nusxa
+study.documents,original,asl nusxa
+study.documents,application form,ariza blankasi
+study.documents,address,manzil
+study.documents,year of birth,tug'ilgan yil
+study.documents,name,ism
+study.documents,page,sahifa
+study.documents,folder,papka
+study.documents,paper,qog'oz
+study.documents,pen,ruchka
+study.documents,print,chop etmoq
+study.documents,scan,skanerlamoq
+study.documents,fill in,to'ldirmoq
+study.documents,sign,imzolamoq
+study.documents,file,fayl
+study.media_news,news,yangiliklar
+study.media_news,newspaper,gazeta
+study.media_news,magazine,jurnal
+study.media_news,radio,radio
+study.media_news,television channel,televizion kanal
+study.media_news,headline,sarlavha
+study.media_news,article,maqola
+study.media_news,report,reportaj
+study.media_news,journalist,jurnalist
+study.media_news,interview,suhbat
+study.media_news,documentary,hujjatli film
+study.media_news,weather forecast,ob-havo prognozi
+study.media_news,advertisement,reklama
+study.media_news,source,manba
+study.media_news,fact,fakt
+study.media_news,opinion,fikr
+study.media_news,channel,kanal
+study.media_news,podcast,podkast
+study.media_news,video,video
+study.media_news,photo,surat
+study.media_news,subscribe,obuna bo'lmoq
+study.media_news,publish,nashr etmoq
+study.media_news,read the news,yangiliklarni o'qimoq
+study.media_news,watch,tomosha qilmoq
+study.media_news,broadcast,efirga uzatmoq
+study.language_learning,word,so'z
+study.language_learning,sentence,gap
+study.language_learning,letter,harf
+study.language_learning,alphabet,alifbo
+study.language_learning,pronunciation,talaffuz
+study.language_learning,meaning,ma'no
+study.language_learning,translation,tarjima
+study.language_learning,dictionary,lug'at
+study.language_learning,vocabulary,so'z boyligi
+study.language_learning,conversation,suhbat
+study.language_learning,question,savol
+study.language_learning,answer,javob
+study.language_learning,example,misol
+study.language_learning,mistake,xato
+study.language_learning,correct,tuzatmoq
+study.language_learning,practice,mashq
+study.language_learning,lesson,dars
+study.language_learning,accent,urg'u
+study.language_learning,native speaker,ona tili egasi
+study.language_learning,fluent,ravon
+study.language_learning,beginner,boshlang'ich
+study.language_learning,advanced,ilg'or
+study.language_learning,memorize,yodlamoq
+study.language_learning,review,takrorlamoq
+study.exams_study,exam,imtihon
+study.exams_study,test,sinov
+study.exams_study,grade,baho
+study.exams_study,pass,o'tmoq
+study.exams_study,fail,o'tmay qolmoq
+study.exams_study,homework,uy vazifasi
+study.exams_study,notebook,daftar
+study.exams_study,textbook,darslik
+study.exams_study,timetable,dars jadvali
+study.exams_study,schedule,jadval
+study.exams_study,revision,takrorlash
+study.exams_study,score,ball
+study.exams_study,diploma,diplom
+study.exams_study,degree,daraja
+study.exams_study,scholarship,stipendiya
+study.exams_study,semester,semestr
+study.exams_study,lecture,ma'ruza
+study.exams_study,library,kutubxona
+study.exams_study,student,talaba
+study.exams_study,university,universitet
+study.exams_study,school,maktab
+study.exams_study,research,tadqiqot
+study.exams_study,knowledge,bilim
+study.exams_study,concentrate,diqqatni jamlamoq
+study.quantities,a lot,ko'p
+study.quantities,a little,ozgina
+study.quantities,many,ko'plab
+study.quantities,few,oz
+study.quantities,some,ba'zi
+study.quantities,all,hammasi
+study.quantities,none,hech biri
+study.quantities,half,yarim
+study.quantities,quarter,chorak
+study.quantities,double,ikki baravar
+study.quantities,pair,juft
+study.quantities,dozen,tuzin
+study.quantities,hundred,yuz
+study.quantities,thousand,ming
+study.quantities,million,million
+study.quantities,kilogram,kilogramm
+study.quantities,gram,gramm
+study.quantities,liter,litr
+study.quantities,meter,metr
+study.quantities,kilometer,kilometr
+study.quantities,centimeter,santimetr
+study.quantities,piece,dona
+study.quantities,bunch,bog'lam
+study.quantities,enough,yetarli
+study.quantities,more,ko'proq
+study.quantities,less,kamroq
+study.calendar,day,kun
+study.calendar,week,hafta
+study.calendar,month,oy
+study.calendar,year,yil
+study.calendar,Monday,dushanba
+study.calendar,Tuesday,seshanba
+study.calendar,Wednesday,chorshanba
+study.calendar,Thursday,payshanba
+study.calendar,Friday,juma
+study.calendar,Saturday,shanba
+study.calendar,Sunday,yakshanba
+study.calendar,weekend,dam olish kunlari
+study.calendar,January,yanvar
+study.calendar,February,fevral
+study.calendar,March,mart
+study.calendar,April,aprel
+study.calendar,May,may
+study.calendar,June,iyun
+study.calendar,July,iyul
+study.calendar,August,avgust
+study.calendar,September,sentabr
+study.calendar,October,oktabr
+study.calendar,November,noyabr
+study.calendar,December,dekabr
+study.calendar,season,fasl
+study.calendar,spring,bahor
+study.calendar,summer,yoz
+study.calendar,autumn,kuz
+study.calendar,winter,qish
+study.calendar,hour,soat
+study.calendar,minute,daqiqa
+study.calendar,second,soniya
+study.calendar,noon,tush payti
+study.calendar,midnight,yarim tun
+study.calendar,calendar,taqvim
+study.calendar,day of the month,oyning kuni
+study.calendar,holiday,bayram kuni
+study.calendar,Ramadan,Ramazon
+study.calendar,Eid,hayit
+world.geography,mountain,tog'
+world.geography,hill,tepalik
+world.geography,valley,vodiy
+world.geography,river,daryo
+world.geography,lake,ko'l
+world.geography,sea,dengiz
+world.geography,ocean,okean
+world.geography,island,orol
+world.geography,desert,cho'l
+world.geography,forest,o'rmon
+world.geography,plain,tekislik
+world.geography,plateau,plato
+world.geography,coast,qirg'oq
+world.geography,beach,plyaj
+world.geography,waterfall,sharshara
+world.geography,volcano,vulqon
+world.geography,cave,g'or
+world.geography,map,xarita
+world.geography,continent,qit'a
+world.geography,north,shimol
+world.geography,south,janub
+world.geography,east,sharq
+world.geography,west,g'arb
+world.geography,globe,globus
+world.water_sea,wave,to'lqin
+world.water_sea,tide,suv ko'tarilishi
+world.water_sea,salt water,sho'r suv
+world.water_sea,fresh water,chuchuk suv
+world.water_sea,spring,buloq
+world.water_sea,well,quduq
+world.water_sea,pond,hovuz
+world.water_sea,stream,jilg'a
+world.water_sea,rain,yomg'ir
+world.water_sea,flood,toshqin
+world.water_sea,dam,to'g'on
+world.water_sea,bay,ko'rfaz
+world.water_sea,harbor,port
+world.water_sea,boat,qayiq
+world.water_sea,ship,kema
+world.water_sea,sail,yelkan
+world.water_sea,anchor,langar
+world.water_sea,lighthouse,mayoq
+world.water_sea,shell,chig'anoq
+world.water_sea,coral,marjon
+world.water_sea,sand,qum
+world.water_sea,deep,chuqur
+world.water_sea,shallow,sayoz
+world.water_sea,drop,tomchi
+world.countries,country,davlat
+world.countries,capital,poytaxt
+world.countries,flag,bayroq
+world.countries,border,chegara
+world.countries,citizen,fuqaro
+world.countries,nationality,millat
+world.countries,Saudi Arabia,Saudiya Arabistoni
+world.countries,Egypt,Misr
+world.countries,Jordan,Iordaniya
+world.countries,Syria,Suriya
+world.countries,Iraq,Iroq
+world.countries,Turkey,Turkiya
+world.countries,Iran,Eron
+world.countries,India,Hindiston
+world.countries,Pakistan,Pokiston
+world.countries,Bangladesh,Bangladesh
+world.countries,China,Xitoy
+world.countries,Japan,Yaponiya
+world.countries,Indonesia,Indoneziya
+world.countries,Malaysia,Malayziya
+world.countries,Russia,Rossiya
+world.countries,Germany,Germaniya
+world.countries,France,Fransiya
+world.countries,Spain,Ispaniya
+world.countries,Italy,Italiya
+world.countries,United Kingdom,Buyuk Britaniya
+world.countries,United States,Amerika Qo'shma Shtatlari
+world.countries,Canada,Kanada
+world.countries,Brazil,Braziliya
+world.countries,Nigeria,Nigeriya
+world.countries,Morocco,Marokash
+world.countries,Australia,Avstraliya
+world.plants_trees,tree,daraxt
+world.plants_trees,flower,gul
+world.plants_trees,rose,atirgul
+world.plants_trees,grass,o't
+world.plants_trees,leaf,barg
+world.plants_trees,branch,shox
+world.plants_trees,root,ildiz
+world.plants_trees,seed,urug'
+world.plants_trees,trunk,tana
+world.plants_trees,bush,butazor
+world.plants_trees,palm tree,xurmo daraxti
+world.plants_trees,olive tree,zaytun daraxti
+world.plants_trees,oak,eman
+world.plants_trees,pine,qarog'ay
+world.plants_trees,bamboo,bambuk
+world.plants_trees,cactus,kaktus
+world.plants_trees,moss,moxor
+world.plants_trees,petal,gulbarg
+world.plants_trees,fruit tree,meva daraxti
+world.plants_trees,mango tree,mango daraxti
+world.plants_trees,banana tree,banan daraxti
+world.plants_trees,bloom,gullamoq
+world.plants_trees,grow,o'smoq
+world.plants_trees,plant,ekmoq
+world.farm,farm,ferma
+world.farm,farmer,fermer
+world.farm,field,dala
+world.farm,crop,ekin
+world.farm,harvest,hosil yig'imi
+world.farm,plow,omoch
+world.farm,tractor,traktor
+world.farm,barn,molxona
+world.farm,irrigation,sug'orish
+world.farm,wheat,bug'doy
+world.farm,rice,guruch
+world.farm,corn,makkajo'xori
+world.farm,barley,arpa
+world.farm,orchard,meva bog'i
+world.farm,greenhouse,issiqxona
+world.farm,fertilizer,o'g'it
+world.farm,soil,tuproq
+world.farm,scarecrow,qo'rqoq
+world.farm,well water,quduq suvi
+world.farm,hay,quruq o't
+world.farm,sheep,qo'y
+world.farm,cow,sigir
+world.farm,goat,echki
+world.farm,chicken,tovuq
+world.space,sun,quyosh
+world.space,moon,oy
+world.space,star,yulduz
+world.space,planet,sayyora
+world.space,earth,Yer
+world.space,Mars,Mars
+world.space,Jupiter,Yupiter
+world.space,Saturn,Saturn
+world.space,galaxy,galaktika
+world.space,sky,osmon
+world.space,cloud,bulut
+world.space,comet,kometa
+world.space,rocket,raketa
+world.space,astronaut,kosmonavt
+world.space,telescope,teleskop
+world.space,orbit,orbita
+world.space,eclipse,tutilish
+world.space,universe,olam
+world.space,satellite,yo'ldosh
+world.space,space,kosmos
+world.space,light year,yorug'lik yili
+world.space,crescent moon,yangi oy
+world.space,full moon,to'lin oy
+world.space,night sky,tungi osmon
+world.environment,nature,tabiat
+world.environment,environment,atrof-muhit
+world.environment,pollution,ifloslanish
+world.environment,recycling,qayta ishlash
+world.environment,waste,chiqindi
+world.environment,climate,iqlim
+world.environment,energy saving,energiya tejash
+world.environment,solar energy,quyosh energiyasi
+world.environment,wind energy,shamol energiyasi
+world.environment,clean air,toza havo
+world.environment,drought,qurg'oqchilik
+world.environment,earthquake,zilzila
+world.environment,storm,bo'ron
+world.environment,protect,himoya qilmoq
+world.environment,save water,suv tejash
+world.environment,plastic,plastik
+world.environment,trash can,axlat qutisi
+world.environment,reuse,qayta foydalanish
+world.environment,green,yashil
+world.environment,wildlife,yovvoyi tabiat
+world.environment,natural resources,tabiiy resurslar
+world.environment,planet earth,Yer sayyorasi
+world.environment,temperature rise,haroratning ko'tarilishi
+world.environment,garbage,axlat
+world.buildings_places,house,uy
+world.buildings_places,apartment,kvartira
+world.buildings_places,building,bino
+world.buildings_places,school,maktab
+world.buildings_places,hospital,kasalxona
+world.buildings_places,mosque,masjid
+world.buildings_places,library,kutubxona
+world.buildings_places,bank,bank
+world.buildings_places,post office,pochta
+world.buildings_places,police station,politsiya bo'limi
+world.buildings_places,fire station,yong'in xavfsizligi bo'limi
+world.buildings_places,market place,bozor
+world.buildings_places,park,park
+world.buildings_places,museum,muzey
+world.buildings_places,stadium,stadion
+world.buildings_places,factory,zavod
+world.buildings_places,bakery,nonvoyxona
+world.buildings_places,pharmacy,dorixona
+world.buildings_places,university,universitet
+world.buildings_places,bridge,ko'prik
+world.buildings_places,tower,minora
+world.buildings_places,castle,qal'a
+world.buildings_places,village,qishloq
+world.buildings_places,city,shahar
+world.buildings_places,street,ko'cha
+world.vehicles,car,mashina
+world.vehicles,bus,avtobus
+world.vehicles,train,poyezd
+world.vehicles,airplane,samolyot
+world.vehicles,bicycle,velosiped
+world.vehicles,motorcycle,mototsikl
+world.vehicles,truck,yuk mashinasi
+world.vehicles,taxi,taksi
+world.vehicles,tram,tramvay
+world.vehicles,metro,metro
+world.vehicles,helicopter,vertolyot
+world.vehicles,ambulance car,tez yordam mashinasi
+world.vehicles,tractor,traktor
+world.vehicles,scooter,skuter
+world.vehicles,rickshaw,rikshav
+world.vehicles,wheel,g'ildirak
+world.vehicles,engine,dvigatel
+world.vehicles,fuel,yoqilg'i
+world.vehicles,tire,shina
+world.vehicles,steering wheel,rul
+world.vehicles,seat belt,xavfsizlik kamari
+world.vehicles,brake,tormoz
+world.vehicles,horn,signal
+world.vehicles,license plate,davlat raqami
+world.airport,airport,aeroport
+world.airport,flight,reys
+world.airport,ticket,chipta
+world.airport,boarding pass,chiqish talon
+world.airport,luggage,yuk
+world.airport,suitcase,chamadon
+world.airport,passport control,pasport nazorati
+world.airport,customs,bojxona
+world.airport,gate,chiqish eshigi
+world.airport,runway,uchish yo'lagi
+world.airport,pilot,uchuvchi
+world.airport,passenger,yo'lovchi
+world.airport,departure,jo'nash
+world.airport,arrival,kelish
+world.airport,delay,kechikish
+world.airport,check-in,ro'yxatdan o'tish
+world.airport,window seat,deraza yonidagi o'rin
+world.airport,security check,xavfsizlik tekshiruvi
+world.airport,visa,viza
+world.airport,baggage claim,yuk olish joyi
+world.airport,take off,ko'tarilmoq
+world.airport,land,qo'nmoq
+world.airport,round trip,borib-kelish
+world.airport,terminal,terminal
+world.hotel_tourism,hotel,mehmonxona
+world.hotel_tourism,room,xona
+world.hotel_tourism,reception,qabulxona
+world.hotel_tourism,reservation,bron qilish
+world.hotel_tourism,key card,kalit karta
+world.hotel_tourism,breakfast included,nonushta kiritilgan
+world.hotel_tourism,tourist,turist
+world.hotel_tourism,guide,gid
+world.hotel_tourism,tour,ekskursiya
+world.hotel_tourism,souvenir,esdalik sovg'a
+world.hotel_tourism,postcard,otkritka
+world.hotel_tourism,sightseeing,diqqatga sazovor joylar
+world.hotel_tourism,camera,fotoapparat
+world.hotel_tourism,map,xarita
+world.hotel_tourism,vacation,ta'til
+world.hotel_tourism,check out,xonani topshirmoq
+world.hotel_tourism,room for one,bir kishilik xona
+world.hotel_tourism,double room,ikki kishilik xona
+world.hotel_tourism,towel service,sochiq xizmati
+world.hotel_tourism,elevator,lift
+world.hotel_tourism,view,manzara
+world.hotel_tourism,ancient site,qadimiy joy
+world.hotel_tourism,travel bag,sayohat sumkasi
+world.sports_fitness,exercise,mashq
+world.sports_fitness,run,yugurish
+world.sports_fitness,walk,sayr
+world.sports_fitness,stretch,cho'zilish mashqi
+world.sports_fitness,push-up,yerdan turtinish
+world.sports_fitness,sit-up,press mashqi
+world.sports_fitness,yoga,yoga
+world.sports_fitness,gym,sport zali
+world.sports_fitness,coach,murabbiy
+world.sports_fitness,team sport,jamoaviy sport
+world.sports_fitness,match,o'yin
+world.sports_fitness,goal,gol
+world.sports_fitness,referee,hakam
+world.sports_fitness,winner,g'olib
+world.sports_fitness,loser,mag'lub
+world.sports_fitness,medal,medal
+world.sports_fitness,tennis,tennis
+world.sports_fitness,basketball,basketbol
+world.sports_fitness,volleyball,voleybol
+world.sports_fitness,wrestling,kurash
+world.sports_fitness,archery,kamondan otish
+world.sports_fitness,jogging,yengil yugurish
+world.sports_fitness,sweat,ter
+world.sports_fitness,warm up,isinish
+world.sports_fitness,fit,yaxshi formada
+world.professions,doctor,shifokor
+world.professions,teacher,o'qituvchi
+world.professions,engineer,muhandis
+world.professions,farmer,dehqon
+world.professions,driver,haydovchi
+world.professions,pilot,uchuvchi
+world.professions,nurse,hamshira
+world.professions,lawyer,advokat
+world.professions,judge,sudya
+world.professions,police officer,politsiyachi
+world.professions,firefighter,o't o'chiruvchi
+world.professions,baker,nonvoy
+world.professions,tailor,tikuvchi
+world.professions,carpenter,duradgor
+world.professions,plumber,santexnik
+world.professions,electrician,elektrik
+world.professions,mechanic,mexanik
+world.professions,cook,oshpaz
+world.professions,shopkeeper,do'kondor
+world.professions,accountant,buxgalter
+world.professions,programmer,dasturchi
+world.professions,writer,yozuvchi
+world.professions,artist,rassom
+world.professions,scientist,olim
+world.professions,pharmacist,dorixonachi
+world.workplace_tools,computer desk,kompyuter stoli
+world.workplace_tools,stapler,steyplyer
+world.workplace_tools,scissors,qaychi
+world.workplace_tools,ruler,chizg'ich
+world.workplace_tools,pencil,qalam
+world.workplace_tools,eraser,o'chirgich
+world.workplace_tools,marker,marker
+world.workplace_tools,notepad,bloknot
+world.workplace_tools,calculator,kalkulyator
+world.workplace_tools,whiteboard,doska
+world.workplace_tools,projector,proyektor
+world.workplace_tools,photocopier,nusxa ko'chirish apparati
+world.workplace_tools,paper clip,skrepka
+world.workplace_tools,helmet,kaska
+world.workplace_tools,gloves,qo'lqop
+world.workplace_tools,safety glasses,himoya ko'zoynagi
+world.workplace_tools,uniform,forma
+world.workplace_tools,badge,nishon
+world.workplace_tools,forklift,yuk ko'targich
+world.workplace_tools,crane,kran
+world.workplace_tools,bulldozer,buldozer
+world.workplace_tools,wheelbarrow,aravacha
+world.workplace_tools,workbench,ustaxona stoli
+world.safety,danger,xavf
+world.safety,safe,xavfsiz
+world.safety,careful,ehtiyot bo'ling
+world.safety,fire,yong'in
+world.safety,fire extinguisher,o't o'chirgich
+world.safety,emergency exit,favqulodda chiqish
+world.safety,help,yordam
+world.safety,police,politsiya
+world.safety,warning,ogohlantirish
+world.safety,alarm,signalizatsiya
+world.safety,first aid kit,birinchi yordam qutisi
+world.safety,seat belt safety,xavfsizlik kamari
+world.safety,helmet safety,himoya shlemi
+world.safety,crosswalk,piyodalar o'tish joyi
+world.safety,traffic light,svetofor
+world.safety,red light,qizil chiroq
+world.safety,green light,yashil chiroq
+world.safety,speed limit,tezlik chegarasi
+world.safety,accident,avariya
+world.safety,lost,adashgan
+world.safety,slippery,sirpanchiq
+world.safety,do not touch,tegmang
+world.safety,no entry,kirish mumkin emas
+world.safety,careful driving,ehtiyotkorlik bilan haydang
+world.directions,left,chap
+world.directions,right,o'ng
+world.directions,straight,to'g'ri
+world.directions,up,yuqoriga
+world.directions,down,pastga
+world.directions,here,aynan shu yerda
+world.directions,there,aynan u yerda
+world.directions,far,uzoq
+world.directions,near,yaqin
+world.directions,corner,burchak
+world.directions,intersection,chorraha
+world.directions,turn left,chapga burilmoq
+world.directions,turn right,o'ngga burilmoq
+world.directions,go straight,to'g'ri bormoq
+world.directions,opposite,ro'parasida
+world.directions,beside,yonida
+world.directions,middle,o'rtada
+world.directions,where is,qayerda
+world.directions,distance,masofa
+world.directions,address,manzil
+world.directions,road sign,yo'l belgisi
+world.directions,map reading,xarita o'qish
+world.directions,lost way,yo'ldan adashish
+world.directions,route,marshrut
+world.shapes_sizes,round,dumaloq
+world.shapes_sizes,square shape,kvadrat
+world.shapes_sizes,triangle shape,uchburchak
+world.shapes_sizes,oval,oval
+world.shapes_sizes,star shape,yulduz shakli
+world.shapes_sizes,straight line,to'g'ri chiziq
+world.shapes_sizes,curve,egri chiziq
+world.shapes_sizes,big,katta
+world.shapes_sizes,small,kichik
+world.shapes_sizes,huge,ulkan
+world.shapes_sizes,tiny,mayda
+world.shapes_sizes,wide,keng
+world.shapes_sizes,narrow,tor
+world.shapes_sizes,long,uzun
+world.shapes_sizes,thick,qalin
+world.shapes_sizes,thin layer,yupqa qatlam
+world.shapes_sizes,flat,tekis
+world.shapes_sizes,deep hole,chuqur chuqurcha
+world.shapes_sizes,pattern,naqsh
+world.shapes_sizes,striped,yo'l-yo'l
+world.shapes_sizes,dotted,nuqtali
+world.shapes_sizes,size,o'lcham
+world.shapes_sizes,shape,shakl
+world.shapes_sizes,corner point,burchak nuqtasi
+world.materials,wood,yog'och
+world.materials,metal,metall
+world.materials,iron metal,temir
+world.materials,steel,po'lat
+world.materials,gold,oltin
+world.materials,silver,kumush
+world.materials,copper,mis
+world.materials,aluminum,alyuminiy
+world.materials,glass material,shisha
+world.materials,plastic material,plastmassa
+world.materials,rubber,rezina
+world.materials,leather,teri
+world.materials,cotton fabric,paxta mato
+world.materials,wool,jun
+world.materials,silk,ipak
+world.materials,paper material,qog'oz
+world.materials,cardboard,karton
+world.materials,stone,tosh
+world.materials,brick,g'isht
+world.materials,cement,sement
+world.materials,clay,loy
+world.materials,concrete,beton
+world.materials,marble,marmar
+world.materials,ceramic,keramika
+world.wild_animals,lion,sher
+world.wild_animals,tiger,yo'lbars
+world.wild_animals,elephant,fil
+world.wild_animals,bear,ayiq
+world.wild_animals,wolf,bo'ri
+world.wild_animals,fox,tulki
+world.wild_animals,deer,kiyik
+world.wild_animals,monkey,maymun
+world.wild_animals,giraffe,jirafa
+world.wild_animals,zebra,zebra
+world.wild_animals,camel,tuya
+world.wild_animals,leopard,qoplon
+world.wild_animals,rhinoceros,karkidon
+world.wild_animals,hippopotamus,begemot
+world.wild_animals,crocodile,timsoh
+world.wild_animals,snake,ilon
+world.wild_animals,turtle,toshbaqa
+world.wild_animals,rabbit,quyon
+world.wild_animals,squirrel,olmaxon
+world.wild_animals,jackal,shoqol
+world.wild_animals,kangaroo,kenguru
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,ohu
+world.farm_pets,cat,mushuk
+world.farm_pets,dog,it
+world.farm_pets,horse,ot
+world.farm_pets,donkey,eshak
+world.farm_pets,cow farm,sigir
+world.farm_pets,buffalo,bufalo
+world.farm_pets,goat farm,echki
+world.farm_pets,sheep farm,qo'y
+world.farm_pets,rooster,xo'roz
+world.farm_pets,duck,o'rdak
+world.farm_pets,goose,goz
+world.farm_pets,pigeon,kaptar
+world.farm_pets,parrot,to'ti
+world.farm_pets,fish pet,akvarium baliqchasi
+world.farm_pets,hamster,xomyak
+world.farm_pets,kitten,mushukcha
+world.farm_pets,puppy,kuchukcha
+world.farm_pets,calf,buzoq
+world.farm_pets,lamb animal,qo'zichoq
+world.farm_pets,pet food,hayvonlar ozuqasi
+world.farm_pets,pet,uy hayvoni
+world.farm_pets,cage,qafas
+world.farm_pets,leash,bog'ich
+world.birds_insects,bird,qush
+world.birds_insects,eagle,burgut
+world.birds_insects,owl,boyo'g'li
+world.birds_insects,sparrow,chumchuq
+world.birds_insects,crow,qarg'a
+world.birds_insects,falcon,lochin
+world.birds_insects,peacock,tovus
+world.birds_insects,swan,oqqush
+world.birds_insects,ostrich,tuyaqush
+world.birds_insects,penguin,pingvin
+world.birds_insects,bee,asalari
+world.birds_insects,butterfly,kapalak
+world.birds_insects,ant,chumoli
+world.birds_insects,fly,pashsha
+world.birds_insects,mosquito,chivin
+world.birds_insects,spider,o'rgimchak
+world.birds_insects,beetle,qo'ng'iz
+world.birds_insects,grasshopper,chigirtka
+world.birds_insects,dragonfly,ninachi
+world.birds_insects,ladybug,xonqizi
+world.birds_insects,wing,qanot
+world.birds_insects,nest,uya
+world.birds_insects,feather,par
+world.birds_insects,beehive,ari uyasi
+world.sea_life,fish,baliq
+world.sea_life,whale,kit
+world.sea_life,dolphin,delfin
+world.sea_life,shark,akula
+world.sea_life,octopus,sakkizoyoq
+world.sea_life,jellyfish,meduza
+world.sea_life,starfish,dengiz yulduzi
+world.sea_life,seahorse,dengiz oti
+world.sea_life,crab animal,qisqichbaqa
+world.sea_life,lobster,omar
+world.sea_life,seal,tyulen
+world.sea_life,turtle sea,dengiz toshbaqasi
+world.sea_life,clam,midiya
+world.sea_life,seaweed,dengiz o'ti
+world.sea_life,fin,suzgich qanot
+world.sea_life,scales,tangacha
+world.sea_life,gills,jabra
+world.sea_life,school of fish,baliqlar galasi
+life.body_health,skin,teri
+life.body_health,lip,lab
+life.body_health,forehead,peshona
+life.body_health,eyebrow,qosh
+life.body_health,eyelash,kiprik
+life.body_health,palm,kaft
+life.body_health,fist,musht
+life.body_health,thumb,bosh barmoq
+life.body_health,nail,tirnoq
+life.body_health,wrist,bilak
+life.body_health,ankle,to'piq
+life.body_health,toe,oyoq barmog'i
+life.body_health,waist,bel
+life.body_health,throat,tomoq
+life.body_health,lung,o'pka
+life.body_health,kidney,buyrak
+life.body_health,spine,umurtqa pog'onasi
+life.body_health,vein,tomir
+life.body_health,tear,ko'z yoshi
+life.body_health,voice,ovoz
+life.relationships,man,erkak
+life.relationships,woman,ayol
+life.relationships,boy,o'g'il bola
+life.relationships,girl,qiz bola
+life.relationships,baby,chaqaloq
+life.relationships,child,bola
+life.relationships,adult,katta yoshli
+life.relationships,elder,keksa
+life.relationships,people,odamlar
+life.relationships,person,shaxs
+life.relationships,family,oila
+life.relationships,parents,ota-ona
+life.relationships,brother-in-law,qayin
+life.relationships,orphan,yetim
+life.relationships,widow,beva
+life.relationships,leader,yetakchi
+life.relationships,member,a'zo
+life.relationships,group,guruh
+life.relationships,crowd,olomon
+life.relationships,pair of friends,ikki do'st
+study.verbs_daily,give,bermoq
+study.verbs_daily,take,olmoq
+study.verbs_daily,make,yasamoq
+study.verbs_daily,say,demoq
+study.verbs_daily,tell,aytib bermoq
+study.verbs_daily,sit,o'tirmoq
+study.verbs_daily,stand,turmoq
+study.verbs_daily,live,yashamoq
+study.verbs_daily,find,topmoq
+study.verbs_daily,lose,yo'qotmoq
+study.verbs_daily,keep,saqlamoq
+study.verbs_daily,bring,olib kelmoq
+study.verbs_daily,show,ko'rsatmoq
+study.verbs_daily,call,chaqirmoq
+study.verbs_daily,try,urinib ko'rmoq
+study.verbs_daily,use,foydalanmoq
+study.verbs_daily,change,o'zgartirmoq
+study.verbs_daily,build,qurmoq
+study.verbs_daily,break,sindirmoq
+study.verbs_daily,fix,ta'mirlamoq
+study.verbs_daily,cut,kesmoq
+study.verbs_daily,wash,yuvmoq
+study.verbs_daily,cook meal,ovqat pishirmoq
+study.verbs_daily,eat,yemoq
+study.verbs_daily,drink,ichmoq
+study.verbs_daily,sleep,uxlamoq
+study.verbs_daily,wake up,uyg'onmoq
+study.verbs_daily,wear,kiymoq
+study.verbs_daily,open,ochmoq
+study.verbs_daily,close,yopmoq
+study.verbs_daily,buy,sotib olmoq
+study.verbs_daily,pay for,haq to'lamoq
+study.verbs_daily,meet,uchrashmoq
+study.verbs_daily,visit,tashrif buyurmoq
+study.verbs_daily,invite,taklif qilmoq
+study.verbs_daily,thank,rahmat aytmoq
+study.verbs_daily,love,yaxshi ko'rmoq
+study.verbs_daily,smile,jilmaymoq
+study.verbs_daily,cry,yig'lamoq
+study.verbs_daily,shout,baqirmoq
+study.verbs_daily,whisper,pichirlamoq
+study.verbs_daily,teach,o'rgatmoq
+study.verbs_daily,count,sanamoq
+study.verbs_daily,draw,chizmoq
+study.verbs_daily,sweep,supurmoq
+study.verbs_daily,pray,namoz o'qimoq
+study.verbs_daily,rest,dam olmoq
+study.verbs_daily,born,tug'ilmoq
+study.verbs_daily,grow up,ulg'aymoq
+study.verbs_daily,die,o'lmoq
+life.produce,grape,uzum
+life.produce,apple,olma
+life.produce,banana,banan
+life.produce,mango,mango
+life.produce,watermelon,tarvuz
+life.produce,melon,qovun
+life.produce,pear,nok
+life.produce,peach,shaftoli
+life.produce,plum,olxo'ri
+life.produce,fig,anjir
+life.produce,pomegranate,anor
+life.produce,strawberry,qulupnay
+life.produce,guava,guava
+life.produce,papaya,papayya
+life.produce,tomato,pomidor
+life.produce,potato,kartoshka
+life.produce,eggplant,baklajon
+life.produce,cauliflower,gulkaram
+life.produce,cabbage,karam
+life.produce,peas,yashil no'xat
+life.produce,beans,loviya
+life.produce,okra,bamiya
+life.produce,radish,turp
+life.produce,beetroot,lavlagi
+life.produce,pumpkin,qovoq
+life.produce,lettuce,salat bargi
+life.produce,coriander,kashnich
+life.produce,parsley,petrushka
+life.produce,mint,yalpiz
+life.produce,green chili,achchiq yashil qalampir
+life.spices_grains,oil,yog'
+life.spices_grains,salt,tuz
+life.spices_grains,black pepper,qora murch
+life.spices_grains,cumin,zira
+life.spices_grains,turmeric,zerdechava
+life.spices_grains,cinnamon,doljin
+life.spices_grains,cardamom,kardamon
+life.spices_grains,clove,mixak
+life.spices_grains,vinegar,sirka
+life.spices_grains,lentils,yasmiq
+life.spices_grains,chickpeas,nohut
+life.spices_grains,oats,suli
+life.spices_grains,semolina,manka
+life.spices_grains,yeast,xamirturush
+life.spices_grains,baking powder,qabartuvchi kukun
+life.spices_grains,sesame,kunjut
+life.spices_grains,saffron spice,zafar
+life.spices_grains,ginger root,zanjabil ildizi
+life.spices_grains,garlic clove,sarimsoq bo'lagi
+life.spices_grains,cooking oil,pishirish yog'i
+life.clothing,shirt,ko'ylak
+life.clothing,trousers,shim
+life.clothing,dress,libos
+life.clothing,skirt,yubka
+life.clothing,coat,palto
+life.clothing,sweater,sviter
+life.clothing,belt,kamar
+life.clothing,socks,paypoq
+life.clothing,shoes,poyabzal
+life.clothing,sandals,sandal
+life.clothing,boots,etik
+life.clothing,pocket,cho'ntak
+life.clothing,button,tugma
+life.clothing,zipper,zanjir
+life.clothing,sleeve,yeng
+life.clothing,collar,yoqa
+life.clothing,pajamas,pijama
+life.clothing,traditional dress,milliy kiyim
+life.clothing,headscarf,ro'mol
+life.clothing,turban,salla
+life.clothing,cap,kepka
+life.clothing,raincoat,yomg'irpo'sh
+life.clothing,gloves clothing,qo'lqop
+life.clothing,umbrella,soyabon
+life.clothing,uniform clothing,maktab formasi
+home.furniture,sofa bed,ochiladigan divan
+home.furniture,bunk bed,ikki qavatli karavot
+home.furniture,dressing table,oyna stoli
+home.furniture,wall shelf,devor tokchasi
+home.furniture,office chair,ofis stuli
+home.furniture,folding chair,yig'iladigan stul
+home.furniture,chest,sandiq
+home.furniture,screen divider,ekran-to'siq
+home.house_rooms,dining room,ovqatlanish xonasi
+home.house_rooms,children's room,bolalar xonasi
+home.house_rooms,prayer room,namoz xonasi
+home.house_rooms,terrace,terrasa
+home.house_rooms,porch,ayvon
+home.house_rooms,courtyard,ichki hovli
+home.house_rooms,pantry,oziq-ovqat xonasi
+home.house_rooms,stairs,pillapoya
+home.house_rooms,chimney,mo'ri
+home.house_rooms,fence,to'siq
+home.tools_repair,paint,bo'yoq
+home.tools_repair,paint roller,bo'yoq valigi
+home.tools_repair,wire,sim
+home.tools_repair,pipe,quvur
+home.tools_repair,tap,jumrak
+home.tools_repair,leak,sizish
+home.tools_repair,crack,yoriq
+home.tools_repair,hole,teshik
+home.tools_repair,tool,asbob
+home.tools_repair,measure,o'lchamoq
+home.tools_repair,tighten,mahkamlamoq
+home.tools_repair,loosen,bo'shatmoq
+home.tools_repair,paint wall,devorni bo'yamoq
+home.electronics,earphones,quloqchin
+home.electronics,microphone,mikrofon
+home.electronics,webcam,veb-kamera
+home.electronics,hard drive,qattiq disk
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,sensorli ekran
+home.electronics,fan,ventilyator
+home.electronics,air conditioner,konditsioner
+home.electronics,heater,isitgich
+home.electronics,refrigerator,muzlatgich
+home.electronics,microwave,mikroto'lqinli pech
+home.electronics,vacuum cleaner,changyutgich
+home.electronics,water heater,suv isitgich
+home.electronics,electric kettle,elektr choynak
+home.electronics,remote battery,pult batareyasi
+home.electronics,power cut,elektr uzilishi
+home.electronics,turn on,yoqmoq
+home.electronics,turn off,o'chirmoq
+home.electronics,charge,zaryadlamoq
+home.electronics,plug in,ulamoq
+life.drinks,cup of tea,bir piyola choy
+life.drinks,cup of water,bir stakan suv
+life.drinks,glass,stakan
+life.drinks,bottle,butilka
+life.drinks,jug,ko'za
+life.drinks,straw,naycha
+life.drinks,sugar in tea,choyga shakar
+life.drinks,black tea,qora choy
+life.drinks,spiced tea,ziravorli choy
+life.drinks,sweet drink,shirin ichimlik
+life.drinks,sip,ho'plamoq
+life.drinks,quench thirst,chanqog'ini bosmoq
+life.drinks,pour water,suv quymoq
+life.drinks,boiled water,qaynatilgan suv
+life.dairy_bakery,paneer,yumshoq pishloq
+life.dairy_bakery,naan,tandir non
+life.dairy_bakery,roti,yupqa non
+life.dairy_bakery,paratha,qatlamali non
+life.dairy_bakery,sandwich,sendvich
+life.dairy_bakery,pizza,pitsa
+life.dairy_bakery,cereal,don yormasi
+life.dairy_bakery,omelette,omlet
+life.dairy_bakery,boiled egg,qaynatilgan tuxum
+life.dairy_bakery,fried egg,qovurilgan tuxum
+life.dairy_bakery,whipped cream,ko'pirtirilgan qaymoq
+life.dairy_bakery,loaf,butun non
+life.dairy_bakery,crumb,ushoq
+life.dairy_bakery,crust,non qobig'i
+life.meat_fish,rice and chicken,tovuqli palov
+life.meat_fish,fish curry,baliqli qovurma
+life.meat_fish,chicken breast,tovuq ko'kragi
+life.meat_fish,goat meat,echki go'shti
+life.meat_fish,sausage,kolbasa
+life.meat_fish,fresh meat,yangi go'sht
+life.meat_fish,fishing net,baliq tutish to'ri
+life.meat_fish,fishbone,baliq suyagi
+life.meat_fish,egg,tuxum
+life.restaurant,waitress,ofitsiantka
+life.restaurant,buffet,shved stoli
+life.restaurant,fast food,fastfud
+life.restaurant,café,kafe
+life.restaurant,canteen,ovqatxona
+life.restaurant,sweet dish,shirin taom
+life.restaurant,spicy food,achchiq taom
+life.restaurant,not spicy,achchiq emas
+life.restaurant,water please,"iltimos, suv"
+life.restaurant,the bill please,"iltimos, hisob"
+life.restaurant,enjoy your meal,yoqimli ishtaha
+life.restaurant,I am vegetarian,men vegetarianman
+life.restaurant,salt shaker,tuzdon
+life.restaurant,tray,patnis
+life.personal_care,shaving,soqol olish
+life.personal_care,brushing teeth,tish yuvish
+life.personal_care,washing hair,sochni yuvish
+life.personal_care,trimming nails,tirnoq olish
+life.personal_care,combing hair,sochni taramoq
+life.personal_care,ablution,tahorat
+life.personal_care,bathroom mirror,vanna oynasi
+life.personal_care,bath towel,vanna sochigi
+life.personal_care,hair dryer,fen
+life.personal_care,cream,krem
+life.personal_care,henna,xina
+life.personal_care,kohl,surma
+life.personal_care,oil massage,moy bilan massaj
+life.medical,sick,kasal
+life.medical,sore throat,tomoq og'rig'i
+life.medical,runny nose,burun oqishi
+life.medical,sneeze,aksa urmoq
+life.medical,dizzy,boshi aylanishi
+life.medical,vomit,qusmoq
+life.medical,diarrhea,diareya
+life.medical,rash,toshma
+life.medical,swelling,shish
+life.medical,X-ray,rentgen
+life.medical,vaccination,emlash
+life.medical,eye drops,ko'z tomchisi
+life.medical,cough syrup,yo'talga qarshi sirop
+life.medical,painkiller,og'riq qoldiruvchi
+life.medical,ointment,surtma dori
+life.medical,wheelchair,nogironlar aravachasi
+life.medical,crutches,qo'ltiq tayoq
+life.medical,health,salomatlik
+life.medical,rest,dam olish
+life.shopping,bargain,savdolashish
+life.shopping,sale,chegirmali sotuv
+life.shopping,brand,brend
+life.shopping,label,yorliq
+life.shopping,fresh,yangi
+life.shopping,packet,paket
+life.shopping,weigh,tortmoq
+life.shopping,scale shop,do'kon tarozisi
+life.shopping,try on,kiyib ko'rmoq
+life.shopping,fitting room,kiyinish xonasi
+life.shopping,return,qaytarmoq
+life.shopping,refund,pulni qaytarish
+life.shopping,online shopping,onlayn xarid
+life.shopping,delivery,yetkazib berish
+life.shopping,order online,onlayn buyurtma bermoq
+life.shopping,shopping mall,savdo markazi
+life.shopping,grocery store,oziq-ovqat do'koni
+life.hobbies,reading books,kitob mutolaasi
+life.hobbies,painting pictures,rasm solish
+life.hobbies,taking photos,suratga olish
+life.hobbies,growing plants,o'simlik o'stirish
+life.hobbies,bird watching,qushlarni kuzatish
+life.hobbies,walking in the park,bog'da sayr
+life.hobbies,board game,stol o'yini
+life.hobbies,carrom,karrom
+life.hobbies,ludo,ludo
+life.hobbies,jigsaw,pazl
+life.hobbies,embroidery,kashta
+life.hobbies,pottery,kulolchilik
+life.hobbies,woodwork,yog'och ishlash
+life.hobbies,storytelling,hikoya aytish
+life.hobbies,learning languages,til o'rganish
+life.hobbies,memorizing,yodlash
+life.hobbies,exploring,kashf etish

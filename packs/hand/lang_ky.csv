@@ -1,0 +1,1812 @@
+branch,en,ky
+home.furniture,chair,отургуч
+home.furniture,table,стол
+home.furniture,sofa,диван
+home.furniture,bed,керебет
+home.furniture,wardrobe,шкаф
+home.furniture,bookshelf,китеп текчеси
+home.furniture,desk,жазуу столу
+home.furniture,drawer,тартма
+home.furniture,stool,табурет
+home.furniture,armchair,кресло
+home.furniture,cabinet,шкафча
+home.furniture,shelf,текче
+home.furniture,dining table,тамак столу
+home.furniture,coffee table,журнал столу
+home.furniture,mirror,күзгү
+home.furniture,carpet,килем
+home.furniture,curtain,парда
+home.furniture,cushion,жаздыкча
+home.furniture,bench,скамейка
+home.furniture,cupboard,буфет
+home.furniture,crib,бешик
+home.furniture,hanger,илгич
+home.furniture,shoe rack,бут кийим текчеси
+home.furniture,nightstand,тумбочка
+home.house_rooms,living room,конок бөлмө
+home.house_rooms,bedroom,уктоочу бөлмө
+home.house_rooms,kitchen,ашкана
+home.house_rooms,bathroom,жуунуучу бөлмө
+home.house_rooms,toilet,даарат
+home.house_rooms,hall,зал
+home.house_rooms,balcony,балкон
+home.house_rooms,garage,гараж
+home.house_rooms,attic,чердак
+home.house_rooms,basement,жертөлө
+home.house_rooms,roof,чатыр
+home.house_rooms,corridor,коридор
+home.house_rooms,staircase,тепкич
+home.house_rooms,yard,короо
+home.house_rooms,garden,бак
+home.house_rooms,guest room,меймандар бөлмөсү
+home.house_rooms,study room,окуу бөлмөсү
+home.house_rooms,storeroom,кампа
+home.house_rooms,laundry room,кир жуучу бөлмө
+home.house_rooms,entrance,кире бериш
+home.house_rooms,ceiling,шып
+home.house_rooms,floor,пол
+home.house_rooms,wall,дубал
+home.house_rooms,window sill,терезе алдындагы текче
+home.tools_repair,hammer,балка
+home.tools_repair,screwdriver,бурагыч
+home.tools_repair,wrench,гайка ачкычы
+home.tools_repair,pliers,кычкач
+home.tools_repair,saw,араа
+home.tools_repair,drill,бургу
+home.tools_repair,nail,мык
+home.tools_repair,screw,бурама
+home.tools_repair,bolt,болт
+home.tools_repair,nut,гайка
+home.tools_repair,ladder,шаты
+home.tools_repair,toolbox,шаймандар кутусу
+home.tools_repair,tape measure,рулетка
+home.tools_repair,glue,желим
+home.tools_repair,paintbrush,боёк щеткасы
+home.tools_repair,sandpaper,наждак кагаз
+home.tools_repair,spirit level,деңгээл
+home.tools_repair,flashlight,кол чырак
+home.tools_repair,extension cord,узарткыч
+home.tools_repair,spanner,ачкыч
+home.tools_repair,chisel,кескич
+home.tools_repair,shovel,күрөк
+home.tools_repair,rope,аркан
+home.tools_repair,repair,оңдоо
+home.electronics,television,телевизор
+home.electronics,remote control,пульт
+home.electronics,computer,компьютер
+home.electronics,laptop,ноутбук
+home.electronics,tablet,планшет
+home.electronics,mobile phone,уюлдук телефон
+home.electronics,charger,заряддагыч
+home.electronics,battery,батарея
+home.electronics,headset,гарнитура
+home.electronics,keyboard,клавиатура
+home.electronics,computer mouse,чычкан
+home.electronics,monitor,монитор
+home.electronics,printer,принтер
+home.electronics,camera,камера
+home.electronics,router,роутер
+home.electronics,cable,кабель
+home.electronics,plug,вилка
+home.electronics,socket,розетка
+home.electronics,switch,өчүргүч
+home.electronics,power bank,пауэрбанк
+home.electronics,speaker,динамик
+home.electronics,display,экран
+home.electronics,flash drive,флешка
+home.electronics,smart watch,акылдуу саат
+home.bedding_laundry,pillow,жаздык
+home.bedding_laundry,blanket,жууркан
+home.bedding_laundry,bed sheet,шейшеп
+home.bedding_laundry,mattress,төшөк
+home.bedding_laundry,quilt,көрпө
+home.bedding_laundry,pillowcase,жаздык кап
+home.bedding_laundry,duvet,мамык жууркан
+home.bedding_laundry,detergent,кир жуучу порошок
+home.bedding_laundry,washing machine,кир жуучу машина
+home.bedding_laundry,clothesline,кир жууган аркан
+home.bedding_laundry,clothes peg,кысыч
+home.bedding_laundry,iron,үтүк
+home.bedding_laundry,ironing board,үтүктөө тактасы
+home.bedding_laundry,laundry basket,кир себети
+home.bedding_laundry,fabric softener,жумшартуучу
+home.bedding_laundry,stain,так
+home.bedding_laundry,dryer,кургаткыч
+home.bedding_laundry,folded clothes,бүктөлгөн кийим
+home.bedding_laundry,bed cover,керебет жабуусу
+home.bedding_laundry,prayer mat,жайнамаз
+home.cooking_tools,pot,казан
+home.cooking_tools,pan,кастрюль
+home.cooking_tools,frying pan,кууруучу таба
+home.cooking_tools,kettle,чайнек
+home.cooking_tools,ladle,чөмүч
+home.cooking_tools,spatula,шпатель
+home.cooking_tools,whisk,аралаштыргыч
+home.cooking_tools,grater,кошор
+home.cooking_tools,colander,сүзгүч
+home.cooking_tools,cutting board,тууроочу такта
+home.cooking_tools,rolling pin,жайма таякча
+home.cooking_tools,measuring cup,өлчөө чөйчөгү
+home.cooking_tools,pressure cooker,басымдуу казан
+home.cooking_tools,teapot,демдегич
+home.cooking_tools,tongs,кармагыч
+home.cooking_tools,peeler,тазалагыч
+home.cooking_tools,baking tray,нан бышыруучу табак
+home.cooking_tools,lid,капкак
+home.cooking_tools,mortar and pestle,келе
+home.cooking_tools,oven mitt,жылуу кармагыч
+home.cooking_tools,blender,блендер
+home.cooking_tools,strainer,елек
+home.cooking_tools,apron,алжапкыч
+home.doors_windows,door,эшик
+home.doors_windows,window,терезе
+home.doors_windows,handle,тутка
+home.doors_windows,lock,кулпу
+home.doors_windows,key,ачкыч
+home.doors_windows,doorbell,коңгуроо
+home.doors_windows,hinge,топса
+home.doors_windows,gate,дарбаза
+home.doors_windows,glass,айнек
+home.doors_windows,curtain rod,парда таягы
+home.doors_windows,shutter,терезе капкагы
+home.doors_windows,doorway,босого
+home.doors_windows,frame,алкак
+home.doors_windows,screen door,торчолуу эшик
+home.doors_windows,blinds,жалюзи
+home.doors_windows,peephole,көз тешик
+home.doors_windows,latch,илмек
+home.doors_windows,knock,тыкылдатуу
+home.decor_light,lamp,чырак
+home.decor_light,light bulb,лампочка
+home.decor_light,chandelier,люстра
+home.decor_light,candle,шам
+home.decor_light,vase,гүл вазасы
+home.decor_light,picture frame,сүрөт рамкасы
+home.decor_light,painting,сүрөт
+home.decor_light,wallpaper,обой
+home.decor_light,clock,саат
+home.decor_light,rug,килемче
+home.decor_light,flower pot,гүл казаны
+home.decor_light,night light,түнкү чырак
+home.decor_light,lantern,фонарь
+home.decor_light,shade,абажур
+home.decor_light,ornament,кооздук
+home.decor_light,sunlight,күн нуру
+home.decor_light,shadow,көлөкө
+home.decor_light,bright,жарык
+home.decor_light,dim,күңүрт
+life.drinks,water,суу
+life.drinks,juice,шире
+life.drinks,tea,чай
+life.drinks,coffee,кофе
+life.drinks,milk,сүт
+life.drinks,lemonade,лимонад
+life.drinks,orange juice,апельсин ширеси
+life.drinks,apple juice,алма ширеси
+life.drinks,mineral water,минералдуу суу
+life.drinks,sparkling water,газдалган суу
+life.drinks,soda,газдалган суусундук
+life.drinks,smoothie,смузи
+life.drinks,milkshake,сүт коктейли
+life.drinks,green tea,жашыл чай
+life.drinks,mint tea,жалбыз чайы
+life.drinks,hot chocolate,ысык шоколад
+life.drinks,buttermilk,чалап
+life.drinks,yogurt drink,йогурт суусундугу
+life.drinks,coconut water,кокос суусу
+life.drinks,pomegranate juice,анар ширеси
+life.drinks,carrot juice,сабиз ширеси
+life.drinks,ice,муз
+life.drinks,cold drink,муздак суусундук
+life.drinks,hot drink,ысык суусундук
+life.drinks,thirsty,суусаган
+life.dairy_bakery,bread,нан
+life.dairy_bakery,butter,май
+life.dairy_bakery,cheese,быштак
+life.dairy_bakery,yogurt,йогурт
+life.dairy_bakery,cream,каймак
+life.dairy_bakery,cake,торт
+life.dairy_bakery,biscuit,печенье
+life.dairy_bakery,toast,тост
+life.dairy_bakery,bun,булочка
+life.dairy_bakery,croissant,круассан
+life.dairy_bakery,flour,ун
+life.dairy_bakery,dough,камыр
+life.dairy_bakery,bakery,нан бышыруучу жай
+life.dairy_bakery,pie,пирог
+life.dairy_bakery,muffin,маффин
+life.dairy_bakery,baguette,багет
+life.dairy_bakery,flatbread,жалпак нан
+life.dairy_bakery,fresh cheese,жаңы быштак
+life.dairy_bakery,ghee,эритилген май
+life.dairy_bakery,cream cheese,кремдүү быштак
+life.dairy_bakery,sliced bread,кесилген нан
+life.dairy_bakery,whole wheat bread,толук буудай наны
+life.dairy_bakery,egg,жумуртка
+life.dairy_bakery,baked,бышырылган
+life.meat_fish,chicken,тоок эти
+life.meat_fish,beef,уй эти
+life.meat_fish,lamb,козу эти
+life.meat_fish,mutton,кой эти
+life.meat_fish,fish,балык
+life.meat_fish,shrimp,креветка
+life.meat_fish,tuna,тунец
+life.meat_fish,salmon,лосось
+life.meat_fish,minced meat,тартылган эт
+life.meat_fish,meatball,тефтели
+life.meat_fish,kebab,кебаб
+life.meat_fish,grilled chicken,тоок грилде
+life.meat_fish,roast,куурулган эт
+life.meat_fish,steak,стейк
+life.meat_fish,liver,боор
+life.meat_fish,turkey,индейка
+life.meat_fish,sardine,сардина
+life.meat_fish,crab,краб
+life.meat_fish,fish fillet,балык филеси
+life.meat_fish,bone broth,сорпо
+life.meat_fish,halal meat,халал эт
+life.meat_fish,fresh fish,жаңы балык
+life.meat_fish,frozen meat,тоңдурулган эт
+life.meat_fish,butcher,касапчы
+life.sweets_snacks,chocolate,шоколад
+life.sweets_snacks,candy,момпосуй
+life.sweets_snacks,ice cream,балмуздак
+life.sweets_snacks,cookie,печенье
+life.sweets_snacks,chips,чипсы
+life.sweets_snacks,popcorn,попкорн
+life.sweets_snacks,nuts,жаңгак
+life.sweets_snacks,almond,бадам
+life.sweets_snacks,peanut,жер жаңгак
+life.sweets_snacks,cashew,кешью
+life.sweets_snacks,raisin,мейиз
+life.sweets_snacks,dates,курма
+life.sweets_snacks,honey,бал
+life.sweets_snacks,jam,варенье
+life.sweets_snacks,pudding,пудинг
+life.sweets_snacks,sweet,таттуу
+life.sweets_snacks,baklava,пахлава
+life.sweets_snacks,donut,пончик
+life.sweets_snacks,dried fruit,кургатылган жемиш
+life.sweets_snacks,granola,гранола
+life.sweets_snacks,pancake,блин
+life.sweets_snacks,snack,закуска
+life.sweets_snacks,sugar,кант
+life.sweets_snacks,sweetness,таттуулук
+life.sweets_snacks,dessert,десерт
+life.cooking_methods,boil,кайнатуу
+life.cooking_methods,fry,куруу
+life.cooking_methods,bake,духовкада бышыруу
+life.cooking_methods,grill,гриль кылуу
+life.cooking_methods,steam,буулоо
+life.cooking_methods,roast,кууруп бышыруу
+life.cooking_methods,stir,аралаштыруу
+life.cooking_methods,chop,майдалоо
+life.cooking_methods,slice,тилкелөө
+life.cooking_methods,peel,кабыгын сыйрып алуу
+life.cooking_methods,mix,кошуу
+life.cooking_methods,knead,камыр жууруу
+life.cooking_methods,pour,куюу
+life.cooking_methods,season,даамдоо
+life.cooking_methods,wash vegetables,жашылчаны жуу
+life.cooking_methods,cook,тамак жасоо
+life.cooking_methods,heat,ысытуу
+life.cooking_methods,cool down,муздатуу
+life.cooking_methods,taste,даамын табуу
+life.cooking_methods,serve,тартуу
+life.cooking_methods,stew,жай бышыруу
+life.cooking_methods,sprinkle,сээп салуу
+life.cooking_methods,cut into cubes,кубиктерге кесүү
+life.cooking_methods,cooked,бышкан
+life.restaurant,restaurant,ресторан
+life.restaurant,menu,меню
+life.restaurant,waiter,официант
+life.restaurant,bill,эсеп
+life.restaurant,table for two,эки кишилик стол
+life.restaurant,order,заказ берүү
+life.restaurant,breakfast,эртең мененки тамак
+life.restaurant,lunch,түшкү тамак
+life.restaurant,dinner,кечки тамак
+life.restaurant,starter,биринчи тамак
+life.restaurant,main course,негизги тамак
+life.restaurant,tip,чайпул
+life.restaurant,napkin,салфетка
+life.restaurant,plate,тарелка
+life.restaurant,fork,айры
+life.restaurant,spoon,кашык
+life.restaurant,knife,бычак
+life.restaurant,cup,чыны
+life.restaurant,bowl,аяк
+life.restaurant,reservation,брондоо
+life.restaurant,delicious,даамдуу
+life.restaurant,hungry,ач
+life.restaurant,full,ток
+life.restaurant,takeaway,алып кетүү үчүн
+life.restaurant,chef,ашпозчу
+life.personal_care,soap,самын
+life.personal_care,shampoo,шампунь
+life.personal_care,toothbrush,тиш щеткасы
+life.personal_care,toothpaste,тиш пастасы
+life.personal_care,towel,сүлгү
+life.personal_care,comb,тарак
+life.personal_care,razor,устара
+life.personal_care,perfume,атыр
+life.personal_care,lotion,лосьон
+life.personal_care,sunscreen,күндөн коргоочу крем
+life.personal_care,nail clipper,тырмак кескич
+life.personal_care,tissue,кагаз аарчы
+life.personal_care,deodorant,дезодорант
+life.personal_care,hair oil,чач майы
+life.personal_care,cotton,пахта
+life.personal_care,mouthwash,ооз чайкоочу суюктук
+life.personal_care,miswak,мисвак
+life.personal_care,face wash,жүз жуучу каражат
+life.personal_care,hand wash,суюк самын
+life.personal_care,bath,жуунуу
+life.personal_care,haircut,чач кыркуу
+life.personal_care,beard,сакал
+life.personal_care,clean hands,кол жуу
+life.personal_care,hygiene,гигиена
+life.personal_care,mirror,күзгү
+life.medical,medicine,дары
+life.medical,tablet,таблетка
+life.medical,syrup,сироп
+life.medical,injection,ийне
+life.medical,bandage,бинт
+life.medical,thermometer,термометр
+life.medical,fever,ысытма
+life.medical,cough,жөтөл
+life.medical,cold,суук тийүү
+life.medical,headache,баш оору
+life.medical,stomachache,ич оору
+life.medical,toothache,тиш оору
+life.medical,pain,оору
+life.medical,wound,жара
+life.medical,first aid,алгачкы жардам
+life.medical,ambulance,тез жардам
+life.medical,pharmacy,дарыкана
+life.medical,nurse,медайым
+life.medical,dentist,тиш доктуру
+life.medical,patient,бейтап
+life.medical,prescription,рецепт
+life.medical,surgery,операция
+life.medical,recovery,айыгуу
+life.medical,healthy,дени сак
+life.personality,kind,боорукер
+life.personality,honest,чынчыл
+life.personality,brave,баатыр
+life.personality,patient,чыдамкай
+life.personality,polite,сылык
+life.personality,generous,берешен
+life.personality,funny,күлкүлүү
+life.personality,smart,акылдуу
+life.personality,shy,уяңдуу
+life.personality,lazy,жалкоо
+life.personality,hardworking,эмгекчил
+life.personality,calm,токтоо
+life.personality,curious,кызыккан
+life.personality,careful,этият
+life.personality,creative,чыгармачыл
+life.personality,modest,жөнөкөй
+life.personality,trustworthy,ишеничтүү
+life.personality,friendly,достук
+life.personality,determined,чечкиндүү
+life.personality,grateful,ыраазы
+life.personality,stubborn,өжөр
+life.personality,responsible,жоопкерчиликтүү
+life.personality,selfish,өзүмчүл
+life.personality,cheerful,шайыр
+life.relationships,friend,дос
+life.relationships,neighbor,кошуна
+life.relationships,colleague,кесиптеш
+life.relationships,classmate,классташ
+life.relationships,teacher,мугалим
+life.relationships,guest,конок
+life.relationships,host,үй ээси
+life.relationships,relative,тууган
+life.relationships,cousin,тууган бала
+life.relationships,uncle,таяке
+life.relationships,aunt,
+life.relationships,grandfather,чоң ата
+life.relationships,grandmother,чоң эне
+life.relationships,nephew,жээн
+life.relationships,niece,жээн кыз
+life.relationships,twin,эгиз
+life.relationships,husband,күйөө
+life.relationships,wife,жубайы
+life.relationships,in-laws,кудалар
+life.relationships,stranger,бейтааныш адам
+life.relationships,community,жамаат
+life.relationships,trust,ишеним
+life.relationships,help,жардам
+life.relationships,visit,конокко баруу
+life.relationships,promise,убада
+life.shopping,shop,дүкөн
+life.shopping,market,базар
+life.shopping,supermarket,супермаркет
+life.shopping,price,баа
+life.shopping,discount,арзандатуу
+life.shopping,cash,накталай акча
+life.shopping,credit card,кредит картасы
+life.shopping,receipt,чек
+life.shopping,basket,себет
+life.shopping,shopping cart,соода арабасы
+life.shopping,cashier,кассир
+life.shopping,customer,сатып алуучу
+life.shopping,seller,сатуучу
+life.shopping,buy,сатып алуу
+life.shopping,sell,сатуу
+life.shopping,pay,төлөө
+life.shopping,change,кайтарым акча
+life.shopping,expensive,кымбат
+life.shopping,cheap,арзан
+life.shopping,size,өлчөм
+life.shopping,fit,жарамдуу болуу
+life.shopping,bag,сумка
+life.shopping,shopping list,сатып алуу тизмеси
+life.shopping,open,ачык
+life.shopping,closed,жабык
+life.hobbies,reading,китеп окуу
+life.hobbies,drawing,сүрөт тартуу
+life.hobbies,painting,живопись
+life.hobbies,photography,фотография
+life.hobbies,gardening,багбанчылык
+life.hobbies,cooking,тамак жасоо
+life.hobbies,fishing,балык уулоо
+life.hobbies,hiking,тоого чыгуу
+life.hobbies,cycling,велосипед тээп жүрүү
+life.hobbies,swimming,сууда сүзүү
+life.hobbies,chess,шахмат
+life.hobbies,puzzle,табышмак
+life.hobbies,collecting,коллекциялоо
+life.hobbies,knitting,токуу
+life.hobbies,sewing,тигүү
+life.hobbies,writing,жазуу
+life.hobbies,calligraphy,каллиграфия
+life.hobbies,travel,саякат
+life.hobbies,camping,чатыр тигип эс алуу
+life.hobbies,football,футбол
+life.hobbies,cricket,крикет
+life.hobbies,badminton,бадминтон
+life.hobbies,volunteering,ыктыярдуу эмгек
+life.hobbies,learning,үйрөнүү
+life.kids_play,toy,оюнчук
+life.kids_play,ball,топ
+life.kids_play,doll,куурчак
+life.kids_play,puzzle piece,табышмак бөлүгү
+life.kids_play,building blocks,куруу кубиктери
+life.kids_play,slide,тайгалаткыч
+life.kids_play,swing,селкинчек
+life.kids_play,playground,оюн аянтчасы
+life.kids_play,kite,
+life.kids_play,balloon,шар
+life.kids_play,crayon,мом боёк
+life.kids_play,coloring book,боёо китеби
+life.kids_play,story,жомок
+life.kids_play,hide and seek,жашынмак
+life.kids_play,jump rope,секирме жип
+life.kids_play,marbles,шарикчелер
+life.kids_play,toy car,оюнчук машина
+life.kids_play,sandbox,кум куту
+life.kids_play,bicycle,велосипед
+life.kids_play,play,ойноо
+life.kids_play,laugh,күлүү
+life.kids_play,race,жарыш
+life.kids_play,game,оюн
+life.kids_play,team,команда
+life.appearance,tall,узун бойлуу
+life.appearance,short,кыска бойлуу
+life.appearance,thin,арык
+life.appearance,strong,күчтүү
+life.appearance,young,жаш
+life.appearance,old,кары
+life.appearance,beautiful,сулуу
+life.appearance,handsome,келбеттүү
+life.appearance,neat,тыкан
+life.appearance,black hair,кара чач
+life.appearance,long hair,узун чач
+life.appearance,curly hair,буйра чач
+life.appearance,brown eyes,күрөң көз
+life.appearance,smile,жылмаюу
+life.appearance,glasses,көз айнек
+life.appearance,hat,шляпа
+life.appearance,scarf,шарф
+life.appearance,clean clothes,таза кийим
+life.appearance,pale,кубарган
+life.appearance,tanned,күнгө күйгөн
+life.appearance,wrinkle,бырыш
+life.appearance,face,бет
+life.appearance,height,бою
+life.appearance,weight,салмагы
+life.senses,sight,көрүү сезими
+life.senses,hearing,угуу сезими
+life.senses,smell,жыт сезүү
+life.senses,taste,даам сезүү
+life.senses,touch,тийүү сезими
+life.senses,see,көрүү
+life.senses,hear,угуу
+life.senses,feel,сезүү
+life.senses,loud noise,катуу добуш
+life.senses,silence,тынчтык
+life.senses,sweet taste,таттуу даам
+life.senses,bitter,ачуу
+life.senses,salty,туздуу
+life.senses,sour taste,кычкыл даам
+life.senses,soft,жумшак
+life.senses,rough,орой
+life.senses,smooth,жылмакай
+life.senses,hot,ысык
+life.senses,cold,муздак
+life.senses,fragrant,жыттуу
+life.senses,bright light,күчтүү жарык
+life.senses,sound,үн
+life.senses,color,түс
+life.senses,blurry,бүдөмүк
+study.subjects,mathematics,математика
+study.subjects,science,табият таануу
+study.subjects,physics,физика
+study.subjects,chemistry,химия
+study.subjects,biology,биология
+study.subjects,history,тарых
+study.subjects,geography,география
+study.subjects,language,тил
+study.subjects,literature,адабият
+study.subjects,grammar,грамматика
+study.subjects,art,искусство
+study.subjects,physical education,дене тарбия
+study.subjects,computer science,информатика
+study.subjects,economics,экономика
+study.subjects,philosophy,философия
+study.subjects,psychology,психология
+study.subjects,medicine,медицина
+study.subjects,engineering,инженерия
+study.subjects,law,укук
+study.subjects,astronomy,астрономия
+study.subjects,handwriting,кол жазма
+study.subjects,reading,окуу
+study.subjects,spelling,орфография
+study.subjects,subject,сабак
+study.math,number,сан
+study.math,addition,кошуу
+study.math,subtraction,кемитүү
+study.math,multiplication,көбөйтүү
+study.math,division,бөлүү
+study.math,fraction,бөлчөк
+study.math,decimal,ондук бөлчөк
+study.math,percentage,пайыз
+study.math,equation,теңдеме
+study.math,angle,бурч
+study.math,triangle,үч бурчтук
+study.math,square,квадрат
+study.math,circle,тегерек
+study.math,rectangle,тик бурчтук
+study.math,line,сызык
+study.math,area,аянт
+study.math,perimeter,периметр
+study.math,volume,көлөм
+study.math,average,орточо
+study.math,zero,нөл
+study.math,even number,жуп сан
+study.math,odd number,так сан
+study.math,total,жалпы
+study.math,calculate,эсептөө
+study.science_lab,experiment,тажрыйба
+study.science_lab,microscope,микроскоп
+study.science_lab,test tube,пробирка
+study.science_lab,beaker,лабораториялык стакан
+study.science_lab,magnet,магнит
+study.science_lab,atom,атом
+study.science_lab,molecule,молекула
+study.science_lab,energy,энергия
+study.science_lab,force,күч
+study.science_lab,gravity,тартылуу күчү
+study.science_lab,electricity,электр
+study.science_lab,circuit,электр чынжыры
+study.science_lab,temperature,температура
+study.science_lab,measurement,өлчөө
+study.science_lab,scale,шкала
+study.science_lab,result,натыйжа
+study.science_lab,hypothesis,гипотеза
+study.science_lab,observation,байкоо
+study.science_lab,liquid,суюктук
+study.science_lab,solid,катуу зат
+study.science_lab,gas,газ
+study.science_lab,oxygen,кычкылтек
+study.science_lab,cell,клетка
+study.science_lab,laboratory,лаборатория
+study.computing,program,программа
+study.computing,software,программалык камсыздоо
+study.computing,hardware,аппараттык камсыздоо
+study.computing,file,файл
+study.computing,folder,папка
+study.computing,password,сырсөз
+study.computing,internet,интернет
+study.computing,website,веб-сайт
+study.computing,email,электрондук почта
+study.computing,download,жүктөп алуу
+study.computing,upload,жүктөө
+study.computing,search,издөө
+study.computing,click,басуу
+study.computing,data,маалымат
+study.computing,code,код
+study.computing,application,тиркеме
+study.computing,network,тармак
+study.computing,virus,вирус
+study.computing,backup,камдык көчүрмө
+study.computing,update,жаңыртуу
+study.computing,account,эсеп
+study.computing,link,шилтеме
+study.computing,save,сактоо
+study.computing,delete,өчүрүү
+study.phone_comm,phone call,телефон чалуу
+study.phone_comm,message,билдирүү
+study.phone_comm,text message,кыска билдирүү
+study.phone_comm,contact,байланыш
+study.phone_comm,phone number,телефон номери
+study.phone_comm,signal,сигнал
+study.phone_comm,voicemail,үн почтасы
+study.phone_comm,video call,видео чалуу
+study.phone_comm,ring,шыңгыратуу
+study.phone_comm,answer the phone,телефонго жооп берүү
+study.phone_comm,hang up,трубканы коюу
+study.phone_comm,busy line,бош эмес линия
+study.phone_comm,wrong number,туура эмес номер
+study.phone_comm,speak slowly,жай сүйлөңүз
+study.phone_comm,repeat please,кайталаңыз
+study.phone_comm,call back,кайра чалуу
+study.phone_comm,leave a message,билдирүү калтыруу
+study.phone_comm,send,жөнөтүү
+study.phone_comm,receive,алуу
+study.phone_comm,attachment,тиркелген файл
+study.phone_comm,reply,жооп берүү
+study.phone_comm,forward,багыттоо
+study.phone_comm,notification,эскертме
+study.phone_comm,online,онлайн
+study.adverbs,always,ар дайым
+study.adverbs,never,эч качан
+study.adverbs,sometimes,кээде
+study.adverbs,often,көп учурда
+study.adverbs,usually,адатта
+study.adverbs,rarely,сейрек
+study.adverbs,now,азыр
+study.adverbs,soon,жакында
+study.adverbs,already,мурунтан
+study.adverbs,yet,азырынча
+study.adverbs,again,кайра
+study.adverbs,together,чогуу
+study.adverbs,quickly,тез
+study.adverbs,slowly,жай
+study.adverbs,carefully,кылдат
+study.adverbs,well,жакшы
+study.adverbs,very,абдан
+study.adverbs,too,өтө
+study.adverbs,almost,дээрлик
+study.adverbs,only,жалаң
+study.adverbs,here,бул жерде
+study.adverbs,there,ошол жерде
+study.adverbs,everywhere,бардык жерде
+study.adverbs,today,бүгүн
+study.adverbs,tomorrow,эртең
+study.adverbs,yesterday,кечээ
+study.prepositions,in,ичинде
+study.prepositions,on,үстүндө
+study.prepositions,under,астында
+study.prepositions,above,жогору жагында
+study.prepositions,between,ортосунда
+study.prepositions,behind,артында
+study.prepositions,in front of,алдында
+study.prepositions,next to,жанында
+study.prepositions,near,жакын
+study.prepositions,inside,ичкери
+study.prepositions,outside,сыртында
+study.prepositions,with,менен
+study.prepositions,without,-сыз
+study.prepositions,from,-дан
+study.prepositions,to,-га
+study.prepositions,for,үчүн
+study.prepositions,about,жөнүндө
+study.prepositions,before,мурун
+study.prepositions,after,кийин
+study.prepositions,during,учурунда
+study.prepositions,until,чейин
+study.prepositions,across,аркылуу
+study.prepositions,through,ичинен өтүп
+study.prepositions,towards,карай
+study.prepositions,around,айланасында
+study.verbs_motion,go,баруу
+study.verbs_motion,come,келүү
+study.verbs_motion,walk,басуу
+study.verbs_motion,run,чуркоо
+study.verbs_motion,jump,секирүү
+study.verbs_motion,climb,көтөрүлүү
+study.verbs_motion,enter,кирүү
+study.verbs_motion,leave,чыгуу
+study.verbs_motion,arrive,жетүү
+study.verbs_motion,return,кайтуу
+study.verbs_motion,turn,бурулуу
+study.verbs_motion,stop,токтоо
+study.verbs_motion,follow,ээрчүү
+study.verbs_motion,go across,өтүү
+study.verbs_motion,fall,жыгылуу
+study.verbs_motion,rise,туруу
+study.verbs_motion,move,жылуу
+study.verbs_motion,travel,саякаттоо
+study.verbs_motion,fly,учуу
+study.verbs_motion,swim,сүзүү
+study.verbs_motion,ride,минүү
+study.verbs_motion,drive,айдоо
+study.verbs_motion,carry,көтөрүп жүрүү
+study.verbs_motion,push,түртүү
+study.verbs_motion,pull,тартуу
+study.verbs_mind,think,ойлонуу
+study.verbs_mind,know,билүү
+study.verbs_mind,understand,түшүнүү
+study.verbs_mind,remember,эстөө
+study.verbs_mind,forget,унутуу
+study.verbs_mind,believe,ишенүү
+study.verbs_mind,decide,чечим кабыл алуу
+study.verbs_mind,imagine,элестетүү
+study.verbs_mind,learn,үйрөнүү
+study.verbs_mind,wonder,таң калуу
+study.verbs_mind,guess,болжоо
+study.verbs_mind,doubt,шек саноо
+study.verbs_mind,hope,үмүттөнүү
+study.verbs_mind,want,каалоо
+study.verbs_mind,need,муктаж болуу
+study.verbs_mind,like,жактыруу
+study.verbs_mind,prefer,артык көрүү
+study.verbs_mind,choose,тандоо
+study.verbs_mind,agree,макул болуу
+study.verbs_mind,disagree,макул болбоо
+study.verbs_mind,focus,көңүл топтоо
+study.verbs_mind,notice,байкоо
+study.verbs_mind,realize,түшүнүп жетүү
+study.verbs_mind,consider,эске алуу
+study.business,company,компания
+study.business,manager,башкаруучу
+study.business,employee,кызматкер
+study.business,salary,айлык
+study.business,contract,келишим
+study.business,customer service,кардарларга кызмат көрсөтүү
+study.business,profit,пайда
+study.business,price list,баа тизмеси
+study.business,invoice,эсеп-фактура
+study.business,meeting room,жыйын залы
+study.business,project,долбоор
+study.business,deadline,мөөнөт
+study.business,budget,бюджет
+study.business,client,кардар
+study.business,partner,өнөктөш
+study.business,market,рынок
+study.business,product,продукт
+study.business,service,кызмат
+study.business,report,отчет
+study.business,goal,максат
+study.business,team leader,команда башчысы
+study.business,interview,маек
+study.business,resume,резюме
+study.business,trade,соода
+study.documents,document,документ
+study.documents,form,анкета
+study.documents,signature,кол тамга
+study.documents,passport,паспорт
+study.documents,identity card,инсандык күбөлүк
+study.documents,certificate,сертификат
+study.documents,letter,кат
+study.documents,envelope,конверт
+study.documents,stamp,марка
+study.documents,copy,көчүрмө
+study.documents,original,түп нуска
+study.documents,application form,өтүнмө анкетасы
+study.documents,address,дарек
+study.documents,year of birth,туулган жылы
+study.documents,name,аты
+study.documents,page,бет
+study.documents,folder,папка
+study.documents,paper,кагаз
+study.documents,pen,калем
+study.documents,print,басып чыгаруу
+study.documents,scan,скандоо
+study.documents,fill in,толтуруу
+study.documents,sign,кол коюу
+study.documents,file,иш кагаздар
+study.media_news,news,жаңылыктар
+study.media_news,newspaper,гезит
+study.media_news,magazine,журнал
+study.media_news,radio,радио
+study.media_news,television channel,телеканал
+study.media_news,headline,аталыш
+study.media_news,article,макала
+study.media_news,report,репортаж
+study.media_news,journalist,журналист
+study.media_news,interview,маек
+study.media_news,documentary,даректүү тасма
+study.media_news,weather forecast,аба ырайы божомолу
+study.media_news,advertisement,жарнама
+study.media_news,source,булак
+study.media_news,fact,факт
+study.media_news,opinion,пикир
+study.media_news,channel,канал
+study.media_news,podcast,подкаст
+study.media_news,video,видео
+study.media_news,photo,сүрөт
+study.media_news,subscribe,жазылуу
+study.media_news,publish,жарыялоо
+study.media_news,read the news,жаңылыктарды окуу
+study.media_news,watch,көрүү
+study.media_news,broadcast,берүү
+study.language_learning,word,сөз
+study.language_learning,sentence,сүйлөм
+study.language_learning,letter,тамга
+study.language_learning,alphabet,алфавит
+study.language_learning,pronunciation,айтылыш
+study.language_learning,meaning,мааниси
+study.language_learning,translation,котормо
+study.language_learning,dictionary,сөздүк
+study.language_learning,vocabulary,лексика
+study.language_learning,conversation,сүйлөшүү
+study.language_learning,question,суроо
+study.language_learning,answer,жооп
+study.language_learning,example,мисал
+study.language_learning,mistake,ката
+study.language_learning,correct,оңдоо
+study.language_learning,practice,көнүгүү
+study.language_learning,lesson,сабак
+study.language_learning,accent,акцент
+study.language_learning,native speaker,эне тилдүү
+study.language_learning,fluent,эркин
+study.language_learning,beginner,баштоочу
+study.language_learning,advanced,жогорку деңгээл
+study.language_learning,memorize,жаттоо
+study.language_learning,review,кайталоо
+study.exams_study,exam,экзамен
+study.exams_study,test,тест
+study.exams_study,grade,баа
+study.exams_study,pass,өтүү
+study.exams_study,fail,өтпөй калуу
+study.exams_study,homework,үй тапшырмасы
+study.exams_study,notebook,дептер
+study.exams_study,textbook,окуу китеби
+study.exams_study,timetable,сабак расписаниеси
+study.exams_study,schedule,график
+study.exams_study,revision,кайталоо
+study.exams_study,score,упай
+study.exams_study,diploma,диплом
+study.exams_study,degree,даража
+study.exams_study,scholarship,стипендия
+study.exams_study,semester,семестр
+study.exams_study,lecture,лекция
+study.exams_study,library,китепкана
+study.exams_study,student,студент
+study.exams_study,university,университет
+study.exams_study,school,мектеп
+study.exams_study,research,изилдөө
+study.exams_study,knowledge,билим
+study.exams_study,concentrate,көңүл топтоо
+study.quantities,a lot,көп
+study.quantities,a little,аз
+study.quantities,many,бир нече
+study.quantities,few,аз санда
+study.quantities,some,кээ бир
+study.quantities,all,баары
+study.quantities,none,эч бири
+study.quantities,half,жарым
+study.quantities,quarter,чейрек
+study.quantities,double,эки эсе
+study.quantities,pair,жуп
+study.quantities,dozen,он эки даана
+study.quantities,hundred,жүз
+study.quantities,thousand,миң
+study.quantities,million,миллион
+study.quantities,kilogram,килограмм
+study.quantities,gram,грамм
+study.quantities,liter,литр
+study.quantities,meter,метр
+study.quantities,kilometer,километр
+study.quantities,centimeter,сантиметр
+study.quantities,piece,даана
+study.quantities,bunch,боо
+study.quantities,enough,жетиштүү
+study.quantities,more,көбүрөөк
+study.quantities,less,азыраак
+study.calendar,day,күн
+study.calendar,week,апта
+study.calendar,month,ай
+study.calendar,year,жыл
+study.calendar,Monday,дүйшөмбү
+study.calendar,Tuesday,шейшемби
+study.calendar,Wednesday,шаршемби
+study.calendar,Thursday,бейшемби
+study.calendar,Friday,жума
+study.calendar,Saturday,ишемби
+study.calendar,Sunday,жекшемби
+study.calendar,weekend,дем алыш күндөрү
+study.calendar,January,январь
+study.calendar,February,февраль
+study.calendar,March,март
+study.calendar,April,апрель
+study.calendar,May,май
+study.calendar,June,июнь
+study.calendar,July,июль
+study.calendar,August,август
+study.calendar,September,сентябрь
+study.calendar,October,октябрь
+study.calendar,November,ноябрь
+study.calendar,December,декабрь
+study.calendar,season,жыл мезгили
+study.calendar,spring,жаз
+study.calendar,summer,жай
+study.calendar,autumn,күз
+study.calendar,winter,кыш
+study.calendar,hour,саат
+study.calendar,minute,мүнөт
+study.calendar,second,секунда
+study.calendar,noon,чак түш
+study.calendar,midnight,түн ортосу
+study.calendar,calendar,календарь
+study.calendar,day of the month,айдын күнү
+study.calendar,holiday,майрам
+study.calendar,Ramadan,Рамазан
+study.calendar,Eid,Айт
+world.geography,mountain,тоо
+world.geography,hill,адыр
+world.geography,valley,өрөөн
+world.geography,river,дарыя
+world.geography,lake,көл
+world.geography,sea,деңиз
+world.geography,ocean,океан
+world.geography,island,арал
+world.geography,desert,чөл
+world.geography,forest,токой
+world.geography,plain,түздүк
+world.geography,plateau,плато
+world.geography,coast,жээк
+world.geography,beach,пляж
+world.geography,waterfall,шаркыратма
+world.geography,volcano,вулкан
+world.geography,cave,үңкүр
+world.geography,map,карта
+world.geography,continent,континент
+world.geography,north,түндүк
+world.geography,south,түштүк
+world.geography,east,чыгыш
+world.geography,west,батыш
+world.geography,globe,глобус
+world.water_sea,wave,толкун
+world.water_sea,tide,кабаруу
+world.water_sea,salt water,туздуу суу
+world.water_sea,fresh water,таза суу
+world.water_sea,spring,булак
+world.water_sea,well,кудук
+world.water_sea,pond,көлмө
+world.water_sea,stream,жылга
+world.water_sea,rain,жамгыр
+world.water_sea,flood,сел
+world.water_sea,dam,плотина
+world.water_sea,bay,булуң
+world.water_sea,harbor,порт
+world.water_sea,boat,кайык
+world.water_sea,ship,кеме
+world.water_sea,sail,желкен
+world.water_sea,anchor,якорь
+world.water_sea,lighthouse,маяк
+world.water_sea,shell,моллюск кабыгы
+world.water_sea,coral,коралл
+world.water_sea,sand,кум
+world.water_sea,deep,терең
+world.water_sea,shallow,тайыз
+world.water_sea,drop,тамчы
+world.countries,country,өлкө
+world.countries,capital,борбор шаар
+world.countries,flag,туу
+world.countries,border,чек ара
+world.countries,citizen,жаран
+world.countries,nationality,улут
+world.countries,Saudi Arabia,Сауд Арабиясы
+world.countries,Egypt,Египет
+world.countries,Jordan,Иордания
+world.countries,Syria,Сирия
+world.countries,Iraq,Ирак
+world.countries,Turkey,Түркия
+world.countries,Iran,Иран
+world.countries,India,Индия
+world.countries,Pakistan,Пакистан
+world.countries,Bangladesh,Бангладеш
+world.countries,China,Кытай
+world.countries,Japan,Япония
+world.countries,Indonesia,Индонезия
+world.countries,Malaysia,Малайзия
+world.countries,Russia,Россия
+world.countries,Germany,Германия
+world.countries,France,Франция
+world.countries,Spain,Испания
+world.countries,Italy,Италия
+world.countries,United Kingdom,Улуу Британия
+world.countries,United States,Америка Кошмо Штаттары
+world.countries,Canada,Канада
+world.countries,Brazil,Бразилия
+world.countries,Nigeria,Нигерия
+world.countries,Morocco,Марокко
+world.countries,Australia,Австралия
+world.plants_trees,tree,дарак
+world.plants_trees,flower,гүл
+world.plants_trees,rose,роза
+world.plants_trees,grass,чөп
+world.plants_trees,leaf,жалбырак
+world.plants_trees,branch,бутак
+world.plants_trees,root,тамыр
+world.plants_trees,seed,урук
+world.plants_trees,trunk,дарактын тулку
+world.plants_trees,bush,бадал
+world.plants_trees,palm tree,пальма
+world.plants_trees,olive tree,зайтун дарагы
+world.plants_trees,oak,эмен
+world.plants_trees,pine,карагай
+world.plants_trees,bamboo,бамбук
+world.plants_trees,cactus,кактус
+world.plants_trees,moss,мох
+world.plants_trees,petal,желекче
+world.plants_trees,fruit tree,мөмө дарагы
+world.plants_trees,mango tree,манго дарагы
+world.plants_trees,banana tree,банан дарагы
+world.plants_trees,bloom,гүлдөө
+world.plants_trees,grow,өсүү
+world.plants_trees,plant,отургузуу
+world.farm,farm,чарба
+world.farm,farmer,дыйкан
+world.farm,field,талаа
+world.farm,crop,түшүм
+world.farm,harvest,жыйноо
+world.farm,plow,соко
+world.farm,tractor,трактор
+world.farm,barn,мал короо
+world.farm,irrigation,сугат
+world.farm,wheat,буудай
+world.farm,rice,күрүч
+world.farm,corn,жүгөрү
+world.farm,barley,арпа
+world.farm,orchard,мөмө бак
+world.farm,greenhouse,жылуучул
+world.farm,fertilizer,жер семирткич
+world.farm,soil,топурак
+world.farm,scarecrow,коркутгуч
+world.farm,well water,кудук суусу
+world.farm,hay,кургак чөп
+world.farm,sheep,кой
+world.farm,cow,уй
+world.farm,goat,эчки
+world.farm,chicken,тоок
+world.space,sun,күн
+world.space,moon,ай
+world.space,star,жылдыз
+world.space,planet,планета
+world.space,earth,Жер
+world.space,Mars,Марс
+world.space,Jupiter,Юпитер
+world.space,Saturn,Сатурн
+world.space,galaxy,галактика
+world.space,sky,асман
+world.space,cloud,булут
+world.space,comet,комета
+world.space,rocket,ракета
+world.space,astronaut,астронавт
+world.space,telescope,телескоп
+world.space,orbit,орбита
+world.space,eclipse,тутулуу
+world.space,universe,аалам
+world.space,satellite,спутник
+world.space,space,космос
+world.space,light year,жарык жылы
+world.space,crescent moon,жаңы ай
+world.space,full moon,толук ай
+world.space,night sky,түнкү асман
+world.environment,nature,жаратылыш
+world.environment,environment,айлана-чөйрө
+world.environment,pollution,булгануу
+world.environment,recycling,кайра иштетүү
+world.environment,waste,калдык
+world.environment,climate,климат
+world.environment,energy saving,энергия үнөмдөө
+world.environment,solar energy,күн энергиясы
+world.environment,wind energy,шамал энергиясы
+world.environment,clean air,таза аба
+world.environment,drought,кургакчылык
+world.environment,earthquake,жер титирөө
+world.environment,storm,бороон
+world.environment,protect,коргоо
+world.environment,save water,суу үнөмдөө
+world.environment,plastic,пластик
+world.environment,trash can,таштанды челеги
+world.environment,reuse,кайра колдонуу
+world.environment,green,жашыл
+world.environment,wildlife,жапайы жаратылыш
+world.environment,natural resources,жаратылыш ресурстары
+world.environment,planet earth,Жер планетасы
+world.environment,temperature rise,температуранын көтөрүлүшү
+world.environment,garbage,таштанды
+world.buildings_places,house,үй
+world.buildings_places,apartment,батир
+world.buildings_places,building,имарат
+world.buildings_places,school,мектеп
+world.buildings_places,hospital,оорукана
+world.buildings_places,mosque,мечит
+world.buildings_places,library,китепкана
+world.buildings_places,bank,банк
+world.buildings_places,post office,почта
+world.buildings_places,police station,полиция бөлүмү
+world.buildings_places,fire station,өрт өчүрүү бөлүмү
+world.buildings_places,market place,базар
+world.buildings_places,park,парк
+world.buildings_places,museum,музей
+world.buildings_places,stadium,стадион
+world.buildings_places,factory,завод
+world.buildings_places,bakery,нан бышыруучу жай
+world.buildings_places,pharmacy,дарыкана
+world.buildings_places,university,университет
+world.buildings_places,bridge,көпүрө
+world.buildings_places,tower,мунара
+world.buildings_places,castle,сепил
+world.buildings_places,village,кыштак
+world.buildings_places,city,шаар
+world.buildings_places,street,көчө
+world.vehicles,car,унаа
+world.vehicles,bus,автобус
+world.vehicles,train,поезд
+world.vehicles,airplane,учак
+world.vehicles,bicycle,велосипед
+world.vehicles,motorcycle,мотоцикл
+world.vehicles,truck,жүк ташуучу унаа
+world.vehicles,taxi,такси
+world.vehicles,tram,трамвай
+world.vehicles,metro,метро
+world.vehicles,helicopter,тик учак
+world.vehicles,ambulance car,тез жардам унаасы
+world.vehicles,tractor,трактор
+world.vehicles,scooter,самокат
+world.vehicles,rickshaw,рикша
+world.vehicles,wheel,дөңгөлөк
+world.vehicles,engine,кыймылдаткыч
+world.vehicles,fuel,күйүүчү май
+world.vehicles,tire,шина
+world.vehicles,steering wheel,руль
+world.vehicles,seat belt,коопсуздук куру
+world.vehicles,brake,тормоз
+world.vehicles,horn,сигнал
+world.vehicles,license plate,номер белгиси
+world.airport,airport,аэропорт
+world.airport,flight,рейс
+world.airport,ticket,билет
+world.airport,boarding pass,отургузуу талону
+world.airport,luggage,багаж
+world.airport,suitcase,чемодан
+world.airport,passport control,паспорт көзөмөлү
+world.airport,customs,бажы
+world.airport,gate,чыгуу
+world.airport,runway,учуу тилкеси
+world.airport,pilot,учкуч
+world.airport,passenger,жүргүнчү
+world.airport,departure,жөнөө
+world.airport,arrival,келүү
+world.airport,delay,кечигүү
+world.airport,check-in,катталуу
+world.airport,window seat,терезе жанындагы орун
+world.airport,security check,коопсуздук текшерүүсү
+world.airport,visa,виза
+world.airport,baggage claim,багаж алуу
+world.airport,take off,көтөрүлүү
+world.airport,land,конуу
+world.airport,round trip,барып-келүү билети
+world.airport,terminal,терминал
+world.hotel_tourism,hotel,мейманкана
+world.hotel_tourism,room,бөлмө
+world.hotel_tourism,reception,ресепшн
+world.hotel_tourism,reservation,брондоо
+world.hotel_tourism,key card,ачкыч карта
+world.hotel_tourism,breakfast included,эртең мененки тамак кошулган
+world.hotel_tourism,tourist,турист
+world.hotel_tourism,guide,гид
+world.hotel_tourism,tour,тур
+world.hotel_tourism,souvenir,эстелик
+world.hotel_tourism,postcard,ачык кат
+world.hotel_tourism,sightseeing,кооз жерлерди кыдыруу
+world.hotel_tourism,camera,фотоаппарат
+world.hotel_tourism,map,карта
+world.hotel_tourism,vacation,эс алуу
+world.hotel_tourism,check out,бөлмөдөн чыгуу
+world.hotel_tourism,room for one,бир кишилик бөлмө
+world.hotel_tourism,double room,эки кишилик бөлмө
+world.hotel_tourism,towel service,сүлгү кызматы
+world.hotel_tourism,elevator,лифт
+world.hotel_tourism,view,көрүнүш
+world.hotel_tourism,ancient site,байыркы жай
+world.hotel_tourism,travel bag,жол сумкасы
+world.sports_fitness,exercise,көнүгүү
+world.sports_fitness,run,чуркоо
+world.sports_fitness,walk,сейилдөө
+world.sports_fitness,stretch,керилүү
+world.sports_fitness,push-up,отжимание
+world.sports_fitness,sit-up,пресс көнүгүүсү
+world.sports_fitness,yoga,йога
+world.sports_fitness,gym,спорт залы
+world.sports_fitness,coach,машыктыруучу
+world.sports_fitness,team sport,командалык спорт
+world.sports_fitness,match,беттеш
+world.sports_fitness,goal,гол
+world.sports_fitness,referee,калыс
+world.sports_fitness,winner,жеңүүчү
+world.sports_fitness,loser,утулган
+world.sports_fitness,medal,медаль
+world.sports_fitness,tennis,теннис
+world.sports_fitness,basketball,баскетбол
+world.sports_fitness,volleyball,волейбол
+world.sports_fitness,wrestling,күрөш
+world.sports_fitness,archery,жаа атуу
+world.sports_fitness,jogging,жеңил чуркоо
+world.sports_fitness,sweat,тер
+world.sports_fitness,warm up,жылыныш
+world.sports_fitness,fit,формада
+world.professions,doctor,дарыгер
+world.professions,teacher,мугалим
+world.professions,engineer,инженер
+world.professions,farmer,дыйкан
+world.professions,driver,айдоочу
+world.professions,pilot,учкуч
+world.professions,nurse,медайым
+world.professions,lawyer,адвокат
+world.professions,judge,сот
+world.professions,police officer,полиция кызматкери
+world.professions,firefighter,өрт өчүрүүчү
+world.professions,baker,наабайчы
+world.professions,tailor,тигүүчү
+world.professions,carpenter,жыгач уста
+world.professions,plumber,сантехник
+world.professions,electrician,электрик
+world.professions,mechanic,механик
+world.professions,cook,ашпозчу
+world.professions,shopkeeper,дүкөнчү
+world.professions,accountant,эсепчи
+world.professions,programmer,программист
+world.professions,writer,жазуучу
+world.professions,artist,сүрөтчү
+world.professions,scientist,окумуштуу
+world.professions,pharmacist,фармацевт
+world.workplace_tools,computer desk,компьютер столу
+world.workplace_tools,stapler,степлер
+world.workplace_tools,scissors,кайчы
+world.workplace_tools,ruler,сызгыч
+world.workplace_tools,pencil,карандаш
+world.workplace_tools,eraser,өчүргүч
+world.workplace_tools,marker,маркер
+world.workplace_tools,notepad,блокнот
+world.workplace_tools,calculator,калькулятор
+world.workplace_tools,whiteboard,ак доска
+world.workplace_tools,projector,проектор
+world.workplace_tools,photocopier,көчүрмө аппараты
+world.workplace_tools,paper clip,кыстыргыч
+world.workplace_tools,helmet,каска
+world.workplace_tools,gloves,кол кап
+world.workplace_tools,safety glasses,коргоочу көз айнек
+world.workplace_tools,uniform,форма
+world.workplace_tools,badge,бейджик
+world.workplace_tools,forklift,жүк көтөргүч
+world.workplace_tools,crane,кран
+world.workplace_tools,bulldozer,бульдозер
+world.workplace_tools,wheelbarrow,кол араба
+world.workplace_tools,workbench,иш столу
+world.safety,danger,коркунуч
+world.safety,safe,коопсуз
+world.safety,careful,этият болуңуз
+world.safety,fire,өрт
+world.safety,fire extinguisher,өрт өчүргүч
+world.safety,emergency exit,авариялык чыгуу
+world.safety,help,жардам
+world.safety,police,полиция
+world.safety,warning,эскертүү
+world.safety,alarm,сигнализация
+world.safety,first aid kit,алгачкы жардам кутусу
+world.safety,seat belt safety,коопсуздук куру
+world.safety,helmet safety,коргоочу каска
+world.safety,crosswalk,жөөлөр өтмөгү
+world.safety,traffic light,светофор
+world.safety,red light,кызыл жарык
+world.safety,green light,жашыл жарык
+world.safety,speed limit,ылдамдык чектөөсү
+world.safety,accident,кырсык
+world.safety,lost,адашкан
+world.safety,slippery,тайгак
+world.safety,do not touch,тийбеңиз
+world.safety,no entry,кирүүгө тыюу салынат
+world.safety,careful driving,этият айдаңыз
+world.directions,left,сол
+world.directions,right,оң
+world.directions,straight,түз
+world.directions,up,өйдө
+world.directions,down,ылдый
+world.directions,here,так ушул жерде
+world.directions,there,так ошол жерде
+world.directions,far,алыс
+world.directions,near,жакын
+world.directions,corner,бурч
+world.directions,intersection,кесилиш
+world.directions,turn left,солго бурулуу
+world.directions,turn right,оңго бурулуу
+world.directions,go straight,түз бар
+world.directions,opposite,тескери жагында
+world.directions,beside,жанында
+world.directions,middle,ортосунда
+world.directions,where is,кайда
+world.directions,distance,аралык
+world.directions,address,дарек
+world.directions,road sign,жол белгиси
+world.directions,map reading,картаны окуу
+world.directions,lost way,жолдон адашуу
+world.directions,route,маршрут
+world.shapes_sizes,round,тегерек
+world.shapes_sizes,square shape,төрт бурчтуу
+world.shapes_sizes,triangle shape,үч бурчтуу
+world.shapes_sizes,oval,сүйрү
+world.shapes_sizes,star shape,жылдыз формасы
+world.shapes_sizes,straight line,түз сызык
+world.shapes_sizes,curve,ийри сызык
+world.shapes_sizes,big,чоң
+world.shapes_sizes,small,кичине
+world.shapes_sizes,huge,зор
+world.shapes_sizes,tiny,майда
+world.shapes_sizes,wide,кенен
+world.shapes_sizes,narrow,тар
+world.shapes_sizes,long,узун
+world.shapes_sizes,thick,жоон
+world.shapes_sizes,thin layer,ичке катмар
+world.shapes_sizes,flat,жалпак
+world.shapes_sizes,deep hole,терең чуңкур
+world.shapes_sizes,pattern,оймо
+world.shapes_sizes,striped,тилкелүү
+world.shapes_sizes,dotted,чекиттүү
+world.shapes_sizes,size,өлчөм
+world.shapes_sizes,shape,форма
+world.shapes_sizes,corner point,бурчтук чекит
+world.materials,wood,жыгач
+world.materials,metal,металл
+world.materials,iron metal,темир
+world.materials,steel,болот
+world.materials,gold,алтын
+world.materials,silver,күмүш
+world.materials,copper,жез
+world.materials,aluminum,алюминий
+world.materials,glass material,айнек
+world.materials,plastic material,пластмасса
+world.materials,rubber,резина
+world.materials,leather,булгаары
+world.materials,cotton fabric,пахта
+world.materials,wool,жүн
+world.materials,silk,жибек
+world.materials,paper material,кагаз
+world.materials,cardboard,картон
+world.materials,stone,таш
+world.materials,brick,кыш
+world.materials,cement,цемент
+world.materials,clay,чопо
+world.materials,concrete,бетон
+world.materials,marble,мрамор
+world.materials,ceramic,керамика
+world.wild_animals,lion,арстан
+world.wild_animals,tiger,жолборс
+world.wild_animals,elephant,пил
+world.wild_animals,bear,аюу
+world.wild_animals,wolf,карышкыр
+world.wild_animals,fox,түлкү
+world.wild_animals,deer,бугу
+world.wild_animals,monkey,маймыл
+world.wild_animals,giraffe,жирафа
+world.wild_animals,zebra,зебра
+world.wild_animals,camel,төө
+world.wild_animals,leopard,илбирс
+world.wild_animals,rhinoceros,носорог
+world.wild_animals,hippopotamus,бегемот
+world.wild_animals,crocodile,крокодил
+world.wild_animals,snake,жылан
+world.wild_animals,turtle,ташбака
+world.wild_animals,rabbit,коён
+world.wild_animals,squirrel,тийин
+world.wild_animals,jackal,шагал
+world.wild_animals,kangaroo,кенгуру
+world.wild_animals,panda,панда
+world.wild_animals,gazelle,жейрен
+world.farm_pets,cat,мышык
+world.farm_pets,dog,ит
+world.farm_pets,horse,ат
+world.farm_pets,donkey,эшек
+world.farm_pets,cow farm,уй
+world.farm_pets,buffalo,буйвол
+world.farm_pets,goat farm,эчки
+world.farm_pets,sheep farm,кой
+world.farm_pets,rooster,короз
+world.farm_pets,duck,өрдөк
+world.farm_pets,goose,каз
+world.farm_pets,pigeon,көгүчкөн
+world.farm_pets,parrot,тоту куш
+world.farm_pets,fish pet,аквариум балыгы
+world.farm_pets,hamster,хомяк
+world.farm_pets,kitten,мышык баласы
+world.farm_pets,puppy,күчүк
+world.farm_pets,calf,музоо
+world.farm_pets,lamb animal,козу
+world.farm_pets,pet food,үй жаныбарларынын тамагы
+world.farm_pets,pet,үй жаныбары
+world.farm_pets,cage,тор
+world.farm_pets,leash,боо
+world.birds_insects,bird,куш
+world.birds_insects,eagle,бүркүт
+world.birds_insects,owl,үкү
+world.birds_insects,sparrow,таранчы
+world.birds_insects,crow,карга
+world.birds_insects,falcon,шумкар
+world.birds_insects,peacock,павлин
+world.birds_insects,swan,ак куу
+world.birds_insects,ostrich,страус
+world.birds_insects,penguin,пингвин
+world.birds_insects,bee,аары
+world.birds_insects,butterfly,көпөлөк
+world.birds_insects,ant,кумурска
+world.birds_insects,fly,чымын
+world.birds_insects,mosquito,чиркей
+world.birds_insects,spider,жөргөмүш
+world.birds_insects,beetle,коңуз
+world.birds_insects,grasshopper,чегиртке
+world.birds_insects,dragonfly,ийнелик
+world.birds_insects,ladybug,кызыл коңуз
+world.birds_insects,wing,канат
+world.birds_insects,nest,уя
+world.birds_insects,feather,куш жүнү
+world.birds_insects,beehive,аары уясы
+world.sea_life,fish,балык
+world.sea_life,whale,кит
+world.sea_life,dolphin,дельфин
+world.sea_life,shark,акула
+world.sea_life,octopus,осьминог
+world.sea_life,jellyfish,медуза
+world.sea_life,starfish,деңиз жылдызы
+world.sea_life,seahorse,деңиз аты
+world.sea_life,crab animal,краб
+world.sea_life,lobster,омар
+world.sea_life,seal,тюлень
+world.sea_life,turtle sea,деңиз ташбакасы
+world.sea_life,clam,мидия
+world.sea_life,seaweed,балыр
+world.sea_life,fin,канатча
+world.sea_life,scales,кабырчык
+world.sea_life,gills,желби
+world.sea_life,school of fish,балыктар тобу
+life.body_health,skin,тери
+life.body_health,lip,эрин
+life.body_health,forehead,маңдай
+life.body_health,eyebrow,каш
+life.body_health,eyelash,кирпик
+life.body_health,palm,алакан
+life.body_health,fist,муштум
+life.body_health,thumb,баш бармак
+life.body_health,nail,тырмак
+life.body_health,wrist,билек
+life.body_health,ankle,
+life.body_health,toe,буттун манжасы
+life.body_health,waist,бел
+life.body_health,throat,тамак
+life.body_health,lung,өпкө
+life.body_health,kidney,бөйрөк
+life.body_health,spine,омуртка
+life.body_health,vein,кан тамыр
+life.body_health,tear,жаш
+life.body_health,voice,үн
+life.relationships,man,эркек
+life.relationships,woman,аял
+life.relationships,boy,уул бала
+life.relationships,girl,кыз бала
+life.relationships,baby,ымыркай
+life.relationships,child,бала
+life.relationships,adult,чоң адам
+life.relationships,elder,улгайган адам
+life.relationships,people,эл
+life.relationships,person,адам
+life.relationships,family,үй-бүлө
+life.relationships,parents,ата-эне
+life.relationships,brother-in-law,жезде
+life.relationships,orphan,жетим
+life.relationships,widow,жесир
+life.relationships,leader,лидер
+life.relationships,member,мүчө
+life.relationships,group,топ
+life.relationships,crowd,элдин көптүгү
+life.relationships,pair of friends,эки дос
+study.verbs_daily,give,берүү
+study.verbs_daily,take,алуу
+study.verbs_daily,make,жасоо
+study.verbs_daily,say,айтуу
+study.verbs_daily,tell,баяндоо
+study.verbs_daily,sit,отуруу
+study.verbs_daily,stand,туруу
+study.verbs_daily,live,жашоо
+study.verbs_daily,find,табуу
+study.verbs_daily,lose,жоготуу
+study.verbs_daily,keep,сактоо
+study.verbs_daily,bring,алып келүү
+study.verbs_daily,show,көрсөтүү
+study.verbs_daily,call,чакыруу
+study.verbs_daily,try,аракет кылуу
+study.verbs_daily,use,колдонуу
+study.verbs_daily,change,өзгөртүү
+study.verbs_daily,build,куруу
+study.verbs_daily,break,сындыруу
+study.verbs_daily,fix,оңдоо
+study.verbs_daily,cut,кесүү
+study.verbs_daily,wash,жуу
+study.verbs_daily,cook meal,тамак бышыруу
+study.verbs_daily,eat,
+study.verbs_daily,drink,ичүү
+study.verbs_daily,sleep,уктоо
+study.verbs_daily,wake up,ойгонуу
+study.verbs_daily,wear,кийүү
+study.verbs_daily,open,ачуу
+study.verbs_daily,close,жабуу
+study.verbs_daily,buy,сатып алуу
+study.verbs_daily,pay for,акча төлөө
+study.verbs_daily,meet,жолугушуу
+study.verbs_daily,visit,барып көрүү
+study.verbs_daily,invite,конокко чакыруу
+study.verbs_daily,thank,рахмат айтуу
+study.verbs_daily,love,сүйүү
+study.verbs_daily,smile,жылмаюу
+study.verbs_daily,cry,ыйлоо
+study.verbs_daily,shout,кыйкыруу
+study.verbs_daily,whisper,шыбыроо
+study.verbs_daily,teach,окутуу
+study.verbs_daily,count,саноо
+study.verbs_daily,draw,сүрөт тартуу
+study.verbs_daily,sweep,шыпыруу
+study.verbs_daily,pray,намаз окуу
+study.verbs_daily,rest,эс алуу
+study.verbs_daily,born,төрөлүү
+study.verbs_daily,grow up,чоңоюу
+study.verbs_daily,die,өлүү
+life.produce,grape,жүзүм
+life.produce,apple,алма
+life.produce,banana,банан
+life.produce,mango,манго
+life.produce,watermelon,дарбыз
+life.produce,melon,коон
+life.produce,pear,алмурут
+life.produce,peach,шабдаалы
+life.produce,plum,алча
+life.produce,fig,анжир
+life.produce,pomegranate,анар
+life.produce,strawberry,кулпунай
+life.produce,guava,гуава
+life.produce,papaya,папайя
+life.produce,tomato,помидор
+life.produce,potato,картошка
+life.produce,eggplant,баклажан
+life.produce,cauliflower,гүлкарам
+life.produce,cabbage,капуста
+life.produce,peas,буурчак
+life.produce,beans,фасоль
+life.produce,okra,бамия
+life.produce,radish,шалгам
+life.produce,beetroot,кызылча
+life.produce,pumpkin,ашкабак
+life.produce,lettuce,салат
+life.produce,coriander,кинза
+life.produce,parsley,петрушка
+life.produce,mint,жалбыз
+life.produce,green chili,жашыл ачуу калемпир
+life.spices_grains,oil,май
+life.spices_grains,salt,туз
+life.spices_grains,black pepper,кара мурч
+life.spices_grains,cumin,зире
+life.spices_grains,turmeric,куркума
+life.spices_grains,cinnamon,корица
+life.spices_grains,cardamom,кардамон
+life.spices_grains,clove,гвоздика
+life.spices_grains,vinegar,уксус
+life.spices_grains,lentils,жасмык
+life.spices_grains,chickpeas,нухут
+life.spices_grains,oats,сулу
+life.spices_grains,semolina,манка
+life.spices_grains,yeast,ачыткы
+life.spices_grains,baking powder,бышыруу порошогу
+life.spices_grains,sesame,кунжут
+life.spices_grains,saffron spice,шафран
+life.spices_grains,ginger root,занжабил
+life.spices_grains,garlic clove,сарымсактын тиши
+life.spices_grains,cooking oil,өсүмдүк майы
+life.clothing,shirt,көйнөк
+life.clothing,trousers,шым
+life.clothing,dress,платье
+life.clothing,skirt,юбка
+life.clothing,coat,пальто
+life.clothing,sweater,свитер
+life.clothing,belt,кур
+life.clothing,socks,байпак
+life.clothing,shoes,бут кийим
+life.clothing,sandals,сандал
+life.clothing,boots,өтүк
+life.clothing,pocket,чөнтөк
+life.clothing,button,топчу
+life.clothing,zipper,сыдырма
+life.clothing,sleeve,жеңи
+life.clothing,collar,жака
+life.clothing,pajamas,пижама
+life.clothing,traditional dress,улуттук кийим
+life.clothing,headscarf,жоолук
+life.clothing,turban,чалма
+life.clothing,cap,калпак
+life.clothing,raincoat,жамгырдан коргоочу плащ
+life.clothing,gloves clothing,кол кап
+life.clothing,umbrella,кол чатыр
+life.clothing,uniform clothing,мектеп формасы
+home.furniture,sofa bed,диван-керебет
+home.furniture,bunk bed,эки кабаттуу керебет
+home.furniture,dressing table,жасалгалоочу стол
+home.furniture,wall shelf,дубал текчеси
+home.furniture,office chair,кеңсе отургучу
+home.furniture,folding chair,бүктөлмө отургуч
+home.furniture,chest,сандык
+home.furniture,screen divider,ширма
+home.house_rooms,dining room,тамактануу бөлмөсү
+home.house_rooms,children's room,балдар бөлмөсү
+home.house_rooms,prayer room,намаз бөлмөсү
+home.house_rooms,terrace,терраса
+home.house_rooms,porch,веранда
+home.house_rooms,courtyard,ички короо
+home.house_rooms,pantry,азык-түлүк кампасы
+home.house_rooms,stairs,тепкичтер
+home.house_rooms,chimney,мор
+home.house_rooms,fence,тосмо
+home.tools_repair,paint,боёк
+home.tools_repair,paint roller,боёк валик
+home.tools_repair,wire,зым
+home.tools_repair,pipe,түтүк
+home.tools_repair,tap,кран
+home.tools_repair,leak,агып чыгуу
+home.tools_repair,crack,жарака
+home.tools_repair,hole,тешик
+home.tools_repair,tool,шайман
+home.tools_repair,measure,өлчөө
+home.tools_repair,tighten,бекитүү
+home.tools_repair,loosen,бошотуу
+home.tools_repair,paint wall,дубалды боёо
+home.electronics,earphones,кулакчын
+home.electronics,microphone,микрофон
+home.electronics,webcam,веб-камера
+home.electronics,hard drive,катуу диск
+home.electronics,wifi,вай-фай
+home.electronics,bluetooth,блютуз
+home.electronics,touch screen,сенсордук экран
+home.electronics,fan,желдеткич
+home.electronics,air conditioner,кондиционер
+home.electronics,heater,жылыткыч
+home.electronics,refrigerator,муздаткыч
+home.electronics,microwave,микротолкун меш
+home.electronics,vacuum cleaner,чаң соргуч
+home.electronics,water heater,суу жылыткыч
+home.electronics,electric kettle,электр чайнек
+home.electronics,remote battery,пульттун батареясы
+home.electronics,power cut,электр өчүү
+home.electronics,turn on,күйгүзүү
+home.electronics,turn off,өчүрүү
+home.electronics,charge,кубаттоо
+home.electronics,plug in,розеткага туташтыруу
+life.drinks,cup of tea,бир чыны чай
+life.drinks,cup of water,бир стакан суу
+life.drinks,glass,стакан
+life.drinks,bottle,бөтөлкө
+life.drinks,jug,кумган
+life.drinks,straw,түтүкчө
+life.drinks,sugar in tea,чайга кант
+life.drinks,black tea,кара чай
+life.drinks,spiced tea,татымалдуу чай
+life.drinks,sweet drink,таттуу суусундук
+life.drinks,sip,жутум ичүү
+life.drinks,quench thirst,суусунду кандыруу
+life.drinks,pour water,суу куюу
+life.drinks,boiled water,кайнатылган суу
+life.dairy_bakery,paneer,паниир
+life.dairy_bakery,naan,тандыр нан
+life.dairy_bakery,roti,жука нан
+life.dairy_bakery,paratha,катмарлуу нан
+life.dairy_bakery,sandwich,бутерброд
+life.dairy_bakery,pizza,пицца
+life.dairy_bakery,cereal,жарма
+life.dairy_bakery,omelette,омлет
+life.dairy_bakery,boiled egg,бышырылган жумуртка
+life.dairy_bakery,fried egg,куурулган жумуртка
+life.dairy_bakery,whipped cream,көбүк каймак
+life.dairy_bakery,loaf,бүтүн нан
+life.dairy_bakery,crumb,нан күкүмү
+life.dairy_bakery,crust,нан кабыгы
+life.meat_fish,rice and chicken,тоок кошулган күрүч
+life.meat_fish,fish curry,соус менен балык
+life.meat_fish,chicken breast,тоок көкүрөгү
+life.meat_fish,goat meat,эчки эти
+life.meat_fish,sausage,колбаса
+life.meat_fish,fresh meat,жаңы эт
+life.meat_fish,fishing net,балык уулоочу тор
+life.meat_fish,fishbone,балык сөөгү
+life.meat_fish,egg,жумуртка
+life.restaurant,waitress,официантка
+life.restaurant,buffet,шведдик стол
+life.restaurant,fast food,тез тамак
+life.restaurant,café,кафе
+life.restaurant,canteen,ашкана
+life.restaurant,sweet dish,таттуу тамак
+life.restaurant,spicy food,ачуу тамак
+life.restaurant,not spicy,ачуу эмес
+life.restaurant,water please,суу берсеңиз
+life.restaurant,the bill please,эсеп берсеңиз
+life.restaurant,enjoy your meal,ашыңыз таттуу болсун
+life.restaurant,I am vegetarian,мен вегетарианмын
+life.restaurant,salt shaker,туздук
+life.restaurant,tray,поднос
+life.personal_care,shaving,сакал алуу
+life.personal_care,brushing teeth,тиш тазалоо
+life.personal_care,washing hair,чач жуу
+life.personal_care,trimming nails,тырмак кыркуу
+life.personal_care,combing hair,чачты тарап коюу
+life.personal_care,ablution,даарат алуу
+life.personal_care,bathroom mirror,жуунуучу бөлмөнүн күзгүсү
+life.personal_care,bath towel,жуунуу сүлгүсү
+life.personal_care,hair dryer,чач кургаткыч
+life.personal_care,cream,крем
+life.personal_care,henna,хна
+life.personal_care,kohl,сурьма
+life.personal_care,oil massage,май менен массаж
+life.medical,sick,оорулуу
+life.medical,sore throat,тамак оору
+life.medical,runny nose,мурундан суу агуу
+life.medical,sneeze,чүчкүрүү
+life.medical,dizzy,баш айлануу
+life.medical,vomit,кусуу
+life.medical,diarrhea,ич өтүү
+life.medical,rash,бөртмө
+life.medical,swelling,шишик
+life.medical,X-ray,рентген
+life.medical,vaccination,эмдөө
+life.medical,eye drops,көз тамчылары
+life.medical,cough syrup,жөтөл сиропу
+life.medical,painkiller,оору басаңдатуучу
+life.medical,ointment,май дары
+life.medical,wheelchair,майып арабасы
+life.medical,crutches,балдак
+life.medical,health,ден соолук
+life.medical,rest,эс алуу
+life.shopping,bargain,саудалашуу
+life.shopping,sale,арзандатылган сатуу
+life.shopping,brand,бренд
+life.shopping,label,этикетка
+life.shopping,fresh,жаңы
+life.shopping,packet,таңгак
+life.shopping,weigh,таразага тартуу
+life.shopping,scale shop,дүкөн тарозусу
+life.shopping,try on,кийип көрүү
+life.shopping,fitting room,кийинүү бөлмөсү
+life.shopping,return,кайтаруу
+life.shopping,refund,акчаны кайтаруу
+life.shopping,online shopping,онлайн соода
+life.shopping,delivery,жеткирүү
+life.shopping,order online,онлайн заказ берүү
+life.shopping,shopping mall,соода борбору
+life.shopping,grocery store,азык-түлүк дүкөнү
+life.hobbies,reading books,китептерди окуу
+life.hobbies,painting pictures,сүрөт чийүү
+life.hobbies,taking photos,сүрөткө түшүрүү
+life.hobbies,growing plants,өсүмдүк өстүрүү
+life.hobbies,bird watching,куштарды байкоо
+life.hobbies,walking in the park,паркта сейилдөө
+life.hobbies,board game,үстөл оюну
+life.hobbies,carrom,карром
+life.hobbies,ludo,лудо
+life.hobbies,jigsaw,пазл
+life.hobbies,embroidery,саймалоо
+life.hobbies,pottery,карапа жасоо
+life.hobbies,woodwork,жыгач иши
+life.hobbies,storytelling,жомок айтуу
+life.hobbies,learning languages,тил үйрөнүү
+life.hobbies,memorizing,жаттоо
+life.hobbies,exploring,изилдөө

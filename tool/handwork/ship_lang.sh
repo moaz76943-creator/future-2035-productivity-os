@@ -10,7 +10,9 @@ R=$(cd "$(dirname "$0")/../.." && pwd); W=$R/tool/handwork
 cd $R
 if [ -z "$DRY" ]; then
   git checkout -q -- docs/ui_map.txt lib/l10n 2>/dev/null || true
-  git checkout -q claude-dev && git pull -q origin claude-dev && git checkout -q -b claude/hand-$C-$(date +%s)
+  git fetch -q origin claude-dev
+  # HEAD_BRANCH: reuse one session branch (reset to latest claude-dev after each squash-merge) instead of new branches
+  git checkout -q -B ${HEAD_BRANCH:-claude/hand-$C-$(date +%s)} origin/claude-dev
 fi
 OUT=$R/packs/hand/lang_$C.csv; [ -n "$DRY" ] && OUT=$(mktemp -d)/lang_$C.csv
 W=$W C=$C OUT=$OUT python3 - <<'PY'
@@ -47,13 +49,16 @@ PY
 cd $R
 git checkout -q -- docs/ui_map.txt lib/l10n 2>/dev/null || true
 bash tool/fast_check.sh 2>&1 | tail -1
-git rm -q --ignore-unmatch tool/handwork/wip/${C}_*.txt
-git add packs/hand/lang_$C.csv
+git rm -qf --ignore-unmatch tool/handwork/wip/${C}_*.txt
+git add packs/hand/lang_$C.csv ${EXTRA_ADD}
 git commit -q -m "$NM: hand-written words for all shared concepts
 
 ${COMMIT_TRAILER}"
 B=$(git branch --show-current)
-git push -q -u origin $B 2>&1 | grep -v remote || true
+git remote prune origin >/dev/null 2>&1 || true
+SHA=$(git ls-remote origin refs/heads/$B | cut -f1)
+if [ -n "$SHA" ]; then git fetch -q origin $B; git push -q -u --force-with-lease=$B:$SHA origin $B 2>&1 | grep -v remote || true
+else git push -q -u origin $B 2>&1 | grep -v remote || true; fi
 T=$(mktemp -d)
 NM="$NM" B=$B T=$T C=$C python3 - <<'PY'
 import json,os
@@ -64,4 +69,4 @@ N=$(gh api repos/moaz76943-creator/future-2035-productivity-os/pulls --input $T/
 for i in 1 2 3 4 5 6 7 8; do st=$(gh api repos/moaz76943-creator/future-2035-productivity-os/pulls/$N --jq .mergeable_state); [ "$st" = clean ] && break; sleep 20; done
 echo "PR $N $st"
 [ "$st" = clean ] && gh api -X PUT repos/moaz76943-creator/future-2035-productivity-os/pulls/$N/merge --input $T/m.json --jq .merged
-git checkout -q claude-dev
+git checkout -q ${HEAD_BRANCH:-claude-dev}
