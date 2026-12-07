@@ -52,4 +52,12 @@ void main() {
     final b = WordPack.parse('{"items":{"x.y.2":"B"}}');
     expect(pairedKeys(a, b), {'x.y.2'});
   });
+
+  test('shared concept levels replace position levels for CEFR packs', () {
+    final pack = WordPack.parse('{"items":{"a.b.x":"one","a.b.y":"two"}}');
+    final shared = pack.withSharedLevels({'a.b.y': 'B2'});
+    expect(shared.levels['a.b.y'], 'B2');
+    expect(shared.levels['a.b.x'], pack.levels['a.b.x']);
+    expect(pack.withSharedLevels(const {}), same(pack));
+  });
 }
