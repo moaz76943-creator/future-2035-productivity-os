@@ -18,6 +18,7 @@ import json
 import os
 import random
 import re
+import signal
 import sys
 import time
 
@@ -132,9 +133,11 @@ class Agent:
         return sub in self.catalog.get(cat, {}).get('subs', {})
 
     def log(self, msg):
-        print(msg)
-        if msg.startswith('-'):  # the log file keeps results only (cheap to review)
-            self.lines.append(msg)
+        print(msg, flush=True)
+        # The log file keeps results ('-') and the first model failures ('  ...'), so a run
+        # that produced nothing says why (cheap to review, capped).
+        if msg.startswith('-') or (msg.startswith('  ') and len(self.lines) < 60):
+            self.lines.append(msg.rstrip())
 
     def save_concepts(self):
         save(self.concepts_path, self.concepts)
@@ -152,6 +155,8 @@ class Agent:
         return time.time() < self.stop_at
 
     def ask(self, system, prompt, avoid=None):
+        if not self.time_left():
+            raise NoModelAvailable('out of time for this run')
         text, label = self.router.ask(system, prompt, lambda t: None if as_json(t) is not None else 'not JSON',
                                       avoid=avoid)
         return as_json(text), label
@@ -364,6 +369,10 @@ class Agent:
         save(os.path.join(self.root, 'packs', 'en.json'), en_pack)
 
     def run(self):
+        # `timeout` ends a run with SIGTERM: leave through `finally` so the log and the models'
+        # health are saved (before, a killed run left no trace at all).
+        signal.signal(signal.SIGTERM, lambda *_: sys.exit(0))
+        self.log(f'  shard {self.shard}/{self.shards} start, {len(self.router.providers)} providers')
         try:
             if self.shard == 0:
                 self.import_seed_concepts()
@@ -388,7 +397,7 @@ class Agent:
             log = os.path.join(self.root, 'packs', 'log', f'{day}-s{self.shard}.md')
             os.makedirs(os.path.dirname(log), exist_ok=True)
             with open(log, 'a', encoding='utf-8') as f:
-                f.write(f'## {datetime.datetime.utcnow():%H:%M} shard {self.shard}\n' + '\n'.join(self.lines) + '\n\n')
+                f.write(f'## {datetime.datetime.now(datetime.timezone.utc):%H:%M} shard {self.shard}\n' + '\n'.join(self.lines) + '\n\n')
 
 
 def arg(name, default):
