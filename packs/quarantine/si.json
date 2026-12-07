@@ -1,0 +1,422 @@
+{
+ "home.appliances.air_conditioner": {
+  "reason": "not in Sinh script",
+  "word": "वातानुकूलक"
+ },
+ "home.appliances.hair_dryer": {
+  "reason": "not in Sinh script",
+  "word": "කොණ්ඩා מייבש"
+ },
+ "home.appliances.vacuum_cleaner": {
+  "reason": "not in Sinh script",
+  "word": "වැ큐ම් ක්ලීනර්"
+ },
+ "home.appliances.washing_machine": {
+  "reason": "not in Sinh script",
+  "word": "sප්රයිම් මැෂින්"
+ },
+ "home.bathroom.comb": {
+  "reason": "not in Sinh script",
+  "word": "សិតសក់"
+ },
+ "home.bathroom.mirror": {
+  "reason": "not in Sinh script",
+  "word": "दर्पण"
+ },
+ "home.bathroom.soap": {
+  "reason": "not in Sinh script",
+  "word": "საბონი"
+ },
+ "home.bathroom.toothbrush": {
+  "reason": "not in Sinh script",
+  "word": "δοντόβουρτσα"
+ },
+ "home.bedroom.alarm_clock": {
+  "reason": "not in Sinh script",
+  "word": "nāḍikāva"
+ },
+ "home.bedroom.bedsheet": {
+  "reason": "not in Sinh script",
+  "word": "ඇඳ ඇතිริල්ල"
+ },
+ "home.bedroom.crib": {
+  "reason": "not in Sinh script",
+  "word": "daruvāgē yahan"
+ },
+ "home.bedroom.lamp": {
+  "reason": "not in Sinh script",
+  "word": "mēmasa lampuva"
+ },
+ "home.bedroom.nightstand": {
+  "reason": "not in Sinh script",
+  "word": "paḷama mēmasa"
+ },
+ "home.bedroom.pillow": {
+  "reason": "not in Sinh script",
+  "word": "दिhaasa"
+ },
+ "home.bedroom.vanity_table": {
+  "reason": "not in Sinh script",
+  "word": "maeduruma mēmasa"
+ },
+ "home.colors.black": {
+  "reason": "not in Sinh script",
+  "word": "kalü"
+ },
+ "home.colors.turquoise": {
+  "reason": "not in Sinh script",
+  "word": "μαύρος"
+ },
+ "home.garden_clean.bench": {
+  "reason": "not in Sinh script",
+  "word": "בenched"
+ },
+ "home.garden_clean.clothespin": {
+  "reason": "not in Sinh script",
+  "word": "ރೆදි क्ליп"
+ },
+ "home.garden_clean.duster": {
+  "reason": "not in Sinh script",
+  "word": "ਧੂੜ"
+ },
+ "home.garden_clean.dustpan": {
+  "reason": "not in Sinh script",
+  "word": "කුණුොරਵਾ"
+ },
+ "home.garden_clean.lawnmower": {
+  "reason": "not in Sinh script",
+  "word": "မြက်กัต"
+ },
+ "home.garden_clean.shovel": {
+  "reason": "not in Sinh script",
+  "word": "ဂ්රැමෆෝන්"
+ },
+ "home.garden_clean.wheelbarrow": {
+  "reason": "not in Sinh script",
+  "word": "අත්တွක්කුව"
+ },
+ "home.kitchen.bowl": {
+  "reason": "not in Sinh script",
+  "word": "බန်းස්"
+ },
+ "home.kitchen.can_opener": {
+  "reason": "not in Sinh script",
+  "word": "טין කපනය"
+ },
+ "home.kitchen.cupboard": {
+  "reason": "not in Sinh script",
+  "word": "බුֆេ"
+ },
+ "home.kitchen.rolling_pin": {
+  "reason": "not in Sinh script",
+  "word": "රෝለරය"
+ },
+ "home.kitchen.spatula": {
+  "reason": "not in Sinh script",
+  "word": "හැරdidiya"
+ },
+ "home.kitchen.strainer": {
+  "reason": "not in Sinh script",
+  "word": "පෙរහන"
+ },
+ "home.kitchen.teapot": {
+  "reason": "not in Sinh script",
+  "word": "תה කෝප්පය"
+ },
+ "home.kitchen.tongs": {
+  "reason": "not in Sinh script",
+  "word": "අඩწැන්"
+ },
+ "home.living.hallway": {
+  "reason": "not in Sinh script",
+  "word": "δροමු"
+ },
+ "home.living.lock": {
+  "reason": "not in Sinh script",
+  "word": "សෝ"
+ },
+ "life.body_health.bandage": {
+  "reason": "not in Sinh script",
+  "word": "ប័ណ្ឌដេ"
+ },
+ "life.body_health.elbow": {
+  "reason": "not in Sinh script",
+  "word": "ክርတייה"
+ },
+ "life.body_health.shoulder": {
+  "reason": "not in Sinh script",
+  "word": "כתף"
+ },
+ "life.clothing.pants": {
+  "reason": "not in Sinh script",
+  "word": "ខោ"
+ },
+ "life.clothing.pocket": {
+  "reason": "not in Sinh script",
+  "word": "ኪስ"
+ },
+ "life.clothing.scarf": {
+  "reason": "not in Sinh script",
+  "word": "scស៊ុយ"
+ },
+ "life.clothing.sleeve": {
+  "reason": "not in Sinh script",
+  "word": "እጅጌ"
+ },
+ "life.clothing.sneakers": {
+  "reason": "not in Sinh script",
+  "word": "ස්ニーカー"
+ },
+ "life.family_traits.grateful": {
+  "reason": "not in Sinh script",
+  "word": "කෘතඥපූර්वक"
+ },
+ "life.family_traits.humble": {
+  "reason": "not in Sinh script",
+  "word": "विनীত"
+ },
+ "life.food_drink.dough": {
+  "reason": "not in Sinh script",
+  "word": "මෝಳ, පිටි ගුලිය"
+ },
+ "life.produce.fig": {
+  "reason": "not in Sinh script",
+  "word": "අंजीර"
+ },
+ "life.produce.lettuce": {
+  "reason": "not in Sinh script",
+  "word": "සැলাඩ් කොළ"
+ },
+ "life.produce.pineapple": {
+  "reason": "not in Sinh script",
+  "word": "අናנס"
+ },
+ "life.produce.tangerine": {
+  "reason": "not in Sinh script",
+  "word": "නාރං"
+ },
+ "life.spices_grains.oats": {
+  "reason": "not in Sinh script",
+  "word": "אוට්ස්"
+ },
+ "life.spices_grains.salt": {
+  "reason": "not in Sinh script",
+  "word": "ლුණු"
+ },
+ "life.spices_grains.sesame": {
+  "reason": "not in Sinh script",
+  "word": "තේލ"
+ },
+ "study.core_verbs.go": {
+  "reason": "not in Sinh script",
+  "word": "यනවා"
+ },
+ "study.core_verbs.organize": {
+  "reason": "not in Sinh script",
+  "word": "സംවිධාനം කරනවා"
+ },
+ "study.core_verbs.see": {
+  "reason": "not in Sinh script",
+  "word": "보නවා"
+ },
+ "study.core_verbs.speak": {
+  "reason": "not in Sinh script",
+  "word": "কথা කියනවා"
+ },
+ "study.grammar_links.because": {
+  "reason": "not in Sinh script",
+  "word": "මად"
+ },
+ "study.grammar_links.they": {
+  "reason": "not in Sinh script",
+  "word": "ඔենෝ"
+ },
+ "study.numbers_time.autumn": {
+  "reason": "not in Sinh script",
+  "word": "शरद සමය"
+ },
+ "study.numbers_time.summer": {
+  "reason": "not in Sinh script",
+  "word": "ග්රීष्මය"
+ },
+ "study.office_tech.folder": {
+  "reason": "not in Sinh script",
+  "word": "საქය"
+ },
+ "study.office_tech.laptop": {
+  "reason": "not in Sinh script",
+  "word": "လက်ပ်ටොප් පරිගණකය"
+ },
+ "study.office_tech.printer": {
+  "reason": "not in Sinh script",
+  "word": "මුದ್ರණ යන්ත්රය"
+ },
+ "study.polite_phrases.goodbye": {
+  "reason": "not in Sinh script",
+  "word": "গිහින් එන්නම්"
+ },
+ "study.polite_phrases.nice_to_meet_you": {
+  "reason": "not in Sinh script",
+  "word": "మුණගැසීම සතුටක්"
+ },
+ "study.polite_phrases.of_course": {
+  "reason": "not in Sinh script",
+  "word": "नියත වශයෙන්ම"
+ },
+ "study.school.backpack": {
+  "reason": "not in Sinh script",
+  "word": "배ක්පැක්"
+ },
+ "study.school.laboratory": {
+  "reason": "not in Sinh script",
+  "word": "प्रयोगशाला"
+ },
+ "study.school.library": {
+  "reason": "not in Sinh script",
+  "word": "पुස්තකාලය"
+ },
+ "study.school.notebook": {
+  "reason": "not in Sinh script",
+  "word": "מחp් පොත"
+ },
+ "study.school.scissors": {
+  "reason": "not in Sinh script",
+  "word": "კათურა"
+ },
+ "v_si_00716": {
+  "reason": "not in Sinh script",
+  "word": "గోధుమ"
+ },
+ "v_si_00717": {
+  "reason": "not in Sinh script",
+  "word": "මန်း"
+ },
+ "v_si_00718": {
+  "reason": "not in Sinh script",
+  "word": "పరిಶోధನೆ"
+ },
+ "v_si_00719": {
+  "reason": "not in Sinh script",
+  "word": "பவளம்"
+ },
+ "world.animals_plants.cat": {
+  "reason": "not in Sinh script",
+  "word": "बल्ला"
+ },
+ "world.animals_plants.dolphin": {
+  "reason": "not in Sinh script",
+  "word": "ඩොල්ფින්"
+ },
+ "world.animals_plants.eagle": {
+  "reason": "not in Sinh script",
+  "word": "gජලජ ගෘධයා"
+ },
+ "world.animals_plants.giraffe": {
+  "reason": "not in Sinh script",
+  "word": "ජირাফ"
+ },
+ "world.animals_plants.pigeon": {
+  "reason": "not in Sinh script",
+  "word": "παπ"
+ },
+ "world.animals_plants.whale": {
+  "reason": "not in Sinh script",
+  "word": "තිമിඟිලා"
+ },
+ "world.city_directions.square": {
+  "reason": "not in Sinh script",
+  "word": "చதுరස්ర"
+ },
+ "world.city_directions.street": {
+  "reason": "not in Sinh script",
+  "word": "వీధియ"
+ },
+ "world.city_directions.tunnel": {
+  "reason": "not in Sinh script",
+  "word": "सुरנגה"
+ },
+ "world.jobs_sports.archery": {
+  "reason": "not in Sinh script",
+  "word": "धනු විද්යාව"
+ },
+ "world.jobs_sports.chef": {
+  "reason": "not in Sinh script",
+  "word": "შეmဖ"
+ },
+ "world.jobs_sports.doctor": {
+  "reason": "not in Sinh script",
+  "word": "वैद्यයා"
+ },
+ "world.jobs_sports.farmer": {
+  "reason": "not in Sinh script",
+  "word": "ගොವියා"
+ },
+ "world.jobs_sports.medal": {
+  "reason": "not in Sinh script",
+  "word": "पදක්කම"
+ },
+ "world.jobs_sports.pharmacist": {
+  "reason": "not in Sinh script",
+  "word": "औෂධවේදියා"
+ },
+ "world.jobs_sports.tailor": {
+  "reason": "not in Sinh script",
+  "word": "தையლකරු"
+ },
+ "world.jobs_sports.translator": {
+  "reason": "not in Sinh script",
+  "word": "மொழிபெயர்ப்பாளர்"
+ },
+ "world.materials_shop.box": {
+  "reason": "not in Sinh script",
+  "word": "ಪೆට්ටිය"
+ },
+ "world.materials_shop.invoice": {
+  "reason": "not in Sinh script",
+  "word": "វិក្កយបត្រ"
+ },
+ "world.materials_shop.kilogram": {
+  "reason": "not in Sinh script",
+  "word": "किलෝග්රෑමය"
+ },
+ "world.materials_shop.metal": {
+  "reason": "not in Sinh script",
+  "word": "লোහය"
+ },
+ "world.materials_shop.quality": {
+  "reason": "not in Sinh script",
+  "word": "गुणवत्ता"
+ },
+ "world.materials_shop.seller": {
+  "reason": "not in Sinh script",
+  "word": "विक्रेता"
+ },
+ "world.materials_shop.wool": {
+  "reason": "not in Sinh script",
+  "word": "သိုးរោម"
+ },
+ "world.nature_weather.beach": {
+  "reason": "not in Sinh script",
+  "word": "समुद्रतीर"
+ },
+ "world.nature_weather.horizon": {
+  "reason": "not in Sinh script",
+  "word": "दिगन्त"
+ },
+ "world.nature_weather.island": {
+  "reason": "not in Sinh script",
+  "word": "தீ"
+ },
+ "world.nature_weather.valley": {
+  "reason": "not in Sinh script",
+  "word": "উপত্যকা"
+ },
+ "world.nature_weather.weather": {
+  "reason": "not in Sinh script",
+  "word": "का"
+ },
+ "world.transport_travel.compass": {
+  "reason": "not in Sinh script",
+  "word": "দিශාව"
+ }
+}
