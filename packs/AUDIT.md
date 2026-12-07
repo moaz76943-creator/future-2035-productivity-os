@@ -107,7 +107,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | cy | 736 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | gu | 2499 | 0 | 4 | home.kitchen.strainer: duplicate of home.kitchen.colander |
 | lv | 2669 | 0 | 4 | home.garden_clean.shovel: duplicate of home.garden_clean.broom |
-| mk | 724 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
+| mk | 2485 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ml | 2486 | 0 | 4 | life.food_drink.soup: duplicate of life.food_drink.broth |
 | nb | 2488 | 0 | 4 | home.appliances.oven: duplicate of home.appliances.heater |
 | nl | 3413 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
@@ -120,7 +120,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | ne | 2484 | 0 | 2 | study.polite_phrases.could_you_help_me: punctuation at the edge |
 | pl | 5067 | 0 | 2 | v_pl_04300: longer than 48 characters |
 | sk | 2478 | 0 | 2 | life.family_traits.wise: duplicate of life.family_traits.smart |
-| sr | 658 | 0 | 2 | life.body_health.hand: duplicate of life.body_health.arm |
+| sr | 2423 | 0 | 2 | life.body_health.hand: duplicate of life.body_health.arm |
 | tg | 719 | 0 | 2 | home.kitchen.spatula: duplicate of home.kitchen.ladle |
 | cs | 2603 | 0 | 1 | life.clothing.shoes: duplicate of life.clothing.boots |
 | sd | 719 | 0 | 1 | home.kitchen.spoon: duplicate of home.kitchen.spatula |
