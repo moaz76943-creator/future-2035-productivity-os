@@ -1,0 +1,1475 @@
+branch,en,ar,hi
+home.appliances,rice cooker,طباخ الأرز,राइस कुकर
+home.appliances,coffee maker,آلة صنع القهوة,कॉफ़ी मशीन
+home.appliances,electric oven,فرن كهربائي,बिजली का ओवन
+home.appliances,water dispenser,موزع مياه,पानी डिस्पेंसर
+home.appliances,juicer,عصارة فواكه,जूसर
+home.appliances,mixer grinder,مطحنة كهربائية,मिक्सर ग्राइंडर
+home.appliances,induction cooker,موقد حثي,इंडक्शन चूल्हा
+home.appliances,gas stove,موقد غاز,गैस चूल्हा
+home.appliances,water purifier,جهاز تنقية المياه,पानी शोधक
+home.appliances,air fryer,قلاية هوائية,एयर फ़्रायर
+home.appliances,sewing machine,ماكينة خياطة,सिलाई मशीन
+home.appliances,ceiling fan,مروحة سقفية,छत का पंखा
+home.appliances,exhaust fan,مروحة شفط,निकास पंखा
+home.appliances,extension board,مشترك كهرباء,एक्सटेंशन बोर्ड
+home.appliances,voltage stabilizer,منظم جهد,वोल्टेज स्टेबलाइज़र
+home.bathroom,bucket,دلو,बाल्टी
+home.bathroom,bath mug,إبريق استحمام,मग
+home.bathroom,shower head,رأس الدش,शॉवर हेड
+home.bathroom,faucet,حنفية,नल
+home.bathroom,toilet paper,ورق مرحاض,टॉयलेट पेपर
+home.bathroom,toilet seat,مقعد المرحاض,टॉयलेट सीट
+home.bathroom,bath soap,صابون استحمام,नहाने का साबुन
+home.bathroom,scrub brush,فرشاة تنظيف,घिसाई ब्रश
+home.bathroom,loofah,ليفة,लूफ़ा
+home.bathroom,bathroom shelf,رف الحمام,बाथरूम की अलमारी
+home.bathroom,liquid soap,صابون سائل,तरल साबुन
+home.bathroom,hand towel,منشفة يد,हाथ का तौलिया
+home.bathroom,toilet brush,فرشاة مرحاض,टॉयलेट ब्रश
+home.bathroom,bathroom slippers,شبشب حمام,बाथरूम की चप्पल
+home.bedding_laundry,fitted sheet,ملاءة مطاطية,कसी हुई चादर
+home.bedding_laundry,comforter,لحاف سميك,रज़ाई
+home.bedding_laundry,bed linen,مفروشات السرير,बिस्तर का कपड़ा
+home.bedding_laundry,neck pillow,وسادة رقبة,गर्दन का तकिया
+home.bedding_laundry,mosquito net,ناموسية,मच्छरदानी
+home.bedding_laundry,washing powder,مسحوق غسيل,कपड़े धोने का पाउडर
+home.bedding_laundry,bleach,مبيض,ब्लीच
+home.bedding_laundry,hand wash clothes,غسل الملابس باليد,हाथ से कपड़े धोना
+home.bedding_laundry,squeeze clothes,عصر الملابس,कपड़े निचोड़ना
+home.bedding_laundry,iron the clothes,كي الملابس,कपड़े इस्त्री करना
+home.bedding_laundry,fold clothes,طي الملابس,कपड़े तह करना
+home.bedding_laundry,hang clothes,نشر الملابس,कपड़े सुखाने डालना
+home.bedding_laundry,laundry bag,كيس غسيل,कपड़ों की थैली
+home.bedding_laundry,dirty clothes,ملابس متسخة,गंदे कपड़े
+home.bedding_laundry,clean sheets,شراشف نظيفة,साफ़ चादरें
+home.bedroom,bedside lamp,مصباح جانبي,बिस्तर के पास का लैंप
+home.bedroom,sleeping bag,كيس نوم,स्लीपिंग बैग
+home.bedroom,mattress cover,غطاء المرتبة,गद्दे का कवर
+home.bedroom,bed frame,إطار السرير,पलंग का ढाँचा
+home.bedroom,wall mirror,مرآة جدارية,दीवार का दर्पण
+home.bedroom,sleep mask,قناع النوم,नींद का मास्क
+home.bedroom,night dress,ثوب نوم,रात की पोशाक
+home.bedroom,single bed,سرير فردي,इकहरा पलंग
+home.bedroom,double bed,سرير مزدوج,दोहरा पलंग
+home.bedroom,bedroom door,باب غرفة النوم,शयनकक्ष का दरवाज़ा
+home.bedroom,bedroom slippers,خف غرفة النوم,कमरे की चप्पल
+home.bedroom,side table,طاولة جانبية,बगल की मेज़
+home.bedroom,lullaby,تهويدة,लोरी
+home.cooking_tools,non-stick pan,مقلاة غير لاصقة,नॉन-स्टिक तवा
+home.cooking_tools,griddle,صاج,तवा
+home.cooking_tools,wok,مقلاة صينية,कड़ाही
+home.cooking_tools,steamer,وعاء بخار,भाप पात्र
+home.cooking_tools,sieve,منخل,छलनी
+home.cooking_tools,masher,مهراس,मैशर
+home.cooking_tools,can opener,فتاحة علب,डिब्बा खोलने वाला
+home.cooking_tools,bottle opener,فتاحة زجاجات,बोतल खोलने वाला
+home.cooking_tools,knife sharpener,مسن سكاكين,चाकू तेज़ करने वाला
+home.cooking_tools,tea strainer,مصفاة شاي,चाय छन्नी
+home.cooking_tools,serving spoon,ملعقة تقديم,परोसने का चम्मच
+home.cooking_tools,mixing bowl,وعاء خلط,मिश्रण का कटोरा
+home.cooking_tools,baking mold,قالب خبز,बेकिंग साँचा
+home.cooking_tools,pizza cutter,قاطعة بيتزا,पिज़्ज़ा कटर
+home.decor_light,table lamp,مصباح طاولة,मेज़ का लैंप
+home.decor_light,floor lamp,مصباح أرضي,खड़ा लैंप
+home.decor_light,fairy lights,أضواء زينة,सजावटी बत्तियाँ
+home.decor_light,wall art,لوحة جدارية,दीवार की सजावट
+home.decor_light,mirror frame,إطار مرآة,दर्पण का फ्रेम
+home.decor_light,photo album,ألبوم صور,फोटो एल्बम
+home.decor_light,statue,تمثال,मूर्ति
+home.decor_light,flower arrangement,تنسيق زهور,फूलों की सजावट
+home.decor_light,oil lamp,سراج زيت,दीया
+home.decor_light,incense,بخور,धूप
+home.decor_light,decorative plate,طبق زينة,सजावटी थाली
+home.decor_light,paper lantern,فانوس ورقي,कागज़ की लालटेन
+home.decor_light,tea light,شمعة صغيرة,छोटी मोमबत्ती
+home.doors_windows,front door,الباب الأمامي,मुख्य द्वार
+home.doors_windows,back door,الباب الخلفي,पिछला दरवाज़ा
+home.doors_windows,sliding door,باب منزلق,सरकने वाला दरवाज़ा
+home.doors_windows,door lock,قفل الباب,दरवाज़े का ताला
+home.doors_windows,padlock,قفل صغير,छोटा ताला
+home.doors_windows,window glass,زجاج النافذة,खिड़की का शीशा
+home.doors_windows,window frame,إطار النافذة,खिड़की का फ्रेम
+home.doors_windows,doorstep,عتبة,दहलीज़
+home.doors_windows,door mat,ممسحة الباب,पायदान
+home.doors_windows,mosquito screen,شبكة الباعوض,जाली
+home.doors_windows,window grill,شباك حديدي,खिड़की की ग्रिल
+home.doors_windows,exit door,باب الخروج,निकास द्वार
+home.doors_windows,bell button,زر الجرس,घंटी का बटन
+home.doors_windows,skylight,نافذة سقفية,रोशनदान
+home.electronics,laptop bag,حقيبة لابتوب,लैपटॉप बैग
+home.electronics,phone case,غلاف الهاتف,फ़ोन कवर
+home.electronics,screen protector,واقي الشاشة,स्क्रीन रक्षक
+home.electronics,sim card,شريحة هاتف,सिम कार्ड
+home.electronics,memory card,بطاقة ذاكرة,मेमोरी कार्ड
+home.electronics,charging cable,كابل شحن,चार्जिंग केबल
+home.electronics,wireless mouse,فأرة لاسلكية,बेतार माउस
+home.electronics,video game,لعبة فيديو,वीडियो गेम
+home.electronics,game controller,يد تحكم,गेम कंट्रोलर
+home.electronics,smart tv,تلفاز ذكي,स्मार्ट टीवी
+home.electronics,voice assistant,مساعد صوتي,आवाज़ सहायक
+home.electronics,earbuds,سماعات أذن صغيرة,ईयरबड्स
+home.electronics,smart speaker,مكبر صوت ذكي,स्मार्ट स्पीकर
+home.electronics,fitness tracker,متتبع اللياقة,फ़िटनेस ट्रैकर
+home.electronics,solar panel,لوح شمسي,सौर पैनल
+home.furniture,dining chair,كرسي طعام,खाने की कुर्सी
+home.furniture,rocking chair,كرسي هزاز,झूलने वाली कुर्सी
+home.furniture,bean bag,مقعد كيس,बीन बैग
+home.furniture,sofa set,طقم كنب,सोफ़ा सेट
+home.furniture,tv stand,حامل تلفاز,टीवी स्टैंड
+home.furniture,wooden chest,صندوق خشبي,लकड़ी की पेटी
+home.furniture,swing chair,كرسي أرجوحة,झूला कुर्सी
+home.furniture,bar stool,كرسي مرتفع,ऊँचा स्टूल
+home.furniture,computer chair,كرسي كمبيوتر,कंप्यूटर कुर्सी
+home.furniture,study table,طاولة مذاكرة,पढ़ाई की मेज़
+home.furniture,floor cushion,وسادة أرضية,फ़र्श की गद्दी
+home.furniture,wall unit,وحدة جدارية,दीवार की इकाई
+home.garden_clean,garbage bag,كيس قمامة,कचरे की थैली
+home.garden_clean,sprinkler,رشاش,फुहारा
+home.garden_clean,flower bed,حوض زهور,क्यारी
+home.garden_clean,weed,عشب ضار,खरपतवार
+home.garden_clean,seedling,شتلة,पौध
+home.garden_clean,gardening gloves,قفازات البستنة,बागवानी के दस्ताने
+home.garden_clean,spray bottle,زجاجة رش,स्प्रे की बोतल
+home.garden_clean,dust,غبار,धूल
+home.garden_clean,cobweb,خيوط العنكبوت,मकड़ी का जाला
+home.garden_clean,window cleaner,منظف زجاج,शीशा साफ़ करने वाला
+home.garden_clean,floor cleaner,منظف أرضيات,फ़र्श साफ़ करने वाला
+home.garden_clean,mop bucket,دلو ممسحة,पोछे की बाल्टी
+home.garden_clean,sweeping,كنس,झाड़ू लगाना
+home.garden_clean,bird feeder,مغذي طيور,पक्षी का दाना-पात्र
+home.house_rooms,master bedroom,غرفة النوم الرئيسية,मुख्य शयनकक्ष
+home.house_rooms,dressing room,غرفة الملابس,ड्रेसिंग रूम
+home.house_rooms,home office,مكتب منزلي,घर का कार्यालय
+home.house_rooms,playroom,غرفة الألعاب,खेल का कमरा
+home.house_rooms,sitting room,غرفة الجلوس,बैठक
+home.house_rooms,lobby,ردهة,लॉबी
+home.house_rooms,lift,مصعد,लिफ्ट
+home.house_rooms,rooftop,سطح المنزل,छत
+home.house_rooms,veranda,شرفة مظللة,बरामदा
+home.house_rooms,stairwell,بيت السلم,सीढ़ी घर
+home.house_rooms,ground floor,الطابق الأرضي,भू-तल
+home.house_rooms,first floor,الطابق الأول,पहली मंज़िल
+home.house_rooms,top floor,الطابق العلوي,ऊपरी मंज़िल
+home.kitchen,kitchen counter,رخامية المطبخ,रसोई की पटिया
+home.kitchen,dish rack,حامل أطباق,बर्तन रैक
+home.kitchen,dish soap,صابون أطباق,बर्तन धोने का साबुन
+home.kitchen,dish towel,منشفة مطبخ,रसोई का कपड़ा
+home.kitchen,kitchen cabinet,خزانة مطبخ,रसोई की अलमारी
+home.kitchen,spice rack,رف توابل,मसाला रैक
+home.kitchen,spice box,علبة توابل,मसाला दानी
+home.kitchen,lunch box,علبة غداء,टिफ़िन
+home.kitchen,water bottle,زجاجة ماء,पानी की बोतल
+home.kitchen,thermos,ترمس,थर्मस
+home.kitchen,wooden spoon,ملعقة خشبية,लकड़ी का चम्मच
+home.kitchen,soup bowl,وعاء حساء,सूप का कटोरा
+home.kitchen,serving dish,طبق تقديم,परोसने की थाली
+home.kitchen,salt and pepper,ملح وفلفل,नमक और मिर्च
+home.living,sofa cover,غطاء كنبة,सोफ़ा कवर
+home.living,fireplace,مدفأة,अँगीठी
+home.living,sitting area,منطقة جلوس,बैठने की जगह
+home.living,wall paint,دهان الجدار,दीवार का रंग
+home.living,floor mat,حصيرة أرضية,चटाई
+home.living,newspaper rack,حامل جرائد,अख़बार रैक
+home.living,air freshener,معطر جو,कमरे की खुशबू
+home.living,coaster,قاعدة كوب,कप की तश्तरी
+home.living,magazine rack,حامل مجلات,पत्रिका रैक
+home.living,indoor plant,نبات داخلي,घर का पौधा
+home.living,family photo,صورة عائلية,पारिवारिक फ़ोटो
+home.tools_repair,paint can,علبة دهان,रंग का डिब्बा
+home.tools_repair,putty knife,سكين معجون,पुट्टी चाकू
+home.tools_repair,safety goggles,نظارات واقية,सुरक्षा चश्मा
+home.tools_repair,adhesive tape,شريط لاصق,चिपकाने वाला टेप
+home.tools_repair,electrical tape,شريط عازل,बिजली का टेप
+home.tools_repair,pipe wrench,مفتاح أنابيب,पाइप रिंच
+home.tools_repair,hacksaw,منشار معادن,धातु की आरी
+home.tools_repair,hand drill,مثقاب يدوي,हाथ की ड्रिल
+home.tools_repair,wall plug,رولبلوج,दीवार का खूँटा
+home.tools_repair,metal file,مبرد,रेती
+home.tools_repair,vise,ملزمة,शिकंजा
+home.tools_repair,workshop,ورشة,कार्यशाला
+home.tools_repair,repair shop,محل تصليح,मरम्मत की दुकान
+life.appearance,bald,أصلع,गंजा
+life.appearance,blond hair,شعر أشقر,सुनहरे बाल
+life.appearance,gray hair,شعر رمادي,सफ़ेद बाल
+life.appearance,straight hair,شعر ناعم,सीधे बाल
+life.appearance,bangs,غرة,माथे के बाल
+life.appearance,dimples,غمازات,गालों के गड्ढे
+life.appearance,freckles,نمش,झाइयाँ
+life.appearance,mustache,شارب,मूँछ
+life.appearance,slim,نحيف,छरहरा
+life.appearance,chubby,ممتلئ,गोल-मटोल
+life.appearance,elderly,مسن,बुज़ुर्ग
+life.appearance,middle-aged,في منتصف العمر,अधेड़
+life.appearance,black eyes,عيون سوداء,काली आँखें
+life.appearance,fair skin,بشرة فاتحة,गोरा रंग
+life.appearance,dark skin,بشرة داكنة,साँवला रंग
+life.appearance,well dressed,أنيق,सुसज्जित
+life.body_health,blood,دم,रक्त
+life.body_health,blood pressure,ضغط الدم,रक्तचाप
+life.body_health,sugar level,مستوى السكر,शर्करा स्तर
+life.body_health,diabetes,سكري,मधुमेह
+life.body_health,heart attack,نوبة قلبية,दिल का दौरा
+life.body_health,blood test,فحص الدم,खून की जाँच
+life.body_health,eyesight,قوة البصر,नज़र
+life.body_health,gum,لثة,मसूड़ा
+life.body_health,saliva,لعاب,लार
+life.body_health,sweat,عرق,पसीना
+life.body_health,skull,جمجمة,खोपड़ी
+life.body_health,rib,ضلع,पसली
+life.body_health,joint,مفصل,जोड़
+life.body_health,spinal cord,حبل شوكي,मेरुरज्जु
+life.body_health,liver,كبد,जिगर
+life.body_health,heartbeat,نبض القلب,धड़कन
+life.body_health,cholesterol,كوليسترول,कोलेस्ट्रॉल
+life.body_health,blood vessel,وعاء دموي,रक्त वाहिका
+life.body_health,immune system,جهاز المناعة,रोग प्रतिरोधक क्षमता
+life.body_health,healthy diet,نظام غذائي صحي,संतुलित आहार
+life.body_health,mental health,الصحة النفسية,मानसिक स्वास्थ्य
+life.body_health,body temperature,حرارة الجسم,शरीर का तापमान
+life.clothing,jeans,جينز,जींस
+life.clothing,t-shirt,قميص قطني,टी-शर्ट
+life.clothing,shorts,شورت,निकर
+life.clothing,tracksuit,بدلة رياضية,ट्रैक सूट
+life.clothing,saree,ساري,साड़ी
+life.clothing,kurta,كورتا,कुर्ता
+life.clothing,bow tie,ربطة عنق فراشة,बो टाई
+life.clothing,handkerchief,منديل قماشي,रूमाल
+life.clothing,swimsuit,ثوب سباحة,तैराकी की पोशाक
+life.clothing,school uniform,زي مدرسي,स्कूल की वर्दी
+life.clothing,sports shoes,حذاء رياضي,खेल के जूते
+life.clothing,flip flops,شبشب,हवाई चप्पल
+life.clothing,undershirt,فانيلة,बनियान
+life.clothing,underwear,ملابس داخلية,अंतर्वस्त्र
+life.clothing,vest,سترة بلا أكمام,बिना बाँह की जैकेट
+life.clothing,shawl,شال,शॉल
+life.clothing,abaya,عباءة,अबाया
+life.clothing,thobe,ثوب,थोब
+life.clothing,fabric,قماش,कपड़ा
+life.cooking_methods,marinate,يتبل,मसाला लगाना
+life.cooking_methods,saute,يقلي بسرعة,भूनना
+life.cooking_methods,simmer,يغلي ببطء,धीमी आँच पर पकाना
+life.cooking_methods,deep fry,يقلي بالغمر,तलना
+life.cooking_methods,blend,يخلط بالخلاط,मिक्सी में पीसना
+life.cooking_methods,grind,يطحن,पीसना
+life.cooking_methods,whisk,يخفق,फेंटना
+life.cooking_methods,grate,يبشر,कद्दूकस करना
+life.cooking_methods,squeeze,يعصر,निचोड़ना
+life.cooking_methods,soak,ينقع,भिगोना
+life.cooking_methods,strain,يصفي,छानना
+life.cooking_methods,roll dough,يفرد العجين,आटा बेलना
+life.cooking_methods,spread,يدهن,लगाना
+life.cooking_methods,fill,يحشو,भरना
+life.cooking_methods,garnish,يزين الطبق,सजाना
+life.cooking_methods,defrost,يذيب الجليد,बर्फ़ पिघलाना
+life.cooking_methods,pressure cook,يطبخ بالضغط,कुकर में पकाना
+life.dairy_bakery,cheddar,شيدر,चेडर चीज़
+life.dairy_bakery,mozzarella,موزاريلا,मोज़रेला
+life.dairy_bakery,cottage cheese,جبن قريش,छेना
+life.dairy_bakery,condensed milk,حليب مكثف,गाढ़ा दूध
+life.dairy_bakery,powdered milk,حليب مجفف,दूध पाउडर
+life.dairy_bakery,sour cream,قشدة حامضة,खट्टी मलाई
+life.dairy_bakery,bread roll,رغيف صغير,पाव
+life.dairy_bakery,pastry,معجنات,पेस्ट्री
+life.dairy_bakery,cupcake,كعكة صغيرة,कपकेक
+life.dairy_bakery,pita bread,خبز عربي,पिटा ब्रेड
+life.dairy_bakery,sourdough,عجين مخمر,खमीरी आटा
+life.dairy_bakery,brown bread,خبز أسمر,भूरी ब्रेड
+life.dairy_bakery,bread basket,سلة خبز,ब्रेड की टोकरी
+life.dairy_bakery,fresh cream,كريمة طازجة,ताज़ी मलाई
+life.dairy_bakery,curd,لبن رائب,दही
+life.dairy_bakery,lassi,لبن مخيض,लस्सी
+life.dairy_bakery,cheese slice,شريحة جبن,चीज़ स्लाइस
+life.drinks,tea bag,كيس شاي,टी बैग
+life.drinks,instant coffee,قهوة سريعة,तुरंत कॉफ़ी
+life.drinks,espresso,إسبريسو,एस्प्रेसो
+life.drinks,iced tea,شاي مثلج,आइस टी
+life.drinks,fruit juice,عصير فواكه,फलों का रस
+life.drinks,sugarcane juice,عصير قصب السكر,गन्ने का रस
+life.drinks,lemon water,ماء بالليمون,नींबू पानी
+life.drinks,rose water drink,شراب ماء الورد,गुलाब शरबत
+life.drinks,energy drink,مشروب طاقة,एनर्जी ड्रिंक
+life.drinks,herbal tea,شاي أعشاب,हर्बल चाय
+life.drinks,ginger tea,شاي بالزنجبيل,अदरक की चाय
+life.drinks,cardamom tea,شاي بالهيل,इलायची की चाय
+life.drinks,cold water,ماء بارد,ठंडा पानी
+life.drinks,warm water,ماء دافئ,गुनगुना पानी
+life.drinks,drinking water,ماء الشرب,पीने का पानी
+life.drinks,milk tea,شاي بالحليب,दूध की चाय
+life.hobbies,stamp collecting,جمع الطوابع,डाक टिकट संग्रह
+life.hobbies,coin collecting,جمع العملات,सिक्के जमा करना
+life.hobbies,origami,أوريغامي,ओरिगामी
+life.hobbies,sketching,رسم تخطيطي,रेखाचित्र बनाना
+life.hobbies,playing guitar,عزف الجيتار,गिटार बजाना
+life.hobbies,singing,غناء,गाना
+life.hobbies,dancing,رقص,नाचना
+life.hobbies,watching movies,مشاهدة الأفلام,फ़िल्में देखना
+life.hobbies,solving puzzles,حل الألغاز,पहेलियाँ सुलझाना
+life.hobbies,horse riding,ركوب الخيل,घुड़सवारी
+life.hobbies,rock climbing,تسلق الصخور,चट्टान चढ़ना
+life.hobbies,kayaking,تجديف بالكاياك,कयाकिंग
+life.hobbies,baking,خبز الحلويات,बेकिंग
+life.hobbies,blogging,التدوين,ब्लॉग लिखना
+life.hobbies,poetry,شعر,कविता
+life.hobbies,bike riding,ركوب الدراجة,साइकिल चलाना
+life.hobbies,meditation,تأمل,ध्यान
+life.kids_play,teddy bear,دب محشو,भालू का खिलौना
+life.kids_play,puppet,دمية متحركة,कठपुतली
+life.kids_play,rattle,خشخيشة,झुनझुना
+life.kids_play,toy train,قطار لعبة,खिलौना रेल
+life.kids_play,toy box,صندوق ألعاب,खिलौनों का डिब्बा
+life.kids_play,spinning top,فرفارة,लट्टू
+life.kids_play,see-saw,أرجوحة متوازنة,ऊपर-नीचे झूला
+life.kids_play,hopscotch,حجلة,लँगड़ी खेल
+life.kids_play,tag game,لعبة المطاردة,पकड़म-पकड़ाई
+life.kids_play,paper boat,قارب ورقي,कागज़ की नाव
+life.kids_play,paper plane,طائرة ورقية,कागज़ का जहाज़
+life.kids_play,bubbles,فقاعات,बुलबुले
+life.kids_play,play clay,صلصال,खेल की मिट्टी
+life.kids_play,coloring pencils,أقلام تلوين,रंगीन पेंसिलें
+life.kids_play,cartoon,رسوم متحركة,कार्टून
+life.kids_play,rocking horse,حصان هزاز,झूला घोड़ा
+life.meat_fish,chicken leg,ساق دجاج,मुर्गे की टाँग
+life.meat_fish,chicken wing,جناح دجاج,मुर्गे का पंख
+life.meat_fish,ribs,أضلاع,पसलियाँ
+life.meat_fish,smoked fish,سمك مدخن,धुआँ दी हुई मछली
+life.meat_fish,fried fish,سمك مقلي,तली मछली
+life.meat_fish,grilled fish,سمك مشوي,भुनी मछली
+life.meat_fish,dried fish,سمك مجفف,सूखी मछली
+life.meat_fish,oyster,محار,सीपी
+life.meat_fish,duck meat,لحم بط,बत्तख़ का माँस
+life.meat_fish,camel meat,لحم جمل,ऊँट का माँस
+life.meat_fish,rabbit meat,لحم أرنب,खरगोश का माँस
+life.meat_fish,broiler,دجاج لحم,ब्रॉयलर
+life.meat_fish,fish market,سوق السمك,मछली बाज़ार
+life.meat_fish,meat shop,محل لحوم,माँस की दुकान
+life.medical,doctor appointment,موعد الطبيب,डॉक्टर से समय
+life.medical,stethoscope,سماعة طبية,स्टेथोस्कोप
+life.medical,syringe,حقنة,सिरिंज
+life.medical,face mask,كمامة,मास्क
+life.medical,sanitizer,معقم,सैनिटाइज़र
+life.medical,test result,نتيجة الفحص,जाँच की रिपोर्ट
+life.medical,sick leave,إجازة مرضية,बीमारी की छुट्टी
+life.medical,side effect,أثر جانبي,दुष्प्रभाव
+life.medical,dosage,جرعة,खुराक
+life.medical,capsule,كبسولة,कैप्सूल
+life.medical,drip,محلول وريدي,ड्रिप
+life.medical,blood donation,تبرع بالدم,रक्तदान
+life.medical,operating room,غرفة العمليات,ऑपरेशन थिएटर
+life.medical,emergency room,قسم الطوارئ,आपातकालीन कक्ष
+life.medical,allergy medicine,دواء الحساسية,एलर्जी की दवा
+life.medical,herbal medicine,دواء عشبي,जड़ी-बूटी की दवा
+life.medical,checkup,فحص دوري,स्वास्थ्य जाँच
+life.personal_care,nail polish,طلاء أظافر,नेल पॉलिश
+life.personal_care,lipstick,أحمر شفاه,लिपस्टिक
+life.personal_care,moisturizer,مرطب,मॉइस्चराइज़र
+life.personal_care,face mask cream,قناع الوجه,फ़ेस पैक
+life.personal_care,shaving cream,كريم حلاقة,दाढ़ी की क्रीम
+life.personal_care,aftershave,عطر بعد الحلاقة,आफ़्टरशेव
+life.personal_care,hair gel,جل شعر,हेयर जेल
+life.personal_care,hair clip,مشبك شعر,हेयर क्लिप
+life.personal_care,shower gel,جل استحمام,नहाने का जेल
+life.personal_care,tweezers,ملقط,चिमटी
+life.personal_care,toothpick,عود أسنان,दाँत कुरेदनी
+life.personal_care,lip balm,مرطب شفاه,होंठ का बाम
+life.personal_care,talcum powder,بودرة تلك,टेलकम पाउडर
+life.personal_care,body lotion,لوشن الجسم,बॉडी लोशन
+life.personal_care,manicure,مانيكير,हाथों की सजावट
+life.personal_care,sunglasses,نظارة شمسية,धूप का चश्मा
+life.personality,adventurous,مغامر,साहसी
+life.personality,ambitious,طموح,महत्वाकांक्षी
+life.personality,confident,واثق,आत्मविश्वासी
+life.personality,easygoing,سهل التعامل,सहज
+life.personality,emotional,عاطفي,भावुक
+life.personality,energetic,نشيط,ऊर्जावान
+life.personality,forgetful,كثير النسيان,भुलक्कड़
+life.personality,gentle,لطيف,कोमल
+life.personality,impatient,قليل الصبر,अधीर
+life.personality,jealous,غيور,ईर्ष्यालु
+life.personality,loyal,وفي,वफ़ादार
+life.personality,mature,ناضج,परिपक्व
+life.personality,open-minded,منفتح,खुले विचारों वाला
+life.personality,outgoing,اجتماعي,मिलनसार
+life.personality,quiet,هادئ الطبع,शांत स्वभाव
+life.personality,rude,فظ,रूखा
+life.personality,sensitive,حساس,संवेदनशील
+life.personality,serious,جاد,गंभीर
+life.personality,talkative,ثرثار,बातूनी
+life.personality,wise,حكيم,समझदार
+life.produce,kiwi,كيوي,कीवी
+life.produce,blueberry,توت أزرق,नीलबदरी
+life.produce,raspberry,توت العليق,रसभरी
+life.produce,cranberry,توت بري,क्रैनबेरी
+life.produce,coconut,جوز الهند,नारियल
+life.produce,date fruit,تمرة,खजूर
+life.produce,jackfruit,جاك فروت,कटहल
+life.produce,lychee,ليتشي,लीची
+life.produce,dragon fruit,فاكهة التنين,ड्रैगन फल
+life.produce,custard apple,قشطة,शरीफ़ा
+life.produce,star fruit,كارامبولا,कमरख़
+life.produce,sweet potato,بطاطا حلوة,शकरकंद
+life.produce,yam,يام,रतालू
+life.produce,turnip,لفت,शलगम
+life.produce,spring onion,بصل أخضر,हरा प्याज़
+life.produce,leek,كراث,गंदना
+life.produce,mushroom,فطر,मशरूम
+life.produce,bitter gourd,قرع مر,करेला
+life.produce,bottle gourd,قرع,लौकी
+life.produce,ridge gourd,لوف,तोरी
+life.produce,drumstick,مورينغا,सहजन
+life.produce,curry leaves,أوراق الكاري,कढ़ी पत्ता
+life.produce,fenugreek leaves,أوراق الحلبة,मेथी
+life.produce,corn on the cob,ذرة مشوية,भुट्टा
+life.produce,raw mango,مانجو أخضر,कच्चा आम
+life.produce,ripe,ناضج,पका हुआ
+life.produce,unripe,غير ناضج,कच्चा
+life.produce,fruit basket,سلة فواكه,फलों की टोकरी
+life.relationships,best friend,أفضل صديق,जिगरी दोस्त
+life.relationships,roommate,رفيق السكن,सहवासी
+life.relationships,fiance,خطيب,मंगेतर
+life.relationships,bride,عروس,दुल्हन
+life.relationships,groom,عريس,दूल्हा
+life.relationships,wedding,زفاف,शादी
+life.relationships,engagement,خطوبة,सगाई
+life.relationships,newborn,مولود جديد,नवजात
+life.relationships,teenager,مراهق,किशोर
+life.relationships,toddler,طفل صغير,नन्हा बच्चा
+life.relationships,mother-in-law,حماة,सास
+life.relationships,father-in-law,حمو,ससुर
+life.relationships,sister-in-law,أخت الزوج,ननद
+life.relationships,son-in-law,زوج الابنة,दामाद
+life.relationships,daughter-in-law,زوجة الابن,बहू
+life.relationships,grandson,حفيد,पोता
+life.relationships,granddaughter,حفيدة,पोती
+life.relationships,ancestor,جد قديم,पूर्वज
+life.relationships,elder brother,أخ أكبر,बड़ा भाई
+life.relationships,younger sister,أخت صغرى,छोटी बहन
+life.relationships,elder sister,أخت كبرى,बड़ी बहन
+life.relationships,younger brother,أخ أصغر,छोटा भाई
+life.relationships,birthday,عيد ميلاد,जन्मदिन
+life.relationships,anniversary,ذكرى سنوية,वर्षगाँठ
+life.relationships,gift,هدية,उपहार
+life.relationships,invitation,دعوة,निमंत्रण
+life.restaurant,dessert menu,قائمة الحلويات,मिठाई की सूची
+life.restaurant,drinks menu,قائمة المشروبات,पेय सूची
+life.restaurant,special dish,طبق خاص,ख़ास व्यंजन
+life.restaurant,daily special,طبق اليوم,आज का ख़ास
+life.restaurant,vegetarian dish,طبق نباتي,शाकाहारी व्यंजन
+life.restaurant,reserve a table,حجز طاولة,मेज़ आरक्षित करना
+life.restaurant,window table,طاولة بجانب النافذة,खिड़की वाली मेज़
+life.restaurant,extra spicy,حار جدا,बहुत तीखा
+life.restaurant,less salt,ملح أقل,कम नमक
+life.restaurant,no sugar,بدون سكر,बिना चीनी
+life.restaurant,refill,إعادة تعبئة,दोबारा भरना
+life.restaurant,ketchup,كاتشب,केचप
+life.restaurant,mayonnaise,مايونيز,मेयोनेज़
+life.restaurant,chutney sauce,صلصة,चटनी
+life.restaurant,pickle,مخلل,अचार
+life.restaurant,soup,شوربة,सूप
+life.restaurant,salad,سلطة,सलाद
+life.senses,scent,رائحة عطرة,सुगंध
+life.senses,stench,رائحة كريهة,दुर्गंध
+life.senses,echo,صدى,गूँज
+life.senses,whisper sound,همس,फुसफुसाहट
+life.senses,shine,لمعان,चमक
+life.senses,dull,باهت,मंद
+life.senses,sticky,لزج,चिपचिपा
+life.senses,slippery feel,زلق,फिसलन भरा
+life.senses,sharp,حاد,तेज़ धार वाला
+life.senses,blunt,غير حاد,कुंद
+life.senses,heavy,ثقيل,भारी
+life.senses,light weight,خفيف,हल्का
+life.senses,warm,دافئ,गुनगुना
+life.senses,cool,بارد منعش,ठंडा-ठंडा
+life.senses,dry,جاف,सूखा
+life.senses,wet,مبلل,गीला
+life.senses,spicy taste,طعم حار,तीखा स्वाद
+life.senses,tasteless,بلا طعم,फीका स्वाद
+life.shopping,shopping bag,كيس تسوق,खरीदारी का थैला
+life.shopping,coupon,قسيمة,कूपन
+life.shopping,warranty,ضمان,गारंटी
+life.shopping,exchange,استبدال,अदला-बदली
+life.shopping,checkout,الدفع,भुगतान काउंटर
+life.shopping,queue,طابور,कतार
+life.shopping,wholesale,جملة,थोक
+life.shopping,retail,تجزئة,खुदरा
+life.shopping,price tag,بطاقة السعر,मूल्य पर्ची
+life.shopping,out of stock,نفد المخزون,स्टॉक ख़त्म
+life.shopping,in stock,متوفر,उपलब्ध
+life.shopping,new arrival,وصل حديثا,नया आया
+life.shopping,second hand,مستعمل,पुराना
+life.shopping,bill amount,فاتورة,बिल
+life.shopping,total price,السعر الإجمالي,कुल दाम
+life.shopping,tax,ضريبة,कर
+life.shopping,cash on delivery,الدفع عند الاستلام,डिलीवरी पर भुगतान
+life.spices_grains,nutmeg,جوزة الطيب,जायफल
+life.spices_grains,bay leaf,ورق الغار,तेज पत्ता
+life.spices_grains,fennel,شمر,सौंफ़
+life.spices_grains,mustard seeds,بذور الخردل,सरसों के दाने
+life.spices_grains,carom seeds,بذور الكرم,अजवाइन
+life.spices_grains,red chili powder,مسحوق الفلفل الأحمر,लाल मिर्च पाउडर
+life.spices_grains,garam masala,غارام ماسالا,गरम मसाला
+life.spices_grains,asafoetida,حلتيت,हींग
+life.spices_grains,dried ginger,زنجبيل مجفف,सोंठ
+life.spices_grains,poppy seeds,بذور الخشخاش,खसखस
+life.spices_grains,brown rice,أرز بني,भूरा चावल
+life.spices_grains,basmati rice,أرز بسمتي,बासमती चावल
+life.spices_grains,millet,دخن,बाजरा
+life.spices_grains,sorghum,ذرة رفيعة,ज्वार
+life.spices_grains,corn flour,نشا الذرة,मक्के का आटा
+life.spices_grains,wheat flour,دقيق القمح,गेहूँ का आटा
+life.spices_grains,gram flour,دقيق الحمص,बेसन
+life.spices_grains,split lentils,عدس مجروش,दाल
+life.spices_grains,black gram,ماش أسود,उड़द
+life.spices_grains,mung beans,فول المونج,मूँग
+life.spices_grains,kidney beans,فاصوليا حمراء,राजमा
+life.spices_grains,sea salt,ملح بحري,समुद्री नमक
+life.spices_grains,rock salt,ملح صخري,सेंधा नमक
+life.spices_grains,brown sugar,سكر بني,भूरी चीनी
+life.spices_grains,jaggery,دبس السكر,गुड़
+life.sweets_snacks,gulab jamun,جولاب جامون,गुलाब जामुन
+life.sweets_snacks,jalebi,جلابي,जलेबी
+life.sweets_snacks,laddu,لادو,लड्डू
+life.sweets_snacks,samosa,سمبوسة,समोसा
+life.sweets_snacks,pakora,باكورا,पकौड़ा
+life.sweets_snacks,kheer,كير,खीर
+life.sweets_snacks,halwa,حلوى,हलवा
+life.sweets_snacks,barfi,فادج,बर्फ़ी
+life.sweets_snacks,toffee,توفي,टॉफ़ी
+life.sweets_snacks,lollipop,مصاصة,लॉलीपॉप
+life.sweets_snacks,chewing gum,علكة,च्युइंग गम
+life.sweets_snacks,cotton candy,غزل البنات,बुढ़िया के बाल
+life.sweets_snacks,brownie,براوني,ब्राउनी
+life.sweets_snacks,cheesecake,تشيز كيك,चीज़केक
+life.sweets_snacks,cereal bar,لوح حبوب,अनाज की पट्टी
+life.sweets_snacks,trail mix,مكسرات مشكلة,मेवा मिश्रण
+life.sweets_snacks,crackers,بسكويت مالح,नमकीन बिस्कुट
+life.sweets_snacks,namkeen,وجبة خفيفة مالحة,नमकीन
+life.sweets_snacks,pretzels,بريتزل,प्रेट्ज़ल
+life.sweets_snacks,french fries,بطاطس مقلية,फ्रेंच फ्राइज़
+study.adjectives,curious,فضولي,जिज्ञासु
+study.adjectives,creative,مبدع,रचनात्मक
+study.adjectives,polite,مؤدب,विनम्र
+study.adjectives,honest,صادق,ईमानदार
+study.adjectives,famous,مشهور,प्रसिद्ध
+study.adjectives,popular,شعبي,लोकप्रिय
+study.adjectives,expensive,غالي,महँगा
+study.adjectives,cheap,رخيص,सस्ता
+study.adjectives,dangerous,خطير,ख़तरनाक
+study.adjectives,safe,آمن,सुरक्षित
+study.adjectives,beautiful,جميل,सुंदर
+study.adjectives,ugly,قبيح,कुरूप
+study.adjectives,healthy,صحي,स्वस्थ
+study.adjectives,sick,مريض,बीमार
+study.adjectives,rich,غني,अमीर
+study.adjectives,poor,فقير,गरीब
+study.adjectives,clever,ذكي,चतुर
+study.adjectives,strange,غريب,अजीब
+study.adjectives,normal,عادي,सामान्य
+study.adjectives,special,خاص,विशेष
+study.adjectives,common,شائع,आम
+study.adjectives,rare,نادر,दुर्लभ
+study.adjectives,correct,صحيح,सही
+study.adjectives,wrong,خاطئ,ग़लत
+study.adjectives,possible,ممكن,संभव
+study.adjectives,impossible,مستحيل,असंभव
+study.adjectives,sure,متأكد,निश्चित
+study.adverbs,quite,إلى حد ما,काफ़ी
+study.adverbs,really,حقا,सचमुच
+study.adverbs,maybe,ربما,शायद
+study.adverbs,probably,على الأرجح,संभवतः
+study.adverbs,certainly,بالتأكيد,निश्चित रूप से
+study.adverbs,suddenly,فجأة,अचानक
+study.adverbs,finally,أخيرا,आख़िरकार
+study.adverbs,first of all,أولا,सबसे पहले
+study.adverbs,then,ثم,फिर
+study.adverbs,later,لاحقا,बाद में
+study.adverbs,recently,مؤخرا,हाल ही में
+study.adverbs,nowadays,هذه الأيام,आजकल
+study.adverbs,far away,بعيدا,दूर
+study.adverbs,nearby,قريبا,पास
+study.adverbs,upstairs,في الأعلى,ऊपर की मंज़िल पर
+study.adverbs,downstairs,في الأسفل,नीचे की मंज़िल पर
+study.adverbs,abroad,في الخارج,विदेश में
+study.adverbs,nowhere,لا مكان,कहीं नहीं
+study.adverbs,anywhere,أي مكان,कहीं भी
+study.adverbs,at home,في المنزل,घर पर
+study.adverbs,for example,مثلا,उदाहरण के लिए
+study.business,meeting,اجتماع,बैठक
+study.business,presentation,عرض تقديمي,प्रस्तुति
+study.business,agenda,جدول الأعمال,कार्यसूची
+study.business,boss,رئيس العمل,मालिक
+study.business,office,مكتب عمل,दफ़्तर
+study.business,branch office,فرع,शाखा
+study.business,headquarters,المقر الرئيسي,मुख्यालय
+study.business,income,دخل,आय
+study.business,expense,مصروف,ख़र्च
+study.business,loss,خسارة,नुकसान
+study.business,tax payment,ضريبة,कर
+study.business,bank account,حساب بنكي,बैंक खाता
+study.business,loan,قرض,ऋण
+study.business,investment,استثمار,निवेश
+study.business,shareholder,مساهم,हिस्सेदार
+study.business,startup,شركة ناشئة,नया उद्यम
+study.business,competitor,منافس,प्रतिस्पर्धी
+study.business,sales,مبيعات,बिक्री
+study.business,supplier,مورد,आपूर्तिकर्ता
+study.business,delivery date,موعد التسليم,वितरण की तारीख़
+study.business,negotiation,تفاوض,वार्ता
+study.business,promotion,ترقية,पदोन्नति
+study.business,resignation,استقالة,इस्तीफ़ा
+study.business,overtime,عمل إضافي,अतिरिक्त समय
+study.business,work schedule,جدول العمل,कार्य-सूची
+study.business,job application,طلب توظيف,नौकरी का आवेदन
+study.business,vacancy,وظيفة شاغرة,रिक्ति
+study.business,business card,بطاقة عمل,व्यापार कार्ड
+study.calendar,weekday,يوم عمل,कार्यदिवस
+study.calendar,New Year,رأس السنة,नया साल
+study.calendar,Eid al-Fitr,عيد الفطر,ईद-उल-फ़ित्र
+study.calendar,Eid al-Adha,عيد الأضحى,ईद-उल-अज़हा
+study.calendar,Hijri calendar,التقويم الهجري,हिजरी कैलेंडर
+study.calendar,leap year,سنة كبيسة,लीप वर्ष
+study.calendar,decade,عقد,दशक
+study.calendar,century,قرن,सदी
+study.calendar,dawn,فجر,भोर
+study.calendar,sunrise,شروق,सूर्योदय
+study.calendar,sunset,غروب,सूर्यास्त
+study.calendar,dusk,غسق,गोधूलि
+study.calendar,evening,مساء,शाम
+study.calendar,morning,صباح,सुबह
+study.calendar,afternoon,بعد الظهر,दोपहर
+study.calendar,night,ليل,रात
+study.calendar,next week,الأسبوع القادم,अगला सप्ताह
+study.calendar,last week,الأسبوع الماضي,पिछला सप्ताह
+study.calendar,daily,يوميا,रोज़ाना
+study.calendar,weekly,أسبوعيا,साप्ताहिक
+study.calendar,monthly,شهريا,मासिक
+study.calendar,yearly,سنويا,वार्षिक
+study.calendar,date,تاريخ,तारीख़
+study.computing,screen,شاشة,परदा
+study.computing,mobile app,تطبيق جوال,मोबाइल ऐप
+study.computing,social media,وسائل التواصل,सोशल मीडिया
+study.computing,chat,دردشة,बातचीत
+study.computing,login,تسجيل الدخول,लॉग इन
+study.computing,logout,تسجيل الخروج,लॉग आउट
+study.computing,username,اسم المستخدم,उपयोगकर्ता नाम
+study.computing,cloud storage,تخزين سحابي,क्लाउड भंडारण
+study.computing,artificial intelligence,ذكاء اصطناعي,कृत्रिम बुद्धिमत्ता
+study.computing,algorithm,خوارزمية,कलन विधि
+study.computing,database,قاعدة بيانات,डेटाबेस
+study.computing,server,خادم,सर्वर
+study.computing,browser,متصفح,ब्राउज़र
+study.computing,search engine,محرك بحث,खोज इंजन
+study.computing,copy text,نسخ,नकल करना
+study.computing,paste,لصق,चिपकाना
+study.computing,screenshot,لقطة شاشة,स्क्रीनशॉट
+study.computing,online banking,الخدمات المصرفية عبر الإنترنت,ऑनलाइन बैंकिंग
+study.computing,cyber security,أمن سيبراني,साइबर सुरक्षा
+study.computing,website address,عنوان الموقع,वेबसाइट पता
+study.computing,encryption,تشفير,कूटलेखन
+study.documents,birth certificate,شهادة ميلاد,जन्म प्रमाणपत्र
+study.documents,marriage certificate,عقد زواج,विवाह प्रमाणपत्र
+study.documents,driving licence,رخصة قيادة,ड्राइविंग लाइसेंस
+study.documents,visa application,طلب تأشيرة,वीज़ा आवेदन
+study.documents,residence permit,إقامة,निवास अनुमति
+study.documents,tax form,نموذج ضريبي,कर फ़ॉर्म
+study.documents,bank statement,كشف حساب,बैंक विवरण
+study.documents,agreement,اتفاق,समझौता
+study.documents,notary,كاتب عدل,नोटरी
+study.documents,official letter,خطاب رسمي,सरकारी पत्र
+study.documents,application letter,رسالة طلب,आवेदन पत्र
+study.documents,ID number,رقم الهوية,पहचान संख्या
+study.documents,date of birth,تاريخ الميلاد,जन्म तिथि
+study.documents,place of birth,مكان الميلاد,जन्म स्थान
+study.documents,photocopy,نسخة مصورة,फ़ोटोकॉपी
+study.documents,attested copy,نسخة مصدقة,सत्यापित प्रति
+study.documents,passport photo,صورة جواز,पासपोर्ट फ़ोटो
+study.exams_study,study group,مجموعة دراسة,अध्ययन समूह
+study.exams_study,exam hall,قاعة الامتحان,परीक्षा कक्ष
+study.exams_study,question paper,ورقة الأسئلة,प्रश्न पत्र
+study.exams_study,answer sheet,ورقة الإجابة,उत्तर पुस्तिका
+study.exams_study,pass mark,درجة النجاح,उत्तीर्ण अंक
+study.exams_study,full marks,الدرجة الكاملة,पूर्णांक
+study.exams_study,result,نتيجة,परिणाम
+study.exams_study,report card,بطاقة التقرير,प्रगति पत्र
+study.exams_study,revision notes,ملاحظات المراجعة,संशोधन नोट्स
+study.exams_study,essay,مقال,निबंध
+study.exams_study,thesis,رسالة علمية,शोध प्रबंध
+study.exams_study,course,مقرر,पाठ्यक्रम
+study.exams_study,seminar,ندوة,संगोष्ठी
+study.exams_study,graduation ceremony,تخرج,दीक्षांत समारोह
+study.exams_study,tuition,دروس خصوصية,ट्यूशन
+study.exams_study,entrance exam,امتحان القبول,प्रवेश परीक्षा
+study.exams_study,oral exam,امتحان شفهي,मौखिक परीक्षा
+study.exams_study,mock test,اختبار تجريبي,नमूना परीक्षा
+study.exams_study,study plan,خطة دراسة,अध्ययन योजना
+study.language_learning,grammar rule,قاعدة نحوية,व्याकरण नियम
+study.language_learning,verb,فعل,क्रिया
+study.language_learning,noun,اسم,संज्ञा
+study.language_learning,adjective,صفة,विशेषण
+study.language_learning,adverb,ظرف,क्रियाविशेषण
+study.language_learning,pronoun,ضمير,सर्वनाम
+study.language_learning,preposition word,حرف جر,संबंधबोधक
+study.language_learning,tense,زمن,काल
+study.language_learning,singular,مفرد,एकवचन
+study.language_learning,plural,جمع,बहुवचन
+study.language_learning,masculine,مذكر,पुल्लिंग
+study.language_learning,feminine,مؤنث,स्त्रीलिंग
+study.language_learning,synonym,مرادف,पर्यायवाची
+study.language_learning,antonym,ضد,विलोम
+study.language_learning,proverb,مثل,कहावत
+study.language_learning,idiom,تعبير اصطلاحي,मुहावरा
+study.language_learning,punctuation,علامات الترقيم,विराम चिह्न
+study.language_learning,capital letter,حرف كبير,बड़ा अक्षर
+study.language_learning,mother tongue,لغة أم,मातृभाषा
+study.language_learning,foreign language,لغة أجنبية,विदेशी भाषा
+study.language_learning,dialect,لهجة,बोली
+study.language_learning,subtitle,ترجمة نصية,उपशीर्षक
+study.language_learning,flashcard,بطاقة تعليمية,फ़्लैशकार्ड
+study.language_learning,listening,استماع,सुनना
+study.language_learning,speaking,تحدث,बोलना
+study.math,plus,زائد,जोड़
+study.math,minus,ناقص,घटाव
+study.math,equals,يساوي,बराबर
+study.math,greater than,أكبر من,से बड़ा
+study.math,less than,أصغر من,से छोटा
+study.math,square root,جذر تربيعي,वर्गमूल
+study.math,power,قوة,घात
+study.math,ratio,نسبة,अनुपात
+study.math,graph,رسم بياني,आलेख
+study.math,chart,مخطط,चार्ट
+study.math,diameter,قطر,व्यास
+study.math,radius,نصف قطر,त्रिज्या
+study.math,cube,مكعب,घन
+study.math,sphere,كرة,गोला
+study.math,cylinder,أسطوانة,बेलन
+study.math,cone,مخروط,शंकु
+study.math,parallel,متوازٍ,समानांतर
+study.math,perpendicular,عمودي,लंबवत
+study.math,prime number,عدد أولي,अभाज्य संख्या
+study.math,factor,عامل,गुणनखंड
+study.math,multiple,مضاعف,गुणज
+study.math,remainder,باقي القسمة,शेषफल
+study.math,maximum,أقصى,अधिकतम
+study.math,minimum,أدنى,न्यूनतम
+study.math,probability,احتمال,संभावना
+study.math,statistics,إحصاء,सांख्यिकी
+study.math,negative number,عدد سالب,ऋणात्मक संख्या
+study.math,positive number,عدد موجب,धनात्मक संख्या
+study.math,whole number,عدد صحيح,पूर्ण संख्या
+study.media_news,breaking news,خبر عاجل,ताज़ा ख़बर
+study.media_news,editor,محرر,संपादक
+study.media_news,reporter,مراسل,संवाददाता
+study.media_news,live,مباشر,सीधा प्रसारण
+study.media_news,episode,حلقة,कड़ी
+study.media_news,series,مسلسل,धारावाहिक
+study.media_news,film,فيلم,फ़िल्म
+study.media_news,trailer,مقطع دعائي,ट्रेलर
+study.media_news,weather report,تقرير الطقس,मौसम की रिपोर्ट
+study.media_news,sports news,أخبار رياضية,खेल समाचार
+study.media_news,social media post,منشور,पोस्ट
+study.media_news,comment,تعليق,टिप्पणी
+study.media_news,like button,إعجاب,पसंद
+study.media_news,share,مشاركة,साझा करना
+study.media_news,follow,متابعة,अनुसरण
+study.media_news,hashtag,وسم,हैशटैग
+study.media_news,fake news,أخبار كاذبة,झूठी ख़बर
+study.media_news,newspaper stand,كشك جرائد,अख़बार की दुकान
+study.office_tech,scanner,ماسح ضوئي,स्कैनर
+study.office_tech,shredder,آلة تمزيق الورق,कागज़ कतरन मशीन
+study.office_tech,projector device,جهاز عرض,प्रोजेक्टर
+study.office_tech,whiteboard marker,قلم سبورة,बोर्ड मार्कर
+study.office_tech,sticky note,ورقة لاصقة,चिपकने वाला नोट
+study.office_tech,binder,مجلد حلقي,बाइंडर
+study.office_tech,hole punch,خرامة,छेद करने वाला
+study.office_tech,desk calculator,آلة حاسبة,कैलकुलेटर
+study.office_tech,desk lamp,مصباح مكتب,डेस्क लैंप
+study.office_tech,conference call,مكالمة جماعية,सम्मेलन कॉल
+study.office_tech,video conference,مؤتمر فيديو,वीडियो सम्मेलन
+study.office_tech,mouse pad,وسادة فأرة,माउस पैड
+study.office_tech,power strip,مشترك كهرباء,बिजली पट्टी
+study.office_tech,ink cartridge,خرطوشة حبر,स्याही कारतूस
+study.office_tech,paper tray,درج الورق,कागज़ ट्रे
+study.opposites,inside,داخل,अंदर
+study.opposites,outside,خارج,बाहर
+study.opposites,up,أعلى,ऊपर
+study.opposites,down,أسفل,नीचे
+study.opposites,front,أمام,आगे
+study.opposites,back,خلف,पीछे
+study.opposites,begin,بداية,शुरुआत
+study.opposites,end,نهاية,अंत
+study.opposites,true,حقيقي,सच
+study.opposites,false,زائف,झूठ
+study.opposites,sweet,حلو,मीठा
+study.opposites,bitter,مر,कड़वा
+study.opposites,wide,واسع,चौड़ा
+study.opposites,narrow,ضيق,तंग
+study.opposites,thick,سميك,मोटा
+study.opposites,thin,رفيع,पतला
+study.opposites,tall,طويل,लंबा
+study.opposites,short,قصير,ठिगना
+study.opposites,high,مرتفع,ऊँचा
+study.opposites,low,منخفض,नीचा
+study.opposites,more,أكثر,अधिक
+study.opposites,less,أقل,कम
+study.opposites,always,دائما,हमेशा
+study.opposites,never,أبدا,कभी नहीं
+study.opposites,win,فوز,जीत
+study.opposites,lose,خسارة,हार
+study.opposites,love,حب,प्यार
+study.opposites,hate,كره,नफ़रत
+study.phone_comm,dial,يطلب الرقم,नंबर मिलाना
+study.phone_comm,ringtone,نغمة الرنين,रिंगटोन
+study.phone_comm,missed call,مكالمة فائتة,छूटी हुई कॉल
+study.phone_comm,low battery,بطارية ضعيفة,कम बैटरी
+study.phone_comm,no network,لا توجد شبكة,नेटवर्क नहीं
+study.phone_comm,mobile data,بيانات الجوال,मोबाइल डेटा
+study.phone_comm,recharge,شحن الرصيد,रिचार्ज
+study.phone_comm,speaker phone,مكبر الصوت,स्पीकर फ़ोन
+study.phone_comm,mute,كتم الصوت,आवाज़ बंद
+study.phone_comm,volume,مستوى الصوت,आवाज़ का स्तर
+study.phone_comm,phone screen,شاشة الهاتف,फ़ोन की स्क्रीन
+study.phone_comm,lock screen,شاشة القفل,लॉक स्क्रीन
+study.phone_comm,emoji,رمز تعبيري,इमोजी
+study.phone_comm,voice message,رسالة صوتية,आवाज़ संदेश
+study.phone_comm,group chat,محادثة جماعية,समूह चैट
+study.phone_comm,emergency number,رقم الطوارئ,आपातकालीन नंबर
+study.phone_comm,area code,رمز المنطقة,क्षेत्र कोड
+study.prepositions,along,على طول,के साथ-साथ
+study.prepositions,beyond,ما وراء,के पार
+study.prepositions,except,ما عدا,को छोड़कर
+study.prepositions,including,بما في ذلك,सहित
+study.prepositions,instead of,بدلا من,के बजाय
+study.prepositions,according to,وفقا لـ,के अनुसार
+study.prepositions,because of,بسبب,के कारण
+study.prepositions,since,منذ,से
+study.prepositions,by means of,بواسطة,द्वारा
+study.prepositions,despite,رغم,के बावजूद
+study.prepositions,like,مثل,की तरह
+study.prepositions,as a,كـ,के रूप में
+study.prepositions,against,ضد,के विरुद्ध
+study.prepositions,over,فوق,के ऊपर
+study.prepositions,below,تحت,के नीचे
+study.prepositions,into,إلى داخل,के अंदर
+study.quantities,couple,اثنان,जोड़ी
+study.quantities,several,عدة,कई
+study.quantities,plenty,وفرة,बहुत सारा
+study.quantities,most,معظم,अधिकांश
+study.quantities,every,كل,हर
+study.quantities,whole,كامل,पूरा
+study.quantities,part,جزء,हिस्सा
+study.quantities,extra,إضافي,अतिरिक्त
+study.quantities,tonne,طن,टन
+study.quantities,pound,رطل,पाउंड
+study.quantities,ounce,أونصة,औंस
+study.quantities,mile,ميل,मील
+study.quantities,yard,ياردة,गज
+study.quantities,inch,بوصة,इंच
+study.quantities,foot,قدم,फ़ुट
+study.quantities,gallon,جالون,गैलन
+study.quantities,milliliter,ملليلتر,मिलीलीटर
+study.quantities,square meter,متر مربع,वर्ग मीटर
+study.quantities,hectare,هكتار,हेक्टेयर
+study.school,blackboard,سبورة,श्यामपट
+study.school,chalk,طباشير,चॉक
+study.school,school desk,مقعد دراسي,बेंच
+study.school,school bag,حقيبة مدرسية,स्कूल बैग
+study.school,lunch break,استراحة غداء,भोजन अवकाश
+study.school,recess,فسحة,मध्यांतर
+study.school,principal,مدير مدرسة,प्रधानाचार्य
+study.school,kindergarten,روضة,बालवाड़ी
+study.school,primary school,مدرسة ابتدائية,प्राथमिक विद्यालय
+study.school,high school,مدرسة ثانوية,उच्च विद्यालय
+study.school,college,كلية,महाविद्यालय
+study.school,class teacher,معلم الصف,कक्षा शिक्षक
+study.school,school bus,حافلة مدرسية,स्कूल बस
+study.school,assembly,طابور صباحي,सभा
+study.school,school fees,رسوم مدرسية,स्कूल की फ़ीस
+study.school,attendance,حضور,उपस्थिति
+study.school,compass box,علبة هندسة,ज्यामिति बॉक्स
+study.school,sports day,يوم رياضي,खेल दिवस
+study.school,field trip,رحلة مدرسية,शैक्षिक भ्रमण
+study.science_lab,chemical,مادة كيميائية,रसायन
+study.science_lab,acid,حمض,अम्ल
+study.science_lab,alkali,قلوي,क्षार
+study.science_lab,reaction,تفاعل,अभिक्रिया
+study.science_lab,mixture,خليط,मिश्रण
+study.science_lab,solution,محلول,घोल
+study.science_lab,evaporation,تبخر,वाष्पीकरण
+study.science_lab,melting,ذوبان,पिघलना
+study.science_lab,freezing,تجمد,जमना
+study.science_lab,boiling point,درجة الغليان,क्वथनांक
+study.science_lab,friction,احتكاك,घर्षण
+study.science_lab,speed,سرعة,गति
+study.science_lab,light,ضوء,प्रकाश
+study.science_lab,sound wave,موجة صوتية,ध्वनि तरंग
+study.science_lab,electric current,تيار كهربائي,विद्युत धारा
+study.science_lab,lens,عدسة,लेंस
+study.science_lab,prism,منشور,प्रिज़्म
+study.science_lab,safety rule,قاعدة السلامة,सुरक्षा नियम
+study.science_lab,data points,بيانات,आँकड़े
+study.science_lab,conclusion,استنتاج,निष्कर्ष
+study.science_lab,evidence,دليل,प्रमाण
+study.science_lab,sample,عينة,नमूना
+study.science_lab,dissolve,يذوب,घुलना
+study.science_lab,mineral,معدن,खनिज
+study.subjects,Arabic language,اللغة العربية,अरबी भाषा
+study.subjects,English language,اللغة الإنجليزية,अंग्रेज़ी
+study.subjects,Hindi language,اللغة الهندية,हिंदी
+study.subjects,religion,الدين,धर्म
+study.subjects,ethics,الأخلاق,नीतिशास्त्र
+study.subjects,sociology,علم الاجتماع,समाजशास्त्र
+study.subjects,politics,السياسة,राजनीति
+study.subjects,music,الموسيقى,संगीत
+study.subjects,drama,المسرح,नाटक
+study.subjects,algebra,الجبر,बीजगणित
+study.subjects,geometry,الهندسة,ज्यामिति
+study.subjects,trigonometry,حساب المثلثات,त्रिकोणमिति
+study.subjects,calculus,التفاضل والتكامل,कलन
+study.subjects,zoology,علم الحيوان,प्राणी विज्ञान
+study.subjects,botany,علم النبات,वनस्पति विज्ञान
+study.subjects,geology,الجيولوجيا,भूविज्ञान
+study.subjects,archaeology,علم الآثار,पुरातत्व
+study.subjects,environmental science,علوم البيئة,पर्यावरण विज्ञान
+study.subjects,accounting,المحاسبة,लेखाशास्त्र
+study.subjects,commerce,التجارة,वाणिज्य
+study.subjects,architecture,العمارة,वास्तुकला
+study.subjects,nursing,التمريض,नर्सिंग
+study.subjects,journalism,الصحافة,पत्रकारिता
+study.verbs_daily,brush teeth,ينظف أسنانه,दाँत साफ़ करना
+study.verbs_daily,take a shower,يستحم,नहाना
+study.verbs_daily,get dressed,يلبس,कपड़े पहनना
+study.verbs_daily,make the bed,يرتب السرير,बिस्तर लगाना
+study.verbs_daily,have breakfast,يتناول الفطور,नाश्ता करना
+study.verbs_daily,go to work,يذهب إلى العمل,काम पर जाना
+study.verbs_daily,go to school,يذهب إلى المدرسة,स्कूल जाना
+study.verbs_daily,come home,يعود إلى المنزل,घर आना
+study.verbs_daily,do homework,يؤدي الواجب,गृहकार्य करना
+study.verbs_daily,watch television,يشاهد التلفاز,टीवी देखना
+study.verbs_daily,go to bed,يذهب إلى النوم,सोने जाना
+study.verbs_daily,fall asleep,يغفو,नींद आना
+study.verbs_daily,take a nap,يقيل,झपकी लेना
+study.verbs_daily,do laundry,يغسل الملابس,कपड़े धोना
+study.verbs_daily,wash dishes,يغسل الأواني,बर्तन धोना
+study.verbs_daily,clean the room,ينظف الغرفة,कमरा साफ़ करना
+study.verbs_daily,take out trash,يخرج القمامة,कचरा बाहर डालना
+study.verbs_daily,go shopping,يتسوق,ख़रीदारी करना
+study.verbs_daily,call a friend,يتصل بصديق,दोस्त को फ़ोन करना
+study.verbs_daily,take a walk,يتمشى,टहलना
+study.verbs_daily,read a book,يقرأ كتابا,किताब पढ़ना
+study.verbs_daily,listen to music,يستمع للموسيقى,संगीत सुनना
+study.verbs_daily,fast,يصوم,रोज़ा रखना
+study.verbs_mind,remind,يذكر,याद दिलाना
+study.verbs_mind,recall,يتذكر,स्मरण करना
+study.verbs_mind,predict,يتوقع,अनुमान लगाना
+study.verbs_mind,suppose,يفترض,मान लेना
+study.verbs_mind,trust,يثق,भरोसा करना
+study.verbs_mind,suspect,يشك,संदेह करना
+study.verbs_mind,admire,يعجب,सराहना
+study.verbs_mind,respect,يحترم,सम्मान करना
+study.verbs_mind,dream,يحلم,सपना देखना
+study.verbs_mind,worry,يقلق,चिंता करना
+study.verbs_mind,regret,يندم,पछताना
+study.verbs_mind,compare,يقارن,तुलना करना
+study.verbs_mind,solve,يحل,हल करना
+study.verbs_mind,reason,يستنتج,तर्क करना
+study.verbs_mind,expect,يتوقع حدوثا,उम्मीद करना
+study.verbs_mind,evaluate,يقيم,मूल्यांकन करना
+study.verbs_mind,surprise,يفاجئ,चौंकाना
+study.verbs_motion,step,يخطو,कदम रखना
+study.verbs_motion,hurry,يسرع,जल्दी करना
+study.verbs_motion,wander,يتجول,भटकना
+study.verbs_motion,crawl,يزحف,रेंगना
+study.verbs_motion,slide,ينزلق,फिसलना
+study.verbs_motion,roll,يتدحرج,लुढ़कना
+study.verbs_motion,bounce,يرتد,उछलना
+study.verbs_motion,kick,يركل,लात मारना
+study.verbs_motion,throw,يرمي,फेंकना
+study.verbs_motion,catch,يلتقط,पकड़ना
+study.verbs_motion,lift,يرفع,उठाना
+study.verbs_motion,drop,يسقط شيئا,गिराना
+study.verbs_motion,shake,يهز,हिलाना
+study.verbs_motion,bend,ينحني,झुकना
+study.verbs_motion,kneel,يركع,घुटने टेकना
+study.verbs_motion,spin,يدور,घूमना
+study.verbs_motion,cross,يعبر,पार करना
+study.verbs_motion,escape,يهرب,भागना
+study.verbs_motion,chase,يطارد,पीछा करना
+study.verbs_motion,wave hand,يلوح,हाथ हिलाना
+world.airport,boarding gate,بوابة الصعود,बोर्डिंग गेट
+world.airport,cabin crew,طاقم الطائرة,विमान कर्मी
+world.airport,air hostess,مضيفة طيران,विमान परिचारिका
+world.airport,seat number,رقم المقعد,सीट संख्या
+world.airport,hand luggage,حقيبة يد,हाथ का सामान
+world.airport,lost luggage,أمتعة مفقودة,खोया हुआ सामान
+world.airport,direct flight,رحلة مباشرة,सीधी उड़ान
+world.airport,connecting flight,رحلة ترانزيت,जुड़ी हुई उड़ान
+world.airport,flight number,رقم الرحلة,उड़ान संख्या
+world.airport,cancelled flight,رحلة ملغاة,रद्द उड़ान
+world.airport,duty free,سوق حرة,शुल्क मुक्त
+world.airport,control tower,برج المراقبة,नियंत्रण मीनार
+world.airport,airline,شركة طيران,विमान कंपनी
+world.airport,economy class,درجة سياحية,सामान्य श्रेणी
+world.airport,business class,درجة رجال الأعمال,व्यापार श्रेणी
+world.airport,seat belt sign,إشارة الحزام,पट्टी बाँधने का संकेत
+world.airport,turbulence,اضطراب جوي,हवाई हलचल
+world.birds_insects,woodpecker,نقار الخشب,कठफोड़वा
+world.birds_insects,kingfisher,رفراف,किलकिला
+world.birds_insects,hummingbird,طائر طنان,गुंजन पक्षी
+world.birds_insects,seagull,نورس,समुद्री चील
+world.birds_insects,crane bird,كركي,सारस
+world.birds_insects,stork,لقلق,बगुला
+world.birds_insects,nightingale,بلبل,बुलबुल
+world.birds_insects,cuckoo,وقواق,कोयल
+world.birds_insects,vulture,نسر,गिद्ध
+world.birds_insects,flamingo,فلامنغو,राजहंस
+world.birds_insects,wasp,دبور,ततैया
+world.birds_insects,firefly,يراعة,जुगनू
+world.birds_insects,cockroach,صرصور,तिलचट्टा
+world.birds_insects,cricket insect,صرصور الليل,झींगुर
+world.birds_insects,termite,نمل أبيض,दीमक
+world.birds_insects,worm,دودة,कीड़ा
+world.birds_insects,caterpillar,يرقة,इल्ली
+world.birds_insects,scorpion,عقرب,बिच्छू
+world.birds_insects,beak,منقار,चोंच
+world.buildings_places,town hall,دار البلدية,नगर निगम भवन
+world.buildings_places,court,محكمة,न्यायालय
+world.buildings_places,prison,سجن,कारागार
+world.buildings_places,cinema,سينما,सिनेमाघर
+world.buildings_places,theater,مسرح,रंगमंच
+world.buildings_places,shopping centre,مركز تسوق,ख़रीदारी केंद्र
+world.buildings_places,petrol station,محطة وقود,पेट्रोल पंप
+world.buildings_places,bus stand,موقف حافلات,बस अड्डा
+world.buildings_places,railway station,محطة قطار,रेलवे स्टेशन
+world.buildings_places,church,كنيسة,गिरजाघर
+world.buildings_places,temple,معبد,मंदिर
+world.buildings_places,cemetery,مقبرة,कब्रिस्तान
+world.buildings_places,embassy,سفارة,दूतावास
+world.buildings_places,zoo,حديقة حيوان,चिड़ियाघर
+world.buildings_places,beauty salon,صالون تجميل,ब्यूटी पार्लर
+world.buildings_places,barber shop,محل حلاقة,नाई की दुकान
+world.buildings_places,gym hall,صالة رياضية,व्यायामशाला
+world.buildings_places,warehouse,مستودع,गोदाम
+world.buildings_places,skyscraper,ناطحة سحاب,गगनचुंबी इमारत
+world.buildings_places,fort,حصن,क़िला
+world.buildings_places,palace,قصر,महल
+world.city_directions,roundabout,دوار,चौराहा
+world.city_directions,highway,طريق سريع,राजमार्ग
+world.city_directions,lane,زقاق,गली
+world.city_directions,road junction,تقاطع طرق,तिराहा
+world.city_directions,flyover,جسر علوي,ऊपरी पुल
+world.city_directions,underpass,نفق مشاة,भूमिगत पथ
+world.city_directions,bus stop,موقف حافلة,बस स्टॉप
+world.city_directions,taxi stand,موقف سيارات الأجرة,टैक्सी स्टैंड
+world.city_directions,city center,وسط المدينة,शहर का केंद्र
+world.city_directions,suburb,ضاحية,उपनगर
+world.city_directions,town,بلدة,क़स्बा
+world.city_directions,main road,الطريق الرئيسي,मुख्य सड़क
+world.city_directions,side street,شارع جانبي,बगल की गली
+world.city_directions,dead end,طريق مسدود,बंद गली
+world.city_directions,one way,اتجاه واحد,एकतरफ़ा मार्ग
+world.city_directions,pedestrian,مشاة,पैदल यात्री
+world.city_directions,signboard,لافتة,साइनबोर्ड
+world.countries,Afghanistan,أفغانستان,अफ़ग़ानिस्तान
+world.countries,Nepal,نيبال,नेपाल
+world.countries,Sri Lanka,سريلانكا,श्रीलंका
+world.countries,Bhutan,بوتان,भूटान
+world.countries,Maldives,المالديف,मालदीव
+world.countries,Thailand,تايلاند,थाईलैंड
+world.countries,Vietnam,فيتنام,वियतनाम
+world.countries,Singapore,سنغافورة,सिंगापुर
+world.countries,South Korea,كوريا الجنوبية,दक्षिण कोरिया
+world.countries,Philippines,الفلبين,फ़िलीपींस
+world.countries,Kuwait,الكويت,कुवैत
+world.countries,Qatar,قطر,क़तर
+world.countries,United Arab Emirates,الإمارات العربية المتحدة,संयुक्त अरब अमीरात
+world.countries,Oman,عمان,ओमान
+world.countries,Yemen,اليمن,यमन
+world.countries,Lebanon,لبنان,लेबनान
+world.countries,Palestine,فلسطين,फ़िलिस्तीन
+world.countries,Algeria,الجزائر,अल्जीरिया
+world.countries,Tunisia,تونس,ट्यूनीशिया
+world.countries,Libya,ليبيا,लीबिया
+world.countries,Sudan,السودان,सूडान
+world.countries,Kenya,كينيا,केन्या
+world.countries,Ethiopia,إثيوبيا,इथियोपिया
+world.countries,South Africa,جنوب أفريقيا,दक्षिण अफ़्रीका
+world.countries,Mexico,المكسيك,मेक्सिको
+world.countries,Argentina,الأرجنتين,अर्जेंटीना
+world.countries,Switzerland,سويسرا,स्विट्ज़रलैंड
+world.countries,Sweden,السويد,स्वीडन
+world.countries,Greece,اليونان,यूनान
+world.countries,Netherlands,هولندا,नीदरलैंड
+world.countries,Portugal,البرتغال,पुर्तगाल
+world.countries,Ukraine,أوكرانيا,यूक्रेन
+world.countries,New Zealand,نيوزيلندا,न्यूज़ीलैंड
+world.directions,northeast,الشمال الشرقي,उत्तर-पूर्व
+world.directions,southwest,الجنوب الغربي,दक्षिण-पश्चिम
+world.directions,north side,جهة الشمال,उत्तर की ओर
+world.directions,ahead,أمام,सामने
+world.directions,behind you,خلفك,आपके पीछे
+world.directions,on the left,على اليسار,बाईं ओर
+world.directions,on the right,على اليمين,दाईं ओर
+world.directions,at the corner,عند الزاوية,मोड़ पर
+world.directions,cross the road,اعبر الطريق,सड़क पार करो
+world.directions,follow the road,اتبع الطريق,सड़क पर चलते रहो
+world.directions,how far,كم المسافة,कितनी दूर
+world.directions,walking distance,مسافة مشي,पैदल दूरी
+world.directions,nearest,الأقرب,सबसे निकट
+world.directions,opposite side,الجهة المقابلة,दूसरी ओर
+world.directions,compass,بوصلة,दिशा सूचक
+world.directions,landmark,معلم,पहचान चिह्न
+world.environment,global warming,احتباس حراري,वैश्विक तापन
+world.environment,greenhouse effect,تأثير الصوبة,हरित गृह प्रभाव
+world.environment,ozone layer,طبقة الأوزون,ओज़ोन परत
+world.environment,deforestation,إزالة الغابات,वनों की कटाई
+world.environment,endangered species,أنواع مهددة,लुप्तप्राय प्रजाति
+world.environment,renewable energy,طاقة متجددة,नवीकरणीय ऊर्जा
+world.environment,fossil fuel,وقود أحفوري,जीवाश्म ईंधन
+world.environment,water pollution,تلوث المياه,जल प्रदूषण
+world.environment,air pollution,تلوث الهواء,वायु प्रदूषण
+world.environment,noise pollution,تلوث ضوضائي,ध्वनि प्रदूषण
+world.environment,compost,سماد عضوي,खाद
+world.environment,plant a tree,زراعة شجرة,पेड़ लगाना
+world.environment,national park,متنزه وطني,राष्ट्रीय उद्यान
+world.environment,flood,فيضان,बाढ़
+world.environment,landfill,مكب نفايات,कचरा भराव
+world.environment,ecosystem,نظام بيئي,पारिस्थितिकी तंत्र
+world.farm,dairy farm,مزرعة ألبان,डेयरी फ़ार्म
+world.farm,poultry farm,مزرعة دواجن,मुर्गी फ़ार्म
+world.farm,sow seeds,يبذر البذور,बीज बोना
+world.farm,water the field,يسقي الحقل,खेत सींचना
+world.farm,cut crops,يحصد المحصول,फ़सल काटना
+world.farm,plough,محراث,हल
+world.farm,sickle,منجل,दरांती
+world.farm,bullock cart,عربة ثيران,बैलगाड़ी
+world.farm,well,بئر,कुआँ
+world.farm,pesticide,مبيد حشري,कीटनाशक
+world.farm,organic farming,زراعة عضوية,जैविक खेती
+world.farm,seed,بذرة,बीज
+world.farm,sugarcane,قصب السكر,गन्ना
+world.farm,cotton,قطن,कपास
+world.farm,village farmer,مزارع قروي,किसान
+world.farm,farm land,أرض زراعية,कृषि भूमि
+world.farm,rural,ريفي,ग्रामीण
+world.farm_pets,pet dog,كلب أليف,पालतू कुत्ता
+world.farm_pets,pet cat,قطة أليفة,पालतू बिल्ली
+world.farm_pets,rabbit pet,أرنب أليف,पालतू खरगोश
+world.farm_pets,turtle pet,سلحفاة أليفة,पालतू कछुआ
+world.farm_pets,ox,ثور,बैल
+world.farm_pets,camel animal,جمل,ऊँट
+world.farm_pets,veterinarian,طبيب بيطري,पशु चिकित्सक
+world.farm_pets,fish tank,حوض سمك,मछली घर
+world.farm_pets,bird cage,قفص طيور,पक्षी पिंजरा
+world.farm_pets,pet shop,محل حيوانات أليفة,पालतू जानवर की दुकान
+world.farm_pets,stable,إسطبل,अस्तबल
+world.farm_pets,dog bark,نباح,भौंकना
+world.farm_pets,cat meow,مواء,म्याऊँ
+world.farm_pets,feed the animals,يطعم الحيوانات,जानवरों को खिलाना
+world.farm_pets,milk the cow,يحلب البقرة,गाय दुहना
+world.farm_pets,cowshed,حظيرة بقر,गोशाला
+world.geography,peninsula,شبه جزيرة,प्रायद्वीप
+world.geography,strait,مضيق,जलडमरूमध्य
+world.geography,canyon,وادٍ عميق,घाटी
+world.geography,glacier,نهر جليدي,हिमनद
+world.geography,equator,خط الاستواء,भूमध्य रेखा
+world.geography,latitude,خط العرض,अक्षांश
+world.geography,longitude,خط الطول,देशांतर
+world.geography,north pole,القطب الشمالي,उत्तरी ध्रुव
+world.geography,south pole,القطب الجنوبي,दक्षिणी ध्रुव
+world.geography,hemisphere,نصف الكرة,गोलार्ध
+world.geography,oasis,واحة,मरुद्यान
+world.geography,delta,دلتا,डेल्टा
+world.geography,cliff,جرف,चट्टान
+world.geography,swamp,مستنقع,दलदल
+world.geography,jungle,غابة استوائية,जंगल
+world.geography,river bank,ضفة النهر,नदी का किनारा
+world.geography,summit,قمة,शिखर
+world.geography,valley floor,قاع الوادي,घाटी का तल
+world.geography,sand dune,كثيب رملي,रेत का टीला
+world.hotel_tourism,check in,تسجيل الوصول,कमरे में प्रवेश
+world.hotel_tourism,room service,خدمة الغرف,कमरे की सेवा
+world.hotel_tourism,swimming pool,مسبح,तरण ताल
+world.hotel_tourism,hotel manager,مدير الفندق,होटल प्रबंधक
+world.hotel_tourism,extra bed,سرير إضافي,अतिरिक्त पलंग
+world.hotel_tourism,bill payment,دفع الفاتورة,बिल भुगतान
+world.hotel_tourism,city tour,جولة المدينة,शहर की सैर
+world.hotel_tourism,tour guide,مرشد سياحي,पर्यटक मार्गदर्शक
+world.hotel_tourism,travel agency,وكالة سفر,यात्रा एजेंसी
+world.hotel_tourism,brochure,كتيب,पुस्तिका
+world.hotel_tourism,ticket counter,شباك التذاكر,टिकट खिड़की
+world.hotel_tourism,local food,طعام محلي,स्थानीय भोजन
+world.hotel_tourism,traveler,مسافر,यात्री
+world.hotel_tourism,backpack,حقيبة ظهر,पीठ का थैला
+world.hotel_tourism,currency exchange,صرف العملات,मुद्रा विनिमय
+world.hotel_tourism,travel insurance,تأمين السفر,यात्रा बीमा
+world.hotel_tourism,monument,نصب تذكاري,स्मारक
+world.hotel_tourism,ruins,آثار,खंडहर
+world.jobs_sports,referee whistle,صافرة,सीटी
+world.jobs_sports,goalkeeper,حارس مرمى,गोलकीपर
+world.jobs_sports,captain,قائد الفريق,कप्तान
+world.jobs_sports,champion,بطل,विजेता
+world.jobs_sports,tournament,بطولة,प्रतियोगिता
+world.jobs_sports,cricket bat,مضرب كريكيت,बल्ला
+world.jobs_sports,race track,مضمار سباق,दौड़ पथ
+world.jobs_sports,swimming pool lane,حارة سباحة,तैराकी पथ
+world.jobs_sports,baker,خباز,नानबाई
+world.jobs_sports,journalist,صحفي,पत्रकार
+world.jobs_sports,photographer,مصور,छायाकार
+world.jobs_sports,architect designer,مصمم معماري,वास्तुकार
+world.jobs_sports,veterinary doctor,بيطري,पशु डॉक्टर
+world.jobs_sports,soldier,جندي,सैनिक
+world.jobs_sports,security guard,حارس أمن,चौकीदार
+world.jobs_sports,cleaner,عامل نظافة,सफ़ाईकर्मी
+world.jobs_sports,waiter job,نادل,बैरा
+world.jobs_sports,interpreter,مترجم فوري,दुभाषिया
+world.materials,fabric cloth,قماش,वस्त्र
+world.materials,bamboo material,خيزران,बाँस
+world.materials,jute,جوت,जूट
+world.materials,linen,كتان,अलसी का कपड़ा
+world.materials,nylon,نايلون,नायलॉन
+world.materials,polyester,بوليستر,पॉलिएस्टर
+world.materials,granite,غرانيت,ग्रेनाइट
+world.materials,sand material,رمل,बालू
+world.materials,gravel,حصى,बजरी
+world.materials,lead,رصاص,सीसा
+world.materials,zinc,زنك,जस्ता
+world.materials,brass,نحاس أصفر,पीतल
+world.materials,bronze,برونز,काँसा
+world.materials,diamond,ألماس,हीरा
+world.materials,pearl material,لؤلؤ,मोती
+world.materials,petrol,بنزين,पेट्रोल
+world.materials,oil crude,نفط,कच्चा तेल
+world.materials,coal,فحم,कोयला
+world.materials,natural gas,غاز طبيعي,प्राकृतिक गैस
+world.materials_shop,fabric shop,محل أقمشة,कपड़े की दुकान
+world.materials_shop,hardware shop,محل أدوات,हार्डवेयर की दुकान
+world.materials_shop,jeweler,صائغ,सुनार
+world.materials_shop,goldsmith ring,خاتم ذهب,सोने की अँगूठी
+world.materials_shop,necklace,عقد,हार
+world.materials_shop,bracelet,سوار,कंगन
+world.materials_shop,earrings,أقراط,बालियाँ
+world.materials_shop,ring,خاتم,अँगूठी
+world.materials_shop,watch,ساعة يد,कलाई घड़ी
+world.materials_shop,bargaining,مساومة,मोल-भाव
+world.materials_shop,packing,تغليف,पैकिंग
+world.materials_shop,stock,مخزون,भंडार
+world.materials_shop,cash counter,صندوق الدفع,नकद काउंटर
+world.materials_shop,wholesaler,تاجر جملة,थोक व्यापारी
+world.materials_shop,shop owner,صاحب المحل,दुकानदार
+world.nature_weather,hail,برد,ओला
+world.nature_weather,drizzle,رذاذ,फुहार
+world.nature_weather,heatwave,موجة حر,लू
+world.nature_weather,cold wave,موجة برد,शीत लहर
+world.nature_weather,monsoon,موسم الأمطار,मानसून
+world.nature_weather,cyclone,إعصار,चक्रवात
+world.nature_weather,sandstorm,عاصفة رملية,धूल भरी आँधी
+world.nature_weather,frost,صقيع,पाला
+world.nature_weather,dew,ندى,ओस
+world.nature_weather,mist,ضباب خفيف,कुहासा
+world.nature_weather,sunshine,ضوء الشمس,धूप
+world.nature_weather,cloudy,غائم,बादल छाए
+world.nature_weather,humid,رطب,उमस
+world.nature_weather,windy,عاصف,तेज़ हवा
+world.nature_weather,temperature degree,درجة حرارة,तापमान डिग्री
+world.nature_weather,forecast,توقعات,पूर्वानुमान
+world.nature_weather,season change,تغير الفصول,मौसम बदलना
+world.plants_trees,sapling,شتلة شجرة,पौधा
+world.plants_trees,orchid,أوركيد,ऑर्किड
+world.plants_trees,lotus,لوتس,कमल
+world.plants_trees,jasmine,ياسمين,चमेली
+world.plants_trees,marigold,قطيفة,गेंदा
+world.plants_trees,sunflower,دوار الشمس,सूरजमुखी
+world.plants_trees,tulip,توليب,ट्यूलिप
+world.plants_trees,lily,زنبق,कुमुदिनी
+world.plants_trees,neem tree,شجرة النيم,नीम
+world.plants_trees,banyan,بانيان,बरगद
+world.plants_trees,peepal,تين مقدس,पीपल
+world.plants_trees,cedar,أرز,देवदार
+world.plants_trees,willow,صفصاف,विलो
+world.plants_trees,thorn,شوكة,काँटा
+world.plants_trees,bark,لحاء,छाल
+world.plants_trees,forest tree,شجرة غابة,वन वृक्ष
+world.plants_trees,shrub,شجيرة,झाड़ी
+world.plants_trees,vine,كرمة,बेल
+world.professions,surgeon,جراح,शल्य चिकित्सक
+world.professions,dentist doctor,طبيب أسنان,दंत चिकित्सक
+world.professions,professor,أستاذ جامعي,प्राध्यापक
+world.professions,principal teacher,ناظر,मुख्य अध्यापक
+world.professions,architect,مهندس معماري,स्थापत्यकार
+world.professions,designer,مصمم,डिज़ाइनर
+world.professions,actor,ممثل,अभिनेता
+world.professions,singer,مغني,गायक
+world.professions,musician,موسيقي,संगीतकार
+world.professions,poet,شاعر,कवि
+world.professions,translator,مترجم,अनुवादक
+world.professions,banker,مصرفي,बैंककर्मी
+world.professions,cashier job,أمين صندوق,खजांची
+world.professions,merchant,تاجر,व्यापारी
+world.professions,fisherman,صياد,मछुआरा
+world.professions,barber,حلاق,नाई
+world.professions,painter,دهان,रंगसाज़
+world.professions,labourer,عامل,मज़दूर
+world.professions,mason,بناء,राजमिस्त्री
+world.professions,clerk,موظف كتابي,क्लर्क
+world.professions,secretary,سكرتير,सचिव
+world.professions,manager boss,مدير,प्रबंधक
+world.safety,fire alarm,إنذار حريق,आग की घंटी
+world.safety,smoke,دخان,धुआँ
+world.safety,evacuation,إخلاء,निकासी
+world.safety,rescue,إنقاذ,बचाव
+world.safety,life jacket,سترة نجاة,जीवन रक्षक जैकेट
+world.safety,danger sign,علامة خطر,ख़तरे का निशान
+world.safety,emergency number call,اتصال بالطوارئ,आपात कॉल
+world.safety,stay calm,ابق هادئا,शांत रहो
+world.safety,be careful,احذر,सावधान रहो
+world.safety,wet floor,أرضية مبللة,गीला फ़र्श
+world.safety,electric shock,صعقة كهربائية,बिजली का झटका
+world.safety,keep out,ممنوع الدخول,प्रवेश वर्जित
+world.safety,first aider,مسعف,प्राथमिक उपचारकर्ता
+world.safety,helmet required,الخوذة إلزامية,हेलमेट ज़रूरी
+world.safety,speed bump,مطب,गति अवरोधक
+world.safety,zebra crossing,ممر المشاة,ज़ेबरा क्रॉसिंग
+world.sea_life,squid,حبار,स्क्विड
+world.sea_life,sea turtle,سلحفاة بحرية,समुद्री कछुआ
+world.sea_life,stingray,رعاد,सागर चील
+world.sea_life,swordfish,سمك السيف,तलवार मछली
+world.sea_life,sea urchin,قنفذ البحر,समुद्री अर्चिन
+world.sea_life,sea cucumber,خيار البحر,समुद्री खीरा
+world.sea_life,reef,شعاب,चट्टानी भित्ति
+world.sea_life,pearl oyster,محارة لؤلؤ,मोती सीप
+world.sea_life,eel,ثعبان البحر,ईल
+world.sea_life,tuna fish,تونة,टूना मछली
+world.sea_life,whale shark,قرش الحوت,व्हेल शार्क
+world.sea_life,crab claw,كماشة,केकड़े का पंजा
+world.sea_life,coral reef,شعاب مرجانية,प्रवाल भित्ति
+world.sea_life,fishing boat,قارب صيد,मछली पकड़ने की नाव
+world.sea_life,fisherman net,شبكة صياد,जाल
+world.shapes_sizes,cube shape,شكل مكعب,घनाकार
+world.shapes_sizes,sphere shape,شكل كروي,गोलाकार
+world.shapes_sizes,cylinder shape,شكل أسطواني,बेलनाकार
+world.shapes_sizes,cone shape,شكل مخروطي,शंक्वाकार
+world.shapes_sizes,heart shape,شكل قلب,दिल का आकार
+world.shapes_sizes,spiral,حلزوني,कुंडलाकार
+world.shapes_sizes,zigzag,متعرج,टेढ़ा-मेढ़ा
+world.shapes_sizes,diagonal,قطري,विकर्ण
+world.shapes_sizes,medium,متوسط,मध्यम
+world.shapes_sizes,extra large,كبير جدا,बहुत बड़ा
+world.shapes_sizes,petite,صغير الحجم,छोटे आकार का
+world.shapes_sizes,bulky,ضخم,भारी-भरकम
+world.shapes_sizes,slim shape,رفيع,छरहरा आकार
+world.shapes_sizes,tall building,مبنى شاهق,ऊँची इमारत
+world.shapes_sizes,short rope,حبل قصير,छोटी रस्सी
+world.shapes_sizes,rectangle shape,شكل مستطيل,आयताकार
+world.space,solar system,المجموعة الشمسية,सौर मंडल
+world.space,Mercury,عطارد,बुध
+world.space,Venus,الزهرة,शुक्र
+world.space,Uranus,أورانوس,अरुण
+world.space,Neptune,نبتون,वरुण
+world.space,black hole,ثقب أسود,कृष्ण विवर
+world.space,meteor,شهاب,उल्का
+world.space,asteroid,كويكب,क्षुद्रग्रह
+world.space,space station,محطة فضائية,अंतरिक्ष स्टेशन
+world.space,spaceship,مركبة فضائية,अंतरिक्ष यान
+world.space,moon landing,الهبوط على القمر,चंद्रमा पर उतरना
+world.space,constellation,كوكبة,तारामंडल
+world.space,milky way,درب التبانة,आकाशगंगा
+world.space,sunrise sky,شروق الشمس,उदय
+world.space,new moon,هلال جديد,अमावस्या
+world.space,gravity pull,جاذبية,गुरुत्वाकर्षण
+world.sports_fitness,swimming,سباحة,तैराकी
+world.sports_fitness,cycling sport,ركوب الدراجات,साइकिलिंग
+world.sports_fitness,badminton game,ريشة طائرة,बैडमिंटन
+world.sports_fitness,table tennis,كرة الطاولة,टेबल टेनिस
+world.sports_fitness,hockey,هوكي,हॉकी
+world.sports_fitness,kabaddi,كابادي,कबड्डी
+world.sports_fitness,boxing,ملاكمة,मुक्केबाज़ी
+world.sports_fitness,weightlifting,رفع الأثقال,भारोत्तोलन
+world.sports_fitness,cricket match,مباراة كريكيت,क्रिकेट मैच
+world.sports_fitness,football match,مباراة كرة قدم,फ़ुटबॉल मैच
+world.sports_fitness,lap,لفة,चक्कर
+world.sports_fitness,stamina,قدرة التحمل,सहनशक्ति
+world.sports_fitness,squats,قرفصاء,उठक-बैठक
+world.sports_fitness,skipping rope,حبل القفز,रस्सी कूद
+world.sports_fitness,cool down,تهدئة الجسم,शांत करना
+world.sports_fitness,trainer,مدرب لياقة,प्रशिक्षक
+world.sports_fitness,score a goal,يسجل هدفا,गोल करना
+world.transport_travel,train ticket,تذكرة قطار,रेल टिकट
+world.transport_travel,bus ticket,تذكرة حافلة,बस टिकट
+world.transport_travel,platform,رصيف,प्लेटफ़ॉर्म
+world.transport_travel,timetable train,جدول المواعيد,समय सारणी
+world.transport_travel,toll,رسوم الطريق,पथकर
+world.transport_travel,driver's license,رخصة السواقة,चालक अनुज्ञप्ति
+world.transport_travel,road trip,رحلة برية,सड़क यात्रा
+world.transport_travel,traffic jam,ازدحام مروري,यातायात जाम
+world.transport_travel,parking,موقف سيارات,पार्किंग
+world.transport_travel,petrol pump,مضخة وقود,पेट्रोल भरना
+world.transport_travel,car repair,تصليح سيارة,गाड़ी की मरम्मत
+world.transport_travel,flat tire,إطار مثقوب,पंचर
+world.transport_travel,cab,سيارة أجرة,कैब
+world.transport_travel,ferry,عبارة,नौका
+world.transport_travel,cargo,شحنة,माल
+world.transport_travel,journey,رحلة طويلة,यात्रा
+world.transport_travel,destination point,وجهة,गंतव्य
+world.vehicles,gear,ناقل الحركة,गियर
+world.vehicles,accelerator,دواسة الوقود,एक्सेलरेटर
+world.vehicles,clutch,دبرياج,क्लच
+world.vehicles,headlight,مصباح أمامي,अगली बत्ती
+world.vehicles,windshield,زجاج أمامي,सामने का शीशा
+world.vehicles,mirror car,مرآة السيارة,पीछे देखने का शीशा
+world.vehicles,battery car,بطارية السيارة,गाड़ी की बैटरी
+world.vehicles,trunk,صندوق السيارة,डिक्की
+world.vehicles,auto rickshaw,توك توك,ऑटो रिक्शा
+world.vehicles,van,شاحنة صغيرة,वैन
+world.vehicles,jeep,جيب,जीप
+world.vehicles,excavator,حفارة,खुदाई मशीन
+world.vehicles,fire truck,سيارة إطفاء,दमकल गाड़ी
+world.vehicles,police car,سيارة شرطة,पुलिस गाड़ी
+world.vehicles,electric car,سيارة كهربائية,बिजली की गाड़ी
+world.vehicles,spare tire,إطار احتياطي,अतिरिक्त पहिया
+world.water_sea,lagoon,بحيرة ساحلية,लैगून
+world.water_sea,river mouth,مصب النهر,नदी का मुहाना
+world.water_sea,current,تيار مائي,जलधारा
+world.water_sea,foam,رغوة,झाग
+world.water_sea,sea breeze,نسيم البحر,समुद्री हवा
+world.water_sea,sea level,مستوى سطح البحر,समुद्र तल
+world.water_sea,swimming sea,سباحة بحرية,समुद्र में तैरना
+world.water_sea,drowning,غرق,डूबना
+world.water_sea,raft,طوف,बेड़ा
+world.water_sea,canoe,قارب خفيف,डोंगी
+world.water_sea,paddle,مجداف,चप्पू
+world.water_sea,ocean wave,موجة محيط,समुद्री लहर
+world.water_sea,port city,مدينة ساحلية,बंदरगाह नगर
+world.water_sea,boat trip,رحلة قارب,नाव की सवारी
+world.water_sea,water bottle sea,ماء,जल
+world.wild_animals,cheetah,فهد,चीता
+world.wild_animals,hyena,ضبع,लकड़बग्घा
+world.wild_animals,bison,بيسون,बाइसन
+world.wild_animals,moose,أيل,मूस
+world.wild_animals,buffalo wild,جاموس بري,जंगली भैंसा
+world.wild_animals,orangutan,إنسان الغاب,वनमानुष
+world.wild_animals,gorilla,غوريلا,गोरिल्ला
+world.wild_animals,chimpanzee,شمبانزي,चिंपैंज़ी
+world.wild_animals,koala,كوالا,कोआला
+world.wild_animals,polar bear,دب قطبي,ध्रुवीय भालू
+world.wild_animals,mongoose,نمس,नेवला
+world.wild_animals,bat,خفاش,चमगादड़
+world.wild_animals,lizard,سحلية,छिपकली
+world.wild_animals,frog,ضفدع,मेंढक
+world.wild_animals,hedgehog,قنفذ,साही
+world.wild_animals,porcupine,شيهم,सेही
+world.workplace_tools,laptop work,حاسوب محمول,लैपटॉप
+world.workplace_tools,desk drawer,درج المكتب,मेज़ की दराज़
+world.workplace_tools,stamp pad,وسادة ختم,मुहर पैड
+world.workplace_tools,seal,ختم,मुहर
+world.workplace_tools,ledger,دفتر حسابات,बही
+world.workplace_tools,time card,بطاقة دوام,उपस्थिति कार्ड
+world.workplace_tools,tool kit,عدة أدوات,औज़ार की पेटी
+world.workplace_tools,ladder tool,سلم عمل,कामकाज की सीढ़ी
+world.workplace_tools,welding,لحام,वेल्डिंग
+world.workplace_tools,work gloves,قفازات عمل,काम के दस्ताने
+world.workplace_tools,hard hat,خوذة عمال,कठोर टोपी
+world.workplace_tools,work boots,حذاء عمل,काम के जूते
+world.workplace_tools,scaffold,سقالة,मचान
+world.workplace_tools,conveyor,سير ناقل,पट्टा वाहक
+world.workplace_tools,generator,مولد كهرباء,जनरेटर
