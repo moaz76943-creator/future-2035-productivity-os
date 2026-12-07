@@ -49,9 +49,9 @@ class Taxonomy {
   final _leaves = <String, SecNode>{};
 
   static Taxonomy parse(String sectionsJson, String aliasJson) {
-    final t = jsonDecode(sectionsJson) as Map;
-    final a = jsonDecode(aliasJson) as Map;
-    SecNode node(SecKind k, Map m, List<SecNode> kids) => SecNode(
+    final t = jsonDecode(sectionsJson) as Map<String, dynamic>;
+    final a = jsonDecode(aliasJson) as Map<String, dynamic>;
+    SecNode node(SecKind k, Map<String, dynamic> m, List<SecNode> kids) => SecNode(
       kind: k,
       id: '${m['id']}',
       en: '${m['en']}',
@@ -59,20 +59,20 @@ class Taxonomy {
       children: kids,
     );
     final groups = [
-      for (final g in (t['groups'] as List).cast<Map>())
+      for (final g in (t['groups'] as List<dynamic>).cast<Map<String, dynamic>>())
         node(SecKind.group, g, [
-          for (final s in (g['sections'] as List).cast<Map>())
+          for (final s in (g['sections'] as List<dynamic>).cast<Map<String, dynamic>>())
             node(SecKind.section, s, [
-              for (final l in (s['leaves'] as List).cast<Map>()) node(SecKind.leaf, l, const []),
+              for (final l in (s['leaves'] as List<dynamic>).cast<Map<String, dynamic>>()) node(SecKind.leaf, l, const []),
             ]),
         ]),
     ];
     return Taxonomy._(
       groups,
-      {for (final e in (a['defaults'] as Map).entries) '${e.key}': '${e.value}'},
+      {for (final e in (a['defaults'] as Map<String, dynamic>).entries) '${e.key}': '${e.value}'},
       {
-        for (final e in (a['split'] as Map).entries)
-          '${e.key}': {for (final c in (e.value as Map).entries) '${c.key}': '${c.value}'},
+        for (final e in (a['split'] as Map<String, dynamic>).entries)
+          '${e.key}': {for (final c in (e.value as Map<String, dynamic>).entries) '${c.key}': '${c.value}'},
       },
     );
   }

@@ -16,16 +16,16 @@ class GithubWordPacks implements WordPackSource {
   GithubWordPacks({
     http.Client? client,
     Future<Directory> Function()? storage,
-    Future<Taxonomy> Function()? taxonomy,
+    this.taxonomy,
   }) : _client = client ?? http.Client(),
-       _storage = storage ?? getApplicationSupportDirectory,
-       _taxonomy = taxonomy;
+       _storage = storage ?? getApplicationSupportDirectory;
 
   static const _base =
       'https://raw.githubusercontent.com/moaz76943-creator/future-2035-productivity-os/content-packs/packs';
   final http.Client _client;
   final Future<Directory> Function() _storage;
-  final Future<Taxonomy> Function()? _taxonomy;
+  /// Loads the section tree; when set, every pack is regrouped into it.
+  final Future<Taxonomy> Function()? taxonomy;
   Taxonomy? _tax;
   final _cache = <String, WordPack>{};
   final _pending = <String, Future<WordPack>>{};
@@ -69,7 +69,7 @@ class GithubWordPacks implements WordPackSource {
   /// Parses a pack file and, when a taxonomy is wired in, regroups it into the section tree.
   Future<WordPack> _parse(String body, String code) async {
     final pack = WordPack.parse(body, code: code);
-    final load = _taxonomy;
+    final load = taxonomy;
     if (load == null) return pack;
     try {
       final t = _tax ??= await load();
@@ -91,7 +91,7 @@ class GithubWordPacks implements WordPackSource {
       if (j is! Map || j['levels'] is! Map) return const {};
       Taxonomy? t;
       try {
-        t = _tax ??= await _taxonomy?.call();
+        t = _tax ??= await taxonomy?.call();
       } on Object {
         t = null;
       }

@@ -95,7 +95,7 @@ void main() {
         .setPinned('g:body', true)
         .mergeInto('l:bathroom', 'l:kitchen_dishes');
     views = buildSectionTree(tax: tax, edits: edits, statsById: stats, nameOf: name, otherTitle: 'Mine');
-    expect(views.map((v) => v.node.id), ['home']..add('other'));
+    expect(views.map((v) => v.node.id), ['home', 'other']);
     expect(views.first.title, 'My house');
     expect(views.first.stats.total, 14);
     expect(views.first.children.single.shortcut.stats.total, 14);

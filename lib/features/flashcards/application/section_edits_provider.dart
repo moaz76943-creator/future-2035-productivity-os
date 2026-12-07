@@ -14,7 +14,7 @@ class SectionEditsNotifier extends AsyncNotifier<SectionEdits> {
   Future<SectionEdits> build() async =>
       SectionEdits.decode(await ref.read(databaseProvider).readValue(SectionEdits.storeKey));
 
-  Future<void> update(SectionEdits Function(SectionEdits) change) async {
+  Future<void> edit(SectionEdits Function(SectionEdits) change) async {
     final next = change(state.value ?? const SectionEdits());
     state = AsyncData(next);
     await ref.read(databaseProvider).writeValue(SectionEdits.storeKey, next.encode());
