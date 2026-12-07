@@ -171,11 +171,15 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
       _failed = false;
     });
     try {
-      final data = await (
+      var data = await (
         source.load(packCode(tag)),
         source.load(mineCode),
         source.load('en'),
       ).wait;
+      if (source is GithubWordPacks) {
+        final shared = await source.loadLevels();
+        data = (data.$1.withSharedLevels(shared), data.$2, data.$3);
+      }
       if (source is GithubWordPacks) {
         unawaited(source.prune({packCode(tag), mineCode, 'en'}));
       }

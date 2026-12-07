@@ -184,6 +184,22 @@ class WordPack {
     );
   }
 
+  /// This pack with the shared per-concept CEFR levels (`packs/levels.json`, computed once for every
+  /// language). Only CEFR packs take them; a word without a shared level keeps its own.
+  WordPack withSharedLevels(Map<String, String> shared) {
+    if (scale != 'CEFR' || shared.isEmpty) return this;
+    return WordPack(
+      names: names,
+      items: items,
+      emoji: emoji,
+      scale: scale,
+      levels: {for (final k in items.keys) k: shared[k] ?? levels[k] ?? ''},
+      fallbackMeanings: fallbackMeanings,
+      glosses: glosses,
+      branchOrder: branchOrder,
+    );
+  }
+
   /// Topic ids in file order ('home'), each with its branch ids ('home.kitchen').
   Map<String, List<String>> tree() {
     final t = <String, List<String>>{};
@@ -329,6 +345,25 @@ class GithubWordPacks implements WordPackSource {
     final pack = _cache[code] = WordPack.parse(body, code: code);
     await _save(code, body);
     return pack;
+  }
+
+  Map<String, String>? _levels;
+
+  /// The shared concept levels (one small file for all languages); empty when it is not there yet.
+  Future<Map<String, String>> loadLevels() async {
+    if (_levels case final l?) return l;
+    try {
+      final r = await _client.get(Uri.parse('$_base/levels.json')).timeout(const Duration(seconds: 20));
+      if (r.statusCode != 200) return const {};
+      final j = jsonDecode(utf8.decode(r.bodyBytes));
+      if (j is! Map || j['levels'] is! Map) return const {};
+      return _levels = {
+        for (final e in (j['levels'] as Map).entries)
+          if (e.value is String) '${e.key}': e.value as String,
+      };
+    } on Object {
+      return const {};
+    }
   }
 
   /// Deletes the saved packs of every language not in [keep] (the learning language, the learner's
