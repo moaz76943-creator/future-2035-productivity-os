@@ -2136,6 +2136,11 @@
    "en": "stomach",
    "note": ""
   },
+  "symptom": {
+   "emoji": "",
+   "en": "symptom",
+   "note": "subjective indication of a disease felt by the patient"
+  },
   "tendon": {
    "emoji": "",
    "en": "tendon",
@@ -2157,6 +2162,11 @@
    "emoji": "",
    "en": "tooth",
    "note": ""
+  },
+  "vaccine": {
+   "emoji": "",
+   "en": "vaccine",
+   "note": "biological preparation that provides immunity to a disease"
   },
   "vitamin": {
    "ar": "فيتامين",
@@ -3151,10 +3161,20 @@
    "en": "cuisine",
    "note": "style of cooking associated with a country or region"
   },
+  "culinary": {
+   "emoji": "",
+   "en": "culinary",
+   "note": "related to cooking or food preparation"
+  },
   "custard": {
    "emoji": "🍮",
    "en": "custard",
    "note": "a thick sweet dessert made with milk and eggs"
+  },
+  "delectable": {
+   "emoji": "",
+   "en": "delectable",
+   "note": "delicious and pleasing to eat"
   },
   "delicacy": {
    "emoji": "",
@@ -3332,6 +3352,11 @@
    "en": "orange",
    "note": "a round citrus fruit with sweet, juicy segments"
   },
+  "palatable": {
+   "emoji": "",
+   "en": "palatable",
+   "note": "pleasant or acceptable to taste"
+  },
   "pasta": {
    "ar": "معكرونة",
    "emoji": "",
@@ -3390,6 +3415,11 @@
    "emoji": "",
    "en": "sandwich",
    "note": ""
+  },
+  "savor": {
+   "emoji": "",
+   "en": "savor",
+   "note": "to fully enjoy the taste of food"
   },
   "savory": {
    "emoji": "",
