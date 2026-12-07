@@ -1,0 +1,1812 @@
+branch,en,ku
+home.furniture,chair,kursî
+home.furniture,table,mase
+home.furniture,sofa,
+home.furniture,bed,take
+home.furniture,wardrobe,
+home.furniture,bookshelf,
+home.furniture,desk,
+home.furniture,drawer,
+home.furniture,stool,
+home.furniture,armchair,
+home.furniture,cabinet,
+home.furniture,shelf,
+home.furniture,dining table,
+home.furniture,coffee table,
+home.furniture,mirror,neynik
+home.furniture,carpet,xalî
+home.furniture,curtain,perde
+home.furniture,cushion,
+home.furniture,bench,
+home.furniture,cupboard,
+home.furniture,crib,
+home.furniture,hanger,
+home.furniture,shoe rack,
+home.furniture,nightstand,
+home.house_rooms,living room,
+home.house_rooms,bedroom,
+home.house_rooms,kitchen,metbex
+home.house_rooms,bathroom,hemam
+home.house_rooms,toilet,
+home.house_rooms,hall,
+home.house_rooms,balcony,
+home.house_rooms,garage,
+home.house_rooms,attic,
+home.house_rooms,basement,
+home.house_rooms,roof,banî
+home.house_rooms,corridor,
+home.house_rooms,staircase,
+home.house_rooms,yard,
+home.house_rooms,garden,bexçe
+home.house_rooms,guest room,
+home.house_rooms,study room,
+home.house_rooms,storeroom,
+home.house_rooms,laundry room,
+home.house_rooms,entrance,
+home.house_rooms,ceiling,
+home.house_rooms,floor,
+home.house_rooms,wall,dîwar
+home.house_rooms,window sill,
+home.tools_repair,hammer,
+home.tools_repair,screwdriver,
+home.tools_repair,wrench,
+home.tools_repair,pliers,
+home.tools_repair,saw,
+home.tools_repair,drill,
+home.tools_repair,nail,
+home.tools_repair,screw,
+home.tools_repair,bolt,
+home.tools_repair,nut,
+home.tools_repair,ladder,
+home.tools_repair,toolbox,
+home.tools_repair,tape measure,
+home.tools_repair,glue,
+home.tools_repair,paintbrush,
+home.tools_repair,sandpaper,
+home.tools_repair,spirit level,
+home.tools_repair,flashlight,
+home.tools_repair,extension cord,
+home.tools_repair,spanner,
+home.tools_repair,chisel,
+home.tools_repair,shovel,
+home.tools_repair,rope,
+home.tools_repair,repair,
+home.electronics,television,
+home.electronics,remote control,
+home.electronics,computer,
+home.electronics,laptop,
+home.electronics,tablet,
+home.electronics,mobile phone,
+home.electronics,charger,
+home.electronics,battery,
+home.electronics,headset,
+home.electronics,keyboard,
+home.electronics,computer mouse,
+home.electronics,monitor,
+home.electronics,printer,
+home.electronics,camera,
+home.electronics,router,
+home.electronics,cable,
+home.electronics,plug,
+home.electronics,socket,
+home.electronics,switch,
+home.electronics,power bank,
+home.electronics,speaker,
+home.electronics,display,
+home.electronics,flash drive,
+home.electronics,smart watch,
+home.bedding_laundry,pillow,balgî
+home.bedding_laundry,blanket,lihêf
+home.bedding_laundry,bed sheet,
+home.bedding_laundry,mattress,
+home.bedding_laundry,quilt,
+home.bedding_laundry,pillowcase,
+home.bedding_laundry,duvet,
+home.bedding_laundry,detergent,
+home.bedding_laundry,washing machine,
+home.bedding_laundry,clothesline,
+home.bedding_laundry,clothes peg,
+home.bedding_laundry,iron,
+home.bedding_laundry,ironing board,
+home.bedding_laundry,laundry basket,
+home.bedding_laundry,fabric softener,
+home.bedding_laundry,stain,
+home.bedding_laundry,dryer,
+home.bedding_laundry,folded clothes,
+home.bedding_laundry,bed cover,
+home.bedding_laundry,prayer mat,
+home.cooking_tools,pot,
+home.cooking_tools,pan,
+home.cooking_tools,frying pan,
+home.cooking_tools,kettle,
+home.cooking_tools,ladle,
+home.cooking_tools,spatula,
+home.cooking_tools,whisk,
+home.cooking_tools,grater,
+home.cooking_tools,colander,
+home.cooking_tools,cutting board,
+home.cooking_tools,rolling pin,
+home.cooking_tools,measuring cup,
+home.cooking_tools,pressure cooker,
+home.cooking_tools,teapot,
+home.cooking_tools,tongs,
+home.cooking_tools,peeler,
+home.cooking_tools,baking tray,
+home.cooking_tools,lid,
+home.cooking_tools,mortar and pestle,
+home.cooking_tools,oven mitt,
+home.cooking_tools,blender,
+home.cooking_tools,strainer,
+home.cooking_tools,apron,
+home.doors_windows,door,derî
+home.doors_windows,window,pencere
+home.doors_windows,handle,
+home.doors_windows,lock,kilît
+home.doors_windows,key,mifte
+home.doors_windows,doorbell,
+home.doors_windows,hinge,
+home.doors_windows,gate,
+home.doors_windows,glass,
+home.doors_windows,curtain rod,
+home.doors_windows,shutter,
+home.doors_windows,doorway,
+home.doors_windows,frame,
+home.doors_windows,screen door,
+home.doors_windows,blinds,
+home.doors_windows,peephole,
+home.doors_windows,latch,
+home.doors_windows,knock,
+home.decor_light,lamp,lamba
+home.decor_light,light bulb,
+home.decor_light,chandelier,
+home.decor_light,candle,mûm
+home.decor_light,vase,
+home.decor_light,picture frame,
+home.decor_light,painting,
+home.decor_light,wallpaper,
+home.decor_light,clock,demjimêr
+home.decor_light,rug,
+home.decor_light,flower pot,
+home.decor_light,night light,
+home.decor_light,lantern,
+home.decor_light,shade,
+home.decor_light,ornament,
+home.decor_light,sunlight,
+home.decor_light,shadow,
+home.decor_light,bright,
+home.decor_light,dim,
+life.drinks,water,av
+life.drinks,juice,
+life.drinks,tea,çay
+life.drinks,coffee,
+life.drinks,milk,şîr
+life.drinks,lemonade,
+life.drinks,orange juice,
+life.drinks,apple juice,
+life.drinks,mineral water,
+life.drinks,sparkling water,
+life.drinks,soda,
+life.drinks,smoothie,
+life.drinks,milkshake,
+life.drinks,green tea,
+life.drinks,mint tea,
+life.drinks,hot chocolate,
+life.drinks,buttermilk,
+life.drinks,yogurt drink,
+life.drinks,coconut water,
+life.drinks,pomegranate juice,
+life.drinks,carrot juice,
+life.drinks,ice,
+life.drinks,cold drink,
+life.drinks,hot drink,
+life.drinks,thirsty,tî
+life.dairy_bakery,bread,nan
+life.dairy_bakery,butter,rûn
+life.dairy_bakery,cheese,penîr
+life.dairy_bakery,yogurt,
+life.dairy_bakery,cream,
+life.dairy_bakery,cake,
+life.dairy_bakery,biscuit,
+life.dairy_bakery,toast,
+life.dairy_bakery,bun,
+life.dairy_bakery,croissant,
+life.dairy_bakery,flour,
+life.dairy_bakery,dough,
+life.dairy_bakery,bakery,
+life.dairy_bakery,pie,
+life.dairy_bakery,muffin,
+life.dairy_bakery,baguette,
+life.dairy_bakery,flatbread,
+life.dairy_bakery,fresh cheese,
+life.dairy_bakery,ghee,
+life.dairy_bakery,cream cheese,
+life.dairy_bakery,sliced bread,
+life.dairy_bakery,whole wheat bread,
+life.dairy_bakery,egg,hêk
+life.dairy_bakery,baked,
+life.meat_fish,chicken,mirîşk
+life.meat_fish,beef,
+life.meat_fish,lamb,
+life.meat_fish,mutton,
+life.meat_fish,fish,masî
+life.meat_fish,shrimp,
+life.meat_fish,tuna,
+life.meat_fish,salmon,
+life.meat_fish,minced meat,
+life.meat_fish,meatball,
+life.meat_fish,kebab,
+life.meat_fish,grilled chicken,
+life.meat_fish,roast,
+life.meat_fish,steak,
+life.meat_fish,liver,
+life.meat_fish,turkey,
+life.meat_fish,sardine,
+life.meat_fish,crab,
+life.meat_fish,fish fillet,
+life.meat_fish,bone broth,
+life.meat_fish,halal meat,
+life.meat_fish,fresh fish,
+life.meat_fish,frozen meat,
+life.meat_fish,butcher,
+life.sweets_snacks,chocolate,
+life.sweets_snacks,candy,
+life.sweets_snacks,ice cream,
+life.sweets_snacks,cookie,
+life.sweets_snacks,chips,
+life.sweets_snacks,popcorn,
+life.sweets_snacks,nuts,
+life.sweets_snacks,almond,
+life.sweets_snacks,peanut,
+life.sweets_snacks,cashew,
+life.sweets_snacks,raisin,
+life.sweets_snacks,dates,
+life.sweets_snacks,honey,hingiv
+life.sweets_snacks,jam,
+life.sweets_snacks,pudding,
+life.sweets_snacks,sweet,
+life.sweets_snacks,baklava,
+life.sweets_snacks,donut,
+life.sweets_snacks,dried fruit,
+life.sweets_snacks,granola,
+life.sweets_snacks,pancake,
+life.sweets_snacks,snack,
+life.sweets_snacks,sugar,şekir
+life.sweets_snacks,sweetness,
+life.sweets_snacks,dessert,
+life.cooking_methods,boil,
+life.cooking_methods,fry,
+life.cooking_methods,bake,
+life.cooking_methods,grill,
+life.cooking_methods,steam,
+life.cooking_methods,roast,
+life.cooking_methods,stir,
+life.cooking_methods,chop,
+life.cooking_methods,slice,
+life.cooking_methods,peel,
+life.cooking_methods,mix,
+life.cooking_methods,knead,
+life.cooking_methods,pour,
+life.cooking_methods,season,demsal
+life.cooking_methods,wash vegetables,
+life.cooking_methods,cook,
+life.cooking_methods,heat,
+life.cooking_methods,cool down,
+life.cooking_methods,taste,
+life.cooking_methods,serve,
+life.cooking_methods,stew,
+life.cooking_methods,sprinkle,
+life.cooking_methods,cut into cubes,
+life.cooking_methods,cooked,
+life.restaurant,restaurant,
+life.restaurant,menu,
+life.restaurant,waiter,
+life.restaurant,bill,
+life.restaurant,table for two,
+life.restaurant,order,
+life.restaurant,breakfast,taştê
+life.restaurant,lunch,firavîn
+life.restaurant,dinner,şîv
+life.restaurant,starter,
+life.restaurant,main course,
+life.restaurant,tip,
+life.restaurant,napkin,
+life.restaurant,plate,teyr
+life.restaurant,fork,
+life.restaurant,spoon,kevçî
+life.restaurant,knife,kêr
+life.restaurant,cup,fîncan
+life.restaurant,bowl,tas
+life.restaurant,reservation,
+life.restaurant,delicious,
+life.restaurant,hungry,birçî
+life.restaurant,full,
+life.restaurant,takeaway,
+life.restaurant,chef,
+life.personal_care,soap,sabûn
+life.personal_care,shampoo,
+life.personal_care,toothbrush,
+life.personal_care,toothpaste,
+life.personal_care,towel,destmal
+life.personal_care,comb,şane
+life.personal_care,razor,
+life.personal_care,perfume,
+life.personal_care,lotion,
+life.personal_care,sunscreen,
+life.personal_care,nail clipper,
+life.personal_care,tissue,
+life.personal_care,deodorant,
+life.personal_care,hair oil,
+life.personal_care,cotton,
+life.personal_care,mouthwash,
+life.personal_care,miswak,
+life.personal_care,face wash,
+life.personal_care,hand wash,
+life.personal_care,bath,
+life.personal_care,haircut,
+life.personal_care,beard,
+life.personal_care,clean hands,
+life.personal_care,hygiene,
+life.personal_care,mirror,
+life.medical,medicine,bijîşkî
+life.medical,tablet,
+life.medical,syrup,
+life.medical,injection,
+life.medical,bandage,
+life.medical,thermometer,
+life.medical,fever,tayê
+life.medical,cough,kuxik
+life.medical,cold,
+life.medical,headache,serêş
+life.medical,stomachache,
+life.medical,toothache,
+life.medical,pain,êş
+life.medical,wound,birîn
+life.medical,first aid,
+life.medical,ambulance,
+life.medical,pharmacy,
+life.medical,nurse,hemşîre
+life.medical,dentist,
+life.medical,patient,nexweş
+life.medical,prescription,
+life.medical,surgery,
+life.medical,recovery,
+life.medical,healthy,saxlem
+life.personality,kind,dilovan
+life.personality,honest,rastgo
+life.personality,brave,mêrxas
+life.personality,patient,
+life.personality,polite,bi edeb
+life.personality,generous,comerd
+life.personality,funny,
+life.personality,smart,jîr
+life.personality,shy,
+life.personality,lazy,tembel
+life.personality,hardworking,
+life.personality,calm,aram
+life.personality,curious,
+life.personality,careful,
+life.personality,creative,
+life.personality,modest,
+life.personality,trustworthy,
+life.personality,friendly,
+life.personality,determined,
+life.personality,grateful,
+life.personality,stubborn,
+life.personality,responsible,
+life.personality,selfish,
+life.personality,cheerful,
+life.relationships,friend,heval
+life.relationships,neighbor,cîran
+life.relationships,colleague,
+life.relationships,classmate,
+life.relationships,teacher,mamoste
+life.relationships,guest,mêvan
+life.relationships,host,
+life.relationships,relative,
+life.relationships,cousin,
+life.relationships,uncle,
+life.relationships,aunt,
+life.relationships,grandfather,
+life.relationships,grandmother,
+life.relationships,nephew,
+life.relationships,niece,
+life.relationships,twin,
+life.relationships,husband,mêr
+life.relationships,wife,jin
+life.relationships,in-laws,
+life.relationships,stranger,xerîb
+life.relationships,community,
+life.relationships,trust,
+life.relationships,help,alîkarî
+life.relationships,visit,
+life.relationships,promise,soz
+life.shopping,shop,dikan
+life.shopping,market,bazar
+life.shopping,supermarket,
+life.shopping,price,biha
+life.shopping,discount,
+life.shopping,cash,
+life.shopping,credit card,
+life.shopping,receipt,
+life.shopping,basket,
+life.shopping,shopping cart,
+life.shopping,cashier,
+life.shopping,customer,
+life.shopping,seller,
+life.shopping,buy,
+life.shopping,sell,
+life.shopping,pay,
+life.shopping,change,
+life.shopping,expensive,
+life.shopping,cheap,erzan
+life.shopping,size,
+life.shopping,fit,
+life.shopping,bag,
+life.shopping,shopping list,
+life.shopping,open,
+life.shopping,closed,
+life.hobbies,reading,
+life.hobbies,drawing,
+life.hobbies,painting,
+life.hobbies,photography,
+life.hobbies,gardening,
+life.hobbies,cooking,
+life.hobbies,fishing,
+life.hobbies,hiking,
+life.hobbies,cycling,
+life.hobbies,swimming,melevanî
+life.hobbies,chess,şetrenc
+life.hobbies,puzzle,
+life.hobbies,collecting,
+life.hobbies,knitting,
+life.hobbies,sewing,
+life.hobbies,writing,
+life.hobbies,calligraphy,
+life.hobbies,travel,
+life.hobbies,camping,
+life.hobbies,football,futbol
+life.hobbies,cricket,
+life.hobbies,badminton,
+life.hobbies,volunteering,
+life.hobbies,learning,
+life.kids_play,toy,lîstok
+life.kids_play,ball,top
+life.kids_play,doll,
+life.kids_play,puzzle piece,
+life.kids_play,building blocks,
+life.kids_play,slide,
+life.kids_play,swing,
+life.kids_play,playground,
+life.kids_play,kite,firfirok
+life.kids_play,balloon,
+life.kids_play,crayon,
+life.kids_play,coloring book,
+life.kids_play,story,çîrok
+life.kids_play,hide and seek,
+life.kids_play,jump rope,
+life.kids_play,marbles,
+life.kids_play,toy car,
+life.kids_play,sandbox,
+life.kids_play,bicycle,bîsîklet
+life.kids_play,play,
+life.kids_play,laugh,kenîn
+life.kids_play,race,
+life.kids_play,game,lîstik
+life.kids_play,team,
+life.appearance,tall,bilind
+life.appearance,short,
+life.appearance,thin,zirav
+life.appearance,strong,bi hêz
+life.appearance,young,ciwan
+life.appearance,old,extiyar
+life.appearance,beautiful,bedew
+life.appearance,handsome,
+life.appearance,neat,
+life.appearance,black hair,
+life.appearance,long hair,
+life.appearance,curly hair,
+life.appearance,brown eyes,
+life.appearance,smile,bişirîn
+life.appearance,glasses,berçavk
+life.appearance,hat,kulav
+life.appearance,scarf,
+life.appearance,clean clothes,
+life.appearance,pale,
+life.appearance,tanned,
+life.appearance,wrinkle,
+life.appearance,face,rû
+life.appearance,height,bilindahî
+life.appearance,weight,
+life.senses,sight,
+life.senses,hearing,
+life.senses,smell,
+life.senses,taste,
+life.senses,touch,
+life.senses,see,
+life.senses,hear,
+life.senses,feel,
+life.senses,loud noise,
+life.senses,silence,bêdengî
+life.senses,sweet taste,
+life.senses,bitter,
+life.senses,salty,
+life.senses,sour taste,
+life.senses,soft,
+life.senses,rough,
+life.senses,smooth,
+life.senses,hot,germ
+life.senses,cold,sar
+life.senses,fragrant,
+life.senses,bright light,
+life.senses,sound,deng
+life.senses,color,reng
+life.senses,blurry,
+study.subjects,mathematics,matematîk
+study.subjects,science,zanist
+study.subjects,physics,fîzîk
+study.subjects,chemistry,kîmya
+study.subjects,biology,bîyolojî
+study.subjects,history,dîrok
+study.subjects,geography,erdnîgarî
+study.subjects,language,ziman
+study.subjects,literature,wêje
+study.subjects,grammar,
+study.subjects,art,huner
+study.subjects,physical education,
+study.subjects,computer science,
+study.subjects,economics,aborî
+study.subjects,philosophy,felsefe
+study.subjects,psychology,derûnnasî
+study.subjects,medicine,
+study.subjects,engineering,endezyarî
+study.subjects,law,huquq
+study.subjects,astronomy,astronomî
+study.subjects,handwriting,
+study.subjects,reading,
+study.subjects,spelling,
+study.subjects,subject,
+study.math,number,jimar
+study.math,addition,
+study.math,subtraction,
+study.math,multiplication,
+study.math,division,
+study.math,fraction,
+study.math,decimal,
+study.math,percentage,
+study.math,equation,
+study.math,angle,
+study.math,triangle,sêgoşe
+study.math,square,
+study.math,circle,cerge
+study.math,rectangle,
+study.math,line,xêz
+study.math,area,
+study.math,perimeter,
+study.math,volume,
+study.math,average,
+study.math,zero,sifir
+study.math,even number,
+study.math,odd number,
+study.math,total,
+study.math,calculate,
+study.science_lab,experiment,
+study.science_lab,microscope,
+study.science_lab,test tube,
+study.science_lab,beaker,
+study.science_lab,magnet,
+study.science_lab,atom,
+study.science_lab,molecule,
+study.science_lab,energy,enerjî
+study.science_lab,force,
+study.science_lab,gravity,
+study.science_lab,electricity,elektrîk
+study.science_lab,circuit,
+study.science_lab,temperature,germahî
+study.science_lab,measurement,
+study.science_lab,scale,
+study.science_lab,result,
+study.science_lab,hypothesis,
+study.science_lab,observation,
+study.science_lab,liquid,
+study.science_lab,solid,
+study.science_lab,gas,gaz
+study.science_lab,oxygen,oksîjen
+study.science_lab,cell,
+study.science_lab,laboratory,laboratûwar
+study.computing,program,
+study.computing,software,
+study.computing,hardware,
+study.computing,file,pelgeh
+study.computing,folder,
+study.computing,password,şîfre
+study.computing,internet,înternet
+study.computing,website,malper
+study.computing,email,e-name
+study.computing,download,
+study.computing,upload,
+study.computing,search,
+study.computing,click,
+study.computing,data,
+study.computing,code,
+study.computing,application,
+study.computing,network,
+study.computing,virus,
+study.computing,backup,
+study.computing,update,
+study.computing,account,
+study.computing,link,
+study.computing,save,
+study.computing,delete,
+study.phone_comm,phone call,têlefon
+study.phone_comm,message,peyam
+study.phone_comm,text message,
+study.phone_comm,contact,
+study.phone_comm,phone number,hejmara têlefonê
+study.phone_comm,signal,
+study.phone_comm,voicemail,
+study.phone_comm,video call,
+study.phone_comm,ring,
+study.phone_comm,answer the phone,
+study.phone_comm,hang up,
+study.phone_comm,busy line,
+study.phone_comm,wrong number,
+study.phone_comm,speak slowly,
+study.phone_comm,repeat please,
+study.phone_comm,call back,
+study.phone_comm,leave a message,
+study.phone_comm,send,
+study.phone_comm,receive,
+study.phone_comm,attachment,
+study.phone_comm,reply,
+study.phone_comm,forward,
+study.phone_comm,notification,
+study.phone_comm,online,
+study.adverbs,always,her gav
+study.adverbs,never,tu carî
+study.adverbs,sometimes,carinan
+study.adverbs,often,
+study.adverbs,usually,
+study.adverbs,rarely,
+study.adverbs,now,niha
+study.adverbs,soon,
+study.adverbs,already,
+study.adverbs,yet,
+study.adverbs,again,dîsa
+study.adverbs,together,bi hev re
+study.adverbs,quickly,bilez
+study.adverbs,slowly,hêdî
+study.adverbs,carefully,
+study.adverbs,well,
+study.adverbs,very,gelek
+study.adverbs,too,
+study.adverbs,almost,
+study.adverbs,only,tenê
+study.adverbs,here,li vir
+study.adverbs,there,li wir
+study.adverbs,everywhere,
+study.adverbs,today,îro
+study.adverbs,tomorrow,sibê
+study.adverbs,yesterday,duh
+study.prepositions,in,
+study.prepositions,on,
+study.prepositions,under,bin
+study.prepositions,above,
+study.prepositions,between,navbera
+study.prepositions,behind,li pişt
+study.prepositions,in front of,
+study.prepositions,next to,
+study.prepositions,near,nêzîk
+study.prepositions,inside,hundir
+study.prepositions,outside,derve
+study.prepositions,with,bi
+study.prepositions,without,bê
+study.prepositions,from,
+study.prepositions,to,
+study.prepositions,for,ji bo
+study.prepositions,about,
+study.prepositions,before,berî
+study.prepositions,after,piştî
+study.prepositions,during,
+study.prepositions,until,
+study.prepositions,across,
+study.prepositions,through,
+study.prepositions,towards,
+study.prepositions,around,
+study.verbs_motion,go,çûn
+study.verbs_motion,come,hatin
+study.verbs_motion,walk,meşîn
+study.verbs_motion,run,revîn
+study.verbs_motion,jump,bazdan
+study.verbs_motion,climb,
+study.verbs_motion,enter,ketin
+study.verbs_motion,leave,
+study.verbs_motion,arrive,gihîştin
+study.verbs_motion,return,vegerîn
+study.verbs_motion,turn,
+study.verbs_motion,stop,rawestîn
+study.verbs_motion,follow,
+study.verbs_motion,go across,
+study.verbs_motion,fall,
+study.verbs_motion,rise,
+study.verbs_motion,move,
+study.verbs_motion,travel,
+study.verbs_motion,fly,firîn
+study.verbs_motion,swim,melevanî kirin
+study.verbs_motion,ride,
+study.verbs_motion,drive,ajotin
+study.verbs_motion,carry,hilgirtin
+study.verbs_motion,push,pal dan
+study.verbs_motion,pull,kişandin
+study.verbs_mind,think,fikirîn
+study.verbs_mind,know,zanîn
+study.verbs_mind,understand,fêmkirin
+study.verbs_mind,remember,bîr kirin
+study.verbs_mind,forget,jibîr kirin
+study.verbs_mind,believe,bawer kirin
+study.verbs_mind,decide,biryar dan
+study.verbs_mind,imagine,
+study.verbs_mind,learn,fêr bûn
+study.verbs_mind,wonder,
+study.verbs_mind,guess,
+study.verbs_mind,doubt,
+study.verbs_mind,hope,
+study.verbs_mind,want,xwestin
+study.verbs_mind,need,
+study.verbs_mind,like,hez kirin
+study.verbs_mind,prefer,
+study.verbs_mind,choose,hilbijartin
+study.verbs_mind,agree,
+study.verbs_mind,disagree,
+study.verbs_mind,focus,
+study.verbs_mind,notice,
+study.verbs_mind,realize,
+study.verbs_mind,consider,
+study.business,company,pargîdanî
+study.business,manager,rêvebir
+study.business,employee,karmend
+study.business,salary,meaş
+study.business,contract,peyman
+study.business,customer service,
+study.business,profit,
+study.business,price list,
+study.business,invoice,
+study.business,meeting room,
+study.business,project,proje
+study.business,deadline,
+study.business,budget,
+study.business,client,
+study.business,partner,
+study.business,market,
+study.business,product,
+study.business,service,
+study.business,report,
+study.business,goal,armanc
+study.business,team leader,
+study.business,interview,
+study.business,resume,
+study.business,trade,bazirganî
+study.documents,document,belge
+study.documents,form,
+study.documents,signature,îmze
+study.documents,passport,pasaport
+study.documents,identity card,
+study.documents,certificate,
+study.documents,letter,name
+study.documents,envelope,
+study.documents,stamp,
+study.documents,copy,
+study.documents,original,
+study.documents,application form,
+study.documents,address,navnîşan
+study.documents,year of birth,
+study.documents,name,nav
+study.documents,page,rûpel
+study.documents,folder,
+study.documents,paper,kaxez
+study.documents,pen,pênûs
+study.documents,print,
+study.documents,scan,
+study.documents,fill in,
+study.documents,sign,
+study.documents,file,
+study.media_news,news,nûçe
+study.media_news,newspaper,rojname
+study.media_news,magazine,
+study.media_news,radio,radyo
+study.media_news,television channel,
+study.media_news,headline,
+study.media_news,article,
+study.media_news,report,
+study.media_news,journalist,
+study.media_news,interview,
+study.media_news,documentary,
+study.media_news,weather forecast,
+study.media_news,advertisement,
+study.media_news,source,
+study.media_news,fact,
+study.media_news,opinion,
+study.media_news,channel,
+study.media_news,podcast,
+study.media_news,video,vîdyo
+study.media_news,photo,wêne
+study.media_news,subscribe,
+study.media_news,publish,
+study.media_news,read the news,
+study.media_news,watch,
+study.media_news,broadcast,
+study.language_learning,word,peyv
+study.language_learning,sentence,hevok
+study.language_learning,letter,
+study.language_learning,alphabet,alfabe
+study.language_learning,pronunciation,
+study.language_learning,meaning,wate
+study.language_learning,translation,wergêr
+study.language_learning,dictionary,ferheng
+study.language_learning,vocabulary,
+study.language_learning,conversation,
+study.language_learning,question,pirs
+study.language_learning,answer,bersiv
+study.language_learning,example,mînak
+study.language_learning,mistake,şaşî
+study.language_learning,correct,rast
+study.language_learning,practice,
+study.language_learning,lesson,ders
+study.language_learning,accent,
+study.language_learning,native speaker,
+study.language_learning,fluent,
+study.language_learning,beginner,
+study.language_learning,advanced,
+study.language_learning,memorize,
+study.language_learning,review,
+study.exams_study,exam,ezmûn
+study.exams_study,test,
+study.exams_study,grade,nîşan
+study.exams_study,pass,
+study.exams_study,fail,
+study.exams_study,homework,karê malê
+study.exams_study,notebook,defter
+study.exams_study,textbook,
+study.exams_study,timetable,
+study.exams_study,schedule,
+study.exams_study,revision,
+study.exams_study,score,
+study.exams_study,diploma,
+study.exams_study,degree,
+study.exams_study,scholarship,
+study.exams_study,semester,
+study.exams_study,lecture,
+study.exams_study,library,pirtûkxane
+study.exams_study,student,xwendekar
+study.exams_study,university,zanîngeh
+study.exams_study,school,dibistan
+study.exams_study,research,lêkolîn
+study.exams_study,knowledge,zanyarî
+study.exams_study,concentrate,
+study.quantities,a lot,
+study.quantities,a little,
+study.quantities,many,gelek
+study.quantities,few,kêm
+study.quantities,some,
+study.quantities,all,hemû
+study.quantities,none,
+study.quantities,half,nîv
+study.quantities,quarter,
+study.quantities,double,
+study.quantities,pair,
+study.quantities,dozen,
+study.quantities,hundred,sed
+study.quantities,thousand,hezar
+study.quantities,million,milyon
+study.quantities,kilogram,kîlogram
+study.quantities,gram,
+study.quantities,liter,lître
+study.quantities,meter,metre
+study.quantities,kilometer,kîlometre
+study.quantities,centimeter,
+study.quantities,piece,
+study.quantities,bunch,
+study.quantities,enough,
+study.quantities,more,
+study.quantities,less,
+study.calendar,day,roj
+study.calendar,week,hefte
+study.calendar,month,meh
+study.calendar,year,sal
+study.calendar,Monday,duşem
+study.calendar,Tuesday,sêşem
+study.calendar,Wednesday,çarşem
+study.calendar,Thursday,pêncşem
+study.calendar,Friday,în
+study.calendar,Saturday,şemî
+study.calendar,Sunday,yekşem
+study.calendar,weekend,
+study.calendar,January,
+study.calendar,February,
+study.calendar,March,
+study.calendar,April,
+study.calendar,May,
+study.calendar,June,
+study.calendar,July,
+study.calendar,August,
+study.calendar,September,
+study.calendar,October,
+study.calendar,November,
+study.calendar,December,
+study.calendar,season,
+study.calendar,spring,bihar
+study.calendar,summer,havîn
+study.calendar,autumn,payîz
+study.calendar,winter,zivistan
+study.calendar,hour,saet
+study.calendar,minute,deqe
+study.calendar,second,çirk
+study.calendar,noon,
+study.calendar,midnight,
+study.calendar,calendar,salname
+study.calendar,day of the month,
+study.calendar,holiday,betlane
+study.calendar,Ramadan,remezan
+study.calendar,Eid,cejn
+world.geography,mountain,çiya
+world.geography,hill,gir
+world.geography,valley,newal
+world.geography,river,çem
+world.geography,lake,gol
+world.geography,sea,derya
+world.geography,ocean,
+world.geography,island,girav
+world.geography,desert,çol
+world.geography,forest,daristan
+world.geography,plain,deşt
+world.geography,plateau,
+world.geography,coast,peravê
+world.geography,beach,
+world.geography,waterfall,şelal
+world.geography,volcano,
+world.geography,cave,şkeft
+world.geography,map,nexşe
+world.geography,continent,
+world.geography,north,bakur
+world.geography,south,başûr
+world.geography,east,rojhilat
+world.geography,west,rojava
+world.geography,globe,
+world.water_sea,wave,pêl
+world.water_sea,tide,
+world.water_sea,salt water,
+world.water_sea,fresh water,
+world.water_sea,spring,
+world.water_sea,well,
+world.water_sea,pond,
+world.water_sea,stream,
+world.water_sea,rain,baran
+world.water_sea,flood,lehî
+world.water_sea,dam,
+world.water_sea,bay,
+world.water_sea,harbor,
+world.water_sea,boat,keştî
+world.water_sea,ship,gemî
+world.water_sea,sail,
+world.water_sea,anchor,
+world.water_sea,lighthouse,
+world.water_sea,shell,
+world.water_sea,coral,
+world.water_sea,sand,qûm
+world.water_sea,deep,kûr
+world.water_sea,shallow,
+world.water_sea,drop,
+world.countries,country,welat
+world.countries,capital,paytext
+world.countries,flag,ala
+world.countries,border,sînor
+world.countries,citizen,
+world.countries,nationality,
+world.countries,Saudi Arabia,Erebistana Siûdî
+world.countries,Egypt,Misir
+world.countries,Jordan,
+world.countries,Syria,Sûriye
+world.countries,Iraq,Iraq
+world.countries,Turkey,Tirkiye
+world.countries,Iran,Îran
+world.countries,India,Hindistan
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,
+world.countries,China,Çîn
+world.countries,Japan,Japon
+world.countries,Indonesia,
+world.countries,Malaysia,
+world.countries,Russia,Rûsya
+world.countries,Germany,Almanya
+world.countries,France,Fransa
+world.countries,Spain,
+world.countries,Italy,Îtalya
+world.countries,United Kingdom,
+world.countries,United States,
+world.countries,Canada,Kanada
+world.countries,Brazil,
+world.countries,Nigeria,
+world.countries,Morocco,
+world.countries,Australia,Awustralya
+world.plants_trees,tree,dar
+world.plants_trees,flower,gul
+world.plants_trees,rose,
+world.plants_trees,grass,giya
+world.plants_trees,leaf,pel
+world.plants_trees,branch,çiqil
+world.plants_trees,root,rehik
+world.plants_trees,seed,tov
+world.plants_trees,trunk,
+world.plants_trees,bush,
+world.plants_trees,palm tree,
+world.plants_trees,olive tree,
+world.plants_trees,oak,
+world.plants_trees,pine,
+world.plants_trees,bamboo,
+world.plants_trees,cactus,
+world.plants_trees,moss,
+world.plants_trees,petal,
+world.plants_trees,fruit tree,
+world.plants_trees,mango tree,
+world.plants_trees,banana tree,
+world.plants_trees,bloom,
+world.plants_trees,grow,
+world.plants_trees,plant,
+world.farm,farm,çandinî
+world.farm,farmer,cotkar
+world.farm,field,zevî
+world.farm,crop,berhem
+world.farm,harvest,
+world.farm,plow,
+world.farm,tractor,traktor
+world.farm,barn,
+world.farm,irrigation,
+world.farm,wheat,genim
+world.farm,rice,brinc
+world.farm,corn,
+world.farm,barley,
+world.farm,orchard,
+world.farm,greenhouse,
+world.farm,fertilizer,
+world.farm,soil,ax
+world.farm,scarecrow,
+world.farm,well water,
+world.farm,hay,
+world.farm,sheep,mih
+world.farm,cow,çêlek
+world.farm,goat,bizin
+world.farm,chicken,
+world.space,sun,tav
+world.space,moon,heyv
+world.space,star,stêrk
+world.space,planet,gerstêrk
+world.space,earth,erd
+world.space,Mars,
+world.space,Jupiter,
+world.space,Saturn,
+world.space,galaxy,
+world.space,sky,ezman
+world.space,cloud,ewr
+world.space,comet,
+world.space,rocket,roket
+world.space,astronaut,
+world.space,telescope,teleskop
+world.space,orbit,
+world.space,eclipse,
+world.space,universe,
+world.space,satellite,
+world.space,space,fezayê
+world.space,light year,
+world.space,crescent moon,
+world.space,full moon,
+world.space,night sky,
+world.environment,nature,xweza
+world.environment,environment,jîngeh
+world.environment,pollution,
+world.environment,recycling,
+world.environment,waste,
+world.environment,climate,avhewa
+world.environment,energy saving,
+world.environment,solar energy,
+world.environment,wind energy,
+world.environment,clean air,
+world.environment,drought,
+world.environment,earthquake,erdhejî
+world.environment,storm,bahoz
+world.environment,protect,
+world.environment,save water,
+world.environment,plastic,
+world.environment,trash can,
+world.environment,reuse,
+world.environment,green,
+world.environment,wildlife,
+world.environment,natural resources,
+world.environment,planet earth,
+world.environment,temperature rise,
+world.environment,garbage,
+world.buildings_places,house,mal
+world.buildings_places,apartment,
+world.buildings_places,building,avahî
+world.buildings_places,school,
+world.buildings_places,hospital,nexweşxane
+world.buildings_places,mosque,mizgeft
+world.buildings_places,library,
+world.buildings_places,bank,bank
+world.buildings_places,post office,
+world.buildings_places,police station,
+world.buildings_places,fire station,
+world.buildings_places,market place,
+world.buildings_places,park,
+world.buildings_places,museum,muze
+world.buildings_places,stadium,
+world.buildings_places,factory,
+world.buildings_places,bakery,
+world.buildings_places,pharmacy,
+world.buildings_places,university,
+world.buildings_places,bridge,pira
+world.buildings_places,tower,birc
+world.buildings_places,castle,
+world.buildings_places,village,gund
+world.buildings_places,city,bajar
+world.buildings_places,street,kolan
+world.vehicles,car,erebe
+world.vehicles,bus,otobus
+world.vehicles,train,trên
+world.vehicles,airplane,balafir
+world.vehicles,bicycle,
+world.vehicles,motorcycle,
+world.vehicles,truck,barhilgir
+world.vehicles,taxi,teksî
+world.vehicles,tram,
+world.vehicles,metro,
+world.vehicles,helicopter,
+world.vehicles,ambulance car,
+world.vehicles,tractor,
+world.vehicles,scooter,
+world.vehicles,rickshaw,
+world.vehicles,wheel,teker
+world.vehicles,engine,motor
+world.vehicles,fuel,sotemenî
+world.vehicles,tire,
+world.vehicles,steering wheel,
+world.vehicles,seat belt,
+world.vehicles,brake,
+world.vehicles,horn,
+world.vehicles,license plate,
+world.airport,airport,balafirgeh
+world.airport,flight,
+world.airport,ticket,bilît
+world.airport,boarding pass,
+world.airport,luggage,
+world.airport,suitcase,çenteyê rê
+world.airport,passport control,
+world.airport,customs,
+world.airport,gate,
+world.airport,runway,
+world.airport,pilot,pîlot
+world.airport,passenger,rêwî
+world.airport,departure,
+world.airport,arrival,
+world.airport,delay,
+world.airport,check-in,
+world.airport,window seat,
+world.airport,security check,
+world.airport,visa,
+world.airport,baggage claim,
+world.airport,take off,
+world.airport,land,
+world.airport,round trip,
+world.airport,terminal,
+world.hotel_tourism,hotel,otêl
+world.hotel_tourism,room,
+world.hotel_tourism,reception,
+world.hotel_tourism,reservation,
+world.hotel_tourism,key card,
+world.hotel_tourism,breakfast included,
+world.hotel_tourism,tourist,geştyar
+world.hotel_tourism,guide,
+world.hotel_tourism,tour,
+world.hotel_tourism,souvenir,
+world.hotel_tourism,postcard,
+world.hotel_tourism,sightseeing,
+world.hotel_tourism,camera,
+world.hotel_tourism,map,
+world.hotel_tourism,vacation,
+world.hotel_tourism,check out,
+world.hotel_tourism,room for one,
+world.hotel_tourism,double room,
+world.hotel_tourism,towel service,
+world.hotel_tourism,elevator,
+world.hotel_tourism,view,
+world.hotel_tourism,ancient site,
+world.hotel_tourism,travel bag,
+world.sports_fitness,exercise,werzîş
+world.sports_fitness,run,
+world.sports_fitness,walk,
+world.sports_fitness,stretch,
+world.sports_fitness,push-up,
+world.sports_fitness,sit-up,
+world.sports_fitness,yoga,
+world.sports_fitness,gym,salona werzîşê
+world.sports_fitness,coach,rahêner
+world.sports_fitness,team sport,
+world.sports_fitness,match,
+world.sports_fitness,goal,
+world.sports_fitness,referee,
+world.sports_fitness,winner,serkeftî
+world.sports_fitness,loser,
+world.sports_fitness,medal,madalya
+world.sports_fitness,tennis,tenîs
+world.sports_fitness,basketball,basketbol
+world.sports_fitness,volleyball,voleybol
+world.sports_fitness,wrestling,
+world.sports_fitness,archery,
+world.sports_fitness,jogging,
+world.sports_fitness,sweat,
+world.sports_fitness,warm up,
+world.sports_fitness,fit,
+world.professions,doctor,doktor
+world.professions,teacher,
+world.professions,engineer,endezyar
+world.professions,farmer,
+world.professions,driver,şofêr
+world.professions,pilot,
+world.professions,nurse,
+world.professions,lawyer,parêzer
+world.professions,judge,dadger
+world.professions,police officer,polîs
+world.professions,firefighter,
+world.professions,baker,nanpêj
+world.professions,tailor,xeyat
+world.professions,carpenter,
+world.professions,plumber,
+world.professions,electrician,
+world.professions,mechanic,
+world.professions,cook,
+world.professions,shopkeeper,dikandar
+world.professions,accountant,hesabdar
+world.professions,programmer,bernamenûs
+world.professions,writer,nivîskar
+world.professions,artist,hunermend
+world.professions,scientist,zanyar
+world.professions,pharmacist,
+world.workplace_tools,computer desk,
+world.workplace_tools,stapler,
+world.workplace_tools,scissors,meqes
+world.workplace_tools,ruler,
+world.workplace_tools,pencil,pênûsa qurşûnî
+world.workplace_tools,eraser,
+world.workplace_tools,marker,
+world.workplace_tools,notepad,
+world.workplace_tools,calculator,hejmarker
+world.workplace_tools,whiteboard,
+world.workplace_tools,projector,
+world.workplace_tools,photocopier,
+world.workplace_tools,paper clip,
+world.workplace_tools,helmet,
+world.workplace_tools,gloves,
+world.workplace_tools,safety glasses,
+world.workplace_tools,uniform,
+world.workplace_tools,badge,
+world.workplace_tools,forklift,
+world.workplace_tools,crane,
+world.workplace_tools,bulldozer,
+world.workplace_tools,wheelbarrow,
+world.workplace_tools,workbench,
+world.safety,danger,xetere
+world.safety,safe,ewle
+world.safety,careful,
+world.safety,fire,agir
+world.safety,fire extinguisher,
+world.safety,emergency exit,
+world.safety,help,
+world.safety,police,
+world.safety,warning,hişyarî
+world.safety,alarm,alarm
+world.safety,first aid kit,
+world.safety,seat belt safety,
+world.safety,helmet safety,
+world.safety,crosswalk,
+world.safety,traffic light,
+world.safety,red light,
+world.safety,green light,
+world.safety,speed limit,
+world.safety,accident,qeza
+world.safety,lost,
+world.safety,slippery,
+world.safety,do not touch,
+world.safety,no entry,
+world.safety,careful driving,
+world.directions,left,çep
+world.directions,right,rast
+world.directions,straight,
+world.directions,up,jor
+world.directions,down,jêr
+world.directions,here,
+world.directions,there,
+world.directions,far,dûr
+world.directions,near,
+world.directions,corner,quncik
+world.directions,intersection,
+world.directions,turn left,
+world.directions,turn right,
+world.directions,go straight,
+world.directions,opposite,
+world.directions,beside,
+world.directions,middle,
+world.directions,where is,
+world.directions,distance,dûrahî
+world.directions,address,
+world.directions,road sign,
+world.directions,map reading,
+world.directions,lost way,
+world.directions,route,rê
+world.shapes_sizes,round,
+world.shapes_sizes,square shape,
+world.shapes_sizes,triangle shape,
+world.shapes_sizes,oval,
+world.shapes_sizes,star shape,
+world.shapes_sizes,straight line,
+world.shapes_sizes,curve,
+world.shapes_sizes,big,mezin
+world.shapes_sizes,small,biçûk
+world.shapes_sizes,huge,
+world.shapes_sizes,tiny,
+world.shapes_sizes,wide,fireh
+world.shapes_sizes,narrow,teng
+world.shapes_sizes,long,dirêj
+world.shapes_sizes,thick,stûr
+world.shapes_sizes,thin layer,
+world.shapes_sizes,flat,rast
+world.shapes_sizes,deep hole,
+world.shapes_sizes,pattern,
+world.shapes_sizes,striped,
+world.shapes_sizes,dotted,
+world.shapes_sizes,size,
+world.shapes_sizes,shape,şikil
+world.shapes_sizes,corner point,
+world.materials,wood,
+world.materials,metal,metal
+world.materials,iron metal,
+world.materials,steel,pola
+world.materials,gold,zêr
+world.materials,silver,zîv
+world.materials,copper,sifir
+world.materials,aluminum,
+world.materials,glass material,
+world.materials,plastic material,
+world.materials,rubber,
+world.materials,leather,çerm
+world.materials,cotton fabric,
+world.materials,wool,hirî
+world.materials,silk,hevrîşim
+world.materials,paper material,
+world.materials,cardboard,
+world.materials,stone,ber
+world.materials,brick,xişt
+world.materials,cement,çîmento
+world.materials,clay,herî
+world.materials,concrete,
+world.materials,marble,mermer
+world.materials,ceramic,
+world.wild_animals,lion,şêr
+world.wild_animals,tiger,piling
+world.wild_animals,elephant,fîl
+world.wild_animals,bear,hirç
+world.wild_animals,wolf,gur
+world.wild_animals,fox,rovî
+world.wild_animals,deer,ceylan
+world.wild_animals,monkey,meymûn
+world.wild_animals,giraffe,
+world.wild_animals,zebra,
+world.wild_animals,camel,deve
+world.wild_animals,leopard,
+world.wild_animals,rhinoceros,
+world.wild_animals,hippopotamus,
+world.wild_animals,crocodile,
+world.wild_animals,snake,mar
+world.wild_animals,turtle,
+world.wild_animals,rabbit,kevrok
+world.wild_animals,squirrel,
+world.wild_animals,jackal,
+world.wild_animals,kangaroo,
+world.wild_animals,panda,
+world.wild_animals,gazelle,
+world.farm_pets,cat,pisîk
+world.farm_pets,dog,kûçik
+world.farm_pets,horse,hesp
+world.farm_pets,donkey,ker
+world.farm_pets,cow farm,
+world.farm_pets,buffalo,
+world.farm_pets,goat farm,
+world.farm_pets,sheep farm,
+world.farm_pets,rooster,dîk
+world.farm_pets,duck,werdek
+world.farm_pets,goose,qaz
+world.farm_pets,pigeon,kevok
+world.farm_pets,parrot,tûtî
+world.farm_pets,fish pet,
+world.farm_pets,hamster,
+world.farm_pets,kitten,
+world.farm_pets,puppy,
+world.farm_pets,calf,
+world.farm_pets,lamb animal,
+world.farm_pets,pet food,
+world.farm_pets,pet,
+world.farm_pets,cage,
+world.farm_pets,leash,
+world.birds_insects,bird,çûk
+world.birds_insects,eagle,
+world.birds_insects,owl,bûk
+world.birds_insects,sparrow,
+world.birds_insects,crow,
+world.birds_insects,falcon,
+world.birds_insects,peacock,tawis
+world.birds_insects,swan,
+world.birds_insects,ostrich,
+world.birds_insects,penguin,
+world.birds_insects,bee,
+world.birds_insects,butterfly,
+world.birds_insects,ant,morî
+world.birds_insects,fly,
+world.birds_insects,mosquito,
+world.birds_insects,spider,tevnreş
+world.birds_insects,beetle,
+world.birds_insects,grasshopper,
+world.birds_insects,dragonfly,
+world.birds_insects,ladybug,
+world.birds_insects,wing,bask
+world.birds_insects,nest,hêlîn
+world.birds_insects,feather,
+world.birds_insects,beehive,
+world.sea_life,fish,
+world.sea_life,whale,
+world.sea_life,dolphin,dolfîn
+world.sea_life,shark,şark
+world.sea_life,octopus,
+world.sea_life,jellyfish,
+world.sea_life,starfish,
+world.sea_life,seahorse,
+world.sea_life,crab animal,
+world.sea_life,lobster,
+world.sea_life,seal,
+world.sea_life,turtle sea,
+world.sea_life,clam,
+world.sea_life,seaweed,
+world.sea_life,fin,
+world.sea_life,scales,
+world.sea_life,gills,
+world.sea_life,school of fish,
+life.body_health,skin,
+life.body_health,lip,lêv
+life.body_health,forehead,enî
+life.body_health,eyebrow,bro
+life.body_health,eyelash,
+life.body_health,palm,
+life.body_health,fist,
+life.body_health,thumb,tilya mezin
+life.body_health,nail,
+life.body_health,wrist,
+life.body_health,ankle,
+life.body_health,toe,
+life.body_health,waist,navtengî
+life.body_health,throat,qirik
+life.body_health,lung,pişik
+life.body_health,kidney,gurçik
+life.body_health,spine,
+life.body_health,vein,
+life.body_health,tear,hêsir
+life.body_health,voice,
+life.relationships,man,zilam
+life.relationships,woman,
+life.relationships,boy,law
+life.relationships,girl,keç
+life.relationships,baby,pitik
+life.relationships,child,zarok
+life.relationships,adult,
+life.relationships,elder,
+life.relationships,people,mirov
+life.relationships,person,kes
+life.relationships,family,malbat
+life.relationships,parents,dê û bav
+life.relationships,brother-in-law,
+life.relationships,orphan,sêwî
+life.relationships,widow,jinebî
+life.relationships,leader,rêber
+life.relationships,member,
+life.relationships,group,kom
+life.relationships,crowd,
+life.relationships,pair of friends,
+study.verbs_daily,give,dan
+study.verbs_daily,take,wergirtin
+study.verbs_daily,make,
+study.verbs_daily,say,gotin
+study.verbs_daily,tell,
+study.verbs_daily,sit,rûniştin
+study.verbs_daily,stand,
+study.verbs_daily,live,
+study.verbs_daily,find,dîtin
+study.verbs_daily,lose,winda kirin
+study.verbs_daily,keep,hiştin
+study.verbs_daily,bring,anîn
+study.verbs_daily,show,nîşan dan
+study.verbs_daily,call,
+study.verbs_daily,try,ceribandin
+study.verbs_daily,use,bikaranîn
+study.verbs_daily,change,
+study.verbs_daily,build,
+study.verbs_daily,break,şikandin
+study.verbs_daily,fix,
+study.verbs_daily,cut,birîn
+study.verbs_daily,wash,şûştin
+study.verbs_daily,cook meal,
+study.verbs_daily,eat,xwarin
+study.verbs_daily,drink,vexwarin
+study.verbs_daily,sleep,razan
+study.verbs_daily,wake up,
+study.verbs_daily,wear,li xwe kirin
+study.verbs_daily,open,
+study.verbs_daily,close,girtin
+study.verbs_daily,buy,
+study.verbs_daily,pay for,
+study.verbs_daily,meet,
+study.verbs_daily,visit,
+study.verbs_daily,invite,vexwendin
+study.verbs_daily,thank,
+study.verbs_daily,love,
+study.verbs_daily,smile,
+study.verbs_daily,cry,girîn
+study.verbs_daily,shout,qîrîn
+study.verbs_daily,whisper,
+study.verbs_daily,teach,hînkirin
+study.verbs_daily,count,jimartin
+study.verbs_daily,draw,
+study.verbs_daily,sweep,
+study.verbs_daily,pray,nimêj kirin
+study.verbs_daily,rest,bêhnvedan
+study.verbs_daily,born,
+study.verbs_daily,grow up,
+study.verbs_daily,die,mirin
+life.produce,grape,tirî
+life.produce,apple,sêv
+life.produce,banana,mûz
+life.produce,mango,
+life.produce,watermelon,zebeş
+life.produce,melon,gundor
+life.produce,pear,hirmî
+life.produce,peach,şeftalû
+life.produce,plum,
+life.produce,fig,hejîr
+life.produce,pomegranate,hinar
+life.produce,strawberry,
+life.produce,guava,
+life.produce,papaya,
+life.produce,tomato,bacanê sor
+life.produce,potato,kartol
+life.produce,eggplant,bacanê reş
+life.produce,cauliflower,
+life.produce,cabbage,
+life.produce,peas,
+life.produce,beans,fasûlî
+life.produce,okra,bamya
+life.produce,radish,tûrik
+life.produce,beetroot,
+life.produce,pumpkin,kundir
+life.produce,lettuce,xas
+life.produce,coriander,kişnîş
+life.produce,parsley,
+life.produce,mint,pûng
+life.produce,green chili,
+life.spices_grains,oil,rûn
+life.spices_grains,salt,xwê
+life.spices_grains,black pepper,biberê reş
+life.spices_grains,cumin,kimyon
+life.spices_grains,turmeric,
+life.spices_grains,cinnamon,darçîn
+life.spices_grains,cardamom,
+life.spices_grains,clove,
+life.spices_grains,vinegar,sirke
+life.spices_grains,lentils,nîsk
+life.spices_grains,chickpeas,nok
+life.spices_grains,oats,
+life.spices_grains,semolina,
+life.spices_grains,yeast,
+life.spices_grains,baking powder,
+life.spices_grains,sesame,
+life.spices_grains,saffron spice,
+life.spices_grains,ginger root,
+life.spices_grains,garlic clove,
+life.spices_grains,cooking oil,
+life.clothing,shirt,kinc
+life.clothing,trousers,pantol
+life.clothing,dress,cil
+life.clothing,skirt,etek
+life.clothing,coat,palto
+life.clothing,sweater,kazak
+life.clothing,belt,kember
+life.clothing,socks,gore
+life.clothing,shoes,pêlav
+life.clothing,sandals,sandal
+life.clothing,boots,
+life.clothing,pocket,berîk
+life.clothing,button,bişkok
+life.clothing,zipper,
+life.clothing,sleeve,
+life.clothing,collar,stuxwar
+life.clothing,pajamas,
+life.clothing,traditional dress,
+life.clothing,headscarf,
+life.clothing,turban,
+life.clothing,cap,
+life.clothing,raincoat,
+life.clothing,gloves clothing,
+life.clothing,umbrella,
+life.clothing,uniform clothing,
+home.furniture,sofa bed,
+home.furniture,bunk bed,
+home.furniture,dressing table,
+home.furniture,wall shelf,
+home.furniture,office chair,
+home.furniture,folding chair,
+home.furniture,chest,
+home.furniture,screen divider,
+home.house_rooms,dining room,
+home.house_rooms,children's room,
+home.house_rooms,prayer room,
+home.house_rooms,terrace,
+home.house_rooms,porch,
+home.house_rooms,courtyard,
+home.house_rooms,pantry,
+home.house_rooms,stairs,
+home.house_rooms,chimney,
+home.house_rooms,fence,
+home.tools_repair,paint,
+home.tools_repair,paint roller,
+home.tools_repair,wire,
+home.tools_repair,pipe,
+home.tools_repair,tap,
+home.tools_repair,leak,
+home.tools_repair,crack,
+home.tools_repair,hole,
+home.tools_repair,tool,
+home.tools_repair,measure,
+home.tools_repair,tighten,
+home.tools_repair,loosen,
+home.tools_repair,paint wall,
+home.electronics,earphones,
+home.electronics,microphone,
+home.electronics,webcam,
+home.electronics,hard drive,
+home.electronics,wifi,
+home.electronics,bluetooth,
+home.electronics,touch screen,
+home.electronics,fan,
+home.electronics,air conditioner,
+home.electronics,heater,
+home.electronics,refrigerator,
+home.electronics,microwave,
+home.electronics,vacuum cleaner,
+home.electronics,water heater,
+home.electronics,electric kettle,
+home.electronics,remote battery,
+home.electronics,power cut,
+home.electronics,turn on,
+home.electronics,turn off,
+home.electronics,charge,
+home.electronics,plug in,
+life.drinks,cup of tea,
+life.drinks,cup of water,
+life.drinks,glass,
+life.drinks,bottle,
+life.drinks,jug,
+life.drinks,straw,
+life.drinks,sugar in tea,
+life.drinks,black tea,
+life.drinks,spiced tea,
+life.drinks,sweet drink,
+life.drinks,sip,
+life.drinks,quench thirst,
+life.drinks,pour water,
+life.drinks,boiled water,
+life.dairy_bakery,paneer,
+life.dairy_bakery,naan,
+life.dairy_bakery,roti,
+life.dairy_bakery,paratha,
+life.dairy_bakery,sandwich,
+life.dairy_bakery,pizza,
+life.dairy_bakery,cereal,
+life.dairy_bakery,omelette,
+life.dairy_bakery,boiled egg,
+life.dairy_bakery,fried egg,
+life.dairy_bakery,whipped cream,
+life.dairy_bakery,loaf,
+life.dairy_bakery,crumb,
+life.dairy_bakery,crust,
+life.meat_fish,rice and chicken,
+life.meat_fish,fish curry,
+life.meat_fish,chicken breast,
+life.meat_fish,goat meat,
+life.meat_fish,sausage,
+life.meat_fish,fresh meat,
+life.meat_fish,fishing net,
+life.meat_fish,fishbone,
+life.meat_fish,egg,
+life.restaurant,waitress,
+life.restaurant,buffet,
+life.restaurant,fast food,
+life.restaurant,café,
+life.restaurant,canteen,
+life.restaurant,sweet dish,
+life.restaurant,spicy food,
+life.restaurant,not spicy,
+life.restaurant,water please,
+life.restaurant,the bill please,
+life.restaurant,enjoy your meal,
+life.restaurant,I am vegetarian,
+life.restaurant,salt shaker,
+life.restaurant,tray,
+life.personal_care,shaving,
+life.personal_care,brushing teeth,
+life.personal_care,washing hair,
+life.personal_care,trimming nails,
+life.personal_care,combing hair,
+life.personal_care,ablution,
+life.personal_care,bathroom mirror,
+life.personal_care,bath towel,
+life.personal_care,hair dryer,
+life.personal_care,cream,
+life.personal_care,henna,
+life.personal_care,kohl,
+life.personal_care,oil massage,
+life.medical,sick,
+life.medical,sore throat,
+life.medical,runny nose,
+life.medical,sneeze,
+life.medical,dizzy,
+life.medical,vomit,
+life.medical,diarrhea,
+life.medical,rash,
+life.medical,swelling,
+life.medical,X-ray,
+life.medical,vaccination,
+life.medical,eye drops,
+life.medical,cough syrup,
+life.medical,painkiller,
+life.medical,ointment,
+life.medical,wheelchair,
+life.medical,crutches,
+life.medical,health,
+life.medical,rest,
+life.shopping,bargain,
+life.shopping,sale,
+life.shopping,brand,
+life.shopping,label,
+life.shopping,fresh,
+life.shopping,packet,
+life.shopping,weigh,
+life.shopping,scale shop,
+life.shopping,try on,
+life.shopping,fitting room,
+life.shopping,return,
+life.shopping,refund,
+life.shopping,online shopping,
+life.shopping,delivery,
+life.shopping,order online,
+life.shopping,shopping mall,
+life.shopping,grocery store,
+life.hobbies,reading books,
+life.hobbies,painting pictures,
+life.hobbies,taking photos,
+life.hobbies,growing plants,
+life.hobbies,bird watching,
+life.hobbies,walking in the park,
+life.hobbies,board game,
+life.hobbies,carrom,
+life.hobbies,ludo,
+life.hobbies,jigsaw,
+life.hobbies,embroidery,
+life.hobbies,pottery,
+life.hobbies,woodwork,
+life.hobbies,storytelling,
+life.hobbies,learning languages,
+life.hobbies,memorizing,
+life.hobbies,exploring,
