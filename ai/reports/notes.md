@@ -1,0 +1,1 @@
+- 12-07 08:40 task lib/core/design_system/components/charts.dart: critic rejected: no independent critic available; Grid lines in GlowBarChart use solid hairline at full opacity which can feel harsh in a calm UI
