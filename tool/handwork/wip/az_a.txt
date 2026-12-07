@@ -1,0 +1,620 @@
+0 stul
+1 stol
+2 divan
+3 çarpayı
+4 şkaf
+5 kitab rəfi
+6 yazı masası
+7 siyirmə
+8 tabure
+9 kreslo
+10 dolab
+11 rəf
+12 yemək masası
+13 jurnal masası
+14 güzgü
+15 xalça
+16 pərdə
+17 balışça
+18 skamya
+19 qab-qacaq şkafı
+20 beşik
+21 asılqan
+22 ayaqqabı rəfi
+23 tumba
+24 oturma otağı
+25 yataq otağı
+26 mətbəx
+27 vannaxana
+28 tualet
+29 zal
+30 balkon
+31 qaraj
+32 çardaq
+33 zirzəmi
+34 dam
+35 dəhliz
+36 pilləkən
+37 həyət
+38 bağ
+39 qonaq otağı
+40 iş otağı
+41 anbar
+42 camaşırxana
+43 giriş
+44 tavan
+45 döşəmə
+46 divar
+47 pəncərə altlığı
+48 çəkic
+49 vintburan
+50 qayka açarı
+51 kəlbətin
+52 mişar
+53 burğu
+54 mıx
+55 vint
+56 
+57 qayka
+58 nərdivan
+59 alət qutusu
+60 ruletka
+61 yapışqan
+62 fırça
+63 zımpara
+64 
+65 əl fənəri
+66 uzadıcı
+67 
+68 iskənə
+69 bel
+70 ip
+71 təmir
+72 televizor
+73 pult
+74 kompüter
+75 noutbuk
+76 planşet
+77 mobil telefon
+78 şarj cihazı
+79 batareya
+80 qulaqlıq
+81 klaviatura
+82 siçan
+83 monitor
+84 printer
+85 fotoaparat
+86 router
+87 kabel
+88 ştepsel
+89 rozetka
+90 elektrik açarı
+91 xarici batareya
+92 dinamik
+93 ekran
+94 fləş kart
+95 ağıllı saat
+96 yastıq
+97 ədyal
+98 döşəkağı
+99 döşək
+100 yorğan
+101 yastıq üzü
+102 qalın yorğan
+103 yuyucu toz
+104 paltaryuyan maşın
+105 paltar ipi
+106 paltar sancağı
+107 ütü
+108 ütü taxtası
+109 kir səbəti
+110 yumşaldıcı
+111 ləkə
+112 qurutma maşını
+113 qatlanmış paltar
+114 çarpayı örtüyü
+115 namaz səccadəsi
+116 qazan
+117 tava
+118 qızartma tavası
+119 çaydan
+120 çömçə
+121 mətbəx kürəyi
+122 çalğı
+123 sürtgəc
+124 süzgəc
+125 doğrama taxtası
+126 oklava
+127 ölçü stəkanı
+128 təzyiq qazanı
+129 dəm çaydanı
+130 maşa
+131 soyucu
+132 bişirmə nimçəsi
+133 qapaq
+134 həvəngdəstə
+135 bişirici əlcək
+136 blender
+137 ələk
+138 önlük
+139 qapı
+140 pəncərə
+141 dəstək
+142 qıfıl
+143 açar
+144 qapı zəngi
+145 menteşə
+146 darvaza
+147 şüşə
+148 pərdə çubuğu
+149 pəncərə qapağı
+150 qapı aralığı
+151 çərçivə
+152 torlu qapı
+153 jalüz
+154 qapı gözü
+155 sürgü
+156 döymək
+157 lampa
+158 ampul
+159 çilçıraq
+160 şam
+161 güldan
+162 şəkil çərçivəsi
+163 rəsm əsəri
+164 divar kağızı
+165 saat
+166 palaz
+167 gül qabı
+168 gecə lampası
+169 fənər
+170 abajur
+171 bəzək
+172 günəş işığı
+173 kölgə
+174 parlaq
+175 solğun
+176 su
+177 şirə
+178 çay
+179 qəhvə
+180 süd
+181 limonad
+182 portağal şirəsi
+183 alma şirəsi
+184 mineral su
+185 qazlı su
+186 qazlı içki
+187 smuzi
+188 milkşeyk
+189 yaşıl çay
+190 nanəli çay
+191 isti şokolad
+192 ayran
+193 qatıq içkisi
+194 kokos suyu
+195 nar şirəsi
+196 yerkökü şirəsi
+197 buz
+198 soyuq içki
+199 isti içki
+200 susuz
+201 çörək
+202 kərə yağı
+203 pendir
+204 qatıq
+205 qaymaq
+206 tort
+207 biskvit
+208 tost
+209 bulka
+210 kruassan
+211 un
+212 xəmir
+213 çörəkxana
+214 piroq
+215 keks
+216 baget
+217 lavaş
+218 təzə pendir
+219 əridilmiş yağ
+220 kremli pendir
+221 doğranmış çörək
+222 bütövdənli çörək
+223 yumurta
+224 bişmiş
+225 toyuq
+226 mal əti
+227 quzu əti
+228 qoyun əti
+229 balıq
+230 krevet
+231 tuna balığı
+232 qızılbalıq
+233 qiymə
+234 küftə
+235 kabab
+236 qrildə toyuq
+237 
+238 bifşteks
+239 qaraciyər
+240 hind toyuğu
+241 sardina
+242 krab
+243 balıq filesi
+244 sümük bulyonu
+245 halal ət
+246 təzə balıq
+247 dondurulmuş ət
+248 qəssab
+249 şokolad
+250 konfet
+251 dondurma
+252 peçenye
+253 çips
+254 popkorn
+255 qoz-fındıq
+256 badam
+257 yerfındığı
+258 kaşu
+259 kişmiş
+260 xurma
+261 bal
+262 mürəbbə
+263 pudinq
+264 şirin
+265 paxlava
+266 ponçik
+267 quru meyvə
+268 qranola
+269 blin
+270 qəlyanaltı
+271 şəkər
+272 şirinlik
+273 desert
+274 qaynatmaq
+275 qızartmaq
+276 bişirmək
+277 közdə bişirmək
+278 buxarda bişirmək
+279 qovurmaq
+280 qarışdırmaq
+281 doğramaq
+282 dilimləmək
+283 soymaq
+284 qatmaq
+285 yoğurmaq
+286 tökmək
+287 ədviyyat qatmaq
+288 tərəvəzi yumaq
+289 yemək hazırlamaq
+290 qızdırmaq
+291 soyutmaq
+292 dadmaq
+293 süfrəyə vermək
+294 yavaş-yavaş bişirmək
+295 səpmək
+296 kub şəklində doğramaq
+297 bişirilmiş
+298 restoran
+299 menyu
+300 ofisiant
+301 hesab
+302 iki nəfərlik masa
+303 sifariş
+304 səhər yeməyi
+305 nahar
+306 şam yeməyi
+307 ilkin yemək
+308 əsas yemək
+309 çay pulu
+310 salfet
+311 boşqab
+312 çəngəl
+313 qaşıq
+314 bıçaq
+315 fincan
+316 kasa
+317 rezervasiya
+318 dadlı
+319 ac
+320 tox
+321 özü ilə aparmaq
+322 aşpaz
+323 sabun
+324 şampun
+325 diş fırçası
+326 diş pastası
+327 dəsmal
+328 daraq
+329 ülgüc
+330 ətir
+331 losyon
+332 günəşdən qoruyucu krem
+333 dırnaq qayçısı
+334 kağız dəsmal
+335 dezodorant
+336 saç yağı
+337 pambıq
+338 ağız çalayıcı
+339 
+340 üz yuyucu
+341 əl sabunu
+342 hamam
+343 saç kəsimi
+344 saqqal
+345 təmiz əllər
+346 gigiyena
+347 güzgü
+348 dərman
+349 həb
+350 sirop
+351 iynə
+352 bint
+353 termometr
+354 hərarət
+355 öskürək
+356 soyuqdəymə
+357 baş ağrısı
+358 qarın ağrısı
+359 diş ağrısı
+360 ağrı
+361 yara
+362 ilk yardım
+363 təcili yardım
+364 aptek
+365 tibb bacısı
+366 diş həkimi
+367 xəstə
+368 resept
+369 əməliyyat
+370 sağalma
+371 sağlam
+372 mehriban
+373 dürüst
+374 cəsur
+375 səbirli
+376 nəzakətli
+377 səxavətli
+378 gülməli
+379 ağıllı
+380 utancaq
+381 tənbəl
+382 zəhmətkeş
+383 sakit
+384 maraqlı
+385 diqqətli
+386 yaradıcı
+387 təvazökar
+388 etibarlı
+389 səmimi
+390 qətiyyətli
+391 minnətdar
+392 inadkar
+393 məsuliyyətli
+394 eqoist
+395 şən
+396 dost
+397 qonşu
+398 həmkar
+399 sinif yoldaşı
+400 müəllim
+401 qonaq
+402 ev sahibi
+403 qohum
+404 əmi uşağı
+405 əmi
+406 xala
+407 baba
+408 nənə
+409 qardaş oğlu
+410 qardaş qızı
+411 əkiz
+412 ər
+413 arvad
+414 qayınata-qayınana
+415 yad adam
+416 icma
+417 etibar
+418 kömək
+419 ziyarət
+420 söz
+421 mağaza
+422 bazar
+423 supermarket
+424 qiymət
+425 endirim
+426 nağd pul
+427 kredit kartı
+428 çek
+429 səbət
+430 alış-veriş arabası
+431 kassir
+432 müştəri
+433 satıcı
+434 almaq
+435 satmaq
+436 ödəmək
+437 xırda pul
+438 bahalı
+439 ucuz
+440 ölçü
+441 yaraşmaq
+442 çanta
+443 alış siyahısı
+444 açıq
+445 bağlı
+446 oxu
+447 rəsm çəkmək
+448 boyakarlıq
+449 fotoqrafiya
+450 bağçılıq
+451 yemək bişirmə
+452 balıq tutma
+453 piyada gəzinti
+454 velosiped sürmə
+455 üzgüçülük
+456 şahmat
+457 tapmaca
+458 kolleksiya yığmaq
+459 toxuma
+460 tikiş
+461 yazı
+462 xəttatlıq
+463 səyahət
+464 düşərgə
+465 futbol
+466 kriket
+467 badminton
+468 könüllülük
+469 öyrənmə
+470 oyuncaq
+471 top
+472 kukla
+473 tapmaca parçası
+474 konstruktor
+475 sürüşkən
+476 yellənçək
+477 oyun meydançası
+478 uçurtma
+479 şar
+480 rəngli karandaş
+481 boyama kitabı
+482 nağıl
+483 gizlənpaç
+484 ip tullanmaq
+485 şüşə şarlar
+486 oyuncaq maşın
+487 qum qutusu
+488 velosiped
+489 oynamaq
+490 gülmək
+491 yarış
+492 oyun
+493 komanda
+494 hündür
+495 alçaq
+496 arıq
+497 güclü
+498 gənc
+499 yaşlı
+500 gözəl
+501 yaraşıqlı
+502 səliqəli
+503 qara saç
+504 uzun saç
+505 qıvrım saç
+506 qəhvəyi gözlər
+507 təbəssüm
+508 eynək
+509 papaq
+510 şərf
+511 təmiz paltar
+512 solğun
+513 qaralmış
+514 qırış
+515 üz
+516 boy
+517 çəki
+518 görmə
+519 eşitmə
+520 qoxu
+521 dad
+522 toxunma
+523 görmək
+524 eşitmək
+525 hiss etmək
+526 yüksək səs-küy
+527 sükut
+528 şirin dad
+529 acı
+530 şor
+531 turş dad
+532 yumşaq
+533 kələ-kötür
+534 hamar
+535 isti
+536 soyuq
+537 ətirli
+538 parlaq işıq
+539 səs
+540 rəng
+541 bulanıq
+542 riyaziyyat
+543 elm
+544 fizika
+545 kimya
+546 biologiya
+547 tarix
+548 coğrafiya
+549 dil
+550 ədəbiyyat
+551 qrammatika
+552 incəsənət
+553 bədən tərbiyəsi
+554 informatika
+555 iqtisadiyyat
+556 fəlsəfə
+557 psixologiya
+558 tibb
+559 mühəndislik
+560 hüquq
+561 astronomiya
+562 əl yazısı
+563 oxumaq
+564 orfoqrafiya
+565 fənn
+566 say
+567 toplama
+568 çıxma
+569 vurma
+570 bölmə
+571 kəsr
+572 onluq kəsr
+573 faiz
+574 tənlik
+575 bucaq
+576 üçbucaq
+577 kvadrat
+578 dairə
+579 düzbucaqlı
+580 xətt
+581 sahə
+582 perimetr
+583 həcm
+584 orta
+585 sıfır
+586 cüt ədəd
+587 tək ədəd
+588 cəm
+589 hesablamaq
+590 təcrübə
+591 mikroskop
+592 sınaq şüşəsi
+593 kimya stəkanı
+594 maqnit
+595 atom
+596 molekul
+597 enerji
+598 qüvvə
+599 cazibə qüvvəsi
+600 elektrik
+601 elektrik dövrəsi
+602 temperatur
+603 ölçmə
+604 tərəzi
+605 nəticə
+606 fərziyyə
+607 müşahidə
+608 maye
+609 bərk cisim
+610 qaz
+611 oksigen
+612 hüceyrə
+613 laboratoriya
+614 proqram
+615 proqram təminatı
+616 aparat təminatı
+617 fayl
+618 qovluq
+619 parol
