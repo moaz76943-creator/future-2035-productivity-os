@@ -15,7 +15,7 @@ AppSettings _settingsFromJson(Map<String, Object?> j) {
     workMinutes: read('workMinutes', d.workMinutes).clamp(1, 240),
     shortBreakMinutes: read('shortBreakMinutes', d.shortBreakMinutes).clamp(1, 60),
     longBreakMinutes: read('longBreakMinutes', d.longBreakMinutes).clamp(1, 120),
-    longBreakEvery: read('longBreakEvery', d.longBreakEvery).clamp(2, 12),
+    longBreakEvery: read('longBreakEvery', d.longBreakEvery).clamp(2, 20),
     autoStartBreaks: read('autoStartBreaks', d.autoStartBreaks),
     autoStartFocus: read('autoStartFocus', d.autoStartFocus),
     sessionRounds: read('sessionRounds', d.sessionRounds).clamp(0, 99),

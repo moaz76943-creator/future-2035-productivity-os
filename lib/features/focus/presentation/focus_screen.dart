@@ -30,7 +30,8 @@ import '../../notifications/application/notification_providers.dart';
 import '../../notifications/data/notification_service.dart';
 import '../../settings/application/settings_providers.dart';
 import '../../sounds/application/sounds_controller.dart';
-import '../../sounds/presentation/widgets/nature_sounds_strip.dart';
+import '../../sounds/presentation/widgets/player_bar.dart';
+import '../../sounds/presentation/widgets/sounds_sections.dart';
 import '../../tasks/application/tasks_providers.dart';
 import '../application/focus_controller.dart';
 import '../application/focus_draft.dart';
@@ -39,7 +40,6 @@ import '../application/focus_prefs.dart';
 import '../application/focus_providers.dart';
 import '../domain/focus_engine.dart';
 import '../domain/focus_timer_state.dart';
-import 'focus_screen/end_tone_strip.dart';
 import 'focus_time_sheet.dart';
 import 'session_plan.dart';
 import '../../../core/design_system/components/luminous_glass_card.dart';
@@ -51,7 +51,6 @@ part 'focus_screen/focus_controls.dart';
 part 'focus_screen/linked_task.dart';
 part 'focus_screen/target_rings.dart';
 part 'focus_screen/timer_style.dart';
-part 'focus_screen/focus_sounds_section.dart';
 part 'focus_screen/focus_tools.dart';
 
 /// Lengths offered for the plain timer mode, in minutes.

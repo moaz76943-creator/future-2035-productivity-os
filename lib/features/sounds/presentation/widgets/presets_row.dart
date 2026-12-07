@@ -2,14 +2,15 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../../app/localization/app_format.dart';
-import '../../../../core/design_system/app_theme.dart';
 import '../../../../core/design_system/tokens.dart';
 import '../../../settings/application/settings_providers.dart';
 import '../../application/sound_presets.dart';
+import '../../application/sounds_controller.dart';
 import '../../domain/sound_preset.dart';
-import 'sound_tile.dart';
+import 'saved_mixes.dart';
 
-/// "Play with focus" switch and the saved mixes (tap to play, long-press to delete).
+/// "Play with focus" switch, a star button to save the current mix, and the saved
+/// favourite mixes (tap to play, bin to delete).
 class SoundsExtras extends ConsumerWidget {
   const SoundsExtras({super.key});
 
@@ -17,6 +18,7 @@ class SoundsExtras extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = context.l10n;
     final presets = ref.watch(soundPresetsProvider);
+    final mix = ref.watch(soundsControllerProvider);
     final withFocus = ref.watch(settingsProvider.select((s) => s.focusSounds));
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: Space.page),
@@ -33,29 +35,19 @@ class SoundsExtras extends ConsumerWidget {
             onChanged: (v) =>
                 ref.read(settingsProvider.notifier).update((s) => s.copyWith(focusSounds: v)),
           ),
+          if (!mix.isEmpty)
+            Align(
+              alignment: AlignmentDirectional.centerStart,
+              child: TextButton.icon(
+                key: const Key('soundsSaveFavourite'),
+                onPressed: () => saveMixDialog(context, ref),
+                icon: const Icon(Icons.star_outline_rounded),
+                label: Text(l10n.soundsSaveMix),
+              ),
+            ),
           if (presets.isNotEmpty) ...[
-            Text(
-              l10n.soundsSavedMixes,
-              style: context.text.labelLarge?.copyWith(color: context.lux.ink2),
-            ),
-            const SizedBox(height: Space.xs),
-            Wrap(
-              spacing: Space.xs,
-              runSpacing: Space.xs,
-              children: [
-                for (final (i, p) in presets.indexed)
-                  GestureDetector(
-                    onLongPress: () => _delete(context, ref, p),
-                    child: ActionChip(
-                      key: Key('preset_$i'),
-                      avatar: const Icon(Icons.queue_music_rounded, size: 18),
-                      label: Text(p.name),
-                      onPressed: () =>
-                          ref.read(soundPresetsProvider.notifier).apply(p, soundLabels(l10n)),
-                    ),
-                  ),
-              ],
-            ),
+            SavedMixes(presets: presets, onDelete: (p) => _delete(context, ref, p)),
+            const SizedBox(height: Space.sm),
           ],
         ],
       ),
@@ -84,32 +76,51 @@ class SoundsExtras extends ConsumerWidget {
 
 /// Asks for a name and saves the current mix.
 Future<void> saveMixDialog(BuildContext context, WidgetRef ref) async {
-  final l10n = context.l10n;
-  final controller = TextEditingController();
-  final name = await showDialog<String>(
-    context: context,
-    builder: (ctx) => AlertDialog(
+  final name = await showDialog<String>(context: context, builder: (_) => const _SaveMixDialog());
+  if (name != null && name.trim().isNotEmpty) {
+    await ref.read(soundPresetsProvider.notifier).saveCurrent(name);
+  }
+}
+
+/// Owns its text controller, so closing the dialog never disposes it while the
+/// exit animation is still reading it.
+class _SaveMixDialog extends StatefulWidget {
+  const _SaveMixDialog();
+
+  @override
+  State<_SaveMixDialog> createState() => _SaveMixDialogState();
+}
+
+class _SaveMixDialogState extends State<_SaveMixDialog> {
+  final _controller = TextEditingController();
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    return AlertDialog(
       title: Text(l10n.soundsSaveMix),
       content: TextField(
         key: const Key('presetName'),
-        controller: controller,
+        controller: _controller,
         autofocus: true,
         maxLength: SoundPreset.maxName,
         decoration: InputDecoration(hintText: l10n.soundsMixNameHint),
-        onSubmitted: (v) => Navigator.pop(ctx, v),
+        onSubmitted: (v) => Navigator.pop(context, v),
       ),
       actions: [
-        TextButton(onPressed: () => Navigator.pop(ctx), child: Text(l10n.actionCancel)),
+        TextButton(onPressed: () => Navigator.pop(context), child: Text(l10n.actionCancel)),
         FilledButton(
           key: const Key('presetSave'),
-          onPressed: () => Navigator.pop(ctx, controller.text),
+          onPressed: () => Navigator.pop(context, _controller.text),
           child: Text(l10n.actionSave),
         ),
       ],
-    ),
-  );
-  controller.dispose();
-  if (name != null && name.trim().isNotEmpty) {
-    await ref.read(soundPresetsProvider.notifier).saveCurrent(name);
+    );
   }
 }

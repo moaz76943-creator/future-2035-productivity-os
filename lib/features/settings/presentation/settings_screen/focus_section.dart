@@ -42,9 +42,9 @@ class _FocusSection extends StatelessWidget {
           label: l10n.settingsLongBreakEvery,
           value: l10n.settingsCycles(s.longBreakEvery),
           canDecrease: s.longBreakEvery > 2,
-          canIncrease: s.longBreakEvery < 12,
+          canIncrease: s.longBreakEvery < 20,
           onChange: (d) =>
-              set((c) => c.copyWith(longBreakEvery: (c.longBreakEvery + d).clamp(2, 12))),
+              set((c) => c.copyWith(longBreakEvery: (c.longBreakEvery + d).clamp(2, 20))),
         ),
         SwitchListTile(
           title: Text(l10n.settingsAutoBreaks),

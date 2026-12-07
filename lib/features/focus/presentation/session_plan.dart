@@ -106,7 +106,7 @@ class SessionPlanCard extends ConsumerWidget {
             label: l10n.focusPlanLongEvery,
             value: s.longBreakEvery,
             min: 2,
-            max: 12,
+            max: 20,
             enabled: !locked,
             display: (v) => context.fmt.number(v),
             onChanged: (v) => save(s.copyWith(longBreakEvery: v)),
