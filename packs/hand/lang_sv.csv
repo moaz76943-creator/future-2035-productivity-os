@@ -1,0 +1,1812 @@
+branch,en,sv
+home.furniture,chair,stol
+home.furniture,table,bord
+home.furniture,sofa,soffa
+home.furniture,bed,säng
+home.furniture,wardrobe,garderob
+home.furniture,bookshelf,bokhylla
+home.furniture,desk,skrivbord
+home.furniture,drawer,låda
+home.furniture,stool,pall
+home.furniture,armchair,fåtölj
+home.furniture,cabinet,skåp
+home.furniture,shelf,hylla
+home.furniture,dining table,matbord
+home.furniture,coffee table,soffbord
+home.furniture,mirror,spegel
+home.furniture,carpet,matta
+home.furniture,curtain,gardin
+home.furniture,cushion,kudde
+home.furniture,bench,bänk
+home.furniture,cupboard,serveringsskåp
+home.furniture,crib,spjälsäng
+home.furniture,hanger,galge
+home.furniture,shoe rack,skohylla
+home.furniture,nightstand,nattduksbord
+home.house_rooms,living room,vardagsrum
+home.house_rooms,bedroom,sovrum
+home.house_rooms,kitchen,kök
+home.house_rooms,bathroom,badrum
+home.house_rooms,toilet,toalett
+home.house_rooms,hall,hall
+home.house_rooms,balcony,balkong
+home.house_rooms,garage,garage
+home.house_rooms,attic,vind
+home.house_rooms,basement,källare
+home.house_rooms,roof,tak
+home.house_rooms,corridor,korridor
+home.house_rooms,staircase,trappa
+home.house_rooms,yard,gård
+home.house_rooms,garden,trädgård
+home.house_rooms,guest room,gästrum
+home.house_rooms,study room,arbetsrum
+home.house_rooms,storeroom,förråd
+home.house_rooms,laundry room,tvättstuga
+home.house_rooms,entrance,entré
+home.house_rooms,ceiling,innertak
+home.house_rooms,floor,golv
+home.house_rooms,wall,vägg
+home.house_rooms,window sill,fönsterbräda
+home.tools_repair,hammer,hammare
+home.tools_repair,screwdriver,skruvmejsel
+home.tools_repair,wrench,skiftnyckel
+home.tools_repair,pliers,tång
+home.tools_repair,saw,såg
+home.tools_repair,drill,borrmaskin
+home.tools_repair,nail,spik
+home.tools_repair,screw,skruv
+home.tools_repair,bolt,bult
+home.tools_repair,nut,mutter
+home.tools_repair,ladder,stege
+home.tools_repair,toolbox,verktygslåda
+home.tools_repair,tape measure,måttband
+home.tools_repair,glue,lim
+home.tools_repair,paintbrush,pensel
+home.tools_repair,sandpaper,sandpapper
+home.tools_repair,spirit level,vattenpass
+home.tools_repair,flashlight,ficklampa
+home.tools_repair,extension cord,förlängningssladd
+home.tools_repair,spanner,blocknyckel
+home.tools_repair,chisel,mejsel
+home.tools_repair,shovel,spade
+home.tools_repair,rope,rep
+home.tools_repair,repair,reparation
+home.electronics,television,tv
+home.electronics,remote control,fjärrkontroll
+home.electronics,computer,dator
+home.electronics,laptop,bärbar dator
+home.electronics,tablet,surfplatta
+home.electronics,mobile phone,mobiltelefon
+home.electronics,charger,laddare
+home.electronics,battery,batteri
+home.electronics,headset,headset
+home.electronics,keyboard,tangentbord
+home.electronics,computer mouse,datormus
+home.electronics,monitor,bildskärm
+home.electronics,printer,skrivare
+home.electronics,camera,kamera
+home.electronics,router,router
+home.electronics,cable,kabel
+home.electronics,plug,kontakt
+home.electronics,socket,vägguttag
+home.electronics,switch,strömbrytare
+home.electronics,power bank,extern batteriladdare
+home.electronics,speaker,högtalare
+home.electronics,display,skärm
+home.electronics,flash drive,usb-minne
+home.electronics,smart watch,smartklocka
+home.bedding_laundry,pillow,huvudkudde
+home.bedding_laundry,blanket,filt
+home.bedding_laundry,bed sheet,lakan
+home.bedding_laundry,mattress,madrass
+home.bedding_laundry,quilt,täcke
+home.bedding_laundry,pillowcase,örngott
+home.bedding_laundry,duvet,duntäcke
+home.bedding_laundry,detergent,tvättmedel
+home.bedding_laundry,washing machine,tvättmaskin
+home.bedding_laundry,clothesline,tvättlina
+home.bedding_laundry,clothes peg,klädnypa
+home.bedding_laundry,iron,strykjärn
+home.bedding_laundry,ironing board,strykbräda
+home.bedding_laundry,laundry basket,tvättkorg
+home.bedding_laundry,fabric softener,sköljmedel
+home.bedding_laundry,stain,fläck
+home.bedding_laundry,dryer,torktumlare
+home.bedding_laundry,folded clothes,vikta kläder
+home.bedding_laundry,bed cover,sängöverkast
+home.bedding_laundry,prayer mat,bönematta
+home.cooking_tools,pot,kastrull
+home.cooking_tools,pan,gryta
+home.cooking_tools,frying pan,stekpanna
+home.cooking_tools,kettle,vattenkokare
+home.cooking_tools,ladle,slev
+home.cooking_tools,spatula,stekspade
+home.cooking_tools,whisk,visp
+home.cooking_tools,grater,rivjärn
+home.cooking_tools,colander,durkslag
+home.cooking_tools,cutting board,skärbräda
+home.cooking_tools,rolling pin,brödkavel
+home.cooking_tools,measuring cup,måttkopp
+home.cooking_tools,pressure cooker,tryckkokare
+home.cooking_tools,teapot,tekanna
+home.cooking_tools,tongs,grillkniptång
+home.cooking_tools,peeler,potatisskalare
+home.cooking_tools,baking tray,bakplåt
+home.cooking_tools,lid,lock
+home.cooking_tools,mortar and pestle,mortel
+home.cooking_tools,oven mitt,ugnshandske
+home.cooking_tools,blender,mixer
+home.cooking_tools,strainer,sil
+home.cooking_tools,apron,förkläde
+home.doors_windows,door,dörr
+home.doors_windows,window,fönster
+home.doors_windows,handle,handtag
+home.doors_windows,lock,lås
+home.doors_windows,key,nyckel
+home.doors_windows,doorbell,dörrklocka
+home.doors_windows,hinge,gångjärn
+home.doors_windows,gate,grind
+home.doors_windows,glass,glas
+home.doors_windows,curtain rod,gardinstång
+home.doors_windows,shutter,fönsterluckor
+home.doors_windows,doorway,dörröppning
+home.doors_windows,frame,ram
+home.doors_windows,screen door,myggnätsdörr
+home.doors_windows,blinds,persienn
+home.doors_windows,peephole,titthål
+home.doors_windows,latch,regel
+home.doors_windows,knock,knackning
+home.decor_light,lamp,lampa
+home.decor_light,light bulb,glödlampa
+home.decor_light,chandelier,ljuskrona
+home.decor_light,candle,ljus
+home.decor_light,vase,vas
+home.decor_light,picture frame,tavelram
+home.decor_light,painting,målning
+home.decor_light,wallpaper,tapet
+home.decor_light,clock,klocka
+home.decor_light,rug,liten matta
+home.decor_light,flower pot,blomkruka
+home.decor_light,night light,nattlampa
+home.decor_light,lantern,lykta
+home.decor_light,shade,lampskärm
+home.decor_light,ornament,prydnad
+home.decor_light,sunlight,solljus
+home.decor_light,shadow,skugga
+home.decor_light,bright,klar
+home.decor_light,dim,dunkel
+life.drinks,water,vatten
+life.drinks,juice,juice
+life.drinks,tea,te
+life.drinks,coffee,kaffe
+life.drinks,milk,mjölk
+life.drinks,lemonade,läskedryck med citron
+life.drinks,orange juice,apelsinjuice
+life.drinks,apple juice,äppeljuice
+life.drinks,mineral water,mineralvatten
+life.drinks,sparkling water,kolsyrat vatten
+life.drinks,soda,läsk
+life.drinks,smoothie,smoothie
+life.drinks,milkshake,milkshake
+life.drinks,green tea,grönt te
+life.drinks,mint tea,pepparmyntste
+life.drinks,hot chocolate,varm choklad
+life.drinks,buttermilk,kärnmjölk
+life.drinks,yogurt drink,yoghurtdryck
+life.drinks,coconut water,kokosvatten
+life.drinks,pomegranate juice,granatäpplejuice
+life.drinks,carrot juice,morotsjuice
+life.drinks,ice,is
+life.drinks,cold drink,kall dryck
+life.drinks,hot drink,varm dryck
+life.drinks,thirsty,törstig
+life.dairy_bakery,bread,bröd
+life.dairy_bakery,butter,smör
+life.dairy_bakery,cheese,ost
+life.dairy_bakery,yogurt,yoghurt
+life.dairy_bakery,cream,grädde
+life.dairy_bakery,cake,tårta
+life.dairy_bakery,biscuit,kex
+life.dairy_bakery,toast,rostat bröd
+life.dairy_bakery,bun,bulle
+life.dairy_bakery,croissant,croissant
+life.dairy_bakery,flour,mjöl
+life.dairy_bakery,dough,deg
+life.dairy_bakery,bakery,bageri
+life.dairy_bakery,pie,paj
+life.dairy_bakery,muffin,muffins
+life.dairy_bakery,baguette,baguette
+life.dairy_bakery,flatbread,tunnbröd
+life.dairy_bakery,fresh cheese,färskost
+life.dairy_bakery,ghee,ghi
+life.dairy_bakery,cream cheese,krämost
+life.dairy_bakery,sliced bread,skivat bröd
+life.dairy_bakery,whole wheat bread,fullkornsbröd
+life.dairy_bakery,egg,ägg
+life.dairy_bakery,baked,bakad
+life.meat_fish,chicken,kyckling
+life.meat_fish,beef,nötkött
+life.meat_fish,lamb,lammkött
+life.meat_fish,mutton,fårkött
+life.meat_fish,fish,fisk
+life.meat_fish,shrimp,räkor
+life.meat_fish,tuna,tonfisk
+life.meat_fish,salmon,lax
+life.meat_fish,minced meat,köttfärs
+life.meat_fish,meatball,köttbulle
+life.meat_fish,kebab,kebab
+life.meat_fish,grilled chicken,grillad kyckling
+life.meat_fish,roast,stek
+life.meat_fish,steak,biff
+life.meat_fish,liver,lever
+life.meat_fish,turkey,kalkon
+life.meat_fish,sardine,sardin
+life.meat_fish,crab,krabba
+life.meat_fish,fish fillet,fiskfilé
+life.meat_fish,bone broth,benbuljong
+life.meat_fish,halal meat,halalkött
+life.meat_fish,fresh fish,färsk fisk
+life.meat_fish,frozen meat,fryst kött
+life.meat_fish,butcher,slaktare
+life.sweets_snacks,chocolate,choklad
+life.sweets_snacks,candy,godis
+life.sweets_snacks,ice cream,glass
+life.sweets_snacks,cookie,kaka
+life.sweets_snacks,chips,chips
+life.sweets_snacks,popcorn,popcorn
+life.sweets_snacks,nuts,nötter
+life.sweets_snacks,almond,mandel
+life.sweets_snacks,peanut,jordnöt
+life.sweets_snacks,cashew,cashewnöt
+life.sweets_snacks,raisin,russin
+life.sweets_snacks,dates,dadlar
+life.sweets_snacks,honey,honung
+life.sweets_snacks,jam,sylt
+life.sweets_snacks,pudding,pudding
+life.sweets_snacks,sweet,sötsak
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,munk
+life.sweets_snacks,dried fruit,torkad frukt
+life.sweets_snacks,granola,müsli
+life.sweets_snacks,pancake,pannkaka
+life.sweets_snacks,snack,mellanmål
+life.sweets_snacks,sugar,socker
+life.sweets_snacks,sweetness,sötma
+life.sweets_snacks,dessert,efterrätt
+life.cooking_methods,boil,koka
+life.cooking_methods,fry,steka
+life.cooking_methods,bake,baka
+life.cooking_methods,grill,grilla
+life.cooking_methods,steam,ånga
+life.cooking_methods,roast,rosta
+life.cooking_methods,stir,röra om
+life.cooking_methods,chop,hacka
+life.cooking_methods,slice,skiva
+life.cooking_methods,peel,skala
+life.cooking_methods,mix,blanda
+life.cooking_methods,knead,knåda
+life.cooking_methods,pour,hälla
+life.cooking_methods,season,krydda
+life.cooking_methods,wash vegetables,tvätta grönsaker
+life.cooking_methods,cook,laga mat
+life.cooking_methods,heat,värma
+life.cooking_methods,cool down,kyla ner
+life.cooking_methods,taste,smaka
+life.cooking_methods,serve,servera
+life.cooking_methods,stew,sjuda
+life.cooking_methods,sprinkle,strö
+life.cooking_methods,cut into cubes,skära i tärningar
+life.cooking_methods,cooked,färdiglagad
+life.restaurant,restaurant,restaurang
+life.restaurant,menu,meny
+life.restaurant,waiter,servitör
+life.restaurant,bill,nota
+life.restaurant,table for two,bord för två
+life.restaurant,order,beställning
+life.restaurant,breakfast,frukost
+life.restaurant,lunch,lunch
+life.restaurant,dinner,middag
+life.restaurant,starter,förrätt
+life.restaurant,main course,huvudrätt
+life.restaurant,tip,dricks
+life.restaurant,napkin,servett
+life.restaurant,plate,tallrik
+life.restaurant,fork,gaffel
+life.restaurant,spoon,sked
+life.restaurant,knife,kniv
+life.restaurant,cup,kopp
+life.restaurant,bowl,skål
+life.restaurant,reservation,bokning
+life.restaurant,delicious,läcker
+life.restaurant,hungry,hungrig
+life.restaurant,full,mätt
+life.restaurant,takeaway,avhämtning
+life.restaurant,chef,köksmästare
+life.personal_care,soap,tvål
+life.personal_care,shampoo,schampo
+life.personal_care,toothbrush,tandborste
+life.personal_care,toothpaste,tandkräm
+life.personal_care,towel,handduk
+life.personal_care,comb,kam
+life.personal_care,razor,rakhyvel
+life.personal_care,perfume,parfym
+life.personal_care,lotion,body lotion
+life.personal_care,sunscreen,solkräm
+life.personal_care,nail clipper,nagelklippare
+life.personal_care,tissue,pappersnäsduk
+life.personal_care,deodorant,deodorant
+life.personal_care,hair oil,hårolja
+life.personal_care,cotton,bomull
+life.personal_care,mouthwash,munskölj
+life.personal_care,miswak,
+life.personal_care,face wash,ansiktstvätt
+life.personal_care,hand wash,handtvål
+life.personal_care,bath,bad
+life.personal_care,haircut,klippning
+life.personal_care,beard,skägg
+life.personal_care,clean hands,rena händer
+life.personal_care,hygiene,hygien
+life.personal_care,mirror,spegel
+life.medical,medicine,medicin
+life.medical,tablet,tablett
+life.medical,syrup,sirap
+life.medical,injection,spruta
+life.medical,bandage,bandage
+life.medical,thermometer,termometer
+life.medical,fever,feber
+life.medical,cough,hosta
+life.medical,cold,förkylning
+life.medical,headache,huvudvärk
+life.medical,stomachache,magont
+life.medical,toothache,tandvärk
+life.medical,pain,smärta
+life.medical,wound,sår
+life.medical,first aid,första hjälpen
+life.medical,ambulance,ambulans
+life.medical,pharmacy,apotek
+life.medical,nurse,sjuksköterska
+life.medical,dentist,tandläkare
+life.medical,patient,patient
+life.medical,prescription,recept
+life.medical,surgery,operation
+life.medical,recovery,tillfrisknande
+life.medical,healthy,frisk
+life.personality,kind,snäll
+life.personality,honest,ärlig
+life.personality,brave,modig
+life.personality,patient,tålmodig
+life.personality,polite,artig
+life.personality,generous,generös
+life.personality,funny,rolig
+life.personality,smart,smart
+life.personality,shy,blyg
+life.personality,lazy,lat
+life.personality,hardworking,flitig
+life.personality,calm,lugn
+life.personality,curious,nyfiken
+life.personality,careful,försiktig
+life.personality,creative,kreativ
+life.personality,modest,ödmjuk
+life.personality,trustworthy,pålitlig
+life.personality,friendly,vänlig
+life.personality,determined,målmedveten
+life.personality,grateful,tacksam
+life.personality,stubborn,envis
+life.personality,responsible,ansvarsfull
+life.personality,selfish,självisk
+life.personality,cheerful,glad
+life.relationships,friend,vän
+life.relationships,neighbor,granne
+life.relationships,colleague,kollega
+life.relationships,classmate,klasskamrat
+life.relationships,teacher,lärare
+life.relationships,guest,gäst
+life.relationships,host,värd
+life.relationships,relative,släkting
+life.relationships,cousin,kusin
+life.relationships,uncle,farbror
+life.relationships,aunt,moster
+life.relationships,grandfather,farfar
+life.relationships,grandmother,farmor
+life.relationships,nephew,brorson
+life.relationships,niece,systerdotter
+life.relationships,twin,tvilling
+life.relationships,husband,make
+life.relationships,wife,fru
+life.relationships,in-laws,svärföräldrar
+life.relationships,stranger,främling
+life.relationships,community,gemenskap
+life.relationships,trust,förtroende
+life.relationships,help,hjälp
+life.relationships,visit,besök
+life.relationships,promise,löfte
+life.shopping,shop,affär
+life.shopping,market,torg
+life.shopping,supermarket,stormarknad
+life.shopping,price,pris
+life.shopping,discount,rabatt
+life.shopping,cash,kontanter
+life.shopping,credit card,kreditkort
+life.shopping,receipt,kvitto
+life.shopping,basket,korg
+life.shopping,shopping cart,kundvagn
+life.shopping,cashier,kassör
+life.shopping,customer,kund
+life.shopping,seller,säljare
+life.shopping,buy,köpa
+life.shopping,sell,sälja
+life.shopping,pay,betala
+life.shopping,change,växelpengar
+life.shopping,expensive,dyr
+life.shopping,cheap,billig
+life.shopping,size,storlek
+life.shopping,fit,passa
+life.shopping,bag,väska
+life.shopping,shopping list,inköpslista
+life.shopping,open,öppet
+life.shopping,closed,stängt
+life.hobbies,reading,läsning
+life.hobbies,drawing,teckning
+life.hobbies,painting,måleri
+life.hobbies,photography,fotografering
+life.hobbies,gardening,trädgårdsarbete
+life.hobbies,cooking,matlagning
+life.hobbies,fishing,fiske
+life.hobbies,hiking,vandring
+life.hobbies,cycling,cykling
+life.hobbies,swimming,simning
+life.hobbies,chess,schack
+life.hobbies,puzzle,pussel
+life.hobbies,collecting,samla
+life.hobbies,knitting,stickning
+life.hobbies,sewing,sömnad
+life.hobbies,writing,skrivande
+life.hobbies,calligraphy,kalligrafi
+life.hobbies,travel,resande
+life.hobbies,camping,camping
+life.hobbies,football,fotboll
+life.hobbies,cricket,cricket
+life.hobbies,badminton,badminton
+life.hobbies,volunteering,volontärarbete
+life.hobbies,learning,inlärning
+life.kids_play,toy,leksak
+life.kids_play,ball,boll
+life.kids_play,doll,docka
+life.kids_play,puzzle piece,pusselbit
+life.kids_play,building blocks,byggklossar
+life.kids_play,slide,rutschkana
+life.kids_play,swing,gunga
+life.kids_play,playground,lekplats
+life.kids_play,kite,drake
+life.kids_play,balloon,ballong
+life.kids_play,crayon,vaxkritor
+life.kids_play,coloring book,målarbok
+life.kids_play,story,saga
+life.kids_play,hide and seek,kurragömma
+life.kids_play,jump rope,hopprep
+life.kids_play,marbles,kulor
+life.kids_play,toy car,leksaksbil
+life.kids_play,sandbox,sandlåda
+life.kids_play,bicycle,cykel
+life.kids_play,play,leka
+life.kids_play,laugh,skratta
+life.kids_play,race,tävling
+life.kids_play,game,spel
+life.kids_play,team,lag
+life.appearance,tall,lång
+life.appearance,short,kort
+life.appearance,thin,smal
+life.appearance,strong,stark
+life.appearance,young,ung
+life.appearance,old,gammal
+life.appearance,beautiful,vacker
+life.appearance,handsome,stilig
+life.appearance,neat,prydlig
+life.appearance,black hair,svart hår
+life.appearance,long hair,långt hår
+life.appearance,curly hair,lockigt hår
+life.appearance,brown eyes,bruna ögon
+life.appearance,smile,leende
+life.appearance,glasses,glasögon
+life.appearance,hat,hatt
+life.appearance,scarf,halsduk
+life.appearance,clean clothes,rena kläder
+life.appearance,pale,blek
+life.appearance,tanned,solbränd
+life.appearance,wrinkle,ryncka
+life.appearance,face,ansikte
+life.appearance,height,längd
+life.appearance,weight,vikt
+life.senses,sight,syn
+life.senses,hearing,hörsel
+life.senses,smell,luktsinne
+life.senses,taste,smaksinne
+life.senses,touch,känselsinne
+life.senses,see,se
+life.senses,hear,höra
+life.senses,feel,känna
+life.senses,loud noise,högt buller
+life.senses,silence,tystnad
+life.senses,sweet taste,söt smak
+life.senses,bitter,bitter
+life.senses,salty,salt
+life.senses,sour taste,sur smak
+life.senses,soft,mjuk
+life.senses,rough,skrovlig
+life.senses,smooth,slät
+life.senses,hot,het
+life.senses,cold,kall
+life.senses,fragrant,doftande
+life.senses,bright light,starkt ljus
+life.senses,sound,ljud
+life.senses,color,färg
+life.senses,blurry,suddig
+study.subjects,mathematics,matematik
+study.subjects,science,naturvetenskap
+study.subjects,physics,fysik
+study.subjects,chemistry,kemi
+study.subjects,biology,biologi
+study.subjects,history,historia
+study.subjects,geography,geografi
+study.subjects,language,språk
+study.subjects,literature,litteratur
+study.subjects,grammar,grammatik
+study.subjects,art,konst
+study.subjects,physical education,idrott
+study.subjects,computer science,datakunskap
+study.subjects,economics,ekonomi
+study.subjects,philosophy,filosofi
+study.subjects,psychology,psykologi
+study.subjects,medicine,medicin
+study.subjects,engineering,ingenjörsvetenskap
+study.subjects,law,juridik
+study.subjects,astronomy,astronomi
+study.subjects,handwriting,handstil
+study.subjects,reading,läsförmåga
+study.subjects,spelling,stavning
+study.subjects,subject,ämne
+study.math,number,nummer
+study.math,addition,addition
+study.math,subtraction,subtraktion
+study.math,multiplication,multiplikation
+study.math,division,division
+study.math,fraction,bråk
+study.math,decimal,decimaltal
+study.math,percentage,procent
+study.math,equation,ekvation
+study.math,angle,vinkel
+study.math,triangle,triangel
+study.math,square,kvadrat
+study.math,circle,cirkel
+study.math,rectangle,rektangel
+study.math,line,linje
+study.math,area,area
+study.math,perimeter,omkrets
+study.math,volume,volym
+study.math,average,medelvärde
+study.math,zero,noll
+study.math,even number,jämnt tal
+study.math,odd number,udda tal
+study.math,total,summa
+study.math,calculate,beräkna
+study.science_lab,experiment,experiment
+study.science_lab,microscope,mikroskop
+study.science_lab,test tube,provrör
+study.science_lab,beaker,bägare
+study.science_lab,magnet,magnet
+study.science_lab,atom,atom
+study.science_lab,molecule,molekyl
+study.science_lab,energy,energi
+study.science_lab,force,kraft
+study.science_lab,gravity,gravitation
+study.science_lab,electricity,elektricitet
+study.science_lab,circuit,strömkrets
+study.science_lab,temperature,temperatur
+study.science_lab,measurement,mätning
+study.science_lab,scale,skala
+study.science_lab,result,resultat
+study.science_lab,hypothesis,hypotes
+study.science_lab,observation,observation
+study.science_lab,liquid,vätska
+study.science_lab,solid,fast ämne
+study.science_lab,gas,gas
+study.science_lab,oxygen,syre
+study.science_lab,cell,cell
+study.science_lab,laboratory,laboratorium
+study.computing,program,program
+study.computing,software,programvara
+study.computing,hardware,maskinvara
+study.computing,file,fil
+study.computing,folder,mapp
+study.computing,password,lösenord
+study.computing,internet,internet
+study.computing,website,webbplats
+study.computing,email,e-post
+study.computing,download,ladda ner
+study.computing,upload,ladda upp
+study.computing,search,söka
+study.computing,click,klicka
+study.computing,data,data
+study.computing,code,kod
+study.computing,application,app
+study.computing,network,nätverk
+study.computing,virus,virus
+study.computing,backup,säkerhetskopia
+study.computing,update,uppdatering
+study.computing,account,konto
+study.computing,link,länk
+study.computing,save,spara
+study.computing,delete,radera
+study.phone_comm,phone call,telefonsamtal
+study.phone_comm,message,meddelande
+study.phone_comm,text message,textmeddelande
+study.phone_comm,contact,kontakt
+study.phone_comm,phone number,telefonnummer
+study.phone_comm,signal,signal
+study.phone_comm,voicemail,röstbrevlåda
+study.phone_comm,video call,videosamtal
+study.phone_comm,ring,ringa
+study.phone_comm,answer the phone,svara i telefon
+study.phone_comm,hang up,lägga på
+study.phone_comm,busy line,upptaget
+study.phone_comm,wrong number,fel nummer
+study.phone_comm,speak slowly,prata långsamt
+study.phone_comm,repeat please,upprepa tack
+study.phone_comm,call back,ringa tillbaka
+study.phone_comm,leave a message,lämna ett meddelande
+study.phone_comm,send,skicka
+study.phone_comm,receive,ta emot
+study.phone_comm,attachment,bilaga
+study.phone_comm,reply,svara
+study.phone_comm,forward,vidarebefordra
+study.phone_comm,notification,avisering
+study.phone_comm,online,uppkopplad
+study.adverbs,always,alltid
+study.adverbs,never,aldrig
+study.adverbs,sometimes,ibland
+study.adverbs,often,ofta
+study.adverbs,usually,vanligtvis
+study.adverbs,rarely,sällan
+study.adverbs,now,nu
+study.adverbs,soon,snart
+study.adverbs,already,redan
+study.adverbs,yet,än
+study.adverbs,again,igen
+study.adverbs,together,tillsammans
+study.adverbs,quickly,snabbt
+study.adverbs,slowly,långsamt
+study.adverbs,carefully,försiktigt
+study.adverbs,well,bra
+study.adverbs,very,mycket
+study.adverbs,too,alltför
+study.adverbs,almost,nästan
+study.adverbs,only,bara
+study.adverbs,here,här
+study.adverbs,there,där
+study.adverbs,everywhere,överallt
+study.adverbs,today,idag
+study.adverbs,tomorrow,imorgon
+study.adverbs,yesterday,igår
+study.prepositions,in,i
+study.prepositions,on,på
+study.prepositions,under,under
+study.prepositions,above,ovanför
+study.prepositions,between,mellan
+study.prepositions,behind,bakom
+study.prepositions,in front of,framför
+study.prepositions,next to,bredvid
+study.prepositions,near,nära
+study.prepositions,inside,inuti
+study.prepositions,outside,utanför
+study.prepositions,with,med
+study.prepositions,without,utan
+study.prepositions,from,från
+study.prepositions,to,till
+study.prepositions,for,för
+study.prepositions,about,om
+study.prepositions,before,före
+study.prepositions,after,efter
+study.prepositions,during,under tiden
+study.prepositions,until,tills
+study.prepositions,across,tvärs över
+study.prepositions,through,genom
+study.prepositions,towards,mot
+study.prepositions,around,runt
+study.verbs_motion,go,gå
+study.verbs_motion,come,komma
+study.verbs_motion,walk,promenera
+study.verbs_motion,run,springa
+study.verbs_motion,jump,hoppa
+study.verbs_motion,climb,klättra
+study.verbs_motion,enter,gå in
+study.verbs_motion,leave,lämna
+study.verbs_motion,arrive,anlända
+study.verbs_motion,return,återvända
+study.verbs_motion,turn,svänga
+study.verbs_motion,stop,stanna
+study.verbs_motion,follow,följa
+study.verbs_motion,go across,gå över
+study.verbs_motion,fall,falla
+study.verbs_motion,rise,resa sig
+study.verbs_motion,move,röra sig
+study.verbs_motion,travel,resa
+study.verbs_motion,fly,flyga
+study.verbs_motion,swim,simma
+study.verbs_motion,ride,åka
+study.verbs_motion,drive,köra
+study.verbs_motion,carry,bära
+study.verbs_motion,push,knuffa
+study.verbs_motion,pull,dra
+study.verbs_mind,think,tänka
+study.verbs_mind,know,veta
+study.verbs_mind,understand,förstå
+study.verbs_mind,remember,komma ihåg
+study.verbs_mind,forget,glömma
+study.verbs_mind,believe,tro
+study.verbs_mind,decide,bestämma
+study.verbs_mind,imagine,föreställa sig
+study.verbs_mind,learn,lära sig
+study.verbs_mind,wonder,fundera
+study.verbs_mind,guess,gissa
+study.verbs_mind,doubt,tvivla
+study.verbs_mind,hope,hoppas
+study.verbs_mind,want,vilja
+study.verbs_mind,need,behöva
+study.verbs_mind,like,gilla
+study.verbs_mind,prefer,föredra
+study.verbs_mind,choose,välja
+study.verbs_mind,agree,hålla med
+study.verbs_mind,disagree,vara oenig
+study.verbs_mind,focus,fokusera
+study.verbs_mind,notice,lägga märke till
+study.verbs_mind,realize,inse
+study.verbs_mind,consider,överväga
+study.business,company,företag
+study.business,manager,chef
+study.business,employee,anställd
+study.business,salary,lön
+study.business,contract,kontrakt
+study.business,customer service,kundtjänst
+study.business,profit,vinst
+study.business,price list,prislista
+study.business,invoice,faktura
+study.business,meeting room,mötesrum
+study.business,project,projekt
+study.business,deadline,tidsfrist
+study.business,budget,budget
+study.business,client,klient
+study.business,partner,partner
+study.business,market,marknad
+study.business,product,produkt
+study.business,service,tjänst
+study.business,report,rapport
+study.business,goal,mål
+study.business,team leader,gruppledare
+study.business,interview,anställningsintervju
+study.business,resume,cv
+study.business,trade,handel
+study.documents,document,dokument
+study.documents,form,blankett
+study.documents,signature,underskrift
+study.documents,passport,pass
+study.documents,identity card,id-kort
+study.documents,certificate,certifikat
+study.documents,letter,brev
+study.documents,envelope,kuvert
+study.documents,stamp,stämpel
+study.documents,copy,kopia
+study.documents,original,original
+study.documents,application form,ansökningsformulär
+study.documents,address,adress
+study.documents,year of birth,födelseår
+study.documents,name,namn
+study.documents,page,sida
+study.documents,folder,pärm
+study.documents,paper,papper
+study.documents,pen,penna
+study.documents,print,skriva ut
+study.documents,scan,skanna
+study.documents,fill in,fylla i
+study.documents,sign,skriva under
+study.documents,file,akt
+study.media_news,news,nyheter
+study.media_news,newspaper,tidning
+study.media_news,magazine,tidskrift
+study.media_news,radio,radio
+study.media_news,television channel,tv-kanal
+study.media_news,headline,rubrik
+study.media_news,article,artikel
+study.media_news,report,reportage
+study.media_news,journalist,journalist
+study.media_news,interview,intervju
+study.media_news,documentary,dokumentär
+study.media_news,weather forecast,väderprognos
+study.media_news,advertisement,reklam
+study.media_news,source,källa
+study.media_news,fact,faktum
+study.media_news,opinion,åsikt
+study.media_news,channel,kanal
+study.media_news,podcast,podcast
+study.media_news,video,video
+study.media_news,photo,foto
+study.media_news,subscribe,prenumerera
+study.media_news,publish,publicera
+study.media_news,read the news,läsa nyheter
+study.media_news,watch,titta
+study.media_news,broadcast,sändning
+study.language_learning,word,ord
+study.language_learning,sentence,mening
+study.language_learning,letter,bokstav
+study.language_learning,alphabet,alfabet
+study.language_learning,pronunciation,uttal
+study.language_learning,meaning,betydelse
+study.language_learning,translation,översättning
+study.language_learning,dictionary,ordbok
+study.language_learning,vocabulary,ordförråd
+study.language_learning,conversation,samtal
+study.language_learning,question,fråga
+study.language_learning,answer,svar
+study.language_learning,example,exempel
+study.language_learning,mistake,fel
+study.language_learning,correct,rätt
+study.language_learning,practice,övning
+study.language_learning,lesson,lektion
+study.language_learning,accent,brytning
+study.language_learning,native speaker,modersmålstalare
+study.language_learning,fluent,flytande
+study.language_learning,beginner,nybörjare
+study.language_learning,advanced,avancerad
+study.language_learning,memorize,lära sig utantill
+study.language_learning,review,repetition
+study.exams_study,exam,tentamen
+study.exams_study,test,prov
+study.exams_study,grade,betyg
+study.exams_study,pass,klara
+study.exams_study,fail,misslyckas
+study.exams_study,homework,läxa
+study.exams_study,notebook,anteckningsbok
+study.exams_study,textbook,lärobok
+study.exams_study,timetable,schema
+study.exams_study,schedule,tidsschema
+study.exams_study,revision,genomgång
+study.exams_study,score,poäng
+study.exams_study,diploma,examensbevis
+study.exams_study,degree,examen
+study.exams_study,scholarship,stipendium
+study.exams_study,semester,termin
+study.exams_study,lecture,föreläsning
+study.exams_study,library,bibliotek
+study.exams_study,student,student
+study.exams_study,university,universitet
+study.exams_study,school,skola
+study.exams_study,research,forskning
+study.exams_study,knowledge,kunskap
+study.exams_study,concentrate,koncentrera sig
+study.quantities,a lot,massor
+study.quantities,a little,lite
+study.quantities,many,många
+study.quantities,few,få
+study.quantities,some,några
+study.quantities,all,alla
+study.quantities,none,ingen
+study.quantities,half,halv
+study.quantities,quarter,kvart
+study.quantities,double,dubbel
+study.quantities,pair,par
+study.quantities,dozen,dussin
+study.quantities,hundred,hundra
+study.quantities,thousand,tusen
+study.quantities,million,miljon
+study.quantities,kilogram,kilogram
+study.quantities,gram,gram
+study.quantities,liter,liter
+study.quantities,meter,meter
+study.quantities,kilometer,kilometer
+study.quantities,centimeter,centimeter
+study.quantities,piece,bit
+study.quantities,bunch,knippe
+study.quantities,enough,tillräckligt
+study.quantities,more,mer
+study.quantities,less,mindre
+study.calendar,day,dag
+study.calendar,week,vecka
+study.calendar,month,månad
+study.calendar,year,år
+study.calendar,Monday,måndag
+study.calendar,Tuesday,tisdag
+study.calendar,Wednesday,onsdag
+study.calendar,Thursday,torsdag
+study.calendar,Friday,fredag
+study.calendar,Saturday,lördag
+study.calendar,Sunday,söndag
+study.calendar,weekend,helg
+study.calendar,January,januari
+study.calendar,February,februari
+study.calendar,March,mars
+study.calendar,April,april
+study.calendar,May,maj
+study.calendar,June,juni
+study.calendar,July,juli
+study.calendar,August,augusti
+study.calendar,September,september
+study.calendar,October,oktober
+study.calendar,November,november
+study.calendar,December,december
+study.calendar,season,årstid
+study.calendar,spring,vår
+study.calendar,summer,sommar
+study.calendar,autumn,höst
+study.calendar,winter,vinter
+study.calendar,hour,timme
+study.calendar,minute,minut
+study.calendar,second,sekund
+study.calendar,noon,klockan tolv
+study.calendar,midnight,midnatt
+study.calendar,calendar,kalender
+study.calendar,day of the month,datum
+study.calendar,holiday,högtid
+study.calendar,Ramadan,ramadan
+study.calendar,Eid,eid
+world.geography,mountain,berg
+world.geography,hill,kulle
+world.geography,valley,dal
+world.geography,river,flod
+world.geography,lake,sjö
+world.geography,sea,hav
+world.geography,ocean,ocean
+world.geography,island,ö
+world.geography,desert,öken
+world.geography,forest,skog
+world.geography,plain,slätt
+world.geography,plateau,platå
+world.geography,coast,kust
+world.geography,beach,strand
+world.geography,waterfall,vattenfall
+world.geography,volcano,vulkan
+world.geography,cave,grotta
+world.geography,map,karta
+world.geography,continent,kontinent
+world.geography,north,norr
+world.geography,south,söder
+world.geography,east,öster
+world.geography,west,väster
+world.geography,globe,jordglob
+world.water_sea,wave,våg
+world.water_sea,tide,tidvatten
+world.water_sea,salt water,saltvatten
+world.water_sea,fresh water,sötvatten
+world.water_sea,spring,källa
+world.water_sea,well,brunn
+world.water_sea,pond,damm
+world.water_sea,stream,bäck
+world.water_sea,rain,regn
+world.water_sea,flood,översvämning
+world.water_sea,dam,fördämning
+world.water_sea,bay,vik
+world.water_sea,harbor,hamn
+world.water_sea,boat,båt
+world.water_sea,ship,fartyg
+world.water_sea,sail,segel
+world.water_sea,anchor,ankare
+world.water_sea,lighthouse,fyr
+world.water_sea,shell,snäcka
+world.water_sea,coral,korall
+world.water_sea,sand,sand
+world.water_sea,deep,djup
+world.water_sea,shallow,grund
+world.water_sea,drop,droppe
+world.countries,country,land
+world.countries,capital,huvudstad
+world.countries,flag,flagga
+world.countries,border,gräns
+world.countries,citizen,medborgare
+world.countries,nationality,nationalitet
+world.countries,Saudi Arabia,Saudiarabien
+world.countries,Egypt,Egypten
+world.countries,Jordan,Jordanien
+world.countries,Syria,Syrien
+world.countries,Iraq,Irak
+world.countries,Turkey,Turkiet
+world.countries,Iran,Iran
+world.countries,India,Indien
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Bangladesh
+world.countries,China,Kina
+world.countries,Japan,Japan
+world.countries,Indonesia,Indonesien
+world.countries,Malaysia,Malaysia
+world.countries,Russia,Ryssland
+world.countries,Germany,Tyskland
+world.countries,France,Frankrike
+world.countries,Spain,Spanien
+world.countries,Italy,Italien
+world.countries,United Kingdom,Storbritannien
+world.countries,United States,Förenta staterna
+world.countries,Canada,Kanada
+world.countries,Brazil,Brasilien
+world.countries,Nigeria,Nigeria
+world.countries,Morocco,Marocko
+world.countries,Australia,Australien
+world.plants_trees,tree,träd
+world.plants_trees,flower,blomma
+world.plants_trees,rose,ros
+world.plants_trees,grass,gräs
+world.plants_trees,leaf,löv
+world.plants_trees,branch,gren
+world.plants_trees,root,rot
+world.plants_trees,seed,frö
+world.plants_trees,trunk,stam
+world.plants_trees,bush,buske
+world.plants_trees,palm tree,palm
+world.plants_trees,olive tree,olivträd
+world.plants_trees,oak,ek
+world.plants_trees,pine,tall
+world.plants_trees,bamboo,bambu
+world.plants_trees,cactus,kaktus
+world.plants_trees,moss,mossa
+world.plants_trees,petal,kronblad
+world.plants_trees,fruit tree,fruktträd
+world.plants_trees,mango tree,mangoträd
+world.plants_trees,banana tree,bananträd
+world.plants_trees,bloom,blomma ut
+world.plants_trees,grow,växa
+world.plants_trees,plant,planta
+world.farm,farm,gård
+world.farm,farmer,bonde
+world.farm,field,åker
+world.farm,crop,gröda
+world.farm,harvest,skörd
+world.farm,plow,plöja
+world.farm,tractor,traktor
+world.farm,barn,lada
+world.farm,irrigation,bevattning
+world.farm,wheat,vete
+world.farm,rice,ris
+world.farm,corn,majs
+world.farm,barley,korn
+world.farm,orchard,fruktodling
+world.farm,greenhouse,växthus
+world.farm,fertilizer,gödsel
+world.farm,soil,jord
+world.farm,scarecrow,fågelskrämma
+world.farm,well water,brunnsvatten
+world.farm,hay,hö
+world.farm,sheep,får
+world.farm,cow,ko
+world.farm,goat,get
+world.farm,chicken,höna
+world.space,sun,sol
+world.space,moon,måne
+world.space,star,stjärna
+world.space,planet,planet
+world.space,earth,jorden
+world.space,Mars,Mars
+world.space,Jupiter,Jupiter
+world.space,Saturn,Saturnus
+world.space,galaxy,galax
+world.space,sky,himmel
+world.space,cloud,moln
+world.space,comet,komet
+world.space,rocket,raket
+world.space,astronaut,astronaut
+world.space,telescope,teleskop
+world.space,orbit,omloppsbana
+world.space,eclipse,förmörkelse
+world.space,universe,universum
+world.space,satellite,satellit
+world.space,space,rymden
+world.space,light year,ljusår
+world.space,crescent moon,månskäran
+world.space,full moon,fullmåne
+world.space,night sky,nattsky
+world.environment,nature,natur
+world.environment,environment,miljö
+world.environment,pollution,förorening
+world.environment,recycling,återvinning
+world.environment,waste,avfall
+world.environment,climate,klimat
+world.environment,energy saving,energibesparing
+world.environment,solar energy,solenergi
+world.environment,wind energy,vindenergi
+world.environment,clean air,ren luft
+world.environment,drought,torka
+world.environment,earthquake,jordbävning
+world.environment,storm,storm
+world.environment,protect,skydda
+world.environment,save water,spara vatten
+world.environment,plastic,plast
+world.environment,trash can,soptunna
+world.environment,reuse,återanvända
+world.environment,green,grön
+world.environment,wildlife,djurliv
+world.environment,natural resources,naturresurser
+world.environment,planet earth,planeten jorden
+world.environment,temperature rise,temperaturökning
+world.environment,garbage,sopor
+world.buildings_places,house,hus
+world.buildings_places,apartment,lägenhet
+world.buildings_places,building,byggnad
+world.buildings_places,school,skola
+world.buildings_places,hospital,sjukhus
+world.buildings_places,mosque,moské
+world.buildings_places,library,bibliotek
+world.buildings_places,bank,bank
+world.buildings_places,post office,postkontor
+world.buildings_places,police station,polisstation
+world.buildings_places,fire station,brandstation
+world.buildings_places,market place,torgplats
+world.buildings_places,park,park
+world.buildings_places,museum,museum
+world.buildings_places,stadium,stadion
+world.buildings_places,factory,fabrik
+world.buildings_places,bakery,bageri
+world.buildings_places,pharmacy,apotek
+world.buildings_places,university,universitet
+world.buildings_places,bridge,bro
+world.buildings_places,tower,torn
+world.buildings_places,castle,slott
+world.buildings_places,village,by
+world.buildings_places,city,stad
+world.buildings_places,street,gata
+world.vehicles,car,bil
+world.vehicles,bus,buss
+world.vehicles,train,tåg
+world.vehicles,airplane,flygplan
+world.vehicles,bicycle,cykel
+world.vehicles,motorcycle,motorcykel
+world.vehicles,truck,lastbil
+world.vehicles,taxi,taxi
+world.vehicles,tram,spårvagn
+world.vehicles,metro,tunnelbana
+world.vehicles,helicopter,helikopter
+world.vehicles,ambulance car,ambulansbil
+world.vehicles,tractor,traktor
+world.vehicles,scooter,skoter
+world.vehicles,rickshaw,riksha
+world.vehicles,wheel,hjul
+world.vehicles,engine,motor
+world.vehicles,fuel,bränsle
+world.vehicles,tire,däck
+world.vehicles,steering wheel,ratt
+world.vehicles,seat belt,säkerhetsbälte
+world.vehicles,brake,broms
+world.vehicles,horn,signalhorn
+world.vehicles,license plate,registreringsskylt
+world.airport,airport,flygplats
+world.airport,flight,flygning
+world.airport,ticket,biljett
+world.airport,boarding pass,boardingkort
+world.airport,luggage,bagage
+world.airport,suitcase,resväska
+world.airport,passport control,passkontroll
+world.airport,customs,tull
+world.airport,gate,gate
+world.airport,runway,landningsbana
+world.airport,pilot,pilot
+world.airport,passenger,passagerare
+world.airport,departure,avgång
+world.airport,arrival,ankomst
+world.airport,delay,försening
+world.airport,check-in,incheckning
+world.airport,window seat,fönsterplats
+world.airport,security check,säkerhetskontroll
+world.airport,visa,visum
+world.airport,baggage claim,bagageutlämning
+world.airport,take off,lyfta
+world.airport,land,landa
+world.airport,round trip,tur och retur
+world.airport,terminal,terminal
+world.hotel_tourism,hotel,hotell
+world.hotel_tourism,room,rum
+world.hotel_tourism,reception,reception
+world.hotel_tourism,reservation,rumsbokning
+world.hotel_tourism,key card,nyckelkort
+world.hotel_tourism,breakfast included,frukost ingår
+world.hotel_tourism,tourist,turist
+world.hotel_tourism,guide,guide
+world.hotel_tourism,tour,rundtur
+world.hotel_tourism,souvenir,souvenir
+world.hotel_tourism,postcard,vykort
+world.hotel_tourism,sightseeing,sightseeing
+world.hotel_tourism,camera,kamera
+world.hotel_tourism,map,stadskarta
+world.hotel_tourism,vacation,semester
+world.hotel_tourism,check out,checka ut
+world.hotel_tourism,room for one,enkelrum
+world.hotel_tourism,double room,dubbelrum
+world.hotel_tourism,towel service,handdukstjänst
+world.hotel_tourism,elevator,hiss
+world.hotel_tourism,view,utsikt
+world.hotel_tourism,ancient site,fornlämning
+world.hotel_tourism,travel bag,weekendväska
+world.sports_fitness,exercise,motion
+world.sports_fitness,run,löpning
+world.sports_fitness,walk,promenad
+world.sports_fitness,stretch,stretching
+world.sports_fitness,push-up,armhävning
+world.sports_fitness,sit-up,magövning
+world.sports_fitness,yoga,yoga
+world.sports_fitness,gym,gym
+world.sports_fitness,coach,tränare
+world.sports_fitness,team sport,lagsport
+world.sports_fitness,match,match
+world.sports_fitness,goal,mål
+world.sports_fitness,referee,matchdomare
+world.sports_fitness,winner,vinnare
+world.sports_fitness,loser,förlorare
+world.sports_fitness,medal,medalj
+world.sports_fitness,tennis,tennis
+world.sports_fitness,basketball,basket
+world.sports_fitness,volleyball,volleyboll
+world.sports_fitness,wrestling,brottning
+world.sports_fitness,archery,bågskytte
+world.sports_fitness,jogging,joggning
+world.sports_fitness,sweat,svett
+world.sports_fitness,warm up,uppvärmning
+world.sports_fitness,fit,vältränad
+world.professions,doctor,läkare
+world.professions,teacher,lärare
+world.professions,engineer,ingenjör
+world.professions,farmer,lantbrukare
+world.professions,driver,förare
+world.professions,pilot,flygare
+world.professions,nurse,sjuksköterska
+world.professions,lawyer,advokat
+world.professions,judge,domare
+world.professions,police officer,polis
+world.professions,firefighter,brandman
+world.professions,baker,bagare
+world.professions,tailor,skräddare
+world.professions,carpenter,snickare
+world.professions,plumber,rörmokare
+world.professions,electrician,elektriker
+world.professions,mechanic,mekaniker
+world.professions,cook,kock
+world.professions,shopkeeper,butiksägare
+world.professions,accountant,revisor
+world.professions,programmer,programmerare
+world.professions,writer,författare
+world.professions,artist,konstnär
+world.professions,scientist,forskare
+world.professions,pharmacist,apotekare
+world.workplace_tools,computer desk,datorbord
+world.workplace_tools,stapler,häftapparat
+world.workplace_tools,scissors,sax
+world.workplace_tools,ruler,linjal
+world.workplace_tools,pencil,blyertspenna
+world.workplace_tools,eraser,suddgummi
+world.workplace_tools,marker,märkpenna
+world.workplace_tools,notepad,anteckningsblock
+world.workplace_tools,calculator,miniräknare
+world.workplace_tools,whiteboard,whiteboardtavla
+world.workplace_tools,projector,projektor
+world.workplace_tools,photocopier,kopiator
+world.workplace_tools,paper clip,gem
+world.workplace_tools,helmet,hjälm
+world.workplace_tools,gloves,handskar
+world.workplace_tools,safety glasses,skyddsglasögon
+world.workplace_tools,uniform,uniform
+world.workplace_tools,badge,märke
+world.workplace_tools,forklift,gaffeltruck
+world.workplace_tools,crane,kran
+world.workplace_tools,bulldozer,bulldozer
+world.workplace_tools,wheelbarrow,skottkärra
+world.workplace_tools,workbench,arbetsbänk
+world.safety,danger,fara
+world.safety,safe,säker
+world.safety,careful,akta
+world.safety,fire,brand
+world.safety,fire extinguisher,brandsläckare
+world.safety,emergency exit,nödutgång
+world.safety,help,assistans
+world.safety,police,polisen
+world.safety,warning,varning
+world.safety,alarm,larm
+world.safety,first aid kit,första hjälpen-låda
+world.safety,seat belt safety,spänn fast bältet
+world.safety,helmet safety,ha hjälm
+world.safety,crosswalk,övergångsställe
+world.safety,traffic light,trafikljus
+world.safety,red light,rött ljus
+world.safety,green light,grönt ljus
+world.safety,speed limit,hastighetsbegränsning
+world.safety,accident,olycka
+world.safety,lost,borttappad
+world.safety,slippery,halt
+world.safety,do not touch,rör inte
+world.safety,no entry,tillträde förbjudet
+world.safety,careful driving,försiktig körning
+world.directions,left,vänster
+world.directions,right,höger
+world.directions,straight,rakt
+world.directions,up,upp
+world.directions,down,ner
+world.directions,here,härifrån
+world.directions,there,därifrån
+world.directions,far,långt
+world.directions,near,i närheten
+world.directions,corner,hörn
+world.directions,intersection,korsning
+world.directions,turn left,sväng vänster
+world.directions,turn right,sväng höger
+world.directions,go straight,gå rakt fram
+world.directions,opposite,mittemot
+world.directions,beside,vid sidan av
+world.directions,middle,mitten
+world.directions,where is,var är
+world.directions,distance,avstånd
+world.directions,address,adress
+world.directions,road sign,vägskylt
+world.directions,map reading,kartläsning
+world.directions,lost way,gå vilse
+world.directions,route,rutt
+world.shapes_sizes,round,rund
+world.shapes_sizes,square shape,kvadratisk form
+world.shapes_sizes,triangle shape,triangelform
+world.shapes_sizes,oval,oval
+world.shapes_sizes,star shape,stjärnform
+world.shapes_sizes,straight line,rak linje
+world.shapes_sizes,curve,kurva
+world.shapes_sizes,big,stor
+world.shapes_sizes,small,liten
+world.shapes_sizes,huge,enorm
+world.shapes_sizes,tiny,pytteliten
+world.shapes_sizes,wide,bred
+world.shapes_sizes,narrow,smal
+world.shapes_sizes,long,lång
+world.shapes_sizes,thick,tjock
+world.shapes_sizes,thin layer,tunt lager
+world.shapes_sizes,flat,platt
+world.shapes_sizes,deep hole,djupt hål
+world.shapes_sizes,pattern,mönster
+world.shapes_sizes,striped,randig
+world.shapes_sizes,dotted,prickig
+world.shapes_sizes,size,dimension
+world.shapes_sizes,shape,form
+world.shapes_sizes,corner point,hörnpunkt
+world.materials,wood,trä
+world.materials,metal,metall
+world.materials,iron metal,järn
+world.materials,steel,stål
+world.materials,gold,guld
+world.materials,silver,silver
+world.materials,copper,koppar
+world.materials,aluminum,aluminium
+world.materials,glass material,glas
+world.materials,plastic material,plastmaterial
+world.materials,rubber,gummi
+world.materials,leather,läder
+world.materials,cotton fabric,bomullstyg
+world.materials,wool,ull
+world.materials,silk,siden
+world.materials,paper material,pappersmaterial
+world.materials,cardboard,kartong
+world.materials,stone,sten
+world.materials,brick,tegel
+world.materials,cement,cement
+world.materials,clay,lera
+world.materials,concrete,betong
+world.materials,marble,marmor
+world.materials,ceramic,keramik
+world.wild_animals,lion,lejon
+world.wild_animals,tiger,tiger
+world.wild_animals,elephant,elefant
+world.wild_animals,bear,björn
+world.wild_animals,wolf,varg
+world.wild_animals,fox,räv
+world.wild_animals,deer,hjort
+world.wild_animals,monkey,apa
+world.wild_animals,giraffe,giraff
+world.wild_animals,zebra,zebra
+world.wild_animals,camel,kamel
+world.wild_animals,leopard,leopard
+world.wild_animals,rhinoceros,noshörning
+world.wild_animals,hippopotamus,flodhäst
+world.wild_animals,crocodile,krokodil
+world.wild_animals,snake,orm
+world.wild_animals,turtle,sköldpadda
+world.wild_animals,rabbit,kanin
+world.wild_animals,squirrel,ekorre
+world.wild_animals,jackal,sjakal
+world.wild_animals,kangaroo,känguru
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,gasell
+world.farm_pets,cat,katt
+world.farm_pets,dog,hund
+world.farm_pets,horse,häst
+world.farm_pets,donkey,åsna
+world.farm_pets,cow farm,mjölkko
+world.farm_pets,buffalo,buffel
+world.farm_pets,goat farm,killing
+world.farm_pets,sheep farm,bagge
+world.farm_pets,rooster,tupp
+world.farm_pets,duck,anka
+world.farm_pets,goose,gås
+world.farm_pets,pigeon,duva
+world.farm_pets,parrot,papegoja
+world.farm_pets,fish pet,akvariefisk
+world.farm_pets,hamster,hamster
+world.farm_pets,kitten,kattunge
+world.farm_pets,puppy,valp
+world.farm_pets,calf,kalv
+world.farm_pets,lamb animal,lamm
+world.farm_pets,pet food,djurfoder
+world.farm_pets,pet,husdjur
+world.farm_pets,cage,bur
+world.farm_pets,leash,koppel
+world.birds_insects,bird,fågel
+world.birds_insects,eagle,örn
+world.birds_insects,owl,uggla
+world.birds_insects,sparrow,sparv
+world.birds_insects,crow,kråka
+world.birds_insects,falcon,falk
+world.birds_insects,peacock,påfågel
+world.birds_insects,swan,svan
+world.birds_insects,ostrich,struts
+world.birds_insects,penguin,pingvin
+world.birds_insects,bee,bi
+world.birds_insects,butterfly,fjäril
+world.birds_insects,ant,myra
+world.birds_insects,fly,fluga
+world.birds_insects,mosquito,mygga
+world.birds_insects,spider,spindel
+world.birds_insects,beetle,skalbagge
+world.birds_insects,grasshopper,gräshoppa
+world.birds_insects,dragonfly,trollslända
+world.birds_insects,ladybug,nyckelpiga
+world.birds_insects,wing,vinge
+world.birds_insects,nest,bo
+world.birds_insects,feather,fjäder
+world.birds_insects,beehive,bikupa
+world.sea_life,fish,fisk
+world.sea_life,whale,val
+world.sea_life,dolphin,delfin
+world.sea_life,shark,haj
+world.sea_life,octopus,bläckfisk
+world.sea_life,jellyfish,manet
+world.sea_life,starfish,sjöstjärna
+world.sea_life,seahorse,sjöhäst
+world.sea_life,crab animal,krabba
+world.sea_life,lobster,hummer
+world.sea_life,seal,säl
+world.sea_life,turtle sea,havssköldpadda
+world.sea_life,clam,mussla
+world.sea_life,seaweed,havsalg
+world.sea_life,fin,fena
+world.sea_life,scales,fjäll
+world.sea_life,gills,gälar
+world.sea_life,school of fish,fiskstim
+life.body_health,skin,hud
+life.body_health,lip,läpp
+life.body_health,forehead,panna
+life.body_health,eyebrow,ögonbryn
+life.body_health,eyelash,ögonfrans
+life.body_health,palm,handflata
+life.body_health,fist,knytnäve
+life.body_health,thumb,tumme
+life.body_health,nail,nagel
+life.body_health,wrist,handled
+life.body_health,ankle,fotled
+life.body_health,toe,tå
+life.body_health,waist,midja
+life.body_health,throat,hals
+life.body_health,lung,lunga
+life.body_health,kidney,njure
+life.body_health,spine,ryggrad
+life.body_health,vein,ven
+life.body_health,tear,tår
+life.body_health,voice,röst
+life.relationships,man,man
+life.relationships,woman,kvinna
+life.relationships,boy,pojke
+life.relationships,girl,flicka
+life.relationships,baby,bebis
+life.relationships,child,barn
+life.relationships,adult,vuxen
+life.relationships,elder,äldre
+life.relationships,people,människor
+life.relationships,person,person
+life.relationships,family,familj
+life.relationships,parents,föräldrar
+life.relationships,brother-in-law,svåger
+life.relationships,orphan,föräldralös
+life.relationships,widow,änka
+life.relationships,leader,ledare
+life.relationships,member,medlem
+life.relationships,group,grupp
+life.relationships,crowd,folkmassa
+life.relationships,pair of friends,kompispar
+study.verbs_daily,give,ge
+study.verbs_daily,take,ta
+study.verbs_daily,make,göra
+study.verbs_daily,say,säga
+study.verbs_daily,tell,berätta
+study.verbs_daily,sit,sitta
+study.verbs_daily,stand,stå
+study.verbs_daily,live,bo
+study.verbs_daily,find,hitta
+study.verbs_daily,lose,tappa
+study.verbs_daily,keep,behålla
+study.verbs_daily,bring,ta med
+study.verbs_daily,show,visa
+study.verbs_daily,call,kalla
+study.verbs_daily,try,försöka
+study.verbs_daily,use,använda
+study.verbs_daily,change,ändra
+study.verbs_daily,build,bygga
+study.verbs_daily,break,gå sönder
+study.verbs_daily,fix,laga
+study.verbs_daily,cut,skära
+study.verbs_daily,wash,tvätta
+study.verbs_daily,cook meal,tillaga måltid
+study.verbs_daily,eat,äta
+study.verbs_daily,drink,dricka
+study.verbs_daily,sleep,sova
+study.verbs_daily,wake up,vakna
+study.verbs_daily,wear,ha på sig
+study.verbs_daily,open,öppna
+study.verbs_daily,close,stänga
+study.verbs_daily,buy,handla
+study.verbs_daily,pay for,betala för
+study.verbs_daily,meet,träffa
+study.verbs_daily,visit,besöka
+study.verbs_daily,invite,bjuda in
+study.verbs_daily,thank,tacka
+study.verbs_daily,love,älska
+study.verbs_daily,smile,le
+study.verbs_daily,cry,gråta
+study.verbs_daily,shout,skrika
+study.verbs_daily,whisper,viska
+study.verbs_daily,teach,undervisa
+study.verbs_daily,count,räkna
+study.verbs_daily,draw,rita
+study.verbs_daily,sweep,sopa
+study.verbs_daily,pray,be
+study.verbs_daily,rest,vila
+study.verbs_daily,born,födas
+study.verbs_daily,grow up,växa upp
+study.verbs_daily,die,dö
+life.produce,grape,druva
+life.produce,apple,äpple
+life.produce,banana,banan
+life.produce,mango,mango
+life.produce,watermelon,vattenmelon
+life.produce,melon,melon
+life.produce,pear,päron
+life.produce,peach,persika
+life.produce,plum,plommon
+life.produce,fig,fikon
+life.produce,pomegranate,granatäpple
+life.produce,strawberry,jordgubbe
+life.produce,guava,guava
+life.produce,papaya,papaya
+life.produce,tomato,tomat
+life.produce,potato,potatis
+life.produce,eggplant,aubergine
+life.produce,cauliflower,blomkål
+life.produce,cabbage,kål
+life.produce,peas,ärtor
+life.produce,beans,bönor
+life.produce,okra,okra
+life.produce,radish,rädisa
+life.produce,beetroot,rödbeta
+life.produce,pumpkin,pumpa
+life.produce,lettuce,sallad
+life.produce,coriander,koriander
+life.produce,parsley,persilja
+life.produce,mint,mynta
+life.produce,green chili,grön chili
+life.spices_grains,oil,olja
+life.spices_grains,salt,salt
+life.spices_grains,black pepper,svartpeppar
+life.spices_grains,cumin,spiskummin
+life.spices_grains,turmeric,gurkmeja
+life.spices_grains,cinnamon,kanel
+life.spices_grains,cardamom,kardemumma
+life.spices_grains,clove,nejlika
+life.spices_grains,vinegar,vinäger
+life.spices_grains,lentils,linser
+life.spices_grains,chickpeas,kikärtor
+life.spices_grains,oats,havre
+life.spices_grains,semolina,mannagryn
+life.spices_grains,yeast,jäst
+life.spices_grains,baking powder,bakpulver
+life.spices_grains,sesame,sesam
+life.spices_grains,saffron spice,saffran
+life.spices_grains,ginger root,ingefära
+life.spices_grains,garlic clove,vitlök
+life.spices_grains,cooking oil,matolja
+life.clothing,shirt,skjorta
+life.clothing,trousers,byxor
+life.clothing,dress,klänning
+life.clothing,skirt,kjol
+life.clothing,coat,kappa
+life.clothing,sweater,tröja
+life.clothing,belt,bälte
+life.clothing,socks,strumpor
+life.clothing,shoes,skor
+life.clothing,sandals,sandaler
+life.clothing,boots,stövlar
+life.clothing,pocket,ficka
+life.clothing,button,knapp
+life.clothing,zipper,blixtlås
+life.clothing,sleeve,ärm
+life.clothing,collar,krage
+life.clothing,pajamas,pyjamas
+life.clothing,traditional dress,folkdräkt
+life.clothing,headscarf,huvudduk
+life.clothing,turban,turban
+life.clothing,cap,keps
+life.clothing,raincoat,regnjacka
+life.clothing,gloves clothing,vantar
+life.clothing,umbrella,paraply
+life.clothing,uniform clothing,skoluniform
+home.furniture,sofa bed,bäddsoffa
+home.furniture,bunk bed,våningssäng
+home.furniture,dressing table,sminkbord
+home.furniture,wall shelf,vägghylla
+home.furniture,office chair,kontorsstol
+home.furniture,folding chair,fällstol
+home.furniture,chest,kista
+home.furniture,screen divider,rumsavdelare
+home.house_rooms,dining room,matsal
+home.house_rooms,children's room,barnrum
+home.house_rooms,prayer room,bönerum
+home.house_rooms,terrace,terrass
+home.house_rooms,porch,veranda
+home.house_rooms,courtyard,innergård
+home.house_rooms,pantry,skafferi
+home.house_rooms,stairs,trappsteg
+home.house_rooms,chimney,skorsten
+home.house_rooms,fence,staket
+home.tools_repair,paint,färg
+home.tools_repair,paint roller,målarrulle
+home.tools_repair,wire,tråd
+home.tools_repair,pipe,rör
+home.tools_repair,tap,kran
+home.tools_repair,leak,läcka
+home.tools_repair,crack,spricka
+home.tools_repair,hole,hål
+home.tools_repair,tool,verktyg
+home.tools_repair,measure,mäta
+home.tools_repair,tighten,dra åt
+home.tools_repair,loosen,lossa
+home.tools_repair,paint wall,måla väggen
+home.electronics,earphones,hörlurar
+home.electronics,microphone,mikrofon
+home.electronics,webcam,webbkamera
+home.electronics,hard drive,hårddisk
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,pekskärm
+home.electronics,fan,fläkt
+home.electronics,air conditioner,luftkonditionering
+home.electronics,heater,värmeelement
+home.electronics,refrigerator,kylskåp
+home.electronics,microwave,mikrovågsugn
+home.electronics,vacuum cleaner,dammsugare
+home.electronics,water heater,varmvattenberedare
+home.electronics,electric kettle,elektrisk vattenkokare
+home.electronics,remote battery,fjärrkontrollsbatteri
+home.electronics,power cut,strömavbrott
+home.electronics,turn on,slå på
+home.electronics,turn off,stänga av
+home.electronics,charge,ladda
+home.electronics,plug in,koppla in
+life.drinks,cup of tea,kopp te
+life.drinks,cup of water,glas vatten
+life.drinks,glass,dricksglas
+life.drinks,bottle,flaska
+life.drinks,jug,tillbringare
+life.drinks,straw,sugrör
+life.drinks,sugar in tea,socker i teet
+life.drinks,black tea,svart te
+life.drinks,spiced tea,kryddat te
+life.drinks,sweet drink,söt dryck
+life.drinks,sip,smutta
+life.drinks,quench thirst,släcka törsten
+life.drinks,pour water,hälla upp vatten
+life.drinks,boiled water,kokt vatten
+life.dairy_bakery,paneer,indisk ost
+life.dairy_bakery,naan,naanbröd
+life.dairy_bakery,roti,roti
+life.dairy_bakery,paratha,paratha
+life.dairy_bakery,sandwich,smörgås
+life.dairy_bakery,pizza,pizza
+life.dairy_bakery,cereal,flingor
+life.dairy_bakery,omelette,omelett
+life.dairy_bakery,boiled egg,kokt ägg
+life.dairy_bakery,fried egg,stekt ägg
+life.dairy_bakery,whipped cream,vispad grädde
+life.dairy_bakery,loaf,limpa
+life.dairy_bakery,crumb,smula
+life.dairy_bakery,crust,skorpa
+life.meat_fish,rice and chicken,ris med kyckling
+life.meat_fish,fish curry,fiskcurry
+life.meat_fish,chicken breast,kycklingbröst
+life.meat_fish,goat meat,getkött
+life.meat_fish,sausage,korv
+life.meat_fish,fresh meat,färskt kött
+life.meat_fish,fishing net,fiskenät
+life.meat_fish,fishbone,fiskben
+life.meat_fish,egg,ägg
+life.restaurant,waitress,servitris
+life.restaurant,buffet,buffé
+life.restaurant,fast food,snabbmat
+life.restaurant,café,kafé
+life.restaurant,canteen,personalmatsal
+life.restaurant,sweet dish,söt rätt
+life.restaurant,spicy food,stark mat
+life.restaurant,not spicy,inte stark
+life.restaurant,water please,vatten tack
+life.restaurant,the bill please,notan tack
+life.restaurant,enjoy your meal,smaklig måltid
+life.restaurant,I am vegetarian,jag är vegetarian
+life.restaurant,salt shaker,saltkar
+life.restaurant,tray,bricka
+life.personal_care,shaving,rakning
+life.personal_care,brushing teeth,tandborstning
+life.personal_care,washing hair,hårtvätt
+life.personal_care,trimming nails,nagelklippning
+life.personal_care,combing hair,kamning
+life.personal_care,ablution,rituell tvagning
+life.personal_care,bathroom mirror,badrumsspegel
+life.personal_care,bath towel,badlakan
+life.personal_care,hair dryer,hårtork
+life.personal_care,cream,kräm
+life.personal_care,henna,henna
+life.personal_care,kohl,ögonkajal
+life.personal_care,oil massage,oljemassage
+life.medical,sick,sjuk
+life.medical,sore throat,halsont
+life.medical,runny nose,rinnande näsa
+life.medical,sneeze,nysa
+life.medical,dizzy,yr
+life.medical,vomit,kräkas
+life.medical,diarrhea,diarré
+life.medical,rash,utslag
+life.medical,swelling,svullnad
+life.medical,X-ray,röntgen
+life.medical,vaccination,vaccination
+life.medical,eye drops,ögondroppar
+life.medical,cough syrup,hostmedicin
+life.medical,painkiller,smärtstillande
+life.medical,ointment,salva
+life.medical,wheelchair,rullstol
+life.medical,crutches,kryckor
+life.medical,health,hälsa
+life.medical,rest,ro
+life.shopping,bargain,pruta
+life.shopping,sale,rea
+life.shopping,brand,varumärke
+life.shopping,label,etikett
+life.shopping,fresh,färsk
+life.shopping,packet,paket
+life.shopping,weigh,väga
+life.shopping,scale shop,våg
+life.shopping,try on,prova
+life.shopping,fitting room,provrum
+life.shopping,return,lämna tillbaka
+life.shopping,refund,återbetalning
+life.shopping,online shopping,näthandel
+life.shopping,delivery,leverans
+life.shopping,order online,beställa online
+life.shopping,shopping mall,köpcentrum
+life.shopping,grocery store,livsmedelsbutik
+life.hobbies,reading books,bokläsning
+life.hobbies,painting pictures,måla tavlor
+life.hobbies,taking photos,fotografera
+life.hobbies,growing plants,odla växter
+life.hobbies,bird watching,fågelskådning
+life.hobbies,walking in the park,promenad i parken
+life.hobbies,board game,sällskapsspel
+life.hobbies,carrom,
+life.hobbies,ludo,fia med knuff
+life.hobbies,jigsaw,lägga pussel
+life.hobbies,embroidery,broderi
+life.hobbies,pottery,krukmakeri
+life.hobbies,woodwork,träslöjd
+life.hobbies,storytelling,berättande
+life.hobbies,learning languages,språkinlärning
+life.hobbies,memorizing,memorering
+life.hobbies,exploring,utforskande

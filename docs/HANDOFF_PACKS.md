@@ -40,24 +40,22 @@ Tools are in `tool/handwork/`:
 - Style rules that avoided rejections: strip parentheticals; one word/short phrase per cell; no romanization; same-branch duplicates
   are rejected (puzzle, man/woman, bolt, roast, miswak, loaf, prepositions…) — use a distinct synonym or leave blank.
   Pick the sense by the branch (e.g. `trade` vs `shop`, `lamb` animal vs meat). Never add hazardous/unethical words.
-- WIP in repo: `tool/handwork/wip/az_a.txt` (Azerbaijani 0-619, done; blanks at 56, 64, 67, 237, 339). Still needs az_b (620-1214) and az_c (1215-1810).
+- WIP files live untracked in `tool/handwork/wip/` (ship_lang.sh does not commit them); `ship_lang.sh` only needs the 3 parts of a language.
+- Concept rows (Hindi depth): `python3 tool/handwork/build_concepts.py packs/hand/concepts_N.csv in1.txt ...` (lines `branch|en|ar|hi`) dry-runs against content-packs `concepts.json`/`hi.json` (copy them to the scratchpad / set `PACKS=`) and writes the CSV.
 
-## 3. Status snapshot (STATS.md, 14:35 UTC)
-- concepts: 3.5k (target > 3000 reached). Hand CSV merged to claude-dev for 42 languages:
-  af bn bs ca da de es et fa fi fil fr gl gu hr hu id it ja kn ko lt lv ml mr ms nb ne nl pa pt sk sl sw ta te th tr uk ur vi zh
-  (ja, uk, ne, sw, ca etc. may still be waiting for the chain to land them — verify in STATS "on shared concepts" ≈ 2400+ ; if a
-  language shows ~714 the CSV has not landed yet: just keep the chain running / re-dispatch).
-- STILL TO HAND-WRITE (in this order): az (finish), uz, sq, is, eu, then sr mk ky be kk mn (Cyrillic; sr = Cyrillic script `Cyrl`),
-  si ka hy, then the long tail with ~714 shared words: cs sv pl bg ro el ru (already large) ha or yo my no nn om ig su tl qu tn zu st
-  haw mi lg mg rw sm sn ti so xh wo ff as km bo fo gn fy gd ny dv lb am ga cy hmn la ceb jv ln ht lo ckb eo ku sa tk tt yue mt ps sd tg ug.
-  (`ar` uses the concepts' own `ar`; `pt-BR`, `zh-CN`, `zh_Hant` are variants — check `tool/ai/packs` language handling before adding.)
-  Prioritise languages with the most speakers / the app's UI languages.
+## 3. Status snapshot (2026-12-07 evening)
+- concepts: 3.6k before `concepts_4.csv` (target > 3000 reached); `concepts_4.csv` (PR #123) adds 1,401 more (en+ar+hi) -> ~5k.
+- Hand CSV merged to claude-dev for ALL 71 UI languages (languages.json) except en/ar/hi (own sources) and the regional variants
+  (en_GB es_419 pt_PT zh_Hant fr_CA, covered by their base): af az be bg bn bs ca cs da de el es et eu fa fi fil fr gl gu hr hu hy id is it ja ka kk kn ko ky lt lv mk ml mn mr ms nb ne nl pa pl pt ro ru si sk sl sq sr sv sw ta te th tr uk ur uz vi zh.
+  A language whose "on shared concepts" in STATS is still ~430-720 has not landed yet: keep the chain running / re-dispatch.
+- Not UI languages, still ~714 shared words each (hand-write only if time): ha or yo my no nn om ig su tl qu tn zu st haw mi lg mg rw sm sn ti so xh wo ff as km bo fo gn fy gd ny dv lb am ga cy hmn la ceb jv ln ht lo ckb eo ku sa tk tt yue mt ps sd tg ug.
+  (`ar` uses the concepts' own `ar`; `pt-BR`, `zh-CN`, `zh_Hant` are variants.)
 - Stop condition: concepts > 3000 AND hi > 5000 AND ru/el gloss > 2000, then give the owner a final summary.
+  Verify in STATS.md after the next df-packs runs land `concepts_4.csv` (hi should read ~5.3k).
 
-## 4. Hindi depth (hi currently 3.9k, target > 5k)
-Add `packs/hand/concepts_4.csv` (header `branch,en,ar,hi`; same format as `concepts_1..3.csv`): new concepts only on a valid catalog branch,
-validated with `rules.concept_problem` and `BANNED_AR`. Hindi must be rich, linked to every language through the shared concept ids,
-no phonetics. Also keep conjugation as a separate extra section (low priority vs general words).
+## 4. Hindi depth (hi was 3.9k, target > 5k)
+`packs/hand/concepts_4.csv` (1,474 rows, header `branch,en,ar,hi`) is merged. Next batches (`concepts_5.csv`...) can add more new concepts on the same
+catalog branches; always dry-run with `tool/handwork/build_concepts.py`. Conjugation as a separate extra section stays low priority.
 
 ## 5. Open items / notes
 - Dependabot PRs #12-#18 untouched on purpose: #13/#14/#15 edit `android-release.yml` (forbidden unless ordered); #12 gitleaks 2→3 and
@@ -67,7 +65,31 @@ no phonetics. Also keep conjugation as a separate extra section (low priority vs
 - Ideas not done (suggestions only): "ready words" count in the app, "report error" button, paid tier/keys (needs approval).
 
 ## 6. Prompt to paste into a new session (Arabic)
-> اقرأ CLAUDE.md ثم docs/HANDOFF_PACKS.md بالكامل وكمل العمل من حيث توقفنا بدون أسئلة: أولاً تحقق من سلسلة df-packs وأعد تشغيلها (chain=0) إن توقفت
-> وتأكد من وصول الكلمات في packs/STATS.md على فرع content-packs. ثم اكتب كلمات اللغات المتبقية يدويًا بالترتيب الوارد في القسم 3 (ابدأ بإكمال az_b وaz_c ثم ship_lang.sh)،
-> كل لغة تُدمج فور اكتمالها عبر PR إلى claude-dev. بعدها عمّق الهندية (concepts_4.csv). لا تلمس main ولا release/play-store ولا android-release.yml.
-> لا قواميس ولا مجموعات بيانات خارجية، ولا كلمات مخالفة شرعًا أو أخلاقًا، ولا نطق صوتي مكتوب. أرسل لي تقريرًا قصيرًا بالعربية بين كل خطوة وأخرى ولا تتوقف حتى تتحقق شروط التوقف.
+> اقرأ CLAUDE.md ثم docs/HANDOFF_PACKS.md (الأقسام 0 و1 و2 و7 فقط تكفي) وكمل بدون أسئلة. الهدف: رفع اللغات الأقل حصيلة (القسم 7) بأقل توكنز ممكنة.
+> أولاً افحص STATS.md على content-packs وسلسلة df-packs (أعد تشغيلها بـ chain=0 إن توقفت) وتأكد أن hi > 5000 وأن ru/el وصلتا ~2400 كلمة على المفاهيم المشتركة.
+> ثم اكتب اللغات بالترتيب والأسلوب الموفّر للتوكنز في القسم 7 (لغة قريبة كأساس + تعديلات فقط)، كل لغة تُدمج فور اكتمالها عبر PR إلى claude-dev.
+> لا تلمس main ولا release/play-store ولا android-release.yml. لا قواميس ولا مجموعات بيانات خارجية، ولا كلمات مخالفة شرعًا أو أخلاقًا، ولا نطق صوتي مكتوب.
+> تقارير عربية قصيرة جدًا (سطر أو سطران) بين الخطوات، ولا تتوقف حتى تنتهي القائمة أو يطلب المالك.
+
+## 7. Low-resource languages (next session) — token-saving plan
+State (2026-12-07 evening): all 71 UI languages are hand-written and merged. The languages below are NOT UI languages and sit at ~715-870 shared words
+(ha 1613, or 1591, yo 1225, my 1070, om 1062, no/nn/tl done this session — they land after the next df-packs runs):
+ug sd tg mt ps sa tk tt yue ckb eo ku ht lo ln ceb jv hmn cy la am ga dv lb gd ny fy bo fo gn km as zh-CN ff wo so xh sn ti sm rw mg lg mi haw st zu tn qu su ig om my yo or ha pt-BR.
+Priority = most speakers / most useful first: yue, zh-CN, pt-BR (variants: reuse zh/pt with overrides), then am, so, zu, xh, ha, yo, ig, jv, su, ceb, my, km, lo, ps, sd, ku, ckb, tg, tk, tt, ug, mt, cy, ga, gd, la, eo, lb, fy, then the rest.
+Cheap-first order: (1) variants/close relatives via BASE + OVERRIDES, (2) clusters (write one, derive siblings), (3) fully new languages last.
+
+Token-saving method that worked (nn from nb: 402 overrides instead of 1811 words, ~1/4 of the tokens):
+1. Print the base language words once: `python3 - <<EOF ... csv.DictReader(open('packs/hand/lang_<base>.csv')) ... '|'.join(f"{i}:{w}")` (about 8k tokens). Do NOT print the English list again.
+2. Write ONLY the cells that differ as `idx word|idx word|...` (one heredoc), apply them over the base list in python, write `tool/handwork/wip/<code>_{a,b,c}.txt`
+   (a = 0-619, b = 620-1214, c = 1215-1810, lines `idx word`), then `DRY=1 bash tool/handwork/ship_lang.sh <code> <Script> <Name>` and, if ~1790+ accepted, ship without DRY.
+3. Suggested bases (only where the languages really are close, otherwise write fresh): yue<-zh, zh-CN<-zh, pt-BR<-pt, gd<-ga (check), lb<-de, fy<-nl, sa<-hi script Deva,
+   tk<-tr/az, tt<-kk/ru loans, ug<-uz/tr loans (Arab), as<-bn, ckb<->ku (check), zu<->xh<->st<->tn<->sn<->rw<->lg<->ny (Bantu: write zu fully, derive others),
+   ceb<->tl, jv/su<-id, haw/mi/sm (Polynesian cluster), mt (fresh), eo/la (fresh, high quality).
+   If a language is not known well enough to be correct, skip it or leave cells blank (blank = skipped, never invent); a correct short list beats a wrong long one.
+4. Writing in several languages of one cluster in the same session reuses the printed base list (cheaper than a new session per language).
+5. Never run the full test suite; `ship_lang.sh` already runs hand.run checks + fast_check; unit tests only if code changes.
+6. Keep reports to 1-2 Arabic lines; do not re-read files you just wrote.
+Rules that must hold for every cell: script matches the language (`rules.term_problem`), one word or short phrase, no parentheses, no romanization/phonetic spelling,
+no same-branch duplicates, nothing hazardous/unethical/un-Islamic, no all-caps Latin words, Uzbek-style apostrophes ASCII, no stray soft hyphens.
+Quality: an earlier spot-check of 40 ro words flagged 45 % — offer the owner a 40-word spot-check per big language (ro, ru, el, bg, cs, sv, pl) after the tail is done.
+

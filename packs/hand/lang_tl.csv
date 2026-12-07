@@ -1,0 +1,1812 @@
+branch,en,tl
+home.furniture,chair,upuan
+home.furniture,table,mesa
+home.furniture,sofa,sopa
+home.furniture,bed,kama
+home.furniture,wardrobe,aparador
+home.furniture,bookshelf,estante ng aklat
+home.furniture,desk,mesang sulatan
+home.furniture,drawer,aparador na may hila
+home.furniture,stool,dumi
+home.furniture,armchair,silyang may patungan ng braso
+home.furniture,cabinet,kabinet
+home.furniture,shelf,istante
+home.furniture,dining table,hapag-kainan
+home.furniture,coffee table,mesang pandulo
+home.furniture,mirror,salamin
+home.furniture,carpet,alpombra
+home.furniture,curtain,kurtina
+home.furniture,cushion,unan na pandekorasyon
+home.furniture,bench,mahabang upuan
+home.furniture,cupboard,kabinet sa kusina
+home.furniture,crib,duyan ng sanggol
+home.furniture,hanger,sabitan ng damit
+home.furniture,shoe rack,sapatusan
+home.furniture,nightstand,mesita sa tabi ng kama
+home.house_rooms,living room,sala
+home.house_rooms,bedroom,silid-tulugan
+home.house_rooms,kitchen,kusina
+home.house_rooms,bathroom,banyo
+home.house_rooms,toilet,palikuran
+home.house_rooms,hall,bulwagan
+home.house_rooms,balcony,balkonahe
+home.house_rooms,garage,garahe
+home.house_rooms,attic,silid sa itaas ng bubong
+home.house_rooms,basement,silong
+home.house_rooms,roof,bubong
+home.house_rooms,corridor,pasilyo
+home.house_rooms,staircase,hagdan
+home.house_rooms,yard,bakuran
+home.house_rooms,garden,hardin
+home.house_rooms,guest room,silid ng panauhin
+home.house_rooms,study room,silid-aralan
+home.house_rooms,storeroom,bodega
+home.house_rooms,laundry room,labahan
+home.house_rooms,entrance,pasukan
+home.house_rooms,ceiling,kisame
+home.house_rooms,floor,sahig
+home.house_rooms,wall,dingding
+home.house_rooms,window sill,pasamano ng bintana
+home.tools_repair,hammer,martilyo
+home.tools_repair,screwdriver,distornilyador
+home.tools_repair,wrench,liyabe
+home.tools_repair,pliers,plais
+home.tools_repair,saw,lagari
+home.tools_repair,drill,drill
+home.tools_repair,nail,pako
+home.tools_repair,screw,turnilyo
+home.tools_repair,bolt,bolt
+home.tools_repair,nut,nut
+home.tools_repair,ladder,hagdan
+home.tools_repair,toolbox,kahon ng kagamitan
+home.tools_repair,tape measure,panukat na tape
+home.tools_repair,glue,pandikit
+home.tools_repair,paintbrush,brotsa
+home.tools_repair,sandpaper,papel de liha
+home.tools_repair,spirit level,panukat ng patag
+home.tools_repair,flashlight,flashlight
+home.tools_repair,extension cord,extension cord
+home.tools_repair,spanner,plais na pambukas
+home.tools_repair,chisel,pait
+home.tools_repair,shovel,pala
+home.tools_repair,rope,lubid
+home.tools_repair,repair,pagkukumpuni
+home.electronics,television,telebisyon
+home.electronics,remote control,remote
+home.electronics,computer,kompyuter
+home.electronics,laptop,laptop
+home.electronics,tablet,tablet
+home.electronics,mobile phone,cellphone
+home.electronics,charger,charger
+home.electronics,battery,baterya
+home.electronics,headset,headset
+home.electronics,keyboard,keyboard
+home.electronics,computer mouse,mouse
+home.electronics,monitor,monitor
+home.electronics,printer,printer
+home.electronics,camera,kamera
+home.electronics,router,router
+home.electronics,cable,kable
+home.electronics,plug,plug
+home.electronics,socket,saksakan
+home.electronics,switch,switch
+home.electronics,power bank,power bank
+home.electronics,speaker,speaker
+home.electronics,display,screen
+home.electronics,flash drive,flash drive
+home.electronics,smart watch,smartwatch
+home.bedding_laundry,pillow,unan
+home.bedding_laundry,blanket,kumot
+home.bedding_laundry,bed sheet,sapin sa kama
+home.bedding_laundry,mattress,kutson
+home.bedding_laundry,quilt,kubrekama
+home.bedding_laundry,pillowcase,punda
+home.bedding_laundry,duvet,manipis na kumot
+home.bedding_laundry,detergent,sabong panlaba
+home.bedding_laundry,washing machine,washing machine
+home.bedding_laundry,clothesline,sampayan
+home.bedding_laundry,clothes peg,pang-ipit ng damit
+home.bedding_laundry,iron,plantsa
+home.bedding_laundry,ironing board,plantsahan
+home.bedding_laundry,laundry basket,basket ng labahan
+home.bedding_laundry,fabric softener,pampalambot ng damit
+home.bedding_laundry,stain,mantsa
+home.bedding_laundry,dryer,panunuyo ng damit
+home.bedding_laundry,folded clothes,nakatuping damit
+home.bedding_laundry,bed cover,pantakip sa kama
+home.bedding_laundry,prayer mat,banig na pandasal
+home.cooking_tools,pot,palayok
+home.cooking_tools,pan,kawali
+home.cooking_tools,frying pan,kaldero
+home.cooking_tools,kettle,pakuluan
+home.cooking_tools,ladle,sandok
+home.cooking_tools,spatula,sandok na pambaligtad
+home.cooking_tools,whisk,pampalo ng itlog
+home.cooking_tools,grater,kudkuran
+home.cooking_tools,colander,salaan
+home.cooking_tools,cutting board,tadtaran
+home.cooking_tools,rolling pin,pambilog ng masa
+home.cooking_tools,measuring cup,panukat na tasa
+home.cooking_tools,pressure cooker,pressure cooker
+home.cooking_tools,teapot,tsarera
+home.cooking_tools,tongs,sipit
+home.cooking_tools,peeler,pambalat
+home.cooking_tools,baking tray,bandehado sa hurno
+home.cooking_tools,lid,takip
+home.cooking_tools,mortar and pestle,lusong at halo
+home.cooking_tools,oven mitt,guwantes sa hurno
+home.cooking_tools,blender,blender
+home.cooking_tools,strainer,maliit na salaan
+home.cooking_tools,apron,apron
+home.doors_windows,door,pinto
+home.doors_windows,window,bintana
+home.doors_windows,handle,hawakan
+home.doors_windows,lock,kandado
+home.doors_windows,key,susi
+home.doors_windows,doorbell,doorbell
+home.doors_windows,hinge,bisagra
+home.doors_windows,gate,tarangkahan
+home.doors_windows,glass,salamin na bintana
+home.doors_windows,curtain rod,baras ng kurtina
+home.doors_windows,shutter,pakpak ng bintana
+home.doors_windows,doorway,pintuan
+home.doors_windows,frame,balangkas
+home.doors_windows,screen door,pintong may lambat
+home.doors_windows,blinds,blinds
+home.doors_windows,peephole,butas na silipan
+home.doors_windows,latch,trangka
+home.doors_windows,knock,pagkatok
+home.decor_light,lamp,ilaw
+home.decor_light,light bulb,bombilya
+home.decor_light,chandelier,aranya
+home.decor_light,candle,kandila
+home.decor_light,vase,plorera
+home.decor_light,picture frame,kuwadro ng larawan
+home.decor_light,painting,ipinintang larawan
+home.decor_light,wallpaper,wallpaper
+home.decor_light,clock,orasan sa dingding
+home.decor_light,rug,maliit na alpombra
+home.decor_light,flower pot,paso ng bulaklak
+home.decor_light,night light,ilaw sa gabi
+home.decor_light,lantern,parol
+home.decor_light,shade,lilim ng ilaw
+home.decor_light,ornament,palamuti
+home.decor_light,sunlight,sikat ng araw
+home.decor_light,shadow,anino
+home.decor_light,bright,maliwanag
+home.decor_light,dim,madilim-dilim
+life.drinks,water,tubig
+life.drinks,juice,katas
+life.drinks,tea,tsaa
+life.drinks,coffee,kape
+life.drinks,milk,gatas
+life.drinks,lemonade,limonada
+life.drinks,orange juice,katas ng dalandan
+life.drinks,apple juice,katas ng mansanas
+life.drinks,mineral water,mineral na tubig
+life.drinks,sparkling water,sparkling na tubig
+life.drinks,soda,softdrinks
+life.drinks,smoothie,smoothie
+life.drinks,milkshake,milkshake
+life.drinks,green tea,berdeng tsaa
+life.drinks,mint tea,tsaa ng yerba buena
+life.drinks,hot chocolate,mainit na tsokolate
+life.drinks,buttermilk,buttermilk
+life.drinks,yogurt drink,inuming yogurt
+life.drinks,coconut water,buko juice
+life.drinks,pomegranate juice,katas ng granada
+life.drinks,carrot juice,katas ng karot
+life.drinks,ice,yelo
+life.drinks,cold drink,malamig na inumin
+life.drinks,hot drink,mainit na inumin
+life.drinks,thirsty,uhaw
+life.dairy_bakery,bread,tinapay
+life.dairy_bakery,butter,mantikilya
+life.dairy_bakery,cheese,keso
+life.dairy_bakery,yogurt,yogurt
+life.dairy_bakery,cream,krema
+life.dairy_bakery,cake,keyk
+life.dairy_bakery,biscuit,biskwit
+life.dairy_bakery,toast,tinostang tinapay
+life.dairy_bakery,bun,pandesal
+life.dairy_bakery,croissant,krosan
+life.dairy_bakery,flour,harina
+life.dairy_bakery,dough,minasang harina
+life.dairy_bakery,bakery,panaderya
+life.dairy_bakery,pie,pai
+life.dairy_bakery,muffin,maffin
+life.dairy_bakery,baguette,baguette
+life.dairy_bakery,flatbread,manipis na tinapay
+life.dairy_bakery,fresh cheese,sariwang keso
+life.dairy_bakery,ghee,ghee
+life.dairy_bakery,cream cheese,krim na keso
+life.dairy_bakery,sliced bread,hiniwang tinapay
+life.dairy_bakery,whole wheat bread,buong-trigong tinapay
+life.dairy_bakery,egg,itlog
+life.dairy_bakery,baked,inihurno
+life.meat_fish,chicken,manok
+life.meat_fish,beef,karne ng baka
+life.meat_fish,lamb,karne ng batang tupa
+life.meat_fish,mutton,karne ng kambing
+life.meat_fish,fish,isda
+life.meat_fish,shrimp,hipon
+life.meat_fish,tuna,tuna
+life.meat_fish,salmon,salmon
+life.meat_fish,minced meat,giniling na karne
+life.meat_fish,meatball,bola-bolang karne
+life.meat_fish,kebab,kebab
+life.meat_fish,grilled chicken,inihaw na manok
+life.meat_fish,roast,inihaw na karne
+life.meat_fish,steak,steak
+life.meat_fish,liver,atay
+life.meat_fish,turkey,pabo
+life.meat_fish,sardine,sardinas
+life.meat_fish,crab,alimango
+life.meat_fish,fish fillet,pirasong isda
+life.meat_fish,bone broth,sabaw ng buto
+life.meat_fish,halal meat,karneng halal
+life.meat_fish,fresh fish,sariwang isda
+life.meat_fish,frozen meat,frozen na karne
+life.meat_fish,butcher,magkakatay
+life.sweets_snacks,chocolate,tsokolate
+life.sweets_snacks,candy,kendi
+life.sweets_snacks,ice cream,sorbetes
+life.sweets_snacks,cookie,matamis na biskwit
+life.sweets_snacks,chips,chips
+life.sweets_snacks,popcorn,popcorn
+life.sweets_snacks,nuts,mani at buto
+life.sweets_snacks,almond,almendras
+life.sweets_snacks,peanut,mani na lupa
+life.sweets_snacks,cashew,kasoy
+life.sweets_snacks,raisin,pasas
+life.sweets_snacks,dates,datiles
+life.sweets_snacks,honey,pulot-pukyutan
+life.sweets_snacks,jam,halaya
+life.sweets_snacks,pudding,puding
+life.sweets_snacks,sweet,panghimagas na matamis
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,donat
+life.sweets_snacks,dried fruit,pinatuyong prutas
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,pankeyk
+life.sweets_snacks,snack,meryenda
+life.sweets_snacks,sugar,asukal
+life.sweets_snacks,sweetness,tamis
+life.sweets_snacks,dessert,panghimagas
+life.cooking_methods,boil,pagpapakulo
+life.cooking_methods,fry,pagprito
+life.cooking_methods,bake,pagbe-bake
+life.cooking_methods,grill,pag-iihaw
+life.cooking_methods,steam,pagpapasingaw
+life.cooking_methods,roast,paggigisa
+life.cooking_methods,stir,paghahalo
+life.cooking_methods,chop,pagtatadtad
+life.cooking_methods,slice,paghihiwa
+life.cooking_methods,peel,pagbabalat
+life.cooking_methods,mix,paghahalo ng sangkap
+life.cooking_methods,knead,pagmamasa
+life.cooking_methods,pour,pagbuhos
+life.cooking_methods,season,pagtitimpla
+life.cooking_methods,wash vegetables,paghuhugas ng gulay
+life.cooking_methods,cook,pagluluto
+life.cooking_methods,heat,pag-iinit
+life.cooking_methods,cool down,paglamig
+life.cooking_methods,taste,pagtikim
+life.cooking_methods,serve,paghahain
+life.cooking_methods,stew,pagpapakulo nang mahinay
+life.cooking_methods,sprinkle,pagwiwisik
+life.cooking_methods,cut into cubes,paghihiwa nang parisukat
+life.cooking_methods,cooked,luto na
+life.restaurant,restaurant,restawran
+life.restaurant,menu,menu
+life.restaurant,waiter,weyter
+life.restaurant,bill,resibo ng kain
+life.restaurant,table for two,mesa para sa dalawa
+life.restaurant,order,order
+life.restaurant,breakfast,almusal
+life.restaurant,lunch,tanghalian
+life.restaurant,dinner,hapunan
+life.restaurant,starter,pampagana
+life.restaurant,main course,pangunahing putahe
+life.restaurant,tip,tip
+life.restaurant,napkin,serbilyeta
+life.restaurant,plate,plato
+life.restaurant,fork,tinidor
+life.restaurant,spoon,kutsara
+life.restaurant,knife,kutsilyo
+life.restaurant,cup,tasa
+life.restaurant,bowl,mangkok
+life.restaurant,reservation,reserbasyon
+life.restaurant,delicious,masarap
+life.restaurant,hungry,gutom
+life.restaurant,full,busog
+life.restaurant,takeaway,pagkaing dadalhin
+life.restaurant,chef,kusinero
+life.personal_care,soap,sabon
+life.personal_care,shampoo,shampoo
+life.personal_care,toothbrush,sepilyo
+life.personal_care,toothpaste,toothpaste
+life.personal_care,towel,tuwalya
+life.personal_care,comb,suklay
+life.personal_care,razor,pang-ahit
+life.personal_care,perfume,pabango
+life.personal_care,lotion,lotion
+life.personal_care,sunscreen,sunscreen
+life.personal_care,nail clipper,pamutol ng kuko
+life.personal_care,tissue,tisyu
+life.personal_care,deodorant,deodorant
+life.personal_care,hair oil,langis sa buhok
+life.personal_care,cotton,bulak
+life.personal_care,mouthwash,pambuga ng bibig
+life.personal_care,miswak,miswak
+life.personal_care,face wash,panghugas ng mukha
+life.personal_care,hand wash,sabon sa kamay
+life.personal_care,bath,paliligo
+life.personal_care,haircut,gupit
+life.personal_care,beard,balbas
+life.personal_care,clean hands,malinis na kamay
+life.personal_care,hygiene,kalinisan
+life.personal_care,mirror,salamin sa banyo
+life.medical,medicine,gamot
+life.medical,tablet,tableta
+life.medical,syrup,syrup na gamot
+life.medical,injection,turok
+life.medical,bandage,benda
+life.medical,thermometer,termometro
+life.medical,fever,lagnat
+life.medical,cough,ubo
+life.medical,cold,sipon
+life.medical,headache,sakit ng ulo
+life.medical,stomachache,sakit ng tiyan
+life.medical,toothache,sakit ng ngipin
+life.medical,pain,sakit
+life.medical,wound,sugat
+life.medical,first aid,pangunang lunas
+life.medical,ambulance,ambulansya
+life.medical,pharmacy,botika
+life.medical,nurse,nars
+life.medical,dentist,dentista
+life.medical,patient,pasyente
+life.medical,prescription,reseta
+life.medical,surgery,operasyon
+life.medical,recovery,paggaling
+life.medical,healthy,malusog
+life.personality,kind,mabait
+life.personality,honest,matapat
+life.personality,brave,matapang
+life.personality,patient,mapagpasensya
+life.personality,polite,magalang
+life.personality,generous,galante
+life.personality,funny,nakakatawa
+life.personality,smart,matalino
+life.personality,shy,mahiyain
+life.personality,lazy,tamad
+life.personality,hardworking,masipag
+life.personality,calm,mahinahon
+life.personality,curious,mausisa
+life.personality,careful,maingat
+life.personality,creative,malikhain
+life.personality,modest,mapagpakumbaba
+life.personality,trustworthy,mapagkakatiwalaan
+life.personality,friendly,palakaibigan
+life.personality,determined,determinado
+life.personality,grateful,mapagpasalamat
+life.personality,stubborn,matigas ang ulo
+life.personality,responsible,responsable
+life.personality,selfish,makasarili
+life.personality,cheerful,masayahin
+life.relationships,friend,kaibigan
+life.relationships,neighbor,kapitbahay
+life.relationships,colleague,katrabaho
+life.relationships,classmate,kaklase
+life.relationships,teacher,guro
+life.relationships,guest,panauhin
+life.relationships,host,punong-abala
+life.relationships,relative,kamag-anak
+life.relationships,cousin,pinsan
+life.relationships,uncle,tiyo
+life.relationships,aunt,tiya
+life.relationships,grandfather,lolo
+life.relationships,grandmother,lola
+life.relationships,nephew,pamangking lalaki
+life.relationships,niece,pamangking babae
+life.relationships,twin,kambal
+life.relationships,husband,asawang lalaki
+life.relationships,wife,asawang babae
+life.relationships,in-laws,biyenan at hipag
+life.relationships,stranger,estranghero
+life.relationships,community,pamayanan
+life.relationships,trust,tiwala
+life.relationships,help,tulong
+life.relationships,visit,pagbisita
+life.relationships,promise,pangako
+life.shopping,shop,tindahan
+life.shopping,market,palengke
+life.shopping,supermarket,supermarket
+life.shopping,price,presyo
+life.shopping,discount,diskwento
+life.shopping,cash,pera
+life.shopping,credit card,credit card
+life.shopping,receipt,resibo
+life.shopping,basket,basket
+life.shopping,shopping cart,kariton ng pamimili
+life.shopping,cashier,kahera
+life.shopping,customer,mamimili
+life.shopping,seller,nagtitinda
+life.shopping,buy,bumili
+life.shopping,sell,magbenta
+life.shopping,pay,magbayad
+life.shopping,change,sukli
+life.shopping,expensive,mahal
+life.shopping,cheap,mura
+life.shopping,size,sukat
+life.shopping,fit,pumasok sa sukat
+life.shopping,bag,bag
+life.shopping,shopping list,listahan ng bibilhin
+life.shopping,open,bukas
+life.shopping,closed,sarado
+life.hobbies,reading,pagbabasa
+life.hobbies,drawing,pagguhit
+life.hobbies,painting,pagpipinta
+life.hobbies,photography,potograpiya
+life.hobbies,gardening,paghahalaman
+life.hobbies,cooking,libangang pagluluto
+life.hobbies,fishing,pangingisda
+life.hobbies,hiking,paglalakad sa bundok
+life.hobbies,cycling,pagbibisikleta
+life.hobbies,swimming,paglangoy
+life.hobbies,chess,ahedres
+life.hobbies,puzzle,palaisipan
+life.hobbies,collecting,pangongolekta
+life.hobbies,knitting,pagniniting
+life.hobbies,sewing,pananahi
+life.hobbies,writing,pagsusulat
+life.hobbies,calligraphy,kaligrapya
+life.hobbies,travel,paglalakbay
+life.hobbies,camping,pagkakamping
+life.hobbies,football,putbol
+life.hobbies,cricket,kriket
+life.hobbies,badminton,badminton
+life.hobbies,volunteering,pagboboluntaryo
+life.hobbies,learning,pag-aaral
+life.kids_play,toy,laruan
+life.kids_play,ball,bola
+life.kids_play,doll,manika
+life.kids_play,puzzle piece,piraso ng palaisipan
+life.kids_play,building blocks,mga bloke
+life.kids_play,slide,madulas na laruan
+life.kids_play,swing,duyan
+life.kids_play,playground,palaruan
+life.kids_play,kite,saranggola
+life.kids_play,balloon,lobo
+life.kids_play,crayon,krayola
+life.kids_play,coloring book,aklat na kukulayan
+life.kids_play,story,kuwento
+life.kids_play,hide and seek,taguan
+life.kids_play,jump rope,luksong-lubid
+life.kids_play,marbles,holen
+life.kids_play,toy car,laruang sasakyan
+life.kids_play,sandbox,kahon ng buhangin
+life.kids_play,bicycle,bisikleta
+life.kids_play,play,maglaro
+life.kids_play,laugh,tumawa
+life.kids_play,race,karera
+life.kids_play,game,laro
+life.kids_play,team,koponan
+life.appearance,tall,matangkad
+life.appearance,short,pandak
+life.appearance,thin,payat
+life.appearance,strong,malakas
+life.appearance,young,bata pa
+life.appearance,old,matanda
+life.appearance,beautiful,maganda
+life.appearance,handsome,gwapo
+life.appearance,neat,maayos
+life.appearance,black hair,itim na buhok
+life.appearance,long hair,mahabang buhok
+life.appearance,curly hair,kulot na buhok
+life.appearance,brown eyes,kayumangging mata
+life.appearance,smile,ngiti
+life.appearance,glasses,salamin sa mata
+life.appearance,hat,sumbrero
+life.appearance,scarf,bandana
+life.appearance,clean clothes,malinis na damit
+life.appearance,pale,maputla
+life.appearance,tanned,kayumanggi sa araw
+life.appearance,wrinkle,kulubot
+life.appearance,face,mukha
+life.appearance,height,taas
+life.appearance,weight,timbang
+life.senses,sight,paningin
+life.senses,hearing,pandinig
+life.senses,smell,pang-amoy
+life.senses,taste,panlasa
+life.senses,touch,pandama
+life.senses,see,tumingin
+life.senses,hear,makinig
+life.senses,feel,makaramdam
+life.senses,loud noise,malakas na ingay
+life.senses,silence,katahimikan
+life.senses,sweet taste,matamis na lasa
+life.senses,bitter,mapait
+life.senses,salty,maalat
+life.senses,sour taste,maasim
+life.senses,soft,malambot
+life.senses,rough,magaspang
+life.senses,smooth,makinis
+life.senses,hot,mainit
+life.senses,cold,malamig
+life.senses,fragrant,mabango
+life.senses,bright light,nakakasilaw na ilaw
+life.senses,sound,tunog
+life.senses,color,kulay
+life.senses,blurry,malabo
+study.subjects,mathematics,matematika
+study.subjects,science,agham
+study.subjects,physics,pisika
+study.subjects,chemistry,kimika
+study.subjects,biology,biyolohiya
+study.subjects,history,kasaysayan
+study.subjects,geography,heograpiya
+study.subjects,language,wika
+study.subjects,literature,panitikan
+study.subjects,grammar,balarila
+study.subjects,art,sining
+study.subjects,physical education,edukasyong pangkatawan
+study.subjects,computer science,agham ng kompyuter
+study.subjects,economics,ekonomiks
+study.subjects,philosophy,pilosopiya
+study.subjects,psychology,sikolohiya
+study.subjects,medicine,medisina
+study.subjects,engineering,inhinyeriya
+study.subjects,law,batas
+study.subjects,astronomy,astronomiya
+study.subjects,handwriting,sulat-kamay
+study.subjects,reading,klase sa pagbasa
+study.subjects,spelling,baybay
+study.subjects,subject,asignatura
+study.math,number,numero
+study.math,addition,pagdaragdag
+study.math,subtraction,pagbabawas
+study.math,multiplication,pagpaparami
+study.math,division,paghahati
+study.math,fraction,praksyon
+study.math,decimal,desimal
+study.math,percentage,porsyento
+study.math,equation,ekwasyon
+study.math,angle,anggulo
+study.math,triangle,tatsulok
+study.math,square,parisukat
+study.math,circle,bilog
+study.math,rectangle,parihaba
+study.math,line,guhit
+study.math,area,sukat ng lawak
+study.math,perimeter,paligid
+study.math,volume,dami
+study.math,average,karaniwan
+study.math,zero,sero
+study.math,even number,even na numero
+study.math,odd number,odd na numero
+study.math,total,kabuuan
+study.math,calculate,pagkalkula
+study.science_lab,experiment,eksperimento
+study.science_lab,microscope,mikroskopyo
+study.science_lab,test tube,test tube
+study.science_lab,beaker,beaker
+study.science_lab,magnet,magneto
+study.science_lab,atom,atomo
+study.science_lab,molecule,molekula
+study.science_lab,energy,enerhiya
+study.science_lab,force,puwersa
+study.science_lab,gravity,grabidad
+study.science_lab,electricity,kuryente
+study.science_lab,circuit,sirkito
+study.science_lab,temperature,temperatura
+study.science_lab,measurement,pagsukat
+study.science_lab,scale,timbangan
+study.science_lab,result,resulta
+study.science_lab,hypothesis,hipotesis
+study.science_lab,observation,obserbasyon
+study.science_lab,liquid,likido
+study.science_lab,solid,solido
+study.science_lab,gas,gas
+study.science_lab,oxygen,oksiheno
+study.science_lab,cell,selula
+study.science_lab,laboratory,laboratoryo
+study.computing,program,programa
+study.computing,software,software
+study.computing,hardware,hardware
+study.computing,file,file
+study.computing,folder,folder
+study.computing,password,password
+study.computing,internet,internet
+study.computing,website,website
+study.computing,email,email
+study.computing,download,pag-download
+study.computing,upload,pag-upload
+study.computing,search,paghahanap
+study.computing,click,pag-click
+study.computing,data,datos
+study.computing,code,code
+study.computing,application,aplikasyon
+study.computing,network,network
+study.computing,virus,virus
+study.computing,backup,backup
+study.computing,update,update
+study.computing,account,account
+study.computing,link,link
+study.computing,save,i-save
+study.computing,delete,burahin
+study.phone_comm,phone call,tawag sa telepono
+study.phone_comm,message,mensahe
+study.phone_comm,text message,text message
+study.phone_comm,contact,contact
+study.phone_comm,phone number,numero ng telepono
+study.phone_comm,signal,signal
+study.phone_comm,voicemail,voicemail
+study.phone_comm,video call,video call
+study.phone_comm,ring,tumunog
+study.phone_comm,answer the phone,sagutin ang telepono
+study.phone_comm,hang up,ibaba ang telepono
+study.phone_comm,busy line,abalang linya
+study.phone_comm,wrong number,maling numero
+study.phone_comm,speak slowly,magsalita nang dahan-dahan
+study.phone_comm,repeat please,pakiulit
+study.phone_comm,call back,tumawag muli
+study.phone_comm,leave a message,mag-iwan ng mensahe
+study.phone_comm,send,magpadala
+study.phone_comm,receive,tumanggap
+study.phone_comm,attachment,kalakip
+study.phone_comm,reply,sumagot
+study.phone_comm,forward,ipasa
+study.phone_comm,notification,abiso
+study.phone_comm,online,online
+study.adverbs,always,palagi
+study.adverbs,never,hindi kailanman
+study.adverbs,sometimes,minsan
+study.adverbs,often,madalas
+study.adverbs,usually,karaniwan
+study.adverbs,rarely,bihira
+study.adverbs,now,ngayon
+study.adverbs,soon,malapit na
+study.adverbs,already,na
+study.adverbs,yet,pa
+study.adverbs,again,muli
+study.adverbs,together,magkasama
+study.adverbs,quickly,mabilis
+study.adverbs,slowly,mabagal
+study.adverbs,carefully,maingat
+study.adverbs,well,mahusay
+study.adverbs,very,napaka
+study.adverbs,too,sobra
+study.adverbs,almost,halos
+study.adverbs,only,lamang
+study.adverbs,here,dito
+study.adverbs,there,doon
+study.adverbs,everywhere,saanman
+study.adverbs,today,ngayong araw
+study.adverbs,tomorrow,bukas
+study.adverbs,yesterday,kahapon
+study.prepositions,in,sa loob ng
+study.prepositions,on,sa ibabaw ng
+study.prepositions,under,sa ilalim ng
+study.prepositions,above,sa itaas ng
+study.prepositions,between,sa pagitan ng
+study.prepositions,behind,sa likod ng
+study.prepositions,in front of,sa harap ng
+study.prepositions,next to,sa tabi ng
+study.prepositions,near,malapit sa
+study.prepositions,inside,sa loob
+study.prepositions,outside,sa labas
+study.prepositions,with,kasama ang
+study.prepositions,without,walang
+study.prepositions,from,mula sa
+study.prepositions,to,patungo sa
+study.prepositions,for,para sa
+study.prepositions,about,tungkol sa
+study.prepositions,before,bago
+study.prepositions,after,pagkatapos
+study.prepositions,during,habang
+study.prepositions,until,hanggang
+study.prepositions,across,sa kabila ng
+study.prepositions,through,sa pamamagitan ng
+study.prepositions,towards,papunta sa
+study.prepositions,around,sa paligid ng
+study.verbs_motion,go,pumunta
+study.verbs_motion,come,dumating
+study.verbs_motion,walk,maglakad
+study.verbs_motion,run,tumakbo
+study.verbs_motion,jump,tumalon
+study.verbs_motion,climb,umakyat
+study.verbs_motion,enter,pumasok
+study.verbs_motion,leave,umalis
+study.verbs_motion,arrive,makarating
+study.verbs_motion,return,bumalik
+study.verbs_motion,turn,lumiko
+study.verbs_motion,stop,huminto
+study.verbs_motion,follow,sumunod
+study.verbs_motion,go across,tumawid
+study.verbs_motion,fall,mahulog
+study.verbs_motion,rise,tumaas
+study.verbs_motion,move,gumalaw
+study.verbs_motion,travel,maglakbay
+study.verbs_motion,fly,lumipad
+study.verbs_motion,swim,lumangoy
+study.verbs_motion,ride,sumakay
+study.verbs_motion,drive,magmaneho
+study.verbs_motion,carry,magdala
+study.verbs_motion,push,itulak
+study.verbs_motion,pull,hilahin
+study.verbs_mind,think,mag-isip
+study.verbs_mind,know,malaman
+study.verbs_mind,understand,maunawaan
+study.verbs_mind,remember,tandaan
+study.verbs_mind,forget,kalimutan
+study.verbs_mind,believe,maniwala
+study.verbs_mind,decide,magpasya
+study.verbs_mind,imagine,mag-isip ng larawan
+study.verbs_mind,learn,matuto
+study.verbs_mind,wonder,magtaka
+study.verbs_mind,guess,manghula
+study.verbs_mind,doubt,magduda
+study.verbs_mind,hope,umasa
+study.verbs_mind,want,gustuhin
+study.verbs_mind,need,kailanganin
+study.verbs_mind,like,magustuhan
+study.verbs_mind,prefer,mas piliin
+study.verbs_mind,choose,pumili
+study.verbs_mind,agree,sumang-ayon
+study.verbs_mind,disagree,hindi sumang-ayon
+study.verbs_mind,focus,magpokus
+study.verbs_mind,notice,mapansin
+study.verbs_mind,realize,mapagtanto
+study.verbs_mind,consider,pag-isipan
+study.business,company,kumpanya
+study.business,manager,tagapamahala
+study.business,employee,empleyado
+study.business,salary,sahod
+study.business,contract,kontrata
+study.business,customer service,serbisyo sa kostumer
+study.business,profit,tubo
+study.business,price list,listahan ng presyo
+study.business,invoice,invoice
+study.business,meeting room,silid-pulungan
+study.business,project,proyekto
+study.business,deadline,takdang petsa
+study.business,budget,badyet
+study.business,client,kliyente
+study.business,partner,kasosyo
+study.business,market,pamilihang pangkalakal
+study.business,product,produkto
+study.business,service,serbisyo
+study.business,report,ulat
+study.business,goal,layunin
+study.business,team leader,pinuno ng pangkat
+study.business,interview,panayam sa trabaho
+study.business,resume,resume
+study.business,trade,kalakalan
+study.documents,document,dokumento
+study.documents,form,porma
+study.documents,signature,lagda
+study.documents,passport,pasaporte
+study.documents,identity card,pambansang ID
+study.documents,certificate,sertipiko
+study.documents,letter,liham
+study.documents,envelope,sobre
+study.documents,stamp,selyo
+study.documents,copy,kopya
+study.documents,original,orihinal
+study.documents,application form,porma ng aplikasyon
+study.documents,address,tirahan
+study.documents,year of birth,taon ng kapanganakan
+study.documents,name,pangalan
+study.documents,page,pahina
+study.documents,folder,folder ng papel
+study.documents,paper,papel
+study.documents,pen,panulat
+study.documents,print,mag-print
+study.documents,scan,mag-scan
+study.documents,fill in,punan
+study.documents,sign,pumirma
+study.documents,file,talaan
+study.media_news,news,balita
+study.media_news,newspaper,pahayagan
+study.media_news,magazine,magasin
+study.media_news,radio,radyo
+study.media_news,television channel,istasyon ng telebisyon
+study.media_news,headline,pamagat ng balita
+study.media_news,article,artikulo
+study.media_news,report,ulat ng balita
+study.media_news,journalist,mamamahayag
+study.media_news,interview,panayam sa media
+study.media_news,documentary,dokumentaryo
+study.media_news,weather forecast,taya ng panahon
+study.media_news,advertisement,patalastas
+study.media_news,source,pinagmulan
+study.media_news,fact,katotohanan
+study.media_news,opinion,opinyon
+study.media_news,channel,channel
+study.media_news,podcast,podcast
+study.media_news,video,video
+study.media_news,photo,litrato
+study.media_news,subscribe,mag-subscribe
+study.media_news,publish,maglathala
+study.media_news,read the news,magbasa ng balita
+study.media_news,watch,manood
+study.media_news,broadcast,pagsasahimpapawid
+study.language_learning,word,salita
+study.language_learning,sentence,pangungusap
+study.language_learning,letter,titik
+study.language_learning,alphabet,alpabeto
+study.language_learning,pronunciation,bigkas
+study.language_learning,meaning,kahulugan
+study.language_learning,translation,salin
+study.language_learning,dictionary,diksyunaryo
+study.language_learning,vocabulary,bokabularyo
+study.language_learning,conversation,usapan
+study.language_learning,question,tanong
+study.language_learning,answer,sagot
+study.language_learning,example,halimbawa
+study.language_learning,mistake,pagkakamali
+study.language_learning,correct,itama
+study.language_learning,practice,pagsasanay
+study.language_learning,lesson,aralin
+study.language_learning,accent,punto ng pagsasalita
+study.language_learning,native speaker,katutubong tagapagsalita
+study.language_learning,fluent,matatas
+study.language_learning,beginner,baguhan
+study.language_learning,advanced,mataas na antas
+study.language_learning,memorize,isaulo
+study.language_learning,review,balik-aral
+study.exams_study,exam,pagsusulit
+study.exams_study,test,maikling pagsusulit
+study.exams_study,grade,marka
+study.exams_study,pass,pumasa
+study.exams_study,fail,bumagsak
+study.exams_study,homework,takdang-aralin
+study.exams_study,notebook,kuwaderno
+study.exams_study,textbook,aklat-aralin
+study.exams_study,timetable,iskedyul ng klase
+study.exams_study,schedule,talaan ng gawain
+study.exams_study,revision,muling pagbasa
+study.exams_study,score,puntos
+study.exams_study,diploma,diploma
+study.exams_study,degree,digri
+study.exams_study,scholarship,iskolarsip
+study.exams_study,semester,semestre
+study.exams_study,lecture,panayam sa klase
+study.exams_study,library,aklatan
+study.exams_study,student,estudyante
+study.exams_study,university,unibersidad
+study.exams_study,school,paaralan
+study.exams_study,research,pananaliksik
+study.exams_study,knowledge,kaalaman
+study.exams_study,concentrate,pagtutok
+study.quantities,a lot,marami
+study.quantities,a little,kaunti
+study.quantities,many,maraming
+study.quantities,few,kakaunti
+study.quantities,some,ilan
+study.quantities,all,lahat
+study.quantities,none,wala
+study.quantities,half,kalahati
+study.quantities,quarter,isang-kapat
+study.quantities,double,doble
+study.quantities,pair,pares
+study.quantities,dozen,dosena
+study.quantities,hundred,isandaan
+study.quantities,thousand,isang libo
+study.quantities,million,isang milyon
+study.quantities,kilogram,kilogramo
+study.quantities,gram,gramo
+study.quantities,liter,litro
+study.quantities,meter,metro
+study.quantities,kilometer,kilometro
+study.quantities,centimeter,sentimetro
+study.quantities,piece,piraso
+study.quantities,bunch,kumpol
+study.quantities,enough,sapat
+study.quantities,more,higit pa
+study.quantities,less,kulang
+study.calendar,day,araw
+study.calendar,week,linggo
+study.calendar,month,buwan
+study.calendar,year,taon
+study.calendar,Monday,Lunes
+study.calendar,Tuesday,Martes
+study.calendar,Wednesday,Miyerkules
+study.calendar,Thursday,Huwebes
+study.calendar,Friday,Biyernes
+study.calendar,Saturday,Sabado
+study.calendar,Sunday,Linggo
+study.calendar,weekend,katapusan ng linggo
+study.calendar,January,Enero
+study.calendar,February,Pebrero
+study.calendar,March,Marso
+study.calendar,April,Abril
+study.calendar,May,Mayo
+study.calendar,June,Hunyo
+study.calendar,July,Hulyo
+study.calendar,August,Agosto
+study.calendar,September,Setyembre
+study.calendar,October,Oktubre
+study.calendar,November,Nobyembre
+study.calendar,December,Disyembre
+study.calendar,season,panahon ng taon
+study.calendar,spring,tagsibol
+study.calendar,summer,tag-init
+study.calendar,autumn,taglagas
+study.calendar,winter,taglamig
+study.calendar,hour,oras
+study.calendar,minute,minuto
+study.calendar,second,segundo
+study.calendar,noon,tanghali
+study.calendar,midnight,hatinggabi
+study.calendar,calendar,kalendaryo
+study.calendar,day of the month,petsa
+study.calendar,holiday,araw ng pista
+study.calendar,Ramadan,Ramadan
+study.calendar,Eid,Eid
+world.geography,mountain,bundok
+world.geography,hill,burol
+world.geography,valley,lambak
+world.geography,river,ilog
+world.geography,lake,lawa
+world.geography,sea,dagat
+world.geography,ocean,karagatan
+world.geography,island,pulo
+world.geography,desert,disyerto
+world.geography,forest,gubat
+world.geography,plain,kapatagan
+world.geography,plateau,talampas
+world.geography,coast,baybayin
+world.geography,beach,dalampasigan
+world.geography,waterfall,talon
+world.geography,volcano,bulkan
+world.geography,cave,yungib
+world.geography,map,mapa
+world.geography,continent,kontinente
+world.geography,north,hilaga
+world.geography,south,timog
+world.geography,east,silangan
+world.geography,west,kanluran
+world.geography,globe,globo
+world.water_sea,wave,alon
+world.water_sea,tide,pagtaas at pagbaba ng tubig
+world.water_sea,salt water,tubig-alat
+world.water_sea,fresh water,tubig-tabang
+world.water_sea,spring,bukal
+world.water_sea,well,balon
+world.water_sea,pond,lawa-lawaan
+world.water_sea,stream,sapa
+world.water_sea,rain,ulan
+world.water_sea,flood,baha
+world.water_sea,dam,dike
+world.water_sea,bay,look
+world.water_sea,harbor,daungan
+world.water_sea,boat,bangka
+world.water_sea,ship,barko
+world.water_sea,sail,maglayag
+world.water_sea,anchor,angkla
+world.water_sea,lighthouse,parola
+world.water_sea,shell,kabibe
+world.water_sea,coral,korales
+world.water_sea,sand,buhangin
+world.water_sea,deep,malalim
+world.water_sea,shallow,mababaw
+world.water_sea,drop,patak
+world.countries,country,bansa
+world.countries,capital,kabisera
+world.countries,flag,watawat
+world.countries,border,hangganan
+world.countries,citizen,mamamayan
+world.countries,nationality,nasyonalidad
+world.countries,Saudi Arabia,Saudi Arabia
+world.countries,Egypt,Ehipto
+world.countries,Jordan,Jordan
+world.countries,Syria,Siria
+world.countries,Iraq,Iraq
+world.countries,Turkey,Turkiya
+world.countries,Iran,Iran
+world.countries,India,India
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Bangladesh
+world.countries,China,Tsina
+world.countries,Japan,Hapon
+world.countries,Indonesia,Indonesia
+world.countries,Malaysia,Malaysia
+world.countries,Russia,Rusya
+world.countries,Germany,Alemanya
+world.countries,France,Pransya
+world.countries,Spain,Espanya
+world.countries,Italy,Italya
+world.countries,United Kingdom,Reyno Unido
+world.countries,United States,Estados Unidos
+world.countries,Canada,Canada
+world.countries,Brazil,Brazil
+world.countries,Nigeria,Nigeria
+world.countries,Morocco,Morocco
+world.countries,Australia,Australya
+world.plants_trees,tree,puno
+world.plants_trees,flower,bulaklak
+world.plants_trees,rose,rosas
+world.plants_trees,grass,damo
+world.plants_trees,leaf,dahon
+world.plants_trees,branch,sanga
+world.plants_trees,root,ugat
+world.plants_trees,seed,buto ng halaman
+world.plants_trees,trunk,katawan ng puno
+world.plants_trees,bush,palumpong
+world.plants_trees,palm tree,puno ng palma
+world.plants_trees,olive tree,puno ng olibo
+world.plants_trees,oak,puno ng roble
+world.plants_trees,pine,pino
+world.plants_trees,bamboo,kawayan
+world.plants_trees,cactus,kaktus
+world.plants_trees,moss,lumot
+world.plants_trees,petal,talulot
+world.plants_trees,fruit tree,punong namumunga
+world.plants_trees,mango tree,puno ng mangga
+world.plants_trees,banana tree,puno ng saging
+world.plants_trees,bloom,mamulaklak
+world.plants_trees,grow,lumaki
+world.plants_trees,plant,halaman
+world.farm,farm,bukid
+world.farm,farmer,magsasaka
+world.farm,field,palayan
+world.farm,crop,ani
+world.farm,harvest,pag-aani
+world.farm,plow,pag-aararo
+world.farm,tractor,traktora
+world.farm,barn,kamalig
+world.farm,irrigation,patubig
+world.farm,wheat,trigo
+world.farm,rice,palay
+world.farm,corn,mais
+world.farm,barley,sebada
+world.farm,orchard,taniman ng prutas
+world.farm,greenhouse,greenhouse
+world.farm,fertilizer,pataba
+world.farm,soil,lupa
+world.farm,scarecrow,panakot-uwak
+world.farm,well water,tubig-balon
+world.farm,hay,dayami
+world.farm,sheep,tupa
+world.farm,cow,baka
+world.farm,goat,kambing
+world.farm,chicken,inahin
+world.space,sun,araw sa langit
+world.space,moon,buwan
+world.space,star,bituin
+world.space,planet,planeta
+world.space,earth,daigdig
+world.space,Mars,Mars
+world.space,Jupiter,Jupiter
+world.space,Saturn,Saturn
+world.space,galaxy,galaksiya
+world.space,sky,langit
+world.space,cloud,ulap
+world.space,comet,kometa
+world.space,rocket,rokete
+world.space,astronaut,astronaut
+world.space,telescope,teleskopyo
+world.space,orbit,orbita
+world.space,eclipse,eklipse
+world.space,universe,sansinukob
+world.space,satellite,satelayt
+world.space,space,kalawakan
+world.space,light year,light year
+world.space,crescent moon,gasuklay na buwan
+world.space,full moon,kabilugan ng buwan
+world.space,night sky,langit sa gabi
+world.environment,nature,kalikasan
+world.environment,environment,kapaligiran
+world.environment,pollution,polusyon
+world.environment,recycling,pag-recycle
+world.environment,waste,basura
+world.environment,climate,klima
+world.environment,energy saving,pagtitipid ng enerhiya
+world.environment,solar energy,solar na enerhiya
+world.environment,wind energy,enerhiya ng hangin
+world.environment,clean air,malinis na hangin
+world.environment,drought,tagtuyot
+world.environment,earthquake,lindol
+world.environment,storm,bagyo
+world.environment,protect,pangalagaan
+world.environment,save water,magtipid ng tubig
+world.environment,plastic,plastik
+world.environment,trash can,basurahan
+world.environment,reuse,gamitin muli
+world.environment,green,luntian
+world.environment,wildlife,mga ligaw na hayop
+world.environment,natural resources,likas na yaman
+world.environment,planet earth,planetang daigdig
+world.environment,temperature rise,pagtaas ng temperatura
+world.environment,garbage,kalat
+world.buildings_places,house,bahay
+world.buildings_places,apartment,apartment
+world.buildings_places,building,gusali
+world.buildings_places,school,paaralan
+world.buildings_places,hospital,ospital
+world.buildings_places,mosque,moske
+world.buildings_places,library,aklatan ng bayan
+world.buildings_places,bank,bangko
+world.buildings_places,post office,koreo
+world.buildings_places,police station,himpilan ng pulis
+world.buildings_places,fire station,himpilan ng bumbero
+world.buildings_places,market place,pamilihan
+world.buildings_places,park,parke
+world.buildings_places,museum,museo
+world.buildings_places,stadium,istadyum
+world.buildings_places,factory,pabrika
+world.buildings_places,bakery,panaderya
+world.buildings_places,pharmacy,parmasya
+world.buildings_places,university,kampus ng unibersidad
+world.buildings_places,bridge,tulay
+world.buildings_places,tower,tore
+world.buildings_places,castle,kastilyo
+world.buildings_places,village,nayon
+world.buildings_places,city,lungsod
+world.buildings_places,street,kalye
+world.vehicles,car,kotse
+world.vehicles,bus,bus
+world.vehicles,train,tren
+world.vehicles,airplane,eroplano
+world.vehicles,bicycle,bisikleta
+world.vehicles,motorcycle,motorsiklo
+world.vehicles,truck,trak
+world.vehicles,taxi,taksi
+world.vehicles,tram,tram
+world.vehicles,metro,metro
+world.vehicles,helicopter,helikopter
+world.vehicles,ambulance car,sasakyang ambulansya
+world.vehicles,tractor,traktora sa bukid
+world.vehicles,scooter,iskuter
+world.vehicles,rickshaw,rickshaw
+world.vehicles,wheel,gulong
+world.vehicles,engine,makina
+world.vehicles,fuel,gasolina
+world.vehicles,tire,goma ng gulong
+world.vehicles,steering wheel,manibela
+world.vehicles,seat belt,seat belt
+world.vehicles,brake,preno
+world.vehicles,horn,busina
+world.vehicles,license plate,plaka
+world.airport,airport,paliparan
+world.airport,flight,byahe sa himpapawid
+world.airport,ticket,tiket
+world.airport,boarding pass,boarding pass
+world.airport,luggage,bagahe
+world.airport,suitcase,maleta
+world.airport,passport control,pagsusuri ng pasaporte
+world.airport,customs,customs
+world.airport,gate,pintuan ng sakayan
+world.airport,runway,runway
+world.airport,pilot,piloto
+world.airport,passenger,pasahero
+world.airport,departure,pag-alis
+world.airport,arrival,pagdating
+world.airport,delay,pagkaantala
+world.airport,check-in,check-in
+world.airport,window seat,upuang malapit sa bintana
+world.airport,security check,inspeksyon sa seguridad
+world.airport,visa,visa
+world.airport,baggage claim,kuhanan ng bagahe
+world.airport,take off,lumipad paitaas
+world.airport,land,lumapag
+world.airport,round trip,balikang tiket
+world.airport,terminal,terminal
+world.hotel_tourism,hotel,otel
+world.hotel_tourism,room,silid
+world.hotel_tourism,reception,reception
+world.hotel_tourism,reservation,pagpapareserba ng silid
+world.hotel_tourism,key card,key card
+world.hotel_tourism,breakfast included,kasama ang almusal
+world.hotel_tourism,tourist,turista
+world.hotel_tourism,guide,gabay
+world.hotel_tourism,tour,paglilibot
+world.hotel_tourism,souvenir,pasalubong
+world.hotel_tourism,postcard,postcard
+world.hotel_tourism,sightseeing,pamamasyal
+world.hotel_tourism,camera,kamera ng litrato
+world.hotel_tourism,map,mapa ng lungsod
+world.hotel_tourism,vacation,bakasyon
+world.hotel_tourism,check out,mag-check out
+world.hotel_tourism,room for one,silid para sa isa
+world.hotel_tourism,double room,silid para sa dalawa
+world.hotel_tourism,towel service,serbisyo ng tuwalya
+world.hotel_tourism,elevator,elebeytor
+world.hotel_tourism,view,tanawin
+world.hotel_tourism,ancient site,sinaunang lugar
+world.hotel_tourism,travel bag,bag na pangbiyahe
+world.sports_fitness,exercise,ehersisyo
+world.sports_fitness,run,pagtakbo
+world.sports_fitness,walk,paglalakad
+world.sports_fitness,stretch,pag-unat
+world.sports_fitness,push-up,push-up
+world.sports_fitness,sit-up,sit-up
+world.sports_fitness,yoga,yoga
+world.sports_fitness,gym,gym
+world.sports_fitness,coach,tagapagsanay
+world.sports_fitness,team sport,palakasang pangkat
+world.sports_fitness,match,laban
+world.sports_fitness,goal,puntos na gol
+world.sports_fitness,referee,tagahatol
+world.sports_fitness,winner,nagwagi
+world.sports_fitness,loser,natalo
+world.sports_fitness,medal,medalya
+world.sports_fitness,tennis,tenis
+world.sports_fitness,basketball,basketbol
+world.sports_fitness,volleyball,balibol
+world.sports_fitness,wrestling,wrestling
+world.sports_fitness,archery,pamamana
+world.sports_fitness,jogging,jogging
+world.sports_fitness,sweat,pawis
+world.sports_fitness,warm up,pampainit ng katawan
+world.sports_fitness,fit,malakas ang pangangatawan
+world.professions,doctor,doktor
+world.professions,teacher,propesyon ng guro
+world.professions,engineer,inhinyero
+world.professions,farmer,magbubukid
+world.professions,driver,tsuper
+world.professions,pilot,piloto ng eroplano
+world.professions,nurse,propesyon ng nars
+world.professions,lawyer,abogado
+world.professions,judge,hukom
+world.professions,police officer,pulis
+world.professions,firefighter,bumbero
+world.professions,baker,panadero
+world.professions,tailor,sastre
+world.professions,carpenter,karpintero
+world.professions,plumber,tubero
+world.professions,electrician,elektrisyan
+world.professions,mechanic,mekaniko
+world.professions,cook,tagaluto
+world.professions,shopkeeper,may-ari ng tindahan
+world.professions,accountant,akawntant
+world.professions,programmer,programmer
+world.professions,writer,manunulat
+world.professions,artist,artista
+world.professions,scientist,siyentipiko
+world.professions,pharmacist,parmasyutiko
+world.workplace_tools,computer desk,mesa ng kompyuter
+world.workplace_tools,stapler,stapler
+world.workplace_tools,scissors,gunting
+world.workplace_tools,ruler,ruler
+world.workplace_tools,pencil,lapis
+world.workplace_tools,eraser,pambura
+world.workplace_tools,marker,marker
+world.workplace_tools,notepad,notepad
+world.workplace_tools,calculator,calculator
+world.workplace_tools,whiteboard,whiteboard
+world.workplace_tools,projector,proyektor
+world.workplace_tools,photocopier,photocopier
+world.workplace_tools,paper clip,paper clip
+world.workplace_tools,helmet,helmet
+world.workplace_tools,gloves,guwantes sa trabaho
+world.workplace_tools,safety glasses,proteksyon sa mata
+world.workplace_tools,uniform,uniporme
+world.workplace_tools,badge,badge
+world.workplace_tools,forklift,forklift
+world.workplace_tools,crane,kreyn
+world.workplace_tools,bulldozer,buldoser
+world.workplace_tools,wheelbarrow,kariton
+world.workplace_tools,workbench,mesa ng trabaho
+world.safety,danger,panganib
+world.safety,safe,ligtas
+world.safety,careful,mag-ingat
+world.safety,fire,apoy
+world.safety,fire extinguisher,pamatay-sunog
+world.safety,emergency exit,labasan sa emerhensiya
+world.safety,help,saklolo
+world.safety,police,pulisya
+world.safety,warning,babala
+world.safety,alarm,alarma
+world.safety,first aid kit,kahon ng pangunang lunas
+world.safety,seat belt safety,isuot ang seat belt
+world.safety,helmet safety,isuot ang helmet
+world.safety,crosswalk,tawiran
+world.safety,traffic light,ilaw-trapiko
+world.safety,red light,pulang ilaw
+world.safety,green light,berdeng ilaw
+world.safety,speed limit,limitasyon ng bilis
+world.safety,accident,aksidente
+world.safety,lost,naligaw
+world.safety,slippery,madulas
+world.safety,do not touch,huwag hawakan
+world.safety,no entry,bawal pumasok
+world.safety,careful driving,magmaneho nang maingat
+world.directions,left,kaliwa
+world.directions,right,kanan
+world.directions,straight,diretso
+world.directions,up,pataas
+world.directions,down,pababa
+world.directions,here,sa lugar na ito
+world.directions,there,sa lugar na iyon
+world.directions,far,malayo
+world.directions,near,malapit
+world.directions,corner,kanto
+world.directions,intersection,sangandaan
+world.directions,turn left,lumiko pakaliwa
+world.directions,turn right,lumiko pakanan
+world.directions,go straight,dumiretso
+world.directions,opposite,katapat
+world.directions,beside,katabi
+world.directions,middle,gitna
+world.directions,where is,nasaan
+world.directions,distance,layo
+world.directions,address,lokasyon
+world.directions,road sign,karatula sa daan
+world.directions,map reading,pagbasa ng mapa
+world.directions,lost way,pagkaligaw
+world.directions,route,ruta
+world.shapes_sizes,round,bilog na hugis
+world.shapes_sizes,square shape,hugis parisukat
+world.shapes_sizes,triangle shape,hugis tatsulok
+world.shapes_sizes,oval,hugis itlog
+world.shapes_sizes,star shape,hugis bituin
+world.shapes_sizes,straight line,tuwid na guhit
+world.shapes_sizes,curve,kurba
+world.shapes_sizes,big,malaki
+world.shapes_sizes,small,maliit
+world.shapes_sizes,huge,napakalaki
+world.shapes_sizes,tiny,napakaliit
+world.shapes_sizes,wide,malapad
+world.shapes_sizes,narrow,makitid
+world.shapes_sizes,long,mahaba
+world.shapes_sizes,thick,makapal
+world.shapes_sizes,thin layer,manipis na patong
+world.shapes_sizes,flat,patag
+world.shapes_sizes,deep hole,malalim na hukay
+world.shapes_sizes,pattern,disenyo
+world.shapes_sizes,striped,guhitan
+world.shapes_sizes,dotted,may tuldok
+world.shapes_sizes,size,laki
+world.shapes_sizes,shape,hugis
+world.shapes_sizes,corner point,dulo ng anggulo
+world.materials,wood,kahoy
+world.materials,metal,metal
+world.materials,iron metal,bakal
+world.materials,steel,asero
+world.materials,gold,ginto
+world.materials,silver,pilak
+world.materials,copper,tanso
+world.materials,aluminum,aluminyo
+world.materials,glass material,salamin na materyal
+world.materials,plastic material,plastik na materyal
+world.materials,rubber,goma
+world.materials,leather,katad
+world.materials,cotton fabric,tela na bulak
+world.materials,wool,lana
+world.materials,silk,sutla
+world.materials,paper material,papel na materyal
+world.materials,cardboard,karton
+world.materials,stone,bato
+world.materials,brick,ladrilyo
+world.materials,cement,semento
+world.materials,clay,putik na luwad
+world.materials,concrete,kongkreto
+world.materials,marble,marmol
+world.materials,ceramic,seramika
+world.wild_animals,lion,leon
+world.wild_animals,tiger,tigre
+world.wild_animals,elephant,elepante
+world.wild_animals,bear,oso
+world.wild_animals,wolf,lobo
+world.wild_animals,fox,soro
+world.wild_animals,deer,usa
+world.wild_animals,monkey,unggoy
+world.wild_animals,giraffe,dyirap
+world.wild_animals,zebra,sebra
+world.wild_animals,camel,kamelyo
+world.wild_animals,leopard,leopardo
+world.wild_animals,rhinoceros,rinoseronte
+world.wild_animals,hippopotamus,hipopotamo
+world.wild_animals,crocodile,buwaya
+world.wild_animals,snake,ahas
+world.wild_animals,turtle,pagong
+world.wild_animals,rabbit,kuneho
+world.wild_animals,squirrel,ardilya
+world.wild_animals,jackal,chakal
+world.wild_animals,kangaroo,kangaroo
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,gasela
+world.farm_pets,cat,pusa
+world.farm_pets,dog,aso
+world.farm_pets,horse,kabayo
+world.farm_pets,donkey,asno
+world.farm_pets,cow farm,baka sa bukid
+world.farm_pets,buffalo,kalabaw
+world.farm_pets,goat farm,kambing sa bukid
+world.farm_pets,sheep farm,tupa sa bukid
+world.farm_pets,rooster,tandang
+world.farm_pets,duck,pato
+world.farm_pets,goose,gansa
+world.farm_pets,pigeon,kalapati
+world.farm_pets,parrot,loro
+world.farm_pets,fish pet,alagang isda
+world.farm_pets,hamster,hamster
+world.farm_pets,kitten,kuting
+world.farm_pets,puppy,tuta
+world.farm_pets,calf,guya
+world.farm_pets,lamb animal,kordero
+world.farm_pets,pet food,pagkain ng alagang hayop
+world.farm_pets,pet,alagang hayop
+world.farm_pets,cage,hawla
+world.farm_pets,leash,tali ng aso
+world.birds_insects,bird,ibon
+world.birds_insects,eagle,agila
+world.birds_insects,owl,kuwago
+world.birds_insects,sparrow,maya
+world.birds_insects,crow,uwak
+world.birds_insects,falcon,lawin
+world.birds_insects,peacock,paboreal
+world.birds_insects,swan,sisne
+world.birds_insects,ostrich,ostrits
+world.birds_insects,penguin,penguin
+world.birds_insects,bee,bubuyog
+world.birds_insects,butterfly,paruparo
+world.birds_insects,ant,langgam
+world.birds_insects,fly,langaw
+world.birds_insects,mosquito,lamok
+world.birds_insects,spider,gagamba
+world.birds_insects,beetle,salagubang
+world.birds_insects,grasshopper,tipaklong
+world.birds_insects,dragonfly,tutubi
+world.birds_insects,ladybug,lady bug
+world.birds_insects,wing,pakpak
+world.birds_insects,nest,pugad
+world.birds_insects,feather,balahibo
+world.birds_insects,beehive,pugad ng bubuyog
+world.sea_life,fish,uri ng isda
+world.sea_life,whale,balyena
+world.sea_life,dolphin,lumba-lumba
+world.sea_life,shark,pating
+world.sea_life,octopus,pugita
+world.sea_life,jellyfish,dikya
+world.sea_life,starfish,bituin-dagat
+world.sea_life,seahorse,kabayong-dagat
+world.sea_life,crab animal,alimasag
+world.sea_life,lobster,ulang
+world.sea_life,seal,selyo
+world.sea_life,turtle sea,pawikan
+world.sea_life,clam,tulya
+world.sea_life,seaweed,lumot-dagat
+world.sea_life,fin,palikpik
+world.sea_life,scales,kaliskis
+world.sea_life,gills,hasang
+world.sea_life,school of fish,kawan ng isda
+life.body_health,skin,balat
+life.body_health,lip,labi
+life.body_health,forehead,noo
+life.body_health,eyebrow,kilay
+life.body_health,eyelash,pilikmata
+life.body_health,palm,palad
+life.body_health,fist,kamao
+life.body_health,thumb,hinlalaki
+life.body_health,nail,kuko
+life.body_health,wrist,pulso
+life.body_health,ankle,bukung-bukong
+life.body_health,toe,daliri ng paa
+life.body_health,waist,baywang
+life.body_health,throat,lalamunan
+life.body_health,lung,baga
+life.body_health,kidney,bato sa katawan
+life.body_health,spine,gulugod
+life.body_health,vein,ugat ng dugo
+life.body_health,tear,luha
+life.body_health,voice,tinig
+life.relationships,man,lalaki
+life.relationships,woman,babae
+life.relationships,boy,batang lalaki
+life.relationships,girl,batang babae
+life.relationships,baby,sanggol
+life.relationships,child,bata
+life.relationships,adult,nasa hustong gulang
+life.relationships,elder,matanda
+life.relationships,people,mga tao
+life.relationships,person,tao
+life.relationships,family,pamilya
+life.relationships,parents,mga magulang
+life.relationships,brother-in-law,bayaw
+life.relationships,orphan,ulila
+life.relationships,widow,biyuda
+life.relationships,leader,pinuno
+life.relationships,member,miyembro
+life.relationships,group,grupo
+life.relationships,crowd,dagsa ng tao
+life.relationships,pair of friends,magkaibigan
+study.verbs_daily,give,magbigay
+study.verbs_daily,take,kumuha
+study.verbs_daily,make,gumawa
+study.verbs_daily,say,magsabi
+study.verbs_daily,tell,magkuwento
+study.verbs_daily,sit,umupo
+study.verbs_daily,stand,tumayo
+study.verbs_daily,live,manirahan
+study.verbs_daily,find,makahanap
+study.verbs_daily,lose,mawala
+study.verbs_daily,keep,itago
+study.verbs_daily,bring,dalhin dito
+study.verbs_daily,show,ipakita
+study.verbs_daily,call,tumawag
+study.verbs_daily,try,subukan
+study.verbs_daily,use,gamitin
+study.verbs_daily,change,baguhin
+study.verbs_daily,build,magtayo
+study.verbs_daily,break,sirain
+study.verbs_daily,fix,ayusin
+study.verbs_daily,cut,gupitin
+study.verbs_daily,wash,maghugas
+study.verbs_daily,cook meal,maghanda ng pagkain
+study.verbs_daily,eat,kumain
+study.verbs_daily,drink,uminom
+study.verbs_daily,sleep,matulog
+study.verbs_daily,wake up,gumising
+study.verbs_daily,wear,magsuot
+study.verbs_daily,open,buksan
+study.verbs_daily,close,isara
+study.verbs_daily,buy,mamili
+study.verbs_daily,pay for,magbayad ng bilihin
+study.verbs_daily,meet,magkita
+study.verbs_daily,visit,dumalaw
+study.verbs_daily,invite,mag-anyaya
+study.verbs_daily,thank,magpasalamat
+study.verbs_daily,love,magmahal
+study.verbs_daily,smile,ngumiti
+study.verbs_daily,cry,umiyak
+study.verbs_daily,shout,sumigaw
+study.verbs_daily,whisper,bumulong
+study.verbs_daily,teach,magturo
+study.verbs_daily,count,magbilang
+study.verbs_daily,draw,gumuhit
+study.verbs_daily,sweep,magwalis
+study.verbs_daily,pray,magdasal
+study.verbs_daily,rest,magpahinga
+study.verbs_daily,born,ipanganak
+study.verbs_daily,grow up,lumaking ganap
+study.verbs_daily,die,mamatay
+life.produce,grape,ubas
+life.produce,apple,mansanas
+life.produce,banana,saging
+life.produce,mango,mangga
+life.produce,watermelon,pakwan
+life.produce,melon,milon
+life.produce,pear,peras
+life.produce,peach,pits
+life.produce,plum,siruwelas
+life.produce,fig,igos
+life.produce,pomegranate,granada
+life.produce,strawberry,istroberi
+life.produce,guava,bayabas
+life.produce,papaya,papaya
+life.produce,tomato,kamatis
+life.produce,potato,patatas
+life.produce,eggplant,talong
+life.produce,cauliflower,kuliplor
+life.produce,cabbage,repolyo
+life.produce,peas,gisantes
+life.produce,beans,sitaw
+life.produce,okra,okra
+life.produce,radish,labanos
+life.produce,beetroot,remolacha
+life.produce,pumpkin,kalabasa
+life.produce,lettuce,litsugas
+life.produce,coriander,kinchay
+life.produce,parsley,perehil
+life.produce,mint,yerba buena
+life.produce,green chili,berdeng sili
+life.spices_grains,oil,mantika
+life.spices_grains,salt,asin
+life.spices_grains,black pepper,itim na paminta
+life.spices_grains,cumin,kumin
+life.spices_grains,turmeric,luyang dilaw
+life.spices_grains,cinnamon,kanela
+life.spices_grains,cardamom,kardamono
+life.spices_grains,clove,clavo
+life.spices_grains,vinegar,suka
+life.spices_grains,lentils,lentehas
+life.spices_grains,chickpeas,garbansos
+life.spices_grains,oats,oatmeal
+life.spices_grains,semolina,semolina
+life.spices_grains,yeast,lebadura
+life.spices_grains,baking powder,baking powder
+life.spices_grains,sesame,linga
+life.spices_grains,saffron spice,safron
+life.spices_grains,ginger root,luya
+life.spices_grains,garlic clove,butil ng bawang
+life.spices_grains,cooking oil,pinong mantika
+life.clothing,shirt,polo
+life.clothing,trousers,pantalon
+life.clothing,dress,bestida
+life.clothing,skirt,palda
+life.clothing,coat,amerikana
+life.clothing,sweater,sweater
+life.clothing,belt,sinturon
+life.clothing,socks,medyas
+life.clothing,shoes,sapatos
+life.clothing,sandals,sandalyas
+life.clothing,boots,bota
+life.clothing,pocket,bulsa
+life.clothing,button,butones
+life.clothing,zipper,siper
+life.clothing,sleeve,manggas
+life.clothing,collar,kuwelyo
+life.clothing,pajamas,pantulog
+life.clothing,traditional dress,tradisyonal na damit
+life.clothing,headscarf,belo
+life.clothing,turban,turbante
+life.clothing,cap,kep
+life.clothing,raincoat,kapote
+life.clothing,gloves clothing,guwantes sa taglamig
+life.clothing,umbrella,payong
+life.clothing,uniform clothing,uniporme sa trabaho
+home.furniture,sofa bed,sofa bed
+home.furniture,bunk bed,doble-deker na kama
+home.furniture,dressing table,tokador
+home.furniture,wall shelf,istante sa dingding
+home.furniture,office chair,upuan sa opisina
+home.furniture,folding chair,natitiklop na upuan
+home.furniture,chest,baul
+home.furniture,screen divider,harang na pahati
+home.house_rooms,dining room,silid-kainan
+home.house_rooms,children's room,silid ng mga bata
+home.house_rooms,prayer room,silid-dasalan
+home.house_rooms,terrace,azotea
+home.house_rooms,porch,balkonahe sa harap
+home.house_rooms,courtyard,bakuran ng bahay
+home.house_rooms,pantry,taguan ng pagkain
+home.house_rooms,stairs,mga baitang
+home.house_rooms,chimney,tsimenea
+home.house_rooms,fence,bakod
+home.tools_repair,paint,pintura
+home.tools_repair,paint roller,pang-roll na pintura
+home.tools_repair,wire,kawad ng kuryente
+home.tools_repair,pipe,tubo
+home.tools_repair,tap,gripo
+home.tools_repair,leak,tagas
+home.tools_repair,crack,lamat
+home.tools_repair,hole,butas
+home.tools_repair,tool,kagamitan
+home.tools_repair,measure,sukatin
+home.tools_repair,tighten,higpitan
+home.tools_repair,loosen,luwagan
+home.tools_repair,paint wall,magpinta ng dingding
+home.electronics,earphones,earphones
+home.electronics,microphone,mikropono
+home.electronics,webcam,webcam
+home.electronics,hard drive,hard disk
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,touch screen
+home.electronics,fan,bentilador
+home.electronics,air conditioner,aircon
+home.electronics,heater,pampainit
+home.electronics,refrigerator,repridyereytor
+home.electronics,microwave,microwave
+home.electronics,vacuum cleaner,pang-vacuum
+home.electronics,water heater,pampainit ng tubig
+home.electronics,electric kettle,de-kuryenteng takure
+home.electronics,remote battery,baterya ng remote
+home.electronics,power cut,brownout
+home.electronics,turn on,buksan ang makina
+home.electronics,turn off,patayin ang makina
+home.electronics,charge,mag-charge
+home.electronics,plug in,isaksak
+life.drinks,cup of tea,isang tasang tsaa
+life.drinks,cup of water,isang basong tubig
+life.drinks,glass,baso
+life.drinks,bottle,bote
+life.drinks,jug,pitsel
+life.drinks,straw,straw
+life.drinks,sugar in tea,asukal sa tsaa
+life.drinks,black tea,itim na tsaa
+life.drinks,spiced tea,tsaang may pampalasa
+life.drinks,sweet drink,matamis na inumin
+life.drinks,sip,higop
+life.drinks,quench thirst,pawiin ang uhaw
+life.drinks,pour water,magbuhos ng tubig
+life.drinks,boiled water,pinakuluang tubig
+life.dairy_bakery,paneer,paneer
+life.dairy_bakery,naan,naan
+life.dairy_bakery,roti,roti
+life.dairy_bakery,paratha,paratha
+life.dairy_bakery,sandwich,sandwits
+life.dairy_bakery,pizza,pizza
+life.dairy_bakery,cereal,cereal sa almusal
+life.dairy_bakery,omelette,torta
+life.dairy_bakery,boiled egg,nilagang itlog
+life.dairy_bakery,fried egg,pritong itlog
+life.dairy_bakery,whipped cream,whipped cream
+life.dairy_bakery,loaf,tinapay na buo
+life.dairy_bakery,crumb,mumo
+life.dairy_bakery,crust,balat ng tinapay
+life.meat_fish,rice and chicken,kanin at manok
+life.meat_fish,fish curry,kari ng isda
+life.meat_fish,chicken breast,dibdib ng manok
+life.meat_fish,goat meat,kari ng kambing
+life.meat_fish,sausage,longganisa
+life.meat_fish,fresh meat,sariwang karne
+life.meat_fish,fishing net,lambat
+life.meat_fish,fishbone,tinik ng isda
+life.meat_fish,egg,itlog ng manok
+life.restaurant,waitress,weytres
+life.restaurant,buffet,buffet
+life.restaurant,fast food,fast food
+life.restaurant,café,kapihan
+life.restaurant,canteen,kantina
+life.restaurant,sweet dish,matamis na putahe
+life.restaurant,spicy food,maanghang na pagkain
+life.restaurant,not spicy,hindi maanghang na pagkain
+life.restaurant,water please,pakitubigan po ako
+life.restaurant,the bill please,pakibigay ang bill
+life.restaurant,enjoy your meal,maligayang pagkain
+life.restaurant,I am vegetarian,vegetarian po ako
+life.restaurant,salt shaker,lalagyan ng asin
+life.restaurant,tray,bandehado
+life.personal_care,shaving,pag-aahit
+life.personal_care,brushing teeth,pagsisipilyo
+life.personal_care,washing hair,pagshashampoo
+life.personal_care,trimming nails,pagputol ng kuko
+life.personal_care,combing hair,pagsusuklay
+life.personal_care,ablution,wudhu
+life.personal_care,bathroom mirror,maliit na salamin sa banyo
+life.personal_care,bath towel,tuwalyang pampaligo
+life.personal_care,hair dryer,pangtuyo ng buhok
+life.personal_care,cream,krema sa balat
+life.personal_care,henna,henna
+life.personal_care,kohl,kohl
+life.personal_care,oil massage,masahe ng langis
+life.medical,sick,may sakit
+life.medical,sore throat,masakit ang lalamunan
+life.medical,runny nose,tumutulong sipon
+life.medical,sneeze,pagbahing
+life.medical,dizzy,hilo
+life.medical,vomit,pagsusuka
+life.medical,diarrhea,pagtatae
+life.medical,rash,pantal
+life.medical,swelling,pamamaga
+life.medical,X-ray,X-ray
+life.medical,vaccination,pagbabakuna
+life.medical,eye drops,patak sa mata
+life.medical,cough syrup,gamot sa ubo
+life.medical,painkiller,pampawala ng sakit
+life.medical,ointment,ointment
+life.medical,wheelchair,silyang de-gulong
+life.medical,crutches,saklay
+life.medical,health,kalusugan
+life.medical,rest,pahinga
+life.shopping,bargain,tumawad
+life.shopping,sale,bentahan
+life.shopping,brand,tatak
+life.shopping,label,etiketa
+life.shopping,fresh,bagung-bago
+life.shopping,packet,pakete
+life.shopping,weigh,magtimbang
+life.shopping,scale shop,timbangan ng tindahan
+life.shopping,try on,sukatin ang damit
+life.shopping,fitting room,silid-sukatan
+life.shopping,return,isauli
+life.shopping,refund,pagbabalik ng bayad
+life.shopping,online shopping,online na pamimili
+life.shopping,delivery,paghahatid
+life.shopping,order online,mag-order online
+life.shopping,shopping mall,mall
+life.shopping,grocery store,tindahan ng grocery
+life.hobbies,reading books,pagbabasa ng libro
+life.hobbies,painting pictures,pagpipinta ng larawan
+life.hobbies,taking photos,pagkuha ng litrato
+life.hobbies,growing plants,pagtatanim
+life.hobbies,bird watching,pagmamasid ng ibon
+life.hobbies,walking in the park,paglalakad sa parke
+life.hobbies,board game,board game
+life.hobbies,carrom,karom
+life.hobbies,ludo,ludo
+life.hobbies,jigsaw,jigsaw
+life.hobbies,embroidery,burda
+life.hobbies,pottery,palayok na sining
+life.hobbies,woodwork,gawaing kahoy
+life.hobbies,storytelling,pagkukuwento
+life.hobbies,learning languages,pag-aaral ng wika
+life.hobbies,memorizing,pagsasaulo
+life.hobbies,exploring,paggalugad
