@@ -1,0 +1,1812 @@
+branch,en,nl
+home.furniture,chair,stoel
+home.furniture,table,tafel
+home.furniture,sofa,bank
+home.furniture,bed,bed
+home.furniture,wardrobe,kledingkast
+home.furniture,bookshelf,boekenkast
+home.furniture,desk,bureau
+home.furniture,drawer,la
+home.furniture,stool,kruk
+home.furniture,armchair,fauteuil
+home.furniture,cabinet,kast
+home.furniture,shelf,plank
+home.furniture,dining table,eettafel
+home.furniture,coffee table,salontafel
+home.furniture,mirror,spiegel
+home.furniture,carpet,tapijt
+home.furniture,curtain,gordijn
+home.furniture,cushion,kussen
+home.furniture,bench,bankje
+home.furniture,cupboard,keukenkast
+home.furniture,crib,wieg
+home.furniture,hanger,kledinghanger
+home.furniture,shoe rack,schoenenrek
+home.furniture,nightstand,nachtkastje
+home.house_rooms,living room,woonkamer
+home.house_rooms,bedroom,slaapkamer
+home.house_rooms,kitchen,keuken
+home.house_rooms,bathroom,badkamer
+home.house_rooms,toilet,toilet
+home.house_rooms,hall,hal
+home.house_rooms,balcony,balkon
+home.house_rooms,garage,garage
+home.house_rooms,attic,zolder
+home.house_rooms,basement,kelder
+home.house_rooms,roof,dak
+home.house_rooms,corridor,gang
+home.house_rooms,staircase,trap
+home.house_rooms,yard,binnenplaats
+home.house_rooms,garden,tuin
+home.house_rooms,guest room,logeerkamer
+home.house_rooms,study room,studeerkamer
+home.house_rooms,storeroom,berging
+home.house_rooms,laundry room,wasruimte
+home.house_rooms,entrance,ingang
+home.house_rooms,ceiling,plafond
+home.house_rooms,floor,vloer
+home.house_rooms,wall,muur
+home.house_rooms,window sill,vensterbank
+home.tools_repair,hammer,hamer
+home.tools_repair,screwdriver,schroevendraaier
+home.tools_repair,wrench,moersleutel
+home.tools_repair,pliers,tang
+home.tools_repair,saw,zaag
+home.tools_repair,drill,boormachine
+home.tools_repair,nail,spijker
+home.tools_repair,screw,schroef
+home.tools_repair,bolt,bout
+home.tools_repair,nut,moer
+home.tools_repair,ladder,ladder
+home.tools_repair,toolbox,gereedschapskist
+home.tools_repair,tape measure,rolmaat
+home.tools_repair,glue,lijm
+home.tools_repair,paintbrush,verfkwast
+home.tools_repair,sandpaper,schuurpapier
+home.tools_repair,spirit level,waterpas
+home.tools_repair,flashlight,zaklamp
+home.tools_repair,extension cord,verlengsnoer
+home.tools_repair,spanner,steeksleutel
+home.tools_repair,chisel,beitel
+home.tools_repair,shovel,schep
+home.tools_repair,rope,touw
+home.tools_repair,repair,reparatie
+home.electronics,television,televisie
+home.electronics,remote control,afstandsbediening
+home.electronics,computer,computer
+home.electronics,laptop,laptop
+home.electronics,tablet,tablet
+home.electronics,mobile phone,mobiele telefoon
+home.electronics,charger,oplader
+home.electronics,battery,batterij
+home.electronics,headset,headset
+home.electronics,keyboard,toetsenbord
+home.electronics,computer mouse,muis
+home.electronics,monitor,beeldscherm
+home.electronics,printer,printer
+home.electronics,camera,camera
+home.electronics,router,router
+home.electronics,cable,kabel
+home.electronics,plug,stekker
+home.electronics,socket,stopcontact
+home.electronics,switch,schakelaar
+home.electronics,power bank,powerbank
+home.electronics,speaker,luidspreker
+home.electronics,display,display
+home.electronics,flash drive,usb-stick
+home.electronics,smart watch,smartwatch
+home.bedding_laundry,pillow,hoofdkussen
+home.bedding_laundry,blanket,deken
+home.bedding_laundry,bed sheet,laken
+home.bedding_laundry,mattress,matras
+home.bedding_laundry,quilt,dekbed
+home.bedding_laundry,pillowcase,kussensloop
+home.bedding_laundry,duvet,dun dekbed
+home.bedding_laundry,detergent,wasmiddel
+home.bedding_laundry,washing machine,wasmachine
+home.bedding_laundry,clothesline,waslijn
+home.bedding_laundry,clothes peg,wasknijper
+home.bedding_laundry,iron,strijkijzer
+home.bedding_laundry,ironing board,strijkplank
+home.bedding_laundry,laundry basket,wasmand
+home.bedding_laundry,fabric softener,wasverzachter
+home.bedding_laundry,stain,vlek
+home.bedding_laundry,dryer,wasdroger
+home.bedding_laundry,folded clothes,gevouwen kleren
+home.bedding_laundry,bed cover,sprei
+home.bedding_laundry,prayer mat,gebedskleed
+home.cooking_tools,pot,kookpan
+home.cooking_tools,pan,koekenpan
+home.cooking_tools,frying pan,braadpan
+home.cooking_tools,kettle,waterkoker
+home.cooking_tools,ladle,soeplepel
+home.cooking_tools,spatula,spatel
+home.cooking_tools,whisk,garde
+home.cooking_tools,grater,rasp
+home.cooking_tools,colander,vergiet
+home.cooking_tools,cutting board,snijplank
+home.cooking_tools,rolling pin,deegroller
+home.cooking_tools,measuring cup,maatbeker
+home.cooking_tools,pressure cooker,snelkookpan
+home.cooking_tools,teapot,theepot
+home.cooking_tools,tongs,keukentang
+home.cooking_tools,peeler,dunschiller
+home.cooking_tools,baking tray,bakplaat
+home.cooking_tools,lid,deksel
+home.cooking_tools,mortar and pestle,vijzel
+home.cooking_tools,oven mitt,ovenhandschoen
+home.cooking_tools,blender,blender
+home.cooking_tools,strainer,zeef
+home.cooking_tools,apron,schort
+home.doors_windows,door,deur
+home.doors_windows,window,raam
+home.doors_windows,handle,deurklink
+home.doors_windows,lock,slot
+home.doors_windows,key,sleutel
+home.doors_windows,doorbell,deurbel
+home.doors_windows,hinge,scharnier
+home.doors_windows,gate,poort
+home.doors_windows,glass,glas
+home.doors_windows,curtain rod,gordijnroede
+home.doors_windows,shutter,raamluik
+home.doors_windows,doorway,drempel
+home.doors_windows,frame,kozijn
+home.doors_windows,screen door,hordeur
+home.doors_windows,blinds,jaloezie
+home.doors_windows,peephole,deurspion
+home.doors_windows,latch,grendel
+home.doors_windows,knock,kloppen
+home.decor_light,lamp,lamp
+home.decor_light,light bulb,gloeilamp
+home.decor_light,chandelier,kroonluchter
+home.decor_light,candle,kaars
+home.decor_light,vase,vaas
+home.decor_light,picture frame,fotolijst
+home.decor_light,painting,schilderij
+home.decor_light,wallpaper,behang
+home.decor_light,clock,wandklok
+home.decor_light,rug,kleedje
+home.decor_light,flower pot,bloempot
+home.decor_light,night light,nachtlampje
+home.decor_light,lantern,lantaarn
+home.decor_light,shade,lampenkap
+home.decor_light,ornament,sieraad voor in huis
+home.decor_light,sunlight,zonlicht
+home.decor_light,shadow,schaduw
+home.decor_light,bright,helder
+home.decor_light,dim,schemerig
+life.drinks,water,water
+life.drinks,juice,sap
+life.drinks,tea,thee
+life.drinks,coffee,koffie
+life.drinks,milk,melk
+life.drinks,lemonade,limonade
+life.drinks,orange juice,sinaasappelsap
+life.drinks,apple juice,appelsap
+life.drinks,mineral water,mineraalwater
+life.drinks,sparkling water,bruisend water
+life.drinks,soda,frisdrank
+life.drinks,smoothie,smoothie
+life.drinks,milkshake,milkshake
+life.drinks,green tea,groene thee
+life.drinks,mint tea,muntthee
+life.drinks,hot chocolate,warme chocolademelk
+life.drinks,buttermilk,karnemelk
+life.drinks,yogurt drink,drinkyoghurt
+life.drinks,coconut water,kokoswater
+life.drinks,pomegranate juice,granaatappelsap
+life.drinks,carrot juice,wortelsap
+life.drinks,ice,ijs
+life.drinks,cold drink,koud drankje
+life.drinks,hot drink,warm drankje
+life.drinks,thirsty,dorstig
+life.dairy_bakery,bread,brood
+life.dairy_bakery,butter,boter
+life.dairy_bakery,cheese,kaas
+life.dairy_bakery,yogurt,yoghurt
+life.dairy_bakery,cream,room
+life.dairy_bakery,cake,taart
+life.dairy_bakery,biscuit,koekje
+life.dairy_bakery,toast,geroosterd brood
+life.dairy_bakery,bun,broodje
+life.dairy_bakery,croissant,croissant
+life.dairy_bakery,flour,bloem
+life.dairy_bakery,dough,deeg
+life.dairy_bakery,bakery,bakkerij
+life.dairy_bakery,pie,vlaai
+life.dairy_bakery,muffin,muffin
+life.dairy_bakery,baguette,stokbrood
+life.dairy_bakery,flatbread,plat brood
+life.dairy_bakery,fresh cheese,verse kaas
+life.dairy_bakery,ghee,geklaarde boter
+life.dairy_bakery,cream cheese,roomkaas
+life.dairy_bakery,sliced bread,gesneden brood
+life.dairy_bakery,whole wheat bread,volkorenbrood
+life.dairy_bakery,egg,ei
+life.dairy_bakery,baked,gebakken
+life.meat_fish,chicken,kip
+life.meat_fish,beef,rundvlees
+life.meat_fish,lamb,lamsvlees
+life.meat_fish,mutton,geitenvlees
+life.meat_fish,fish,vis
+life.meat_fish,shrimp,garnaal
+life.meat_fish,tuna,tonijn
+life.meat_fish,salmon,zalm
+life.meat_fish,minced meat,gehakt
+life.meat_fish,meatball,gehaktbal
+life.meat_fish,kebab,kebab
+life.meat_fish,grilled chicken,gegrilde kip
+life.meat_fish,roast,gebraden vlees
+life.meat_fish,steak,biefstuk
+life.meat_fish,liver,lever
+life.meat_fish,turkey,kalkoen
+life.meat_fish,sardine,sardine
+life.meat_fish,crab,krab
+life.meat_fish,fish fillet,visfilet
+life.meat_fish,bone broth,beenderbouillon
+life.meat_fish,halal meat,halalvlees
+life.meat_fish,fresh fish,verse vis
+life.meat_fish,frozen meat,diepvriesvlees
+life.meat_fish,butcher,slager
+life.sweets_snacks,chocolate,chocolade
+life.sweets_snacks,candy,snoep
+life.sweets_snacks,ice cream,ijsje
+life.sweets_snacks,cookie,zoet koekje
+life.sweets_snacks,chips,chips
+life.sweets_snacks,popcorn,popcorn
+life.sweets_snacks,nuts,noten
+life.sweets_snacks,almond,amandel
+life.sweets_snacks,peanut,pinda
+life.sweets_snacks,cashew,cashewnoot
+life.sweets_snacks,raisin,rozijn
+life.sweets_snacks,dates,dadels
+life.sweets_snacks,honey,honing
+life.sweets_snacks,jam,jam
+life.sweets_snacks,pudding,pudding
+life.sweets_snacks,sweet,zoetigheid
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,donut
+life.sweets_snacks,dried fruit,gedroogd fruit
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,pannenkoek
+life.sweets_snacks,snack,tussendoortje
+life.sweets_snacks,sugar,suiker
+life.sweets_snacks,sweetness,zoetheid
+life.sweets_snacks,dessert,nagerecht
+life.cooking_methods,boil,koken
+life.cooking_methods,fry,bakken in de pan
+life.cooking_methods,bake,bakken in de oven
+life.cooking_methods,grill,grillen
+life.cooking_methods,steam,stomen
+life.cooking_methods,roast,aanbraden
+life.cooking_methods,stir,roeren
+life.cooking_methods,chop,hakken
+life.cooking_methods,slice,snijden in plakjes
+life.cooking_methods,peel,schillen
+life.cooking_methods,mix,mengen
+life.cooking_methods,knead,kneden
+life.cooking_methods,pour,schenken
+life.cooking_methods,season,kruiden
+life.cooking_methods,wash vegetables,groenten wassen
+life.cooking_methods,cook,bereiden
+life.cooking_methods,heat,opwarmen
+life.cooking_methods,cool down,afkoelen
+life.cooking_methods,taste,proeven
+life.cooking_methods,serve,opdienen
+life.cooking_methods,stew,sudderen
+life.cooking_methods,sprinkle,bestrooien
+life.cooking_methods,cut into cubes,in blokjes snijden
+life.cooking_methods,cooked,gaar
+life.restaurant,restaurant,restaurant
+life.restaurant,menu,menukaart
+life.restaurant,waiter,ober
+life.restaurant,bill,rekening
+life.restaurant,table for two,tafel voor twee
+life.restaurant,order,bestelling
+life.restaurant,breakfast,ontbijt
+life.restaurant,lunch,lunch
+life.restaurant,dinner,avondeten
+life.restaurant,starter,voorgerecht
+life.restaurant,main course,hoofdgerecht
+life.restaurant,tip,fooi
+life.restaurant,napkin,servet
+life.restaurant,plate,bord
+life.restaurant,fork,vork
+life.restaurant,spoon,lepel
+life.restaurant,knife,mes
+life.restaurant,cup,kopje
+life.restaurant,bowl,kom
+life.restaurant,reservation,reservering
+life.restaurant,delicious,lekker
+life.restaurant,hungry,hongerig
+life.restaurant,full,verzadigd
+life.restaurant,takeaway,afhaalmaaltijd
+life.restaurant,chef,kok
+life.personal_care,soap,zeep
+life.personal_care,shampoo,shampoo
+life.personal_care,toothbrush,tandenborstel
+life.personal_care,toothpaste,tandpasta
+life.personal_care,towel,handdoek
+life.personal_care,comb,kam
+life.personal_care,razor,scheermes
+life.personal_care,perfume,parfum
+life.personal_care,lotion,lotion
+life.personal_care,sunscreen,zonnebrandcrème
+life.personal_care,nail clipper,nagelknipper
+life.personal_care,tissue,papieren zakdoekje
+life.personal_care,deodorant,deodorant
+life.personal_care,hair oil,haarolie
+life.personal_care,cotton,watten
+life.personal_care,mouthwash,mondwater
+life.personal_care,miswak,miswak
+life.personal_care,face wash,gezichtsreiniger
+life.personal_care,hand wash,handzeep
+life.personal_care,bath,bad
+life.personal_care,haircut,knipbeurt
+life.personal_care,beard,baard
+life.personal_care,clean hands,schone handen
+life.personal_care,hygiene,hygiëne
+life.personal_care,mirror,badkamerspiegel
+life.medical,medicine,medicijn
+life.medical,tablet,tablet geneesmiddel
+life.medical,syrup,hoestdrank
+life.medical,injection,injectie
+life.medical,bandage,verband
+life.medical,thermometer,thermometer
+life.medical,fever,koorts
+life.medical,cough,hoest
+life.medical,cold,verkoudheid
+life.medical,headache,hoofdpijn
+life.medical,stomachache,buikpijn
+life.medical,toothache,tandpijn
+life.medical,pain,pijn
+life.medical,wound,wond
+life.medical,first aid,eerste hulp
+life.medical,ambulance,ambulance
+life.medical,pharmacy,apotheek
+life.medical,nurse,verpleegster
+life.medical,dentist,tandarts
+life.medical,patient,patiënt
+life.medical,prescription,recept
+life.medical,surgery,operatie
+life.medical,recovery,herstel
+life.medical,healthy,gezond
+life.personality,kind,vriendelijk
+life.personality,honest,eerlijk
+life.personality,brave,moedig
+life.personality,patient,geduldig
+life.personality,polite,beleefd
+life.personality,generous,vrijgevig
+life.personality,funny,grappig
+life.personality,smart,slim
+life.personality,shy,verlegen
+life.personality,lazy,lui
+life.personality,hardworking,hardwerkend
+life.personality,calm,rustig
+life.personality,curious,nieuwsgierig
+life.personality,careful,voorzichtig
+life.personality,creative,creatief
+life.personality,modest,bescheiden
+life.personality,trustworthy,betrouwbaar
+life.personality,friendly,gezellig
+life.personality,determined,vastberaden
+life.personality,grateful,dankbaar
+life.personality,stubborn,koppig
+life.personality,responsible,verantwoordelijk
+life.personality,selfish,egoïstisch
+life.personality,cheerful,vrolijk
+life.relationships,friend,vriend
+life.relationships,neighbor,buurman
+life.relationships,colleague,collega
+life.relationships,classmate,klasgenoot
+life.relationships,teacher,leraar
+life.relationships,guest,gast
+life.relationships,host,gastheer
+life.relationships,relative,familielid
+life.relationships,cousin,neef
+life.relationships,uncle,oom
+life.relationships,aunt,tante
+life.relationships,grandfather,opa
+life.relationships,grandmother,oma
+life.relationships,nephew,neefje
+life.relationships,niece,nichtje
+life.relationships,twin,tweeling
+life.relationships,husband,echtgenoot
+life.relationships,wife,echtgenote
+life.relationships,in-laws,schoonfamilie
+life.relationships,stranger,vreemde
+life.relationships,community,gemeenschap
+life.relationships,trust,vertrouwen
+life.relationships,help,hulp
+life.relationships,visit,bezoek
+life.relationships,promise,belofte
+life.shopping,shop,winkel
+life.shopping,market,markt
+life.shopping,supermarket,supermarkt
+life.shopping,price,prijs
+life.shopping,discount,korting
+life.shopping,cash,contant geld
+life.shopping,credit card,creditcard
+life.shopping,receipt,kassabon
+life.shopping,basket,mandje
+life.shopping,shopping cart,winkelwagen
+life.shopping,cashier,kassière
+life.shopping,customer,klant
+life.shopping,seller,verkoper
+life.shopping,buy,kopen
+life.shopping,sell,verkopen
+life.shopping,pay,betalen
+life.shopping,change,wisselgeld
+life.shopping,expensive,duur
+life.shopping,cheap,goedkoop
+life.shopping,size,maat
+life.shopping,fit,passen
+life.shopping,bag,tas
+life.shopping,shopping list,boodschappenlijst
+life.shopping,open,geopend
+life.shopping,closed,gesloten
+life.hobbies,reading,lezen als hobby
+life.hobbies,drawing,tekenen
+life.hobbies,painting,schilderen
+life.hobbies,photography,fotografie
+life.hobbies,gardening,tuinieren
+life.hobbies,cooking,koken als hobby
+life.hobbies,fishing,vissen
+life.hobbies,hiking,wandelen
+life.hobbies,cycling,fietsen
+life.hobbies,swimming,zwemmen
+life.hobbies,chess,schaken
+life.hobbies,puzzle,puzzelen
+life.hobbies,collecting,verzamelen
+life.hobbies,knitting,breien
+life.hobbies,sewing,naaien
+life.hobbies,writing,schrijven
+life.hobbies,calligraphy,kalligrafie
+life.hobbies,travel,reizen
+life.hobbies,camping,kamperen
+life.hobbies,football,voetbal
+life.hobbies,cricket,cricket
+life.hobbies,badminton,badminton
+life.hobbies,volunteering,vrijwilligerswerk
+life.hobbies,learning,leren
+life.kids_play,toy,speelgoed
+life.kids_play,ball,bal
+life.kids_play,doll,pop
+life.kids_play,puzzle piece,puzzelstuk
+life.kids_play,building blocks,bouwblokken
+life.kids_play,slide,glijbaan
+life.kids_play,swing,schommel
+life.kids_play,playground,speeltuin
+life.kids_play,kite,vlieger
+life.kids_play,balloon,ballon
+life.kids_play,crayon,waskrijt
+life.kids_play,coloring book,kleurboek
+life.kids_play,story,verhaal
+life.kids_play,hide and seek,verstoppertje
+life.kids_play,jump rope,touwtjespringen
+life.kids_play,marbles,knikkers
+life.kids_play,toy car,speelgoedauto
+life.kids_play,sandbox,zandbak
+life.kids_play,bicycle,fiets
+life.kids_play,play,spelen
+life.kids_play,laugh,lachen
+life.kids_play,race,hardloopwedstrijd
+life.kids_play,game,spel
+life.kids_play,team,team
+life.appearance,tall,lang
+life.appearance,short,klein van stuk
+life.appearance,thin,dun
+life.appearance,strong,sterk
+life.appearance,young,jong
+life.appearance,old,oud
+life.appearance,beautiful,mooi
+life.appearance,handsome,knap
+life.appearance,neat,verzorgd
+life.appearance,black hair,zwart haar
+life.appearance,long hair,lang haar
+life.appearance,curly hair,krullend haar
+life.appearance,brown eyes,bruine ogen
+life.appearance,smile,glimlach
+life.appearance,glasses,bril
+life.appearance,hat,hoed
+life.appearance,scarf,sjaal
+life.appearance,clean clothes,schone kleren
+life.appearance,pale,bleek
+life.appearance,tanned,gebruind
+life.appearance,wrinkle,rimpel
+life.appearance,face,gezicht
+life.appearance,height,lengte
+life.appearance,weight,gewicht
+life.senses,sight,zicht
+life.senses,hearing,gehoor
+life.senses,smell,reukzin
+life.senses,taste,smaakzin
+life.senses,touch,tastzin
+life.senses,see,zien
+life.senses,hear,horen
+life.senses,feel,voelen
+life.senses,loud noise,hard lawaai
+life.senses,silence,stilte
+life.senses,sweet taste,zoete smaak
+life.senses,bitter,bitter
+life.senses,salty,zout
+life.senses,sour taste,zure smaak
+life.senses,soft,zacht
+life.senses,rough,ruw
+life.senses,smooth,glad
+life.senses,hot,heet
+life.senses,cold,koud
+life.senses,fragrant,geurig
+life.senses,bright light,fel licht
+life.senses,sound,geluid
+life.senses,color,kleur
+life.senses,blurry,wazig
+study.subjects,mathematics,wiskunde
+study.subjects,science,natuurwetenschap
+study.subjects,physics,natuurkunde
+study.subjects,chemistry,scheikunde
+study.subjects,biology,biologie
+study.subjects,history,geschiedenis
+study.subjects,geography,aardrijkskunde
+study.subjects,language,taal
+study.subjects,literature,literatuur
+study.subjects,grammar,grammatica
+study.subjects,art,kunst
+study.subjects,physical education,lichamelijke opvoeding
+study.subjects,computer science,informatica
+study.subjects,economics,economie
+study.subjects,philosophy,filosofie
+study.subjects,psychology,psychologie
+study.subjects,medicine,geneeskunde
+study.subjects,engineering,techniek
+study.subjects,law,rechtsgeleerdheid
+study.subjects,astronomy,sterrenkunde
+study.subjects,handwriting,handschrift
+study.subjects,reading,leesles
+study.subjects,spelling,spelling
+study.subjects,subject,vak
+study.math,number,getal
+study.math,addition,optellen
+study.math,subtraction,aftrekken
+study.math,multiplication,vermenigvuldigen
+study.math,division,delen
+study.math,fraction,breuk
+study.math,decimal,decimaal getal
+study.math,percentage,percentage
+study.math,equation,vergelijking
+study.math,angle,hoek
+study.math,triangle,driehoek
+study.math,square,vierkant
+study.math,circle,cirkel
+study.math,rectangle,rechthoek
+study.math,line,lijn
+study.math,area,oppervlakte
+study.math,perimeter,omtrek
+study.math,volume,inhoud
+study.math,average,gemiddelde
+study.math,zero,nul
+study.math,even number,even getal
+study.math,odd number,oneven getal
+study.math,total,totaal
+study.math,calculate,berekenen
+study.science_lab,experiment,experiment
+study.science_lab,microscope,microscoop
+study.science_lab,test tube,reageerbuis
+study.science_lab,beaker,bekerglas
+study.science_lab,magnet,magneet
+study.science_lab,atom,atoom
+study.science_lab,molecule,molecuul
+study.science_lab,energy,energie
+study.science_lab,force,kracht
+study.science_lab,gravity,zwaartekracht
+study.science_lab,electricity,elektriciteit
+study.science_lab,circuit,stroomkring
+study.science_lab,temperature,temperatuur
+study.science_lab,measurement,meting
+study.science_lab,scale,weegschaal
+study.science_lab,result,uitkomst
+study.science_lab,hypothesis,hypothese
+study.science_lab,observation,waarneming
+study.science_lab,liquid,vloeistof
+study.science_lab,solid,vaste stof
+study.science_lab,gas,gas
+study.science_lab,oxygen,zuurstof
+study.science_lab,cell,cel
+study.science_lab,laboratory,laboratorium
+study.computing,program,programma
+study.computing,software,software
+study.computing,hardware,hardware
+study.computing,file,bestand
+study.computing,folder,map
+study.computing,password,wachtwoord
+study.computing,internet,internet
+study.computing,website,website
+study.computing,email,e-mail
+study.computing,download,downloaden
+study.computing,upload,uploaden
+study.computing,search,zoekopdracht
+study.computing,click,klikken
+study.computing,data,gegevens
+study.computing,code,code
+study.computing,application,toepassing
+study.computing,network,netwerk
+study.computing,virus,virus
+study.computing,backup,back-up
+study.computing,update,bijwerking van software
+study.computing,account,account
+study.computing,link,koppeling
+study.computing,save,opslaan
+study.computing,delete,verwijderen
+study.phone_comm,phone call,telefoongesprek
+study.phone_comm,message,bericht
+study.phone_comm,text message,sms
+study.phone_comm,contact,contactpersoon
+study.phone_comm,phone number,telefoonnummer
+study.phone_comm,signal,signaal
+study.phone_comm,voicemail,voicemail
+study.phone_comm,video call,videobellen
+study.phone_comm,ring,overgaan
+study.phone_comm,answer the phone,opnemen
+study.phone_comm,hang up,ophangen
+study.phone_comm,busy line,in gesprek
+study.phone_comm,wrong number,verkeerd nummer
+study.phone_comm,speak slowly,praat langzaam
+study.phone_comm,repeat please,herhaal alstublieft
+study.phone_comm,call back,terugbellen
+study.phone_comm,leave a message,een bericht achterlaten
+study.phone_comm,send,versturen
+study.phone_comm,receive,ontvangen
+study.phone_comm,attachment,bijlage
+study.phone_comm,reply,antwoorden
+study.phone_comm,forward,doorsturen
+study.phone_comm,notification,melding
+study.phone_comm,online,online
+study.adverbs,always,altijd
+study.adverbs,never,nooit
+study.adverbs,sometimes,soms
+study.adverbs,often,vaak
+study.adverbs,usually,meestal
+study.adverbs,rarely,zelden
+study.adverbs,now,nu
+study.adverbs,soon,binnenkort
+study.adverbs,already,al
+study.adverbs,yet,nog niet
+study.adverbs,again,opnieuw
+study.adverbs,together,samen
+study.adverbs,quickly,snel
+study.adverbs,slowly,langzaam
+study.adverbs,carefully,zorgvuldig
+study.adverbs,well,goed
+study.adverbs,very,erg
+study.adverbs,too,te
+study.adverbs,almost,bijna
+study.adverbs,only,alleen
+study.adverbs,here,hier
+study.adverbs,there,daar
+study.adverbs,everywhere,overal
+study.adverbs,today,vandaag
+study.adverbs,tomorrow,morgen
+study.adverbs,yesterday,gisteren
+study.prepositions,in,in
+study.prepositions,on,op
+study.prepositions,under,onder
+study.prepositions,above,boven
+study.prepositions,between,tussen
+study.prepositions,behind,achter
+study.prepositions,in front of,voor
+study.prepositions,next to,naast
+study.prepositions,near,dichtbij
+study.prepositions,inside,binnen
+study.prepositions,outside,buiten
+study.prepositions,with,met
+study.prepositions,without,zonder
+study.prepositions,from,van
+study.prepositions,to,naar
+study.prepositions,for,voor iemand
+study.prepositions,about,over
+study.prepositions,before,vóór
+study.prepositions,after,na
+study.prepositions,during,tijdens
+study.prepositions,until,tot
+study.prepositions,across,aan de overkant
+study.prepositions,through,door
+study.prepositions,towards,richting
+study.prepositions,around,rondom
+study.verbs_motion,go,gaan
+study.verbs_motion,come,komen
+study.verbs_motion,walk,lopen
+study.verbs_motion,run,rennen
+study.verbs_motion,jump,springen
+study.verbs_motion,climb,klimmen
+study.verbs_motion,enter,binnenkomen
+study.verbs_motion,leave,vertrekken
+study.verbs_motion,arrive,aankomen
+study.verbs_motion,return,terugkeren
+study.verbs_motion,turn,afslaan
+study.verbs_motion,stop,stoppen
+study.verbs_motion,follow,volgen
+study.verbs_motion,go across,oversteken
+study.verbs_motion,fall,vallen
+study.verbs_motion,rise,omhoogkomen
+study.verbs_motion,move,verplaatsen
+study.verbs_motion,travel,op reis gaan
+study.verbs_motion,fly,vliegen
+study.verbs_motion,swim,zwemmen
+study.verbs_motion,ride,rijden op een paard
+study.verbs_motion,drive,autorijden
+study.verbs_motion,carry,dragen
+study.verbs_motion,push,duwen
+study.verbs_motion,pull,trekken
+study.verbs_mind,think,denken
+study.verbs_mind,know,weten
+study.verbs_mind,understand,begrijpen
+study.verbs_mind,remember,onthouden
+study.verbs_mind,forget,vergeten
+study.verbs_mind,believe,geloven
+study.verbs_mind,decide,beslissen
+study.verbs_mind,imagine,zich voorstellen
+study.verbs_mind,learn,leren van
+study.verbs_mind,wonder,zich afvragen
+study.verbs_mind,guess,raden
+study.verbs_mind,doubt,twijfelen
+study.verbs_mind,hope,hopen
+study.verbs_mind,want,willen
+study.verbs_mind,need,nodig hebben
+study.verbs_mind,like,leuk vinden
+study.verbs_mind,prefer,de voorkeur geven aan
+study.verbs_mind,choose,kiezen
+study.verbs_mind,agree,het eens zijn
+study.verbs_mind,disagree,het oneens zijn
+study.verbs_mind,focus,zich concentreren
+study.verbs_mind,notice,opmerken
+study.verbs_mind,realize,beseffen
+study.verbs_mind,consider,overwegen
+study.business,company,bedrijf
+study.business,manager,manager
+study.business,employee,werknemer
+study.business,salary,salaris
+study.business,contract,arbeidscontract
+study.business,customer service,klantenservice
+study.business,profit,winst
+study.business,price list,prijslijst
+study.business,invoice,factuur
+study.business,meeting room,vergaderruimte
+study.business,project,project
+study.business,deadline,deadline
+study.business,budget,begroting
+study.business,client,opdrachtgever
+study.business,partner,partner
+study.business,market,handelsmarkt
+study.business,product,product
+study.business,service,dienst
+study.business,report,verslag
+study.business,goal,doel
+study.business,team leader,teamleider
+study.business,interview,sollicitatiegesprek
+study.business,resume,cv
+study.business,trade,handel
+study.documents,document,document
+study.documents,form,formulier
+study.documents,signature,handtekening
+study.documents,passport,paspoort
+study.documents,identity card,identiteitskaart
+study.documents,certificate,certificaat
+study.documents,letter,brief
+study.documents,envelope,envelop
+study.documents,stamp,postzegel
+study.documents,copy,kopie
+study.documents,original,origineel
+study.documents,application form,aanmeldformulier
+study.documents,address,adres
+study.documents,year of birth,geboortejaar
+study.documents,name,naam
+study.documents,page,pagina
+study.documents,folder,ordner
+study.documents,paper,papier
+study.documents,pen,pen
+study.documents,print,afdrukken
+study.documents,scan,scannen
+study.documents,fill in,invullen
+study.documents,sign,ondertekenen
+study.documents,file,dossier
+study.media_news,news,nieuws
+study.media_news,newspaper,krant
+study.media_news,magazine,tijdschrift
+study.media_news,radio,radio
+study.media_news,television channel,televisiezender
+study.media_news,headline,kop
+study.media_news,article,artikel
+study.media_news,report,nieuwsverslag
+study.media_news,journalist,journalist
+study.media_news,interview,interview met de pers
+study.media_news,documentary,documentaire
+study.media_news,weather forecast,weersvoorspelling
+study.media_news,advertisement,reclame
+study.media_news,source,bron
+study.media_news,fact,feit
+study.media_news,opinion,mening
+study.media_news,channel,zender
+study.media_news,podcast,podcast
+study.media_news,video,video
+study.media_news,photo,foto
+study.media_news,subscribe,abonneren
+study.media_news,publish,publiceren
+study.media_news,read the news,het nieuws lezen
+study.media_news,watch,kijken
+study.media_news,broadcast,uitzending
+study.language_learning,word,woord
+study.language_learning,sentence,zin
+study.language_learning,letter,letter van het alfabet
+study.language_learning,alphabet,alfabet
+study.language_learning,pronunciation,uitspraak
+study.language_learning,meaning,betekenis
+study.language_learning,translation,vertaling
+study.language_learning,dictionary,woordenboek
+study.language_learning,vocabulary,woordenschat
+study.language_learning,conversation,gesprek
+study.language_learning,question,vraag
+study.language_learning,answer,antwoord
+study.language_learning,example,voorbeeld
+study.language_learning,mistake,fout
+study.language_learning,correct,verbeteren
+study.language_learning,practice,oefening
+study.language_learning,lesson,les
+study.language_learning,accent,accent
+study.language_learning,native speaker,moedertaalspreker
+study.language_learning,fluent,vloeiend
+study.language_learning,beginner,beginner
+study.language_learning,advanced,gevorderd
+study.language_learning,memorize,uit het hoofd leren
+study.language_learning,review,herhaling
+study.exams_study,exam,examen
+study.exams_study,test,toets
+study.exams_study,grade,cijfer
+study.exams_study,pass,slagen
+study.exams_study,fail,zakken
+study.exams_study,homework,huiswerk
+study.exams_study,notebook,schrift
+study.exams_study,textbook,studieboek
+study.exams_study,timetable,lesrooster
+study.exams_study,schedule,planning
+study.exams_study,revision,repetitie
+study.exams_study,score,score
+study.exams_study,diploma,diploma
+study.exams_study,degree,graad
+study.exams_study,scholarship,beurs
+study.exams_study,semester,semester
+study.exams_study,lecture,college
+study.exams_study,library,bibliotheek
+study.exams_study,student,student
+study.exams_study,university,universiteit
+study.exams_study,school,school
+study.exams_study,research,onderzoek
+study.exams_study,knowledge,kennis
+study.exams_study,concentrate,concentratie
+study.quantities,a lot,veel
+study.quantities,a little,een beetje
+study.quantities,many,talrijk
+study.quantities,few,weinig
+study.quantities,some,enkele
+study.quantities,all,alle
+study.quantities,none,geen
+study.quantities,half,de helft
+study.quantities,quarter,een kwart
+study.quantities,double,dubbel
+study.quantities,pair,paar
+study.quantities,dozen,dozijn
+study.quantities,hundred,honderd
+study.quantities,thousand,duizend
+study.quantities,million,miljoen
+study.quantities,kilogram,kilogram
+study.quantities,gram,gram
+study.quantities,liter,liter
+study.quantities,meter,meter
+study.quantities,kilometer,kilometer
+study.quantities,centimeter,centimeter
+study.quantities,piece,stuk
+study.quantities,bunch,tros
+study.quantities,enough,genoeg
+study.quantities,more,meer
+study.quantities,less,minder
+study.calendar,day,dag
+study.calendar,week,week
+study.calendar,month,maand
+study.calendar,year,jaar
+study.calendar,Monday,maandag
+study.calendar,Tuesday,dinsdag
+study.calendar,Wednesday,woensdag
+study.calendar,Thursday,donderdag
+study.calendar,Friday,vrijdag
+study.calendar,Saturday,zaterdag
+study.calendar,Sunday,zondag
+study.calendar,weekend,weekend
+study.calendar,January,januari
+study.calendar,February,februari
+study.calendar,March,maart
+study.calendar,April,april
+study.calendar,May,mei
+study.calendar,June,juni
+study.calendar,July,juli
+study.calendar,August,augustus
+study.calendar,September,september
+study.calendar,October,oktober
+study.calendar,November,november
+study.calendar,December,december
+study.calendar,season,seizoen
+study.calendar,spring,lente
+study.calendar,summer,zomer
+study.calendar,autumn,herfst
+study.calendar,winter,winter
+study.calendar,hour,uur
+study.calendar,minute,minuut
+study.calendar,second,seconde
+study.calendar,noon,middag
+study.calendar,midnight,middernacht
+study.calendar,calendar,kalender
+study.calendar,day of the month,datum
+study.calendar,holiday,feestdag
+study.calendar,Ramadan,ramadan
+study.calendar,Eid,Eid
+world.geography,mountain,berg
+world.geography,hill,heuvel
+world.geography,valley,dal
+world.geography,river,rivier
+world.geography,lake,meer
+world.geography,sea,zee
+world.geography,ocean,oceaan
+world.geography,island,eiland
+world.geography,desert,woestijn
+world.geography,forest,bos
+world.geography,plain,vlakte
+world.geography,plateau,plateau
+world.geography,coast,kust
+world.geography,beach,strand
+world.geography,waterfall,waterval
+world.geography,volcano,vulkaan
+world.geography,cave,grot
+world.geography,map,kaart
+world.geography,continent,werelddeel
+world.geography,north,noorden
+world.geography,south,zuiden
+world.geography,east,oosten
+world.geography,west,westen
+world.geography,globe,wereldbol
+world.water_sea,wave,golf
+world.water_sea,tide,getij
+world.water_sea,salt water,zout water
+world.water_sea,fresh water,zoet water
+world.water_sea,spring,bron van water
+world.water_sea,well,put
+world.water_sea,pond,vijver
+world.water_sea,stream,beek
+world.water_sea,rain,regen
+world.water_sea,flood,overstroming
+world.water_sea,dam,dam
+world.water_sea,bay,baai
+world.water_sea,harbor,haven
+world.water_sea,boat,boot
+world.water_sea,ship,schip
+world.water_sea,sail,zeilen
+world.water_sea,anchor,anker
+world.water_sea,lighthouse,vuurtoren
+world.water_sea,shell,schelp
+world.water_sea,coral,koraal
+world.water_sea,sand,zand
+world.water_sea,deep,diep
+world.water_sea,shallow,ondiep
+world.water_sea,drop,druppel
+world.countries,country,land
+world.countries,capital,hoofdstad
+world.countries,flag,vlag
+world.countries,border,grens
+world.countries,citizen,burger
+world.countries,nationality,nationaliteit
+world.countries,Saudi Arabia,Saoedi-Arabië
+world.countries,Egypt,Egypte
+world.countries,Jordan,Jordanië
+world.countries,Syria,Syrië
+world.countries,Iraq,Irak
+world.countries,Turkey,Turkije
+world.countries,Iran,Iran
+world.countries,India,India
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Bangladesh
+world.countries,China,China
+world.countries,Japan,Japan
+world.countries,Indonesia,Indonesië
+world.countries,Malaysia,Maleisië
+world.countries,Russia,Rusland
+world.countries,Germany,Duitsland
+world.countries,France,Frankrijk
+world.countries,Spain,Spanje
+world.countries,Italy,Italië
+world.countries,United Kingdom,Verenigd Koninkrijk
+world.countries,United States,Verenigde Staten
+world.countries,Canada,Canada
+world.countries,Brazil,Brazilië
+world.countries,Nigeria,Nigeria
+world.countries,Morocco,Marokko
+world.countries,Australia,Australië
+world.plants_trees,tree,boom
+world.plants_trees,flower,bloem
+world.plants_trees,rose,roos
+world.plants_trees,grass,gras
+world.plants_trees,leaf,blad
+world.plants_trees,branch,tak
+world.plants_trees,root,wortel
+world.plants_trees,seed,zaad
+world.plants_trees,trunk,stam
+world.plants_trees,bush,struik
+world.plants_trees,palm tree,palmboom
+world.plants_trees,olive tree,olijfboom
+world.plants_trees,oak,eik
+world.plants_trees,pine,den
+world.plants_trees,bamboo,bamboe
+world.plants_trees,cactus,cactus
+world.plants_trees,moss,mos
+world.plants_trees,petal,bloemblad
+world.plants_trees,fruit tree,fruitboom
+world.plants_trees,mango tree,mangoboom
+world.plants_trees,banana tree,bananenboom
+world.plants_trees,bloom,bloeien
+world.plants_trees,grow,groeien
+world.plants_trees,plant,plant
+world.farm,farm,boerderij
+world.farm,farmer,boer
+world.farm,field,akker
+world.farm,crop,oogst als gewas
+world.farm,harvest,oogsten
+world.farm,plow,ploegen
+world.farm,tractor,trekker
+world.farm,barn,schuur
+world.farm,irrigation,irrigatie
+world.farm,wheat,tarwe
+world.farm,rice,rijst
+world.farm,corn,maïs
+world.farm,barley,gerst
+world.farm,orchard,boomgaard
+world.farm,greenhouse,kas
+world.farm,fertilizer,mest
+world.farm,soil,grond
+world.farm,scarecrow,vogelverschrikker
+world.farm,well water,putwater
+world.farm,hay,hooi
+world.farm,sheep,schaap
+world.farm,cow,koe
+world.farm,goat,geit
+world.farm,chicken,hen
+world.space,sun,zon
+world.space,moon,maan
+world.space,star,ster
+world.space,planet,planeet
+world.space,earth,aarde
+world.space,Mars,Mars
+world.space,Jupiter,Jupiter
+world.space,Saturn,Saturnus
+world.space,galaxy,sterrenstelsel
+world.space,sky,hemel
+world.space,cloud,wolk
+world.space,comet,komeet
+world.space,rocket,raket
+world.space,astronaut,astronaut
+world.space,telescope,telescoop
+world.space,orbit,baan
+world.space,eclipse,verduistering
+world.space,universe,heelal
+world.space,satellite,satelliet
+world.space,space,ruimte
+world.space,light year,lichtjaar
+world.space,crescent moon,maansikkel
+world.space,full moon,volle maan
+world.space,night sky,nachtelijke hemel
+world.environment,nature,natuur
+world.environment,environment,milieu
+world.environment,pollution,vervuiling
+world.environment,recycling,recycling
+world.environment,waste,afval
+world.environment,climate,klimaat
+world.environment,energy saving,energiebesparing
+world.environment,solar energy,zonne-energie
+world.environment,wind energy,windenergie
+world.environment,clean air,schone lucht
+world.environment,drought,droogte
+world.environment,earthquake,aardbeving
+world.environment,storm,storm
+world.environment,protect,beschermen
+world.environment,save water,water besparen
+world.environment,plastic,plastic
+world.environment,trash can,vuilnisbak
+world.environment,reuse,hergebruiken
+world.environment,green,groen
+world.environment,wildlife,wilde dieren
+world.environment,natural resources,natuurlijke hulpbronnen
+world.environment,planet earth,planeet aarde
+world.environment,temperature rise,stijgende temperatuur
+world.environment,garbage,rommel
+world.buildings_places,house,huis
+world.buildings_places,apartment,appartement
+world.buildings_places,building,gebouw
+world.buildings_places,school,schoolgebouw
+world.buildings_places,hospital,ziekenhuis
+world.buildings_places,mosque,moskee
+world.buildings_places,library,bibliotheekgebouw
+world.buildings_places,bank,bank als instelling
+world.buildings_places,post office,postkantoor
+world.buildings_places,police station,politiebureau
+world.buildings_places,fire station,brandweerkazerne
+world.buildings_places,market place,marktplein
+world.buildings_places,park,park
+world.buildings_places,museum,museum
+world.buildings_places,stadium,stadion
+world.buildings_places,factory,fabriek
+world.buildings_places,bakery,bakkerswinkel
+world.buildings_places,pharmacy,apotheek
+world.buildings_places,university,universiteitscampus
+world.buildings_places,bridge,brug
+world.buildings_places,tower,toren
+world.buildings_places,castle,kasteel
+world.buildings_places,village,dorp
+world.buildings_places,city,stad
+world.buildings_places,street,straat
+world.vehicles,car,auto
+world.vehicles,bus,bus
+world.vehicles,train,trein
+world.vehicles,airplane,vliegtuig
+world.vehicles,bicycle,fiets met twee wielen
+world.vehicles,motorcycle,motorfiets
+world.vehicles,truck,vrachtwagen
+world.vehicles,taxi,taxi
+world.vehicles,tram,tram
+world.vehicles,metro,metro
+world.vehicles,helicopter,helikopter
+world.vehicles,ambulance car,ziekenwagen
+world.vehicles,tractor,landbouwtrekker
+world.vehicles,scooter,scooter
+world.vehicles,rickshaw,riksja
+world.vehicles,wheel,wiel
+world.vehicles,engine,motor
+world.vehicles,fuel,brandstof
+world.vehicles,tire,autoband
+world.vehicles,steering wheel,stuur
+world.vehicles,seat belt,veiligheidsgordel
+world.vehicles,brake,rem
+world.vehicles,horn,claxon
+world.vehicles,license plate,kentekenplaat
+world.airport,airport,luchthaven
+world.airport,flight,vlucht
+world.airport,ticket,kaartje
+world.airport,boarding pass,instapkaart
+world.airport,luggage,bagage
+world.airport,suitcase,koffer
+world.airport,passport control,paspoortcontrole
+world.airport,customs,douane
+world.airport,gate,uitgang naar het vliegtuig
+world.airport,runway,landingsbaan
+world.airport,pilot,piloot
+world.airport,passenger,passagier
+world.airport,departure,vertrek
+world.airport,arrival,aankomst
+world.airport,delay,vertraging
+world.airport,check-in,inchecken
+world.airport,window seat,stoel bij het raam
+world.airport,security check,veiligheidscontrole
+world.airport,visa,visum
+world.airport,baggage claim,bagageband
+world.airport,take off,opstijgen
+world.airport,land,landen
+world.airport,round trip,retourticket
+world.airport,terminal,terminal
+world.hotel_tourism,hotel,hotel
+world.hotel_tourism,room,kamer
+world.hotel_tourism,reception,receptie
+world.hotel_tourism,reservation,kamerreservering
+world.hotel_tourism,key card,sleutelkaart
+world.hotel_tourism,breakfast included,inclusief ontbijt
+world.hotel_tourism,tourist,toerist
+world.hotel_tourism,guide,gids
+world.hotel_tourism,tour,rondleiding
+world.hotel_tourism,souvenir,souvenir
+world.hotel_tourism,postcard,ansichtkaart
+world.hotel_tourism,sightseeing,bezienswaardigheden bekijken
+world.hotel_tourism,camera,fototoestel
+world.hotel_tourism,map,stadskaart
+world.hotel_tourism,vacation,vakantie
+world.hotel_tourism,check out,uitchecken
+world.hotel_tourism,room for one,eenpersoonskamer
+world.hotel_tourism,double room,tweepersoonskamer
+world.hotel_tourism,towel service,handdoekservice
+world.hotel_tourism,elevator,lift
+world.hotel_tourism,view,uitzicht
+world.hotel_tourism,ancient site,oude vindplaats
+world.hotel_tourism,travel bag,reistas
+world.sports_fitness,exercise,lichaamsbeweging
+world.sports_fitness,run,joggen
+world.sports_fitness,walk,wandeling
+world.sports_fitness,stretch,rekken
+world.sports_fitness,push-up,opdrukken
+world.sports_fitness,sit-up,buikspieroefening
+world.sports_fitness,yoga,yoga
+world.sports_fitness,gym,sportschool
+world.sports_fitness,coach,trainer
+world.sports_fitness,team sport,teamsport
+world.sports_fitness,match,wedstrijd
+world.sports_fitness,goal,doelpunt
+world.sports_fitness,referee,scheidsrechter
+world.sports_fitness,winner,winnaar
+world.sports_fitness,loser,verliezer
+world.sports_fitness,medal,medaille
+world.sports_fitness,tennis,tennis
+world.sports_fitness,basketball,basketbal
+world.sports_fitness,volleyball,volleybal
+world.sports_fitness,wrestling,worstelen
+world.sports_fitness,archery,boogschieten
+world.sports_fitness,jogging,een rustig looprondje
+world.sports_fitness,sweat,zweet
+world.sports_fitness,warm up,opwarmen voor sport
+world.sports_fitness,fit,fit
+world.professions,doctor,dokter
+world.professions,teacher,beroep van leraar
+world.professions,engineer,ingenieur
+world.professions,farmer,landbouwer
+world.professions,driver,chauffeur
+world.professions,pilot,vlieger
+world.professions,nurse,beroep van verpleegkundige
+world.professions,lawyer,advocaat
+world.professions,judge,rechter
+world.professions,police officer,politieagent
+world.professions,firefighter,brandweerman
+world.professions,baker,bakker
+world.professions,tailor,kleermaker
+world.professions,carpenter,timmerman
+world.professions,plumber,loodgieter
+world.professions,electrician,elektricien
+world.professions,mechanic,monteur
+world.professions,cook,kokkin
+world.professions,shopkeeper,winkelier
+world.professions,accountant,boekhouder
+world.professions,programmer,programmeur
+world.professions,writer,schrijver
+world.professions,artist,kunstenaar
+world.professions,scientist,wetenschapper
+world.professions,pharmacist,apotheker
+world.workplace_tools,computer desk,computertafel
+world.workplace_tools,stapler,nietmachine
+world.workplace_tools,scissors,schaar
+world.workplace_tools,ruler,liniaal
+world.workplace_tools,pencil,potlood
+world.workplace_tools,eraser,gum
+world.workplace_tools,marker,stift
+world.workplace_tools,notepad,notitieblok
+world.workplace_tools,calculator,rekenmachine
+world.workplace_tools,whiteboard,whiteboard
+world.workplace_tools,projector,beamer
+world.workplace_tools,photocopier,kopieermachine
+world.workplace_tools,paper clip,paperclip
+world.workplace_tools,helmet,veiligheidshelm
+world.workplace_tools,gloves,werkhandschoenen
+world.workplace_tools,safety glasses,veiligheidsbril
+world.workplace_tools,uniform,uniform
+world.workplace_tools,badge,naambordje
+world.workplace_tools,forklift,vorkheftruck
+world.workplace_tools,crane,hijskraan
+world.workplace_tools,bulldozer,bulldozer
+world.workplace_tools,wheelbarrow,kruiwagen
+world.workplace_tools,workbench,werkbank
+world.safety,danger,gevaar
+world.safety,safe,veilig
+world.safety,careful,voorzichtig zijn
+world.safety,fire,vuur
+world.safety,fire extinguisher,brandblusser
+world.safety,emergency exit,nooduitgang
+world.safety,help,help
+world.safety,police,politie
+world.safety,warning,waarschuwing
+world.safety,alarm,alarm
+world.safety,first aid kit,EHBO-trommel
+world.safety,seat belt safety,gordel om
+world.safety,helmet safety,helm op
+world.safety,crosswalk,zebrapad
+world.safety,traffic light,stoplicht
+world.safety,red light,rood licht
+world.safety,green light,groen licht
+world.safety,speed limit,maximumsnelheid
+world.safety,accident,ongeluk
+world.safety,lost,verdwaald
+world.safety,slippery,glad
+world.safety,do not touch,niet aanraken
+world.safety,no entry,verboden toegang
+world.safety,careful driving,rij voorzichtig
+world.directions,left,links
+world.directions,right,rechts
+world.directions,straight,rechtdoor
+world.directions,up,omhoog
+world.directions,down,omlaag
+world.directions,here,deze plek
+world.directions,there,die plek
+world.directions,far,ver
+world.directions,near,nabij
+world.directions,corner,hoek van de straat
+world.directions,intersection,kruispunt
+world.directions,turn left,sla linksaf
+world.directions,turn right,sla rechtsaf
+world.directions,go straight,ga rechtdoor
+world.directions,opposite,tegenover
+world.directions,beside,naast elkaar
+world.directions,middle,in het midden
+world.directions,where is,waar is
+world.directions,distance,afstand
+world.directions,address,ligging
+world.directions,road sign,verkeersbord
+world.directions,map reading,een kaart lezen
+world.directions,lost way,de weg kwijtraken
+world.directions,route,route
+world.shapes_sizes,round,rond
+world.shapes_sizes,square shape,vierkante vorm
+world.shapes_sizes,triangle shape,driehoekige vorm
+world.shapes_sizes,oval,ovaal
+world.shapes_sizes,star shape,stervorm
+world.shapes_sizes,straight line,rechte lijn
+world.shapes_sizes,curve,bocht
+world.shapes_sizes,big,groot
+world.shapes_sizes,small,klein
+world.shapes_sizes,huge,enorm
+world.shapes_sizes,tiny,piepklein
+world.shapes_sizes,wide,breed
+world.shapes_sizes,narrow,smal
+world.shapes_sizes,long,lang van vorm
+world.shapes_sizes,thick,dik
+world.shapes_sizes,thin layer,dunne laag
+world.shapes_sizes,flat,plat
+world.shapes_sizes,deep hole,diep gat
+world.shapes_sizes,pattern,patroon
+world.shapes_sizes,striped,gestreept
+world.shapes_sizes,dotted,gestippeld
+world.shapes_sizes,size,grootte
+world.shapes_sizes,shape,vorm
+world.shapes_sizes,corner point,hoekpunt
+world.materials,wood,hout
+world.materials,metal,metaal
+world.materials,iron metal,ijzer
+world.materials,steel,staal
+world.materials,gold,goud
+world.materials,silver,zilver
+world.materials,copper,koper
+world.materials,aluminum,aluminium
+world.materials,glass material,glas als materiaal
+world.materials,plastic material,plastic als materiaal
+world.materials,rubber,rubber
+world.materials,leather,leer
+world.materials,cotton fabric,katoen
+world.materials,wool,wol
+world.materials,silk,zijde
+world.materials,paper material,papier als materiaal
+world.materials,cardboard,karton
+world.materials,stone,steen
+world.materials,brick,baksteen
+world.materials,cement,cement
+world.materials,clay,klei
+world.materials,concrete,beton
+world.materials,marble,marmer
+world.materials,ceramic,keramiek
+world.wild_animals,lion,leeuw
+world.wild_animals,tiger,tijger
+world.wild_animals,elephant,olifant
+world.wild_animals,bear,beer
+world.wild_animals,wolf,wolf
+world.wild_animals,fox,vos
+world.wild_animals,deer,hert
+world.wild_animals,monkey,aap
+world.wild_animals,giraffe,giraf
+world.wild_animals,zebra,zebra
+world.wild_animals,camel,kameel
+world.wild_animals,leopard,luipaard
+world.wild_animals,rhinoceros,neushoorn
+world.wild_animals,hippopotamus,nijlpaard
+world.wild_animals,crocodile,krokodil
+world.wild_animals,snake,slang
+world.wild_animals,turtle,schildpad
+world.wild_animals,rabbit,konijn
+world.wild_animals,squirrel,eekhoorn
+world.wild_animals,jackal,jakhals
+world.wild_animals,kangaroo,kangoeroe
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,gazelle
+world.farm_pets,cat,kat
+world.farm_pets,dog,hond
+world.farm_pets,horse,paard
+world.farm_pets,donkey,ezel
+world.farm_pets,cow farm,melkkoe
+world.farm_pets,buffalo,waterbuffel
+world.farm_pets,goat farm,boerderijgeit
+world.farm_pets,sheep farm,boerderijschaap
+world.farm_pets,rooster,haan
+world.farm_pets,duck,eend
+world.farm_pets,goose,gans
+world.farm_pets,pigeon,duif
+world.farm_pets,parrot,papegaai
+world.farm_pets,fish pet,huisdiervis
+world.farm_pets,hamster,hamster
+world.farm_pets,kitten,kitten
+world.farm_pets,puppy,puppy
+world.farm_pets,calf,kalf
+world.farm_pets,lamb animal,lammetje
+world.farm_pets,pet food,huisdiervoer
+world.farm_pets,pet,huisdier
+world.farm_pets,cage,kooi
+world.farm_pets,leash,riem
+world.birds_insects,bird,vogel
+world.birds_insects,eagle,arend
+world.birds_insects,owl,uil
+world.birds_insects,sparrow,mus
+world.birds_insects,crow,kraai
+world.birds_insects,falcon,valk
+world.birds_insects,peacock,pauw
+world.birds_insects,swan,zwaan
+world.birds_insects,ostrich,struisvogel
+world.birds_insects,penguin,pinguïn
+world.birds_insects,bee,bij
+world.birds_insects,butterfly,vlinder
+world.birds_insects,ant,mier
+world.birds_insects,fly,vlieg
+world.birds_insects,mosquito,mug
+world.birds_insects,spider,spin
+world.birds_insects,beetle,kever
+world.birds_insects,grasshopper,sprinkhaan
+world.birds_insects,dragonfly,libel
+world.birds_insects,ladybug,lieveheersbeestje
+world.birds_insects,wing,vleugel
+world.birds_insects,nest,nest
+world.birds_insects,feather,veer
+world.birds_insects,beehive,bijenkorf
+world.sea_life,fish,vissoort
+world.sea_life,whale,walvis
+world.sea_life,dolphin,dolfijn
+world.sea_life,shark,haai
+world.sea_life,octopus,octopus
+world.sea_life,jellyfish,kwal
+world.sea_life,starfish,zeester
+world.sea_life,seahorse,zeepaardje
+world.sea_life,crab animal,zeekrab
+world.sea_life,lobster,kreeft
+world.sea_life,seal,zeehond
+world.sea_life,turtle sea,zeeschildpad
+world.sea_life,clam,mossel
+world.sea_life,seaweed,zeewier
+world.sea_life,fin,vin
+world.sea_life,scales,schubben
+world.sea_life,gills,kieuwen
+world.sea_life,school of fish,school vissen
+life.body_health,skin,huid
+life.body_health,lip,lip
+life.body_health,forehead,voorhoofd
+life.body_health,eyebrow,wenkbrauw
+life.body_health,eyelash,wimper
+life.body_health,palm,handpalm
+life.body_health,fist,vuist
+life.body_health,thumb,duim
+life.body_health,nail,nagel
+life.body_health,wrist,pols
+life.body_health,ankle,enkel
+life.body_health,toe,teen
+life.body_health,waist,taille
+life.body_health,throat,keel
+life.body_health,lung,long
+life.body_health,kidney,nier
+life.body_health,spine,wervelkolom
+life.body_health,vein,ader
+life.body_health,tear,traan
+life.body_health,voice,stem
+life.relationships,man,man
+life.relationships,woman,vrouw
+life.relationships,boy,jongen
+life.relationships,girl,meisje
+life.relationships,baby,baby
+life.relationships,child,kind
+life.relationships,adult,volwassene
+life.relationships,elder,bejaarde
+life.relationships,people,mensen
+life.relationships,person,persoon
+life.relationships,family,gezin
+life.relationships,parents,ouders
+life.relationships,brother-in-law,zwager
+life.relationships,orphan,wees
+life.relationships,widow,weduwe
+life.relationships,leader,leider
+life.relationships,member,lid
+life.relationships,group,groep
+life.relationships,crowd,menigte
+life.relationships,pair of friends,twee vrienden
+study.verbs_daily,give,geven
+study.verbs_daily,take,nemen
+study.verbs_daily,make,maken
+study.verbs_daily,say,zeggen
+study.verbs_daily,tell,vertellen
+study.verbs_daily,sit,zitten
+study.verbs_daily,stand,staan
+study.verbs_daily,live,wonen
+study.verbs_daily,find,vinden
+study.verbs_daily,lose,verliezen
+study.verbs_daily,keep,bewaren
+study.verbs_daily,bring,meebrengen
+study.verbs_daily,show,laten zien
+study.verbs_daily,call,roepen
+study.verbs_daily,try,proberen
+study.verbs_daily,use,gebruiken
+study.verbs_daily,change,veranderen
+study.verbs_daily,build,bouwen
+study.verbs_daily,break,breken
+study.verbs_daily,fix,repareren
+study.verbs_daily,cut,knippen
+study.verbs_daily,wash,wassen
+study.verbs_daily,cook meal,een maaltijd koken
+study.verbs_daily,eat,eten
+study.verbs_daily,drink,drinken
+study.verbs_daily,sleep,slapen
+study.verbs_daily,wake up,wakker worden
+study.verbs_daily,wear,dragen van kleding
+study.verbs_daily,open,openen
+study.verbs_daily,close,sluiten
+study.verbs_daily,buy,inkopen doen
+study.verbs_daily,pay for,afrekenen
+study.verbs_daily,meet,ontmoeten
+study.verbs_daily,visit,op bezoek gaan
+study.verbs_daily,invite,uitnodigen
+study.verbs_daily,thank,bedanken
+study.verbs_daily,love,houden van
+study.verbs_daily,smile,glimlachen
+study.verbs_daily,cry,huilen
+study.verbs_daily,shout,schreeuwen
+study.verbs_daily,whisper,fluisteren
+study.verbs_daily,teach,lesgeven
+study.verbs_daily,count,tellen
+study.verbs_daily,draw,tekening maken
+study.verbs_daily,sweep,vegen
+study.verbs_daily,pray,bidden
+study.verbs_daily,rest,uitrusten
+study.verbs_daily,born,geboren worden
+study.verbs_daily,grow up,opgroeien
+study.verbs_daily,die,sterven
+life.produce,grape,druif
+life.produce,apple,appel
+life.produce,banana,banaan
+life.produce,mango,mango
+life.produce,watermelon,watermeloen
+life.produce,melon,meloen
+life.produce,pear,peer
+life.produce,peach,perzik
+life.produce,plum,pruim
+life.produce,fig,vijg
+life.produce,pomegranate,granaatappel
+life.produce,strawberry,aardbei
+life.produce,guava,guave
+life.produce,papaya,papaja
+life.produce,tomato,tomaat
+life.produce,potato,aardappel
+life.produce,eggplant,aubergine
+life.produce,cauliflower,bloemkool
+life.produce,cabbage,kool
+life.produce,peas,erwten
+life.produce,beans,bonen
+life.produce,okra,okra
+life.produce,radish,radijs
+life.produce,beetroot,rode biet
+life.produce,pumpkin,pompoen
+life.produce,lettuce,sla
+life.produce,coriander,koriander
+life.produce,parsley,peterselie
+life.produce,mint,munt
+life.produce,green chili,groene peper
+life.spices_grains,oil,olie
+life.spices_grains,salt,zout
+life.spices_grains,black pepper,zwarte peper
+life.spices_grains,cumin,komijn
+life.spices_grains,turmeric,kurkuma
+life.spices_grains,cinnamon,kaneel
+life.spices_grains,cardamom,kardemom
+life.spices_grains,clove,kruidnagel
+life.spices_grains,vinegar,azijn
+life.spices_grains,lentils,linzen
+life.spices_grains,chickpeas,kikkererwten
+life.spices_grains,oats,havermout
+life.spices_grains,semolina,griesmeel
+life.spices_grains,yeast,gist
+life.spices_grains,baking powder,bakpoeder
+life.spices_grains,sesame,sesam
+life.spices_grains,saffron spice,saffraan
+life.spices_grains,ginger root,gember
+life.spices_grains,garlic clove,teentje knoflook
+life.spices_grains,cooking oil,bakolie
+life.clothing,shirt,overhemd
+life.clothing,trousers,broek
+life.clothing,dress,jurk
+life.clothing,skirt,rok
+life.clothing,coat,jas
+life.clothing,sweater,trui
+life.clothing,belt,riem om de broek
+life.clothing,socks,sokken
+life.clothing,shoes,schoenen
+life.clothing,sandals,sandalen
+life.clothing,boots,laarzen
+life.clothing,pocket,zak
+life.clothing,button,knoop
+life.clothing,zipper,rits
+life.clothing,sleeve,mouw
+life.clothing,collar,kraag
+life.clothing,pajamas,pyjama
+life.clothing,traditional dress,traditionele kleding
+life.clothing,headscarf,hoofddoek
+life.clothing,turban,tulband
+life.clothing,cap,pet
+life.clothing,raincoat,regenjas
+life.clothing,gloves clothing,winterhandschoenen
+life.clothing,umbrella,paraplu
+life.clothing,uniform clothing,werkuniform
+home.furniture,sofa bed,slaapbank
+home.furniture,bunk bed,stapelbed
+home.furniture,dressing table,kaptafel
+home.furniture,wall shelf,wandplank
+home.furniture,office chair,bureaustoel
+home.furniture,folding chair,klapstoel
+home.furniture,chest,kist
+home.furniture,screen divider,kamerscherm
+home.house_rooms,dining room,eetkamer
+home.house_rooms,children's room,kinderkamer
+home.house_rooms,prayer room,gebedsruimte
+home.house_rooms,terrace,dakterras
+home.house_rooms,porch,veranda
+home.house_rooms,courtyard,voortuin
+home.house_rooms,pantry,provisiekast
+home.house_rooms,stairs,treden
+home.house_rooms,chimney,schoorsteen
+home.house_rooms,fence,hek
+home.tools_repair,paint,verf
+home.tools_repair,paint roller,verfroller
+home.tools_repair,wire,elektriciteitsdraad
+home.tools_repair,pipe,buis
+home.tools_repair,tap,kraan
+home.tools_repair,leak,lek
+home.tools_repair,crack,scheur
+home.tools_repair,hole,gat
+home.tools_repair,tool,hulpmiddel
+home.tools_repair,measure,opmeten
+home.tools_repair,tighten,aanspannen
+home.tools_repair,loosen,losdraaien
+home.tools_repair,paint wall,de muur verven
+home.electronics,earphones,oordopjes
+home.electronics,microphone,microfoon
+home.electronics,webcam,webcam
+home.electronics,hard drive,harde schijf
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,aanraakscherm
+home.electronics,fan,ventilator
+home.electronics,air conditioner,airconditioning
+home.electronics,heater,verwarming
+home.electronics,refrigerator,koelkast
+home.electronics,microwave,magnetron
+home.electronics,vacuum cleaner,stofzuiger
+home.electronics,water heater,boiler
+home.electronics,electric kettle,elektrische waterkoker
+home.electronics,remote battery,batterij van de afstandsbediening
+home.electronics,power cut,stroomuitval
+home.electronics,turn on,aanzetten
+home.electronics,turn off,uitzetten
+home.electronics,charge,opladen
+home.electronics,plug in,de stekker insteken
+life.drinks,cup of tea,een kopje thee
+life.drinks,cup of water,een glas water
+life.drinks,glass,drinkglas
+life.drinks,bottle,fles
+life.drinks,jug,kan
+life.drinks,straw,rietje
+life.drinks,sugar in tea,suiker in de thee
+life.drinks,black tea,zwarte thee
+life.drinks,spiced tea,kruidenthee met melk
+life.drinks,sweet drink,zoet drankje
+life.drinks,sip,slokje
+life.drinks,quench thirst,de dorst lessen
+life.drinks,pour water,water inschenken
+life.drinks,boiled water,gekookt water
+life.dairy_bakery,paneer,paneer
+life.dairy_bakery,naan,naan
+life.dairy_bakery,roti,roti
+life.dairy_bakery,paratha,paratha
+life.dairy_bakery,sandwich,sandwich
+life.dairy_bakery,pizza,pizza
+life.dairy_bakery,cereal,ontbijtgranen
+life.dairy_bakery,omelette,omelet
+life.dairy_bakery,boiled egg,gekookt ei
+life.dairy_bakery,fried egg,gebakken ei
+life.dairy_bakery,whipped cream,slagroom
+life.dairy_bakery,loaf,brood als geheel
+life.dairy_bakery,crumb,kruimel
+life.dairy_bakery,crust,korst
+life.meat_fish,rice and chicken,rijst met kip
+life.meat_fish,fish curry,viscurry
+life.meat_fish,chicken breast,kipfilet
+life.meat_fish,goat meat,geitenstoofpot
+life.meat_fish,sausage,worst
+life.meat_fish,fresh meat,vers vlees
+life.meat_fish,fishing net,visnet
+life.meat_fish,fishbone,graat
+life.meat_fish,egg,kippenei
+life.restaurant,waitress,serveerster
+life.restaurant,buffet,buffet
+life.restaurant,fast food,fastfood
+life.restaurant,café,café
+life.restaurant,canteen,kantine
+life.restaurant,sweet dish,zoet gerecht
+life.restaurant,spicy food,pittig eten
+life.restaurant,not spicy,niet pittig eten
+life.restaurant,water please,water graag
+life.restaurant,the bill please,mag ik de rekening
+life.restaurant,enjoy your meal,eet smakelijk
+life.restaurant,I am vegetarian,ik ben vegetariër
+life.restaurant,salt shaker,zoutvaatje
+life.restaurant,tray,dienblad
+life.personal_care,shaving,scheren
+life.personal_care,brushing teeth,tandenpoetsen
+life.personal_care,washing hair,haren wassen
+life.personal_care,trimming nails,nagels knippen
+life.personal_care,combing hair,haren kammen
+life.personal_care,ablution,wassing voor het gebed
+life.personal_care,bathroom mirror,klein spiegeltje
+life.personal_care,bath towel,badhanddoek
+life.personal_care,hair dryer,föhn
+life.personal_care,cream,crème
+life.personal_care,henna,henna
+life.personal_care,kohl,kohl
+life.personal_care,oil massage,oliemassage
+life.medical,sick,ziek
+life.medical,sore throat,keelpijn
+life.medical,runny nose,loopneus
+life.medical,sneeze,niezen
+life.medical,dizzy,duizelig
+life.medical,vomit,overgeven
+life.medical,diarrhea,diarree
+life.medical,rash,uitslag
+life.medical,swelling,zwelling
+life.medical,X-ray,röntgenfoto
+life.medical,vaccination,vaccinatie
+life.medical,eye drops,oogdruppels
+life.medical,cough syrup,hoestsiroop
+life.medical,painkiller,pijnstiller
+life.medical,ointment,zalf
+life.medical,wheelchair,rolstoel
+life.medical,crutches,krukken
+life.medical,health,gezondheid
+life.medical,rest,pauze
+life.shopping,bargain,afdingen
+life.shopping,sale,uitverkoop
+life.shopping,brand,merk
+life.shopping,label,etiket
+life.shopping,fresh,gloednieuw
+life.shopping,packet,pakje
+life.shopping,weigh,wegen
+life.shopping,scale shop,winkelweegschaal
+life.shopping,try on,passen van kleding
+life.shopping,fitting room,paskamer
+life.shopping,return,terugbrengen
+life.shopping,refund,terugbetaling
+life.shopping,online shopping,online winkelen
+life.shopping,delivery,bezorging
+life.shopping,order online,online bestellen
+life.shopping,shopping mall,winkelcentrum
+life.shopping,grocery store,levensmiddelenwinkel
+life.hobbies,reading books,boeken lezen
+life.hobbies,painting pictures,schilderijen maken
+life.hobbies,taking photos,foto's maken
+life.hobbies,growing plants,planten kweken
+life.hobbies,bird watching,vogels kijken
+life.hobbies,walking in the park,wandelen in het park
+life.hobbies,board game,bordspel
+life.hobbies,carrom,carrom
+life.hobbies,ludo,ludo
+life.hobbies,jigsaw,legpuzzel
+life.hobbies,embroidery,borduurwerk
+life.hobbies,pottery,pottenbakken
+life.hobbies,woodwork,houtbewerking
+life.hobbies,storytelling,verhalen vertellen
+life.hobbies,learning languages,talen leren
+life.hobbies,memorizing,woorden stampen
+life.hobbies,exploring,ontdekken
