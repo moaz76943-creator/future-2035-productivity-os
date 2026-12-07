@@ -1,0 +1,1812 @@
+branch,en,ta
+home.furniture,chair,நாற்காலி
+home.furniture,table,மேசை
+home.furniture,sofa,சோபா
+home.furniture,bed,படுக்கை
+home.furniture,wardrobe,அலமாரி
+home.furniture,bookshelf,புத்தக அலமாரி
+home.furniture,desk,எழுதும் மேசை
+home.furniture,drawer,இழுப்பறை
+home.furniture,stool,முக்காலி
+home.furniture,armchair,கைநாற்காலி
+home.furniture,cabinet,பீரோ
+home.furniture,shelf,அடுக்கு
+home.furniture,dining table,சாப்பாட்டு மேசை
+home.furniture,coffee table,நடுமேசை
+home.furniture,mirror,கண்ணாடி
+home.furniture,carpet,தரைவிரிப்பு
+home.furniture,curtain,திரைச்சீலை
+home.furniture,cushion,திண்டு
+home.furniture,bench,நீள இருக்கை
+home.furniture,cupboard,சமையலறை அலமாரி
+home.furniture,crib,தொட்டில்
+home.furniture,hanger,துணி மாட்டி
+home.furniture,shoe rack,காலணி அடுக்கு
+home.furniture,nightstand,படுக்கை மேசை
+home.house_rooms,living room,வரவேற்பறை
+home.house_rooms,bedroom,படுக்கையறை
+home.house_rooms,kitchen,சமையலறை
+home.house_rooms,bathroom,குளியலறை
+home.house_rooms,toilet,கழிப்பறை
+home.house_rooms,hall,கூடம்
+home.house_rooms,balcony,பால்கனி
+home.house_rooms,garage,வாகனக் கொட்டகை
+home.house_rooms,attic,மாடியறை
+home.house_rooms,basement,அடித்தளம்
+home.house_rooms,roof,கூரை
+home.house_rooms,corridor,நடைபாதை
+home.house_rooms,staircase,படிக்கட்டு
+home.house_rooms,yard,முற்றம்
+home.house_rooms,garden,தோட்டம்
+home.house_rooms,guest room,விருந்தினர் அறை
+home.house_rooms,study room,படிப்பறை
+home.house_rooms,storeroom,சேமிப்பறை
+home.house_rooms,laundry room,துவைக்கும் அறை
+home.house_rooms,entrance,நுழைவாயில்
+home.house_rooms,ceiling,உட்கூரை
+home.house_rooms,floor,தரை
+home.house_rooms,wall,சுவர்
+home.house_rooms,window sill,ஜன்னல் விளிம்பு
+home.tools_repair,hammer,சுத்தி
+home.tools_repair,screwdriver,திருப்புளி
+home.tools_repair,wrench,திருகுசாவி
+home.tools_repair,pliers,இடுக்கி
+home.tools_repair,saw,வாள்
+home.tools_repair,drill,துளைப்பான்
+home.tools_repair,nail,ஆணி
+home.tools_repair,screw,திருகாணி
+home.tools_repair,bolt,போல்ட்
+home.tools_repair,nut,நட்டு
+home.tools_repair,ladder,ஏணி
+home.tools_repair,toolbox,கருவிப் பெட்டி
+home.tools_repair,tape measure,அளவு நாடா
+home.tools_repair,glue,பசை
+home.tools_repair,paintbrush,வண்ணத் தூரிகை
+home.tools_repair,sandpaper,சொரசொரப்புத் தாள்
+home.tools_repair,spirit level,மட்டம் பார்க்கும் கருவி
+home.tools_repair,flashlight,டார்ச் விளக்கு
+home.tools_repair,extension cord,நீட்டிப்பு வடம்
+home.tools_repair,spanner,ஸ்பேனர்
+home.tools_repair,chisel,உளி
+home.tools_repair,shovel,மண்வெட்டி
+home.tools_repair,rope,கயிறு
+home.tools_repair,repair,பழுதுபார்ப்பு
+home.electronics,television,தொலைக்காட்சி
+home.electronics,remote control,ரிமோட்
+home.electronics,computer,கணினி
+home.electronics,laptop,மடிக்கணினி
+home.electronics,tablet,டேப்லெட்
+home.electronics,mobile phone,கைப்பேசி
+home.electronics,charger,சார்ஜர்
+home.electronics,battery,மின்கலம்
+home.electronics,headset,ஹெட்செட்
+home.electronics,keyboard,விசைப்பலகை
+home.electronics,computer mouse,மவுஸ்
+home.electronics,monitor,திரைக்காட்சி
+home.electronics,printer,அச்சுப்பொறி
+home.electronics,camera,புகைப்படக் கருவி
+home.electronics,router,ரவுட்டர்
+home.electronics,cable,வடம்
+home.electronics,plug,மின்செருகி
+home.electronics,socket,மின்சாக்கெட்
+home.electronics,switch,மின்விசை
+home.electronics,power bank,பவர் பேங்க்
+home.electronics,speaker,ஒலிபெருக்கி
+home.electronics,display,காட்சித்திரை
+home.electronics,flash drive,பென் டிரைவ்
+home.electronics,smart watch,ஸ்மார்ட் கடிகாரம்
+home.bedding_laundry,pillow,தலையணை
+home.bedding_laundry,blanket,போர்வை
+home.bedding_laundry,bed sheet,படுக்கை விரிப்பு
+home.bedding_laundry,mattress,மெத்தை
+home.bedding_laundry,quilt,குளிர்காலப் போர்வை
+home.bedding_laundry,pillowcase,தலையணை உறை துணி
+home.bedding_laundry,duvet,மெல்லிய போர்வை
+home.bedding_laundry,detergent,சலவைத் தூள்
+home.bedding_laundry,washing machine,துணி துவைக்கும் இயந்திரம்
+home.bedding_laundry,clothesline,துணி உலர்த்தும் கயிறு
+home.bedding_laundry,clothes peg,துணிக் கிளிப்
+home.bedding_laundry,iron,இஸ்திரிப் பெட்டி
+home.bedding_laundry,ironing board,இஸ்திரி மேசை
+home.bedding_laundry,laundry basket,அழுக்குத் துணிக் கூடை
+home.bedding_laundry,fabric softener,துணி மென்மையாக்கி
+home.bedding_laundry,stain,கறை
+home.bedding_laundry,dryer,துணி உலர்த்தி
+home.bedding_laundry,folded clothes,மடித்த துணிகள்
+home.bedding_laundry,bed cover,படுக்கை மேலுறை
+home.bedding_laundry,prayer mat,தொழுகை விரிப்பு
+home.cooking_tools,pot,பாத்திரம்
+home.cooking_tools,pan,வாணலி
+home.cooking_tools,frying pan,பொரிக்கும் சட்டி
+home.cooking_tools,kettle,தேநீர்க் கெண்டி
+home.cooking_tools,ladle,அகப்பை
+home.cooking_tools,spatula,சட்டுவம்
+home.cooking_tools,whisk,கலக்கும் கருவி
+home.cooking_tools,grater,துருவி
+home.cooking_tools,colander,வடிகட்டி
+home.cooking_tools,cutting board,நறுக்கும் பலகை
+home.cooking_tools,rolling pin,உருட்டுக்கட்டை
+home.cooking_tools,measuring cup,அளவுக் கோப்பை
+home.cooking_tools,pressure cooker,பிரஷர் குக்கர்
+home.cooking_tools,teapot,தேநீர்ப் பாத்திரம்
+home.cooking_tools,tongs,இடுக்கிக் கருவி
+home.cooking_tools,peeler,தோல் சீவி
+home.cooking_tools,baking tray,பேக்கிங் தட்டு
+home.cooking_tools,lid,மூடி
+home.cooking_tools,mortar and pestle,அம்மி
+home.cooking_tools,oven mitt,அடுப்புக் கையுறை
+home.cooking_tools,blender,மிக்ஸி
+home.cooking_tools,strainer,சல்லடை
+home.cooking_tools,apron,சமையல் மேலாடை
+home.doors_windows,door,கதவு
+home.doors_windows,window,ஜன்னல்
+home.doors_windows,handle,கைப்பிடி
+home.doors_windows,lock,பூட்டு
+home.doors_windows,key,சாவி
+home.doors_windows,doorbell,அழைப்பு மணி
+home.doors_windows,hinge,கீல்
+home.doors_windows,gate,நுழைவு வாசல்
+home.doors_windows,glass,கண்ணாடிப் பலகை
+home.doors_windows,curtain rod,திரைச்சீலைக் கம்பி
+home.doors_windows,shutter,மூடு சட்டம்
+home.doors_windows,doorway,வாசற்படி
+home.doors_windows,frame,சட்டகம்
+home.doors_windows,screen door,வலைக் கதவு
+home.doors_windows,blinds,சாளரத் திரை
+home.doors_windows,peephole,கதவுக் கண்
+home.doors_windows,latch,தாழ்ப்பாள்
+home.doors_windows,knock,தட்டுதல்
+home.decor_light,lamp,விளக்கு
+home.decor_light,light bulb,மின்குமிழ்
+home.decor_light,chandelier,தொங்கு விளக்கு
+home.decor_light,candle,மெழுகுவர்த்தி
+home.decor_light,vase,பூ ஜாடி
+home.decor_light,picture frame,படச் சட்டம்
+home.decor_light,painting,ஓவியம்
+home.decor_light,wallpaper,சுவர் ஒட்டுத்தாள்
+home.decor_light,clock,சுவர்க் கடிகாரம்
+home.decor_light,rug,சிறு விரிப்பு
+home.decor_light,flower pot,பூந்தொட்டி
+home.decor_light,night light,இரவு விளக்கு
+home.decor_light,lantern,அரிக்கேன் விளக்கு
+home.decor_light,shade,விளக்கு மூடி
+home.decor_light,ornament,அலங்காரப் பொருள்
+home.decor_light,sunlight,வெயில்
+home.decor_light,shadow,நிழல்
+home.decor_light,bright,பிரகாசமான
+home.decor_light,dim,மங்கலான
+life.drinks,water,தண்ணீர்
+life.drinks,juice,சாறு
+life.drinks,tea,தேநீர்
+life.drinks,coffee,காபி
+life.drinks,milk,பால்
+life.drinks,lemonade,எலுமிச்சைச் சாறு
+life.drinks,orange juice,ஆரஞ்சுச் சாறு
+life.drinks,apple juice,ஆப்பிள் சாறு
+life.drinks,mineral water,கனிம நீர்
+life.drinks,sparkling water,சோடா
+life.drinks,soda,குளிர்பானம்
+life.drinks,smoothie,ஸ்மூத்தி
+life.drinks,milkshake,மில்க் ஷேக்
+life.drinks,green tea,பச்சைத் தேநீர்
+life.drinks,mint tea,புதினாத் தேநீர்
+life.drinks,hot chocolate,சூடான சாக்லேட்
+life.drinks,buttermilk,மோர்
+life.drinks,yogurt drink,தயிர்ப் பானம்
+life.drinks,coconut water,இளநீர்
+life.drinks,pomegranate juice,மாதுளைச் சாறு
+life.drinks,carrot juice,கேரட் சாறு
+life.drinks,ice,பனிக்கட்டி
+life.drinks,cold drink,குளிர்ந்த பானம்
+life.drinks,hot drink,சூடான பானம்
+life.drinks,thirsty,தாகம்
+life.dairy_bakery,bread,ரொட்டி
+life.dairy_bakery,butter,வெண்ணெய்
+life.dairy_bakery,cheese,பாலாடைக்கட்டி
+life.dairy_bakery,yogurt,தயிர்
+life.dairy_bakery,cream,ஆடை
+life.dairy_bakery,cake,கேக்
+life.dairy_bakery,biscuit,பிஸ்கட்
+life.dairy_bakery,toast,வறுத்த ரொட்டி
+life.dairy_bakery,bun,பன்
+life.dairy_bakery,croissant,குரோசான்
+life.dairy_bakery,flour,மாவு
+life.dairy_bakery,dough,பிசைந்த மாவு
+life.dairy_bakery,bakery,பேக்கரி
+life.dairy_bakery,pie,பை
+life.dairy_bakery,muffin,மஃபின்
+life.dairy_bakery,baguette,பாகெட்
+life.dairy_bakery,flatbread,தட்டையான ரொட்டி
+life.dairy_bakery,fresh cheese,புதிய பாலாடை
+life.dairy_bakery,ghee,நெய்
+life.dairy_bakery,cream cheese,கிரீம் சீஸ்
+life.dairy_bakery,sliced bread,வெட்டிய ரொட்டி
+life.dairy_bakery,whole wheat bread,கோதுமை ரொட்டி
+life.dairy_bakery,egg,முட்டை
+life.dairy_bakery,baked,சுட்ட
+life.meat_fish,chicken,கோழி
+life.meat_fish,beef,மாட்டிறைச்சி
+life.meat_fish,lamb,ஆட்டுக்குட்டி இறைச்சி
+life.meat_fish,mutton,ஆட்டிறைச்சி
+life.meat_fish,fish,மீன்
+life.meat_fish,shrimp,இறால்
+life.meat_fish,tuna,சூரை மீன்
+life.meat_fish,salmon,சால்மன்
+life.meat_fish,minced meat,கொத்துக்கறி
+life.meat_fish,meatball,இறைச்சி உருண்டை
+life.meat_fish,kebab,கபாப்
+life.meat_fish,grilled chicken,சுட்ட கோழி
+life.meat_fish,roast,வறுத்த இறைச்சி
+life.meat_fish,steak,ஸ்டீக்
+life.meat_fish,liver,ஈரல்
+life.meat_fish,turkey,வான்கோழி
+life.meat_fish,sardine,மத்தி மீன்
+life.meat_fish,crab,நண்டு
+life.meat_fish,fish fillet,மீன் துண்டு
+life.meat_fish,bone broth,எலும்புச் சூப்
+life.meat_fish,halal meat,ஹலால் இறைச்சி
+life.meat_fish,fresh fish,பச்சை மீன்
+life.meat_fish,frozen meat,உறைந்த இறைச்சி
+life.meat_fish,butcher,இறைச்சிக் கடைக்காரர்
+life.sweets_snacks,chocolate,சாக்லேட்
+life.sweets_snacks,candy,மிட்டாய்
+life.sweets_snacks,ice cream,ஐஸ்கிரீம்
+life.sweets_snacks,cookie,குக்கீ
+life.sweets_snacks,chips,சிப்ஸ்
+life.sweets_snacks,popcorn,பாப்கார்ன்
+life.sweets_snacks,nuts,கொட்டைகள்
+life.sweets_snacks,almond,பாதாம்
+life.sweets_snacks,peanut,வேர்க்கடலை
+life.sweets_snacks,cashew,முந்திரி
+life.sweets_snacks,raisin,உலர் திராட்சை
+life.sweets_snacks,dates,பேரீச்சம்பழம்
+life.sweets_snacks,honey,தேன்
+life.sweets_snacks,jam,ஜாம்
+life.sweets_snacks,pudding,புட்டிங்
+life.sweets_snacks,sweet,இனிப்பு
+life.sweets_snacks,baklava,பக்லாவா
+life.sweets_snacks,donut,டோநட்
+life.sweets_snacks,dried fruit,உலர் பழங்கள்
+life.sweets_snacks,granola,கிரானோலா
+life.sweets_snacks,pancake,அப்பம்
+life.sweets_snacks,snack,சிற்றுண்டி
+life.sweets_snacks,sugar,சர்க்கரை
+life.sweets_snacks,sweetness,இனிப்புச் சுவை
+life.sweets_snacks,dessert,இனிப்பு உணவு
+life.cooking_methods,boil,கொதிக்க வைத்தல்
+life.cooking_methods,fry,பொரித்தல்
+life.cooking_methods,bake,சுடுதல்
+life.cooking_methods,grill,வாட்டுதல்
+life.cooking_methods,steam,ஆவியில் வேகவைத்தல்
+life.cooking_methods,roast,வறுத்தல்
+life.cooking_methods,stir,கிளறுதல்
+life.cooking_methods,chop,நறுக்குதல்
+life.cooking_methods,slice,துண்டாக்குதல்
+life.cooking_methods,peel,தோல் உரித்தல்
+life.cooking_methods,mix,கலத்தல்
+life.cooking_methods,knead,பிசைதல்
+life.cooking_methods,pour,ஊற்றுதல்
+life.cooking_methods,season,தாளித்தல்
+life.cooking_methods,wash vegetables,காய்கறி கழுவுதல்
+life.cooking_methods,cook,சமைத்தல்
+life.cooking_methods,heat,சூடாக்குதல்
+life.cooking_methods,cool down,ஆறுதல்
+life.cooking_methods,taste,சுவைத்தல்
+life.cooking_methods,serve,பரிமாறுதல்
+life.cooking_methods,stew,மெதுவாக வேகவைத்தல்
+life.cooking_methods,sprinkle,தூவுதல்
+life.cooking_methods,cut into cubes,சதுரமாக வெட்டுதல்
+life.cooking_methods,cooked,சமைத்த
+life.restaurant,restaurant,உணவகம்
+life.restaurant,menu,உணவுப் பட்டியல்
+life.restaurant,waiter,பரிமாறுபவர்
+life.restaurant,bill,கட்டணச் சீட்டு
+life.restaurant,table for two,இருவருக்கான மேசை
+life.restaurant,order,கட்டளை
+life.restaurant,breakfast,காலை உணவு
+life.restaurant,lunch,மதிய உணவு
+life.restaurant,dinner,இரவு உணவு
+life.restaurant,starter,தொடக்க உணவு
+life.restaurant,main course,முக்கிய உணவு
+life.restaurant,tip,அன்பளிப்புப் பணம்
+life.restaurant,napkin,கைத்துண்டு
+life.restaurant,plate,தட்டு
+life.restaurant,fork,முள்கரண்டி
+life.restaurant,spoon,கரண்டி
+life.restaurant,knife,கத்தி
+life.restaurant,cup,கோப்பை
+life.restaurant,bowl,கிண்ணம்
+life.restaurant,reservation,முன்பதிவு
+life.restaurant,delicious,சுவையான
+life.restaurant,hungry,பசியுள்ள
+life.restaurant,full,வயிறு நிறைந்த
+life.restaurant,takeaway,எடுத்துச்செல்லும் உணவு
+life.restaurant,chef,சமையல்காரர்
+life.personal_care,soap,சோப்பு
+life.personal_care,shampoo,ஷாம்பு
+life.personal_care,toothbrush,பல் துலக்கி
+life.personal_care,toothpaste,பற்பசை
+life.personal_care,towel,துண்டு
+life.personal_care,comb,சீப்பு
+life.personal_care,razor,சவரக் கத்தி
+life.personal_care,perfume,வாசனைத் திரவியம்
+life.personal_care,lotion,லோஷன்
+life.personal_care,sunscreen,வெயில் தடுப்பு மருந்து
+life.personal_care,nail clipper,நகம் வெட்டி
+life.personal_care,tissue,டிஷ்யூ
+life.personal_care,deodorant,வியர்வை நீக்கி
+life.personal_care,hair oil,தலைமுடி எண்ணெய்
+life.personal_care,cotton,பஞ்சு
+life.personal_care,mouthwash,வாய் கொப்பளிக்கும் திரவம்
+life.personal_care,miswak,மிஸ்வாக்
+life.personal_care,face wash,முகம் கழுவும் திரவம்
+life.personal_care,hand wash,கை கழுவும் சோப்பு
+life.personal_care,bath,குளியல்
+life.personal_care,haircut,முடி வெட்டுதல்
+life.personal_care,beard,தாடி
+life.personal_care,clean hands,தூய்மையான கைகள்
+life.personal_care,hygiene,சுகாதாரம்
+life.personal_care,mirror,குளியலறைக் கண்ணாடி
+life.medical,medicine,மருந்து
+life.medical,tablet,மாத்திரை
+life.medical,syrup,மருந்துச் சிரப்
+life.medical,injection,ஊசி
+life.medical,bandage,கட்டு
+life.medical,thermometer,வெப்பமானி
+life.medical,fever,காய்ச்சல்
+life.medical,cough,இருமல்
+life.medical,cold,சளி
+life.medical,headache,தலைவலி
+life.medical,stomachache,வயிற்று வலி
+life.medical,toothache,பல் வலி
+life.medical,pain,வலி
+life.medical,wound,காயம்
+life.medical,first aid,முதலுதவி
+life.medical,ambulance,அவசர ஊர்தி
+life.medical,pharmacy,மருந்தகம்
+life.medical,nurse,செவிலியர்
+life.medical,dentist,பல் மருத்துவர்
+life.medical,patient,நோயாளி
+life.medical,prescription,மருந்துச் சீட்டு
+life.medical,surgery,அறுவை சிகிச்சை
+life.medical,recovery,குணமடைதல்
+life.medical,healthy,ஆரோக்கியமான
+life.personality,kind,அன்பான
+life.personality,honest,நேர்மையான
+life.personality,brave,துணிச்சலான
+life.personality,patient,பொறுமையான
+life.personality,polite,பணிவான
+life.personality,generous,தாராளமான
+life.personality,funny,நகைச்சுவையான
+life.personality,smart,புத்திசாலி
+life.personality,shy,கூச்ச சுபாவமுள்ள
+life.personality,lazy,சோம்பேறி
+life.personality,hardworking,கடின உழைப்பாளி
+life.personality,calm,அமைதியான
+life.personality,curious,ஆர்வமுள்ள
+life.personality,careful,எச்சரிக்கையான
+life.personality,creative,படைப்பாற்றல் மிக்க
+life.personality,modest,தன்னடக்கமான
+life.personality,trustworthy,நம்பிக்கைக்குரிய
+life.personality,friendly,நட்பான
+life.personality,determined,உறுதியான
+life.personality,grateful,நன்றியுள்ள
+life.personality,stubborn,பிடிவாதமான
+life.personality,responsible,பொறுப்புள்ள
+life.personality,selfish,சுயநலமான
+life.personality,cheerful,மகிழ்ச்சியான
+life.relationships,friend,நண்பர்
+life.relationships,neighbor,அண்டை வீட்டார்
+life.relationships,colleague,சக ஊழியர்
+life.relationships,classmate,வகுப்புத் தோழர்
+life.relationships,teacher,ஆசிரியர்
+life.relationships,guest,விருந்தாளி
+life.relationships,host,விருந்தளிப்பவர்
+life.relationships,relative,உறவினர்
+life.relationships,cousin,சித்தப்பா மகன்
+life.relationships,uncle,மாமா
+life.relationships,aunt,அத்தை
+life.relationships,grandfather,தாத்தா
+life.relationships,grandmother,பாட்டி
+life.relationships,nephew,மருமகன்
+life.relationships,niece,மருமகள்
+life.relationships,twin,இரட்டையர்
+life.relationships,husband,கணவர்
+life.relationships,wife,மனைவி
+life.relationships,in-laws,மாமனார் குடும்பம்
+life.relationships,stranger,அந்நியர்
+life.relationships,community,சமூகம்
+life.relationships,trust,நம்பிக்கை
+life.relationships,help,உதவி
+life.relationships,visit,சந்திப்பு
+life.relationships,promise,வாக்குறுதி
+life.shopping,shop,கடை
+life.shopping,market,சந்தை
+life.shopping,supermarket,பல்பொருள் அங்காடி
+life.shopping,price,விலை
+life.shopping,discount,தள்ளுபடி
+life.shopping,cash,ரொக்கம்
+life.shopping,credit card,கடன் அட்டை
+life.shopping,receipt,ரசீது
+life.shopping,basket,கூடை
+life.shopping,shopping cart,வண்டி
+life.shopping,cashier,கணக்கர்
+life.shopping,customer,வாடிக்கையாளர்
+life.shopping,seller,விற்பவர்
+life.shopping,buy,வாங்குதல்
+life.shopping,sell,விற்றல்
+life.shopping,pay,பணம் செலுத்துதல்
+life.shopping,change,மீதிப் பணம்
+life.shopping,expensive,விலையுயர்ந்த
+life.shopping,cheap,மலிவான
+life.shopping,size,அளவு
+life.shopping,fit,பொருந்துதல்
+life.shopping,bag,பை
+life.shopping,shopping list,வாங்கும் பட்டியல்
+life.shopping,open,திறந்த
+life.shopping,closed,மூடிய
+life.hobbies,reading,வாசிப்பு
+life.hobbies,drawing,வரைதல்
+life.hobbies,painting,ஓவியம் தீட்டுதல்
+life.hobbies,photography,புகைப்படக் கலை
+life.hobbies,gardening,தோட்டக்கலை
+life.hobbies,cooking,சமையல் கலை
+life.hobbies,fishing,மீன்பிடித்தல்
+life.hobbies,hiking,நடைப்பயணம்
+life.hobbies,cycling,மிதிவண்டிப் பயணம்
+life.hobbies,swimming,நீச்சல்
+life.hobbies,chess,சதுரங்கம்
+life.hobbies,puzzle,புதிர்
+life.hobbies,collecting,சேகரித்தல்
+life.hobbies,knitting,பின்னல்
+life.hobbies,sewing,தையல்
+life.hobbies,writing,எழுதுதல்
+life.hobbies,calligraphy,அழகெழுத்து
+life.hobbies,travel,பயணம்
+life.hobbies,camping,முகாமிடுதல்
+life.hobbies,football,கால்பந்து
+life.hobbies,cricket,கிரிக்கெட்
+life.hobbies,badminton,இறகுப்பந்து
+life.hobbies,volunteering,தன்னார்வப் பணி
+life.hobbies,learning,கற்றல்
+life.kids_play,toy,பொம்மை
+life.kids_play,ball,பந்து
+life.kids_play,doll,பொம்மைப் பெண்
+life.kids_play,puzzle piece,புதிர்த் துண்டு
+life.kids_play,building blocks,கட்டுமானக் கட்டைகள்
+life.kids_play,slide,சறுக்கு மரம்
+life.kids_play,swing,ஊஞ்சல்
+life.kids_play,playground,விளையாட்டு மைதானம்
+life.kids_play,kite,பட்டம்
+life.kids_play,balloon,பலூன்
+life.kids_play,crayon,வண்ணக் குச்சி
+life.kids_play,coloring book,வண்ணம் தீட்டும் புத்தகம்
+life.kids_play,story,கதை
+life.kids_play,hide and seek,கண்ணாமூச்சி
+life.kids_play,jump rope,கயிறு தாண்டுதல்
+life.kids_play,marbles,கோலிக்குண்டு
+life.kids_play,toy car,பொம்மை வண்டி
+life.kids_play,sandbox,மணல் தொட்டி
+life.kids_play,bicycle,மிதிவண்டி
+life.kids_play,play,விளையாடுதல்
+life.kids_play,laugh,சிரித்தல்
+life.kids_play,race,ஓட்டப் போட்டி
+life.kids_play,game,ஆட்டம்
+life.kids_play,team,அணி
+life.appearance,tall,உயரமான
+life.appearance,short,குள்ளமான
+life.appearance,thin,ஒல்லியான
+life.appearance,strong,வலிமையான
+life.appearance,young,இளமையான
+life.appearance,old,முதிய
+life.appearance,beautiful,அழகான
+life.appearance,handsome,அழகிய ஆண்
+life.appearance,neat,நேர்த்தியான
+life.appearance,black hair,கருமையான முடி
+life.appearance,long hair,நீண்ட முடி
+life.appearance,curly hair,சுருள் முடி
+life.appearance,brown eyes,பழுப்புக் கண்கள்
+life.appearance,smile,புன்னகை
+life.appearance,glasses,கண்ணாடி அணி
+life.appearance,hat,தொப்பி
+life.appearance,scarf,கழுத்துத் துண்டு
+life.appearance,clean clothes,தூய்மையான ஆடை
+life.appearance,pale,வெளிறிய
+life.appearance,tanned,வெயிலில் கருத்த
+life.appearance,wrinkle,சுருக்கம்
+life.appearance,face,முகம்
+life.appearance,height,உயரம்
+life.appearance,weight,எடை
+life.senses,sight,பார்வை
+life.senses,hearing,கேட்கும் திறன்
+life.senses,smell,நுகர்வு
+life.senses,taste,சுவை உணர்வு
+life.senses,touch,தொடு உணர்வு
+life.senses,see,பார்த்தல்
+life.senses,hear,கேட்டல்
+life.senses,feel,உணர்தல்
+life.senses,loud noise,உரத்த ஒலி
+life.senses,silence,மௌனம்
+life.senses,sweet taste,இனிப்புச் சுவை உணர்வு
+life.senses,bitter,கசப்பு
+life.senses,salty,உப்பு
+life.senses,sour taste,புளிப்பு
+life.senses,soft,மென்மையான
+life.senses,rough,சொரசொரப்பான
+life.senses,smooth,வழவழப்பான
+life.senses,hot,வெப்பம்
+life.senses,cold,குளிர்
+life.senses,fragrant,நறுமணமான
+life.senses,bright light,கூசும் ஒளி
+life.senses,sound,ஒலி
+life.senses,color,நிறம்
+life.senses,blurry,மங்கலான பார்வை
+study.subjects,mathematics,கணிதம்
+study.subjects,science,அறிவியல்
+study.subjects,physics,இயற்பியல்
+study.subjects,chemistry,வேதியியல்
+study.subjects,biology,உயிரியல்
+study.subjects,history,வரலாறு
+study.subjects,geography,புவியியல்
+study.subjects,language,மொழி
+study.subjects,literature,இலக்கியம்
+study.subjects,grammar,இலக்கணம்
+study.subjects,art,கலை
+study.subjects,physical education,உடற்கல்வி
+study.subjects,computer science,கணினி அறிவியல்
+study.subjects,economics,பொருளாதாரம்
+study.subjects,philosophy,தத்துவம்
+study.subjects,psychology,உளவியல்
+study.subjects,medicine,மருத்துவம்
+study.subjects,engineering,பொறியியல்
+study.subjects,law,சட்டம்
+study.subjects,astronomy,வானியல்
+study.subjects,handwriting,கையெழுத்து
+study.subjects,reading,வாசிப்புப் பயிற்சி
+study.subjects,spelling,எழுத்துக்கூட்டல்
+study.subjects,subject,பாடம்
+study.math,number,எண்
+study.math,addition,கூட்டல்
+study.math,subtraction,கழித்தல்
+study.math,multiplication,பெருக்கல்
+study.math,division,வகுத்தல்
+study.math,fraction,பின்னம்
+study.math,decimal,தசமம்
+study.math,percentage,சதவீதம்
+study.math,equation,சமன்பாடு
+study.math,angle,கோணம்
+study.math,triangle,முக்கோணம்
+study.math,square,சதுரம்
+study.math,circle,வட்டம்
+study.math,rectangle,செவ்வகம்
+study.math,line,கோடு
+study.math,area,பரப்பளவு
+study.math,perimeter,சுற்றளவு
+study.math,volume,கனஅளவு
+study.math,average,சராசரி
+study.math,zero,பூஜ்ஜியம்
+study.math,even number,இரட்டை எண்
+study.math,odd number,ஒற்றை எண்
+study.math,total,மொத்தம்
+study.math,calculate,கணக்கிடுதல்
+study.science_lab,experiment,சோதனை
+study.science_lab,microscope,நுண்ணோக்கி
+study.science_lab,test tube,சோதனைக் குழாய்
+study.science_lab,beaker,முகவை
+study.science_lab,magnet,காந்தம்
+study.science_lab,atom,அணு
+study.science_lab,molecule,மூலக்கூறு
+study.science_lab,energy,ஆற்றல்
+study.science_lab,force,விசை
+study.science_lab,gravity,ஈர்ப்பு விசை
+study.science_lab,electricity,மின்சாரம்
+study.science_lab,circuit,மின்சுற்று
+study.science_lab,temperature,வெப்பநிலை
+study.science_lab,measurement,அளவீடு
+study.science_lab,scale,தராசு
+study.science_lab,result,முடிவு
+study.science_lab,hypothesis,அனுமானம்
+study.science_lab,observation,கவனிப்பு
+study.science_lab,liquid,திரவம்
+study.science_lab,solid,திடப்பொருள்
+study.science_lab,gas,வாயு
+study.science_lab,oxygen,ஆக்சிஜன்
+study.science_lab,cell,உயிரணு
+study.science_lab,laboratory,ஆய்வகம்
+study.computing,program,நிரல்
+study.computing,software,மென்பொருள்
+study.computing,hardware,வன்பொருள்
+study.computing,file,கோப்பு
+study.computing,folder,அடைவு
+study.computing,password,கடவுச்சொல்
+study.computing,internet,இணையம்
+study.computing,website,இணையதளம்
+study.computing,email,மின்னஞ்சல்
+study.computing,download,பதிவிறக்கம்
+study.computing,upload,பதிவேற்றம்
+study.computing,search,தேடல்
+study.computing,click,சொடுக்குதல்
+study.computing,data,தரவு
+study.computing,code,நிரல் குறியீடு
+study.computing,application,செயலி
+study.computing,network,வலையமைப்பு
+study.computing,virus,வைரஸ்
+study.computing,backup,காப்புப்பிரதி
+study.computing,update,புதுப்பிப்பு
+study.computing,account,கணக்கு
+study.computing,link,இணைப்பு
+study.computing,save,சேமித்தல்
+study.computing,delete,அழித்தல்
+study.phone_comm,phone call,தொலைபேசி அழைப்பு
+study.phone_comm,message,செய்தி
+study.phone_comm,text message,குறுஞ்செய்தி
+study.phone_comm,contact,தொடர்பு
+study.phone_comm,phone number,தொலைபேசி எண்
+study.phone_comm,signal,சமிக்ஞை
+study.phone_comm,voicemail,குரல் அஞ்சல்
+study.phone_comm,video call,காணொளி அழைப்பு
+study.phone_comm,ring,மணி அடித்தல்
+study.phone_comm,answer the phone,அழைப்பை ஏற்றல்
+study.phone_comm,hang up,அழைப்பைத் துண்டித்தல்
+study.phone_comm,busy line,பிஸியான இணைப்பு
+study.phone_comm,wrong number,தவறான எண்
+study.phone_comm,speak slowly,மெதுவாகப் பேசுங்கள்
+study.phone_comm,repeat please,மீண்டும் சொல்லுங்கள்
+study.phone_comm,call back,திருப்பி அழைத்தல்
+study.phone_comm,leave a message,செய்தி விட்டுச் செல்லுதல்
+study.phone_comm,send,அனுப்புதல்
+study.phone_comm,receive,பெறுதல்
+study.phone_comm,attachment,இணைப்புக் கோப்பு
+study.phone_comm,reply,பதிலளித்தல்
+study.phone_comm,forward,முன்னனுப்புதல்
+study.phone_comm,notification,அறிவிப்பு
+study.phone_comm,online,இணையவழி
+study.adverbs,always,எப்போதும்
+study.adverbs,never,ஒருபோதும் இல்லை
+study.adverbs,sometimes,சில நேரம்
+study.adverbs,often,அடிக்கடி
+study.adverbs,usually,பொதுவாக
+study.adverbs,rarely,அரிதாக
+study.adverbs,now,இப்போது
+study.adverbs,soon,விரைவில்
+study.adverbs,already,ஏற்கனவே
+study.adverbs,yet,இன்னும்
+study.adverbs,again,மீண்டும்
+study.adverbs,together,ஒன்றாக
+study.adverbs,quickly,வேகமாக
+study.adverbs,slowly,மெதுவாக
+study.adverbs,carefully,கவனமாக
+study.adverbs,well,நன்றாக
+study.adverbs,very,மிகவும்
+study.adverbs,too,அளவுக்கு மீறி
+study.adverbs,almost,கிட்டத்தட்ட
+study.adverbs,only,மட்டும்
+study.adverbs,here,இங்கே
+study.adverbs,there,அங்கே
+study.adverbs,everywhere,எல்லா இடத்திலும்
+study.adverbs,today,இன்று
+study.adverbs,tomorrow,நாளை
+study.adverbs,yesterday,நேற்று
+study.prepositions,in,உள்ளே
+study.prepositions,on,மேல்
+study.prepositions,under,கீழே
+study.prepositions,above,மேலே
+study.prepositions,between,இடையே
+study.prepositions,behind,பின்னால்
+study.prepositions,in front of,முன்னால்
+study.prepositions,next to,அருகில்
+study.prepositions,near,சமீபத்தில்
+study.prepositions,inside,உட்புறம்
+study.prepositions,outside,வெளிப்புறம்
+study.prepositions,with,உடன்
+study.prepositions,without,இல்லாமல்
+study.prepositions,from,இருந்து
+study.prepositions,to,வரை
+study.prepositions,for,க்காக
+study.prepositions,about,பற்றி
+study.prepositions,before,முன்பு
+study.prepositions,after,பின்பு
+study.prepositions,during,போது
+study.prepositions,until,வரையில்
+study.prepositions,across,குறுக்கே
+study.prepositions,through,வழியாக
+study.prepositions,towards,நோக்கி
+study.prepositions,around,சுற்றிலும்
+study.verbs_motion,go,செல்லுதல்
+study.verbs_motion,come,வருதல்
+study.verbs_motion,walk,நடத்தல்
+study.verbs_motion,run,ஓடுதல்
+study.verbs_motion,jump,குதித்தல்
+study.verbs_motion,climb,ஏறுதல்
+study.verbs_motion,enter,நுழைதல்
+study.verbs_motion,leave,புறப்படுதல்
+study.verbs_motion,arrive,வந்து சேர்தல்
+study.verbs_motion,return,திரும்புதல்
+study.verbs_motion,turn,வளைவில் திரும்புதல்
+study.verbs_motion,stop,நிறுத்துதல்
+study.verbs_motion,follow,பின்தொடர்தல்
+study.verbs_motion,go across,கடந்து செல்லுதல்
+study.verbs_motion,fall,விழுதல்
+study.verbs_motion,rise,உயர்தல்
+study.verbs_motion,move,நகருதல்
+study.verbs_motion,travel,பயணித்தல்
+study.verbs_motion,fly,பறத்தல்
+study.verbs_motion,swim,நீந்துதல்
+study.verbs_motion,ride,சவாரி செய்தல்
+study.verbs_motion,drive,வண்டி ஓட்டுதல்
+study.verbs_motion,carry,சுமத்தல்
+study.verbs_motion,push,தள்ளுதல்
+study.verbs_motion,pull,இழுத்தல்
+study.verbs_mind,think,சிந்தித்தல்
+study.verbs_mind,know,அறிதல்
+study.verbs_mind,understand,புரிந்துகொள்ளுதல்
+study.verbs_mind,remember,நினைவில் கொள்ளுதல்
+study.verbs_mind,forget,மறத்தல்
+study.verbs_mind,believe,நம்புதல்
+study.verbs_mind,decide,முடிவு செய்தல்
+study.verbs_mind,imagine,கற்பனை செய்தல்
+study.verbs_mind,learn,பயில்தல்
+study.verbs_mind,wonder,வியப்படைதல்
+study.verbs_mind,guess,ஊகித்தல்
+study.verbs_mind,doubt,சந்தேகித்தல்
+study.verbs_mind,hope,நம்பிக்கை கொள்ளுதல்
+study.verbs_mind,want,விரும்புதல்
+study.verbs_mind,need,தேவைப்படுதல்
+study.verbs_mind,like,பிடித்தல்
+study.verbs_mind,prefer,முன்னுரிமை அளித்தல்
+study.verbs_mind,choose,தேர்ந்தெடுத்தல்
+study.verbs_mind,agree,ஒப்புக்கொள்ளுதல்
+study.verbs_mind,disagree,மறுத்தல்
+study.verbs_mind,focus,கவனம் செலுத்துதல்
+study.verbs_mind,notice,கவனித்தல்
+study.verbs_mind,realize,உணர்ந்துகொள்ளுதல்
+study.verbs_mind,consider,பரிசீலித்தல்
+study.business,company,நிறுவனம்
+study.business,manager,மேலாளர்
+study.business,employee,ஊழியர்
+study.business,salary,சம்பளம்
+study.business,contract,ஒப்பந்தம்
+study.business,customer service,வாடிக்கையாளர் சேவை
+study.business,profit,இலாபம்
+study.business,price list,விலைப்பட்டியல்
+study.business,invoice,விலைப்பட்டி
+study.business,meeting room,கூட்ட அறை
+study.business,project,திட்டம்
+study.business,deadline,இறுதித் தேதி
+study.business,budget,வரவு செலவுத் திட்டம்
+study.business,client,கட்சிக்காரர்
+study.business,partner,கூட்டாளி
+study.business,market,சந்தை வாய்ப்பு
+study.business,product,தயாரிப்பு
+study.business,service,சேவை
+study.business,report,அறிக்கை
+study.business,goal,இலக்கு
+study.business,team leader,குழுத் தலைவர்
+study.business,interview,நேர்காணல்
+study.business,resume,சுயவிவரக் குறிப்பு
+study.business,trade,வணிகம்
+study.documents,document,ஆவணம்
+study.documents,form,படிவம்
+study.documents,signature,கையொப்பம்
+study.documents,passport,கடவுச்சீட்டு
+study.documents,identity card,அடையாள அட்டை
+study.documents,certificate,சான்றிதழ்
+study.documents,letter,கடிதம்
+study.documents,envelope,உறை
+study.documents,stamp,அஞ்சல் தலை
+study.documents,copy,நகல்
+study.documents,original,மூலப்பிரதி
+study.documents,application form,விண்ணப்பப் படிவம்
+study.documents,address,முகவரி
+study.documents,year of birth,பிறந்த ஆண்டு
+study.documents,name,பெயர்
+study.documents,page,பக்கம்
+study.documents,folder,கோப்புறை
+study.documents,paper,காகிதம்
+study.documents,pen,பேனா
+study.documents,print,அச்சிடுதல்
+study.documents,scan,வருடுதல்
+study.documents,fill in,நிரப்புதல்
+study.documents,sign,கையெழுத்திடுதல்
+study.documents,file,கோப்பு
+study.media_news,news,செய்திகள்
+study.media_news,newspaper,செய்தித்தாள்
+study.media_news,magazine,இதழ்
+study.media_news,radio,வானொலி
+study.media_news,television channel,தொலைக்காட்சி அலைவரிசை
+study.media_news,headline,தலைப்புச் செய்தி
+study.media_news,article,கட்டுரை
+study.media_news,report,செய்தி அறிக்கை
+study.media_news,journalist,பத்திரிகையாளர்
+study.media_news,interview,பேட்டி
+study.media_news,documentary,ஆவணப்படம்
+study.media_news,weather forecast,வானிலை முன்னறிவிப்பு
+study.media_news,advertisement,விளம்பரம்
+study.media_news,source,மூலம்
+study.media_news,fact,உண்மை
+study.media_news,opinion,கருத்து
+study.media_news,channel,அலைவரிசை
+study.media_news,podcast,பாட்காஸ்ட்
+study.media_news,video,காணொளி
+study.media_news,photo,புகைப்படம்
+study.media_news,subscribe,சந்தா செலுத்துதல்
+study.media_news,publish,வெளியிடுதல்
+study.media_news,read the news,செய்தி வாசித்தல்
+study.media_news,watch,பார்த்தல் நிகழ்ச்சி
+study.media_news,broadcast,ஒளிபரப்பு
+study.language_learning,word,சொல்
+study.language_learning,sentence,வாக்கியம்
+study.language_learning,letter,எழுத்து
+study.language_learning,alphabet,எழுத்துத் தொகுப்பு
+study.language_learning,pronunciation,உச்சரிப்பு
+study.language_learning,meaning,பொருள்
+study.language_learning,translation,மொழிபெயர்ப்பு
+study.language_learning,dictionary,அகராதி
+study.language_learning,vocabulary,சொல்வளம்
+study.language_learning,conversation,உரையாடல்
+study.language_learning,question,கேள்வி
+study.language_learning,answer,பதில்
+study.language_learning,example,எடுத்துக்காட்டு
+study.language_learning,mistake,பிழை
+study.language_learning,correct,திருத்துதல்
+study.language_learning,practice,பயிற்சி
+study.language_learning,lesson,பாடம் கற்றல்
+study.language_learning,accent,உச்சரிப்புச் சாயல்
+study.language_learning,native speaker,தாய்மொழிப் பேச்சாளர்
+study.language_learning,fluent,சரளமான
+study.language_learning,beginner,தொடக்கநிலை
+study.language_learning,advanced,மேம்பட்ட நிலை
+study.language_learning,memorize,மனப்பாடம் செய்தல்
+study.language_learning,review,மீள்பார்வை
+study.exams_study,exam,தேர்வு
+study.exams_study,test,சோதனைத் தேர்வு
+study.exams_study,grade,தரம்
+study.exams_study,pass,தேர்ச்சி பெறுதல்
+study.exams_study,fail,தோல்வியடைதல்
+study.exams_study,homework,வீட்டுப்பாடம்
+study.exams_study,notebook,குறிப்பேடு
+study.exams_study,textbook,பாடநூல்
+study.exams_study,timetable,நேர அட்டவணை
+study.exams_study,schedule,கால அட்டவணை
+study.exams_study,revision,திருப்புதல்
+study.exams_study,score,மதிப்பெண்
+study.exams_study,diploma,பட்டயம்
+study.exams_study,degree,பட்டம்
+study.exams_study,scholarship,உதவித்தொகை
+study.exams_study,semester,பருவம்
+study.exams_study,lecture,சொற்பொழிவு
+study.exams_study,library,நூலகம்
+study.exams_study,student,மாணவர்
+study.exams_study,university,பல்கலைக்கழகம்
+study.exams_study,school,பள்ளி
+study.exams_study,research,ஆராய்ச்சி
+study.exams_study,knowledge,அறிவு
+study.exams_study,concentrate,கவனம் குவித்தல்
+study.quantities,a lot,நிறைய
+study.quantities,a little,கொஞ்சம்
+study.quantities,many,பல
+study.quantities,few,சில
+study.quantities,some,ஒரு சில
+study.quantities,all,அனைத்தும்
+study.quantities,none,எதுவும் இல்லை
+study.quantities,half,பாதி
+study.quantities,quarter,கால்
+study.quantities,double,இரு மடங்கு
+study.quantities,pair,இணை
+study.quantities,dozen,டஜன்
+study.quantities,hundred,நூறு
+study.quantities,thousand,ஆயிரம்
+study.quantities,million,பத்து இலட்சம்
+study.quantities,kilogram,கிலோகிராம்
+study.quantities,gram,கிராம்
+study.quantities,liter,லிட்டர்
+study.quantities,meter,மீட்டர்
+study.quantities,kilometer,கிலோமீட்டர்
+study.quantities,centimeter,சென்டிமீட்டர்
+study.quantities,piece,துண்டு
+study.quantities,bunch,கொத்து
+study.quantities,enough,போதுமான
+study.quantities,more,மேலும்
+study.quantities,less,குறைவான
+study.calendar,day,நாள்
+study.calendar,week,வாரம்
+study.calendar,month,மாதம்
+study.calendar,year,ஆண்டு
+study.calendar,Monday,திங்கட்கிழமை
+study.calendar,Tuesday,செவ்வாய்க்கிழமை
+study.calendar,Wednesday,புதன்கிழமை
+study.calendar,Thursday,வியாழக்கிழமை
+study.calendar,Friday,வெள்ளிக்கிழமை
+study.calendar,Saturday,சனிக்கிழமை
+study.calendar,Sunday,ஞாயிற்றுக்கிழமை
+study.calendar,weekend,வார இறுதி
+study.calendar,January,ஜனவரி
+study.calendar,February,பிப்ரவரி
+study.calendar,March,மார்ச்
+study.calendar,April,ஏப்ரல்
+study.calendar,May,மே
+study.calendar,June,ஜூன்
+study.calendar,July,ஜூலை
+study.calendar,August,ஆகஸ்ட்
+study.calendar,September,செப்டம்பர்
+study.calendar,October,அக்டோபர்
+study.calendar,November,நவம்பர்
+study.calendar,December,டிசம்பர்
+study.calendar,season,பருவகாலம்
+study.calendar,spring,வசந்தகாலம்
+study.calendar,summer,கோடைகாலம்
+study.calendar,autumn,இலையுதிர்காலம்
+study.calendar,winter,குளிர்காலம்
+study.calendar,hour,மணி
+study.calendar,minute,நிமிடம்
+study.calendar,second,வினாடி
+study.calendar,noon,நண்பகல்
+study.calendar,midnight,நள்ளிரவு
+study.calendar,calendar,நாள்காட்டி
+study.calendar,day of the month,மாதத் தேதி
+study.calendar,holiday,விடுமுறை
+study.calendar,Ramadan,ரமலான்
+study.calendar,Eid,ஈத்
+world.geography,mountain,மலை
+world.geography,hill,குன்று
+world.geography,valley,பள்ளத்தாக்கு
+world.geography,river,ஆறு
+world.geography,lake,ஏரி
+world.geography,sea,கடல்
+world.geography,ocean,பெருங்கடல்
+world.geography,island,தீவு
+world.geography,desert,பாலைவனம்
+world.geography,forest,காடு
+world.geography,plain,சமவெளி
+world.geography,plateau,பீடபூமி
+world.geography,coast,கடற்கரை நிலம்
+world.geography,beach,கடற்கரை
+world.geography,waterfall,அருவி
+world.geography,volcano,எரிமலை
+world.geography,cave,குகை
+world.geography,map,வரைபடம்
+world.geography,continent,கண்டம்
+world.geography,north,வடக்கு
+world.geography,south,தெற்கு
+world.geography,east,கிழக்கு
+world.geography,west,மேற்கு
+world.geography,globe,உலகக் கோளம்
+world.water_sea,wave,அலை
+world.water_sea,tide,ஓதம்
+world.water_sea,salt water,உப்பு நீர்
+world.water_sea,fresh water,நன்னீர்
+world.water_sea,spring,ஊற்று
+world.water_sea,well,கிணறு
+world.water_sea,pond,குளம்
+world.water_sea,stream,ஓடை
+world.water_sea,rain,மழை
+world.water_sea,flood,வெள்ளம்
+world.water_sea,dam,அணை
+world.water_sea,bay,வளைகுடா
+world.water_sea,harbor,துறைமுகம்
+world.water_sea,boat,படகு
+world.water_sea,ship,கப்பல்
+world.water_sea,sail,பாய்மரம் செலுத்துதல்
+world.water_sea,anchor,நங்கூரம்
+world.water_sea,lighthouse,கலங்கரை விளக்கம்
+world.water_sea,shell,சிப்பி
+world.water_sea,coral,பவளம்
+world.water_sea,sand,மணல்
+world.water_sea,deep,ஆழமான
+world.water_sea,shallow,ஆழமற்ற
+world.water_sea,drop,துளி
+world.countries,country,நாடு
+world.countries,capital,தலைநகரம்
+world.countries,flag,கொடி
+world.countries,border,எல்லை
+world.countries,citizen,குடிமகன்
+world.countries,nationality,குடியுரிமை
+world.countries,Saudi Arabia,சவுதி அரேபியா
+world.countries,Egypt,எகிப்து
+world.countries,Jordan,ஜோர்டான்
+world.countries,Syria,சிரியா
+world.countries,Iraq,இராக்
+world.countries,Turkey,துருக்கி
+world.countries,Iran,ஈரான்
+world.countries,India,இந்தியா
+world.countries,Pakistan,பாகிஸ்தான்
+world.countries,Bangladesh,வங்கதேசம்
+world.countries,China,சீனா
+world.countries,Japan,ஜப்பான்
+world.countries,Indonesia,இந்தோனேசியா
+world.countries,Malaysia,மலேசியா
+world.countries,Russia,ரஷ்யா
+world.countries,Germany,ஜெர்மனி
+world.countries,France,பிரான்ஸ்
+world.countries,Spain,ஸ்பெயின்
+world.countries,Italy,இத்தாலி
+world.countries,United Kingdom,ஐக்கிய இராச்சியம்
+world.countries,United States,அமெரிக்க ஐக்கிய நாடுகள்
+world.countries,Canada,கனடா
+world.countries,Brazil,பிரேசில்
+world.countries,Nigeria,நைஜீரியா
+world.countries,Morocco,மொராக்கோ
+world.countries,Australia,ஆஸ்திரேலியா
+world.plants_trees,tree,மரம்
+world.plants_trees,flower,பூ
+world.plants_trees,rose,ரோஜா
+world.plants_trees,grass,புல்
+world.plants_trees,leaf,இலை
+world.plants_trees,branch,கிளை
+world.plants_trees,root,வேர்
+world.plants_trees,seed,விதை
+world.plants_trees,trunk,தண்டு
+world.plants_trees,bush,புதர்
+world.plants_trees,palm tree,பனை மரம்
+world.plants_trees,olive tree,ஆலிவ் மரம்
+world.plants_trees,oak,கருவாலி மரம்
+world.plants_trees,pine,பைன் மரம்
+world.plants_trees,bamboo,மூங்கில்
+world.plants_trees,cactus,கள்ளி
+world.plants_trees,moss,பாசி
+world.plants_trees,petal,இதழ்
+world.plants_trees,fruit tree,பழ மரம்
+world.plants_trees,mango tree,மா மரம்
+world.plants_trees,banana tree,வாழை மரம்
+world.plants_trees,bloom,மலர்தல்
+world.plants_trees,grow,வளர்தல்
+world.plants_trees,plant,செடி
+world.farm,farm,பண்ணை
+world.farm,farmer,விவசாயி
+world.farm,field,வயல்
+world.farm,crop,பயிர்
+world.farm,harvest,அறுவடை
+world.farm,plow,உழுதல்
+world.farm,tractor,டிராக்டர்
+world.farm,barn,களஞ்சியம்
+world.farm,irrigation,நீர்ப்பாசனம்
+world.farm,wheat,கோதுமை
+world.farm,rice,அரிசி
+world.farm,corn,சோளம்
+world.farm,barley,வாற்கோதுமை
+world.farm,orchard,பழத்தோட்டம்
+world.farm,greenhouse,பசுமைக் கூடம்
+world.farm,fertilizer,உரம்
+world.farm,soil,மண்
+world.farm,scarecrow,சோளக்கொல்லைப் பொம்மை
+world.farm,well water,கிணற்று நீர்
+world.farm,hay,வைக்கோல்
+world.farm,sheep,செம்மறியாடு
+world.farm,cow,பசு
+world.farm,goat,வெள்ளாடு
+world.farm,chicken,கோழி
+world.space,sun,சூரியன்
+world.space,moon,நிலா
+world.space,star,நட்சத்திரம்
+world.space,planet,கோள்
+world.space,earth,பூமி
+world.space,Mars,செவ்வாய்
+world.space,Jupiter,வியாழன்
+world.space,Saturn,சனி
+world.space,galaxy,பால்வெளி
+world.space,sky,வானம்
+world.space,cloud,மேகம்
+world.space,comet,வால் நட்சத்திரம்
+world.space,rocket,ராக்கெட்
+world.space,astronaut,விண்வெளி வீரர்
+world.space,telescope,தொலைநோக்கி
+world.space,orbit,சுற்றுப்பாதை
+world.space,eclipse,கிரகணம்
+world.space,universe,பேரண்டம்
+world.space,satellite,செயற்கைக்கோள்
+world.space,space,விண்வெளி
+world.space,light year,ஒளியாண்டு
+world.space,crescent moon,பிறை நிலா
+world.space,full moon,முழு நிலா
+world.space,night sky,இரவு வானம்
+world.environment,nature,இயற்கை
+world.environment,environment,சுற்றுச்சூழல்
+world.environment,pollution,மாசுபாடு
+world.environment,recycling,மறுசுழற்சி
+world.environment,waste,கழிவு
+world.environment,climate,காலநிலை
+world.environment,energy saving,ஆற்றல் சேமிப்பு
+world.environment,solar energy,சூரிய ஆற்றல்
+world.environment,wind energy,காற்றாற்றல்
+world.environment,clean air,தூய்மையான காற்று
+world.environment,drought,வறட்சி
+world.environment,earthquake,நிலநடுக்கம்
+world.environment,storm,புயல்
+world.environment,protect,பாதுகாத்தல்
+world.environment,save water,நீரைச் சேமித்தல்
+world.environment,plastic,நெகிழி
+world.environment,trash can,குப்பைத் தொட்டி
+world.environment,reuse,மறுபயன்பாடு
+world.environment,green,பசுமை
+world.environment,wildlife,வனவிலங்கு
+world.environment,natural resources,இயற்கை வளங்கள்
+world.environment,planet earth,பூமிக்கோளம்
+world.environment,temperature rise,வெப்ப உயர்வு
+world.environment,garbage,குப்பை
+world.buildings_places,house,வீடு
+world.buildings_places,apartment,அடுக்குமாடி
+world.buildings_places,building,கட்டடம்
+world.buildings_places,school,பள்ளிக்கூடம்
+world.buildings_places,hospital,மருத்துவமனை
+world.buildings_places,mosque,பள்ளிவாசல்
+world.buildings_places,library,நூல்நிலையம்
+world.buildings_places,bank,வங்கி
+world.buildings_places,post office,அஞ்சல் அலுவலகம்
+world.buildings_places,police station,காவல் நிலையம்
+world.buildings_places,fire station,தீயணைப்பு நிலையம்
+world.buildings_places,market place,கடைத்தெரு
+world.buildings_places,park,பூங்கா
+world.buildings_places,museum,அருங்காட்சியகம்
+world.buildings_places,stadium,விளையாட்டரங்கம்
+world.buildings_places,factory,தொழிற்சாலை
+world.buildings_places,bakery,ரொட்டிக் கடை
+world.buildings_places,pharmacy,மருந்துக் கடை
+world.buildings_places,university,பல்கலைக்கழக வளாகம்
+world.buildings_places,bridge,பாலம்
+world.buildings_places,tower,கோபுரம்
+world.buildings_places,castle,கோட்டை
+world.buildings_places,village,கிராமம்
+world.buildings_places,city,நகரம்
+world.buildings_places,street,தெரு
+world.vehicles,car,மகிழ்வுந்து
+world.vehicles,bus,பேருந்து
+world.vehicles,train,தொடருந்து
+world.vehicles,airplane,வானூர்தி
+world.vehicles,bicycle,சைக்கிள்
+world.vehicles,motorcycle,மோட்டார் சைக்கிள்
+world.vehicles,truck,சரக்குந்து
+world.vehicles,taxi,வாடகை வண்டி
+world.vehicles,tram,டிராம்
+world.vehicles,metro,மெட்ரோ
+world.vehicles,helicopter,உலங்கு வானூர்தி
+world.vehicles,ambulance car,ஆம்புலன்ஸ் வண்டி
+world.vehicles,tractor,உழவு இயந்திரம்
+world.vehicles,scooter,ஸ்கூட்டர்
+world.vehicles,rickshaw,ரிக்ஷா
+world.vehicles,wheel,சக்கரம்
+world.vehicles,engine,இயந்திரம்
+world.vehicles,fuel,எரிபொருள்
+world.vehicles,tire,டயர்
+world.vehicles,steering wheel,திசைமாற்றி
+world.vehicles,seat belt,இருக்கைப் பட்டை
+world.vehicles,brake,நிறுத்தி
+world.vehicles,horn,ஒலிப்பான்
+world.vehicles,license plate,எண் பலகை
+world.airport,airport,விமான நிலையம்
+world.airport,flight,விமானப் பயணம்
+world.airport,ticket,பயணச்சீட்டு
+world.airport,boarding pass,ஏறு அட்டை
+world.airport,luggage,பயணப்பொதி
+world.airport,suitcase,பெட்டி
+world.airport,passport control,கடவுச்சீட்டுச் சோதனை
+world.airport,customs,சுங்கம்
+world.airport,gate,ஏறும் வாயில்
+world.airport,runway,ஓடுபாதை
+world.airport,pilot,விமானி
+world.airport,passenger,பயணி
+world.airport,departure,புறப்பாடு
+world.airport,arrival,வருகை
+world.airport,delay,தாமதம்
+world.airport,check-in,பதிவு செய்தல்
+world.airport,window seat,ஜன்னல் இருக்கை
+world.airport,security check,பாதுகாப்புச் சோதனை
+world.airport,visa,நுழைவு இசைவு
+world.airport,baggage claim,பொதி பெறும் இடம்
+world.airport,take off,மேலெழும்புதல்
+world.airport,land,தரையிறங்குதல்
+world.airport,round trip,சென்று திரும்பும் பயணம்
+world.airport,terminal,முனையம்
+world.hotel_tourism,hotel,தங்கும் விடுதி
+world.hotel_tourism,room,அறை
+world.hotel_tourism,reception,வரவேற்பு மேசை
+world.hotel_tourism,reservation,அறை முன்பதிவு
+world.hotel_tourism,key card,சாவி அட்டை
+world.hotel_tourism,breakfast included,காலை உணவுடன்
+world.hotel_tourism,tourist,சுற்றுலாப் பயணி
+world.hotel_tourism,guide,வழிகாட்டி
+world.hotel_tourism,tour,சுற்றுலா
+world.hotel_tourism,souvenir,நினைவுப் பரிசு
+world.hotel_tourism,postcard,அஞ்சல் அட்டை
+world.hotel_tourism,sightseeing,இடம் பார்த்தல்
+world.hotel_tourism,camera,படக்கருவி
+world.hotel_tourism,map,நகர வரைபடம்
+world.hotel_tourism,vacation,விடுமுறைப் பயணம்
+world.hotel_tourism,check out,அறையை காலி செய்தல்
+world.hotel_tourism,room for one,ஒருவர் தங்கும் அறை
+world.hotel_tourism,double room,இருவர் தங்கும் அறை
+world.hotel_tourism,towel service,துண்டு வழங்கும் சேவை
+world.hotel_tourism,elevator,மின்தூக்கி
+world.hotel_tourism,view,காட்சி
+world.hotel_tourism,ancient site,பழமையான இடம்
+world.hotel_tourism,travel bag,பயணப் பை
+world.sports_fitness,exercise,உடற்பயிற்சி
+world.sports_fitness,run,ஓட்டம்
+world.sports_fitness,walk,நடைப்பயிற்சி
+world.sports_fitness,stretch,உடல் நீட்டுதல்
+world.sports_fitness,push-up,தண்டால்
+world.sports_fitness,sit-up,வயிற்றுப் பயிற்சி
+world.sports_fitness,yoga,யோகா
+world.sports_fitness,gym,உடற்பயிற்சிக் கூடம்
+world.sports_fitness,coach,பயிற்சியாளர்
+world.sports_fitness,team sport,குழு விளையாட்டு
+world.sports_fitness,match,போட்டி
+world.sports_fitness,goal,கோல்
+world.sports_fitness,referee,நடுவர்
+world.sports_fitness,winner,வெற்றியாளர்
+world.sports_fitness,loser,தோற்றவர்
+world.sports_fitness,medal,பதக்கம்
+world.sports_fitness,tennis,டென்னிஸ்
+world.sports_fitness,basketball,கூடைப்பந்து
+world.sports_fitness,volleyball,கைப்பந்து
+world.sports_fitness,wrestling,மல்யுத்தம்
+world.sports_fitness,archery,வில்வித்தை
+world.sports_fitness,jogging,மெல்லோட்டம்
+world.sports_fitness,sweat,வியர்வை
+world.sports_fitness,warm up,உடலைத் தயார்ப்படுத்துதல்
+world.sports_fitness,fit,உடற்தகுதி
+world.professions,doctor,மருத்துவர்
+world.professions,teacher,ஆசிரியப் பணி
+world.professions,engineer,பொறியாளர்
+world.professions,farmer,உழவர்
+world.professions,driver,ஓட்டுநர்
+world.professions,pilot,விமான ஓட்டி
+world.professions,nurse,செவிலியர் பணி
+world.professions,lawyer,வழக்கறிஞர்
+world.professions,judge,நீதிபதி
+world.professions,police officer,காவலர்
+world.professions,firefighter,தீயணைப்பு வீரர்
+world.professions,baker,ரொட்டி தயாரிப்பாளர்
+world.professions,tailor,தையல்காரர்
+world.professions,carpenter,தச்சர்
+world.professions,plumber,குழாய் பழுதுபார்ப்பவர்
+world.professions,electrician,மின்வினைஞர்
+world.professions,mechanic,இயந்திரப் பழுதுபார்ப்பவர்
+world.professions,cook,சமையற்காரர்
+world.professions,shopkeeper,கடைக்காரர்
+world.professions,accountant,கணக்காளர்
+world.professions,programmer,நிரலாளர்
+world.professions,writer,எழுத்தாளர்
+world.professions,artist,கலைஞர்
+world.professions,scientist,அறிவியலாளர்
+world.professions,pharmacist,மருந்தாளர்
+world.workplace_tools,computer desk,கணினி மேசை
+world.workplace_tools,stapler,ஸ்டேப்லர்
+world.workplace_tools,scissors,கத்தரிக்கோல்
+world.workplace_tools,ruler,அளவுகோல்
+world.workplace_tools,pencil,பென்சில்
+world.workplace_tools,eraser,அழிப்பான்
+world.workplace_tools,marker,மார்க்கர்
+world.workplace_tools,notepad,குறிப்புப் புத்தகம்
+world.workplace_tools,calculator,கணிப்பான்
+world.workplace_tools,whiteboard,வெண்பலகை
+world.workplace_tools,projector,புரொஜெக்டர்
+world.workplace_tools,photocopier,நகலெடுக்கும் இயந்திரம்
+world.workplace_tools,paper clip,காகிதக் கிளிப்
+world.workplace_tools,helmet,தலைக்கவசம்
+world.workplace_tools,gloves,கையுறை
+world.workplace_tools,safety glasses,பாதுகாப்புக் கண்ணாடி
+world.workplace_tools,uniform,சீருடை
+world.workplace_tools,badge,அடையாளப் பில்லை
+world.workplace_tools,forklift,தூக்கி வண்டி
+world.workplace_tools,crane,கிரேன்
+world.workplace_tools,bulldozer,புல்டோசர்
+world.workplace_tools,wheelbarrow,தள்ளுவண்டி
+world.workplace_tools,workbench,வேலை மேசை
+world.safety,danger,ஆபத்து
+world.safety,safe,பாதுகாப்பான
+world.safety,careful,எச்சரிக்கை
+world.safety,fire,தீ
+world.safety,fire extinguisher,தீயணைப்புக் கருவி
+world.safety,emergency exit,அவசர வழி
+world.safety,help,உதவி கேளுங்கள்
+world.safety,police,காவல்துறை
+world.safety,warning,எச்சரிக்கை அறிவிப்பு
+world.safety,alarm,அபாய மணி
+world.safety,first aid kit,முதலுதவிப் பெட்டி
+world.safety,seat belt safety,இருக்கைப் பட்டை அணியுங்கள்
+world.safety,helmet safety,தலைக்கவசம் அணியுங்கள்
+world.safety,crosswalk,பாதசாரி கடவு
+world.safety,traffic light,போக்குவரத்து விளக்கு
+world.safety,red light,சிவப்பு விளக்கு
+world.safety,green light,பச்சை விளக்கு
+world.safety,speed limit,வேக வரம்பு
+world.safety,accident,விபத்து
+world.safety,lost,வழி தவறிய
+world.safety,slippery,வழுக்கும்
+world.safety,do not touch,தொடாதீர்
+world.safety,no entry,நுழையக்கூடாது
+world.safety,careful driving,கவனமாக ஓட்டுங்கள்
+world.directions,left,இடது
+world.directions,right,வலது
+world.directions,straight,நேராக
+world.directions,up,மேல்நோக்கி
+world.directions,down,கீழ்நோக்கி
+world.directions,here,இந்த இடம்
+world.directions,there,அந்த இடம்
+world.directions,far,தொலைவில்
+world.directions,near,அருகிலுள்ள
+world.directions,corner,மூலை
+world.directions,intersection,நாற்சந்தி
+world.directions,turn left,இடப்பக்கம் திரும்புங்கள்
+world.directions,turn right,வலப்பக்கம் திரும்புங்கள்
+world.directions,go straight,நேராகச் செல்லுங்கள்
+world.directions,opposite,எதிரே
+world.directions,beside,பக்கத்தில்
+world.directions,middle,நடுவில்
+world.directions,where is,எங்கே இருக்கிறது
+world.directions,distance,தூரம்
+world.directions,address,இருப்பிடம்
+world.directions,road sign,சாலை அடையாளம்
+world.directions,map reading,வரைபடம் வாசித்தல்
+world.directions,lost way,வழி தவறுதல்
+world.directions,route,வழித்தடம்
+world.shapes_sizes,round,வட்ட வடிவம்
+world.shapes_sizes,square shape,சதுர வடிவம்
+world.shapes_sizes,triangle shape,முக்கோண வடிவம்
+world.shapes_sizes,oval,முட்டை வடிவம்
+world.shapes_sizes,star shape,நட்சத்திர வடிவம்
+world.shapes_sizes,straight line,நேர்கோடு
+world.shapes_sizes,curve,வளைவு
+world.shapes_sizes,big,பெரிய
+world.shapes_sizes,small,சிறிய
+world.shapes_sizes,huge,மிகப் பெரிய
+world.shapes_sizes,tiny,மிகச் சிறிய
+world.shapes_sizes,wide,அகலமான
+world.shapes_sizes,narrow,குறுகிய
+world.shapes_sizes,long,நீளமான
+world.shapes_sizes,thick,தடிமனான
+world.shapes_sizes,thin layer,மெல்லிய அடுக்கு
+world.shapes_sizes,flat,தட்டையான
+world.shapes_sizes,deep hole,ஆழமான குழி
+world.shapes_sizes,pattern,வடிவமைப்பு
+world.shapes_sizes,striped,கோடிட்ட
+world.shapes_sizes,dotted,புள்ளியிட்ட
+world.shapes_sizes,size,பருமன்
+world.shapes_sizes,shape,வடிவம்
+world.shapes_sizes,corner point,முனை
+world.materials,wood,மரம்
+world.materials,metal,உலோகம்
+world.materials,iron metal,இரும்பு
+world.materials,steel,எஃகு
+world.materials,gold,தங்கம்
+world.materials,silver,வெள்ளி
+world.materials,copper,செம்பு
+world.materials,aluminum,அலுமினியம்
+world.materials,glass material,கண்ணாடிப் பொருள்
+world.materials,plastic material,நெகிழிப் பொருள்
+world.materials,rubber,ரப்பர்
+world.materials,leather,தோல்
+world.materials,cotton fabric,பருத்தித் துணி
+world.materials,wool,கம்பளி
+world.materials,silk,பட்டு
+world.materials,paper material,காகிதப் பொருள்
+world.materials,cardboard,அட்டை
+world.materials,stone,கல்
+world.materials,brick,செங்கல்
+world.materials,cement,சிமெண்ட்
+world.materials,clay,களிமண்
+world.materials,concrete,கான்கிரீட்
+world.materials,marble,பளிங்கு
+world.materials,ceramic,பீங்கான்
+world.wild_animals,lion,சிங்கம்
+world.wild_animals,tiger,புலி
+world.wild_animals,elephant,யானை
+world.wild_animals,bear,கரடி
+world.wild_animals,wolf,ஓநாய்
+world.wild_animals,fox,நரி
+world.wild_animals,deer,மான்
+world.wild_animals,monkey,குரங்கு
+world.wild_animals,giraffe,ஒட்டகச்சிவிங்கி
+world.wild_animals,zebra,வரிக்குதிரை
+world.wild_animals,camel,ஒட்டகம்
+world.wild_animals,leopard,சிறுத்தை
+world.wild_animals,rhinoceros,காண்டாமிருகம்
+world.wild_animals,hippopotamus,நீர்யானை
+world.wild_animals,crocodile,முதலை
+world.wild_animals,snake,பாம்பு
+world.wild_animals,turtle,ஆமை
+world.wild_animals,rabbit,முயல்
+world.wild_animals,squirrel,அணில்
+world.wild_animals,jackal,குள்ளநரி
+world.wild_animals,kangaroo,கங்காரு
+world.wild_animals,panda,பாண்டா
+world.wild_animals,gazelle,சிறுமான்
+world.farm_pets,cat,பூனை
+world.farm_pets,dog,நாய்
+world.farm_pets,horse,குதிரை
+world.farm_pets,donkey,கழுதை
+world.farm_pets,cow farm,வளர்ப்புப் பசு
+world.farm_pets,buffalo,எருமை
+world.farm_pets,goat farm,வளர்ப்பு ஆடு
+world.farm_pets,sheep farm,வளர்ப்புச் செம்மறி
+world.farm_pets,rooster,சேவல்
+world.farm_pets,duck,வாத்து
+world.farm_pets,goose,அன்னம்
+world.farm_pets,pigeon,புறா
+world.farm_pets,parrot,கிளி
+world.farm_pets,fish pet,அலங்கார மீன்
+world.farm_pets,hamster,வெள்ளெலி
+world.farm_pets,kitten,பூனைக்குட்டி
+world.farm_pets,puppy,நாய்க்குட்டி
+world.farm_pets,calf,கன்று
+world.farm_pets,lamb animal,ஆட்டுக்குட்டி
+world.farm_pets,pet food,செல்லப்பிராணி உணவு
+world.farm_pets,pet,செல்லப்பிராணி
+world.farm_pets,cage,கூண்டு
+world.farm_pets,leash,கழுத்துப் பட்டை
+world.birds_insects,bird,பறவை
+world.birds_insects,eagle,கழுகு
+world.birds_insects,owl,ஆந்தை
+world.birds_insects,sparrow,சிட்டுக்குருவி
+world.birds_insects,crow,காகம்
+world.birds_insects,falcon,வல்லூறு
+world.birds_insects,peacock,மயில்
+world.birds_insects,swan,அன்னப்பறவை
+world.birds_insects,ostrich,நெருப்புக்கோழி
+world.birds_insects,penguin,பென்குயின்
+world.birds_insects,bee,தேனீ
+world.birds_insects,butterfly,வண்ணத்துப்பூச்சி
+world.birds_insects,ant,எறும்பு
+world.birds_insects,fly,ஈ
+world.birds_insects,mosquito,கொசு
+world.birds_insects,spider,சிலந்தி
+world.birds_insects,beetle,வண்டு
+world.birds_insects,grasshopper,வெட்டுக்கிளி
+world.birds_insects,dragonfly,தட்டான்
+world.birds_insects,ladybug,பொரி வண்டு
+world.birds_insects,wing,இறக்கை
+world.birds_insects,nest,கூடு
+world.birds_insects,feather,சிறகு
+world.birds_insects,beehive,தேன்கூடு
+world.sea_life,fish,மீன் இனம்
+world.sea_life,whale,திமிங்கிலம்
+world.sea_life,dolphin,டால்பின்
+world.sea_life,shark,சுறா
+world.sea_life,octopus,ஆக்டோபஸ்
+world.sea_life,jellyfish,ஜெல்லி மீன்
+world.sea_life,starfish,நட்சத்திர மீன்
+world.sea_life,seahorse,கடல் குதிரை
+world.sea_life,crab animal,கடல் நண்டு
+world.sea_life,lobster,பெரிய இறால்
+world.sea_life,seal,கடல் நாய்
+world.sea_life,turtle sea,கடல் ஆமை
+world.sea_life,clam,நத்தை
+world.sea_life,seaweed,கடற்பாசி
+world.sea_life,fin,துடுப்பு
+world.sea_life,scales,செதில்
+world.sea_life,gills,செவுள்
+world.sea_life,school of fish,மீன் கூட்டம்
+life.body_health,skin,தோல் பகுதி
+life.body_health,lip,உதடு
+life.body_health,forehead,நெற்றி
+life.body_health,eyebrow,புருவம்
+life.body_health,eyelash,இமை முடி
+life.body_health,palm,உள்ளங்கை
+life.body_health,fist,முஷ்டி
+life.body_health,thumb,கட்டை விரல்
+life.body_health,nail,நகம்
+life.body_health,wrist,மணிக்கட்டு
+life.body_health,ankle,கணுக்கால்
+life.body_health,toe,கால் விரல்
+life.body_health,waist,இடுப்பு
+life.body_health,throat,தொண்டை
+life.body_health,lung,நுரையீரல்
+life.body_health,kidney,சிறுநீரகம்
+life.body_health,spine,முதுகெலும்பு
+life.body_health,vein,நரம்பு
+life.body_health,tear,கண்ணீர்
+life.body_health,voice,குரல்
+life.relationships,man,ஆண்
+life.relationships,woman,பெண்
+life.relationships,boy,சிறுவன்
+life.relationships,girl,சிறுமி
+life.relationships,baby,குழந்தை
+life.relationships,child,பிள்ளை
+life.relationships,adult,வயது வந்தவர்
+life.relationships,elder,முதியவர்
+life.relationships,people,மக்கள்
+life.relationships,person,நபர்
+life.relationships,family,குடும்பம்
+life.relationships,parents,பெற்றோர்
+life.relationships,brother-in-law,மைத்துனர்
+life.relationships,orphan,அனாதை
+life.relationships,widow,விதவை
+life.relationships,leader,தலைவர்
+life.relationships,member,உறுப்பினர்
+life.relationships,group,குழு
+life.relationships,crowd,கூட்டம்
+life.relationships,pair of friends,நண்பர் இணை
+study.verbs_daily,give,கொடுத்தல்
+study.verbs_daily,take,எடுத்தல்
+study.verbs_daily,make,செய்தல்
+study.verbs_daily,say,கூறுதல்
+study.verbs_daily,tell,சொல்லுதல்
+study.verbs_daily,sit,உட்காருதல்
+study.verbs_daily,stand,நிற்றல்
+study.verbs_daily,live,வாழ்தல்
+study.verbs_daily,find,கண்டுபிடித்தல்
+study.verbs_daily,lose,இழத்தல்
+study.verbs_daily,keep,வைத்திருத்தல்
+study.verbs_daily,bring,கொண்டுவருதல்
+study.verbs_daily,show,காட்டுதல்
+study.verbs_daily,call,அழைத்தல்
+study.verbs_daily,try,முயற்சித்தல்
+study.verbs_daily,use,பயன்படுத்துதல்
+study.verbs_daily,change,மாற்றுதல்
+study.verbs_daily,build,கட்டுதல்
+study.verbs_daily,break,உடைத்தல்
+study.verbs_daily,fix,சரிசெய்தல்
+study.verbs_daily,cut,வெட்டுதல்
+study.verbs_daily,wash,கழுவுதல்
+study.verbs_daily,cook meal,உணவு சமைத்தல்
+study.verbs_daily,eat,உண்ணுதல்
+study.verbs_daily,drink,குடித்தல்
+study.verbs_daily,sleep,உறங்குதல்
+study.verbs_daily,wake up,விழித்தல்
+study.verbs_daily,wear,அணிதல்
+study.verbs_daily,open,திறத்தல்
+study.verbs_daily,close,மூடுதல்
+study.verbs_daily,buy,விலைக்கு வாங்குதல்
+study.verbs_daily,pay for,பணம் தருதல்
+study.verbs_daily,meet,சந்தித்தல்
+study.verbs_daily,visit,பார்க்கச் செல்லுதல்
+study.verbs_daily,invite,அழைப்பு விடுத்தல்
+study.verbs_daily,thank,நன்றி கூறுதல்
+study.verbs_daily,love,அன்பு செலுத்துதல்
+study.verbs_daily,smile,புன்னகைத்தல்
+study.verbs_daily,cry,அழுதல்
+study.verbs_daily,shout,கத்துதல்
+study.verbs_daily,whisper,முணுமுணுத்தல்
+study.verbs_daily,teach,கற்பித்தல்
+study.verbs_daily,count,எண்ணுதல்
+study.verbs_daily,draw,படம் வரைதல்
+study.verbs_daily,sweep,கூட்டுதல்
+study.verbs_daily,pray,தொழுதல்
+study.verbs_daily,rest,ஓய்வெடுத்தல்
+study.verbs_daily,born,பிறத்தல்
+study.verbs_daily,grow up,வளர்ந்து பெரியவராதல்
+study.verbs_daily,die,இறத்தல்
+life.produce,grape,திராட்சை
+life.produce,apple,ஆப்பிள்
+life.produce,banana,வாழைப்பழம்
+life.produce,mango,மாம்பழம்
+life.produce,watermelon,தர்பூசணி
+life.produce,melon,முலாம்பழம்
+life.produce,pear,பேரிக்காய்
+life.produce,peach,பீச் பழம்
+life.produce,plum,பிளம் பழம்
+life.produce,fig,அத்திப்பழம்
+life.produce,pomegranate,மாதுளை
+life.produce,strawberry,ஸ்ட்ராபெரி
+life.produce,guava,கொய்யா
+life.produce,papaya,பப்பாளி
+life.produce,tomato,தக்காளி
+life.produce,potato,உருளைக்கிழங்கு
+life.produce,eggplant,கத்தரிக்காய்
+life.produce,cauliflower,காலிஃபிளவர்
+life.produce,cabbage,முட்டைக்கோஸ்
+life.produce,peas,பட்டாணி
+life.produce,beans,பீன்ஸ்
+life.produce,okra,வெண்டைக்காய்
+life.produce,radish,முள்ளங்கி
+life.produce,beetroot,பீட்ரூட்
+life.produce,pumpkin,பூசணிக்காய்
+life.produce,lettuce,கீரை இலை
+life.produce,coriander,கொத்தமல்லி
+life.produce,parsley,வோக்கோசு
+life.produce,mint,புதினா
+life.produce,green chili,பச்சை மிளகாய்
+life.spices_grains,oil,சமையல் எண்ணெய்
+life.spices_grains,salt,உப்பு
+life.spices_grains,black pepper,கருமிளகு
+life.spices_grains,cumin,சீரகம்
+life.spices_grains,turmeric,மஞ்சள்
+life.spices_grains,cinnamon,இலவங்கப்பட்டை
+life.spices_grains,cardamom,ஏலக்காய்
+life.spices_grains,clove,கிராம்பு
+life.spices_grains,vinegar,காடி
+life.spices_grains,lentils,பருப்பு வகைகள்
+life.spices_grains,chickpeas,கொண்டைக்கடலை
+life.spices_grains,oats,ஓட்ஸ்
+life.spices_grains,semolina,ரவை
+life.spices_grains,yeast,புளிப்பூட்டி
+life.spices_grains,baking powder,பேக்கிங் பவுடர்
+life.spices_grains,sesame,எள்
+life.spices_grains,saffron spice,குங்குமப்பூ
+life.spices_grains,ginger root,இஞ்சி
+life.spices_grains,garlic clove,பூண்டுப் பல்
+life.spices_grains,cooking oil,சுத்திகரித்த எண்ணெய்
+life.clothing,shirt,சட்டை
+life.clothing,trousers,கால்சட்டை
+life.clothing,dress,பெண்கள் உடை
+life.clothing,skirt,பாவாடை
+life.clothing,coat,மேலங்கி
+life.clothing,sweater,ஸ்வெட்டர்
+life.clothing,belt,இடுப்புப் பட்டை
+life.clothing,socks,காலுறை
+life.clothing,shoes,காலணி
+life.clothing,sandals,செருப்பு
+life.clothing,boots,உயர் காலணி
+life.clothing,pocket,சட்டைப்பை
+life.clothing,button,பொத்தான்
+life.clothing,zipper,ஜிப்
+life.clothing,sleeve,சட்டைக்கை
+life.clothing,collar,காலர்
+life.clothing,pajamas,உறங்கும் உடை
+life.clothing,traditional dress,பாரம்பரிய உடை
+life.clothing,headscarf,தலைத்துணி
+life.clothing,turban,தலைப்பாகை
+life.clothing,cap,சிறு தொப்பி
+life.clothing,raincoat,மழைக்கோட்டு
+life.clothing,gloves clothing,குளிர்காலக் கையுறை
+life.clothing,umbrella,குடை
+life.clothing,uniform clothing,சீருடை ஆடை
+home.furniture,sofa bed,சோபா படுக்கை
+home.furniture,bunk bed,அடுக்குப் படுக்கை
+home.furniture,dressing table,அலங்கார மேசை
+home.furniture,wall shelf,சுவர் அடுக்கு
+home.furniture,office chair,அலுவலக நாற்காலி
+home.furniture,folding chair,மடக்கு நாற்காலி
+home.furniture,chest,பெட்டகம்
+home.furniture,screen divider,மறைப்புத் தட்டி
+home.house_rooms,dining room,உணவறை
+home.house_rooms,children's room,குழந்தைகள் அறை
+home.house_rooms,prayer room,தொழுகை அறை
+home.house_rooms,terrace,திறந்த மொட்டைமாடி
+home.house_rooms,porch,திண்ணை
+home.house_rooms,courtyard,வீட்டு முற்றம்
+home.house_rooms,pantry,பொருள் அறை
+home.house_rooms,stairs,மாடிப்படி
+home.house_rooms,chimney,புகைபோக்கி
+home.house_rooms,fence,வேலி
+home.tools_repair,paint,வண்ணப்பூச்சு
+home.tools_repair,paint roller,பூச்சு உருளை
+home.tools_repair,wire,மின்கம்பி
+home.tools_repair,pipe,குழாய்
+home.tools_repair,tap,நீர்க்குழாய்
+home.tools_repair,leak,கசிவு
+home.tools_repair,crack,விரிசல்
+home.tools_repair,hole,துளை
+home.tools_repair,tool,கருவி
+home.tools_repair,measure,அளத்தல்
+home.tools_repair,tighten,இறுக்குதல்
+home.tools_repair,loosen,தளர்த்துதல்
+home.tools_repair,paint wall,சுவருக்கு வண்ணம் பூசுதல்
+home.electronics,earphones,காதொலிக் கருவி
+home.electronics,microphone,ஒலிவாங்கி
+home.electronics,webcam,வலை கேமரா
+home.electronics,hard drive,வன்தட்டு
+home.electronics,wifi,வைஃபை
+home.electronics,bluetooth,புளூடூத்
+home.electronics,touch screen,தொடுதிரை
+home.electronics,fan,மின்விசிறி
+home.electronics,air conditioner,குளிரூட்டி
+home.electronics,heater,வெப்பமூட்டி
+home.electronics,refrigerator,குளிர்சாதனப் பெட்டி
+home.electronics,microwave,மைக்ரோவேவ்
+home.electronics,vacuum cleaner,வெற்றிடச் சுத்திகரிப்பான்
+home.electronics,water heater,வெந்நீர்க் கருவி
+home.electronics,electric kettle,மின் கெண்டி
+home.electronics,remote battery,ரிமோட் மின்கலம்
+home.electronics,power cut,மின்தடை
+home.electronics,turn on,இயக்குதல்
+home.electronics,turn off,அணைத்தல்
+home.electronics,charge,மின்னேற்றம் செய்தல்
+home.electronics,plug in,மின்செருகியில் இணைத்தல்
+life.drinks,cup of tea,ஒரு கோப்பை தேநீர்
+life.drinks,cup of water,ஒரு கோப்பை தண்ணீர்
+life.drinks,glass,குவளை
+life.drinks,bottle,புட்டி
+life.drinks,jug,குடம்
+life.drinks,straw,உறிஞ்சு குழல்
+life.drinks,sugar in tea,தேநீரில் சர்க்கரை
+life.drinks,black tea,கருப்புத் தேநீர்
+life.drinks,spiced tea,மசாலாத் தேநீர்
+life.drinks,sweet drink,இனிப்புப் பானம்
+life.drinks,sip,மிடறு
+life.drinks,quench thirst,தாகம் தணித்தல்
+life.drinks,pour water,தண்ணீர் ஊற்றுதல்
+life.drinks,boiled water,கொதித்த நீர்
+life.dairy_bakery,paneer,பனீர்
+life.dairy_bakery,naan,நான்
+life.dairy_bakery,roti,சப்பாத்தி
+life.dairy_bakery,paratha,பரோட்டா
+life.dairy_bakery,sandwich,சாண்ட்விச்
+life.dairy_bakery,pizza,பீட்சா
+life.dairy_bakery,cereal,தானிய உணவு
+life.dairy_bakery,omelette,ஆம்லெட்
+life.dairy_bakery,boiled egg,அவித்த முட்டை
+life.dairy_bakery,fried egg,பொரித்த முட்டை
+life.dairy_bakery,whipped cream,அடித்த கிரீம்
+life.dairy_bakery,loaf,ரொட்டிக் கட்டி
+life.dairy_bakery,crumb,துகள்
+life.dairy_bakery,crust,ரொட்டியின் மேலோடு
+life.meat_fish,rice and chicken,சோறும் கோழியும்
+life.meat_fish,fish curry,மீன் குழம்பு
+life.meat_fish,chicken breast,கோழி நெஞ்சுப் பகுதி
+life.meat_fish,goat meat,வெள்ளாட்டிறைச்சி
+life.meat_fish,sausage,இறைச்சிக் கூழ்ப் பொதி
+life.meat_fish,fresh meat,புதிய இறைச்சி
+life.meat_fish,fishing net,மீன்பிடி வலை
+life.meat_fish,fishbone,மீன் முள்
+life.meat_fish,egg,கோழி முட்டை
+life.restaurant,waitress,பரிமாறும் பெண்
+life.restaurant,buffet,பஃபே
+life.restaurant,fast food,துரித உணவு
+life.restaurant,café,கஃபே
+life.restaurant,canteen,உணவுக் கூடம்
+life.restaurant,sweet dish,இனிப்புப் பண்டம்
+life.restaurant,spicy food,காரமான உணவு
+life.restaurant,not spicy,காரமில்லாத உணவு
+life.restaurant,water please,தண்ணீர் தாருங்கள்
+life.restaurant,the bill please,கட்டணச் சீட்டு தாருங்கள்
+life.restaurant,enjoy your meal,இனிய உணவு அமையட்டும்
+life.restaurant,I am vegetarian,நான் சைவம்
+life.restaurant,salt shaker,உப்பு ஜாடி
+life.restaurant,tray,தாம்பாளம்
+life.personal_care,shaving,முகச்சவரம்
+life.personal_care,brushing teeth,பல் துலக்குதல்
+life.personal_care,washing hair,தலை கழுவுதல்
+life.personal_care,trimming nails,நகம் வெட்டுதல்
+life.personal_care,combing hair,முடி சீவுதல்
+life.personal_care,ablution,உளூ
+life.personal_care,bathroom mirror,கழிப்பறைக் கண்ணாடி
+life.personal_care,bath towel,குளியல் துண்டு
+life.personal_care,hair dryer,முடி உலர்த்தி
+life.personal_care,cream,கிரீம் பூச்சு
+life.personal_care,henna,மருதாணி
+life.personal_care,kohl,கண்மை
+life.personal_care,oil massage,எண்ணெய்த் தேய்ப்பு
+life.medical,sick,நோயுற்ற
+life.medical,sore throat,தொண்டை வலி
+life.medical,runny nose,மூக்கொழுகல்
+life.medical,sneeze,தும்மல்
+life.medical,dizzy,தலைசுற்றல்
+life.medical,vomit,வாந்தி
+life.medical,diarrhea,வயிற்றுப்போக்கு
+life.medical,rash,தோல் தடிப்பு
+life.medical,swelling,வீக்கம்
+life.medical,X-ray,எக்ஸ்-ரே
+life.medical,vaccination,தடுப்பூசி
+life.medical,eye drops,கண் சொட்டு மருந்து
+life.medical,cough syrup,இருமல் மருந்து
+life.medical,painkiller,வலி நிவாரணி
+life.medical,ointment,களிம்பு
+life.medical,wheelchair,சக்கர நாற்காலி
+life.medical,crutches,ஊன்றுகோல்
+life.medical,health,உடல்நலம்
+life.medical,rest,ஓய்வு
+life.shopping,bargain,பேரம் பேசுதல்
+life.shopping,sale,விற்பனைத் தள்ளுபடி
+life.shopping,brand,வணிகப் பெயர்
+life.shopping,label,ஒட்டுச்சீட்டு
+life.shopping,fresh,புத்தம்புதிய
+life.shopping,packet,பொட்டலம்
+life.shopping,weigh,எடை போடுதல்
+life.shopping,scale shop,கடைத் தராசு
+life.shopping,try on,போட்டுப் பார்த்தல்
+life.shopping,fitting room,உடை மாற்றும் அறை
+life.shopping,return,திருப்பிக் கொடுத்தல்
+life.shopping,refund,பணத் திரும்பப்பெறல்
+life.shopping,online shopping,இணையவழிக் கொள்முதல்
+life.shopping,delivery,வீடு தேடி வழங்கல்
+life.shopping,order online,இணையத்தில் கோருதல்
+life.shopping,shopping mall,வணிக வளாகம்
+life.shopping,grocery store,மளிகைக் கடை
+life.hobbies,reading books,புத்தகம் வாசித்தல்
+life.hobbies,painting pictures,ஓவியம் வரைதல்
+life.hobbies,taking photos,புகைப்படம் எடுத்தல்
+life.hobbies,growing plants,செடி வளர்த்தல்
+life.hobbies,bird watching,பறவை நோக்குதல்
+life.hobbies,walking in the park,பூங்காவில் நடத்தல்
+life.hobbies,board game,பலகை விளையாட்டு
+life.hobbies,carrom,கேரம்
+life.hobbies,ludo,லூடோ
+life.hobbies,jigsaw,ஜிக்சா புதிர்
+life.hobbies,embroidery,பூத்தையல்
+life.hobbies,pottery,மட்பாண்டக் கலை
+life.hobbies,woodwork,மரவேலை
+life.hobbies,storytelling,கதை சொல்லுதல்
+life.hobbies,learning languages,மொழிகள் கற்றல்
+life.hobbies,memorizing,மனப்பாடப் பயிற்சி
+life.hobbies,exploring,ஆராய்தல்
