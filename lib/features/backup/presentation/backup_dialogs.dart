@@ -119,42 +119,6 @@ class _PasswordDialogState extends State<_PasswordDialog> {
 
 enum BackupDestination { save, share }
 
-/// Where the finished backup goes: saved on the phone, or sent to any app
-/// (Drive, WhatsApp, e-mail...). Returns null when cancelled.
-Future<BackupDestination?> askBackupDestination(BuildContext context) {
-  final l10n = context.l10n;
-  return showDialog<BackupDestination>(
-    context: context,
-    builder: (ctx) => AlertDialog(
-      title: Text(l10n.backupCreated),
-      content: Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Icon(Icons.cloud_upload_outlined, size: 20, color: ctx.lux.ink2),
-          const SizedBox(width: Space.xs),
-          Expanded(child: Text(l10n.backupDriveHint, style: ctx.text.bodyMedium)),
-        ],
-      ),
-      actionsOverflowButtonSpacing: Space.xs,
-      actions: [
-        TextButton(onPressed: () => Navigator.pop(ctx), child: Text(l10n.actionCancel)),
-        OutlinedButton.icon(
-          key: const Key('backupShare'),
-          icon: const Icon(Icons.ios_share_rounded),
-          label: Text(l10n.actionShare),
-          onPressed: () => Navigator.pop(ctx, BackupDestination.share),
-        ),
-        FilledButton.icon(
-          key: const Key('backupSave'),
-          icon: const Icon(Icons.download_rounded),
-          label: Text(l10n.actionSave),
-          onPressed: () => Navigator.pop(ctx, BackupDestination.save),
-        ),
-      ],
-    ),
-  );
-}
-
 /// Second, typed confirmation for erasing all data. Returns true only when
 /// the user typed the localized confirmation word and confirmed.
 Future<bool> confirmEraseByTyping(BuildContext context) async =>

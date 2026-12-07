@@ -259,7 +259,8 @@ String packCode(String tag) => tag == 'zh-TW' ? 'zh_Hant' : tag.split('-').first
 /// ([appCode]), then the app-language pack through the English bridge, Arabic itself only when
 /// the app is Arabic, then English the same ways. Arabic is never a last resort for another app
 /// language: a card must not silently come out in a language the learner did not choose, so the
-/// word is left out instead.
+/// word is left out instead. With [englishFallback] false (a pair chosen on purpose) English is not
+/// used as a filler either, so both sides of every card are in the two chosen languages.
 String? packMeaning(
   String key, {
   required WordPack learn,
@@ -270,6 +271,7 @@ String? packMeaning(
   required Map<String, String> enByArabic,
   String appCode = '',
   Map<String, String> enKeyByWord = const {},
+  bool englishFallback = true,
 }) {
   final ar = learn.fallbackMeanings[key];
   final gloss = learn.glosses[key] ?? const <String, String>{};
@@ -279,9 +281,7 @@ String? packMeaning(
       gloss[arabicApp ? 'ar' : appCode] ??
       (viaEnglish == null ? null : mine.items[viaEnglish]) ??
       (arabicApp ? ar : null) ??
-      en.items[key] ??
-      enByArabic[ar] ??
-      gloss['en'];
+      (englishFallback ? en.items[key] ?? enByArabic[ar] ?? gloss['en'] : null);
 }
 
 /// Concept keys of [learn] that also have a word in [mine]: a concept missing in one language of

@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Daripada fail",
   "speechTitle": "Pertuturan",
   "speechAppLanguage": "Bahasa apl",
-  "speechFrontLanguage": "Bahasa depan",
-  "speechBackLanguage": "Bahasa belakang",
   "speechRepeat": "Ulang setiap bacaan",
   "speechRate": "Kelajuan",
   "speechAutoRead": "Baca soalan secara automatik",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Pilihan. Biarkan kosong tanpa kata laluan, atau gunakan sekurang-kurangnya {count} aksara. Kata laluan yang hilang tidak boleh dipulihkan.",
   "engageShareTasks": "Merancang hari saya dengan Deep Focus — tugas dan pemasa fokus yang tenang dalam satu aplikasi ringkas ✅\nCuba percuma di Google Play:",
   "engageShareGoals": "Menuju matlamat saya dengan Deep Focus — langkah kecil, dijejak dengan tenang 🎯\nCuba percuma di Google Play:",
-  "engageShareSounds": "Fokus dengan bunyi alam yang menenangkan dalam Deep Focus — hujan, ombak laut dan burung hutan 🌿\nCuba percuma di Google Play:"
+  "engageShareSounds": "Fokus dengan bunyi alam yang menenangkan dalam Deep Focus — hujan, ombak laut dan burung hutan 🌿\nCuba percuma di Google Play:",
+  "pairTitle": "Pasangan bahasa",
+  "pairLearn": "Saya belajar",
+  "pairMine": "Bahasa saya",
+  "pairSwap": "Tukar bahasa"
 }

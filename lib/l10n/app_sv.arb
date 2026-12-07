@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Från fil",
   "speechTitle": "Tal",
   "speechAppLanguage": "Appens språk",
-  "speechFrontLanguage": "Framsidans språk",
-  "speechBackLanguage": "Baksidans språk",
   "speechRepeat": "Upprepa varje uppläsning",
   "speechRate": "Hastighet",
   "speechAutoRead": "Läs upp frågan automatiskt",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Valfritt. Lämna tomt för inget lösenord, eller använd minst {count} tecken. Ett förlorat lösenord kan inte återställas.",
   "engageShareTasks": "Jag planerar dagen med Deep Focus — uppgifter och en lugn fokustimer i en enkel app ✅\nProva gratis på Google Play:",
   "engageShareGoals": "Jag arbetar mot mina mål med Deep Focus — små steg, följda i lugn och ro 🎯\nProva gratis på Google Play:",
-  "engageShareSounds": "Jag fokuserar med lugna naturljud i Deep Focus — regn, havsvågor och skogsfåglar 🌿\nProva gratis på Google Play:"
+  "engageShareSounds": "Jag fokuserar med lugna naturljud i Deep Focus — regn, havsvågor och skogsfåglar 🌿\nProva gratis på Google Play:",
+  "pairTitle": "Språkpar",
+  "pairLearn": "Jag lär mig",
+  "pairMine": "Mitt språk",
+  "pairSwap": "Byt språk"
 }

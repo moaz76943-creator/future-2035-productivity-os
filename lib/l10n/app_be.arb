@@ -884,8 +884,6 @@
   "flashcardsImportFile": "З файла",
   "speechTitle": "Маўленне",
   "speechAppLanguage": "Мова праграмы",
-  "speechFrontLanguage": "Мова пярэдняга боку",
-  "speechBackLanguage": "Мова адваротнага боку",
   "speechRepeat": "Паўтараць кожнае чытанне",
   "speechRate": "Хуткасць",
   "speechAutoRead": "Чытаць пытанне аўтаматычна",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Неабавязкова. Пакіньце пустым — без пароля, або ўвядзіце мінімум {count} сімвалаў. Згублены пароль аднавіць нельга.",
   "engageShareTasks": "Планую дзень з Deep Focus — задачы і спакойны таймер засяроджання ў адной простай праграме ✅\nПаспрабуйце бясплатна ў Google Play:",
   "engageShareGoals": "Іду да сваіх мэт з Deep Focus — невялікія крокі, спакойны ўлік 🎯\nПаспрабуйце бясплатна ў Google Play:",
-  "engageShareSounds": "Засяроджваюся пад спакойныя гукі прыроды ў Deep Focus — дождж, хвалі акіяна і птушкі ў лесе 🌿\nПаспрабуйце бясплатна ў Google Play:"
+  "engageShareSounds": "Засяроджваюся пад спакойныя гукі прыроды ў Deep Focus — дождж, хвалі акіяна і птушкі ў лесе 🌿\nПаспрабуйце бясплатна ў Google Play:",
+  "pairTitle": "Пара моў",
+  "pairLearn": "Я вывучаю",
+  "pairMine": "Мая мова",
+  "pairSwap": "Памяняць мовы"
 }

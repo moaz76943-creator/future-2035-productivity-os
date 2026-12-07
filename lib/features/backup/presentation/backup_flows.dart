@@ -12,26 +12,30 @@ import '../../settings/application/settings_providers.dart';
 import '../application/backup_status.dart';
 import '../application/backup_ui.dart';
 import 'backup_dialogs.dart';
+import 'backup_options.dart';
 
-/// Optional password → backup → save on the phone or share to any app.
+/// One dialog (no password by default, a password only if asked for) → backup,
+/// checked by reading it back → save on the phone or share to any app.
 Future<void> createBackupFlow(BuildContext context, WidgetRef ref) async {
   final l10n = context.l10n;
-  final password = await askBackupPassword(context, confirm: true);
-  if (password == null || !context.mounted) return;
+  final choice = await askBackupOptions(context);
+  if (choice == null || !context.mounted) return;
+  final password = choice.password;
   final service = ref.read(backupServiceProvider);
   final files = ref.read(backupFilesProvider);
   final now = ref.read(clockProvider).now();
   try {
-    final bytes = await runWithProgress(
-      context,
-      password.isEmpty ? l10n.stateLoading : l10n.backupCreating,
-      () => service.export(password: password, now: now),
-    );
+    final bytes = await runWithProgress(context, l10n.backupCreating, () async {
+      final out = await service.export(password: password, now: now);
+      // A file that cannot be opened again must never be reported as saved. Without a
+      // password the check is instant; with one it would derive the key twice, and the
+      // encrypted format is covered by its own tests.
+      if (password.isEmpty) await service.inspect(out, '');
+      return out;
+    });
     if (!context.mounted) return;
-    final destination = await askBackupDestination(context);
-    if (destination == null || !context.mounted) return;
     final name = backupFileName(now);
-    final result = destination == BackupDestination.share
+    final result = choice.destination == BackupDestination.share
         ? await files.share(name, bytes, subject: l10n.backupShareSubject)
         : await files.save(name, bytes, subject: l10n.backupShareSubject);
     if (!context.mounted) return;

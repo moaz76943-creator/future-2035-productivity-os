@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Din fișier",
   "speechTitle": "Vorbire",
   "speechAppLanguage": "Limba aplicației",
-  "speechFrontLanguage": "Limba feței",
-  "speechBackLanguage": "Limba versoului",
   "speechRepeat": "Repetă fiecare citire",
   "speechRate": "Viteză",
   "speechAutoRead": "Citește automat întrebarea",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Opțional. Lasă gol pentru fără parolă sau folosește cel puțin {count} caractere. O parolă pierdută nu poate fi recuperată.",
   "engageShareTasks": "Îmi planific ziua cu Deep Focus — sarcini și un temporizator de concentrare liniștit într-o singură aplicație simplă ✅\nÎncearc-o gratuit pe Google Play:",
   "engageShareGoals": "Mă apropii de obiectivele mele cu Deep Focus — pași mici, urmăriți cu calm 🎯\nÎncearc-o gratuit pe Google Play:",
-  "engageShareSounds": "Mă concentrez cu sunete liniștitoare ale naturii în Deep Focus — ploaie, valuri de mare și păsări din pădure 🌿\nÎncearc-o gratuit pe Google Play:"
+  "engageShareSounds": "Mă concentrez cu sunete liniștitoare ale naturii în Deep Focus — ploaie, valuri de mare și păsări din pădure 🌿\nÎncearc-o gratuit pe Google Play:",
+  "pairTitle": "Pereche de limbi",
+  "pairLearn": "Învăț",
+  "pairMine": "Limba mea",
+  "pairSwap": "Schimbă limbile"
 }

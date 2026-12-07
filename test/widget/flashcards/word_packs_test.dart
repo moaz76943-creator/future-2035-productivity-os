@@ -159,11 +159,11 @@ void main() {
       overrides: [wordPackSourceProvider.overrideWithValue(_Packs())],
     );
     await settle(tester);
-    // The app is English: its meaning language is English (shown once, on the back tile) and
+    // The app is English: its meaning language is English (shown once, on the pair bar) and
     // English is not offered as a language to learn.
-    expect(find.byKey(const Key('wordPacksBack')), findsOneWidget);
+    expect(find.byKey(const Key('pairMine')), findsOneWidget);
     expect(find.text('English'), findsOneWidget);
-    await tester.tap(find.byKey(const Key('wordPacksBack')));
+    await tester.tap(find.byKey(const Key('pairMine')));
     await settle(tester);
     // While choosing, the current meaning language stays in the list, ticked.
     expect(find.byIcon(Icons.check_circle_rounded), findsOneWidget);
@@ -184,6 +184,39 @@ void main() {
     expect(cards!.map((c) => c.front), containsAll(['sofa', 'lamp']));
     expect(cards.any((c) => c.back.contains('das Sofa')), isTrue);
     expect(cards.any((c) => c.back.contains('sofa')), isFalse);
+    await closeEnv(tester, env);
+  });
+
+  testWidgets('the pair bar swaps the learned and the meaning language in one tap', (tester) async {
+    final env = TestEnv();
+    await pumpScreen(
+      tester,
+      const Scaffold(
+        body: WordPacksSheet(learn: 'de', back: 'en'),
+      ),
+      env: env,
+      overrides: [wordPackSourceProvider.overrideWithValue(_Packs())],
+    );
+    await settle(tester);
+    // Opened on the given pair: German is learned, English is the meaning language.
+    expect(
+      find.descendant(of: find.byKey(const Key('pairLearn')), matching: find.text('Deutsch')),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(of: find.byKey(const Key('pairMine')), matching: find.text('English')),
+      findsOneWidget,
+    );
+    await tester.tap(find.byKey(const Key('pairSwap')));
+    await settle(tester);
+    expect(
+      find.descendant(of: find.byKey(const Key('pairLearn')), matching: find.text('English')),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(of: find.byKey(const Key('pairMine')), matching: find.text('Deutsch')),
+      findsOneWidget,
+    );
     await closeEnv(tester, env);
   });
 }

@@ -85,14 +85,14 @@ void main() {
     await tester.tap(find.byKey(const Key('backupCenterNow')));
     await pumpFrames(tester);
 
-    // The password dialog is shown on top of the page.
-    expect(find.byKey(const ValueKey('backup-password')), findsOneWidget);
+    // One dialog: no password unless the user switches it on.
+    expect(find.byKey(const ValueKey('backup-password')), findsNothing);
+    await tester.tap(find.byKey(const Key('backupProtect')));
+    await pumpFrames(tester);
     await tester.enterText(find.byKey(const ValueKey('backup-password')), 'long enough pw');
     await tester.enterText(find.byKey(const ValueKey('backup-password-confirm')), 'long enough pw');
-    await tester.tap(find.text('Create'));
-    await pumpFrames(tester, 10);
     await tester.tap(find.byKey(const Key('backupSave')));
-    await pumpFrames(tester);
+    await pumpFrames(tester, 10);
 
     expect(files.savedName, endsWith('.$backupExtension'));
     expect(files.savedBytes!.sublist(0, 4), BackupService.magic);
@@ -143,11 +143,9 @@ void main() {
     await settle(tester);
     await tester.tap(find.byKey(const Key('backupCenterNow')));
     await pumpFrames(tester);
-    // Both password fields stay empty: no password.
-    await tester.tap(find.text('Create'));
-    await pumpFrames(tester, 10);
+    // No password: Share straight away.
     await tester.tap(find.byKey(const Key('backupShare')));
-    await pumpFrames(tester);
+    await pumpFrames(tester, 10);
 
     expect(files.savedName, isNull);
     expect(files.sharedName, endsWith('.$backupExtension'));

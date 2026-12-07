@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Uit bestand",
   "speechTitle": "Spraak",
   "speechAppLanguage": "Taal van de app",
-  "speechFrontLanguage": "Taal van de voorkant",
-  "speechBackLanguage": "Taal van de achterkant",
   "speechRepeat": "Elke voorlezing herhalen",
   "speechRate": "Snelheid",
   "speechAutoRead": "De vraag automatisch voorlezen",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Optioneel. Laat leeg voor geen wachtwoord, of gebruik minstens {count} tekens. Een kwijtgeraakt wachtwoord is niet te herstellen.",
   "engageShareTasks": "Mijn dag plannen met Deep Focus — taken en een rustige focustimer in één eenvoudige app ✅\nProbeer het gratis op Google Play:",
   "engageShareGoals": "Met Deep Focus werk ik aan mijn doelen — kleine stappen, rustig bijgehouden 🎯\nProbeer het gratis op Google Play:",
-  "engageShareSounds": "Focussen met rustige natuurgeluiden in Deep Focus — regen, zeegolven en bosvogels 🌿\nProbeer het gratis op Google Play:"
+  "engageShareSounds": "Focussen met rustige natuurgeluiden in Deep Focus — regen, zeegolven en bosvogels 🌿\nProbeer het gratis op Google Play:",
+  "pairTitle": "Taalpaar",
+  "pairLearn": "Ik leer",
+  "pairMine": "Mijn taal",
+  "pairSwap": "Talen wisselen"
 }

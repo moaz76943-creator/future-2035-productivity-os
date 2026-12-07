@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Од датотека",
   "speechTitle": "Говор",
   "speechAppLanguage": "Јазик на апликацијата",
-  "speechFrontLanguage": "Јазик на предната страна",
-  "speechBackLanguage": "Јазик на задната страна",
   "speechRepeat": "Повтори го секое читање",
   "speechRate": "Брзина",
   "speechAutoRead": "Автоматски прочитај го прашањето",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "По избор. Оставете празно за без лозинка или користете најмалку {count} знаци. Изгубена лозинка не може да се врати.",
   "engageShareTasks": "Го планирам денот со Deep Focus — задачи и мирен тајмер за фокус во една едноставна апликација ✅\nОбидете се бесплатно на Google Play:",
   "engageShareGoals": "Одам кон своите цели со Deep Focus — мали чекори, мирно следени 🎯\nОбидете се бесплатно на Google Play:",
-  "engageShareSounds": "Се фокусирам со мирни звуци од природата во Deep Focus — дожд, морски бранови и шумски птици 🌿\nОбидете се бесплатно на Google Play:"
+  "engageShareSounds": "Се фокусирам со мирни звуци од природата во Deep Focus — дожд, морски бранови и шумски птици 🌿\nОбидете се бесплатно на Google Play:",
+  "pairTitle": "Јазичен пар",
+  "pairLearn": "Учам",
+  "pairMine": "Мојот јазик",
+  "pairSwap": "Замени ги јазиците"
 }

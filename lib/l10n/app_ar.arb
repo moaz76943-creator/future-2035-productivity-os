@@ -884,8 +884,6 @@
   "flashcardsImportFile": "من ملف",
   "speechTitle": "النطق الصوتي",
   "speechAppLanguage": "لغة التطبيق",
-  "speechFrontLanguage": "لغة الوجه الأمامي",
-  "speechBackLanguage": "لغة الوجه الخلفي",
   "speechRepeat": "تكرار كل قراءة",
   "speechRate": "السرعة",
   "speechAutoRead": "قراءة السؤال تلقائيًا",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "اختياري. اتركها فارغة بدون كلمة مرور، أو استخدم {count} أحرف على الأقل. لا يمكن استرجاع كلمة مرور مفقودة.",
   "engageShareTasks": "أنظّم يومي مع Deep Focus — مهام ومؤقت تركيز هادئ في تطبيق واحد بسيط ✅\nجرّبه مجاناً من هنا:",
   "engageShareGoals": "أعمل نحو أهدافي مع Deep Focus — خطوات صغيرة أتابعها بهدوء 🎯\nجرّبه مجاناً من هنا:",
-  "engageShareSounds": "أركّز مع أصوات الطبيعة الهادئة على Deep Focus — مطر وأمواج وطيور الغابة 🌿\nجرّبه مجاناً من هنا:"
+  "engageShareSounds": "أركّز مع أصوات الطبيعة الهادئة على Deep Focus — مطر وأمواج وطيور الغابة 🌿\nجرّبه مجاناً من هنا:",
+  "pairTitle": "زوج اللغات",
+  "pairLearn": "أتعلّم",
+  "pairMine": "لغتي",
+  "pairSwap": "تبديل اللغتين"
 }

@@ -884,8 +884,6 @@
   "flashcardsImportFile": "파일에서",
   "speechTitle": "음성",
   "speechAppLanguage": "앱 언어",
-  "speechFrontLanguage": "앞면 언어",
-  "speechBackLanguage": "뒷면 언어",
   "speechRepeat": "읽기 반복",
   "speechRate": "속도",
   "speechAutoRead": "질문 자동으로 읽기",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "선택 사항입니다. 비밀번호 없이 만들려면 비워 두거나 {count}자 이상 입력하세요. 잃어버린 비밀번호는 복구할 수 없습니다.",
   "engageShareTasks": "Deep Focus로 하루를 계획해요 — 할 일과 차분한 집중 타이머를 하나의 간단한 앱에서 ✅\nGoogle Play에서 무료로 사용해 보세요:",
   "engageShareGoals": "Deep Focus로 목표를 향해 나아가요 — 작은 걸음을 차분하게 기록해요 🎯\nGoogle Play에서 무료로 사용해 보세요:",
-  "engageShareSounds": "Deep Focus에서 차분한 자연의 소리로 집중해요 — 비, 파도, 숲속의 새 🌿\nGoogle Play에서 무료로 사용해 보세요:"
+  "engageShareSounds": "Deep Focus에서 차분한 자연의 소리로 집중해요 — 비, 파도, 숲속의 새 🌿\nGoogle Play에서 무료로 사용해 보세요:",
+  "pairTitle": "언어 쌍",
+  "pairLearn": "배우는 언어",
+  "pairMine": "내 언어",
+  "pairSwap": "언어 바꾸기"
 }

@@ -209,52 +209,58 @@ void main() {
     });
   }
 
-  testWidgets('create backup validates an optional password then saves the file', (tester) async {
-    final files = FakeBackupFiles();
-    final env2 = TestEnv();
-    await pumpScreen(
-      tester,
-      const SettingsScreen(),
-      env: env2,
-      overrides: [
-        backupFilesProvider.overrideWithValue(files),
-        backupServiceProvider.overrideWithValue(
-          BackupService(
-            env2.db,
-            kdf: Argon2id(memory: 256, iterations: 1, parallelism: 1, hashLength: 32),
+  testWidgets(
+    'create backup: no password by default; an optional one is validated, then the file is saved',
+    (tester) async {
+      final files = FakeBackupFiles();
+      final env2 = TestEnv();
+      await pumpScreen(
+        tester,
+        const SettingsScreen(),
+        env: env2,
+        overrides: [
+          backupFilesProvider.overrideWithValue(files),
+          backupServiceProvider.overrideWithValue(
+            BackupService(
+              env2.db,
+              kdf: Argon2id(memory: 256, iterations: 1, parallelism: 1, hashLength: 32),
+            ),
           ),
-        ),
-      ],
-    );
-    await settle(tester);
-    final backup = find.byKey(const ValueKey('settings-backup'));
-    await scrollTo(tester, backup);
-    await tester.tap(backup);
-    await settle(tester);
+        ],
+      );
+      await settle(tester);
+      final backup = find.byKey(const ValueKey('settings-backup'));
+      await scrollTo(tester, backup);
+      await tester.tap(backup);
+      await settle(tester);
 
-    await tester.enterText(find.byKey(const ValueKey('backup-password')), 'short');
-    await tester.tap(find.text(en.actionCreate));
-    await tester.pump();
-    expect(find.text(en.backupPasswordShort), findsOneWidget);
+      await tester.tap(find.byKey(const Key('backupProtect')));
+      await tester.pump();
+      await tester.enterText(find.byKey(const ValueKey('backup-password')), 'short');
+      await tester.tap(find.byKey(const Key('backupSave')));
+      await tester.pump();
+      expect(find.text(en.backupPasswordShort), findsOneWidget);
 
-    await tester.enterText(find.byKey(const ValueKey('backup-password')), 'long enough pw');
-    await tester.enterText(find.byKey(const ValueKey('backup-password-confirm')), 'different pw');
-    await tester.tap(find.text(en.actionCreate));
-    await tester.pump();
-    expect(find.text(en.backupPasswordMismatch), findsOneWidget);
+      await tester.enterText(find.byKey(const ValueKey('backup-password')), 'long enough pw');
+      await tester.enterText(find.byKey(const ValueKey('backup-password-confirm')), 'different pw');
+      await tester.tap(find.byKey(const Key('backupSave')));
+      await tester.pump();
+      expect(find.text(en.backupPasswordMismatch), findsOneWidget);
 
-    await tester.enterText(find.byKey(const ValueKey('backup-password-confirm')), 'long enough pw');
-    await tester.tap(find.text(en.actionCreate));
-    await pumpFrames(tester, 10);
-    // The finished backup goes where the user chooses: here, onto the phone.
-    await tester.tap(find.byKey(const Key('backupSave')));
-    await pumpFrames(tester);
-    expect(files.savedName, 'future-os-20261116.f35b');
-    expect(files.savedBytes!.sublist(0, 4), BackupService.magic);
-    expect(BackupService.needsPassword(files.savedBytes!), isTrue);
-    expect(find.text(en.backupSaved), findsOneWidget);
-    await closeEnv(tester, env2);
-  });
+      await tester.enterText(
+        find.byKey(const ValueKey('backup-password-confirm')),
+        'long enough pw',
+      );
+      // The finished backup goes where the user chooses: here, onto the phone.
+      await tester.tap(find.byKey(const Key('backupSave')));
+      await pumpFrames(tester, 10);
+      expect(files.savedName, 'future-os-20261116.f35b');
+      expect(files.savedBytes!.sublist(0, 4), BackupService.magic);
+      expect(BackupService.needsPassword(files.savedBytes!), isTrue);
+      expect(find.text(en.backupSaved), findsOneWidget);
+      await closeEnv(tester, env2);
+    },
+  );
 
   testWidgets('large text in Russian lays out without overflow', (tester) async {
     final env = await pumpScreen(tester, const SettingsScreen(), localeTag: 'ru');
