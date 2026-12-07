@@ -88,7 +88,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | dv | 738 | 0 | 8 | advanced_topics.society_and_tech.dv_b2_005: longer than 48 characters |
 | lt | 2483 | 0 | 8 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | or | 1591 | 0 | 8 | home.colors.navy: duplicate of home.colors.indigo |
-| el | 5642 | 0 | 7 | advanced_topics.society_and_tech.el_b2_002: longer than 48 characters |
+| el | 7416 | 0 | 7 | advanced_topics.society_and_tech.el_b2_002: longer than 48 characters |
 | fr | 3188 | 0 | 7 | basics.numbers_and_time.general.fr_0808: punctuation at the edge |
 | gl | 2493 | 0 | 7 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ka | 2492 | 0 | 7 | home.bedroom.duvet: duplicate of home.bedroom.blanket |
@@ -115,7 +115,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | is | 2490 | 0 | 3 | life.family_traits.uncle: duplicate of life.family_traits.cousin |
 | tr | 4162 | 0 | 3 | study.prepositions.from: punctuation at the edge |
 | da | 2487 | 0 | 2 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
-| en | 3580 | 0 | 2 | v_en_00867: punctuation at the edge |
+| en | 4993 | 0 | 2 | v_en_00867: punctuation at the edge |
 | kn | 2436 | 0 | 2 | life.family_traits.polite: duplicate of life.family_traits.humble |
 | ne | 2484 | 0 | 2 | study.polite_phrases.could_you_help_me: punctuation at the edge |
 | pl | 6828 | 0 | 2 | v_pl_04300: longer than 48 characters |
