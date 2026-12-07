@@ -29,6 +29,33 @@
   "home.appliances.el_0173": "سخان ماء",
   "home.appliances.el_0174": "سلك توصيل كهربائي",
   "home.appliances.el_0175": "مفتاح الكهرباء",
+  "home.appliances.el_0773_a1": "ثلاجة",
+  "home.appliances.el_0774_a1": "غسالة ملابس",
+  "home.appliances.el_0775_a1": "غسالة صحون",
+  "home.appliances.el_0776_a1": "فرن كهربائي",
+  "home.appliances.el_0777_a1": "موقد غاز",
+  "home.appliances.el_0778_a1": "تلفزيون ذكي",
+  "home.appliances.el_0780_a1": "مكنسة يدوية",
+  "home.appliances.el_0781_a1": "مكيف هواء",
+  "home.appliances.el_0782_a1": "مروحة",
+  "home.appliances.el_0838_a2": "مايكرويف صغير",
+  "home.appliances.el_0839_a2": "غلاية كهربائية",
+  "home.appliances.el_0840_a2": "خلاط مطبخ",
+  "home.appliances.el_0841_a2": "محمصة خبز",
+  "home.appliances.el_0842_a2": "مجفف شعر",
+  "home.appliances.el_0843_a2": "آلة قهوة",
+  "home.appliances.el_0844_a2": "ريموت التلفزيون",
+  "home.appliances.el_0845_a2": "مقبس حائط",
+  "home.appliances.el_0846_a2": "مصباح توفير الطاقة",
+  "home.appliances.el_1510_a1": "مكنسة كهربائية",
+  "home.appliances.el_1586_a2": "غلاية شاي",
+  "home.appliances.el_1587_a2": "عصارة فواكه",
+  "home.appliances.el_3316_a2": "غلاية شاي",
+  "home.appliances.el_4182_a2": "عصارة فواكه",
+  "home.appliances.el_5829_a1": "موقد غاز",
+  "home.appliances.el_5835_a1": "مكنسة كهربائية",
+  "home.appliances.el_5906_a2": "مجفف شعر",
+  "home.appliances.el_6700_a1": "مكنسة كهربائية",
   "home.appliances.fan": "مروحة",
   "home.appliances.hair_dryer": "مجفف شعر",
   "home.appliances.iron": "مكواة",
@@ -743,6 +770,293 @@
   "world.transport_travel.taxi": "سيارة أجرة",
   "world.transport_travel.ticket": "تذكرة",
   "world.transport_travel.train": "قطار"
+ },
+ "gloss": {
+  "advanced_topics.society_and_tech.el_b2_001": {
+   "ar": "حماية الخصوصية الرقمية",
+   "en": "digital privacy protection",
+   "hi": "डिजिटल गोपनीयता सुरक्षा"
+  },
+  "advanced_topics.society_and_tech.el_b2_002": {
+   "ar": "تأثير وسائل التواصل",
+   "en": "social media impact",
+   "hi": "सोशल मीडिया प्रभाव"
+  },
+  "advanced_topics.society_and_tech.el_b2_003": {
+   "ar": "أخلاقيات الذكاء الاصطناعي",
+   "en": "ethical ai use",
+   "hi": "नैतिक एआई उपयोग"
+  },
+  "advanced_topics.society_and_tech.el_b2_004": {
+   "ar": "تسريع التحول الرقمي",
+   "en": "digital transformation acceleration",
+   "hi": "डिजिटल परिवर्तन त्वरण"
+  },
+  "advanced_topics.society_and_tech.el_b2_006": {
+   "ar": "التحول للطاقة المتجددة",
+   "en": "renewable energy transition",
+   "hi": "अक्षय ऊर्जा संक्रमण"
+  },
+  "advanced_topics.society_and_tech.el_b2_007": {
+   "ar": "تأثير الأتمتة",
+   "en": "automation impact",
+   "hi": "स्वचालन का प्रभाव"
+  },
+  "daily_life.home_and_city.el_home_01": {
+   "ar": "بيت",
+   "en": "house",
+   "hi": "घर"
+  },
+  "daily_life.home_and_city.el_home_02": {
+   "ar": "باب",
+   "en": "door",
+   "hi": "दरवाजा"
+  },
+  "daily_life.home_and_city.el_home_03": {
+   "ar": "نافذة",
+   "en": "window",
+   "hi": "खिड़की"
+  },
+  "daily_life.home_and_city.el_home_04": {
+   "ar": "شارع",
+   "en": "street",
+   "hi": "सड़क"
+  },
+  "daily_life.home_and_city.el_home_05": {
+   "ar": "مدينة",
+   "en": "city",
+   "hi": "शहर"
+  },
+  "daily_life.home_and_city.el_home_06": {
+   "ar": "حديقة",
+   "en": "garden",
+   "hi": "बगीचा"
+  },
+  "daily_life.home_and_city.el_home_07": {
+   "ar": "غرفة",
+   "en": "room",
+   "hi": "कमरा"
+  },
+  "home.appliances.el_0053": {
+   "ar": "غسالة صحون",
+   "en": "dishwasher",
+   "hi": "डिशवॉशर"
+  },
+  "home.appliances.el_0055": {
+   "ar": "موقد كهربائي",
+   "en": "electric stove",
+   "hi": "इलेक्ट्रिक चूल्हा"
+  },
+  "home.appliances.el_0116": {
+   "ar": "مايكرويف",
+   "en": "microwave",
+   "hi": "माइक्रोवेव"
+  },
+  "home.appliances.el_0117": {
+   "ar": "غلاية",
+   "en": "kettle",
+   "hi": "केतली"
+  },
+  "home.appliances.el_0118": {
+   "ar": "خلاط",
+   "en": "blender",
+   "hi": "ब्लेंडर"
+  },
+  "home.appliances.el_0121": {
+   "ar": "آلة القهوة",
+   "en": "coffee maker",
+   "hi": "कॉफी मेकर"
+  },
+  "home.appliances.el_0122": {
+   "ar": "جهاز التحكم",
+   "en": "remote control",
+   "hi": "रिमोट कंट्रोल"
+  },
+  "home.appliances.el_0169": {
+   "ar": "شفاط المطبخ",
+   "en": "range hood",
+   "hi": "रसोई की चिमनी"
+  },
+  "home.appliances.el_0171": {
+   "ar": "مجمد",
+   "en": "freezer",
+   "hi": "फ्रीजर"
+  },
+  "home.appliances.el_0172": {
+   "ar": "منقي الهواء",
+   "en": "air purifier",
+   "hi": "एयर प्यूरीफायर"
+  },
+  "home.appliances.el_0173": {
+   "ar": "سخان الماء",
+   "en": "water heater",
+   "hi": "वाटर हीटर"
+  },
+  "home.appliances.el_0174": {
+   "ar": "وصلة كهربائية",
+   "en": "extension cord",
+   "hi": "एक्सटेंशन कोड"
+  },
+  "home.appliances.el_0175": {
+   "ar": "مفتاح الكهرباء",
+   "en": "light switch",
+   "hi": "लाइट स्विच"
+  },
+  "home.appliances.el_0773_a1": {
+   "ar": "ثلاجة",
+   "en": "refrigerator",
+   "hi": "फ्रिज"
+  },
+  "home.appliances.el_0774_a1": {
+   "ar": "غسالة ملابس",
+   "en": "washing machine",
+   "hi": "वाशिंग मशीन"
+  },
+  "home.appliances.el_0775_a1": {
+   "ar": "غسالة صحون",
+   "en": "dishwasher",
+   "hi": "डिशवॉशर"
+  },
+  "home.appliances.el_0776_a1": {
+   "ar": "فرن كهربائي",
+   "en": "electric oven",
+   "hi": "इलेक्ट्रिक ओवन"
+  },
+  "home.appliances.el_0777_a1": {
+   "ar": "موقد غاز",
+   "en": "gas stove",
+   "hi": "गैस चूल्हा"
+  },
+  "home.appliances.el_0778_a1": {
+   "ar": "تلفزيون ذكي",
+   "en": "smart tv",
+   "hi": "स्मार्ट टीवी"
+  },
+  "home.appliances.el_0780_a1": {
+   "ar": "مكنسة يدوية",
+   "en": "handheld vacuum",
+   "hi": "हैंड वैक्यूम"
+  },
+  "home.appliances.el_0781_a1": {
+   "ar": "مكيف هواء",
+   "en": "air conditioner",
+   "hi": "एयर कंडीशनर"
+  },
+  "home.appliances.el_0782_a1": {
+   "ar": "مروحة",
+   "en": "room fan",
+   "hi": "कमरे का पंखा"
+  },
+  "home.appliances.el_0838_a2": {
+   "ar": "مايكرويف صغير",
+   "en": "small microwave",
+   "hi": "छोटा माइक्रोवेव"
+  },
+  "home.appliances.el_0839_a2": {
+   "ar": "غلاية كهربائية",
+   "en": "electric kettle",
+   "hi": "इलेक्ट्रिक केतली"
+  },
+  "home.appliances.el_0840_a2": {
+   "ar": "خلاط مطبخ",
+   "en": "blender",
+   "hi": "किचन ब्लेंडर"
+  },
+  "home.appliances.el_0841_a2": {
+   "ar": "محمصة خبز",
+   "en": "toaster",
+   "hi": "टोस्टर"
+  },
+  "home.appliances.el_0842_a2": {
+   "ar": "مجفف شعر",
+   "en": "hair dryer",
+   "hi": "हेयर ड्रायर"
+  },
+  "home.appliances.el_0843_a2": {
+   "ar": "آلة قهوة",
+   "en": "coffee maker",
+   "hi": "कॉफी मेकर"
+  },
+  "home.appliances.el_0844_a2": {
+   "ar": "ريموت التلفزيون",
+   "en": "tv remote",
+   "hi": "टीवी रिमोट"
+  },
+  "home.appliances.el_0845_a2": {
+   "ar": "مقبس حائط",
+   "en": "wall socket",
+   "hi": "दीवार सॉकेट"
+  },
+  "home.appliances.el_0846_a2": {
+   "ar": "مصباح توفير الطاقة",
+   "en": "energy saving bulb",
+   "hi": "एलईडी बल्ब"
+  },
+  "home.appliances.el_1510_a1": {
+   "ar": "مكنسة كهربائية",
+   "en": "vacuum cleaner",
+   "hi": "वैक्यूम क्लीनर"
+  },
+  "home.appliances.el_1586_a2": {
+   "ar": "غلاية شاي",
+   "en": "electric kettle",
+   "hi": "इलेक्ट्रिक केतली"
+  },
+  "home.appliances.el_1587_a2": {
+   "ar": "عصارة فواكه",
+   "en": "juicer",
+   "hi": "जूसर"
+  },
+  "home.appliances.el_3316_a2": {
+   "ar": "غلاية شاي",
+   "en": "electric kettle",
+   "hi": "इलेक्ट्रिक केतली"
+  },
+  "home.appliances.el_4182_a2": {
+   "ar": "عصارة فواكه",
+   "en": "juicer",
+   "hi": "जूसर"
+  },
+  "home.appliances.el_5829_a1": {
+   "ar": "موقد غاز",
+   "en": "gas hob",
+   "hi": "गैस चूल्हा"
+  },
+  "home.appliances.el_5835_a1": {
+   "ar": "مكنسة كهربائية",
+   "en": "vacuum cleaner",
+   "hi": "वैक्यूम क्लीनर"
+  },
+  "home.appliances.el_5906_a2": {
+   "ar": "مجفف شعر",
+   "en": "hair dryer",
+   "hi": "हेयर ड्रायर"
+  },
+  "home.appliances.el_6700_a1": {
+   "ar": "مكنسة كهربائية",
+   "en": "vacuum cleaner",
+   "hi": "वैक्यूम क्लीनर"
+  },
+  "home.bathroom.el_0021": {
+   "ar": "حمام",
+   "en": "bathroom",
+   "hi": "बाथरूम"
+  },
+  "home.bathroom.el_0028": {
+   "ar": "حوض",
+   "en": "sink",
+   "hi": "सिंक"
+  },
+  "home.bathroom.el_0029": {
+   "ar": "صنبور",
+   "en": "faucet",
+   "hi": "नल"
+  },
+  "home.bathroom.el_0030": {
+   "ar": "دش",
+   "en": "shower",
+   "hi": "शावर"
+  }
  },
  "items": {
   "advanced_topics.society_and_tech.el_b2_001": "προστασία της ψηφιακής ιδιωτικότητας",
