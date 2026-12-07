@@ -104,6 +104,18 @@ class _EventEditorScreenState extends ConsumerState<EventEditorScreen> {
               if (_titleError != null) setState(() => _titleError = null);
             },
           ),
+          const SizedBox(height: Space.sm),
+          TextField(
+            controller: _description,
+            minLines: 2,
+            maxLines: 8,
+            textCapitalization: TextCapitalization.sentences,
+            decoration: InputDecoration(
+              labelText: l10n.eventDescription,
+              alignLabelWithHint: true,
+              border: const OutlineInputBorder(),
+            ),
+          ),
           const SizedBox(height: Space.md),
           _label(context, l10n.eventKind),
           Wrap(
@@ -190,18 +202,6 @@ class _EventEditorScreenState extends ConsumerState<EventEditorScreen> {
           ColorSwatchPicker(
             value: _color ?? EventStyle.kindColor(_kind).toARGB32(),
             onChanged: (c) => setState(() => _color = c),
-          ),
-          const SizedBox(height: Space.md),
-          TextField(
-            controller: _description,
-            minLines: 3,
-            maxLines: 8,
-            textCapitalization: TextCapitalization.sentences,
-            decoration: InputDecoration(
-              labelText: l10n.eventDescription,
-              alignLabelWithHint: true,
-              border: const OutlineInputBorder(),
-            ),
           ),
         ],
       ),

@@ -17,6 +17,9 @@ class NoteEditingController extends TextEditingController {
   /// Tapping a check box: called with its line (0-based).
   ValueChanged<int>? onToggleCheckbox;
 
+  /// Tapping a picture: called with its line (0-based) to open size, side and position.
+  ValueChanged<int>? onImageOptions;
+
   static final _heading = RegExp(r'^(\s{0,3})(#{1,6})(\s+)');
   static final _checkbox = RegExp(r'^(\s*)([-*+])(\s+)\[( |x|X)\](\s?)');
   static final _bullet = RegExp(r'^(\s*)([-*+])(\s+)');
@@ -51,7 +54,8 @@ class NoteEditingController extends TextEditingController {
   void _line(List<InlineSpan> out, String line, int index, TextStyle base) {
     // A picture line: the first character carries the picture, the rest of
     // the reference is invisible.
-    if (NoteImageRefs.line.firstMatch(line) case final m?) {
+    if (NoteImageRefs.lineFull.firstMatch(line) case final m?) {
+      final layout = NoteImageLayout.parse(m.group(1)!);
       out
         ..add(
           WidgetSpan(
@@ -59,7 +63,12 @@ class NoteEditingController extends TextEditingController {
             child: LayoutBuilder(
               builder: (_, c) => SizedBox(
                 width: c.maxWidth.isFinite ? c.maxWidth - 8 : 280,
-                child: NoteImageView(id: m.group(1)!),
+                child: NoteImageView(
+                  id: m.group(2)!,
+                  layout: layout,
+                  maxHeight: 420,
+                  onTap: onImageOptions == null ? null : () => onImageOptions!(index),
+                ),
               ),
             ),
           ),
@@ -167,7 +176,7 @@ class NoteEditingController extends TextEditingController {
   void _inlineSpans(List<InlineSpan> out, String text, TextStyle style) {
     var i = 0;
     for (final m in _inline.allMatches(text)) {
-      if (m.start > i) out.add(TextSpan(text: text.substring(i, m.start), style: style));
+      if (m.start > i) _plain(out, text.substring(i, m.start), style);
       i = m.end;
       final (open, inner, close, s) = switch (m) {
         _ when m.group(1) != null => (
@@ -205,10 +214,28 @@ class NoteEditingController extends TextEditingController {
           style.copyWith(fontFamily: 'monospace', backgroundColor: accent.withValues(alpha: 0.10)),
         ),
       };
-      out
-        ..add(TextSpan(text: open, style: _hidden))
-        ..add(TextSpan(text: inner, style: s))
-        ..add(TextSpan(text: close, style: _hidden));
+      out.add(TextSpan(text: open, style: _hidden));
+      // Styles nest: a bold word can also be a link or italic.
+      if (open == '`') {
+        out.add(TextSpan(text: inner, style: s));
+      } else {
+        _inlineSpans(out, inner, s);
+      }
+      out.add(TextSpan(text: close, style: _hidden));
+    }
+    if (i < text.length) _plain(out, text.substring(i), style);
+  }
+
+  static final _stray = RegExp(r'\*\*|__|\[\[|\]\]');
+
+  /// Text with no complete pair around it: a lone marker (an opened and never closed
+  /// bold, a half link) is hidden too, so no strange symbols ever show up.
+  void _plain(List<InlineSpan> out, String text, TextStyle style) {
+    var i = 0;
+    for (final m in _stray.allMatches(text)) {
+      if (m.start > i) out.add(TextSpan(text: text.substring(i, m.start), style: style));
+      out.add(TextSpan(text: m.group(0), style: _hidden));
+      i = m.end;
     }
     if (i < text.length) out.add(TextSpan(text: text.substring(i), style: style));
   }

@@ -221,4 +221,61 @@ extension _TaskEditorActions on _TaskEditorScreenState {
             ),
     );
   }
+
+  /// A compact date tile for a pair side by side (due date, start date).
+  Widget _dateTile({
+    required IconData icon,
+    required String label,
+    required String value,
+    required VoidCallback onTap,
+    VoidCallback? onClear,
+  }) {
+    final lux = context.lux;
+    return Material(
+      color: lux.surface,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(Radii.md),
+        side: BorderSide(color: lux.hairline),
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsetsDirectional.only(
+            start: Space.sm,
+            top: Space.xs,
+            bottom: Space.xs,
+          ),
+          child: Row(
+            children: [
+              Icon(icon, size: 20, color: lux.ink2),
+              const SizedBox(width: Space.xs),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text(label, style: context.text.labelSmall?.copyWith(color: lux.ink2)),
+                    Text(
+                      value,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: context.text.titleSmall,
+                    ),
+                  ],
+                ),
+              ),
+              if (onClear != null)
+                IconButton(
+                  tooltip: context.l10n.taskRemoveDate,
+                  visualDensity: VisualDensity.compact,
+                  icon: const Icon(Icons.close_rounded, size: 18),
+                  onPressed: onClear,
+                ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
 }

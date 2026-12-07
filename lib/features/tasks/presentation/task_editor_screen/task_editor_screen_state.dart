@@ -137,6 +137,9 @@ class _TaskEditorScreenState extends ConsumerState<TaskEditorScreen> {
             const SizedBox(height: Space.lg),
             _PrioritySelector(value: _priority, onChanged: (p) => setState(() => _priority = p)),
             const SizedBox(height: Space.md),
+            // The category is the only grouping: pick one, or type a new one right here.
+            _CategoryField(controller: _category),
+            const SizedBox(height: Space.md),
             Text(l10n.projectColor, style: context.text.labelLarge),
             const SizedBox(height: Space.xs),
             GlassTonePicker(
@@ -150,24 +153,44 @@ class _TaskEditorScreenState extends ConsumerState<TaskEditorScreen> {
               title: l10n.taskPlanning,
               collapsed: _isNew,
               children: [
-                _row(
-                  icon: Icons.event_rounded,
-                  label: l10n.taskDueDate,
-                  value: _due == null
-                      ? l10n.taskNoDate
-                      : _dueHasTime
-                      ? context.fmt.dateTime(_due!)
-                      : context.fmt.dayLong(_due!),
-                  onTap: () async {
-                    final d = await pickDate(context, initial: _due);
-                    if (d == null) return;
-                    setState(
-                      () => _due = _dueHasTime && _due != null
-                          ? DateTime(d.year, d.month, d.day, _due!.hour, _due!.minute)
-                          : d,
-                    );
-                  },
-                  onClear: _due == null ? null : () => setState(() => _due = null),
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Expanded(
+                      child: _dateTile(
+                        icon: Icons.event_rounded,
+                        label: l10n.taskDueDate,
+                        value: _due == null
+                            ? l10n.taskNoDate
+                            : _dueHasTime
+                            ? context.fmt.dateTime(_due!)
+                            : context.fmt.dayLong(_due!),
+                        onTap: () async {
+                          final d = await pickDate(context, initial: _due);
+                          if (d == null) return;
+                          setState(
+                            () => _due = _dueHasTime && _due != null
+                                ? DateTime(d.year, d.month, d.day, _due!.hour, _due!.minute)
+                                : d,
+                          );
+                        },
+                        onClear: _due == null ? null : () => setState(() => _due = null),
+                      ),
+                    ),
+                    const SizedBox(width: Space.sm),
+                    Expanded(
+                      child: _dateTile(
+                        icon: Icons.play_circle_outline_rounded,
+                        label: l10n.taskStartDate,
+                        value: _start == null ? l10n.taskNoDate : context.fmt.dayLong(_start!),
+                        onTap: () async {
+                          final d = await pickDate(context, initial: _start ?? _due);
+                          if (d != null) setState(() => _start = d);
+                        },
+                        onClear: _start == null ? null : () => setState(() => _start = null),
+                      ),
+                    ),
+                  ],
                 ),
                 if (_due != null)
                   SwitchListTile(
@@ -191,16 +214,6 @@ class _TaskEditorScreenState extends ConsumerState<TaskEditorScreen> {
                       });
                     },
                   ),
-                _row(
-                  icon: Icons.play_circle_outline_rounded,
-                  label: l10n.taskStartDate,
-                  value: _start == null ? l10n.taskNoDate : context.fmt.dayLong(_start!),
-                  onTap: () async {
-                    final d = await pickDate(context, initial: _start ?? _due);
-                    if (d != null) setState(() => _start = d);
-                  },
-                  onClear: _start == null ? null : () => setState(() => _start = null),
-                ),
                 _row(
                   icon: Icons.notifications_none_rounded,
                   label: l10n.taskReminder,
@@ -237,12 +250,6 @@ class _TaskEditorScreenState extends ConsumerState<TaskEditorScreen> {
               title: l10n.taskOrganize,
               collapsed: _isNew,
               children: [
-                _ProjectSelector(
-                  value: _projectId,
-                  onChanged: (id) => setState(() => _projectId = id),
-                ),
-                const SizedBox(height: Space.sm),
-                _CategoryField(controller: _category),
                 const SizedBox(height: Space.sm),
                 TextField(
                   controller: _notes,
