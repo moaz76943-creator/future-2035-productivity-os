@@ -4,6 +4,7 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import concepts  # noqa: E402
 import gloss  # noqa: E402
 import levels  # noqa: E402
 import promote  # noqa: E402
@@ -169,6 +170,40 @@ class PromoteStatsTests(unittest.TestCase):
             de = [r for r in rows if r['code'] == 'de'][0]
             self.assertEqual((n, de['words'], de['shared'], de['list'], de['bridged']), (1, 1, 0, 1, 1))
             self.assertIn('| de | 1 |', stats.render(tmp))
+
+
+class ConceptsTests(unittest.TestCase):
+    def agent(self, answer, bad=()):
+        import time
+
+        class A(FakeAgent):
+            catalog = {'home': {'en': 'Home', 'subs': {'kitchen': 'Kitchen'}}}
+            concept_until = time.time() + 600
+            seeds = {'en': {('home.kitchen', 'قدر'): ('pot', ''), ('home.kitchen', 'خمر'): ('wine', '')}}
+            concepts_path = 'x'
+
+            def __init__(self):
+                super().__init__({}, answer, bad)
+                self.concepts = {}
+                self.concept_saves = 0
+
+            def save_concepts(self):
+                self.concept_saves += 1
+        return A()
+
+    def test_seed_import_applies_rules(self):
+        ag = self.agent({})
+        concepts.import_seed(ag)
+        self.assertEqual(list(ag.concepts['home.kitchen']), ['pot'])  # 'wine' is refused by rules
+        self.assertEqual(ag.concept_saves, 1)
+
+    def test_fill_adds_reviewed_concepts_only(self):
+        ans = {'items': [{'id': 'fridge', 'en': 'fridge', 'note': 'cold box', 'emoji': ''},
+                         {'id': 'beer', 'en': 'beer', 'note': '', 'emoji': ''},
+                         {'id': 'spoon', 'en': 'spoon', 'note': '', 'emoji': ''}]}
+        ag = self.agent(ans, bad={'spoon'})
+        concepts.fill(ag, max_branches=1)
+        self.assertEqual(sorted(ag.concepts['home.kitchen']), ['fridge'])  # beer banned, spoon critic-dropped
 
 
 if __name__ == '__main__':

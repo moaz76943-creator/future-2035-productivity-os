@@ -38,6 +38,10 @@ SCRIPTS = {
     'Beng': ('BENGALI',), 'Gujr': ('GUJARATI',), 'Guru': ('GURMUKHI',), 'Knda': ('KANNADA',),
     'Mlym': ('MALAYALAM',), 'Sinh': ('SINHALA',), 'Taml': ('TAMIL',), 'Telu': ('TELUGU',),
 }
+POLICY = ('Family-friendly app for children and adults that follows Islamic guidelines: no alcohol, pork, '
+         'gambling, music or instruments, romance or dating, rude or vulgar words, words with a bad second '
+         'meaning, violence or weapons, religious symbols of any faith, magic, horoscopes or revealing '
+         'clothes. If in any doubt, leave it out.')
 ID = re.compile(r'^[a-z][a-z0-9_]{1,30}$')
 
 
