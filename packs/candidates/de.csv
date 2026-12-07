@@ -117,6 +117,7 @@ de,de_0040,1,noun,home,living,كرسي,Holzstuhl
 de,de_0041,1,noun,home,living,باب,Haustür
 de,de_0042,1,noun,home,living,سجادة,Wohnzimmerteppich
 de,de_0043,1,noun,home,living,ستارة,Fenstervorhang
+de,de_0050,1,noun,home,appliances,مروحة كهربائية,Standventilator
 de,de_0055,1,noun,home,garden_clean,حديقة,Hausgarten
 de,de_0056,1,noun,home,garden_clean,مكنسة يدوية,Handbesen
 de,de_0057,1,noun,home,garden_clean,ممسحة أرضية,Bodenwischer
@@ -157,10 +158,12 @@ de,de_0106,2,noun,home,living,خزانة أحذية,Schuhschrank
 de,de_0107,2,noun,home,living,شرفة,Wohnbalkon
 de,de_0108,2,noun,home,living,مصباح سقف,Deckenleuchte
 de,de_0109,2,noun,home,appliances,قدر طبخ الأرز,Reiskocher
+de,de_0110,2,noun,home,appliances,خلاط كهربائي,Standmixer
 de,de_0111,2,noun,home,appliances,مكواة,Dampfbügeleisen
 de,de_0113,2,noun,home,appliances,سخان مياه,Durchlauferhitzer
 de,de_0114,2,noun,home,appliances,غسالة صحون,Geschirrspüler
 de,de_0115,2,noun,home,appliances,محمصة خبز,Brottoaster
+de,de_0116,2,noun,home,appliances,مقبس كهربائي,Wandsteckdose
 de,de_0117,2,noun,home,appliances,جهاز تحكم عن بعد,Fernbedienung
 de,de_0118,2,noun,home,garden_clean,مجرفة قمامة,Kehrichtschaufel
 de,de_0119,2,noun,home,garden_clean,سائل غسيل الصحون,Geschirrspülmittel
@@ -183,6 +186,7 @@ de,de_0161,3,noun,home,living,مقعد صغير,Schemel
 de,de_0162,3,noun,home,living,مفتاح المنزل,Wohnungsschlüssel
 de,de_0163,3,noun,home,living,مقبض الباب,Türgriff
 de,de_0170,3,noun,home,appliances,شفاط مطبخ,Dunstabzugshaube
+de,de_0171,3,noun,home,appliances,وصلة كهرباء متعددة,Mehrfachsteckdose
 de,de_0175,3,noun,home,garden_clean,منظف الزجاج,Glasreiniger
 de,de_0176,3,noun,home,garden_clean,قفازات تنظيف,Putzhandchuhe
 de,de_0177,3,noun,home,garden_clean,سماد عضوي,Komposterde

@@ -126,6 +126,7 @@ ig,ig_0212,3,n,home,living,إضاءة طبيعية,ìhè eke
 ig,ig_0213,1,n,home,appliances,فرن,ọkụ esi nri
 ig,ig_0214,1,n,home,appliances,مكواة,ayọn
 ig,ig_0215,1,n,home,appliances,تلفاز,televishọn
+ig,ig_0216,1,n,home,appliances,مصباح كهربائي,bọọlbụ ọkụ
 ig,ig_0217,2,n,home,appliances,غسالة ملابس,igwe ịsa akwa
 ig,ig_0218,3,n,home,appliances,منقي هواء,ihe na asacha ikuku
 ig,ig_0221,1,n,home,garden_clean,عشب,ahịhịa ndụ
@@ -293,11 +294,13 @@ ig,ig_0456,1,n,home,living,طاولة خشبية,tebụl osisi
 ig,ig_0457,1,n,home,living,كرسي خشبي,oche osisi
 ig,ig_0458,1,n,home,appliances,ثلاجة منزلية,friji ụlọ
 ig,ig_0460,2,n,home,living,مصباح أرضي,oriọna ala
+ig,ig_0462,2,n,home,appliances,موقد كهربائي,ọkụ ọdụ ọkụ latrik
 ig,ig_0464,2,n,home,garden_clean,أصيص نبات,ite osisi
 ig,ig_0465,2,n,home,garden_clean,مجرفة,ngwọ ala
 ig,ig_0467,2,n,home,garden_clean,سلة غسيل,nkata uwe
 ig,ig_0468,2,n,home,appliances,خلاط,igwe ngwakọta
 ig,ig_0469,2,n,home,appliances,محمصة خبز,igwe ihe ụfụ achịcha
+ig,ig_0470,2,n,home,appliances,مكنسة كهربائية,igwe nzacha ájá
 ig,ig_0471,2,n,home,appliances,مدفأة,ihe na ekpo ọkụ
 ig,ig_0472,3,n,home,appliances,كفاءة الطاقة,ịrụ ọrụ ike nke ọma
 ig,ig_0474,3,n,home,garden_clean,أدوات البستنة,ngwa ọrụ ogige
@@ -501,8 +504,11 @@ ig,ig_0692,2,n,home,living,كرسي بذراعين,oche nwere ogwe aka
 ig,ig_0694,2,n,home,living,ممر,ụzọ nime ụlọ
 ig,ig_0695,2,n,home,living,درج المنزل,steepụ ụlọ
 ig,ig_0698,1,n,home,appliances,مكيف هواء,igwe ikuku oyi
+ig,ig_0699,1,n,home,appliances,غلاية كهربائية,ite ọkụ mmiri
 ig,ig_0701,2,n,home,appliances,مجمد,friji oyi siri ike
 ig,ig_0702,2,n,home,appliances,مجفف شعر,igwe na akpọcha ntutu
+ig,ig_0703,2,n,home,appliances,مفتاح كهرباء,ihe mgbanye ọkụ
+ig,ig_0704,2,n,home,appliances,مقبس كهرباء,ebe ntinye ọkụ
 ig,ig_0705,3,n,home,appliances,منظم حرارة,ihe nchịkwa okpomọkụ
 ig,ig_0706,1,n,home,garden_clean,سلة مهملات,nkata ahịhịa
 ig,ig_0707,1,n,home,garden_clean,زهرة جميلة,ifuru mara mma

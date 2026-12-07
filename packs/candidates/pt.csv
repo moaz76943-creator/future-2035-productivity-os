@@ -106,14 +106,18 @@ pt,pt_0169,3,n,home,living,إطار النافذة,a moldura da janela
 pt,pt_0174,1,n,home,appliances,مروحة,o ventilador
 pt,pt_0175,1,n,home,appliances,مكيف هواء,o ar condicionado
 pt,pt_0176,1,n,home,appliances,مكواة,o ferro de passar
+pt,pt_0177,1,n,home,appliances,غلاية كهربائية,a chaleira elétrica
 pt,pt_0178,1,n,home,appliances,تلفاز,a televisão
 pt,pt_0180,2,n,home,appliances,ميكروويف,o micro ondas
 pt,pt_0181,2,n,home,appliances,خلاط,o liquidificador
 pt,pt_0182,2,n,home,appliances,محمصة خبز,a torradeira
+pt,pt_0183,2,n,home,appliances,مكنسة كهربائية,o aspirador de pó
 pt,pt_0184,2,n,home,appliances,غسالة أطباق,a lava louças
 pt,pt_0185,2,n,home,appliances,مجمد,o freezer
 pt,pt_0186,2,n,home,appliances,مدفأة,o aquecedor
 pt,pt_0187,2,n,home,appliances,مجفف شعر,o secador de cabelo
+pt,pt_0189,2,n,home,appliances,مقبس كهرباء,a tomada
+pt,pt_0190,2,n,home,appliances,سلك كهرباء,o cabo elétrico
 pt,pt_0191,2,n,home,appliances,جهاز تحكم,o controle remoto
 pt,pt_0192,2,n,home,appliances,غسالة ثياب,a lavadora
 pt,pt_0193,2,n,home,appliances,مصباح مكتب,a luminária de mesa
@@ -124,6 +128,7 @@ pt,pt_0198,3,n,home,appliances,منظم حرارة,o termostato
 pt,pt_0199,3,n,home,appliances,ماكينة قهوة,a cafeteira
 pt,pt_0200,3,n,home,appliances,مبرد ماء,o bebedouro
 pt,pt_0201,3,n,home,appliances,مقبس حائط,a tomada de parede
+pt,pt_0202,3,n,home,appliances,عداد كهربائي,o medidor de energia
 pt,pt_0203,3,n,home,appliances,جهاز إنذار منزلي,o alarme residencial
 pt,pt_0204,3,n,home,appliances,شاشة ذكية,a tela inteligente
 pt,pt_0209,1,n,home,garden_clean,عشب,o capim
@@ -592,6 +597,7 @@ pt,pt_0892,2,n,world,jobs_sports,مبرمج,o programador
 pt,pt_0893,2,n,world,jobs_sports,عالم,o cientista
 pt,pt_0894,2,n,world,jobs_sports,معماري,o arquiteto
 pt,pt_0895,2,n,world,jobs_sports,طبيب أسنان,o dentista
+pt,pt_0896,2,n,world,jobs_sports,كهربائي,o eletricista
 pt,pt_0897,2,n,world,jobs_sports,سباك,o encanador
 pt,pt_0898,2,n,world,jobs_sports,مدرب رياضي,o técnico
 pt,pt_0899,2,n,world,jobs_sports,كرة طائرة,o vôlei
@@ -625,6 +631,7 @@ pt,pt_0927,1,n,world,materials_shop,وزن,o peso
 pt,pt_0928,1,n,world,materials_shop,حجم,o tamanho
 pt,pt_0929,1,n,world,materials_shop,طول,o comprimento
 pt,pt_0930,1,n,world,materials_shop,متر,o metro
+pt,pt_0931,1,n,world,materials_shop,كيلوغرام,o quilograma
 pt,pt_0932,2,n,world,materials_shop,حرير,a seda
 pt,pt_0933,2,n,world,materials_shop,مطاط,a borracha natural
 pt,pt_0934,2,n,world,materials_shop,فولاذ,o aço
@@ -648,6 +655,7 @@ pt,pt_0951,3,n,world,materials_shop,شريط قياس,a fita métrica
 pt,pt_0952,3,n,world,materials_shop,مقياس حرارة,o termômetro ambiental
 pt,pt_0953,3,n,world,materials_shop,عبوة,a embalagem
 pt,pt_0954,3,n,world,materials_shop,مخزون,o estoque
+pt,pt_0955,3,n,world,materials_shop,غرام,o grama
 pt,pt_0956,3,n,world,materials_shop,سنتيمتر,o centímetro
 pt,pt_0957,2,n,life,food_drink,وجبة غداء صحية,um almoço saudável
 pt,pt_0958,2,n,life,food_drink,كوب ماء نقي,um copo de água limpa

@@ -92,6 +92,7 @@ zu,zu_0163,1,n,home,appliances,ثلاجة منزلية,isiqandisi sasekhaya
 zu,zu_0165,2,n,home,living,مصباح أرضي,isibani saphansi
 zu,zu_0167,2,n,home,living,طاولة صغيرة,itafula elincane
 zu,zu_0168,2,n,home,living,كرسي مريح,isihlalo esinethezekile
+zu,zu_0169,2,n,home,appliances,موقد كهربائي,isitofu sikagesi
 zu,zu_0170,2,n,home,appliances,مروحة صغيرة,ifeni elincane
 zu,zu_0173,2,n,home,garden_clean,بذور الزهور,imbewu yezimbali
 zu,zu_0174,2,n,home,garden_clean,سلة مهملات,umgqomo kadoti
@@ -337,6 +338,7 @@ zu,zu_0457,2,n,home,bedroom,وسادة قطنية,umqamelo kakotini
 zu,zu_0458,2,n,home,living,شرفة,ibhalakoni
 zu,zu_0459,2,n,home,living,ممر,iphaseji
 zu,zu_0460,2,n,home,living,قفل,isikhiye
+zu,zu_0462,2,n,home,appliances,غلاية كهربائية,ketela kagesi
 zu,zu_0463,2,n,home,appliances,خلاط,umshini wokuxuba
 zu,zu_0467,2,n,home,garden_clean,خرطوم ماء,ithayela lamanzi
 zu,zu_0468,2,n,home,garden_clean,أصيص نبات,ibhodwe lezitshalo
@@ -462,6 +464,9 @@ zu,zu_0700,2,n,home,bedroom,وسادة قطنية ناعمة,umqamelo kakotini o
 zu,zu_0701,2,n,home,living,شرفة منزلية,ibhalakoni yendlu
 zu,zu_0702,2,n,home,living,ممر داخلي نظيف,iphaseji yangaphakathi ehlanzekile
 zu,zu_0703,2,n,home,living,قفل باب متين,isikhiye somnyango esiqinile
+zu,zu_0706,2,n,home,appliances,غلاية ماء كهربائية,ketela lamanzi kagesi
+zu,zu_0707,2,n,home,appliances,خلاط مطبخ كهربائي,umshini wokuxuba wasekhishini
+zu,zu_0708,2,n,home,appliances,مكنسة كهربائية حديثة,umshini wokuhlanza wamanje
 zu,zu_0709,2,n,home,appliances,مدفأة منزلية,isifudumezi sasekhaya
 zu,zu_0710,2,n,home,garden_clean,بوابة حديقة,isango lengadi
 zu,zu_0711,2,n,home,garden_clean,خرطوم ري طويل,ithayela lokunisela elide
@@ -537,6 +542,7 @@ zu,zu_0786,3,n,study,school,منهج دراسي متكامل,uhlelo lwezifundo o
 zu,zu_0787,3,n,study,office_tech,أداة ذكية للتعلم,ithuluzi elihlakaniphile lokufunda
 zu,zu_0788,3,n,study,numbers_time,جدول يومي للدراسة,uhlelo lwansuku zonke lokufunda kahle
 zu,zu_0789,3,n,study,numbers_time,فترة تركيز طويلة,isikhathi sokugxila eside
+zu,zu_0790,3,adv,study,numbers_time,تقدم خطوة بخطوة,ukuthuthuka isinyathelo ngesinyathelo
 zu,zu_0791,3,v,study,verbs_daily,أدرس بانتظام كل يوم,ngifunda njalo nsuku zonke
 zu,zu_0792,3,v,study,verbs_daily,أستمع بانتباه كامل,ngilalela ngokunakekela okuphelele
 zu,zu_0793,3,v,study,verbs_daily,أتحدث بوضوح تام,ngikhuluma ngokucacile impela
@@ -598,6 +604,7 @@ zu,zu_0849,1,n,home,bedroom,بطانية دافئة نظيفة,ingubo yokulala e
 zu,zu_0850,1,n,home,living,طاولة صغيرة نظيفة,itafula elincane elihlanzekile
 zu,zu_0851,2,n,home,living,كرسي خشبي مريح,isihlalo sokhuni esinethezekile
 zu,zu_0852,2,n,home,living,باب خشبي متين,umnyango wokhuni oqinile
+zu,zu_0855,2,n,home,appliances,موقد كهربائي نظيف,isitofu sikagesi esihlanzekile
 zu,zu_0856,2,n,home,garden_clean,عشب أخضر جميل,utshani obuluhlaza obuhle
 zu,zu_0858,2,n,life,produce,تفاحة حمراء حلوة,apula elibomvu elimnandi
 zu,zu_0859,2,n,life,produce,موز طازج لذيذ,ubhanana omusha omnandi
