@@ -1,10 +1,10 @@
 # Word packs status
 
-Updated 2026-12-07 14:59 UTC (written by the pack agent).
+Updated 2026-12-07 15:04 UTC (written by the pack agent).
 
 - shared concepts (English): **3597**
 - languages: **127**
-- words in all packs: **228759**
+- words in all packs: **230527**
 
 | language | words | on shared concepts | list words | list words with a bridge (gloss or Arabic) | spot-check error rate |
 |---|---:|---:|---:|---:|---:|
@@ -58,6 +58,7 @@ Updated 2026-12-07 14:59 UTC (written by the pack agent).
 | sk | 2478 | 2472 | 6 | 0 | - |
 | sl | 2474 | 2468 | 6 | 0 | - |
 | ta | 2474 | 2468 | 6 | 0 | - |
+| uz | 2438 | 2433 | 5 | 0 | - |
 | kn | 2436 | 2425 | 11 | 11 | - |
 | pa | 2398 | 2393 | 5 | 0 | - |
 | ha | 1613 | 720 | 893 | 24 | - |
@@ -131,7 +132,6 @@ Updated 2026-12-07 14:59 UTC (written by the pack agent).
 | sd | 719 | 713 | 6 | 0 | - |
 | tg | 719 | 713 | 6 | 0 | - |
 | ug | 717 | 712 | 5 | 0 | - |
-| uz | 670 | 665 | 5 | 0 | - |
 | sr | 658 | 652 | 6 | 0 | - |
 | si | 615 | 613 | 2 | 0 | - |
 | zh_Hant | 48 | 48 | 0 | 0 | - |

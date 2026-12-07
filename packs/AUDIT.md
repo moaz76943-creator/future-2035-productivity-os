@@ -78,6 +78,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | ky | 729 | 0 | 11 | home.appliances.food_processor: duplicate of home.appliances.blender |
 | ru | 5635 | 0 | 11 | v_ru_02678: longer than 48 characters |
 | uk | 2572 | 0 | 11 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
+| uz | 2438 | 0 | 10 | home.appliances.refrigerator: duplicate of home.appliances.freezer |
 | de | 3589 | 0 | 9 | advanced_topics.society_and_tech.de_b2_002: longer than 48 characters |
 | et | 2498 | 0 | 9 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | fil | 2505 | 0 | 9 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
@@ -98,7 +99,6 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | mr | 2768 | 0 | 6 | life.clothing.shoes: duplicate of life.clothing.boots |
 | si | 615 | 0 | 6 | home.appliances.refrigerator: duplicate of home.appliances.freezer |
 | sl | 2474 | 0 | 6 | home.kitchen.pitcher: duplicate of home.kitchen.mug |
-| uz | 670 | 0 | 6 | home.appliances.refrigerator: duplicate of home.appliances.freezer |
 | hy | 734 | 0 | 5 | home.bathroom.bathtub: duplicate of home.bathroom.bathroom |
 | km | 745 | 0 | 5 | life.family_traits.polite: duplicate of life.family_traits.humble |
 | ms | 2480 | 0 | 5 | home.garden_clean.dustpan: duplicate of home.garden_clean.broom |
