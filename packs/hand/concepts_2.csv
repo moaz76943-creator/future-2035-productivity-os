@@ -1,0 +1,166 @@
+branch,en,ar,hi
+life.body_health,skin,جلد,त्वचा
+life.body_health,lip,شفة,होंठ
+life.body_health,forehead,جبين,माथा
+life.body_health,eyebrow,حاجب,भौंह
+life.body_health,eyelash,رمش,पलक
+life.body_health,palm,كف اليد,हथेली
+life.body_health,fist,قبضة,मुट्ठी
+life.body_health,thumb,إبهام,अँगूठा
+life.body_health,nail,ظفر,नाखून
+life.body_health,wrist,معصم,कलाई
+life.body_health,ankle,كاحل,टखना
+life.body_health,toe,إصبع القدم,पैर की उँगली
+life.body_health,waist,خصر,कमर
+life.body_health,throat,حلق,गला
+life.body_health,lung,رئة,फेफड़ा
+life.body_health,kidney,كلية,गुर्दा
+life.body_health,spine,عمود فقري,रीढ़
+life.body_health,vein,وريد,शिरा
+life.body_health,tear,دمعة,आँसू
+life.body_health,voice,صوت الإنسان,आवाज़
+life.relationships,man,رجل,आदमी
+life.relationships,woman,امرأة,औरत
+life.relationships,boy,ولد,लड़का
+life.relationships,girl,بنت,लड़की
+life.relationships,baby,رضيع,शिशु
+life.relationships,child,طفل,बच्चा
+life.relationships,adult,بالغ,वयस्क
+life.relationships,elder,كبير السن,बुज़ुर्ग
+life.relationships,people,ناس,लोग
+life.relationships,person,شخص,व्यक्ति
+life.relationships,family,عائلة,परिवार
+life.relationships,parents,والدان,माता-पिता
+life.relationships,brother-in-law,صهر,जीजा
+life.relationships,orphan,يتيم,अनाथ
+life.relationships,widow,أرملة,विधवा
+life.relationships,leader,قائد,नेता
+life.relationships,member,عضو,सदस्य
+life.relationships,group,مجموعة,समूह
+life.relationships,crowd,حشد,भीड़
+life.relationships,pair of friends,صديقان,दो दोस्त
+study.verbs_daily,give,يعطي,देना
+study.verbs_daily,take,يأخذ,लेना
+study.verbs_daily,make,يصنع,बनाना
+study.verbs_daily,say,يقول,कहना
+study.verbs_daily,tell,يخبر,बताना
+study.verbs_daily,sit,يجلس,बैठना
+study.verbs_daily,stand,يقف,खड़ा होना
+study.verbs_daily,live,يعيش,रहना
+study.verbs_daily,find,يجد,ढूँढ़ना
+study.verbs_daily,lose,يفقد,खोना
+study.verbs_daily,keep,يحتفظ,रखना
+study.verbs_daily,bring,يحضر,लाना
+study.verbs_daily,show,يُري,दिखाना
+study.verbs_daily,call,ينادي,बुलाना
+study.verbs_daily,try,يحاول,कोशिश करना
+study.verbs_daily,use,يستخدم,इस्तेमाल करना
+study.verbs_daily,change,يغير,बदलना
+study.verbs_daily,build,يبني,बनाना
+study.verbs_daily,break,يكسر,तोड़ना
+study.verbs_daily,fix,يصلح,ठीक करना
+study.verbs_daily,cut,يقطع,काटना
+study.verbs_daily,wash,يغسل,धोना
+study.verbs_daily,cook meal,يطهو وجبة,खाना बनाना
+study.verbs_daily,eat,يأكل,खाना
+study.verbs_daily,drink,يشرب,पीना
+study.verbs_daily,sleep,ينام,सोना
+study.verbs_daily,wake up,يستيقظ,जागना
+study.verbs_daily,wear,يلبس,पहनना
+study.verbs_daily,open,يفتح,खोलना
+study.verbs_daily,close,يغلق,बंद करना
+study.verbs_daily,buy,يشتري,ख़रीदना
+study.verbs_daily,pay for,يدفع ثمن,दाम चुकाना
+study.verbs_daily,meet,يقابل,मिलना
+study.verbs_daily,visit,يزور,मिलने जाना
+study.verbs_daily,invite,يدعو,न्योता देना
+study.verbs_daily,thank,يشكر,शुक्रिया कहना
+study.verbs_daily,love,يحب بشدة,प्यार करना
+study.verbs_daily,smile,يبتسم,मुस्कुराना
+study.verbs_daily,cry,يبكي,रोना
+study.verbs_daily,shout,يصرخ,चिल्लाना
+study.verbs_daily,whisper,يهمس,फुसफुसाना
+study.verbs_daily,teach,يعلم,सिखाना
+study.verbs_daily,count,يعد,गिनना
+study.verbs_daily,draw,يرسم,चित्र बनाना
+study.verbs_daily,sweep,يكنس,झाड़ू लगाना
+study.verbs_daily,pray,يصلي,नमाज़ पढ़ना
+study.verbs_daily,rest,يستريح,आराम करना
+study.verbs_daily,born,يولد,जन्म लेना
+study.verbs_daily,grow up,يكبر,बड़ा होना
+study.verbs_daily,die,يموت,मरना
+life.produce,grape,عنب,अंगूर
+life.produce,apple,تفاحة,सेब
+life.produce,banana,موزة,केला
+life.produce,mango,مانجو,आम
+life.produce,watermelon,بطيخ,तरबूज़
+life.produce,melon,شمام,ख़रबूज़ा
+life.produce,pear,كمثرى,नाशपाती
+life.produce,peach,خوخ,आड़ू
+life.produce,plum,برقوق,आलूबुखारा
+life.produce,fig,تين,अंजीर
+life.produce,pomegranate,رمان,अनार
+life.produce,strawberry,فراولة,स्ट्रॉबेरी
+life.produce,guava,جوافة,अमरूद
+life.produce,papaya,بابايا,पपीता
+life.produce,tomato,طماطم,टमाटर
+life.produce,potato,بطاطس,आलू
+life.produce,eggplant,باذنجان,बैंगन
+life.produce,cauliflower,قرنبيط,फूलगोभी
+life.produce,cabbage,ملفوف,पत्तागोभी
+life.produce,peas,بازلاء,मटर
+life.produce,beans,فاصولياء,फलियाँ
+life.produce,okra,بامية,भिंडी
+life.produce,radish,فجل,मूली
+life.produce,beetroot,شمندر,चुकंदर
+life.produce,pumpkin,يقطين,कद्दू
+life.produce,lettuce,خس,सलाद पत्ता
+life.produce,coriander,كزبرة,धनिया
+life.produce,parsley,بقدونس,अजमोद
+life.produce,mint,نعناع,पुदीना
+life.produce,green chili,فلفل أخضر حار,हरी मिर्च
+life.spices_grains,oil,زيت,तेल
+life.spices_grains,salt,ملح,नमक
+life.spices_grains,black pepper,فلفل أسود,काली मिर्च
+life.spices_grains,cumin,كمون,जीरा
+life.spices_grains,turmeric,كركم,हल्दी
+life.spices_grains,cinnamon,قرفة,दालचीनी
+life.spices_grains,cardamom,هيل,इलायची
+life.spices_grains,clove,قرنفل,लौंग
+life.spices_grains,vinegar,خل,सिरका
+life.spices_grains,lentils,عدس,दाल
+life.spices_grains,chickpeas,حمص,चना
+life.spices_grains,oats,شوفان,जई
+life.spices_grains,semolina,سميد,सूजी
+life.spices_grains,yeast,خميرة,ख़मीर
+life.spices_grains,baking powder,بيكنج باودر,बेकिंग पाउडर
+life.spices_grains,sesame,سمسم,तिल
+life.spices_grains,saffron spice,زعفران,केसर
+life.spices_grains,ginger root,زنجبيل,अदरक
+life.spices_grains,garlic clove,فص ثوم,लहसुन की कली
+life.spices_grains,cooking oil,زيت طبخ,खाना पकाने का तेल
+life.clothing,shirt,قميص,कमीज़
+life.clothing,trousers,بنطال,पतलून
+life.clothing,dress,فستان,पोशाक
+life.clothing,skirt,تنورة,स्कर्ट
+life.clothing,coat,معطف,कोट
+life.clothing,sweater,كنزة,स्वेटर
+life.clothing,belt,حزام,पेटी
+life.clothing,socks,جوارب,मोज़े
+life.clothing,shoes,حذاء,जूते
+life.clothing,sandals,صندل,चप्पल
+life.clothing,boots,حذاء طويل,बूट
+life.clothing,pocket,جيب,जेब
+life.clothing,button,زر,बटन
+life.clothing,zipper,سحاب,ज़िप
+life.clothing,sleeve,كم,आस्तीन
+life.clothing,collar,ياقة,कॉलर
+life.clothing,pajamas,بيجاما,पजामा
+life.clothing,traditional dress,ثوب تقليدي,पारंपरिक पोशाक
+life.clothing,headscarf,حجاب,हिजाब
+life.clothing,turban,عمامة,पगड़ी
+life.clothing,cap,كاب,टोपी
+life.clothing,raincoat,معطف مطر,बरसाती
+life.clothing,gloves clothing,قفازات,दस्ताने
+life.clothing,umbrella,مظلة,छाता
+life.clothing,uniform clothing,زي مدرسي,वर्दी
