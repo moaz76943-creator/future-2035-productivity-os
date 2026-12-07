@@ -1,0 +1,1812 @@
+branch,en,da
+home.furniture,chair,stol
+home.furniture,table,bord
+home.furniture,sofa,sofa
+home.furniture,bed,seng
+home.furniture,wardrobe,garderobeskab
+home.furniture,bookshelf,bogreol
+home.furniture,desk,skrivebord
+home.furniture,drawer,skuffe
+home.furniture,stool,skammel
+home.furniture,armchair,lænestol
+home.furniture,cabinet,skab
+home.furniture,shelf,hylde
+home.furniture,dining table,spisebord
+home.furniture,coffee table,sofabord
+home.furniture,mirror,spejl
+home.furniture,carpet,gulvtæppe
+home.furniture,curtain,gardin
+home.furniture,cushion,pude
+home.furniture,bench,bænk
+home.furniture,cupboard,køkkenskab
+home.furniture,crib,tremmeseng
+home.furniture,hanger,bøjle
+home.furniture,shoe rack,skoreol
+home.furniture,nightstand,natbord
+home.house_rooms,living room,stue
+home.house_rooms,bedroom,soveværelse
+home.house_rooms,kitchen,køkken
+home.house_rooms,bathroom,badeværelse
+home.house_rooms,toilet,toilet
+home.house_rooms,hall,hal
+home.house_rooms,balcony,altan
+home.house_rooms,garage,garage
+home.house_rooms,attic,loftsrum
+home.house_rooms,basement,kælder
+home.house_rooms,roof,tag
+home.house_rooms,corridor,gang
+home.house_rooms,staircase,trappe
+home.house_rooms,yard,gård
+home.house_rooms,garden,have
+home.house_rooms,guest room,gæsteværelse
+home.house_rooms,study room,arbejdsværelse
+home.house_rooms,storeroom,pulterkammer
+home.house_rooms,laundry room,vaskerum
+home.house_rooms,entrance,indgang
+home.house_rooms,ceiling,loft
+home.house_rooms,floor,gulv
+home.house_rooms,wall,væg
+home.house_rooms,window sill,vindueskarm
+home.tools_repair,hammer,hammer
+home.tools_repair,screwdriver,skruetrækker
+home.tools_repair,wrench,skruenøgle
+home.tools_repair,pliers,tang
+home.tools_repair,saw,sav
+home.tools_repair,drill,boremaskine
+home.tools_repair,nail,søm
+home.tools_repair,screw,skrue
+home.tools_repair,bolt,
+home.tools_repair,nut,møtrik
+home.tools_repair,ladder,stige
+home.tools_repair,toolbox,værktøjskasse
+home.tools_repair,tape measure,målebånd
+home.tools_repair,glue,lim
+home.tools_repair,paintbrush,pensel
+home.tools_repair,sandpaper,sandpapir
+home.tools_repair,spirit level,vaterpas
+home.tools_repair,flashlight,lommelygte
+home.tools_repair,extension cord,forlængerledning
+home.tools_repair,spanner,gaffelnøgle
+home.tools_repair,chisel,mejsel
+home.tools_repair,shovel,skovl
+home.tools_repair,rope,reb
+home.tools_repair,repair,reparation
+home.electronics,television,fjernsyn
+home.electronics,remote control,fjernbetjening
+home.electronics,computer,computer
+home.electronics,laptop,bærbar computer
+home.electronics,tablet,tablet
+home.electronics,mobile phone,mobiltelefon
+home.electronics,charger,oplader
+home.electronics,battery,batteri
+home.electronics,headset,headset
+home.electronics,keyboard,tastatur
+home.electronics,computer mouse,computermus
+home.electronics,monitor,skærm
+home.electronics,printer,printer
+home.electronics,camera,kamera
+home.electronics,router,router
+home.electronics,cable,kabel
+home.electronics,plug,stik
+home.electronics,socket,stikkontakt
+home.electronics,switch,kontakt
+home.electronics,power bank,powerbank
+home.electronics,speaker,højttaler
+home.electronics,display,display
+home.electronics,flash drive,usb-stik
+home.electronics,smart watch,smartwatch
+home.bedding_laundry,pillow,hovedpude
+home.bedding_laundry,blanket,tæppe
+home.bedding_laundry,bed sheet,lagen
+home.bedding_laundry,mattress,madras
+home.bedding_laundry,quilt,vattæppe
+home.bedding_laundry,pillowcase,pudebetræk
+home.bedding_laundry,duvet,dyne
+home.bedding_laundry,detergent,vaskemiddel
+home.bedding_laundry,washing machine,vaskemaskine
+home.bedding_laundry,clothesline,tørresnor
+home.bedding_laundry,clothes peg,tøjklemme
+home.bedding_laundry,iron,strygejern
+home.bedding_laundry,ironing board,strygebræt
+home.bedding_laundry,laundry basket,vasketøjskurv
+home.bedding_laundry,fabric softener,skyllemiddel
+home.bedding_laundry,stain,plet
+home.bedding_laundry,dryer,tørretumbler
+home.bedding_laundry,folded clothes,foldet tøj
+home.bedding_laundry,bed cover,sengetæppe
+home.bedding_laundry,prayer mat,bedetæppe
+home.cooking_tools,pot,gryde
+home.cooking_tools,pan,pande
+home.cooking_tools,frying pan,stegepande
+home.cooking_tools,kettle,kedel
+home.cooking_tools,ladle,øse
+home.cooking_tools,spatula,paletkniv
+home.cooking_tools,whisk,piskeris
+home.cooking_tools,grater,rivejern
+home.cooking_tools,colander,dørslag
+home.cooking_tools,cutting board,skærebræt
+home.cooking_tools,rolling pin,kagerulle
+home.cooking_tools,measuring cup,målebæger
+home.cooking_tools,pressure cooker,trykkoger
+home.cooking_tools,teapot,tekande
+home.cooking_tools,tongs,grillfange
+home.cooking_tools,peeler,skræller
+home.cooking_tools,baking tray,bageplade
+home.cooking_tools,lid,låg
+home.cooking_tools,mortar and pestle,morter
+home.cooking_tools,oven mitt,grydelap
+home.cooking_tools,blender,blender
+home.cooking_tools,strainer,si
+home.cooking_tools,apron,forklæde
+home.doors_windows,door,dør
+home.doors_windows,window,vindue
+home.doors_windows,handle,håndtag
+home.doors_windows,lock,lås
+home.doors_windows,key,nøgle
+home.doors_windows,doorbell,dørklokke
+home.doors_windows,hinge,hængsel
+home.doors_windows,gate,låge
+home.doors_windows,glass,glas
+home.doors_windows,curtain rod,gardinstang
+home.doors_windows,shutter,skodde
+home.doors_windows,doorway,døråbning
+home.doors_windows,frame,ramme
+home.doors_windows,screen door,myggenetdør
+home.doors_windows,blinds,persienne
+home.doors_windows,peephole,dørspion
+home.doors_windows,latch,slå
+home.doors_windows,knock,bank
+home.decor_light,lamp,lampe
+home.decor_light,light bulb,pære
+home.decor_light,chandelier,lysekrone
+home.decor_light,candle,stearinlys
+home.decor_light,vase,vase
+home.decor_light,picture frame,billedramme
+home.decor_light,painting,maleri
+home.decor_light,wallpaper,tapet
+home.decor_light,clock,ur
+home.decor_light,rug,mindre tæppe
+home.decor_light,flower pot,urtepotte
+home.decor_light,night light,natlampe
+home.decor_light,lantern,lanterne
+home.decor_light,shade,lampeskærm
+home.decor_light,ornament,pynteting
+home.decor_light,sunlight,sollys
+home.decor_light,shadow,skygge
+home.decor_light,bright,lys
+home.decor_light,dim,svag
+life.drinks,water,vand
+life.drinks,juice,juice
+life.drinks,tea,te
+life.drinks,coffee,kaffe
+life.drinks,milk,mælk
+life.drinks,lemonade,limonade
+life.drinks,orange juice,appelsinjuice
+life.drinks,apple juice,æblejuice
+life.drinks,mineral water,mineralvand
+life.drinks,sparkling water,danskvand
+life.drinks,soda,sodavand
+life.drinks,smoothie,smoothie
+life.drinks,milkshake,milkshake
+life.drinks,green tea,grøn te
+life.drinks,mint tea,mynte te
+life.drinks,hot chocolate,varm kakao
+life.drinks,buttermilk,kærnemælk
+life.drinks,yogurt drink,yoghurtdrik
+life.drinks,coconut water,kokosvand
+life.drinks,pomegranate juice,granatæblejuice
+life.drinks,carrot juice,gulerodsjuice
+life.drinks,ice,is
+life.drinks,cold drink,kold drik
+life.drinks,hot drink,varm drik
+life.drinks,thirsty,tørstig
+life.dairy_bakery,bread,brød
+life.dairy_bakery,butter,smør
+life.dairy_bakery,cheese,ost
+life.dairy_bakery,yogurt,yoghurt
+life.dairy_bakery,cream,fløde
+life.dairy_bakery,cake,kage
+life.dairy_bakery,biscuit,kiks
+life.dairy_bakery,toast,ristet brød
+life.dairy_bakery,bun,bolle
+life.dairy_bakery,croissant,croissant
+life.dairy_bakery,flour,mel
+life.dairy_bakery,dough,dej
+life.dairy_bakery,bakery,bager
+life.dairy_bakery,pie,tærte
+life.dairy_bakery,muffin,muffin
+life.dairy_bakery,baguette,baguette
+life.dairy_bakery,flatbread,fladbrød
+life.dairy_bakery,fresh cheese,friskost
+life.dairy_bakery,ghee,ghee
+life.dairy_bakery,cream cheese,flødeost
+life.dairy_bakery,sliced bread,skåret brød
+life.dairy_bakery,whole wheat bread,fuldkornsbrød
+life.dairy_bakery,egg,æg
+life.dairy_bakery,baked,bagt
+life.meat_fish,chicken,kylling
+life.meat_fish,beef,oksekød
+life.meat_fish,lamb,lammekød
+life.meat_fish,mutton,fåredyr
+life.meat_fish,fish,fisk
+life.meat_fish,shrimp,rejer
+life.meat_fish,tuna,tun
+life.meat_fish,salmon,laks
+life.meat_fish,minced meat,hakket kød
+life.meat_fish,meatball,frikadelle
+life.meat_fish,kebab,kebab
+life.meat_fish,grilled chicken,grillet kylling
+life.meat_fish,roast,steg
+life.meat_fish,steak,bøf
+life.meat_fish,liver,lever
+life.meat_fish,turkey,kalkun
+life.meat_fish,sardine,sardin
+life.meat_fish,crab,krabbe
+life.meat_fish,fish fillet,fiskefilet
+life.meat_fish,bone broth,benbouillon
+life.meat_fish,halal meat,halal-kød
+life.meat_fish,fresh fish,frisk fisk
+life.meat_fish,frozen meat,frossent kød
+life.meat_fish,butcher,slagter
+life.sweets_snacks,chocolate,chokolade
+life.sweets_snacks,candy,slik
+life.sweets_snacks,ice cream,flødeis
+life.sweets_snacks,cookie,småkage
+life.sweets_snacks,chips,chips
+life.sweets_snacks,popcorn,popcorn
+life.sweets_snacks,nuts,nødder
+life.sweets_snacks,almond,mandel
+life.sweets_snacks,peanut,jordnød
+life.sweets_snacks,cashew,cashewnød
+life.sweets_snacks,raisin,rosin
+life.sweets_snacks,dates,dadler
+life.sweets_snacks,honey,honning
+life.sweets_snacks,jam,marmelade
+life.sweets_snacks,pudding,budding
+life.sweets_snacks,sweet,sødt
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,donut
+life.sweets_snacks,dried fruit,tørret frugt
+life.sweets_snacks,granola,müsli
+life.sweets_snacks,pancake,pandekage
+life.sweets_snacks,snack,snack
+life.sweets_snacks,sugar,sukker
+life.sweets_snacks,sweetness,sødme
+life.sweets_snacks,dessert,dessert
+life.cooking_methods,boil,koge
+life.cooking_methods,fry,stege
+life.cooking_methods,bake,bage
+life.cooking_methods,grill,grille
+life.cooking_methods,steam,dampe
+life.cooking_methods,roast,
+life.cooking_methods,stir,røre
+life.cooking_methods,chop,hakke
+life.cooking_methods,slice,skære i skiver
+life.cooking_methods,peel,skrælle
+life.cooking_methods,mix,blande
+life.cooking_methods,knead,ælte
+life.cooking_methods,pour,hælde
+life.cooking_methods,season,krydre
+life.cooking_methods,wash vegetables,vaske grøntsager
+life.cooking_methods,cook,lave mad
+life.cooking_methods,heat,varme
+life.cooking_methods,cool down,køle ned
+life.cooking_methods,taste,smage
+life.cooking_methods,serve,servere
+life.cooking_methods,stew,gryderet
+life.cooking_methods,sprinkle,drysse
+life.cooking_methods,cut into cubes,skære i tern
+life.cooking_methods,cooked,kogt
+life.restaurant,restaurant,restaurant
+life.restaurant,menu,menukort
+life.restaurant,waiter,tjener
+life.restaurant,bill,regning
+life.restaurant,table for two,bord til to
+life.restaurant,order,bestilling
+life.restaurant,breakfast,morgenmad
+life.restaurant,lunch,frokost
+life.restaurant,dinner,aftensmad
+life.restaurant,starter,forret
+life.restaurant,main course,hovedret
+life.restaurant,tip,drikkepenge
+life.restaurant,napkin,serviet
+life.restaurant,plate,tallerken
+life.restaurant,fork,gaffel
+life.restaurant,spoon,ske
+life.restaurant,knife,kniv
+life.restaurant,cup,kop
+life.restaurant,bowl,skål
+life.restaurant,reservation,reservation
+life.restaurant,delicious,lækker
+life.restaurant,hungry,sulten
+life.restaurant,full,mæt
+life.restaurant,takeaway,take away
+life.restaurant,chef,kok
+life.personal_care,soap,sæbe
+life.personal_care,shampoo,shampoo
+life.personal_care,toothbrush,tandbørste
+life.personal_care,toothpaste,tandpasta
+life.personal_care,towel,håndklæde
+life.personal_care,comb,kam
+life.personal_care,razor,barberkniv
+life.personal_care,perfume,parfume
+life.personal_care,lotion,bodylotion
+life.personal_care,sunscreen,solcreme
+life.personal_care,nail clipper,neglesaks
+life.personal_care,tissue,papirlommetørklæde
+life.personal_care,deodorant,deodorant
+life.personal_care,hair oil,hårolie
+life.personal_care,cotton,vat
+life.personal_care,mouthwash,mundskyl
+life.personal_care,miswak,
+life.personal_care,face wash,ansigtsvask
+life.personal_care,hand wash,håndsæbe
+life.personal_care,bath,bad
+life.personal_care,haircut,klipning
+life.personal_care,beard,skæg
+life.personal_care,clean hands,rene hænder
+life.personal_care,hygiene,hygiejne
+life.personal_care,mirror,spejl
+life.medical,medicine,medicin
+life.medical,tablet,tablet
+life.medical,syrup,sirup
+life.medical,injection,indsprøjtning
+life.medical,bandage,forbinding
+life.medical,thermometer,termometer
+life.medical,fever,feber
+life.medical,cough,hoste
+life.medical,cold,forkølelse
+life.medical,headache,hovedpine
+life.medical,stomachache,mavepine
+life.medical,toothache,tandpine
+life.medical,pain,smerte
+life.medical,wound,sår
+life.medical,first aid,førstehjælp
+life.medical,ambulance,ambulance
+life.medical,pharmacy,apotek
+life.medical,nurse,sygeplejerske
+life.medical,dentist,tandlæge
+life.medical,patient,patient
+life.medical,prescription,recept
+life.medical,surgery,operation
+life.medical,recovery,bedring
+life.medical,healthy,sund
+life.personality,kind,venlig
+life.personality,honest,ærlig
+life.personality,brave,modig
+life.personality,patient,tålmodig
+life.personality,polite,høflig
+life.personality,generous,generøs
+life.personality,funny,sjov
+life.personality,smart,klog
+life.personality,shy,genert
+life.personality,lazy,doven
+life.personality,hardworking,flittig
+life.personality,calm,rolig
+life.personality,curious,nysgerrig
+life.personality,careful,forsigtig
+life.personality,creative,kreativ
+life.personality,modest,beskeden
+life.personality,trustworthy,pålidelig
+life.personality,friendly,imødekommende
+life.personality,determined,beslutsom
+life.personality,grateful,taknemmelig
+life.personality,stubborn,stædig
+life.personality,responsible,ansvarlig
+life.personality,selfish,egoistisk
+life.personality,cheerful,glad
+life.relationships,friend,ven
+life.relationships,neighbor,nabo
+life.relationships,colleague,kollega
+life.relationships,classmate,klassekammerat
+life.relationships,teacher,lærer
+life.relationships,guest,gæst
+life.relationships,host,vært
+life.relationships,relative,slægtning
+life.relationships,cousin,fætter
+life.relationships,uncle,onkel
+life.relationships,aunt,tante
+life.relationships,grandfather,bedstefar
+life.relationships,grandmother,bedstemor
+life.relationships,nephew,nevø
+life.relationships,niece,niece
+life.relationships,twin,tvilling
+life.relationships,husband,mand
+life.relationships,wife,kone
+life.relationships,in-laws,svigerfamilie
+life.relationships,stranger,fremmed
+life.relationships,community,fællesskab
+life.relationships,trust,tillid
+life.relationships,help,hjælp
+life.relationships,visit,besøg
+life.relationships,promise,løfte
+life.shopping,shop,butik
+life.shopping,market,marked
+life.shopping,supermarket,supermarked
+life.shopping,price,pris
+life.shopping,discount,rabat
+life.shopping,cash,kontanter
+life.shopping,credit card,kreditkort
+life.shopping,receipt,kvittering
+life.shopping,basket,kurv
+life.shopping,shopping cart,indkøbsvogn
+life.shopping,cashier,kassemedarbejder
+life.shopping,customer,kunde
+life.shopping,seller,sælger
+life.shopping,buy,købe
+life.shopping,sell,sælge
+life.shopping,pay,betale
+life.shopping,change,byttepenge
+life.shopping,expensive,dyr
+life.shopping,cheap,billig
+life.shopping,size,størrelse
+life.shopping,fit,passe
+life.shopping,bag,taske
+life.shopping,shopping list,indkøbsliste
+life.shopping,open,åben
+life.shopping,closed,lukket
+life.hobbies,reading,læsning
+life.hobbies,drawing,tegning
+life.hobbies,painting,maling
+life.hobbies,photography,fotografering
+life.hobbies,gardening,havearbejde
+life.hobbies,cooking,madlavning
+life.hobbies,fishing,fiskeri
+life.hobbies,hiking,vandring
+life.hobbies,cycling,cykling
+life.hobbies,swimming,svømning
+life.hobbies,chess,skak
+life.hobbies,puzzle,puslespil
+life.hobbies,collecting,samling
+life.hobbies,knitting,strikning
+life.hobbies,sewing,syning
+life.hobbies,writing,skrivning
+life.hobbies,calligraphy,kalligrafi
+life.hobbies,travel,rejse
+life.hobbies,camping,camping
+life.hobbies,football,fodbold
+life.hobbies,cricket,cricket
+life.hobbies,badminton,badminton
+life.hobbies,volunteering,frivilligt arbejde
+life.hobbies,learning,læring
+life.kids_play,toy,legetøj
+life.kids_play,ball,bold
+life.kids_play,doll,dukke
+life.kids_play,puzzle piece,puslebrik
+life.kids_play,building blocks,byggeklodser
+life.kids_play,slide,rutsjebane
+life.kids_play,swing,gynge
+life.kids_play,playground,legeplads
+life.kids_play,kite,drage
+life.kids_play,balloon,ballon
+life.kids_play,crayon,farveblyant
+life.kids_play,coloring book,malebog
+life.kids_play,story,historie
+life.kids_play,hide and seek,gemmeleg
+life.kids_play,jump rope,sjippetov
+life.kids_play,marbles,kugler
+life.kids_play,toy car,legetøjsbil
+life.kids_play,sandbox,sandkasse
+life.kids_play,bicycle,cykel
+life.kids_play,play,lege
+life.kids_play,laugh,le
+life.kids_play,race,løb
+life.kids_play,game,spil
+life.kids_play,team,hold
+life.appearance,tall,høj
+life.appearance,short,lav
+life.appearance,thin,tynd
+life.appearance,strong,stærk
+life.appearance,young,ung
+life.appearance,old,gammel
+life.appearance,beautiful,smuk
+life.appearance,handsome,flot
+life.appearance,neat,ordentlig
+life.appearance,black hair,sort hår
+life.appearance,long hair,langt hår
+life.appearance,curly hair,krøllet hår
+life.appearance,brown eyes,brune øjne
+life.appearance,smile,smil
+life.appearance,glasses,briller
+life.appearance,hat,hat
+life.appearance,scarf,halstørklæde
+life.appearance,clean clothes,rent tøj
+life.appearance,pale,bleg
+life.appearance,tanned,solbrændt
+life.appearance,wrinkle,rynke
+life.appearance,face,ansigt
+life.appearance,height,højde
+life.appearance,weight,vægt
+life.senses,sight,syn
+life.senses,hearing,hørelse
+life.senses,smell,lugtesans
+life.senses,taste,smag
+life.senses,touch,følesans
+life.senses,see,se
+life.senses,hear,høre
+life.senses,feel,føle
+life.senses,loud noise,høj lyd
+life.senses,silence,stilhed
+life.senses,sweet taste,sød smag
+life.senses,bitter,bitter
+life.senses,salty,salt
+life.senses,sour taste,sur smag
+life.senses,soft,blød
+life.senses,rough,ru
+life.senses,smooth,glat
+life.senses,hot,varm
+life.senses,cold,kold
+life.senses,fragrant,duftende
+life.senses,bright light,skarpt lys
+life.senses,sound,lyd
+life.senses,color,farve
+life.senses,blurry,sløret
+study.subjects,mathematics,matematik
+study.subjects,science,naturvidenskab
+study.subjects,physics,fysik
+study.subjects,chemistry,kemi
+study.subjects,biology,biologi
+study.subjects,history,historie
+study.subjects,geography,geografi
+study.subjects,language,sprog
+study.subjects,literature,litteratur
+study.subjects,grammar,grammatik
+study.subjects,art,kunst
+study.subjects,physical education,idræt
+study.subjects,computer science,datalogi
+study.subjects,economics,økonomi
+study.subjects,philosophy,filosofi
+study.subjects,psychology,psykologi
+study.subjects,medicine,medicin
+study.subjects,engineering,ingeniørvidenskab
+study.subjects,law,jura
+study.subjects,astronomy,astronomi
+study.subjects,handwriting,håndskrift
+study.subjects,reading,læsning
+study.subjects,spelling,stavning
+study.subjects,subject,fag
+study.math,number,tal
+study.math,addition,addition
+study.math,subtraction,subtraktion
+study.math,multiplication,multiplikation
+study.math,division,division
+study.math,fraction,brøk
+study.math,decimal,decimal
+study.math,percentage,procent
+study.math,equation,ligning
+study.math,angle,vinkel
+study.math,triangle,trekant
+study.math,square,kvadrat
+study.math,circle,cirkel
+study.math,rectangle,rektangel
+study.math,line,linje
+study.math,area,areal
+study.math,perimeter,omkreds
+study.math,volume,rumfang
+study.math,average,gennemsnit
+study.math,zero,nul
+study.math,even number,lige tal
+study.math,odd number,ulige tal
+study.math,total,sum
+study.math,calculate,regne ud
+study.science_lab,experiment,forsøg
+study.science_lab,microscope,mikroskop
+study.science_lab,test tube,reagensglas
+study.science_lab,beaker,bægerglas
+study.science_lab,magnet,magnet
+study.science_lab,atom,atom
+study.science_lab,molecule,molekyle
+study.science_lab,energy,energi
+study.science_lab,force,kraft
+study.science_lab,gravity,tyngdekraft
+study.science_lab,electricity,elektricitet
+study.science_lab,circuit,kredsløb
+study.science_lab,temperature,temperatur
+study.science_lab,measurement,måling
+study.science_lab,scale,skala
+study.science_lab,result,resultat
+study.science_lab,hypothesis,hypotese
+study.science_lab,observation,observation
+study.science_lab,liquid,væske
+study.science_lab,solid,fast stof
+study.science_lab,gas,gas
+study.science_lab,oxygen,ilt
+study.science_lab,cell,celle
+study.science_lab,laboratory,laboratorium
+study.computing,program,program
+study.computing,software,software
+study.computing,hardware,hardware
+study.computing,file,fil
+study.computing,folder,mappe
+study.computing,password,adgangskode
+study.computing,internet,internet
+study.computing,website,hjemmeside
+study.computing,email,e-mail
+study.computing,download,download
+study.computing,upload,upload
+study.computing,search,søgning
+study.computing,click,klik
+study.computing,data,data
+study.computing,code,kode
+study.computing,application,app
+study.computing,network,netværk
+study.computing,virus,virus
+study.computing,backup,sikkerhedskopi
+study.computing,update,opdatering
+study.computing,account,konto
+study.computing,link,link
+study.computing,save,gem
+study.computing,delete,slet
+study.phone_comm,phone call,telefonopkald
+study.phone_comm,message,besked
+study.phone_comm,text message,sms
+study.phone_comm,contact,kontakt
+study.phone_comm,phone number,telefonnummer
+study.phone_comm,signal,signal
+study.phone_comm,voicemail,telefonsvarer
+study.phone_comm,video call,videoopkald
+study.phone_comm,ring,ringe
+study.phone_comm,answer the phone,tage telefonen
+study.phone_comm,hang up,lægge på
+study.phone_comm,busy line,optaget
+study.phone_comm,wrong number,forkert nummer
+study.phone_comm,speak slowly,tal langsomt
+study.phone_comm,repeat please,gentag venligst
+study.phone_comm,call back,ringe tilbage
+study.phone_comm,leave a message,lægge en besked
+study.phone_comm,send,sende
+study.phone_comm,receive,modtage
+study.phone_comm,attachment,vedhæftet fil
+study.phone_comm,reply,svar
+study.phone_comm,forward,videresende
+study.phone_comm,notification,notifikation
+study.phone_comm,online,online
+study.adverbs,always,altid
+study.adverbs,never,aldrig
+study.adverbs,sometimes,nogle gange
+study.adverbs,often,ofte
+study.adverbs,usually,normalt
+study.adverbs,rarely,sjældent
+study.adverbs,now,nu
+study.adverbs,soon,snart
+study.adverbs,already,allerede
+study.adverbs,yet,endnu
+study.adverbs,again,igen
+study.adverbs,together,sammen
+study.adverbs,quickly,hurtigt
+study.adverbs,slowly,langsomt
+study.adverbs,carefully,forsigtigt
+study.adverbs,well,godt
+study.adverbs,very,meget
+study.adverbs,too,for meget
+study.adverbs,almost,næsten
+study.adverbs,only,kun
+study.adverbs,here,her
+study.adverbs,there,der
+study.adverbs,everywhere,overalt
+study.adverbs,today,i dag
+study.adverbs,tomorrow,i morgen
+study.adverbs,yesterday,i går
+study.prepositions,in,i
+study.prepositions,on,på
+study.prepositions,under,under
+study.prepositions,above,over
+study.prepositions,between,mellem
+study.prepositions,behind,bag
+study.prepositions,in front of,foran
+study.prepositions,next to,ved siden af
+study.prepositions,near,nær
+study.prepositions,inside,inde i
+study.prepositions,outside,udenfor
+study.prepositions,with,med
+study.prepositions,without,uden
+study.prepositions,from,fra
+study.prepositions,to,til
+study.prepositions,for,for
+study.prepositions,about,om
+study.prepositions,before,før
+study.prepositions,after,efter
+study.prepositions,during,under
+study.prepositions,until,indtil
+study.prepositions,across,på tværs af
+study.prepositions,through,gennem
+study.prepositions,towards,mod
+study.prepositions,around,rundt om
+study.verbs_motion,go,gå
+study.verbs_motion,come,komme
+study.verbs_motion,walk,gå til fods
+study.verbs_motion,run,løbe
+study.verbs_motion,jump,hoppe
+study.verbs_motion,climb,klatre
+study.verbs_motion,enter,gå ind
+study.verbs_motion,leave,forlade
+study.verbs_motion,arrive,ankomme
+study.verbs_motion,return,vende tilbage
+study.verbs_motion,turn,dreje
+study.verbs_motion,stop,stoppe
+study.verbs_motion,follow,følge
+study.verbs_motion,go across,krydse
+study.verbs_motion,fall,falde
+study.verbs_motion,rise,stige
+study.verbs_motion,move,bevæge sig
+study.verbs_motion,travel,rejse
+study.verbs_motion,fly,flyve
+study.verbs_motion,swim,svømme
+study.verbs_motion,ride,ride
+study.verbs_motion,drive,køre
+study.verbs_motion,carry,bære
+study.verbs_motion,push,skubbe
+study.verbs_motion,pull,trække
+study.verbs_mind,think,tænke
+study.verbs_mind,know,vide
+study.verbs_mind,understand,forstå
+study.verbs_mind,remember,huske
+study.verbs_mind,forget,glemme
+study.verbs_mind,believe,tro
+study.verbs_mind,decide,beslutte
+study.verbs_mind,imagine,forestille sig
+study.verbs_mind,learn,lære
+study.verbs_mind,wonder,undre sig
+study.verbs_mind,guess,gætte
+study.verbs_mind,doubt,tvivle
+study.verbs_mind,hope,håbe
+study.verbs_mind,want,ville
+study.verbs_mind,need,have brug for
+study.verbs_mind,like,kunne lide
+study.verbs_mind,prefer,foretrække
+study.verbs_mind,choose,vælge
+study.verbs_mind,agree,være enig
+study.verbs_mind,disagree,være uenig
+study.verbs_mind,focus,fokusere
+study.verbs_mind,notice,lægge mærke til
+study.verbs_mind,realize,indse
+study.verbs_mind,consider,overveje
+study.business,company,firma
+study.business,manager,chef
+study.business,employee,medarbejder
+study.business,salary,løn
+study.business,contract,kontrakt
+study.business,customer service,kundeservice
+study.business,profit,overskud
+study.business,price list,prisliste
+study.business,invoice,faktura
+study.business,meeting room,mødelokale
+study.business,project,projekt
+study.business,deadline,frist
+study.business,budget,budget
+study.business,client,klient
+study.business,partner,partner
+study.business,market,marked
+study.business,product,produkt
+study.business,service,service
+study.business,report,rapport
+study.business,goal,mål
+study.business,team leader,teamleder
+study.business,interview,jobsamtale
+study.business,resume,cv
+study.business,trade,handel
+study.documents,document,dokument
+study.documents,form,formular
+study.documents,signature,underskrift
+study.documents,passport,pas
+study.documents,identity card,id-kort
+study.documents,certificate,certifikat
+study.documents,letter,brev
+study.documents,envelope,konvolut
+study.documents,stamp,frimærke
+study.documents,copy,kopi
+study.documents,original,original
+study.documents,application form,ansøgningsskema
+study.documents,address,adresse
+study.documents,year of birth,fødselsår
+study.documents,name,navn
+study.documents,page,side
+study.documents,folder,mappe
+study.documents,paper,papir
+study.documents,pen,kuglepen
+study.documents,print,udskrive
+study.documents,scan,scanne
+study.documents,fill in,udfylde
+study.documents,sign,underskrive
+study.documents,file,fil
+study.media_news,news,nyheder
+study.media_news,newspaper,avis
+study.media_news,magazine,magasin
+study.media_news,radio,radio
+study.media_news,television channel,tv-kanal
+study.media_news,headline,overskrift
+study.media_news,article,artikel
+study.media_news,report,reportage
+study.media_news,journalist,journalist
+study.media_news,interview,interview
+study.media_news,documentary,dokumentar
+study.media_news,weather forecast,vejrudsigt
+study.media_news,advertisement,reklame
+study.media_news,source,kilde
+study.media_news,fact,kendsgerning
+study.media_news,opinion,mening
+study.media_news,channel,kanal
+study.media_news,podcast,podcast
+study.media_news,video,video
+study.media_news,photo,foto
+study.media_news,subscribe,abonnere
+study.media_news,publish,udgive
+study.media_news,read the news,læse nyheder
+study.media_news,watch,se
+study.media_news,broadcast,sende ud
+study.language_learning,word,ord
+study.language_learning,sentence,sætning
+study.language_learning,letter,bogstav
+study.language_learning,alphabet,alfabet
+study.language_learning,pronunciation,udtale
+study.language_learning,meaning,betydning
+study.language_learning,translation,oversættelse
+study.language_learning,dictionary,ordbog
+study.language_learning,vocabulary,ordforråd
+study.language_learning,conversation,samtale
+study.language_learning,question,spørgsmål
+study.language_learning,answer,svar
+study.language_learning,example,eksempel
+study.language_learning,mistake,fejl
+study.language_learning,correct,rette
+study.language_learning,practice,øvelse
+study.language_learning,lesson,lektion
+study.language_learning,accent,accent
+study.language_learning,native speaker,modersmålstaler
+study.language_learning,fluent,flydende
+study.language_learning,beginner,begynder
+study.language_learning,advanced,avanceret
+study.language_learning,memorize,lære udenad
+study.language_learning,review,gennemgå
+study.exams_study,exam,eksamen
+study.exams_study,test,prøve
+study.exams_study,grade,karakter
+study.exams_study,pass,bestå
+study.exams_study,fail,dumpe
+study.exams_study,homework,lektier
+study.exams_study,notebook,notesbog
+study.exams_study,textbook,lærebog
+study.exams_study,timetable,skema
+study.exams_study,schedule,tidsplan
+study.exams_study,revision,repetition
+study.exams_study,score,point
+study.exams_study,diploma,eksamensbevis
+study.exams_study,degree,grad
+study.exams_study,scholarship,stipendium
+study.exams_study,semester,semester
+study.exams_study,lecture,forelæsning
+study.exams_study,library,bibliotek
+study.exams_study,student,studerende
+study.exams_study,university,universitet
+study.exams_study,school,skole
+study.exams_study,research,forskning
+study.exams_study,knowledge,viden
+study.exams_study,concentrate,koncentrere sig
+study.quantities,a lot,meget
+study.quantities,a little,lidt
+study.quantities,many,mange
+study.quantities,few,få
+study.quantities,some,nogle
+study.quantities,all,alle
+study.quantities,none,ingen
+study.quantities,half,halv
+study.quantities,quarter,fjerdedel
+study.quantities,double,dobbelt
+study.quantities,pair,par
+study.quantities,dozen,dusin
+study.quantities,hundred,hundrede
+study.quantities,thousand,tusind
+study.quantities,million,million
+study.quantities,kilogram,kilogram
+study.quantities,gram,gram
+study.quantities,liter,liter
+study.quantities,meter,meter
+study.quantities,kilometer,kilometer
+study.quantities,centimeter,centimeter
+study.quantities,piece,stykke
+study.quantities,bunch,bundt
+study.quantities,enough,nok
+study.quantities,more,mere
+study.quantities,less,mindre
+study.calendar,day,dag
+study.calendar,week,uge
+study.calendar,month,måned
+study.calendar,year,år
+study.calendar,Monday,mandag
+study.calendar,Tuesday,tirsdag
+study.calendar,Wednesday,onsdag
+study.calendar,Thursday,torsdag
+study.calendar,Friday,fredag
+study.calendar,Saturday,lørdag
+study.calendar,Sunday,søndag
+study.calendar,weekend,weekend
+study.calendar,January,januar
+study.calendar,February,februar
+study.calendar,March,marts
+study.calendar,April,april
+study.calendar,May,maj
+study.calendar,June,juni
+study.calendar,July,juli
+study.calendar,August,august
+study.calendar,September,september
+study.calendar,October,oktober
+study.calendar,November,november
+study.calendar,December,december
+study.calendar,season,årstid
+study.calendar,spring,forår
+study.calendar,summer,sommer
+study.calendar,autumn,efterår
+study.calendar,winter,vinter
+study.calendar,hour,time
+study.calendar,minute,minut
+study.calendar,second,sekund
+study.calendar,noon,middag
+study.calendar,midnight,midnat
+study.calendar,calendar,kalender
+study.calendar,day of the month,dato
+study.calendar,holiday,helligdag
+study.calendar,Ramadan,ramadan
+study.calendar,Eid,eid
+world.geography,mountain,bjerg
+world.geography,hill,bakke
+world.geography,valley,dal
+world.geography,river,flod
+world.geography,lake,sø
+world.geography,sea,hav
+world.geography,ocean,ocean
+world.geography,island,ø
+world.geography,desert,ørken
+world.geography,forest,skov
+world.geography,plain,slette
+world.geography,plateau,plateau
+world.geography,coast,kyst
+world.geography,beach,strand
+world.geography,waterfall,vandfald
+world.geography,volcano,vulkan
+world.geography,cave,grotte
+world.geography,map,kort
+world.geography,continent,kontinent
+world.geography,north,nord
+world.geography,south,syd
+world.geography,east,øst
+world.geography,west,vest
+world.geography,globe,globus
+world.water_sea,wave,bølge
+world.water_sea,tide,tidevand
+world.water_sea,salt water,saltvand
+world.water_sea,fresh water,ferskvand
+world.water_sea,spring,kilde
+world.water_sea,well,brønd
+world.water_sea,pond,dam
+world.water_sea,stream,bæk
+world.water_sea,rain,regn
+world.water_sea,flood,oversvømmelse
+world.water_sea,dam,dæmning
+world.water_sea,bay,bugt
+world.water_sea,harbor,havn
+world.water_sea,boat,båd
+world.water_sea,ship,skib
+world.water_sea,sail,sejl
+world.water_sea,anchor,anker
+world.water_sea,lighthouse,fyrtårn
+world.water_sea,shell,skal
+world.water_sea,coral,koral
+world.water_sea,sand,sand
+world.water_sea,deep,dyb
+world.water_sea,shallow,lavvandet
+world.water_sea,drop,dråbe
+world.countries,country,land
+world.countries,capital,hovedstad
+world.countries,flag,flag
+world.countries,border,grænse
+world.countries,citizen,statsborger
+world.countries,nationality,nationalitet
+world.countries,Saudi Arabia,Saudi-Arabien
+world.countries,Egypt,Egypten
+world.countries,Jordan,Jordan
+world.countries,Syria,Syrien
+world.countries,Iraq,Irak
+world.countries,Turkey,Tyrkiet
+world.countries,Iran,Iran
+world.countries,India,Indien
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Bangladesh
+world.countries,China,Kina
+world.countries,Japan,Japan
+world.countries,Indonesia,Indonesien
+world.countries,Malaysia,Malaysia
+world.countries,Russia,Rusland
+world.countries,Germany,Tyskland
+world.countries,France,Frankrig
+world.countries,Spain,Spanien
+world.countries,Italy,Italien
+world.countries,United Kingdom,Storbritannien
+world.countries,United States,USA
+world.countries,Canada,Canada
+world.countries,Brazil,Brasilien
+world.countries,Nigeria,Nigeria
+world.countries,Morocco,Marokko
+world.countries,Australia,Australien
+world.plants_trees,tree,træ
+world.plants_trees,flower,blomst
+world.plants_trees,rose,rose
+world.plants_trees,grass,græs
+world.plants_trees,leaf,blad
+world.plants_trees,branch,gren
+world.plants_trees,root,rod
+world.plants_trees,seed,frø
+world.plants_trees,trunk,stamme
+world.plants_trees,bush,busk
+world.plants_trees,palm tree,palme
+world.plants_trees,olive tree,oliventræ
+world.plants_trees,oak,eg
+world.plants_trees,pine,fyr
+world.plants_trees,bamboo,bambus
+world.plants_trees,cactus,kaktus
+world.plants_trees,moss,mos
+world.plants_trees,petal,kronblad
+world.plants_trees,fruit tree,frugttræ
+world.plants_trees,mango tree,mangotræ
+world.plants_trees,banana tree,bananpalme
+world.plants_trees,bloom,blomstre
+world.plants_trees,grow,vokse
+world.plants_trees,plant,plante
+world.farm,farm,gård
+world.farm,farmer,landmand
+world.farm,field,mark
+world.farm,crop,afgrøde
+world.farm,harvest,høst
+world.farm,plow,pløje
+world.farm,tractor,traktor
+world.farm,barn,lade
+world.farm,irrigation,kunstvanding
+world.farm,wheat,hvede
+world.farm,rice,ris
+world.farm,corn,majs
+world.farm,barley,byg
+world.farm,orchard,frugtplantage
+world.farm,greenhouse,drivhus
+world.farm,fertilizer,gødning
+world.farm,soil,jord
+world.farm,scarecrow,fugleskræmsel
+world.farm,well water,brøndvand
+world.farm,hay,hø
+world.farm,sheep,får
+world.farm,cow,ko
+world.farm,goat,ged
+world.farm,chicken,høne
+world.space,sun,sol
+world.space,moon,måne
+world.space,star,stjerne
+world.space,planet,planet
+world.space,earth,jorden
+world.space,Mars,Mars
+world.space,Jupiter,Jupiter
+world.space,Saturn,Saturn
+world.space,galaxy,galakse
+world.space,sky,himmel
+world.space,cloud,sky
+world.space,comet,komet
+world.space,rocket,raket
+world.space,astronaut,astronaut
+world.space,telescope,teleskop
+world.space,orbit,kredsløb
+world.space,eclipse,formørkelse
+world.space,universe,univers
+world.space,satellite,satellit
+world.space,space,rummet
+world.space,light year,lysår
+world.space,crescent moon,månesegl
+world.space,full moon,fuldmåne
+world.space,night sky,nattehimmel
+world.environment,nature,natur
+world.environment,environment,miljø
+world.environment,pollution,forurening
+world.environment,recycling,genbrug
+world.environment,waste,affald
+world.environment,climate,klima
+world.environment,energy saving,energibesparelse
+world.environment,solar energy,solenergi
+world.environment,wind energy,vindenergi
+world.environment,clean air,ren luft
+world.environment,drought,tørke
+world.environment,earthquake,jordskælv
+world.environment,storm,storm
+world.environment,protect,beskytte
+world.environment,save water,spare på vand
+world.environment,plastic,plastik
+world.environment,trash can,skraldespand
+world.environment,reuse,genbruge
+world.environment,green,grøn
+world.environment,wildlife,dyreliv
+world.environment,natural resources,naturressourcer
+world.environment,planet earth,planeten jorden
+world.environment,temperature rise,temperaturstigning
+world.environment,garbage,skrald
+world.buildings_places,house,hus
+world.buildings_places,apartment,lejlighed
+world.buildings_places,building,bygning
+world.buildings_places,school,skole
+world.buildings_places,hospital,hospital
+world.buildings_places,mosque,moské
+world.buildings_places,library,bibliotek
+world.buildings_places,bank,bank
+world.buildings_places,post office,posthus
+world.buildings_places,police station,politistation
+world.buildings_places,fire station,brandstation
+world.buildings_places,market place,markedsplads
+world.buildings_places,park,park
+world.buildings_places,museum,museum
+world.buildings_places,stadium,stadion
+world.buildings_places,factory,fabrik
+world.buildings_places,bakery,bageri
+world.buildings_places,pharmacy,apotek
+world.buildings_places,university,universitet
+world.buildings_places,bridge,bro
+world.buildings_places,tower,tårn
+world.buildings_places,castle,slot
+world.buildings_places,village,landsby
+world.buildings_places,city,by
+world.buildings_places,street,gade
+world.vehicles,car,bil
+world.vehicles,bus,bus
+world.vehicles,train,tog
+world.vehicles,airplane,fly
+world.vehicles,bicycle,cykel
+world.vehicles,motorcycle,motorcykel
+world.vehicles,truck,lastbil
+world.vehicles,taxi,taxa
+world.vehicles,tram,sporvogn
+world.vehicles,metro,metro
+world.vehicles,helicopter,helikopter
+world.vehicles,ambulance car,ambulance
+world.vehicles,tractor,traktor
+world.vehicles,scooter,løbehjul
+world.vehicles,rickshaw,rickshaw
+world.vehicles,wheel,hjul
+world.vehicles,engine,motor
+world.vehicles,fuel,brændstof
+world.vehicles,tire,dæk
+world.vehicles,steering wheel,rat
+world.vehicles,seat belt,sikkerhedssele
+world.vehicles,brake,bremse
+world.vehicles,horn,horn
+world.vehicles,license plate,nummerplade
+world.airport,airport,lufthavn
+world.airport,flight,flyvning
+world.airport,ticket,billet
+world.airport,boarding pass,boardingkort
+world.airport,luggage,bagage
+world.airport,suitcase,kuffert
+world.airport,passport control,paskontrol
+world.airport,customs,told
+world.airport,gate,gate
+world.airport,runway,landingsbane
+world.airport,pilot,pilot
+world.airport,passenger,passager
+world.airport,departure,afgang
+world.airport,arrival,ankomst
+world.airport,delay,forsinkelse
+world.airport,check-in,check-in
+world.airport,window seat,vinduesplads
+world.airport,security check,sikkerhedskontrol
+world.airport,visa,visum
+world.airport,baggage claim,bagageudlevering
+world.airport,take off,lette
+world.airport,land,lande
+world.airport,round trip,returrejse
+world.airport,terminal,terminal
+world.hotel_tourism,hotel,hotel
+world.hotel_tourism,room,værelse
+world.hotel_tourism,reception,reception
+world.hotel_tourism,reservation,reservation
+world.hotel_tourism,key card,nøglekort
+world.hotel_tourism,breakfast included,morgenmad inkluderet
+world.hotel_tourism,tourist,turist
+world.hotel_tourism,guide,guide
+world.hotel_tourism,tour,rundtur
+world.hotel_tourism,souvenir,souvenir
+world.hotel_tourism,postcard,postkort
+world.hotel_tourism,sightseeing,sightseeing
+world.hotel_tourism,camera,kamera
+world.hotel_tourism,map,kort
+world.hotel_tourism,vacation,ferie
+world.hotel_tourism,check out,tjekke ud
+world.hotel_tourism,room for one,enkeltværelse
+world.hotel_tourism,double room,dobbeltværelse
+world.hotel_tourism,towel service,håndklædeservice
+world.hotel_tourism,elevator,elevator
+world.hotel_tourism,view,udsigt
+world.hotel_tourism,ancient site,oldtidsminde
+world.hotel_tourism,travel bag,rejsetaske
+world.sports_fitness,exercise,motion
+world.sports_fitness,run,løb
+world.sports_fitness,walk,gåtur
+world.sports_fitness,stretch,udstrækning
+world.sports_fitness,push-up,armbøjning
+world.sports_fitness,sit-up,mavebøjning
+world.sports_fitness,yoga,yoga
+world.sports_fitness,gym,fitnesscenter
+world.sports_fitness,coach,træner
+world.sports_fitness,team sport,holdsport
+world.sports_fitness,match,kamp
+world.sports_fitness,goal,mål
+world.sports_fitness,referee,dommer
+world.sports_fitness,winner,vinder
+world.sports_fitness,loser,taber
+world.sports_fitness,medal,medalje
+world.sports_fitness,tennis,tennis
+world.sports_fitness,basketball,basketball
+world.sports_fitness,volleyball,volleyball
+world.sports_fitness,wrestling,brydning
+world.sports_fitness,archery,bueskydning
+world.sports_fitness,jogging,jogging
+world.sports_fitness,sweat,sved
+world.sports_fitness,warm up,opvarmning
+world.sports_fitness,fit,veltrænet
+world.professions,doctor,læge
+world.professions,teacher,lærer
+world.professions,engineer,ingeniør
+world.professions,farmer,landmand
+world.professions,driver,chauffør
+world.professions,pilot,pilot
+world.professions,nurse,sygeplejerske
+world.professions,lawyer,advokat
+world.professions,judge,dommer
+world.professions,police officer,politibetjent
+world.professions,firefighter,brandmand
+world.professions,baker,bager
+world.professions,tailor,skrædder
+world.professions,carpenter,tømrer
+world.professions,plumber,blikkenslager
+world.professions,electrician,elektriker
+world.professions,mechanic,mekaniker
+world.professions,cook,kok
+world.professions,shopkeeper,butiksindehaver
+world.professions,accountant,revisor
+world.professions,programmer,programmør
+world.professions,writer,forfatter
+world.professions,artist,kunstner
+world.professions,scientist,videnskabsmand
+world.professions,pharmacist,farmaceut
+world.workplace_tools,computer desk,computerbord
+world.workplace_tools,stapler,hæftemaskine
+world.workplace_tools,scissors,saks
+world.workplace_tools,ruler,lineal
+world.workplace_tools,pencil,blyant
+world.workplace_tools,eraser,viskelæder
+world.workplace_tools,marker,tusch
+world.workplace_tools,notepad,notesblok
+world.workplace_tools,calculator,lommeregner
+world.workplace_tools,whiteboard,tavle
+world.workplace_tools,projector,projektor
+world.workplace_tools,photocopier,kopimaskine
+world.workplace_tools,paper clip,papirclips
+world.workplace_tools,helmet,hjelm
+world.workplace_tools,gloves,handsker
+world.workplace_tools,safety glasses,sikkerhedsbriller
+world.workplace_tools,uniform,uniform
+world.workplace_tools,badge,badge
+world.workplace_tools,forklift,gaffeltruck
+world.workplace_tools,crane,kran
+world.workplace_tools,bulldozer,bulldozer
+world.workplace_tools,wheelbarrow,trillebør
+world.workplace_tools,workbench,arbejdsbord
+world.safety,danger,fare
+world.safety,safe,sikker
+world.safety,careful,forsigtig
+world.safety,fire,ild
+world.safety,fire extinguisher,brandslukker
+world.safety,emergency exit,nødudgang
+world.safety,help,hjælp
+world.safety,police,politi
+world.safety,warning,advarsel
+world.safety,alarm,alarm
+world.safety,first aid kit,førstehjælpskasse
+world.safety,seat belt safety,spænd sikkerhedsselen
+world.safety,helmet safety,brug hjelm
+world.safety,crosswalk,fodgængerovergang
+world.safety,traffic light,trafiklys
+world.safety,red light,rødt lys
+world.safety,green light,grønt lys
+world.safety,speed limit,hastighedsgrænse
+world.safety,accident,ulykke
+world.safety,lost,faret vild
+world.safety,slippery,glat
+world.safety,do not touch,rør ikke
+world.safety,no entry,ingen adgang
+world.safety,careful driving,kør forsigtigt
+world.directions,left,venstre
+world.directions,right,højre
+world.directions,straight,ligeud
+world.directions,up,op
+world.directions,down,ned
+world.directions,here,her
+world.directions,there,der
+world.directions,far,langt væk
+world.directions,near,tæt på
+world.directions,corner,hjørne
+world.directions,intersection,kryds
+world.directions,turn left,drej til venstre
+world.directions,turn right,drej til højre
+world.directions,go straight,gå ligeud
+world.directions,opposite,overfor
+world.directions,beside,ved siden af
+world.directions,middle,midten
+world.directions,where is,hvor er
+world.directions,distance,afstand
+world.directions,address,adresse
+world.directions,road sign,vejskilt
+world.directions,map reading,kortlæsning
+world.directions,lost way,at fare vild
+world.directions,route,rute
+world.shapes_sizes,round,rund
+world.shapes_sizes,square shape,firkantet
+world.shapes_sizes,triangle shape,trekantet
+world.shapes_sizes,oval,oval
+world.shapes_sizes,star shape,stjerneformet
+world.shapes_sizes,straight line,lige linje
+world.shapes_sizes,curve,kurve
+world.shapes_sizes,big,stor
+world.shapes_sizes,small,lille
+world.shapes_sizes,huge,kæmpestor
+world.shapes_sizes,tiny,bitte lille
+world.shapes_sizes,wide,bred
+world.shapes_sizes,narrow,smal
+world.shapes_sizes,long,lang
+world.shapes_sizes,thick,tyk
+world.shapes_sizes,thin layer,tyndt lag
+world.shapes_sizes,flat,flad
+world.shapes_sizes,deep hole,dybt hul
+world.shapes_sizes,pattern,mønster
+world.shapes_sizes,striped,stribet
+world.shapes_sizes,dotted,prikket
+world.shapes_sizes,size,størrelse
+world.shapes_sizes,shape,form
+world.shapes_sizes,corner point,spids
+world.materials,wood,træ
+world.materials,metal,metal
+world.materials,iron metal,jern
+world.materials,steel,stål
+world.materials,gold,guld
+world.materials,silver,sølv
+world.materials,copper,kobber
+world.materials,aluminum,aluminium
+world.materials,glass material,glas
+world.materials,plastic material,plastik
+world.materials,rubber,gummi
+world.materials,leather,læder
+world.materials,cotton fabric,bomuld
+world.materials,wool,uld
+world.materials,silk,silke
+world.materials,paper material,papir
+world.materials,cardboard,pap
+world.materials,stone,sten
+world.materials,brick,mursten
+world.materials,cement,cement
+world.materials,clay,ler
+world.materials,concrete,beton
+world.materials,marble,marmor
+world.materials,ceramic,keramik
+world.wild_animals,lion,løve
+world.wild_animals,tiger,tiger
+world.wild_animals,elephant,elefant
+world.wild_animals,bear,bjørn
+world.wild_animals,wolf,ulv
+world.wild_animals,fox,ræv
+world.wild_animals,deer,hjort
+world.wild_animals,monkey,abe
+world.wild_animals,giraffe,giraf
+world.wild_animals,zebra,zebra
+world.wild_animals,camel,kamel
+world.wild_animals,leopard,leopard
+world.wild_animals,rhinoceros,næsehorn
+world.wild_animals,hippopotamus,flodhest
+world.wild_animals,crocodile,krokodille
+world.wild_animals,snake,slange
+world.wild_animals,turtle,skildpadde
+world.wild_animals,rabbit,kanin
+world.wild_animals,squirrel,egern
+world.wild_animals,jackal,sjakal
+world.wild_animals,kangaroo,kænguru
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,gazelle
+world.farm_pets,cat,kat
+world.farm_pets,dog,hund
+world.farm_pets,horse,hest
+world.farm_pets,donkey,æsel
+world.farm_pets,cow farm,kvæg
+world.farm_pets,buffalo,bøffel
+world.farm_pets,goat farm,husged
+world.farm_pets,sheep farm,husfår
+world.farm_pets,rooster,hane
+world.farm_pets,duck,and
+world.farm_pets,goose,gås
+world.farm_pets,pigeon,due
+world.farm_pets,parrot,papegøje
+world.farm_pets,fish pet,akvariefisk
+world.farm_pets,hamster,hamster
+world.farm_pets,kitten,killing
+world.farm_pets,puppy,hvalp
+world.farm_pets,calf,kalv
+world.farm_pets,lamb animal,lam
+world.farm_pets,pet food,dyrefoder
+world.farm_pets,pet,kæledyr
+world.farm_pets,cage,bur
+world.farm_pets,leash,snor
+world.birds_insects,bird,fugl
+world.birds_insects,eagle,ørn
+world.birds_insects,owl,ugle
+world.birds_insects,sparrow,spurv
+world.birds_insects,crow,krage
+world.birds_insects,falcon,falk
+world.birds_insects,peacock,påfugl
+world.birds_insects,swan,svane
+world.birds_insects,ostrich,struds
+world.birds_insects,penguin,pingvin
+world.birds_insects,bee,bi
+world.birds_insects,butterfly,sommerfugl
+world.birds_insects,ant,myre
+world.birds_insects,fly,flue
+world.birds_insects,mosquito,myg
+world.birds_insects,spider,edderkop
+world.birds_insects,beetle,bille
+world.birds_insects,grasshopper,græshoppe
+world.birds_insects,dragonfly,guldsmed
+world.birds_insects,ladybug,mariehøne
+world.birds_insects,wing,vinge
+world.birds_insects,nest,rede
+world.birds_insects,feather,fjer
+world.birds_insects,beehive,bikube
+world.sea_life,fish,fiskeart
+world.sea_life,whale,hval
+world.sea_life,dolphin,delfin
+world.sea_life,shark,haj
+world.sea_life,octopus,blæksprutte
+world.sea_life,jellyfish,vandmand
+world.sea_life,starfish,søstjerne
+world.sea_life,seahorse,søhest
+world.sea_life,crab animal,krabbe
+world.sea_life,lobster,hummer
+world.sea_life,seal,sæl
+world.sea_life,turtle sea,havskildpadde
+world.sea_life,clam,musling
+world.sea_life,seaweed,tang
+world.sea_life,fin,finne
+world.sea_life,scales,skæl
+world.sea_life,gills,gæller
+world.sea_life,school of fish,fiskestime
+life.body_health,skin,hud
+life.body_health,lip,læbe
+life.body_health,forehead,pande
+life.body_health,eyebrow,øjenbryn
+life.body_health,eyelash,øjenvippe
+life.body_health,palm,håndflade
+life.body_health,fist,knytnæve
+life.body_health,thumb,tommelfinger
+life.body_health,nail,negl
+life.body_health,wrist,håndled
+life.body_health,ankle,ankel
+life.body_health,toe,tå
+life.body_health,waist,talje
+life.body_health,throat,hals
+life.body_health,lung,lunge
+life.body_health,kidney,nyre
+life.body_health,spine,rygsøjle
+life.body_health,vein,blodåre
+life.body_health,tear,tåre
+life.body_health,voice,stemme
+life.relationships,man,mand
+life.relationships,woman,kvinde
+life.relationships,boy,dreng
+life.relationships,girl,pige
+life.relationships,baby,baby
+life.relationships,child,barn
+life.relationships,adult,voksen
+life.relationships,elder,ældre
+life.relationships,people,folk
+life.relationships,person,person
+life.relationships,family,familie
+life.relationships,parents,forældre
+life.relationships,brother-in-law,svoger
+life.relationships,orphan,forældreløs
+life.relationships,widow,enke
+life.relationships,leader,leder
+life.relationships,member,medlem
+life.relationships,group,gruppe
+life.relationships,crowd,menneskemængde
+life.relationships,pair of friends,venner
+study.verbs_daily,give,give
+study.verbs_daily,take,tage
+study.verbs_daily,make,lave
+study.verbs_daily,say,sige
+study.verbs_daily,tell,fortælle
+study.verbs_daily,sit,sidde
+study.verbs_daily,stand,stå
+study.verbs_daily,live,bo
+study.verbs_daily,find,finde
+study.verbs_daily,lose,miste
+study.verbs_daily,keep,beholde
+study.verbs_daily,bring,bringe
+study.verbs_daily,show,vise
+study.verbs_daily,call,ringe
+study.verbs_daily,try,prøve
+study.verbs_daily,use,bruge
+study.verbs_daily,change,ændre
+study.verbs_daily,build,bygge
+study.verbs_daily,break,ødelægge
+study.verbs_daily,fix,reparere
+study.verbs_daily,cut,skære
+study.verbs_daily,wash,vaske
+study.verbs_daily,cook meal,lave mad
+study.verbs_daily,eat,spise
+study.verbs_daily,drink,drikke
+study.verbs_daily,sleep,sove
+study.verbs_daily,wake up,vågne
+study.verbs_daily,wear,have på
+study.verbs_daily,open,åbne
+study.verbs_daily,close,lukke
+study.verbs_daily,buy,købe
+study.verbs_daily,pay for,betale for
+study.verbs_daily,meet,møde
+study.verbs_daily,visit,besøge
+study.verbs_daily,invite,invitere
+study.verbs_daily,thank,takke
+study.verbs_daily,love,elske
+study.verbs_daily,smile,smile
+study.verbs_daily,cry,græde
+study.verbs_daily,shout,råbe
+study.verbs_daily,whisper,hviske
+study.verbs_daily,teach,undervise
+study.verbs_daily,count,tælle
+study.verbs_daily,draw,tegne
+study.verbs_daily,sweep,feje
+study.verbs_daily,pray,bede
+study.verbs_daily,rest,hvile
+study.verbs_daily,born,blive født
+study.verbs_daily,grow up,vokse op
+study.verbs_daily,die,dø
+life.produce,grape,drue
+life.produce,apple,æble
+life.produce,banana,banan
+life.produce,mango,mango
+life.produce,watermelon,vandmelon
+life.produce,melon,melon
+life.produce,pear,pære
+life.produce,peach,fersken
+life.produce,plum,blomme
+life.produce,fig,figen
+life.produce,pomegranate,granatæble
+life.produce,strawberry,jordbær
+life.produce,guava,guava
+life.produce,papaya,papaya
+life.produce,tomato,tomat
+life.produce,potato,kartoffel
+life.produce,eggplant,aubergine
+life.produce,cauliflower,blomkål
+life.produce,cabbage,kål
+life.produce,peas,ærter
+life.produce,beans,bønner
+life.produce,okra,okra
+life.produce,radish,radise
+life.produce,beetroot,rødbede
+life.produce,pumpkin,græskar
+life.produce,lettuce,salat
+life.produce,coriander,koriander
+life.produce,parsley,persille
+life.produce,mint,mynte
+life.produce,green chili,grøn chili
+life.spices_grains,oil,olie
+life.spices_grains,salt,salt
+life.spices_grains,black pepper,sort peber
+life.spices_grains,cumin,spidskommen
+life.spices_grains,turmeric,gurkemeje
+life.spices_grains,cinnamon,kanel
+life.spices_grains,cardamom,kardemomme
+life.spices_grains,clove,nelliker
+life.spices_grains,vinegar,eddike
+life.spices_grains,lentils,linser
+life.spices_grains,chickpeas,kikærter
+life.spices_grains,oats,havregryn
+life.spices_grains,semolina,semulje
+life.spices_grains,yeast,gær
+life.spices_grains,baking powder,bagepulver
+life.spices_grains,sesame,sesam
+life.spices_grains,saffron spice,safran
+life.spices_grains,ginger root,ingefær
+life.spices_grains,garlic clove,fed hvidløg
+life.spices_grains,cooking oil,madolie
+life.clothing,shirt,skjorte
+life.clothing,trousers,bukser
+life.clothing,dress,kjole
+life.clothing,skirt,nederdel
+life.clothing,coat,frakke
+life.clothing,sweater,sweater
+life.clothing,belt,bælte
+life.clothing,socks,sokker
+life.clothing,shoes,sko
+life.clothing,sandals,sandaler
+life.clothing,boots,støvler
+life.clothing,pocket,lomme
+life.clothing,button,knap
+life.clothing,zipper,lynlås
+life.clothing,sleeve,ærme
+life.clothing,collar,krave
+life.clothing,pajamas,pyjamas
+life.clothing,traditional dress,traditionel dragt
+life.clothing,headscarf,tørklæde
+life.clothing,turban,turban
+life.clothing,cap,kasket
+life.clothing,raincoat,regnjakke
+life.clothing,gloves clothing,vinterhandsker
+life.clothing,umbrella,paraply
+life.clothing,uniform clothing,arbejdstøj
+home.furniture,sofa bed,sovesofa
+home.furniture,bunk bed,køjeseng
+home.furniture,dressing table,toiletbord
+home.furniture,wall shelf,vægreol
+home.furniture,office chair,kontorstol
+home.furniture,folding chair,klapstol
+home.furniture,chest,kiste
+home.furniture,screen divider,rumdeler
+home.house_rooms,dining room,spisestue
+home.house_rooms,children's room,børneværelse
+home.house_rooms,prayer room,bederum
+home.house_rooms,terrace,terrasse
+home.house_rooms,porch,veranda
+home.house_rooms,courtyard,gårdhave
+home.house_rooms,pantry,spisekammer
+home.house_rooms,stairs,trapper
+home.house_rooms,chimney,skorsten
+home.house_rooms,fence,hegn
+home.tools_repair,paint,maling
+home.tools_repair,paint roller,malerrulle
+home.tools_repair,wire,ledning
+home.tools_repair,pipe,rør
+home.tools_repair,tap,vandhane
+home.tools_repair,leak,utæthed
+home.tools_repair,crack,revne
+home.tools_repair,hole,hul
+home.tools_repair,tool,værktøj
+home.tools_repair,measure,måle
+home.tools_repair,tighten,stramme
+home.tools_repair,loosen,løsne
+home.tools_repair,paint wall,male væg
+home.electronics,earphones,ørepropper
+home.electronics,microphone,mikrofon
+home.electronics,webcam,webcam
+home.electronics,hard drive,harddisk
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,touchskærm
+home.electronics,fan,ventilator
+home.electronics,air conditioner,aircondition
+home.electronics,heater,radiator
+home.electronics,refrigerator,køleskab
+home.electronics,microwave,mikroovn
+home.electronics,vacuum cleaner,støvsuger
+home.electronics,water heater,vandvarmer
+home.electronics,electric kettle,elkedel
+home.electronics,remote battery,fjernbetjeningsbatteri
+home.electronics,power cut,strømsvigt
+home.electronics,turn on,tænde
+home.electronics,turn off,slukke
+home.electronics,charge,oplade
+home.electronics,plug in,sætte i stikket
+life.drinks,cup of tea,en kop te
+life.drinks,cup of water,et glas vand
+life.drinks,glass,glas
+life.drinks,bottle,flaske
+life.drinks,jug,kande
+life.drinks,straw,sugerør
+life.drinks,sugar in tea,sukker i te
+life.drinks,black tea,sort te
+life.drinks,spiced tea,krydret te
+life.drinks,sweet drink,sød drik
+life.drinks,sip,nippe
+life.drinks,quench thirst,slukke tørsten
+life.drinks,pour water,hælde vand
+life.drinks,boiled water,kogt vand
+life.dairy_bakery,paneer,paneer
+life.dairy_bakery,naan,naan
+life.dairy_bakery,roti,roti
+life.dairy_bakery,paratha,paratha
+life.dairy_bakery,sandwich,sandwich
+life.dairy_bakery,pizza,pizza
+life.dairy_bakery,cereal,morgenmadsprodukter
+life.dairy_bakery,omelette,omelet
+life.dairy_bakery,boiled egg,kogt æg
+life.dairy_bakery,fried egg,spejlæg
+life.dairy_bakery,whipped cream,flødeskum
+life.dairy_bakery,loaf,brød
+life.dairy_bakery,crumb,krumme
+life.dairy_bakery,crust,skorpe
+life.meat_fish,rice and chicken,ris og kylling
+life.meat_fish,fish curry,fiskekarry
+life.meat_fish,chicken breast,kyllingebryst
+life.meat_fish,goat meat,gedekød
+life.meat_fish,sausage,pølse
+life.meat_fish,fresh meat,frisk kød
+life.meat_fish,fishing net,fiskenet
+life.meat_fish,fishbone,fiskeben
+life.meat_fish,egg,hønseæg
+life.restaurant,waitress,servitrice
+life.restaurant,buffet,buffet
+life.restaurant,fast food,fastfood
+life.restaurant,café,café
+life.restaurant,canteen,kantine
+life.restaurant,sweet dish,sød ret
+life.restaurant,spicy food,stærk mad
+life.restaurant,not spicy,ikke stærk
+life.restaurant,water please,"et glas vand, tak"
+life.restaurant,the bill please,"regningen, tak"
+life.restaurant,enjoy your meal,velbekomme
+life.restaurant,I am vegetarian,jeg er vegetar
+life.restaurant,salt shaker,saltkar
+life.restaurant,tray,bakke
+life.personal_care,shaving,barbering
+life.personal_care,brushing teeth,tandbørstning
+life.personal_care,washing hair,hårvask
+life.personal_care,trimming nails,neglepleje
+life.personal_care,combing hair,hårbørstning
+life.personal_care,ablution,rituel afvaskning
+life.personal_care,bathroom mirror,badeværelsesspejl
+life.personal_care,bath towel,badehåndklæde
+life.personal_care,hair dryer,hårtørrer
+life.personal_care,cream,hudcreme
+life.personal_care,henna,henna
+life.personal_care,kohl,kohl
+life.personal_care,oil massage,oliemassage
+life.medical,sick,syg
+life.medical,sore throat,ondt i halsen
+life.medical,runny nose,løbenæse
+life.medical,sneeze,nyse
+life.medical,dizzy,svimmelhed
+life.medical,vomit,opkastning
+life.medical,diarrhea,diarré
+life.medical,rash,udslæt
+life.medical,swelling,hævelse
+life.medical,X-ray,røntgen
+life.medical,vaccination,vaccination
+life.medical,eye drops,øjendråber
+life.medical,cough syrup,hostesaft
+life.medical,painkiller,smertestillende
+life.medical,ointment,salve
+life.medical,wheelchair,kørestol
+life.medical,crutches,krykker
+life.medical,health,sundhed
+life.medical,rest,hvile
+life.shopping,bargain,købslå
+life.shopping,sale,udsalg
+life.shopping,brand,mærke
+life.shopping,label,etiket
+life.shopping,fresh,frisk
+life.shopping,packet,pakke
+life.shopping,weigh,veje
+life.shopping,scale shop,butiksvægt
+life.shopping,try on,prøve tøj
+life.shopping,fitting room,prøverum
+life.shopping,return,returnere
+life.shopping,refund,refusion
+life.shopping,online shopping,onlineshopping
+life.shopping,delivery,levering
+life.shopping,order online,bestille online
+life.shopping,shopping mall,indkøbscenter
+life.shopping,grocery store,købmand
+life.hobbies,reading books,boglæsning
+life.hobbies,painting pictures,maling af billeder
+life.hobbies,taking photos,fotografering
+life.hobbies,growing plants,plantedyrkning
+life.hobbies,bird watching,fuglekiggeri
+life.hobbies,walking in the park,gåtur i parken
+life.hobbies,board game,brætspil
+life.hobbies,carrom,carrom
+life.hobbies,ludo,ludo
+life.hobbies,jigsaw,puslespil
+life.hobbies,embroidery,broderi
+life.hobbies,pottery,keramik
+life.hobbies,woodwork,træarbejde
+life.hobbies,storytelling,historiefortælling
+life.hobbies,learning languages,sprogindlæring
+life.hobbies,memorizing,udenadslære
+life.hobbies,exploring,udforskning
