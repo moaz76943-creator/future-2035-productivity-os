@@ -13,7 +13,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | ko | 3334 | 0 | 492 | home.appliances.light_bulb: duplicate of home.appliances.ko_0138 |
 | sw | 3623 | 0 | 478 | home.appliances.sw_0170_a1: duplicate of home.appliances.freezer |
 | fa | 4757 | 0 | 399 | home.appliances.fa_0059: duplicate of home.appliances.air_conditioner |
-| ro | 5822 | 0 | 359 | home.appliances.ro_0053: duplicate of home.appliances.dishwasher |
+| ro | 7575 | 0 | 359 | home.appliances.ro_0053: duplicate of home.appliances.dishwasher |
 | vi | 3704 | 0 | 188 | home.appliances.vi_0046_a1: duplicate of home.appliances.refrigerator |
 | rw | 784 | 1 | 35 | pron: written pronunciation is not allowed |
 | sm | 782 | 1 | 30 | pron: written pronunciation is not allowed |
@@ -62,7 +62,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | haw | 793 | 0 | 20 | home.appliances.stove: duplicate of home.appliances.oven |
 | af | 2491 | 0 | 19 | advanced_topics.society_and_tech.af_1: longer than 48 characters |
 | mi | 792 | 0 | 18 | home.appliances.stove: duplicate of home.appliances.oven |
-| hi | 3930 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
+| hi | 5348 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
 | zu | 802 | 0 | 17 | home.bedroom.bedspread: duplicate of home.bedroom.bed |
 | az | 2499 | 0 | 16 | advanced_topics.society_and_tech.az_1: punctuation at the edge |
 | be | 2498 | 0 | 16 | advanced_topics.society_and_tech.be_1: punctuation at the edge |
@@ -76,7 +76,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | bo | 744 | 0 | 12 | advanced_topics.society_and_tech.bo_1: longer than 48 characters |
 | om | 1062 | 0 | 12 | home.bedroom.bedspread: duplicate of home.bedroom.bedsheet |
 | bg | 6185 | 0 | 11 | advanced_topics.society_and_tech.bg_1: longer than 48 characters |
-| ru | 5635 | 0 | 11 | v_ru_02678: longer than 48 characters |
+| ru | 7398 | 0 | 11 | v_ru_02678: longer than 48 characters |
 | uk | 2572 | 0 | 11 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | eu | 2515 | 0 | 10 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | uz | 2438 | 0 | 10 | home.appliances.refrigerator: duplicate of home.appliances.freezer |

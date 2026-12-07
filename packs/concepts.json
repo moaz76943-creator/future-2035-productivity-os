@@ -5764,6 +5764,11 @@
    "en": "commute",
    "note": "travel to work"
   },
+  "cool_down": {
+   "emoji": "",
+   "en": "cool-down",
+   "note": "gentle activity to transition to rest"
+  },
   "deadline": {
    "emoji": "",
    "en": "deadline",
@@ -5919,6 +5924,11 @@
    "en": "office",
    "note": "work building"
   },
+  "organize": {
+   "emoji": "",
+   "en": "organize",
+   "note": "arrange tasks and space systematically"
+  },
   "oversleep": {
    "emoji": "",
    "en": "oversleep",
@@ -5943,6 +5953,11 @@
    "emoji": "",
    "en": "power-nap",
    "note": "brief refreshing sleep"
+  },
+  "prepare": {
+   "emoji": "",
+   "en": "prepare",
+   "note": "get ready for upcoming activities"
   },
   "prioritisation": {
    "emoji": "",
@@ -6108,6 +6123,11 @@
    "emoji": "👛",
    "en": "wallet",
    "note": "money holder"
+  },
+  "warm_up": {
+   "emoji": "",
+   "en": "warm-up",
+   "note": "light activity to ready body and mind"
   },
   "wash_face": {
    "emoji": "💧",
