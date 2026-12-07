@@ -32,6 +32,7 @@ import levels  # noqa: E402
 import promote  # noqa: E402
 import quality  # noqa: E402
 import rules  # noqa: E402
+import spotcheck  # noqa: E402
 import stats  # noqa: E402
 from router import NoModelAvailable, Router  # noqa: E402
 
@@ -82,7 +83,8 @@ class Agent:
         self.concepts = load(self.concepts_path, {})
         _BY_AR.clear()
         _BY_AR.update(levels.concept_index(load(os.path.join(root, 'packs', 'ar.json'), {}).get('items')))
-        self.shared = gloss.concept_keys(self.concepts, load(os.path.join(root, 'packs', 'en.json'), {}).get('items'))
+        self.en_items = load(os.path.join(root, 'packs', 'en.json'), {}).get('items') or {}
+        self.shared = gloss.concept_keys(self.concepts, self.en_items)
         self.router = Router(log=self.log)
         self.lines = []
         self.seeds = self.load_seeds()
@@ -352,6 +354,8 @@ class Agent:
                 self.translate(lang)
                 if not big and self.time_left():
                     gloss.run(self, lang, self.shared)
+                if self.time_left():
+                    spotcheck.run(self, lang, self.en_items)
         except NoModelAvailable:
             self.log('- every model is resting; progress so far is saved')
         finally:
