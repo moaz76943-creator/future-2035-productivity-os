@@ -75,7 +75,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | tn | 818 | 0 | 13 | home.appliances.oven: duplicate of home.appliances.iron |
 | bo | 744 | 0 | 12 | advanced_topics.society_and_tech.bo_1: longer than 48 characters |
 | om | 1062 | 0 | 12 | home.bedroom.bedspread: duplicate of home.bedroom.bedsheet |
-| bg | 4425 | 0 | 11 | advanced_topics.society_and_tech.bg_1: longer than 48 characters |
+| bg | 6185 | 0 | 11 | advanced_topics.society_and_tech.bg_1: longer than 48 characters |
 | ru | 5635 | 0 | 11 | v_ru_02678: longer than 48 characters |
 | uk | 2572 | 0 | 11 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | eu | 2515 | 0 | 10 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
@@ -91,15 +91,15 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | el | 5642 | 0 | 7 | advanced_topics.society_and_tech.el_b2_002: longer than 48 characters |
 | fr | 3188 | 0 | 7 | basics.numbers_and_time.general.fr_0808: punctuation at the edge |
 | gl | 2493 | 0 | 7 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
+| ka | 2492 | 0 | 7 | home.bedroom.duvet: duplicate of home.bedroom.blanket |
 | ln | 735 | 0 | 7 | life.body_health.hand: duplicate of life.body_health.arm |
 | te | 2907 | 0 | 7 | home.bedroom.duvet: duplicate of home.bedroom.blanket |
 | hr | 2493 | 0 | 6 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
-| ka | 733 | 0 | 6 | home.bedroom.duvet: duplicate of home.bedroom.blanket |
 | ku | 732 | 0 | 6 | study.core_verbs.study: duplicate of study.core_verbs.read |
 | mr | 2768 | 0 | 6 | life.clothing.shoes: duplicate of life.clothing.boots |
 | si | 2382 | 0 | 6 | home.appliances.refrigerator: duplicate of home.appliances.freezer |
 | sl | 2474 | 0 | 6 | home.kitchen.pitcher: duplicate of home.kitchen.mug |
-| hy | 734 | 0 | 5 | home.bathroom.bathtub: duplicate of home.bathroom.bathroom |
+| hy | 2491 | 0 | 5 | home.bathroom.bathtub: duplicate of home.bathroom.bathroom |
 | km | 745 | 0 | 5 | life.family_traits.polite: duplicate of life.family_traits.humble |
 | ms | 2480 | 0 | 5 | home.garden_clean.dustpan: duplicate of home.garden_clean.broom |
 | ps | 719 | 0 | 5 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
@@ -118,9 +118,9 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | en | 3580 | 0 | 2 | v_en_00867: punctuation at the edge |
 | kn | 2436 | 0 | 2 | life.family_traits.polite: duplicate of life.family_traits.humble |
 | ne | 2484 | 0 | 2 | study.polite_phrases.could_you_help_me: punctuation at the edge |
-| pl | 5067 | 0 | 2 | v_pl_04300: longer than 48 characters |
+| pl | 6828 | 0 | 2 | v_pl_04300: longer than 48 characters |
 | sk | 2478 | 0 | 2 | life.family_traits.wise: duplicate of life.family_traits.smart |
 | sr | 2423 | 0 | 2 | life.body_health.hand: duplicate of life.body_health.arm |
 | tg | 719 | 0 | 2 | home.kitchen.spatula: duplicate of home.kitchen.ladle |
-| cs | 2603 | 0 | 1 | life.clothing.shoes: duplicate of life.clothing.boots |
+| cs | 4363 | 0 | 1 | life.clothing.shoes: duplicate of life.clothing.boots |
 | sd | 719 | 0 | 1 | home.kitchen.spoon: duplicate of home.kitchen.spatula |
