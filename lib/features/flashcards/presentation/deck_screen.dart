@@ -49,6 +49,7 @@ import '../data/card_file_import.dart';
 import '../data/cards_transfer.dart';
 import '../data/flashcards_repository.dart';
 import 'widgets/card_form_sheet.dart';
+import '../domain/conjugation/conjugation.dart' show conjugationRulesFor;
 import 'widgets/conjugation_sheet.dart';
 import 'widgets/deck_form_sheet.dart';
 import '../../../core/design_system/components/app_sheet.dart';
