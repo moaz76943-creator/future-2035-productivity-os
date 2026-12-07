@@ -2099,6 +2099,11 @@
    "en": "pancreas",
    "note": "gland producing digestive enzymes and insulin"
   },
+  "physiotherapy": {
+   "emoji": "",
+   "en": "physiotherapy",
+   "note": "physical therapy for recovery"
+  },
   "pneumonia": {
    "emoji": "",
    "en": "pneumonia",
@@ -2357,10 +2362,20 @@
    "en": "alarm",
    "note": "device that rings"
   },
+  "bag": {
+   "emoji": "🎒",
+   "en": "bag",
+   "note": "carry container"
+  },
   "bedtime": {
    "emoji": "🛏️",
    "en": "bedtime",
    "note": "time to go to bed"
+  },
+  "brush": {
+   "emoji": "",
+   "en": "brush",
+   "note": "tool for hair"
   },
   "bus": {
    "emoji": "🚌",
@@ -2371,6 +2386,31 @@
    "emoji": "",
    "en": "clean",
    "note": "to make tidy"
+  },
+  "clock": {
+   "emoji": "⏰",
+   "en": "clock",
+   "note": "time device"
+  },
+  "clothes": {
+   "emoji": "👕",
+   "en": "clothes",
+   "note": "garments"
+  },
+  "coffee": {
+   "emoji": "☕",
+   "en": "coffee",
+   "note": "hot caffeinated drink"
+  },
+  "comb": {
+   "emoji": "🪮",
+   "en": "comb",
+   "note": "tool for hair"
+  },
+  "commute": {
+   "emoji": "",
+   "en": "commute",
+   "note": "travel to work"
   },
   "dress": {
    "emoji": "",
@@ -2392,6 +2432,21 @@
    "en": "exercise",
    "note": "to move for health"
   },
+  "jacket": {
+   "emoji": "🧥",
+   "en": "jacket",
+   "note": "outer garment"
+  },
+  "keys": {
+   "emoji": "🔑",
+   "en": "keys",
+   "note": "metal lock openers"
+  },
+  "meeting": {
+   "emoji": "",
+   "en": "meeting",
+   "note": "gathering for discussion"
+  },
   "morning": {
    "emoji": "🌅",
    "en": "morning",
@@ -2401,6 +2456,16 @@
    "emoji": "",
    "en": "nap",
    "note": "short sleep"
+  },
+  "office": {
+   "emoji": "🏢",
+   "en": "office",
+   "note": "work building"
+  },
+  "phone": {
+   "emoji": "📱",
+   "en": "phone",
+   "note": "mobile device"
   },
   "play": {
    "emoji": "",
@@ -2427,6 +2492,16 @@
    "en": "schedule",
    "note": "plan of activities"
   },
+  "shampoo": {
+   "emoji": "🧴",
+   "en": "shampoo",
+   "note": "hair cleaning liquid"
+  },
+  "shoes": {
+   "emoji": "👟",
+   "en": "shoes",
+   "note": "footwear"
+  },
   "shower": {
    "emoji": "🚿",
    "en": "shower",
@@ -2436,6 +2511,16 @@
    "emoji": "",
    "en": "sleep",
    "note": "to rest at night"
+  },
+  "snack": {
+   "emoji": "🍎",
+   "en": "snack",
+   "note": "small food between meals"
+  },
+  "socks": {
+   "emoji": "🧦",
+   "en": "socks",
+   "note": "foot coverings"
   },
   "study": {
    "emoji": "",
@@ -2447,6 +2532,16 @@
    "en": "tidy",
    "note": "to arrange neatly"
   },
+  "towel": {
+   "emoji": "",
+   "en": "towel",
+   "note": "cloth for drying"
+  },
+  "traffic": {
+   "emoji": "🚦",
+   "en": "traffic",
+   "note": "road congestion"
+  },
   "wake_up": {
    "emoji": "",
    "en": "wake",
@@ -2457,10 +2552,20 @@
    "en": "walk",
    "note": "to move on foot"
   },
+  "wallet": {
+   "emoji": "👛",
+   "en": "wallet",
+   "note": "money holder"
+  },
   "wash_face": {
    "emoji": "💧",
    "en": "wash",
    "note": "to clean face or hands"
+  },
+  "water": {
+   "emoji": "💧",
+   "en": "water",
+   "note": "clear liquid"
   },
   "write": {
    "emoji": "✏️",
@@ -3004,7 +3109,163 @@
    "note": ""
   }
  },
- "life.feelings": {},
+ "life.feelings": {
+  "angry": {
+   "emoji": "",
+   "en": "angry",
+   "note": "feeling strong displeasure"
+  },
+  "anxious": {
+   "emoji": "",
+   "en": "anxious",
+   "note": "feeling nervous worry"
+  },
+  "bored": {
+   "emoji": "",
+   "en": "bored",
+   "note": "feeling uninterested"
+  },
+  "calm": {
+   "emoji": "",
+   "en": "calm",
+   "note": "feeling peaceful and relaxed"
+  },
+  "confused": {
+   "emoji": "",
+   "en": "confused",
+   "note": "feeling uncertain or unclear"
+  },
+  "content": {
+   "emoji": "",
+   "en": "content",
+   "note": "feeling satisfied"
+  },
+  "curious": {
+   "emoji": "",
+   "en": "curious",
+   "note": "feeling eager to know"
+  },
+  "disappointed": {
+   "emoji": "",
+   "en": "disappointed",
+   "note": "feeling let down"
+  },
+  "embarrassed": {
+   "emoji": "",
+   "en": "embarrassed",
+   "note": "feeling self‑conscious"
+  },
+  "excited": {
+   "emoji": "",
+   "en": "excited",
+   "note": "feeling eager and enthusiastic"
+  },
+  "frustrated": {
+   "emoji": "",
+   "en": "frustrated",
+   "note": "feeling blocked or annoyed"
+  },
+  "grateful": {
+   "emoji": "",
+   "en": "grateful",
+   "note": "feeling thankful"
+  },
+  "guilty": {
+   "emoji": "",
+   "en": "guilty",
+   "note": "feeling responsible for wrongdoing"
+  },
+  "happy": {
+   "emoji": "",
+   "en": "happy",
+   "note": "feeling pleasure or joy"
+  },
+  "hopeful": {
+   "emoji": "",
+   "en": "hopeful",
+   "note": "feeling expectation of good"
+  },
+  "jealous": {
+   "emoji": "",
+   "en": "jealous",
+   "note": "feeling envy of others"
+  },
+  "lonely": {
+   "emoji": "",
+   "en": "lonely",
+   "note": "feeling alone or isolated"
+  },
+  "nervous": {
+   "emoji": "",
+   "en": "nervous",
+   "note": "feeling uneasy or anxious"
+  },
+  "optimistic": {
+   "emoji": "",
+   "en": "optimistic",
+   "note": "feeling positive about future"
+  },
+  "overwhelmed": {
+   "emoji": "",
+   "en": "overwhelmed",
+   "note": "feeling unable to cope"
+  },
+  "peaceful": {
+   "emoji": "",
+   "en": "peaceful",
+   "note": "feeling calm and untroubled"
+  },
+  "pessimistic": {
+   "emoji": "",
+   "en": "pessimistic",
+   "note": "feeling negative about future"
+  },
+  "proud": {
+   "emoji": "",
+   "en": "proud",
+   "note": "feeling satisfaction in achievement"
+  },
+  "relieved": {
+   "emoji": "",
+   "en": "relieved",
+   "note": "feeling reassurance after stress"
+  },
+  "sad": {
+   "emoji": "",
+   "en": "sad",
+   "note": "feeling sorrow or unhappiness"
+  },
+  "scared": {
+   "emoji": "",
+   "en": "scared",
+   "note": "feeling fear"
+  },
+  "shy": {
+   "emoji": "",
+   "en": "shy",
+   "note": "feeling timid around others"
+  },
+  "stressed": {
+   "emoji": "",
+   "en": "stressed",
+   "note": "feeling mental pressure"
+  },
+  "surprised": {
+   "emoji": "",
+   "en": "surprised",
+   "note": "feeling unexpected wonder"
+  },
+  "tired": {
+   "emoji": "",
+   "en": "tired",
+   "note": "feeling need for rest"
+  },
+  "worried": {
+   "emoji": "",
+   "en": "worried",
+   "note": "feeling anxious about something"
+  }
+ },
  "life.food_drink": {
   "appetite": {
    "emoji": "",
@@ -3543,15 +3804,65 @@
    "en": "afternoon",
    "note": "short for good afternoon"
   },
+  "answer": {
+   "emoji": "",
+   "en": "answer",
+   "note": "response to a question"
+  },
+  "apologize": {
+   "emoji": "",
+   "en": "apologize",
+   "note": "to say sorry"
+  },
+  "apology": {
+   "emoji": "",
+   "en": "apology",
+   "note": "expression of regret"
+  },
+  "appreciate": {
+   "emoji": "",
+   "en": "appreciate",
+   "note": "to value highly"
+  },
+  "appreciation": {
+   "emoji": "",
+   "en": "appreciation",
+   "note": "recognition of worth"
+  },
   "bye": {
    "emoji": "",
    "en": "bye",
    "note": "casual farewell"
   },
+  "courteous": {
+   "emoji": "",
+   "en": "courteous",
+   "note": "showing good manners"
+  },
+  "courtesy": {
+   "emoji": "",
+   "en": "courtesy",
+   "note": "polite behavior"
+  },
+  "dear": {
+   "emoji": "",
+   "en": "dear",
+   "note": "affectionate or formal opening"
+  },
+  "etiquette": {
+   "emoji": "",
+   "en": "etiquette",
+   "note": "social conduct rules"
+  },
   "evening": {
    "emoji": "",
    "en": "evening",
    "note": "short for good evening"
+  },
+  "excuse": {
+   "emoji": "",
+   "en": "excuse",
+   "note": "to politely get attention or apologize"
   },
   "farewell": {
    "emoji": "",
@@ -3563,6 +3874,11 @@
    "en": "fine",
    "note": "response meaning well"
   },
+  "friend": {
+   "emoji": "",
+   "en": "friend",
+   "note": "person you know well"
+  },
   "good": {
    "emoji": "",
    "en": "good",
@@ -3572,6 +3888,11 @@
    "emoji": "",
    "en": "goodbye",
    "note": "formal farewell"
+  },
+  "gratitude": {
+   "emoji": "",
+   "en": "gratitude",
+   "note": "feeling thankful"
   },
   "greetings": {
    "emoji": "",
@@ -3588,6 +3909,16 @@
    "en": "hi",
    "note": "informal greeting"
   },
+  "introduce": {
+   "emoji": "",
+   "en": "introduce",
+   "note": "present someone"
+  },
+  "introduction": {
+   "emoji": "",
+   "en": "introduction",
+   "note": "act of presenting"
+  },
   "kindly": {
    "emoji": "",
    "en": "kindly",
@@ -3598,10 +3929,25 @@
    "en": "later",
    "note": "short for see you later"
   },
+  "miss": {
+   "emoji": "",
+   "en": "miss",
+   "note": "address for an unmarried woman"
+  },
+  "mister": {
+   "emoji": "",
+   "en": "mister",
+   "note": "address for a man"
+  },
   "morning": {
    "emoji": "",
    "en": "morning",
    "note": "short for good morning"
+  },
+  "name": {
+   "emoji": "",
+   "en": "name",
+   "note": "personal identifier"
   },
   "night": {
    "emoji": "",
@@ -3633,10 +3979,25 @@
    "en": "regards",
    "note": "closing in messages"
   },
+  "reply": {
+   "emoji": "",
+   "en": "reply",
+   "note": "answer a message"
+  },
   "respect": {
    "emoji": "",
    "en": "respect",
    "note": "showing consideration"
+  },
+  "respond": {
+   "emoji": "",
+   "en": "respond",
+   "note": "give an answer"
+  },
+  "sir": {
+   "emoji": "",
+   "en": "sir",
+   "note": "respectful address for a man"
   },
   "sorry": {
    "emoji": "",
@@ -3647,6 +4008,11 @@
    "emoji": "",
    "en": "thanks",
    "note": "informal thank you"
+  },
+  "title": {
+   "emoji": "",
+   "en": "title",
+   "note": "formal designation"
   },
   "welcome": {
    "emoji": "",
@@ -3992,6 +4358,158 @@
    "emoji": "",
    "en": "wheat",
    "note": ""
+  }
+ },
+ "study.adjectives": {
+  "active": {
+   "emoji": "",
+   "en": "active",
+   "note": "doing things energetically"
+  },
+  "boring": {
+   "emoji": "",
+   "en": "boring",
+   "note": "not interesting"
+  },
+  "busy": {
+   "emoji": "",
+   "en": "busy",
+   "note": "having a lot to do"
+  },
+  "clear": {
+   "emoji": "",
+   "en": "clear",
+   "note": "easy to see or understand"
+  },
+  "confusing": {
+   "emoji": "",
+   "en": "confusing",
+   "note": "hard to understand"
+  },
+  "difficult": {
+   "emoji": "",
+   "en": "difficult",
+   "note": "hard to do or understand"
+  },
+  "early": {
+   "emoji": "",
+   "en": "early",
+   "note": "before the usual time"
+  },
+  "easy": {
+   "emoji": "",
+   "en": "easy",
+   "note": "not difficult"
+  },
+  "empty": {
+   "emoji": "",
+   "en": "empty",
+   "note": "containing nothing"
+  },
+  "fast": {
+   "emoji": "",
+   "en": "fast",
+   "note": "moving or happening quickly"
+  },
+  "free": {
+   "emoji": "",
+   "en": "free",
+   "note": "not occupied or scheduled"
+  },
+  "full": {
+   "emoji": "",
+   "en": "full",
+   "note": "containing as much as possible"
+  },
+  "hard": {
+   "emoji": "",
+   "en": "hard",
+   "note": "requiring effort"
+  },
+  "important": {
+   "emoji": "",
+   "en": "important",
+   "note": "of great significance"
+  },
+  "interesting": {
+   "emoji": "",
+   "en": "interesting",
+   "note": "holding attention"
+  },
+  "late": {
+   "emoji": "",
+   "en": "late",
+   "note": "after the usual time"
+  },
+  "lazy": {
+   "emoji": "",
+   "en": "lazy",
+   "note": "unwilling to work"
+  },
+  "loud": {
+   "emoji": "",
+   "en": "loud",
+   "note": "making a lot of noise"
+  },
+  "messy": {
+   "emoji": "",
+   "en": "messy",
+   "note": "untidy or disordered"
+  },
+  "necessary": {
+   "emoji": "",
+   "en": "necessary",
+   "note": "needed to be done"
+  },
+  "new": {
+   "emoji": "",
+   "en": "new",
+   "note": "recently made or acquired"
+  },
+  "old": {
+   "emoji": "",
+   "en": "old",
+   "note": "having existed for a long time"
+  },
+  "organized": {
+   "emoji": "",
+   "en": "organized",
+   "note": "arranged in a systematic way"
+  },
+  "prepared": {
+   "emoji": "",
+   "en": "prepared",
+   "note": "made ready in advance"
+  },
+  "productive": {
+   "emoji": "",
+   "en": "productive",
+   "note": "achieving a lot"
+  },
+  "quiet": {
+   "emoji": "",
+   "en": "quiet",
+   "note": "making little noise"
+  },
+  "ready": {
+   "emoji": "",
+   "en": "ready",
+   "note": "prepared to do something"
+  },
+  "simple": {
+   "emoji": "",
+   "en": "simple",
+   "note": "easy to understand"
+  },
+  "slow": {
+   "emoji": "",
+   "en": "slow",
+   "note": "moving or happening at a low speed"
+  },
+  "useful": {
+   "emoji": "",
+   "en": "useful",
+   "note": "helpful or practical"
   }
  },
  "study.core_verbs": {
@@ -4548,10 +5066,20 @@
    "en": "after",
    "note": ""
   },
+  "also": {
+   "emoji": "",
+   "en": "also",
+   "note": "adds information"
+  },
   "alternatively": {
    "emoji": "",
    "en": "alternatively",
    "note": "presents another option or possibility"
+  },
+  "although": {
+   "emoji": "",
+   "en": "although",
+   "note": "introduces a contrast"
   },
   "always": {
    "ar": "دائماً",
@@ -4565,6 +5093,11 @@
    "en": "and",
    "note": ""
   },
+  "as": {
+   "emoji": "",
+   "en": "as",
+   "note": "indicates reason or role"
+  },
   "because": {
    "ar": "لأن",
    "emoji": "",
@@ -4576,6 +5109,11 @@
    "emoji": "",
    "en": "before",
    "note": ""
+  },
+  "besides": {
+   "emoji": "",
+   "en": "besides",
+   "note": "in addition to"
   },
   "between": {
    "ar": "بين",
@@ -4609,6 +5147,11 @@
    "en": "correspondingly",
    "note": "in a way that matches or relates to something"
   },
+  "despite": {
+   "emoji": "",
+   "en": "despite",
+   "note": "shows contrast despite something"
+  },
   "during": {
    "ar": "خلال",
    "emoji": "",
@@ -4635,10 +5178,35 @@
    "en": "explicitly",
    "note": "stated clearly and in detail, leaving no doubt"
   },
+  "finally": {
+   "emoji": "",
+   "en": "finally",
+   "note": "marks the last point"
+  },
+  "first": {
+   "emoji": "",
+   "en": "first",
+   "note": "marks the initial point"
+  },
+  "firstly": {
+   "emoji": "",
+   "en": "firstly",
+   "note": "marks the first point in a list"
+  },
+  "for": {
+   "emoji": "",
+   "en": "for",
+   "note": "gives reason"
+  },
   "formerly": {
    "emoji": "",
    "en": "formerly",
    "note": "in the past or at an earlier time"
+  },
+  "further": {
+   "emoji": "",
+   "en": "further",
+   "note": "adds more detail"
   },
   "furthermore": {
    "emoji": "",
@@ -4668,6 +5236,11 @@
    "en": "however",
    "note": ""
   },
+  "if": {
+   "emoji": "",
+   "en": "if",
+   "note": "introduces a condition"
+  },
   "in": {
    "ar": "في",
    "emoji": "",
@@ -4678,6 +5251,16 @@
    "emoji": "",
    "en": "incidentally",
    "note": "adds a minor point or digression"
+  },
+  "indeed": {
+   "emoji": "",
+   "en": "indeed",
+   "note": "confirms truth"
+  },
+  "instead": {
+   "emoji": "",
+   "en": "instead",
+   "note": "as an alternative"
   },
   "likewise": {
    "emoji": "",
@@ -4710,6 +5293,11 @@
    "emoji": "",
    "en": "nevertheless",
    "note": "contrasts a point despite what was just said"
+  },
+  "next": {
+   "emoji": "",
+   "en": "next",
+   "note": "marks the following point"
   },
   "nonetheless": {
    "emoji": "",
@@ -4745,6 +5333,16 @@
    "en": "or",
    "note": ""
   },
+  "otherwise": {
+   "emoji": "",
+   "en": "otherwise",
+   "note": "in other circumstances"
+  },
+  "plus": {
+   "emoji": "",
+   "en": "plus",
+   "note": "adds another item"
+  },
   "precisely": {
    "emoji": "",
    "en": "precisely",
@@ -4777,11 +5375,21 @@
    "en": "similarly",
    "note": "compares two things sharing a characteristic"
   },
+  "since": {
+   "emoji": "",
+   "en": "since",
+   "note": "gives reason or time"
+  },
   "slowly": {
    "ar": "ببطء",
    "emoji": "",
    "en": "slowly",
    "note": ""
+  },
+  "so": {
+   "emoji": "",
+   "en": "so",
+   "note": "shows result"
   },
   "sometimes": {
    "ar": "أحياناً",
@@ -4794,10 +5402,20 @@
    "en": "specifically",
    "note": "refers to a precise detail or particular case"
   },
+  "still": {
+   "emoji": "",
+   "en": "still",
+   "note": "continues despite"
+  },
   "subsequently": {
    "emoji": "",
    "en": "subsequently",
    "note": "happens later in time or order"
+  },
+  "then": {
+   "emoji": "",
+   "en": "then",
+   "note": "indicates sequence"
   },
   "there": {
    "ar": "هناك",
@@ -4817,6 +5435,11 @@
    "en": "they",
    "note": ""
   },
+  "though": {
+   "emoji": "",
+   "en": "though",
+   "note": "introduces concession"
+  },
   "thus": {
    "emoji": "",
    "en": "thus",
@@ -4828,11 +5451,21 @@
    "en": "together",
    "note": ""
   },
+  "ultimately": {
+   "emoji": "",
+   "en": "ultimately",
+   "note": "final outcome"
+  },
   "under": {
    "ar": "تحت",
    "emoji": "",
    "en": "under",
    "note": ""
+  },
+  "until": {
+   "emoji": "",
+   "en": "until",
+   "note": "up to a point"
   },
   "w_i": {
    "ar": "أنا",
@@ -4846,10 +5479,25 @@
    "en": "we",
    "note": ""
   },
+  "when": {
+   "emoji": "",
+   "en": "when",
+   "note": "at the time that"
+  },
   "whereas": {
    "emoji": "",
    "en": "whereas",
    "note": "contrasts two facts or situations directly"
+  },
+  "while": {
+   "emoji": "",
+   "en": "while",
+   "note": "during the time that"
+  },
+  "yet": {
+   "emoji": "",
+   "en": "yet",
+   "note": "still, nevertheless"
   },
   "you": {
    "ar": "أنت",
@@ -5572,6 +6220,158 @@
    "note": ""
   }
  },
+ "study.opposites": {
+  "big": {
+   "emoji": "",
+   "en": "big",
+   "note": "large in size"
+  },
+  "clean": {
+   "emoji": "",
+   "en": "clean",
+   "note": "free from dirt"
+  },
+  "closed": {
+   "emoji": "",
+   "en": "closed",
+   "note": "shut, not open"
+  },
+  "cold": {
+   "emoji": "",
+   "en": "cold",
+   "note": "low temperature"
+  },
+  "dark": {
+   "emoji": "",
+   "en": "dark",
+   "note": "little or no light"
+  },
+  "day": {
+   "emoji": "",
+   "en": "day",
+   "note": "time of light"
+  },
+  "dirty": {
+   "emoji": "",
+   "en": "dirty",
+   "note": "covered in dirt"
+  },
+  "easy": {
+   "emoji": "",
+   "en": "easy",
+   "note": "not difficult"
+  },
+  "empty": {
+   "emoji": "",
+   "en": "empty",
+   "note": "containing nothing"
+  },
+  "far": {
+   "emoji": "",
+   "en": "far",
+   "note": "at a great distance"
+  },
+  "fast": {
+   "emoji": "",
+   "en": "fast",
+   "note": "moving quickly"
+  },
+  "full": {
+   "emoji": "",
+   "en": "full",
+   "note": "containing as much as possible"
+  },
+  "happy": {
+   "emoji": "",
+   "en": "happy",
+   "note": "feeling pleasure"
+  },
+  "hard": {
+   "emoji": "",
+   "en": "hard",
+   "note": "difficult to do"
+  },
+  "hot": {
+   "emoji": "",
+   "en": "hot",
+   "note": "high temperature"
+  },
+  "light": {
+   "emoji": "",
+   "en": "light",
+   "note": "bright, not dark"
+  },
+  "loud": {
+   "emoji": "",
+   "en": "loud",
+   "note": "high volume sound"
+  },
+  "near": {
+   "emoji": "",
+   "en": "near",
+   "note": "close in distance"
+  },
+  "new": {
+   "emoji": "",
+   "en": "new",
+   "note": "recently made"
+  },
+  "night": {
+   "emoji": "",
+   "en": "night",
+   "note": "time of darkness"
+  },
+  "old": {
+   "emoji": "",
+   "en": "old",
+   "note": "existing for a long time"
+  },
+  "open": {
+   "emoji": "",
+   "en": "open",
+   "note": "not closed"
+  },
+  "poor": {
+   "emoji": "",
+   "en": "poor",
+   "note": "lacking money"
+  },
+  "quiet": {
+   "emoji": "",
+   "en": "quiet",
+   "note": "low volume sound"
+  },
+  "rich": {
+   "emoji": "",
+   "en": "rich",
+   "note": "having a lot of money"
+  },
+  "sad": {
+   "emoji": "",
+   "en": "sad",
+   "note": "feeling sorrow"
+  },
+  "slow": {
+   "emoji": "",
+   "en": "slow",
+   "note": "moving at low speed"
+  },
+  "small": {
+   "emoji": "",
+   "en": "small",
+   "note": "little in size"
+  },
+  "strong": {
+   "emoji": "",
+   "en": "strong",
+   "note": "having great power"
+  },
+  "young": {
+   "emoji": "",
+   "en": "young",
+   "note": "in early stage of life"
+  }
+ },
  "study.polite_phrases": {
   "after_you": {
    "emoji": "",
@@ -6099,6 +6899,138 @@
    "note": "Formal sign‑off"
   }
  },
+ "study.questions_pron": {
+  "he": {
+   "emoji": "",
+   "en": "he",
+   "note": "third person masculine subject"
+  },
+  "her": {
+   "emoji": "",
+   "en": "her",
+   "note": "third person feminine object"
+  },
+  "him": {
+   "emoji": "",
+   "en": "him",
+   "note": "third person masculine object"
+  },
+  "his": {
+   "emoji": "",
+   "en": "his",
+   "note": "third person masculine possessive"
+  },
+  "how": {
+   "emoji": "",
+   "en": "how",
+   "note": "question word for manner"
+  },
+  "it": {
+   "emoji": "",
+   "en": "it",
+   "note": "third person neuter subject"
+  },
+  "its": {
+   "emoji": "",
+   "en": "its",
+   "note": "third person neuter possessive"
+  },
+  "our": {
+   "emoji": "",
+   "en": "our",
+   "note": "first person plural possessive"
+  },
+  "she": {
+   "emoji": "",
+   "en": "she",
+   "note": "third person feminine subject"
+  },
+  "that": {
+   "emoji": "",
+   "en": "that",
+   "note": "demonstrative pronoun far from speaker"
+  },
+  "their": {
+   "emoji": "",
+   "en": "their",
+   "note": "third person plural possessive"
+  },
+  "them": {
+   "emoji": "",
+   "en": "them",
+   "note": "third person plural object"
+  },
+  "these": {
+   "emoji": "",
+   "en": "these",
+   "note": "plural of this"
+  },
+  "they": {
+   "emoji": "",
+   "en": "they",
+   "note": "third person plural subject"
+  },
+  "this": {
+   "emoji": "",
+   "en": "this",
+   "note": "demonstrative pronoun near speaker"
+  },
+  "those": {
+   "emoji": "",
+   "en": "those",
+   "note": "plural of that"
+  },
+  "us": {
+   "emoji": "",
+   "en": "us",
+   "note": "first person plural object"
+  },
+  "we": {
+   "emoji": "",
+   "en": "we",
+   "note": "first person plural subject"
+  },
+  "what": {
+   "emoji": "",
+   "en": "what",
+   "note": "question word for things"
+  },
+  "when": {
+   "emoji": "",
+   "en": "when",
+   "note": "question word for time"
+  },
+  "where": {
+   "emoji": "",
+   "en": "where",
+   "note": "question word for place"
+  },
+  "which": {
+   "emoji": "",
+   "en": "which",
+   "note": "question word for choice"
+  },
+  "who": {
+   "emoji": "",
+   "en": "who",
+   "note": "question word for people"
+  },
+  "whose": {
+   "emoji": "",
+   "en": "whose",
+   "note": "question word for possession"
+  },
+  "why": {
+   "emoji": "",
+   "en": "why",
+   "note": "question word for reason"
+  },
+  "your": {
+   "emoji": "",
+   "en": "your",
+   "note": "second person possessive"
+  }
+ },
  "study.school": {
   "backpack": {
    "ar": "حقيبة ظهر",
@@ -6279,6 +7211,158 @@
    "emoji": "",
    "en": "whiteboard",
    "note": ""
+  }
+ },
+ "study.verbs_daily": {
+  "answer": {
+   "emoji": "",
+   "en": "answer",
+   "note": "to reply to a question"
+  },
+  "ask": {
+   "emoji": "",
+   "en": "ask",
+   "note": "to request information"
+  },
+  "call": {
+   "emoji": "",
+   "en": "call",
+   "note": "to phone someone"
+  },
+  "check": {
+   "emoji": "",
+   "en": "check",
+   "note": "to examine quickly"
+  },
+  "clean": {
+   "emoji": "",
+   "en": "clean",
+   "note": "to make tidy"
+  },
+  "email": {
+   "emoji": "",
+   "en": "email",
+   "note": "to send a message electronically"
+  },
+  "explain": {
+   "emoji": "",
+   "en": "explain",
+   "note": "to make clear"
+  },
+  "finish": {
+   "emoji": "",
+   "en": "finish",
+   "note": "to complete a task"
+  },
+  "forget": {
+   "emoji": "",
+   "en": "forget",
+   "note": "to lose memory of"
+  },
+  "help": {
+   "emoji": "",
+   "en": "help",
+   "note": "to assist someone"
+  },
+  "learn": {
+   "emoji": "",
+   "en": "learn",
+   "note": "to gain knowledge"
+  },
+  "listen": {
+   "emoji": "",
+   "en": "listen",
+   "note": "to hear carefully"
+  },
+  "organize": {
+   "emoji": "",
+   "en": "organize",
+   "note": "to arrange things"
+  },
+  "plan": {
+   "emoji": "",
+   "en": "plan",
+   "note": "to decide future steps"
+  },
+  "practice": {
+   "emoji": "",
+   "en": "practice",
+   "note": "to repeat to improve"
+  },
+  "prepare": {
+   "emoji": "",
+   "en": "prepare",
+   "note": "to get ready"
+  },
+  "read": {
+   "emoji": "",
+   "en": "read",
+   "note": "to look at words"
+  },
+  "receive": {
+   "emoji": "",
+   "en": "receive",
+   "note": "to get something"
+  },
+  "remember": {
+   "emoji": "",
+   "en": "remember",
+   "note": "to keep in mind"
+  },
+  "repeat": {
+   "emoji": "",
+   "en": "repeat",
+   "note": "to do again"
+  },
+  "review": {
+   "emoji": "",
+   "en": "review",
+   "note": "to look over again"
+  },
+  "send": {
+   "emoji": "",
+   "en": "send",
+   "note": "to dispatch something"
+  },
+  "speak": {
+   "emoji": "",
+   "en": "speak",
+   "note": "to say words aloud"
+  },
+  "start": {
+   "emoji": "",
+   "en": "start",
+   "note": "to begin something"
+  },
+  "stop": {
+   "emoji": "",
+   "en": "stop",
+   "note": "to end an action"
+  },
+  "study": {
+   "emoji": "",
+   "en": "study",
+   "note": "to spend time learning"
+  },
+  "understand": {
+   "emoji": "",
+   "en": "understand",
+   "note": "to grasp meaning"
+  },
+  "wait": {
+   "emoji": "",
+   "en": "wait",
+   "note": "to stay until something happens"
+  },
+  "work": {
+   "emoji": "",
+   "en": "work",
+   "note": "to do a job"
+  },
+  "write": {
+   "emoji": "",
+   "en": "write",
+   "note": "to put words on paper"
   }
  },
  "world.animals_plants": {

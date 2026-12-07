@@ -1,10 +1,10 @@
 # Word packs status
 
-Updated 2026-12-07 08:30 UTC (written by the pack agent).
+Updated 2026-12-07 08:53 UTC (written by the pack agent).
 
-- shared concepts (English): **1279**
+- shared concepts (English): **1494**
 - languages: **127**
-- words in all packs: **159721**
+- words in all packs: **159949**
 
 | language | words | on shared concepts | list words | list words with a bridge (gloss or Arabic) |
 |---|---:|---:|---:|---:|
@@ -13,8 +13,8 @@ Updated 2026-12-07 08:30 UTC (written by the pack agent).
 | el | 7531 | 436 | 7095 | 326 |
 | sv | 6693 | 415 | 6278 | 367 |
 | pl | 6641 | 417 | 6224 | 312 |
-| bg | 6581 | 414 | 6167 | 1154 |
-| fa | 2983 | 570 | 2413 | 0 |
+| bg | 6581 | 414 | 6167 | 1300 |
+| fa | 2996 | 583 | 2413 | 0 |
 | cs | 2603 | 720 | 1883 | 17 |
 | tr | 2414 | 485 | 1929 | 342 |
 | ur | 2382 | 414 | 1968 | 345 |
@@ -29,12 +29,12 @@ Updated 2026-12-07 08:30 UTC (written by the pack agent).
 | es | 1595 | 714 | 881 | 0 |
 | or | 1591 | 714 | 877 | 18 |
 | ko | 1576 | 714 | 862 | 0 |
+| en | 1494 | 1494 | 0 | 0 |
 | fi | 1454 | 743 | 711 | 0 |
 | hi | 1437 | 933 | 504 | 20 |
 | fr | 1426 | 720 | 706 | 117 |
 | kk | 1397 | 715 | 682 | 46 |
 | mn | 1388 | 713 | 675 | 0 |
-| en | 1279 | 1279 | 0 | 0 |
 | yo | 1240 | 714 | 526 | 0 |
 | pt | 1182 | 714 | 468 | 0 |
 | te | 1173 | 714 | 459 | 0 |
