@@ -5719,6 +5719,11 @@
    "en": "brush",
    "note": "tool for hair"
   },
+  "buffer": {
+   "emoji": "",
+   "en": "buffer",
+   "note": "spare time left between planned tasks to absorb delays and s"
+  },
   "burnout": {
    "emoji": "",
    "en": "burnout",
@@ -5768,6 +5773,11 @@
    "emoji": "",
    "en": "cool-down",
    "note": "gentle activity to transition to rest"
+  },
+  "dawdle": {
+   "emoji": "",
+   "en": "dawdle",
+   "note": "to waste time by moving or working more slowly than needed"
   },
   "deadline": {
    "emoji": "",
@@ -5878,6 +5888,11 @@
    "emoji": "🧥",
    "en": "jacket",
    "note": "outer garment"
+  },
+  "juggle": {
+   "emoji": "",
+   "en": "juggle",
+   "note": "to manage several tasks or responsibilities at the same time"
   },
   "keys": {
    "emoji": "🔑",
@@ -6054,6 +6069,11 @@
    "en": "sluggish",
    "note": "slow-moving and lacking energy"
   },
+  "slump": {
+   "emoji": "",
+   "en": "slump",
+   "note": "a dip in energy and focus during the day, often in the mid-a"
+  },
   "snack": {
    "emoji": "🍎",
    "en": "snack",
@@ -6103,6 +6123,11 @@
    "emoji": "🚦",
    "en": "traffic",
    "note": "road congestion"
+  },
+  "unplug": {
+   "emoji": "🔌",
+   "en": "unplug",
+   "note": "to step away from screens and devices for a while so the min"
   },
   "unwind": {
    "emoji": "",
