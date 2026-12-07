@@ -6,6 +6,9 @@ import unittest
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gloss  # noqa: E402
 import levels  # noqa: E402
+import promote  # noqa: E402
+import quality  # noqa: E402
+import stats  # noqa: E402
 
 
 class FakeAgent:
@@ -101,6 +104,71 @@ class ConfigTests(unittest.TestCase):
         self.assertIn('hi', levels.pivot_langs())
         self.assertGreater(levels.lang_cap('hi')['max_items'], levels.lang_cap('de')['max_items'])
         self.assertEqual(levels.lang_cap('hi')['tier'], 1)
+
+
+class QualityTests(unittest.TestCase):
+    def test_same_meaning_text(self):
+        self.assertTrue(quality.same_meaning_text('the door', 'door'))
+        self.assertTrue(quality.same_meaning_text('To Run', 'run'))
+        self.assertFalse(quality.same_meaning_text('river bank', 'bank'))
+        self.assertFalse(quality.same_meaning_text('bank', 'river'))
+        self.assertFalse(quality.same_meaning_text('', 'door'))
+
+    def test_dedupe_keeps_first_and_existing(self):
+        out = quality.dedupe({'a': 'Tisch', 'b': 'tisch', 'c': 'Stuhl', 'd': 'Lampe'}, ['lampe'])
+        self.assertEqual(out, {'a': 'Tisch', 'c': 'Stuhl'})
+
+    def test_batch_gate(self):
+        self.assertFalse(quality.too_many_dropped(5, 0))      # tiny batches are not judged
+        self.assertTrue(quality.too_many_dropped(20, 10))     # half dropped: not trusted
+        self.assertFalse(quality.too_many_dropped(20, 16))
+
+    def test_backcheck_drops_wrong_words_only_after_critic(self):
+        class A(FakeAgent):
+            def ask(self, system, prompt, avoid=None):
+                return {'k1': 'door', 'k2': 'river bank'}, 'other/model'
+
+            def critic(self, task, items, drafted_by):
+                assert set(items) == {'k2'}  # only the mismatch is sent to the critic
+                return {'k2'}
+        items = {'k1': {'en': 'door', 'note': '', 'word': 'Tür'}, 'k2': {'en': 'bank', 'note': 'money', 'word': 'Ufer'}}
+        self.assertEqual(quality.backcheck(A({}, {}), 'German', items, 'x/y'), {'k2'})
+
+    def test_backcheck_is_silent_without_a_model(self):
+        class A(FakeAgent):
+            def ask(self, *a, **k):
+                raise RuntimeError('none')
+        self.assertEqual(quality.backcheck(A({}, {}), 'German', {'k': {'en': 'a', 'note': '', 'word': 'b'}}, None), set())
+
+
+class PromoteStatsTests(unittest.TestCase):
+    def _root(self, tmp):
+        import json
+        os.makedirs(os.path.join(tmp, 'packs'))
+        for code, key in (('de', 'v_de_1'), ('ru', 'v_ru_1'), ('pl', 'v_pl_1'), ('sv', 'v_sv_1')):
+            en = 'bike lane' if code != 'sv' else 'rare thing'
+            with open(os.path.join(tmp, 'packs', f'{code}.json'), 'w', encoding='utf-8') as f:
+                json.dump({'items': {f'transport.road.{key}': 'x'}, 'gloss': {f'transport.road.{key}': {'en': en, 'ar': 'مسار'}}}, f)
+        with open(os.path.join(tmp, 'packs', 'en.json'), 'w', encoding='utf-8') as f:
+            json.dump({'items': {'transport.road.car': 'car'}}, f)
+
+    def test_candidates_need_three_languages(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            self._root(tmp)
+            c = promote.candidates(tmp, {'car'}, lambda b: True)
+            self.assertEqual([(b, e) for b, e, _ in c], [('transport.road', 'bike lane')])
+            self.assertIn('ar: مسار', c[0][2])
+            self.assertEqual(promote.candidates(tmp, {'bike lane'}, lambda b: True), [])
+
+    def test_stats_counts_bridges(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            self._root(tmp)
+            n, rows = stats.collect(tmp)
+            de = [r for r in rows if r['code'] == 'de'][0]
+            self.assertEqual((n, de['words'], de['shared'], de['list'], de['bridged']), (1, 1, 0, 1, 1))
+            self.assertIn('| de | 1 |', stats.render(tmp))
 
 
 if __name__ == '__main__':

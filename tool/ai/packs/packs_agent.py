@@ -26,7 +26,10 @@ sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.dirname(HERE))
 import gloss  # noqa: E402
 import levels  # noqa: E402
+import promote  # noqa: E402
+import quality  # noqa: E402
 import rules  # noqa: E402
+import stats  # noqa: E402
 from router import NoModelAvailable, Router  # noqa: E402
 
 FORBIDDEN = {'he', 'iw', 'syr'}
@@ -74,6 +77,7 @@ class Agent:
         self.root, self.src, self.shard, self.shards = root, src, shard, shards
         self.only = [c for c in only if c]
         self.stop_at = time.time() + minutes * 60
+        self.concept_until = time.time() + minutes * 60 * 0.45  # concepts never use more than 45%
         self.catalog = {k: v for k, v in load(os.path.join(HERE, 'catalog.json'), {}).items() if k[0] != '_'}
         self.concepts_path = os.path.join(root, 'packs', 'concepts.json')
         self.concepts = load(self.concepts_path, {})
@@ -132,6 +136,9 @@ class Agent:
         if msg.startswith('-'):  # the log file keeps results only (cheap to review)
             self.lines.append(msg)
 
+    def save_concepts(self):
+        save(self.concepts_path, self.concepts)
+
     def pack_path(self, code):
         return os.path.join(self.root, 'packs', f'{code}.json')
 
@@ -150,17 +157,17 @@ class Agent:
         return as_json(text), label
 
     # ---- 1. English concepts (shard 0) ----------------------------------------------
-    def fill_concepts(self, max_branches=15):
+    def fill_concepts(self, max_branches=40):
         done = 0
         for cat, c, sub, title, key in levels.ordered_branches(self.catalog):
             have = self.concepts.setdefault(key, {})
-            if len(have) >= TARGET or done >= max_branches or not self.time_left():
+            if len(have) >= TARGET or done >= max_branches or time.time() > self.concept_until:
                 continue
             done += 1
             band = levels.band_hint(len(have), TARGET)
             prompt = (f'Topic: {c["en"]} > {title} (level: {band})\nAlready listed (do not repeat): '
                       f'{", ".join(v["en"] for v in have.values()) or "none"}\n'
-                          f'Give {min(25, TARGET - len(have))} more common words for this topic.')
+                          f'Give {min(30, TARGET - len(have))} more common words for this topic.')
             system = ('You build vocabulary lists for a language-learning app. ' + RULES +
                       ' Each item: plain English word (no article), a short note that fixes the sense, '
                       'and one emoji only for objects, food, plants, weather or places ("" for anything '
@@ -218,13 +225,16 @@ class Agent:
         else:
             mine = [x for i, x in enumerate(langs) if i % self.shards == self.shard]
 
+        backlog = {}
+
         def todo(x):  # still below its cap, or list words still without meaning bridges
             pack = self.load_pack(x['code'])
-            return len(pack['items']) < levels.lang_cap(x['code'])['max_items'] or bool(gloss.targets(pack, self.shared))
-        t1 = [x for x in mine if levels.lang_tier(x['code']) == 1 and todo(x)]
-        pool = self.only and mine or t1 or mine
+            backlog[x['code']] = len(gloss.targets(pack, self.shared))
+            return len(pack['items']) < levels.lang_cap(x['code'])['max_items'] or backlog[x['code']] > 0
+        pool = self.only and mine or [x for x in mine if todo(x)] or mine
         prio = levels.priority_langs()  # hub language (Hindi) is always handled first
-        return sorted(pool, key=lambda x: (x['code'] not in prio, levels.lang_tier(x['code']),
+        # hub first, then the languages with the most list words nobody can read yet (per 500)
+        return sorted(pool, key=lambda x: (x['code'] not in prio, -(backlog.get(x['code'], 0) // 500), levels.lang_tier(x['code']),
                                           x['code'] not in self.seeds and x['code'] != 'ar', random.random()))
 
     def translate(self, lang, max_branches=16):
@@ -301,6 +311,14 @@ class Agent:
                 continue
             target = pack['names'] if key == 'names' else pack['items']
             kept = {k: v for k, v in draft.items() if k not in bad}
+            if key != 'names':
+                kept = quality.dedupe(kept, [w for k, w in pack['items'].items() if k.startswith(f'{key}.')])
+                fresh = {k: {'en': todo[k]['en'], 'note': todo[k]['note'], 'word': v} for k, v in kept.items()
+                         if not (todo[k].get('seed') and todo[k]['seed'][0] == v)}  # the user's own lists stay
+                kept = {k: v for k, v in kept.items() if k not in quality.backcheck(self, name, fresh, label)}
+            if quality.too_many_dropped(len(draft), len(kept)):
+                self.log(f'- {code} {key}: batch not trusted ({len(draft) - len(kept)} of {len(draft)} dropped), redone later')
+                continue
             target.update(kept)
             levels.tag_pack(pack, code)
             save(path, pack)
@@ -350,6 +368,8 @@ class Agent:
             if self.shard == 0:
                 self.import_seed_concepts()
                 self.fill_concepts()
+                if time.time() < self.concept_until:
+                    promote.run(self)
                 self.english()
             langs = self.languages()
             for lang in langs:
@@ -361,6 +381,8 @@ class Agent:
         except NoModelAvailable:
             self.log('- every model is resting; progress so far is saved')
         finally:
+            if self.shard == 0:
+                stats.write(self.root)
             self.router.save()
             day = datetime.date.today().isoformat()
             log = os.path.join(self.root, 'packs', 'log', f'{day}-s{self.shard}.md')
