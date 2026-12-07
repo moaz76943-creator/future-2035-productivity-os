@@ -2300,16 +2300,41 @@
    "en": "active",
    "note": ""
   },
+  "adaptable": {
+   "emoji": "",
+   "en": "adaptable",
+   "note": "able to adjust easily"
+  },
+  "affectionate": {
+   "emoji": "",
+   "en": "affectionate",
+   "note": "showing warm love"
+  },
   "ambitious": {
    "emoji": "",
    "en": "ambitious",
    "note": "eager to achieve worthwhile and lawful goals"
+  },
+  "attentive": {
+   "emoji": "",
+   "en": "attentive",
+   "note": "paying close attention"
   },
   "aunt": {
    "ar": "عمة أو خالة",
    "emoji": "",
    "en": "aunt",
    "note": ""
+  },
+  "balanced": {
+   "emoji": "",
+   "en": "balanced",
+   "note": "steady and fair-minded"
+  },
+  "benevolent": {
+   "emoji": "",
+   "en": "benevolent",
+   "note": "kind and generous"
   },
   "brave": {
    "ar": "شجاع",
@@ -2329,6 +2354,21 @@
    "en": "calm",
    "note": ""
   },
+  "candid": {
+   "emoji": "",
+   "en": "candid",
+   "note": "honest and straightforward"
+  },
+  "caring": {
+   "emoji": "",
+   "en": "caring",
+   "note": "showing concern for others"
+  },
+  "charismatic": {
+   "emoji": "",
+   "en": "charismatic",
+   "note": "charming and inspiring"
+  },
   "cheerful": {
    "ar": "متفائل",
    "emoji": "",
@@ -2341,6 +2381,16 @@
    "en": "child",
    "note": ""
   },
+  "collaborative": {
+   "emoji": "",
+   "en": "collaborative",
+   "note": "working well together"
+  },
+  "committed": {
+   "emoji": "",
+   "en": "committed",
+   "note": "dedicated to a cause"
+  },
   "compassionate": {
    "emoji": "",
    "en": "compassionate",
@@ -2350,6 +2400,11 @@
    "emoji": "",
    "en": "considerate",
    "note": "thoughtful of others' needs and feelings"
+  },
+  "consistent": {
+   "emoji": "",
+   "en": "consistent",
+   "note": "steady in behavior"
   },
   "content": {
    "emoji": "",
@@ -2390,10 +2445,30 @@
    "en": "daughter",
    "note": ""
   },
+  "dependable": {
+   "emoji": "",
+   "en": "dependable",
+   "note": "reliable and trustworthy"
+  },
   "devoted": {
    "emoji": "",
    "en": "devoted",
    "note": "deeply committed to loved ones"
+  },
+  "diligent": {
+   "emoji": "",
+   "en": "diligent",
+   "note": "hardworking and careful"
+  },
+  "diplomatic": {
+   "emoji": "",
+   "en": "diplomatic",
+   "note": "tactful in dealing with people"
+  },
+  "discerning": {
+   "emoji": "",
+   "en": "discerning",
+   "note": "showing good judgment"
   },
   "disciplined": {
    "emoji": "",
@@ -2405,10 +2480,35 @@
    "en": "dutiful",
    "note": "careful to fulfill family and moral duties"
   },
+  "earnest": {
+   "emoji": "",
+   "en": "earnest",
+   "note": "serious and sincere"
+  },
   "empathetic": {
    "emoji": "",
    "en": "empathetic",
    "note": "able to understand and share another's feelings"
+  },
+  "encouraging": {
+   "emoji": "",
+   "en": "encouraging",
+   "note": "giving support and confidence"
+  },
+  "equitable": {
+   "emoji": "",
+   "en": "equitable",
+   "note": "fair and just"
+  },
+  "fair": {
+   "emoji": "",
+   "en": "fair",
+   "note": "just and impartial"
+  },
+  "faithful": {
+   "emoji": "",
+   "en": "faithful",
+   "note": "loyal and steadfast"
   },
   "family": {
    "ar": "عائلة",
@@ -2421,6 +2521,11 @@
    "emoji": "",
    "en": "father",
    "note": ""
+  },
+  "flexible": {
+   "emoji": "",
+   "en": "flexible",
+   "note": "willing to change"
   },
   "forgiving": {
    "emoji": "",
@@ -2443,6 +2548,11 @@
    "emoji": "",
    "en": "gentle",
    "note": "mild and kind in manner and speech"
+  },
+  "gracious": {
+   "emoji": "",
+   "en": "gracious",
+   "note": "courteous and kind"
   },
   "grandfather": {
    "ar": "جد",
@@ -2473,6 +2583,11 @@
    "en": "hardworking",
    "note": "diligent and persistent in effort"
   },
+  "harmonious": {
+   "emoji": "",
+   "en": "harmonious",
+   "note": "peaceful and agreeable"
+  },
   "helpful": {
    "ar": "متعاون",
    "emoji": "",
@@ -2485,11 +2600,46 @@
    "en": "honest",
    "note": ""
   },
+  "hopeful": {
+   "emoji": "",
+   "en": "hopeful",
+   "note": "optimistic about future"
+  },
+  "hospitable": {
+   "emoji": "",
+   "en": "hospitable",
+   "note": "welcoming to guests"
+  },
   "humble": {
    "ar": "متواضع",
    "emoji": "",
    "en": "humble",
    "note": ""
+  },
+  "idealistic": {
+   "emoji": "",
+   "en": "idealistic",
+   "note": "guided by high principles"
+  },
+  "imaginative": {
+   "emoji": "",
+   "en": "imaginative",
+   "note": "creative and inventive"
+  },
+  "impartial": {
+   "emoji": "",
+   "en": "impartial",
+   "note": "unbiased and fair"
+  },
+  "independent": {
+   "emoji": "",
+   "en": "independent",
+   "note": "self-reliant"
+  },
+  "industrious": {
+   "emoji": "",
+   "en": "industrious",
+   "note": "hardworking and productive"
   },
   "kind": {
    "ar": "لطيف",
@@ -2688,6 +2838,11 @@
    "en": "blanch",
    "note": "to briefly boil food then plunge into cold water"
   },
+  "bland": {
+   "emoji": "",
+   "en": "bland",
+   "note": "lacking strong or interesting flavor"
+  },
   "blend": {
    "emoji": "",
    "en": "blend",
@@ -2697,6 +2852,11 @@
    "emoji": "🍲",
    "en": "bouillon",
    "note": "a clear, seasoned broth made from meat or vegetables"
+  },
+  "braise": {
+   "emoji": "",
+   "en": "braise",
+   "note": "to cook slowly in a little liquid"
   },
   "bread": {
    "ar": "خبز",
@@ -2796,6 +2956,11 @@
    "en": "cuisine",
    "note": "style of cooking associated with a country or region"
   },
+  "custard": {
+   "emoji": "🍮",
+   "en": "custard",
+   "note": "a thick sweet dessert made with milk and eggs"
+  },
   "delicacy": {
    "emoji": "",
    "en": "delicacy",
@@ -2818,11 +2983,21 @@
    "en": "dough",
    "note": ""
   },
+  "dumpling": {
+   "emoji": "🥟",
+   "en": "dumpling",
+   "note": "a small pocket of dough with a savory or sweet filling"
+  },
   "egg": {
    "ar": "بيضة",
    "emoji": "",
    "en": "egg",
    "note": ""
+  },
+  "falafel": {
+   "emoji": "🧆",
+   "en": "falafel",
+   "note": "a fried ball of ground chickpeas and herbs"
   },
   "feast": {
    "emoji": "🥘",
@@ -2973,6 +3148,11 @@
    "en": "pepper",
    "note": "hollow vegetable with seeds, eaten raw or cooked"
   },
+  "perishable": {
+   "emoji": "",
+   "en": "perishable",
+   "note": "likely to decay or spoil quickly"
+  },
   "pie": {
    "ar": "فطيرة",
    "emoji": "",
@@ -3068,6 +3248,21 @@
    "en": "staple",
    "note": "basic food eaten regularly and in large amounts"
   },
+  "succulent": {
+   "emoji": "",
+   "en": "succulent",
+   "note": "juicy, tender, and pleasant to eat"
+  },
+  "sustenance": {
+   "emoji": "",
+   "en": "sustenance",
+   "note": "food and drink that keep a person alive"
+  },
+  "tangy": {
+   "emoji": "",
+   "en": "tangy",
+   "note": "having a sharp, pleasant taste"
+  },
   "tea": {
    "ar": "شاي",
    "emoji": "",
@@ -3089,11 +3284,21 @@
    "en": "vitamin",
    "note": "natural substance in food needed in small amounts for health"
   },
+  "waffle": {
+   "emoji": "🧇",
+   "en": "waffle",
+   "note": "a crisp cake cooked in a patterned iron"
+  },
   "water": {
    "ar": "ماء",
    "emoji": "",
    "en": "water",
    "note": ""
+  },
+  "wholesome": {
+   "emoji": "",
+   "en": "wholesome",
+   "note": "good for health and well-being"
   },
   "yogurt": {
    "ar": "زبادي",
@@ -5080,10 +5285,40 @@
    "en": "I would appreciate it if you could",
    "note": "Polite request for action"
   },
+  "i_would_be_delighted_to_assist": {
+   "emoji": "",
+   "en": "I would be delighted to assist",
+   "note": "Offer help with enthusiasm"
+  },
+  "i_would_be_happy_to_accommodate": {
+   "emoji": "",
+   "en": "I would be happy to accommodate",
+   "note": "Show flexibility and willingness"
+  },
   "i_would_be_honored_to": {
    "emoji": "",
    "en": "I would be honored to",
    "note": "Expressing high willingness"
+  },
+  "i_would_be_most_appreciative": {
+   "emoji": "",
+   "en": "I would be most appreciative",
+   "note": "Show strong appreciation politely"
+  },
+  "i_would_be_most_grateful": {
+   "emoji": "",
+   "en": "I would be most grateful",
+   "note": "Express deep gratitude formally"
+  },
+  "i_would_be_most_obliged": {
+   "emoji": "",
+   "en": "I would be most obliged",
+   "note": "Indicate willingness to reciprocate"
+  },
+  "i_would_be_pleased_to_help": {
+   "emoji": "",
+   "en": "I would be pleased to help",
+   "note": "Polite offer of assistance"
   },
   "i_would_like_to": {
    "emoji": "",
