@@ -40,24 +40,22 @@ Tools are in `tool/handwork/`:
 - Style rules that avoided rejections: strip parentheticals; one word/short phrase per cell; no romanization; same-branch duplicates
   are rejected (puzzle, man/woman, bolt, roast, miswak, loaf, prepositions…) — use a distinct synonym or leave blank.
   Pick the sense by the branch (e.g. `trade` vs `shop`, `lamb` animal vs meat). Never add hazardous/unethical words.
-- WIP in repo: `tool/handwork/wip/az_a.txt` (Azerbaijani 0-619, done; blanks at 56, 64, 67, 237, 339). Still needs az_b (620-1214) and az_c (1215-1810).
+- WIP files live untracked in `tool/handwork/wip/` (ship_lang.sh does not commit them); `ship_lang.sh` only needs the 3 parts of a language.
+- Concept rows (Hindi depth): `python3 tool/handwork/build_concepts.py packs/hand/concepts_N.csv in1.txt ...` (lines `branch|en|ar|hi`) dry-runs against content-packs `concepts.json`/`hi.json` (copy them to the scratchpad / set `PACKS=`) and writes the CSV.
 
-## 3. Status snapshot (STATS.md, 14:35 UTC)
-- concepts: 3.5k (target > 3000 reached). Hand CSV merged to claude-dev for 42 languages:
-  af bn bs ca da de es et fa fi fil fr gl gu hr hu id it ja kn ko lt lv ml mr ms nb ne nl pa pt sk sl sw ta te th tr uk ur vi zh
-  (ja, uk, ne, sw, ca etc. may still be waiting for the chain to land them — verify in STATS "on shared concepts" ≈ 2400+ ; if a
-  language shows ~714 the CSV has not landed yet: just keep the chain running / re-dispatch).
-- STILL TO HAND-WRITE (in this order): az (finish), uz, sq, is, eu, then sr mk ky be kk mn (Cyrillic; sr = Cyrillic script `Cyrl`),
-  si ka hy, then the long tail with ~714 shared words: cs sv pl bg ro el ru (already large) ha or yo my no nn om ig su tl qu tn zu st
-  haw mi lg mg rw sm sn ti so xh wo ff as km bo fo gn fy gd ny dv lb am ga cy hmn la ceb jv ln ht lo ckb eo ku sa tk tt yue mt ps sd tg ug.
-  (`ar` uses the concepts' own `ar`; `pt-BR`, `zh-CN`, `zh_Hant` are variants — check `tool/ai/packs` language handling before adding.)
-  Prioritise languages with the most speakers / the app's UI languages.
+## 3. Status snapshot (2026-12-07 evening)
+- concepts: 3.6k before `concepts_4.csv` (target > 3000 reached); `concepts_4.csv` (PR #123) adds 1,401 more (en+ar+hi) -> ~5k.
+- Hand CSV merged to claude-dev for ALL 71 UI languages (languages.json) except en/ar/hi (own sources) and the regional variants
+  (en_GB es_419 pt_PT zh_Hant fr_CA, covered by their base): af az be bg bn bs ca cs da de el es et eu fa fi fil fr gl gu hr hu hy id is it ja ka kk kn ko ky lt lv mk ml mn mr ms nb ne nl pa pl pt ro ru si sk sl sq sr sv sw ta te th tr uk ur uz vi zh.
+  A language whose "on shared concepts" in STATS is still ~430-720 has not landed yet: keep the chain running / re-dispatch.
+- Not UI languages, still ~714 shared words each (hand-write only if time): ha or yo my no nn om ig su tl qu tn zu st haw mi lg mg rw sm sn ti so xh wo ff as km bo fo gn fy gd ny dv lb am ga cy hmn la ceb jv ln ht lo ckb eo ku sa tk tt yue mt ps sd tg ug.
+  (`ar` uses the concepts' own `ar`; `pt-BR`, `zh-CN`, `zh_Hant` are variants.)
 - Stop condition: concepts > 3000 AND hi > 5000 AND ru/el gloss > 2000, then give the owner a final summary.
+  Verify in STATS.md after the next df-packs runs land `concepts_4.csv` (hi should read ~5.3k).
 
-## 4. Hindi depth (hi currently 3.9k, target > 5k)
-Add `packs/hand/concepts_4.csv` (header `branch,en,ar,hi`; same format as `concepts_1..3.csv`): new concepts only on a valid catalog branch,
-validated with `rules.concept_problem` and `BANNED_AR`. Hindi must be rich, linked to every language through the shared concept ids,
-no phonetics. Also keep conjugation as a separate extra section (low priority vs general words).
+## 4. Hindi depth (hi was 3.9k, target > 5k)
+`packs/hand/concepts_4.csv` (1,474 rows, header `branch,en,ar,hi`) is merged. Next batches (`concepts_5.csv`...) can add more new concepts on the same
+catalog branches; always dry-run with `tool/handwork/build_concepts.py`. Conjugation as a separate extra section stays low priority.
 
 ## 5. Open items / notes
 - Dependabot PRs #12-#18 untouched on purpose: #13/#14/#15 edit `android-release.yml` (forbidden unless ordered); #12 gitleaks 2→3 and
