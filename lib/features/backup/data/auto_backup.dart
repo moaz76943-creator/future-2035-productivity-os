@@ -28,8 +28,12 @@ class AutoBackup {
   }) : _root = root ?? getApplicationSupportDirectory;
 
   static const keep = 7;
+
+  /// Copies made right before a restore or "erase everything", kept apart so
+  /// the daily ones are never pushed out by them.
+  static const keepSafety = 3;
   static const interval = Duration(hours: 20);
-  static final _name = RegExp(r'^auto-(\d{8})-(\d{6})\.dfb$');
+  static final _name = RegExp(r'^(?:auto|safe)-(\d{8})-(\d{6})\.dfb$');
 
   final BackupService service;
   final SecretStore secrets;
@@ -78,16 +82,27 @@ class AutoBackup {
   Future<File?> runIfDue() async {
     final files = await list();
     final now = clock.nowUtc();
-    if (files.isNotEmpty && now.difference(files.first.madeAt) < interval) return null;
+    final daily = files.where((f) => f.file.uri.pathSegments.last.startsWith('auto-'));
+    if (daily.isNotEmpty && now.difference(daily.first.madeAt) < interval) return null;
+    return _write('auto', keep);
+  }
+
+  /// A safety copy of everything, made at once. Called before an action that
+  /// replaces or erases all data, so it can always be undone.
+  Future<File> saveNow() => _write('safe', keepSafety);
+
+  Future<File> _write(String prefix, int keepCount) async {
+    final now = clock.nowUtc();
     final bytes = await service.export(password: await _password(), now: now);
     String two(int v) => v.toString().padLeft(2, '0');
     final stamp =
         '${now.year}${two(now.month)}${two(now.day)}-${two(now.hour)}${two(now.minute)}${two(now.second)}';
     final d = await _dir();
-    final tmp = File('${d.path}${Platform.pathSeparator}.auto-$stamp.part');
+    final tmp = File('${d.path}${Platform.pathSeparator}.$prefix-$stamp.part');
     await tmp.writeAsBytes(bytes, flush: true);
-    final file = await tmp.rename('${d.path}${Platform.pathSeparator}auto-$stamp.dfb');
-    for (final old in (await list()).skip(keep)) {
+    final file = await tmp.rename('${d.path}${Platform.pathSeparator}$prefix-$stamp.dfb');
+    final same = (await list()).where((f) => f.file.uri.pathSegments.last.startsWith('$prefix-'));
+    for (final old in same.skip(keepCount)) {
       await old.file.delete();
     }
     return file;

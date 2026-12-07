@@ -1,9 +1,15 @@
+import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:cryptography/cryptography.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:future_os/core/backup/backup_service.dart';
+import 'package:future_os/core/providers/core_providers.dart';
+import 'package:future_os/core/security/secret_store.dart';
+import 'package:future_os/features/backup/application/auto_backup_providers.dart';
 import 'package:future_os/features/backup/application/backup_ui.dart';
+import 'package:future_os/features/backup/data/auto_backup.dart';
 import 'package:future_os/features/settings/application/settings_providers.dart';
 import 'package:future_os/features/settings/data/settings_repository.dart';
 import 'package:future_os/features/settings/presentation/settings_screen.dart';
@@ -14,6 +20,22 @@ import 'package:material_ui/material_ui.dart';
 import '../../helpers.dart';
 import '../widget_helpers.dart';
 import 'settings_test_utils.dart';
+
+/// Real file writes never finish inside a widget test's fake clock.
+class _NoSafetyCopy extends AutoBackup {
+  _NoSafetyCopy(Ref ref)
+    : super(
+        service: ref.watch(backupServiceProvider),
+        secrets: ref.watch(secretStoreProvider),
+        clock: ref.watch(clockProvider),
+      );
+  static int copies = 0;
+  @override
+  Future<File> saveNow() async {
+    copies++;
+    return File('none');
+  }
+}
 
 void main() {
   final en = lookupAppLocalizations(const Locale('en'));
@@ -126,7 +148,13 @@ void main() {
   for (final tag in ['en', 'ar']) {
     testWidgets('erase requires the exact localized word ($tag)', (tester) async {
       final l10n = tag == 'ar' ? ar : en;
-      final env = await pumpScreen(tester, const SettingsScreen(), localeTag: tag);
+      _NoSafetyCopy.copies = 0;
+      final env = await pumpScreen(
+        tester,
+        const SettingsScreen(),
+        localeTag: tag,
+        overrides: [autoBackupProvider.overrideWith(_NoSafetyCopy.new)],
+      );
       await TasksRepository(env.db, env.clock).create(const TaskDraft(title: 'keep me?'));
       await SettingsRepository(env.db).save(const AppSettings(onboardingDone: true));
       await settle(tester);
@@ -158,6 +186,7 @@ void main() {
 
       final rows = await env.db.select(env.db.tasks).get();
       expect(rows, isEmpty);
+      expect(_NoSafetyCopy.copies, 1, reason: 'a safety copy is made before erasing');
       final c = containerOf(tester, SettingsScreen);
       expect(c.read(settingsProvider).onboardingDone, isFalse);
       expect(find.text(l10n.settingsErased), findsOneWidget);
@@ -209,52 +238,58 @@ void main() {
     });
   }
 
-  testWidgets('create backup validates an optional password then saves the file', (tester) async {
-    final files = FakeBackupFiles();
-    final env2 = TestEnv();
-    await pumpScreen(
-      tester,
-      const SettingsScreen(),
-      env: env2,
-      overrides: [
-        backupFilesProvider.overrideWithValue(files),
-        backupServiceProvider.overrideWithValue(
-          BackupService(
-            env2.db,
-            kdf: Argon2id(memory: 256, iterations: 1, parallelism: 1, hashLength: 32),
+  testWidgets(
+    'create backup: no password by default; an optional one is validated, then the file is saved',
+    (tester) async {
+      final files = FakeBackupFiles();
+      final env2 = TestEnv();
+      await pumpScreen(
+        tester,
+        const SettingsScreen(),
+        env: env2,
+        overrides: [
+          backupFilesProvider.overrideWithValue(files),
+          backupServiceProvider.overrideWithValue(
+            BackupService(
+              env2.db,
+              kdf: Argon2id(memory: 256, iterations: 1, parallelism: 1, hashLength: 32),
+            ),
           ),
-        ),
-      ],
-    );
-    await settle(tester);
-    final backup = find.byKey(const ValueKey('settings-backup'));
-    await scrollTo(tester, backup);
-    await tester.tap(backup);
-    await settle(tester);
+        ],
+      );
+      await settle(tester);
+      final backup = find.byKey(const ValueKey('settings-backup'));
+      await scrollTo(tester, backup);
+      await tester.tap(backup);
+      await settle(tester);
 
-    await tester.enterText(find.byKey(const ValueKey('backup-password')), 'short');
-    await tester.tap(find.text(en.actionCreate));
-    await tester.pump();
-    expect(find.text(en.backupPasswordShort), findsOneWidget);
+      await tester.tap(find.byKey(const Key('backupProtect')));
+      await tester.pump();
+      await tester.enterText(find.byKey(const ValueKey('backup-password')), 'short');
+      await tester.tap(find.byKey(const Key('backupSave')));
+      await tester.pump();
+      expect(find.text(en.backupPasswordShort), findsOneWidget);
 
-    await tester.enterText(find.byKey(const ValueKey('backup-password')), 'long enough pw');
-    await tester.enterText(find.byKey(const ValueKey('backup-password-confirm')), 'different pw');
-    await tester.tap(find.text(en.actionCreate));
-    await tester.pump();
-    expect(find.text(en.backupPasswordMismatch), findsOneWidget);
+      await tester.enterText(find.byKey(const ValueKey('backup-password')), 'long enough pw');
+      await tester.enterText(find.byKey(const ValueKey('backup-password-confirm')), 'different pw');
+      await tester.tap(find.byKey(const Key('backupSave')));
+      await tester.pump();
+      expect(find.text(en.backupPasswordMismatch), findsOneWidget);
 
-    await tester.enterText(find.byKey(const ValueKey('backup-password-confirm')), 'long enough pw');
-    await tester.tap(find.text(en.actionCreate));
-    await pumpFrames(tester, 10);
-    // The finished backup goes where the user chooses: here, onto the phone.
-    await tester.tap(find.byKey(const Key('backupSave')));
-    await pumpFrames(tester);
-    expect(files.savedName, 'future-os-20261116.f35b');
-    expect(files.savedBytes!.sublist(0, 4), BackupService.magic);
-    expect(BackupService.needsPassword(files.savedBytes!), isTrue);
-    expect(find.text(en.backupSaved), findsOneWidget);
-    await closeEnv(tester, env2);
-  });
+      await tester.enterText(
+        find.byKey(const ValueKey('backup-password-confirm')),
+        'long enough pw',
+      );
+      // The finished backup goes where the user chooses: here, onto the phone.
+      await tester.tap(find.byKey(const Key('backupSave')));
+      await pumpFrames(tester, 10);
+      expect(files.savedName, 'future-os-20261116.f35b');
+      expect(files.savedBytes!.sublist(0, 4), BackupService.magic);
+      expect(BackupService.needsPassword(files.savedBytes!), isTrue);
+      expect(find.text(en.backupSaved), findsOneWidget);
+      await closeEnv(tester, env2);
+    },
+  );
 
   testWidgets('large text in Russian lays out without overflow', (tester) async {
     final env = await pumpScreen(tester, const SettingsScreen(), localeTag: 'ru');

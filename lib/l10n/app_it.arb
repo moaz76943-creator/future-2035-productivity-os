@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Da file",
   "speechTitle": "Voce",
   "speechAppLanguage": "Lingua dell'app",
-  "speechFrontLanguage": "Lingua del fronte",
-  "speechBackLanguage": "Lingua del retro",
   "speechRepeat": "Ripeti ogni lettura",
   "speechRate": "Velocità",
   "speechAutoRead": "Leggi la domanda automaticamente",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Facoltativa. Lascia vuoto per nessuna password, oppure usa almeno {count} caratteri. Una password persa non si può recuperare.",
   "engageShareTasks": "Organizzo la giornata con Deep Focus: attività e un timer di concentrazione rilassante in un’unica app semplice ✅\nProvala gratis su Google Play:",
   "engageShareGoals": "Mi avvicino ai miei obiettivi con Deep Focus: piccoli passi, seguiti con calma 🎯\nProvala gratis su Google Play:",
-  "engageShareSounds": "Mi concentro con suoni rilassanti della natura su Deep Focus: pioggia, onde del mare e uccelli del bosco 🌿\nProvala gratis su Google Play:"
+  "engageShareSounds": "Mi concentro con suoni rilassanti della natura su Deep Focus: pioggia, onde del mare e uccelli del bosco 🌿\nProvala gratis su Google Play:",
+  "pairTitle": "Coppia di lingue",
+  "pairLearn": "Sto imparando",
+  "pairMine": "La mia lingua",
+  "pairSwap": "Scambia le lingue"
 }

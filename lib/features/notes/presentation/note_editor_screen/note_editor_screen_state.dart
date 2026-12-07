@@ -28,6 +28,7 @@ class _NoteEditorScreenState extends ConsumerState<NoteEditorScreen> with Widget
     _images = ref.read(noteImagesRepositoryProvider);
     _body
       ..onToggleCheckbox = _toggleCheckbox
+      ..onImageOptions = _imageOptions
       ..accent = ModuleHue.notes.b;
     WidgetsBinding.instance.addObserver(this);
     _load();

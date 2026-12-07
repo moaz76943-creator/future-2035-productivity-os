@@ -884,8 +884,6 @@
   "flashcardsImportFile": "ファイルから",
   "speechTitle": "読み上げ",
   "speechAppLanguage": "アプリの言語",
-  "speechFrontLanguage": "表の言語",
-  "speechBackLanguage": "裏の言語",
   "speechRepeat": "読み上げを繰り返す",
   "speechRate": "速度",
   "speechAutoRead": "質問を自動で読み上げる",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "任意です。パスワードなしにするには空欄のままにするか、{count}文字以上で入力してください。紛失したパスワードは復元できません。",
   "engageShareTasks": "Deep Focus で一日を計画中 — タスクと穏やかな集中タイマーがひとつのシンプルなアプリに ✅\nGoogle Play で無料でお試しください：",
   "engageShareGoals": "Deep Focus で目標に向かって前進中 — 小さな一歩を穏やかに記録 🎯\nGoogle Play で無料でお試しください：",
-  "engageShareSounds": "Deep Focus で穏やかな自然の音に集中中 — 雨、波、森の鳥たち 🌿\nGoogle Play で無料でお試しください："
+  "engageShareSounds": "Deep Focus で穏やかな自然の音に集中中 — 雨、波、森の鳥たち 🌿\nGoogle Play で無料でお試しください：",
+  "pairTitle": "言語ペア",
+  "pairLearn": "学習中",
+  "pairMine": "自分の言語",
+  "pairSwap": "言語を入れ替える"
 }

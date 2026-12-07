@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Nga skedari",
   "speechTitle": "Të folurit",
   "speechAppLanguage": "Gjuha e aplikacionit",
-  "speechFrontLanguage": "Gjuha e pjesës së parme",
-  "speechBackLanguage": "Gjuha e pjesës së pasme",
   "speechRepeat": "Përsërit çdo lexim",
   "speechRate": "Shpejtësia",
   "speechAutoRead": "Lexo pyetjen automatikisht",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Opsionale. Lëreni bosh për pa fjalëkalim ose përdorni të paktën {count} karaktere. Fjalëkalimi i humbur nuk mund të rikthehet.",
   "engageShareTasks": "E planifikoj ditën me Deep Focus — detyra dhe një kohëmatës i qetë përqendrimi në një aplikacion të thjeshtë ✅\nProvoje falas në Google Play:",
   "engageShareGoals": "Po avancoj drejt qëllimeve të mia me Deep Focus — hapa të vegjël, të ndjekur qetësisht 🎯\nProvoje falas në Google Play:",
-  "engageShareSounds": "Përqendrohem me tinguj të qetë natyre në Deep Focus — shi, valë deti dhe zogj pylli 🌿\nProvoje falas në Google Play:"
+  "engageShareSounds": "Përqendrohem me tinguj të qetë natyre në Deep Focus — shi, valë deti dhe zogj pylli 🌿\nProvoje falas në Google Play:",
+  "pairTitle": "Çifti i gjuhëve",
+  "pairLearn": "Po mësoj",
+  "pairMine": "Gjuha ime",
+  "pairSwap": "Këmbe gjuhët"
 }

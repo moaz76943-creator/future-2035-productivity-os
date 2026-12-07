@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Kutoka kwenye faili",
   "speechTitle": "Usemi",
   "speechAppLanguage": "Lugha ya programu",
-  "speechFrontLanguage": "Lugha ya mbele",
-  "speechBackLanguage": "Lugha ya nyuma",
   "speechRepeat": "Rudia kila usomaji",
   "speechRate": "Kasi",
   "speechAutoRead": "Soma swali kiotomatiki",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Hiari. Acha wazi kama hutaki nenosiri, au tumia angalau herufi {count}. Nenosiri lililopotea haliwezi kurejeshwa.",
   "engageShareTasks": "Napanga siku yangu na Deep Focus — kazi na kipima muda tulivu cha umakini katika programu moja rahisi ✅\nIjaribu bila malipo kwenye Google Play:",
   "engageShareGoals": "Nafuatilia malengo yangu na Deep Focus — hatua ndogo, kwa utulivu 🎯\nIjaribu bila malipo kwenye Google Play:",
-  "engageShareSounds": "Nakazia fikira kwa sauti tulivu za asili katika Deep Focus — mvua, mawimbi ya bahari na ndege wa msituni 🌿\nIjaribu bila malipo kwenye Google Play:"
+  "engageShareSounds": "Nakazia fikira kwa sauti tulivu za asili katika Deep Focus — mvua, mawimbi ya bahari na ndege wa msituni 🌿\nIjaribu bila malipo kwenye Google Play:",
+  "pairTitle": "Jozi ya lugha",
+  "pairLearn": "Ninajifunza",
+  "pairMine": "Lugha yangu",
+  "pairSwap": "Badilisha lugha"
 }

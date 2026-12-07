@@ -884,8 +884,6 @@
   "flashcardsImportFile": "फाइलमधून",
   "speechTitle": "भाषण",
   "speechAppLanguage": "ॲपची भाषा",
-  "speechFrontLanguage": "पुढच्या बाजूची भाषा",
-  "speechBackLanguage": "मागच्या बाजूची भाषा",
   "speechRepeat": "प्रत्येक वाचन पुन्हा करा",
   "speechRate": "वेग",
   "speechAutoRead": "प्रश्न आपोआप वाचा",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "ऐच्छिक. पासवर्ड नको असल्यास रिकामे ठेवा, किंवा किमान {count} अक्षरे वापरा. हरवलेला पासवर्ड परत मिळवता येत नाही.",
   "engageShareTasks": "Deep Focus सोबत दिवसाचे नियोजन — कामे आणि शांत फोकस टायमर एकाच सोप्या ॲपमध्ये ✅\nGoogle Play वर मोफत वापरून पहा:",
   "engageShareGoals": "Deep Focus सोबत ध्येयांकडे वाटचाल — लहान पावले, शांतपणे ट्रॅक 🎯\nGoogle Play वर मोफत वापरून पहा:",
-  "engageShareSounds": "Deep Focus वर निसर्गाच्या शांत आवाजांसह एकाग्रता — पाऊस, समुद्राच्या लाटा आणि जंगलातले पक्षी 🌿\nGoogle Play वर मोफत वापरून पहा:"
+  "engageShareSounds": "Deep Focus वर निसर्गाच्या शांत आवाजांसह एकाग्रता — पाऊस, समुद्राच्या लाटा आणि जंगलातले पक्षी 🌿\nGoogle Play वर मोफत वापरून पहा:",
+  "pairTitle": "भाषा जोडी",
+  "pairLearn": "मी शिकत आहे",
+  "pairMine": "माझी भाषा",
+  "pairSwap": "भाषा अदलाबदल करा"
 }

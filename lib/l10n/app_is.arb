@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Úr skrá",
   "speechTitle": "Tal",
   "speechAppLanguage": "Tungumál forrits",
-  "speechFrontLanguage": "Tungumál framhliðar",
-  "speechBackLanguage": "Tungumál bakhliðar",
   "speechRepeat": "Endurtaka hvern lestur",
   "speechRate": "Hraði",
   "speechAutoRead": "Lesa spurninguna sjálfkrafa",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Valfrjálst. Skildu eftir autt fyrir ekkert lykilorð eða notaðu að minnsta kosti {count} stafi. Týnt lykilorð er ekki hægt að endurheimta.",
   "engageShareTasks": "Ég skipulegg daginn með Deep Focus — verkefni og rólegur einbeitingartímamælir í einu einföldu appi ✅\nProfaðu frítt á Google Play:",
   "engageShareGoals": "Ég vinn að markmiðum mínum með Deep Focus — lítil skref, fylgst með í ró 🎯\nProfaðu frítt á Google Play:",
-  "engageShareSounds": "Ég einbeiti mér með rólegum náttúruhljóðum í Deep Focus — rigning, sjávaröldur og skógarfuglar 🌿\nProfaðu frítt á Google Play:"
+  "engageShareSounds": "Ég einbeiti mér með rólegum náttúruhljóðum í Deep Focus — rigning, sjávaröldur og skógarfuglar 🌿\nProfaðu frítt á Google Play:",
+  "pairTitle": "Tungumálapar",
+  "pairLearn": "Ég er að læra",
+  "pairMine": "Mitt tungumál",
+  "pairSwap": "Skipta um tungumál"
 }

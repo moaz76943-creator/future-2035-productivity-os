@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Fayldan",
   "speechTitle": "Nutq",
   "speechAppLanguage": "Ilova tili",
-  "speechFrontLanguage": "Old tomon tili",
-  "speechBackLanguage": "Orqa tomon tili",
   "speechRepeat": "Har bir oʻqishni takrorlash",
   "speechRate": "Tezlik",
   "speechAutoRead": "Savolni avtomatik oʻqish",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Majburiy emas. Parolsiz uchun bo‘sh qoldiring yoki kamida {count} ta belgi kiriting. Yo‘qolgan parolni tiklab bo‘lmaydi.",
   "engageShareTasks": "Kunimni Deep Focus bilan rejalashtiraman — vazifalar va sokin diqqat taymeri bitta oddiy ilovada ✅\nGoogle Play’da bepul sinab ko‘ring:",
   "engageShareGoals": "Maqsadlarim sari Deep Focus bilan intilaman — kichik qadamlar, xotirjam kuzatiladi 🎯\nGoogle Play’da bepul sinab ko‘ring:",
-  "engageShareSounds": "Deep Focus’da tabiatning sokin tovushlari bilan diqqatni jamlayman — yomg‘ir, okean to‘lqinlari va o‘rmon qushlari 🌿\nGoogle Play’da bepul sinab ko‘ring:"
+  "engageShareSounds": "Deep Focus’da tabiatning sokin tovushlari bilan diqqatni jamlayman — yomg‘ir, okean to‘lqinlari va o‘rmon qushlari 🌿\nGoogle Play’da bepul sinab ko‘ring:",
+  "pairTitle": "Til juftligi",
+  "pairLearn": "O'rganyapman",
+  "pairMine": "Mening tilim",
+  "pairSwap": "Tillarni almashtirish"
 }

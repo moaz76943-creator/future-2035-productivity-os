@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Desde un ficheiro",
   "speechTitle": "Voz",
   "speechAppLanguage": "Idioma da aplicación",
-  "speechFrontLanguage": "Idioma do anverso",
-  "speechBackLanguage": "Idioma do reverso",
   "speechRepeat": "Repetir cada lectura",
   "speechRate": "Velocidade",
   "speechAutoRead": "Ler a pregunta automaticamente",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Opcional. Déixao baleiro para non usar contrasinal, ou usa polo menos {count} caracteres. Un contrasinal perdido non se pode recuperar.",
   "engageShareTasks": "Organizo o meu día con Deep Focus: tarefas e un temporizador de concentración tranquilo nunha aplicación sinxela ✅\nProba gratis en Google Play:",
   "engageShareGoals": "Avanzo cara aos meus obxectivos con Deep Focus: pequenos pasos, seguidos con calma 🎯\nProba gratis en Google Play:",
-  "engageShareSounds": "Concéntrome con sons relaxantes da natureza en Deep Focus: chuvia, ondas do mar e paxaros do bosque 🌿\nProba gratis en Google Play:"
+  "engageShareSounds": "Concéntrome con sons relaxantes da natureza en Deep Focus: chuvia, ondas do mar e paxaros do bosque 🌿\nProba gratis en Google Play:",
+  "pairTitle": "Par de idiomas",
+  "pairLearn": "Aprendo",
+  "pairMine": "O meu idioma",
+  "pairSwap": "Intercambiar idiomas"
 }

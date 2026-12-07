@@ -17,7 +17,7 @@ import '../application/flashcards_providers.dart';
 import '../data/flashcards_repository.dart';
 import 'widgets/card_form_sheet.dart';
 import 'widgets/deck_form_sheet.dart';
-import 'widgets/language_picker.dart';
+import 'widgets/deck_language_pair.dart';
 import '../../../core/design_system/components/app_sheet.dart';
 
 /// Everything you can do with a deck, right from the list: no need to open it first.
@@ -47,8 +47,7 @@ Future<void> showDeckActions(BuildContext context, WidgetRef ref, DeckRow deck) 
             item('study', Icons.school_rounded, l10n.studyHowTitle),
             item('add', Icons.add_rounded, l10n.cardNew),
             item('edit', Icons.edit_outlined, l10n.deckEdit),
-            item('front', Icons.translate_rounded, l10n.speechFrontLanguage),
-            item('back', Icons.translate_rounded, l10n.speechBackLanguage),
+            item('pair', Icons.translate_rounded, l10n.pairTitle),
             item('share', Icons.share_outlined, l10n.flashShareDeck),
             item('arrange', Icons.swap_vert_rounded, l10n.flashArrangeDecks),
             item('delete', Icons.delete_outline_rounded, l10n.flashcardsDeleteDeck, danger: true),
@@ -76,23 +75,14 @@ Future<void> showDeckActions(BuildContext context, WidgetRef ref, DeckRow deck) 
         dailyNewLimit: r.dailyNewLimit,
         dailyReviewTarget: r.dailyReviewTarget,
       );
-    case 'front' || 'back':
-      final front = choice == 'front';
-      final picked = await pickLanguage(
-        context,
-        current: front ? deck.frontLang : deck.backLang,
-        appLanguage: l10n.speechAppLanguage,
-      );
-      if (picked == null) return;
-      await repo.setDeckLanguages(
-        deck.id,
-        front: front ? picked : deck.frontLang,
-        back: front ? deck.backLang : picked,
-      );
+    case 'pair':
+      await showDeckLanguagePair(context, ref, deck);
     case 'share':
       try {
         final json = await repo.exportDeck(deck.id);
-        if (context.mounted) await shareJsonFile(context, deck.name, json, message: generalShareText(l10n));
+        if (context.mounted) {
+          await shareJsonFile(context, deck.name, json, message: generalShareText(l10n));
+        }
       } on Object {
         if (context.mounted) showMessage(context, l10n.errorGenericMessage);
       }

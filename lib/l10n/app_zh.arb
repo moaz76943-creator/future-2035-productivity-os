@@ -884,8 +884,6 @@
   "flashcardsImportFile": "从文件",
   "speechTitle": "朗读",
   "speechAppLanguage": "应用语言",
-  "speechFrontLanguage": "正面语言",
-  "speechBackLanguage": "背面语言",
   "speechRepeat": "每次朗读重复",
   "speechRate": "语速",
   "speechAutoRead": "自动朗读问题",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "可选。留空则不设密码，或至少输入 {count} 个字符。密码丢失后无法找回。",
   "engageShareTasks": "我用 Deep Focus 规划一天——任务和平静的专注计时器，尽在一个简洁的应用 ✅\n在 Google Play 免费试用：",
   "engageShareGoals": "我用 Deep Focus 向目标前进——小步前行，平静记录 🎯\n在 Google Play 免费试用：",
-  "engageShareSounds": "我在 Deep Focus 中伴着宁静的自然之声专注——雨声、海浪和林间鸟鸣 🌿\n在 Google Play 免费试用："
+  "engageShareSounds": "我在 Deep Focus 中伴着宁静的自然之声专注——雨声、海浪和林间鸟鸣 🌿\n在 Google Play 免费试用：",
+  "pairTitle": "语言对",
+  "pairLearn": "我在学习",
+  "pairMine": "我的语言",
+  "pairSwap": "交换语言"
 }

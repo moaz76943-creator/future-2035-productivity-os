@@ -884,8 +884,6 @@
   "flashcardsImportFile": "ගොනුවෙන්",
   "speechTitle": "කථනය",
   "speechAppLanguage": "යෙදුමේ භාෂාව",
-  "speechFrontLanguage": "ඉදිරිපස භාෂාව",
-  "speechBackLanguage": "පිටුපස භාෂාව",
   "speechRepeat": "සෑම කියවීමක්ම පුනරාවර්තනය කරන්න",
   "speechRate": "වේගය",
   "speechAutoRead": "ප්‍රශ්නය ස්වයංක්‍රීයව කියවන්න",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "අත්‍යවශ්‍ය නොවේ. මුරපදයක් නොවේ නම් හිස්ව තබන්න, නැතහොත් අවම වශයෙන් අක්ෂර {count}ක් භාවිතා කරන්න. නැතිවූ මුරපදයක් ප්‍රතිසාධනය කළ නොහැක.",
   "engageShareTasks": "Deep Focus සමඟ දවස සැලසුම් කරමි — කාර්යයන් සහ ශාන්ත අවධාන ටයිමරය එක සරල යෙදුමක ✅\nGoogle Play හි නොමිලේ උත්සාහ කරන්න:",
   "engageShareGoals": "Deep Focus සමඟ මගේ ඉලක්ක කරා යමි — කුඩා පියවර, ශාන්තව නිරීක්ෂණය 🎯\nGoogle Play හි නොමිලේ උත්සාහ කරන්න:",
-  "engageShareSounds": "Deep Focus හි ස්වභාවධර්මයේ ශාන්ත ශබ්ද සමඟ අවධානය යොමු කරමි — වැස්ස, මුහුදු රැළි සහ වනයේ පක්ෂීන් 🌿\nGoogle Play හි නොමිලේ උත්සාහ කරන්න:"
+  "engageShareSounds": "Deep Focus හි ස්වභාවධර්මයේ ශාන්ත ශබ්ද සමඟ අවධානය යොමු කරමි — වැස්ස, මුහුදු රැළි සහ වනයේ පක්ෂීන් 🌿\nGoogle Play හි නොමිලේ උත්සාහ කරන්න:",
+  "pairTitle": "භාෂා යුගලය",
+  "pairLearn": "මම ඉගෙන ගන්නවා",
+  "pairMine": "මගේ භාෂාව",
+  "pairSwap": "භාෂා මාරු කරන්න"
 }

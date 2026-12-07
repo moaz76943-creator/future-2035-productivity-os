@@ -66,12 +66,15 @@ class _MarkdownPreviewState extends State<MarkdownPreview> {
     super.dispose();
   }
 
+  /// A marker with no partner (an opened and never closed bold or link) is not shown.
+  static String _noStray(String s) => s.replaceAll(RegExp(r'\*\*|__|\[\[|\]\]'), '');
+
   List<InlineSpan> _spans(String text, TextStyle base, {int depth = 0}) {
     final lux = context.lux;
     final out = <InlineSpan>[];
     var i = 0;
     for (final m in _inline.allMatches(text)) {
-      if (m.start > i) out.add(TextSpan(text: text.substring(i, m.start)));
+      if (m.start > i) out.add(TextSpan(text: _noStray(text.substring(i, m.start))));
       i = m.end;
       if (depth > 3) {
         out.add(TextSpan(text: m.group(0)));
@@ -133,7 +136,7 @@ class _MarkdownPreviewState extends State<MarkdownPreview> {
         );
       }
     }
-    if (i < text.length) out.add(TextSpan(text: text.substring(i)));
+    if (i < text.length) out.add(TextSpan(text: _noStray(text.substring(i))));
     return out;
   }
 
@@ -164,8 +167,12 @@ class _MarkdownPreviewState extends State<MarkdownPreview> {
       Widget block;
       if (line.trim().isEmpty) {
         block = const SizedBox(height: Space.xs);
-      } else if (NoteImageRefs.line.firstMatch(line) case final m?) {
-        block = NoteImageView(id: m.group(1)!, maxHeight: 360);
+      } else if (NoteImageRefs.lineFull.firstMatch(line) case final m?) {
+        block = NoteImageView(
+          id: m.group(2)!,
+          maxHeight: 420,
+          layout: NoteImageLayout.parse(m.group(1)!),
+        );
       } else if (_heading.firstMatch(line) case final m?) {
         final level = m.group(1)!.length;
         final style =

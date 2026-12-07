@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Fitxategitik",
   "speechTitle": "Ahotsa",
   "speechAppLanguage": "Aplikazioaren hizkuntza",
-  "speechFrontLanguage": "Aurrealdearen hizkuntza",
-  "speechBackLanguage": "Atzealdearen hizkuntza",
   "speechRepeat": "Errepikatu irakurketa bakoitza",
   "speechRate": "Abiadura",
   "speechAutoRead": "Irakurri galdera automatikoki",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Aukerakoa. Utzi hutsik pasahitzik ez nahi baduzu, edo erabili gutxienez {count} karaktere. Galdutako pasahitza ezin da berreskuratu.",
   "engageShareTasks": "Nire eguna antolatzen dut Deep Focus-ekin — zereginak eta kontzentrazio-tenporizadore lasaia aplikazio sinple batean ✅\nProbatu doan Google Play-n:",
   "engageShareGoals": "Nire helburuetara hurbiltzen naiz Deep Focus-ekin — urrats txikiak, lasai jarraituak 🎯\nProbatu doan Google Play-n:",
-  "engageShareSounds": "Natura-soinu lasaiekin kontzentratzen naiz Deep Focus-en — euria, itsas olatuak eta baso-txoriak 🌿\nProbatu doan Google Play-n:"
+  "engageShareSounds": "Natura-soinu lasaiekin kontzentratzen naiz Deep Focus-en — euria, itsas olatuak eta baso-txoriak 🌿\nProbatu doan Google Play-n:",
+  "pairTitle": "Hizkuntza-bikotea",
+  "pairLearn": "Ikasten ari naiz",
+  "pairMine": "Nire hizkuntza",
+  "pairSwap": "Trukatu hizkuntzak"
 }

@@ -884,8 +884,6 @@
   "flashcardsImportFile": "ఫైల్ నుండి",
   "speechTitle": "ప్రసంగం",
   "speechAppLanguage": "యాప్ భాష",
-  "speechFrontLanguage": "ముందు వైపు భాష",
-  "speechBackLanguage": "వెనుక వైపు భాష",
   "speechRepeat": "ప్రతి పఠనాన్ని పునరావృతం చేయి",
   "speechRate": "వేగం",
   "speechAutoRead": "ప్రశ్నను ఆటోమేటిక్‌గా చదువు",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "ఐచ్ఛికం. పాస్‌వర్డ్ వద్దనుకుంటే ఖాళీగా వదలండి, లేదా కనీసం {count} అక్షరాలు వాడండి. పోయిన పాస్‌వర్డ్‌ను తిరిగి పొందలేరు.",
   "engageShareTasks": "Deep Focus తో నా రోజును ప్లాన్ చేస్తున్నాను — పనులు మరియు ప్రశాంత ఫోకస్ టైమర్ ఒకే సరళ యాప్‌లో ✅\nGoogle Play లో ఉచితంగా ప్రయత్నించండి:",
   "engageShareGoals": "Deep Focus తో నా లక్ష్యాల వైపు సాగుతున్నాను — చిన్న అడుగులు, ప్రశాంతంగా ట్రాకింగ్ 🎯\nGoogle Play లో ఉచితంగా ప్రయత్నించండి:",
-  "engageShareSounds": "Deep Focus లో ప్రకృతి ప్రశాంత శబ్దాలతో ఏకాగ్రత వహిస్తున్నాను — వర్షం, సముద్ర అలలు, అడవి పక్షులు 🌿\nGoogle Play లో ఉచితంగా ప్రయత్నించండి:"
+  "engageShareSounds": "Deep Focus లో ప్రకృతి ప్రశాంత శబ్దాలతో ఏకాగ్రత వహిస్తున్నాను — వర్షం, సముద్ర అలలు, అడవి పక్షులు 🌿\nGoogle Play లో ఉచితంగా ప్రయత్నించండి:",
+  "pairTitle": "భాషా జంట",
+  "pairLearn": "నేను నేర్చుకుంటున్నాను",
+  "pairMine": "నా భాష",
+  "pairSwap": "భాషలను మార్చు"
 }

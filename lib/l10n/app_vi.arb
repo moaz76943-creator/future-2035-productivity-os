@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Từ tệp",
   "speechTitle": "Giọng nói",
   "speechAppLanguage": "Ngôn ngữ ứng dụng",
-  "speechFrontLanguage": "Ngôn ngữ mặt trước",
-  "speechBackLanguage": "Ngôn ngữ mặt sau",
   "speechRepeat": "Lặp lại mỗi lần đọc",
   "speechRate": "Tốc độ",
   "speechAutoRead": "Tự đọc câu hỏi",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Tùy chọn. Để trống nếu không dùng mật khẩu, hoặc dùng ít nhất {count} ký tự. Mật khẩu bị mất không thể khôi phục.",
   "engageShareTasks": "Lên kế hoạch cho ngày với Deep Focus — công việc và đồng hồ tập trung nhẹ nhàng trong một ứng dụng đơn giản ✅\nDùng thử miễn phí trên Google Play:",
   "engageShareGoals": "Tiến tới mục tiêu cùng Deep Focus — từng bước nhỏ, theo dõi nhẹ nhàng 🎯\nDùng thử miễn phí trên Google Play:",
-  "engageShareSounds": "Tập trung với âm thanh thiên nhiên dịu nhẹ trên Deep Focus — mưa, sóng biển và chim rừng 🌿\nDùng thử miễn phí trên Google Play:"
+  "engageShareSounds": "Tập trung với âm thanh thiên nhiên dịu nhẹ trên Deep Focus — mưa, sóng biển và chim rừng 🌿\nDùng thử miễn phí trên Google Play:",
+  "pairTitle": "Cặp ngôn ngữ",
+  "pairLearn": "Tôi đang học",
+  "pairMine": "Ngôn ngữ của tôi",
+  "pairSwap": "Đổi ngôn ngữ"
 }

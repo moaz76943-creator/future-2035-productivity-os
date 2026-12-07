@@ -71,4 +71,34 @@ void main() {
     await env.dispose();
     await dir.delete(recursive: true);
   });
+
+  test('a safety copy before restore/erase never pushes out the daily backups', () async {
+    final env = TestEnv();
+    final dir = await Directory.systemTemp.createTemp('autobk3');
+    final auto = AutoBackup(
+      service: BackupService(env.db),
+      secrets: MemorySecretStore(),
+      clock: env.clock,
+      root: () async => dir,
+    );
+    final tasks = TasksRepository(env.db, env.clock);
+    await tasks.create(const TaskDraft(title: 'Before'));
+    await auto.runIfDue();
+    for (var i = 0; i < 5; i++) {
+      env.clock.advance(const Duration(seconds: 5));
+      await auto.saveNow();
+    }
+    final files = await auto.list();
+    final safe = files.where((f) => f.file.uri.pathSegments.last.startsWith('safe-'));
+    expect(safe, hasLength(AutoBackup.keepSafety));
+    expect(files.where((f) => f.file.uri.pathSegments.last.startsWith('auto-')), hasLength(1));
+    expect(await auto.runIfDue(), isNull, reason: 'a safety copy is not the daily backup');
+
+    await tasks.create(const TaskDraft(title: 'After'));
+    await auto.restore(safe.first);
+    final titles = (await env.db.select(env.db.tasks).get()).map((t) => t.title).toList();
+    expect(titles, ['Before']);
+    await env.dispose();
+    await dir.delete(recursive: true);
+  });
 }

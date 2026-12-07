@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Iš failo",
   "speechTitle": "Kalba",
   "speechAppLanguage": "Programos kalba",
-  "speechFrontLanguage": "Priekio kalba",
-  "speechBackLanguage": "Galo kalba",
   "speechRepeat": "Kartoti kiekvieną skaitymą",
   "speechRate": "Greitis",
   "speechAutoRead": "Klausimą skaityti automatiškai",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Neprivaloma. Palikite tuščią, jei slaptažodžio nereikia, arba naudokite bent {count} simbolius. Pamiršto slaptažodžio atkurti neįmanoma.",
   "engageShareTasks": "Planuoju dieną su Deep Focus — užduotys ir ramus susikaupimo laikmatis vienoje paprastoje programėlėje ✅\nIšbandykite nemokamai Google Play:",
   "engageShareGoals": "Siekiu savo tikslų su Deep Focus — maži žingsniai, ramiai stebimi 🎯\nIšbandykite nemokamai Google Play:",
-  "engageShareSounds": "Susikaupiu su ramiais gamtos garsais Deep Focus — lietus, jūros bangos ir miško paukščiai 🌿\nIšbandykite nemokamai Google Play:"
+  "engageShareSounds": "Susikaupiu su ramiais gamtos garsais Deep Focus — lietus, jūros bangos ir miško paukščiai 🌿\nIšbandykite nemokamai Google Play:",
+  "pairTitle": "Kalbų pora",
+  "pairLearn": "Mokausi",
+  "pairMine": "Mano kalba",
+  "pairSwap": "Sukeisti kalbas"
 }

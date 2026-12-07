@@ -75,7 +75,7 @@ documents each recording's source and licence. Each source page is listed so it 
 | cross_file | 0.3.5+5 | BSD-3-Clause | transitive |
 | crypto | 3.0.8 | BSD-3-Clause | transitive |
 | cryptography | 2.9.0 | Apache-2.0 | app |
-| cupertino_icons | 1.0.9 | MIT | app |
+| cupertino_icons | 2.0.0 | MIT | app |
 | cupertino_ui | 1.1.7 | BSD-3-Clause | app |
 | dart_style | 3.1.14 | BSD-3-Clause | transitive |
 | dbus | 0.8.0 | MPL-2.0 | transitive |
@@ -87,9 +87,9 @@ documents each recording's source and licence. Each source page is listed so it 
 | ffi | 2.2.0 | BSD-3-Clause | transitive |
 | ffi_leak_tracker | 0.1.2 | BSD-3-Clause | transitive |
 | file | 7.0.1 | BSD-3-Clause | transitive |
-| file_picker | 13.4.0 | MIT | app |
+| file_picker | 13.4.1 | MIT | app |
 | file_picker_darwin | 2.5.1 | MIT | transitive |
-| file_picker_linux | 2.0.4 | MIT | transitive |
+| file_picker_linux | 2.0.5 | MIT | transitive |
 | file_picker_platform_interface | 4.3.0 | MIT | transitive |
 | file_picker_web | 4.2.1 | MIT | transitive |
 | fixnum | 1.1.1 | BSD-3-Clause | transitive |
@@ -168,7 +168,7 @@ documents each recording's source and licence. Each source page is listed so it 
 | source_gen | 4.3.1 | BSD-3-Clause | transitive |
 | source_span | 1.10.2 | BSD-3-Clause | transitive |
 | sqlcipher_flutter_libs | 0.7.0+eol | Apache-2.0 + BSD-3-Clause + MIT | transitive |
-| sqlite3 | 3.9.1 | MIT | app |
+| sqlite3 | 3.9.2 | MIT | app |
 | sqlite3_flutter_libs | 0.6.0+eol | MIT | transitive |
 | sqlparser | 0.45.1 | MIT | transitive |
 | stack_trace | 1.12.2 | BSD-3-Clause | transitive |

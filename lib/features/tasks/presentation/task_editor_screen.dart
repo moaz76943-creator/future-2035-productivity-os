@@ -17,7 +17,6 @@ import '../../../shared/widgets/pickers.dart';
 import '../../../shared/widgets/recurrence_picker.dart';
 import '../../../shared/widgets/task_picker.dart';
 import '../../notes/application/notes_providers.dart';
-import '../../projects/application/projects_providers.dart';
 import '../application/tasks_providers.dart';
 import '../data/tasks_repository.dart';
 import 'widgets/task_tile.dart';

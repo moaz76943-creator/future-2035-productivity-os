@@ -884,8 +884,6 @@
   "flashcardsImportFile": "Failist",
   "speechTitle": "Kõne",
   "speechAppLanguage": "Rakenduse keel",
-  "speechFrontLanguage": "Esikülje keel",
-  "speechBackLanguage": "Tagakülje keel",
   "speechRepeat": "Korda iga ettelugemist",
   "speechRate": "Kiirus",
   "speechAutoRead": "Loe küsimus automaatselt ette",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "Valikuline. Jäta tühjaks, kui parooli ei soovi, või kasuta vähemalt {count} märki. Kaotatud parooli ei saa taastada.",
   "engageShareTasks": "Planeerin oma päeva Deep Focusiga — ülesanded ja rahulik fookustaimer ühes lihtsas rakenduses ✅\nProovi tasuta Google Plays:",
   "engageShareGoals": "Liigun oma eesmärkide poole Deep Focusiga — väikesed sammud, rahulikult jälgitud 🎯\nProovi tasuta Google Plays:",
-  "engageShareSounds": "Keskendun Deep Focusis rahulike loodushelidega — vihm, merelained ja metsalinnud 🌿\nProovi tasuta Google Plays:"
+  "engageShareSounds": "Keskendun Deep Focusis rahulike loodushelidega — vihm, merelained ja metsalinnud 🌿\nProovi tasuta Google Plays:",
+  "pairTitle": "Keelepaar",
+  "pairLearn": "Õpin",
+  "pairMine": "Minu keel",
+  "pairSwap": "Vaheta keeled"
 }

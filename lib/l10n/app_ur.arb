@@ -884,8 +884,6 @@
   "flashcardsImportFile": "فائل سے",
   "speechTitle": "آواز",
   "speechAppLanguage": "ایپ کی زبان",
-  "speechFrontLanguage": "سامنے والی زبان",
-  "speechBackLanguage": "پیچھے والی زبان",
   "speechRepeat": "ہر بار پڑھنا دہرائیں",
   "speechRate": "رفتار",
   "speechAutoRead": "سوال خود بخود پڑھیں",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "اختیاری۔ بغیر پاس ورڈ کے لیے خالی چھوڑیں، یا کم از کم {count} حروف استعمال کریں۔ کھویا ہوا پاس ورڈ واپس نہیں مل سکتا۔",
   "engageShareTasks": "Deep Focus کے ساتھ دن کی منصوبہ بندی — ٹاسکس اور پرسکون فوکس ٹائمر ایک سادہ ایپ میں ✅\nGoogle Play پر مفت آزمائیں:",
   "engageShareGoals": "Deep Focus کے ساتھ اپنے اہداف کی طرف — چھوٹے قدم، سکون سے ٹریک 🎯\nGoogle Play پر مفت آزمائیں:",
-  "engageShareSounds": "Deep Focus پر فطرت کی پرسکون آوازوں کے ساتھ توجہ — بارش، سمندر کی لہریں اور جنگل کے پرندے 🌿\nGoogle Play پر مفت آزمائیں:"
+  "engageShareSounds": "Deep Focus پر فطرت کی پرسکون آوازوں کے ساتھ توجہ — بارش، سمندر کی لہریں اور جنگل کے پرندے 🌿\nGoogle Play پر مفت آزمائیں:",
+  "pairTitle": "زبانوں کا جوڑا",
+  "pairLearn": "میں سیکھ رہا ہوں",
+  "pairMine": "میری زبان",
+  "pairSwap": "زبانیں بدلیں"
 }

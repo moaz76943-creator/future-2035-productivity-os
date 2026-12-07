@@ -1,9 +1,6 @@
-import 'dart:async';
 import 'dart:convert';
-import 'dart:io';
 
-import 'package:http/http.dart' as http;
-import 'package:path_provider/path_provider.dart';
+export 'github_word_packs.dart';
 
 /// Downloadable word lists by topic, one file per language, built by the helper
 /// agents on the repository's `content-packs` branch. Only the chosen language
@@ -184,6 +181,22 @@ class WordPack {
     );
   }
 
+  /// This pack with the shared per-concept CEFR levels (`packs/levels.json`, computed once for every
+  /// language). Only CEFR packs take them; a word without a shared level keeps its own.
+  WordPack withSharedLevels(Map<String, String> shared) {
+    if (scale != 'CEFR' || shared.isEmpty) return this;
+    return WordPack(
+      names: names,
+      items: items,
+      emoji: emoji,
+      scale: scale,
+      levels: {for (final k in items.keys) k: shared[k] ?? levels[k] ?? ''},
+      fallbackMeanings: fallbackMeanings,
+      glosses: glosses,
+      branchOrder: branchOrder,
+    );
+  }
+
   /// Topic ids in file order ('home'), each with its branch ids ('home.kitchen').
   Map<String, List<String>> tree() {
     final t = <String, List<String>>{};
@@ -246,7 +259,8 @@ String packCode(String tag) => tag == 'zh-TW' ? 'zh_Hant' : tag.split('-').first
 /// ([appCode]), then the app-language pack through the English bridge, Arabic itself only when
 /// the app is Arabic, then English the same ways. Arabic is never a last resort for another app
 /// language: a card must not silently come out in a language the learner did not choose, so the
-/// word is left out instead.
+/// word is left out instead. With [englishFallback] false (a pair chosen on purpose) English is not
+/// used as a filler either, so both sides of every card are in the two chosen languages.
 String? packMeaning(
   String key, {
   required WordPack learn,
@@ -257,6 +271,7 @@ String? packMeaning(
   required Map<String, String> enByArabic,
   String appCode = '',
   Map<String, String> enKeyByWord = const {},
+  bool englishFallback = true,
 }) {
   final ar = learn.fallbackMeanings[key];
   final gloss = learn.glosses[key] ?? const <String, String>{};
@@ -266,86 +281,14 @@ String? packMeaning(
       gloss[arabicApp ? 'ar' : appCode] ??
       (viaEnglish == null ? null : mine.items[viaEnglish]) ??
       (arabicApp ? ar : null) ??
-      en.items[key] ??
-      enByArabic[ar] ??
-      gloss['en'];
+      (englishFallback ? en.items[key] ?? enByArabic[ar] ?? gloss['en'] : null);
 }
+
+/// Concept keys of [learn] that also have a word in [mine]: a concept missing in one language of
+/// the pair is hidden for that pair instead of showing an empty side.
+Set<String> pairedKeys(WordPack learn, WordPack mine) =>
+    learn.items.keys.where(mine.items.containsKey).toSet();
 
 abstract interface class WordPackSource {
   Future<WordPack> load(String code);
-}
-
-/// Loads packs from the content-packs branch and keeps each downloaded file on the phone,
-/// so a language opens at once (also offline); a saved copy is refreshed quietly in the
-/// background once per app run.
-class GithubWordPacks implements WordPackSource {
-  GithubWordPacks({http.Client? client, Future<Directory> Function()? storage})
-    : _client = client ?? http.Client(),
-      _storage = storage ?? getApplicationSupportDirectory;
-
-  static const _base =
-      'https://raw.githubusercontent.com/moaz76943-creator/future-2035-productivity-os/content-packs/packs';
-  final http.Client _client;
-  final Future<Directory> Function() _storage;
-  final _cache = <String, WordPack>{};
-  final _pending = <String, Future<WordPack>>{};
-
-  @override
-  Future<WordPack> load(String code) async {
-    if (_cache[code] case final p?) return p;
-    final saved = await _readSaved(code);
-    if (saved != null) {
-      try {
-        final pack = _cache[code] = WordPack.parse(saved, code: code);
-        unawaited(refresh(code).then((_) {}, onError: (Object _) {}));
-        return pack;
-      } on Object {
-        // A damaged saved file: fall through and download it again.
-      }
-    }
-    return refresh(code);
-  }
-
-  /// Downloads [code], saves it on the phone and updates the memory copy
-  /// (one download at a time per language).
-  Future<WordPack> refresh(String code) =>
-      // A block body: returning the removed future would make it wait on itself.
-      _pending[code] ??= _download(code).whenComplete(() {
-        _pending.remove(code);
-      });
-
-  Future<WordPack> _download(String code) async {
-    final r = await _client
-        .get(Uri.parse('$_base/$code.json'))
-        .timeout(const Duration(seconds: 20));
-    if (r.statusCode == 404) return const WordPack(names: {}, items: {});
-    if (r.statusCode != 200) throw http.ClientException('HTTP ${r.statusCode}');
-    final body = utf8.decode(r.bodyBytes);
-    final pack = _cache[code] = WordPack.parse(body, code: code);
-    await _save(code, body);
-    return pack;
-  }
-
-  Future<File> _file(String code) async => File('${(await _storage()).path}/word_packs/$code.json');
-
-  Future<String?> _readSaved(String code) async {
-    try {
-      final f = await _file(code);
-      return await f.exists() ? await f.readAsString() : null;
-    } on Object {
-      return null;
-    }
-  }
-
-  Future<void> _save(String code, String body) async {
-    try {
-      final f = await _file(code);
-      await f.parent.create(recursive: true);
-      final tmp = File('${f.path}.tmp');
-      await tmp.writeAsString(body, flush: true);
-      await tmp.rename(f.path);
-    } on Object {
-      // Saving is a convenience: the pack still works from memory.
-    }
-  }
 }

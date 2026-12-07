@@ -41,3 +41,10 @@ Mandatory for every agent (Claude, Gemini flash, opencode, api_runner via OpenRo
    `bash tool/check_all.sh && bash tool/fast_check.sh` pass. If it fails: `bash tool/last_error.sh`.
 5. Always run `bash tool/fast_check.sh` before committing.
 - Models policy (strict): ONLY strong current models (gemini-4-hydrogen, gemini-4-neon, gemini-4-carbon, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash); NEVER use lite, 2.5, 2.0, 1.5, argon, or exp.
+
+## 6. User Data Safety (an update must NEVER cost the user data)
+- Read `docs/DATA_SAFETY.md` before touching `lib/core/database`, backup/restore, word packs or `android/app/build.gradle.kts`.
+- Schema change = raise `AppDatabase.currentSchemaVersion` + guarded additive `if (from < N)` step + a migration test + `python3 tool/check_data_safety.py --update`.
+- Never drop/rename/recreate user tables or columns, never reset the DB to fix an error, never change `applicationId` or the signing key.
+- Content updates (packs, ARB) never delete or overwrite user rows; anything that replaces/erases data calls `AutoBackup.saveNow()` first.
+- `python3 tool/check_data_safety.py` must pass (it runs in `tool/check_all.sh` and CI).

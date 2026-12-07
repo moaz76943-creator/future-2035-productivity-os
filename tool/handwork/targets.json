@@ -1,0 +1,9 @@
+{
+  "_doc": "Ceiling per language, in words on the shared concepts (STATS 'on shared concepts'). tier -> target. Levels: the share of the target per CEFR level. Verbs: minimum verbs per language (conjugation roots).",
+  "tiers": {"A": 2400, "B": 1800, "C": 1200, "D": 800},
+  "tier_A": ["ro","ru","el","bg","cs","sv","pl","fa","tr","ur","it","de","nl","es","fr","pt","ja","ko","zh","hi","ar","en","id","th","vi","sw","bn"],
+  "tier_B": ["fi","hu","uk","mr","te","ta","ml","kn","gu","pa","ne","si","ms","fil","he","da","nb","sk","hr","sr","sl","lt","lv","et","ca","gl","eu","hy","ka","az","kk","uz","mn","af","is","sq","mk","be","bs","ky","zh_Hant"],
+  "tier_C": ["lb","fy","ckb","ug","ht","am","so","zu","xh","ha","yo","ig","jv","su","ceb","my","km","lo","ps","sd","ku","tg","tk","tt","mt","cy","ga","gd","la","eo","yue","zh-CN","pt-BR"],
+  "levels_share": {"A1": 0.20, "A2": 0.25, "B1": 0.30, "B2": 0.20, "C1": 0.05},
+  "verbs_min": {"A": 250, "B": 180, "C": 120, "D": 80}
+}

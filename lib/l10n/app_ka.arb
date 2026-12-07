@@ -884,8 +884,6 @@
   "flashcardsImportFile": "ფაილიდან",
   "speechTitle": "მეტყველება",
   "speechAppLanguage": "აპის ენა",
-  "speechFrontLanguage": "წინა მხარის ენა",
-  "speechBackLanguage": "უკანა მხარის ენა",
   "speechRepeat": "თითოეული წაკითხვის გამეორება",
   "speechRate": "სიჩქარე",
   "speechAutoRead": "კითხვის ავტომატური წაკითხვა",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "არჩევითია. დატოვეთ ცარიელი პაროლის გარეშე ან გამოიყენეთ მინიმუმ {count} სიმბოლო. დაკარგული პაროლის აღდგენა შეუძლებელია.",
   "engageShareTasks": "ჩემს დღეს Deep Focus-ით ვგეგმავ — ამოცანები და მშვიდი ფოკუსის ტაიმერი ერთ მარტივ აპში ✅\nსცადეთ უფასოდ Google Play-ზე:",
   "engageShareGoals": "Deep Focus-ით ჩემი მიზნებისკენ მივიწევ — პატარა ნაბიჯები, მშვიდად თვალყურმოდევნებული 🎯\nსცადეთ უფასოდ Google Play-ზე:",
-  "engageShareSounds": "Deep Focus-ში ბუნების მშვიდ ხმებზე ვკონცენტრირდები — წვიმა, ოკეანის ტალღები და ტყის ფრინველები 🌿\nსცადეთ უფასოდ Google Play-ზე:"
+  "engageShareSounds": "Deep Focus-ში ბუნების მშვიდ ხმებზე ვკონცენტრირდები — წვიმა, ოკეანის ტალღები და ტყის ფრინველები 🌿\nსცადეთ უფასოდ Google Play-ზე:",
+  "pairTitle": "ენების წყვილი",
+  "pairLearn": "ვსწავლობ",
+  "pairMine": "ჩემი ენა",
+  "pairSwap": "ენების გაცვლა"
 }

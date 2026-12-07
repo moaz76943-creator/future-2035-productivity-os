@@ -8,6 +8,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
+
 import '../../../shared/share_text.dart';
 import '../../engagement/presentation/engagement_share.dart';
 
@@ -49,7 +50,10 @@ import '../data/card_file_import.dart';
 import '../data/cards_transfer.dart';
 import '../data/flashcards_repository.dart';
 import 'widgets/card_form_sheet.dart';
+import '../domain/conjugation/conjugation.dart' show conjugationRulesFor;
+import 'widgets/conjugation_sheet.dart';
 import 'widgets/deck_form_sheet.dart';
+import 'widgets/deck_language_pair.dart';
 import '../../../core/design_system/components/app_sheet.dart';
 
 part 'deck_screen/deck_screen_state.dart';
@@ -62,12 +66,23 @@ part 'deck_screen/deck_menu.dart';
 
 const _hue = ModuleHue.flashcards;
 
-enum _DeckMenu { paste, importFile, exportJson, exportCsv, edit, stats, layout, speech, delete }
+enum _DeckMenu {
+  paste,
+  importFile,
+  exportJson,
+  exportCsv,
+  edit,
+  pair,
+  stats,
+  layout,
+  speech,
+  delete,
+}
 
 /// Card list filters.
 enum _CardFilter { all, newCards, due, hard, favorites, suspended }
 
-enum _CardAction { favorite, duplicate, move, suspend }
+enum _CardAction { favorite, duplicate, move, suspend, conjugate }
 
 class DeckScreen extends ConsumerStatefulWidget {
   const DeckScreen({super.key, required this.deckId});

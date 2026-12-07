@@ -884,8 +884,6 @@
   "flashcardsImportFile": "از فایل",
   "speechTitle": "گفتار",
   "speechAppLanguage": "زبان برنامه",
-  "speechFrontLanguage": "زبان رو",
-  "speechBackLanguage": "زبان پشت",
   "speechRepeat": "تکرار هر خواندن",
   "speechRate": "سرعت",
   "speechAutoRead": "خواندن خودکار پرسش",
@@ -1471,5 +1469,9 @@
   "backupPasswordOptionalHint": "اختیاری. برای بدون رمز خالی بگذارید، یا دست‌کم {count} نویسه وارد کنید. رمز گم‌شده قابل بازیابی نیست.",
   "engageShareTasks": "با Deep Focus روزم را برنامه‌ریزی می‌کنم — کارها و تایمر آرام تمرکز در یک برنامهٔ ساده ✅\nرایگان در Google Play امتحان کنید:",
   "engageShareGoals": "با Deep Focus به هدف‌هایم نزدیک می‌شوم — گام‌های کوچک که آرام پیگیری می‌شوند 🎯\nرایگان در Google Play امتحان کنید:",
-  "engageShareSounds": "در Deep Focus با صداهای آرام طبیعت تمرکز می‌کنم — باران، موج دریا و پرندگان جنگل 🌿\nرایگان در Google Play امتحان کنید:"
+  "engageShareSounds": "در Deep Focus با صداهای آرام طبیعت تمرکز می‌کنم — باران، موج دریا و پرندگان جنگل 🌿\nرایگان در Google Play امتحان کنید:",
+  "pairTitle": "جفت زبان",
+  "pairLearn": "در حال یادگیری",
+  "pairMine": "زبان من",
+  "pairSwap": "جابه‌جایی زبان‌ها"
 }

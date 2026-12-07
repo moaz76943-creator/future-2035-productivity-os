@@ -103,9 +103,13 @@ class _CardTile extends ConsumerWidget {
     required this.onSpeakFront,
     required this.onSpeakBack,
     required this.onAction,
+    this.lang = '',
     this.selecting = false,
     this.selected = false,
   });
+
+  /// Language of the front side: the verb menu entry shows only when its rules can conjugate it.
+  final String lang;
   final CardRow card;
   final VoidCallback onTap;
   final VoidCallback onLongPress;
@@ -209,6 +213,12 @@ class _CardTile extends ConsumerWidget {
                     child: Text(l10n.flashcardsDuplicate),
                   ),
                   PopupMenuItem(value: _CardAction.move, child: Text(l10n.flashcardsMoveTo)),
+                  if (canConjugate(lang, card.front.trim().toLowerCase()))
+                    PopupMenuItem(
+                      key: Key('conjugate_${card.id}'),
+                      value: _CardAction.conjugate,
+                      child: Text(conjugationRulesFor(lang)!.title),
+                    ),
                   PopupMenuItem(
                     key: Key('deleteCard_${card.id}'),
                     onTap: onDelete,

@@ -73,53 +73,18 @@ class _PrioritySelector extends StatelessWidget {
                   children: [
                     Icon(PriorityStyle.icon(p), size: 20, color: PriorityStyle.color(p)),
                     const SizedBox(width: Space.sm),
-                    Text(PriorityStyle.label(l10n, p)),
+                    // "None" is a plain dash, never a word.
+                    Text(p == 0 ? '—' : PriorityStyle.label(l10n, p)),
                   ],
                 ),
               ),
           ],
           child: Chip(
             avatar: Icon(PriorityStyle.icon(value), size: 16, color: PriorityStyle.color(value)),
-            label: Text(PriorityStyle.label(l10n, value)),
+            label: Text(value == 0 ? '—' : PriorityStyle.label(l10n, value)),
           ),
         ),
       ],
-    );
-  }
-}
-
-class _ProjectSelector extends ConsumerWidget {
-  const _ProjectSelector({required this.value, required this.onChanged});
-  final String? value;
-  final ValueChanged<String?> onChanged;
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final l10n = context.l10n;
-    final projects = ref.watch(projectsProvider(false)).value ?? const <ProjectRow>[];
-    final known = value == null || projects.any((p) => p.id == value);
-    return DropdownButtonFormField<String?>(
-      initialValue: known ? value : null,
-      isExpanded: true,
-      decoration: InputDecoration(
-        labelText: l10n.taskProject,
-        prefixIcon: const Icon(Icons.workspaces_outline),
-      ),
-      items: [
-        DropdownMenuItem(child: Text(l10n.noProject)),
-        for (final p in projects)
-          DropdownMenuItem(
-            value: p.id,
-            child: Row(
-              children: [
-                GlowDotLite(color: Color(p.color)),
-                const SizedBox(width: Space.xs),
-                Flexible(child: Text(p.name, overflow: TextOverflow.ellipsis)),
-              ],
-            ),
-          ),
-      ],
-      onChanged: onChanged,
     );
   }
 }

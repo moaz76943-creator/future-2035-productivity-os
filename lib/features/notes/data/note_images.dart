@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:drift/drift.dart';
+import 'package:flutter/painting.dart' show AlignmentDirectional;
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -14,9 +15,61 @@ abstract final class NoteImageRefs {
   static final line = RegExp(r'^!\[[^\]]*\]\(img:([A-Za-z0-9_-]{1,64})\)\s*$');
   static final any = RegExp(r'!\[[^\]]*\]\(img:([A-Za-z0-9_-]{1,64})\)');
 
-  static String markdown(String id) => '![](img:$id)';
+  /// Same as [line] but also captures the alt text, which carries the layout.
+  static final lineFull = RegExp(r'^!\[([^\]]*)\]\(img:([A-Za-z0-9_-]{1,64})\)\s*$');
+
+  static String markdown(String id, {NoteImageLayout layout = const NoteImageLayout()}) =>
+      '![${layout.alt}](img:$id)';
+
+  /// The layout written in the alt text of a picture line (`60c` = 60 % wide, centred).
+  static NoteImageLayout layoutOf(String line) {
+    final m = lineFull.firstMatch(line);
+    return m == null ? const NoteImageLayout() : NoteImageLayout.parse(m.group(1)!);
+  }
+
+  /// [line] with a new layout (the picture id stays).
+  static String withLayout(String line, NoteImageLayout layout) {
+    final m = lineFull.firstMatch(line);
+    return m == null ? line : markdown(m.group(2)!, layout: layout);
+  }
 
   static Set<String> ids(String body) => {for (final m in any.allMatches(body)) m.group(1)!};
+}
+
+/// How a picture sits in a note: its width as a share of the page and which side it leans to.
+/// Stored in the picture line's alt text (`![60e](img:ID)`), so notes stay plain text.
+class NoteImageLayout {
+  const NoteImageLayout({this.widthPct = 100, this.align = 'c'});
+
+  /// 20..100.
+  final int widthPct;
+
+  /// `s` start, `c` centre, `e` end (they follow the reading direction).
+  final String align;
+
+  static const minPct = 20;
+
+  factory NoteImageLayout.parse(String alt) {
+    final m = RegExp(r'^(\d{1,3})([sce]?)$').firstMatch(alt.trim());
+    if (m == null) return const NoteImageLayout();
+    return NoteImageLayout(
+      widthPct: int.parse(m.group(1)!).clamp(minPct, 100),
+      align: m.group(2)!.isEmpty ? 'c' : m.group(2)!,
+    );
+  }
+
+  NoteImageLayout copyWith({int? widthPct, String? align}) => NoteImageLayout(
+    widthPct: (widthPct ?? this.widthPct).clamp(minPct, 100),
+    align: align ?? this.align,
+  );
+
+  String get alt => widthPct == 100 && align == 'c' ? '' : '$widthPct$align';
+
+  AlignmentDirectional get alignment => switch (align) {
+    's' => AlignmentDirectional.centerStart,
+    'e' => AlignmentDirectional.centerEnd,
+    _ => AlignmentDirectional.center,
+  };
 }
 
 /// Makes pictures small (upright, at most 1600 px, JPEG) on the phone.
