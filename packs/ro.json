@@ -41,8 +41,10 @@
   "home.appliances.ro_1621_a2": "جهاز تحكم تلفاز",
   "home.appliances.ro_1622_a2": "مقبس كهربائي جداري",
   "home.appliances.ro_1623_a2": "مصباح موفر للطاقة",
+  "home.appliances.ro_1624_a2": "غلاية كهربائية",
   "home.appliances.ro_1625_a2": "عصارة فواكه طازجة",
   "home.appliances.ro_3354_a2": "غلاية شاي كهربائية",
+  "home.appliances.ro_3355_a2": "عصارة فواكه",
   "home.appliances.socket": "مقبس كهرباء",
   "home.appliances.television": "تلفاز",
   "home.appliances.toaster": "محمصة خبز",
@@ -73,10 +75,20 @@
   "home.bathroom.ro_0735_a1": "منشفة وجه",
   "home.bathroom.ro_0736_a1": "كوب فرشاة أسنان",
   "home.bathroom.ro_0737_a1": "أنبوب معجون الأسنان",
+  "home.bathroom.ro_0768_a2": "زجاجة شامبو",
+  "home.bathroom.ro_0769_a2": "مرآة حائط",
+  "home.bathroom.ro_0770_a2": "مغسلة يد",
+  "home.bathroom.ro_0771_a2": "صنبور بارد",
   "home.bathroom.ro_0772_a2": "رأس دش",
+  "home.bathroom.ro_0805_b1": "فرشاة شعر",
   "home.bathroom.ro_0807_b1": "حوض واسع",
   "home.bathroom.ro_0808_b1": "لفة ورق تواليت",
+  "home.bathroom.ro_0809_b1": "منشفة حمام",
   "home.bathroom.ro_0810_b1": "موزع صابون",
+  "home.bathroom.ro_1588_a2": "بساط حمام",
+  "home.bathroom.ro_1589_a2": "كيس غسيل",
+  "home.bathroom.ro_1590_a2": "كريم يدين",
+  "home.bathroom.ro_1592_a2": "حوض استحمام",
   "home.bathroom.shampoo": "شامبو",
   "home.bathroom.soap": "صابون",
   "home.bathroom.toothbrush": "فرشاة أسنان",
@@ -111,8 +123,10 @@
   "home.bedroom.ro_0740_a1": "وسادة ناعمة",
   "home.bedroom.ro_0741_a1": "بطانية صوف",
   "home.bedroom.ro_0742_a1": "ملاءة قطن",
+  "home.bedroom.ro_0774_a2": "مصباح سرير",
   "home.bedroom.ro_0775_a2": "ساعة منبه رقمية",
   "home.bedroom.ro_0776_a2": "ستارة معتمة",
+  "home.bedroom.ro_0777_a2": "راحة ليلية",
   "home.bedroom.ro_0811_b1": "طاولة سرير",
   "home.bedroom.ro_0813_b1": "مرتبة مريحة",
   "home.bedroom.ro_0814_b1": "علاقة معاطف",
@@ -120,6 +134,9 @@
   "home.bedroom.ro_0816_b1": "غطاء لحاف",
   "home.bedroom.ro_1526_a1": "سرير مريح",
   "home.bedroom.ro_1599_a2": "خزانة أدراج",
+  "home.bedroom.ro_1600_a2": "سرير طفل",
+  "home.bedroom.ro_1601_a2": "لحاف شتوي",
+  "home.bedroom.ro_1602_a2": "مرتبة ناعمة",
   "home.bedroom.ro_1603_a2": "بطانية دافئة مريحة",
   "home.bedroom.ro_5919_a2": "غطاء وسادة قطن",
   "home.bedroom.wardrobe": "خزانة ملابس",
@@ -155,17 +172,25 @@
   "home.colors.ro_0759_a2": "برتقالي ساطع",
   "home.colors.ro_0760_a2": "بني دافئ",
   "home.colors.ro_0761_a2": "وردي باهت",
+  "home.colors.ro_0762_a2": "درجة لون",
   "home.colors.ro_0793_b1": "رمادي داكن",
   "home.colors.ro_0794_b1": "بنفسجي داكن",
   "home.colors.ro_0795_b1": "أزرق بحري",
   "home.colors.ro_0796_b1": "لون الرمل",
   "home.colors.ro_0797_b1": "أزرق سماوي",
   "home.colors.ro_0798_b1": "لون النحاس",
+  "home.colors.ro_1493_a1": "ليلك فاتح",
+  "home.colors.ro_1566_a2": "لمعان معدني",
   "home.colors.ro_1567_a2": "تناغم ألوان لطيف",
   "home.colors.ro_1568_a2": "تباين ألوان واضح",
+  "home.colors.ro_1569_a2": "أخضر زيتوني",
+  "home.colors.ro_1570_a2": "كرز داكن",
+  "home.colors.ro_1637_b1": "قرمزي قوي",
+  "home.colors.ro_1638_b1": "لافندر ناعم",
   "home.colors.ro_1639_b1": "درجة وردي خوخي",
   "home.colors.ro_1640_b1": "درجة أبيض عاجي",
   "home.colors.ro_1643_b1": "تشطيب سطح مات",
+  "home.colors.ro_1644_b1": "نظام ألوان",
   "home.colors.ro_1645_b1": "طيف لوني واسع",
   "home.colors.ro_5817_a1": "درجة طلاء الجدار",
   "home.colors.ro_5892_a2": "تناغم ألوان المنزل",
@@ -199,10 +224,22 @@
   "home.garden_clean.ro_0181": "ينفض الغبار",
   "home.garden_clean.ro_0182": "يسقي الزهور",
   "home.garden_clean.ro_0753_a1": "حديقة منزلية",
+  "home.garden_clean.ro_0754_a1": "حصيرة قش",
   "home.garden_clean.ro_0755_a1": "دلو بلاستيكي",
   "home.garden_clean.ro_0756_a1": "سلة مهملات صغيرة",
   "home.garden_clean.ro_0757_a1": "ممسحة مبللة",
   "home.garden_clean.ro_0788_a2": "قماش مسح جاف",
+  "home.garden_clean.ro_0790_a2": "قدر طيني",
+  "home.garden_clean.ro_0829_b1": "سلة مهملات",
+  "home.garden_clean.ro_0830_b1": "كيس قمامة",
+  "home.garden_clean.ro_0831_b1": "فرشاة تنظيف",
+  "home.garden_clean.ro_0832_b1": "رشاش نباتات",
+  "home.garden_clean.ro_0833_b1": "مجرفة حديقة",
+  "home.garden_clean.ro_0834_b1": "مجرفة يد",
+  "home.garden_clean.ro_1559_a1": "شجرة فاكهة",
+  "home.garden_clean.ro_1633_a2": "سياج خشبي",
+  "home.garden_clean.ro_1634_a2": "قفازات مطاطية",
+  "home.garden_clean.ro_1635_a2": "عشب مقصوص",
   "home.kitchen.bowl": "وعاء عميق",
   "home.kitchen.cup": "كوب",
   "home.kitchen.fork": "شوكة",
@@ -429,6 +466,11 @@
    "en": "economical led bulb",
    "hi": "बचत एलईडी बल्ब"
   },
+  "home.appliances.ro_1624_a2": {
+   "ar": "غلاية كهربائية",
+   "en": "electric kettle",
+   "hi": "बिजली केतली"
+  },
   "home.appliances.ro_1625_a2": {
    "ar": "عصارة فواكه طازجة",
    "en": "fresh fruit juicer",
@@ -438,6 +480,11 @@
    "ar": "غلاية شاي كهربائية",
    "en": "electric tea kettle",
    "hi": "इलेक्ट्रिक चाय केतली"
+  },
+  "home.appliances.ro_3355_a2": {
+   "ar": "عصارة فواكه",
+   "en": "fruit juicer",
+   "hi": "फलों का जूसर"
   },
   "home.bathroom.ro_0021": {
    "ar": "حمام",
@@ -554,10 +601,35 @@
    "en": "toothpaste tube",
    "hi": "टूथपेस्ट ट्यूब"
   },
+  "home.bathroom.ro_0768_a2": {
+   "ar": "زجاجة شامبو",
+   "en": "shampoo bottle",
+   "hi": "शैम्पू बोतल"
+  },
+  "home.bathroom.ro_0769_a2": {
+   "ar": "مرآة حائط",
+   "en": "wall mirror",
+   "hi": "दीवार शीशा"
+  },
+  "home.bathroom.ro_0770_a2": {
+   "ar": "مغسلة يد",
+   "en": "hand basin",
+   "hi": "हाथ बेसिन"
+  },
+  "home.bathroom.ro_0771_a2": {
+   "ar": "صنبور بارد",
+   "en": "cold tap",
+   "hi": "ठंडा नल"
+  },
   "home.bathroom.ro_0772_a2": {
    "ar": "رأس دش",
    "en": "shower head",
    "hi": "शावर हेड"
+  },
+  "home.bathroom.ro_0805_b1": {
+   "ar": "فرشاة شعر",
+   "en": "hairbrush",
+   "hi": "बाल ब्रश"
   },
   "home.bathroom.ro_0807_b1": {
    "ar": "حوض واسع",
@@ -569,15 +641,45 @@
    "en": "toilet paper roll",
    "hi": "टॉयलेट पेपर रोल"
   },
+  "home.bathroom.ro_0809_b1": {
+   "ar": "منشفة حمام",
+   "en": "bath towel",
+   "hi": "नहाने तौलिया"
+  },
   "home.bathroom.ro_0810_b1": {
    "ar": "موزع صابون",
    "en": "soap dispenser",
    "hi": "साबुन डिस्पेंसर"
   },
+  "home.bathroom.ro_1588_a2": {
+   "ar": "بساط حمام",
+   "en": "bath mat",
+   "hi": "नहाने चटाई"
+  },
+  "home.bathroom.ro_1589_a2": {
+   "ar": "كيس غسيل",
+   "en": "laundry bag",
+   "hi": "कपड़े बैग"
+  },
+  "home.bathroom.ro_1590_a2": {
+   "ar": "كريم يدين",
+   "en": "hand cream",
+   "hi": "हाथ क्रीम"
+  },
+  "home.bathroom.ro_1592_a2": {
+   "ar": "حوض استحمام",
+   "en": "bathtub",
+   "hi": "बाथटब"
+  },
   "home.bedroom.ro_0031": {
    "ar": "غرفة نوم",
    "en": "bedroom",
    "hi": "शयनकक्ष"
+  },
+  "home.bedroom.ro_0037": {
+   "ar": "مصباح ليلي",
+   "en": "night lamp",
+   "hi": "रात दीपक"
   },
   "home.bedroom.ro_0038": {
    "ar": "ساعة منبه",
@@ -654,6 +756,11 @@
    "en": "cotton sheet",
    "hi": "कॉटन चादर"
   },
+  "home.bedroom.ro_0774_a2": {
+   "ar": "مصباح سرير",
+   "en": "bedside lamp",
+   "hi": "बेडसाइड लैंप"
+  },
   "home.bedroom.ro_0775_a2": {
    "ar": "ساعة منبه رقمية",
    "en": "digital alarm clock",
@@ -663,6 +770,11 @@
    "ar": "ستارة معتمة",
    "en": "blackout curtain",
    "hi": "ब्लैकआउट पर्दा"
+  },
+  "home.bedroom.ro_0777_a2": {
+   "ar": "راحة ليلية",
+   "en": "night rest",
+   "hi": "रात आराम"
   },
   "home.bedroom.ro_0811_b1": {
    "ar": "طاولة سرير",
@@ -699,6 +811,21 @@
    "en": "chest of drawers",
    "hi": "दराज वाली अलमारी"
   },
+  "home.bedroom.ro_1600_a2": {
+   "ar": "سرير طفل",
+   "en": "baby cot",
+   "hi": "बच्चे पालना"
+  },
+  "home.bedroom.ro_1601_a2": {
+   "ar": "لحاف شتوي",
+   "en": "winter duvet",
+   "hi": "सर्दी रजाई"
+  },
+  "home.bedroom.ro_1602_a2": {
+   "ar": "مرتبة ناعمة",
+   "en": "soft mattress",
+   "hi": "मुलायम गद्दा"
+  },
   "home.bedroom.ro_1603_a2": {
    "ar": "بطانية دافئة مريحة",
    "en": "warm relaxing blanket",
@@ -713,6 +840,11 @@
    "ar": "لون",
    "en": "color",
    "hi": "रंग"
+  },
+  "home.colors.ro_0073": {
+   "ar": "أزرق",
+   "en": "blue",
+   "hi": "नीला"
   },
   "home.colors.ro_0075": {
    "ar": "فيروزي",
@@ -748,6 +880,11 @@
    "ar": "لامع",
    "en": "shiny",
    "hi": "चमकदार"
+  },
+  "home.colors.ro_0140": {
+   "ar": "باهت",
+   "en": "faded",
+   "hi": "फीका"
   },
   "home.colors.ro_0723_a1": {
    "ar": "أحمر ساطع",
@@ -794,6 +931,11 @@
    "en": "pale pink",
    "hi": "फीका गुलाबी"
   },
+  "home.colors.ro_0762_a2": {
+   "ar": "درجة لون",
+   "en": "color shade",
+   "hi": "रंग छाया"
+  },
   "home.colors.ro_0793_b1": {
    "ar": "رمادي داكن",
    "en": "dark gray",
@@ -824,6 +966,16 @@
    "en": "copper color",
    "hi": "तांबे का रंग"
   },
+  "home.colors.ro_1493_a1": {
+   "ar": "ليلك فاتح",
+   "en": "light lilac",
+   "hi": "हल्का लिलैक"
+  },
+  "home.colors.ro_1566_a2": {
+   "ar": "لمعان معدني",
+   "en": "metallic sheen",
+   "hi": "धात्विक चमक"
+  },
   "home.colors.ro_1567_a2": {
    "ar": "تناغم ألوان لطيف",
    "en": "pleasant color harmony",
@@ -833,6 +985,26 @@
    "ar": "تباين ألوان واضح",
    "en": "clear color contrast",
    "hi": "स्पष्ट रंग विरोधाभास"
+  },
+  "home.colors.ro_1569_a2": {
+   "ar": "أخضر زيتوني",
+   "en": "olive green",
+   "hi": "जैतूनी हरा"
+  },
+  "home.colors.ro_1570_a2": {
+   "ar": "كرز داكن",
+   "en": "dark cherry",
+   "hi": "गहरा चेरी"
+  },
+  "home.colors.ro_1637_b1": {
+   "ar": "قرمزي قوي",
+   "en": "intense carmine",
+   "hi": "तीव्र कारमाइन"
+  },
+  "home.colors.ro_1638_b1": {
+   "ar": "لافندر ناعم",
+   "en": "soft lavender",
+   "hi": "मुलायम लैवेंडर"
   },
   "home.colors.ro_1639_b1": {
    "ar": "درجة وردي خوخي",
@@ -848,6 +1020,11 @@
    "ar": "تشطيب سطح مات",
    "en": "matte surface finish",
    "hi": "मैट सतह फिनिश"
+  },
+  "home.colors.ro_1644_b1": {
+   "ar": "نظام ألوان",
+   "en": "color scheme",
+   "hi": "रंग योजना"
   },
   "home.colors.ro_1645_b1": {
    "ar": "طيف لوني واسع",
@@ -884,6 +1061,11 @@
    "en": "laundry detergent",
    "hi": "कपड़े धोने डिटर्जेंट"
   },
+  "home.garden_clean.ro_0068": {
+   "ar": "وعاء زهور",
+   "en": "flower pot",
+   "hi": "फूल गमला"
+  },
   "home.garden_clean.ro_0070": {
    "ar": "نظيف",
    "en": "clean",
@@ -893,6 +1075,16 @@
    "ar": "كيس قمامة",
    "en": "garbage bag",
    "hi": "कचरा बैग"
+  },
+  "home.garden_clean.ro_0127": {
+   "ar": "فرشاة أطباق",
+   "en": "dish brush",
+   "hi": "बर्तन ब्रश"
+  },
+  "home.garden_clean.ro_0128": {
+   "ar": "رشاش",
+   "en": "sprayer",
+   "hi": "स्प्रेयर"
   },
   "home.garden_clean.ro_0129": {
    "ar": "مجرفة",
@@ -924,6 +1116,11 @@
    "en": "garden shears",
    "hi": "बगीचे की कैंची"
   },
+  "home.garden_clean.ro_0180": {
+   "ar": "منظف نوافذ",
+   "en": "window cleaner",
+   "hi": "खिड़की क्लीनर"
+  },
   "home.garden_clean.ro_0182": {
    "ar": "سقي الزهور",
    "en": "water flowers",
@@ -933,6 +1130,11 @@
    "ar": "حديقة منزلية",
    "en": "home garden",
    "hi": "घर का बगीचा"
+  },
+  "home.garden_clean.ro_0754_a1": {
+   "ar": "حصيرة قش",
+   "en": "straw mat",
+   "hi": "पुआल चटाई"
   },
   "home.garden_clean.ro_0755_a1": {
    "ar": "دلو بلاستيكي",
@@ -953,6 +1155,76 @@
    "ar": "قماش مسح جاف",
    "en": "dry wiping cloth",
    "hi": "सूखा पोंछ कपड़ा"
+  },
+  "home.garden_clean.ro_0790_a2": {
+   "ar": "قدر طيني",
+   "en": "clay pot",
+   "hi": "मिट्टी बर्तन"
+  },
+  "home.garden_clean.ro_0829_b1": {
+   "ar": "سلة مهملات",
+   "en": "trash can",
+   "hi": "कचरा डिब्बा"
+  },
+  "home.garden_clean.ro_0830_b1": {
+   "ar": "كيس قمامة",
+   "en": "trash bag",
+   "hi": "कचरा बैग"
+  },
+  "home.garden_clean.ro_0831_b1": {
+   "ar": "فرشاة تنظيف",
+   "en": "cleaning brush",
+   "hi": "सफाई ब्रश"
+  },
+  "home.garden_clean.ro_0832_b1": {
+   "ar": "رشاش نباتات",
+   "en": "plant sprayer",
+   "hi": "पौधा स्प्रेयर"
+  },
+  "home.garden_clean.ro_0833_b1": {
+   "ar": "مجرفة حديقة",
+   "en": "garden shovel",
+   "hi": "बगीचा फावड़ा"
+  },
+  "home.garden_clean.ro_0834_b1": {
+   "ar": "مجرفة يد",
+   "en": "hand trowel",
+   "hi": "हाथ फावड़ा"
+  },
+  "home.garden_clean.ro_1559_a1": {
+   "ar": "شجرة فاكهة",
+   "en": "fruit tree",
+   "hi": "फल पेड़"
+  },
+  "home.garden_clean.ro_1633_a2": {
+   "ar": "سياج خشبي",
+   "en": "wooden fence",
+   "hi": "लकड़ी बाड़"
+  },
+  "home.garden_clean.ro_1634_a2": {
+   "ar": "قفازات مطاطية",
+   "en": "rubber gloves",
+   "hi": "रबर दस्ताने"
+  },
+  "home.garden_clean.ro_1635_a2": {
+   "ar": "عشب مقصوص",
+   "en": "cut grass",
+   "hi": "कटी घास"
+  },
+  "home.kitchen.ro_0016": {
+   "ar": "سكين",
+   "en": "knife",
+   "hi": "चाकू"
+  },
+  "home.kitchen.ro_0019": {
+   "ar": "كوب",
+   "en": "cup",
+   "hi": "कप"
+  },
+  "home.kitchen.ro_0020": {
+   "ar": "طاولة طعام",
+   "en": "dining table",
+   "hi": "भोजन मेज"
   }
  },
  "items": {
@@ -16136,6 +16408,7 @@
   "life.food_drink": "Mâncare și băutură",
   "life.greetings_manners": "Salutări și bune maniere",
   "life.hobbies": "Hobby-uri și meșteșuguri",
+  "life.kids_play": "Copiii și jocul",
   "life.meat_fish": "Carne, pasăre și pește",
   "life.medical": "Medicină și doctor",
   "life.personal_care": "Îngrijire personală și igienă",
