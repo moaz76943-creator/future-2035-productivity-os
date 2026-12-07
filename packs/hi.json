@@ -24,6 +24,12 @@
   "home.appliances.freezer": "مجمد",
   "home.appliances.hair_dryer": "مجفف شعر",
   "home.appliances.heater": "مدفأة",
+  "home.appliances.hi_0046_a1": "ثلاجة",
+  "home.appliances.hi_0048_a1": "مكيف هواء",
+  "home.appliances.hi_0049_a1": "تلفاز",
+  "home.appliances.hi_0052_a1": "فرن",
+  "home.appliances.hi_0110_a2": "خلاط",
+  "home.appliances.hi_0167_b1": "منقي هواء",
   "home.appliances.humidifier": "مرطب هواء",
   "home.appliances.iron": "مكواة",
   "home.appliances.kettle": "غلاية كهربائية",
@@ -49,6 +55,11 @@
   "home.bathroom.dental_floss": "خيط أسنان",
   "home.bathroom.drain": "مصرف ماء",
   "home.bathroom.hairbrush": "فرشاة شعر",
+  "home.bathroom.hi_0022_a1": "فرشاة أسنان",
+  "home.bathroom.hi_0023_a1": "معجون أسنان",
+  "home.bathroom.hi_0025_a1": "شامبو",
+  "home.bathroom.hi_0083_a2": "حوض استحمام",
+  "home.bathroom.hi_0084_a2": "دش",
   "home.bathroom.mirror": "مرآة",
   "home.bathroom.mouthwash": "غسول فم",
   "home.bathroom.shampoo": "شامبو",
@@ -76,6 +87,18 @@
   "home.bedroom.duvet": "لحاف محشو",
   "home.bedroom.hanger": "علاقة ملابس",
   "home.bedroom.headboard": "لوح رأس السرير",
+  "home.bedroom.hi_0035_a1": "ساعة منبه",
+  "home.bedroom.hi_0036_a1": "نافذة",
+  "home.bedroom.hi_0093_a2": "غطاء وسادة",
+  "home.bedroom.hi_0094_a2": "طاولة السرير",
+  "home.bedroom.hi_0095_a2": "علاقة ملابس",
+  "home.bedroom.hi_0097_a2": "مكتب دراسة",
+  "home.bedroom.hi_0099_a2": "ناموسية",
+  "home.bedroom.hi_0151_b1": "خزانة أدراج",
+  "home.bedroom.hi_0152_b1": "غطاء لحاف",
+  "home.bedroom.hi_0153_b1": "صندوق تخزين",
+  "home.bedroom.hi_0154_b1": "مفتاح إضاءة",
+  "home.bedroom.hi_0155_b1": "ترتيب السرير",
   "home.bedroom.lamp": "مصباح طاولة",
   "home.bedroom.mattress": "مرتبة سرير",
   "home.bedroom.nightstand": "طاولة جانبية",
@@ -93,6 +116,30 @@
   "home.colors.gold": "ذهبي",
   "home.colors.gray": "رمادي",
   "home.colors.green": "أخضر",
+  "home.colors.hi_0001_a1": "أحمر",
+  "home.colors.hi_0002_a1": "أزرق",
+  "home.colors.hi_0003_a1": "أخضر",
+  "home.colors.hi_0004_a1": "أصفر",
+  "home.colors.hi_0005_a1": "أبيض",
+  "home.colors.hi_0006_a1": "أسود",
+  "home.colors.hi_0007_a1": "برتقالي",
+  "home.colors.hi_0008_a1": "بنفسجي",
+  "home.colors.hi_0009_a1": "بني",
+  "home.colors.hi_0064_a2": "بني داكن",
+  "home.colors.hi_0065_a2": "وردي",
+  "home.colors.hi_0066_a2": "ذهبي",
+  "home.colors.hi_0067_a2": "فضي",
+  "home.colors.hi_0068_a2": "بيج",
+  "home.colors.hi_0069_a2": "أزرق سماوي",
+  "home.colors.hi_0070_a2": "أزرق داكن",
+  "home.colors.hi_0071_a2": "لون فاتح",
+  "home.colors.hi_0072_a2": "لون داكن",
+  "home.colors.hi_0127_b1": "فيروزي",
+  "home.colors.hi_0128_b1": "زيتوني",
+  "home.colors.hi_0129_b1": "شفاف",
+  "home.colors.hi_0130_b1": "لامع",
+  "home.colors.hi_0131_b1": "بهتان اللون",
+  "home.colors.hi_0132_b1": "تناسق ألوان متوازن",
   "home.colors.indigo": "نيلي",
   "home.colors.ivory": "عاجي",
   "home.colors.light": "فاتح",
@@ -122,6 +169,23 @@
   "home.garden_clean.garden": "حديقة",
   "home.garden_clean.gate": "بوابة",
   "home.garden_clean.grass": "عشب",
+  "home.garden_clean.hi_0056_a1": "مكنسة",
+  "home.garden_clean.hi_0059_a1": "مسحوق غسيل",
+  "home.garden_clean.hi_0063_a1": "سياج",
+  "home.garden_clean.hi_0118_a2": "مجرفة قمامة",
+  "home.garden_clean.hi_0119_a2": "سائل جلي",
+  "home.garden_clean.hi_0120_a2": "سائل غسيل",
+  "home.garden_clean.hi_0121_a2": "منفضة غبار",
+  "home.garden_clean.hi_0122_a2": "إبريق سقي",
+  "home.garden_clean.hi_0123_a2": "خرطوم مياه",
+  "home.garden_clean.hi_0124_a2": "مقص تقليم",
+  "home.garden_clean.hi_0125_a2": "مجرفة صغيرة",
+  "home.garden_clean.hi_0126_a2": "كيس قمامة",
+  "home.garden_clean.hi_0176_b1": "قفازات تنظيف",
+  "home.garden_clean.hi_0177_b1": "سماد عضوي",
+  "home.garden_clean.hi_0178_b1": "فرز النفايات",
+  "home.garden_clean.hi_0179_b1": "كنس الأرضية",
+  "home.garden_clean.hi_0180_b1": "مسح الأرضية",
   "home.garden_clean.hose": "خرطوم ماء",
   "home.garden_clean.laundry_basket": "سلة غسيل",
   "home.garden_clean.lawnmower": "جزازة عشب",
@@ -723,6 +787,308 @@
   "world.transport_travel.travel": "سفر",
   "world.transport_travel.truck": "شاحنة",
   "world.transport_travel.wheel": "عجلة"
+ },
+ "gloss": {
+  "advanced_topics.society_and_tech.50": {
+   "ar": "تأثير الذكاء الاصطناعي",
+   "en": "artificial intelligence impact"
+  },
+  "advanced_topics.society_and_tech.51": {
+   "ar": "خصوصية بيانات الإنترنت",
+   "en": "online data privacy"
+  },
+  "advanced_topics.society_and_tech.52": {
+   "ar": "التنمية الاجتماعية المستدامة",
+   "en": "sustainable social development"
+  },
+  "advanced_topics.society_and_tech.55": {
+   "ar": "الفجوة الرقمية الحالية",
+   "en": "current digital divide"
+  },
+  "core_basics.actions_and_movement.hi_4": {
+   "ar": "المشي",
+   "en": "walk"
+  },
+  "core_basics.actions_and_movement.hi_5": {
+   "ar": "القفز",
+   "en": "jump"
+  },
+  "core_basics.actions_and_movement.hi_6": {
+   "ar": "الوقوف",
+   "en": "stand up"
+  },
+  "core_basics.actions_and_movement.hi_7": {
+   "ar": "الجلوس",
+   "en": "sit"
+  },
+  "daily_life.food_and_shopping.50": {
+   "ar": "فاكهة",
+   "en": "fruit"
+  },
+  "daily_life.food_and_shopping.51": {
+   "ar": "خضار",
+   "en": "vegetable"
+  },
+  "daily_life.food_and_shopping.56": {
+   "ar": "رخيص",
+   "en": "cheap"
+  },
+  "home.appliances.hi_0046_a1": {
+   "ar": "ثلاجة",
+   "en": "refrigerator"
+  },
+  "home.appliances.hi_0048_a1": {
+   "ar": "مكيف هواء",
+   "en": "air conditioner"
+  },
+  "home.appliances.hi_0049_a1": {
+   "ar": "تلفاز",
+   "en": "television"
+  },
+  "home.appliances.hi_0052_a1": {
+   "ar": "فرن",
+   "en": "oven"
+  },
+  "home.appliances.hi_0110_a2": {
+   "ar": "خلاط",
+   "en": "blender"
+  },
+  "home.appliances.hi_0167_b1": {
+   "ar": "منقي هواء",
+   "en": "air purifier"
+  },
+  "home.bathroom.hi_0022_a1": {
+   "ar": "فرشاة أسنان",
+   "en": "toothbrush"
+  },
+  "home.bathroom.hi_0023_a1": {
+   "ar": "معجون أسنان",
+   "en": "toothpaste"
+  },
+  "home.bathroom.hi_0025_a1": {
+   "ar": "شامبو",
+   "en": "shampoo"
+  },
+  "home.bathroom.hi_0083_a2": {
+   "ar": "حوض استحمام",
+   "en": "bathtub"
+  },
+  "home.bathroom.hi_0084_a2": {
+   "ar": "دش",
+   "en": "shower"
+  },
+  "home.bedroom.hi_0035_a1": {
+   "ar": "ساعة منبه",
+   "en": "alarm clock"
+  },
+  "home.bedroom.hi_0036_a1": {
+   "ar": "نافذة",
+   "en": "window"
+  },
+  "home.bedroom.hi_0093_a2": {
+   "ar": "غطاء وسادة",
+   "en": "pillowcase"
+  },
+  "home.bedroom.hi_0094_a2": {
+   "ar": "طاولة السرير",
+   "en": "nightstand"
+  },
+  "home.bedroom.hi_0095_a2": {
+   "ar": "علاقة ملابس",
+   "en": "clothes hanger"
+  },
+  "home.bedroom.hi_0097_a2": {
+   "ar": "مكتب دراسة",
+   "en": "study desk"
+  },
+  "home.bedroom.hi_0099_a2": {
+   "ar": "ناموسية",
+   "en": "mosquito net"
+  },
+  "home.bedroom.hi_0151_b1": {
+   "ar": "خزانة أدراج",
+   "en": "chest of drawers"
+  },
+  "home.bedroom.hi_0152_b1": {
+   "ar": "غطاء لحاف",
+   "en": "duvet cover"
+  },
+  "home.bedroom.hi_0153_b1": {
+   "ar": "صندوق تخزين",
+   "en": "storage box"
+  },
+  "home.bedroom.hi_0154_b1": {
+   "ar": "مفتاح إضاءة",
+   "en": "light switch"
+  },
+  "home.bedroom.hi_0155_b1": {
+   "ar": "ترتيب السرير",
+   "en": "make the bed"
+  },
+  "home.colors.hi_0001_a1": {
+   "ar": "أحمر",
+   "en": "red"
+  },
+  "home.colors.hi_0002_a1": {
+   "ar": "أزرق",
+   "en": "blue"
+  },
+  "home.colors.hi_0003_a1": {
+   "ar": "أخضر",
+   "en": "green"
+  },
+  "home.colors.hi_0004_a1": {
+   "ar": "أصفر",
+   "en": "yellow"
+  },
+  "home.colors.hi_0005_a1": {
+   "ar": "أبيض",
+   "en": "white"
+  },
+  "home.colors.hi_0006_a1": {
+   "ar": "أسود",
+   "en": "black"
+  },
+  "home.colors.hi_0007_a1": {
+   "ar": "برتقالي",
+   "en": "orange"
+  },
+  "home.colors.hi_0008_a1": {
+   "ar": "بنفسجي",
+   "en": "purple"
+  },
+  "home.colors.hi_0009_a1": {
+   "ar": "بني",
+   "en": "brown"
+  },
+  "home.colors.hi_0064_a2": {
+   "ar": "بني داكن",
+   "en": "dark brown"
+  },
+  "home.colors.hi_0065_a2": {
+   "ar": "وردي",
+   "en": "pink"
+  },
+  "home.colors.hi_0066_a2": {
+   "ar": "ذهبي",
+   "en": "gold"
+  },
+  "home.colors.hi_0067_a2": {
+   "ar": "فضي",
+   "en": "silver"
+  },
+  "home.colors.hi_0068_a2": {
+   "ar": "بيج",
+   "en": "beige"
+  },
+  "home.colors.hi_0069_a2": {
+   "ar": "أزرق سماوي",
+   "en": "sky blue"
+  },
+  "home.colors.hi_0070_a2": {
+   "ar": "أزرق داكن",
+   "en": "dark blue"
+  },
+  "home.colors.hi_0071_a2": {
+   "ar": "لون فاتح",
+   "en": "light color"
+  },
+  "home.colors.hi_0072_a2": {
+   "ar": "لون داكن",
+   "en": "dark color"
+  },
+  "home.colors.hi_0127_b1": {
+   "ar": "فيروزي",
+   "en": "turquoise"
+  },
+  "home.colors.hi_0128_b1": {
+   "ar": "زيتوني",
+   "en": "olive"
+  },
+  "home.colors.hi_0129_b1": {
+   "ar": "شفاف",
+   "en": "transparent"
+  },
+  "home.colors.hi_0130_b1": {
+   "ar": "لامع",
+   "en": "bright"
+  },
+  "home.colors.hi_0131_b1": {
+   "ar": "بهتان اللون",
+   "en": "fade"
+  },
+  "home.colors.hi_0132_b1": {
+   "ar": "تناسق ألوان متوازن",
+   "en": "balanced color scheme"
+  },
+  "home.garden_clean.hi_0056_a1": {
+   "ar": "مكنسة",
+   "en": "broom"
+  },
+  "home.garden_clean.hi_0059_a1": {
+   "ar": "مسحوق غسيل",
+   "en": "laundry detergent"
+  },
+  "home.garden_clean.hi_0063_a1": {
+   "ar": "سياج",
+   "en": "fence"
+  },
+  "home.garden_clean.hi_0118_a2": {
+   "ar": "مجرفة قمامة",
+   "en": "dustpan"
+  },
+  "home.garden_clean.hi_0119_a2": {
+   "ar": "سائل جلي",
+   "en": "dish soap"
+  },
+  "home.garden_clean.hi_0120_a2": {
+   "ar": "سائل غسيل",
+   "en": "liquid detergent"
+  },
+  "home.garden_clean.hi_0121_a2": {
+   "ar": "منفضة غبار",
+   "en": "duster"
+  },
+  "home.garden_clean.hi_0122_a2": {
+   "ar": "إبريق سقي",
+   "en": "watering can"
+  },
+  "home.garden_clean.hi_0123_a2": {
+   "ar": "خرطوم مياه",
+   "en": "water hose"
+  },
+  "home.garden_clean.hi_0124_a2": {
+   "ar": "مقص تقليم",
+   "en": "pruning shears"
+  },
+  "home.garden_clean.hi_0125_a2": {
+   "ar": "مجرفة صغيرة",
+   "en": "trowel"
+  },
+  "home.garden_clean.hi_0126_a2": {
+   "ar": "كيس قمامة",
+   "en": "trash bag"
+  },
+  "home.garden_clean.hi_0176_b1": {
+   "ar": "قفازات تنظيف",
+   "en": "cleaning gloves"
+  },
+  "home.garden_clean.hi_0177_b1": {
+   "ar": "سماد عضوي",
+   "en": "compost"
+  },
+  "home.garden_clean.hi_0178_b1": {
+   "ar": "فرز النفايات",
+   "en": "waste sorting"
+  },
+  "home.garden_clean.hi_0179_b1": {
+   "ar": "كنس الأرضية",
+   "en": "sweep the floor"
+  },
+  "home.garden_clean.hi_0180_b1": {
+   "ar": "مسح الأرضية",
+   "en": "mop the floor"
+  }
  },
  "items": {
   "advanced_topics.society_and_tech.50": "कृत्रिम बुद्धिमत्ता का प्रभाव",
