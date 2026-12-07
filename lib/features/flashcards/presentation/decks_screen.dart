@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -91,7 +93,9 @@ class DecksScreen extends ConsumerWidget {
   Widget _filledDecks(BuildContext context, WidgetRef ref, List<DeckRow> list) {
     final groups = <String, List<DeckRow>>{};
     final order = ref.watch(deckOrderProvider).value ?? const <String>[];
-    for (final d in orderDecks(list, order)) {
+    final ordered = orderDecks(list, order);
+    final allIds = [for (final d in ordered) d.id];
+    for (final d in ordered) {
       groups.putIfAbsent(languageCode(d.frontLang), () => []).add(d);
     }
     return SliverMainAxisGroup(
@@ -99,7 +103,8 @@ class DecksScreen extends ConsumerWidget {
         const SliverToBoxAdapter(child: TodayStudyCard()),
         const SliverToBoxAdapter(child: _DueBanner()),
         const SliverToBoxAdapter(child: _DailyRoundCard()),
-        for (final e in groups.entries) _LanguageSection(code: e.key, decks: e.value),
+        for (final e in groups.entries)
+          _LanguageSection(code: e.key, decks: e.value, allIds: allIds),
         const SliverToBoxAdapter(child: _QuickTiles()),
       ],
     );
