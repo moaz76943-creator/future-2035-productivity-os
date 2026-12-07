@@ -17,6 +17,7 @@ class WordPack {
     this.scale = 'CEFR',
     this.levels = const {},
     this.fallbackMeanings = const {},
+    this.glosses = const {},
     this.branchOrder = const [],
   });
 
@@ -35,6 +36,10 @@ class WordPack {
 
   /// Fallback meanings embedded in legacy list packs when target/en keys differ.
   final Map<String, String> fallbackMeanings;
+
+  /// Meaning bridges of list words that have no shared concept key:
+  /// key -> {'en': ..., 'hi': ..., 'ar': ...} (any subset), written by the pack agents.
+  final Map<String, Map<String, String>> glosses;
 
   /// Branch ids ('home.kitchen') of list packs, in file order. List packs carry
   /// no titles, so their branches are listed here instead of in [names].
@@ -113,6 +118,14 @@ class WordPack {
       }
       // Converted list packs keep each word's Arabic meaning (the last fallback) and
       // may have no topic names yet: their branches come from the item keys.
+      final glosses = <String, Map<String, String>>{};
+      if (j['gloss'] case final Map<dynamic, dynamic> g) {
+        for (final e in g.entries) {
+          if (!parsedItems.containsKey('${e.key}')) continue;
+          final m = mapOfStrings(e.value);
+          if (m.isNotEmpty) glosses['${e.key}'] = m;
+        }
+      }
       return WordPack(
         names: mapOfStrings(j['names']),
         items: parsedItems,
@@ -120,9 +133,12 @@ class WordPack {
         scale: scale,
         levels: resolvedLevels,
         fallbackMeanings: {
+          for (final e in glosses.entries)
+            if (e.value['ar'] != null) e.key: e.value['ar']!,
           for (final e in mapOfStrings(j['ar']).entries)
             if (parsedItems.containsKey(e.key)) e.key: e.value,
         },
+        glosses: glosses,
         branchOrder: [...counts.keys],
       );
     }
@@ -184,6 +200,16 @@ class WordPack {
     for (final e in fallbackMeanings.entries) e.value: ?items[e.key],
   };
 
+  /// Concept key of a word, by its lower-cased text (first one wins): lets an English gloss
+  /// ('bike lane') find the same concept in the app-language pack.
+  Map<String, String> keyByWord() {
+    final out = <String, String>{};
+    for (final e in items.entries) {
+      out.putIfAbsent(e.value.toLowerCase(), () => e.key);
+    }
+    return out;
+  }
+
   /// Available proficiency levels in canonical order with word counts.
   Map<String, int> levelCounts() {
     final raw = <String, int>{};
@@ -216,9 +242,11 @@ String packCode(String tag) => tag == 'zh-TW' ? 'zh_Hant' : tag.split('-').first
 /// The meaning of one learned word, in the learner's language, or null when none is known.
 ///
 /// Order: the app-language pack (same concept key), then that pack through the shared Arabic
-/// meaning, Arabic itself only when the app is Arabic, then English the same two ways. Arabic is
-/// never a last resort for another app language: a card must not silently come out in a
-/// language the learner did not choose, so the word is left out instead.
+/// meaning, then the word's own bridge in the app language when it is English, Hindi or Arabic
+/// ([appCode]), then the app-language pack through the English bridge, Arabic itself only when
+/// the app is Arabic, then English the same ways. Arabic is never a last resort for another app
+/// language: a card must not silently come out in a language the learner did not choose, so the
+/// word is left out instead.
 String? packMeaning(
   String key, {
   required WordPack learn,
@@ -227,13 +255,20 @@ String? packMeaning(
   required bool arabicApp,
   required Map<String, String> mineByArabic,
   required Map<String, String> enByArabic,
+  String appCode = '',
+  Map<String, String> enKeyByWord = const {},
 }) {
   final ar = learn.fallbackMeanings[key];
+  final gloss = learn.glosses[key] ?? const <String, String>{};
+  final viaEnglish = enKeyByWord[gloss['en']?.toLowerCase()];
   return mine.items[key] ??
       mineByArabic[ar] ??
+      gloss[arabicApp ? 'ar' : appCode] ??
+      (viaEnglish == null ? null : mine.items[viaEnglish]) ??
       (arabicApp ? ar : null) ??
       en.items[key] ??
-      enByArabic[ar];
+      enByArabic[ar] ??
+      gloss['en'];
 }
 
 abstract interface class WordPackSource {

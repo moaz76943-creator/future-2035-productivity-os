@@ -43,6 +43,10 @@ class WordPacksSheet extends ConsumerStatefulWidget {
 
 class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
   String? _learn;
+
+  /// The language the meanings are shown in (the back of the cards); null = the app language.
+  String? _back;
+  bool _pickingBack = false;
   String? _level;
   LoadedPacks? _data;
   bool _failed = false;
@@ -67,9 +71,16 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
     super.dispose();
   }
 
+  String get _backTag => _back ?? context.language.tag;
+
+  /// Languages to offer: to learn, never the meaning language itself; while the meaning
+  /// language is being chosen, every language except the one being learned (the current
+  /// meaning language stays in the list, ticked).
   List<SupportedLanguage> get _choices {
-    final mine = packCode(context.language.tag);
-    final seen = <String>{mine};
+    final seen = <String>{
+      if (!_pickingBack) packCode(_backTag),
+      if (_pickingBack && _learn != null) packCode(_learn!),
+    };
     return [
       for (final l in AppLocales.all)
         if (seen.add(packCode(l.tag))) l,
@@ -98,9 +109,49 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
           key: Key('wordLang_${l.tag}'),
           title: Text(l.nativeName),
           subtitle: local == l.nativeName ? null : Text(local),
-          trailing: const Icon(Icons.chevron_right_rounded),
-          onTap: () => _pick(l.tag),
+          trailing: Icon(
+            _pickingBack && packCode(l.tag) == packCode(_backTag)
+                ? Icons.check_circle_rounded
+                : Icons.chevron_right_rounded,
+          ),
+          onTap: () => _pickingBack ? _setBack(l.tag) : _pick(l.tag),
         ),
+      ),
+    );
+  }
+
+  /// Chooses the meaning language (the back of the cards) and reloads the lists.
+  void _setBack(String tag) {
+    setState(() {
+      _back = tag;
+      _pickingBack = false;
+      _query = '';
+      _search.clear();
+    });
+    if (_learn != null) _pick(_learn!);
+  }
+
+  /// Shows and changes the meaning language: any language, not only the app's.
+  Widget _backTile(AppLocalizations l10n) {
+    final code = packCode(_backTag);
+    final name = AppLocales.all.where((l) => packCode(l.tag) == code).firstOrNull?.nativeName;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: Space.sm),
+      child: ListTile(
+        key: const Key('wordPacksBack'),
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(Radii.md),
+          side: BorderSide(color: context.lux.hairline),
+        ),
+        leading: const Icon(Icons.translate_rounded),
+        title: Text(l10n.speechBackLanguage),
+        subtitle: Text(name ?? _backTag),
+        trailing: Icon(_pickingBack ? Icons.close_rounded : Icons.edit_rounded),
+        onTap: () => setState(() {
+          _pickingBack = !_pickingBack;
+          _query = '';
+          _search.clear();
+        }),
       ),
     );
   }
@@ -110,7 +161,7 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
   Future<void> _pick(String tag) async {
     final id = ++_loadId;
     final source = ref.read(wordPackSourceProvider);
-    final mineCode = packCode(context.language.tag);
+    final mineCode = packCode(_backTag);
     setState(() {
       _learn = tag;
       _level = null;
@@ -131,6 +182,7 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
 
   void _backToLanguages() => setState(() {
     _loadId++;
+    _pickingBack = false;
     _learn = null;
     _level = null;
     _data = null;
@@ -170,7 +222,7 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
                   onChanged: (v) {
                     _query = v.trim().toLowerCase();
                     // Typing again returns to the language list.
-                    if (_learn != null) {
+                    if (_learn != null && !_pickingBack) {
                       _backToLanguages();
                     } else {
                       setState(() {});
@@ -188,9 +240,10 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
             child: ListView(
               padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.lg),
               children: [
-                if (picked == null)
-                  for (final l in choices) _languageTile(l)
-                else
+                if (picked == null || _pickingBack) ...[
+                  _backTile(l10n),
+                  for (final l in choices) _languageTile(l),
+                ] else
                   ..._packsSection(l10n, muted, plan),
               ],
             ),

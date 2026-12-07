@@ -1,0 +1,175 @@
+"""python3 -m unittest discover -s tool/ai/packs -p 'test_*.py'  (no network, no models)"""
+import os
+import sys
+import unittest
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gloss  # noqa: E402
+import levels  # noqa: E402
+import promote  # noqa: E402
+import quality  # noqa: E402
+import stats  # noqa: E402
+
+
+class FakeAgent:
+    def __init__(self, pack, answer, bad=()):
+        self.pack, self.answer, self.bad, self.lines, self.saved = pack, answer, set(bad), [], 0
+
+    def pack_path(self, code):
+        return code
+
+    def load_pack(self, code):
+        return self.pack
+
+    def save_pack(self, code, pack):
+        self.saved += 1
+
+    def time_left(self):
+        return True
+
+    def ask(self, system, prompt, avoid=None):
+        return self.answer, 'fake/model'
+
+    def critic(self, task, items, drafted_by):
+        return self.bad & set(items)
+
+    def log(self, msg):
+        self.lines.append(msg)
+
+
+class CleanTests(unittest.TestCase):
+    def test_accepts_good_entry(self):
+        e = gloss.clean_entry({'en': 'Bike Lane', 'hi': 'साइकिल लेन', 'ar': 'مسار الدراجات'}, 'de')
+        self.assertEqual(e, {'en': 'bike lane', 'hi': 'साइकिल लेन', 'ar': 'مسار الدراجات'})
+
+    def test_rejects_romanized_or_wrong_script_hindi(self):
+        self.assertEqual(gloss.clean_entry({'en': 'door', 'hi': 'darwaza', 'ar': 'باب'}, 'de'),
+                         {'en': 'door', 'ar': 'باب'})
+        self.assertEqual(gloss.clean_entry({'en': 'door', 'hi': 'दरवाज़ा (darwaza)'}, 'de'), {'en': 'door'})
+
+    def test_needs_english(self):
+        self.assertIsNone(gloss.clean_entry({'hi': 'दरवाज़ा', 'ar': 'باب'}, 'de'))
+
+    def test_banned_english_meaning_is_dropped(self):
+        self.assertIsNone(gloss.clean_entry({'en': 'wine', 'hi': 'शराब'}, 'de'))
+
+    def test_too_long_or_digits_dropped(self):
+        self.assertIsNone(gloss.clean_field('en', 'a very long explanation here', 'de'))
+        self.assertIsNone(gloss.clean_field('en', 'room 5', 'de'))
+
+    def test_own_language_is_skipped(self):
+        e = gloss.clean_entry({'en': 'door', 'hi': 'दरवाज़ा', 'ar': 'باب'}, 'hi')
+        self.assertNotIn('hi', e)
+
+
+class RunTests(unittest.TestCase):
+    def pack(self):
+        return {'items': {'a.b.shared': 'x', 'v_de_1': 'der Radweg', 'v_de_2': 'die Ausfahrt'}, 'ar': {}}
+
+    def test_targets_skip_shared_and_done(self):
+        p = self.pack()
+        p['gloss'] = {'v_de_2': {'en': 'exit'}}
+        self.assertEqual(gloss.targets(p, {'a.b.shared'}), ['v_de_1'])
+
+    def test_run_adds_gloss_and_arabic_bridge_and_respects_critic(self):
+        p = self.pack()
+        answer = {'v_de_1': {'en': 'bike lane', 'hi': 'साइकिल लेन', 'ar': 'مسار الدراجات'},
+                  'v_de_2': {'en': 'exit', 'hi': 'निकास', 'ar': 'مخرج'}, 'unknown': {'en': 'x'}}
+        ag = FakeAgent(p, answer, bad={'v_de_2'})
+        n = gloss.run(ag, {'code': 'de', 'english': 'German', 'script': 'Latn'}, {'a.b.shared'})
+        self.assertEqual(n, 1)
+        self.assertEqual(list(p['gloss']), ['v_de_1'])
+        self.assertEqual(p['ar']['v_de_1'], 'مسار الدراجات')
+        self.assertEqual(ag.saved, 1)
+
+    def test_no_critic_means_nothing_saved(self):
+        class NoCritic(FakeAgent):
+            def critic(self, *a):
+                return None
+        p = self.pack()
+        ag = NoCritic(p, {'v_de_1': {'en': 'bike lane'}})
+        self.assertEqual(gloss.run(ag, {'code': 'de', 'english': 'German'}, set()), 0)
+        self.assertNotIn('v_de_1', p['gloss'])
+
+    def test_orphan_gloss_removed(self):
+        p = self.pack()
+        p['gloss'] = {'gone': {'en': 'x'}}
+        gloss.run(FakeAgent(p, {}), {'code': 'de', 'english': 'German'}, set())
+        self.assertNotIn('gone', p['gloss'])
+
+
+class ConfigTests(unittest.TestCase):
+    def test_hindi_is_priority_with_higher_cap(self):
+        self.assertEqual(levels.priority_langs()[0], 'hi')
+        self.assertIn('hi', levels.pivot_langs())
+        self.assertGreater(levels.lang_cap('hi')['max_items'], levels.lang_cap('de')['max_items'])
+        self.assertEqual(levels.lang_cap('hi')['tier'], 1)
+
+
+class QualityTests(unittest.TestCase):
+    def test_same_meaning_text(self):
+        self.assertTrue(quality.same_meaning_text('the door', 'door'))
+        self.assertTrue(quality.same_meaning_text('To Run', 'run'))
+        self.assertFalse(quality.same_meaning_text('river bank', 'bank'))
+        self.assertFalse(quality.same_meaning_text('bank', 'river'))
+        self.assertFalse(quality.same_meaning_text('', 'door'))
+
+    def test_dedupe_keeps_first_and_existing(self):
+        out = quality.dedupe({'a': 'Tisch', 'b': 'tisch', 'c': 'Stuhl', 'd': 'Lampe'}, ['lampe'])
+        self.assertEqual(out, {'a': 'Tisch', 'c': 'Stuhl'})
+
+    def test_batch_gate(self):
+        self.assertFalse(quality.too_many_dropped(5, 0))      # tiny batches are not judged
+        self.assertTrue(quality.too_many_dropped(20, 10))     # half dropped: not trusted
+        self.assertFalse(quality.too_many_dropped(20, 16))
+
+    def test_backcheck_drops_wrong_words_only_after_critic(self):
+        class A(FakeAgent):
+            def ask(self, system, prompt, avoid=None):
+                return {'k1': 'door', 'k2': 'river bank'}, 'other/model'
+
+            def critic(self, task, items, drafted_by):
+                assert set(items) == {'k2'}  # only the mismatch is sent to the critic
+                return {'k2'}
+        items = {'k1': {'en': 'door', 'note': '', 'word': 'Tür'}, 'k2': {'en': 'bank', 'note': 'money', 'word': 'Ufer'}}
+        self.assertEqual(quality.backcheck(A({}, {}), 'German', items, 'x/y'), {'k2'})
+
+    def test_backcheck_is_silent_without_a_model(self):
+        class A(FakeAgent):
+            def ask(self, *a, **k):
+                raise RuntimeError('none')
+        self.assertEqual(quality.backcheck(A({}, {}), 'German', {'k': {'en': 'a', 'note': '', 'word': 'b'}}, None), set())
+
+
+class PromoteStatsTests(unittest.TestCase):
+    def _root(self, tmp):
+        import json
+        os.makedirs(os.path.join(tmp, 'packs'))
+        for code, key in (('de', 'v_de_1'), ('ru', 'v_ru_1'), ('pl', 'v_pl_1'), ('sv', 'v_sv_1')):
+            en = 'bike lane' if code != 'sv' else 'rare thing'
+            with open(os.path.join(tmp, 'packs', f'{code}.json'), 'w', encoding='utf-8') as f:
+                json.dump({'items': {f'transport.road.{key}': 'x'}, 'gloss': {f'transport.road.{key}': {'en': en, 'ar': 'مسار'}}}, f)
+        with open(os.path.join(tmp, 'packs', 'en.json'), 'w', encoding='utf-8') as f:
+            json.dump({'items': {'transport.road.car': 'car'}}, f)
+
+    def test_candidates_need_three_languages(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            self._root(tmp)
+            c = promote.candidates(tmp, {'car'}, lambda b: True)
+            self.assertEqual([(b, e) for b, e, _ in c], [('transport.road', 'bike lane')])
+            self.assertIn('ar: مسار', c[0][2])
+            self.assertEqual(promote.candidates(tmp, {'bike lane'}, lambda b: True), [])
+
+    def test_stats_counts_bridges(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            self._root(tmp)
+            n, rows = stats.collect(tmp)
+            de = [r for r in rows if r['code'] == 'de'][0]
+            self.assertEqual((n, de['words'], de['shared'], de['list'], de['bridged']), (1, 1, 0, 1, 1))
+            self.assertIn('| de | 1 |', stats.render(tmp))
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -6,8 +6,8 @@
   ],
   "tiers": {
     "1": {
-      "per_branch": 80,
-      "max_items": 2000,
+      "per_branch": 100,
+      "max_items": 9000,
       "max_level": 6,
       "langs": [
         "en",
@@ -38,8 +38,8 @@
       ]
     },
     "2": {
-      "per_branch": 35,
-      "max_items": 875,
+      "per_branch": 60,
+      "max_items": 5000,
       "max_level": 4,
       "langs": [
         "ms",
@@ -100,9 +100,9 @@
       ]
     },
     "3": {
-      "per_branch": 25,
-      "max_items": 625,
-      "max_level": 2,
+      "per_branch": 30,
+      "max_items": 2500,
+      "max_level": 3,
       "langs": []
     }
   },
@@ -172,7 +172,19 @@
       "life.food_drink",
       "life.family_traits",
       "life.body_health",
-      "study.grammar_links"
+      "study.grammar_links",
+      "life.greetings_manners",
+      "life.feelings",
+      "life.daily_routine",
+      "study.questions_pron",
+      "study.adjectives",
+      "study.verbs_daily",
+      "study.opposites",
+      "life.relationships",
+      "world.directions",
+      "life.shopping",
+      "life.restaurant",
+      "study.calendar"
     ],
     "2": [
       "life.produce",
@@ -183,7 +195,25 @@
       "home.bedroom",
       "home.bathroom",
       "home.appliances",
-      "home.garden_clean"
+      "home.garden_clean",
+      "home.furniture",
+      "home.house_rooms",
+      "life.drinks",
+      "life.dairy_bakery",
+      "life.meat_fish",
+      "life.sweets_snacks",
+      "life.medical",
+      "life.personal_care",
+      "life.personality",
+      "study.adverbs",
+      "study.prepositions",
+      "study.verbs_motion",
+      "study.verbs_mind",
+      "study.quantities",
+      "world.geography",
+      "world.professions",
+      "world.buildings_places",
+      "world.vehicles"
     ],
     "3": [
       "study.school",
@@ -195,5 +225,20 @@
       "world.jobs_sports",
       "world.materials_shop"
     ]
+  },
+  "priority_langs": [
+    "hi"
+  ],
+  "pivot_langs": [
+    "en",
+    "hi",
+    "ar"
+  ],
+  "lang_overrides": {
+    "hi": {
+      "per_branch": 120,
+      "max_items": 10000,
+      "max_level": 6
+    }
   }
 }
