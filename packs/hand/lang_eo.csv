@@ -1,0 +1,1812 @@
+branch,en,eo
+home.furniture,chair,seĝo
+home.furniture,table,tablo
+home.furniture,sofa,sofo
+home.furniture,bed,lito
+home.furniture,wardrobe,vestoŝranko
+home.furniture,bookshelf,librobreto
+home.furniture,desk,skribotablo
+home.furniture,drawer,tirkesto
+home.furniture,stool,tabureto
+home.furniture,armchair,fotelo
+home.furniture,cabinet,kabineto
+home.furniture,shelf,breto
+home.furniture,dining table,manĝotablo
+home.furniture,coffee table,kafotablo
+home.furniture,mirror,spegulo
+home.furniture,carpet,tapiŝo
+home.furniture,curtain,kurteno
+home.furniture,cushion,kuseno
+home.furniture,bench,benko
+home.furniture,cupboard,ŝranko
+home.furniture,crib,bebolito
+home.furniture,hanger,vestoportilo
+home.furniture,shoe rack,ŝuoŝranko
+home.furniture,nightstand,noktotablo
+home.house_rooms,living room,salono
+home.house_rooms,bedroom,dormoĉambro
+home.house_rooms,kitchen,kuirejo
+home.house_rooms,bathroom,banĉambro
+home.house_rooms,toilet,necesejo
+home.house_rooms,hall,halo
+home.house_rooms,balcony,balkono
+home.house_rooms,garage,garaĝo
+home.house_rooms,attic,subtegmento
+home.house_rooms,basement,kelo
+home.house_rooms,roof,tegmento
+home.house_rooms,corridor,koridoro
+home.house_rooms,staircase,ŝtuparo
+home.house_rooms,yard,korto
+home.house_rooms,garden,ĝardeno
+home.house_rooms,guest room,gastoĉambro
+home.house_rooms,study room,studĉambro
+home.house_rooms,storeroom,stokejo
+home.house_rooms,laundry room,lavejo
+home.house_rooms,entrance,enirejo
+home.house_rooms,ceiling,plafono
+home.house_rooms,floor,planko
+home.house_rooms,wall,muro
+home.house_rooms,window sill,fenestrobreto
+home.tools_repair,hammer,martelo
+home.tools_repair,screwdriver,ŝraŭbturnilo
+home.tools_repair,wrench,ŝlosilo
+home.tools_repair,pliers,tenajlo
+home.tools_repair,saw,segilo
+home.tools_repair,drill,borilo
+home.tools_repair,nail,najlo
+home.tools_repair,screw,ŝraŭbo
+home.tools_repair,bolt,riglilo
+home.tools_repair,nut,ŝraŭbonukso
+home.tools_repair,ladder,ŝtupetaro
+home.tools_repair,toolbox,ilarkesto
+home.tools_repair,tape measure,mezurubendo
+home.tools_repair,glue,gluo
+home.tools_repair,paintbrush,penikolo
+home.tools_repair,sandpaper,sablopapero
+home.tools_repair,spirit level,
+home.tools_repair,flashlight,poŝlampo
+home.tools_repair,extension cord,etendkablo
+home.tools_repair,spanner,
+home.tools_repair,chisel,ĉizilo
+home.tools_repair,shovel,ŝovelilo
+home.tools_repair,rope,ŝnuro
+home.tools_repair,repair,riparo
+home.electronics,television,televido
+home.electronics,remote control,teleregilo
+home.electronics,computer,komputilo
+home.electronics,laptop,tekokomputilo
+home.electronics,tablet,tabulkomputilo
+home.electronics,mobile phone,poŝtelefono
+home.electronics,charger,ŝargilo
+home.electronics,battery,baterio
+home.electronics,headset,kaskoaŭdilo
+home.electronics,keyboard,klavaro
+home.electronics,computer mouse,muso
+home.electronics,monitor,ekrano
+home.electronics,printer,presilo
+home.electronics,camera,fotilo
+home.electronics,router,enkursigilo
+home.electronics,cable,kablo
+home.electronics,plug,ŝtopilo
+home.electronics,socket,konektilo
+home.electronics,switch,ŝaltilo
+home.electronics,power bank,porteblabaterio
+home.electronics,speaker,laŭtparolilo
+home.electronics,display,
+home.electronics,flash drive,memorbastoneto
+home.electronics,smart watch,saĝhorloĝo
+home.bedding_laundry,pillow,kuseno
+home.bedding_laundry,blanket,litkovrilo
+home.bedding_laundry,bed sheet,littuko
+home.bedding_laundry,mattress,matraco
+home.bedding_laundry,quilt,vatkovrilo
+home.bedding_laundry,pillowcase,kusenŝelo
+home.bedding_laundry,duvet,litkovrilo
+home.bedding_laundry,detergent,lavpulvoro
+home.bedding_laundry,washing machine,lavmaŝino
+home.bedding_laundry,clothesline,ŝnuro por vestaĵoj
+home.bedding_laundry,clothes peg,vestpinĉilo
+home.bedding_laundry,iron,gladilo
+home.bedding_laundry,ironing board,gladtabulo
+home.bedding_laundry,laundry basket,lavaĵkorbo
+home.bedding_laundry,fabric softener,ŝtofmoligilo
+home.bedding_laundry,stain,makulo
+home.bedding_laundry,dryer,sekigilo
+home.bedding_laundry,folded clothes,falditaj vestoj
+home.bedding_laundry,bed cover,litkovrilo
+home.bedding_laundry,prayer mat,preĝotapiŝeto
+home.cooking_tools,pot,poto
+home.cooking_tools,pan,kaserolo
+home.cooking_tools,frying pan,fritilo
+home.cooking_tools,kettle,bolkruĉo
+home.cooking_tools,ladle,kuleregho
+home.cooking_tools,spatula,spatelo
+home.cooking_tools,whisk,vispilo
+home.cooking_tools,grater,raspilo
+home.cooking_tools,colander,kolandro
+home.cooking_tools,cutting board,tranĉtabulo
+home.cooking_tools,rolling pin,kunpremilo
+home.cooking_tools,measuring cup,mezurtaso
+home.cooking_tools,pressure cooker,prema kaserolo
+home.cooking_tools,teapot,tekruĉo
+home.cooking_tools,tongs,pinĉilo
+home.cooking_tools,peeler,senŝeligilo
+home.cooking_tools,baking tray,bakplato
+home.cooking_tools,lid,kovrilo
+home.cooking_tools,mortar and pestle,mortero
+home.cooking_tools,oven mitt,fornoganto
+home.cooking_tools,blender,miksilo
+home.cooking_tools,strainer,kribrilo
+home.cooking_tools,apron,antaŭtuko
+home.doors_windows,door,pordo
+home.doors_windows,window,fenestro
+home.doors_windows,handle,tenilo
+home.doors_windows,lock,seruro
+home.doors_windows,key,ŝlosilo
+home.doors_windows,doorbell,pordosonorilo
+home.doors_windows,hinge,ĉarniro
+home.doors_windows,gate,elirejo
+home.doors_windows,glass,vitro
+home.doors_windows,curtain rod,kurtenvergo
+home.doors_windows,shutter,fenestroŝutro
+home.doors_windows,doorway,pordejo
+home.doors_windows,frame,kadro
+home.doors_windows,screen door,reta pordo
+home.doors_windows,blinds,jaluzio
+home.doors_windows,peephole,spionilo
+home.doors_windows,latch,riglilo
+home.doors_windows,knock,frapo
+home.decor_light,lamp,lampo
+home.decor_light,light bulb,ampolo
+home.decor_light,chandelier,lustro
+home.decor_light,candle,kandelo
+home.decor_light,vase,vazo
+home.decor_light,picture frame,bildokadro
+home.decor_light,painting,pentrado
+home.decor_light,wallpaper,tapeto
+home.decor_light,clock,horloĝo
+home.decor_light,rug,tapiŝeto
+home.decor_light,flower pot,florpoto
+home.decor_light,night light,noktlampo
+home.decor_light,lantern,lanterno
+home.decor_light,shade,lampŝirmilo
+home.decor_light,ornament,ornamo
+home.decor_light,sunlight,sunlumo
+home.decor_light,shadow,ombro
+home.decor_light,bright,hela
+home.decor_light,dim,malhela
+life.drinks,water,akvo
+life.drinks,juice,suko
+life.drinks,tea,teo
+life.drinks,coffee,kafo
+life.drinks,milk,lakto
+life.drinks,lemonade,limonado
+life.drinks,orange juice,oranĝosuko
+life.drinks,apple juice,pomosuko
+life.drinks,mineral water,mineralakvo
+life.drinks,sparkling water,sodakvo
+life.drinks,soda,sodakvo
+life.drinks,smoothie,frukta miksaĵo
+life.drinks,milkshake,laktoskuo
+life.drinks,green tea,verda teo
+life.drinks,mint tea,mentteo
+life.drinks,hot chocolate,varma ĉokolado
+life.drinks,buttermilk,buterlakto
+life.drinks,yogurt drink,jogurta trinkaĵo
+life.drinks,coconut water,kokosakvo
+life.drinks,pomegranate juice,granatsuko
+life.drinks,carrot juice,karotsuko
+life.drinks,ice,glacio
+life.drinks,cold drink,malvarma trinkaĵo
+life.drinks,hot drink,varma trinkaĵo
+life.drinks,thirsty,soifa
+life.dairy_bakery,bread,pano
+life.dairy_bakery,butter,butero
+life.dairy_bakery,cheese,fromaĝo
+life.dairy_bakery,yogurt,jogurto
+life.dairy_bakery,cream,kremo
+life.dairy_bakery,cake,kuko
+life.dairy_bakery,biscuit,biskvito
+life.dairy_bakery,toast,rostpano
+life.dairy_bakery,bun,bulko
+life.dairy_bakery,croissant,kruasano
+life.dairy_bakery,flour,faruno
+life.dairy_bakery,dough,pasto
+life.dairy_bakery,bakery,bakejo
+life.dairy_bakery,pie,torto
+life.dairy_bakery,muffin,mufino
+life.dairy_bakery,baguette,bagedo
+life.dairy_bakery,flatbread,plata pano
+life.dairy_bakery,fresh cheese,freŝa fromaĝo
+life.dairy_bakery,ghee,ghio
+life.dairy_bakery,cream cheese,kremfromaĝo
+life.dairy_bakery,sliced bread,tranĉita pano
+life.dairy_bakery,whole wheat bread,plengrajna pano
+life.dairy_bakery,egg,ovo
+life.dairy_bakery,baked,bakita
+life.meat_fish,chicken,kokido
+life.meat_fish,beef,bovaĵo
+life.meat_fish,lamb,ŝafidaĵo
+life.meat_fish,mutton,ŝafaĵo
+life.meat_fish,fish,fiŝo
+life.meat_fish,shrimp,salikoko
+life.meat_fish,tuna,tunuso
+life.meat_fish,salmon,salmo
+life.meat_fish,minced meat,hakita viando
+life.meat_fish,meatball,viandbulo
+life.meat_fish,kebab,kebabo
+life.meat_fish,grilled chicken,rostita kokido
+life.meat_fish,roast,rostaĵo
+life.meat_fish,steak,bifsteko
+life.meat_fish,liver,hepato
+life.meat_fish,turkey,meleagro
+life.meat_fish,sardine,sardino
+life.meat_fish,crab,kankro
+life.meat_fish,fish fillet,fiŝfileo
+life.meat_fish,bone broth,osta buljono
+life.meat_fish,halal meat,halala viando
+life.meat_fish,fresh fish,freŝa fiŝo
+life.meat_fish,frozen meat,frostita viando
+life.meat_fish,butcher,buĉisto
+life.sweets_snacks,chocolate,ĉokolado
+life.sweets_snacks,candy,bombono
+life.sweets_snacks,ice cream,glaciaĵo
+life.sweets_snacks,cookie,kuketo
+life.sweets_snacks,chips,terpomaj ĉipsoj
+life.sweets_snacks,popcorn,pufmaizo
+life.sweets_snacks,nuts,nuksoj
+life.sweets_snacks,almond,migdalo
+life.sweets_snacks,peanut,arakido
+life.sweets_snacks,cashew,anakardio
+life.sweets_snacks,raisin,sekigita vinbero
+life.sweets_snacks,dates,daktiloj
+life.sweets_snacks,honey,mielo
+life.sweets_snacks,jam,konfitaĵo
+life.sweets_snacks,pudding,pudingo
+life.sweets_snacks,sweet,dolĉaĵo
+life.sweets_snacks,baklava,baklavo
+life.sweets_snacks,donut,benjeto
+life.sweets_snacks,dried fruit,seka frukto
+life.sweets_snacks,granola,granolo
+life.sweets_snacks,pancake,krespo
+life.sweets_snacks,snack,manĝeto
+life.sweets_snacks,sugar,sukero
+life.sweets_snacks,sweetness,dolĉeco
+life.sweets_snacks,dessert,deserto
+life.cooking_methods,boil,boli
+life.cooking_methods,fry,fari
+life.cooking_methods,bake,baki
+life.cooking_methods,grill,rosti
+life.cooking_methods,steam,vaporkuiri
+life.cooking_methods,roast,rosti
+life.cooking_methods,stir,movi
+life.cooking_methods,chop,haki
+life.cooking_methods,slice,tranĉi
+life.cooking_methods,peel,senŝeligi
+life.cooking_methods,mix,miksi
+life.cooking_methods,knead,knedi
+life.cooking_methods,pour,verŝi
+life.cooking_methods,season,sezono
+life.cooking_methods,wash vegetables,lavi legomojn
+life.cooking_methods,cook,kuiristo
+life.cooking_methods,heat,hejti
+life.cooking_methods,cool down,malvarmigi
+life.cooking_methods,taste,gustado
+life.cooking_methods,serve,servi
+life.cooking_methods,stew,stufi
+life.cooking_methods,sprinkle,ŝpruci
+life.cooking_methods,cut into cubes,tranĉi kubete
+life.cooking_methods,cooked,kuirita
+life.restaurant,restaurant,restoracio
+life.restaurant,menu,menuo
+life.restaurant,waiter,kelnero
+life.restaurant,bill,fakturo
+life.restaurant,table for two,tablo por du
+life.restaurant,order,mendo
+life.restaurant,breakfast,matenmanĝo
+life.restaurant,lunch,tagmanĝo
+life.restaurant,dinner,vespermanĝo
+life.restaurant,starter,antaŭmanĝo
+life.restaurant,main course,ĉefmanĝo
+life.restaurant,tip,trinkmono
+life.restaurant,napkin,buŝtuko
+life.restaurant,plate,telero
+life.restaurant,fork,forko
+life.restaurant,spoon,kulero
+life.restaurant,knife,tranĉilo
+life.restaurant,cup,taso
+life.restaurant,bowl,bovlo
+life.restaurant,reservation,rezervo
+life.restaurant,delicious,bongusta
+life.restaurant,hungry,malsata
+life.restaurant,full,sata
+life.restaurant,takeaway,elportebla manĝo
+life.restaurant,chef,kuiristo
+life.personal_care,soap,sapo
+life.personal_care,shampoo,ŝampuo
+life.personal_care,toothbrush,dentobroso
+life.personal_care,toothpaste,dentopasto
+life.personal_care,towel,mantuko
+life.personal_care,comb,kombilo
+life.personal_care,razor,razilo
+life.personal_care,perfume,parfumo
+life.personal_care,lotion,losiono
+life.personal_care,sunscreen,sunkremo
+life.personal_care,nail clipper,ungotondilo
+life.personal_care,tissue,papera naztuko
+life.personal_care,deodorant,dezodorilo
+life.personal_care,hair oil,hara oleo
+life.personal_care,cotton,kotono
+life.personal_care,mouthwash,buŝlavaĵo
+life.personal_care,miswak,
+life.personal_care,face wash,vizaĝlavilo
+life.personal_care,hand wash,mansapo
+life.personal_care,bath,bano
+life.personal_care,haircut,harotondo
+life.personal_care,beard,barbo
+life.personal_care,clean hands,puraj manoj
+life.personal_care,hygiene,higieno
+life.personal_care,mirror,
+life.medical,medicine,medicino
+life.medical,tablet,pilolo
+life.medical,syrup,siropo
+life.medical,injection,injekto
+life.medical,bandage,bandaĝo
+life.medical,thermometer,termometro
+life.medical,fever,febro
+life.medical,cough,tuso
+life.medical,cold,malvarmumo
+life.medical,headache,kapdoloro
+life.medical,stomachache,stomakdoloro
+life.medical,toothache,dentodoloro
+life.medical,pain,doloro
+life.medical,wound,vundo
+life.medical,first aid,unua helpo
+life.medical,ambulance,ambulanco
+life.medical,pharmacy,apoteko
+life.medical,nurse,flegisto
+life.medical,dentist,dentisto
+life.medical,patient,paciento
+life.medical,prescription,recepto
+life.medical,surgery,kirurgio
+life.medical,recovery,resaniĝo
+life.medical,healthy,sana
+life.personality,kind,afabla
+life.personality,honest,honesta
+life.personality,brave,kuraĝa
+life.personality,patient,
+life.personality,polite,ĝentila
+life.personality,generous,malavara
+life.personality,funny,amuza
+life.personality,smart,lerta
+life.personality,shy,timema
+life.personality,lazy,maldiligenta
+life.personality,hardworking,diligenta
+life.personality,calm,trankvila
+life.personality,curious,scivola
+life.personality,careful,singarda
+life.personality,creative,kreiva
+life.personality,modest,modesta
+life.personality,trustworthy,fidinda
+life.personality,friendly,amika
+life.personality,determined,decidema
+life.personality,grateful,danka
+life.personality,stubborn,obstina
+life.personality,responsible,respondeca
+life.personality,selfish,egoisma
+life.personality,cheerful,gaja
+life.relationships,friend,amiko
+life.relationships,neighbor,najbaro
+life.relationships,colleague,kolego
+life.relationships,classmate,samklasano
+life.relationships,teacher,instruisto
+life.relationships,guest,gasto
+life.relationships,host,gastiganto
+life.relationships,relative,parenco
+life.relationships,cousin,kuzo
+life.relationships,uncle,onklo
+life.relationships,aunt,onklino
+life.relationships,grandfather,avo
+life.relationships,grandmother,avino
+life.relationships,nephew,nevo
+life.relationships,niece,nevino
+life.relationships,twin,ĝemelo
+life.relationships,husband,edzo
+life.relationships,wife,edzino
+life.relationships,in-laws,bonparencoj
+life.relationships,stranger,fremdulo
+life.relationships,community,komunumo
+life.relationships,trust,fido
+life.relationships,help,helpo
+life.relationships,visit,vizito
+life.relationships,promise,promeso
+life.shopping,shop,butiko
+life.shopping,market,foirejo
+life.shopping,supermarket,superbazaro
+life.shopping,price,prezo
+life.shopping,discount,rabato
+life.shopping,cash,kontanta mono
+life.shopping,credit card,kreditkarto
+life.shopping,receipt,kvitanco
+life.shopping,basket,korbo
+life.shopping,shopping cart,aĉetĉaro
+life.shopping,cashier,kasisto
+life.shopping,customer,kliento
+life.shopping,seller,vendisto
+life.shopping,buy,aĉeti
+life.shopping,sell,vendi
+life.shopping,pay,pagi
+life.shopping,change,restmono
+life.shopping,expensive,multekosta
+life.shopping,cheap,malmultekosta
+life.shopping,size,grandeco
+life.shopping,fit,forma
+life.shopping,bag,sako
+life.shopping,shopping list,aĉetlisto
+life.shopping,open,malfermita
+life.shopping,closed,fermita
+life.hobbies,reading,legado
+life.hobbies,drawing,desegnado
+life.hobbies,painting,
+life.hobbies,photography,fotarto
+life.hobbies,gardening,ĝardenado
+life.hobbies,cooking,kuirado
+life.hobbies,fishing,fiŝkaptado
+life.hobbies,hiking,migrado
+life.hobbies,cycling,biciklado
+life.hobbies,swimming,naĝado
+life.hobbies,chess,ŝako
+life.hobbies,puzzle,enigmo
+life.hobbies,collecting,kolektado
+life.hobbies,knitting,trikado
+life.hobbies,sewing,kudrado
+life.hobbies,writing,skribado
+life.hobbies,calligraphy,kaligrafio
+life.hobbies,travel,vojaĝado
+life.hobbies,camping,kampado
+life.hobbies,football,futbalo
+life.hobbies,cricket,kriketo
+life.hobbies,badminton,badmintono
+life.hobbies,volunteering,volontulado
+life.hobbies,learning,lernado
+life.kids_play,toy,ludilo
+life.kids_play,ball,pilko
+life.kids_play,doll,pupo
+life.kids_play,puzzle piece,pecoj de puzlo
+life.kids_play,building blocks,konstrukubetoj
+life.kids_play,slide,glitejo
+life.kids_play,swing,balancilo
+life.kids_play,playground,ludejo
+life.kids_play,kite,kajto
+life.kids_play,balloon,balono
+life.kids_play,crayon,krajono
+life.kids_play,coloring book,kolorlibro
+life.kids_play,story,rakonto
+life.kids_play,hide and seek,kaŝludo
+life.kids_play,jump rope,salta ŝnuro
+life.kids_play,marbles,vitraj bilkoj
+life.kids_play,toy car,ludaŭto
+life.kids_play,sandbox,sablokesto
+life.kids_play,bicycle,biciklo
+life.kids_play,play,ludi
+life.kids_play,laugh,ridi
+life.kids_play,race,vetkuro
+life.kids_play,game,ludo
+life.kids_play,team,teamo
+life.appearance,tall,alta
+life.appearance,short,malalta
+life.appearance,thin,maldika
+life.appearance,strong,forta
+life.appearance,young,juna
+life.appearance,old,maljuna
+life.appearance,beautiful,bela
+life.appearance,handsome,bonaspekta
+life.appearance,neat,ordema
+life.appearance,black hair,nigraj haroj
+life.appearance,long hair,longaj haroj
+life.appearance,curly hair,bukla hararo
+life.appearance,brown eyes,brunaj okuloj
+life.appearance,smile,rideto
+life.appearance,glasses,okulvitroj
+life.appearance,hat,ĉapelo
+life.appearance,scarf,koltuko
+life.appearance,clean clothes,puraj vestoj
+life.appearance,pale,pala
+life.appearance,tanned,sunbrunigita
+life.appearance,wrinkle,sulko
+life.appearance,face,vizaĝo
+life.appearance,height,alteco
+life.appearance,weight,pezo
+life.senses,sight,vidado
+life.senses,hearing,aŭdado
+life.senses,smell,flarado
+life.senses,taste,
+life.senses,touch,tuŝado
+life.senses,see,vidi
+life.senses,hear,aŭdi
+life.senses,feel,senti
+life.senses,loud noise,laŭta bruo
+life.senses,silence,silento
+life.senses,sweet taste,dolĉa gusto
+life.senses,bitter,maldolĉa
+life.senses,salty,sala
+life.senses,sour taste,acida gusto
+life.senses,soft,mola
+life.senses,rough,malglata
+life.senses,smooth,glata
+life.senses,hot,varma
+life.senses,cold,malvarma
+life.senses,fragrant,bonodora
+life.senses,bright light,hela lumo
+life.senses,sound,sono
+life.senses,color,koloro
+life.senses,blurry,malklara
+study.subjects,mathematics,matematiko
+study.subjects,science,scienco
+study.subjects,physics,fiziko
+study.subjects,chemistry,kemio
+study.subjects,biology,biologio
+study.subjects,history,historio
+study.subjects,geography,geografio
+study.subjects,language,lingvo
+study.subjects,literature,literaturo
+study.subjects,grammar,gramatiko
+study.subjects,art,arto
+study.subjects,physical education,sporto
+study.subjects,computer science,informadiko
+study.subjects,economics,ekonomiko
+study.subjects,philosophy,filozofio
+study.subjects,psychology,psikologio
+study.subjects,medicine,
+study.subjects,engineering,inĝenierarto
+study.subjects,law,juro
+study.subjects,astronomy,astronomio
+study.subjects,handwriting,mansskribo
+study.subjects,reading,
+study.subjects,spelling,literumado
+study.subjects,subject,fako
+study.math,number,numero
+study.math,addition,adicio
+study.math,subtraction,subtraho
+study.math,multiplication,multipliko
+study.math,division,divido
+study.math,fraction,frakcio
+study.math,decimal,dekuma
+study.math,percentage,procento
+study.math,equation,ekvacio
+study.math,angle,angulo
+study.math,triangle,triangulo
+study.math,square,kvadrato
+study.math,circle,cirklo
+study.math,rectangle,ortangulo
+study.math,line,linio
+study.math,area,areo
+study.math,perimeter,perimetro
+study.math,volume,volumeno
+study.math,average,averaĝo
+study.math,zero,nulo
+study.math,even number,para nombro
+study.math,odd number,nepara nombro
+study.math,total,sumo
+study.math,calculate,kalkuli
+study.science_lab,experiment,eksperimento
+study.science_lab,microscope,mikroskopo
+study.science_lab,test tube,provtubo
+study.science_lab,beaker,bekero
+study.science_lab,magnet,magneto
+study.science_lab,atom,atomo
+study.science_lab,molecule,molekulo
+study.science_lab,energy,energio
+study.science_lab,force,forto
+study.science_lab,gravity,gravito
+study.science_lab,electricity,elektro
+study.science_lab,circuit,cirkvito
+study.science_lab,temperature,temperaturo
+study.science_lab,measurement,mezurado
+study.science_lab,scale,pesilo
+study.science_lab,result,rezulto
+study.science_lab,hypothesis,hipotezo
+study.science_lab,observation,observo
+study.science_lab,liquid,likvaĵo
+study.science_lab,solid,solidaĵo
+study.science_lab,gas,gaso
+study.science_lab,oxygen,oksigeno
+study.science_lab,cell,ĉelo
+study.science_lab,laboratory,laboratorio
+study.computing,program,programo
+study.computing,software,programaro
+study.computing,hardware,aparataro
+study.computing,file,dosiero
+study.computing,folder,dosierujo
+study.computing,password,pasvorto
+study.computing,internet,interreto
+study.computing,website,retejo
+study.computing,email,retpoŝto
+study.computing,download,elŝuti
+study.computing,upload,alŝuti
+study.computing,search,serĉo
+study.computing,click,alklaki
+study.computing,data,datumoj
+study.computing,code,kodo
+study.computing,application,aplikaĵo
+study.computing,network,reto
+study.computing,virus,viruso
+study.computing,backup,rezerva kopio
+study.computing,update,ĝisdatigo
+study.computing,account,konto
+study.computing,link,ligilo
+study.computing,save,konservi
+study.computing,delete,forigi
+study.phone_comm,phone call,telefonvoko
+study.phone_comm,message,mesaĝo
+study.phone_comm,text message,tekstmesaĝo
+study.phone_comm,contact,kontakto
+study.phone_comm,phone number,telefonnumero
+study.phone_comm,signal,signalo
+study.phone_comm,voicemail,voĉmesaĝo
+study.phone_comm,video call,videovoko
+study.phone_comm,ring,sonori
+study.phone_comm,answer the phone,respondi la telefonon
+study.phone_comm,hang up,fini la vokon
+study.phone_comm,busy line,okupita linio
+study.phone_comm,wrong number,malĝusta numero
+study.phone_comm,speak slowly,parolu malrapide
+study.phone_comm,repeat please,bonvolu ripeti
+study.phone_comm,call back,revoki
+study.phone_comm,leave a message,lasi mesaĝon
+study.phone_comm,send,sendi
+study.phone_comm,receive,ricevi
+study.phone_comm,attachment,kunsendaĵo
+study.phone_comm,reply,respondo
+study.phone_comm,forward,plusendi
+study.phone_comm,notification,sciigo
+study.phone_comm,online,enreta
+study.adverbs,always,ĉiam
+study.adverbs,never,neniam
+study.adverbs,sometimes,foje
+study.adverbs,often,ofte
+study.adverbs,usually,kutime
+study.adverbs,rarely,malofte
+study.adverbs,now,nun
+study.adverbs,soon,baldaŭ
+study.adverbs,already,jam
+study.adverbs,yet,ankoraŭ
+study.adverbs,again,denove
+study.adverbs,together,kune
+study.adverbs,quickly,rapide
+study.adverbs,slowly,malrapide
+study.adverbs,carefully,zorge
+study.adverbs,well,puto
+study.adverbs,very,tre
+study.adverbs,too,ankaŭ
+study.adverbs,almost,preskaŭ
+study.adverbs,only,nur
+study.adverbs,here,ĉi tie
+study.adverbs,there,tie
+study.adverbs,everywhere,ĉie
+study.adverbs,today,hodiaŭ
+study.adverbs,tomorrow,morgaŭ
+study.adverbs,yesterday,hieraŭ
+study.prepositions,in,en
+study.prepositions,on,sur
+study.prepositions,under,sub
+study.prepositions,above,super
+study.prepositions,between,inter
+study.prepositions,behind,malantaŭ
+study.prepositions,in front of,antaŭ
+study.prepositions,next to,apud
+study.prepositions,near,proksime
+study.prepositions,inside,interne
+study.prepositions,outside,ekstere
+study.prepositions,with,kun
+study.prepositions,without,sen
+study.prepositions,from,de
+study.prepositions,to,al
+study.prepositions,for,por
+study.prepositions,about,pri
+study.prepositions,before,antaŭ
+study.prepositions,after,post
+study.prepositions,during,dum
+study.prepositions,until,ĝis
+study.prepositions,across,trans
+study.prepositions,through,tra
+study.prepositions,towards,direkte al
+study.prepositions,around,ĉirkaŭ
+study.verbs_motion,go,iri
+study.verbs_motion,come,veni
+study.verbs_motion,walk,promeni
+study.verbs_motion,run,kuri
+study.verbs_motion,jump,salti
+study.verbs_motion,climb,grimpi
+study.verbs_motion,enter,eniri
+study.verbs_motion,leave,foriri
+study.verbs_motion,arrive,alveni
+study.verbs_motion,return,reveni
+study.verbs_motion,turn,turni
+study.verbs_motion,stop,halti
+study.verbs_motion,follow,sekvi
+study.verbs_motion,go across,transiri
+study.verbs_motion,fall,fali
+study.verbs_motion,rise,leviĝi
+study.verbs_motion,move,movi
+study.verbs_motion,travel,vojaĝi
+study.verbs_motion,fly,flugi
+study.verbs_motion,swim,naĝi
+study.verbs_motion,ride,rajdi
+study.verbs_motion,drive,stiri
+study.verbs_motion,carry,porti
+study.verbs_motion,push,puŝi
+study.verbs_motion,pull,tiri
+study.verbs_mind,think,pensi
+study.verbs_mind,know,scii
+study.verbs_mind,understand,kompreni
+study.verbs_mind,remember,memori
+study.verbs_mind,forget,forgesi
+study.verbs_mind,believe,kredi
+study.verbs_mind,decide,decidi
+study.verbs_mind,imagine,imagi
+study.verbs_mind,learn,lerni
+study.verbs_mind,wonder,miri
+study.verbs_mind,guess,diveni
+study.verbs_mind,doubt,dubi
+study.verbs_mind,hope,esperi
+study.verbs_mind,want,voli
+study.verbs_mind,need,bezoni
+study.verbs_mind,like,ŝati
+study.verbs_mind,prefer,preferi
+study.verbs_mind,choose,elekti
+study.verbs_mind,agree,konsenti
+study.verbs_mind,disagree,malkonsenti
+study.verbs_mind,focus,koncentriĝi
+study.verbs_mind,notice,rimarki
+study.verbs_mind,realize,ekkompreni
+study.verbs_mind,consider,konsideri
+study.business,company,firmao
+study.business,manager,administranto
+study.business,employee,dungito
+study.business,salary,salajro
+study.business,contract,kontrakto
+study.business,customer service,klientservo
+study.business,profit,profito
+study.business,price list,prezlisto
+study.business,invoice,fakturo
+study.business,meeting room,kunvenoĉambro
+study.business,project,projekto
+study.business,deadline,limdato
+study.business,budget,buĝeto
+study.business,client,kliento
+study.business,partner,partnero
+study.business,market,
+study.business,product,produkto
+study.business,service,servo
+study.business,report,raporto
+study.business,goal,celo
+study.business,team leader,teamestro
+study.business,interview,intervjuo
+study.business,resume,vivresumo
+study.business,trade,komerco
+study.documents,document,dokumento
+study.documents,form,formularo
+study.documents,signature,subskribo
+study.documents,passport,pasporto
+study.documents,identity card,identiga karto
+study.documents,certificate,atesto
+study.documents,letter,letero
+study.documents,envelope,koverto
+study.documents,stamp,poŝtmarko
+study.documents,copy,kopio
+study.documents,original,originalo
+study.documents,application form,petformularo
+study.documents,address,adreso
+study.documents,year of birth,naskiĝjaro
+study.documents,name,nomo
+study.documents,page,paĝo
+study.documents,folder,
+study.documents,paper,papero
+study.documents,pen,plumo
+study.documents,print,presi
+study.documents,scan,skani
+study.documents,fill in,plenigi
+study.documents,sign,subskribi
+study.documents,file,
+study.media_news,news,novaĵoj
+study.media_news,newspaper,gazeto
+study.media_news,magazine,revuo
+study.media_news,radio,radio
+study.media_news,television channel,televida kanalo
+study.media_news,headline,titolo
+study.media_news,article,artikolo
+study.media_news,report,
+study.media_news,journalist,ĵurnalisto
+study.media_news,interview,
+study.media_news,documentary,dokumenta filmo
+study.media_news,weather forecast,veterprognozo
+study.media_news,advertisement,reklamo
+study.media_news,source,fonto
+study.media_news,fact,fakto
+study.media_news,opinion,opinio
+study.media_news,channel,kanalo
+study.media_news,podcast,podkasto
+study.media_news,video,video
+study.media_news,photo,foto
+study.media_news,subscribe,aboni
+study.media_news,publish,publikigi
+study.media_news,read the news,legi la novaĵojn
+study.media_news,watch,spekti
+study.media_news,broadcast,elsendo
+study.language_learning,word,vorto
+study.language_learning,sentence,frazo
+study.language_learning,letter,litero
+study.language_learning,alphabet,alfabeto
+study.language_learning,pronunciation,prononco
+study.language_learning,meaning,signifo
+study.language_learning,translation,traduko
+study.language_learning,dictionary,vortaro
+study.language_learning,vocabulary,vortostoko
+study.language_learning,conversation,konversacio
+study.language_learning,question,demando
+study.language_learning,answer,respondo
+study.language_learning,example,ekzemplo
+study.language_learning,mistake,eraro
+study.language_learning,correct,ĝusta
+study.language_learning,practice,ekzerco
+study.language_learning,lesson,leciono
+study.language_learning,accent,akĉento
+study.language_learning,native speaker,denaska parolanto
+study.language_learning,fluent,flua
+study.language_learning,beginner,komencanto
+study.language_learning,advanced,altnivela
+study.language_learning,memorize,parkeri
+study.language_learning,review,revizii
+study.exams_study,exam,ekzameno
+study.exams_study,test,testo
+study.exams_study,grade,noto
+study.exams_study,pass,sukcesi
+study.exams_study,fail,malsukcesi
+study.exams_study,homework,hejmtasko
+study.exams_study,notebook,kajero
+study.exams_study,textbook,lernolibro
+study.exams_study,timetable,horaro
+study.exams_study,schedule,programo
+study.exams_study,revision,ripetado
+study.exams_study,score,poentaro
+study.exams_study,diploma,diplomo
+study.exams_study,degree,universitata grado
+study.exams_study,scholarship,stipendio
+study.exams_study,semester,semestro
+study.exams_study,lecture,prelego
+study.exams_study,library,biblioteko
+study.exams_study,student,studento
+study.exams_study,university,universitato
+study.exams_study,school,lernejo
+study.exams_study,research,esplorado
+study.exams_study,knowledge,scio
+study.exams_study,concentrate,koncentri
+study.quantities,a lot,multe
+study.quantities,a little,iomete
+study.quantities,many,multaj
+study.quantities,few,malmultaj
+study.quantities,some,kelkaj
+study.quantities,all,ĉiuj
+study.quantities,none,neniu
+study.quantities,half,duono
+study.quantities,quarter,kvarono
+study.quantities,double,duobla
+study.quantities,pair,paro
+study.quantities,dozen,dekduo
+study.quantities,hundred,cent
+study.quantities,thousand,mil
+study.quantities,million,miliono
+study.quantities,kilogram,kilogramo
+study.quantities,gram,gramo
+study.quantities,liter,litro
+study.quantities,meter,metro
+study.quantities,kilometer,kilometro
+study.quantities,centimeter,centimetro
+study.quantities,piece,peco
+study.quantities,bunch,fasko
+study.quantities,enough,sufiĉe
+study.quantities,more,pli
+study.quantities,less,malpli
+study.calendar,day,tago
+study.calendar,week,semajno
+study.calendar,month,monato
+study.calendar,year,jaro
+study.calendar,Monday,lundo
+study.calendar,Tuesday,mardo
+study.calendar,Wednesday,merkredo
+study.calendar,Thursday,ĵaŭdo
+study.calendar,Friday,vendredo
+study.calendar,Saturday,sabato
+study.calendar,Sunday,dimanĉo
+study.calendar,weekend,semajnfino
+study.calendar,January,januaro
+study.calendar,February,februaro
+study.calendar,March,marto
+study.calendar,April,aprilo
+study.calendar,May,majo
+study.calendar,June,junio
+study.calendar,July,julio
+study.calendar,August,aŭgusto
+study.calendar,September,septembro
+study.calendar,October,oktobro
+study.calendar,November,novembro
+study.calendar,December,decembro
+study.calendar,season,
+study.calendar,spring,printempo
+study.calendar,summer,somero
+study.calendar,autumn,aŭtuno
+study.calendar,winter,vintro
+study.calendar,hour,horo
+study.calendar,minute,minuto
+study.calendar,second,sekundo
+study.calendar,noon,tagmezo
+study.calendar,midnight,noktomezo
+study.calendar,calendar,kalendaro
+study.calendar,day of the month,dato
+study.calendar,holiday,ferio
+study.calendar,Ramadan,Ramadano
+study.calendar,Eid,Eido
+world.geography,mountain,monto
+world.geography,hill,kolo
+world.geography,valley,valo
+world.geography,river,rivero
+world.geography,lake,lago
+world.geography,sea,maro
+world.geography,ocean,oceano
+world.geography,island,insulo
+world.geography,desert,dezerto
+world.geography,forest,arbaro
+world.geography,plain,ebenaĵo
+world.geography,plateau,altebenaĵo
+world.geography,coast,marbordo
+world.geography,beach,plaĝo
+world.geography,waterfall,akvofalo
+world.geography,volcano,vulkano
+world.geography,cave,kaverno
+world.geography,map,mapo
+world.geography,continent,kontinento
+world.geography,north,nordo
+world.geography,south,sudo
+world.geography,east,oriento
+world.geography,west,okcidento
+world.geography,globe,globo
+world.water_sea,wave,ondo
+world.water_sea,tide,tajdo
+world.water_sea,salt water,sala akvo
+world.water_sea,fresh water,dolĉa akvo
+world.water_sea,spring,fonto
+world.water_sea,well,
+world.water_sea,pond,lageto
+world.water_sea,stream,rivereto
+world.water_sea,rain,pluvo
+world.water_sea,flood,inundo
+world.water_sea,dam,digo
+world.water_sea,bay,golfo
+world.water_sea,harbor,haveno
+world.water_sea,boat,boato
+world.water_sea,ship,ŝipo
+world.water_sea,sail,velo
+world.water_sea,anchor,ankro
+world.water_sea,lighthouse,lumturo
+world.water_sea,shell,konko
+world.water_sea,coral,koralo
+world.water_sea,sand,sablo
+world.water_sea,deep,profunda
+world.water_sea,shallow,malprofunda
+world.water_sea,drop,guto
+world.countries,country,lando
+world.countries,capital,ĉefurbo
+world.countries,flag,flago
+world.countries,border,landlimo
+world.countries,citizen,civitano
+world.countries,nationality,ŝtatanceco
+world.countries,Saudi Arabia,Sauda Arabio
+world.countries,Egypt,Egiptio
+world.countries,Jordan,Jordanio
+world.countries,Syria,Sirio
+world.countries,Iraq,Irako
+world.countries,Turkey,Turkio
+world.countries,Iran,Irano
+world.countries,India,Barato
+world.countries,Pakistan,Pakistano
+world.countries,Bangladesh,Bangladeŝo
+world.countries,China,Ĉinio
+world.countries,Japan,Japanio
+world.countries,Indonesia,Indonezio
+world.countries,Malaysia,Malajzio
+world.countries,Russia,Rusio
+world.countries,Germany,Germanio
+world.countries,France,Francio
+world.countries,Spain,Hispanio
+world.countries,Italy,Italio
+world.countries,United Kingdom,Unuiĝinta Reĝlando
+world.countries,United States,Usono
+world.countries,Canada,Kanado
+world.countries,Brazil,Brazilo
+world.countries,Nigeria,Niĝerio
+world.countries,Morocco,Maroko
+world.countries,Australia,Aŭstralio
+world.plants_trees,tree,arbo
+world.plants_trees,flower,floro
+world.plants_trees,rose,rozo
+world.plants_trees,grass,herbo
+world.plants_trees,leaf,folio
+world.plants_trees,branch,branĉo
+world.plants_trees,root,radiko
+world.plants_trees,seed,semo
+world.plants_trees,trunk,trunko
+world.plants_trees,bush,arbusto
+world.plants_trees,palm tree,palmo
+world.plants_trees,olive tree,olivarbo
+world.plants_trees,oak,kverko
+world.plants_trees,pine,pino
+world.plants_trees,bamboo,bambuo
+world.plants_trees,cactus,kakto
+world.plants_trees,moss,musko
+world.plants_trees,petal,petalo
+world.plants_trees,fruit tree,fruktarbo
+world.plants_trees,mango tree,mangarbo
+world.plants_trees,banana tree,bananarbo
+world.plants_trees,bloom,flori
+world.plants_trees,grow,kreski
+world.plants_trees,plant,planti
+world.farm,farm,bieno
+world.farm,farmer,farmisto
+world.farm,field,kampo
+world.farm,crop,kultivaĵo
+world.farm,harvest,rikolto
+world.farm,plow,plugilo
+world.farm,tractor,traktoro
+world.farm,barn,garbejo
+world.farm,irrigation,irigacio
+world.farm,wheat,tritiko
+world.farm,rice,rizo
+world.farm,corn,maizo
+world.farm,barley,hordeo
+world.farm,orchard,fruktĝardeno
+world.farm,greenhouse,forcejo
+world.farm,fertilizer,sterko
+world.farm,soil,grundo
+world.farm,scarecrow,birdotimigilo
+world.farm,well water,putakvo
+world.farm,hay,fojno
+world.farm,sheep,ŝafo
+world.farm,cow,bovino
+world.farm,goat,kapro
+world.farm,chicken,
+world.space,sun,suno
+world.space,moon,luno
+world.space,star,stelo
+world.space,planet,planedo
+world.space,earth,tero
+world.space,Mars,Marso
+world.space,Jupiter,Jupitero
+world.space,Saturn,Saturno
+world.space,galaxy,galaksio
+world.space,sky,ĉielo
+world.space,cloud,nubo
+world.space,comet,kometo
+world.space,rocket,raketo
+world.space,astronaut,astronaŭto
+world.space,telescope,teleskopo
+world.space,orbit,orbito
+world.space,eclipse,eklipso
+world.space,universe,universo
+world.space,satellite,satelito
+world.space,space,kosmo
+world.space,light year,lumjaro
+world.space,crescent moon,lunarko
+world.space,full moon,plenluno
+world.space,night sky,nokta ĉielo
+world.environment,nature,naturo
+world.environment,environment,medio
+world.environment,pollution,poluado
+world.environment,recycling,reciklado
+world.environment,waste,rubaĵo
+world.environment,climate,klimato
+world.environment,energy saving,energiŝparo
+world.environment,solar energy,sunenergio
+world.environment,wind energy,ventenergio
+world.environment,clean air,pura aero
+world.environment,drought,sekeco
+world.environment,earthquake,sismo
+world.environment,storm,ŝtormo
+world.environment,protect,protekti
+world.environment,save water,ŝpari akvon
+world.environment,plastic,plasto
+world.environment,trash can,rubujo
+world.environment,reuse,reuzi
+world.environment,green,verda
+world.environment,wildlife,sovaĝa vivo
+world.environment,natural resources,naturaj rimedoj
+world.environment,planet earth,planedo Tero
+world.environment,temperature rise,temperaturaltiĝo
+world.environment,garbage,rubo
+world.buildings_places,house,domo
+world.buildings_places,apartment,apartamento
+world.buildings_places,building,konstruaĵo
+world.buildings_places,school,
+world.buildings_places,hospital,hospitalo
+world.buildings_places,mosque,moskeo
+world.buildings_places,library,
+world.buildings_places,bank,banko
+world.buildings_places,post office,poŝtoficejo
+world.buildings_places,police station,policejo
+world.buildings_places,fire station,fajrobrigadejo
+world.buildings_places,market place,merkato
+world.buildings_places,park,parko
+world.buildings_places,museum,muzeo
+world.buildings_places,stadium,stadiono
+world.buildings_places,factory,fabriko
+world.buildings_places,bakery,
+world.buildings_places,pharmacy,
+world.buildings_places,university,
+world.buildings_places,bridge,ponto
+world.buildings_places,tower,turo
+world.buildings_places,castle,kastelo
+world.buildings_places,village,vilaĝo
+world.buildings_places,city,urbo
+world.buildings_places,street,strato
+world.vehicles,car,aŭto
+world.vehicles,bus,buso
+world.vehicles,train,trajno
+world.vehicles,airplane,aviadilo
+world.vehicles,bicycle,
+world.vehicles,motorcycle,motorciklo
+world.vehicles,truck,kamiono
+world.vehicles,taxi,taksio
+world.vehicles,tram,tramo
+world.vehicles,metro,metroo
+world.vehicles,helicopter,helikoptero
+world.vehicles,ambulance car,
+world.vehicles,tractor,
+world.vehicles,scooter,skotero
+world.vehicles,rickshaw,rikŝo
+world.vehicles,wheel,rado
+world.vehicles,engine,motoro
+world.vehicles,fuel,brulaĵo
+world.vehicles,tire,pneŭo
+world.vehicles,steering wheel,stirilo
+world.vehicles,seat belt,sekurzono
+world.vehicles,brake,bremso
+world.vehicles,horn,hupo
+world.vehicles,license plate,numerplato
+world.airport,airport,flughaveno
+world.airport,flight,flugo
+world.airport,ticket,bileto
+world.airport,boarding pass,enŝipiĝa karto
+world.airport,luggage,pakaĵo
+world.airport,suitcase,valizo
+world.airport,passport control,pasporta kontrolo
+world.airport,customs,doganejo
+world.airport,gate,
+world.airport,runway,startvojo
+world.airport,pilot,piloto
+world.airport,passenger,pasaĝero
+world.airport,departure,forveturo
+world.airport,arrival,alveno
+world.airport,delay,prokrasto
+world.airport,check-in,registriĝo
+world.airport,window seat,fenestra sidloko
+world.airport,security check,sekureca kontrolo
+world.airport,visa,vizo
+world.airport,baggage claim,pakaĵrecepto
+world.airport,take off,ekflugi
+world.airport,land,surteriĝi
+world.airport,round trip,irreveno
+world.airport,terminal,terminalo
+world.hotel_tourism,hotel,hotelo
+world.hotel_tourism,room,ĉambro
+world.hotel_tourism,reception,akceptejo
+world.hotel_tourism,reservation,
+world.hotel_tourism,key card,ŝlosilkarto
+world.hotel_tourism,breakfast included,matenmanĝo inkluzivita
+world.hotel_tourism,tourist,turisto
+world.hotel_tourism,guide,gvidisto
+world.hotel_tourism,tour,ekskurso
+world.hotel_tourism,souvenir,memoraĵo
+world.hotel_tourism,postcard,poŝtkarto
+world.hotel_tourism,sightseeing,vidindaĵoj
+world.hotel_tourism,camera,
+world.hotel_tourism,map,
+world.hotel_tourism,vacation,ferio
+world.hotel_tourism,check out,eksigi
+world.hotel_tourism,room for one,unulita ĉambro
+world.hotel_tourism,double room,dulita ĉambro
+world.hotel_tourism,towel service,
+world.hotel_tourism,elevator,lifto
+world.hotel_tourism,view,vido
+world.hotel_tourism,ancient site,antikva loko
+world.hotel_tourism,travel bag,vojaĝosako
+world.sports_fitness,exercise,ekzercado
+world.sports_fitness,run,
+world.sports_fitness,walk,
+world.sports_fitness,stretch,streĉi
+world.sports_fitness,push-up,sidlevo
+world.sports_fitness,sit-up,
+world.sports_fitness,yoga,jogo
+world.sports_fitness,gym,gimnastikejo
+world.sports_fitness,coach,trejnisto
+world.sports_fitness,team sport,teama sporto
+world.sports_fitness,match,matĉo
+world.sports_fitness,goal,
+world.sports_fitness,referee,arbitraciisto
+world.sports_fitness,winner,gajninto
+world.sports_fitness,loser,perdanto
+world.sports_fitness,medal,medalo
+world.sports_fitness,tennis,teniso
+world.sports_fitness,basketball,korbopilko
+world.sports_fitness,volleyball,flugpilko
+world.sports_fitness,wrestling,luktado
+world.sports_fitness,archery,tirarkado
+world.sports_fitness,jogging,trotado
+world.sports_fitness,sweat,ŝvito
+world.sports_fitness,warm up,varmigi
+world.sports_fitness,fit,
+world.professions,doctor,kuracisto
+world.professions,teacher,
+world.professions,engineer,inĝeniero
+world.professions,farmer,
+world.professions,driver,ŝoforo
+world.professions,pilot,
+world.professions,nurse,
+world.professions,lawyer,advokato
+world.professions,judge,juĝisto
+world.professions,police officer,policano
+world.professions,firefighter,fajrobrigadisto
+world.professions,baker,bakisto
+world.professions,tailor,tajloro
+world.professions,carpenter,lignaĵisto
+world.professions,plumber,akvotubisto
+world.professions,electrician,elektristo
+world.professions,mechanic,mekanikisto
+world.professions,cook,
+world.professions,shopkeeper,butikisto
+world.professions,accountant,revizoro
+world.professions,programmer,programisto
+world.professions,writer,verkisto
+world.professions,artist,artisto
+world.professions,scientist,sciencisto
+world.professions,pharmacist,apotekisto
+world.workplace_tools,computer desk,komputiltablo
+world.workplace_tools,stapler,agrafilo
+world.workplace_tools,scissors,tondilo
+world.workplace_tools,ruler,liniilo
+world.workplace_tools,pencil,krajono
+world.workplace_tools,eraser,skrapgumo
+world.workplace_tools,marker,markilo
+world.workplace_tools,notepad,notlibreto
+world.workplace_tools,calculator,kalkulilo
+world.workplace_tools,whiteboard,blanka tabulo
+world.workplace_tools,projector,projekciilo
+world.workplace_tools,photocopier,kopiilo
+world.workplace_tools,paper clip,paperfiksilo
+world.workplace_tools,helmet,kasko
+world.workplace_tools,gloves,gantoj
+world.workplace_tools,safety glasses,protektaj okulvitroj
+world.workplace_tools,uniform,uniformo
+world.workplace_tools,badge,insigno
+world.workplace_tools,forklift,forkoleviĝilo
+world.workplace_tools,crane,gruo
+world.workplace_tools,bulldozer,buldozo
+world.workplace_tools,wheelbarrow,ĉaro
+world.workplace_tools,workbench,laborbenko
+world.safety,danger,danĝero
+world.safety,safe,sekura
+world.safety,careful,
+world.safety,fire,fajro
+world.safety,fire extinguisher,fajroestingilo
+world.safety,emergency exit,elirejo en urĝo
+world.safety,help,
+world.safety,police,polico
+world.safety,warning,averto
+world.safety,alarm,alarmo
+world.safety,first aid kit,unuhelpa skatolo
+world.safety,seat belt safety,
+world.safety,helmet safety,
+world.safety,crosswalk,transirejo
+world.safety,traffic light,trafiklumo
+world.safety,red light,ruĝa lumo
+world.safety,green light,verda lumo
+world.safety,speed limit,rapidlimo
+world.safety,accident,akcidento
+world.safety,lost,
+world.safety,slippery,glita
+world.safety,do not touch,ne tuŝu
+world.safety,no entry,eniro malpermesita
+world.safety,careful driving,zorga stirado
+world.directions,left,maldekstre
+world.directions,right,dekstre
+world.directions,straight,rekte
+world.directions,up,supren
+world.directions,down,malsupren
+world.directions,here,
+world.directions,there,
+world.directions,far,malproksime
+world.directions,near,
+world.directions,corner,angulo
+world.directions,intersection,vojkruciĝo
+world.directions,turn left,turni maldekstren
+world.directions,turn right,turni dekstren
+world.directions,go straight,iri rekte
+world.directions,opposite,kontraŭe
+world.directions,beside,flanke
+world.directions,middle,mezo
+world.directions,where is,kie estas
+world.directions,distance,distanco
+world.directions,address,
+world.directions,road sign,vojsigno
+world.directions,map reading,
+world.directions,lost way,
+world.directions,route,itinero
+world.shapes_sizes,round,ronda
+world.shapes_sizes,square shape,
+world.shapes_sizes,triangle shape,
+world.shapes_sizes,oval,ovala
+world.shapes_sizes,star shape,stelforma
+world.shapes_sizes,straight line,rekta linio
+world.shapes_sizes,curve,kurbo
+world.shapes_sizes,big,granda
+world.shapes_sizes,small,malgranda
+world.shapes_sizes,huge,giganta
+world.shapes_sizes,tiny,eta
+world.shapes_sizes,wide,larĝa
+world.shapes_sizes,narrow,mallarĝa
+world.shapes_sizes,long,longa
+world.shapes_sizes,thick,dika
+world.shapes_sizes,thin layer,
+world.shapes_sizes,flat,plata
+world.shapes_sizes,deep hole,
+world.shapes_sizes,pattern,ŝablono
+world.shapes_sizes,striped,striita
+world.shapes_sizes,dotted,punktita
+world.shapes_sizes,size,
+world.shapes_sizes,shape,formo
+world.shapes_sizes,corner point,
+world.materials,wood,ligno
+world.materials,metal,metalo
+world.materials,iron metal,
+world.materials,steel,ŝtalo
+world.materials,gold,oro
+world.materials,silver,arĝento
+world.materials,copper,kupro
+world.materials,aluminum,aluminio
+world.materials,glass material,
+world.materials,plastic material,
+world.materials,rubber,kaŭĉuko
+world.materials,leather,ledo
+world.materials,cotton fabric,
+world.materials,wool,lano
+world.materials,silk,silko
+world.materials,paper material,
+world.materials,cardboard,kartono
+world.materials,stone,ŝtono
+world.materials,brick,briko
+world.materials,cement,cemento
+world.materials,clay,argilo
+world.materials,concrete,betono
+world.materials,marble,marmoro
+world.materials,ceramic,ceramiko
+world.wild_animals,lion,leono
+world.wild_animals,tiger,tigro
+world.wild_animals,elephant,elefanto
+world.wild_animals,bear,urso
+world.wild_animals,wolf,lupo
+world.wild_animals,fox,vulpo
+world.wild_animals,deer,cervo
+world.wild_animals,monkey,simio
+world.wild_animals,giraffe,ĝirafo
+world.wild_animals,zebra,zebro
+world.wild_animals,camel,kamelo
+world.wild_animals,leopard,leopardo
+world.wild_animals,rhinoceros,rinocero
+world.wild_animals,hippopotamus,hipopotamo
+world.wild_animals,crocodile,krokodilo
+world.wild_animals,snake,serpento
+world.wild_animals,turtle,testudo
+world.wild_animals,rabbit,kuniklo
+world.wild_animals,squirrel,sciuro
+world.wild_animals,jackal,ŝakalo
+world.wild_animals,kangaroo,kanguruo
+world.wild_animals,panda,pando
+world.wild_animals,gazelle,gazelo
+world.farm_pets,cat,kato
+world.farm_pets,dog,hundo
+world.farm_pets,horse,ĉevalo
+world.farm_pets,donkey,azeno
+world.farm_pets,cow farm,
+world.farm_pets,buffalo,bubalo
+world.farm_pets,goat farm,
+world.farm_pets,sheep farm,
+world.farm_pets,rooster,koko
+world.farm_pets,duck,anaso
+world.farm_pets,goose,ansero
+world.farm_pets,pigeon,kolombo
+world.farm_pets,parrot,papago
+world.farm_pets,fish pet,
+world.farm_pets,hamster,
+world.farm_pets,kitten,
+world.farm_pets,puppy,
+world.farm_pets,calf,
+world.farm_pets,lamb animal,
+world.farm_pets,pet food,dombesta manĝaĵo
+world.farm_pets,pet,dombesto
+world.farm_pets,cage,kaĝo
+world.farm_pets,leash,ŝnuro por hundo
+world.birds_insects,bird,birdo
+world.birds_insects,eagle,aglo
+world.birds_insects,owl,strigo
+world.birds_insects,sparrow,pasero
+world.birds_insects,crow,korvo
+world.birds_insects,falcon,falko
+world.birds_insects,peacock,pavo
+world.birds_insects,swan,cigno
+world.birds_insects,ostrich,struto
+world.birds_insects,penguin,pingveno
+world.birds_insects,bee,abelo
+world.birds_insects,butterfly,papilio
+world.birds_insects,ant,formiko
+world.birds_insects,fly,muŝo
+world.birds_insects,mosquito,kulo
+world.birds_insects,spider,araneo
+world.birds_insects,beetle,skarabo
+world.birds_insects,grasshopper,akrido
+world.birds_insects,dragonfly,libelo
+world.birds_insects,ladybug,kokcinelo
+world.birds_insects,wing,flugilo
+world.birds_insects,nest,nesto
+world.birds_insects,feather,plumo
+world.birds_insects,beehive,abelujo
+world.sea_life,fish,
+world.sea_life,whale,baleno
+world.sea_life,dolphin,delfeno
+world.sea_life,shark,ŝarko
+world.sea_life,octopus,polpo
+world.sea_life,jellyfish,meduzo
+world.sea_life,starfish,marstelo
+world.sea_life,seahorse,hipokampo
+world.sea_life,crab animal,
+world.sea_life,lobster,omaro
+world.sea_life,seal,foko
+world.sea_life,turtle sea,
+world.sea_life,clam,konko
+world.sea_life,seaweed,algo
+world.sea_life,fin,naĝilo
+world.sea_life,scales,skvamoj
+world.sea_life,gills,brankoj
+world.sea_life,school of fish,fiŝaro
+life.body_health,skin,haŭto
+life.body_health,lip,lipo
+life.body_health,forehead,frunto
+life.body_health,eyebrow,brovo
+life.body_health,eyelash,okulharo
+life.body_health,palm,manplato
+life.body_health,fist,pugno
+life.body_health,thumb,dikfingro
+life.body_health,nail,
+life.body_health,wrist,manartiko
+life.body_health,ankle,maleolo
+life.body_health,toe,piedfingro
+life.body_health,waist,talio
+life.body_health,throat,gorĝo
+life.body_health,lung,pulmo
+life.body_health,kidney,reno
+life.body_health,spine,spino
+life.body_health,vein,vejno
+life.body_health,tear,larmo
+life.body_health,voice,voĉo
+life.relationships,man,viro
+life.relationships,woman,virino
+life.relationships,boy,knabo
+life.relationships,girl,knabino
+life.relationships,baby,bebo
+life.relationships,child,infano
+life.relationships,adult,plenkreskulo
+life.relationships,elder,maljunulo
+life.relationships,people,homoj
+life.relationships,person,homo
+life.relationships,family,familio
+life.relationships,parents,gepatroj
+life.relationships,brother-in-law,bofrato
+life.relationships,orphan,orfo
+life.relationships,widow,vidvino
+life.relationships,leader,gvidanto
+life.relationships,member,membro
+life.relationships,group,grupo
+life.relationships,crowd,homamaso
+life.relationships,pair of friends,
+study.verbs_daily,give,doni
+study.verbs_daily,take,preni
+study.verbs_daily,make,fari
+study.verbs_daily,say,diri
+study.verbs_daily,tell,rakonti
+study.verbs_daily,sit,sidi
+study.verbs_daily,stand,stari
+study.verbs_daily,live,vivi
+study.verbs_daily,find,trovi
+study.verbs_daily,lose,perdi
+study.verbs_daily,keep,konservi
+study.verbs_daily,bring,alporti
+study.verbs_daily,show,montri
+study.verbs_daily,call,voki
+study.verbs_daily,try,provi
+study.verbs_daily,use,uzi
+study.verbs_daily,change,
+study.verbs_daily,build,konstrui
+study.verbs_daily,break,rompi
+study.verbs_daily,fix,ripari
+study.verbs_daily,cut,tranĉi
+study.verbs_daily,wash,lavi
+study.verbs_daily,cook meal,
+study.verbs_daily,eat,manĝi
+study.verbs_daily,drink,trinki
+study.verbs_daily,sleep,dormi
+study.verbs_daily,wake up,veki sin
+study.verbs_daily,wear,porti
+study.verbs_daily,open,
+study.verbs_daily,close,fermi
+study.verbs_daily,buy,
+study.verbs_daily,pay for,
+study.verbs_daily,meet,renkonti
+study.verbs_daily,visit,
+study.verbs_daily,invite,inviti
+study.verbs_daily,thank,danki
+study.verbs_daily,love,ami
+study.verbs_daily,smile,
+study.verbs_daily,cry,plori
+study.verbs_daily,shout,krii
+study.verbs_daily,whisper,flustri
+study.verbs_daily,teach,instrui
+study.verbs_daily,count,kalkuli
+study.verbs_daily,draw,desegni
+study.verbs_daily,sweep,balai
+study.verbs_daily,pray,preĝi
+study.verbs_daily,rest,ripozi
+study.verbs_daily,born,naskita
+study.verbs_daily,grow up,kreski
+study.verbs_daily,die,morti
+life.produce,grape,vinbero
+life.produce,apple,pomo
+life.produce,banana,banano
+life.produce,mango,mango
+life.produce,watermelon,akvomelono
+life.produce,melon,melono
+life.produce,pear,piro
+life.produce,peach,persiko
+life.produce,plum,pruno
+life.produce,fig,figo
+life.produce,pomegranate,granato
+life.produce,strawberry,frago
+life.produce,guava,guavo
+life.produce,papaya,papajo
+life.produce,tomato,tomato
+life.produce,potato,terpomo
+life.produce,eggplant,melongeno
+life.produce,cauliflower,florbrasiko
+life.produce,cabbage,brasiko
+life.produce,peas,pizoj
+life.produce,beans,fabo
+life.produce,okra,gombo
+life.produce,radish,rafano
+life.produce,beetroot,betrabo
+life.produce,pumpkin,kukurbo
+life.produce,lettuce,laktuko
+life.produce,coriander,koriandro
+life.produce,parsley,petroselo
+life.produce,mint,mento
+life.produce,green chili,verda kapsiko
+life.spices_grains,oil,oleo
+life.spices_grains,salt,salo
+life.spices_grains,black pepper,nigra pipro
+life.spices_grains,cumin,kumino
+life.spices_grains,turmeric,kurkumo
+life.spices_grains,cinnamon,cinamo
+life.spices_grains,cardamom,kardamomo
+life.spices_grains,clove,kariofilo
+life.spices_grains,vinegar,vinagro
+life.spices_grains,lentils,lensoj
+life.spices_grains,chickpeas,cicero
+life.spices_grains,oats,aveno
+life.spices_grains,semolina,semolo
+life.spices_grains,yeast,fermento
+life.spices_grains,baking powder,bakpulvoro
+life.spices_grains,sesame,sezamo
+life.spices_grains,saffron spice,safrano
+life.spices_grains,ginger root,zingibro
+life.spices_grains,garlic clove,ajlero
+life.spices_grains,cooking oil,kuireja oleo
+life.clothing,shirt,ĉemizo
+life.clothing,trousers,pantalono
+life.clothing,dress,robo
+life.clothing,skirt,jupo
+life.clothing,coat,mantelo
+life.clothing,sweater,pulovero
+life.clothing,belt,zono
+life.clothing,socks,ŝtrumpetoj
+life.clothing,shoes,ŝuoj
+life.clothing,sandals,sandaloj
+life.clothing,boots,botoj
+life.clothing,pocket,poŝo
+life.clothing,button,butono
+life.clothing,zipper,zipo
+life.clothing,sleeve,maniko
+life.clothing,collar,kolumo
+life.clothing,pajamas,piĵamo
+life.clothing,traditional dress,tradicia vestaĵo
+life.clothing,headscarf,kaptuko
+life.clothing,turban,turbano
+life.clothing,cap,kaskedo
+life.clothing,raincoat,pluvmantelo
+life.clothing,gloves clothing,
+life.clothing,umbrella,ombrelo
+life.clothing,uniform clothing,
+home.furniture,sofa bed,
+home.furniture,bunk bed,
+home.furniture,dressing table,
+home.furniture,wall shelf,
+home.furniture,office chair,
+home.furniture,folding chair,
+home.furniture,chest,
+home.furniture,screen divider,
+home.house_rooms,dining room,
+home.house_rooms,children's room,
+home.house_rooms,prayer room,
+home.house_rooms,terrace,
+home.house_rooms,porch,
+home.house_rooms,courtyard,
+home.house_rooms,pantry,
+home.house_rooms,stairs,
+home.house_rooms,chimney,
+home.house_rooms,fence,
+home.tools_repair,paint,
+home.tools_repair,paint roller,
+home.tools_repair,wire,
+home.tools_repair,pipe,
+home.tools_repair,tap,
+home.tools_repair,leak,
+home.tools_repair,crack,
+home.tools_repair,hole,
+home.tools_repair,tool,
+home.tools_repair,measure,
+home.tools_repair,tighten,
+home.tools_repair,loosen,
+home.tools_repair,paint wall,
+home.electronics,earphones,
+home.electronics,microphone,
+home.electronics,webcam,
+home.electronics,hard drive,
+home.electronics,wifi,
+home.electronics,bluetooth,
+home.electronics,touch screen,
+home.electronics,fan,
+home.electronics,air conditioner,
+home.electronics,heater,
+home.electronics,refrigerator,
+home.electronics,microwave,
+home.electronics,vacuum cleaner,
+home.electronics,water heater,
+home.electronics,electric kettle,
+home.electronics,remote battery,
+home.electronics,power cut,
+home.electronics,turn on,
+home.electronics,turn off,
+home.electronics,charge,
+home.electronics,plug in,
+life.drinks,cup of tea,
+life.drinks,cup of water,
+life.drinks,glass,
+life.drinks,bottle,
+life.drinks,jug,
+life.drinks,straw,
+life.drinks,sugar in tea,
+life.drinks,black tea,
+life.drinks,spiced tea,
+life.drinks,sweet drink,
+life.drinks,sip,
+life.drinks,quench thirst,
+life.drinks,pour water,
+life.drinks,boiled water,
+life.dairy_bakery,paneer,
+life.dairy_bakery,naan,
+life.dairy_bakery,roti,
+life.dairy_bakery,paratha,
+life.dairy_bakery,sandwich,
+life.dairy_bakery,pizza,
+life.dairy_bakery,cereal,
+life.dairy_bakery,omelette,
+life.dairy_bakery,boiled egg,
+life.dairy_bakery,fried egg,
+life.dairy_bakery,whipped cream,
+life.dairy_bakery,loaf,
+life.dairy_bakery,crumb,
+life.dairy_bakery,crust,
+life.meat_fish,rice and chicken,
+life.meat_fish,fish curry,
+life.meat_fish,chicken breast,
+life.meat_fish,goat meat,
+life.meat_fish,sausage,
+life.meat_fish,fresh meat,
+life.meat_fish,fishing net,
+life.meat_fish,fishbone,
+life.meat_fish,egg,
+life.restaurant,waitress,
+life.restaurant,buffet,
+life.restaurant,fast food,
+life.restaurant,café,
+life.restaurant,canteen,
+life.restaurant,sweet dish,
+life.restaurant,spicy food,
+life.restaurant,not spicy,
+life.restaurant,water please,
+life.restaurant,the bill please,
+life.restaurant,enjoy your meal,
+life.restaurant,I am vegetarian,
+life.restaurant,salt shaker,
+life.restaurant,tray,
+life.personal_care,shaving,
+life.personal_care,brushing teeth,
+life.personal_care,washing hair,
+life.personal_care,trimming nails,
+life.personal_care,combing hair,
+life.personal_care,ablution,
+life.personal_care,bathroom mirror,
+life.personal_care,bath towel,
+life.personal_care,hair dryer,
+life.personal_care,cream,
+life.personal_care,henna,
+life.personal_care,kohl,
+life.personal_care,oil massage,
+life.medical,sick,
+life.medical,sore throat,
+life.medical,runny nose,
+life.medical,sneeze,
+life.medical,dizzy,
+life.medical,vomit,
+life.medical,diarrhea,
+life.medical,rash,
+life.medical,swelling,
+life.medical,X-ray,
+life.medical,vaccination,
+life.medical,eye drops,
+life.medical,cough syrup,
+life.medical,painkiller,
+life.medical,ointment,
+life.medical,wheelchair,
+life.medical,crutches,
+life.medical,health,
+life.medical,rest,
+life.shopping,bargain,
+life.shopping,sale,
+life.shopping,brand,
+life.shopping,label,
+life.shopping,fresh,
+life.shopping,packet,
+life.shopping,weigh,
+life.shopping,scale shop,
+life.shopping,try on,
+life.shopping,fitting room,
+life.shopping,return,
+life.shopping,refund,
+life.shopping,online shopping,
+life.shopping,delivery,
+life.shopping,order online,
+life.shopping,shopping mall,
+life.shopping,grocery store,
+life.hobbies,reading books,
+life.hobbies,painting pictures,
+life.hobbies,taking photos,
+life.hobbies,growing plants,
+life.hobbies,bird watching,
+life.hobbies,walking in the park,
+life.hobbies,board game,
+life.hobbies,carrom,
+life.hobbies,ludo,
+life.hobbies,jigsaw,
+life.hobbies,embroidery,
+life.hobbies,pottery,
+life.hobbies,woodwork,
+life.hobbies,storytelling,
+life.hobbies,learning languages,
+life.hobbies,memorizing,
+life.hobbies,exploring,
