@@ -1,0 +1,1812 @@
+branch,en,lt
+home.furniture,chair,kėdė
+home.furniture,table,stalas
+home.furniture,sofa,sofa
+home.furniture,bed,lova
+home.furniture,wardrobe,drabužių spinta
+home.furniture,bookshelf,knygų lentyna
+home.furniture,desk,rašomasis stalas
+home.furniture,drawer,stalčius
+home.furniture,stool,taburetė
+home.furniture,armchair,krėslas
+home.furniture,cabinet,spintelė
+home.furniture,shelf,lentyna
+home.furniture,dining table,valgomasis stalas
+home.furniture,coffee table,kavos staliukas
+home.furniture,mirror,veidrodis
+home.furniture,carpet,kilimas
+home.furniture,curtain,užuolaida
+home.furniture,cushion,sofos pagalvėlė
+home.furniture,bench,suolas
+home.furniture,cupboard,indaujė
+home.furniture,crib,vaikiška lovelė
+home.furniture,hanger,pakabėlė
+home.furniture,shoe rack,batų lentynėlė
+home.furniture,nightstand,naktinis staliukas
+home.house_rooms,living room,svetainė
+home.house_rooms,bedroom,miegamasis
+home.house_rooms,kitchen,virtuvė
+home.house_rooms,bathroom,vonios kambarys
+home.house_rooms,toilet,tualetas
+home.house_rooms,hall,prieškambaris
+home.house_rooms,balcony,balkonas
+home.house_rooms,garage,garažas
+home.house_rooms,attic,palėpė
+home.house_rooms,basement,rūsys
+home.house_rooms,roof,stogas
+home.house_rooms,corridor,koridorius
+home.house_rooms,staircase,laiptai
+home.house_rooms,yard,kiemas
+home.house_rooms,garden,sodas
+home.house_rooms,guest room,svečių kambarys
+home.house_rooms,study room,kabinetas
+home.house_rooms,storeroom,sandėliukas
+home.house_rooms,laundry room,skalbykla
+home.house_rooms,entrance,įėjimas
+home.house_rooms,ceiling,lubos
+home.house_rooms,floor,grindys
+home.house_rooms,wall,siena
+home.house_rooms,window sill,palangė
+home.tools_repair,hammer,plaktukas
+home.tools_repair,screwdriver,atsuktuvas
+home.tools_repair,wrench,veržliaraktis
+home.tools_repair,pliers,replės
+home.tools_repair,saw,pjūklas
+home.tools_repair,drill,gręžtuvas
+home.tools_repair,nail,vinis
+home.tools_repair,screw,varžtas
+home.tools_repair,bolt,
+home.tools_repair,nut,veržlė
+home.tools_repair,ladder,kopėčios
+home.tools_repair,toolbox,įrankių dėžė
+home.tools_repair,tape measure,ruletė
+home.tools_repair,glue,klijai
+home.tools_repair,paintbrush,teptukas
+home.tools_repair,sandpaper,švitrinis popierius
+home.tools_repair,spirit level,gulsčiukas
+home.tools_repair,flashlight,žibintuvėlis
+home.tools_repair,extension cord,ilgintuvas
+home.tools_repair,spanner,
+home.tools_repair,chisel,kaltas
+home.tools_repair,shovel,kastuvas
+home.tools_repair,rope,virvė
+home.tools_repair,repair,remontas
+home.electronics,television,televizorius
+home.electronics,remote control,nuotolinio valdymo pultas
+home.electronics,computer,kompiuteris
+home.electronics,laptop,nešiojamasis kompiuteris
+home.electronics,tablet,planšetė
+home.electronics,mobile phone,mobilusis telefonas
+home.electronics,charger,įkroviklis
+home.electronics,battery,baterija
+home.electronics,headset,ausinės su mikrofonu
+home.electronics,keyboard,klaviatūra
+home.electronics,computer mouse,pelė
+home.electronics,monitor,monitorius
+home.electronics,printer,spausdintuvas
+home.electronics,camera,fotoaparatas
+home.electronics,router,maršrutizatorius
+home.electronics,cable,kabelis
+home.electronics,plug,kištukas
+home.electronics,socket,rozetė
+home.electronics,switch,jungiklis
+home.electronics,power bank,išorinė baterija
+home.electronics,speaker,garsiakalbis
+home.electronics,display,ekranas
+home.electronics,flash drive,atmintukas
+home.electronics,smart watch,išmanusis laikrodis
+home.bedding_laundry,pillow,pagalvė
+home.bedding_laundry,blanket,antklodė
+home.bedding_laundry,bed sheet,paklodė
+home.bedding_laundry,mattress,čiužinys
+home.bedding_laundry,quilt,dygsniuota antklodė
+home.bedding_laundry,pillowcase,pagalvės užvalkalas
+home.bedding_laundry,duvet,pūkinė antklodė
+home.bedding_laundry,detergent,skalbimo priemonė
+home.bedding_laundry,washing machine,skalbimo mašina
+home.bedding_laundry,clothesline,skalbinių virvė
+home.bedding_laundry,clothes peg,sąvaržėlė
+home.bedding_laundry,iron,lygintuvas
+home.bedding_laundry,ironing board,lyginimo lenta
+home.bedding_laundry,laundry basket,skalbinių krepšys
+home.bedding_laundry,fabric softener,audinių minkštiklis
+home.bedding_laundry,stain,dėmė
+home.bedding_laundry,dryer,džiovyklė
+home.bedding_laundry,folded clothes,sulankstyti drabužiai
+home.bedding_laundry,bed cover,lovatiesė
+home.bedding_laundry,prayer mat,maldos kilimėlis
+home.cooking_tools,pot,puodas
+home.cooking_tools,pan,keptuvė
+home.cooking_tools,frying pan,
+home.cooking_tools,kettle,virdulys
+home.cooking_tools,ladle,samtis
+home.cooking_tools,spatula,mentelė
+home.cooking_tools,whisk,plakiklis
+home.cooking_tools,grater,tarka
+home.cooking_tools,colander,kiaurasamtis
+home.cooking_tools,cutting board,pjaustymo lentelė
+home.cooking_tools,rolling pin,kočėlas
+home.cooking_tools,measuring cup,matavimo puodelis
+home.cooking_tools,pressure cooker,greitpuodis
+home.cooking_tools,teapot,arbatinukas
+home.cooking_tools,tongs,žnyplės
+home.cooking_tools,peeler,skustukas
+home.cooking_tools,baking tray,kepimo skarda
+home.cooking_tools,lid,dangtis
+home.cooking_tools,mortar and pestle,grūstuvė
+home.cooking_tools,oven mitt,puodkėlė
+home.cooking_tools,blender,trintuvas
+home.cooking_tools,strainer,sietelis
+home.cooking_tools,apron,prijuostė
+home.doors_windows,door,durys
+home.doors_windows,window,langas
+home.doors_windows,handle,rankena
+home.doors_windows,lock,spyna
+home.doors_windows,key,raktas
+home.doors_windows,doorbell,durų skambutis
+home.doors_windows,hinge,vyris
+home.doors_windows,gate,vartai
+home.doors_windows,glass,stiklas
+home.doors_windows,curtain rod,užuolaidų karnizas
+home.doors_windows,shutter,langinės
+home.doors_windows,doorway,durų anga
+home.doors_windows,frame,rėmas
+home.doors_windows,screen door,tinklinės durys
+home.doors_windows,blinds,žaliuzės
+home.doors_windows,peephole,durų akutė
+home.doors_windows,latch,skląstis
+home.doors_windows,knock,beldimas
+home.decor_light,lamp,lempa
+home.decor_light,light bulb,lemputė
+home.decor_light,chandelier,sietynas
+home.decor_light,candle,žvakė
+home.decor_light,vase,vaza
+home.decor_light,picture frame,nuotraukos rėmelis
+home.decor_light,painting,paveikslas
+home.decor_light,wallpaper,tapetai
+home.decor_light,clock,laikrodis
+home.decor_light,rug,kilimėlis
+home.decor_light,flower pot,gėlių vazonas
+home.decor_light,night light,naktinė lempelė
+home.decor_light,lantern,žibintas
+home.decor_light,shade,abažūras
+home.decor_light,ornament,papuošalas
+home.decor_light,sunlight,saulės šviesa
+home.decor_light,shadow,šešėlis
+home.decor_light,bright,ryškus
+home.decor_light,dim,blankus
+life.drinks,water,vanduo
+life.drinks,juice,sultys
+life.drinks,tea,arbata
+life.drinks,coffee,kava
+life.drinks,milk,pienas
+life.drinks,lemonade,limonadas
+life.drinks,orange juice,apelsinų sultys
+life.drinks,apple juice,obuolių sultys
+life.drinks,mineral water,mineralinis vanduo
+life.drinks,sparkling water,gazuotas vanduo
+life.drinks,soda,gaivusis gėrimas
+life.drinks,smoothie,kokteilis
+life.drinks,milkshake,pieno kokteilis
+life.drinks,green tea,žalioji arbata
+life.drinks,mint tea,mėtų arbata
+life.drinks,hot chocolate,karštas šokoladas
+life.drinks,buttermilk,pasukos
+life.drinks,yogurt drink,jogurto gėrimas
+life.drinks,coconut water,kokosų vanduo
+life.drinks,pomegranate juice,granatų sultys
+life.drinks,carrot juice,morkų sultys
+life.drinks,ice,ledas
+life.drinks,cold drink,šaltas gėrimas
+life.drinks,hot drink,karštas gėrimas
+life.drinks,thirsty,ištroškęs
+life.dairy_bakery,bread,duona
+life.dairy_bakery,butter,sviestas
+life.dairy_bakery,cheese,sūris
+life.dairy_bakery,yogurt,jogurtas
+life.dairy_bakery,cream,grietinėlė
+life.dairy_bakery,cake,tortas
+life.dairy_bakery,biscuit,sausainis
+life.dairy_bakery,toast,skrebutis
+life.dairy_bakery,bun,bandelė
+life.dairy_bakery,croissant,kruasanas
+life.dairy_bakery,flour,miltai
+life.dairy_bakery,dough,tešla
+life.dairy_bakery,bakery,kepykla
+life.dairy_bakery,pie,pyragas
+life.dairy_bakery,muffin,keksiukas
+life.dairy_bakery,baguette,batonas
+life.dairy_bakery,flatbread,paplotėlis
+life.dairy_bakery,fresh cheese,šviežias sūris
+life.dairy_bakery,ghee,lydytas sviestas
+life.dairy_bakery,cream cheese,tepamasis sūris
+life.dairy_bakery,sliced bread,pjaustyta duona
+life.dairy_bakery,whole wheat bread,pilno grūdo duona
+life.dairy_bakery,egg,kiaušinis
+life.dairy_bakery,baked,keptas
+life.meat_fish,chicken,vištiena
+life.meat_fish,beef,jautiena
+life.meat_fish,lamb,ėrienos mėsa
+life.meat_fish,mutton,aviena
+life.meat_fish,fish,žuvis
+life.meat_fish,shrimp,krevetė
+life.meat_fish,tuna,tunas
+life.meat_fish,salmon,lašiša
+life.meat_fish,minced meat,faršas
+life.meat_fish,meatball,mėsos kukulis
+life.meat_fish,kebab,kebabas
+life.meat_fish,grilled chicken,ant grotelių keptas viščiukas
+life.meat_fish,roast,kepsnys
+life.meat_fish,steak,bifštekas
+life.meat_fish,liver,kepenys
+life.meat_fish,turkey,kalakutiena
+life.meat_fish,sardine,sardinė
+life.meat_fish,crab,krabas
+life.meat_fish,fish fillet,žuvies filė
+life.meat_fish,bone broth,kaulų sultinys
+life.meat_fish,halal meat,haliališka mėsa
+life.meat_fish,fresh fish,šviežia žuvis
+life.meat_fish,frozen meat,šaldyta mėsa
+life.meat_fish,butcher,mėsininkas
+life.sweets_snacks,chocolate,šokoladas
+life.sweets_snacks,candy,saldainis
+life.sweets_snacks,ice cream,ledai
+life.sweets_snacks,cookie,sausainiukas
+life.sweets_snacks,chips,traškučiai
+life.sweets_snacks,popcorn,spragėsiai
+life.sweets_snacks,nuts,riešutai
+life.sweets_snacks,almond,migdolas
+life.sweets_snacks,peanut,žemės riešutas
+life.sweets_snacks,cashew,anakardis
+life.sweets_snacks,raisin,razinos
+life.sweets_snacks,dates,datulės
+life.sweets_snacks,honey,medus
+life.sweets_snacks,jam,uogienė
+life.sweets_snacks,pudding,pudingas
+life.sweets_snacks,sweet,saldumynas
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,spurga
+life.sweets_snacks,dried fruit,džiovinti vaisiai
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,blynas
+life.sweets_snacks,snack,užkandis
+life.sweets_snacks,sugar,cukrus
+life.sweets_snacks,sweetness,saldumas
+life.sweets_snacks,dessert,desertas
+life.cooking_methods,boil,virti
+life.cooking_methods,fry,kepti keptuvėje
+life.cooking_methods,bake,kepti orkaitėje
+life.cooking_methods,grill,kepti ant grotelių
+life.cooking_methods,steam,garinti
+life.cooking_methods,roast,
+life.cooking_methods,stir,maišyti
+life.cooking_methods,chop,smulkinti
+life.cooking_methods,slice,pjaustyti griežinėliais
+life.cooking_methods,peel,lupti
+life.cooking_methods,mix,sumaišyti
+life.cooking_methods,knead,minkyti
+life.cooking_methods,pour,pilti
+life.cooking_methods,season,pagardinti
+life.cooking_methods,wash vegetables,nuplauti daržoves
+life.cooking_methods,cook,gaminti
+life.cooking_methods,heat,pašildyti
+life.cooking_methods,cool down,atvėsinti
+life.cooking_methods,taste,paragauti
+life.cooking_methods,serve,patiekti
+life.cooking_methods,stew,troškinys
+life.cooking_methods,sprinkle,pabarstyti
+life.cooking_methods,cut into cubes,pjaustyti kubeliais
+life.cooking_methods,cooked,išvirtas
+life.restaurant,restaurant,restoranas
+life.restaurant,menu,valgiaraštis
+life.restaurant,waiter,padavėjas
+life.restaurant,bill,sąskaita
+life.restaurant,table for two,staliukas dviem
+life.restaurant,order,užsakymas
+life.restaurant,breakfast,pusryčiai
+life.restaurant,lunch,pietūs
+life.restaurant,dinner,vakarienė
+life.restaurant,starter,užkandis prieš patiekalą
+life.restaurant,main course,pagrindinis patiekalas
+life.restaurant,tip,arbatpinigiai
+life.restaurant,napkin,servetėlė
+life.restaurant,plate,lėkštė
+life.restaurant,fork,šakutė
+life.restaurant,spoon,šaukštas
+life.restaurant,knife,peilis
+life.restaurant,cup,puodelis
+life.restaurant,bowl,dubuo
+life.restaurant,reservation,rezervacija
+life.restaurant,delicious,skanus
+life.restaurant,hungry,išalkęs
+life.restaurant,full,sotus
+life.restaurant,takeaway,maistas išsinešti
+life.restaurant,chef,virėjas
+life.personal_care,soap,muilas
+life.personal_care,shampoo,šampūnas
+life.personal_care,toothbrush,dantų šepetėlis
+life.personal_care,toothpaste,dantų pasta
+life.personal_care,towel,rankšluostis
+life.personal_care,comb,šukos
+life.personal_care,razor,skustuvas
+life.personal_care,perfume,kvepalai
+life.personal_care,lotion,losjonas
+life.personal_care,sunscreen,apsauginis nuo saulės kremas
+life.personal_care,nail clipper,nagų žirklutės
+life.personal_care,tissue,popierinė nosinė
+life.personal_care,deodorant,dezodorantas
+life.personal_care,hair oil,plaukų aliejus
+life.personal_care,cotton,vata
+life.personal_care,mouthwash,burnos skalavimo skystis
+life.personal_care,miswak,
+life.personal_care,face wash,veido prausiklis
+life.personal_care,hand wash,rankų muilas
+life.personal_care,bath,maudynės
+life.personal_care,haircut,kirpimas
+life.personal_care,beard,barzda
+life.personal_care,clean hands,švarios rankos
+life.personal_care,hygiene,higiena
+life.personal_care,mirror,veidrodis
+life.medical,medicine,vaistai
+life.medical,tablet,tabletė
+life.medical,syrup,sirupas
+life.medical,injection,injekcija
+life.medical,bandage,tvarstis
+life.medical,thermometer,termometras
+life.medical,fever,karščiavimas
+life.medical,cough,kosulys
+life.medical,cold,peršalimas
+life.medical,headache,galvos skausmas
+life.medical,stomachache,pilvo skausmas
+life.medical,toothache,danties skausmas
+life.medical,pain,skausmas
+life.medical,wound,žaizda
+life.medical,first aid,pirmoji pagalba
+life.medical,ambulance,greitoji pagalba
+life.medical,pharmacy,vaistinė
+life.medical,nurse,slaugytoja
+life.medical,dentist,odontologas
+life.medical,patient,pacientas
+life.medical,prescription,receptas
+life.medical,surgery,operacija
+life.medical,recovery,pasveikimas
+life.medical,healthy,sveikas
+life.personality,kind,malonus
+life.personality,honest,sąžiningas
+life.personality,brave,drąsus
+life.personality,patient,kantrus
+life.personality,polite,mandagus
+life.personality,generous,dosnus
+life.personality,funny,juokingas
+life.personality,smart,protingas
+life.personality,shy,drovus
+life.personality,lazy,tingus
+life.personality,hardworking,darbštus
+life.personality,calm,ramus
+life.personality,curious,smalsus
+life.personality,careful,atsargus
+life.personality,creative,kūrybingas
+life.personality,modest,kuklus
+life.personality,trustworthy,patikimas
+life.personality,friendly,draugiškas
+life.personality,determined,ryžtingas
+life.personality,grateful,dėkingas
+life.personality,stubborn,užsispyręs
+life.personality,responsible,atsakingas
+life.personality,selfish,savanaudis
+life.personality,cheerful,linksmas
+life.relationships,friend,draugas
+life.relationships,neighbor,kaimynas
+life.relationships,colleague,kolega
+life.relationships,classmate,klasės draugas
+life.relationships,teacher,mokytojas
+life.relationships,guest,svečias
+life.relationships,host,šeimininkas
+life.relationships,relative,giminaitis
+life.relationships,cousin,pusbrolis
+life.relationships,uncle,dėdė
+life.relationships,aunt,teta
+life.relationships,grandfather,senelis
+life.relationships,grandmother,močiutė
+life.relationships,nephew,sūnėnas
+life.relationships,niece,dukterėčia
+life.relationships,twin,dvynys
+life.relationships,husband,vyras
+life.relationships,wife,žmona
+life.relationships,in-laws,uošviai
+life.relationships,stranger,nepažįstamasis
+life.relationships,community,bendruomenė
+life.relationships,trust,pasitikėjimas
+life.relationships,help,pagalba
+life.relationships,visit,apsilankymas
+life.relationships,promise,pažadas
+life.shopping,shop,parduotuvė
+life.shopping,market,turgus
+life.shopping,supermarket,prekybos centras
+life.shopping,price,kaina
+life.shopping,discount,nuolaida
+life.shopping,cash,grynieji pinigai
+life.shopping,credit card,kreditinė kortelė
+life.shopping,receipt,kvitas
+life.shopping,basket,krepšelis
+life.shopping,shopping cart,pirkinių vežimėlis
+life.shopping,cashier,kasininkas
+life.shopping,customer,pirkėjas
+life.shopping,seller,pardavėjas
+life.shopping,buy,pirkti
+life.shopping,sell,parduoti
+life.shopping,pay,mokėti
+life.shopping,change,grąža
+life.shopping,expensive,brangus
+life.shopping,cheap,pigus
+life.shopping,size,dydis
+life.shopping,fit,tikti
+life.shopping,bag,krepšys
+life.shopping,shopping list,pirkinių sąrašas
+life.shopping,open,atidaryta
+life.shopping,closed,uždaryta
+life.hobbies,reading,skaitymas
+life.hobbies,drawing,piešimas
+life.hobbies,painting,tapyba
+life.hobbies,photography,fotografavimas
+life.hobbies,gardening,sodininkystė
+life.hobbies,cooking,maisto gaminimas
+life.hobbies,fishing,žvejyba
+life.hobbies,hiking,žygiavimas
+life.hobbies,cycling,važinėjimas dviračiu
+life.hobbies,swimming,plaukimas
+life.hobbies,chess,šachmatai
+life.hobbies,puzzle,dėlionė
+life.hobbies,collecting,kolekcionavimas
+life.hobbies,knitting,mezgimas
+life.hobbies,sewing,siuvimas
+life.hobbies,writing,rašymas
+life.hobbies,calligraphy,kaligrafija
+life.hobbies,travel,kelionės
+life.hobbies,camping,stovyklavimas
+life.hobbies,football,futbolas
+life.hobbies,cricket,kriketas
+life.hobbies,badminton,badmintonas
+life.hobbies,volunteering,savanorystė
+life.hobbies,learning,mokymasis
+life.kids_play,toy,žaislas
+life.kids_play,ball,kamuolys
+life.kids_play,doll,lėlė
+life.kids_play,puzzle piece,dėlionės detalė
+life.kids_play,building blocks,kaladėlės
+life.kids_play,slide,čiuožykla
+life.kids_play,swing,sūpuoklės
+life.kids_play,playground,žaidimų aikštelė
+life.kids_play,kite,aitvaras
+life.kids_play,balloon,balionas
+life.kids_play,crayon,spalvoti pieštukai
+life.kids_play,coloring book,spalvinimo knyga
+life.kids_play,story,pasaka
+life.kids_play,hide and seek,slėpynės
+life.kids_play,jump rope,šokdynė
+life.kids_play,marbles,rutuliukai
+life.kids_play,toy car,žaislinė mašinėlė
+life.kids_play,sandbox,smėlio dėžė
+life.kids_play,bicycle,dviratis
+life.kids_play,play,žaisti
+life.kids_play,laugh,juoktis
+life.kids_play,race,lenktynės
+life.kids_play,game,žaidimas
+life.kids_play,team,komanda
+life.appearance,tall,aukštas
+life.appearance,short,žemas
+life.appearance,thin,liesas
+life.appearance,strong,stiprus
+life.appearance,young,jaunas
+life.appearance,old,senas
+life.appearance,beautiful,gražus
+life.appearance,handsome,dailus
+life.appearance,neat,tvarkingas
+life.appearance,black hair,juodi plaukai
+life.appearance,long hair,ilgi plaukai
+life.appearance,curly hair,garbanoti plaukai
+life.appearance,brown eyes,rudos akys
+life.appearance,smile,šypsena
+life.appearance,glasses,akiniai
+life.appearance,hat,skrybėlė
+life.appearance,scarf,šalikas
+life.appearance,clean clothes,švarūs drabužiai
+life.appearance,pale,išblyškęs
+life.appearance,tanned,įdegęs
+life.appearance,wrinkle,raukšlė
+life.appearance,face,veidas
+life.appearance,height,ūgis
+life.appearance,weight,svoris
+life.senses,sight,regėjimas
+life.senses,hearing,klausa
+life.senses,smell,uoslė
+life.senses,taste,skonis
+life.senses,touch,lytėjimas
+life.senses,see,matyti
+life.senses,hear,girdėti
+life.senses,feel,justi
+life.senses,loud noise,didelis triukšmas
+life.senses,silence,tyla
+life.senses,sweet taste,saldus skonis
+life.senses,bitter,kartus
+life.senses,salty,sūrus
+life.senses,sour taste,rūgštus skonis
+life.senses,soft,minkštas
+life.senses,rough,šiurkštus
+life.senses,smooth,lygus
+life.senses,hot,karštas
+life.senses,cold,šaltas
+life.senses,fragrant,kvapnus
+life.senses,bright light,ryški šviesa
+life.senses,sound,garsas
+life.senses,color,spalva
+life.senses,blurry,neryškus
+study.subjects,mathematics,matematika
+study.subjects,science,gamtos mokslai
+study.subjects,physics,fizika
+study.subjects,chemistry,chemija
+study.subjects,biology,biologija
+study.subjects,history,istorija
+study.subjects,geography,geografija
+study.subjects,language,kalba
+study.subjects,literature,literatūra
+study.subjects,grammar,gramatika
+study.subjects,art,menas
+study.subjects,physical education,kūno kultūra
+study.subjects,computer science,informatika
+study.subjects,economics,ekonomika
+study.subjects,philosophy,filosofija
+study.subjects,psychology,psichologija
+study.subjects,medicine,medicina
+study.subjects,engineering,inžinerija
+study.subjects,law,teisė
+study.subjects,astronomy,astronomija
+study.subjects,handwriting,rašysena
+study.subjects,reading,skaitymas balsu
+study.subjects,spelling,rašyba
+study.subjects,subject,dalykas
+study.math,number,skaičius
+study.math,addition,sudėtis
+study.math,subtraction,atimtis
+study.math,multiplication,daugyba
+study.math,division,dalyba
+study.math,fraction,trupmena
+study.math,decimal,dešimtainė trupmena
+study.math,percentage,procentas
+study.math,equation,lygtis
+study.math,angle,kampas
+study.math,triangle,trikampis
+study.math,square,kvadratas
+study.math,circle,apskritimas
+study.math,rectangle,stačiakampis
+study.math,line,linija
+study.math,area,plotas
+study.math,perimeter,perimetras
+study.math,volume,tūris
+study.math,average,vidurkis
+study.math,zero,nulis
+study.math,even number,lyginis skaičius
+study.math,odd number,nelyginis skaičius
+study.math,total,suma
+study.math,calculate,apskaičiuoti
+study.science_lab,experiment,eksperimentas
+study.science_lab,microscope,mikroskopas
+study.science_lab,test tube,mėgintuvėlis
+study.science_lab,beaker,stiklinė
+study.science_lab,magnet,magnetas
+study.science_lab,atom,atomas
+study.science_lab,molecule,molekulė
+study.science_lab,energy,energija
+study.science_lab,force,jėga
+study.science_lab,gravity,gravitacija
+study.science_lab,electricity,elektra
+study.science_lab,circuit,elektros grandinė
+study.science_lab,temperature,temperatūra
+study.science_lab,measurement,matavimas
+study.science_lab,scale,skalė
+study.science_lab,result,rezultatas
+study.science_lab,hypothesis,hipotezė
+study.science_lab,observation,stebėjimas
+study.science_lab,liquid,skystis
+study.science_lab,solid,kietoji medžiaga
+study.science_lab,gas,dujos
+study.science_lab,oxygen,deguonis
+study.science_lab,cell,ląstelė
+study.science_lab,laboratory,laboratorija
+study.computing,program,programa
+study.computing,software,programinė įranga
+study.computing,hardware,aparatinė įranga
+study.computing,file,failas
+study.computing,folder,aplankas
+study.computing,password,slaptažodis
+study.computing,internet,internetas
+study.computing,website,svetainė
+study.computing,email,el. paštas
+study.computing,download,atsisiuntimas
+study.computing,upload,įkėlimas
+study.computing,search,paieška
+study.computing,click,paspaudimas
+study.computing,data,duomenys
+study.computing,code,kodas
+study.computing,application,programėlė
+study.computing,network,tinklas
+study.computing,virus,virusas
+study.computing,backup,atsarginė kopija
+study.computing,update,atnaujinimas
+study.computing,account,paskyra
+study.computing,link,nuoroda
+study.computing,save,išsaugoti
+study.computing,delete,ištrinti
+study.phone_comm,phone call,telefono skambutis
+study.phone_comm,message,žinutė
+study.phone_comm,text message,trumpoji žinutė
+study.phone_comm,contact,kontaktas
+study.phone_comm,phone number,telefono numeris
+study.phone_comm,signal,signalas
+study.phone_comm,voicemail,balso paštas
+study.phone_comm,video call,vaizdo skambutis
+study.phone_comm,ring,skambėti
+study.phone_comm,answer the phone,atsiliepti
+study.phone_comm,hang up,padėti ragelį
+study.phone_comm,busy line,užimta linija
+study.phone_comm,wrong number,klaidingas numeris
+study.phone_comm,speak slowly,kalbėkite lėčiau
+study.phone_comm,repeat please,"pakartokite, prašau"
+study.phone_comm,call back,perskambinti
+study.phone_comm,leave a message,palikti žinutę
+study.phone_comm,send,siųsti
+study.phone_comm,receive,gauti
+study.phone_comm,attachment,priedas
+study.phone_comm,reply,atsakymas
+study.phone_comm,forward,persiųsti
+study.phone_comm,notification,pranešimas
+study.phone_comm,online,prisijungęs
+study.adverbs,always,visada
+study.adverbs,never,niekada
+study.adverbs,sometimes,kartais
+study.adverbs,often,dažnai
+study.adverbs,usually,paprastai
+study.adverbs,rarely,retai
+study.adverbs,now,dabar
+study.adverbs,soon,netrukus
+study.adverbs,already,jau
+study.adverbs,yet,dar
+study.adverbs,again,vėl
+study.adverbs,together,kartu
+study.adverbs,quickly,greitai
+study.adverbs,slowly,lėtai
+study.adverbs,carefully,atsargiai
+study.adverbs,well,gerai
+study.adverbs,very,labai
+study.adverbs,too,per daug
+study.adverbs,almost,beveik
+study.adverbs,only,tik
+study.adverbs,here,čia
+study.adverbs,there,ten
+study.adverbs,everywhere,visur
+study.adverbs,today,šiandien
+study.adverbs,tomorrow,rytoj
+study.adverbs,yesterday,vakar
+study.prepositions,in,viduje
+study.prepositions,on,ant
+study.prepositions,under,po
+study.prepositions,above,virš
+study.prepositions,between,tarp
+study.prepositions,behind,už
+study.prepositions,in front of,prieš
+study.prepositions,next to,šalia
+study.prepositions,near,arti
+study.prepositions,inside,vidun
+study.prepositions,outside,lauke
+study.prepositions,with,su
+study.prepositions,without,be
+study.prepositions,from,iš
+study.prepositions,to,į
+study.prepositions,for,dėl
+study.prepositions,about,apie
+study.prepositions,before,anksčiau
+study.prepositions,after,po to
+study.prepositions,during,per
+study.prepositions,until,iki
+study.prepositions,across,skersai
+study.prepositions,through,per vidurį
+study.prepositions,towards,link
+study.prepositions,around,aplink
+study.verbs_motion,go,eiti
+study.verbs_motion,come,ateiti
+study.verbs_motion,walk,vaikščioti
+study.verbs_motion,run,bėgti
+study.verbs_motion,jump,šokti
+study.verbs_motion,climb,lipti
+study.verbs_motion,enter,įeiti
+study.verbs_motion,leave,išeiti
+study.verbs_motion,arrive,atvykti
+study.verbs_motion,return,grįžti
+study.verbs_motion,turn,pasukti
+study.verbs_motion,stop,sustoti
+study.verbs_motion,follow,sekti
+study.verbs_motion,go across,kirsti
+study.verbs_motion,fall,kristi
+study.verbs_motion,rise,kilti
+study.verbs_motion,move,judėti
+study.verbs_motion,travel,keliauti
+study.verbs_motion,fly,skristi
+study.verbs_motion,swim,plaukti
+study.verbs_motion,ride,joti
+study.verbs_motion,drive,vairuoti
+study.verbs_motion,carry,nešti
+study.verbs_motion,push,stumti
+study.verbs_motion,pull,traukti
+study.verbs_mind,think,galvoti
+study.verbs_mind,know,žinoti
+study.verbs_mind,understand,suprasti
+study.verbs_mind,remember,prisiminti
+study.verbs_mind,forget,pamiršti
+study.verbs_mind,believe,tikėti
+study.verbs_mind,decide,nuspręsti
+study.verbs_mind,imagine,įsivaizduoti
+study.verbs_mind,learn,mokytis
+study.verbs_mind,wonder,svarstyti
+study.verbs_mind,guess,spėti
+study.verbs_mind,doubt,abejoti
+study.verbs_mind,hope,tikėtis
+study.verbs_mind,want,norėti
+study.verbs_mind,need,reikėti
+study.verbs_mind,like,mėgti
+study.verbs_mind,prefer,teikti pirmenybę
+study.verbs_mind,choose,rinktis
+study.verbs_mind,agree,sutikti
+study.verbs_mind,disagree,nesutikti
+study.verbs_mind,focus,susikaupti
+study.verbs_mind,notice,pastebėti
+study.verbs_mind,realize,suvokti
+study.verbs_mind,consider,apsvarstyti
+study.business,company,įmonė
+study.business,manager,vadovas
+study.business,employee,darbuotojas
+study.business,salary,atlyginimas
+study.business,contract,sutartis
+study.business,customer service,klientų aptarnavimas
+study.business,profit,pelnas
+study.business,price list,kainoraštis
+study.business,invoice,sąskaita faktūra
+study.business,meeting room,posėdžių salė
+study.business,project,projektas
+study.business,deadline,terminas
+study.business,budget,biudžetas
+study.business,client,klientas
+study.business,partner,partneris
+study.business,market,rinka
+study.business,product,produktas
+study.business,service,paslauga
+study.business,report,ataskaita
+study.business,goal,tikslas
+study.business,team leader,komandos vadovas
+study.business,interview,darbo pokalbis
+study.business,resume,gyvenimo aprašymas
+study.business,trade,prekyba
+study.documents,document,dokumentas
+study.documents,form,forma
+study.documents,signature,parašas
+study.documents,passport,pasas
+study.documents,identity card,asmens tapatybės kortelė
+study.documents,certificate,pažymėjimas
+study.documents,letter,laiškas
+study.documents,envelope,vokas
+study.documents,stamp,pašto ženklas
+study.documents,copy,kopija
+study.documents,original,originalas
+study.documents,application form,prašymo forma
+study.documents,address,adresas
+study.documents,year of birth,gimimo metai
+study.documents,name,vardas
+study.documents,page,puslapis
+study.documents,folder,aplankas
+study.documents,paper,popierius
+study.documents,pen,rašiklis
+study.documents,print,spausdinti
+study.documents,scan,skenuoti
+study.documents,fill in,užpildyti
+study.documents,sign,pasirašyti
+study.documents,file,failas
+study.media_news,news,naujienos
+study.media_news,newspaper,laikraštis
+study.media_news,magazine,žurnalas
+study.media_news,radio,radijas
+study.media_news,television channel,televizijos kanalas
+study.media_news,headline,antraštė
+study.media_news,article,straipsnis
+study.media_news,report,reportažas
+study.media_news,journalist,žurnalistas
+study.media_news,interview,interviu
+study.media_news,documentary,dokumentinis filmas
+study.media_news,weather forecast,orų prognozė
+study.media_news,advertisement,reklama
+study.media_news,source,šaltinis
+study.media_news,fact,faktas
+study.media_news,opinion,nuomonė
+study.media_news,channel,kanalas
+study.media_news,podcast,tinklalaidė
+study.media_news,video,vaizdo įrašas
+study.media_news,photo,nuotrauka
+study.media_news,subscribe,prenumeruoti
+study.media_news,publish,paskelbti
+study.media_news,read the news,skaityti naujienas
+study.media_news,watch,žiūrėti
+study.media_news,broadcast,transliuoti
+study.language_learning,word,žodis
+study.language_learning,sentence,sakinys
+study.language_learning,letter,raidė
+study.language_learning,alphabet,abėcėlė
+study.language_learning,pronunciation,tarimas
+study.language_learning,meaning,reikšmė
+study.language_learning,translation,vertimas
+study.language_learning,dictionary,žodynas
+study.language_learning,vocabulary,žodžių atsarga
+study.language_learning,conversation,pokalbis
+study.language_learning,question,klausimas
+study.language_learning,answer,atsakymas
+study.language_learning,example,pavyzdys
+study.language_learning,mistake,klaida
+study.language_learning,correct,taisyti
+study.language_learning,practice,pratimas
+study.language_learning,lesson,pamoka
+study.language_learning,accent,akcentas
+study.language_learning,native speaker,gimtakalbis
+study.language_learning,fluent,sklandus
+study.language_learning,beginner,pradedantysis
+study.language_learning,advanced,pažengęs
+study.language_learning,memorize,išmokti mintinai
+study.language_learning,review,pakartoti
+study.exams_study,exam,egzaminas
+study.exams_study,test,testas
+study.exams_study,grade,pažymys
+study.exams_study,pass,išlaikyti
+study.exams_study,fail,neišlaikyti
+study.exams_study,homework,namų darbai
+study.exams_study,notebook,sąsiuvinis
+study.exams_study,textbook,vadovėlis
+study.exams_study,timetable,tvarkaraštis
+study.exams_study,schedule,grafikas
+study.exams_study,revision,kartojimas
+study.exams_study,score,taškai
+study.exams_study,diploma,diplomas
+study.exams_study,degree,laipsnis
+study.exams_study,scholarship,stipendija
+study.exams_study,semester,semestras
+study.exams_study,lecture,paskaita
+study.exams_study,library,biblioteka
+study.exams_study,student,studentas
+study.exams_study,university,universitetas
+study.exams_study,school,mokykla
+study.exams_study,research,tyrimas
+study.exams_study,knowledge,žinios
+study.exams_study,concentrate,susikoncentruoti
+study.quantities,a lot,daug
+study.quantities,a little,šiek tiek
+study.quantities,many,daugelis
+study.quantities,few,nedaug
+study.quantities,some,keli
+study.quantities,all,visi
+study.quantities,none,nė vienas
+study.quantities,half,pusė
+study.quantities,quarter,ketvirtis
+study.quantities,double,dvigubas
+study.quantities,pair,pora
+study.quantities,dozen,tuzinas
+study.quantities,hundred,šimtas
+study.quantities,thousand,tūkstantis
+study.quantities,million,milijonas
+study.quantities,kilogram,kilogramas
+study.quantities,gram,gramas
+study.quantities,liter,litras
+study.quantities,meter,metras
+study.quantities,kilometer,kilometras
+study.quantities,centimeter,centimetras
+study.quantities,piece,gabalas
+study.quantities,bunch,ryšulys
+study.quantities,enough,pakankamai
+study.quantities,more,daugiau
+study.quantities,less,mažiau
+study.calendar,day,diena
+study.calendar,week,savaitė
+study.calendar,month,mėnuo
+study.calendar,year,metai
+study.calendar,Monday,pirmadienis
+study.calendar,Tuesday,antradienis
+study.calendar,Wednesday,trečiadienis
+study.calendar,Thursday,ketvirtadienis
+study.calendar,Friday,penktadienis
+study.calendar,Saturday,šeštadienis
+study.calendar,Sunday,sekmadienis
+study.calendar,weekend,savaitgalis
+study.calendar,January,sausis
+study.calendar,February,vasaris
+study.calendar,March,kovas
+study.calendar,April,balandis
+study.calendar,May,gegužė
+study.calendar,June,birželis
+study.calendar,July,liepa
+study.calendar,August,rugpjūtis
+study.calendar,September,rugsėjis
+study.calendar,October,spalis
+study.calendar,November,lapkritis
+study.calendar,December,gruodis
+study.calendar,season,metų laikas
+study.calendar,spring,pavasaris
+study.calendar,summer,vasara
+study.calendar,autumn,ruduo
+study.calendar,winter,žiema
+study.calendar,hour,valanda
+study.calendar,minute,minutė
+study.calendar,second,sekundė
+study.calendar,noon,vidurdienis
+study.calendar,midnight,vidurnaktis
+study.calendar,calendar,kalendorius
+study.calendar,day of the month,data
+study.calendar,holiday,šventė
+study.calendar,Ramadan,Ramadanas
+study.calendar,Eid,Eid
+world.geography,mountain,kalnas
+world.geography,hill,kalva
+world.geography,valley,slėnis
+world.geography,river,upė
+world.geography,lake,ežeras
+world.geography,sea,jūra
+world.geography,ocean,vandenynas
+world.geography,island,sala
+world.geography,desert,dykuma
+world.geography,forest,miškas
+world.geography,plain,lyguma
+world.geography,plateau,plynaukštė
+world.geography,coast,pakrantė
+world.geography,beach,paplūdimys
+world.geography,waterfall,krioklys
+world.geography,volcano,ugnikalnis
+world.geography,cave,ola
+world.geography,map,žemėlapis
+world.geography,continent,žemynas
+world.geography,north,šiaurė
+world.geography,south,pietūs
+world.geography,east,rytai
+world.geography,west,vakarai
+world.geography,globe,gaublys
+world.water_sea,wave,banga
+world.water_sea,tide,potvynis
+world.water_sea,salt water,sūrus vanduo
+world.water_sea,fresh water,gėlas vanduo
+world.water_sea,spring,šaltinis
+world.water_sea,well,šulinys
+world.water_sea,pond,tvenkinys
+world.water_sea,stream,upelis
+world.water_sea,rain,lietus
+world.water_sea,flood,užliejimas
+world.water_sea,dam,užtvanka
+world.water_sea,bay,įlanka
+world.water_sea,harbor,uostas
+world.water_sea,boat,valtis
+world.water_sea,ship,laivas
+world.water_sea,sail,bures
+world.water_sea,anchor,inkaras
+world.water_sea,lighthouse,švyturys
+world.water_sea,shell,kriauklė
+world.water_sea,coral,koralas
+world.water_sea,sand,smėlis
+world.water_sea,deep,gilus
+world.water_sea,shallow,seklus
+world.water_sea,drop,lašas
+world.countries,country,šalis
+world.countries,capital,sostinė
+world.countries,flag,vėliava
+world.countries,border,siena
+world.countries,citizen,pilietis
+world.countries,nationality,tautybė
+world.countries,Saudi Arabia,Saudo Arabija
+world.countries,Egypt,Egiptas
+world.countries,Jordan,Jordanija
+world.countries,Syria,Sirija
+world.countries,Iraq,Irakas
+world.countries,Turkey,Turkija
+world.countries,Iran,Iranas
+world.countries,India,Indija
+world.countries,Pakistan,Pakistanas
+world.countries,Bangladesh,Bangladešas
+world.countries,China,Kinija
+world.countries,Japan,Japonija
+world.countries,Indonesia,Indonezija
+world.countries,Malaysia,Malaizija
+world.countries,Russia,Rusija
+world.countries,Germany,Vokietija
+world.countries,France,Prancūzija
+world.countries,Spain,Ispanija
+world.countries,Italy,Italija
+world.countries,United Kingdom,Jungtinė Karalystė
+world.countries,United States,Jungtinės Valstijos
+world.countries,Canada,Kanada
+world.countries,Brazil,Brazilija
+world.countries,Nigeria,Nigerija
+world.countries,Morocco,Marokas
+world.countries,Australia,Australija
+world.plants_trees,tree,medis
+world.plants_trees,flower,gėlė
+world.plants_trees,rose,rožė
+world.plants_trees,grass,žolė
+world.plants_trees,leaf,lapas
+world.plants_trees,branch,šaka
+world.plants_trees,root,šaknis
+world.plants_trees,seed,sėkla
+world.plants_trees,trunk,kamienas
+world.plants_trees,bush,krūmas
+world.plants_trees,palm tree,palmė
+world.plants_trees,olive tree,alyvmedis
+world.plants_trees,oak,ąžuolas
+world.plants_trees,pine,pušis
+world.plants_trees,bamboo,bambukas
+world.plants_trees,cactus,kaktusas
+world.plants_trees,moss,samanos
+world.plants_trees,petal,žiedlapis
+world.plants_trees,fruit tree,vaismedis
+world.plants_trees,mango tree,mango medis
+world.plants_trees,banana tree,bananmedis
+world.plants_trees,bloom,žydėti
+world.plants_trees,grow,augti
+world.plants_trees,plant,augalas
+world.farm,farm,ūkis
+world.farm,farmer,ūkininkas
+world.farm,field,laukas
+world.farm,crop,derlius
+world.farm,harvest,derliaus nuėmimas
+world.farm,plow,arti
+world.farm,tractor,traktorius
+world.farm,barn,svirnas
+world.farm,irrigation,drėkinimas
+world.farm,wheat,kviečiai
+world.farm,rice,ryžiai
+world.farm,corn,kukurūzai
+world.farm,barley,miežiai
+world.farm,orchard,sodas
+world.farm,greenhouse,šiltnamis
+world.farm,fertilizer,trąša
+world.farm,soil,dirvožemis
+world.farm,scarecrow,baidyklė
+world.farm,well water,šulinio vanduo
+world.farm,hay,šienas
+world.farm,sheep,avis
+world.farm,cow,karvė
+world.farm,goat,ožka
+world.farm,chicken,višta
+world.space,sun,saulė
+world.space,moon,mėnulis
+world.space,star,žvaigždė
+world.space,planet,planeta
+world.space,earth,Žemė
+world.space,Mars,Marsas
+world.space,Jupiter,Jupiteris
+world.space,Saturn,Saturnas
+world.space,galaxy,galaktika
+world.space,sky,dangus
+world.space,cloud,debesis
+world.space,comet,kometa
+world.space,rocket,raketa
+world.space,astronaut,astronautas
+world.space,telescope,teleskopas
+world.space,orbit,orbita
+world.space,eclipse,užtemimas
+world.space,universe,visata
+world.space,satellite,palydovas
+world.space,space,kosmosas
+world.space,light year,šviesmetis
+world.space,crescent moon,jaunas mėnulis
+world.space,full moon,pilnatis
+world.space,night sky,naktinis dangus
+world.environment,nature,gamta
+world.environment,environment,aplinka
+world.environment,pollution,tarša
+world.environment,recycling,perdirbimas
+world.environment,waste,atliekos
+world.environment,climate,klimatas
+world.environment,energy saving,energijos taupymas
+world.environment,solar energy,saulės energija
+world.environment,wind energy,vėjo energija
+world.environment,clean air,švarus oras
+world.environment,drought,sausra
+world.environment,earthquake,žemės drebėjimas
+world.environment,storm,audra
+world.environment,protect,saugoti
+world.environment,save water,taupyti vandenį
+world.environment,plastic,plastikas
+world.environment,trash can,šiukšliadėžė
+world.environment,reuse,naudoti pakartotinai
+world.environment,green,žalias
+world.environment,wildlife,laukinė gamta
+world.environment,natural resources,gamtos ištekliai
+world.environment,planet earth,planeta Žemė
+world.environment,temperature rise,temperatūros kilimas
+world.environment,garbage,šiukšlės
+world.buildings_places,house,namas
+world.buildings_places,apartment,butas
+world.buildings_places,building,pastatas
+world.buildings_places,school,mokykla
+world.buildings_places,hospital,ligoninė
+world.buildings_places,mosque,mečetė
+world.buildings_places,library,biblioteka
+world.buildings_places,bank,bankas
+world.buildings_places,post office,paštas
+world.buildings_places,police station,policijos nuovada
+world.buildings_places,fire station,ugniagesių stotis
+world.buildings_places,market place,turgavietė
+world.buildings_places,park,parkas
+world.buildings_places,museum,muziejus
+world.buildings_places,stadium,stadionas
+world.buildings_places,factory,gamykla
+world.buildings_places,bakery,kepykla
+world.buildings_places,pharmacy,vaistinė
+world.buildings_places,university,universitetas
+world.buildings_places,bridge,tiltas
+world.buildings_places,tower,bokštas
+world.buildings_places,castle,pilis
+world.buildings_places,village,kaimas
+world.buildings_places,city,miestas
+world.buildings_places,street,gatvė
+world.vehicles,car,automobilis
+world.vehicles,bus,autobusas
+world.vehicles,train,traukinys
+world.vehicles,airplane,lėktuvas
+world.vehicles,bicycle,dviratis
+world.vehicles,motorcycle,motociklas
+world.vehicles,truck,sunkvežimis
+world.vehicles,taxi,taksi
+world.vehicles,tram,tramvajus
+world.vehicles,metro,metro
+world.vehicles,helicopter,sraigtasparnis
+world.vehicles,ambulance car,greitosios pagalbos automobilis
+world.vehicles,tractor,traktorius
+world.vehicles,scooter,paspirtukas
+world.vehicles,rickshaw,rikša
+world.vehicles,wheel,ratas
+world.vehicles,engine,variklis
+world.vehicles,fuel,kuras
+world.vehicles,tire,padanga
+world.vehicles,steering wheel,vairas
+world.vehicles,seat belt,saugos diržas
+world.vehicles,brake,stabdys
+world.vehicles,horn,garso signalas
+world.vehicles,license plate,valstybinis numeris
+world.airport,airport,oro uostas
+world.airport,flight,skrydis
+world.airport,ticket,bilietas
+world.airport,boarding pass,įlaipinimo talonas
+world.airport,luggage,bagažas
+world.airport,suitcase,lagaminas
+world.airport,passport control,pasų kontrolė
+world.airport,customs,muitinė
+world.airport,gate,išlaipinimo vartai
+world.airport,runway,kilimo ir tūpimo takas
+world.airport,pilot,pilotas
+world.airport,passenger,keleivis
+world.airport,departure,išvykimas
+world.airport,arrival,atvykimas
+world.airport,delay,vėlavimas
+world.airport,check-in,registracija
+world.airport,window seat,vieta prie lango
+world.airport,security check,saugumo patikra
+world.airport,visa,viza
+world.airport,baggage claim,bagažo atsiėmimas
+world.airport,take off,pakilti
+world.airport,land,nusileisti
+world.airport,round trip,kelionė pirmyn ir atgal
+world.airport,terminal,terminalas
+world.hotel_tourism,hotel,viešbutis
+world.hotel_tourism,room,kambarys
+world.hotel_tourism,reception,registratūra
+world.hotel_tourism,reservation,rezervacija
+world.hotel_tourism,key card,kambario kortelė
+world.hotel_tourism,breakfast included,pusryčiai įskaičiuoti
+world.hotel_tourism,tourist,turistas
+world.hotel_tourism,guide,gidas
+world.hotel_tourism,tour,ekskursija
+world.hotel_tourism,souvenir,suvenyras
+world.hotel_tourism,postcard,atvirukas
+world.hotel_tourism,sightseeing,turistinių vietų apžiūra
+world.hotel_tourism,camera,fotoaparatas
+world.hotel_tourism,map,žemėlapis
+world.hotel_tourism,vacation,atostogos
+world.hotel_tourism,check out,išsiregistruoti
+world.hotel_tourism,room for one,vienvietis kambarys
+world.hotel_tourism,double room,dvivietis kambarys
+world.hotel_tourism,towel service,rankšluosčių paslauga
+world.hotel_tourism,elevator,liftas
+world.hotel_tourism,view,vaizdas
+world.hotel_tourism,ancient site,senovės vietovė
+world.hotel_tourism,travel bag,kelioninis krepšys
+world.sports_fitness,exercise,mankšta
+world.sports_fitness,run,bėgimas
+world.sports_fitness,walk,pasivaikščiojimas
+world.sports_fitness,stretch,tempimas
+world.sports_fitness,push-up,atsispaudimai
+world.sports_fitness,sit-up,pilvo preso pratimai
+world.sports_fitness,yoga,joga
+world.sports_fitness,gym,sporto salė
+world.sports_fitness,coach,treneris
+world.sports_fitness,team sport,komandinis sportas
+world.sports_fitness,match,rungtynės
+world.sports_fitness,goal,įvartis
+world.sports_fitness,referee,teisėjas
+world.sports_fitness,winner,nugalėtojas
+world.sports_fitness,loser,pralaimėtojas
+world.sports_fitness,medal,medalis
+world.sports_fitness,tennis,tenisas
+world.sports_fitness,basketball,krepšinis
+world.sports_fitness,volleyball,tinklinis
+world.sports_fitness,wrestling,imtynės
+world.sports_fitness,archery,šaudymas iš lanko
+world.sports_fitness,jogging,bėgiojimas
+world.sports_fitness,sweat,prakaitas
+world.sports_fitness,warm up,apšilimas
+world.sports_fitness,fit,geros formos
+world.professions,doctor,gydytojas
+world.professions,teacher,mokytojas
+world.professions,engineer,inžinierius
+world.professions,farmer,ūkininkas
+world.professions,driver,vairuotojas
+world.professions,pilot,pilotas
+world.professions,nurse,slaugytoja
+world.professions,lawyer,advokatas
+world.professions,judge,teisėjas
+world.professions,police officer,policininkas
+world.professions,firefighter,ugniagesys
+world.professions,baker,kepėjas
+world.professions,tailor,siuvėjas
+world.professions,carpenter,dailidė
+world.professions,plumber,santechnikas
+world.professions,electrician,elektrikas
+world.professions,mechanic,mechanikas
+world.professions,cook,virėjas
+world.professions,shopkeeper,parduotuvės savininkas
+world.professions,accountant,buhalteris
+world.professions,programmer,programuotojas
+world.professions,writer,rašytojas
+world.professions,artist,menininkas
+world.professions,scientist,mokslininkas
+world.professions,pharmacist,vaistininkas
+world.workplace_tools,computer desk,kompiuterio stalas
+world.workplace_tools,stapler,sąsagėlė
+world.workplace_tools,scissors,žirklės
+world.workplace_tools,ruler,liniuotė
+world.workplace_tools,pencil,pieštukas
+world.workplace_tools,eraser,trintukas
+world.workplace_tools,marker,žymeklis
+world.workplace_tools,notepad,bloknotas
+world.workplace_tools,calculator,skaičiuotuvas
+world.workplace_tools,whiteboard,lenta
+world.workplace_tools,projector,projektorius
+world.workplace_tools,photocopier,kopijavimo aparatas
+world.workplace_tools,paper clip,sąvaržėlė
+world.workplace_tools,helmet,šalmas
+world.workplace_tools,gloves,pirštinės
+world.workplace_tools,safety glasses,apsauginiai akiniai
+world.workplace_tools,uniform,uniforma
+world.workplace_tools,badge,ženkliukas
+world.workplace_tools,forklift,krautuvas
+world.workplace_tools,crane,kranas
+world.workplace_tools,bulldozer,buldozeris
+world.workplace_tools,wheelbarrow,karutis
+world.workplace_tools,workbench,darbo stalas
+world.safety,danger,pavojus
+world.safety,safe,saugus
+world.safety,careful,atsargus
+world.safety,fire,ugnis
+world.safety,fire extinguisher,gesintuvas
+world.safety,emergency exit,avarinis išėjimas
+world.safety,help,pagalba
+world.safety,police,policija
+world.safety,warning,įspėjimas
+world.safety,alarm,signalizacija
+world.safety,first aid kit,pirmosios pagalbos vaistinėlė
+world.safety,seat belt safety,prisisekite saugos diržą
+world.safety,helmet safety,užsidėkite šalmą
+world.safety,crosswalk,pėsčiųjų perėja
+world.safety,traffic light,šviesoforas
+world.safety,red light,raudona šviesa
+world.safety,green light,žalia šviesa
+world.safety,speed limit,greičio apribojimas
+world.safety,accident,avarija
+world.safety,lost,pasiklydęs
+world.safety,slippery,slidu
+world.safety,do not touch,neliesti
+world.safety,no entry,įėjimas draudžiamas
+world.safety,careful driving,vairuokite atsargiai
+world.directions,left,kairė
+world.directions,right,dešinė
+world.directions,straight,tiesiai
+world.directions,up,aukštyn
+world.directions,down,žemyn
+world.directions,here,čia
+world.directions,there,ten
+world.directions,far,toli
+world.directions,near,arti
+world.directions,corner,kampas
+world.directions,intersection,sankryža
+world.directions,turn left,sukti į kairę
+world.directions,turn right,sukti į dešinę
+world.directions,go straight,eiti tiesiai
+world.directions,opposite,priešais
+world.directions,beside,šalia
+world.directions,middle,vidurys
+world.directions,where is,kur yra
+world.directions,distance,atstumas
+world.directions,address,adresas
+world.directions,road sign,kelio ženklas
+world.directions,map reading,žemėlapio skaitymas
+world.directions,lost way,paklysti
+world.directions,route,maršrutas
+world.shapes_sizes,round,apvalus
+world.shapes_sizes,square shape,kvadratinis
+world.shapes_sizes,triangle shape,trikampis
+world.shapes_sizes,oval,ovalus
+world.shapes_sizes,star shape,žvaigždės formos
+world.shapes_sizes,straight line,tiesi linija
+world.shapes_sizes,curve,kreivė
+world.shapes_sizes,big,didelis
+world.shapes_sizes,small,mažas
+world.shapes_sizes,huge,milžiniškas
+world.shapes_sizes,tiny,mažytis
+world.shapes_sizes,wide,platus
+world.shapes_sizes,narrow,siauras
+world.shapes_sizes,long,ilgas
+world.shapes_sizes,thick,storas
+world.shapes_sizes,thin layer,plonas sluoksnis
+world.shapes_sizes,flat,plokščias
+world.shapes_sizes,deep hole,gili duobė
+world.shapes_sizes,pattern,raštas
+world.shapes_sizes,striped,dryžuotas
+world.shapes_sizes,dotted,taškuotas
+world.shapes_sizes,size,dydis
+world.shapes_sizes,shape,forma
+world.shapes_sizes,corner point,kampo viršūnė
+world.materials,wood,mediena
+world.materials,metal,metalas
+world.materials,iron metal,geležis
+world.materials,steel,plienas
+world.materials,gold,auksas
+world.materials,silver,sidabras
+world.materials,copper,varis
+world.materials,aluminum,aliuminis
+world.materials,glass material,stiklas
+world.materials,plastic material,plastikas
+world.materials,rubber,guma
+world.materials,leather,oda
+world.materials,cotton fabric,medvilnė
+world.materials,wool,vilna
+world.materials,silk,šilkas
+world.materials,paper material,popierius
+world.materials,cardboard,kartonas
+world.materials,stone,akmuo
+world.materials,brick,plyta
+world.materials,cement,cementas
+world.materials,clay,molis
+world.materials,concrete,betonas
+world.materials,marble,marmuras
+world.materials,ceramic,keramika
+world.wild_animals,lion,liūtas
+world.wild_animals,tiger,tigras
+world.wild_animals,elephant,dramblys
+world.wild_animals,bear,lokys
+world.wild_animals,wolf,vilkas
+world.wild_animals,fox,lapė
+world.wild_animals,deer,elnias
+world.wild_animals,monkey,beždžionė
+world.wild_animals,giraffe,žirafa
+world.wild_animals,zebra,zebras
+world.wild_animals,camel,kupranugaris
+world.wild_animals,leopard,leopardas
+world.wild_animals,rhinoceros,raganosis
+world.wild_animals,hippopotamus,begemotas
+world.wild_animals,crocodile,krokodilas
+world.wild_animals,snake,gyvatė
+world.wild_animals,turtle,vėžlys
+world.wild_animals,rabbit,triušis
+world.wild_animals,squirrel,voverė
+world.wild_animals,jackal,šakalas
+world.wild_animals,kangaroo,kengūra
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,gazelė
+world.farm_pets,cat,katė
+world.farm_pets,dog,šuo
+world.farm_pets,horse,arklys
+world.farm_pets,donkey,asilas
+world.farm_pets,cow farm,galvijas
+world.farm_pets,buffalo,buivolas
+world.farm_pets,goat farm,naminė ožka
+world.farm_pets,sheep farm,naminė avis
+world.farm_pets,rooster,gaidys
+world.farm_pets,duck,antis
+world.farm_pets,goose,žąsis
+world.farm_pets,pigeon,balandis
+world.farm_pets,parrot,papūga
+world.farm_pets,fish pet,akvariumo žuvelė
+world.farm_pets,hamster,žiurkėnas
+world.farm_pets,kitten,kačiukas
+world.farm_pets,puppy,šuniukas
+world.farm_pets,calf,veršelis
+world.farm_pets,lamb animal,ėriukas
+world.farm_pets,pet food,gyvūnų maistas
+world.farm_pets,pet,augintinis
+world.farm_pets,cage,narvas
+world.farm_pets,leash,pavadėlis
+world.birds_insects,bird,paukštis
+world.birds_insects,eagle,erelis
+world.birds_insects,owl,pelėda
+world.birds_insects,sparrow,žvirblis
+world.birds_insects,crow,varna
+world.birds_insects,falcon,sakalas
+world.birds_insects,peacock,povas
+world.birds_insects,swan,gulbė
+world.birds_insects,ostrich,strutis
+world.birds_insects,penguin,pingvinas
+world.birds_insects,bee,bitė
+world.birds_insects,butterfly,drugelis
+world.birds_insects,ant,skruzdėlė
+world.birds_insects,fly,musė
+world.birds_insects,mosquito,uodas
+world.birds_insects,spider,voras
+world.birds_insects,beetle,vabalas
+world.birds_insects,grasshopper,žiogas
+world.birds_insects,dragonfly,laumžirgis
+world.birds_insects,ladybug,boružė
+world.birds_insects,wing,sparnas
+world.birds_insects,nest,lizdas
+world.birds_insects,feather,plunksna
+world.birds_insects,beehive,avilys
+world.sea_life,fish,žuvies rūšis
+world.sea_life,whale,banginis
+world.sea_life,dolphin,delfinas
+world.sea_life,shark,ryklys
+world.sea_life,octopus,aštuonkojis
+world.sea_life,jellyfish,medūza
+world.sea_life,starfish,jūros žvaigždė
+world.sea_life,seahorse,jūrų arkliukas
+world.sea_life,crab animal,krabas
+world.sea_life,lobster,omaras
+world.sea_life,seal,ruonis
+world.sea_life,turtle sea,jūrų vėžlys
+world.sea_life,clam,moliuskas
+world.sea_life,seaweed,jūros dumbliai
+world.sea_life,fin,pelekas
+world.sea_life,scales,žvynai
+world.sea_life,gills,žiaunos
+world.sea_life,school of fish,žuvų būrys
+life.body_health,skin,oda
+life.body_health,lip,lūpa
+life.body_health,forehead,kakta
+life.body_health,eyebrow,antakis
+life.body_health,eyelash,blakstiena
+life.body_health,palm,delnas
+life.body_health,fist,kumštis
+life.body_health,thumb,nykštys
+life.body_health,nail,nagas
+life.body_health,wrist,riešas
+life.body_health,ankle,kulkšnis
+life.body_health,toe,kojos pirštas
+life.body_health,waist,liemuo
+life.body_health,throat,gerklė
+life.body_health,lung,plaučiai
+life.body_health,kidney,inkstas
+life.body_health,spine,stuburas
+life.body_health,vein,vena
+life.body_health,tear,ašara
+life.body_health,voice,balsas
+life.relationships,man,vyras
+life.relationships,woman,moteris
+life.relationships,boy,berniukas
+life.relationships,girl,mergaitė
+life.relationships,baby,kūdikis
+life.relationships,child,vaikas
+life.relationships,adult,suaugusysis
+life.relationships,elder,senjoras
+life.relationships,people,žmonės
+life.relationships,person,asmuo
+life.relationships,family,šeima
+life.relationships,parents,tėvai
+life.relationships,brother-in-law,svainis
+life.relationships,orphan,našlaitis
+life.relationships,widow,našlė
+life.relationships,leader,lyderis
+life.relationships,member,narys
+life.relationships,group,grupė
+life.relationships,crowd,minia
+life.relationships,pair of friends,draugai
+study.verbs_daily,give,duoti
+study.verbs_daily,take,imti
+study.verbs_daily,make,daryti
+study.verbs_daily,say,sakyti
+study.verbs_daily,tell,pasakoti
+study.verbs_daily,sit,sėdėti
+study.verbs_daily,stand,stovėti
+study.verbs_daily,live,gyventi
+study.verbs_daily,find,rasti
+study.verbs_daily,lose,prarasti
+study.verbs_daily,keep,laikyti
+study.verbs_daily,bring,atnešti
+study.verbs_daily,show,parodyti
+study.verbs_daily,call,kviesti
+study.verbs_daily,try,bandyti
+study.verbs_daily,use,naudoti
+study.verbs_daily,change,keisti
+study.verbs_daily,build,statyti
+study.verbs_daily,break,sulaužyti
+study.verbs_daily,fix,taisyti
+study.verbs_daily,cut,pjauti
+study.verbs_daily,wash,plauti
+study.verbs_daily,cook meal,gaminti valgį
+study.verbs_daily,eat,valgyti
+study.verbs_daily,drink,gerti
+study.verbs_daily,sleep,miegoti
+study.verbs_daily,wake up,pabusti
+study.verbs_daily,wear,dėvėti
+study.verbs_daily,open,atidaryti
+study.verbs_daily,close,uždaryti
+study.verbs_daily,buy,pirkti
+study.verbs_daily,pay for,sumokėti už
+study.verbs_daily,meet,susitikti
+study.verbs_daily,visit,aplankyti
+study.verbs_daily,invite,pakviesti
+study.verbs_daily,thank,padėkoti
+study.verbs_daily,love,mylėti
+study.verbs_daily,smile,šypsotis
+study.verbs_daily,cry,verkti
+study.verbs_daily,shout,šaukti
+study.verbs_daily,whisper,šnibždėti
+study.verbs_daily,teach,mokyti
+study.verbs_daily,count,skaičiuoti
+study.verbs_daily,draw,piešti
+study.verbs_daily,sweep,šluoti
+study.verbs_daily,pray,melstis
+study.verbs_daily,rest,ilsėtis
+study.verbs_daily,born,gimti
+study.verbs_daily,grow up,užaugti
+study.verbs_daily,die,mirti
+life.produce,grape,vynuogės
+life.produce,apple,obuolys
+life.produce,banana,bananas
+life.produce,mango,mangas
+life.produce,watermelon,arbūzas
+life.produce,melon,melionas
+life.produce,pear,kriaušė
+life.produce,peach,persikas
+life.produce,plum,slyva
+life.produce,fig,figa
+life.produce,pomegranate,granatas
+life.produce,strawberry,braškė
+life.produce,guava,gvajava
+life.produce,papaya,papaja
+life.produce,tomato,pomidoras
+life.produce,potato,bulvė
+life.produce,eggplant,baklažanas
+life.produce,cauliflower,žiedinis kopūstas
+life.produce,cabbage,kopūstas
+life.produce,peas,žirniai
+life.produce,beans,pupelės
+life.produce,okra,okra
+life.produce,radish,ridikėlis
+life.produce,beetroot,burokėlis
+life.produce,pumpkin,moliūgas
+life.produce,lettuce,salotos
+life.produce,coriander,kalendra
+life.produce,parsley,petražolė
+life.produce,mint,mėta
+life.produce,green chili,žalioji aitrioji paprika
+life.spices_grains,oil,aliejus
+life.spices_grains,salt,druska
+life.spices_grains,black pepper,juodieji pipirai
+life.spices_grains,cumin,kmynai
+life.spices_grains,turmeric,ciberžolė
+life.spices_grains,cinnamon,cinamonas
+life.spices_grains,cardamom,kardamonas
+life.spices_grains,clove,gvazdikėlis
+life.spices_grains,vinegar,actas
+life.spices_grains,lentils,lęšiai
+life.spices_grains,chickpeas,avinžirniai
+life.spices_grains,oats,avižos
+life.spices_grains,semolina,manų kruopos
+life.spices_grains,yeast,mielės
+life.spices_grains,baking powder,kepimo milteliai
+life.spices_grains,sesame,sezamas
+life.spices_grains,saffron spice,šafranas
+life.spices_grains,ginger root,imbieras
+life.spices_grains,garlic clove,česnako skiltelė
+life.spices_grains,cooking oil,kepimo aliejus
+life.clothing,shirt,marškiniai
+life.clothing,trousers,kelnės
+life.clothing,dress,suknelė
+life.clothing,skirt,sijonas
+life.clothing,coat,paltas
+life.clothing,sweater,megztinis
+life.clothing,belt,diržas
+life.clothing,socks,kojinės
+life.clothing,shoes,batai
+life.clothing,sandals,sandalai
+life.clothing,boots,batai su aulais
+life.clothing,pocket,kišenė
+life.clothing,button,sagė
+life.clothing,zipper,užtrauktukas
+life.clothing,sleeve,rankovė
+life.clothing,collar,apykaklė
+life.clothing,pajamas,pižama
+life.clothing,traditional dress,tautinis kostiumas
+life.clothing,headscarf,skarelė
+life.clothing,turban,turbanas
+life.clothing,cap,kepurė
+life.clothing,raincoat,lietpaltis
+life.clothing,gloves clothing,žieminės pirštinės
+life.clothing,umbrella,skėtis
+life.clothing,uniform clothing,darbo drabužiai
+home.furniture,sofa bed,sofa-lova
+home.furniture,bunk bed,dviaukštė lova
+home.furniture,dressing table,kosmetinis staliukas
+home.furniture,wall shelf,sieninė lentyna
+home.furniture,office chair,biuro kėdė
+home.furniture,folding chair,sulankstoma kėdė
+home.furniture,chest,skrynia
+home.furniture,screen divider,širma
+home.house_rooms,dining room,valgomasis
+home.house_rooms,children's room,vaikų kambarys
+home.house_rooms,prayer room,maldos kambarys
+home.house_rooms,terrace,terasa
+home.house_rooms,porch,veranda
+home.house_rooms,courtyard,vidinis kiemas
+home.house_rooms,pantry,sandėliukas maistui
+home.house_rooms,stairs,laiptai
+home.house_rooms,chimney,kaminas
+home.house_rooms,fence,tvora
+home.tools_repair,paint,dažai
+home.tools_repair,paint roller,dažymo volelis
+home.tools_repair,wire,laidas
+home.tools_repair,pipe,vamzdis
+home.tools_repair,tap,čiaupas
+home.tools_repair,leak,nuotėkis
+home.tools_repair,crack,įtrūkimas
+home.tools_repair,hole,skylė
+home.tools_repair,tool,įrankis
+home.tools_repair,measure,matuoti
+home.tools_repair,tighten,priveržti
+home.tools_repair,loosen,atlaisvinti
+home.tools_repair,paint wall,nudažyti sieną
+home.electronics,earphones,ausinės
+home.electronics,microphone,mikrofonas
+home.electronics,webcam,internetinė kamera
+home.electronics,hard drive,kietasis diskas
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,jutiklinis ekranas
+home.electronics,fan,ventiliatorius
+home.electronics,air conditioner,oro kondicionierius
+home.electronics,heater,šildytuvas
+home.electronics,refrigerator,šaldytuvas
+home.electronics,microwave,mikrobangų krosnelė
+home.electronics,vacuum cleaner,dulkių siurblys
+home.electronics,water heater,vandens šildytuvas
+home.electronics,electric kettle,elektrinis virdulys
+home.electronics,remote battery,pulto baterija
+home.electronics,power cut,elektros dingimas
+home.electronics,turn on,įjungti
+home.electronics,turn off,išjungti
+home.electronics,charge,krauti
+home.electronics,plug in,įkišti į rozetę
+life.drinks,cup of tea,puodelis arbatos
+life.drinks,cup of water,stiklinė vandens
+life.drinks,glass,stiklinė
+life.drinks,bottle,butelis
+life.drinks,jug,ąsotis
+life.drinks,straw,šiaudelis
+life.drinks,sugar in tea,cukrus arbatoje
+life.drinks,black tea,juodoji arbata
+life.drinks,spiced tea,prieskoninė arbata
+life.drinks,sweet drink,saldus gėrimas
+life.drinks,sip,siurbčioti
+life.drinks,quench thirst,numalšinti troškulį
+life.drinks,pour water,pilti vandenį
+life.drinks,boiled water,virintas vanduo
+life.dairy_bakery,paneer,paneer
+life.dairy_bakery,naan,naan
+life.dairy_bakery,roti,roti
+life.dairy_bakery,paratha,paratha
+life.dairy_bakery,sandwich,sumuštinis
+life.dairy_bakery,pizza,pica
+life.dairy_bakery,cereal,pusryčių dribsniai
+life.dairy_bakery,omelette,omletas
+life.dairy_bakery,boiled egg,virtas kiaušinis
+life.dairy_bakery,fried egg,kiaušinienė
+life.dairy_bakery,whipped cream,plakta grietinėlė
+life.dairy_bakery,loaf,kepaliukas
+life.dairy_bakery,crumb,trupinys
+life.dairy_bakery,crust,plutelė
+life.meat_fish,rice and chicken,ryžiai su vištiena
+life.meat_fish,fish curry,žuvies kariai
+life.meat_fish,chicken breast,vištienos krūtinėlė
+life.meat_fish,goat meat,ožkiena
+life.meat_fish,sausage,dešrelė
+life.meat_fish,fresh meat,šviežia mėsa
+life.meat_fish,fishing net,žvejybos tinklas
+life.meat_fish,fishbone,žuvies ašaka
+life.meat_fish,egg,vištos kiaušinis
+life.restaurant,waitress,padavėja
+life.restaurant,buffet,švediškas stalas
+life.restaurant,fast food,greitas maistas
+life.restaurant,café,kavinė
+life.restaurant,canteen,valgykla
+life.restaurant,sweet dish,saldus patiekalas
+life.restaurant,spicy food,aštrus maistas
+life.restaurant,not spicy,neaštrus
+life.restaurant,water please,"vandens, prašau"
+life.restaurant,the bill please,"sąskaitą, prašau"
+life.restaurant,enjoy your meal,gero apetito
+life.restaurant,I am vegetarian,esu vegetaras
+life.restaurant,salt shaker,druskinė
+life.restaurant,tray,padėklas
+life.personal_care,shaving,skutimasis
+life.personal_care,brushing teeth,dantų valymas
+life.personal_care,washing hair,plaukų plovimas
+life.personal_care,trimming nails,nagų karpymas
+life.personal_care,combing hair,šukavimasis
+life.personal_care,ablution,apsiplovimas
+life.personal_care,bathroom mirror,vonios veidrodis
+life.personal_care,bath towel,vonios rankšluostis
+life.personal_care,hair dryer,plaukų džiovintuvas
+life.personal_care,cream,odos kremas
+life.personal_care,henna,chna
+life.personal_care,kohl,kohlis
+life.personal_care,oil massage,masažas su aliejumi
+life.medical,sick,sergantis
+life.medical,sore throat,gerklės skausmas
+life.medical,runny nose,bėganti nosis
+life.medical,sneeze,čiaudulys
+life.medical,dizzy,svaigulys
+life.medical,vomit,vėmimas
+life.medical,diarrhea,viduriavimas
+life.medical,rash,bėrimas
+life.medical,swelling,patinimas
+life.medical,X-ray,rentgenas
+life.medical,vaccination,skiepai
+life.medical,eye drops,akių lašai
+life.medical,cough syrup,kosulio sirupas
+life.medical,painkiller,nuskausminamasis
+life.medical,ointment,tepalas
+life.medical,wheelchair,neįgaliojo vežimėlis
+life.medical,crutches,ramentai
+life.medical,health,sveikata
+life.medical,rest,poilsis
+life.shopping,bargain,derėtis
+life.shopping,sale,išpardavimas
+life.shopping,brand,prekės ženklas
+life.shopping,label,etiketė
+life.shopping,fresh,šviežias
+life.shopping,packet,pakuotė
+life.shopping,weigh,sverti
+life.shopping,scale shop,parduotuvės svarstyklės
+life.shopping,try on,išbandyti
+life.shopping,fitting room,matavimosi kabina
+life.shopping,return,grąžinti
+life.shopping,refund,pinigų grąžinimas
+life.shopping,online shopping,apsipirkimas internetu
+life.shopping,delivery,pristatymas
+life.shopping,order online,užsakyti internetu
+life.shopping,shopping mall,prekybos centras
+life.shopping,grocery store,maisto prekių parduotuvė
+life.hobbies,reading books,knygų skaitymas
+life.hobbies,painting pictures,paveikslų tapymas
+life.hobbies,taking photos,fotografavimas
+life.hobbies,growing plants,augalų auginimas
+life.hobbies,bird watching,paukščių stebėjimas
+life.hobbies,walking in the park,pasivaikščiojimas parke
+life.hobbies,board game,stalo žaidimas
+life.hobbies,carrom,karomas
+life.hobbies,ludo,ludo
+life.hobbies,jigsaw,dėlionė
+life.hobbies,embroidery,siuvinėjimas
+life.hobbies,pottery,keramika
+life.hobbies,woodwork,medžio apdirbimas
+life.hobbies,storytelling,pasakojimas
+life.hobbies,learning languages,kalbų mokymasis
+life.hobbies,memorizing,įsiminimas
+life.hobbies,exploring,tyrinėjimas
