@@ -40,7 +40,7 @@ jobs:
       DF_LANGS: ${{ github.event.inputs.langs }}
       DF_AUDIT: ${{ github.event.inputs.audit }}
     steps:
-    - uses: actions/checkout@v5
+    - uses: actions/checkout@v7
       with:
         ref: claude-dev
         path: src
