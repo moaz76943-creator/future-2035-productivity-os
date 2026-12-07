@@ -384,8 +384,13 @@ class Agent:
             for lang in langs:
                 if not self.time_left():
                     break
+                # A big pile of list words nobody can read yet comes first: more words are worth
+                # less than making the existing ones usable in every app language.
+                big = len(gloss.targets(self.load_pack(lang['code']), self.shared)) > 500
+                if big:
+                    gloss.run(self, lang, self.shared)
                 self.translate(lang)
-                if self.time_left():
+                if not big and self.time_left():
                     gloss.run(self, lang, self.shared)
         except NoModelAvailable:
             self.log('- every model is resting; progress so far is saved')
