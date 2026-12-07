@@ -522,6 +522,7 @@
   "life.family_traits.bg_0902_a1": "طفل صغير",
   "life.family_traits.bg_0903_a1": "صديق مقرب",
   "life.family_traits.bg_0966_a2": "خال",
+  "life.family_traits.bg_0967_a2": "عمة",
   "life.family_traits.bg_0968_a2": "ابن العم",
   "life.family_traits.bg_0969_a2": "جار قريب",
   "life.family_traits.bg_0970_a2": "سعيد جدا",
@@ -959,6 +960,7 @@
   "study.numbers_time.bg_1072_a1": "رقم ثلاثة",
   "study.numbers_time.bg_1073_a1": "رقم أربعة",
   "study.numbers_time.bg_1074_a1": "رقم خمسة",
+  "study.numbers_time.bg_1075_a1": "عشرة",
   "study.numbers_time.bg_1076_a1": "يوم عمل",
   "study.numbers_time.bg_1077_a1": "ساعة كاملة",
   "study.numbers_time.bg_1078_a1": "اليوم بالضبط",
@@ -968,6 +970,7 @@
   "study.numbers_time.bg_1147_a2": "رقم سبعة",
   "study.numbers_time.bg_1148_a2": "رقم ثمانية",
   "study.numbers_time.bg_1149_a2": "رقم تسعة",
+  "study.numbers_time.bg_1150_a2": "مائة",
   "study.numbers_time.bg_1151_a2": "أسبوع كامل",
   "study.numbers_time.bg_1152_a2": "شهر كامل",
   "study.numbers_time.bg_1153_a2": "سنة كاملة",
@@ -1079,6 +1082,7 @@
   "study.polite_phrases.bg_1114_a1": "عفوا",
   "study.polite_phrases.bg_1115_a1": "من فضلك ساعدني",
   "study.polite_phrases.bg_1116_a1": "نعم صحيح تماما",
+  "study.polite_phrases.bg_1117_a1": "لا شكراً",
   "study.polite_phrases.bg_1118_a1": "مع السلامة قريبا",
   "study.polite_phrases.bg_1119_a1": "أهلا بالجميع",
   "study.polite_phrases.bg_1182_a2": "كيف حالك اليوم",
@@ -1128,6 +1132,7 @@
   "study.school.bg_1053_a1": "معلم في الفصل",
   "study.school.bg_1054_a1": "سبورة بيضاء",
   "study.school.bg_1122_a2": "قلم رصاص خشبي",
+  "study.school.bg_1123_a2": "مبراة",
   "study.school.bg_1124_a2": "مسطرة طالب",
   "study.school.bg_1125_a2": "طالب شاب مجتهد",
   "study.school.bg_1126_a2": "امتحان نهائي",
@@ -1136,8 +1141,10 @@
   "study.school.bg_1129_a2": "صفحة كتاب",
   "study.school.bg_1130_a2": "سؤال صعب",
   "study.school.bg_1131_a2": "إجابة صحيحة",
+  "study.school.bg_1819_a1": "قلم رصاص",
   "study.school.bg_1895_a2": "دفتر مدرج",
   "study.school.bg_1896_a2": "حصة مدرسية",
+  "study.school.bg_6214_a2": "امتحان نهائي",
   "study.school.book": "كتاب",
   "study.school.dictionary": "قاموس",
   "study.school.eraser": "ممحاة",
@@ -1161,6 +1168,81 @@
   "study_and_work.career_and_travel.338": "راتب",
   "study_and_work.career_and_travel.341": "وجهة",
   "study_and_work.career_and_travel.342": "أمتعة",
+  "v_bg_01501": "ساندويتش",
+  "v_bg_01503": "بسكويت",
+  "v_bg_01504": "آيس كريم",
+  "v_bg_01505": "شوكولاتة",
+  "v_bg_01506": "زيت زيتون",
+  "v_bg_01507": "لذيذ",
+  "v_bg_01508": "قرنفل",
+  "v_bg_01509": "هال",
+  "v_bg_01510": "كزبرة",
+  "v_bg_01512": "ورق غار",
+  "v_bg_01513": "حبوب",
+  "v_bg_01514": "بازلاء",
+  "v_bg_01515": "سميد",
+  "v_bg_01516": "حبوب كاملة",
+  "v_bg_01518": "ملابس رياضية",
+  "v_bg_01519": "زر",
+  "v_bg_01520": "سحاب",
+  "v_bg_01524": "مقاس الحذاء",
+  "v_bg_01525": "معطف",
+  "v_bg_01526": "صداع",
+  "v_bg_01527": "حمى",
+  "v_bg_01528": "سعال",
+  "v_bg_01529": "أنف مسدود",
+  "v_bg_01530": "جناح مستشفى",
+  "v_bg_01531": "صيدلي",
+  "v_bg_01532": "تعليمات الدواء",
+  "v_bg_01534": "صحي",
+  "v_bg_01535": "صادق",
+  "v_bg_01536": "صبور",
+  "v_bg_01537": "كريم",
+  "v_bg_01538": "متواضع",
+  "v_bg_01539": "شجاع",
+  "v_bg_01540": "هادئ",
+  "v_bg_01541": "ودود",
+  "v_bg_01542": "مسؤول",
+  "v_bg_01543": "مستجيب",
+  "v_bg_01544": "كلية جامعة",
+  "v_bg_01545": "مختبر علمي",
+  "v_bg_01546": "كتاب مدرسي",
+  "v_bg_01547": "شهادة تخرج",
+  "v_bg_01548": "استراحة قصيرة",
+  "v_bg_01549": "ملاحظة مكتوبة",
+  "v_bg_01550": "دفتر ملاحظات",
+  "v_bg_01551": "تقدير جيد",
+  "v_bg_01552": "حقيبة أدوات شخصية",
+  "v_bg_01553": "وثيقة رسمية",
+  "v_bg_01554": "اجتماع فريق",
+  "v_bg_01555": "مشروع بحث",
+  "v_bg_01556": "تقرير سنوي",
+  "v_bg_01558": "تحديث نظام",
+  "v_bg_01559": "نظام قاعدة بيانات",
+  "v_bg_01561": "ماسح مكتب",
+  "v_bg_01562": "ثانية واحدة",
+  "v_bg_01563": "وقت المساء",
+  "v_bg_01564": "منتصف الليل",
+  "v_bg_01565": "تقويم سنوي",
+  "v_bg_01566": "ساعة محددة",
+  "v_bg_01567": "نهاية الأسبوع",
+  "v_bg_01568": "في أي وقت",
+  "v_bg_01569": "من وقت لآخر",
+  "v_bg_01571": "تفكير عميق",
+  "v_bg_01572": "تذكر الاجتماع",
+  "v_bg_01573": "نسيان المفتاح",
+  "v_bg_01574": "شرح الفكرة",
+  "v_bg_01576": "بدء العمل",
+  "v_bg_01577": "إنهاء المهمة",
+  "v_bg_01578": "اختيار الأفضل",
+  "v_bg_01580": "درس مثير",
+  "v_bg_01581": "لذلك",
+  "v_bg_01582": "بدلاً من ذلك",
+  "v_bg_01583": "في الجوار",
+  "v_bg_01584": "بدون",
+  "v_bg_01585": "للتوضيح",
+  "v_bg_01586": "بالتأكيد",
+  "v_bg_01587": "ربما",
   "world.animals_plants.ant": "نملة",
   "world.animals_plants.bee": "نحلة",
   "world.animals_plants.bg_0560": "شجرة",
@@ -3352,6 +3434,11 @@
    "en": "maternal uncle",
    "hi": "मामा"
   },
+  "life.family_traits.bg_0967_a2": {
+   "ar": "عمة",
+   "en": "aunt",
+   "hi": "चाची"
+  },
   "life.family_traits.bg_0968_a2": {
    "ar": "ابن العم",
    "en": "male cousin",
@@ -3851,6 +3938,11 @@
    "ar": "برقوق",
    "en": "plum",
    "hi": "आलूबुखारा"
+  },
+  "life.produce.bg_0317": {
+   "ar": "بقدونس",
+   "en": "parsley",
+   "hi": "अजमोद"
   },
   "life.produce.bg_0828_a1": {
    "ar": "تفاحة حمراء",
@@ -4907,6 +4999,11 @@
    "en": "digit five",
    "hi": "अंक पांच"
   },
+  "study.numbers_time.bg_1075_a1": {
+   "ar": "عشرة",
+   "en": "ten",
+   "hi": "दस"
+  },
   "study.numbers_time.bg_1076_a1": {
    "ar": "يوم عمل",
    "en": "working day",
@@ -4951,6 +5048,11 @@
    "ar": "رقم تسعة",
    "en": "digit nine",
    "hi": "अंक नौ"
+  },
+  "study.numbers_time.bg_1150_a2": {
+   "ar": "مائة",
+   "en": "hundred",
+   "hi": "सौ"
   },
   "study.numbers_time.bg_1151_a2": {
    "ar": "أسبوع كامل",
@@ -5235,6 +5337,16 @@
    "en": "sorry",
    "hi": "माफ़ करें"
   },
+  "study.polite_phrases.bg_0483": {
+   "ar": "مسرور",
+   "en": "pleased",
+   "hi": "प्रसन्न"
+  },
+  "study.polite_phrases.bg_0485": {
+   "ar": "يوم سعيد",
+   "en": "nice day",
+   "hi": "शुभ दिन"
+  },
   "study.polite_phrases.bg_0486": {
    "ar": "شهية طيبة",
    "en": "bon appétit"
@@ -5244,6 +5356,16 @@
    "en": "no problem",
    "hi": "कोई समस्या नहीं"
   },
+  "study.polite_phrases.bg_0488": {
+   "ar": "شكراً",
+   "en": "thank you",
+   "hi": "धन्यवाद"
+  },
+  "study.polite_phrases.bg_0534": {
+   "ar": "مساعدة",
+   "en": "help",
+   "hi": "मदद"
+  },
   "study.polite_phrases.bg_0535": {
    "ar": "لم أفهم",
    "en": "i didn't understand"
@@ -5252,10 +5374,20 @@
    "ar": "هل يمكنك التكرار",
    "en": "can you repeat"
   },
+  "study.polite_phrases.bg_0537": {
+   "ar": "اعمل بجد",
+   "en": "work hard",
+   "hi": "मेहनत करें"
+  },
   "study.polite_phrases.bg_0538": {
    "ar": "نجاح في التعلم",
    "en": "success in learning",
    "hi": "सीखने में सफलता"
+  },
+  "study.polite_phrases.bg_0539": {
+   "ar": "شكراً",
+   "en": "thank you",
+   "hi": "धन्यवाद"
   },
   "study.polite_phrases.bg_0540": {
    "ar": "بسرور كبير",
@@ -5309,6 +5441,11 @@
    "ar": "نعم صحيح تماما",
    "en": "yes absolutely correct",
    "hi": "हाँ बिल्कुल सही"
+  },
+  "study.polite_phrases.bg_1117_a1": {
+   "ar": "لا شكراً",
+   "en": "no thank you",
+   "hi": "नहीं धन्यवाद"
   },
   "study.polite_phrases.bg_1118_a1": {
    "ar": "مع السلامة قريبا",
@@ -5384,6 +5521,11 @@
    "ar": "أتمنى يوما طيبا",
    "en": "wish pleasant day",
    "hi": "सुखद दिन"
+  },
+  "study.school.bg_0368": {
+   "ar": "كيميائي",
+   "en": "chemical",
+   "hi": "रसायन"
   },
   "study.school.bg_0370": {
    "ar": "فصل دراسي",
@@ -5490,6 +5632,11 @@
    "en": "wooden pencil",
    "hi": "लकड़ी की पेंसिल"
   },
+  "study.school.bg_1123_a2": {
+   "ar": "مبراة",
+   "en": "sharpener",
+   "hi": "पेंसिल शार्पनर"
+  },
   "study.school.bg_1124_a2": {
    "ar": "مسطرة طالب",
    "en": "student ruler",
@@ -5530,6 +5677,11 @@
    "en": "correct answer",
    "hi": "सही उत्तर"
   },
+  "study.school.bg_1819_a1": {
+   "ar": "قلم رصاص",
+   "en": "pencil",
+   "hi": "पेंसिल"
+  },
   "study.school.bg_1895_a2": {
    "ar": "دفتر مدرج",
    "en": "lined notebook",
@@ -5539,6 +5691,411 @@
    "ar": "حصة مدرسية",
    "en": "school lesson",
    "hi": "स्कूल पाठ"
+  },
+  "study.school.bg_6214_a2": {
+   "ar": "امتحان نهائي",
+   "en": "final exam",
+   "hi": "अंतिम परीक्षा"
+  },
+  "study_and_work.career_and_travel.336": {
+   "ar": "مقابلة",
+   "en": "interview",
+   "hi": "साक्षात्कार"
+  },
+  "study_and_work.career_and_travel.337": {
+   "ar": "ترقية",
+   "en": "promotion",
+   "hi": "पदोन्नति"
+  },
+  "study_and_work.career_and_travel.338": {
+   "ar": "راتب",
+   "en": "salary",
+   "hi": "वेतन"
+  },
+  "study_and_work.career_and_travel.341": {
+   "ar": "وجهة",
+   "en": "destination",
+   "hi": "गंतव्य"
+  },
+  "study_and_work.career_and_travel.342": {
+   "ar": "أمتعة",
+   "en": "luggage",
+   "hi": "सामान"
+  },
+  "v_bg_01501": {
+   "ar": "ساندويتش",
+   "en": "sandwich",
+   "hi": "सैंडविच"
+  },
+  "v_bg_01503": {
+   "ar": "بسكويت",
+   "en": "biscuit",
+   "hi": "बिस्किट"
+  },
+  "v_bg_01504": {
+   "ar": "آيس كريم",
+   "en": "ice cream",
+   "hi": "आइसक्रीम"
+  },
+  "v_bg_01505": {
+   "ar": "شوكولاتة",
+   "en": "chocolate",
+   "hi": "चॉकलेट"
+  },
+  "v_bg_01506": {
+   "ar": "زيت زيتون",
+   "en": "olive oil",
+   "hi": "जैतून का तेल"
+  },
+  "v_bg_01507": {
+   "ar": "لذيذ",
+   "en": "tasty",
+   "hi": "स्वादिष्ट"
+  },
+  "v_bg_01508": {
+   "ar": "قرنفل",
+   "en": "cloves",
+   "hi": "लौंग"
+  },
+  "v_bg_01509": {
+   "ar": "هال",
+   "en": "cardamom",
+   "hi": "इलायची"
+  },
+  "v_bg_01510": {
+   "ar": "كزبرة",
+   "en": "coriander",
+   "hi": "धनिया"
+  },
+  "v_bg_01512": {
+   "ar": "ورق غار",
+   "en": "bay leaf",
+   "hi": "तेज पत्ता"
+  },
+  "v_bg_01513": {
+   "ar": "حبوب",
+   "en": "grains",
+   "hi": "अनाज"
+  },
+  "v_bg_01514": {
+   "ar": "بازلاء",
+   "en": "peas",
+   "hi": "मटर"
+  },
+  "v_bg_01515": {
+   "ar": "سميد",
+   "en": "semolina",
+   "hi": "सूजी"
+  },
+  "v_bg_01516": {
+   "ar": "حبوب كاملة",
+   "en": "whole grains",
+   "hi": "साबुत अनाज"
+  },
+  "v_bg_01518": {
+   "ar": "ملابس رياضية",
+   "en": "sportswear",
+   "hi": "खेल के कपड़े"
+  },
+  "v_bg_01519": {
+   "ar": "زر",
+   "en": "button",
+   "hi": "बटन"
+  },
+  "v_bg_01520": {
+   "ar": "سحاب",
+   "en": "zipper",
+   "hi": "ज़िप"
+  },
+  "v_bg_01524": {
+   "ar": "مقاس الحذاء",
+   "en": "shoe size",
+   "hi": "जूते का नंबर"
+  },
+  "v_bg_01525": {
+   "ar": "معطف",
+   "en": "coat",
+   "hi": "कोट"
+  },
+  "v_bg_01526": {
+   "ar": "صداع",
+   "en": "headache",
+   "hi": "सिरदर्द"
+  },
+  "v_bg_01527": {
+   "ar": "حمى",
+   "en": "fever",
+   "hi": "बुखार"
+  },
+  "v_bg_01528": {
+   "ar": "سعال",
+   "en": "cough",
+   "hi": "खांसी"
+  },
+  "v_bg_01529": {
+   "ar": "أنف مسدود",
+   "en": "stuffy nose",
+   "hi": "बंद नाक"
+  },
+  "v_bg_01530": {
+   "ar": "جناح مستشفى",
+   "en": "hospital ward",
+   "hi": "अस्पताल वार्ड"
+  },
+  "v_bg_01531": {
+   "ar": "صيدلي",
+   "en": "pharmacist",
+   "hi": "फार्मासिस्ट"
+  },
+  "v_bg_01532": {
+   "ar": "تعليمات الدواء",
+   "en": "medicine instructions",
+   "hi": "दवा निर्देश"
+  },
+  "v_bg_01534": {
+   "ar": "صحي",
+   "en": "healthy",
+   "hi": "स्वस्थ"
+  },
+  "v_bg_01535": {
+   "ar": "صادق",
+   "en": "honest",
+   "hi": "ईमानदार"
+  },
+  "v_bg_01536": {
+   "ar": "صبور",
+   "en": "patient",
+   "hi": "धैर्यवान"
+  },
+  "v_bg_01537": {
+   "ar": "كريم",
+   "en": "generous",
+   "hi": "उदार"
+  },
+  "v_bg_01538": {
+   "ar": "متواضع",
+   "en": "modest",
+   "hi": "विनम्र"
+  },
+  "v_bg_01539": {
+   "ar": "شجاع",
+   "en": "brave",
+   "hi": "बहादुर"
+  },
+  "v_bg_01540": {
+   "ar": "هادئ",
+   "en": "calm",
+   "hi": "शांत"
+  },
+  "v_bg_01541": {
+   "ar": "ودود",
+   "en": "friendly",
+   "hi": "मिलनसार"
+  },
+  "v_bg_01542": {
+   "ar": "مسؤول",
+   "en": "responsible",
+   "hi": "जिम्मेदार"
+  },
+  "v_bg_01543": {
+   "ar": "مستجيب",
+   "en": "responsive",
+   "hi": "संवेदनशील"
+  },
+  "v_bg_01544": {
+   "ar": "كلية جامعة",
+   "en": "university faculty",
+   "hi": "विश्वविद्यालय संकाय"
+  },
+  "v_bg_01545": {
+   "ar": "مختبر علمي",
+   "en": "science lab",
+   "hi": "विज्ञान प्रयोगशाला"
+  },
+  "v_bg_01546": {
+   "ar": "كتاب مدرسي",
+   "en": "school textbook",
+   "hi": "स्कूल पाठ्यपुस्तक"
+  },
+  "v_bg_01547": {
+   "ar": "شهادة تخرج",
+   "en": "graduation diploma",
+   "hi": "स्नातक डिप्लोमा"
+  },
+  "v_bg_01548": {
+   "ar": "استراحة قصيرة",
+   "en": "short break",
+   "hi": "छोटा ब्रेक"
+  },
+  "v_bg_01549": {
+   "ar": "ملاحظة مكتوبة",
+   "en": "written note",
+   "hi": "लिखित नोट"
+  },
+  "v_bg_01550": {
+   "ar": "دفتر ملاحظات",
+   "en": "notebook",
+   "hi": "नोटबुक"
+  },
+  "v_bg_01551": {
+   "ar": "تقدير جيد",
+   "en": "good grade",
+   "hi": "अच्छा ग्रेड"
+  },
+  "v_bg_01552": {
+   "ar": "حقيبة أدوات شخصية",
+   "en": "toiletry bag",
+   "hi": "टॉयलेट्री बैग"
+  },
+  "v_bg_01553": {
+   "ar": "وثيقة رسمية",
+   "en": "official document",
+   "hi": "आधिकारिक दस्तावेज"
+  },
+  "v_bg_01554": {
+   "ar": "اجتماع فريق",
+   "en": "team meeting",
+   "hi": "टीम बैठक"
+  },
+  "v_bg_01555": {
+   "ar": "مشروع بحث",
+   "en": "research project",
+   "hi": "शोध परियोजना"
+  },
+  "v_bg_01556": {
+   "ar": "تقرير سنوي",
+   "en": "annual report",
+   "hi": "वार्षिक रिपोर्ट"
+  },
+  "v_bg_01558": {
+   "ar": "تحديث نظام",
+   "en": "system update",
+   "hi": "सिस्टम अपडेट"
+  },
+  "v_bg_01559": {
+   "ar": "نظام قاعدة بيانات",
+   "en": "database system",
+   "hi": "डेटाबेस सिस्टम"
+  },
+  "v_bg_01561": {
+   "ar": "ماسح مكتب",
+   "en": "office scanner",
+   "hi": "ऑफिस स्कैनर"
+  },
+  "v_bg_01562": {
+   "ar": "ثانية واحدة",
+   "en": "one second",
+   "hi": "एक सेकंड"
+  },
+  "v_bg_01563": {
+   "ar": "وقت المساء",
+   "en": "evening time",
+   "hi": "शाम का समय"
+  },
+  "v_bg_01564": {
+   "ar": "منتصف الليل",
+   "en": "midnight",
+   "hi": "आधी रात"
+  },
+  "v_bg_01565": {
+   "ar": "تقويم سنوي",
+   "en": "annual calendar",
+   "hi": "वार्षिक कैलेंडर"
+  },
+  "v_bg_01566": {
+   "ar": "ساعة محددة",
+   "en": "specific hour",
+   "hi": "निश्चित घंटा"
+  },
+  "v_bg_01567": {
+   "ar": "نهاية الأسبوع",
+   "en": "end of week",
+   "hi": "सप्ताह का अंत"
+  },
+  "v_bg_01568": {
+   "ar": "في أي وقت",
+   "en": "anytime",
+   "hi": "कभी भी"
+  },
+  "v_bg_01569": {
+   "ar": "من وقت لآخر",
+   "en": "occasionally",
+   "hi": "कभी कभी"
+  },
+  "v_bg_01571": {
+   "ar": "تفكير عميق",
+   "en": "think deeply",
+   "hi": "गहराई से सोचना"
+  },
+  "v_bg_01572": {
+   "ar": "تذكر الاجتماع",
+   "en": "remember meeting",
+   "hi": "बैठक याद रखना"
+  },
+  "v_bg_01573": {
+   "ar": "نسيان المفتاح",
+   "en": "forget key",
+   "hi": "चाबी भूलना"
+  },
+  "v_bg_01574": {
+   "ar": "شرح الفكرة",
+   "en": "explain idea",
+   "hi": "विचार समझाना"
+  },
+  "v_bg_01576": {
+   "ar": "بدء العمل",
+   "en": "start work",
+   "hi": "काम शुरू करना"
+  },
+  "v_bg_01577": {
+   "ar": "إنهاء المهمة",
+   "en": "finish task",
+   "hi": "कार्य पूरा करना"
+  },
+  "v_bg_01578": {
+   "ar": "اختيار الأفضل",
+   "en": "choose best",
+   "hi": "सर्वश्रेष्ठ चुनना"
+  },
+  "v_bg_01580": {
+   "ar": "درس مثير",
+   "en": "interesting lesson",
+   "hi": "दिलचस्प पाठ"
+  },
+  "v_bg_01581": {
+   "ar": "لذلك",
+   "en": "therefore",
+   "hi": "इसलिए"
+  },
+  "v_bg_01582": {
+   "ar": "بدلاً من ذلك",
+   "en": "instead",
+   "hi": "इसके बजाय"
+  },
+  "v_bg_01583": {
+   "ar": "في الجوار",
+   "en": "nearby",
+   "hi": "आसपास"
+  },
+  "v_bg_01584": {
+   "ar": "بدون",
+   "en": "without",
+   "hi": "बिना"
+  },
+  "v_bg_01585": {
+   "ar": "للتوضيح",
+   "en": "for clarification",
+   "hi": "स्पष्टीकरण के लिए"
+  },
+  "v_bg_01586": {
+   "ar": "بالتأكيد",
+   "en": "of course",
+   "hi": "बिल्कुल ठीक"
+  },
+  "v_bg_01587": {
+   "ar": "ربما",
+   "en": "probably",
+   "hi": "शायद"
   }
  },
  "items": {
