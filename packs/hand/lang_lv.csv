@@ -1,0 +1,1812 @@
+branch,en,lv
+home.furniture,chair,krēsls
+home.furniture,table,galds
+home.furniture,sofa,dīvāns
+home.furniture,bed,gulta
+home.furniture,wardrobe,drēbju skapis
+home.furniture,bookshelf,grāmatplaukts
+home.furniture,desk,rakstāmgalds
+home.furniture,drawer,atvilktne
+home.furniture,stool,ķeblis
+home.furniture,armchair,atpūtas krēsls
+home.furniture,cabinet,skapis
+home.furniture,shelf,plaukts
+home.furniture,dining table,ēdamgalds
+home.furniture,coffee table,kafijas galdiņš
+home.furniture,mirror,spogulis
+home.furniture,carpet,paklājs
+home.furniture,curtain,aizkars
+home.furniture,cushion,dīvāna spilvens
+home.furniture,bench,sols
+home.furniture,cupboard,trauku skapis
+home.furniture,crib,bērnu gultiņa
+home.furniture,hanger,pakaramais
+home.furniture,shoe rack,apavu plaukts
+home.furniture,nightstand,naktsgaldiņš
+home.house_rooms,living room,dzīvojamā istaba
+home.house_rooms,bedroom,guļamistaba
+home.house_rooms,kitchen,virtuve
+home.house_rooms,bathroom,vannasistaba
+home.house_rooms,toilet,tualete
+home.house_rooms,hall,priekštelpa
+home.house_rooms,balcony,balkons
+home.house_rooms,garage,garāža
+home.house_rooms,attic,bēniņi
+home.house_rooms,basement,pagrabs
+home.house_rooms,roof,jumts
+home.house_rooms,corridor,gaitenis
+home.house_rooms,staircase,kāpnes
+home.house_rooms,yard,pagalms
+home.house_rooms,garden,dārzs
+home.house_rooms,guest room,viesu istaba
+home.house_rooms,study room,kabinets
+home.house_rooms,storeroom,pieliekamais
+home.house_rooms,laundry room,veļas mazgātava
+home.house_rooms,entrance,ieeja
+home.house_rooms,ceiling,griesti
+home.house_rooms,floor,grīda
+home.house_rooms,wall,siena
+home.house_rooms,window sill,palodze
+home.tools_repair,hammer,āmurs
+home.tools_repair,screwdriver,skrūvgriezis
+home.tools_repair,wrench,uzgriežņu atslēga
+home.tools_repair,pliers,knaibles
+home.tools_repair,saw,zāģis
+home.tools_repair,drill,urbis
+home.tools_repair,nail,nagla
+home.tools_repair,screw,skrūve
+home.tools_repair,bolt,
+home.tools_repair,nut,uzgrieznis
+home.tools_repair,ladder,trepes
+home.tools_repair,toolbox,darbarīku kaste
+home.tools_repair,tape measure,mērlente
+home.tools_repair,glue,līme
+home.tools_repair,paintbrush,ota
+home.tools_repair,sandpaper,smilšpapīrs
+home.tools_repair,spirit level,līmeņrādis
+home.tools_repair,flashlight,kabatas lukturis
+home.tools_repair,extension cord,pagarinātājs
+home.tools_repair,spanner,dakšatslēga
+home.tools_repair,chisel,kalts
+home.tools_repair,shovel,lāpsta
+home.tools_repair,rope,virve
+home.tools_repair,repair,remonts
+home.electronics,television,televizors
+home.electronics,remote control,tālvadības pults
+home.electronics,computer,dators
+home.electronics,laptop,portatīvais dators
+home.electronics,tablet,planšetdators
+home.electronics,mobile phone,mobilais tālrunis
+home.electronics,charger,lādētājs
+home.electronics,battery,baterija
+home.electronics,headset,austiņas ar mikrofonu
+home.electronics,keyboard,tastatūra
+home.electronics,computer mouse,pele
+home.electronics,monitor,monitors
+home.electronics,printer,printeris
+home.electronics,camera,fotoaparāts
+home.electronics,router,maršrutētājs
+home.electronics,cable,kabelis
+home.electronics,plug,kontaktdakša
+home.electronics,socket,rozete
+home.electronics,switch,slēdzis
+home.electronics,power bank,ārējā baterija
+home.electronics,speaker,skaļrunis
+home.electronics,display,displejs
+home.electronics,flash drive,zibatmiņa
+home.electronics,smart watch,viedpulkstenis
+home.bedding_laundry,pillow,spilvens
+home.bedding_laundry,blanket,sega
+home.bedding_laundry,bed sheet,palags
+home.bedding_laundry,mattress,matracis
+home.bedding_laundry,quilt,dūnu sega
+home.bedding_laundry,pillowcase,spilvendrāna
+home.bedding_laundry,duvet,vatēta sega
+home.bedding_laundry,detergent,mazgāšanas līdzeklis
+home.bedding_laundry,washing machine,veļas mazgājamā mašīna
+home.bedding_laundry,clothesline,veļas aukla
+home.bedding_laundry,clothes peg,veļas knaģis
+home.bedding_laundry,iron,gludeklis
+home.bedding_laundry,ironing board,gludināmais dēlis
+home.bedding_laundry,laundry basket,veļas grozs
+home.bedding_laundry,fabric softener,veļas mīkstinātājs
+home.bedding_laundry,stain,traips
+home.bedding_laundry,dryer,veļas žāvētājs
+home.bedding_laundry,folded clothes,salocīta veļa
+home.bedding_laundry,bed cover,gultas pārsegs
+home.bedding_laundry,prayer mat,lūgšanu paklājiņš
+home.cooking_tools,pot,katls
+home.cooking_tools,pan,panna
+home.cooking_tools,frying pan,cepamā panna
+home.cooking_tools,kettle,tējkanna
+home.cooking_tools,ladle,smeļamais kauss
+home.cooking_tools,spatula,lāpstiņa
+home.cooking_tools,whisk,putotājs
+home.cooking_tools,grater,rīve
+home.cooking_tools,colander,caurduris
+home.cooking_tools,cutting board,griešanas dēlis
+home.cooking_tools,rolling pin,mīklas rullis
+home.cooking_tools,measuring cup,mērtrauks
+home.cooking_tools,pressure cooker,spiedkatls
+home.cooking_tools,teapot,tējas kanniņa
+home.cooking_tools,tongs,virtuves knaibles
+home.cooking_tools,peeler,nazis kartupeļu mizošanai
+home.cooking_tools,baking tray,cepešpanna
+home.cooking_tools,lid,vāks
+home.cooking_tools,mortar and pestle,piesta
+home.cooking_tools,oven mitt,virtuves cimds
+home.cooking_tools,blender,blenderis
+home.cooking_tools,strainer,siets
+home.cooking_tools,apron,priekšauts
+home.doors_windows,door,durvis
+home.doors_windows,window,logs
+home.doors_windows,handle,rokturis
+home.doors_windows,lock,slēdzene
+home.doors_windows,key,atslēga
+home.doors_windows,doorbell,durvju zvans
+home.doors_windows,hinge,eņģe
+home.doors_windows,gate,vārti
+home.doors_windows,glass,stikls
+home.doors_windows,curtain rod,aizkaru stienis
+home.doors_windows,shutter,slēģi
+home.doors_windows,doorway,durvju ailē
+home.doors_windows,frame,ietvars
+home.doors_windows,screen door,sietiņa durvis
+home.doors_windows,blinds,žalūzijas
+home.doors_windows,peephole,actiņa durvīs
+home.doors_windows,latch,aizbīdnis
+home.doors_windows,knock,klauvēšana
+home.decor_light,lamp,lampa
+home.decor_light,light bulb,spuldze
+home.decor_light,chandelier,lustra
+home.decor_light,candle,svece
+home.decor_light,vase,vāze
+home.decor_light,picture frame,bilžu rāmis
+home.decor_light,painting,gleznojums
+home.decor_light,wallpaper,tapetes
+home.decor_light,clock,pulkstenis
+home.decor_light,rug,nelielais paklājs
+home.decor_light,flower pot,puķu pods
+home.decor_light,night light,naktslampiņa
+home.decor_light,lantern,laterna
+home.decor_light,shade,abažūrs
+home.decor_light,ornament,rotājums
+home.decor_light,sunlight,saules gaisma
+home.decor_light,shadow,ēna
+home.decor_light,bright,spilgts
+home.decor_light,dim,blāvs
+life.drinks,water,ūdens
+life.drinks,juice,sula
+life.drinks,tea,tēja
+life.drinks,coffee,kafija
+life.drinks,milk,piens
+life.drinks,lemonade,limonāde
+life.drinks,orange juice,apelsīnu sula
+life.drinks,apple juice,ābolu sula
+life.drinks,mineral water,minerālūdens
+life.drinks,sparkling water,gāzēts ūdens
+life.drinks,soda,bezalkoholiskais dzēriens
+life.drinks,smoothie,smūtijs
+life.drinks,milkshake,piena kokteilis
+life.drinks,green tea,zaļā tēja
+life.drinks,mint tea,piparmētru tēja
+life.drinks,hot chocolate,karstā šokolāde
+life.drinks,buttermilk,paniņas
+life.drinks,yogurt drink,jogurta dzēriens
+life.drinks,coconut water,kokosriekstu ūdens
+life.drinks,pomegranate juice,granātābolu sula
+life.drinks,carrot juice,burkānu sula
+life.drinks,ice,ledus
+life.drinks,cold drink,auksts dzēriens
+life.drinks,hot drink,karsts dzēriens
+life.drinks,thirsty,izslāpis
+life.dairy_bakery,bread,maize
+life.dairy_bakery,butter,sviests
+life.dairy_bakery,cheese,siers
+life.dairy_bakery,yogurt,jogurts
+life.dairy_bakery,cream,krējums
+life.dairy_bakery,cake,kūka
+life.dairy_bakery,biscuit,cepums
+life.dairy_bakery,toast,grauzdiņš
+life.dairy_bakery,bun,maizīte
+life.dairy_bakery,croissant,kruasāns
+life.dairy_bakery,flour,milti
+life.dairy_bakery,dough,mīkla
+life.dairy_bakery,bakery,maiznīca
+life.dairy_bakery,pie,pīrāgs
+life.dairy_bakery,muffin,mafins
+life.dairy_bakery,baguette,bagete
+life.dairy_bakery,flatbread,plāna maize
+life.dairy_bakery,fresh cheese,svaigs siers
+life.dairy_bakery,ghee,attaukots sviests
+life.dairy_bakery,cream cheese,krēmsiers
+life.dairy_bakery,sliced bread,šķēlēta maize
+life.dairy_bakery,whole wheat bread,pilngraudu maize
+life.dairy_bakery,egg,ola
+life.dairy_bakery,baked,cepts
+life.meat_fish,chicken,vista
+life.meat_fish,beef,liellopu gaļa
+life.meat_fish,lamb,jēra gaļa
+life.meat_fish,mutton,aitas gaļa
+life.meat_fish,fish,zivs
+life.meat_fish,shrimp,garnele
+life.meat_fish,tuna,tuncis
+life.meat_fish,salmon,lasis
+life.meat_fish,minced meat,malta gaļa
+life.meat_fish,meatball,kotlete
+life.meat_fish,kebab,kebabs
+life.meat_fish,grilled chicken,grilēta vista
+life.meat_fish,roast,cepetis
+life.meat_fish,steak,steiks
+life.meat_fish,liver,aknas
+life.meat_fish,turkey,tītars
+life.meat_fish,sardine,sardīne
+life.meat_fish,crab,krabis
+life.meat_fish,fish fillet,zivs fileja
+life.meat_fish,bone broth,kaulu buljons
+life.meat_fish,halal meat,halal gaļa
+life.meat_fish,fresh fish,svaiga zivs
+life.meat_fish,frozen meat,saldēta gaļa
+life.meat_fish,butcher,miesnieks
+life.sweets_snacks,chocolate,šokolāde
+life.sweets_snacks,candy,konfekte
+life.sweets_snacks,ice cream,saldējums
+life.sweets_snacks,cookie,cepumiņš
+life.sweets_snacks,chips,čipsi
+life.sweets_snacks,popcorn,popkorns
+life.sweets_snacks,nuts,rieksti
+life.sweets_snacks,almond,mandele
+life.sweets_snacks,peanut,zemesrieksts
+life.sweets_snacks,cashew,indijas rieksts
+life.sweets_snacks,raisin,rozīnes
+life.sweets_snacks,dates,datoles
+life.sweets_snacks,honey,medus
+life.sweets_snacks,jam,ievārījums
+life.sweets_snacks,pudding,pudiņš
+life.sweets_snacks,sweet,našķis
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,virtulis
+life.sweets_snacks,dried fruit,žāvēti augļi
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,pankūka
+life.sweets_snacks,snack,uzkoda
+life.sweets_snacks,sugar,cukurs
+life.sweets_snacks,sweetness,saldums
+life.sweets_snacks,dessert,deserts
+life.cooking_methods,boil,vārīt
+life.cooking_methods,fry,cept pannā
+life.cooking_methods,bake,cept krāsnī
+life.cooking_methods,grill,cept uz restēm
+life.cooking_methods,steam,tvaicēt
+life.cooking_methods,roast,
+life.cooking_methods,stir,maisīt
+life.cooking_methods,chop,sasmalcināt
+life.cooking_methods,slice,sagriezt šķēlēs
+life.cooking_methods,peel,mizot
+life.cooking_methods,mix,samaisīt
+life.cooking_methods,knead,mīcīt
+life.cooking_methods,pour,liet
+life.cooking_methods,season,garšot ar garšvielām
+life.cooking_methods,wash vegetables,nomazgāt dārzeņus
+life.cooking_methods,cook,gatavot
+life.cooking_methods,heat,sasildīt
+life.cooking_methods,cool down,atdzesēt
+life.cooking_methods,taste,nogaršot
+life.cooking_methods,serve,pasniegt
+life.cooking_methods,stew,sautējums
+life.cooking_methods,sprinkle,apbērt
+life.cooking_methods,cut into cubes,sagriezt kubiņos
+life.cooking_methods,cooked,vārīts
+life.restaurant,restaurant,restorāns
+life.restaurant,menu,ēdienkarte
+life.restaurant,waiter,viesmīlis
+life.restaurant,bill,rēķins
+life.restaurant,table for two,galds diviem
+life.restaurant,order,pasūtījums
+life.restaurant,breakfast,brokastis
+life.restaurant,lunch,pusdienas
+life.restaurant,dinner,vakariņas
+life.restaurant,starter,uzkoda pirms ēdiena
+life.restaurant,main course,pamatēdiens
+life.restaurant,tip,dzeramnauda
+life.restaurant,napkin,salvete
+life.restaurant,plate,šķīvis
+life.restaurant,fork,dakšiņa
+life.restaurant,spoon,karote
+life.restaurant,knife,nazis
+life.restaurant,cup,tase
+life.restaurant,bowl,bļoda
+life.restaurant,reservation,rezervācija
+life.restaurant,delicious,gards
+life.restaurant,hungry,izsalcis
+life.restaurant,full,paēdis
+life.restaurant,takeaway,ēdiens līdzņemšanai
+life.restaurant,chef,pavārs
+life.personal_care,soap,ziepes
+life.personal_care,shampoo,šampūns
+life.personal_care,toothbrush,zobu suka
+life.personal_care,toothpaste,zobu pasta
+life.personal_care,towel,dvielis
+life.personal_care,comb,ķemme
+life.personal_care,razor,bārdas nazis
+life.personal_care,perfume,smaržas
+life.personal_care,lotion,losjons
+life.personal_care,sunscreen,saules aizsargkrēms
+life.personal_care,nail clipper,nagu šķērītes
+life.personal_care,tissue,papīra salvete
+life.personal_care,deodorant,dezodorants
+life.personal_care,hair oil,matu eļļa
+life.personal_care,cotton,vate
+life.personal_care,mouthwash,mutes skalojamais
+life.personal_care,miswak,
+life.personal_care,face wash,sejas mazgāšanas līdzeklis
+life.personal_care,hand wash,roku ziepes
+life.personal_care,bath,peldēšanās
+life.personal_care,haircut,matu griešana
+life.personal_care,beard,bārda
+life.personal_care,clean hands,tīras rokas
+life.personal_care,hygiene,higiēna
+life.personal_care,mirror,spogulis
+life.medical,medicine,zāles
+life.medical,tablet,tablete
+life.medical,syrup,sīrups
+life.medical,injection,injekcija
+life.medical,bandage,pārsējs
+life.medical,thermometer,termometrs
+life.medical,fever,drudzis
+life.medical,cough,klepus
+life.medical,cold,saaukstēšanās
+life.medical,headache,galvassāpes
+life.medical,stomachache,vēdersāpes
+life.medical,toothache,zobu sāpes
+life.medical,pain,sāpes
+life.medical,wound,brūce
+life.medical,first aid,pirmā palīdzība
+life.medical,ambulance,ātrā palīdzība
+life.medical,pharmacy,aptieka
+life.medical,nurse,medmāsa
+life.medical,dentist,zobārsts
+life.medical,patient,pacients
+life.medical,prescription,recepte
+life.medical,surgery,operācija
+life.medical,recovery,atveseļošanās
+life.medical,healthy,vesels
+life.personality,kind,laipns
+life.personality,honest,godīgs
+life.personality,brave,drosmīgs
+life.personality,patient,pacietīgs
+life.personality,polite,pieklājīgs
+life.personality,generous,devīgs
+life.personality,funny,jautrs
+life.personality,smart,gudrs
+life.personality,shy,kautrīgs
+life.personality,lazy,slinks
+life.personality,hardworking,strādīgs
+life.personality,calm,mierīgs
+life.personality,curious,ziņkārīgs
+life.personality,careful,piesardzīgs
+life.personality,creative,radošs
+life.personality,modest,pieticīgs
+life.personality,trustworthy,uzticams
+life.personality,friendly,draudzīgs
+life.personality,determined,apņēmīgs
+life.personality,grateful,pateicīgs
+life.personality,stubborn,stūrgalvīgs
+life.personality,responsible,atbildīgs
+life.personality,selfish,savtīgs
+life.personality,cheerful,priecīgs
+life.relationships,friend,draugs
+life.relationships,neighbor,kaimiņš
+life.relationships,colleague,kolēģis
+life.relationships,classmate,klasesbiedrs
+life.relationships,teacher,skolotājs
+life.relationships,guest,viesis
+life.relationships,host,saimnieks
+life.relationships,relative,radinieks
+life.relationships,cousin,brālēns
+life.relationships,uncle,tēvocis
+life.relationships,aunt,krustmāte
+life.relationships,grandfather,vectēvs
+life.relationships,grandmother,vecmāmiņa
+life.relationships,nephew,brāļadēls
+life.relationships,niece,brāļameita
+life.relationships,twin,dvīnis
+life.relationships,husband,vīrs
+life.relationships,wife,sieva
+life.relationships,in-laws,sievasvecāki
+life.relationships,stranger,svešinieks
+life.relationships,community,kopiena
+life.relationships,trust,uzticēšanās
+life.relationships,help,palīdzība
+life.relationships,visit,apmeklējums
+life.relationships,promise,solījums
+life.shopping,shop,veikals
+life.shopping,market,tirgus
+life.shopping,supermarket,lielveikals
+life.shopping,price,cena
+life.shopping,discount,atlaide
+life.shopping,cash,skaidra nauda
+life.shopping,credit card,kredītkarte
+life.shopping,receipt,čeks
+life.shopping,basket,grozs
+life.shopping,shopping cart,iepirkumu ratiņi
+life.shopping,cashier,kasieris
+life.shopping,customer,pircējs
+life.shopping,seller,pārdevējs
+life.shopping,buy,pirkt
+life.shopping,sell,pārdot
+life.shopping,pay,maksāt
+life.shopping,change,atlikums
+life.shopping,expensive,dārgs
+life.shopping,cheap,lēts
+life.shopping,size,izmērs
+life.shopping,fit,derēt
+life.shopping,bag,soma
+life.shopping,shopping list,iepirkumu saraksts
+life.shopping,open,atvērts
+life.shopping,closed,slēgts
+life.hobbies,reading,lasīšana
+life.hobbies,drawing,zīmēšana
+life.hobbies,painting,gleznošana
+life.hobbies,photography,fotografēšana
+life.hobbies,gardening,dārzkopība
+life.hobbies,cooking,ēdiena gatavošana
+life.hobbies,fishing,zvejošana
+life.hobbies,hiking,pārgājieni
+life.hobbies,cycling,riteņbraukšana
+life.hobbies,swimming,peldēšana
+life.hobbies,chess,šahs
+life.hobbies,puzzle,puzle
+life.hobbies,collecting,kolekcionēšana
+life.hobbies,knitting,adīšana
+life.hobbies,sewing,šūšana
+life.hobbies,writing,rakstīšana
+life.hobbies,calligraphy,kaligrāfija
+life.hobbies,travel,ceļošana
+life.hobbies,camping,kempings
+life.hobbies,football,futbols
+life.hobbies,cricket,krikets
+life.hobbies,badminton,badmintons
+life.hobbies,volunteering,brīvprātīgais darbs
+life.hobbies,learning,mācīšanās
+life.kids_play,toy,rotaļlieta
+life.kids_play,ball,bumba
+life.kids_play,doll,lelle
+life.kids_play,puzzle piece,puzles gabaliņš
+life.kids_play,building blocks,klucīši
+life.kids_play,slide,slidkalniņš
+life.kids_play,swing,šūpoles
+life.kids_play,playground,rotaļu laukums
+life.kids_play,kite,pūķis
+life.kids_play,balloon,balons
+life.kids_play,crayon,krāsainie zīmuļi
+life.kids_play,coloring book,krāsojamā grāmata
+life.kids_play,story,stāsts
+life.kids_play,hide and seek,paslēpes
+life.kids_play,jump rope,lecamaukla
+life.kids_play,marbles,bumbiņas
+life.kids_play,toy car,rotaļu automašīna
+life.kids_play,sandbox,smilšu kaste
+life.kids_play,bicycle,velosipēds
+life.kids_play,play,spēlēt
+life.kids_play,laugh,smieties
+life.kids_play,race,skriešanās sacīkstes
+life.kids_play,game,spēle
+life.kids_play,team,komanda
+life.appearance,tall,garš
+life.appearance,short,zems
+life.appearance,thin,tievs
+life.appearance,strong,stiprs
+life.appearance,young,jauns
+life.appearance,old,vecs
+life.appearance,beautiful,skaists
+life.appearance,handsome,izskatīgs
+life.appearance,neat,kārtīgs
+life.appearance,black hair,melni mati
+life.appearance,long hair,gari mati
+life.appearance,curly hair,cirtaini mati
+life.appearance,brown eyes,brūnas acis
+life.appearance,smile,smaids
+life.appearance,glasses,brilles
+life.appearance,hat,cepure
+life.appearance,scarf,šalle
+life.appearance,clean clothes,tīras drēbes
+life.appearance,pale,bāls
+life.appearance,tanned,iedeguši
+life.appearance,wrinkle,grumba
+life.appearance,face,seja
+life.appearance,height,augums
+life.appearance,weight,svars
+life.senses,sight,redze
+life.senses,hearing,dzirde
+life.senses,smell,oža
+life.senses,taste,garša
+life.senses,touch,tauste
+life.senses,see,redzēt
+life.senses,hear,dzirdēt
+life.senses,feel,sajust
+life.senses,loud noise,skaļš troksnis
+life.senses,silence,klusums
+life.senses,sweet taste,salda garša
+life.senses,bitter,rūgts
+life.senses,salty,sāļš
+life.senses,sour taste,skāba garša
+life.senses,soft,mīksts
+life.senses,rough,raupjš
+life.senses,smooth,gluds
+life.senses,hot,karsts
+life.senses,cold,auksts
+life.senses,fragrant,smaržīgs
+life.senses,bright light,spilgta gaisma
+life.senses,sound,skaņa
+life.senses,color,krāsa
+life.senses,blurry,izplūdis
+study.subjects,mathematics,matemātika
+study.subjects,science,dabaszinātnes
+study.subjects,physics,fizika
+study.subjects,chemistry,ķīmija
+study.subjects,biology,bioloģija
+study.subjects,history,vēsture
+study.subjects,geography,ģeogrāfija
+study.subjects,language,valoda
+study.subjects,literature,literatūra
+study.subjects,grammar,gramatika
+study.subjects,art,māksla
+study.subjects,physical education,sports
+study.subjects,computer science,informātika
+study.subjects,economics,ekonomika
+study.subjects,philosophy,filozofija
+study.subjects,psychology,psiholoģija
+study.subjects,medicine,medicīna
+study.subjects,engineering,inženierzinātne
+study.subjects,law,tiesības
+study.subjects,astronomy,astronomija
+study.subjects,handwriting,rokraksts
+study.subjects,reading,lasīšana skaļi
+study.subjects,spelling,pareizrakstība
+study.subjects,subject,mācību priekšmets
+study.math,number,skaitlis
+study.math,addition,saskaitīšana
+study.math,subtraction,atņemšana
+study.math,multiplication,reizināšana
+study.math,division,dalīšana
+study.math,fraction,daļskaitlis
+study.math,decimal,decimāldaļskaitlis
+study.math,percentage,procents
+study.math,equation,vienādojums
+study.math,angle,leņķis
+study.math,triangle,trijstūris
+study.math,square,kvadrāts
+study.math,circle,aplis
+study.math,rectangle,taisnstūris
+study.math,line,līnija
+study.math,area,laukums
+study.math,perimeter,perimetrs
+study.math,volume,tilpums
+study.math,average,vidējais
+study.math,zero,nulle
+study.math,even number,pārskaitlis
+study.math,odd number,nepārskaitlis
+study.math,total,summa
+study.math,calculate,aprēķināt
+study.science_lab,experiment,eksperiments
+study.science_lab,microscope,mikroskops
+study.science_lab,test tube,mēģene
+study.science_lab,beaker,glāze
+study.science_lab,magnet,magnēts
+study.science_lab,atom,atoms
+study.science_lab,molecule,molekula
+study.science_lab,energy,enerģija
+study.science_lab,force,spēks
+study.science_lab,gravity,gravitācija
+study.science_lab,electricity,elektrība
+study.science_lab,circuit,elektriskā ķēde
+study.science_lab,temperature,temperatūra
+study.science_lab,measurement,mērījums
+study.science_lab,scale,skala
+study.science_lab,result,rezultāts
+study.science_lab,hypothesis,hipotēze
+study.science_lab,observation,novērojums
+study.science_lab,liquid,šķidrums
+study.science_lab,solid,ciets ķermenis
+study.science_lab,gas,gāze
+study.science_lab,oxygen,skābeklis
+study.science_lab,cell,šūna
+study.science_lab,laboratory,laboratorija
+study.computing,program,programma
+study.computing,software,programmatūra
+study.computing,hardware,aparatūra
+study.computing,file,datne
+study.computing,folder,mape
+study.computing,password,parole
+study.computing,internet,internets
+study.computing,website,tīmekļa vietne
+study.computing,email,e-pasts
+study.computing,download,lejupielāde
+study.computing,upload,augšupielāde
+study.computing,search,meklēšana
+study.computing,click,klikšķis
+study.computing,data,dati
+study.computing,code,kods
+study.computing,application,lietotne
+study.computing,network,tīkls
+study.computing,virus,vīruss
+study.computing,backup,rezerves kopija
+study.computing,update,atjauninājums
+study.computing,account,konts
+study.computing,link,saite
+study.computing,save,saglabāt
+study.computing,delete,dzēst
+study.phone_comm,phone call,tālruņa zvans
+study.phone_comm,message,ziņa
+study.phone_comm,text message,īsziņa
+study.phone_comm,contact,kontaktpersona
+study.phone_comm,phone number,tālruņa numurs
+study.phone_comm,signal,signāls
+study.phone_comm,voicemail,balss pasts
+study.phone_comm,video call,video zvans
+study.phone_comm,ring,zvanīt
+study.phone_comm,answer the phone,atbildēt uz zvanu
+study.phone_comm,hang up,nolikt klausuli
+study.phone_comm,busy line,līnija aizņemta
+study.phone_comm,wrong number,nepareizs numurs
+study.phone_comm,speak slowly,runājiet lēnām
+study.phone_comm,repeat please,"lūdzu, atkārtojiet"
+study.phone_comm,call back,atzvanīt
+study.phone_comm,leave a message,atstāt ziņu
+study.phone_comm,send,sūtīt
+study.phone_comm,receive,saņemt
+study.phone_comm,attachment,pielikums
+study.phone_comm,reply,atbilde
+study.phone_comm,forward,pārsūtīt
+study.phone_comm,notification,paziņojums
+study.phone_comm,online,tiešsaistē
+study.adverbs,always,vienmēr
+study.adverbs,never,nekad
+study.adverbs,sometimes,dažreiz
+study.adverbs,often,bieži
+study.adverbs,usually,parasti
+study.adverbs,rarely,reti
+study.adverbs,now,tagad
+study.adverbs,soon,drīz
+study.adverbs,already,jau
+study.adverbs,yet,vēl
+study.adverbs,again,atkal
+study.adverbs,together,kopā
+study.adverbs,quickly,ātri
+study.adverbs,slowly,lēni
+study.adverbs,carefully,uzmanīgi
+study.adverbs,well,labi
+study.adverbs,very,ļoti
+study.adverbs,too,pārāk
+study.adverbs,almost,gandrīz
+study.adverbs,only,tikai
+study.adverbs,here,šeit
+study.adverbs,there,tur
+study.adverbs,everywhere,visur
+study.adverbs,today,šodien
+study.adverbs,tomorrow,rīt
+study.adverbs,yesterday,vakar
+study.prepositions,in,iekšā
+study.prepositions,on,uz
+study.prepositions,under,zem
+study.prepositions,above,virs
+study.prepositions,between,starp
+study.prepositions,behind,aiz
+study.prepositions,in front of,priekšā
+study.prepositions,next to,blakus
+study.prepositions,near,tuvu
+study.prepositions,inside,iekšpusē
+study.prepositions,outside,ārpusē
+study.prepositions,with,ar
+study.prepositions,without,bez
+study.prepositions,from,no
+study.prepositions,to,uz
+study.prepositions,for,priekš
+study.prepositions,about,par
+study.prepositions,before,pirms
+study.prepositions,after,pēc
+study.prepositions,during,laikā
+study.prepositions,until,līdz
+study.prepositions,across,pāri
+study.prepositions,through,cauri
+study.prepositions,towards,virzienā uz
+study.prepositions,around,apkārt
+study.verbs_motion,go,iet
+study.verbs_motion,come,nākt
+study.verbs_motion,walk,staigāt
+study.verbs_motion,run,skriet
+study.verbs_motion,jump,lēkt
+study.verbs_motion,climb,kāpt
+study.verbs_motion,enter,ieiet
+study.verbs_motion,leave,aiziet
+study.verbs_motion,arrive,ierasties
+study.verbs_motion,return,atgriezties
+study.verbs_motion,turn,pagriezties
+study.verbs_motion,stop,apstāties
+study.verbs_motion,follow,sekot
+study.verbs_motion,go across,šķērsot
+study.verbs_motion,fall,krist
+study.verbs_motion,rise,celties
+study.verbs_motion,move,pārvietoties
+study.verbs_motion,travel,ceļot
+study.verbs_motion,fly,lidot
+study.verbs_motion,swim,peldēt
+study.verbs_motion,ride,jāt
+study.verbs_motion,drive,vadīt
+study.verbs_motion,carry,nest
+study.verbs_motion,push,stumt
+study.verbs_motion,pull,vilkt
+study.verbs_mind,think,domāt
+study.verbs_mind,know,zināt
+study.verbs_mind,understand,saprast
+study.verbs_mind,remember,atcerēties
+study.verbs_mind,forget,aizmirst
+study.verbs_mind,believe,ticēt
+study.verbs_mind,decide,izlemt
+study.verbs_mind,imagine,iedomāties
+study.verbs_mind,learn,mācīties
+study.verbs_mind,wonder,brīnīties
+study.verbs_mind,guess,minēt
+study.verbs_mind,doubt,šaubīties
+study.verbs_mind,hope,cerēt
+study.verbs_mind,want,gribēt
+study.verbs_mind,need,vajadzēt
+study.verbs_mind,like,patikt
+study.verbs_mind,prefer,dot priekšroku
+study.verbs_mind,choose,izvēlēties
+study.verbs_mind,agree,piekrist
+study.verbs_mind,disagree,nepiekrist
+study.verbs_mind,focus,koncentrēties
+study.verbs_mind,notice,pamanīt
+study.verbs_mind,realize,apzināties
+study.verbs_mind,consider,apsvērt
+study.business,company,uzņēmums
+study.business,manager,vadītājs
+study.business,employee,darbinieks
+study.business,salary,alga
+study.business,contract,līgums
+study.business,customer service,klientu apkalpošana
+study.business,profit,peļņa
+study.business,price list,cenrādis
+study.business,invoice,rēķins par pakalpojumiem
+study.business,meeting room,sanāksmju telpa
+study.business,project,projekts
+study.business,deadline,termiņš
+study.business,budget,budžets
+study.business,client,klients
+study.business,partner,partneris
+study.business,market,tirgus
+study.business,product,produkts
+study.business,service,pakalpojums
+study.business,report,pārskats
+study.business,goal,mērķis
+study.business,team leader,komandas vadītājs
+study.business,interview,darba intervija
+study.business,resume,dzīvesgājums
+study.business,trade,tirdzniecība
+study.documents,document,dokuments
+study.documents,form,veidlapa
+study.documents,signature,paraksts
+study.documents,passport,pase
+study.documents,identity card,personas apliecība
+study.documents,certificate,sertifikāts
+study.documents,letter,vēstule
+study.documents,envelope,aploksne
+study.documents,stamp,pastmarka
+study.documents,copy,kopija
+study.documents,original,oriģināls
+study.documents,application form,pieteikuma veidlapa
+study.documents,address,adrese
+study.documents,year of birth,dzimšanas gads
+study.documents,name,vārds
+study.documents,page,lappuse
+study.documents,folder,mape
+study.documents,paper,papīrs
+study.documents,pen,pildspalva
+study.documents,print,drukāt
+study.documents,scan,skenēt
+study.documents,fill in,aizpildīt
+study.documents,sign,parakstīt
+study.documents,file,datne
+study.media_news,news,ziņas
+study.media_news,newspaper,avīze
+study.media_news,magazine,žurnāls
+study.media_news,radio,radio
+study.media_news,television channel,televīzijas kanāls
+study.media_news,headline,virsraksts
+study.media_news,article,raksts
+study.media_news,report,reportāža
+study.media_news,journalist,žurnālists
+study.media_news,interview,intervija
+study.media_news,documentary,dokumentālā filma
+study.media_news,weather forecast,laika prognoze
+study.media_news,advertisement,reklāma
+study.media_news,source,avots
+study.media_news,fact,fakts
+study.media_news,opinion,viedoklis
+study.media_news,channel,kanāls
+study.media_news,podcast,podkāsts
+study.media_news,video,video
+study.media_news,photo,fotogrāfija
+study.media_news,subscribe,abonēt
+study.media_news,publish,publicēt
+study.media_news,read the news,lasīt ziņas
+study.media_news,watch,skatīties
+study.media_news,broadcast,pārraidīt
+study.language_learning,word,vārds
+study.language_learning,sentence,teikums
+study.language_learning,letter,burts
+study.language_learning,alphabet,alfabēts
+study.language_learning,pronunciation,izruna
+study.language_learning,meaning,nozīme
+study.language_learning,translation,tulkojums
+study.language_learning,dictionary,vārdnīca
+study.language_learning,vocabulary,vārdu krājums
+study.language_learning,conversation,saruna
+study.language_learning,question,jautājums
+study.language_learning,answer,atbilde
+study.language_learning,example,piemērs
+study.language_learning,mistake,kļūda
+study.language_learning,correct,labot
+study.language_learning,practice,vingrinājums
+study.language_learning,lesson,stunda
+study.language_learning,accent,akcents
+study.language_learning,native speaker,dzimtās valodas runātājs
+study.language_learning,fluent,plūstošs
+study.language_learning,beginner,iesācējs
+study.language_learning,advanced,pieredzējis
+study.language_learning,memorize,iemācīties no galvas
+study.language_learning,review,atkārtot
+study.exams_study,exam,eksāmens
+study.exams_study,test,tests
+study.exams_study,grade,atzīme
+study.exams_study,pass,nokārtot
+study.exams_study,fail,nenokārtot
+study.exams_study,homework,mājasdarbs
+study.exams_study,notebook,burtnīca
+study.exams_study,textbook,mācību grāmata
+study.exams_study,timetable,stundu saraksts
+study.exams_study,schedule,grafiks
+study.exams_study,revision,atkārtojums
+study.exams_study,score,punkti
+study.exams_study,diploma,diploms
+study.exams_study,degree,grāds
+study.exams_study,scholarship,stipendija
+study.exams_study,semester,semestris
+study.exams_study,lecture,lekcija
+study.exams_study,library,bibliotēka
+study.exams_study,student,students
+study.exams_study,university,universitāte
+study.exams_study,school,skola
+study.exams_study,research,pētījums
+study.exams_study,knowledge,zināšanas
+study.exams_study,concentrate,koncentrēties
+study.quantities,a lot,daudz
+study.quantities,a little,mazliet
+study.quantities,many,daudzi
+study.quantities,few,nedaudzi
+study.quantities,some,daži
+study.quantities,all,visi
+study.quantities,none,neviens
+study.quantities,half,puse
+study.quantities,quarter,ceturtdaļa
+study.quantities,double,dubults
+study.quantities,pair,pāris
+study.quantities,dozen,ducis
+study.quantities,hundred,simts
+study.quantities,thousand,tūkstotis
+study.quantities,million,miljons
+study.quantities,kilogram,kilograms
+study.quantities,gram,grams
+study.quantities,liter,litrs
+study.quantities,meter,metrs
+study.quantities,kilometer,kilometrs
+study.quantities,centimeter,centimetrs
+study.quantities,piece,gabals
+study.quantities,bunch,saišķis
+study.quantities,enough,pietiekami
+study.quantities,more,vairāk
+study.quantities,less,mazāk
+study.calendar,day,diena
+study.calendar,week,nedēļa
+study.calendar,month,mēnesis
+study.calendar,year,gads
+study.calendar,Monday,pirmdiena
+study.calendar,Tuesday,otrdiena
+study.calendar,Wednesday,trešdiena
+study.calendar,Thursday,ceturtdiena
+study.calendar,Friday,piektdiena
+study.calendar,Saturday,sestdiena
+study.calendar,Sunday,svētdiena
+study.calendar,weekend,nedēļas nogale
+study.calendar,January,janvāris
+study.calendar,February,februāris
+study.calendar,March,marts
+study.calendar,April,aprīlis
+study.calendar,May,maijs
+study.calendar,June,jūnijs
+study.calendar,July,jūlijs
+study.calendar,August,augusts
+study.calendar,September,septembris
+study.calendar,October,oktobris
+study.calendar,November,novembris
+study.calendar,December,decembris
+study.calendar,season,gadalaiks
+study.calendar,spring,pavasaris
+study.calendar,summer,vasara
+study.calendar,autumn,rudens
+study.calendar,winter,ziema
+study.calendar,hour,stunda
+study.calendar,minute,minūte
+study.calendar,second,sekunde
+study.calendar,noon,pusdienlaiks
+study.calendar,midnight,pusnakts
+study.calendar,calendar,kalendārs
+study.calendar,day of the month,datums
+study.calendar,holiday,svētki
+study.calendar,Ramadan,ramadāns
+study.calendar,Eid,īds
+world.geography,mountain,kalns
+world.geography,hill,pakalns
+world.geography,valley,ieleja
+world.geography,river,upe
+world.geography,lake,ezers
+world.geography,sea,jūra
+world.geography,ocean,okeāns
+world.geography,island,sala
+world.geography,desert,tuksnesis
+world.geography,forest,mežs
+world.geography,plain,līdzenums
+world.geography,plateau,plato
+world.geography,coast,krasts
+world.geography,beach,pludmale
+world.geography,waterfall,ūdenskritums
+world.geography,volcano,vulkāns
+world.geography,cave,ala
+world.geography,map,karte
+world.geography,continent,kontinents
+world.geography,north,ziemeļi
+world.geography,south,dienvidi
+world.geography,east,austrumi
+world.geography,west,rietumi
+world.geography,globe,globuss
+world.water_sea,wave,vilnis
+world.water_sea,tide,plūdmaiņa
+world.water_sea,salt water,sālsūdens
+world.water_sea,fresh water,saldūdens
+world.water_sea,spring,avots
+world.water_sea,well,aka
+world.water_sea,pond,dīķis
+world.water_sea,stream,strauts
+world.water_sea,rain,lietus
+world.water_sea,flood,plūdi
+world.water_sea,dam,dambis
+world.water_sea,bay,līcis
+world.water_sea,harbor,osta
+world.water_sea,boat,laiva
+world.water_sea,ship,kuģis
+world.water_sea,sail,bura
+world.water_sea,anchor,enkurs
+world.water_sea,lighthouse,bāka
+world.water_sea,shell,gliemežvāks
+world.water_sea,coral,koraļļi
+world.water_sea,sand,smiltis
+world.water_sea,deep,dziļš
+world.water_sea,shallow,sekls
+world.water_sea,drop,piliens
+world.countries,country,valsts
+world.countries,capital,galvaspilsēta
+world.countries,flag,karogs
+world.countries,border,robeža
+world.countries,citizen,pilsonis
+world.countries,nationality,tautība
+world.countries,Saudi Arabia,Saūda Arābija
+world.countries,Egypt,Ēģipte
+world.countries,Jordan,Jordānija
+world.countries,Syria,Sīrija
+world.countries,Iraq,Irāka
+world.countries,Turkey,Turcija
+world.countries,Iran,Irāna
+world.countries,India,Indija
+world.countries,Pakistan,Pakistāna
+world.countries,Bangladesh,Bangladeša
+world.countries,China,Ķīna
+world.countries,Japan,Japāna
+world.countries,Indonesia,Indonēzija
+world.countries,Malaysia,Malaizija
+world.countries,Russia,Krievija
+world.countries,Germany,Vācija
+world.countries,France,Francija
+world.countries,Spain,Spānija
+world.countries,Italy,Itālija
+world.countries,United Kingdom,Apvienotā Karaliste
+world.countries,United States,Amerikas Savienotās Valstis
+world.countries,Canada,Kanāda
+world.countries,Brazil,Brazīlija
+world.countries,Nigeria,Nigērija
+world.countries,Morocco,Maroka
+world.countries,Australia,Austrālija
+world.plants_trees,tree,koks
+world.plants_trees,flower,zieds
+world.plants_trees,rose,roze
+world.plants_trees,grass,zāle
+world.plants_trees,leaf,lapa
+world.plants_trees,branch,zars
+world.plants_trees,root,sakne
+world.plants_trees,seed,sēkla
+world.plants_trees,trunk,stumbrs
+world.plants_trees,bush,krūms
+world.plants_trees,palm tree,palma
+world.plants_trees,olive tree,olīvkoks
+world.plants_trees,oak,ozols
+world.plants_trees,pine,priede
+world.plants_trees,bamboo,bambuss
+world.plants_trees,cactus,kaktuss
+world.plants_trees,moss,sūna
+world.plants_trees,petal,ziedlapiņa
+world.plants_trees,fruit tree,augļu koks
+world.plants_trees,mango tree,mango koks
+world.plants_trees,banana tree,banānu koks
+world.plants_trees,bloom,ziedēt
+world.plants_trees,grow,augt
+world.plants_trees,plant,augs
+world.farm,farm,saimniecība
+world.farm,farmer,zemnieks
+world.farm,field,lauks
+world.farm,crop,raža
+world.farm,harvest,ražas novākšana
+world.farm,plow,art
+world.farm,tractor,traktors
+world.farm,barn,šķūnis
+world.farm,irrigation,apūdeņošana
+world.farm,wheat,kvieši
+world.farm,rice,rīsi
+world.farm,corn,kukurūza
+world.farm,barley,mieži
+world.farm,orchard,augļu dārzs
+world.farm,greenhouse,siltumnīca
+world.farm,fertilizer,mēslojums
+world.farm,soil,augsne
+world.farm,scarecrow,putnubiedēklis
+world.farm,well water,akas ūdens
+world.farm,hay,siens
+world.farm,sheep,aita
+world.farm,cow,govs
+world.farm,goat,kaza
+world.farm,chicken,vista
+world.space,sun,saule
+world.space,moon,mēness
+world.space,star,zvaigzne
+world.space,planet,planēta
+world.space,earth,Zeme
+world.space,Mars,Marss
+world.space,Jupiter,Jupiters
+world.space,Saturn,Saturns
+world.space,galaxy,galaktika
+world.space,sky,debesis
+world.space,cloud,mākonis
+world.space,comet,komēta
+world.space,rocket,raķete
+world.space,astronaut,astronauts
+world.space,telescope,teleskops
+world.space,orbit,orbīta
+world.space,eclipse,aptumsums
+world.space,universe,visums
+world.space,satellite,pavadonis
+world.space,space,kosmoss
+world.space,light year,gaismas gads
+world.space,crescent moon,jauns mēness
+world.space,full moon,pilns mēness
+world.space,night sky,nakts debesis
+world.environment,nature,daba
+world.environment,environment,vide
+world.environment,pollution,piesārņojums
+world.environment,recycling,pārstrāde
+world.environment,waste,atkritumi
+world.environment,climate,klimats
+world.environment,energy saving,enerģijas taupīšana
+world.environment,solar energy,saules enerģija
+world.environment,wind energy,vēja enerģija
+world.environment,clean air,tīrs gaiss
+world.environment,drought,sausums
+world.environment,earthquake,zemestrīce
+world.environment,storm,vētra
+world.environment,protect,aizsargāt
+world.environment,save water,taupīt ūdeni
+world.environment,plastic,plastmasa
+world.environment,trash can,atkritumu tvertne
+world.environment,reuse,izmantot atkārtoti
+world.environment,green,zaļš
+world.environment,wildlife,savvaļas dzīvnieki
+world.environment,natural resources,dabas resursi
+world.environment,planet earth,planēta Zeme
+world.environment,temperature rise,temperatūras paaugstināšanās
+world.environment,garbage,atkritumi
+world.buildings_places,house,māja
+world.buildings_places,apartment,dzīvoklis
+world.buildings_places,building,ēka
+world.buildings_places,school,skola
+world.buildings_places,hospital,slimnīca
+world.buildings_places,mosque,mošeja
+world.buildings_places,library,bibliotēka
+world.buildings_places,bank,banka
+world.buildings_places,post office,pasts
+world.buildings_places,police station,policijas iecirknis
+world.buildings_places,fire station,ugunsdzēsēju depo
+world.buildings_places,market place,tirgus laukums
+world.buildings_places,park,parks
+world.buildings_places,museum,muzejs
+world.buildings_places,stadium,stadions
+world.buildings_places,factory,rūpnīca
+world.buildings_places,bakery,maiznīca
+world.buildings_places,pharmacy,aptieka
+world.buildings_places,university,universitāte
+world.buildings_places,bridge,tilts
+world.buildings_places,tower,tornis
+world.buildings_places,castle,pils
+world.buildings_places,village,ciems
+world.buildings_places,city,pilsēta
+world.buildings_places,street,iela
+world.vehicles,car,automašīna
+world.vehicles,bus,autobuss
+world.vehicles,train,vilciens
+world.vehicles,airplane,lidmašīna
+world.vehicles,bicycle,velosipēds
+world.vehicles,motorcycle,motocikls
+world.vehicles,truck,kravas automašīna
+world.vehicles,taxi,taksometrs
+world.vehicles,tram,tramvajs
+world.vehicles,metro,metro
+world.vehicles,helicopter,helikopters
+world.vehicles,ambulance car,ātrās palīdzības automašīna
+world.vehicles,tractor,traktors
+world.vehicles,scooter,skrejritenis
+world.vehicles,rickshaw,rikša
+world.vehicles,wheel,ritenis
+world.vehicles,engine,dzinējs
+world.vehicles,fuel,degviela
+world.vehicles,tire,riepa
+world.vehicles,steering wheel,stūre
+world.vehicles,seat belt,drošības josta
+world.vehicles,brake,bremze
+world.vehicles,horn,signāls
+world.vehicles,license plate,numura zīme
+world.airport,airport,lidosta
+world.airport,flight,lidojums
+world.airport,ticket,biļete
+world.airport,boarding pass,iekāpšanas karte
+world.airport,luggage,bagāža
+world.airport,suitcase,ceļasoma
+world.airport,passport control,pasu kontrole
+world.airport,customs,muita
+world.airport,gate,izeja uz lidmašīnu
+world.airport,runway,skrejceļš
+world.airport,pilot,pilots
+world.airport,passenger,pasažieris
+world.airport,departure,izlidošana
+world.airport,arrival,ielidošana
+world.airport,delay,kavēšanās
+world.airport,check-in,reģistrācija lidojumam
+world.airport,window seat,vieta pie loga
+world.airport,security check,drošības pārbaude
+world.airport,visa,vīza
+world.airport,baggage claim,bagāžas izsniegšana
+world.airport,take off,pacelties
+world.airport,land,nolaisties
+world.airport,round trip,turp un atpakaļ
+world.airport,terminal,terminālis
+world.hotel_tourism,hotel,viesnīca
+world.hotel_tourism,room,istaba
+world.hotel_tourism,reception,reģistratūra
+world.hotel_tourism,reservation,rezervācija
+world.hotel_tourism,key card,atslēgas karte
+world.hotel_tourism,breakfast included,brokastis iekļautas
+world.hotel_tourism,tourist,tūrists
+world.hotel_tourism,guide,gids
+world.hotel_tourism,tour,ekskursija
+world.hotel_tourism,souvenir,suvenīrs
+world.hotel_tourism,postcard,pastkarte
+world.hotel_tourism,sightseeing,apskates objektu apmeklēšana
+world.hotel_tourism,camera,kamera
+world.hotel_tourism,map,karte
+world.hotel_tourism,vacation,atvaļinājums
+world.hotel_tourism,check out,izrakstīties
+world.hotel_tourism,room for one,vienvietīgs numurs
+world.hotel_tourism,double room,divvietīgs numurs
+world.hotel_tourism,towel service,dvieļu pakalpojums
+world.hotel_tourism,elevator,lifts
+world.hotel_tourism,view,skats
+world.hotel_tourism,ancient site,senatnes vieta
+world.hotel_tourism,travel bag,ceļojuma soma
+world.sports_fitness,exercise,vingrošana
+world.sports_fitness,run,skriešana
+world.sports_fitness,walk,pastaiga
+world.sports_fitness,stretch,stiepšanās
+world.sports_fitness,push-up,atspiešanās
+world.sports_fitness,sit-up,vēdera preses vingrinājumi
+world.sports_fitness,yoga,joga
+world.sports_fitness,gym,sporta zāle
+world.sports_fitness,coach,treneris
+world.sports_fitness,team sport,komandu sports
+world.sports_fitness,match,spēle
+world.sports_fitness,goal,vārti
+world.sports_fitness,referee,tiesnesis
+world.sports_fitness,winner,uzvarētājs
+world.sports_fitness,loser,zaudētājs
+world.sports_fitness,medal,medaļa
+world.sports_fitness,tennis,teniss
+world.sports_fitness,basketball,basketbols
+world.sports_fitness,volleyball,volejbols
+world.sports_fitness,wrestling,cīņa
+world.sports_fitness,archery,loka šaušana
+world.sports_fitness,jogging,skrējiens
+world.sports_fitness,sweat,sviedri
+world.sports_fitness,warm up,iesildīšanās
+world.sports_fitness,fit,labā formā
+world.professions,doctor,ārsts
+world.professions,teacher,skolotājs
+world.professions,engineer,inženieris
+world.professions,farmer,zemnieks
+world.professions,driver,šoferis
+world.professions,pilot,pilots
+world.professions,nurse,medmāsa
+world.professions,lawyer,advokāts
+world.professions,judge,tiesnesis
+world.professions,police officer,policists
+world.professions,firefighter,ugunsdzēsējs
+world.professions,baker,maiznieks
+world.professions,tailor,šuvējs
+world.professions,carpenter,galdnieks
+world.professions,plumber,santehniķis
+world.professions,electrician,elektriķis
+world.professions,mechanic,mehāniķis
+world.professions,cook,pavārs
+world.professions,shopkeeper,veikala īpašnieks
+world.professions,accountant,grāmatvedis
+world.professions,programmer,programmētājs
+world.professions,writer,rakstnieks
+world.professions,artist,mākslinieks
+world.professions,scientist,zinātnieks
+world.professions,pharmacist,farmaceits
+world.workplace_tools,computer desk,datora galds
+world.workplace_tools,stapler,skavotājs
+world.workplace_tools,scissors,šķēres
+world.workplace_tools,ruler,lineāls
+world.workplace_tools,pencil,zīmulis
+world.workplace_tools,eraser,dzēšgumija
+world.workplace_tools,marker,marķieris
+world.workplace_tools,notepad,piezīmju bloks
+world.workplace_tools,calculator,kalkulators
+world.workplace_tools,whiteboard,tāfele
+world.workplace_tools,projector,projektors
+world.workplace_tools,photocopier,kopētājs
+world.workplace_tools,paper clip,saspraude
+world.workplace_tools,helmet,ķivere
+world.workplace_tools,gloves,cimdi
+world.workplace_tools,safety glasses,aizsargbrilles
+world.workplace_tools,uniform,formas tērps
+world.workplace_tools,badge,nozīmīte
+world.workplace_tools,forklift,iekrāvējs
+world.workplace_tools,crane,celtnis
+world.workplace_tools,bulldozer,buldozers
+world.workplace_tools,wheelbarrow,ķerra
+world.workplace_tools,workbench,darba galds
+world.safety,danger,briesmas
+world.safety,safe,drošs
+world.safety,careful,piesardzīgs
+world.safety,fire,uguns
+world.safety,fire extinguisher,ugunsdzēšamais aparāts
+world.safety,emergency exit,avārijas izeja
+world.safety,help,palīdzība
+world.safety,police,policija
+world.safety,warning,brīdinājums
+world.safety,alarm,signalizācija
+world.safety,first aid kit,pirmās palīdzības komplekts
+world.safety,seat belt safety,piesprādzējiet drošības jostu
+world.safety,helmet safety,uzlieciet ķiveri
+world.safety,crosswalk,gājēju pāreja
+world.safety,traffic light,luksofors
+world.safety,red light,sarkanā gaisma
+world.safety,green light,zaļā gaisma
+world.safety,speed limit,ātruma ierobežojums
+world.safety,accident,negadījums
+world.safety,lost,apmaldījies
+world.safety,slippery,slidens
+world.safety,do not touch,nepieskarties
+world.safety,no entry,ieeja aizliegta
+world.safety,careful driving,braucat uzmanīgi
+world.directions,left,pa kreisi
+world.directions,right,pa labi
+world.directions,straight,taisni
+world.directions,up,augšā
+world.directions,down,lejā
+world.directions,here,šeit
+world.directions,there,tur
+world.directions,far,tālu
+world.directions,near,tuvu
+world.directions,corner,stūris
+world.directions,intersection,krustojums
+world.directions,turn left,pagriezties pa kreisi
+world.directions,turn right,pagriezties pa labi
+world.directions,go straight,iet taisni
+world.directions,opposite,pretī
+world.directions,beside,blakus
+world.directions,middle,vidus
+world.directions,where is,kur ir
+world.directions,distance,attālums
+world.directions,address,adrese
+world.directions,road sign,ceļa zīme
+world.directions,map reading,kartes lasīšana
+world.directions,lost way,apmaldīties
+world.directions,route,maršruts
+world.shapes_sizes,round,apaļš
+world.shapes_sizes,square shape,kvadrātveida
+world.shapes_sizes,triangle shape,trīsstūrveida
+world.shapes_sizes,oval,ovāls
+world.shapes_sizes,star shape,zvaigznes formas
+world.shapes_sizes,straight line,taisna līnija
+world.shapes_sizes,curve,līkne
+world.shapes_sizes,big,liels
+world.shapes_sizes,small,mazs
+world.shapes_sizes,huge,milzīgs
+world.shapes_sizes,tiny,sīks
+world.shapes_sizes,wide,plats
+world.shapes_sizes,narrow,šaurs
+world.shapes_sizes,long,garš
+world.shapes_sizes,thick,biezs
+world.shapes_sizes,thin layer,plāna kārta
+world.shapes_sizes,flat,plakans
+world.shapes_sizes,deep hole,dziļa bedre
+world.shapes_sizes,pattern,raksts
+world.shapes_sizes,striped,svītrains
+world.shapes_sizes,dotted,punktots
+world.shapes_sizes,size,izmērs
+world.shapes_sizes,shape,forma
+world.shapes_sizes,corner point,leņķa virsotne
+world.materials,wood,koksne
+world.materials,metal,metāls
+world.materials,iron metal,dzelzs
+world.materials,steel,tērauds
+world.materials,gold,zelts
+world.materials,silver,sudrabs
+world.materials,copper,varš
+world.materials,aluminum,alumīnijs
+world.materials,glass material,stikls
+world.materials,plastic material,plastmasa
+world.materials,rubber,gumija
+world.materials,leather,āda
+world.materials,cotton fabric,kokvilna
+world.materials,wool,vilna
+world.materials,silk,zīds
+world.materials,paper material,papīrs
+world.materials,cardboard,kartons
+world.materials,stone,akmens
+world.materials,brick,ķieģelis
+world.materials,cement,cements
+world.materials,clay,māls
+world.materials,concrete,betons
+world.materials,marble,marmors
+world.materials,ceramic,keramika
+world.wild_animals,lion,lauva
+world.wild_animals,tiger,tīģeris
+world.wild_animals,elephant,ziloņs
+world.wild_animals,bear,lācis
+world.wild_animals,wolf,vilks
+world.wild_animals,fox,lapsa
+world.wild_animals,deer,briedis
+world.wild_animals,monkey,pērtiķis
+world.wild_animals,giraffe,žirafe
+world.wild_animals,zebra,zebra
+world.wild_animals,camel,kamielis
+world.wild_animals,leopard,leopards
+world.wild_animals,rhinoceros,degunradzis
+world.wild_animals,hippopotamus,nīlzirgs
+world.wild_animals,crocodile,krokodils
+world.wild_animals,snake,čūska
+world.wild_animals,turtle,bruņurupucis
+world.wild_animals,rabbit,trusis
+world.wild_animals,squirrel,vāvere
+world.wild_animals,jackal,šakālis
+world.wild_animals,kangaroo,ķengurs
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,gazele
+world.farm_pets,cat,kaķis
+world.farm_pets,dog,suns
+world.farm_pets,horse,zirgs
+world.farm_pets,donkey,ēzelis
+world.farm_pets,cow farm,liellops
+world.farm_pets,buffalo,bifelis
+world.farm_pets,goat farm,mājas kaza
+world.farm_pets,sheep farm,mājas aita
+world.farm_pets,rooster,gailis
+world.farm_pets,duck,pīle
+world.farm_pets,goose,zoss
+world.farm_pets,pigeon,balodis
+world.farm_pets,parrot,papagailis
+world.farm_pets,fish pet,akvārija zivtiņa
+world.farm_pets,hamster,kāmis
+world.farm_pets,kitten,kaķēns
+world.farm_pets,puppy,kucēns
+world.farm_pets,calf,teļš
+world.farm_pets,lamb animal,jērs
+world.farm_pets,pet food,dzīvnieku barība
+world.farm_pets,pet,mājdzīvnieks
+world.farm_pets,cage,būris
+world.farm_pets,leash,pavada
+world.birds_insects,bird,putns
+world.birds_insects,eagle,ērglis
+world.birds_insects,owl,pūce
+world.birds_insects,sparrow,zvirbulis
+world.birds_insects,crow,vārna
+world.birds_insects,falcon,piekūns
+world.birds_insects,peacock,pāvs
+world.birds_insects,swan,gulbis
+world.birds_insects,ostrich,strauss
+world.birds_insects,penguin,pingvīns
+world.birds_insects,bee,bite
+world.birds_insects,butterfly,tauriņš
+world.birds_insects,ant,skudra
+world.birds_insects,fly,muša
+world.birds_insects,mosquito,ods
+world.birds_insects,spider,zirneklis
+world.birds_insects,beetle,vabole
+world.birds_insects,grasshopper,sienāzis
+world.birds_insects,dragonfly,spāre
+world.birds_insects,ladybug,mārīte
+world.birds_insects,wing,spārns
+world.birds_insects,nest,ligzda
+world.birds_insects,feather,spalva
+world.birds_insects,beehive,strops
+world.sea_life,fish,zivju suga
+world.sea_life,whale,valis
+world.sea_life,dolphin,delfīns
+world.sea_life,shark,haizivs
+world.sea_life,octopus,astoņkājis
+world.sea_life,jellyfish,medūza
+world.sea_life,starfish,jūras zvaigzne
+world.sea_life,seahorse,jūras zirdziņš
+world.sea_life,crab animal,krabis
+world.sea_life,lobster,omārs
+world.sea_life,seal,ronis
+world.sea_life,turtle sea,jūras bruņurupucis
+world.sea_life,clam,gliemene
+world.sea_life,seaweed,jūras aļģes
+world.sea_life,fin,spura
+world.sea_life,scales,zvīņas
+world.sea_life,gills,žaunas
+world.sea_life,school of fish,zivju bars
+life.body_health,skin,āda
+life.body_health,lip,lūpa
+life.body_health,forehead,piere
+life.body_health,eyebrow,uzacs
+life.body_health,eyelash,skropsta
+life.body_health,palm,plauksta
+life.body_health,fist,dūre
+life.body_health,thumb,īkšķis
+life.body_health,nail,nags
+life.body_health,wrist,plaukstas locītava
+life.body_health,ankle,potīte
+life.body_health,toe,kājas pirksts
+life.body_health,waist,viduklis
+life.body_health,throat,kakls
+life.body_health,lung,plaušas
+life.body_health,kidney,nieres
+life.body_health,spine,mugurkauls
+life.body_health,vein,vēna
+life.body_health,tear,asara
+life.body_health,voice,balss
+life.relationships,man,vīrietis
+life.relationships,woman,sieviete
+life.relationships,boy,zēns
+life.relationships,girl,meitene
+life.relationships,baby,zīdainis
+life.relationships,child,bērns
+life.relationships,adult,pieaugušais
+life.relationships,elder,sirmgalvis
+life.relationships,people,cilvēki
+life.relationships,person,persona
+life.relationships,family,ģimene
+life.relationships,parents,vecāki
+life.relationships,brother-in-law,svainis
+life.relationships,orphan,bārenis
+life.relationships,widow,atraitne
+life.relationships,leader,līderis
+life.relationships,member,biedrs
+life.relationships,group,grupa
+life.relationships,crowd,pūlis
+life.relationships,pair of friends,draugi
+study.verbs_daily,give,dot
+study.verbs_daily,take,ņemt
+study.verbs_daily,make,taisīt
+study.verbs_daily,say,teikt
+study.verbs_daily,tell,stāstīt
+study.verbs_daily,sit,sēdēt
+study.verbs_daily,stand,stāvēt
+study.verbs_daily,live,dzīvot
+study.verbs_daily,find,atrast
+study.verbs_daily,lose,pazaudēt
+study.verbs_daily,keep,paturēt
+study.verbs_daily,bring,atnest
+study.verbs_daily,show,parādīt
+study.verbs_daily,call,saukt
+study.verbs_daily,try,mēģināt
+study.verbs_daily,use,izmantot
+study.verbs_daily,change,mainīt
+study.verbs_daily,build,būvēt
+study.verbs_daily,break,salauzt
+study.verbs_daily,fix,labot
+study.verbs_daily,cut,griezt
+study.verbs_daily,wash,mazgāt
+study.verbs_daily,cook meal,gatavot ēdienu
+study.verbs_daily,eat,ēst
+study.verbs_daily,drink,dzert
+study.verbs_daily,sleep,gulēt
+study.verbs_daily,wake up,pamosties
+study.verbs_daily,wear,valkāt
+study.verbs_daily,open,atvērt
+study.verbs_daily,close,aizvērt
+study.verbs_daily,buy,pirkt
+study.verbs_daily,pay for,samaksāt par
+study.verbs_daily,meet,satikt
+study.verbs_daily,visit,apciemot
+study.verbs_daily,invite,uzaicināt
+study.verbs_daily,thank,pateikties
+study.verbs_daily,love,mīlēt
+study.verbs_daily,smile,smaidīt
+study.verbs_daily,cry,raudāt
+study.verbs_daily,shout,kliegt
+study.verbs_daily,whisper,čukstēt
+study.verbs_daily,teach,mācīt
+study.verbs_daily,count,skaitīt
+study.verbs_daily,draw,zīmēt
+study.verbs_daily,sweep,slaucīt
+study.verbs_daily,pray,lūgties
+study.verbs_daily,rest,atpūsties
+study.verbs_daily,born,piedzimt
+study.verbs_daily,grow up,izaugt
+study.verbs_daily,die,nomirt
+life.produce,grape,vīnogas
+life.produce,apple,ābols
+life.produce,banana,banāns
+life.produce,mango,mango
+life.produce,watermelon,arbūzs
+life.produce,melon,melone
+life.produce,pear,bumbieris
+life.produce,peach,persiks
+life.produce,plum,plūme
+life.produce,fig,vīģe
+life.produce,pomegranate,granātābols
+life.produce,strawberry,zemene
+life.produce,guava,gvajava
+life.produce,papaya,papaija
+life.produce,tomato,tomāts
+life.produce,potato,kartupelis
+life.produce,eggplant,baklažāns
+life.produce,cauliflower,ziedkāposti
+life.produce,cabbage,kāposti
+life.produce,peas,zirņi
+life.produce,beans,pupiņas
+life.produce,okra,okra
+life.produce,radish,redīss
+life.produce,beetroot,biete
+life.produce,pumpkin,ķirbis
+life.produce,lettuce,salāti
+life.produce,coriander,koriandrs
+life.produce,parsley,pētersīļi
+life.produce,mint,piparmētra
+life.produce,green chili,zaļais čili
+life.spices_grains,oil,eļļa
+life.spices_grains,salt,sāls
+life.spices_grains,black pepper,melnie pipari
+life.spices_grains,cumin,ķimenes
+life.spices_grains,turmeric,kurkuma
+life.spices_grains,cinnamon,kanēlis
+life.spices_grains,cardamom,kardamons
+life.spices_grains,clove,krustnagliņas
+life.spices_grains,vinegar,etiķis
+life.spices_grains,lentils,lēcas
+life.spices_grains,chickpeas,aunazirņi
+life.spices_grains,oats,auzas
+life.spices_grains,semolina,manna
+life.spices_grains,yeast,raugs
+life.spices_grains,baking powder,cepamais pulveris
+life.spices_grains,sesame,sezams
+life.spices_grains,saffron spice,safrāns
+life.spices_grains,ginger root,ingvers
+life.spices_grains,garlic clove,ķiploka daiviņa
+life.spices_grains,cooking oil,pārtikas eļļa
+life.clothing,shirt,krekls
+life.clothing,trousers,bikses
+life.clothing,dress,kleita
+life.clothing,skirt,svārki
+life.clothing,coat,mētelis
+life.clothing,sweater,džemperis
+life.clothing,belt,josta
+life.clothing,socks,zeķes
+life.clothing,shoes,kurpes
+life.clothing,sandals,sandales
+life.clothing,boots,zābaki
+life.clothing,pocket,kabata
+life.clothing,button,poga
+life.clothing,zipper,rāvējslēdzējs
+life.clothing,sleeve,piedurkne
+life.clothing,collar,apkakle
+life.clothing,pajamas,pidžama
+life.clothing,traditional dress,tautastērps
+life.clothing,headscarf,lakats
+life.clothing,turban,turbāns
+life.clothing,cap,cepurīte
+life.clothing,raincoat,lietusmētelis
+life.clothing,gloves clothing,ziemas cimdi
+life.clothing,umbrella,lietussargs
+life.clothing,uniform clothing,darba apģērbs
+home.furniture,sofa bed,dīvāngulta
+home.furniture,bunk bed,divstāvu gulta
+home.furniture,dressing table,tualetes galdiņš
+home.furniture,wall shelf,sienas plaukts
+home.furniture,office chair,biroja krēsls
+home.furniture,folding chair,saliekamais krēsls
+home.furniture,chest,lāde
+home.furniture,screen divider,aizslietnis
+home.house_rooms,dining room,ēdamistaba
+home.house_rooms,children's room,bērnu istaba
+home.house_rooms,prayer room,lūgšanu telpa
+home.house_rooms,terrace,terase
+home.house_rooms,porch,veranda
+home.house_rooms,courtyard,iekšējais pagalms
+home.house_rooms,pantry,pārtikas pieliekamais
+home.house_rooms,stairs,pakāpieni
+home.house_rooms,chimney,skurstenis
+home.house_rooms,fence,žogs
+home.tools_repair,paint,krāsa
+home.tools_repair,paint roller,krāsošanas rullis
+home.tools_repair,wire,vads
+home.tools_repair,pipe,caurule
+home.tools_repair,tap,krāns
+home.tools_repair,leak,noplūde
+home.tools_repair,crack,plaisa
+home.tools_repair,hole,caurums
+home.tools_repair,tool,darbarīks
+home.tools_repair,measure,mērīt
+home.tools_repair,tighten,pievilkt
+home.tools_repair,loosen,atskrūvēt
+home.tools_repair,paint wall,nokrāsot sienu
+home.electronics,earphones,austiņas
+home.electronics,microphone,mikrofons
+home.electronics,webcam,tīmekļa kamera
+home.electronics,hard drive,cietais disks
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,skārienekrāns
+home.electronics,fan,ventilators
+home.electronics,air conditioner,gaisa kondicionētājs
+home.electronics,heater,sildītājs
+home.electronics,refrigerator,ledusskapis
+home.electronics,microwave,mikroviļņu krāsns
+home.electronics,vacuum cleaner,putekļsūcējs
+home.electronics,water heater,ūdens sildītājs
+home.electronics,electric kettle,elektriskā tējkanna
+home.electronics,remote battery,pults baterija
+home.electronics,power cut,strāvas pārtraukums
+home.electronics,turn on,ieslēgt
+home.electronics,turn off,izslēgt
+home.electronics,charge,uzlādēt
+home.electronics,plug in,pieslēgt
+life.drinks,cup of tea,tējas tasīte
+life.drinks,cup of water,glāze ūdens
+life.drinks,glass,glāze
+life.drinks,bottle,pudele
+life.drinks,jug,krūze
+life.drinks,straw,salmiņš
+life.drinks,sugar in tea,cukurs tējā
+life.drinks,black tea,melnā tēja
+life.drinks,spiced tea,garšvielu tēja
+life.drinks,sweet drink,salds dzēriens
+life.drinks,sip,ieturēt malku
+life.drinks,quench thirst,remdēt slāpes
+life.drinks,pour water,liet ūdeni
+life.drinks,boiled water,vārīts ūdens
+life.dairy_bakery,paneer,paneer
+life.dairy_bakery,naan,naan
+life.dairy_bakery,roti,roti
+life.dairy_bakery,paratha,paratha
+life.dairy_bakery,sandwich,sendvičs
+life.dairy_bakery,pizza,pica
+life.dairy_bakery,cereal,brokastu pārslas
+life.dairy_bakery,omelette,omlete
+life.dairy_bakery,boiled egg,vārīta ola
+life.dairy_bakery,fried egg,ceptā ola
+life.dairy_bakery,whipped cream,putukrējums
+life.dairy_bakery,loaf,klaips
+life.dairy_bakery,crumb,drumstala
+life.dairy_bakery,crust,garoziņa
+life.meat_fish,rice and chicken,rīsi ar vistu
+life.meat_fish,fish curry,zivju karijs
+life.meat_fish,chicken breast,vistas krūtiņa
+life.meat_fish,goat meat,kazas gaļa
+life.meat_fish,sausage,desa
+life.meat_fish,fresh meat,svaiga gaļa
+life.meat_fish,fishing net,zvejas tīkls
+life.meat_fish,fishbone,zivju kauls
+life.meat_fish,egg,vistas ola
+life.restaurant,waitress,viesmīle
+life.restaurant,buffet,zviedru galds
+life.restaurant,fast food,ātrā ēdināšana
+life.restaurant,café,kafejnīca
+life.restaurant,canteen,ēdnīca
+life.restaurant,sweet dish,salds ēdiens
+life.restaurant,spicy food,ass ēdiens
+life.restaurant,not spicy,neass ēdiens
+life.restaurant,water please,lūdzu ūdeni
+life.restaurant,the bill please,lūdzu rēķinu
+life.restaurant,enjoy your meal,labu apetīti
+life.restaurant,I am vegetarian,esmu veģetārietis
+life.restaurant,salt shaker,sāls trauks
+life.restaurant,tray,paplāte
+life.personal_care,shaving,skūšanās
+life.personal_care,brushing teeth,zobu tīrīšana
+life.personal_care,washing hair,matu mazgāšana
+life.personal_care,trimming nails,nagu apgriešana
+life.personal_care,combing hair,matu ķemmēšana
+life.personal_care,ablution,rituālā mazgāšanās
+life.personal_care,bathroom mirror,vannasistabas spogulis
+life.personal_care,bath towel,vannas dvielis
+life.personal_care,hair dryer,matu žāvētājs
+life.personal_care,cream,ādas krēms
+life.personal_care,henna,henna
+life.personal_care,kohl,kajals
+life.personal_care,oil massage,eļļas masāža
+life.medical,sick,slims
+life.medical,sore throat,kakla sāpes
+life.medical,runny nose,iesnas
+life.medical,sneeze,šķaudīšana
+life.medical,dizzy,reibonis
+life.medical,vomit,vemšana
+life.medical,diarrhea,caureja
+life.medical,rash,izsitumi
+life.medical,swelling,pietūkums
+life.medical,X-ray,rentgens
+life.medical,vaccination,vakcinācija
+life.medical,eye drops,acu pilieni
+life.medical,cough syrup,klepus sīrups
+life.medical,painkiller,pretsāpju līdzeklis
+life.medical,ointment,ziede
+life.medical,wheelchair,invalīdu ratiņi
+life.medical,crutches,kruķi
+life.medical,health,veselība
+life.medical,rest,atpūta
+life.shopping,bargain,kaulēties
+life.shopping,sale,izpārdošana
+life.shopping,brand,preču zīme
+life.shopping,label,etiķete
+life.shopping,fresh,svaigs
+life.shopping,packet,iepakojums
+life.shopping,weigh,svērt
+life.shopping,scale shop,veikala svari
+life.shopping,try on,pielaikot drēbes
+life.shopping,fitting room,pielaikošanas kabīne
+life.shopping,return,atgriezt
+life.shopping,refund,naudas atmaksa
+life.shopping,online shopping,iepirkšanās internetā
+life.shopping,delivery,piegāde
+life.shopping,order online,pasūtīt internetā
+life.shopping,shopping mall,tirdzniecības centrs
+life.shopping,grocery store,pārtikas veikals
+life.hobbies,reading books,grāmatu lasīšana
+life.hobbies,painting pictures,gleznu gleznošana
+life.hobbies,taking photos,fotografēšana
+life.hobbies,growing plants,augu audzēšana
+life.hobbies,bird watching,putnu vērošana
+life.hobbies,walking in the park,pastaiga parkā
+life.hobbies,board game,galda spēle
+life.hobbies,carrom,karoms
+life.hobbies,ludo,ludo
+life.hobbies,jigsaw,puzle
+life.hobbies,embroidery,izšūšana
+life.hobbies,pottery,keramika
+life.hobbies,woodwork,kokapstrāde
+life.hobbies,storytelling,stāstu stāstīšana
+life.hobbies,learning languages,valodu mācīšanās
+life.hobbies,memorizing,iegaumēšana
+life.hobbies,exploring,izpēte
