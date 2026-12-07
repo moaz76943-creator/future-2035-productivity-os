@@ -80,8 +80,9 @@ Future<void> showDeckActions(BuildContext context, WidgetRef ref, DeckRow deck) 
     case 'share':
       try {
         final json = await repo.exportDeck(deck.id);
-        if (context.mounted)
+        if (context.mounted) {
           await shareJsonFile(context, deck.name, json, message: generalShareText(l10n));
+        }
       } on Object {
         if (context.mounted) showMessage(context, l10n.errorGenericMessage);
       }
