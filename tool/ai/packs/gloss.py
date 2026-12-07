@@ -14,7 +14,7 @@ import rules
 
 # gloss field -> (script used for validation, max words)
 FIELDS = {'en': ('Latn', 3), 'hi': ('Deva', 3), 'ar': ('Arab', 3)}
-BATCH = 60
+BATCH = 100
 _LATIN_IN_NON_LATIN = re.compile(r'[A-Za-z]')
 
 

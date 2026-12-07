@@ -207,7 +207,7 @@ class Agent:
             if not self.in_tree(key) or len(pack['items']) >= cap['max_items']:
                 continue
             have_b = sum(1 for k in pack['items'] if k.startswith(f'{key}.'))
-            need = min(25, cap['per_branch'] - have_b, cap['max_items'] - len(pack['items']))
+            need = min(40, cap['per_branch'] - have_b, cap['max_items'] - len(pack['items']))
             if need <= 0:
                 continue
             todo = {}
