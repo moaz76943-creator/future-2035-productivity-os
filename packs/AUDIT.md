@@ -13,7 +13,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | ko | 3334 | 0 | 492 | home.appliances.light_bulb: duplicate of home.appliances.ko_0138 |
 | sw | 3623 | 0 | 478 | home.appliances.sw_0170_a1: duplicate of home.appliances.freezer |
 | fa | 4757 | 0 | 399 | home.appliances.fa_0059: duplicate of home.appliances.air_conditioner |
-| ro | 7575 | 0 | 359 | home.appliances.ro_0053: duplicate of home.appliances.dishwasher |
+| ro | 7562 | 0 | 358 | home.appliances.ro_0053: duplicate of home.appliances.dishwasher |
 | vi | 3704 | 0 | 188 | home.appliances.vi_0046_a1: duplicate of home.appliances.refrigerator |
 | rw | 784 | 1 | 35 | pron: written pronunciation is not allowed |
 | sm | 782 | 1 | 30 | pron: written pronunciation is not allowed |
