@@ -4,11 +4,11 @@ Updated 2026-12-07 10:35 UTC (written by the pack agent).
 
 - shared concepts (English): **1789**
 - languages: **127**
-- words in all packs: **150637**
+- words in all packs: **148904**
 
 | language | words | on shared concepts | list words | list words with a bridge (gloss or Arabic) |
 |---|---:|---:|---:|---:|
-| ro | 7573 | 714 | 6859 | 566 |
+| ro | 5840 | 713 | 5127 | 566 |
 | el | 5642 | 436 | 5206 | 353 |
 | ru | 5635 | 457 | 5178 | 365 |
 | sv | 5282 | 415 | 4867 | 367 |

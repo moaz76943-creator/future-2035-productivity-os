@@ -4,7 +4,6 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 
 | language | words | errors | warnings | example |
 |---|---:|---:|---:|---|
-| ro | 7573 | 1733 | 399 | life.produce.celery: not in Latn script |
 | ml | 738 | 13 | 4 | home.colors.purple: not in Mlym script |
 | fi | 1455 | 0 | 688 | home.appliances.food_processor: duplicate of home.appliances.fi_0151 |
 | it | 2302 | 0 | 673 | home.appliances.it_0133: duplicate of home.appliances.fan |
@@ -15,6 +14,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | ko | 1576 | 0 | 492 | home.appliances.light_bulb: duplicate of home.appliances.ko_0138 |
 | sw | 1891 | 0 | 478 | home.appliances.sw_0170_a1: duplicate of home.appliances.freezer |
 | fa | 2995 | 0 | 399 | home.appliances.fa_0059: duplicate of home.appliances.air_conditioner |
+| ro | 5840 | 0 | 359 | home.appliances.ro_0053: duplicate of home.appliances.dishwasher |
 | vi | 1945 | 0 | 188 | home.appliances.vi_0046_a1: duplicate of home.appliances.refrigerator |
 | rw | 784 | 1 | 35 | pron: written pronunciation is not allowed |
 | sm | 782 | 1 | 30 | pron: written pronunciation is not allowed |
