@@ -1742,6 +1742,16 @@
    "en": "calf",
    "note": "back lower leg muscle"
   },
+  "cartilage": {
+   "emoji": "",
+   "en": "cartilage",
+   "note": "firm flexible connective tissue in joints and nose"
+  },
+  "cerebellum": {
+   "emoji": "",
+   "en": "cerebellum",
+   "note": "brain region coordinating balance and movement"
+  },
   "cheek": {
    "emoji": "",
    "en": "cheek",
@@ -1761,6 +1771,16 @@
    "emoji": "🏥",
    "en": "clinic",
    "note": "outpatient medical facility"
+  },
+  "colon": {
+   "emoji": "",
+   "en": "colon",
+   "note": "large intestine segment absorbing water and forming stool"
+  },
+  "concussion": {
+   "emoji": "",
+   "en": "concussion",
+   "note": "mild traumatic brain injury from impact"
   },
   "cough": {
    "ar": "سعال",
@@ -1809,6 +1829,21 @@
    "emoji": "",
    "en": "elbow",
    "note": ""
+  },
+  "endocrine": {
+   "emoji": "",
+   "en": "endocrine",
+   "note": "system of glands secreting hormones into bloodstream"
+  },
+  "epidermis": {
+   "emoji": "",
+   "en": "epidermis",
+   "note": "outer protective layer of the skin"
+  },
+  "esophagus": {
+   "emoji": "",
+   "en": "esophagus",
+   "note": "muscular tube moving food from throat to stomach"
   },
   "exercise": {
    "emoji": "",
@@ -1860,6 +1895,16 @@
    "emoji": "",
    "en": "forehead",
    "note": ""
+  },
+  "fracture": {
+   "emoji": "",
+   "en": "fracture",
+   "note": "break or crack in a bone"
+  },
+  "gastroenteritis": {
+   "emoji": "",
+   "en": "gastroenteritis",
+   "note": "inflammation of stomach and intestines causing diarrhea"
   },
   "gland": {
    "emoji": "",
@@ -1933,6 +1978,16 @@
    "en": "infection",
    "note": "invasion by pathogens"
   },
+  "inflammation": {
+   "emoji": "",
+   "en": "inflammation",
+   "note": "immune response causing redness, heat, swelling"
+  },
+  "intestine": {
+   "emoji": "",
+   "en": "intestine",
+   "note": "long tube where digestion and nutrient absorption continue"
+  },
   "knee": {
    "ar": "ركبة",
    "emoji": "",
@@ -1945,11 +2000,26 @@
    "en": "leg",
    "note": ""
   },
+  "ligament": {
+   "emoji": "",
+   "en": "ligament",
+   "note": "tough band connecting bone to bone at joints"
+  },
+  "lymph": {
+   "emoji": "",
+   "en": "lymph",
+   "note": "clear fluid transporting immune cells through lymphatic syst"
+  },
   "medicine": {
    "ar": "دواء",
    "emoji": "",
    "en": "medicine",
    "note": ""
+  },
+  "metabolism": {
+   "emoji": "",
+   "en": "metabolism",
+   "note": "chemical processes sustaining life and energy use"
   },
   "mouth": {
    "ar": "فم",
@@ -1957,11 +2027,21 @@
    "en": "mouth",
    "note": ""
   },
+  "muscle": {
+   "emoji": "",
+   "en": "muscle",
+   "note": "contractile tissue producing movement and force"
+  },
   "neck": {
    "ar": "رقبة",
    "emoji": "",
    "en": "neck",
    "note": ""
+  },
+  "neuron": {
+   "emoji": "",
+   "en": "neuron",
+   "note": "nerve cell transmitting electrical signals"
   },
   "nose": {
    "ar": "أنف",
@@ -1969,17 +2049,47 @@
    "en": "nose",
    "note": ""
   },
+  "pancreas": {
+   "emoji": "",
+   "en": "pancreas",
+   "note": "gland producing digestive enzymes and insulin"
+  },
+  "pulse": {
+   "emoji": "",
+   "en": "pulse",
+   "note": "rhythmic arterial expansion felt at wrist or neck"
+  },
+  "rehabilitation": {
+   "emoji": "",
+   "en": "rehabilitation",
+   "note": "therapy restoring function after illness or injury"
+  },
   "shoulder": {
    "ar": "كتف",
    "emoji": "",
    "en": "shoulder",
    "note": ""
   },
+  "skeleton": {
+   "emoji": "",
+   "en": "skeleton",
+   "note": "framework of bones supporting the body"
+  },
   "stomach": {
    "ar": "معدة",
    "emoji": "",
    "en": "stomach",
    "note": ""
+  },
+  "tendon": {
+   "emoji": "",
+   "en": "tendon",
+   "note": "fibrous cord attaching muscle to bone"
+  },
+  "thyroid": {
+   "emoji": "",
+   "en": "thyroid",
+   "note": "neck gland regulating metabolism via hormones"
   },
   "tongue": {
    "ar": "لسان",
